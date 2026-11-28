@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:03:44+00:00",
+  "updated_at": "2026-11-28T15:04:45+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -37161,6 +37161,147 @@
         }
       ],
       "generated_at": "2026-11-28T15:03:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u031.mp3": {
+      "fingerprint": "0741a0b1792cfe315f6275b7f4b7501aec92c6761c1092d5c688ae182a53d3fe",
+      "output": "audio/irodori/irodori-preintermediate-14-u031.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "いいと思います。お互いの都合も聞きながら、無理のないルールを作ってみてください。",
+          "take": 1,
+          "tts_text": "いいと思います。お互いの都合も聞きながら、無理のないルールを作ってみてください。",
+          "synthesis_duration_seconds": 5.58,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.43,
+            "output_duration_seconds": 6.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:04:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u001.mp3": {
+      "fingerprint": "43c6067ab4701d4c71b742999668a5e6de5a350b17411fb4c49c1dc2cd4b823f",
+      "output": "audio/irodori/irodori-preintermediate-15-u001.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.27,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ソウタさん、旅行の動画を見ていたんですか。",
+          "take": 1,
+          "tts_text": "ソウタさん、旅行の動画を見ていたんですか。",
+          "synthesis_duration_seconds": 3.17,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 4.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:04:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u002.mp3": {
+      "fingerprint": "8b10e6ac4dcab5c013132d353093d969b5ed5a82e6dddba46633a62cb93d7127",
+      "output": "audio/irodori/irodori-preintermediate-15-u002.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.653,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "はい。鹿児島の動画です。海の向こうに火山が見えて、すごく印象的でした。",
+          "take": 1,
+          "tts_text": "はい。鹿児島の動画です。海の向こうに火山が見えて、すごく印象的でした。",
+          "synthesis_duration_seconds": 5.73,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 6.35,
+            "output_duration_seconds": 5.653,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:04:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u003.mp3": {
+      "fingerprint": "fe5d9549dbf4ab827bbfcc54e97c5112c6ed2ed8d56d13d89f169e2654960dc3",
+      "output": "audio/irodori/irodori-preintermediate-15-u003.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "それは桜島ですね。実際に見たことがありますか。",
+          "take": 1,
+          "tts_text": "それは桜島ですね。実際に見たことがありますか。",
+          "synthesis_duration_seconds": 3.74,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 4.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:04:45+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
