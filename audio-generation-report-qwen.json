@@ -1,35 +1,225 @@
 {
-  "started_at": "2026-11-27T19:50:35+00:00",
-  "finished_at": "2026-11-27T20:38:07+00:00",
+  "started_at": "2026-11-28T11:44:34+00:00",
+  "finished_at": "2026-11-28T18:08:03+00:00",
   "interrupted": true,
   "requested_items": 3095,
-  "completed_items": 295,
-  "failed_items": 5,
+  "completed_items": 1702,
+  "failed_items": 43,
   "failures": [
     {
-      "id": "irodori:audio/irodori/irodori-elementary1-05-a04-l01.mp3",
-      "output": "audio/irodori/irodori-elementary1-05-a04-l01.mp3",
+      "id": "irodori:audio/irodori/irodori-elementary2-07-a04-l04.mp3",
+      "output": "audio/irodori/irodori-elementary2-07-a04-l04.mp3",
       "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
     },
     {
-      "id": "irodori:audio/irodori/irodori-elementary1-09-a01-l04.mp3",
-      "output": "audio/irodori/irodori-elementary1-09-a01-l04.mp3",
+      "id": "irodori:audio/irodori/irodori-preintermediate-11-u017.mp3",
+      "output": "audio/irodori/irodori-preintermediate-11-u017.mp3",
+      "error": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\REO\\\\AppData\\\\Local\\\\Temp\\\\fude-qwen-audio-96so0g9k\\\\segment-0001.wav'"
+    },
+    {
+      "id": "irodori:audio/irodori/irodori-starter-01-a03-l02.mp3",
+      "output": "audio/irodori/irodori-starter-01-a03-l02.mp3",
       "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
     },
     {
-      "id": "irodori:audio/irodori/irodori-elementary1-11-a04-l04.mp3",
-      "output": "audio/irodori/irodori-elementary1-11-a04-l04.mp3",
+      "id": "irodori:audio/irodori/irodori-starter-04-a02-l04.mp3",
+      "output": "audio/irodori/irodori-starter-04-a02-l04.mp3",
       "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
     },
     {
-      "id": "irodori:audio/irodori/irodori-elementary1-14-a02-l02.mp3",
-      "output": "audio/irodori/irodori-elementary1-14-a02-l02.mp3",
+      "id": "irodori:audio/irodori/irodori-starter-06-a04-l02.mp3",
+      "output": "audio/irodori/irodori-starter-06-a04-l02.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "irodori:audio/irodori/irodori-starter-06-a04-l04.mp3",
+      "output": "audio/irodori/irodori-starter-06-a04-l04.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "irodori:audio/irodori/irodori-starter-07-a02-l05.mp3",
+      "output": "audio/irodori/irodori-starter-07-a02-l05.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "irodori:audio/irodori/irodori-starter-12-a03-l03.mp3",
+      "output": "audio/irodori/irodori-starter-12-a03-l03.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "irodori:audio/irodori/irodori-starter-16-a01-l04.mp3",
+      "output": "audio/irodori/irodori-starter-16-a01-l04.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "irodori:audio/irodori/irodori-starter-17-a04-l03.mp3",
+      "output": "audio/irodori/irodori-starter-17-a04-l03.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n4/set2-q01.mp3",
+      "output": "audio/jlpt/n4/set2-q01.mp3",
+      "error": "[WinError 5] Access is denied: 'D:\\\\fude\\\\audio-generation-state-qwen.json.tmp' -> 'D:\\\\fude\\\\audio-generation-state-qwen.json'"
+    },
+    {
+      "id": "kana:audio/kana/え.mp3",
+      "output": "audio/kana/え.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: too long (repeat/ramble?); take 3: too long (repeat/ramble?)"
+    },
+    {
+      "id": "kana:audio/kana/き.mp3",
+      "output": "audio/kana/き.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: too long (repeat/ramble?); take 3: too long (repeat/ramble?)"
+    },
+    {
+      "id": "kana:audio/kana/け.mp3",
+      "output": "audio/kana/け.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/こ.mp3",
+      "output": "audio/kana/こ.mp3",
       "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
     },
     {
-      "id": "irodori:audio/irodori/irodori-elementary1-14-a05-l01.mp3",
-      "output": "audio/irodori/irodori-elementary1-14-a05-l01.mp3",
+      "id": "kana:audio/kana/し.mp3",
+      "output": "audio/kana/し.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: too long (repeat/ramble?); take 3: too long (repeat/ramble?)"
+    },
+    {
+      "id": "kana:audio/kana/つ.mp3",
+      "output": "audio/kana/つ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/て.mp3",
+      "output": "audio/kana/て.mp3",
       "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/に.mp3",
+      "output": "audio/kana/に.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: pause in the middle; take 3: too long (repeat/ramble?)"
+    },
+    {
+      "id": "kana:audio/kana/ぬ.mp3",
+      "output": "audio/kana/ぬ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: too long (repeat/ramble?); take 3: too long (repeat/ramble?)"
+    },
+    {
+      "id": "kana:audio/kana/ね.mp3",
+      "output": "audio/kana/ね.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: too long (repeat/ramble?); take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/ひ.mp3",
+      "output": "audio/kana/ひ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/ほ.mp3",
+      "output": "audio/kana/ほ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "kana:audio/kana/も.mp3",
+      "output": "audio/kana/も.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: too long (repeat/ramble?); take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/よ.mp3",
+      "output": "audio/kana/よ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/る.mp3",
+      "output": "audio/kana/る.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 3: too long (repeat/ramble?)"
+    },
+    {
+      "id": "kana:audio/kana/わ.mp3",
+      "output": "audio/kana/わ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/を.mp3",
+      "output": "audio/kana/を.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: too long (repeat/ramble?); take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/ウ.mp3",
+      "output": "audio/kana/ウ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/エ.mp3",
+      "output": "audio/kana/エ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/カ.mp3",
+      "output": "audio/kana/カ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/キ.mp3",
+      "output": "audio/kana/キ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: too long (repeat/ramble?); take 3: too long (repeat/ramble?)"
+    },
+    {
+      "id": "kana:audio/kana/コ.mp3",
+      "output": "audio/kana/コ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: too long (repeat/ramble?)"
+    },
+    {
+      "id": "kana:audio/kana/ツ.mp3",
+      "output": "audio/kana/ツ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: too long (repeat/ramble?)"
+    },
+    {
+      "id": "kana:audio/kana/テ.mp3",
+      "output": "audio/kana/テ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/ネ.mp3",
+      "output": "audio/kana/ネ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/メ.mp3",
+      "output": "audio/kana/メ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/ユ.mp3",
+      "output": "audio/kana/ユ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/リ.mp3",
+      "output": "audio/kana/リ.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/ル.mp3",
+      "output": "audio/kana/ル.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: too long (repeat/ramble?); take 3: pause in the middle"
+    },
+    {
+      "id": "kana:audio/kana/ン.mp3",
+      "output": "audio/kana/ン.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: too long (repeat/ramble?); take 3: pause in the middle"
+    },
+    {
+      "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-03.mp3",
+      "output": "audio/praktis/belanja-minimarket-dialogue-02-03.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
     }
   ]
 }
