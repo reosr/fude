@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:56:38+00:00",
+  "updated_at": "2026-11-28T17:57:46+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -62099,6 +62099,216 @@
         }
       ],
       "generated_at": "2026-11-28T17:56:38+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ノ.mp3": {
+      "fingerprint": "bf1214d2379cf9ba7eb06ca44069410a30f4d44bd4583accfa144a660abfabc7",
+      "output": "audio/kana/ノ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.63,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ノ。ノート",
+          "take": 1,
+          "tts_text": "ノ。ノート。",
+          "synthesis_duration_seconds": 1.42,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.63,
+            "output_duration_seconds": 1.63,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:57:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ハ.mp3": {
+      "fingerprint": "0db560a12cfb74f38cb8106911caf21dfc8a38941bd9d5a941e7c36fb8968b78",
+      "output": "audio/kana/ハ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.35,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ハ。ハム",
+          "take": 2,
+          "tts_text": "ハ。ハム。",
+          "synthesis_duration_seconds": 1.11,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.35,
+            "output_duration_seconds": 1.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:57:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ヒ.mp3": {
+      "fingerprint": "92ff48cdf2e8c147d1e1d15df2d8656539097ab8bbb9848e090e2469d1955305",
+      "output": "audio/kana/ヒ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.36,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ヒ。ヒーター",
+          "take": 1,
+          "tts_text": "ヒ。ヒーター。",
+          "synthesis_duration_seconds": 1.13,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.36,
+            "output_duration_seconds": 1.36,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:57:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/フ.mp3": {
+      "fingerprint": "b0106d97d18852d74cc53d69954126f2e1fc19becba9c9d8251a3f7f89e95e2b",
+      "output": "audio/kana/フ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.21,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "フ。フルーツ",
+          "take": 1,
+          "tts_text": "フ。フルーツ。",
+          "synthesis_duration_seconds": 1.0,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.21,
+            "output_duration_seconds": 1.21,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:57:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ヘ.mp3": {
+      "fingerprint": "37f30852b699bf8ad8276151db4e2cd9e2235f3c057b473ef64cde6fbb29755f",
+      "output": "audio/kana/ヘ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.61,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ヘ。ヘリコプター",
+          "take": 2,
+          "tts_text": "ヘ。ヘリコプター。",
+          "synthesis_duration_seconds": 1.33,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.61,
+            "output_duration_seconds": 1.61,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:57:42+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ホ.mp3": {
+      "fingerprint": "2837144af9b437def880bc88007ef0b1ce97e07ab5bae828d62cdc6b428f9fbf",
+      "output": "audio/kana/ホ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.1,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ホ。ホテル",
+          "take": 1,
+          "tts_text": "ホ。ホテル。",
+          "synthesis_duration_seconds": 0.88,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.1,
+            "output_duration_seconds": 1.1,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:57:46+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
