@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:50:00+00:00",
+  "updated_at": "2026-11-28T17:51:35+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -61784,6 +61784,111 @@
         }
       ],
       "generated_at": "2026-11-28T17:50:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ス.mp3": {
+      "fingerprint": "7d390ff076e73ef719a9652282e3fff1fedc9ca4e76619f71f4544f88b930450",
+      "output": "audio/kana/ス.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.34,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ス。スープ",
+          "take": 2,
+          "tts_text": "ス。スープ。",
+          "synthesis_duration_seconds": 1.13,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.34,
+            "output_duration_seconds": 1.34,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:51:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/セ.mp3": {
+      "fingerprint": "fd2241c7bc53ee53bd22ef50c8aba0407cb2cc5a9afc9288d062821394ce0751",
+      "output": "audio/kana/セ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.54,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "セ。セーター",
+          "take": 1,
+          "tts_text": "セ。セーター。",
+          "synthesis_duration_seconds": 1.28,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.54,
+            "output_duration_seconds": 1.54,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:51:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ソ.mp3": {
+      "fingerprint": "54fce06e9c8e8ae5c56eccc90a231cb1f45291c9012957974ce56964130649ed",
+      "output": "audio/kana/ソ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.44,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ソ。ソファ",
+          "take": 3,
+          "tts_text": "ソ。ソファ。",
+          "synthesis_duration_seconds": 1.21,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.44,
+            "output_duration_seconds": 1.44,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:51:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
