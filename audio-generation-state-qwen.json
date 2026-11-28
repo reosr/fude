@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:26:49+00:00",
+  "updated_at": "2026-11-28T18:27:42+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -63583,29 +63583,29 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-03.mp3": {
-      "fingerprint": "a526175b8ecfe03835d8d34aa501331abafca611fff7e0ea1dd0d9ac7b0a090d",
+      "fingerprint": "4d1d6abb3421b86eb5d83a82a21809589e93a97f6ea8a4b220714e604591c38b",
       "output": "audio/praktis/hotel-akomodasi-dialogue-02-03.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_c"
+        "teen_male": "teen_male_b"
       },
       "voice_ids": [
-        "teen_male_c"
+        "teen_male_b"
       ],
       "segments": [
         {
-          "duration_seconds": 3.367,
+          "duration_seconds": 3.437,
           "sample_rate": 24000,
-          "voice_id": "teen_male_c",
+          "voice_id": "teen_male_b",
           "http_status": 200,
           "input_text": "もし直らない場合、部屋を変えていただけますか。",
           "take": 1,
           "tts_text": "もし直らない場合、部屋を変えていただけますか。",
-          "synthesis_duration_seconds": 2.91,
+          "synthesis_duration_seconds": 2.92,
           "audio_processing": {
             "role": "teen_male",
             "speed": 1.12,
-            "input_duration_seconds": 3.79,
-            "output_duration_seconds": 3.367,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.437,
             "filters": [
               "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
@@ -63615,7 +63615,7 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-28T18:06:01+00:00",
+      "generated_at": "2026-11-28T18:27:00+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-04.mp3": {
@@ -63650,7 +63650,7 @@
           "voice_role": "teen_female"
         }
       ],
-      "generated_at": "2026-11-28T18:06:10+00:00",
+      "generated_at": "2026-11-28T18:27:10+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-05.mp3": {
@@ -63690,29 +63690,29 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-01.mp3": {
-      "fingerprint": "c9524a435cc1678242dd403ce01dcef22a3928ddee47cc36fd121ac16cb4b1b3",
+      "fingerprint": "1ecd07fbc3610ea0d874a42e89da2745f2916988962f30ce4a4aed5cbeee60f9",
       "output": "audio/praktis/hotel-akomodasi-dialogue-03-01.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_b"
+        "teen_male": "teen_male_c"
       },
       "voice_ids": [
-        "teen_male_b"
+        "teen_male_c"
       ],
       "segments": [
         {
-          "duration_seconds": 2.153,
+          "duration_seconds": 2.008,
           "sample_rate": 24000,
-          "voice_id": "teen_male_b",
+          "voice_id": "teen_male_c",
           "http_status": 200,
           "input_text": "チェックアウトをお願いします。",
           "take": 1,
           "tts_text": "チェックアウトをお願いします。",
-          "synthesis_duration_seconds": 1.54,
+          "synthesis_duration_seconds": 1.38,
           "audio_processing": {
             "role": "teen_male",
             "speed": 1.12,
-            "input_duration_seconds": 2.43,
-            "output_duration_seconds": 2.153,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.008,
             "filters": [
               "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
@@ -63722,33 +63722,33 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-28T18:06:24+00:00",
+      "generated_at": "2026-11-28T18:27:27+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-02.mp3": {
-      "fingerprint": "a919efbe626c3884148b2a26a685b95ef64fb56dabf3a17d79a1065d86c4851b",
+      "fingerprint": "1cc6d25761e3444401ea87ee99727ba0ff76d1b578e3a68bad0aecba0cd22fc5",
       "output": "audio/praktis/hotel-akomodasi-dialogue-03-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "teen_female": "teen_female_c"
       },
       "voice_ids": [
-        "teen_female_b"
+        "teen_female_c"
       ],
       "segments": [
         {
-          "duration_seconds": 5.31,
+          "duration_seconds": 5.15,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "teen_female_c",
           "http_status": 200,
           "input_text": "かしこまりました。お支払いはカードですか、現金ですか。",
           "take": 1,
           "tts_text": "かしこまりました。お支払いはカードですか、現金ですか。",
-          "synthesis_duration_seconds": 4.09,
+          "synthesis_duration_seconds": 4.23,
           "audio_processing": {
             "role": "teen_female",
             "speed": 1.0,
-            "input_duration_seconds": 5.31,
-            "output_duration_seconds": 5.31,
+            "input_duration_seconds": 5.15,
+            "output_duration_seconds": 5.15,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -63757,7 +63757,7 @@
           "voice_role": "teen_female"
         }
       ],
-      "generated_at": "2026-11-28T18:06:38+00:00",
+      "generated_at": "2026-11-28T18:27:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-03.mp3": {
