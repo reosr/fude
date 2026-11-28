@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:38:50+00:00",
+  "updated_at": "2026-11-28T16:39:47+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -54515,6 +54515,222 @@
         }
       ],
       "generated_at": "2026-11-28T16:38:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-18-a04-l02.mp3": {
+      "fingerprint": "96d749eac3d06ce83afd73c70fae2c7d3226dde70dbc22714dc1e409acaa236d",
+      "output": "audio/irodori/irodori-starter-18-a04-l02.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c",
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "日曜日に、公園へ行きました。",
+          "take": 1,
+          "tts_text": "日曜日に、公園へ行きました。",
+          "synthesis_duration_seconds": 2.38,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:38:59+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-18-a04-l03.mp3": {
+      "fingerprint": "b92f7dbb5e462d415246e6e8e0f006f44ec1bf5d8749f199b9bd54d674cfcd39",
+      "output": "audio/irodori/irodori-starter-18-a04-l03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c",
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "そこで、何をしましたか？",
+          "take": 1,
+          "tts_text": "そこで、何をしましたか？",
+          "synthesis_duration_seconds": 1.99,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:39:07+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-18-a04-l04.mp3": {
+      "fingerprint": "a22d59dcc4e840fc23c061d191a9d416a27f1d13e443bb0d491a1d95180f60b9",
+      "output": "audio/irodori/irodori-starter-18-a04-l04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c",
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.87,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "お弁当を食べました。とてもおいしかったです。",
+          "take": 1,
+          "tts_text": "お弁当を食べました。とてもおいしかったです。",
+          "synthesis_duration_seconds": 3.09,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:39:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-18-a04-l05.mp3": {
+      "fingerprint": "aa1ee6006e437796f4c1c84c7defe81dcd848b146ede3a34283801778db53280",
+      "output": "audio/irodori/irodori-starter-18-a04-l05.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c",
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "いいですね。次は、何をしたいですか？",
+          "take": 1,
+          "tts_text": "いいですね。次は、何をしたいですか？",
+          "synthesis_duration_seconds": 2.83,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:39:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-18-a04-l06.mp3": {
+      "fingerprint": "44337b507855a4254fb8c37c3c3c03101a6f34df388b17d8a1988b2c5e906255",
+      "output": "audio/irodori/irodori-starter-18-a04-l06.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c",
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "こんどは、海へ行きたいです。",
+          "take": 1,
+          "tts_text": "こんどは、海へ行きたいです。",
+          "synthesis_duration_seconds": 1.9,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:39:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-18-a05-l01.mp3": {
+      "fingerprint": "d21345eb4f06b5987b13ea5249f432e412076f52fb65c9b195a1c704c469303b",
+      "output": "audio/irodori/irodori-starter-18-a05-l01.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c",
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "らいしゅうの休み、いっしょにどこか行きませんか？",
+          "take": 1,
+          "tts_text": "らいしゅうの休み、いっしょにどこか行きませんか？",
+          "synthesis_duration_seconds": 2.95,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:39:47+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
