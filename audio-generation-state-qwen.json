@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:59:48+00:00",
+  "updated_at": "2026-11-28T18:01:50+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -62554,6 +62554,76 @@
         }
       ],
       "generated_at": "2026-11-28T17:59:48+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/レ.mp3": {
+      "fingerprint": "1ea7a5a13072d2df297368b706a63032383c8cc2265bf3208e4dab6f0a539f27",
+      "output": "audio/kana/レ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.65,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "レ。レモン",
+          "take": 1,
+          "tts_text": "レ。レモン。",
+          "synthesis_duration_seconds": 1.44,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.65,
+            "output_duration_seconds": 1.65,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:01:42+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ロ.mp3": {
+      "fingerprint": "409127a65e432386e70a6546bf807587e5895cce5493d880a6a11fd6937ee785",
+      "output": "audio/kana/ロ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.96,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ロ。ロボット",
+          "take": 1,
+          "tts_text": "ロ。ロボット。",
+          "synthesis_duration_seconds": 1.71,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.96,
+            "output_duration_seconds": 1.96,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:01:50+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
