@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:14:49+00:00",
+  "updated_at": "2026-11-28T17:15:18+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -59672,6 +59672,111 @@
         }
       ],
       "generated_at": "2026-11-28T17:14:49+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set1-q10.mp3": {
+      "fingerprint": "32ec077af2e4b56b112c7b56ed3af145dbe466023e119b9faaf0b1265b830f2d",
+      "output": "audio/jlpt/n5/set1-q10.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "毎晩、何時に寝ますか。",
+          "take": 1,
+          "tts_text": "毎晩、何時に寝ますか。",
+          "synthesis_duration_seconds": 2.02,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:14:56+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set1-q11.mp3": {
+      "fingerprint": "aea6585b58604f63fe9b95ddd36571e7d40427d15d4ee7d99033b1434a9098d5",
+      "output": "audio/jlpt/n5/set1-q11.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.19,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "すみません。この漢字は何と読みますか。",
+          "take": 1,
+          "tts_text": "すみません。この漢字は何と読みますか。",
+          "synthesis_duration_seconds": 3.3,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.19,
+            "output_duration_seconds": 4.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:15:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set1-q12.mp3": {
+      "fingerprint": "ac2d4727cb568987d6f153691056efa4a094c32a7ce72c125318bc3aba3be8d3",
+      "output": "audio/jlpt/n5/set1-q12.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "いっしょに昼ごはんを食べませんか。",
+          "take": 1,
+          "tts_text": "いっしょに昼ごはんを食べませんか。",
+          "synthesis_duration_seconds": 2.16,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:15:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
