@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:28:36+00:00",
+  "updated_at": "2026-11-28T15:29:40+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -40542,6 +40542,146 @@
         }
       ],
       "generated_at": "2026-11-28T15:28:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u009.mp3": {
+      "fingerprint": "fb097e491800a3de83c9faac86dfa94edbebece20b273c898abd964078a3cf06",
+      "output": "audio/irodori/irodori-preintermediate-18-u009.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "チェックインの書類を人数分用意して、部屋の鍵を確認しておいてください。",
+          "take": 1,
+          "tts_text": "チェックインの書類を人数分用意して、部屋の鍵を確認しておいてください。",
+          "synthesis_duration_seconds": 4.85,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.79,
+            "output_duration_seconds": 5.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:28:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u010.mp3": {
+      "fingerprint": "d76f5076ca2faf89810d836820fdb5801abcfbae33c48aed3c6d682c022ea5b8",
+      "output": "audio/irodori/irodori-preintermediate-18-u010.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "車いすを使うお客様もいらっしゃいますか。",
+          "take": 1,
+          "tts_text": "車いすを使うお客様もいらっしゃいますか。",
+          "synthesis_duration_seconds": 2.77,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:29:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u011.mp3": {
+      "fingerprint": "0b75aaaec7b565db8ec5edff925bdaa7cc64c8b637532eb42afe9acf8bd45370",
+      "output": "audio/irodori/irodori-preintermediate-18-u011.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 9.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "はい。入口からエレベーターまでの移動経路を確認してください。問題があれば、すぐに担当者へ連絡してください。",
+          "take": 1,
+          "tts_text": "はい。入口からエレベーターまでの移動経路を確認してください。問題があれば、すぐに担当者へ連絡してください。",
+          "synthesis_duration_seconds": 7.97,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 9.23,
+            "output_duration_seconds": 9.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:29:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u012.mp3": {
+      "fingerprint": "a2cb570f81af4d992723f03e34cef1c526a7895822aaceb3749eff043a077aa5",
+      "output": "audio/irodori/irodori-preintermediate-18-u012.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.03,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "わかりました。準備ができたら、報告します。",
+          "take": 1,
+          "tts_text": "わかりました。準備ができたら、報告します。",
+          "synthesis_duration_seconds": 3.17,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 4.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:29:40+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
