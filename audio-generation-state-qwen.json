@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:57:46+00:00",
+  "updated_at": "2026-11-28T17:58:51+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -62309,6 +62309,146 @@
         }
       ],
       "generated_at": "2026-11-28T17:57:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/マ.mp3": {
+      "fingerprint": "ae3a15034d601e32c38ede7b6116f1b2f4707d1ea2ccc99c8b47a3cfe9046ff2",
+      "output": "audio/kana/マ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.28,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "マ。マスク",
+          "take": 1,
+          "tts_text": "マ。マスク。",
+          "synthesis_duration_seconds": 1.06,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.28,
+            "output_duration_seconds": 1.28,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:57:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ミ.mp3": {
+      "fingerprint": "d715942d239782f9ee4725c48b390999f4448150fc9e8ba13aa6c49fcb661369",
+      "output": "audio/kana/ミ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.33,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ミ。ミルク",
+          "take": 1,
+          "tts_text": "ミ。ミルク。",
+          "synthesis_duration_seconds": 1.12,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.33,
+            "output_duration_seconds": 1.33,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:57:57+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ム.mp3": {
+      "fingerprint": "e8877651dffb472a930ef66a255601cb2d68ceced7887bd70955d4e2d02ff0fc",
+      "output": "audio/kana/ム.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.74,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ム。ムービー",
+          "take": 1,
+          "tts_text": "ム。ムービー。",
+          "synthesis_duration_seconds": 1.48,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.74,
+            "output_duration_seconds": 1.74,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:58:05+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/モ.mp3": {
+      "fingerprint": "d3d6c61af49d7dbded0d06806cd2c283d9cac0e60cdf881c8d4ae1b3f56da073",
+      "output": "audio/kana/モ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.35,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "モ。モデル",
+          "take": 3,
+          "tts_text": "モ。モデル。",
+          "synthesis_duration_seconds": 1.12,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.35,
+            "output_duration_seconds": 1.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:58:51+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
