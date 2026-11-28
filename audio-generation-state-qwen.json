@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:02:48+00:00",
+  "updated_at": "2026-11-28T15:03:44+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -37056,6 +37056,111 @@
         }
       ],
       "generated_at": "2026-11-28T15:02:48+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u028.mp3": {
+      "fingerprint": "14ddef4395a5e7059bc13eb377be9ff93240a1e926ad65c8cc2e97c500cf0c97",
+      "output": "audio/irodori/irodori-preintermediate-14-u028.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "共有スペースの片づけを、いつも私がしているんです。相手は忙しいのに、私だけが気にしているようで……。",
+          "take": 1,
+          "tts_text": "共有スペースの片づけを、いつも私がしているんです。相手は忙しいのに、私だけが気にしているようで……。",
+          "synthesis_duration_seconds": 7.53,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 8.83,
+            "output_duration_seconds": 8.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:03:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u029.mp3": {
+      "fingerprint": "0ff421185940d4624b83efd10a6b969c300cf49d584e2d8b7c8c6c4a79495b1e",
+      "output": "audio/irodori/irodori-preintermediate-14-u029.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.99,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "一度、家事の分担について話し合ったほうがいいんじゃないですか。",
+          "take": 1,
+          "tts_text": "一度、家事の分担について話し合ったほうがいいんじゃないですか。",
+          "synthesis_duration_seconds": 3.84,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.99,
+            "output_duration_seconds": 4.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:03:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u030.mp3": {
+      "fingerprint": "504c9537f9a7196c6eb5fbe221cdb5d668201416c325fdc5b49c615df732b3e5",
+      "output": "audio/irodori/irodori-preintermediate-14-u030.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "そうですね。曜日ごとに担当を決めれば、わかりやすいかもしれません。",
+          "take": 1,
+          "tts_text": "そうですね。曜日ごとに担当を決めれば、わかりやすいかもしれません。",
+          "synthesis_duration_seconds": 4.63,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 5.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:03:44+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
