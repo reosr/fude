@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:09:50+00:00",
+  "updated_at": "2026-11-28T19:10:49+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -71621,6 +71621,251 @@
         }
       ],
       "generated_at": "2026-11-28T19:09:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-01-05.mp3": {
+      "fingerprint": "888ed1bb846fe383449d333aa5bd2bd3e907c38b259821e21d444470c4134724",
+      "output": "audio/praktis/pekerjaan-kantor-phrase-01-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.75,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "少しお時間よろしいですか。",
+          "take": 1,
+          "tts_text": "少しお時間よろしいですか。",
+          "synthesis_duration_seconds": 2.03,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:09:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-01-06.mp3": {
+      "fingerprint": "4a0d3bc872b73a0bca97fdacc03fbee5fbaccbb2a5bea0ecd96803f40750557b",
+      "output": "audio/praktis/pekerjaan-kantor-phrase-01-06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "今、お話ししてもよろしいですか。",
+          "take": 1,
+          "tts_text": "今、お話ししてもよろしいですか。",
+          "synthesis_duration_seconds": 2.53,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:10:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-02-01.mp3": {
+      "fingerprint": "5e8de123fbd52e8ec75030e222789d2912c77fbed6d88af5cc999309c26ec2d9",
+      "output": "audio/praktis/pekerjaan-kantor-phrase-02-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "この仕事のやり方を教えていただけますか。",
+          "take": 1,
+          "tts_text": "この仕事のやり方を教えていただけますか。",
+          "synthesis_duration_seconds": 2.73,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:10:19+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-02-02.mp3": {
+      "fingerprint": "2ef8101201ca5ae48cfa90a75acc8829dce38f87f7823f1eda890385669627cb",
+      "output": "audio/praktis/pekerjaan-kantor-phrase-02-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "もう一度確認してもいいですか。",
+          "take": 1,
+          "tts_text": "もう一度確認してもいいですか。",
+          "synthesis_duration_seconds": 1.86,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:10:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-02-03.mp3": {
+      "fingerprint": "2afb9743270aee6f2f208453f7bc72bfa9a7c0922d51ddc02fefc007a5093aa0",
+      "output": "audio/praktis/pekerjaan-kantor-phrase-02-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "優先順位を教えてください。",
+          "take": 1,
+          "tts_text": "優先順位を教えてください。",
+          "synthesis_duration_seconds": 1.91,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:10:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-02-04.mp3": {
+      "fingerprint": "247d0cec8e2e96e90619a7ef59351c52d9cb78bf451477da3d3729f8852a84e2",
+      "output": "audio/praktis/pekerjaan-kantor-phrase-02-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "こちらで合っていますか。",
+          "take": 1,
+          "tts_text": "こちらで合っていますか。",
+          "synthesis_duration_seconds": 1.37,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 2.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:10:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-02-05.mp3": {
+      "fingerprint": "352325418eb8b46a7271a2ee5da0aadb2edbba97d02d087cf0fcbdc1608c0b77",
+      "output": "audio/praktis/pekerjaan-kantor-phrase-02-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "締め切りはいつですか。",
+          "take": 1,
+          "tts_text": "締め切りはいつですか。",
+          "synthesis_duration_seconds": 1.66,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:10:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
