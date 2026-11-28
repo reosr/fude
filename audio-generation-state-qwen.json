@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:36:43+00:00",
+  "updated_at": "2026-11-28T18:37:15+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -65746,6 +65746,112 @@
         }
       ],
       "generated_at": "2026-11-28T18:36:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-03.mp3": {
+      "fingerprint": "212ca519d19b0f3b85dba7a04b321f27417545c63af778485ba8e31936196451",
+      "output": "audio/praktis/restoran-makanan-dialogue-02-03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.15,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "こちらの魚の定食が人気です。",
+          "take": 1,
+          "tts_text": "こちらの魚の定食が人気です。",
+          "synthesis_duration_seconds": 2.15,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 3.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:36:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-04.mp3": {
+      "fingerprint": "5002bdd5232559771159747b7de2f1aa6f5a381eb6dd2acc9885d67662887a9f",
+      "output": "audio/praktis/restoran-makanan-dialogue-02-04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.651,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "じゃあ、それを一つお願いします。お水もお願いします。",
+          "take": 1,
+          "tts_text": "じゃあ、それを一つお願いします。お水もお願いします。",
+          "synthesis_duration_seconds": 3.24,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 3.651,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:37:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-05.mp3": {
+      "fingerprint": "c242959b34a4d70e440130fef7b04345fc84c1692b58bb9cbfcabad70eb9914c",
+      "output": "audio/praktis/restoran-makanan-dialogue-02-05.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.03,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "かしこまりました。少々お待ちください。",
+          "take": 1,
+          "tts_text": "かしこまりました。少々お待ちください。",
+          "synthesis_duration_seconds": 2.49,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 4.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:37:15+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
