@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:42:35+00:00",
+  "updated_at": "2026-11-28T16:43:14+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -55139,6 +55139,106 @@
         }
       ],
       "generated_at": "2026-11-28T16:42:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q04.mp3": {
+      "fingerprint": "265380a2cff219242ff15f45df7d79d7a70e7513573fdf7bee97698b9a85da5e",
+      "output": "audio/jlpt/n4/set1-q04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.03,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "会議は何時からですか。",
+          "take": 1,
+          "tts_text": "会議は何時からですか。",
+          "synthesis_duration_seconds": 1.62,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.03,
+            "output_duration_seconds": 2.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.99,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "二時からですが、その前に資料をコピーしておいてください。",
+          "take": 1,
+          "tts_text": "二時からですが、その前に資料をコピーしておいてください。",
+          "synthesis_duration_seconds": 3.56,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.99,
+            "output_duration_seconds": 4.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "わかりました。コピーは何部必要ですか。",
+          "take": 1,
+          "tts_text": "わかりました。コピーは何部必要ですか。",
+          "synthesis_duration_seconds": 3.54,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 4.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.27,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "十部お願いします。",
+          "take": 1,
+          "tts_text": "十部お願いします。",
+          "synthesis_duration_seconds": 1.12,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:43:14+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
