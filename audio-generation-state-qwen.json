@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:18:41+00:00",
+  "updated_at": "2026-11-28T16:19:36+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -50131,6 +50131,186 @@
         }
       ],
       "generated_at": "2026-11-28T16:18:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-12-a04-l01.mp3": {
+      "fingerprint": "ba4b1461c9e2987e52ce3f03aa59379da460b27097bd4e84e5c7198323a67bd2",
+      "output": "audio/irodori/irodori-starter-12-a04-l01.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c",
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "アキコさんからメッセージです。「明日、みんなで公園に行きませんか？」",
+          "take": 1,
+          "tts_text": "アキコさんからメッセージです。「明日、みんなで公園に行きませんか？」",
+          "synthesis_duration_seconds": 3.96,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 4.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:18:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-12-a04-l02.mp3": {
+      "fingerprint": "85663c918623b6e9b5b561522903f86f0feb5a1fa883b77394c18ffc1e52dc34",
+      "output": "audio/irodori/irodori-starter-12-a04-l02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c",
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.99,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "いいですね。わたしも行きます。",
+          "take": 1,
+          "tts_text": "いいですね。わたしも行きます。",
+          "synthesis_duration_seconds": 2.08,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:19:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-12-a04-l03.mp3": {
+      "fingerprint": "d09416a856ddabd991d494794b2057d88be2a61406f501e0020db8a5752381a5",
+      "output": "audio/irodori/irodori-starter-12-a04-l03.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c",
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "もし行けないときは、どう返事しますか？",
+          "take": 1,
+          "tts_text": "もし行けないときは、どう返事しますか？",
+          "synthesis_duration_seconds": 2.48,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:19:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-12-a04-l04.mp3": {
+      "fingerprint": "a8db14776258ec937679c19821de940ac52d91923278331c78cea678d318ba7e",
+      "output": "audio/irodori/irodori-starter-12-a04-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c",
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.67,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "「ごめんなさい。明日はちょっと……。また今度おねがいします。」",
+          "take": 1,
+          "tts_text": "「ごめんなさい。明日はちょっと……。また今度おねがいします。」",
+          "synthesis_duration_seconds": 3.72,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.67,
+            "output_duration_seconds": 4.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:19:25+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-13-a01-l01.mp3": {
+      "fingerprint": "c6a118554314338a2a521c9fcd34f67dc2dc3cc2a0b026f1f0499ae2467a84d3",
+      "output": "audio/irodori/irodori-starter-13-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c",
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.19,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "すみません。このバスは水族館に行きますか？",
+          "take": 1,
+          "tts_text": "すみません。このバスは水族館に行きますか？",
+          "synthesis_duration_seconds": 3.33,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.19,
+            "output_duration_seconds": 4.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:19:36+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
