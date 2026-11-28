@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:02:49+00:00",
+  "updated_at": "2026-11-28T18:03:45+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -62836,6 +62836,254 @@
         }
       ],
       "generated_at": "2026-11-28T18:02:49+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-05.mp3": {
+      "fingerprint": "90c362b24480239c44388add0dd991c3f6ecad595bb8c375e8edd7e8b52ad9ed",
+      "output": "audio/praktis/belanja-minimarket-dialogue-01-05.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "袋はご利用ですか。",
+          "take": 1,
+          "tts_text": "袋はご利用ですか。",
+          "synthesis_duration_seconds": 1.15,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:02:56+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-06.mp3": {
+      "fingerprint": "92d779397fe6efb9bd0e4c9a001b8e4dac29a7029dc2a7295f2ad0d92fabc0d2",
+      "output": "audio/praktis/belanja-minimarket-dialogue-01-06.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.938,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "いいえ、いりません。",
+          "take": 1,
+          "tts_text": "いいえ、いりません。",
+          "synthesis_duration_seconds": 1.16,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.19,
+            "output_duration_seconds": 1.938,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:03:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-07.mp3": {
+      "fingerprint": "b9ff4ff200fa3e13665da7a3477a5c3b7907ffeeab0cc18e92a1f5f24cd7462b",
+      "output": "audio/praktis/belanja-minimarket-dialogue-01-07.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "かしこまりました。",
+          "take": 1,
+          "tts_text": "かしこまりました。",
+          "synthesis_duration_seconds": 0.91,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.55,
+            "output_duration_seconds": 1.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:03:06+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-01.mp3": {
+      "fingerprint": "b45a5c398910c551af027e716afbfe24ffaf020dd4a1c3f4313bd7f4fa695371",
+      "output": "audio/praktis/belanja-minimarket-dialogue-02-01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.08,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "すみません、ノートはどこにありますか。",
+          "take": 1,
+          "tts_text": "すみません、ノートはどこにありますか。",
+          "synthesis_duration_seconds": 2.47,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.08,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:03:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-02.mp3": {
+      "fingerprint": "51648943008088228e15d2f66f1e167e7fc0cf6940cf737ed941790f73a2f65d",
+      "output": "audio/praktis/belanja-minimarket-dialogue-02-02.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "文房具売り場は二階です。",
+          "take": 1,
+          "tts_text": "文房具売り場は二階です。",
+          "synthesis_duration_seconds": 2.12,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:03:22+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-04.mp3": {
+      "fingerprint": "27317333f24badb2b2038dc2e370d584b953503c159aa4f242df5c4edf53caba",
+      "output": "audio/praktis/belanja-minimarket-dialogue-02-04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.15,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "こちらのエスカレーターをご利用ください。",
+          "take": 1,
+          "tts_text": "こちらのエスカレーターをご利用ください。",
+          "synthesis_duration_seconds": 2.27,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 3.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:03:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-05.mp3": {
+      "fingerprint": "319c9d7ce38d8459e0ede3e5e7eeddf0c6c98001cd30ece61ad9caf56ccef82b",
+      "output": "audio/praktis/belanja-minimarket-dialogue-02-05.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.704,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。",
+          "take": 1,
+          "tts_text": "わかりました。",
+          "synthesis_duration_seconds": 0.59,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 0.81,
+            "output_duration_seconds": 0.704,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:03:45+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
