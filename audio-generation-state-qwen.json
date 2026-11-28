@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:40:11+00:00",
+  "updated_at": "2026-11-28T16:41:50+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -54839,6 +54839,206 @@
         }
       ],
       "generated_at": "2026-11-28T16:40:11+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q01.mp3": {
+      "fingerprint": "42d2f72c053888d043fab26f61ddf2eec82078868be72756620017e41963598e",
+      "output": "audio/jlpt/n4/set1-q01.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.63,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "田中さん、授業のあと、いっしょに昼ごはんを食べませんか。",
+          "take": 1,
+          "tts_text": "田中さん、授業のあと、いっしょに昼ごはんを食べませんか。",
+          "synthesis_duration_seconds": 4.95,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.63,
+            "output_duration_seconds": 5.63,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "いいですね。でも、その前に図書館で本を返さなければなりません。",
+          "take": 1,
+          "tts_text": "いいですね。でも、その前に図書館で本を返さなければなりません。",
+          "synthesis_duration_seconds": 5.17,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 5.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.99,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "じゃあ、図書館の前で待っています。",
+          "take": 1,
+          "tts_text": "じゃあ、図書館の前で待っています。",
+          "synthesis_duration_seconds": 2.08,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "はい。返したら、すぐ行きます。",
+          "take": 1,
+          "tts_text": "はい。返したら、すぐ行きます。",
+          "synthesis_duration_seconds": 2.91,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 4.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:41:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q02.mp3": {
+      "fingerprint": "f0e71afcfd648c1809b24f48bc4b7b8d1b2479659529aee18fdeec0adc0f0e63",
+      "output": "audio/jlpt/n4/set1-q02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c",
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c",
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "あしたの旅行ですが、何を持って行けばいいですか。",
+          "take": 1,
+          "tts_text": "あしたの旅行ですが、何を持って行けばいいですか。",
+          "synthesis_duration_seconds": 3.13,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "着替えとタオルを持って来てください。ホテルに歯ブラシはあります。",
+          "take": 1,
+          "tts_text": "着替えとタオルを持って来てください。ホテルに歯ブラシはあります。",
+          "synthesis_duration_seconds": 4.23,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 5.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.32,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "傘も必要ですか。",
+          "take": 1,
+          "tts_text": "傘も必要ですか。",
+          "synthesis_duration_seconds": 1.07,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.32,
+            "output_duration_seconds": 1.32,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.19,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "天気予報では雨が降らないそうですから、いりません。",
+          "take": 1,
+          "tts_text": "天気予報では雨が降らないそうですから、いりません。",
+          "synthesis_duration_seconds": 3.21,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.19,
+            "output_duration_seconds": 4.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:41:50+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
