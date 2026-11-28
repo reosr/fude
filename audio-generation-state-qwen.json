@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:27:42+00:00",
+  "updated_at": "2026-11-28T18:28:40+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -63793,7 +63793,7 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-28T18:06:49+00:00",
+      "generated_at": "2026-11-28T18:27:52+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-04.mp3": {
@@ -63828,7 +63828,7 @@
           "voice_role": "teen_female"
         }
       ],
-      "generated_at": "2026-11-28T18:06:58+00:00",
+      "generated_at": "2026-11-28T18:28:01+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-05.mp3": {
@@ -63899,33 +63899,33 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-11-28T18:07:21+00:00",
+      "generated_at": "2026-11-28T18:28:27+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-02.mp3": {
-      "fingerprint": "00e90919f375f956efe5f637e867d084b3ca23e0b870de79d9eb793f6d750ab0",
+      "fingerprint": "c3cdf04d8197e24e034c7c03f2fb59a78e68ffceb6941ffc27bc7c1ced7eeebe",
       "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-02.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_c"
+        "teen_male": "teen_male_b"
       },
       "voice_ids": [
-        "teen_male_c"
+        "teen_male_b"
       ],
       "segments": [
         {
-          "duration_seconds": 3.294,
+          "duration_seconds": 2.437,
           "sample_rate": 24000,
-          "voice_id": "teen_male_c",
+          "voice_id": "teen_male_b",
           "http_status": 200,
           "input_text": "熱があります。のども痛いです。",
           "take": 1,
           "tts_text": "熱があります。のども痛いです。",
-          "synthesis_duration_seconds": 2.87,
+          "synthesis_duration_seconds": 2.01,
           "audio_processing": {
             "role": "teen_male",
             "speed": 1.12,
-            "input_duration_seconds": 3.71,
-            "output_duration_seconds": 3.294,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.437,
             "filters": [
               "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
@@ -63935,33 +63935,33 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-28T18:07:32+00:00",
+      "generated_at": "2026-11-28T18:28:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-03.mp3": {
-      "fingerprint": "76670002d456e16eef3eb41c265909fa3a4052552843b1a3d32b036931b23c8a",
+      "fingerprint": "58153419ba0d7a10cdaa9932997b4c25a6d78b546e24297c851dc4dac4a69bd2",
       "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-03.mp3",
       "voice_by_role": {
-        "adult_female": "adult_female_a"
+        "adult_female": "adult_female_b"
       },
       "voice_ids": [
-        "adult_female_a"
+        "adult_female_b"
       ],
       "segments": [
         {
-          "duration_seconds": 1.09,
+          "duration_seconds": 1.1,
           "sample_rate": 24000,
-          "voice_id": "adult_female_a",
+          "voice_id": "adult_female_b",
           "http_status": 200,
           "input_text": "いつからですか。",
           "take": 1,
           "tts_text": "いつからですか。",
-          "synthesis_duration_seconds": 0.84,
+          "synthesis_duration_seconds": 0.85,
           "audio_processing": {
             "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 1.09,
-            "output_duration_seconds": 1.09,
+            "input_duration_seconds": 1.1,
+            "output_duration_seconds": 1.1,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -63970,7 +63970,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-11-28T18:07:36+00:00",
+      "generated_at": "2026-11-28T18:28:40+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-05.mp3": {
