@@ -274,7 +274,7 @@ def add_kana(builder: ManifestBuilder) -> None:
                 continue
             # Keep the native script and separate the kana from its example with
             # a Japanese full stop so MioTTS makes a clear, natural pause.
-            spoken = f"{char}。{example}"
+            spoken = f"{char}。"
             builder.add(
                 category="kana",
                 source="data/hira-kata.json + app/belajar/page.tsx",
