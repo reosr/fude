@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:07:43+00:00",
+  "updated_at": "2026-11-28T19:08:49+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -71061,6 +71061,286 @@
         }
       ],
       "generated_at": "2026-11-28T19:07:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-03-01.mp3": {
+      "fingerprint": "b2a7edb40ed3db672d0f8512f5a337e2c2d1d67dd27c4b8790b9d53687db9955",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-03-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.87,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "今度、一緒に映画を見に行きませんか。",
+          "take": 1,
+          "tts_text": "今度、一緒に映画を見に行きませんか。",
+          "synthesis_duration_seconds": 2.56,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:07:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-03-02.mp3": {
+      "fingerprint": "954938f3387c847e96ecdd80daa0293c191f9716fdef28787a72d9df998cba78",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-03-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.07,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "土曜日は空いていますか。",
+          "take": 1,
+          "tts_text": "土曜日は空いていますか。",
+          "synthesis_duration_seconds": 1.81,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 3.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:08:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-03-03.mp3": {
+      "fingerprint": "204596abf46eee9301c7b083265d3984a6b5f3b9259e169aeedfcd90d990afe4",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-03-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "いいですね。ぜひ行きましょう。",
+          "take": 1,
+          "tts_text": "いいですね。ぜひ行きましょう。",
+          "synthesis_duration_seconds": 2.46,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:08:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-03-04.mp3": {
+      "fingerprint": "3e5914145bc59bdca2759e93b1a8633fa824b904457f6166464e15fa5f442223",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-03-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.47,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "その日はちょっと都合が悪いです。",
+          "take": 1,
+          "tts_text": "その日はちょっと都合が悪いです。",
+          "synthesis_duration_seconds": 2.13,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:08:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-03-05.mp3": {
+      "fingerprint": "d63e33b9c1b0e2738a54f7aa5b0bf90b09a5d5bda9708711f0c74828364468eb",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-03-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.27,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "別の日でもいいですか。",
+          "take": 1,
+          "tts_text": "別の日でもいいですか。",
+          "synthesis_duration_seconds": 1.28,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:08:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-03-06.mp3": {
+      "fingerprint": "343d922cc803faa7ffdcb27a1671c96b535568f5b06bc9b3d44bffbe321dfe2f",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-03-06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.99,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "また今度誘ってください。",
+          "take": 1,
+          "tts_text": "また今度誘ってください。",
+          "synthesis_duration_seconds": 1.75,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:08:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-04-01.mp3": {
+      "fingerprint": "f2c3f51d5a7575b9668258452b896a505414c427801be1cf1693f343e18093c0",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-04-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "私はそう思います。",
+          "take": 1,
+          "tts_text": "私はそう思います。",
+          "synthesis_duration_seconds": 1.2,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 2.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:08:42+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-04-02.mp3": {
+      "fingerprint": "2d552317068ee325545556603cd86368fd5713d65a14b8198ffc9dd8e5f975f7",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-04-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.35,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "いい考えだと思います。",
+          "take": 1,
+          "tts_text": "いい考えだと思います。",
+          "synthesis_duration_seconds": 1.41,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.35,
+            "output_duration_seconds": 2.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:08:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
