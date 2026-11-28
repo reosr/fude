@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:58:37+00:00",
+  "updated_at": "2026-11-28T16:59:46+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -57440,6 +57440,181 @@
         }
       ],
       "generated_at": "2026-11-28T16:58:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q10.mp3": {
+      "fingerprint": "34ea9f42808c0196ff0b63eef48c4159164fe0413d87954f98c7cda678463943",
+      "output": "audio/jlpt/n4/set2-q10.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.27,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "店で買った商品に問題があり、店員に交換をお願いしたいです。",
+          "take": 2,
+          "tts_text": "店で買った商品に問題があり、店員に交換をお願いしたいです。",
+          "synthesis_duration_seconds": 3.49,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 4.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:59:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q11.mp3": {
+      "fingerprint": "0422e28f4ae21e05c8ef0836788973f4d215541a4c26790755cd27d75a39e392",
+      "output": "audio/jlpt/n4/set2-q11.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.27,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "友達の家に招待されて、帰る時間になりました。",
+          "take": 1,
+          "tts_text": "友達の家に招待されて、帰る時間になりました。",
+          "synthesis_duration_seconds": 3.35,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 4.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:59:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q12.mp3": {
+      "fingerprint": "572fad8d450eac292736ff9bf23fba778c3fa580be0a1bdec9ce88ef4aba6b33",
+      "output": "audio/jlpt/n4/set2-q12.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "会議で自分の意見を言う前に、相手に話してもいいか聞きたいです。",
+          "take": 1,
+          "tts_text": "会議で自分の意見を言う前に、相手に話してもいいか聞きたいです。",
+          "synthesis_duration_seconds": 4.57,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.39,
+            "output_duration_seconds": 5.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:59:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q13.mp3": {
+      "fingerprint": "e4a6d788689d9cf4001e6564f6a723632543ce59c7dec4cb747ba657d6c421c9",
+      "output": "audio/jlpt/n4/set2-q13.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "この書類、今日中に出さなければなりませんか。",
+          "take": 1,
+          "tts_text": "この書類、今日中に出さなければなりませんか。",
+          "synthesis_duration_seconds": 3.05,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:59:39+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q14.mp3": {
+      "fingerprint": "62d83e6dcc6567e5c671c6d92d47c280087bf5983639f11cb5c6d524c3d1b17a",
+      "output": "audio/jlpt/n4/set2-q14.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "駅までどうやって行けばいいですか。",
+          "take": 1,
+          "tts_text": "駅までどうやって行けばいいですか。",
+          "synthesis_duration_seconds": 2.11,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:59:46+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
