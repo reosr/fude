@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:29:40+00:00",
+  "updated_at": "2026-11-28T15:30:41+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -40682,6 +40682,148 @@
         }
       ],
       "generated_at": "2026-11-28T15:29:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u013.mp3": {
+      "fingerprint": "d756833e3502bc3b9fbf8da5271ba95915cb469bbfa91ba1e718d96a4c4f3fbe",
+      "output": "audio/irodori/irodori-preintermediate-18-u013.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.07,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "次に、アプリ開発の進捗について報告してください。",
+          "take": 1,
+          "tts_text": "次に、アプリ開発の進捗について報告してください。",
+          "synthesis_duration_seconds": 3.77,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 5.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:29:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u014.mp3": {
+      "fingerprint": "e6b75d230bc96ddc8a8a6e49692c66e341efba0c2fadfb1c36e48969c722b991",
+      "output": "audio/irodori/irodori-preintermediate-18-u014.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.224,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "はい。テストは予定どおり進んでいて、主な機能の確認は終わりました。",
+          "take": 1,
+          "tts_text": "はい。テストは予定どおり進んでいて、主な機能の確認は終わりました。",
+          "synthesis_duration_seconds": 4.9,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 5.224,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:30:11+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u015.mp3": {
+      "fingerprint": "4aed1ac0ca5be137176f7b0c76a258d9469b9f30ecd0f67235b89ec041ba87d8",
+      "output": "audio/irodori/irodori-preintermediate-18-u015.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.67,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "納品の締め切りは、来週の金曜日のはずですね。",
+          "take": 1,
+          "tts_text": "納品の締め切りは、来週の金曜日のはずですね。",
+          "synthesis_duration_seconds": 3.76,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.67,
+            "output_duration_seconds": 4.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:30:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u016.mp3": {
+      "fingerprint": "77b64e1e885773084bfac27e9d7971a5e896fc1486aa8e3029723acd6d7ac5ca",
+      "output": "audio/irodori/irodori-preintermediate-18-u016.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.653,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "はい。今のところ、大きな問題はないはずですが、追加の修正が必要になるかもしれません。",
+          "take": 1,
+          "tts_text": "はい。今のところ、大きな問題はないはずですが、追加の修正が必要になるかもしれません。",
+          "synthesis_duration_seconds": 5.63,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 6.35,
+            "output_duration_seconds": 5.653,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:30:41+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
