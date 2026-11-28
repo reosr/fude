@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T14:44:46+00:00",
+  "updated_at": "2026-11-28T14:45:49+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -34442,6 +34442,182 @@
         }
       ],
       "generated_at": "2026-11-28T14:44:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u028.mp3": {
+      "fingerprint": "02a8fba64c63342eb12df1897abeb46cfcc03207a6d7657d892b4174663be20c",
+      "output": "audio/irodori/irodori-preintermediate-12-u028.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.67,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "病院で診てもらった？",
+          "take": 1,
+          "tts_text": "病院で診てもらった？",
+          "synthesis_duration_seconds": 1.17,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T14:44:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u029.mp3": {
+      "fingerprint": "94f7ba2e61247e72bb51694ab09887bc11defa2d4c4789b5e5b7351469d35bc0",
+      "output": "audio/irodori/irodori-preintermediate-12-u029.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.081,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "うん。大きな問題はなかったけど、しばらく休むことになったよ。これからは階段で気をつけるつもり。",
+          "take": 1,
+          "tts_text": "うん。大きな問題はなかったけど、しばらく休むことになったよ。これからは階段で気をつけるつもり。",
+          "synthesis_duration_seconds": 7.09,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 7.95,
+            "output_duration_seconds": 7.081,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T14:45:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u030.mp3": {
+      "fingerprint": "106631c90e4c5bbda61cb2a5efd2c6492385671a2c2bc63d819876fc61e454ce",
+      "output": "audio/irodori/irodori-preintermediate-12-u030.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.87,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "先週、大雨が降ったとき、大丈夫だった？",
+          "take": 1,
+          "tts_text": "先週、大雨が降ったとき、大丈夫だった？",
+          "synthesis_duration_seconds": 2.99,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T14:45:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u031.mp3": {
+      "fingerprint": "8fce1f53e9d089dbbb60bd2298db5d2204ec376aa10a1dbd34d1843e3e83f252",
+      "output": "audio/irodori/irodori-preintermediate-12-u031.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "うん。大雨警報が出て、大家さんが心配して部屋に来てくれたんだ。",
+          "take": 1,
+          "tts_text": "うん。大雨警報が出て、大家さんが心配して部屋に来てくれたんだ。",
+          "synthesis_duration_seconds": 5.04,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.79,
+            "output_duration_seconds": 5.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T14:45:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u032.mp3": {
+      "fingerprint": "e155e5f7aff924c2821e8a8aa79bcf1783cf78f8c03185c3c229353219db3186",
+      "output": "audio/irodori/irodori-preintermediate-12-u032.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.35,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "そのあと、どうしたの？",
+          "take": 1,
+          "tts_text": "そのあと、どうしたの？",
+          "synthesis_duration_seconds": 1.74,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.35,
+            "output_duration_seconds": 2.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T14:45:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
