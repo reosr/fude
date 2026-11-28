@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:41:27+00:00",
+  "updated_at": "2026-11-28T17:45:18+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -61434,6 +61434,76 @@
         }
       ],
       "generated_at": "2026-11-28T17:41:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/れ.mp3": {
+      "fingerprint": "daae4d22ed2d0f1b5e7da47d8ae60bc0dd31b1c19da954e6762da37f1d84d24c",
+      "output": "audio/kana/れ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.44,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "れ。れもん",
+          "take": 2,
+          "tts_text": "れ。れもん。",
+          "synthesis_duration_seconds": 1.21,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.44,
+            "output_duration_seconds": 1.44,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:45:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ろ.mp3": {
+      "fingerprint": "954c7be8e47f0a342f3b011ae628799d6463c8fb2610b6ebbba18a7cceb5f3fa",
+      "output": "audio/kana/ろ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.67,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ろ。ろうそく",
+          "take": 1,
+          "tts_text": "ろ。ろうそく。",
+          "synthesis_duration_seconds": 1.48,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.67,
+            "output_duration_seconds": 1.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:45:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
