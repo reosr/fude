@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:45:50+00:00",
+  "updated_at": "2026-11-28T15:45:58+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -43785,6 +43785,79 @@
         }
       ],
       "generated_at": "2026-11-28T15:45:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a03-l03.mp3": {
+      "fingerprint": "5f4acf32232e414412681e4d661f307a277e03c53878d47a97bdd43364a66117",
+      "output": "audio/irodori/irodori-starter-04-a03-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c",
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.77,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "こちらは？",
+          "take": 1,
+          "tts_text": "こちらは？",
+          "synthesis_duration_seconds": 0.54,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.77,
+            "output_duration_seconds": 0.77,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:45:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a03-l04.mp3": {
+      "fingerprint": "b44297735fd4e26d36063d0028eae3b698bb1ccfc770fb237cfc86b781737190",
+      "output": "audio/irodori/irodori-starter-04-a03-l04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c",
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.024,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "姉の子どもです。",
+          "take": 1,
+          "tts_text": "姉の子どもです。",
+          "synthesis_duration_seconds": 0.9,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 1.18,
+            "output_duration_seconds": 1.024,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:45:58+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
