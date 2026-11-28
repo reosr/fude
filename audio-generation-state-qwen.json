@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:48:28+00:00",
+  "updated_at": "2026-11-28T17:49:24+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -61644,6 +61644,76 @@
         }
       ],
       "generated_at": "2026-11-28T17:48:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ク.mp3": {
+      "fingerprint": "c32542a7807eb492ca057314e4128e50a0e5448f3b8c5eff140cce587f011701",
+      "output": "audio/kana/ク.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.5,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ク。クラス",
+          "take": 1,
+          "tts_text": "ク。クラス。",
+          "synthesis_duration_seconds": 1.28,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.5,
+            "output_duration_seconds": 1.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:49:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ケ.mp3": {
+      "fingerprint": "76f7a66505f431ae9554d5fa37c990e5f9f6b2d74cccc585ead5f2b6726e7ef0",
+      "output": "audio/kana/ケ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.08,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ケ。ケーキ",
+          "take": 1,
+          "tts_text": "ケ。ケーキ。",
+          "synthesis_duration_seconds": 0.91,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.08,
+            "output_duration_seconds": 1.08,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:49:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
