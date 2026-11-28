@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:58:45+00:00",
+  "updated_at": "2026-11-28T18:59:10+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -69591,6 +69591,111 @@
         }
       ],
       "generated_at": "2026-11-28T18:58:45+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-04-02.mp3": {
+      "fingerprint": "fb67f7ee7ba64c219ff6c9e5f89fe520fdf4b8a4b5abbeda84664b29177d2e38",
+      "output": "audio/praktis/hotel-akomodasi-phrase-04-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "領収書をいただけますか。",
+          "take": 1,
+          "tts_text": "領収書をいただけますか。",
+          "synthesis_duration_seconds": 1.44,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:58:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-04-03.mp3": {
+      "fingerprint": "f082055042a3727ddf800e4fc7ec9e208c56b79844cb1b7a85f2ec618673c96e",
+      "output": "audio/praktis/hotel-akomodasi-phrase-04-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.27,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "別々に払えますか。",
+          "take": 1,
+          "tts_text": "別々に払えますか。",
+          "synthesis_duration_seconds": 1.34,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:59:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-04-04.mp3": {
+      "fingerprint": "0c8b41a4a64d8d843ba9a153f27228202de3df3fb21306fd858c9b6bab4d1b61",
+      "output": "audio/praktis/hotel-akomodasi-phrase-04-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "タクシーを呼んでいただけますか。",
+          "take": 1,
+          "tts_text": "タクシーを呼んでいただけますか。",
+          "synthesis_duration_seconds": 1.81,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:59:10+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
