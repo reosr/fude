@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:14:34+00:00",
+  "updated_at": "2026-11-28T15:15:40+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -38710,6 +38710,146 @@
         }
       ],
       "generated_at": "2026-11-28T15:14:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-16-u014.mp3": {
+      "fingerprint": "db00fdf04c0829fed054822603810fb9a079fa3554057601571e496581f77de0",
+      "output": "audio/irodori/irodori-preintermediate-16-u014.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "今週末に宿泊するユイと申します。夕食について、お電話しました。",
+          "take": 1,
+          "tts_text": "今週末に宿泊するユイと申します。夕食について、お電話しました。",
+          "synthesis_duration_seconds": 5.14,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.95,
+            "output_duration_seconds": 5.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:14:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-16-u015.mp3": {
+      "fingerprint": "70b0b3c841bdf2448e0628bf4025f582b826e7e488dcef9a916d3711ccd3bbe2",
+      "output": "audio/irodori/irodori-preintermediate-16-u015.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "ご連絡ありがとうございます。ご予約を確認いたします。",
+          "take": 1,
+          "tts_text": "ご連絡ありがとうございます。ご予約を確認いたします。",
+          "synthesis_duration_seconds": 3.97,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 4.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:15:05+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-16-u016.mp3": {
+      "fingerprint": "b630bd95adc7fb478103c61779d9ba8f1a1eba35768425a3b0701126437dcb82",
+      "output": "audio/irodori/irodori-preintermediate-16-u016.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.35,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "一緒に行く家族が刺身が苦手なんです。別の料理に変更していただけませんか。",
+          "take": 1,
+          "tts_text": "一緒に行く家族が刺身が苦手なんです。別の料理に変更していただけませんか。",
+          "synthesis_duration_seconds": 5.33,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.35,
+            "output_duration_seconds": 6.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:15:23+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-16-u017.mp3": {
+      "fingerprint": "f1ed083a9f3a492794930e3393efee5a67c359160b01be9f06356fc692889486",
+      "output": "audio/irodori/irodori-preintermediate-16-u017.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.47,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "かしこまりました。魚の焼き物か、野菜の料理に変更できます。",
+          "take": 1,
+          "tts_text": "かしこまりました。魚の焼き物か、野菜の料理に変更できます。",
+          "synthesis_duration_seconds": 4.42,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.47,
+            "output_duration_seconds": 5.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:15:40+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
