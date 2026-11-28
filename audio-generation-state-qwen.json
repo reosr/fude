@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:30:50+00:00",
+  "updated_at": "2026-11-28T16:31:38+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -52883,6 +52883,261 @@
         }
       ],
       "generated_at": "2026-11-28T16:30:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a04-l01.mp3": {
+      "fingerprint": "5c77645979a8e1dc21c17ef6a69e90c2920b7530663afacb89ecff82ba09fc18",
+      "output": "audio/irodori/irodori-starter-16-a04-l01.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.11,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "こちら、温めますか？",
+          "take": 1,
+          "tts_text": "こちら、温めますか？",
+          "synthesis_duration_seconds": 1.59,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.11,
+            "output_duration_seconds": 2.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:30:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a04-l02.mp3": {
+      "fingerprint": "d0c38612279780bfd8b3bf56100b36f41d18c66c7f48faaa35c688a35b374e56",
+      "output": "audio/irodori/irodori-starter-16-a04-l02.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.579,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "はい、お願いします。",
+          "take": 1,
+          "tts_text": "はい、お願いします。",
+          "synthesis_duration_seconds": 1.06,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 1.79,
+            "output_duration_seconds": 1.579,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:31:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a04-l03.mp3": {
+      "fingerprint": "943b184b5e2374ed9c402ad75c6ae064fd03af688fca26e16b758c996f1893c3",
+      "output": "audio/irodori/irodori-starter-16-a04-l03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "おはしは、おつけしますか？",
+          "take": 1,
+          "tts_text": "おはしは、おつけしますか？",
+          "synthesis_duration_seconds": 1.85,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:31:07+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a04-l04.mp3": {
+      "fingerprint": "cd94b7c5dcbc7d5053758fd860abec0dde43cf6634b8517934ab289e4f2a65d2",
+      "output": "audio/irodori/irodori-starter-16-a04-l04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.437,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "はい。1膳お願いします。",
+          "take": 1,
+          "tts_text": "はい。1膳お願いします。",
+          "synthesis_duration_seconds": 2.06,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.437,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:31:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a04-l05.mp3": {
+      "fingerprint": "d5e9bf83a256c11c946f4974058f9120eccb0ff3b0faad2a6b26808cfeab9a3b",
+      "output": "audio/irodori/irodori-starter-16-a04-l05.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "袋は、どうしますか？",
+          "take": 1,
+          "tts_text": "袋は、どうしますか？",
+          "synthesis_duration_seconds": 1.56,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:31:22+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a04-l06.mp3": {
+      "fingerprint": "bc1dc83519e9dd1e9c6a86dc5f73d9a122bb6fccf9df6c887422223457e68927",
+      "output": "audio/irodori/irodori-starter-16-a04-l06.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.509,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "だいじょうぶです。カードでお願いします。",
+          "take": 1,
+          "tts_text": "だいじょうぶです。カードでお願いします。",
+          "synthesis_duration_seconds": 2.1,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.509,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:31:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a05-l01.mp3": {
+      "fingerprint": "a7ce2c992c4739a4ef7ce5b30df1bbf3de4d149fc67ef28f56d92b59b7e50a3a",
+      "output": "audio/irodori/irodori-starter-16-a05-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.99,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "このシャツ、安くなっていますね。",
+          "take": 1,
+          "tts_text": "このシャツ、安くなっていますね。",
+          "synthesis_duration_seconds": 1.93,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:31:38+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
