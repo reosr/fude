@@ -376,6 +376,13 @@ def conversation_group_key(item: dict[str, Any], line_suffix_regex: str = r"[-_]
     same voice assignment. Other files remain their own conversation.
     """
     output = str(item.get("output") or "").replace("\\", "/").strip("/")
+    category = item.get("category")
+    # Stories: every sentence from the same story file is one conversation.
+    if category == "stories" and item.get("source"):
+        return "story:" + str(item["source"]).replace("\\", "/")
+    # Practical dialogues: <name>-dialogue-DD-LL.mp3, drop the line number.
+    if category == "practical-dialogue" and output:
+        return re.sub(r"-\d+\.mp3$", "", output, flags=re.IGNORECASE)
     if output:
         path = Path(output)
         parent = path.parent.as_posix()
@@ -424,6 +431,10 @@ def load_or_create_voice_assignments(
     items_by_group: dict[str, list[str]] = {}
     item_to_group: dict[str, str] = {}
 
+    # Different speakers sharing a role get their own slot, so their voices differ.
+    first_speaker: dict[tuple[str, str], str] = {}
+    slots_by_item: dict[str, dict[str, str]] = {}
+
     for index, item in enumerate(manifest.get("items", []), start=1):
         item_id = str(item.get("id") or item.get("output") or f"item-{index}")
         if item_id in item_to_group:
@@ -444,8 +455,12 @@ def load_or_create_voice_assignments(
                     f"No Qwen voice pool configured for role {role!r} "
                     f"in manifest item {item_id!r} (conversation {group_key!r})"
                 )
-            if role not in roles_by_group[group_key]:
-                roles_by_group[group_key].append(role)
+            speaker = str(part.get("speaker") or item.get("speaker") or "")
+            first = first_speaker.setdefault((group_key, role), speaker)
+            slot = role if speaker == first else f"{role}#{speaker}"
+            slots_by_item.setdefault(item_id, {})[role] = slot
+            if slot not in roles_by_group[group_key]:
+                roles_by_group[group_key].append(slot)
 
     rng = random.SystemRandom()
     group_assignments: dict[str, dict[str, str]] = {}
@@ -458,22 +473,30 @@ def load_or_create_voice_assignments(
             old_group = {}
 
         current: dict[str, str] = {}
-        for role in roles_by_group[group_key]:
+        for slot in roles_by_group[group_key]:
+            role = slot.split("#", 1)[0]
             options = pools[role]
-            previous = last_by_role.get(role)
-            selected = old_group.get(role)
-            if selected not in options or selected == previous:
-                candidates = [voice_id for voice_id in options if voice_id != previous]
+            taken = {v for k, v in current.items() if k.split("#", 1)[0] == role}
+            # The first speaker avoids the previous conversation's voice;
+            # later speakers avoid voices already used in this conversation.
+            avoid = taken if taken else {last_by_role.get(role)}
+            selected = old_group.get(slot)
+            if selected not in options or selected in avoid:
+                candidates = [v for v in options if v not in avoid] or options
                 selected = rng.choice(candidates)
-                if role in old_group:
+                if slot in old_group:
                     reassigned += 1
-            current[role] = selected
-            last_by_role[role] = selected
+            current[slot] = selected
+            if slot == role:
+                last_by_role[role] = selected
         group_assignments[group_key] = current
 
     item_assignments: dict[str, dict[str, str]] = {}
     for item_id, group_key in item_to_group.items():
-        item_assignments[item_id] = dict(group_assignments[group_key])
+        item_assignments[item_id] = {
+            role: group_assignments[group_key][slot]
+            for role, slot in slots_by_item.get(item_id, {}).items()
+        }
 
     payload = {
         "schema_version": 2,
@@ -666,6 +689,10 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
     expected = 0.1 + SEC_PER_MORA * mora_count(spoken) + 0.25 * pauses
     allowed_gap = MAX_INTERNAL_GAP + 0.4 * pauses + 0.12 * sum(1 for ch in spoken if ch in "っッ")
 
+    if pauses and not is_long:
+        # "kana、word" items: a pause at the comma is natural.
+        allowed_gap = max(allowed_gap, 1.3)
+
     rejects: list[str] = []
     for take in range(1, takes + 1):
         config["_seed_offset"] = take - 1
@@ -681,9 +708,15 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
             wav_data = cut_at_long_gap(wav_data)
         stats = analyze_wav(wav_data)
         similarity = None
+        spoken_seconds = 0.0
+        if stats is not None:
+            spoken_seconds = stats["speech_seconds"]
+            if pauses and not is_long:
+                # Do not count a long comma pause as extra speech.
+                spoken_seconds -= max(0.0, stats["max_gap_seconds"] - 0.25)
         if stats is None:
             reason = "silent audio"
-        elif stats["speech_seconds"] > (
+        elif spoken_seconds > (
             expected * 1.8 + 0.5 if is_long else expected * MAX_RATIO + 0.15
         ):
             reason = "too long (repeat/ramble?)"
