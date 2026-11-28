@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:29:16+00:00",
+  "updated_at": "2026-11-28T17:30:49+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -61084,6 +61084,76 @@
         }
       ],
       "generated_at": "2026-11-28T17:29:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ふ.mp3": {
+      "fingerprint": "5faa3c2a6ad597a989a83b84addda08bf34f2fae7e0aadf8a1ea0d9ab53e6c4d",
+      "output": "audio/kana/ふ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.0,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ふ。ふね",
+          "take": 1,
+          "tts_text": "ふ。ふね。",
+          "synthesis_duration_seconds": 0.78,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.0,
+            "output_duration_seconds": 1.0,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:30:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/へ.mp3": {
+      "fingerprint": "5ebf457d4e2f5f11044837801e6423b35c9c79f9b45ba16f99dc6a6d6fad97fb",
+      "output": "audio/kana/へ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.28,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "へ。へや",
+          "take": 3,
+          "tts_text": "へ。へや。",
+          "synthesis_duration_seconds": 1.02,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.28,
+            "output_duration_seconds": 1.28,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:30:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
