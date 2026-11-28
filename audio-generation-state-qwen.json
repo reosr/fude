@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:57:47+00:00",
+  "updated_at": "2026-11-28T18:58:45+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -69346,6 +69346,251 @@
         }
       ],
       "generated_at": "2026-11-28T18:57:47+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-03-01.mp3": {
+      "fingerprint": "f7e2ad37813a4541709fb70126879af488d4932d841d153bc789126625cc40f2",
+      "output": "audio/praktis/hotel-akomodasi-phrase-03-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.51,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "エアコンが動きません。",
+          "take": 1,
+          "tts_text": "エアコンが動きません。",
+          "synthesis_duration_seconds": 1.33,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.51,
+            "output_duration_seconds": 2.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:57:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-03-02.mp3": {
+      "fingerprint": "77207a550ad090c2c20d6cf6d44b65f179f514ace5753c292198ad1963ddcd40",
+      "output": "audio/praktis/hotel-akomodasi-phrase-03-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "シャワーのお湯が出ません。",
+          "take": 1,
+          "tts_text": "シャワーのお湯が出ません。",
+          "synthesis_duration_seconds": 1.34,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:58:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-03-03.mp3": {
+      "fingerprint": "96baf251728417bad0e46f0ab79090eb1a59bd93c7759f3d4237575b9dd1970b",
+      "output": "audio/praktis/hotel-akomodasi-phrase-03-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "隣の部屋が少しうるさいです。",
+          "take": 1,
+          "tts_text": "隣の部屋が少しうるさいです。",
+          "synthesis_duration_seconds": 2.02,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:58:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-03-04.mp3": {
+      "fingerprint": "f1279f8f92b0de58fc2702785e5030e6e75d344835951070aa2a2887908acbd8",
+      "output": "audio/praktis/hotel-akomodasi-phrase-03-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "部屋を変えていただけますか。",
+          "take": 1,
+          "tts_text": "部屋を変えていただけますか。",
+          "synthesis_duration_seconds": 2.52,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:58:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-03-05.mp3": {
+      "fingerprint": "2d7fe475daa5d925310896eb5a747b8069ffec0ff30a7ac66820fddec684290b",
+      "output": "audio/praktis/hotel-akomodasi-phrase-03-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "部屋の鍵をなくしてしまいました。",
+          "take": 1,
+          "tts_text": "部屋の鍵をなくしてしまいました。",
+          "synthesis_duration_seconds": 1.94,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:58:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-03-06.mp3": {
+      "fingerprint": "d5dab6b52729a8e86931861385ec205a07e9f330ca4a7ccb5c2d639085e3beb5",
+      "output": "audio/praktis/hotel-akomodasi-phrase-03-06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "すぐに確認いたします。",
+          "take": 1,
+          "tts_text": "すぐに確認いたします。",
+          "synthesis_duration_seconds": 1.57,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:58:38+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-04-01.mp3": {
+      "fingerprint": "115d0b859b53117a149a92cf3979241480d5aa0281b930660a65945a9c1050cd",
+      "output": "audio/praktis/hotel-akomodasi-phrase-04-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "チェックアウトをお願いします。",
+          "take": 1,
+          "tts_text": "チェックアウトをお願いします。",
+          "synthesis_duration_seconds": 1.6,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:58:45+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
