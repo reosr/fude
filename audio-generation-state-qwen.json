@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:17:29+00:00",
+  "updated_at": "2026-11-28T17:18:47+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -60156,6 +60156,269 @@
         }
       ],
       "generated_at": "2026-11-28T17:17:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set2-q05.mp3": {
+      "fingerprint": "dec6210e1eb679f09413a0529c79cbf98a719a0ae445a10e4afe4c5abb8de66a",
+      "output": "audio/jlpt/n5/set2-q05.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "このりんごは一つ百円です。",
+          "take": 1,
+          "tts_text": "このりんごは一つ百円です。",
+          "synthesis_duration_seconds": 1.79,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "では、三つください。",
+          "take": 1,
+          "tts_text": "では、三つください。",
+          "synthesis_duration_seconds": 1.55,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "はい、三百円です。",
+          "take": 1,
+          "tts_text": "はい、三百円です。",
+          "synthesis_duration_seconds": 1.55,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:17:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set2-q06.mp3": {
+      "fingerprint": "bb0244b45a0af06bd3fb65701ac5eccbc6aba6e0f07a9cfcca8e18f4befb22c0",
+      "output": "audio/jlpt/n5/set2-q06.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a",
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c",
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.27,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "日曜日の天気はどうですか。",
+          "take": 1,
+          "tts_text": "日曜日の天気はどうですか。",
+          "synthesis_duration_seconds": 1.56,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "午前は雨ですが、午後は晴れます。",
+          "take": 1,
+          "tts_text": "午前は雨ですが、午後は晴れます。",
+          "synthesis_duration_seconds": 2.39,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.47,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "じゃあ、午後に公園へ行きましょう。",
+          "take": 1,
+          "tts_text": "じゃあ、午後に公園へ行きましょう。",
+          "synthesis_duration_seconds": 2.36,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:18:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set2-q07.mp3": {
+      "fingerprint": "fc6c8b6c04769c08a2565ebb35a162492e758e11543e265f2e2891063d1e1f94",
+      "output": "audio/jlpt/n5/set2-q07.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "友達の家に着きました。友達のお母さんが出てきました。",
+          "take": 1,
+          "tts_text": "友達の家に着きました。友達のお母さんが出てきました。",
+          "synthesis_duration_seconds": 3.97,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 5.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:18:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set2-q08.mp3": {
+      "fingerprint": "bd5691f38d0d9a2b9b7f5686a8ba3a165f2645a261d07da0fe46636e5c91d3c0",
+      "output": "audio/jlpt/n5/set2-q08.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "先生に、もう一度ゆっくり話してほしいです。",
+          "take": 1,
+          "tts_text": "先生に、もう一度ゆっくり話してほしいです。",
+          "synthesis_duration_seconds": 2.68,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:18:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set2-q09.mp3": {
+      "fingerprint": "b5348e79e88afe81e462b1f389648842665b3c59ea09e48a9dcd424233c8e8e5",
+      "output": "audio/jlpt/n5/set2-q09.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "友達がプレゼントをくれました。",
+          "take": 1,
+          "tts_text": "友達がプレゼントをくれました。",
+          "synthesis_duration_seconds": 1.84,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:18:47+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
