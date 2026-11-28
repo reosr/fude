@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:00:45+00:00",
+  "updated_at": "2026-11-28T17:01:43+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -57764,6 +57764,143 @@
         }
       ],
       "generated_at": "2026-11-28T17:00:45+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q18.mp3": {
+      "fingerprint": "772e8000e1f54e5c87aed557d790c42b7568126a969d185e350f16724b29e1fc",
+      "output": "audio/jlpt/n4/set2-q18.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "明日の旅行ですが、駅に何時に集まりますか。",
+          "take": 1,
+          "tts_text": "明日の旅行ですが、駅に何時に集まりますか。",
+          "synthesis_duration_seconds": 3.71,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.91,
+            "output_duration_seconds": 4.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "電車は九時に出ますから、八時半に来てください。",
+          "take": 1,
+          "tts_text": "電車は九時に出ますから、八時半に来てください。",
+          "synthesis_duration_seconds": 3.14,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 4.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "わかりました。切符は先に買っておきます。",
+          "take": 1,
+          "tts_text": "わかりました。切符は先に買っておきます。",
+          "synthesis_duration_seconds": 2.57,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:01:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q19.mp3": {
+      "fingerprint": "0151dac3437476e9514b6181ad35df453a42ca20c0aa19d1574cb5a77863177c",
+      "output": "audio/jlpt/n4/set2-q19.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c",
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_female_c",
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "この店のセールはいつまでですか。",
+          "take": 1,
+          "tts_text": "この店のセールはいつまでですか。",
+          "synthesis_duration_seconds": 2.03,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "金曜日までです。土曜日からは普通の値段に戻ります。",
+          "take": 1,
+          "tts_text": "金曜日までです。土曜日からは普通の値段に戻ります。",
+          "synthesis_duration_seconds": 4.51,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.31,
+            "output_duration_seconds": 5.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:01:43+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
