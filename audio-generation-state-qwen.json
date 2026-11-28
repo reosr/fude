@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:21:43+00:00",
+  "updated_at": "2026-11-28T15:22:45+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -39731,6 +39731,146 @@
         }
       ],
       "generated_at": "2026-11-28T15:21:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-17-u012.mp3": {
+      "fingerprint": "77fae3b5dda5846c6ff01975a57b08a1bf2d3267a8d1a833b797e56be49ae900",
+      "output": "audio/irodori/irodori-preintermediate-17-u012.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "はい。指定された制服を着用することになっています。制服はいつも清潔にしておいてください。",
+          "take": 1,
+          "tts_text": "はい。指定された制服を着用することになっています。制服はいつも清潔にしておいてください。",
+          "synthesis_duration_seconds": 6.46,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 7.23,
+            "output_duration_seconds": 7.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:22:05+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-17-u013.mp3": {
+      "fingerprint": "48d82626f2dcd2e8a1642e6226ef4152fe37653a3e69ec2393fa49e357a39d3c",
+      "output": "audio/irodori/irodori-preintermediate-17-u013.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "髪が長い場合は、どうすればいいですか。",
+          "take": 1,
+          "tts_text": "髪が長い場合は、どうすればいいですか。",
+          "synthesis_duration_seconds": 2.87,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:22:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-17-u014.mp3": {
+      "fingerprint": "5065933e826e5c6fb355b438e8b579bff72b915b6e6d37a33a639193d823c102",
+      "output": "audio/irodori/irodori-preintermediate-17-u014.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.07,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "仕事中は、髪を結ぶこと。爪は短く切って、アクセサリーは外してください。",
+          "take": 1,
+          "tts_text": "仕事中は、髪を結ぶこと。爪は短く切って、アクセサリーは外してください。",
+          "synthesis_duration_seconds": 6.3,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 7.07,
+            "output_duration_seconds": 7.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:22:38+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-17-u015.mp3": {
+      "fingerprint": "31b6f5788013cbc5b411111258bec9daa6477d8345c740da0156ec2a713086cb",
+      "output": "audio/irodori/irodori-preintermediate-17-u015.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.75,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "香水を使ってもいいですか。",
+          "take": 1,
+          "tts_text": "香水を使ってもいいですか。",
+          "synthesis_duration_seconds": 1.89,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:22:45+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
