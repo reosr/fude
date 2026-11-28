@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:41:50+00:00",
+  "updated_at": "2026-11-28T16:42:35+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -55039,6 +55039,106 @@
         }
       ],
       "generated_at": "2026-11-28T16:41:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q03.mp3": {
+      "fingerprint": "377fdfdce8fb4d102c27bde12e82bcb2929f2f990ab521b26b499b5c906b3a12",
+      "output": "audio/jlpt/n4/set1-q03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a",
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_female_a",
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.11,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "すみません。駅までのバスは何時に出ますか。",
+          "take": 1,
+          "tts_text": "すみません。駅までのバスは何時に出ますか。",
+          "synthesis_duration_seconds": 3.2,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 4.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 6.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "次のバスは三時十五分です。今は三時ですから、あと十五分ですね。",
+          "take": 1,
+          "tts_text": "次のバスは三時十五分です。今は三時ですから、あと十五分ですね。",
+          "synthesis_duration_seconds": 5.94,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 6.75,
+            "output_duration_seconds": 6.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "ありがとうございます。バス乗り場はどこですか。",
+          "take": 1,
+          "tts_text": "ありがとうございます。バス乗り場はどこですか。",
+          "synthesis_duration_seconds": 2.93,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "あの建物の前です。",
+          "take": 1,
+          "tts_text": "あの建物の前です。",
+          "synthesis_duration_seconds": 1.08,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.79,
+            "output_duration_seconds": 1.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:42:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
