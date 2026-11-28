@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:59:46+00:00",
+  "updated_at": "2026-11-28T17:00:45+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -57615,6 +57615,155 @@
         }
       ],
       "generated_at": "2026-11-28T16:59:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q15.mp3": {
+      "fingerprint": "c5973f916f6fbd5f70bd690982bc66d8e8694d9ddb014cf99418622856b4c629",
+      "output": "audio/jlpt/n4/set2-q15.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.67,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "すみません、もう少しゆっくり話していただけませんか。",
+          "take": 1,
+          "tts_text": "すみません、もう少しゆっくり話していただけませんか。",
+          "synthesis_duration_seconds": 3.52,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.67,
+            "output_duration_seconds": 4.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:00:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q16.mp3": {
+      "fingerprint": "87fc838c56598fbafbfdd9c09c098d7c88f66b84de91605276d473b3bed32462",
+      "output": "audio/jlpt/n4/set2-q16.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "週末、何か予定がありますか。",
+          "take": 1,
+          "tts_text": "週末、何か予定がありますか。",
+          "synthesis_duration_seconds": 2.35,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 4.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:00:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q17.mp3": {
+      "fingerprint": "03ac33f9e0d9f24467461bfcb59fb81e6d4c4912630179749a35bd4a7c305ef2",
+      "output": "audio/jlpt/n4/set2-q17.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_female_a",
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "会議の前に、コピーを三十枚お願いします。",
+          "take": 1,
+          "tts_text": "会議の前に、コピーを三十枚お願いします。",
+          "synthesis_duration_seconds": 3.11,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。白い紙でいいですか。",
+          "take": 1,
+          "tts_text": "わかりました。白い紙でいいですか。",
+          "synthesis_duration_seconds": 2.74,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.11,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "はい。それから、資料を受付に持って行ってください。",
+          "take": 1,
+          "tts_text": "はい。それから、資料を受付に持って行ってください。",
+          "synthesis_duration_seconds": 3.31,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 4.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:00:45+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
