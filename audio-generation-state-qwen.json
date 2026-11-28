@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:06:37+00:00",
+  "updated_at": "2026-11-28T15:07:44+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -37584,6 +37584,146 @@
         }
       ],
       "generated_at": "2026-11-28T15:06:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u012.mp3": {
+      "fingerprint": "f896ab316b256017830132e2693a4fa7eecc155b513faeb9f6c79725c5d0bd3e",
+      "output": "audio/irodori/irodori-preintermediate-15-u012.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 10.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "見晴らしのいい場所から景色を楽しむのがいいと思います。火山に近づかず、現地の案内や立入禁止の表示を守ってくださいね。",
+          "take": 1,
+          "tts_text": "見晴らしのいい場所から景色を楽しむのがいいと思います。火山に近づかず、現地の案内や立入禁止の表示を守ってくださいね。",
+          "synthesis_duration_seconds": 9.66,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 10.51,
+            "output_duration_seconds": 10.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:07:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u013.mp3": {
+      "fingerprint": "bbba190670436f0cbb303b317641aeb063dfe56683c0a5b30ba82a7cf503f1d1",
+      "output": "audio/irodori/irodori-preintermediate-15-u013.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "春に旅行するなら、どこがおすすめですか。",
+          "take": 1,
+          "tts_text": "春に旅行するなら、どこがおすすめですか。",
+          "synthesis_duration_seconds": 2.88,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:07:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u014.mp3": {
+      "fingerprint": "cfd11351dab378c6cb953e1da1857bddd57ff6c45eeb4ea2c8e77c6380f4dbe2",
+      "output": "audio/irodori/irodori-preintermediate-15-u014.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "花が好きなら、季節の花が見られる公園はどうですか。",
+          "take": 1,
+          "tts_text": "花が好きなら、季節の花が見られる公園はどうですか。",
+          "synthesis_duration_seconds": 3.97,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.91,
+            "output_duration_seconds": 4.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:07:32+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u015.mp3": {
+      "fingerprint": "327a7d3baa531d9bd3e5cd713775bb11ff3951f7626850e09317b22302ac724d",
+      "output": "audio/irodori/irodori-preintermediate-15-u015.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.27,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "いいですね。いつごろ行くと、いちばんきれいですか。",
+          "take": 1,
+          "tts_text": "いいですね。いつごろ行くと、いちばんきれいですか。",
+          "synthesis_duration_seconds": 3.3,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 4.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:07:44+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
