@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:55:34+00:00",
+  "updated_at": "2026-11-28T18:56:49+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -69031,6 +69031,76 @@
         }
       ],
       "generated_at": "2026-11-28T18:55:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-01-03.mp3": {
+      "fingerprint": "76bc86ba3840c580f6441d8cc7e9a5d5bf808d688c55e13402509dd383a32865",
+      "output": "audio/praktis/hotel-akomodasi-phrase-01-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "予約していません。",
+          "take": 1,
+          "tts_text": "予約していません。",
+          "synthesis_duration_seconds": 1.19,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 2.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:56:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-01-04.mp3": {
+      "fingerprint": "4da8cbd8ba316cf85ca5e77b28dfa112c4127ac670bcbec61128d8c199d5fe7f",
+      "output": "audio/praktis/hotel-akomodasi-phrase-01-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.99,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ご予約のお名前をお願いします。",
+          "take": 1,
+          "tts_text": "ご予約のお名前をお願いします。",
+          "synthesis_duration_seconds": 1.97,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:56:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
