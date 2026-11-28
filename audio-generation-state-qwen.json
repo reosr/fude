@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:46:05+00:00",
+  "updated_at": "2026-11-28T16:46:55+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -55660,6 +55660,85 @@
         }
       ],
       "generated_at": "2026-11-28T16:46:05+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q09.mp3": {
+      "fingerprint": "5f2e0bdd3476c7370495331a018f169b68a4525f5fd7b65897c73d8d4a701266",
+      "output": "audio/jlpt/n4/set1-q09.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 9.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "新しい日本語のクラスは、来週の火曜日から始まります。授業は毎週火曜日と木曜日の午後六時からです。",
+          "take": 1,
+          "tts_text": "新しい日本語のクラスは、来週の火曜日から始まります。授業は毎週火曜日と木曜日の午後六時からです。",
+          "synthesis_duration_seconds": 8.52,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 9.31,
+            "output_duration_seconds": 9.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "教室は前と同じですか。",
+          "take": 2,
+          "tts_text": "教室は前と同じですか。",
+          "synthesis_duration_seconds": 1.94,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "いいえ、今度は二階の三番教室です。",
+          "take": 1,
+          "tts_text": "いいえ、今度は二階の三番教室です。",
+          "synthesis_duration_seconds": 2.69,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:46:55+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
