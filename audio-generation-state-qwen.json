@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:32:55+00:00",
+  "updated_at": "2026-11-28T17:34:06+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -61189,6 +61189,41 @@
         }
       ],
       "generated_at": "2026-11-28T17:32:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/み.mp3": {
+      "fingerprint": "336d43f0ebb59eff64767e21aae6284ba550bb7521c35ffa6baa34ae00de95ce",
+      "output": "audio/kana/み.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.42,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "み。みず",
+          "take": 2,
+          "tts_text": "み。みず。",
+          "synthesis_duration_seconds": 1.2,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.42,
+            "output_duration_seconds": 1.42,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:34:06+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
