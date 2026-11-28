@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:04:29+00:00",
+  "updated_at": "2026-11-28T17:05:29+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -58352,6 +58352,148 @@
         }
       ],
       "generated_at": "2026-11-28T17:04:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set1-q01.mp3": {
+      "fingerprint": "90dfd0ca2758aafdd7508c68f07397802af06282a2675106675d2da22cbf9748",
+      "output": "audio/jlpt/n5/set1-q01.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "田中さん、これからどこへ行きますか。",
+          "take": 1,
+          "tts_text": "田中さん、これからどこへ行きますか。",
+          "synthesis_duration_seconds": 2.34,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "図書館へ行きます。本を返します。",
+          "take": 1,
+          "tts_text": "図書館へ行きます。本を返します。",
+          "synthesis_duration_seconds": 2.08,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "あれ、本は家にありますよね。",
+          "take": 1,
+          "tts_text": "あれ、本は家にありますよね。",
+          "synthesis_duration_seconds": 2.13,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "そうでした。忘れていました。",
+          "take": 1,
+          "tts_text": "そうでした。忘れていました。",
+          "synthesis_duration_seconds": 1.91,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "じゃ、先に家へ帰って、本を持って来てください。",
+          "take": 1,
+          "tts_text": "じゃ、先に家へ帰って、本を持って来てください。",
+          "synthesis_duration_seconds": 3.31,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 4.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "はい。家から図書館は近いですから、すぐ行きます。",
+          "take": 1,
+          "tts_text": "はい。家から図書館は近いですから、すぐ行きます。",
+          "synthesis_duration_seconds": 3.64,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 4.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:05:29+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
