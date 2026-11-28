@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:54:01+00:00",
+  "updated_at": "2026-11-28T18:55:34+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -68856,6 +68856,181 @@
         }
       ],
       "generated_at": "2026-11-28T18:54:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/belanja-minimarket-phrase-04-04.mp3": {
+      "fingerprint": "383d93afd90d9e4d0a7b3e2c833326cfe9c01cd7aac9fca5ca2775255e30af2d",
+      "output": "audio/praktis/belanja-minimarket-phrase-04-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.67,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "レシートをお願いします。",
+          "take": 1,
+          "tts_text": "レシートをお願いします。",
+          "synthesis_duration_seconds": 1.42,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:55:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/belanja-minimarket-phrase-04-05.mp3": {
+      "fingerprint": "462b599c27df7d7e9b905c4dde775dd664d74ee429e86f7be51a718b18596bcb",
+      "output": "audio/praktis/belanja-minimarket-phrase-04-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.67,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ポイントカードはお持ちですか。",
+          "take": 1,
+          "tts_text": "ポイントカードはお持ちですか。",
+          "synthesis_duration_seconds": 1.53,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:55:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/belanja-minimarket-phrase-04-06.mp3": {
+      "fingerprint": "9a27d5ec23ab7ab4697d6a58645e9b1393aa30dd2eb5010292a53d0e6c47f843",
+      "output": "audio/praktis/belanja-minimarket-phrase-04-06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.98,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "持っていません。",
+          "take": 1,
+          "tts_text": "持っていません。",
+          "synthesis_duration_seconds": 0.76,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.98,
+            "output_duration_seconds": 0.98,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:55:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-01-01.mp3": {
+      "fingerprint": "2b76c70a3749d91f454d369a29a0af506e700d3b6503664d2cf6e3b31a587eaa",
+      "output": "audio/praktis/hotel-akomodasi-phrase-01-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "チェックインをお願いします。",
+          "take": 1,
+          "tts_text": "チェックインをお願いします。",
+          "synthesis_duration_seconds": 1.41,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:55:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/hotel-akomodasi-phrase-01-02.mp3": {
+      "fingerprint": "7ea79102c511d2cdc2659f70aa58d4e634c8c564ca14b19a6a80ae68597d8216",
+      "output": "audio/praktis/hotel-akomodasi-phrase-01-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.14,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "予約しています。",
+          "take": 1,
+          "tts_text": "予約しています。",
+          "synthesis_duration_seconds": 0.82,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.14,
+            "output_duration_seconds": 1.14,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:55:34+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
