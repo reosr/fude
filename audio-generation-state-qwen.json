@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:53:01+00:00",
+  "updated_at": "2026-11-28T17:55:17+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -61959,6 +61959,76 @@
         }
       ],
       "generated_at": "2026-11-28T17:53:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ト.mp3": {
+      "fingerprint": "cc89614039fad143cd6045a19287c336b78a2b1357f100a3d1b0a897c9e534b5",
+      "output": "audio/kana/ト.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.28,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ト。トマト",
+          "take": 2,
+          "tts_text": "ト。トマト。",
+          "synthesis_duration_seconds": 1.05,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.28,
+            "output_duration_seconds": 1.28,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:55:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ナ.mp3": {
+      "fingerprint": "3073615e01dbe75cad7e6e0dfa94c7b06bb46f4a8ba6ee4338ff32e36b48f6ef",
+      "output": "audio/kana/ナ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.19,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ナ。ナイフ",
+          "take": 3,
+          "tts_text": "ナ。ナイフ。",
+          "synthesis_duration_seconds": 0.98,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.19,
+            "output_duration_seconds": 1.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:55:17+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
