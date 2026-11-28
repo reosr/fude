@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:00:33+00:00",
+  "updated_at": "2026-11-28T19:02:49+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -69801,6 +69801,76 @@
         }
       ],
       "generated_at": "2026-11-28T19:00:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-01-03.mp3": {
+      "fingerprint": "2b768e1cc0902494f6db37774afab1892932070e5e6aa420c850ef46146bc449",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-01-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.29,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "予約しています。",
+          "take": 2,
+          "tts_text": "予約しています。",
+          "synthesis_duration_seconds": 1.05,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.29,
+            "output_duration_seconds": 1.29,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:02:42+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-01-04.mp3": {
+      "fingerprint": "aa0193dc022a287407caac838b2b19032adae539022ab85c4316e23d0ec04ae5",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-01-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "予約していません。",
+          "take": 1,
+          "tts_text": "予約していません。",
+          "synthesis_duration_seconds": 1.08,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 2.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:02:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
