@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:53:47+00:00",
+  "updated_at": "2026-11-28T18:54:01+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -68786,6 +68786,76 @@
         }
       ],
       "generated_at": "2026-11-28T18:53:47+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/belanja-minimarket-phrase-04-02.mp3": {
+      "fingerprint": "d6ece3188f476b6e5884c75a1ad8685a0f5e52d1c89fde1598b1adebfb88dbc0",
+      "output": "audio/praktis/belanja-minimarket-phrase-04-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.35,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "カードでお願いします。",
+          "take": 1,
+          "tts_text": "カードでお願いします。",
+          "synthesis_duration_seconds": 1.31,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.35,
+            "output_duration_seconds": 2.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:53:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/belanja-minimarket-phrase-04-03.mp3": {
+      "fingerprint": "326b0e00c9f797a88a00910bf41b20af7f04402e6e5e8c84618bb7136a574fc5",
+      "output": "audio/praktis/belanja-minimarket-phrase-04-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "現金でお願いします。",
+          "take": 1,
+          "tts_text": "現金でお願いします。",
+          "synthesis_duration_seconds": 1.24,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:54:01+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
