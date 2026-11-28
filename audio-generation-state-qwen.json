@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:53:49+00:00",
+  "updated_at": "2026-11-28T16:54:06+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -56682,6 +56682,76 @@
         }
       ],
       "generated_at": "2026-11-28T16:53:49+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q27.mp3": {
+      "fingerprint": "58e0ea3209b03e545d51cb585a0dd24b8808edeb93e908613d5a2b83fa0ae2be",
+      "output": "audio/jlpt/n4/set1-q27.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "この漢字の読み方を教えていただけませんか。",
+          "take": 1,
+          "tts_text": "この漢字の読み方を教えていただけませんか。",
+          "synthesis_duration_seconds": 2.78,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:54:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q28.mp3": {
+      "fingerprint": "0ce5f63a8e17b37e7db343e9dfdcc6d049195b1317cf4ca0716b5a7186ba727a",
+      "output": "audio/jlpt/n4/set1-q28.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "もう昼ごはんを食べましたか。",
+          "take": 1,
+          "tts_text": "もう昼ごはんを食べましたか。",
+          "synthesis_duration_seconds": 1.7,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.51,
+            "output_duration_seconds": 2.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:54:06+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
