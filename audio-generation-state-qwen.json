@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:07:23+00:00",
+  "updated_at": "2026-11-28T17:08:20+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -58736,6 +58736,127 @@
         }
       ],
       "generated_at": "2026-11-28T17:07:23+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set1-q04.mp3": {
+      "fingerprint": "80214affdb17615925444427b1a9361b176c34fa4f0b5087a2bcf040c7b5a986",
+      "output": "audio/jlpt/n5/set1-q04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b",
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a",
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "土曜日の映画は何時からですか。",
+          "take": 1,
+          "tts_text": "土曜日の映画は何時からですか。",
+          "synthesis_duration_seconds": 2.04,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.67,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "午後三時からです。二時半に映画館の前で会いましょう。",
+          "take": 1,
+          "tts_text": "午後三時からです。二時半に映画館の前で会いましょう。",
+          "synthesis_duration_seconds": 3.8,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.67,
+            "output_duration_seconds": 4.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "二時半ですね。駅で会いませんか。",
+          "take": 1,
+          "tts_text": "二時半ですね。駅で会いませんか。",
+          "synthesis_duration_seconds": 2.89,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "映画館は駅の近くですから、映画館の前がいいです。",
+          "take": 1,
+          "tts_text": "映画館は駅の近くですから、映画館の前がいいです。",
+          "synthesis_duration_seconds": 3.91,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 4.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.63,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "わかりました。じゃ、土曜日の二時半に映画館の前ですね。",
+          "take": 1,
+          "tts_text": "わかりました。じゃ、土曜日の二時半に映画館の前ですね。",
+          "synthesis_duration_seconds": 5.03,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.63,
+            "output_duration_seconds": 5.63,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:08:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
