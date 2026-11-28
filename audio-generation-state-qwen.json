@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:27:48+00:00",
+  "updated_at": "2026-11-28T15:28:36+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -40436,6 +40436,112 @@
         }
       ],
       "generated_at": "2026-11-28T15:27:48+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u006.mp3": {
+      "fingerprint": "c693a94b00dfab807f2567b4c3c0ad7b1547f53b75aa5242c1cbe1aa68cd6bae",
+      "output": "audio/irodori/irodori-preintermediate-18-u006.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.508,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "いいと思います。まずは、どんな仕事があるか調べてみるといいですよ。",
+          "take": 1,
+          "tts_text": "いいと思います。まずは、どんな仕事があるか調べてみるといいですよ。",
+          "synthesis_duration_seconds": 4.18,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 4.508,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:28:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u007.mp3": {
+      "fingerprint": "a3bb84594b1051cb257d5a80fe64e7abe1bd30ae44b37df0dcd7ee9774bc2802",
+      "output": "audio/irodori/irodori-preintermediate-18-u007.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.19,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "それでは、朝の連絡を始めます。今日は午後二時ごろ、団体のお客様が二十名いらっしゃる予定です。",
+          "take": 1,
+          "tts_text": "それでは、朝の連絡を始めます。今日は午後二時ごろ、団体のお客様が二十名いらっしゃる予定です。",
+          "synthesis_duration_seconds": 7.13,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 8.19,
+            "output_duration_seconds": 8.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:28:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u008.mp3": {
+      "fingerprint": "ca2bec922411de1d382a63884ac5e12c52bb3353d64c70d45bc867a80f9052ce",
+      "output": "audio/irodori/irodori-preintermediate-18-u008.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.47,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "フロントでは、何を準備すればいいですか。",
+          "take": 1,
+          "tts_text": "フロントでは、何を準備すればいいですか。",
+          "synthesis_duration_seconds": 2.84,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:28:36+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
