@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:55:17+00:00",
+  "updated_at": "2026-11-28T17:56:38+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -62029,6 +62029,76 @@
         }
       ],
       "generated_at": "2026-11-28T17:55:17+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ニ.mp3": {
+      "fingerprint": "84aed37368146642471275090c147a44f684c0723c52c7057d8ae1184e36e103",
+      "output": "audio/kana/ニ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.42,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ニ。ニット",
+          "take": 1,
+          "tts_text": "ニ。ニット。",
+          "synthesis_duration_seconds": 1.18,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.42,
+            "output_duration_seconds": 1.42,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:56:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/ヌ.mp3": {
+      "fingerprint": "e75f576330e0f25058d21a15c1614a264958800048c247422d2a6740bcf1e90a",
+      "output": "audio/kana/ヌ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.28,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ヌ。ヌードル",
+          "take": 2,
+          "tts_text": "ヌ。ヌードル。",
+          "synthesis_duration_seconds": 1.07,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.28,
+            "output_duration_seconds": 1.28,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:56:38+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
