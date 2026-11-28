@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:04:46+00:00",
+  "updated_at": "2026-11-28T18:05:50+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -63331,6 +63331,255 @@
         }
       ],
       "generated_at": "2026-11-28T18:04:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-02.mp3": {
+      "fingerprint": "80b908048096034541c5cfa38fd2f6f1ec9bf1d86b42258a57d7f39065b28070",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-01-02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.008,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "田中です。予約しています。",
+          "take": 1,
+          "tts_text": "田中です。予約しています。",
+          "synthesis_duration_seconds": 2.25,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.008,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:04:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-03.mp3": {
+      "fingerprint": "0a4a6da8bd686095c43c36dcae293523d5a15dca5df109c7efb883eef0d29220",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-01-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.75,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ありがとうございます。こちらが部屋のカードキーです。",
+          "take": 1,
+          "tts_text": "ありがとうございます。こちらが部屋のカードキーです。",
+          "synthesis_duration_seconds": 3.76,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 4.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:05:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-04.mp3": {
+      "fingerprint": "7d0ec5f8f9c9e0e0a80e3f01227893763bd1bc252a724d3fef0f7de68123d726",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-01-04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.437,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "朝食は何時からですか。",
+          "take": 1,
+          "tts_text": "朝食は何時からですか。",
+          "synthesis_duration_seconds": 1.75,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.437,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:05:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-05.mp3": {
+      "fingerprint": "158e7179d1711f5154151678cc447b71bd5d2ba910a2f2a85d5b604a91c24729",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-01-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.5,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "朝七時からです。",
+          "take": 1,
+          "tts_text": "朝七時からです。",
+          "synthesis_duration_seconds": 1.28,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.5,
+            "output_duration_seconds": 1.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:05:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-06.mp3": {
+      "fingerprint": "14cc360d35142536701f66a68725e1a7e443aab22643f50ffb157a319eb214af",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-01-06.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.793,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。ありがとうございます。",
+          "take": 1,
+          "tts_text": "わかりました。ありがとうございます。",
+          "synthesis_duration_seconds": 2.22,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.793,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:05:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-01.mp3": {
+      "fingerprint": "eafe004c0524e226bfc64971f21eede3140006240fa656c03a14a97a8f9bab70",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-02-01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.437,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "すみません。エアコンが動きません。",
+          "take": 1,
+          "tts_text": "すみません。エアコンが動きません。",
+          "synthesis_duration_seconds": 2.21,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.437,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:05:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-02.mp3": {
+      "fingerprint": "ff26ddea6a38157a7b8ea3491497195420a61b906203ca7d8d102158cff3357d",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-02-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.31,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ご不便をおかけして申し訳ございません。すぐに確認いたします。",
+          "take": 1,
+          "tts_text": "ご不便をおかけして申し訳ございません。すぐに確認いたします。",
+          "synthesis_duration_seconds": 4.43,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.31,
+            "output_duration_seconds": 5.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:05:50+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
