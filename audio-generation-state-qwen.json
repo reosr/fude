@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:00:25+00:00",
+  "updated_at": "2026-11-28T15:01:46+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -36702,6 +36702,183 @@
         }
       ],
       "generated_at": "2026-11-28T15:00:25+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u018.mp3": {
+      "fingerprint": "bc4a726b0ec395474ee1d4267d5dcd8dd559342499cecfd909b9d5d90593c927",
+      "output": "audio/irodori/irodori-preintermediate-14-u018.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 9.15,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "そうですね。少しせっかちなところがあります。でも、相手のことをよく考えてくれる、大切な親友です。",
+          "take": 1,
+          "tts_text": "そうですね。少しせっかちなところがあります。でも、相手のことをよく考えてくれる、大切な親友です。",
+          "synthesis_duration_seconds": 8.04,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 9.15,
+            "output_duration_seconds": 9.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:00:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u019.mp3": {
+      "fingerprint": "2d5421f4d3b8b0cff4d714d4a03b8fbad75068fa3568210ee91471f591bccdcd",
+      "output": "audio/irodori/irodori-preintermediate-14-u019.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.796,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "実は、グループの友だちのことで悩んでいるんです。",
+          "take": 1,
+          "tts_text": "実は、グループの友だちのことで悩んでいるんです。",
+          "synthesis_duration_seconds": 3.63,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 3.796,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:01:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u020.mp3": {
+      "fingerprint": "b9dfbc567eca1a125ea877baebf63d392b3796999ae1bb3f7014fbe5f282f8a6",
+      "output": "audio/irodori/irodori-preintermediate-14-u020.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.11,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "どうしたんですか。",
+          "take": 1,
+          "tts_text": "どうしたんですか。",
+          "synthesis_duration_seconds": 0.82,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.11,
+            "output_duration_seconds": 2.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:01:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u021.mp3": {
+      "fingerprint": "c26c4d4ef41aa710b6811ea95191db83d8c464eb7bb0a92025eed8630cfb2a35",
+      "output": "audio/irodori/irodori-preintermediate-14-u021.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.58,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "メッセージを送っても、返事が来ないことが多いんです。締め切りが近いのに、担当の部分がまだできていません。",
+          "take": 1,
+          "tts_text": "メッセージを送っても、返事が来ないことが多いんです。締め切りが近いのに、担当の部分がまだできていません。",
+          "synthesis_duration_seconds": 6.46,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 7.39,
+            "output_duration_seconds": 6.58,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:01:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u022.mp3": {
+      "fingerprint": "9750ae4d989eb5a36bbd6a397fd317033b12f91c8943df2b3aae8abf13003239",
+      "output": "audio/irodori/irodori-preintermediate-14-u022.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "それは心配ですね。まず、相手と一対一で話してみたらどうですか。",
+          "take": 1,
+          "tts_text": "それは心配ですね。まず、相手と一対一で話してみたらどうですか。",
+          "synthesis_duration_seconds": 4.68,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.55,
+            "output_duration_seconds": 5.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:01:46+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
