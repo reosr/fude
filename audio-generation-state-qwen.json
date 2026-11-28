@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:51:37+00:00",
+  "updated_at": "2026-11-28T16:52:41+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -56367,6 +56367,146 @@
         }
       ],
       "generated_at": "2026-11-28T16:51:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q18.mp3": {
+      "fingerprint": "54cf246d4f8e2cefa6ad08c1e288d68fa8e44e0262e747c7d34ebeb6606400c3",
+      "output": "audio/jlpt/n4/set1-q18.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "友達が新しい服を買いました。とても似合っていると思います。何と言いますか。",
+          "take": 1,
+          "tts_text": "友達が新しい服を買いました。とても似合っていると思います。何と言いますか。",
+          "synthesis_duration_seconds": 6.06,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.75,
+            "output_duration_seconds": 6.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:51:56+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q19.mp3": {
+      "fingerprint": "bb0e331234a344d19831f969ccb9b93ac6ad6aaf7b8b8142f2f84ba555175b8e",
+      "output": "audio/jlpt/n4/set1-q19.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "友達が駅まで車で送ってくれました。車を降りるとき、何と言いますか。",
+          "take": 1,
+          "tts_text": "友達が駅まで車で送ってくれました。車を降りるとき、何と言いますか。",
+          "synthesis_duration_seconds": 4.68,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.79,
+            "output_duration_seconds": 5.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:52:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q20.mp3": {
+      "fingerprint": "72de9d20c2ade93cbbacc24962eaa961038d35690630d838f3eb45c3f32880ef",
+      "output": "audio/jlpt/n4/set1-q20.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.03,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "会社で、初めて会う人を紹介されました。最初に何と言いますか。",
+          "take": 1,
+          "tts_text": "会社で、初めて会う人を紹介されました。最初に何と言いますか。",
+          "synthesis_duration_seconds": 4.9,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.03,
+            "output_duration_seconds": 6.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:52:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q21.mp3": {
+      "fingerprint": "1bda96684422311d0ab109dc476c53130e113e1296cfe4692cb533087e510cdd",
+      "output": "audio/jlpt/n4/set1-q21.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "すみません、この近くに郵便局はありますか。",
+          "take": 1,
+          "tts_text": "すみません、この近くに郵便局はありますか。",
+          "synthesis_duration_seconds": 3.01,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:52:41+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
