@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:23:44+00:00",
+  "updated_at": "2026-11-28T19:24:36+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -74351,6 +74351,251 @@
         }
       ],
       "generated_at": "2026-11-28T19:23:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/sekolah-pendidikan-phrase-03-06.mp3": {
+      "fingerprint": "576cc107d0c7b8bf569b61e131d901257d5432226537fef8370fdc39974daa0f",
+      "output": "audio/praktis/sekolah-pendidikan-phrase-03-06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.15,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "テストは何時からですか。",
+          "take": 1,
+          "tts_text": "テストは何時からですか。",
+          "synthesis_duration_seconds": 1.45,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 3.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:23:53+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/sekolah-pendidikan-phrase-04-01.mp3": {
+      "fingerprint": "0b9b778073c184e3e7d9f990bc6305214c03a260fc9b1b68def7ed2f2538f301",
+      "output": "audio/praktis/sekolah-pendidikan-phrase-04-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "一緒に勉強しませんか。",
+          "take": 1,
+          "tts_text": "一緒に勉強しませんか。",
+          "synthesis_duration_seconds": 1.57,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 2.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:24:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/sekolah-pendidikan-phrase-04-02.mp3": {
+      "fingerprint": "349bb2c01d513c857b6949d707a8c3a87fe61a88a1c708d8636904df0391ea1a",
+      "output": "audio/praktis/sekolah-pendidikan-phrase-04-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "この問題を一緒に考えましょう。",
+          "take": 1,
+          "tts_text": "この問題を一緒に考えましょう。",
+          "synthesis_duration_seconds": 2.05,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:24:07+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/sekolah-pendidikan-phrase-04-03.mp3": {
+      "fingerprint": "4c7806cb1b2dd91d407d413a6ecb840ca277d490d40c0395b2ea72ad41966138",
+      "output": "audio/praktis/sekolah-pendidikan-phrase-04-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.27,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "私は資料を作ります。",
+          "take": 1,
+          "tts_text": "私は資料を作ります。",
+          "synthesis_duration_seconds": 1.58,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:24:14+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/sekolah-pendidikan-phrase-04-04.mp3": {
+      "fingerprint": "65806cb5e2b25c163d68b8b7f57e9da09bab2ba436a39f2d1df03c24bdf47d09",
+      "output": "audio/praktis/sekolah-pendidikan-phrase-04-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "発表の練習をしましょう。",
+          "take": 1,
+          "tts_text": "発表の練習をしましょう。",
+          "synthesis_duration_seconds": 1.64,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:24:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/sekolah-pendidikan-phrase-04-05.mp3": {
+      "fingerprint": "a584db51a1430a6992982373a625df0819f645a604cadd86e210f8f5c1bfa601",
+      "output": "audio/praktis/sekolah-pendidikan-phrase-04-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "私の担当はこの部分です。",
+          "take": 1,
+          "tts_text": "私の担当はこの部分です。",
+          "synthesis_duration_seconds": 1.9,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:24:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-01-01.mp3": {
+      "fingerprint": "3f3db3c74f75ada47eaffd5eea1d36359951a1393ec55ab390f41ff6c11041d2",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-01-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.51,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "エアコンが動きません。",
+          "take": 1,
+          "tts_text": "エアコンが動きません。",
+          "synthesis_duration_seconds": 1.33,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.51,
+            "output_duration_seconds": 2.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:24:36+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
