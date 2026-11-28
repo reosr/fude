@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:24:45+00:00",
+  "updated_at": "2026-11-28T15:25:44+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -40117,6 +40117,77 @@
         }
       ],
       "generated_at": "2026-11-28T15:24:45+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-17-u023.mp3": {
+      "fingerprint": "1500c0d865025a88a1836871d581c1801331264d965eb9a43af222e416853198",
+      "output": "audio/irodori/irodori-preintermediate-17-u023.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "そうなんですか。何かあったんですか。",
+          "take": 1,
+          "tts_text": "そうなんですか。何かあったんですか。",
+          "synthesis_duration_seconds": 2.47,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:24:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-17-u024.mp3": {
+      "fingerprint": "8b53c8f80d18f48c24b50e72724d2649ec62a716556fc41d43fe7f1bac5e471d",
+      "output": "audio/irodori/irodori-preintermediate-17-u024.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.652,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "残業が続いていて、休みも予定どおりに取れないことがあるんです。でも、誰に相談したらいいかわからなくて。",
+          "take": 2,
+          "tts_text": "残業が続いていて、休みも予定どおりに取れないことがあるんです。でも、誰に相談したらいいかわからなくて。",
+          "synthesis_duration_seconds": 6.53,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 7.47,
+            "output_duration_seconds": 6.652,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:25:44+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
