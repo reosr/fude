@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T14:46:40+00:00",
+  "updated_at": "2026-11-28T14:47:35+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -34723,6 +34723,183 @@
         }
       ],
       "generated_at": "2026-11-28T14:46:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u036.mp3": {
+      "fingerprint": "66421e7d47043f21ab80cac4041f66d619f95fc96fbee757e7f0e8713660f706",
+      "output": "audio/irodori/irodori-preintermediate-12-u036.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.03,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "顔色がよくないね。何かあったの？",
+          "take": 1,
+          "tts_text": "顔色がよくないね。何かあったの？",
+          "synthesis_duration_seconds": 2.91,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 4.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T14:46:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u037.mp3": {
+      "fingerprint": "9852b0a13ea0e1318b4819a98252de8ddbfbe0cc72c5290b079a8276d2daa177",
+      "output": "audio/irodori/irodori-preintermediate-12-u037.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.795,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "出張の帰りに、新幹線にかばんを置き忘れてしまったんだ。",
+          "take": 1,
+          "tts_text": "出張の帰りに、新幹線にかばんを置き忘れてしまったんだ。",
+          "synthesis_duration_seconds": 3.92,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.39,
+            "output_duration_seconds": 4.795,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T14:47:07+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u038.mp3": {
+      "fingerprint": "59be79a6f96971aef9c1766e58134ce8d39af89052aa66dc52ab365a8bdfc1e2",
+      "output": "audio/irodori/irodori-preintermediate-12-u038.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "えっ、大事なものが入っていたの？",
+          "take": 1,
+          "tts_text": "えっ、大事なものが入っていたの？",
+          "synthesis_duration_seconds": 2.39,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T14:47:17+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u039.mp3": {
+      "fingerprint": "d406bffa4d50aef232185866cb87b1ccc9fbd6e027d43c5aa903b8fecf4a7513",
+      "output": "audio/irodori/irodori-preintermediate-12-u039.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.651,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "書類とお土産が入っていたよ。すぐに駅員さんに相談したんだ。",
+          "take": 1,
+          "tts_text": "書類とお土産が入っていたよ。すぐに駅員さんに相談したんだ。",
+          "synthesis_duration_seconds": 4.12,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 4.651,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T14:47:32+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u040.mp3": {
+      "fingerprint": "c08501e5e05628a177e3b234e1fb6169d4d44ae431366ba6ad3092421eebf9fc",
+      "output": "audio/irodori/irodori-preintermediate-12-u040.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.89,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "見つかった？",
+          "take": 1,
+          "tts_text": "見つかった？",
+          "synthesis_duration_seconds": 0.66,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.89,
+            "output_duration_seconds": 0.89,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T14:47:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
