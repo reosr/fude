@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:10:40+00:00",
+  "updated_at": "2026-11-28T15:11:39+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -38147,6 +38147,146 @@
         }
       ],
       "generated_at": "2026-11-28T15:10:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u028.mp3": {
+      "fingerprint": "a8556f9618a746474a03ec425273a8db5e4d2a44b8e50e6d56dec6b1e5cf4f8e",
+      "output": "audio/irodori/irodori-preintermediate-15-u028.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.27,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "海鮮料理を食べてみたいです。それに、湖の近くで夕日を眺めたいです。",
+          "take": 1,
+          "tts_text": "海鮮料理を食べてみたいです。それに、湖の近くで夕日を眺めたいです。",
+          "synthesis_duration_seconds": 5.44,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.27,
+            "output_duration_seconds": 6.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:10:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u029.mp3": {
+      "fingerprint": "494091183441e92b8e06da8e81a6dc7d6ff47071f94d54dbf61a1d63179cfd62",
+      "output": "audio/irodori/irodori-preintermediate-15-u029.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "もし冬に行けたら、雪の景色も楽しめそうですね。",
+          "take": 1,
+          "tts_text": "もし冬に行けたら、雪の景色も楽しめそうですね。",
+          "synthesis_duration_seconds": 4.16,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 4.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:11:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u030.mp3": {
+      "fingerprint": "e2755377fdceb0cb9875f9eab1feaf50b11248279cfcbb99eadcba7bef9423a2",
+      "output": "audio/irodori/irodori-preintermediate-15-u030.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.91,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "そうですね。旅行サイトを見ながら、行きたい場所を選んでみます。",
+          "take": 1,
+          "tts_text": "そうですね。旅行サイトを見ながら、行きたい場所を選んでみます。",
+          "synthesis_duration_seconds": 4.08,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.91,
+            "output_duration_seconds": 4.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:11:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-16-u001.mp3": {
+      "fingerprint": "a882bfa958d71d94d0b070f39cab934999ac01c09e8c638bd70c57c488f31040",
+      "output": "audio/irodori/irodori-preintermediate-16-u001.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ソウタさん、今どこにいるんですか。",
+          "take": 1,
+          "tts_text": "ソウタさん、今どこにいるんですか。",
+          "synthesis_duration_seconds": 2.6,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:11:39+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
