@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:09:38+00:00",
+  "updated_at": "2026-11-28T15:10:40+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -38006,6 +38006,147 @@
         }
       ],
       "generated_at": "2026-11-28T15:09:38+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u024.mp3": {
+      "fingerprint": "ce86ad6dada2fc532d493bdfff641472fa799630699b9248d7af360edad392f8",
+      "output": "audio/irodori/irodori-preintermediate-15-u024.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.867,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "鹿児島の名物を食べたり、フェリーに乗ったりしたいです。時間があれば、少し長く滞在したいですね。",
+          "take": 1,
+          "tts_text": "鹿児島の名物を食べたり、フェリーに乗ったりしたいです。時間があれば、少し長く滞在したいですね。",
+          "synthesis_duration_seconds": 6.8,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 7.71,
+            "output_duration_seconds": 6.867,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:10:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u025.mp3": {
+      "fingerprint": "5010c822895e6514671e4d9b2ef5b93873d283202d695475143854ade7ceae19",
+      "output": "audio/irodori/irodori-preintermediate-15-u025.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "もし一週間休みが取れたら、どこに行きたいですか。",
+          "take": 1,
+          "tts_text": "もし一週間休みが取れたら、どこに行きたいですか。",
+          "synthesis_duration_seconds": 3.3,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 4.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:10:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u026.mp3": {
+      "fingerprint": "5ffab44cb2f3ad085e2b43fb1498e5794803d7353f744fc9259bff3ef68724b4",
+      "output": "audio/irodori/irodori-preintermediate-15-u026.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "北海道に行ってみたいです。広い自然の中をゆっくり歩いてみたいんです。",
+          "take": 1,
+          "tts_text": "北海道に行ってみたいです。広い自然の中をゆっくり歩いてみたいんです。",
+          "synthesis_duration_seconds": 4.97,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.95,
+            "output_duration_seconds": 5.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:10:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u027.mp3": {
+      "fingerprint": "a62a620a822de8250a30f259c763644139db3dc06729addad0776f5f7c601f0d",
+      "output": "audio/irodori/irodori-preintermediate-15-u027.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.47,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "いいですね。食べてみたいものもありますか。",
+          "take": 1,
+          "tts_text": "いいですね。食べてみたいものもありますか。",
+          "synthesis_duration_seconds": 2.57,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:10:40+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
