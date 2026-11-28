@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:52:41+00:00",
+  "updated_at": "2026-11-28T16:53:49+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -56507,6 +56507,181 @@
         }
       ],
       "generated_at": "2026-11-28T16:52:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q22.mp3": {
+      "fingerprint": "8a1600f4fbbc1da9598cd6af57f5379d738089a54ade3942333622af712bc921",
+      "output": "audio/jlpt/n4/set1-q22.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "この荷物、少し重いですね。持ちましょうか。",
+          "take": 1,
+          "tts_text": "この荷物、少し重いですね。持ちましょうか。",
+          "synthesis_duration_seconds": 3.9,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.91,
+            "output_duration_seconds": 4.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:52:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q23.mp3": {
+      "fingerprint": "fd267b45c7d809c3b54952599a3d8cc42e1b637b499e7dccc21cea9cdff35ef9",
+      "output": "audio/jlpt/n4/set1-q23.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "明日の会議に出られなくなりました。田中さんに伝えてもらえますか。",
+          "take": 1,
+          "tts_text": "明日の会議に出られなくなりました。田中さんに伝えてもらえますか。",
+          "synthesis_duration_seconds": 4.71,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.31,
+            "output_duration_seconds": 5.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:53:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q24.mp3": {
+      "fingerprint": "77a6928756720e1a246ad4b779f5d8af569de2a35fd09e977390f3329ecd93d3",
+      "output": "audio/jlpt/n4/set1-q24.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "このシャツ、少し大きいですね。もう少し小さいものはありますか。",
+          "take": 1,
+          "tts_text": "このシャツ、少し大きいですね。もう少し小さいものはありますか。",
+          "synthesis_duration_seconds": 4.79,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.55,
+            "output_duration_seconds": 5.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:53:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q25.mp3": {
+      "fingerprint": "d4d03311cd97ef621961f307000a700b7c8a5c55feb3b2ed30007b28da24211a",
+      "output": "audio/jlpt/n4/set1-q25.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "すみません、ここに車を止めてもいいですか。",
+          "take": 1,
+          "tts_text": "すみません、ここに車を止めてもいいですか。",
+          "synthesis_duration_seconds": 2.6,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:53:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set1-q26.mp3": {
+      "fingerprint": "487a7a35c184aafec090b05f3139255a29a107db085c29b26524cbed8e839b3d",
+      "output": "audio/jlpt/n4/set1-q26.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.43,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "週末、よかったら一緒に映画を見に行きませんか。",
+          "take": 1,
+          "tts_text": "週末、よかったら一緒に映画を見に行きませんか。",
+          "synthesis_duration_seconds": 3.14,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 4.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:53:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
