@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:12:48+00:00",
+  "updated_at": "2026-11-28T16:13:49+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -49008,6 +49008,297 @@
         }
       ],
       "generated_at": "2026-11-28T16:12:48+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-11-a01-l03.mp3": {
+      "fingerprint": "f5ec3027a1a03257228aa75f9840e8598be99f18d2d3d2f4163fb1c9de56604e",
+      "output": "audio/irodori/irodori-starter-11-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c",
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "そうですか。どんな本が好きですか？",
+          "take": 1,
+          "tts_text": "そうですか。どんな本が好きですか？",
+          "synthesis_duration_seconds": 2.79,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:12:59+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-11-a01-l04.mp3": {
+      "fingerprint": "654958215df6e0a0705d7c5e627e0481c821d93017c9106422506fb94d68540d",
+      "output": "audio/irodori/irodori-starter-11-a01-l04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c",
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "ミステリーが好きです。",
+          "take": 1,
+          "tts_text": "ミステリーが好きです。",
+          "synthesis_duration_seconds": 1.07,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.55,
+            "output_duration_seconds": 1.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:13:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-11-a02-l01.mp3": {
+      "fingerprint": "8059b9ccbdee4db115b870571a14c94fd87864be21d1b59f24a3e1221d79c5b5",
+      "output": "audio/irodori/irodori-starter-11-a02-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.579,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "アキコさんは、マンガが好きですか？",
+          "take": 1,
+          "tts_text": "アキコさんは、マンガが好きですか？",
+          "synthesis_duration_seconds": 2.04,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.579,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:13:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-11-a02-l02.mp3": {
+      "fingerprint": "07a66a338b36744135278531df0dcb2a293be8eb58d3e38461592ae34d283b41",
+      "output": "audio/irodori/irodori-starter-11-a02-l02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "はい、好きです。マンガが大好きです。",
+          "take": 1,
+          "tts_text": "はい、好きです。マンガが大好きです。",
+          "synthesis_duration_seconds": 2.56,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:13:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-11-a02-l03.mp3": {
+      "fingerprint": "4679cf0869e1cca3ddcf469cf2e0d80638eb3f60a7dd866bf8e90ef6dc08dec4",
+      "output": "audio/irodori/irodori-starter-11-a02-l03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.08,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "どんなマンガが好きですか？",
+          "take": 1,
+          "tts_text": "どんなマンガが好きですか？",
+          "synthesis_duration_seconds": 1.44,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.35,
+            "output_duration_seconds": 2.08,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:13:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-11-a02-l04.mp3": {
+      "fingerprint": "4da7a9eafd080219240bb3d395abcd566637cdca3b0960e37787d8af75e54fa3",
+      "output": "audio/irodori/irodori-starter-11-a02-l04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.43,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "ファンタジーのマンガが好きです。",
+          "take": 1,
+          "tts_text": "ファンタジーのマンガが好きです。",
+          "synthesis_duration_seconds": 1.46,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 2.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:13:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-11-a02-l05.mp3": {
+      "fingerprint": "4fa39be431d15364c74e96057733e7d23531447efd634c7b4b0d3b358e568c12",
+      "output": "audio/irodori/irodori-starter-11-a02-l05.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.153,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "スポーツは、好きですか？",
+          "take": 1,
+          "tts_text": "スポーツは、好きですか？",
+          "synthesis_duration_seconds": 1.55,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 2.153,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:13:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-11-a02-l06.mp3": {
+      "fingerprint": "c456325f208ab0f7968b69b3cc9d25944ce1235802120b04c09649be12e78778",
+      "output": "audio/irodori/irodori-starter-11-a02-l06.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "スポーツは、あまり好きじゃないです。",
+          "take": 1,
+          "tts_text": "スポーツは、あまり好きじゃないです。",
+          "synthesis_duration_seconds": 2.13,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:13:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
