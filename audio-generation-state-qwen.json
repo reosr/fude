@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:51:35+00:00",
+  "updated_at": "2026-11-28T17:52:49+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -61889,6 +61889,41 @@
         }
       ],
       "generated_at": "2026-11-28T17:51:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/タ.mp3": {
+      "fingerprint": "dea2b4fad55e6ec6fd11f36b9b040d4de8ee6f88562ae72c147a96f4e496127f",
+      "output": "audio/kana/タ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.39,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "タ。タクシー",
+          "take": 2,
+          "tts_text": "タ。タクシー。",
+          "synthesis_duration_seconds": 1.17,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.39,
+            "output_duration_seconds": 1.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:52:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
