@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T18:29:47+00:00",
+  "updated_at": "2026-11-28T18:30:43+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -64258,6 +64258,254 @@
         }
       ],
       "generated_at": "2026-11-28T18:29:47+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-01.mp3": {
+      "fingerprint": "1fd280d0700a907ae09d2a39f8f3864bfd7e29cbb3490ca1a3aced21ef31f494",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "すみません。助けてください。",
+          "take": 1,
+          "tts_text": "すみません。助けてください。",
+          "synthesis_duration_seconds": 2.1,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:29:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-02.mp3": {
+      "fingerprint": "8d3e88c431dbf449afbeec3e54cf34e02d9f6c7e3122fc32870dd145e13117e0",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.794,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "どうしましたか。",
+          "take": 1,
+          "tts_text": "どうしましたか。",
+          "synthesis_duration_seconds": 0.67,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 0.91,
+            "output_duration_seconds": 0.794,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:29:59+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-03.mp3": {
+      "fingerprint": "ed62490575876ce77133566ede1c8beb2ea5f1914406df16c47e1438d35aeb78",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.23,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "具合が悪い人がいます。救急車を呼んでください。",
+          "take": 1,
+          "tts_text": "具合が悪い人がいます。救急車を呼んでください。",
+          "synthesis_duration_seconds": 3.96,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 5.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:30:14+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-04.mp3": {
+      "fingerprint": "1f79d8b3b54292ebe8e9f325f034db66d9e81bc661921f810d84592c94a32ab5",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.796,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。119番に電話します。",
+          "take": 1,
+          "tts_text": "わかりました。119番に電話します。",
+          "synthesis_duration_seconds": 3.4,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 3.796,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:30:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-05.mp3": {
+      "fingerprint": "be1f2b18ccf4c5930f68e9dc4ba9ee563f140c5fbb7788748e3b41a023cbd340",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.11,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ありがとうございます。",
+          "take": 1,
+          "tts_text": "ありがとうございます。",
+          "synthesis_duration_seconds": 1.21,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.11,
+            "output_duration_seconds": 2.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:30:32+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-01.mp3": {
+      "fingerprint": "71811359590850c4045d000da5738d60ae8d662618883fb291bc3a2e0ea6f8f8",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.67,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "もしもし、山田さんですか。",
+          "take": 1,
+          "tts_text": "もしもし、山田さんですか。",
+          "synthesis_duration_seconds": 1.77,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T18:30:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-02.mp3": {
+      "fingerprint": "71e8557bece65bd52952fb78a28993ba8728b6ae8c43efac93449d3ff9405a37",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.036,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "はい、そうです。",
+          "take": 1,
+          "tts_text": "はい、そうです。",
+          "synthesis_duration_seconds": 0.93,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 1.18,
+            "output_duration_seconds": 1.036,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T18:30:43+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
