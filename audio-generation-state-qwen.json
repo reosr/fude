@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:24:36+00:00",
+  "updated_at": "2026-11-28T19:25:51+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -74596,6 +74596,76 @@
         }
       ],
       "generated_at": "2026-11-28T19:24:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-01-02.mp3": {
+      "fingerprint": "10ab6c2179f1dba9bbfe5470b5f1e9c2c2cd7254bce9aa18d6d4f704b6a67d92",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-01-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.13,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "お湯が出ません。",
+          "take": 2,
+          "tts_text": "お湯が出ません。",
+          "synthesis_duration_seconds": 0.91,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.13,
+            "output_duration_seconds": 1.13,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:25:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-01-03.mp3": {
+      "fingerprint": "ef28fb3788fe408ef5180d1b90eb3298136ab5dc5a226f80c3dc0c50fa9f7b87",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-01-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "水が漏れています。",
+          "take": 1,
+          "tts_text": "水が漏れています。",
+          "synthesis_duration_seconds": 1.1,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T19:25:51+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
