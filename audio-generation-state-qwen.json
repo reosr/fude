@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:26:44+00:00",
+  "updated_at": "2026-11-28T15:27:48+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -40294,6 +40294,148 @@
         }
       ],
       "generated_at": "2026-11-28T15:26:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u002.mp3": {
+      "fingerprint": "1b543086a5a575281d5123f7f6fdd776dad7a06635ef38fa4c1d50808f908b92",
+      "output": "audio/irodori/irodori-preintermediate-18-u002.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.079,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "ホテルで働いています。主にフロントで、チェックインや予約の管理をしています。",
+          "take": 1,
+          "tts_text": "ホテルで働いています。主にフロントで、チェックインや予約の管理をしています。",
+          "synthesis_duration_seconds": 4.85,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.71,
+            "output_duration_seconds": 5.079,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:27:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u003.mp3": {
+      "fingerprint": "3ce8b62ca8f7342658cc4b3f4a058b60c0cb6a489fd4b6e7b1cd343319696573",
+      "output": "audio/irodori/irodori-preintermediate-18-u003.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.87,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "仕事はどうですか。忙しいですか。",
+          "take": 1,
+          "tts_text": "仕事はどうですか。忙しいですか。",
+          "synthesis_duration_seconds": 2.66,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:27:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u004.mp3": {
+      "fingerprint": "48443bcdb172e5ee982b0199c038b505b7e10eb23703d9b718be481cdd27ff15",
+      "output": "audio/irodori/irodori-preintermediate-18-u004.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.079,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "忙しい日もありますが、お客様に喜んでもらえると、やりがいがあると思います。",
+          "take": 1,
+          "tts_text": "忙しい日もありますが、お客様に喜んでもらえると、やりがいがあると思います。",
+          "synthesis_duration_seconds": 4.89,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.71,
+            "output_duration_seconds": 5.079,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T15:27:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u005.mp3": {
+      "fingerprint": "42046863d180d193508cb094c73f812ee46d9d2c551f67ff07cd11da05e043ae",
+      "output": "audio/irodori/irodori-preintermediate-18-u005.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.47,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "そうなんですね。私は人と話すのが好きなので、接客の仕事に向いているかもしれません。",
+          "take": 1,
+          "tts_text": "そうなんですね。私は人と話すのが好きなので、接客の仕事に向いているかもしれません。",
+          "synthesis_duration_seconds": 6.6,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 7.47,
+            "output_duration_seconds": 7.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T15:27:48+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
