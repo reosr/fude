@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:54:06+00:00",
+  "updated_at": "2026-11-28T16:55:29+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -56752,6 +56752,185 @@
         }
       ],
       "generated_at": "2026-11-28T16:54:06+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q01.mp3": {
+      "fingerprint": "a86a11942dd6c86d8250c146f2e02a9f08c2934a576943d7ca966b9d7957812c",
+      "output": "audio/jlpt/n4/set2-q01.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_female_a",
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "田中さん、会議の資料はもう印刷しましたか。",
+          "take": 1,
+          "tts_text": "田中さん、会議の資料はもう印刷しましたか。",
+          "synthesis_duration_seconds": 3.52,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 4.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.43,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "まだです。先に部長に内容を確認してもらいます。",
+          "take": 1,
+          "tts_text": "まだです。先に部長に内容を確認してもらいます。",
+          "synthesis_duration_seconds": 3.36,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 4.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "では、確認が終わったら印刷してください。",
+          "take": 1,
+          "tts_text": "では、確認が終わったら印刷してください。",
+          "synthesis_duration_seconds": 2.85,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.47,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。すぐにお願いしてきます。",
+          "take": 1,
+          "tts_text": "わかりました。すぐにお願いしてきます。",
+          "synthesis_duration_seconds": 2.59,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:54:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q02.mp3": {
+      "fingerprint": "ce61fe705e04876712f2c7434a6969d4ef40d7dd0fea24a934e67d2b44ffeeeb",
+      "output": "audio/jlpt/n4/set2-q02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "駅に着いたら、先にホテルへ行きますか。",
+          "take": 1,
+          "tts_text": "駅に着いたら、先にホテルへ行きますか。",
+          "synthesis_duration_seconds": 2.78,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "いいえ。チェックインは三時からですから、先に昼ごはんを食べましょう。",
+          "take": 1,
+          "tts_text": "いいえ。チェックインは三時からですから、先に昼ごはんを食べましょう。",
+          "synthesis_duration_seconds": 4.59,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.71,
+            "output_duration_seconds": 5.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "そうですね。駅の近くにいい店があります。",
+          "take": 1,
+          "tts_text": "そうですね。駅の近くにいい店があります。",
+          "synthesis_duration_seconds": 2.62,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:55:29+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
