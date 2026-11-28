@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:18:47+00:00",
+  "updated_at": "2026-11-28T17:19:19+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -60419,6 +60419,146 @@
         }
       ],
       "generated_at": "2026-11-28T17:18:47+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set2-q10.mp3": {
+      "fingerprint": "26c57614bbf108ec4e50dfa5de862641d24299b8808e0f327b36b2e3a0f886aa",
+      "output": "audio/jlpt/n5/set2-q10.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.67,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "すみません、トイレはどこですか。",
+          "take": 1,
+          "tts_text": "すみません、トイレはどこですか。",
+          "synthesis_duration_seconds": 1.74,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:18:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set2-q11.mp3": {
+      "fingerprint": "3d358dc6a0d51cc129cdd4a63999442470e80558782ce64867ff823aaa0cda44",
+      "output": "audio/jlpt/n5/set2-q11.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "もう昼ごはんを食べましたか。",
+          "take": 1,
+          "tts_text": "もう昼ごはんを食べましたか。",
+          "synthesis_duration_seconds": 1.7,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.51,
+            "output_duration_seconds": 2.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:19:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n5/set2-q12.mp3": {
+      "fingerprint": "f866ee9bda3bbe0ebd1d1a36748133825e11ef9b094e8eb14b031f0559e53728",
+      "output": "audio/jlpt/n5/set2-q12.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "あした、いっしょに図書館へ行きませんか。",
+          "take": 1,
+          "tts_text": "あした、いっしょに図書館へ行きませんか。",
+          "synthesis_duration_seconds": 2.82,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T17:19:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "kana:audio/kana/あ.mp3": {
+      "fingerprint": "ccd7471f456c115138223dccdbfdb04f4b45e4b6b30e8d922c5025e0f4059d25",
+      "output": "audio/kana/あ.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.23,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "あ。あめ",
+          "take": 2,
+          "tts_text": "あ。あめ。",
+          "synthesis_duration_seconds": 0.97,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.23,
+            "output_duration_seconds": 1.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:19:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
