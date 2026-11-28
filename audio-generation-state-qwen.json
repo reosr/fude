@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T17:01:43+00:00",
+  "updated_at": "2026-11-28T17:02:43+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -57901,6 +57901,143 @@
         }
       ],
       "generated_at": "2026-11-28T17:01:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q20.mp3": {
+      "fingerprint": "f2c79fb3cf4eeb37c2fe46b719263be8117ffeae3504171bbd462ec6c3f436eb",
+      "output": "audio/jlpt/n4/set2-q20.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.15,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "駅までバスで行きますか。",
+          "take": 1,
+          "tts_text": "駅までバスで行きますか。",
+          "synthesis_duration_seconds": 1.48,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 3.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 6.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "今日は道が混んでいるそうです。歩いても十五分ぐらいですから、歩きましょう。",
+          "take": 1,
+          "tts_text": "今日は道が混んでいるそうです。歩いても十五分ぐらいですから、歩きましょう。",
+          "synthesis_duration_seconds": 5.44,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.75,
+            "output_duration_seconds": 6.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:02:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-listening:audio/jlpt/n4/set2-q21.mp3": {
+      "fingerprint": "b765ec3da1a3b55517cf516351c9416bb6ddab7da955fea9c396f4d1bf230bea",
+      "output": "audio/jlpt/n4/set2-q21.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c",
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_female_c",
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "田中さん、来週の会議は火曜日ではなく、水曜日になりました。",
+          "take": 1,
+          "tts_text": "田中さん、来週の会議は火曜日ではなく、水曜日になりました。",
+          "synthesis_duration_seconds": 4.91,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.79,
+            "output_duration_seconds": 5.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "水曜日ですね。時間は同じですか。",
+          "take": 1,
+          "tts_text": "水曜日ですね。時間は同じですか。",
+          "synthesis_duration_seconds": 2.99,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.27,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "はい、午後二時からです。",
+          "take": 1,
+          "tts_text": "はい、午後二時からです。",
+          "synthesis_duration_seconds": 1.54,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T17:02:43+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
