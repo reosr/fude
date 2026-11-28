@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:28:46+00:00",
+  "updated_at": "2026-11-28T16:29:47+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -52413,6 +52413,223 @@
         }
       ],
       "generated_at": "2026-11-28T16:28:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-15-a05-l04.mp3": {
+      "fingerprint": "67c34dc63a190629f296d9fe1c48ec6328b706473b7f0d49cf30bf60b0b28b82",
+      "output": "audio/irodori/irodori-starter-15-a05-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a",
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "わかりました。ありがとうございます。",
+          "take": 1,
+          "tts_text": "わかりました。ありがとうございます。",
+          "synthesis_duration_seconds": 2.06,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:28:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a01-l01.mp3": {
+      "fingerprint": "5ea2fd2037d3f715369f2e02cfbad1cc6a2f54fe6d1082b5155610bc4d93dc8a",
+      "output": "audio/irodori/irodori-starter-16-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.07,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "すみません。これ、いくらですか？",
+          "take": 1,
+          "tts_text": "すみません。これ、いくらですか？",
+          "synthesis_duration_seconds": 2.49,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 3.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:29:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a01-l02.mp3": {
+      "fingerprint": "357e0d354eb2e8aa39c994be52a7c7c66eb40b505b5c62faa23317335a98e202",
+      "output": "audio/irodori/irodori-starter-16-a01-l02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.34,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "380円です。",
+          "take": 1,
+          "tts_text": "380円です。",
+          "synthesis_duration_seconds": 1.11,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.34,
+            "output_duration_seconds": 1.34,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:29:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a01-l03.mp3": {
+      "fingerprint": "c31c97dc7e1ff29fd6f54c3681e23062cfcc87b58aaa56c56a374fd5917116e5",
+      "output": "audio/irodori/irodori-starter-16-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "じゃあ、これをください。",
+          "take": 1,
+          "tts_text": "じゃあ、これをください。",
+          "synthesis_duration_seconds": 1.51,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:29:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a02-l01.mp3": {
+      "fingerprint": "f0493193752a9130539d9ff8a0fdc98879e7aeb5be2defb803073b7848ae746d",
+      "output": "audio/irodori/irodori-starter-16-a02-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c",
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.222,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "すみません。あのノートはいくらですか？",
+          "take": 1,
+          "tts_text": "すみません。あのノートはいくらですか？",
+          "synthesis_duration_seconds": 2.73,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 3.222,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-28T16:29:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-16-a02-l02.mp3": {
+      "fingerprint": "330d6324d935b2b89995a5d2bf5654cf674b11f2cab19c95844557c6310bfe44",
+      "output": "audio/irodori/irodori-starter-16-a02-l02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c",
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "あちらのノートですね。420円です。",
+          "take": 1,
+          "tts_text": "あちらのノートですね。420円です。",
+          "synthesis_duration_seconds": 2.99,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-28T16:29:47+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
