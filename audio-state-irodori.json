@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:20:20+00:00",
+  "updated_at": "2026-11-29T11:21:15+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -36254,6 +36254,147 @@
         }
       ],
       "generated_at": "2026-11-29T11:20:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u025.mp3": {
+      "fingerprint": "882c8c802839cee8e679a2c1e391ef35c3a91df9a3da06607b8bcaef8445e4a8",
+      "output": "audio/irodori/irodori-preintermediate-14-u025.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.08,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "そうですね。決めつけないで、まず本人の話を聞いてみます。",
+          "take": 1,
+          "tts_text": "そうですね。決めつけないで、まず本人の話を聞いてみます。",
+          "synthesis_duration_seconds": 3.97,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 4.08,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:20:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u026.mp3": {
+      "fingerprint": "e8b69c6182f414342ca9fa2c01ad4b5fe02097c393ded93445ef0b569d2dbb94",
+      "output": "audio/irodori/irodori-preintermediate-14-u026.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.03,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "ルームメイトのことで、ちょっと相談したいんですが。",
+          "take": 1,
+          "tts_text": "ルームメイトのことで、ちょっと相談したいんですが。",
+          "synthesis_duration_seconds": 3.02,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 4.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:20:45+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u027.mp3": {
+      "fingerprint": "cbb5c351025f10c4483af1507f955e977af411d9f4550c25aef716a4ab232c8b",
+      "output": "audio/irodori/irodori-preintermediate-14-u027.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "何かあったんですか。",
+          "take": 1,
+          "tts_text": "何かあったんですか。",
+          "synthesis_duration_seconds": 1.07,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:20:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u028.mp3": {
+      "fingerprint": "14ddef4395a5e7059bc13eb377be9ff93240a1e926ad65c8cc2e97c500cf0c97",
+      "output": "audio/irodori/irodori-preintermediate-14-u028.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "共有スペースの片づけを、いつも私がしているんです。相手は忙しいのに、私だけが気にしているようで……。",
+          "take": 1,
+          "tts_text": "共有スペースの片づけを、いつも私がしているんです。相手は忙しいのに、私だけが気にしているようで……。",
+          "synthesis_duration_seconds": 7.53,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 8.83,
+            "output_duration_seconds": 8.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:21:15+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
