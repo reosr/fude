@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:45:24+00:00",
+  "updated_at": "2026-11-29T08:46:20+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -8141,6 +8141,218 @@
         }
       ],
       "generated_at": "2026-11-29T08:45:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-12-a01-l03.mp3": {
+      "fingerprint": "deb2124a2c38ca83d2ab8acc21dfbc92d0080ae2f7e46792823c7912decda736",
+      "output": "audio/irodori/irodori-elementary1-12-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "卵焼きも入っていますね。",
+          "take": 1,
+          "tts_text": "卵焼きも入っていますね。",
+          "synthesis_duration_seconds": 1.69,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:45:31+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-12-a01-l04.mp3": {
+      "fingerprint": "9670c2cfe5228e7e910d2a2142903714d9acce8e13682d0dd1179ce0e5dafaa5",
+      "output": "audio/irodori/irodori-elementary1-12-a01-l04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "はい。色もきれいで、おいしいですよ。",
+          "take": 1,
+          "tts_text": "はい。色もきれいで、おいしいですよ。",
+          "synthesis_duration_seconds": 2.5,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:45:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-12-a02-l01.mp3": {
+      "fingerprint": "3488ebb19d0568018e3bdd091575e03944d2a9d2a23e337473f6c62db50fe039",
+      "output": "audio/irodori/irodori-elementary1-12-a02-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.222,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "わあ、それは辛そうな料理ですね。",
+          "take": 1,
+          "tts_text": "わあ、それは辛そうな料理ですね。",
+          "synthesis_duration_seconds": 2.59,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 3.222,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:45:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-12-a02-l02.mp3": {
+      "fingerprint": "9e18b9c4f6f6346a88c2a0831aa4fc4cda6848340917166a848902865d35cff8",
+      "output": "audio/irodori/irodori-elementary1-12-a02-l02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.75,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "これは野菜のカレーです。でも、あまり辛くないですよ。",
+          "take": 1,
+          "tts_text": "これは野菜のカレーです。でも、あまり辛くないですよ。",
+          "synthesis_duration_seconds": 3.84,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 4.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:46:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-12-a02-l03.mp3": {
+      "fingerprint": "1c0dd0067d34563435e699e04b4186616ce9993f2325dca20aedc916a7f8f507",
+      "output": "audio/irodori/irodori-elementary1-12-a02-l03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.793,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "そうですか。いいにおいですね。",
+          "take": 1,
+          "tts_text": "そうですか。いいにおいですね。",
+          "synthesis_duration_seconds": 2.33,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.793,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:46:11+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-12-a02-l04.mp3": {
+      "fingerprint": "3d69faf21c3bbb17e021f3232285889967302c13fc9948758e8f15d9b95666cd",
+      "output": "audio/irodori/irodori-elementary1-12-a02-l04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "よかったら、食べてみてください。",
+          "take": 1,
+          "tts_text": "よかったら、食べてみてください。",
+          "synthesis_duration_seconds": 2.1,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:46:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
