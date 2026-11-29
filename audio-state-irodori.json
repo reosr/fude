@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:52:25+00:00",
+  "updated_at": "2026-11-29T11:52:32+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -40654,6 +40654,77 @@
         }
       ],
       "generated_at": "2026-11-29T11:52:25+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-01-a01-l02.mp3": {
+      "fingerprint": "896d88021aa099753908af4d08bd4199f67ae4c65e531a3aecfeb8cbb81e7d43",
+      "output": "audio/irodori/irodori-starter-01-a01-l02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.223,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "おはようございます。",
+          "take": 1,
+          "tts_text": "おはようございます。",
+          "synthesis_duration_seconds": 0.75,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 1.39,
+            "output_duration_seconds": 1.223,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:52:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-01-a01-l03.mp3": {
+      "fingerprint": "19a1a0c5e2eae7defbecc4b8945cc9fac578cd1e47cca93b86ed70ffd5d6c8e9",
+      "output": "audio/irodori/irodori-starter-01-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.82,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "おはよう。",
+          "take": 1,
+          "tts_text": "おはよう。",
+          "synthesis_duration_seconds": 0.56,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.82,
+            "output_duration_seconds": 0.82,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:52:32+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
