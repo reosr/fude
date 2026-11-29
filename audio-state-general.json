@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:50:26+00:00",
+  "updated_at": "2026-11-29T14:51:22+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -19454,6 +19454,189 @@
         }
       ],
       "generated_at": "2026-11-29T14:50:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-vending-machine-11.mp3": {
+      "fingerprint": "a8856dd71325dc7dd7f5356f47973e21b9f548705ef71af25c70fc1c38420911",
+      "output": "audio/n4-vending-machine-11.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.913,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "なるほど。じゃあ、冷たいお茶を買います。",
+          "take": 1,
+          "tts_text": "なるほど。じゃあ、冷たいお茶を買います。",
+          "synthesis_duration_seconds": 2.84,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 2.913,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:50:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-vending-machine-12.mp3": {
+      "fingerprint": "e855e1e6922ea5aeaa2fee38ad0f5d1b63574687e0df1967b76f95cc39116e52",
+      "output": "audio/n4-vending-machine-12.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.208,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "いくらですか。値段をよく見てください。",
+          "take": 1,
+          "tts_text": "いくらですか。値段をよく見てください。",
+          "synthesis_duration_seconds": 2.78,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.208,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:50:47+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-vending-machine-13.mp3": {
+      "fingerprint": "08b551724b067efa4bd1a4784100117f3bdfb6d495a925c728f7dcd1b91de69c",
+      "output": "audio/n4-vending-machine-13.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.91,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "百三十円ですね。百円玉と十円玉を三枚入れます。",
+          "take": 1,
+          "tts_text": "百三十円ですね。百円玉と十円玉を三枚入れます。",
+          "synthesis_duration_seconds": 5.15,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 6.11,
+            "output_duration_seconds": 4.91,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:51:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-vending-machine-14.mp3": {
+      "fingerprint": "fbf724bd3925f22bd20c4edf546b211cf41f39efe485d252401dd0d808f1b579",
+      "output": "audio/n4-vending-machine-14.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.039,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "リクはお金を入れて、ボタンを押しました。",
+          "take": 1,
+          "tts_text": "リクはお金を入れて、ボタンを押しました。",
+          "synthesis_duration_seconds": 2.57,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.039,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:51:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-vending-machine-15.mp3": {
+      "fingerprint": "4e20464b9289d5409e3b79bf111b188ad7787e3af3a0555f1943e98733c48da4",
+      "output": "audio/n4-vending-machine-15.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.094,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "あれ、飲み物が出てきません。",
+          "take": 1,
+          "tts_text": "あれ、飲み物が出てきません。",
+          "synthesis_duration_seconds": 2.0,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.094,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:51:22+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
