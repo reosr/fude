@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:16:22+00:00",
+  "updated_at": "2026-11-29T11:17:23+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -35725,6 +35725,147 @@
         }
       ],
       "generated_at": "2026-11-29T11:16:22+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u010.mp3": {
+      "fingerprint": "280fb1f40f12f98234b59320ca98938c8bba723dd4acc483516bc2d25a957be9",
+      "output": "audio/irodori/irodori-preintermediate-14-u010.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "それは大変ですね。会議の前に、話し合う順番と時間を決めておくのはどうですか。",
+          "take": 1,
+          "tts_text": "それは大変ですね。会議の前に、話し合う順番と時間を決めておくのはどうですか。",
+          "synthesis_duration_seconds": 5.0,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.95,
+            "output_duration_seconds": 5.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:16:39+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u011.mp3": {
+      "fingerprint": "97f23e8196b5274a89ebd610feab1373712e7432dd7bb08f60b22218adfa468e",
+      "output": "audio/irodori/irodori-preintermediate-14-u011.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.152,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "いいですね。話が長くなったときは、どう言えばいいでしょう。",
+          "take": 1,
+          "tts_text": "いいですね。話が長くなったときは、どう言えばいいでしょう。",
+          "synthesis_duration_seconds": 3.79,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.67,
+            "output_duration_seconds": 4.152,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:16:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u012.mp3": {
+      "fingerprint": "321ae764a39990e75a8a1b625056628434e47503a51db8307db0f900968726df",
+      "output": "audio/irodori/irodori-preintermediate-14-u012.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.27,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "「すみません。次の議題に進んでもいいですか」と、丁寧に言ってみたらどうですか。",
+          "take": 1,
+          "tts_text": "「すみません。次の議題に進んでもいいですか」と、丁寧に言ってみたらどうですか。",
+          "synthesis_duration_seconds": 5.37,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 6.27,
+            "output_duration_seconds": 6.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:17:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u013.mp3": {
+      "fingerprint": "6f02a0b0063e50b11b92be9f154f88e1fe7ce3dcc5e26f054890fb112d0eeea1",
+      "output": "audio/irodori/irodori-preintermediate-14-u013.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.35,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "ユイさんにとって、大切な友だちはどんな人ですか。",
+          "take": 1,
+          "tts_text": "ユイさんにとって、大切な友だちはどんな人ですか。",
+          "synthesis_duration_seconds": 3.13,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.35,
+            "output_duration_seconds": 4.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:17:23+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
