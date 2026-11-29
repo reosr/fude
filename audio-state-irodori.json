@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:33:23+00:00",
+  "updated_at": "2026-11-29T08:34:22+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -5072,6 +5072,254 @@
         }
       ],
       "generated_at": "2026-11-29T08:33:23+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-07-a05-l04.mp3": {
+      "fingerprint": "a96a86044e1c426061500138cac1cce08f5244a6be247f46e369e8d1543579b2",
+      "output": "audio/irodori/irodori-elementary1-07-a05-l04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.866,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "そうですね。先に着いたことも伝えます。",
+          "take": 1,
+          "tts_text": "そうですね。先に着いたことも伝えます。",
+          "synthesis_duration_seconds": 2.38,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 2.866,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:33:31+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-08-a01-l01.mp3": {
+      "fingerprint": "e8637d95e586cd1f9d3116f93661b7acb1688b42b01eede9a8de046a8bba9673",
+      "output": "audio/irodori/irodori-elementary1-08-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.47,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "野球をしたことがありますか。",
+          "take": 1,
+          "tts_text": "野球をしたことがありますか。",
+          "synthesis_duration_seconds": 1.76,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:33:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-08-a01-l02.mp3": {
+      "fingerprint": "90a2fe7a5d47ce82383d8217be97ef729865bd0398d6e8f640178a2259644216",
+      "output": "audio/irodori/irodori-elementary1-08-a01-l02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.222,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい。学校で一度したことがあります。",
+          "take": 1,
+          "tts_text": "はい。学校で一度したことがあります。",
+          "synthesis_duration_seconds": 2.66,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 3.222,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:33:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-08-a01-l03.mp3": {
+      "fingerprint": "243caaee7ae1c03fc6605b49f8972e6160712fd52f22589f564d7aa651cc7782",
+      "output": "audio/irodori/irodori-elementary1-08-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "そうですか。野球が好きですか。",
+          "take": 1,
+          "tts_text": "そうですか。野球が好きですか。",
+          "synthesis_duration_seconds": 2.55,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:34:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-08-a01-l04.mp3": {
+      "fingerprint": "6f28b7acb7db8168a8f5fec040d6bc12f05f5ffe3ec2f3678a6d040e118cc5dd",
+      "output": "audio/irodori/irodori-elementary1-08-a01-l04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.05,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい、好きです。",
+          "take": 1,
+          "tts_text": "はい、好きです。",
+          "synthesis_duration_seconds": 0.95,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 1.16,
+            "output_duration_seconds": 1.05,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:34:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-08-a01-l05.mp3": {
+      "fingerprint": "955391ada693d4d62557830b84dac369e61f59c39fe4d99529987de5ac3468e2",
+      "output": "audio/irodori/irodori-elementary1-08-a01-l05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "じゃあ、今度いっしょに試合を見に行きませんか。",
+          "take": 1,
+          "tts_text": "じゃあ、今度いっしょに試合を見に行きませんか。",
+          "synthesis_duration_seconds": 2.74,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:34:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-08-a02-l01.mp3": {
+      "fingerprint": "dee45c19da31f89d0bbf4be627e0cd30966214b7a26784bf945ec43fd0363697",
+      "output": "audio/irodori/irodori-elementary1-08-a02-l01.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "新しい博物館、もう行きましたか。",
+          "take": 1,
+          "tts_text": "新しい博物館、もう行きましたか。",
+          "synthesis_duration_seconds": 2.25,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:34:22+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
