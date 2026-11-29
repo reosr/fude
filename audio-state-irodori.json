@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:07:20+00:00",
+  "updated_at": "2026-11-29T12:08:25+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -44256,6 +44256,253 @@
         }
       ],
       "generated_at": "2026-11-29T12:07:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-06-a01-l04.mp3": {
+      "fingerprint": "ba81964c8891b1995289f2605386b34c6a0cc7d755260523d8127613bf824235",
+      "output": "audio/irodori/irodori-starter-06-a01-l04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.367,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "はい。ポテトとドリンクがつきます。",
+          "take": 1,
+          "tts_text": "はい。ポテトとドリンクがつきます。",
+          "synthesis_duration_seconds": 1.99,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.367,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:07:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-06-a01-l05.mp3": {
+      "fingerprint": "f00f6ef1c55f4056b174ea2f53173b94bc47128f433dc5c774ab62e3f3327677",
+      "output": "audio/irodori/irodori-starter-06-a01-l05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.19,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "デザートもありますか？",
+          "take": 1,
+          "tts_text": "デザートもありますか？",
+          "synthesis_duration_seconds": 1.27,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.19,
+            "output_duration_seconds": 2.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:07:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-06-a01-l06.mp3": {
+      "fingerprint": "c10fc0f30284fb4662792029e8b710997ebe5469668c714f75f31ae88c12eeb5",
+      "output": "audio/irodori/irodori-starter-06-a01-l06.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.152,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "はい。アイスクリームとアップルパイがあります。",
+          "take": 1,
+          "tts_text": "はい。アイスクリームとアップルパイがあります。",
+          "synthesis_duration_seconds": 2.89,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.152,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:07:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-06-a02-l01.mp3": {
+      "fingerprint": "e1bf45231a944f12b9c0935af150c36dc9de740886e9524568e5bda4006e2e0a",
+      "output": "audio/irodori/irodori-starter-06-a02-l01.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "いらっしゃいませ。ご注文は？",
+          "take": 1,
+          "tts_text": "いらっしゃいませ。ご注文は？",
+          "synthesis_duration_seconds": 2.63,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:07:57+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-06-a02-l02.mp3": {
+      "fingerprint": "d322a08661824204c19e0f52a18499c2ab1b4590b92e352dc6ea8e0f9859e832",
+      "output": "audio/irodori/irodori-starter-06-a02-l02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.99,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "チーズバーガーのセット、お願いします。",
+          "take": 1,
+          "tts_text": "チーズバーガーのセット、お願いします。",
+          "synthesis_duration_seconds": 1.97,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:08:07+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-06-a02-l03.mp3": {
+      "fingerprint": "e438aa1147dabcecc0c7e5919984dd28cd0d8e6bb20c697235dbfdf14682a7ce",
+      "output": "audio/irodori/irodori-starter-06-a02-l03.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "ドリンクは何になさいますか？",
+          "take": 1,
+          "tts_text": "ドリンクは何になさいますか？",
+          "synthesis_duration_seconds": 2.06,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:08:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-06-a02-l04.mp3": {
+      "fingerprint": "4ce5bc0997ef519f2e661a219f519744ff274c4860157f38d69764d5f283f800",
+      "output": "audio/irodori/irodori-starter-06-a02-l04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.67,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "オレンジジュースにします。",
+          "take": 1,
+          "tts_text": "オレンジジュースにします。",
+          "synthesis_duration_seconds": 1.32,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:08:25+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
