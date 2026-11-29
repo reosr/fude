@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:04:15+00:00",
+  "updated_at": "2026-11-29T13:05:25+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -400,7 +400,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-11-29T13:00:24+00:00",
+      "generated_at": "2026-11-29T13:04:38+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-05.mp3": {
@@ -437,7 +437,7 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-29T13:00:28+00:00",
+      "generated_at": "2026-11-29T13:04:53+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-01.mp3": {
@@ -473,7 +473,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-11-29T13:00:37+00:00",
+      "generated_at": "2026-11-29T13:05:11+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-02.mp3": {
@@ -509,7 +509,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-11-29T13:00:46+00:00",
+      "generated_at": "2026-11-29T13:05:25+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-03.mp3": {
