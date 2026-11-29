@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:14:26+00:00",
+  "updated_at": "2026-11-29T14:15:27+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -12635,6 +12635,258 @@
         }
       ],
       "generated_at": "2026-11-29T14:14:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-03-02.mp3": {
+      "fingerprint": "81417f8b5afab79c901761f2718b930ab771b1c161c12fab16cbe71487d1ed83",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-03-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.248,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "これからよろしくお願いします。",
+          "take": 1,
+          "tts_text": "これからよろしくお願いします。",
+          "synthesis_duration_seconds": 1.76,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.248,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:14:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-03-03.mp3": {
+      "fingerprint": "d9bf282c28a068939fce883d4854c44e9f705a033b3937e4dcafd0e33ef63b64",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-03-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.956,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "少し音を小さくしていただけますか。",
+          "take": 1,
+          "tts_text": "少し音を小さくしていただけますか。",
+          "synthesis_duration_seconds": 2.49,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 2.956,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:14:42+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-03-04.mp3": {
+      "fingerprint": "8d41a8326ad9b48443f54e3bb0c7c6b11c3a40b84e56369f9ce3a7b3802df7b0",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-03-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.219,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ご迷惑をおかけしてすみません。",
+          "take": 1,
+          "tts_text": "ご迷惑をおかけしてすみません。",
+          "synthesis_duration_seconds": 1.76,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.219,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:14:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-03-05.mp3": {
+      "fingerprint": "01d05268042320ea0f8fdf10512fd40b90bc141e41e742bd7381b33a8064a096",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-03-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.263,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "何か困ったことがあったら、教えてください。",
+          "take": 1,
+          "tts_text": "何か困ったことがあったら、教えてください。",
+          "synthesis_duration_seconds": 2.88,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 3.263,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:15:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-04-01.mp3": {
+      "fingerprint": "9d20260d390bb4276e7081bfd03a1985397cf724e0140b2643630bfca7a3195d",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-04-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.053,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "宅配便が届いています。",
+          "take": 1,
+          "tts_text": "宅配便が届いています。",
+          "synthesis_duration_seconds": 1.58,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 2.053,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:15:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-04-02.mp3": {
+      "fingerprint": "0e7103226ab845037738f761501377316e09a4ba35164cbdef64fbcc6c5d8fbe",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-04-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.157,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "宅配ボックスに入れてください。",
+          "take": 1,
+          "tts_text": "宅配ボックスに入れてください。",
+          "synthesis_duration_seconds": 1.69,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 2.157,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:15:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-04-03.mp3": {
+      "fingerprint": "38b6a969d431fa040cb2b508bf7ed8b40b225d6c6f076f0a95d0be7900c247a4",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-04-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.127,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "荷物を受け取れませんでした。",
+          "take": 1,
+          "tts_text": "荷物を受け取れませんでした。",
+          "synthesis_duration_seconds": 1.67,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 2.127,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:15:27+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
