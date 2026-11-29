@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:20:26+00:00",
+  "updated_at": "2026-11-29T08:21:20+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -2111,6 +2111,218 @@
         }
       ],
       "generated_at": "2026-11-29T08:20:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-03-a05-l04.mp3": {
+      "fingerprint": "d3c8c9cd407e7a813ac1542fd71f6e4b9d9b12fc12b14e7644e494239f5439db",
+      "output": "audio/irodori/irodori-elementary1-03-a05-l04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "秋は果物もおいしいですよね。",
+          "take": 1,
+          "tts_text": "秋は果物もおいしいですよね。",
+          "synthesis_duration_seconds": 2.05,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:20:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a01-l01.mp3": {
+      "fingerprint": "119e9b2f584c6307e86f5b69edba113890174e48bb436330251329ab86dbd4b5",
+      "output": "audio/irodori/irodori-elementary1-04-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "今日はいい天気ですね。",
+          "take": 1,
+          "tts_text": "今日はいい天気ですね。",
+          "synthesis_duration_seconds": 1.44,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:20:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a01-l02.mp3": {
+      "fingerprint": "cf4e01047aba36e0cde714000c7fb20559aeabca938c89cada1674d79545a568",
+      "output": "audio/irodori/irodori-elementary1-04-a01-l02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.079,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "そうですね。朝は少し寒かったですが、今は暖かいですね。",
+          "take": 1,
+          "tts_text": "そうですね。朝は少し寒かったですが、今は暖かいですね。",
+          "synthesis_duration_seconds": 4.78,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.71,
+            "output_duration_seconds": 5.079,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:20:56+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a01-l03.mp3": {
+      "fingerprint": "60b903735e961c91c9e400be839e4b348dd8ef4c3969012b5c3b7624b3620d9d",
+      "output": "audio/irodori/irodori-elementary1-04-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "昨日は雨でしたね。",
+          "take": 1,
+          "tts_text": "昨日は雨でしたね。",
+          "synthesis_duration_seconds": 1.4,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:21:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a01-l04.mp3": {
+      "fingerprint": "9c45fefd4c5051622d251e03ea92a70d03850a291fe62b43e726112c30a64b48",
+      "output": "audio/irodori/irodori-elementary1-04-a01-l04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.08,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい。でも、今日は晴れています。",
+          "take": 1,
+          "tts_text": "はい。でも、今日は晴れています。",
+          "synthesis_duration_seconds": 2.54,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.08,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:21:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a01-l05.mp3": {
+      "fingerprint": "7e5f44607e5f04c67eac15713adcabeeb4f045b332c88ffdcf74a55d7132b97c",
+      "output": "audio/irodori/irodori-elementary1-04-a01-l05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "気持ちがいいですね。",
+          "take": 1,
+          "tts_text": "気持ちがいいですね。",
+          "synthesis_duration_seconds": 1.31,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:21:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
