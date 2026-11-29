@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T18:00:27+00:00",
+  "updated_at": "2026-11-29T18:00:42+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -32184,6 +32184,114 @@
         }
       ],
       "generated_at": "2026-11-29T18:00:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/ざんねん.mp3": {
+      "fingerprint": "4a4bdf80a6d408e62567fc4d816fa97183b66384bb14ee7f652c11d90194ca3e",
+      "output": "audio/vocab/ざんねん.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.695,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ざんねん",
+          "take": 1,
+          "tts_text": "ざんねん。",
+          "synthesis_duration_seconds": 0.53,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.75,
+            "output_duration_seconds": 0.695,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T18:00:31+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/しあい.mp3": {
+      "fingerprint": "6e20c4990a3a296f3803708de4cd09ab085ae812f5f949adb82227feb9a5e28f",
+      "output": "audio/vocab/しあい.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.66,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "しあい",
+          "take": 1,
+          "tts_text": "しあい。",
+          "synthesis_duration_seconds": 0.43,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.66,
+            "output_duration_seconds": 0.66,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T18:00:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/しえきけい.mp3": {
+      "fingerprint": "5d5ded8ba62a07fab7f5e81c109f34e2f3b21bd040d422186e5afa56c6811e70",
+      "output": "audio/vocab/しえきけい.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.926,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "しえきけい",
+          "take": 1,
+          "tts_text": "しえきけい。",
+          "synthesis_duration_seconds": 0.73,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.97,
+            "output_duration_seconds": 0.926,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T18:00:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
