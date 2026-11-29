@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:34:24+00:00",
+  "updated_at": "2026-11-29T14:35:21+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -16465,6 +16465,224 @@
         }
       ],
       "generated_at": "2026-11-29T14:34:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-densha-12.mp3": {
+      "fingerprint": "c0e8f3e7f6c18018acedf626722b9dd0513c51ec1db68a373b32cb1b1e158952",
+      "output": "audio/n4-densha-12.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.237,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "いいえ、これは急行ですから、東京駅には止まりません。",
+          "take": 1,
+          "tts_text": "いいえ、これは急行ですから、東京駅には止まりません。",
+          "synthesis_duration_seconds": 3.78,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 4.237,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:34:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-densha-13.mp3": {
+      "fingerprint": "cf47fa6e9e57b4ecf9d69c39562048bfd0901537afc46ce8761c03ce052bbaea",
+      "output": "audio/n4-densha-13.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.634,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "それなら、どの電車に乗ったほうがいいですか。",
+          "take": 1,
+          "tts_text": "それなら、どの電車に乗ったほうがいいですか。",
+          "synthesis_duration_seconds": 2.6,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.634,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:34:45+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-densha-14.mp3": {
+      "fingerprint": "76cb2e6274f5144abd408a052d74ad404567926d21a94593d07778cdf0f0c7e9",
+      "output": "audio/n4-densha-14.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.549,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "各駅停車に乗ったほうがいいですよ。",
+          "take": 1,
+          "tts_text": "各駅停車に乗ったほうがいいですよ。",
+          "synthesis_duration_seconds": 2.09,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 2.549,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:34:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-densha-15.mp3": {
+      "fingerprint": "b2d9225034f698a55607f0b18a5ee8df937fa4b25e503a7e093d9e657b5687e5",
+      "output": "audio/n4-densha-15.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.361,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。何駅目で降りますか。",
+          "take": 1,
+          "tts_text": "わかりました。何駅目で降りますか。",
+          "synthesis_duration_seconds": 2.37,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 2.361,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:35:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-densha-16.mp3": {
+      "fingerprint": "682f7e8fcb8f41ff783532e3b62bf44ee91ce55f713b0f0305e356b944d334dd",
+      "output": "audio/n4-densha-16.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.922,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "三駅目で降りてください。",
+          "take": 1,
+          "tts_text": "三駅目で降りてください。",
+          "synthesis_duration_seconds": 1.43,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 1.922,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:35:11+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-densha-17.mp3": {
+      "fingerprint": "a8a18ddbaec7e6f680870f7ff1b8abc1d39fc9cb13e7507521312aaeae417c14",
+      "output": "audio/n4-densha-17.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.261,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "電車が来たので、カイトとメイは乗りました。",
+          "take": 1,
+          "tts_text": "電車が来たので、カイトとメイは乗りました。",
+          "synthesis_duration_seconds": 2.85,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.261,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:35:21+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
