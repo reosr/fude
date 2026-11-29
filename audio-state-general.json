@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:44:17+00:00",
+  "updated_at": "2026-11-29T14:45:25+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -18361,6 +18361,188 @@
         }
       ],
       "generated_at": "2026-11-29T14:44:17+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-pekerjaan-19.mp3": {
+      "fingerprint": "0174a92c6a4b7dfb4e3ac7b192b631eaefca347d615e68463c5c480c48ffb562",
+      "output": "audio/n4-pekerjaan-19.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.262,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ケンジは少し緊張しましたが、笑顔で店を出ました。",
+          "take": 1,
+          "tts_text": "ケンジは少し緊張しましたが、笑顔で店を出ました。",
+          "synthesis_duration_seconds": 3.88,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 4.262,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:44:31+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-pekerjaan-2.mp3": {
+      "fingerprint": "991d094b9aec2f1278cbb05d6933e581114944908bdea9cda5f30c86dc68ad75",
+      "output": "audio/n4-pekerjaan-2.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.301,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "こんにちは。面接に来たケンジです。",
+          "take": 1,
+          "tts_text": "こんにちは。面接に来たケンジです。",
+          "synthesis_duration_seconds": 2.23,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.301,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:44:39+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-pekerjaan-3.mp3": {
+      "fingerprint": "99dc910af61b56982159470986fb9477755bddd5388c4741c89f8f24d212bbba",
+      "output": "audio/n4-pekerjaan-3.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.282,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "こんにちは。私は店長のアキラです。こちらへどうぞ。",
+          "take": 1,
+          "tts_text": "こんにちは。私は店長のアキラです。こちらへどうぞ。",
+          "synthesis_duration_seconds": 4.18,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.15,
+            "output_duration_seconds": 4.282,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:44:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-pekerjaan-4.mp3": {
+      "fingerprint": "2f13d6c3fc65f2eb5910c96234e3669b159875f613c1362cb791c3d77159628c",
+      "output": "audio/n4-pekerjaan-4.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.403,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "ありがとうございます。",
+          "take": 1,
+          "tts_text": "ありがとうございます。",
+          "synthesis_duration_seconds": 1.13,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 1.403,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:45:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-pekerjaan-5.mp3": {
+      "fingerprint": "4d5c993262a48ffb449d9ee1d1478ab35c3f45a9bd626f8246cf0904e43ca91a",
+      "output": "audio/n4-pekerjaan-5.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.968,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "今日はどうしてこの仕事に応募しましたか。",
+          "take": 3,
+          "tts_text": "今日はどうしてこの仕事に応募しましたか。",
+          "synthesis_duration_seconds": 2.53,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 2.968,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:45:25+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
