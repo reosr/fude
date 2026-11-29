@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:27:24+00:00",
+  "updated_at": "2026-11-29T12:28:21+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -47283,6 +47283,253 @@
         }
       ],
       "generated_at": "2026-11-29T12:27:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a03-l03.mp3": {
+      "fingerprint": "200e1a37125bf2f26cb4faef1df29f156cda871ae1da29f7b3568a9ef5568a04",
+      "output": "audio/irodori/irodori-starter-09-a03-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ミナさんは、どこですか？",
+          "take": 1,
+          "tts_text": "ミナさんは、どこですか？",
+          "synthesis_duration_seconds": 1.71,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:27:32+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a03-l04.mp3": {
+      "fingerprint": "3df1d3cdd0013de9f54aef035bda7ac87a71947b6c227ba721296e00b0ea1dd8",
+      "output": "audio/irodori/irodori-starter-09-a03-l04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.19,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "銀行へ外出しています。12時ごろ戻ります。",
+          "take": 1,
+          "tts_text": "銀行へ外出しています。12時ごろ戻ります。",
+          "synthesis_duration_seconds": 3.31,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.19,
+            "output_duration_seconds": 4.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:27:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a03-l05.mp3": {
+      "fingerprint": "d8bdcecf76a2c32c02af9c8e96c08863c40afacd309c9353823c30a0e81ce59d",
+      "output": "audio/irodori/irodori-starter-09-a03-l05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "エマさんは？",
+          "take": 1,
+          "tts_text": "エマさんは？",
+          "synthesis_duration_seconds": 0.76,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.95,
+            "output_duration_seconds": 0.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:27:47+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a03-l06.mp3": {
+      "fingerprint": "d0986a47adc417a2683958c1ceea07d74c520082a00d2cedb8ab90cee29c3d99",
+      "output": "audio/irodori/irodori-starter-09-a03-l06.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "今日は休みです。ラウルさんは、午後1時からです。",
+          "take": 1,
+          "tts_text": "今日は休みです。ラウルさんは、午後1時からです。",
+          "synthesis_duration_seconds": 3.86,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 4.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:28:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a04-l01.mp3": {
+      "fingerprint": "8d666d6f35475f75a2572ba84a3a3d9a65928df7261fb50a5cdf2a5304620348",
+      "output": "audio/irodori/irodori-starter-09-a04-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.367,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "映画、いつがいいですか？",
+          "take": 1,
+          "tts_text": "映画、いつがいいですか？",
+          "synthesis_duration_seconds": 1.75,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.367,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:28:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a04-l02.mp3": {
+      "fingerprint": "35b05f8b0a4deac4382e71aabcd66a5c02d120d0724bdc237bd6d0fe6adfe702",
+      "output": "audio/irodori/irodori-starter-09-a04-l02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.03,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "土曜日がいいです。",
+          "take": 1,
+          "tts_text": "土曜日がいいです。",
+          "synthesis_duration_seconds": 1.03,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.03,
+            "output_duration_seconds": 2.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:28:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a04-l03.mp3": {
+      "fingerprint": "7c2cb9f145efacefecfd48fd5013b7fe80fc2e98db7b825f82cde1e33b251b4a",
+      "output": "audio/irodori/irodori-starter-09-a04-l03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.579,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "すみません。土曜日は、ちょっと……。",
+          "take": 1,
+          "tts_text": "すみません。土曜日は、ちょっと……。",
+          "synthesis_duration_seconds": 2.19,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.579,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:28:21+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
