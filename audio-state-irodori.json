@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:23:50+00:00",
+  "updated_at": "2026-11-29T12:25:23+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -46754,6 +46754,146 @@
         }
       ],
       "generated_at": "2026-11-29T12:23:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a01-l02.mp3": {
+      "fingerprint": "c963d82f5b30cad29037318d5174b5bcd4e13144bbbc73ba685c93063059e59f",
+      "output": "audio/irodori/irodori-starter-09-a01-l02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "7時ごろ起きます。",
+          "take": 1,
+          "tts_text": "7時ごろ起きます。",
+          "synthesis_duration_seconds": 1.16,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:24:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a01-l03.mp3": {
+      "fingerprint": "d475311e6fe1dd82a6c4b62c213df82e8cf199b33c38fce5288af5091cae7a39",
+      "output": "audio/irodori/irodori-starter-09-a01-l03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "そうですか。夜は、何時に寝ますか？",
+          "take": 1,
+          "tts_text": "そうですか。夜は、何時に寝ますか？",
+          "synthesis_duration_seconds": 2.84,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:25:06+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a01-l04.mp3": {
+      "fingerprint": "1b3e3c26ea181c63a359099e5b5b6dbea31bbdd52ee88dc91ec5b9ce94a99a53",
+      "output": "audio/irodori/irodori-starter-09-a01-l04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.51,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "11時半に寝ます。",
+          "take": 1,
+          "tts_text": "11時半に寝ます。",
+          "synthesis_duration_seconds": 1.22,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.51,
+            "output_duration_seconds": 2.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:25:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-09-a01-l05.mp3": {
+      "fingerprint": "14554a57fbf7310fbbef665b70a9a524746aa8f2b858e5a95e130321644c58db",
+      "output": "audio/irodori/irodori-starter-09-a01-l05.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.63,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "ときどき、朝、ジョギングをしますか？",
+          "take": 1,
+          "tts_text": "ときどき、朝、ジョギングをしますか？",
+          "synthesis_duration_seconds": 2.69,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 3.63,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:25:23+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
