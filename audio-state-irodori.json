@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:35:26+00:00",
+  "updated_at": "2026-11-29T11:36:18+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -38472,6 +38472,146 @@
         }
       ],
       "generated_at": "2026-11-29T11:35:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-16-u027.mp3": {
+      "fingerprint": "84a9c9f21c6445d6ae009d09d6ecf0d55a3a7852462dd6ef19a8a8a6246cdbfc",
+      "output": "audio/irodori/irodori-preintermediate-16-u027.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.07,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "友だちと鳥取へ行きました。砂丘の景色は本当にすてきでした。",
+          "take": 1,
+          "tts_text": "友だちと鳥取へ行きました。砂丘の景色は本当にすてきでした。",
+          "synthesis_duration_seconds": 4.1,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 5.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:35:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-16-u028.mp3": {
+      "fingerprint": "b45495840e75a6d1a4440dc98dd268c74908bb17250a9cb0ad8732d0f8e9b2be",
+      "output": "audio/irodori/irodori-preintermediate-16-u028.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "楽しかったですか。",
+          "take": 1,
+          "tts_text": "楽しかったですか。",
+          "synthesis_duration_seconds": 1.0,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:35:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-16-u029.mp3": {
+      "fingerprint": "c3a116140c36eec73d26982fabaa48717c34d9f12650ab299ba26ce684c9b607",
+      "output": "audio/irodori/irodori-preintermediate-16-u029.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.35,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "はい。でも、みんなの行きたい場所が違って、何度も相談することになりました。",
+          "take": 1,
+          "tts_text": "はい。でも、みんなの行きたい場所が違って、何度も相談することになりました。",
+          "synthesis_duration_seconds": 5.37,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 6.35,
+            "output_duration_seconds": 6.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:36:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-16-u030.mp3": {
+      "fingerprint": "f51bc3bb59296cdc65d6769e3ba6e0d59a825180aa27701a37eb4b2985ae9d43",
+      "output": "audio/irodori/irodori-preintermediate-16-u030.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "それで、どうなりましたか。",
+          "take": 1,
+          "tts_text": "それで、どうなりましたか。",
+          "synthesis_duration_seconds": 1.97,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:36:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
