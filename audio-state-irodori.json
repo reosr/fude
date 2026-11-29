@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:17:17+00:00",
+  "updated_at": "2026-11-29T09:18:25+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -14628,6 +14628,218 @@
         }
       ],
       "generated_at": "2026-11-29T09:17:17+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-03-a01-l02.mp3": {
+      "fingerprint": "48f804371cece98624e7afaa95140cae383598e22e2c502db76b530b3fa42a29",
+      "output": "audio/irodori/irodori-elementary2-03-a01-l02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.366,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "すみません。私はエビのアレルギーがあるので、食べられないんです。",
+          "take": 1,
+          "tts_text": "すみません。私はエビのアレルギーがあるので、食べられないんです。",
+          "synthesis_duration_seconds": 4.09,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.91,
+            "output_duration_seconds": 4.366,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:17:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-03-a01-l03.mp3": {
+      "fingerprint": "96201d21ba15f1cb83e88208a78d2f190c9be9107fcd13f95b56ad47019faf95",
+      "output": "audio/irodori/irodori-elementary2-03-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "そうなんですね。ほかの料理はだいじょうぶですか。",
+          "take": 1,
+          "tts_text": "そうなんですね。ほかの料理はだいじょうぶですか。",
+          "synthesis_duration_seconds": 3.43,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 4.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:17:42+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-03-a01-l04.mp3": {
+      "fingerprint": "6f975f58ad2ff86a43f2f8fce330ab7eec612a46be3f812967cd1ceab912cf78",
+      "output": "audio/irodori/irodori-elementary2-03-a01-l04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.367,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい。エビが入っていないものを選びます。",
+          "take": 1,
+          "tts_text": "はい。エビが入っていないものを選びます。",
+          "synthesis_duration_seconds": 2.82,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.367,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:17:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-03-a02-l01.mp3": {
+      "fingerprint": "d63574312306adaaedd7cb67a45841bbdf206133c7c3f0c7197f5e76dfa58346",
+      "output": "audio/irodori/irodori-elementary2-03-a02-l01.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "すみません。このカレーに卵は入っていますか。",
+          "take": 1,
+          "tts_text": "すみません。このカレーに卵は入っていますか。",
+          "synthesis_duration_seconds": 2.91,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:18:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-03-a02-l02.mp3": {
+      "fingerprint": "3f5eeef2a39530cc1c33653e794d3ffb31cfc6df6ca8f5d51ea4efcf13da653e",
+      "output": "audio/irodori/irodori-elementary2-03-a02-l02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "はい、上に目玉焼きがのっています。",
+          "take": 1,
+          "tts_text": "はい、上に目玉焼きがのっています。",
+          "synthesis_duration_seconds": 2.45,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:18:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-03-a02-l03.mp3": {
+      "fingerprint": "bbed328edd8521065e80022a2d320a28b43bb1d059d0ff9385c0ca6482884b70",
+      "output": "audio/irodori/irodori-elementary2-03-a02-l03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "そうですか。卵のアレルギーがあるので、卵抜きにできますか。",
+          "take": 1,
+          "tts_text": "そうですか。卵のアレルギーがあるので、卵抜きにできますか。",
+          "synthesis_duration_seconds": 4.59,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.39,
+            "output_duration_seconds": 5.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:18:25+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
