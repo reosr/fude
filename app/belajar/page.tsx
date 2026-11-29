@@ -108,6 +108,58 @@ const KANA_EXAMPLES: Record<string, { word: string, meaning: string }> = {
   "ヤ": { word: "ヤード", meaning: "yard" }, "ユ": { word: "ユニフォーム", meaning: "seragam" }, "ヨ": { word: "ヨーグルト", meaning: "yoghurt" },
   "ラ": { word: "ラジオ", meaning: "radio" }, "リ": { word: "リボン", meaning: "pita" }, "ル": { word: "ルール", meaning: "aturan" }, "レ": { word: "レモン", meaning: "lemon" }, "ロ": { word: "ロボット", meaning: "robot" },
   "ワ": { word: "ワイン", meaning: "anggur" }, "ヲ": { word: "ヲ", meaning: "partikel objek" }, "ン": { word: "パン", meaning: "roti" },
+  "が": { word: "がっこう", meaning: "sekolah" },
+  "ぎ": { word: "ぎんこう", meaning: "bank" },
+  "ぐ": { word: "ぐんて", meaning: "sarung tangan" },
+  "げ": { word: "げんき", meaning: "sehat" },
+  "ご": { word: "ごはん", meaning: "nasi" },
+  "ざ": { word: "ざっし", meaning: "majalah" },
+  "じ": { word: "じてんしゃ", meaning: "sepeda" },
+  "ず": { word: "ずぼん", meaning: "celana" },
+  "ぜ": { word: "ぜんぶ", meaning: "semua" },
+  "ぞ": { word: "ぞう", meaning: "gajah" },
+  "だ": { word: "だいがく", meaning: "universitas" },
+  "ぢ": { word: "はなぢ", meaning: "mimisan" },
+  "づ": { word: "つづく", meaning: "berlanjut" },
+  "で": { word: "でんしゃ", meaning: "kereta" },
+  "ど": { word: "どようび", meaning: "hari Sabtu" },
+  "ば": { word: "ばら", meaning: "mawar" },
+  "び": { word: "びょういん", meaning: "rumah sakit" },
+  "ぶ": { word: "ぶた", meaning: "babi" },
+  "べ": { word: "べんとう", meaning: "bekal makan" },
+  "ぼ": { word: "ぼうし", meaning: "topi" },
+  "ゔ": { word: "ゔ", meaning: "bunyi vu (jarang digunakan)" },
+  "ぱ": { word: "ぱん", meaning: "roti" },
+  "ぴ": { word: "ぴあの", meaning: "piano" },
+  "ぷ": { word: "ぷりん", meaning: "puding" },
+  "ぺ": { word: "ぺん", meaning: "pulpen" },
+  "ぽ": { word: "ぽすと", meaning: "kotak pos" },
+  "ガ": { word: "ガラス", meaning: "kaca" },
+  "ギ": { word: "ギター", meaning: "gitar" },
+  "グ": { word: "グミ", meaning: "permen gummy" },
+  "ゲ": { word: "ゲーム", meaning: "permainan" },
+  "ゴ": { word: "ゴルフ", meaning: "golf" },
+  "ザ": { word: "ザリガニ", meaning: "udang karang" },
+  "ジ": { word: "ジーンズ", meaning: "celana jins" },
+  "ズ": { word: "ズボン", meaning: "celana" },
+  "ゼ": { word: "ゼリー", meaning: "jeli" },
+  "ゾ": { word: "ゾウ", meaning: "gajah" },
+  "ダ": { word: "ダンス", meaning: "tarian" },
+  "ヂ": { word: "チヂミ", meaning: "panekuk Korea" },
+  "ヅ": { word: "ミカヅキ", meaning: "bulan sabit" },
+  "デ": { word: "デパート", meaning: "toserba" },
+  "ド": { word: "ドア", meaning: "pintu" },
+  "バ": { word: "バス", meaning: "bus" },
+  "ビ": { word: "ビル", meaning: "gedung" },
+  "ブ": { word: "ブーツ", meaning: "sepatu bot" },
+  "ベ": { word: "ベッド", meaning: "tempat tidur" },
+  "ボ": { word: "ボール", meaning: "bola" },
+  "ヴ": { word: "ヴァイオリン", meaning: "biola" },
+  "パ": { word: "パンダ", meaning: "panda" },
+  "ピ": { word: "ピザ", meaning: "piza" },
+  "プ": { word: "プール", meaning: "kolam renang" },
+  "ペ": { word: "ペン", meaning: "pulpen" },
+  "ポ": { word: "ポスト", meaning: "kotak pos" },
 };
 
 const HIRAGANA_GRID = [
@@ -123,6 +175,34 @@ const KATAKANA_GRID = [
   "マ", "ミ", "ム", "メ", "モ", "ヤ", null, "ユ", null, "ヨ", "ラ", "リ", "ル", "レ", "ロ",
   "ワ", null, null, null, "ヲ", "ン", null, null, null, null
 ];
+
+type KanaGridFilter = "basic" | "dakuten" | "handakuten";
+
+const KANA_GRID_FILTERS: { id: KanaGridFilter; label: string; count: string }[] = [
+  { id: "basic", label: "Dasar", count: "46 karakter" },
+  { id: "dakuten", label: "Tenten ゛", count: "20 + V khusus" },
+  { id: "handakuten", label: "Maru ゜", count: "5 karakter" },
+];
+
+const HIRAGANA_DAKUTEN_GRID = [
+  "が", "ぎ", "ぐ", "げ", "ご",
+  "ざ", "じ", "ず", "ぜ", "ぞ",
+  "だ", "ぢ", "づ", "で", "ど",
+  "ば", "び", "ぶ", "べ", "ぼ",
+  "ゔ"
+];
+
+const HIRAGANA_HANDAKUTEN_GRID = ["ぱ", "ぴ", "ぷ", "ぺ", "ぽ"];
+
+const KATAKANA_DAKUTEN_GRID = [
+  "ガ", "ギ", "グ", "ゲ", "ゴ",
+  "ザ", "ジ", "ズ", "ゼ", "ゾ",
+  "ダ", "ヂ", "ヅ", "デ", "ド",
+  "バ", "ビ", "ブ", "ベ", "ボ",
+  "ヴ"
+];
+
+const KATAKANA_HANDAKUTEN_GRID = ["パ", "ピ", "プ", "ペ", "ポ"];
 
 const levelGroups = [
   { id: "kana", title: "Langkah Pertama", subtitle: "Hiragana & Katakana", levels: ["Kana"] },
@@ -141,6 +221,7 @@ export default function Home() {
   
   const [showQuiz, setShowQuiz] = useState(false);
   const [activeKana, setActiveKana] = useState<any>(null);
+  const [kanaGridFilter, setKanaGridFilter] = useState<KanaGridFilter>("basic");
   const [grammarQuizData, setGrammarQuizData] = useState<any[] | null>(null); 
 
   const [loadedBabData, setLoadedBabData] = useState<any | null>(null);
@@ -154,6 +235,11 @@ export default function Home() {
     setSelectedBab(progress);
     setIsLoaded(true);
   }, []);
+
+  useEffect(() => {
+    setKanaGridFilter("basic");
+    setActiveKana(null);
+  }, [selectedBab]);
 
   useEffect(() => {
   if (viewMode !== "detail") return;
@@ -737,9 +823,18 @@ const findWordAt = (index: number): string | null => {
       ? loadedBabData
       : null;
 
-  const gridLayout = babMeta?.title?.includes("Hiragana")
-    ? HIRAGANA_GRID
-    : KATAKANA_GRID;
+  const isHiragana = babMeta?.title?.includes("Hiragana") ?? false;
+  const gridLayout = isHiragana
+    ? {
+        basic: HIRAGANA_GRID,
+        dakuten: HIRAGANA_DAKUTEN_GRID,
+        handakuten: HIRAGANA_HANDAKUTEN_GRID,
+      }[kanaGridFilter]
+    : {
+        basic: KATAKANA_GRID,
+        dakuten: KATAKANA_DAKUTEN_GRID,
+        handakuten: KATAKANA_HANDAKUTEN_GRID,
+      }[kanaGridFilter];
 
   return (
     <div className="max-w-5xl mx-auto space-y-8 pb-10">
@@ -816,6 +911,34 @@ const findWordAt = (index: number): string | null => {
             <h4 className="font-bold text-lg text-[#EAE6DD]">{isKanaBab ? "Daftar Huruf" : "Kosakata Baru"}</h4>
             
             {isKanaBab ? (
+              <>
+              <div className="mt-4 grid grid-cols-3 gap-2" role="group" aria-label="Pilih kelompok kana">
+                {KANA_GRID_FILTERS.map((filter) => {
+                  const isActive = kanaGridFilter === filter.id;
+
+                  return (
+                    <button
+                      key={filter.id}
+                      type="button"
+                      aria-pressed={isActive}
+                      onClick={() => setKanaGridFilter(filter.id)}
+                      className={`flex min-h-14 flex-col items-center justify-center rounded-xl border px-2 py-2 text-center transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#121110] ${
+                        isActive
+                          ? "border-[#C93438] bg-[#C93438]/15 text-[#F06A6E] shadow-[0_0_18px_rgba(201,52,56,0.12)]"
+                          : "border-[#33312E] bg-[#1E1D1B]/80 text-[#A3A099] hover:border-[#6B514A] hover:text-[#EAE6DD]"
+                      }`}
+                    >
+                      <span className="text-xs font-bold sm:text-sm">{filter.label}</span>
+                      <span className="mt-0.5 text-[9px] font-medium opacity-75 sm:text-[10px]">{filter.count}</span>
+                    </button>
+                  );
+                })}
+              </div>
+              {kanaGridFilter === "dakuten" && (
+                <p className="text-[11px] leading-relaxed text-[#817A73]">
+                  20 bentuk dakuten umum ditambah ゔ / ヴ untuk bunyi V.
+                </p>
+              )}
               <div className="grid grid-cols-5 gap-2 md:gap-4 mt-4">
                 {gridLayout.map((char, i) => {
                   if (!char) return <div key={i} className="aspect-square"></div>; 
@@ -839,6 +962,7 @@ const findWordAt = (index: number): string | null => {
                   );
                 })}
               </div>
+              </>
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {babData.vocab.map((v: any, i: number) => (
