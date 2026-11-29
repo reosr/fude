@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T17:06:52+00:00",
+  "updated_at": "2026-11-29T17:07:55+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -28836,6 +28836,42 @@
         }
       ],
       "generated_at": "2026-11-29T17:06:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/き.mp3": {
+      "fingerprint": "07607f5af1eb57e7816570e66b9a79b58b96c15b5131c6eed6d10aa497d7bdaa",
+      "output": "audio/vocab/き.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.503,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "き",
+          "take": 1,
+          "tts_text": "き。",
+          "synthesis_duration_seconds": 0.34,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.54,
+            "output_duration_seconds": 0.503,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T17:07:55+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
