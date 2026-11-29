@@ -1,15 +1,9 @@
 {
-  "started_at": "2026-11-29T07:48:20+00:00",
-  "finished_at": "2026-11-29T07:48:45+00:00",
+  "started_at": "2026-11-29T07:50:04+00:00",
+  "finished_at": "2026-11-29T07:52:54+00:00",
   "interrupted": true,
   "requested_items": 206,
-  "completed_items": 0,
-  "failed_items": 1,
-  "failures": [
-    {
-      "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-05.mp3",
-      "output": "audio/praktis/hotel-akomodasi-dialogue-02-05.mp3",
-      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
-    }
-  ]
+  "completed_items": 4,
+  "failed_items": 0,
+  "failures": []
 }
