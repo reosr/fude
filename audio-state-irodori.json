@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:48:16+00:00",
+  "updated_at": "2026-11-29T08:49:23+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -8810,6 +8810,252 @@
         }
       ],
       "generated_at": "2026-11-29T08:48:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-12-a05-l06.mp3": {
+      "fingerprint": "2da6bcd3b77fc31afe85c3f110993df787072f07283f3262cad81e635e299d1a",
+      "output": "audio/irodori/irodori-elementary1-12-a05-l06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "いいえ、ちょうどいいです。おいしいですよ。",
+          "take": 1,
+          "tts_text": "いいえ、ちょうどいいです。おいしいですよ。",
+          "synthesis_duration_seconds": 2.87,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:48:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-13-a01-l01.mp3": {
+      "fingerprint": "1ed18b1c575bc2d906f0801ddd874a377ea72de0e11a08c1ab5b2377b5118fb7",
+      "output": "audio/irodori/irodori-elementary1-13-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.27,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "すみません、会議室のモニターがつかないんですが……。",
+          "take": 1,
+          "tts_text": "すみません、会議室のモニターがつかないんですが……。",
+          "synthesis_duration_seconds": 3.31,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 4.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:48:38+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-13-a01-l02.mp3": {
+      "fingerprint": "0b11bd9f8c16111f63bf540fd3d9f404613e480bb7291d36108339e199850c53",
+      "output": "audio/irodori/irodori-elementary1-13-a01-l02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "そうですか。担当の人に連絡しますね。",
+          "take": 1,
+          "tts_text": "そうですか。担当の人に連絡しますね。",
+          "synthesis_duration_seconds": 3.11,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 4.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:48:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-13-a01-l03.mp3": {
+      "fingerprint": "3cb26f8273b72484a1c0c2305128ccb7b20d7db06c354eeafae6424c8b38e728",
+      "output": "audio/irodori/irodori-elementary1-13-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ありがとうございます。会議は午後2時からです。",
+          "take": 1,
+          "tts_text": "ありがとうございます。会議は午後2時からです。",
+          "synthesis_duration_seconds": 3.05,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:49:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-13-a01-l04.mp3": {
+      "fingerprint": "2fbd3f70f4cbc409f970eeaeeae048b6777b63429fe263f10e07bcd2eeb6a10d",
+      "output": "audio/irodori/irodori-elementary1-13-a01-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "わかりました。確認して、また連絡します。",
+          "take": 1,
+          "tts_text": "わかりました。確認して、また連絡します。",
+          "synthesis_duration_seconds": 3.03,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:49:11+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-13-a02-l01.mp3": {
+      "fingerprint": "1b72a4d94eed1c211443fa4bb6c42fc013bd2a5e63a9780f9ac560391f2100f8",
+      "output": "audio/irodori/irodori-elementary1-13-a02-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.509,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "資料の準備はどうですか。",
+          "take": 1,
+          "tts_text": "資料の準備はどうですか。",
+          "synthesis_duration_seconds": 1.67,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.509,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:49:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-13-a02-l02.mp3": {
+      "fingerprint": "04ad1981e43344f860eb96b6ac3f5694de7dd318ca812627c97e6632dbebb0de",
+      "output": "audio/irodori/irodori-elementary1-13-a02-l02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "もうすぐ終わります。",
+          "take": 1,
+          "tts_text": "もうすぐ終わります。",
+          "synthesis_duration_seconds": 1.08,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:49:23+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
