@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:28:18+00:00",
+  "updated_at": "2026-11-29T14:29:21+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -15384,6 +15384,150 @@
         }
       ],
       "generated_at": "2026-11-29T14:28:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-25.mp3": {
+      "fingerprint": "57a3d6c2b82f984ea808974be70031ece4eedb6803fa89cef18750c5ea7d662d",
+      "output": "audio/n3-pindah-rumah-25.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.284,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "引っ越しの準備はまだ続きますが、家族の顔には笑顔が戻っていました。",
+          "take": 1,
+          "tts_text": "引っ越しの準備はまだ続きますが、家族の顔には笑顔が戻っていました。",
+          "synthesis_duration_seconds": 4.9,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.03,
+            "output_duration_seconds": 5.284,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:28:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-3.mp3": {
+      "fingerprint": "b470eeeb5008eb717113ae8b39bbf9dcda0a26940b19fe8fd2e98ce4936fa857",
+      "output": "audio/n3-pindah-rumah-3.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.67,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "少しずつ片付ければ大丈夫だよ。まず、使わない物を分けよう。",
+          "take": 1,
+          "tts_text": "少しずつ片付ければ大丈夫だよ。まず、使わない物を分けよう。",
+          "synthesis_duration_seconds": 4.45,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.31,
+            "output_duration_seconds": 4.67,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:28:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-4.mp3": {
+      "fingerprint": "8358ac5f93768ea34cc7afb138fb690c3b6e85a2242e945b4d6f0452b349bc62",
+      "output": "audio/n3-pindah-rumah-4.mp3",
+      "voice_by_role": {
+        "child_female": "child_female_b"
+      },
+      "voice_ids": [
+        "child_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.153,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "この古いぬいぐるみはどうするの。まだ使えるよ。",
+          "take": 1,
+          "tts_text": "この古いぬいぐるみはどうするの。まだ使えるよ。",
+          "synthesis_duration_seconds": 3.92,
+          "audio_processing": {
+            "role": "child_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.15,
+            "output_duration_seconds": 4.153,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "child_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:29:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-5.mp3": {
+      "fingerprint": "ee0b5dd100ed6046d3b59b0ca4f0f476a8c1c73d259a89ed6e2aa27fc86e8e36",
+      "output": "audio/n3-pindah-rumah-5.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.469,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "それはエミが小さいころから持っているものね。新しい家にも持って行きましょう。",
+          "take": 1,
+          "tts_text": "それはエミが小さいころから持っているものね。新しい家にも持って行きましょう。",
+          "synthesis_duration_seconds": 5.03,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 5.469,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:29:21+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
