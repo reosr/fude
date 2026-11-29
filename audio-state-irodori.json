@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:12:57+00:00",
+  "updated_at": "2026-11-29T12:16:21+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -44888,6 +44888,76 @@
         }
       ],
       "generated_at": "2026-11-29T12:12:57+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-06-a04-l04.mp3": {
+      "fingerprint": "f9ce76e2634e7ba1558383b4f2d0cab3e4b560caeae02fff496dea7723e3a851",
+      "output": "audio/irodori/irodori-starter-06-a04-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "はい。",
+          "take": 2,
+          "tts_text": "はい。",
+          "synthesis_duration_seconds": 0.16,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 0.39,
+            "output_duration_seconds": 0.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:16:11+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-06-a04-l05.mp3": {
+      "fingerprint": "f83943095982c4e57888bf843df59a4a10fa95ee5afd07220d2093a48ce46020",
+      "output": "audio/irodori/irodori-starter-06-a04-l05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "あと、取り皿、ありますか？",
+          "take": 1,
+          "tts_text": "あと、取り皿、ありますか？",
+          "synthesis_duration_seconds": 2.54,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:16:21+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
