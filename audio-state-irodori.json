@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:21:20+00:00",
+  "updated_at": "2026-11-29T08:22:17+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -2323,6 +2323,253 @@
         }
       ],
       "generated_at": "2026-11-29T08:21:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a02-l01.mp3": {
+      "fingerprint": "e6840d71cd80af212e6eea182104a23d2f3ae3624a22684ffdeea042944b0d97",
+      "output": "audio/irodori/irodori-elementary1-04-a02-l01.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.99,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "昨日はすごい雨でしたね。",
+          "take": 1,
+          "tts_text": "昨日はすごい雨でしたね。",
+          "synthesis_duration_seconds": 1.77,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:21:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a02-l02.mp3": {
+      "fingerprint": "0f6dd25db751ff9bf33eda83be7a56ce9755476ff4eac6757c74506adece5c20",
+      "output": "audio/irodori/irodori-elementary1-04-a02-l02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "そうですね。夜まで雨が降っていました。",
+          "take": 1,
+          "tts_text": "そうですね。夜まで雨が降っていました。",
+          "synthesis_duration_seconds": 3.86,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 4.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:21:42+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a02-l03.mp3": {
+      "fingerprint": "d37fa579a7a0d99da09c951e5077caff0b7c1670fb5fd34c0b4807567371be33",
+      "output": "audio/irodori/irodori-elementary1-04-a02-l03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "今も少し降っていますか？",
+          "take": 1,
+          "tts_text": "今も少し降っていますか？",
+          "synthesis_duration_seconds": 1.58,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:21:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a02-l04.mp3": {
+      "fingerprint": "b6d4af88d471b377c34eec23743b499e0af2cea1183247617569aad20fdc69aa",
+      "output": "audio/irodori/irodori-elementary1-04-a02-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "いいえ、もうやみましたよ。",
+          "take": 1,
+          "tts_text": "いいえ、もうやみましたよ。",
+          "synthesis_duration_seconds": 2.26,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:21:57+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a03-l01.mp3": {
+      "fingerprint": "2869a37573f9f786b6ed1db6b73b38ff65c2ec719afe29885ec1a5b1fab5b0f6",
+      "output": "audio/irodori/irodori-elementary1-04-a03-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.008,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "天気予報を見ましたか？",
+          "take": 1,
+          "tts_text": "天気予報を見ましたか？",
+          "synthesis_duration_seconds": 1.33,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.008,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:22:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a03-l02.mp3": {
+      "fingerprint": "e484af1a3dd25032234ee63d5b93277a113bf213acae08bf064f11355c34302a",
+      "output": "audio/irodori/irodori-elementary1-04-a03-l02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.07,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "はい。明日は晴れるでしょう。",
+          "take": 1,
+          "tts_text": "はい。明日は晴れるでしょう。",
+          "synthesis_duration_seconds": 1.97,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 3.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:22:11+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-04-a03-l03.mp3": {
+      "fingerprint": "84076ad70939b84544f7a1cab29aab9d79658f198e991104670d864eaf7488a6",
+      "output": "audio/irodori/irodori-elementary1-04-a03-l03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.008,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "雨は降らないでしょうか？",
+          "take": 1,
+          "tts_text": "雨は降らないでしょうか？",
+          "synthesis_duration_seconds": 1.44,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.008,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:22:17+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
