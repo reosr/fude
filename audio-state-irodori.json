@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:18:19+00:00",
+  "updated_at": "2026-11-29T10:19:16+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -26727,6 +26727,181 @@
         }
       ],
       "generated_at": "2026-11-29T10:18:19+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-02-u005.mp3": {
+      "fingerprint": "c9324cc4ef88d0eb506bb967992cf56d09188ebd752b54a770356fd95a570f2c",
+      "output": "audio/irodori/irodori-preintermediate-02-u005.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "この間見た映画、どうだった？",
+          "take": 1,
+          "tts_text": "この間見た映画、どうだった？",
+          "synthesis_duration_seconds": 2.29,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:18:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-02-u006.mp3": {
+      "fingerprint": "6483c16dad8caa6d12d1ac986d76df47abb78beada19c2afdf3cbaa2ebffade2",
+      "output": "audio/irodori/irodori-preintermediate-02-u006.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "とてもよかったよ。映像がきれいだったし、音楽もすばらしかった。",
+          "take": 1,
+          "tts_text": "とてもよかったよ。映像がきれいだったし、音楽もすばらしかった。",
+          "synthesis_duration_seconds": 5.07,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.79,
+            "output_duration_seconds": 5.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:18:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-02-u007.mp3": {
+      "fingerprint": "55f9c90cae7256e0d0ffc729d1746b7fc67a55595085582e58fc8e9066be9001",
+      "output": "audio/irodori/irodori-preintermediate-02-u007.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "試合のシーン、本当にドキドキしたでしょう？",
+          "take": 1,
+          "tts_text": "試合のシーン、本当にドキドキしたでしょう？",
+          "synthesis_duration_seconds": 2.53,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:18:53+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-02-u008.mp3": {
+      "fingerprint": "10f969e63c323ae201d1f69c9af158d2f5146af1e1060efaa6bf3ef4e65f2a75",
+      "output": "audio/irodori/irodori-preintermediate-02-u008.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "うん！でも、最後の展開は少し急だった気がする。",
+          "take": 1,
+          "tts_text": "うん！でも、最後の展開は少し急だった気がする。",
+          "synthesis_duration_seconds": 3.89,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.91,
+            "output_duration_seconds": 4.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:19:07+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-02-u009.mp3": {
+      "fingerprint": "544fbe1bef152faba7ccbed607e80a4d3aaea738f64cf422d05b8dfee2cd6f67",
+      "output": "audio/irodori/irodori-preintermediate-02-u009.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "最近、何かドラマを見てる？",
+          "take": 1,
+          "tts_text": "最近、何かドラマを見てる？",
+          "synthesis_duration_seconds": 2.3,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:19:16+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
