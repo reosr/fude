@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:26:18+00:00",
+  "updated_at": "2026-11-29T14:27:26+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -15060,6 +15060,186 @@
         }
       ],
       "generated_at": "2026-11-29T14:26:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-17.mp3": {
+      "fingerprint": "dd2ce19276a054c4088d65c27bc135539aa4b7f8a5ffd3f48efffb555e3b5236",
+      "output": "audio/n3-pindah-rumah-17.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.22,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "近所の人にも、引っ越したら挨拶をしよう。",
+          "take": 1,
+          "tts_text": "近所の人にも、引っ越したら挨拶をしよう。",
+          "synthesis_duration_seconds": 2.79,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.22,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:26:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-18.mp3": {
+      "fingerprint": "410ecad09518effda0c3420c3043c2217482d6d142fd090c8d5bea37457e508e",
+      "output": "audio/n3-pindah-rumah-18.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.934,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "そうしましょう。長く住む場所だから、いい関係を作りたいわ。",
+          "take": 1,
+          "tts_text": "そうしましょう。長く住む場所だから、いい関係を作りたいわ。",
+          "synthesis_duration_seconds": 4.67,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.63,
+            "output_duration_seconds": 4.934,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:26:45+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-19.mp3": {
+      "fingerprint": "bad66331f2656586eb0d1bc7710a31c2c3fe8555f5f1ad93ca588b45b5eb08bc",
+      "output": "audio/n3-pindah-rumah-19.mp3",
+      "voice_by_role": {
+        "child_female": "child_female_b"
+      },
+      "voice_ids": [
+        "child_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.019,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "わたしも隣の子と友達になりたいな。",
+          "take": 1,
+          "tts_text": "わたしも隣の子と友達になりたいな。",
+          "synthesis_duration_seconds": 2.57,
+          "audio_processing": {
+            "role": "child_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.019,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "child_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:26:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-2.mp3": {
+      "fingerprint": "022aa6df0d4bb6b161571da7655908e55522dea89de28c4b15a0354bdfbe13ce",
+      "output": "audio/n3-pindah-rumah-2.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.003,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "荷物が思ったより多いわね。今週末までに準備が終わるかしら。",
+          "take": 1,
+          "tts_text": "荷物が思ったより多いわね。今週末までに準備が終わるかしら。",
+          "synthesis_duration_seconds": 4.61,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.71,
+            "output_duration_seconds": 5.003,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:27:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-20.mp3": {
+      "fingerprint": "010931864a3a4403da1b054e15da1b005fe8a5f78b59f15a35ccd8c4282b78fb",
+      "output": "audio/n3-pindah-rumah-20.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.393,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "きっとすぐに友達ができるよ。自分から笑顔で話しかけてみよう。",
+          "take": 1,
+          "tts_text": "きっとすぐに友達ができるよ。自分から笑顔で話しかけてみよう。",
+          "synthesis_duration_seconds": 4.22,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 4.393,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:27:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
