@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T15:44:12+00:00",
+  "updated_at": "2026-11-29T15:46:51+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -21708,6 +21708,150 @@
         }
       ],
       "generated_at": "2026-11-29T15:44:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/〜ば.mp3": {
+      "fingerprint": "cf20c0b7ea0f4ae8790dc4e68a516c20cb06be4883f4161f9606f07b8811571a",
+      "output": "audio/vocab/〜ば.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.467,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ば",
+          "take": 2,
+          "tts_text": "ば。",
+          "synthesis_duration_seconds": 0.3,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.53,
+            "output_duration_seconds": 0.467,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T15:46:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/〜ように.mp3": {
+      "fingerprint": "af7ad79bf8771678c737c6bc9e3375ccf64ca1b3e2de8480b7af172e3374635a",
+      "output": "audio/vocab/〜ように.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.666,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ように",
+          "take": 1,
+          "tts_text": "ように。",
+          "synthesis_duration_seconds": 0.49,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.72,
+            "output_duration_seconds": 0.666,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T15:46:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/〜ようにしています.mp3": {
+      "fingerprint": "b63aff667ffbb0ec72e9c5b23e5c870c21d3dc9796a04610cf2ac935dbf6024a",
+      "output": "audio/vocab/〜ようにしています.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.114,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ようにしています",
+          "take": 1,
+          "tts_text": "ようにしています。",
+          "synthesis_duration_seconds": 0.92,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.15,
+            "output_duration_seconds": 1.114,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T15:46:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/〜ようになりました.mp3": {
+      "fingerprint": "38c18e243caab264869fa3d0d519c3d8c8da1d2d3d44e35a94efced5844ff5cd",
+      "output": "audio/vocab/〜ようになりました.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.145,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ようになりました",
+          "take": 1,
+          "tts_text": "ようになりました。",
+          "synthesis_duration_seconds": 0.96,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.2,
+            "output_duration_seconds": 1.145,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T15:46:51+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
