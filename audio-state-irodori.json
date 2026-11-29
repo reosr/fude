@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:53:21+00:00",
+  "updated_at": "2026-11-29T08:54:20+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -9939,6 +9939,218 @@
         }
       ],
       "generated_at": "2026-11-29T08:53:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-14-a03-l03.mp3": {
+      "fingerprint": "f279bcde7099258acec8ff028d930bf7273a78764f1653200fd49c0928619a42",
+      "output": "audio/irodori/irodori-elementary1-14-a03-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "市役所に行かなければならないんです。",
+          "take": 1,
+          "tts_text": "市役所に行かなければならないんです。",
+          "synthesis_duration_seconds": 2.17,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:53:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-14-a03-l04.mp3": {
+      "fingerprint": "065d305c1972a41a66c4af8b95d2feb0bda5f565bbf5a8ed31b68fc95ab65e45",
+      "output": "audio/irodori/irodori-elementary1-14-a03-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。休暇届を出してください。",
+          "take": 1,
+          "tts_text": "わかりました。休暇届を出してください。",
+          "synthesis_duration_seconds": 2.68,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:53:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-14-a04-l01.mp3": {
+      "fingerprint": "b8d75486aee6519883dd3db6551acfde3c57583bcc977e64d215b0b0dc12cfe9",
+      "output": "audio/irodori/irodori-elementary1-14-a04-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.866,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "休暇届の書き方を教えてもらえませんか。",
+          "take": 1,
+          "tts_text": "休暇届の書き方を教えてもらえませんか。",
+          "synthesis_duration_seconds": 2.29,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 2.866,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:53:48+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-14-a04-l02.mp3": {
+      "fingerprint": "50b3f164d5492c44d9934f6b62a28321b0fdb3c88216f2b23b72dc0166fd35d1",
+      "output": "audio/irodori/irodori-elementary1-14-a04-l02.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.63,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "はい。ここに所属チームと氏名を書いてください。",
+          "take": 1,
+          "tts_text": "はい。ここに所属チームと氏名を書いてください。",
+          "synthesis_duration_seconds": 2.84,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 3.63,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:53:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-14-a04-l03.mp3": {
+      "fingerprint": "efc98055befa39080a844703bc50fb78f578f04bf5c5198aae8d9b122b44d869",
+      "output": "audio/irodori/irodori-elementary1-14-a04-l03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.509,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "休む期間は、どこに書きますか。",
+          "take": 1,
+          "tts_text": "休む期間は、どこに書きますか。",
+          "synthesis_duration_seconds": 1.97,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.509,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T08:54:05+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary1-14-a04-l04.mp3": {
+      "fingerprint": "9b1517cf7fc1c3ae6b0e8c43049d10ae184dbad61fcb1ea3845d075c43caecea",
+      "output": "audio/irodori/irodori-elementary1-14-a04-l04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "この「期間」のところです。理由と休み中の連絡先も書いてください。",
+          "take": 1,
+          "tts_text": "この「期間」のところです。理由と休み中の連絡先も書いてください。",
+          "synthesis_duration_seconds": 4.6,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.55,
+            "output_duration_seconds": 5.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T08:54:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
