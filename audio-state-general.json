@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:44:24+00:00",
+  "updated_at": "2026-11-29T13:45:27+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -7559,6 +7559,330 @@
         }
       ],
       "generated_at": "2026-11-29T13:44:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-02-05.mp3": {
+      "fingerprint": "134029e52867a3694d8fdff21a6f7f7c2c271790693abb5993eab33720ee96a9",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-02-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.261,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "のどが痛いです。",
+          "take": 1,
+          "tts_text": "のどが痛いです。",
+          "synthesis_duration_seconds": 0.99,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.32,
+            "output_duration_seconds": 1.261,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:44:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-02-06.mp3": {
+      "fingerprint": "c97186f8c2bdca95853c25eb92bc39b74f71a77e54d18ab88c16723baf9987b6",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-02-06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.198,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "気分が悪いです。",
+          "take": 1,
+          "tts_text": "気分が悪いです。",
+          "synthesis_duration_seconds": 1.03,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.26,
+            "output_duration_seconds": 1.198,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:44:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-02-07.mp3": {
+      "fingerprint": "bd798930c8391f39b6c02d0e66f27243616169d685e693a9d0c210e0905bfcdd",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-02-07.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.066,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "いつからですか。",
+          "take": 1,
+          "tts_text": "いつからですか。",
+          "synthesis_duration_seconds": 0.89,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.13,
+            "output_duration_seconds": 1.066,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:44:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-02-08.mp3": {
+      "fingerprint": "fb69f333eb1542fc1140d62ed37a9f724cb81a79e6d6a2cab50c2724d795099c",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-02-08.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.042,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "昨日からです。",
+          "take": 1,
+          "tts_text": "昨日からです。",
+          "synthesis_duration_seconds": 0.86,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.06,
+            "output_duration_seconds": 1.042,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:44:49+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-02-09.mp3": {
+      "fingerprint": "4572152c701bde3334d5b8bf951848f6b9682196bed2b31544da2e3042e0eee1",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-02-09.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.653,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "アレルギーがあります。",
+          "take": 1,
+          "tts_text": "アレルギーがあります。",
+          "synthesis_duration_seconds": 1.19,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 1.653,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:44:56+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-02-10.mp3": {
+      "fingerprint": "435d013a2a42061da139b2d50779dd37499295b8c68cd0e44cde6881e1d2f8a5",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-02-10.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.469,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "今、この薬を飲んでいます。",
+          "take": 1,
+          "tts_text": "今、この薬を飲んでいます。",
+          "synthesis_duration_seconds": 2.01,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 2.469,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:45:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-03-01.mp3": {
+      "fingerprint": "1fe2bc0e121f75866b765b35e3c1d3a28bbcf1abc10eb88739413b03596b68fd",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-03-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.841,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "この薬は何に効きますか。",
+          "take": 1,
+          "tts_text": "この薬は何に効きますか。",
+          "synthesis_duration_seconds": 2.37,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.841,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:45:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-03-02.mp3": {
+      "fingerprint": "d8d97e3cfb91cfc7cd11308383cb40f656a99f005ed77e60622a7a59715f078e",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-03-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.468,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "一日に何回飲めばいいですか。",
+          "take": 1,
+          "tts_text": "一日に何回飲めばいいですか。",
+          "synthesis_duration_seconds": 1.99,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.468,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:45:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-03-03.mp3": {
+      "fingerprint": "9ff7854d23ca8825256c68a679099646155d22171c2ad666010b7211097302ab",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-03-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.812,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "食後に飲んでください。",
+          "take": 1,
+          "tts_text": "食後に飲んでください。",
+          "synthesis_duration_seconds": 1.3,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 1.812,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:45:27+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
