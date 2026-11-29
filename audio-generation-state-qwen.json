@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:31:23+00:00",
+  "updated_at": "2026-11-29T07:50:19+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -63654,29 +63654,29 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-05.mp3": {
-      "fingerprint": "ecc834e99565ce012ba99b076751c0f98faaafe6cdd809ca6cb3cc7f6dee10af",
+      "fingerprint": "e7837ee79900faa80ffddad43c5140f0ea014e39d3ed8b378a4f70d495a48a85",
       "output": "audio/praktis/hotel-akomodasi-dialogue-02-05.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_a"
+        "teen_male": "teen_male_b"
       },
       "voice_ids": [
-        "teen_male_a"
+        "teen_male_b"
       ],
       "segments": [
         {
-          "duration_seconds": 2.295,
+          "duration_seconds": 1.223,
           "sample_rate": 24000,
-          "voice_id": "teen_male_a",
+          "voice_id": "teen_male_b",
           "http_status": 200,
           "input_text": "ありがとうございます。",
           "take": 1,
           "tts_text": "ありがとうございます。",
-          "synthesis_duration_seconds": 1.13,
+          "synthesis_duration_seconds": 0.88,
           "audio_processing": {
             "role": "teen_male",
             "speed": 1.12,
-            "input_duration_seconds": 2.59,
-            "output_duration_seconds": 2.295,
+            "input_duration_seconds": 1.39,
+            "output_duration_seconds": 1.223,
             "filters": [
               "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
@@ -63686,7 +63686,7 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-28T18:06:17+00:00",
+      "generated_at": "2026-11-29T07:50:08+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-01.mp3": {
@@ -63832,29 +63832,29 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-05.mp3": {
-      "fingerprint": "1aff044bf4242e1d1401e8e1c214cadd8430fd90609d0ecca5e117f1a59da597",
+      "fingerprint": "ca5b5a833abcdeda1e76336008f2812183e2771dab779bcd91bedc713a670120",
       "output": "audio/praktis/hotel-akomodasi-dialogue-03-05.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_b"
+        "teen_male": "teen_male_c"
       },
       "voice_ids": [
-        "teen_male_b"
+        "teen_male_c"
       ],
       "segments": [
         {
-          "duration_seconds": 1.866,
+          "duration_seconds": 1.509,
           "sample_rate": 24000,
-          "voice_id": "teen_male_b",
+          "voice_id": "teen_male_c",
           "http_status": 200,
           "input_text": "お世話になりました。",
-          "take": 3,
+          "take": 1,
           "tts_text": "お世話になりました。",
-          "synthesis_duration_seconds": 1.02,
+          "synthesis_duration_seconds": 0.88,
           "audio_processing": {
             "role": "teen_male",
             "speed": 1.12,
-            "input_duration_seconds": 2.11,
-            "output_duration_seconds": 1.866,
+            "input_duration_seconds": 1.71,
+            "output_duration_seconds": 1.509,
             "filters": [
               "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
@@ -63864,7 +63864,7 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-28T18:07:12+00:00",
+      "generated_at": "2026-11-29T07:50:12+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-01.mp3": {
@@ -76101,6 +76101,78 @@
         }
       ],
       "generated_at": "2026-11-28T19:31:23+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3": {
+      "fingerprint": "302855a3ab71d7cde8910adee360fa7de2ef87f676736bb16dc9e4c9358a5c91",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.749,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "昨日からです。",
+          "take": 1,
+          "tts_text": "昨日からです。",
+          "synthesis_duration_seconds": 0.6,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 0.86,
+            "output_duration_seconds": 0.749,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T07:50:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-06.mp3": {
+      "fingerprint": "bd7b39190cc93d8a194619b3eef995552f6e698542cd8628c38338d33ee0eb6f",
+      "output": "audio/praktis/restoran-makanan-dialogue-01-06.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.223,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "ありがとうございます。",
+          "take": 1,
+          "tts_text": "ありがとうございます。",
+          "synthesis_duration_seconds": 0.88,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 1.39,
+            "output_duration_seconds": 1.223,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T07:50:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
