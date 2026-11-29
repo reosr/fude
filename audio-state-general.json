@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:05:25+00:00",
+  "updated_at": "2026-11-29T13:06:24+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -546,7 +546,7 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-29T13:00:52+00:00",
+      "generated_at": "2026-11-29T13:05:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-04.mp3": {
@@ -582,7 +582,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-11-29T13:01:00+00:00",
+      "generated_at": "2026-11-29T13:05:50+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-05.mp3": {
@@ -619,7 +619,7 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-29T13:01:06+00:00",
+      "generated_at": "2026-11-29T13:06:06+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-06.mp3": {
@@ -655,7 +655,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-11-29T13:01:14+00:00",
+      "generated_at": "2026-11-29T13:06:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-01.mp3": {
