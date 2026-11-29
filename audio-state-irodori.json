@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:26:23+00:00",
+  "updated_at": "2026-11-29T09:27:13+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -16569,6 +16569,183 @@
         }
       ],
       "generated_at": "2026-11-29T09:26:23+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-05-a05-l01.mp3": {
+      "fingerprint": "3356b8f9d148813caffed96c78db5de1ff74bf9a90082233508220bf8b7dab2d",
+      "output": "audio/irodori/irodori-elementary2-05-a05-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "旅行サイトの口コミを読みましたか。",
+          "take": 1,
+          "tts_text": "旅行サイトの口コミを読みましたか。",
+          "synthesis_duration_seconds": 2.17,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:26:31+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-05-a05-l02.mp3": {
+      "fingerprint": "578fcccb1b09d644b9e9cd500ec8047b8a077032ca2d2e34942741e294aadd2c",
+      "output": "audio/irodori/irodori-elementary2-05-a05-l02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.796,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい。駅から近くて、景色がきれいだって聞きました。",
+          "take": 1,
+          "tts_text": "はい。駅から近くて、景色がきれいだって聞きました。",
+          "synthesis_duration_seconds": 3.36,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 3.796,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:26:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-05-a05-l03.mp3": {
+      "fingerprint": "78c9e866436915c01a924b69ee850cc65fe84cb00645982e8d20520326c682ce",
+      "output": "audio/irodori/irodori-elementary2-05-a05-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ほかには、どんなことが書いてありましたか。",
+          "take": 1,
+          "tts_text": "ほかには、どんなことが書いてありましたか。",
+          "synthesis_duration_seconds": 2.78,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:26:53+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-05-a05-l04.mp3": {
+      "fingerprint": "147fb8d864f9e122cbe989aa674ca06f5f4902cc0a3de426eca2e53ea07404e6",
+      "output": "audio/irodori/irodori-elementary2-05-a05-l04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.437,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "静かで、ゆっくりできるところだって書いてありました。",
+          "take": 1,
+          "tts_text": "静かで、ゆっくりできるところだって書いてありました。",
+          "synthesis_duration_seconds": 3.03,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.437,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:27:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-06-a01-l01.mp3": {
+      "fingerprint": "3e1f2998f7e94a7f62696a9ec37d8539d7b5e144b95c7505bb2c95bbcc4fc410",
+      "output": "audio/irodori/irodori-elementary2-06-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.63,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "この電車は、何時に出発しますか。",
+          "take": 1,
+          "tts_text": "この電車は、何時に出発しますか。",
+          "synthesis_duration_seconds": 2.84,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 3.63,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:27:13+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
