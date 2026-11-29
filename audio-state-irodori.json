@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:15:25+00:00",
+  "updated_at": "2026-11-29T09:16:24+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -14276,6 +14276,183 @@
         }
       ],
       "generated_at": "2026-11-29T09:15:25+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-02-a03-l04.mp3": {
+      "fingerprint": "bde0ec19dcec08f123b1aebefb6571bea26f7fe8c712b083592a79a8fb6129df",
+      "output": "audio/irodori/irodori-elementary2-02-a03-l04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "とてもやさしくて、おもしろい人ですよ。話すと楽しいです。",
+          "take": 1,
+          "tts_text": "とてもやさしくて、おもしろい人ですよ。話すと楽しいです。",
+          "synthesis_duration_seconds": 4.56,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.71,
+            "output_duration_seconds": 5.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:15:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-02-a04-l01.mp3": {
+      "fingerprint": "2792c4a54b79df69d06bf77e20e69b91d1df00f87ed22a445fb95ea52562e042",
+      "output": "audio/irodori/irodori-elementary2-02-a04-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.866,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "好きな俳優がいますか。",
+          "take": 1,
+          "tts_text": "好きな俳優がいますか。",
+          "synthesis_duration_seconds": 1.32,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 2.866,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:15:49+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-02-a04-l02.mp3": {
+      "fingerprint": "e8b50afa57e8ba0bea1a218307f2c88de3a44c822759bc8ac0ba0f5a4155f244",
+      "output": "audio/irodori/irodori-elementary2-02-a04-l02.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "私は、リクさんが好きです。演技が上手だし、声もすてきです。",
+          "take": 1,
+          "tts_text": "私は、リクさんが好きです。演技が上手だし、声もすてきです。",
+          "synthesis_duration_seconds": 5.04,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.79,
+            "output_duration_seconds": 5.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:16:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-02-a04-l03.mp3": {
+      "fingerprint": "7e7eb08ceb8eea39be061a39ce9aa96bf30cff3f4db1c93a823118f37b030aa0",
+      "output": "audio/irodori/irodori-elementary2-02-a04-l03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.437,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "好きになったきっかけは何ですか。",
+          "take": 1,
+          "tts_text": "好きになったきっかけは何ですか。",
+          "synthesis_duration_seconds": 1.48,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.437,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:16:11+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-02-a04-l04.mp3": {
+      "fingerprint": "8a3fd6ac99febe83ca56f38c5b5efe7506c7b7c931bc835296437daad24fbb84",
+      "output": "audio/irodori/irodori-elementary2-02-a04-l04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "映画を見て、好きになりました。今でも応援しています。",
+          "take": 1,
+          "tts_text": "映画を見て、好きになりました。今でも応援しています。",
+          "synthesis_duration_seconds": 3.74,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 4.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:16:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
