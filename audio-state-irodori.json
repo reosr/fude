@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:04:24+00:00",
+  "updated_at": "2026-11-29T11:05:20+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -33992,6 +33992,147 @@
         }
       ],
       "generated_at": "2026-11-29T11:04:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u035.mp3": {
+      "fingerprint": "366db6600826d0ac3253d3cdaf54943fbbcb3c6874f97e33c4210a9bb3cf5f9e",
+      "output": "audio/irodori/irodori-preintermediate-12-u035.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "今回のことで、防災の準備は大切だと思ったよ。防災リュックを用意することにしたんだ。",
+          "take": 1,
+          "tts_text": "今回のことで、防災の準備は大切だと思ったよ。防災リュックを用意することにしたんだ。",
+          "synthesis_duration_seconds": 5.73,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 6.91,
+            "output_duration_seconds": 6.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:04:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u036.mp3": {
+      "fingerprint": "66421e7d47043f21ab80cac4041f66d619f95fc96fbee757e7f0e8713660f706",
+      "output": "audio/irodori/irodori-preintermediate-12-u036.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.03,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "顔色がよくないね。何かあったの？",
+          "take": 1,
+          "tts_text": "顔色がよくないね。何かあったの？",
+          "synthesis_duration_seconds": 2.91,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 4.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:04:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u037.mp3": {
+      "fingerprint": "9852b0a13ea0e1318b4819a98252de8ddbfbe0cc72c5290b079a8276d2daa177",
+      "output": "audio/irodori/irodori-preintermediate-12-u037.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.795,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "出張の帰りに、新幹線にかばんを置き忘れてしまったんだ。",
+          "take": 1,
+          "tts_text": "出張の帰りに、新幹線にかばんを置き忘れてしまったんだ。",
+          "synthesis_duration_seconds": 3.92,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.39,
+            "output_duration_seconds": 4.795,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:05:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u038.mp3": {
+      "fingerprint": "59be79a6f96971aef9c1766e58134ce8d39af89052aa66dc52ab365a8bdfc1e2",
+      "output": "audio/irodori/irodori-preintermediate-12-u038.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "えっ、大事なものが入っていたの？",
+          "take": 1,
+          "tts_text": "えっ、大事なものが入っていたの？",
+          "synthesis_duration_seconds": 2.39,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:05:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
