@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:23:17+00:00",
+  "updated_at": "2026-11-29T11:24:09+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -36677,6 +36677,147 @@
         }
       ],
       "generated_at": "2026-11-29T11:23:17+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u006.mp3": {
+      "fingerprint": "d49c79f8c7442bcdeb7adb331654eee687935f48f7b7ccd7ff7668348c04e0ff",
+      "output": "audio/irodori/irodori-preintermediate-15-u006.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.294,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "そうなんですね。桜島だけでなく、町も歩いてみたいです。",
+          "take": 1,
+          "tts_text": "そうなんですね。桜島だけでなく、町も歩いてみたいです。",
+          "synthesis_duration_seconds": 3.98,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 4.294,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:23:31+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u007.mp3": {
+      "fingerprint": "c349222a8a69c20b11dfe3c53c0806f65885ce37840a6308bc37dfd105f43220",
+      "output": "audio/irodori/irodori-preintermediate-15-u007.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "鹿児島に行くなら、桜島にも行ってみたいんですが、どうやって行くんですか。",
+          "take": 1,
+          "tts_text": "鹿児島に行くなら、桜島にも行ってみたいんですが、どうやって行くんですか。",
+          "synthesis_duration_seconds": 4.96,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.95,
+            "output_duration_seconds": 5.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:23:48+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u008.mp3": {
+      "fingerprint": "098fddedd09b7bbd82b0f28d2e34f298d702cacd805e29e564c7a9bb0d504df6",
+      "output": "audio/irodori/irodori-preintermediate-15-u008.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "鹿児島港からフェリーに乗ると、桜島港に着きますよ。",
+          "take": 1,
+          "tts_text": "鹿児島港からフェリーに乗ると、桜島港に着きますよ。",
+          "synthesis_duration_seconds": 4.3,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.71,
+            "output_duration_seconds": 5.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:24:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-15-u009.mp3": {
+      "fingerprint": "99c22abde5531082bb258d60b7328db3d48776cb574be8d6a0704ea34e40d453",
+      "output": "audio/irodori/irodori-preintermediate-15-u009.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "どのくらいかかりますか。",
+          "take": 1,
+          "tts_text": "どのくらいかかりますか。",
+          "synthesis_duration_seconds": 1.01,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:24:09+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
