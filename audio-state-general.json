@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:24:20+00:00",
+  "updated_at": "2026-11-29T14:25:25+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -14772,6 +14772,150 @@
         }
       ],
       "generated_at": "2026-11-29T14:24:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-1.mp3": {
+      "fingerprint": "f4721cd60e1531ee589fff4a32ce09e04a0a5cc182c1ea0a4dd7db050debeb7b",
+      "output": "audio/n3-pindah-rumah-1.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.742,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "タクミとユミの家族は、来週、新しい家へ引っ越すことになりました。",
+          "take": 1,
+          "tts_text": "タクミとユミの家族は、来週、新しい家へ引っ越すことになりました。",
+          "synthesis_duration_seconds": 5.32,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.27,
+            "output_duration_seconds": 5.742,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:24:38+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-10.mp3": {
+      "fingerprint": "23c89904b76c7320e1908e2ba89bc6e56f57fb53f372b413caa98d967dd3a544",
+      "output": "audio/n3-pindah-rumah-10.mp3",
+      "voice_by_role": {
+        "child_female": "child_female_b"
+      },
+      "voice_ids": [
+        "child_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.39,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "うん。大切なものだから、なくさないようにするね。",
+          "take": 1,
+          "tts_text": "うん。大切なものだから、なくさないようにするね。",
+          "synthesis_duration_seconds": 4.04,
+          "audio_processing": {
+            "role": "child_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 4.39,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "child_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:24:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-11.mp3": {
+      "fingerprint": "7fd4d572854225b4c41e7fc48162b9cfa1b8600aae115ed3d23cb873a2526b11",
+      "output": "audio/n3-pindah-rumah-11.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.419,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "ところで、引っ越しの会社には、時間をもう一度確認したほうがいいわね。",
+          "take": 1,
+          "tts_text": "ところで、引っ越しの会社には、時間をもう一度確認したほうがいいわね。",
+          "synthesis_duration_seconds": 4.96,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.03,
+            "output_duration_seconds": 5.419,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:25:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-pindah-rumah-12.mp3": {
+      "fingerprint": "f9aa1f2bfd5ded1986c8575857b5f36f2ec10b059a84de41f366b560d5eaee4b",
+      "output": "audio/n3-pindah-rumah-12.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.271,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "昨日電話したとき、土曜日の午前九時に来ると言っていたよ。",
+          "take": 1,
+          "tts_text": "昨日電話したとき、土曜日の午前九時に来ると言っていたよ。",
+          "synthesis_duration_seconds": 3.75,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.55,
+            "output_duration_seconds": 4.271,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:25:25+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
