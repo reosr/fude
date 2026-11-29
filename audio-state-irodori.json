@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:01:23+00:00",
+  "updated_at": "2026-11-29T12:02:26+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -42776,6 +42776,286 @@
         }
       ],
       "generated_at": "2026-11-29T12:01:23+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a01-l06.mp3": {
+      "fingerprint": "095a396c27e16a309e30de6b20e589401fb759361d995c3c00a822b4591001a1",
+      "output": "audio/irodori/irodori-starter-04-a01-l06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.03,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "そうですか。すてきな写真ですね。",
+          "take": 1,
+          "tts_text": "そうですか。すてきな写真ですね。",
+          "synthesis_duration_seconds": 2.69,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 4.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:01:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a02-l01.mp3": {
+      "fingerprint": "5f0203fc68302aadf2764082e0c2491f975526f99427280417a24dc68657838f",
+      "output": "audio/irodori/irodori-starter-04-a02-l01.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "ミナさんは、何歳ですか？",
+          "take": 1,
+          "tts_text": "ミナさんは、何歳ですか？",
+          "synthesis_duration_seconds": 2.1,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:01:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a02-l02.mp3": {
+      "fingerprint": "8fdceb85b54fca65ca03b1e481ba353ffc9cebc06515626e031fe137633f3fdf",
+      "output": "audio/irodori/irodori-starter-04-a02-l02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.33,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "２５歳です。",
+          "take": 1,
+          "tts_text": "２５歳です。",
+          "synthesis_duration_seconds": 1.1,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.33,
+            "output_duration_seconds": 1.33,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:01:49+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a02-l03.mp3": {
+      "fingerprint": "a4be37ee07b9dd89798420cf617801e3ada419c7945f8e8d6737f905002ecc9f",
+      "output": "audio/irodori/irodori-starter-04-a02-l03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "そうですか。どこに住んでいますか？",
+          "take": 1,
+          "tts_text": "そうですか。どこに住んでいますか？",
+          "synthesis_duration_seconds": 2.51,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:01:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a02-l04.mp3": {
+      "fingerprint": "1d6caed9e715d7c1dabab93255b09b87a2f01783082ef8122d8f739b51cb2826",
+      "output": "audio/irodori/irodori-starter-04-a02-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "名古屋に住んでいます。",
+          "take": 1,
+          "tts_text": "名古屋に住んでいます。",
+          "synthesis_duration_seconds": 0.95,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:02:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a02-l05.mp3": {
+      "fingerprint": "4ca8c3138a6f3bc67cf6087c397223149f744a370665f0020951856903b61c3a",
+      "output": "audio/irodori/irodori-starter-04-a02-l05.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.15,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "ご家族はどこに住んでいますか？",
+          "take": 1,
+          "tts_text": "ご家族はどこに住んでいますか？",
+          "synthesis_duration_seconds": 1.73,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 3.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:02:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a02-l06.mp3": {
+      "fingerprint": "6f29288bb256710f842bea2ea6268c1e4b039a1a9db26369c07bf86ce53781ce",
+      "output": "audio/irodori/irodori-starter-04-a02-l06.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "家族は、インドネシアに住んでいます。",
+          "take": 1,
+          "tts_text": "家族は、インドネシアに住んでいます。",
+          "synthesis_duration_seconds": 2.4,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:02:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a03-l01.mp3": {
+      "fingerprint": "1e81d637e99e77efcba4b91db3c87be37900727116c8d7262c1d3a8d21728196",
+      "output": "audio/irodori/irodori-starter-04-a03-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "これ、だれですか？",
+          "take": 1,
+          "tts_text": "これ、だれですか？",
+          "synthesis_duration_seconds": 1.5,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:02:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
