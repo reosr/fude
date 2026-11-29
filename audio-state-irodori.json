@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:13:15+00:00",
+  "updated_at": "2026-11-29T11:14:24+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -35265,6 +35265,184 @@
         }
       ],
       "generated_at": "2026-11-29T11:13:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u030.mp3": {
+      "fingerprint": "801c7f2998342a98c36eac1636f4e18bc587815d9ae50ea9e00d9a5032c1cda4",
+      "output": "audio/irodori/irodori-preintermediate-13-u030.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.366,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "文化祭の準備をしたとき、お二人が最後まで協力していたことを覚えています。",
+          "take": 1,
+          "tts_text": "文化祭の準備をしたとき、お二人が最後まで協力していたことを覚えています。",
+          "synthesis_duration_seconds": 5.12,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 6.03,
+            "output_duration_seconds": 5.366,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:13:32+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u031.mp3": {
+      "fingerprint": "8dabbafd1a852df175a9635fa2aeb03e694cf95e0cb6cad262efc6b6085edd37",
+      "output": "audio/irodori/irodori-preintermediate-13-u031.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.867,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "これからも、お互いを大切にして、笑顔の多い毎日を作っていってください。お二人の幸せを心からお祈りします。",
+          "take": 1,
+          "tts_text": "これからも、お互いを大切にして、笑顔の多い毎日を作っていってください。お二人の幸せを心からお祈りします。",
+          "synthesis_duration_seconds": 7.83,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 8.83,
+            "output_duration_seconds": 7.867,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:13:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u032.mp3": {
+      "fingerprint": "f2c8d737ad811b5c1344184e3c1caaa90a99009e1e03d2f1f2148a76e54b33d7",
+      "output": "audio/irodori/irodori-preintermediate-13-u032.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.008,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "ご清聴ありがとうございました。",
+          "take": 1,
+          "tts_text": "ご清聴ありがとうございました。",
+          "synthesis_duration_seconds": 1.44,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.008,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:14:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u033.mp3": {
+      "fingerprint": "3ee8eb259b8d1a4ad1f1e4c3592497937f491236e8c0f11a157475b0cced2bd9",
+      "output": "audio/irodori/irodori-preintermediate-13-u033.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "心のこもったスピーチをありがとうございました。",
+          "take": 1,
+          "tts_text": "心のこもったスピーチをありがとうございました。",
+          "synthesis_duration_seconds": 2.56,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:14:14+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u001.mp3": {
+      "fingerprint": "20af9fa9444829f4989b6689be67d7fe20c96642e6bb79f0d753cbe469532b8c",
+      "output": "audio/irodori/irodori-preintermediate-14-u001.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.63,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "最近、友だちのことでちょっと困っているんです。",
+          "take": 1,
+          "tts_text": "最近、友だちのことでちょっと困っているんです。",
+          "synthesis_duration_seconds": 2.76,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 3.63,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:14:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
