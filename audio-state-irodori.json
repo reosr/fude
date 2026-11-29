@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:12:16+00:00",
+  "updated_at": "2026-11-29T11:13:15+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -35157,6 +35157,114 @@
         }
       ],
       "generated_at": "2026-11-29T11:12:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u027.mp3": {
+      "fingerprint": "98d08462af17199130245aa2f09864f4503b731d5874b623788e8f3e3075c1ca",
+      "output": "audio/irodori/irodori-preintermediate-13-u027.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.937,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "皆様、本日はお忙しい中、お集まりいただき、ありがとうございます。",
+          "take": 1,
+          "tts_text": "皆様、本日はお忙しい中、お集まりいただき、ありがとうございます。",
+          "synthesis_duration_seconds": 4.68,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.55,
+            "output_duration_seconds": 4.937,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:12:32+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u028.mp3": {
+      "fingerprint": "7d53baaa6e7b4681f010b5d0ef58b950bd80c7d09f11a7f9891a7cb28a150625",
+      "output": "audio/irodori/irodori-preintermediate-13-u028.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.508,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "私は大学時代から、お二人と同じサークルで活動していました。",
+          "take": 1,
+          "tts_text": "私は大学時代から、お二人と同じサークルで活動していました。",
+          "synthesis_duration_seconds": 4.17,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 4.508,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:12:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u029.mp3": {
+      "fingerprint": "bbf3d21747ff0248b7da303b5dcd92e299bdfdedf19d56f3d701aa2674c4d352",
+      "output": "audio/irodori/irodori-preintermediate-13-u029.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.794,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "ユイさんはいつも明るく、困っている人に声をかけてくれる人でした。ケンジさんは落ち着いていて、みんなの話をよく聞いてくれました。",
+          "take": 1,
+          "tts_text": "ユイさんはいつも明るく、困っている人に声をかけてくれる人でした。ケンジさんは落ち着いていて、みんなの話をよく聞いてくれました。",
+          "synthesis_duration_seconds": 8.94,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 9.87,
+            "output_duration_seconds": 8.794,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:13:15+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
