@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:58:26+00:00",
+  "updated_at": "2026-11-29T10:59:19+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -33040,6 +33040,184 @@
         }
       ],
       "generated_at": "2026-11-29T10:58:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u008.mp3": {
+      "fingerprint": "a810aac96888fd3b61acca9b1e5d676abbd2a1a35bd02dd3a401e552d25ab6b6",
+      "output": "audio/irodori/irodori-preintermediate-12-u008.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.581,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "救急です。救急車をお願いします。",
+          "take": 1,
+          "tts_text": "救急です。救急車をお願いします。",
+          "synthesis_duration_seconds": 3.02,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 3.581,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:58:38+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u009.mp3": {
+      "fingerprint": "09fbf806eeb6667666db66c4f576e145accdaefac09b58921ab29474d74bf1a9",
+      "output": "audio/irodori/irodori-preintermediate-12-u009.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "場所はどこですか。",
+          "take": 1,
+          "tts_text": "場所はどこですか。",
+          "synthesis_duration_seconds": 1.16,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:58:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u010.mp3": {
+      "fingerprint": "c6c00e214c29186cd60da6600669bd2e7c9268d3cbe20a7951c199a1d052f185",
+      "output": "audio/irodori/irodori-preintermediate-12-u010.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.723,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "中央公園の北側の入口です。大きな時計の近くです。",
+          "take": 1,
+          "tts_text": "中央公園の北側の入口です。大きな時計の近くです。",
+          "synthesis_duration_seconds": 4.44,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.31,
+            "output_duration_seconds": 4.723,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:58:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u011.mp3": {
+      "fingerprint": "012084645e214dbf49fe84c1f7b3c71403d21f0d8717a7230270f312eec25841",
+      "output": "audio/irodori/irodori-preintermediate-12-u011.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.1,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "どうしましたか。",
+          "take": 1,
+          "tts_text": "どうしましたか。",
+          "synthesis_duration_seconds": 0.88,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.1,
+            "output_duration_seconds": 1.1,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:59:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u012.mp3": {
+      "fingerprint": "3a9e3f311a9b7ea8e2f4c531c8efdeefa8aec1d7f1bf34b3f17e88cd6c27f0ef",
+      "output": "audio/irodori/irodori-preintermediate-12-u012.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.438,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "男性が倒れています。意識はあるようですが、足をけがしているようです。",
+          "take": 1,
+          "tts_text": "男性が倒れています。意識はあるようですが、足をけがしているようです。",
+          "synthesis_duration_seconds": 5.29,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 6.11,
+            "output_duration_seconds": 5.438,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:59:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
