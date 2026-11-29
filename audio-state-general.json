@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:21:28+00:00",
+  "updated_at": "2026-11-29T14:22:20+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -14262,6 +14262,152 @@
         }
       ],
       "generated_at": "2026-11-29T14:21:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-22.mp3": {
+      "fingerprint": "e7c5ce97973a1e46b823e9545659c531e5cc3d9b95e00257dce9d171a77113ad",
+      "output": "audio/n3-ke-polisi-22.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.091,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい。歴史のある場所を見て回りたいと思っています。",
+          "take": 1,
+          "tts_text": "はい。歴史のある場所を見て回りたいと思っています。",
+          "synthesis_duration_seconds": 3.13,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 3.091,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:21:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-23.mp3": {
+      "fingerprint": "349fa576ebca8520b7945bc5f12cd15b3671a4271a99f465a64528d710ccd625",
+      "output": "audio/n3-ke-polisi-23.mp3",
+      "voice_by_role": {
+        "elderly_male": "elderly_male_a"
+      },
+      "voice_ids": [
+        "elderly_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.003,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "それなら、お寺の近くにある資料館にも寄ってみるといいでしょう。",
+          "take": 1,
+          "tts_text": "それなら、お寺の近くにある資料館にも寄ってみるといいでしょう。",
+          "synthesis_duration_seconds": 4.55,
+          "audio_processing": {
+            "role": "elderly_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.31,
+            "output_duration_seconds": 5.003,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "elderly_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:21:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-24.mp3": {
+      "fingerprint": "71e69e6720629163bdd81a6e3cda88917eac11ffe67c7cb13fc1a6c022e52ee2",
+      "output": "audio/n3-ke-polisi-24.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.228,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "資料館では、この町の歴史について学べるんですか。",
+          "take": 1,
+          "tts_text": "資料館では、この町の歴史について学べるんですか。",
+          "synthesis_duration_seconds": 3.22,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 3.228,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:22:07+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-25.mp3": {
+      "fingerprint": "8c22d27c7f639a6f1cf3201bf5c92cd1606a51b9a27b15634ae33563eb8d7cb1",
+      "output": "audio/n3-ke-polisi-25.mp3",
+      "voice_by_role": {
+        "elderly_male": "elderly_male_b"
+      },
+      "voice_ids": [
+        "elderly_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.886,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "もちろんです。昔の写真や道具も展示されています。",
+          "take": 1,
+          "tts_text": "もちろんです。昔の写真や道具も展示されています。",
+          "synthesis_duration_seconds": 3.86,
+          "audio_processing": {
+            "role": "elderly_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 3.886,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "elderly_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:22:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
