@@ -2,7 +2,7 @@
   "schema_version": 1,
   "mode": "random_non_repeating",
   "scope": "manifest_item",
-  "updated_at": "2026-11-29T08:07:38+00:00",
+  "updated_at": "2026-11-29T12:58:58+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "teen_female": "teen_female_a"
