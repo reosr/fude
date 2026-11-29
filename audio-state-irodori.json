@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:00:16+00:00",
+  "updated_at": "2026-11-29T11:01:20+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -33359,6 +33359,181 @@
         }
       ],
       "generated_at": "2026-11-29T11:00:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u017.mp3": {
+      "fingerprint": "c9b97953566849ef7f920760d99172b62a04d5279091ce165d8e71b448902d38",
+      "output": "audio/irodori/irodori-preintermediate-12-u017.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.75,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "事故です。交差点で自転車と車がぶつかりました。",
+          "take": 1,
+          "tts_text": "事故です。交差点で自転車と車がぶつかりました。",
+          "synthesis_duration_seconds": 3.93,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 4.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:00:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u018.mp3": {
+      "fingerprint": "423e2f0f701b32b6de533ecccd47fca06f830adcc82fd4b077d980edea4589b9",
+      "output": "audio/irodori/irodori-preintermediate-12-u018.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "場所はどこですか。",
+          "take": 1,
+          "tts_text": "場所はどこですか。",
+          "synthesis_duration_seconds": 1.03,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:00:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u019.mp3": {
+      "fingerprint": "319b6468f26529842057a08b36fb63faddb44ab52b2fdce95237b9f5c9650930",
+      "output": "audio/irodori/irodori-preintermediate-12-u019.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.87,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "さくら町二丁目の交差点です。近くにガソリンスタンドがあります。",
+          "take": 1,
+          "tts_text": "さくら町二丁目の交差点です。近くにガソリンスタンドがあります。",
+          "synthesis_duration_seconds": 4.69,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 5.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:00:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u020.mp3": {
+      "fingerprint": "19990c4510dae3ecff3c99b44c7b0035af1e5b5d04d3311eced2f37c6d24f162",
+      "output": "audio/irodori/irodori-preintermediate-12-u020.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.27,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "けがをした人はいますか。救急車も必要ですか。",
+          "take": 1,
+          "tts_text": "けがをした人はいますか。救急車も必要ですか。",
+          "synthesis_duration_seconds": 3.37,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 4.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:01:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u021.mp3": {
+      "fingerprint": "7cd44193ceb766b8536bcda5a87a1cb56cf033211fa4f1b3617a9da9a2ce8ee0",
+      "output": "audio/irodori/irodori-preintermediate-12-u021.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.87,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "一人、けがをした人がいるようです。救急車もお願いします。",
+          "take": 1,
+          "tts_text": "一人、けがをした人がいるようです。救急車もお願いします。",
+          "synthesis_duration_seconds": 4.88,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 5.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:01:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
