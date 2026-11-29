@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:41:27+00:00",
+  "updated_at": "2026-11-29T11:42:20+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -39315,6 +39315,112 @@
         }
       ],
       "generated_at": "2026-11-29T11:41:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-17-u020.mp3": {
+      "fingerprint": "f560af3549cdca991fab1f3f0394ec794e74b0acfdabdb072657f94fd250d941",
+      "output": "audio/irodori/irodori-preintermediate-17-u020.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.03,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "手書きのメモを読むのが少し難しいので、仕事の連絡をメッセージでも確認できるようにしていただければと思います。",
+          "take": 1,
+          "tts_text": "手書きのメモを読むのが少し難しいので、仕事の連絡をメッセージでも確認できるようにしていただければと思います。",
+          "synthesis_duration_seconds": 7.06,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 8.03,
+            "output_duration_seconds": 8.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:41:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-17-u021.mp3": {
+      "fingerprint": "0b3509f66ce3c0cc553d067aa764adaf0d360bce32790e03f3d2fed5d6320c66",
+      "output": "audio/irodori/irodori-preintermediate-17-u021.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.51,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "なるほど。大切な連絡から、メッセージでも送るようにできるか考えてみます。",
+          "take": 1,
+          "tts_text": "なるほど。大切な連絡から、メッセージでも送るようにできるか考えてみます。",
+          "synthesis_duration_seconds": 5.64,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.51,
+            "output_duration_seconds": 6.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:42:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-17-u022.mp3": {
+      "fingerprint": "41cc3a90635f86560dca2403bd9a281057fcee3780c0524ef3f3b3dc3197df03",
+      "output": "audio/irodori/irodori-preintermediate-17-u022.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.437,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "最近、仕事のことで少し悩んでいるんです。",
+          "take": 1,
+          "tts_text": "最近、仕事のことで少し悩んでいるんです。",
+          "synthesis_duration_seconds": 3.1,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.437,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:42:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
