@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:51:19+00:00",
+  "updated_at": "2026-11-29T11:52:25+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -40514,6 +40514,146 @@
         }
       ],
       "generated_at": "2026-11-29T11:51:19+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u028.mp3": {
+      "fingerprint": "97aaf34eea73df8177e42066d8974f90485153c9e32aa55e489889b161268a41",
+      "output": "audio/irodori/irodori-preintermediate-18-u028.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.91,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "お客様の様子を見て、必要な案内を考えることができます。また、簡単な質問なら日本語で対応できます。",
+          "take": 1,
+          "tts_text": "お客様の様子を見て、必要な案内を考えることができます。また、簡単な質問なら日本語で対応できます。",
+          "synthesis_duration_seconds": 7.85,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 8.91,
+            "output_duration_seconds": 8.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:51:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u029.mp3": {
+      "fingerprint": "d8ca6c823e6a293071c884e519b7c0076c4fc45099be44b67a2578fd6dc87bc0",
+      "output": "audio/irodori/irodori-preintermediate-18-u029.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "この仕事に応募した理由を教えてください。",
+          "take": 1,
+          "tts_text": "この仕事に応募した理由を教えてください。",
+          "synthesis_duration_seconds": 2.55,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:51:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-18-u030.mp3": {
+      "fingerprint": "faaccc7a75192b36d09267dcf8d57ed49e54dc0d14ad12036dccafd691cb07b1",
+      "output": "audio/irodori/irodori-preintermediate-18-u030.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.51,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "人と話すことが好きで、これまでの経験も活かせると思いました。こちらで働かせていただければ、うれしいです。",
+          "take": 1,
+          "tts_text": "人と話すことが好きで、これまでの経験も活かせると思いました。こちらで働かせていただければ、うれしいです。",
+          "synthesis_duration_seconds": 7.57,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 8.51,
+            "output_duration_seconds": 8.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:52:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-01-a01-l01.mp3": {
+      "fingerprint": "55767dcb8cfef1a1d49cdab785b1da5ab2c201ea5eb60b720f225ef349dd6312",
+      "output": "audio/irodori/irodori-starter-01-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.79,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "おはようございます。",
+          "take": 1,
+          "tts_text": "おはようございます。",
+          "synthesis_duration_seconds": 0.83,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.79,
+            "output_duration_seconds": 1.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:52:25+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
