@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:11:27+00:00",
+  "updated_at": "2026-11-29T13:12:24+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -1717,6 +1717,261 @@
         }
       ],
       "generated_at": "2026-11-29T13:11:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-05.mp3": {
+      "fingerprint": "1d5cbabb6ec2b3ed3b47f7faac4f9bbf24ccf9fdd77342c99397722d6fc6877e",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.654,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ありがとうございます。",
+          "take": 1,
+          "tts_text": "ありがとうございます。",
+          "synthesis_duration_seconds": 1.2,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.35,
+            "output_duration_seconds": 1.654,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:11:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-01.mp3": {
+      "fingerprint": "aa76ff8809c6f75e5fefdcf3e21685d2e1a58866963d3c7fdbeee102203869b2",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.241,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "もしもし、山田さんですか。",
+          "take": 1,
+          "tts_text": "もしもし、山田さんですか。",
+          "synthesis_duration_seconds": 1.77,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.241,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:11:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-02.mp3": {
+      "fingerprint": "0277a2c532ee6da61a69a475cdfb179811f473a41f8978c195b52b7f83cf3b66",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.016,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "はい、そうです。",
+          "take": 1,
+          "tts_text": "はい、そうです。",
+          "synthesis_duration_seconds": 0.93,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 1.18,
+            "output_duration_seconds": 1.016,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:11:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-03.mp3": {
+      "fingerprint": "18ace4ce8d2b38b935c59ff1e119b29f3d31fcfe12509fb36a96bbeb13574b92",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.198,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "今、お時間よろしいですか。",
+          "take": 1,
+          "tts_text": "今、お時間よろしいですか。",
+          "synthesis_duration_seconds": 1.74,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.198,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:11:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-04.mp3": {
+      "fingerprint": "817a0a505d24552854d89ed34d437411bd41a6dd12a7417a61b097b6c3cbc993",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.659,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい、大丈夫ですよ。どうしましたか。",
+          "take": 1,
+          "tts_text": "はい、大丈夫ですよ。どうしましたか。",
+          "synthesis_duration_seconds": 3.18,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 2.659,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:12:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-05.mp3": {
+      "fingerprint": "d30853bd4552c602b45ec84ab1cede743f5a810cae109614806c85e4c4196f56",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.373,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "土曜日に一緒に映画を見に行きませんか。",
+          "take": 1,
+          "tts_text": "土曜日に一緒に映画を見に行きませんか。",
+          "synthesis_duration_seconds": 2.91,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 3.373,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:12:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-06.mp3": {
+      "fingerprint": "eb5990c2eeafa9a6afb680a3d34a9f8a9ee994ac2bbccd6069a7fd50566cef0a",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-06.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.188,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "いいですね。ぜひ行きましょう。",
+          "take": 1,
+          "tts_text": "いいですね。ぜひ行きましょう。",
+          "synthesis_duration_seconds": 2.19,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 2.188,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:12:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
