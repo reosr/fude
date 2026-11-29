@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:53:55+00:00",
+  "updated_at": "2026-11-29T14:55:24+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -20183,6 +20183,115 @@
         }
       ],
       "generated_at": "2026-11-29T14:53:55+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n5-ichiba-10.mp3": {
+      "fingerprint": "b0614102b1d6087b522f957069184bbfac8a732d18c9b8cc4218557314035742",
+      "output": "audio/n5-ichiba-10.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.623,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "にんじんも二本ください。",
+          "take": 1,
+          "tts_text": "にんじんも二本ください。",
+          "synthesis_duration_seconds": 1.34,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 1.623,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:55:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n5-ichiba-11.mp3": {
+      "fingerprint": "626d2bd58b43b34f9f3ddd3b9175efbc49dbe4e9a240cdd421b83cf11dcda6eb",
+      "output": "audio/n5-ichiba-11.mp3",
+      "voice_by_role": {
+        "elderly_male": "elderly_male_b"
+      },
+      "voice_ids": [
+        "elderly_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.64,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "はい。全部で四百円です。",
+          "take": 1,
+          "tts_text": "はい。全部で四百円です。",
+          "synthesis_duration_seconds": 2.24,
+          "audio_processing": {
+            "role": "elderly_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.64,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "elderly_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:55:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n5-ichiba-12.mp3": {
+      "fingerprint": "2486cf24ac4ad3e75b147fed293d3a0a256b9a8ae55d64e107e45b27d8935459",
+      "output": "audio/n5-ichiba-12.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.221,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ダイキはお金を払って、野菜を持って家に帰りました。",
+          "take": 1,
+          "tts_text": "ダイキはお金を払って、野菜を持って家に帰りました。",
+          "synthesis_duration_seconds": 3.83,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.15,
+            "output_duration_seconds": 4.221,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:55:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
