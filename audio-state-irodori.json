@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:45:25+00:00",
+  "updated_at": "2026-11-29T10:46:26+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -31137,6 +31137,112 @@
         }
       ],
       "generated_at": "2026-11-29T10:45:25+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-10-u002.mp3": {
+      "fingerprint": "6e619ba5f2edfdf4ff1aebbba825f6eb51125f386cf6a05893d0cf6e183c8497",
+      "output": "audio/irodori/irodori-preintermediate-10-u002.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.35,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "日本語学習のポータルサイトを見てるよ。レベルや目的に合わせて、講座やアプリを選べるんだ。",
+          "take": 1,
+          "tts_text": "日本語学習のポータルサイトを見てるよ。レベルや目的に合わせて、講座やアプリを選べるんだ。",
+          "synthesis_duration_seconds": 6.85,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 8.35,
+            "output_duration_seconds": 8.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:45:48+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-10-u003.mp3": {
+      "fingerprint": "7b58cf5e6391526abe29733b06fdf7a6674174aa4148b9542de4cae9838d435a",
+      "output": "audio/irodori/irodori-preintermediate-10-u003.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.367,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "どんな講座があるの？",
+          "take": 1,
+          "tts_text": "どんな講座があるの？",
+          "synthesis_duration_seconds": 1.2,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.367,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:45:56+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-10-u004.mp3": {
+      "fingerprint": "f8be26325b4f9bb95573d3f4ac01fb630531f0fa359cc82c5cdf7aa3591b44b6",
+      "output": "audio/irodori/irodori-preintermediate-10-u004.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 10.67,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "基礎的な文法を勉強する講座や、会話を練習する動画があるよ。私は会話を練習したいから、字幕付きの動画を選んだんだ。",
+          "take": 1,
+          "tts_text": "基礎的な文法を勉強する講座や、会話を練習する動画があるよ。私は会話を練習したいから、字幕付きの動画を選んだんだ。",
+          "synthesis_duration_seconds": 9.47,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 10.67,
+            "output_duration_seconds": 10.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:46:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
