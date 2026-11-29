@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:12:26+00:00",
+  "updated_at": "2026-11-29T09:13:26+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -13607,6 +13607,218 @@
         }
       ],
       "generated_at": "2026-11-29T09:12:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-01-a04-l01.mp3": {
+      "fingerprint": "ebb602503b7256e350ad846993c6f0e61952db6bab47922c051584d7d2ef57bf",
+      "output": "audio/irodori/irodori-elementary2-01-a04-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.08,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "日本に来る前は、何をしていましたか。",
+          "take": 1,
+          "tts_text": "日本に来る前は、何をしていましたか。",
+          "synthesis_duration_seconds": 2.55,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.08,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:12:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-01-a04-l02.mp3": {
+      "fingerprint": "8247f8e2940d56cf37f46307286ef902e454ecf3c4abcf4a2a32e18d977d322f",
+      "output": "audio/irodori/irodori-elementary2-01-a04-l02.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "学校で日本語を勉強していました。",
+          "take": 1,
+          "tts_text": "学校で日本語を勉強していました。",
+          "synthesis_duration_seconds": 1.95,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:12:43+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-01-a04-l03.mp3": {
+      "fingerprint": "89037afd5b6e70918ebaf7598c9942753d14a90662ab73986f67e70f006388a4",
+      "output": "audio/irodori/irodori-elementary2-01-a04-l03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.938,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "そうですか。日本語の勉強はどうでしたか。",
+          "take": 1,
+          "tts_text": "そうですか。日本語の勉強はどうでしたか。",
+          "synthesis_duration_seconds": 2.42,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 2.938,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:12:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-01-a04-l04.mp3": {
+      "fingerprint": "3c09687f61360dd02d7110ef035d30230235813d802ae93290903a7ab8f130e4",
+      "output": "audio/irodori/irodori-elementary2-01-a04-l04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "楽しかったです。日本の文化についても勉強しました。",
+          "take": 1,
+          "tts_text": "楽しかったです。日本の文化についても勉強しました。",
+          "synthesis_duration_seconds": 3.68,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 4.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:13:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-01-a05-l01.mp3": {
+      "fingerprint": "981b325a7ea24ae9969068592dec32752ecac9150b43379be6a28fb8e20b9ad2",
+      "output": "audio/irodori/irodori-elementary2-01-a05-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "日本語のグループに自己紹介を書きましたか。",
+          "take": 1,
+          "tts_text": "日本語のグループに自己紹介を書きましたか。",
+          "synthesis_duration_seconds": 2.76,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:13:14+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-01-a05-l02.mp3": {
+      "fingerprint": "fcbf079f0bc65174d33452940821aa494d38ab42062c6cf4409c3fb6af1571da",
+      "output": "audio/irodori/irodori-elementary2-01-a05-l02.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.43,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "はい。出身や趣味、日本語の勉強について書きました。",
+          "take": 1,
+          "tts_text": "はい。出身や趣味、日本語の勉強について書きました。",
+          "synthesis_duration_seconds": 3.72,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 4.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:13:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
