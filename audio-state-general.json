@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:46:26+00:00",
+  "updated_at": "2026-11-29T14:47:27+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -18725,6 +18725,189 @@
         }
       ],
       "generated_at": "2026-11-29T14:46:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-perpustakaan-10.mp3": {
+      "fingerprint": "08f2eb6508c3fadaeeb2fe7064740e2fc3ea095f28c634d3eaa2a66c7b02c8fc",
+      "output": "audio/n4-perpustakaan-10.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.343,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "ありがとうございます。一度に何冊まで借りられますか。",
+          "take": 1,
+          "tts_text": "ありがとうございます。一度に何冊まで借りられますか。",
+          "synthesis_duration_seconds": 3.4,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.35,
+            "output_duration_seconds": 3.343,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:46:39+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-perpustakaan-11.mp3": {
+      "fingerprint": "421a3d1035b566055f85a34b525a8fd8b95d80e9eb58490e12cd816eed8b28ef",
+      "output": "audio/n4-perpustakaan-11.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.224,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "五冊までです。期間は二週間ですよ。",
+          "take": 1,
+          "tts_text": "五冊までです。期間は二週間ですよ。",
+          "synthesis_duration_seconds": 2.76,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 3.224,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:46:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-perpustakaan-12.mp3": {
+      "fingerprint": "e51bbb6ba74557d48d51bd6f95cb74c17d47eda9599405228bfd00c257be03da",
+      "output": "audio/n4-perpustakaan-12.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.842,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "返す日に来られないときは、どうすればいいですか。",
+          "take": 1,
+          "tts_text": "返す日に来られないときは、どうすればいいですか。",
+          "synthesis_duration_seconds": 2.74,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 2.842,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:47:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-perpustakaan-13.mp3": {
+      "fingerprint": "7346b9d7d2a50a782abce33862423dbea5448a093a36dc263a88ba9b0758c7ce",
+      "output": "audio/n4-perpustakaan-13.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.476,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "次の人が予約していなければ、延長できます。",
+          "take": 1,
+          "tts_text": "次の人が予約していなければ、延長できます。",
+          "synthesis_duration_seconds": 3.0,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.19,
+            "output_duration_seconds": 3.476,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:47:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n4-perpustakaan-14.mp3": {
+      "fingerprint": "99e858dd06292d55e1b62748aec3f48b6f73fa84467090f1b235a6f0b75acdfc",
+      "output": "audio/n4-perpustakaan-14.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.02,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "それは便利ですね。日本語の小説はどこにありますか。",
+          "take": 1,
+          "tts_text": "それは便利ですね。日本語の小説はどこにありますか。",
+          "synthesis_duration_seconds": 4.28,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 4.02,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:47:27+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
