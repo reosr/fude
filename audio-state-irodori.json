@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:00:04+00:00",
+  "updated_at": "2026-11-29T12:01:23+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -42669,6 +42669,113 @@
         }
       ],
       "generated_at": "2026-11-29T12:00:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a01-l03.mp3": {
+      "fingerprint": "365c9273c605425bb9d127253913e3c1c810d003fc8123983667d0d92ac8f868",
+      "output": "audio/irodori/irodori-starter-04-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.959,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "父と母です。",
+          "take": 1,
+          "tts_text": "父と母です。",
+          "synthesis_duration_seconds": 0.87,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 1.1,
+            "output_duration_seconds": 0.959,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:01:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a01-l04.mp3": {
+      "fingerprint": "2140f600db0aa3effb0454e65814fddefc3604dde1cc75061d7a7303572bab28",
+      "output": "audio/irodori/irodori-starter-04-a01-l04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.27,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "こちらの人は？",
+          "take": 1,
+          "tts_text": "こちらの人は？",
+          "synthesis_duration_seconds": 1.01,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.27,
+            "output_duration_seconds": 1.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:01:14+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-04-a01-l05.mp3": {
+      "fingerprint": "487c52e03208bd75536cdfe845fa65a6af57a9ed3c0ae87d4ee9c91bbe6591b0",
+      "output": "audio/irodori/irodori-starter-04-a01-l05.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.008,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "妹です。父と母と妹です。",
+          "take": 1,
+          "tts_text": "妹です。父と母と妹です。",
+          "synthesis_duration_seconds": 2.76,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.008,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:01:23+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
