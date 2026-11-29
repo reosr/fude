@@ -926,6 +926,7 @@ const findWordAt = (index: number): string | null => {
             <h4 className="font-bold text-lg text-[#EAE6DD]">{isKanaBab ? "Daftar Huruf" : "Kosakata Baru"}</h4>
             
             {isKanaBab ? (
+              <>
               <div className="mt-4 grid grid-cols-3 gap-2" role="group" aria-label="Pilih kelompok kana">
                 {KANA_GRID_FILTERS.map((filter) => {
                   const isActive = kanaGridFilter === filter.id;
@@ -976,6 +977,7 @@ const findWordAt = (index: number): string | null => {
                   );
                 })}
               </div>
+              </>
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {babData.vocab.map((v: any, i: number) => (
