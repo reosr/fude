@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:10:25+00:00",
+  "updated_at": "2026-11-29T11:11:16+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -34911,6 +34911,112 @@
         }
       ],
       "generated_at": "2026-11-29T11:10:25+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u020.mp3": {
+      "fingerprint": "5169c76689e7f7be09b6821c05fe946f5eb11bd7255451b62705e4ce5323382f",
+      "output": "audio/irodori/irodori-preintermediate-13-u020.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.796,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "そうします。理由も考えて、メッセージを添えて贈ります。",
+          "take": 1,
+          "tts_text": "そうします。理由も考えて、メッセージを添えて贈ります。",
+          "synthesis_duration_seconds": 3.67,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 3.796,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:10:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u021.mp3": {
+      "fingerprint": "7c9f852d2ac9fa43486ba9f0d78526e49c11139e5b99fa2eb938377ca2e3488c",
+      "output": "audio/irodori/irodori-preintermediate-13-u021.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "同僚の退職祝いに、何かプレゼントしようと思っているんですが、いいアイデアはありますか。",
+          "take": 1,
+          "tts_text": "同僚の退職祝いに、何かプレゼントしようと思っているんですが、いいアイデアはありますか。",
+          "synthesis_duration_seconds": 6.3,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 7.71,
+            "output_duration_seconds": 7.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:10:59+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-13-u022.mp3": {
+      "fingerprint": "5d2d07bf2cf53388826e9091f7e10e4f3dd7ce0c68a196e913f692530970bda8",
+      "output": "audio/irodori/irodori-preintermediate-13-u022.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "旅行が好きな人なら、旅行に使える小さなバッグとか、いいんじゃないですか。",
+          "take": 1,
+          "tts_text": "旅行が好きな人なら、旅行に使える小さなバッグとか、いいんじゃないですか。",
+          "synthesis_duration_seconds": 5.18,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 5.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T11:11:16+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
