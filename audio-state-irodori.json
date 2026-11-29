@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:26:26+00:00",
+  "updated_at": "2026-11-29T10:27:26+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -28208,6 +28208,183 @@
         }
       ],
       "generated_at": "2026-11-29T10:26:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-04-u015.mp3": {
+      "fingerprint": "571b468db8b0b913440576442023b25bc06980c41e4d4ca9adb04094268c8f2f",
+      "output": "audio/irodori/irodori-preintermediate-04-u015.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.008,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。その時間は家にいます。",
+          "take": 1,
+          "tts_text": "わかりました。その時間は家にいます。",
+          "synthesis_duration_seconds": 2.46,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.008,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:26:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-04-u016.mp3": {
+      "fingerprint": "3010345ef65ed59c8c3bbabc21c04111d0a61b5ee209c43801205d1d8de78cc0",
+      "output": "audio/irodori/irodori-preintermediate-04-u016.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "ありがとうございます。何か変わったことがあれば、すぐにご連絡ください。",
+          "take": 1,
+          "tts_text": "ありがとうございます。何か変わったことがあれば、すぐにご連絡ください。",
+          "synthesis_duration_seconds": 4.27,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 5.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:26:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-05-u001.mp3": {
+      "fingerprint": "defbe98128760d7f6aaa41b7c807dd46e111b0b101e77f67945a9a5745c53dcd",
+      "output": "audio/irodori/irodori-preintermediate-05-u001.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "まず、メニューの「料理」を押してください。",
+          "take": 1,
+          "tts_text": "まず、メニューの「料理」を押してください。",
+          "synthesis_duration_seconds": 2.43,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:27:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-05-u002.mp3": {
+      "fingerprint": "79a45704475d83f7a5ca6a9608f33cdeecff0d6a65ecdeb7625114a11ae3ab47",
+      "output": "audio/irodori/irodori-preintermediate-05-u002.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.437,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "ラーメンとハンバーグがありますね。どれにしますか。",
+          "take": 1,
+          "tts_text": "ラーメンとハンバーグがありますね。どれにしますか。",
+          "synthesis_duration_seconds": 2.94,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.437,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:27:11+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-05-u003.mp3": {
+      "fingerprint": "c2c3be1e328c8b1c9bd1399110f1185963f934944ce3f26db9ba98cffc82d829",
+      "output": "audio/irodori/irodori-preintermediate-05-u003.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.23,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "私はラーメンにします。麺は大盛りにできますか。",
+          "take": 1,
+          "tts_text": "私はラーメンにします。麺は大盛りにできますか。",
+          "synthesis_duration_seconds": 4.07,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 5.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:27:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
