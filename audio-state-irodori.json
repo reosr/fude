@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:42:15+00:00",
+  "updated_at": "2026-11-29T12:43:24+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -50244,6 +50244,253 @@
         }
       ],
       "generated_at": "2026-11-29T12:42:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a01-l01.mp3": {
+      "fingerprint": "ad7805a11703b46823911ce57f3b34777ce1fb22f3bafe22785b7fe97d4795ad",
+      "output": "audio/irodori/irodori-starter-14-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.67,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "すみません。この近くに、トイレはありますか？",
+          "take": 1,
+          "tts_text": "すみません。この近くに、トイレはありますか？",
+          "synthesis_duration_seconds": 3.59,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.67,
+            "output_duration_seconds": 4.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:42:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a01-l02.mp3": {
+      "fingerprint": "f6147dc9f0844a539581e60bfe1f02363a2f8b49499599ba53886d8cdea5045d",
+      "output": "audio/irodori/irodori-starter-14-a01-l02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "はい。この先にありますよ。",
+          "take": 1,
+          "tts_text": "はい。この先にありますよ。",
+          "synthesis_duration_seconds": 2.05,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:42:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a01-l03.mp3": {
+      "fingerprint": "6504068bcc8d5fa69e3dc967a721675fa607275a56af6463821262fcd149708d",
+      "output": "audio/irodori/irodori-starter-14-a01-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.03,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ありがとうございます。ATMはどこですか？",
+          "take": 1,
+          "tts_text": "ありがとうございます。ATMはどこですか？",
+          "synthesis_duration_seconds": 2.98,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 4.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:42:48+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a01-l04.mp3": {
+      "fingerprint": "622a42b98e9ac61a687598c133a5e10e4198898ab96fbbe583019d25baace8e2",
+      "output": "audio/irodori/irodori-starter-14-a01-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "あちらです。エレベーターの横ですよ。",
+          "take": 1,
+          "tts_text": "あちらです。エレベーターの横ですよ。",
+          "synthesis_duration_seconds": 2.22,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:42:56+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a02-l01.mp3": {
+      "fingerprint": "45db78e71a90dea1dd00da2e43c8015cbb7f2b3c01ed1bda950a84dbc559fd00",
+      "output": "audio/irodori/irodori-starter-14-a02-l01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.865,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "もしもし。アキコさん、今、どこにいますか？",
+          "take": 1,
+          "tts_text": "もしもし。アキコさん、今、どこにいますか？",
+          "synthesis_duration_seconds": 3.31,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.35,
+            "output_duration_seconds": 3.865,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:43:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a02-l02.mp3": {
+      "fingerprint": "294f2d2c0983a580d11a5c68c484ea859914967018c013ad000ded1ba7aca1d5",
+      "output": "audio/irodori/irodori-starter-14-a02-l02.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.03,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "インフォメーションの前にいます。",
+          "take": 1,
+          "tts_text": "インフォメーションの前にいます。",
+          "synthesis_duration_seconds": 1.46,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.03,
+            "output_duration_seconds": 2.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:43:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a02-l03.mp3": {
+      "fingerprint": "7c4e461b980b3cc3ef2f6e81aae62dea9b0ce433052487ae613500a3a494d3c9",
+      "output": "audio/irodori/irodori-starter-14-a02-l03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.509,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "インフォメーションの前ですね。わかりました。",
+          "take": 1,
+          "tts_text": "インフォメーションの前ですね。わかりました。",
+          "synthesis_duration_seconds": 2.57,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.95,
+            "output_duration_seconds": 3.509,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:43:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
