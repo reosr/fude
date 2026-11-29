@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T12:44:22+00:00",
+  "updated_at": "2026-11-29T12:45:26+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -50737,6 +50737,252 @@
         }
       ],
       "generated_at": "2026-11-29T12:44:22+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a04-l03.mp3": {
+      "fingerprint": "a7ce169267e74b856858e8e5c28646fa847649c31ec002bda3e7a29da8157452",
+      "output": "audio/irodori/irodori-starter-14-a04-l03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "あの建物は、まちの図書館です。",
+          "take": 1,
+          "tts_text": "あの建物は、まちの図書館です。",
+          "synthesis_duration_seconds": 2.44,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:44:31+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a04-l04.mp3": {
+      "fingerprint": "a18f8747bab217c2bb35ae532338ed92d7d3789425cc09503a4b8970a0aece19",
+      "output": "audio/irodori/irodori-starter-14-a04-l04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.794,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "きれいな建物ですね。",
+          "take": 1,
+          "tts_text": "きれいな建物ですね。",
+          "synthesis_duration_seconds": 1.12,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.03,
+            "output_duration_seconds": 1.794,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:44:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a05-l01.mp3": {
+      "fingerprint": "e311cdfdb0cec57d36d138fe94875aa76e4af9f764bad78fd424538787fde4dc",
+      "output": "audio/irodori/irodori-starter-14-a05-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.47,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "あれは、駅の近くの商店街です。",
+          "take": 1,
+          "tts_text": "あれは、駅の近くの商店街です。",
+          "synthesis_duration_seconds": 2.41,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:44:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a05-l02.mp3": {
+      "fingerprint": "5b8efbb0656ad11f08be541a309ab0e9347001ed48052e1347e0f4661049333a",
+      "output": "audio/irodori/irodori-starter-14-a05-l02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "にぎやかな通りですね。",
+          "take": 1,
+          "tts_text": "にぎやかな通りですね。",
+          "synthesis_duration_seconds": 1.18,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.87,
+            "output_duration_seconds": 1.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:44:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a05-l03.mp3": {
+      "fingerprint": "c5e40c82903f95c9015d3ba42464ac57ce18ab85503d4014c882e55200393ce3",
+      "output": "audio/irodori/irodori-starter-14-a05-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.11,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "はい。古い店も、新しい店もあります。",
+          "take": 1,
+          "tts_text": "はい。古い店も、新しい店もあります。",
+          "synthesis_duration_seconds": 3.05,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 4.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:45:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-14-a05-l04.mp3": {
+      "fingerprint": "c79b4c4fcfddeb07a36daeb1f3b136bb0353fa847d9e121cbdfad8757a4e553f",
+      "output": "audio/irodori/irodori-starter-14-a05-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "いいですね。ゆっくり見たいです。",
+          "take": 1,
+          "tts_text": "いいですね。ゆっくり見たいです。",
+          "synthesis_duration_seconds": 2.35,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T12:45:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-starter-15-a01-l01.mp3": {
+      "fingerprint": "159fdecc47a5a831af77454ed4bc0d97b4966b3ef0b9f5a1b8a82275f94248d9",
+      "output": "audio/irodori/irodori-starter-15-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.75,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "すみません。電池がほしいんですが、どこで買えますか？",
+          "take": 1,
+          "tts_text": "すみません。電池がほしいんですが、どこで買えますか？",
+          "synthesis_duration_seconds": 4.21,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 4.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T12:45:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
