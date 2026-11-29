@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "mode": "random_non_repeating",
+  "scope": "manifest_item",
+  "updated_at": "2026-11-29T15:26:12+00:00",
+  "items": {
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-05.mp3": {
+      "teen_male": "teen_male_c"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3": {
+      "teen_male": "teen_male_b"
+    }
+  },
+  "last_by_role": {
+    "teen_male": "teen_male_b"
+  }
+}
