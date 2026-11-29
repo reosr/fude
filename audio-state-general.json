@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:22:20+00:00",
+  "updated_at": "2026-11-29T14:23:12+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -14408,6 +14408,151 @@
         }
       ],
       "generated_at": "2026-11-29T14:22:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-26.mp3": {
+      "fingerprint": "3302101c659ce7944945f6032ca7946269f1bfa9d1a9d58be8f36bda0b44777d",
+      "output": "audio/n3-ke-polisi-26.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.002,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "ぜひ行ってみます。お話を聞けてよかったです。",
+          "take": 1,
+          "tts_text": "ぜひ行ってみます。お話を聞けてよかったです。",
+          "synthesis_duration_seconds": 2.91,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.002,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:22:31+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-27.mp3": {
+      "fingerprint": "263ce134945857ad0f77481b9e429285825c4e5cbff94f1f8b78dfd7b989b1f0",
+      "output": "audio/n3-ke-polisi-27.mp3",
+      "voice_by_role": {
+        "elderly_male": "elderly_male_a"
+      },
+      "voice_ids": [
+        "elderly_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.95,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "気をつけて行ってらっしゃい。楽しい一日になるといいですね。",
+          "take": 1,
+          "tts_text": "気をつけて行ってらっしゃい。楽しい一日になるといいですね。",
+          "synthesis_duration_seconds": 3.43,
+          "audio_processing": {
+            "role": "elderly_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 3.95,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "elderly_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:22:45+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-28.mp3": {
+      "fingerprint": "1473994195813cf2fae4bd4bfbda0124a4e85cd10793cf3d17be29552600e7bb",
+      "output": "audio/n3-ke-polisi-28.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.752,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "カイトは教えてもらった道を確認し、元気に歩き始めました。",
+          "take": 1,
+          "tts_text": "カイトは教えてもらった道を確認し、元気に歩き始めました。",
+          "synthesis_duration_seconds": 4.26,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 4.752,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:23:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-3.mp3": {
+      "fingerprint": "b77bee98b6894fc93e35da3d39f29d14111d4a6a51c8eb9dc931d6913754b22b",
+      "output": "audio/n3-ke-polisi-3.mp3",
+      "voice_by_role": {
+        "elderly_male": "elderly_male_c"
+      },
+      "voice_ids": [
+        "elderly_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.839,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "はい、どうしましたか。道に迷ったんですか。",
+          "take": 1,
+          "tts_text": "はい、どうしましたか。道に迷ったんですか。",
+          "synthesis_duration_seconds": 3.44,
+          "audio_processing": {
+            "role": "elderly_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 3.839,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "elderly_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:23:12+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
