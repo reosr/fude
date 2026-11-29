@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:14:27+00:00",
+  "updated_at": "2026-11-29T13:15:24+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -2370,6 +2370,225 @@
         }
       ],
       "generated_at": "2026-11-29T13:14:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-02.mp3": {
+      "fingerprint": "7e124c616226b9bc37fe8e496cdd658df526a10ad779a94ac73f53b8666d4878",
+      "output": "audio/praktis/pekerjaan-kantor-dialogue-01-02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.411,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい。いつまでに終わらせればいいですか。",
+          "take": 1,
+          "tts_text": "はい。いつまでに終わらせればいいですか。",
+          "synthesis_duration_seconds": 2.36,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 2.411,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:14:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-03.mp3": {
+      "fingerprint": "18bbb7b16805608c5476a324d73f89d827b88a095ef519c67c31c98ecff964ac",
+      "output": "audio/praktis/pekerjaan-kantor-dialogue-01-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.28,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "明日の午後までにお願いします。",
+          "take": 1,
+          "tts_text": "明日の午後までにお願いします。",
+          "synthesis_duration_seconds": 1.82,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.28,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:14:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-04.mp3": {
+      "fingerprint": "a309f8539d7c538aa71f383f3aa6d942a762583baec904ac6bb2bc418265b578",
+      "output": "audio/praktis/pekerjaan-kantor-dialogue-01-04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.557,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "わかりました。確認したいことがあれば、また質問します。",
+          "take": 1,
+          "tts_text": "わかりました。確認したいことがあれば、また質問します。",
+          "synthesis_duration_seconds": 4.11,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 3.557,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:14:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-05.mp3": {
+      "fingerprint": "1ce14e3966a7af91acdd3245913da6e35fbe9821310333d849d154a9cbd0ac52",
+      "output": "audio/praktis/pekerjaan-kantor-dialogue-01-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.644,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "よろしくお願いします。",
+          "take": 1,
+          "tts_text": "よろしくお願いします。",
+          "synthesis_duration_seconds": 1.17,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.644,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:15:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-01.mp3": {
+      "fingerprint": "6095b67641d0cdc2a27f03785fa8b68e5c03a4b8d84d978f06e65b9ad695de0d",
+      "output": "audio/praktis/pekerjaan-kantor-dialogue-02-01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.714,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "お疲れさまです。資料が完成しました。",
+          "take": 1,
+          "tts_text": "お疲れさまです。資料が完成しました。",
+          "synthesis_duration_seconds": 2.95,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 2.714,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:15:14+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-02.mp3": {
+      "fingerprint": "0bca014141920efd5fea79d29086c1a0b0733c41f3f91da8b8c526e02e390af9",
+      "output": "audio/praktis/pekerjaan-kantor-dialogue-02-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.281,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ありがとうございます。少し確認します。",
+          "take": 1,
+          "tts_text": "ありがとうございます。少し確認します。",
+          "synthesis_duration_seconds": 2.95,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.281,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:15:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
