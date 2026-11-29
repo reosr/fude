@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:59:19+00:00",
+  "updated_at": "2026-11-29T11:00:16+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -33218,6 +33218,147 @@
         }
       ],
       "generated_at": "2026-11-29T10:59:19+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u013.mp3": {
+      "fingerprint": "4ed3ff85a68f743224e38adadf088985385bcb941c065ecd3d4137eb46086768",
+      "output": "audio/irodori/irodori-preintermediate-12-u013.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "わかりました。ほかに人はいますか。",
+          "take": 1,
+          "tts_text": "わかりました。ほかに人はいますか。",
+          "synthesis_duration_seconds": 2.53,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 3.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:59:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u014.mp3": {
+      "fingerprint": "12a4bc8b445cfe671e4cd72601c0e22163a5c570e1251f72f6ef0c56305328ce",
+      "output": "audio/irodori/irodori-preintermediate-12-u014.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.938,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい、近くに公園のスタッフがいます。",
+          "take": 1,
+          "tts_text": "はい、近くに公園のスタッフがいます。",
+          "synthesis_duration_seconds": 2.32,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 2.938,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:59:38+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u015.mp3": {
+      "fingerprint": "ded2cd3915375d9f15650862a4853d1c1f2182190bc1bc3a78ac1dc790bd3ce4",
+      "output": "audio/irodori/irodori-preintermediate-12-u015.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "ありがとうございます。救急車を向かわせます。電話を切らずに、こちらの質問に答えてください。",
+          "take": 1,
+          "tts_text": "ありがとうございます。救急車を向かわせます。電話を切らずに、こちらの質問に答えてください。",
+          "synthesis_duration_seconds": 6.68,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 7.55,
+            "output_duration_seconds": 7.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:00:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-12-u016.mp3": {
+      "fingerprint": "9f084ec4041b2d099d5ce408825fdc8c5ba63298cad660080618a1e9472ba37b",
+      "output": "audio/irodori/irodori-preintermediate-12-u016.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.71,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "はい、110番警察です。事件ですか、事故ですか。",
+          "take": 1,
+          "tts_text": "はい、110番警察です。事件ですか、事故ですか。",
+          "synthesis_duration_seconds": 4.39,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.71,
+            "output_duration_seconds": 5.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:00:16+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
