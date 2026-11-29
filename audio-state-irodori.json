@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:51:25+00:00",
+  "updated_at": "2026-11-29T10:52:14+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -31915,6 +31915,147 @@
         }
       ],
       "generated_at": "2026-11-29T10:51:25+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-11-u008.mp3": {
+      "fingerprint": "15ade9acd1bcbc3591ee0819578407e69aaf5c1dd00b134b3bd676e2a084f34c",
+      "output": "audio/irodori/irodori-preintermediate-11-u008.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.51,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "何を伝えればいいですか。",
+          "take": 1,
+          "tts_text": "何を伝えればいいですか。",
+          "synthesis_duration_seconds": 1.53,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.51,
+            "output_duration_seconds": 2.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:51:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-11-u009.mp3": {
+      "fingerprint": "cacac70344986d04c6e76f0debb17769f603ea9e1271bb32ce829c8286ea98eb",
+      "output": "audio/irodori/irodori-preintermediate-11-u009.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.15,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "乗った電車の時間や、乗っていた車両、荷物の特徴を伝えてください。",
+          "take": 1,
+          "tts_text": "乗った電車の時間や、乗っていた車両、荷物の特徴を伝えてください。",
+          "synthesis_duration_seconds": 4.39,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.15,
+            "output_duration_seconds": 5.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:51:47+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-11-u010.mp3": {
+      "fingerprint": "3cd5a0a57898c10fd5902c4cca855ff76c3838c4a1e591bdde14580d48709369",
+      "output": "audio/irodori/irodori-preintermediate-11-u010.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "そうなんですね。できるだけ詳しく説明してみます。",
+          "take": 1,
+          "tts_text": "そうなんですね。できるだけ詳しく説明してみます。",
+          "synthesis_duration_seconds": 3.76,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 4.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:52:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-11-u011.mp3": {
+      "fingerprint": "82baf0ab9ff6705e63c30dc0e18c127e9ae84f63a31e6be89e3fe2788193978f",
+      "output": "audio/irodori/irodori-preintermediate-11-u011.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.294,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "すみません。迷子の子どもがいるんですが、どうすればいいですか。",
+          "take": 1,
+          "tts_text": "すみません。迷子の子どもがいるんですが、どうすればいいですか。",
+          "synthesis_duration_seconds": 3.57,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 4.294,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:52:14+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
