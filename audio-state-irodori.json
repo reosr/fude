@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T11:14:24+00:00",
+  "updated_at": "2026-11-29T11:15:18+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -35443,6 +35443,146 @@
         }
       ],
       "generated_at": "2026-11-29T11:14:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u002.mp3": {
+      "fingerprint": "749c455b83345d29efd58d7f7d7e13468b9a82f5afe6bacebe98ff3c00db722b",
+      "output": "audio/irodori/irodori-preintermediate-14-u002.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "そうなんですか。何があったんですか。",
+          "take": 1,
+          "tts_text": "そうなんですか。何があったんですか。",
+          "synthesis_duration_seconds": 2.47,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:14:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u003.mp3": {
+      "fingerprint": "20c486b886d0c96c791ce44887edb8a2c9881f1c2a607e46a64894e60b3b5475",
+      "output": "audio/irodori/irodori-preintermediate-14-u003.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.11,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "その友だちは、いつも高いレストランに行きたがるんですよ。私は、もう少し安い店がいいんです。",
+          "take": 1,
+          "tts_text": "その友だちは、いつも高いレストランに行きたがるんですよ。私は、もう少し安い店がいいんです。",
+          "synthesis_duration_seconds": 7.54,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 8.11,
+            "output_duration_seconds": 8.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:14:57+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u004.mp3": {
+      "fingerprint": "e8ec5f41ec7665da94430040ac43ea5f0870f788e2e61c50963898300f95f0c0",
+      "output": "audio/irodori/irodori-preintermediate-14-u004.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.11,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "金銭感覚が少し違うんですね。",
+          "take": 1,
+          "tts_text": "金銭感覚が少し違うんですね。",
+          "synthesis_duration_seconds": 2.66,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 4.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:15:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-14-u005.mp3": {
+      "fingerprint": "efa575c52c8c2ac6dcca407d36c4de53a9aeb2026516052f45a24519df52d17f",
+      "output": "audio/irodori/irodori-preintermediate-14-u005.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "はい。断ると、悪い気がしてしまって……。",
+          "take": 1,
+          "tts_text": "はい。断ると、悪い気がしてしまって……。",
+          "synthesis_duration_seconds": 2.83,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T11:15:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
