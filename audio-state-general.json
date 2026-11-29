@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:13:27+00:00",
+  "updated_at": "2026-11-29T14:14:26+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -12383,6 +12383,258 @@
         }
       ],
       "generated_at": "2026-11-29T14:13:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-02-01.mp3": {
+      "fingerprint": "f5cbb7c918be6bd64931a0235c4655cb13259644f03b35f98a0961cfe181f68f",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-02-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.493,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ゴミはどこに出せばいいですか。",
+          "take": 1,
+          "tts_text": "ゴミはどこに出せばいいですか。",
+          "synthesis_duration_seconds": 2.03,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.493,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:13:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-02-02.mp3": {
+      "fingerprint": "8f5d29fa1acb9d6d64383f67bd2239e1ce1410a32fa0b88a6d4fcc34ded9ad12",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-02-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.021,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "何曜日に出せばいいですか。",
+          "take": 1,
+          "tts_text": "何曜日に出せばいいですか。",
+          "synthesis_duration_seconds": 1.56,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 2.021,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:13:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-02-03.mp3": {
+      "fingerprint": "fc54a7e70493600f687791d1d154f67f84d86b2d463e19b62a20632b23253154",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-02-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.257,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ゴミの分け方を教えてください。",
+          "take": 1,
+          "tts_text": "ゴミの分け方を教えてください。",
+          "synthesis_duration_seconds": 1.79,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.257,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:13:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-02-04.mp3": {
+      "fingerprint": "0a78d9ea2396a49b6f0e3e17b987f72fa2920fc75a831bce88d8a1584754fae0",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-02-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.885,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "これは燃えるゴミですか。",
+          "take": 1,
+          "tts_text": "これは燃えるゴミですか。",
+          "synthesis_duration_seconds": 1.43,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 1.885,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:13:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-02-05.mp3": {
+      "fingerprint": "1f3fcff1691afe9fc99a1c424ac0d6e3a834725978b7434fbc40bb7785606d63",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-02-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.848,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "粗大ゴミはどうやって出しますか。",
+          "take": 1,
+          "tts_text": "粗大ゴミはどうやって出しますか。",
+          "synthesis_duration_seconds": 2.37,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 2.848,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:14:08+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-02-06.mp3": {
+      "fingerprint": "329447e5ee50fdddf0c6b959b8d5d05f3369daec9b0048435638481c0e0f4e2f",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-02-06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.526,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "洗濯機は何時まで使えますか。",
+          "take": 1,
+          "tts_text": "洗濯機は何時まで使えますか。",
+          "synthesis_duration_seconds": 2.06,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 2.526,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:14:17+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/tempat-tinggal-sehari-hari-phrase-03-01.mp3": {
+      "fingerprint": "5886245ccbb713df26d3400ce8caa7ff7eff8c9406c96c23e93e825b42c24aab",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-phrase-03-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.372,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "隣の部屋に引っ越してきました。",
+          "take": 1,
+          "tts_text": "隣の部屋に引っ越してきました。",
+          "synthesis_duration_seconds": 1.9,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 2.372,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:14:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
