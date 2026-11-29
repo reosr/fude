@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:06:24+00:00",
+  "updated_at": "2026-11-29T13:07:23+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -691,7 +691,7 @@
           "voice_role": "teen_female"
         }
       ],
-      "generated_at": "2026-11-29T13:01:26+00:00",
+      "generated_at": "2026-11-29T13:06:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-02.mp3": {
@@ -728,7 +728,153 @@
           "voice_role": "teen_male"
         }
       ],
-      "generated_at": "2026-11-29T13:01:32+00:00",
+      "generated_at": "2026-11-29T13:06:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-03.mp3": {
+      "fingerprint": "b3be000942e05e285238061accf455afd26f22d475d08074eef3e530f02dbec7",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-01-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.692,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "ありがとうございます。こちらが部屋のカードキーです。",
+          "take": 1,
+          "tts_text": "ありがとうございます。こちらが部屋のカードキーです。",
+          "synthesis_duration_seconds": 3.45,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 3.692,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:07:05+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-04.mp3": {
+      "fingerprint": "f8cdefbe3c19d3aabf15f72d728af731a03a42b94d1601ce7ace63a3a22b1cec",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-01-04.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.742,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "朝食は何時からですか。",
+          "take": 1,
+          "tts_text": "朝食は何時からですか。",
+          "synthesis_duration_seconds": 1.56,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 1.742,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:07:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-05.mp3": {
+      "fingerprint": "54c0a9e0593c84396fa741bbfe08e94a5072c908951d7b58f0d0b7ee466e5c41",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-01-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.263,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "朝七時からです。",
+          "take": 1,
+          "tts_text": "朝七時からです。",
+          "synthesis_duration_seconds": 1.08,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.32,
+            "output_duration_seconds": 1.263,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:07:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-06.mp3": {
+      "fingerprint": "ffa792a42b6e8e4485c8c62305ed39384b70943324fc39d0370b68f6ea7326ae",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-01-06.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.049,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "わかりました。ありがとうございます。",
+          "take": 1,
+          "tts_text": "わかりました。ありがとうございます。",
+          "synthesis_duration_seconds": 1.87,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.049,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:07:23+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
