@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T14:18:17+00:00",
+  "updated_at": "2026-11-29T14:19:23+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -13751,6 +13751,188 @@
         }
       ],
       "generated_at": "2026-11-29T14:18:17+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-1.mp3": {
+      "fingerprint": "efb3bab7116ffc0f1d9e3ca2e3812d68f861bf09423b7f0754b9bc5d686bb7f2",
+      "output": "audio/n3-ke-polisi-1.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.306,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "カイトは初めて来た町で、古いお寺を探していました。",
+          "take": 1,
+          "tts_text": "カイトは初めて来た町で、古いお寺を探していました。",
+          "synthesis_duration_seconds": 3.82,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 4.306,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T14:18:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-10.mp3": {
+      "fingerprint": "4b9d981ca86ccfef4428179336bf3704b8c5fc964040aa0f0a7b73ac56a359a2",
+      "output": "audio/n3-ke-polisi-10.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.471,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "途中に目印になる建物はありますか。",
+          "take": 1,
+          "tts_text": "途中に目印になる建物はありますか。",
+          "synthesis_duration_seconds": 2.34,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 2.471,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:18:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-11.mp3": {
+      "fingerprint": "63945e34534630d28332a54aa1b725181555149748e45e7556ca6c73b29f0883",
+      "output": "audio/n3-ke-polisi-11.mp3",
+      "voice_by_role": {
+        "elderly_male": "elderly_male_b"
+      },
+      "voice_ids": [
+        "elderly_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.199,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "右側に大きな郵便局が見えてきます。その角を左に曲がってください。",
+          "take": 1,
+          "tts_text": "右側に大きな郵便局が見えてきます。その角を左に曲がってください。",
+          "synthesis_duration_seconds": 4.97,
+          "audio_processing": {
+            "role": "elderly_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 5.199,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "elderly_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:18:56+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-12.mp3": {
+      "fingerprint": "db5e1c483b83efe4e214e0722f435ab2e074ac026ca3a3827cb6976306966f0d",
+      "output": "audio/n3-ke-polisi-12.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.145,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "郵便局の角を左ですね。",
+          "take": 1,
+          "tts_text": "郵便局の角を左ですね。",
+          "synthesis_duration_seconds": 1.95,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.145,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:19:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "stories:audio/n3-ke-polisi-13.mp3": {
+      "fingerprint": "83ba02f38e8a189f3800f0d9a0f0cfcc83b7a41c4e6a8a4ab66171ffda144afc",
+      "output": "audio/n3-ke-polisi-13.mp3",
+      "voice_by_role": {
+        "elderly_male": "elderly_male_c"
+      },
+      "voice_ids": [
+        "elderly_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 6.166,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "ええ。そうすると、小さな川にかかっている橋があるので、それを渡ってください。",
+          "take": 1,
+          "tts_text": "ええ。そうすると、小さな川にかかっている橋があるので、それを渡ってください。",
+          "synthesis_duration_seconds": 5.97,
+          "audio_processing": {
+            "role": "elderly_male",
+            "speed": 1.0,
+            "input_duration_seconds": 6.99,
+            "output_duration_seconds": 6.166,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "elderly_male"
+        }
+      ],
+      "generated_at": "2026-11-29T14:19:23+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
