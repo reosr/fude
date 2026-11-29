@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T09:16:24+00:00",
+  "updated_at": "2026-11-29T09:17:17+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -14453,6 +14453,181 @@
         }
       ],
       "generated_at": "2026-11-29T09:16:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-02-a05-l01.mp3": {
+      "fingerprint": "98a8b35c24d5a08c990c67b95584749408c3fa1deff769b815bbb8ba6f54b44d",
+      "output": "audio/irodori/irodori-elementary2-02-a05-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.15,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "コミュニティ誌のインタビューを読みましたか。",
+          "take": 1,
+          "tts_text": "コミュニティ誌のインタビューを読みましたか。",
+          "synthesis_duration_seconds": 2.23,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 3.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:16:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-02-a05-l02.mp3": {
+      "fingerprint": "ffa2c89ecad1e4a38e6bf01f4d6e4304f5953f1efb6f6293e3873cd1c52d8663",
+      "output": "audio/irodori/irodori-elementary2-02-a05-l02.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.11,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "はい。イラさんは、明るくて元気な人ですね。",
+          "take": 1,
+          "tts_text": "はい。イラさんは、明るくて元気な人ですね。",
+          "synthesis_duration_seconds": 3.13,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 4.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:16:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-02-a05-l03.mp3": {
+      "fingerprint": "e62e03e971ffccf08293373212a2e9337dd8182bbaf13843444d348d0dab05a9",
+      "output": "audio/irodori/irodori-elementary2-02-a05-l03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.75,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "絵を描くのが好きだそうですね。",
+          "take": 1,
+          "tts_text": "絵を描くのが好きだそうですね。",
+          "synthesis_duration_seconds": 1.96,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:16:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-02-a05-l04.mp3": {
+      "fingerprint": "a7123bd7aa4a770e4bcbbf40a2e7b829d7f0427bef64fa37b34027f3118c6470",
+      "output": "audio/irodori/irodori-elementary2-02-a05-l04.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.31,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "そうです。町の人に絵を教えたり、作品を紹介したりしています。",
+          "take": 1,
+          "tts_text": "そうです。町の人に絵を教えたり、作品を紹介したりしています。",
+          "synthesis_duration_seconds": 4.4,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.31,
+            "output_duration_seconds": 5.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T09:17:05+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-elementary2-03-a01-l01.mp3": {
+      "fingerprint": "ad1bc86ed0b1199f1787b73e5e7fd0cbcafafee9733d32ffa5245b991798b174",
+      "output": "audio/irodori/irodori-elementary2-03-a01-l01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.51,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "このチキン定食、おいしそうですね。食べますか。",
+          "take": 1,
+          "tts_text": "このチキン定食、おいしそうですね。食べますか。",
+          "synthesis_duration_seconds": 3.64,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 4.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T09:17:17+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
