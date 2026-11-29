@@ -119,14 +119,26 @@ def item_segments(item: dict[str, Any], default_role: str = DEFAULT_ROLE) -> lis
 
 
 def mora_count(text: str) -> int:
+    """Estimate mora conservatively; distinguish Kanji from Latin alphanumerics."""
     count = 0
     for ch in text:
+        code = ord(ch)
+
         if ch in SMALL_KANA:
             continue
-        if 0x3041 <= ord(ch) <= 0x30FF:
+
+        if 0x3041 <= code <= 0x30FF:
             count += 1
-        elif ch.isalnum():
+        elif (
+            0x3400 <= code <= 0x4DBF
+            or 0x4E00 <= code <= 0x9FFF
+            or 0xF900 <= code <= 0xFAFF
+            or ch in "??"
+        ):
+            count += 1
+        elif ch.isascii() and ch.isalnum():
             count += 2
+
     return max(count, 1)
 
 
