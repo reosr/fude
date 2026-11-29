@@ -1,0 +1,40 @@
+{
+  "started_at": "2026-11-28T18:22:57+00:00",
+  "finished_at": "2026-11-28T19:31:23+00:00",
+  "interrupted": false,
+  "requested_items": 385,
+  "completed_items": 379,
+  "failed_items": 6,
+  "failures": [
+    {
+      "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-05.mp3",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-02-05.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-05.mp3",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-03-05.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-06.mp3",
+      "output": "audio/praktis/restoran-makanan-dialogue-01-06.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-06.mp3",
+      "output": "audio/praktis/restoran-makanan-dialogue-02-06.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Suspiciously long Qwen result: 13.3s for 3 input characters (limit 8.0s). Output was rejected, not saved.; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 3: too short (cut off?)"
+    },
+    {
+      "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-06.mp3",
+      "output": "audio/praktis/transportasi-perjalanan-dialogue-01-06.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    }
+  ]
+}

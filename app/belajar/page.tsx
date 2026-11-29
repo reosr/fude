@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import babsKana from "../../data/hira-kata.json";
 import babIndex from "../../data/bab-index.json"; 
 import { getProgress, setProgress } from "../../lib/progress";
@@ -12,6 +12,7 @@ import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X, 
 import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
+import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, formatGrammarNotation } from "@/lib/japanese-text";
 
 let wanakanaModule: typeof import("wanakana") | null = null;
@@ -175,6 +176,33 @@ const KATAKANA_GRID = [
   "マ", "ミ", "ム", "メ", "モ", "ヤ", null, "ユ", null, "ヨ", "ラ", "リ", "ル", "レ", "ロ",
   "ワ", null, null, null, "ヲ", "ン", null, null, null, null
 ];
+type KanaGridFilter = "basic" | "dakuten" | "handakuten";
+
+const KANA_GRID_FILTERS: { id: KanaGridFilter; label: string; count: string }[] = [
+  { id: "basic", label: "Dasar", count: "46 karakter" },
+  { id: "dakuten", label: "Tenten ゛", count: "20 + V khusus" },
+  { id: "handakuten", label: "Maru ゜", count: "5 karakter" },
+];
+
+const HIRAGANA_DAKUTEN_GRID = [
+  "が", "ぎ", "ぐ", "げ", "ご",
+  "ざ", "じ", "ず", "ぜ", "ぞ",
+  "だ", "ぢ", "づ", "で", "ど",
+  "ば", "び", "ぶ", "べ", "ぼ",
+  "ゔ"
+];
+
+const HIRAGANA_HANDAKUTEN_GRID = ["ぱ", "ぴ", "ぷ", "ぺ", "ぽ"];
+
+const KATAKANA_DAKUTEN_GRID = [
+  "ガ", "ギ", "グ", "ゲ", "ゴ",
+  "ザ", "ジ", "ズ", "ゼ", "ゾ",
+  "ダ", "ヂ", "ヅ", "デ", "ド",
+  "バ", "ビ", "ブ", "ベ", "ボ",
+  "ヴ"
+];
+
+const KATAKANA_HANDAKUTEN_GRID = ["パ", "ピ", "プ", "ペ", "ポ"];
 
 type KanaGridFilter = "basic" | "dakuten" | "handakuten";
 
@@ -213,6 +241,8 @@ const levelGroups = [
 ];
 
 export default function Home() {
+  const { speed } = useAudioSpeed();
+  const kanaAudioRef = useRef<HTMLAudioElement | null>(null);
   const [currentBab, setCurrentBab] = useState<number>(1); 
   const [selectedBab, setSelectedBab] = useState<number>(1); 
   const [viewMode, setViewMode] = useState<"level-select" | "grid" | "detail">("level-select");
@@ -372,8 +402,21 @@ export default function Home() {
   window.scrollTo(0, 0);
 };
 
+  useEffect(() => {
+    if (kanaAudioRef.current) {
+      kanaAudioRef.current.playbackRate = speed;
+      kanaAudioRef.current.preservesPitch = true;
+    }
+  }, [speed]);
+
+  useEffect(() => () => kanaAudioRef.current?.pause(), []);
+
   const playAudio = () => {
+    kanaAudioRef.current?.pause();
     const audio = new Audio(`/audio/kana/${encodeURIComponent(activeKana.kanji)}.mp3`);
+    kanaAudioRef.current = audio;
+    audio.playbackRate = speed;
+    audio.preservesPitch = true;
     audio.play().catch((err) => console.log("Audio belum ada:", err));
   };
 
@@ -1045,7 +1088,7 @@ const findWordAt = (index: number): string | null => {
                 <span className="text-sm text-[#A3A099] block">{KANA_EXAMPLES[activeKana.kanji]?.meaning}</span>
               </div>
             </div>
-            <button onClick={playAudio} className="flex items-center gap-2 px-6 py-3 rounded-xl font-bold transition-all bg-[#B8860B] text-white hover:bg-[#9A7009] active:scale-95 shadow-lg shadow-[#B8860B]/20 w-full justify-center"><Volume2 size={20} /> Dengarkan Suara</button>
+            <button onClick={playAudio} className="flex items-center gap-2 px-6 py-3 rounded-xl font-bold transition-all bg-[#B8860B] text-white hover:bg-[#9A7009] active:scale-95 shadow-lg shadow-[#B8860B]/20 w-full justify-center"><Volume2 size={20} /> Dengarkan Bunyi & Contoh</button>
           </div>
         </div>
       )}
