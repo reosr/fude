@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:39:19+00:00",
+  "updated_at": "2026-11-29T10:40:16+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -30149,6 +30149,183 @@
         }
       ],
       "generated_at": "2026-11-29T10:39:19+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-08-u006.mp3": {
+      "fingerprint": "c6b77a933471cd20ac0b27ff219107f1abab2794243731dce62cddc84d83dcd4",
+      "output": "audio/irodori/irodori-preintermediate-08-u006.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.67,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "はい、もう十年になります。ソウタさんは？",
+          "take": 1,
+          "tts_text": "はい、もう十年になります。ソウタさんは？",
+          "synthesis_duration_seconds": 3.54,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.67,
+            "output_duration_seconds": 4.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:39:32+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-08-u007.mp3": {
+      "fingerprint": "64ea699b03170a44290a774f9e9fb17722f09b5b533a0a75f4e6db6312cf6bcb",
+      "output": "audio/irodori/irodori-preintermediate-08-u007.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.938,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "去年引っ越してきたばかりです。まだ知らない場所が多いんです。",
+          "take": 1,
+          "tts_text": "去年引っ越してきたばかりです。まだ知らない場所が多いんです。",
+          "synthesis_duration_seconds": 3.48,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 3.938,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:39:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-08-u008.mp3": {
+      "fingerprint": "5b176326431405ebd3025a871c20b8a81d595ff43a6e30d3fed2698d8b4819aa",
+      "output": "audio/irodori/irodori-preintermediate-08-u008.mp3",
+      "voice_by_role": {
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "そうなんですね。おすすめの店を、今度紹介しますよ。",
+          "take": 1,
+          "tts_text": "そうなんですね。おすすめの店を、今度紹介しますよ。",
+          "synthesis_duration_seconds": 3.91,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 4.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:39:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-08-u009.mp3": {
+      "fingerprint": "a62803b2c4aa31b8b066804337c2a24f780060f286b602ac803b3da312fcce0c",
+      "output": "audio/irodori/irodori-preintermediate-08-u009.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "休日は何をすることが多いですか。",
+          "take": 1,
+          "tts_text": "休日は何をすることが多いですか。",
+          "synthesis_duration_seconds": 2.44,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T10:40:07+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori:audio/irodori/irodori-preintermediate-08-u010.mp3": {
+      "fingerprint": "04787f310379a322849c1d5a413cb7767b44f926d165aad109da67079923c154",
+      "output": "audio/irodori/irodori-preintermediate-08-u010.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.866,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "よく映画を見ます。ユイさんは？",
+          "take": 1,
+          "tts_text": "よく映画を見ます。ユイさんは？",
+          "synthesis_duration_seconds": 2.2,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 2.866,
+            "filters": [
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T10:40:16+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
