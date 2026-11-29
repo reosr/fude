@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:50:26+00:00",
+  "updated_at": "2026-11-29T13:51:20+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -8135,6 +8135,258 @@
         }
       ],
       "generated_at": "2026-11-29T13:50:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-04-05.mp3": {
+      "fingerprint": "a7a30a5109fbf8a82b7ec0e1c35b8bbd64785133a47d6d5a6b1bf802ede6820f",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-04-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.895,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "日本語があまり話せません。",
+          "take": 1,
+          "tts_text": "日本語があまり話せません。",
+          "synthesis_duration_seconds": 2.43,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.895,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:50:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-04-06.mp3": {
+      "fingerprint": "c0f14aefb7362ae6a44ed0345ba402eb98410cdcc93dfaec2a4d96f6a4b6870d",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-04-06.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.649,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "ゆっくり話してください。",
+          "take": 1,
+          "tts_text": "ゆっくり話してください。",
+          "synthesis_duration_seconds": 1.18,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 1.649,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:50:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-01-01.mp3": {
+      "fingerprint": "551a165171cc1662951f6e96d9dcd01e697b525490c2fd20d5c4986eaa35c2e7",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-01-01.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.538,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "もしもし、田中さんですか。",
+          "take": 1,
+          "tts_text": "もしもし、田中さんですか。",
+          "synthesis_duration_seconds": 2.08,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 2.538,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:50:53+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-01-02.mp3": {
+      "fingerprint": "61931b33dee85489b8c9fdfe39de4571ef2a1a6aed3b1809265d543504059134",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-01-02.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.282,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "今、お時間よろしいですか。",
+          "take": 1,
+          "tts_text": "今、お時間よろしいですか。",
+          "synthesis_duration_seconds": 1.82,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.282,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:51:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-01-03.mp3": {
+      "fingerprint": "c62f39d9e330ea98b11614d5303605e935ceb79833e55689496940584cef35fc",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-01-03.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.583,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "あとでかけ直します。",
+          "take": 1,
+          "tts_text": "あとでかけ直します。",
+          "synthesis_duration_seconds": 1.13,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.583,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:51:07+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-01-04.mp3": {
+      "fingerprint": "289742216fb0fdea78eeeded8f4442c7a1ff83040f76541604fed1e9ebe14130",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-01-04.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.199,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "もう一度言っていただけますか。",
+          "take": 1,
+          "tts_text": "もう一度言っていただけますか。",
+          "synthesis_duration_seconds": 1.74,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.199,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:51:14+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-01-05.mp3": {
+      "fingerprint": "108da8f4336cfa7c4da8ebd475e6c7f20a97fc5ac1cfbbea216dc3495ca50360",
+      "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-01-05.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.673,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "電波が悪いようです。",
+          "take": 1,
+          "tts_text": "電波が悪いようです。",
+          "synthesis_duration_seconds": 1.19,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.11,
+            "output_duration_seconds": 1.673,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:51:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
