@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:09:21+00:00",
+  "updated_at": "2026-11-29T13:10:27+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -1240,6 +1240,263 @@
         }
       ],
       "generated_at": "2026-11-29T13:09:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-02.mp3": {
+      "fingerprint": "ff839eae3758edec4648431b9c167c48ed26c5fa069ceb78ad5618d1c22e7e1e",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.559,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "熱があります。のども痛いです。",
+          "take": 1,
+          "tts_text": "熱があります。のども痛いです。",
+          "synthesis_duration_seconds": 2.6,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 2.559,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:09:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-03.mp3": {
+      "fingerprint": "9c4080e2c4841cb707402137c9e379a6f529353cd079f19a7074450fe2c3ecd0",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-03.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.099,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "いつからですか。",
+          "take": 1,
+          "tts_text": "いつからですか。",
+          "synthesis_duration_seconds": 0.85,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.1,
+            "output_duration_seconds": 1.099,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:09:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-05.mp3": {
+      "fingerprint": "521abc7de5cde650053d1cdbf474d7970c2458fe2771a11822f515c58c0a5b7d",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-05.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.836,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "初めての受診ですか。",
+          "take": 1,
+          "tts_text": "初めての受診ですか。",
+          "synthesis_duration_seconds": 1.36,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 1.836,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-11-29T13:09:53+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-06.mp3": {
+      "fingerprint": "ea4b014414d1afa19854863fb4660ed547d800630c2d2cfda9895ecfd8aa2e76",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-06.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.724,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "はい、初めてです。",
+          "take": 1,
+          "tts_text": "はい、初めてです。",
+          "synthesis_duration_seconds": 1.54,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.724,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:09:58+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-01.mp3": {
+      "fingerprint": "2057932d3fe906290be7a109ee6becf8edf524919331eef2ab4835e8b9ad8543",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-02-01.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.206,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "すみません。処方箋があります。",
+          "take": 1,
+          "tts_text": "すみません。処方箋があります。",
+          "synthesis_duration_seconds": 2.21,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 2.206,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:10:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-02.mp3": {
+      "fingerprint": "cc0eb0008ed04d5b6d85b065848d1da5616426f11e6bf336ddc3028b60179601",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-02-02.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.651,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "かしこまりました。こちらがお薬です。",
+          "take": 1,
+          "tts_text": "かしこまりました。こちらがお薬です。",
+          "synthesis_duration_seconds": 2.67,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 2.651,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:10:19+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-03.mp3": {
+      "fingerprint": "209061905cabf2fc021fa935c86ce1430570d2e385d3320f2333770ddbc8b9df",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-02-03.mp3",
+      "voice_by_role": {
+        "teen_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.954,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "一日に何回飲めばいいですか。",
+          "take": 1,
+          "tts_text": "一日に何回飲めばいいですか。",
+          "synthesis_duration_seconds": 1.75,
+          "audio_processing": {
+            "role": "teen_male",
+            "speed": 1.12,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 1.954,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "atempo=1.120",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_male"
+        }
+      ],
+      "generated_at": "2026-11-29T13:10:27+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
