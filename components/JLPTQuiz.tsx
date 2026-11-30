@@ -11,6 +11,7 @@ import {
 
 import { syncNewCollectionUnlocks } from "../lib/profile-collections";
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import FudeAudioPlayer from "@/components/FudeAudioPlayer";
 import JapaneseReading from "@/components/JapaneseReading";
 import {
@@ -35,7 +36,19 @@ interface Question {
   passage?: string;
   audioUrl?: string;
   dialogue?: { speaker: string; jp: string }[];
+  audioScript?: {
+    speaker?: string;
+    text?: string;
+    jp?: string;
+    voice_role?: string;
+    pause_after_ms?: number;
+  }[];
   itemType?: string;
+  stimulusImage?: string;
+  stimulusImageAlt?: string;
+  optionImages?: string[];
+  optionImageAlts?: string[];
+  audioOptionsOnly?: boolean;
 }
 
 type SectionId = "vocab" | "grammar" | "reading" | "listening";
@@ -131,6 +144,20 @@ function formatExamTime(totalSeconds: number): string {
   const minutes = Math.floor(totalSeconds / 60);
   const seconds = totalSeconds % 60;
   return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+}
+
+function getListeningInstruction(itemType?: string): string | null {
+  const instructions: Record<string, string> = {
+    "task-based-comprehension":
+      "問題1・課題理解 — Dengarkan pertanyaannya, lalu percakapan. Tentukan tindakan atau tugas yang paling tepat.",
+    "key-point-comprehension":
+      "問題2・ポイント理解 — Dengarkan percakapan dan perhatikan informasi yang ditanyakan, seperti waktu, tempat, alasan, atau pilihan.",
+    "verbal-expressions":
+      "問題3・発話表現 — Perhatikan ilustrasi. Pilih ungkapan yang paling tepat diucapkan oleh orang yang ditunjuk panah.",
+    "quick-response":
+      "問題4・即時応答 — Dengarkan kalimat atau pertanyaan, lalu pilih respons yang paling sesuai. Tidak ada ilustrasi.",
+  };
+  return itemType ? instructions[itemType] || null : null;
 }
 
 function getItemTypeLabel(itemType?: string): string | null {
@@ -1477,6 +1504,25 @@ export default function JLPTQuiz({
               </div>
             )}
 
+            {activeSection === "listening" && currentQ.stimulusImage && (
+              <div className="mb-6 overflow-hidden rounded-xl border border-[#55514B] bg-[#EAE6DD] p-3 shadow-inner">
+                <Image
+                  src={currentQ.stimulusImage}
+                  alt={currentQ.stimulusImageAlt || "Ilustrasi soal listening JLPT"}
+                  width={960}
+                  height={640}
+                  unoptimized
+                  className="mx-auto h-auto max-h-[480px] w-full object-contain"
+                />
+              </div>
+            )}
+
+            {activeSection === "listening" && currentQ.itemType && getListeningInstruction(currentQ.itemType) && (
+              <div className="mb-5 rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/5 px-4 py-3 text-sm leading-relaxed text-[#D6D0C4]">
+                {getListeningInstruction(currentQ.itemType)}
+              </div>
+            )}
+
             {currentQ.audioUrl && (
               <div className="bg-[#121110] border border-[#33312E] p-6 rounded-xl mb-6 flex flex-col items-center justify-center gap-4 shadow-inner">
                 {audioUnavailable ? (
@@ -1579,12 +1625,27 @@ export default function JLPTQuiz({
                       disabled={audioUnavailable || isActiveBlockExpired}
                       className={`w-full text-left px-5 py-4 rounded-xl border transition-all text-base md:text-lg font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B] ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
                     >
-                      <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
-                        html={option}
-                        contentClassName="font-mincho text-base md:text-lg [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
-                        kanaClassName="mt-1 font-mincho text-sm text-[#F4DFA7]"
-                        romajiClassName="mt-1 text-xs italic text-white/75"
-                      />
+                      {currentQ.optionImages?.[index] ? (
+                        <Image
+                          src={currentQ.optionImages[index]}
+                          alt={currentQ.optionImageAlts?.[index] || `Pilihan gambar ${index + 1}`}
+                          width={480}
+                          height={320}
+                          unoptimized
+                          className="mx-auto h-auto max-h-48 w-full object-contain"
+                        />
+                      ) : currentQ.audioOptionsOnly && activeSection === "listening" ? (
+                        <span className="font-sans text-sm font-bold tracking-wide">
+                          Pilihan {index + 1}
+                        </span>
+                      ) : (
+                        <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
+                          html={option}
+                          contentClassName="font-mincho text-base md:text-lg [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                          kanaClassName="mt-1 font-mincho text-sm text-[#F4DFA7]"
+                          romajiClassName="mt-1 text-xs italic text-white/75"
+                        />
+                      )}
                     </button>
                   );
                 })}
