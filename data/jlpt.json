@@ -1245,19 +1245,19 @@
               "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、まずどこへ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "dialogue": [
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "これからスーパーへ行きますか。"
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "はい。でも、その前に銀行へ行きます。お金を下ろしたいんです。"
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "スーパーのあとでもいいですか。"
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "今日は銀行が四時に閉まりますから、先に行きます。"
                 }
               ],
@@ -1279,22 +1279,22 @@
                   "pauseAfterMs": 800
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "これからスーパーへ行きますか。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "はい。でも、その前に銀行へ行きます。お金を下ろしたいんです。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "スーパーのあとでもいいですか。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "今日は銀行が四時に閉まりますから、先に行きます。",
                   "pauseAfterMs": 520
                 },
@@ -1311,19 +1311,19 @@
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>学校<rt>がっこう</rt></ruby>のあと、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "授業が終わったら、すぐ家へ帰りますか。"
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "いいえ。今日は図書館で本を借りたいです。"
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "その前に、先生に宿題を出してくださいと言われましたね。"
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "そうでした。先に先生の部屋へ行って、宿題を出します。"
                 }
               ],
@@ -1345,22 +1345,22 @@
                   "pauseAfterMs": 800
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "授業が終わったら、すぐ家へ帰りますか。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "いいえ。今日は図書館で本を借りたいです。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "その前に、先生に宿題を出してくださいと言われましたね。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "そうでした。先に先生の部屋へ行って、宿題を出します。",
                   "pauseAfterMs": 520
                 },
@@ -1377,19 +1377,19 @@
               "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>出かける<rt>でかける</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "もう出かけますか。"
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "はい。でも、雨が降りそうですね。"
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "じゃあ、かさを持って行きましょう。"
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "そうですね。玄関にありますから、取って来ます。"
                 }
               ],
@@ -1411,22 +1411,22 @@
                   "pauseAfterMs": 800
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "もう出かけますか。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "はい。でも、雨が降りそうですね。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "じゃあ、かさを持って行きましょう。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "そうですね。玄関にありますから、取って来ます。",
                   "pauseAfterMs": 520
                 },
@@ -4083,19 +4083,19 @@
               "question": "<ruby>二人<rt>ふたり</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>に<ruby>着いて<rt>ついて</rt></ruby>からまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "駅に着いたら、すぐ電車に乗りますか。"
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "いいえ。切符をまだ買っていません。"
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "じゃあ、切符を買ってからホームへ行きましょう。"
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "そうしましょう。"
                 }
               ],
@@ -4117,22 +4117,22 @@
                   "pauseAfterMs": 800
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "駅に着いたら、すぐ電車に乗りますか。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "いいえ。切符をまだ買っていません。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "male",
                   "jp": "じゃあ、切符を買ってからホームへ行きましょう。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "そうしましょう。",
                   "pauseAfterMs": 520
                 },
