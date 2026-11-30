@@ -823,7 +823,12 @@ export default function JLPTQuiz({
   // ==========================================
   // NAVIGASI SOAL
   // ==========================================
-  const goToSection = (sectionId: SectionId) => {
+  const goToSection = (sectionId: SectionId, allowTimedTransition = false) => {
+    if (
+      isTimedExam &&
+      !allowTimedTransition &&
+      getExamBlockId(sectionId) !== activeExamBlock
+    ) return;
     if (isTimedExam && expiredExamBlocks.includes(getExamBlockId(sectionId))) return;
 
     const questions = testSet.sections?.[sectionId] || [];
@@ -841,8 +846,16 @@ export default function JLPTQuiz({
   };
 
   const hasPreviousQuestion = () => {
-    // Timed listening questions cannot be revisited in the official-style simulation.
-    if (isTimedExam && activeSection === "listening") return false;
+    if (isTimedExam) {
+      // Listening is one-way; Grammar and Reading share one block.
+      if (activeExamBlock === "listening") return false;
+      if (currentIndex > 0) return true;
+      if (activeExamBlock === "grammar-reading") {
+        return activeSection === "reading" &&
+          (testSet.sections?.grammar || []).length > 0;
+      }
+      return false;
+    }
     if (currentIndex > 0) return true;
 
     const currentSectionIndex = SECTIONS.findIndex(
@@ -920,7 +933,7 @@ export default function JLPTQuiz({
   const handlePrimaryExamAction = () => {
     if (isActiveBlockExpired) {
       if (nextTimedSectionAfterExpiry) {
-        goToSection(nextTimedSectionAfterExpiry.id);
+        goToSection(nextTimedSectionAfterExpiry.id, true);
       } else {
         setShowConfirm(true);
       }
@@ -1380,7 +1393,11 @@ export default function JLPTQuiz({
               <button
                 key={section.id}
                 onClick={() => goToSection(section.id)}
-                disabled={isTimedExam && expiredExamBlocks.includes(getExamBlockId(section.id))}
+                disabled={
+                  isTimedExam &&
+                  (expiredExamBlocks.includes(getExamBlockId(section.id)) ||
+                    getExamBlockId(section.id) !== activeExamBlock)
+                }
                 aria-current={isActive ? "step" : undefined}
                 className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all ${
                   isActive
