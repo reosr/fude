@@ -2081,6 +2081,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "友達の家に来ました。玄関で友達のお母さんに会いました。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 おじゃまします。",
                   "pause_after_ms": 700
                 },
@@ -2096,7 +2102,8 @@
                   "text": "三番。 おやすみなさい。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "友達の家に来ました。玄関で友達のお母さんに会いました。何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -2117,6 +2124,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "電車の中で、前に立っている人に席を譲りたいです。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 ここに座ってもいいですか。",
                   "pause_after_ms": 700
                 },
@@ -2132,7 +2145,8 @@
                   "text": "三番。 電車は何時ですか。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "電車の中で、前に立っている人に席を譲りたいです。何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -2153,6 +2167,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "レストランで、店員が水を持って来てくれました。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 ごちそうさまでした。",
                   "pause_after_ms": 700
                 },
@@ -2168,7 +2188,8 @@
                   "text": "三番。 ありがとうございます。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "レストランで、店員が水を持って来てくれました。何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -2189,6 +2210,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "友達の消しゴムを借りたいです。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 消しゴムを貸してください。",
                   "pause_after_ms": 700
                 },
@@ -2204,7 +2231,8 @@
                   "text": "三番。 名前を書いてください。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "友達の消しゴムを借りたいです。何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -2225,6 +2253,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "会社で、説明がよく聞こえませんでした。もう一度聞きたいです。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 お先に失礼します。",
                   "pause_after_ms": 700
                 },
@@ -2240,7 +2274,8 @@
                   "text": "三番。 おめでとうございます。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "会社で、説明がよく聞こえませんでした。もう一度聞きたいです。何と言いますか。"
             },
             {
               "itemType": "quick-response",
@@ -4379,6 +4414,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "買った品物が壊れていました。店員に何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 これを交換してください。",
                   "pause_after_ms": 700
                 },
@@ -4394,7 +4435,8 @@
                   "text": "三番。 これを食べてもいいですか。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "買った品物が壊れていました。店員に何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -4415,6 +4457,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "駅に着きました。友達が待っています。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 おやすみなさい。",
                   "pause_after_ms": 700
                 },
@@ -4430,7 +4478,8 @@
                   "text": "三番。 いただきます。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "駅に着きました。友達が待っています。何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -4451,6 +4500,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "友達と公園に来ました。公園はとてもきれいです。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 今日は会社へ行きます。",
                   "pause_after_ms": 700
                 },
@@ -4466,7 +4521,8 @@
                   "text": "三番。 この公園はきれいですね。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "友達と公園に来ました。公園はとてもきれいです。何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -4487,6 +4543,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "友達の家に招待されました。家に入るとき、何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 おじゃまします。",
                   "pause_after_ms": 700
                 },
@@ -4502,7 +4564,8 @@
                   "text": "三番。 ごちそうさまでした。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "友達の家に招待されました。家に入るとき、何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -4523,6 +4586,12 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
+                  "text": "授業中、先生の説明をもう一度聞きたいです。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
                   "text": "一番。 おかえりなさい。",
                   "pause_after_ms": 700
                 },
@@ -4538,7 +4607,8 @@
                   "text": "三番。 いただきます。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "授業中、先生の説明をもう一度聞きたいです。何と言いますか。"
             },
             {
               "itemType": "quick-response",
@@ -6696,7 +6766,7 @@
                 "3"
               ],
               "answer": 0,
-              "explanation": "Masuk ke rumah orang lain dengan sopan diungkapkan dengan おじゃまします.",
+              "explanation": "Rekan kerja menawarkan bantuan. Jawaban yang tepat adalah menerima tawaran dengan ucapan terima kasih.",
               "itemType": "verbal-expressions",
               "stimulusImage": "/images/jlpt/listening/n4/set1/p3-01.svg",
               "stimulusImageAlt": "Di kantor, rekan kerja menawarkan bantuan kepada orang yang ditunjuk.",
@@ -6705,13 +6775,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 おじゃまします。",
+                  "text": "会社で、同僚が重い荷物を持つのを手伝ってくれると言っています。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 ありがとうございます。お願いします。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 いただきます。",
+                  "text": "二番。 お先に失礼します。",
                   "pause_after_ms": 700
                 },
                 {
@@ -6720,7 +6796,8 @@
                   "text": "三番。 ごちそうさまでした。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "会社で、同僚が重い荷物を持つのを手伝ってくれると言っています。何と言いますか。"
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q17.mp3",
@@ -6731,8 +6808,8 @@
                 "2",
                 "3"
               ],
-              "answer": 1,
-              "explanation": "Saat menerima bantuan atau layanan, ungkapan yang tepat adalah ありがとうございます.",
+              "answer": 0,
+              "explanation": "Petugas meminta pasien menunggu. Respons yang wajar adalah menyetujui dan mengatakan bahwa ia mengerti.",
               "itemType": "verbal-expressions",
               "stimulusImage": "/images/jlpt/listening/n4/set1/p3-02.svg",
               "stimulusImageAlt": "Di klinik, petugas meminta orang yang ditunjuk menunggu sebentar.",
@@ -6741,7 +6818,56 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 おやすみなさい。",
+                  "text": "病院の受付で、係の人に少し待つように言われました。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、わかりました。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 どうぞお入りください。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 お大事にしてください。",
+                  "pause_after_ms": 900
+                }
+              ],
+              "stimulusText": "病院の受付で、係の人に少し待つように言われました。何と言いますか。"
+            },
+            {
+              "audioUrl": "/audio/jlpt-official/n4/set1-q18.mp3",
+              "dialogue": [],
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "options": [
+                "1",
+                "2",
+                "3"
+              ],
+              "answer": 1,
+              "explanation": "Setelah pelayan membawakan pesanan, pelanggan dapat mengucapkan terima kasih.",
+              "itemType": "verbal-expressions",
+              "stimulusImage": "/images/jlpt/listening/n4/set1/p3-03.svg",
+              "stimulusImageAlt": "Di restoran, pelayan membawakan pesanan kepada orang yang ditunjuk.",
+              "audioOptionsOnly": true,
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "レストランで、店員が注文した料理を持って来ました。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 少々お待ちください。",
                   "pause_after_ms": 700
                 },
                 {
@@ -6753,46 +6879,11 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 いってきます。",
+                  "text": "三番。 お会計をお願いします。",
                   "pause_after_ms": 900
                 }
-              ]
-            },
-            {
-              "audioUrl": "/audio/jlpt-official/n4/set1-q18.mp3",
-              "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
-              "options": [
-                "1",
-                "2",
-                "3"
               ],
-              "answer": 2,
-              "explanation": "よく<ruby>似合<rt>にあ</rt></ruby>っていますね berarti pakaian itu terlihat cocok. Ini ungkapan pujian yang alami.",
-              "itemType": "verbal-expressions",
-              "stimulusImage": "/images/jlpt/listening/n4/set1/p3-03.svg",
-              "stimulusImageAlt": "Di restoran, pelayan membawakan pesanan kepada orang yang ditunjuk.",
-              "audioOptionsOnly": true,
-              "audioScript": [
-                {
-                  "speaker": "女性ナレーション",
-                  "voice_role": "adult_female",
-                  "text": "一番。 よくできました。",
-                  "pause_after_ms": 700
-                },
-                {
-                  "speaker": "女性ナレーション",
-                  "voice_role": "adult_female",
-                  "text": "二番。 気をつけてください。",
-                  "pause_after_ms": 700
-                },
-                {
-                  "speaker": "女性ナレーション",
-                  "voice_role": "adult_female",
-                  "text": "三番。 よく似合っていますね。",
-                  "pause_after_ms": 900
-                }
-              ]
+              "stimulusText": "レストランで、店員が注文した料理を持って来ました。何と言いますか。"
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q19.mp3",
@@ -6804,7 +6895,7 @@
                 "3"
               ],
               "answer": 0,
-              "explanation": "<ruby>送<rt>おく</rt></ruby>ってくれてありがとう berarti terima kasih sudah mengantarkan. Ungkapan ini sesuai setelah diantar teman.",
+              "explanation": "Ia ingin menanyakan apakah tersedia ukuran yang lebih kecil.",
               "itemType": "verbal-expressions",
               "stimulusImage": "/images/jlpt/listening/n4/set1/p3-04.svg",
               "stimulusImageAlt": "Di toko, orang yang ditunjuk ingin menanyakan ukuran yang lebih kecil.",
@@ -6813,22 +6904,29 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 送ってくれてありがとう。",
+                  "text": "店でシャツを選んでいます。もう少し小さいサイズがあるか聞きたいです。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 もう少し小さいサイズはありますか。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 行ってらっしゃい。",
+                  "text": "二番。 これを試着してもいいですか。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 ただいま。",
+                  "text": "三番。 これを交換していただけますか。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "店でシャツを選んでいます。もう少し小さいサイズがあるか聞きたいです。何と言いますか。"
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q20.mp3",
@@ -6840,12 +6938,18 @@
                 "3"
               ],
               "answer": 1,
-              "explanation": "はじめまして digunakan saat pertama kali bertemu seseorang.",
+              "explanation": "Saat pertama kali bertemu guru, ungkapan yang tepat adalah はじめまして.",
               "itemType": "verbal-expressions",
               "stimulusImage": "/images/jlpt/listening/n4/set1/p3-05.svg",
               "stimulusImageAlt": "Di sekolah, orang yang ditunjuk bertemu guru untuk pertama kalinya.",
               "audioOptionsOnly": true,
               "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "新しい学校で、初めて会う先生にあいさつします。何と言いますか。",
+                  "pause_after_ms": 800
+                },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
@@ -6864,7 +6968,8 @@
                   "text": "三番。 お疲れさまでした。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "新しい学校で、初めて会う先生にあいさつします。何と言いますか。"
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q21.mp3",
@@ -8988,7 +9093,7 @@
                 "3"
               ],
               "answer": 0,
-              "explanation": "Untuk berterima kasih atas bantuan teman, ungkapan yang sesuai adalah <ruby>手伝って<rt>てつだって</rt></ruby>くれてありがとう.",
+              "explanation": "Sebagai tuan rumah yang menyambut tamu, ungkapan yang tepat adalah mempersilakan tamu masuk.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-01.svg",
               "stimulusImageAlt": "Di rumah, orang yang ditunjuk menerima tamu yang datang.",
               "audioOptionsOnly": true,
@@ -8996,22 +9101,29 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 手伝ってくれてありがとう",
+                  "text": "家に友達が来ました。玄関で迎えたとき、何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 どうぞお入りください。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 お先に失礼します",
+                  "text": "二番。 おじゃまします。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 どうぞお入りください",
+                  "text": "三番。 お待たせしました。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "家に友達が来ました。玄関で迎えたとき、何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -9023,8 +9135,8 @@
                 "2",
                 "3"
               ],
-              "answer": 1,
-              "explanation": "Meminta pertukaran barang dengan sopan dapat memakai <ruby>交換<rt>こうかん</rt></ruby>していただけますか.",
+              "answer": 0,
+              "explanation": "Ia meminta pegawai toko menukar barang yang bermasalah.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-02.svg",
               "stimulusImageAlt": "Di toko, orang yang ditunjuk meminta barang yang dibeli ditukar.",
               "audioOptionsOnly": true,
@@ -9032,22 +9144,29 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 これを食べてもいいですか",
+                  "text": "買った商品に問題がありました。店員に交換をお願いしたいです。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 これを交換していただけますか。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 これを交換していただけますか",
+                  "text": "二番。 これを見せていただけますか。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 お会計をお願いします",
+                  "text": "三番。 お会計をお願いします。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "買った商品に問題がありました。店員に交換をお願いしたいです。何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -9059,8 +9178,8 @@
                 "2",
                 "3"
               ],
-              "answer": 2,
-              "explanation": "Saat berpamitan setelah bertamu, ungkapan terima kasih atas undangan cocok digunakan.",
+              "answer": 0,
+              "explanation": "Saat berpamitan setelah dijamu di rumah teman, ia mengucapkan terima kasih atas hari tersebut.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-03.svg",
               "stimulusImageAlt": "Di depan rumah teman, orang yang ditunjuk berpamitan untuk pulang.",
               "audioOptionsOnly": true,
@@ -9068,22 +9187,29 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 お待たせしました",
+                  "text": "友達の家に招待されました。帰るとき、何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 今日はありがとうございました。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 いただきます",
+                  "text": "二番。 おじゃまします。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 今日はありがとうございました",
+                  "text": "三番。 お待たせしました。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "友達の家に招待されました。帰るとき、何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -9096,7 +9222,7 @@
                 "3"
               ],
               "answer": 0,
-              "explanation": "Sebelum menyampaikan pendapat, minta izin dengan ちょっと<ruby>意見<rt>いけん</rt></ruby>を<ruby>言って<rt>いって</rt></ruby>もいいですか.",
+              "explanation": "File dokumen tidak dapat dibuka, jadi ia meminta dokumen dikirim ulang.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-04.svg",
               "stimulusImageAlt": "Di kantor, orang yang ditunjuk meminta dokumen dikirimkan kembali.",
               "audioOptionsOnly": true,
@@ -9104,22 +9230,29 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 ちょっと意見を言ってもいいですか",
+                  "text": "会社で、受け取った資料のファイルが開けませんでした。もう一度送ってもらいたいです。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 すみません、もう一度送っていただけますか。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 もう一度お願いします",
+                  "text": "二番。 ちょっと意見を言ってもいいですか。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 何時に始まりますか",
+                  "text": "三番。 何時に始まりますか。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "会社で、受け取った資料のファイルが開けませんでした。もう一度送ってもらいたいです。何と言いますか。"
             },
             {
               "itemType": "verbal-expressions",
@@ -9131,8 +9264,8 @@
                 "2",
                 "3"
               ],
-              "answer": 1,
-              "explanation": "Ungkapan pertama paling sesuai untuk berterima kasih kepada rekan kerja.",
+              "answer": 0,
+              "explanation": "Setelah selesai makan di restoran, ia meminta tagihan dengan sopan.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-05.svg",
               "stimulusImageAlt": "Di restoran, orang yang ditunjuk ingin meminta tagihan.",
               "audioOptionsOnly": true,
@@ -9140,22 +9273,29 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 お先に失礼します。",
+                  "text": "レストランで食事が終わりました。店員に会計をお願いしたいです。何と言いますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 お会計をお願いします。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 手伝ってくれて、ありがとうございます。",
+                  "text": "二番。 お先に失礼します。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 ごちそうさまでした。",
+                  "text": "三番。 手伝ってくれて、ありがとうございます。",
                   "pause_after_ms": 900
                 }
-              ]
+              ],
+              "stimulusText": "レストランで食事が終わりました。店員に会計をお願いしたいです。何と言いますか。"
             },
             {
               "itemType": "quick-response",
