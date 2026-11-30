@@ -8,6 +8,7 @@ import AudioSpeedControl from "@/components/AudioSpeedControl";
 interface FudeAudioPlayerProps {
   src: string;
   onUnavailable?: () => void;
+  examMode?: boolean;
 }
 
 function formatTime(seconds: number): string {
@@ -21,11 +22,13 @@ function formatTime(seconds: number): string {
 export default function FudeAudioPlayer({
   src,
   onUnavailable,
+  examMode = false,
 }: FudeAudioPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const { speed } = useAudioSpeed();
   const [isPlaying, setIsPlaying] = useState(false);
   const [isReady, setIsReady] = useState(false);
+  const [hasCompleted, setHasCompleted] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
 
@@ -46,7 +49,12 @@ export default function FudeAudioPlayer({
       return;
     }
 
-    if (audio.ended) audio.currentTime = 0;
+    if (audio.ended) {
+      if (examMode) return;
+      audio.currentTime = 0;
+    }
+
+    if (examMode && hasCompleted) return;
 
     try {
       await audio.play();
@@ -94,7 +102,11 @@ export default function FudeAudioPlayer({
         onPause={() => setIsPlaying(false)}
         onEnded={() => {
           setIsPlaying(false);
-          setCurrentTime(0);
+          if (examMode) {
+            setHasCompleted(true);
+          } else {
+            setCurrentTime(0);
+          }
         }}
         onError={() => {
           setIsPlaying(false);
@@ -107,7 +119,7 @@ export default function FudeAudioPlayer({
         <button
           type="button"
           onClick={() => void handleTogglePlayback()}
-          disabled={!isReady}
+          disabled={!isReady || (examMode && hasCompleted)}
           aria-label={isPlaying ? "Jeda audio" : "Putar audio"}
           title={isPlaying ? "Jeda audio" : "Putar audio"}
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#C93438] text-white shadow-md shadow-[#C93438]/25 transition-all hover:bg-[#B02A2E] active:scale-95 disabled:cursor-wait disabled:opacity-50"
@@ -123,23 +135,39 @@ export default function FudeAudioPlayer({
               <Volume2 size={13} />
               Audio soal
             </span>
-            <AudioSpeedControl variant="compact" />
+            {!examMode && <AudioSpeedControl variant="compact" />}
           </div>
 
-          <input
-            type="range"
-            min={0}
-            max={duration || 0}
-            step={0.01}
-            value={Math.min(currentTime, duration || 0)}
-            onChange={(event) => handleSeek(Number(event.target.value))}
-            disabled={!isReady || duration <= 0}
-            aria-label="Posisi audio"
-            className="h-1.5 w-full cursor-pointer appearance-none rounded-full accent-[#D9AD42] disabled:cursor-wait"
-            style={{
-              background: `linear-gradient(to right, #C93438 0%, #C93438 ${progressPercent}%, #484139 ${progressPercent}%, #484139 100%)`,
-            }}
-          />
+          {examMode ? (
+            <div
+              role="progressbar"
+              aria-label="Progres audio ujian"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={Math.round(progressPercent)}
+              className="h-1.5 w-full overflow-hidden rounded-full bg-[#484139]"
+            >
+              <div
+                className="h-full rounded-full bg-[#C93438] transition-[width]"
+                style={{ width: String(progressPercent) + "%" }}
+              />
+            </div>
+          ) : (
+            <input
+              type="range"
+              min={0}
+              max={duration || 0}
+              step={0.01}
+              value={Math.min(currentTime, duration || 0)}
+              onChange={(event) => handleSeek(Number(event.target.value))}
+              disabled={!isReady || duration <= 0}
+              aria-label="Posisi audio"
+              className="h-1.5 w-full cursor-pointer appearance-none rounded-full accent-[#D9AD42] disabled:cursor-wait"
+              style={{
+                background: "linear-gradient(to right, #C93438 0%, #C93438 " + progressPercent + "%, #484139 " + progressPercent + "%, #484139 100%)",
+              }}
+            />
+          )}
 
           <div className="mt-1 flex items-center justify-between text-[10px] tabular-nums text-[#8F8980]">
             <span>{formatTime(currentTime)}</span>
