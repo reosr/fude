@@ -1029,12 +1029,12 @@
                   "jp": "はい。家から図書館は近いですから、すぐ行きます。"
                 }
               ],
-              "question": "男の人は、このあとまず何をしますか。",
+              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は、このあとまず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "図書館へ行きます。",
-                "家へ帰ります。",
-                "本を買います。",
-                "友達に会います。"
+                "<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>。",
+                "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>。"
               ],
               "answer": 1,
               "explanation": "Pria itu awalnya ingin pergi ke perpustakaan untuk mengembalikan buku. Namun, bukunya tertinggal di rumah. Wanita menyuruhnya pulang dahulu untuk mengambil buku. Jadi, tindakan pertama yang akan dilakukan pria adalah 家へ帰ります (pulang ke rumah).",
@@ -1120,12 +1120,12 @@
                   "jp": "はい。じゃ、朝ごはんを食べてから、駅へ行きます。"
                 }
               ],
-              "question": "男の人は、朝まず何をしますか。",
+              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は、朝まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "駅で切符を買います。",
+                "<ruby>駅<rt>えき</rt></ruby>で<ruby>切符<rt>きっぷ</rt></ruby>を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>。",
                 "バスに乗ります。",
-                "旅行のかばんを買います。",
-                "家で朝ごはんを食べます。"
+                "<ruby>旅行<rt>りょこう</rt></ruby>のかばんを<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>。",
+                "<ruby>家<rt>いえ</rt></ruby>で<ruby>朝ごはん<rt>あさごはん</rt></ruby>を食べます。"
               ],
               "answer": 3,
               "explanation": "Pria mengatakan 朝ごはんは家で食べます dan 朝ごはんを食べてから、駅へ行きます. Artinya, ia akan sarapan di rumah terlebih dahulu, baru pergi ke stasiun. Jawaban yang benar adalah 家で朝ごはんを食べます.",
@@ -1193,12 +1193,12 @@
                   "jp": "わかりました。先に受付へ行きます。ありがとうございます。"
                 }
               ],
-              "question": "女の人は、コピーをする前に何をしますか。",
+              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、コピーをする前に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "受付へ行きます。",
-                "家へ帰ります。",
-                "コピー機を買います。",
-                "紙を捨てます。"
+                "<ruby>受付<rt>うけつけ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
+                "コピー機を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>。",
+                "<ruby>紙<rt>かみ</rt></ruby>を捨てます。"
               ],
               "answer": 0,
               "explanation": "Pria menjelaskan bahwa kertas di mesin fotokopi habis. Wanita harus mengambil kertas di 受付 (resepsionis/meja penerimaan) sebelum menggunakan mesin. Jadi, ia pergi ke 受付 terlebih dahulu.",
@@ -1244,11 +1244,11 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "男の人は、遠足に何を持って行きますか。",
+              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は、<ruby>遠足<rt>えんそく</rt></ruby>に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby><ruby>持って<rt>もって</rt></ruby><ruby>行きます<rt>いきます</rt></ruby>か。",
               "options": [
-                "お弁当と水",
-                "お弁当だけ",
-                "水だけ",
+                "<ruby>お弁当<rt>おべんとう</rt></ruby>と<ruby>水<rt>みず</rt></ruby>",
+                "<ruby>お弁当<rt>おべんとう</rt></ruby>だけ",
+                "<ruby>水<rt>みず</rt></ruby>だけ",
                 "かさとカメラ"
               ],
               "answer": 0,
@@ -1307,12 +1307,12 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は、申し込みをしたあと、まず何をしますか。",
+              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、<ruby>申し込み<rt>もうしこみ</rt></ruby>をしたあと、まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "先生に電話します",
-                "受付に行きます",
-                "名前を書きます",
-                "二階へ行きます"
+                "<ruby>先生<rt>せんせい</rt></ruby>に電話します",
+                "<ruby>受付<rt>うけつけ</rt></ruby>に<ruby>行きます<rt>いきます</rt></ruby>",
+                "<ruby><ruby>名前<rt>なまえ</rt></ruby><rt>なまえ</rt></ruby>を<ruby>書きます<rt>かきます</rt></ruby>",
+                "<ruby>二階<rt>にかい</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>"
               ],
               "answer": 2,
               "explanation": "Wanita harus menulis nama dan nomor telepon pada formulir terlebih dahulu.",
@@ -1380,12 +1380,12 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "男の人は駅に着いてから、まず何をしますか。",
+              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>に着いてから、まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "二番線へ行きます",
-                "切符を買います",
-                "友達に電話します",
-                "駅の外へ出ます"
+                "<ruby>二番線<rt>にばんせん</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>",
+                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>",
+                "<ruby>友達<rt>ともだち</rt></ruby>に電話します",
+                "<ruby>駅<rt>えき</rt></ruby>の外へ出ます"
               ],
               "answer": 1,
               "explanation": "Mereka harus membeli tiket sebelum pergi ke peron dua.",
@@ -1453,12 +1453,12 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は買い物のあと、何をしますか。",
+              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は<ruby>買い物<rt>かいもの</rt></ruby>のあと、<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "映画を見ます",
-                "友達に会います",
-                "晩ごはんを作ります",
-                "図書館へ行きます"
+                "<ruby>映画<rt>えいが</rt></ruby>を見ます",
+                "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>",
+                "<ruby>晩ごはん<rt>ばんごはん</rt></ruby>を作ります",
+                "<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>"
               ],
               "answer": 2,
               "explanation": "Setelah pulang dan menyimpan belanjaan di kulkas, wanita akan menyiapkan makan malam.",
@@ -1548,12 +1548,12 @@
                   "jp": "わかりました。じゃ、土曜日の二時半に映画館の前ですね。"
                 }
               ],
-              "question": "二人は何時に会いますか。",
+              "question": "<ruby>二<ruby>人<rt>ひと</rt></ruby><rt>ふたり</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>時<rt>なんじ</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>か。",
               "options": [
-                "午後二時",
-                "午後三時",
-                "午後二時半",
-                "午後三時半"
+                "<ruby>午後<rt>ごご</rt></ruby>二時",
+                "<ruby>午後<rt>ごご</rt></ruby>三時",
+                "<ruby>午後<rt>ごご</rt></ruby>二時半",
+                "<ruby>午後<rt>ごご</rt></ruby>三時半"
               ],
               "answer": 2,
               "explanation": "Film mulai pukul tiga sore, tetapi mereka sepakat bertemu pukul 二時半 (jam 2.30), sebelum film dimulai. Perhatikan perbedaan waktu mulai film dan waktu mereka bertemu.",
@@ -1625,12 +1625,12 @@
                   "jp": "今週だけ、水曜日に行きます。"
                 }
               ],
-              "question": "妹さんは今週、何曜日にピアノを習いますか。",
+              "question": "妹さんは今週、<ruby><ruby>何<rt>なに</rt></ruby>曜日<rt>なんようび</rt></ruby>にピアノを習いますか。",
               "options": [
-                "火曜日",
-                "木曜日",
-                "水曜日",
-                "金曜日"
+                "<ruby>火曜日<rt>かようび</rt></ruby>",
+                "<ruby>木曜日<rt>もくようび</rt></ruby>",
+                "<ruby><ruby>水<rt>みず</rt></ruby>曜日<rt>すいようび</rt></ruby>",
+                "<ruby>金曜日<rt>きんようび</rt></ruby>"
               ],
               "answer": 2,
               "explanation": "Jadwal biasanya adalah Selasa dan Kamis. Namun, khusus minggu ini hari Kamis ada ujian sekolah, sehingga pelajaran piano dipindahkan ke 水曜日 (Rabu). Pertanyaan menanyakan jadwal minggu ini, bukan jadwal biasanya.",
@@ -1704,7 +1704,7 @@
                   "jp": "そうですか。いい買い物でしたね。"
                 }
               ],
-              "question": "男の人が買ったシャツはいくらでしたか。",
+              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>が買ったシャツはいくらでしたか。",
               "options": [
                 "三千円",
                 "千円",
@@ -1789,12 +1789,12 @@
                   "jp": "はい。図書館の前で待っていてください。終わったら電話します。"
                 }
               ],
-              "question": "男の人は土曜日の午後、まず何をしますか。",
+              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "友達とテニスをします。",
-                "買い物をします。",
-                "家で勉強します。",
-                "図書館へ本を返しに行きます。"
+                "<ruby>友達<rt>ともだち</rt></ruby>とテニスをします。",
+                "<ruby>買い物<rt>かいもの</rt></ruby>をします。",
+                "<ruby>家<rt>いえ</rt></ruby>で勉強します。",
+                "<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>本<rt>ほん</rt></ruby>を返しに<ruby>行きます<rt>いきます</rt></ruby>。"
               ],
               "answer": 3,
               "explanation": "Pria tersebut mengatakan bahwa pada pagi hari ia bermain tenis. Untuk sore hari, ia ingin pergi ke perpustakaan terlebih dahulu untuk mengembalikan buku pinjaman. Setelah itu, barulah ia akan pergi berbelanja bersama wanita tersebut. Jadi, kegiatan pertama pada Sabtu sore adalah 図書館へ本を返しに行きます (pergi ke perpustakaan untuk mengembalikan buku).",
@@ -1892,7 +1892,7 @@
                   "jp": "わかりました。スーパーで四時に会いましょう。"
                 }
               ],
-              "question": "女の人はスーパーで何を買いますか。",
+              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>はスーパーで<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby><ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>か。",
               "options": [
                 "肉とパン",
                 "じゃがいもとにんじんと牛乳",
@@ -1995,12 +1995,12 @@
                   "jp": "二時半に出ます。先に先生に本を返してから、図書館へ行きます。"
                 }
               ],
-              "question": "男の人は図書館へ行く前に何をしますか。",
+              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は<ruby>図書館<rt>としょかん</rt></ruby>へ行く前に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "友達と昼ごはんを食べます。",
-                "教室で日本語を勉強します。",
-                "家へ帰ります。",
-                "先生に本を返します。"
+                "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べます。",
+                "<ruby>教室<rt>きょうしつ</rt></ruby>で日<ruby>本<rt>ほん</rt></ruby>語を勉強します。",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
+                "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>を返します。"
               ],
               "answer": 3,
               "explanation": "Pria itu akan bertemu temannya di perpustakaan pukul tiga. Namun, sebelum ke perpustakaan, ia harus mengembalikan buku kepada guru. Ia bahkan menjelaskan bahwa ia akan meninggalkan kelas pukul setengah tiga, mengembalikan buku, lalu pergi ke perpustakaan. Jadi, kegiatan yang dilakukan terlebih dahulu adalah 先生に本を返します (mengembalikan buku kepada guru).",
@@ -2064,7 +2064,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -2100,7 +2100,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -2136,7 +2136,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -2172,7 +2172,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -2208,7 +2208,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -2244,7 +2244,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -2284,7 +2284,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -2324,7 +2324,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -2364,7 +2364,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -2404,7 +2404,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -2444,7 +2444,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -3720,12 +3720,12 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は、本を借りる前に何をしますか。",
+              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>を借りる前に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "本を返します",
-                "申し込み用紙を書きます",
-                "二階へ行きます",
-                "友達を待ちます"
+                "<ruby>本<rt>ほん</rt></ruby>を返します",
+                "<ruby><ruby>申し込み<rt>もうしこみ</rt></ruby>用<ruby>紙<rt>かみ</rt></ruby><rt>もうしこみようし</rt></ruby>を<ruby>書きます<rt>かきます</rt></ruby>",
+                "<ruby>二階<rt>にかい</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>",
+                "<ruby>友達<rt>ともだち</rt></ruby>を待ちます"
               ],
               "answer": 1,
               "explanation": "Ia harus mengisi formulir pendaftaran sebelum menerima kartu dan meminjam buku.",
@@ -3805,12 +3805,12 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "二人は駅に着いたあと、まず何をしますか。",
+              "question": "<ruby>二<ruby>人<rt>ひと</rt></ruby><rt>ふたり</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>に着いたあと、まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "ホテルに入ります",
-                "昼ごはんを食べます",
+                "<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べます",
                 "荷物を預けます",
-                "切符を買います"
+                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>"
               ],
               "answer": 2,
               "explanation": "Sebelum makan siang, mereka sepakat menitipkan koper di loker stasiun.",
@@ -3878,7 +3878,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "男の人は店で何を買いますか。",
+              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は店で<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby><ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>か。",
               "options": [
                 "牛乳と卵",
                 "卵とパン",
@@ -3951,12 +3951,12 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は、会議の前に何をしますか。",
+              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>の前に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "部長に電話します",
-                "資料をコピーします",
-                "会議を始めます",
-                "資料を家へ持って帰ります"
+                "<ruby>部長<rt>ぶちょう</rt></ruby>に電話します",
+                "<ruby>資料<rt>しりょう</rt></ruby>をコピーします",
+                "<ruby>会議<rt>かいぎ</rt></ruby>を始めます",
+                "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>家<rt>いえ</rt></ruby>へ<ruby>持って<rt>もって</rt></ruby><ruby>帰ります<rt>かえります</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Wanita akan menggandakan dokumen sebelum menyerahkannya kepada kepala bagian.",
@@ -4183,7 +4183,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "question": "二人は何時に駅で会いますか。",
+              "question": "<ruby>二<ruby>人<rt>ひと</rt></ruby><rt>ふたり</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>時<rt>なんじ</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>で<ruby>会います<rt>あいます</rt></ruby>か。",
               "options": [
                 "九時",
                 "九時半",
@@ -4236,12 +4236,12 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "question": "女の人は、どの教室へ行きますか。",
+              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、どの<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>か。",
               "options": [
-                "一〇一教室",
-                "二〇三教室",
-                "二〇五教室",
-                "三〇二教室"
+                "一〇一<ruby>教室<rt>きょうしつ</rt></ruby>",
+                "二〇三<ruby>教室<rt>きょうしつ</rt></ruby>",
+                "二〇五<ruby>教室<rt>きょうしつ</rt></ruby>",
+                "三〇二<ruby>教室<rt>きょうしつ</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Kelas hari ini dipindahkan ke ruang 203 di lantai dua.",
@@ -4299,7 +4299,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "question": "男の人は何を忘れましたか。",
+              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>忘れましたか。",
               "options": [
                 "財布",
                 "携帯電話",
@@ -4362,7 +4362,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4398,7 +4398,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4434,7 +4434,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4470,7 +4470,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4506,7 +4506,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4542,7 +4542,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -4582,7 +4582,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -4622,7 +4622,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -4662,7 +4662,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -4702,7 +4702,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -4742,7 +4742,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -6689,7 +6689,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q16.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -6725,7 +6725,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q17.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -6761,7 +6761,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q18.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -6797,7 +6797,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q19.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -6833,7 +6833,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q20.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -8588,7 +8588,7 @@
                   "jp": "いいえ、次の駅で乗り換えてください。空港行きは二番線です。"
                 }
               ],
-              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くために、次に何をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くために、次に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えます。",
                 "<ruby>今<rt>いま</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>降<rt>お</rt></ruby>ります。",
@@ -8971,7 +8971,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q16.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9007,7 +9007,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q17.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9043,7 +9043,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q18.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9079,7 +9079,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q19.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9115,7 +9115,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q20.mp3",
               "dialogue": [],
-              "question": "矢印の人は何と言いますか。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9331,7 +9331,7 @@
               "itemType": "quick-response",
               "audioUrl": "/audio/jlpt-official/n4/set2-q25.mp3",
               "dialogue": [],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
