@@ -6848,7 +6848,32 @@
               "explanation": "Pertanyaan menanyakan lokasi kantor pos. Jawaban yang tepat memberikan petunjuk arah.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "すみません、この近くに郵便局はありますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、あの信号を右に曲がるとあります。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 郵便局で手紙を書きました。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 昨日は雨でした。",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q22.mp3",
@@ -6868,7 +6893,32 @@
               "explanation": "<ruby>持<rt>も</rt></ruby>ちましょうか adalah tawaran untuk membantu membawa barang. Respons yang tepat adalah berterima kasih dan menerima bantuan.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "この荷物、少し重いですね。持ちましょうか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 いいえ、見ませんでした。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 ありがとうございます。お願いします。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 荷物は昨日届きました。",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q23.mp3",
@@ -6888,7 +6938,32 @@
               "explanation": "<ruby>伝<rt>つた</rt></ruby>えてもらえますか meminta bantuan menyampaikan pesan. Respons positif yang alami adalah はい、<ruby>伝<rt>つた</rt></ruby>えておきます.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "明日の会議に出られなくなりました。田中さんに伝えてもらえますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、伝えておきます。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 いいえ、会議を作ります。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 明日は晴れるそうです。",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q24.mp3",
@@ -6908,7 +6983,32 @@
               "explanation": "Pembeli menanyakan ukuran yang lebih kecil. Penjual menawarkan ukuran lain dengan こちらのサイズはいかがですか.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "このシャツ、少し大きいですね。もう少し小さいものはありますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、こちらのサイズはいかがですか。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 いいえ、昨日買いました。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 シャツを洗いました。",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q25.mp3",
@@ -6928,7 +7028,32 @@
               "explanation": "Pertanyaan meminta izin parkir. Jawaban yang relevan adalah memberi tahu bahwa kendaraan tidak boleh parkir di sana.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "すみません、ここに車を止めてもいいですか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、昨日止めました。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 いいえ、ここは駐車できません。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 車を買いたいです。",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q26.mp3",
@@ -6948,7 +7073,32 @@
               "explanation": "Ini adalah ajakan. Jawaban yang tepat dapat menerima atau menolak dengan sopan; opsi pertama adalah penolakan sopan karena sudah ada rencana.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "週末、よかったら一緒に映画を見に行きませんか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 すみません、その日は予定があります。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 映画は二時間でした。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 映画館は駅の近くです。",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q27.mp3",
@@ -6968,7 +7118,32 @@
               "explanation": "Permintaan <ruby>教<rt>おし</rt></ruby>えていただけませんか berarti meminta diajari. Respons positif yang alami adalah もちろんです.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "この漢字の読み方を教えていただけませんか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 もちろんです。どの漢字ですか。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 漢字を書いてください。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 昨日、教室にいました。",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q28.mp3",
@@ -6988,7 +7163,32 @@
               "explanation": "Pertanyaan menanyakan apakah makan siang sudah dilakukan. Jawaban yang paling langsung adalah はい、さっき<ruby>食<rt>た</rt></ruby>べました.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "もう昼ごはんを食べましたか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、さっき食べました。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 はい、明日食べます。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 いいえ、昼ごはんは高いです。",
+                  "pause_after_ms": 900
+                }
+              ]
             }
           ]
         },
@@ -8917,7 +9117,32 @@
               "answer": 0,
               "explanation": "Pertanyaan menanyakan batas waktu dokumen; jawaban yang cocok menyebut hari ini pukul lima.",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "この書類、今日中に出さなければなりませんか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、今日の五時までにお願いします",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 いいえ、昨日出しました",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 はい、ここで食べます",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "itemType": "quick-response",
@@ -8937,7 +9162,32 @@
               "answer": 0,
               "explanation": "Pertanyaan menanyakan cara menuju stasiun, jadi berikan petunjuk arah.",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "駅までどうやって行けばいいですか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 この道をまっすぐ行ってください",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 駅は八時に閉まります",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 切符を二枚買いました",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "itemType": "quick-response",
@@ -8957,7 +9207,32 @@
               "answer": 0,
               "explanation": "Permintaan agar berbicara lebih pelan dijawab dengan persetujuan: はい、わかりました.",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "すみません、もう少しゆっくり話していただけませんか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、わかりました",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 いいえ、話しませんでした",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 どういたしまして",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "itemType": "quick-response",
@@ -8977,7 +9252,32 @@
               "answer": 0,
               "explanation": "Pertanyaan menanyakan rencana akhir pekan; jawaban yang sesuai menjelaskan rencana.",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "週末、何か予定がありますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 土曜日は友達と映画を見るつもりです",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 昨日は雨が降りました",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 駅はあそこにあります",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "itemType": "quick-response",
@@ -9037,7 +9337,32 @@
               "answer": 0,
               "explanation": "Pertanyaan menanyakan apakah bus menuju stasiun; jawaban yang sesuai mengonfirmasi.",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "すみません、このバスは駅へ行きますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、駅の前に止まります。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 駅で本を買いました。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 三時に始まります。",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "itemType": "quick-response",
@@ -9057,7 +9382,32 @@
               "answer": 0,
               "explanation": "Jawaban positif terhadap pertanyaan kesanggupan datang adalah menyatakan ingin hadir.",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "明日のパーティーに来られますか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 はい、ぜひ行きたいです。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 昨日行きました。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 パーティーは広いです。",
+                  "pause_after_ms": 900
+                }
+              ]
             },
             {
               "itemType": "quick-response",
@@ -9077,7 +9427,32 @@
               "answer": 0,
               "explanation": "Pertanyaan menanyakan tenggat waktu, sehingga jawaban menyebutkan batas hari Jumat.",
               "audioOptionsOnly": true,
-              "audioScript": []
+              "audioScript": [
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "この書類をいつまでに出せばいいですか。",
+                  "pause_after_ms": 800
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "一番。 金曜日までにお願いします。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "二番。 書類は机の上です。",
+                  "pause_after_ms": 700
+                },
+                {
+                  "speaker": "女性ナレーション",
+                  "voice_role": "adult_female",
+                  "text": "三番。 毎朝読みます。",
+                  "pause_after_ms": 900
+                }
+              ]
             }
           ]
         },
