@@ -4185,11 +4185,6 @@
                   "pauseAfterMs": 800
                 },
                 {
-                  "speaker": "male",
-                  "jp": "映画は何時に始まりますか。",
-                  "pauseAfterMs": 520
-                },
-                {
                   "speaker": "female",
                   "jp": "三時です。でも、二時半に映画館で会いましょう。",
                   "pauseAfterMs": 520
@@ -4670,7 +4665,7 @@
               "dialogue": [
                 {
                   "speaker": "female",
-                  "jp": "友達の誕生日パーティーに招待されました。友達に会ったとき、最初に。"
+                  "jp": "友達の誕生日パーティーに招待されました。友達に会いました。"
                 }
               ],
               "options": [
@@ -4694,7 +4689,7 @@
               "audioScript": [
                 {
                   "speaker": "female",
-                  "jp": "友達の誕生日パーティーに招待されました。友達に会ったとき、最初に。",
+                  "jp": "友達の誕生日パーティーに招待されました。友達に会いました。",
                   "pauseAfterMs": 520
                 },
                 {
@@ -7186,7 +7181,7 @@
               "dialogue": [
                 {
                   "speaker": "Pria",
-                  "jp": "友達が駅まで車で送ってくれました。車を降りるとき、。"
+                  "jp": "友達が駅まで車で送ってくれました。車から降りるところです。"
                 }
               ],
               "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言いますか<rt>なんといいますか</rt></ruby>。",
@@ -7208,7 +7203,7 @@
               "audioScript": [
                 {
                   "speaker": "male",
-                  "jp": "友達が駅まで車で送ってくれました。車を降りるとき、。",
+                  "jp": "友達が駅まで車で送ってくれました。車から降りるところです。",
                   "pauseAfterMs": 520
                 },
                 {
@@ -7242,7 +7237,7 @@
               "dialogue": [
                 {
                   "speaker": "Wanita",
-                  "jp": "会社で、初めて会う人を紹介されました。最初に。"
+                  "jp": "会社で、初めて会う人を紹介されました。"
                 }
               ],
               "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言いますか<rt>なんといいますか</rt></ruby>。",
@@ -7264,7 +7259,7 @@
               "audioScript": [
                 {
                   "speaker": "female",
-                  "jp": "会社で、初めて会う人を紹介されました。最初に。",
+                  "jp": "会社で、初めて会う人を紹介されました。",
                   "pauseAfterMs": 520
                 },
                 {
@@ -9168,11 +9163,6 @@
                   "speaker": "female",
                   "jp": "バスは何時に出ますか。",
                   "pauseAfterMs": 800
-                },
-                {
-                  "speaker": "female",
-                  "jp": "バスは何時に出ますか。",
-                  "pauseAfterMs": 520
                 },
                 {
                   "speaker": "male",
