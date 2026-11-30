@@ -119,13 +119,23 @@ $config = "scripts/audio/voice-presets-qwen-jlpt.json"
 $state = "audio-state-jlpt-listening.json"
 $report = "audio-report-jlpt-listening.json"
 
-# Dry-run only; should show 104 JLPT listening items
+# Preview all 104 JLPT listening items; no audio is generated
 & $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --show-items
 
-# After reviewing the preview, synthesize only two sample questions first
-& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --limit 2 --execute
+# Dry-run one example from each of the four question types.
+# Each command should show exactly one pending item before you execute it.
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --match "audio/jlpt-official/n5/set1-q01.mp3" --show-items
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --match "audio/jlpt-official/n5/set1-q08.mp3" --show-items
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --match "audio/jlpt-official/n5/set1-q14.mp3" --show-items
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --match "audio/jlpt-official/n5/set1-q19.mp3" --show-items
 
-# After listening to and approving both samples, continue the remaining pending items
+# Only after each preview shows exactly one item, generate those four samples.
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --match "audio/jlpt-official/n5/set1-q01.mp3" --execute
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --match "audio/jlpt-official/n5/set1-q08.mp3" --execute
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --match "audio/jlpt-official/n5/set1-q14.mp3" --execute
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --match "audio/jlpt-official/n5/set1-q19.mp3" --execute
+
+# After listening to and approving all four samples, generate the remaining pending audio.
 & $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --execute
 ```
 
