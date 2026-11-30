@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-30T14:46:18+00:00",
+  "items": {
+    "vocab:audio/vocab/あつまります.mp3": {
+      "fingerprint": "8b5b1498e609b6d6ee2d5551b7610f23fa120e8ec8ad1e935803ad0a191effe0",
+      "output": "audio/qc-debug/atsumarimasu-take4-debug.mp3",
+      "voice_by_role": {
+        "teen_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.617,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "???????",
+          "synthesis_duration_seconds": 1.47,
+          "audio_processing": {
+            "role": "teen_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.47,
+            "output_duration_seconds": 0.617,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "teen_female"
+        }
+      ],
+      "generated_at": "2026-11-30T14:46:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "mode": "random_non_repeating",
+  "scope": "manifest_item",
+  "updated_at": "2026-11-30T15:38:31+00:00",
+  "items": {
+    "vocab:audio/vocab/あつまります.mp3": {
+      "teen_female": "teen_female_c"
+    },
+    "vocab:audio/vocab/めいし.mp3": {
+      "teen_female": "teen_female_a"
+    }
+  },
+  "last_by_role": {
+    "teen_female": "teen_female_a"
+  }
+}

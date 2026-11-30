@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "project": "Fude",
+  "description": "Inventory of Japanese audio items currently wired into Fude. This file is a preparation manifest; it does not synthesize audio.",
+  "audio_root": "public",
+  "default_voice_role": "teen_female",
+  "items_count": 3095,
+  "category_counts": {
+    "irodori": 1533,
+    "jlpt-listening": 80,
+    "kana": 92,
+    "practical-dialogue": 160,
+    "practical-phrases": 225,
+    "stories": 200,
+    "vocab": 805
+  },
+  "warnings_count": 20,
+  "warnings": [
+    "Output path collision with different text: audio/vocab/あつい.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/はやい.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/ひきます.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/かいます.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/きます.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/とります.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/ひきます.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/かえます.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/とります.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/しゅうかん.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/とまります.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/つきます.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/おきます.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/かけます.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/おきます.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/かぜ.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/はやい.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Output path collision with different text: audio/vocab/しゅうかん.mp3 (data/kosakata.json vs data/kosakata.json)",
+    "Skipped vocab audio for template with multiple placeholders: '〜に〜を〜れます/られます'",
+    "Output path collision with different text: audio/vocab/やすい.mp3 (data/kosakata.json vs data/kosakata.json)"
+  ],
+  "items": [
+    {
+      "id": "vocab:audio/vocab/あつまります.mp3",
+      "category": "vocab",
+      "source": "data/kosakata.json",
+      "output": "audio/vocab/あつまります.mp3",
+      "text": "集まります",
+      "segments": null,
+      "speaker": null,
+      "voice_role": "teen_female",
+      "voice_role_source": "fude-default",
+      "language": "ja"
+    }
+  ]
+}

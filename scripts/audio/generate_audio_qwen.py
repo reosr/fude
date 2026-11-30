@@ -48,7 +48,7 @@ END_PUNCT = "。！？!?.…"
 PAUSE_PUNCT = "、,。"
 SEC_PER_MORA = 0.17
 MAX_RATIO = 1.5
-MIN_RATIO = 0.5
+MIN_RATIO = 0.48
 MAX_INTERNAL_GAP = 0.15
 EDGE_PAD = 0.06
 TAIL_RATIO = 0.01   # quieter threshold so soft endings (e.g. rising "ka") survive
@@ -133,7 +133,7 @@ def mora_count(text: str) -> int:
             0x3400 <= code <= 0x4DBF
             or 0x4E00 <= code <= 0x9FFF
             or 0xF900 <= code <= 0xFAFF
-            or ch in "??"
+            or code in (0x3005, 0x3006)
         ):
             count += 1
         elif ch.isascii() and ch.isalnum():

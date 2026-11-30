@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-11-30T08:31:54+00:00",
+  "finished_at": "2026-11-30T08:32:18+00:00",
+  "interrupted": true,
+  "requested_items": 131,
+  "completed_items": 0,
+  "failed_items": 1,
+  "failures": [
+    {
+      "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-06.mp3",
+      "output": "audio/praktis/transportasi-perjalanan-dialogue-01-06.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-11-30T15:31:35+00:00",
+  "finished_at": "2026-11-30T15:33:24+00:00",
+  "interrupted": false,
+  "requested_items": 2,
+  "completed_items": 1,
+  "failed_items": 1,
+  "failures": [
+    {
+      "id": "vocab:audio/vocab/あつまります.mp3",
+      "output": "audio/vocab/あつまります.mp3",
+      "error": "No acceptable take after 6 tries: take 4: pause in the middle; take 5: pause in the middle; take 6: pause in the middle"
+    }
+  ]
+}
