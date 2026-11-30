@@ -36,9 +36,9 @@ export default function FudeAudioPlayer({
     const audio = audioRef.current;
     if (!audio) return;
 
-    audio.playbackRate = speed;
+    audio.playbackRate = examMode ? 1 : speed;
     audio.preservesPitch = true;
-  }, [speed]);
+  }, [speed, examMode]);
 
   const handleTogglePlayback = async () => {
     const audio = audioRef.current;
@@ -86,7 +86,7 @@ export default function FudeAudioPlayer({
         onLoadedMetadata={(event) => {
           const audio = event.currentTarget;
           const nextDuration = Number.isFinite(audio.duration) ? audio.duration : 0;
-          audio.playbackRate = speed;
+          audio.playbackRate = examMode ? 1 : speed;
           audio.preservesPitch = true;
           setDuration(nextDuration);
           setIsReady(true);
