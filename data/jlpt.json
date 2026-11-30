@@ -4014,7 +4014,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行く<rt>いく</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>を<ruby>返す<rt>かえす</rt></ruby>前に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4041,13 +4041,13 @@
               ],
               "answer": 1,
               "explanation": "Wanita ingin membuat salinan sebelum mengembalikan buku, jadi ia pergi ke mesin fotokopi di lantai satu terlebih dahulu.",
-              "spokenQuestion": "女の人は、図書館へ行く前に何をしますか。",
+              "spokenQuestion": "女の人は、本を返す前に何をしますか。",
               "listeningPart": 1,
               "responseMode": "printed-options",
               "audioScript": [
                 {
                   "speaker": "female",
-                  "jp": "女の人は、図書館へ行く前に何をしますか。",
+                  "jp": "女の人は、本を返す前に何をしますか。",
                   "pauseAfterMs": 800
                 },
                 {
@@ -4072,7 +4072,7 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "女の人は、図書館へ行く前に何をしますか。",
+                  "jp": "女の人は、本を返す前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
               ],
@@ -6438,7 +6438,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>始まる<rt>はじまる</rt></ruby><ruby>前<rt>まえ</rt></ruby>にまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>始まる<rt>はじまる</rt></ruby>前にまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -6465,13 +6465,13 @@
               ],
               "answer": 1,
               "explanation": "Pria itu diminta meminta kepala bagian memeriksa dokumen sebelum mencetaknya. Tindakan pertama adalah pergi meminta pemeriksaan.",
-              "spokenQuestion": "女の人は、会議が始まる前にまず何をしますか。",
+              "spokenQuestion": "男の人は、会議が始まる前にまず何をしますか。",
               "listeningPart": 1,
               "responseMode": "printed-options",
               "audioScript": [
                 {
                   "speaker": "female",
-                  "jp": "女の人は、会議が始まる前にまず何をしますか。",
+                  "jp": "男の人は、会議が始まる前にまず何をしますか。",
                   "pauseAfterMs": 800
                 },
                 {
@@ -6496,7 +6496,7 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "女の人は、会議が始まる前にまず何をしますか。",
+                  "jp": "男の人は、会議が始まる前にまず何をしますか。",
                   "pauseAfterMs": 1200
                 }
               ],
