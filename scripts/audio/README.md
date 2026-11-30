@@ -98,3 +98,34 @@ Keep current audio files until replacement files have been generated, listened t
 
 - For ordinary vocabulary, the manifest uses the kanji spelling as synthesis input when available, giving Japanese TTS lexical context. The MP3 path is still based on the kana reading expected by Fude.
 - For grammar templates containing `〜` / `～`, the placeholder is not spoken; the kana reading is used after removing the placeholder (for example, `〜かどうか` becomes `かどうか`). Template items with multiple blank slots are excluded from automatic speech because they need an example sentence.
+
+
+## JLPT N5/N4 listening audio (Qwen3-TTS)
+
+JLPT listening questions use ordered `audioScript` segments in `data/jlpt.json`. The manifest builder converts those segments into the Qwen conversation format while keeping question audio separate from the earlier accepted audio paths.
+
+Use the isolated JLPT Qwen config and state/report files below. This keeps JLPT voice assignments and generation state separate from the existing Irodori and general audio work.
+
+From the repository root in PowerShell:
+
+```powershell
+py -3.12 scripts/audio/build_manifest.py --summary-only
+py -3.12 scripts/audio/build_manifest.py
+
+$py = "D:\\Qwen3-TTS\\.venv\\Scripts\\python.exe"
+$script = "scripts/audio/generate_audio_qwen_conversation.py"
+$config = "scripts/audio/voice-presets-qwen-jlpt.json"
+$state = "audio-state-jlpt-listening.json"
+$report = "audio-report-jlpt-listening.json"
+
+# Dry-run only; should show 104 JLPT listening items
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --show-items
+
+# After reviewing the preview, synthesize only two sample questions first
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --limit 2 --execute
+
+# After listening to and approving both samples, continue the remaining pending items
+& $py -X utf8 -u $script --category jlpt-listening --config $config --state $state --report $report --execute
+```
+
+Do not add `--force`: all new JLPT audio uses the separate `/audio/jlpt-official/` paths. Keep the existing `/audio/jlpt/` MP3s unchanged until the replacement set has been fully reviewed.
