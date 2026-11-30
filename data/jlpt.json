@@ -1082,6 +1082,18 @@
                   "text": "はい。家から図書館は近いですから、すぐ行きます。",
                   "pause_after_ms": 500
                 }
+              ],
+              "optionImages": [
+                "/images/jlpt/listening/n5/set1/p1-option-1.svg",
+                "/images/jlpt/listening/n5/set1/p1-option-2.svg",
+                "/images/jlpt/listening/n5/set1/p1-option-3.svg",
+                "/images/jlpt/listening/n5/set1/p1-option-4.svg"
+              ],
+              "optionImageAlts": [
+                "Perpustakaan",
+                "Rumah",
+                "Toko buku",
+                "Dua orang teman"
               ]
             },
             {
@@ -4049,6 +4061,18 @@
                   "text": "わかりました。",
                   "pause_after_ms": 500
                 }
+              ],
+              "optionImages": [
+                "/images/jlpt/listening/n5/set2/p1-option-2.svg",
+                "/images/jlpt/listening/n5/set2/p1-option-1.svg",
+                "/images/jlpt/listening/n5/set2/p1-option-3.svg",
+                "/images/jlpt/listening/n5/set2/p1-option-4.svg"
+              ],
+              "optionImageAlts": [
+                "Buku",
+                "Formulir pendaftaran",
+                "Tangga ke lantai atas",
+                "Dua orang menunggu"
               ]
             },
             {
@@ -6230,6 +6254,18 @@
                   "text": "五分ほどでお持ちします。",
                   "pause_after_ms": 500
                 }
+              ],
+              "optionImages": [
+                "/images/jlpt/listening/n4/set1/p1-option-1.svg",
+                "/images/jlpt/listening/n4/set1/p1-option-2.svg",
+                "/images/jlpt/listening/n4/set1/p1-option-3.svg",
+                "/images/jlpt/listening/n4/set1/p1-option-4.svg"
+              ],
+              "optionImageAlts": [
+                "Daftar pesanan",
+                "Rapat",
+                "Mesin fotokopi",
+                "Rumah"
               ]
             },
             {
@@ -8525,6 +8561,18 @@
                   "text": "今日は道が混んでいるそうです。歩いても十五分ぐらいですから、歩きましょう。",
                   "pause_after_ms": 500
                 }
+              ],
+              "optionImages": [
+                "/images/jlpt/listening/n4/set2/p1-option-1.svg",
+                "/images/jlpt/listening/n4/set2/p1-option-2.svg",
+                "/images/jlpt/listening/n4/set2/p1-option-3.svg",
+                "/images/jlpt/listening/n4/set2/p1-option-4.svg"
+              ],
+              "optionImageAlts": [
+                "Bus",
+                "Kereta",
+                "Berjalan kaki",
+                "Taksi"
               ]
             },
             {
@@ -8542,13 +8590,13 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くために、次に何をしますか。",
               "options": [
-                "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>",
-                "<ruby>今<rt>いま</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>",
-                "<ruby>空港<rt>くうこう</rt></ruby>",
-                "<ruby>市役所<rt>しやくしょ</rt></ruby>"
+                "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えます。",
+                "<ruby>今<rt>いま</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>降<rt>お</rt></ruby>ります。",
+                "<ruby>空港<rt>くうこう</rt></ruby>まで<ruby>歩<rt>ある</rt></ruby>きます。",
+                "<ruby>市役所<rt>しやくしょ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。"
               ],
               "answer": 0,
-              "explanation": "Pria harus berganti kereta di stasiun berikutnya dan naik kereta menuju bandara di peron dua.",
+              "explanation": "Ia harus berganti kereta di stasiun berikutnya, lalu naik kereta tujuan bandara di peron dua.",
               "audioOptionsOnly": false,
               "audioScript": [
                 {
