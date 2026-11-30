@@ -138,13 +138,17 @@ def validate_question(
                     fail(errors, f"{label}: stimulus SVG is missing its illustration/arrow path")
         if not audio_options_only:
             fail(errors, f"{label}: verbal-expressions must use audio-only answer choices")
-        if len(script) != 3:
-            fail(errors, f"{label}: verbal-expressions must speak exactly 3 answer choices")
-        elif not all(
-            any(marker in str(segment.get("text") or "") for marker in (NARRATOR_CHOICES[index],))
-            for index, segment in enumerate(script)
-        ):
-            fail(errors, f"{label}: verbal-expressions audio must label choices 一番・二番・三番")
+        if len(script) != 4:
+            fail(errors, f"{label}: verbal-expressions needs a situation/question prompt plus exactly 3 spoken choices")
+        else:
+            prompt_text = str(script[0].get("text") or "")
+            if "何と言いますか" not in prompt_text:
+                fail(errors, f"{label}: verbal-expressions audio must include the spoken question 何と言いますか")
+            if not all(
+                marker in str(script[index + 1].get("text") or "")
+                for index, marker in enumerate(NARRATOR_CHOICES)
+            ):
+                fail(errors, f"{label}: verbal-expressions audio must label choices 一番・二番・三番")
 
     elif item_type == "quick-response":
         if stimulus:
