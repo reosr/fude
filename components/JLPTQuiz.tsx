@@ -750,6 +750,11 @@ export default function JLPTQuiz({
   const currentQ = currentQuestions[currentIndex];
 
   const totalQuestionsInSection = currentQuestions.length;
+  const showListeningInstruction =
+    activeSection === "listening" &&
+    Boolean(currentQ?.itemType) &&
+    (currentIndex === 0 ||
+      currentQuestions[currentIndex - 1]?.itemType !== currentQ?.itemType);
 
   // Simpan posisi terakhir agar ujian dapat dilanjutkan
   // dari bagian dan nomor soal yang sama setelah halaman dibuka ulang.
@@ -1517,7 +1522,7 @@ export default function JLPTQuiz({
               </div>
             )}
 
-            {activeSection === "listening" && currentQ.itemType && getListeningInstruction(currentQ.itemType) && (
+            {showListeningInstruction && currentQ.itemType && getListeningInstruction(currentQ.itemType) && (
               <div className="mb-5 rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/5 px-4 py-3 text-sm leading-relaxed text-[#D6D0C4]">
                 {getListeningInstruction(currentQ.itemType)}
               </div>
@@ -1541,6 +1546,7 @@ export default function JLPTQuiz({
                   <FudeAudioPlayer
                     key={currentQ.audioUrl}
                     src={currentQ.audioUrl}
+                    examMode={isTimedExam && activeSection === "listening"}
                     onUnavailable={() => setAudioUnavailableUrl(currentQ.audioUrl ?? null)}
                   />
                 )}
