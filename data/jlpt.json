@@ -3789,6 +3789,18 @@
                   "text": "わかりました。先に用紙を書きます。",
                   "pause_after_ms": 500
                 }
+              ],
+              "optionImages": [
+                "/images/jlpt/listening/n5/set2/p1-option-2.svg",
+                "/images/jlpt/listening/n5/set2/p1-option-1.svg",
+                "/images/jlpt/listening/n5/set2/p1-option-3.svg",
+                "/images/jlpt/listening/n5/set2/p1-option-4.svg"
+              ],
+              "optionImageAlts": [
+                "Buku",
+                "Formulir pendaftaran",
+                "Tangga ke lantai atas",
+                "Dua orang menunggu"
               ]
             },
             {
@@ -4061,18 +4073,6 @@
                   "text": "わかりました。",
                   "pause_after_ms": 500
                 }
-              ],
-              "optionImages": [
-                "/images/jlpt/listening/n5/set2/p1-option-2.svg",
-                "/images/jlpt/listening/n5/set2/p1-option-1.svg",
-                "/images/jlpt/listening/n5/set2/p1-option-3.svg",
-                "/images/jlpt/listening/n5/set2/p1-option-4.svg"
-              ],
-              "optionImageAlts": [
-                "Buku",
-                "Formulir pendaftaran",
-                "Tangga ke lantai atas",
-                "Dua orang menunggu"
               ]
             },
             {
