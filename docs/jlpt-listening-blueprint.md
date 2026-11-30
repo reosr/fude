@@ -47,9 +47,11 @@ Use this as Fude's repeatable full-practice-set blueprint. Do not claim every re
 
 - Add structured `audioScript` segments to the data so the manifest generator can synthesize exactly what the examinee is meant to hear.
 - Dialogue speakers must be consistent and clearly differentiated. Avoid assigning a different speaker voice to every line without reason.
-- For 問題1 and 問題2, the audio should follow the official listening logic: hear the question prompt, then the conversation, then choose from the printed choices. Any preamble / example instructions should be presented once at section level, not redundantly on every MP3.
-- For 問題3, include the situation prompt and the three spoken candidate utterances in the audio script; the illustration remains visible while listening.
-- For 問題4, include the spoken prompt and the three spoken candidate responses in the audio script; there is no illustration.
+- For 問題1, play the spoken task question followed by the conversation; choices remain printed (text or pictures).
+- For 問題2, play the spoken key-point question, allow a 5-second interval to read the printed choices, then play the conversation.
+- For 問題3, play the situation and spoken question first, allow a short interval, then read the three numbered candidate utterances while the original illustration with its arrow remains visible.
+- For 問題4, play the short prompt, allow a brief interval, then read the three numbered candidate responses; there is no picture stimulus.
+- Store these intervals in `audioScript[].pause_after_ms`; the Qwen conversation generator inserts the silence between segments.
 - Keep the audio URL stable when the spoken script has not changed. Generate a replacement only when the underlying audio script changes.
 - Never overwrite existing accepted MP3s until a corresponding replacement has been generated, listened to, and approved.
 
