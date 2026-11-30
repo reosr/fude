@@ -48,6 +48,9 @@ Use this as Fude's repeatable full-practice-set blueprint. Do not claim every re
 - Add structured `audioScript` segments to the data so the manifest generator can synthesize exactly what the examinee is meant to hear.
 - Dialogue speakers must be consistent and clearly differentiated. Avoid assigning a different speaker voice to every line without reason.
 - For 問題1, play the spoken task question followed by the conversation; choices remain printed (text or pictures).
+- For 問題2, leave 5 seconds after the spoken question so the examinee can read the choices before the conversation starts.
+- For 問題3, leave 1.5 seconds after the spoken situation/question and before the three spoken choices.
+- For 問題4, leave 1 second after the short prompt and before the three spoken responses.
 - For 問題2, play the spoken key-point question, allow a 5-second interval to read the printed choices, then play the conversation.
 - For 問題3, play the situation and spoken question first, allow a short interval, then read the three numbered candidate utterances while the original illustration with its arrow remains visible.
 - For 問題4, play the short prompt, allow a brief interval, then read the three numbered candidate responses; there is no picture stimulus.
