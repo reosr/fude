@@ -2142,7 +2142,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Ketika menerima air dari pelayan, ucapkan terima kasih.",
               "dialogue": [],
               "stimulusImage": "/images/jlpt/listening/n5/set1/p3-03.svg",
@@ -2153,19 +2153,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 ありがとうございます。",
+                  "text": "一番。 ごちそうさまでした。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 ごちそうさまでした。",
+                  "text": "二番。 いってきます。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 いってきます。",
+                  "text": "三番。 ありがとうございます。",
                   "pause_after_ms": 900
                 }
               ]
@@ -2214,7 +2214,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Meminta lawan bicara mengulang penjelasan dapat dilakukan dengan もう一度お願いします.",
               "dialogue": [],
               "stimulusImage": "/images/jlpt/listening/n5/set1/p3-05.svg",
@@ -2225,13 +2225,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 もう一度お願いします。",
+                  "text": "一番。 お先に失礼します。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 お先に失礼します。",
+                  "text": "二番。 もう一度お願いします。",
                   "pause_after_ms": 700
                 },
                 {
@@ -2290,7 +2290,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Ajakan makan siang paling tepat dijawab dengan persetujuan.",
               "dialogue": [],
               "audioOptionsOnly": true,
@@ -2305,13 +2305,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 ええ、食べましょう。",
+                  "text": "一番。 昼ごはんは高いです。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 昼ごはんは高いです。",
+                  "text": "二番。 ええ、食べましょう。",
                   "pause_after_ms": 700
                 },
                 {
@@ -2330,7 +2330,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Respons yang alami terhadap cerita menyenangkan adalah menunjukkan ikut senang.",
               "dialogue": [],
               "audioOptionsOnly": true,
@@ -2345,19 +2345,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 そうですか。よかったですね。",
+                  "text": "一番。 何時に起きますか。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 何時に起きますか。",
+                  "text": "二番。 これは私の本です。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 これは私の本です。",
+                  "text": "三番。 そうですか。よかったですね。",
                   "pause_after_ms": 900
                 }
               ]
@@ -2410,7 +2410,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Pernyataan tentang cuaca panas ditanggapi dengan persetujuan yang relevan.",
               "dialogue": [],
               "audioOptionsOnly": true,
@@ -2425,13 +2425,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 そうですね。とても暑いですね。",
+                  "text": "一番。 毎朝六時に起きます。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 毎朝六時に起きます。",
+                  "text": "二番。 そうですね。とても暑いですね。",
                   "pause_after_ms": 700
                 },
                 {
@@ -2450,7 +2450,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Permintaan izin memakai pena dijawab dengan memberi izin.",
               "dialogue": [],
               "audioOptionsOnly": true,
@@ -2465,19 +2465,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 はい、どうぞ。",
+                  "text": "一番。 いいえ、食べません。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 いいえ、食べません。",
+                  "text": "二番。 昨日買いました。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 昨日買いました。",
+                  "text": "三番。 はい、どうぞ。",
                   "pause_after_ms": 900
                 }
               ]
@@ -3552,12 +3552,12 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>",
                 "<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>",
                 "<ruby>駅<rt>えき</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>",
                 "<ruby>友達<rt>ともだち</rt></ruby>を待ちます"
               ],
-              "answer": 1,
+              "answer": 0,
               "explanation": "Pria itu lupa tasnya di kelas, jadi ia akan pergi mengambil tas terlebih dahulu.",
               "audioScript": [
                 {
@@ -3679,11 +3679,11 @@
               "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>会いますか<rt>あいますか</rt></ruby>。",
               "options": [
                 "<ruby>九時<rt>くじ</rt></ruby>",
-                "<ruby>九時半<rt>くじはん</rt></ruby>",
                 "<ruby>十時<rt>じゅうじ</rt></ruby>",
+                "<ruby>九時半<rt>くじはん</rt></ruby>",
                 "十時半"
               ],
-              "answer": 1,
+              "answer": 2,
               "explanation": "Mereka menyepakati pukul <ruby>九時半<rt>くじはん</rt></ruby> (setengah sepuluh).",
               "audioScript": [
                 {
@@ -3723,11 +3723,11 @@
               "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>を借りる前に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>本<rt>ほん</rt></ruby>を返します",
-                "<ruby>申し込み用紙<rt>もうしこみようし</rt></ruby>を<ruby>書きます<rt>かきます</rt></ruby>",
+                "<ruby>友達<rt>ともだち</rt></ruby>を待ちます",
                 "<ruby>二階<rt>にかい</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>",
-                "<ruby>友達<rt>ともだち</rt></ruby>を待ちます"
+                "<ruby>申し込み用紙<rt>もうしこみようし</rt></ruby>を<ruby>書きます<rt>かきます</rt></ruby>"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Ia harus mengisi formulir pendaftaran sebelum menerima kartu dan meminjam buku.",
               "dialogue": [
                 {
@@ -3792,27 +3792,27 @@
               ],
               "optionImages": [
                 "/images/jlpt/listening/n5/set2/p1-option-2.svg",
-                "/images/jlpt/listening/n5/set2/p1-option-1.svg",
+                "/images/jlpt/listening/n5/set2/p1-option-4.svg",
                 "/images/jlpt/listening/n5/set2/p1-option-3.svg",
-                "/images/jlpt/listening/n5/set2/p1-option-4.svg"
+                "/images/jlpt/listening/n5/set2/p1-option-1.svg"
               ],
               "optionImageAlts": [
                 "Buku",
-                "Formulir pendaftaran",
+                "Dua orang menunggu",
                 "Tangga ke lantai atas",
-                "Dua orang menunggu"
+                "Formulir pendaftaran"
               ]
             },
             {
               "itemType": "task-based-comprehension",
               "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>に着いたあと、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "ホテルに入ります",
-                "<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べます",
                 "荷物を預けます",
+                "<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べます",
+                "ホテルに入ります",
                 "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>"
               ],
-              "answer": 2,
+              "answer": 0,
               "explanation": "Sebelum makan siang, mereka sepakat menitipkan koper di loker stasiun.",
               "dialogue": [
                 {
@@ -3881,11 +3881,11 @@
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は店で<ruby>何を<rt>なにを</rt></ruby><ruby>買います<rt>かいます</rt></ruby>か。",
               "options": [
                 "牛乳と卵",
-                "卵とパン",
                 "牛乳とパン",
+                "卵とパン",
                 "牛乳だけ"
               ],
-              "answer": 2,
+              "answer": 1,
               "explanation": "Telur masih tersedia di rumah, jadi pria membeli susu dan roti.",
               "dialogue": [
                 {
@@ -3954,11 +3954,11 @@
               "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>の前に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>部長<rt>ぶちょう</rt></ruby>に電話します",
-                "<ruby>資料<rt>しりょう</rt></ruby>をコピーします",
                 "<ruby>会議<rt>かいぎ</rt></ruby>を始めます",
+                "<ruby>資料<rt>しりょう</rt></ruby>をコピーします",
                 "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>家<rt>いえ</rt></ruby>へ<ruby>持って<rt>もって</rt></ruby><ruby>帰ります<rt>かえります</rt></ruby>"
               ],
-              "answer": 1,
+              "answer": 2,
               "explanation": "Wanita akan menggandakan dokumen sebelum menyerahkannya kepada kepala bagian.",
               "dialogue": [
                 {
@@ -4041,12 +4041,12 @@
               ],
               "question": "<ruby>映画<rt>えいが</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>始まります<rt>はじまります</rt></ruby>か。",
               "options": [
-                "<ruby>二時<rt>にじ</rt></ruby>",
-                "<ruby>二時半<rt>にじはん</rt></ruby>",
                 "<ruby>三時<rt>さんじ</rt></ruby>",
+                "<ruby>二時半<rt>にじはん</rt></ruby>",
+                "<ruby>二時<rt>にじ</rt></ruby>",
                 "三時半"
               ],
-              "answer": 2,
+              "answer": 0,
               "explanation": "Dialog menyebutkan bahwa film dimulai pukul <ruby>三時<rt>さんじ</rt></ruby>. Mereka bertemu lebih awal pada pukul dua setengah.",
               "audioScript": [
                 {
@@ -4095,11 +4095,11 @@
               "question": "りんごはいくらですか。",
               "options": [
                 "<ruby>百円<rt>ひゃくえん</rt></ruby>",
-                "<ruby>二百円<rt>にひゃくえん</rt></ruby>",
                 "<ruby>三百円<rt>さんびゃくえん</rt></ruby>",
+                "<ruby>二百円<rt>にひゃくえん</rt></ruby>",
                 "<ruby>四百円<rt>よんひゃくえん</rt></ruby>"
               ],
-              "answer": 2,
+              "answer": 1,
               "explanation": "Satu apel 100 yen dan pria membeli tiga, jadi totalnya 300 yen.",
               "audioScript": [
                 {
@@ -4186,11 +4186,11 @@
               "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>で<ruby>会いますか<rt>あいますか</rt></ruby>。",
               "options": [
                 "九時",
-                "九時半",
+                "十時半",
                 "十時",
-                "十時半"
+                "九時半"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Mereka sepakat bertemu pukul setengah sepuluh, bukan saat kereta berangkat.",
               "dialogue": [
                 {
@@ -4238,12 +4238,12 @@
               "itemType": "key-point-comprehension",
               "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、どの<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
-                "一〇一<ruby>教室<rt>きょうしつ</rt></ruby>",
                 "二〇三<ruby>教室<rt>きょうしつ</rt></ruby>",
+                "一〇一<ruby>教室<rt>きょうしつ</rt></ruby>",
                 "二〇五<ruby>教室<rt>きょうしつ</rt></ruby>",
                 "三〇二<ruby>教室<rt>きょうしつ</rt></ruby>"
               ],
-              "answer": 1,
+              "answer": 0,
               "explanation": "Kelas hari ini dipindahkan ke ruang 203 di lantai dua.",
               "dialogue": [
                 {
@@ -4302,11 +4302,11 @@
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は<ruby>何を<rt>なにを</rt></ruby>忘れましたか。",
               "options": [
                 "財布",
-                "携帯電話",
                 "鍵",
+                "携帯電話",
                 "傘"
               ],
-              "answer": 2,
+              "answer": 1,
               "explanation": "Pria menyadari bahwa ia lupa membawa kunci yang masih ada di atas meja.",
               "dialogue": [
                 {
@@ -4404,7 +4404,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Orang yang datang terlambat atau membuat orang menunggu berkata お待たせしました.",
               "dialogue": [],
               "stimulusImage": "/images/jlpt/listening/n5/set2/p3-02.svg",
@@ -4415,13 +4415,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 お待たせしました。",
+                  "text": "一番。 おやすみなさい。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 おやすみなさい。",
+                  "text": "二番。 お待たせしました。",
                   "pause_after_ms": 700
                 },
                 {
@@ -4440,7 +4440,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Komentar yang sesuai dengan situasi adalah memuji taman yang indah.",
               "dialogue": [],
               "stimulusImage": "/images/jlpt/listening/n5/set2/p3-03.svg",
@@ -4451,19 +4451,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 この公園はきれいですね。",
+                  "text": "一番。 今日は会社へ行きます。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 今日は会社へ行きます。",
+                  "text": "二番。 水を三つください。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 水を三つください。",
+                  "text": "三番。 この公園はきれいですね。",
                   "pause_after_ms": 900
                 }
               ]
@@ -4512,7 +4512,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Ungkapan yang tepat untuk meminta pengulangan dengan sopan adalah もう一度お願いします.",
               "dialogue": [],
               "stimulusImage": "/images/jlpt/listening/n5/set2/p3-05.svg",
@@ -4523,13 +4523,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 もう一度お願いします。",
+                  "text": "一番。 おかえりなさい。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 おかえりなさい。",
+                  "text": "二番。 もう一度お願いします。",
                   "pause_after_ms": 700
                 },
                 {
@@ -4588,7 +4588,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Permintaan agar berbicara lebih lambat dijawab dengan persetujuan.",
               "dialogue": [],
               "audioOptionsOnly": true,
@@ -4603,13 +4603,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 はい、わかりました。",
+                  "text": "一番。 どういたしまして。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 どういたしまして。",
+                  "text": "二番。 はい、わかりました。",
                   "pause_after_ms": 700
                 },
                 {
@@ -4628,7 +4628,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Pertanyaan menanyakan harga apel.",
               "dialogue": [],
               "audioOptionsOnly": true,
@@ -4643,19 +4643,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 一つ百円です。",
+                  "text": "一番。 三つあります。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 三つあります。",
+                  "text": "二番。 とてもおいしいです。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 とてもおいしいです。",
+                  "text": "三番。 一つ百円です。",
                   "pause_after_ms": 900
                 }
               ]
@@ -4708,7 +4708,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Pertanyaan menanyakan waktu kedatangan besok.",
               "dialogue": [],
               "audioOptionsOnly": true,
@@ -4723,13 +4723,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 九時ごろ来ます。",
+                  "text": "一番。 昨日来ました。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 昨日来ました。",
+                  "text": "二番。 九時ごろ来ます。",
                   "pause_after_ms": 700
                 },
                 {
@@ -4748,7 +4748,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Tawaran bantuan paling baik diterima dengan ucapan terima kasih.",
               "dialogue": [],
               "audioOptionsOnly": true,
@@ -4763,19 +4763,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 ありがとうございます。お願いします。",
+                  "text": "一番。 おやすみなさい。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 おやすみなさい。",
+                  "text": "二番。 三百円です。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 三百円です。",
+                  "text": "三番。 ありがとうございます。お願いします。",
                   "pause_after_ms": 900
                 }
               ]
@@ -5756,12 +5756,12 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、授業のあと、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べます。",
                 "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を返します。",
+                "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べます。",
                 "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
                 "<ruby>本<rt>ほん</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。"
               ],
-              "answer": 1,
+              "answer": 0,
               "explanation": "Pria mengatakan ia harus mengembalikan buku ke perpustakaan sebelum makan siang. Jadi, kegiatan pertamanya adalah mengembalikan buku.",
               "itemType": "task-based-comprehension",
               "audioOptionsOnly": false,
@@ -5821,11 +5821,11 @@
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>何を<rt>なにを</rt></ruby><ruby>持って<rt>もって</rt></ruby><ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
                 "傘と歯ブラシ",
-                "タオルと<ruby>傘<rt>かさ</rt></ruby>",
                 "<ruby>着替<rt>きが</rt></ruby>えとタオル",
+                "タオルと<ruby>傘<rt>かさ</rt></ruby>",
                 "歯ブラシと着替え"
               ],
-              "answer": 2,
+              "answer": 1,
               "explanation": "Wanita meminta pria membawa pakaian ganti dan handuk. Sikat gigi sudah tersedia di hotel, sedangkan payung tidak diperlukan.",
               "itemType": "task-based-comprehension",
               "audioOptionsOnly": false,
@@ -5885,11 +5885,11 @@
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>の前に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>資料<rt>しりょう</rt></ruby>を作ります。",
-                "<ruby>資料<rt>しりょう</rt></ruby>をコピーします。",
                 "<ruby>会議<rt>かいぎ</rt></ruby>室を掃除します。",
+                "<ruby>資料<rt>しりょう</rt></ruby>をコピーします。",
                 "<ruby>電話<rt>でんわ</rt></ruby>をかけます。"
               ],
-              "answer": 1,
+              "answer": 2,
               "explanation": "Wanita meminta pria menyalin dokumen sebanyak sepuluh eksemplar sebelum rapat.",
               "itemType": "task-based-comprehension",
               "audioOptionsOnly": false,
@@ -5949,11 +5949,11 @@
               "question": "<ruby>二人<rt>ふたり</rt></ruby>はいつ美術館へ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
                 "<ruby>土曜日<rt>どようび</rt></ruby>",
-                "<ruby>日曜日<rt>にちようび</rt></ruby>",
+                "<ruby>金曜日<rt>きんようび</rt></ruby>",
                 "<ruby>月曜日<rt>げつようび</rt></ruby>",
-                "<ruby>金曜日<rt>きんようび</rt></ruby>"
+                "<ruby>日曜日<rt>にちようび</rt></ruby>"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Pria sibuk bekerja pada Sabtu, tetapi ia senggang pada Minggu. Mereka sepakat pergi ke museum pada Minggu.",
               "itemType": "task-based-comprehension",
               "audioOptionsOnly": false,
@@ -6016,12 +6016,12 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、このあとどこへ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
-                "<ruby>交番<rt>こうばん</rt></ruby>",
                 "<ruby>駅<rt>えき</rt></ruby>の<ruby>受付<rt>うけつけ</rt></ruby>",
+                "<ruby>交番<rt>こうばん</rt></ruby>",
                 "<ruby>会社<rt>かいしゃ</rt></ruby>",
                 "<ruby>家<rt>いえ</rt></ruby>"
               ],
-              "answer": 1,
+              "answer": 0,
               "explanation": "Tasnya ditemukan petugas stasiun. Pria akan mengambilnya di bagian penerimaan stasiun.",
               "itemType": "task-based-comprehension",
               "audioOptionsOnly": false,
@@ -6150,12 +6150,12 @@
               ],
               "question": "<ruby>店員<rt>てんいん</rt></ruby>は、このあとまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>注文<rt>ちゅうもん</rt></ruby>した<ruby>料理<rt>りょうり</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
-                "<ruby>会計<rt>かいけい</rt></ruby>をします。",
                 "<ruby>水<rt>みず</rt></ruby>を<ruby>持って<rt>もって</rt></ruby>来ます。",
+                "<ruby>会計<rt>かいけい</rt></ruby>をします。",
+                "<ruby>注文<rt>ちゅうもん</rt></ruby>した<ruby>料理<rt>りょうり</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
                 "店を閉めます。"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Pelayan mengatakan akan segera memeriksa pesanan yang belum datang sebelum memberi perkiraan waktu.",
               "itemType": "task-based-comprehension",
               "audioOptionsOnly": false,
@@ -6192,15 +6192,15 @@
                 }
               ],
               "optionImages": [
-                "/images/jlpt/listening/n4/set1/p1-option-1.svg",
-                "/images/jlpt/listening/n4/set1/p1-option-2.svg",
                 "/images/jlpt/listening/n4/set1/p1-option-3.svg",
+                "/images/jlpt/listening/n4/set1/p1-option-2.svg",
+                "/images/jlpt/listening/n4/set1/p1-option-1.svg",
                 "/images/jlpt/listening/n4/set1/p1-option-4.svg"
               ],
               "optionImageAlts": [
-                "Daftar pesanan",
-                "Rapat",
                 "Mesin fotokopi",
+                "Rapat",
+                "Daftar pesanan",
                 "Rumah"
               ]
             },
@@ -6222,12 +6222,12 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くために、このあとまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>次の駅<rt>つぎのえき</rt></ruby>で<ruby>急行<rt>きゅうこう</rt></ruby>に<ruby>乗り換えます<rt>のりかえます</rt></ruby>。",
+                "<ruby>駅<rt>えき</rt></ruby>でタクシーに<ruby>乗ります<rt>のります</rt></ruby>。",
                 "この<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>一時間<rt>いちじかん</rt></ruby><ruby>乗ります<rt>のります</rt></ruby>。",
                 "<ruby>次の駅<rt>つぎのえき</rt></ruby>で<ruby>降りて<rt>おりて</rt></ruby>、<ruby>歩きます<rt>あるきます</rt></ruby>。",
-                "<ruby>駅<rt>えき</rt></ruby>でタクシーに<ruby>乗ります<rt>のります</rt></ruby>。"
+                "<ruby>次の駅<rt>つぎのえき</rt></ruby>で<ruby>急行<rt>きゅうこう</rt></ruby>に<ruby>乗り換えます<rt>のりかえます</rt></ruby>。"
               ],
-              "answer": 0,
+              "answer": 3,
               "explanation": "Pria setuju berganti ke kereta ekspres di stasiun berikutnya karena perjalanan ke bandara menjadi lebih singkat.",
               "itemType": "task-based-comprehension",
               "audioOptionsOnly": false,
@@ -6280,12 +6280,12 @@
               ],
               "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、あと何分待ちますか。",
               "options": [
-                "<ruby>五分<rt>ごふん</rt></ruby>",
-                "<ruby>十分<rt>じゅっぷん</rt></ruby>",
                 "<ruby>十五分<rt>じゅうごふん</rt></ruby>",
+                "<ruby>十分<rt>じゅっぷん</rt></ruby>",
+                "<ruby>五分<rt>ごふん</rt></ruby>",
                 "<ruby>三十分<rt>さんじゅっぷん</rt></ruby>"
               ],
-              "answer": 2,
+              "answer": 0,
               "explanation": "Pria menjelaskan bahwa bus berikutnya berangkat pukul 15.15, sedangkan sekarang pukul 15.00. Jadi, ia harus menunggu 15 menit.",
               "itemType": "key-point-comprehension",
               "audioOptionsOnly": false,
@@ -6399,11 +6399,11 @@
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は<ruby>旅行<rt>りょこう</rt></ruby>で<ruby>何を<rt>なにを</rt></ruby>しましたか。",
               "options": [
                 "<ruby>山<rt>やま</rt></ruby>に登りました。",
-                "海で泳ぎました。",
                 "美術館へ行きました。",
+                "海で泳ぎました。",
                 "町を案内しました。"
               ],
-              "answer": 1,
+              "answer": 2,
               "explanation": "Pria mengatakan bahwa ia setiap hari berenang di laut. Ia tidak pergi mendaki gunung.",
               "itemType": "key-point-comprehension",
               "audioOptionsOnly": false,
@@ -6459,11 +6459,11 @@
               "question": "書類はいつまでに出さなければなりませんか。",
               "options": [
                 "<ruby>木曜日<rt>もくようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>",
-                "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>五時まで",
+                "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>中",
                 "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>中",
-                "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>中"
+                "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>五時まで"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Batas pengumpulan dokumen adalah Jumat sebelum loket tutup pukul 17.00.",
               "itemType": "key-point-comprehension",
               "audioOptionsOnly": false,
@@ -6516,12 +6516,12 @@
               ],
               "question": "<ruby>昼<rt>ひる</rt></ruby>ごはんはだいたいいくらですか。",
               "options": [
-                "<ruby>五百円<rt>ごひゃくえん</rt></ruby>",
                 "<ruby>千円<rt>せんえん</rt></ruby>",
+                "<ruby>五百円<rt>ごひゃくえん</rt></ruby>",
                 "<ruby>千五百円<rt>せんごひゃくえん</rt></ruby>",
                 "<ruby>二千円<rt>にせんえん</rt></ruby>"
               ],
-              "answer": 1,
+              "answer": 0,
               "explanation": "Wanita menyampaikan bahwa makan siang di restoran itu sekitar 1.000 yen.",
               "itemType": "key-point-comprehension",
               "audioOptionsOnly": false,
@@ -6645,11 +6645,11 @@
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>について、<ruby>正しい<rt>ただしい</rt></ruby>ものはどれですか。",
               "options": [
                 "会社から遠いです。",
-                "<ruby>駅<rt>えき</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>にあります。",
                 "<ruby>家賃<rt>やちん</rt></ruby>がとても安いです。",
+                "<ruby>駅<rt>えき</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>にあります。",
                 "会社までバスで一時間です。"
               ],
-              "answer": 1,
+              "answer": 2,
               "explanation": "Apartemen pria berada dekat stasiun. Ia juga mengatakan bahwa kantor dapat dicapai dengan berjalan kaki sekitar sepuluh menit.",
               "itemType": "key-point-comprehension",
               "audioOptionsOnly": false,
@@ -6876,9 +6876,9 @@
               ],
               "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "はい、あの信号を右に曲がるとあります。",
-                "郵便局で手<ruby>紙<rt>かみ</rt></ruby>を書きました。",
-                "昨日は雨でした。"
+                "1",
+                "2",
+                "3"
               ],
               "answer": 0,
               "explanation": "Pertanyaan menanyakan lokasi kantor pos. Jawaban yang tepat memberikan petunjuk arah.",
@@ -6921,9 +6921,9 @@
               ],
               "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "いいえ、<ruby>見<rt>み</rt></ruby>ませんでした。",
-                "ありがとうございます。お<ruby>願<rt>ねが</rt></ruby>いします。",
-                "荷物は昨日届きました。"
+                "1",
+                "2",
+                "3"
               ],
               "answer": 1,
               "explanation": "<ruby>持<rt>も</rt></ruby>ちましょうか adalah tawaran untuk membantu membawa barang. Respons yang tepat adalah berterima kasih dan menerima bantuan.",
@@ -6966,11 +6966,11 @@
               ],
               "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "はい、<ruby>伝<rt>つた</rt></ruby>えておきます。",
-                "いいえ、<ruby>会議<rt>かいぎ</rt></ruby>を作ります。",
-                "明日は晴れるそうです。"
+                "1",
+                "2",
+                "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "<ruby>伝<rt>つた</rt></ruby>えてもらえますか meminta bantuan menyampaikan pesan. Respons positif yang alami adalah はい、<ruby>伝<rt>つた</rt></ruby>えておきます.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
@@ -6984,19 +6984,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 はい、伝えておきます。",
+                  "text": "一番。 いいえ、会議を作ります。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 いいえ、会議を作ります。",
+                  "text": "二番。 明日は晴れるそうです。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 明日は晴れるそうです。",
+                  "text": "三番。 はい、伝えておきます。",
                   "pause_after_ms": 900
                 }
               ]
@@ -7011,9 +7011,9 @@
               ],
               "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "はい、こちらのサイズはいかがですか。",
-                "いいえ、昨日買いました。",
-                "シャツを<ruby>洗<rt>あら</rt></ruby>いました。"
+                "1",
+                "2",
+                "3"
               ],
               "answer": 0,
               "explanation": "Pembeli menanyakan ukuran yang lebih kecil. Penjual menawarkan ukuran lain dengan こちらのサイズはいかがですか.",
@@ -7056,9 +7056,9 @@
               ],
               "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "はい、昨日止めました。",
-                "いいえ、ここは<ruby>駐車<rt>ちゅうしゃ</rt></ruby>できません。",
-                "車を買いたいです。"
+                "1",
+                "2",
+                "3"
               ],
               "answer": 1,
               "explanation": "Pertanyaan meminta izin parkir. Jawaban yang relevan adalah memberi tahu bahwa kendaraan tidak boleh parkir di sana.",
@@ -7101,11 +7101,11 @@
               ],
               "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "すみません、その日は<ruby>予定<rt>よてい</rt></ruby>があります。",
-                "<ruby>映画<rt>えいが</rt></ruby>は二時間でした。",
-                "<ruby>映画<rt>えいが</rt></ruby>館は<ruby>駅<rt>えき</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>です。"
+                "1",
+                "2",
+                "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Ini adalah ajakan. Jawaban yang tepat dapat menerima atau menolak dengan sopan; opsi pertama adalah penolakan sopan karena sudah ada rencana.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
@@ -7119,19 +7119,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 すみません、その日は予定があります。",
+                  "text": "一番。 映画は二時間でした。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 映画は二時間でした。",
+                  "text": "二番。 映画館は駅の近くです。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 映画館は駅の近くです。",
+                  "text": "三番。 すみません、その日は予定があります。",
                   "pause_after_ms": 900
                 }
               ]
@@ -7146,9 +7146,9 @@
               ],
               "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "もちろんです。どの<ruby>漢字<rt>かんじ</rt></ruby>ですか。",
-                "漢字を書いてください。",
-                "昨日、<ruby>教室<rt>きょうしつ</rt></ruby>にいました。"
+                "1",
+                "2",
+                "3"
               ],
               "answer": 0,
               "explanation": "Permintaan <ruby>教<rt>おし</rt></ruby>えていただけませんか berarti meminta diajari. Respons positif yang alami adalah もちろんです.",
@@ -7191,11 +7191,11 @@
               ],
               "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "はい、さっき<ruby>食<rt>た</rt></ruby>べました。",
-                "はい、明日食べます。",
-                "いいえ、<ruby>昼ごはん<rt>ひるごはん</rt></ruby>は高いです。"
+                "1",
+                "2",
+                "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Pertanyaan menanyakan apakah makan siang sudah dilakukan. Jawaban yang paling langsung adalah はい、さっき<ruby>食<rt>た</rt></ruby>べました.",
               "itemType": "quick-response",
               "audioOptionsOnly": true,
@@ -7209,13 +7209,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 はい、さっき食べました。",
+                  "text": "一番。 はい、明日食べます。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 はい、明日食べます。",
+                  "text": "二番。 はい、さっき食べました。",
                   "pause_after_ms": 700
                 },
                 {
@@ -8198,12 +8198,12 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>資料<rt>しりょう</rt></ruby>を印刷する",
                 "<ruby>部長<rt>ぶちょう</rt></ruby>に内容を<ruby>確認<rt>かくにん</rt></ruby>してもらう",
+                "<ruby>資料<rt>しりょう</rt></ruby>を印刷する",
                 "<ruby>会議<rt>かいぎ</rt></ruby>室を予約する",
                 "同僚に電話する"
               ],
-              "answer": 1,
+              "answer": 0,
               "explanation": "Pria itu akan meminta atasannya memeriksa isi dokumen terlebih dahulu.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8312,12 +8312,12 @@
               ],
               "question": "雨が強い場合、<ruby>二人<rt>ふたり</rt></ruby>はどうしますか。",
               "options": [
-                "<ruby>旅行<rt>りょこう</rt></ruby>を中止する",
-                "<ruby>予定<rt>よてい</rt></ruby>どおり出かける",
                 "<ruby>午後<rt>ごご</rt></ruby>から出かける",
+                "<ruby>予定<rt>よてい</rt></ruby>どおり出かける",
+                "<ruby>旅行<rt>りょこう</rt></ruby>を中止する",
                 "別の町へ行く"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Jika hujan deras, perjalanan dibatalkan.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8366,12 +8366,12 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、コピーをしたあと<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>受付<rt>うけつけ</rt></ruby>に<ruby>持って<rt>もって</rt></ruby><ruby>行きます<rt>いきます</rt></ruby>。",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
                 "<ruby>会議<rt>かいぎ</rt></ruby>を始めます。",
                 "白い<ruby>紙<rt>かみ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。",
-                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。"
+                "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>受付<rt>うけつけ</rt></ruby>に<ruby>持って<rt>もって</rt></ruby><ruby>行きます<rt>いきます</rt></ruby>。"
               ],
-              "answer": 0,
+              "answer": 3,
               "explanation": "Setelah membuat salinan, pria diminta membawa dokumen ke resepsionis.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8420,12 +8420,12 @@
               ],
               "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>に集まりますか。",
               "options": [
-                "<ruby>八時<rt>はちじ</rt></ruby>",
                 "<ruby>八時半<rt>はちじはん</rt></ruby>",
+                "<ruby>八時<rt>はちじ</rt></ruby>",
                 "<ruby>九時<rt>くじ</rt></ruby>",
                 "<ruby>九時半<rt>くじはん</rt></ruby>"
               ],
-              "answer": 1,
+              "answer": 0,
               "explanation": "Mereka diminta berkumpul pukul 8.30 sebelum kereta berangkat.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8471,11 +8471,11 @@
               "question": "<ruby>二人<rt>ふたり</rt></ruby>は、このあと<ruby>駅<rt>えき</rt></ruby>までどうやって<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
                 "バスで",
-                "<ruby>電車<rt>でんしゃ</rt></ruby>で",
                 "<ruby>歩いて<rt>あるいて</rt></ruby>",
+                "<ruby>電車<rt>でんしゃ</rt></ruby>で",
                 "タクシーで"
               ],
-              "answer": 2,
+              "answer": 1,
               "explanation": "Karena jalanan sedang macet dan jarak berjalan kaki hanya sekitar lima belas menit, mereka memutuskan berjalan.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8500,14 +8500,14 @@
               ],
               "optionImages": [
                 "/images/jlpt/listening/n4/set2/p1-option-1.svg",
-                "/images/jlpt/listening/n4/set2/p1-option-2.svg",
                 "/images/jlpt/listening/n4/set2/p1-option-3.svg",
+                "/images/jlpt/listening/n4/set2/p1-option-2.svg",
                 "/images/jlpt/listening/n4/set2/p1-option-4.svg"
               ],
               "optionImageAlts": [
                 "Bus",
-                "Kereta",
                 "Berjalan kaki",
+                "Kereta",
                 "Taksi"
               ]
             },
@@ -8526,12 +8526,12 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>へ行くために、次に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "次の<ruby>駅<rt>えき</rt></ruby>で<ruby>乗り換えます<rt>のりかえます</rt></ruby>。",
-                "今の<ruby>駅<rt>えき</rt></ruby>で<ruby>降ります<rt>おります</rt></ruby>。",
                 "<ruby>空港<rt>くうこう</rt></ruby>まで<ruby>歩きます<rt>あるきます</rt></ruby>。",
+                "今の<ruby>駅<rt>えき</rt></ruby>で<ruby>降ります<rt>おります</rt></ruby>。",
+                "次の<ruby>駅<rt>えき</rt></ruby>で<ruby>乗り換えます<rt>のりかえます</rt></ruby>。",
                 "<ruby>市役所<rt>しやくしょ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Ia harus berganti kereta di stasiun berikutnya, lalu naik kereta tujuan bandara di peron dua.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8578,12 +8578,12 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、このあとまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>手帳<rt>てちょう</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>を<ruby>書き直します<rt>かきなおします</rt></ruby>。",
+                "<ruby>午後三時<rt>ごごさんじ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>します。",
                 "<ruby>火曜日<rt>かようび</rt></ruby>に<ruby>会議<rt>かいぎ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。",
                 "<ruby>会議室<rt>かいぎしつ</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>します。",
-                "<ruby>午後三時<rt>ごごさんじ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>します。"
+                "<ruby>手帳<rt>てちょう</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>を<ruby>書き直します<rt>かきなおします</rt></ruby>。"
               ],
-              "answer": 0,
+              "answer": 3,
               "explanation": "Setelah mendengar jadwal rapat dipindahkan ke Rabu pukul dua siang, pria mengatakan akan memperbarui jadwal di buku agendanya.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8642,12 +8642,12 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、どんな<ruby>紙<rt>かみ</rt></ruby>を使いますか。",
               "options": [
-                "白い<ruby>紙<rt>かみ</rt></ruby>",
-                "青い<ruby>紙<rt>かみ</rt></ruby>",
                 "少し厚い<ruby>紙<rt>かみ</rt></ruby>",
+                "青い<ruby>紙<rt>かみ</rt></ruby>",
+                "白い<ruby>紙<rt>かみ</rt></ruby>",
                 "小さい<ruby>紙<rt>かみ</rt></ruby>"
               ],
-              "answer": 2,
+              "answer": 0,
               "explanation": "Wanita meminta kertas yang sedikit tebal untuk rapat.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8757,11 +8757,11 @@
               "question": "シャツはいくらで<ruby>買えます<rt>かえます</rt></ruby>か。",
               "options": [
                 "<ruby>二千円<rt>にせんえん</rt></ruby>",
-                "<ruby>二千四百円<rt>にせんよんひゃくえん</rt></ruby>",
                 "<ruby>二千五百円<rt>にせんごひゃくえん</rt></ruby>",
+                "<ruby>二千四百円<rt>にせんよんひゃくえん</rt></ruby>",
                 "<ruby>三千円<rt>さんぜんえん</rt></ruby>"
               ],
-              "answer": 1,
+              "answer": 2,
               "explanation": "Harga 3.000 yen dengan diskon 20% menjadi 2.400 yen.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8807,11 +8807,11 @@
               "question": "<ruby>歩いて<rt>あるいて</rt></ruby><ruby>会場<rt>かいじょう</rt></ruby>までどのくらいかかりますか。",
               "options": [
                 "<ruby>五分<rt>ごふん</rt></ruby>",
-                "<ruby>十分<rt>じゅっぷん</rt></ruby>",
+                "<ruby>二十分<rt>にじゅっぷん</rt></ruby>",
                 "<ruby>十五分<rt>じゅうごふん</rt></ruby>",
-                "<ruby>二十分<rt>にじゅっぷん</rt></ruby>"
+                "<ruby>十分<rt>じゅっぷん</rt></ruby>"
               ],
-              "answer": 1,
+              "answer": 3,
               "explanation": "Pria itu menyebutkan bahwa berjalan kaki memerlukan sekitar sepuluh menit.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8854,12 +8854,12 @@
               ],
               "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に集まりますか。",
               "options": [
-                "<ruby>七時半<rt>しちじはん</rt></ruby>",
-                "<ruby>八時<rt>はちじ</rt></ruby>",
                 "<ruby>八時半<rt>はちじはん</rt></ruby>",
+                "<ruby>八時<rt>はちじ</rt></ruby>",
+                "<ruby>七時半<rt>しちじはん</rt></ruby>",
                 "<ruby>九時<rt>くじ</rt></ruby>"
               ],
-              "answer": 2,
+              "answer": 0,
               "explanation": "Waktu berkumpul diubah dari pukul delapan menjadi terlambat 30 menit, yaitu 8.30.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -8949,11 +8949,11 @@
               "question": "シャツを<ruby>二枚<rt>にまい</rt></ruby>買うと、一枚いくらですか。",
               "options": [
                 "<ruby>二千円<rt>にせんえん</rt></ruby>",
-                "<ruby>二千五百円<rt>にせんごひゃくえん</rt></ruby>",
                 "<ruby>三千円<rt>さんぜんえん</rt></ruby>",
+                "<ruby>二千五百円<rt>にせんごひゃくえん</rt></ruby>",
                 "三千五百円"
               ],
-              "answer": 1,
+              "answer": 2,
               "explanation": "Jika membeli dua, harga tiap kemeja menjadi 2.500 yen.",
               "audioOptionsOnly": false,
               "audioScript": [
@@ -9023,7 +9023,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Meminta pertukaran barang dengan sopan dapat memakai <ruby>交換<rt>こうかん</rt></ruby>していただけますか.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-02.svg",
               "stimulusImageAlt": "Di toko, orang yang ditunjuk meminta barang yang dibeli ditukar.",
@@ -9032,13 +9032,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 これを交換していただけますか",
+                  "text": "一番。 これを食べてもいいですか",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 これを食べてもいいですか",
+                  "text": "二番。 これを交換していただけますか",
                   "pause_after_ms": 700
                 },
                 {
@@ -9059,7 +9059,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Saat berpamitan setelah bertamu, ungkapan terima kasih atas undangan cocok digunakan.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-03.svg",
               "stimulusImageAlt": "Di depan rumah teman, orang yang ditunjuk berpamitan untuk pulang.",
@@ -9068,19 +9068,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 今日はありがとうございました",
+                  "text": "一番。 お待たせしました",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 お待たせしました",
+                  "text": "二番。 いただきます",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 いただきます",
+                  "text": "三番。 今日はありがとうございました",
                   "pause_after_ms": 900
                 }
               ]
@@ -9131,7 +9131,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Ungkapan pertama paling sesuai untuk berterima kasih kepada rekan kerja.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-05.svg",
               "stimulusImageAlt": "Di restoran, orang yang ditunjuk ingin meminta tagihan.",
@@ -9140,13 +9140,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 手伝ってくれて、ありがとうございます。",
+                  "text": "一番。 お先に失礼します。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 お先に失礼します。",
+                  "text": "二番。 手伝ってくれて、ありがとうございます。",
                   "pause_after_ms": 700
                 },
                 {
@@ -9168,9 +9168,9 @@
               ],
               "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "はい、今日の五時までにお願いします",
-                "いいえ、昨日出しました",
-                "はい、ここで<ruby>食べます<rt>たべます</rt></ruby>"
+                "1",
+                "2",
+                "3"
               ],
               "answer": 0,
               "explanation": "Pertanyaan menanyakan batas waktu dokumen; jawaban yang cocok menyebut hari ini pukul lima.",
@@ -9213,11 +9213,11 @@
               ],
               "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "この道をまっすぐ行ってください",
-                "<ruby>駅<rt>えき</rt></ruby>は八時に閉まります",
-                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>二枚<rt>にまい</rt></ruby>買いました"
+                "1",
+                "2",
+                "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Pertanyaan menanyakan cara menuju stasiun, jadi berikan petunjuk arah.",
               "audioOptionsOnly": true,
               "audioScript": [
@@ -9230,13 +9230,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 この道をまっすぐ行ってください",
+                  "text": "一番。 駅は八時に閉まります",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 駅は八時に閉まります",
+                  "text": "二番。 この道をまっすぐ行ってください",
                   "pause_after_ms": 700
                 },
                 {
@@ -9258,11 +9258,11 @@
               ],
               "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "はい、わかりました",
-                "いいえ、<ruby>話しませんでした<rt>はなしませんでした</rt></ruby>",
-                "どういたしまして"
+                "1",
+                "2",
+                "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Permintaan agar berbicara lebih pelan dijawab dengan persetujuan: はい、わかりました.",
               "audioOptionsOnly": true,
               "audioScript": [
@@ -9275,19 +9275,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 はい、わかりました",
+                  "text": "一番。 いいえ、話しませんでした",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 いいえ、話しませんでした",
+                  "text": "二番。 どういたしまして",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 どういたしまして",
+                  "text": "三番。 はい、わかりました",
                   "pause_after_ms": 900
                 }
               ]
@@ -9303,9 +9303,9 @@
               ],
               "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "<ruby>土曜日<rt>どようび</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>映画<rt>えいが</rt></ruby>を見るつもりです",
-                "昨日は雨が降りました",
-                "<ruby>駅<rt>えき</rt></ruby>はあそこにあります"
+                "1",
+                "2",
+                "3"
               ],
               "answer": 0,
               "explanation": "Pertanyaan menanyakan rencana akhir pekan; jawaban yang sesuai menjelaskan rencana.",
@@ -9347,7 +9347,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Diskon berlaku sampai hari Jumat.",
               "audioOptionsOnly": true,
               "audioScript": [
@@ -9360,13 +9360,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 金曜日までです。",
+                  "text": "一番。 日曜日までです。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 日曜日までです。",
+                  "text": "二番。 金曜日までです。",
                   "pause_after_ms": 700
                 },
                 {
@@ -9388,11 +9388,11 @@
               ],
               "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "はい、<ruby>駅<rt>えき</rt></ruby>の前に止まります。",
-                "<ruby>駅<rt>えき</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を買いました。",
-                "三時に<ruby>始まります<rt>はじまります</rt></ruby>。"
+                "1",
+                "2",
+                "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Pertanyaan menanyakan apakah bus menuju stasiun; jawaban yang sesuai mengonfirmasi.",
               "audioOptionsOnly": true,
               "audioScript": [
@@ -9405,19 +9405,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 はい、駅の前に止まります。",
+                  "text": "一番。 駅で本を買いました。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 駅で本を買いました。",
+                  "text": "二番。 三時に始まります。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 三時に始まります。",
+                  "text": "三番。 はい、駅の前に止まります。",
                   "pause_after_ms": 900
                 }
               ]
@@ -9433,9 +9433,9 @@
               ],
               "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "はい、ぜひ<ruby>行<rt>い</rt></ruby>きたいです。",
-                "昨日行きました。",
-                "パーティーは<ruby>広い<rt>ひろい</rt></ruby>です。"
+                "1",
+                "2",
+                "3"
               ],
               "answer": 0,
               "explanation": "Jawaban positif terhadap pertanyaan kesanggupan datang adalah menyatakan ingin hadir.",
@@ -9478,11 +9478,11 @@
               ],
               "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "<ruby>金曜日<rt>きんようび</rt></ruby>までにお願いします。",
-                "書類は机の上です。",
-                "毎朝読みます。"
+                "1",
+                "2",
+                "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Pertanyaan menanyakan tenggat waktu, sehingga jawaban menyebutkan batas hari Jumat.",
               "audioOptionsOnly": true,
               "audioScript": [
@@ -9495,13 +9495,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 金曜日までにお願いします。",
+                  "text": "一番。 書類は机の上です。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 書類は机の上です。",
+                  "text": "二番。 金曜日までにお願いします。",
                   "pause_after_ms": 700
                 },
                 {
