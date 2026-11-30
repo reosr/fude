@@ -135,7 +135,7 @@ export default function FudeAudioPlayer({
             </span>
             {examMode ? (
               <span className="text-[10px] font-semibold text-[#8F8980]">
-                {playbackLocked ? "Sudah diputar" : "Satu kali putar"}
+                {isPlaying ? "Sedang diputar" : playbackLocked ? "Sudah diputar" : "Satu kali putar"}
               </span>
             ) : (
               <AudioSpeedControl variant="compact" />
