@@ -106,13 +106,14 @@ JLPT listening questions use ordered `audioScript` segments in `data/jlpt.json`.
 
 Use the isolated JLPT Qwen config and state/report files below. This keeps JLPT voice assignments and generation state separate from the existing Irodori and general audio work.
 
-From the repository root in PowerShell:
+From the repository root in PowerShell. Validate the listening data first:
 
 ```powershell
+py -3.12 scripts/audio/validate_jlpt_listening.py
 py -3.12 scripts/audio/build_manifest.py --summary-only
 py -3.12 scripts/audio/build_manifest.py
 
-$py = "D:\\Qwen3-TTS\\.venv\\Scripts\\python.exe"
+$py = "D:\Qwen3-TTS\.venv\Scripts\python.exe"
 $script = "scripts/audio/generate_audio_qwen_conversation.py"
 $config = "scripts/audio/voice-presets-qwen-jlpt.json"
 $state = "audio-state-jlpt-listening.json"
