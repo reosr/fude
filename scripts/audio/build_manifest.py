@@ -317,31 +317,37 @@ def add_jlpt_listening(builder: ManifestBuilder) -> None:
     levels = read_json(path)
 
     for level_data in levels:
-        level = str(level_data.get("level") or "").lower()
         for test_set in level_data.get("sets", []):
             questions = test_set.get("sections", {}).get("listening", [])
             for question in questions:
                 audio_url = question.get("audioUrl")
+                audio_script = question.get("audioScript") or []
                 dialogue = question.get("dialogue") or []
-                if not audio_url or not dialogue:
+                if not audio_url or not (audio_script or dialogue):
                     continue
 
+                source_lines = audio_script if audio_script else dialogue
                 segments = []
-                for line in dialogue:
+                for line in source_lines:
                     speaker = str(line.get("speaker") or "").strip()
                     speaker_lower = speaker.lower()
-                    if speaker_lower in {"male", "pria", "otoko", "man"}:
+                    declared_role = str(line.get("voice_role") or "").strip().lower()
+
+                    if declared_role in ROLE_NAMES:
+                        role = declared_role
+                    elif speaker_lower in {"male", "pria", "otoko", "man"}:
                         role = "adult_male"
                     elif speaker_lower in {"female", "perempuan", "onna", "woman"}:
                         role = "adult_female"
                     else:
                         role = "adult_female"
+
                     segments.append({
-                        "text": line.get("jp", ""),
+                        "text": line.get("text") or line.get("jp") or "",
                         "speaker": speaker or None,
                         "voice_role": role,
-                        "voice_role_source": "jlpt-dialogue-label",
-                        "pause_after_ms": 500,
+                        "voice_role_source": "jlpt-audio-script" if audio_script else "jlpt-dialogue-label",
+                        "pause_after_ms": int(line.get("pause_after_ms", 500)),
                     })
 
                 output = str(audio_url).lstrip("/")
