@@ -873,6 +873,9 @@ export default function JLPTQuiz({
   };
 
   const previousQuestion = () => {
+    // Official-style timed listening is a forward-only section.
+    if (isTimedExam && activeSection === "listening") return;
+
     if (currentIndex > 0) {
       const previousIndex = currentIndex - 1;
       saveProgress(activeSection, previousIndex);
@@ -1384,7 +1387,10 @@ export default function JLPTQuiz({
               <button
                 key={section.id}
                 onClick={() => goToSection(section.id)}
-                disabled={isTimedExam && expiredExamBlocks.includes(getExamBlockId(section.id))}
+                disabled={isTimedExam && (
+                  expiredExamBlocks.includes(getExamBlockId(section.id)) ||
+                  (activeSection === "listening" && section.id !== "listening")
+                )}
                 aria-current={isActive ? "step" : undefined}
                 className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all ${
                   isActive
@@ -1662,7 +1668,7 @@ export default function JLPTQuiz({
               <button
                 type="button"
                 onClick={previousQuestion}
-                disabled={!hasPreviousQuestion() || isActiveBlockExpired}
+                disabled={!hasPreviousQuestion() || isActiveBlockExpired || (isTimedExam && activeSection === "listening")}
                 className="flex items-center justify-center gap-2 rounded-xl border border-[#33312E] bg-[#262523] px-5 py-4 font-bold text-[#EAE6DD] transition-colors hover:border-[#777067] hover:bg-[#33312E] disabled:cursor-not-allowed disabled:opacity-40 sm:min-w-[190px]"
               >
                 <ChevronLeft size={18} />
