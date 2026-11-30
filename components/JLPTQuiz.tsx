@@ -42,11 +42,7 @@ interface Question {
   responseMode?: "printed-options" | "illustration-audio-options" | "audio-only-options";
   spokenQuestion?: string;
   spokenOptions?: string[];
-  illustration?: {
-    id?: string;
-    description: string;
-    asset: string;
-  };
+  illustration?: { id?: string; description: string; asset: string };
 }
 
 type SectionId = "vocab" | "grammar" | "reading" | "listening";
@@ -86,7 +82,6 @@ interface SavedQuizResult {
   completedOnce?: boolean;
   examDeadlines?: Partial<Record<ExamBlockId, number>>;
   expiredExamBlocks?: ExamBlockId[];
-  completedListeningAudio?: string[];
 }
 
 // Jangan tampilkan bacaan otomatis pada soal yang sedang menguji bacaan
@@ -319,7 +314,7 @@ export default function JLPTQuiz({
   const [showConfirm, setShowConfirm] = useState(false);
   const [storageError, setStorageError] = useState<string | null>(null);
   const [audioUnavailableUrl, setAudioUnavailableUrl] = useState<string | null>(null);
-  const [completedListeningAudio, setCompletedListeningAudio] = useState<string[]>([]);
+  const [completedAudioUrl, setCompletedAudioUrl] = useState<string | null>(null);
   const [examDeadlines, setExamDeadlines] = useState<Partial<Record<ExamBlockId, number>>>({});
   const [expiredExamBlocks, setExpiredExamBlocks] = useState<ExamBlockId[]>([]);
   const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
@@ -371,7 +366,6 @@ export default function JLPTQuiz({
           isFinished: false,
           isPerfect: false,
           completedOnce,
-          completedListeningAudio,
         })
       );
     } catch (error) {
@@ -410,7 +404,6 @@ export default function JLPTQuiz({
 
         setExamDeadlines(parsed.examDeadlines || {});
         setExpiredExamBlocks(Array.isArray(parsed.expiredExamBlocks) ? parsed.expiredExamBlocks : []);
-        setCompletedListeningAudio(Array.isArray(parsed.completedListeningAudio) ? parsed.completedListeningAudio : []);
         setUserAnswers(savedAnswers);
 
         // Pulihkan posisi terakhir yang dibuka jika masih valid.
@@ -540,7 +533,6 @@ export default function JLPTQuiz({
       setCompletedOnce(false);
       setExamDeadlines({});
       setExpiredExamBlocks([]);
-      setCompletedListeningAudio([]);
       setRemainingSeconds(null);
       setSectionPositions({
         vocab: 0,
@@ -646,7 +638,6 @@ export default function JLPTQuiz({
     activeExamMinutes,
     examDeadlines,
     expiredExamBlocks,
-    completedListeningAudio,
     storageKey,
   ]);
 
@@ -694,7 +685,6 @@ export default function JLPTQuiz({
     // Riwayat penyelesaian tetap dipertahankan.
     const resetResult = {
       answers: emptyAnswers,
-      completedListeningAudio: [],
       activeSection: "vocab",
       currentIndex: 0,
       sectionPositions: {
@@ -722,7 +712,6 @@ export default function JLPTQuiz({
     setCompletedOnce(previouslyCompleted);
     setExamDeadlines({});
     setExpiredExamBlocks([]);
-    setCompletedListeningAudio([]);
     setRemainingSeconds(null);
     setShowReview(false);
     setActiveSection("vocab");
@@ -788,7 +777,7 @@ export default function JLPTQuiz({
     isTimedExam &&
     activeSection === "listening" &&
     currentQ?.audioUrl &&
-    !completedListeningAudio.includes(currentQ.audioUrl)
+    completedAudioUrl !== currentQ.audioUrl
   ) return;
 
   const updatedAnswers = {
@@ -810,7 +799,6 @@ export default function JLPTQuiz({
     completedOnce,
     examDeadlines,
     expiredExamBlocks,
-    completedListeningAudio,
   });
 
   if (answerSaved) setStorageError(null);
@@ -853,7 +841,7 @@ export default function JLPTQuiz({
   };
 
   const hasPreviousQuestion = () => {
-    // In the timed JLPT listening simulation, completed questions cannot be revisited.
+    // Timed listening questions cannot be revisited in the official-style simulation.
     if (isTimedExam && activeSection === "listening") return false;
     if (currentIndex > 0) return true;
 
@@ -1192,7 +1180,408 @@ export default function JLPTQuiz({
 
                           {question.passage && (
                             <div className="bg-[#121110]/50 border-l-4 border-[#33312E] rounded-r-lg mb-3">
-                              {!isListeningExamItem && (
+                              <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
+                                html={question.passage}
+                                contentClassName="p-4 max-h-[200px] overflow-y-auto text-sm text-[#EAE6DD] leading-relaxed font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B] text-left"
+                                kanaClassName="px-4 pb-2 font-mincho text-sm text-[#D6AD4F]"
+                                romajiClassName="px-4 pb-3 text-xs italic text-[#A9A398]"
+                              />
+                            </div>
+                          )}
+
+                          <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
+                            html={question.question}
+                            contentClassName="text-[#EAE6DD] font-mincho mb-4 text-lg [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                            kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
+                            romajiClassName="mt-1 text-xs italic text-[#A9A398]"
+                          />
+
+                          <div className="space-y-1 text-sm mb-4">
+                            <p className="text-[#A3A099]">
+                              Jawaban kamu:{" "}
+                              <span className={isUnanswered ? "text-yellow-500" : isCorrect ? "text-green-500 font-bold" : "text-red-500 font-bold"}>
+                                {isUnanswered ? "Tidak dijawab" : question.type === "sentence-composition" ? (
+                              <span className="inline-flex items-center gap-2">
+                                <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-md bg-[#B8860B]/15 px-1.5 text-xs font-bold text-[#D9AD42]">
+                                  {userAnswer + 1}
+                                </span>
+                                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={question.options[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
+                              </span>
+                            ) : <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={question.options[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />}
+                              </span>
+                            </p>
+
+                            {!isCorrect && (
+                              <p className="text-[#A3A099]">
+                                Jawaban benar:{" "}
+                                <span className="text-green-500 font-bold">
+                                  {question.type === "sentence-composition" && (
+                                    <span className="mr-2 text-xs">Nomor {question.answer + 1}:</span>
+                                  )}
+                                  <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={question.options[question.answer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
+                                </span>
+                              </p>
+                            )}
+                          </div>
+
+                          <div className="bg-[#121110]/50 p-3 rounded-lg border border-[#33312E]/50">
+                            <p className="text-xs font-bold text-[#B8860B] mb-1">
+                              PENJELASAN
+                            </p>
+
+                            {question.type === "sentence-composition" && question.correctOrder && (
+                              <p className="mb-2 text-xs font-bold text-[#D9AD42]">
+                                Urutan lengkap: {question.correctOrder.join(" → ")}
+                              </p>
+                            )}
+
+                            <JapaneseReading showKana={false} showRomaji={false}
+                              html={question.explanation}
+                              allowIndexFallback
+                              contentClassName="text-sm text-[#A3A099] leading-relaxed"
+                              kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]"
+                              romajiClassName="mt-1 text-xs italic text-[#A9A398]"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="mt-6 pt-4 border-t border-[#33312E] flex flex-wrap justify-end gap-3">
+          {!isPerfect && (
+            <button
+              onClick={handleReset}
+              className="bg-[#33312E] text-white font-bold py-2 px-6 rounded-xl hover:bg-[#444] transition-colors flex items-center gap-2"
+            >
+              <RotateCcw size={16} />
+              Ulangi Ujian
+            </button>
+          )}
+
+          <button
+            onClick={() => setShowReview(false)}
+            className="bg-[#B8860B] text-white font-bold py-2 px-6 rounded-xl hover:bg-[#9a7009] transition-colors"
+          >
+            Kembali ke Skor
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  // ==========================================
+  // TAMPILAN 3: UJIAN BERLANGSUNG
+  // ==========================================
+  const selectedAnswer =
+    userAnswers[activeSection]?.[currentIndex];
+
+  const isAnswered = selectedAnswer !== undefined;
+  const isListeningExamItem = Boolean(
+    isTimedExam && activeSection === "listening" && currentQ?.listeningPart
+  );
+  const isListeningAudioReady = Boolean(
+    !isListeningExamItem ||
+    (currentQ?.audioUrl && completedAudioUrl === currentQ.audioUrl)
+  );
+  const showNumberedListeningOptions = Boolean(
+    isListeningExamItem &&
+    (currentQ?.responseMode === "illustration-audio-options" ||
+      currentQ?.responseMode === "audio-only-options")
+  );
+  const showReadingHint = currentQ
+    ? canShowAutomaticReadingHint(activeSection, currentQ.question)
+    : false;
+  const audioUnavailable = Boolean(
+    currentQ?.audioUrl && audioUnavailableUrl === currentQ.audioUrl
+  );
+
+  return (
+    <>
+      {storageError && (
+        <div
+          role="alert"
+          className="mb-4 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-sm text-amber-200"
+        >
+          {storageError}
+        </div>
+      )}
+
+      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-6 md:p-8 shadow-xl mt-4">
+        <div className="flex items-center gap-3 border-b border-[#33312E] pb-4 mb-6">
+          <button
+            onClick={() => {
+              saveProgress(activeSection, currentIndex);
+              onBack();
+            }}
+            className="p-2 bg-[#262523] rounded-full hover:text-white transition-colors"
+          >
+            <ArrowLeft size={20} />
+          </button>
+
+          <div>
+            <h3 className="text-xl font-bold text-[#EAE6DD] leading-tight">
+              {testSet.title}
+            </h3>
+
+            <p className="text-xs text-[#A3A099]">
+              Simulasi Ujian JLPT
+            </p>
+          </div>
+        </div>
+
+        {isTimedExam && (
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#B8860B]/30 bg-[#B8860B]/5 p-4">
+            <div>
+              <p className="text-sm font-bold text-[#EAE6DD]">
+                {EXAM_BLOCK_CONFIG[activeExamBlock].label}
+              </p>
+              <p className="mt-1 text-xs text-[#A3A099]">
+                {activeExamBlock === "grammar-reading"
+                  ? "Tata bahasa dan membaca memakai satu alokasi waktu gabungan."
+                  : "Waktu sesi mulai berjalan saat bagian ini pertama kali dibuka."}
+              </p>
+            </div>
+            <span className={`rounded-lg px-3 py-2 text-sm font-black tabular-nums ${
+              isActiveBlockExpired
+                ? "bg-red-500/10 text-red-300"
+                : "bg-[#B8860B]/15 text-[#D9AD42]"
+            }`}>
+              {isActiveBlockExpired
+                ? "WAKTU HABIS"
+                : remainingSeconds === null
+                  ? "Menyiapkan timer..."
+                  : `Sisa waktu ${formatExamTime(remainingSeconds)}`}
+            </span>
+          </div>
+        )}
+
+        <div className="flex overflow-x-auto gap-2 mb-8 pb-2 scrollbar-hide">
+          {SECTIONS.map((section) => {
+            const hasQuestions =
+              (testSet.sections?.[section.id] || []).length > 0;
+
+            if (!hasQuestions) return null;
+
+            const isActive = activeSection === section.id;
+            const sectionQuestions = testSet.sections?.[section.id] || [];
+            const sectionAnswered = sectionQuestions.reduce(
+              (count, _question, index) =>
+                count + (userAnswers[section.id]?.[index] !== undefined ? 1 : 0),
+              0
+            );
+
+            return (
+              <button
+                key={section.id}
+                onClick={() => goToSection(section.id)}
+                disabled={isTimedExam && expiredExamBlocks.includes(getExamBlockId(section.id))}
+                aria-current={isActive ? "step" : undefined}
+                className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all ${
+                  isActive
+                    ? "bg-[#C93438] text-white shadow-lg"
+                    : "bg-[#262523] border border-[#33312E] text-[#A3A099] hover:text-[#EAE6DD]"
+                } disabled:cursor-not-allowed disabled:opacity-40`}
+              >
+                <span>{section.label}</span>
+                <span className={`rounded-md px-1.5 py-0.5 text-[10px] leading-none ${
+                  isActive ? "bg-white/15 text-white" : "bg-[#121110] text-[#A3A099]"
+                }`}>
+                  {sectionAnswered}/{sectionQuestions.length}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="mb-6 rounded-xl border border-[#33312E] bg-[#262523] p-4">
+          <div className="mb-2 flex items-center justify-between gap-3 text-sm">
+            <span className="font-bold text-[#EAE6DD]">Progress keseluruhan</span>
+            <span className="shrink-0 font-bold tabular-nums text-[#D9AD42]">
+              {answeredQuestions}/{totalQuestions} soal
+            </span>
+          </div>
+          <div
+            role="progressbar"
+            aria-label="Progress keseluruhan ujian"
+            aria-valuemin={0}
+            aria-valuemax={totalQuestions}
+            aria-valuenow={answeredQuestions}
+            className="h-2 overflow-hidden rounded-full bg-[#121110]"
+          >
+            <div
+              className="h-full rounded-full bg-[#B8860B] transition-all duration-300"
+              style={{ width: `${overallProgress}%` }}
+            />
+          </div>
+          <p className="mt-2 text-xs text-[#A3A099]">
+            {totalUnanswered} soal belum dijawab
+          </p>
+        </div>
+
+        <div className="mb-6 rounded-xl border border-[#33312E] bg-[#1A1918] p-4">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <span className="text-sm font-bold text-[#EAE6DD]">Navigasi nomor soal</span>
+            <span className="text-xs text-[#A3A099]">
+              {currentQuestions.filter((_question, index) => userAnswers[activeSection]?.[index] !== undefined).length}/{totalQuestionsInSection} dijawab
+            </span>
+          </div>
+          <div className="grid grid-cols-6 gap-2 sm:grid-cols-8 md:grid-cols-10">
+            {currentQuestions.map((_question, index) => {
+              const isCurrent = currentIndex === index;
+              const isQuestionAnswered = userAnswers[activeSection]?.[index] !== undefined;
+
+              return (
+                <button
+                  key={index}
+                  type="button"
+                  onClick={() => {
+                    saveProgress(activeSection, index);
+                    setCurrentIndex(index);
+                  }}
+                  aria-label={`Buka soal ${index + 1}${isQuestionAnswered ? ", sudah dijawab" : ", belum dijawab"}`}
+                  aria-current={isCurrent ? "step" : undefined}
+                  title={`Soal ${index + 1}${isQuestionAnswered ? " · Sudah dijawab" : " · Belum dijawab"}`}
+                  disabled={isActiveBlockExpired}
+                  className={`flex h-10 min-w-0 items-center justify-center rounded-lg border text-sm font-bold tabular-nums transition-colors ${
+                    isCurrent
+                      ? "border-[#C93438] bg-[#C93438] text-white shadow-md shadow-[#C93438]/20"
+                      : isQuestionAnswered
+                        ? "border-[#B8860B]/40 bg-[#B8860B]/10 text-[#D9AD42] hover:bg-[#B8860B]/20"
+                        : "border-[#33312E] bg-[#262523] text-[#A3A099] hover:border-[#777067] hover:text-[#EAE6DD]"
+                  } disabled:cursor-not-allowed disabled:opacity-40`}
+                >
+                  {index + 1}
+                </button>
+              );
+            })}
+          </div>
+          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-[#A3A099]">
+            <span className="inline-flex items-center gap-1.5">
+              <span className="h-2 w-2 rounded-sm bg-[#B8860B]" />
+              Sudah dijawab
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="h-2 w-2 rounded-sm border border-[#777067] bg-[#262523]" />
+              Belum dijawab
+            </span>
+          </div>
+        </div>
+
+        {currentQ ? (
+          <div className="flex-1 flex flex-col">
+            <div className="flex justify-between items-center mb-4">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-xs font-bold text-[#C93438] bg-[#C93438]/10 px-2 py-1 rounded-md uppercase tracking-wider">
+                  {SECTIONS.find(
+                    (section) => section.id === activeSection
+                  )?.label}
+                </span>
+                {currentQ.itemType && getItemTypeLabel(currentQ.itemType) && (
+                  <span className="rounded-md border border-[#33312E] bg-[#262523] px-2 py-1 text-[11px] font-semibold text-[#D9AD42]">
+                    {getItemTypeLabel(currentQ.itemType)}
+                  </span>
+                )}
+              </div>
+
+              <span className="text-xs font-bold text-[#A3A099]">
+                SOAL {currentIndex + 1} / {totalQuestionsInSection}
+              </span>
+            </div>
+
+            {currentQ.passage && (
+              <div className="bg-[#1A1918] border-l-4 border-[#B8860B] rounded-r-xl mb-6 shadow-md">
+                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback
+                  html={currentQ.passage}
+                  contentClassName="p-5 md:p-6 text-[#EAE6DD] text-base md:text-lg leading-[2] font-mincho [&_rt]:text-[0.55em] [&_rt]:text-[#B8860B] text-left"
+                  kanaClassName="px-5 md:px-6 pb-1 font-mincho text-sm md:text-base text-[#D6AD4F]"
+                  romajiClassName="px-5 md:px-6 pb-3 text-xs italic text-[#A9A398]"
+                />
+              </div>
+            )}
+
+            {isListeningExamItem && (
+              <div className="mb-5 flex items-center justify-center gap-3 rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/5 px-4 py-3">
+                <span className="text-sm font-black text-[#D9AD42]">
+                  問題{currentQ.listeningPart}
+                </span>
+                <span className="text-sm font-semibold text-[#C9C2B5]">
+                  {currentQ.listeningPart === 1
+                    ? "課題理解"
+                    : currentQ.listeningPart === 2
+                      ? "ポイント理解"
+                      : currentQ.listeningPart === 3
+                        ? "発話表現"
+                        : "即時応答"}
+                </span>
+              </div>
+            )}
+
+            {isListeningExamItem && currentQ.listeningPart === 3 && currentQ.illustration && (
+              <div className="mb-6 overflow-hidden rounded-xl border border-[#BDB8AE] bg-white p-3 shadow-inner">
+                <Image
+                  src={currentQ.illustration.asset}
+                  alt={currentQ.illustration.description}
+                  width={720}
+                  height={400}
+                  unoptimized
+                  className="mx-auto h-auto w-full max-w-2xl"
+                />
+              </div>
+            )}
+
+            {currentQ.audioUrl && (
+              <div className="bg-[#121110] border border-[#33312E] p-6 rounded-xl mb-6 flex flex-col items-center justify-center gap-4 shadow-inner">
+                {audioUnavailable ? (
+                  <>
+                    <AlertTriangle size={32} className="text-amber-400" />
+                    <div className="text-center">
+                      <p className="font-bold text-amber-200">
+                        Audio belum tersedia
+                      </p>
+                      <p className="mt-1 text-sm text-[#A3A099]">
+                        Bagian ini bisa dikerjakan setelah file audio dipublikasikan.
+                      </p>
+                    </div>
+                  </>
+                ) : (
+                  <FudeAudioPlayer
+                    key={currentQ.audioUrl}
+                    src={currentQ.audioUrl}
+                    examMode={isListeningExamItem}
+                    alreadyPlayed={completedAudioUrl === currentQ.audioUrl}
+                    onPlaybackComplete={() => setCompletedAudioUrl(currentQ.audioUrl ?? null)}
+                    onUnavailable={() => setAudioUnavailableUrl(currentQ.audioUrl ?? null)}
+                  />
+                )}
+              </div>
+            )}
+
+            {isActiveBlockExpired && (
+              <div className="mb-5 rounded-xl border border-red-500/30 bg-red-500/5 p-3 text-sm text-red-200">
+                Waktu sesi ini sudah habis dan jawaban pada sesi ini dikunci. {nextTimedSectionAfterExpiry
+                  ? "Lanjutkan ke sesi berikutnya untuk mengerjakan bagian yang masih memiliki waktu."
+                  : "Waktu ujian sudah selesai. Kirim jawaban yang tersimpan untuk melihat hasil."}
+              </div>
+            )}
+
+            {currentQ.type === "sentence-composition" && (
+              <div className="mb-5 rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/5 p-4">
+                <p className="mb-1 text-xs font-bold tracking-wide text-[#D9AD42]">
+                  文の組み立て · PENYUSUNAN KALIMAT
+                </p>
+                <p className="text-sm leading-relaxed text-[#C9C2B5]">
+                  Susun keempat potongan menjadi kalimat yang benar, lalu pilih nomor potongan yang berada di posisi ★.
+                </p>
+              </div>
+            )}
+
+            {!isListeningExamItem && (
               <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
                 html={currentQ.question}
                 contentClassName="text-xl md:text-2xl font-bold text-[#EAE6DD] mb-2 text-center leading-[2] font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
