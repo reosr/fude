@@ -6262,16 +6262,16 @@
                 }
               ],
               "optionImages": [
-                "/images/jlpt/listening/n4/set1/p1-option-3.svg",
-                "/images/jlpt/listening/n4/set1/p1-option-2.svg",
                 "/images/jlpt/listening/n4/set1/p1-option-1.svg",
+                "/images/jlpt/listening/n4/set1/p1-option-2.svg",
+                "/images/jlpt/listening/n4/set1/p1-option-3.svg",
                 "/images/jlpt/listening/n4/set1/p1-option-4.svg"
               ],
               "optionImageAlts": [
-                "Mesin fotokopi",
-                "Rapat",
-                "Daftar pesanan",
-                "Rumah"
+                "Segelas air",
+                "Tagihan dan pembayaran",
+                "Daftar pesanan yang diperiksa",
+                "Toko yang ditutup"
               ]
             },
             {
