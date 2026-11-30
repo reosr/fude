@@ -1029,15 +1029,15 @@
                   "jp": "はい。家から図書館は近いですから、すぐ行きます。"
                 }
               ],
-              "question": "男の人は、このあとまず何をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、このあとまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "図書館へ行きます。",
-                "家へ帰ります。",
-                "本を買います。",
-                "友達に会います。"
+                "<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。",
+                "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>。"
               ],
               "answer": 1,
-              "explanation": "Pria itu awalnya ingin pergi ke perpustakaan untuk mengembalikan buku. Namun, bukunya tertinggal di rumah. Wanita menyuruhnya pulang dahulu untuk mengambil buku. Jadi, tindakan pertama yang akan dilakukan pria adalah 家へ帰ります (pulang ke rumah).",
+              "explanation": "Pria itu awalnya ingin pergi ke perpustakaan untuk mengembalikan buku. Namun, bukunya tertinggal di rumah. Wanita menyuruhnya pulang dahulu untuk mengambil buku. Jadi, tindakan pertama yang akan dilakukan pria adalah <ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby> (pulang ke rumah).",
               "itemType": "task-based-comprehension",
               "listeningPart": 1,
               "responseMode": "printed-options",
@@ -1114,15 +1114,15 @@
                   "jp": "はい。じゃ、朝ごはんを食べてから、駅へ行きます。"
                 }
               ],
-              "question": "男の人は、朝まず何をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>朝<rt>あさ</rt></ruby>まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "駅で切符を買います。",
-                "バスに乗ります。",
-                "旅行のかばんを買います。",
-                "家で朝ごはんを食べます。"
+                "<ruby>駅<rt>えき</rt></ruby>で<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。",
+                "バスに<ruby>乗ります<rt>のります</rt></ruby>。",
+                "<ruby>旅行<rt>りょこう</rt></ruby>のかばんを<ruby>買います<rt>かいます</rt></ruby>。",
+                "<ruby>家<rt>いえ</rt></ruby>で<ruby>朝ごはん<rt>あさごはん</rt></ruby>を<ruby>食べます<rt>たべます</rt></ruby>。"
               ],
               "answer": 3,
-              "explanation": "Pria mengatakan 朝ごはんは家で食べます dan 朝ごはんを食べてから、駅へ行きます. Artinya, ia akan sarapan di rumah terlebih dahulu, baru pergi ke stasiun. Jawaban yang benar adalah 家で朝ごはんを食べます.",
+              "explanation": "Pria mengatakan <ruby>朝ごはん<rt>あさごはん</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>で<ruby>食べます<rt>たべます</rt></ruby> dan <ruby>朝ごはん<rt>あさごはん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてから、<ruby>駅<rt>えき</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>. Artinya, ia akan sarapan di rumah terlebih dahulu, baru pergi ke stasiun. Jawaban yang benar adalah <ruby>家<rt>いえ</rt></ruby>で<ruby>朝ごはん<rt>あさごはん</rt></ruby>を<ruby>食べます<rt>たべます</rt></ruby>.",
               "itemType": "task-based-comprehension",
               "listeningPart": 1,
               "responseMode": "printed-options",
@@ -1189,15 +1189,15 @@
                   "jp": "わかりました。先に受付へ行きます。ありがとうございます。"
                 }
               ],
-              "question": "女の人は、コピーをする前に何をしますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、コピーをする<ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "受付へ行きます。",
-                "家へ帰ります。",
-                "コピー機を買います。",
-                "紙を捨てます。"
+                "<ruby>受付<rt>うけつけ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
+                "コピー<ruby>機<rt>き</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。",
+                "<ruby>紙<rt>かみ</rt></ruby>を<ruby>捨<rt>す</rt></ruby>てます。"
               ],
               "answer": 0,
-              "explanation": "Pria menjelaskan bahwa kertas di mesin fotokopi habis. Wanita harus mengambil kertas di 受付 (resepsionis/meja penerimaan) sebelum menggunakan mesin. Jadi, ia pergi ke 受付 terlebih dahulu.",
+              "explanation": "Pria menjelaskan bahwa kertas di mesin fotokopi habis. Wanita harus mengambil kertas di <ruby>受付<rt>うけつけ</rt></ruby> (resepsionis/meja penerimaan) sebelum menggunakan mesin. Jadi, ia pergi ke <ruby>受付<rt>うけつけ</rt></ruby> terlebih dahulu.",
               "itemType": "task-based-comprehension",
               "listeningPart": 1,
               "responseMode": "printed-options",
@@ -1242,7 +1242,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は、まずどこへ行きますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、まずどこへ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -1262,10 +1262,10 @@
                 }
               ],
               "options": [
-                "銀行",
+                "<ruby>銀行<rt>ぎんこう</rt></ruby>",
                 "スーパー",
-                "郵便局",
-                "学校"
+                "<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>",
+                "<ruby>学校<rt>がっこう</rt></ruby>"
               ],
               "answer": 0,
               "explanation": "Wanita itu ingin pergi ke supermarket, tetapi bank tutup pukul empat. Karena itu, ia akan pergi ke bank terlebih dahulu.",
@@ -1308,7 +1308,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "男の人は、学校のあと、まず何をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>学校<rt>がっこう</rt></ruby>のあと、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -1328,10 +1328,10 @@
                 }
               ],
               "options": [
-                "家へ帰ります",
-                "本を借ります",
-                "先生に宿題を出します",
-                "友達と昼ごはんを食べます"
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>",
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby>借ります<rt>かります</rt></ruby>",
+                "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>出します<rt>だします</rt></ruby>",
+                "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を<ruby>食べます<rt>たべます</rt></ruby>"
               ],
               "answer": 2,
               "explanation": "Wanita itu akan mengumpulkan pekerjaan rumah kepada guru terlebih dahulu, kemudian baru pergi ke perpustakaan.",
@@ -1374,7 +1374,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は、出かける前に何をしますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>出かける<rt>でかける</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -1394,10 +1394,10 @@
                 }
               ],
               "options": [
-                "かさを買います",
-                "かさを持って来ます",
-                "窓を閉めます",
-                "天気を見ます"
+                "かさを<ruby>買います<rt>かいます</rt></ruby>",
+                "かさを<ruby>持って来ます<rt>もってきます</rt></ruby>",
+                "<ruby>窓<rt>まど</rt></ruby>を<ruby>閉めます<rt>しめます</rt></ruby>",
+                "<ruby>天気<rt>てんき</rt></ruby>を<ruby>見ます<rt>みます</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Pria itu setuju membawa payung dan mengatakan akan mengambilnya di dekat pintu masuk sebelum pergi.",
@@ -1440,7 +1440,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "二人は、映画の前に何をしますか。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は、<ruby>映画<rt>えいが</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -1460,13 +1460,13 @@
                 }
               ],
               "options": [
-                "映画を見ます",
-                "駅で切符を買います",
-                "晩ごはんを食べます",
-                "家へ帰ります"
+                "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見ます<rt>みます</rt></ruby>",
+                "<ruby>駅<rt>えき</rt></ruby>で<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>",
+                "<ruby>晩ごはん<rt>ばんごはん</rt></ruby>を<ruby>食べます<rt>たべます</rt></ruby>",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>"
               ],
               "answer": 2,
-              "explanation": "二人は映画を見る前に、駅の近くのレストランで夕食を食べることにしました。",
+              "explanation": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>映画<rt>えいが</rt></ruby>を見る<ruby>前<rt>まえ</rt></ruby>に、<ruby>駅<rt>えき</rt></ruby>の近くのレストランで夕<ruby>食<rt>た</rt></ruby>を<ruby>食べる<rt>たべる</rt></ruby>ことにしました。",
               "spokenQuestion": "二人は、映画の前に何をしますか。",
               "listeningPart": 1,
               "responseMode": "printed-options",
@@ -1528,15 +1528,15 @@
                   "jp": "わかりました。じゃ、土曜日の二時半に映画館の前ですね。"
                 }
               ],
-              "question": "二人は何時に会いますか。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>か。",
               "options": [
-                "午後二時",
-                "午後三時",
-                "午後二時半",
-                "午後三時半"
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>二<rt>に</rt></ruby><ruby>時<rt>じ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>三<rt>さん</rt></ruby><ruby>時<rt>じ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>二<rt>に</rt></ruby><ruby>時<rt>じ</rt></ruby><ruby>半<rt>はん</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>三<rt>さん</rt></ruby><ruby>時<rt>じ</rt></ruby><ruby>半<rt>はん</rt></ruby>"
               ],
               "answer": 2,
-              "explanation": "Film mulai pukul tiga sore, tetapi mereka sepakat bertemu pukul 二時半 (jam 2.30), sebelum film dimulai. Perhatikan perbedaan waktu mulai film dan waktu mereka bertemu.",
+              "explanation": "Film mulai pukul tiga sore, tetapi mereka sepakat bertemu pukul <ruby>二<rt>に</rt></ruby><ruby>時<rt>じ</rt></ruby><ruby>半<rt>はん</rt></ruby> (jam 2.30), sebelum film dimulai. Perhatikan perbedaan waktu mulai film dan waktu mereka bertemu.",
               "itemType": "key-point-comprehension",
               "listeningPart": 2,
               "responseMode": "printed-options",
@@ -1612,15 +1612,15 @@
                   "jp": "今週だけ、水曜日に行きます。"
                 }
               ],
-              "question": "妹さんは今週、何曜日にピアノを習いますか。",
+              "question": "<ruby>妹さん<rt>いもうとさん</rt></ruby>は<ruby>今週<rt>こんしゅう</rt></ruby>、<ruby>何曜日<rt>なんようび</rt></ruby>にピアノを<ruby>習います<rt>ならいます</rt></ruby>か。",
               "options": [
-                "火曜日",
-                "木曜日",
-                "水曜日",
-                "金曜日"
+                "<ruby>火曜日<rt>かようび</rt></ruby>",
+                "<ruby>木曜日<rt>もくようび</rt></ruby>",
+                "<ruby>水曜日<rt>すいようび</rt></ruby>",
+                "<ruby>金曜日<rt>きんようび</rt></ruby>"
               ],
               "answer": 2,
-              "explanation": "Jadwal biasanya adalah Selasa dan Kamis. Namun, khusus minggu ini hari Kamis ada ujian sekolah, sehingga pelajaran piano dipindahkan ke 水曜日 (Rabu). Pertanyaan menanyakan jadwal minggu ini, bukan jadwal biasanya.",
+              "explanation": "Jadwal biasanya adalah Selasa dan Kamis. Namun, khusus minggu ini hari Kamis ada ujian sekolah, sehingga pelajaran piano dipindahkan ke <ruby>水曜日<rt>すいようび</rt></ruby> (Rabu). Pertanyaan menanyakan jadwal minggu ini, bukan jadwal biasanya.",
               "itemType": "key-point-comprehension",
               "listeningPart": 2,
               "responseMode": "printed-options",
@@ -1692,15 +1692,15 @@
                   "jp": "そうですか。いい買い物でしたね。"
                 }
               ],
-              "question": "男の人が買ったシャツはいくらでしたか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>が<ruby>買った<rt>かった</rt></ruby>シャツはいくらでしたか。",
               "options": [
-                "三千円",
-                "千円",
-                "二千円",
-                "四千円"
+                "<ruby>三千円<rt>さんぜんえん</rt></ruby>",
+                "<ruby>千円<rt>せんえん</rt></ruby>",
+                "<ruby>二千円<rt>にせんえん</rt></ruby>",
+                "<ruby>四千円<rt>よんせんえん</rt></ruby>"
               ],
               "answer": 0,
-              "explanation": "Wanita menanyakan harga kemeja dengan いくらでしたか. Pria menjawab 三千円です, berarti harganya 3.000 yen. Harga celana tidak disebutkan sebagai barang yang dibeli.",
+              "explanation": "Wanita menanyakan harga kemeja dengan いくらでしたか. Pria menjawab <ruby>三千円<rt>さんぜんえん</rt></ruby>です, berarti harganya 3.000 yen. Harga celana tidak disebutkan sebagai barang yang dibeli.",
               "itemType": "key-point-comprehension",
               "listeningPart": 2,
               "responseMode": "printed-options",
@@ -1779,15 +1779,15 @@
                   "jp": "はい。図書館の前で待っていてください。終わったら電話します。"
                 }
               ],
-              "question": "男の人は土曜日の午後、まず何をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "友達とテニスをします。",
-                "買い物をします。",
-                "家で勉強します。",
-                "図書館へ本を返しに行きます。"
+                "<ruby>友達<rt>ともだち</rt></ruby>とテニスをします。",
+                "<ruby>買い物<rt>かいもの</rt></ruby>をします。",
+                "<ruby>家<rt>いえ</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+                "<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>本<rt>ほん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>しに<ruby>行きます<rt>いきます</rt></ruby>。"
               ],
               "answer": 3,
-              "explanation": "Pria tersebut mengatakan bahwa pada pagi hari ia bermain tenis. Untuk sore hari, ia ingin pergi ke perpustakaan terlebih dahulu untuk mengembalikan buku pinjaman. Setelah itu, barulah ia akan pergi berbelanja bersama wanita tersebut. Jadi, kegiatan pertama pada Sabtu sore adalah 図書館へ本を返しに行きます (pergi ke perpustakaan untuk mengembalikan buku).",
+              "explanation": "Pria tersebut mengatakan bahwa pada pagi hari ia bermain tenis. Untuk sore hari, ia ingin pergi ke perpustakaan terlebih dahulu untuk mengembalikan buku pinjaman. Setelah itu, barulah ia akan pergi berbelanja bersama wanita tersebut. Jadi, kegiatan pertama pada Sabtu sore adalah <ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>本<rt>ほん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>しに<ruby>行きます<rt>いきます</rt></ruby> (pergi ke perpustakaan untuk mengembalikan buku).",
               "itemType": "key-point-comprehension",
               "listeningPart": 2,
               "responseMode": "printed-options",
@@ -1881,15 +1881,15 @@
                   "jp": "わかりました。スーパーで四時に会いましょう。"
                 }
               ],
-              "question": "女の人はスーパーで何を買いますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>はスーパーで<ruby>何を<rt>なにを</rt></ruby><ruby>買います<rt>かいます</rt></ruby>か。",
               "options": [
-                "肉とパン",
-                "じゃがいもとにんじんと牛乳",
-                "牛乳とパン",
-                "肉とじゃがいも"
+                "<ruby>肉<rt>にく</rt></ruby>とパン",
+                "じゃがいもとにんじんと<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>",
+                "<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>とパン",
+                "<ruby>肉<rt>にく</rt></ruby>とじゃがいも"
               ],
               "answer": 1,
-              "explanation": "Wanita itu akan memasak kari. Ia mengatakan akan membeli じゃがいも (kentang) dan にんじん (wortel). Daging sudah dibeli kemarin, jadi tidak perlu membeli daging lagi. Pria meminta wanita membeli 牛乳 (susu) juga, sedangkan roti akan dibeli oleh pria. Jadi, wanita membeli kentang, wortel, dan susu.",
+              "explanation": "Wanita itu akan memasak kari. Ia mengatakan akan membeli じゃがいも (kentang) dan にんじん (wortel). Daging sudah dibeli kemarin, jadi tidak perlu membeli daging lagi. Pria meminta wanita membeli <ruby>牛乳<rt>ぎゅうにゅう</rt></ruby> (susu) juga, sedangkan roti akan dibeli oleh pria. Jadi, wanita membeli kentang, wortel, dan susu.",
               "itemType": "key-point-comprehension",
               "listeningPart": 2,
               "responseMode": "printed-options",
@@ -1983,15 +1983,15 @@
                   "jp": "二時半に出ます。先に先生に本を返してから、図書館へ行きます。"
                 }
               ],
-              "question": "男の人は図書館へ行く前に何をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行く<rt>いく</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "友達と昼ごはんを食べます。",
-                "教室で日本語を勉強します。",
-                "家へ帰ります。",
-                "先生に本を返します。"
+                "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を<ruby>食べます<rt>たべます</rt></ruby>。",
+                "<ruby>教室<rt>きょうしつ</rt></ruby>で<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
+                "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>を<ruby>返します<rt>かえします</rt></ruby>。"
               ],
               "answer": 3,
-              "explanation": "Pria itu akan bertemu temannya di perpustakaan pukul tiga. Namun, sebelum ke perpustakaan, ia harus mengembalikan buku kepada guru. Ia bahkan menjelaskan bahwa ia akan meninggalkan kelas pukul setengah tiga, mengembalikan buku, lalu pergi ke perpustakaan. Jadi, kegiatan yang dilakukan terlebih dahulu adalah 先生に本を返します (mengembalikan buku kepada guru).",
+              "explanation": "Pria itu akan bertemu temannya di perpustakaan pukul tiga. Namun, sebelum ke perpustakaan, ia harus mengembalikan buku kepada guru. Ia bahkan menjelaskan bahwa ia akan meninggalkan kelas pukul setengah tiga, mengembalikan buku, lalu pergi ke perpustakaan. Jadi, kegiatan yang dilakukan terlebih dahulu adalah <ruby>先生<rt>せんせい</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>を<ruby>返します<rt>かえします</rt></ruby> (mengembalikan buku kepada guru).",
               "itemType": "key-point-comprehension",
               "listeningPart": 2,
               "responseMode": "printed-options",
@@ -2051,7 +2051,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -2112,7 +2112,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -2168,7 +2168,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -2224,7 +2224,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -2280,7 +2280,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -2342,14 +2342,14 @@
                   "jp": "毎晩、何時に寝ますか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
                 "3"
               ],
               "answer": 2,
-              "explanation": "Pertanyaan 毎晩、何時に寝ますか berarti “Setiap malam, pukul berapa kamu tidur?” Respons yang tepat harus menyebutkan waktu, yaitu 十一時に寝ます (saya tidur pukul sebelas).",
+              "explanation": "Pertanyaan 毎<ruby>晩<rt>ばん</rt></ruby>、<ruby>何時<rt>なんじ</rt></ruby>に寝ますか berarti “Setiap malam, pukul berapa kamu tidur?” Respons yang tepat harus menyebutkan waktu, yaitu <ruby>十<rt>じゅう</rt></ruby><ruby>一<rt>いち</rt></ruby><ruby>時<rt>じ</rt></ruby>に寝ます (saya tidur pukul sebelas).",
               "itemType": "quick-response",
               "listeningPart": 4,
               "responseMode": "audio-only-options",
@@ -2394,14 +2394,14 @@
                   "jp": "すみません。この漢字は何と読みますか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
                 "3"
               ],
               "answer": 1,
-              "explanation": "Audio menanyakan cara membaca kanji yang ditampilkan pada soal, yaitu 山. Bacaan yang benar adalah やま. Pilihan lainnya tidak sesuai: あした berarti besok, 三つ berarti tiga benda, dan 大きい berarti besar.",
+              "explanation": "Audio menanyakan cara membaca kanji yang ditampilkan pada soal, yaitu 山. Bacaan yang benar adalah やま. Pilihan lainnya tidak sesuai: あした berarti besok, <ruby>三<rt>さん</rt></ruby>つ berarti tiga benda, dan 大きい berarti besar.",
               "itemType": "quick-response",
               "listeningPart": 4,
               "responseMode": "audio-only-options",
@@ -2441,14 +2441,14 @@
                   "jp": "いっしょに昼ごはんを食べませんか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
                 "3"
               ],
               "answer": 0,
-              "explanation": "いっしょに昼ごはんを食べませんか adalah ajakan untuk makan siang bersama. Respons positif yang alami adalah ええ、食べましょう (ya, ayo makan).",
+              "explanation": "いっしょに<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べませんか adalah ajakan untuk makan siang bersama. Respons positif yang alami adalah ええ、<ruby>食<rt>た</rt></ruby>べましょう (ya, ayo makan).",
               "itemType": "quick-response",
               "listeningPart": 4,
               "responseMode": "audio-only-options",
@@ -2482,7 +2482,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -2529,7 +2529,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -2576,7 +2576,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -2589,7 +2589,7 @@
                 "3"
               ],
               "answer": 1,
-              "explanation": "Kalimat tersebut adalah ajakan. Respons positif yang alami adalah ええ、行きましょう.",
+              "explanation": "Kalimat tersebut adalah ajakan. Respons positif yang alami adalah ええ、<ruby>行<rt>こう</rt></ruby>きましょう.",
               "listeningPart": 4,
               "responseMode": "audio-only-options",
               "spokenOptions": [
@@ -3882,7 +3882,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は、銀行のあと、どこへ行きますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>銀行<rt>ぎんこう</rt></ruby>のあと、どこへ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -3903,9 +3903,9 @@
               ],
               "options": [
                 "スーパー",
-                "学校",
-                "図書館",
-                "病院"
+                "<ruby>学校<rt>がっこう</rt></ruby>",
+                "<ruby>図書館<rt>としょかん</rt></ruby>",
+                "<ruby>病院<rt>びょういん</rt></ruby>"
               ],
               "answer": 0,
               "explanation": "Wanita pergi ke bank terlebih dahulu, kemudian ke supermarket. Pertanyaan menanyakan tempat setelah bank.",
@@ -3948,7 +3948,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "男の人は、家を出る前に何をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -3968,10 +3968,10 @@
                 }
               ],
               "options": [
-                "電気を買います",
-                "部屋をもう一度見ます",
-                "友達に電話します",
-                "駅へ行きます"
+                "<ruby>電気<rt>でんき</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>",
+                "<ruby>部屋<rt>へや</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby><ruby>見ます<rt>みます</rt></ruby>",
+                "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>します",
+                "<ruby>駅<rt>えき</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Pria itu belum yakin sudah mematikan lampu, jadi ia akan memeriksa kamar sekali lagi sebelum keluar.",
@@ -4014,7 +4014,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は、図書館へ行く前に何をしますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行く<rt>いく</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4034,10 +4034,10 @@
                 }
               ],
               "options": [
-                "本を買います",
-                "一階でコピーを取ります",
-                "先生に会います",
-                "家へ帰ります"
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>",
+                "<ruby>一階<rt>いっかい</rt></ruby>でコピーを取ります",
+                "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Wanita ingin membuat salinan sebelum mengembalikan buku, jadi ia pergi ke mesin fotokopi di lantai satu terlebih dahulu.",
@@ -4080,7 +4080,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "二人は、駅に着いてからまず何をしますか。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>に着いてからまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -4100,10 +4100,10 @@
                 }
               ],
               "options": [
-                "ホームで友達を待ちます",
-                "切符を買います",
-                "駅の外へ出ます",
-                "電車を降ります"
+                "<ruby>ホーム<rt>ホーム</rt></ruby>で<ruby>友達<rt>ともだち</rt></ruby>を<ruby>待ちます<rt>まちます</rt></ruby>",
+                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>",
+                "<ruby>駅<rt>えき</rt></ruby>の外へ<ruby>出ます<rt>でます</rt></ruby>",
+                "<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>降ります<rt>おります</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Mereka belum membeli tiket, jadi tindakan pertama setelah tiba di stasiun adalah membeli tiket.",
@@ -4322,7 +4322,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "question": "バスは何時に出ますか。",
+              "question": "バスは<ruby>何時<rt>なんじ</rt></ruby>に<ruby>出ます<rt>でます</rt></ruby>か。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -4338,10 +4338,10 @@
                 }
               ],
               "options": [
-                "九時五十分",
-                "九時五十五分",
-                "十時",
-                "十時五分"
+                "<ruby>九時五十分<rt>くじごじゅっぷん</rt></ruby>",
+                "<ruby>九時五十五分<rt>くじごじゅうごふん</rt></ruby>",
+                "<ruby>十<rt>じゅう</rt></ruby><ruby>時<rt>じ</rt></ruby>",
+                "<ruby>十時五分<rt>じゅうじごふん</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Jadwal awal pukul sepuluh, tetapi hari ini bus berangkat lima menit lebih awal, yaitu pukul 9.55.",
@@ -4379,7 +4379,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "question": "男の人は、何曜日に休みますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>何曜日<rt>なんようび</rt></ruby>に休みますか。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -4395,10 +4395,10 @@
                 }
               ],
               "options": [
-                "月曜日",
-                "火曜日",
-                "水曜日",
-                "木曜日"
+                "<ruby>月曜日<rt>げつようび</rt></ruby>",
+                "<ruby>火曜日<rt>かようび</rt></ruby>",
+                "<ruby>水曜日<rt>すいようび</rt></ruby>",
+                "<ruby>木曜日<rt>もくようび</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Biasanya ia libur Senin, tetapi minggu ini bekerja pada hari itu sehingga liburnya dipindah ke Selasa.",
@@ -4436,7 +4436,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "question": "女の人は、どの部屋に住んでいますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、どの<ruby>部屋<rt>へや</rt></ruby>に住んでいますか。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4452,10 +4452,10 @@
                 }
               ],
               "options": [
-                "二〇一号室",
-                "三〇一号室",
-                "三〇二号室",
-                "四〇二号室"
+                "<ruby>二〇一号室<rt>にまるいちごうしつ</rt></ruby>",
+                "<ruby>三〇一号室<rt>さんまるいちごうしつ</rt></ruby>",
+                "<ruby>三〇二号室<rt>さんまるにごうしつ</rt></ruby>",
+                "<ruby>四〇二号室<rt>よんまるにごうしつ</rt></ruby>"
               ],
               "answer": 2,
               "explanation": "Wanita menyebutkan lantai tiga dan nomor kamar 302.",
@@ -4500,7 +4500,7 @@
                   "jp": "友達の家に着きました。友達のお母さんが出てきました。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4561,7 +4561,7 @@
                   "jp": "先生に、もう一度ゆっくり話してほしいです。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4617,7 +4617,7 @@
                   "jp": "友達がプレゼントをくれました。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4666,7 +4666,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -4679,7 +4679,7 @@
                 "3"
               ],
               "answer": 0,
-              "explanation": "Situasinya adalah pesta ulang tahun teman. Ucapan yang tepat adalah お誕生日おめでとう.",
+              "explanation": "Situasinya adalah pesta ulang tahun teman. Ucapan yang tepat adalah お誕<ruby>生<rt>せい</rt></ruby><ruby>日<rt>にち</rt></ruby>おめでとう.",
               "illustration": {
                 "description": "Seorang anak datang ke pesta ulang tahun dan menyapa temannya di dekat meja kue.",
                 "asset": "/images/jlpt/n5/set2-v04.svg"
@@ -4722,7 +4722,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4785,7 +4785,7 @@
                   "jp": "すみません、トイレはどこですか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -4837,7 +4837,7 @@
                   "jp": "もう昼ごはんを食べましたか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -4884,7 +4884,7 @@
                   "jp": "あした、いっしょに図書館へ行きませんか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -4924,7 +4924,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4971,7 +4971,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -5018,7 +5018,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -6438,7 +6438,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は、会議が始まる前にまず何をしますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>始まる<rt>はじまる</rt></ruby><ruby>前<rt>まえ</rt></ruby>にまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -6458,10 +6458,10 @@
                 }
               ],
               "options": [
-                "資料を印刷します",
-                "部長に資料を確認してもらいます",
-                "会議室を予約します",
-                "参加者に電話します"
+                "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>印刷します<rt>いんさつします</rt></ruby>",
+                "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>資料<rt>しりょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してもらいます",
+                "<ruby>会議室<rt>かいぎしつ</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>します",
+                "<ruby>参加者<rt>さんかしゃ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>します"
               ],
               "answer": 1,
               "explanation": "Pria itu diminta meminta kepala bagian memeriksa dokumen sebelum mencetaknya. Tindakan pertama adalah pergi meminta pemeriksaan.",
@@ -6504,7 +6504,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "男の人は、駅に着いたらまず何をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>に<ruby>着いたら<rt>ついたら</rt></ruby>まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -6525,9 +6525,9 @@
               ],
               "options": [
                 "ホテルにチェックインします",
-                "昼ごはんを食べます",
-                "荷物をロッカーに入れます",
-                "切符を買います"
+                "<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を<ruby>食べます<rt>たべます</rt></ruby>",
+                "<ruby>荷物<rt>にもつ</rt></ruby>をロッカーに入れます",
+                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>"
               ],
               "answer": 2,
               "explanation": "Check-in belum dibuka, jadi mereka akan menitipkan koper di loker terlebih dahulu.",
@@ -7016,7 +7016,7 @@
                   "jp": "友達の家に招待されました。玄関で友達のお母さんに会いました。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -7077,7 +7077,7 @@
                   "jp": "レストランで、店員が水を持って来てくれました。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -7133,7 +7133,7 @@
                   "jp": "友達が新しい服を買いました。とても似合っていると思います。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -7189,7 +7189,7 @@
                   "jp": "友達が駅まで車で送ってくれました。車を降りるとき、。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -7245,7 +7245,7 @@
                   "jp": "会社で、初めて会う人を紹介されました。最初に。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -7301,7 +7301,7 @@
                   "jp": "すみません、この近くに郵便局はありますか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -7353,7 +7353,7 @@
                   "jp": "この荷物、少し重いですね。持ちましょうか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -7400,7 +7400,7 @@
                   "jp": "明日の会議に出られなくなりました。田中さんに伝えてもらえますか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -7447,7 +7447,7 @@
                   "jp": "このシャツ、少し大きいですね。もう少し小さいものはありますか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -7494,7 +7494,7 @@
                   "jp": "すみません、ここに車を止めてもいいですか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -7541,7 +7541,7 @@
                   "jp": "週末、よかったら一緒に映画を見に行きませんか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -7588,7 +7588,7 @@
                   "jp": "この漢字の読み方を教えていただけませんか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -7635,7 +7635,7 @@
                   "jp": "もう昼ごはんを食べましたか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -8999,7 +8999,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "女の人は、出発する前に何を確認しますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>出発<rt>しゅっぱつ</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby><ruby>確認します<rt>かくにんします</rt></ruby>か。",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9019,10 +9019,10 @@
                 }
               ],
               "options": [
-                "ホテルの住所",
-                "電車の時間",
-                "昼ごはんの値段",
-                "友達の電話番号"
+                "ホテルの<ruby>住所<rt>じゅうしょ</rt></ruby>",
+                "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>",
+                "<ruby>昼ごはん<rt>ひるごはん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>",
+                "<ruby>友達<rt>ともだち</rt></ruby>の<ruby>電話番号<rt>でんわばんごう</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Wanita ingin memastikan jadwal kereta sebelum berangkat agar tidak terlambat.",
@@ -9065,7 +9065,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "男の人は、レポートを出す前に何をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、レポートを<ruby>出す<rt>だす</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9085,10 +9085,10 @@
                 }
               ],
               "options": [
-                "先生に電話します",
-                "名前とクラスを確認します",
-                "レポートを書き直します",
-                "友達に見せます"
+                "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>します",
+                "<ruby>名前<rt>なまえ</rt></ruby>とクラスを<ruby>確認します<rt>かくにんします</rt></ruby>",
+                "レポートを<ruby>書<rt>しょ</rt></ruby>き直します",
+                "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>見せます<rt>みせます</rt></ruby>"
               ],
               "answer": 1,
               "explanation": "Pria itu akan memeriksa dan melengkapi nama serta kelas pada laporan sebelum mengumpulkannya.",
@@ -9515,7 +9515,7 @@
                   "jp": "友達が引っ越しを手伝ってくれました。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9576,7 +9576,7 @@
                   "jp": "店で買った商品に問題があり、店員に交換をお願いしたいです。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9632,7 +9632,7 @@
                   "jp": "友達の家に招待されて、帰る時間になりました。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9688,7 +9688,7 @@
                   "jp": "会議で自分の意見を言う前に、相手に話してもいいか聞きたいです。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9744,7 +9744,7 @@
                   "jp": "会社で、同僚が仕事を手伝ってくれました。"
                 }
               ],
-              "question": "この人は何と言いますか。",
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と言います<rt>なんといいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9800,7 +9800,7 @@
                   "jp": "この書類、今日中に出さなければなりませんか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -9852,7 +9852,7 @@
                   "jp": "駅までどうやって行けばいいですか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -9899,7 +9899,7 @@
                   "jp": "すみません、もう少しゆっくり話していただけませんか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -9946,7 +9946,7 @@
                   "jp": "週末、何か予定がありますか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -9993,7 +9993,7 @@
                   "jp": "すみません、このバスは駅へ行きますか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -10040,7 +10040,7 @@
                   "jp": "明日のパーティーに来られますか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -10087,7 +10087,7 @@
                   "jp": "この書類をいつまでに出せばいいですか。"
                 }
               ],
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "1",
                 "2",
@@ -10127,7 +10127,7 @@
             },
             {
               "itemType": "quick-response",
-              "question": "いちばんいい答えを選んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "dialogue": [
                 {
                   "speaker": "female",
