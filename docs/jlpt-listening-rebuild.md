@@ -31,7 +31,7 @@ Run from the repository root. Start the local Qwen TTS API server at `http://127
 
 ```powershell
 $python = "D:\Qwen3-TTS\.venv\Scripts\python.exe"
-& $python -X utf8 -u ".\scripts\audio\build_manifest.py"
+& $python -X utf8 -u ".\scripts\audio\build_manifest.py" --output ".\audio-production-logs\jlpt-listening-manifest.json"
 if ($LASTEXITCODE -ne 0) { throw "Manifest build failed." }
 ```
 
@@ -39,7 +39,7 @@ if ($LASTEXITCODE -ne 0) { throw "Manifest build failed." }
 
 ```powershell
 & $python -X utf8 -u ".\scripts\audio\generate_audio_qwen_conversation_qc_v2.py" `
-  --manifest ".\audio-manifest.json" `
+  --manifest ".\audio-production-logs\jlpt-listening-manifest.json" `
   --config ".\scripts\audio\voice-presets-qwen-jlpt-listening.json" `
   --state ".\audio-production-logs\audio-state-jlpt-listening.json" `
   --report ".\audio-production-logs\audio-report-jlpt-listening.json" `
@@ -56,7 +56,7 @@ Run the same command again with `--execute` added. The generator resumes from it
 
 ```powershell
 & $python -X utf8 -u ".\scripts\audio\generate_audio_qwen_conversation_qc_v2.py" `
-  --manifest ".\audio-manifest.json" `
+  --manifest ".\audio-production-logs\jlpt-listening-manifest.json" `
   --config ".\scripts\audio\voice-presets-qwen-jlpt-listening.json" `
   --state ".\audio-production-logs\audio-state-jlpt-listening.json" `
   --report ".\audio-production-logs\audio-report-jlpt-listening.json" `
