@@ -122,6 +122,10 @@ def validate_question(
             if not str(segment.get("voice_role") or "").strip():
                 fail(errors, f"{label}: audioScript segment {segment_index} has no voice_role")
 
+    first_pause = int(script[0].get("pause_after_ms", 0) or 0) if script else 0
+    if item_type == "key-point-comprehension" and first_pause < 5000:
+        fail(errors, f"{label}: key-point comprehension needs at least 5000 ms after the spoken question for option reading")
+
     stimulus = str(question.get("stimulusImage") or "").strip()
     audio_options_only = question.get("audioOptionsOnly") is True
 
@@ -141,6 +145,8 @@ def validate_question(
         if len(script) != 4:
             fail(errors, f"{label}: verbal-expressions needs a situation/question prompt plus exactly 3 spoken choices")
         else:
+            if first_pause < 1500:
+                fail(errors, f"{label}: verbal-expressions needs at least 1500 ms after the situation prompt")
             prompt_text = str(script[0].get("text") or "")
             if "何と言いますか" not in prompt_text:
                 fail(errors, f"{label}: verbal-expressions audio must include the spoken question 何と言いますか")
@@ -157,6 +163,8 @@ def validate_question(
             fail(errors, f"{label}: quick-response must use audio-only answer choices")
         if len(script) != 4:
             fail(errors, f"{label}: quick-response needs a prompt plus exactly 3 spoken choices")
+        elif first_pause < 1000:
+            fail(errors, f"{label}: quick-response needs at least 1000 ms after the prompt")
         elif not all(
             marker in str(script[index + 1].get("text") or "")
             for index, marker in enumerate(NARRATOR_CHOICES)
