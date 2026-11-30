@@ -6808,7 +6808,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Petugas meminta pasien menunggu. Respons yang wajar adalah menyetujui dan mengatakan bahwa ia mengerti.",
               "itemType": "verbal-expressions",
               "stimulusImage": "/images/jlpt/listening/n4/set1/p3-02.svg",
@@ -6824,13 +6824,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 はい、わかりました。",
+                  "text": "一番。 どうぞお入りください。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 どうぞお入りください。",
+                  "text": "二番。 はい、わかりました。",
                   "pause_after_ms": 700
                 },
                 {
@@ -6851,7 +6851,7 @@
                 "2",
                 "3"
               ],
-              "answer": 1,
+              "answer": 2,
               "explanation": "Setelah pelayan membawakan pesanan, pelanggan dapat mengucapkan terima kasih.",
               "itemType": "verbal-expressions",
               "stimulusImage": "/images/jlpt/listening/n4/set1/p3-03.svg",
@@ -6873,13 +6873,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 ありがとうございます。",
+                  "text": "二番。 お会計をお願いします。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 お会計をお願いします。",
+                  "text": "三番。 ありがとうございます。",
                   "pause_after_ms": 900
                 }
               ],
@@ -9135,7 +9135,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Ia meminta pegawai toko menukar barang yang bermasalah.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-02.svg",
               "stimulusImageAlt": "Di toko, orang yang ditunjuk meminta barang yang dibeli ditukar.",
@@ -9150,13 +9150,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 これを交換していただけますか。",
+                  "text": "一番。 これを見せていただけますか。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 これを見せていただけますか。",
+                  "text": "二番。 これを交換していただけますか。",
                   "pause_after_ms": 700
                 },
                 {
@@ -9178,7 +9178,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 2,
               "explanation": "Saat berpamitan setelah dijamu di rumah teman, ia mengucapkan terima kasih atas hari tersebut.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-03.svg",
               "stimulusImageAlt": "Di depan rumah teman, orang yang ditunjuk berpamitan untuk pulang.",
@@ -9193,19 +9193,19 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 今日はありがとうございました。",
+                  "text": "一番。 おじゃまします。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 おじゃまします。",
+                  "text": "二番。 お待たせしました。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "三番。 お待たせしました。",
+                  "text": "三番。 今日はありがとうございました。",
                   "pause_after_ms": 900
                 }
               ],
@@ -9264,7 +9264,7 @@
                 "2",
                 "3"
               ],
-              "answer": 0,
+              "answer": 1,
               "explanation": "Setelah selesai makan di restoran, ia meminta tagihan dengan sopan.",
               "stimulusImage": "/images/jlpt/listening/n4/set2/p3-05.svg",
               "stimulusImageAlt": "Di restoran, orang yang ditunjuk ingin meminta tagihan.",
@@ -9279,13 +9279,13 @@
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "一番。 お会計をお願いします。",
+                  "text": "一番。 お先に失礼します。",
                   "pause_after_ms": 700
                 },
                 {
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
-                  "text": "二番。 お先に失礼します。",
+                  "text": "二番。 お会計をお願いします。",
                   "pause_after_ms": 700
                 },
                 {
