@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-label="Ilustrasi percakapan JLPT">
+<rect width="960" height="640" fill="#fff"/>
+<style>
+.stroke{fill:none;stroke:#242424;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.fill{fill:#fff;stroke:#242424;stroke-width:7;stroke-linejoin:round}
+.dark{fill:#242424}
+.soft{fill:#dedbd4;stroke:#242424;stroke-width:6;stroke-linejoin:round}
+</style>
+<path class="stroke" d="M 100 245 L 480 70 L 860 245 V 490 H 100 Z M 410 490 V 325 H 555 V 490"/><rect class="soft" x="165" y="305" width="150" height="110"/><path class="stroke" d="M 200 305 v 110 M 280 305 v 110"/>
+<path class="stroke" d="M 40 520 H 920"/>
+<g>
+    <circle class="fill" cx="690" cy="205" r="42"/>
+    <path class="stroke" d="M 672 200 q 18 -16 36 0"/>
+    <circle class="dark" cx="675" cy="207" r="4"/>
+    <circle class="dark" cx="705" cy="207" r="4"/>
+    <path class="stroke" d="M 678 225 q 12 10 24 0"/>
+    <path d="M 642 253 Q 690 237 738 253 L 745 430 L 635 430 Z" fill="#e3e0d8" stroke="#242424" stroke-width="7"/>
+    <path class="stroke" d="M 685 300 L 618 350 M 695 300 L 760 330 L 790 280 M 665 430 L 648 545 L 625 600 M 715 430 L 732 545 L 755 600"/>
+    <path class="stroke" d="M 600 605 L 650 605 M 730 605 L 780 605"/>
+  </g><g>
+    <circle class="fill" cx="270" cy="205" r="42"/>
+    <path class="stroke" d="M 252 200 q 18 -16 36 0"/>
+    <circle class="dark" cx="255" cy="207" r="4"/>
+    <circle class="dark" cx="285" cy="207" r="4"/>
+    <path class="stroke" d="M 258 225 q 12 10 24 0"/>
+    <path d="M 222 253 Q 270 237 318 253 L 325 430 L 215 430 Z" fill="#cfcfc8" stroke="#242424" stroke-width="7"/>
+    <path class="stroke" d="M 265 300 L 198 350 M 275 300 L 345 350 M 245 430 L 228 545 L 205 600 M 295 430 L 312 545 L 335 600"/>
+    <path class="stroke" d="M 180 605 L 230 605 M 310 605 L 360 605"/>
+  </g>
+<path class="stroke" d="M 760 340 q 35 -25 70 0 v 60 h -70 z M 773 320 v -28 M 816 320 v -28"/>
+<path d="M 690 28 L 690 115" fill="none" stroke="#242424" stroke-width="9" stroke-linecap="round"/><path d="M 668 92 L 690 123 L 712 92" fill="none" stroke="#242424" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
