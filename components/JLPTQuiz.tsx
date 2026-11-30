@@ -1155,6 +1155,7 @@ export default function JLPTQuiz({
                   const showReadingHint = canShowAutomaticReadingHint(section.id, question.question);
                   const userAnswer =
                     userAnswers[section.id]?.[index];
+                  const reviewOptions = question.spokenOptions || question.options;
 
                   const isCorrect =
                     userAnswer === question.answer;
@@ -1209,6 +1210,54 @@ export default function JLPTQuiz({
                             romajiClassName="mt-1 text-xs italic text-[#A9A398]"
                           />
 
+                          {section.id === "listening" && question.dialogue && question.dialogue.length > 0 && (
+                            <div className="mb-4 rounded-lg border border-[#33312E] bg-[#121110]/50 p-3">
+                              <p className="mb-2 text-xs font-bold text-[#B8860B">
+                                TRANSKRIP AUDIO
+                              </p>
+                              <div className="space-y-2">
+                                {question.dialogue.map((line, lineIndex) => (
+                                  <p key={lineIndex} className="text-sm leading-relaxed text-[#D8D2C7]">
+                                    <span className="mr-2 font-bold text-[#D9AD42]">
+                                      {line.speaker === "male" || line.speaker === "man" || line.speaker === "Pria"
+                                        ? "Pria:"
+                                        : line.speaker === "female" || line.speaker === "woman" || line.speaker === "Wanita"
+                                          ? "Wanita:"
+                                          : String(line.speaker) + ":"}
+                                    </span>
+                                    <JapaneseReading showKana={false} showRomaji={false}
+                                      html={line.jp}
+                                      allowIndexFallback
+                                      contentClassName="inline font-mincho text-sm [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                                      kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]"
+                                      romajiClassName="mt-1 text-[10px] italic text-[#A9A398]"
+                                    />
+                                  </p>
+                                ))}
+                              </div>
+                              {question.spokenOptions && (
+                                <div className="mt-3 border-t border-[#33312E] pt-3">
+                                  <p className="mb-2 text-[11px] font-bold text-[#A3A099]">
+                                    PILIHAN YANG DIBACAKAN
+                                  </p>
+                                  <div className="space-y-1">
+                                    {reviewOptions.map((option, optionIndex) => (
+                                      <p key={optionIndex} className={optionIndex === question.answer ? "text-sm leading-relaxed font-bold text-green-400" : "text-sm leading-relaxed text-[#D8D2C7]"}>
+                                        <span className="mr-2 font-bold text-[#D9AD42]">{optionIndex + 1}.</span>
+                                        <JapaneseReading showKana={false} showRomaji={false}
+                                          html={option}
+                                          allowIndexFallback
+                                          contentClassName="inline font-mincho text-sm [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                                          kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]"
+                                          romajiClassName="mt-1 text-[10px] italic text-[#A9A398]"
+                                        />
+                                      </p>
+                                    ))}
+                                  </div>
+                                </div>
+                              )}
+                            </div>
+                          )}
                           <div className="space-y-1 text-sm mb-4">
                             <p className="text-[#A3A099]">
                               Jawaban kamu:{" "}
@@ -1218,9 +1267,9 @@ export default function JLPTQuiz({
                                 <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-md bg-[#B8860B]/15 px-1.5 text-xs font-bold text-[#D9AD42]">
                                   {userAnswer + 1}
                                 </span>
-                                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={question.options[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
+                                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
                               </span>
-                            ) : <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={question.options[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />}
+                            ) : <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />}
                               </span>
                             </p>
 
@@ -1231,7 +1280,7 @@ export default function JLPTQuiz({
                                   {question.type === "sentence-composition" && (
                                     <span className="mr-2 text-xs">Nomor {question.answer + 1}:</span>
                                   )}
-                                  <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={question.options[question.answer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
+                                  <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[question.answer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
                                 </span>
                               </p>
                             )}
