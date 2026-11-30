@@ -2776,6 +2776,1783 @@
             }
           ]
         }
+      },
+      {
+        "id": "n5-set-3",
+        "title": "Latihan JLPT N5 – Set Latihan 3 (Format Resmi)",
+        "sections": {
+          "vocab": [
+            {
+              "question": "<u>来月</u>、日本へ 行きます。",
+              "options": [
+                "らいがつ",
+                "らいつき",
+                "こんげつ",
+                "らいげつ"
+              ],
+              "answer": 3,
+              "explanation": "来月 dibaca らいげつ (bulan depan). こんげつ adalah 今月 (bulan ini).",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "この ノートは <u>三百円</u>です。",
+              "options": [
+                "さんびゃくえん",
+                "さんひゃくえん",
+                "さんぴゃくえん",
+                "さんびゃくげん"
+              ],
+              "answer": 0,
+              "explanation": "三百 dibaca さんびゃく (bunyi berubah setelah 三). 円 dibaca えん.",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>魚</u>を 買いました。",
+              "options": [
+                "さがな",
+                "さかな",
+                "さかに",
+                "さっかな"
+              ],
+              "answer": 1,
+              "explanation": "魚 dibaca さかな, artinya ikan.",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "兄は <u>病院</u>で 働いて います。",
+              "options": [
+                "びよういん",
+                "ひょういん",
+                "びょういん",
+                "びょいん"
+              ],
+              "answer": 2,
+              "explanation": "病院 dibaca びょういん (rumah sakit). Perhatikan ょ kecil dan う panjang.",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>電話</u>を かけます。",
+              "options": [
+                "てんわ",
+                "でんば",
+                "でんは",
+                "でんわ"
+              ],
+              "answer": 3,
+              "explanation": "電話 dibaca でんわ, artinya telepon.",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>外国</u>から 友達が 来ました。",
+              "options": [
+                "がいごく",
+                "げいこく",
+                "がいこく",
+                "かいこく"
+              ],
+              "answer": 2,
+              "explanation": "外国 dibaca がいこく, artinya luar negeri.",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>午前</u>九時に 会いましょう。",
+              "options": [
+                "ごぜん",
+                "ごせん",
+                "こぜん",
+                "ごうぜん"
+              ],
+              "answer": 0,
+              "explanation": "午前 dibaca ごぜん, artinya pagi (sebelum tengah hari).",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "あしたは 会社が <u>休み</u>です。",
+              "options": [
+                "やずみ",
+                "ゆすみ",
+                "やすみ",
+                "よすみ"
+              ],
+              "answer": 2,
+              "explanation": "休み dibaca やすみ, artinya libur.",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "これは <u>新しい</u> 車です。",
+              "options": [
+                "あたらしい",
+                "あらたしい",
+                "あだらしい",
+                "あたらじい"
+              ],
+              "answer": 0,
+              "explanation": "新しい dibaca あたらしい, artinya baru. Urutan huruf sering tertukar (あらたしい salah).",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>大学</u>で 日本語を 勉強して います。",
+              "options": [
+                "だいがく",
+                "たいがく",
+                "だいかく",
+                "だいごく"
+              ],
+              "answer": 0,
+              "explanation": "大学 dibaca だいがく, artinya universitas.",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>八日</u>に 会いましょう。",
+              "options": [
+                "はつか",
+                "ようか",
+                "やっか",
+                "ようにち"
+              ],
+              "answer": 1,
+              "explanation": "八日 (tanggal 8) dibaca ようか. はつか adalah 二十日 (tanggal 20).",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>銀行</u>は あの ビルの 中に あります。",
+              "options": [
+                "ぎんごう",
+                "きんこう",
+                "きんごう",
+                "ぎんこう"
+              ],
+              "answer": 3,
+              "explanation": "銀行 dibaca ぎんこう, artinya bank.",
+              "itemType": "kanji-reading",
+              "mondai": "問題1",
+              "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>みせ</u>で かさを 買いました。",
+              "options": [
+                "庭",
+                "店",
+                "席",
+                "度"
+              ],
+              "answer": 1,
+              "explanation": "みせ (toko) ditulis 店. 庭 dibaca にわ (halaman).",
+              "itemType": "orthography",
+              "mondai": "問題2",
+              "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>おんがく</u>を 聞きます。",
+              "options": [
+                "音薬",
+                "昔楽",
+                "音学",
+                "音楽"
+              ],
+              "answer": 3,
+              "explanation": "おんがく ditulis 音楽 (musik). Hati-hati dengan kanji yang bentuknya mirip.",
+              "itemType": "orthography",
+              "mondai": "問題2",
+              "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>ちち</u>は 会社員です。",
+              "options": [
+                "交",
+                "文",
+                "父",
+                "母"
+              ],
+              "answer": 2,
+              "explanation": "ちち ditulis 父 (ayah). 母 dibaca はは (ibu).",
+              "itemType": "orthography",
+              "mondai": "問題2",
+              "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>あめ</u>が ふって います。",
+              "options": [
+                "雪",
+                "雲",
+                "雨",
+                "雷"
+              ],
+              "answer": 2,
+              "explanation": "あめ ditulis 雨 (hujan). 雪 dibaca ゆき (salju).",
+              "itemType": "orthography",
+              "mondai": "問題2",
+              "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>しろい</u> シャツを 着ます。",
+              "options": [
+                "百い",
+                "自い",
+                "台い",
+                "白い"
+              ],
+              "answer": 3,
+              "explanation": "しろい ditulis 白い (putih). 百 dan 自 bentuknya mirip tetapi artinya berbeda.",
+              "itemType": "orthography",
+              "mondai": "問題2",
+              "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>はやく</u> 起きました。",
+              "options": [
+                "草く",
+                "早く",
+                "平く",
+                "年く"
+              ],
+              "answer": 1,
+              "explanation": "はやく ditulis 早く (cepat/awal). 草 dibaca くさ (rumput).",
+              "itemType": "orthography",
+              "mondai": "問題2",
+              "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>やま</u>が 見えます。",
+              "options": [
+                "川",
+                "山",
+                "田",
+                "出"
+              ],
+              "answer": 1,
+              "explanation": "やま ditulis 山 (gunung). 川 dibaca かわ (sungai).",
+              "itemType": "orthography",
+              "mondai": "問題2",
+              "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>ことし</u>の 夏は 暑かったです。",
+              "options": [
+                "今午",
+                "令年",
+                "今年",
+                "今手"
+              ],
+              "answer": 2,
+              "explanation": "ことし ditulis 今年 (tahun ini).",
+              "itemType": "orthography",
+              "mondai": "問題2",
+              "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "へやが くらいですから、でんきを （　）。",
+              "options": [
+                "つけます",
+                "けします",
+                "あけます",
+                "あびます"
+              ],
+              "answer": 0,
+              "explanation": "でんきを つけます = menyalakan lampu. けします berarti mematikan, jadi artinya berlawanan.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "この かばんは おもいですから、わたしが （　）。",
+              "options": [
+                "もらいます",
+                "もちます",
+                "ならいます",
+                "おぼえます"
+              ],
+              "answer": 1,
+              "explanation": "Karena tasnya berat, 「わたしが もちます」 (saya yang bawa) paling tepat.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "この ナイフは （　）ですから、気を つけて ください。",
+              "options": [
+                "あたたかい",
+                "うれしい",
+                "あぶない",
+                "ねむい"
+              ],
+              "answer": 2,
+              "explanation": "あぶない = berbahaya. Cocok dengan 「気を つけて ください」 (hati-hati).",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "コーヒーが （　）ですから、あたためます。",
+              "options": [
+                "あつい",
+                "からい",
+                "ひろい",
+                "つめたい"
+              ],
+              "answer": 3,
+              "explanation": "Kopi dihangatkan karena dingin: つめたい.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "きょうは かぜを ひいて、（　）が いたいです。",
+              "options": [
+                "くつ",
+                "かさ",
+                "あたま",
+                "ふく"
+              ],
+              "answer": 2,
+              "explanation": "Hanya あたま (kepala) yang bisa terasa sakit. くつ, かさ, ふく adalah benda.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "駅の 前に あたらしい （　）が できました。",
+              "options": [
+                "スプーン",
+                "ノート",
+                "テーブル",
+                "スーパー"
+              ],
+              "answer": 3,
+              "explanation": "Yang bisa 「できました」 (dibangun) di depan stasiun adalah スーパー (supermarket).",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "先生は 子どもたちに 英語を （　）います。",
+              "options": [
+                "おしえて",
+                "ならって",
+                "おぼえて",
+                "かりて"
+              ],
+              "answer": 0,
+              "explanation": "先生 (guru) → mengajar anak-anak: おしえて います. ならって = belajar (dari seseorang).",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "ともだちに かりた 本を あした （　）。",
+              "options": [
+                "かえります",
+                "かります",
+                "かいます",
+                "かえします"
+              ],
+              "answer": 3,
+              "explanation": "Mengembalikan barang pakai kata kerja transitif かえします. かえります = pulang.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "この 道を まっすぐ （　）と、右に ゆうびんきょくが あります。",
+              "options": [
+                "いく",
+                "あそぶ",
+                "たべる",
+                "きく"
+              ],
+              "answer": 0,
+              "explanation": "「まっすぐ いく と」 = kalau terus lurus. Kata kerja lain tidak cocok dengan 「道を まっすぐ」.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "きょうは いい 天気ですから、（　）を します。シャツを 洗って、外に ほします。",
+              "options": [
+                "りょうり",
+                "せんたく",
+                "しゅくだい",
+                "そうじ"
+              ],
+              "answer": 1,
+              "explanation": "Mencuci baju lalu menjemurnya = せんたく (mencuci pakaian).",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "問題3",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>あの みせは やすいです。</u>",
+              "options": [
+                "あの みせは ひろいです。",
+                "あの みせは たかくないです。",
+                "あの みせは きたないです。",
+                "あの みせは ちかいです。"
+              ],
+              "answer": 1,
+              "explanation": "やすい (murah) kira-kira sama dengan たかくない (tidak mahal).",
+              "itemType": "paraphrases",
+              "mondai": "問題4",
+              "instruction": "＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>山田さんは きのう 学校を 休みました。</u>",
+              "options": [
+                "山田さんは きのう 学校へ 行きませんでした。",
+                "山田さんは きょう 学校へ 行きませんでした。",
+                "山田さんは きのう 学校で べんきょうしました。",
+                "山田さんは きのう 学校へ 行きました。"
+              ],
+              "answer": 0,
+              "explanation": "学校を 休みました = tidak masuk sekolah = 学校へ 行きませんでした. Perhatikan 「きのう」 vs 「きょう」.",
+              "itemType": "paraphrases",
+              "mondai": "問題4",
+              "instruction": "＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>ゆうべは 十時に ねました。</u>",
+              "options": [
+                "きのうの あさ、十時に ねました。",
+                "きょうの よる、十時に ねました。",
+                "きのうの よる、十時に ねました。",
+                "あしたの よる、十時に ねます。"
+              ],
+              "answer": 2,
+              "explanation": "ゆうべ = tadi malam = きのうの よる.",
+              "itemType": "paraphrases",
+              "mondai": "問題4",
+              "instruction": "＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>兄は 大学生です。</u>",
+              "options": [
+                "兄は 大学で はたらいて います。",
+                "兄は 大学で べんきょうして います。",
+                "兄は 大学の 先生です。",
+                "兄は 大学へ 行きません。"
+              ],
+              "answer": 1,
+              "explanation": "大学生 = mahasiswa = belajar di universitas.",
+              "itemType": "paraphrases",
+              "mondai": "問題4",
+              "instruction": "＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "<u>この へやは ひろいです。</u>",
+              "options": [
+                "この へやは せまくないです。",
+                "この へやは くらいです。",
+                "この へやは せまいです。",
+                "この へやは ふるいです。"
+              ],
+              "answer": 0,
+              "explanation": "ひろい (luas) = せまくない (tidak sempit). せまい berarti sempit (kebalikan).",
+              "itemType": "paraphrases",
+              "mondai": "問題4",
+              "instruction": "＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            }
+          ],
+          "grammar": [
+            {
+              "question": "わたしは 毎日 バス（　）会社へ 行きます。",
+              "options": [
+                "で",
+                "に",
+                "を",
+                "が"
+              ],
+              "answer": 0,
+              "explanation": "Alat transportasi ditandai partikel で: バスで 行きます (pergi dengan bus).",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "教室に 学生が 三人（　）。",
+              "options": [
+                "あります",
+                "いります",
+                "います",
+                "します"
+              ],
+              "answer": 2,
+              "explanation": "Untuk orang (makhluk hidup) pakai います, bukan あります.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "つくえの 上に 本（　）ノートが あります。",
+              "options": [
+                "や",
+                "は",
+                "を",
+                "へ"
+              ],
+              "answer": 0,
+              "explanation": "A や B = A, B, dan sebagainya (daftar contoh).",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "あなたは 何（　）飲みますか。",
+              "options": [
+                "に",
+                "へ",
+                "の",
+                "を"
+              ],
+              "answer": 3,
+              "explanation": "Objek kata kerja ditandai を: 何を 飲みますか (mau minum apa).",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "日曜日は 友達と 買い物（　）行きます。",
+              "options": [
+                "を",
+                "に",
+                "で",
+                "が"
+              ],
+              "answer": 1,
+              "explanation": "Tujuan perpindahan: Kata benda + に + 行きます. 買い物に 行きます = pergi berbelanja.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "わたしは 犬（　）好きです。",
+              "options": [
+                "を",
+                "が",
+                "に",
+                "で"
+              ],
+              "answer": 1,
+              "explanation": "Objek perasaan seperti 好き dan きらい ditandai が.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "この 町は 静か（　）、きれいです。",
+              "options": [
+                "で",
+                "に",
+                "な",
+                "だ"
+              ],
+              "answer": 0,
+              "explanation": "Kata sifat-na + で menyambung kalimat: 静かで、きれいです.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "もう 少し ゆっくり 話（　）ください。",
+              "options": [
+                "した",
+                "して",
+                "する",
+                "しない"
+              ],
+              "answer": 1,
+              "explanation": "Permintaan: bentuk て + ください. 話して ください = tolong bicara.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "わたしの 弟は わたし（　）せが 高いです。",
+              "options": [
+                "まで",
+                "から",
+                "だけ",
+                "より"
+              ],
+              "answer": 3,
+              "explanation": "A は B より ～ = A lebih ～ daripada B.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "山田さんは 先生では（　）。学生です。",
+              "options": [
+                "いません",
+                "しません",
+                "ません",
+                "ありません"
+              ],
+              "answer": 3,
+              "explanation": "Bentuk negatif です: ～では ありません (bukan ～).",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "ここで 写真を とって（　）いいですか。",
+              "options": [
+                "も",
+                "は",
+                "が",
+                "に"
+              ],
+              "answer": 0,
+              "explanation": "～ても いいですか = bolehkah ～?",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "今、何を（　）いますか。",
+              "options": [
+                "する",
+                "した",
+                "して",
+                "しない"
+              ],
+              "answer": 2,
+              "explanation": "Kegiatan yang sedang berlangsung: bentuk て + います. 何を して いますか = sedang apa?",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "わたしは 毎晩 ふろに 入って（　）、ねます。",
+              "options": [
+                "まで",
+                "より",
+                "から",
+                "ので"
+              ],
+              "answer": 2,
+              "explanation": "～てから = setelah ～. ふろに 入ってから ねます = tidur setelah mandi.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "A「いつ 日本へ 来ましたか。」B「去年の 三月（　）来ました。」",
+              "options": [
+                "を",
+                "で",
+                "へ",
+                "に"
+              ],
+              "answer": 3,
+              "explanation": "Waktu tertentu (bulan, jam, hari) ditandai に.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "わたしは まだ 昼ごはんを 食べて（　）。",
+              "options": [
+                "ありません",
+                "いました",
+                "いません",
+                "ません"
+              ],
+              "answer": 2,
+              "explanation": "まだ ～て いません = belum ～.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "もっと 大きい（　）を ください。",
+              "options": [
+                "に",
+                "の",
+                "が",
+                "も"
+              ],
+              "answer": 1,
+              "explanation": "Kata sifat-i + の menggantikan kata benda: 大きいのを = yang lebih besar.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "問題1",
+              "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "毎朝、 ＿＿＿ ★ ＿＿＿ ＿＿＿ 食べます。",
+              "options": [
+                "顔を",
+                "ごはんを",
+                "洗って",
+                "から"
+              ],
+              "correctOrder": [
+                1,
+                3,
+                4,
+                2
+              ],
+              "starPosition": 2,
+              "answer": 2,
+              "explanation": "Urutan benar: 顔を → 洗って → から → ごはんを. Pola ～てから = setelah ～. Jadi posisi ★ (slot ke-2) diisi 洗って.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "問題2",
+              "instruction": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "だれの",
+                "ですか",
+                "この",
+                "かばんは"
+              ],
+              "correctOrder": [
+                3,
+                4,
+                1,
+                2
+              ],
+              "starPosition": 3,
+              "answer": 0,
+              "explanation": "Urutan benar: この → かばんは → だれの → ですか. Posisi ★ (slot ke-3) diisi だれの.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "問題2",
+              "instruction": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "わたしの ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "先生は",
+                "おもしろいです",
+                "日本語の",
+                "やさしくて"
+              ],
+              "correctOrder": [
+                3,
+                1,
+                4,
+                2
+              ],
+              "starPosition": 3,
+              "answer": 3,
+              "explanation": "Urutan benar: 日本語の → 先生は → やさしくて → おもしろいです. Kata sifat-i bentuk て menyambung dua sifat. Posisi ★ (slot ke-3) diisi やさしくて.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "問題2",
+              "instruction": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "ここで ＿＿＿ ★ ＿＿＿ ＿＿＿。",
+              "options": [
+                "写真を",
+                "とって",
+                "いけません",
+                "は"
+              ],
+              "correctOrder": [
+                1,
+                2,
+                4,
+                3
+              ],
+              "starPosition": 2,
+              "answer": 1,
+              "explanation": "Urutan benar: 写真を → とって → は → いけません. Pola ～ては いけません = dilarang ～. Posisi ★ (slot ke-2) diisi とって.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "問題2",
+              "instruction": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "すみません、 ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "三つ",
+                "この",
+                "ください",
+                "パンを"
+              ],
+              "correctOrder": [
+                2,
+                4,
+                1,
+                3
+              ],
+              "starPosition": 3,
+              "answer": 0,
+              "explanation": "Urutan benar: この → パンを → 三つ → ください. Jumlah diletakkan sebelum ください. Posisi ★ (slot ke-3) diisi 三つ.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "問題2",
+              "instruction": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
+            },
+            {
+              "question": "先週の 日曜日、わたしは 友達と 海（　1　）行きました。天気は よかった（　）、少し 寒かったです。わたしたちは 泳いだり、（　）しました。（　）、おなかが すきましたから、レストランで 昼ごはんを 食べました。魚の りょうりは とても おいしかったです。（　）、また 行きたいです。\n\n（　1　）に 入る ものは どれですか。",
+              "options": [
+                "に",
+                "を",
+                "で",
+                "が"
+              ],
+              "answer": 0,
+              "explanation": "Tujuan perpindahan ditandai に: 海に 行きました (pergi ke laut).",
+              "itemType": "text-grammar",
+              "mondai": "問題3",
+              "instruction": "ぶんしょうを 読んで、ぶんしょうぜんたいの ことを かんがえて、（１）から（５）に 入る ものを えらんで ください。"
+            },
+            {
+              "question": "先週の 日曜日、わたしは 友達と 海（　）行きました。天気は よかった（　2　）、少し 寒かったです。わたしたちは 泳いだり、（　）しました。（　）、おなかが すきましたから、レストランで 昼ごはんを 食べました。魚の りょうりは とても おいしかったです。（　）、また 行きたいです。\n\n（　2　）に 入る ものは どれですか。",
+              "options": [
+                "から",
+                "けど",
+                "まで",
+                "ので"
+              ],
+              "answer": 1,
+              "explanation": "Kalimat belakang bertentangan (cuaca bagus, tapi agak dingin), jadi pakai penghubung kontras けど.",
+              "itemType": "text-grammar",
+              "mondai": "問題3",
+              "instruction": "ぶんしょうを 読んで、ぶんしょうぜんたいの ことを かんがえて、（１）から（５）に 入る ものを えらんで ください。"
+            },
+            {
+              "question": "先週の 日曜日、わたしは 友達と 海（　）行きました。天気は よかった（　）、少し 寒かったです。わたしたちは 泳いだり、（　3　）しました。（　）、おなかが すきましたから、レストランで 昼ごはんを 食べました。魚の りょうりは とても おいしかったです。（　）、また 行きたいです。\n\n（　3　）に 入る ものは どれですか。",
+              "options": [
+                "さんぽして",
+                "さんぽしたら",
+                "さんぽしたく",
+                "さんぽしたり"
+              ],
+              "answer": 3,
+              "explanation": "Pola ～たり ～たり します = melakukan ini dan itu. 泳いだり、さんぽしたり しました.",
+              "itemType": "text-grammar",
+              "mondai": "問題3",
+              "instruction": "ぶんしょうを 読んで、ぶんしょうぜんたいの ことを かんがえて、（１）から（５）に 入る ものを えらんで ください。"
+            },
+            {
+              "question": "先週の 日曜日、わたしは 友達と 海（　）行きました。天気は よかった（　）、少し 寒かったです。わたしたちは 泳いだり、（　）しました。（　4　）、おなかが すきましたから、レストランで 昼ごはんを 食べました。魚の りょうりは とても おいしかったです。（　）、また 行きたいです。\n\n（　4　）に 入る ものは どれですか。",
+              "options": [
+                "しかし",
+                "だから",
+                "それから",
+                "でも"
+              ],
+              "answer": 2,
+              "explanation": "Kegiatan berlanjut ke kegiatan berikutnya = それから (setelah itu). しかし dan でも bersifat kontras.",
+              "itemType": "text-grammar",
+              "mondai": "問題3",
+              "instruction": "ぶんしょうを 読んで、ぶんしょうぜんたいの ことを かんがえて、（１）から（５）に 入る ものを えらんで ください。"
+            },
+            {
+              "question": "先週の 日曜日、わたしは 友達と 海（　）行きました。天気は よかった（　）、少し 寒かったです。わたしたちは 泳いだり、（　）しました。（　）、おなかが すきましたから、レストランで 昼ごはんを 食べました。魚の りょうりは とても おいしかったです。（　5　）、また 行きたいです。\n\n（　5　）に 入る ものは どれですか。",
+              "options": [
+                "ですから",
+                "でも",
+                "しかし",
+                "ところで"
+              ],
+              "answer": 0,
+              "explanation": "Makanannya enak, karena itu ingin pergi lagi. Hubungan sebab-akibat = ですから.",
+              "itemType": "text-grammar",
+              "mondai": "問題3",
+              "instruction": "ぶんしょうを 読んで、ぶんしょうぜんたいの ことを かんがえて、（１）から（５）に 入る ものを えらんで ください。"
+            }
+          ],
+          "reading": [
+            {
+              "question": "田中さんは あした 何を 持って 行きますか。",
+              "options": [
+                "水",
+                "ボール",
+                "サッカーの くつ",
+                "お弁当"
+              ],
+              "answer": 0,
+              "explanation": "Ada pesan 「ボールは わたしが 持って 行きます」 (bola dibawa Yamamoto). Tanaka diminta membawa 水 (air).",
+              "itemType": "short-passage",
+              "mondai": "問題4",
+              "instruction": "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+              "passage": "田中さんへ\nあしたは みんなで サッカーを します。三時に 駅の 前に 来て ください。ボールは わたしが 持って 行きます。田中さんは 水を 持って 来て ください。\n山本"
+            },
+            {
+              "question": "「わたし」は 午後、何を しましたか。",
+              "options": [
+                "友達に 会いました。",
+                "スーパーへ 行きました。",
+                "うちで 本を 読みました。",
+                "カレーを 作りました。"
+              ],
+              "answer": 2,
+              "explanation": "Pagi ke supermarket, siang ibu membuat kari. Sore ingin bertemu teman tetapi hujan, jadi membaca buku di rumah.",
+              "itemType": "short-passage",
+              "mondai": "問題4",
+              "instruction": "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+              "passage": "きのうは 日曜日でした。朝、母と いっしょに スーパーへ 行きました。くだものと 肉を 買いました。昼は 母が カレーを 作りました。午後は 友達に 会いたかったですが、雨が ふって いましたから、うちで 本を 読みました。"
+            },
+            {
+              "question": "リンさんは パーティーに 何を 持って 行きますか。",
+              "options": [
+                "食べ物",
+                "プレゼント",
+                "お金",
+                "飲み物"
+              ],
+              "answer": 3,
+              "explanation": "Biasanya semua orang membawa makanan, tetapi kali ini Yamada yang memasak. Rin diminta membawa 飲み物.",
+              "itemType": "short-passage",
+              "mondai": "問題4",
+              "instruction": "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+              "passage": "リンさんへ\n来週の 土曜日に、うちで パーティーを します。時間は 六時からです。いつもは みんなが 食べ物を 持って 来ますが、今回は わたしが 作ります。リンさんは 飲み物を 持って 来て ください。\n山田より"
+            },
+            {
+              "question": "先週の 水曜日の 午後、「わたし」は どこで 宿題を しましたか。",
+              "options": [
+                "学校",
+                "駅の 近くの カフェ",
+                "図書館",
+                "うち"
+              ],
+              "answer": 1,
+              "explanation": "Biasanya mengerjakan PR di perpustakaan, tetapi pekan lalu perpustakaan libur, jadi di kafe dekat stasiun.",
+              "itemType": "mid-size-passage",
+              "mondai": "問題5",
+              "instruction": "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+              "passage": "わたしは 去年から 日本語学校で 日本語を 勉強して います。学校は 月曜日から 金曜日までですが、水曜日は 午前だけです。水曜日の 午後は、いつも 図書館へ 行って 宿題を します。図書館は 静かですから、うちより 勉強が できます。先週の 水曜日は、図書館が 休みでした。ですから、駅の 近くの カフェで 宿題を しました。"
+            },
+            {
+              "question": "山田さんは どうして 電車が 好きですか。",
+              "options": [
+                "電車の 中で 本を 読みますから",
+                "会社が 近いですから",
+                "犬と いっしょに 乗れますから",
+                "電車の 中で 朝ごはんを 食べますから"
+              ],
+              "answer": 0,
+              "explanation": "Kantornya jauh (naik kereta 1 jam), tetapi di kereta ia membaca buku, karena itu ia menyukai kereta.",
+              "itemType": "mid-size-passage",
+              "mondai": "問題5",
+              "instruction": "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+              "passage": "山田さんは 毎朝 早く 起きます。六時に 起きて、犬と さんぽを します。それから 朝ごはんを 食べて、七時半に うちを 出ます。会社は 遠いですから、電車で 一時間 かかります。でも、電車の 中で 本を 読みますから、山田さんは 電車が 好きです。"
+            },
+            {
+              "question": "ミナさんは 月曜日から 金曜日まで 会社で 働いて います。土曜日は 家族と 出かけます。会社は 午後六時に 終わります。ミナさんは どの クラスに 行く ことが できますか。",
+              "options": [
+                "Aクラス",
+                "Bクラス",
+                "Cクラス",
+                "AクラスとBクラス"
+              ],
+              "answer": 1,
+              "explanation": "A (月・水 10:00) bertabrakan dengan jam kerja. C (土) bertabrakan dengan acara keluarga. B (火・木 19:00) dimulai setelah kerja selesai.",
+              "itemType": "information-retrieval",
+              "mondai": "問題6",
+              "instruction": "つぎの ページを 見て、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+              "passage": "【さくら 日本語きょうしつ】\n\n■ クラス\nAクラス　月・水　10:00〜11:30\nBクラス　火・木　19:00〜20:30\nCクラス　土　13:00〜15:00\n\n■ りょうきん（1か月）\nA・Bクラス　8,000円\nCクラス　5,000円\n\n■ もうしこみ\n3月25日までに うけつけで お金を はらって ください。\n\n■ 休み\n日曜日と 3月21日"
+            }
+          ],
+          "listening": [
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q01.mp3",
+              "question": "男の人は、このあと まず 何を しますか。",
+              "options": [
+                "飲み物を 買いに 行きます。",
+                "ケーキ屋に 電話を します。",
+                "お皿を 買いに 行きます。",
+                "花を 買いに 行きます。"
+              ],
+              "answer": 1,
+              "explanation": "Minuman sudah dibeli wanita, piring cukup (20 piring untuk 15 orang), bunga dibawa Yamamoto. Yang diminta adalah menelepon toko kue untuk menanyakan waktu pengambilan kue.",
+              "itemType": "task-based-comprehension",
+              "mondai": "問題1",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "田中さん、あしたの パーティーの じゅんびは どうですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "ケーキは もう たのみました。飲み物は これから 買いに 行きます。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "飲み物は きのう わたしが 買いましたよ。れいぞうこに 入れて あります。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "あ、そうですか。じゃあ、お皿を 買いに 行きます。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "お皿は 二十まい あります。人は 十五人ですから、足りますよ。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "そうですか。じゃあ、花を 買って 来ましょうか。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "花は 山本さんが 持って 来ます。それより、ケーキを とりに 行く 時間を、ケーキ屋に 電話で 聞いて ください。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "はい、わかりました。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q02.mp3",
+              "question": "女の人は、このあと まず 何を しますか。",
+              "options": [
+                "バスに 乗ります。",
+                "切符を 買います。",
+                "カードを 作ります。",
+                "東駅まで 歩きます。"
+              ],
+              "answer": 1,
+              "explanation": "Jalan macet sehingga disarankan naik kereta. Wanita tidak punya kartu, jadi ia harus membeli tiket di mesin terlebih dahulu.",
+              "itemType": "task-based-comprehension",
+              "mondai": "問題1",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "すみません、図書館へ 行きたいんですが、バスで 行けますか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "ええ、駅の 前から 十二番の バスに 乗って ください。でも、いまは 道が こんで いますから、電車の ほうが 早いですよ。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "電車ですか。どの 電車に 乗りますか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "東駅まで 行って ください。そこから 歩いて 五分です。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "東駅ですね。じゃあ、まず 切符を 買います。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "あ、カードが あれば、切符は いりませんよ。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "カードは 持って いません。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "じゃあ、あの きかいで 買って ください。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q03.mp3",
+              "question": "男の人は、何を 買いますか。",
+              "options": [
+                "くつした",
+                "花",
+                "スカーフ",
+                "かばん"
+              ],
+              "answer": 0,
+              "explanation": "Bunga sudah diberikan tahun lalu, syal akan diberikan kakaknya, tas sudah banyak. Ibunya sering kedinginan di kaki, jadi ia membeli kaus kaki.",
+              "itemType": "task-based-comprehension",
+              "mondai": "問題1",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "いらっしゃいませ。何を おさがしですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "母の 誕生日の プレゼントを さがして います。去年は 花を あげました。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "今年は ちがう ものが いいですね。スカーフは いかがですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "スカーフは 姉が あげる ことに なって います。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "じゃあ、この かばんは どうですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "いいですね。でも、母は かばんを たくさん 持って いるんです。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "では、あたたかい くつしたは どうですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "あ、それは いいですね。母は 足が いつも つめたいと 言って います。それに します。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q04.mp3",
+              "question": "女の学生は、いつまでに レポートを 出しますか。",
+              "options": [
+                "来週の 月曜日",
+                "来週の 木曜日",
+                "来週の 金曜日",
+                "来週の 水曜日"
+              ],
+              "answer": 3,
+              "explanation": "Batas resminya Jumat, tetapi guru tidak ada mulai Senin. Kamis tidak bisa, jadi disepakati Rabu sore.",
+              "itemType": "task-based-comprehension",
+              "mondai": "問題1",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "先生、レポートの しめきりは いつですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "来週の 金曜日です。でも、わたしは 来週の 月曜日から 学校に いませんから、できれば 月曜日までに 出して ください。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "月曜日ですか。ちょっと むずかしいです。木曜日でも いいですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "木曜日は わたしが いませんね。じゃあ、水曜日の 夕方までに 出して ください。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "わかりました。水曜日の 夕方までに 出します。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q05.mp3",
+              "question": "男の人は、あした 何を 持って 行きますか。",
+              "options": [
+                "かさ",
+                "お弁当",
+                "地図",
+                "レインコート"
+              ],
+              "answer": 3,
+              "explanation": "Payung tidak bisa dipakai karena angin kencang, bekal dibuat wanita. Pria membeli dan membawa jas hujan.",
+              "itemType": "task-based-comprehension",
+              "mondai": "問題1",
+              "dialogue": [
+                {
+                  "speaker": "Pria",
+                  "jp": "あしたの ハイキング、天気は どうですか。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "朝は 雨ですけど、午後は はれるそうです。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "じゃあ、かさを 持って 行きましょうか。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "山の 上は 風が 強いですから、かさは 使えませんよ。レインコートが いいです。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "レインコートは 持って いません。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "駅の 近くの 店で 売って いますよ。九時に 駅で 会いますから、八時半に その 店で 買って 来て ください。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "わかりました。あ、お弁当は どうしますか。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "わたしが 作ります。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q06.mp3",
+              "question": "男の人は、まず 何を しますか。",
+              "options": [
+                "まどを 洗います。",
+                "ふろ場を そうじします。",
+                "ごみを 出します。",
+                "せんたくきを 見ます。"
+              ],
+              "answer": 0,
+              "explanation": "Kamar mandi sudah dibersihkan kemarin, sampah sudah dibuang pagi tadi, mesin cuci nanti saja. Wanita meminta jendela dulu.",
+              "itemType": "task-based-comprehension",
+              "mondai": "問題1",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "きょうは 大そうじを しましょう。わたしは へやを そうじしますから、あなたは まどを 洗って ください。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "まど？ 外は 寒いから、ふろ場の そうじは どう？"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "ふろ場は きのう わたしが しました。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "そうか。じゃあ、まどを 洗うよ。あ、でも、先に ごみを 出して くる。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "ごみは 朝、わたしが 出しました。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "そう？ それじゃ、まず せんたくきを 見るよ。音が おかしいんだ。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "それは あとで いいです。まどを 先に して ください。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "……わかったよ。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q07.mp3",
+              "question": "女の人は、何時に よやくしますか。",
+              "options": [
+                "十時",
+                "二時",
+                "三時",
+                "十一時"
+              ],
+              "answer": 0,
+              "explanation": "2 jam penuh, 3 jam ada pekerjaan, ia sempat memilih 11 jam, tetapi akhirnya mengubah ke 10 jam karena ada janji makan siang.",
+              "itemType": "task-based-comprehension",
+              "mondai": "問題1",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "もしもし、あしたの 午後二時に よやくを おねがいしたいんですが。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "すみません、あしたの 二時は もう いっぱいです。三時は どうですか。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "三時は 会社が ありますから…。午前は どうですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "午前は 十時と 十一時が あいて います。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "じゃあ、十一時が いいです。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "十一時ですね。お名前を おねがいします。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "鈴木です。あ、やっぱり 十時に して ください。十一時は 友達と ランチの やくそくが ありました。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "十時ですね。わかりました。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q08.mp3",
+              "question": "女の人は、どうして おくれましたか。",
+              "options": [
+                "電車が おくれたから",
+                "さいふを さがして いたから",
+                "駅員さんと 話して いたから",
+                "道が わからなかったから"
+              ],
+              "answer": 1,
+              "explanation": "Kereta tepat waktu. Ia terlambat karena mencari dompetnya yang hilang.",
+              "itemType": "key-point-comprehension",
+              "mondai": "問題2",
+              "dialogue": [
+                {
+                  "speaker": "Pria",
+                  "jp": "山田さん、おそかったですね。電車が おくれましたか。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "いいえ、電車は 時間どおりでした。でも、駅で さいふを なくして しまって、さがして いたんです。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "見つかりましたか。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "ええ、駅員さんが 持って いました。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q09.mp3",
+              "question": "ふたりは 昼ごはんに 何を 食べますか。",
+              "options": [
+                "ラーメン",
+                "カレー",
+                "すし",
+                "パスタ"
+              ],
+              "answer": 3,
+              "explanation": "Kari: toko libur. Ramen: keduanya sudah makan kemarin. Mereka sepakat makan pasta.",
+              "itemType": "key-point-comprehension",
+              "mondai": "問題2",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "昼ごはん、何に する？ ラーメンと カレー、どっちが いい？"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "きのう ラーメンを 食べたから、きょうは カレーが いいな。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "でも、あの カレーの 店は きょう 休みだよ。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "そうか。じゃあ、ラーメンでも いいよ。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "わたしも きのう ラーメンだったから、ラーメンは いや。パスタは？"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "パスタ？ いいね。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q10.mp3",
+              "question": "女の人は、いくら はらいますか。",
+              "options": [
+                "千二百円",
+                "千四百円",
+                "千円",
+                "二百円"
+              ],
+              "answer": 2,
+              "explanation": "Harga normal 1.200 yen, hari ini lebih murah 200 yen, jadi bayar 1.000 yen.",
+              "itemType": "key-point-comprehension",
+              "mondai": "問題2",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "すみません、この 本は いくらですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "千二百円ですが、きょうは 二百円 やすく なって います。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "じゃあ、いくらですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "千円です。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q11.mp3",
+              "question": "ふたりは 何時に 会いますか。",
+              "options": [
+                "一時半",
+                "二時",
+                "二時半",
+                "三時半"
+              ],
+              "answer": 0,
+              "explanation": "Mereka menonton film pukul 2, dan bertemu 30 menit sebelumnya, yaitu pukul 1.30.",
+              "itemType": "key-point-comprehension",
+              "mondai": "問題2",
+              "dialogue": [
+                {
+                  "speaker": "Pria",
+                  "jp": "あした、映画に 行きませんか。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "いいですね。何時からですか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "二時からと 四時からと 六時からが あります。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "四時は 友達と 会いますから、だめです。六時は おそすぎますね。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "じゃあ、二時に しましょう。三十分 前に 映画館の 前で 会いましょう。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q12.mp3",
+              "question": "先生は 何が よく できて いたと 言って いますか。",
+              "options": [
+                "漢字",
+                "作文",
+                "字の きれいさ",
+                "話し方"
+              ],
+              "answer": 1,
+              "explanation": "Karangannya bagus. Kanji ada tiga kesalahan, tulisan agak sulit dibaca.",
+              "itemType": "key-point-comprehension",
+              "mondai": "問題2",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "先生、わたしの 宿題は どうでしたか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "作文は よく 書けて いましたよ。ただ、漢字を 三つ まちがえて いました。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "そうですか。字は どうでしたか。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "字は ちょっと 読みにくかったです。でも、文は とても よかったです。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q13.mp3",
+              "question": "日曜日に ふたりは どうしますか。",
+              "options": [
+                "母と いっしょに 海へ 行きます。",
+                "山へ 行きます。",
+                "ふたりだけで 海へ 行きます。",
+                "うちに います。"
+              ],
+              "answer": 0,
+              "explanation": "Rencana gunung hari Sabtu dibatalkan. Hari Minggu pergi ke laut dan ibu diajak sekalian.",
+              "itemType": "key-point-comprehension",
+              "mondai": "問題2",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "週末は どこかへ 行く？"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "土曜日は 山へ 行く よていだったけど、雨だから やめた。日曜日は はれるから 海に 行こうと 思って いる。"
+                },
+                {
+                  "speaker": "Wanita",
+                  "jp": "日曜日？ 日曜日は 母が 来るの。"
+                },
+                {
+                  "speaker": "Pria",
+                  "jp": "じゃあ、お母さんも いっしょに 行こう。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q14.mp3",
+              "question": "何と 言いますか。",
+              "options": [
+                "いってきます。",
+                "おかえりなさい。",
+                "しつれいします。",
+                "いただきます。"
+              ],
+              "answer": 2,
+              "explanation": "Masuk ke ruangan guru: しつれいします.",
+              "itemType": "verbal-expressions",
+              "mondai": "問題3",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "先生の へやに 入ります。何と 言いますか。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q15.mp3",
+              "question": "何と 言いますか。",
+              "options": [
+                "おまたせしました。",
+                "おひさしぶりです。",
+                "ありがとう。たすかりました。",
+                "はじめまして。"
+              ],
+              "answer": 2,
+              "explanation": "Saat mengembalikan barang pinjaman, ucapkan terima kasih: ありがとう。たすかりました。",
+              "itemType": "verbal-expressions",
+              "mondai": "問題3",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "友達に かりた 本を かえします。何と 言いますか。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q16.mp3",
+              "question": "何と 言いますか。",
+              "options": [
+                "もっと 小さいのは ありますか。",
+                "もっと 大きいのは ありますか。",
+                "いくらですか。",
+                "これを ください。"
+              ],
+              "answer": 0,
+              "explanation": "Karena pakaian terlalu besar, tanyakan yang lebih kecil: もっと 小さいのは ありますか。",
+              "itemType": "verbal-expressions",
+              "mondai": "問題3",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "店で ふくを 買いたいです。でも、この ふくは 大きすぎます。店の 人に 何と 言いますか。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q17.mp3",
+              "question": "何と 言いますか。",
+              "options": [
+                "いただきます。",
+                "いって まいります。",
+                "おやすみなさい。",
+                "ごちそうさまでした。"
+              ],
+              "answer": 3,
+              "explanation": "Setelah selesai makan: ごちそうさまでした. いただきます diucapkan sebelum makan.",
+              "itemType": "verbal-expressions",
+              "mondai": "問題3",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "食事が 終わりました。何と 言いますか。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q18.mp3",
+              "question": "何と 言いますか。",
+              "options": [
+                "あの、ありがとうございました。",
+                "あの、どうぞ おさきに。",
+                "あの、おとしましたよ。",
+                "あの、ちょっと 通して ください。"
+              ],
+              "answer": 2,
+              "explanation": "Memberi tahu bahwa sesuatu terjatuh: おとしましたよ。",
+              "itemType": "verbal-expressions",
+              "mondai": "問題3",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "電車の 中で、前の 人が ハンカチを おとしました。何と 言いますか。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q19.mp3",
+              "question": "いちばん いい 答えを 選んでください。",
+              "options": [
+                "ええ、かりて います。",
+                "いいえ、かりました。",
+                "ええ、よみません。",
+                "ええ、どうぞ。"
+              ],
+              "answer": 3,
+              "explanation": "Dijawab dengan izin: ええ、どうぞ.",
+              "itemType": "quick-response",
+              "mondai": "問題4",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "この 本、かりても いいですか。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q20.mp3",
+              "question": "いちばん いい 答えを 選んでください。",
+              "options": [
+                "田中さんは 先生です。",
+                "ええ、わたしは 田中です。",
+                "さっき 二階に いましたよ。",
+                "あしたは いません。"
+              ],
+              "answer": 2,
+              "explanation": "Pertanyaan tempat dijawab dengan tempat: 二階に いました.",
+              "itemType": "quick-response",
+              "mondai": "問題4",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "田中さんは どこに いますか。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q21.mp3",
+              "question": "いちばん いい 答えを 選んでください。",
+              "options": [
+                "いってらっしゃい。",
+                "ようこそ。",
+                "おつかれさまでした。",
+                "おめでとうございます。"
+              ],
+              "answer": 2,
+              "explanation": "Orang yang pulang lebih dulu dijawab おつかれさまでした.",
+              "itemType": "quick-response",
+              "mondai": "問題4",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "おさきに しつれいします。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q22.mp3",
+              "question": "いちばん いい 答えを 選んでください。",
+              "options": [
+                "はい、食べて います。",
+                "すみません、これから しごとが あるんです。",
+                "いいえ、食べます。",
+                "ええ、昼ごはんは ありません。"
+              ],
+              "answer": 1,
+              "explanation": "Ajakan makan siang ditolak dengan alasan: これから しごとが あります.",
+              "itemType": "quick-response",
+              "mondai": "問題4",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "いっしょに 昼ごはんを 食べませんか。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q23.mp3",
+              "question": "いちばん いい 答えを 選んでください。",
+              "options": [
+                "ええ、おだいじに。",
+                "いいえ、ありがとうございます。",
+                "ええ、いってきます。",
+                "ええ、おかげさまで。"
+              ],
+              "answer": 3,
+              "explanation": "Orang yang sakit dijawab dengan おかげさまで (berkat Anda). おだいじに diucapkan oleh orang yang menanyakan.",
+              "itemType": "quick-response",
+              "mondai": "問題4",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "かぜは もう よく なりましたか。"
+                }
+              ]
+            },
+            {
+              "audioUrl": "/audio/jlpt/n5/set3-q24.mp3",
+              "question": "いちばん いい 答えを 選んでください。",
+              "options": [
+                "ええ、わたしのじゃ ありません。",
+                "いいえ、わたしのじゃ ありません。",
+                "ええ、あなたの かさです。",
+                "いいえ、わたしの かさです。"
+              ],
+              "answer": 1,
+              "explanation": "Jika bukan milik sendiri: いいえ、わたしのじゃ ありません.",
+              "itemType": "quick-response",
+              "mondai": "問題4",
+              "dialogue": [
+                {
+                  "speaker": "Wanita",
+                  "jp": "この かさは あなたのですか。"
+                }
+              ]
+            }
+          ]
+        },
+        "examFormat": {
+          "format": "jlpt-official-structure",
+          "timed": true,
+          "testSections": [
+            {
+              "id": "vocab",
+              "label": "Language Knowledge (Vocabulary)",
+              "minutes": 25,
+              "dataSections": [
+                "vocab"
+              ]
+            },
+            {
+              "id": "grammar-reading",
+              "label": "Language Knowledge (Grammar)・Reading",
+              "minutes": 50,
+              "dataSections": [
+                "grammar",
+                "reading"
+              ]
+            },
+            {
+              "id": "listening",
+              "label": "Listening",
+              "minutes": 30,
+              "dataSections": [
+                "listening"
+              ]
+            }
+          ]
+        }
       }
     ]
   },
