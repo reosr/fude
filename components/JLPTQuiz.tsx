@@ -750,6 +750,16 @@ export default function JLPTQuiz({
   const currentQ = currentQuestions[currentIndex];
 
   const totalQuestionsInSection = currentQuestions.length;
+  const activeSectionOrder = SECTIONS.findIndex((section) => section.id === activeSection);
+  const nextSectionAfterCurrent = SECTIONS
+    .slice(activeSectionOrder + 1)
+    .find((section) => (testSet.sections?.[section.id] || []).length > 0);
+  const isWaitingForNextTimedBlock =
+    isTimedExam &&
+    !isActiveBlockExpired &&
+    currentIndex === totalQuestionsInSection - 1 &&
+    Boolean(nextSectionAfterCurrent) &&
+    getExamBlockId(nextSectionAfterCurrent!.id) !== activeExamBlock;
   const showListeningInstruction =
     activeSection === "listening" &&
     Boolean(currentQ?.itemType) &&
@@ -841,8 +851,22 @@ export default function JLPTQuiz({
   // ==========================================
   // NAVIGASI SOAL
   // ==========================================
+  const canNavigateToSection = (sectionId: SectionId): boolean => {
+    if (!isTimedExam) return true;
+
+    const targetBlock = getExamBlockId(sectionId);
+    if (expiredExamBlocks.includes(targetBlock)) return false;
+    if (targetBlock === activeExamBlock) return true;
+
+    const targetOrder = EXAM_BLOCK_ORDER.indexOf(targetBlock);
+    return (
+      targetOrder === activeExamBlockOrder + 1 &&
+      expiredExamBlocks.includes(activeExamBlock)
+    );
+  };
+
   const goToSection = (sectionId: SectionId) => {
-    if (isTimedExam && expiredExamBlocks.includes(getExamBlockId(sectionId))) return;
+    if (!canNavigateToSection(sectionId)) return;
 
     const questions = testSet.sections?.[sectionId] || [];
     if (questions.length === 0) return;
@@ -928,6 +952,11 @@ export default function JLPTQuiz({
       );
 
     if (nextSection) {
+      // Grammar and Reading share one timed block. Do not jump to a later
+      // exam block until its own deadline has expired.
+      if (isTimedExam && getExamBlockId(nextSection.id) !== activeExamBlock) {
+        return;
+      }
       saveProgress(nextSection.id, 0);
       setCurrentIndex(0);
       setActiveSection(nextSection.id);
@@ -1387,10 +1416,7 @@ export default function JLPTQuiz({
               <button
                 key={section.id}
                 onClick={() => goToSection(section.id)}
-                disabled={isTimedExam && (
-                  expiredExamBlocks.includes(getExamBlockId(section.id)) ||
-                  (activeSection === "listening" && section.id !== "listening")
-                )}
+                disabled={isTimedExam && !canNavigateToSection(section.id)}
                 aria-current={isActive ? "step" : undefined}
                 className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all ${
                   isActive
@@ -1677,18 +1703,20 @@ export default function JLPTQuiz({
 
               <button
                 onClick={handlePrimaryExamAction}
-                disabled={!isActiveBlockExpired && (!isAnswered || audioUnavailable)}
+                disabled={!isActiveBlockExpired && (!isAnswered || audioUnavailable || isWaitingForNextTimedBlock)}
                 className={`flex-1 rounded-xl py-4 text-lg font-bold transition-all ${
-                  isAnswered || isActiveBlockExpired
+                  (isAnswered && !isWaitingForNextTimedBlock) || isActiveBlockExpired
                     ? "bg-[#B8860B] text-white hover:bg-[#9a7009] shadow-lg shadow-[#B8860B]/20"
                     : "bg-[#33312E] text-[#A3A099] cursor-not-allowed"
                 }`}
               >
                 {isActiveBlockExpired
                   ? nextTimedSectionAfterExpiry ? "Lanjut ke Sesi Berikutnya" : "Kirim Hasil"
-                  : currentIndex === totalQuestionsInSection - 1
-                    ? "Lanjut / Selesaikan Ujian"
-                    : "Soal Selanjutnya"}
+                  : isWaitingForNextTimedBlock
+                    ? "Tunggu waktu sesi selesai"
+                    : currentIndex === totalQuestionsInSection - 1
+                      ? "Lanjut / Selesaikan Ujian"
+                      : "Soal Selanjutnya"}
               </button>
             </div>
           </div>
