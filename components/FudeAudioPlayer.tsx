@@ -41,9 +41,9 @@ export default function FudeAudioPlayer({
     const audio = audioRef.current;
     if (!audio) return;
 
-    audio.playbackRate = speed;
+    audio.playbackRate = examMode ? 1 : speed;
     audio.preservesPitch = true;
-  }, [speed]);
+  }, [speed, examMode]);
 
   const handleTogglePlayback = async () => {
     const audio = audioRef.current;
@@ -87,7 +87,7 @@ export default function FudeAudioPlayer({
         onLoadedMetadata={(event) => {
           const audio = event.currentTarget;
           const nextDuration = Number.isFinite(audio.duration) ? audio.duration : 0;
-          audio.playbackRate = speed;
+          audio.playbackRate = examMode ? 1 : speed;
           audio.preservesPitch = true;
           setDuration(nextDuration);
           setIsReady(true);
@@ -133,7 +133,13 @@ export default function FudeAudioPlayer({
               <Volume2 size={13} />
               Audio soal
             </span>
-            <AudioSpeedControl variant="compact" />
+            {examMode ? (
+              <span className="text-[10px] font-semibold text-[#8F8980]">
+                {playbackLocked ? "Sudah diputar" : "Satu kali putar"}
+              </span>
+            ) : (
+              <AudioSpeedControl variant="compact" />
+            )}
           </div>
 
           {!examMode && <input
