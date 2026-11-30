@@ -44,12 +44,12 @@ def fail(errors: list[str], message: str) -> None:
 
 
 def strip_ruby(value: str) -> str:
-    value = re.sub(r"<rt\\b[^>]*>[\\s\\S]*?</rt>", "", value, flags=re.IGNORECASE)
-    return re.sub(r"</?ruby\\b[^>]*>", "", value, flags=re.IGNORECASE)
+    value = re.sub(r"<rt\b[^>]*>[\s\S]*?</rt>", "", value, flags=re.IGNORECASE)
+    return re.sub(r"</?ruby\b[^>]*>", "", value, flags=re.IGNORECASE)
 
 
 def has_nested_ruby(value: str) -> bool:
-    return bool(re.search(r"<ruby\\b[^>]*>(?:(?!</ruby>)[\\s\\S])*<ruby\\b", value, re.IGNORECASE))
+    return bool(re.search(r"<ruby\b[^>]*>(?:(?!</ruby>)[\s\S])*<ruby\b", value, re.IGNORECASE))
 
 
 def local_public_file(url: str) -> Path | None:
@@ -117,7 +117,7 @@ def validate_question(
             segment_text = str(segment.get("text") or segment.get("jp") or "").strip()
             if not segment_text:
                 fail(errors, f"{label}: audioScript segment {segment_index} has no text")
-            if re.search(r"<ruby\\b|<rt\\b|<[^>]+>", segment_text, re.IGNORECASE):
+            if re.search(r"<ruby\b|<rt\b|<[^>]+>", segment_text, re.IGNORECASE):
                 fail(errors, f"{label}: audioScript segment {segment_index} contains markup")
             if not str(segment.get("voice_role") or "").strip():
                 fail(errors, f"{label}: audioScript segment {segment_index} has no voice_role")
@@ -134,7 +134,7 @@ def validate_question(
                 fail(errors, f"{label}: stimulus image does not exist or escapes public/: {stimulus}")
             elif image_path.suffix.lower() == ".svg":
                 svg = image_path.read_text(encoding="utf-8")
-                if not re.search(r"<svg\\b", svg, re.IGNORECASE) or not re.search(r"<path\\b", svg, re.IGNORECASE):
+                if not re.search(r"<svg\b", svg, re.IGNORECASE) or not re.search(r"<path\b", svg, re.IGNORECASE):
                     fail(errors, f"{label}: stimulus SVG is missing its illustration/arrow path")
         if not audio_options_only:
             fail(errors, f"{label}: verbal-expressions must use audio-only answer choices")
@@ -250,12 +250,12 @@ def main() -> int:
             )
 
     if errors:
-        print(f"\\nFAIL: {len(errors)} validation issue(s)")
+        print(f"\nFAIL: {len(errors)} validation issue(s)")
         for issue in errors:
             print(f"- {issue}")
         return 1
 
-    print(f"\\nPASS: {total_questions} listening questions validated.")
+    print(f"\nPASS: {total_questions} listening questions validated.")
     return 0
 
 
