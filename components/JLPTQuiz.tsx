@@ -1499,7 +1499,7 @@ export default function JLPTQuiz({
                     (section) => section.id === activeSection
                   )?.label}
                 </span>
-                {currentQ.itemType && getItemTypeLabel(currentQ.itemType) && (
+                {!isListeningExamItem && currentQ.itemType && getItemTypeLabel(currentQ.itemType) && (
                   <span className="rounded-md border border-[#33312E] bg-[#262523] px-2 py-1 text-[11px] font-semibold text-[#D9AD42]">
                     {getItemTypeLabel(currentQ.itemType)}
                   </span>
