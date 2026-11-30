@@ -1029,11 +1029,11 @@
                   "jp": "はい。家から図書館は近いですから、すぐ行きます。"
                 }
               ],
-              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は、このあとまず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、このあとまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。",
                 "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
-                "<ruby>本<rt>ほん</rt></ruby>を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>。",
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。",
                 "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>。"
               ],
               "answer": 1,
@@ -1120,11 +1120,11 @@
                   "jp": "はい。じゃ、朝ごはんを食べてから、駅へ行きます。"
                 }
               ],
-              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は、朝まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、朝まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>駅<rt>えき</rt></ruby>で<ruby>切符<rt>きっぷ</rt></ruby>を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>。",
+                "<ruby>駅<rt>えき</rt></ruby>で<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。",
                 "バスに乗ります。",
-                "<ruby>旅行<rt>りょこう</rt></ruby>のかばんを<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>。",
+                "<ruby>旅行<rt>りょこう</rt></ruby>のかばんを<ruby>買います<rt>かいます</rt></ruby>。",
                 "<ruby>家<rt>いえ</rt></ruby>で<ruby>朝ごはん<rt>あさごはん</rt></ruby>を食べます。"
               ],
               "answer": 3,
@@ -1193,11 +1193,11 @@
                   "jp": "わかりました。先に受付へ行きます。ありがとうございます。"
                 }
               ],
-              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、コピーをする前に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、コピーをする前に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>受付<rt>うけつけ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。",
                 "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
-                "コピー機を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>。",
+                "コピー機を<ruby>買います<rt>かいます</rt></ruby>。",
                 "<ruby>紙<rt>かみ</rt></ruby>を捨てます。"
               ],
               "answer": 0,
@@ -1244,7 +1244,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は、<ruby>遠足<rt>えんそく</rt></ruby>に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby><ruby>持って<rt>もって</rt></ruby><ruby>行きます<rt>いきます</rt></ruby>か。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>遠足<rt>えんそく</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby><ruby>持って<rt>もって</rt></ruby><ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
                 "<ruby>お弁当<rt>おべんとう</rt></ruby>と<ruby>水<rt>みず</rt></ruby>",
                 "<ruby>お弁当<rt>おべんとう</rt></ruby>だけ",
@@ -1307,11 +1307,11 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、<ruby>申し込み<rt>もうしこみ</rt></ruby>をしたあと、まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>申し込み<rt>もうしこみ</rt></ruby>をしたあと、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>先生<rt>せんせい</rt></ruby>に電話します",
                 "<ruby>受付<rt>うけつけ</rt></ruby>に<ruby>行きます<rt>いきます</rt></ruby>",
-                "<ruby><ruby>名前<rt>なまえ</rt></ruby><rt>なまえ</rt></ruby>を<ruby>書きます<rt>かきます</rt></ruby>",
+                "<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書きます<rt>かきます</rt></ruby>",
                 "<ruby>二階<rt>にかい</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>"
               ],
               "answer": 2,
@@ -1380,10 +1380,10 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>に着いてから、まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>に着いてから、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>二番線<rt>にばんせん</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>",
-                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>",
+                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>",
                 "<ruby>友達<rt>ともだち</rt></ruby>に電話します",
                 "<ruby>駅<rt>えき</rt></ruby>の外へ出ます"
               ],
@@ -1453,7 +1453,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は<ruby>買い物<rt>かいもの</rt></ruby>のあと、<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は<ruby>買い物<rt>かいもの</rt></ruby>のあと、<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>映画<rt>えいが</rt></ruby>を見ます",
                 "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>",
@@ -1548,7 +1548,7 @@
                   "jp": "わかりました。じゃ、土曜日の二時半に映画館の前ですね。"
                 }
               ],
-              "question": "<ruby>二<ruby>人<rt>ひと</rt></ruby><rt>ふたり</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>時<rt>なんじ</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>か。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>会いますか<rt>あいますか</rt></ruby>。",
               "options": [
                 "<ruby>午後<rt>ごご</rt></ruby>二時",
                 "<ruby>午後<rt>ごご</rt></ruby>三時",
@@ -1625,11 +1625,11 @@
                   "jp": "今週だけ、水曜日に行きます。"
                 }
               ],
-              "question": "妹さんは今週、<ruby><ruby>何<rt>なに</rt></ruby>曜日<rt>なんようび</rt></ruby>にピアノを習いますか。",
+              "question": "妹さんは今週、<ruby>何曜日<rt>なんようび</rt></ruby>にピアノを習いますか。",
               "options": [
                 "<ruby>火曜日<rt>かようび</rt></ruby>",
                 "<ruby>木曜日<rt>もくようび</rt></ruby>",
-                "<ruby><ruby>水<rt>みず</rt></ruby>曜日<rt>すいようび</rt></ruby>",
+                "<ruby>水曜日<rt>すいようび</rt></ruby>",
                 "<ruby>金曜日<rt>きんようび</rt></ruby>"
               ],
               "answer": 2,
@@ -1704,7 +1704,7 @@
                   "jp": "そうですか。いい買い物でしたね。"
                 }
               ],
-              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>が買ったシャツはいくらでしたか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>が買ったシャツはいくらでしたか。",
               "options": [
                 "三千円",
                 "千円",
@@ -1789,7 +1789,7 @@
                   "jp": "はい。図書館の前で待っていてください。終わったら電話します。"
                 }
               ],
-              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>友達<rt>ともだち</rt></ruby>とテニスをします。",
                 "<ruby>買い物<rt>かいもの</rt></ruby>をします。",
@@ -1892,7 +1892,7 @@
                   "jp": "わかりました。スーパーで四時に会いましょう。"
                 }
               ],
-              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>はスーパーで<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby><ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>か。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>はスーパーで<ruby>何を<rt>なにを</rt></ruby><ruby>買います<rt>かいます</rt></ruby>か。",
               "options": [
                 "肉とパン",
                 "じゃがいもとにんじんと牛乳",
@@ -1995,7 +1995,7 @@
                   "jp": "二時半に出ます。先に先生に本を返してから、図書館へ行きます。"
                 }
               ],
-              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は<ruby>図書館<rt>としょかん</rt></ruby>へ行く前に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は<ruby>図書館<rt>としょかん</rt></ruby>へ行く前に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べます。",
                 "<ruby>教室<rt>きょうしつ</rt></ruby>で日<ruby>本<rt>ほん</rt></ruby>語を勉強します。",
@@ -2064,7 +2064,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -2100,7 +2100,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -2136,7 +2136,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -2172,7 +2172,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -2208,7 +2208,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -3555,7 +3555,7 @@
                 "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>",
                 "<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>",
                 "<ruby>駅<rt>えき</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>",
-                "<ruby>友達<rt>ともだち</rt></ruby>を<ruby>待ちます<rt>まちます</rt></ruby>"
+                "<ruby>友達<rt>ともだち</rt></ruby>を待ちます"
               ],
               "answer": 1,
               "explanation": "Pria itu lupa tasnya di kelas, jadi ia akan pergi mengambil tas terlebih dahulu.",
@@ -3613,7 +3613,7 @@
                   "jp": "はい、スーパーへ行きます。"
                 }
               ],
-              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>昼ごはん<rt>ひるごはん</rt></ruby>のあと、どこへ<ruby>行きます<rt>いきます</rt></ruby>か。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>昼ごはん<rt>ひるごはん</rt></ruby>のあと、どこへ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
                 "スーパー",
                 "<ruby>銀行<rt>ぎんこう</rt></ruby>",
@@ -3676,12 +3676,12 @@
                   "jp": "わかりました。九時半に会いましょう。"
                 }
               ],
-              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>か。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>会いますか<rt>あいますか</rt></ruby>。",
               "options": [
                 "<ruby>九時<rt>くじ</rt></ruby>",
                 "<ruby>九時半<rt>くじはん</rt></ruby>",
                 "<ruby>十時<rt>じゅうじ</rt></ruby>",
-                "<ruby>十時<rt>じゅうじ</rt></ruby><ruby>半<rt>はん</rt></ruby>"
+                "十時半"
               ],
               "answer": 1,
               "explanation": "Mereka menyepakati pukul <ruby>九時半<rt>くじはん</rt></ruby> (setengah sepuluh).",
@@ -3720,10 +3720,10 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>を借りる前に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>を借りる前に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>本<rt>ほん</rt></ruby>を返します",
-                "<ruby><ruby>申し込み<rt>もうしこみ</rt></ruby>用<ruby>紙<rt>かみ</rt></ruby><rt>もうしこみようし</rt></ruby>を<ruby>書きます<rt>かきます</rt></ruby>",
+                "<ruby>申し込み用紙<rt>もうしこみようし</rt></ruby>を<ruby>書きます<rt>かきます</rt></ruby>",
                 "<ruby>二階<rt>にかい</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>",
                 "<ruby>友達<rt>ともだち</rt></ruby>を待ちます"
               ],
@@ -3805,12 +3805,12 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>二<ruby>人<rt>ひと</rt></ruby><rt>ふたり</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>に着いたあと、まず<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>に着いたあと、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "ホテルに入ります",
                 "<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べます",
                 "荷物を預けます",
-                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>"
+                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>"
               ],
               "answer": 2,
               "explanation": "Sebelum makan siang, mereka sepakat menitipkan koper di loker stasiun.",
@@ -3878,7 +3878,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は店で<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby><ruby><ruby>買います<rt>かいます</rt></ruby><rt>かいます</rt></ruby>か。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は店で<ruby>何を<rt>なにを</rt></ruby><ruby>買います<rt>かいます</rt></ruby>か。",
               "options": [
                 "牛乳と卵",
                 "卵とパン",
@@ -3951,7 +3951,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>の前に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>の前に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>部長<rt>ぶちょう</rt></ruby>に電話します",
                 "<ruby>資料<rt>しりょう</rt></ruby>をコピーします",
@@ -4044,7 +4044,7 @@
                 "<ruby>二時<rt>にじ</rt></ruby>",
                 "<ruby>二時半<rt>にじはん</rt></ruby>",
                 "<ruby>三時<rt>さんじ</rt></ruby>",
-                "<ruby>三時<rt>さんじ</rt></ruby><ruby>半<rt>はん</rt></ruby>"
+                "三時半"
               ],
               "answer": 2,
               "explanation": "Dialog menyebutkan bahwa film dimulai pukul <ruby>三時<rt>さんじ</rt></ruby>. Mereka bertemu lebih awal pada pukul dua setengah.",
@@ -4183,7 +4183,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "question": "<ruby>二<ruby>人<rt>ひと</rt></ruby><rt>ふたり</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>時<rt>なんじ</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>で<ruby>会います<rt>あいます</rt></ruby>か。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>で<ruby>会いますか<rt>あいますか</rt></ruby>。",
               "options": [
                 "九時",
                 "九時半",
@@ -4236,7 +4236,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "question": "<ruby>女の<ruby>人<rt>ひと</rt></ruby><rt>おんなのひと</rt></ruby>は、どの<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>か。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、どの<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
                 "一〇一<ruby>教室<rt>きょうしつ</rt></ruby>",
                 "二〇三<ruby>教室<rt>きょうしつ</rt></ruby>",
@@ -4299,7 +4299,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "question": "<ruby>男の<ruby>人<rt>ひと</rt></ruby><rt>おとこのひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>忘れましたか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は<ruby>何を<rt>なにを</rt></ruby>忘れましたか。",
               "options": [
                 "財布",
                 "携帯電話",
@@ -4362,7 +4362,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4398,7 +4398,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4434,7 +4434,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4470,7 +4470,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -4506,7 +4506,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -5754,12 +5754,12 @@
                   "jp": "はい。返したら、すぐ行きます。"
                 }
               ],
-              "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>授業<rt>じゅぎょう</rt></ruby>のあと、まず<ruby>何<rt>なに</rt></ruby>をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、授業のあと、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べます。",
-                "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>します。",
-                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>ります。",
-                "<ruby>本<rt>ほん</rt></ruby>を<ruby>買<rt>か</rt></ruby>います。"
+                "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べます。",
+                "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を返します。",
+                "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。",
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。"
               ],
               "answer": 1,
               "explanation": "Pria mengatakan ia harus mengembalikan buku ke perpustakaan sebelum makan siang. Jadi, kegiatan pertamanya adalah mengembalikan buku.",
@@ -5818,12 +5818,12 @@
                   "jp": "天気予報では雨が降らないそうですから、いりません。"
                 }
               ],
-              "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>何<rt>なに</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>きますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>何を<rt>なにを</rt></ruby><ruby>持って<rt>もって</rt></ruby><ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
-                "<ruby>傘<rt>かさ</rt></ruby>と<ruby>歯<rt>は</rt></ruby>ブラシ",
+                "傘と歯ブラシ",
                 "タオルと<ruby>傘<rt>かさ</rt></ruby>",
                 "<ruby>着替<rt>きが</rt></ruby>えとタオル",
-                "<ruby>歯<rt>は</rt></ruby>ブラシと<ruby>着替<rt>きが</rt></ruby>え"
+                "歯ブラシと着替え"
               ],
               "answer": 2,
               "explanation": "Wanita meminta pria membawa pakaian ganti dan handuk. Sikat gigi sudah tersedia di hotel, sedangkan payung tidak diperlukan.",
@@ -5882,7 +5882,7 @@
                   "jp": "あの建物の前です。"
                 }
               ],
-              "question": "<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、あと<ruby>何分<rt>なんぷん</rt></ruby><ruby>待<rt>ま</rt></ruby>ちますか。",
+              "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、あと何分待ちますか。",
               "options": [
                 "<ruby>五分<rt>ごふん</rt></ruby>",
                 "<ruby>十分<rt>じゅっぷん</rt></ruby>",
@@ -5946,11 +5946,11 @@
                   "jp": "十部お願いします。"
                 }
               ],
-              "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をしますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>の前に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。",
+                "<ruby>資料<rt>しりょう</rt></ruby>を作ります。",
                 "<ruby>資料<rt>しりょう</rt></ruby>をコピーします。",
-                "<ruby>会議室<rt>かいぎしつ</rt></ruby>を<ruby>掃除<rt>そうじ</rt></ruby>します。",
+                "<ruby>会議<rt>かいぎ</rt></ruby>室を掃除します。",
                 "<ruby>電話<rt>でんわ</rt></ruby>をかけます。"
               ],
               "answer": 1,
@@ -6010,7 +6010,7 @@
                   "jp": "いいですね。何時に会いましょうか。"
                 }
               ],
-              "question": "<ruby>二人<rt>ふたり</rt></ruby>はいつ<ruby>美術館<rt>びじゅつかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>はいつ美術館へ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
                 "<ruby>土曜日<rt>どようび</rt></ruby>",
                 "<ruby>日曜日<rt>にちようび</rt></ruby>",
@@ -6078,7 +6078,7 @@
                   "jp": "ええ、駅の受付へ行きます。"
                 }
               ],
-              "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、このあとどこへ<ruby>行<rt>い</rt></ruby>きますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、このあとどこへ<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
                 "<ruby>交番<rt>こうばん</rt></ruby>",
                 "<ruby>駅<rt>えき</rt></ruby>の<ruby>受付<rt>うけつけ</rt></ruby>",
@@ -6148,12 +6148,12 @@
                   "jp": "わかりました。三時までに送ります。"
                 }
               ],
-              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>今日<rt>きょう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、今日の<ruby>午後<rt>ごご</rt></ruby>、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>発表<rt>はっぴょう</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます。",
-                "<ruby>最後<rt>さいご</rt></ruby>のページを<ruby>作<rt>つく</rt></ruby>ります。",
-                "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>印刷<rt>いんさつ</rt></ruby>します。",
-                "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>します。"
+                "発表を聞きます。",
+                "最後のページを作ります。",
+                "<ruby>資料<rt>しりょう</rt></ruby>を印刷します。",
+                "<ruby>先生<rt>せんせい</rt></ruby>に電話します。"
               ],
               "answer": 1,
               "explanation": "Pria akan menyelesaikan halaman terakhir presentasi dan mengirimkannya sebelum pukul tiga.",
@@ -6216,8 +6216,8 @@
               "options": [
                 "<ruby>注文<rt>ちゅうもん</rt></ruby>した<ruby>料理<rt>りょうり</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
                 "<ruby>会計<rt>かいけい</rt></ruby>をします。",
-                "<ruby>水<rt>みず</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>ます。",
-                "<ruby>店<rt>みせ</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めます。"
+                "<ruby>水<rt>みず</rt></ruby>を<ruby>持って<rt>もって</rt></ruby>来ます。",
+                "店を閉めます。"
               ],
               "answer": 0,
               "explanation": "Pelayan mengatakan akan segera memeriksa pesanan yang belum datang sebelum memberi perkiraan waktu.",
@@ -6284,9 +6284,9 @@
                   "jp": "いいえ、今度は二階の三番教室です。"
                 }
               ],
-              "question": "<ruby>新<rt>あたら</rt></ruby>しいクラスは<ruby>何曜日<rt>なんようび</rt></ruby>にありますか。",
+              "question": "<ruby>新しい<rt>あたらしい</rt></ruby>クラスは<ruby>何曜日<rt>なんようび</rt></ruby>にありますか。",
               "options": [
-                "<ruby>月曜日<rt>げつようび</rt></ruby>と<ruby>水曜日<rt>すいようび</rt></ruby>",
+                "月曜日と<ruby>水曜日<rt>すいようび</rt></ruby>",
                 "<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>",
                 "<ruby>水曜日<rt>すいようび</rt></ruby>と<ruby>金曜日<rt>きんようび</rt></ruby>",
                 "<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>金曜日<rt>きんようび</rt></ruby>"
@@ -6338,7 +6338,7 @@
                   "jp": "そうですか。では、乗り換えます。"
                 }
               ],
-              "question": "<ruby>急行<rt>きゅうこう</rt></ruby>に<ruby>乗<rt>の</rt></ruby>ると、<ruby>空港<rt>くうこう</rt></ruby>までどのくらいかかりますか。",
+              "question": "急行に乗ると、<ruby>空港<rt>くうこう</rt></ruby>までどのくらいかかりますか。",
               "options": [
                 "<ruby>三十分<rt>さんじゅっぷん</rt></ruby>",
                 "<ruby>四十分<rt>よんじゅっぷん</rt></ruby>",
@@ -6396,12 +6396,12 @@
                   "jp": "いいえ、毎日海で泳いでいました。"
                 }
               ],
-              "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>旅行<rt>りょこう</rt></ruby>で<ruby>何<rt>なに</rt></ruby>をしましたか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は<ruby>旅行<rt>りょこう</rt></ruby>で<ruby>何を<rt>なにを</rt></ruby>しましたか。",
               "options": [
-                "<ruby>山<rt>やま</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>りました。",
-                "<ruby>海<rt>うみ</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>ぎました。",
-                "<ruby>美術館<rt>びじゅつかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
-                "<ruby>町<rt>まち</rt></ruby>を<ruby>案内<rt>あんない</rt></ruby>しました。"
+                "<ruby>山<rt>やま</rt></ruby>に登りました。",
+                "海で泳ぎました。",
+                "美術館へ行きました。",
+                "町を案内しました。"
               ],
               "answer": 1,
               "explanation": "Pria mengatakan bahwa ia setiap hari berenang di laut. Ia tidak pergi mendaki gunung.",
@@ -6456,12 +6456,12 @@
                   "jp": "わかりました。"
                 }
               ],
-              "question": "<ruby>書類<rt>しょるい</rt></ruby>はいつまでに<ruby>出<rt>だ</rt></ruby>さなければなりませんか。",
+              "question": "書類はいつまでに出さなければなりませんか。",
               "options": [
                 "<ruby>木曜日<rt>もくようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>",
-                "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>まで",
-                "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午前中<rt>ごぜんちゅう</rt></ruby>",
-                "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午前中<rt>ごぜんちゅう</rt></ruby>"
+                "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>五時まで",
+                "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>中",
+                "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>中"
               ],
               "answer": 1,
               "explanation": "Batas pengumpulan dokumen adalah Jumat sebelum loket tutup pukul 17.00.",
@@ -6580,10 +6580,10 @@
               ],
               "question": "<ruby>試験<rt>しけん</rt></ruby>はいつありますか。",
               "options": [
-                "<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>二十日<rt>はつか</rt></ruby>",
-                "<ruby>来月<rt>らいげつ</rt></ruby>の<ruby>二十日<rt>はつか</rt></ruby>",
-                "<ruby>来月<rt>らいげつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わり",
-                "<ruby>再来月<rt>さらいげつ</rt></ruby>の<ruby>二十日<rt>はつか</rt></ruby>"
+                "今月の二十日",
+                "来月の二十日",
+                "来月の終わり",
+                "再来月の二十日"
               ],
               "answer": 1,
               "explanation": "Wanita mengatakan bahwa ujian akan berlangsung tanggal 20 bulan depan. Akhir bulan depan adalah waktu hasilnya diumumkan.",
@@ -6642,12 +6642,12 @@
                   "jp": "はい。でも、家賃は少し高いです。"
                 }
               ],
-              "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>について、<ruby>正<rt>ただ</rt></ruby>しいものはどれですか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>について、<ruby>正しい<rt>ただしい</rt></ruby>ものはどれですか。",
               "options": [
-                "<ruby>会社<rt>かいしゃ</rt></ruby>から<ruby>遠<rt>とお</rt></ruby>いです。",
-                "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにあります。",
-                "<ruby>家賃<rt>やちん</rt></ruby>がとても<ruby>安<rt>やす</rt></ruby>いです。",
-                "<ruby>会社<rt>かいしゃ</rt></ruby>までバスで<ruby>一時間<rt>いちじかん</rt></ruby>です。"
+                "会社から遠いです。",
+                "<ruby>駅<rt>えき</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>にあります。",
+                "<ruby>家賃<rt>やちん</rt></ruby>がとても安いです。",
+                "会社までバスで一時間です。"
               ],
               "answer": 1,
               "explanation": "Apartemen pria berada dekat stasiun. Ia juga mengatakan bahwa kantor dapat dicapai dengan berjalan kaki sekitar sepuluh menit.",
@@ -6689,7 +6689,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q16.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -6725,7 +6725,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q17.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -6761,7 +6761,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q18.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -6797,7 +6797,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q19.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -6833,7 +6833,7 @@
             {
               "audioUrl": "/audio/jlpt-official/n4/set1-q20.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -6874,11 +6874,11 @@
                   "jp": "すみません、この近くに郵便局はありますか。"
                 }
               ],
-              "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "はい、あの<ruby>信号<rt>しんごう</rt></ruby>を<ruby>右<rt>みぎ</rt></ruby>に<ruby>曲<rt>ま</rt></ruby>がるとあります。",
-                "<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>で<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きました。",
-                "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>でした。"
+                "はい、あの信号を右に曲がるとあります。",
+                "郵便局で手<ruby>紙<rt>かみ</rt></ruby>を書きました。",
+                "昨日は雨でした。"
               ],
               "answer": 0,
               "explanation": "Pertanyaan menanyakan lokasi kantor pos. Jawaban yang tepat memberikan petunjuk arah.",
@@ -6919,11 +6919,11 @@
                   "jp": "この荷物、少し重いですね。持ちましょうか。"
                 }
               ],
-              "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "いいえ、<ruby>見<rt>み</rt></ruby>ませんでした。",
                 "ありがとうございます。お<ruby>願<rt>ねが</rt></ruby>いします。",
-                "<ruby>荷物<rt>にもつ</rt></ruby>は<ruby>昨日<rt>きのう</rt></ruby><ruby>届<rt>とど</rt></ruby>きました。"
+                "荷物は昨日届きました。"
               ],
               "answer": 1,
               "explanation": "<ruby>持<rt>も</rt></ruby>ちましょうか adalah tawaran untuk membantu membawa barang. Respons yang tepat adalah berterima kasih dan menerima bantuan.",
@@ -6964,11 +6964,11 @@
                   "jp": "明日の会議に出られなくなりました。田中さんに伝えてもらえますか。"
                 }
               ],
-              "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "はい、<ruby>伝<rt>つた</rt></ruby>えておきます。",
-                "いいえ、<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。",
-                "<ruby>明日<rt>あした</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れるそうです。"
+                "いいえ、<ruby>会議<rt>かいぎ</rt></ruby>を作ります。",
+                "明日は晴れるそうです。"
               ],
               "answer": 0,
               "explanation": "<ruby>伝<rt>つた</rt></ruby>えてもらえますか meminta bantuan menyampaikan pesan. Respons positif yang alami adalah はい、<ruby>伝<rt>つた</rt></ruby>えておきます.",
@@ -7009,10 +7009,10 @@
                   "jp": "このシャツ、少し大きいですね。もう少し小さいものはありますか。"
                 }
               ],
-              "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "はい、こちらのサイズはいかがですか。",
-                "いいえ、<ruby>昨日<rt>きのう</rt></ruby><ruby>買<rt>か</rt></ruby>いました。",
+                "いいえ、昨日買いました。",
                 "シャツを<ruby>洗<rt>あら</rt></ruby>いました。"
               ],
               "answer": 0,
@@ -7054,11 +7054,11 @@
                   "jp": "すみません、ここに車を止めてもいいですか。"
                 }
               ],
-              "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "はい、<ruby>昨日<rt>きのう</rt></ruby><ruby>止<rt>と</rt></ruby>めました。",
+                "はい、昨日止めました。",
                 "いいえ、ここは<ruby>駐車<rt>ちゅうしゃ</rt></ruby>できません。",
-                "<ruby>車<rt>くるま</rt></ruby>を<ruby>買<rt>か</rt></ruby>いたいです。"
+                "車を買いたいです。"
               ],
               "answer": 1,
               "explanation": "Pertanyaan meminta izin parkir. Jawaban yang relevan adalah memberi tahu bahwa kendaraan tidak boleh parkir di sana.",
@@ -7099,11 +7099,11 @@
                   "jp": "週末、よかったら一緒に映画を見に行きませんか。"
                 }
               ],
-              "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
-                "すみません、その<ruby>日<rt>ひ</rt></ruby>は<ruby>予定<rt>よてい</rt></ruby>があります。",
-                "<ruby>映画<rt>えいが</rt></ruby>は<ruby>二時間<rt>にじかん</rt></ruby>でした。",
-                "<ruby>映画館<rt>えいがかん</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くです。"
+                "すみません、その日は<ruby>予定<rt>よてい</rt></ruby>があります。",
+                "<ruby>映画<rt>えいが</rt></ruby>は二時間でした。",
+                "<ruby>映画<rt>えいが</rt></ruby>館は<ruby>駅<rt>えき</rt></ruby>の<ruby>近く<rt>ちかく</rt></ruby>です。"
               ],
               "answer": 0,
               "explanation": "Ini adalah ajakan. Jawaban yang tepat dapat menerima atau menolak dengan sopan; opsi pertama adalah penolakan sopan karena sudah ada rencana.",
@@ -7144,11 +7144,11 @@
                   "jp": "この漢字の読み方を教えていただけませんか。"
                 }
               ],
-              "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "もちろんです。どの<ruby>漢字<rt>かんじ</rt></ruby>ですか。",
-                "<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてください。",
-                "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>教室<rt>きょうしつ</rt></ruby>にいました。"
+                "漢字を書いてください。",
+                "昨日、<ruby>教室<rt>きょうしつ</rt></ruby>にいました。"
               ],
               "answer": 0,
               "explanation": "Permintaan <ruby>教<rt>おし</rt></ruby>えていただけませんか berarti meminta diajari. Respons positif yang alami adalah もちろんです.",
@@ -7189,11 +7189,11 @@
                   "jp": "もう昼ごはんを食べましたか。"
                 }
               ],
-              "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
               "options": [
                 "はい、さっき<ruby>食<rt>た</rt></ruby>べました。",
-                "はい、<ruby>明日<rt>あした</rt></ruby><ruby>食<rt>た</rt></ruby>べます。",
-                "いいえ、<ruby>昼<rt>ひる</rt></ruby>ごはんは<ruby>高<rt>たか</rt></ruby>いです。"
+                "はい、明日食べます。",
+                "いいえ、<ruby>昼ごはん<rt>ひるごはん</rt></ruby>は高いです。"
               ],
               "answer": 0,
               "explanation": "Pertanyaan menanyakan apakah makan siang sudah dilakukan. Jawaban yang paling langsung adalah はい、さっき<ruby>食<rt>た</rt></ruby>べました.",
@@ -8198,10 +8198,10 @@
               ],
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>印刷<rt>いんさつ</rt></ruby>する",
-                "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>内容<rt>ないよう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してもらう",
-                "<ruby>会議室<rt>かいぎしつ</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>する",
-                "<ruby>同僚<rt>どうりょう</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>する"
+                "<ruby>資料<rt>しりょう</rt></ruby>を印刷する",
+                "<ruby>部長<rt>ぶちょう</rt></ruby>に内容を<ruby>確認<rt>かくにん</rt></ruby>してもらう",
+                "<ruby>会議<rt>かいぎ</rt></ruby>室を予約する",
+                "同僚に電話する"
               ],
               "answer": 1,
               "explanation": "Pria itu akan meminta atasannya memeriksa isi dokumen terlebih dahulu.",
@@ -8256,12 +8256,12 @@
                   "jp": "そうですね。駅の近くにいい店があります。"
                 }
               ],
-              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>駅に着いた<rt>えきについた</rt></ruby>あと、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>に着いたあと、まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "ホテルに<ruby>入る<rt>はいる</rt></ruby>",
-                "<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を<ruby>食べる<rt>たべる</rt></ruby>",
+                "<ruby>昼ごはん<rt>ひるごはん</rt></ruby>を食べる",
                 "<ruby>買い物<rt>かいもの</rt></ruby>をする",
-                "<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗る<rt>のる</rt></ruby>"
+                "<ruby>電車<rt>でんしゃ</rt></ruby>に乗る"
               ],
               "answer": 1,
               "explanation": "Check-in baru dimulai pukul tiga, jadi mereka akan makan siang lebih dahulu.",
@@ -8314,12 +8314,12 @@
                   "jp": "わかりました。"
                 }
               ],
-              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、どんな<ruby>紙<rt>かみ</rt></ruby>を<ruby>使います<rt>つかいます</rt></ruby>か。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、どんな<ruby>紙<rt>かみ</rt></ruby>を使いますか。",
               "options": [
-                "<ruby>白い<rt>しろい</rt></ruby><ruby>紙<rt>かみ</rt></ruby>",
-                "<ruby>青い<rt>あおい</rt></ruby><ruby>紙<rt>かみ</rt></ruby>",
-                "<ruby>少し<rt>すこし</rt></ruby><ruby>厚い<rt>あつい</rt></ruby><ruby>紙<rt>かみ</rt></ruby>",
-                "<ruby>小さい<rt>ちいさい</rt></ruby><ruby>紙<rt>かみ</rt></ruby>"
+                "白い<ruby>紙<rt>かみ</rt></ruby>",
+                "青い<ruby>紙<rt>かみ</rt></ruby>",
+                "少し厚い<ruby>紙<rt>かみ</rt></ruby>",
+                "小さい<ruby>紙<rt>かみ</rt></ruby>"
               ],
               "answer": 2,
               "explanation": "Wanita meminta kertas yang sedikit tebal untuk rapat.",
@@ -8374,12 +8374,12 @@
                   "jp": "わかりました。朝、天気を確認しましょう。"
                 }
               ],
-              "question": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>強い<rt>つよい</rt></ruby><ruby>場合<rt>ばあい</rt></ruby>、<ruby>二人<rt>ふたり</rt></ruby>はどうしますか。",
+              "question": "雨が強い場合、<ruby>二人<rt>ふたり</rt></ruby>はどうしますか。",
               "options": [
-                "<ruby>旅行<rt>りょこう</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>する",
-                "<ruby>予定どおり<rt>よていどおり</rt></ruby><ruby>出かける<rt>でかける</rt></ruby>",
-                "<ruby>午後<rt>ごご</rt></ruby>から<ruby>出かける<rt>でかける</rt></ruby>",
-                "<ruby>別の<rt>べつの</rt></ruby><ruby>町<rt>まち</rt></ruby>へ<ruby>行く<rt>いく</rt></ruby>"
+                "<ruby>旅行<rt>りょこう</rt></ruby>を中止する",
+                "<ruby>予定<rt>よてい</rt></ruby>どおり出かける",
+                "<ruby>午後<rt>ごご</rt></ruby>から出かける",
+                "別の町へ行く"
               ],
               "answer": 0,
               "explanation": "Jika hujan deras, perjalanan dibatalkan.",
@@ -8431,8 +8431,8 @@
               "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、コピーをしたあと<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
                 "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>受付<rt>うけつけ</rt></ruby>に<ruby>持って<rt>もって</rt></ruby><ruby>行きます<rt>いきます</rt></ruby>。",
-                "<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。",
-                "<ruby>白い<rt>しろい</rt></ruby><ruby>紙<rt>かみ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。",
+                "<ruby>会議<rt>かいぎ</rt></ruby>を始めます。",
+                "白い<ruby>紙<rt>かみ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。",
                 "<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰ります<rt>かえります</rt></ruby>。"
               ],
               "answer": 0,
@@ -8482,7 +8482,7 @@
                   "jp": "わかりました。切符は先に買っておきます。"
                 }
               ],
-              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>に<ruby>集まります<rt>あつまります</rt></ruby>か。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>に集まりますか。",
               "options": [
                 "<ruby>八時<rt>はちじ</rt></ruby>",
                 "<ruby>八時半<rt>はちじはん</rt></ruby>",
@@ -8532,7 +8532,7 @@
                   "jp": "今日は道が混んでいるそうです。歩いても十五分ぐらいですから、歩きましょう。"
                 }
               ],
-              "question": "<ruby>二人<rt>ふたり</rt></ruby>は、このあと<ruby>駅<rt>えき</rt></ruby>までどうやって<ruby>行<rt>い</rt></ruby>きますか。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は、このあと<ruby>駅<rt>えき</rt></ruby>までどうやって<ruby>行きますか<rt>いきますか</rt></ruby>。",
               "options": [
                 "バスで",
                 "<ruby>電車<rt>でんしゃ</rt></ruby>で",
@@ -8588,12 +8588,12 @@
                   "jp": "いいえ、次の駅で乗り換えてください。空港行きは二番線です。"
                 }
               ],
-              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くために、次に<ruby><ruby>何<rt>なに</rt></ruby>を<rt>なにを</rt></ruby>しますか。",
+              "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>へ行くために、次に<ruby>何を<rt>なにを</rt></ruby>しますか。",
               "options": [
-                "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えます。",
-                "<ruby>今<rt>いま</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>降<rt>お</rt></ruby>ります。",
-                "<ruby>空港<rt>くうこう</rt></ruby>まで<ruby>歩<rt>ある</rt></ruby>きます。",
-                "<ruby>市役所<rt>しやくしょ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。"
+                "次の<ruby>駅<rt>えき</rt></ruby>で<ruby>乗り換えます<rt>のりかえます</rt></ruby>。",
+                "今の<ruby>駅<rt>えき</rt></ruby>で<ruby>降ります<rt>おります</rt></ruby>。",
+                "<ruby>空港<rt>くうこう</rt></ruby>まで<ruby>歩きます<rt>あるきます</rt></ruby>。",
+                "<ruby>市役所<rt>しやくしょ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。"
               ],
               "answer": 0,
               "explanation": "Ia harus berganti kereta di stasiun berikutnya, lalu naik kereta tujuan bandara di peron dua.",
@@ -8636,10 +8636,10 @@
                   "jp": "わかりました。"
                 }
               ],
-              "question": "バスは<ruby>何時<rt>なんじ</rt></ruby>に<ruby>出ます<rt>でます</rt></ruby>か。",
+              "question": "バスは<ruby>何時<rt>なんじ</rt></ruby>に出ますか。",
               "options": [
                 "<ruby>九時<rt>くじ</rt></ruby>",
-                "<ruby>九時<rt>くじ</rt></ruby><ruby>十分<rt>じゅっぷん</rt></ruby>",
+                "九時十分",
                 "<ruby>九時半<rt>くじはん</rt></ruby>",
                 "<ruby>十時<rt>じゅうじ</rt></ruby>"
               ],
@@ -8788,7 +8788,7 @@
                   "jp": "では、八時半ですね。"
                 }
               ],
-              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>集まります<rt>あつまります</rt></ruby>か。",
+              "question": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に集まりますか。",
               "options": [
                 "<ruby>七時半<rt>しちじはん</rt></ruby>",
                 "<ruby>八時<rt>はちじ</rt></ruby>",
@@ -8844,10 +8844,10 @@
               ],
               "question": "<ruby>会議<rt>かいぎ</rt></ruby>はいつありますか。",
               "options": [
-                "<ruby>火曜日<rt>かようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby><ruby>二時<rt>にじ</rt></ruby>",
-                "<ruby>水曜日<rt>すいようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby><ruby>二時<rt>にじ</rt></ruby>",
-                "<ruby>水曜日<rt>すいようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby><ruby>二時<rt>にじ</rt></ruby>",
-                "<ruby>木曜日<rt>もくようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby><ruby>二時<rt>にじ</rt></ruby>"
+                "<ruby>火曜日<rt>かようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>二時",
+                "<ruby>水曜日<rt>すいようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>二時",
+                "<ruby>水曜日<rt>すいようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>二時",
+                "<ruby>木曜日<rt>もくようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>二時"
               ],
               "answer": 1,
               "explanation": "Rapat dipindahkan ke hari Rabu pukul dua siang.",
@@ -8936,12 +8936,12 @@
                   "jp": "はい。でも、二枚買うと一枚二千五百円になります。"
                 }
               ],
-              "question": "シャツを<ruby>二枚<rt>にまい</rt></ruby><ruby>買<rt>か</rt></ruby>うと、<ruby>一枚<rt>いちまい</rt></ruby>いくらですか。",
+              "question": "シャツを<ruby>二枚<rt>にまい</rt></ruby>買うと、一枚いくらですか。",
               "options": [
                 "<ruby>二千円<rt>にせんえん</rt></ruby>",
                 "<ruby>二千五百円<rt>にせんごひゃくえん</rt></ruby>",
                 "<ruby>三千円<rt>さんぜんえん</rt></ruby>",
-                "<ruby>三<rt>みっ</rt></ruby><ruby>千五百円<rt>せんごひゃくえん</rt></ruby>"
+                "三千五百円"
               ],
               "answer": 1,
               "explanation": "Jika membeli dua, harga tiap kemeja menjadi 2.500 yen.",
@@ -8971,7 +8971,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q16.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9007,7 +9007,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q17.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9043,7 +9043,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q18.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9079,7 +9079,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q19.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9115,7 +9115,7 @@
               "itemType": "verbal-expressions",
               "audioUrl": "/audio/jlpt-official/n4/set2-q20.mp3",
               "dialogue": [],
-              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby><ruby>何<rt>なに</rt></ruby>と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
+              "question": "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言います<rt>いいます</rt></ruby>か。",
               "options": [
                 "1",
                 "2",
@@ -9156,10 +9156,10 @@
                   "jp": "この書類、今日中に出さなければなりませんか。"
                 }
               ],
-              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答えます<rt>こたえます</rt></ruby>か。",
+              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "はい、<ruby>今日<rt>きょう</rt></ruby>の<ruby>五時<rt>ごじ</rt></ruby>までに<ruby>お願いします<rt>おねがいします</rt></ruby>",
-                "いいえ、<ruby>昨日<rt>きのう</rt></ruby><ruby>出しました<rt>だしました</rt></ruby>",
+                "はい、今日の五時までにお願いします",
+                "いいえ、昨日出しました",
                 "はい、ここで<ruby>食べます<rt>たべます</rt></ruby>"
               ],
               "answer": 0,
@@ -9201,11 +9201,11 @@
                   "jp": "駅までどうやって行けばいいですか。"
                 }
               ],
-              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答えます<rt>こたえます</rt></ruby>か。",
+              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "この<ruby>道を<rt>みちを</rt></ruby>まっすぐ<ruby>行ってください<rt>いってください</rt></ruby>",
-                "<ruby>駅<rt>えき</rt></ruby>は<ruby>八時<rt>はちじ</rt></ruby>に<ruby>閉まります<rt>しまります</rt></ruby>",
-                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>二枚<rt>にまい</rt></ruby><ruby>買いました<rt>かいました</rt></ruby>"
+                "この道をまっすぐ行ってください",
+                "<ruby>駅<rt>えき</rt></ruby>は八時に閉まります",
+                "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>二枚<rt>にまい</rt></ruby>買いました"
               ],
               "answer": 0,
               "explanation": "Pertanyaan menanyakan cara menuju stasiun, jadi berikan petunjuk arah.",
@@ -9246,7 +9246,7 @@
                   "jp": "すみません、もう少しゆっくり話していただけませんか。"
                 }
               ],
-              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答えます<rt>こたえます</rt></ruby>か。",
+              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
                 "はい、わかりました",
                 "いいえ、<ruby>話しませんでした<rt>はなしませんでした</rt></ruby>",
@@ -9291,10 +9291,10 @@
                   "jp": "週末、何か予定がありますか。"
                 }
               ],
-              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答えます<rt>こたえます</rt></ruby>か。",
+              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "<ruby>土曜日<rt>どようび</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>映画<rt>えいが</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>つもりです",
-                "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が<ruby>降りました<rt>ふりました</rt></ruby>",
+                "<ruby>土曜日<rt>どようび</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>映画<rt>えいが</rt></ruby>を見るつもりです",
+                "昨日は雨が降りました",
                 "<ruby>駅<rt>えき</rt></ruby>はあそこにあります"
               ],
               "answer": 0,
@@ -9376,11 +9376,11 @@
                   "jp": "すみません、このバスは駅へ行きますか。"
                 }
               ],
-              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答えます<rt>こたえます</rt></ruby>か。",
+              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "はい、<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>止<rt>と</rt></ruby>まります。",
-                "<ruby>駅<rt>えき</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>買いました<rt>かいました</rt></ruby>。",
-                "<ruby>三時<rt>さんじ</rt></ruby>に<ruby>始まります<rt>はじまります</rt></ruby>。"
+                "はい、<ruby>駅<rt>えき</rt></ruby>の前に止まります。",
+                "<ruby>駅<rt>えき</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を買いました。",
+                "三時に<ruby>始まります<rt>はじまります</rt></ruby>。"
               ],
               "answer": 0,
               "explanation": "Pertanyaan menanyakan apakah bus menuju stasiun; jawaban yang sesuai mengonfirmasi.",
@@ -9421,10 +9421,10 @@
                   "jp": "明日のパーティーに来られますか。"
                 }
               ],
-              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答えます<rt>こたえます</rt></ruby>か。",
+              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
                 "はい、ぜひ<ruby>行<rt>い</rt></ruby>きたいです。",
-                "<ruby>昨日<rt>きのう</rt></ruby><ruby>行きました<rt>いきました</rt></ruby>。",
+                "昨日行きました。",
                 "パーティーは<ruby>広い<rt>ひろい</rt></ruby>です。"
               ],
               "answer": 0,
@@ -9466,11 +9466,11 @@
                   "jp": "この書類をいつまでに出せばいいですか。"
                 }
               ],
-              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答えます<rt>こたえます</rt></ruby>か。",
+              "question": "<ruby>何と<rt>なんと</rt></ruby><ruby>答え<rt>こたえ</rt></ruby>ますか。",
               "options": [
-                "<ruby>金曜日<rt>きんようび</rt></ruby>までに<ruby>お願いします<rt>おねがいします</rt></ruby>。",
-                "<ruby>書類<rt>しょるい</rt></ruby>は<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>です。",
-                "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>読みます<rt>よみます</rt></ruby>。"
+                "<ruby>金曜日<rt>きんようび</rt></ruby>までにお願いします。",
+                "書類は机の上です。",
+                "毎朝読みます。"
               ],
               "answer": 0,
               "explanation": "Pertanyaan menanyakan tenggat waktu, sehingga jawaban menyebutkan batas hari Jumat.",
