@@ -1002,7 +1002,7 @@
           ],
           "listening": [
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q01.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q01.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -1091,7 +1091,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q02.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q02.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -1166,7 +1166,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q03.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q03.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -1303,7 +1303,8 @@
                   "jp": "女の人は、まずどこへ行きますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q04.mp3"
             },
             {
               "itemType": "task-based-comprehension",
@@ -1368,7 +1369,8 @@
                   "jp": "男の人は、学校のあと、まず何をしますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q05.mp3"
             },
             {
               "itemType": "task-based-comprehension",
@@ -1433,7 +1435,8 @@
                   "jp": "女の人は、出かける前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q06.mp3"
             },
             {
               "itemType": "task-based-comprehension",
@@ -1498,10 +1501,11 @@
                   "jp": "二人は、映画の前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q07.mp3"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q04.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q08.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -1581,7 +1585,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q05.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q09.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -1665,7 +1669,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q06.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q10.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -1740,7 +1744,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q07.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q11.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -1842,7 +1846,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q08.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q12.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -1944,7 +1948,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q09.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q13.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -2062,9 +2066,8 @@
               "answer": 0,
               "explanation": "Tempatnya adalah rumah teman dan kita baru masuk. Ungkapan yang sesuai adalah おじゃまします.",
               "illustration": {
-                "id": "n5-s1-v01",
                 "description": "Seorang anak berdiri di depan pintu rumah temannya, pemilik rumah membuka pintu dan menyambutnya.",
-                "asset": "/images/jlpt/n5/n5-set-1-v01.svg"
+                "asset": "/images/jlpt/n5/set1-v01.svg"
               },
               "listeningPart": 3,
               "responseMode": "illustration-audio-options",
@@ -2104,7 +2107,8 @@
                   "jp": "三番。おやすみなさい",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q14.mp3"
             },
             {
               "itemType": "verbal-expressions",
@@ -2123,9 +2127,8 @@
               "answer": 1,
               "explanation": "Guru membantu membawakan buku, jadi ungkapan terima kasih paling tepat.",
               "illustration": {
-                "id": "n5-s1-v02",
                 "description": "Seorang guru menyerahkan beberapa buku kepada murid yang menerimanya dengan sopan.",
-                "asset": "/images/jlpt/n5/n5-set-1-v02.svg"
+                "asset": "/images/jlpt/n5/set1-v02.svg"
               },
               "listeningPart": 3,
               "responseMode": "illustration-audio-options",
@@ -2160,7 +2163,8 @@
                   "jp": "三番。いってきます",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q15.mp3"
             },
             {
               "itemType": "verbal-expressions",
@@ -2179,9 +2183,8 @@
               "answer": 2,
               "explanation": "Karena tidak sengaja menginjak kaki teman, orang itu harus meminta maaf.",
               "illustration": {
-                "id": "n5-s1-v03",
                 "description": "Dua teman berdiri berhadapan; satu orang tidak sengaja menginjak kaki temannya dan terlihat meminta maaf.",
-                "asset": "/images/jlpt/n5/n5-set-1-v03.svg"
+                "asset": "/images/jlpt/n5/set1-v03.svg"
               },
               "listeningPart": 3,
               "responseMode": "illustration-audio-options",
@@ -2216,7 +2219,8 @@
                   "jp": "三番。ごめんなさい",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q16.mp3"
             },
             {
               "itemType": "verbal-expressions",
@@ -2235,9 +2239,8 @@
               "answer": 1,
               "explanation": "Setelah menerima barang dari pegawai toko, ungkapan terima kasih adalah yang paling sesuai.",
               "illustration": {
-                "id": "n5-s1-v04",
                 "description": "Pelanggan menerima kantong belanja dari pegawai toko di meja kasir.",
-                "asset": "/images/jlpt/n5/n5-set-1-v04.svg"
+                "asset": "/images/jlpt/n5/set1-v04.svg"
               },
               "listeningPart": 3,
               "responseMode": "illustration-audio-options",
@@ -2272,7 +2275,8 @@
                   "jp": "三番。おかえりなさい",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q17.mp3"
             },
             {
               "itemType": "verbal-expressions",
@@ -2291,9 +2295,8 @@
               "answer": 0,
               "explanation": "Saat bertemu guru pada pagi hari, salam yang sopan adalah おはようございます.",
               "illustration": {
-                "id": "n5-s1-v05",
                 "description": "Seorang murid membungkuk kecil menyapa gurunya di koridor sekolah pada pagi hari.",
-                "asset": "/images/jlpt/n5/n5-set-1-v05.svg"
+                "asset": "/images/jlpt/n5/set1-v05.svg"
               },
               "listeningPart": 3,
               "responseMode": "illustration-audio-options",
@@ -2328,10 +2331,11 @@
                   "jp": "三番。いってらっしゃい",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q18.mp3"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q10.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q19.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -2383,7 +2387,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q11.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q20.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -2430,7 +2434,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set1-q12.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q21.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -2520,7 +2524,8 @@
                   "jp": "三番。駅で買いました",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q22.mp3"
             },
             {
               "itemType": "quick-response",
@@ -2566,7 +2571,8 @@
                   "jp": "三番。窓は大きいです",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q23.mp3"
             },
             {
               "itemType": "quick-response",
@@ -2612,7 +2618,8 @@
                   "jp": "三番。日曜日に帰りました",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set1-q24.mp3"
             }
           ]
         },
@@ -2662,7 +2669,8 @@
             "3": 3,
             "4": 3
           },
-          "note": "Jumlah mengikuti pola latihan resmi yang umum dipakai; jumlah pada ujian aktual dapat bervariasi."
+          "note": "Jumlah mengikuti pola latihan resmi yang umum dipakai; jumlah pada ujian aktual dapat bervariasi.",
+          "audioFolder": "/audio/jlpt-rebuild/n5/"
         }
       },
       {
@@ -3671,7 +3679,7 @@
           "listening": [
             {
               "itemType": "task-based-comprehension",
-              "audioUrl": "/audio/jlpt/n5/set2-q01.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q01.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -3742,7 +3750,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "audioUrl": "/audio/jlpt/n5/set2-q02.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q02.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -3808,7 +3816,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "audioUrl": "/audio/jlpt/n5/set2-q03.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q03.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -3935,7 +3943,8 @@
                   "jp": "女の人は、銀行のあと、どこへ行きますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q04.mp3"
             },
             {
               "itemType": "task-based-comprehension",
@@ -4000,7 +4009,8 @@
                   "jp": "男の人は、家を出る前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q05.mp3"
             },
             {
               "itemType": "task-based-comprehension",
@@ -4065,7 +4075,8 @@
                   "jp": "女の人は、図書館へ行く前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q06.mp3"
             },
             {
               "itemType": "task-based-comprehension",
@@ -4130,11 +4141,12 @@
                   "jp": "二人は、駅に着いてからまず何をしますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q07.mp3"
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n5/set2-q04.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q08.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4196,7 +4208,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n5/set2-q05.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q09.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -4253,7 +4265,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n5/set2-q06.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q10.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4362,7 +4374,8 @@
                   "jp": "バスは何時に出ますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q11.mp3"
             },
             {
               "itemType": "key-point-comprehension",
@@ -4418,7 +4431,8 @@
                   "jp": "男の人は、何曜日に休みますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q12.mp3"
             },
             {
               "itemType": "key-point-comprehension",
@@ -4474,11 +4488,12 @@
                   "jp": "女の人は、どの部屋に住んでいますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q13.mp3"
             },
             {
               "itemType": "verbal-expressions",
-              "audioUrl": "/audio/jlpt/n5/set2-q07.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q14.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -4531,11 +4546,15 @@
                   "jp": "三番。おやすみなさい",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Seorang murid tiba di rumah temannya; ibu teman membuka pintu dan menyambutnya.",
+                "asset": "/images/jlpt/n5/set2-v01.svg"
+              }
             },
             {
               "itemType": "verbal-expressions",
-              "audioUrl": "/audio/jlpt/n5/set2-q08.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q15.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4583,11 +4602,15 @@
                   "jp": "三番。ごちそうさまでした",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Seorang murid mengangkat tangan di kelas untuk meminta guru mengulang penjelasan dengan lebih pelan.",
+                "asset": "/images/jlpt/n5/set2-v02.svg"
+              }
             },
             {
               "itemType": "verbal-expressions",
-              "audioUrl": "/audio/jlpt/n5/set2-q09.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q16.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -4635,7 +4658,11 @@
                   "jp": "三番。いらっしゃいませ",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Seorang teman memberikan kotak hadiah kecil kepada temannya.",
+                "asset": "/images/jlpt/n5/set2-v03.svg"
+              }
             },
             {
               "itemType": "verbal-expressions",
@@ -4643,7 +4670,7 @@
               "dialogue": [
                 {
                   "speaker": "female",
-                  "jp": "友達の誕生日パーティーに招待されました。友達に会ったとき、最初に何と言いますか。"
+                  "jp": "友達の誕生日パーティーに招待されました。友達に会ったとき、最初に。"
                 }
               ],
               "options": [
@@ -4654,9 +4681,8 @@
               "answer": 0,
               "explanation": "Situasinya adalah pesta ulang tahun teman. Ucapan yang tepat adalah お誕生日おめでとう.",
               "illustration": {
-                "id": "n5-s2-v01",
-                "description": "Seorang anak datang ke pesta ulang tahun temannya dan menyapa pemilik pesta.",
-                "asset": "/images/jlpt/n5/n5-set-2-v01.svg"
+                "description": "Seorang anak datang ke pesta ulang tahun dan menyapa temannya di dekat meja kue.",
+                "asset": "/images/jlpt/n5/set2-v04.svg"
               },
               "listeningPart": 3,
               "responseMode": "illustration-audio-options",
@@ -4691,7 +4717,8 @@
                   "jp": "三番。お先に失礼します",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q17.mp3"
             },
             {
               "itemType": "verbal-expressions",
@@ -4710,9 +4737,8 @@
               "answer": 1,
               "explanation": "Teman meminjamkan payung, jadi kita mengucapkan terima kasih.",
               "illustration": {
-                "id": "n5-s2-v02",
-                "description": "Seorang teman menyerahkan payung kepada temannya yang kehujanan.",
-                "asset": "/images/jlpt/n5/n5-set-2-v02.svg"
+                "description": "Seorang anak meminjam payung dari temannya yang berdiri di bawah atap saat hujan.",
+                "asset": "/images/jlpt/n5/set2-v05.svg"
               },
               "listeningPart": 3,
               "responseMode": "illustration-audio-options",
@@ -4747,11 +4773,12 @@
                   "jp": "三番。いただきます",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q18.mp3"
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n5/set2-q10.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q19.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4803,7 +4830,7 @@
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n5/set2-q11.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q20.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -4850,7 +4877,7 @@
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n5/set2-q12.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q21.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -4939,7 +4966,8 @@
                   "jp": "三番。三時に行きます",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q22.mp3"
             },
             {
               "itemType": "quick-response",
@@ -4985,7 +5013,8 @@
                   "jp": "三番。昨日飲みました",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q23.mp3"
             },
             {
               "itemType": "quick-response",
@@ -5031,7 +5060,8 @@
                   "jp": "三番。切符を買いました",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n5/set2-q24.mp3"
             }
           ]
         },
@@ -5081,7 +5111,8 @@
             "3": 3,
             "4": 3
           },
-          "note": "Jumlah mengikuti pola latihan resmi yang umum dipakai; jumlah pada ujian aktual dapat bervariasi."
+          "note": "Jumlah mengikuti pola latihan resmi yang umum dipakai; jumlah pada ujian aktual dapat bervariasi.",
+          "audioFolder": "/audio/jlpt-rebuild/n5/"
         }
       }
     ]
@@ -5996,7 +6027,7 @@
           ],
           "listening": [
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q01.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q01.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -6067,7 +6098,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q02.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q02.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -6133,7 +6164,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q03.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q03.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -6199,7 +6230,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q04.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q04.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -6265,7 +6296,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q05.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q05.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -6331,7 +6362,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q06.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q06.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -6468,7 +6499,8 @@
                   "jp": "女の人は、会議が始まる前にまず何をしますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q07.mp3"
             },
             {
               "itemType": "task-based-comprehension",
@@ -6533,10 +6565,11 @@
                   "jp": "男の人は、駅に着いたらまず何をしますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q08.mp3"
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q07.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q09.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -6607,7 +6640,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q08.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q10.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -6673,7 +6706,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q09.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q11.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -6730,7 +6763,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q10.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q12.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -6787,7 +6820,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q11.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q13.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -6853,7 +6886,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q12.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q14.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -6910,7 +6943,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q13.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q15.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -6976,11 +7009,11 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q16.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q16.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
-                  "jp": "友達の家に招待されました。玄関で友達のお母さんに会いました。何と言いますか。"
+                  "jp": "友達の家に招待されました。玄関で友達のお母さんに会いました。"
                 }
               ],
               "question": "この人は何と言いますか。",
@@ -7030,14 +7063,18 @@
                   "jp": "三番。ごちそうさまでした。",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Seorang tamu berdiri di pintu masuk rumah; ibu temannya mempersilakan masuk.",
+                "asset": "/images/jlpt/n4/set1-v01.svg"
+              }
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q17.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q17.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
-                  "jp": "レストランで、店員が水を持って来てくれました。何と言いますか。"
+                  "jp": "レストランで、店員が水を持って来てくれました。"
                 }
               ],
               "question": "この人は何と言いますか。",
@@ -7082,14 +7119,18 @@
                   "jp": "三番。いってきます。",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Pelayan restoran meletakkan segelas air di meja pelanggan.",
+                "asset": "/images/jlpt/n4/set1-v02.svg"
+              }
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q18.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q18.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
-                  "jp": "友達が新しい服を買いました。とても似合っていると思います。何と言いますか。"
+                  "jp": "友達が新しい服を買いました。とても似合っていると思います。"
                 }
               ],
               "question": "この人は何と言いますか。",
@@ -7134,14 +7175,18 @@
                   "jp": "三番。よく似合っていますね。",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Dua teman berbicara; seorang teman mengenakan pakaian baru dan temannya memujinya.",
+                "asset": "/images/jlpt/n4/set1-v03.svg"
+              }
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q19.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q19.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
-                  "jp": "友達が駅まで車で送ってくれました。車を降りるとき、何と言いますか。"
+                  "jp": "友達が駅まで車で送ってくれました。車を降りるとき、。"
                 }
               ],
               "question": "この人は何と言いますか。",
@@ -7186,14 +7231,18 @@
                   "jp": "三番。ただいま。",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Seorang penumpang keluar dari mobil; pengemudi tetap duduk di dalam mobil.",
+                "asset": "/images/jlpt/n4/set1-v04.svg"
+              }
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q20.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q20.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
-                  "jp": "会社で、初めて会う人を紹介されました。最初に何と言いますか。"
+                  "jp": "会社で、初めて会う人を紹介されました。最初に。"
                 }
               ],
               "question": "この人は何と言いますか。",
@@ -7238,10 +7287,14 @@
                   "jp": "三番。お疲れさまでした。",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Dua rekan kerja bertemu untuk pertama kali di kantor dan saling membungkuk memberi salam.",
+                "asset": "/images/jlpt/n4/set1-v05.svg"
+              }
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q21.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q21.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -7293,7 +7346,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q22.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q22.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -7340,7 +7393,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q23.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q23.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -7387,7 +7440,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q24.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q24.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -7434,7 +7487,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q25.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q25.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -7481,7 +7534,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q26.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q26.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -7528,7 +7581,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q27.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q27.mp3",
               "dialogue": [
                 {
                   "speaker": "Pria",
@@ -7575,7 +7628,7 @@
               ]
             },
             {
-              "audioUrl": "/audio/jlpt/n4/set1-q28.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set1-q28.mp3",
               "dialogue": [
                 {
                   "speaker": "Wanita",
@@ -7669,7 +7722,8 @@
             "3": 3,
             "4": 3
           },
-          "note": "Jumlah mengikuti pola latihan resmi yang umum dipakai; jumlah pada ujian aktual dapat bervariasi."
+          "note": "Jumlah mengikuti pola latihan resmi yang umum dipakai; jumlah pada ujian aktual dapat bervariasi.",
+          "audioFolder": "/audio/jlpt-rebuild/n4/"
         }
       },
       {
@@ -8580,7 +8634,7 @@
           "listening": [
             {
               "itemType": "task-based-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q01.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q01.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -8651,7 +8705,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q02.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q02.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -8708,7 +8762,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q03.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q03.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -8774,7 +8828,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q04.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q04.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -8831,7 +8885,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q17.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q05.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -8888,7 +8942,7 @@
             },
             {
               "itemType": "task-based-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q18.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q06.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9006,7 +9060,8 @@
                   "jp": "女の人は、出発する前に何を確認しますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q07.mp3"
             },
             {
               "itemType": "task-based-comprehension",
@@ -9071,11 +9126,12 @@
                   "jp": "男の人は、レポートを出す前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q08.mp3"
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q05.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q09.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9137,7 +9193,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q06.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q10.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9194,7 +9250,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q07.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q11.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9242,7 +9298,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q08.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q12.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9299,7 +9355,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q19.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q13.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9347,7 +9403,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q20.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q14.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9395,7 +9451,7 @@
             },
             {
               "itemType": "key-point-comprehension",
-              "audioUrl": "/audio/jlpt/n4/set2-q21.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q15.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9452,7 +9508,7 @@
             },
             {
               "itemType": "verbal-expressions",
-              "audioUrl": "/audio/jlpt/n4/set2-q09.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q16.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9505,11 +9561,15 @@
                   "jp": "三番。どうぞお入りください",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Seorang teman membantu memindahkan kardus besar ke rumah baru.",
+                "asset": "/images/jlpt/n4/set2-v01.svg"
+              }
             },
             {
               "itemType": "verbal-expressions",
-              "audioUrl": "/audio/jlpt/n4/set2-q10.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q17.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9557,11 +9617,15 @@
                   "jp": "三番。お会計をお願いします",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Pelanggan menunjukkan barang yang rusak kepada pegawai toko di meja layanan.",
+                "asset": "/images/jlpt/n4/set2-v02.svg"
+              }
             },
             {
               "itemType": "verbal-expressions",
-              "audioUrl": "/audio/jlpt/n4/set2-q11.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q18.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9609,11 +9673,15 @@
                   "jp": "三番。いただきます",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Seorang tamu berpamitan kepada tuan rumah di dekat pintu rumah.",
+                "asset": "/images/jlpt/n4/set2-v03.svg"
+              }
             },
             {
               "itemType": "verbal-expressions",
-              "audioUrl": "/audio/jlpt/n4/set2-q12.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q19.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9661,11 +9729,15 @@
                   "jp": "三番。何時に始まりますか",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Dalam rapat kantor, seorang peserta mengangkat tangan sebelum menyampaikan pendapat.",
+                "asset": "/images/jlpt/n4/set2-v04.svg"
+              }
             },
             {
               "itemType": "verbal-expressions",
-              "audioUrl": "/audio/jlpt/n4/set2-q25.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q20.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9713,11 +9785,15 @@
                   "jp": "三番。ごちそうさまでした。",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "illustration": {
+                "description": "Seorang rekan kerja membantu membawa tumpukan dokumen di kantor.",
+                "asset": "/images/jlpt/n4/set2-v05.svg"
+              }
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n4/set2-q13.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q21.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9769,7 +9845,7 @@
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n4/set2-q14.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q22.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9816,7 +9892,7 @@
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n4/set2-q15.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q23.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -9863,7 +9939,7 @@
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n4/set2-q16.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q24.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9910,7 +9986,7 @@
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n4/set2-q26.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q25.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -9957,7 +10033,7 @@
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n4/set2-q27.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q26.mp3",
               "dialogue": [
                 {
                   "speaker": "female",
@@ -10004,7 +10080,7 @@
             },
             {
               "itemType": "quick-response",
-              "audioUrl": "/audio/jlpt/n4/set2-q28.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q27.mp3",
               "dialogue": [
                 {
                   "speaker": "male",
@@ -10093,7 +10169,8 @@
                   "jp": "三番。机の上にあります",
                   "pauseAfterMs": 900
                 }
-              ]
+              ],
+              "audioUrl": "/audio/jlpt-rebuild/n4/set2-q28.mp3"
             }
           ]
         },
@@ -10143,7 +10220,8 @@
             "3": 3,
             "4": 3
           },
-          "note": "Jumlah mengikuti pola latihan resmi yang umum dipakai; jumlah pada ujian aktual dapat bervariasi."
+          "note": "Jumlah mengikuti pola latihan resmi yang umum dipakai; jumlah pada ujian aktual dapat bervariasi.",
+          "audioFolder": "/audio/jlpt-rebuild/n4/"
         }
       }
     ]
