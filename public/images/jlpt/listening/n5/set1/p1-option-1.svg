@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="640" viewBox="0 0 800 640" role="img" aria-label="Rak buku perpustakaan">
+<rect width="800" height="640" fill="#fff"/>
+<g fill="none" stroke="#242424" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M175 170H625V500H175Z"/><path d="M210 220H310V475H210Z M330 200H430V475H330Z M450 235H590V475H450Z"/><path d="M210 275H310 M330 295H430 M450 330H590"/></g>
+</svg>
