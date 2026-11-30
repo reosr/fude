@@ -6,7 +6,7 @@ Status: working specification for the `jlpt-listening-official-style` branch.
 
 Create original N5 and N4 listening practice sets that follow the structure and response mechanics of the JLPT official sample materials. Do not copy official questions, scripts, illustrations, audio, or answer keys.
 
-The current Fude repository contains two N5 sets of 12 questions and two N4 sets of 28 questions. The target is to make **each practice set a complete listening section**, not split one exam across two half-sets.
+The original repository had two N5 sets of 12 questions and two N4 sets of 28 questions. This branch expands them into **two complete listening practice sets per level**: 24 questions per N5 set and 28 per N4 set, for 104 planned question-audio tracks in total.
 
 ## Reference blueprint
 
