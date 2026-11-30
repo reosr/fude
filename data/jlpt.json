@@ -4,8 +4,1002 @@
     "sets": [
       {
         "id": "n5-set-1",
-        "title": "Latihan JLPT N5 – Simulasi Listening 1",
+        "title": "Latihan JLPT N5 – Set Latihan 1",
         "sections": {
+          "vocab": [
+            {
+              "question": "「友達」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "options": [
+                "ともたち",
+                "ゆうだち",
+                "ともだち",
+                "ゆうたち"
+              ],
+              "answer": 2,
+              "explanation": "友達 dibaca ともだち, artinya teman. Dalam kata ini, 友 dibaca とも.",
+              "itemType": "kanji-reading"
+            },
+            {
+              "question": "「毎朝」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "options": [
+                "まいあさ",
+                "まいばん",
+                "まいにち",
+                "まいとき"
+              ],
+              "answer": 0,
+              "explanation": "毎朝 dibaca まいあさ, artinya setiap pagi.",
+              "itemType": "kanji-reading"
+            },
+            {
+              "question": "「牛乳」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "options": [
+                "ぎゅうゆ",
+                "うしにゅう",
+                "ぎゅにゅう",
+                "ぎゅうにゅう"
+              ],
+              "answer": 3,
+              "explanation": "牛乳 dibaca ぎゅうにゅう, artinya susu.",
+              "itemType": "kanji-reading"
+            },
+            {
+              "question": "「時計」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "options": [
+                "ときけい",
+                "とけい",
+                "じけい",
+                "とっけい"
+              ],
+              "answer": 1,
+              "explanation": "時計 dibaca とけい, artinya jam atau arloji.",
+              "itemType": "kanji-reading"
+            },
+            {
+              "question": "「きょうは としょかんへ いきます。」の「としょかん」は、どれですか。",
+              "options": [
+                "学校",
+                "図書館",
+                "病院",
+                "会社"
+              ],
+              "answer": 1,
+              "explanation": "としょかん ditulis 図書館, artinya perpustakaan. 図書 berarti buku dan 館 berarti gedung atau tempat.",
+              "itemType": "orthography"
+            },
+            {
+              "question": "「あした、せんせいに あいます。」の「せんせい」は、どれですか。",
+              "options": [
+                "学生",
+                "先週",
+                "生徒",
+                "先生"
+              ],
+              "answer": 3,
+              "explanation": "せんせい ditulis 先生, artinya guru. Jangan tertukar dengan 学生 (がくせい), yang berarti pelajar atau mahasiswa.",
+              "itemType": "orthography"
+            },
+            {
+              "question": "「でんしゃで <ruby>会社<rt>かいしゃ</rt></ruby>へ いきます。」の「でんしゃ」は、どれですか。",
+              "options": [
+                "電車",
+                "電気",
+                "自転車",
+                "車"
+              ],
+              "answer": 0,
+              "explanation": "でんしゃ ditulis 電車, artinya kereta. 電気 (でんき) berarti listrik, sedangkan 自転車 (じてんしゃ) berarti sepeda.",
+              "itemType": "orthography"
+            },
+            {
+              "question": "「わたしの かぞくは <ruby>四人<rt>よにん</rt></ruby>です。」の「かぞく」は、どれですか。",
+              "options": [
+                "家",
+                "家具",
+                "家族",
+                "家族だち"
+              ],
+              "answer": 2,
+              "explanation": "かぞく ditulis 家族, artinya keluarga.",
+              "itemType": "orthography"
+            },
+            {
+              "question": "<ruby>外<rt>そと</rt></ruby>は とても さむいです。まどを（　）。",
+              "options": [
+                "あけます",
+                "つけます",
+                "あらいます",
+                "しめます"
+              ],
+              "answer": 3,
+              "explanation": "Karena di luar sangat dingin, tindakan yang paling sesuai adalah menutup jendela: まどをしめます.",
+              "itemType": "contextually-defined-expressions"
+            },
+            {
+              "question": "たくさん あるいて、のどが かわきました。<ruby>水<rt>みず</rt></ruby>を（　）。",
+              "options": [
+                "たべます",
+                "のみます",
+                "ききます",
+                "かいます"
+              ],
+              "answer": 1,
+              "explanation": "のどがかわきました berarti haus. Hal yang dilakukan adalah minum air: 水を飲みます.",
+              "itemType": "contextually-defined-expressions"
+            },
+            {
+              "question": "おなかが すきました。もう <ruby>十二時<rt>じゅうにじ</rt></ruby>ですから、（　）を <ruby>食<rt>た</rt></ruby>べましょう。",
+              "options": [
+                "あさごはん",
+                "ばんごはん",
+                "ひるごはん",
+                "おやつ"
+              ],
+              "answer": 2,
+              "explanation": "Karena sekarang pukul dua belas dan perut lapar, pilihan yang sesuai adalah ひるごはん (makan siang).",
+              "itemType": "contextually-defined-expressions"
+            },
+            {
+              "question": "<ruby>日曜日<rt>にちようび</rt></ruby>は <ruby>学校<rt>がっこう</rt></ruby>が <ruby>休<rt>やす</rt></ruby>みです。<ruby>友達<rt>ともだち</rt></ruby>と <ruby>公園<rt>こうえん</rt></ruby>で（　）。",
+              "options": [
+                "あそびます",
+                "べんきょうします",
+                "はたらきます",
+                "ねます"
+              ],
+              "answer": 0,
+              "explanation": "公園であそびます berarti bermain di taman. Dalam konteks hari libur dan pergi bersama teman, あそびます paling sesuai.",
+              "itemType": "contextually-defined-expressions"
+            },
+            {
+              "question": "「すぐ <ruby>行<rt>い</rt></ruby>きます」と だいたい <ruby>同<rt>おな</rt></ruby>じ <ruby>意味<rt>いみ</rt></ruby>のものは どれですか。",
+              "options": [
+                "<ruby>今<rt>いま</rt></ruby>、<ruby>行<rt>い</rt></ruby>きます",
+                "あとで <ruby>行<rt>い</rt></ruby>きます",
+                "いつも <ruby>行<rt>い</rt></ruby>きます",
+                "ときどき <ruby>行<rt>い</rt></ruby>きます"
+              ],
+              "answer": 0,
+              "explanation": "すぐ行きます berarti segera pergi. 今行きます (pergi sekarang) paling dekat maknanya. あとで berarti nanti.",
+              "itemType": "paraphrases"
+            },
+            {
+              "question": "「たくさん <ruby>本<rt>ほん</rt></ruby>が あります」と だいたい <ruby>同<rt>おな</rt></ruby>じ <ruby>意味<rt>いみ</rt></ruby>のものは どれですか。",
+              "options": [
+                "<ruby>本<rt>ほん</rt></ruby>が <ruby>少<rt>すこ</rt></ruby>しです",
+                "<ruby>本<rt>ほん</rt></ruby>が <ruby>新<rt>あたら</rt></ruby>しいです",
+                "<ruby>本<rt>ほん</rt></ruby>が <ruby>多<rt>おお</rt></ruby>いです",
+                "<ruby>本<rt>ほん</rt></ruby>が <ruby>古<rt>ふる</rt></ruby>いです"
+              ],
+              "answer": 2,
+              "explanation": "たくさん berarti banyak. 本が多いです memiliki makna yang hampir sama, yaitu jumlah buku banyak.",
+              "itemType": "paraphrases"
+            },
+            {
+              "question": "「この はなは きれいです」と だいたい <ruby>同<rt>おな</rt></ruby>じ <ruby>意味<rt>いみ</rt></ruby>のものは どれですか。",
+              "options": [
+                "この はなは しずかです",
+                "この はなは うつくしいです",
+                "この はなは あたらしいです",
+                "この はなは ひろいです"
+              ],
+              "answer": 1,
+              "explanation": "きれい berarti indah atau cantik ketika membicarakan bunga. うつくしい (indah) adalah makna yang paling dekat.",
+              "itemType": "paraphrases"
+            },
+            {
+              "question": "「ちょっと <ruby>待<rt>ま</rt></ruby>ってください」と だいたい <ruby>同<rt>おな</rt></ruby>じ <ruby>意味<rt>いみ</rt></ruby>のものは どれですか。",
+              "options": [
+                "<ruby>長<rt>なが</rt></ruby>く <ruby>待<rt>ま</rt></ruby>ってください",
+                "<ruby>早<rt>はや</rt></ruby>く <ruby>来<rt>き</rt></ruby>てください",
+                "すぐ <ruby>帰<rt>かえ</rt></ruby>ってください",
+                "<ruby>少<rt>すこ</rt></ruby>し <ruby>待<rt>ま</rt></ruby>ってください"
+              ],
+              "answer": 3,
+              "explanation": "ちょっと berarti sebentar atau sedikit. 少し待ってください berarti tunggu sebentar.",
+              "itemType": "paraphrases"
+            },
+            {
+              "question": "「去年」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "options": [
+                "きょうねん",
+                "きょねん",
+                "らいねん",
+                "まいねん"
+              ],
+              "answer": 1,
+              "explanation": "去年 dibaca きょねん, artinya tahun lalu.",
+              "itemType": "kanji-reading"
+            },
+            {
+              "question": "「毎週」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "options": [
+                "まいしゅう",
+                "まいにち",
+                "まいげつ",
+                "まいあさ"
+              ],
+              "answer": 0,
+              "explanation": "毎週 dibaca まいしゅう, artinya setiap minggu.",
+              "itemType": "kanji-reading"
+            },
+            {
+              "question": "「きょうは てんきが いいです。」の「てんき」は、どれですか。",
+              "options": [
+                "電気",
+                "元気",
+                "天国",
+                "天気"
+              ],
+              "answer": 3,
+              "explanation": "てんき ditulis 天気, artinya cuaca. Pilihan lainnya memiliki penulisan dan makna yang berbeda.",
+              "itemType": "orthography"
+            },
+            {
+              "question": "この かばんは おもいです。<ruby>中<rt>なか</rt></ruby>に <ruby>本<rt>ほん</rt></ruby>が たくさん あります。「おもい」と <ruby>反対<rt>はんたい</rt></ruby>の <ruby>意味<rt>いみ</rt></ruby>は どれですか。",
+              "options": [
+                "<ruby>暑<rt>あつ</rt></ruby>い",
+                "<ruby>広<rt>ひろ</rt></ruby>い",
+                "<ruby>軽<rt>かる</rt></ruby>い",
+                "<ruby>長<rt>なが</rt></ruby>い"
+              ],
+              "answer": 2,
+              "explanation": "おもい (重い) berarti berat. Lawan katanya adalah かるい (軽い), yang berarti ringan.",
+              "itemType": "paraphrases"
+            }
+          ],
+          "grammar": [
+            {
+              "question": "わたし（　）インドネシア人です。",
+              "options": [
+                "を",
+                "は",
+                "に",
+                "で"
+              ],
+              "answer": 1,
+              "explanation": "Partikel は menandai topik kalimat. Pola dasarnya adalah [topik] + は + [identitas atau keterangan]. Contohnya, わたしはインドネシア人です berarti “Saya orang Indonesia”.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "これは <ruby>田中<rt>たなか</rt></ruby>さん（　）<ruby>本<rt>ほん</rt></ruby>です。",
+              "options": [
+                "を",
+                "が",
+                "へ",
+                "の"
+              ],
+              "answer": 3,
+              "explanation": "Partikel の menghubungkan kata benda dan dapat menunjukkan kepemilikan. 田中さんの本 berarti buku milik Tanaka.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>七時<rt>しちじ</rt></ruby>（　）<ruby>起<rt>お</rt></ruby>きます。",
+              "options": [
+                "に",
+                "で",
+                "へ",
+                "を"
+              ],
+              "answer": 0,
+              "explanation": "Partikel に digunakan untuk waktu yang spesifik. 七時に起きます berarti bangun pukul tujuh.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>学校<rt>がっこう</rt></ruby>は <ruby>月曜日<rt>げつようび</rt></ruby>（　）<ruby>金曜日<rt>きんようび</rt></ruby>までです。",
+              "options": [
+                "に",
+                "で",
+                "から",
+                "を"
+              ],
+              "answer": 2,
+              "explanation": "Pola ～から～まで menunjukkan rentang dari awal sampai akhir. 月曜日から金曜日まで berarti dari hari Senin sampai Jumat.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "あした、<ruby>京都<rt>きょうと</rt></ruby>（　）<ruby>行<rt>い</rt></ruby>きます。",
+              "options": [
+                "を",
+                "で",
+                "へ",
+                "と"
+              ],
+              "answer": 2,
+              "explanation": "Partikel へ menunjukkan arah atau tujuan perpindahan. 京都へ行きます berarti pergi menuju Kyoto.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>毎朝<rt>まいあさ</rt></ruby> バス（　）<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+              "options": [
+                "で",
+                "に",
+                "を",
+                "と"
+              ],
+              "answer": 0,
+              "explanation": "Partikel で digunakan untuk menyatakan alat transportasi. バスで berarti dengan bus.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>日曜日<rt>にちようび</rt></ruby>に <ruby>友達<rt>ともだち</rt></ruby>（　）<ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ました。",
+              "options": [
+                "を",
+                "に",
+                "で",
+                "と"
+              ],
+              "answer": 3,
+              "explanation": "Partikel と menunjukkan orang yang melakukan kegiatan bersama. 友達と映画を見ました berarti menonton film bersama teman.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>水<rt>みず</rt></ruby>（　）<ruby>飲<rt>の</rt></ruby>みます。",
+              "options": [
+                "が",
+                "を",
+                "に",
+                "へ"
+              ],
+              "answer": 1,
+              "explanation": "Partikel を menandai objek langsung dari kata kerja. 水を飲みます berarti minum air.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>図書館<rt>としょかん</rt></ruby>（　）<ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>します。",
+              "options": [
+                "に",
+                "へ",
+                "を",
+                "で"
+              ],
+              "answer": 3,
+              "explanation": "Partikel で menunjukkan tempat berlangsungnya aktivitas. Kegiatan belajar dilakukan di perpustakaan.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べ（　）か。",
+              "options": [
+                "ましょう",
+                "ました",
+                "ません",
+                "ない"
+              ],
+              "answer": 2,
+              "explanation": "Pola ～ませんか digunakan untuk mengajak seseorang melakukan sesuatu dengan sopan. 食べませんか berarti 'maukah makan?'",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "「いっしょに <ruby>行<rt>い</rt></ruby>きませんか。」—「はい、（　）。」",
+              "options": [
+                "行きません",
+                "行きましょう",
+                "行きました",
+                "行きませんでした"
+              ],
+              "answer": 1,
+              "explanation": "ましょう digunakan untuk menyatakan ajakan atau persetujuan melakukan kegiatan bersama. Respons positif yang alami adalah 行きましょう.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "わたしは <ruby>日本語<rt>にほんご</rt></ruby>（　）<ruby>好<rt>す</rt></ruby>きです。",
+              "options": [
+                "が",
+                "を",
+                "に",
+                "で"
+              ],
+              "answer": 0,
+              "explanation": "Kata 好き biasanya menggunakan partikel が untuk menandai hal yang disukai. 日本語が好きです berarti menyukai bahasa Jepang.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>庭<rt>にわ</rt></ruby>に <ruby>犬<rt>いぬ</rt></ruby>が（　）。",
+              "options": [
+                "います",
+                "あります",
+                "です",
+                "します"
+              ],
+              "answer": 0,
+              "explanation": "います digunakan untuk menyatakan keberadaan makhluk hidup seperti manusia dan hewan. あります digunakan untuk benda mati.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "つくえの <ruby>上<rt>うえ</rt></ruby>（　）<ruby>本<rt>ほん</rt></ruby>が あります。",
+              "options": [
+                "を",
+                "に",
+                "で",
+                "へ"
+              ],
+              "answer": 1,
+              "explanation": "Partikel に menunjukkan lokasi keberadaan. つくえの上に本があります berarti ada buku di atas meja.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "りんごを <ruby>三<rt>みっ</rt></ruby>（　）ください。",
+              "options": [
+                "人",
+                "枚",
+                "つ",
+                "台"
+              ],
+              "answer": 2,
+              "explanation": "つ adalah kata bantu bilangan umum untuk menghitung benda. 三つ berarti tiga buah.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "バスより <ruby>電車<rt>でんしゃ</rt></ruby>の ほうが（　）です。",
+              "options": [
+                "<ruby>速<rt>はや</rt></ruby>く",
+                "<ruby>速<rt>はや</rt></ruby>かった",
+                "<ruby>速<rt>はや</rt></ruby>いな",
+                "<ruby>速<rt>はや</rt></ruby>い"
+              ],
+              "answer": 3,
+              "explanation": "Pola ～より～のほうが digunakan untuk membandingkan dua hal. Bagian setelah のほうが menyatakan hal yang lebih ... . Bentuk yang tepat pada soal ini adalah 速いです (lebih cepat).",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "きのうの テストは（　）です。",
+              "options": [
+                "むずかしい",
+                "むずかしかった",
+                "むずかしく",
+                "むずかしな"
+              ],
+              "answer": 1,
+              "explanation": "きのう menunjukkan waktu lampau. Bentuk lampau positif dari kata sifat い むずかしい adalah むずかしかった.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>新<rt>あたら</rt></ruby>しい <ruby>自転車<rt>じてんしゃ</rt></ruby>が（　）です。",
+              "options": [
+                "ほし",
+                "ほしく",
+                "ほしな",
+                "ほしい"
+              ],
+              "answer": 3,
+              "explanation": "ほしい digunakan untuk menyatakan keinginan memiliki suatu benda. 新しい自転車がほしいです berarti ingin memiliki sepeda baru.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>日本<rt>にほん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>って、<ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>し（　）です。",
+              "options": [
+                "たく",
+                "て",
+                "たい",
+                "ます"
+              ],
+              "answer": 2,
+              "explanation": "Pangkal kata kerja bentuk ます + たい digunakan untuk menyatakan keinginan melakukan sesuatu. Caranya, hilangkan ます lalu tambahkan たい. 勉強します berubah menjadi 勉強したいです.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>本<rt>ほん</rt></ruby>を <ruby>買<rt>か</rt></ruby>い（　）デパートへ <ruby>行<rt>い</rt></ruby>きます。",
+              "options": [
+                "に",
+                "で",
+                "を",
+                "が"
+              ],
+              "answer": 0,
+              "explanation": "Pangkal kata kerja bentuk ます + に行きます digunakan untuk menyatakan tujuan pergi melakukan suatu kegiatan. 買います berubah menjadi 買いに行きます, artinya pergi untuk membeli.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "ここに <ruby>名前<rt>なまえ</rt></ruby>を（　）ください。",
+              "options": [
+                "<ruby>書<rt>か</rt></ruby>く",
+                "<ruby>書<rt>か</rt></ruby>いた",
+                "<ruby>書<rt>か</rt></ruby>いて",
+                "<ruby>書<rt>か</rt></ruby>き"
+              ],
+              "answer": 2,
+              "explanation": "Pola Vてください digunakan untuk meminta seseorang melakukan sesuatu. 書きます berubah menjadi 書いてください.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>朝<rt>あさ</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べ（　）、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+              "options": [
+                "たから",
+                "てから",
+                "るから",
+                "ながら"
+              ],
+              "answer": 1,
+              "explanation": "Pola Vてから menyatakan bahwa kegiatan kedua dilakukan setelah kegiatan pertama selesai. Sarapan dilakukan sebelum pergi ke sekolah.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "ここで <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>っ（　）いいですか。",
+              "options": [
+                "ても",
+                "ては",
+                "たら",
+                "たり"
+              ],
+              "answer": 0,
+              "explanation": "Pola Vてもいいですか digunakan untuk meminta izin. 撮ってもいいですか berarti bolehkah mengambil foto?",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "ここで <ruby>泳<rt>およ</rt></ruby>いで（　）いけません。",
+              "options": [
+                "も",
+                "が",
+                "を",
+                "は"
+              ],
+              "answer": 3,
+              "explanation": "Pola Vてはいけません menyatakan larangan. 泳いではいけません berarti tidak boleh berenang.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>毎日<rt>まいにち</rt></ruby> <ruby>宿題<rt>しゅくだい</rt></ruby>を し（　）なりません。",
+              "options": [
+                "なくても",
+                "ないで",
+                "ません",
+                "なければ"
+              ],
+              "answer": 3,
+              "explanation": "Pola Vなければなりません menyatakan kewajiban. しなければなりません berarti harus mengerjakan.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>日曜日<rt>にちようび</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みですから、<ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>き（　）いいです。",
+              "options": [
+                "なくても",
+                "なければ",
+                "ないで",
+                "なかったら"
+              ],
+              "answer": 0,
+              "explanation": "Pola Vなくてもいいです menyatakan bahwa sesuatu tidak wajib dilakukan. 起きなくてもいいです berarti tidak perlu bangun.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "わたしは <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>読<rt>よ</rt></ruby>むことが（　）。",
+              "options": [
+                "あります",
+                "できます",
+                "います",
+                "します"
+              ],
+              "answer": 1,
+              "explanation": "Bentuk kamus kata kerja + ことができます digunakan untuk menyatakan kemampuan melakukan suatu kegiatan. 読むことができます berarti bisa membaca.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>趣味<rt>しゅみ</rt></ruby>は <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>む（　）です。",
+              "options": [
+                "もの",
+                "ところ",
+                "こと",
+                "ため"
+              ],
+              "answer": 2,
+              "explanation": "Bentuk kamus kata kerja + ことです dapat digunakan untuk menjelaskan kegiatan yang menjadi hobi. 本を読むこと berarti membaca buku.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>寝<rt>ね</rt></ruby>る（　）、<ruby>歯<rt>は</rt></ruby>を みがきます。",
+              "options": [
+                "前に",
+                "後で",
+                "まで",
+                "から"
+              ],
+              "answer": 0,
+              "explanation": "Bentuk kamus kata kerja + 前に menyatakan kegiatan yang dilakukan sebelum kegiatan lain. 寝る前に berarti sebelum tidur.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>日本<rt>にほん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>ったことが（　）。",
+              "options": [
+                "います",
+                "できます",
+                "あります",
+                "します"
+              ],
+              "answer": 2,
+              "explanation": "Pola Vたことがあります menyatakan pengalaman pernah melakukan sesuatu. 日本へ行ったことがあります berarti pernah pergi ke Jepang.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>日曜日<rt>にちようび</rt></ruby>は そうじを したり、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>を したり（　）。",
+              "options": [
+                "あります",
+                "います",
+                "できます",
+                "します"
+              ],
+              "answer": 3,
+              "explanation": "Pola VたりVたりします digunakan untuk menyebutkan beberapa contoh kegiatan. Bentuk akhirnya adalah します.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>春<rt>はる</rt></ruby>に なると、<ruby>暖<rt>あたた</rt></ruby>かく（　）。",
+              "options": [
+                "します",
+                "なります",
+                "あります",
+                "います"
+              ],
+              "answer": 1,
+              "explanation": "Kata sifat berakhiran い berubah menjadi bentuk ～く + なります untuk menyatakan perubahan keadaan. 暖かくなります berarti menjadi hangat.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "これは わたしが きのう（　）<ruby>本<rt>ほん</rt></ruby>です。",
+              "options": [
+                "<ruby>買<rt>か</rt></ruby>います",
+                "<ruby>買<rt>か</rt></ruby>った",
+                "<ruby>買<rt>か</rt></ruby>って",
+                "<ruby>買<rt>か</rt></ruby>う"
+              ],
+              "answer": 1,
+              "explanation": "Klausa biasa diletakkan sebelum kata benda untuk menerangkannya. 買った本 berarti buku yang dibeli. Karena pembeliannya terjadi kemarin, gunakan bentuk lampau 買った.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>家<rt>いえ</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>った（　）、<ruby>手<rt>て</rt></ruby>を <ruby>洗<rt>あら</rt></ruby>います。",
+              "options": [
+                "とき",
+                "ので",
+                "のに",
+                "まで"
+              ],
+              "answer": 0,
+              "explanation": "Pola bentuk biasa + とき menyatakan waktu ketika suatu kegiatan terjadi. 帰ったとき berarti ketika sudah pulang.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "あした <ruby>雨<rt>あめ</rt></ruby>が（　）と <ruby>思<rt>おも</rt></ruby>います。",
+              "options": [
+                "<ruby>降<rt>ふ</rt></ruby>ります",
+                "<ruby>降<rt>ふ</rt></ruby>って",
+                "<ruby>降<rt>ふ</rt></ruby>る",
+                "<ruby>降<rt>ふ</rt></ruby>った"
+              ],
+              "answer": 2,
+              "explanation": "Sebelum とおもいます digunakan bentuk biasa. Bentuk kamus 降る adalah bentuk biasa positif nonlampau dari 降ります.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "ひまが（　）、いっしょに <ruby>公園<rt>こうえん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きましょう。",
+              "options": [
+                "あるから",
+                "ありますが",
+                "あってから",
+                "あったら"
+              ],
+              "answer": 3,
+              "explanation": "Pola ～たら menyatakan kondisi jika sesuatu terjadi. ひまがあったら berarti jika ada waktu luang.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>雨<rt>あめ</rt></ruby>が（　）、サッカーを します。",
+              "options": [
+                "<ruby>降<rt>ふ</rt></ruby>ったら",
+                "<ruby>降<rt>ふ</rt></ruby>るので",
+                "<ruby>降<rt>ふ</rt></ruby>っても",
+                "<ruby>降<rt>ふ</rt></ruby>ってから"
+              ],
+              "answer": 2,
+              "explanation": "Pola Vても menyatakan bahwa tindakan tetap dilakukan meskipun ada kondisi tertentu. 雨が降っても berarti meskipun hujan.",
+              "itemType": "sentential-grammar-1"
+            },
+            {
+              "question": "<ruby>朝<rt>あさ</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べました。（　）、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。",
+              "options": [
+                "でも",
+                "しかし",
+                "まだ",
+                "それから"
+              ],
+              "answer": 3,
+              "explanation": "それから berarti setelah itu atau kemudian. Kata ini menghubungkan dua kegiatan yang berlangsung berurutan.",
+              "itemType": "text-grammar"
+            },
+            {
+              "question": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>日曜日<rt>にちようび</rt></ruby>です。（　）、<ruby>学校<rt>がっこう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みです。",
+              "options": [
+                "だから",
+                "でも",
+                "しかし",
+                "それとも"
+              ],
+              "answer": 0,
+              "explanation": "だから berarti karena itu. Hari Minggu menjadi alasan sekolah libur dalam konteks kalimat ini.",
+              "itemType": "text-grammar"
+            },
+            {
+              "question": "ことばを <ruby>正<rt>ただ</rt></ruby>しい <ruby>順番<rt>じゅんばん</rt></ruby>に ならべたものは どれですか。\n「きのう わたしは ＿＿＿＿。」",
+              "options": [
+                "<ruby>公園<rt>こうえん</rt></ruby>で → あそびました → <ruby>友達<rt>ともだち</rt></ruby>と",
+                "<ruby>友達<rt>ともだち</rt></ruby>と → <ruby>公園<rt>こうえん</rt></ruby>で → あそびました",
+                "あそびました → <ruby>友達<rt>ともだち</rt></ruby>と → <ruby>公園<rt>こうえん</rt></ruby>で",
+                "<ruby>友達<rt>ともだち</rt></ruby>と → あそびました → <ruby>公園<rt>こうえん</rt></ruby>で"
+              ],
+              "answer": 1,
+              "explanation": "Urutan yang benar adalah 友達と → 公園で → あそびました. Keterangan teman dan tempat diletakkan sebelum kata kerja.",
+              "itemType": "sentential-grammar-2"
+            },
+            {
+              "question": "ことばを <ruby>正<rt>ただ</rt></ruby>しい <ruby>順番<rt>じゅんばん</rt></ruby>に ならべたものは どれですか。\n「わたしは ＿＿＿＿。」",
+              "options": [
+                "<ruby>毎朝<rt>まいあさ</rt></ruby> → <ruby>六時<rt>ろくじ</rt></ruby>に → <ruby>起<rt>お</rt></ruby>きます",
+                "<ruby>六時<rt>ろくじ</rt></ruby>に → <ruby>起<rt>お</rt></ruby>きます → <ruby>毎朝<rt>まいあさ</rt></ruby>",
+                "<ruby>起<rt>お</rt></ruby>きます → <ruby>毎朝<rt>まいあさ</rt></ruby> → <ruby>六時<rt>ろくじ</rt></ruby>に",
+                "<ruby>毎朝<rt>まいあさ</rt></ruby> → <ruby>起<rt>お</rt></ruby>きます → <ruby>六時<rt>ろくじ</rt></ruby>に"
+              ],
+              "answer": 0,
+              "explanation": "Urutan yang tepat adalah 毎朝 → 六時に → 起きます. Keterangan frekuensi dan waktu diletakkan sebelum kata kerja.",
+              "itemType": "sentential-grammar-2"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "わたしは ＿＿＿ ＿＿＿ ★ ＿＿＿ です。",
+              "options": [
+                "カメラ",
+                "あたらしい",
+                "が",
+                "ほしい"
+              ],
+              "correctOrder": [
+                2,
+                1,
+                3,
+                4
+              ],
+              "starPosition": 3,
+              "answer": 2,
+              "explanation": "Urutan yang benar adalah 2 → 1 → 3 → 4: あたらしい → カメラ → が → ほしい. Jadi, potongan nomor 3 (が) berada di posisi ★. Pola あたらしいカメラがほしいです berarti ingin kamera baru.",
+              "itemType": "sentential-grammar-2"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "<ruby>日曜日<rt>にちようび</rt></ruby>は ＿＿＿ ★ ＿＿＿ ＿＿＿。",
+              "options": [
+                "<ruby>友達<rt>ともだち</rt></ruby>と",
+                "<ruby>公園<rt>こうえん</rt></ruby>へ",
+                "<ruby>行<rt>い</rt></ruby>きます",
+                "よく"
+              ],
+              "correctOrder": [
+                4,
+                1,
+                2,
+                3
+              ],
+              "starPosition": 2,
+              "answer": 0,
+              "explanation": "Urutan yang benar adalah 4 → 1 → 2 → 3: よく → 友達と → 公園へ → 行きます. Jadi, potongan nomor 1 (友達と) berada di posisi ★. よく menunjukkan frekuensi, yaitu sering.",
+              "itemType": "sentential-grammar-2"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "きのう わたしは ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "<ruby>公園<rt>こうえん</rt></ruby>で",
+                "あそびました",
+                "<ruby>友達<rt>ともだち</rt></ruby>と",
+                "いっしょに"
+              ],
+              "correctOrder": [
+                3,
+                4,
+                1,
+                2
+              ],
+              "starPosition": 3,
+              "answer": 0,
+              "explanation": "Urutan yang benar adalah 3 → 4 → 1 → 2: 友達と → いっしょに → 公園で → あそびました. Jadi, potongan nomor 1 (公園で) berada di posisi ★. Keterangan orang dan tempat diletakkan sebelum kata kerja.",
+              "itemType": "sentential-grammar-2"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "わたしは <ruby>毎朝<rt>まいあさ</rt></ruby> ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "<ruby>七時<rt>しちじ</rt></ruby>に",
+                "<ruby>家<rt>いえ</rt></ruby>で",
+                "<ruby>朝<rt>あさ</rt></ruby>ごはんを",
+                "<ruby>食<rt>た</rt></ruby>べます"
+              ],
+              "correctOrder": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "starPosition": 3,
+              "answer": 2,
+              "explanation": "Urutan yang benar adalah 1 → 2 → 3 → 4: 七時に → 家で → 朝ごはんを → 食べます. Jadi, potongan nomor 3 (朝ごはんを) berada di posisi ★. Keterangan waktu dan tempat diletakkan sebelum objek dan kata kerja.",
+              "itemType": "sentential-grammar-2"
+            },
+            {
+              "type": "sentence-composition",
+              "question": "つくえの <ruby>上<rt>うえ</rt></ruby>に ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "あります",
+                "<ruby>本<rt>ほん</rt></ruby>が",
+                "<ruby>二冊<rt>にさつ</rt></ruby>",
+                "<ruby>大<rt>おお</rt></ruby>きい"
+              ],
+              "correctOrder": [
+                4,
+                2,
+                3,
+                1
+              ],
+              "starPosition": 3,
+              "answer": 2,
+              "explanation": "Urutan yang benar adalah 4 → 2 → 3 → 1: 大きい → 本が → 二冊 → あります. Jadi, potongan nomor 3 (二冊) berada di posisi ★. Kata sifat menerangkan kata benda, lalu jumlah benda diletakkan sebelum あります.",
+              "itemType": "sentential-grammar-2"
+            }
+          ],
+          "reading": [
+            {
+              "question": "<ruby>山田<rt>やまだ</rt></ruby>さんは <ruby>何時<rt>なんじ</rt></ruby>に <ruby>家<rt>いえ</rt></ruby>を <ruby>出<rt>で</rt></ruby>ますか。",
+              "options": [
+                "<ruby>六時<rt>ろくじ</rt></ruby>",
+                "<ruby>六時半<rt>ろくじはん</rt></ruby>",
+                "<ruby>七時<rt>しちじ</rt></ruby>",
+                "<ruby>七時半<rt>しちじはん</rt></ruby>"
+              ],
+              "answer": 2,
+              "explanation": "Dalam bacaan tertulis 七時に家を出ます. Artinya, Yamada meninggalkan rumah pukul tujuh.",
+              "passage": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べてから、<ruby>七時<rt>しちじ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ます。<ruby>学校<rt>がっこう</rt></ruby>までバスで<ruby>二十分<rt>にじゅっぷん</rt></ruby>かかります。<ruby>学校<rt>がっこう</rt></ruby>は<ruby>七時半<rt>しちじはん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりますから、<ruby>山田<rt>やまだ</rt></ruby>さんはいつも<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ます。",
+              "itemType": "mid-size-passage"
+            },
+            {
+              "question": "<ruby>山田<rt>やまだ</rt></ruby>さんは どうして <ruby>早<rt>はや</rt></ruby>く <ruby>家<rt>いえ</rt></ruby>を <ruby>出<rt>で</rt></ruby>ますか。",
+              "options": [
+                "<ruby>学校<rt>がっこう</rt></ruby>までバスで<ruby>二十分<rt>にじゅっぷん</rt></ruby>かかるからです。",
+                "<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>学校<rt>がっこう</rt></ruby>で<ruby>食<rt>た</rt></ruby>べるからです。",
+                "<ruby>学校<rt>がっこう</rt></ruby>が<ruby>六時<rt>ろくじ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まるからです。",
+                "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>友達<rt>ともだち</rt></ruby>と<ruby>会<rt>あ</rt></ruby>うからです。"
+              ],
+              "answer": 0,
+              "explanation": "Bacaan menyebutkan bahwa perjalanan ke sekolah membutuhkan dua puluh menit dengan bus. Karena itu, Yamada berangkat pukul tujuh sebelum sekolah dimulai pukul tujuh setengah.",
+              "passage": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べてから、<ruby>七時<rt>しちじ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ます。<ruby>学校<rt>がっこう</rt></ruby>までバスで<ruby>二十分<rt>にじゅっぷん</rt></ruby>かかります。<ruby>学校<rt>がっこう</rt></ruby>は<ruby>七時半<rt>しちじはん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりますから、<ruby>山田<rt>やまだ</rt></ruby>さんはいつも<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ます。",
+              "itemType": "mid-size-passage"
+            },
+            {
+              "question": "けんさんは、<ruby>家<rt>いえ</rt></ruby>を <ruby>出<rt>で</rt></ruby>るとき <ruby>何<rt>なに</rt></ruby>を <ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>きますか。",
+              "options": [
+                "<ruby>本<rt>ほん</rt></ruby>",
+                "お<ruby>金<rt>かね</rt></ruby>",
+                "お<ruby>弁当<rt>べんとう</rt></ruby>",
+                "かさ"
+              ],
+              "answer": 3,
+              "explanation": "Ibu meminta Ken membawa かさ (payung) karena hari itu hujan.",
+              "passage": "けんさんへ\nきょうは<ruby>雨<rt>あめ</rt></ruby>です。<ruby>午後<rt>ごご</rt></ruby>から<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>るとき、かさを<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>ってください。<ruby>昼<rt>ひる</rt></ruby>ごはんは<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>にあります。<ruby>母<rt>はは</rt></ruby>は<ruby>六時<rt>ろくじ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ります。\n<ruby>母<rt>はは</rt></ruby>より",
+              "itemType": "short-passage"
+            },
+            {
+              "question": "<ruby>母<rt>はは</rt></ruby>は <ruby>何時<rt>なんじ</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>りますか。",
+              "options": [
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>四時<rt>よじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>"
+              ],
+              "answer": 1,
+              "explanation": "Pada bagian akhir pesan tertulis 母は六時に帰ります, artinya ibu pulang pukul enam.",
+              "passage": "けんさんへ\nきょうは<ruby>雨<rt>あめ</rt></ruby>です。<ruby>午後<rt>ごご</rt></ruby>から<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>るとき、かさを<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>ってください。<ruby>昼<rt>ひる</rt></ruby>ごはんは<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>にあります。<ruby>母<rt>はは</rt></ruby>は<ruby>六時<rt>ろくじ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ります。\n<ruby>母<rt>はは</rt></ruby>より",
+              "itemType": "short-passage"
+            },
+            {
+              "question": "たけしさんは <ruby>朝<rt>あさ</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べてから、まず <ruby>何<rt>なに</rt></ruby>を しましたか。",
+              "options": [
+                "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>しました。",
+                "<ruby>部屋<rt>へや</rt></ruby>を<ruby>掃除<rt>そうじ</rt></ruby>しました。",
+                "<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+                "<ruby>晩<rt>ばん</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べました。"
+              ],
+              "answer": 1,
+              "explanation": "Bacaan menyebutkan 朝ごはんを食べてから、部屋を掃除しました. Setelah sarapan, kegiatan pertama Takeshi adalah membersihkan kamar.",
+              "passage": "たけしさんは<ruby>日曜日<rt>にちようび</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>学校<rt>がっこう</rt></ruby>がありませんから、<ruby>朝<rt>あさ</rt></ruby>はいつもより<ruby>遅<rt>おそ</rt></ruby>く<ruby>起<rt>お</rt></ruby>きます。<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>七時半<rt>しちじはん</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、<ruby>母<rt>はは</rt></ruby>と<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>作<rt>つく</rt></ruby>りました。<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べてから、<ruby>部屋<rt>へや</rt></ruby>を<ruby>掃除<rt>そうじ</rt></ruby>しました。そのあとで、<ruby>友達<rt>ともだち</rt></ruby>のマイクさんに<ruby>電話<rt>でんわ</rt></ruby>しました。マイクさんは<ruby>午後<rt>ごご</rt></ruby><ruby>二時<rt>にじ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ました。<ruby>二人<rt>ふたり</rt></ruby>は<ruby>近<rt>ちか</rt></ruby>くの<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、サッカーをしました。<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>ごろ、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りましたから、<ruby>二人<rt>ふたり</rt></ruby>は<ruby>急<rt>いそ</rt></ruby>いで<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>りました。たけしさんは<ruby>疲<rt>つか</rt></ruby>れましたが、とても<ruby>楽<rt>たの</rt></ruby>しかったです。<ruby>夜<rt>よる</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>と<ruby>晩<rt>ばん</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べました。それから、お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んで、<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ました。",
+              "itemType": "mid-size-passage"
+            },
+            {
+              "question": "たけしさんと マイクさんは、どうして <ruby>急<rt>いそ</rt></ruby>いで <ruby>家<rt>いえ</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>りましたか。",
+              "options": [
+                "おなかがすいたからです。",
+                "<ruby>母<rt>はは</rt></ruby>が<ruby>電話<rt>でんわ</rt></ruby>したからです。",
+                "<ruby>公園<rt>こうえん</rt></ruby>が<ruby>休<rt>やす</rt></ruby>みだったからです。",
+                "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ったからです。"
+              ],
+              "answer": 3,
+              "explanation": "Bacaan menyebutkan 午後五時ごろ、雨が降りましたから、二人は急いで家へ帰りました. Mereka pulang dengan cepat karena hujan turun.",
+              "passage": "たけしさんは<ruby>日曜日<rt>にちようび</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>学校<rt>がっこう</rt></ruby>がありませんから、<ruby>朝<rt>あさ</rt></ruby>はいつもより<ruby>遅<rt>おそ</rt></ruby>く<ruby>起<rt>お</rt></ruby>きます。<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>七時半<rt>しちじはん</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、<ruby>母<rt>はは</rt></ruby>と<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>作<rt>つく</rt></ruby>りました。<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べてから、<ruby>部屋<rt>へや</rt></ruby>を<ruby>掃除<rt>そうじ</rt></ruby>しました。そのあとで、<ruby>友達<rt>ともだち</rt></ruby>のマイクさんに<ruby>電話<rt>でんわ</rt></ruby>しました。マイクさんは<ruby>午後<rt>ごご</rt></ruby><ruby>二時<rt>にじ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ました。<ruby>二人<rt>ふたり</rt></ruby>は<ruby>近<rt>ちか</rt></ruby>くの<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、サッカーをしました。<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>ごろ、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りましたから、<ruby>二人<rt>ふたり</rt></ruby>は<ruby>急<rt>いそ</rt></ruby>いで<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>りました。たけしさんは<ruby>疲<rt>つか</rt></ruby>れましたが、とても<ruby>楽<rt>たの</rt></ruby>しかったです。<ruby>夜<rt>よる</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>と<ruby>晩<rt>ばん</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べました。それから、お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んで、<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ました。",
+              "itemType": "mid-size-passage"
+            },
+            {
+              "question": "さくらさんの <ruby>日本語<rt>にほんご</rt></ruby>の クラスは <ruby>何曜日<rt>なんようび</rt></ruby>に ありますか。",
+              "options": [
+                "<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>",
+                "<ruby>月曜日<rt>げつようび</rt></ruby>と<ruby>水曜日<rt>すいようび</rt></ruby>",
+                "<ruby>水曜日<rt>すいようび</rt></ruby>と<ruby>金曜日<rt>きんようび</rt></ruby>",
+                "<ruby>土曜日<rt>どようび</rt></ruby>と<ruby>日曜日<rt>にちようび</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "Bacaan menyebutkan 火曜日と木曜日は午後四時から日本語のクラスがあります. Jadi, kelas bahasa Jepang berlangsung pada hari Selasa dan Kamis.",
+              "passage": "さくらさんは<ruby>今<rt>いま</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>金曜日<rt>きんようび</rt></ruby>まで<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>学校<rt>がっこう</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まって、<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>に<ruby>終<rt>お</rt></ruby>わります。<ruby>学校<rt>がっこう</rt></ruby>のあとで、<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、<ruby>宿題<rt>しゅくだい</rt></ruby>をします。<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>は<ruby>午後<rt>ごご</rt></ruby><ruby>四時<rt>よじ</rt></ruby>から<ruby>日本語<rt>にほんご</rt></ruby>のクラスがありますから、その<ruby>日<rt>ひ</rt></ruby>は<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きません。<ruby>土曜日<rt>どようび</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>から<ruby>店<rt>みせ</rt></ruby>でアルバイトをします。<ruby>店<rt>みせ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>いですから、<ruby>歩<rt>ある</rt></ruby>いて<ruby>行<rt>い</rt></ruby>きます。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みです。<ruby>日曜日<rt>にちようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>とテニスをします。<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ったら、<ruby>家<rt>いえ</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。<ruby>学校<rt>がっこう</rt></ruby>では<ruby>日本語<rt>にほんご</rt></ruby>と<ruby>英語<rt>えいご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。<ruby>毎晩<rt>まいばん</rt></ruby>、<ruby>家<rt>いえ</rt></ruby>で<ruby>一時間<rt>いちじかん</rt></ruby>ぐらい<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+              "itemType": "mid-size-passage"
+            },
+            {
+              "question": "さくらさんは どうして <ruby>店<rt>みせ</rt></ruby>まで <ruby>歩<rt>ある</rt></ruby>いて <ruby>行<rt>い</rt></ruby>きますか。",
+              "options": [
+                "<ruby>店<rt>みせ</rt></ruby>が<ruby>学校<rt>がっこう</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にあるからです。",
+                "バスがないからです。",
+                "<ruby>店<rt>みせ</rt></ruby>が<ruby>家<rt>いえ</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>いからです。",
+                "<ruby>友達<rt>ともだち</rt></ruby>といっしょに<ruby>行<rt>い</rt></ruby>くからです。"
+              ],
+              "answer": 2,
+              "explanation": "Bacaan menyebutkan 店は家から近いですから、歩いて行きます. Ia berjalan kaki karena toko dekat dari rumahnya.",
+              "passage": "さくらさんは<ruby>今<rt>いま</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>金曜日<rt>きんようび</rt></ruby>まで<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>学校<rt>がっこう</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まって、<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>に<ruby>終<rt>お</rt></ruby>わります。<ruby>学校<rt>がっこう</rt></ruby>のあとで、<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、<ruby>宿題<rt>しゅくだい</rt></ruby>をします。<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>は<ruby>午後<rt>ごご</rt></ruby><ruby>四時<rt>よじ</rt></ruby>から<ruby>日本語<rt>にほんご</rt></ruby>のクラスがありますから、その<ruby>日<rt>ひ</rt></ruby>は<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きません。<ruby>土曜日<rt>どようび</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>から<ruby>店<rt>みせ</rt></ruby>でアルバイトをします。<ruby>店<rt>みせ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>いですから、<ruby>歩<rt>ある</rt></ruby>いて<ruby>行<rt>い</rt></ruby>きます。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みです。<ruby>日曜日<rt>にちようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>とテニスをします。<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ったら、<ruby>家<rt>いえ</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。<ruby>学校<rt>がっこう</rt></ruby>では<ruby>日本語<rt>にほんご</rt></ruby>と<ruby>英語<rt>えいご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。<ruby>毎晩<rt>まいばん</rt></ruby>、<ruby>家<rt>いえ</rt></ruby>で<ruby>一時間<rt>いちじかん</rt></ruby>ぐらい<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+              "itemType": "mid-size-passage"
+            },
+            {
+              "question": "<ruby>市民<rt>しみん</rt></ruby>プールは <ruby>日曜日<rt>にちようび</rt></ruby>、<ruby>何時<rt>なんじ</rt></ruby>までですか。",
+              "options": [
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>四時<rt>よじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>"
+              ],
+              "answer": 3,
+              "explanation": "Jadwal menunjukkan 日曜日は午前九時から午後五時までです. Jadi, pada hari Minggu kolam renang tutup pukul lima sore.",
+              "passage": "【<ruby>市民<rt>しみん</rt></ruby>プールのお<ruby>知<rt>し</rt></ruby>らせ】\n<ruby>月曜日<rt>げつようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みです。<ruby>火曜日<rt>かようび</rt></ruby>から<ruby>土曜日<rt>どようび</rt></ruby>までは<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>までです。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>までです。<ruby>大人<rt>おとな</rt></ruby>は<ruby>三百円<rt>さんびゃくえん</rt></ruby>、<ruby>子<rt>こ</rt></ruby>どもは<ruby>百五十円<rt>ひゃくごじゅうえん</rt></ruby>です。<ruby>小学生<rt>しょうがくせい</rt></ruby>は<ruby>大人<rt>おとな</rt></ruby>といっしょに<ruby>来<rt>き</rt></ruby>てください。プールの<ruby>中<rt>なか</rt></ruby>で<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてはいけませんが、<ruby>水<rt>みず</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>てもいいです。タオルと<ruby>水着<rt>みずぎ</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>てください。<ruby>受付<rt>うけつけ</rt></ruby>でお<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>ってから、プールに<ruby>入<rt>はい</rt></ruby>ってください。プールへ<ruby>入<rt>はい</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>体<rt>からだ</rt></ruby>を<ruby>水<rt>みず</rt></ruby>で<ruby>洗<rt>あら</rt></ruby>ってください。<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>は<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いです。",
+              "itemType": "information-retrieval"
+            },
+            {
+              "question": "プールの <ruby>中<rt>なか</rt></ruby>で してはいけないことは <ruby>何<rt>なん</rt></ruby>ですか。",
+              "options": [
+                "<ruby>水<rt>みず</rt></ruby>を<ruby>飲<rt>の</rt></ruby>むこと",
+                "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>を<ruby>食<rt>た</rt></ruby>べること",
+                "タオルを<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>く</rt></ruby>ること",
+                "<ruby>受付<rt>うけつけ</rt></ruby>でお<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>うこと"
+              ],
+              "answer": 1,
+              "explanation": "Pengumuman menyatakan プールの中で食べ物を食べてはいけません, yaitu tidak boleh makan makanan di dalam kolam renang.",
+              "passage": "【<ruby>市民<rt>しみん</rt></ruby>プールのお<ruby>知<rt>し</rt></ruby>らせ】\n<ruby>月曜日<rt>げつようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みです。<ruby>火曜日<rt>かようび</rt></ruby>から<ruby>土曜日<rt>どようび</rt></ruby>までは<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>までです。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>までです。<ruby>大人<rt>おとな</rt></ruby>は<ruby>三百円<rt>さんびゃくえん</rt></ruby>、<ruby>子<rt>こ</rt></ruby>どもは<ruby>百五十円<rt>ひゃくごじゅうえん</rt></ruby>です。<ruby>小学生<rt>しょうがくせい</rt></ruby>は<ruby>大人<rt>おとな</rt></ruby>といっしょに<ruby>来<rt>き</rt></ruby>てください。プールの<ruby>中<rt>なか</rt></ruby>で<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてはいけませんが、<ruby>水<rt>みず</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>てもいいです。タオルと<ruby>水着<rt>みずぎ</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>てください。<ruby>受付<rt>うけつけ</rt></ruby>でお<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>ってから、プールに<ruby>入<rt>はい</rt></ruby>ってください。プールへ<ruby>入<rt>はい</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>体<rt>からだ</rt></ruby>を<ruby>水<rt>みず</rt></ruby>で<ruby>洗<rt>あら</rt></ruby>ってください。<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>は<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いです。",
+              "itemType": "information-retrieval"
+            },
+            {
+              "question": "<ruby>日本語<rt>にほんご</rt></ruby>の テストに <ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>くものは どれですか。",
+              "options": [
+                "<ruby>本<rt>ほん</rt></ruby>、ノート、かばん",
+                "お<ruby>金<rt>かね</rt></ruby>、<ruby>水<rt>みず</rt></ruby>、タオル",
+                "<ruby>学生証<rt>がくせいしょう</rt></ruby>、えんぴつ、けしゴム",
+                "<ruby>学生証<rt>がくせいしょう</rt></ruby>、かさ、<ruby>時計<rt>とけい</rt></ruby>"
+              ],
+              "answer": 2,
+              "explanation": "Pengumuman mencantumkan 学生証、えんぴつ、けしゴム sebagai barang yang harus dibawa ke tes.",
+              "passage": "【<ruby>日本語<rt>にほんご</rt></ruby>テストのお<ruby>知<rt>し</rt></ruby>らせ】\n<ruby>日本語<rt>にほんご</rt></ruby>のテストは<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>火曜日<rt>かようび</rt></ruby>です。<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。<ruby>三階<rt>さんがい</rt></ruby>の<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>来<rt>き</rt></ruby>てください。<ruby>八時五十分<rt>はちじごじゅっぷん</rt></ruby>までに<ruby>来<rt>き</rt></ruby>て、<ruby>教室<rt>きょうしつ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で<ruby>待<rt>ま</rt></ruby>ってください。<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>るものは<ruby>学生証<rt>がくせいしょう</rt></ruby>、えんぴつ、けしゴムです。<ruby>辞書<rt>じしょ</rt></ruby>や<ruby>本<rt>ほん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ってはいけません。テストは<ruby>一時間<rt>いちじかん</rt></ruby>です。テストのあとで、<ruby>先生<rt>せんせい</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>してもいいです。<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてから、テストを<ruby>始<rt>はじ</rt></ruby>めてください。わからないことがある<ruby>人<rt>ひと</rt></ruby>は、<ruby>今日<rt>きょう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>までに<ruby>先生<rt>せんせい</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてください。<ruby>学校<rt>がっこう</rt></ruby>の<ruby>門<rt>もん</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby><ruby>八時<rt>はちじ</rt></ruby>に<ruby>開<rt>あ</rt></ruby>きます。<ruby>学校<rt>がっこう</rt></ruby>には<ruby>大<rt>おお</rt></ruby>きい<ruby>時計<rt>とけい</rt></ruby>があります。テストの<ruby>前<rt>まえ</rt></ruby>にトイレへ<ruby>行<rt>い</rt></ruby>ってください。",
+              "itemType": "information-retrieval"
+            },
+            {
+              "question": "テストの <ruby>日<rt>ひ</rt></ruby>は、<ruby>何時<rt>なんじ</rt></ruby>までに <ruby>教室<rt>きょうしつ</rt></ruby>へ <ruby>来<rt>き</rt></ruby>てくださいと <ruby>書<rt>か</rt></ruby>いてありますか。",
+              "options": [
+                "<ruby>午前<rt>ごぜん</rt></ruby><ruby>八時五十分<rt>はちじごじゅっぷん</rt></ruby>",
+                "<ruby>午前<rt>ごぜん</rt></ruby><ruby>八時<rt>はちじ</rt></ruby>",
+                "<ruby>午前<rt>ごぜん</rt></ruby><ruby>八時半<rt>はちじはん</rt></ruby>",
+                "<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "Pengumuman menyebutkan 八時五十分までに来てください. Artinya peserta harus datang paling lambat pukul 08.50.",
+              "passage": "【<ruby>日本語<rt>にほんご</rt></ruby>テストのお<ruby>知<rt>し</rt></ruby>らせ】\n<ruby>日本語<rt>にほんご</rt></ruby>のテストは<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>火曜日<rt>かようび</rt></ruby>です。<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。<ruby>三階<rt>さんがい</rt></ruby>の<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>来<rt>き</rt></ruby>てください。<ruby>八時五十分<rt>はちじごじゅっぷん</rt></ruby>までに<ruby>来<rt>き</rt></ruby>て、<ruby>教室<rt>きょうしつ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で<ruby>待<rt>ま</rt></ruby>ってください。<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>るものは<ruby>学生証<rt>がくせいしょう</rt></ruby>、えんぴつ、けしゴムです。<ruby>辞書<rt>じしょ</rt></ruby>や<ruby>本<rt>ほん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ってはいけません。テストは<ruby>一時間<rt>いちじかん</rt></ruby>です。テストのあとで、<ruby>先生<rt>せんせい</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>してもいいです。<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてから、テストを<ruby>始<rt>はじ</rt></ruby>めてください。わからないことがある<ruby>人<rt>ひと</rt></ruby>は、<ruby>今日<rt>きょう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>までに<ruby>先生<rt>せんせい</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてください。<ruby>学校<rt>がっこう</rt></ruby>の<ruby>門<rt>もん</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby><ruby>八時<rt>はちじ</rt></ruby>に<ruby>開<rt>あ</rt></ruby>きます。<ruby>学校<rt>がっこう</rt></ruby>には<ruby>大<rt>おお</rt></ruby>きい<ruby>時計<rt>とけい</rt></ruby>があります。テストの<ruby>前<rt>まえ</rt></ruby>にトイレへ<ruby>行<rt>い</rt></ruby>ってください。",
+              "itemType": "information-retrieval"
+            }
+          ],
           "listening": [
             {
               "audioUrl": "/audio/jlpt-official/n5/set1-q01.mp3",
@@ -1486,12 +2480,1042 @@
             "verbal-expressions": 5,
             "quick-response": 6
           }
+        },
+        "examFormat": {
+          "format": "jlpt-official-structure",
+          "timed": true,
+          "testSections": [
+            {
+              "id": "vocab",
+              "label": "Language Knowledge (Vocabulary)",
+              "minutes": 20,
+              "dataSections": [
+                "vocab"
+              ]
+            },
+            {
+              "id": "grammar-reading",
+              "label": "Language Knowledge (Grammar)・Reading",
+              "minutes": 40,
+              "dataSections": [
+                "grammar",
+                "reading"
+              ]
+            },
+            {
+              "id": "listening",
+              "label": "Listening",
+              "minutes": 30,
+              "dataSections": [
+                "listening"
+              ]
+            }
+          ]
         }
       },
       {
         "id": "n5-set-2",
-        "title": "Latihan JLPT N5 – Simulasi Listening 2",
+        "title": "Latihan JLPT N5 – Set Latihan 2",
         "sections": {
+          "vocab": [
+            {
+              "itemType": "kanji-reading",
+              "question": "「図書館」の読み方はどれですか。",
+              "options": [
+                "としょかん",
+                "としょけん",
+                "としょうかん",
+                "としゅかん"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>図書館<rt>としょかん</rt></ruby>は「としょかん」と<ruby>読みます<rt>よみます</rt></ruby>。<ruby>意味<rt>いみ</rt></ruby>は perpustakaan です。"
+            },
+            {
+              "itemType": "kanji-reading",
+              "question": "「去年」の読み方はどれですか。",
+              "options": [
+                "きょねん",
+                "きょうねん",
+                "らいねん",
+                "まいねん"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>去年<rt>きょねん</rt></ruby>は「きょねん」と<ruby>読み<rt>よみ</rt></ruby>、tahun lalu という<ruby>意味<rt>いみ</rt></ruby>です。"
+            },
+            {
+              "itemType": "kanji-reading",
+              "question": "「野菜」の読み方はどれですか。",
+              "options": [
+                "やさい",
+                "やざい",
+                "のさい",
+                "のざい"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>野菜<rt>やさい</rt></ruby>は「やさい」と<ruby>読みます<rt>よみます</rt></ruby>。<ruby>意味<rt>いみ</rt></ruby>は sayuran です。"
+            },
+            {
+              "itemType": "orthography",
+              "question": "「きょう、こうえんへ<ruby>行きます<rt>いきます</rt></ruby>。」の「こうえん」はどれですか。",
+              "options": [
+                "公園",
+                "公演",
+                "講演",
+                "高遠"
+              ],
+              "answer": 0,
+              "explanation": "この<ruby>文<rt>ぶん</rt></ruby>の「こうえん」は、<ruby>公園<rt>こうえん</rt></ruby>（こうえん）です。<ruby>公園<rt>こうえん</rt></ruby>は tempat untuk bermain atau bersantai di luar."
+            },
+            {
+              "itemType": "orthography",
+              "question": "「まいあさ、しんぶんを<ruby>読みます<rt>よみます</rt></ruby>。」の「しんぶん」はどれですか。",
+              "options": [
+                "新聞",
+                "新分",
+                "親聞",
+                "新文"
+              ],
+              "answer": 0,
+              "explanation": "「しんぶん」は<ruby>新聞<rt>しんぶん</rt></ruby>と<ruby>書きます<rt>かきます</rt></ruby>。Artinya surat kabar."
+            },
+            {
+              "itemType": "orthography",
+              "question": "「あした、でんしゃで<ruby>行きます<rt>いきます</rt></ruby>。」の「でんしゃ」はどれですか。",
+              "options": [
+                "電車",
+                "電気",
+                "自転車",
+                "電社"
+              ],
+              "answer": 0,
+              "explanation": "「でんしゃ」は<ruby>電車<rt>でんしゃ</rt></ruby>と<ruby>書きます<rt>かきます</rt></ruby>。Artinya kereta."
+            },
+            {
+              "itemType": "contextually-defined-expressions",
+              "question": "あついですね。まどを（　）ください。",
+              "options": [
+                "しめて",
+                "あけて",
+                "けして",
+                "つけて"
+              ],
+              "answer": 1,
+              "explanation": "Karena cuaca panas, tindakan yang masuk akal adalah membuka jendela: まどをあけてください。"
+            },
+            {
+              "itemType": "contextually-defined-expressions",
+              "question": "のどがかわきました。<ruby>水<rt>みず</rt></ruby>を（　）。",
+              "options": [
+                "のみます",
+                "ききます",
+                "あそびます",
+                "ねます"
+              ],
+              "answer": 0,
+              "explanation": "のどがかわきました berarti haus. Jadi, kita minum air: <ruby>水<rt>みず</rt></ruby>を<ruby>飲みます<rt>のみます</rt></ruby>。"
+            },
+            {
+              "itemType": "contextually-defined-expressions",
+              "question": "バスが<ruby>来ません<rt>きません</rt></ruby>。<ruby>駅<rt>えき</rt></ruby>で（　）います。",
+              "options": [
+                "まって",
+                "およいで",
+                "つくって",
+                "うたって"
+              ],
+              "answer": 0,
+              "explanation": "Jika bus belum datang, kita menunggu di stasiun: まっています。"
+            },
+            {
+              "itemType": "paraphrases",
+              "question": "「すぐ<ruby>帰ります<rt>かえります</rt></ruby>」と だいたい<ruby>同じ<rt>おなじ</rt></ruby><ruby>意味<rt>いみ</rt></ruby>のものはどれですか。",
+              "options": [
+                "<ruby>今<rt>いま</rt></ruby>、<ruby>帰ります<rt>かえります</rt></ruby>",
+                "あとで<ruby>帰ります<rt>かえります</rt></ruby>",
+                "<ruby>毎日<rt>まいにち</rt></ruby><ruby>帰ります<rt>かえります</rt></ruby>",
+                "ゆっくり<ruby>帰ります<rt>かえります</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "すぐ berarti segera. <ruby>今<rt>いま</rt></ruby><ruby>帰ります<rt>かえります</rt></ruby> (pulang sekarang) paling dekat maknanya."
+            },
+            {
+              "itemType": "paraphrases",
+              "question": "「たくさん<ruby>食べました<rt>たべました</rt></ruby>」と だいたい<ruby>同じ<rt>おなじ</rt></ruby><ruby>意味<rt>いみ</rt></ruby>のものはどれですか。",
+              "options": [
+                "<ruby>少し<rt>すこし</rt></ruby><ruby>食べました<rt>たべました</rt></ruby>",
+                "いっぱい<ruby>食べました<rt>たべました</rt></ruby>",
+                "<ruby>何も<rt>なにも</rt></ruby><ruby>食べませんでした<rt>たべませんでした</rt></ruby>",
+                "<ruby>早く<rt>はやく</rt></ruby><ruby>食べました<rt>たべました</rt></ruby>"
+              ],
+              "answer": 1,
+              "explanation": "たくさん dan いっぱい sama-sama berarti banyak."
+            },
+            {
+              "itemType": "paraphrases",
+              "question": "「このへやは<ruby>広い<rt>ひろい</rt></ruby>です」と<ruby>反対<rt>はんたい</rt></ruby>の<ruby>意味<rt>いみ</rt></ruby>はどれですか。",
+              "options": [
+                "せまいです",
+                "あかるいです",
+                "きれいです",
+                "あたらしいです"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>広い<rt>ひろい</rt></ruby> berarti luas. Lawan katanya adalah せまい (sempit)."
+            },
+            {
+              "itemType": "kanji-reading",
+              "question": "「花火」の<ruby>読み方<rt>よみかた</rt></ruby>はどれですか。",
+              "options": [
+                "はなび",
+                "はなひ",
+                "かび",
+                "かひ"
+              ],
+              "answer": 0,
+              "explanation": "「<ruby>花火<rt>はなび</rt></ruby>」は「はなび」と<ruby>読みます<rt>よみます</rt></ruby>。"
+            },
+            {
+              "itemType": "kanji-reading",
+              "question": "「旅行」の<ruby>読み方<rt>よみかた</rt></ruby>はどれですか。",
+              "options": [
+                "りょこう",
+                "りょうこう",
+                "りょこ",
+                "りゅこう"
+              ],
+              "answer": 0,
+              "explanation": "「<ruby>旅行<rt>りょこう</rt></ruby>」は「りょこう」と<ruby>読みます<rt>よみます</rt></ruby>。"
+            },
+            {
+              "itemType": "kanji-reading",
+              "question": "「教室」の<ruby>読み方<rt>よみかた</rt></ruby>はどれですか。",
+              "options": [
+                "きょうしつ",
+                "きょしつ",
+                "きょうじつ",
+                "きょうせつ"
+              ],
+              "answer": 0,
+              "explanation": "「<ruby>教室<rt>きょうしつ</rt></ruby>」は「きょうしつ」と<ruby>読みます<rt>よみます</rt></ruby>。"
+            },
+            {
+              "itemType": "orthography",
+              "question": "「らいしゅう、りょこうへ<ruby>行きます<rt>いきます</rt></ruby>。」の「りょこう」はどれですか。",
+              "options": [
+                "旅行",
+                "料理",
+                "留学",
+                "旅人"
+              ],
+              "answer": 0,
+              "explanation": "「りょこう」は「<ruby>旅行<rt>りょこう</rt></ruby>」と<ruby>書きます<rt>かきます</rt></ruby>。"
+            },
+            {
+              "itemType": "orthography",
+              "question": "「きょう、はなを かいました。」の「はな」はどれですか。",
+              "options": [
+                "花",
+                "山",
+                "草",
+                "空"
+              ],
+              "answer": 0,
+              "explanation": "この<ruby>文<rt>ぶん</rt></ruby>の「はな」は<ruby>植物<rt>しょくぶつ</rt></ruby>の「<ruby>花<rt>はな</rt></ruby>」です。"
+            },
+            {
+              "itemType": "contextually-defined-expressions",
+              "question": "<ruby>駅<rt>えき</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>を（　）。",
+              "options": [
+                "<ruby>待ちます<rt>まちます</rt></ruby>",
+                "<ruby>泳ぎます<rt>およぎます</rt></ruby>",
+                "<ruby>作ります<rt>つくります</rt></ruby>",
+                "<ruby>歌います<rt>うたいます</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>来る<rt>くる</rt></ruby>まで<ruby>駅<rt>えき</rt></ruby>で<ruby>待ちます<rt>まちます</rt></ruby>。"
+            },
+            {
+              "itemType": "paraphrases",
+              "question": "「いつも<ruby>七時<rt>しちじ</rt></ruby>に<ruby>起きます<rt>おきます</rt></ruby>」と<ruby>同じ<rt>おなじ</rt></ruby><ruby>意味<rt>いみ</rt></ruby>に<ruby>近い<rt>ちかい</rt></ruby>ものはどれですか。",
+              "options": [
+                "<ruby>毎日<rt>まいにち</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>起きます<rt>おきます</rt></ruby>",
+                "<ruby>昨日<rt>きのう</rt></ruby>だけ<ruby>七時<rt>しちじ</rt></ruby>に<ruby>起きました<rt>おきました</rt></ruby>",
+                "<ruby>七時<rt>しちじ</rt></ruby>に<ruby>寝ます<rt>ねます</rt></ruby>",
+                "<ruby>時々<rt>ときどき</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>起きます<rt>おきます</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "「いつも」は「<ruby>毎日<rt>まいにち</rt></ruby>」や「ふだん」と<ruby>近い<rt>ちかい</rt></ruby><ruby>意味<rt>いみ</rt></ruby>です。"
+            },
+            {
+              "itemType": "paraphrases",
+              "question": "「このかばんは<ruby>重い<rt>おもい</rt></ruby>です」と<ruby>反対<rt>はんたい</rt></ruby>の<ruby>意味<rt>いみ</rt></ruby>はどれですか。",
+              "options": [
+                "<ruby>軽い<rt>かるい</rt></ruby>です",
+                "<ruby>長い<rt>ながい</rt></ruby>です",
+                "<ruby>新しい<rt>あたらしい</rt></ruby>です",
+                "<ruby>暗い<rt>くらい</rt></ruby>です"
+              ],
+              "answer": 0,
+              "explanation": "「<ruby>重い<rt>おもい</rt></ruby>」の<ruby>反対<rt>はんたい</rt></ruby>の<ruby>意味<rt>いみ</rt></ruby>は「<ruby>軽い<rt>かるい</rt></ruby>」です。"
+            }
+          ],
+          "grammar": [
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>日曜日<rt>にちようび</rt></ruby>（　）<ruby>友達<rt>ともだち</rt></ruby>と<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>行きました<rt>いきました</rt></ruby>。",
+              "options": [
+                "に",
+                "を",
+                "が",
+                "で"
+              ],
+              "answer": 0,
+              "explanation": "Partikel に menandai waktu terjadinya kegiatan: <ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>行きました<rt>いきました</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "この<ruby>店<rt>みせ</rt></ruby>（　）パンを<ruby>買いました<rt>かいました</rt></ruby>。",
+              "options": [
+                "で",
+                "に",
+                "へ",
+                "を"
+              ],
+              "answer": 0,
+              "explanation": "Partikel で menunjukkan tempat berlangsungnya kegiatan. パンを<ruby>買いました<rt>かいました</rt></ruby> dilakukan di toko."
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>六時<rt>ろくじ</rt></ruby>（　）<ruby>起きます<rt>おきます</rt></ruby>。",
+              "options": [
+                "を",
+                "に",
+                "で",
+                "へ"
+              ],
+              "answer": 1,
+              "explanation": "Untuk waktu spesifik seperti pukul enam, gunakan に: <ruby>六時<rt>ろくじ</rt></ruby>に<ruby>起きます<rt>おきます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>でしたから、どこへも（　）。",
+              "options": [
+                "<ruby>行きませんでした<rt>いきませんでした</rt></ruby>",
+                "<ruby>行きます<rt>いきます</rt></ruby>",
+                "<ruby>行きましょう<rt>いきましょう</rt></ruby>",
+                "<ruby>行って<rt>いって</rt></ruby>います"
+              ],
+              "answer": 0,
+              "explanation": "Konteksnya adalah kemarin dan hujan, sehingga bentuk lampau negatif <ruby>行きませんでした<rt>いきませんでした</rt></ruby> sesuai."
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "ここに<ruby>名前<rt>なまえ</rt></ruby>を（　）ください。",
+              "options": [
+                "<ruby>書いて<rt>かいて</rt></ruby>",
+                "<ruby>書きます<rt>かきます</rt></ruby>",
+                "<ruby>書く<rt>かく</rt></ruby>",
+                "<ruby>書いた<rt>かいた</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "Pola ～てください digunakan untuk permintaan. <ruby>書いてください<rt>かいてください</rt></ruby> berarti silakan tulis."
+            },
+            {
+              "type": "sentence-composition",
+              "itemType": "sentential-grammar-2",
+              "question": "わたしは ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "<ruby>日本語<rt>にほんご</rt></ruby>を",
+                "<ruby>毎日<rt>まいにち</rt></ruby>",
+                "<ruby>勉強<rt>べんきょう</rt></ruby>します",
+                "<ruby>家<rt>いえ</rt></ruby>で"
+              ],
+              "correctOrder": [
+                2,
+                4,
+                1,
+                3
+              ],
+              "starPosition": 3,
+              "answer": 0,
+              "explanation": "Urutan yang benar: <ruby>毎日<rt>まいにち</rt></ruby> → <ruby>家<rt>いえ</rt></ruby>で → <ruby>日本語<rt>にほんご</rt></ruby>を → <ruby>勉強<rt>べんきょう</rt></ruby>します. Potongan nomor 1 berada pada posisi ★."
+            },
+            {
+              "type": "sentence-composition",
+              "itemType": "sentential-grammar-2",
+              "question": "きのう ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "<ruby>映画<rt>えいが</rt></ruby>を",
+                "<ruby>友達<rt>ともだち</rt></ruby>と",
+                "<ruby>見ました<rt>みました</rt></ruby>",
+                "いっしょに"
+              ],
+              "correctOrder": [
+                4,
+                2,
+                1,
+                3
+              ],
+              "starPosition": 3,
+              "answer": 0,
+              "explanation": "Urutan yang benar: いっしょに → <ruby>友達<rt>ともだち</rt></ruby>と → <ruby>映画<rt>えいが</rt></ruby>を → <ruby>見ました<rt>みました</rt></ruby>. Potongan nomor 1 berada pada posisi ★."
+            },
+            {
+              "type": "sentence-composition",
+              "itemType": "sentential-grammar-2",
+              "question": "あした ＿＿＿ ★ ＿＿＿ ＿＿＿。",
+              "options": [
+                "<ruby>学校<rt>がっこう</rt></ruby>へ",
+                "<ruby>八時<rt>はちじ</rt></ruby>に",
+                "<ruby>行きます<rt>いきます</rt></ruby>",
+                "わたしは"
+              ],
+              "correctOrder": [
+                4,
+                2,
+                1,
+                3
+              ],
+              "starPosition": 2,
+              "answer": 1,
+              "explanation": "Urutan yang benar: わたしは → <ruby>八時<rt>はちじ</rt></ruby>に → <ruby>学校<rt>がっこう</rt></ruby>へ → <ruby>行きます<rt>いきます</rt></ruby>. Potongan nomor 2 berada pada posisi ★."
+            },
+            {
+              "type": "sentence-composition",
+              "itemType": "sentential-grammar-2",
+              "question": "<ruby>母<rt>はは</rt></ruby>は ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "<ruby>料理<rt>りょうり</rt></ruby>を",
+                "<ruby>毎晩<rt>まいばん</rt></ruby>",
+                "<ruby>作ります<rt>つくります</rt></ruby>",
+                "<ruby>家<rt>いえ</rt></ruby>で"
+              ],
+              "correctOrder": [
+                2,
+                4,
+                1,
+                3
+              ],
+              "starPosition": 3,
+              "answer": 0,
+              "explanation": "Urutan yang benar: <ruby>毎晩<rt>まいばん</rt></ruby> → <ruby>家<rt>いえ</rt></ruby>で → <ruby>料理<rt>りょうり</rt></ruby>を → <ruby>作ります<rt>つくります</rt></ruby>. Potongan nomor 1 berada pada posisi ★."
+            },
+            {
+              "type": "sentence-composition",
+              "itemType": "sentential-grammar-2",
+              "question": "わたしは ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "options": [
+                "<ruby>本<rt>ほん</rt></ruby>を",
+                "<ruby>図書館<rt>としょかん</rt></ruby>で",
+                "<ruby>読みます<rt>よみます</rt></ruby>",
+                "よく"
+              ],
+              "correctOrder": [
+                4,
+                2,
+                1,
+                3
+              ],
+              "starPosition": 3,
+              "answer": 0,
+              "explanation": "Urutan yang benar: よく → <ruby>図書館<rt>としょかん</rt></ruby>で → <ruby>本<rt>ほん</rt></ruby>を → <ruby>読みます<rt>よみます</rt></ruby>. Potongan nomor 1 berada pada posisi ★."
+            },
+            {
+              "itemType": "text-grammar",
+              "question": "（　）に<ruby>入る<rt>はいる</rt></ruby>ものはどれですか。",
+              "options": [
+                "だから",
+                "でも",
+                "そして",
+                "それとも"
+              ],
+              "answer": 0,
+              "explanation": "Bagian pertama menjelaskan alasan, lalu bagian kedua menyebut akibatnya. だから berarti karena itu.",
+              "passage": "あしたは<ruby>日曜日<rt>にちようび</rt></ruby>です。<ruby>天気<rt>てんき</rt></ruby>もいいです。（　）<ruby>家族<rt>かぞく</rt></ruby>と<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。"
+            },
+            {
+              "itemType": "text-grammar",
+              "question": "（　）に<ruby>入る<rt>はいる</rt></ruby>ものはどれですか。",
+              "options": [
+                "それから",
+                "しかし",
+                "でも",
+                "だから"
+              ],
+              "answer": 0,
+              "explanation": "Setelah sarapan, kegiatan berikutnya adalah pergi ke sekolah. それから berarti setelah itu.",
+              "passage": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>起きます<rt>おきます</rt></ruby>。<ruby>朝ごはん<rt>あさごはん</rt></ruby>を<ruby>食べます<rt>たべます</rt></ruby>。（　）<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。"
+            },
+            {
+              "itemType": "text-grammar",
+              "question": "（　）に<ruby>入る<rt>はいる</rt></ruby>ものはどれですか。",
+              "options": [
+                "でも",
+                "それから",
+                "だから",
+                "それでは"
+              ],
+              "answer": 0,
+              "explanation": "Kalimat kedua menyatakan hal yang berlawanan dengan kalimat pertama. でも berarti tetapi.",
+              "passage": "この<ruby>店<rt>みせ</rt></ruby>のパンは<ruby>少し<rt>すこし</rt></ruby><ruby>高い<rt>たかい</rt></ruby>です。（　）とてもおいしいです。"
+            },
+            {
+              "itemType": "text-grammar",
+              "question": "（　）に<ruby>入る<rt>はいる</rt></ruby>ものはどれですか。",
+              "options": [
+                "そして",
+                "でも",
+                "だから",
+                "それとも"
+              ],
+              "answer": 0,
+              "explanation": "そして menghubungkan dua kegiatan yang berurutan: membeli buku, lalu pulang.",
+              "passage": "<ruby>駅<rt>えき</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>買いました<rt>かいました</rt></ruby>。（　）バスで<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰りました<rt>かえりました</rt></ruby>。"
+            },
+            {
+              "itemType": "text-grammar",
+              "question": "（　）に<ruby>入る<rt>はいる</rt></ruby>ものはどれですか。",
+              "options": [
+                "だから",
+                "しかし",
+                "それとも",
+                "でも"
+              ],
+              "answer": 0,
+              "explanation": "Karena sakit, ia tidak pergi ke sekolah. だから menunjukkan hubungan sebab-akibat.",
+              "passage": "きのうから<ruby>頭<rt>あたま</rt></ruby>が<ruby>痛い<rt>いたい</rt></ruby>です。（　）<ruby>今日<rt>きょう</rt></ruby>は<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休みます<rt>やすみます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "わたし（　）<ruby>学生<rt>がくせい</rt></ruby>です。",
+              "options": [
+                "は",
+                "を",
+                "に",
+                "で"
+              ],
+              "answer": 0,
+              "explanation": "「は」は<ruby>文<rt>ぶん</rt></ruby>の<ruby>主題<rt>しゅだい</rt></ruby>を<ruby>示します<rt>しめします</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>猫<rt>ねこ</rt></ruby>は<ruby>机<rt>つくえ</rt></ruby>の<ruby>下<rt>した</rt></ruby>（　）います。",
+              "options": [
+                "に",
+                "を",
+                "で",
+                "へ"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>人や動物<rt>ひとやどうぶつ</rt></ruby>がいる<ruby>場所<rt>ばしょ</rt></ruby>には「に」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "きのう、<ruby>友達<rt>ともだち</rt></ruby>（　）<ruby>会いました<rt>あいました</rt></ruby>。",
+              "options": [
+                "に",
+                "を",
+                "で",
+                "が"
+              ],
+              "answer": 0,
+              "explanation": "「<ruby>会います<rt>あいます</rt></ruby>」の<ruby>相手には<rt>あいてには</rt></ruby>「に」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>毎朝<rt>まいあさ</rt></ruby>パン（　）<ruby>食べます<rt>たべます</rt></ruby>。",
+              "options": [
+                "を",
+                "に",
+                "が",
+                "へ"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>動作の<rt>どうさの</rt></ruby><ruby>対象<rt>たいしょう</rt></ruby>を<ruby>示す<rt>しめす</rt></ruby><ruby>助詞<rt>じょし</rt></ruby>は「を」です。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>七時<rt>しちじ</rt></ruby>（　）<ruby>家<rt>いえ</rt></ruby>を<ruby>出ます<rt>でます</rt></ruby>。",
+              "options": [
+                "に",
+                "を",
+                "で",
+                "が"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>時刻<rt>じこく</rt></ruby>を<ruby>表す<rt>あらわす</rt></ruby><ruby>言葉<rt>ことば</rt></ruby>の<ruby>後<rt>あと</rt></ruby>には「に」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>駅<rt>えき</rt></ruby>（　）<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会いました<rt>あいました</rt></ruby>。",
+              "options": [
+                "で",
+                "に",
+                "を",
+                "が"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>人<rt>ひと</rt></ruby>に<ruby>会う<rt>あう</rt></ruby>という<ruby>動作<rt>どうさ</rt></ruby>が<ruby>行<rt>い</rt></ruby>われる<ruby>場所<rt>ばしょ</rt></ruby>には「で」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>家<rt>いえ</rt></ruby>（　）<ruby>学校<rt>がっこう</rt></ruby>までバスで<ruby>行きます<rt>いきます</rt></ruby>。",
+              "options": [
+                "から",
+                "まで",
+                "へ",
+                "を"
+              ],
+              "answer": 0,
+              "explanation": "「から」は<ruby>出発する<rt>しゅっぱつする</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>を<ruby>表します<rt>あらわします</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "ここで<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮って<rt>とって</rt></ruby>も（　）ですか。",
+              "options": [
+                "いい",
+                "いけない",
+                "だめ",
+                "ない"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>許可<rt>きょか</rt></ruby>をたずねるときは「～てもいいですか」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>宿題<rt>しゅくだい</rt></ruby>をして（　）、テレビを<ruby>見ます<rt>みます</rt></ruby>。",
+              "options": [
+                "から",
+                "まで",
+                "でも",
+                "しか"
+              ],
+              "answer": 0,
+              "explanation": "「～てから」は、ある<ruby>動作の<rt>どうさの</rt></ruby><ruby>後<rt>あと</rt></ruby>に<ruby>次<rt>つぎ</rt></ruby>の<ruby>動作を<rt>どうさを</rt></ruby>することを<ruby>表します<rt>あらわします</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降っています<rt>ふっています</rt></ruby>（　）、<ruby>出<rt>だ</rt></ruby>かけません。",
+              "options": [
+                "から",
+                "まで",
+                "しか",
+                "でも"
+              ],
+              "answer": 0,
+              "explanation": "「から」は<ruby>理由<rt>りゆう</rt></ruby>を<ruby>表します<rt>あらわします</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "この<ruby>本<rt>ほん</rt></ruby>はあまり（　）。",
+              "options": [
+                "おもしろくないです",
+                "おもしろいです",
+                "おもしろかったです",
+                "おもしろくでした"
+              ],
+              "answer": 0,
+              "explanation": "「あまり」と<ruby>否定形<rt>ひていけい</rt></ruby>を<ruby>組み合わせて<rt>くみあわせて</rt></ruby>「それほど～ない」と<ruby>表します<rt>あらわします</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "わたしは<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>話す<rt>はなす</rt></ruby>ことが（　）。",
+              "options": [
+                "できます",
+                "います",
+                "あります",
+                "します"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>能力<rt>のうりょく</rt></ruby>を<ruby>表す<rt>あらわす</rt></ruby>ときは「ことができます」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>学校<rt>がっこう</rt></ruby>へ（　）もいいです。",
+              "options": [
+                "<ruby>行<rt>い</rt></ruby>かなくて",
+                "<ruby>行<rt>い</rt></ruby>かない",
+                "<ruby>行<rt>い</rt></ruby>きない",
+                "<ruby>行<rt>い</rt></ruby>かず"
+              ],
+              "answer": 0,
+              "explanation": "「～なくてもいい」は、しなくてもよいという<ruby>意味<rt>いみ</rt></ruby>です。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "この<ruby>部屋<rt>へや</rt></ruby>でたばこを（　）ください。",
+              "options": [
+                "<ruby>吸わないで<rt>すわないで</rt></ruby>",
+                "<ruby>吸って<rt>すって</rt></ruby>",
+                "<ruby>吸う<rt>すう</rt></ruby>",
+                "<ruby>吸います<rt>すいます</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>禁止<rt>きんし</rt></ruby>や<ruby>依頼<rt>いらい</rt></ruby>には「～ないでください」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "わたしは<ruby>毎晩<rt>まいばん</rt></ruby>、<ruby>本<rt>ほん</rt></ruby>を（　）から<ruby>寝ます<rt>ねます</rt></ruby>。",
+              "options": [
+                "<ruby>読んで<rt>よんで</rt></ruby>",
+                "<ruby>読み<rt>よみ</rt></ruby>",
+                "<ruby>読む<rt>よむ</rt></ruby>",
+                "<ruby>読んだ<rt>よんだ</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "「～てから」の<ruby>前<rt>まえ</rt></ruby>には<ruby>動詞<rt>どうし</rt></ruby>の<ruby>て形<rt>てけい</rt></ruby>を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "きのうは<ruby>忙しかった<rt>いそがしかった</rt></ruby>（　）、テレビを<ruby>見ませんでした<rt>みませんでした</rt></ruby>。",
+              "options": [
+                "ので",
+                "まで",
+                "しか",
+                "ながら"
+              ],
+              "answer": 0,
+              "explanation": "「ので」は<ruby>理由<rt>りゆう</rt></ruby>を<ruby>表します<rt>あらわします</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "このりんごを<ruby>三つ<rt>みっつ</rt></ruby>（　）。",
+              "options": [
+                "ください",
+                "あります",
+                "います",
+                "します"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>数量を<rt>すうりょうを</rt></ruby><ruby>示して<rt>しめして</rt></ruby><ruby>頼む<rt>たのむ</rt></ruby>ときは「<ruby>三つ<rt>みっつ</rt></ruby>ください」と<ruby>言<rt>い</rt></ruby>います。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行ったこと<rt>いったこと</rt></ruby>が（　）。",
+              "options": [
+                "あります",
+                "います",
+                "できます",
+                "します"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>経験<rt>けいけん</rt></ruby>は「～たことがあります」で<ruby>表します<rt>あらわします</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "わたしはコーヒー（　）が<ruby>好き<rt>すき</rt></ruby>です。",
+              "options": [
+                "は",
+                "を",
+                "が",
+                "に"
+              ],
+              "answer": 2,
+              "explanation": "<ruby>好き<rt>すき</rt></ruby>なものを<ruby>表す<rt>あらわす</rt></ruby>ときは「～が<ruby>好き<rt>すき</rt></ruby>です」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "きょうはきのう（　）<ruby>暑<rt>あつ</rt></ruby>いです。",
+              "options": [
+                "より",
+                "まで",
+                "から",
+                "しか"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>比較の<rt>ひかくの</rt></ruby><ruby>基準には<rt>きじゅんには</rt></ruby>「より」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>（　）<ruby>近い<rt>ちかい</rt></ruby>です。",
+              "options": [
+                "に",
+                "を",
+                "が",
+                "で"
+              ],
+              "answer": 0,
+              "explanation": "「<ruby>近い<rt>ちかい</rt></ruby>」は「<ruby>駅<rt>えき</rt></ruby>に<ruby>近い<rt>ちかい</rt></ruby>」のように<ruby>場所<rt>ばしょ</rt></ruby>に「に」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "わたしは<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>を<ruby>読む<rt>よむ</rt></ruby>（　）が<ruby>好き<rt>すき</rt></ruby>です。",
+              "options": [
+                "こと",
+                "もの",
+                "ところ",
+                "ため"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>趣味<rt>しゅみ</rt></ruby>や<ruby>好<rt>す</rt></ruby>みの<ruby>動作<rt>どうさ</rt></ruby>は「～ことが<ruby>好き<rt>すき</rt></ruby>です」と<ruby>表せます<rt>あらわせます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "ごはんを<ruby>食べた<rt>たべた</rt></ruby>（　）、<ruby>薬<rt>くすり</rt></ruby>を<ruby>飲みます<rt>のみます</rt></ruby>。",
+              "options": [
+                "あとで",
+                "まえに",
+                "ながら",
+                "まで"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>後<rt>あと</rt></ruby>なので「<ruby>食べた<rt>たべた</rt></ruby>あとで」が<ruby>自然です<rt>しぜんです</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>出かける<rt>でかける</rt></ruby>（　）、<ruby>電気<rt>でんき</rt></ruby>を<ruby>消して<rt>けして</rt></ruby>ください。",
+              "options": [
+                "<ruby>前<rt>まえ</rt></ruby>に",
+                "あとで",
+                "ながら",
+                "までに"
+              ],
+              "answer": 0,
+              "explanation": "「～<ruby>前<rt>まえ</rt></ruby>に」は、ある<ruby>動作<rt>どうさ</rt></ruby>より<ruby>先に<rt>さきに</rt></ruby><ruby>行<rt>い</rt></ruby>うことを<ruby>表します<rt>あらわします</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "あしたは<ruby>雨<rt>あめ</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>（　）<ruby>思います<rt>おもいます</rt></ruby>。",
+              "options": [
+                "と",
+                "を",
+                "に",
+                "で"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>考え<rt>かんがえ</rt></ruby>や<ruby>予想<rt>よそう</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>には「～と<ruby>思います<rt>おもいます</rt></ruby>」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>時間<rt>じかん</rt></ruby>が（　）ら、<ruby>電話<rt>でんわ</rt></ruby>してください。",
+              "options": [
+                "あった",
+                "あります",
+                "ある",
+                "あって"
+              ],
+              "answer": 0,
+              "explanation": "「～たら」は<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>表し<rt>あらわし</rt></ruby>、「<ruby>時間<rt>じかん</rt></ruby>があったら」が<ruby>自然です<rt>しぜんです</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>窓<rt>まど</rt></ruby>を（　）ください。",
+              "options": [
+                "<ruby>開けて<rt>あけて</rt></ruby>",
+                "<ruby>開<rt>ひら</rt></ruby>けます",
+                "<ruby>開ける<rt>あける</rt></ruby>",
+                "<ruby>開<rt>ひら</rt></ruby>けた"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>依頼<rt>いらい</rt></ruby>の「～てください」には<ruby>動詞<rt>どうし</rt></ruby>の<ruby>て形<rt>てけい</rt></ruby>を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "きのう<ruby>買った<rt>かった</rt></ruby><ruby>本<rt>ほん</rt></ruby>をもう（　）。",
+              "options": [
+                "<ruby>読みました<rt>よみました</rt></ruby>",
+                "<ruby>読みます<rt>よみます</rt></ruby>",
+                "<ruby>読む<rt>よむ</rt></ruby>",
+                "<ruby>読んで<rt>よんで</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "「きのう<ruby>買った<rt>かった</rt></ruby>」と<ruby>過去の<rt>かこの</rt></ruby><ruby>話<rt>はな</rt></ruby>なので「<ruby>読みました<rt>よみました</rt></ruby>」が<ruby>自然です<rt>しぜんです</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "わたしは<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>七時<rt>しちじ</rt></ruby>に（　）。",
+              "options": [
+                "<ruby>起きます<rt>おきます</rt></ruby>",
+                "<ruby>起きました<rt>おきました</rt></ruby>",
+                "<ruby>起き<rt>おき</rt></ruby>て",
+                "<ruby>起きる<rt>おきる</rt></ruby>でした"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>習慣<rt>しゅうかん</rt></ruby>を<ruby>表す<rt>あらわす</rt></ruby><ruby>現在形<rt>げんざいけい</rt></ruby>「<ruby>起きます<rt>おきます</rt></ruby>」を<ruby>使います<rt>つかいます</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>に（　）ようになりました。",
+              "options": [
+                "<ruby>話せる<rt>はなせる</rt></ruby>",
+                "<ruby>話す<rt>はなす</rt></ruby>",
+                "<ruby>話<rt>はな</rt></ruby>して",
+                "<ruby>話<rt>はな</rt></ruby>した"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>能力の<rt>のうりょくの</rt></ruby><ruby>変化<rt>へんか</rt></ruby>は<ruby>可能形<rt>かのうけい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って「<ruby>話せる<rt>はなせる</rt></ruby>ようになりました」と<ruby>表します<rt>あらわします</rt></ruby>。"
+            },
+            {
+              "itemType": "sentential-grammar-1",
+              "question": "<ruby>母<rt>はは</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作り<rt>つくり</rt></ruby>（　）、<ruby>父<rt>ちち</rt></ruby>はテレビを<ruby>見<rt>み</rt></ruby>ています。",
+              "options": [
+                "ながら",
+                "から",
+                "まで",
+                "しか"
+              ],
+              "answer": 0,
+              "explanation": "<ruby>二つ<rt>ふたつ</rt></ruby>の<ruby>動作を<rt>どうさを</rt></ruby><ruby>同時<rt>どうじ</rt></ruby>に<ruby>行<rt>い</rt></ruby>う<ruby>表現は<rt>ひょうげんは</rt></ruby>「～ながら」です。"
+            }
+          ],
+          "reading": [
+            {
+              "itemType": "short-passage",
+              "question": "わたしはだれと<ruby>買い物<rt>かいもの</rt></ruby>へ<ruby>行きました<rt>いきました</rt></ruby>か。",
+              "options": [
+                "<ruby>父<rt>ちち</rt></ruby>",
+                "<ruby>母<rt>はは</rt></ruby>",
+                "<ruby>友達<rt>ともだち</rt></ruby>",
+                "<ruby>先生<rt>せんせい</rt></ruby>"
+              ],
+              "answer": 1,
+              "explanation": "Bacaan menyebutkan <ruby>母<rt>はは</rt></ruby>と<ruby>買い物<rt>かいもの</rt></ruby>へ<ruby>行きました<rt>いきました</rt></ruby>, jadi ia pergi bersama ibu.",
+              "passage": "わたしは<ruby>土曜日<rt>どようび</rt></ruby>に<ruby>母<rt>はは</rt></ruby>と<ruby>買い物<rt>かいもの</rt></ruby>へ<ruby>行きました<rt>いきました</rt></ruby>。スーパーで<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>とパンを<ruby>買いました<rt>かいました</rt></ruby>。<ruby>帰る<rt>かえる</rt></ruby>とき、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会いました<rt>あいました</rt></ruby>。"
+            },
+            {
+              "itemType": "short-passage",
+              "question": "スーパーで<ruby>何を<rt>なにを</rt></ruby><ruby>買いました<rt>かいました</rt></ruby>か。",
+              "options": [
+                "<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>とパン",
+                "<ruby>水<rt>みず</rt></ruby>と<ruby>本<rt>ほん</rt></ruby>",
+                "りんごと<ruby>花<rt>はな</rt></ruby>",
+                "<ruby>肉<rt>にく</rt></ruby>と<ruby>魚<rt>さかな</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "Ia membeli <ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>とパン, yaitu susu dan roti.",
+              "passage": "わたしは<ruby>土曜日<rt>どようび</rt></ruby>に<ruby>母<rt>はは</rt></ruby>と<ruby>買い物<rt>かいもの</rt></ruby>へ<ruby>行きました<rt>いきました</rt></ruby>。スーパーで<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>とパンを<ruby>買いました<rt>かいました</rt></ruby>。<ruby>帰る<rt>かえる</rt></ruby>とき、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会いました<rt>あいました</rt></ruby>。"
+            },
+            {
+              "itemType": "mid-size-passage",
+              "question": "<ruby>田中さん<rt>たなかさん</rt></ruby>は<ruby>学校<rt>がっこう</rt></ruby>のあと、どこへ<ruby>行きます<rt>いきます</rt></ruby>か。",
+              "options": [
+                "<ruby>家<rt>いえ</rt></ruby>",
+                "<ruby>公園<rt>こうえん</rt></ruby>",
+                "<ruby>図書館<rt>としょかん</rt></ruby>",
+                "<ruby>駅<rt>えき</rt></ruby>"
+              ],
+              "answer": 2,
+              "explanation": "Kalimat pertama menyebutkan bahwa setelah sekolah Tanaka pergi ke perpustakaan.",
+              "passage": "<ruby>田中さん<rt>たなかさん</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>学校<rt>がっこう</rt></ruby>のあとで<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。そこで<ruby>一時間<rt>いちじかん</rt></ruby>ぐらい<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>も<ruby>来ます<rt>きます</rt></ruby>。<ruby>二人<rt>ふたり</rt></ruby>で<ruby>宿題<rt>しゅくだい</rt></ruby>をしたあと、<ruby>本<rt>ほん</rt></ruby>を<ruby>読みます<rt>よみます</rt></ruby>。<ruby>田中さん<rt>たなかさん</rt></ruby>は<ruby>静かな<rt>しずかな</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>するのが<ruby>好き<rt>すき</rt></ruby>です。"
+            },
+            {
+              "itemType": "mid-size-passage",
+              "question": "<ruby>友達<rt>ともだち</rt></ruby>が<ruby>来る<rt>くる</rt></ruby>のは<ruby>何曜日<rt>なんようび</rt></ruby>ですか。",
+              "options": [
+                "<ruby>月曜日<rt>げつようび</rt></ruby>と<ruby>水曜日<rt>すいようび</rt></ruby>",
+                "<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>",
+                "<ruby>金曜日<rt>きんようび</rt></ruby>と<ruby>土曜日<rt>どようび</rt></ruby>",
+                "<ruby>土曜日<rt>どようび</rt></ruby>と<ruby>日曜日<rt>にちようび</rt></ruby>"
+              ],
+              "answer": 1,
+              "explanation": "Dalam bacaan tertulis <ruby>火曜日<rt>かようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>も<ruby>来ます<rt>きます</rt></ruby>.",
+              "passage": "<ruby>田中さん<rt>たなかさん</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>学校<rt>がっこう</rt></ruby>のあとで<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。そこで<ruby>一時間<rt>いちじかん</rt></ruby>ぐらい<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>も<ruby>来ます<rt>きます</rt></ruby>。<ruby>二人<rt>ふたり</rt></ruby>で<ruby>宿題<rt>しゅくだい</rt></ruby>をしたあと、<ruby>本<rt>ほん</rt></ruby>を<ruby>読みます<rt>よみます</rt></ruby>。<ruby>田中さん<rt>たなかさん</rt></ruby>は<ruby>静かな<rt>しずかな</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>するのが<ruby>好き<rt>すき</rt></ruby>です。"
+            },
+            {
+              "itemType": "information-retrieval",
+              "question": "<ruby>図書館<rt>としょかん</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>、<ruby>何時<rt>なんじ</rt></ruby>まで<ruby>開いて<rt>あいて</rt></ruby>いますか。",
+              "options": [
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>四時<rt>よじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>"
+              ],
+              "answer": 2,
+              "explanation": "Pengumuman menyebutkan <ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>まで, jadi perpustakaan buka sampai pukul lima sore.",
+              "passage": "<ruby>図書館<rt>としょかん</rt></ruby>の<ruby>お知らせ<rt>おしらせ</rt></ruby>\n<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>は、<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>まで<ruby>開いて<rt>あいて</rt></ruby>います。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>休み<rt>やすみ</rt></ruby>です。<ruby>本<rt>ほん</rt></ruby>を<ruby>返す<rt>かえす</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、<ruby>入口<rt>いりぐち</rt></ruby>の<ruby>箱<rt>はこ</rt></ruby>に<ruby>入れて<rt>いれて</rt></ruby>ください。<ruby>新しい<rt>あたらしい</rt></ruby><ruby>本<rt>ほん</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby><ruby>二冊<rt>にさつ</rt></ruby>まで<ruby>借りられます<rt>かりられます</rt></ruby>。"
+            },
+            {
+              "itemType": "information-retrieval",
+              "question": "<ruby>本<rt>ほん</rt></ruby>を<ruby>返す<rt>かえす</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、どこに<ruby>本<rt>ほん</rt></ruby>を<ruby>入れます<rt>いれます</rt></ruby>か。",
+              "options": [
+                "<ruby>入口<rt>いりぐち</rt></ruby>の<ruby>箱<rt>はこ</rt></ruby>",
+                "<ruby>受付<rt>うけつけ</rt></ruby>の<ruby>机<rt>つくえ</rt></ruby>",
+                "<ruby>外<rt>そと</rt></ruby>の<ruby>箱<rt>はこ</rt></ruby>",
+                "<ruby>二階<rt>にかい</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "Buku harus dimasukkan ke kotak di pintu masuk: <ruby>入口<rt>いりぐち</rt></ruby>の<ruby>箱<rt>はこ</rt></ruby>.",
+              "passage": "<ruby>図書館<rt>としょかん</rt></ruby>の<ruby>お知らせ<rt>おしらせ</rt></ruby>\n<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>は、<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>まで<ruby>開いて<rt>あいて</rt></ruby>います。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>休み<rt>やすみ</rt></ruby>です。<ruby>本<rt>ほん</rt></ruby>を<ruby>返す<rt>かえす</rt></ruby><ruby>人<rt>ひと</rt></ruby>は、<ruby>入口<rt>いりぐち</rt></ruby>の<ruby>箱<rt>はこ</rt></ruby>に<ruby>入れて<rt>いれて</rt></ruby>ください。<ruby>新しい<rt>あたらしい</rt></ruby><ruby>本<rt>ほん</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby><ruby>二冊<rt>にさつ</rt></ruby>まで<ruby>借りられます<rt>かりられます</rt></ruby>。"
+            },
+            {
+              "itemType": "mid-size-passage",
+              "question": "<ruby>山本<rt>やまもと</rt></ruby>さんの<ruby>授業<rt>じゅぎょう</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>始まります<rt>はじまります</rt></ruby>か。",
+              "options": [
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>八時<rt>はちじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>九時<rt>くじ</rt></ruby>"
+              ],
+              "answer": 1,
+              "explanation": "Kelas dimulai pukul enam sore.",
+              "passage": "<ruby>山本<rt>やまもと</rt></ruby>さんは<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>水曜日<rt>すいようび</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。<ruby>授業<rt>じゅぎょう</rt></ruby>は<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>始まります<rt>はじまります</rt></ruby>から、<ruby>仕事<rt>しごと</rt></ruby>のあとで<ruby>急いで<rt>いそいで</rt></ruby><ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。<ruby>授業<rt>じゅぎょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>少し<rt>すこし</rt></ruby><ruby>話<rt>はな</rt></ruby>します。<ruby>九時<rt>くじ</rt></ruby>に<ruby>授業<rt>じゅぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったら、<ruby>駅まで<rt>えきまで</rt></ruby><ruby>歩いて<rt>あるいて</rt></ruby><ruby>帰ります<rt>かえります</rt></ruby>。"
+            },
+            {
+              "itemType": "mid-size-passage",
+              "question": "<ruby>山本<rt>やまもと</rt></ruby>さんは<ruby>授業<rt>じゅぎょう</rt></ruby>のあと、どうやって<ruby>帰ります<rt>かえります</rt></ruby>か。",
+              "options": [
+                "バスで",
+                "<ruby>電車<rt>でんしゃ</rt></ruby>で",
+                "<ruby>歩いて<rt>あるいて</rt></ruby>",
+                "<ruby>自転車<rt>じてんしゃ</rt></ruby>で"
+              ],
+              "answer": 2,
+              "explanation": "Setelah kelas selesai, ia berjalan kaki sampai stasiun.",
+              "passage": "<ruby>山本<rt>やまもと</rt></ruby>さんは<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>水曜日<rt>すいようび</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。<ruby>授業<rt>じゅぎょう</rt></ruby>は<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>始まります<rt>はじまります</rt></ruby>から、<ruby>仕事<rt>しごと</rt></ruby>のあとで<ruby>急いで<rt>いそいで</rt></ruby><ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>。<ruby>授業<rt>じゅぎょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>少し<rt>すこし</rt></ruby><ruby>話<rt>はな</rt></ruby>します。<ruby>九時<rt>くじ</rt></ruby>に<ruby>授業<rt>じゅぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったら、<ruby>駅まで<rt>えきまで</rt></ruby><ruby>歩いて<rt>あるいて</rt></ruby><ruby>帰ります<rt>かえります</rt></ruby>。"
+            },
+            {
+              "itemType": "mid-size-passage",
+              "question": "<ruby>木村<rt>きむら</rt></ruby>さんは<ruby>休み<rt>やすみ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>何を<rt>なにを</rt></ruby>していますか。",
+              "options": [
+                "<ruby>庭<rt>にわ</rt></ruby>で<ruby>花<rt>はな</rt></ruby>を<ruby>育てています<rt>そだてています</rt></ruby>",
+                "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>しています",
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby>売っています<rt>うっています</rt></ruby>",
+                "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作って<rt>つくって</rt></ruby>います"
+              ],
+              "answer": 0,
+              "explanation": "Kimura menanam bunga di taman rumahnya.",
+              "passage": "<ruby>木村<rt>きむら</rt></ruby>さんの<ruby>家<rt>いえ</rt></ruby>には<ruby>小さい<rt>ちいさい</rt></ruby><ruby>庭<rt>にわ</rt></ruby>があります。<ruby>休み<rt>やすみ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に、<ruby>木村<rt>きむら</rt></ruby>さんは<ruby>庭<rt>にわ</rt></ruby>で<ruby>花<rt>はな</rt></ruby>を<ruby>育てています<rt>そだてています</rt></ruby>。<ruby>朝<rt>あさ</rt></ruby>に<ruby>水<rt>みず</rt></ruby>をやって、<ruby>草<rt>くさ</rt></ruby>を<ruby>取<rt>と</rt></ruby>ります。<ruby>春<rt>はる</rt></ruby>には<ruby>赤い<rt>あかい</rt></ruby><ruby>花<rt>はな</rt></ruby>がたくさん<ruby>咲<rt>さ</rt></ruby>きます。<ruby>木村<rt>きむら</rt></ruby>さんは<ruby>花<rt>はな</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>と、<ruby>明<rt>あか</rt></ruby>るい<ruby>気持<rt>きも</rt></ruby>ちになります。"
+            },
+            {
+              "itemType": "mid-size-passage",
+              "question": "<ruby>春<rt>はる</rt></ruby>には、どんな<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>きますか。",
+              "options": [
+                "<ruby>白い<rt>しろい</rt></ruby><ruby>花<rt>はな</rt></ruby>",
+                "<ruby>黄色い<rt>きいろい</rt></ruby><ruby>花<rt>はな</rt></ruby>",
+                "<ruby>赤い<rt>あかい</rt></ruby><ruby>花<rt>はな</rt></ruby>",
+                "<ruby>青い<rt>あおい</rt></ruby><ruby>花<rt>はな</rt></ruby>"
+              ],
+              "answer": 2,
+              "explanation": "Bunga merah bermekaran pada musim semi.",
+              "passage": "<ruby>木村<rt>きむら</rt></ruby>さんの<ruby>家<rt>いえ</rt></ruby>には<ruby>小さい<rt>ちいさい</rt></ruby><ruby>庭<rt>にわ</rt></ruby>があります。<ruby>休み<rt>やすみ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に、<ruby>木村<rt>きむら</rt></ruby>さんは<ruby>庭<rt>にわ</rt></ruby>で<ruby>花<rt>はな</rt></ruby>を<ruby>育てています<rt>そだてています</rt></ruby>。<ruby>朝<rt>あさ</rt></ruby>に<ruby>水<rt>みず</rt></ruby>をやって、<ruby>草<rt>くさ</rt></ruby>を<ruby>取<rt>と</rt></ruby>ります。<ruby>春<rt>はる</rt></ruby>には<ruby>赤い<rt>あかい</rt></ruby><ruby>花<rt>はな</rt></ruby>がたくさん<ruby>咲<rt>さ</rt></ruby>きます。<ruby>木村<rt>きむら</rt></ruby>さんは<ruby>花<rt>はな</rt></ruby>を<ruby>見る<rt>みる</rt></ruby>と、<ruby>明<rt>あか</rt></ruby>るい<ruby>気持<rt>きも</rt></ruby>ちになります。"
+            },
+            {
+              "itemType": "information-retrieval",
+              "question": "<ruby>市民<rt>しみん</rt></ruby>プールは<ruby>日曜日<rt>にちようび</rt></ruby>、<ruby>何時<rt>なんじ</rt></ruby>までですか。",
+              "options": [
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>四時<rt>よじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>",
+                "<ruby>午後<rt>ごご</rt></ruby><ruby>九時<rt>くじ</rt></ruby>"
+              ],
+              "answer": 1,
+              "explanation": "Jadwal hari Minggu menyebutkan kolam renang tutup pukul lima sore.",
+              "passage": "<ruby>市民<rt>しみん</rt></ruby>プールの<ruby>お知らせ<rt>おしらせ</rt></ruby>\n<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>土曜日<rt>どようび</rt></ruby>まで：<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>～<ruby>午後<rt>ごご</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>\n<ruby>日曜日<rt>にちようび</rt></ruby>：<ruby>午前<rt>ごぜん</rt></ruby><ruby>十時<rt>じゅうじ</rt></ruby>～<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>\n<ruby>水曜日<rt>すいようび</rt></ruby>は<ruby>休み<rt>やすみ</rt></ruby>です。<ruby>タオル<rt>たおる</rt></ruby>を<ruby>持って<rt>もって</rt></ruby><ruby>来てください<rt>きてください</rt></ruby>。"
+            },
+            {
+              "itemType": "information-retrieval",
+              "question": "プールへ<ruby>行く<rt>いく</rt></ruby>とき、<ruby>何を<rt>なにを</rt></ruby><ruby>持って<rt>もって</rt></ruby><ruby>行きます<rt>いきます</rt></ruby>か。",
+              "options": [
+                "<ruby>本<rt>ほん</rt></ruby>",
+                "<ruby>タオル<rt>たおる</rt></ruby>",
+                "<ruby>傘<rt>かさ</rt></ruby>",
+                "<ruby>弁当<rt>べんとう</rt></ruby>"
+              ],
+              "answer": 1,
+              "explanation": "Pengumuman meminta pengunjung membawa handuk.",
+              "passage": "<ruby>市民<rt>しみん</rt></ruby>プールの<ruby>お知らせ<rt>おしらせ</rt></ruby>\n<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>土曜日<rt>どようび</rt></ruby>まで：<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>～<ruby>午後<rt>ごご</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>\n<ruby>日曜日<rt>にちようび</rt></ruby>：<ruby>午前<rt>ごぜん</rt></ruby><ruby>十時<rt>じゅうじ</rt></ruby>～<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>\n<ruby>水曜日<rt>すいようび</rt></ruby>は<ruby>休み<rt>やすみ</rt></ruby>です。<ruby>タオル<rt>たおる</rt></ruby>を<ruby>持って<rt>もって</rt></ruby><ruby>来てください<rt>きてください</rt></ruby>。"
+            }
+          ],
           "listening": [
             {
               "itemType": "task-based-comprehension",
@@ -2742,6 +4766,37 @@
             "verbal-expressions": 5,
             "quick-response": 6
           }
+        },
+        "examFormat": {
+          "format": "jlpt-official-structure",
+          "timed": true,
+          "testSections": [
+            {
+              "id": "vocab",
+              "label": "Language Knowledge (Vocabulary)",
+              "minutes": 20,
+              "dataSections": [
+                "vocab"
+              ]
+            },
+            {
+              "id": "grammar-reading",
+              "label": "Language Knowledge (Grammar)・Reading",
+              "minutes": 40,
+              "dataSections": [
+                "grammar",
+                "reading"
+              ]
+            },
+            {
+              "id": "listening",
+              "label": "Listening",
+              "minutes": 30,
+              "dataSections": [
+                "listening"
+              ]
+            }
+          ]
         }
       }
     ]
