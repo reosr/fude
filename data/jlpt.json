@@ -1563,7 +1563,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "二人は何時に会いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Pria",
@@ -1640,7 +1640,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "妹さんは今週、何曜日にピアノを習いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Pria",
@@ -1719,7 +1719,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "男の人が買ったシャツはいくらでしたか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Wanita",
@@ -1804,7 +1804,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "男の人は土曜日の午後、まず何をしますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Wanita",
@@ -1907,7 +1907,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "女の人はスーパーで何を買いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Pria",
@@ -2010,7 +2010,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "男の人は図書館へ行く前に何をしますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Wanita",
@@ -2082,7 +2082,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "友達の家に来ました。玄関で友達のお母さんに会いました。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2125,7 +2125,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "電車の中で、前に立っている人に席を譲りたいです。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2168,7 +2168,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "レストランで、店員が水を持って来てくれました。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2211,7 +2211,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "友達の消しゴムを借りたいです。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2254,7 +2254,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "会社で、説明がよく聞こえませんでした。もう一度聞きたいです。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2295,7 +2295,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "毎晩、何時に寝ますか。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2335,7 +2335,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "いっしょに昼ごはんを食べませんか。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2375,7 +2375,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "きのう、山に行きました。とても楽しかったです。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2415,7 +2415,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "すみません、トイレはどこですか。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2455,7 +2455,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "今日は暑いですね。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -2495,7 +2495,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "このペンを使ってもいいですか。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4088,7 +4088,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "映画は何時に始まりますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "male",
@@ -4141,7 +4141,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "りんごはいくらですか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "female",
@@ -4194,7 +4194,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "日曜日の午後の天気はどうですか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "male",
@@ -4247,7 +4247,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "二人は何時に駅で会いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Pria",
@@ -4304,7 +4304,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "女の人は、どの教室へ行きますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Pria",
@@ -4367,7 +4367,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "男の人は何を忘れましたか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Wanita",
@@ -4415,7 +4415,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "買った品物が壊れていました。店員に何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4458,7 +4458,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "駅に着きました。友達が待っています。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4501,7 +4501,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "友達と公園に来ました。公園はとてもきれいです。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4544,7 +4544,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "友達の家に招待されました。家に入るとき、何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4587,7 +4587,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "授業中、先生の説明をもう一度聞きたいです。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4628,7 +4628,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "週末は何をしますか。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4668,7 +4668,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "すみません、もう少しゆっくり話してください。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4708,7 +4708,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "このりんごはいくらですか。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4748,7 +4748,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "ここに座ってもいいですか。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4788,7 +4788,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "明日は何時に来ますか。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -4828,7 +4828,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "手伝いましょうか。",
-                  "pause_after_ms": 700
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -6364,7 +6364,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "女の人は、あと何分待ちますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Wanita",
@@ -6424,7 +6424,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "新しいクラスは何曜日にありますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Wanita",
@@ -6482,7 +6482,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "男の人は旅行で何をしましたか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Wanita",
@@ -6542,7 +6542,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "書類はいつまでに出さなければなりませんか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Pria",
@@ -6600,7 +6600,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "昼ごはんはだいたいいくらですか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Wanita",
@@ -6664,7 +6664,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "試験はいつありますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Pria",
@@ -6728,7 +6728,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "男の人の家について、正しいものはどれですか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "Wanita",
@@ -6776,7 +6776,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "会社で、同僚が重い荷物を持つのを手伝ってくれると言っています。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -6819,7 +6819,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "病院の受付で、係の人に少し待つように言われました。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -6862,7 +6862,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "レストランで、店員が注文した料理を持って来ました。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -6905,7 +6905,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "店でシャツを選んでいます。もう少し小さいサイズがあるか聞きたいです。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -6948,7 +6948,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "新しい学校で、初めて会う先生にあいさつします。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -6994,7 +6994,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "すみません、この近くに郵便局はありますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -7039,7 +7039,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "この荷物、少し重いですね。持ちましょうか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -7084,7 +7084,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "明日の会議に出られなくなりました。田中さんに伝えてもらえますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -7129,7 +7129,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "このシャツ、少し大きいですね。もう少し小さいものはありますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -7174,7 +7174,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "すみません、ここに車を止めてもいいですか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -7219,7 +7219,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "週末、よかったら一緒に映画を見に行きませんか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -7264,7 +7264,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "この漢字の読み方を教えていただけませんか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -7309,7 +7309,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "もう昼ごはんを食べましたか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -8760,7 +8760,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "男の人は、どんな紙を使いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "female",
@@ -8820,7 +8820,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "バスは何時に出ますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "female",
@@ -8874,7 +8874,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "シャツはいくらで買えますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "male",
@@ -8924,7 +8924,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "歩いて会場までどのくらいかかりますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "female",
@@ -8972,7 +8972,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "二人は何時に集まりますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "male",
@@ -9022,7 +9022,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "薬は一日に何回飲みますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "female",
@@ -9066,7 +9066,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "シャツを二枚買うと、一枚いくらですか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 5000
                 },
                 {
                   "speaker": "male",
@@ -9102,7 +9102,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "家に友達が来ました。玄関で迎えたとき、何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9145,7 +9145,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "買った商品に問題がありました。店員に交換をお願いしたいです。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9188,7 +9188,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "友達の家に招待されました。帰るとき、何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9231,7 +9231,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "会社で、受け取った資料のファイルが開けませんでした。もう一度送ってもらいたいです。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9274,7 +9274,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "レストランで食事が終わりました。店員に会計をお願いしたいです。何と言いますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1500
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9320,7 +9320,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "この書類、今日中に出さなければなりませんか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9365,7 +9365,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "駅までどうやって行けばいいですか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9410,7 +9410,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "すみません、もう少しゆっくり話していただけませんか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9455,7 +9455,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "週末、何か予定がありますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9495,7 +9495,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "この店のセールはいつまでですか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9540,7 +9540,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "すみません、このバスは駅へ行きますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9585,7 +9585,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "明日のパーティーに来られますか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
@@ -9630,7 +9630,7 @@
                   "speaker": "女性ナレーション",
                   "voice_role": "adult_female",
                   "text": "この書類をいつまでに出せばいいですか。",
-                  "pause_after_ms": 800
+                  "pause_after_ms": 1000
                 },
                 {
                   "speaker": "女性ナレーション",
