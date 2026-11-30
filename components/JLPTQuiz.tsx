@@ -1645,7 +1645,7 @@ export default function JLPTQuiz({
                 })}
               </div>
             ) : (
-              <div className="space-y-3 mb-8">              <div className="space-y-3 mb-8">
+              <div className="space-y-3 mb-8">
                 {currentQ.options.map((option, index) => {
                   const isSelected = selectedAnswer === index;
 
