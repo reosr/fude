@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:40:18+00:00",
+  "updated_at": "2026-12-01T20:41:44+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -5442,6 +5442,147 @@
         }
       ],
       "generated_at": "2026-12-01T20:40:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q16.mp3": {
+      "fingerprint": "f97f8661c2afc936a4b595f8bbe5ef886fb833f83b67e53d1dc1d6dd628774e3",
+      "output": "audio/jlpt-rebuild/n4/set1-q16.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "fude_default_female",
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.49,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題三です。場面を聞いて、最もよい言い方を一つ選んでください。選択肢は一回だけ読みます。",
+          "take": 1,
+          "tts_text": "問題三です。場面を聞いて、最もよい言い方を一つ選んでください。選択肢は一回だけ読みます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題3です 場面を聞いて最も良い言い方を一つ選んでください選択肢は1回だけ読みます",
+          "synthesis_duration_seconds": 8.13,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.49,
+            "output_duration_seconds": 8.49,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 9.07,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "友達の家に初めて招待されました。玄関で友達のお母さんが「どうぞ」と言っています。何と言いますか。",
+          "take": 1,
+          "tts_text": "友達の家に初めて招待されました。玄関で友達のお母さんが「どうぞ」と言っています。何と言いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "友達の家に初めて招待されました 玄関で友達のお母さんがどうぞと言っています何と言いますか",
+          "synthesis_duration_seconds": 8.71,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 9.07,
+            "output_duration_seconds": 9.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 1.65,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "一番、おじゃまします。",
+          "take": 1,
+          "tts_text": "一番、おじゃまします。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番お邪魔します",
+          "synthesis_duration_seconds": 1.29,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.65,
+            "output_duration_seconds": 1.65,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.44,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "二番、お帰りなさい。",
+          "take": 1,
+          "tts_text": "二番、お帰りなさい。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 お帰りなさい",
+          "synthesis_duration_seconds": 2.08,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.44,
+            "output_duration_seconds": 2.44,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.32,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "三番、失礼しました。",
+          "take": 1,
+          "tts_text": "三番、失礼しました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番失礼しました",
+          "synthesis_duration_seconds": 1.96,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.32,
+            "output_duration_seconds": 2.32,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T20:41:44+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
