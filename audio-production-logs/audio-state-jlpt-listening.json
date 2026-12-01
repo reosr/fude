@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T16:58:08+00:00",
+  "updated_at": "2026-12-01T17:48:55+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -1029,7 +1029,7 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q01.mp3": {
-      "fingerprint": "1d7df0fa3273f0f72e63813b2124fbb210ed944d1dbd5204c413ac106afad4c9",
+      "fingerprint": "8cfb77440d7a088f448cecbd93be4d4ac29c34912b141f25ba0237076a6a745c",
       "output": "audio/jlpt-rebuild/n4/set1-q01.mp3",
       "voice_by_role": {
         "adult_female": "adult_female_a",
@@ -1066,18 +1066,43 @@
           "voice_role": "adult_female"
         },
         {
+          "duration_seconds": 7.72,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "大学で、男の学生と女の学生が話しています。男の学生は、授業のあと、まずどこへ行きますか。",
+          "take": 1,
+          "tts_text": "大学で、男の学生と女の学生が話しています。男の学生は、授業のあと、まずどこへ行きますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.965,
+          "verify_tail_ok": true,
+          "verify_heard_text": "大学で男の学生と女の学生が話しています 男の学生は授業の後まずどこへ行きますか",
+          "synthesis_duration_seconds": 7.43,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 7.72,
+            "output_duration_seconds": 7.72,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
           "duration_seconds": 3.78,
           "sample_rate": 24000,
           "voice_id": "adult_female_a",
           "http_status": 200,
-          "input_text": "男の人は、授業のあと、まずどこへ行きますか。",
+          "input_text": "授業のあと、駅の近くで昼ごはんを食べませんか。",
           "take": 1,
-          "tts_text": "男の人は、授業のあと、まずどこへ行きますか。",
+          "tts_text": "授業のあと、駅の近くで昼ごはんを食べませんか。",
           "edge_padding_seconds": 0.18,
-          "verify_similarity": 0.92,
+          "verify_similarity": 0.926,
           "verify_tail_ok": true,
-          "verify_heard_text": "男の人は授業の後、まずどこへ行きますか?",
-          "synthesis_duration_seconds": 3.47,
+          "verify_heard_text": "授業の後、駅の近くで昼ごはんを食べませんか?",
+          "synthesis_duration_seconds": 3.42,
           "audio_processing": {
             "role": "adult_female",
             "speed": 1.0,
@@ -1091,23 +1116,48 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 5.66,
+          "duration_seconds": 4.68,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "いいですね。でも、先に先生にレポートを出さなければならないんです。",
+          "take": 1,
+          "tts_text": "いいですね。でも、先に先生にレポートを出さなければならないんです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いいですね!でも、先に先生にレポートを出さなければならないんです!",
+          "synthesis_duration_seconds": 4.32,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.68,
+            "output_duration_seconds": 4.68,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.79,
           "sample_rate": 24000,
           "voice_id": "adult_female_a",
           "http_status": 200,
-          "input_text": "授業のあと、駅の近くで昼ごはんを食べない？新しい店ができたんだって。",
+          "input_text": "レポートはもうできたんですか。",
           "take": 1,
-          "tts_text": "授業のあと、駅の近くで昼ごはんを食べない？新しい店ができたんだって。",
+          "tts_text": "レポートはもうできたんですか。",
           "edge_padding_seconds": 0.18,
-          "verify_similarity": 0.95,
+          "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "授業の後、駅の近くで昼ごはんを食べない? 新しい店ができたんだって",
-          "synthesis_duration_seconds": 5.46,
+          "verify_heard_text": "レポートはもうできたんですか?",
+          "synthesis_duration_seconds": 1.52,
           "audio_processing": {
             "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 5.66,
-            "output_duration_seconds": 5.66,
+            "input_duration_seconds": 1.79,
+            "output_duration_seconds": 1.79,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -1116,23 +1166,23 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 5.06,
+          "duration_seconds": 2.59,
           "sample_rate": 24000,
           "voice_id": "adult_male_a",
           "http_status": 200,
-          "input_text": "いいね。ただ、その前に先生に返さなきゃいけないものがあるんだ。",
+          "input_text": "はい。昨日書き終わりました。",
           "take": 1,
-          "tts_text": "いいね。ただ、その前に先生に返さなきゃいけないものがあるんだ。",
+          "tts_text": "はい。昨日書き終わりました。",
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "いいね ただその前に先生に返さなきゃいけないものがあるんだ",
-          "synthesis_duration_seconds": 4.7,
+          "verify_heard_text": "はい昨日書き終わりました",
+          "synthesis_duration_seconds": 2.24,
           "audio_processing": {
             "role": "adult_male",
             "speed": 1.0,
-            "input_duration_seconds": 5.06,
-            "output_duration_seconds": 5.06,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -1141,23 +1191,73 @@
           "voice_role": "adult_male"
         },
         {
-          "duration_seconds": 1.72,
+          "duration_seconds": 2.01,
           "sample_rate": 24000,
-          "voice_id": "adult_female_a",
+          "voice_id": "adult_male_a",
           "http_status": 200,
-          "input_text": "図書館で借りた本？",
+          "input_text": "今朝印刷しました。",
           "take": 1,
-          "tts_text": "図書館で借りた本？",
+          "tts_text": "今朝印刷しました。",
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "図書館で借りた本",
-          "synthesis_duration_seconds": 1.54,
+          "verify_heard_text": "今朝、印刷しました",
+          "synthesis_duration_seconds": 1.65,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.01,
+            "output_duration_seconds": 2.01,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.03,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "先生は今日の授業のあと、研究室にいるそうです。",
+          "take": 1,
+          "tts_text": "先生は今日の授業のあと、研究室にいるそうです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.935,
+          "verify_tail_ok": true,
+          "verify_heard_text": "先生は今日の授業の後、研究室にいるそうです。",
+          "synthesis_duration_seconds": 3.67,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 4.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 6.23,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "そうですか。じゃあ、出し終わったら連絡してください。駅の前で待っています。",
+          "take": 1,
+          "tts_text": "そうですか。じゃあ、出し終わったら連絡してください。駅の前で待っています。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうですか じゃあ 出し終わったら連絡してください 駅の前で待っています",
+          "synthesis_duration_seconds": 5.89,
           "audio_processing": {
             "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 1.72,
-            "output_duration_seconds": 1.72,
+            "input_duration_seconds": 6.23,
+            "output_duration_seconds": 6.23,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -1166,23 +1266,23 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 2.11,
+          "duration_seconds": 1.02,
           "sample_rate": 24000,
           "voice_id": "adult_male_a",
           "http_status": 200,
-          "input_text": "本は昨日返したよ。",
+          "input_text": "分かりました。",
           "take": 1,
-          "tts_text": "本は昨日返したよ。",
+          "tts_text": "分かりました。",
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "本は昨日返したよ",
-          "synthesis_duration_seconds": 1.75,
+          "verify_heard_text": "分かりました",
+          "synthesis_duration_seconds": 0.7,
           "audio_processing": {
             "role": "adult_male",
             "speed": 1.0,
-            "input_duration_seconds": 2.11,
-            "output_duration_seconds": 2.11,
+            "input_duration_seconds": 1.02,
+            "output_duration_seconds": 1.02,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -1191,98 +1291,23 @@
           "voice_role": "adult_male"
         },
         {
-          "duration_seconds": 4.93,
-          "sample_rate": 24000,
-          "voice_id": "adult_male_a",
-          "http_status": 200,
-          "input_text": "今朝、先生から資料を借りたから、今日返す約束をしたんだ。",
-          "take": 1,
-          "tts_text": "今朝、先生から資料を借りたから、今日返す約束をしたんだ。",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "今朝、先生から資料を借りたから、今日返す約束をしたんだ",
-          "synthesis_duration_seconds": 4.57,
-          "audio_processing": {
-            "role": "adult_male",
-            "speed": 1.0,
-            "input_duration_seconds": 4.93,
-            "output_duration_seconds": 4.93,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_male"
-        },
-        {
-          "duration_seconds": 2.48,
+          "duration_seconds": 4.3,
           "sample_rate": 24000,
           "voice_id": "adult_female_a",
           "http_status": 200,
-          "input_text": "先生、今日は研究室にいるの？",
+          "input_text": "男の学生は、授業のあと、まずどこへ行きますか。",
           "take": 1,
-          "tts_text": "先生、今日は研究室にいるの？",
+          "tts_text": "男の学生は、授業のあと、まずどこへ行きますか。",
           "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
+          "verify_similarity": 0.926,
           "verify_tail_ok": true,
-          "verify_heard_text": "先生、今日は研究室にいるの?",
-          "synthesis_duration_seconds": 2.19,
+          "verify_heard_text": "男の学生は授業の後、まずどこへ行きますか?",
+          "synthesis_duration_seconds": 4.03,
           "audio_processing": {
             "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 2.48,
-            "output_duration_seconds": 2.48,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_female"
-        },
-        {
-          "duration_seconds": 4.0,
-          "sample_rate": 24000,
-          "voice_id": "adult_male_a",
-          "http_status": 200,
-          "input_text": "五時までいるそうだから、先に研究室に寄ってから行くよ。",
-          "take": 1,
-          "tts_text": "五時までいるそうだから、先に研究室に寄ってから行くよ。",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "5時までいるそうだから 先に研究室に寄ってから行くよ",
-          "synthesis_duration_seconds": 3.64,
-          "audio_processing": {
-            "role": "adult_male",
-            "speed": 1.0,
-            "input_duration_seconds": 4.0,
-            "output_duration_seconds": 4.0,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_male"
-        },
-        {
-          "duration_seconds": 3.78,
-          "sample_rate": 24000,
-          "voice_id": "adult_female_a",
-          "http_status": 200,
-          "input_text": "男の人は、授業のあと、まずどこへ行きますか。",
-          "take": 1,
-          "tts_text": "男の人は、授業のあと、まずどこへ行きますか。",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 0.92,
-          "verify_tail_ok": true,
-          "verify_heard_text": "男の人は授業の後、まずどこへ行きますか?",
-          "synthesis_duration_seconds": 3.47,
-          "audio_processing": {
-            "role": "adult_female",
-            "speed": 1.0,
-            "input_duration_seconds": 3.78,
-            "output_duration_seconds": 3.78,
+            "input_duration_seconds": 4.3,
+            "output_duration_seconds": 4.3,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -1291,7 +1316,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-01T16:58:08+00:00",
+      "generated_at": "2026-12-01T17:48:55+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
