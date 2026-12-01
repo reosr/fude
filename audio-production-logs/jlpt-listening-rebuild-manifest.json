@@ -703,7 +703,21 @@
           "pause_after_ms": 560
         },
         {
-          "text": "お待たせして申し訳ありません。今、料理を作っている人に確認してきます。",
+          "text": "お待たせして申し訳ありません。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-practice-script",
+          "pause_after_ms": 450
+        },
+        {
+          "text": "少々お待ちください。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-practice-script",
+          "pause_after_ms": 450
+        },
+        {
+          "text": "すぐに確認してまいります。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-practice-script",
@@ -714,10 +728,17 @@
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-practice-script",
-          "pause_after_ms": 560
+          "pause_after_ms": 520
         },
         {
-          "text": "あと十分ほどでお持ちできます。お飲み物を先にお持ちしましょうか。",
+          "text": "あと十分ほどでお持ちできます。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-practice-script",
+          "pause_after_ms": 450
+        },
+        {
+          "text": "お飲み物を先にお持ちしましょうか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-practice-script",
