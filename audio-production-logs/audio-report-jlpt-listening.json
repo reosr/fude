@@ -1,59 +1,24 @@
 {
-  "started_at": "2026-12-01T19:03:03+00:00",
-  "finished_at": "2026-12-01T19:48:51+00:00",
+  "started_at": "2026-12-01T20:05:04+00:00",
+  "finished_at": "2026-12-01T20:30:00+00:00",
   "interrupted": false,
-  "requested_items": 26,
-  "completed_items": 15,
-  "failed_items": 11,
+  "requested_items": 12,
+  "completed_items": 8,
+  "failed_items": 4,
   "failures": [
     {
       "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q05.mp3",
       "output": "audio/jlpt-rebuild/n4/set1-q05.mp3",
-      "error": "No acceptable take after 3 tries: take 1: Whisper text mismatch (similarity 0.86; heard='いいですね。2時半に居陸で会いましょう。'); take 2: Whisper text mismatch (similarity 0.86; heard='いいですね。2時半に居陸で会いましょう。'); take 3: Whisper text mismatch (similarity 0.86; heard='いいですね。2時半に居陸で会いましょう。')"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q08.mp3",
-      "output": "audio/jlpt-rebuild/n4/set1-q08.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+      "error": "No acceptable take after 3 tries: take 1: Whisper text mismatch (similarity 0.86; expected='いいですねにじはんにいりぐちであいましょう'; heard='いいですねにじはんにきょりくであいましょう'; transcript='いいですね。2時半に居陸で会いましょう。'); take 2: Whisper text mismatch (similarity 0.86; expected='いいですねにじはんにいりぐちであいましょう'; heard='いいですねにじはんにきょりくであいましょう'; transcript='いいですね。2時半に居陸で会いましょう。'); take 3: Whisper text mismatch (similarity 0.86; expected='いいですねにじはんにいりぐちであいましょう'; heard='いいですねにじはんにきょりくであいましょう'; transcript='いいですね。2時半に居陸で会いましょう。')"
     },
     {
       "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q09.mp3",
       "output": "audio/jlpt-rebuild/n4/set1-q09.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q11.mp3",
-      "output": "audio/jlpt-rebuild/n4/set1-q11.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q12.mp3",
-      "output": "audio/jlpt-rebuild/n4/set1-q12.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q15.mp3",
-      "output": "audio/jlpt-rebuild/n4/set1-q15.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+      "error": "No acceptable take after 3 tries: take 1: Whisper text mismatch (similarity 0.81; expected='いんさつはきょうじゅうにしたほうがいいですか'; heard='いんさつはごうなかにしたほうがいいですか'; transcript='印刷は郷中にした方がいいですか'); take 2: Whisper text mismatch (similarity 0.81; expected='いんさつはきょうじゅうにしたほうがいいですか'; heard='いんさつはごうなかにしたほうがいいですか'; transcript='印刷は郷中にした方がいいですか'); take 3: Whisper text mismatch (similarity 0.81; expected='いんさつはきょうじゅうにしたほうがいいですか'; heard='いんさつはごうなかにしたほうがいいですか'; transcript='印刷は郷中にした方がいいですか')"
     },
     {
       "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q16.mp3",
       "output": "audio/jlpt-rebuild/n4/set1-q16.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q18.mp3",
-      "output": "audio/jlpt-rebuild/n4/set1-q18.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q20.mp3",
-      "output": "audio/jlpt-rebuild/n4/set1-q20.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q21.mp3",
-      "output": "audio/jlpt-rebuild/n4/set1-q21.mp3",
       "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
     },
     {
