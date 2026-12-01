@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-01T17:19:34+00:00",
-  "finished_at": "2026-12-01T17:24:02+00:00",
+  "started_at": "2026-12-01T17:27:04+00:00",
+  "finished_at": "2026-12-01T17:30:24+00:00",
   "interrupted": true,
   "requested_items": 28,
   "completed_items": 0,
@@ -9,7 +9,7 @@
     {
       "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q01.mp3",
       "output": "audio/jlpt-rebuild/n4/set1-q01.mp3",
-      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: too long (repeat/ramble?); take 3: too long (repeat/ramble?)"
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
     }
   ]
 }
