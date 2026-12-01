@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:37:32+00:00",
+  "updated_at": "2026-12-01T21:38:33+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -8673,6 +8673,149 @@
         }
       ],
       "generated_at": "2026-12-01T21:37:32+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q20.mp3": {
+      "fingerprint": "34cfcf4ed36b515e2ac9665779c114e9862cb9fbe6cf5b3e90fb54d2983a03ef",
+      "output": "audio/jlpt-rebuild/n4/set2-q20.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "elderly_female_a",
+        "adult_male": "elderly_male_a"
+      },
+      "voice_ids": [
+        "elderly_female_a",
+        "elderly_male_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.74,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "会社で、同僚が仕事を手伝ってくれました。",
+          "take": 1,
+          "tts_text": "会社で、同僚が仕事を手伝ってくれました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "会社で同僚が仕事を手伝ってくれました",
+          "synthesis_duration_seconds": 3.38,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.74,
+            "output_duration_seconds": 3.74,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 1.93,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "この人は何と言いますか。",
+          "take": 1,
+          "tts_text": "この人は何と言いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "この人は何と言いますか?",
+          "synthesis_duration_seconds": 1.57,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 1.93,
+            "output_duration_seconds": 1.93,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "一番。手伝ってくれて、ありがとうございます。",
+          "take": 1,
+          "tts_text": "一番。手伝ってくれて、ありがとうございます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番手伝ってくれてありがとうございます",
+          "synthesis_duration_seconds": 3.35,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.91,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "二番。お先に失礼します。",
+          "take": 1,
+          "tts_text": "二番。お先に失礼します。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番、お先に失礼します。",
+          "synthesis_duration_seconds": 2.55,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.29,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "三番。ごちそうさまでした。",
+          "take": 1,
+          "tts_text": "三番。ごちそうさまでした。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 ごちそうさまでした",
+          "synthesis_duration_seconds": 2.93,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.29,
+            "output_duration_seconds": 3.29,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T21:38:33+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
