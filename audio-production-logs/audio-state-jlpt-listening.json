@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:28:18+00:00",
+  "updated_at": "2026-12-01T18:33:03+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -1558,6 +1558,222 @@
         }
       ],
       "generated_at": "2026-12-01T18:28:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q06.mp3": {
+      "fingerprint": "075384a420ed16940430c1d472a3ad25d94fb6693b7a997992869976eeead32c",
+      "output": "audio/jlpt-rebuild/n4/set1-q06.mp3",
+      "voice_by_role": {
+        "adult_female": "elderly_female_c",
+        "adult_male": "elderly_male_c"
+      },
+      "voice_ids": [
+        "elderly_female_c",
+        "elderly_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.68,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "駅で、男の人と女の人が話しています。男の人は、このあとどこへ行きますか。",
+          "take": 1,
+          "tts_text": "駅で、男の人と女の人が話しています。男の人は、このあとどこへ行きますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "駅で男の人と女の人が話しています 男の人はこの後どこへ行きますか",
+          "synthesis_duration_seconds": 7.32,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 7.68,
+            "output_duration_seconds": 7.68,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.56,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "かばんが見つからないんです。駅に着いたときには持っていたと思うんですが。",
+          "take": 1,
+          "tts_text": "かばんが見つからないんです。駅に着いたときには持っていたと思うんですが。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "カバンが見つからないんです。 駅に着いた時には持っていたと思うんですが。",
+          "synthesis_duration_seconds": 4.2,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.56,
+            "output_duration_seconds": 4.56,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.96,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "電車の中に忘れたんじゃありませんか。駅員さんに聞いてみましたか。",
+          "take": 1,
+          "tts_text": "電車の中に忘れたんじゃありませんか。駅員さんに聞いてみましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "電車の中に忘れたんじゃありませんか 駅員さんに聞いてみましたか",
+          "synthesis_duration_seconds": 4.6,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.96,
+            "output_duration_seconds": 4.96,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.97,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "はい。駅員さんによると、ホームで見つかったそうです。",
+          "take": 1,
+          "tts_text": "はい。駅員さんによると、ホームで見つかったそうです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "はい、駅員さんによるとホームで見つかったそうです",
+          "synthesis_duration_seconds": 3.64,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.97,
+            "output_duration_seconds": 3.97,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.01,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "落とし物センターに届いていると教えてくれました。",
+          "take": 1,
+          "tts_text": "落とし物センターに届いていると教えてくれました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "落とし物センターに届いていると 教えてくれました",
+          "synthesis_duration_seconds": 2.65,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.01,
+            "output_duration_seconds": 3.01,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.47,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "それならよかったですね。改札の近くにありますよ。",
+          "take": 1,
+          "tts_text": "それならよかったですね。改札の近くにありますよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それ なら 良かっ た です ね 改札 の 近く に あり ます よ",
+          "synthesis_duration_seconds": 4.11,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.47,
+            "output_duration_seconds": 4.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.33,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "ありがとうございます。すぐ取りに行ってきます。",
+          "take": 1,
+          "tts_text": "ありがとうございます。すぐ取りに行ってきます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ありがとうございます。すぐ取りに行ってきます。",
+          "synthesis_duration_seconds": 2.97,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.33,
+            "output_duration_seconds": 3.33,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.18,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "男の人は、このあとどこへ行きますか。",
+          "take": 1,
+          "tts_text": "男の人は、このあとどこへ行きますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人はこの後どこへ行きますか",
+          "synthesis_duration_seconds": 2.82,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.18,
+            "output_duration_seconds": 3.18,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T18:33:03+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
