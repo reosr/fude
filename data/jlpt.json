@@ -4146,7 +4146,7 @@
               "itemType": "information-retrieval",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>6",
               "instruction": "つぎの ページを <ruby>見<rt>み</rt></ruby>て、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
-              "passage": "【さくら <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>きょうしつ】\n\n■ クラス\nAクラス　<ruby>月<rt>げつ</rt></ruby>・<ruby>水<rt>すい</rt></ruby>　10:00〜11:30\nBクラス　<ruby>火<rt>か</rt></ruby>・<ruby>木<rt>もく</rt></ruby>　19:00〜20:30\nCクラス　<ruby>土<rt>ど</rt></ruby>　13:00〜15:00\n\n■ りょうきん（1か<ruby>月<rt>げつ</rt></ruby>）\nA・Bクラス　8,000<ruby>円<rt>えん</rt></ruby>\nCクラス　5,000<ruby>円<rt>えん</rt></ruby>\n\n■ もうしこみ\n3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>までに うけつけで お<ruby>金<rt>かね</rt></ruby>を はらって ください。\n\n■ <ruby>休<rt>やす</rt></ruby>み\n<ruby>日<rt>にち</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>と 3<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>"
+              "passage": "【さくら <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>きょうしつ】\n\n【クラス】\nAクラス　<ruby>月<rt>げつ</rt></ruby>・<ruby>水<rt>すい</rt></ruby>　10:00〜11:30\nBクラス　<ruby>火<rt>か</rt></ruby>・<ruby>木<rt>もく</rt></ruby>　19:00〜20:30\nCクラス　<ruby>土<rt>ど</rt></ruby>　13:00〜15:00\n\n■ りょうきん（1か<ruby>月<rt>げつ</rt></ruby>）\nA・Bクラス　8,000<ruby>円<rt>えん</rt></ruby>\nCクラス　5,000<ruby>円<rt>えん</rt></ruby>\n\n【もうしこみ】\n3<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>までに うけつけで お<ruby>金<rt>かね</rt></ruby>を はらって ください。\n\n■ <ruby>休<rt>やす</rt></ruby>み\n<ruby>日<rt>にち</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>と 3<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>"
             }
           ],
           "listening": [
@@ -7699,10 +7699,10 @@
               "itemType": "short-passage",
               "question": "<ruby>自<rt>じ</rt></ruby><ruby>転<rt>てん</rt></ruby><ruby>車<rt>しゃ</rt></ruby>を<ruby>買<rt>か</rt></ruby>ってから、<ruby>何<rt>なに</rt></ruby>が<ruby>便<rt>べん</rt></ruby><ruby>利<rt>り</rt></ruby>になりましたか。",
               "options": [
-                "<ruby>駅<rt>えき</rt></ruby>まで<ruby>行<rt>い</rt></ruby>く<ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby>",
-                "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>の<ruby>値<rt>ね</rt></ruby><ruby>段<rt>だん</rt></ruby>",
-                "<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>の<ruby>場<rt>ば</rt></ruby><ruby>所<rt>しょ</rt></ruby>",
-                "<ruby>電<rt>でん</rt></ruby><ruby>車<rt>しゃ</rt></ruby>の<ruby>本<rt>ほん</rt></ruby><ruby>数<rt>すう</rt></ruby>"
+                "<ruby>駅<rt>えき</rt></ruby>まで<ruby>前<rt>まえ</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>行<rt>い</rt></ruby>けること",
+                "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>の<ruby>値<rt>ね</rt></ruby><ruby>段<rt>だん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなること",
+                "<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>も<ruby>自<rt>じ</rt></ruby><ruby>転<rt>てん</rt></ruby><ruby>車<rt>しゃ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>えること",
+                "<ruby>電<rt>でん</rt></ruby><ruby>車<rt>しゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る<ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby>が<ruby>短<rt>みじか</rt></ruby>くなること"
               ],
               "answer": 0,
               "explanation": "Ia sekarang pergi ke stasiun dengan sepeda, sehingga waktu perjalanan menjadi lebih singkat.",
