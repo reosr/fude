@@ -696,7 +696,7 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
             expected * 1.8 + 0.5 if is_long else expected * MAX_RATIO + 0.15
         ):
             reason = "too long (repeat/ramble?)"
-        elif stats["speech_seconds"] < expected * MIN_RATIO:
+        elif stats["speech_seconds"] < expected * float(quality.get("min_ratio", MIN_RATIO)):
             reason = "too short (cut off?)"
         elif stats["max_gap_seconds"] > (1.2 if is_long else allowed_gap):
             reason = "pause in the middle"
@@ -954,6 +954,8 @@ def parse_args() -> argparse.Namespace:
                         help="Verify every synthesized segment with Japanese Whisper ASR (default: on; --no-verify disables)")
     parser.add_argument("--verify-threshold", type=float, default=0.88,
                         help="Minimum normalized transcript similarity when verification is enabled")
+    parser.add_argument("--min-duration-ratio", type=float, default=MIN_RATIO,
+                        help="Minimum observed/expected speech duration ratio")
     parser.add_argument("--whisper-model", default="medium")
     parser.add_argument("--ffmpeg", default="ffmpeg", help="FFmpeg executable name or full path")
     return parser.parse_args()
@@ -999,12 +1001,15 @@ def main() -> int:
         state = load_state(args.state)
         if not 0.0 <= args.verify_threshold <= 1.0:
             raise ValueError("--verify-threshold must be between 0 and 1")
+        if not 0.0 < args.min_duration_ratio <= 1.0:
+            raise ValueError("--min-duration-ratio must be greater than 0 and at most 1")
         verifier = build_verifier(args.whisper_model) if (args.verify and args.execute) else None
         config["_quality"] = {
             "takes": args.takes,
             "short_len": args.short_len,
             "suffix": args.short_suffix,
             "threshold": args.verify_threshold,
+            "min_ratio": args.min_duration_ratio,
             "verify": args.verify,
             "verifier": verifier,
         }
