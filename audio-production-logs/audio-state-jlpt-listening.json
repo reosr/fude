@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T17:48:55+00:00",
+  "updated_at": "2026-12-01T18:02:44+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -1029,7 +1029,7 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q01.mp3": {
-      "fingerprint": "8cfb77440d7a088f448cecbd93be4d4ac29c34912b141f25ba0237076a6a745c",
+      "fingerprint": "e5e51fbd4bda93442a255a9a28032e1e9cad1528501e0cd50bb727ca6e3e6164",
       "output": "audio/jlpt-rebuild/n4/set1-q01.mp3",
       "voice_by_role": {
         "adult_female": "adult_female_a",
@@ -1166,23 +1166,23 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 2.59,
+          "duration_seconds": 2.46,
           "sample_rate": 24000,
           "voice_id": "adult_male_a",
           "http_status": 200,
-          "input_text": "はい。昨日書き終わりました。",
+          "input_text": "はい、昨日書き終わりました。",
           "take": 1,
-          "tts_text": "はい。昨日書き終わりました。",
+          "tts_text": "はい、昨日書き終わりました。",
           "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
+          "verify_similarity": 0.963,
           "verify_tail_ok": true,
-          "verify_heard_text": "はい昨日書き終わりました",
-          "synthesis_duration_seconds": 2.24,
+          "verify_heard_text": "はいっ 昨日書き終わりました",
+          "synthesis_duration_seconds": 2.12,
           "audio_processing": {
             "role": "adult_male",
             "speed": 1.0,
-            "input_duration_seconds": 2.59,
-            "output_duration_seconds": 2.59,
+            "input_duration_seconds": 2.46,
+            "output_duration_seconds": 2.46,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -1266,7 +1266,7 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 1.02,
+          "duration_seconds": 1.05,
           "sample_rate": 24000,
           "voice_id": "adult_male_a",
           "http_status": 200,
@@ -1277,12 +1277,12 @@
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
           "verify_heard_text": "分かりました",
-          "synthesis_duration_seconds": 0.7,
+          "synthesis_duration_seconds": 0.69,
           "audio_processing": {
             "role": "adult_male",
             "speed": 1.0,
-            "input_duration_seconds": 1.02,
-            "output_duration_seconds": 1.02,
+            "input_duration_seconds": 1.05,
+            "output_duration_seconds": 1.05,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -1316,7 +1316,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-01T17:48:55+00:00",
+      "generated_at": "2026-12-01T18:02:44+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
