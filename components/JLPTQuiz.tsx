@@ -335,11 +335,13 @@ export default function JLPTQuiz({
   const isLoaded = loadedStorageKey === storageKey;
   const currentLevel = (level || getJlptLevel(testSet)).toUpperCase();
   const isTimedExam = currentLevel === "N5" || currentLevel === "N4";
+  // Saat development lokal, nonaktifkan timer dan batas perpindahan sesi agar semua soal bisa diaudit.
+  const isTimerEnabled = isTimedExam && process.env.NODE_ENV !== "development";
   const activeExamBlock = getExamBlockId(activeSection);
   const activeExamMinutes = isTimedExam
     ? EXAM_BLOCK_CONFIG[activeExamBlock].minutes[currentLevel as "N5" | "N4"]
     : 0;
-  const isActiveBlockExpired = isTimedExam && expiredExamBlocks.includes(activeExamBlock);
+  const isActiveBlockExpired = isTimerEnabled && expiredExamBlocks.includes(activeExamBlock);
   const activeExamBlockOrder = EXAM_BLOCK_ORDER.indexOf(activeExamBlock);
   const nextTimedSectionAfterExpiry = isActiveBlockExpired
     ? SECTIONS.find((section) => {
@@ -350,7 +352,7 @@ export default function JLPTQuiz({
           !expiredExamBlocks.includes(block);
       })
     : undefined;
-  const isFinalTimedBlockExpired = isTimedExam && isActiveBlockExpired && !nextTimedSectionAfterExpiry;
+  const isFinalTimedBlockExpired = isTimerEnabled && isActiveBlockExpired && !nextTimedSectionAfterExpiry;
 
   // Simpan posisi aktif dan posisi terakhir pada setiap bagian.
   const saveProgress = (
@@ -576,7 +578,7 @@ export default function JLPTQuiz({
   // Timer memakai deadline absolut agar tetap akurat setelah reload.
   // Grammar dan Reading berbagi satu deadline, sama seperti sesi resmi N5/N4.
   useEffect(() => {
-    if (!isLoaded || !isTimedExam || isFinished || isPerfect) return;
+    if (!isLoaded || !isTimerEnabled || isFinished || isPerfect) return;
 
     if (expiredExamBlocks.includes(activeExamBlock)) return;
 
@@ -643,7 +645,7 @@ export default function JLPTQuiz({
     return () => window.clearInterval(intervalId);
   }, [
     isLoaded,
-    isTimedExam,
+    isTimerEnabled,
     isFinished,
     isPerfect,
     activeExamBlock,
@@ -837,11 +839,11 @@ export default function JLPTQuiz({
   // ==========================================
   const goToSection = (sectionId: SectionId, allowTimedTransition = false) => {
     if (
-      isTimedExam &&
+      isTimerEnabled &&
       !allowTimedTransition &&
       getExamBlockId(sectionId) !== activeExamBlock
     ) return;
-    if (isTimedExam && expiredExamBlocks.includes(getExamBlockId(sectionId))) return;
+    if (isTimerEnabled && expiredExamBlocks.includes(getExamBlockId(sectionId))) return;
 
     const questions = testSet.sections?.[sectionId] || [];
     if (questions.length === 0) return;
@@ -858,7 +860,7 @@ export default function JLPTQuiz({
   };
 
   const hasPreviousQuestion = () => {
-    if (isTimedExam) {
+    if (isTimerEnabled) {
       // Listening is one-way; Grammar and Reading share one block.
       if (activeExamBlock === "listening") return false;
       if (currentIndex > 0) return true;
@@ -877,7 +879,7 @@ export default function JLPTQuiz({
     return SECTIONS.slice(0, currentSectionIndex).some(
       (section) =>
         (testSet.sections?.[section.id] || []).length > 0 &&
-        !(isTimedExam && expiredExamBlocks.includes(getExamBlockId(section.id)))
+        !(isTimerEnabled && expiredExamBlocks.includes(getExamBlockId(section.id)))
     );
   };
 
@@ -899,7 +901,7 @@ export default function JLPTQuiz({
       .find(
         (section) =>
           (testSet.sections?.[section.id] || []).length > 0 &&
-          !(isTimedExam && expiredExamBlocks.includes(getExamBlockId(section.id)))
+          !(isTimerEnabled && expiredExamBlocks.includes(getExamBlockId(section.id)))
       );
 
     if (previousSection) {
@@ -930,7 +932,7 @@ export default function JLPTQuiz({
       .find(
         (section) =>
           (testSet.sections?.[section.id] || []).length > 0 &&
-          !(isTimedExam && expiredExamBlocks.includes(getExamBlockId(section.id)))
+          !(isTimerEnabled && expiredExamBlocks.includes(getExamBlockId(section.id)))
       );
 
     if (nextSection) {
@@ -1438,7 +1440,7 @@ export default function JLPTQuiz({
           </div>
         </div>
 
-        {isTimedExam && (
+        {isTimerEnabled && (
           <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#B8860B]/30 bg-[#B8860B]/5 p-4">
             <div>
               <p className="text-sm font-bold text-[#EAE6DD]">
@@ -1484,7 +1486,7 @@ export default function JLPTQuiz({
                 key={section.id}
                 onClick={() => goToSection(section.id)}
                 disabled={
-                  isTimedExam &&
+                  isTimerEnabled &&
                   (expiredExamBlocks.includes(getExamBlockId(section.id)) ||
                     getExamBlockId(section.id) !== activeExamBlock)
                 }
