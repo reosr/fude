@@ -372,7 +372,7 @@
           "pause_after_ms": 560
         },
         {
-          "text": "いいですね。二時半に入口で会いましょう。",
+          "text": "いいですね。二時半にいりぐちで会いましょう。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
@@ -648,7 +648,7 @@
           "pause_after_ms": 560
         },
         {
-          "text": "印刷は今日中にしたほうがいいですか。",
+          "text": "印刷はきょうじゅうにしたほうがいいですか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
@@ -1131,21 +1131,21 @@
           "pause_after_ms": 750
         },
         {
-          "text": "一番。おじゃまします。",
+          "text": "一番、おじゃまします。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 950
         },
         {
-          "text": "二番。お帰りなさい。",
+          "text": "二番、お帰りなさい。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 950
         },
         {
-          "text": "三番。失礼しました。",
+          "text": "三番、失礼しました。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
@@ -1548,21 +1548,21 @@
           "pause_after_ms": 650
         },
         {
-          "text": "一番。駅の近くの映画館だよ。",
+          "text": "一番、駅の近くの映画館だよ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 1000
         },
         {
-          "text": "二番。二枚買ったよ。",
+          "text": "二番、二枚買ったよ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 1000
         },
         {
-          "text": "三番。六時からの回だよ。",
+          "text": "三番、六時からの回だよ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
