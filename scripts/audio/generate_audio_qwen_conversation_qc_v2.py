@@ -457,8 +457,10 @@ def validate_voice_config(config: dict[str, Any]) -> dict[str, list[str]]:
     normalized: dict[str, list[str]] = {}
     seen_ids: set[str] = set()
     for role, values in pools.items():
-        if not isinstance(values, list) or len(values) < 2:
-            raise ValueError(f"Role {role!r} must have at least two Qwen voice IDs")
+        minimum = 1 if str(role) == "narrator" else 2
+        if not isinstance(values, list) or len(values) < minimum:
+            requirement = "at least one" if minimum == 1 else "at least two"
+            raise ValueError(f"Role {role!r} must have {requirement} Qwen voice IDs")
         voice_ids = [str(value).strip() for value in values]
         if any(not value for value in voice_ids) or len(set(voice_ids)) != len(voice_ids):
             raise ValueError(f"Role {role!r} contains an empty or duplicate voice ID")
