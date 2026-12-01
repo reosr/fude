@@ -3675,15 +3675,15 @@
         },
         {
           "text": "二番。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 250
         },
         {
           "text": "いただきます",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
