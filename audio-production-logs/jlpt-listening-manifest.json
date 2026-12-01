@@ -22090,7 +22090,14 @@
           "pause_after_ms": 900
         },
         {
-          "text": "三番。おやすみなさい",
+          "text": "三番。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 250
+        },
+        {
+          "text": "おやすみなさい",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",

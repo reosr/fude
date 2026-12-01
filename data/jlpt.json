@@ -2119,7 +2119,12 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "三番。おやすみなさい",
+                  "jp": "三番。",
+                  "pauseAfterMs": 250
+                },
+                {
+                  "speaker": "female",
+                  "jp": "おやすみなさい",
                   "pauseAfterMs": 900
                 }
               ],
