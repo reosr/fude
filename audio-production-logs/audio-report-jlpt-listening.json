@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-01T10:09:34+00:00",
-  "finished_at": "2026-12-01T10:11:23+00:00",
+  "started_at": "2026-12-01T10:13:10+00:00",
+  "finished_at": "2026-12-01T10:14:32+00:00",
   "interrupted": false,
   "requested_items": 1,
   "completed_items": 0,
@@ -9,7 +9,7 @@
     {
       "id": "jlpt-listening:audio/jlpt-rebuild/n5/set1-q14.mp3",
       "output": "audio/jlpt-rebuild/n5/set1-q14.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
     }
   ]
 }
