@@ -844,6 +844,7 @@
                 "しました"
               ],
               "answer": 2,
+              "explanation": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → サッカーを → しました. Potongan nomor 3 (サッカーを) berada pada posisi ★.",
               "itemType": "sentential-grammar-2",
               "type": "sentence-composition",
               "correctOrder": [
@@ -852,7 +853,7 @@
                 3,
                 4
               ],
-              "starPosition": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → サッカーを → しました. Potongan nomor 3 (サッカーを) berada pada posisi ★.",
+              "starPosition": 3,
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
             },
@@ -865,6 +866,7 @@
                 "<ruby>起<rt>お</rt></ruby>きます"
               ],
               "answer": 2,
+              "explanation": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> → <ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby> → に → <ruby>起<rt>お</rt></ruby>きます. Potongan nomor 3 (に) berada pada posisi ★.",
               "itemType": "sentential-grammar-2",
               "type": "sentence-composition",
               "correctOrder": [
@@ -873,7 +875,7 @@
                 3,
                 4
               ],
-              "starPosition": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> → <ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby> → に → <ruby>起<rt>お</rt></ruby>きます. Potongan nomor 3 (に) berada pada posisi ★.",
+              "starPosition": 3,
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
             },
@@ -945,12 +947,12 @@
             },
             {
               "type": "sentence-composition",
-              "question": "<ruby>今<rt>いま</rt></ruby>、<ruby>母<rt>はは</rt></ruby>は<ruby>台<rt>だい</rt></ruby><ruby>所<rt>どころ</rt></ruby>で<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を（　）。",
+              "question": "わたしは <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> ＿＿＿ ＿＿＿ ★ ＿＿＿。",
               "options": [
-                "<ruby>作<rt>つく</rt></ruby>っています",
-                "<ruby>作<rt>つく</rt></ruby>りました",
-                "<ruby>作<rt>つく</rt></ruby>ります",
-                "<ruby>作<rt>つく</rt></ruby>って"
+                "<ruby>七<rt>しち</rt></ruby><ruby>時<rt>じ</rt></ruby>に",
+                "<ruby>家<rt>いえ</rt></ruby>で",
+                "<ruby>朝<rt>あさ</rt></ruby>ごはんを",
+                "<ruby>食<rt>た</rt></ruby>べます"
               ],
               "correctOrder": [
                 1,
@@ -959,20 +961,20 @@
                 4
               ],
               "starPosition": 3,
-              "answer": 0,
-              "explanation": "「～ています」は、今している動作を表します。今、母は料理を作っています。",
+              "answer": 2,
+              "explanation": "Pola ～ています digunakan untuk menyatakan kegiatan yang sedang berlangsung. <ruby>今<rt>いま</rt></ruby>、<ruby>母<rt>はは</rt></ruby>は<ruby>台<rt>だい</rt></ruby><ruby>所<rt>どころ</rt></ruby>で<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っています berarti sekarang ibu sedang memasak di dapur.",
               "itemType": "sentential-grammar-2",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
             },
             {
               "type": "sentence-composition",
-              "question": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>いですから、<ruby>窓<rt>まど</rt></ruby>を（　）ください。",
+              "question": "つくえの <ruby>上<rt>うえ</rt></ruby>に ＿＿＿ ＿＿＿ ★ ＿＿＿。",
               "options": [
-                "<ruby>開<rt>あ</rt></ruby>けないで",
-                "<ruby>開<rt>あ</rt></ruby>けて",
-                "<ruby>開<rt>あ</rt></ruby>ける",
-                "<ruby>開<rt>あ</rt></ruby>けます"
+                "あります",
+                "<ruby>本<rt>ほん</rt></ruby>が",
+                "<ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby>",
+                "<ruby>大<rt>おお</rt></ruby>きい"
               ],
               "correctOrder": [
                 4,
@@ -981,8 +983,8 @@
                 1
               ],
               "starPosition": 3,
-              "answer": 0,
-              "explanation": "「～ないでください」は、しないでほしいことを丁寧に頼む表現です。寒いので、窓を開けないでください。",
+              "answer": 2,
+              "explanation": "Pola ～ないでください digunakan untuk meminta seseorang tidak melakukan sesuatu. Karena cuaca dingin, bentuk yang tepat adalah <ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けないでください (tolong jangan buka jendela).",
               "itemType": "sentential-grammar-2",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
@@ -2603,7 +2605,7 @@
                 "<ruby>読<rt>よ</rt></ruby>む"
               ],
               "answer": 0,
-              "explanation": "「～ています」は、今している動作を表します。今、妹は本を読んでいます。",
+              "explanation": "Pola ～ています digunakan untuk menyatakan kegiatan yang sedang berlangsung. <ruby>今<rt>いま</rt></ruby>、<ruby>妹<rt>いもうと</rt></ruby>は<ruby>部<rt>へ</rt></ruby><ruby>屋<rt>や</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでいます berarti sekarang adik perempuan sedang membaca buku di kamar.",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
               "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
             },
@@ -2617,7 +2619,7 @@
                 "<ruby>疲<rt>つか</rt></ruby>れない"
               ],
               "answer": 0,
-              "explanation": "「～て」は、二つの内容をつなぐときに使います。きのうはとても疲れて、早く寝ました。",
+              "explanation": "Bentuk ～て dapat menghubungkan dua bagian kalimat. Di sini, <ruby>疲<rt>つか</rt></ruby>れて menjelaskan keadaan sebelum ia <ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ました (tidur lebih awal).",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
               "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
             }
