@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:25:04+00:00",
+  "updated_at": "2026-12-01T21:26:22+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -7161,6 +7161,199 @@
         }
       ],
       "generated_at": "2026-12-01T21:25:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q10.mp3": {
+      "fingerprint": "c25863cd50d105fec4307518463de58dff94405d0dc93ce2e96a143882c23832",
+      "output": "audio/jlpt-rebuild/n4/set2-q10.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "elderly_female_b",
+        "adult_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "elderly_female_b",
+        "fude_default_female",
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.04,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "シャツはいくらで買えますか。",
+          "take": 1,
+          "tts_text": "シャツはいくらで買えますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "シャツはいくらで買えますか?",
+          "synthesis_duration_seconds": 1.68,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.04,
+            "output_duration_seconds": 2.04,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.36,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "このシャツは三千円ですか。",
+          "take": 1,
+          "tts_text": "このシャツは三千円ですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "このシャツは三千円ですか",
+          "synthesis_duration_seconds": 2.0,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.36,
+            "output_duration_seconds": 2.36,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.47,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "はい。でも、今日は二割引きです。レジで割引になります。",
+          "take": 1,
+          "tts_text": "はい。でも、今日は二割引きです。レジで割引になります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "はい でも今日は2割引きですレジで割引きになります",
+          "synthesis_duration_seconds": 5.11,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.47,
+            "output_duration_seconds": 5.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.7,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "ということは、いくらになりますか。",
+          "take": 1,
+          "tts_text": "ということは、いくらになりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ということはいくらになりますか",
+          "synthesis_duration_seconds": 2.35,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.7,
+            "output_duration_seconds": 2.7,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.41,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "六百円引きですから、二千四百円です。",
+          "take": 1,
+          "tts_text": "六百円引きですから、二千四百円です。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "600円引きですから2400円です",
+          "synthesis_duration_seconds": 3.05,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.41,
+            "output_duration_seconds": 3.41,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.51,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "では、それをお願いします。",
+          "take": 1,
+          "tts_text": "では、それをお願いします。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ではそれをお願いします",
+          "synthesis_duration_seconds": 2.15,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.51,
+            "output_duration_seconds": 2.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.04,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "シャツはいくらで買えますか。",
+          "take": 1,
+          "tts_text": "シャツはいくらで買えますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "シャツはいくらで買えますか?",
+          "synthesis_duration_seconds": 1.68,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.04,
+            "output_duration_seconds": 2.04,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T21:26:22+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
