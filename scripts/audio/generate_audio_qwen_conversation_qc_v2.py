@@ -570,7 +570,7 @@ def load_or_create_voice_assignments(
 
             previous = last_by_role.get(role)
             selected = old_group.get(role)
-            if selected not in options or selected in used:
+            if selected not in options or selected in used or selected == previous:
                 candidates = [voice_id for voice_id in options if voice_id not in used]
                 if len(candidates) > 1 and previous in candidates:
                     candidates.remove(previous)
