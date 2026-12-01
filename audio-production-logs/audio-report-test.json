@@ -1,15 +1,9 @@
 {
-  "started_at": "2026-12-01T18:08:25+00:00",
-  "finished_at": "2026-12-01T18:09:27+00:00",
+  "started_at": "2026-12-01T18:10:43+00:00",
+  "finished_at": "2026-12-01T18:12:46+00:00",
   "interrupted": false,
   "requested_items": 1,
-  "completed_items": 0,
-  "failed_items": 1,
-  "failures": [
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q02.mp3",
-      "output": "audio/jlpt-rebuild/n4/set1-q02.mp3",
-      "error": "No acceptable take after 3 tries: take 1: Whisper did not confirm the final two kana (possible cutoff; heard='タオルも持っていったほうがいいから'); take 2: Whisper did not confirm the final two kana (possible cutoff; heard='タオルも持っていったほうがいいから'); take 3: Whisper did not confirm the final two kana (possible cutoff; heard='タオルも持っていったほうがいいから')"
-    }
-  ]
+  "completed_items": 1,
+  "failed_items": 0,
+  "failures": []
 }
