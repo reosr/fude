@@ -75,11 +75,25 @@
           "pause_after_ms": 560
         },
         {
-          "text": "はい、昨日書き終わって、今朝印刷しました。",
+          "text": "はい。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-practice-script",
-          "pause_after_ms": 450
+          "pause_after_ms": 400
+        },
+        {
+          "text": "昨日書き終わりました。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-practice-script",
+          "pause_after_ms": 350
+        },
+        {
+          "text": "今朝印刷しました。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-practice-script",
+          "pause_after_ms": 560
         },
         {
           "text": "先生は今日の授業のあと、研究室にいるそうです。",
