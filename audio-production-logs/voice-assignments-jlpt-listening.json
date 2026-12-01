@@ -3,7 +3,7 @@
   "mode": "random_non_repeating",
   "scope": "conversation",
   "line_suffix_regex": "[-_]l\\d+$",
-  "updated_at": "2026-12-01T16:55:09+00:00",
+  "updated_at": "2026-12-01T17:19:13+00:00",
   "groups": {
     "audio/jlpt-rebuild/n4/set1-q01": {
       "adult_female": "adult_female_a",
@@ -66,24 +66,19 @@
       "adult_male": "adult_male_c"
     },
     "audio/jlpt-rebuild/n4/set1-q16": {
-      "adult_female": "adult_female_c",
-      "adult_male": "adult_male_b"
+      "adult_female": "adult_female_c"
     },
     "audio/jlpt-rebuild/n4/set1-q17": {
-      "adult_male": "adult_male_c",
-      "adult_female": "adult_female_a"
-    },
-    "audio/jlpt-rebuild/n4/set1-q18": {
-      "adult_female": "adult_female_c",
       "adult_male": "adult_male_b"
     },
-    "audio/jlpt-rebuild/n4/set1-q19": {
-      "adult_male": "adult_male_a",
+    "audio/jlpt-rebuild/n4/set1-q18": {
       "adult_female": "adult_female_b"
     },
+    "audio/jlpt-rebuild/n4/set1-q19": {
+      "adult_male": "adult_male_a"
+    },
     "audio/jlpt-rebuild/n4/set1-q20": {
-      "adult_female": "adult_female_a",
-      "adult_male": "adult_male_c"
+      "adult_female": "adult_female_a"
     },
     "audio/jlpt-rebuild/n4/set1-q21": {
       "adult_female": "adult_female_b",
@@ -589,24 +584,19 @@
       "adult_male": "adult_male_c"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q16.mp3": {
-      "adult_female": "adult_female_c",
-      "adult_male": "adult_male_b"
+      "adult_female": "adult_female_c"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q17.mp3": {
-      "adult_male": "adult_male_c",
-      "adult_female": "adult_female_a"
-    },
-    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q18.mp3": {
-      "adult_female": "adult_female_c",
       "adult_male": "adult_male_b"
     },
-    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q19.mp3": {
-      "adult_male": "adult_male_a",
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q18.mp3": {
       "adult_female": "adult_female_b"
     },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q19.mp3": {
+      "adult_male": "adult_male_a"
+    },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q20.mp3": {
-      "adult_female": "adult_female_a",
-      "adult_male": "adult_male_c"
+      "adult_female": "adult_female_a"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q21.mp3": {
       "adult_female": "adult_female_b",
