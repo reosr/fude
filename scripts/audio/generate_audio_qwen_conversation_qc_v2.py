@@ -790,8 +790,11 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
     reading = normalizer(spoken) if callable(normalizer) else spoken
     expected = 0.1 + SEC_PER_MORA * mora_count(reading) + 0.25 * pauses
     allowed_gap = float(quality.get("max_internal_gap", MAX_INTERNAL_GAP)) + 0.4 * pauses + 0.12 * sum(1 for ch in spoken if ch in "っッ")
+    # Long Japanese prompts may contain natural clause/sentence breaks.
+    # Apply punctuation allowance, with a 1.2s floor and a strict 1.8s ceiling.
+    max_allowed_gap = min(1.8, max(1.2, allowed_gap)) if is_long else allowed_gap
 
-    rejects: list[str] = []
+    rejects: list[str] =
     for take in range(1, takes + 1):
         try:
             wav_data, info = synthesize_take(
@@ -816,7 +819,7 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
             reason = "too long (repeat/ramble?)"
         elif stats["speech_seconds"] < expected * float(quality.get("min_ratio", MIN_RATIO)):
             reason = "too short (cut off?)"
-        elif stats["max_gap_seconds"] > (1.2 if is_long else allowed_gap):
+        elif stats["max_gap_seconds"] > max_allowed_gap:
             reason = "pause in the middle"
         else:
             reason = ""
