@@ -790,9 +790,11 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
     reading = normalizer(spoken) if callable(normalizer) else spoken
     expected = 0.1 + SEC_PER_MORA * mora_count(reading) + 0.25 * pauses
     allowed_gap = float(quality.get("max_internal_gap", MAX_INTERNAL_GAP)) + 0.4 * pauses + 0.12 * sum(1 for ch in spoken if ch in "っッ")
-    # Long Japanese prompts may contain natural clause/sentence breaks.
-    # Apply punctuation allowance, with a 1.2s floor and a strict 1.8s ceiling.
-    max_allowed_gap = min(1.8, max(1.2, allowed_gap)) if is_long else allowed_gap
+    # Long Japanese prompts and numbered listening choices may contain natural
+    # pauses after punctuation. Allow a measured pause per internal punctuation,
+    # while retaining a hard ceiling so long accidental silences are still rejected.
+    punctuation_gap = 1.2 + 0.35 * pauses
+    max_allowed_gap = min(2.5, max(allowed_gap, punctuation_gap)) if is_long else allowed_gap
 
     rejects: list[str] = []
     for take in range(1, takes + 1):
@@ -830,7 +832,9 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
                     if similarity < threshold:
                         reason = (
                             f"Whisper text mismatch (similarity {similarity:.2f}; "
-                            f"heard={verification['heard_text']!r})"
+                            f"expected={verification['expected_normalized']!r}; "
+                            f"heard={verification['heard_normalized']!r}; "
+                            f"transcript={verification['heard_text']!r})"
                         )
                     elif not verification["tail_ok"]:
                         reason = (
