@@ -75,14 +75,7 @@
           "pause_after_ms": 560
         },
         {
-          "text": "はい。",
-          "speaker": "male",
-          "voice_role": "adult_male",
-          "voice_role_source": "jlpt-practice-script",
-          "pause_after_ms": 400
-        },
-        {
-          "text": "昨日書き終わりました。",
+          "text": "はい。昨日書き終わりました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-practice-script",
@@ -282,14 +275,7 @@
           "pause_after_ms": 560
         },
         {
-          "text": "まだです。",
-          "speaker": "male",
-          "voice_role": "adult_male",
-          "voice_role_source": "jlpt-practice-script",
-          "pause_after_ms": 560
-        },
-        {
-          "text": "売上の数字が先月のままなので、新しい数字に直さなければなりません。",
+          "text": "まだです。売上の数字が先月のままなので、新しい数字に直さなければなりません。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-practice-script",
@@ -3085,14 +3071,7 @@
       "text": null,
       "segments": [
         {
-          "text": "問題一です。",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-official-audio-script",
-          "pause_after_ms": 450
-        },
-        {
-          "text": "まず、質問を聞いてください。",
+          "text": "問題一です。まず、質問を聞いてください。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -3996,28 +3975,14 @@
           "pause_after_ms": 900
         },
         {
-          "text": "二番。",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-official-audio-script",
-          "pause_after_ms": 250
-        },
-        {
-          "text": "いただきます",
+          "text": "二番。いただきます",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-official-audio-script",
-          "pause_after_ms": 250
-        },
-        {
-          "text": "おやすみなさい",
+          "text": "三番。おやすみなさい",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -5087,7 +5052,7 @@
           "pause_after_ms": 520
         },
         {
-          "text": "そうですか。",
+          "text": "ああ、そうですか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
