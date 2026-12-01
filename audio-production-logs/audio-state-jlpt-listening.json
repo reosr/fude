@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:00:11+00:00",
+  "updated_at": "2026-12-01T19:04:57+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -863,21 +863,23 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q03.mp3": {
-      "fingerprint": "c6563337841f51a745aefdd4c3bef6fd46e59fc84322a36063574f270124dea3",
+      "fingerprint": "e06d98fde4d552dc59a1b240368d2dbfc19fbfb428e52bae3a3e1e65b101db31",
       "output": "audio/jlpt-rebuild/n4/set1-q03.mp3",
       "voice_by_role": {
+        "narrator": "fude_default_female",
         "adult_female": "elderly_female_b",
         "adult_male": "adult_male_b"
       },
       "voice_ids": [
         "adult_male_b",
-        "elderly_female_b"
+        "elderly_female_b",
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 8.07,
+          "duration_seconds": 8.05,
           "sample_rate": 24000,
-          "voice_id": "elderly_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "駅へ向かっている女の人と男の人が話しています。女の人は、駅までどうやって行くことにしましたか。",
           "take": 1,
@@ -886,18 +888,18 @@
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
           "verify_heard_text": "駅へ向かっている女の人と男の人が話しています 女の人は駅までどうやっていくことにしましたか",
-          "synthesis_duration_seconds": 7.71,
+          "synthesis_duration_seconds": 7.69,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "narrator",
             "speed": 1.0,
-            "input_duration_seconds": 8.07,
-            "output_duration_seconds": 8.07,
+            "input_duration_seconds": 8.05,
+            "output_duration_seconds": 8.05,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "narrator"
         },
         {
           "duration_seconds": 4.15,
@@ -1025,9 +1027,9 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 3.92,
+          "duration_seconds": 3.98,
           "sample_rate": 24000,
-          "voice_id": "elderly_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "女の人は、駅までどうやって行くことにしましたか。",
           "take": 1,
@@ -1035,22 +1037,22 @@
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "女の人は駅までどうやって行くことにしましたか",
-          "synthesis_duration_seconds": 3.56,
+          "verify_heard_text": "女の人は、駅までどうやって行くことにしましたか?",
+          "synthesis_duration_seconds": 3.62,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "narrator",
             "speed": 1.0,
-            "input_duration_seconds": 3.92,
-            "output_duration_seconds": 3.92,
+            "input_duration_seconds": 3.98,
+            "output_duration_seconds": 3.98,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "narrator"
         }
       ],
-      "generated_at": "2026-12-01T18:26:02+00:00",
+      "generated_at": "2026-12-01T19:04:57+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q01.mp3": {
