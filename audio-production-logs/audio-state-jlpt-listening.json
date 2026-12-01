@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:18:26+00:00",
+  "updated_at": "2026-12-01T21:19:30+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -6346,6 +6346,149 @@
         }
       ],
       "generated_at": "2026-12-01T21:18:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q05.mp3": {
+      "fingerprint": "0f7b9742d74cb7f447f84ab290c8c97d240adf42a25acadcbaebaca3a26c69ad",
+      "output": "audio/jlpt-rebuild/n4/set2-q05.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "teen_female_a",
+        "adult_male": "teen_male_c"
+      },
+      "voice_ids": [
+        "fude_default_female",
+        "teen_female_a",
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.48,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人は、コピーをしたあと何をしますか。",
+          "take": 1,
+          "tts_text": "男の人は、コピーをしたあと何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.909,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人はコピーをした後何をしますか?",
+          "synthesis_duration_seconds": 3.12,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.48,
+            "output_duration_seconds": 3.48,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.31,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "会議の前に、コピーを三十枚お願いします。",
+          "take": 1,
+          "tts_text": "会議の前に、コピーを三十枚お願いします。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "会議の前にコピーを30枚お願いします",
+          "synthesis_duration_seconds": 3.0,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 3.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.1,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。白い紙でいいですか。",
+          "take": 1,
+          "tts_text": "わかりました。白い紙でいいですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "分かりました。白い紙でいいですか?",
+          "synthesis_duration_seconds": 2.74,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.1,
+            "output_duration_seconds": 3.1,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.12,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "はい。それから、資料を受付に持って行ってください。",
+          "take": 1,
+          "tts_text": "はい。それから、資料を受付に持って行ってください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "はい!それから資料を受付に持っていってください",
+          "synthesis_duration_seconds": 3.81,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.12,
+            "output_duration_seconds": 4.12,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.48,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人は、コピーをしたあと何をしますか。",
+          "take": 1,
+          "tts_text": "男の人は、コピーをしたあと何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.909,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人はコピーをした後何をしますか?",
+          "synthesis_duration_seconds": 3.12,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.48,
+            "output_duration_seconds": 3.48,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T21:19:30+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
