@@ -1,0 +1,35 @@
+{
+  "sample_text": "????????????????????????????????????????",
+  "results": [
+    {
+      "voice": "adult_female_a",
+      "status": "FAILED",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "voice": "adult_female_b",
+      "status": "FAILED",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: too short (cut off?); take 3: silent audio"
+    },
+    {
+      "voice": "adult_female_c",
+      "status": "FAILED",
+      "error": "No acceptable take after 3 tries: take 1: silent audio; take 2: silent audio; take 3: silent audio"
+    },
+    {
+      "voice": "adult_male_a",
+      "status": "FAILED",
+      "error": "No acceptable take after 3 tries: take 1: Whisper text mismatch (similarity 0.00; heard='最後まで視聴してくださって 本当にありがとうございます'); take 2: too long (repeat/ramble?); take 3: silent audio"
+    },
+    {
+      "voice": "adult_male_b",
+      "status": "FAILED",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: too long (repeat/ramble?); take 3: too long (repeat/ramble?)"
+    },
+    {
+      "voice": "adult_male_c",
+      "status": "FAILED",
+      "error": "No acceptable take after 3 tries: take 1: silent audio; take 2: silent audio; take 3: silent audio"
+    }
+  ]
+}
