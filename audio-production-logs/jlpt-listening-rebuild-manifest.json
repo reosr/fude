@@ -2606,21 +2606,21 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。今日はありがとうございました",
+          "text": "いちばん、今日はありがとうございました。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。お待たせしました",
+          "text": "にばん、お待たせしました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。いただきます",
+          "text": "さんばん、いただきます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
@@ -2873,21 +2873,21 @@
           "pause_after_ms": 520
         },
         {
-          "text": "一番。友達と映画を見るつもりです。",
+          "text": "一番、友達と映画を見るつもりです。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。昨日は雨が降りました。",
+          "text": "二番、昨日は雨が降りました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。駅はあそこにあります。",
+          "text": "三番、駅はあそこにあります。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
