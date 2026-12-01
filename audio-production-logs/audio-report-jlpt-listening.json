@@ -1,15 +1,9 @@
 {
-  "started_at": "2026-12-01T16:48:18+00:00",
-  "finished_at": "2026-12-01T16:51:32+00:00",
-  "interrupted": true,
-  "requested_items": 28,
-  "completed_items": 0,
-  "failed_items": 1,
-  "failures": [
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q01.mp3",
-      "output": "audio/jlpt-rebuild/n4/set1-q01.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    }
-  ]
+  "started_at": "2026-12-01T16:55:30+00:00",
+  "finished_at": "2026-12-01T16:58:08+00:00",
+  "interrupted": false,
+  "requested_items": 1,
+  "completed_items": 1,
+  "failed_items": 0,
+  "failures": []
 }
