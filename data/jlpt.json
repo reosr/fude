@@ -962,7 +962,7 @@
               ],
               "starPosition": 3,
               "answer": 2,
-              "explanation": "Pola ～ています digunakan untuk menyatakan kegiatan yang sedang berlangsung. <ruby>今<rt>いま</rt></ruby>、<ruby>母<rt>はは</rt></ruby>は<ruby>台<rt>だい</rt></ruby><ruby>所<rt>どころ</rt></ruby>で<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っています berarti sekarang ibu sedang memasak di dapur.",
+              "explanation": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>七<rt>しち</rt></ruby><ruby>時<rt>じ</rt></ruby>に → <ruby>家<rt>いえ</rt></ruby>で → <ruby>朝<rt>あさ</rt></ruby>ごはんを → <ruby>食<rt>た</rt></ruby>べます. Jadi, potongan nomor 3 (<ruby>朝<rt>あさ</rt></ruby>ごはんを) berada di posisi ★. Keterangan waktu dan tempat diletakkan sebelum objek dan kata kerja.",
               "itemType": "sentential-grammar-2",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
@@ -984,7 +984,7 @@
               ],
               "starPosition": 3,
               "answer": 2,
-              "explanation": "Pola ～ないでください digunakan untuk meminta seseorang tidak melakukan sesuatu. Karena cuaca dingin, bentuk yang tepat adalah <ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けないでください (tolong jangan buka jendela).",
+              "explanation": "Urutan yang benar adalah 4 → 2 → 3 → 1: <ruby>大<rt>おお</rt></ruby>きい → <ruby>本<rt>ほん</rt></ruby>が → <ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby> → あります. Jadi, potongan nomor 3 (<ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby>) berada di posisi ★. Kata sifat menerangkan kata benda, lalu jumlah benda diletakkan sebelum あります.",
               "itemType": "sentential-grammar-2",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
