@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:14:42+00:00",
+  "updated_at": "2026-12-01T20:19:27+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -4093,6 +4093,224 @@
         }
       ],
       "generated_at": "2026-12-01T20:14:42+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q11.mp3": {
+      "fingerprint": "aeda6876a7a23a51da88d2cd51825bf0a16b91b9e8045511bf38562f92fba44d",
+      "output": "audio/jlpt-rebuild/n4/set1-q11.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "elderly_female_a",
+        "adult_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "elderly_female_a",
+        "fude_default_female",
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 9.81,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "日本語学校で、男の人と女の人がクラスの時間について話しています。新しい日本語クラスは、何曜日と何曜日にありますか。",
+          "take": 1,
+          "tts_text": "日本語学校で、男の人と女の人がクラスの時間について話しています。新しい日本語クラスは、何曜日と何曜日にありますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "日本語学校で男の人と女の人が クラスの時間について話しています新しい日本語クラスは 何曜日と何曜日にありますか",
+          "synthesis_duration_seconds": 9.58,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 9.81,
+            "output_duration_seconds": 9.81,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 4.45,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "来月からの日本語クラスは、火曜日と木曜日だったよね。",
+          "take": 1,
+          "tts_text": "来月からの日本語クラスは、火曜日と木曜日だったよね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "来月からの日本語クラスは 火曜日と木曜日だったよね",
+          "synthesis_duration_seconds": 4.09,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.45,
+            "output_duration_seconds": 4.45,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.16,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "うん。でも、先生の都合で火曜日は水曜日に変わったんだ。",
+          "take": 1,
+          "tts_text": "うん。でも、先生の都合で火曜日は水曜日に変わったんだ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん でも先生の都合で火曜日は水曜日に変わったんだ",
+          "synthesis_duration_seconds": 4.8,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.16,
+            "output_duration_seconds": 5.16,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.04,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "木曜日のクラスは、そのまま？",
+          "take": 1,
+          "tts_text": "木曜日のクラスは、そのまま？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "木曜日のクラスはそのまま?",
+          "synthesis_duration_seconds": 2.68,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.04,
+            "output_duration_seconds": 3.04,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.54,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "いや、木曜日は教室が使えなくなったから、金曜日に変わったよ。",
+          "take": 1,
+          "tts_text": "いや、木曜日は教室が使えなくなったから、金曜日に変わったよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いや、木曜日は教室が使えなくなったから金曜日に変わったよ",
+          "synthesis_duration_seconds": 4.18,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.54,
+            "output_duration_seconds": 4.54,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.62,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "時間は変わらない？",
+          "take": 1,
+          "tts_text": "時間は変わらない？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "時間は変わらない?",
+          "synthesis_duration_seconds": 1.26,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.62,
+            "output_duration_seconds": 1.62,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.59,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "うん。どちらも午後六時半からだよ。",
+          "take": 1,
+          "tts_text": "うん。どちらも午後六時半からだよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.941,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ふん、どちらも午後6時半からだよ",
+          "synthesis_duration_seconds": 3.23,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.59,
+            "output_duration_seconds": 3.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.75,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "新しい日本語クラスは、何曜日と何曜日にありますか。",
+          "take": 1,
+          "tts_text": "新しい日本語クラスは、何曜日と何曜日にありますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "新しい日本語クラスは 何曜日と何曜日にありますか?",
+          "synthesis_duration_seconds": 4.39,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 4.75,
+            "output_duration_seconds": 4.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T20:19:27+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
