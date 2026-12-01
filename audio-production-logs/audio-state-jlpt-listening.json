@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:21:56+00:00",
+  "updated_at": "2026-12-01T21:23:17+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -6800,6 +6800,174 @@
         }
       ],
       "generated_at": "2026-12-01T21:21:56+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q08.mp3": {
+      "fingerprint": "c3e3a94e1c331c7fbcef0f724770d2c0958979fbc2610228a70be5803fef02b1",
+      "output": "audio/jlpt-rebuild/n4/set2-q08.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "teen_female_c",
+        "adult_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "fude_default_female",
+        "teen_female_c",
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.88,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人は、レポートを出す前に何をしますか。",
+          "take": 1,
+          "tts_text": "男の人は、レポートを出す前に何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人はレポートを出す前に何をしますか?",
+          "synthesis_duration_seconds": 3.52,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.88,
+            "output_duration_seconds": 3.88,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.31,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "レポートはもう提出しましたか。",
+          "take": 1,
+          "tts_text": "レポートはもう提出しましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "レポートはもう提出しましたか?",
+          "synthesis_duration_seconds": 1.95,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.31,
+            "output_duration_seconds": 2.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.97,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "まだです。名前を書き忘れたかもしれません。",
+          "take": 1,
+          "tts_text": "まだです。名前を書き忘れたかもしれません。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "まだです。名前を書き忘れたかもしれません。",
+          "synthesis_duration_seconds": 2.61,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.97,
+            "output_duration_seconds": 2.97,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.66,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "提出する前に、もう一度見たほうがいいですよ。",
+          "take": 1,
+          "tts_text": "提出する前に、もう一度見たほうがいいですよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "提出する前にもう一度見た方がいいですよ",
+          "synthesis_duration_seconds": 3.3,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.66,
+            "output_duration_seconds": 3.66,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.94,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "そうします。名前とクラスを書きます。",
+          "take": 1,
+          "tts_text": "そうします。名前とクラスを書きます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうします。名前とクラスを書きます。",
+          "synthesis_duration_seconds": 2.58,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.94,
+            "output_duration_seconds": 2.94,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.88,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人は、レポートを出す前に何をしますか。",
+          "take": 1,
+          "tts_text": "男の人は、レポートを出す前に何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人はレポートを出す前に何をしますか?",
+          "synthesis_duration_seconds": 3.52,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.88,
+            "output_duration_seconds": 3.88,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T21:23:17+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
