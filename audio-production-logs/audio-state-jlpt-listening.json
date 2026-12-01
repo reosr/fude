@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T10:43:10+00:00",
+  "updated_at": "2026-12-01T10:50:06+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -507,6 +507,222 @@
         }
       ],
       "generated_at": "2026-12-01T10:43:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n5/set1-q09.mp3": {
+      "fingerprint": "aa5b3916088bbdafe9b33448df3357021e778ef4d75d9ef79495f582db5bfbe9",
+      "output": "audio/jlpt-rebuild/n5/set1-q09.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_b",
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.73,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "妹さんは今週、何曜日にピアノを習いますか。",
+          "take": 1,
+          "tts_text": "妹さんは今週、何曜日にピアノを習いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "妹さんは今週、何曜日にピアノを習いますか?",
+          "synthesis_duration_seconds": 3.37,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.73,
+            "output_duration_seconds": 3.73,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.57,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "妹さんは何曜日にピアノを習いますか。",
+          "take": 1,
+          "tts_text": "妹さんは何曜日にピアノを習いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "妹さんは、何曜日にピアノを習いますか?",
+          "synthesis_duration_seconds": 3.34,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.57,
+            "output_duration_seconds": 3.57,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.12,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "いつも火曜日と木曜日です。",
+          "take": 1,
+          "tts_text": "いつも火曜日と木曜日です。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いつも火曜日と木曜日です",
+          "synthesis_duration_seconds": 1.76,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.12,
+            "output_duration_seconds": 2.12,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "今週の木曜日も行きますか。",
+          "take": 1,
+          "tts_text": "今週の木曜日も行きますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "今週の木曜日も行きますか",
+          "synthesis_duration_seconds": 1.55,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.91,
+            "output_duration_seconds": 1.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "いいえ。木曜日は学校のテストがあります。",
+          "take": 1,
+          "tts_text": "いいえ。木曜日は学校のテストがあります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いいえ、木曜日は学校のテストがあります。",
+          "synthesis_duration_seconds": 3.23,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.59,
+            "output_duration_seconds": 3.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.84,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "じゃ、今週はどうしますか。",
+          "take": 1,
+          "tts_text": "じゃ、今週はどうしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.966,
+          "verify_tail_ok": true,
+          "verify_heard_text": "じゃあ、今週はどうしますか?",
+          "synthesis_duration_seconds": 2.62,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.84,
+            "output_duration_seconds": 2.84,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.62,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "今週だけ、水曜日に行きます。",
+          "take": 1,
+          "tts_text": "今週だけ、水曜日に行きます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "今週だけ水曜日に行きます",
+          "synthesis_duration_seconds": 2.26,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.62,
+            "output_duration_seconds": 2.62,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.73,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "妹さんは今週、何曜日にピアノを習いますか。",
+          "take": 1,
+          "tts_text": "妹さんは今週、何曜日にピアノを習いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "妹さんは今週、何曜日にピアノを習いますか?",
+          "synthesis_duration_seconds": 3.37,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.73,
+            "output_duration_seconds": 3.73,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T10:50:06+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
