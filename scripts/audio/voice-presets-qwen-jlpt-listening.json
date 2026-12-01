@@ -4,20 +4,39 @@
   "voice_by_role": {
     "adult_female": [
       "adult_female_a",
+      "teen_female_b",
+      "elderly_female_a",
+      "child_female_c",
       "adult_female_b",
-      "adult_female_c"
+      "teen_female_a",
+      "elderly_female_c",
+      "child_female_a",
+      "adult_female_c",
+      "teen_female_c",
+      "elderly_female_b",
+      "child_female_b"
     ],
     "adult_male": [
       "adult_male_a",
+      "elderly_male_b",
+      "teen_male_c",
+      "child_male_a",
+      "adult_male_c",
+      "teen_male_a",
+      "elderly_male_a",
+      "child_male_c",
       "adult_male_b",
-      "adult_male_c"
+      "teen_male_b",
+      "elderly_male_c",
+      "child_male_b"
     ]
   },
   "rotation": {
-    "mode": "random_non_repeating",
+    "mode": "random_cycle",
     "scope": "conversation",
     "assignment_file": "audio-production-logs/voice-assignments-jlpt-listening.json",
-    "line_suffix_regex": "[-_]l\\d+$"
+    "line_suffix_regex": "[-_]l\\d+$",
+    "reuse_policy": "after_pool_exhausted"
   },
   "mp3_bitrate": "128k",
   "timeout_seconds": 600,
