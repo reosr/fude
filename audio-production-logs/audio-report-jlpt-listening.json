@@ -1,9 +1,15 @@
 {
-  "started_at": "2026-12-01T10:41:33+00:00",
-  "finished_at": "2026-12-01T10:43:10+00:00",
+  "started_at": "2026-12-01T10:45:28+00:00",
+  "finished_at": "2026-12-01T10:46:27+00:00",
   "interrupted": false,
   "requested_items": 1,
-  "completed_items": 1,
-  "failed_items": 0,
-  "failures": []
+  "completed_items": 0,
+  "failed_items": 1,
+  "failures": [
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set1-q09.mp3",
+      "output": "audio/jlpt-rebuild/n5/set1-q09.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    }
+  ]
 }
