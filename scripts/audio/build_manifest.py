@@ -25,6 +25,7 @@ ROLE_NAMES = {
     "adult_female", "adult_male",
     "elderly_female", "elderly_male",
     "child_female", "child_male",
+    "narrator",
 }
 DEFAULT_ROLE = "teen_female"
 IRODORI_ROLES = {
@@ -339,7 +340,9 @@ def add_jlpt_listening(builder: ManifestBuilder) -> None:
                         continue
                     speaker = str(line.get("speaker") or "").strip()
                     speaker_lower = speaker.lower()
-                    if speaker_lower in {"male", "man", "pria", "otoko"}:
+                    if speaker_lower in {"narrator", "narator", "narration"}:
+                        role = "narrator"
+                    elif speaker_lower in {"male", "man", "pria", "otoko"}:
                         role = "adult_male"
                     else:
                         role = "adult_female"
@@ -350,7 +353,10 @@ def add_jlpt_listening(builder: ManifestBuilder) -> None:
                         "text": spoken,
                         "speaker": speaker or None,
                         "voice_role": role,
-                        "voice_role_source": "jlpt-official-audio-script" if audio_script else "jlpt-legacy-dialogue",
+                        "voice_role_source": (
+                            "jlpt-narrator-fixed" if role == "narrator"
+                            else "jlpt-character-rotation"
+                        ) if audio_script else "jlpt-legacy-dialogue",
                         "pause_after_ms": int(line.get("pauseAfterMs", line.get("pause_after_ms", 500)) or 0),
                     })
 
