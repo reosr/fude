@@ -495,16 +495,16 @@ def load_or_create_voice_assignments(
     manifest: dict[str, Any], config: dict[str, Any], assignment_path: Path,
     default_role: str,
 ) -> dict[str, dict[str, str]]:
-    """Persist random non-repeating voice choices per conversation and role.
+    """Persist rotating voice choices per conversation and role.
 
-    Every manifest item belonging to the same conversation receives the same
-    voice for a given role. A role's choice cannot repeat in consecutive
-    conversation groups (groups are ordered by first appearance in the manifest).
+    Every item in one conversation receives the same voice for a given role.
+    A voice is not reused for that role until every voice in its configured pool
+    has been used once. Conversation groups are ordered by first appearance.
     """
     pools = validate_voice_config(config)
     rotation = config.get("rotation") or {}
-    if rotation.get("mode") != "random_non_repeating":
-        raise ValueError("Only rotation.mode='random_non_repeating' is supported")
+    if rotation.get("mode") not in ("random_non_repeating", "random_cycle"):
+        raise ValueError("rotation.mode must be 'random_non_repeating' or 'random_cycle'")
     if rotation.get("scope") != "conversation":
         raise ValueError("rotation.scope must be 'conversation'")
     line_suffix_regex = str(rotation.get("line_suffix_regex") or r"[-_]l\d+$")
@@ -550,6 +550,7 @@ def load_or_create_voice_assignments(
     rng = random.SystemRandom()
     group_assignments: dict[str, dict[str, str]] = {}
     last_by_role: dict[str, str] = {}
+    used_by_role: dict[str, set[str]] = {}
     reassigned = 0
 
     for group_key in group_order:
@@ -560,14 +561,25 @@ def load_or_create_voice_assignments(
         current: dict[str, str] = {}
         for role in roles_by_group[group_key]:
             options = pools[role]
+            used = used_by_role.setdefault(role, set())
+
+            # Start a fresh rotation only after every configured voice has had
+            # a turn. Avoid carrying the last voice straight into the new cycle.
+            if len(used) >= len(options):
+                used.clear()
+
             previous = last_by_role.get(role)
             selected = old_group.get(role)
-            if selected not in options or selected == previous:
-                candidates = [voice_id for voice_id in options if voice_id != previous]
+            if selected not in options or selected in used:
+                candidates = [voice_id for voice_id in options if voice_id not in used]
+                if len(candidates) > 1 and previous in candidates:
+                    candidates.remove(previous)
                 selected = rng.choice(candidates)
                 if role in old_group:
                     reassigned += 1
+
             current[role] = selected
+            used.add(selected)
             last_by_role[role] = selected
         group_assignments[group_key] = current
 
@@ -577,7 +589,7 @@ def load_or_create_voice_assignments(
 
     payload = {
         "schema_version": 2,
-        "mode": "random_non_repeating",
+        "mode": str(rotation.get("mode") or "random_non_repeating"),
         "scope": "conversation",
         "line_suffix_regex": line_suffix_regex,
         "updated_at": utc_now(),
@@ -593,8 +605,8 @@ def load_or_create_voice_assignments(
     )
     if reassigned:
         print(
-            f"NOTE: {reassigned} saved role assignment(s) were changed to restore "
-            "the no-immediate-repeat rule."
+            f"NOTE: {reassigned} saved role assignment(s) were changed to enforce "
+            "the no-reuse-until-pool-exhausted rotation."
         )
     return item_assignments
 
