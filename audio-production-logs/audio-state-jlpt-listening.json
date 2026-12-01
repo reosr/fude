@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:47:48+00:00",
+  "updated_at": "2026-12-01T19:48:51+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -3541,6 +3541,122 @@
         }
       ],
       "generated_at": "2026-12-01T19:47:48+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q28.mp3": {
+      "fingerprint": "57441ec80ec9ba4513dc2ac13d537b66153b3538fcfd2fdd6e569c75d163da48",
+      "output": "audio/jlpt-rebuild/n4/set1-q28.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_a"
+      },
+      "voice_ids": [
+        "elderly_male_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.05,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "部長にこの書類を渡しておいてくれませんか。",
+          "take": 1,
+          "tts_text": "部長にこの書類を渡しておいてくれませんか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "部長にこの書類を渡しておいてくれませんか",
+          "synthesis_duration_seconds": 2.69,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.05,
+            "output_duration_seconds": 3.05,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 4.8,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "一番。はい。午後お会いしたときに渡しておきます。",
+          "take": 1,
+          "tts_text": "一番。はい。午後お会いしたときに渡しておきます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.88,
+          "verify_tail_ok": true,
+          "verify_heard_text": "1番 はい ゴーゴーを愛したときに渡しておきます",
+          "synthesis_duration_seconds": 4.44,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.8,
+            "output_duration_seconds": 4.8,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.91,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "二番。部長は今、会議室にいますよ。",
+          "take": 1,
+          "tts_text": "二番。部長は今、会議室にいますよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 部長は今会議室にいますよ",
+          "synthesis_duration_seconds": 3.55,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.91,
+            "output_duration_seconds": 3.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.94,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "三番。この書類は昨日受け取りました。",
+          "take": 1,
+          "tts_text": "三番。この書類は昨日受け取りました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 この書類は昨日受け取りました",
+          "synthesis_duration_seconds": 3.58,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.94,
+            "output_duration_seconds": 3.94,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-12-01T19:48:51+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
