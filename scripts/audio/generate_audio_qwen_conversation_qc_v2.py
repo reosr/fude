@@ -1180,7 +1180,7 @@ def main() -> int:
         print(f"Existing audio protected from overwrite: {counts['skip_legacy']}")
         print(f"Voice assignment file: {assignment_path}")
         print(f"MP3 output root: {output_root}")
-        print("Voice rotation: random non-repeating per role, per conversation")
+        print("Voice rotation: character voices cycle without reuse until each pool is exhausted; narrator is fixed")
         print("Conversation grouping: matching output names with trailing -lNN/_lNN share one group")
         if categories:
             print("Categories: " + ", ".join(sorted(categories)))
