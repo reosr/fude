@@ -3,7 +3,7 @@
   "mode": "random_non_repeating",
   "scope": "conversation",
   "line_suffix_regex": "[-_]l\\d+$",
-  "updated_at": "2026-12-01T12:49:49+00:00",
+  "updated_at": "2026-12-01T13:18:47+00:00",
   "groups": {
     "audio/jlpt-rebuild/n4/set1-q01": {
       "adult_female": "adult_female_a",
@@ -82,12 +82,11 @@
       "adult_female": "adult_female_b"
     },
     "audio/jlpt-rebuild/n4/set1-q20": {
-      "adult_female": "adult_female_a",
-      "adult_male": "adult_male_b"
+      "adult_female": "adult_female_a"
     },
     "audio/jlpt-rebuild/n4/set1-q21": {
       "adult_female": "adult_female_b",
-      "adult_male": "adult_male_a"
+      "adult_male": "adult_male_b"
     },
     "audio/jlpt-rebuild/n4/set1-q22": {
       "adult_female": "adult_female_c",
@@ -605,12 +604,11 @@
       "adult_female": "adult_female_b"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q20.mp3": {
-      "adult_female": "adult_female_a",
-      "adult_male": "adult_male_b"
+      "adult_female": "adult_female_a"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q21.mp3": {
       "adult_female": "adult_female_b",
-      "adult_male": "adult_male_a"
+      "adult_male": "adult_male_b"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q22.mp3": {
       "adult_female": "adult_female_c",
