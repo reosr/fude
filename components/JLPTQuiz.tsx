@@ -38,16 +38,13 @@ interface Question {
   audioUrl?: string;
   dialogue?: { speaker: string; jp: string }[];
   itemType?: string;
-<<<<<<< HEAD
   mondai?: string;
   instruction?: string;
-=======
   listeningPart?: 1 | 2 | 3 | 4;
   responseMode?: "printed-options" | "illustration-audio-options" | "audio-only-options";
   spokenQuestion?: string;
   spokenOptions?: string[];
   illustration?: { id?: string; description: string; asset: string };
->>>>>>> origin/jlpt-listening-rebuild
 }
 
 type SectionId = "vocab" | "grammar" | "reading" | "listening";
