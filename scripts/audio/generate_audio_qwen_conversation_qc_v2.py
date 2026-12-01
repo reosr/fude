@@ -208,10 +208,16 @@ def build_verifier(model_name: str):
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
         # Normalize Japanese answer labels and Arabic-digit transcripts.
         number_labels = {
-            "??": "1?", "??": "2?", "??": "3?",
-            "??": "4?", "??": "5?", "??": "6?",
-            "??": "7?", "??": "8?", "??": "9?",
-            "??": "10?",
+            "\u4e00\u756a": "1\u756a",
+            "\u4e8c\u756a": "2\u756a",
+            "\u4e09\u756a": "3\u756a",
+            "\u56db\u756a": "4\u756a",
+            "\u4e94\u756a": "5\u756a",
+            "\u516d\u756a": "6\u756a",
+            "\u4e03\u756a": "7\u756a",
+            "\u516b\u756a": "8\u756a",
+            "\u4e5d\u756a": "9\u756a",
+            "\u5341\u756a": "10\u756a",
         }
         for japanese, digits in number_labels.items():
             text = text.replace(japanese, digits)
