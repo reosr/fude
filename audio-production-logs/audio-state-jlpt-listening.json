@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:29:06+00:00",
+  "updated_at": "2026-12-01T21:30:21+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -7715,6 +7715,174 @@
         }
       ],
       "generated_at": "2026-12-01T21:29:06+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q13.mp3": {
+      "fingerprint": "4ca01304b547ab451b7e6cb53ed139f52810ed77c25cf720038e5a7a5cb37f22",
+      "output": "audio/jlpt-rebuild/n4/set2-q13.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "adult_male_a",
+        "adult_female": "elderly_female_a"
+      },
+      "voice_ids": [
+        "adult_male_a",
+        "elderly_female_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.79,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "セールはいつまでですか。",
+          "take": 1,
+          "tts_text": "セールはいつまでですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "セールはいつまでですか?",
+          "synthesis_duration_seconds": 1.43,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 1.79,
+            "output_duration_seconds": 1.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.5,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "この店のセールは土曜日までですか。",
+          "take": 1,
+          "tts_text": "この店のセールは土曜日までですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "この店のセールは土曜日までですか?",
+          "synthesis_duration_seconds": 2.14,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.5,
+            "output_duration_seconds": 2.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.53,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "いいえ、金曜日までです。土曜日からは普通の値段に戻ります。",
+          "take": 1,
+          "tts_text": "いいえ、金曜日までです。土曜日からは普通の値段に戻ります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いいえ、金曜日までです。土曜日からは普通の値段に戻ります。",
+          "synthesis_duration_seconds": 5.17,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.53,
+            "output_duration_seconds": 5.53,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.07,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "では、安く買うなら金曜日に行かなければなりませんね。",
+          "take": 1,
+          "tts_text": "では、安く買うなら金曜日に行かなければなりませんね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "では、安く買うなら金曜日に行かなければなりませんね",
+          "synthesis_duration_seconds": 3.71,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.07,
+            "output_duration_seconds": 4.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.53,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "そうですね。木曜日でも、もちろん大丈夫ですよ。",
+          "take": 1,
+          "tts_text": "そうですね。木曜日でも、もちろん大丈夫ですよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうですね 木曜日でももちろん大丈夫ですよ",
+          "synthesis_duration_seconds": 4.17,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.53,
+            "output_duration_seconds": 4.53,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.79,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "セールはいつまでですか。",
+          "take": 1,
+          "tts_text": "セールはいつまでですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "セールはいつまでですか?",
+          "synthesis_duration_seconds": 1.43,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 1.79,
+            "output_duration_seconds": 1.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T21:30:21+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
