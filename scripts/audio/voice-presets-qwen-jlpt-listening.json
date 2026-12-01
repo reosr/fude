@@ -29,6 +29,9 @@
       "teen_male_b",
       "elderly_male_c",
       "child_male_b"
+    ],
+    "narrator": [
+      "fude_default_female"
     ]
   },
   "rotation": {
