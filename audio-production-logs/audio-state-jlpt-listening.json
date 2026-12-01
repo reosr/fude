@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:38:18+00:00",
+  "updated_at": "2026-12-01T19:42:46+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -2961,6 +2961,122 @@
         }
       ],
       "generated_at": "2026-12-01T19:38:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q22.mp3": {
+      "fingerprint": "8b6e83d81c38f186a621c5ba93b36bb0033fcecf829562456998cf58335cf5af",
+      "output": "audio/jlpt-rebuild/n4/set1-q22.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "teen_male_a"
+      },
+      "voice_ids": [
+        "fude_default_female",
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.23,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "明日の会議は、何時からでしたか。",
+          "take": 1,
+          "tts_text": "明日の会議は、何時からでしたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "明日の会議は何時からでしたか?",
+          "synthesis_duration_seconds": 2.87,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 3.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.87,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "一番。午後二時からですよ。",
+          "take": 1,
+          "tts_text": "一番。午後二時からですよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番午後2時からですよ",
+          "synthesis_duration_seconds": 2.51,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.87,
+            "output_duration_seconds": 2.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.71,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "二番。会議室は三階に変わりました。",
+          "take": 1,
+          "tts_text": "二番。会議室は三階に変わりました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 会議室は3階に変わりました",
+          "synthesis_duration_seconds": 3.35,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.01,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "三番。参加者は十人ぐらいです。",
+          "take": 1,
+          "tts_text": "三番。参加者は十人ぐらいです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 参加者は10人ぐらいです",
+          "synthesis_duration_seconds": 2.65,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.01,
+            "output_duration_seconds": 3.01,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-12-01T19:42:46+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
