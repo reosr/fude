@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:09:19+00:00",
+  "updated_at": "2026-12-01T20:14:42+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -3875,6 +3875,224 @@
         }
       ],
       "generated_at": "2026-12-01T20:09:19+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q08.mp3": {
+      "fingerprint": "0fe9f3845c6670c581d2bf036fdf13ab48cac794b7672f7708cf83b6e9ae2206",
+      "output": "audio/jlpt-rebuild/n4/set1-q08.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "child_female_a",
+        "adult_male": "elderly_male_b"
+      },
+      "voice_ids": [
+        "child_female_a",
+        "elderly_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 11.61,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "旅行に出かける男の人と女の人が、駅に着いたあとの予定を話しています。二人は、駅に着いたあと、まず何をすることにしましたか。",
+          "take": 1,
+          "tts_text": "旅行に出かける男の人と女の人が、駅に着いたあとの予定を話しています。二人は、駅に着いたあと、まず何をすることにしましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.943,
+          "verify_tail_ok": true,
+          "verify_heard_text": "旅行に出かける男の人と女の人が 駅に着いた後の予定を話しています2人は 駅に着いた後まず何をすることにしましたか",
+          "synthesis_duration_seconds": 11.25,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 11.61,
+            "output_duration_seconds": 11.61,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 6.05,
+          "sample_rate": 24000,
+          "voice_id": "child_female_a",
+          "http_status": 200,
+          "input_text": "駅に着いたら、先にホテルへ行きたいな。荷物が重いから。",
+          "take": 1,
+          "tts_text": "駅に着いたら、先にホテルへ行きたいな。荷物が重いから。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "駅に着いたら先にホテルへ行きたいな 荷物が重いから",
+          "synthesis_duration_seconds": 5.69,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.05,
+            "output_duration_seconds": 6.05,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.23,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "でも、チェックインは三時からだよ。僕たちは十一時半に着く予定だけど。",
+          "take": 1,
+          "tts_text": "でも、チェックインは三時からだよ。僕たちは十一時半に着く予定だけど。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "でも、チェックインは3時からだよ。僕たちは11時半に着く予定だけど。",
+          "synthesis_duration_seconds": 4.87,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 5.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.27,
+          "sample_rate": 24000,
+          "voice_id": "child_female_a",
+          "http_status": 200,
+          "input_text": "部屋に入れなくても、荷物だけ預かってもらえるかな。",
+          "take": 1,
+          "tts_text": "部屋に入れなくても、荷物だけ預かってもらえるかな。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "部屋に入れなくても 荷物だけ預かってもらえるかな",
+          "synthesis_duration_seconds": 3.91,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.27,
+            "output_duration_seconds": 4.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 6.18,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "フロントに聞いてみよう。昼ごはんの予約は十二時だから、先に行っても大丈夫だと思うよ。",
+          "take": 1,
+          "tts_text": "フロントに聞いてみよう。昼ごはんの予約は十二時だから、先に行っても大丈夫だと思うよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "フロントに聞いてみよう 昼ごはんの予約は12時だから先に行っても大丈夫だと思うよ",
+          "synthesis_duration_seconds": 5.82,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 6.18,
+            "output_duration_seconds": 6.18,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.14,
+          "sample_rate": 24000,
+          "voice_id": "child_female_a",
+          "http_status": 200,
+          "input_text": "そうだね。じゃあ、駅に着いたらまずホテルへ行こう。",
+          "take": 1,
+          "tts_text": "そうだね。じゃあ、駅に着いたらまずホテルへ行こう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうだね、じゃあ駅に着いたらまずホテルへ行こう",
+          "synthesis_duration_seconds": 3.78,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.14,
+            "output_duration_seconds": 4.14,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.36,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "うん。荷物を預けてから店へ行こう。",
+          "take": 1,
+          "tts_text": "うん。荷物を預けてから店へ行こう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、荷物を預けてから店へ行こう",
+          "synthesis_duration_seconds": 3.0,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.36,
+            "output_duration_seconds": 3.36,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.12,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "二人は、駅に着いたあと、まず何をすることにしましたか。",
+          "take": 1,
+          "tts_text": "二人は、駅に着いたあと、まず何をすることにしましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.926,
+          "verify_tail_ok": true,
+          "verify_heard_text": "二人は駅に着いた後、まず何をすることにしましたか?",
+          "synthesis_duration_seconds": 4.92,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.12,
+            "output_duration_seconds": 5.12,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T20:14:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
