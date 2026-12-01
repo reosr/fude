@@ -205,6 +205,83 @@ def build_verifier(model_name: str):
     def to_hira(text: str) -> str:
         # Remove punctuation/spacing, transliterate kanji/katakana, then normalize
         # katakana to hiragana so ASR and source can be compared phonetically.
+        # Normalize full-width Arabic digits.
+        text = "".join(
+            chr(ord(ch) - 0xFEE0)
+            if 0xFF10 <= ord(ch) <= 0xFF19 else ch
+            for ch in text
+        )
+
+        # Convert Arabic numerals to Japanese numeral kanji before
+        # phonetic comparison: 3?15? -> ?????, 10? -> ??.
+        digit_kanji = "\u96f6\u4e00\u4e8c\u4e09\u56db\u4e94\u516d\u4e03\u516b\u4e5d"
+        large_units = (
+            "", "\u4e07", "\u5104", "\u5146", "\u4eac"
+        )
+
+        def under_10000(value: int) -> str:
+            result = []
+            for base, unit in (
+                (1000, "\u5343"),
+                (100, "\u767e"),
+                (10, "\u5341"),
+                (1, ""),
+            ):
+                digit, value = divmod(value, base)
+                if not digit:
+                    continue
+                if base == 1 or digit != 1:
+                    result.append(digit_kanji[digit])
+                if unit:
+                    result.append(unit)
+            return "".join(result)
+
+        def number_to_kanji(token: str) -> str:
+            # Keep leading-zero codes as individual spoken digits.
+            if len(token) > 1 and token.startswith("0"):
+                return "".join(digit_kanji[int(ch)] for ch in token)
+
+            value = int(token)
+            if value == 0:
+                return digit_kanji[0]
+
+            if value >= 10000 ** len(large_units):
+                return token
+
+            result = []
+            for index in range(len(large_units) - 1, -1, -1):
+                group = (value // (10000 ** index)) % 10000
+                if not group:
+                    continue
+
+                if index > 0 and group == 1:
+                    group_text = digit_kanji[1]
+                else:
+                    group_text = under_10000(group)
+
+                result.append(group_text + large_units[index])
+
+            return "".join(result)
+
+        # Handle decimal notation before integer notation.
+        def normalize_decimal(match):
+            whole = number_to_kanji(match.group(1))
+            fraction = "".join(
+                digit_kanji[int(ch)] for ch in match.group(2)
+            )
+            return whole + "\u70b9" + fraction
+
+        text = re.sub(
+            r"(?<![A-Za-z0-9])([0-9]+)\.([0-9]+)(?![A-Za-z0-9])",
+            normalize_decimal,
+            text,
+        )
+
+        text = re.sub(
+            r"(?<![A-Za-z0-9])[0-9]+(?![A-Za-z0-9])",
+            lambda match: number_to_kanji(match.group(0)),
+            text,
+        )
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
         # Normalize Japanese answer labels and Arabic-digit transcripts.
         number_labels = {
