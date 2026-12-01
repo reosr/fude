@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:23:17+00:00",
+  "updated_at": "2026-12-01T21:25:04+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -6968,6 +6968,199 @@
         }
       ],
       "generated_at": "2026-12-01T21:23:17+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q09.mp3": {
+      "fingerprint": "1c7693cac7b74f120cc67ee6683d9c95e117b3308780ca988a97a9ab7a7d59c1",
+      "output": "audio/jlpt-rebuild/n4/set2-q09.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "child_female_b",
+        "adult_male": "child_male_c"
+      },
+      "voice_ids": [
+        "child_female_b",
+        "child_male_c",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 10.97,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題二です。まず、質問を聞いてください。話を聞いて、質問の答えとして最もよいものを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題二です。まず、質問を聞いてください。話を聞いて、質問の答えとして最もよいものを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題2ですまず、質問を聞いてください話を聞いて、質問の答えとして、最も良いものを一つ選んでください",
+          "synthesis_duration_seconds": 10.61,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 10.97,
+            "output_duration_seconds": 10.97,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.32,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "次のバスは何時に出ますか。",
+          "take": 1,
+          "tts_text": "次のバスは何時に出ますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "次のバスは何時に出ますか?",
+          "synthesis_duration_seconds": 1.96,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.32,
+            "output_duration_seconds": 2.32,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.14,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "予定では九時ですが、今日は道路が混んでいて、十分遅れるそうです。",
+          "take": 1,
+          "tts_text": "予定では九時ですが、今日は道路が混んでいて、十分遅れるそうです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "予定では9時ですが、今日は道路が混んでいて、十分遅れるそうです。",
+          "synthesis_duration_seconds": 4.78,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.14,
+            "output_duration_seconds": 5.14,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.13,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "では、九時に来ても間に合いませんね。",
+          "take": 1,
+          "tts_text": "では、九時に来ても間に合いませんね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "では、9時に来ても間に合いませんね",
+          "synthesis_duration_seconds": 2.77,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.13,
+            "output_duration_seconds": 3.13,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.15,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "はい。今日のバスは九時十分に出ます。",
+          "take": 1,
+          "tts_text": "はい。今日のバスは九時十分に出ます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "はい、今日のバスは9時10分に出ます。",
+          "synthesis_duration_seconds": 2.79,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 3.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.17,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "わかりました。少し早く行って待ちます。",
+          "take": 1,
+          "tts_text": "わかりました。少し早く行って待ちます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "わかりました 少し早く行って待ちます",
+          "synthesis_duration_seconds": 2.81,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.17,
+            "output_duration_seconds": 3.17,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.96,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "バスは何時に出ますか。",
+          "take": 1,
+          "tts_text": "バスは何時に出ますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "バスは何時に出ますか?",
+          "synthesis_duration_seconds": 1.6,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.96,
+            "output_duration_seconds": 1.96,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T21:25:04+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
