@@ -720,7 +720,7 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
         if stats is None:
             reason = "silent audio"
         elif stats["speech_seconds"] > (
-            expected * 1.8 + 0.5 if is_long else expected * MAX_RATIO + 0.15
+            expected * 1.8 + 0.5 if is_long else expected * float(quality.get("max_ratio", MAX_RATIO)) + 0.15
         ):
             reason = "too long (repeat/ramble?)"
         elif stats["speech_seconds"] < expected * float(quality.get("min_ratio", MIN_RATIO)):
@@ -985,6 +985,8 @@ def parse_args() -> argparse.Namespace:
                         help="Minimum observed/expected speech duration ratio")
     parser.add_argument("--max-internal-gap", type=float, default=MAX_INTERNAL_GAP,
                         help="Maximum permitted internal silence in seconds before punctuation allowances")
+    parser.add_argument("--max-duration-ratio", type=float, default=MAX_RATIO,
+                        help="Maximum observed/expected duration ratio for short items")
     parser.add_argument("--whisper-model", default="medium")
     parser.add_argument("--ffmpeg", default="ffmpeg", help="FFmpeg executable name or full path")
     return parser.parse_args()
@@ -1034,6 +1036,8 @@ def main() -> int:
             raise ValueError("--min-duration-ratio must be greater than 0 and at most 1")
         if not 0.0 < args.max_internal_gap <= 3.0:
             raise ValueError("--max-internal-gap must be greater than 0 and at most 3 seconds")
+        if not 0.5 <= args.max_duration_ratio <= 4.0:
+            raise ValueError("--max-duration-ratio must be between 0.5 and 4.0")
         verifier = build_verifier(args.whisper_model) if (args.verify and args.execute) else None
         config["_quality"] = {
             "takes": args.takes,
@@ -1042,6 +1046,7 @@ def main() -> int:
             "threshold": args.verify_threshold,
             "min_ratio": args.min_duration_ratio,
             "max_internal_gap": args.max_internal_gap,
+            "max_ratio": args.max_duration_ratio,
             "verify": args.verify,
             "verifier": verifier,
         }
