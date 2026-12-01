@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:26:02+00:00",
+  "updated_at": "2026-12-01T18:28:18+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -1342,6 +1342,222 @@
         }
       ],
       "generated_at": "2026-12-01T18:02:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q04.mp3": {
+      "fingerprint": "4e9d2a84c7fa0e3aa44cdf30a558e1f2a5a773cb236a3638501910f6122bf495",
+      "output": "audio/jlpt-rebuild/n4/set1-q04.mp3",
+      "voice_by_role": {
+        "adult_female": "adult_female_c",
+        "adult_male": "child_male_a"
+      },
+      "voice_ids": [
+        "adult_female_c",
+        "child_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 10.26,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "会社で、男の人と女の人が会議の資料について話しています。男の人は、会議の前にまず何をしなければなりませんか。",
+          "take": 1,
+          "tts_text": "会社で、男の人と女の人が会議の資料について話しています。男の人は、会議の前にまず何をしなければなりませんか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "会社で男の人と女の人が会議の資料について話しています男の人は会議の前にまず何をしなければなりませんか",
+          "synthesis_duration_seconds": 9.9,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 10.26,
+            "output_duration_seconds": 10.26,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.62,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "会議の資料は、もう印刷しても大丈夫ですか。",
+          "take": 1,
+          "tts_text": "会議の資料は、もう印刷しても大丈夫ですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "会議の資料はもう印刷しても大丈夫ですか",
+          "synthesis_duration_seconds": 3.26,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.62,
+            "output_duration_seconds": 3.62,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 6.81,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "まだです。売上の数字が先月のままなので、新しい数字に直さなければなりません。",
+          "take": 1,
+          "tts_text": "まだです。売上の数字が先月のままなので、新しい数字に直さなければなりません。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "まだです 売り上げの数字が先月のままなので新しい数字に直さなければなりません",
+          "synthesis_duration_seconds": 6.45,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 6.81,
+            "output_duration_seconds": 6.81,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.15,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "数字を直したら、部長にも見てもらいますか。",
+          "take": 1,
+          "tts_text": "数字を直したら、部長にも見てもらいますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.957,
+          "verify_tail_ok": true,
+          "verify_heard_text": "数字を直したら部長にも見てもらえますか",
+          "synthesis_duration_seconds": 2.79,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 3.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.43,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "はい。メールで送って、確認してもらいます。",
+          "take": 1,
+          "tts_text": "はい。メールで送って、確認してもらいます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "はい、メールで送って確認してもらいます",
+          "synthesis_duration_seconds": 3.07,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.43,
+            "output_duration_seconds": 3.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.95,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "では、返事が来てから印刷しましょう。",
+          "take": 1,
+          "tts_text": "では、返事が来てから印刷しましょう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "では、返事が来てから印刷しましょう。",
+          "synthesis_duration_seconds": 2.59,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.95,
+            "output_duration_seconds": 2.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.28,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "分かりました。まず数字を直します。",
+          "take": 1,
+          "tts_text": "分かりました。まず数字を直します。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "分かりました まず数字を直します",
+          "synthesis_duration_seconds": 2.92,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.28,
+            "output_duration_seconds": 3.28,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.0,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "男の人は、会議の前にまず何をしなければなりませんか。",
+          "take": 1,
+          "tts_text": "男の人は、会議の前にまず何をしなければなりませんか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人は会議の前にまず何をしなければなりませんか",
+          "synthesis_duration_seconds": 3.64,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.0,
+            "output_duration_seconds": 4.0,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T18:28:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
