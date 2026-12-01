@@ -3,7 +3,7 @@
   "mode": "random_cycle",
   "scope": "conversation",
   "line_suffix_regex": "[-_]l\\d+$",
-  "updated_at": "2026-12-01T18:49:51+00:00",
+  "updated_at": "2026-12-01T18:56:29+00:00",
   "groups": {
     "audio/jlpt-rebuild/n4/set1-q01": {
       "narrator": "fude_default_female",
