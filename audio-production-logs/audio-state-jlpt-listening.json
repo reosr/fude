@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:21:52+00:00",
+  "updated_at": "2026-12-01T19:29:02+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -2293,6 +2293,249 @@
         }
       ],
       "generated_at": "2026-12-01T19:21:52+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q13.mp3": {
+      "fingerprint": "b3b3ecc3cb8815722ef685cbe3845d10c828c1a4e43de9d7be8636ea0d4528ba",
+      "output": "audio/jlpt-rebuild/n4/set1-q13.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "adult_female_a",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_female_a",
+        "adult_male_c",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 9.3,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "旅行から帰った男の人に、女の人が話を聞いています。男の人は、旅行中、毎朝何をしていましたか。",
+          "take": 1,
+          "tts_text": "旅行から帰った男の人に、女の人が話を聞いています。男の人は、旅行中、毎朝何をしていましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "旅行 から 帰っ た 男 の 人 に 女 の 人 が 話 を 聞い て い ます男 の 人 は 旅行 中 毎 朝 何 を し て い まし た か",
+          "synthesis_duration_seconds": 8.94,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 9.3,
+            "output_duration_seconds": 9.3,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.4,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "旅行はどうでしたか。山にも登りましたか。",
+          "take": 1,
+          "tts_text": "旅行はどうでしたか。山にも登りましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "旅行はどうでしたか山にも登りましたか",
+          "synthesis_duration_seconds": 3.04,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.4,
+            "output_duration_seconds": 3.4,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.64,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "二日目の午後は雨になって、山には行けなかったんです。",
+          "take": 1,
+          "tts_text": "二日目の午後は雨になって、山には行けなかったんです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2日目の午後は雨になって山には行けなかったんです",
+          "synthesis_duration_seconds": 3.28,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.64,
+            "output_duration_seconds": 3.64,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.34,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "そうですか。残念でしたね。ほかには何をしましたか。",
+          "take": 1,
+          "tts_text": "そうですか。残念でしたね。ほかには何をしましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうですか 残念でしたね他には何をしましたか",
+          "synthesis_duration_seconds": 5.01,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.34,
+            "output_duration_seconds": 5.34,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.9,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "ホテルの近くに海があったので、毎朝泳ぎました。",
+          "take": 1,
+          "tts_text": "ホテルの近くに海があったので、毎朝泳ぎました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ホテルの近くに海があったので 毎朝泳ぎました",
+          "synthesis_duration_seconds": 3.54,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.9,
+            "output_duration_seconds": 3.9,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.93,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "町へ買い物に行ったのは、帰る日の午後だけです。",
+          "take": 1,
+          "tts_text": "町へ買い物に行ったのは、帰る日の午後だけです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "街へ買い物に行ったのは、帰る日の午後だけです。",
+          "synthesis_duration_seconds": 2.57,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.93,
+            "output_duration_seconds": 2.93,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.33,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "毎朝、海へ行ったんですね。",
+          "take": 1,
+          "tts_text": "毎朝、海へ行ったんですね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "毎朝、海へ行ったんですね",
+          "synthesis_duration_seconds": 2.05,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.33,
+            "output_duration_seconds": 2.33,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.29,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "はい。朝はいつも天気がよかったんですよ。",
+          "take": 1,
+          "tts_text": "はい。朝はいつも天気がよかったんですよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "はい、朝はいつも天気が良かったんですよ",
+          "synthesis_duration_seconds": 2.93,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.29,
+            "output_duration_seconds": 3.29,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.15,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人は、旅行中、毎朝何をしていましたか。",
+          "take": 1,
+          "tts_text": "男の人は、旅行中、毎朝何をしていましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人は、旅行中、毎朝何をしていましたか?",
+          "synthesis_duration_seconds": 3.79,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 4.15,
+            "output_duration_seconds": 4.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T19:29:02+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
