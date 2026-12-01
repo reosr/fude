@@ -75,10 +75,17 @@
           "pause_after_ms": 520
         },
         {
-          "text": "本は昨日返したよ。今朝、先生から資料を借りたから、今日返す約束をしたんだ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
+          "text": "本は昨日返したよ。",
+          "pause_after_ms": 450
+        },
+        {
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "text": "今朝、先生から資料を借りたから、今日返す約束をしたんだ。",
           "pause_after_ms": 520
         },
         {
