@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:17:09+00:00",
+  "updated_at": "2026-12-01T21:18:26+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -6203,6 +6203,149 @@
         }
       ],
       "generated_at": "2026-12-01T21:17:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q04.mp3": {
+      "fingerprint": "23a5d3296ef2a060a8e70c4057bd6193e52df8ea5db7fefffbcf76f4880a988a",
+      "output": "audio/jlpt-rebuild/n4/set2-q04.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_a",
+        "adult_female": "child_female_c"
+      },
+      "voice_ids": [
+        "child_female_c",
+        "elderly_male_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.22,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "雨が強い場合、二人はどうしますか。",
+          "take": 1,
+          "tts_text": "雨が強い場合、二人はどうしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "雨が強い場合2人はどうしますか",
+          "synthesis_duration_seconds": 2.86,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.22,
+            "output_duration_seconds": 3.22,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.57,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "土曜日の旅行ですが、雨ならどうしますか。",
+          "take": 1,
+          "tts_text": "土曜日の旅行ですが、雨ならどうしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "土曜日の旅行ですが、雨ならどうしますか?",
+          "synthesis_duration_seconds": 3.21,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.57,
+            "output_duration_seconds": 3.57,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.3,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "雨が強ければ中止します。でも、小雨なら予定どおり出かけます。",
+          "take": 1,
+          "tts_text": "雨が強ければ中止します。でも、小雨なら予定どおり出かけます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "雨が強ければ中止しますでも、小雨なら予定通り出かけます",
+          "synthesis_duration_seconds": 4.94,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.3,
+            "output_duration_seconds": 5.3,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.75,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "わかりました。朝、天気を確認しましょう。",
+          "take": 1,
+          "tts_text": "わかりました。朝、天気を確認しましょう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "分かりました 朝天気を確認しましょう",
+          "synthesis_duration_seconds": 3.39,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.75,
+            "output_duration_seconds": 3.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.22,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "雨が強い場合、二人はどうしますか。",
+          "take": 1,
+          "tts_text": "雨が強い場合、二人はどうしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "雨が強い場合2人はどうしますか",
+          "synthesis_duration_seconds": 2.86,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.22,
+            "output_duration_seconds": 3.22,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T21:18:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
