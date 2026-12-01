@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:48:51+00:00",
+  "updated_at": "2026-12-01T20:09:19+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -3657,6 +3657,224 @@
         }
       ],
       "generated_at": "2026-12-01T19:48:51+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q02.mp3": {
+      "fingerprint": "d9324e9a2a104494ed1156cc719c9476596b5998d052ccd86f51daf9b6b77b12",
+      "output": "audio/jlpt-rebuild/n4/set1-q02.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "adult_female_b",
+        "adult_male": "adult_male_c"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_c",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 10.19,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "旅行に行く男の人と女の人が、持って行く物について話しています。男の人は、旅行に何を持って行くことにしましたか。",
+          "take": 1,
+          "tts_text": "旅行に行く男の人と女の人が、持って行く物について話しています。男の人は、旅行に何を持って行くことにしましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "旅行 に 行く 男 の 人 と 女 の 人 が 持っ て 行く もの に つい て 話し て い ます男 の 人 は 旅行 に 何 を 持っ て 行く こと に し まし た か",
+          "synthesis_duration_seconds": 9.83,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 10.19,
+            "output_duration_seconds": 10.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 1.93,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "旅行の荷物はもう決めた？",
+          "take": 1,
+          "tts_text": "旅行の荷物はもう決めた？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "旅行の荷物はもう決めた?",
+          "synthesis_duration_seconds": 1.57,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.93,
+            "output_duration_seconds": 1.93,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.69,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "タオルも、持って行ったほうがいいかな？",
+          "take": 1,
+          "tts_text": "タオルも、持って行ったほうがいいかな？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "タオルも持っていった方がいいかな",
+          "synthesis_duration_seconds": 2.33,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.69,
+            "output_duration_seconds": 2.69,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.02,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "旅館にあるから、持って行かなくてもいいよ。歯ブラシも用意してくれるって。",
+          "take": 1,
+          "tts_text": "旅館にあるから、持って行かなくてもいいよ。歯ブラシも用意してくれるって。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "旅館にあるから持っていかなくてもいいよ 歯ブラシも用意してくれるって",
+          "synthesis_duration_seconds": 4.66,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.02,
+            "output_duration_seconds": 5.02,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.24,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "そうか。じゃあ、着替えだけでいいね。",
+          "take": 1,
+          "tts_text": "そうか。じゃあ、着替えだけでいいね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうか じゃあ 着替えだけでいいね",
+          "synthesis_duration_seconds": 2.88,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.24,
+            "output_duration_seconds": 3.24,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.93,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "日曜日は雨が降るみたいだから、傘もあったほうがいいよ。",
+          "take": 1,
+          "tts_text": "日曜日は雨が降るみたいだから、傘もあったほうがいいよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "日曜日は雨が降るみたいだから 傘もあった方がいいよ",
+          "synthesis_duration_seconds": 3.57,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.93,
+            "output_duration_seconds": 3.93,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.81,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "それなら、小さい折りたたみ傘を持って行くよ。",
+          "take": 1,
+          "tts_text": "それなら、小さい折りたたみ傘を持って行くよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それなら、小さい折畳、傘を持っていくよ",
+          "synthesis_duration_seconds": 3.45,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.81,
+            "output_duration_seconds": 3.81,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.0,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人は、旅行に何を持って行くことにしましたか。",
+          "take": 1,
+          "tts_text": "男の人は、旅行に何を持って行くことにしましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人は、旅行に何を持っていくことにしましたか?",
+          "synthesis_duration_seconds": 3.64,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 4.0,
+            "output_duration_seconds": 4.0,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T20:09:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
