@@ -2797,7 +2797,7 @@
               "question": "プールへ<ruby>行<rt>い</rt></ruby>くとき、<ruby>何<rt>なに</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>きますか。",
               "options": [
                 "<ruby>本<rt>ほん</rt></ruby>",
-                "<ruby>タオル<rt>たおる</rt></ruby>",
+                "タオル",
                 "<ruby>傘<rt>かさ</rt></ruby>",
                 "<ruby>弁<rt>べん</rt></ruby><ruby>当<rt>とう</rt></ruby>"
               ],
