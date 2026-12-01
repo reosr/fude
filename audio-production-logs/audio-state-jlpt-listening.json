@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:19:30+00:00",
+  "updated_at": "2026-12-01T21:20:35+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -6489,6 +6489,149 @@
         }
       ],
       "generated_at": "2026-12-01T21:19:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q06.mp3": {
+      "fingerprint": "3f5f8c8044ca82a138772fd32d13ee8de872cd6113160db5855536a2c0867b10",
+      "output": "audio/jlpt-rebuild/n4/set2-q06.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "child_male_b",
+        "adult_female": "child_female_a"
+      },
+      "voice_ids": [
+        "child_female_a",
+        "child_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.58,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "二人は何時に駅に集まりますか。",
+          "take": 1,
+          "tts_text": "二人は何時に駅に集まりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "二人は何時に駅に集まりますか?",
+          "synthesis_duration_seconds": 2.38,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.58,
+            "output_duration_seconds": 2.58,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 4.5,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "明日の旅行ですが、駅に何時に集まりますか。",
+          "take": 1,
+          "tts_text": "明日の旅行ですが、駅に何時に集まりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "明日の旅行ですが、駅に何時に集まりますか?",
+          "synthesis_duration_seconds": 4.14,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.5,
+            "output_duration_seconds": 4.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.9,
+          "sample_rate": 24000,
+          "voice_id": "child_female_a",
+          "http_status": 200,
+          "input_text": "電車は九時に出ますから、八時半に来てください。",
+          "take": 1,
+          "tts_text": "電車は九時に出ますから、八時半に来てください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "電車は9時に出ますから8時半に来てください",
+          "synthesis_duration_seconds": 3.54,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.9,
+            "output_duration_seconds": 3.9,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.47,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "わかりました。切符は先に買っておきます。",
+          "take": 1,
+          "tts_text": "わかりました。切符は先に買っておきます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "分かりました 切符は先に買っておきます",
+          "synthesis_duration_seconds": 3.11,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 3.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.58,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "二人は何時に駅に集まりますか。",
+          "take": 1,
+          "tts_text": "二人は何時に駅に集まりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "二人は何時に駅に集まりますか?",
+          "synthesis_duration_seconds": 2.38,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.58,
+            "output_duration_seconds": 2.58,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T21:20:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
