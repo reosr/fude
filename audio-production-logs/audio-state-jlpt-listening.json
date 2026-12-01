@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:46:04+00:00",
+  "updated_at": "2026-12-01T19:47:48+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -3425,6 +3425,122 @@
         }
       ],
       "generated_at": "2026-12-01T19:46:04+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q27.mp3": {
+      "fingerprint": "55717c178fa4d9e8b9bf4cd944072fc1984db6c547732f46ab2093f86a4d1921",
+      "output": "audio/jlpt-rebuild/n4/set1-q27.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "elderly_female_b"
+      },
+      "voice_ids": [
+        "elderly_female_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.34,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "すみません。この「駅」という漢字は、何と読みますか。",
+          "take": 1,
+          "tts_text": "すみません。この「駅」という漢字は、何と読みますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "すみません、この駅という漢字は何と読みますか?",
+          "synthesis_duration_seconds": 4.03,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 4.34,
+            "output_duration_seconds": 4.34,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.7,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "一番。駅の近くにあります。",
+          "take": 1,
+          "tts_text": "一番。駅の近くにあります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "1番 駅の近くにあります",
+          "synthesis_duration_seconds": 2.34,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.7,
+            "output_duration_seconds": 2.7,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.99,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "二番。「駅」は「えき」と読みます。",
+          "take": 1,
+          "tts_text": "二番。「駅」は「えき」と読みます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 駅は駅と読みます",
+          "synthesis_duration_seconds": 2.63,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.28,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "三番。駅まで歩いて行きました。",
+          "take": 1,
+          "tts_text": "三番。駅まで歩いて行きました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 駅まで歩いていきました",
+          "synthesis_duration_seconds": 2.92,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.28,
+            "output_duration_seconds": 3.28,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T19:47:48+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
