@@ -306,6 +306,17 @@ def build_verifier(model_name: str):
             "9\u756a": "\u304d\u3085\u3046\u3070\u3093",
             "\u5341\u756a": "\u3058\u3085\u3046\u3070\u3093",
             "10\u756a": "\u3058\u3085\u3046\u3070\u3093",
+            # Whisper may transcribe spoken answer labels as circled numerals.
+            "\u2460": "\u3044\u3061\u3070\u3093",
+            "\u2461": "\u306b\u3070\u3093",
+            "\u2462": "\u3055\u3093\u3070\u3093",
+            "\u2463": "\u3088\u3093\u3070\u3093",
+            "\u2464": "\u3054\u3070\u3093",
+            "\u2465": "\u308d\u304f\u3070\u3093",
+            "\u2466": "\u306a\u306a\u3070\u3093",
+            "\u2467": "\u306f\u3061\u3070\u3093",
+            "\u2468": "\u304d\u3085\u3046\u3070\u3093",
+            "\u2469": "\u3058\u3085\u3046\u3070\u3093",
         }
         for japanese, kana in number_labels.items():
             text = text.replace(japanese, kana)
