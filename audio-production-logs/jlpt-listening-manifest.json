@@ -21165,7 +21165,21 @@
       "text": null,
       "segments": [
         {
-          "text": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "text": "問題一です。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 450
+        },
+        {
+          "text": "まず、質問を聞いてください。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 450
+        },
+        {
+          "text": "それから話を聞いて、答えを一つ選んでください。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",

@@ -1045,7 +1045,17 @@
               "audioScript": [
                 {
                   "speaker": "female",
-                  "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+                  "jp": "問題一です。",
+                  "pauseAfterMs": 450
+                },
+                {
+                  "speaker": "female",
+                  "jp": "まず、質問を聞いてください。",
+                  "pauseAfterMs": 450
+                },
+                {
+                  "speaker": "female",
+                  "jp": "それから話を聞いて、答えを一つ選んでください。",
                   "pauseAfterMs": 1000
                 },
                 {
