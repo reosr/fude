@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:29:09+00:00",
+  "updated_at": "2026-12-01T20:37:35+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -4981,6 +4981,224 @@
         }
       ],
       "generated_at": "2026-12-01T20:29:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q05.mp3": {
+      "fingerprint": "8963715fbb32e8fa1766ef17d635398fa8a7b1a72f3d45a3a1313bef36f3962d",
+      "output": "audio/jlpt-rebuild/n4/set1-q05.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "child_female_c",
+        "adult_male": "child_male_b"
+      },
+      "voice_ids": [
+        "child_female_c",
+        "child_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.91,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人と女の人が、美術館へ行く日を相談しています。二人は、いつ美術館で会うことにしましたか。",
+          "take": 1,
+          "tts_text": "男の人と女の人が、美術館へ行く日を相談しています。二人は、いつ美術館で会うことにしましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人と女の人が美術館へ行く日を相談しています2人はいつ美術館で会うことにしましたか",
+          "synthesis_duration_seconds": 8.55,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.91,
+            "output_duration_seconds": 8.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "今週末、新しい美術館へ行きませんか。",
+          "take": 1,
+          "tts_text": "今週末、新しい美術館へ行きませんか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "今週末、新しい美術館へ行きませんか?",
+          "synthesis_duration_seconds": 3.19,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.73,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "いいですね。土曜日はどうですか。",
+          "take": 1,
+          "tts_text": "いいですね。土曜日はどうですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いいですね。土曜日はどうですか?",
+          "synthesis_duration_seconds": 2.37,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.73,
+            "output_duration_seconds": 2.73,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.16,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "土曜日は午前中、日本語の授業があるんです。午後なら大丈夫です。",
+          "take": 1,
+          "tts_text": "土曜日は午前中、日本語の授業があるんです。午後なら大丈夫です。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "土曜日は午前中日本語の授業があるんです 午後なら大丈夫です",
+          "synthesis_duration_seconds": 4.8,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.16,
+            "output_duration_seconds": 5.16,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.32,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "でも、土曜日はアルバイトがあるんです。日曜日の午前中は歯医者に行く予定です。",
+          "take": 1,
+          "tts_text": "でも、土曜日はアルバイトがあるんです。日曜日の午前中は歯医者に行く予定です。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "でも土曜日はアルバイトがあるんです。日曜日の午前中は歯医者に行く予定です。",
+          "synthesis_duration_seconds": 4.96,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.32,
+            "output_duration_seconds": 5.32,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.93,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "じゃあ、日曜日の午後にしましょう。美術館は五時まで開いていますよ。",
+          "take": 1,
+          "tts_text": "じゃあ、日曜日の午後にしましょう。美術館は五時まで開いていますよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "じゃあ日曜日の午後にしましょう 美術館は5時まで開いていますよ",
+          "synthesis_duration_seconds": 5.57,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.93,
+            "output_duration_seconds": 5.93,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.74,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "いいですね。二時半にいりぐちで会いましょう。",
+          "take": 1,
+          "tts_text": "いいですね。二時半にいりぐちで会いましょう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いいですね。2時半に入り口で会いましょう。",
+          "synthesis_duration_seconds": 2.38,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.74,
+            "output_duration_seconds": 2.74,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.6,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "二人は、いつ美術館で会うことにしましたか。",
+          "take": 1,
+          "tts_text": "二人は、いつ美術館で会うことにしましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "二人はいつ美術館で会うことにしましたか?",
+          "synthesis_duration_seconds": 3.4,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.6,
+            "output_duration_seconds": 3.6,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T20:37:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
