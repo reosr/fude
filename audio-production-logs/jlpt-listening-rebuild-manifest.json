@@ -75,7 +75,7 @@
           "pause_after_ms": 560
         },
         {
-          "text": "はい。昨日書き終わって、今朝印刷しました。",
+          "text": "はい、昨日書き終わって、今朝印刷しました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-practice-script",
