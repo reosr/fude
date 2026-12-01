@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:44:34+00:00",
+  "updated_at": "2026-12-01T21:46:07+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -9431,6 +9431,242 @@
         }
       ],
       "generated_at": "2026-12-01T21:44:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q27.mp3": {
+      "fingerprint": "2519303dc9b6adec8777405ea998a1ba6f88a7138965fcb4a6bcaf7b99b38904",
+      "output": "audio/jlpt-rebuild/n4/set2-q27.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "elderly_female_a",
+        "adult_male": "adult_male_b"
+      },
+      "voice_ids": [
+        "adult_male_b",
+        "elderly_female_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.75,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "この書類をいつまでに出せばいいですか。",
+          "take": 1,
+          "tts_text": "この書類をいつまでに出せばいいですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "この書類をいつまでに出せばいいですか?",
+          "synthesis_duration_seconds": 2.39,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.04,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "一番。金曜日までにお願いします。",
+          "take": 1,
+          "tts_text": "一番。金曜日までにお願いします。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "1番 金曜日までにお願いします",
+          "synthesis_duration_seconds": 2.68,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.04,
+            "output_duration_seconds": 3.04,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.34,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "二番。金曜日から受付が始まります。",
+          "take": 1,
+          "tts_text": "二番。金曜日から受付が始まります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番金曜日から受付が始まります",
+          "synthesis_duration_seconds": 3.11,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.34,
+            "output_duration_seconds": 3.34,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.07,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "三番。金曜日に会議があります。",
+          "take": 1,
+          "tts_text": "三番。金曜日に会議があります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 金曜日に会議があります",
+          "synthesis_duration_seconds": 2.71,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 3.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T21:45:19+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q28.mp3": {
+      "fingerprint": "7e0b833abf08593669a5ecd4cf79e216b1e938f08d740645da16fc38eaee58db",
+      "output": "audio/jlpt-rebuild/n4/set2-q28.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "teen_female_b",
+        "adult_male": "elderly_male_b"
+      },
+      "voice_ids": [
+        "elderly_male_b",
+        "fude_default_female",
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.75,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "この仕事は、あとどのくらいで終わりそうですか。",
+          "take": 1,
+          "tts_text": "この仕事は、あとどのくらいで終わりそうですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "この仕事はあとどのくらいで終わりそうですか",
+          "synthesis_duration_seconds": 3.39,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.75,
+            "output_duration_seconds": 3.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.79,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "一番。昨日から始めました。",
+          "take": 1,
+          "tts_text": "一番。昨日から始めました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番、昨日から始めました",
+          "synthesis_duration_seconds": 2.43,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.79,
+            "output_duration_seconds": 2.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.96,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "二番。あと十分ぐらいで終わります。",
+          "take": 1,
+          "tts_text": "二番。あと十分ぐらいで終わります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番、あと十分ぐらいで終わります。",
+          "synthesis_duration_seconds": 2.6,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.96,
+            "output_duration_seconds": 2.96,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.72,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "三番。机の上にあります。",
+          "take": 1,
+          "tts_text": "三番。机の上にあります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 机の上にあります",
+          "synthesis_duration_seconds": 2.36,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.72,
+            "output_duration_seconds": 2.72,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T21:46:07+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
