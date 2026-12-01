@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:38:33+00:00",
+  "updated_at": "2026-12-01T21:40:01+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -8816,6 +8816,149 @@
         }
       ],
       "generated_at": "2026-12-01T21:38:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q21.mp3": {
+      "fingerprint": "4a6302a0e999c2a1e34a3ad15eb719a141196c3f70a5b1eaa956ff2885bbba3d",
+      "output": "audio/jlpt-rebuild/n4/set2-q21.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "elderly_female_c",
+        "adult_male": "child_male_b"
+      },
+      "voice_ids": [
+        "child_male_b",
+        "elderly_female_c",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 11.58,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題四です。これから話を聞きます。それに対する返事として最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
+          "take": 1,
+          "tts_text": "問題四です。これから話を聞きます。それに対する返事として最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題4です これから話を聞きますそれに対する返事として最も良いものを一つ選んでください 選択肢は1回だけ読みます",
+          "synthesis_duration_seconds": 11.22,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 11.58,
+            "output_duration_seconds": 11.58,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.44,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "この書類はいつまでに出せばいいですか。",
+          "take": 1,
+          "tts_text": "この書類はいつまでに出せばいいですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "この書類はいつまでに出せばいいですか",
+          "synthesis_duration_seconds": 3.08,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.44,
+            "output_duration_seconds": 3.44,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.56,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "一番。今日の五時までにお願いします。",
+          "take": 1,
+          "tts_text": "一番。今日の五時までにお願いします。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番 今日の5時までにお願いします",
+          "synthesis_duration_seconds": 3.2,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.56,
+            "output_duration_seconds": 3.56,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.61,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "二番。昨日出しました。",
+          "take": 1,
+          "tts_text": "二番。昨日出しました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番、昨日出しました。",
+          "synthesis_duration_seconds": 2.25,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.61,
+            "output_duration_seconds": 2.61,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.13,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "三番。会議は三時からです。",
+          "take": 1,
+          "tts_text": "三番。会議は三時からです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 会議は3時からです",
+          "synthesis_duration_seconds": 2.77,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.13,
+            "output_duration_seconds": 3.13,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T21:40:01+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
