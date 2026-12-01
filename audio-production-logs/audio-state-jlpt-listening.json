@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:04:57+00:00",
+  "updated_at": "2026-12-01T19:07:18+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -1349,21 +1349,23 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q04.mp3": {
-      "fingerprint": "4e9d2a84c7fa0e3aa44cdf30a558e1f2a5a773cb236a3638501910f6122bf495",
+      "fingerprint": "e2ce46620f258f8f2e935f8544264436ad4c7a4bc7bd1e1c4c37f69dae6d866d",
       "output": "audio/jlpt-rebuild/n4/set1-q04.mp3",
       "voice_by_role": {
+        "narrator": "fude_default_female",
         "adult_female": "adult_female_c",
         "adult_male": "child_male_a"
       },
       "voice_ids": [
         "adult_female_c",
-        "child_male_a"
+        "child_male_a",
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 10.26,
+          "duration_seconds": 10.53,
           "sample_rate": 24000,
-          "voice_id": "adult_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "会社で、男の人と女の人が会議の資料について話しています。男の人は、会議の前にまず何をしなければなりませんか。",
           "take": 1,
@@ -1371,19 +1373,19 @@
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "会社で男の人と女の人が会議の資料について話しています男の人は会議の前にまず何をしなければなりませんか",
-          "synthesis_duration_seconds": 9.9,
+          "verify_heard_text": "会社で男の人と女の人が会議の資料について話しています 男の人は会議の前にまず何をしなければなりませんか",
+          "synthesis_duration_seconds": 10.17,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "narrator",
             "speed": 1.0,
-            "input_duration_seconds": 10.26,
-            "output_duration_seconds": 10.26,
+            "input_duration_seconds": 10.53,
+            "output_duration_seconds": 10.53,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "narrator"
         },
         {
           "duration_seconds": 3.62,
@@ -1536,9 +1538,9 @@
           "voice_role": "adult_male"
         },
         {
-          "duration_seconds": 4.0,
+          "duration_seconds": 4.66,
           "sample_rate": 24000,
-          "voice_id": "adult_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "男の人は、会議の前にまず何をしなければなりませんか。",
           "take": 1,
@@ -1547,21 +1549,21 @@
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
           "verify_heard_text": "男の人は会議の前にまず何をしなければなりませんか",
-          "synthesis_duration_seconds": 3.64,
+          "synthesis_duration_seconds": 4.3,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "narrator",
             "speed": 1.0,
-            "input_duration_seconds": 4.0,
-            "output_duration_seconds": 4.0,
+            "input_duration_seconds": 4.66,
+            "output_duration_seconds": 4.66,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "narrator"
         }
       ],
-      "generated_at": "2026-12-01T18:28:18+00:00",
+      "generated_at": "2026-12-01T19:07:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q06.mp3": {
