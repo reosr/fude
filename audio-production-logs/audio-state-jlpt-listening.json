@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:33:03+00:00",
+  "updated_at": "2026-12-01T19:00:11+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -1054,21 +1054,23 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q01.mp3": {
-      "fingerprint": "e5e51fbd4bda93442a255a9a28032e1e9cad1528501e0cd50bb727ca6e3e6164",
+      "fingerprint": "7ff6bd283b33d7dde7d1e77bcb97a3ec261f8c8da26d74c24d148df77a10f42e",
       "output": "audio/jlpt-rebuild/n4/set1-q01.mp3",
       "voice_by_role": {
+        "narrator": "fude_default_female",
         "adult_female": "adult_female_a",
         "adult_male": "adult_male_a"
       },
       "voice_ids": [
         "adult_female_a",
-        "adult_male_a"
+        "adult_male_a",
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 7.77,
+          "duration_seconds": 8.62,
           "sample_rate": 24000,
-          "voice_id": "adult_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
           "take": 1,
@@ -1076,24 +1078,24 @@
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "問題1ですまず質問を聞いてください それから話を聞いて答えを一つ選んでください",
-          "synthesis_duration_seconds": 7.46,
+          "verify_heard_text": "問題1ですまず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 8.26,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "narrator",
             "speed": 1.0,
-            "input_duration_seconds": 7.77,
-            "output_duration_seconds": 7.77,
+            "input_duration_seconds": 8.62,
+            "output_duration_seconds": 8.62,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "narrator"
         },
         {
-          "duration_seconds": 7.72,
+          "duration_seconds": 9.84,
           "sample_rate": 24000,
-          "voice_id": "adult_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "大学で、男の学生と女の学生が話しています。男の学生は、授業のあと、まずどこへ行きますか。",
           "take": 1,
@@ -1102,18 +1104,18 @@
           "verify_similarity": 0.965,
           "verify_tail_ok": true,
           "verify_heard_text": "大学で男の学生と女の学生が話しています 男の学生は授業の後まずどこへ行きますか",
-          "synthesis_duration_seconds": 7.43,
+          "synthesis_duration_seconds": 9.48,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "narrator",
             "speed": 1.0,
-            "input_duration_seconds": 7.72,
-            "output_duration_seconds": 7.72,
+            "input_duration_seconds": 9.84,
+            "output_duration_seconds": 9.84,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "narrator"
         },
         {
           "duration_seconds": 3.78,
@@ -1291,7 +1293,7 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 1.05,
+          "duration_seconds": 0.87,
           "sample_rate": 24000,
           "voice_id": "adult_male_a",
           "http_status": 200,
@@ -1302,12 +1304,12 @@
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
           "verify_heard_text": "分かりました",
-          "synthesis_duration_seconds": 0.69,
+          "synthesis_duration_seconds": 0.68,
           "audio_processing": {
             "role": "adult_male",
             "speed": 1.0,
-            "input_duration_seconds": 1.05,
-            "output_duration_seconds": 1.05,
+            "input_duration_seconds": 0.87,
+            "output_duration_seconds": 0.87,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -1316,9 +1318,9 @@
           "voice_role": "adult_male"
         },
         {
-          "duration_seconds": 4.3,
+          "duration_seconds": 4.8,
           "sample_rate": 24000,
-          "voice_id": "adult_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "男の学生は、授業のあと、まずどこへ行きますか。",
           "take": 1,
@@ -1326,22 +1328,22 @@
           "edge_padding_seconds": 0.18,
           "verify_similarity": 0.926,
           "verify_tail_ok": true,
-          "verify_heard_text": "男の学生は授業の後、まずどこへ行きますか?",
-          "synthesis_duration_seconds": 4.03,
+          "verify_heard_text": "男の学生は授業の後まずどこへ行きますか",
+          "synthesis_duration_seconds": 4.44,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "narrator",
             "speed": 1.0,
-            "input_duration_seconds": 4.3,
-            "output_duration_seconds": 4.3,
+            "input_duration_seconds": 4.8,
+            "output_duration_seconds": 4.8,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "narrator"
         }
       ],
-      "generated_at": "2026-12-01T18:02:44+00:00",
+      "generated_at": "2026-12-01T19:00:11+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n4/set1-q04.mp3": {
