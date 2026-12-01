@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:20:35+00:00",
+  "updated_at": "2026-12-01T21:21:56+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -6632,6 +6632,174 @@
         }
       ],
       "generated_at": "2026-12-01T21:20:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q07.mp3": {
+      "fingerprint": "9c40965db6f987e1687d24e7ac29a56da81c1746f3e7f3f4beb2353c59887905",
+      "output": "audio/jlpt-rebuild/n4/set2-q07.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_b",
+        "adult_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "elderly_male_b",
+        "fude_default_female",
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.26,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "女の人は、出発する前に何を確認しますか。",
+          "take": 1,
+          "tts_text": "女の人は、出発する前に何を確認しますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "女の人は、出発する前に何を確認しますか?",
+          "synthesis_duration_seconds": 3.9,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 4.26,
+            "output_duration_seconds": 4.26,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 1.81,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "旅行の準備は終わりましたか。",
+          "take": 1,
+          "tts_text": "旅行の準備は終わりましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "旅行の準備は終わりましたか?",
+          "synthesis_duration_seconds": 1.45,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.81,
+            "output_duration_seconds": 1.81,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.13,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "かばんはできました。でも、電車の時間をもう一度見たいです。",
+          "take": 1,
+          "tts_text": "かばんはできました。でも、電車の時間をもう一度見たいです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "カバンはできました でも電車の時間をもう一度見たいです",
+          "synthesis_duration_seconds": 4.77,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.13,
+            "output_duration_seconds": 5.13,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.95,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "駅に着いてからでもいいですよ。",
+          "take": 1,
+          "tts_text": "駅に着いてからでもいいですよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "駅に着いてからでもいいですよ",
+          "synthesis_duration_seconds": 1.59,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.95,
+            "output_duration_seconds": 1.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.18,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "いいえ。乗り遅れたくないので、今確認します。",
+          "take": 1,
+          "tts_text": "いいえ。乗り遅れたくないので、今確認します。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いいえ、乗り遅れたくないので 今確認します",
+          "synthesis_duration_seconds": 3.82,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.18,
+            "output_duration_seconds": 4.18,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.26,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "女の人は、出発する前に何を確認しますか。",
+          "take": 1,
+          "tts_text": "女の人は、出発する前に何を確認しますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "女の人は、出発する前に何を確認しますか?",
+          "synthesis_duration_seconds": 3.9,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 4.26,
+            "output_duration_seconds": 4.26,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T21:21:56+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
