@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:37:35+00:00",
+  "updated_at": "2026-12-01T20:40:18+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -5199,6 +5199,249 @@
         }
       ],
       "generated_at": "2026-12-01T20:37:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q09.mp3": {
+      "fingerprint": "a5446ba7195ddd7ce55ac4b6d11319e1634982f3c8678c9e115610094bb586e3",
+      "output": "audio/jlpt-rebuild/n4/set1-q09.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "teen_female_b",
+        "adult_male": "child_male_c"
+      },
+      "voice_ids": [
+        "child_male_c",
+        "fude_default_female",
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.06,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題二です。まず、質問を聞いてください。話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題二です。まず、質問を聞いてください。話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題2ですまず質問を聞いてください話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 7.7,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.06,
+            "output_duration_seconds": 8.06,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 11.28,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "会社で、男の人と女の人が明日の発表の資料について話しています。男の人は、資料を送る前に何をしますか。",
+          "take": 1,
+          "tts_text": "会社で、男の人と女の人が明日の発表の資料について話しています。男の人は、資料を送る前に何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "会社で 男の人と女の人が明日の発表の資料について話しています男の人は 資料を送る前に何をしますか",
+          "synthesis_duration_seconds": 10.92,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 11.28,
+            "output_duration_seconds": 11.28,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.13,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "明日の発表の資料、できましたか。",
+          "take": 1,
+          "tts_text": "明日の発表の資料、できましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "明日の発表の資料、できましたか?",
+          "synthesis_duration_seconds": 2.77,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.13,
+            "output_duration_seconds": 3.13,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.03,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "写真は入れました。でも、最後のページの説明がまだなんです。",
+          "take": 1,
+          "tts_text": "写真は入れました。でも、最後のページの説明がまだなんです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "写真は入れましたでも最後のページの説明がまだなんです",
+          "synthesis_duration_seconds": 4.67,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.03,
+            "output_duration_seconds": 5.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "そこを書いたら、三時までに私に送ってください。内容を確認します。",
+          "take": 1,
+          "tts_text": "そこを書いたら、三時までに私に送ってください。内容を確認します。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そこを書いたら3時までに私に送ってください 内容を確認します",
+          "synthesis_duration_seconds": 5.07,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.43,
+            "output_duration_seconds": 5.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.35,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "印刷はきょうじゅうにしたほうがいいですか。",
+          "take": 1,
+          "tts_text": "印刷はきょうじゅうにしたほうがいいですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "印刷は今日中にしたほうがいいですか",
+          "synthesis_duration_seconds": 1.99,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.35,
+            "output_duration_seconds": 2.35,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.43,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "いいえ、確認してからにしましょう。まず送ってください。",
+          "take": 1,
+          "tts_text": "いいえ、確認してからにしましょう。まず送ってください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いいえ確認してからにしましょう まず送ってください",
+          "synthesis_duration_seconds": 4.07,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 4.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.2,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "分かりました。説明を書いてから送ります。",
+          "take": 1,
+          "tts_text": "分かりました。説明を書いてから送ります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "分かりました。説明を書いてから送ります。",
+          "synthesis_duration_seconds": 2.84,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.2,
+            "output_duration_seconds": 3.2,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人は、資料を送る前に何をしますか。",
+          "take": 1,
+          "tts_text": "男の人は、資料を送る前に何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人は、資料を送る前に何をしますか?",
+          "synthesis_duration_seconds": 3.43,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T20:40:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
