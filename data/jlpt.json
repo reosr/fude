@@ -818,9 +818,9 @@
               "answer": 0,
               "explanation": "「それから」は、前の出来事の後に続く行動を表します。朝ごはんを食べた後、母とスーパーへ行ったので「それから」が合います。",
               "itemType": "text-grammar",
-              "passage": "日曜日、私は母と買い物に行きました。朝ごはんを食べました。（１）、母とスーパーへ行きました。スーパーでは野菜や牛乳を買いました。帰るとき、友達に（２）、少し話してから家へ帰りました。午後は家で本を読みました。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。"
+              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。",
+              "passage": "<ruby>日<rt>にち</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>母<rt>はは</rt></ruby>と<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べました。（１）、<ruby>母<rt>はは</rt></ruby>とスーパーへ<ruby>行<rt>い</rt></ruby>きました。スーパーでは<ruby>野<rt>や</rt></ruby><ruby>菜<rt>さい</rt></ruby>や<ruby>牛<rt>ぎゅう</rt></ruby><ruby>乳<rt>にゅう</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。<ruby>帰<rt>かえ</rt></ruby>るとき、<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に（２）、<ruby>少<rt>すこ</rt></ruby>し<ruby>話<rt>はな</rt></ruby>してから<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>りました。<ruby>午<rt>ご</rt></ruby><ruby>後<rt>ご</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みました。"
             },
             {
               "question": "（２）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -831,11 +831,11 @@
                 "会いました"
               ],
               "answer": 0,
-              "explanation": "前の動作に続けて次の動作を説明するときは、動詞のて形を使います。「友達に会って、少し話しました」が自然です。",
+              "explanation": "動詞のて形で二つの動作をつなぎます。友達に会ってから、少し話して家へ帰りました。",
               "itemType": "text-grammar",
-              "passage": "日曜日、私は母と買い物に行きました。朝ごはんを食べました。（１）、母とスーパーへ行きました。スーパーでは野菜や牛乳を買いました。帰るとき、友達に（２）、少し話してから家へ帰りました。午後は家で本を読みました。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。"
+              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。",
+              "passage": "<ruby>日<rt>にち</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>母<rt>はは</rt></ruby>と<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べました。（１）、<ruby>母<rt>はは</rt></ruby>とスーパーへ<ruby>行<rt>い</rt></ruby>きました。スーパーでは<ruby>野<rt>や</rt></ruby><ruby>菜<rt>さい</rt></ruby>や<ruby>牛<rt>ぎゅう</rt></ruby><ruby>乳<rt>にゅう</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。<ruby>帰<rt>かえ</rt></ruby>るとき、<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に（２）、<ruby>少<rt>すこ</rt></ruby>し<ruby>話<rt>はな</rt></ruby>してから<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>りました。<ruby>午<rt>ご</rt></ruby><ruby>後<rt>ご</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みました。"
             },
             {
               "question": "きのう、わたしは ＿＿＿ ＿＿＿ ★ ＿＿＿。",
@@ -2125,11 +2125,11 @@
                 "置く"
               ],
               "answer": 0,
-              "explanation": "文全体は毎日の習慣を説明しています。ノートと辞書を机の上に「置きます」が自然です。",
+              "explanation": "文全体は毎日の習慣を説明しています。ノートと辞書を机の上に置くので、「置きます」が自然です。",
               "itemType": "text-grammar",
-              "passage": "田中さんは毎日、学校から帰ってから日本語を勉強します。まず、机の上にノートと辞書を（１）。分からない言葉があると、辞書で（２）。一時間勉強したあとで、少し休みます。友達から電話が（３）、いっしょに図書館へ行くことになりました。図書館では静かに本を（４）なければなりません。勉強が終わってから、二人で駅の近くの店へ（５）。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。"
+              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。",
+              "passage": "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さんは<ruby>毎<rt>まい</rt></ruby><ruby>日<rt>にち</rt></ruby>、<ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>から<ruby>帰<rt>かえ</rt></ruby>ってから<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>を<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>します。まず、<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にノートと<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>を（１）。<ruby>分<rt>わ</rt></ruby>からない<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>があると、<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>で（２）。<ruby>一<rt>いち</rt></ruby><ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby><ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>したあとで、<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>みます。<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>から<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>が（３）、いっしょに<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くことになりました。<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>では<ruby>静<rt>しず</rt></ruby>かに<ruby>本<rt>ほん</rt></ruby>を（４）なければなりません。<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってから、<ruby>二人<rt>ふたり</rt></ruby>で<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>店<rt>みせ</rt></ruby>へ（５）。"
             },
             {
               "question": "（２）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -2140,11 +2140,11 @@
                 "書きます"
               ],
               "answer": 0,
-              "explanation": "分からない言葉は辞書で「調べます」。調べる means to look up or check information.",
+              "explanation": "分からない言葉の意味を知りたいときは、辞書で調べます。",
               "itemType": "text-grammar",
-              "passage": "田中さんは毎日、学校から帰ってから日本語を勉強します。まず、机の上にノートと辞書を（１）。分からない言葉があると、辞書で（２）。一時間勉強したあとで、少し休みます。友達から電話が（３）、いっしょに図書館へ行くことになりました。図書館では静かに本を（４）なければなりません。勉強が終わってから、二人で駅の近くの店へ（５）。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。"
+              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。",
+              "passage": "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さんは<ruby>毎<rt>まい</rt></ruby><ruby>日<rt>にち</rt></ruby>、<ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>から<ruby>帰<rt>かえ</rt></ruby>ってから<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>を<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>します。まず、<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にノートと<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>を（１）。<ruby>分<rt>わ</rt></ruby>からない<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>があると、<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>で（２）。<ruby>一<rt>いち</rt></ruby><ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby><ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>したあとで、<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>みます。<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>から<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>が（３）、いっしょに<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くことになりました。<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>では<ruby>静<rt>しず</rt></ruby>かに<ruby>本<rt>ほん</rt></ruby>を（４）なければなりません。<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってから、<ruby>二人<rt>ふたり</rt></ruby>で<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>店<rt>みせ</rt></ruby>へ（５）。"
             },
             {
               "question": "（３）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -2157,9 +2157,9 @@
               "answer": 0,
               "explanation": "「電話があって」は、電話が来たことを次の出来事につなぐ形です。",
               "itemType": "text-grammar",
-              "passage": "田中さんは毎日、学校から帰ってから日本語を勉強します。まず、机の上にノートと辞書を（１）。分からない言葉があると、辞書で（２）。一時間勉強したあとで、少し休みます。友達から電話が（３）、いっしょに図書館へ行くことになりました。図書館では静かに本を（４）なければなりません。勉強が終わってから、二人で駅の近くの店へ（５）。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。"
+              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。",
+              "passage": "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さんは<ruby>毎<rt>まい</rt></ruby><ruby>日<rt>にち</rt></ruby>、<ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>から<ruby>帰<rt>かえ</rt></ruby>ってから<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>を<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>します。まず、<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にノートと<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>を（１）。<ruby>分<rt>わ</rt></ruby>からない<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>があると、<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>で（２）。<ruby>一<rt>いち</rt></ruby><ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby><ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>したあとで、<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>みます。<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>から<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>が（３）、いっしょに<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くことになりました。<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>では<ruby>静<rt>しず</rt></ruby>かに<ruby>本<rt>ほん</rt></ruby>を（４）なければなりません。<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってから、<ruby>二人<rt>ふたり</rt></ruby>で<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>店<rt>みせ</rt></ruby>へ（５）。"
             },
             {
               "question": "（４）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -2170,11 +2170,11 @@
                 "読んで"
               ],
               "answer": 2,
-              "explanation": "「～なければなりません」の前は動詞のない形を使います。「読む」のない形の語幹は「読ま」です。",
+              "explanation": "「～なければなりません」の前では、動詞のない形を使います。「読む」のない形は「読ま」です。",
               "itemType": "text-grammar",
-              "passage": "田中さんは毎日、学校から帰ってから日本語を勉強します。まず、机の上にノートと辞書を（１）。分からない言葉があると、辞書で（２）。一時間勉強したあとで、少し休みます。友達から電話が（３）、いっしょに図書館へ行くことになりました。図書館では静かに本を（４）なければなりません。勉強が終わってから、二人で駅の近くの店へ（５）。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。"
+              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。",
+              "passage": "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さんは<ruby>毎<rt>まい</rt></ruby><ruby>日<rt>にち</rt></ruby>、<ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>から<ruby>帰<rt>かえ</rt></ruby>ってから<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>を<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>します。まず、<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にノートと<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>を（１）。<ruby>分<rt>わ</rt></ruby>からない<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>があると、<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>で（２）。<ruby>一<rt>いち</rt></ruby><ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby><ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>したあとで、<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>みます。<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>から<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>が（３）、いっしょに<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くことになりました。<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>では<ruby>静<rt>しず</rt></ruby>かに<ruby>本<rt>ほん</rt></ruby>を（４）なければなりません。<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってから、<ruby>二人<rt>ふたり</rt></ruby>で<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>店<rt>みせ</rt></ruby>へ（５）。"
             },
             {
               "question": "（５）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -2185,11 +2185,11 @@
                 "入りました"
               ],
               "answer": 0,
-              "explanation": "勉強が終わったあと、駅の近くの店へ「行きました」が文脈に合います。",
+              "explanation": "勉強が終わったあと、駅の近くの店へ行ったという流れなので「行きました」が合います。",
               "itemType": "text-grammar",
-              "passage": "田中さんは毎日、学校から帰ってから日本語を勉強します。まず、机の上にノートと辞書を（１）。分からない言葉があると、辞書で（２）。一時間勉強したあとで、少し休みます。友達から電話が（３）、いっしょに図書館へ行くことになりました。図書館では静かに本を（４）なければなりません。勉強が終わってから、二人で駅の近くの店へ（５）。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。"
+              "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。",
+              "passage": "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さんは<ruby>毎<rt>まい</rt></ruby><ruby>日<rt>にち</rt></ruby>、<ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>から<ruby>帰<rt>かえ</rt></ruby>ってから<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>を<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>します。まず、<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にノートと<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>を（１）。<ruby>分<rt>わ</rt></ruby>からない<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>があると、<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>で（２）。<ruby>一<rt>いち</rt></ruby><ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby><ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>したあとで、<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>みます。<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>から<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>が（３）、いっしょに<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くことになりました。<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>では<ruby>静<rt>しず</rt></ruby>かに<ruby>本<rt>ほん</rt></ruby>を（４）なければなりません。<ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってから、<ruby>二人<rt>ふたり</rt></ruby>で<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>店<rt>みせ</rt></ruby>へ（５）。"
             },
             {
               "itemType": "sentential-grammar-1",
@@ -5787,11 +5787,11 @@
                 "それとも"
               ],
               "answer": 0,
-              "explanation": "「すると」は、前の出来事の後に起きたことを続けて説明します。質問した後、先輩が説明してくれた流れに合います。",
+              "explanation": "Setelah ia bertanya beberapa kali, seniornya kemudian menjelaskan dengan teliti. Urutan kejadian ini cocok dengan「すると」.",
               "itemType": "text-grammar",
-              "passage": "私は四月から新しい会社で働いています。初めは仕事のやり方がよく分からず、先輩に何度も質問しました。（１）、先輩はいつも丁寧に説明してくれました。仕事に慣れてくると、一人でできることが少しずつ増えました。（２）、今では電話の対応や簡単な書類の作成も任されています。忙しい日は昼休みが短くなることもあります。（３）、昼ごはんを食べながら次の仕事の準備をすることがあります。先週は大きな間違いをしてしまいました。（４）、すぐに先輩へ報告して、一緒に直しました。これからは同じ間違いをしない（５）、作業の前に必ず確認するつもりです。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>四<rt>し</rt></ruby><ruby>月<rt>がつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。<ruby>初<rt>はじ</rt></ruby>めは<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>のやり<ruby>方<rt>かた</rt></ruby>がよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>に<ruby>何<rt>なん</rt></ruby><ruby>度<rt>ど</rt></ruby>も<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>しました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>はいつも<ruby>丁<rt>てい</rt></ruby><ruby>寧<rt>ねい</rt></ruby>に<ruby>説<rt>せつ</rt></ruby><ruby>明<rt>めい</rt></ruby>してくれました。<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れてくると、<ruby>一<rt>ひと</rt></ruby><ruby>人<rt>り</rt></ruby>でできることが<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>増<rt>ふ</rt></ruby>えました。（２）、<ruby>今<rt>いま</rt></ruby>では<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>の<ruby>対<rt>たい</rt></ruby><ruby>応<rt>おう</rt></ruby>や<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>な<ruby>書<rt>しょ</rt></ruby><ruby>類<rt>るい</rt></ruby>の<ruby>作<rt>さく</rt></ruby><ruby>成<rt>せい</rt></ruby>も<ruby>任<rt>まか</rt></ruby>されています。<ruby>忙<rt>いそが</rt></ruby>しい<ruby>日<rt>ひ</rt></ruby>は<ruby>昼<rt>ひる</rt></ruby><ruby>休<rt>やす</rt></ruby>みが<ruby>短<rt>みじか</rt></ruby>くなることもあります。（３）、<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べながら<ruby>次<rt>つぎ</rt></ruby>の<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>の<ruby>準<rt>じゅん</rt></ruby><ruby>備<rt>び</rt></ruby>をすることがあります。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしてしまいました。（４）、すぐに<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>へ<ruby>報<rt>ほう</rt></ruby><ruby>告<rt>こく</rt></ruby>して、<ruby>一<rt>いっ</rt></ruby><ruby>緒<rt>しょ</rt></ruby>に<ruby>直<rt>なお</rt></ruby>しました。これからは<ruby>同<rt>おな</rt></ruby>じ<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしない（５）、<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>必<rt>かなら</rt></ruby>ず<ruby>確<rt>かく</rt></ruby><ruby>認<rt>にん</rt></ruby>するつもりです。"
             },
             {
               "question": "（２）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -5802,11 +5802,11 @@
                 "たとえば"
               ],
               "answer": 1,
-              "explanation": "仕事に慣れた結果、一人でできる仕事が増え、今では電話対応なども任されています。「その結果」が自然です。",
+              "explanation": "Setelah terbiasa dengan pekerjaan, kemampuan mandirinya bertambah. Kalimat berikutnya merupakan hasil dari perubahan tersebut.",
               "itemType": "text-grammar",
-              "passage": "私は四月から新しい会社で働いています。初めは仕事のやり方がよく分からず、先輩に何度も質問しました。（１）、先輩はいつも丁寧に説明してくれました。仕事に慣れてくると、一人でできることが少しずつ増えました。（２）、今では電話の対応や簡単な書類の作成も任されています。忙しい日は昼休みが短くなることもあります。（３）、昼ごはんを食べながら次の仕事の準備をすることがあります。先週は大きな間違いをしてしまいました。（４）、すぐに先輩へ報告して、一緒に直しました。これからは同じ間違いをしない（５）、作業の前に必ず確認するつもりです。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>四<rt>し</rt></ruby><ruby>月<rt>がつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。<ruby>初<rt>はじ</rt></ruby>めは<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>のやり<ruby>方<rt>かた</rt></ruby>がよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>に<ruby>何<rt>なん</rt></ruby><ruby>度<rt>ど</rt></ruby>も<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>しました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>はいつも<ruby>丁<rt>てい</rt></ruby><ruby>寧<rt>ねい</rt></ruby>に<ruby>説<rt>せつ</rt></ruby><ruby>明<rt>めい</rt></ruby>してくれました。<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れてくると、<ruby>一<rt>ひと</rt></ruby><ruby>人<rt>り</rt></ruby>でできることが<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>増<rt>ふ</rt></ruby>えました。（２）、<ruby>今<rt>いま</rt></ruby>では<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>の<ruby>対<rt>たい</rt></ruby><ruby>応<rt>おう</rt></ruby>や<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>な<ruby>書<rt>しょ</rt></ruby><ruby>類<rt>るい</rt></ruby>の<ruby>作<rt>さく</rt></ruby><ruby>成<rt>せい</rt></ruby>も<ruby>任<rt>まか</rt></ruby>されています。<ruby>忙<rt>いそが</rt></ruby>しい<ruby>日<rt>ひ</rt></ruby>は<ruby>昼<rt>ひる</rt></ruby><ruby>休<rt>やす</rt></ruby>みが<ruby>短<rt>みじか</rt></ruby>くなることもあります。（３）、<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べながら<ruby>次<rt>つぎ</rt></ruby>の<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>の<ruby>準<rt>じゅん</rt></ruby><ruby>備<rt>び</rt></ruby>をすることがあります。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしてしまいました。（４）、すぐに<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>へ<ruby>報<rt>ほう</rt></ruby><ruby>告<rt>こく</rt></ruby>して、<ruby>一<rt>いっ</rt></ruby><ruby>緒<rt>しょ</rt></ruby>に<ruby>直<rt>なお</rt></ruby>しました。これからは<ruby>同<rt>おな</rt></ruby>じ<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしない（５）、<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>必<rt>かなら</rt></ruby>ず<ruby>確<rt>かく</rt></ruby><ruby>認<rt>にん</rt></ruby>するつもりです。"
             },
             {
               "question": "（３）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -5817,11 +5817,11 @@
                 "一方"
               ],
               "answer": 1,
-              "explanation": "昼休みが短くなるため、食事をしながら次の仕事を準備することがあります。原因と結果をつなぐ「そのため」が合います。",
+              "explanation": "Karena waktu istirahat makan siang menjadi singkat, ia terkadang menyiapkan pekerjaan sambil makan.",
               "itemType": "text-grammar",
-              "passage": "私は四月から新しい会社で働いています。初めは仕事のやり方がよく分からず、先輩に何度も質問しました。（１）、先輩はいつも丁寧に説明してくれました。仕事に慣れてくると、一人でできることが少しずつ増えました。（２）、今では電話の対応や簡単な書類の作成も任されています。忙しい日は昼休みが短くなることもあります。（３）、昼ごはんを食べながら次の仕事の準備をすることがあります。先週は大きな間違いをしてしまいました。（４）、すぐに先輩へ報告して、一緒に直しました。これからは同じ間違いをしない（５）、作業の前に必ず確認するつもりです。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>四<rt>し</rt></ruby><ruby>月<rt>がつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。<ruby>初<rt>はじ</rt></ruby>めは<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>のやり<ruby>方<rt>かた</rt></ruby>がよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>に<ruby>何<rt>なん</rt></ruby><ruby>度<rt>ど</rt></ruby>も<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>しました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>はいつも<ruby>丁<rt>てい</rt></ruby><ruby>寧<rt>ねい</rt></ruby>に<ruby>説<rt>せつ</rt></ruby><ruby>明<rt>めい</rt></ruby>してくれました。<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れてくると、<ruby>一<rt>ひと</rt></ruby><ruby>人<rt>り</rt></ruby>でできることが<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>増<rt>ふ</rt></ruby>えました。（２）、<ruby>今<rt>いま</rt></ruby>では<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>の<ruby>対<rt>たい</rt></ruby><ruby>応<rt>おう</rt></ruby>や<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>な<ruby>書<rt>しょ</rt></ruby><ruby>類<rt>るい</rt></ruby>の<ruby>作<rt>さく</rt></ruby><ruby>成<rt>せい</rt></ruby>も<ruby>任<rt>まか</rt></ruby>されています。<ruby>忙<rt>いそが</rt></ruby>しい<ruby>日<rt>ひ</rt></ruby>は<ruby>昼<rt>ひる</rt></ruby><ruby>休<rt>やす</rt></ruby>みが<ruby>短<rt>みじか</rt></ruby>くなることもあります。（３）、<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べながら<ruby>次<rt>つぎ</rt></ruby>の<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>の<ruby>準<rt>じゅん</rt></ruby><ruby>備<rt>び</rt></ruby>をすることがあります。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしてしまいました。（４）、すぐに<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>へ<ruby>報<rt>ほう</rt></ruby><ruby>告<rt>こく</rt></ruby>して、<ruby>一<rt>いっ</rt></ruby><ruby>緒<rt>しょ</rt></ruby>に<ruby>直<rt>なお</rt></ruby>しました。これからは<ruby>同<rt>おな</rt></ruby>じ<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしない（５）、<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>必<rt>かなら</rt></ruby>ず<ruby>確<rt>かく</rt></ruby><ruby>認<rt>にん</rt></ruby>するつもりです。"
             },
             {
               "question": "（４）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -5832,11 +5832,11 @@
                 "そのうえ"
               ],
               "answer": 0,
-              "explanation": "間違いをした後、その状況で先輩に報告して一緒に直したので「そこで」が合います。",
+              "explanation": "Setelah melakukan kesalahan, ia melapor kepada senior dan memperbaikinya bersama.「そこで」menghubungkan situasi dengan tindakan yang diambil.",
               "itemType": "text-grammar",
-              "passage": "私は四月から新しい会社で働いています。初めは仕事のやり方がよく分からず、先輩に何度も質問しました。（１）、先輩はいつも丁寧に説明してくれました。仕事に慣れてくると、一人でできることが少しずつ増えました。（２）、今では電話の対応や簡単な書類の作成も任されています。忙しい日は昼休みが短くなることもあります。（３）、昼ごはんを食べながら次の仕事の準備をすることがあります。先週は大きな間違いをしてしまいました。（４）、すぐに先輩へ報告して、一緒に直しました。これからは同じ間違いをしない（５）、作業の前に必ず確認するつもりです。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>四<rt>し</rt></ruby><ruby>月<rt>がつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。<ruby>初<rt>はじ</rt></ruby>めは<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>のやり<ruby>方<rt>かた</rt></ruby>がよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>に<ruby>何<rt>なん</rt></ruby><ruby>度<rt>ど</rt></ruby>も<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>しました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>はいつも<ruby>丁<rt>てい</rt></ruby><ruby>寧<rt>ねい</rt></ruby>に<ruby>説<rt>せつ</rt></ruby><ruby>明<rt>めい</rt></ruby>してくれました。<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れてくると、<ruby>一<rt>ひと</rt></ruby><ruby>人<rt>り</rt></ruby>でできることが<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>増<rt>ふ</rt></ruby>えました。（２）、<ruby>今<rt>いま</rt></ruby>では<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>の<ruby>対<rt>たい</rt></ruby><ruby>応<rt>おう</rt></ruby>や<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>な<ruby>書<rt>しょ</rt></ruby><ruby>類<rt>るい</rt></ruby>の<ruby>作<rt>さく</rt></ruby><ruby>成<rt>せい</rt></ruby>も<ruby>任<rt>まか</rt></ruby>されています。<ruby>忙<rt>いそが</rt></ruby>しい<ruby>日<rt>ひ</rt></ruby>は<ruby>昼<rt>ひる</rt></ruby><ruby>休<rt>やす</rt></ruby>みが<ruby>短<rt>みじか</rt></ruby>くなることもあります。（３）、<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べながら<ruby>次<rt>つぎ</rt></ruby>の<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>の<ruby>準<rt>じゅん</rt></ruby><ruby>備<rt>び</rt></ruby>をすることがあります。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしてしまいました。（４）、すぐに<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>へ<ruby>報<rt>ほう</rt></ruby><ruby>告<rt>こく</rt></ruby>して、<ruby>一<rt>いっ</rt></ruby><ruby>緒<rt>しょ</rt></ruby>に<ruby>直<rt>なお</rt></ruby>しました。これからは<ruby>同<rt>おな</rt></ruby>じ<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしない（５）、<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>必<rt>かなら</rt></ruby>ず<ruby>確<rt>かく</rt></ruby><ruby>認<rt>にん</rt></ruby>するつもりです。"
             },
             {
               "question": "（５）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -5847,11 +5847,11 @@
                 "ところに"
               ],
               "answer": 2,
-              "explanation": "「同じ間違いをしないように」は、そうならないことを目標に行動する意味です。",
+              "explanation": "Pola ～ないように menyatakan tujuan agar sesuatu tidak terjadi lagi. Ia memeriksa pekerjaan supaya tidak mengulangi kesalahan yang sama.",
               "itemType": "text-grammar",
-              "passage": "私は四月から新しい会社で働いています。初めは仕事のやり方がよく分からず、先輩に何度も質問しました。（１）、先輩はいつも丁寧に説明してくれました。仕事に慣れてくると、一人でできることが少しずつ増えました。（２）、今では電話の対応や簡単な書類の作成も任されています。忙しい日は昼休みが短くなることもあります。（３）、昼ごはんを食べながら次の仕事の準備をすることがあります。先週は大きな間違いをしてしまいました。（４）、すぐに先輩へ報告して、一緒に直しました。これからは同じ間違いをしない（５）、作業の前に必ず確認するつもりです。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>四<rt>し</rt></ruby><ruby>月<rt>がつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。<ruby>初<rt>はじ</rt></ruby>めは<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>のやり<ruby>方<rt>かた</rt></ruby>がよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>に<ruby>何<rt>なん</rt></ruby><ruby>度<rt>ど</rt></ruby>も<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>しました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>はいつも<ruby>丁<rt>てい</rt></ruby><ruby>寧<rt>ねい</rt></ruby>に<ruby>説<rt>せつ</rt></ruby><ruby>明<rt>めい</rt></ruby>してくれました。<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れてくると、<ruby>一<rt>ひと</rt></ruby><ruby>人<rt>り</rt></ruby>でできることが<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>増<rt>ふ</rt></ruby>えました。（２）、<ruby>今<rt>いま</rt></ruby>では<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>の<ruby>対<rt>たい</rt></ruby><ruby>応<rt>おう</rt></ruby>や<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>な<ruby>書<rt>しょ</rt></ruby><ruby>類<rt>るい</rt></ruby>の<ruby>作<rt>さく</rt></ruby><ruby>成<rt>せい</rt></ruby>も<ruby>任<rt>まか</rt></ruby>されています。<ruby>忙<rt>いそが</rt></ruby>しい<ruby>日<rt>ひ</rt></ruby>は<ruby>昼<rt>ひる</rt></ruby><ruby>休<rt>やす</rt></ruby>みが<ruby>短<rt>みじか</rt></ruby>くなることもあります。（３）、<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べながら<ruby>次<rt>つぎ</rt></ruby>の<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>の<ruby>準<rt>じゅん</rt></ruby><ruby>備<rt>び</rt></ruby>をすることがあります。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしてしまいました。（４）、すぐに<ruby>先<rt>せん</rt></ruby><ruby>輩<rt>ぱい</rt></ruby>へ<ruby>報<rt>ほう</rt></ruby><ruby>告<rt>こく</rt></ruby>して、<ruby>一<rt>いっ</rt></ruby><ruby>緒<rt>しょ</rt></ruby>に<ruby>直<rt>なお</rt></ruby>しました。これからは<ruby>同<rt>おな</rt></ruby>じ<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>いをしない（５）、<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>必<rt>かなら</rt></ruby>ず<ruby>確<rt>かく</rt></ruby><ruby>認<rt>にん</rt></ruby>するつもりです。"
             }
           ],
           "reading": [
@@ -7487,11 +7487,11 @@
                 "それでも"
               ],
               "answer": 0,
-              "explanation": "うまくできなかったので、先生に基本から教えてもらうことにしました。前の状況を受けた行動なので「そこで」が合います。",
+              "explanation": "Ia kesulitan menggunakan pisau, sehingga memutuskan untuk meminta guru mengajarkan dasar-dasarnya.「そこで」menunjukkan tindakan yang diambil setelah situasi itu.",
               "itemType": "text-grammar",
-              "passage": "私は去年から料理教室に通っています。最初は包丁の使い方もよく分からず、野菜を切るのに時間がかかりました。（１）、先生に基本から教えてもらうことにしました。教室では毎月一つ新しい料理を作ります。（２）、今月は魚を使った料理を習いました。家でも練習していますが、教室で作るときと同じようにはできません。（３）、先生に質問したり、友達の作り方を見たりしています。先週は家族のために夕食を作りました。（４）、家族はおいしいと言って、全部食べてくれました。料理はまだ難しいこともあります。（５）、これからも練習を続けたいと思います。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>去<rt>きょ</rt></ruby><ruby>年<rt>ねん</rt></ruby>から<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby><ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>に<ruby>通<rt>かよ</rt></ruby>っています。<ruby>最<rt>さい</rt></ruby><ruby>初<rt>しょ</rt></ruby>は<ruby>包<rt>ほう</rt></ruby><ruby>丁<rt>ちょう</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>もよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>野<rt>や</rt></ruby><ruby>菜<rt>さい</rt></ruby>を<ruby>切<rt>き</rt></ruby>るのに<ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby>がかかりました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>基<rt>き</rt></ruby><ruby>本<rt>ほん</rt></ruby>から<ruby>教<rt>おし</rt></ruby>えてもらうことにしました。<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>では<ruby>毎<rt>まい</rt></ruby><ruby>月<rt>つき</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ<ruby>新<rt>あたら</rt></ruby>しい<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。（２）、<ruby>今<rt>こん</rt></ruby><ruby>月<rt>げつ</rt></ruby>は<ruby>魚<rt>さかな</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>習<rt>なら</rt></ruby>いました。<ruby>家<rt>いえ</rt></ruby>でも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>していますが、<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>るときと<ruby>同<rt>おな</rt></ruby>じようにはできません。（３）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>したり、<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>見<rt>み</rt></ruby>たりしています。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>のために<ruby>夕<rt>ゆう</rt></ruby><ruby>食<rt>しょく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。（４）、<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>はおいしいと<ruby>言<rt>い</rt></ruby>って、<ruby>全<rt>ぜん</rt></ruby><ruby>部<rt>ぶ</rt></ruby><ruby>食<rt>た</rt></ruby>べてくれました。<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>はまだ<ruby>難<rt>むずか</rt></ruby>しいこともあります。（５）、これからも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けたいと<ruby>思<rt>おも</rt></ruby>います。"
             },
             {
               "question": "（２）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -7502,11 +7502,11 @@
                 "それでも"
               ],
               "answer": 0,
-              "explanation": "毎月新しい料理を作るという説明の後に、今月の料理を例として挙げているので「たとえば」が合います。",
+              "explanation": "Kalimat berikutnya memberikan contoh masakan baru yang dipelajari bulan ini, sehingga pilihan yang tepat adalah「たとえば」.",
               "itemType": "text-grammar",
-              "passage": "私は去年から料理教室に通っています。最初は包丁の使い方もよく分からず、野菜を切るのに時間がかかりました。（１）、先生に基本から教えてもらうことにしました。教室では毎月一つ新しい料理を作ります。（２）、今月は魚を使った料理を習いました。家でも練習していますが、教室で作るときと同じようにはできません。（３）、先生に質問したり、友達の作り方を見たりしています。先週は家族のために夕食を作りました。（４）、家族はおいしいと言って、全部食べてくれました。料理はまだ難しいこともあります。（５）、これからも練習を続けたいと思います。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>去<rt>きょ</rt></ruby><ruby>年<rt>ねん</rt></ruby>から<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby><ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>に<ruby>通<rt>かよ</rt></ruby>っています。<ruby>最<rt>さい</rt></ruby><ruby>初<rt>しょ</rt></ruby>は<ruby>包<rt>ほう</rt></ruby><ruby>丁<rt>ちょう</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>もよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>野<rt>や</rt></ruby><ruby>菜<rt>さい</rt></ruby>を<ruby>切<rt>き</rt></ruby>るのに<ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby>がかかりました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>基<rt>き</rt></ruby><ruby>本<rt>ほん</rt></ruby>から<ruby>教<rt>おし</rt></ruby>えてもらうことにしました。<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>では<ruby>毎<rt>まい</rt></ruby><ruby>月<rt>つき</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ<ruby>新<rt>あたら</rt></ruby>しい<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。（２）、<ruby>今<rt>こん</rt></ruby><ruby>月<rt>げつ</rt></ruby>は<ruby>魚<rt>さかな</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>習<rt>なら</rt></ruby>いました。<ruby>家<rt>いえ</rt></ruby>でも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>していますが、<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>るときと<ruby>同<rt>おな</rt></ruby>じようにはできません。（３）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>したり、<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>見<rt>み</rt></ruby>たりしています。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>のために<ruby>夕<rt>ゆう</rt></ruby><ruby>食<rt>しょく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。（４）、<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>はおいしいと<ruby>言<rt>い</rt></ruby>って、<ruby>全<rt>ぜん</rt></ruby><ruby>部<rt>ぶ</rt></ruby><ruby>食<rt>た</rt></ruby>べてくれました。<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>はまだ<ruby>難<rt>むずか</rt></ruby>しいこともあります。（５）、これからも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けたいと<ruby>思<rt>おも</rt></ruby>います。"
             },
             {
               "question": "（３）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -7517,11 +7517,11 @@
                 "さらに"
               ],
               "answer": 1,
-              "explanation": "家では教室と同じように作れないため、先生に質問したり友達を見たりしています。「そのため」が自然です。",
+              "explanation": "Karena latihan di rumah belum berjalan seperti di kelas, ia bertanya kepada guru dan memperhatikan cara teman-temannya.",
               "itemType": "text-grammar",
-              "passage": "私は去年から料理教室に通っています。最初は包丁の使い方もよく分からず、野菜を切るのに時間がかかりました。（１）、先生に基本から教えてもらうことにしました。教室では毎月一つ新しい料理を作ります。（２）、今月は魚を使った料理を習いました。家でも練習していますが、教室で作るときと同じようにはできません。（３）、先生に質問したり、友達の作り方を見たりしています。先週は家族のために夕食を作りました。（４）、家族はおいしいと言って、全部食べてくれました。料理はまだ難しいこともあります。（５）、これからも練習を続けたいと思います。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>去<rt>きょ</rt></ruby><ruby>年<rt>ねん</rt></ruby>から<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby><ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>に<ruby>通<rt>かよ</rt></ruby>っています。<ruby>最<rt>さい</rt></ruby><ruby>初<rt>しょ</rt></ruby>は<ruby>包<rt>ほう</rt></ruby><ruby>丁<rt>ちょう</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>もよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>野<rt>や</rt></ruby><ruby>菜<rt>さい</rt></ruby>を<ruby>切<rt>き</rt></ruby>るのに<ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby>がかかりました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>基<rt>き</rt></ruby><ruby>本<rt>ほん</rt></ruby>から<ruby>教<rt>おし</rt></ruby>えてもらうことにしました。<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>では<ruby>毎<rt>まい</rt></ruby><ruby>月<rt>つき</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ<ruby>新<rt>あたら</rt></ruby>しい<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。（２）、<ruby>今<rt>こん</rt></ruby><ruby>月<rt>げつ</rt></ruby>は<ruby>魚<rt>さかな</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>習<rt>なら</rt></ruby>いました。<ruby>家<rt>いえ</rt></ruby>でも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>していますが、<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>るときと<ruby>同<rt>おな</rt></ruby>じようにはできません。（３）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>したり、<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>見<rt>み</rt></ruby>たりしています。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>のために<ruby>夕<rt>ゆう</rt></ruby><ruby>食<rt>しょく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。（４）、<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>はおいしいと<ruby>言<rt>い</rt></ruby>って、<ruby>全<rt>ぜん</rt></ruby><ruby>部<rt>ぶ</rt></ruby><ruby>食<rt>た</rt></ruby>べてくれました。<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>はまだ<ruby>難<rt>むずか</rt></ruby>しいこともあります。（５）、これからも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けたいと<ruby>思<rt>おも</rt></ruby>います。"
             },
             {
               "question": "（４）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -7532,11 +7532,11 @@
                 "ところで"
               ],
               "answer": 0,
-              "explanation": "夕食を作った後、家族が食べてくれたという結果につながるので「すると」が合います。",
+              "explanation": "Setelah ia memasak makan malam, keluarganya kemudian memuji dan menghabiskan makanan itu.「すると」menghubungkan urutan kejadian tersebut.",
               "itemType": "text-grammar",
-              "passage": "私は去年から料理教室に通っています。最初は包丁の使い方もよく分からず、野菜を切るのに時間がかかりました。（１）、先生に基本から教えてもらうことにしました。教室では毎月一つ新しい料理を作ります。（２）、今月は魚を使った料理を習いました。家でも練習していますが、教室で作るときと同じようにはできません。（３）、先生に質問したり、友達の作り方を見たりしています。先週は家族のために夕食を作りました。（４）、家族はおいしいと言って、全部食べてくれました。料理はまだ難しいこともあります。（５）、これからも練習を続けたいと思います。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>去<rt>きょ</rt></ruby><ruby>年<rt>ねん</rt></ruby>から<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby><ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>に<ruby>通<rt>かよ</rt></ruby>っています。<ruby>最<rt>さい</rt></ruby><ruby>初<rt>しょ</rt></ruby>は<ruby>包<rt>ほう</rt></ruby><ruby>丁<rt>ちょう</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>もよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>野<rt>や</rt></ruby><ruby>菜<rt>さい</rt></ruby>を<ruby>切<rt>き</rt></ruby>るのに<ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby>がかかりました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>基<rt>き</rt></ruby><ruby>本<rt>ほん</rt></ruby>から<ruby>教<rt>おし</rt></ruby>えてもらうことにしました。<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>では<ruby>毎<rt>まい</rt></ruby><ruby>月<rt>つき</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ<ruby>新<rt>あたら</rt></ruby>しい<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。（２）、<ruby>今<rt>こん</rt></ruby><ruby>月<rt>げつ</rt></ruby>は<ruby>魚<rt>さかな</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>習<rt>なら</rt></ruby>いました。<ruby>家<rt>いえ</rt></ruby>でも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>していますが、<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>るときと<ruby>同<rt>おな</rt></ruby>じようにはできません。（３）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>したり、<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>見<rt>み</rt></ruby>たりしています。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>のために<ruby>夕<rt>ゆう</rt></ruby><ruby>食<rt>しょく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。（４）、<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>はおいしいと<ruby>言<rt>い</rt></ruby>って、<ruby>全<rt>ぜん</rt></ruby><ruby>部<rt>ぶ</rt></ruby><ruby>食<rt>た</rt></ruby>べてくれました。<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>はまだ<ruby>難<rt>むずか</rt></ruby>しいこともあります。（５）、これからも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けたいと<ruby>思<rt>おも</rt></ruby>います。"
             },
             {
               "question": "（５）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
@@ -7547,11 +7547,11 @@
                 "それに"
               ],
               "answer": 1,
-              "explanation": "料理はまだ難しいことがある。それでも練習を続けるという意味なので「それでも」が合います。",
+              "explanation": "Meskipun memasak masih sulit, ia tetap ingin melanjutkan latihan.「それでも」menunjukkan pertentangan tersebut.",
               "itemType": "text-grammar",
-              "passage": "私は去年から料理教室に通っています。最初は包丁の使い方もよく分からず、野菜を切るのに時間がかかりました。（１）、先生に基本から教えてもらうことにしました。教室では毎月一つ新しい料理を作ります。（２）、今月は魚を使った料理を習いました。家でも練習していますが、教室で作るときと同じようにはできません。（３）、先生に質問したり、友達の作り方を見たりしています。先週は家族のために夕食を作りました。（４）、家族はおいしいと言って、全部食べてくれました。料理はまだ難しいこともあります。（５）、これからも練習を続けたいと思います。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>去<rt>きょ</rt></ruby><ruby>年<rt>ねん</rt></ruby>から<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby><ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>に<ruby>通<rt>かよ</rt></ruby>っています。<ruby>最<rt>さい</rt></ruby><ruby>初<rt>しょ</rt></ruby>は<ruby>包<rt>ほう</rt></ruby><ruby>丁<rt>ちょう</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>もよく<ruby>分<rt>わ</rt></ruby>からず、<ruby>野<rt>や</rt></ruby><ruby>菜<rt>さい</rt></ruby>を<ruby>切<rt>き</rt></ruby>るのに<ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby>がかかりました。（１）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>基<rt>き</rt></ruby><ruby>本<rt>ほん</rt></ruby>から<ruby>教<rt>おし</rt></ruby>えてもらうことにしました。<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>では<ruby>毎<rt>まい</rt></ruby><ruby>月<rt>つき</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ<ruby>新<rt>あたら</rt></ruby>しい<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。（２）、<ruby>今<rt>こん</rt></ruby><ruby>月<rt>げつ</rt></ruby>は<ruby>魚<rt>さかな</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>習<rt>なら</rt></ruby>いました。<ruby>家<rt>いえ</rt></ruby>でも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>していますが、<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>るときと<ruby>同<rt>おな</rt></ruby>じようにはできません。（３）、<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>に<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>したり、<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>見<rt>み</rt></ruby>たりしています。<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby>は<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>のために<ruby>夕<rt>ゆう</rt></ruby><ruby>食<rt>しょく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。（４）、<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>はおいしいと<ruby>言<rt>い</rt></ruby>って、<ruby>全<rt>ぜん</rt></ruby><ruby>部<rt>ぶ</rt></ruby><ruby>食<rt>た</rt></ruby>べてくれました。<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>はまだ<ruby>難<rt>むずか</rt></ruby>しいこともあります。（５）、これからも<ruby>練<rt>れん</rt></ruby><ruby>習<rt>しゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けたいと<ruby>思<rt>おも</rt></ruby>います。"
             },
             {
               "itemType": "sentential-grammar-1",
