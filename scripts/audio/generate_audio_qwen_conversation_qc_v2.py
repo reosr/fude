@@ -698,7 +698,7 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
     normalizer = getattr(verifier, "normalize_text", None) if verifier is not None else None
     reading = normalizer(spoken) if callable(normalizer) else spoken
     expected = 0.1 + SEC_PER_MORA * mora_count(reading) + 0.25 * pauses
-    allowed_gap = MAX_INTERNAL_GAP + 0.4 * pauses + 0.12 * sum(1 for ch in spoken if ch in "っッ")
+    allowed_gap = float(quality.get("max_internal_gap", MAX_INTERNAL_GAP)) + 0.4 * pauses + 0.12 * sum(1 for ch in spoken if ch in "っッ")
 
     rejects: list[str] = []
     for take in range(1, takes + 1):
@@ -983,6 +983,8 @@ def parse_args() -> argparse.Namespace:
                         help="Minimum normalized transcript similarity when verification is enabled")
     parser.add_argument("--min-duration-ratio", type=float, default=MIN_RATIO,
                         help="Minimum observed/expected speech duration ratio")
+    parser.add_argument("--max-internal-gap", type=float, default=MAX_INTERNAL_GAP,
+                        help="Maximum permitted internal silence in seconds before punctuation allowances")
     parser.add_argument("--whisper-model", default="medium")
     parser.add_argument("--ffmpeg", default="ffmpeg", help="FFmpeg executable name or full path")
     return parser.parse_args()
@@ -1030,6 +1032,8 @@ def main() -> int:
             raise ValueError("--verify-threshold must be between 0 and 1")
         if not 0.0 < args.min_duration_ratio <= 1.0:
             raise ValueError("--min-duration-ratio must be greater than 0 and at most 1")
+        if not 0.0 < args.max_internal_gap <= 3.0:
+            raise ValueError("--max-internal-gap must be greater than 0 and at most 3 seconds")
         verifier = build_verifier(args.whisper_model) if (args.verify and args.execute) else None
         config["_quality"] = {
             "takes": args.takes,
@@ -1037,6 +1041,7 @@ def main() -> int:
             "suffix": args.short_suffix,
             "threshold": args.verify_threshold,
             "min_ratio": args.min_duration_ratio,
+            "max_internal_gap": args.max_internal_gap,
             "verify": args.verify,
             "verifier": verifier,
         }
