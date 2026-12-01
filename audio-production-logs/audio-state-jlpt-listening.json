@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:42:46+00:00",
+  "updated_at": "2026-12-01T19:44:04+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -3077,6 +3077,122 @@
         }
       ],
       "generated_at": "2026-12-01T19:42:46+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q23.mp3": {
+      "fingerprint": "40953f7b47458b41a29faebb7d458e77b7b3494d3472d21cb2d12af8b26b94c4",
+      "output": "audio/jlpt-rebuild/n4/set1-q23.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "fude_default_female",
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.86,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "明日の会議に出られなくなりました。田中さんに伝えていただけませんか。",
+          "take": 1,
+          "tts_text": "明日の会議に出られなくなりました。田中さんに伝えていただけませんか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "明日の会議に出られなくなりました 田中さんに伝えていただけませんか",
+          "synthesis_duration_seconds": 4.5,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 4.86,
+            "output_duration_seconds": 4.86,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 6.24,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "一番。分かりました。会議の前に田中さんに伝えておきます。",
+          "take": 1,
+          "tts_text": "一番。分かりました。会議の前に田中さんに伝えておきます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番わかりました 会議の前に田中さんに伝えておきます",
+          "synthesis_duration_seconds": 5.88,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.24,
+            "output_duration_seconds": 6.24,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.24,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "二番。会議は午後三時からですよ。",
+          "take": 1,
+          "tts_text": "二番。会議は午後三時からですよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 会議は午後3時からですよ",
+          "synthesis_duration_seconds": 2.88,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.24,
+            "output_duration_seconds": 3.24,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.63,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "三番。田中さんは、今、電話中ですよ。",
+          "take": 1,
+          "tts_text": "三番。田中さんは、今、電話中ですよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 田中さんは今電話中ですよ",
+          "synthesis_duration_seconds": 4.27,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.63,
+            "output_duration_seconds": 4.63,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T19:44:04+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
