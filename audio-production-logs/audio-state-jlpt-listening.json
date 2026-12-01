@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T20:41:44+00:00",
+  "updated_at": "2026-12-01T20:42:31+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -5583,6 +5583,122 @@
         }
       ],
       "generated_at": "2026-12-01T20:41:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q26.mp3": {
+      "fingerprint": "ed36c7c00baa2dc357c59ce6d1094b8bccf7f5db02c94d3d8a9f87fc10e01908",
+      "output": "audio/jlpt-rebuild/n4/set1-q26.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "fude_default_female",
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.48,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "映画のチケット、何時からの回を買ったの？",
+          "take": 1,
+          "tts_text": "映画のチケット、何時からの回を買ったの？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "映画のチケット、何時からの買いを買ったの?",
+          "synthesis_duration_seconds": 3.12,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.48,
+            "output_duration_seconds": 3.48,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.79,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "一番、駅の近くの映画館だよ。",
+          "take": 1,
+          "tts_text": "一番、駅の近くの映画館だよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番駅の近くの映画館だよ",
+          "synthesis_duration_seconds": 2.43,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.79,
+            "output_duration_seconds": 2.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.92,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "二番、二枚買ったよ。",
+          "take": 1,
+          "tts_text": "二番、二枚買ったよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 2枚買ったよ",
+          "synthesis_duration_seconds": 1.56,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.92,
+            "output_duration_seconds": 1.92,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.53,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "三番、六時からの回だよ。",
+          "take": 1,
+          "tts_text": "三番、六時からの回だよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 6時からの回だよ",
+          "synthesis_duration_seconds": 2.17,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.53,
+            "output_duration_seconds": 2.53,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-12-01T20:42:31+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
