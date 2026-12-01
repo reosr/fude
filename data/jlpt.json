@@ -1218,22 +1218,22 @@
               "spokenQuestion": "男の人は、このあとまず何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題一です。",
                   "pauseAfterMs": 450
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "まず、質問を聞いてください。",
                   "pauseAfterMs": 450
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "それから話を聞いて、答えを一つ選んでください。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、このあとまず何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -1268,7 +1268,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、このあとまず何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -1313,7 +1313,7 @@
               "spokenQuestion": "男の人は、朝まず何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、朝まず何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -1343,7 +1343,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、朝まず何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -1388,7 +1388,7 @@
               "spokenQuestion": "女の人は、コピーをする前に何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、コピーをする前に何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -1418,7 +1418,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、コピーをする前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -1458,7 +1458,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、まずどこへ行きますか。",
                   "pauseAfterMs": 800
                 },
@@ -1483,7 +1483,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、まずどこへ行きますか。",
                   "pauseAfterMs": 1200
                 }
@@ -1524,7 +1524,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、学校のあと、まず何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -1549,7 +1549,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、学校のあと、まず何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -1590,7 +1590,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、出かける前に何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -1615,7 +1615,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、出かける前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -1656,7 +1656,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は、映画の前に何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -1681,7 +1681,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は、映画の前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -1727,12 +1727,12 @@
               "spokenQuestion": "二人は何時に会いますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題二です。まず、質問を聞いてください。話を聞いて、質問の答えとして最もよいものを一つ選んでください。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は何時に会いますか。",
                   "pauseAfterMs": 800
                 },
@@ -1762,7 +1762,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は何時に会いますか。",
                   "pauseAfterMs": 1200
                 }
@@ -1811,7 +1811,7 @@
               "spokenQuestion": "妹さんは今週、何曜日にピアノを習いますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "妹さんは今週、何曜日にピアノを習いますか。",
                   "pauseAfterMs": 800
                 },
@@ -1846,7 +1846,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "妹さんは今週、何曜日にピアノを習いますか。",
                   "pauseAfterMs": 1200
                 }
@@ -1891,7 +1891,7 @@
               "spokenQuestion": "男の人が買ったシャツはいくらでしたか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人が買ったシャツはいくらでしたか。",
                   "pauseAfterMs": 800
                 },
@@ -1921,7 +1921,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人が買ったシャツはいくらでしたか。",
                   "pauseAfterMs": 1200
                 }
@@ -1978,7 +1978,7 @@
               "spokenQuestion": "男の人は土曜日の午後、まず何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は土曜日の午後、まず何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -2023,7 +2023,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は土曜日の午後、まず何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -2080,7 +2080,7 @@
               "spokenQuestion": "女の人はスーパーで何を買いますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人はスーパーで何を買いますか。",
                   "pauseAfterMs": 800
                 },
@@ -2125,7 +2125,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人はスーパーで何を買いますか。",
                   "pauseAfterMs": 1200
                 }
@@ -2182,7 +2182,7 @@
               "spokenQuestion": "男の人は図書館へ行く前に何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は図書館へ行く前に何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -2227,7 +2227,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は図書館へ行く前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -2262,17 +2262,17 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題三です。絵を見てください。場面に合う言い方を一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "友達の家に着きました。玄関で友達のお母さんが出てきました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -2333,12 +2333,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "先生が重い本を持ってくれました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -2389,12 +2389,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "友達と話しているとき、うっかり友達の足を踏んでしまいました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -2445,12 +2445,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "店で買い物をして、店員から品物を受け取りました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -2501,12 +2501,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "朝、学校で先生に会いました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -2554,12 +2554,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題四です。これから話を聞きます。それに対する返事として最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "毎晩、何時に寝ますか。",
                   "pauseAfterMs": 520
                 },
@@ -2606,7 +2606,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "「山」という漢字は何と読みますか。",
                   "pauseAfterMs": 520
                 },
@@ -2653,7 +2653,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "昼ごはんを食べたのは何時ですか。",
                   "pauseAfterMs": 520
                 },
@@ -2699,7 +2699,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "駅までどのくらいかかりますか。",
                   "pauseAfterMs": 520
                 },
@@ -2746,7 +2746,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "すみません、窓を開けてくださいませんか。",
                   "pauseAfterMs": 520
                 },
@@ -2793,7 +2793,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "日曜日は何をしますか。",
                   "pauseAfterMs": 520
                 },
@@ -4044,12 +4044,12 @@
               "spokenQuestion": "男の人は、まず何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、まず何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -4074,7 +4074,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、まず何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4115,7 +4115,7 @@
               "spokenQuestion": "女の人は、昼ごはんのあと、どこへ行きますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、昼ごはんのあと、どこへ行きますか。",
                   "pauseAfterMs": 800
                 },
@@ -4140,7 +4140,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、昼ごはんのあと、どこへ行きますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4181,7 +4181,7 @@
               "spokenQuestion": "二人は何時に会いますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は何時に会いますか。",
                   "pauseAfterMs": 800
                 },
@@ -4206,7 +4206,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は何時に会いますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4246,7 +4246,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、銀行のあと、どこへ行きますか。",
                   "pauseAfterMs": 800
                 },
@@ -4271,7 +4271,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、銀行のあと、どこへ行きますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4312,7 +4312,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、家を出る前に何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -4337,7 +4337,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、家を出る前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4378,7 +4378,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、本を返す前に何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -4403,7 +4403,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、本を返す前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4444,7 +4444,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は、駅に着いてからまず何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -4469,7 +4469,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は、駅に着いてからまず何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4507,7 +4507,7 @@
               "spokenQuestion": "映画は何時に始まりますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題二です。まず、質問を聞いてください。話を聞いて、質問の答えとして最もよいものを一つ選んでください。",
                   "pauseAfterMs": 1000
                 },
@@ -4564,7 +4564,7 @@
               "spokenQuestion": "りんごはいくらですか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "りんごはいくらですか。",
                   "pauseAfterMs": 800
                 },
@@ -4584,7 +4584,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "りんごはいくらですか。",
                   "pauseAfterMs": 1200
                 }
@@ -4621,7 +4621,7 @@
               "spokenQuestion": "日曜日の午後の天気はどうですか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "日曜日の午後の天気はどうですか。",
                   "pauseAfterMs": 800
                 },
@@ -4641,7 +4641,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "日曜日の午後の天気はどうですか。",
                   "pauseAfterMs": 1200
                 }
@@ -4677,7 +4677,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "バスは何時に出ますか。",
                   "pauseAfterMs": 800
                 },
@@ -4697,7 +4697,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "バスは何時に出ますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4734,7 +4734,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、何曜日に休みますか。",
                   "pauseAfterMs": 800
                 },
@@ -4754,7 +4754,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、何曜日に休みますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4791,7 +4791,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、どの部屋に住んでいますか。",
                   "pauseAfterMs": 800
                 },
@@ -4811,7 +4811,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、どの部屋に住んでいますか。",
                   "pauseAfterMs": 1200
                 }
@@ -4844,17 +4844,17 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題三です。絵を見てください。場面に合う言い方を一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "友達の家に着きました。友達のお母さんが出てきました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -4905,12 +4905,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "先生に、もう一度ゆっくり話してほしいです。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -4961,12 +4961,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "友達がプレゼントをくれました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -5020,12 +5020,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "友達の誕生日パーティーに招待されました。友達に会いました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -5076,12 +5076,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "友達が自分のかさを貸してくれました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -5129,12 +5129,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題四です。これから話を聞きます。それに対する返事として最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "すみません、トイレはどこですか。",
                   "pauseAfterMs": 520
                 },
@@ -5181,7 +5181,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "昼ごはんを食べたのは何時ですか。",
                   "pauseAfterMs": 520
                 },
@@ -5228,7 +5228,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "図書館へ何をしに行きますか。",
                   "pauseAfterMs": 520
                 },
@@ -5274,7 +5274,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "駅までどのくらいかかりますか。",
                   "pauseAfterMs": 520
                 },
@@ -5321,7 +5321,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "コーヒーに砂糖を少し入れてもらえますか。",
                   "pauseAfterMs": 520
                 },
@@ -5368,7 +5368,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "切符はどこで買えますか。",
                   "pauseAfterMs": 520
                 },
@@ -8319,12 +8319,12 @@
               "spokenQuestion": "男の人は、授業のあと、まずどこへ行きますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "大学で、男の学生と女の学生が話しています。男の学生は、授業のあと、まずどこへ行きますか。",
                   "pauseAfterMs": 850
                 },
@@ -8369,7 +8369,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の学生は、授業のあと、まずどこへ行きますか。",
                   "pauseAfterMs": 1200
                 }
@@ -8418,7 +8418,7 @@
               "spokenQuestion": "男の人は、旅行に何を持って行くことにしましたか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "旅行に行く男の人と女の人が、持って行く物について話しています。男の人は、旅行に何を持って行くことにしましたか。",
                   "pauseAfterMs": 850
                 },
@@ -8453,7 +8453,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、旅行に何を持って行くことにしましたか。",
                   "pauseAfterMs": 1200
                 }
@@ -8498,7 +8498,7 @@
               "spokenQuestion": "女の人は、駅までどうやって行くことにしましたか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "駅へ向かっている女の人と男の人が話しています。女の人は、駅までどうやって行くことにしましたか。",
                   "pauseAfterMs": 850
                 },
@@ -8528,7 +8528,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、駅までどうやって行くことにしましたか。",
                   "pauseAfterMs": 1200
                 }
@@ -8581,7 +8581,7 @@
               "spokenQuestion": "男の人は、会議の前にまず何をしなければなりませんか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "会社で、男の人と女の人が会議の資料について話しています。男の人は、会議の前にまず何をしなければなりませんか。",
                   "pauseAfterMs": 850
                 },
@@ -8621,7 +8621,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、会議の前にまず何をしなければなりませんか。",
                   "pauseAfterMs": 1200
                 }
@@ -8670,7 +8670,7 @@
               "spokenQuestion": "二人は、いつ美術館で会うことにしましたか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人と女の人が、美術館へ行く日を相談しています。二人は、いつ美術館で会うことにしましたか。",
                   "pauseAfterMs": 850
                 },
@@ -8705,7 +8705,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は、いつ美術館で会うことにしましたか。",
                   "pauseAfterMs": 1200
                 }
@@ -8750,7 +8750,7 @@
               "spokenQuestion": "男の人は、このあとどこへ行きますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "駅で、男の人と女の人が話しています。男の人は、このあとどこへ行きますか。",
                   "pauseAfterMs": 850
                 },
@@ -8785,7 +8785,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、このあとどこへ行きますか。",
                   "pauseAfterMs": 1200
                 }
@@ -8837,7 +8837,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "会社で、男の人と女の人が会議の資料について話しています。男の人は、資料を印刷する前に何をしますか。",
                   "pauseAfterMs": 850
                 },
@@ -8877,7 +8877,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、資料を印刷する前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -8926,7 +8926,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "旅行に出かける男の人と女の人が、駅に着いたあとの予定を話しています。二人は、駅に着いたあと、まず何をすることにしましたか。",
                   "pauseAfterMs": 850
                 },
@@ -8961,7 +8961,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は、駅に着いたあと、まず何をすることにしましたか。",
                   "pauseAfterMs": 1200
                 }
@@ -9011,12 +9011,12 @@
               "spokenQuestion": "男の人は、資料を送る前に何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題二です。まず、質問を聞いてください。話を聞いて、答えを一つ選んでください。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "会社で、男の人と女の人が明日の発表の資料について話しています。男の人は、資料を送る前に何をしますか。",
                   "pauseAfterMs": 850
                 },
@@ -9051,7 +9051,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、資料を送る前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -9096,7 +9096,7 @@
               "spokenQuestion": "料理が来るまで、注文してから全部で何分かかりますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "レストランで、客と店員が話しています。料理が来るまで、注文してから全部で何分ぐらいかかりますか。",
                   "pauseAfterMs": 850
                 },
@@ -9141,7 +9141,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "料理が来るまで、注文してから全部で何分ぐらいかかりますか。",
                   "pauseAfterMs": 1200
                 }
@@ -9190,7 +9190,7 @@
               "spokenQuestion": "新しい日本語クラスは、何曜日と何曜日にありますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "日本語学校で、男の人と女の人がクラスの時間について話しています。新しい日本語クラスは、何曜日と何曜日にありますか。",
                   "pauseAfterMs": 850
                 },
@@ -9225,7 +9225,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "新しい日本語クラスは、何曜日と何曜日にありますか。",
                   "pauseAfterMs": 1200
                 }
@@ -9274,7 +9274,7 @@
               "spokenQuestion": "次の駅で急行に乗り換えた場合、空港まであと何分かかりますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "電車の中で、女の人が男の人に空港までの行き方を聞いています。次の駅で急行に乗り換えた場合、空港まであと何分かかりますか。",
                   "pauseAfterMs": 850
                 },
@@ -9309,7 +9309,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "次の駅で急行に乗り換えた場合、空港まであと何分かかりますか。",
                   "pauseAfterMs": 1200
                 }
@@ -9358,7 +9358,7 @@
               "spokenQuestion": "男の人は、旅行中、毎朝何をしていましたか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "旅行から帰った男の人に、女の人が話を聞いています。男の人は、旅行中、毎朝何をしていましたか。",
                   "pauseAfterMs": 850
                 },
@@ -9398,7 +9398,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、旅行中、毎朝何をしていましたか。",
                   "pauseAfterMs": 1200
                 }
@@ -9443,7 +9443,7 @@
               "spokenQuestion": "男の人は、いつ書類を出すことにしましたか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "日本語学校で、男の人と女の人が書類を出す日について話しています。男の人は、いつ書類を出すことにしましたか。",
                   "pauseAfterMs": 850
                 },
@@ -9473,7 +9473,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、いつ書類を出すことにしましたか。",
                   "pauseAfterMs": 1200
                 }
@@ -9522,7 +9522,7 @@
               "spokenQuestion": "昼の定食に飲み物をつけると、いくらになりますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人と女の人が、新しいレストランのメニューについて話しています。昼の定食に飲み物をつけると、いくらになりますか。",
                   "pauseAfterMs": 850
                 },
@@ -9557,7 +9557,7 @@
                   "pauseAfterMs": 560
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "昼の定食に飲み物をつけると、いくらになりますか。",
                   "pauseAfterMs": 1200
                 }
@@ -9589,12 +9589,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題三です。場面を聞いて、最もよい言い方を一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "友達の家に初めて招待されました。玄関で友達のお母さんが「どうぞ」と言っています。何と言いますか。",
                   "pauseAfterMs": 750
                 },
@@ -9641,7 +9641,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "レストランで、店員が水を持ってきてくれました。受け取ったとき、何と言いますか。",
                   "pauseAfterMs": 750
                 },
@@ -9688,7 +9688,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "友達が新しい服を着ています。よく似合っているので、ほめたいです。何と言いますか。",
                   "pauseAfterMs": 750
                 },
@@ -9735,7 +9735,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "友達が駅まで車で送ってくれました。車を降りるとき、お礼を言いたいです。何と言いますか。",
                   "pauseAfterMs": 750
                 },
@@ -9782,7 +9782,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "今日、別の支店から来た人を初めて紹介されました。最初に何と言いますか。",
                   "pauseAfterMs": 750
                 },
@@ -9829,12 +9829,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題四です。これから短い話を聞きます。それに対する返事として、最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "駅まで行きたいんですが、どのバスに乗ればいいですか。",
                   "pauseAfterMs": 650
                 },
@@ -9881,7 +9881,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "明日の会議は、何時からでしたか。",
                   "pauseAfterMs": 650
                 },
@@ -9928,7 +9928,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "明日の会議に出られなくなりました。田中さんに伝えていただけませんか。",
                   "pauseAfterMs": 650
                 },
@@ -9975,7 +9975,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "このシャツ、少し大きいんですが、ほかのサイズはありますか。",
                   "pauseAfterMs": 650
                 },
@@ -10022,7 +10022,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "すみません。この近くの駐車場はどこですか。",
                   "pauseAfterMs": 650
                 },
@@ -10069,7 +10069,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "映画のチケット、何時からの回を買ったの？",
                   "pauseAfterMs": 650
                 },
@@ -10116,7 +10116,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "すみません。この「駅」という漢字は、何と読みますか。",
                   "pauseAfterMs": 650
                 },
@@ -10163,7 +10163,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "部長にこの書類を渡しておいてくれませんか。",
                   "pauseAfterMs": 650
                 },
@@ -11299,12 +11299,12 @@
               "spokenQuestion": "男の人は、まず何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、まず何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -11329,7 +11329,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、まず何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -11366,7 +11366,7 @@
               "spokenQuestion": "二人は駅に着いたあと、まず何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は駅に着いたあと、まず何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -11386,7 +11386,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は駅に着いたあと、まず何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -11427,7 +11427,7 @@
               "spokenQuestion": "男の人は、どんな紙を使いますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、どんな紙を使いますか。",
                   "pauseAfterMs": 800
                 },
@@ -11452,7 +11452,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、どんな紙を使いますか。",
                   "pauseAfterMs": 1200
                 }
@@ -11489,7 +11489,7 @@
               "spokenQuestion": "雨が強い場合、二人はどうしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "雨が強い場合、二人はどうしますか。",
                   "pauseAfterMs": 800
                 },
@@ -11509,7 +11509,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "雨が強い場合、二人はどうしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -11546,7 +11546,7 @@
               "spokenQuestion": "男の人は、コピーをしたあと何をしますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、コピーをしたあと何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -11566,7 +11566,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、コピーをしたあと何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -11603,7 +11603,7 @@
               "spokenQuestion": "二人は何時に駅に集まりますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は何時に駅に集まりますか。",
                   "pauseAfterMs": 800
                 },
@@ -11623,7 +11623,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は何時に駅に集まりますか。",
                   "pauseAfterMs": 1200
                 }
@@ -11663,7 +11663,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、出発する前に何を確認しますか。",
                   "pauseAfterMs": 800
                 },
@@ -11688,7 +11688,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "女の人は、出発する前に何を確認しますか。",
                   "pauseAfterMs": 1200
                 }
@@ -11729,7 +11729,7 @@
               "responseMode": "printed-options",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、レポートを出す前に何をしますか。",
                   "pauseAfterMs": 800
                 },
@@ -11754,7 +11754,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "男の人は、レポートを出す前に何をしますか。",
                   "pauseAfterMs": 1200
                 }
@@ -11800,7 +11800,7 @@
               "spokenQuestion": "バスは何時に出ますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題二です。まず、質問を聞いてください。話を聞いて、質問の答えとして最もよいものを一つ選んでください。",
                   "pauseAfterMs": 1000
                 },
@@ -11875,7 +11875,7 @@
               "spokenQuestion": "シャツはいくらで買えますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "シャツはいくらで買えますか。",
                   "pauseAfterMs": 800
                 },
@@ -11905,7 +11905,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "シャツはいくらで買えますか。",
                   "pauseAfterMs": 1200
                 }
@@ -11946,7 +11946,7 @@
               "spokenQuestion": "歩いて会場までどのくらいかかりますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "歩いて会場までどのくらいかかりますか。",
                   "pauseAfterMs": 800
                 },
@@ -11971,7 +11971,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "歩いて会場までどのくらいかかりますか。",
                   "pauseAfterMs": 1200
                 }
@@ -12016,7 +12016,7 @@
               "spokenQuestion": "二人は何時に集まりますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は何時に集まりますか。",
                   "pauseAfterMs": 800
                 },
@@ -12046,7 +12046,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は何時に集まりますか。",
                   "pauseAfterMs": 1200
                 }
@@ -12087,7 +12087,7 @@
               "spokenQuestion": "セールはいつまでですか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "セールはいつまでですか。",
                   "pauseAfterMs": 800
                 },
@@ -12112,7 +12112,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "セールはいつまでですか。",
                   "pauseAfterMs": 1200
                 }
@@ -12153,7 +12153,7 @@
               "spokenQuestion": "二人は駅までどうやって行きますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は駅までどうやって行きますか。",
                   "pauseAfterMs": 800
                 },
@@ -12178,7 +12178,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "二人は駅までどうやって行きますか。",
                   "pauseAfterMs": 1200
                 }
@@ -12219,7 +12219,7 @@
               "spokenQuestion": "会議はいつありますか。",
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "会議はいつありますか。",
                   "pauseAfterMs": 800
                 },
@@ -12244,7 +12244,7 @@
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "会議はいつありますか。",
                   "pauseAfterMs": 1200
                 }
@@ -12276,17 +12276,17 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題三です。絵を見てください。場面に合う言い方を一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "友達が引っ越しを手伝ってくれました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -12337,12 +12337,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "店で買った商品に問題があり、店員に交換をお願いしたいです。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -12393,12 +12393,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "友達の家に招待されて、帰る時間になりました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -12449,12 +12449,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "会議で自分の意見を言う前に、相手に話してもいいか聞きたいです。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -12505,12 +12505,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "会社で、同僚が仕事を手伝ってくれました。",
                   "pauseAfterMs": 520
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この人は何と言いますか。",
                   "pauseAfterMs": 700
                 },
@@ -12561,12 +12561,12 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "問題四です。これから話を聞きます。それに対する返事として最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この書類はいつまでに出せばいいですか。",
                   "pauseAfterMs": 520
                 },
@@ -12613,7 +12613,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "駅までどうやって行けばいいですか。",
                   "pauseAfterMs": 520
                 },
@@ -12660,7 +12660,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "すみません、もう少しゆっくり話していただけませんか。",
                   "pauseAfterMs": 520
                 },
@@ -12707,7 +12707,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "土曜日は何をするつもりですか。",
                   "pauseAfterMs": 520
                 },
@@ -12754,7 +12754,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "このバスは駅の前に止まりますか。",
                   "pauseAfterMs": 520
                 },
@@ -12801,7 +12801,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "明日のパーティーは何時からですか。",
                   "pauseAfterMs": 520
                 },
@@ -12848,7 +12848,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "male",
+                  "speaker": "narrator",
                   "jp": "この書類をいつまでに出せばいいですか。",
                   "pauseAfterMs": 520
                 },
@@ -12894,7 +12894,7 @@
               ],
               "audioScript": [
                 {
-                  "speaker": "female",
+                  "speaker": "narrator",
                   "jp": "この仕事は、あとどのくらいで終わりそうですか。",
                   "pauseAfterMs": 520
                 },
