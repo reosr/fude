@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:26:22+00:00",
+  "updated_at": "2026-12-01T21:27:41+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -7354,6 +7354,174 @@
         }
       ],
       "generated_at": "2026-12-01T21:26:22+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q11.mp3": {
+      "fingerprint": "99668a73e1ec9e15a90d5e10b2855b84ddb18e1cb2813afc42773c6d4b2d31d6",
+      "output": "audio/jlpt-rebuild/n4/set2-q11.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_c",
+        "adult_female": "adult_female_b"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "elderly_male_c",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.85,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "歩いて会場までどのくらいかかりますか。",
+          "take": 1,
+          "tts_text": "歩いて会場までどのくらいかかりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "歩いて会場までどのくらいかかりますか?",
+          "synthesis_duration_seconds": 2.49,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.85,
+            "output_duration_seconds": 2.85,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.86,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "駅から会場までは、歩いてどのくらいかかりますか。",
+          "take": 1,
+          "tts_text": "駅から会場までは、歩いてどのくらいかかりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "駅から会場までは歩いてどのくらいかかりますか?",
+          "synthesis_duration_seconds": 3.5,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.86,
+            "output_duration_seconds": 3.86,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 6.03,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "まっすぐ行けば十分ぐらいです。バスなら五分ですが、今日は道が混んでいます。",
+          "take": 1,
+          "tts_text": "まっすぐ行けば十分ぐらいです。バスなら五分ですが、今日は道が混んでいます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "まっすぐ行けば十分ぐらいです バスなら5分ですが今日は道が混んでいます",
+          "synthesis_duration_seconds": 5.67,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.03,
+            "output_duration_seconds": 6.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.98,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "バスを待つ時間もありますね。",
+          "take": 1,
+          "tts_text": "バスを待つ時間もありますね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "バスを待つ時間もありますね。",
+          "synthesis_duration_seconds": 1.62,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.98,
+            "output_duration_seconds": 1.98,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.32,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "そうですね。歩いたほうが早いかもしれません。",
+          "take": 1,
+          "tts_text": "そうですね。歩いたほうが早いかもしれません。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうですね 歩いた方が早いかもしれません",
+          "synthesis_duration_seconds": 2.96,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.32,
+            "output_duration_seconds": 3.32,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.85,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "歩いて会場までどのくらいかかりますか。",
+          "take": 1,
+          "tts_text": "歩いて会場までどのくらいかかりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "歩いて会場までどのくらいかかりますか?",
+          "synthesis_duration_seconds": 2.49,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.85,
+            "output_duration_seconds": 2.85,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T21:27:41+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
