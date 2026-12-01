@@ -2109,7 +2109,12 @@
                 },
                 {
                   "speaker": "male",
-                  "jp": "二番。いただきます",
+                  "jp": "二番。",
+                  "pauseAfterMs": 250
+                },
+                {
+                  "speaker": "male",
+                  "jp": "いただきます",
                   "pauseAfterMs": 900
                 },
                 {
