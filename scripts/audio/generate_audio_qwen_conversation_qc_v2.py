@@ -206,6 +206,16 @@ def build_verifier(model_name: str):
         # Remove punctuation/spacing, transliterate kanji/katakana, then normalize
         # katakana to hiragana so ASR and source can be compared phonetically.
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
+        # Normalize Japanese answer labels and Arabic-digit transcripts.
+        number_labels = {
+            "??": "1?", "??": "2?", "??": "3?",
+            "??": "4?", "??": "5?", "??": "6?",
+            "??": "7?", "??": "8?", "??": "9?",
+            "??": "10?",
+        }
+        for japanese, digits in number_labels.items():
+            text = text.replace(japanese, digits)
+
         hira = "".join(part["hira"] for part in kks.convert(text))
         return "".join(
             chr(ord(ch) - 0x60) if 0x30A1 <= ord(ch) <= 0x30F6 else ch
