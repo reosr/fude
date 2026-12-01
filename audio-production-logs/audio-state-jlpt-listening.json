@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:15:16+00:00",
+  "updated_at": "2026-12-01T19:21:52+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -2025,6 +2025,274 @@
         }
       ],
       "generated_at": "2026-12-01T19:15:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q10.mp3": {
+      "fingerprint": "83fd7b0de82eb0388c1a4a7f68fcdc9e69b9b968bedd214b5a337d180fa9de66",
+      "output": "audio/jlpt-rebuild/n4/set1-q10.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "teen_male_a",
+        "adult_female": "child_female_b"
+      },
+      "voice_ids": [
+        "child_female_b",
+        "fude_default_female",
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.67,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "レストランで、客と店員が話しています。料理が来るまで、注文してから全部で何分ぐらいかかりますか。",
+          "take": 1,
+          "tts_text": "レストランで、客と店員が話しています。料理が来るまで、注文してから全部で何分ぐらいかかりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "レストランで客と店員が話しています 料理が来るまで注文してから全部で何分ぐらいかかりますか",
+          "synthesis_duration_seconds": 8.31,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.67,
+            "output_duration_seconds": 8.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 4.98,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "すみません。料理を注文してから、もう十五分ぐらいたちました。",
+          "take": 1,
+          "tts_text": "すみません。料理を注文してから、もう十五分ぐらいたちました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.971,
+          "verify_tail_ok": true,
+          "verify_heard_text": "すみません 料理を注文してからもう15分ぐらい経ちました",
+          "synthesis_duration_seconds": 4.62,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.98,
+            "output_duration_seconds": 4.98,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.42,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "お待たせして申し訳ありません。",
+          "take": 1,
+          "tts_text": "お待たせして申し訳ありません。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "お待たせして申し訳ありません",
+          "synthesis_duration_seconds": 2.06,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.42,
+            "output_duration_seconds": 2.42,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.63,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "少々お待ちください。",
+          "take": 1,
+          "tts_text": "少々お待ちください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "少々お待ちください",
+          "synthesis_duration_seconds": 1.27,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.63,
+            "output_duration_seconds": 1.63,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.01,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "すぐに確認してまいります。",
+          "take": 1,
+          "tts_text": "すぐに確認してまいります。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "すぐに確認してまいります",
+          "synthesis_duration_seconds": 1.65,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.01,
+            "output_duration_seconds": 2.01,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.18,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "あとどのくらいかかりそうですか。",
+          "take": 1,
+          "tts_text": "あとどのくらいかかりそうですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "あとどのくらいかかりそうですか?",
+          "synthesis_duration_seconds": 1.82,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.18,
+            "output_duration_seconds": 2.18,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.38,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "あと十分ほどでお持ちできます。",
+          "take": 1,
+          "tts_text": "あと十分ほどでお持ちできます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "あと10分ほどでお持ちできます!",
+          "synthesis_duration_seconds": 2.02,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.38,
+            "output_duration_seconds": 2.38,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.49,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "お飲み物を先にお持ちしましょうか。",
+          "take": 1,
+          "tts_text": "お飲み物を先にお持ちしましょうか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "お飲み物を先にお持ちしましょうか",
+          "synthesis_duration_seconds": 2.13,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.49,
+            "output_duration_seconds": 2.49,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.47,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "ありがとうございます。お願いします。",
+          "take": 1,
+          "tts_text": "ありがとうございます。お願いします。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ありがとうございます。お願いします。",
+          "synthesis_duration_seconds": 2.19,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.47,
+            "output_duration_seconds": 2.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.69,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "料理が来るまで、注文してから全部で何分ぐらいかかりますか。",
+          "take": 1,
+          "tts_text": "料理が来るまで、注文してから全部で何分ぐらいかかりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "料理 が 来る まで 注文 し て から 全部 で 何 分 ぐらい かかり ます か",
+          "synthesis_duration_seconds": 4.33,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 4.69,
+            "output_duration_seconds": 4.69,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T19:21:52+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
