@@ -1,15 +1,9 @@
 {
-  "started_at": "2026-12-01T21:49:53+00:00",
-  "finished_at": "2026-12-01T21:51:59+00:00",
+  "started_at": "2026-12-01T21:54:45+00:00",
+  "finished_at": "2026-12-01T21:55:35+00:00",
   "interrupted": false,
-  "requested_items": 2,
+  "requested_items": 1,
   "completed_items": 1,
-  "failed_items": 1,
-  "failures": [
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set2-q18.mp3",
-      "output": "audio/jlpt-rebuild/n4/set2-q18.mp3",
-      "error": "No acceptable take after 3 tries: take 1: Whisper text mismatch (similarity 0.86; expected='いちばんこんにちはありがとうございました'; heard='①こんにちはありがとうございました'; transcript='① 今日はありがとうございました'); take 2: Whisper text mismatch (similarity 0.86; expected='いちばんこんにちはありがとうございました'; heard='①こんにちはありがとうございました'; transcript='① 今日はありがとうございました'); take 3: Whisper text mismatch (similarity 0.86; expected='いちばんこんにちはありがとうございました'; heard='①こんにちはありがとうございました'; transcript='① 今日はありがとうございました')"
-    }
-  ]
+  "failed_items": 0,
+  "failures": []
 }

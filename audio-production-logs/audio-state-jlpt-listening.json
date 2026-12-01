@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:51:59+00:00",
+  "updated_at": "2026-12-01T21:55:35+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -9785,6 +9785,149 @@
         }
       ],
       "generated_at": "2026-12-01T21:51:59+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q18.mp3": {
+      "fingerprint": "2e29260a8e7d3f94dfded7fc975def134507edc8f66194244ce1a99fa49f9673",
+      "output": "audio/jlpt-rebuild/n4/set2-q18.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "child_female_b",
+        "adult_male": "elderly_male_c"
+      },
+      "voice_ids": [
+        "child_female_b",
+        "elderly_male_c",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.77,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "友達の家に招待されて、帰る時間になりました。",
+          "take": 1,
+          "tts_text": "友達の家に招待されて、帰る時間になりました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "友達の家に招待されて、帰る時間になりました。",
+          "synthesis_duration_seconds": 3.41,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.77,
+            "output_duration_seconds": 3.77,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 1.93,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "この人は何と言いますか。",
+          "take": 1,
+          "tts_text": "この人は何と言いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "この人は何と言いますか?",
+          "synthesis_duration_seconds": 1.57,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 1.93,
+            "output_duration_seconds": 1.93,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.95,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "いちばん、今日はありがとうございました。",
+          "take": 1,
+          "tts_text": "いちばん、今日はありがとうございました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "① 今日はありがとうございました",
+          "synthesis_duration_seconds": 2.59,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.95,
+            "output_duration_seconds": 2.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.01,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "にばん、お待たせしました。",
+          "take": 1,
+          "tts_text": "にばん、お待たせしました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番お待たせしました",
+          "synthesis_duration_seconds": 1.65,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.01,
+            "output_duration_seconds": 2.01,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.71,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "さんばん、いただきます。",
+          "take": 1,
+          "tts_text": "さんばん、いただきます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番いただきます",
+          "synthesis_duration_seconds": 1.47,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.71,
+            "output_duration_seconds": 1.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T21:55:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
