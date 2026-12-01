@@ -313,35 +313,45 @@ def add_stories(builder: ManifestBuilder) -> None:
 
 
 def add_jlpt_listening(builder: ManifestBuilder) -> None:
+    """Build one complete spoken recording per JLPT listening question.
+
+    New JLPT data uses audioScript so the generated recording includes the
+    spoken prompt, dialogue, repeated prompt (Parts 1/2), and spoken choices
+    (Parts 3/4). Older entries still fall back to dialogue for compatibility.
+    """
     path = ROOT / "data" / "jlpt.json"
     levels = read_json(path)
 
     for level_data in levels:
-        level = str(level_data.get("level") or "").lower()
         for test_set in level_data.get("sets", []):
             questions = test_set.get("sections", {}).get("listening", [])
             for question in questions:
                 audio_url = question.get("audioUrl")
+                audio_script = question.get("audioScript")
                 dialogue = question.get("dialogue") or []
-                if not audio_url or not dialogue:
+                source_lines = audio_script if isinstance(audio_script, list) and audio_script else dialogue
+                if not audio_url or not source_lines:
                     continue
 
                 segments = []
-                for line in dialogue:
+                for line in source_lines:
+                    if not isinstance(line, dict):
+                        continue
                     speaker = str(line.get("speaker") or "").strip()
                     speaker_lower = speaker.lower()
-                    if speaker_lower in {"male", "pria", "otoko", "man"}:
+                    if speaker_lower in {"male", "man", "pria", "otoko"}:
                         role = "adult_male"
-                    elif speaker_lower in {"female", "perempuan", "onna", "woman"}:
-                        role = "adult_female"
                     else:
                         role = "adult_female"
+                    spoken = line.get("jp") or line.get("text") or ""
+                    if not str(spoken).strip():
+                        continue
                     segments.append({
-                        "text": line.get("jp", ""),
+                        "text": spoken,
                         "speaker": speaker or None,
                         "voice_role": role,
-                        "voice_role_source": "jlpt-dialogue-label",
-                        "pause_after_ms": 500,
+                        "voice_role_source": "jlpt-official-audio-script" if audio_script else "jlpt-legacy-dialogue",
+                        "pause_after_ms": int(line.get("pauseAfterMs", line.get("pause_after_ms", 500)) or 0),
                     })
 
                 output = str(audio_url).lstrip("/")

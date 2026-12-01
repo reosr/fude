@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-12-01T13:19:06+00:00",
+  "finished_at": "2026-12-01T13:19:16+00:00",
+  "interrupted": true,
+  "requested_items": 1,
+  "completed_items": 0,
+  "failed_items": 0,
+  "failures": []
+}

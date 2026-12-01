@@ -8,6 +8,9 @@ import AudioSpeedControl from "@/components/AudioSpeedControl";
 interface FudeAudioPlayerProps {
   src: string;
   onUnavailable?: () => void;
+  examMode?: boolean;
+  alreadyPlayed?: boolean;
+  onPlaybackComplete?: () => void;
 }
 
 function formatTime(seconds: number): string {
@@ -21,6 +24,9 @@ function formatTime(seconds: number): string {
 export default function FudeAudioPlayer({
   src,
   onUnavailable,
+  examMode = false,
+  alreadyPlayed = false,
+  onPlaybackComplete,
 }: FudeAudioPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const { speed } = useAudioSpeed();
@@ -28,18 +34,20 @@ export default function FudeAudioPlayer({
   const [isReady, setIsReady] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
+  const [hasPlayed, setHasPlayed] = useState(false);
+  const playbackLocked = examMode && (alreadyPlayed || hasPlayed);
 
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
 
-    audio.playbackRate = speed;
+    audio.playbackRate = examMode ? 1 : speed;
     audio.preservesPitch = true;
-  }, [speed]);
+  }, [speed, examMode]);
 
   const handleTogglePlayback = async () => {
     const audio = audioRef.current;
-    if (!audio || !isReady) return;
+    if (!audio || !isReady || playbackLocked) return;
 
     if (!audio.paused) {
       audio.pause();
@@ -50,6 +58,7 @@ export default function FudeAudioPlayer({
 
     try {
       await audio.play();
+      if (examMode) setHasPlayed(true);
     } catch {
       setIsPlaying(false);
     }
@@ -78,7 +87,7 @@ export default function FudeAudioPlayer({
         onLoadedMetadata={(event) => {
           const audio = event.currentTarget;
           const nextDuration = Number.isFinite(audio.duration) ? audio.duration : 0;
-          audio.playbackRate = speed;
+          audio.playbackRate = examMode ? 1 : speed;
           audio.preservesPitch = true;
           setDuration(nextDuration);
           setIsReady(true);
@@ -95,6 +104,7 @@ export default function FudeAudioPlayer({
         onEnded={() => {
           setIsPlaying(false);
           setCurrentTime(0);
+          onPlaybackComplete?.();
         }}
         onError={() => {
           setIsPlaying(false);
@@ -107,9 +117,9 @@ export default function FudeAudioPlayer({
         <button
           type="button"
           onClick={() => void handleTogglePlayback()}
-          disabled={!isReady}
-          aria-label={isPlaying ? "Jeda audio" : "Putar audio"}
-          title={isPlaying ? "Jeda audio" : "Putar audio"}
+          disabled={!isReady || playbackLocked}
+          aria-label={isPlaying ? "Jeda audio" : playbackLocked ? "Audio sudah diputar" : "Putar audio"}
+          title={isPlaying ? "Jeda audio" : playbackLocked ? "Audio sudah diputar" : "Putar audio"}
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#C93438] text-white shadow-md shadow-[#C93438]/25 transition-all hover:bg-[#B02A2E] active:scale-95 disabled:cursor-wait disabled:opacity-50"
         >
           {isPlaying
@@ -123,10 +133,16 @@ export default function FudeAudioPlayer({
               <Volume2 size={13} />
               Audio soal
             </span>
-            <AudioSpeedControl variant="compact" />
+            {examMode ? (
+              <span className="text-[10px] font-semibold text-[#8F8980]">
+                {isPlaying ? "Sedang diputar" : playbackLocked ? "Sudah diputar" : "Satu kali putar"}
+              </span>
+            ) : (
+              <AudioSpeedControl variant="compact" />
+            )}
           </div>
 
-          <input
+          {!examMode && <input
             type="range"
             min={0}
             max={duration || 0}
@@ -139,12 +155,14 @@ export default function FudeAudioPlayer({
             style={{
               background: `linear-gradient(to right, #C93438 0%, #C93438 ${progressPercent}%, #484139 ${progressPercent}%, #484139 100%)`,
             }}
-          />
+          />}
 
-          <div className="mt-1 flex items-center justify-between text-[10px] tabular-nums text-[#8F8980]">
-            <span>{formatTime(currentTime)}</span>
-            <span>{isReady ? formatTime(duration) : "Memuat audio..."}</span>
-          </div>
+          {!examMode && (
+            <div className="mt-1 flex items-center justify-between text-[10px] tabular-nums text-[#8F8980]">
+              <span>{formatTime(currentTime)}</span>
+              <span>{isReady ? formatTime(duration) : "Memuat audio..."}</span>
+            </div>
+          )}
         </div>
       </div>
     </div>

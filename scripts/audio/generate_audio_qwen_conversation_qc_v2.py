@@ -205,7 +205,111 @@ def build_verifier(model_name: str):
     def to_hira(text: str) -> str:
         # Remove punctuation/spacing, transliterate kanji/katakana, then normalize
         # katakana to hiragana so ASR and source can be compared phonetically.
+        # Normalize full-width Arabic digits.
+        text = "".join(
+            chr(ord(ch) - 0xFEE0)
+            if 0xFF10 <= ord(ch) <= 0xFF19 else ch
+            for ch in text
+        )
+
+        # Convert Arabic numerals to Japanese numeral kanji before
+        # phonetic comparison: 3?15? -> ?????, 10? -> ??.
+        digit_kanji = "\u96f6\u4e00\u4e8c\u4e09\u56db\u4e94\u516d\u4e03\u516b\u4e5d"
+        large_units = (
+            "", "\u4e07", "\u5104", "\u5146", "\u4eac"
+        )
+
+        def under_10000(value: int) -> str:
+            result = []
+            for base, unit in (
+                (1000, "\u5343"),
+                (100, "\u767e"),
+                (10, "\u5341"),
+                (1, ""),
+            ):
+                digit, value = divmod(value, base)
+                if not digit:
+                    continue
+                if base == 1 or digit != 1:
+                    result.append(digit_kanji[digit])
+                if unit:
+                    result.append(unit)
+            return "".join(result)
+
+        def number_to_kanji(token: str) -> str:
+            # Keep leading-zero codes as individual spoken digits.
+            if len(token) > 1 and token.startswith("0"):
+                return "".join(digit_kanji[int(ch)] for ch in token)
+
+            value = int(token)
+            if value == 0:
+                return digit_kanji[0]
+
+            if value >= 10000 ** len(large_units):
+                return token
+
+            result = []
+            for index in range(len(large_units) - 1, -1, -1):
+                group = (value // (10000 ** index)) % 10000
+                if not group:
+                    continue
+
+                if index > 0 and group == 1:
+                    group_text = digit_kanji[1]
+                else:
+                    group_text = under_10000(group)
+
+                result.append(group_text + large_units[index])
+
+            return "".join(result)
+
+        # Handle decimal notation before integer notation.
+        def normalize_decimal(match):
+            whole = number_to_kanji(match.group(1))
+            fraction = "".join(
+                digit_kanji[int(ch)] for ch in match.group(2)
+            )
+            return whole + "\u70b9" + fraction
+
+        text = re.sub(
+            r"(?<![A-Za-z0-9])([0-9]+)\.([0-9]+)(?![A-Za-z0-9])",
+            normalize_decimal,
+            text,
+        )
+
+        text = re.sub(
+            r"(?<![A-Za-z0-9])[0-9]+(?![A-Za-z0-9])",
+            lambda match: number_to_kanji(match.group(0)),
+            text,
+        )
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
+        # Normalize Japanese answer labels and Arabic-digit transcripts.
+        number_labels = {
+            "\u4e00\u756a": "\u3044\u3061\u3070\u3093",
+            "1\u756a": "\u3044\u3061\u3070\u3093",
+            "\u4e8c\u756a": "\u306b\u3070\u3093",
+            "2\u756a": "\u306b\u3070\u3093",
+            "2\u3070\u3093": "\u306b\u3070\u3093",
+            "\u4e09\u756a": "\u3055\u3093\u3070\u3093",
+            "3\u756a": "\u3055\u3093\u3070\u3093",
+            "\u56db\u756a": "\u3088\u3093\u3070\u3093",
+            "4\u756a": "\u3088\u3093\u3070\u3093",
+            "\u4e94\u756a": "\u3054\u3070\u3093",
+            "5\u756a": "\u3054\u3070\u3093",
+            "\u516d\u756a": "\u308d\u304f\u3070\u3093",
+            "6\u756a": "\u308d\u304f\u3070\u3093",
+            "\u4e03\u756a": "\u306a\u306a\u3070\u3093",
+            "7\u756a": "\u306a\u306a\u3070\u3093",
+            "\u516b\u756a": "\u306f\u3061\u3070\u3093",
+            "8\u756a": "\u306f\u3061\u3070\u3093",
+            "\u4e5d\u756a": "\u304d\u3085\u3046\u3070\u3093",
+            "9\u756a": "\u304d\u3085\u3046\u3070\u3093",
+            "\u5341\u756a": "\u3058\u3085\u3046\u3070\u3093",
+            "10\u756a": "\u3058\u3085\u3046\u3070\u3093",
+        }
+        for japanese, kana in number_labels.items():
+            text = text.replace(japanese, kana)
+
         hira = "".join(part["hira"] for part in kks.convert(text))
         return "".join(
             chr(ord(ch) - 0x60) if 0x30A1 <= ord(ch) <= 0x30F6 else ch
@@ -671,7 +775,7 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
     normalizer = getattr(verifier, "normalize_text", None) if verifier is not None else None
     reading = normalizer(spoken) if callable(normalizer) else spoken
     expected = 0.1 + SEC_PER_MORA * mora_count(reading) + 0.25 * pauses
-    allowed_gap = MAX_INTERNAL_GAP + 0.4 * pauses + 0.12 * sum(1 for ch in spoken if ch in "っッ")
+    allowed_gap = float(quality.get("max_internal_gap", MAX_INTERNAL_GAP)) + 0.4 * pauses + 0.12 * sum(1 for ch in spoken if ch in "っッ")
 
     rejects: list[str] = []
     for take in range(1, takes + 1):
@@ -693,10 +797,10 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
         if stats is None:
             reason = "silent audio"
         elif stats["speech_seconds"] > (
-            expected * 1.8 + 0.5 if is_long else expected * MAX_RATIO + 0.15
+            expected * 1.8 + 0.5 if is_long else expected * float(quality.get("max_ratio", MAX_RATIO)) + 0.15
         ):
             reason = "too long (repeat/ramble?)"
-        elif stats["speech_seconds"] < expected * MIN_RATIO:
+        elif stats["speech_seconds"] < expected * float(quality.get("min_ratio", MIN_RATIO)):
             reason = "too short (cut off?)"
         elif stats["max_gap_seconds"] > (1.2 if is_long else allowed_gap):
             reason = "pause in the middle"
@@ -954,6 +1058,12 @@ def parse_args() -> argparse.Namespace:
                         help="Verify every synthesized segment with Japanese Whisper ASR (default: on; --no-verify disables)")
     parser.add_argument("--verify-threshold", type=float, default=0.88,
                         help="Minimum normalized transcript similarity when verification is enabled")
+    parser.add_argument("--min-duration-ratio", type=float, default=MIN_RATIO,
+                        help="Minimum observed/expected speech duration ratio")
+    parser.add_argument("--max-internal-gap", type=float, default=MAX_INTERNAL_GAP,
+                        help="Maximum permitted internal silence in seconds before punctuation allowances")
+    parser.add_argument("--max-duration-ratio", type=float, default=MAX_RATIO,
+                        help="Maximum observed/expected duration ratio for short items")
     parser.add_argument("--whisper-model", default="medium")
     parser.add_argument("--ffmpeg", default="ffmpeg", help="FFmpeg executable name or full path")
     return parser.parse_args()
@@ -999,12 +1109,21 @@ def main() -> int:
         state = load_state(args.state)
         if not 0.0 <= args.verify_threshold <= 1.0:
             raise ValueError("--verify-threshold must be between 0 and 1")
+        if not 0.0 < args.min_duration_ratio <= 1.0:
+            raise ValueError("--min-duration-ratio must be greater than 0 and at most 1")
+        if not 0.0 < args.max_internal_gap <= 3.0:
+            raise ValueError("--max-internal-gap must be greater than 0 and at most 3 seconds")
+        if not 0.5 <= args.max_duration_ratio <= 4.0:
+            raise ValueError("--max-duration-ratio must be between 0.5 and 4.0")
         verifier = build_verifier(args.whisper_model) if (args.verify and args.execute) else None
         config["_quality"] = {
             "takes": args.takes,
             "short_len": args.short_len,
             "suffix": args.short_suffix,
             "threshold": args.verify_threshold,
+            "min_ratio": args.min_duration_ratio,
+            "max_internal_gap": args.max_internal_gap,
+            "max_ratio": args.max_duration_ratio,
             "verify": args.verify,
             "verifier": verifier,
         }

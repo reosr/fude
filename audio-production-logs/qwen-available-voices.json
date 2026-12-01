@@ -1,0 +1,156 @@
+﻿{
+    "count":  25,
+    "default_voice":  "fude_default_female",
+    "voices":  [
+                   {
+                       "id":  "child_female_a",
+                       "age_group":  "child",
+                       "gender":  "female",
+                       "option":  "a"
+                   },
+                   {
+                       "id":  "child_female_b",
+                       "age_group":  "child",
+                       "gender":  "female",
+                       "option":  "b"
+                   },
+                   {
+                       "id":  "child_female_c",
+                       "age_group":  "child",
+                       "gender":  "female",
+                       "option":  "c"
+                   },
+                   {
+                       "id":  "child_male_a",
+                       "age_group":  "child",
+                       "gender":  "male",
+                       "option":  "a"
+                   },
+                   {
+                       "id":  "child_male_b",
+                       "age_group":  "child",
+                       "gender":  "male",
+                       "option":  "b"
+                   },
+                   {
+                       "id":  "child_male_c",
+                       "age_group":  "child",
+                       "gender":  "male",
+                       "option":  "c"
+                   },
+                   {
+                       "id":  "teen_female_a",
+                       "age_group":  "teen",
+                       "gender":  "female",
+                       "option":  "a"
+                   },
+                   {
+                       "id":  "teen_female_b",
+                       "age_group":  "teen",
+                       "gender":  "female",
+                       "option":  "b"
+                   },
+                   {
+                       "id":  "teen_female_c",
+                       "age_group":  "teen",
+                       "gender":  "female",
+                       "option":  "c"
+                   },
+                   {
+                       "id":  "teen_male_a",
+                       "age_group":  "teen",
+                       "gender":  "male",
+                       "option":  "a"
+                   },
+                   {
+                       "id":  "teen_male_b",
+                       "age_group":  "teen",
+                       "gender":  "male",
+                       "option":  "b"
+                   },
+                   {
+                       "id":  "teen_male_c",
+                       "age_group":  "teen",
+                       "gender":  "male",
+                       "option":  "c"
+                   },
+                   {
+                       "id":  "adult_female_a",
+                       "age_group":  "adult",
+                       "gender":  "female",
+                       "option":  "a"
+                   },
+                   {
+                       "id":  "adult_female_b",
+                       "age_group":  "adult",
+                       "gender":  "female",
+                       "option":  "b"
+                   },
+                   {
+                       "id":  "adult_female_c",
+                       "age_group":  "adult",
+                       "gender":  "female",
+                       "option":  "c"
+                   },
+                   {
+                       "id":  "adult_male_a",
+                       "age_group":  "adult",
+                       "gender":  "male",
+                       "option":  "a"
+                   },
+                   {
+                       "id":  "adult_male_b",
+                       "age_group":  "adult",
+                       "gender":  "male",
+                       "option":  "b"
+                   },
+                   {
+                       "id":  "adult_male_c",
+                       "age_group":  "adult",
+                       "gender":  "male",
+                       "option":  "c"
+                   },
+                   {
+                       "id":  "elderly_female_a",
+                       "age_group":  "elderly",
+                       "gender":  "female",
+                       "option":  "a"
+                   },
+                   {
+                       "id":  "elderly_female_b",
+                       "age_group":  "elderly",
+                       "gender":  "female",
+                       "option":  "b"
+                   },
+                   {
+                       "id":  "elderly_female_c",
+                       "age_group":  "elderly",
+                       "gender":  "female",
+                       "option":  "c"
+                   },
+                   {
+                       "id":  "elderly_male_a",
+                       "age_group":  "elderly",
+                       "gender":  "male",
+                       "option":  "a"
+                   },
+                   {
+                       "id":  "elderly_male_b",
+                       "age_group":  "elderly",
+                       "gender":  "male",
+                       "option":  "b"
+                   },
+                   {
+                       "id":  "elderly_male_c",
+                       "age_group":  "elderly",
+                       "gender":  "male",
+                       "option":  "c"
+                   },
+                   {
+                       "id":  "fude_default_female",
+                       "age_group":  "default",
+                       "gender":  "female",
+                       "option":  "default"
+                   }
+               ]
+}

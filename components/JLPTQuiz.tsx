@@ -1,6 +1,8 @@
 
 "use client";
 
+import Image from "next/image";
+
 import { notifyFudeLocalDataChanged } from "@/lib/supabase/events";
 import {
   awardJlptCompletionXpOnce,
@@ -36,8 +38,16 @@ interface Question {
   audioUrl?: string;
   dialogue?: { speaker: string; jp: string }[];
   itemType?: string;
+<<<<<<< HEAD
   mondai?: string;
   instruction?: string;
+=======
+  listeningPart?: 1 | 2 | 3 | 4;
+  responseMode?: "printed-options" | "illustration-audio-options" | "audio-only-options";
+  spokenQuestion?: string;
+  spokenOptions?: string[];
+  illustration?: { id?: string; description: string; asset: string };
+>>>>>>> origin/jlpt-listening-rebuild
 }
 
 type SectionId = "vocab" | "grammar" | "reading" | "listening";
@@ -319,6 +329,7 @@ export default function JLPTQuiz({
   const [showConfirm, setShowConfirm] = useState(false);
   const [storageError, setStorageError] = useState<string | null>(null);
   const [audioUnavailableUrl, setAudioUnavailableUrl] = useState<string | null>(null);
+  const [completedAudioUrl, setCompletedAudioUrl] = useState<string | null>(null);
   const [examDeadlines, setExamDeadlines] = useState<Partial<Record<ExamBlockId, number>>>({});
   const [expiredExamBlocks, setExpiredExamBlocks] = useState<ExamBlockId[]>([]);
   const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
@@ -777,6 +788,12 @@ export default function JLPTQuiz({
   const handleAnswer = (optIndex: number) => {
   if (isFinished || isPerfect || isActiveBlockExpired) return;
   if (currentQ?.audioUrl && audioUnavailableUrl === currentQ.audioUrl) return;
+  if (
+    isTimedExam &&
+    activeSection === "listening" &&
+    currentQ?.audioUrl &&
+    completedAudioUrl !== currentQ.audioUrl
+  ) return;
 
   const updatedAnswers = {
     ...userAnswers,
@@ -821,7 +838,12 @@ export default function JLPTQuiz({
   // ==========================================
   // NAVIGASI SOAL
   // ==========================================
-  const goToSection = (sectionId: SectionId) => {
+  const goToSection = (sectionId: SectionId, allowTimedTransition = false) => {
+    if (
+      isTimedExam &&
+      !allowTimedTransition &&
+      getExamBlockId(sectionId) !== activeExamBlock
+    ) return;
     if (isTimedExam && expiredExamBlocks.includes(getExamBlockId(sectionId))) return;
 
     const questions = testSet.sections?.[sectionId] || [];
@@ -839,6 +861,16 @@ export default function JLPTQuiz({
   };
 
   const hasPreviousQuestion = () => {
+    if (isTimedExam) {
+      // Listening is one-way; Grammar and Reading share one block.
+      if (activeExamBlock === "listening") return false;
+      if (currentIndex > 0) return true;
+      if (activeExamBlock === "grammar-reading") {
+        return activeSection === "reading" &&
+          (testSet.sections?.grammar || []).length > 0;
+      }
+      return false;
+    }
     if (currentIndex > 0) return true;
 
     const currentSectionIndex = SECTIONS.findIndex(
@@ -916,7 +948,7 @@ export default function JLPTQuiz({
   const handlePrimaryExamAction = () => {
     if (isActiveBlockExpired) {
       if (nextTimedSectionAfterExpiry) {
-        goToSection(nextTimedSectionAfterExpiry.id);
+        goToSection(nextTimedSectionAfterExpiry.id, true);
       } else {
         setShowConfirm(true);
       }
@@ -1142,6 +1174,7 @@ export default function JLPTQuiz({
                   );
                   const userAnswer =
                     userAnswers[section.id]?.[index];
+                  const reviewOptions = question.spokenOptions || question.options;
 
                   const isCorrect =
                     userAnswer === question.answer;
@@ -1221,6 +1254,54 @@ export default function JLPTQuiz({
                             romajiClassName="mt-1 text-xs italic text-[#A9A398]"
                           />
 
+                          {section.id === "listening" && question.dialogue && question.dialogue.length > 0 && (
+                            <div className="mb-4 rounded-lg border border-[#33312E] bg-[#121110]/50 p-3">
+                              <p className="mb-2 text-xs font-bold text-[#B8860B">
+                                TRANSKRIP AUDIO
+                              </p>
+                              <div className="space-y-2">
+                                {question.dialogue.map((line, lineIndex) => (
+                                  <p key={lineIndex} className="text-sm leading-relaxed text-[#D8D2C7]">
+                                    <span className="mr-2 font-bold text-[#D9AD42]">
+                                      {line.speaker === "male" || line.speaker === "man" || line.speaker === "Pria"
+                                        ? "Pria:"
+                                        : line.speaker === "female" || line.speaker === "woman" || line.speaker === "Wanita"
+                                          ? "Wanita:"
+                                          : String(line.speaker) + ":"}
+                                    </span>
+                                    <JapaneseReading showKana={false} showRomaji={false}
+                                      html={line.jp}
+                                      allowIndexFallback
+                                      contentClassName="inline font-mincho text-sm [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                                      kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]"
+                                      romajiClassName="mt-1 text-[10px] italic text-[#A9A398]"
+                                    />
+                                  </p>
+                                ))}
+                              </div>
+                              {question.spokenOptions && (
+                                <div className="mt-3 border-t border-[#33312E] pt-3">
+                                  <p className="mb-2 text-[11px] font-bold text-[#A3A099]">
+                                    PILIHAN YANG DIBACAKAN
+                                  </p>
+                                  <div className="space-y-1">
+                                    {reviewOptions.map((option, optionIndex) => (
+                                      <p key={optionIndex} className={optionIndex === question.answer ? "text-sm leading-relaxed font-bold text-green-400" : "text-sm leading-relaxed text-[#D8D2C7]"}>
+                                        <span className="mr-2 font-bold text-[#D9AD42]">{optionIndex + 1}.</span>
+                                        <JapaneseReading showKana={false} showRomaji={false}
+                                          html={option}
+                                          allowIndexFallback
+                                          contentClassName="inline font-mincho text-sm [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                                          kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]"
+                                          romajiClassName="mt-1 text-[10px] italic text-[#A9A398]"
+                                        />
+                                      </p>
+                                    ))}
+                                  </div>
+                                </div>
+                              )}
+                            </div>
+                          )}
                           <div className="space-y-1 text-sm mb-4">
                             <p className="text-[#A3A099]">
                               Jawaban kamu:{" "}
@@ -1230,9 +1311,9 @@ export default function JLPTQuiz({
                                 <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-md bg-[#B8860B]/15 px-1.5 text-xs font-bold text-[#D9AD42]">
                                   {userAnswer + 1}
                                 </span>
-                                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={question.options[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
+                                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
                               </span>
-                            ) : <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={question.options[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />}
+                            ) : <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />}
                               </span>
                             </p>
 
@@ -1243,7 +1324,7 @@ export default function JLPTQuiz({
                                   {question.type === "sentence-composition" && (
                                     <span className="mr-2 text-xs">Nomor {question.answer + 1}:</span>
                                   )}
-                                  <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={question.options[question.answer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
+                                  <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[question.answer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
                                 </span>
                               </p>
                             )}
@@ -1307,6 +1388,18 @@ export default function JLPTQuiz({
     userAnswers[activeSection]?.[currentIndex];
 
   const isAnswered = selectedAnswer !== undefined;
+  const isListeningExamItem = Boolean(
+    isTimedExam && activeSection === "listening" && currentQ?.listeningPart
+  );
+  const isListeningAudioReady = Boolean(
+    !isListeningExamItem ||
+    (currentQ?.audioUrl && completedAudioUrl === currentQ.audioUrl)
+  );
+  const showNumberedListeningOptions = Boolean(
+    isListeningExamItem &&
+    (currentQ?.responseMode === "illustration-audio-options" ||
+      currentQ?.responseMode === "audio-only-options")
+  );
   const showReadingHint = currentQ
     ? canShowAutomaticReadingHint(activeSection, currentQ.question, currentQ.itemType)
     : false;
@@ -1393,7 +1486,11 @@ export default function JLPTQuiz({
               <button
                 key={section.id}
                 onClick={() => goToSection(section.id)}
-                disabled={isTimedExam && expiredExamBlocks.includes(getExamBlockId(section.id))}
+                disabled={
+                  isTimedExam &&
+                  (expiredExamBlocks.includes(getExamBlockId(section.id)) ||
+                    getExamBlockId(section.id) !== activeExamBlock)
+                }
                 aria-current={isActive ? "step" : undefined}
                 className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all ${
                   isActive
@@ -1495,7 +1592,7 @@ export default function JLPTQuiz({
                     (section) => section.id === activeSection
                   )?.label}
                 </span>
-                {currentQ.itemType && getItemTypeLabel(currentQ.itemType) && (
+                {!isListeningExamItem && currentQ.itemType && getItemTypeLabel(currentQ.itemType) && (
                   <span className="rounded-md border border-[#33312E] bg-[#262523] px-2 py-1 text-[11px] font-semibold text-[#D9AD42]">
                     {getItemTypeLabel(currentQ.itemType)}
                   </span>
@@ -1543,6 +1640,36 @@ export default function JLPTQuiz({
               </div>
             )}
 
+            {isListeningExamItem && (
+              <div className="mb-5 flex items-center justify-center gap-3 rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/5 px-4 py-3">
+                <span className="text-sm font-black text-[#D9AD42]">
+                  問題{currentQ.listeningPart}
+                </span>
+                <span className="text-sm font-semibold text-[#C9C2B5]">
+                  {currentQ.listeningPart === 1
+                    ? "課題理解"
+                    : currentQ.listeningPart === 2
+                      ? "ポイント理解"
+                      : currentQ.listeningPart === 3
+                        ? "発話表現"
+                        : "即時応答"}
+                </span>
+              </div>
+            )}
+
+            {isListeningExamItem && currentQ.listeningPart === 3 && currentQ.illustration && (
+              <div className="mb-6 overflow-hidden rounded-xl border border-[#BDB8AE] bg-white p-3 shadow-inner">
+                <Image
+                  src={currentQ.illustration.asset}
+                  alt={currentQ.illustration.description}
+                  width={720}
+                  height={400}
+                  unoptimized
+                  className="mx-auto h-auto w-full max-w-2xl"
+                />
+              </div>
+            )}
+
             {currentQ.audioUrl && (
               <div className="bg-[#121110] border border-[#33312E] p-6 rounded-xl mb-6 flex flex-col items-center justify-center gap-4 shadow-inner">
                 {audioUnavailable ? (
@@ -1561,6 +1688,9 @@ export default function JLPTQuiz({
                   <FudeAudioPlayer
                     key={currentQ.audioUrl}
                     src={currentQ.audioUrl}
+                    examMode={isListeningExamItem}
+                    alreadyPlayed={completedAudioUrl === currentQ.audioUrl}
+                    onPlaybackComplete={() => setCompletedAudioUrl(currentQ.audioUrl ?? null)}
                     onUnavailable={() => setAudioUnavailableUrl(currentQ.audioUrl ?? null)}
                   />
                 )}
@@ -1586,12 +1716,14 @@ export default function JLPTQuiz({
               </div>
             )}
 
-            <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
-              html={currentQ.question}
-              contentClassName="text-xl md:text-2xl font-bold text-[#EAE6DD] mb-2 text-center leading-[2] font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
-              kanaClassName="mt-1 font-mincho text-sm md:text-base text-[#D6AD4F] text-center"
-              romajiClassName="mt-1 text-xs italic text-[#A9A398] text-center mb-6"
-            />
+            {!isListeningExamItem && (
+              <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
+                html={currentQ.question}
+                contentClassName="text-xl md:text-2xl font-bold text-[#EAE6DD] mb-2 text-center leading-[2] font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                kanaClassName="mt-1 font-mincho text-sm md:text-base text-[#D6AD4F] text-center"
+                romajiClassName="mt-1 text-xs italic text-[#A9A398] text-center mb-6"
+              />
+            )}
 
             {currentQ.type === "sentence-composition" ? (
               <div className="mb-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -1603,7 +1735,7 @@ export default function JLPTQuiz({
                       key={index}
                       type="button"
                       onClick={() => handleAnswer(index)}
-                      disabled={audioUnavailable || isActiveBlockExpired}
+                      disabled={audioUnavailable || isActiveBlockExpired || (isListeningExamItem && !isListeningAudioReady)}
                       aria-label={`Pilih potongan nomor ${index + 1}`}
                       className={`flex min-h-[68px] w-full items-center gap-3 rounded-xl border px-4 py-4 text-left transition-all ${isSelected
                         ? "border-[#C93438] bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20"
@@ -1625,6 +1757,28 @@ export default function JLPTQuiz({
                   );
                 })}
               </div>
+            ) : showNumberedListeningOptions ? (
+              <div className="mb-8 grid grid-cols-3 gap-3">
+                {currentQ.options.map((option, index) => {
+                  const isSelected = selectedAnswer === index;
+                  return (
+                    <button
+                      key={index}
+                      type="button"
+                      onClick={() => handleAnswer(index)}
+                      disabled={audioUnavailable || isActiveBlockExpired || !isListeningAudioReady}
+                      aria-label={`Pilih jawaban nomor ${index + 1}`}
+                      className={`flex min-h-24 items-center justify-center rounded-xl border text-2xl font-black transition-all ${
+                        isSelected
+                          ? "border-[#C93438] bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20"
+                          : "border-[#33312E] bg-[#262523] text-[#EAE6DD] hover:border-[#C93438]"
+                      } disabled:cursor-not-allowed disabled:opacity-50`}
+                    >
+                      {index + 1}
+                    </button>
+                  );
+                })}
+              </div>
             ) : (
               <div className="space-y-3 mb-8">
                 {currentQ.options.map((option, index) => {
@@ -1642,7 +1796,7 @@ export default function JLPTQuiz({
                     <button
                       key={index}
                       onClick={() => handleAnswer(index)}
-                      disabled={audioUnavailable || isActiveBlockExpired}
+                      disabled={audioUnavailable || isActiveBlockExpired || (isListeningExamItem && !isListeningAudioReady)}
                       className={`w-full text-left px-5 py-4 rounded-xl border transition-all text-base md:text-lg font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B] ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
                     >
                       <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
@@ -1670,7 +1824,7 @@ export default function JLPTQuiz({
 
               <button
                 onClick={handlePrimaryExamAction}
-                disabled={!isActiveBlockExpired && (!isAnswered || audioUnavailable)}
+                disabled={!isActiveBlockExpired && (!isAnswered || audioUnavailable || !isListeningAudioReady)}
                 className={`flex-1 rounded-xl py-4 text-lg font-bold transition-all ${
                   isAnswered || isActiveBlockExpired
                     ? "bg-[#B8860B] text-white hover:bg-[#9a7009] shadow-lg shadow-[#B8860B]/20"
