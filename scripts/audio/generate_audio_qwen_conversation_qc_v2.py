@@ -208,19 +208,30 @@ def build_verifier(model_name: str):
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
         # Normalize Japanese answer labels and Arabic-digit transcripts.
         number_labels = {
-            "\u4e00\u756a": "1\u756a",
-            "\u4e8c\u756a": "2\u756a",
-            "\u4e09\u756a": "3\u756a",
-            "\u56db\u756a": "4\u756a",
-            "\u4e94\u756a": "5\u756a",
-            "\u516d\u756a": "6\u756a",
-            "\u4e03\u756a": "7\u756a",
-            "\u516b\u756a": "8\u756a",
-            "\u4e5d\u756a": "9\u756a",
-            "\u5341\u756a": "10\u756a",
+            "\u4e00\u756a": "\u3044\u3061\u3070\u3093",
+            "1\u756a": "\u3044\u3061\u3070\u3093",
+            "\u4e8c\u756a": "\u306b\u3070\u3093",
+            "2\u756a": "\u306b\u3070\u3093",
+            "2\u3070\u3093": "\u306b\u3070\u3093",
+            "\u4e09\u756a": "\u3055\u3093\u3070\u3093",
+            "3\u756a": "\u3055\u3093\u3070\u3093",
+            "\u56db\u756a": "\u3088\u3093\u3070\u3093",
+            "4\u756a": "\u3088\u3093\u3070\u3093",
+            "\u4e94\u756a": "\u3054\u3070\u3093",
+            "5\u756a": "\u3054\u3070\u3093",
+            "\u516d\u756a": "\u308d\u304f\u3070\u3093",
+            "6\u756a": "\u308d\u304f\u3070\u3093",
+            "\u4e03\u756a": "\u306a\u306a\u3070\u3093",
+            "7\u756a": "\u306a\u306a\u3070\u3093",
+            "\u516b\u756a": "\u306f\u3061\u3070\u3093",
+            "8\u756a": "\u306f\u3061\u3070\u3093",
+            "\u4e5d\u756a": "\u304d\u3085\u3046\u3070\u3093",
+            "9\u756a": "\u304d\u3085\u3046\u3070\u3093",
+            "\u5341\u756a": "\u3058\u3085\u3046\u3070\u3093",
+            "10\u756a": "\u3058\u3085\u3046\u3070\u3093",
         }
-        for japanese, digits in number_labels.items():
-            text = text.replace(japanese, digits)
+        for japanese, kana in number_labels.items():
+            text = text.replace(japanese, kana)
 
         hira = "".join(part["hira"] for part in kks.convert(text))
         return "".join(
