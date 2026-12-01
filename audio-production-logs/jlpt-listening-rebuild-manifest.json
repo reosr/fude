@@ -4,15 +4,9 @@
   "description": "Inventory of Japanese audio items currently wired into Fude. This file is a preparation manifest; it does not synthesize audio.",
   "audio_root": "public",
   "default_voice_role": "teen_female",
-  "items_count": 3195,
+  "items_count": 104,
   "category_counts": {
-    "irodori": 1533,
-    "jlpt-listening": 128,
-    "kana": 144,
-    "practical-dialogue": 160,
-    "practical-phrases": 225,
-    "stories": 200,
-    "vocab": 805
+    "jlpt-listening": 104
   },
   "warnings_count": 20,
   "warnings": [
@@ -67,7 +61,14 @@
           "pause_after_ms": 520
         },
         {
-          "text": "いいですね。でも、その前に図書館で本を返さなければなりません。",
+          "text": "いいですね。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 400
+        },
+        {
+          "text": "でも、その前に図書館で本を返さなければなりません。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
