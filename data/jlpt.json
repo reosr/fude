@@ -836,30 +836,44 @@
               "instruction": "ぶんしょうを よんで、ぶんしょうぜんたいの ことを かんがえて、（　）に はいる ものを えらんで ください。"
             },
             {
-              "question": "ことばを <ruby>正<rt>ただ</rt></ruby>しい <ruby>順<rt>じゅん</rt></ruby><ruby>番<rt>ばん</rt></ruby>に ならべたものは どれですか。\n「きのう わたしは ＿＿＿＿。」",
+              "question": "きのう、わたしは ＿＿＿ ＿＿＿ ★ ＿＿＿。",
               "options": [
-                "<ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → あそびました → <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と",
-                "<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → あそびました",
-                "あそびました → <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で",
-                "<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → あそびました → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で"
+                "<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と",
+                "<ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で",
+                "サッカーを",
+                "しました"
               ],
-              "answer": 1,
-              "explanation": "Urutan yang benar adalah <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → あそびました. Keterangan teman dan tempat diletakkan sebelum kata kerja.",
+              "answer": 2,
               "itemType": "sentential-grammar-2",
+              "type": "sentence-composition",
+              "correctOrder": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "starPosition": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → サッカーを → しました. Potongan nomor 3 (サッカーを) berada pada posisi ★.",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
             },
             {
-              "question": "ことばを <ruby>正<rt>ただ</rt></ruby>しい <ruby>順<rt>じゅん</rt></ruby><ruby>番<rt>ばん</rt></ruby>に ならべたものは どれですか。\n「わたしは ＿＿＿＿。」",
+              "question": "わたしは ＿＿＿ ＿＿＿ ★ ＿＿＿。",
               "options": [
-                "<ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> → <ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby>に → <ruby>起<rt>お</rt></ruby>きます",
-                "<ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby>に → <ruby>起<rt>お</rt></ruby>きます → <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby>",
-                "<ruby>起<rt>お</rt></ruby>きます → <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> → <ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby>に",
-                "<ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> → <ruby>起<rt>お</rt></ruby>きます → <ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby>に"
+                "<ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby>",
+                "<ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby>",
+                "に",
+                "<ruby>起<rt>お</rt></ruby>きます"
               ],
-              "answer": 0,
-              "explanation": "Urutan yang tepat adalah <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> → <ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby>に → <ruby>起<rt>お</rt></ruby>きます. Keterangan frekuensi dan waktu diletakkan sebelum kata kerja.",
+              "answer": 2,
               "itemType": "sentential-grammar-2",
+              "type": "sentence-composition",
+              "correctOrder": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "starPosition": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> → <ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby> → に → <ruby>起<rt>お</rt></ruby>きます. Potongan nomor 3 (に) berada pada posisi ★.",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
             },
@@ -931,12 +945,12 @@
             },
             {
               "type": "sentence-composition",
-              "question": "わたしは <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "question": "<ruby>今<rt>いま</rt></ruby>、<ruby>母<rt>はは</rt></ruby>は<ruby>台<rt>だい</rt></ruby><ruby>所<rt>どころ</rt></ruby>で<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を（　）。",
               "options": [
-                "<ruby>七<rt>しち</rt></ruby><ruby>時<rt>じ</rt></ruby>に",
-                "<ruby>家<rt>いえ</rt></ruby>で",
-                "<ruby>朝<rt>あさ</rt></ruby>ごはんを",
-                "<ruby>食<rt>た</rt></ruby>べます"
+                "<ruby>作<rt>つく</rt></ruby>っています",
+                "<ruby>作<rt>つく</rt></ruby>りました",
+                "<ruby>作<rt>つく</rt></ruby>ります",
+                "<ruby>作<rt>つく</rt></ruby>って"
               ],
               "correctOrder": [
                 1,
@@ -945,20 +959,20 @@
                 4
               ],
               "starPosition": 3,
-              "answer": 2,
-              "explanation": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>七<rt>しち</rt></ruby><ruby>時<rt>じ</rt></ruby>に → <ruby>家<rt>いえ</rt></ruby>で → <ruby>朝<rt>あさ</rt></ruby>ごはんを → <ruby>食<rt>た</rt></ruby>べます. Jadi, potongan nomor 3 (<ruby>朝<rt>あさ</rt></ruby>ごはんを) berada di posisi ★. Keterangan waktu dan tempat diletakkan sebelum objek dan kata kerja.",
+              "answer": 0,
+              "explanation": "「～ています」は、今している動作を表します。今、母は料理を作っています。",
               "itemType": "sentential-grammar-2",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
             },
             {
               "type": "sentence-composition",
-              "question": "つくえの <ruby>上<rt>うえ</rt></ruby>に ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+              "question": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>いですから、<ruby>窓<rt>まど</rt></ruby>を（　）ください。",
               "options": [
-                "あります",
-                "<ruby>本<rt>ほん</rt></ruby>が",
-                "<ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby>",
-                "<ruby>大<rt>おお</rt></ruby>きい"
+                "<ruby>開<rt>あ</rt></ruby>けないで",
+                "<ruby>開<rt>あ</rt></ruby>けて",
+                "<ruby>開<rt>あ</rt></ruby>ける",
+                "<ruby>開<rt>あ</rt></ruby>けます"
               ],
               "correctOrder": [
                 4,
@@ -967,8 +981,8 @@
                 1
               ],
               "starPosition": 3,
-              "answer": 2,
-              "explanation": "Urutan yang benar adalah 4 → 2 → 3 → 1: <ruby>大<rt>おお</rt></ruby>きい → <ruby>本<rt>ほん</rt></ruby>が → <ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby> → あります. Jadi, potongan nomor 3 (<ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby>) berada di posisi ★. Kata sifat menerangkan kata benda, lalu jumlah benda diletakkan sebelum あります.",
+              "answer": 0,
+              "explanation": "「～ないでください」は、しないでほしいことを丁寧に頼む表現です。寒いので、窓を開けないでください。",
               "itemType": "sentential-grammar-2",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
               "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
@@ -2581,29 +2595,29 @@
             },
             {
               "itemType": "sentential-grammar-1",
-              "question": "<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>が<ruby>上<rt>じょう</rt></ruby><ruby>手<rt>ず</rt></ruby>に（　）ようになりました。",
+              "question": "<ruby>今<rt>いま</rt></ruby>、<ruby>妹<rt>いもうと</rt></ruby>は<ruby>部<rt>へ</rt></ruby><ruby>屋<rt>や</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を（　）。",
               "options": [
-                "<ruby>話<rt>はな</rt></ruby>せる",
-                "<ruby>話<rt>はな</rt></ruby>す",
-                "<ruby>話<rt>はな</rt></ruby>して",
-                "<ruby>話<rt>はな</rt></ruby>した"
+                "<ruby>読<rt>よ</rt></ruby>んでいます",
+                "<ruby>読<rt>よ</rt></ruby>みます",
+                "<ruby>読<rt>よ</rt></ruby>みました",
+                "<ruby>読<rt>よ</rt></ruby>む"
               ],
               "answer": 0,
-              "explanation": "<ruby>能<rt>のう</rt></ruby><ruby>力<rt>りょく</rt></ruby>の<ruby>変<rt>へん</rt></ruby><ruby>化<rt>か</rt></ruby>は<ruby>可<rt>か</rt></ruby><ruby>能<rt>のう</rt></ruby><ruby>形<rt>けい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って「<ruby>話<rt>はな</rt></ruby>せるようになりました」と<ruby>表<rt>あらわ</rt></ruby>します。",
+              "explanation": "「～ています」は、今している動作を表します。今、妹は本を読んでいます。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
               "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
             },
             {
               "itemType": "sentential-grammar-1",
-              "question": "<ruby>母<rt>はは</rt></ruby>は<ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>を<ruby>作<rt>つく</rt></ruby>り（　）、<ruby>歌<rt>うた</rt></ruby>を<ruby>歌<rt>うた</rt></ruby>っています。",
+              "question": "きのうはとても（　）、<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ました。",
               "options": [
-                "ながら",
-                "から",
-                "まで",
-                "しか"
+                "<ruby>疲<rt>つか</rt></ruby>れて",
+                "<ruby>疲<rt>つか</rt></ruby>れます",
+                "<ruby>疲<rt>つか</rt></ruby>れた",
+                "<ruby>疲<rt>つか</rt></ruby>れない"
               ],
               "answer": 0,
-              "explanation": "<ruby>一人<rt>ひとり</rt></ruby>が<ruby>二<rt>ふた</rt></ruby>つの<ruby>動<rt>どう</rt></ruby><ruby>作<rt>さ</rt></ruby>を<ruby>同<rt>どう</rt></ruby><ruby>時<rt>じ</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>うときは「～ながら」を<ruby>使<rt>つか</rt></ruby>います。",
+              "explanation": "「～て」は、二つの内容をつなぐときに使います。きのうはとても疲れて、早く寝ました。",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
               "instruction": "（　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。"
             }
