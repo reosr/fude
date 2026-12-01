@@ -9061,7 +9061,7 @@
                 },
                 {
                   "speaker": "Wanita",
-                  "jp": "お待たせして申し訳ありません。今、料理を作っている人に確認してきます。"
+                  "jp": "お待たせして申し訳ありません。少々お待ちください。すぐに確認してまいります。"
                 },
                 {
                   "speaker": "Pria",
@@ -9102,17 +9102,32 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "お待たせして申し訳ありません。今、料理を作っている人に確認してきます。",
+                  "jp": "お待たせして申し訳ありません。",
+                  "pauseAfterMs": 450
+                },
+                {
+                  "speaker": "female",
+                  "jp": "少々お待ちください。",
+                  "pauseAfterMs": 450
+                },
+                {
+                  "speaker": "female",
+                  "jp": "すぐに確認してまいります。",
                   "pauseAfterMs": 560
                 },
                 {
                   "speaker": "male",
                   "jp": "あとどのくらいかかりそうですか。",
-                  "pauseAfterMs": 560
+                  "pauseAfterMs": 520
                 },
                 {
                   "speaker": "female",
-                  "jp": "あと十分ほどでお持ちできます。お飲み物を先にお持ちしましょうか。",
+                  "jp": "あと十分ほどでお持ちできます。",
+                  "pauseAfterMs": 450
+                },
+                {
+                  "speaker": "female",
+                  "jp": "お飲み物を先にお持ちしましょうか。",
                   "pauseAfterMs": 560
                 },
                 {
