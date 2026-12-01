@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:29:02+00:00",
+  "updated_at": "2026-12-01T19:31:23+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -2536,6 +2536,199 @@
         }
       ],
       "generated_at": "2026-12-01T19:29:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q14.mp3": {
+      "fingerprint": "4ac817177175bf73079d0a3f7fd035b7d0e18d5479468b5f64eaa665640b7ba8",
+      "output": "audio/jlpt-rebuild/n4/set1-q14.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "adult_male_b",
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c",
+        "adult_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 9.21,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "日本語学校で、男の人と女の人が書類を出す日について話しています。男の人は、いつ書類を出すことにしましたか。",
+          "take": 1,
+          "tts_text": "日本語学校で、男の人と女の人が書類を出す日について話しています。男の人は、いつ書類を出すことにしましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "日本語学校で男の人と女の人が書類を出す日について話しています 男の人はいつ書類を出すことにしましたか",
+          "synthesis_duration_seconds": 8.85,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 9.21,
+            "output_duration_seconds": 9.21,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "この書類は、金曜日までに出せばいいんですよね。",
+          "take": 1,
+          "tts_text": "この書類は、金曜日までに出せばいいんですよね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "この書類は金曜日までに出せばいいんですよね",
+          "synthesis_duration_seconds": 3.52,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.75,
+            "output_duration_seconds": 3.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 6.98,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "はい。ただ、受付は金曜日の午後五時に閉まります。五時を過ぎると受け取れません。",
+          "take": 1,
+          "tts_text": "はい。ただ、受付は金曜日の午後五時に閉まります。五時を過ぎると受け取れません。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "はい ただ受付は金曜日の午後5時に閉まります 5時を過ぎると受け取れません",
+          "synthesis_duration_seconds": 6.62,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 6.98,
+            "output_duration_seconds": 6.98,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.66,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "金曜日は仕事が終わるのが遅いので、間に合わないかもしれません。",
+          "take": 1,
+          "tts_text": "金曜日は仕事が終わるのが遅いので、間に合わないかもしれません。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "金曜日は仕事が終わるのが遅いので 間に合わないかもしれません",
+          "synthesis_duration_seconds": 4.43,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.66,
+            "output_duration_seconds": 4.66,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.7,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "木曜日でも大丈夫ですよ。受付は午後五時まで開いています。",
+          "take": 1,
+          "tts_text": "木曜日でも大丈夫ですよ。受付は午後五時まで開いています。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "木曜日でも大丈夫ですよ 受付は午後5時まで開いています",
+          "synthesis_duration_seconds": 4.34,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.7,
+            "output_duration_seconds": 4.7,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "それなら、木曜日の授業が終わってから、四時ごろに出しに行きます。",
+          "take": 1,
+          "tts_text": "それなら、木曜日の授業が終わってから、四時ごろに出しに行きます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それなら、木曜日の授業が終わってから 4時頃に出しに行きます。",
+          "synthesis_duration_seconds": 4.47,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 4.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.67,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人は、いつ書類を出すことにしましたか。",
+          "take": 1,
+          "tts_text": "男の人は、いつ書類を出すことにしましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人はいつ書類を出すことにしましたか",
+          "synthesis_duration_seconds": 3.31,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.67,
+            "output_duration_seconds": 3.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-01T19:31:23+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
