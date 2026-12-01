@@ -12404,17 +12404,17 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番。今日はありがとうございました",
+                  "jp": "いちばん、今日はありがとうございました。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "male",
-                  "jp": "二番。お待たせしました",
+                  "jp": "にばん、お待たせしました。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "female",
-                  "jp": "三番。いただきます",
+                  "jp": "さんばん、いただきます。",
                   "pauseAfterMs": 900
                 }
               ],
@@ -12713,17 +12713,17 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番。友達と映画を見るつもりです。",
+                  "jp": "一番、友達と映画を見るつもりです。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "male",
-                  "jp": "二番。昨日は雨が降りました。",
+                  "jp": "二番、昨日は雨が降りました。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "female",
-                  "jp": "三番。駅はあそこにあります。",
+                  "jp": "三番、駅はあそこにあります。",
                   "pauseAfterMs": 900
                 }
               ]
