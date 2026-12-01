@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T21:43:50+00:00",
+  "updated_at": "2026-12-01T21:44:34+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -9313,6 +9313,124 @@
         }
       ],
       "generated_at": "2026-12-01T21:43:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set2-q26.mp3": {
+      "fingerprint": "09ffc6a423fb27dd01f29b249b81bae8c547a02b8b2447639f89446fa7a3c628",
+      "output": "audio/jlpt-rebuild/n4/set2-q26.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "teen_female_c",
+        "adult_male": "teen_male_b"
+      },
+      "voice_ids": [
+        "fude_default_female",
+        "teen_female_c",
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.44,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "明日のパーティーは何時からですか。",
+          "take": 1,
+          "tts_text": "明日のパーティーは何時からですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "明日のパーティーは何時からですか?",
+          "synthesis_duration_seconds": 2.08,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.44,
+            "output_duration_seconds": 2.44,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.82,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "一番。はい、ぜひ行きたいです。",
+          "take": 1,
+          "tts_text": "一番。はい、ぜひ行きたいです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番 はいぜひ行きたいです",
+          "synthesis_duration_seconds": 3.46,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.82,
+            "output_duration_seconds": 3.82,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.13,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "二番。昨日行きました。",
+          "take": 1,
+          "tts_text": "二番。昨日行きました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 昨日行きました",
+          "synthesis_duration_seconds": 2.77,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.13,
+            "output_duration_seconds": 3.13,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.38,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "三番。六時からです。",
+          "take": 1,
+          "tts_text": "三番。六時からです。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 6時からです",
+          "synthesis_duration_seconds": 2.02,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.38,
+            "output_duration_seconds": 2.38,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-01T21:44:34+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
