@@ -36,6 +36,8 @@ interface Question {
   audioUrl?: string;
   dialogue?: { speaker: string; jp: string }[];
   itemType?: string;
+  mondai?: string;
+  instruction?: string;
 }
 
 type SectionId = "vocab" | "grammar" | "reading" | "listening";
@@ -1176,6 +1178,31 @@ export default function JLPTQuiz({
                             SOAL {index + 1}
                           </p>
 
+                          {(question.mondai || question.instruction) && (
+                            <div className="mb-3 rounded-lg border border-[#33312E] bg-[#121110]/50 px-3 py-2">
+                              <div className="flex items-start gap-3">
+                                {question.mondai && (
+                                  <JapaneseReading
+                                    showKana={false}
+                                    showRomaji={false}
+                                    html={question.mondai}
+                                    contentClassName="shrink-0 text-[11px] font-bold text-[#D9AD42] font-mincho"
+                                  />
+                                )}
+                                {question.instruction && (
+                                  <div className="min-w-0 flex-1">
+                                    <JapaneseReading
+                                      showKana={false}
+                                      showRomaji={false}
+                                      html={question.instruction}
+                                      contentClassName="text-xs leading-[1.8] text-[#CFC8BC] font-mincho"
+                                    />
+                                  </div>
+                                )}
+                              </div>
+                            </div>
+                          )}
+
                           {question.passage && (
                             <div className="bg-[#121110]/50 border-l-4 border-[#33312E] rounded-r-lg mb-3">
                               <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
@@ -1479,6 +1506,31 @@ export default function JLPTQuiz({
                 SOAL {currentIndex + 1} / {totalQuestionsInSection}
               </span>
             </div>
+
+            {(currentQ.mondai || currentQ.instruction) && (
+              <div className="mb-5 rounded-xl border border-[#33312E] bg-[#191817] px-4 py-3">
+                <div className="flex items-start gap-3">
+                  {currentQ.mondai && (
+                    <JapaneseReading
+                      showKana={false}
+                      showRomaji={false}
+                      html={currentQ.mondai}
+                      contentClassName="shrink-0 text-xs font-bold text-[#D9AD42] font-mincho"
+                    />
+                  )}
+                  {currentQ.instruction && (
+                    <div className="min-w-0 flex-1">
+                      <JapaneseReading
+                        showKana={false}
+                        showRomaji={false}
+                        html={currentQ.instruction}
+                        contentClassName="text-sm leading-[1.9] text-[#CFC8BC] font-mincho"
+                      />
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
 
             {currentQ.passage && (
               <div className="bg-[#1A1918] border-l-4 border-[#B8860B] rounded-r-xl mb-6 shadow-md">
