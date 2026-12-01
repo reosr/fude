@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:31:23+00:00",
+  "updated_at": "2026-12-01T19:35:40+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "de8a1414616f49385772eb716b19f56e52386de874e62a9be492f18abade64db",
@@ -2729,6 +2729,122 @@
         }
       ],
       "generated_at": "2026-12-01T19:31:23+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt-rebuild/n4/set1-q17.mp3": {
+      "fingerprint": "a191c69395ac53f09a2c6e460900e8d5dc0ee148c7947cef1d36c9e7b6e0b7a3",
+      "output": "audio/jlpt-rebuild/n4/set1-q17.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_b"
+      },
+      "voice_ids": [
+        "elderly_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.88,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "レストランで、店員が水を持ってきてくれました。受け取ったとき、何と言いますか。",
+          "take": 1,
+          "tts_text": "レストランで、店員が水を持ってきてくれました。受け取ったとき、何と言いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "レストランで店員が水を持ってきてくれました受け取った時、なんと言いますか?",
+          "synthesis_duration_seconds": 5.67,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.88,
+            "output_duration_seconds": 5.88,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.43,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "一番。お水をもう一杯お願いします。",
+          "take": 1,
+          "tts_text": "一番。お水をもう一杯お願いします。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番、お水をもう一杯お願いします。",
+          "synthesis_duration_seconds": 3.07,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.43,
+            "output_duration_seconds": 3.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.29,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "二番。ありがとうございます。",
+          "take": 1,
+          "tts_text": "二番。ありがとうございます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番、ありがとうございます。",
+          "synthesis_duration_seconds": 1.93,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.29,
+            "output_duration_seconds": 2.29,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.88,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "三番。ごちそうさまでした。",
+          "take": 1,
+          "tts_text": "三番。ごちそうさまでした。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 ごちそうさまでした",
+          "synthesis_duration_seconds": 2.52,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.88,
+            "output_duration_seconds": 2.88,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-12-01T19:35:40+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
