@@ -1,9 +1,35 @@
 {
-  "started_at": "2026-12-01T13:19:06+00:00",
-  "finished_at": "2026-12-01T13:19:16+00:00",
-  "interrupted": true,
-  "requested_items": 1,
+  "started_at": "2026-12-01T13:59:45+00:00",
+  "finished_at": "2026-12-01T14:05:13+00:00",
+  "interrupted": false,
+  "requested_items": 5,
   "completed_items": 0,
-  "failed_items": 0,
-  "failures": []
+  "failed_items": 5,
+  "failures": [
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q01.mp3",
+      "output": "audio/jlpt-rebuild/n4/set1-q01.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q02.mp3",
+      "output": "audio/jlpt-rebuild/n4/set1-q02.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q03.mp3",
+      "output": "audio/jlpt-rebuild/n4/set1-q03.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Whisper text mismatch (similarity 0.67; heard='次のバスは3時15分です今は3時ですからあと15分ですね'); take 2: Whisper text mismatch (similarity 0.67; heard='次のバスは3時15分です今は3時ですからあと15分ですね'); take 3: Whisper text mismatch (similarity 0.67; heard='次のバスは3時15分です今は3時ですからあと15分ですね')"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q04.mp3",
+      "output": "audio/jlpt-rebuild/n4/set1-q04.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Whisper text mismatch (similarity 0.76; heard='10部お願いします'); take 2: Whisper text mismatch (similarity 0.76; heard='10部お願いします'); take 3: Whisper text mismatch (similarity 0.76; heard='10部お願いします')"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n4/set1-q05.mp3",
+      "output": "audio/jlpt-rebuild/n4/set1-q05.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    }
+  ]
 }
