@@ -21,7 +21,7 @@ These are common practice-workbook targets based on official listening-part stru
 - Dedicated generator state: `audio-production-logs/audio-state-jlpt-listening.json`
 - Dedicated report: `audio-production-logs/audio-report-jlpt-listening.json`
 
-The JLPT-specific voice config uses only the adult female/male pools. The manifest builder extracts the complete `audioScript`, including instructions, dialogue, repeated prompts for Parts 1/2, and spoken options for Parts 3/4.
+The JLPT-specific voice config uses a fixed narrator voice (`fude_default_female`) for instructions, scene prompts, and question prompts. Dialogue and spoken answer choices use the rotating character pools (child, teen, adult, and elderly voices), with no voice reused until its pool is exhausted. The manifest builder extracts the complete `audioScript`, including these separately assigned narrator and character segments.
 
 ## Safe local workflow (PowerShell)
 
