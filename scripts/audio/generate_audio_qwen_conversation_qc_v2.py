@@ -794,7 +794,7 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
     # Apply punctuation allowance, with a 1.2s floor and a strict 1.8s ceiling.
     max_allowed_gap = min(1.8, max(1.2, allowed_gap)) if is_long else allowed_gap
 
-    rejects: list[str] =
+    rejects: list[str] = []
     for take in range(1, takes + 1):
         try:
             wav_data, info = synthesize_take(
