@@ -79,7 +79,17 @@ interface SavedQuizResult {
 
 // Jangan tampilkan bacaan otomatis pada soal yang sedang menguji bacaan
 // kanji atau meminta memilih penulisan kanji dari petunjuk kana.
-function canShowAutomaticReadingHint(sectionId: string, question: string): boolean {
+function canShowAutomaticReadingHint(
+  sectionId: string,
+  question: string,
+  itemType?: string
+): boolean {
+  // Soal yang secara khusus menguji bacaan atau penulisan kanji tidak boleh
+  // menerima furigana otomatis pada target maupun opsi jawabannya.
+  if (itemType === "kanji-reading" || itemType === "orthography") {
+    return false;
+  }
+
   // Data soal boleh berisi tag ruby pada kata petunjuk seperti 読み方.
   // Hilangkan tag dan isi rt sebelum mendeteksi jenis soal agar target kanji
   // tetap terlindungi setelah furigana ditambahkan ke teks pendamping.
@@ -1123,7 +1133,11 @@ export default function JLPTQuiz({
                 </h4>
 
                 {questions.map((question, index) => {
-                  const showReadingHint = canShowAutomaticReadingHint(section.id, question.question);
+                  const showReadingHint = canShowAutomaticReadingHint(
+                    section.id,
+                    question.question,
+                    question.itemType
+                  );
                   const userAnswer =
                     userAnswers[section.id]?.[index];
 
@@ -1267,7 +1281,7 @@ export default function JLPTQuiz({
 
   const isAnswered = selectedAnswer !== undefined;
   const showReadingHint = currentQ
-    ? canShowAutomaticReadingHint(activeSection, currentQ.question)
+    ? canShowAutomaticReadingHint(activeSection, currentQ.question, currentQ.itemType)
     : false;
   const audioUnavailable = Boolean(
     currentQ?.audioUrl && audioUnavailableUrl === currentQ.audioUrl
