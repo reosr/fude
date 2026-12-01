@@ -47,49 +47,56 @@
           "pause_after_ms": 1000
         },
         {
-          "text": "男の人は、授業のあと、まず何をしますか。",
+          "text": "男の人は、授業のあと、まずどこへ行きますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "田中さん、授業のあと、いっしょに昼ごはんを食べませんか。",
+          "text": "授業のあと、駅の近くで昼ごはんを食べない？新しい店ができたんだって。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "いいですね。",
-          "speaker": "male",
-          "voice_role": "adult_male",
-          "voice_role_source": "jlpt-official-audio-script",
-          "pause_after_ms": 400
-        },
-        {
-          "text": "でも、その前に図書館で本を返さなければなりません。",
+          "text": "いいね。ただ、その前に先生に返さなきゃいけないものがあるんだ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "じゃあ、図書館の前で待っています。",
+          "text": "図書館で借りた本？",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "はい。返したら、すぐ行きます。",
+          "text": "本は昨日返したよ。今朝、先生から資料を借りたから、今日返す約束をしたんだ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "男の人は、授業のあと、まず何をしますか。",
+          "text": "先生、今日は研究室にいるの？",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "五時までいるそうだから、先に研究室に寄ってから行くよ。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "男の人は、授業のあと、まずどこへ行きますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -109,42 +116,49 @@
       "text": null,
       "segments": [
         {
-          "text": "男の人は、何を持って行きますか。",
+          "text": "男の人は、旅行に何を持って行くことにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "あしたの旅行ですが、何を持って行けばいいですか。",
+          "text": "週末の旅行、何を持って行こうかな。タオルは必要？",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "着替えとタオルを持って来てください。ホテルに歯ブラシはあります。",
+          "text": "旅館にあるって。歯ブラシも用意してくれるそうよ。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "傘も必要ですか。",
+          "text": "じゃあ、着替えだけでいいね。荷物を少なくしたいんだ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "天気予報では雨が降らないそうですから、いりません。",
+          "text": "日曜日は雨になるかもしれないから、傘は持って行ったほうがいいよ。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "男の人は、何を持って行きますか。",
+          "text": "そうか。大きい傘は重いから、小さい折りたたみ傘にするよ。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "男の人は、旅行に何を持って行くことにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -164,42 +178,49 @@
       "text": null,
       "segments": [
         {
-          "text": "女の人は、あと何分待ちますか。",
+          "text": "女の人は、駅までどうやって行くことにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "すみません。駅までのバスは何時に出ますか。",
+          "text": "駅までバスで行こうと思っていたんですが、まだ来ませんね。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "次のバスは三時十五分です。今は三時ですから、あと十五分ですね。",
+          "text": "今日は道路工事をしているから、バスが遅れているそうですよ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "ありがとうございます。バス乗り場はどこですか。",
+          "text": "タクシーなら早いでしょうか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "あの建物の前です。",
+          "text": "早いけど、駅まで乗ると少し高いですよ。歩いても十分ぐらいです。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "女の人は、あと何分待ちますか。",
+          "text": "雨も止んだし、急いでいるわけではありません。歩いて行くことにします。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "女の人は、駅までどうやって行くことにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -219,42 +240,56 @@
       "text": null,
       "segments": [
         {
-          "text": "男の人は、会議の前に何をしますか。",
+          "text": "男の人は、会議の前にまず何をしなければなりませんか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "会議は何時からですか。",
+          "text": "会議の資料、もう印刷してもいいですか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "二時からですが、その前に資料をコピーしておいてください。",
+          "text": "その前に、数字を新しいものに直しましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "わかりました。コピーは何部必要ですか。",
+          "text": "いいえ。先月の数字をそのまま使っています。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "十部お願いします。",
+          "text": "では、まず売上の数字を直してください。それから部長にメールで送って、確認してもらいましょう。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "男の人は、会議の前に何をしますか。",
+          "text": "確認が終わってから印刷するんですね。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "そうです。部長から返事が来るまでは、印刷しないでください。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "男の人は、会議の前にまず何をしなければなりませんか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -274,42 +309,56 @@
       "text": null,
       "segments": [
         {
-          "text": "二人はいつ美術館へ行きますか。",
+          "text": "二人は、いつ美術館で会うことにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "週末、どこかへ出かけますか。",
+          "text": "新しい美術館、今週末に行ってみない？",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "土曜日はアルバイトがあります。日曜日なら暇です。",
+          "text": "いいね。土曜日はどう？",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "じゃあ、日曜日に新しい美術館へ行きませんか。",
+          "text": "土曜日は午前中に日本語のクラスがあるの。午後なら大丈夫だけど。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "いいですね。何時に会いましょうか。",
+          "text": "ごめん。土曜日はアルバイトがあるんだ。日曜日の午前中も歯医者に行く予定でね。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "二人はいつ美術館へ行きますか。",
+          "text": "じゃあ、日曜日の午後は？美術館は五時まで開いているよ。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "それなら大丈夫。二時半に入口で会おう。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "二人は、いつ美術館で会うことにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -336,42 +385,49 @@
           "pause_after_ms": 800
         },
         {
-          "text": "このかばん、駅に忘れてしまったんです。",
+          "text": "かばんが見つからないんです。駅に着いたときは持っていたと思うんですが。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "駅に電話しましたか。",
+          "text": "電車の中に忘れたんじゃありませんか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "はい。駅員さんが見つけてくれたそうです。",
+          "text": "最初はバスかと思って、バス会社にも電話しました。でも、ありませんでした。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "よかったですね。今から取りに行きますか。",
+          "text": "駅員さんには聞いてみましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "ええ、駅の受付へ行きます。",
+          "text": "はい。ホームで見つかって、落とし物センターに届いているそうです。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "男の人は、このあとどこへ行きますか。",
+          "text": "よかったですね。早く取りに行ったほうがいいですよ。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "じゃあ、改札を出たところにある落とし物センターへ行ってみます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -391,42 +447,56 @@
       "text": null,
       "segments": [
         {
-          "text": "男の人は、会議が始まる前にまず何をしますか。",
+          "text": "男の人は、資料を印刷する前に何をしますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "会議の資料はもうできましたか。",
+          "text": "会議の資料、もうできましたか。そろそろ印刷したいんですが。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "はい。でも、部長にまだ見てもらっていません。",
+          "text": "内容は部長に確認してもらいました。でも、参加する人の名前が一人足りないんです。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "では、印刷する前に部長に確認してもらってください。",
+          "text": "部長の確認は終わったんですね。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "分かりました。今すぐ部長のところへ行きます。",
+          "text": "はい。数字も直しました。あとは名前だけです。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "男の人は、会議が始まる前にまず何をしますか。",
+          "text": "では、先に参加者のリストを直してください。印刷はそのあとで大丈夫です。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "分かりました。直したら、すぐ印刷します。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "男の人は、資料を印刷する前に何をしますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -446,42 +516,56 @@
       "text": null,
       "segments": [
         {
-          "text": "男の人は、駅に着いたらまず何をしますか。",
+          "text": "二人は、駅に着いたあと、まず何をすることにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "駅に着いたら、ホテルへ行きますか。",
+          "text": "駅に着いたら、先にホテルへ行きたいな。荷物が重くて。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "チェックインは三時からですから、まだ入れません。",
+          "text": "チェックインは三時からだよね。僕たちは十一時半に着く予定だけど。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "じゃあ、先に荷物をコインロッカーに入れましょう。",
+          "text": "フロントで荷物だけ預かってもらえるか、聞いてみようか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "そうですね。それから昼ごはんを食べます。",
+          "text": "それができれば、昼ごはんの店にも行きやすいね。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "男の人は、駅に着いたらまず何をしますか。",
+          "text": "お店の予約は十二時だから、ホテルに寄ってからでも間に合うよ。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "じゃあ、駅に着いたら、まずホテルに荷物を預けよう。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "二人は、駅に着いたあと、まず何をすることにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -508,49 +592,56 @@
           "pause_after_ms": 1000
         },
         {
-          "text": "男の人は、今日の午後、何をしますか。",
+          "text": "男の人は、資料を送る前に何をしますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "山本さん、明日の発表の準備はできましたか。",
+          "text": "明日の発表の資料、もうできましたか。写真は入っていましたね。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "だいたいできましたが、最後のページに写真を入れていません。",
+          "text": "はい。写真は入れましたが、最後のページの説明がまだなんです。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "では、今日の午後に写真を入れて、三時までに私に送ってください。",
+          "text": "そこを直したら、三時までに私に送ってください。内容を確認します。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "わかりました。送ったあと、資料を印刷すればいいですか。",
+          "text": "印刷は今日中にしたほうがいいですか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "はい。先に内容を確認したいので、印刷はそのあとにしてください。",
+          "text": "いいえ、確認が終わってからにしましょう。先に送ってください。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "男の人は、今日の午後、何をしますか。",
+          "text": "分かりました。最後の説明を書いてから送ります。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "男の人は、資料を送る前に何をしますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -570,28 +661,28 @@
       "text": null,
       "segments": [
         {
-          "text": "料理はあとどのくらいで来ますか。",
+          "text": "料理が来るまで、注文してから全部で何分かかりますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "すみません。料理を注文してから十五分たちましたが、まだ来ません。",
+          "text": "すみません。料理を注文してから、もう十五分ぐらいたちました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "申し訳ありません。今、厨房に確認します。",
+          "text": "申し訳ありません。今、厨房に確認してきます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "もう少し時間がかかりますか。あまり時間がないんです。",
+          "text": "あとどのくらいかかりそうですか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
@@ -605,14 +696,14 @@
           "pause_after_ms": 520
         },
         {
-          "text": "いいえ、料理と一緒で大丈夫です。",
+          "text": "ありがとうございます。では、飲み物を先にお願いします。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "料理はあとどのくらいで来ますか。",
+          "text": "料理が来るまで、注文してから全部で何分かかりますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -632,42 +723,56 @@
       "text": null,
       "segments": [
         {
-          "text": "新しいクラスは何曜日にありますか。",
+          "text": "新しい日本語クラスは、何曜日と何曜日にありますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "来週からの新しい日本語クラスは、火曜日と木曜日でしたよね。",
+          "text": "来月の日本語クラスは、火曜日と木曜日でしたよね。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "その予定でしたが、先生の都合で火曜日は水曜日に変わりました。",
+          "text": "最初はそうでしたが、先生の都合で火曜日は水曜日に変わりました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "では、水曜日と木曜日ですね。時間は前と同じですか。",
+          "text": "木曜日のクラスは、そのままですか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "はい、どちらも午後六時半からです。教室も変わりません。",
+          "text": "いいえ。木曜日は教室が使えなくなったので、金曜日に移るそうです。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "新しいクラスは何曜日にありますか。",
+          "text": "時間は変わらないんですね。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "はい。水曜日も金曜日も、午後六時半からです。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "新しい日本語クラスは、何曜日と何曜日にありますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -687,7 +792,7 @@
       "text": null,
       "segments": [
         {
-          "text": "急行に乗ると、空港までどのくらいかかりますか。",
+          "text": "次の駅で急行に乗り換えた場合、空港まであと何分かかりますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -701,35 +806,42 @@
           "pause_after_ms": 520
         },
         {
-          "text": "はい。ただ、この電車は各駅に止まるので、一時間ぐらいかかります。",
+          "text": "はい。ただ、各駅に止まるので、このままだと一時間ぐらいかかります。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "次の駅で急行に乗り換えると、どのくらいですか。",
+          "text": "次の駅で急行に乗り換えたら、もっと早く着きますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "乗り換えれば、空港まで三十五分で着きます。急行は次のホームから出ます。",
+          "text": "そうですね。急行なら、乗り換えてから三十五分で空港に着きます。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "それなら、次の駅で乗り換えます。",
+          "text": "乗り換える時間もありますよね。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "急行に乗ると、空港までどのくらいかかりますか。",
+          "text": "はい。でも、次のホームに急行が来ますから、あまり待たなくていいですよ。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "次の駅で急行に乗り換えた場合、空港まであと何分かかりますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -749,7 +861,7 @@
       "text": null,
       "segments": [
         {
-          "text": "男の人は旅行中、毎朝何をしましたか。",
+          "text": "男の人は、旅行中、毎朝何をしていましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -763,28 +875,42 @@
           "pause_after_ms": 520
         },
         {
-          "text": "最初は山へ行くつもりでしたが、二日目は雨だったのでやめました。",
+          "text": "最初は山に登るつもりでした。でも、二日目は雨が強くて、やめました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "それで、何をしたんですか。",
+          "text": "それは残念でしたね。その日は何をしたんですか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "海の近くのホテルに三日泊まって、毎朝海で泳ぎました。最終日は町を少し歩きました。",
+          "text": "ホテルの近くに海があったので、そこでゆっくりしました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "男の人は旅行中、毎朝何をしましたか。",
+          "text": "毎朝、海に行ったんですか。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "はい。ホテルの近くに海があったので、毎朝そこで泳ぎました。町を歩いたのは帰る日の午後だけです。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "男の人は、旅行中、毎朝何をしていましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -804,49 +930,63 @@
       "text": null,
       "segments": [
         {
-          "text": "書類はいつまでに出さなければなりませんか。",
+          "text": "男の人は、いつ書類を出すことにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "この書類は、いつまでに出せばいいですか。",
+          "text": "この書類、金曜日までに出せばいいんですよね。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "金曜日までです。ただし、受付は午後五時に閉まりますから、その前に出してください。",
+          "text": "はい。ただ、受付は金曜日の午後五時に閉まります。五時を過ぎると受け取れません。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "金曜日の五時半では間に合いませんか。",
+          "text": "金曜日は仕事が終わるのが遅いので、間に合わないかもしれません。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "申し訳ありません。五時を過ぎると受け取れません。木曜日でも大丈夫ですよ。",
+          "text": "木曜日でも大丈夫ですよ。受付は午後五時まで開いています。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "わかりました。金曜日の四時までに持って来ます。",
+          "text": "それなら、木曜日の授業が終わってから行けます。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "書類はいつまでに出さなければなりませんか。",
+          "text": "何時ごろになりそうですか。",
+          "speaker": "female",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "四時ごろに出しに行きます。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "男の人は、いつ書類を出すことにしましたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -866,49 +1006,56 @@
       "text": null,
       "segments": [
         {
-          "text": "昼の定食はいくらぐらいですか。",
+          "text": "昼の定食に飲み物をつけると、いくらになりますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 800
         },
         {
-          "text": "駅の近くに新しいレストランができたそうですよ。",
+          "text": "駅の近くに新しいレストランができたそうですよ。昼の定食が人気みたいです。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "昼の定食はいくらぐらいですか。",
+          "text": "魚の定食はいくらぐらいですか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "魚の定食なら千円ぐらいです。飲み物は別で、二百円かかるそうです。",
+          "text": "千円ぐらいです。飲み物は別で、二百円かかります。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "では、定食だけにします。夜はもっと高いんですか。",
+          "text": "夜のメニューより安いんですね。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "夜は千五百円ぐらいだそうです。",
+          "text": "そうですね。夜は同じ魚の料理でも、千五百円ぐらいするそうです。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "昼の定食はいくらぐらいですか。",
+          "text": "じゃあ、昼に行って、飲み物も一つ頼みます。",
+          "speaker": "male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-official-audio-script",
+          "pause_after_ms": 520
+        },
+        {
+          "text": "昼の定食に飲み物をつけると、いくらになりますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -935,7 +1082,7 @@
           "pause_after_ms": 1000
         },
         {
-          "text": "友達の家に招待されました。玄関で友達のお母さんに会いました。",
+          "text": "友達の家に初めて招待されました。玄関で友達のお母さんが中へどうぞと言っています。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -956,14 +1103,14 @@
           "pause_after_ms": 900
         },
         {
-          "text": "二番。いただきます。",
+          "text": "二番。お帰りなさい。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。ごちそうさまでした。",
+          "text": "三番。失礼しました。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -983,7 +1130,7 @@
       "text": null,
       "segments": [
         {
-          "text": "レストランで、店員が水を持って来てくれました。",
+          "text": "レストランで店員が水をテーブルに持って来てくれました。受け取ったとき、何と言いますか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
@@ -997,7 +1144,7 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。おやすみなさい。",
+          "text": "一番。お水をもう一杯お願いします。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1011,7 +1158,7 @@
           "pause_after_ms": 900
         },
         {
-          "text": "三番。いってきます。",
+          "text": "三番。ごちそうさまでした。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1031,7 +1178,7 @@
       "text": null,
       "segments": [
         {
-          "text": "友達が新しい服を買いました。とても似合っていると思います。",
+          "text": "友達が新しい服を着て来ました。とても似合っていると思うので、その気持ちを伝えたいです。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1045,21 +1192,21 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。よくできました。",
+          "text": "一番。どこで買ったんですか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。気をつけてください。",
+          "text": "二番。よく似合っていますね。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。よく似合っていますね。",
+          "text": "三番。もう少し大きいものはありますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1079,7 +1226,7 @@
       "text": null,
       "segments": [
         {
-          "text": "友達が駅まで車で送ってくれました。車から降りるところです。",
+          "text": "友達が車で駅まで送ってくれました。車を降りるとき、感謝の気持ちを伝えたいです。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1100,14 +1247,14 @@
           "pause_after_ms": 900
         },
         {
-          "text": "二番。行ってらっしゃい。",
+          "text": "二番。ここで少し待っていてください。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。ただいま。",
+          "text": "三番。お先に失礼します。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1127,7 +1274,7 @@
       "text": null,
       "segments": [
         {
-          "text": "会社で、初めて会う人を紹介されました。",
+          "text": "今日、別の支店から来た同僚を初めて紹介されました。最初のあいさつは何と言いますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1141,21 +1288,21 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。お久しぶりです。",
+          "text": "一番。はじめまして。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。はじめまして。",
-          "speaker": "female",
-          "voice_role": "adult_female",
+          "text": "二番。お久しぶりです。",
+          "speaker": "male",
+          "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。お疲れさまでした。",
+          "text": "三番。いつもありがとうございます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1182,28 +1329,28 @@
           "pause_after_ms": 1000
         },
         {
-          "text": "すみません、この近くに郵便局はありますか。",
+          "text": "駅まで行きたいんですが、どのバスに乗ればいいですか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "一番。はい、あの信号を右に曲がるとあります。",
+          "text": "一番。駅行きのバスは、二番乗り場から出ますよ。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。あの信号を左に曲がると銀行があります。",
+          "text": "二番。駅までは歩いて十分ぐらいです。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。郵便局は昨日利用しました。",
+          "text": "三番。次の電車は三時に出ます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1223,28 +1370,28 @@
       "text": null,
       "segments": [
         {
-          "text": "荷物を運ぶのを手伝ってくれて、ありがとうございます。",
+          "text": "明日の会議は、何時からでしたか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "一番。大丈夫です。重くありませんでした。",
+          "text": "一番。午後二時からですよ。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。いえいえ、どういたしまして。",
+          "text": "二番。会議室は三階に変わりました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。荷物は昨日届きました。",
+          "text": "三番。参加者は十人ぐらいです。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1264,28 +1411,28 @@
       "text": null,
       "segments": [
         {
-          "text": "明日の会議に出られなくなりました。田中さんに伝えてもらえますか。",
+          "text": "明日の会議に出られなくなりました。田中さんに伝えていただけませんか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "一番。会議の資料はもう届きました。",
+          "text": "一番。分かりました。会議の前に伝えておきます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。明日は雨が降るそうです。",
+          "text": "二番。会議は午後三時からですよ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。はい、田中さんに伝えておきます。",
+          "text": "三番。田中さんはもう帰りました。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1305,28 +1452,28 @@
       "text": null,
       "segments": [
         {
-          "text": "このシャツ、少し大きいですね。もう少し小さいものはありますか。",
+          "text": "このシャツ、少し大きいんですが、ほかのサイズはありますか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "一番。はい、こちらの小さいサイズはいかがですか。",
+          "text": "一番。この色は今とても人気があります。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。このシャツは昨日入荷しました。",
+          "text": "二番。こちらの小さいサイズを試してみてください。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。お支払いは現金ですか。",
+          "text": "三番。試着室はあちらにあります。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1346,28 +1493,28 @@
       "text": null,
       "segments": [
         {
-          "text": "すみません、ここに車を止めてもいいですか。",
+          "text": "すみません、この近くに駐車場はありますか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "一番。この駐車場は一時間二百円です。",
+          "text": "一番。この先の角を右に曲がったところにあります。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。いいえ、ここは駐車できません。",
+          "text": "二番。一時間二百円です。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。車を買い替えたいです。",
+          "text": "三番。車は入口の前に止めてください。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1387,28 +1534,28 @@
       "text": null,
       "segments": [
         {
-          "text": "映画は何時に始まりますか。",
+          "text": "映画のチケット、何時からの回を買ったの？",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "一番。映画館は駅の近くです。",
+          "text": "一番。駅の近くの映画館だよ。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。二時間ぐらいです。",
+          "text": "二番。二枚買ったよ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。六時からです。",
+          "text": "三番。六時からの回だよ。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1428,14 +1575,14 @@
       "text": null,
       "segments": [
         {
-          "text": "「駅」という漢字は、何と読みますか。",
+          "text": "すみません、この漢字の読み方を教えていただけませんか。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "一番。駅へ行きます。",
+          "text": "一番。駅の近くにあります。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1449,7 +1596,7 @@
           "pause_after_ms": 900
         },
         {
-          "text": "三番。駅を書いてください。",
+          "text": "三番。駅まで歩いて行きました。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
@@ -1469,28 +1616,28 @@
       "text": null,
       "segments": [
         {
-          "text": "昼ごはんはいつ食べましたか。",
+          "text": "部長にこの書類を渡しておいてくれませんか。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 520
         },
         {
-          "text": "一番。さっき食べました。",
+          "text": "一番。はい、午後お会いしたときに渡しておきます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。学校で食べました。",
+          "text": "二番。部長は会議室にいますよ。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-official-audio-script",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。カレーを食べました。",
+          "text": "三番。この書類は昨日受け取りました。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-official-audio-script",
