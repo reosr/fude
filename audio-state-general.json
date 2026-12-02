@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:11:07+00:00",
+  "updated_at": "2026-12-02T22:12:03+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -6483,219 +6483,219 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/hotel-akomodasi-phrase-01-05.mp3": {
-      "fingerprint": "88cdfda660b8510aac9790f6066502e10ceaf31eac814ce9df7e977ba5788330",
+      "fingerprint": "e774a34f60acb8125e06527836f6a6cf7f83802f8f156a2514db6c7e75bc2ead",
       "output": "audio/praktis/hotel-akomodasi-phrase-01-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.144,
+          "duration_seconds": 2.365,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "朝食は何時からですか。",
           "take": 1,
           "tts_text": "朝食は何時からですか。",
-          "synthesis_duration_seconds": 1.66,
+          "synthesis_duration_seconds": 1.88,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.07,
-            "output_duration_seconds": 2.144,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 2.365,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:39:17+00:00",
+      "generated_at": "2026-12-02T22:11:16+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/hotel-akomodasi-phrase-01-06.mp3": {
-      "fingerprint": "195682a374709d01ec7c512892ba0173ba324b2907aa38477cdbeaca22a97a13",
+      "fingerprint": "91192663a7a7538a1e83eb79349fea4c842006ac4277b4eb5c50f427bf7d409e",
       "output": "audio/praktis/hotel-akomodasi-phrase-01-06.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.144,
+          "duration_seconds": 2.045,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "チェックアウトは何時ですか。",
           "take": 1,
           "tts_text": "チェックアウトは何時ですか。",
-          "synthesis_duration_seconds": 1.66,
+          "synthesis_duration_seconds": 1.57,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.39,
-            "output_duration_seconds": 2.144,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.045,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:39:27+00:00",
+      "generated_at": "2026-12-02T22:11:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/hotel-akomodasi-phrase-02-01.mp3": {
-      "fingerprint": "0798560b6b8dd17874711b1b07468b9cee7ed3f1f6a2a2d7945a59e5cb5f274c",
+      "fingerprint": "e7a9510707b49fb66aaabd468ea06f249a90e7671aad98475bd3b8677d8e1fb0",
       "output": "audio/praktis/hotel-akomodasi-phrase-02-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.392,
+          "duration_seconds": 2.468,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "Wi-Fiのパスワードは何ですか。",
           "take": 1,
           "tts_text": "Wi-Fiのパスワードは何ですか。",
-          "synthesis_duration_seconds": 1.91,
+          "synthesis_duration_seconds": 1.98,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.07,
-            "output_duration_seconds": 2.392,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.468,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:39:35+00:00",
+      "generated_at": "2026-12-02T22:11:33+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/hotel-akomodasi-phrase-02-02.mp3": {
-      "fingerprint": "4c1782bc85ffc0c0457327389cf6264d553ad0d92ca24432175611deb2d67f27",
+      "fingerprint": "1f32cf0b6a4be0394743b548eb48db192287101f7dc7297ed6c46e18259c6c6c",
       "output": "audio/praktis/hotel-akomodasi-phrase-02-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.507,
+          "duration_seconds": 2.571,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "タオルをもう一枚いただけますか。",
           "take": 1,
           "tts_text": "タオルをもう一枚いただけますか。",
-          "synthesis_duration_seconds": 2.04,
+          "synthesis_duration_seconds": 2.1,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.99,
-            "output_duration_seconds": 2.507,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 2.571,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:39:43+00:00",
+      "generated_at": "2026-12-02T22:11:47+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/hotel-akomodasi-phrase-02-03.mp3": {
-      "fingerprint": "0d6cfaba91c4d296d8dc19473d5a85748e09a9b7f605aaafc24355777c838b6a",
+      "fingerprint": "f5fd660828a829c841a551214360af476eee4b8011bfd903f728f5b0304e5b55",
       "output": "audio/praktis/hotel-akomodasi-phrase-02-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.25,
+          "duration_seconds": 2.203,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "部屋に冷蔵庫はありますか。",
           "take": 1,
           "tts_text": "部屋に冷蔵庫はありますか。",
-          "synthesis_duration_seconds": 1.77,
+          "synthesis_duration_seconds": 1.68,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.07,
-            "output_duration_seconds": 2.25,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.203,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:39:52+00:00",
+      "generated_at": "2026-12-02T22:11:55+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/hotel-akomodasi-phrase-02-04.mp3": {
-      "fingerprint": "0fbce370336f9a95a1b1c820e34329b3b426f6c949a71db1581a2af5c15e6aea",
+      "fingerprint": "ebbb9af9578dbbc2f694e670d245fb11d3aebde4531ac149b9d04ea99286a380",
       "output": "audio/praktis/hotel-akomodasi-phrase-02-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.902,
+          "duration_seconds": 1.937,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "エレベーターはどこですか。",
           "take": 1,
           "tts_text": "エレベーターはどこですか。",
-          "synthesis_duration_seconds": 1.44,
+          "synthesis_duration_seconds": 1.46,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.51,
-            "output_duration_seconds": 1.902,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 1.937,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:39:59+00:00",
+      "generated_at": "2026-12-02T22:12:03+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/hotel-akomodasi-phrase-02-05.mp3": {
