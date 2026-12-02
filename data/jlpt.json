@@ -6965,7 +6965,7 @@
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
               "dialogue": [
                 {
-                  "speaker": "Wanita",
+                  "speaker": "narrator",
                   "jp": "<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>の へやに <ruby>入<rt>はい</rt></ruby>ります。<ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。"
                 }
               ],
@@ -6986,7 +6986,7 @@
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
               "dialogue": [
                 {
-                  "speaker": "Wanita",
+                  "speaker": "narrator",
                   "jp": "<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に かりた <ruby>本<rt>ほん</rt></ruby>を かえします。<ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。"
                 }
               ],
@@ -7007,7 +7007,7 @@
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
               "dialogue": [
                 {
-                  "speaker": "Wanita",
+                  "speaker": "narrator",
                   "jp": "<ruby>店<rt>みせ</rt></ruby>で ふくを <ruby>買<rt>か</rt></ruby>いたいです。でも、この ふくは <ruby>大<rt>おお</rt></ruby>きすぎます。<ruby>店<rt>みせ</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>に <ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。"
                 }
               ],
@@ -7028,7 +7028,7 @@
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
               "dialogue": [
                 {
-                  "speaker": "Wanita",
+                  "speaker": "narrator",
                   "jp": "<ruby>食<rt>しょく</rt></ruby><ruby>事<rt>じ</rt></ruby>が <ruby>終<rt>お</rt></ruby>わりました。<ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。"
                 }
               ],
@@ -7049,7 +7049,7 @@
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
               "dialogue": [
                 {
-                  "speaker": "Wanita",
+                  "speaker": "narrator",
                   "jp": "<ruby>電<rt>でん</rt></ruby><ruby>車<rt>しゃ</rt></ruby>の <ruby>中<rt>なか</rt></ruby>で、<ruby>前<rt>まえ</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>が ハンカチを おとしました。<ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。"
                 }
               ],
