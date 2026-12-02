@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:36:59+00:00",
+  "updated_at": "2026-12-02T20:37:35+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "d99bd37f9b4301c695a94e970dfab016d614a0734717a783cd70898d86610f56",
@@ -3576,149 +3576,147 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-01-05.mp3": {
-      "fingerprint": "b4993a5e3eae016ad30def289f06397a0830e8d6c20e7965327598027984646a",
+      "fingerprint": "3bd2d531fe2fea4f581326fe14025e84a8473acc46c173644e03824e7f886e89",
       "output": "audio/praktis/salam-perkenalan-dialogue-01-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "speaker_yui": "teen_female_a"
       },
       "voice_ids": [
         "teen_female_a"
       ],
       "segments": [
         {
-          "duration_seconds": 3.388,
+          "duration_seconds": 3.221,
           "sample_rate": 24000,
           "voice_id": "teen_female_a",
           "http_status": 200,
           "input_text": "そうなんですね。どうぞよろしくお願いします。",
           "take": 1,
           "tts_text": "そうなんですね。どうぞよろしくお願いします。",
-          "synthesis_duration_seconds": 3.06,
+          "synthesis_duration_seconds": 2.72,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "speaker_yui",
             "speed": 1.0,
-            "input_duration_seconds": 4.11,
-            "output_duration_seconds": 3.388,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.221,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "speaker_yui"
         }
       ],
-      "generated_at": "2026-11-29T13:24:31+00:00",
+      "generated_at": "2026-12-02T20:37:09+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-01-06.mp3": {
-      "fingerprint": "dc9bd9d3242a3df4fe826ab35b9f18c0a179679d8c15e1acb285e59fe2624cb9",
+      "fingerprint": "d7a60bcf7c37c1cf9d03308090102a77af42e48da45ec9cf5a0f1c57388ec141",
       "output": "audio/praktis/salam-perkenalan-dialogue-01-06.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_b"
+        "speaker_ana": "teen_female_b"
       },
       "voice_ids": [
-        "teen_male_b"
+        "teen_female_b"
       ],
       "segments": [
         {
-          "duration_seconds": 1.949,
+          "duration_seconds": 2.704,
           "sample_rate": 24000,
-          "voice_id": "teen_male_b",
+          "voice_id": "teen_female_b",
           "http_status": 200,
           "input_text": "こちらこそ、よろしくお願いします。",
           "take": 1,
           "tts_text": "こちらこそ、よろしくお願いします。",
-          "synthesis_duration_seconds": 1.78,
+          "synthesis_duration_seconds": 2.24,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 2.91,
-            "output_duration_seconds": 1.949,
+            "role": "speaker_ana",
+            "speed": 1.0,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 2.704,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "speaker_ana"
         }
       ],
-      "generated_at": "2026-11-29T13:24:39+00:00",
+      "generated_at": "2026-12-02T20:37:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-02-01.mp3": {
-      "fingerprint": "fb5c9ecd35353a56d4cc72a430d6aac0665f4f513ad47765069ad7ca25c22c60",
+      "fingerprint": "462073810b1d0fda717cecb793396a1ecce384eda90aefae3a97dec1efc9f6f7",
       "output": "audio/praktis/salam-perkenalan-dialogue-02-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "speaker_yui": "teen_female_a"
       },
       "voice_ids": [
-        "teen_female_c"
+        "teen_female_a"
       ],
       "segments": [
         {
-          "duration_seconds": 2.027,
+          "duration_seconds": 2.131,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "teen_female_a",
           "http_status": 200,
           "input_text": "ご出身はどちらですか。",
           "take": 1,
           "tts_text": "ご出身はどちらですか。",
-          "synthesis_duration_seconds": 1.55,
+          "synthesis_duration_seconds": 1.64,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "speaker_yui",
             "speed": 1.0,
-            "input_duration_seconds": 2.83,
-            "output_duration_seconds": 2.027,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.131,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "speaker_yui"
         }
       ],
-      "generated_at": "2026-11-29T13:24:47+00:00",
+      "generated_at": "2026-12-02T20:37:25+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-02-02.mp3": {
-      "fingerprint": "b663038018d7cb7c16f597c7d7861f6040a1f22aa85accbde622aeb2428d62ed",
+      "fingerprint": "fc5fee41a604b6267ec9c6fbc3a5a6e2f39e1efe7549c830da2e0b47aca2f12e",
       "output": "audio/praktis/salam-perkenalan-dialogue-02-02.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_a"
+        "speaker_ana": "teen_female_b"
       },
       "voice_ids": [
-        "teen_male_a"
+        "teen_female_b"
       ],
       "segments": [
         {
-          "duration_seconds": 2.588,
+          "duration_seconds": 2.983,
           "sample_rate": 24000,
-          "voice_id": "teen_male_a",
+          "voice_id": "teen_female_b",
           "http_status": 200,
           "input_text": "インドネシアです。バンドンから来ました。",
           "take": 1,
           "tts_text": "インドネシアです。バンドンから来ました。",
-          "synthesis_duration_seconds": 2.59,
+          "synthesis_duration_seconds": 2.71,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 3.39,
-            "output_duration_seconds": 2.588,
+            "role": "speaker_ana",
+            "speed": 1.0,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 2.983,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "speaker_ana"
         }
       ],
-      "generated_at": "2026-11-29T13:24:56+00:00",
+      "generated_at": "2026-12-02T20:37:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-02-03.mp3": {
