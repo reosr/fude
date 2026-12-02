@@ -4850,17 +4850,17 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番。おじゃまします",
+                  "jp": "一番、おじゃまします。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "male",
-                  "jp": "二番。いただきます",
+                  "jp": "二番、いただきます。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "female",
-                  "jp": "三番。おやすみなさい",
+                  "jp": "三番、おやすみなさい。",
                   "pauseAfterMs": 900
                 }
               ],
@@ -5130,17 +5130,17 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番。あそこです",
+                  "jp": "一番、あそこです。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "male",
-                  "jp": "二番。三時です",
+                  "jp": "二番、三時です。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "female",
-                  "jp": "三番。二つです",
+                  "jp": "三番、二つです。",
                   "pauseAfterMs": 900
                 }
               ]
