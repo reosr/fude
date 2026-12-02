@@ -27,7 +27,7 @@ ROLE_NAMES = {
     "child_female", "child_male",
     "narrator",
 }
-DEFAULT_ROLE = "teen_female"
+DEFAULT_ROLE = "default"
 IRODORI_ROLES = {
     "yui": "teen_female",
     "sota": "teen_male",
@@ -37,7 +37,6 @@ IRODORI_ROLES = {
 PRACTICAL_ROLE_ORDER = [
     "teen_female", "teen_male", "adult_female", "adult_male",
 ]
-NO_SOUND_KANA = set("っッーぁぃぅぇぉゃゅょァィゥェォャュョ")
 
 
 class ManifestBuilder:
@@ -262,19 +261,14 @@ def add_vocab(builder: ManifestBuilder) -> None:
 def add_kana(builder: ManifestBuilder) -> None:
     path = ROOT / "data" / "hira-kata.json"
     chapters = read_json(path)
-    examples = load_kana_examples()
 
     for chapter in chapters:
         for vocab in chapter.get("vocab", []):
             char = str(vocab.get("kanji") or vocab.get("kana") or "").strip()
-            if not char or char in NO_SOUND_KANA:
+            if not char:
                 continue
-            example = examples.get(char)
-            if not example:
-                builder.warn(f"Kana example missing for {char!r}; no audio item added.")
-                continue
-            # Keep the native script and separate the kana from its example with
-            # a Japanese full stop so MioTTS makes a clear, natural pause.
+            # Every kana entry gets its own short audio. Do not filter small kana:
+            # the Fude kana grid exposes all 72 hiragana and 72 katakana entries.
             spoken = f"{char}。"
             builder.add(
                 category="kana",
