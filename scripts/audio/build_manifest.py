@@ -346,7 +346,7 @@ def add_jlpt_listening(builder: ManifestBuilder) -> None:
                         role = "adult_male"
                     else:
                         role = "adult_female"
-                    spoken = line.get("jp") or line.get("text") or ""
+                    spoken = clean_japanese(line.get("jp") or line.get("text") or "")
                     if not str(spoken).strip():
                         continue
                     segments.append({
