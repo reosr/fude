@@ -5625,6 +5625,955 @@
       "voice_role": "adult_female",
       "voice_role_source": "mixed-dialogue",
       "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q01.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q01.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "田中さん、あしたの パーティーの じゅんびは どうですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "ケーキは もう たのみました。飲み物は これから 買いに 行きます。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "飲み物は きのう わたしが 買いましたよ。れいぞうこに 入れて あります。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "あ、そうですか。じゃあ、お皿を 買いに 行きます。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "お皿は 二十まい あります。人は 十五人ですから、足りますよ。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "そうですか。じゃあ、花を 買って 来ましょうか。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "花は 山本さんが 持って 来ます。それより、ケーキを とりに 行く 時間を、ケーキ屋に 電話で 聞いて ください。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "はい、わかりました。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q02.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q02.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "すみません、図書館へ 行きたいんですが、バスで 行けますか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "ええ、駅の 前から 十二番の バスに 乗って ください。でも、いまは 道が こんで いますから、電車の ほうが 早いですよ。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "電車ですか。どの 電車に 乗りますか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "東駅まで 行って ください。そこから 歩いて 五分です。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "東駅ですね。じゃあ、まず 切符を 買います。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "あ、カードが あれば、切符は いりませんよ。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "カードは 持って いません。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "じゃあ、あの きかいで 買って ください。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q03.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q03.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "いらっしゃいませ。何を おさがしですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "母の 誕生日の プレゼントを さがして います。去年は 花を あげました。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "今年は ちがう ものが いいですね。スカーフは いかがですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "スカーフは 姉が あげる ことに なって います。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "じゃあ、この かばんは どうですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "いいですね。でも、母は かばんを たくさん 持って いるんです。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "では、あたたかい くつしたは どうですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "あ、それは いいですね。母は 足が いつも つめたいと 言って います。それに します。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q04.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q04.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "先生、レポートの しめきりは いつですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "来週の 金曜日です。でも、わたしは 来週の 月曜日から 学校に いませんから、できれば 月曜日までに 出して ください。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "月曜日ですか。ちょっと むずかしいです。木曜日でも いいですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "木曜日は わたしが いませんね。じゃあ、水曜日の 夕方までに 出して ください。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "わかりました。水曜日の 夕方までに 出します。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q05.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q05.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "あしたの ハイキング、天気は どうですか。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "朝は 雨ですけど、午後は はれるそうです。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "じゃあ、かさを 持って 行きましょうか。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "山の 上は 風が 強いですから、かさは 使えませんよ。レインコートが いいです。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "レインコートは 持って いません。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "駅の 近くの 店で 売って いますよ。九時に 駅で 会いますから、八時半に その 店で 買って 来て ください。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "わかりました。あ、お弁当は どうしますか。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "わたしが 作ります。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q06.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q06.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "きょうは 大そうじを しましょう。わたしは へやを そうじしますから、あなたは まどを 洗って ください。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "まど？ 外は 寒いから、ふろ場の そうじは どう？",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "ふろ場は きのう わたしが しました。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "そうか。じゃあ、まどを 洗うよ。あ、でも、先に ごみを 出して くる。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "ごみは 朝、わたしが 出しました。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "そう？ それじゃ、まず せんたくきを 見るよ。音が おかしいんだ。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "それは あとで いいです。まどを 先に して ください。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "……わかったよ。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q07.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q07.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "もしもし、あしたの 午後二時に よやくを おねがいしたいんですが。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "すみません、あしたの 二時は もう いっぱいです。三時は どうですか。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "三時は 会社が ありますから…。午前は どうですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "午前は 十時と 十一時が あいて います。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "じゃあ、十一時が いいです。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "十一時ですね。お名前を おねがいします。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "鈴木です。あ、やっぱり 十時に して ください。十一時は 友達と ランチの やくそくが ありました。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "十時ですね。わかりました。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q08.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q08.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "山田さん、おそかったですね。電車が おくれましたか。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "いいえ、電車は 時間どおりでした。でも、駅で さいふを なくして しまって、さがして いたんです。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "見つかりましたか。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "ええ、駅員さんが 持って いました。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q09.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q09.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "昼ごはん、何に する？ ラーメンと カレー、どっちが いい？",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "きのう ラーメンを 食べたから、きょうは カレーが いいな。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "でも、あの カレーの 店は きょう 休みだよ。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "そうか。じゃあ、ラーメンでも いいよ。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "わたしも きのう ラーメンだったから、ラーメンは いや。パスタは？",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "パスタ？ いいね。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q10.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q10.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "すみません、この 本は いくらですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "千二百円ですが、きょうは 二百円 やすく なって います。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "じゃあ、いくらですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "千円です。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q11.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q11.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "あした、映画に 行きませんか。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "いいですね。何時からですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "二時からと 四時からと 六時からが あります。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "四時は 友達と 会いますから、だめです。六時は おそすぎますね。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "じゃあ、二時に しましょう。三十分 前に 映画館の 前で 会いましょう。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q12.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q12.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "先生、わたしの 宿題は どうでしたか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "作文は よく 書けて いましたよ。ただ、漢字を 三つ まちがえて いました。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "そうですか。字は どうでしたか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "字は ちょっと 読みにくかったです。でも、文は とても よかったです。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q13.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q13.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "週末は どこかへ 行く？",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "土曜日は 山へ 行く よていだったけど、雨だから やめた。日曜日は はれるから 海に 行こうと 思って いる。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "日曜日？ 日曜日は 母が 来るの。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        },
+        {
+          "text": "じゃあ、お母さんも いっしょに 行こう。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q14.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q14.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "先生の へやに 入ります。何と 言いますか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q15.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q15.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "友達に かりた 本を かえします。何と 言いますか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q16.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q16.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "店で ふくを 買いたいです。でも、この ふくは 大きすぎます。店の 人に 何と 言いますか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q17.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q17.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "食事が 終わりました。何と 言いますか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q18.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q18.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "電車の 中で、前の 人が ハンカチを おとしました。何と 言いますか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q19.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q19.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "この 本、かりても いいですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q20.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q20.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "田中さんは どこに いますか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q21.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q21.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "おさきに しつれいします。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q22.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q22.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "いっしょに 昼ごはんを 食べませんか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q23.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q23.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "かぜは もう よく なりましたか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set3-q24.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt.json",
+      "output": "audio/jlpt-rebuild/n5/set3-q24.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "この かさは あなたのですか。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 500
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "voice_role_source": "mixed-dialogue",
+      "language": "ja"
     }
   ]
 }
