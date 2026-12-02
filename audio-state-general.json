@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:42:01+00:00",
+  "updated_at": "2026-12-02T21:42:52+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -2667,187 +2667,183 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-01.mp3": {
-      "fingerprint": "c732119d227dde8af7698806cbfc7432ad63a9fef76083283a01b5375a67ee50",
+      "fingerprint": "1aa0ad502a887de5906e0982ee7be0c9b50c0d8db68b0b8f9fbddbe14769c7a9",
       "output": "audio/praktis/pekerjaan-kantor-dialogue-03-01.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_c"
-      },
-      "voice_ids": [
-        "teen_male_c"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 3.707,
-          "sample_rate": 24000,
-          "voice_id": "teen_male_c",
-          "http_status": 200,
-          "input_text": "おはようございます。電車が遅れているため、少し遅れます。",
-          "take": 1,
-          "tts_text": "おはようございます。電車が遅れているため、少し遅れます。",
-          "synthesis_duration_seconds": 3.98,
-          "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 4.83,
-            "output_duration_seconds": 3.707,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_male"
-        }
-      ],
-      "generated_at": "2026-11-29T13:16:11+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-02.mp3": {
-      "fingerprint": "ed0177f0aad8ffe8fcd63ad86253548415a01a8596988072535a677b2339466c",
-      "output": "audio/praktis/pekerjaan-kantor-dialogue-03-02.mp3",
-      "voice_by_role": {
-        "teen_male": "teen_male_a"
+        "dlg_pekerjaan-kantor_793e_54e1": "teen_male_a"
       },
       "voice_ids": [
         "teen_male_a"
       ],
       "segments": [
         {
-          "duration_seconds": 2.474,
+          "duration_seconds": 4.245,
           "sample_rate": 24000,
           "voice_id": "teen_male_a",
           "http_status": 200,
-          "input_text": "わかりました。気をつけて来てください。",
+          "input_text": "おはようございます。電車が遅れているため、少し遅れます。",
           "take": 1,
-          "tts_text": "わかりました。気をつけて来てください。",
-          "synthesis_duration_seconds": 2.33,
+          "tts_text": "おはようございます。電車が遅れているため、少し遅れます。",
+          "synthesis_duration_seconds": 4.17,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 3.39,
-            "output_duration_seconds": 2.474,
+            "role": "dlg_pekerjaan-kantor_793e_54e1",
+            "speed": 1.0,
+            "input_duration_seconds": 4.99,
+            "output_duration_seconds": 4.245,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "dlg_pekerjaan-kantor_793e_54e1"
         }
       ],
-      "generated_at": "2026-11-29T13:16:20+00:00",
+      "generated_at": "2026-12-02T21:42:16+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
-    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-03.mp3": {
-      "fingerprint": "e829d2c63073e4294ea807113846a37c1ab1a166d2bcc7c3e74479ace5d5db93",
-      "output": "audio/praktis/pekerjaan-kantor-dialogue-03-03.mp3",
+    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-02.mp3": {
+      "fingerprint": "44dd0d34bbce1747d85d06e429571b85bdfb553b51bb776fd084c1a916c5fa28",
+      "output": "audio/praktis/pekerjaan-kantor-dialogue-03-02.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_b"
-      },
-      "voice_ids": [
-        "teen_male_b"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 3.203,
-          "sample_rate": 24000,
-          "voice_id": "teen_male_b",
-          "http_status": 200,
-          "input_text": "ありがとうございます。着いたら、すぐに連絡します。",
-          "take": 1,
-          "tts_text": "ありがとうございます。着いたら、すぐに連絡します。",
-          "synthesis_duration_seconds": 3.63,
-          "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 4.51,
-            "output_duration_seconds": 3.203,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_male"
-        }
-      ],
-      "generated_at": "2026-11-29T13:16:33+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-04.mp3": {
-      "fingerprint": "b1450f6a2d5f8d53da7738cc4baf63996ac90ea281b4d3071ab44235147e9182",
-      "output": "audio/praktis/pekerjaan-kantor-dialogue-03-04.mp3",
-      "voice_by_role": {
-        "teen_male": "teen_male_c"
+        "dlg_pekerjaan-kantor_540c_50da": "teen_male_c"
       },
       "voice_ids": [
         "teen_male_c"
       ],
       "segments": [
         {
-          "duration_seconds": 1.675,
+          "duration_seconds": 2.476,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。気をつけて来てください。",
+          "take": 1,
+          "tts_text": "わかりました。気をつけて来てください。",
+          "synthesis_duration_seconds": 2.21,
+          "audio_processing": {
+            "role": "dlg_pekerjaan-kantor_540c_50da",
+            "speed": 1.0,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 2.476,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_pekerjaan-kantor_540c_50da"
+        }
+      ],
+      "generated_at": "2026-12-02T21:42:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-03.mp3": {
+      "fingerprint": "7bc4acea56b40f8341a0b0e0860f976073dbf06e88db3f8524e24366138ff187",
+      "output": "audio/praktis/pekerjaan-kantor-dialogue-03-03.mp3",
+      "voice_by_role": {
+        "dlg_pekerjaan-kantor_793e_54e1": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.819,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "ありがとうございます。着いたら、すぐに連絡します。",
+          "take": 1,
+          "tts_text": "ありがとうございます。着いたら、すぐに連絡します。",
+          "synthesis_duration_seconds": 3.36,
+          "audio_processing": {
+            "role": "dlg_pekerjaan-kantor_793e_54e1",
+            "speed": 1.0,
+            "input_duration_seconds": 4.11,
+            "output_duration_seconds": 3.819,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_pekerjaan-kantor_793e_54e1"
+        }
+      ],
+      "generated_at": "2026-12-02T21:42:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-04.mp3": {
+      "fingerprint": "69efb9682795f1542df1746144be9910e979f7b083e5a978d1449a37963bdcf3",
+      "output": "audio/praktis/pekerjaan-kantor-dialogue-03-04.mp3",
+      "voice_by_role": {
+        "dlg_pekerjaan-kantor_540c_50da": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.27,
           "sample_rate": 24000,
           "voice_id": "teen_male_c",
           "http_status": 200,
           "input_text": "はい、お待ちしています。",
           "take": 1,
           "tts_text": "はい、お待ちしています。",
-          "synthesis_duration_seconds": 1.38,
+          "synthesis_duration_seconds": 1.83,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 2.11,
-            "output_duration_seconds": 1.675,
+            "role": "dlg_pekerjaan-kantor_540c_50da",
+            "speed": 1.0,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 2.27,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "dlg_pekerjaan-kantor_540c_50da"
         }
       ],
-      "generated_at": "2026-11-29T13:16:38+00:00",
+      "generated_at": "2026-12-02T21:42:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-01.mp3": {
-      "fingerprint": "410cdf52fceaf99565018281cca62c928bb6ee757e109f00a2c2af219e09c44d",
+      "fingerprint": "b2fa0ecfcc4029a44039c226c22a13b4f1d358e2a0c624adaae75777fe61bd3a",
       "output": "audio/praktis/restoran-makanan-dialogue-01-01.mp3",
       "voice_by_role": {
-        "adult_female": "adult_female_c"
+        "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
       },
       "voice_ids": [
-        "adult_female_c"
+        "adult_female_b"
       ],
       "segments": [
         {
-          "duration_seconds": 2.506,
+          "duration_seconds": 2.576,
           "sample_rate": 24000,
-          "voice_id": "adult_female_c",
+          "voice_id": "adult_female_b",
           "http_status": 200,
           "input_text": "いらっしゃいませ。何名様ですか。",
           "take": 1,
           "tts_text": "いらっしゃいませ。何名様ですか。",
-          "synthesis_duration_seconds": 2.7,
+          "synthesis_duration_seconds": 2.17,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "dlg_restoran-makanan_5e97_54e1",
             "speed": 1.0,
-            "input_duration_seconds": 3.55,
-            "output_duration_seconds": 2.506,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 2.576,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "dlg_restoran-makanan_5e97_54e1"
         }
       ],
-      "generated_at": "2026-11-29T13:16:48+00:00",
+      "generated_at": "2026-12-02T21:42:52+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-02.mp3": {
