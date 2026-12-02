@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:48:05+00:00",
+  "updated_at": "2026-12-02T21:49:05+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -4647,222 +4647,219 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-01-04.mp3": {
-      "fingerprint": "5dbb9edef7189ee6fb4a020ac2599471395b5ecf30766c3c40e1a86032277a03",
+      "fingerprint": "07ca32d26d9c53ef4f0b2d54ba016c2edaded54f0dff1486177cc8c2a7ef61fc",
       "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-01-04.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_c"
-      },
-      "voice_ids": [
-        "teen_male_c"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 2.924,
-          "sample_rate": 24000,
-          "voice_id": "teen_male_c",
-          "http_status": 200,
-          "input_text": "何か困ったことがあったら、教えてください。",
-          "take": 1,
-          "tts_text": "何か困ったことがあったら、教えてください。",
-          "synthesis_duration_seconds": 2.81,
-          "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 4.03,
-            "output_duration_seconds": 2.924,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_male"
-        }
-      ],
-      "generated_at": "2026-11-29T13:29:23+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-01.mp3": {
-      "fingerprint": "4ce7759d676eae60ab846d52665353da2a31a1486c01fd66dc7292bc2ccc254d",
-      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-01.mp3",
-      "voice_by_role": {
-        "teen_female": "teen_female_b"
-      },
-      "voice_ids": [
-        "teen_female_b"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 2.672,
-          "sample_rate": 24000,
-          "voice_id": "teen_female_b",
-          "http_status": 200,
-          "input_text": "すみません。部屋のお湯が出ません。",
-          "take": 1,
-          "tts_text": "すみません。部屋のお湯が出ません。",
-          "synthesis_duration_seconds": 2.36,
-          "audio_processing": {
-            "role": "teen_female",
-            "speed": 1.0,
-            "input_duration_seconds": 3.47,
-            "output_duration_seconds": 2.672,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_female"
-        }
-      ],
-      "generated_at": "2026-11-29T13:29:33+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-02.mp3": {
-      "fingerprint": "13316a72bad4447c2a8de3ef9a78d7159d088d220f8ad16f632f7f9b9dd9da00",
-      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-02.mp3",
-      "voice_by_role": {
-        "teen_male": "teen_male_b"
+        "dlg_tempat-tinggal-sehari-hari_96a3_4eba": "teen_male_b"
       },
       "voice_ids": [
         "teen_male_b"
       ],
       "segments": [
         {
-          "duration_seconds": 0.793,
+          "duration_seconds": 2.677,
           "sample_rate": 24000,
           "voice_id": "teen_male_b",
           "http_status": 200,
-          "input_text": "いつからですか。",
+          "input_text": "何か困ったことがあったら、教えてください。",
           "take": 1,
-          "tts_text": "いつからですか。",
-          "synthesis_duration_seconds": 0.73,
+          "tts_text": "何か困ったことがあったら、教えてください。",
+          "synthesis_duration_seconds": 2.29,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 0.92,
-            "output_duration_seconds": 0.793,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_male"
-        }
-      ],
-      "generated_at": "2026-11-29T13:29:36+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-03.mp3": {
-      "fingerprint": "e54734f3df029847fd7dc59c923f922f9bd2773e84f3391595c66326a1cf8fa6",
-      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-03.mp3",
-      "voice_by_role": {
-        "teen_female": "teen_female_c"
-      },
-      "voice_ids": [
-        "teen_female_c"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 0.936,
-          "sample_rate": 24000,
-          "voice_id": "teen_female_c",
-          "http_status": 200,
-          "input_text": "今朝からです。",
-          "take": 1,
-          "tts_text": "今朝からです。",
-          "synthesis_duration_seconds": 0.77,
-          "audio_processing": {
-            "role": "teen_female",
+            "role": "dlg_tempat-tinggal-sehari-hari_96a3_4eba",
             "speed": 1.0,
-            "input_duration_seconds": 1.0,
-            "output_duration_seconds": 0.936,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.677,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "dlg_tempat-tinggal-sehari-hari_96a3_4eba"
         }
       ],
-      "generated_at": "2026-11-29T13:29:43+00:00",
+      "generated_at": "2026-12-02T21:48:14+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
-    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-04.mp3": {
-      "fingerprint": "fe0a03aea60cdc86b6f2c703770f7bf041b9702effca0094a512b737dab2053a",
-      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-04.mp3",
+    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-01.mp3": {
+      "fingerprint": "9c128b98807582fb353ede0e6dc117c71ae7eedcae90a079a78b937aa227e48b",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-01.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_c"
-      },
-      "voice_ids": [
-        "teen_male_c"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 2.228,
-          "sample_rate": 24000,
-          "voice_id": "teen_male_c",
-          "http_status": 200,
-          "input_text": "わかりました。確認に伺います。",
-          "take": 1,
-          "tts_text": "わかりました。確認に伺います。",
-          "synthesis_duration_seconds": 2.61,
-          "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 3.47,
-            "output_duration_seconds": 2.228,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_male"
-        }
-      ],
-      "generated_at": "2026-11-29T13:29:52+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-05.mp3": {
-      "fingerprint": "0172887e34ffdeee599f5da2bfe6c30749fa4098010ff59aa97ea34d33927973",
-      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-05.mp3",
-      "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005": "teen_female_b"
       },
       "voice_ids": [
         "teen_female_b"
       ],
       "segments": [
         {
-          "duration_seconds": 3.215,
+          "duration_seconds": 2.783,
           "sample_rate": 24000,
           "voice_id": "teen_female_b",
           "http_status": 200,
-          "input_text": "ありがとうございます。よろしくお願いします。",
+          "input_text": "すみません。部屋のお湯が出ません。",
           "take": 1,
-          "tts_text": "ありがとうございます。よろしくお願いします。",
-          "synthesis_duration_seconds": 2.8,
+          "tts_text": "すみません。部屋のお湯が出ません。",
+          "synthesis_duration_seconds": 2.56,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005",
             "speed": 1.0,
-            "input_duration_seconds": 3.63,
-            "output_duration_seconds": 3.215,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 2.783,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005"
         }
       ],
-      "generated_at": "2026-11-29T13:30:02+00:00",
+      "generated_at": "2026-12-02T21:48:24+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-02.mp3": {
+      "fingerprint": "06cd53acd11c8b3caebb425e41bc7e2d1616d2566b88f65a5b6927056a641fe9",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-02.mp3",
+      "voice_by_role": {
+        "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.979,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "いつからですか。",
+          "take": 1,
+          "tts_text": "いつからですか。",
+          "synthesis_duration_seconds": 0.82,
+          "audio_processing": {
+            "role": "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba",
+            "speed": 1.0,
+            "input_duration_seconds": 1.04,
+            "output_duration_seconds": 0.979,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba"
+        }
+      ],
+      "generated_at": "2026-12-02T21:48:38+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-03.mp3": {
+      "fingerprint": "cf5ba5ccb43eb4831c36848680a043a3692aa1c9ef2cc94327142d571c570fe4",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-03.mp3",
+      "voice_by_role": {
+        "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.035,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "今朝からです。",
+          "take": 1,
+          "tts_text": "今朝からです。",
+          "synthesis_duration_seconds": 0.74,
+          "audio_processing": {
+            "role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005",
+            "speed": 1.0,
+            "input_duration_seconds": 1.08,
+            "output_duration_seconds": 1.035,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005"
+        }
+      ],
+      "generated_at": "2026-12-02T21:48:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-04.mp3": {
+      "fingerprint": "c902874cbd69d89358d363627e8013d2758797eaeb3fec3e83049a6aa8b24ada",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-04.mp3",
+      "voice_by_role": {
+        "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba": "teen_male_a"
+      },
+      "voice_ids": [
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.905,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "わかりました。確認に伺います。",
+          "take": 1,
+          "tts_text": "わかりました。確認に伺います。",
+          "synthesis_duration_seconds": 2.48,
+          "audio_processing": {
+            "role": "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba",
+            "speed": 1.0,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 2.905,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba"
+        }
+      ],
+      "generated_at": "2026-12-02T21:48:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-05.mp3": {
+      "fingerprint": "74d92aa43a7dc6fa19e4e23038183a08e20cbb5fe1128ee7d61d0c64b32fe91d",
+      "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-05.mp3",
+      "voice_by_role": {
+        "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005": "teen_female_b"
+      },
+      "voice_ids": [
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.194,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "ありがとうございます。よろしくお願いします。",
+          "take": 1,
+          "tts_text": "ありがとうございます。よろしくお願いします。",
+          "synthesis_duration_seconds": 2.78,
+          "audio_processing": {
+            "role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 3.194,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005"
+        }
+      ],
+      "generated_at": "2026-12-02T21:49:05+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-01.mp3": {
