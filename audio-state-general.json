@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:20:03+00:00",
+  "updated_at": "2026-12-02T22:21:03+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -8715,255 +8715,255 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-04-01.mp3": {
-      "fingerprint": "fc022220e6dd09476b0c7665155ab12712013472ba9d4c1754a7ab49e54b4a03",
+      "fingerprint": "e24c67e627ce88dc1b21be86b7d94cb3f0f9ba0fa2277f2d8e43c128e94431c6",
       "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-04-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.671,
+          "duration_seconds": 1.765,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "私はそう思います。",
           "take": 1,
           "tts_text": "私はそう思います。",
-          "synthesis_duration_seconds": 1.2,
+          "synthesis_duration_seconds": 1.3,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.43,
-            "output_duration_seconds": 1.671,
+            "input_duration_seconds": 2.35,
+            "output_duration_seconds": 1.765,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:52:52+00:00",
+      "generated_at": "2026-12-02T22:20:10+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-04-02.mp3": {
-      "fingerprint": "bc941bd7397cf1d3734001918a60e2c91835868ad3dd94c8fbe013b5f64e0d33",
+      "fingerprint": "8bd68a356284add38866b2df00fe0c3f92b086c4575b22cebff5ff5ebd457c47",
       "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-04-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.881,
+          "duration_seconds": 1.873,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "いい考えだと思います。",
           "take": 1,
           "tts_text": "いい考えだと思います。",
-          "synthesis_duration_seconds": 1.41,
+          "synthesis_duration_seconds": 1.4,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.35,
-            "output_duration_seconds": 1.881,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 1.873,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:52:59+00:00",
+      "generated_at": "2026-12-02T22:20:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-04-03.mp3": {
-      "fingerprint": "3ade9e63f00ec84bdece30c658daa946860e8a5dfb3b74f46a4dd4f35a591c45",
+      "fingerprint": "2f4c061c2adce0121a169e9d2dfc05a37098fc2811a38a8ba30bb41ebd1f8c50",
       "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-04-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.634,
+          "duration_seconds": 2.688,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "私は少し違う意見があります。",
           "take": 1,
           "tts_text": "私は少し違う意見があります。",
-          "synthesis_duration_seconds": 2.17,
+          "synthesis_duration_seconds": 2.25,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
             "input_duration_seconds": 3.15,
-            "output_duration_seconds": 2.634,
+            "output_duration_seconds": 2.688,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:53:07+00:00",
+      "generated_at": "2026-12-02T22:20:28+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-04-04.mp3": {
-      "fingerprint": "44cf99fdae33258964edfa4aee08e1d8d7e6cf7695100c5de6501e9527b1b7f3",
+      "fingerprint": "5b36c6efe4c29a73ec99ac39bba1550a6c2b995538ba4da38b5735d9d1bb8bd4",
       "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-04-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.513,
+          "duration_seconds": 3.107,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "その理由を教えてもらえますか。",
           "take": 1,
           "tts_text": "その理由を教えてもらえますか。",
-          "synthesis_duration_seconds": 2.04,
+          "synthesis_duration_seconds": 2.63,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.31,
-            "output_duration_seconds": 2.513,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.107,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:53:16+00:00",
+      "generated_at": "2026-12-02T22:20:39+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-04-05.mp3": {
-      "fingerprint": "ef9e7e8c7ee0b4926b52977a8652b3dd14524b7373f1c5dc43ab422e22a16e03",
+      "fingerprint": "9774b664518ef4f32992c0cfa4172b08298d48679da014ee6d349f8eccfc0e40",
       "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-04-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.345,
+          "duration_seconds": 3.414,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "なるほど、そういう考え方もありますね。",
           "take": 1,
           "tts_text": "なるほど、そういう考え方もありますね。",
-          "synthesis_duration_seconds": 2.88,
+          "synthesis_duration_seconds": 2.97,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.03,
-            "output_duration_seconds": 3.345,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 3.414,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:53:28+00:00",
+      "generated_at": "2026-12-02T22:20:52+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-04-06.mp3": {
-      "fingerprint": "e1a2d442139ab8747cfb40e6114048d8c57803ad332556e017cb1819fc5f587f",
+      "fingerprint": "2e1083a6a6ee696d2c34c2cbe853369022ee885c96d3ac133fc50b63974aec5f",
       "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-04-06.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.099,
+          "duration_seconds": 1.878,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "一緒に考えてみましょう。",
           "take": 1,
           "tts_text": "一緒に考えてみましょう。",
-          "synthesis_duration_seconds": 1.63,
+          "synthesis_duration_seconds": 1.48,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.43,
-            "output_duration_seconds": 2.099,
+            "input_duration_seconds": 2.35,
+            "output_duration_seconds": 1.878,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:53:34+00:00",
+      "generated_at": "2026-12-02T22:20:58+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-01-01.mp3": {
-      "fingerprint": "dd5e170a4abc3e6cc00d81d2f6c9fb736d46de2510a6874a15163664ad6994c8",
+      "fingerprint": "2c2e3845012ac08eb39aba6edd608cfb141853b33788988f7e929482f72c1c60",
       "output": "audio/praktis/pekerjaan-kantor-phrase-01-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.311,
+          "duration_seconds": 1.446,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "おはようございます。",
           "take": 1,
           "tts_text": "おはようございます。",
-          "synthesis_duration_seconds": 0.84,
+          "synthesis_duration_seconds": 1.01,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 1.55,
-            "output_duration_seconds": 1.311,
+            "input_duration_seconds": 1.87,
+            "output_duration_seconds": 1.446,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:53:38+00:00",
+      "generated_at": "2026-12-02T22:21:03+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-01-02.mp3": {
