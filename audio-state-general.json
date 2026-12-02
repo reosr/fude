@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:45:03+00:00",
+  "updated_at": "2026-12-02T22:46:02+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -20188,39 +20188,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n5-ichiba-12.mp3": {
-      "fingerprint": "2486cf24ac4ad3e75b147fed293d3a0a256b9a8ae55d64e107e45b27d8935459",
+      "fingerprint": "c57d4e47ffeadceac99e0978d9ba4e45ed4a4ed856cef8efa1ad3bb18e4d9f55",
       "output": "audio/n5-ichiba-12.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.221,
+          "duration_seconds": 4.126,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ダイキはお金を払って、野菜を持って家に帰りました。",
           "take": 1,
           "tts_text": "ダイキはお金を払って、野菜を持って家に帰りました。",
-          "synthesis_duration_seconds": 3.83,
+          "synthesis_duration_seconds": 3.72,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 5.15,
-            "output_duration_seconds": 4.221,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 4.126,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:55:24+00:00",
+      "generated_at": "2026-12-02T22:45:16+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n5-ichiba-2.mp3": {
@@ -20516,39 +20516,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n5-konbini-1.mp3": {
-      "fingerprint": "a2eb16c17e56528b3827e056658dc4efb0efb0a8760b349f7fde37de19106c1e",
+      "fingerprint": "6aeb5a0e70ae6b77bd04360546ac90d0b7ae31c8e3a258c2d2cead8a05b3fdfa",
       "output": "audio/n5-konbini-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.234,
+          "duration_seconds": 3.937,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "今日、ケンジは学校の帰りにコンビニへ行きました。",
           "take": 1,
           "tts_text": "今日、ケンジは学校の帰りにコンビニへ行きました。",
-          "synthesis_duration_seconds": 3.84,
+          "synthesis_duration_seconds": 3.55,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 5.07,
-            "output_duration_seconds": 4.234,
+            "input_duration_seconds": 5.47,
+            "output_duration_seconds": 3.937,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:56:45+00:00",
+      "generated_at": "2026-12-02T22:45:30+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n5-konbini-10.mp3": {
@@ -20625,39 +20625,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n5-konbini-12.mp3": {
-      "fingerprint": "1c2f676970cc92b866d7c4068c3886694700913186f8a7064071ca9f78225096",
+      "fingerprint": "0050496644f79c685d348c5424f897438bdd4673e7bdc2fee2133cf3c965cfb4",
       "output": "audio/n5-konbini-12.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.297,
+          "duration_seconds": 3.229,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ケンジはお金を払って、コンビニを出ました。",
           "take": 1,
           "tts_text": "ケンジはお金を払って、コンビニを出ました。",
-          "synthesis_duration_seconds": 2.84,
+          "synthesis_duration_seconds": 2.75,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.71,
-            "output_duration_seconds": 3.297,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 3.229,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:57:14+00:00",
+      "generated_at": "2026-12-02T22:45:41+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n5-konbini-2.mp3": {
@@ -21061,39 +21061,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/〜あとで.mp3": {
-      "fingerprint": "5f10aa10badfd44a24ca3bf9986fead801c4cf70da8d2f43ca8d983965177e81",
+      "fingerprint": "19dee87aff4df04921168d4aaf4e74903a59d9ca43abeb163f3c02514de01107",
       "output": "audio/vocab/〜あとで.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.581,
+          "duration_seconds": 0.593,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "あとで",
           "take": 1,
           "tts_text": "あとで。",
-          "synthesis_duration_seconds": 0.41,
+          "synthesis_duration_seconds": 0.4,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.6,
-            "output_duration_seconds": 0.581,
+            "input_duration_seconds": 0.65,
+            "output_duration_seconds": 0.593,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T15:38:29+00:00",
+      "generated_at": "2026-12-02T22:46:02+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/〜かどうか.mp3": {
