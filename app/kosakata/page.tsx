@@ -308,7 +308,7 @@ export default function Kosakata() {
         ))}
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {filteredVocab.map((v, i) => {
           const kanjiLength = v.kanji.length;
           // kata panjang dapat kolom kiri lebih lebar
@@ -317,54 +317,64 @@ export default function Kosakata() {
           const verbType = getVerbType(verbTypeMap, v.kanji, v.kana, v.romaji);
 
           return (
-            <div 
-              key={i} 
+            <button
+              key={`${v.kanji}-${v.kana}`}
+              type="button"
               onClick={() => setSelectedWord(v)}
-              className="relative bg-[#1E1D1B] border border-[#33312E] rounded-xl overflow-hidden shadow-xl flex group cursor-pointer hover:border-[#C93438]/50 transition-colors h-[110px]"
+              aria-label={`Lihat detail kosakata ${v.kanji}, ${v.meaning}`}
+              className="group relative flex h-[132px] w-full overflow-hidden rounded-2xl border border-[#3A3732] bg-[#1E1D1B] text-left shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#D6AD4F]/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#171615]"
             >
-              <img 
-                src={cardImage} 
-                alt="Japanese Theme" 
-                loading="lazy" 
-                className="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-60 group-hover:scale-105 transition-all duration-500" 
+              <img
+                src={cardImage}
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                className="absolute inset-0 h-full w-full object-cover opacity-30 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
               />
-              
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#1E1D1B]/80 to-[#1E1D1B]"></div>
-              
-              <div className="relative z-10 flex w-full h-full">
-                <div className={`${kanjiColWidth} flex flex-col items-center justify-center gap-1.5 px-3 py-2 shrink-0 overflow-hidden`}>
+
+              <div className="absolute inset-0 bg-gradient-to-r from-[#171615]/20 via-[#1E1D1B]/85 to-[#171615]/95" />
+              <div className="absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[#1E1D1B]/60" />
+
+              <div className="relative z-10 flex h-full w-full min-w-0 items-stretch">
+                <div className={`${kanjiColWidth} relative flex shrink-0 flex-col items-center justify-center gap-2 overflow-hidden border-r border-white/10 px-3 py-3`}>
+                  <span className="absolute left-3 top-3 h-1 w-6 rounded-full bg-[#D6AD4F]/80" />
                   <FitText
                     maxSize={36}
                     minSize={12}
-                    className="font-mincho text-[#EAE6DD] font-bold drop-shadow-[0_4px_4px_rgba(0,0,0,0.8)] group-hover:text-[#C93438] transition-colors"
+                    className="font-mincho font-bold text-[#F2EDE3] drop-shadow-[0_4px_8px_rgba(0,0,0,0.9)] transition-colors group-hover:text-[#F0D38A]"
                   >
                     {v.kanji}
                   </FitText>
                   {verbType && (
-                    <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
+                    <span className={`rounded-md border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md ${typeBadgeClass(verbType)}`}>
                       {verbType}
                     </span>
                   )}
                 </div>
-                
-                <div className="flex-1 min-w-0 py-3 pr-4 pl-1 flex flex-col justify-center">
-                  <span title={getVocabSourceLabel(v)}
-                    className="absolute top-3 right-3 max-w-[calc(100%-1rem)] truncate text-[10px] font-bold text-[#A3A099] bg-[#33312E]/80 backdrop-blur-sm px-2 py-0.5 rounded-md border border-[#33312E]/50">
-                    {getVocabSourceLabel(v)}
-                  </span>
-                  
-                  <JapaneseReading allowIndexFallback
+
+                <div className="flex min-w-0 flex-1 flex-col justify-center gap-2 px-3 py-2.5">
+                  <div className="flex min-w-0 items-center justify-end">
+                    <span
+                      title={getVocabSourceLabel(v)}
+                      className="inline-flex max-w-full items-center truncate rounded-md border border-[#D6AD4F]/20 bg-[#26231F]/85 px-2 py-1 text-[9px] font-bold leading-none text-[#D8C79E] shadow-sm backdrop-blur-md"
+                    >
+                      {getVocabSourceLabel(v)}
+                    </span>
+                  </div>
+
+                  <JapaneseReading
+                    allowIndexFallback
                     showOriginal={false}
                     kana={v.kana}
                     romaji={v.romaji}
                     translation={v.meaning}
-                    kanaClassName="mt-3 font-mincho text-sm leading-snug text-[#EAE6DD]/90 truncate"
-                    romajiClassName="mt-1 text-xs italic text-[#A3A099] truncate"
-                    translationClassName="mt-1 text-sm font-bold leading-snug text-[#EAE6DD] line-clamp-2"
+                    kanaClassName="font-mincho text-[13px] leading-snug text-[#F0EDE6]"
+                    romajiClassName="mt-0.5 truncate text-[11px] italic leading-snug text-[#D9B66D]"
+                    translationClassName="mt-1 line-clamp-2 text-[13px] font-semibold leading-snug text-[#F3F0E9]"
                   />
                 </div>
               </div>
-            </div>
+            </button>
           );
         })}
 
