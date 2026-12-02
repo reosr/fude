@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:44:02+00:00",
+  "updated_at": "2026-12-02T22:45:03+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -19314,39 +19314,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-vending-machine-1.mp3": {
-      "fingerprint": "1092e491ae6c37390ecde2a16506b6d66b975bbb15ad24a412e53b8150477974",
+      "fingerprint": "6ad3d138eb29173afbe5482df11546853fdc28cc6b85ccec758d40a09907d71c",
       "output": "audio/n4-vending-machine-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.86,
+          "duration_seconds": 5.02,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "今日、リクは会社の近くにある自動販売機の前で立ち止まりました。",
           "take": 1,
           "tts_text": "今日、リクは会社の近くにある自動販売機の前で立ち止まりました。",
-          "synthesis_duration_seconds": 4.4,
+          "synthesis_duration_seconds": 4.6,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 5.63,
-            "output_duration_seconds": 4.86,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 5.02,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:50:10+00:00",
+      "generated_at": "2026-12-02T22:44:17+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-vending-machine-10.mp3": {
@@ -19496,39 +19496,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-vending-machine-14.mp3": {
-      "fingerprint": "fbf724bd3925f22bd20c4edf546b211cf41f39efe485d252401dd0d808f1b579",
+      "fingerprint": "04e1f4309f033193c6c1c821398870af544f91c88f90755dc278aae6dece772d",
       "output": "audio/n4-vending-machine-14.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.039,
+          "duration_seconds": 3.124,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "リクはお金を入れて、ボタンを押しました。",
           "take": 1,
           "tts_text": "リクはお金を入れて、ボタンを押しました。",
-          "synthesis_duration_seconds": 2.57,
+          "synthesis_duration_seconds": 2.65,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.79,
-            "output_duration_seconds": 3.039,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.124,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:51:15+00:00",
+      "generated_at": "2026-12-02T22:44:27+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-vending-machine-15.mp3": {
@@ -19605,39 +19605,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-vending-machine-17.mp3": {
-      "fingerprint": "53cced98b5bc3841647f5e6df4ae8a28ec5d0e69eac53292c7b3f0451eef353c",
+      "fingerprint": "b7e5cbb5b17300fc702c8381f5a310caef2a09c518f44dcfacc79d9214aad37b",
       "output": "audio/n4-vending-machine-17.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.472,
+          "duration_seconds": 4.357,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "リクがもう一度押すと、下の取り出し口にお茶が出てきました。",
           "take": 1,
           "tts_text": "リクがもう一度押すと、下の取り出し口にお茶が出てきました。",
-          "synthesis_duration_seconds": 3.98,
+          "synthesis_duration_seconds": 3.99,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.91,
-            "output_duration_seconds": 4.472,
+            "input_duration_seconds": 5.55,
+            "output_duration_seconds": 4.357,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:51:44+00:00",
+      "generated_at": "2026-12-02T22:44:41+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-vending-machine-18.mp3": {
@@ -19788,39 +19788,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-vending-machine-21.mp3": {
-      "fingerprint": "0710546c27fa0e267e5e2fc4a9cc1ed1eeb449d3ab884f25e09aa79ea00eeeb9",
+      "fingerprint": "ca1efbd458b33c51c733c5c9bc73f5326e57f3ffa9453cc003cfdbb877feb0ad",
       "output": "audio/n4-vending-machine-21.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.763,
+          "duration_seconds": 3.856,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "二人は飲み物を飲みながら、会社へ戻りました。",
           "take": 1,
           "tts_text": "二人は飲み物を飲みながら、会社へ戻りました。",
-          "synthesis_duration_seconds": 3.3,
+          "synthesis_duration_seconds": 3.4,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.67,
-            "output_duration_seconds": 3.763,
+            "input_duration_seconds": 4.19,
+            "output_duration_seconds": 3.856,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:52:39+00:00",
+      "generated_at": "2026-12-02T22:44:52+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-vending-machine-3.mp3": {
@@ -20079,39 +20079,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n5-ichiba-1.mp3": {
-      "fingerprint": "3eba806f5d2f7d4f4a677ca06b32ce8ffbdd53ba4e96e59bde268d31cd1b4a23",
+      "fingerprint": "fed73fabb46c87606691c4d5999d8d9cedf39998194e2dd438eaa5c2ea1a0704",
       "output": "audio/n5-ichiba-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.043,
+          "duration_seconds": 3.917,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "日曜日の朝、ダイキは近くの市場へ行きました。",
           "take": 1,
           "tts_text": "日曜日の朝、ダイキは近くの市場へ行きました。",
-          "synthesis_duration_seconds": 3.74,
+          "synthesis_duration_seconds": 3.48,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.75,
-            "output_duration_seconds": 4.043,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 3.917,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:53:55+00:00",
+      "generated_at": "2026-12-02T22:45:03+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n5-ichiba-10.mp3": {
