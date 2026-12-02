@@ -2278,27 +2278,17 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番。おじゃまします",
+                  "jp": "一番、おじゃまします。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "female",
-                  "jp": "二番。",
-                  "pauseAfterMs": 250
-                },
-                {
-                  "speaker": "female",
-                  "jp": "いただきます",
+                  "jp": "二番、いただきます。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "female",
-                  "jp": "三番。",
-                  "pauseAfterMs": 250
-                },
-                {
-                  "speaker": "female",
-                  "jp": "おやすみなさい",
+                  "jp": "三番、おやすみなさい。",
                   "pauseAfterMs": 900
                 }
               ],
@@ -2565,17 +2555,17 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番。学校で寝ます。",
+                  "jp": "一番、学校で寝ます。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "male",
-                  "jp": "二番。きのう寝ました。",
+                  "jp": "二番、きのう寝ました。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "female",
-                  "jp": "三番。十一時に寝ます。",
+                  "jp": "三番、十一時に寝ます。",
                   "pauseAfterMs": 900
                 }
               ]
@@ -2612,17 +2602,17 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番。うみです。",
+                  "jp": "一番、うみです。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "male",
-                  "jp": "二番。やまです。",
+                  "jp": "二番、やまです。",
                   "pauseAfterMs": 900
                 },
                 {
                   "speaker": "female",
-                  "jp": "三番。かわです。",
+                  "jp": "三番、かわです。",
                   "pauseAfterMs": 900
                 }
               ]
