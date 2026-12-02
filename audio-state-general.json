@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:27:09+00:00",
+  "updated_at": "2026-12-02T22:28:07+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -10263,363 +10263,363 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-03-06.mp3": {
-      "fingerprint": "9533508bbd9015730de4709d279ac3d3df91c9620acb87c1aaf592926993ef5e",
+      "fingerprint": "905edfeea466c2fdc57cdcbd2f5ef36e5e14463b8299af6efab953ab5731387c",
       "output": "audio/praktis/restoran-makanan-phrase-03-06.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.772,
+          "duration_seconds": 1.782,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "辛くしないでください。",
           "take": 1,
           "tts_text": "辛くしないでください。",
-          "synthesis_duration_seconds": 1.29,
+          "synthesis_duration_seconds": 1.32,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.07,
-            "output_duration_seconds": 1.772,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 1.782,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:02:47+00:00",
+      "generated_at": "2026-12-02T22:27:15+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-03-07.mp3": {
-      "fingerprint": "a77d0cd7f6db0d2ea39be0dc5273ed3ebe5c95a4c5aaf95db245d18ee95cc14d",
+      "fingerprint": "e23c66601dc337c9007ed3c89f07713badd021d4e4fe1f3ca6bc77051289284c",
       "output": "audio/praktis/restoran-makanan-phrase-03-07.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.798,
+          "duration_seconds": 1.856,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "お持ち帰りできますか。",
           "take": 1,
           "tts_text": "お持ち帰りできますか。",
-          "synthesis_duration_seconds": 1.34,
+          "synthesis_duration_seconds": 1.36,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.15,
-            "output_duration_seconds": 1.798,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 1.856,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:02:55+00:00",
+      "generated_at": "2026-12-02T22:27:22+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-04-01.mp3": {
-      "fingerprint": "ba1a36d2e75a2812036a05c22d9cc3f9e19f530dc11f3bfa4c2ead89661a2504",
+      "fingerprint": "799168814baab6503b11189e362aa885bcff5c44b7694e21f449e5d562de0ef5",
       "output": "audio/praktis/restoran-makanan-phrase-04-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.022,
+          "duration_seconds": 1.954,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "お会計をお願いします。",
           "take": 1,
           "tts_text": "お会計をお願いします。",
-          "synthesis_duration_seconds": 1.56,
+          "synthesis_duration_seconds": 1.6,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
             "input_duration_seconds": 2.43,
-            "output_duration_seconds": 2.022,
+            "output_duration_seconds": 1.954,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:03:02+00:00",
+      "generated_at": "2026-12-02T22:27:28+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-04-02.mp3": {
-      "fingerprint": "d9af9dfb9e8824372fc752898e47b4d2be779da7e2a96651cf5e821b55290874",
+      "fingerprint": "659d13a07a4bf7a1adb0472e28eaee0ef8668c5ea531f0cf6e57a840282a6fc7",
       "output": "audio/praktis/restoran-makanan-phrase-04-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.657,
+          "duration_seconds": 1.833,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "カードは使えますか。",
           "take": 1,
           "tts_text": "カードは使えますか。",
-          "synthesis_duration_seconds": 1.19,
+          "synthesis_duration_seconds": 1.35,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.11,
-            "output_duration_seconds": 1.657,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 1.833,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:03:07+00:00",
+      "generated_at": "2026-12-02T22:27:34+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-04-03.mp3": {
-      "fingerprint": "ddfb6231d48cde15a3a2e723cae09b1634de814855deda132287a48d43966483",
+      "fingerprint": "bbdc5f6f503bf0e9d08a885af9f875301e48b5747d7ebcfb9c6e0796ef874639",
       "output": "audio/praktis/restoran-makanan-phrase-04-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.56,
+          "duration_seconds": 1.996,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "カードでお願いします。",
           "take": 1,
           "tts_text": "カードでお願いします。",
-          "synthesis_duration_seconds": 1.08,
+          "synthesis_duration_seconds": 1.58,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.03,
-            "output_duration_seconds": 1.56,
+            "input_duration_seconds": 2.43,
+            "output_duration_seconds": 1.996,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:03:13+00:00",
+      "generated_at": "2026-12-02T22:27:40+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-04-04.mp3": {
-      "fingerprint": "b85968f0af422623bd6e51c29d1e8044aba9eaf572672cba2c2a2d06b839d571",
+      "fingerprint": "6610a4b5e0c0675d6db28a5fbaafd7deaf51ec219d57717c971b2c674f75077e",
       "output": "audio/praktis/restoran-makanan-phrase-04-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.883,
+          "duration_seconds": 1.878,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "別々に払えますか。",
           "take": 1,
           "tts_text": "別々に払えますか。",
-          "synthesis_duration_seconds": 1.43,
+          "synthesis_duration_seconds": 1.39,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.59,
-            "output_duration_seconds": 1.883,
+            "input_duration_seconds": 3.07,
+            "output_duration_seconds": 1.878,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:03:20+00:00",
+      "generated_at": "2026-12-02T22:27:47+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-04-05.mp3": {
-      "fingerprint": "61d7b49794c342f06a78784fcc03705a3c741397791d26ca5f0765862f8c2a82",
+      "fingerprint": "dc6f254d1b972f414667fdf8458d4124726b28cf5b55ec01389677b68dc161cb",
       "output": "audio/praktis/restoran-makanan-phrase-04-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.616,
+          "duration_seconds": 1.588,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ごちそうさまでした。",
           "take": 1,
           "tts_text": "ごちそうさまでした。",
-          "synthesis_duration_seconds": 1.15,
+          "synthesis_duration_seconds": 1.12,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.35,
-            "output_duration_seconds": 1.616,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 1.588,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:03:26+00:00",
+      "generated_at": "2026-12-02T22:27:54+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/salam-perkenalan-phrase-01-01.mp3": {
-      "fingerprint": "cc3fed016d2fed33b8910ae74afa55eb603fbcc24365e9ed4d97501c8e94eeb3",
+      "fingerprint": "c42cd59d8cbefdf54726808a3fb0746d3317909cd02a8036531c0fc7d6ebfbe5",
       "output": "audio/praktis/salam-perkenalan-phrase-01-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.568,
+          "duration_seconds": 1.446,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "おはようございます。",
           "take": 1,
           "tts_text": "おはようございます。",
-          "synthesis_duration_seconds": 1.11,
+          "synthesis_duration_seconds": 1.01,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.27,
-            "output_duration_seconds": 1.568,
+            "input_duration_seconds": 1.87,
+            "output_duration_seconds": 1.446,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:03:32+00:00",
+      "generated_at": "2026-12-02T22:27:59+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/salam-perkenalan-phrase-01-02.mp3": {
-      "fingerprint": "3c25a0197e9618390eab91d4559fa0358f2983c4ed9a21fa08c7622211534517",
+      "fingerprint": "3493d848dc8e4a6a9408bbecce82b49c2319aa74def63f251217c6da57dc4a63",
       "output": "audio/praktis/salam-perkenalan-phrase-01-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.724,
+          "duration_seconds": 0.81,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "こんにちは。",
           "take": 1,
           "tts_text": "こんにちは。",
-          "synthesis_duration_seconds": 0.56,
+          "synthesis_duration_seconds": 0.63,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.79,
-            "output_duration_seconds": 0.724,
+            "input_duration_seconds": 0.87,
+            "output_duration_seconds": 0.81,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:03:36+00:00",
+      "generated_at": "2026-12-02T22:28:03+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/salam-perkenalan-phrase-01-03.mp3": {
-      "fingerprint": "e563d1e506ab48a40739029db76b31229260889b85ae4e0c158c40f3bee02102",
+      "fingerprint": "6e9e1969a6aef4be242891de4fd30a739c4055e321550a1ff9e02ac8cf8d70b9",
       "output": "audio/praktis/salam-perkenalan-phrase-01-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.759,
+          "duration_seconds": 0.844,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "こんばんは。",
           "take": 1,
           "tts_text": "こんばんは。",
-          "synthesis_duration_seconds": 0.56,
+          "synthesis_duration_seconds": 0.65,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.81,
-            "output_duration_seconds": 0.759,
+            "input_duration_seconds": 0.9,
+            "output_duration_seconds": 0.844,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:03:40+00:00",
+      "generated_at": "2026-12-02T22:28:07+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/salam-perkenalan-phrase-01-04.mp3": {
