@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:52:54+00:00",
+  "updated_at": "2026-12-02T21:55:53+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -71,7 +71,7 @@
           "voice_role": "dlg_belanja-minimarket_5ba2"
         }
       ],
-      "generated_at": "2026-12-02T21:30:08+00:00",
+      "generated_at": "2026-12-02T21:55:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-03.mp3": {
@@ -4427,7 +4427,7 @@
           "voice_role": "dlg_person_30b1_30f3"
         }
       ],
-      "generated_at": "2026-12-02T21:47:08+00:00",
+      "generated_at": "2026-12-02T21:55:53+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-03.mp3": {
@@ -21025,40 +21025,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-06.mp3": {
-      "fingerprint": "429ba03cf1cdcea4f9e0551e515bdc06717a4a496800330efae87fdc4ea50ca2",
+      "fingerprint": "2f8a605856f532536db8d07e0b28542bd454ddc53906597a9c608f7185b08da3",
       "output": "audio/praktis/restoran-makanan-dialogue-02-06.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_c"
+        "dlg_restoran-makanan_5ba2": "teen_male_b"
       },
       "voice_ids": [
-        "teen_male_c"
+        "teen_male_b"
       ],
       "segments": [
         {
-          "duration_seconds": 0.397,
+          "duration_seconds": 0.396,
           "sample_rate": 24000,
-          "voice_id": "teen_male_c",
+          "voice_id": "teen_male_b",
           "http_status": 200,
           "input_text": "はい。",
-          "take": 3,
+          "take": 5,
           "tts_text": "はい。",
-          "synthesis_duration_seconds": 0.24,
+          "synthesis_duration_seconds": 0.22,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 0.47,
-            "output_duration_seconds": 0.397,
+            "role": "dlg_restoran-makanan_5ba2",
+            "speed": 1.0,
+            "input_duration_seconds": 0.44,
+            "output_duration_seconds": 0.396,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "dlg_restoran-makanan_5ba2"
         }
       ],
-      "generated_at": "2026-11-29T15:38:15+00:00",
+      "generated_at": "2026-12-02T21:55:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/〜あとで.mp3": {
