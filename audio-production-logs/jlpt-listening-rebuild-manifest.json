@@ -3071,7 +3071,14 @@
       "text": null,
       "segments": [
         {
-          "text": "問題一です。まず、質問を聞いてください。",
+          "text": "問題一です。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 450
+        },
+        {
+          "text": "まず、質問を聞いてください。",
           "speaker": "narrator",
           "voice_role": "narrator",
           "voice_role_source": "jlpt-narrator-fixed",
@@ -3968,21 +3975,21 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。おじゃまします",
+          "text": "一番、おじゃまします。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。いただきます",
+          "text": "二番、いただきます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。おやすみなさい",
+          "text": "三番、おやすみなさい。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
@@ -4208,21 +4215,21 @@
           "pause_after_ms": 520
         },
         {
-          "text": "一番。学校で寝ます。",
+          "text": "一番、学校で寝ます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。きのう寝ました。",
+          "text": "二番、きのう寝ました。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。十一時に寝ます。",
+          "text": "三番、十一時に寝ます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
@@ -4249,21 +4256,21 @@
           "pause_after_ms": 520
         },
         {
-          "text": "一番。うみです。",
+          "text": "一番、うみです。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "二番。やまです。",
+          "text": "二番、やまです。",
           "speaker": "male",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
         {
-          "text": "三番。かわです。",
+          "text": "三番、かわです。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
