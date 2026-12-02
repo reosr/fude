@@ -414,6 +414,7 @@ def add_practical(builder: ManifestBuilder) -> None:
     voices_path = ROOT / "data" / "voices.json"
     voice_config = read_json(voices_path) if voices_path.is_file() else {}
     name_bank = voice_config.get("name_bank", {})
+    dialogue_voice_roles = voice_config.get("dialogue_voice_roles", {})
 
     phrase_string = re.compile(
         r"""jp:\s*("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')""",
@@ -513,6 +514,13 @@ def add_practical(builder: ManifestBuilder) -> None:
                     f"audio/praktis/{category_id}-dialogue-"
                     f"{dialogue_index:02d}-{line_index:02d}.mp3"
                 )
+                # Keep one stable Qwen voice per character across dialogue turns.
+                conversation_key = output.rsplit("-", 1)[0]
+                fixed_dialogue_role = dialogue_voice_roles.get(f"{conversation_key}|{label}")
+                if fixed_dialogue_role:
+                    role = str(fixed_dialogue_role)
+                    role_source = "fixed-dialogue-speaker"
+
                 builder.add(
                     category="practical-dialogue",
                     source=str(page.relative_to(ROOT)),

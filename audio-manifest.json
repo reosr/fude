@@ -22701,8 +22701,8 @@
       "text": "いらっしゃいませ。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "japanese-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22713,8 +22713,8 @@
       "text": "すみません、このお弁当を温めてもらえますか。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_belanja-minimarket_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22725,8 +22725,8 @@
       "text": "はい。お箸はおつけしますか。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22737,8 +22737,8 @@
       "text": "はい、お願いします。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22749,8 +22749,8 @@
       "text": "袋はご利用ですか。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22761,8 +22761,8 @@
       "text": "いいえ、いりません。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22773,8 +22773,8 @@
       "text": "かしこまりました。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22785,8 +22785,8 @@
       "text": "すみません、ノートはどこにありますか。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22797,8 +22797,8 @@
       "text": "文房具売り場は二階です。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22809,8 +22809,8 @@
       "text": "ありがとうございます。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22821,8 +22821,8 @@
       "text": "こちらのエスカレーターをご利用ください。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22833,8 +22833,8 @@
       "text": "わかりました。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22845,8 +22845,8 @@
       "text": "合計は千二百円です。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22857,8 +22857,8 @@
       "text": "お支払いはカードですか、現金ですか。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22869,8 +22869,8 @@
       "text": "カードでお願いします。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22881,8 +22881,8 @@
       "text": "ポイントカードはお持ちですか。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22893,8 +22893,8 @@
       "text": "いいえ、持っていません。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22905,8 +22905,8 @@
       "text": "ありがとうございます。レシートです。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_belanja-minimarket_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22917,8 +22917,8 @@
       "text": "いらっしゃいませ。ご予約のお名前をお願いします。",
       "segments": null,
       "speaker": "フロント",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22929,8 +22929,8 @@
       "text": "田中です。予約しています。",
       "segments": null,
       "speaker": "お客様",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22941,8 +22941,8 @@
       "text": "ありがとうございます。こちらが部屋のカードキーです。",
       "segments": null,
       "speaker": "フロント",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22953,8 +22953,8 @@
       "text": "朝食は何時からですか。",
       "segments": null,
       "speaker": "お客様",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22965,8 +22965,8 @@
       "text": "朝七時からです。",
       "segments": null,
       "speaker": "フロント",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22977,8 +22977,8 @@
       "text": "わかりました。ありがとうございます。",
       "segments": null,
       "speaker": "お客様",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -22989,8 +22989,8 @@
       "text": "すみません。エアコンが動きません。",
       "segments": null,
       "speaker": "お客様",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23001,8 +23001,8 @@
       "text": "ご不便をおかけして申し訳ございません。すぐに確認いたします。",
       "segments": null,
       "speaker": "フロント",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23013,8 +23013,8 @@
       "text": "もし直らない場合、部屋を変えていただけますか。",
       "segments": null,
       "speaker": "お客様",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23025,8 +23025,8 @@
       "text": "はい。別のお部屋をご用意いたします。",
       "segments": null,
       "speaker": "フロント",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23037,8 +23037,8 @@
       "text": "ありがとうございます。",
       "segments": null,
       "speaker": "お客様",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23049,8 +23049,8 @@
       "text": "チェックアウトをお願いします。",
       "segments": null,
       "speaker": "お客様",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23061,8 +23061,8 @@
       "text": "かしこまりました。お支払いはカードですか、現金ですか。",
       "segments": null,
       "speaker": "フロント",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23073,8 +23073,8 @@
       "text": "カードでお願いします。領収書もいただけますか。",
       "segments": null,
       "speaker": "お客様",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23085,8 +23085,8 @@
       "text": "もちろんです。こちらが領収書です。",
       "segments": null,
       "speaker": "フロント",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23097,8 +23097,8 @@
       "text": "お世話になりました。",
       "segments": null,
       "speaker": "お客様",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23109,8 +23109,8 @@
       "text": "こんにちは。今日はどうされましたか。",
       "segments": null,
       "speaker": "受付",
-      "voice_role": "adult_female",
-      "voice_role_source": "japanese-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_53d7_4ed8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23121,8 +23121,8 @@
       "text": "熱があります。のども痛いです。",
       "segments": null,
       "speaker": "患者",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_60a3_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23133,8 +23133,8 @@
       "text": "いつからですか。",
       "segments": null,
       "speaker": "受付",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_53d7_4ed8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23145,8 +23145,8 @@
       "text": "昨日からです。",
       "segments": null,
       "speaker": "患者",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_60a3_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23157,8 +23157,8 @@
       "text": "初めての受診ですか。",
       "segments": null,
       "speaker": "受付",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_53d7_4ed8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23169,8 +23169,8 @@
       "text": "はい、初めてです。",
       "segments": null,
       "speaker": "患者",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_60a3_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23181,8 +23181,8 @@
       "text": "すみません。処方箋があります。",
       "segments": null,
       "speaker": "患者",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_60a3_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23193,8 +23193,8 @@
       "text": "かしこまりました。こちらがお薬です。",
       "segments": null,
       "speaker": "薬剤師",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_85ac_5264_5e2b",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23205,8 +23205,8 @@
       "text": "一日に何回飲めばいいですか。",
       "segments": null,
       "speaker": "患者",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_60a3_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23217,8 +23217,8 @@
       "text": "薬によって飲み方が違います。説明書を確認してください。",
       "segments": null,
       "speaker": "薬剤師",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_85ac_5264_5e2b",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23229,8 +23229,8 @@
       "text": "わかりました。ありがとうございます。",
       "segments": null,
       "speaker": "患者",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_60a3_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23241,8 +23241,8 @@
       "text": "すみません。助けてください。",
       "segments": null,
       "speaker": "あなた",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_3042_306a_305f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23253,8 +23253,8 @@
       "text": "どうしましたか。",
       "segments": null,
       "speaker": "通行人",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_901a_884c_4eba",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23265,8 +23265,8 @@
       "text": "具合が悪い人がいます。救急車を呼んでください。",
       "segments": null,
       "speaker": "あなた",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_3042_306a_305f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23277,8 +23277,8 @@
       "text": "わかりました。119番に電話します。",
       "segments": null,
       "speaker": "通行人",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_901a_884c_4eba",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23289,8 +23289,8 @@
       "text": "ありがとうございます。",
       "segments": null,
       "speaker": "あなた",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_kesehatan-keadaan-darurat_3042_306a_305f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23301,8 +23301,8 @@
       "text": "もしもし、山田さんですか。",
       "segments": null,
       "speaker": "アキ",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_person_30a2_30ad",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23313,8 +23313,8 @@
       "text": "はい、そうです。",
       "segments": null,
       "speaker": "Yamada",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_person_59_61_6d_61_64_61",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23325,8 +23325,8 @@
       "text": "今、お時間よろしいですか。",
       "segments": null,
       "speaker": "アキ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30a2_30ad",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23337,8 +23337,8 @@
       "text": "はい、大丈夫ですよ。どうしましたか。",
       "segments": null,
       "speaker": "Yamada",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_59_61_6d_61_64_61",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23349,8 +23349,8 @@
       "text": "土曜日に一緒に映画を見に行きませんか。",
       "segments": null,
       "speaker": "アキ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30a2_30ad",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23361,8 +23361,8 @@
       "text": "いいですね。ぜひ行きましょう。",
       "segments": null,
       "speaker": "Yamada",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_59_61_6d_61_64_61",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23373,8 +23373,8 @@
       "text": "日曜日にカフェに行きませんか。",
       "segments": null,
       "speaker": "ミカ",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_person_30df_30ab",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23385,8 +23385,8 @@
       "text": "誘ってくれてありがとう。でも、その日はちょっと都合が悪いです。",
       "segments": null,
       "speaker": "ユキ",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_person_30e6_30ad",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23397,8 +23397,8 @@
       "text": "そうですか。じゃあ、土曜日はどうですか。",
       "segments": null,
       "speaker": "ミカ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30df_30ab",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23409,8 +23409,8 @@
       "text": "はい、土曜日なら大丈夫です。",
       "segments": null,
       "speaker": "ユキ",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30e6_30ad",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23421,8 +23421,8 @@
       "text": "よかったです。では、土曜日にしましょう。",
       "segments": null,
       "speaker": "ミカ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30df_30ab",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23433,8 +23433,8 @@
       "text": "来週、みんなで旅行に行くのはどうですか。",
       "segments": null,
       "speaker": "ケン",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_person_30b1_30f3",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23445,8 +23445,8 @@
       "text": "いい考えだと思います。でも、少し違う意見があります。",
       "segments": null,
       "speaker": "アキ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30a2_30ad",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23457,8 +23457,8 @@
       "text": "どんな意見ですか。",
       "segments": null,
       "speaker": "ケン",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30b1_30f3",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23469,8 +23469,8 @@
       "text": "来週は忙しい人もいるので、再来週はどうでしょうか。",
       "segments": null,
       "speaker": "アキ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30a2_30ad",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23481,8 +23481,8 @@
       "text": "なるほど。それもいいですね。みんなに聞いてみましょう。",
       "segments": null,
       "speaker": "ケン",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30b1_30f3",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23493,8 +23493,8 @@
       "text": "この資料をまとめてもらえますか。",
       "segments": null,
       "speaker": "上司",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_pekerjaan-kantor_4e0a_53f8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23505,8 +23505,8 @@
       "text": "はい。いつまでに終わらせればいいですか。",
       "segments": null,
       "speaker": "社員",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_pekerjaan-kantor_793e_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23517,8 +23517,8 @@
       "text": "明日の午後までにお願いします。",
       "segments": null,
       "speaker": "上司",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_4e0a_53f8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23529,8 +23529,8 @@
       "text": "わかりました。確認したいことがあれば、また質問します。",
       "segments": null,
       "speaker": "社員",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_793e_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23541,8 +23541,8 @@
       "text": "よろしくお願いします。",
       "segments": null,
       "speaker": "上司",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_4e0a_53f8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23553,8 +23553,8 @@
       "text": "お疲れさまです。資料が完成しました。",
       "segments": null,
       "speaker": "社員",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_793e_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23565,8 +23565,8 @@
       "text": "ありがとうございます。少し確認します。",
       "segments": null,
       "speaker": "上司",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_4e0a_53f8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23577,8 +23577,8 @@
       "text": "この部分をもう少し直してください。",
       "segments": null,
       "speaker": "上司",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_4e0a_53f8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23589,8 +23589,8 @@
       "text": "わかりました。修正してから、もう一度提出します。",
       "segments": null,
       "speaker": "社員",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_793e_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23601,8 +23601,8 @@
       "text": "よろしくお願いします。",
       "segments": null,
       "speaker": "上司",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_4e0a_53f8",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23613,8 +23613,8 @@
       "text": "おはようございます。電車が遅れているため、少し遅れます。",
       "segments": null,
       "speaker": "社員",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_793e_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23625,8 +23625,8 @@
       "text": "わかりました。気をつけて来てください。",
       "segments": null,
       "speaker": "同僚",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_pekerjaan-kantor_540c_50da",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23637,8 +23637,8 @@
       "text": "ありがとうございます。着いたら、すぐに連絡します。",
       "segments": null,
       "speaker": "社員",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_793e_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23649,8 +23649,8 @@
       "text": "はい、お待ちしています。",
       "segments": null,
       "speaker": "同僚",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_pekerjaan-kantor_540c_50da",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23661,8 +23661,8 @@
       "text": "いらっしゃいませ。何名様ですか。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23673,8 +23673,8 @@
       "text": "二人です。予約しています。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23685,8 +23685,8 @@
       "text": "お名前を確認してもよろしいですか。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23697,8 +23697,8 @@
       "text": "タナカです。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23709,8 +23709,8 @@
       "text": "ありがとうございます。こちらへどうぞ。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23721,8 +23721,8 @@
       "text": "ありがとうございます。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23733,8 +23733,8 @@
       "text": "ご注文はお決まりですか。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23745,8 +23745,8 @@
       "text": "おすすめは何ですか。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23757,8 +23757,8 @@
       "text": "こちらの魚の定食が人気です。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23769,8 +23769,8 @@
       "text": "じゃあ、それを一つお願いします。お水もお願いします。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23781,8 +23781,8 @@
       "text": "かしこまりました。少々お待ちください。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23793,8 +23793,8 @@
       "text": "はい。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23805,8 +23805,8 @@
       "text": "すみません、お会計をお願いします。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23817,8 +23817,8 @@
       "text": "合計は千八百円です。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23829,8 +23829,8 @@
       "text": "お支払いはカードですか、現金ですか。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23841,8 +23841,8 @@
       "text": "カードでお願いします。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23853,8 +23853,8 @@
       "text": "かしこまりました。ありがとうございます。",
       "segments": null,
       "speaker": "店員",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5e97_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23865,8 +23865,8 @@
       "text": "ごちそうさまでした。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_restoran-makanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23878,7 +23878,7 @@
       "segments": null,
       "speaker": "ユイ",
       "voice_role": "speaker_yui",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23890,7 +23890,7 @@
       "segments": null,
       "speaker": "アナ",
       "voice_role": "speaker_ana",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23902,7 +23902,7 @@
       "segments": null,
       "speaker": "ユイ",
       "voice_role": "speaker_yui",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23914,7 +23914,7 @@
       "segments": null,
       "speaker": "アナ",
       "voice_role": "speaker_ana",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23926,7 +23926,7 @@
       "segments": null,
       "speaker": "ユイ",
       "voice_role": "speaker_yui",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23938,7 +23938,7 @@
       "segments": null,
       "speaker": "アナ",
       "voice_role": "speaker_ana",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23950,7 +23950,7 @@
       "segments": null,
       "speaker": "ユイ",
       "voice_role": "speaker_yui",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23962,7 +23962,7 @@
       "segments": null,
       "speaker": "アナ",
       "voice_role": "speaker_ana",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23974,7 +23974,7 @@
       "segments": null,
       "speaker": "ユイ",
       "voice_role": "speaker_yui",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23986,7 +23986,7 @@
       "segments": null,
       "speaker": "アナ",
       "voice_role": "speaker_ana",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -23998,7 +23998,7 @@
       "segments": null,
       "speaker": "ユイ",
       "voice_role": "speaker_yui",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24010,7 +24010,7 @@
       "segments": null,
       "speaker": "アナ",
       "voice_role": "speaker_ana",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24022,7 +24022,7 @@
       "segments": null,
       "speaker": "ユイ",
       "voice_role": "speaker_yui",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24034,7 +24034,7 @@
       "segments": null,
       "speaker": "田中",
       "voice_role": "speaker_tanaka",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24046,7 +24046,7 @@
       "segments": null,
       "speaker": "アナ",
       "voice_role": "speaker_ana",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24058,7 +24058,7 @@
       "segments": null,
       "speaker": "田中",
       "voice_role": "speaker_tanaka",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24070,7 +24070,7 @@
       "segments": null,
       "speaker": "アナ",
       "voice_role": "speaker_ana",
-      "voice_role_source": "fixed-character-voice",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24081,8 +24081,8 @@
       "text": "先生、質問してもいいですか。",
       "segments": null,
       "speaker": "学生",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_sekolah-pendidikan_5b66_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24093,8 +24093,8 @@
       "text": "はい、どうぞ。",
       "segments": null,
       "speaker": "先生",
-      "voice_role": "adult_female",
-      "voice_role_source": "japanese-speaker-label",
+      "voice_role": "dlg_sekolah-pendidikan_5148_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24105,8 +24105,8 @@
       "text": "この部分がよくわかりません。もう一度説明していただけますか。",
       "segments": null,
       "speaker": "学生",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_sekolah-pendidikan_5b66_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24117,8 +24117,8 @@
       "text": "もちろんです。ゆっくり説明しますね。",
       "segments": null,
       "speaker": "先生",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_sekolah-pendidikan_5148_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24129,8 +24129,8 @@
       "text": "ありがとうございます。",
       "segments": null,
       "speaker": "学生",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_sekolah-pendidikan_5b66_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24141,8 +24141,8 @@
       "text": "先生、レポートの締め切りはいつですか。",
       "segments": null,
       "speaker": "学生",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_sekolah-pendidikan_5b66_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24153,8 +24153,8 @@
       "text": "金曜日までに提出してください。",
       "segments": null,
       "speaker": "先生",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_sekolah-pendidikan_5148_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24165,8 +24165,8 @@
       "text": "わかりました。もし間に合わない場合は、どうすればいいですか。",
       "segments": null,
       "speaker": "学生",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_sekolah-pendidikan_5b66_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24177,8 +24177,8 @@
       "text": "早めに相談してください。",
       "segments": null,
       "speaker": "先生",
-      "voice_role": "adult_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_sekolah-pendidikan_5148_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24189,8 +24189,8 @@
       "text": "はい、ありがとうございます。",
       "segments": null,
       "speaker": "学生",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_sekolah-pendidikan_5b66_751f",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24201,8 +24201,8 @@
       "text": "発表の準備を始めましょう。",
       "segments": null,
       "speaker": "ミカ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30df_30ab",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24213,8 +24213,8 @@
       "text": "いいですね。誰が資料を作りますか。",
       "segments": null,
       "speaker": "ケン",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30b1_30f3",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24225,8 +24225,8 @@
       "text": "私が資料を作ります。",
       "segments": null,
       "speaker": "ミカ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30df_30ab",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24237,8 +24237,8 @@
       "text": "では、私は発表の練習をします。",
       "segments": null,
       "speaker": "ケン",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30b1_30f3",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24249,8 +24249,8 @@
       "text": "最後に一緒に確認しましょう。",
       "segments": null,
       "speaker": "ミカ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_30df_30ab",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24261,8 +24261,8 @@
       "text": "こんにちは。隣の部屋に引っ越してきた佐藤です。",
       "segments": null,
       "speaker": "佐藤",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_person_4f50_85e4",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24273,8 +24273,8 @@
       "text": "そうなんですね。よろしくお願いします。",
       "segments": null,
       "speaker": "隣人",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_96a3_4eba",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24285,8 +24285,8 @@
       "text": "こちらこそ、これからよろしくお願いします。",
       "segments": null,
       "speaker": "佐藤",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_person_4f50_85e4",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24297,8 +24297,8 @@
       "text": "何か困ったことがあったら、教えてください。",
       "segments": null,
       "speaker": "隣人",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_96a3_4eba",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24309,8 +24309,8 @@
       "text": "すみません。部屋のお湯が出ません。",
       "segments": null,
       "speaker": "入居者",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24321,8 +24321,8 @@
       "text": "いつからですか。",
       "segments": null,
       "speaker": "管理人",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24333,8 +24333,8 @@
       "text": "今朝からです。",
       "segments": null,
       "speaker": "入居者",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24345,8 +24345,8 @@
       "text": "わかりました。確認に伺います。",
       "segments": null,
       "speaker": "管理人",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24357,8 +24357,8 @@
       "text": "ありがとうございます。よろしくお願いします。",
       "segments": null,
       "speaker": "入居者",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24369,8 +24369,8 @@
       "text": "すみません。ゴミの分け方を教えていただけますか。",
       "segments": null,
       "speaker": "入居者",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24381,8 +24381,8 @@
       "text": "燃えるゴミは月曜日と木曜日です。",
       "segments": null,
       "speaker": "管理人",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24393,8 +24393,8 @@
       "text": "何時までに出せばいいですか。",
       "segments": null,
       "speaker": "入居者",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24405,8 +24405,8 @@
       "text": "朝八時までに出してください。",
       "segments": null,
       "speaker": "管理人",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24417,8 +24417,8 @@
       "text": "わかりました。ありがとうございます。",
       "segments": null,
       "speaker": "入居者",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24429,8 +24429,8 @@
       "text": "どちらまでですか。",
       "segments": null,
       "speaker": "駅員",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_transportasi-perjalanan_99c5_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24441,8 +24441,8 @@
       "text": "京都までの切符を一枚お願いします。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24453,8 +24453,8 @@
       "text": "片道ですか、往復ですか。",
       "segments": null,
       "speaker": "駅員",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_99c5_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24465,8 +24465,8 @@
       "text": "片道でお願いします。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24477,8 +24477,8 @@
       "text": "かしこまりました。こちらが切符です。",
       "segments": null,
       "speaker": "駅員",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_99c5_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24489,8 +24489,8 @@
       "text": "ありがとうございます。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24501,8 +24501,8 @@
       "text": "すみません、この電車は新宿に行きますか。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24513,8 +24513,8 @@
       "text": "はい、行きます。三番線から出ます。",
       "segments": null,
       "speaker": "駅員",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_99c5_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24525,8 +24525,8 @@
       "text": "どこで乗り換えればいいですか。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24537,8 +24537,8 @@
       "text": "次の駅で乗り換えてください。",
       "segments": null,
       "speaker": "駅員",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_99c5_54e1",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24549,8 +24549,8 @@
       "text": "わかりました。ありがとうございます。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24561,8 +24561,8 @@
       "text": "すみません、このバスは市役所に行きますか。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24573,8 +24573,8 @@
       "text": "はい、行きます。運賃は先払いです。",
       "segments": null,
       "speaker": "運転手",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "dlg_transportasi-perjalanan_904b_8ee2_624b",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24585,8 +24585,8 @@
       "text": "交通系ICカードは使えますか。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24597,8 +24597,8 @@
       "text": "はい、使えます。乗るときにタッチしてください。",
       "segments": null,
       "speaker": "運転手",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_904b_8ee2_624b",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
@@ -24609,8 +24609,8 @@
       "text": "わかりました。ありがとうございます。",
       "segments": null,
       "speaker": "客",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "dlg_transportasi-perjalanan_5ba2",
+      "voice_role_source": "fixed-dialogue-speaker",
       "language": "ja"
     },
     {
