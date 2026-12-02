@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:33:06+00:00",
+  "updated_at": "2026-12-02T21:33:53+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -903,163 +903,161 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-02.mp3": {
-      "fingerprint": "943d807233b74dcba1e089415381851824c6d0d8ac12abbb8be40ed0c84981d7",
+      "fingerprint": "b0a0a7a2b2e96e00957d6d5b7929a225e4a8547eae7472773bbae3a1bdf85e06",
       "output": "audio/praktis/hotel-akomodasi-dialogue-02-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
       },
       "voice_ids": [
         "teen_female_a"
       ],
       "segments": [
         {
-          "duration_seconds": 4.943,
+          "duration_seconds": 4.55,
           "sample_rate": 24000,
           "voice_id": "teen_female_a",
           "http_status": 200,
           "input_text": "ご不便をおかけして申し訳ございません。すぐに確認いたします。",
           "take": 1,
           "tts_text": "ご不便をおかけして申し訳ございません。すぐに確認いたします。",
-          "synthesis_duration_seconds": 4.69,
+          "synthesis_duration_seconds": 4.31,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
             "speed": 1.0,
-            "input_duration_seconds": 5.23,
-            "output_duration_seconds": 4.943,
+            "input_duration_seconds": 4.91,
+            "output_duration_seconds": 4.55,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8"
         }
       ],
-      "generated_at": "2026-11-29T13:07:45+00:00",
+      "generated_at": "2026-12-02T21:33:21+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-03.mp3": {
-      "fingerprint": "0056ec8129adcd4a7da38ffc76dd6e8e1b15422a457aa2480508633970d400e5",
+      "fingerprint": "dd3c41a0c3bbf907c8147efe0ef1c0a6e779c1912510884a1affeda200842549",
       "output": "audio/praktis/hotel-akomodasi-dialogue-02-03.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_c"
+        "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
       },
       "voice_ids": [
         "teen_male_c"
       ],
       "segments": [
         {
-          "duration_seconds": 2.935,
+          "duration_seconds": 3.259,
           "sample_rate": 24000,
           "voice_id": "teen_male_c",
           "http_status": 200,
           "input_text": "もし直らない場合、部屋を変えていただけますか。",
           "take": 1,
           "tts_text": "もし直らない場合、部屋を変えていただけますか。",
-          "synthesis_duration_seconds": 2.91,
+          "synthesis_duration_seconds": 2.89,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
+            "role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+            "speed": 1.0,
             "input_duration_seconds": 3.79,
-            "output_duration_seconds": 2.935,
+            "output_duration_seconds": 3.259,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8"
         }
       ],
-      "generated_at": "2026-11-29T13:07:56+00:00",
+      "generated_at": "2026-12-02T21:33:31+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-04.mp3": {
-      "fingerprint": "1ee6e0bd853b50c41626e4fdacbfa435b3d09e56bbabaa898e02b43b13b2377a",
+      "fingerprint": "0864beaf7b8c6e5a2acb88ccb3cb1ec4c8fb4fc34ed7302822b411c3c6869a81",
       "output": "audio/praktis/hotel-akomodasi-dialogue-02-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
       },
       "voice_ids": [
-        "teen_female_c"
+        "teen_female_a"
       ],
       "segments": [
         {
-          "duration_seconds": 2.842,
+          "duration_seconds": 3.078,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "teen_female_a",
           "http_status": 200,
           "input_text": "はい。別のお部屋をご用意いたします。",
           "take": 1,
           "tts_text": "はい。別のお部屋をご用意いたします。",
-          "synthesis_duration_seconds": 2.42,
+          "synthesis_duration_seconds": 2.86,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
             "speed": 1.0,
-            "input_duration_seconds": 3.31,
-            "output_duration_seconds": 2.842,
+            "input_duration_seconds": 3.71,
+            "output_duration_seconds": 3.078,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8"
         }
       ],
-      "generated_at": "2026-11-29T13:08:05+00:00",
+      "generated_at": "2026-12-02T21:33:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-05.mp3": {
-      "fingerprint": "37b8b798e4798e87400a47aa8874044277f258a0d6d2a55f535a90dacb5071d8",
+      "fingerprint": "f3bc2bf29e2d789766222da053da5190ea92296ddd5a53c5c2e5c45c91f37359",
       "output": "audio/praktis/hotel-akomodasi-dialogue-02-05.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_a"
-      },
-      "voice_ids": [
-        "teen_male_a"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 1.403,
-          "sample_rate": 24000,
-          "voice_id": "teen_male_a",
-          "http_status": 200,
-          "input_text": "ありがとうございます。",
-          "take": 1,
-          "tts_text": "ありがとうございます。",
-          "synthesis_duration_seconds": 1.13,
-          "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 2.59,
-            "output_duration_seconds": 1.403,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_male"
-        }
-      ],
-      "generated_at": "2026-11-29T13:08:12+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-01.mp3": {
-      "fingerprint": "5f94e952006248bb93502a4aa87842964e197b417aec74e3dc028ea90db46f66",
-      "output": "audio/praktis/hotel-akomodasi-dialogue-03-01.mp3",
-      "voice_by_role": {
-        "teen_male": "teen_male_c"
+        "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
       },
       "voice_ids": [
         "teen_male_c"
       ],
       "segments": [
         {
-          "duration_seconds": 1.6,
+          "duration_seconds": 1.597,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "ありがとうございます。",
+          "take": 1,
+          "tts_text": "ありがとうございます。",
+          "synthesis_duration_seconds": 1.18,
+          "audio_processing": {
+            "role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+            "speed": 1.0,
+            "input_duration_seconds": 1.79,
+            "output_duration_seconds": 1.597,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8"
+        }
+      ],
+      "generated_at": "2026-12-02T21:33:47+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-01.mp3": {
+      "fingerprint": "739df94b94e27c0d59aff19d72afe816d416573e6a2e4b4976efdb0e2e66e72b",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-03-01.mp3",
+      "voice_by_role": {
+        "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.81,
           "sample_rate": 24000,
           "voice_id": "teen_male_c",
           "http_status": 200,
@@ -1068,21 +1066,20 @@
           "tts_text": "チェックアウトをお願いします。",
           "synthesis_duration_seconds": 1.38,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
+            "role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+            "speed": 1.0,
             "input_duration_seconds": 2.27,
-            "output_duration_seconds": 1.6,
+            "output_duration_seconds": 1.81,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8"
         }
       ],
-      "generated_at": "2026-11-29T13:08:18+00:00",
+      "generated_at": "2026-12-02T21:33:53+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-02.mp3": {
