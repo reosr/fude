@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:36:06+00:00",
+  "updated_at": "2026-12-02T21:36:40+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -1551,112 +1551,111 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-01.mp3": {
-      "fingerprint": "27565bde62f5b9ef21d19c84ce3861d4a0894ce357677e5b38fefd9d6a95c8f1",
+      "fingerprint": "af75a17141154c8774a6acc1c1eafb2754f13b974ed0f322a1a4082dd0276bc7",
       "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "dlg_kesehatan-keadaan-darurat_3042_306a_305f": "teen_female_b"
       },
       "voice_ids": [
         "teen_female_b"
       ],
       "segments": [
         {
-          "duration_seconds": 2.64,
+          "duration_seconds": 2.547,
           "sample_rate": 24000,
           "voice_id": "teen_female_b",
           "http_status": 200,
           "input_text": "すみません。助けてください。",
           "take": 1,
           "tts_text": "すみません。助けてください。",
-          "synthesis_duration_seconds": 2.32,
+          "synthesis_duration_seconds": 2.07,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "dlg_kesehatan-keadaan-darurat_3042_306a_305f",
             "speed": 1.0,
-            "input_duration_seconds": 3.47,
-            "output_duration_seconds": 2.64,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.547,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "dlg_kesehatan-keadaan-darurat_3042_306a_305f"
         }
       ],
-      "generated_at": "2026-11-29T13:11:01+00:00",
+      "generated_at": "2026-12-02T21:36:15+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-02.mp3": {
-      "fingerprint": "cd7468cd1a0a29951b1ecdbcc6f660205d29c16f62eea717833539015dc8333a",
+      "fingerprint": "d2f7cf3db9827f7d9c53cdf59cf430cdb641b5c7b85b60634e07026a8bf2b06c",
       "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-02.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_b"
+        "dlg_kesehatan-keadaan-darurat_901a_884c_4eba": "teen_male_c"
       },
       "voice_ids": [
-        "teen_male_b"
+        "teen_male_c"
       ],
       "segments": [
         {
-          "duration_seconds": 0.729,
+          "duration_seconds": 0.981,
           "sample_rate": 24000,
-          "voice_id": "teen_male_b",
+          "voice_id": "teen_male_c",
           "http_status": 200,
           "input_text": "どうしましたか。",
-          "take": 1,
+          "take": 2,
           "tts_text": "どうしましたか。",
-          "synthesis_duration_seconds": 0.67,
+          "synthesis_duration_seconds": 0.8,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 0.86,
-            "output_duration_seconds": 0.729,
+            "role": "dlg_kesehatan-keadaan-darurat_901a_884c_4eba",
+            "speed": 1.0,
+            "input_duration_seconds": 1.04,
+            "output_duration_seconds": 0.981,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "dlg_kesehatan-keadaan-darurat_901a_884c_4eba"
         }
       ],
-      "generated_at": "2026-11-29T13:11:03+00:00",
+      "generated_at": "2026-12-02T21:36:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-03.mp3": {
-      "fingerprint": "f815f80da7f9b6dde7995a9e1dc402d1635b73055c6ac97fce01b3bc1f2de80d",
+      "fingerprint": "c9456bade6a290704db9ae9d40aba11256c0fb755933a13c0e7a6c7ba88f3470",
       "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "dlg_kesehatan-keadaan-darurat_3042_306a_305f": "teen_female_b"
       },
       "voice_ids": [
-        "teen_female_c"
+        "teen_female_b"
       ],
       "segments": [
         {
-          "duration_seconds": 3.78,
+          "duration_seconds": 3.723,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "teen_female_b",
           "http_status": 200,
           "input_text": "具合が悪い人がいます。救急車を呼んでください。",
           "take": 1,
           "tts_text": "具合が悪い人がいます。救急車を呼んでください。",
-          "synthesis_duration_seconds": 3.53,
+          "synthesis_duration_seconds": 3.72,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "dlg_kesehatan-keadaan-darurat_3042_306a_305f",
             "speed": 1.0,
-            "input_duration_seconds": 4.83,
-            "output_duration_seconds": 3.78,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 3.723,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "dlg_kesehatan-keadaan-darurat_3042_306a_305f"
         }
       ],
-      "generated_at": "2026-11-29T13:11:16+00:00",
+      "generated_at": "2026-12-02T21:36:40+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-04.mp3": {
