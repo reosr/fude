@@ -1693,8 +1693,6 @@ export default function JLPTQuiz({
                   <FudeAudioPlayer
                     key={currentQ.audioUrl}
                     src={currentQ.audioUrl}
-                    examMode={isListeningAudioExamItem}
-                    alreadyPlayed={completedAudioUrl === currentQ.audioUrl}
                     onPlaybackComplete={() => setCompletedAudioUrl(currentQ.audioUrl ?? null)}
                     onUnavailable={() => setAudioUnavailableUrl(currentQ.audioUrl ?? null)}
                   />
