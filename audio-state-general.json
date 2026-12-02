@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:38:07+00:00",
+  "updated_at": "2026-12-02T22:39:04+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -13035,208 +13035,244 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-01-05.mp3": {
-      "fingerprint": "78156c0bf3237154b0ad78bb216032bef56f0b584b270c2fafbfc43ee0710507",
+      "fingerprint": "a84ce1d82ee4633b004fe1203e00787682437df1febdaaedc9b7fd672aa032b5",
       "output": "audio/praktis/transportasi-perjalanan-phrase-01-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.646,
+          "duration_seconds": 1.741,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "チャージをお願いします。",
           "take": 1,
           "tts_text": "チャージをお願いします。",
-          "synthesis_duration_seconds": 1.18,
+          "synthesis_duration_seconds": 1.32,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
             "input_duration_seconds": 2.27,
-            "output_duration_seconds": 1.646,
+            "output_duration_seconds": 1.741,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:16:19+00:00",
+      "generated_at": "2026-12-02T22:38:13+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-02-01.mp3": {
-      "fingerprint": "8beb3d43f68d4c79c401638e492aadb17c567a5589c2fb8f175170f5e5a01cf9",
+      "fingerprint": "40bcf02c57ec6b1fde99a16473ea1c8bdb383e30f5c4a7dd141efbefd908d52a",
       "output": "audio/praktis/transportasi-perjalanan-phrase-02-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.842,
+          "duration_seconds": 2.062,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "改札口はどこですか。",
           "take": 1,
           "tts_text": "改札口はどこですか。",
-          "synthesis_duration_seconds": 1.36,
+          "synthesis_duration_seconds": 1.58,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.19,
-            "output_duration_seconds": 1.842,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 2.062,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:16:25+00:00",
+      "generated_at": "2026-12-02T22:38:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-02-02.mp3": {
-      "fingerprint": "1aafb85bf5b99095d75347702fcabf777d663ace45e3af491a5c4658e4c182fa",
+      "fingerprint": "f9680fd559481f057e30264090e62c1b4f5e880cb64ac986d5bb796972806e37",
       "output": "audio/praktis/transportasi-perjalanan-phrase-02-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.797,
+          "duration_seconds": 2.065,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "何番線から出ますか。",
           "take": 1,
           "tts_text": "何番線から出ますか。",
-          "synthesis_duration_seconds": 1.33,
+          "synthesis_duration_seconds": 1.58,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.27,
-            "output_duration_seconds": 1.797,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.065,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:16:31+00:00",
+      "generated_at": "2026-12-02T22:38:27+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-02-03.mp3": {
-      "fingerprint": "b4870b97b8a8fc5bfe3cd16b86fec510c9166a1aa18a0aa7f0a112b14660af27",
+      "fingerprint": "1365ff308c7af12493cbb4f9375757dc10f4acd7cc0289bf5c17e8c4a1cb047d",
       "output": "audio/praktis/transportasi-perjalanan-phrase-02-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.847,
+          "duration_seconds": 2.903,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "この電車は新宿に行きますか。",
           "take": 1,
           "tts_text": "この電車は新宿に行きますか。",
-          "synthesis_duration_seconds": 2.38,
+          "synthesis_duration_seconds": 2.42,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.31,
-            "output_duration_seconds": 2.847,
+            "input_duration_seconds": 3.63,
+            "output_duration_seconds": 2.903,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:16:40+00:00",
+      "generated_at": "2026-12-02T22:38:36+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-02-04.mp3": {
-      "fingerprint": "a5722c20e1cdedc33deb1767185cb67287b2fce64c08f4873eb05b5cd4bc7620",
+      "fingerprint": "96ef5d18520623ff41e27347253fe6b944b8128d8eb1b1236f5f08574fee8815",
       "output": "audio/praktis/transportasi-perjalanan-phrase-02-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.114,
+          "duration_seconds": 2.238,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "どこで乗り換えればいいですか。",
           "take": 1,
           "tts_text": "どこで乗り換えればいいですか。",
-          "synthesis_duration_seconds": 1.65,
+          "synthesis_duration_seconds": 1.77,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.91,
-            "output_duration_seconds": 2.114,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.238,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:16:48+00:00",
+      "generated_at": "2026-12-02T22:38:44+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-02-05.mp3": {
-      "fingerprint": "1d24089d942987d2f039b61237ad033494219963406123442290cae62d9b1373",
+      "fingerprint": "ad902e38dcb8e309fe18eca4027ddbb5780b100d3f35467c0ae9361f4b9af212",
       "output": "audio/praktis/transportasi-perjalanan-phrase-02-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.107,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "次の駅で乗り換えます。",
+          "take": 1,
+          "tts_text": "次の駅で乗り換えます。",
+          "synthesis_duration_seconds": 1.68,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.107,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-02T22:38:50+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-02-06.mp3": {
+      "fingerprint": "f10a1dfe64960ed3a364372eccb62338464567e4ae2c5455350ca1c2d560f82b",
+      "output": "audio/praktis/transportasi-perjalanan-phrase-02-06.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
       ],
       "segments": [
         {
           "duration_seconds": 1.891,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
-          "input_text": "次の駅で乗り換えます。",
+          "input_text": "ここで降りればいいですか。",
           "take": 1,
-          "tts_text": "次の駅で乗り換えます。",
-          "synthesis_duration_seconds": 1.47,
+          "tts_text": "ここで降りればいいですか。",
+          "synthesis_duration_seconds": 1.43,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.35,
+            "input_duration_seconds": 3.07,
             "output_duration_seconds": 1.891,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
@@ -13244,82 +13280,46 @@
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:16:54+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-02-06.mp3": {
-      "fingerprint": "4e8ba2fc07c6894642fb1f182a8905f4a1689bbe81da4cabb2003dba1f44ef1b",
-      "output": "audio/praktis/transportasi-perjalanan-phrase-02-06.mp3",
-      "voice_by_role": {
-        "teen_female": "teen_female_b"
-      },
-      "voice_ids": [
-        "teen_female_b"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 1.853,
-          "sample_rate": 24000,
-          "voice_id": "teen_female_b",
-          "http_status": 200,
-          "input_text": "ここで降りればいいですか。",
-          "take": 1,
-          "tts_text": "ここで降りればいいですか。",
-          "synthesis_duration_seconds": 1.39,
-          "audio_processing": {
-            "role": "teen_female",
-            "speed": 1.0,
-            "input_duration_seconds": 2.43,
-            "output_duration_seconds": 1.853,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_female"
-        }
-      ],
-      "generated_at": "2026-11-29T14:17:01+00:00",
+      "generated_at": "2026-12-02T22:38:58+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-03-01.mp3": {
-      "fingerprint": "446ad187a1e4ca9fae982f8e3eaca41f786e9ae0cd096e91d2b685de19189940",
+      "fingerprint": "e891cf4446e2cc7fb6ecf378fe37a7e8e2a4d7b22f2d61493ce59b30283a604c",
       "output": "audio/praktis/transportasi-perjalanan-phrase-03-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.767,
+          "duration_seconds": 1.879,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "バス停はどこですか。",
           "take": 1,
           "tts_text": "バス停はどこですか。",
-          "synthesis_duration_seconds": 1.3,
+          "synthesis_duration_seconds": 1.39,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.59,
-            "output_duration_seconds": 1.767,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 1.879,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:17:08+00:00",
+      "generated_at": "2026-12-02T22:39:04+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-03-02.mp3": {
