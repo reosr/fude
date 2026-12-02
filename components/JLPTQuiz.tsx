@@ -1387,11 +1387,17 @@ export default function JLPTQuiz({
     userAnswers[activeSection]?.[currentIndex];
 
   const isAnswered = selectedAnswer !== undefined;
+  // Semua soal Listening bertimer yang memiliki audio memakai aturan audio ujian,
+  // meskipun metadata listeningPart belum tersedia pada set tersebut.
+  const isListeningAudioExamItem = Boolean(
+    isTimedExam && activeSection === "listening" && currentQ?.audioUrl
+  );
+  // listeningPart tetap mengatur layout/jenis tampilan soal, bukan kunci pemutaran.
   const isListeningExamItem = Boolean(
-    isTimedExam && activeSection === "listening" && currentQ?.listeningPart
+    isListeningAudioExamItem && currentQ?.listeningPart
   );
   const isListeningAudioReady = Boolean(
-    !isListeningExamItem ||
+    !isListeningAudioExamItem ||
     (currentQ?.audioUrl && completedAudioUrl === currentQ.audioUrl)
   );
   const showNumberedListeningOptions = Boolean(
@@ -1670,7 +1676,10 @@ export default function JLPTQuiz({
             )}
 
             {currentQ.audioUrl && (
-              <div className="bg-[#121110] border border-[#33312E] p-6 rounded-xl mb-6 flex flex-col items-center justify-center gap-4 shadow-inner">
+              <div className={isListeningAudioExamItem
+                ? "mb-6 flex w-full justify-center"
+                : "bg-[#121110] border border-[#33312E] p-6 rounded-xl mb-6 flex flex-col items-center justify-center gap-4 shadow-inner"
+              }>
                 {audioUnavailable ? (
                   <>
                     <AlertTriangle size={32} className="text-amber-400" />
@@ -1687,7 +1696,7 @@ export default function JLPTQuiz({
                   <FudeAudioPlayer
                     key={currentQ.audioUrl}
                     src={currentQ.audioUrl}
-                    examMode={isListeningExamItem}
+                    examMode={isListeningAudioExamItem}
                     alreadyPlayed={completedAudioUrl === currentQ.audioUrl}
                     onPlaybackComplete={() => setCompletedAudioUrl(currentQ.audioUrl ?? null)}
                     onUnavailable={() => setAudioUnavailableUrl(currentQ.audioUrl ?? null)}
@@ -1734,7 +1743,7 @@ export default function JLPTQuiz({
                       key={index}
                       type="button"
                       onClick={() => handleAnswer(index)}
-                      disabled={audioUnavailable || isActiveBlockExpired || (isListeningExamItem && !isListeningAudioReady)}
+                      disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
                       aria-label={`Pilih potongan nomor ${index + 1}`}
                       className={`flex min-h-[68px] w-full items-center gap-3 rounded-xl border px-4 py-4 text-left transition-all ${isSelected
                         ? "border-[#C93438] bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20"
@@ -1795,7 +1804,7 @@ export default function JLPTQuiz({
                     <button
                       key={index}
                       onClick={() => handleAnswer(index)}
-                      disabled={audioUnavailable || isActiveBlockExpired || (isListeningExamItem && !isListeningAudioReady)}
+                      disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
                       className={`w-full text-left px-5 py-4 rounded-xl border transition-all text-base md:text-lg font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B] ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
                     >
                       <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}

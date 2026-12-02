@@ -2249,12 +2249,8 @@
               ],
               "answer": 0,
               "explanation": "Tempatnya adalah rumah teman dan kita baru masuk. Ungkapan yang sesuai adalah おじゃまします.",
-              "illustration": {
-                "description": "Seorang anak berdiri di depan pintu rumah temannya, pemilik rumah membuka pintu dan menyambutnya.",
-                "asset": "/images/jlpt/n5/set1-v01.svg"
-              },
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "おじゃまします",
                 "いただきます",
@@ -2263,7 +2259,7 @@
               "audioScript": [
                 {
                   "speaker": "narrator",
-                  "jp": "問題三です。絵を見てください。場面に合う言い方を一つ選んでください。選択肢は一回だけ読みます。",
+                  "jp": "問題三です。話を聞いてください。場面に合う言い方を一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
@@ -2310,12 +2306,8 @@
               ],
               "answer": 1,
               "explanation": "Guru membantu membawakan buku, jadi ungkapan terima kasih paling tepat.",
-              "illustration": {
-                "description": "Seorang guru menyerahkan beberapa buku kepada murid yang menerimanya dengan sopan.",
-                "asset": "/images/jlpt/n5/set1-v02.svg"
-              },
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "すみません、遅れました",
                 "ありがとうございます",
@@ -2366,12 +2358,8 @@
               ],
               "answer": 2,
               "explanation": "Karena tidak sengaja menginjak kaki teman, orang itu harus meminta maaf.",
-              "illustration": {
-                "description": "Dua teman berdiri berhadapan; satu orang tidak sengaja menginjak kaki temannya dan terlihat meminta maaf.",
-                "asset": "/images/jlpt/n5/set1-v03.svg"
-              },
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "おめでとうございます",
                 "いただきます",
@@ -2422,12 +2410,8 @@
               ],
               "answer": 1,
               "explanation": "Setelah menerima barang dari pegawai toko, ungkapan terima kasih adalah yang paling sesuai.",
-              "illustration": {
-                "description": "Pelanggan menerima kantong belanja dari pegawai toko di meja kasir.",
-                "asset": "/images/jlpt/n5/set1-v04.svg"
-              },
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "ごちそうさまでした",
                 "ありがとうございます",
@@ -2478,12 +2462,8 @@
               ],
               "answer": 0,
               "explanation": "Saat bertemu guru pada pagi hari, salam yang sopan adalah おはようございます.",
-              "illustration": {
-                "description": "Seorang murid membungkuk kecil menyapa gurunya di koridor sekolah pada pagi hari.",
-                "asset": "/images/jlpt/n5/set1-v05.svg"
-              },
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "おはようございます",
                 "おやすみなさい",
@@ -4826,7 +4806,7 @@
               "answer": 0,
               "explanation": "Saat masuk ke rumah orang lain, ungkapan yang sesuai adalah おじゃまします.",
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "おじゃまします",
                 "いただきます",
@@ -4835,7 +4815,7 @@
               "audioScript": [
                 {
                   "speaker": "narrator",
-                  "jp": "問題三です。絵を見てください。場面に合う言い方を一つ選んでください。選択肢は一回だけ読みます。",
+                  "jp": "問題三です。話を聞いてください。場面に合う言い方を一つ選んでください。選択肢は一回だけ読みます。",
                   "pauseAfterMs": 1000
                 },
                 {
@@ -4863,11 +4843,7 @@
                   "jp": "三番、おやすみなさい。",
                   "pauseAfterMs": 900
                 }
-              ],
-              "illustration": {
-                "description": "Seorang murid tiba di rumah temannya; ibu teman membuka pintu dan menyambutnya.",
-                "asset": "/images/jlpt/n5/set2-v01.svg"
-              }
+              ]
             },
             {
               "itemType": "verbal-expressions",
@@ -4887,7 +4863,7 @@
               "answer": 0,
               "explanation": "Meminta guru mengulang dengan sopan dapat diungkapkan dengan もう<ruby>一度<rt>いちど</rt></ruby><ruby>お願いします<rt>おねがいします</rt></ruby>.",
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "もう一度お願いします",
                 "お先にどうぞ",
@@ -4919,11 +4895,7 @@
                   "jp": "三番。ごちそうさまでした",
                   "pauseAfterMs": 900
                 }
-              ],
-              "illustration": {
-                "description": "Seorang murid mengangkat tangan di kelas untuk meminta guru mengulang penjelasan dengan lebih pelan.",
-                "asset": "/images/jlpt/n5/set2-v02.svg"
-              }
+              ]
             },
             {
               "itemType": "verbal-expressions",
@@ -4943,7 +4915,7 @@
               "answer": 1,
               "explanation": "Saat menerima hadiah, ungkapan yang sesuai adalah ありがとうございます.",
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "おめでとうございます",
                 "ありがとうございます",
@@ -4975,11 +4947,7 @@
                   "jp": "三番。いらっしゃいませ",
                   "pauseAfterMs": 900
                 }
-              ],
-              "illustration": {
-                "description": "Seorang teman memberikan kotak hadiah kecil kepada temannya.",
-                "asset": "/images/jlpt/n5/set2-v03.svg"
-              }
+              ]
             },
             {
               "itemType": "verbal-expressions",
@@ -4997,12 +4965,8 @@
               ],
               "answer": 0,
               "explanation": "Situasinya adalah pesta ulang tahun teman. Ucapan yang tepat adalah お<ruby>誕生日<rt>たんじょうび</rt></ruby>おめでとう.",
-              "illustration": {
-                "description": "Seorang anak datang ke pesta ulang tahun dan menyapa temannya di dekat meja kue.",
-                "asset": "/images/jlpt/n5/set2-v04.svg"
-              },
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "お誕生日おめでとう",
                 "おかえりなさい",
@@ -5053,12 +5017,8 @@
               ],
               "answer": 1,
               "explanation": "Teman meminjamkan payung, jadi kita mengucapkan terima kasih.",
-              "illustration": {
-                "description": "Seorang anak meminjam payung dari temannya yang berdiri di bawah atap saat hujan.",
-                "asset": "/images/jlpt/n5/set2-v05.svg"
-              },
               "listeningPart": 3,
-              "responseMode": "illustration-audio-options",
+              "responseMode": "audio-only-options",
               "spokenOptions": [
                 "どういたしまして",
                 "ありがとう",
