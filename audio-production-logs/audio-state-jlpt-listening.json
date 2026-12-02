@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:04:18+00:00",
+  "updated_at": "2026-12-02T19:10:45+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "5790d9475a4ed5269e5ccd53af522a7afbaadb6a907b7ab7a0a3303fdf23fc32",
@@ -12583,17 +12583,15 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q18.mp3": {
-      "fingerprint": "10cee1ac04894d4073c62af0b081bda55b29028d6c15b99037d75eac41b8f927",
+      "fingerprint": "c0bc74f7abfccdd9257ebd713c52e25439cb13bb76b128d71e09a51b639abaab",
       "output": "audio/jlpt-rebuild/n5/set1-q18.mp3",
       "voice_by_role": {
         "narrator": "fude_default_female",
-        "adult_female": "child_female_b",
-        "adult_male": "teen_male_a"
+        "adult_female": "child_female_b"
       },
       "voice_ids": [
         "child_female_b",
-        "fude_default_female",
-        "teen_male_a"
+        "fude_default_female"
       ],
       "segments": [
         {
@@ -12647,73 +12645,23 @@
           "voice_role": "narrator"
         },
         {
-          "duration_seconds": 3.44,
+          "duration_seconds": 6.15,
           "sample_rate": 24000,
           "voice_id": "child_female_b",
           "http_status": 200,
-          "input_text": "一番。おはようございます",
+          "input_text": "一番、おはようございます。二番、おやすみなさい。三番、いってらっしゃい。",
           "take": 1,
-          "tts_text": "一番。おはようございます",
+          "tts_text": "一番、おはようございます。二番、おやすみなさい。三番、いってらっしゃい。",
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "1番おはようございます",
-          "synthesis_duration_seconds": 3.08,
+          "verify_heard_text": "1番おはようございます2番おやすみなさい3番いってらっしゃい",
+          "synthesis_duration_seconds": 5.79,
           "audio_processing": {
             "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 3.44,
-            "output_duration_seconds": 3.44,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_female"
-        },
-        {
-          "duration_seconds": 2.81,
-          "sample_rate": 24000,
-          "voice_id": "teen_male_a",
-          "http_status": 200,
-          "input_text": "二番。おやすみなさい",
-          "take": 1,
-          "tts_text": "二番。おやすみなさい",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "2番 おやすみなさい",
-          "synthesis_duration_seconds": 2.45,
-          "audio_processing": {
-            "role": "adult_male",
-            "speed": 1.0,
-            "input_duration_seconds": 2.81,
-            "output_duration_seconds": 2.81,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_male"
-        },
-        {
-          "duration_seconds": 2.84,
-          "sample_rate": 24000,
-          "voice_id": "child_female_b",
-          "http_status": 200,
-          "input_text": "三番。いってらっしゃい",
-          "take": 1,
-          "tts_text": "三番。いってらっしゃい",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "③ いってらっしゃい",
-          "synthesis_duration_seconds": 2.48,
-          "audio_processing": {
-            "role": "adult_female",
-            "speed": 1.0,
-            "input_duration_seconds": 2.84,
-            "output_duration_seconds": 2.84,
+            "input_duration_seconds": 6.15,
+            "output_duration_seconds": 6.15,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -12722,7 +12670,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-02T02:03:28+00:00",
+      "generated_at": "2026-12-02T19:10:45+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q21.mp3": {
