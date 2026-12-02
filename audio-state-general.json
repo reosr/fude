@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:42:08+00:00",
+  "updated_at": "2026-12-02T22:42:55+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -16579,39 +16579,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-densha-17.mp3": {
-      "fingerprint": "a8a18ddbaec7e6f680870f7ff1b8abc1d39fc9cb13e7507521312aaeae417c14",
+      "fingerprint": "8fa8599ebeead9c27061b497ba4976b4d047fc297f88e7dac0705fd1a31c2729",
       "output": "audio/n4-densha-17.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.261,
+          "duration_seconds": 3.389,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "電車が来たので、カイトとメイは乗りました。",
           "take": 1,
           "tts_text": "電車が来たので、カイトとメイは乗りました。",
-          "synthesis_duration_seconds": 2.85,
+          "synthesis_duration_seconds": 2.92,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.71,
-            "output_duration_seconds": 3.261,
+            "input_duration_seconds": 4.43,
+            "output_duration_seconds": 3.389,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:35:21+00:00",
+      "generated_at": "2026-12-02T22:42:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-densha-18.mp3": {
@@ -16798,39 +16798,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-densha-22.mp3": {
-      "fingerprint": "b8750d2c26c535e586eac9e1f938339fcb29bf572fdca70174c7a46992d2a30b",
+      "fingerprint": "2803bd437d9b57f8fdc356308596e4fd4fe4f865626d67fcf07ff1b068e53994",
       "output": "audio/n4-densha-22.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.736,
+          "duration_seconds": 4.084,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "三駅目に着くと、カイトたちは電車を降りました。",
           "take": 1,
           "tts_text": "三駅目に着くと、カイトたちは電車を降りました。",
-          "synthesis_duration_seconds": 3.27,
+          "synthesis_duration_seconds": 3.68,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.43,
-            "output_duration_seconds": 3.736,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 4.084,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:36:26+00:00",
+      "generated_at": "2026-12-02T22:42:31+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-densha-23.mp3": {
@@ -17089,39 +17089,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-densha-8.mp3": {
-      "fingerprint": "7d741c5bf538f54ed6ec5e62d58955fd7a97b2503aab04e8345ff247a28fdd57",
+      "fingerprint": "75c487e55bd96e1a849b592fe404a91300020bd1326a68fcf6ecb60953723db5",
       "output": "audio/n4-densha-8.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.033,
+          "duration_seconds": 3.875,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "カイトは券売機の前へ行って、切符を買いました。",
           "take": 1,
           "tts_text": "カイトは券売機の前へ行って、切符を買いました。",
-          "synthesis_duration_seconds": 3.57,
+          "synthesis_duration_seconds": 3.41,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.43,
-            "output_duration_seconds": 4.033,
+            "input_duration_seconds": 4.59,
+            "output_duration_seconds": 3.875,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:37:51+00:00",
+      "generated_at": "2026-12-02T22:42:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-densha-9.mp3": {
@@ -17162,39 +17162,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-gomi-1.mp3": {
-      "fingerprint": "1508c4924722c7c4959a68fa91c3810a8626dded44b9c1c13505f0d6e8df59e0",
+      "fingerprint": "7d4705f861f5d557c08db5585d97f869156fb596358e4f96b3ce4d4aba65d655",
       "output": "audio/n4-gomi-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.682,
+          "duration_seconds": 3.998,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "月曜日の朝、ユウトは部屋を掃除していました。",
           "take": 1,
           "tts_text": "月曜日の朝、ユウトは部屋を掃除していました。",
-          "synthesis_duration_seconds": 3.22,
+          "synthesis_duration_seconds": 3.52,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.27,
-            "output_duration_seconds": 3.682,
+            "input_duration_seconds": 4.91,
+            "output_duration_seconds": 3.998,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:38:13+00:00",
+      "generated_at": "2026-12-02T22:42:55+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-gomi-10.mp3": {
