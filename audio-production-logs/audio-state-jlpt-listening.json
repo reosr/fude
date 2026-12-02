@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:46:43+00:00",
+  "updated_at": "2026-12-02T18:47:40+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "5790d9475a4ed5269e5ccd53af522a7afbaadb6a907b7ab7a0a3303fdf23fc32",
@@ -12442,15 +12442,13 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q17.mp3": {
-      "fingerprint": "78313086f506591682d433fbd5901f45ebe8233d9dd2225541ec474cb8769b71",
+      "fingerprint": "ede687515c2453959b755dbda775a59e143143ca7fca8966858b3fd7addde864",
       "output": "audio/jlpt-rebuild/n5/set1-q17.mp3",
       "voice_by_role": {
         "narrator": "fude_default_female",
-        "adult_female": "elderly_female_a",
-        "adult_male": "child_male_b"
+        "adult_female": "elderly_female_a"
       },
       "voice_ids": [
-        "child_male_b",
         "elderly_female_a",
         "fude_default_female"
       ],
@@ -12531,9 +12529,9 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 2.22,
+          "duration_seconds": 2.65,
           "sample_rate": 24000,
-          "voice_id": "child_male_b",
+          "voice_id": "elderly_female_a",
           "http_status": 200,
           "input_text": "二番。ありがとうございます",
           "take": 1,
@@ -12541,19 +12539,19 @@
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "2番 ありがとうございます。",
-          "synthesis_duration_seconds": 1.86,
+          "verify_heard_text": "2番 ありがとうございます",
+          "synthesis_duration_seconds": 2.29,
           "audio_processing": {
-            "role": "adult_male",
+            "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 2.22,
-            "output_duration_seconds": 2.22,
+            "input_duration_seconds": 2.65,
+            "output_duration_seconds": 2.65,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_male"
+          "voice_role": "adult_female"
         },
         {
           "duration_seconds": 2.19,
@@ -12581,7 +12579,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-02T02:02:32+00:00",
+      "generated_at": "2026-12-02T18:47:40+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q18.mp3": {
