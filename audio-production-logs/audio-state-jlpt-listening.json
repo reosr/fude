@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:10:45+00:00",
+  "updated_at": "2026-12-02T19:11:55+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "5790d9475a4ed5269e5ccd53af522a7afbaadb6a907b7ab7a0a3303fdf23fc32",
@@ -13279,16 +13279,14 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q20.mp3": {
-      "fingerprint": "aff8cb8e1787c97afcf832b84fed7704eadb6d4427f112f267b509cb073a699a",
+      "fingerprint": "b3fbe316696ec6047b030d3782c2a5564db1ecb8f5552da28d36e6381de16728",
       "output": "audio/jlpt-rebuild/n5/set1-q20.mp3",
       "voice_by_role": {
         "narrator": "fude_default_female",
-        "adult_female": "adult_female_a",
-        "adult_male": "elderly_male_c"
+        "adult_female": "adult_female_a"
       },
       "voice_ids": [
         "adult_female_a",
-        "elderly_male_c",
         "fude_default_female"
       ],
       "segments": [
@@ -13318,73 +13316,23 @@
           "voice_role": "narrator"
         },
         {
-          "duration_seconds": 2.11,
+          "duration_seconds": 4.86,
           "sample_rate": 24000,
           "voice_id": "adult_female_a",
           "http_status": 200,
-          "input_text": "一番、うみです。",
+          "input_text": "一番、うみです。二番、やまです。三番、かわです。",
           "take": 1,
-          "tts_text": "一番、うみです。",
+          "tts_text": "一番、うみです。二番、やまです。三番、かわです。",
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "1番 海です",
-          "synthesis_duration_seconds": 1.85,
+          "verify_heard_text": "1番 海 です2番 山 です3番 川 です",
+          "synthesis_duration_seconds": 4.6,
           "audio_processing": {
             "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 2.11,
-            "output_duration_seconds": 2.11,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_female"
-        },
-        {
-          "duration_seconds": 1.6,
-          "sample_rate": 24000,
-          "voice_id": "elderly_male_c",
-          "http_status": 200,
-          "input_text": "二番、やまです。",
-          "take": 1,
-          "tts_text": "二番、やまです。",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "2番山です",
-          "synthesis_duration_seconds": 1.29,
-          "audio_processing": {
-            "role": "adult_male",
-            "speed": 1.0,
-            "input_duration_seconds": 1.6,
-            "output_duration_seconds": 1.6,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_male"
-        },
-        {
-          "duration_seconds": 1.53,
-          "sample_rate": 24000,
-          "voice_id": "adult_female_a",
-          "http_status": 200,
-          "input_text": "三番、かわです。",
-          "take": 1,
-          "tts_text": "三番、かわです。",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "3番 川です",
-          "synthesis_duration_seconds": 1.17,
-          "audio_processing": {
-            "role": "adult_female",
-            "speed": 1.0,
-            "input_duration_seconds": 1.53,
-            "output_duration_seconds": 1.53,
+            "input_duration_seconds": 4.86,
+            "output_duration_seconds": 4.86,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -13393,7 +13341,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-02T02:28:17+00:00",
+      "generated_at": "2026-12-02T19:11:14+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q01.mp3": {
@@ -15543,16 +15491,14 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q18.mp3": {
-      "fingerprint": "bfe5e3996dc35031f6eff2119137f45f1a6f1da7da47d1b199588bae427c4614",
+      "fingerprint": "4567af161244bc8737f762c593c70d6a2275e27837ed09c4ed3649df3796f0c4",
       "output": "audio/jlpt-rebuild/n5/set2-q18.mp3",
       "voice_by_role": {
         "narrator": "fude_default_female",
-        "adult_female": "child_female_b",
-        "adult_male": "elderly_male_a"
+        "adult_female": "child_female_b"
       },
       "voice_ids": [
         "child_female_b",
-        "elderly_male_a",
         "fude_default_female"
       ],
       "segments": [
@@ -15607,73 +15553,23 @@
           "voice_role": "narrator"
         },
         {
-          "duration_seconds": 2.86,
+          "duration_seconds": 5.09,
           "sample_rate": 24000,
           "voice_id": "child_female_b",
           "http_status": 200,
-          "input_text": "一番。どういたしまして",
+          "input_text": "一番、どういたしまして。二番、ありがとう。三番、いただきます。",
           "take": 1,
-          "tts_text": "一番。どういたしまして",
+          "tts_text": "一番、どういたしまして。二番、ありがとう。三番、いただきます。",
           "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
+          "verify_similarity": 0.984,
           "verify_tail_ok": true,
-          "verify_heard_text": "1番どういたしまして",
-          "synthesis_duration_seconds": 2.5,
+          "verify_heard_text": "1番同意致しまして 2番 ありがとう3番 いただきます",
+          "synthesis_duration_seconds": 4.73,
           "audio_processing": {
             "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 2.86,
-            "output_duration_seconds": 2.86,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_female"
-        },
-        {
-          "duration_seconds": 1.98,
-          "sample_rate": 24000,
-          "voice_id": "elderly_male_a",
-          "http_status": 200,
-          "input_text": "二番。ありがとう",
-          "take": 1,
-          "tts_text": "二番。ありがとう",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "2番 ありがとう",
-          "synthesis_duration_seconds": 1.62,
-          "audio_processing": {
-            "role": "adult_male",
-            "speed": 1.0,
-            "input_duration_seconds": 1.98,
-            "output_duration_seconds": 1.98,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_male"
-        },
-        {
-          "duration_seconds": 2.53,
-          "sample_rate": 24000,
-          "voice_id": "child_female_b",
-          "http_status": 200,
-          "input_text": "三番。いただきます",
-          "take": 1,
-          "tts_text": "三番。いただきます",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "③ いただきます",
-          "synthesis_duration_seconds": 2.17,
-          "audio_processing": {
-            "role": "adult_female",
-            "speed": 1.0,
-            "input_duration_seconds": 2.53,
-            "output_duration_seconds": 2.53,
+            "input_duration_seconds": 5.09,
+            "output_duration_seconds": 5.09,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -15682,7 +15578,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-02T02:53:14+00:00",
+      "generated_at": "2026-12-02T19:11:55+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q20.mp3": {
