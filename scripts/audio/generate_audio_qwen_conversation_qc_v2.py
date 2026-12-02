@@ -263,6 +263,10 @@ def build_verifier(model_name: str):
 
             return "".join(result)
 
+        # Whisper often writes spoken thousands with grouping commas (for example, 1,000円).
+        # Remove only conventional 3-digit grouping commas before numeric normalization.
+        text = re.sub(r"(?<=\\d),(?=\\d{3}(?:\\D|$))", "", text)
+
         # Handle decimal notation before integer notation.
         def normalize_decimal(match):
             whole = number_to_kanji(match.group(1))
