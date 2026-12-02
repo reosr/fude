@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:42:55+00:00",
+  "updated_at": "2026-12-02T22:44:02+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -17637,39 +17637,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-gomi-21.mp3": {
-      "fingerprint": "cc9535ee975f80362ef56ba83ea3b0e4bb6dbd733f0fbdf5f1ed4bb1e261758b",
+      "fingerprint": "85c1f2c76606fee1a8981c0e22115ed00ebde2a550def8863ca2aa68f2e5fc98",
       "output": "audio/n4-gomi-21.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.974,
+          "duration_seconds": 5.066,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ユウトはごみを分けて、決められた時間までにごみ置き場へ持って行きました。",
           "take": 1,
           "tts_text": "ユウトはごみを分けて、決められた時間までにごみ置き場へ持って行きました。",
-          "synthesis_duration_seconds": 4.51,
+          "synthesis_duration_seconds": 4.57,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 5.95,
-            "output_duration_seconds": 4.974,
+            "input_duration_seconds": 5.63,
+            "output_duration_seconds": 5.066,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:40:40+00:00",
+      "generated_at": "2026-12-02T22:43:09+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-gomi-3.mp3": {
@@ -17928,39 +17928,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-pekerjaan-1.mp3": {
-      "fingerprint": "5e1291d11e2af651f78347c1e61b217024b04cb7201d3769ba3f465fbb4df211",
+      "fingerprint": "3ccbb8e98b6b84a7cd0a5c3fee73b7507f802c81010a508b8fc9391e56b1e77f",
       "output": "audio/n4-pekerjaan-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.151,
+          "duration_seconds": 4.141,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "今日、ケンジはアルバイトの面接を受けに店へ来ました。",
           "take": 1,
           "tts_text": "今日、ケンジはアルバイトの面接を受けに店へ来ました。",
-          "synthesis_duration_seconds": 3.75,
+          "synthesis_duration_seconds": 3.74,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.75,
-            "output_duration_seconds": 4.151,
+            "input_duration_seconds": 4.99,
+            "output_duration_seconds": 4.141,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:42:22+00:00",
+      "generated_at": "2026-12-02T22:43:22+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-pekerjaan-10.mp3": {
@@ -18293,39 +18293,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-pekerjaan-19.mp3": {
-      "fingerprint": "0174a92c6a4b7dfb4e3ac7b192b631eaefca347d615e68463c5c480c48ffb562",
+      "fingerprint": "4c8e1bbe25550b283a054c0f7662ead22d6e8bcd6ebff53907cbabbd093304c3",
       "output": "audio/n4-pekerjaan-19.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.262,
+          "duration_seconds": 4.277,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ケンジは少し緊張しましたが、笑顔で店を出ました。",
           "take": 1,
           "tts_text": "ケンジは少し緊張しましたが、笑顔で店を出ました。",
-          "synthesis_duration_seconds": 3.88,
+          "synthesis_duration_seconds": 3.98,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.75,
-            "output_duration_seconds": 4.262,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 4.277,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:44:31+00:00",
+      "generated_at": "2026-12-02T22:43:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-pekerjaan-2.mp3": {
@@ -18621,39 +18621,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-perpustakaan-1.mp3": {
-      "fingerprint": "f298fe4699575a9a3acc98b235ad98dc74506f720f4a6a236d74b9f97e3a71d2",
+      "fingerprint": "61c70f7b8c8bdac2d5db5cc009ace85084f1b5688931317162dc6110c1e522ab",
       "output": "audio/n4-perpustakaan-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.359,
+          "duration_seconds": 4.975,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ハルトは日本語の勉強のために、町の図書館へ行きました。",
           "take": 1,
           "tts_text": "ハルトは日本語の勉強のために、町の図書館へ行きました。",
-          "synthesis_duration_seconds": 3.88,
+          "synthesis_duration_seconds": 4.53,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.75,
-            "output_duration_seconds": 4.359,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 4.975,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:46:26+00:00",
+      "generated_at": "2026-12-02T22:43:50+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-perpustakaan-10.mp3": {
@@ -18986,39 +18986,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-perpustakaan-19.mp3": {
-      "fingerprint": "f3c1fe783b6d0ff2fb0a5aefb3c6e9c92171927f311fced41ccb6231e0447777",
+      "fingerprint": "bd72b4e3c8e7658d7ae437178ccc8def954ee3f5fc644c8a7117f8d3056396ce",
       "output": "audio/n4-perpustakaan-19.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.535,
+          "duration_seconds": 3.565,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ハルトはカードを受け取り、二階へ向かいました。",
           "take": 1,
           "tts_text": "ハルトはカードを受け取り、二階へ向かいました。",
-          "synthesis_duration_seconds": 3.05,
+          "synthesis_duration_seconds": 3.07,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.79,
-            "output_duration_seconds": 3.535,
+            "input_duration_seconds": 4.67,
+            "output_duration_seconds": 3.565,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:48:24+00:00",
+      "generated_at": "2026-12-02T22:44:02+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-perpustakaan-2.mp3": {
