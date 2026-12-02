@@ -6364,9 +6364,9 @@
       "segments": [
         {
           "text": "先生の へやに 入ります。何と 言いますか。",
-          "speaker": "Wanita",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-legacy-dialogue",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
           "pause_after_ms": 500
         }
       ],
@@ -6384,9 +6384,9 @@
       "segments": [
         {
           "text": "友達に かりた 本を かえします。何と 言いますか。",
-          "speaker": "Wanita",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-legacy-dialogue",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
           "pause_after_ms": 500
         }
       ],
@@ -6404,9 +6404,9 @@
       "segments": [
         {
           "text": "店で ふくを 買いたいです。でも、この ふくは 大きすぎます。店の 人に 何と 言いますか。",
-          "speaker": "Wanita",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-legacy-dialogue",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
           "pause_after_ms": 500
         }
       ],
@@ -6424,9 +6424,9 @@
       "segments": [
         {
           "text": "食事が 終わりました。何と 言いますか。",
-          "speaker": "Wanita",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-legacy-dialogue",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
           "pause_after_ms": 500
         }
       ],
@@ -6444,9 +6444,9 @@
       "segments": [
         {
           "text": "電車の 中で、前の 人が ハンカチを おとしました。何と 言いますか。",
-          "speaker": "Wanita",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-legacy-dialogue",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
           "pause_after_ms": 500
         }
       ],
