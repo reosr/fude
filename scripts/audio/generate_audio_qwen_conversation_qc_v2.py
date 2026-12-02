@@ -290,6 +290,9 @@ def build_verifier(model_name: str):
         # pykakasi can choose the less suitable reading のち in this context,
         # so canonicalize this phrase before phonetic comparison.
         text = text.replace("その後", "そのあと")
+        # At sentence starts, Whisper may write the temporal phrase "きょうは" as "今日は".
+        # Prefer the temporal reading when the phrase continues into a clause (not a greeting).
+        text = re.sub(r"今日は(?=[^、,。！？!?])", "きょうは", text)
 
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
         # Normalize Japanese answer labels and Arabic-digit transcripts.
