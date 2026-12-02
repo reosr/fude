@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:33:53+00:00",
+  "updated_at": "2026-12-02T21:35:07+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -1083,221 +1083,219 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-02.mp3": {
-      "fingerprint": "e5b8fc094ac6a38d7ec29a62b6a7c6b28f99f3891de5c7db5fb47e5c014eb2cc",
+      "fingerprint": "6aae3de6563a5e13a9f21ee05d525869d57f1d5cbfe974e5c513c99c7c385d0b",
       "output": "audio/praktis/hotel-akomodasi-dialogue-03-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
-      },
-      "voice_ids": [
-        "teen_female_b"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 4.558,
-          "sample_rate": 24000,
-          "voice_id": "teen_female_b",
-          "http_status": 200,
-          "input_text": "かしこまりました。お支払いはカードですか、現金ですか。",
-          "take": 1,
-          "tts_text": "かしこまりました。お支払いはカードですか、現金ですか。",
-          "synthesis_duration_seconds": 4.09,
-          "audio_processing": {
-            "role": "teen_female",
-            "speed": 1.0,
-            "input_duration_seconds": 5.31,
-            "output_duration_seconds": 4.558,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_female"
-        }
-      ],
-      "generated_at": "2026-11-29T13:08:33+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-03.mp3": {
-      "fingerprint": "81adca02213896402b978aa97490110535951be92887790e828c22af0c401e5e",
-      "output": "audio/praktis/hotel-akomodasi-dialogue-03-03.mp3",
-      "voice_by_role": {
-        "teen_male": "teen_male_a"
-      },
-      "voice_ids": [
-        "teen_male_a"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 3.126,
-          "sample_rate": 24000,
-          "voice_id": "teen_male_a",
-          "http_status": 200,
-          "input_text": "カードでお願いします。領収書もいただけますか。",
-          "take": 1,
-          "tts_text": "カードでお願いします。領収書もいただけますか。",
-          "synthesis_duration_seconds": 3.06,
-          "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 4.03,
-            "output_duration_seconds": 3.126,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_male"
-        }
-      ],
-      "generated_at": "2026-11-29T13:08:45+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-04.mp3": {
-      "fingerprint": "3f21bc141927b257577662779f4a49099298f10963c9a588945d5f1394f23cff",
-      "output": "audio/praktis/hotel-akomodasi-dialogue-03-04.mp3",
-      "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
       },
       "voice_ids": [
         "teen_female_a"
       ],
       "segments": [
         {
-          "duration_seconds": 3.076,
+          "duration_seconds": 4.463,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "かしこまりました。お支払いはカードですか、現金ですか。",
+          "take": 1,
+          "tts_text": "かしこまりました。お支払いはカードですか、現金ですか。",
+          "synthesis_duration_seconds": 4.07,
+          "audio_processing": {
+            "role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
+            "speed": 1.0,
+            "input_duration_seconds": 5.31,
+            "output_duration_seconds": 4.463,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8"
+        }
+      ],
+      "generated_at": "2026-12-02T21:34:09+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-03.mp3": {
+      "fingerprint": "d580151c5900d753670fb42a10c4a0d224313d7463d1b8c9600eecc296af32f1",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-03-03.mp3",
+      "voice_by_role": {
+        "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
+      },
+      "voice_ids": [
+        "teen_male_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 3.436,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_c",
+          "http_status": 200,
+          "input_text": "カードでお願いします。領収書もいただけますか。",
+          "take": 1,
+          "tts_text": "カードでお願いします。領収書もいただけますか。",
+          "synthesis_duration_seconds": 2.95,
+          "audio_processing": {
+            "role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+            "speed": 1.0,
+            "input_duration_seconds": 4.03,
+            "output_duration_seconds": 3.436,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8"
+        }
+      ],
+      "generated_at": "2026-12-02T21:34:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-04.mp3": {
+      "fingerprint": "2d2f4c60b47d9b49f77a9f198e89f87b6909e5203dcfb5c75d33ffc1683c46dc",
+      "output": "audio/praktis/hotel-akomodasi-dialogue-03-04.mp3",
+      "voice_by_role": {
+        "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 2.927,
           "sample_rate": 24000,
           "voice_id": "teen_female_a",
           "http_status": 200,
           "input_text": "もちろんです。こちらが領収書です。",
           "take": 1,
           "tts_text": "もちろんです。こちらが領収書です。",
-          "synthesis_duration_seconds": 2.6,
+          "synthesis_duration_seconds": 2.47,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8",
             "speed": 1.0,
-            "input_duration_seconds": 3.55,
-            "output_duration_seconds": 3.076,
+            "input_duration_seconds": 3.31,
+            "output_duration_seconds": 2.927,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8"
         }
       ],
-      "generated_at": "2026-11-29T13:08:54+00:00",
+      "generated_at": "2026-12-02T21:34:29+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-01.mp3": {
-      "fingerprint": "30f4370f34da11963694703505b8d51f6c99ec37ee5346e4fab5c16a1b3ede60",
+      "fingerprint": "eec95cabf1a370ed362091dd56029da349fd0073031a4ccefa29a8f5577e78d6",
       "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-01.mp3",
       "voice_by_role": {
-        "adult_female": "adult_female_a"
+        "dlg_kesehatan-keadaan-darurat_53d7_4ed8": "adult_female_a"
       },
       "voice_ids": [
         "adult_female_a"
       ],
       "segments": [
         {
-          "duration_seconds": 2.696,
+          "duration_seconds": 2.602,
           "sample_rate": 24000,
           "voice_id": "adult_female_a",
           "http_status": 200,
           "input_text": "こんにちは。今日はどうされましたか。",
           "take": 1,
           "tts_text": "こんにちは。今日はどうされましたか。",
-          "synthesis_duration_seconds": 2.9,
+          "synthesis_duration_seconds": 2.32,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "dlg_kesehatan-keadaan-darurat_53d7_4ed8",
             "speed": 1.0,
-            "input_duration_seconds": 3.79,
-            "output_duration_seconds": 2.696,
+            "input_duration_seconds": 3.23,
+            "output_duration_seconds": 2.602,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "dlg_kesehatan-keadaan-darurat_53d7_4ed8"
         }
       ],
-      "generated_at": "2026-11-29T13:09:21+00:00",
+      "generated_at": "2026-12-02T21:34:43+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-02.mp3": {
-      "fingerprint": "ff839eae3758edec4648431b9c167c48ed26c5fa069ceb78ad5618d1c22e7e1e",
+      "fingerprint": "dce9ce632bec9a4d280fca1bc11a432f9ba4203d82c6c63c2fcb411a466f138b",
       "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-02.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_a"
+        "dlg_kesehatan-keadaan-darurat_60a3_8005": "teen_male_b"
       },
       "voice_ids": [
-        "teen_male_a"
+        "teen_male_b"
       ],
       "segments": [
         {
-          "duration_seconds": 2.559,
+          "duration_seconds": 2.542,
           "sample_rate": 24000,
-          "voice_id": "teen_male_a",
+          "voice_id": "teen_male_b",
           "http_status": 200,
           "input_text": "熱があります。のども痛いです。",
           "take": 1,
           "tts_text": "熱があります。のども痛いです。",
-          "synthesis_duration_seconds": 2.6,
+          "synthesis_duration_seconds": 2.18,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 3.47,
-            "output_duration_seconds": 2.559,
+            "role": "dlg_kesehatan-keadaan-darurat_60a3_8005",
+            "speed": 1.0,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.542,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "dlg_kesehatan-keadaan-darurat_60a3_8005"
         }
       ],
-      "generated_at": "2026-11-29T13:09:30+00:00",
+      "generated_at": "2026-12-02T21:34:51+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-03.mp3": {
-      "fingerprint": "9c4080e2c4841cb707402137c9e379a6f529353cd079f19a7074450fe2c3ecd0",
+      "fingerprint": "caaa0dbb0247561000d18b5bd8fe8f4a206a5430b7c4fccef27af2fd7e3929cc",
       "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-03.mp3",
       "voice_by_role": {
-        "adult_female": "adult_female_b"
+        "dlg_kesehatan-keadaan-darurat_53d7_4ed8": "adult_female_a"
       },
       "voice_ids": [
-        "adult_female_b"
+        "adult_female_a"
       ],
       "segments": [
         {
-          "duration_seconds": 1.099,
+          "duration_seconds": 1.026,
           "sample_rate": 24000,
-          "voice_id": "adult_female_b",
+          "voice_id": "adult_female_a",
           "http_status": 200,
           "input_text": "いつからですか。",
           "take": 1,
           "tts_text": "いつからですか。",
-          "synthesis_duration_seconds": 0.85,
+          "synthesis_duration_seconds": 0.84,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "dlg_kesehatan-keadaan-darurat_53d7_4ed8",
             "speed": 1.0,
-            "input_duration_seconds": 1.1,
-            "output_duration_seconds": 1.099,
+            "input_duration_seconds": 1.09,
+            "output_duration_seconds": 1.026,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "dlg_kesehatan-keadaan-darurat_53d7_4ed8"
         }
       ],
-      "generated_at": "2026-11-29T13:09:36+00:00",
+      "generated_at": "2026-12-02T21:34:56+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-05.mp3": {
@@ -20999,77 +20997,75 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-05.mp3": {
-      "fingerprint": "11513dad3c1f43edec794936b132262a6f8c1eea7285baaba5d2fe7497899ebd",
+      "fingerprint": "765cc2ea25ae5afe62fe644c89e22d6f1b94bd7a9210b8665d78384371a654db",
       "output": "audio/praktis/hotel-akomodasi-dialogue-03-05.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_b"
-      },
-      "voice_ids": [
-        "teen_male_b"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 1.231,
-          "sample_rate": 24000,
-          "voice_id": "teen_male_b",
-          "http_status": 200,
-          "input_text": "お世話になりました。",
-          "take": 1,
-          "tts_text": "お世話になりました。",
-          "synthesis_duration_seconds": 0.93,
-          "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 1.71,
-            "output_duration_seconds": 1.231,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_male"
-        }
-      ],
-      "generated_at": "2026-11-29T15:30:33+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3": {
-      "fingerprint": "3871ed5fc4a9021962dce4bd62d02b6165af9767826db9380d9a7049ab20326b",
-      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3",
-      "voice_by_role": {
-        "teen_male": "teen_male_c"
+        "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
       },
       "voice_ids": [
         "teen_male_c"
       ],
       "segments": [
         {
-          "duration_seconds": 0.88,
+          "duration_seconds": 1.386,
           "sample_rate": 24000,
           "voice_id": "teen_male_c",
           "http_status": 200,
-          "input_text": "昨日からです。",
+          "input_text": "お世話になりました。",
           "take": 1,
-          "tts_text": "昨日からです。",
-          "synthesis_duration_seconds": 0.78,
+          "tts_text": "お世話になりました。",
+          "synthesis_duration_seconds": 1.0,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 1.02,
-            "output_duration_seconds": 0.88,
+            "role": "dlg_hotel-akomodasi_304a_5ba2_69d8",
+            "speed": 1.0,
+            "input_duration_seconds": 1.87,
+            "output_duration_seconds": 1.386,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "dlg_hotel-akomodasi_304a_5ba2_69d8"
         }
       ],
-      "generated_at": "2026-11-29T15:30:38+00:00",
+      "generated_at": "2026-12-02T21:34:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3": {
+      "fingerprint": "bf2b1b38ccb8124c8bce9e60b7d635c7d183a9d3c784c1cd7c3d7924d131b286",
+      "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3",
+      "voice_by_role": {
+        "dlg_kesehatan-keadaan-darurat_60a3_8005": "teen_male_b"
+      },
+      "voice_ids": [
+        "teen_male_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.978,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_b",
+          "http_status": 200,
+          "input_text": "昨日からです。",
+          "take": 1,
+          "tts_text": "昨日からです。",
+          "synthesis_duration_seconds": 0.79,
+          "audio_processing": {
+            "role": "dlg_kesehatan-keadaan-darurat_60a3_8005",
+            "speed": 1.0,
+            "input_duration_seconds": 1.03,
+            "output_duration_seconds": 0.978,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_kesehatan-keadaan-darurat_60a3_8005"
+        }
+      ],
+      "generated_at": "2026-12-02T21:35:07+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-06.mp3": {
