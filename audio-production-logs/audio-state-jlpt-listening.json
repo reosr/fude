@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:01:57+00:00",
+  "updated_at": "2026-12-02T19:02:42+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "5790d9475a4ed5269e5ccd53af522a7afbaadb6a907b7ab7a0a3303fdf23fc32",
@@ -15970,15 +15970,13 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q22.mp3": {
-      "fingerprint": "2fc582a409cdc2b7ccbfc3a832b2f607c82549205745ad8730a45b0d19ed8cb2",
+      "fingerprint": "50d92981e1830b51a907055317d6e71c02118c6d30381e5bc4d6d49c971cf542",
       "output": "audio/jlpt-rebuild/n5/set2-q22.mp3",
       "voice_by_role": {
         "narrator": "fude_default_female",
-        "adult_female": "teen_female_c",
-        "adult_male": "adult_male_a"
+        "adult_female": "teen_female_c"
       },
       "voice_ids": [
-        "adult_male_a",
         "fude_default_female",
         "teen_female_c"
       ],
@@ -16034,29 +16032,29 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 3.31,
+          "duration_seconds": 2.76,
           "sample_rate": 24000,
-          "voice_id": "adult_male_a",
+          "voice_id": "teen_female_c",
           "http_status": 200,
           "input_text": "二番。駅の近くにあります。",
-          "take": 3,
+          "take": 1,
           "tts_text": "二番。駅の近くにあります。",
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
           "verify_heard_text": "2番 駅の近くにあります",
-          "synthesis_duration_seconds": 2.95,
+          "synthesis_duration_seconds": 2.4,
           "audio_processing": {
-            "role": "adult_male",
+            "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 3.31,
-            "output_duration_seconds": 3.31,
+            "input_duration_seconds": 2.76,
+            "output_duration_seconds": 2.76,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_male"
+          "voice_role": "adult_female"
         },
         {
           "duration_seconds": 2.6,
@@ -16084,7 +16082,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-02T02:58:40+00:00",
+      "generated_at": "2026-12-02T19:02:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q23.mp3": {
