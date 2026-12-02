@@ -1,11 +1,37 @@
 {
   "roles": {
-    "teen_male": ["剣崎雌雄", "玄野武宏", "白上虎太郎"],
-    "adult_male": ["青山龍星", "離途", "黒沢冴白", "玄野武宏"],
-    "elderly_male": ["ちび式じい", "麒ヶ島宗麟"],
-    "teen_female": ["四国めたん", "春日部つむぎ", "冥鳴ひまり", "波音リツ"],
-    "adult_female": ["九州そら", "後鬼", "No.7", "中部つるぎ", "雨晴はう"],
-    "elderly_female": ["もち子さん", "九州そら"]
+    "teen_male": [
+      "剣崎雌雄",
+      "玄野武宏",
+      "白上虎太郎"
+    ],
+    "adult_male": [
+      "青山龍星",
+      "離途",
+      "黒沢冴白",
+      "玄野武宏"
+    ],
+    "elderly_male": [
+      "ちび式じい",
+      "麒ヶ島宗麟"
+    ],
+    "teen_female": [
+      "四国めたん",
+      "春日部つむぎ",
+      "冥鳴ひまり",
+      "波音リツ"
+    ],
+    "adult_female": [
+      "九州そら",
+      "後鬼",
+      "No.7",
+      "中部つるぎ",
+      "雨晴はう"
+    ],
+    "elderly_female": [
+      "もち子さん",
+      "九州そら"
+    ]
   },
   "name_bank": {
     "Kenji": "teen_male",
@@ -28,6 +54,9 @@
     "Haruto": "elderly_male",
     "Genzo": "elderly_male",
     "Fumiko": "elderly_female",
-    "Sachiko": "elderly_female"
+    "Sachiko": "elderly_female",
+    "ユイ": "speaker_yui",
+    "アナ": "speaker_ana",
+    "田中": "speaker_tanaka"
   }
 }

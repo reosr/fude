@@ -67,6 +67,9 @@
     }
   },
   "fixed_voice_by_role": {
-    "default": "fude_default_female"
+    "default": "fude_default_female",
+    "speaker_yui": "teen_female_a",
+    "speaker_ana": "teen_female_b",
+    "speaker_tanaka": "teen_male_a"
   }
 }

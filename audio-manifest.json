@@ -23877,8 +23877,8 @@
       "text": "はじめまして。ユイです。",
       "segments": null,
       "speaker": "ユイ",
-      "voice_role": "teen_female",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "speaker_yui",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23889,8 +23889,8 @@
       "text": "はじめまして。アナです。インドネシアから来ました。",
       "segments": null,
       "speaker": "アナ",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "speaker_ana",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23901,8 +23901,8 @@
       "text": "日本語を勉強しているんですか。",
       "segments": null,
       "speaker": "ユイ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_yui",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23913,8 +23913,8 @@
       "text": "はい。まだ勉強を始めたばかりです。",
       "segments": null,
       "speaker": "アナ",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_ana",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23925,8 +23925,8 @@
       "text": "そうなんですね。どうぞよろしくお願いします。",
       "segments": null,
       "speaker": "ユイ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_yui",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23937,8 +23937,8 @@
       "text": "こちらこそ、よろしくお願いします。",
       "segments": null,
       "speaker": "アナ",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_ana",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23949,8 +23949,8 @@
       "text": "ご出身はどちらですか。",
       "segments": null,
       "speaker": "ユイ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_yui",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23961,8 +23961,8 @@
       "text": "インドネシアです。バンドンから来ました。",
       "segments": null,
       "speaker": "アナ",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_ana",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23973,8 +23973,8 @@
       "text": "日本は初めてですか。",
       "segments": null,
       "speaker": "ユイ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_yui",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23985,8 +23985,8 @@
       "text": "はい、初めてです。",
       "segments": null,
       "speaker": "アナ",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_ana",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -23997,8 +23997,8 @@
       "text": "そうなんですね。日本の生活でわからないことがあったら、聞いてくださいね。",
       "segments": null,
       "speaker": "ユイ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_yui",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -24009,8 +24009,8 @@
       "text": "ありがとうございます。",
       "segments": null,
       "speaker": "アナ",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_ana",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -24021,8 +24021,8 @@
       "text": "田中さん、紹介します。こちらは友達のアナさんです。",
       "segments": null,
       "speaker": "ユイ",
-      "voice_role": "teen_female",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_yui",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -24033,8 +24033,8 @@
       "text": "はじめまして。田中です。どうぞよろしくお願いします。",
       "segments": null,
       "speaker": "田中",
-      "voice_role": "teen_male",
-      "voice_role_source": "dialogue-speaker-order",
+      "voice_role": "speaker_tanaka",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -24045,8 +24045,8 @@
       "text": "はじめまして。アナです。こちらこそ、よろしくお願いします。",
       "segments": null,
       "speaker": "アナ",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_ana",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -24057,8 +24057,8 @@
       "text": "これから同じクラスですね。",
       "segments": null,
       "speaker": "田中",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_tanaka",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {
@@ -24069,8 +24069,8 @@
       "text": "はい。よろしくお願いします。",
       "segments": null,
       "speaker": "アナ",
-      "voice_role": "teen_male",
-      "voice_role_source": "stable-speaker-label",
+      "voice_role": "speaker_ana",
+      "voice_role_source": "fixed-character-voice",
       "language": "ja"
     },
     {

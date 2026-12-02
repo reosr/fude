@@ -26,6 +26,8 @@ ROLE_NAMES = {
     "elderly_female", "elderly_male",
     "child_female", "child_male",
     "narrator",
+    # Fixed character identities for the Salam Perkenalan conversations.
+    "speaker_yui", "speaker_ana", "speaker_tanaka",
 }
 DEFAULT_ROLE = "default"
 IRODORI_ROLES = {
