@@ -3,7 +3,7 @@
   "mode": "random_cycle",
   "scope": "conversation",
   "line_suffix_regex": "[-_]l\\d+$",
-  "updated_at": "2026-12-02T17:40:30+00:00",
+  "updated_at": "2026-12-02T18:07:12+00:00",
   "groups": {
     "audio/jlpt-rebuild/n4/set1-q01": {
       "narrator": "fude_default_female",
@@ -404,7 +404,7 @@
     "audio/jlpt-rebuild/n5/set2-q05": {
       "narrator": "fude_default_female",
       "adult_female": "adult_female_a",
-      "adult_male": "elderly_male_a"
+      "adult_male": "child_male_a"
     },
     "audio/jlpt-rebuild/n5/set2-q06": {
       "narrator": "fude_default_female",
@@ -413,22 +413,22 @@
     },
     "audio/jlpt-rebuild/n5/set2-q07": {
       "narrator": "fude_default_female",
-      "adult_male": "child_male_a",
+      "adult_male": "adult_male_c",
       "adult_female": "adult_female_c"
     },
     "audio/jlpt-rebuild/n5/set2-q08": {
       "narrator": "fude_default_female",
       "adult_female": "adult_female_b",
-      "adult_male": "teen_male_b"
+      "adult_male": "adult_male_a"
     },
     "audio/jlpt-rebuild/n5/set2-q09": {
       "narrator": "fude_default_female",
       "adult_female": "elderly_female_b",
-      "adult_male": "adult_male_c"
+      "adult_male": "adult_male_b"
     },
     "audio/jlpt-rebuild/n5/set2-q10": {
       "narrator": "fude_default_female",
-      "adult_male": "adult_male_a",
+      "adult_male": "child_male_c",
       "adult_female": "teen_female_c"
     },
     "audio/jlpt-rebuild/n5/set2-q11": {
@@ -443,7 +443,7 @@
     },
     "audio/jlpt-rebuild/n5/set2-q13": {
       "narrator": "fude_default_female",
-      "adult_male": "adult_male_b",
+      "adult_male": "elderly_male_b",
       "adult_female": "child_female_c"
     },
     "audio/jlpt-rebuild/n5/set2-q14": {
@@ -504,10 +504,10 @@
     },
     "audio/jlpt-rebuild/n5/set3-q04": {
       "adult_female": "adult_female_a",
-      "adult_male": "elderly_male_b"
+      "adult_male": "elderly_male_c"
     },
     "audio/jlpt-rebuild/n5/set3-q05": {
-      "adult_male": "elderly_male_c",
+      "adult_male": "elderly_male_a",
       "adult_female": "elderly_female_a"
     },
     "audio/jlpt-rebuild/n5/set3-q06": {
@@ -516,19 +516,19 @@
     },
     "audio/jlpt-rebuild/n5/set3-q07": {
       "adult_female": "teen_female_a",
-      "adult_male": "elderly_male_a"
+      "adult_male": "child_male_b"
     },
     "audio/jlpt-rebuild/n5/set3-q08": {
-      "adult_male": "adult_male_b",
+      "adult_male": "teen_male_a",
       "adult_female": "teen_female_b"
     },
     "audio/jlpt-rebuild/n5/set3-q09": {
       "adult_female": "child_female_b",
-      "adult_male": "teen_male_a"
+      "adult_male": "teen_male_b"
     },
     "audio/jlpt-rebuild/n5/set3-q10": {
       "adult_female": "teen_female_c",
-      "adult_male": "teen_male_b"
+      "adult_male": "teen_male_a"
     },
     "audio/jlpt-rebuild/n5/set3-q11": {
       "adult_male": "child_male_b",
@@ -1106,7 +1106,7 @@
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q05.mp3": {
       "narrator": "fude_default_female",
       "adult_female": "adult_female_a",
-      "adult_male": "elderly_male_a"
+      "adult_male": "child_male_a"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q06.mp3": {
       "narrator": "fude_default_female",
@@ -1115,22 +1115,22 @@
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q07.mp3": {
       "narrator": "fude_default_female",
-      "adult_male": "child_male_a",
+      "adult_male": "adult_male_c",
       "adult_female": "adult_female_c"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q08.mp3": {
       "narrator": "fude_default_female",
       "adult_female": "adult_female_b",
-      "adult_male": "teen_male_b"
+      "adult_male": "adult_male_a"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q09.mp3": {
       "narrator": "fude_default_female",
       "adult_female": "elderly_female_b",
-      "adult_male": "adult_male_c"
+      "adult_male": "adult_male_b"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q10.mp3": {
       "narrator": "fude_default_female",
-      "adult_male": "adult_male_a",
+      "adult_male": "child_male_c",
       "adult_female": "teen_female_c"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q11.mp3": {
@@ -1145,7 +1145,7 @@
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q13.mp3": {
       "narrator": "fude_default_female",
-      "adult_male": "adult_male_b",
+      "adult_male": "elderly_male_b",
       "adult_female": "child_female_c"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q14.mp3": {
@@ -1206,10 +1206,10 @@
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set3-q04.mp3": {
       "adult_female": "adult_female_a",
-      "adult_male": "elderly_male_b"
+      "adult_male": "elderly_male_c"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set3-q05.mp3": {
-      "adult_male": "elderly_male_c",
+      "adult_male": "elderly_male_a",
       "adult_female": "elderly_female_a"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set3-q06.mp3": {
@@ -1218,19 +1218,19 @@
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set3-q07.mp3": {
       "adult_female": "teen_female_a",
-      "adult_male": "elderly_male_a"
+      "adult_male": "child_male_b"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set3-q08.mp3": {
-      "adult_male": "adult_male_b",
+      "adult_male": "teen_male_a",
       "adult_female": "teen_female_b"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set3-q09.mp3": {
       "adult_female": "child_female_b",
-      "adult_male": "teen_male_a"
+      "adult_male": "teen_male_b"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set3-q10.mp3": {
       "adult_female": "teen_female_c",
-      "adult_male": "teen_male_b"
+      "adult_male": "teen_male_a"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set3-q11.mp3": {
       "adult_male": "child_male_b",
