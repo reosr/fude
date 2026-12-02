@@ -6410,7 +6410,7 @@
           ],
           "listening": [
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q01.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q01.mp3",
               "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、このあと まず <ruby>何<rt>なに</rt></ruby>を しますか。",
               "options": [
                 "<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を <ruby>買<rt>か</rt></ruby>いに <ruby>行<rt>い</rt></ruby>きます。",
@@ -6459,7 +6459,7 @@
               "instruction": "まず はなしを きいてください。そのあと、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q02.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q02.mp3",
               "question": "<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、このあと まず <ruby>何<rt>なに</rt></ruby>を しますか。",
               "options": [
                 "バスに <ruby>乗<rt>の</rt></ruby>ります。",
@@ -6508,7 +6508,7 @@
               "instruction": "まず はなしを きいてください。そのあと、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q03.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q03.mp3",
               "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>何<rt>なに</rt></ruby>を <ruby>買<rt>か</rt></ruby>いますか。",
               "options": [
                 "くつした",
@@ -6557,7 +6557,7 @@
               "instruction": "まず はなしを きいてください。そのあと、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q04.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q04.mp3",
               "question": "<ruby>女<rt>おんな</rt></ruby>の<ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>は、いつまでに レポートを <ruby>出<rt>で</rt></ruby>しますか。",
               "options": [
                 "<ruby>来<rt>らい</rt></ruby><ruby>週<rt>しゅう</rt></ruby>の <ruby>月<rt>げつ</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
@@ -6594,7 +6594,7 @@
               "instruction": "まず はなしを きいてください。そのあと、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q05.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q05.mp3",
               "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、あした <ruby>何<rt>なに</rt></ruby>を <ruby>持<rt>も</rt></ruby>って <ruby>行<rt>い</rt></ruby>きますか。",
               "options": [
                 "かさ",
@@ -6643,7 +6643,7 @@
               "instruction": "まず はなしを きいてください。そのあと、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q06.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q06.mp3",
               "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、まず <ruby>何<rt>なに</rt></ruby>を しますか。",
               "options": [
                 "まどを <ruby>洗<rt>あら</rt></ruby>います。",
@@ -6692,7 +6692,7 @@
               "instruction": "まず はなしを きいてください。そのあと、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q07.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q07.mp3",
               "question": "<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>に よやくしますか。",
               "options": [
                 "<ruby>十<rt>じゅう</rt></ruby><ruby>時<rt>じ</rt></ruby>",
@@ -6741,7 +6741,7 @@
               "instruction": "まず はなしを きいてください。そのあと、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q08.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q08.mp3",
               "question": "<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、どうして おくれましたか。",
               "options": [
                 "<ruby>電<rt>でん</rt></ruby><ruby>車<rt>しゃ</rt></ruby>が おくれたから",
@@ -6774,7 +6774,7 @@
               "instruction": "はなしを きいて、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q09.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q09.mp3",
               "question": "ふたりは <ruby>昼<rt>ひる</rt></ruby>ごはんに <ruby>何<rt>なに</rt></ruby>を <ruby>食<rt>た</rt></ruby>べますか。",
               "options": [
                 "ラーメン",
@@ -6815,7 +6815,7 @@
               "instruction": "はなしを きいて、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q10.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q10.mp3",
               "question": "<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、いくら はらいますか。",
               "options": [
                 "<ruby>千<rt>せん</rt></ruby><ruby>二<rt>に</rt></ruby><ruby>百<rt>ひゃく</rt></ruby><ruby>円<rt>えん</rt></ruby>",
@@ -6848,7 +6848,7 @@
               "instruction": "はなしを きいて、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q11.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q11.mp3",
               "question": "ふたりは <ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>に <ruby>会<rt>あ</rt></ruby>いますか。",
               "options": [
                 "<ruby>一<rt>いち</rt></ruby><ruby>時<rt>じ</rt></ruby><ruby>半<rt>はん</rt></ruby>",
@@ -6885,7 +6885,7 @@
               "instruction": "はなしを きいて、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q12.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q12.mp3",
               "question": "<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>は <ruby>何<rt>なに</rt></ruby>が よく できて いたと <ruby>言<rt>い</rt></ruby>って いますか。",
               "options": [
                 "<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>",
@@ -6918,7 +6918,7 @@
               "instruction": "はなしを きいて、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q13.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q13.mp3",
               "question": "<ruby>日<rt>にち</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>に ふたりは どうしますか。",
               "options": [
                 "<ruby>母<rt>はは</rt></ruby>と いっしょに <ruby>海<rt>うみ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
@@ -6951,7 +6951,7 @@
               "instruction": "はなしを きいて、しつもんに こたえてください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q14.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q14.mp3",
               "question": "<ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。",
               "options": [
                 "いってきます。",
@@ -6972,7 +6972,7 @@
               "instruction": "ばめんに あう ことばを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q15.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q15.mp3",
               "question": "<ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。",
               "options": [
                 "おまたせしました。",
@@ -6993,7 +6993,7 @@
               "instruction": "ばめんに あう ことばを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q16.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q16.mp3",
               "question": "<ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。",
               "options": [
                 "もっと <ruby>小<rt>ちい</rt></ruby>さいのは ありますか。",
@@ -7014,7 +7014,7 @@
               "instruction": "ばめんに あう ことばを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q17.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q17.mp3",
               "question": "<ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。",
               "options": [
                 "いただきます。",
@@ -7035,7 +7035,7 @@
               "instruction": "ばめんに あう ことばを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q18.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q18.mp3",
               "question": "<ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>いますか。",
               "options": [
                 "あの、ありがとうございました。",
@@ -7056,7 +7056,7 @@
               "instruction": "ばめんに あう ことばを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q19.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q19.mp3",
               "question": "いちばん いい <ruby>答<rt>こた</rt></ruby>えを <ruby>選<rt>えら</rt></ruby>んでください。",
               "options": [
                 "ええ、かりて います。",
@@ -7077,7 +7077,7 @@
               "instruction": "しつもんを きいて、いちばん いい こたえを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q20.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q20.mp3",
               "question": "いちばん いい <ruby>答<rt>こた</rt></ruby>えを <ruby>選<rt>えら</rt></ruby>んでください。",
               "options": [
                 "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さんは <ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>です。",
@@ -7098,7 +7098,7 @@
               "instruction": "しつもんを きいて、いちばん いい こたえを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q21.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q21.mp3",
               "question": "いちばん いい <ruby>答<rt>こた</rt></ruby>えを <ruby>選<rt>えら</rt></ruby>んでください。",
               "options": [
                 "いってらっしゃい。",
@@ -7119,7 +7119,7 @@
               "instruction": "しつもんを きいて、いちばん いい こたえを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q22.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q22.mp3",
               "question": "いちばん いい <ruby>答<rt>こた</rt></ruby>えを <ruby>選<rt>えら</rt></ruby>んでください。",
               "options": [
                 "はい、<ruby>食<rt>た</rt></ruby>べて います。",
@@ -7140,7 +7140,7 @@
               "instruction": "しつもんを きいて、いちばん いい こたえを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q23.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q23.mp3",
               "question": "いちばん いい <ruby>答<rt>こた</rt></ruby>えを <ruby>選<rt>えら</rt></ruby>んでください。",
               "options": [
                 "ええ、おだいじに。",
@@ -7161,7 +7161,7 @@
               "instruction": "しつもんを きいて、いちばん いい こたえを えらんでください。"
             },
             {
-              "audioUrl": "/audio/jlpt/n5/set3-q24.mp3",
+              "audioUrl": "/audio/jlpt-rebuild/n5/set3-q24.mp3",
               "question": "いちばん いい <ruby>答<rt>こた</rt></ruby>えを <ruby>選<rt>えら</rt></ruby>んでください。",
               "options": [
                 "ええ、わたしのじゃ ありません。",
