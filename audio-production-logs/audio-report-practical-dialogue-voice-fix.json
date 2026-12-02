@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-12-02T21:29:50+00:00",
+  "finished_at": "2026-12-02T21:52:54+00:00",
+  "interrupted": false,
+  "requested_items": 142,
+  "completed_items": 139,
+  "failed_items": 3,
+  "failures": [
+    {
+      "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-02.mp3",
+      "output": "audio/praktis/belanja-minimarket-dialogue-01-02.mp3",
+      "error": "[WinError 5] Access is denied: 'D:\\\\fude\\\\audio-state-general.json.tmp' -> 'D:\\\\fude\\\\audio-state-general.json'"
+    },
+    {
+      "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-06.mp3",
+      "output": "audio/praktis/restoran-makanan-dialogue-02-06.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+    },
+    {
+      "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-02.mp3",
+      "output": "audio/praktis/sekolah-pendidikan-dialogue-03-02.mp3",
+      "error": "[WinError 5] Access is denied: 'D:\\\\fude\\\\audio-state-general.json.tmp' -> 'D:\\\\fude\\\\audio-state-general.json'"
+    }
+  ]
+}
