@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:55:53+00:00",
+  "updated_at": "2026-12-02T22:08:05+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -5583,183 +5583,183 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-01-01.mp3": {
-      "fingerprint": "57192a7127d762b5535a0856969fe953343765f20207eeec5308186d1cf66fcb",
+      "fingerprint": "fd479159e8929c986ed713e500cbcef4074d577f7f723d6b01ccdae07d704130",
       "output": "audio/praktis/belanja-minimarket-phrase-01-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.191,
+          "duration_seconds": 3.325,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "すみません、商品はどこにありますか。",
           "take": 1,
           "tts_text": "すみません、商品はどこにありますか。",
-          "synthesis_duration_seconds": 2.86,
+          "synthesis_duration_seconds": 2.82,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.31,
-            "output_duration_seconds": 3.191,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.325,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:33:25+00:00",
+      "generated_at": "2026-12-02T22:07:31+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-01-02.mp3": {
-      "fingerprint": "01a5a92ba98e23c87aa301d1ebd6b461dade5a041088c8b822db6633e0996dbe",
+      "fingerprint": "138f26d890508951b036e9fa65ccc4ea7d28c61e50e288d0a5f08de4e7bf6e3e",
       "output": "audio/praktis/belanja-minimarket-phrase-01-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.283,
+          "duration_seconds": 2.196,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "文房具売り場はどこですか。",
           "take": 1,
           "tts_text": "文房具売り場はどこですか。",
-          "synthesis_duration_seconds": 1.8,
+          "synthesis_duration_seconds": 1.72,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.99,
-            "output_duration_seconds": 2.283,
+            "input_duration_seconds": 4.51,
+            "output_duration_seconds": 2.196,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:33:33+00:00",
+      "generated_at": "2026-12-02T22:07:43+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-01-03.mp3": {
-      "fingerprint": "9a3f5aea6674f118ec6f013418dd93e3b28b8b63fe03f28d0179e872e75c3493",
+      "fingerprint": "4ae388e2cb0aa35d4932a03eee7a8ec2c98cdc4fbd9b40d895b06c050bbf8f6d",
       "output": "audio/praktis/belanja-minimarket-phrase-01-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.9,
+          "duration_seconds": 2.053,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "この商品はありますか。",
           "take": 1,
           "tts_text": "この商品はありますか。",
-          "synthesis_duration_seconds": 1.44,
+          "synthesis_duration_seconds": 1.58,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.27,
-            "output_duration_seconds": 1.9,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.053,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:33:40+00:00",
+      "generated_at": "2026-12-02T22:07:51+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-01-04.mp3": {
-      "fingerprint": "cd34081334af8ddd641ad7da9ddf6bcb078f334d2b8fc89eddf0a559b8132008",
+      "fingerprint": "bb94ebf5974855479ee03ce9a1f4dc1bfa55b223ea7f486b92e62d58b77db0d4",
       "output": "audio/praktis/belanja-minimarket-phrase-01-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.888,
+          "duration_seconds": 1.846,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "別の色はありますか。",
           "take": 1,
           "tts_text": "別の色はありますか。",
-          "synthesis_duration_seconds": 1.43,
+          "synthesis_duration_seconds": 1.37,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.27,
-            "output_duration_seconds": 1.888,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 1.846,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:33:46+00:00",
+      "generated_at": "2026-12-02T22:07:58+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-01-05.mp3": {
-      "fingerprint": "279dc80f87789f4890bfd8fe48cf7adbffd1f3ee5bd5a9f7ac22dd91292e581a",
+      "fingerprint": "42fb60d87fae46167f6c129fa69d17116830ee51371071df3b37d50c595b425f",
       "output": "audio/praktis/belanja-minimarket-phrase-01-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.941,
+          "duration_seconds": 2.037,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ほかのサイズはありますか。",
           "take": 1,
           "tts_text": "ほかのサイズはありますか。",
-          "synthesis_duration_seconds": 1.42,
+          "synthesis_duration_seconds": 1.52,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.35,
-            "output_duration_seconds": 1.941,
+            "input_duration_seconds": 2.67,
+            "output_duration_seconds": 2.037,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:33:52+00:00",
+      "generated_at": "2026-12-02T22:08:05+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-02-01.mp3": {
