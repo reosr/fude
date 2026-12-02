@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:40:05+00:00",
+  "updated_at": "2026-12-02T22:40:56+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -13647,75 +13647,75 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/transportasi-perjalanan-phrase-04-06.mp3": {
-      "fingerprint": "17f339ccb2a2068ac52ac19a0247c4d6952053f8d128ed44e721224aaaa3c448",
+      "fingerprint": "16202074ed1e6250dde3a1104dc8913915968d6d31e9e82d73fc4dd9899d51a2",
       "output": "audio/praktis/transportasi-perjalanan-phrase-04-06.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.332,
+          "duration_seconds": 2.322,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "駅員さんを呼んでもらえますか。",
           "take": 1,
           "tts_text": "駅員さんを呼んでもらえますか。",
-          "synthesis_duration_seconds": 1.87,
+          "synthesis_duration_seconds": 1.82,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.91,
-            "output_duration_seconds": 2.332,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.322,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:18:17+00:00",
+      "generated_at": "2026-12-02T22:40:13+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-ke-polisi-1.mp3": {
-      "fingerprint": "efb3bab7116ffc0f1d9e3ca2e3812d68f861bf09423b7f0754b9bc5d686bb7f2",
+      "fingerprint": "852753a61f8dfe6ca0c148b3ae010f8c450b7f3e2459fa6dd3dd5cdbd1e9e85d",
       "output": "audio/n3-ke-polisi-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.306,
+          "duration_seconds": 4.028,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "カイトは初めて来た町で、古いお寺を探していました。",
           "take": 1,
           "tts_text": "カイトは初めて来た町で、古いお寺を探していました。",
-          "synthesis_duration_seconds": 3.82,
+          "synthesis_duration_seconds": 3.57,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
             "input_duration_seconds": 4.75,
-            "output_duration_seconds": 4.306,
+            "output_duration_seconds": 4.028,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:18:30+00:00",
+      "generated_at": "2026-12-02T22:40:25+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-ke-polisi-10.mp3": {
@@ -14413,39 +14413,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-ke-polisi-28.mp3": {
-      "fingerprint": "1473994195813cf2fae4bd4bfbda0124a4e85cd10793cf3d17be29552600e7bb",
+      "fingerprint": "32cb09f6e47fc232a74317452f329c32b0ceaa65aaa39f81f75439a90304d60e",
       "output": "audio/n3-ke-polisi-28.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.752,
+          "duration_seconds": 5.047,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "カイトは教えてもらった道を確認し、元気に歩き始めました。",
           "take": 1,
           "tts_text": "カイトは教えてもらった道を確認し、元気に歩き始めました。",
-          "synthesis_duration_seconds": 4.26,
+          "synthesis_duration_seconds": 4.67,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 5.07,
-            "output_duration_seconds": 4.752,
+            "input_duration_seconds": 6.19,
+            "output_duration_seconds": 5.047,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:23:00+00:00",
+      "generated_at": "2026-12-02T22:40:41+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-ke-polisi-3.mp3": {
@@ -14704,39 +14704,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-pindah-rumah-1.mp3": {
-      "fingerprint": "f4721cd60e1531ee589fff4a32ce09e04a0a5cc182c1ea0a4dd7db050debeb7b",
+      "fingerprint": "1c4c902db16f20cc9f289cea783c02de9ee542128dfe7dd5ea7a9e19d3670e53",
       "output": "audio/n3-pindah-rumah-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 5.742,
+          "duration_seconds": 5.314,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "タクミとユミの家族は、来週、新しい家へ引っ越すことになりました。",
           "take": 1,
           "tts_text": "タクミとユミの家族は、来週、新しい家へ引っ越すことになりました。",
-          "synthesis_duration_seconds": 5.32,
+          "synthesis_duration_seconds": 4.84,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 6.27,
-            "output_duration_seconds": 5.742,
+            "input_duration_seconds": 6.11,
+            "output_duration_seconds": 5.314,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:24:38+00:00",
+      "generated_at": "2026-12-02T22:40:56+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-pindah-rumah-10.mp3": {
