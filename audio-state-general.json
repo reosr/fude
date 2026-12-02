@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:17:06+00:00",
+  "updated_at": "2026-12-02T22:18:07+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -7923,291 +7923,291 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-04-01.mp3": {
-      "fingerprint": "56ea0853f5690bfba8ffadb4603a2f4242c810de241ae5567696d08550ab6099",
+      "fingerprint": "43b242c4b6cae1dd3f8eb0ea0e8da45c0332e51d3504f69b65ca237b7683ed41",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-04-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.229,
+          "duration_seconds": 1.098,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "助けてください。",
-          "take": 2,
+          "take": 1,
           "tts_text": "助けてください。",
-          "synthesis_duration_seconds": 1.05,
+          "synthesis_duration_seconds": 0.9,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 1.29,
-            "output_duration_seconds": 1.229,
+            "input_duration_seconds": 1.12,
+            "output_duration_seconds": 1.098,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:50:03+00:00",
+      "generated_at": "2026-12-02T22:17:12+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-04-02.mp3": {
-      "fingerprint": "08611a7a2690ee08fe0ba4d28230e22801940eb71b08a1a7274f89befb262a09",
+      "fingerprint": "0fd678d67237d090f0b13a7ceff22d2052bbba82020d388ce6682445a893ac2b",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-04-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.022,
+          "duration_seconds": 2.038,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "救急車を呼んでください。",
           "take": 1,
           "tts_text": "救急車を呼んでください。",
-          "synthesis_duration_seconds": 1.54,
+          "synthesis_duration_seconds": 1.55,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.15,
-            "output_duration_seconds": 2.022,
+            "input_duration_seconds": 2.91,
+            "output_duration_seconds": 2.038,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:50:11+00:00",
+      "generated_at": "2026-12-02T22:17:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-04-03.mp3": {
-      "fingerprint": "9758d08a9437a6f29346be9084fbb507345e156a7d8dd514ddcaac80d09518f6",
+      "fingerprint": "deea20f8c184d5914eb9792d95e672d51af9f5259b7239905991323da2c80673",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-04-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.93,
+          "duration_seconds": 0.89,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "救急です。",
           "take": 1,
           "tts_text": "救急です。",
-          "synthesis_duration_seconds": 0.75,
+          "synthesis_duration_seconds": 0.74,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.99,
-            "output_duration_seconds": 0.93,
+            "input_duration_seconds": 0.95,
+            "output_duration_seconds": 0.89,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:50:17+00:00",
+      "generated_at": "2026-12-02T22:17:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-04-04.mp3": {
-      "fingerprint": "020760f239cab025aa3949b51f9930dcc5970edd5adb9d78c609b685b9bdca1c",
+      "fingerprint": "43056f78aea2296efa7c413d75ca82047e93f79ba31a74b353143f7597022cf3",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-04-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.674,
+          "duration_seconds": 2.583,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "119番に電話してください。",
           "take": 1,
           "tts_text": "119番に電話してください。",
-          "synthesis_duration_seconds": 2.19,
+          "synthesis_duration_seconds": 2.11,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.47,
-            "output_duration_seconds": 2.674,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 2.583,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:50:26+00:00",
+      "generated_at": "2026-12-02T22:17:34+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-04-05.mp3": {
-      "fingerprint": "a7a30a5109fbf8a82b7ec0e1c35b8bbd64785133a47d6d5a6b1bf802ede6820f",
+      "fingerprint": "f1f48d2d35cc49833d9d8c3660cc05a2c1501ab39ce8227e0626f8e2d8d83e21",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-04-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.895,
+          "duration_seconds": 2.118,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "日本語があまり話せません。",
           "take": 1,
           "tts_text": "日本語があまり話せません。",
-          "synthesis_duration_seconds": 2.43,
+          "synthesis_duration_seconds": 1.74,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.15,
-            "output_duration_seconds": 2.895,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.118,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:50:35+00:00",
+      "generated_at": "2026-12-02T22:17:41+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-04-06.mp3": {
-      "fingerprint": "c0f14aefb7362ae6a44ed0345ba402eb98410cdcc93dfaec2a4d96f6a4b6870d",
+      "fingerprint": "ab78144d535cf35580d53ae68c35fd8ef8fb318ad8ec17d671c794305234e4b6",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-04-06.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.649,
+          "duration_seconds": 2.034,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ゆっくり話してください。",
           "take": 1,
           "tts_text": "ゆっくり話してください。",
-          "synthesis_duration_seconds": 1.18,
+          "synthesis_duration_seconds": 1.61,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.15,
-            "output_duration_seconds": 1.649,
+            "input_duration_seconds": 2.51,
+            "output_duration_seconds": 2.034,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:50:44+00:00",
+      "generated_at": "2026-12-02T22:17:48+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-01-01.mp3": {
-      "fingerprint": "551a165171cc1662951f6e96d9dcd01e697b525490c2fd20d5c4986eaa35c2e7",
+      "fingerprint": "a0352aedc59de763f2bf0ed93ccda2ed64e730e2ce9ffe6bf7eb821453111f8b",
       "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-01-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.538,
+          "duration_seconds": 2.594,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "もしもし、田中さんですか。",
           "take": 1,
           "tts_text": "もしもし、田中さんですか。",
-          "synthesis_duration_seconds": 2.08,
+          "synthesis_duration_seconds": 2.12,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.23,
-            "output_duration_seconds": 2.538,
+            "input_duration_seconds": 3.39,
+            "output_duration_seconds": 2.594,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:50:53+00:00",
+      "generated_at": "2026-12-02T22:17:57+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-01-02.mp3": {
-      "fingerprint": "61931b33dee85489b8c9fdfe39de4571ef2a1a6aed3b1809265d543504059134",
+      "fingerprint": "0714ff55878294fceb62e0e0c9143b05b4a4fae604f0e2add32b988e0a9b43d8",
       "output": "audio/praktis/komunikasi-hubungan-sosial-phrase-01-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.282,
+          "duration_seconds": 2.7,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "今、お時間よろしいですか。",
           "take": 1,
           "tts_text": "今、お時間よろしいですか。",
-          "synthesis_duration_seconds": 1.82,
+          "synthesis_duration_seconds": 2.47,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.15,
-            "output_duration_seconds": 2.282,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 2.7,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:51:02+00:00",
+      "generated_at": "2026-12-02T22:18:07+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/komunikasi-hubungan-sosial-phrase-01-03.mp3": {
