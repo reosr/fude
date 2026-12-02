@@ -282,6 +282,11 @@ def build_verifier(model_name: str):
             lambda match: number_to_kanji(match.group(0)),
             text,
         )
+        # Whisper may render the common spoken phrase "そのあと" as "その後".
+        # pykakasi can choose the less suitable reading のち in this context,
+        # so canonicalize this phrase before phonetic comparison.
+        text = re.sub(r"その後(?=[、。！？!?.,\\s]|$)", "そのあと", text)
+
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
         # Normalize Japanese answer labels and Arabic-digit transcripts.
         number_labels = {
