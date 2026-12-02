@@ -204,34 +204,6 @@ const KATAKANA_DAKUTEN_GRID = [
 
 const KATAKANA_HANDAKUTEN_GRID = ["パ", "ピ", "プ", "ペ", "ポ"];
 
-type KanaGridFilter = "basic" | "dakuten" | "handakuten";
-
-const KANA_GRID_FILTERS: { id: KanaGridFilter; label: string; count: string }[] = [
-  { id: "basic", label: "Dasar", count: "46 karakter" },
-  { id: "dakuten", label: "Tenten ゛", count: "20 + V khusus" },
-  { id: "handakuten", label: "Maru ゜", count: "5 karakter" },
-];
-
-const HIRAGANA_DAKUTEN_GRID = [
-  "が", "ぎ", "ぐ", "げ", "ご",
-  "ざ", "じ", "ず", "ぜ", "ぞ",
-  "だ", "ぢ", "づ", "で", "ど",
-  "ば", "び", "ぶ", "べ", "ぼ",
-  "ゔ"
-];
-
-const HIRAGANA_HANDAKUTEN_GRID = ["ぱ", "ぴ", "ぷ", "ぺ", "ぽ"];
-
-const KATAKANA_DAKUTEN_GRID = [
-  "ガ", "ギ", "グ", "ゲ", "ゴ",
-  "ザ", "ジ", "ズ", "ゼ", "ゾ",
-  "ダ", "ヂ", "ヅ", "デ", "ド",
-  "バ", "ビ", "ブ", "ベ", "ボ",
-  "ヴ"
-];
-
-const KATAKANA_HANDAKUTEN_GRID = ["パ", "ピ", "プ", "ペ", "ポ"];
-
 const levelGroups = [
   { id: "kana", title: "Langkah Pertama", subtitle: "Hiragana & Katakana", levels: ["Kana"] },
   { id: "n5-n4", title: "Materi Awal (N5 - N4)", subtitle: "Minna no Nihongo I & II", levels: ["N5", "N4"] },
