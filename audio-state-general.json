@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:16:04+00:00",
+  "updated_at": "2026-12-02T23:16:49+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -25633,75 +25633,75 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/おしえます.mp3": {
-      "fingerprint": "010666ebeeb5c227d451a33fca5b8baaf88bce6d1cce464c8604b7cde7211220",
+      "fingerprint": "b96eef9abac6707b24e00f90874fa92b76a7eff14baa7e22b07504dbca644110",
       "output": "audio/vocab/おしえます.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.801,
+          "duration_seconds": 0.906,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "おしえます",
           "take": 1,
           "tts_text": "おしえます。",
-          "synthesis_duration_seconds": 0.63,
+          "synthesis_duration_seconds": 0.73,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.84,
-            "output_duration_seconds": 0.801,
+            "input_duration_seconds": 0.95,
+            "output_duration_seconds": 0.906,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T16:18:25+00:00",
+      "generated_at": "2026-12-02T23:16:28+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/おします.mp3": {
-      "fingerprint": "8118e4b726c9c73cc7733750dc9630d63fde90b576e353c30f0728631203a32a",
+      "fingerprint": "f3992f4b0171fe223b93b21447a75748ec59d9cf1391b0b32ffadd42c52d66d8",
       "output": "audio/vocab/おします.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.69,
+          "duration_seconds": 0.809,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "おします",
           "take": 1,
           "tts_text": "おします。",
-          "synthesis_duration_seconds": 0.48,
+          "synthesis_duration_seconds": 0.61,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.75,
-            "output_duration_seconds": 0.69,
+            "input_duration_seconds": 0.86,
+            "output_duration_seconds": 0.809,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T16:18:29+00:00",
+      "generated_at": "2026-12-02T23:16:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/おす.mp3": {
