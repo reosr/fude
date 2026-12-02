@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:40:56+00:00",
+  "updated_at": "2026-12-02T22:42:08+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -15172,39 +15172,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-pindah-rumah-21.mp3": {
-      "fingerprint": "a0de6e5d08481a9eeb4b2a52480aab3ea0f28a265fc162cc0e1058250a6df1fa",
+      "fingerprint": "a1f11711cf2b2009142b39dc021bb80e8e389fa61ef34af384ef57e9c6f23a72",
       "output": "audio/n3-pindah-rumah-21.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.55,
+          "duration_seconds": 4.987,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "家族は役割を分担しながら、少しずつ準備を進めました。",
           "take": 1,
           "tts_text": "家族は役割を分担しながら、少しずつ準備を進めました。",
-          "synthesis_duration_seconds": 4.09,
+          "synthesis_duration_seconds": 4.51,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 5.15,
-            "output_duration_seconds": 4.55,
+            "input_duration_seconds": 5.87,
+            "output_duration_seconds": 4.987,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:27:41+00:00",
+      "generated_at": "2026-12-02T22:41:12+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-pindah-rumah-22.mp3": {
@@ -15316,39 +15316,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-pindah-rumah-25.mp3": {
-      "fingerprint": "57a3d6c2b82f984ea808974be70031ece4eedb6803fa89cef18750c5ea7d662d",
+      "fingerprint": "9b0cbcf0df16545eb73494cedc451eb8b97a63854eca472761a2a381a2b88ca5",
       "output": "audio/n3-pindah-rumah-25.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 5.284,
+          "duration_seconds": 6.116,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "引っ越しの準備はまだ続きますが、家族の顔には笑顔が戻っていました。",
           "take": 1,
           "tts_text": "引っ越しの準備はまだ続きますが、家族の顔には笑顔が戻っていました。",
-          "synthesis_duration_seconds": 4.9,
+          "synthesis_duration_seconds": 5.81,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 6.03,
-            "output_duration_seconds": 5.284,
+            "input_duration_seconds": 6.83,
+            "output_duration_seconds": 6.116,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:28:35+00:00",
+      "generated_at": "2026-12-02T22:41:29+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n3-pindah-rumah-3.mp3": {
@@ -15604,39 +15604,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-apotek-1.mp3": {
-      "fingerprint": "eb74a0cde96dcd115c1a37d193e529086b5d38dfdd4160a7198036f41cea2904",
+      "fingerprint": "4b862bb39eddf3451326de4059fad78486067af15193e847228fa90c69189342",
       "output": "audio/n4-apotek-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.184,
+          "duration_seconds": 4.62,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ユイは朝から頭が痛かったので、薬局へ行きました。",
           "take": 1,
           "tts_text": "ユイは朝から頭が痛かったので、薬局へ行きました。",
-          "synthesis_duration_seconds": 3.75,
+          "synthesis_duration_seconds": 4.14,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.75,
-            "output_duration_seconds": 4.184,
+            "input_duration_seconds": 5.23,
+            "output_duration_seconds": 4.62,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:30:27+00:00",
+      "generated_at": "2026-12-02T22:41:43+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-apotek-10.mp3": {
@@ -15964,39 +15964,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-apotek-19.mp3": {
-      "fingerprint": "2674e584b3b03ace00757e2d205ca44ff00c30253bd8804c4bc81d8e8d1dbeaa",
+      "fingerprint": "80e4e5cd3a4391e300c3bda0699dc4ace5cf7341ba726940f45275dc06fae3e7",
       "output": "audio/n4-apotek-19.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.766,
+          "duration_seconds": 4.047,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ユイは薬を受け取り、家で休むことにしました。",
           "take": 1,
           "tts_text": "ユイは薬を受け取り、家で休むことにしました。",
-          "synthesis_duration_seconds": 3.34,
+          "synthesis_duration_seconds": 3.72,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.51,
-            "output_duration_seconds": 3.766,
+            "input_duration_seconds": 4.83,
+            "output_duration_seconds": 4.047,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:32:28+00:00",
+      "generated_at": "2026-12-02T22:41:55+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-apotek-2.mp3": {
@@ -16288,39 +16288,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-densha-1.mp3": {
-      "fingerprint": "ae34ba3cbc7c292b873b4e29bb17efc29ad34afda52572051f1d2ca238b5de4b",
+      "fingerprint": "579fc5872279b7c2c25f73aaebbf02c0a691b88522a33dbc5ce42d50e21cdc8e",
       "output": "audio/n4-densha-1.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.351,
+          "duration_seconds": 4.108,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "土曜日、カイトは友達と東京駅へ行くことにしました。",
           "take": 1,
           "tts_text": "土曜日、カイトは友達と東京駅へ行くことにしました。",
-          "synthesis_duration_seconds": 3.88,
+          "synthesis_duration_seconds": 3.63,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 5.31,
-            "output_duration_seconds": 4.351,
+            "input_duration_seconds": 5.07,
+            "output_duration_seconds": 4.108,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:34:02+00:00",
+      "generated_at": "2026-12-02T22:42:08+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "stories:audio/n4-densha-10.mp3": {
