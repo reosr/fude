@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:13:31+00:00",
+  "updated_at": "2026-12-02T22:15:06+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -7095,183 +7095,183 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/hotel-akomodasi-phrase-04-05.mp3": {
-      "fingerprint": "d00a24691cd32474f41713f5ec70e84bcad4c852a0c89f116a1e2015e463b1b0",
+      "fingerprint": "b785068a537e86dc4d75acbbcd47f06a3206adf09c4d3a1ccadb338f8fb5f735",
       "output": "audio/praktis/hotel-akomodasi-phrase-04-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.566,
+          "duration_seconds": 1.606,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "お世話になりました。",
           "take": 1,
           "tts_text": "お世話になりました。",
-          "synthesis_duration_seconds": 1.11,
+          "synthesis_duration_seconds": 1.12,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.35,
-            "output_duration_seconds": 1.566,
+            "input_duration_seconds": 2.11,
+            "output_duration_seconds": 1.606,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:41:26+00:00",
+      "generated_at": "2026-12-02T22:14:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-01-01.mp3": {
-      "fingerprint": "f6298dd13913bef68a0e3255bf362f1fa9f9d1fafccd8aa6f9cdab8adec0f264",
+      "fingerprint": "981d0bac8611ca243b4a65f0cfed12a01ae4c58c9f1ad7feea10eda1baa0f65a",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-01-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.942,
+          "duration_seconds": 1.7,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "受付はどこですか。",
           "take": 1,
           "tts_text": "受付はどこですか。",
-          "synthesis_duration_seconds": 1.47,
+          "synthesis_duration_seconds": 1.21,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.99,
-            "output_duration_seconds": 1.942,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 1.7,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:41:34+00:00",
+      "generated_at": "2026-12-02T22:14:28+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-01-02.mp3": {
-      "fingerprint": "3e67dad507183085d8a1932081702002ae6391eb9edbf59c8f934556dbca0dcd",
+      "fingerprint": "647e8d5e1adb3afceea396fbc0ff92cf797c3a1c5e9161f0311cfd52e6224e4f",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-01-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.84,
+          "duration_seconds": 1.827,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "診察を受けたいです。",
           "take": 1,
           "tts_text": "診察を受けたいです。",
-          "synthesis_duration_seconds": 1.34,
+          "synthesis_duration_seconds": 1.4,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.19,
-            "output_duration_seconds": 1.84,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 1.827,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:42:39+00:00",
+      "generated_at": "2026-12-02T22:14:33+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-01-03.mp3": {
-      "fingerprint": "9626845810ff55d3edf4d0a8f18e13464e48ae9f03b055bb202df9cc2cfcf92b",
+      "fingerprint": "78418d5a030d358c5165ff8ce8db1dd3563740a9b144c91ad719a636781aef31",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-01-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.087,
+          "duration_seconds": 1.223,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "予約しています。",
           "take": 1,
           "tts_text": "予約しています。",
-          "synthesis_duration_seconds": 0.82,
+          "synthesis_duration_seconds": 1.06,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 1.14,
-            "output_duration_seconds": 1.087,
+            "input_duration_seconds": 1.28,
+            "output_duration_seconds": 1.223,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:42:45+00:00",
+      "generated_at": "2026-12-02T22:15:00+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-01-04.mp3": {
-      "fingerprint": "d210a519e3b29b1f96a0e68d54a1b417ea6676e11148c0b9f3463997b270120b",
+      "fingerprint": "17ea8f7fd74416225d82ea74cf6417faff1c3b0ddadc0eac5909f0d49fe395f2",
       "output": "audio/praktis/kesehatan-keadaan-darurat-phrase-01-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.673,
+          "duration_seconds": 1.54,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "予約していません。",
           "take": 1,
           "tts_text": "予約していません。",
-          "synthesis_duration_seconds": 1.19,
+          "synthesis_duration_seconds": 1.04,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
             "input_duration_seconds": 2.43,
-            "output_duration_seconds": 1.673,
+            "output_duration_seconds": 1.54,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:43:50+00:00",
+      "generated_at": "2026-12-02T22:15:06+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/kesehatan-keadaan-darurat-phrase-01-05.mp3": {
