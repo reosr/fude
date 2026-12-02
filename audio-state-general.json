@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:08:05+00:00",
+  "updated_at": "2026-12-02T22:09:01+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -5763,183 +5763,183 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-02-01.mp3": {
-      "fingerprint": "2993dbdaba63e1139c73499196d4b039880cc3f91a88818a0c555958aaeab1ff",
+      "fingerprint": "34fbb28f64e0472f71c2f79eff011738302fe56a951a760851aaeca7638e60f0",
       "output": "audio/praktis/belanja-minimarket-phrase-02-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.567,
+          "duration_seconds": 1.659,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "これはいくらですか。",
           "take": 1,
           "tts_text": "これはいくらですか。",
-          "synthesis_duration_seconds": 1.1,
+          "synthesis_duration_seconds": 1.18,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.11,
-            "output_duration_seconds": 1.567,
+            "input_duration_seconds": 2.75,
+            "output_duration_seconds": 1.659,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:33:58+00:00",
+      "generated_at": "2026-12-02T22:08:12+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-02-02.mp3": {
-      "fingerprint": "895257d3cdc6648212e3ff3aa55074cc29a833f8088d496fbd7f2a5088bfc6b0",
+      "fingerprint": "ffcabba253c063d3149b6a2d9f1ac95648640112332ba21a97694a44e48b2353",
       "output": "audio/praktis/belanja-minimarket-phrase-02-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.834,
+          "duration_seconds": 0.998,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "これにします。",
           "take": 1,
           "tts_text": "これにします。",
-          "synthesis_duration_seconds": 0.64,
+          "synthesis_duration_seconds": 0.81,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.9,
-            "output_duration_seconds": 0.834,
+            "input_duration_seconds": 1.0,
+            "output_duration_seconds": 0.998,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:34:01+00:00",
+      "generated_at": "2026-12-02T22:08:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-02-03.mp3": {
-      "fingerprint": "f496f104dca52adbc6aa8672a43ada6e7ed3c7f89a1d2d14e3956a6debcd4887",
+      "fingerprint": "77ce7996710371fafa2ea01f02fe57bf0eed0699ff081a8944bdb2f5da63be76",
       "output": "audio/praktis/belanja-minimarket-phrase-02-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.231,
+          "duration_seconds": 1.351,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "少し考えます。",
           "take": 1,
           "tts_text": "少し考えます。",
-          "synthesis_duration_seconds": 1.06,
+          "synthesis_duration_seconds": 1.16,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 1.29,
-            "output_duration_seconds": 1.231,
+            "input_duration_seconds": 1.4,
+            "output_duration_seconds": 1.351,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:34:06+00:00",
+      "generated_at": "2026-12-02T22:08:45+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-02-04.mp3": {
-      "fingerprint": "f9dcfd4b2a94cc56aeb683130d645e7ab4d87228c923defa41f4e19d809a9411",
+      "fingerprint": "274c855f4d3c7def97911fb8db4ec6655c956af18cd4271d897bdbe9e08c2ec3",
       "output": "audio/praktis/belanja-minimarket-phrase-02-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.155,
+          "duration_seconds": 2.243,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ほかのものも見ていいですか。",
           "take": 1,
           "tts_text": "ほかのものも見ていいですか。",
-          "synthesis_duration_seconds": 1.67,
+          "synthesis_duration_seconds": 1.71,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.31,
-            "output_duration_seconds": 2.155,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.243,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:34:15+00:00",
+      "generated_at": "2026-12-02T22:08:53+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-03-01.mp3": {
-      "fingerprint": "60f312e25acbc60024bb1d36b571ff94172b5bdce1ff7d165bc00c3763d56e8e",
+      "fingerprint": "11761f8d018835790d7cf527b50d823d9321e9a2ae087e37c6728d2dd6e31585",
       "output": "audio/praktis/belanja-minimarket-phrase-03-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.04,
+          "duration_seconds": 1.921,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "試着してもいいですか。",
           "take": 1,
           "tts_text": "試着してもいいですか。",
-          "synthesis_duration_seconds": 1.58,
+          "synthesis_duration_seconds": 1.41,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.67,
-            "output_duration_seconds": 2.04,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 1.921,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:34:22+00:00",
+      "generated_at": "2026-12-02T22:09:01+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-03-02.mp3": {
