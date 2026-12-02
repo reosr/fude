@@ -5779,14 +5779,28 @@
           "pause_after_ms": 500
         },
         {
-          "text": "母の 誕生日の プレゼントを さがして います。去年は 花を あげました。",
+          "text": "母の 誕生日の プレゼントを さがして います。",
+          "speaker": "Pria",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 400
+        },
+        {
+          "text": "去年は 花を あげました。",
           "speaker": "Pria",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-legacy-dialogue",
           "pause_after_ms": 500
         },
         {
-          "text": "今年は ちがう ものが いいですね。スカーフは いかがですか。",
+          "text": "今年は ちがう ものが いいですね。",
+          "speaker": "Wanita",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-legacy-dialogue",
+          "pause_after_ms": 400
+        },
+        {
+          "text": "スカーフは いかがですか。",
           "speaker": "Wanita",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-legacy-dialogue",
