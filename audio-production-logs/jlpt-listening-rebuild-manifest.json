@@ -4167,25 +4167,11 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。おはようございます",
+          "text": "一番、おはようございます。二番、おやすみなさい。三番、いってらっしゃい。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
-        },
-        {
-          "text": "二番。おやすみなさい",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
-        },
-        {
-          "text": "三番。いってらっしゃい",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
+          "pause_after_ms": 1200
         }
       ],
       "speaker": null,
@@ -4256,25 +4242,11 @@
           "pause_after_ms": 520
         },
         {
-          "text": "一番、うみです。",
+          "text": "一番、うみです。二番、やまです。三番、かわです。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
-        },
-        {
-          "text": "二番、やまです。",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
-        },
-        {
-          "text": "三番、かわです。",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
+          "pause_after_ms": 1200
         }
       ],
       "speaker": null,
@@ -5347,25 +5319,11 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。どういたしまして",
+          "text": "一番、どういたしまして。二番、ありがとう。三番、いただきます。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
-        },
-        {
-          "text": "二番。ありがとう",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
-        },
-        {
-          "text": "三番。いただきます",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
+          "pause_after_ms": 1200
         }
       ],
       "speaker": null,
@@ -5395,25 +5353,11 @@
           "pause_after_ms": 520
         },
         {
-          "text": "一番、あそこです。",
+          "text": "一番、あそこです。二番、三時です。三番、二つです。",
           "speaker": "female",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
-        },
-        {
-          "text": "二番、三時です。",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
-        },
-        {
-          "text": "三番、二つです。",
-          "speaker": "female",
-          "voice_role": "adult_female",
-          "voice_role_source": "jlpt-character-rotation",
-          "pause_after_ms": 900
+          "pause_after_ms": 1200
         }
       ],
       "speaker": null,

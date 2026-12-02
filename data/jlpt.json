@@ -2482,18 +2482,8 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番。おはようございます",
-                  "pauseAfterMs": 900
-                },
-                {
-                  "speaker": "female",
-                  "jp": "二番。おやすみなさい",
-                  "pauseAfterMs": 900
-                },
-                {
-                  "speaker": "female",
-                  "jp": "三番。いってらっしゃい",
-                  "pauseAfterMs": 900
+                  "jp": "一番、おはようございます。二番、おやすみなさい。三番、いってらっしゃい。",
+                  "pauseAfterMs": 1200
                 }
               ],
               "audioUrl": "/audio/jlpt-rebuild/n5/set1-q18.mp3"
@@ -2582,18 +2572,8 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番、うみです。",
-                  "pauseAfterMs": 900
-                },
-                {
-                  "speaker": "female",
-                  "jp": "二番、やまです。",
-                  "pauseAfterMs": 900
-                },
-                {
-                  "speaker": "female",
-                  "jp": "三番、かわです。",
-                  "pauseAfterMs": 900
+                  "jp": "一番、うみです。二番、やまです。三番、かわです。",
+                  "pauseAfterMs": 1200
                 }
               ]
             },
@@ -5037,18 +5017,8 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番。どういたしまして",
-                  "pauseAfterMs": 900
-                },
-                {
-                  "speaker": "female",
-                  "jp": "二番。ありがとう",
-                  "pauseAfterMs": 900
-                },
-                {
-                  "speaker": "female",
-                  "jp": "三番。いただきます",
-                  "pauseAfterMs": 900
+                  "jp": "一番、どういたしまして。二番、ありがとう。三番、いただきます。",
+                  "pauseAfterMs": 1200
                 }
               ],
               "audioUrl": "/audio/jlpt-rebuild/n5/set2-q18.mp3"
@@ -5090,18 +5060,8 @@
                 },
                 {
                   "speaker": "female",
-                  "jp": "一番、あそこです。",
-                  "pauseAfterMs": 900
-                },
-                {
-                  "speaker": "female",
-                  "jp": "二番、三時です。",
-                  "pauseAfterMs": 900
-                },
-                {
-                  "speaker": "female",
-                  "jp": "三番、二つです。",
-                  "pauseAfterMs": 900
+                  "jp": "一番、あそこです。二番、三時です。三番、二つです。",
+                  "pauseAfterMs": 1200
                 }
               ]
             },
