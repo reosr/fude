@@ -310,9 +310,8 @@ export default function Kosakata() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {filteredVocab.map((v, i) => {
-          const kanjiLength = v.kanji.length;
-          // kata panjang dapat kolom kiri lebih lebar
-          const kanjiColWidth = kanjiLength > 5 ? "w-[48%]" : kanjiLength > 3 ? "w-[40%]" : "w-[35%]";
+          // Lebar kolom kiri dibuat tetap agar garis pemisah sejajar di semua card.
+          const kanjiColWidth = "w-[38%]";
           const cardImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
           const verbType = getVerbType(verbTypeMap, v.kanji, v.kana, v.romaji);
 

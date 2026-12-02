@@ -377,12 +377,34 @@ def validate_voice_config(config: dict[str, Any]) -> dict[str, list[str]]:
     return normalized
 
 
+def validate_fixed_voice_config(config: dict[str, Any]) -> dict[str, str]:
+    """Validate roles that must always use one exact voice ID without rotation."""
+    raw = config.get("fixed_voice_by_role") or {}
+    if not isinstance(raw, dict):
+        raise ValueError("Qwen config fixed_voice_by_role must be an object")
+
+    fixed: dict[str, str] = {}
+    for role, value in raw.items():
+        role_name = str(role).strip()
+        voice_id = str(value).strip()
+        if not role_name or not voice_id:
+            raise ValueError("Fixed voice roles and voice IDs cannot be empty")
+        fixed[role_name] = voice_id
+    return fixed
+
+
 def load_or_create_voice_assignments(
     manifest: dict[str, Any], config: dict[str, Any], assignment_path: Path,
     default_role: str,
 ) -> dict[str, dict[str, str]]:
     """Persist one random non-repeating voice choice per manifest item and role."""
     pools = validate_voice_config(config)
+    fixed_voices = validate_fixed_voice_config(config)
+    overlapping_roles = sorted(set(pools) & set(fixed_voices))
+    if overlapping_roles:
+        raise ValueError(
+            "Roles cannot be both rotating and fixed: " + ", ".join(overlapping_roles)
+        )
     rotation = config.get("rotation") or {}
     if rotation.get("mode") != "random_non_repeating":
         raise ValueError("Only rotation.mode='random_non_repeating' is currently supported")
@@ -408,9 +430,10 @@ def load_or_create_voice_assignments(
         item_roles: list[str] = []
         for part in item_segments(item, default_role):
             role = str(part.get("voice_role") or item.get("voice_role") or default_role)
-            if role not in pools:
+            if role not in pools and role not in fixed_voices:
                 raise ValueError(
-                    f"No Qwen voice pool configured for role {role!r} in manifest item {item_id!r}"
+                    f"No Qwen voice pool or fixed voice configured for role {role!r} "
+                    f"in manifest item {item_id!r}"
                 )
             if role not in item_roles:
                 item_roles.append(role)
@@ -420,6 +443,11 @@ def load_or_create_voice_assignments(
             old_item = {}
         current: dict[str, str] = {}
         for role in item_roles:
+            if role in fixed_voices:
+                # Fixed roles always use the same configured voice and do not rotate.
+                current[role] = fixed_voices[role]
+                continue
+
             options = pools[role]
             previous = last_by_role.get(role)
             selected = old_item.get(role)
@@ -885,7 +913,8 @@ def main() -> int:
             or DEFAULT_ROLE
         )
         pools = validate_voice_config(config)
-        if default_role not in pools:
+        fixed_voices = validate_fixed_voice_config(config)
+        if default_role not in pools and default_role not in fixed_voices:
             raise ValueError(f"Default voice role {default_role!r} is not configured")
         base_url = normalize_base_url(args.api_base_url or config.get("api_base_url") or DEFAULT_API_URL)
         timeout = float(args.timeout or config.get("timeout_seconds", 600))

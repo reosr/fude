@@ -1,7 +1,6 @@
 {
   "api_base_url": "http://127.0.0.1:8765",
-  "default_voice_role": "teen_female",
-
+  "default_voice_role": "default",
   "voice_by_role": {
     "child_female": [
       "child_female_a",
@@ -44,16 +43,13 @@
       "elderly_male_c"
     ]
   },
-
   "rotation": {
     "mode": "random_non_repeating",
     "scope": "manifest_item",
     "assignment_file": "audio-qwen-voice-assignments.json"
   },
-
   "mp3_bitrate": "192k",
   "timeout_seconds": 600,
-
   "audio_processing": {
     "silence_cleanup": {
       "enabled": true,
@@ -69,5 +65,8 @@
     "speed_by_role": {
       "teen_male": 1.12
     }
+  },
+  "fixed_voice_by_role": {
+    "default": "fude_default_female"
   }
 }

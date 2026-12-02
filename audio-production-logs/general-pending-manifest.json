@@ -3,7 +3,7 @@
   "project": "Fude",
   "description": "Inventory of Japanese audio items currently wired into Fude. This file is a preparation manifest; it does not synthesize audio.",
   "audio_root": "public",
-  "default_voice_role": "teen_female",
+  "default_voice_role": "default",
   "items_count": 3095,
   "category_counts": {
     "irodori": 1533,
@@ -106,7 +106,7 @@
       "text": "あとで",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -118,7 +118,7 @@
       "text": "かどうか",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -130,7 +130,7 @@
       "text": "かもしれません",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -142,7 +142,7 @@
       "text": "つもりです",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -154,7 +154,7 @@
       "text": "てみます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -166,7 +166,7 @@
       "text": "といういみです",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -178,7 +178,7 @@
       "text": "とおりに",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -190,7 +190,7 @@
       "text": "な",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -202,7 +202,7 @@
       "text": "ないで",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -214,7 +214,7 @@
       "text": "なくてもいいです",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -226,7 +226,7 @@
       "text": "なければなりません",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -238,7 +238,7 @@
       "text": "のが",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -250,7 +250,7 @@
       "text": "ので",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -262,7 +262,7 @@
       "text": "のに",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -274,7 +274,7 @@
       "text": "のは",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -286,7 +286,7 @@
       "text": "のを",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -298,7 +298,7 @@
       "text": "ば",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -310,7 +310,7 @@
       "text": "ように",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -322,7 +322,7 @@
       "text": "ようにしています",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -334,7 +334,7 @@
       "text": "ようになりました",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -346,7 +346,7 @@
       "text": "よていです",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -358,7 +358,7 @@
       "text": "間",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -370,7 +370,7 @@
       "text": "会います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -382,7 +382,7 @@
       "text": "会う",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -394,7 +394,7 @@
       "text": "赤ちゃん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -406,7 +406,7 @@
       "text": "秋",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -418,7 +418,7 @@
       "text": "開きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -430,7 +430,7 @@
       "text": "開ける",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -442,7 +442,7 @@
       "text": "あげます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -454,7 +454,7 @@
       "text": "朝",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -466,7 +466,7 @@
       "text": "あそこ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -478,7 +478,7 @@
       "text": "遊ぶ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -490,7 +490,7 @@
       "text": "暖かい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -502,7 +502,7 @@
       "text": "新しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -514,7 +514,7 @@
       "text": "あちら",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -526,7 +526,7 @@
       "text": "暑い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -538,7 +538,7 @@
       "text": "集まります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -550,7 +550,7 @@
       "text": "集めます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -562,7 +562,7 @@
       "text": "後で",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -574,7 +574,7 @@
       "text": "あなた",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -586,7 +586,7 @@
       "text": "兄",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -598,7 +598,7 @@
       "text": "姉",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -610,7 +610,7 @@
       "text": "あの",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -622,7 +622,7 @@
       "text": "あのう",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -634,7 +634,7 @@
       "text": "あの人",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -646,7 +646,7 @@
       "text": "危ない",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -658,7 +658,7 @@
       "text": "甘い物",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -670,7 +670,7 @@
       "text": "あまり",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -682,7 +682,7 @@
       "text": "雨",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -694,7 +694,7 @@
       "text": "洗います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -706,7 +706,7 @@
       "text": "ありがとうございます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -718,7 +718,7 @@
       "text": "あります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -730,7 +730,7 @@
       "text": "歩いて",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -742,7 +742,7 @@
       "text": "あれ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -754,7 +754,7 @@
       "text": "慌てます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -766,7 +766,7 @@
       "text": "安全",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -778,7 +778,7 @@
       "text": "安全な",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -790,7 +790,7 @@
       "text": "案内します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -802,7 +802,7 @@
       "text": "いい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -814,7 +814,7 @@
       "text": "いいえ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -826,7 +826,7 @@
       "text": "言います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -838,7 +838,7 @@
       "text": "家",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -850,7 +850,7 @@
       "text": "行きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -862,7 +862,7 @@
       "text": "行く",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -874,7 +874,7 @@
       "text": "いくつ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -886,7 +886,7 @@
       "text": "いくら",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -898,7 +898,7 @@
       "text": "意見",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -910,7 +910,7 @@
       "text": "医者",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -922,7 +922,7 @@
       "text": "椅子",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -934,7 +934,7 @@
       "text": "忙しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -946,7 +946,7 @@
       "text": "急ぐ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -958,7 +958,7 @@
       "text": "いたします",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -970,7 +970,7 @@
       "text": "いただきます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -982,7 +982,7 @@
       "text": "一台",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -994,7 +994,7 @@
       "text": "一度",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1006,7 +1006,7 @@
       "text": "一度も",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1018,7 +1018,7 @@
       "text": "市場",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1030,7 +1030,7 @@
       "text": "一番",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1042,7 +1042,7 @@
       "text": "一枚",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1054,7 +1054,7 @@
       "text": "一回",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1066,7 +1066,7 @@
       "text": "一緒に",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1078,7 +1078,7 @@
       "text": "いつ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1090,7 +1090,7 @@
       "text": "5日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1102,7 +1102,7 @@
       "text": "田舎",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1114,7 +1114,7 @@
       "text": "犬",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1126,7 +1126,7 @@
       "text": "今",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1138,7 +1138,7 @@
       "text": "います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1150,7 +1150,7 @@
       "text": "意味",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1162,7 +1162,7 @@
       "text": "妹",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1174,7 +1174,7 @@
       "text": "いらっしゃいます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1186,7 +1186,7 @@
       "text": "入口",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1198,7 +1198,7 @@
       "text": "上",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1210,7 +1210,7 @@
       "text": "伺います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1222,7 +1222,7 @@
       "text": "受付",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1234,7 +1234,7 @@
       "text": "後ろ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1246,7 +1246,7 @@
       "text": "歌",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1258,7 +1258,7 @@
       "text": "歌います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1270,7 +1270,7 @@
       "text": "宇宙",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1282,7 +1282,7 @@
       "text": "うっかり",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1294,7 +1294,7 @@
       "text": "海",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1306,7 +1306,7 @@
       "text": "売ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1318,7 +1318,7 @@
       "text": "売る",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1330,7 +1330,7 @@
       "text": "うれしい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1342,7 +1342,7 @@
       "text": "売れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1354,7 +1354,7 @@
       "text": "噂",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1366,7 +1366,7 @@
       "text": "運転",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1378,7 +1378,7 @@
       "text": "運動",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1390,7 +1390,7 @@
       "text": "絵",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1402,7 +1402,7 @@
       "text": "映画",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1414,7 +1414,7 @@
       "text": "英語",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1426,7 +1426,7 @@
       "text": "駅",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1438,7 +1438,7 @@
       "text": "えっ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1450,7 +1450,7 @@
       "text": "選びます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1462,7 +1462,7 @@
       "text": "鉛筆",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1474,7 +1474,7 @@
       "text": "おいしい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1486,7 +1486,7 @@
       "text": "お祝い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1498,7 +1498,7 @@
       "text": "多い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1510,7 +1510,7 @@
       "text": "大きい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1522,7 +1522,7 @@
       "text": "大阪",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1534,7 +1534,7 @@
       "text": "おかしい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1546,7 +1546,7 @@
       "text": "お金",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1558,7 +1558,7 @@
       "text": "起きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1570,7 +1570,7 @@
       "text": "屋上",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1582,7 +1582,7 @@
       "text": "送ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1594,7 +1594,7 @@
       "text": "贈り物",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1606,7 +1606,7 @@
       "text": "遅れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1618,7 +1618,7 @@
       "text": "お先に",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1630,7 +1630,7 @@
       "text": "お酒",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1642,7 +1642,7 @@
       "text": "教えます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1654,7 +1654,7 @@
       "text": "押します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1666,7 +1666,7 @@
       "text": "押す",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1678,7 +1678,7 @@
       "text": "お世話になりました",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1690,7 +1690,7 @@
       "text": "遅い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1702,7 +1702,7 @@
       "text": "お大事に",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1714,7 +1714,7 @@
       "text": "落ちます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1726,7 +1726,7 @@
       "text": "お茶",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1738,7 +1738,7 @@
       "text": "おっしゃいます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1750,7 +1750,7 @@
       "text": "お疲れ様でした",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1762,7 +1762,7 @@
       "text": "お手洗い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1774,7 +1774,7 @@
       "text": "お寺",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1786,7 +1786,7 @@
       "text": "音",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1798,7 +1798,7 @@
       "text": "弟",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1810,7 +1810,7 @@
       "text": "男",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1822,7 +1822,7 @@
       "text": "落とします",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1834,7 +1834,7 @@
       "text": "おはようございます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1846,7 +1846,7 @@
       "text": "お弁当",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1858,7 +1858,7 @@
       "text": "覚えます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1870,7 +1870,7 @@
       "text": "覚える",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1882,7 +1882,7 @@
       "text": "お祭り",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1894,7 +1894,7 @@
       "text": "お見舞い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1906,7 +1906,7 @@
       "text": "お土産",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1918,7 +1918,7 @@
       "text": "お目にかかります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1930,7 +1930,7 @@
       "text": "重い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1942,7 +1942,7 @@
       "text": "思い出します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1954,7 +1954,7 @@
       "text": "思います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1966,7 +1966,7 @@
       "text": "おもしろい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1978,7 +1978,7 @@
       "text": "親",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -1990,7 +1990,7 @@
       "text": "おやすみなさい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2002,7 +2002,7 @@
       "text": "お休みになります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2014,7 +2014,7 @@
       "text": "泳ぐ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2026,7 +2026,7 @@
       "text": "降りる",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2038,7 +2038,7 @@
       "text": "お礼",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2050,7 +2050,7 @@
       "text": "終わります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2062,7 +2062,7 @@
       "text": "音楽",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2074,7 +2074,7 @@
       "text": "温泉",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2086,7 +2086,7 @@
       "text": "女",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2098,7 +2098,7 @@
       "text": "海外",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2110,7 +2110,7 @@
       "text": "会議",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2122,7 +2122,7 @@
       "text": "会議室",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2134,7 +2134,7 @@
       "text": "会社",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2146,7 +2146,7 @@
       "text": "会社員",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2158,7 +2158,7 @@
       "text": "階段",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2170,7 +2170,7 @@
       "text": "買います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2182,7 +2182,7 @@
       "text": "買い物",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2194,7 +2194,7 @@
       "text": "会話",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2206,7 +2206,7 @@
       "text": "返します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2218,7 +2218,7 @@
       "text": "換えます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2230,7 +2230,7 @@
       "text": "帰ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2242,7 +2242,7 @@
       "text": "帰る",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2254,7 +2254,7 @@
       "text": "かかります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2266,7 +2266,7 @@
       "text": "書留",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2278,7 +2278,7 @@
       "text": "書きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2290,7 +2290,7 @@
       "text": "鍵",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2302,7 +2302,7 @@
       "text": "書く",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2314,7 +2314,7 @@
       "text": "確実",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2326,7 +2326,7 @@
       "text": "確認します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2338,7 +2338,7 @@
       "text": "かけます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2350,7 +2350,7 @@
       "text": "か月",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2362,7 +2362,7 @@
       "text": "傘",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2374,7 +2374,7 @@
       "text": "飾ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2386,7 +2386,7 @@
       "text": "貸します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2398,7 +2398,7 @@
       "text": "火事",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2410,7 +2410,7 @@
       "text": "風",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2422,7 +2422,7 @@
       "text": "家族",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2434,7 +2434,7 @@
       "text": "片づけます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2446,7 +2446,7 @@
       "text": "勝ちます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2458,7 +2458,7 @@
       "text": "課長",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2470,7 +2470,7 @@
       "text": "角",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2482,7 +2482,7 @@
       "text": "悲しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2494,7 +2494,7 @@
       "text": "必ず",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2506,7 +2506,7 @@
       "text": "鞄",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2518,7 +2518,7 @@
       "text": "壁",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2530,7 +2530,7 @@
       "text": "紙",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2542,7 +2542,7 @@
       "text": "火曜日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2554,7 +2554,7 @@
       "text": "から",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2566,7 +2566,7 @@
       "text": "借ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2578,7 +2578,7 @@
       "text": "軽い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2590,7 +2590,7 @@
       "text": "変わります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2602,7 +2602,7 @@
       "text": "考えます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2614,7 +2614,7 @@
       "text": "完成",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2626,7 +2626,7 @@
       "text": "簡単",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2638,7 +2638,7 @@
       "text": "学生",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2650,7 +2650,7 @@
       "text": "がします",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2662,7 +2662,7 @@
       "text": "学校",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2674,7 +2674,7 @@
       "text": "頑張ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2686,7 +2686,7 @@
       "text": "木",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2698,7 +2698,7 @@
       "text": "消えます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2710,7 +2710,7 @@
       "text": "機械",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2722,7 +2722,7 @@
       "text": "聞きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2734,7 +2734,7 @@
       "text": "期限",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2746,7 +2746,7 @@
       "text": "聞こえます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2758,7 +2758,7 @@
       "text": "季節",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2770,7 +2770,7 @@
       "text": "規則",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2782,7 +2782,7 @@
       "text": "汚い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2794,7 +2794,7 @@
       "text": "喫茶店",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2806,7 +2806,7 @@
       "text": "切手",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2818,7 +2818,7 @@
       "text": "切符",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2830,7 +2830,7 @@
       "text": "記念",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2842,7 +2842,7 @@
       "text": "来ます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2854,7 +2854,7 @@
       "text": "決めます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2866,7 +2866,7 @@
       "text": "急行",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2878,7 +2878,7 @@
       "text": "教科書",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2890,7 +2890,7 @@
       "text": "教師",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2902,7 +2902,7 @@
       "text": "教室",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2914,7 +2914,7 @@
       "text": "兄弟",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2926,7 +2926,7 @@
       "text": "京都",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2938,7 +2938,7 @@
       "text": "興味",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2950,7 +2950,7 @@
       "text": "許可します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2962,7 +2962,7 @@
       "text": "去年",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2974,7 +2974,7 @@
       "text": "嫌い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2986,7 +2986,7 @@
       "text": "切ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -2998,7 +2998,7 @@
       "text": "きれい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3010,7 +3010,7 @@
       "text": "気をつけて",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3022,7 +3022,7 @@
       "text": "禁煙",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3034,7 +3034,7 @@
       "text": "金曜日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3046,7 +3046,7 @@
       "text": "牛乳",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3058,7 +3058,7 @@
       "text": "銀行",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3070,7 +3070,7 @@
       "text": "銀行員",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3082,7 +3082,7 @@
       "text": "空港",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3094,7 +3094,7 @@
       "text": "くします",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3106,7 +3106,7 @@
       "text": "薬",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3118,7 +3118,7 @@
       "text": "くださいます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3130,7 +3130,7 @@
       "text": "果物",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3142,7 +3142,7 @@
       "text": "国",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3154,7 +3154,7 @@
       "text": "雲",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3166,7 +3166,7 @@
       "text": "車",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3178,7 +3178,7 @@
       "text": "くれます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3190,7 +3190,7 @@
       "text": "警官",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3202,7 +3202,7 @@
       "text": "経験",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3214,7 +3214,7 @@
       "text": "警察",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3226,7 +3226,7 @@
       "text": "怪我",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3238,7 +3238,7 @@
       "text": "景色",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3250,7 +3250,7 @@
       "text": "消す",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3262,7 +3262,7 @@
       "text": "結婚",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3274,7 +3274,7 @@
       "text": "結論",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3286,7 +3286,7 @@
       "text": "研究者",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3298,7 +3298,7 @@
       "text": "健康",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3310,7 +3310,7 @@
       "text": "謙譲語",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3322,7 +3322,7 @@
       "text": "月曜日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3334,7 +3334,7 @@
       "text": "元気",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3346,7 +3346,7 @@
       "text": "元気でね",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3358,7 +3358,7 @@
       "text": "公園",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3370,7 +3370,7 @@
       "text": "交差点",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3382,7 +3382,7 @@
       "text": "交通",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3394,7 +3394,7 @@
       "text": "交番",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3406,7 +3406,7 @@
       "text": "紅葉",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3418,7 +3418,7 @@
       "text": "声",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3430,7 +3430,7 @@
       "text": "ここ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3442,7 +3442,7 @@
       "text": "9日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3454,7 +3454,7 @@
       "text": "故障",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3466,7 +3466,7 @@
       "text": "こちら",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3478,7 +3478,7 @@
       "text": "今年",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3490,7 +3490,7 @@
       "text": "子供",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3502,7 +3502,7 @@
       "text": "この",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3514,7 +3514,7 @@
       "text": "これ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3526,7 +3526,7 @@
       "text": "怖い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3538,7 +3538,7 @@
       "text": "壊れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3550,7 +3550,7 @@
       "text": "今月",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3562,7 +3562,7 @@
       "text": "こんにちは",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3574,7 +3574,7 @@
       "text": "こんばんは",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3586,7 +3586,7 @@
       "text": "午後",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3598,7 +3598,7 @@
       "text": "ございます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3610,7 +3610,7 @@
       "text": "午前",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3622,7 +3622,7 @@
       "text": "ご存じです",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3634,7 +3634,7 @@
       "text": "ご飯",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3646,7 +3646,7 @@
       "text": "ご覧になります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3658,7 +3658,7 @@
       "text": "最近",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3670,7 +3670,7 @@
       "text": "財布",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3682,7 +3682,7 @@
       "text": "魚",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3694,7 +3694,7 @@
       "text": "削除",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3706,7 +3706,7 @@
       "text": "避けます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3718,7 +3718,7 @@
       "text": "寂しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3730,7 +3730,7 @@
       "text": "寒い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3742,7 +3742,7 @@
       "text": "さようなら",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3754,7 +3754,7 @@
       "text": "触ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3766,7 +3766,7 @@
       "text": "参加します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3778,7 +3778,7 @@
       "text": "雑誌",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3790,7 +3790,7 @@
       "text": "残業します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3802,7 +3802,7 @@
       "text": "残念",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3814,7 +3814,7 @@
       "text": "試合",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3826,7 +3826,7 @@
       "text": "使役形",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3838,7 +3838,7 @@
       "text": "資格",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3850,7 +3850,7 @@
       "text": "叱ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3862,7 +3862,7 @@
       "text": "静か",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3874,7 +3874,7 @@
       "text": "下",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3886,7 +3886,7 @@
       "text": "失礼します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3898,7 +3898,7 @@
       "text": "死ぬ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3910,7 +3910,7 @@
       "text": "しまいます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3922,7 +3922,7 @@
       "text": "します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3934,7 +3934,7 @@
       "text": "閉まります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3946,7 +3946,7 @@
       "text": "閉める",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3958,7 +3958,7 @@
       "text": "社員",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3970,7 +3970,7 @@
       "text": "写真",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3982,7 +3982,7 @@
       "text": "社長",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -3994,7 +3994,7 @@
       "text": "週間",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4006,7 +4006,7 @@
       "text": "就職",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4018,7 +4018,7 @@
       "text": "宿題",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4030,7 +4030,7 @@
       "text": "出張",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4042,7 +4042,7 @@
       "text": "出張します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4054,7 +4054,7 @@
       "text": "趣味",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4066,7 +4066,7 @@
       "text": "紹介します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4078,7 +4078,7 @@
       "text": "証拠",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4090,7 +4090,7 @@
       "text": "小説",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4102,7 +4102,7 @@
       "text": "招待",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4114,7 +4114,7 @@
       "text": "招待します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4126,7 +4126,7 @@
       "text": "商品",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4138,7 +4138,7 @@
       "text": "将来",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4150,7 +4150,7 @@
       "text": "食事",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4162,7 +4162,7 @@
       "text": "食堂",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4174,7 +4174,7 @@
       "text": "書類",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4186,7 +4186,7 @@
       "text": "調べます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4198,7 +4198,7 @@
       "text": "知ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4210,7 +4210,7 @@
       "text": "知る",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4222,7 +4222,7 @@
       "text": "新幹線",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4234,7 +4234,7 @@
       "text": "信号",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4246,7 +4246,7 @@
       "text": "信じます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4258,7 +4258,7 @@
       "text": "心配",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4270,7 +4270,7 @@
       "text": "心配します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4282,7 +4282,7 @@
       "text": "新聞",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4294,7 +4294,7 @@
       "text": "時間",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4306,7 +4306,7 @@
       "text": "事故",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4318,7 +4318,7 @@
       "text": "辞書",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4330,7 +4330,7 @@
       "text": "地震",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4342,7 +4342,7 @@
       "text": "事実",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4354,7 +4354,7 @@
       "text": "自転車",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4366,7 +4366,7 @@
       "text": "自動",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4378,7 +4378,7 @@
       "text": "自動車",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4390,7 +4390,7 @@
       "text": "自動販売機",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4402,7 +4402,7 @@
       "text": "事務所",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4414,7 +4414,7 @@
       "text": "住所",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4426,7 +4426,7 @@
       "text": "14日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4438,7 +4438,7 @@
       "text": "順番",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4450,7 +4450,7 @@
       "text": "準備",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4462,7 +4462,7 @@
       "text": "自由",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4474,7 +4474,7 @@
       "text": "条件",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4486,7 +4486,7 @@
       "text": "上手",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4498,7 +4498,7 @@
       "text": "上達します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4510,7 +4510,7 @@
       "text": "情報",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4522,7 +4522,7 @@
       "text": "神社",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4534,7 +4534,7 @@
       "text": "吸います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4546,7 +4546,7 @@
       "text": "水曜日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4558,7 +4558,7 @@
       "text": "好き",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4570,7 +4570,7 @@
       "text": "すぎます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4582,7 +4582,7 @@
       "text": "少ない",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4594,7 +4594,7 @@
       "text": "少し",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4606,7 +4606,7 @@
       "text": "涼しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4618,7 +4618,7 @@
       "text": "捨てます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4630,7 +4630,7 @@
       "text": "住みます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4642,7 +4642,7 @@
       "text": "すみません",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4654,7 +4654,7 @@
       "text": "住む",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4666,7 +4666,7 @@
       "text": "座る",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4678,7 +4678,7 @@
       "text": "ずっと",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4690,7 +4690,7 @@
       "text": "生活",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4702,7 +4702,7 @@
       "text": "生徒",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4714,7 +4714,7 @@
       "text": "席",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4726,7 +4726,7 @@
       "text": "責任",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4738,7 +4738,7 @@
       "text": "設計します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4750,7 +4750,7 @@
       "text": "説明",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4762,7 +4762,7 @@
       "text": "説明書",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4774,7 +4774,7 @@
       "text": "狭い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4786,7 +4786,7 @@
       "text": "千",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4798,7 +4798,7 @@
       "text": "先月",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4810,7 +4810,7 @@
       "text": "先生",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4822,7 +4822,7 @@
       "text": "洗濯します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4834,7 +4834,7 @@
       "text": "全然",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4846,7 +4846,7 @@
       "text": "全部",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4858,7 +4858,7 @@
       "text": "そう",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4870,7 +4870,7 @@
       "text": "掃除",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4882,7 +4882,7 @@
       "text": "掃除します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4894,7 +4894,7 @@
       "text": "そうです",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4906,7 +4906,7 @@
       "text": "速達",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4918,7 +4918,7 @@
       "text": "そこ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4930,7 +4930,7 @@
       "text": "そして",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4942,7 +4942,7 @@
       "text": "そちら",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4954,7 +4954,7 @@
       "text": "外",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4966,7 +4966,7 @@
       "text": "その",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4978,7 +4978,7 @@
       "text": "そのまま",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -4990,7 +4990,7 @@
       "text": "それ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5002,7 +5002,7 @@
       "text": "それから",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5014,7 +5014,7 @@
       "text": "それで",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5026,7 +5026,7 @@
       "text": "それに",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5038,7 +5038,7 @@
       "text": "尊敬語",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5050,7 +5050,7 @@
       "text": "存じております",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5062,7 +5062,7 @@
       "text": "退院します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5074,7 +5074,7 @@
       "text": "大切",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5086,7 +5086,7 @@
       "text": "大切な",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5098,7 +5098,7 @@
       "text": "台風",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5110,7 +5110,7 @@
       "text": "大変ですね",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5122,7 +5122,7 @@
       "text": "高い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5134,7 +5134,7 @@
       "text": "高すぎます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5146,7 +5146,7 @@
       "text": "正しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5158,7 +5158,7 @@
       "text": "立つ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5170,7 +5170,7 @@
       "text": "建てます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5182,7 +5182,7 @@
       "text": "建物",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5194,7 +5194,7 @@
       "text": "楽しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5206,7 +5206,7 @@
       "text": "たばこ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5218,7 +5218,7 @@
       "text": "たぶん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5230,7 +5230,7 @@
       "text": "食べます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5242,7 +5242,7 @@
       "text": "卵",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5254,7 +5254,7 @@
       "text": "試します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5266,7 +5266,7 @@
       "text": "ために",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5278,7 +5278,7 @@
       "text": "足ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5290,7 +5290,7 @@
       "text": "誕生日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5302,7 +5302,7 @@
       "text": "大学",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5314,7 +5314,7 @@
       "text": "大事",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5326,7 +5326,7 @@
       "text": "大丈夫",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5338,7 +5338,7 @@
       "text": "大丈夫な",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5350,7 +5350,7 @@
       "text": "大体",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5362,7 +5362,7 @@
       "text": "誰",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5374,7 +5374,7 @@
       "text": "小さい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5386,7 +5386,7 @@
       "text": "近く",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5398,7 +5398,7 @@
       "text": "地下鉄",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5410,7 +5410,7 @@
       "text": "違う",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5422,7 +5422,7 @@
       "text": "地図",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5434,7 +5434,7 @@
       "text": "注意",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5446,7 +5446,7 @@
       "text": "中止",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5458,7 +5458,7 @@
       "text": "駐車場",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5470,7 +5470,7 @@
       "text": "直前",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5482,7 +5482,7 @@
       "text": "1日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5494,7 +5494,7 @@
       "text": "使い方",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5506,7 +5506,7 @@
       "text": "使います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5518,7 +5518,7 @@
       "text": "使う",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5530,7 +5530,7 @@
       "text": "捕まえます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5542,7 +5542,7 @@
       "text": "疲れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5554,7 +5554,7 @@
       "text": "着きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5566,7 +5566,7 @@
       "text": "次",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5578,7 +5578,7 @@
       "text": "机",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5590,7 +5590,7 @@
       "text": "作ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5602,7 +5602,7 @@
       "text": "つける",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5614,7 +5614,7 @@
       "text": "都合",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5626,7 +5626,7 @@
       "text": "伝えます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5638,7 +5638,7 @@
       "text": "続けます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5650,7 +5650,7 @@
       "text": "冷たい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5662,7 +5662,7 @@
       "text": "強い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5674,7 +5674,7 @@
       "text": "手",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5686,7 +5686,7 @@
       "text": "丁寧形",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5698,7 +5698,7 @@
       "text": "丁寧語",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5710,7 +5710,7 @@
       "text": "手紙",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5722,7 +5722,7 @@
       "text": "てきます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5734,7 +5734,7 @@
       "text": "手順",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5746,7 +5746,7 @@
       "text": "手帳",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5758,7 +5758,7 @@
       "text": "手伝います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5770,7 +5770,7 @@
       "text": "天気",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5782,7 +5782,7 @@
       "text": "天気予報",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5794,7 +5794,7 @@
       "text": "出かけます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5806,7 +5806,7 @@
       "text": "できます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5818,7 +5818,7 @@
       "text": "出口",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5830,7 +5830,7 @@
       "text": "でございます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5842,7 +5842,7 @@
       "text": "出る",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5854,7 +5854,7 @@
       "text": "電車",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5866,7 +5866,7 @@
       "text": "電話",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5878,7 +5878,7 @@
       "text": "電話番号",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5890,7 +5890,7 @@
       "text": "東京",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5902,7 +5902,7 @@
       "text": "当然",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5914,7 +5914,7 @@
       "text": "10日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5926,7 +5926,7 @@
       "text": "都会",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5938,7 +5938,7 @@
       "text": "特に",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5950,7 +5950,7 @@
       "text": "時計",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5962,7 +5962,7 @@
       "text": "ところです",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5974,7 +5974,7 @@
       "text": "図書館",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5986,7 +5986,7 @@
       "text": "途中",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -5998,7 +5998,7 @@
       "text": "特急",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6010,7 +6010,7 @@
       "text": "とても",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6022,7 +6022,7 @@
       "text": "届きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6034,7 +6034,7 @@
       "text": "隣",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6046,7 +6046,7 @@
       "text": "飛ぶ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6058,7 +6058,7 @@
       "text": "泊まります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6070,7 +6070,7 @@
       "text": "止まる",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6082,7 +6082,7 @@
       "text": "友達",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6094,7 +6094,7 @@
       "text": "撮ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6106,7 +6106,7 @@
       "text": "道具",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6118,7 +6118,7 @@
       "text": "どうしたんですか",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6130,7 +6130,7 @@
       "text": "どうして",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6142,7 +6142,7 @@
       "text": "どうぞ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6154,7 +6154,7 @@
       "text": "どうぞよろしく",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6166,7 +6166,7 @@
       "text": "動物園",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6178,7 +6178,7 @@
       "text": "どうも",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6190,7 +6190,7 @@
       "text": "読書",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6202,7 +6202,7 @@
       "text": "どこ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6214,7 +6214,7 @@
       "text": "どちら",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6226,7 +6226,7 @@
       "text": "どの",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6238,7 +6238,7 @@
       "text": "どのくらい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6250,7 +6250,7 @@
       "text": "土曜日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6262,7 +6262,7 @@
       "text": "努力",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6274,7 +6274,7 @@
       "text": "どれ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6286,7 +6286,7 @@
       "text": "泥棒",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6298,7 +6298,7 @@
       "text": "どろぼうに",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6310,7 +6310,7 @@
       "text": "どんな",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6322,7 +6322,7 @@
       "text": "直します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6334,7 +6334,7 @@
       "text": "中",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6346,7 +6346,7 @@
       "text": "なくします",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6358,7 +6358,7 @@
       "text": "なさいます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6370,7 +6370,7 @@
       "text": "納得",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6382,7 +6382,7 @@
       "text": "夏",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6394,7 +6394,7 @@
       "text": "何",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6406,7 +6406,7 @@
       "text": "7日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6418,7 +6418,7 @@
       "text": "名前",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6430,7 +6430,7 @@
       "text": "習います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6442,7 +6442,7 @@
       "text": "並べます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6454,7 +6454,7 @@
       "text": "鳴ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6466,7 +6466,7 @@
       "text": "慣れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6478,7 +6478,7 @@
       "text": "何",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6490,7 +6490,7 @@
       "text": "何階",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6502,7 +6502,7 @@
       "text": "何月",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6514,7 +6514,7 @@
       "text": "何歳",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6526,7 +6526,7 @@
       "text": "何日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6538,7 +6538,7 @@
       "text": "何曜日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6550,7 +6550,7 @@
       "text": "似合います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6562,7 +6562,7 @@
       "text": "匂い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6574,7 +6574,7 @@
       "text": "にぎやか",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6586,7 +6586,7 @@
       "text": "肉",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6598,7 +6598,7 @@
       "text": "にくい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6610,7 +6610,7 @@
       "text": "逃げます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6622,7 +6622,7 @@
       "text": "にします",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6634,7 +6634,7 @@
       "text": "24日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6646,7 +6646,7 @@
       "text": "偽物",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6658,7 +6658,7 @@
       "text": "日曜日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6670,7 +6670,7 @@
       "text": "荷造り",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6682,7 +6682,7 @@
       "text": "日本",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6694,7 +6694,7 @@
       "text": "日本語",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6706,7 +6706,7 @@
       "text": "似ます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6718,7 +6718,7 @@
       "text": "荷物",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6730,7 +6730,7 @@
       "text": "入院します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6742,7 +6742,7 @@
       "text": "人気がある",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6754,7 +6754,7 @@
       "text": "人形",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6766,7 +6766,7 @@
       "text": "脱ぎます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6778,7 +6778,7 @@
       "text": "猫",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6790,7 +6790,7 @@
       "text": "熱",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6802,7 +6802,7 @@
       "text": "寝ます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6814,7 +6814,7 @@
       "text": "眠い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6826,7 +6826,7 @@
       "text": "寝る前",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6838,7 +6838,7 @@
       "text": "年",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6850,7 +6850,7 @@
       "text": "残します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6862,7 +6862,7 @@
       "text": "のに",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6874,7 +6874,7 @@
       "text": "登ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6886,7 +6886,7 @@
       "text": "飲みます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6898,7 +6898,7 @@
       "text": "飲む",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6910,7 +6910,7 @@
       "text": "乗る",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6922,7 +6922,7 @@
       "text": "歯",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6934,7 +6934,7 @@
       "text": "はい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6946,7 +6946,7 @@
       "text": "拝見します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6958,7 +6958,7 @@
       "text": "入る",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6970,7 +6970,7 @@
       "text": "葉書",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6982,7 +6982,7 @@
       "text": "履きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -6994,7 +6994,7 @@
       "text": "はさみ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7006,7 +7006,7 @@
       "text": "はし",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7018,7 +7018,7 @@
       "text": "走ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7030,7 +7030,7 @@
       "text": "始まります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7042,7 +7042,7 @@
       "text": "初めまして",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7054,7 +7054,7 @@
       "text": "はずです",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7066,7 +7066,7 @@
       "text": "働きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7078,7 +7078,7 @@
       "text": "働く",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7090,7 +7090,7 @@
       "text": "発見します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7102,7 +7102,7 @@
       "text": "20日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7114,7 +7114,7 @@
       "text": "発明します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7126,7 +7126,7 @@
       "text": "花",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7138,7 +7138,7 @@
       "text": "話します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7150,7 +7150,7 @@
       "text": "話す",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7162,7 +7162,7 @@
       "text": "花見",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7174,7 +7174,7 @@
       "text": "速い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7186,7 +7186,7 @@
       "text": "払います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7198,7 +7198,7 @@
       "text": "貼ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7210,7 +7210,7 @@
       "text": "春",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7222,7 +7222,7 @@
       "text": "晴れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7234,7 +7234,7 @@
       "text": "半",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7246,7 +7246,7 @@
       "text": "場合",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7258,7 +7258,7 @@
       "text": "場合は",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7270,7 +7270,7 @@
       "text": "売店",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7282,7 +7282,7 @@
       "text": "ばかり",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7294,7 +7294,7 @@
       "text": "場所",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7306,7 +7306,7 @@
       "text": "晩",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7318,7 +7318,7 @@
       "text": "番号",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7330,7 +7330,7 @@
       "text": "弾きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7342,7 +7342,7 @@
       "text": "引く",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7354,7 +7354,7 @@
       "text": "低い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7366,7 +7366,7 @@
       "text": "飛行機",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7378,7 +7378,7 @@
       "text": "非常口",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7390,7 +7390,7 @@
       "text": "左",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7402,7 +7402,7 @@
       "text": "引っ越し",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7414,7 +7414,7 @@
       "text": "引っ越します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7426,7 +7426,7 @@
       "text": "羊",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7438,7 +7438,7 @@
       "text": "人",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7450,7 +7450,7 @@
       "text": "一つ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7462,7 +7462,7 @@
       "text": "一人",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7474,7 +7474,7 @@
       "text": "一人で",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7486,7 +7486,7 @@
       "text": "避難",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7498,7 +7498,7 @@
       "text": "暇",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7510,7 +7510,7 @@
       "text": "百",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7522,7 +7522,7 @@
       "text": "表情",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7534,7 +7534,7 @@
       "text": "費用",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7546,7 +7546,7 @@
       "text": "昼",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7558,7 +7558,7 @@
       "text": "広い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7570,7 +7570,7 @@
       "text": "美術館",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7582,7 +7582,7 @@
       "text": "病院",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7594,7 +7594,7 @@
       "text": "病気",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7606,7 +7606,7 @@
       "text": "封筒",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7618,7 +7618,7 @@
       "text": "服",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7630,7 +7630,7 @@
       "text": "複雑",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7642,7 +7642,7 @@
       "text": "二つ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7654,7 +7654,7 @@
       "text": "二人",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7666,7 +7666,7 @@
       "text": "普通",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7678,7 +7678,7 @@
       "text": "普通形",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7690,7 +7690,7 @@
       "text": "2日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7702,7 +7702,7 @@
       "text": "太い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7714,7 +7714,7 @@
       "text": "太ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7726,7 +7726,7 @@
       "text": "船",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7738,7 +7738,7 @@
       "text": "冬",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7750,7 +7750,7 @@
       "text": "降ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7762,7 +7762,7 @@
       "text": "降る",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7774,7 +7774,7 @@
       "text": "古い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7786,7 +7786,7 @@
       "text": "部長",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7798,7 +7798,7 @@
       "text": "下手",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7810,7 +7810,7 @@
       "text": "部屋",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7822,7 +7822,7 @@
       "text": "勉強します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7834,7 +7834,7 @@
       "text": "報告します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7846,7 +7846,7 @@
       "text": "方法",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7858,7 +7858,7 @@
       "text": "保護者",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7870,7 +7870,7 @@
       "text": "欲しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7882,7 +7882,7 @@
       "text": "細い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7894,7 +7894,7 @@
       "text": "褒めます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7906,7 +7906,7 @@
       "text": "本",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7918,7 +7918,7 @@
       "text": "本棚",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7930,7 +7930,7 @@
       "text": "本当",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7942,7 +7942,7 @@
       "text": "本物",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7954,7 +7954,7 @@
       "text": "毎朝",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7966,7 +7966,7 @@
       "text": "毎週",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7978,7 +7978,7 @@
       "text": "毎月",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -7990,7 +7990,7 @@
       "text": "毎年",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8002,7 +8002,7 @@
       "text": "毎日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8014,7 +8014,7 @@
       "text": "毎晩",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8026,7 +8026,7 @@
       "text": "参ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8038,7 +8038,7 @@
       "text": "前",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8050,7 +8050,7 @@
       "text": "曲がります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8062,7 +8062,7 @@
       "text": "負けます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8074,7 +8074,7 @@
       "text": "待たせます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8086,7 +8086,7 @@
       "text": "また連絡します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8098,7 +8098,7 @@
       "text": "まだ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8110,7 +8110,7 @@
       "text": "町",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8122,7 +8122,7 @@
       "text": "間違い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8134,7 +8134,7 @@
       "text": "待つ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8146,7 +8146,7 @@
       "text": "祭り",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8158,7 +8158,7 @@
       "text": "間に合います",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8170,7 +8170,7 @@
       "text": "間に合わせます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8182,7 +8182,7 @@
       "text": "回します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8194,7 +8194,7 @@
       "text": "万",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8206,7 +8206,7 @@
       "text": "漫画",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8218,7 +8218,7 @@
       "text": "見えます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8230,7 +8230,7 @@
       "text": "みかん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8242,7 +8242,7 @@
       "text": "磨きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8254,7 +8254,7 @@
       "text": "右",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8266,7 +8266,7 @@
       "text": "水",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8278,7 +8278,7 @@
       "text": "店",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8290,7 +8290,7 @@
       "text": "道",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8302,7 +8302,7 @@
       "text": "3日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8314,7 +8314,7 @@
       "text": "三つ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8326,7 +8326,7 @@
       "text": "見つかります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8338,7 +8338,7 @@
       "text": "皆さん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8350,7 +8350,7 @@
       "text": "見ます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8362,7 +8362,7 @@
       "text": "見る",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8374,7 +8374,7 @@
       "text": "6日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8386,7 +8386,7 @@
       "text": "迎える",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8398,7 +8398,7 @@
       "text": "昔",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8410,7 +8410,7 @@
       "text": "昔々",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8422,7 +8422,7 @@
       "text": "難しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8434,7 +8434,7 @@
       "text": "無理",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8446,7 +8446,7 @@
       "text": "無理をします",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8458,7 +8458,7 @@
       "text": "名刺",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8470,7 +8470,7 @@
       "text": "名誉",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8482,7 +8482,7 @@
       "text": "命令します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8494,7 +8494,7 @@
       "text": "召し上がります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8506,7 +8506,7 @@
       "text": "免許",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8518,7 +8518,7 @@
       "text": "もう",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8530,7 +8530,7 @@
       "text": "申します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8542,7 +8542,7 @@
       "text": "目的",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8554,7 +8554,7 @@
       "text": "目標",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8566,7 +8566,7 @@
       "text": "木曜日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8578,7 +8578,7 @@
       "text": "もし",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8590,7 +8590,7 @@
       "text": "持ちます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8602,7 +8602,7 @@
       "text": "持って行きます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8614,7 +8614,7 @@
       "text": "持って来ます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8626,7 +8626,7 @@
       "text": "戻します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8638,7 +8638,7 @@
       "text": "もらいます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8650,7 +8650,7 @@
       "text": "約束",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8662,7 +8662,7 @@
       "text": "役に立ちます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8674,7 +8674,7 @@
       "text": "野菜",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8686,7 +8686,7 @@
       "text": "優しい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8698,7 +8698,7 @@
       "text": "安い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8710,7 +8710,7 @@
       "text": "休ませます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8722,7 +8722,7 @@
       "text": "休みます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8734,7 +8734,7 @@
       "text": "痩せます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8746,7 +8746,7 @@
       "text": "山",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8758,7 +8758,7 @@
       "text": "やります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8770,7 +8770,7 @@
       "text": "郵便局",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8782,7 +8782,7 @@
       "text": "雪",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8794,7 +8794,7 @@
       "text": "夢",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8806,7 +8806,7 @@
       "text": "用意します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8818,7 +8818,7 @@
       "text": "8日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8830,7 +8830,7 @@
       "text": "用事",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8842,7 +8842,7 @@
       "text": "様子",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8854,7 +8854,7 @@
       "text": "ようです",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8866,7 +8866,7 @@
       "text": "よく",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8878,7 +8878,7 @@
       "text": "汚れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8890,7 +8890,7 @@
       "text": "4日",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8902,7 +8902,7 @@
       "text": "予定",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8914,7 +8914,7 @@
       "text": "読みます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8926,7 +8926,7 @@
       "text": "読む",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8938,7 +8938,7 @@
       "text": "予約",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8950,7 +8950,7 @@
       "text": "夜",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8962,7 +8962,7 @@
       "text": "弱い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8974,7 +8974,7 @@
       "text": "来月",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8986,7 +8986,7 @@
       "text": "来週",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -8998,7 +8998,7 @@
       "text": "来年",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9010,7 +9010,7 @@
       "text": "留学",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9022,7 +9022,7 @@
       "text": "理由",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9034,7 +9034,7 @@
       "text": "料理",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9046,7 +9046,7 @@
       "text": "旅行",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9058,7 +9058,7 @@
       "text": "旅行会社",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9070,7 +9070,7 @@
       "text": "りんご",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9082,7 +9082,7 @@
       "text": "練習",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9094,7 +9094,7 @@
       "text": "練習します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9106,7 +9106,7 @@
       "text": "連絡します",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9118,7 +9118,7 @@
       "text": "若い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9130,7 +9130,7 @@
       "text": "わかります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9142,7 +9142,7 @@
       "text": "別れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9154,7 +9154,7 @@
       "text": "忘れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9166,7 +9166,7 @@
       "text": "忘れ物",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9178,7 +9178,7 @@
       "text": "忘れる",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9190,7 +9190,7 @@
       "text": "私",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9202,7 +9202,7 @@
       "text": "渡ります",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9214,7 +9214,7 @@
       "text": "悪い",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9226,7 +9226,7 @@
       "text": "割れます",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9238,7 +9238,7 @@
       "text": "エスカレーター",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9250,7 +9250,7 @@
       "text": "エレベーター",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9262,7 +9262,7 @@
       "text": "カメラ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9274,7 +9274,7 @@
       "text": "カード",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9286,7 +9286,7 @@
       "text": "コンピューター",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9298,7 +9298,7 @@
       "text": "コーヒー",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9310,7 +9310,7 @@
       "text": "シャワー",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9322,7 +9322,7 @@
       "text": "シャープペンシル",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9334,7 +9334,7 @@
       "text": "ジュース",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9346,7 +9346,7 @@
       "text": "スプーン",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9358,7 +9358,7 @@
       "text": "スポーツ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9370,7 +9370,7 @@
       "text": "タクシー",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9382,7 +9382,7 @@
       "text": "ダンス",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9394,7 +9394,7 @@
       "text": "チョコレート",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9406,7 +9406,7 @@
       "text": "テレビ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9418,7 +9418,7 @@
       "text": "テープレコーダー",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9430,7 +9430,7 @@
       "text": "トイレ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9442,7 +9442,7 @@
       "text": "ナイフ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9454,7 +9454,7 @@
       "text": "ニュース",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9466,7 +9466,7 @@
       "text": "ノート",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9478,7 +9478,7 @@
       "text": "バス",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9490,7 +9490,7 @@
       "text": "パソコン",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9502,7 +9502,7 @@
       "text": "パン",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9514,7 +9514,7 @@
       "text": "ビール",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9526,7 +9526,7 @@
       "text": "フォーク",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9538,7 +9538,7 @@
       "text": "プレゼント",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9550,7 +9550,7 @@
       "text": "ベッド",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9562,7 +9562,7 @@
       "text": "ホテル",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9574,7 +9574,7 @@
       "text": "ボタン",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9586,7 +9586,7 @@
       "text": "ボールペン",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9598,7 +9598,7 @@
       "text": "ラジオ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9610,7 +9610,7 @@
       "text": "レポート",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9622,7 +9622,7 @@
       "text": "ロビー",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9634,7 +9634,7 @@
       "text": "えん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9646,7 +9646,7 @@
       "text": "かい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9658,7 +9658,7 @@
       "text": "がつ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9670,7 +9670,7 @@
       "text": "くん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9682,7 +9682,7 @@
       "text": "ご",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9694,7 +9694,7 @@
       "text": "さい",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9706,7 +9706,7 @@
       "text": "さん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9718,7 +9718,7 @@
       "text": "じ",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9730,7 +9730,7 @@
       "text": "じん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9742,7 +9742,7 @@
       "text": "ちゃん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     },
@@ -9754,7 +9754,7 @@
       "text": "ふん、ぷん",
       "segments": null,
       "speaker": null,
-      "voice_role": "teen_female",
+      "voice_role": "default",
       "voice_role_source": "fude-default",
       "language": "ja"
     }
