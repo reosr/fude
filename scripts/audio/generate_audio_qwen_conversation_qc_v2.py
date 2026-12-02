@@ -285,7 +285,7 @@ def build_verifier(model_name: str):
         # Whisper may render the common spoken phrase "そのあと" as "その後".
         # pykakasi can choose the less suitable reading のち in this context,
         # so canonicalize this phrase before phonetic comparison.
-        text = re.sub(r"その後(?=[、。！？!?.,\s]|$)", "そのあと", text)
+        text = text.replace("その後", "そのあと")
 
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
         # Normalize Japanese answer labels and Arabic-digit transcripts.
