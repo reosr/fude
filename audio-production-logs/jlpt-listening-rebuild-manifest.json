@@ -4031,8 +4031,8 @@
         },
         {
           "text": "二番。ありがとうございます",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -4079,8 +4079,8 @@
         },
         {
           "text": "二番。いただきます",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -4127,8 +4127,8 @@
         },
         {
           "text": "二番。ありがとうございます",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -4175,8 +4175,8 @@
         },
         {
           "text": "二番。おやすみなさい",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -4223,8 +4223,8 @@
         },
         {
           "text": "二番、きのう寝ました。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -4264,8 +4264,8 @@
         },
         {
           "text": "二番、やまです。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -4305,8 +4305,8 @@
         },
         {
           "text": "二番。学校で食べました。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -4346,8 +4346,8 @@
         },
         {
           "text": "二番。三時に会います",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -4387,8 +4387,8 @@
         },
         {
           "text": "二番。すみません、今は寒いですから。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -4428,8 +4428,8 @@
         },
         {
           "text": "二番。友達と公園へ行きます。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5163,8 +5163,8 @@
         },
         {
           "text": "二番、いただきます。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5211,8 +5211,8 @@
         },
         {
           "text": "二番。お先にどうぞ",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5259,8 +5259,8 @@
         },
         {
           "text": "二番。ありがとうございます",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5307,8 +5307,8 @@
         },
         {
           "text": "二番。おかえりなさい",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5355,8 +5355,8 @@
         },
         {
           "text": "二番。ありがとう",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5403,8 +5403,8 @@
         },
         {
           "text": "二番、三時です。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5444,8 +5444,8 @@
         },
         {
           "text": "二番。まだ食べていません。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5485,8 +5485,8 @@
         },
         {
           "text": "二番。本を返しに行きます。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5526,8 +5526,8 @@
         },
         {
           "text": "二番。駅の近くにあります。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5567,8 +5567,8 @@
         },
         {
           "text": "二番。はい、少し入れますね。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },
@@ -5608,8 +5608,8 @@
         },
         {
           "text": "二番。三枚あります。",
-          "speaker": "male",
-          "voice_role": "adult_male",
+          "speaker": "female",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 900
         },

@@ -2330,7 +2330,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。ありがとうございます",
                   "pauseAfterMs": 900
                 },
@@ -2382,7 +2382,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。いただきます",
                   "pauseAfterMs": 900
                 },
@@ -2434,7 +2434,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。ありがとうございます",
                   "pauseAfterMs": 900
                 },
@@ -2486,7 +2486,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。おやすみなさい",
                   "pauseAfterMs": 900
                 },
@@ -2539,7 +2539,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番、きのう寝ました。",
                   "pauseAfterMs": 900
                 },
@@ -2586,7 +2586,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番、やまです。",
                   "pauseAfterMs": 900
                 },
@@ -2633,7 +2633,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。学校で食べました。",
                   "pauseAfterMs": 900
                 },
@@ -2679,7 +2679,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。三時に会います",
                   "pauseAfterMs": 900
                 },
@@ -2726,7 +2726,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。すみません、今は寒いですから。",
                   "pauseAfterMs": 900
                 },
@@ -2773,7 +2773,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。友達と公園へ行きます。",
                   "pauseAfterMs": 900
                 },
@@ -4834,7 +4834,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番、いただきます。",
                   "pauseAfterMs": 900
                 },
@@ -4886,7 +4886,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。お先にどうぞ",
                   "pauseAfterMs": 900
                 },
@@ -4938,7 +4938,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。ありがとうございます",
                   "pauseAfterMs": 900
                 },
@@ -4989,7 +4989,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。おかえりなさい",
                   "pauseAfterMs": 900
                 },
@@ -5041,7 +5041,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。ありがとう",
                   "pauseAfterMs": 900
                 },
@@ -5094,7 +5094,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番、三時です。",
                   "pauseAfterMs": 900
                 },
@@ -5141,7 +5141,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。まだ食べていません。",
                   "pauseAfterMs": 900
                 },
@@ -5188,7 +5188,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。本を返しに行きます。",
                   "pauseAfterMs": 900
                 },
@@ -5234,7 +5234,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。駅の近くにあります。",
                   "pauseAfterMs": 900
                 },
@@ -5281,7 +5281,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。はい、少し入れますね。",
                   "pauseAfterMs": 900
                 },
@@ -5328,7 +5328,7 @@
                   "pauseAfterMs": 900
                 },
                 {
-                  "speaker": "male",
+                  "speaker": "female",
                   "jp": "二番。三枚あります。",
                   "pauseAfterMs": 900
                 },
