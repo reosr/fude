@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:23:05+00:00",
+  "updated_at": "2026-12-02T22:24:07+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -9507,219 +9507,219 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-04-01.mp3": {
-      "fingerprint": "4bf1e888ad167e9a8f3a3946788043a0201771b4dbe70d97b51a061b5bbfbd97",
+      "fingerprint": "0fe32b0474f01b820c0e6be6f45b487289f8bd444154930522fd97078231f5b3",
       "output": "audio/praktis/pekerjaan-kantor-phrase-04-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.141,
+          "duration_seconds": 2.011,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "会議は何時からですか。",
           "take": 1,
           "tts_text": "会議は何時からですか。",
-          "synthesis_duration_seconds": 1.68,
+          "synthesis_duration_seconds": 1.54,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
             "input_duration_seconds": 2.67,
-            "output_duration_seconds": 2.141,
+            "output_duration_seconds": 2.011,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:55:42+00:00",
+      "generated_at": "2026-12-02T22:23:12+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-04-02.mp3": {
-      "fingerprint": "1a9a45899a3c19a2ed31043b760df3736df493a21de714a2b8ab4af97086522b",
+      "fingerprint": "27f0b1dc3354d8afca69d79d3d9c59ef7070e9203d06151d6dca88c3fbecb7b5",
       "output": "audio/praktis/pekerjaan-kantor-phrase-04-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.844,
+          "duration_seconds": 1.916,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "会議室はどこですか。",
           "take": 1,
           "tts_text": "会議室はどこですか。",
-          "synthesis_duration_seconds": 1.39,
+          "synthesis_duration_seconds": 1.44,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.19,
-            "output_duration_seconds": 1.844,
+            "input_duration_seconds": 2.51,
+            "output_duration_seconds": 1.916,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:55:48+00:00",
+      "generated_at": "2026-12-02T22:23:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-04-03.mp3": {
-      "fingerprint": "b2879575744002bdb56bfd43a758a4650f09335d093c9142add6baaf3306c988",
+      "fingerprint": "0b6d6c0dea52d0498e044a4d1659519418082f8e1f4e6e36a01f34e428ef2aad",
       "output": "audio/praktis/pekerjaan-kantor-phrase-04-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.425,
+          "duration_seconds": 3.19,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "明日、休暇を取ってもよろしいでしょうか。",
           "take": 1,
           "tts_text": "明日、休暇を取ってもよろしいでしょうか。",
-          "synthesis_duration_seconds": 3.06,
+          "synthesis_duration_seconds": 2.7,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.19,
-            "output_duration_seconds": 3.425,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 3.19,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:56:00+00:00",
+      "generated_at": "2026-12-02T22:23:29+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-04-04.mp3": {
-      "fingerprint": "605519983cad39df0779ed45fc98dde5c0c3b4311890f69dad758ea747b92164",
+      "fingerprint": "c3d482a76f718c4b7cfdd0bad7d1851ff529a4c32c72f9ff8c52d225e98dd9e2",
       "output": "audio/praktis/pekerjaan-kantor-phrase-04-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 3.147,
+          "duration_seconds": 3.295,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "電車が遅れているため、少し遅れます。",
           "take": 1,
           "tts_text": "電車が遅れているため、少し遅れます。",
-          "synthesis_duration_seconds": 2.69,
+          "synthesis_duration_seconds": 2.81,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.55,
-            "output_duration_seconds": 3.147,
+            "input_duration_seconds": 4.35,
+            "output_duration_seconds": 3.295,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:56:10+00:00",
+      "generated_at": "2026-12-02T22:23:41+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-04-05.mp3": {
-      "fingerprint": "012e70fc707d65da403baba55547f4ae9f0b2ab59c7d0d14e873324626a5786c",
+      "fingerprint": "6033a883e88a20374b1d32ca139ba5390043a998b7bf452da4fc5bad08f9f914",
       "output": "audio/praktis/pekerjaan-kantor-phrase-04-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 4.28,
+          "duration_seconds": 4.155,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "体調が悪いため、本日はお休みをいただけますか。",
           "take": 1,
           "tts_text": "体調が悪いため、本日はお休みをいただけますか。",
-          "synthesis_duration_seconds": 3.94,
+          "synthesis_duration_seconds": 3.83,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 4.75,
-            "output_duration_seconds": 4.28,
+            "input_duration_seconds": 5.47,
+            "output_duration_seconds": 4.155,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:56:23+00:00",
+      "generated_at": "2026-12-02T22:23:56+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/pekerjaan-kantor-phrase-04-06.mp3": {
-      "fingerprint": "dc263deffae10ed91ea9dc6155684639d3e9da6b5f5ae7755204bc55cd8474de",
+      "fingerprint": "f923a1bff9dcf5254bd0e09460cdb043bd022b160a0b40745fdfd37799c8c836",
       "output": "audio/praktis/pekerjaan-kantor-phrase-04-06.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.527,
+          "duration_seconds": 2.803,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "お先に失礼してもよろしいでしょうか。",
           "take": 1,
           "tts_text": "お先に失礼してもよろしいでしょうか。",
-          "synthesis_duration_seconds": 2.07,
+          "synthesis_duration_seconds": 2.31,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.07,
-            "output_duration_seconds": 2.527,
+            "input_duration_seconds": 3.87,
+            "output_duration_seconds": 2.803,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T13:56:32+00:00",
+      "generated_at": "2026-12-02T22:24:07+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-01-01.mp3": {
