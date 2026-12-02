@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:25:56+00:00",
+  "updated_at": "2026-12-02T23:26:35+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -27181,39 +27181,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/かいだん.mp3": {
-      "fingerprint": "4129876390af4b432f86a0e4d7aa1a81eb2d1f84afbb77c79441b3f8b14777fd",
+      "fingerprint": "9d5da16ed5df04fa0db24251748e0d9e43aa0d7bf9b504112cdbed918266bf68",
       "output": "audio/vocab/かいだん.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.777,
+          "duration_seconds": 0.679,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "かいだん",
-          "take": 2,
+          "take": 1,
           "tts_text": "かいだん。",
-          "synthesis_duration_seconds": 0.6,
+          "synthesis_duration_seconds": 0.5,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.84,
-            "output_duration_seconds": 0.777,
+            "input_duration_seconds": 0.74,
+            "output_duration_seconds": 0.679,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T16:44:26+00:00",
+      "generated_at": "2026-12-02T23:26:35+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/かいます.mp3": {
