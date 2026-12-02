@@ -1,30 +1,9 @@
 {
-  "started_at": "2026-12-02T18:42:44+00:00",
-  "finished_at": "2026-12-02T19:04:18+00:00",
+  "started_at": "2026-12-02T19:09:59+00:00",
+  "finished_at": "2026-12-02T19:13:07+00:00",
   "interrupted": false,
-  "requested_items": 21,
-  "completed_items": 17,
-  "failed_items": 4,
-  "failures": [
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set1-q18.mp3",
-      "output": "audio/jlpt-rebuild/n5/set1-q18.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set1-q20.mp3",
-      "output": "audio/jlpt-rebuild/n5/set1-q20.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set2-q18.mp3",
-      "output": "audio/jlpt-rebuild/n5/set2-q18.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "jlpt-listening:audio/jlpt-rebuild/n5/set2-q19.mp3",
-      "output": "audio/jlpt-rebuild/n5/set2-q19.mp3",
-      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
-    }
-  ]
+  "requested_items": 4,
+  "completed_items": 4,
+  "failed_items": 0,
+  "failures": []
 }

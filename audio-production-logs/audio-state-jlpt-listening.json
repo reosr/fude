@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:11:55+00:00",
+  "updated_at": "2026-12-02T19:13:07+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "5790d9475a4ed5269e5ccd53af522a7afbaadb6a907b7ab7a0a3303fdf23fc32",
@@ -16496,16 +16496,14 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q19.mp3": {
-      "fingerprint": "c0d2877b86929067617092c424d8c60b36e5f5e6c50954c5ef3b66ee581d01c9",
+      "fingerprint": "dc03fe8eb7b42a4681dfdb36ffa7c304a1c50088eec45611cdbf7732a2f03203",
       "output": "audio/jlpt-rebuild/n5/set2-q19.mp3",
       "voice_by_role": {
         "narrator": "fude_default_female",
-        "adult_female": "adult_female_b",
-        "adult_male": "child_male_b"
+        "adult_female": "adult_female_b"
       },
       "voice_ids": [
         "adult_female_b",
-        "child_male_b",
         "fude_default_female"
       ],
       "segments": [
@@ -16560,73 +16558,23 @@
           "voice_role": "narrator"
         },
         {
-          "duration_seconds": 1.97,
+          "duration_seconds": 5.59,
           "sample_rate": 24000,
           "voice_id": "adult_female_b",
           "http_status": 200,
-          "input_text": "一番、あそこです。",
+          "input_text": "一番、あそこです。二番、三時です。三番、二つです。",
           "take": 1,
-          "tts_text": "一番、あそこです。",
+          "tts_text": "一番、あそこです。二番、三時です。三番、二つです。",
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "一番あそこです",
-          "synthesis_duration_seconds": 1.61,
+          "verify_heard_text": "1番あそこです 2番サンジです 3番2つです",
+          "synthesis_duration_seconds": 5.23,
           "audio_processing": {
             "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 1.97,
-            "output_duration_seconds": 1.97,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_female"
-        },
-        {
-          "duration_seconds": 1.7,
-          "sample_rate": 24000,
-          "voice_id": "child_male_b",
-          "http_status": 200,
-          "input_text": "二番、三時です。",
-          "take": 1,
-          "tts_text": "二番、三時です。",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "2番 サンジです",
-          "synthesis_duration_seconds": 1.36,
-          "audio_processing": {
-            "role": "adult_male",
-            "speed": 1.0,
-            "input_duration_seconds": 1.7,
-            "output_duration_seconds": 1.7,
-            "filters": [
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_male"
-        },
-        {
-          "duration_seconds": 1.53,
-          "sample_rate": 24000,
-          "voice_id": "adult_female_b",
-          "http_status": 200,
-          "input_text": "三番、二つです。",
-          "take": 1,
-          "tts_text": "三番、二つです。",
-          "edge_padding_seconds": 0.18,
-          "verify_similarity": 1.0,
-          "verify_tail_ok": true,
-          "verify_heard_text": "3番2つです",
-          "synthesis_duration_seconds": 1.17,
-          "audio_processing": {
-            "role": "adult_female",
-            "speed": 1.0,
-            "input_duration_seconds": 1.53,
-            "output_duration_seconds": 1.53,
+            "input_duration_seconds": 5.59,
+            "output_duration_seconds": 5.59,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
@@ -16635,7 +16583,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-02T03:09:25+00:00",
+      "generated_at": "2026-12-02T19:13:07+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set2-q04.mp3": {
