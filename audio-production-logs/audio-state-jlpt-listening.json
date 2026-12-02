@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:51:32+00:00",
+  "updated_at": "2026-12-02T18:53:06+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "5790d9475a4ed5269e5ccd53af522a7afbaadb6a907b7ab7a0a3303fdf23fc32",
@@ -12842,15 +12842,13 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q22.mp3": {
-      "fingerprint": "e3f59f91bbbaac98110b2549a65c28f6c5625e08fe404cf169c8de9174046c9a",
+      "fingerprint": "e47696fe05cb554aec635c23698eb9b17b13515f7471c333382a6f519a0d5a66",
       "output": "audio/jlpt-rebuild/n5/set1-q22.mp3",
       "voice_by_role": {
         "narrator": "fude_default_female",
-        "adult_female": "teen_female_c",
-        "adult_male": "adult_male_c"
+        "adult_female": "teen_female_c"
       },
       "voice_ids": [
-        "adult_male_c",
         "fude_default_female",
         "teen_female_c"
       ],
@@ -12906,9 +12904,9 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 2.15,
+          "duration_seconds": 2.6,
           "sample_rate": 24000,
-          "voice_id": "adult_male_c",
+          "voice_id": "teen_female_c",
           "http_status": 200,
           "input_text": "二番。三時に会います",
           "take": 1,
@@ -12917,18 +12915,18 @@
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
           "verify_heard_text": "2番 3時に会います",
-          "synthesis_duration_seconds": 1.79,
+          "synthesis_duration_seconds": 2.24,
           "audio_processing": {
-            "role": "adult_male",
+            "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 2.15,
-            "output_duration_seconds": 2.15,
+            "input_duration_seconds": 2.6,
+            "output_duration_seconds": 2.6,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_male"
+          "voice_role": "adult_female"
         },
         {
           "duration_seconds": 2.55,
@@ -12956,19 +12954,17 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-02T02:06:49+00:00",
+      "generated_at": "2026-12-02T18:52:17+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q23.mp3": {
-      "fingerprint": "1e38a2e3d07e3ec459179446755b8a7c9d164af9836c6878b1a72e004e146f84",
+      "fingerprint": "ed7ebf0e1f367caf5d98ae2b9a493b83835d1f277573954f54361e33cd2c6923",
       "output": "audio/jlpt-rebuild/n5/set1-q23.mp3",
       "voice_by_role": {
         "narrator": "fude_default_female",
-        "adult_female": "teen_female_a",
-        "adult_male": "adult_male_b"
+        "adult_female": "teen_female_a"
       },
       "voice_ids": [
-        "adult_male_b",
         "fude_default_female",
         "teen_female_a"
       ],
@@ -13024,9 +13020,9 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 2.91,
+          "duration_seconds": 3.82,
           "sample_rate": 24000,
-          "voice_id": "adult_male_b",
+          "voice_id": "teen_female_a",
           "http_status": 200,
           "input_text": "二番。すみません、今は寒いですから。",
           "take": 1,
@@ -13034,19 +13030,19 @@
           "edge_padding_seconds": 0.18,
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
-          "verify_heard_text": "2番、すみません。今は寒いですから",
-          "synthesis_duration_seconds": 2.68,
+          "verify_heard_text": "2番 すみません 今は寒いですから",
+          "synthesis_duration_seconds": 3.46,
           "audio_processing": {
-            "role": "adult_male",
+            "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 2.91,
-            "output_duration_seconds": 2.91,
+            "input_duration_seconds": 3.82,
+            "output_duration_seconds": 3.82,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_male"
+          "voice_role": "adult_female"
         },
         {
           "duration_seconds": 3.01,
@@ -13074,7 +13070,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-02T02:07:32+00:00",
+      "generated_at": "2026-12-02T18:53:06+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q24.mp3": {
