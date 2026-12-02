@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:33:46+00:00",
+  "updated_at": "2026-12-02T23:34:53+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -28405,111 +28405,111 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/かります.mp3": {
-      "fingerprint": "d386aeec3a57ad8fb89020a7190cd29517fcfe2dedcde42f0aa4b6b4d84cce9f",
+      "fingerprint": "6857793a41e86c7e73825978f15886ea064aaf34bc58f41284651d08fc49df99",
       "output": "audio/vocab/かります.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.676,
+          "duration_seconds": 0.728,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "かります",
           "take": 1,
           "tts_text": "かります。",
-          "synthesis_duration_seconds": 0.51,
+          "synthesis_duration_seconds": 0.58,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.74,
-            "output_duration_seconds": 0.676,
+            "input_duration_seconds": 0.79,
+            "output_duration_seconds": 0.728,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T17:02:12+00:00",
+      "generated_at": "2026-12-02T23:34:09+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/かるい.mp3": {
-      "fingerprint": "e0a696f7eaab8917f7d0c8814cb520d1ea2ed07beed57720f6a665021ebe4953",
+      "fingerprint": "fbc503dcbdbe5bedc59fd6a8092b9b92a1265d111f74701468ad1ce1dab50f26",
       "output": "audio/vocab/かるい.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.681,
+          "duration_seconds": 0.617,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "かるい",
           "take": 1,
           "tts_text": "かるい。",
-          "synthesis_duration_seconds": 0.54,
+          "synthesis_duration_seconds": 0.43,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.7,
-            "output_duration_seconds": 0.681,
+            "input_duration_seconds": 0.68,
+            "output_duration_seconds": 0.617,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T17:04:16+00:00",
+      "generated_at": "2026-12-02T23:34:29+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/かわります.mp3": {
-      "fingerprint": "241b06adedc9c65f396eee5dd39702cd1525e3ac4a400b660e83d3d231e8c6ca",
+      "fingerprint": "e444f4b7c84c8709caeb81de9c508c5698a868bcb57de2739fc333c7a5a74b25",
       "output": "audio/vocab/かわります.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.812,
+          "duration_seconds": 0.864,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "かわります",
           "take": 1,
           "tts_text": "かわります。",
-          "synthesis_duration_seconds": 0.65,
+          "synthesis_duration_seconds": 0.69,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.83,
-            "output_duration_seconds": 0.812,
+            "input_duration_seconds": 0.88,
+            "output_duration_seconds": 0.864,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T17:04:19+00:00",
+      "generated_at": "2026-12-02T23:34:53+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/かんがえます.mp3": {
