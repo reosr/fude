@@ -4729,10 +4729,10 @@
                 }
               ],
               "options": [
-                "<ruby>二〇一号室<rt>にまるいちごうしつ</rt></ruby>",
-                "<ruby>三〇一号室<rt>さんまるいちごうしつ</rt></ruby>",
-                "<ruby>三〇二号室<rt>さんまるにごうしつ</rt></ruby>",
-                "<ruby>四〇二号室<rt>よんまるにごうしつ</rt></ruby>"
+                "201号室",
+                "301号室",
+                "302号室",
+                "402号室"
               ],
               "answer": 2,
               "explanation": "Wanita menyebutkan lantai tiga dan nomor kamar 302.",
