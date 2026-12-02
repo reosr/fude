@@ -41,7 +41,7 @@ export default function FudeAudioPlayer({
     const audio = audioRef.current;
     if (!audio) return;
 
-    audio.playbackRate = examMode ? 1 : speed;
+    audio.playbackRate = speed;
     audio.preservesPitch = true;
   }, [speed, examMode]);
 
@@ -87,7 +87,7 @@ export default function FudeAudioPlayer({
         onLoadedMetadata={(event) => {
           const audio = event.currentTarget;
           const nextDuration = Number.isFinite(audio.duration) ? audio.duration : 0;
-          audio.playbackRate = examMode ? 1 : speed;
+          audio.playbackRate = speed;
           audio.preservesPitch = true;
           setDuration(nextDuration);
           setIsReady(true);
@@ -113,72 +113,59 @@ export default function FudeAudioPlayer({
         }}
       />
 
-      {examMode ? (
-        <div className="flex w-full items-center">
+      <div className="w-full max-w-xl rounded-2xl border border-[#B8860B]/25 bg-gradient-to-br from-[#211F1B] to-[#171615] p-4 shadow-lg shadow-black/20">
+        <div className="flex items-center gap-3">
           <button
             type="button"
             onClick={() => void handleTogglePlayback()}
             disabled={!isReady || playbackLocked}
             aria-label={isPlaying ? "Audio sedang diputar" : playbackLocked ? "Audio sudah diputar" : "Putar audio"}
             title={isPlaying ? "Audio sedang diputar" : playbackLocked ? "Audio sudah diputar" : "Putar audio"}
-            className="inline-flex min-h-9 items-center justify-center gap-1.5 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D] transition-colors hover:border-[#B8860B]/60 hover:bg-[#B8860B]/20 disabled:cursor-not-allowed disabled:opacity-50"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#C93438] text-white shadow-md shadow-[#C93438]/25 transition-all hover:bg-[#B02A2E] active:scale-95 disabled:cursor-wait disabled:opacity-50"
           >
             {isPlaying
-              ? <Pause size={13} fill="currentColor" />
-              : <Volume2 size={13} />}
-            <span>
-              {isPlaying ? "Sedang diputar" : playbackLocked ? "Sudah diputar" : "Putar audio"}
-            </span>
+              ? <Pause size={18} fill="currentColor" />
+              : <Play size={18} fill="currentColor" className="translate-x-px" />}
           </button>
-        </div>
-      ) : (
-        <div className="w-full max-w-xl rounded-2xl border border-[#B8860B]/25 bg-gradient-to-br from-[#211F1B] to-[#171615] p-4 shadow-lg shadow-black/20">
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={() => void handleTogglePlayback()}
-              disabled={!isReady || playbackLocked}
-              aria-label={isPlaying ? "Jeda audio" : "Putar audio"}
-              title={isPlaying ? "Jeda audio" : "Putar audio"}
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#C93438] text-white shadow-md shadow-[#C93438]/25 transition-all hover:bg-[#B02A2E] active:scale-95 disabled:cursor-wait disabled:opacity-50"
-            >
-              {isPlaying
-                ? <Pause size={18} fill="currentColor" />
-                : <Play size={18} fill="currentColor" className="translate-x-px" />}
-            </button>
 
-            <div className="min-w-0 flex-1">
-              <div className="mb-2 flex items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-wide text-[#D9B66D]">
-                  <Volume2 size={13} />
-                  Audio
-                </span>
+          <div className="min-w-0 flex-1">
+            <div className="mb-2 flex items-center justify-between gap-3">
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-wide text-[#D9B66D]">
+                <Volume2 size={13} />
+                Audio soal
+              </span>
+              <div className="flex items-center gap-2">
+                {examMode && (
+                  <span className="text-[10px] font-semibold text-[#8F8980]">
+                    {playbackLocked ? "Sudah diputar" : "Satu kali putar"}
+                  </span>
+                )}
                 <AudioSpeedControl variant="compact" />
               </div>
+            </div>
 
-              <input
-                type="range"
-                min={0}
-                max={duration || 0}
-                step={0.01}
-                value={Math.min(currentTime, duration || 0)}
-                onChange={(event) => handleSeek(Number(event.target.value))}
-                disabled={!isReady || duration <= 0}
-                aria-label="Posisi audio"
-                className="h-1.5 w-full cursor-pointer appearance-none rounded-full accent-[#D9AD42] disabled:cursor-wait"
-                style={{
-                  background: `linear-gradient(to right, #C93438 0%, #C93438 ${progressPercent}%, #484139 ${progressPercent}%, #484139 100%)`,
-                }}
-              />
+            <input
+              type="range"
+              min={0}
+              max={duration || 0}
+              step={0.01}
+              value={Math.min(currentTime, duration || 0)}
+              onChange={(event) => handleSeek(Number(event.target.value))}
+              disabled={!isReady || duration <= 0 || examMode}
+              aria-label="Posisi audio"
+              className="h-1.5 w-full cursor-pointer appearance-none rounded-full accent-[#D9AD42] disabled:cursor-not-allowed"
+              style={{
+                background: `linear-gradient(to right, #C93438 0%, #C93438 ${progressPercent}%, #484139 ${progressPercent}%, #484139 100%)`,
+              }}
+            />
 
-              <div className="mt-1 flex items-center justify-between text-[10px] tabular-nums text-[#8F8980]">
-                <span>{formatTime(currentTime)}</span>
-                <span>{isReady ? formatTime(duration) : "Memuat audio..."}</span>
-              </div>
+            <div className="mt-1 flex items-center justify-between text-[10px] tabular-nums text-[#8F8980]">
+              <span>{formatTime(currentTime)}</span>
+              <span>{isReady ? formatTime(duration) : "Memuat audio..."}</span>
             </div>
           </div>
         </div>
-      )}
+      </div>
     </>
   );
 }

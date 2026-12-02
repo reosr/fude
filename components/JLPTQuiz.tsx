@@ -1676,10 +1676,7 @@ export default function JLPTQuiz({
             )}
 
             {currentQ.audioUrl && (
-              <div className={isListeningAudioExamItem
-                ? "mb-6 flex w-full justify-center"
-                : "bg-[#121110] border border-[#33312E] p-6 rounded-xl mb-6 flex flex-col items-center justify-center gap-4 shadow-inner"
-              }>
+              <div className="mb-6 flex w-full justify-center">
                 {audioUnavailable ? (
                   <>
                     <AlertTriangle size={32} className="text-amber-400" />
