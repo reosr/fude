@@ -1394,7 +1394,7 @@ export default function JLPTQuiz({
   );
   // listeningPart tetap mengatur layout/jenis tampilan soal, bukan kunci pemutaran.
   const isListeningExamItem = Boolean(
-    isListeningAudioExamItem && currentQ?.listeningPart
+    isTimedExam && activeSection === "listening" && currentQ?.listeningPart
   );
   const isListeningAudioReady = Boolean(
     !isListeningAudioExamItem ||
