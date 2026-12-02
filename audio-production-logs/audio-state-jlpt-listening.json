@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:53:06+00:00",
+  "updated_at": "2026-12-02T18:53:49+00:00",
   "items": {
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q01.mp3": {
       "fingerprint": "5790d9475a4ed5269e5ccd53af522a7afbaadb6a907b7ab7a0a3303fdf23fc32",
@@ -13074,15 +13074,13 @@
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q24.mp3": {
-      "fingerprint": "959bd36e2d27197bdcc62a45a379f3d2c59dba351833d08fcbfbdb8a33699e93",
+      "fingerprint": "903c60e576e30e9efe4c4df2254ba8583c87c51a6af51139936c2cfdc712286b",
       "output": "audio/jlpt-rebuild/n5/set1-q24.mp3",
       "voice_by_role": {
         "narrator": "fude_default_female",
-        "adult_female": "elderly_female_c",
-        "adult_male": "child_male_c"
+        "adult_female": "elderly_female_c"
       },
       "voice_ids": [
-        "child_male_c",
         "elderly_female_c",
         "fude_default_female"
       ],
@@ -13138,9 +13136,9 @@
           "voice_role": "adult_female"
         },
         {
-          "duration_seconds": 2.5,
+          "duration_seconds": 2.99,
           "sample_rate": 24000,
-          "voice_id": "child_male_c",
+          "voice_id": "elderly_female_c",
           "http_status": 200,
           "input_text": "二番。友達と公園へ行きます。",
           "take": 1,
@@ -13149,18 +13147,18 @@
           "verify_similarity": 1.0,
           "verify_tail_ok": true,
           "verify_heard_text": "2番 友達と公園へ行きます",
-          "synthesis_duration_seconds": 2.14,
+          "synthesis_duration_seconds": 2.63,
           "audio_processing": {
-            "role": "adult_male",
+            "role": "adult_female",
             "speed": 1.0,
-            "input_duration_seconds": 2.5,
-            "output_duration_seconds": 2.5,
+            "input_duration_seconds": 2.99,
+            "output_duration_seconds": 2.99,
             "filters": [
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_male"
+          "voice_role": "adult_female"
         },
         {
           "duration_seconds": 2.84,
@@ -13188,7 +13186,7 @@
           "voice_role": "adult_female"
         }
       ],
-      "generated_at": "2026-12-02T02:08:13+00:00",
+      "generated_at": "2026-12-02T18:53:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     },
     "jlpt-listening:audio/jlpt-rebuild/n5/set1-q19.mp3": {
