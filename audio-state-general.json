@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T22:24:41+00:00",
+  "updated_at": "2026-12-02T22:26:04+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -9795,255 +9795,255 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-01-03.mp3": {
-      "fingerprint": "0826544d9d13466ef9dcb78f611f12fc41f852335aa401ab8bed0c86f47203d7",
+      "fingerprint": "304f0b025e1c0a0992f28e0124394aad497f392d3f6e9604183aa575592a74e3",
       "output": "audio/praktis/restoran-makanan-phrase-01-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.731,
+          "duration_seconds": 0.825,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "二人です。",
-          "take": 2,
+          "take": 1,
           "tts_text": "二人です。",
-          "synthesis_duration_seconds": 0.56,
+          "synthesis_duration_seconds": 0.65,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.78,
-            "output_duration_seconds": 0.731,
+            "input_duration_seconds": 0.84,
+            "output_duration_seconds": 0.825,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:01:07+00:00",
+      "generated_at": "2026-12-02T22:25:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-01-04.mp3": {
-      "fingerprint": "85fb0f461a1d593a5cae20d66e2dc267a997c6f872ecffa052fa7defaf4fa323",
+      "fingerprint": "600a368256d66e61d2dceae12bf77884fac0ef6d804140d25d9152da839cacb3",
       "output": "audio/praktis/restoran-makanan-phrase-01-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.39,
+          "duration_seconds": 1.326,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "何名様ですか。",
           "take": 1,
           "tts_text": "何名様ですか。",
-          "synthesis_duration_seconds": 1.2,
+          "synthesis_duration_seconds": 1.11,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 1.43,
-            "output_duration_seconds": 1.39,
+            "input_duration_seconds": 1.37,
+            "output_duration_seconds": 1.326,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:01:13+00:00",
+      "generated_at": "2026-12-02T22:25:30+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-01-05.mp3": {
-      "fingerprint": "cee0dbc4b91784c8d24141c3f611205507bd317f7436aca0ede345f533dcefab",
+      "fingerprint": "5d1c67fb7b5850048f7566172330288de07b7ab20f42569a4b5329e29cf08207",
       "output": "audio/praktis/restoran-makanan-phrase-01-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.19,
+          "duration_seconds": 1.082,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "こちらへどうぞ。",
           "take": 1,
           "tts_text": "こちらへどうぞ。",
-          "synthesis_duration_seconds": 0.99,
+          "synthesis_duration_seconds": 0.88,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 1.25,
-            "output_duration_seconds": 1.19,
+            "input_duration_seconds": 1.14,
+            "output_duration_seconds": 1.082,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:01:18+00:00",
+      "generated_at": "2026-12-02T22:25:37+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-02-01.mp3": {
-      "fingerprint": "1e4097d9adbbc03b203a75a5e8c06a78c0222539d36f533fb5910705832ef080",
+      "fingerprint": "3f4c48ab430ed33328e243a9bbc6564038cc92591ab781953900a5eefe5c797c",
       "output": "audio/praktis/restoran-makanan-phrase-02-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.887,
+          "duration_seconds": 1.843,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "メニューをお願いします。",
           "take": 1,
           "tts_text": "メニューをお願いします。",
-          "synthesis_duration_seconds": 1.42,
+          "synthesis_duration_seconds": 1.46,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.67,
-            "output_duration_seconds": 1.887,
+            "input_duration_seconds": 2.27,
+            "output_duration_seconds": 1.843,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:01:25+00:00",
+      "generated_at": "2026-12-02T22:25:43+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-02-02.mp3": {
-      "fingerprint": "686b6dd2f86673ecdbdef48b59e4eb22501b4aeba7bd68a21eb459f1bce89839",
+      "fingerprint": "1ba485587c63b6cd7d2ec2796f28688f4850ba78a297e404acbecb439ce1def7",
       "output": "audio/praktis/restoran-makanan-phrase-02-02.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.856,
+          "duration_seconds": 1.863,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "おすすめは何ですか。",
           "take": 1,
           "tts_text": "おすすめは何ですか。",
-          "synthesis_duration_seconds": 1.39,
+          "synthesis_duration_seconds": 1.4,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 3.07,
-            "output_duration_seconds": 1.856,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 1.863,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:01:33+00:00",
+      "generated_at": "2026-12-02T22:25:49+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-02-03.mp3": {
-      "fingerprint": "f625c4cbbe897e557a17d4a14e8ac28ecdaac1c388add5dbc9f0e7d12c1b43de",
+      "fingerprint": "4288c558f1b883b8966e4375f5c44eec83a04b8bc3665aec05f48ce80436bfd6",
       "output": "audio/praktis/restoran-makanan-phrase-02-03.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.882,
+          "duration_seconds": 1.579,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "どれが人気ですか。",
           "take": 1,
           "tts_text": "どれが人気ですか。",
-          "synthesis_duration_seconds": 1.41,
+          "synthesis_duration_seconds": 1.1,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
             "input_duration_seconds": 2.75,
-            "output_duration_seconds": 1.882,
+            "output_duration_seconds": 1.579,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:01:41+00:00",
+      "generated_at": "2026-12-02T22:25:56+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-02-04.mp3": {
-      "fingerprint": "5035983bdfa1018f19a0b4984a6e4be25a770d38c44ec1ee3e15acb20c44615b",
+      "fingerprint": "1f2885ea9749325f49ff481c15918ff7407f1a352873219dfa826ebe5662baf0",
       "output": "audio/praktis/restoran-makanan-phrase-02-04.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 2.388,
+          "duration_seconds": 2.515,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "これは何が入っていますか。",
           "take": 1,
           "tts_text": "これは何が入っていますか。",
-          "synthesis_duration_seconds": 1.92,
+          "synthesis_duration_seconds": 2.04,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
             "input_duration_seconds": 3.15,
-            "output_duration_seconds": 2.388,
+            "output_duration_seconds": 2.515,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T14:01:50+00:00",
+      "generated_at": "2026-12-02T22:26:04+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-phrases:audio/praktis/restoran-makanan-phrase-02-05.mp3": {
