@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:45:04+00:00",
+  "updated_at": "2026-12-02T21:46:05+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -3315,76 +3315,75 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-05.mp3": {
-      "fingerprint": "642e2e8f8d079cf11e4355d5932b96375d537bc992402862941f3fed77ccfe54",
+      "fingerprint": "03bf6456ab096f2bc559c275d484c5aff9274dbacd0c61b0f2c2937fb654ca90",
       "output": "audio/praktis/restoran-makanan-dialogue-03-05.mp3",
       "voice_by_role": {
-        "adult_female": "adult_female_a"
+        "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
       },
       "voice_ids": [
-        "adult_female_a"
+        "adult_female_b"
       ],
       "segments": [
         {
-          "duration_seconds": 2.76,
+          "duration_seconds": 2.573,
           "sample_rate": 24000,
-          "voice_id": "adult_female_a",
+          "voice_id": "adult_female_b",
           "http_status": 200,
           "input_text": "かしこまりました。ありがとうございます。",
           "take": 1,
           "tts_text": "かしこまりました。ありがとうございます。",
-          "synthesis_duration_seconds": 2.29,
+          "synthesis_duration_seconds": 2.12,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "dlg_restoran-makanan_5e97_54e1",
             "speed": 1.0,
-            "input_duration_seconds": 3.07,
-            "output_duration_seconds": 2.76,
+            "input_duration_seconds": 3.47,
+            "output_duration_seconds": 2.573,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "dlg_restoran-makanan_5e97_54e1"
         }
       ],
-      "generated_at": "2026-11-29T13:23:40+00:00",
+      "generated_at": "2026-12-02T21:45:14+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-06.mp3": {
-      "fingerprint": "9f956f21f4944e7b39dfb714800484ff0431332ed33564adee4fd14a30a527d7",
+      "fingerprint": "a115d216a051c8ca8d1ca71f1a7fe386981cd8456a1735eddab6906d603dc405",
       "output": "audio/praktis/restoran-makanan-dialogue-03-06.mp3",
       "voice_by_role": {
-        "teen_male": "teen_male_b"
+        "dlg_restoran-makanan_5ba2": "teen_male_b"
       },
       "voice_ids": [
         "teen_male_b"
       ],
       "segments": [
         {
-          "duration_seconds": 1.29,
+          "duration_seconds": 1.257,
           "sample_rate": 24000,
           "voice_id": "teen_male_b",
           "http_status": 200,
           "input_text": "ごちそうさまでした。",
           "take": 1,
           "tts_text": "ごちそうさまでした。",
-          "synthesis_duration_seconds": 1.0,
+          "synthesis_duration_seconds": 0.8,
           "audio_processing": {
-            "role": "teen_male",
-            "speed": 1.12,
-            "input_duration_seconds": 1.63,
-            "output_duration_seconds": 1.29,
+            "role": "dlg_restoran-makanan_5ba2",
+            "speed": 1.0,
+            "input_duration_seconds": 2.03,
+            "output_duration_seconds": 1.257,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "atempo=1.120",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_male"
+          "voice_role": "dlg_restoran-makanan_5ba2"
         }
       ],
-      "generated_at": "2026-11-29T13:23:44+00:00",
+      "generated_at": "2026-12-02T21:45:20+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-01-01.mp3": {
@@ -4000,183 +3999,183 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-01.mp3": {
-      "fingerprint": "3686b9f34c2baac513f5a697f957ce1e21f09a3a05b126b28359a22e34671a14",
+      "fingerprint": "42772dedbc35010ff126cbe45f093b31bc57b862e55489d5135f745b612abb4b",
       "output": "audio/praktis/sekolah-pendidikan-dialogue-01-01.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
-      },
-      "voice_ids": [
-        "teen_female_c"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 2.708,
-          "sample_rate": 24000,
-          "voice_id": "teen_female_c",
-          "http_status": 200,
-          "input_text": "先生、質問してもいいですか。",
-          "take": 1,
-          "tts_text": "先生、質問してもいいですか。",
-          "synthesis_duration_seconds": 2.23,
-          "audio_processing": {
-            "role": "teen_female",
-            "speed": 1.0,
-            "input_duration_seconds": 2.91,
-            "output_duration_seconds": 2.708,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "teen_female"
-        }
-      ],
-      "generated_at": "2026-11-29T13:26:32+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-02.mp3": {
-      "fingerprint": "34b493fccb1d7c28956ad779fdbbbac7489a1d7404481eb66dce7aea14a9a158",
-      "output": "audio/praktis/sekolah-pendidikan-dialogue-01-02.mp3",
-      "voice_by_role": {
-        "adult_female": "adult_female_c"
-      },
-      "voice_ids": [
-        "adult_female_c"
-      ],
-      "segments": [
-        {
-          "duration_seconds": 0.866,
-          "sample_rate": 24000,
-          "voice_id": "adult_female_c",
-          "http_status": 200,
-          "input_text": "はい、どうぞ。",
-          "take": 1,
-          "tts_text": "はい、どうぞ。",
-          "synthesis_duration_seconds": 0.66,
-          "audio_processing": {
-            "role": "adult_female",
-            "speed": 1.0,
-            "input_duration_seconds": 0.91,
-            "output_duration_seconds": 0.866,
-            "filters": [
-              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
-              "loudnorm=I=-16:TP=-1.5:LRA=11",
-              "aresample=24000"
-            ]
-          },
-          "voice_role": "adult_female"
-        }
-      ],
-      "generated_at": "2026-11-29T13:26:36+00:00",
-      "generator": "scripts/audio/generate_audio_qwen.py"
-    },
-    "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-03.mp3": {
-      "fingerprint": "aa16f2d5fc1f94c31bb583f7ffefab1d1e45c469acc81f7484413eff42eeae46",
-      "output": "audio/praktis/sekolah-pendidikan-dialogue-01-03.mp3",
-      "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "dlg_sekolah-pendidikan_5b66_751f": "teen_female_a"
       },
       "voice_ids": [
         "teen_female_a"
       ],
       "segments": [
         {
-          "duration_seconds": 4.831,
+          "duration_seconds": 2.643,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "先生、質問してもいいですか。",
+          "take": 1,
+          "tts_text": "先生、質問してもいいですか。",
+          "synthesis_duration_seconds": 2.12,
+          "audio_processing": {
+            "role": "dlg_sekolah-pendidikan_5b66_751f",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.643,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_sekolah-pendidikan_5b66_751f"
+        }
+      ],
+      "generated_at": "2026-12-02T21:45:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-02.mp3": {
+      "fingerprint": "6caf46abd2abd20b74323fdcc05104944b426f6af38961eb73ca350e9a428e5c",
+      "output": "audio/praktis/sekolah-pendidikan-dialogue-01-02.mp3",
+      "voice_by_role": {
+        "dlg_sekolah-pendidikan_5148_751f": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 1.209,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "はい、どうぞ。",
+          "take": 1,
+          "tts_text": "はい、どうぞ。",
+          "synthesis_duration_seconds": 1.04,
+          "audio_processing": {
+            "role": "dlg_sekolah-pendidikan_5148_751f",
+            "speed": 1.0,
+            "input_duration_seconds": 1.3,
+            "output_duration_seconds": 1.209,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "dlg_sekolah-pendidikan_5148_751f"
+        }
+      ],
+      "generated_at": "2026-12-02T21:45:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-03.mp3": {
+      "fingerprint": "17497d78df75ff89b166943d15f12bce9951ca76ec9c2b5c5e9b3d3bb87f4b6e",
+      "output": "audio/praktis/sekolah-pendidikan-dialogue-01-03.mp3",
+      "voice_by_role": {
+        "dlg_sekolah-pendidikan_5b66_751f": "teen_female_a"
+      },
+      "voice_ids": [
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 4.873,
           "sample_rate": 24000,
           "voice_id": "teen_female_a",
           "http_status": 200,
           "input_text": "この部分がよくわかりません。もう一度説明していただけますか。",
           "take": 1,
           "tts_text": "この部分がよくわかりません。もう一度説明していただけますか。",
-          "synthesis_duration_seconds": 4.51,
+          "synthesis_duration_seconds": 4.53,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "dlg_sekolah-pendidikan_5b66_751f",
             "speed": 1.0,
-            "input_duration_seconds": 5.63,
-            "output_duration_seconds": 4.831,
+            "input_duration_seconds": 5.79,
+            "output_duration_seconds": 4.873,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "dlg_sekolah-pendidikan_5b66_751f"
         }
       ],
-      "generated_at": "2026-11-29T13:26:52+00:00",
+      "generated_at": "2026-12-02T21:45:51+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-04.mp3": {
-      "fingerprint": "a89e731c066f84e660066bc88a9cd1b1d925ec0ff27589664dd3f009b907d70a",
+      "fingerprint": "4302f5baf952a98e63efb581ac2b511b6b4f8a2a44e4332c24de576d76700454",
       "output": "audio/praktis/sekolah-pendidikan-dialogue-01-04.mp3",
       "voice_by_role": {
-        "adult_female": "adult_female_b"
+        "dlg_sekolah-pendidikan_5148_751f": "adult_female_c"
       },
       "voice_ids": [
-        "adult_female_b"
+        "adult_female_c"
       ],
       "segments": [
         {
-          "duration_seconds": 2.962,
+          "duration_seconds": 2.68,
           "sample_rate": 24000,
-          "voice_id": "adult_female_b",
+          "voice_id": "adult_female_c",
           "http_status": 200,
           "input_text": "もちろんです。ゆっくり説明しますね。",
           "take": 1,
           "tts_text": "もちろんです。ゆっくり説明しますね。",
-          "synthesis_duration_seconds": 2.64,
+          "synthesis_duration_seconds": 2.28,
           "audio_processing": {
-            "role": "adult_female",
+            "role": "dlg_sekolah-pendidikan_5148_751f",
             "speed": 1.0,
-            "input_duration_seconds": 4.19,
-            "output_duration_seconds": 2.962,
+            "input_duration_seconds": 3.15,
+            "output_duration_seconds": 2.68,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "adult_female"
+          "voice_role": "dlg_sekolah-pendidikan_5148_751f"
         }
       ],
-      "generated_at": "2026-11-29T13:27:04+00:00",
+      "generated_at": "2026-12-02T21:46:00+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-05.mp3": {
-      "fingerprint": "c2dce58d6166cf79508bc5405fded5e64f897d48bd9bac256279fc04b3c5825b",
+      "fingerprint": "a420a0efbb089c54130d2fd1eb2c94f458d865ebfa280c693abf316821c227e2",
       "output": "audio/praktis/sekolah-pendidikan-dialogue-01-05.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "dlg_sekolah-pendidikan_5b66_751f": "teen_female_a"
       },
       "voice_ids": [
-        "teen_female_c"
+        "teen_female_a"
       ],
       "segments": [
         {
-          "duration_seconds": 1.345,
+          "duration_seconds": 1.522,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "teen_female_a",
           "http_status": 200,
           "input_text": "ありがとうございます。",
           "take": 1,
           "tts_text": "ありがとうございます。",
-          "synthesis_duration_seconds": 0.98,
+          "synthesis_duration_seconds": 1.07,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "dlg_sekolah-pendidikan_5b66_751f",
             "speed": 1.0,
-            "input_duration_seconds": 1.71,
-            "output_duration_seconds": 1.345,
+            "input_duration_seconds": 2.03,
+            "output_duration_seconds": 1.522,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "dlg_sekolah-pendidikan_5b66_751f"
         }
       ],
-      "generated_at": "2026-11-29T13:27:08+00:00",
+      "generated_at": "2026-12-02T21:46:05+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-02-01.mp3": {
