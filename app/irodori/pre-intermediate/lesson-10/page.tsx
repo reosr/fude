@@ -133,7 +133,7 @@ const content: IrodoriLessonContent = {
     {
       title: "02 · Ungkapan singkat yang diakhiri kata benda",
       pattern: "Keterangan + kata benda（名詞で終わる表現）",
-      example: <>国際交流基金が運営する日本語学習プラットフォーム。<br />初級者向けの基礎的な文法講座。</>, romaji: "Kokusai Kouryuu Kikin ga unei suru Nihongo gakushuu puraattofoomu. / Shokyuusha muke no kisoteki na bunpou kouza.",
+      example: <>国際交流基金が運営する日本語学習プラットフォーム。<br />初級者向けの基礎的な文法講座。</>, romaji: "Kokusai Kouryuu Kikin ga unei suru Nihongo gakushuu purattofoomu. / Shokyuusha muke no kisoteki na bunpou kouza.",
       note: "Pada judul, label, daftar, atau deskripsi singkat, bahasa Jepang sering memakai frasa yang berakhir dengan kata benda tanpa menuliskan predikat seperti です. Bentuk ini cocok untuk judul atau keterangan ringkas. Dalam percakapan lengkap, tambahkan predikat sesuai kebutuhan, misalnya プラットフォームです.",
     },
     {
