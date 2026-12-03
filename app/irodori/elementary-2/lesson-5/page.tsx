@@ -867,38 +867,38 @@ export default function IrodoriElementaryTwoLessonFivePage() {
           {
             title: "01 · Menyatakan kemampuan",
             pattern: "V-可能形 · bentuk potensial",
-            example: <>新鮮な魚が食べられます。<br />湖が見られます。<br />電車で行けます。</>,
+            example: <>新鮮な魚が食べられます。<br />湖が見られます。<br />電車で行けます。</>, romaji: "Shinsen na sakana ga taberaremasu. / Mizuumi ga miraremasu. / Densha de ikemasu.",
             note: "Bentuk potensial menyatakan bahwa seseorang bisa melakukan sesuatu atau sesuatu dapat dilakukan. Contoh: 食べる → 食べられる, 見る → 見られる, 行く → 行ける. Bentuk sopannya adalah 食べられます, 見られます, dan 行けます.",
           },
           {
             title: "02 · Menjelaskan tempat",
             pattern: "～ところ",
-            example: <>遊べるところはありますか。<br />景色がきれいなところに行きたいです。</>,
+            example: <>遊べるところはありますか。<br />景色がきれいなところに行きたいです。</>, romaji: "Asoberu tokoro wa arimasu ka? / Keshiki ga kirei na tokoro ni ikitai desu.",
             note: "ところ berarti tempat. Kata atau kalimat sebelum ところ menjelaskan tempat seperti apa yang dimaksud. Contohnya 遊べるところ berarti tempat untuk bisa bermain, sedangkan 景色がきれいなところ berarti tempat yang pemandangannya indah.",
           },
           {
             title: "03 · Menyampaikan informasi yang didengar",
             pattern: "S (plain-form) って聞きました ／ って言っていました",
-            example: <>京都は古い町だって聞きました。<br />バスが便利だって友だちが言っていました。</>,
+            example: <>京都は古い町だって聞きました。<br />バスが便利だって友だちが言っていました。</>, romaji: "Kyouto wa furui machi datte kikimashita. / Basu ga benri datte tomodachi ga itte imashita.",
             note: "Pola ini digunakan untuk menyampaikan kabar, reputasi, atau informasi yang didengar dari orang lain. って adalah bentuk percakapan dari と yang menandai kutipan. Untuk kata benda dan kata sifat-na, gunakan だって: 古い町だって, 便利だって.",
           },
           {
             title: "04 · Meminta saran",
             pattern: "【kata tanya】V-たらいいですか",
-            example: <>何で行ったらいいですか。<br />どんなところに泊まったらいいですか。</>,
+            example: <>何で行ったらいいですか。<br />どんなところに泊まったらいいですか。</>, romaji: "Nani de ittara ii desu ka? / Donna tokoro ni tomattara ii desu ka?",
             note: "V-たらいいですか digunakan untuk meminta saran tentang cara, tempat, waktu, atau hal yang perlu dilakukan. Bentuk ini dibangun dari bentuk lampau biasa kata kerja ditambah ら, lalu いいですか. Contohnya 行ったら, 泊まったら, dan 調べたら.",
           },
           {
             title: "05 · Memberi saran",
             pattern: "V-た ／ V-ない ほうがいいです",
-            example: <>早く予約したほうがいいですよ。<br />混む時間に行かないほうがいいです。</>,
+            example: <>早く予約したほうがいいですよ。<br />混む時間に行かないほうがいいです。</>, romaji: "Hayaku yoyaku shita hou ga ii desu yo. / Komu jikan ni ikanai hou ga ii desu.",
             note: "V-たほうがいい menyarankan tindakan yang sebaiknya dilakukan. V-ないほうがいい menyarankan agar tindakan tidak dilakukan. Pola ini memberi saran yang lebih tegas dibandingkan V-るといい.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#A8D5B5]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#A8D5B5]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#A8D5B5]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
