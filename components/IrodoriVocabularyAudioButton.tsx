@@ -53,7 +53,7 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
 
   if (!wordText) return null;
 
-  const lessonKey = \`\${courseId}/\${Number(route[2])}\`;
+  const lessonKey = `${courseId}/${Number(route[2])}`;
   const lessonEntries = audioIndex[lessonKey] ?? {};
   const exactKey = kana ? JSON.stringify([wordText, kana]) : "";
   let audioSrc = exactKey ? lessonEntries[exactKey] : undefined;
