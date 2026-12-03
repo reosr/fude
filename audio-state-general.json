@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:48:39+00:00",
+  "updated_at": "2026-12-03T07:49:04+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -48781,39 +48781,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/タクシー.mp3": {
-      "fingerprint": "fecf1fdc3a9a62ff04fba8f5635a4dcaa03d4517f3ac53e9af4e8bfedb85f0b6",
+      "fingerprint": "d50ed7533a13a608d8d7a45a57f42d23fd30804d09b81d23d4ff6cfbbec09ecf",
       "output": "audio/vocab/タクシー.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.705,
+          "duration_seconds": 0.69,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "タクシー",
           "take": 1,
           "tts_text": "タクシー。",
-          "synthesis_duration_seconds": 0.51,
+          "synthesis_duration_seconds": 0.49,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.77,
-            "output_duration_seconds": 0.705,
+            "input_duration_seconds": 0.75,
+            "output_duration_seconds": 0.69,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T10:51:19+00:00",
+      "generated_at": "2026-12-03T07:49:04+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/ダンス.mp3": {
