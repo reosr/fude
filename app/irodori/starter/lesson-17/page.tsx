@@ -577,37 +577,42 @@ export default function IrodoriPemulaLessonSeventeenPage() {
             title: "01 · Kata kerja bentuk lampau positif dan negatif",
             pattern: "V-ます → V-ました ／ V-ません → V-ませんでした",
             example: <><ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました。／ <ruby>勉強<rt>べんきょう</rt></ruby>しませんでした。</>,
+            romaji: "Eiga o mimashita. / Benkyou shimasen deshita.",
             note: "Gunakan ～ました untuk menyatakan kegiatan yang sudah dilakukan. Gunakan ～ませんでした untuk menyatakan kegiatan yang tidak dilakukan pada waktu lampau. Bentuk ini dipakai untuk menceritakan aktivitas akhir pekan atau hari libur.",
           },
           {
             title: "02 · Menegaskan tidak melakukan apa pun atau tidak pergi ke mana pun",
             pattern: "何も + V-ませんでした ／ どこにも + 行きませんでした",
             example: <>週末は、<ruby>何<rt>なに</rt></ruby>もしませんでした。／ どこにも<ruby>行<rt>い</rt></ruby>きませんでした。</>,
+            romaji: "Shuumatsu wa, nani mo shimasen deshita. / Doko ni mo ikimasen deshita.",
             note: "何も berarti tidak melakukan apa pun dan dipakai bersama kata kerja negatif. どこにも berarti tidak ke mana pun dan dalam pola ini dipakai bersama 行きませんでした.",
           },
           {
             title: "03 · Kata sifat bentuk lampau positif",
             pattern: "ナA-です → ナA-でした ／ イA-いです → イA-かったです",
             example: <><ruby>公園<rt>こうえん</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かでした。／ <ruby>映画<rt>えいが</rt></ruby>はおもしろかったです。／ よかったです。</>,
+            romaji: "Kouen wa shizuka deshita. / Eiga wa omoshirokatta desu. / Yokatta desu.",
             note: "kata sifat -na mengubah です menjadi でした. kata sifat -i mengubah akhiran い menjadi かったです. Kata いい adalah bentuk khusus: bentuk lampau positifnya よかったです. Untuk bertanya kesan, gunakan どうでしたか？",
           },
           {
             title: "04 · Kalimat nomina bentuk lampau",
             pattern: "Nです → Nでした",
             example: <><ruby>昨日<rt>きのう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みでした。／ とてもいい<ruby>天気<rt>てんき</rt></ruby>でした。</>,
+            romaji: "Kinou wa yasumi deshita. / Totemo ii tenki deshita.",
             note: "Untuk kalimat yang predikatnya nomina, ubah です menjadi でした saat menceritakan keadaan pada masa lalu.",
           },
           {
             title: "05 · Bentuk negatif lampau untuk nomina dan kata sifat",
             pattern: "N／ナA-じゃなかったです ／ イA-くなかったです",
             example: <><ruby>店<rt>みせ</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みじゃなかったです。／ <ruby>映画<rt>えいが</rt></ruby>はおもしろくなかったです。／ <ruby>公園<rt>こうえん</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かじゃなかったです。</>,
+            romaji: "Mise wa yasumi ja nakatta desu. / Eiga wa omoshiroku nakatta desu. / Kouen wa shizuka ja nakatta desu.",
             note: "Untuk nomina dan na-adjective, gunakan じゃなかったです. Untuk i-adjective, ubah い menjadi くなかったです. Bentuk yang lebih formal じゃありませんでした dan くありませんでした juga ada.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B8860B]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
