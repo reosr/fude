@@ -838,44 +838,44 @@ export default function IrodoriElementaryTwoLessonTwoPage() {
           {
             title: "01 · Menjelaskan ciri seseorang",
             pattern: "N1 は N2 が + kata sifat",
-            example: <>田中さんは、髪が短いです。<br />山田さんは、背が高いです。</>,
+            example: <>田中さんは、髪が短いです。<br />山田さんは、背が高いです。</>, romaji: "Tanaka-san wa, kami ga mijikai desu. / Yamada-san wa, se ga takai desu.",
             note: "N1 menunjukkan orang yang dibicarakan, sedangkan N2 menunjukkan bagian atau ciri yang dijelaskan. Contoh: 髪が長い (rambut panjang), 背が高い (bertubuh tinggi), dan 声が大きい (suara keras).",
           },
           {
             title: "02 · Menjelaskan orang berdasarkan tindakan atau pakaian",
             pattern: "V-ている + 人",
-            example: <>帽子をかぶっている人です。<br />あそこで本を読んでいる人ですよ。</>,
+            example: <>帽子をかぶっている人です。<br />あそこで本を読んでいる人ですよ。</>, romaji: "Boushi o kabutte iru hito desu. / Asoko de hon o yonde iru hito desu yo.",
             note: "Gunakan bentuk biasa ている sebelum 人 untuk menerangkan orang. Bentuk ini dapat menyatakan keadaan yang masih berlangsung, seperti sedang membaca, atau keadaan hasil tindakan, seperti sedang mengenakan topi, pakaian, dan kacamata.",
           },
           {
             title: "03 · Menyampaikan kesan dari penampilan",
             pattern: "い-adj：〜い → 〜そう<br />な-adj：〜な → 〜そう",
-            example: <>忙しい → 忙しそうです。<br />まじめな → まじめそうな人です。<br />元気な → 元気そうですね。</>,
+            example: <>忙しい → 忙しそうです。<br />まじめな → まじめそうな人です。<br />元気な → 元気そうですね。</>, romaji: "Isogashii → isogashisou desu. / Majime na → majimesou na hito desu. / Genki na → genki sou desu ne.",
             note: "〜そう menyampaikan kesan berdasarkan apa yang terlihat. Untuk kata sifat-i, hilangkan い sebelum menambahkan そう. Untuk kata sifat-na, hilangkan な. Bedakan kesan 〜そう ini dengan そうです yang digunakan untuk kabar yang didengar.",
           },
           {
             title: "04 · よ dan ね di akhir kalimat",
             pattern: "S よ ／ S ね",
-            example: <>あそこで本を読んでいる人ですよ。<br />あの人ですね。</>,
+            example: <>あそこで本を読んでいる人ですよ。<br />あの人ですね。</>, romaji: "Asoko de hon o yonde iru hito desu yo. / Ano hito desu ne.",
             note: "よ digunakan untuk memberi tahu informasi yang baru atau belum diketahui lawan bicara. ね dapat digunakan untuk meminta konfirmasi atau menunjukkan kesepahaman.",
           },
           {
             title: "05 · Menghubungkan beberapa alasan",
             pattern: "S し、S し",
-            example: <>演技が上手だし、声もすてきです。<br />明るいし、親切だし、話しやすい人です。</>,
+            example: <>演技が上手だし、声もすてきです。<br />明るいし、親切だし、話しやすい人です。</>, romaji: "Engi ga jouzu da shi, koe mo suteki desu. / Akarui shi, shinsetsu da shi, hanashiyasui hito desu.",
             note: "し menghubungkan alasan atau dasar pendapat. Pola ini cocok saat menyebutkan beberapa hal yang membuat kita menyukai atau menilai seseorang.",
           },
           {
             title: "06 · Menjelaskan awal ketertarikan",
             pattern: "V-て、好きになりました。<br />きっかけは、V-たことです。",
-            example: <>映画を見て、好きになりました。<br />好きになったきっかけは、映画を見たことです。</>,
+            example: <>映画を見て、好きになりました。<br />好きになったきっかけは、映画を見たことです。</>, romaji: "Eiga o mite, suki ni narimashita. / Suki ni natta kikkake wa, eiga o mita koto desu.",
             note: "V-て dapat menghubungkan pengalaman dengan perubahan perasaan. きっかけは〜ことです digunakan untuk menjelaskan pengalaman yang menjadi awal ketertarikan.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#A9C9E8]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#A9C9E8]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#A9C9E8]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
