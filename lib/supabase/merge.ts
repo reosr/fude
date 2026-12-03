@@ -426,8 +426,21 @@ export function mergeFudeData(
       );
 
     if (!canReconcileLegacyLedger) {
+      const localEventTotal = local.xpEvents.reduce(
+        (sum, event) => sum + event.amount,
+        0
+      );
+      const cloudEventTotal = cloudXpEvents.reduce(
+        (sum, event) => sum + event.amount,
+        0
+      );
+
       throw new Error(
-        "Saldo dasar EXP lokal berbeda dengan ledger cloud. Data belum diubah; perlu pemeriksaan manual sebelum sinkronisasi."
+        [
+          "Saldo dasar EXP lokal berbeda dengan ledger cloud. Data belum diubah; perlu pemeriksaan manual sebelum sinkronisasi.",
+          `Lokal: total=${local.totalXp}, basis=${local.xpBase}, event=${local.xpEvents.length} (+${localEventTotal}).`,
+          `Cloud: total=${cloudTotalXp}, basis=${cloudXpBase}, event=${cloudXpEvents.length} (+${cloudEventTotal}).`,
+        ].join(" ")
       );
     }
   }
