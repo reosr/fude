@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:52:02+00:00",
+  "updated_at": "2026-12-03T07:52:44+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -49177,75 +49177,75 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/パン.mp3": {
-      "fingerprint": "fda9e80b7df7e3da26b05ecc26684cc201dd8a34a3ee104c303bb5b1798bd65d",
+      "fingerprint": "6b7b8a7aac70e4c0fb0d9b2a18ee30cdd483a63443a21eb341d705a8a06eb69f",
       "output": "audio/vocab/パン.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.436,
+          "duration_seconds": 0.445,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "パン",
-          "take": 2,
+          "take": 1,
           "tts_text": "パン。",
           "synthesis_duration_seconds": 0.27,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.47,
-            "output_duration_seconds": 0.436,
+            "input_duration_seconds": 0.51,
+            "output_duration_seconds": 0.445,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:13:17+00:00",
+      "generated_at": "2026-12-03T07:52:41+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/ビール.mp3": {
-      "fingerprint": "e8e38a61e9ab8d73153606c75bb64a5b1f02738c16ab48882d063dcc7243bb57",
+      "fingerprint": "51f15fe5e625c2de33fc479de27fffc3bafade404429613c6902393a323b36df",
       "output": "audio/vocab/ビール.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.648,
+          "duration_seconds": 0.631,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ビール",
           "take": 1,
           "tts_text": "ビール。",
-          "synthesis_duration_seconds": 0.49,
+          "synthesis_duration_seconds": 0.45,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.71,
-            "output_duration_seconds": 0.648,
+            "input_duration_seconds": 0.68,
+            "output_duration_seconds": 0.631,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:13:20+00:00",
+      "generated_at": "2026-12-03T07:52:44+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/フォーク.mp3": {
