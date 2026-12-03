@@ -6,6 +6,7 @@ import BottomNav from "@/components/BottomNav";
 import Sidebar from "@/components/Sidebar";
 import DisableRightClick from "@/components/DisableRightClick";
 import FudeSyncManager from "@/components/FudeSyncManager";
+import MobileBackButton from "@/components/MobileBackButton";
 import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 
 // Font untuk tulisan Jepang (kanji/kana)
@@ -46,6 +47,7 @@ export default function RootLayout({
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
       >
         <AudioSpeedProvider>
+          <MobileBackButton />
           <DisableRightClick />
           <FudeSyncManager />
 
