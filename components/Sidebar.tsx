@@ -241,7 +241,7 @@ export default function Sidebar() {
       <aside
         aria-hidden={sidebarCollapsed}
         className={`hidden md:flex md:flex-col md:fixed md:inset-y-0 md:left-0 md:border-r md:border-[#33312E]/50 md:bg-[#1A1918]/80 md:backdrop-blur-xl z-40 overflow-hidden transition-[width] duration-300 ease-in-out ${
-          sidebarCollapsed ? "md:w-0 md:border-r-0" : "md:w-64"
+          sidebarCollapsed ? "md:w-0 md:border-r-0 md:invisible" : "md:w-64 md:visible"
         }`}
       >
         <div className="p-6 border-b border-[#33312E]/50 flex items-center gap-3 min-w-0">
