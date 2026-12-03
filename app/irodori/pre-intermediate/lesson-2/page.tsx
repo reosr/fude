@@ -70,14 +70,17 @@ const content: IrodoriLessonContent = {
     paragraphs: [
       {
         japanese: <>このマンガの主人公は、田舎の町に引っ越してきた高校生です。新しい学校で友達を作りながら、町で起きる小さな問題を解決していきます。</>,
+        romaji: "Kono manga no shujinkou wa, inaka no machi ni hikkoshite kita koukousei desu. Atarashii gakkou de tomodachi o tsukurinagara, machi de okiru chiisana mondai o kaiketsu shite ikimasu.",
         translation: "Tokoh utama manga ini adalah seorang siswa SMA yang pindah ke sebuah kota kecil. Sambil mencari teman di sekolah barunya, ia menyelesaikan berbagai masalah kecil yang terjadi di kota itu.",
       },
       {
         japanese: <>ストーリーに深みがあるし、登場人物の気持ちもよくわかります。絵もきれいで、特に季節の変化を表す場面が印象的でした。</>,
+        romaji: "Sutoorii ni fukami ga aru shi, toujoujinbutsu no kimochi mo yoku wakarimasu. E mo kirei de, toku ni kisetsu no henka o arawasu bamen ga inshouteki deshita.",
         translation: "Ceritanya memiliki kedalaman dan perasaan para tokohnya juga mudah dipahami. Gambarnya indah, terutama adegan yang menggambarkan pergantian musim sangat berkesan.",
       },
       {
         japanese: <>少しゆっくり進むところもありますが、最後まで読むと、主人公の成長に感動します。続きがとても楽しみです。</>,
+        romaji: "Sukoshi yukkuri susumu tokoro mo arimasu ga, saigo made yomu to, shujinkou no seichou ni kandou shimasu. Tsuzuki ga totemo tanoshimi desu.",
         translation: "Ada bagian yang alurnya sedikit lambat, tetapi setelah membacanya sampai akhir, perkembangan tokoh utamanya terasa mengharukan. Saya sangat menantikan kelanjutannya.",
       },
     ],
@@ -172,6 +175,7 @@ const content: IrodoriLessonContent = {
     instruction: "Tulislah ulasan pendek tentang film, drama, manga, game, atau musik yang kamu kenal. Sebutkan jenis karyanya, kesan umum, bagian yang kamu sukai, lalu tambahkan satu pendapat dengan 気がする bila ingin menyampaikannya secara lebih halus.",
     exampleLabel: "CONTOH ORISINAL FUDE",
     exampleJapanese: <>このドラマは、とてもおもしろかったです。主人公の演技がよかったし、音楽もすばらしかったです。最後は少し急だった気がします。</>,
+    romaji: "Kono dorama wa, totemo omoshirokatta desu. Shujinkou no engi ga yokatta shi, ongaku mo subarashikatta desu. Saigo wa sukoshi kyuu datta ki ga shimasu.",
     exampleTranslation: "Drama ini sangat menarik. Akting tokoh utamanya bagus dan musiknya juga luar biasa. Menurut saya, bagian akhirnya terasa sedikit terburu-buru.",
     placeholder: "この映画は、とてもよかったです。...",
   },
