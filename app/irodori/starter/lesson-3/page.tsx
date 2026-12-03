@@ -17,6 +17,7 @@ import IrodoriConversation, {
 } from "@/components/IrodoriConversation";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import {
   completeIrodoriLesson,
   saveIrodoriSelfEvaluation,
@@ -926,6 +927,7 @@ export default function IrodoriPemulaLessonThreePage() {
               >
                 {item.word}
               </JapaneseReading>
+              <IrodoriVocabularyAudioButton word={item.word} reading={item.reading} />
             </article>
           ))}
         </div>

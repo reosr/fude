@@ -15,6 +15,7 @@ import {
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
 import { formatGrammarNotation } from "@/lib/japanese-text";
 import {
@@ -556,6 +557,7 @@ export default function IrodoriElementaryOneLessonOnePage() {
               <p className="font-mincho text-base text-[#F1EBDD]">{jp}</p>
               <p className="mt-1 text-[9px] text-[#A9CDB0]">{reading}</p>
               <p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p>
+              <IrodoriVocabularyAudioButton word={jp} reading={reading} />
             </article>
           ))}
         </div>

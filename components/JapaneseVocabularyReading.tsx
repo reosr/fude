@@ -2,6 +2,7 @@
 
 import type { ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 
 interface Props {
   reading: string;
@@ -69,6 +70,9 @@ export default function JapaneseVocabularyReading({
       >
         {children}
       </JapaneseReading>
+      {children !== undefined && (
+        <IrodoriVocabularyAudioButton word={children} reading={reading} />
+      )}
     </div>
   );
 }

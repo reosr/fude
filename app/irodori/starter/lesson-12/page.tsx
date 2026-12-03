@@ -16,6 +16,7 @@ import {
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import { formatGrammarNotation } from "@/lib/japanese-text";
 import {
   completeIrodoriLesson,
@@ -584,7 +585,7 @@ export default function IrodoriPemulaLessonTwelvePage() {
             ["見に行きます", "みにいきます · mi ni ikimasu", "Pergi untuk menonton"],
             ["食べに行きます", "たべにいきます · tabe ni ikimasu", "Pergi untuk makan"],
             ["楽しみ", "たのしみ · tanoshimi", "Hal yang dinantikan"],
-          ].map(([jp, reading, meaning]) => <article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[10px] text-[#D9B66D]">{reading}</p><p className="mt-1 text-xs text-[#A9A398]">{meaning}</p></article>)}
+          ].map(([jp, reading, meaning]) => <article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[10px] text-[#D9B66D]">{reading}</p><p className="mt-1 text-xs text-[#A9A398]">{meaning}</p><IrodoriVocabularyAudioButton word={jp} reading={reading} /></article>)}
         </div>
       </section>
 

@@ -1,0 +1,67 @@
+"use client";
+
+import { isValidElement } from "react";
+import type { ReactElement, ReactNode } from "react";
+import { usePathname } from "next/navigation";
+import audioIndexData from "@/data/irodori-vocab-audio-index.json";
+import PracticalAudioButton from "@/components/PracticalAudioButton";
+
+type AudioIndex = Record<string, Record<string, string>>;
+const audioIndex = audioIndexData as AudioIndex;
+
+interface Props {
+  word: ReactNode;
+  reading: string;
+}
+
+function getVisibleJapaneseText(node: ReactNode): string {
+  if (node === null || node === undefined || typeof node === "boolean") return "";
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(getVisibleJapaneseText).join("");
+  if (!isValidElement(node)) return "";
+
+  const element = node as ReactElement<{ children?: ReactNode }>;
+  if (element.type === "rt" || element.type === "rp") return "";
+  return getVisibleJapaneseText(element.props.children);
+}
+
+function normalize(value: string): string {
+  return value.normalize("NFKC").replace(/\\s+/g, "");
+}
+
+export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
+  const pathname = usePathname();
+  const route = pathname.match(
+    /^\\/irodori\\/(starter|elementary-1|elementary-2|pre-intermediate)\\/lesson-(\\d+)(?:\\/|$)/
+  );
+
+  if (!route) return null;
+
+  const courseId = route[1] === "elementary-1"
+    ? "elementary1"
+    : route[1] === "elementary-2"
+      ? "elementary2"
+      : route[1];
+
+  const wordText = normalize(getVisibleJapaneseText(word));
+  const readingHead = reading.split(/\\s*[·•]\\s*/)[0]?.trim() ?? "";
+  const kana = /[ぁ-ゖァ-ヺ]/.test(readingHead)
+    ? normalize(readingHead)
+    : /^[ぁ-ゖァ-ヺー]+$/.test(wordText)
+      ? wordText
+      : "";
+
+  if (!wordText || !kana) return null;
+
+  const lessonKey = `${courseId}/${Number(route[2])}`;
+  const entryKey = JSON.stringify([wordText, kana]);
+  const audioSrc = audioIndex[lessonKey]?.[entryKey];
+
+  if (!audioSrc) return null;
+
+  return (
+    <div className="mt-2 flex justify-end">
+      <PracticalAudioButton src={audioSrc} label="Dengar" />
+    </div>
+  );
+}
