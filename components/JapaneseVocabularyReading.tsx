@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import { toRomaji } from "wanakana";
 import JapaneseReading from "@/components/JapaneseReading";
 
 interface Props {
@@ -30,11 +31,15 @@ export default function JapaneseVocabularyReading({
   const firstPart = (parts[0] ?? "").trim();
   const hasKana = /[ぁ-ゖァ-ヺ]/.test(firstPart);
   const kana = hasKana ? firstPart : "";
-  const romaji = parts.length > 1
-    ? parts.slice(1).join(" · ").trim()
-    : hasKana
-      ? ""
-      : firstPart;
+  // Romaji manual di data lama sengaja tidak dipakai lagi.
+  // Bacaan selalu dibuat dari kana agar tidak mewarisi typo yang diketik manual.
+  const generatedRomaji = kana
+    ? kana === "こんにちは"
+      ? "konnichiwa"
+      : kana === "こんばんは"
+        ? "konbanwa"
+        : toRomaji(kana)
+    : "";
   const needsKana = typeof children === "string"
     ? /[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ0-9０-９]/.test(children)
     : Boolean(children);
@@ -42,6 +47,7 @@ export default function JapaneseVocabularyReading({
   const consistentRomajiClassName = [
     ...romajiClassName.split(" ").filter((className) => !className.startsWith("text-[#")),
     "text-[#D9B66D]",
+    "irodori-romaji",
   ].join(" ");
 
   // Pertahankan bentuk lama bagi pemanggil yang hanya meminta baris bacaan.
@@ -49,7 +55,7 @@ export default function JapaneseVocabularyReading({
     return (
       <span className={"block min-w-0 " + wrapperClassName}>
         {kana && <span className={kanaClassName + " block"}>（{kana}）</span>}
-        {romaji && <span className={consistentRomajiClassName + " block"}>{romaji}</span>}
+        {generatedRomaji && <span className={consistentRomajiClassName + " block"}>{generatedRomaji}</span>}
       </span>
     );
   }
@@ -58,7 +64,6 @@ export default function JapaneseVocabularyReading({
     <div className={"min-w-0 " + wrapperClassName}>
       <JapaneseReading
         kana={needsKana ? kana : undefined}
-        romaji={romaji || undefined}
         translation={meaning}
         contentClassName={contentClassName}
         kanaClassName={kanaClassName}

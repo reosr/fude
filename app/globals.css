@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Yuji+Syuku&family=Noto+Serif+JP:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Yuji+Syuku&display=swap');
 @import "tailwindcss";
 
 body {
@@ -225,12 +225,14 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
 }
 
 
-/* Irodori: Japanese text should remain visually larger than Indonesian guidance. */
-.irodori-learning .font-mincho:not(.irodori-mixed-prose):not(h1):not(h2):not(h3) {
-  font-size: max(1.125rem, 1em) !important;
+/* Irodori typography follows Fude's shared Japanese font and text hierarchy. */
+.irodori-learning .font-mincho:not(.irodori-mixed-prose),
+.irodori-learning .irodori-mixed-japanese,
+.irodori-learning rt {
+  font-family: 'Shippori Mincho', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', serif !important;
 }
 
-/* Mixed Indonesian explanations inherit the smaller surrounding prose size. */
+/* Mixed Indonesian explanations keep their original body-text typography. */
 .irodori-learning .irodori-mixed-prose {
   font-family: inherit !important;
   font-size: inherit !important;
@@ -239,25 +241,26 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
   color: inherit !important;
 }
 
-/* Irodori Japanese typography: use a real heavier Mincho font weight, without outlining glyphs. */
-.irodori-learning .font-mincho:not(.irodori-mixed-prose),
-.irodori-learning .irodori-mixed-japanese {
-  font-family: 'Noto Serif JP', 'MS Mincho', 'ＭＳ 明朝', 'MS PMincho', 'Shippori Mincho', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', serif !important;
-  font-weight: 600;
-  font-synthesis: weight;
-}
-
-/* Japanese words and examples embedded in explanations remain more prominent. */
+/* Japanese terms inside Indonesian explanations stay only slightly more prominent. */
 .irodori-learning .irodori-mixed-japanese {
   color: inherit;
-  font-size: 1.4em !important;
-  line-height: 1.8 !important;
+  font-size: 1.08em !important;
+  line-height: 1.7 !important;
   font-weight: 600;
+}
+
+.irodori-learning .irodori-romaji {
+  font-family: var(--font-inter), Inter, system-ui, sans-serif !important;
+  font-size: 0.875rem !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: normal;
+  color: #D9B66D !important;
 }
 
 .irodori-learning rt {
-  font-family: 'Noto Serif JP', 'Shippori Mincho', 'Yu Mincho', serif;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .irodori-learning .irodori-mixed-japanese rt {

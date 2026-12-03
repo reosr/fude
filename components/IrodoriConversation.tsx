@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { toHiragana } from "wanakana";
 import type { ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { extractKanaFromReactNode } from "@/lib/japanese-text";
@@ -19,7 +18,8 @@ export interface IrodoriSpeaker {
 export interface IrodoriUtterance {
   speakerId: string;
   japanese: ReactNode;
-  romaji: string;
+  /** Legacy field: tampilan romaji dibuat otomatis dari teks Jepang dan furigana. */
+  romaji?: string;
   translation: string;
   audioFileName: string;
   audioSrc?: string | null;
@@ -317,8 +317,8 @@ export default function IrodoriConversation({
             (candidate) => candidate.id === utterance.speakerId
           );
           const isActive = activeIndex === index;
-          // Utamakan furigana dan indeks bacaan dari teks Jepang; romaji menjadi cadangan terakhir.
-          const kanaReading = extractKanaFromReactNode(utterance.japanese, true)?.kana || toHiragana(utterance.romaji) || "";
+          // Kana dan romaji harus berasal dari teks Jepang/furigana, bukan transkripsi manual.
+          const kanaReading = extractKanaFromReactNode(utterance.japanese, true)?.kana || "";
 
           return (
             <article
@@ -350,7 +350,6 @@ export default function IrodoriConversation({
                   <JapaneseReading
                     allowIndexFallback
                     kana={kanaReading}
-                    romaji={utterance.romaji}
                     translation={utterance.translation}
                     contentClassName={`mt-1 block font-mincho text-xl leading-[2] text-[#F1EBDD] sm:text-2xl [&_rt]:text-[0.48em] [&_rt]:text-[#D6AD4F] ${
                       isActive ? "text-white" : ""

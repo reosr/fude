@@ -1229,7 +1229,7 @@ export default function JapaneseReading({
         <span className={kanaClassName + " block"}>（{normalizedKana}）</span>
       )}
       {showRomaji && !hasMixedLanguageProse && romanization && (
-        <span className={consistentRomajiClassName + " block"}>{romanization}</span>
+        <span className={consistentRomajiClassName + " block irodori-romaji"}>{romanization}</span>
       )}
       {showTranslation && hasTranslation && (
         <span className={translationClassName + " block"}>{translation}</span>
