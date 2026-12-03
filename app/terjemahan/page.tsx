@@ -549,16 +549,6 @@ export default function Terjemahan() {
     }
   };
 
-  const handleSpeak = () => {
-    if (!result) return;
-    window.speechSynthesis.cancel();
-
-    const utterance = new SpeechSynthesisUtterance(result);
-    utterance.lang = hasJapanese(result) ? "ja-JP" : "id-ID";
-    utterance.rate = speed;
-    window.speechSynthesis.speak(utterance);
-  };
-
   const isJapaneseInput = hasJapanese(input);
 
   useEffect(() => {
