@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:53:18+00:00",
+  "updated_at": "2026-12-03T14:54:16+00:00",
   "items": {
     "irodori-vocab:audio/irodori-vocab/c340c95c2816078b1f406b283e49e8f8.mp3": {
       "fingerprint": "4ac1700c470e830386bf20dc2e39e3e85a139dd60aa50a22ea592d6b766fb310",
@@ -46620,6 +46620,222 @@
         }
       ],
       "generated_at": "2026-12-03T14:53:18+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori-vocab:audio/irodori-vocab/2a5dd9f4bb807293ba01bc85375bebf6.mp3": {
+      "fingerprint": "d0e21d7c52e3c7c6eec561e808811869d81eed68114f4a2218d79d042acdddd3",
+      "output": "audio/irodori-vocab/2a5dd9f4bb807293ba01bc85375bebf6.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.954,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "けっこんする",
+          "take": 1,
+          "tts_text": "けっこんする。",
+          "synthesis_duration_seconds": 0.75,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 1.02,
+            "output_duration_seconds": 0.954,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-03T14:53:44+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori-vocab:audio/irodori-vocab/107176b452f8354f535900b7973992a8.mp3": {
+      "fingerprint": "af76747d95629b31aa1df6e56d2150f73a04971b214cff7a466651c38c1c4ace",
+      "output": "audio/irodori-vocab/107176b452f8354f535900b7973992a8.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.56,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "いえ",
+          "take": 1,
+          "tts_text": "いえ。",
+          "synthesis_duration_seconds": 0.38,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.62,
+            "output_duration_seconds": 0.56,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-03T14:54:01+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori-vocab:audio/irodori-vocab/6503d5e70d4b18800aa6b6a74d72d005.mp3": {
+      "fingerprint": "978c9c53f0139c03ee1f99d657bc09022c1c79af887881aa8a9431758b974b57",
+      "output": "audio/irodori-vocab/6503d5e70d4b18800aa6b6a74d72d005.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.588,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "たてる",
+          "take": 1,
+          "tts_text": "たてる。",
+          "synthesis_duration_seconds": 0.42,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.61,
+            "output_duration_seconds": 0.588,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-03T14:54:05+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori-vocab:audio/irodori-vocab/c55c26bdbedf4c148184d5511df53f25.mp3": {
+      "fingerprint": "d3971709a74cba62f6252cd704d5b25e899ed7778eef1832a786c7ad3179e82c",
+      "output": "audio/irodori-vocab/c55c26bdbedf4c148184d5511df53f25.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.937,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "しんがくする",
+          "take": 1,
+          "tts_text": "しんがくする。",
+          "synthesis_duration_seconds": 0.75,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.97,
+            "output_duration_seconds": 0.937,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-03T14:54:10+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori-vocab:audio/irodori-vocab/fbb57f36ae43537ebb1932dfc45c2ba9.mp3": {
+      "fingerprint": "c7442cf307079f2235c6551aa59821ea14636dc51da101d290e7b48401f40fdb",
+      "output": "audio/irodori-vocab/fbb57f36ae43537ebb1932dfc45c2ba9.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.861,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "りゅうがくする",
+          "take": 1,
+          "tts_text": "りゅうがくする。",
+          "synthesis_duration_seconds": 0.7,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.87,
+            "output_duration_seconds": 0.861,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-03T14:54:13+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori-vocab:audio/irodori-vocab/313be4b15b3cc658525ee2b868e5ec85.mp3": {
+      "fingerprint": "a90750c2ac3016a5812991f004db0fa6987a59aaaca9fbdc6630e2f43710e179",
+      "output": "audio/irodori-vocab/313be4b15b3cc658525ee2b868e5ec85.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.616,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "くらす",
+          "take": 1,
+          "tts_text": "くらす。",
+          "synthesis_duration_seconds": 0.47,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.68,
+            "output_duration_seconds": 0.616,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-03T14:54:16+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
