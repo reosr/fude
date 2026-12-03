@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:41:54+00:00",
+  "updated_at": "2026-12-03T07:43:06+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -47881,39 +47881,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/りんご.mp3": {
-      "fingerprint": "a2f174741855eb0ff82c9c46b41edc91441051bc55dca74c1ca5b900df633bbf",
+      "fingerprint": "cbf2ada2560f745c8ce28089cad66a22cba69be88606e0463949dc2b895bf1f8",
       "output": "audio/vocab/りんご.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.632,
+          "duration_seconds": 0.62,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "りんご",
-          "take": 1,
+          "take": 2,
           "tts_text": "りんご。",
-          "synthesis_duration_seconds": 0.46,
+          "synthesis_duration_seconds": 0.45,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.69,
-            "output_duration_seconds": 0.632,
+            "input_duration_seconds": 0.68,
+            "output_duration_seconds": 0.62,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T10:22:19+00:00",
+      "generated_at": "2026-12-03T07:43:06+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/れんしゅう.mp3": {

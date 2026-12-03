@@ -266,10 +266,12 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
 }
 
 /* Kartu kaca: transparan + blur, biar orb background kelihatan tembus */
-.glass-card {
-  background: rgba(26, 25, 24, 0.55);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(234, 230, 221, 0.08);
-  border-radius: 1rem;
+@layer components {
+  .glass-card {
+    background: rgba(26, 25, 24, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(234, 230, 221, 0.08);
+    border-radius: 1rem;
+  }
 }
