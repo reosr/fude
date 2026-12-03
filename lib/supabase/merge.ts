@@ -396,6 +396,25 @@ export function mergeFudeData(
     cloudTotalXp
   );
   const cloudXpEvents = cloudProgress?.xp_events ?? [];
+  const cloudXpRewardIds = new Set(cloudProgress?.xp_rewards ?? []);
+
+  // Bila semua event lokal sudah memiliki penanda reward di cloud,
+  // berarti nominalnya sudah termasuk dalam saldo dasar cloud.
+  // Ini aman untuk memulihkan perangkat dengan ledger lokal lama tanpa
+  // menambahkan EXP yang sama untuk kedua kalinya.
+  const allLocalXpEventsAlreadyCountedInCloud =
+    local.xpEvents.length > 0 &&
+    local.xpEvents.every((event) => cloudXpRewardIds.has(event.id));
+
+  const canRestoreCloudBaseOverStaleLocalLedger = Boolean(
+    cloudProgress &&
+    hasPendingLocalXpChange &&
+    local.xpBase === 0 &&
+    local.xpEvents.length > 0 &&
+    cloudXpBase === cloudTotalXp &&
+    cloudXpEvents.length === 0 &&
+    allLocalXpEventsAlreadyCountedInCloud
+  );
 
   // Migrasi versi lama hanya menyimpan total_xp; xp_base dan xp_events
   // tertinggal pada nilai default. Kenali kondisi itu tanpa mengubah total.
@@ -425,7 +444,10 @@ export function mergeFudeData(
         local.xpBase === cloudTotalXp
       );
 
-    if (!canReconcileLegacyLedger) {
+    if (
+      !canReconcileLegacyLedger &&
+      !canRestoreCloudBaseOverStaleLocalLedger
+    ) {
       const localEventTotal = local.xpEvents.reduce(
         (sum, event) => sum + event.amount,
         0
@@ -434,12 +456,19 @@ export function mergeFudeData(
         (sum, event) => sum + event.amount,
         0
       );
+      const localEventCoverage = local.xpEvents
+        .map(
+          (event) =>
+            `${event.id}:${cloudXpRewardIds.has(event.id) ? "sudah-di-cloud" : "belum-di-cloud"}`
+        )
+        .join(", ") || "tidak-ada";
 
       throw new Error(
         [
           "Saldo dasar EXP lokal berbeda dengan ledger cloud. Data belum diubah; perlu pemeriksaan manual sebelum sinkronisasi.",
           `Lokal: total=${local.totalXp}, basis=${local.xpBase}, event=${local.xpEvents.length} (+${localEventTotal}).`,
-          `Cloud: total=${cloudTotalXp}, basis=${cloudXpBase}, event=${cloudXpEvents.length} (+${cloudEventTotal}).`,
+          `Cloud: total=${cloudTotalXp}, basis=${cloudXpBase}, event=${cloudXpEvents.length} (+${cloudEventTotal}), reward-marker=${cloudXpRewardIds.size}.`,
+          `Pengecekan event lokal: ${localEventCoverage}.`,
         ].join(" ")
       );
     }
@@ -448,7 +477,7 @@ export function mergeFudeData(
   let xpBase: number;
   let xpEvents: FudeXpEvent[];
 
-  if (cloudProgress && !hasPendingLocalXpChange) {
+  if (cloudProgress && (!hasPendingLocalXpChange || canRestoreCloudBaseOverStaleLocalLedger)) {
     // Tidak ada perubahan EXP lokal yang menunggu dikirim.
     // Jadikan Cloud sumber kebenaran agar ledger cache lama tidak
     // menghalangi pemulihan progres terbaru di perangkat ini.
