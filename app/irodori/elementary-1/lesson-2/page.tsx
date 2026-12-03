@@ -427,44 +427,44 @@ export default function IrodoriElementaryOneLessonTwoPage() {
           {
             title: "01 · Menyebut hobi dengan ～ことです",
             pattern: "趣味は + V-ることです",
-            example: <>趣味は<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ることです。</>,
+            example: <>趣味は<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ることです。</>, romaji: "Shumi wa shashin o toru koto desu.",
             note: "Untuk menyebut hobi, kata benda dapat langsung mengikuti 趣味は. Jika menggunakan kata kerja, pakai bentuk kamus lalu tambahkan ことです. Contoh: 本を読むことです (membaca buku) dan 料理をすることです (memasak). こと mengubah kegiatan menjadi frasa benda.",
           },
           {
             title: "02 · Menyatakan kesukaan dengan ～のが好きです",
             pattern: "V-る + のが好きです",
-            example: <>ゲームをするのが<ruby>好<rt>す</rt></ruby>きです。／ <ruby>出<rt>で</rt></ruby>かけるのはあまり<ruby>好<rt>す</rt></ruby>きじゃないです。</>,
+            example: <>ゲームをするのが<ruby>好<rt>す</rt></ruby>きです。／ <ruby>出<rt>で</rt></ruby>かけるのはあまり<ruby>好<rt>す</rt></ruby>きじゃないです。</>, romaji: "Geemu o suru no ga suki desu. / Dekakeru no wa amari suki ja nai desu.",
             note: "Jika hal yang disukai berupa kegiatan, gunakan kata kerja bentuk kamus + のが好きです. Untuk menyatakan tidak suka, gunakan ～のは好きじゃないです atau ～のは好きじゃありません. Contoh: 音楽を聞くのが好きです (suka mendengarkan musik).",
           },
           {
             title: "03 · Menyebut teman dan tempat kegiatan",
             pattern: "[orang] と + [tempat] で + V-ます",
-            example: <><ruby>友達<rt>ともだち</rt></ruby>と<ruby>公園<rt>こうえん</rt></ruby>でバドミントンをします。</>,
+            example: <><ruby>友達<rt>ともだち</rt></ruby>と<ruby>公園<rt>こうえん</rt></ruby>でバドミントンをします。</>, romaji: "Tomodachi to kouen de badominton o shimasu.",
             note: "Partikel と menunjukkan orang yang melakukan kegiatan bersama, sedangkan で menunjukkan tempat aktivitas dilakukan. Urutannya dapat berubah: 友達と公園で atau 公園で友達と.",
           },
           {
             title: "04 · Menghubungkan kegiatan dengan bentuk て",
             pattern: "V1-て、V2-ます",
-            example: <><ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、それから<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます。</>,
+            example: <><ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、それから<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます。</>, romaji: "Hon o yonde, sorekara ongaku o kikimasu.",
             note: "Bentuk て dapat menghubungkan dua atau lebih kegiatan yang dilakukan berurutan. 読みます berubah menjadi 読んで. Ungkapan それから dapat dipakai untuk memperjelas arti “setelah itu”.",
           },
           {
             title: "05 · Menjelaskan rutinitas dengan V-ています",
             pattern: "V-て + います",
-            example: <>週に一回、<ruby>料理<rt>りょうり</rt></ruby>を<ruby>習<rt>なら</rt></ruby>っています。</>,
+            example: <>週に一回、<ruby>料理<rt>りょうり</rt></ruby>を<ruby>習<rt>なら</rt></ruby>っています。</>, romaji: "Shuu ni ikkai, ryouri o naratte imasu.",
             note: "Selain pekerjaan atau kegiatan yang sedang berlangsung, V-ています juga digunakan untuk kegiatan yang dilakukan berulang selama suatu periode atau sebagai kebiasaan. 週に一回 berarti sekali seminggu.",
           },
           {
             title: "06 · Menyatakan kemampuan dengan Nができます",
             pattern: "N + ができます",
-            example: <><ruby>日本語<rt>にほんご</rt></ruby>ができます。／ <ruby>簡単<rt>かんたん</rt></ruby>な<ruby>料理<rt>りょうり</rt></ruby>ができます。</>,
+            example: <><ruby>日本語<rt>にほんご</rt></ruby>ができます。／ <ruby>簡単<rt>かんたん</rt></ruby>な<ruby>料理<rt>りょうり</rt></ruby>ができます。</>, romaji: "Nihongo ga dekimasu. / Kantan na ryouri ga dekimasu.",
             note: "できます menyatakan bahwa seseorang mampu melakukan sesuatu. Pola ini dapat dipakai untuk bahasa, olahraga, musik, dan keterampilan lainnya. Untuk nama bahasa, tambahkan 語 seperti 日本語 atau 英語.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#8EAE93]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

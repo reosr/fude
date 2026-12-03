@@ -765,38 +765,38 @@ export default function IrodoriElementaryTwoLessonOnePage() {
           {
             title: "01 · Nama atau istilah",
             pattern: "N1 ＋ という ＋ N2",
-            example: <>ハナは「花」という意味です。<br />ソロという町から来ました。</>,
+            example: <>ハナは「花」という意味です。<br />ソロという町から来ました。</>, romaji: "Hana wa \"hana\" to iu imi desu. / Soro to iu machi kara kimashita.",
             note: "という digunakan untuk memperkenalkan nama atau istilah. Dalam 「花」という意味, kata 花 diterangkan sebagai makna nama Hana. Dalam 「ソロという町」, Solo diterangkan sebagai nama kota.",
           },
           {
             title: "02 · Baru saja melakukan sesuatu",
             pattern: "V-た ＋ ばかりです",
-            example: <>先週、日本に来たばかりです。<br />さっき、学校から帰ったばかりです。</>,
+            example: <>先週、日本に来たばかりです。<br />さっき、学校から帰ったばかりです。</>, romaji: "Senshuu, Nihon ni kita bakari desu. / Sakki, gakkou kara kaetta bakari desu.",
             note: "ばかりです mengikuti kata kerja bentuk biasa lampau (V-た) untuk menyatakan bahwa suatu tindakan baru saja terjadi atau belum lama berlalu. Bentuk ini menekankan kesan masih baru.",
           },
           {
             title: "03 · Kegiatan pada masa lalu",
             pattern: "V-て ＋ いました",
-            example: <>前は、学校で日本語を勉強していました。<br />子どものころ、よく川で遊んでいました。</>,
+            example: <>前は、学校で日本語を勉強していました。<br />子どものころ、よく川で遊んでいました。</>, romaji: "Mae wa, gakkou de Nihongo o benkyou shite imashita. / Kodomo no koro, yoku kawa de asonde imashita.",
             note: "ていました dapat menggambarkan kegiatan yang sedang berlangsung atau menjadi kebiasaan pada masa lalu. Bentuk ini sering dipakai untuk menceritakan pengalaman sebelumnya.",
           },
           {
             title: "04 · Menunjuk kembali pada konteks",
             pattern: "それ ／ そこ",
-            example: <>ソロに大きい図書館があります。そこは静かです。<br />日本語の本を読みました。それはとてもおもしろかったです。</>,
+            example: <>ソロに大きい図書館があります。そこは静かです。<br />日本語の本を読みました。それはとてもおもしろかったです。</>, romaji: "Soro ni ookii toshokan ga arimasu. Soko wa shizuka desu. / Nihongo no hon o yomimashita. Sore wa totemo omoshirokatta desu.",
             note: "それ menunjuk kembali pada benda atau hal yang sudah disebutkan. そこ menunjuk kembali pada tempat yang telah disebutkan. Makna tepatnya bergantung pada konteks percakapan.",
           },
           {
             title: "05 · Menghubungkan deskripsi",
             pattern: "V-て、～ ／ ～から、～ ／ ～けど、～",
-            example: <>山があって、自然がきれいです。<br />首都だから、にぎやかです。<br />首都ではないけど、とても便利です。</>,
+            example: <>山があって、自然がきれいです。<br />首都だから、にぎやかです。<br />首都ではないけど、とても便利です。</>, romaji: "Yama ga atte, shizen ga kirei desu. / Shuto dakara, nigiyaka desu. / Shuto dewa nai kedo, totemo benri desu.",
             note: "て menghubungkan beberapa ciri atau tindakan. から dapat menyatakan alasan (karena). けど berarti tetapi dan menghubungkan dua informasi yang berlawanan.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#A9C9E8]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#A9C9E8]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#A9C9E8]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

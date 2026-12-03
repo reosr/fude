@@ -724,7 +724,7 @@ export default function IrodoriPemulaLessonSixPage() {
               >
                 {drinkMenu.map((item) => (
                   <option key={item.jp} value={item.jp}>
-                    <JapaneseReading allowIndexFallback>{item.jp}</JapaneseReading>
+                    {item.jp} ({item.reading.includes("·") ? item.reading.split("·").pop()?.trim() : item.reading})
                   </option>
                 ))}
               </select>
@@ -842,7 +842,7 @@ export default function IrodoriPemulaLessonSixPage() {
                   {item.jp}
                 </JapaneseVocabularyReading>
               <p className="mt-3 rounded-lg bg-black/15 px-2 py-2 font-mincho text-sm text-[#D9B66D]">
-                <JapaneseReading allowIndexFallback>{item.jp}</JapaneseReading>にします。
+                <JapaneseReading allowIndexFallback romaji={item.reading + " ni shimasu."}>{item.jp}</JapaneseReading>にします。
               </p>
             </article>
           ))}

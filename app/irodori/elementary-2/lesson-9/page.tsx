@@ -866,62 +866,62 @@ export default function IrodoriElementaryTwoLessonNinePage() {
           {
             title: "01 · Meminta penjelasan lebih rinci",
             pattern: "～んですか？",
-            example: <>成人の日は、何をするんですか。<br />この祭りでは、何を食べるんですか。</>,
+            example: <>成人の日は、何をするんですか。<br />この祭りでは、何を食べるんですか。</>, romaji: "Seijin no hi wa, nani o surun desu ka? / Kono matsuri de wa, nani o taberun desu ka?",
             note: "Gunakan ～んですか untuk meminta penjelasan lebih lanjut tentang situasi atau hal yang belum dipahami. Bentuk ini terasa lebih seperti meminta keterangan daripada sekadar menanyakan fakta.",
           },
           {
             title: "02 · Membatasi jumlah atau cakupan dengan しか",
             pattern: "Nしか ＋ kalimat negatif",
-            example: <>休みは二日しかありませんでした。<br />今年は一回しか行けませんでした。</>,
+            example: <>休みは二日しかありませんでした。<br />今年は一回しか行けませんでした。</>, romaji: "Yasumi wa futsuka shika arimasen deshita. / Kotoshi wa ikkai shika ikemasen deshita.",
             note: "しか menekankan bahwa jumlah atau cakupannya terbatas dan harus diikuti kalimat negatif. Bandingkan: 二日しかありません (hanya ada dua hari).",
           },
           {
             title: "03 · Membatasi dengan だけ",
             pattern: "Nだけ",
-            example: <>今年は一日だけ実家に帰りました。<br />特別な料理は一つだけ食べました。</>,
+            example: <>今年は一日だけ実家に帰りました。<br />特別な料理は一つだけ食べました。</>, romaji: "Kotoshi wa ichinichi dake jikka ni kaerimashita. / Tokubetsu na ryouri wa hitotsu dake tabemashita.",
             note: "だけ berarti hanya dan membatasi kata benda atau jumlah. Berbeda dari しか, だけ tidak harus diikuti kalimat negatif dan tidak secara khusus mengekspresikan rasa kecewa.",
           },
           {
             title: "04 · Menyebut contoh kegiatan",
             pattern: "V-たりして、～",
-            example: <>家族と写真を撮ったりして、楽しかったです。<br />料理を作ったりして、過ごしました。</>,
+            example: <>家族と写真を撮ったりして、楽しかったです。<br />料理を作ったりして、過ごしました。</>, romaji: "Kazoku to shashin o tottari shite, tanoshikatta desu. / Ryouri o tsukuttari shite, sugoshimashita.",
             note: "Bentuk V-たり digunakan untuk menyebut satu atau beberapa contoh kegiatan. Tidak harus menyebut semua hal yang dilakukan.",
           },
           {
             title: "05 · Menyatakan keharusan",
             pattern: "V-なくちゃならない",
-            example: <>新年のカードを書かなくちゃなりません。<br />イベントの準備をしなくちゃなりません。</>,
+            example: <>新年のカードを書かなくちゃなりません。<br />イベントの準備をしなくちゃなりません。</>, romaji: "Shinnen no kaado o kakanakucha narimasen. / Ibento no junbi o shinakucha narimasen.",
             note: "Ubah bentuk nai kata kerja dengan mengganti ない menjadi なくちゃならない. Maknanya harus melakukan sesuatu. Bentuk ini lebih santai daripada ～なければなりません.",
           },
           {
             title: "06 · Bentuk potensial percakapan ら抜き",
             pattern: "V-れます（bentuk percakapan）",
-            example: <>昔の写真が見れました。<br />特別な料理が食べれました。</>,
+            example: <>昔の写真が見れました。<br />特別な料理が食べれました。</>, romaji: "Mukashi no shashin ga miremashita. / Tokubetsu na ryouri ga taberemashita.",
             note: "Dalam percakapan, bentuk potensial kata kerja golongan 2 kadang menghilangkan ら: 見られます → 見れます, 食べられます → 食べれます. Ini disebut ら抜き言葉. Untuk tulisan formal, gunakan bentuk standar 見られます dan 食べられます.",
           },
           {
             title: "07 · Menjelaskan orang yang melakukan sesuatu",
             pattern: "S (bentuk biasa) ＋ 人が～ ／ 人も～",
-            example: <>毎年、祭りに参加する人が多いです。<br />休みに旅行する人もいます。</>,
+            example: <>毎年、祭りに参加する人が多いです。<br />休みに旅行する人もいます。</>, romaji: "Maitoshi, matsuri ni sanka suru hito ga ooi desu. / Yasumi ni ryokou suru hito mo imasu.",
             note: "Kalimat bentuk biasa sebelum 人 menjelaskan orang seperti apa yang dimaksud. 人が多い berarti banyak orang yang melakukan hal tersebut; 人もいます berarti ada juga orang yang melakukannya.",
           },
           {
             title: "08 · Melakukan dua kegiatan bersamaan",
             pattern: "V-ながら、～",
-            example: <>音楽を聞きながら、料理を作ります。<br />友だちと話しながら、写真を見ました。</>,
+            example: <>音楽を聞きながら、料理を作ります。<br />友だちと話しながら、写真を見ました。</>, romaji: "Ongaku o kikinagara, ryouri o tsukurimasu. / Tomodachi to hanashinagara, shashin o mimashita.",
             note: "Gunakan bentuk masu tanpa ます + ながら untuk menyatakan satu kegiatan dilakukan sambil melakukan kegiatan lain. Biasanya kedua tindakan dilakukan oleh subjek yang sama.",
           },
           {
             title: "09 · Menyatakan perbedaan berdasarkan sesuatu",
             pattern: "Nによって",
-            example: <>祭りの日は、地域によって違います。<br />行事の内容は、年によって変わります。</>,
+            example: <>祭りの日は、地域によって違います。<br />行事の内容は、年によって変わります。</>, romaji: "Matsuri no hi wa, chiiki ni yotte chigaimasu. / Gyouji no naiyou wa, toshi ni yotte kawarimasu.",
             note: "Nによって menyatakan bahwa sesuatu berbeda atau berubah bergantung pada wilayah, tahun, orang, atau keadaan tertentu.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#E2B08D]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#E2B08D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#E2B08D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

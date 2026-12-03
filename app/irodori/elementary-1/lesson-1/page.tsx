@@ -585,38 +585,38 @@ export default function IrodoriElementaryOneLessonOnePage() {
           {
             title: "01 · Bentuk sopan dan kasual",
             pattern: "お久しぶりです。／ 久しぶり。",
-            example: <>お<ruby>元気<rt>げんき</rt></ruby>ですか？ ／ <ruby>元気<rt>げんき</rt></ruby>？</>,
+            example: <>お<ruby>元気<rt>げんき</rt></ruby>ですか？ ／ <ruby>元気<rt>げんき</rt></ruby>？</>, romaji: "Ogenki desu ka? / Genki?",
             note: "Bentuk sopan memakai です／ます dan sesuai untuk orang yang belum dekat atau situasi formal. Bentuk kasual sering dipakai di antara teman dekat dan keluarga. Pada tahap ini, utamakan kemampuan memahami keduanya dan menggunakan bentuk sopan dengan tepat.",
           },
           {
             title: "02 · Menyatakan durasi dengan ～になります",
             pattern: "Durasi + になります",
-            example: <><ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>て、<ruby>一年<rt>いちねん</rt></ruby>になります。</>,
+            example: <><ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>て、<ruby>一年<rt>いちねん</rt></ruby>になります。</>, romaji: "Nihon ni kite, ichinen ni narimasu.",
             note: "Pola ini menyatakan waktu yang sudah berlalu sejak suatu awal kejadian. Contoh: 一年になります (sudah satu tahun), 半年になります (sudah enam bulan), dan 三か月になります (sudah tiga bulan).",
           },
           {
             title: "03 · Menyebut waktu lampau",
             pattern: "去年／先月／先週 + (、) + V-ました",
-            example: <><ruby>去年<rt>きょねん</rt></ruby>の<ruby>四月<rt>しがつ</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました。／ <ruby>先月<rt>せんげつ</rt></ruby>、<ruby>来<rt>き</rt></ruby>ました。</>,
+            example: <><ruby>去年<rt>きょねん</rt></ruby>の<ruby>四月<rt>しがつ</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました。／ <ruby>先月<rt>せんげつ</rt></ruby>、<ruby>来<rt>き</rt></ruby>ました。</>, romaji: "Kyonen no shigatsu ni kimashita. / Sengetsu, kimashita.",
             note: "Untuk menyebut kapan suatu kejadian terjadi, gunakan bentuk lampau. Kata 去年, 先月, dan 先週 biasanya tidak diikuti partikel に. Nama bulan atau tanggal tertentu dapat memakai に, seperti 四月に来ました.",
           },
           {
             title: "04 · V-ています untuk keadaan atau kegiatan saat ini",
             pattern: "Kata kerja bentuk て + います",
-            example: <><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。／ レストランで<ruby>働<rt>はたら</rt></ruby>いています。</>,
+            example: <><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。／ レストランで<ruby>働<rt>はたら</rt></ruby>いています。</>, romaji: "Nihongo o benkyou shite imasu. / Resutoran de hataraite imasu.",
             note: "Pola V-ています dapat menjelaskan kegiatan yang sedang menjadi rutinitas atau keadaan seseorang saat ini. Misalnya, belajar bahasa Jepang, bekerja, atau bersekolah.",
           },
           {
             title: "05 · Menyampaikan kesan dengan でも",
             pattern: "S1。でも、S2。",
-            example: <><ruby>忙<rt>いそが</rt></ruby>しいです。でも、<ruby>楽<rt>たの</rt></ruby>しいです。</>,
+            example: <><ruby>忙<rt>いそが</rt></ruby>しいです。でも、<ruby>楽<rt>たの</rt></ruby>しいです。</>, romaji: "Isogashii desu. Demo, tanoshii desu.",
             note: "でも berarti “tetapi”. Gunakan saat ingin menyambungkan dua keadaan yang memiliki sisi berbeda, misalnya sibuk tetapi menyenangkan.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#8EAE93]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

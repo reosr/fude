@@ -512,26 +512,26 @@ export default function IrodoriElementaryOneLessonSixPage() {
           {
             title: "01 · Menyampaikan tujuan sebelum meminta bantuan",
             pattern: "N に行きたいんですが…",
-            example: <>郵便局に行きたいんですが…。／ 銀行に行きたいんですが、どう行ったらいいですか。</>,
+            example: <>郵便局に行きたいんですが…。／ 銀行に行きたいんですが、どう行ったらいいですか。</>, romaji: "Yuubinkyoku ni ikitai n desu ga... / Ginkou ni ikitai n desu ga, dou ittara ii desu ka?",
             note: "Pola ini digunakan untuk menyampaikan tempat yang ingin dituju sebelum meminta informasi atau bantuan. 行きます berubah menjadi bentuk keinginan 行きたい, lalu diikuti んですが untuk membuka percakapan dengan halus. Contoh: 駅に行きたいんですが… (Saya ingin pergi ke stasiun…).",
           },
           {
             title: "02 · Menghubungkan tindakan berurutan dengan ～て",
             pattern: "V-て、V-て、～",
-            example: <>この道をまっすぐ行って、2つ目の信号を左に曲がってください。</>,
+            example: <>この道をまっすぐ行って、2つ目の信号を左に曲がってください。</>, romaji: "Kono michi o massugu itte, futatsume no shingou o hidari ni magatte kudasai.",
             note: "Bentuk ～て dapat menghubungkan beberapa tindakan yang dilakukan secara berurutan. 行きます → 行って, 曲がります → 曲がって. Dalam petunjuk arah, tindakan pertama dilakukan lebih dahulu, lalu dilanjutkan dengan tindakan berikutnya. まっすぐ行って berarti jalan lurus, lalu lanjutkan ke petunjuk selanjutnya.",
           },
           {
             title: "03 · Mengoreksi informasi dengan じゃなくて",
             pattern: "N1 じゃなくて、N2",
-            example: <>1つ目じゃなくて、2つ目です。</>,
+            example: <>1つ目じゃなくて、2つ目です。</>, romaji: "Hitotsume ja nakute, futatsume desu.",
             note: "Gunakan じゃなくて untuk menyampaikan bahwa informasi pertama bukan yang dimaksud, lalu menggantinya dengan informasi yang benar. 1つ目じゃなくて、2つ目です berarti bukan yang pertama, melainkan yang kedua. Pola ini berguna untuk memperjelas urutan belokan atau penanda lokasi.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#8EAE93]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

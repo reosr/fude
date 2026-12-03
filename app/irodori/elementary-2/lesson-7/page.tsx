@@ -839,20 +839,20 @@ export default function IrodoriElementaryTwoLessonSevenPage() {
           {
             title: "01 · Menyatakan kondisi atau urutan",
             pattern: "～たら",
-            example: <>雨が降ったら、ホールでやります。<br />イベントが終わったら、帰ります。<br />天気がよかったら、公園で行います。</>,
+            example: <>雨が降ったら、ホールでやります。<br />イベントが終わったら、帰ります。<br />天気がよかったら、公園で行います。</>, romaji: "Ame ga futtara, hooru de yarimasu. / Ibento ga owattara, kaerimasu. / Tenki ga yokattara, kouen de okonaimasu.",
             note: "～たら dibuat dari bentuk lampau biasa lalu ditambah ら. Untuk kata kerja: 降る → 降ったら. Untuk kata sifat-i: よい → よかったら. Untuk kata sifat-na dan kata benda, gunakan だったら: 静かだったら／雨だったら. Pola ini dapat menyatakan kondisi yang belum pasti maupun tindakan setelah sesuatu selesai.",
           },
           {
             title: "02 · Bentuk pasif dalam pengumuman",
             pattern: "V-（ら）れます",
-            example: <>花の展示会が開かれます。<br />清掃活動が行われます。<br />コンサートが開催されます。</>,
+            example: <>花の展示会が開かれます。<br />清掃活動が行われます。<br />コンサートが開催されます。</>, romaji: "Hana no tenjikai ga hirakaremasu. / Seisou katsudou ga okonawaremasu. / Konsaato ga kaisai saremasu.",
             note: "Bentuk pasif sering digunakan dalam pengumuman formal ketika acara atau kegiatan menjadi fokus kalimat. Contoh: 開く → 開かれる, 行う → 行われる, 開催する → 開催される. Dalam bentuk sopan, gunakan 開かれます, 行われます, dan 開催されます.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#E0A7A7]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#E0A7A7]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#E0A7A7]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

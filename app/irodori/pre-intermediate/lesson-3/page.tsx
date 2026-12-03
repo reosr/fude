@@ -70,14 +70,17 @@ const content: IrodoriLessonContent = {
     paragraphs: [
       {
         japanese: <>サクラハイツ 203号室。家賃は月六万五千円で、間取りは1LDKです。広さは三十五平方メートルあります。</>,
+        romaji: "Sakura Haitsu ni-zero-san goushitsu. Yachin wa tsuki roku-man go-sen en de, madori wa wan-eru-dii-kee desu. Hirosa wa sanjuugo heihou meetoru arimasu.",
         translation: "Sakura Heights, kamar 203. Harga sewanya 65.000 yen per bulan, dengan denah 1LDK. Luasnya 35 meter persegi.",
       },
       {
         japanese: <>駅から歩いて十分で、築五年の建物です。エアコンとバルコニーがあり、インターネットも使えます。</>,
+        romaji: "Eki kara aruite juppun de, chiku go-nen no tatemono desu. Eakon to barukonii ga ari, intaanetto mo tsukaemasu.",
         translation: "Jaraknya sepuluh menit berjalan kaki dari stasiun dan bangunannya berusia lima tahun. Tersedia AC dan balkon, serta internet.",
       },
       {
         japanese: <>静かな住宅地にありますが、近くにスーパーやコンビニもあるので、毎日の買い物に便利です。</>,
+        romaji: "Shizuka na juutakuchi ni arimasu ga, chikaku ni suupaa ya konbini mo aru node, mainichi no kaimono ni benri desu.",
         translation: "Hunian ini berada di kawasan perumahan yang tenang, tetapi ada supermarket dan minimarket di dekatnya sehingga praktis untuk belanja sehari-hari.",
       },
     ],
@@ -145,19 +148,19 @@ const content: IrodoriLessonContent = {
     {
       title: "01 · Menyampaikan syarat atau kondisi sebelum memberi saran",
       pattern: "S（普通形）なら、～／ナA-なら、～",
-      example: <>静かなところに住みたいなら、北のエリアはどうですか。<br />家賃が安いところがいいなら、このアパートがおすすめです。</>,
+      example: <>静かなところに住みたいなら、北のエリアはどうですか。<br />家賃が安いところがいいなら、このアパートがおすすめです。</>, romaji: "Shizuka na tokoro ni sumitai nara, kita no eria wa dou desu ka? / Yachin ga yasui tokoro ga ii nara, kono apaato ga osusume desu.",
       note: "なら memperkenalkan kondisi atau kebutuhan yang menjadi dasar pertanyaan dan saran. Pola ini dapat mengikuti kata benda maupun kalimat bentuk biasa. Untuk kata sifat-na, gunakan bentuk な sebelum なら, misalnya 静かなら. Dalam pelajaran ini, なら membantu memberi rekomendasi area atau tempat tinggal berdasarkan prioritas orang lain.",
     },
     {
       title: "02 · Menggambarkan sesuatu yang terasa seperti ...",
       pattern: "N っぽい",
-      example: <>この町は、下町っぽい雰囲気ですね。<br />このカフェは、古い日本の家っぽいですね。</>,
+      example: <>この町は、下町っぽい雰囲気ですね。<br />このカフェは、古い日本の家っぽいですね。</>, romaji: "Kono machi wa, shitamachi ppoi fun'iki desu ne. / Kono kafe wa, furui Nihon no ie ppoi desu ne.",
       note: "っぽい menambahkan kesan 'mirip ...' atau 'terasa seperti ...' pada kata benda. Ungkapan ini sering digunakan dalam percakapan santai. Perhatikan perbedaan nuansanya dengan みたい: っぽい biasanya membentuk kata sifat yang menggambarkan ciri atau kesan, sedangkan みたい dapat menyatakan dugaan berdasarkan apa yang diamati.",
     },
     {
       title: "03 · Meminta bantuan dengan cara yang lebih halus",
       pattern: "V-てもらえたら、ありがたいです／助かります／うれしいです",
-      example: <>引っ越しを手伝ってもらえたら、とてもありがたいです。<br />荷物を運ぶのを手伝ってもらえたら、助かります。</>,
+      example: <>引っ越しを手伝ってもらえたら、とてもありがたいです。<br />荷物を運ぶのを手伝ってもらえたら、助かります。</>, romaji: "Hikkoshi o tetsudatte moraetara, totemo arigatai desu. / Nimotsu o hakobu no o tetsudatte moraetara, tasukarimasu.",
       note: "Pola ini digunakan untuk menyampaikan bantuan yang diharapkan dengan sopan. てもらえたら berasal dari bentuk potensial てもらえる yang diikuti たら. Ungkapan ini sering dilanjutkan dengan ありがたいです, 助かります, atau うれしいです. Kalimat juga dapat diakhiri dengan んですが untuk membuat permintaan terdengar lebih lembut.",
     },
   ],
@@ -166,6 +169,7 @@ const content: IrodoriLessonContent = {
     instruction: "Bayangkan kamu akan pindah rumah. Tulis pesan kepada teman untuk meminta bantuan. Sebutkan hari pindahan, jenis bantuan yang diperlukan, dan alasan kamu akan sangat terbantu. Gunakan てもらえたら dengan ungkapan yang sesuai.",
     exampleLabel: "CONTOH ORISINAL FUDE",
     exampleJapanese: <>来週の土曜日に引っ越すんですが、荷物を運ぶのを手伝ってもらえたら、とても助かります。段ボールが十個ぐらいあります。もしよければ、午前十時ごろ来てもらえませんか。</>,
+    romaji: "Raishuu no doyoubi ni hikkosu n desu ga, nimotsu o hakobu no o tetsudatte moraetara, totemo tasukarimasu. Danbooru ga jukko gurai arimasu. Moshi yokereba, gozen juuji goro kite moraemasen ka?",
     exampleTranslation: "Saya akan pindah Sabtu depan. Saya akan sangat terbantu kalau kamu bisa membantu mengangkut barang. Ada sekitar sepuluh kardus. Kalau tidak keberatan, bisakah kamu datang sekitar pukul sepuluh pagi?",
     placeholder: "来週の土曜日に引っ越すんですが、...",
   },

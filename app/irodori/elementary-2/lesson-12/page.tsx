@@ -131,9 +131,9 @@ const shoppingPhraseExamples = [
  {label:"Meminta potongan harga dengan sopan",japanese:"これ、少し安くなりますか。",meaning:"Apakah harganya bisa sedikit lebih murah?"},
 ];
 const grammarNotes = [
- {title:"01 · Menyatakan waktu sampai suatu kegiatan selesai",pattern:"V-るまで、～",example:<>商品が家に届くまで、3日かかりました。<br />店員さんが来るまで、ここで待ちます。</>,note:"まで setelah kata kerja bentuk kamus menyatakan durasi sampai tindakan atau keadaan selesai. Contoh: 届くまで (sampai barang tiba), 直るまで (sampai selesai diperbaiki). Bedakan dengan まで setelah kata benda waktu seperti 5時まで (sampai pukul lima)."},
- {title:"02 · Menyatakan mudah atau sulit dilakukan",pattern:"V-ます tanpa ます + やすい／にくい",example:<>この掃除機は軽くて、動かしやすいです。<br />この説明書は字が小さくて、読みにくいです。</>,note:"Hubungkan bentuk masu tanpa ます dengan やすい untuk menyatakan mudah dilakukan, atau にくい untuk menyatakan sulit dilakukan. Contoh: 使います → 使いやすい／使いにくい、読みます → 読みやすい／読みにくい."},
- {title:"03 · Membandingkan dua benda",pattern:"N1 と N2（と）、どちら／どっちが～か？\n（N1 より）N2 のほうが、～。",example:<>A：白と黒と、どちらがいいですか。<br />B：黒のほうが白より汚れが目立ちにくいです。</>,note:"Gunakan どちら／どっち untuk bertanya mana dari dua pilihan. Jawab dengan N2 のほうが～ untuk menyatakan pilihan yang memiliki sifat tersebut. N1 より menunjukkan pembanding dan dapat dihilangkan jika konteksnya jelas. どちら lebih sopan; どっち lebih santai."},
+ {title:"01 · Menyatakan waktu sampai suatu kegiatan selesai",pattern:"V-るまで、～",example:<>商品が家に届くまで、3日かかりました。<br />店員さんが来るまで、ここで待ちます。</>, romaji: "Shouhin ga ie ni todoku made, mikka kakarimashita. / Ten'in ga kuru made, koko de machimasu.",note:"まで setelah kata kerja bentuk kamus menyatakan durasi sampai tindakan atau keadaan selesai. Contoh: 届くまで (sampai barang tiba), 直るまで (sampai selesai diperbaiki). Bedakan dengan まで setelah kata benda waktu seperti 5時まで (sampai pukul lima)."},
+ {title:"02 · Menyatakan mudah atau sulit dilakukan",pattern:"V-ます tanpa ます + やすい／にくい",example:<>この掃除機は軽くて、動かしやすいです。<br />この説明書は字が小さくて、読みにくいです。</>, romaji: "Kono soujiki wa karukute, ugokashiyasui desu. / Kono setsumeisho wa ji ga chiisakute, yominikui desu.",note:"Hubungkan bentuk masu tanpa ます dengan やすい untuk menyatakan mudah dilakukan, atau にくい untuk menyatakan sulit dilakukan. Contoh: 使います → 使いやすい／使いにくい、読みます → 読みやすい／読みにくい."},
+ {title:"03 · Membandingkan dua benda",pattern:"N1 と N2（と）、どちら／どっちが～か？\n（N1 より）N2 のほうが、～。",example:<>A：白と黒と、どちらがいいですか。<br />B：黒のほうが白より汚れが目立ちにくいです。</>, romaji: "A: Shiro to kuro to, dochira ga ii desu ka? B: Kuro no hou ga shiro yori yogore ga medachi nikui desu.",note:"Gunakan どちら／どっち untuk bertanya mana dari dua pilihan. Jawab dengan N2 のほうが～ untuk menyatakan pilihan yang memiliki sifat tersebut. N1 より menunjukkan pembanding dan dapat dihilangkan jika konteksnya jelas. どちら lebih sopan; どっち lebih santai."},
 ];
 const ratingOptions: {value:IrodoriRating;label:string}[] = [
  {value:1,label:"★☆☆ Masih perlu latihan"},{value:2,label:"★★☆ Sudah bisa"},{value:3,label:"★★★ Bisa dengan baik"},
@@ -439,7 +439,7 @@ export default function IrodoriElementaryTwoLessonTwelvePage() {
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B2D7CB]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#B2D7CB]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#B2D7CB]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

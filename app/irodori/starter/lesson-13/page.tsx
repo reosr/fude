@@ -555,43 +555,49 @@ export default function IrodoriPemulaLessonThirteenPage() {
             title: "01 · Memastikan tujuan kendaraan",
             pattern: "この【kendaraan】は【tujuan】に行きますか？",
             example: <>このバスは<ruby>空港<rt>くうこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きますか？</>,
+            romaji: "Kono basu wa kuukou ni ikimasu ka?",
             note: "Gunakan に untuk menandai tempat tujuan. Jawaban sederhana: 「はい、行きますよ」 (Ya, menuju ke sana) atau 「いいえ、行きません」 (Tidak, tidak menuju ke sana).",
           },
           {
             title: "02 · Memastikan posisi dan pemberhentian",
             pattern: "ここは【tempat】ですか？ ／ 次は【tempat】ですか？",
             example: <>ここは、みどり<ruby>駅<rt>えき</rt></ruby>ですか？ ／ <ruby>次<rt>つぎ</rt></ruby>は、<ruby>中央<rt>ちゅうおう</rt></ruby><ruby>駅<rt>えき</rt></ruby>ですか？</>,
+            romaji: "Koko wa, Midori eki desu ka? / Tsugi wa, Chuuou eki desu ka?",
             note: "ここ digunakan untuk memastikan tempat saat ini. 次は digunakan untuk bertanya tentang pemberhentian berikutnya.",
           },
           {
             title: "03 · Menyebutkan alat transportasi",
             pattern: "【kendaraan】で来ます ／ どうやって行きますか？",
             example: <><ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>来<rt>き</rt></ruby>ます。／ バスで<ruby>行<rt>い</rt></ruby>きます。</>,
+            romaji: "Densha de kimasu. / Basu de ikimasu.",
             note: "Partikel で menandai sarana atau cara. Untuk berjalan kaki, gunakan bentuk 歩いて. Pertanyaan どうやって行きますか berarti bagaimana cara pergi ke sana?",
           },
           {
             title: "04 · Menyatakan lama perjalanan",
             pattern: "【durasi】ぐらいかかります",
             example: <>30<ruby>分<rt>ぷん</rt></ruby>ぐらいかかります。／ 1<ruby>時間<rt>じかん</rt></ruby>ぐらいかかります。</>,
+            romaji: "Sanjuppun gurai kakarimasu. / Ichijikan gurai kakarimasu.",
             note: "どのぐらいかかりますか menanyakan berapa lama waktu yang diperlukan. ぐらい berarti kira-kira; 時間 untuk jam sebagai durasi, 分 untuk menit.",
           },
           {
             title: "05 · Naik dan turun kendaraan",
             pattern: "【tempat】で【kendaraan】に乗ります ／ 【kendaraan】を降ります",
             example: <>ここから、7<ruby>番<rt>ばん</rt></ruby>のバスに<ruby>乗<rt>の</rt></ruby>ります。／ <ruby>中央駅前<rt>ちゅうおうえきまえ</rt></ruby>でバスを<ruby>降<rt>お</rt></ruby>ります。</>,
+            romaji: "Koko kara, nanaban no basu ni norimasu. / Chuuou ekimae de basu o orimasu.",
             note: "に dipakai bersama 乗ります untuk kendaraan yang dinaiki. を dipakai bersama 降ります untuk kendaraan yang ditinggalkan. で menandai tempat naik atau turun.",
           },
           {
             title: "06 · Menyebutkan titik awal dan akhir",
             pattern: "【tempat awal】から【tempat tujuan】まで",
             example: <>ここから<ruby>図書館<rt>としょかん</rt></ruby>まで、バスで<ruby>行<rt>い</rt></ruby>きます。</>,
+            romaji: "Koko kara toshokan made, basu de ikimasu.",
             note: "から berarti dari dan menunjukkan titik awal. まで berarti sampai dan menunjukkan batas tujuan atau titik akhir perjalanan.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B8860B]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

@@ -879,38 +879,38 @@ export default function IrodoriElementaryTwoLessonFourPage() {
           {
             title: "01 · Menjawab dengan merujuk kata kunci",
             pattern: "N なら、～",
-            example: <>和食なら、「さくら食堂」がおすすめです。<br />安い店なら、「こもれび」がいいですよ。</>,
+            example: <>和食なら、「さくら食堂」がおすすめです。<br />安い店なら、「こもれび」がいいですよ。</>, romaji: "Washoku nara, \"Sakura Shokudou\" ga osusume desu. / Yasui mise nara, \"Komorebi\" ga ii desu yo.",
             note: "Nなら digunakan untuk menjawab sambil mengulang kata kunci yang disebutkan lawan bicara. Misalnya, saat seseorang bertanya tempat makan yang murah, kamu bisa menjawab 「安い店なら…」. Pola ini sering dipakai saat memberi rekomendasi.",
           },
           {
             title: "02 · Menjelaskan cara melakukan sesuatu",
             pattern: "V-て、～ ／ V-ないで、～",
-            example: <>たれをつけて食べてください。<br />しょうゆをつけないで食べてください。</>,
+            example: <>たれをつけて食べてください。<br />しょうゆをつけないで食べてください。</>, romaji: "Tare o tsukete tabete kudasai. / Shouyu o tsukenai de tabete kudasai.",
             note: "V-て menjelaskan keadaan atau tindakan yang menyertai tindakan berikutnya. V-ないで menyatakan tindakan berikutnya dilakukan tanpa melakukan tindakan pertama. Bentuk kedua dibuat dari kata kerja bentuk ない lalu ditambah で: つけない → つけないで.",
           },
           {
             title: "03 · Menyatakan larangan dalam percakapan",
             pattern: "V-ちゃだめです ／ V-じゃだめです",
-            example: <>そんなにたくさんソースをかけちゃだめですよ。<br />ここに入れちゃだめです。</>,
+            example: <>そんなにたくさんソースをかけちゃだめですよ。<br />ここに入れちゃだめです。</>, romaji: "Sonnani takusan soosu o kakecha dame desu yo. / Koko ni irecha dame desu.",
             note: "V-ちゃだめです adalah bentuk kasual dari V-てはだめです, untuk menyampaikan bahwa suatu tindakan tidak boleh dilakukan. Jika bentuk て kata kerja berakhir dengan で, gunakan じゃ: 飲んで → 飲んじゃ. Gunakan bentuk ini pada situasi akrab; untuk situasi lebih formal, pilih 〜てはいけません atau ungkapan yang lebih sopan.",
           },
           {
             title: "04 · Menjelaskan urutan tindakan",
             pattern: "V-てから、～",
-            example: <>ソースをかけてから、よく混ぜます。<br />よく混ぜてから、食べてください。</>,
+            example: <>ソースをかけてから、よく混ぜます。<br />よく混ぜてから、食べてください。</>, romaji: "Soosu o kakete kara, yoku mazemasu. / Yoku mazete kara, tabete kudasai.",
             note: "V-てから menjelaskan bahwa tindakan pertama dilakukan lebih dahulu, kemudian tindakan berikutnya. Bentuk ini tersambung dengan bentuk て dari kata kerja.",
           },
           {
             title: "05 · Menghubungkan dua informasi yang kontras",
             pattern: "S1 が、S2",
-            example: <>料理はおいしいですが、少し高いです。<br />店は新しくてきれいですが、お昼は混んでいます。</>,
+            example: <>料理はおいしいですが、少し高いです。<br />店は新しくてきれいですが、お昼は混んでいます。</>, romaji: "Ryouri wa oishii desu ga, sukoshi takai desu. / Mise wa atarashikute kirei desu ga, ohiru wa konde imasu.",
             note: "が menghubungkan dua informasi yang saling kontras. Dibandingkan けど yang sering digunakan dalam percakapan, が lebih sering muncul dalam tulisan atau situasi yang lebih formal.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#A8D5B5]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#A8D5B5]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#A8D5B5]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

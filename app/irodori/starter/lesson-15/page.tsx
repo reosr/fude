@@ -400,29 +400,37 @@ const floorGuide = [
     floor: "Lantai 4",
     reading: "よんかい · yonkai",
     name: "家電・生活用品",
+    nameRomaji: "Kaden・seikatsu youhin",
     meaning: "Elektronik rumah tangga dan perlengkapan sehari-hari",
     items: "電池・懐中電灯・延長コード・お弁当箱",
+    itemsRomaji: "Denchi・kaichuu dentou・enchou koodo・obentoubako",
   },
   {
     floor: "Lantai 3",
     reading: "さんがい · sangai",
     name: "本・文房具・ホビー",
+    nameRomaji: "Hon・bunbougu・hobii",
     meaning: "Buku, alat tulis, dan hobi",
     items: "ノート・ボールペン・本・おもちゃ",
+    itemsRomaji: "Nooto・boorupen・hon・omocha",
   },
   {
     floor: "Lantai 2",
     reading: "にかい · nikai",
     name: "ファッション",
+    nameRomaji: "Fasshon",
     meaning: "Pakaian dan aksesori",
     items: "傘・バッグ・帽子・くつ下",
+    itemsRomaji: "Kasa・baggu・boushi・kutsushita",
   },
   {
     floor: "Lantai 1",
     reading: "いっかい · ikkai",
     name: "食品・サービス",
+    nameRomaji: "Shokuhin・saabisu",
     meaning: "Makanan dan layanan",
     items: "食品・サービスカウンター",
+    itemsRomaji: "Shokuhin・saabisu kauntaa",
   },
 ];
 
@@ -570,8 +578,8 @@ export default function IrodoriPemulaLessonFifteenPage() {
             <article key={floor.floor} className="flex flex-col gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3 sm:flex-row sm:items-center">
               <div className="flex size-14 shrink-0 items-center justify-center rounded-lg border border-[#D6AD4F]/25 bg-[#D6AD4F]/10 font-mincho text-xl font-bold text-[#E7D2A1]">{floor.floor}</div>
               <div className="min-w-0 flex-1">
-                <JapaneseReading allowIndexFallback translation={floor.meaning} contentClassName="font-mincho text-base font-bold leading-relaxed text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#D9B66D]" translationClassName="mt-1 text-[10px] leading-5 text-[#A9A398]">{floor.name}</JapaneseReading>
-                <JapaneseReading allowIndexFallback contentClassName="mt-2 font-mincho text-xs leading-6 text-[#CFC8BA]" kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]" romajiClassName="mt-1 text-[10px] italic text-[#D9B66D]">{floor.items}</JapaneseReading>
+                <JapaneseReading allowIndexFallback romaji={floor.nameRomaji} translation={floor.meaning} contentClassName="font-mincho text-base font-bold leading-relaxed text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#D9B66D]" translationClassName="mt-1 text-[10px] leading-5 text-[#A9A398]">{floor.name}</JapaneseReading>
+                <JapaneseReading allowIndexFallback romaji={floor.itemsRomaji} contentClassName="mt-2 font-mincho text-xs leading-6 text-[#CFC8BA]" kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]" romajiClassName="mt-1 text-[10px] italic text-[#D9B66D]">{floor.items}</JapaneseReading>
               </div>
             </article>
           ))}
@@ -618,31 +626,35 @@ export default function IrodoriPemulaLessonFifteenPage() {
             title: "01 · Menyatakan barang yang diinginkan",
             pattern: "N が ほしいんですが…",
             example: <><ruby>電池<rt>でんち</rt></ruby>がほしいんですが…。</>,
+            romaji: "Denchi ga hoshii n desu ga...",
             note: "ほしい berarti ingin atau membutuhkan sesuatu. Barang yang diinginkan memakai partikel が. Akhiran んですが menjelaskan keadaan kita dan membuka percakapan untuk meminta bantuan atau saran.",
           },
           {
             title: "02 · Menanyakan tempat membeli",
             pattern: "どこで買えますか？",
             example: <>ノートはどこで<ruby>買<rt>か</rt></ruby>えますか？</>,
+            romaji: "Nooto wa doko de kaemasu ka?",
             note: "Gunakan どこで買えますか untuk menanyakan di mana barang dapat dibeli. Pada tingkat ini, hafalkan 買えます sebagai satu ungkapan praktis; bentuk potensialnya dipelajari lebih lanjut pada tahap berikutnya.",
           },
           {
             title: "03 · Menanyakan lokasi barang di toko",
             pattern: "N は どこですか？ ／ N は どこにありますか？ ／ N は 何階ですか？",
             example: <>カメラは<ruby>何階<rt>なんがい</rt></ruby>ですか？ ／ スマホケースはどこにありますか？</>,
+            romaji: "Kamera wa nangai desu ka? / Sumaho keesu wa doko ni arimasu ka?",
             note: "Pilih pertanyaan sesuai informasi yang diperlukan: tempat secara umum, lokasi barang, atau lantai tempat barang dijual. Staf dapat menjawab secara sopan dengan 2階にございます atau ご案内します.",
           },
           {
             title: "04 · Memberi komentar dengan kata sifat",
             pattern: "ナA-ですね ／ イA-いですね ／ ナA！ ／ イA-い！",
             example: <>このバッグ、かっこいいですね。／ この<ruby>店<rt>みせ</rt></ruby>、きれいですね。／ かわいい！</>,
+            romaji: "Kono baggu, kakkoii desu ne. / Kono mise, kirei desu ne. / Kawaii!",
             note: "kata sifat -i memakai bentuk い sebelum ですね, misalnya 安いですね. kata sifat -na memakai な sebelum kata benda, misalnya きれいな店. Saat berkomentar singkat, bentuk ですね dapat dihilangkan: かわいい！ atau すてき！.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B8860B]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

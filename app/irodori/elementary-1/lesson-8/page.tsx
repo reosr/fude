@@ -521,38 +521,38 @@ export default function IrodoriElementaryOneLessonEightPage() {
           {
             title: "01 · Menanyakan apakah sesuatu sudah dilakukan",
             pattern: "もう V-ましたか？",
-            example: <>新しい博物館、もう行きましたか。／ もう昼ご飯を食べましたか。</>,
+            example: <>新しい博物館、もう行きましたか。／ もう昼ご飯を食べましたか。</>, romaji: "Atarashii hakubutsukan, mou ikimashita ka? / Mou hirugohan o tabemashita ka?",
             note: "もう berarti sudah. Gunakan pola ini untuk menanyakan apakah kegiatan yang diharapkan sudah dilakukan. Jawaban positif: はい、行きました. Jawaban negatif yang umum: いいえ、まだです (belum).",
           },
           {
             title: "02 · Menanyakan pengalaman",
             pattern: "V-たことがありますか？",
-            example: <>野球をしたことがありますか。／ 富士山に登ったことがありますか。</>,
+            example: <>野球をしたことがありますか。／ 富士山に登ったことがありますか。</>, romaji: "Yakyuu o shita koto ga arimasu ka? / Fujisan ni nobotta koto ga arimasu ka?",
             note: "Tambahkan ことがあります setelah kata kerja bentuk タ untuk menanyakan pengalaman. Bentuk タ dibentuk dari bentuk テ: して → した, 見て → 見た, 行って → 行った. Jawaban: はい、あります／いいえ、ありません. Pola ini menanyakan pengalaman, bukan apakah kegiatan sudah dilakukan kali ini.",
           },
           {
             title: "03 · Mengajak seseorang melakukan kegiatan",
             pattern: "V-ます (hapus ます) + に行きませんか？",
-            example: <>いっしょに試合を見に行きませんか。／ 食べに行きませんか。</>,
+            example: <>いっしょに試合を見に行きませんか。／ 食べに行きませんか。</>, romaji: "Issho ni shiai o mi ni ikimasen ka? / Tabe ni ikimasen ka?",
             note: "Pola ini digunakan untuk mengajak seseorang pergi melakukan suatu kegiatan. Ambil bentuk ます, hilangkan ます, lalu tambahkan に行きませんか: 見ます → 見に行きませんか, 食べます → 食べに行きませんか.",
           },
           {
             title: "04 · Menyatakan sebelum dan sesudah",
             pattern: "N の前に、～ ／ N のあとで、～",
-            example: <>食事の前に、お金を用意します。／ 買い物のあとで、公園に行きます。</>,
+            example: <>食事の前に、お金を用意します。／ 買い物のあとで、公園に行きます。</>, romaji: "Shokuji no mae ni, okane o youi shimasu. / Kaimono no ato de, kouen ni ikimasu.",
             note: "Nの前に berarti sebelum kegiatan atau waktu yang disebutkan. Nのあとで berarti setelahnya. Perhatikan urutannya: 食事の前に berarti sebelum makan, sedangkan 食事のあとで berarti setelah makan.",
           },
           {
             title: "05 · Menyampaikan keinginan sebagai pembuka permintaan",
             pattern: "V-たいんですが…",
-            example: <>新しい運動靴を買いたいんですが…。／ 博物館に行きたいんですが…。</>,
+            example: <>新しい運動靴を買いたいんですが…。／ 博物館に行きたいんですが…。</>, romaji: "Atarashii undougutsu o kaitai n desu ga... / Hakubutsukan ni ikitai n desu ga...",
             note: "Gunakan bentuk V-たい untuk menyampaikan apa yang ingin dilakukan, lalu tambahkan んですが sebagai pembuka yang halus sebelum bertanya atau meminta bantuan. Contoh: 買います → 買いたいんですが… (Saya ingin membeli…).",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#8EAE93]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

@@ -70,14 +70,17 @@ const content: IrodoriLessonContent = {
     paragraphs: [
       {
         japanese: <>このマンガの主人公は、田舎の町に引っ越してきた高校生です。新しい学校で友達を作りながら、町で起きる小さな問題を解決していきます。</>,
+        romaji: "Kono manga no shujinkou wa, inaka no machi ni hikkoshite kita koukousei desu. Atarashii gakkou de tomodachi o tsukurinagara, machi de okiru chiisana mondai o kaiketsu shite ikimasu.",
         translation: "Tokoh utama manga ini adalah seorang siswa SMA yang pindah ke sebuah kota kecil. Sambil mencari teman di sekolah barunya, ia menyelesaikan berbagai masalah kecil yang terjadi di kota itu.",
       },
       {
         japanese: <>ストーリーに深みがあるし、登場人物の気持ちもよくわかります。絵もきれいで、特に季節の変化を表す場面が印象的でした。</>,
+        romaji: "Sutoorii ni fukami ga aru shi, toujoujinbutsu no kimochi mo yoku wakarimasu. E mo kirei de, toku ni kisetsu no henka o arawasu bamen ga inshouteki deshita.",
         translation: "Ceritanya memiliki kedalaman dan perasaan para tokohnya juga mudah dipahami. Gambarnya indah, terutama adegan yang menggambarkan pergantian musim sangat berkesan.",
       },
       {
         japanese: <>少しゆっくり進むところもありますが、最後まで読むと、主人公の成長に感動します。続きがとても楽しみです。</>,
+        romaji: "Sukoshi yukkuri susumu tokoro mo arimasu ga, saigo made yomu to, shujinkou no seichou ni kandou shimasu. Tsuzuki ga totemo tanoshimi desu.",
         translation: "Ada bagian yang alurnya sedikit lambat, tetapi setelah membacanya sampai akhir, perkembangan tokoh utamanya terasa mengharukan. Saya sangat menantikan kelanjutannya.",
       },
     ],
@@ -145,25 +148,25 @@ const content: IrodoriLessonContent = {
     {
       title: "01 · Meminta persetujuan atau memastikan pendapat lawan bicara",
       pattern: "S（普通形）でしょう？",
-      example: <>この映画、おもしろかったでしょう？<br />あの場面は、迫力があったでしょう？</>,
+      example: <>この映画、おもしろかったでしょう？<br />あの場面は、迫力があったでしょう？</>, romaji: "Kono eiga, omoshirokatta deshou? / Ano bamen wa, hakuryoku ga atta deshou?",
       note: "でしょう？ digunakan ketika pembicara merasa sesuatu itu benar atau menarik, lalu meminta persetujuan lawan bicara. Intonasinya naik di akhir kalimat. Pola ini umum dipakai kepada teman atau keluarga. Hindari memakainya kepada atasan atau orang yang perlu dihormati karena bisa terdengar terlalu akrab.",
     },
     {
       title: "02 · Menjelaskan isi sebuah karya secara santai",
       pattern: "S（普通形）って N",
-      example: <>主人公が仲間と町を守るって話です。<br />歴史を変えようとする敵と戦うってゲームです。</>,
+      example: <>主人公が仲間と町を守るって話です。<br />歴史を変えようとする敵と戦うってゲームです。</>, romaji: "Shujinkou ga nakama to machi o mamoru tte hanashi desu. / Rekishi o kaeyou to suru teki to tatakau tte geemu desu.",
       note: "って dipakai dalam percakapan santai untuk menjelaskan isi atau gambaran suatu karya. Bentuk ini dapat disambungkan dengan kalimat bentuk biasa. Dalam tulisan atau situasi formal, gunakan という. Perhatikan juga bahwa って memiliki fungsi lain dalam percakapan, jadi pahami maknanya dari konteks.",
     },
     {
       title: "03 · Menyampaikan kesan secara lebih halus",
       pattern: "S（普通形）気がする／ナA-な気がする",
-      example: <>最後の場面は、少し短かった気がします。<br />この作品は、前よりおもしろくなった気がする。</>,
+      example: <>最後の場面は、少し短かった気がします。<br />この作品は、前よりおもしろくなった気がする。</>, romaji: "Saigo no bamen wa, sukoshi mijikakatta ki ga shimasu. / Kono sakuhin wa, mae yori omoshiroku natta ki ga suru.",
       note: "気がする digunakan untuk mengutarakan kesan atau pendapat secara lebih lembut. Ungkapan ini berguna saat menyampaikan kritik atau pendapat yang mungkin tidak sama dengan orang lain. Untuk kata sifat-na, gunakan bentuk な sebelum 気がする.",
     },
     {
       title: "04 · Menghubungkan beberapa alasan atau informasi",
       pattern: "Sし、Sし／それに／あと",
-      example: <>映像がきれいだし、音楽もいいし、何度見ても楽しめます。<br />それに、登場人物も魅力的です。</>,
+      example: <>映像がきれいだし、音楽もいいし、何度見ても楽しめます。<br />それに、登場人物も魅力的です。</>, romaji: "Eizou ga kirei da shi, ongaku mo ii shi, nando mite mo tanoshimemasu. / Sore ni, toujoujinbutsu mo miryokuteki desu.",
       note: "し dapat menghubungkan beberapa alasan atau ciri yang mendukung pendapat. それに menambahkan informasi lain, sedangkan あと sering dipakai untuk menambahkan hal berikutnya dalam percakapan. Jangan menumpuk terlalu banyak alasan dalam satu kalimat; pisahkan agar penjelasan mudah diikuti.",
     },
   ],
@@ -172,6 +175,7 @@ const content: IrodoriLessonContent = {
     instruction: "Tulislah ulasan pendek tentang film, drama, manga, game, atau musik yang kamu kenal. Sebutkan jenis karyanya, kesan umum, bagian yang kamu sukai, lalu tambahkan satu pendapat dengan 気がする bila ingin menyampaikannya secara lebih halus.",
     exampleLabel: "CONTOH ORISINAL FUDE",
     exampleJapanese: <>このドラマは、とてもおもしろかったです。主人公の演技がよかったし、音楽もすばらしかったです。最後は少し急だった気がします。</>,
+    romaji: "Kono dorama wa, totemo omoshirokatta desu. Shujinkou no engi ga yokatta shi, ongaku mo subarashikatta desu. Saigo wa sukoshi kyuu datta ki ga shimasu.",
     exampleTranslation: "Drama ini sangat menarik. Akting tokoh utamanya bagus dan musiknya juga luar biasa. Menurut saya, bagian akhirnya terasa sedikit terburu-buru.",
     placeholder: "この映画は、とてもよかったです。...",
   },

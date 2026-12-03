@@ -770,38 +770,38 @@ export default function IrodoriElementaryTwoLessonSixPage() {
           {
             title: "01 · Menyatakan rencana",
             pattern: "V-るつもりです",
-            example: <>明日は京都へ行くつもりです。<br />来週、旅行するつもりです。</>,
+            example: <>明日は京都へ行くつもりです。<br />来週、旅行するつもりです。</>, romaji: "Ashita wa Kyouto e iku tsumori desu. / Raishuu, ryokou suru tsumori desu.",
             note: "Gunakan kata kerja bentuk kamus sebelum つもりです untuk menyatakan niat atau rencana yang sudah dipikirkan. 行く menjadi 行くつもりです; 旅行する menjadi 旅行するつもりです.",
           },
           {
             title: "02 · Menyatakan pengalaman yang berhasil atau tidak berhasil",
             pattern: "V-可能形-て、～ ／ V-可能形-なくて、～",
-            example: <>いろいろなところに行けて、よかったです。<br />海で泳げなくて、残念でした。</>,
+            example: <>いろいろなところに行けて、よかったです。<br />海で泳げなくて、残念でした。</>, romaji: "Iroiro na tokoro ni ikete, yokatta desu. / Umi de oyogenakute, zannen deshita.",
             note: "Bentuk potensial dalam bentuk て menghubungkan pengalaman yang berhasil dilakukan dengan kesan. Bentuk なくて menyatakan hal yang tidak dapat dilakukan dan dapat menjadi alasan perasaan kecewa.",
           },
           {
             title: "03 · Menyebut beberapa alasan atau fakta",
             pattern: "S1し、S2し、～",
-            example: <>海で泳げたし、景色もきれいだったし、楽しかったです。</>,
+            example: <>海で泳げたし、景色もきれいだったし、楽しかったです。</>, romaji: "Umi de oyogeta shi, keshiki mo kirei datta shi, tanoshikatta desu.",
             note: "～し digunakan untuk menambahkan beberapa alasan atau fakta. Bentuk ini membantu menjelaskan mengapa suatu pengalaman terasa menyenangkan, menarik, atau sebaliknya.",
           },
           {
             title: "04 · Menjelaskan waktu terjadinya sesuatu",
             pattern: "V-る ／ V-ている ／ V-た とき",
-            example: <>旅行に行くとき、切符を買います。<br />電車に乗っているとき、音楽を聞きました。<br />家に帰ったとき、写真を見ました。</>,
+            example: <>旅行に行くとき、切符を買います。<br />電車に乗っているとき、音楽を聞きました。<br />家に帰ったとき、写真を見ました。</>, romaji: "Ryokou ni iku toki, kippu o kaimasu. / Densha ni notte iru toki, ongaku o kikimashita. / Ie ni kaetta toki, shashin o mimashita.",
             note: "V-るとき menunjuk waktu sebelum atau saat akan melakukan tindakan; V-ているとき berarti ketika tindakan sedang berlangsung; V-たとき menunjuk saat setelah tindakan terjadi.",
           },
           {
             title: "05 · Menyebut teman dan jumlah orang",
             pattern: "人 + と + jumlah orang + で",
-            example: <>友だちと二人で京都へ行きました。<br />家族と四人で旅行するつもりです。</>,
+            example: <>友だちと二人で京都へ行きました。<br />家族と四人で旅行するつもりです。</>, romaji: "Tomodachi to futari de Kyouto e ikimashita. / Kazoku to yonin de ryokou suru tsumori desu.",
             note: "Pola ini menjelaskan dengan siapa bepergian dan jumlah keseluruhan orang, termasuk pembicara. 友だちと二人で berarti saya dan seorang teman, total dua orang.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#E7C58C]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#E7C58C]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#E7C58C]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

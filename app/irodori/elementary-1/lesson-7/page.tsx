@@ -523,26 +523,26 @@ export default function IrodoriElementaryOneLessonSevenPage() {
           {
             title: "01 · Mengusulkan waktu atau tempat",
             pattern: "N はどうですか？",
-            example: <>午後二時はどうですか。／ 駅の東口はどうですか。</>,
+            example: <>午後二時はどうですか。／ 駅の東口はどうですか。</>, romaji: "Gogo ni ji wa dou desu ka? / Eki no higashiguchi wa dou desu ka?",
             note: "Gunakan pola ini untuk mengusulkan pilihan dan menanyakan pendapat lawan bicara. N dapat berupa kata yang menunjukkan waktu atau tempat. Contoh: 明日の午前十時はどうですか (Bagaimana kalau besok pukul sepuluh pagi?).",
           },
           {
             title: "02 · Menawarkan pilihan alternatif",
             pattern: "N でもいいですか？",
-            example: <>三時でもいいですか。／ カフェの前でもいいですか。</>,
+            example: <>三時でもいいですか。／ カフェの前でもいいですか。</>, romaji: "Sanji demo ii desu ka? / Kafe no mae demo ii desu ka?",
             note: "Gunakan pola ini ketika pilihan pertama kurang cocok dan kamu ingin mengusulkan alternatif. N dapat berupa waktu atau tempat. Ungkapan ini menanyakan apakah pilihan baru dapat diterima, bukan memaksakan keputusan.",
           },
           {
             title: "03 · Menyampaikan sebab atau alasan",
             pattern: "N で、～ / V-て、～",
-            example: <>事故で電車が止まりました。／ 道に迷って、少し遅れます。</>,
+            example: <>事故で電車が止まりました。／ 道に迷って、少し遅れます。</>, romaji: "Jiko de densha ga tomarimashita. / Michi ni mayotte, sukoshi okuremasu.",
             note: "Kata benda + で dan kata kerja bentuk ～て dapat menunjukkan alasan untuk peristiwa berikutnya. Contoh: 事故で (karena insiden), 電車が止まりました (kereta berhenti); 寝坊して (karena bangun kesiangan), 今から急ぎます (sekarang akan bergegas).",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#8EAE93]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

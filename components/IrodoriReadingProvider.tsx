@@ -6,7 +6,7 @@ const IrodoriReadingModeContext = createContext(false);
 
 export function IrodoriReadingProvider({ children }: { children: ReactNode }) {
   return (
-    <IrodoriReadingModeContext.Provider value={false}>
+    <IrodoriReadingModeContext.Provider value={true}>
       {children}
     </IrodoriReadingModeContext.Provider>
   );

@@ -876,32 +876,32 @@ export default function IrodoriElementaryTwoLessonThreePage() {
           {
             title: "01 · Menjelaskan alasan dengan sopan",
             pattern: "S1 ので、S2",
-            example: <>エビのアレルギーがあるので、食べられないんです。<br />この店は人気なので、いつも混んでいます。</>,
+            example: <>エビのアレルギーがあるので、食べられないんです。<br />この店は人気なので、いつも混んでいます。</>, romaji: "Ebi no arerugii ga aru node, taberarenai n desu. / Kono mise wa ninki na node, itsumo konde imasu.",
             note: "ので menghubungkan alasan dan hasilnya. Kata kerja dan kata sifat dapat memakai bentuk biasa sebelum ので. Kata benda dan kata sifat-na menggunakan なので, misalnya 人気店なので atau 静かなので. Dibandingkan から, ので sering terdengar lebih halus ketika menyampaikan alasan pribadi.",
           },
           {
             title: "02 · Meminta konfirmasi atas dugaan",
             pattern: "S よね",
-            example: <>この料理、卵が入っていますよね。<br />予約は午後6時からですよね。</>,
+            example: <>この料理、卵が入っていますよね。<br />予約は午後6時からですよね。</>, romaji: "Kono ryouri, tamago ga haitte imasu yo ne. / Yoyaku wa gogo rokuji kara desu yo ne.",
             note: "よね digunakan ketika pembicara memiliki dugaan dan ingin memastikan hal itu kepada lawan bicara. Berbeda dengan pertanyaan netral, ungkapan ini menunjukkan bahwa pembicara memperkirakan jawabannya.",
           },
           {
             title: "03 · Menyatakan pilihan",
             pattern: "N でお願いします ／ N でだいじょうぶです",
-            example: <>テーブルでお願いします。<br />ご飯は普通でだいじょうぶです。<br />じゃあ、野菜カレーで。</>,
+            example: <>テーブルでお願いします。<br />ご飯は普通でだいじょうぶです。<br />じゃあ、野菜カレーで。</>, romaji: "Teeburu de onegaishimasu. / Gohan wa futsuu de daijoubu desu. / Jaa, yasai karee de.",
             note: "Nで dipakai untuk menjawab pilihan yang ditawarkan, seperti tempat duduk, menu, atau ukuran porsi. Ungkapan ini sering diikuti お願いします atau だいじょうぶです.",
           },
           {
             title: "04 · Menyampaikan informasi utama",
             pattern: "ナA-な／イA-い／V-る のは、Nです",
-            example: <>人気があるのは、チキン定食です。<br />おいしいのは、野菜カレーです。<br />一番安いのは、野菜うどんです。</>,
+            example: <>人気があるのは、チキン定食です。<br />おいしいのは、野菜カレーです。<br />一番安いのは、野菜うどんです。</>, romaji: "Ninki ga aru no wa, chikin teishoku desu. / Oishii no wa, yasai karee desu. / Ichiban yasui no wa, yasai udon desu.",
             note: "Pola ～のは、Nです dipakai untuk menempatkan informasi utama di bagian akhir kalimat. Bagian sebelum のは menjelaskan kondisi atau hal yang sedang dibicarakan, lalu N menyebutkan jawabannya.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#A8D5B5]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#A8D5B5]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#A8D5B5]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}

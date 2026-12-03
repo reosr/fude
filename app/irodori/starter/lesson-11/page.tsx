@@ -641,37 +641,42 @@ export default function IrodoriPemulaLessonElevenPage() {
             title: "01 · Menanyakan informasi tentang hobi",
             pattern: "N は 何ですか？",
             example: <><ruby>趣味<rt>しゅみ</rt></ruby>は、<ruby>何<rt>なん</rt></ruby>ですか？</>,
+            romaji: "Shumi wa, nan desu ka?",
             note: "何 dibaca なん dalam pola 何ですか. Jika diikuti partikel seperti を atau が, biasanya dibaca なに.",
           },
           {
             title: "02 · Menanyakan jenis atau macam",
             pattern: "どんな N",
             example: <>どんな<ruby>映画<rt>えいが</rt></ruby>が<ruby>好<rt>す</rt></ruby>きですか？</>,
+            romaji: "Donna eiga ga suki desu ka?",
             note: "どんな diletakkan tepat sebelum kata benda untuk menanyakan jenis atau karakteristiknya.",
           },
           {
             title: "03 · Menyatakan tingkat kesukaan",
             pattern: "あまり + bentuk negatif",
             example: <>スポーツは、あまり<ruby>好<rt>す</rt></ruby>きじゃないです。</>,
+            romaji: "Supootsu wa, amari suki ja nai desu.",
             note: "あまり biasanya dipakai bersama bentuk negatif. Untuk sangat suka, gunakan とても好き atau 大好き.",
           },
           {
             title: "04 · Menyatakan frekuensi kegiatan",
             pattern: "いつも／たいてい／よく／ときどき + Vます",
             example: <>たいてい、<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。</>,
+            romaji: "Taitei, hon o yomimasu.",
             note: "あまり dan ぜんぜん digunakan bersama bentuk negatif seperti 読みません atau しません.",
           },
           {
             title: "05 · Dengan siapa dan di mana kegiatan dilakukan",
             pattern: "orang と tempat で Vます",
             example: <><ruby>友<rt>とも</rt></ruby>だちと<ruby>公園<rt>こうえん</rt></ruby>で<ruby>散歩<rt>さんぽ</rt></ruby>します。</>,
+            romaji: "Tomodachi to kouen de sanpo shimasu.",
             note: "と menunjukkan teman melakukan kegiatan bersama. で menunjukkan tempat kegiatan berlangsung.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B8860B]">{item.title}</p>
             <p className="mt-2 font-mincho text-lg text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
