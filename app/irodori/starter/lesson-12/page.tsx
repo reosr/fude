@@ -595,37 +595,42 @@ export default function IrodoriPemulaLessonTwelvePage() {
             title: "01 · Menyebut tanggal, tempat, dan acara",
             pattern: "【waktu】に【tempat】で【acara】があります",
             example: <><ruby>日曜日<rt>にちようび</rt></ruby>に、<ruby>公園<rt>こうえん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>のイベントがあります。</>,
+            romaji: "Nichiyoubi ni, kouen de hon no ibento ga arimasu.",
             note: "に menandai tanggal atau waktu. で menandai tempat berlangsungnya acara. Kata seperti 明日, 今日, dan 来週 biasanya tidak memakai に.",
           },
           {
             title: "02 · Pergi ke sebuah acara",
             pattern: "N に 行きます",
             example: <><ruby>来週<rt>らいしゅう</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。</>,
+            romaji: "Raishuu, eiga ni ikimasu.",
             note: "に setelah kata benda seperti 映画, パーティー, atau 試合 menunjukkan tujuan kegiatan bersama kata kerja 行きます.",
           },
           {
             title: "03 · Mengajak seseorang",
             pattern: "V-ませんか？",
             example: <>いっしょに<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>きませんか？</>,
+            romaji: "Issho ni eiga o mi ni ikimasen ka?",
             note: "Ubah akhiran ます pada kata kerja bentuk ます menjadi ませんか？ untuk mengundang seseorang dengan sopan.",
           },
           {
             title: "04 · Menyepakati atau mengusulkan",
             pattern: "V-ましょう",
             example: <>はい。いっしょに<ruby>行<rt>い</rt></ruby>きましょう。</>,
+            romaji: "Hai. Issho ni ikimashou.",
             note: "ましょう digunakan untuk mengajak melakukan sesuatu bersama atau menyepakati rencana. 「また今度行きましょう」 berarti ayo pergi lain kali.",
           },
           {
             title: "05 · Menyatakan tujuan pergi dengan kata kerja",
             pattern: "V-ます（buang ます）+ に行きます",
             example: <><ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。／ごはんを<ruby>食<rt>た</rt></ruby>べに<ruby>行<rt>い</rt></ruby>きます。</>,
+            romaji: "Eiga o mi ni ikimasu. / Gohan o tabe ni ikimasu.",
             note: "Ambil bentuk ます, hilangkan ます, lalu tambahkan に行きます: 見ます → 見に行きます, 食べます → 食べに行きます.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B8860B]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
