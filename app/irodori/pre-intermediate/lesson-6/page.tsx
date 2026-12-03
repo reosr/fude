@@ -70,14 +70,17 @@ const content: IrodoriLessonContent = {
     paragraphs: [
       {
         japanese: <>電子レンジを使うと、火を使わなくても、野菜を簡単に調理できます。鍋を使うときより、洗い物が少なくなることもあります。忙しい日や、料理にあまり時間をかけたくないときに便利です。</>,
+        romaji: "Denshi renji o tsukau to, hi o tsukawanakute mo, yasai o kantan ni chouri dekimasu. Nabe o tsukau toki yori, araimono ga sukunaku naru koto mo arimasu. Isogashii hi ya, ryouri ni amari jikan o kaketakunai toki ni benri desu.",
         translation: "Dengan microwave, kita bisa memasak sayuran dengan mudah tanpa menggunakan kompor. Dibandingkan saat memakai panci, peralatan yang harus dicuci juga bisa lebih sedikit. Cara ini praktis pada hari sibuk atau saat tidak ingin menghabiskan banyak waktu untuk memasak.",
       },
       {
         japanese: <>まず、野菜を食べやすい大きさに切ります。電子レンジに対応した皿に入れて、少し水を加えます。電子レンジ対応のラップをふんわりかけてから、様子を見ながら加熱します。材料の種類や量によって、必要な時間は違います。</>,
+        romaji: "Mazu, yasai o tabeyasui ookisa ni kirimasu. Denshi renji ni taiou shita sara ni irete, sukoshi mizu o kuwaemasu. Denshi renji taiou no rappu o funwari kakete kara, yousu o minagara kanetsu shimasu. Zairyou no shurui ya ryou ni yotte, hitsuyou na jikan wa chigaimasu.",
         translation: "Pertama, potong sayuran menjadi ukuran yang mudah dimakan. Masukkan ke piring yang aman digunakan di microwave, lalu tambahkan sedikit air. Tutup secara longgar menggunakan plastik wrap yang khusus untuk microwave, kemudian panaskan sambil memeriksa kondisinya. Waktu yang dibutuhkan berbeda-beda tergantung jenis dan jumlah bahan.",
       },
       {
         japanese: <>加熱した皿は熱くなっているので、取り出すときは気をつけましょう。できた野菜は、スープに入れたり、肉や魚といっしょに食べたりできます。時間があるときに下ごしらえをしておくと、毎日の食事の準備がもっと楽になります。</>,
+        romaji: "Kanetsu shita sara wa atsuku natte iru node, toridasu toki wa ki o tsukemashou. Dekita yasai wa, suupu ni iretari, niku ya sakana to issho ni tabetari dekimasu. Jikan ga aru toki ni shitagoshirae o shite oku to, mainichi no shokuji no junbi ga motto raku ni narimasu.",
         translation: "Piring yang sudah dipanaskan akan menjadi panas, jadi berhati-hatilah saat mengeluarkannya. Sayuran yang sudah matang bisa dimasukkan ke dalam sup atau dimakan bersama daging maupun ikan. Kalau bahan sudah disiapkan sebelumnya saat ada waktu luang, menyiapkan makanan sehari-hari akan menjadi lebih mudah.",
       },
     ],
@@ -172,6 +175,7 @@ const content: IrodoriLessonContent = {
     instruction: "Ceritakan pola makanmu secara umum. Sebutkan makanan yang biasa kamu makan, cara mendapatkan bahan makanan, dan hal yang kamu perhatikan. Tambahkan satu hal yang kamu siapkan sebelumnya dengan V-ておく serta satu kebiasaan yang kadang terjadi dengan がち. Tidak perlu menuliskan informasi pribadi atau kondisi kesehatan.",
     exampleLabel: "CONTOH ORISINAL FUDE",
     exampleJapanese: <>朝はパンと卵を食べます。昼はお弁当を持って行くことが多いです。週末に野菜を切っておくと、平日の料理が楽になります。忙しいと、同じものを食べがちなので、いろいろな食材を使うようにしています。</>,
+    romaji: "Asa wa pan to tamago o tabemasu. Hiru wa obentou o motte iku koto ga ooi desu. Shuumatsu ni yasai o kitte oku to, heijitsu no ryouri ga raku ni narimasu. Isogashii to, onaji mono o tabegachi na node, iroiro na shokuzai o tsukau you ni shite imasu.",
     exampleTranslation: "Pagi hari saya makan roti dan telur. Saat siang, saya sering membawa bekal. Kalau saya memotong sayuran lebih dulu pada akhir pekan, memasak pada hari kerja menjadi lebih mudah. Saat sibuk, saya cenderung makan makanan yang itu-itu saja, jadi saya berusaha menggunakan bahan makanan yang beragam.",
     placeholder: "朝は、よく...",
   },
