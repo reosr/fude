@@ -241,10 +241,10 @@ function mergeIrodoriProgress(
   pending: PendingSyncChange[],
   preferCloud: boolean
 ): IrodoriProgress {
+  if (preferCloud) return normalizeCloudIrodori(cloud);
   if (!cloud) return local;
 
   const cloudProgress = normalizeCloudIrodori(cloud);
-  if (preferCloud) return cloudProgress;
   const completedLessons = mergeUnique(
     local.completedLessons,
     cloudProgress.completedLessons
@@ -349,7 +349,17 @@ function mergeGachaData(
     ? normalizeCloudGacha(cloud.gachaData)
     : null;
 
-  if (preferCloud && cloudData) return cloudData;
+  if (preferCloud) {
+    return cloudData ?? {
+      inventory: {
+        version: 2,
+        badges: {},
+        newBadgeIds: [],
+        updatedAt: 0,
+      },
+      history: [],
+    };
+  }
   if (!cloudData) return localData;
   if (!local.stored.gacha) return cloudData;
   if (sameJson(localData, cloudData)) return cloudData;
@@ -381,29 +391,27 @@ export function mergeFudeData(
   const cloudProgress = cloud.progress;
   const preferCloud = options.preferCloud === true;
 
-  const currentBab = cloudProgress && preferCloud
-    ? Math.max(1, safeNumber(cloudProgress.current_bab, 1))
+  const currentBab = preferCloud
+    ? Math.max(1, safeNumber(cloudProgress?.current_bab, 1))
     : Math.max(
         local.currentBab,
         safeNumber(cloudProgress?.current_bab, 1),
         1
       );
 
-  const xpRewards =
-    cloudProgress && preferCloud
-      ? [...(cloudProgress.xp_rewards ?? [])]
-      : mergeUnique(
-          local.xpRewards,
-          cloudProgress?.xp_rewards ?? []
-        );
+  const xpRewards = preferCloud
+    ? [...(cloudProgress?.xp_rewards ?? [])]
+    : mergeUnique(
+        local.xpRewards,
+        cloudProgress?.xp_rewards ?? []
+      );
 
-  const memorizedKanji =
-    cloudProgress && preferCloud
-      ? [...(cloudProgress.memorized_kanji ?? [])]
-      : mergeUnique(
-          local.memorizedKanji,
-          cloudProgress?.memorized_kanji ?? []
-        );
+  const memorizedKanji = preferCloud
+    ? [...(cloudProgress?.memorized_kanji ?? [])]
+    : mergeUnique(
+        local.memorizedKanji,
+        cloudProgress?.memorized_kanji ?? []
+      );
 
   // Hanya ledger EXP yang benar-benar berubah pada perangkat ini
   // yang boleh ikut digabung. Cache lama tanpa penanda perubahan harus
@@ -499,7 +507,10 @@ export function mergeFudeData(
   let xpBase: number;
   let xpEvents: FudeXpEvent[];
 
-  if (cloudProgress && (!hasPendingLocalXpChange || canRestoreCloudBaseOverStaleLocalLedger)) {
+  if (preferCloud && !cloudProgress) {
+    xpBase = 0;
+    xpEvents = [];
+  } else if (cloudProgress && (!hasPendingLocalXpChange || canRestoreCloudBaseOverStaleLocalLedger)) {
     // Tidak ada perubahan EXP lokal yang menunggu dikirim.
     // Jadikan Cloud sumber kebenaran agar ledger cache lama tidak
     // menghalangi pemulihan progres terbaru di perangkat ini.
@@ -541,10 +552,11 @@ export function mergeFudeData(
   const cloudJlptMap = new Map(
     cloud.jlptResults.map((item) => [item.set_id, item])
   );
-  const allSetIds = new Set([
-    ...localJlptMap.keys(),
-    ...cloudJlptMap.keys(),
-  ]);
+  const allSetIds = new Set(
+    preferCloud
+      ? cloudJlptMap.keys()
+      : [...localJlptMap.keys(), ...cloudJlptMap.keys()]
+  );
   const jlptResults: LocalJlptResult[] = [];
 
   for (const setId of allSetIds) {
@@ -579,24 +591,23 @@ export function mergeFudeData(
     if (result) jlptResults.push({ setId, result });
   }
 
-  const studyProgress: StudyProgress =
-    preferCloud && cloud.studyProgress
-      ? {
-          completedPracticalCategories: [
-            ...cloud.studyProgress.completed_practical_categories,
-          ],
-          completedStories: [...cloud.studyProgress.completed_stories],
-        }
-      : {
-          completedPracticalCategories: mergeUnique(
-            local.studyProgress.completedPracticalCategories,
-            cloud.studyProgress?.completed_practical_categories ?? []
-          ),
-          completedStories: mergeUnique(
-            local.studyProgress.completedStories,
-            cloud.studyProgress?.completed_stories ?? []
-          ),
-        };
+  const studyProgress: StudyProgress = preferCloud
+    ? {
+        completedPracticalCategories: [
+          ...(cloud.studyProgress?.completed_practical_categories ?? []),
+        ],
+        completedStories: [...(cloud.studyProgress?.completed_stories ?? [])],
+      }
+    : {
+        completedPracticalCategories: mergeUnique(
+          local.studyProgress.completedPracticalCategories,
+          cloud.studyProgress?.completed_practical_categories ?? []
+        ),
+        completedStories: mergeUnique(
+          local.studyProgress.completedStories,
+          cloud.studyProgress?.completed_stories ?? []
+        ),
+      };
 
   return {
     profile: mergeProfile(

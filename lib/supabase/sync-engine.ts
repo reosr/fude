@@ -38,11 +38,10 @@ import {
   FUDE_SYNC_ACCOUNT_BOUND_EVENT,
 } from "./account-guard";
 
-function hasSavedCloudAccountData(
+function hasSavedCloudProgressData(
   cloud: Awaited<ReturnType<typeof readCloudFudeData>>
 ): boolean {
   return Boolean(
-    cloud.profile ||
     cloud.progress ||
     cloud.jlptResults.length > 0 ||
     cloud.irodoriProgress ||
@@ -276,7 +275,7 @@ export async function connectAndSyncFudeNow(
 
   if (!getFudeSyncAccount()) {
     const [cloud] = await Promise.all([readCloudFudeData()]);
-    const preferCloud = hasSavedCloudAccountData(cloud);
+    const preferCloud = hasSavedCloudProgressData(cloud);
 
     // Uji penggabungan terlebih dahulu tanpa menyentuh penyimpanan lokal.
     const initialPending = getPendingSyncChanges();
