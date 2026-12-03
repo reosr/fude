@@ -411,7 +411,7 @@ export default function Home() {
       "ください", "なりません", "なら", "とき", "こと", "もの", "ところ",
       "ため", "よう", "ほう", "な",
     ];
-    const honorifics = ["さん", "ちゃん", "くん"];
+    const honorifics = ["さん", "ちゃん", "くん"]; const copulaEndings = ["じゃありませんでした", "ではありませんでした", "じゃありません", "ではありません", "でしょう", "でした", "です"];
 
     const commonWords = [
   // Kata tunjuk dan kata tanya
