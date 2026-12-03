@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:38:11+00:00",
+  "updated_at": "2026-12-03T07:39:40+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -47737,39 +47737,39 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/りゆう.mp3": {
-      "fingerprint": "be9dee93eec144f7d3654138e2c4d9d8a3a83e83df53e1994da074e2aa8385c7",
+      "fingerprint": "c05699af3e2cef6e4810ca1fa87fc09302644e2be8059b470c27e3216474ff41",
       "output": "audio/vocab/りゆう.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.03,
+          "duration_seconds": 0.678,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "りゆう",
           "take": 2,
           "tts_text": "りゆう。",
-          "synthesis_duration_seconds": 0.86,
+          "synthesis_duration_seconds": 0.49,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 1.06,
-            "output_duration_seconds": 1.03,
+            "input_duration_seconds": 0.71,
+            "output_duration_seconds": 0.678,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T10:22:04+00:00",
+      "generated_at": "2026-12-03T07:39:40+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/りょうり.mp3": {

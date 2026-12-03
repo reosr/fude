@@ -222,7 +222,7 @@ export default function Home() {
   const [selectedGroupId, setSelectedGroupId] = useState<string | null>(null);
   const [isLoaded, setIsLoaded] = useState(false);
   
-  const [showQuiz, setShowQuiz] = useState(false);
+  const [showLoginPrompt, setShowLoginPrompt] = useState(false); const [showQuiz, setShowQuiz] = useState(false);
   const [activeKana, setActiveKana] = useState<any>(null);
   const [kanaGridFilter, setKanaGridFilter] = useState<KanaGridFilter>("basic");
   const [grammarQuizData, setGrammarQuizData] = useState<any[] | null>(null); 
