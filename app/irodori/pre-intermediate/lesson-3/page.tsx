@@ -145,19 +145,19 @@ const content: IrodoriLessonContent = {
     {
       title: "01 · Menyampaikan syarat atau kondisi sebelum memberi saran",
       pattern: "S（普通形）なら、～／ナA-なら、～",
-      example: <>静かなところに住みたいなら、北のエリアはどうですか。<br />家賃が安いところがいいなら、このアパートがおすすめです。</>,
+      example: <>静かなところに住みたいなら、北のエリアはどうですか。<br />家賃が安いところがいいなら、このアパートがおすすめです。</>, romaji: "Shizuka na tokoro ni sumitai nara, kita no eria wa dou desu ka? / Yachin ga yasui tokoro ga ii nara, kono apaato ga osusume desu.",
       note: "なら memperkenalkan kondisi atau kebutuhan yang menjadi dasar pertanyaan dan saran. Pola ini dapat mengikuti kata benda maupun kalimat bentuk biasa. Untuk kata sifat-na, gunakan bentuk な sebelum なら, misalnya 静かなら. Dalam pelajaran ini, なら membantu memberi rekomendasi area atau tempat tinggal berdasarkan prioritas orang lain.",
     },
     {
       title: "02 · Menggambarkan sesuatu yang terasa seperti ...",
       pattern: "N っぽい",
-      example: <>この町は、下町っぽい雰囲気ですね。<br />このカフェは、古い日本の家っぽいですね。</>,
+      example: <>この町は、下町っぽい雰囲気ですね。<br />このカフェは、古い日本の家っぽいですね。</>, romaji: "Kono machi wa, shitamachi ppoi fun'iki desu ne. / Kono kafe wa, furui Nihon no ie ppoi desu ne.",
       note: "っぽい menambahkan kesan 'mirip ...' atau 'terasa seperti ...' pada kata benda. Ungkapan ini sering digunakan dalam percakapan santai. Perhatikan perbedaan nuansanya dengan みたい: っぽい biasanya membentuk kata sifat yang menggambarkan ciri atau kesan, sedangkan みたい dapat menyatakan dugaan berdasarkan apa yang diamati.",
     },
     {
       title: "03 · Meminta bantuan dengan cara yang lebih halus",
       pattern: "V-てもらえたら、ありがたいです／助かります／うれしいです",
-      example: <>引っ越しを手伝ってもらえたら、とてもありがたいです。<br />荷物を運ぶのを手伝ってもらえたら、助かります。</>,
+      example: <>引っ越しを手伝ってもらえたら、とてもありがたいです。<br />荷物を運ぶのを手伝ってもらえたら、助かります。</>, romaji: "Hikkoshi o tetsudatte moraetara, totemo arigatai desu. / Nimotsu o hakobu no o tetsudatte moraetara, tasukarimasu.",
       note: "Pola ini digunakan untuk menyampaikan bantuan yang diharapkan dengan sopan. てもらえたら berasal dari bentuk potensial てもらえる yang diikuti たら. Ungkapan ini sering dilanjutkan dengan ありがたいです, 助かります, atau うれしいです. Kalimat juga dapat diakhiri dengan んですが untuk membuat permintaan terdengar lebih lembut.",
     },
   ],
