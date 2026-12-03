@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -6,6 +5,7 @@ import type { User } from "@supabase/supabase-js";
 import { createClient } from "@/lib/supabase/client";
 import { connectAndSyncFudeNow } from "@/lib/supabase/sync-engine";
 import { resetFudeLocalAccountData } from "@/lib/supabase/reset-local";
+import { signInWithGoogleOneTap } from "@/lib/supabase/google-one-tap";
 
 export default function GoogleAuthButton() {
   const supabase = useMemo(() => createClient(), []);
@@ -145,6 +145,36 @@ export default function GoogleAuthButton() {
     };
   }, [supabase]);
 
+  // Login lewat halaman Google biasa (pindah halaman penuh).
+  const startRedirectLogin = async () => {
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: { redirectTo: `${window.location.origin}/auth/callback` },
+    });
+
+    if (error) throw error;
+  };
+
+  // Tombol cadangan di HP: langsung ke halaman Google.
+  const handleRedirectLogin = async () => {
+    loginCompletionStartedRef.current = false;
+    clearNoticeTimer();
+    setNotice("");
+    setBusy(true);
+    setError("");
+
+    try {
+      await startRedirectLogin();
+    } catch (err) {
+      setBusy(false);
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Tidak dapat memulai login Google. Periksa koneksi lalu coba lagi."
+      );
+    }
+  };
+
   const handleGoogleLogin = async () => {
     loginCompletionStartedRef.current = false;
     clearNoticeTimer();
@@ -161,14 +191,22 @@ export default function GoogleAuthButton() {
         "(max-width: 767px)"
       ).matches;
 
-      // Browser mobile menggunakan redirect yang lebih kompatibel.
+      // HP: coba panel akun Google dari bawah layar (One Tap) dulu.
+      // Kalau panel tidak bisa tampil, otomatis pakai halaman Google biasa.
       if (isMobile) {
-        const { error } = await supabase.auth.signInWithOAuth({
-          provider: "google",
-          options: { redirectTo: normalCallback },
-        });
+        const result = await signInWithGoogleOneTap(supabase);
 
-        if (error) throw error;
+        if (result === "success") {
+          await completeLogin();
+          return;
+        }
+
+        if (result === "cancelled") {
+          setBusy(false);
+          return;
+        }
+
+        await startRedirectLogin();
         return;
       }
 
@@ -386,9 +424,19 @@ export default function GoogleAuthButton() {
                     : "Lanjutkan dengan Google"}
                 </button>
 
+                <button
+                  type="button"
+                  onClick={handleRedirectLogin}
+                  disabled={busy}
+                  className="mt-3 w-full py-2 text-xs font-semibold text-[#A3A099] underline-offset-4 transition hover:text-[#EAE6DD] hover:underline disabled:opacity-50 md:hidden"
+                >
+                  Panel akun tidak muncul? Lanjut lewat halaman Google
+                </button>
+
                 <p className="mt-4 text-center text-[11px] leading-5 text-[#817A73]">
-                  Di HP, halaman Google akan terbuka dan kembali ke Fude
-                  setelah login selesai.
+                  Di HP, pilih akun Google dari panel yang muncul. Jika
+                  tidak muncul, halaman Google akan terbuka dan kembali ke
+                  Fude setelah login selesai.
                 </p>
               </>
             )}
