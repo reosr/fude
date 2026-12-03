@@ -214,7 +214,7 @@ const canDos = [
 const vocabRows = [
   ["お知らせ", "おしらせ · oshirase", "Pengumuman atau pemberitahuan"],
   ["掲示板", "けいじばん · keijiban", "Papan informasi"],
-  ["郵便受け", "ゆうびんうけ · yuubinuke", "Kotak surat"],
+  ["郵便受け", "ゆうびんうけ · yuubin'uke", "Kotak surat"],
   ["地域", "ちいき · chiiki", "Lingkungan atau wilayah setempat"],
   ["自治会", "じちかい · jichikai", "Asosiasi warga lingkungan"],
   ["市民センター", "しみんセンター · shimin sentaa", "Pusat komunitas warga"],

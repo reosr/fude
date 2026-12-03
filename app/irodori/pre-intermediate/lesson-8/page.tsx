@@ -92,7 +92,7 @@ const content: IrodoriLessonContent = {
     ["経験", "けいけん · keiken", "Pengalaman"],
     ["自己紹介", "じこしょうかい · jikoshoukai", "Perkenalan diri"],
     ["印象", "いんしょう · inshou", "Kesan"],
-    ["雰囲気", "ふんいき · funiki", "Suasana"],
+    ["雰囲気", "ふんいき · fun'iki", "Suasana"],
     ["遠慮する", "えんりょする · enryo suru", "Sungkan; menahan diri"],
     ["失礼", "しつれい · shitsurei", "Tidak sopan; permisi (sesuai konteks)"],
     ["近く", "ちかく · chikaku", "Dekat; di sekitar"],

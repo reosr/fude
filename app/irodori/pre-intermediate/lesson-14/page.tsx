@@ -57,7 +57,7 @@ const content: IrodoriLessonContent = {
         { speakerId: "akiko", japanese: <>どんなところがすてきだと思いますか。</>, romaji: "Donna tokoro ga suteki da to omoimasu ka?", translation: "Menurutmu, apa hal yang menarik dari dirinya?", audioFileName: "irodori-preintermediate-14-u015.mp3" },
         { speakerId: "yui", japanese: <>だれとでもすぐに話せるところです。それに、困っている人を見ると、いつも声をかけてくれます。</>, romaji: "Dare to demo sugu ni hanaseru tokoro desu. Sore ni, komatte iru hito o miru to, itsumo koe o kakete kuremasu.", translation: "Dia bisa langsung berbicara dengan siapa saja. Selain itu, setiap melihat orang yang kesulitan, dia selalu menyapanya.", audioFileName: "irodori-preintermediate-14-u016.mp3" },
         { speakerId: "akiko", japanese: <>いい友だちですね。少し苦手なところもありますか。</>, romaji: "Ii tomodachi desu ne. Sukoshi nigate na tokoro mo arimasu ka?", translation: "Teman yang baik, ya. Apakah ada sisi dirinya yang sedikit kurang kamu sukai?", audioFileName: "irodori-preintermediate-14-u017.mp3" },
-        { speakerId: "yui", japanese: <>そうですね。少しせっかちなところがあります。でも、相手のことをよく考えてくれる、大切な親友です。</>, romaji: "Sou desu ne. Sukoshi sekkachi na tokoro ga arimasu. Demo, aite no koto o yoku kangaete kureru, taisetsu na shinyuu desu.", translation: "Hmm, dia punya sisi agak tidak sabaran. Namun, dia selalu memikirkan orang lain dan merupakan sahabat yang sangat berarti bagiku.", audioFileName: "irodori-preintermediate-14-u018.mp3" },
+        { speakerId: "yui", japanese: <>そうですね。少しせっかちなところがあります。でも、相手のことをよく考えてくれる、大切な親友です。</>, romaji: "Sou desu ne. Sukoshi sekkachi na tokoro ga arimasu. Demo, aite no koto o yoku kangaete kureru, taisetsu na shin'yuu desu.", translation: "Hmm, dia punya sisi agak tidak sabaran. Namun, dia selalu memikirkan orang lain dan merupakan sahabat yang sangat berarti bagiku.", audioFileName: "irodori-preintermediate-14-u018.mp3" },
       ],
     },
     {
@@ -106,7 +106,7 @@ const content: IrodoriLessonContent = {
     ["愚痴", "ぐち · guchi", "Keluhan; curhat"],
     ["不満", "ふまん · fuman", "Ketidakpuasan"],
     ["仲良し", "なかよし · nakayoshi", "Akrab; teman dekat"],
-    ["親友", "しんゆう · shinyuu", "Sahabat dekat"],
+    ["親友", "しんゆう · shin'yuu", "Sahabat dekat"],
     ["友人", "ゆうじん · yuujin", "Teman; kawan"],
     ["知り合う", "しりあう · shiriau", "Berkenalan"],
     ["気が合う", "きがあう · ki ga au", "Cocok; nyambung"],
@@ -146,7 +146,7 @@ const content: IrodoriLessonContent = {
   kanjiWords: [
     ["悩み", "なやみ · nayami", "Masalah; kekhawatiran"],
     ["相談", "そうだん · soudan", "Konsultasi"],
-    ["親友", "しんゆう · shinyuu", "Sahabat dekat"],
+    ["親友", "しんゆう · shin'yuu", "Sahabat dekat"],
     ["性格", "せいかく · seikaku", "Kepribadian"],
     ["信頼", "しんらい · shinrai", "Kepercayaan"],
     ["不満", "ふまん · fuman", "Ketidakpuasan"],

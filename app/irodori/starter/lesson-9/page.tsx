@@ -279,7 +279,7 @@ const weekdays = [
   { key: "tue", jp: <ruby>火曜日<rt>かようび</rt></ruby>, reading: "kayoubi", label: "Selasa" },
   { key: "wed", jp: <ruby>水曜日<rt>すいようび</rt></ruby>, reading: "suiyoubi", label: "Rabu" },
   { key: "thu", jp: <ruby>木曜日<rt>もくようび</rt></ruby>, reading: "mokuyoubi", label: "Kamis" },
-  { key: "fri", jp: <ruby>金曜日<rt>きんようび</rt></ruby>, reading: "kinyoubi", label: "Jumat" },
+  { key: "fri", jp: <ruby>金曜日<rt>きんようび</rt></ruby>, reading: "kin'youbi", label: "Jumat" },
   { key: "sat", jp: <ruby>土曜日<rt>どようび</rt></ruby>, reading: "doyoubi", label: "Sabtu" },
   { key: "sun", jp: <ruby>日曜日<rt>にちようび</rt></ruby>, reading: "nichiyoubi", label: "Minggu" },
 ];
