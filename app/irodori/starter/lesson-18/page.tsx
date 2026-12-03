@@ -128,7 +128,7 @@ const tripConversation: IrodoriUtterance[] = [
   {
     speakerId: "sota",
     japanese: <>とても<ruby>楽<rt>たの</rt></ruby>しかったです。それに、<ruby>景色<rt>けしき</rt></ruby>もきれいでした。</>,
-    romaji: "Totemo tanoshikatta desu. Soreni, keshiki mo kirei deshita.",
+    romaji: "Totemo tanoshikatta desu. Sore ni, keshiki mo kirei deshita.",
     translation: "Sangat menyenangkan. Pemandangannya juga indah.",
     audioFileName: "irodori-starter-18-a03-l06.mp3",
   },
