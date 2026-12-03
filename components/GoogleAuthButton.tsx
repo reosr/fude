@@ -266,7 +266,7 @@ export default function GoogleAuthButton() {
               {loading
                 ? "Memeriksa akun..."
                 : user
-                  ? "Akun terhubung"
+                  ? `Halo, ${String(user.user_metadata?.full_name ?? user.user_metadata?.name ?? "Pelajar").split(" ")[0]}!`
                   : "Hubungkan akunmu"}
             </h3>
 
