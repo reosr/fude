@@ -236,23 +236,27 @@ function splitSpeechText(text: string, maxLength = 170): string[] {
   return chunks;
 }
 
-function buildSpeechUrl(
-  text: string,
-  language: "ja" | "id",
-  index: number,
-  total: number
-): string {
-  const params = new URLSearchParams({
+function buildSpeechUrls(text: string, language: "ja" | "id"): string[] {
+  const locale = language === "ja" ? "ja-JP" : "id-ID";
+  const primaryParams = new URLSearchParams({
+    client: "gtx",
     ie: "UTF-8",
-    total: String(total),
-    idx: String(index),
-    client: "tw-ob",
-    prev: "input",
-    textlen: String(Array.from(text).length),
+    tl: language,
     q: text,
-    tl: language === "ja" ? "ja-jp" : "id-id",
   });
-  return "https://translate.google.com/translate_tts?" + params.toString();
+  const fallbackParams = new URLSearchParams({
+    client: "tw-ob",
+    ie: "UTF-8",
+    tl: locale,
+    q: text,
+  });
+
+  // Google exposes these as undocumented endpoints. Try the gtx endpoint
+  // first, then the legacy Translate TTS endpoint if the first one is blocked.
+  return [
+    "https://translate.googleapis.com/translate_tts?" + primaryParams.toString(),
+    "https://translate.google.com/translate_tts?" + fallbackParams.toString(),
+  ];
 }
 
 export default function Terjemahan() {
@@ -497,18 +501,16 @@ export default function Terjemahan() {
         return;
       }
 
-      const audio = new Audio(
-        buildSpeechUrl(chunk, language, currentIndex, speechChunksRef.current.length)
-      );
+      const audio = new Audio();
       audio.preload = "auto";
       audio.playbackRate = speed;
       audio.preservesPitch = true;
+      // Google Translate TTS may reject requests that include a page referrer.
+      audio.setAttribute("referrerpolicy", "no-referrer");
       audioRef.current = audio;
-      let fallbackStarted = false;
 
-      const fallback = () => {
-        if (audioRef.current !== audio || fallbackStarted) return;
-        fallbackStarted = true;
+      const fallbackToBrowser = () => {
+        if (audioRef.current !== audio) return;
         audioRef.current = null;
         audio.onended = null;
         audio.onerror = null;
@@ -526,12 +528,31 @@ export default function Terjemahan() {
         speechIndexRef.current += 1;
         playNext();
       };
-      audio.onerror = fallback;
 
-      audio.play().then(
-        () => setIsSpeaking(true),
-        fallback
-      );
+      const urls = buildSpeechUrls(chunk, language);
+      const tryEndpoint = (endpointIndex: number) => {
+        if (audioRef.current !== audio) return;
+        let failureHandled = false;
+        const handleFailure = () => {
+          if (failureHandled || audioRef.current !== audio) return;
+          failureHandled = true;
+          if (endpointIndex + 1 < urls.length) {
+            tryEndpoint(endpointIndex + 1);
+          } else {
+            fallbackToBrowser();
+          }
+        };
+
+        audio.onerror = handleFailure;
+        audio.src = urls[endpointIndex];
+        audio.load();
+        audio.play().then(
+          () => setIsSpeaking(true),
+          handleFailure
+        );
+      };
+
+      tryEndpoint(0);
     };
 
     playNext();
