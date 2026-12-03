@@ -2,7 +2,7 @@
   "schema_version": 1,
   "mode": "random_non_repeating",
   "scope": "manifest_item",
-  "updated_at": "2026-12-03T08:16:41+00:00",
+  "updated_at": "2026-12-03T08:27:31+00:00",
   "items": {
     "irodori-vocab:audio/irodori-vocab/c340c95c2816078b1f406b283e49e8f8.mp3": {
       "default": "fude_default_female"

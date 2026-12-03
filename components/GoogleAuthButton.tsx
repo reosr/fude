@@ -7,6 +7,10 @@ import { connectAndSyncFudeNow } from "@/lib/supabase/sync-engine";
 import { resetFudeLocalAccountData } from "@/lib/supabase/reset-local";
 import { signInWithGoogleOneTap } from "@/lib/supabase/google-one-tap";
 
+// Ubah ke true untuk mencoba panel akun Google (One Tap) di HP.
+// Selama false, HP memakai login lewat halaman Google seperti biasa.
+const USE_ONE_TAP = false;
+
 export default function GoogleAuthButton() {
   const supabase = useMemo(() => createClient(), []);
 
@@ -194,6 +198,11 @@ export default function GoogleAuthButton() {
       // HP: coba panel akun Google dari bawah layar (One Tap) dulu.
       // Kalau panel tidak bisa tampil, otomatis pakai halaman Google biasa.
       if (isMobile) {
+        if (!USE_ONE_TAP) {
+          await startRedirectLogin();
+          return;
+        }
+
         const result = await signInWithGoogleOneTap(supabase);
 
         if (result === "success") {
@@ -424,18 +433,19 @@ export default function GoogleAuthButton() {
                     : "Lanjutkan dengan Google"}
                 </button>
 
-                <button
-                  type="button"
-                  onClick={handleRedirectLogin}
-                  className="mt-3 w-full py-2 text-xs font-semibold text-[#A3A099] underline-offset-4 transition hover:text-[#EAE6DD] hover:underline md:hidden"
-                >
-                  Panel akun tidak muncul? Lanjut lewat halaman Google
-                </button>
+                {USE_ONE_TAP && (
+                  <button
+                    type="button"
+                    onClick={handleRedirectLogin}
+                    className="mt-3 w-full py-2 text-xs font-semibold text-[#A3A099] underline-offset-4 transition hover:text-[#EAE6DD] hover:underline md:hidden"
+                  >
+                    Panel akun tidak muncul? Lanjut lewat halaman Google
+                  </button>
+                )}
 
                 <p className="mt-4 text-center text-[11px] leading-5 text-[#817A73]">
-                  Di HP, pilih akun Google dari panel yang muncul. Jika
-                  tidak muncul, halaman Google akan terbuka dan kembali ke
-                  Fude setelah login selesai.
+                  Di HP, halaman Google akan terbuka dan kembali ke Fude
+                  setelah login selesai.
                 </p>
               </>
             )}
