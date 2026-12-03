@@ -340,7 +340,7 @@ export default function Home() {
 
   const handleComplete = () => {
   // Reward EXP dan token diberikan satu kali per bab.
-  awardChapterCompletionOnce(selectedBab);
+  awardChapterCompletionOnce(selectedBab); if (selectedBab === 1) setShowLoginPrompt(true);
 
   const currentGroup = levelGroups.find(
     (g) => g.id === selectedGroupId
