@@ -572,25 +572,28 @@ export default function IrodoriPemulaLessonFourteenPage() {
             title: "01 · Menanyakan apakah ada fasilitas di dekat sini",
             pattern: "【tempat】に【benda / fasilitas】はありますか？",
             example: <>この<ruby>近<rt>ちか</rt></ruby>くに、ATMはありますか？</>,
+            romaji: "Kono chikaku ni, ATM wa arimasu ka?",
             note: "Pola ini digunakan untuk bertanya apakah suatu fasilitas tersedia di sekitar lokasi. Jawaban dapat berupa 「はい、この先にあります」 (Ya, ada di depan sana) atau 「このビルにはありません」 (Tidak ada di gedung ini). Untuk bertanya lokasi secara langsung, gunakan 「Nはどこですか？」 atau 「Nはどこにありますか？」.",
           },
           {
             title: "02 · Menjelaskan posisi seseorang",
             pattern: "N の【posisi】にいます ／ N の【posisi】です",
             example: <>今、<ruby>改札<rt>かいさつ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にいます。／ コンビニの<ruby>中<rt>なか</rt></ruby>です。</>,
+            romaji: "Ima, kaisatsu no mae ni imasu. / Konbini no naka desu.",
             note: "Sebutkan penanda tempat terlebih dahulu, lalu posisi orang terhadap penanda itu. Contoh posisi: 前 (depan), 後ろ (belakang), 中 (dalam), 横 (samping), 上 (atas), dan 下 (bawah). Bentuk ～です dapat menggantikan ～にいます dalam jawaban singkat.",
           },
           {
             title: "03 · Menyampaikan kesan dengan kata sifat",
             pattern: "ナA-なNですね ／ イA-いNですね",
             example: <><ruby>静<rt>しず</rt></ruby>かな<ruby>公園<rt>こうえん</rt></ruby>ですね。／ <ruby>広<rt>ひろ</rt></ruby>い<ruby>通<rt>とお</rt></ruby>りですね。</>,
+            romaji: "Shizuka na kouen desu ne. / Hiroi toori desu ne.",
             note: "kata sifat -na memakai な sebelum kata benda, seperti にぎやかな通り dan きれいな建物. kata sifat -i memakai bentuk い, seperti 広い公園 dan 高いビル. 大きい dan 小さい juga bisa menjadi 大きな dan 小さな. Tambahan ですね membuat komentar terdengar seperti menyampaikan kesan atau mengajak lawan bicara setuju.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B8860B]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
