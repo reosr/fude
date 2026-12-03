@@ -11,7 +11,7 @@ import LevelBadge from "../../components/LevelBadge";
 import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X, Volume2 } from "lucide-react";
 import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
-import JapaneseReading from "@/components/JapaneseReading";
+import JapaneseReading from "@/components/JapaneseReading"; import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, formatGrammarNotation } from "@/lib/japanese-text";
 
