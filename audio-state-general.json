@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:05:26+00:00",
+  "updated_at": "2026-12-03T00:07:03+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -32617,255 +32617,255 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/しゃしん.mp3": {
-      "fingerprint": "5cc88bc82cece8c84cc5e678fe7c3b5806cc16266eb993ace14bec79f0810d2a",
+      "fingerprint": "31f48c63e8406d1114a7fd3f81c079fba67098ebfda2f29acf24f66c48b272e4",
       "output": "audio/vocab/しゃしん.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.663,
+          "duration_seconds": 0.643,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "しゃしん",
-          "take": 1,
+          "take": 2,
           "tts_text": "しゃしん。",
           "synthesis_duration_seconds": 0.46,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.69,
-            "output_duration_seconds": 0.663,
+            "input_duration_seconds": 0.68,
+            "output_duration_seconds": 0.643,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T18:09:14+00:00",
+      "generated_at": "2026-12-03T00:06:37+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/しゃちょう.mp3": {
-      "fingerprint": "6af6eb394d2a6d05448291a00f4933a12ce6bed03639101acd6abc268b5a8a2d",
+      "fingerprint": "3220d293a2b01eb5b2abbaa77884fca36acdf8776cb8fd95b7476d5055211075",
       "output": "audio/vocab/しゃちょう.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.902,
+          "duration_seconds": 0.79,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "しゃちょう",
           "take": 1,
           "tts_text": "しゃちょう。",
-          "synthesis_duration_seconds": 0.71,
+          "synthesis_duration_seconds": 0.56,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.94,
-            "output_duration_seconds": 0.902,
+            "input_duration_seconds": 0.79,
+            "output_duration_seconds": 0.79,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T18:11:16+00:00",
+      "generated_at": "2026-12-03T00:06:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/しゅうかん.mp3": {
-      "fingerprint": "4167d2a09b9eba7c4221be1f7455f95265f5376bc8f98b616eb7d7db3a4b856e",
+      "fingerprint": "1658b9fd7a3b9bd20e509528d28318668fd2fbafbb7d711c0239818be915b54f",
       "output": "audio/vocab/しゅうかん.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.76,
+          "duration_seconds": 0.778,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "しゅうかん",
           "take": 1,
           "tts_text": "しゅうかん。",
-          "synthesis_duration_seconds": 0.58,
+          "synthesis_duration_seconds": 0.57,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.76,
-            "output_duration_seconds": 0.76,
+            "input_duration_seconds": 0.8,
+            "output_duration_seconds": 0.778,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T18:11:19+00:00",
+      "generated_at": "2026-12-03T00:06:47+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/しゅうしょく.mp3": {
-      "fingerprint": "64a4c3292812f325f3a23aced76884b5100065a2d8baf05b32ba94d4f469ecc4",
+      "fingerprint": "70a302b32b94c7fdf26eefd5459f3cb3f5e1954f5379369603e27e4d76bfdf51",
       "output": "audio/vocab/しゅうしょく.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.975,
+          "duration_seconds": 0.807,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "しゅうしょく",
           "take": 1,
           "tts_text": "しゅうしょく。",
-          "synthesis_duration_seconds": 0.8,
+          "synthesis_duration_seconds": 0.63,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 1.03,
-            "output_duration_seconds": 0.975,
+            "input_duration_seconds": 0.85,
+            "output_duration_seconds": 0.807,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T18:11:23+00:00",
+      "generated_at": "2026-12-03T00:06:52+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/しゅくだい.mp3": {
-      "fingerprint": "5862db6dbc57e27686b0fff690d649c77f1af317a40c177547d23ddd1cc6fcc0",
+      "fingerprint": "ba7588608608c8b6f847a993abf1ba06f95f348d59f0d1e3f4595949d67fdcbe",
       "output": "audio/vocab/しゅくだい.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.897,
+          "duration_seconds": 0.728,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "しゅくだい",
           "take": 1,
           "tts_text": "しゅくだい。",
-          "synthesis_duration_seconds": 0.69,
+          "synthesis_duration_seconds": 0.53,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.95,
-            "output_duration_seconds": 0.897,
+            "input_duration_seconds": 0.75,
+            "output_duration_seconds": 0.728,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T18:11:29+00:00",
+      "generated_at": "2026-12-03T00:06:56+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/しゅっちょう.mp3": {
-      "fingerprint": "d2e711de0da00d4c29ea964e242629ab176cd3b1c65e319a3932db170762b0a2",
+      "fingerprint": "57490dc53b2dd4fad36be193b5010d7bf84953518e5490049f96e5d844b7b068",
       "output": "audio/vocab/しゅっちょう.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.886,
+          "duration_seconds": 0.791,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "しゅっちょう",
           "take": 1,
           "tts_text": "しゅっちょう。",
-          "synthesis_duration_seconds": 0.68,
+          "synthesis_duration_seconds": 0.54,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.93,
-            "output_duration_seconds": 0.886,
+            "input_duration_seconds": 0.8,
+            "output_duration_seconds": 0.791,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T18:11:34+00:00",
+      "generated_at": "2026-12-03T00:06:59+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/しゅっちょうします.mp3": {
-      "fingerprint": "92caa4abefe357ee23759dd45d4749ff5326b837fed0489f0e2f1f5a1ddcc82c",
+      "fingerprint": "df07a9cc5c7614b5f0d79197b3ea898152717a85fa9bdcc4be50c23c3706091b",
       "output": "audio/vocab/しゅっちょうします.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 1.434,
+          "duration_seconds": 1.281,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "しゅっちょうします",
           "take": 1,
           "tts_text": "しゅっちょうします",
-          "synthesis_duration_seconds": 0.97,
+          "synthesis_duration_seconds": 0.9,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 2.03,
-            "output_duration_seconds": 1.434,
+            "input_duration_seconds": 1.71,
+            "output_duration_seconds": 1.281,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-29T18:11:39+00:00",
+      "generated_at": "2026-12-03T00:07:03+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/しゅみ.mp3": {
