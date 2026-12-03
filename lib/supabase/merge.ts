@@ -157,6 +157,23 @@ function mergeProfile(
       typeof cloud.sidebarCollapsed === "boolean"
         ? cloud.sidebarCollapsed
         : (local.sidebarCollapsed ?? false),
+    audioSpeed:
+      typeof cloud.audioSpeed === "number" &&
+      [0.75, 0.85, 0.9, 1, 1.15].includes(cloud.audioSpeed)
+        ? cloud.audioSpeed as FudeProfile["audioSpeed"]
+        : (local.audioSpeed ?? 1),
+    activeVocabularyTrack:
+      cloud.activeVocabularyTrack === "minna" ||
+      cloud.activeVocabularyTrack === "irodori"
+        ? cloud.activeVocabularyTrack
+        : (local.activeVocabularyTrack ?? "minna"),
+    activeIrodoriCourseId:
+      cloud.activeIrodoriCourseId === "starter" ||
+      cloud.activeIrodoriCourseId === "elementary-1" ||
+      cloud.activeIrodoriCourseId === "elementary-2" ||
+      cloud.activeIrodoriCourseId === "pre-intermediate"
+        ? cloud.activeIrodoriCourseId
+        : (local.activeIrodoriCourseId ?? "starter"),
   };
 
   if (preferCloud) {
@@ -175,6 +192,9 @@ function mergeProfile(
     photoPositionY: local.photoPositionY ?? 50,
     photoZoom: local.photoZoom ?? 1,
     sidebarCollapsed: local.sidebarCollapsed ?? false,
+    audioSpeed: local.audioSpeed ?? 1,
+    activeVocabularyTrack: local.activeVocabularyTrack ?? "minna",
+    activeIrodoriCourseId: local.activeIrodoriCourseId ?? "starter",
   };
 
   if (sameJson(localProfile, cloudProfile)) {
@@ -386,10 +406,15 @@ export function mergeFudeData(
   local: LocalFudeSnapshot,
   cloud: CloudFudeData,
   pending: PendingSyncChange[],
-  options: { preferCloud?: boolean } = {}
+  options: {
+    preferCloud?: boolean;
+    preferCloudProfile?: boolean;
+  } = {}
 ): MergedFudeData {
   const cloudProgress = cloud.progress;
   const preferCloud = options.preferCloud === true;
+  const preferCloudProfile =
+    options.preferCloudProfile === true || preferCloud;
 
   const currentBab = preferCloud
     ? Math.max(1, safeNumber(cloudProgress?.current_bab, 1))
@@ -616,7 +641,7 @@ export function mergeFudeData(
       cloud.profileUpdatedAt,
       pending,
       local.stored.profile,
-      preferCloud
+      preferCloudProfile
     ),
     currentBab,
     totalXp,

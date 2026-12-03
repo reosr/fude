@@ -69,6 +69,14 @@ export const JLPT_LEVEL_TOKEN_REWARDS: Record<string, number> = {
 // TYPES
 // =====================================================
 
+export type FudeAudioSpeed = 0.75 | 0.85 | 0.9 | 1 | 1.15;
+export type FudeVocabTrack = "minna" | "irodori";
+export type FudeIrodoriCourseId =
+  | "starter"
+  | "elementary-1"
+  | "elementary-2"
+  | "pre-intermediate";
+
 export interface FudeProfile {
   name: string;
   avatar: string;
@@ -79,6 +87,9 @@ export interface FudeProfile {
   photoPositionY?: number;
   photoZoom?: number;
   sidebarCollapsed?: boolean;
+  audioSpeed?: FudeAudioSpeed;
+  activeVocabularyTrack?: FudeVocabTrack;
+  activeIrodoriCourseId?: FudeIrodoriCourseId;
 }
 
 export interface LevelInfo {
@@ -116,6 +127,9 @@ export const DEFAULT_PROFILE: FudeProfile = {
   photoPositionY: 50,
   photoZoom: 1,
   sidebarCollapsed: false,
+  audioSpeed: 1,
+  activeVocabularyTrack: "minna",
+  activeIrodoriCourseId: "starter",
 };
 
 // =====================================================
@@ -1189,6 +1203,51 @@ export function awardJlptHighScoreBonusOnce(
 // PROFILE
 // =====================================================
 
+function readAudioSpeedPreference(value: unknown): FudeAudioSpeed {
+  const allowed = [0.75, 0.85, 0.9, 1, 1.15];
+  if (typeof value === "number" && allowed.includes(value)) {
+    return value as FudeAudioSpeed;
+  }
+  try {
+    const legacy = Number(localStorage.getItem("fude_audio_speed"));
+    if (allowed.includes(legacy)) return legacy as FudeAudioSpeed;
+  } catch {
+    // Ignore unavailable browser storage and use the default.
+  }
+  return 1;
+}
+
+function readVocabularyTrackPreference(value: unknown): FudeVocabTrack {
+  if (value === "minna" || value === "irodori") return value;
+  try {
+    return localStorage.getItem("fude_active_vocab_track_v1") === "irodori"
+      ? "irodori"
+      : "minna";
+  } catch {
+    return "minna";
+  }
+}
+
+function readIrodoriCoursePreference(value: unknown): FudeIrodoriCourseId {
+  const allowed: FudeIrodoriCourseId[] = [
+    "starter",
+    "elementary-1",
+    "elementary-2",
+    "pre-intermediate",
+  ];
+  if (typeof value === "string" && allowed.includes(value as FudeIrodoriCourseId)) {
+    return value as FudeIrodoriCourseId;
+  }
+  try {
+    const legacy = localStorage.getItem("fude_active_irodori_course_v1");
+    return allowed.includes(legacy as FudeIrodoriCourseId)
+      ? (legacy as FudeIrodoriCourseId)
+      : "starter";
+  } catch {
+    return "starter";
+  }
+}
+
 export function getFudeProfile(): FudeProfile {
   if (typeof window === "undefined") {
     return DEFAULT_PROFILE;
@@ -1203,6 +1262,9 @@ export function getFudeProfile(): FudeProfile {
         // Migrate the old per-browser preference when no profile field exists yet.
         sidebarCollapsed:
           localStorage.getItem("fude_sidebar_collapsed") === "true",
+        audioSpeed: readAudioSpeedPreference(undefined),
+        activeVocabularyTrack: readVocabularyTrackPreference(undefined),
+        activeIrodoriCourseId: readIrodoriCoursePreference(undefined),
       };
     }
 
@@ -1257,6 +1319,9 @@ export function getFudeProfile(): FudeProfile {
         typeof parsed.sidebarCollapsed === "boolean"
           ? parsed.sidebarCollapsed
           : localStorage.getItem("fude_sidebar_collapsed") === "true",
+      audioSpeed: readAudioSpeedPreference(parsed.audioSpeed),
+      activeVocabularyTrack: readVocabularyTrackPreference(parsed.activeVocabularyTrack),
+      activeIrodoriCourseId: readIrodoriCoursePreference(parsed.activeIrodoriCourseId),
     };
   } catch {
     return DEFAULT_PROFILE;

@@ -1,5 +1,7 @@
 "use client";
 
+import { getFudeProfile, saveFudeProfile } from "./gamification";
+
 export type VocabTrack = "minna" | "irodori";
 export type IrodoriCourseId =
   | "starter"
@@ -22,46 +24,35 @@ export function normalizeIrodoriCourseId(value: string): string {
 }
 
 export function getActiveVocabularyTrack(): VocabTrack {
-  if (typeof window === "undefined") return "minna";
-
-  try {
-    return window.localStorage.getItem(ACTIVE_VOCAB_TRACK_KEY) === "irodori"
-      ? "irodori"
-      : "minna";
-  } catch {
-    return "minna";
-  }
+  return getFudeProfile().activeVocabularyTrack ?? "minna";
 }
 
 export function setActiveVocabularyTrack(track: VocabTrack): void {
   if (typeof window === "undefined") return;
-
   try {
     window.localStorage.setItem(ACTIVE_VOCAB_TRACK_KEY, track);
+    saveFudeProfile({ activeVocabularyTrack: track });
   } catch (error) {
     console.warn("Gagal menyimpan jalur kosakata aktif:", error);
   }
 }
 
 export function getActiveIrodoriCourseId(): IrodoriCourseId {
-  if (typeof window === "undefined") return "starter";
-
-  try {
-    const stored = window.localStorage.getItem(ACTIVE_IRODORI_COURSE_KEY);
-    return IRODORI_COURSE_IDS.includes(stored as IrodoriCourseId)
-      ? (stored as IrodoriCourseId)
-      : "starter";
-  } catch {
-    return "starter";
-  }
+  const saved = getFudeProfile().activeIrodoriCourseId;
+  return IRODORI_COURSE_IDS.includes(saved as IrodoriCourseId)
+    ? (saved as IrodoriCourseId)
+    : "starter";
 }
 
 export function setActiveIrodoriCourseId(courseId: IrodoriCourseId): void {
   if (typeof window === "undefined") return;
-
   try {
     window.localStorage.setItem(ACTIVE_IRODORI_COURSE_KEY, courseId);
-    setActiveVocabularyTrack("irodori");
+    window.localStorage.setItem(ACTIVE_VOCAB_TRACK_KEY, "irodori");
+    saveFudeProfile({
+      activeIrodoriCourseId: courseId,
+      activeVocabularyTrack: "irodori",
+    });
   } catch (error) {
     console.warn("Gagal menyimpan level Irodori aktif:", error);
   }
