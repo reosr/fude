@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T11:58:28+00:00",
+  "updated_at": "2026-12-03T11:59:24+00:00",
   "items": {
     "irodori-vocab:audio/irodori-vocab/c340c95c2816078b1f406b283e49e8f8.mp3": {
       "fingerprint": "4ac1700c470e830386bf20dc2e39e3e85a139dd60aa50a22ea592d6b766fb310",
@@ -24660,6 +24660,78 @@
         }
       ],
       "generated_at": "2026-12-03T11:58:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori-vocab:audio/irodori-vocab/eeff83ae76bc6a43bd290be8a0372a6a.mp3": {
+      "fingerprint": "0a669c35c687d76a971081c243e24ec77953a486893acb9e68e28b8f296e9f5d",
+      "output": "audio/irodori-vocab/eeff83ae76bc6a43bd290be8a0372a6a.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.888,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "プレゼント",
+          "take": 1,
+          "tts_text": "プレゼント。",
+          "synthesis_duration_seconds": 0.69,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.95,
+            "output_duration_seconds": 0.888,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-03T11:58:33+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "irodori-vocab:audio/irodori-vocab/57e66f23d021c9e60a808d854ec9254d.mp3": {
+      "fingerprint": "18a65a07afc953a9c746c07b9ec369d5db7d33be518ef71dd6edad241beea608",
+      "output": "audio/irodori-vocab/57e66f23d021c9e60a808d854ec9254d.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.717,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "おにいさん",
+          "take": 2,
+          "tts_text": "おにいさん。",
+          "synthesis_duration_seconds": 0.55,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.78,
+            "output_duration_seconds": 0.717,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-03T11:59:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
