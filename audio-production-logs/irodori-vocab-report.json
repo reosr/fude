@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-03T08:27:33+00:00",
+  "finished_at": "2026-12-03T17:25:08+00:00",
+  "interrupted": false,
+  "requested_items": 1882,
+  "completed_items": 1881,
+  "failed_items": 1,
+  "failures": [
+    {
+      "id": "irodori-vocab:audio/irodori-vocab/c6950d7cc4202c967ca5f94f98e57cb5.mp3",
+      "output": "audio/irodori-vocab/c6950d7cc4202c967ca5f94f98e57cb5.mp3",
+      "error": "[WinError 5] Access is denied: 'D:\\\\fude\\\\audio-state-irodori-vocab.json.tmp' -> 'D:\\\\fude\\\\audio-state-irodori-vocab.json'"
+    }
+  ]
+}
