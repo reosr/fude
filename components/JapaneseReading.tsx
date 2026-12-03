@@ -24,6 +24,7 @@ interface Props {
   showTranslation?: boolean;
   showKanaForKanaOnly?: boolean;
   allowIndexFallback?: boolean;
+  allowAutomaticRomaji?: boolean;
 }
 
 function escapeHtmlText(value: string): string {
@@ -1107,6 +1108,7 @@ export default function JapaneseReading({
   showTranslation = true,
   showKanaForKanaOnly = false,
   allowIndexFallback = false,
+  allowAutomaticRomaji = true,
 }: Props) {
   // String biasa juga dapat diberi ruby, tetapi hanya saat fallback bacaan
   // diizinkan. Soal yang menguji bacaan/penulisan kanji tetap menampilkan target
@@ -1182,7 +1184,7 @@ export default function JapaneseReading({
   const segmentedRomaji = romanizeJapaneseSource(romajiSource);
   const automaticRomaji =
     segmentedRomaji ?? (kanaForRomaji ? toRomaji(toHiragana(kanaForRomaji)) : "");
-  const romanization = explicitRomaji?.trim() || automaticRomaji;
+  const romanization = explicitRomaji?.trim() || (allowAutomaticRomaji ? automaticRomaji : "");
   const consistentRomajiClassName = [
     ...romajiClassName.split(" ").filter((className) => !className.startsWith("text-[#")),
     "text-[#D9B66D]",

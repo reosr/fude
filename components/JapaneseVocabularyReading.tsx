@@ -1,7 +1,6 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { toHiragana, toRomaji } from "wanakana";
 import JapaneseReading from "@/components/JapaneseReading";
 
 interface Props {
@@ -31,14 +30,9 @@ export default function JapaneseVocabularyReading({
   const firstPart = (parts[0] ?? "").trim();
   const hasKana = /[ぁ-ゖァ-ヺ]/.test(firstPart);
   const kana = hasKana ? firstPart : "";
-  // Romaji manual di data lama sengaja tidak dipakai lagi.
-  // Bacaan selalu dibuat dari kana agar tidak mewarisi typo yang diketik manual.
-  const generatedRomaji = kana
-    ? kana === "こんにちは"
-      ? "konnichiwa"
-      : kana === "こんばんは"
-        ? "konbanwa"
-        : toRomaji(toHiragana(kana))
+  // Gunakan romaji yang sudah ditulis dan diperiksa manual pada data pelajaran.
+  const romaji = parts.length > 1
+    ? parts.slice(1).join(" · ").trim()
     : "";
   const needsKana = typeof children === "string"
     ? /[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ0-9０-９]/.test(children)
@@ -55,7 +49,7 @@ export default function JapaneseVocabularyReading({
     return (
       <span className={"block min-w-0 " + wrapperClassName}>
         {kana && <span className={kanaClassName + " block"}>（{kana}）</span>}
-        {generatedRomaji && <span className={consistentRomajiClassName + " block"}>{generatedRomaji}</span>}
+        {romaji && <span className={consistentRomajiClassName + " block"}>{romaji}</span>}
       </span>
     );
   }
@@ -64,7 +58,9 @@ export default function JapaneseVocabularyReading({
     <div className={"min-w-0 " + wrapperClassName}>
       <JapaneseReading
         kana={needsKana ? kana : undefined}
+        romaji={romaji || undefined}
         translation={meaning}
+        allowAutomaticRomaji={false}
         contentClassName={contentClassName}
         kanaClassName={kanaClassName}
         romajiClassName={consistentRomajiClassName}
