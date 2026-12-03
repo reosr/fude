@@ -149,6 +149,7 @@ const content: IrodoriLessonContent = {
     instruction: "Bayangkan AC di tempat tinggalmu tidak berfungsi. Tulis pesan singkat kepada pengelola gedung. Jelaskan nama dan nomor kamar, gejala yang kamu alami, sejak kapan masalah terjadi, lalu tanyakan apakah petugas bisa memeriksanya. Gunakan みたい dan んですが untuk menyampaikan laporan dengan halus. Gunakan informasi rekaan, bukan data pribadi.",
     exampleLabel: "CONTOH ORISINAL FUDE",
     exampleJapanese: <>お世話になっております。205号室のソウタです。エアコンが壊れたみたいなんですが、見てもらえますか。電源は入るんですが、冷たい風が出ません。昨日からです。よろしくお願いします。</>,
+    romaji: "Osewa ni natte orimasu. ni-zero-go goushitsu no Souta desu. Eakon ga kowareta mitai nan desu ga, mite moraemasu ka? Dengen wa hairun desu ga, tsumetai kaze ga demasen. Kinou kara desu. Yoroshiku onegaishimasu.",
     exampleTranslation: "Halo. Saya Sota dari kamar 205. Sepertinya AC saya rusak. Bisakah petugas memeriksanya? Daya listrik menyala, tetapi tidak ada udara dingin yang keluar. Masalah ini terjadi sejak kemarin. Terima kasih atas bantuannya.",
     placeholder: "お世話になっております。〇〇号室の...",
   },
