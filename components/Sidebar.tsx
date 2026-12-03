@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { BookOpen, Languages, Layers, Home, BookA, Sparkles, MessagesSquare } from "lucide-react";
+import { BookOpen, Languages, Layers, Home, BookA, Sparkles, MessagesSquare, PanelLeftClose, PanelLeftOpen } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import ProfilePicture from "./ProfilePicture";
@@ -42,6 +42,21 @@ export default function Sidebar() {
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const [xpFeedback, setXpFeedback] = useState<XpFeedback | null>(null);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [sidebarPreferenceLoaded, setSidebarPreferenceLoaded] = useState(false);
+
+  useEffect(() => {
+    const savedPreference = window.localStorage.getItem("fude_sidebar_collapsed") === "true";
+    setSidebarCollapsed(savedPreference);
+    setSidebarPreferenceLoaded(true);
+  }, []);
+
+  useEffect(() => {
+    if (!sidebarPreferenceLoaded) return;
+
+    document.body.classList.toggle("fude-sidebar-collapsed", sidebarCollapsed);
+    window.localStorage.setItem("fude_sidebar_collapsed", String(sidebarCollapsed));
+  }, [sidebarCollapsed, sidebarPreferenceLoaded]);
 
   const previousXpRef = useRef<number | null>(null);
   const xpFeedbackIdRef = useRef(0);
@@ -223,8 +238,13 @@ export default function Sidebar() {
         </div>
       )}
 
-      <aside className="hidden md:flex md:flex-col md:fixed md:inset-y-0 md:w-64 md:border-r md:border-[#33312E]/50 md:bg-[#1A1918]/80 md:backdrop-blur-xl z-40">
-        <div className="p-6 border-b border-[#33312E]/50 flex items-center gap-3">
+      <aside
+        aria-hidden={sidebarCollapsed}
+        className={`hidden md:flex md:flex-col md:fixed md:inset-y-0 md:left-0 md:border-r md:border-[#33312E]/50 md:bg-[#1A1918]/80 md:backdrop-blur-xl z-40 overflow-hidden transition-[width] duration-300 ease-in-out ${
+          sidebarCollapsed ? "md:w-0 md:border-r-0" : "md:w-64"
+        }`}
+      >
+        <div className="p-6 border-b border-[#33312E]/50 flex items-center gap-3 min-w-0">
           <Image
             src="/logo.webp"
             alt="Logo Fude"
@@ -238,6 +258,15 @@ export default function Sidebar() {
               Nol sampai N1
             </p>
           </div>
+          <button
+            type="button"
+            onClick={() => setSidebarCollapsed(true)}
+            aria-label="Sembunyikan sidebar"
+            title="Sembunyikan sidebar"
+            className="ml-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-[#A3A099] transition-colors hover:bg-[#33312E] hover:text-[#EAE6DD]"
+          >
+            <PanelLeftClose size={18} />
+          </button>
         </div>
 
         <nav className="flex-1 p-3">
@@ -288,6 +317,18 @@ export default function Sidebar() {
           </Link>
         </div>
       </aside>
+
+      {sidebarCollapsed && (
+        <button
+          type="button"
+          onClick={() => setSidebarCollapsed(false)}
+          aria-label="Tampilkan sidebar"
+          title="Tampilkan sidebar"
+          className="hidden md:inline-flex fixed left-3 top-4 z-[70] h-10 w-10 items-center justify-center rounded-xl border border-[#B8860B]/35 bg-[#1A1918]/95 text-[#EAE6DD] shadow-lg shadow-black/30 backdrop-blur-md transition-colors hover:bg-[#262523]"
+        >
+          <PanelLeftOpen size={18} />
+        </button>
+      )}
     </>
   );
 }

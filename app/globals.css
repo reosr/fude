@@ -6,6 +6,14 @@ body {
   color: #EAE6DD;
 }
 
+.fude-main-content {
+  transition: padding-left 300ms ease-in-out;
+}
+
+.fude-sidebar-collapsed .fude-main-content {
+  padding-left: 0 !important;
+}
+
 /* Class khusus buat font Mincho */
 .font-mincho {
   font-family: 'Shippori Mincho', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', serif;

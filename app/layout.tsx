@@ -63,7 +63,7 @@ export default function RootLayout({
               <Sidebar />
             </Suspense>
 
-            <main className="flex-1 pb-20 md:pb-0 md:pl-64">
+            <main className="fude-main-content flex-1 pb-20 md:pb-0 md:pl-64">
               <div className="max-w-6xl mx-auto px-4 pt-28 pb-4 md:p-8">{children}</div>
             </main>
 
