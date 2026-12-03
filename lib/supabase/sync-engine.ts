@@ -38,6 +38,19 @@ import {
   FUDE_SYNC_ACCOUNT_BOUND_EVENT,
 } from "./account-guard";
 
+function hasSavedCloudAccountData(
+  cloud: Awaited<ReturnType<typeof readCloudFudeData>>
+): boolean {
+  return Boolean(
+    cloud.profile ||
+    cloud.progress ||
+    cloud.jlptResults.length > 0 ||
+    cloud.irodoriProgress ||
+    cloud.studyProgress ||
+    cloud.gachaData
+  );
+}
+
 export interface FudeSyncReport {
   status: "synced";
   userId: string;
@@ -262,13 +275,13 @@ export async function connectAndSyncFudeNow(
   checkFudeSyncAccount(user.id);
 
   if (!getFudeSyncAccount()) {
-    // Dry-run menjaga data lokal jika ada konflik yang perlu diperiksa.
-    const [cloud, local] = await Promise.all([
-      readCloudFudeData(),
-      Promise.resolve(getLocalFudeSnapshot()),
-    ]);
+    const [cloud] = await Promise.all([readCloudFudeData()]);
+    const preferCloud = hasSavedCloudAccountData(cloud);
 
-    mergeFudeData(local, cloud, getPendingSyncChanges());
+    // Uji penggabungan terlebih dahulu tanpa menyentuh penyimpanan lokal.
+    const initialPending = getPendingSyncChanges();
+    const initialLocal = getLocalFudeSnapshot();
+    mergeFudeData(initialLocal, cloud, initialPending, { preferCloud });
 
     const {
       data: { user: currentUser },
@@ -281,6 +294,22 @@ export async function connectAndSyncFudeNow(
       currentUser.id !== expectedUserId
     ) {
       throw new Error("Sesi berubah. Penghubungan perangkat dibatalkan.");
+    }
+
+    if (preferCloud) {
+      // Ambil ulang snapshot setelah validasi sesi. Tidak ada await antara
+      // snapshot ini dan apply agar progres akun tidak menimpa update baru.
+      const latestPending = getPendingSyncChanges();
+      const latestLocal = getLocalFudeSnapshot();
+      const accountData = mergeFudeData(
+        latestLocal,
+        cloud,
+        latestPending,
+        { preferCloud: true }
+      );
+
+      applyMergedDataToLocal(accountData);
+      clearPendingSyncChanges(latestPending);
     }
 
     bindFudeSyncAccount(user.id, false);
