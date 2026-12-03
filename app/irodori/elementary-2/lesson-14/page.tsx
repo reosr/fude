@@ -161,8 +161,8 @@ const salonPhrases = [
 ];
 
 const grammarNotes = [
-  { title: "01 · Mengubah kata sifat menjadi keterangan", pattern: "ナA → ナA-に + V\nイA → イA-く + V", example: <>静かに話してください。<br />髪を短く切ってください。</>, note: "Bentuk ini menerangkan bagaimana suatu tindakan dilakukan. Untuk kata sifat-na, ubah な menjadi に: 静かな → 静かに. Untuk kata sifat-i, hilangkan い lalu tambahkan く: 早い → 早く、短い → 短く. Bentuk ini juga dapat dipakai dengan する: 部屋をきれいにする (membuat ruangan menjadi bersih)." },
-  { title: "02 · Menyatakan untuk siapa atau untuk tujuan apa", pattern: "N のために、～\nN1 のための N2", example: <>外国の方のために、相談サービスがあります。<br />これは子どものための本です。</>, note: "Nのために menunjukkan orang atau tujuan yang mendapat manfaat: 家族のために (untuk keluarga), 健康のために (demi kesehatan). Bentuk N1のためのN2 menerangkan kata benda setelahnya: 外国の方のためのガイドブック (buku panduan untuk warga asing)." },
+  { title: "01 · Mengubah kata sifat menjadi keterangan", pattern: "ナA → ナA-に + V\nイA → イA-く + V", example: <>静かに話してください。<br />髪を短く切ってください。</>, romaji: "Shizuka ni hanashite kudasai. / Kami o mijikaku kitte kudasai.", note: "Bentuk ini menerangkan bagaimana suatu tindakan dilakukan. Untuk kata sifat-na, ubah な menjadi に: 静かな → 静かに. Untuk kata sifat-i, hilangkan い lalu tambahkan く: 早い → 早く、短い → 短く. Bentuk ini juga dapat dipakai dengan する: 部屋をきれいにする (membuat ruangan menjadi bersih)." },
+  { title: "02 · Menyatakan untuk siapa atau untuk tujuan apa", pattern: "N のために、～\nN1 のための N2", example: <>外国の方のために、相談サービスがあります。<br />これは子どものための本です。</>, romaji: "Gaikoku no kata no tame ni, soudan saabisu ga arimasu. / Kore wa kodomo no tame no hon desu.", note: "Nのために menunjukkan orang atau tujuan yang mendapat manfaat: 家族のために (untuk keluarga), 健康のために (demi kesehatan). Bentuk N1のためのN2 menerangkan kata benda setelahnya: 外国の方のためのガイドブック (buku panduan untuk warga asing)." },
 ];
 
 const ratingOptions: { value: IrodoriRating; label: string }[] = [
@@ -420,7 +420,7 @@ export default function IrodoriElementaryTwoLessonFourteenPage() {
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B2D7CB]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#B2D7CB]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#B2D7CB]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
