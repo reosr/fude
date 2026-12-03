@@ -1,6 +1,7 @@
 "use client";
 
 import { toHiragana, toRomaji } from "wanakana";
+import { useIrodoriReadingMode } from "@/components/IrodoriReadingProvider";
 import { cloneElement, isValidElement } from "react";
 import type { ReactElement, ReactNode } from "react";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, extractKanaFromReactNode, extractKanaFromRubyHtml, segmentTextByReadingIndex } from "@/lib/japanese-text";
@@ -1108,8 +1109,10 @@ export default function JapaneseReading({
   showTranslation = true,
   showKanaForKanaOnly = false,
   allowIndexFallback = false,
-  allowAutomaticRomaji = true,
+  allowAutomaticRomaji: allowAutomaticRomajiProp,
 }: Props) {
+  const isIrodoriReadingMode = useIrodoriReadingMode();
+  const shouldAllowAutomaticRomaji = allowAutomaticRomajiProp ?? !isIrodoriReadingMode;
   // String biasa juga dapat diberi ruby, tetapi hanya saat fallback bacaan
   // diizinkan. Soal yang menguji bacaan/penulisan kanji tetap menampilkan target
   // tanpa petunjuk otomatis agar jawabannya tidak bocor.
@@ -1184,7 +1187,7 @@ export default function JapaneseReading({
   const segmentedRomaji = romanizeJapaneseSource(romajiSource);
   const automaticRomaji =
     segmentedRomaji ?? (kanaForRomaji ? toRomaji(toHiragana(kanaForRomaji)) : "");
-  const romanization = explicitRomaji?.trim() || (allowAutomaticRomaji ? automaticRomaji : "");
+  const romanization = explicitRomaji?.trim() || (shouldAllowAutomaticRomaji ? automaticRomaji : "");
   const consistentRomajiClassName = [
     ...romajiClassName.split(" ").filter((className) => !className.startsWith("text-[#")),
     "text-[#D9B66D]",
