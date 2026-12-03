@@ -156,6 +156,7 @@ const content: IrodoriLessonContent = {
     instruction: "Bayangkan kamu baru makan di sebuah restoran. Tulis unggahan singkat tentang nama atau jenis restorannya, makanan yang kamu pesan, rasa atau porsinya, pelayanan, dan apakah kamu ingin datang lagi. Unggahan tidak perlu panjang; pilih beberapa informasi yang paling menarik.",
     exampleLabel: "CONTOH ORISINAL FUDE",
     exampleJapanese: <>駅の近くにあるインドネシア料理のお店に行きました。ナシゴレンを食べましたが、味が本格的で、とてもおいしかったです。量もちょうどよくて、おなかいっぱいになりました。また行きたいです！</>,
+    romaji: "Eki no chikaku ni aru Indoneshia ryouri no omise ni ikimashita. Nashigoren o tabemashita ga, aji ga honkakuteki de, totemo oishikatta desu. Ryou mo choudo yokute, onaka ippai ni narimashita. Mata ikitai desu!",
     exampleTranslation: "Saya pergi ke restoran masakan Indonesia dekat stasiun. Saya makan nasi goreng. Rasanya autentik dan enak sekali. Porsinya juga pas, jadi saya kenyang. Ingin datang lagi!",
     placeholder: "昨日、友だちとレストランに行きました。...",
   },
