@@ -69,7 +69,7 @@ const content: IrodoriLessonContent = {
     lead: "Baca pengumuman komunitas berikut. Perhatikan tujuan kegiatan, jadwal, biaya, dan cara menghubungi pengurus.",
     paragraphs: [
       { japanese: <>地域交流サークルでは、新しいメンバーを募集しています。近所に住んでいる人なら、だれでも参加できます。日本語を勉強している人も歓迎です。</>,
-        romaji: "Chiiki kouryuu saakuru de wa, atarashii menbaa o bosh atomic shite imasu. Kinjo ni sunde iru hito nara, dare demo sanka dekimasu. Nihongo o benkyou shite iru hito mo kangei desu.", translation: "Komunitas pertukaran warga sedang mencari anggota baru. Siapa pun yang tinggal di sekitar sini boleh ikut. Orang yang sedang belajar bahasa Jepang juga diterima." },
+        romaji: "Chiiki kouryuu saakuru de wa, atarashii menbaa o boshuu shite imasu. Kinjo ni sunde iru hito nara, dare demo sanka dekimasu. Nihongo o benkyou shite iru hito mo kangei desu.", translation: "Komunitas pertukaran warga sedang mencari anggota baru. Siapa pun yang tinggal di sekitar sini boleh ikut. Orang yang sedang belajar bahasa Jepang juga diterima." },
       { japanese: <>活動は毎月第二土曜日の午後二時から四時までです。市民センターの二階で、お茶を飲んだり、ゲームをしたり、いっしょに料理を作ったりします。</>,
         romaji: "Katsudou wa maitsuki dai-ni doyoubi no gogo ni-ji kara yoji made desu. Shimin sentaa no nikai de, ocha o nondari, geemu o shitari, issho ni ryouri o tsukuttari shimasu.", translation: "Kegiatan diadakan setiap Sabtu kedua setiap bulan, dari pukul dua sampai empat sore. Di lantai dua pusat kegiatan warga, peserta minum teh, bermain permainan, dan memasak bersama." },
       { japanese: <>参加費は無料です。参加したい人は、金曜日までに受付で名前を知らせてください。初めて参加する人は、友だちといっしょに来てもいいです。</>,
