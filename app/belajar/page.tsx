@@ -981,7 +981,7 @@ const findWordAt = (index: number): string | null => {
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {babData.vocab.map((v: any, i: number) => (
-                  <div key={v.kanji || i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-4 shadow-xl">
+                  <div key={v.kanji || i} className="glass-card p-4 shadow-xl transition-all duration-300 hover:border-[#C93438]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(201,52,56,0.12)] active:scale-[0.98] active:border-[#C93438]/60">
                     <JapaneseReading
                       allowIndexFallback
                       kana={v.kana}
