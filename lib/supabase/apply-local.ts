@@ -48,18 +48,33 @@ writes.set(XP_REWARDS_KEY, JSON.stringify(data.xpRewards));
   writes.set(GACHA_INVENTORY_KEY, JSON.stringify(data.gachaData.inventory));
   writes.set(GACHA_HISTORY_KEY, JSON.stringify(data.gachaData.history));
 
+  const activeJlptResultKeys = new Set<string>();
+
   for (const item of data.jlptResults) {
     if (!item.setId) continue;
 
-    writes.set(
-      `jlpt_result_${item.setId}`,
-      JSON.stringify(item.result)
-    );
+    const key = `jlpt_result_${item.setId}`;
+    activeJlptResultKeys.add(key);
+    writes.set(key, JSON.stringify(item.result));
+  }
+
+  // Hasil JLPT yang tidak ada dalam snapshot hasil merge adalah data usang
+  // (misalnya hasil lokal yang tidak dimiliki akun cloud). Hapus hanya setelah
+  // seluruh key dicadangkan agar rollback tetap bisa mengembalikannya.
+  const staleJlptKeys: string[] = [];
+  for (let i = 0; i < localStorage.length; i++) {
+    const key = localStorage.key(i);
+    if (
+      key?.startsWith("jlpt_result_") &&
+      !activeJlptResultKeys.has(key)
+    ) {
+      staleJlptKeys.push(key);
+    }
   }
 
   const backup = new Map<string, string | null>();
 
-  for (const key of writes.keys()) {
+  for (const key of [...writes.keys(), ...staleJlptKeys]) {
     backup.set(key, localStorage.getItem(key));
   }
 
@@ -67,6 +82,9 @@ writes.set(XP_REWARDS_KEY, JSON.stringify(data.xpRewards));
     applyCloudData(() => {
       for (const [key, value] of writes) {
         localStorage.setItem(key, value);
+      }
+      for (const key of staleJlptKeys) {
+        localStorage.removeItem(key);
       }
     });
   } catch (error) {
