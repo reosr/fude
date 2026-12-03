@@ -812,7 +812,7 @@ const findWordAt = (index: number): string | null => {
             const isCompleted = bab.bab < currentBab;
             const isCurrent = bab.bab === currentBab;
             return (
-              <button key={bab.bab} onClick={() => handleOpenBab(bab.bab)} disabled={isLocked} className={`relative flex flex-col items-start p-4 rounded-xl border text-left transition-all h-full ${isLocked ? "bg-[#1E1D1B]/50 border-[#33312E]/50 opacity-60 cursor-not-allowed" : isCurrent ? "bg-[#1E1D1B] border-[#C93438] shadow-lg shadow-[#C93438]/10 hover:border-[#C93438]/80" : "bg-[#1E1D1B] border-[#33312E] hover:border-[#B8860B]/50"}`}>
+              <button key={bab.bab} onClick={() => handleOpenBab(bab.bab)} disabled={isLocked} className={`relative flex flex-col items-start p-4 rounded-xl border text-left transition-all h-full ${isLocked ? "bg-[#1E1D1B]/50 border-[#33312E]/50 opacity-60 cursor-not-allowed" : isCurrent ? "bg-[#C93438]/[0.07] border-[#C93438] shadow-[0_0_24px_rgba(201,52,56,0.28)] hover:shadow-[0_0_32px_rgba(201,52,56,0.4)] active:scale-[0.98]" : "bg-[#1E1D1B] border-[#33312E] hover:border-[#B8860B]/50"}`}>
                 <div className="flex justify-between items-center w-full mb-2">
                   <span className={`text-xs font-bold px-2 py-0.5 rounded ${isLocked ? "bg-[#33312E] text-[#A3A099]" : isCompleted ? "bg-[#B8860B]/20 text-[#B8860B]" : "bg-[#C93438]/20 text-[#C93438]"}`}>{bab.level === "Kana" ? bab.title : `Bab ${bab.bab}`}</span>
                   {isLocked ? <Lock size={16} className="text-[#A3A099]" /> : isCompleted ? <CheckCircle2 size={16} className="text-[#B8860B]" /> : <BookOpen size={16} className="text-[#C93438]" />}
