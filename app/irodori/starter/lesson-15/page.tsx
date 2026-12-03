@@ -618,31 +618,35 @@ export default function IrodoriPemulaLessonFifteenPage() {
             title: "01 · Menyatakan barang yang diinginkan",
             pattern: "N が ほしいんですが…",
             example: <><ruby>電池<rt>でんち</rt></ruby>がほしいんですが…。</>,
+            romaji: "Denchi ga hoshii n desu ga...",
             note: "ほしい berarti ingin atau membutuhkan sesuatu. Barang yang diinginkan memakai partikel が. Akhiran んですが menjelaskan keadaan kita dan membuka percakapan untuk meminta bantuan atau saran.",
           },
           {
             title: "02 · Menanyakan tempat membeli",
             pattern: "どこで買えますか？",
             example: <>ノートはどこで<ruby>買<rt>か</rt></ruby>えますか？</>,
+            romaji: "Nooto wa doko de kaemasu ka?",
             note: "Gunakan どこで買えますか untuk menanyakan di mana barang dapat dibeli. Pada tingkat ini, hafalkan 買えます sebagai satu ungkapan praktis; bentuk potensialnya dipelajari lebih lanjut pada tahap berikutnya.",
           },
           {
             title: "03 · Menanyakan lokasi barang di toko",
             pattern: "N は どこですか？ ／ N は どこにありますか？ ／ N は 何階ですか？",
             example: <>カメラは<ruby>何階<rt>なんがい</rt></ruby>ですか？ ／ スマホケースはどこにありますか？</>,
+            romaji: "Kamera wa nangai desu ka? / Sumaho keesu wa doko ni arimasu ka?",
             note: "Pilih pertanyaan sesuai informasi yang diperlukan: tempat secara umum, lokasi barang, atau lantai tempat barang dijual. Staf dapat menjawab secara sopan dengan 2階にございます atau ご案内します.",
           },
           {
             title: "04 · Memberi komentar dengan kata sifat",
             pattern: "ナA-ですね ／ イA-いですね ／ ナA！ ／ イA-い！",
             example: <>このバッグ、かっこいいですね。／ この<ruby>店<rt>みせ</rt></ruby>、きれいですね。／ かわいい！</>,
+            romaji: "Kono baggu, kakkoii desu ne. / Kono mise, kirei desu ne. / Kawaii!",
             note: "kata sifat -i memakai bentuk い sebelum ですね, misalnya 安いですね. kata sifat -na memakai な sebelum kata benda, misalnya きれいな店. Saat berkomentar singkat, bentuk ですね dapat dihilangkan: かわいい！ atau すてき！.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B8860B]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
