@@ -1046,7 +1046,7 @@ const findWordAt = (index: number): string | null => {
   </div>
 )}
 
-      {activeKana && (
+      <LoginPrompt show={showLoginPrompt} onClose={() => setShowLoginPrompt(false)} /> {activeKana && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 sm:p-6" onClick={() => setActiveKana(null)}>
           <div onClick={(e) => e.stopPropagation()} className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-6 sm:p-8 w-full max-w-sm shadow-2xl relative flex flex-col items-center">
             <button onClick={() => setActiveKana(null)} className="absolute top-4 right-4 text-[#A3A099] hover:text-white bg-[#262523] p-1.5 rounded-full transition-colors"><X size={20}/></button>
