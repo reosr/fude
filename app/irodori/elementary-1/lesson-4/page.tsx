@@ -479,32 +479,32 @@ export default function IrodoriElementaryOneLessonFourPage() {
           {
             title: "01 · Menunjukkan kesamaan kesan dengan ね",
             pattern: "S + ね",
-            example: <>今日はいい天気ですね。／ だいぶ暖かくなりましたね。</>,
+            example: <>今日はいい天気ですね。／ だいぶ暖かくなりましたね。</>, romaji: "Kyou wa ii tenki desu ne. / Daibu atatakaku narimashita ne.",
             note: "ね di akhir kalimat dapat digunakan untuk mencari simpati atau menunjukkan bahwa pembicara dan pendengar memiliki kesan yang sama. Topik cuaca sering digunakan untuk memulai percakapan karena mudah dibagikan dengan siapa saja.",
           },
           {
             title: "02 · Membedakan bentuk non-lampau dan lampau",
             pattern: "Sekarang: Nです / イA-いです / V-ます · Lampau: Nでした / イA-かったです / V-ました",
-            example: <>今日は雨です。／ 昨日はすごい雨でした。／ 昨日は雨が降りました。</>,
+            example: <>今日は雨です。／ 昨日はすごい雨でした。／ 昨日は雨が降りました。</>, romaji: "Kyou wa ame desu. / Kinou wa sugoi ame deshita. / Kinou wa ame ga furimashita.",
             note: "Gunakan bentuk non-lampau untuk cuaca saat ini atau keadaan umum. Untuk membicarakan cuaca kemarin, gunakan bentuk lampau. Contoh: 暑いです → 暑かったです, 雨です → 雨でした, 降ります → 降りました.",
           },
           {
             title: "03 · Menyatakan keadaan yang sedang berlangsung dengan V-ています",
             pattern: "V-て + います",
-            example: <>今も少し雨が降っています。／ 風が強くなっています。</>,
+            example: <>今も少し雨が降っています。／ 風が強くなっています。</>, romaji: "Ima mo sukoshi ame ga futte imasu. / Kaze ga tsuyoku natte imasu.",
             note: "V-ています menjelaskan tindakan atau keadaan yang sedang berlangsung saat ini. 降ります berubah menjadi 降って lalu ditambah います. Pola ini dapat digunakan untuk hujan yang masih turun atau angin yang sedang menguat.",
           },
           {
             title: "04 · Memperkirakan cuaca dengan でしょう",
             pattern: "N / ナA / イA-い / V-る + でしょう",
-            example: <>明日は晴れるでしょう。／ 午後は雨でしょう。／ 風は強いでしょう。</>,
+            example: <>明日は晴れるでしょう。／ 午後は雨でしょう。／ 風は強いでしょう。</>, romaji: "Ashita wa hareru deshou. / Gogo wa ame deshou. / Kaze wa tsuyoi deshou.",
             note: "でしょう digunakan untuk menyampaikan perkiraan atau kemungkinan. Kata benda, kata sifat な, kata sifat い, dan kata kerja bentuk kamus dapat diikuti でしょう. Contoh: 雨でしょう, 静かでしょう, 寒いでしょう, 雪が降るでしょう. Perkiraan bukan kepastian.",
           },
                 ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#8EAE93]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
