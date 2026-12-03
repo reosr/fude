@@ -249,7 +249,9 @@ export default function Sidebar() {
       >
         <div
           className={`flex shrink-0 items-center border-b border-[#33312E]/50 ${
-            sidebarCollapsed ? "justify-center p-3" : "gap-3 p-6"
+            sidebarCollapsed
+              ? "md:w-16 md:min-w-16 md:shrink-0 justify-center p-3"
+              : "md:w-64 md:min-w-[16rem] md:shrink-0 gap-3 p-6"
           }`}
         >
           {sidebarCollapsed ? (
@@ -272,8 +274,8 @@ export default function Sidebar() {
                 className="h-8 w-8 shrink-0 object-contain"
               />
               <div className="min-w-0">
-                <h1 className="text-xl font-bold text-[#EAE6DD]">Fude</h1>
-                <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#A3A099]">
+                <h1 className="whitespace-nowrap text-xl font-bold text-[#EAE6DD]">Fude</h1>
+                <p className="mt-0.5 whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-[#A3A099]">
                   Nol sampai N1
                 </p>
               </div>
@@ -292,7 +294,11 @@ export default function Sidebar() {
 
         <nav
           aria-label="Menu utama"
-          className={sidebarCollapsed ? "flex-1 p-2" : "flex-1 p-3"}
+          className={`flex-1 ${
+            sidebarCollapsed
+              ? "md:w-16 md:min-w-16 md:shrink-0 p-2"
+              : "md:w-64 md:min-w-[16rem] md:shrink-0 p-3"
+          }`}
         >
           {tabs.map((tab) => {
             const Icon = tab.icon;
@@ -316,7 +322,7 @@ export default function Sidebar() {
               >
                 <Icon size={18} strokeWidth={isActive ? 2.5 : 2} />
                 {!sidebarCollapsed && (
-                  <span className="flex-1 text-sm font-medium">{tab.label}</span>
+                  <span className="flex-1 whitespace-nowrap text-sm font-medium">{tab.label}</span>
                 )}
               </Link>
             );
@@ -325,7 +331,9 @@ export default function Sidebar() {
 
         <div
           className={`shrink-0 border-t border-[#33312E]/50 ${
-            sidebarCollapsed ? "p-2" : "p-4"
+            sidebarCollapsed
+              ? "md:w-16 md:min-w-16 md:shrink-0 p-2"
+              : "md:w-64 md:min-w-[16rem] md:shrink-0 p-4"
           }`}
         >
           {sidebarCollapsed ? (
