@@ -1,7 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { toRomaji } from "wanakana";
+import { toHiragana, toRomaji } from "wanakana";
 import JapaneseReading from "@/components/JapaneseReading";
 
 interface Props {
@@ -38,7 +38,7 @@ export default function JapaneseVocabularyReading({
       ? "konnichiwa"
       : kana === "こんばんは"
         ? "konbanwa"
-        : toRomaji(kana)
+        : toRomaji(toHiragana(kana))
     : "";
   const needsKana = typeof children === "string"
     ? /[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ0-9０-９]/.test(children)

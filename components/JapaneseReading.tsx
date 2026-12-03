@@ -1073,7 +1073,9 @@ function romanizeJapaneseSource(source: RomajiSource): string | null {
     } else if (token.surface === "を") {
       romanized = "o";
     } else {
-      romanized = toRomaji(token.kana);
+      // Expand katakana ー into its vowel before transliteration.
+      // WanaKana otherwise renders げーむ as ge-mu instead of geemu.
+      romanized = toRomaji(toHiragana(token.kana));
     }
 
     if (romanized) output.push(romanized);
@@ -1179,7 +1181,7 @@ export default function JapaneseReading({
         })();
   const segmentedRomaji = romanizeJapaneseSource(romajiSource);
   const automaticRomaji =
-    segmentedRomaji ?? (kanaForRomaji ? toRomaji(kanaForRomaji) : "");
+    segmentedRomaji ?? (kanaForRomaji ? toRomaji(toHiragana(kanaForRomaji)) : "");
   const romanization = explicitRomaji?.trim() || automaticRomaji;
   const consistentRomajiClassName = [
     ...romajiClassName.split(" ").filter((className) => !className.startsWith("text-[#")),
