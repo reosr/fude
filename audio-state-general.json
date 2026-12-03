@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:49:49+00:00",
+  "updated_at": "2026-12-03T07:51:19+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -48997,147 +48997,147 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/ナイフ.mp3": {
-      "fingerprint": "e5699814b7163fc2bd77b42ad6043e7f2a5c4dbd09627abebb85018fc0c53757",
+      "fingerprint": "b8a78d936f0a7d2ca45e2cb002b0452abb0672fa295dab5756a498e52b26ddda",
       "output": "audio/vocab/ナイフ.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.702,
+          "duration_seconds": 0.678,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ナイフ",
           "take": 1,
           "tts_text": "ナイフ。",
-          "synthesis_duration_seconds": 0.53,
+          "synthesis_duration_seconds": 0.51,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.76,
-            "output_duration_seconds": 0.702,
+            "input_duration_seconds": 0.72,
+            "output_duration_seconds": 0.678,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:03:27+00:00",
+      "generated_at": "2026-12-03T07:50:29+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/ニュース.mp3": {
-      "fingerprint": "6fe5dc49a9e3a61b3564f2fc2b8340261e60ac5608e0467b8b97ddebc81d0631",
+      "fingerprint": "ba8e638103902aacfab77a70913a563a47c6377ceb230d9648c45f0327084e72",
       "output": "audio/vocab/ニュース.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.604,
+          "duration_seconds": 0.669,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ニュース",
           "take": 1,
           "tts_text": "ニュース。",
-          "synthesis_duration_seconds": 0.42,
+          "synthesis_duration_seconds": 0.51,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.67,
-            "output_duration_seconds": 0.604,
+            "input_duration_seconds": 0.73,
+            "output_duration_seconds": 0.669,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:06:22+00:00",
+      "generated_at": "2026-12-03T07:50:34+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/ノート.mp3": {
-      "fingerprint": "3d50c25da340c7748cb078aec7fb7f7a5c75c21f487da653b87080422da01d1b",
+      "fingerprint": "2cc70202040832e391e5c7838ba20e7faa5e4291022a52ed4e6ace3e8ddcd3ef",
       "output": "audio/vocab/ノート.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.743,
+          "duration_seconds": 0.686,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ノート",
           "take": 1,
           "tts_text": "ノート。",
           "synthesis_duration_seconds": 0.51,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.8,
-            "output_duration_seconds": 0.743,
+            "input_duration_seconds": 0.73,
+            "output_duration_seconds": 0.686,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:06:26+00:00",
+      "generated_at": "2026-12-03T07:51:15+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/バス.mp3": {
-      "fingerprint": "4e44e003104aa59e29687a72ba1211b99889505065a246867b5de28d38a2dfc6",
+      "fingerprint": "f562def56f7d2ef59922c91f705d426e1b3ebc3b6fc9e3745e75b7fd6fee71a3",
       "output": "audio/vocab/バス.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.509,
+          "duration_seconds": 0.537,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "バス",
           "take": 1,
           "tts_text": "バス。",
-          "synthesis_duration_seconds": 0.34,
+          "synthesis_duration_seconds": 0.36,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.57,
-            "output_duration_seconds": 0.509,
+            "input_duration_seconds": 0.59,
+            "output_duration_seconds": 0.537,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:06:29+00:00",
+      "generated_at": "2026-12-03T07:51:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/パソコン.mp3": {
