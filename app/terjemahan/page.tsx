@@ -1,7 +1,7 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { Volume2, Copy, Check } from "lucide-react";
+import { useState, useEffect, useRef } from "react";
+import { Volume2, Copy, Check, Square } from "lucide-react";
 import { toRomaji } from "wanakana";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { extractKanaFromRubyHtml } from "@/lib/japanese-text";
@@ -14,6 +14,7 @@ type TranslationDirection = "ja-id" | "id-ja";
 type TranslationCacheEntry = {
   translation: string;
   savedAt: number;
+  romaji?: string;
 };
 type TranslationSource = "kamus" | "cache" | "google" | "";
 
@@ -45,9 +46,7 @@ function readTranslationCache(): Record<string, TranslationCacheEntry> {
   }
 }
 
-function getCachedTranslation(
-  key: string
-): string | null {
+function getCachedTranslation(key: string): TranslationCacheEntry | null {
   try {
     const cache = readTranslationCache();
     const entry = cache[key];
@@ -56,20 +55,27 @@ function getCachedTranslation(
       typeof entry.translation !== "string" ||
       typeof entry.savedAt !== "number" ||
       Date.now() - entry.savedAt > TRANSLATION_CACHE_TTL
-    ) {
-      return null;
-    }
-    return entry.translation;
+    ) return null;
+    return entry;
   } catch {
     return null;
   }
 }
 
-function saveCachedTranslation(key: string, translation: string): void {
+function saveCachedTranslation(
+  key: string,
+  translation: string,
+  romaji?: string
+): void {
   try {
     const now = Date.now();
     const cache = readTranslationCache();
-    cache[key] = { translation, savedAt: now };
+    const previousRomaji = cache[key]?.romaji;
+    cache[key] = {
+      translation,
+      savedAt: now,
+      ...(romaji || previousRomaji ? { romaji: romaji || previousRomaji } : {}),
+    };
 
     const retained = Object.entries(cache)
       .filter(([, entry]) =>
@@ -90,20 +96,52 @@ function saveCachedTranslation(key: string, translation: string): void {
 }
 
 /**
- * Ubah teks Jepang ke romaji hanya melalui bacaan yang sudah ada di indeks
- * bacaan Fude. Jika ada kanji yang belum dapat dibaca dengan yakin, kosongkan.
+ * Utamakan bacaan lokal Fude; gunakan transliterasi kalimat penuh
+ * jika masih ada kanji yang belum tercakup di indeks lokal.
  */
-function getJapaneseRomaji(text: string): string {
+async function getJapaneseRomaji(text: string): Promise<string> {
   if (!hasJapanese(text)) return "";
 
   const reading = extractKanaFromRubyHtml(text, true);
-  if (!reading?.kana) return "";
+  if (reading?.kana) {
+    try {
+      const localRomaji = toRomaji(reading.kana).trim();
+      if (localRomaji) return localRomaji;
+    } catch {
+      // Continue to full-text fallback.
+    }
+  }
 
   try {
-    return toRomaji(reading.kana).trim();
-  } catch {
-    return "";
+    const params = new URLSearchParams();
+    params.append("client", "gtx");
+    params.append("sl", "ja");
+    params.append("tl", "en");
+    params.append("dt", "t");
+    params.append("dt", "rm");
+    params.append("q", text);
+    const response = await fetch(
+      "https://translate.googleapis.com/translate_a/single?" + params.toString()
+    );
+    if (!response.ok) return "";
+
+    const data: unknown = await response.json();
+    const segments = Array.isArray(data) && Array.isArray(data[0]) ? data[0] : [];
+    const marker = [...segments].reverse().find((segment: unknown) =>
+      Array.isArray(segment) &&
+      segment[0] === 1 &&
+      typeof segment[1] === "string"
+    );
+    if (Array.isArray(marker)) {
+      const romanized = String(marker[1]).trim();
+      if (romanized && /[A-Za-z]/.test(romanized) && !hasJapanese(romanized)) {
+        return romanized;
+      }
+    }
+  } catch (error) {
+    console.warn("Romaji kalimat belum tersedia:", error);
   }
+  return "";
 }
 
 function readTranslatedText(data: unknown): string {
@@ -167,6 +205,56 @@ function clarifyIndonesianSurfaceLocation(
   return refined;
 }
 
+
+function splitSpeechText(text: string, maxLength = 170): string[] {
+  const chunks: string[] = [];
+  const sentences = text.match(/[^。！？!?]+[。！？!?]?/g) ?? [text];
+
+  for (const sentence of sentences) {
+    let remaining = sentence.trim();
+    while (Array.from(remaining).length > maxLength) {
+      const characters = Array.from(remaining);
+      const candidate = characters.slice(0, maxLength).join("");
+      const breakPoints = [
+        candidate.lastIndexOf(" "),
+        candidate.lastIndexOf("、"),
+        candidate.lastIndexOf("，"),
+        candidate.lastIndexOf(","),
+        candidate.lastIndexOf("；"),
+        candidate.lastIndexOf(";"),
+      ].filter((point) => point >= Math.floor(maxLength * 0.55));
+      const cutAt = breakPoints.length > 0
+        ? Math.max(...breakPoints) + 1
+        : maxLength;
+      const chunk = characters.slice(0, cutAt).join("").trim();
+      if (chunk) chunks.push(chunk);
+      remaining = characters.slice(cutAt).join("").trim();
+    }
+    if (remaining) chunks.push(remaining);
+  }
+
+  return chunks;
+}
+
+function buildSpeechUrl(
+  text: string,
+  language: "ja" | "id",
+  index: number,
+  total: number
+): string {
+  const params = new URLSearchParams({
+    ie: "UTF-8",
+    total: String(total),
+    idx: String(index),
+    client: "tw-ob",
+    prev: "input",
+    textlen: String(Array.from(text).length),
+    q: text,
+    tl: language === "ja" ? "ja-jp" : "id-id",
+  });
+  return "https://translate.google.com/translate_tts?" + params.toString();
+}
+
 export default function Terjemahan() {
   const { speed } = useAudioSpeed();
   const [input, setInput] = useState("");
@@ -177,6 +265,11 @@ export default function Terjemahan() {
   const [resultSource, setResultSource] = useState<TranslationSource>("");
   const [isLoading, setIsLoading] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [isSpeaking, setIsSpeaking] = useState(false);
+  const [speechError, setSpeechError] = useState("");
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const speechChunksRef = useRef<string[]>([]);
+  const speechIndexRef = useRef(0);
 
   useEffect(() => {
     let active = true;
@@ -224,10 +317,9 @@ export default function Terjemahan() {
           setResultSource("kamus");
 
           if (isJapaneseInput) {
-            setInputRomaji(
-              joinUnique(dictionaryEntries.map((entry) => entry.romaji)) ||
-              getJapaneseRomaji(normalizedInput)
-            );
+            const localRomaji = joinUnique(dictionaryEntries.map((entry) => entry.romaji));
+            const romaji = localRomaji || await getJapaneseRomaji(normalizedInput);
+            if (active) setInputRomaji(romaji);
           } else {
             setResultRomaji(
               joinUnique(dictionaryEntries.map((entry) => entry.romaji))
@@ -239,27 +331,33 @@ export default function Terjemahan() {
         // 2. Ambil hasil yang pernah disimpan di browser ini sebelum meminta API.
         const cachedTranslation = getCachedTranslation(cacheKey);
         if (cachedTranslation) {
+          const cachedText = cachedTranslation.translation;
           const refinedCachedTranslation = isJapaneseInput
-            ? cachedTranslation
-            : clarifyIndonesianSurfaceLocation(normalizedInput, cachedTranslation);
+            ? cachedText
+            : clarifyIndonesianSurfaceLocation(normalizedInput, cachedText);
           setResult(refinedCachedTranslation);
           setResultSource("cache");
 
-          if (isJapaneseInput) {
-            setInputRomaji(getJapaneseRomaji(normalizedInput));
-          } else if (hasJapanese(refinedCachedTranslation)) {
-            setResultRomaji(getJapaneseRomaji(refinedCachedTranslation));
+          let cachedRomaji = cachedTranslation.romaji || "";
+          if (!cachedRomaji && isJapaneseInput) {
+            cachedRomaji = await getJapaneseRomaji(normalizedInput);
+          } else if (!cachedRomaji && hasJapanese(refinedCachedTranslation)) {
+            cachedRomaji = await getJapaneseRomaji(refinedCachedTranslation);
           }
-          if (refinedCachedTranslation !== cachedTranslation) {
-            saveCachedTranslation(cacheKey, refinedCachedTranslation);
+          if (!active) return;
+          if (isJapaneseInput) setInputRomaji(cachedRomaji);
+          else if (hasJapanese(refinedCachedTranslation)) setResultRomaji(cachedRomaji);
+
+          if (refinedCachedTranslation !== cachedText || cachedRomaji !== cachedTranslation.romaji) {
+            saveCachedTranslation(cacheKey, refinedCachedTranslation, cachedRomaji);
           }
           return;
         }
 
         // 3. Hanya teks yang belum ada di kamus/cache yang diteruskan ke Google.
-        if (isJapaneseInput) {
-          setInputRomaji(getJapaneseRomaji(normalizedInput));
-        }
+        const inputRomajiPromise = isJapaneseInput
+          ? getJapaneseRomaji(normalizedInput)
+          : null;
 
         const targetLang = isJapaneseInput ? "id" : "ja";
         const params = new URLSearchParams({
@@ -294,11 +392,17 @@ export default function Terjemahan() {
         if (!active) return;
         setResult(translatedText);
         setResultSource("google");
-        saveCachedTranslation(cacheKey, translatedText);
 
-        if (!isJapaneseInput && hasJapanese(translatedText)) {
-          setResultRomaji(getJapaneseRomaji(translatedText));
+        let romaji = "";
+        if (isJapaneseInput && inputRomajiPromise) {
+          romaji = await inputRomajiPromise;
+        } else if (!isJapaneseInput && hasJapanese(translatedText)) {
+          romaji = await getJapaneseRomaji(translatedText);
         }
+        if (!active) return;
+        if (isJapaneseInput) setInputRomaji(romaji);
+        else if (hasJapanese(translatedText)) setResultRomaji(romaji);
+        saveCachedTranslation(cacheKey, translatedText, romaji);
       } catch (error) {
         if (!active) return;
         console.error(error);
@@ -319,6 +423,119 @@ export default function Terjemahan() {
       window.clearTimeout(timer);
     };
   }, [input]);
+
+
+  const stopSpeaking = () => {
+    speechChunksRef.current = [];
+    speechIndexRef.current = 0;
+    if (audioRef.current) {
+      audioRef.current.onended = null;
+      audioRef.current.onerror = null;
+      audioRef.current.pause();
+      audioRef.current.removeAttribute("src");
+      audioRef.current.load();
+      audioRef.current = null;
+    }
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    setIsSpeaking(false);
+  };
+
+  const speakWithBrowser = (text: string, language: "ja" | "id") => {
+    if (!("speechSynthesis" in window)) {
+      setIsSpeaking(false);
+      setSpeechError("Audio tidak dapat diputar di browser ini.");
+      return;
+    }
+
+    try {
+      const synthesis = window.speechSynthesis;
+      synthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = language === "ja" ? "ja-JP" : "id-ID";
+      utterance.rate = speed;
+      const voice = synthesis.getVoices().find((candidate) =>
+        candidate.lang.toLowerCase().startsWith(language)
+      );
+      if (voice) utterance.voice = voice;
+
+      utterance.onstart = () => setIsSpeaking(true);
+      utterance.onend = () => setIsSpeaking(false);
+      utterance.onerror = () => {
+        setIsSpeaking(false);
+        setSpeechError("Suara bahasa ini belum tersedia di browser. Coba browser atau perangkat lain.");
+      };
+      synthesis.speak(utterance);
+    } catch {
+      setIsSpeaking(false);
+      setSpeechError("Audio tidak dapat diputar. Coba lagi.");
+    }
+  };
+
+  const handleSpeak = () => {
+    if (!result.trim()) return;
+
+    if (isSpeaking || audioRef.current) {
+      stopSpeaking();
+      return;
+    }
+
+    setSpeechError("");
+    const language: "ja" | "id" = hasJapanese(result) ? "ja" : "id";
+    const chunks = splitSpeechText(result);
+    if (chunks.length === 0) return;
+
+    speechChunksRef.current = chunks;
+    speechIndexRef.current = 0;
+
+    const playNext = () => {
+      const currentIndex = speechIndexRef.current;
+      const chunk = speechChunksRef.current[currentIndex];
+      if (!chunk) {
+        speechChunksRef.current = [];
+        speechIndexRef.current = 0;
+        setIsSpeaking(false);
+        return;
+      }
+
+      const audio = new Audio(
+        buildSpeechUrl(chunk, language, currentIndex, speechChunksRef.current.length)
+      );
+      audio.preload = "auto";
+      audio.playbackRate = speed;
+      audio.preservesPitch = true;
+      audioRef.current = audio;
+      let fallbackStarted = false;
+
+      const fallback = () => {
+        if (audioRef.current !== audio || fallbackStarted) return;
+        fallbackStarted = true;
+        audioRef.current = null;
+        audio.onended = null;
+        audio.onerror = null;
+        const remaining = speechChunksRef.current
+          .slice(speechIndexRef.current)
+          .join(language === "ja" ? "" : " ");
+        speechChunksRef.current = [];
+        speechIndexRef.current = 0;
+        speakWithBrowser(remaining, language);
+      };
+
+      audio.onended = () => {
+        if (audioRef.current !== audio) return;
+        audioRef.current = null;
+        speechIndexRef.current += 1;
+        playNext();
+      };
+      audio.onerror = fallback;
+
+      audio.play().then(
+        () => setIsSpeaking(true),
+        fallback
+      );
+    };
+
+    playNext();
+  };
 
   const handleCopy = async () => {
     if (!result) return;
@@ -343,6 +560,19 @@ export default function Terjemahan() {
   };
 
   const isJapaneseInput = hasJapanese(input);
+
+  useEffect(() => {
+    return () => {
+      speechChunksRef.current = [];
+      if (audioRef.current) {
+        audioRef.current.pause();
+        audioRef.current.removeAttribute("src");
+        audioRef.current.load();
+        audioRef.current = null;
+      }
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    };
+  }, []);
 
   return (
     <div className="space-y-6 pb-10 max-w-3xl mx-auto">
@@ -447,7 +677,8 @@ export default function Terjemahan() {
                   onClick={handleSpeak}
                   className="flex items-center gap-1.5 text-xs font-bold text-[#A3A099] bg-[#262523] px-3 py-1.5 rounded-full hover:text-[#EAE6DD] transition-colors"
                 >
-                  <Volume2 size={14} /> Dengar
+                  {isSpeaking ? <Square size={14} fill="currentColor" /> : <Volume2 size={14} />}
+                  {isSpeaking ? "Hentikan" : "Dengar"}
                 </button>
                 <button
                   type="button"
@@ -462,6 +693,11 @@ export default function Terjemahan() {
                   {copied ? "Tersalin!" : "Salin"}
                 </button>
               </div>
+              {speechError && (
+                <p role="status" className="mt-2 text-xs text-[#E7A1A1]">
+                  {speechError}
+                </p>
+              )}
             </div>
           ) : (
             <div className="flex items-center justify-center h-full text-[#A3A099] text-sm italic">
@@ -474,7 +710,7 @@ export default function Terjemahan() {
       </div>
 
       <p className="text-[10px] leading-relaxed text-[#817A73]">
-        Romaji menggunakan bacaan yang tersedia di indeks Fude. Jika bacaan kanji tidak dapat dipastikan, romaji tidak ditampilkan daripada menebak. Cache terjemahan hanya tersimpan di browser yang digunakan.
+        Romaji memakai indeks bacaan Fude, lalu mencoba transliterasi kalimat penuh jika ada kanji yang belum tercakup. Audio memakai pemutar teks dengan fallback suara browser.
       </p>
     </div>
   );
