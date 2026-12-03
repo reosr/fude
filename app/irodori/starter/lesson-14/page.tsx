@@ -422,6 +422,7 @@ const shopSigns = [
     reading: "Mainichi kuji kara nijuuichi-ji",
     meaning: "Setiap hari pukul 09.00–21.00",
     closed: "年中無休",
+    closedRomaji: "Nenjuu mukyuu",
     closedMeaning: "Buka sepanjang tahun",
   },
   {
@@ -608,7 +609,7 @@ export default function IrodoriPemulaLessonFourteenPage() {
               <p className="mt-3 text-[9px] font-black tracking-[0.12em] text-[#B8860B]">営業時間</p>
               <JapaneseReading allowIndexFallback romaji={sign.reading} translation={sign.meaning} contentClassName="mt-1 font-mincho text-base leading-relaxed text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic text-[#D9B66D]" translationClassName="mt-1 text-[10px] leading-5 text-[#A9A398]">{sign.hours}</JapaneseReading>
               <div className="mt-3 border-t border-white/[0.06] pt-3">
-                <JapaneseReading allowIndexFallback translation={sign.closedMeaning} contentClassName="font-mincho text-sm leading-relaxed text-[#E7D2A1]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#D9B66D]" translationClassName="mt-1 text-[10px] text-[#A9A398]">{sign.closed}</JapaneseReading>
+                <JapaneseReading allowIndexFallback romaji={sign.closedRomaji} translation={sign.closedMeaning} contentClassName="font-mincho text-sm leading-relaxed text-[#E7D2A1]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#D9B66D]" translationClassName="mt-1 text-[10px] text-[#A9A398]">{sign.closed}</JapaneseReading>
               </div>
             </article>
           ))}
