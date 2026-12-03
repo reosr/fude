@@ -68,9 +68,12 @@ const content: IrodoriLessonContent = {
     title: "初対面の人と話すとき",
     lead: "Baca artikel singkat berikut tentang cara memulai percakapan dengan orang yang baru dikenal.",
     paragraphs: [
-      { japanese: <>地域のイベントなどでは、初めて会う人と話す機会があります。最初に、相手の近くに座ってもいいか聞いたり、簡単な自己紹介をしたりすると、会話を始めやすくなります。</>, translation: "Di acara lingkungan atau kegiatan komunitas, kita punya kesempatan berbicara dengan orang yang baru ditemui. Dengan bertanya apakah boleh duduk di dekatnya atau memperkenalkan diri secara singkat, percakapan akan lebih mudah dimulai." },
-      { japanese: <>相手の話をよく聞いて、趣味や住んでいる場所など、答えやすい質問をするといいでしょう。自分と同じ経験や好きなことがあれば、そのことについて話を続けることができます。</>, translation: "Dengarkan lawan bicara dengan baik dan ajukan pertanyaan yang mudah dijawab, misalnya tentang hobi atau tempat tinggal. Jika ada pengalaman atau kesukaan yang sama, kita bisa melanjutkan percakapan tentang hal tersebut." },
-      { japanese: <>ただし、初めて会ったばかりの人に、年齢や仕事、家族のことなどを急に聞くと、相手が答えにくい場合もあります。相手の様子を見ながら、少しずつ話すのが大切です。</>, translation: "Namun, jika kita langsung menanyakan usia, pekerjaan, atau keluarga kepada orang yang baru pertama kali ditemui, terkadang orang tersebut akan merasa sulit menjawab. Penting untuk berbicara secara bertahap sambil memperhatikan respons lawan bicara." },
+      { japanese: <>地域のイベントなどでは、初めて会う人と話す機会があります。最初に、相手の近くに座ってもいいか聞いたり、簡単な自己紹介をしたりすると、会話を始めやすくなります。</>,
+        romaji: "Chiiki no ibento nado de wa, hajimete au hito to hanasu kikai ga arimasu. Saisho ni, aite no chikaku ni suwatte mo ii ka kiitari, kantan na jikoshoukai o shitari suru to, kaiwa o hajimeyasuku narimasu.", translation: "Di acara lingkungan atau kegiatan komunitas, kita punya kesempatan berbicara dengan orang yang baru ditemui. Dengan bertanya apakah boleh duduk di dekatnya atau memperkenalkan diri secara singkat, percakapan akan lebih mudah dimulai." },
+      { japanese: <>相手の話をよく聞いて、趣味や住んでいる場所など、答えやすい質問をするといいでしょう。自分と同じ経験や好きなことがあれば、そのことについて話を続けることができます。</>,
+        romaji: "Aite no hanashi o yoku kiite, shumi ya sunde iru basho nado, kotaeyasui shitsumon o suru to ii deshou. Jibun to onaji keiken ya suki na koto ga areba, sono koto ni tsuite hanashi o tsuzukeru koto ga dekimasu.", translation: "Dengarkan lawan bicara dengan baik dan ajukan pertanyaan yang mudah dijawab, misalnya tentang hobi atau tempat tinggal. Jika ada pengalaman atau kesukaan yang sama, kita bisa melanjutkan percakapan tentang hal tersebut." },
+      { japanese: <>ただし、初めて会ったばかりの人に、年齢や仕事、家族のことなどを急に聞くと、相手が答えにくい場合もあります。相手の様子を見ながら、少しずつ話すのが大切です。</>,
+        romaji: "Tadashi, hajimete atta bakari no hito ni, nenrei ya shigoto, kazoku no koto nado o kyuu ni kiku to, aite ga kotaenikui baai mo arimasu. Aite no yousu o minagara, sukoshi zutsu hanasu no ga taisetsu desu.", translation: "Namun, jika kita langsung menanyakan usia, pekerjaan, atau keluarga kepada orang yang baru pertama kali ditemui, terkadang orang tersebut akan merasa sulit menjawab. Penting untuk berbicara secara bertahap sambil memperhatikan respons lawan bicara." },
     ],
   },
   vocabRows: [
@@ -158,6 +161,7 @@ const content: IrodoriLessonContent = {
     instruction: "Bayangkan kamu bertemu seseorang untuk pertama kalinya dalam kegiatan komunitas. Tulis perkenalan singkat, sebutkan satu minat atau kegiatan yang kamu sukai, lalu tambahkan satu pertanyaan ringan yang bisa membantu percakapan berlanjut.",
     exampleLabel: "CONTOH ORISINAL FUDE",
     exampleJapanese: <>はじめまして。ユイです。写真を撮るのが好きです。休日はよく町を歩いています。よかったら、好きなことについて話しませんか。</>,
+    romaji: "Hajimemashite. Yui desu. Shashin o toru no ga suki desu. Kyuujitsu wa yoku machi o aruite imasu. Yokattara, suki na koto ni tsuite hanashimasen ka?",
     exampleTranslation: "Salam kenal. Saya Yui. Saya suka memotret. Saat hari libur saya sering berjalan-jalan di kota. Kalau berkenan, maukah kita mengobrol tentang hal-hal yang kita sukai?",
     placeholder: "はじめまして。＿＿です。＿＿が好きです。...",
   },
