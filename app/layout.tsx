@@ -25,7 +25,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Fude — Belajar Bahasa Jepang",
-  description: "Belajar bahasa Jepang dari nol sampai N1, gratis.", manifest: "/manifest.webmanifest", icons: { apple: "/icons/apple-touch-icon.png" }, appleWebApp: { capable: true, title: "Fude", statusBarStyle: "black-translucent" },
+  description: "Belajar bahasa Jepang dari nol sampai N1, .", manifest: "/manifest.webmanifest", icons: { apple: "/icons/apple-touch-icon.png" }, appleWebApp: { capable: true, title: "Fude", statusBarStyle: "black-translucent" },
 };
 
 export const viewport: Viewport = {
