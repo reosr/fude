@@ -887,26 +887,26 @@ export default function IrodoriElementaryTwoLessonEightPage() {
           {
             title: "01 · Menyatakan sesuatu sudah atau belum terjadi",
             pattern: "もう V-ました ／ まだ V-ていません",
-            example: <>コンテストは、もう始まりましたか。<br />いいえ、まだ始まっていません。</>,
+            example: <>コンテストは、もう始まりましたか。<br />いいえ、まだ始まっていません。</>, romaji: "Kontesuto wa, mou hajimarimashita ka? / Iie, mada hajimatte imasen.",
             note: "もう + kalimat positif bentuk lampau menyatakan tindakan sudah terjadi. まだ + V-ていません menyatakan tindakan belum terjadi atau belum selesai. Untuk menjawab singkat, まだです juga dapat digunakan.",
           },
           {
             title: "02 · Menyatakan keadaan yang masih berlangsung",
             pattern: "まだ V-ます",
-            example: <>フリーマーケットは、まだやっていますか。<br />はい、午後四時までやっています。</>,
+            example: <>フリーマーケットは、まだやっていますか。<br />はい、午後四時までやっています。</>, romaji: "Furiimaaketto wa, mada yatte imasu ka? / Hai, gogo yoji made yatte imasu.",
             note: "まだ juga berarti masih. Jika diikuti kalimat positif, pola ini menyatakan kegiatan atau keadaan masih berlangsung sampai sekarang.",
           },
           {
             title: "03 · Pertanyaan tidak langsung",
             pattern: "【kata tanya】＋ S (bentuk biasa) ＋ か、～",
-            example: <>屋台がどこか、わかりますか。<br />子どもの工作が何時からか、知っていますか。<br />イベントがいつ始まるか、教えてください。</>,
+            example: <>屋台がどこか、わかりますか。<br />子どもの工作が何時からか、知っていますか。<br />イベントがいつ始まるか、教えてください。</>, romaji: "Yatai ga doko ka, wakarimasu ka? / Kodomo no kousaku ga nanji kara ka, shitte imasu ka? / Ibento ga itsu hajimaru ka, oshiete kudasai.",
             note: "Gunakan kata tanya seperti どこ, いつ, 何時, atau だれ, lalu kalimat bentuk biasa + か. Ungkapan seperti わかりますか, 知っていますか, atau 教えてください dapat diletakkan setelahnya. Jika pertanyaan langsung berakhir dengan ですか, hapus です sebelum menambahkan か.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#E7BE8E]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#E7BE8E]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#E7BE8E]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
