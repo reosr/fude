@@ -159,8 +159,8 @@ const wasteGuide = [
 ];
 
 const grammarNotes = [
-  { title: "01 · Menyatakan keadaan yang tetap berlangsung", pattern: "V-たままです", example: <>会議室の電気がついたままでした。<br />窓が開いたままです。</>, note: "まま menyatakan keadaan yang tidak berubah. V-たまま dipakai saat suatu keadaan seharusnya sudah berakhir, tetapi masih berlanjut. Hubungkan dengan bentuk タ kata kerja: つく → ついたまま、開く → 開いたまま、出す → 出したまま. そのまま berarti membiarkan keadaan tetap seperti itu." },
-  { title: "02 · Menyatakan sesuatu berguna untuk suatu tujuan", pattern: "V-るのにいいです", example: <>マイバッグは、ごみを減らすのにいいです。<br />両面コピーは、紙を節約するのにいいです。</>, note: "Pola V-るのにいい menyatakan bahwa sesuatu baik atau berguna untuk melakukan suatu tindakan atau mencapai tujuan. Contoh: 節電するのにいい (berguna untuk menghemat listrik), ごみを減らすのにいい (berguna untuk mengurangi sampah)." },
+  { title: "01 · Menyatakan keadaan yang tetap berlangsung", pattern: "V-たままです", example: <>会議室の電気がついたままでした。<br />窓が開いたままです。</>, romaji: "Kaigishitsu no denki ga tsuita mama deshita. / Mado ga aita mama desu.", note: "まま menyatakan keadaan yang tidak berubah. V-たまま dipakai saat suatu keadaan seharusnya sudah berakhir, tetapi masih berlanjut. Hubungkan dengan bentuk タ kata kerja: つく → ついたまま、開く → 開いたまま、出す → 出したまま. そのまま berarti membiarkan keadaan tetap seperti itu." },
+  { title: "02 · Menyatakan sesuatu berguna untuk suatu tujuan", pattern: "V-るのにいいです", example: <>マイバッグは、ごみを減らすのにいいです。<br />両面コピーは、紙を節約するのにいいです。</>, romaji: "Maibaggu wa, gomi o herasu no ni ii desu. / Ryoumen kopii wa, kami o setsuyaku suru no ni ii desu.", note: "Pola V-るのにいい menyatakan bahwa sesuatu baik atau berguna untuk melakukan suatu tindakan atau mencapai tujuan. Contoh: 節電するのにいい (berguna untuk menghemat listrik), ごみを減らすのにいい (berguna untuk mengurangi sampah)." },
 ];
 
 const ratingOptions: { value: IrodoriRating; label: string }[] = [
@@ -422,7 +422,7 @@ export default function IrodoriElementaryTwoLessonFifteenPage() {
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B2D7CB]">{item.title}</p>
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-8 text-[#B2D7CB]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-8 text-[#B2D7CB]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
