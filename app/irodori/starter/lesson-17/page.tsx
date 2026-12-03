@@ -424,7 +424,9 @@ const facilityFees = [
   {
     name: "Planetarium Aoba",
     jp: "あおばプラネタリウム",
+    romaji: "Aoba puranetariumu",
     hours: "10:00–17:00",
+    hoursRomaji: "Eigyou jikan wa juuji kara juushichiji desu.",
     fees: [
       ["大人", "おとな · otona", "800円"],
       ["高校生", "こうこうせい · koukousei", "500円"],
@@ -692,7 +694,7 @@ export default function IrodoriPemulaLessonSeventeenPage() {
               <div className="flex items-start justify-between gap-3">
                 <div>
                   <p className="text-xs font-bold text-[#EAE6DD]">{facility.name}</p>
-                  <JapaneseReading allowIndexFallback contentClassName="mt-1 font-mincho text-sm leading-relaxed text-[#D9B66D]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]">{facility.jp}</JapaneseReading>
+                  <JapaneseReading allowIndexFallback romaji={facility.romaji} contentClassName="mt-1 font-mincho text-sm leading-relaxed text-[#D9B66D]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]">{facility.jp}</JapaneseReading>
                 </div>
                 <Ticket size={17} className="text-[#D9B66D]" />
               </div>
@@ -705,7 +707,7 @@ export default function IrodoriPemulaLessonSeventeenPage() {
                   </div>
                 ))}
               </div>
-              <div className="mt-3 inline-flex items-center gap-2 text-[10px] text-[#A9A398]"><Clock3 size={12} className="shrink-0 text-[#D9B66D]"/><JapaneseReading allowIndexFallback contentClassName="text-[10px] leading-5 text-[#A9A398]" kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]" romajiClassName="mt-1 text-[10px] italic text-[#A9A398]">営業時間：{facility.hours}</JapaneseReading></div>
+              <div className="mt-3 inline-flex items-center gap-2 text-[10px] text-[#A9A398]"><Clock3 size={12} className="shrink-0 text-[#D9B66D]"/><JapaneseReading allowIndexFallback romaji={facility.hoursRomaji} contentClassName="text-[10px] leading-5 text-[#A9A398]" kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]" romajiClassName="mt-1 text-[10px] italic text-[#A9A398]">営業時間：{facility.hours}</JapaneseReading></div>
             </article>
           ))}
         </div>
