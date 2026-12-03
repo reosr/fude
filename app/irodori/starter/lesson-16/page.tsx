@@ -619,37 +619,42 @@ export default function IrodoriPemulaLessonSixteenPage() {
             title: "01 · Menanyakan harga benda",
             pattern: "これ／それ／あれ（は）いくらですか？",
             example: <>これ、いくらですか？ ／ あれは、いくらですか？</>,
+            romaji: "Kore, ikura desu ka? / Are wa, ikura desu ka?",
             note: "これ menunjuk benda dekat pembicara, それ benda dekat lawan bicara, dan あれ benda yang jauh dari keduanya. いくら berarti berapa harga.",
           },
           {
             title: "02 · Menunjuk benda sebelum kata benda",
             pattern: "この／その／あの + N",
             example: <>このノート、いくらですか？ ／ あのバッグはいくらですか？</>,
+            romaji: "Kono nooto, ikura desu ka? / Ano baggu wa ikura desu ka?",
             note: "Jika kata tunjuk langsung diikuti kata benda, gunakan この, その, atau あの. Jangan memakai これノート atau それバッグ.",
           },
           {
             title: "03 · Meminta barang dengan jumlah tertentu",
             pattern: "N を【jumlah】ください ／ お願いします",
             example: <>メロンパンを3つください。／ ノートを2<ruby>個<rt>こ</rt></ruby>お願いします。</>,
+            romaji: "Meronpan o mittsu kudasai. / Nooto o niko onegaishimasu.",
             note: "Sebutkan nama barang, jumlah, lalu ください atau お願いします. Untuk berat, gunakan satuan seperti グラム. Gunakan つ atau 個 sesuai benda yang dihitung.",
           },
           {
             title: "04 · Meminta jumlah yang sama untuk setiap jenis",
             pattern: "N と N、【jumlah】ずつお願いします",
             example: <>チョコレートケーキとチーズケーキ、2<ruby>個<rt>こ</rt></ruby>ずつお願いします。</>,
+            romaji: "Chokoreeto keeki to chiizukeeki, niko zutsu onegaishimasu.",
             note: "ずつ berarti masing-masing atau setiap jenis mendapat jumlah yang sama. Pada contoh, dua kue cokelat dan dua kue keju.",
           },
           {
             title: "05 · Menjawab pertanyaan kasir",
             pattern: "はい、お願いします ／ いえ、けっこうです ／ だいじょうぶです",
             example: <>温めますか？ → はい、お願いします。／ 袋はどうしますか？ → だいじょうぶです。</>,
+            romaji: "Atatamemasu ka? → Hai, onegaishimasu. / Fukuro wa dou shimasu ka? → Daijoubu desu.",
             note: "Gunakan はい、お願いします untuk menerima tawaran. いえ、けっこうです atau だいじょうぶです dapat digunakan untuk menolak dengan sopan. Untuk metode pembayaran, sebutkan ～でお願いします.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B8860B]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
