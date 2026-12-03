@@ -436,7 +436,9 @@ const facilityFees = [
   {
     name: "Akuarium Mori",
     jp: "もり水族館",
+    romaji: "Mori suizokukan",
     hours: "9:30–18:00",
+    hoursRomaji: "Eigyou jikan wa kuji han kara juuhachiji desu.",
     fees: [
       ["大人", "おとな · otona", "900円"],
       ["高校生", "こうこうせい · koukousei", "600円"],
