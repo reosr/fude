@@ -559,37 +559,42 @@ export default function IrodoriPemulaLessonEighteenPage() {
             title: "01 · Kata kerja bentuk ～たいです",
             pattern: "V-ます → buang ます + たいです",
             example: <><ruby>温泉<rt>おんせん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りたいです。／ <ruby>雪<rt>ゆき</rt></ruby>が<ruby>見<rt>み</rt></ruby>たいです。</>,
+            romaji: "Onsen ni hairitai desu. / Yuki ga mitai desu.",
             note: <>Pola ～たいです digunakan untuk menyatakan keinginan sendiri. Ambil bentuk masu, lepaskan ます, lalu tambahkan たいです: <ruby>行<rt>い</rt></ruby>きます → <ruby>行<rt>い</rt></ruby>きたいです; <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べたいです. Partikel を yang menandai objek sering berubah menjadi が pada pola ini, misalnya お<ruby>菓子<rt>かし</rt></ruby>が<ruby>食<rt>た</rt></ruby>べたいです.</>,
           },
           {
             title: "02 · どこか untuk tempat yang belum ditentukan",
             pattern: "どこか + V-ます / V-たいです",
             example: <>どこか<ruby>旅行<rt>りょこう</rt></ruby>したいです。／ <ruby>休<rt>やす</rt></ruby>みの日、どこか<ruby>行<rt>い</rt></ruby>きませんか？</>,
+            romaji: "Dokoka ryokou shitai desu. / Yasumi no hi, dokoka ikimasen ka?",
             note: <>どこか berarti suatu tempat yang belum ditentukan. Bedakan dengan どこ (di mana) dan どこにも yang biasanya dipakai bersama bentuk negatif, misalnya どこにも<ruby>行<rt>い</rt></ruby>きません.</>,
           },
           {
             title: "03 · Partikel へ dan に untuk arah / tujuan",
             pattern: "Place + へ / に + 行きます",
             example: <><ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きたいです。／ <ruby>京都<rt>きょうと</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたいです。</>,
+            romaji: "Kyouto e ikitai desu. / Kyouto ni ikitai desu.",
             note: "へ ditulis へ tetapi dibaca “e”. Partikel ini menunjukkan arah pada kata kerja perpindahan seperti 行きます, 来ます, dan 帰ります. Untuk contoh ini, に juga dapat menggantikan へ.",
           },
           {
             title: "04 · あと untuk menambahkan keinginan",
             pattern: "S1。あと、S2。",
             example: <><ruby>雪<rt>ゆき</rt></ruby>が<ruby>見<rt>み</rt></ruby>たいです。あと、<ruby>温泉<rt>おんせん</rt></ruby>にも<ruby>入<rt>はい</rt></ruby>りたいです。</>,
+            romaji: "Yuki ga mitai desu. Ato, onsen ni mo hairitai desu.",
             note: "あと berarti selain itu atau juga. Gunakan untuk menambahkan satu hal lagi ke daftar keinginan. Ungkapan ini sering muncul dalam percakapan.",
           },
           {
             title: "05 · Mengurutkan kegiatan dan menyampaikan kesan",
             pattern: "S1。それから、S2。／ S1。それに、S2。／ S1。でも、S2。",
             example: <><ruby>船<rt>ふね</rt></ruby>に<ruby>乗<rt>の</rt></ruby>りました。それから、<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>りました。／ <ruby>景色<rt>けしき</rt></ruby>はきれいでした。でも、少し<ruby>寒<rt>さむ</rt></ruby>かったです。</>,
+            romaji: "Fune ni norimashita. Sorekara, shashin o torimashita. / Keshiki wa kirei deshita. Demo, sukoshi samukatta desu.",
             note: "それから mengurutkan kejadian berdasarkan waktu (setelah itu). それに menambahkan kesan yang searah (ditambah lagi). でも menyatakan kontras (tetapi). Ketiganya membantu cerita perjalanan terasa runtut.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#B8860B]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#D9B66D]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{typeof item.note === "string" ? formatGrammarNotation(item.note) : item.note}</JapaneseReading></p>
           </article>
         ))}
