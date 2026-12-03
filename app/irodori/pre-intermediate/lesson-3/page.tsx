@@ -70,14 +70,17 @@ const content: IrodoriLessonContent = {
     paragraphs: [
       {
         japanese: <>サクラハイツ 203号室。家賃は月六万五千円で、間取りは1LDKです。広さは三十五平方メートルあります。</>,
+        romaji: "Sakura Haitsu ni-zero-san goushitsu. Yachin wa tsuki roku-man go-sen en de, madori wa wan-eru-dii-kee desu. Hirosa wa sanjuugo heihou meetoru arimasu.",
         translation: "Sakura Heights, kamar 203. Harga sewanya 65.000 yen per bulan, dengan denah 1LDK. Luasnya 35 meter persegi.",
       },
       {
         japanese: <>駅から歩いて十分で、築五年の建物です。エアコンとバルコニーがあり、インターネットも使えます。</>,
+        romaji: "Eki kara aruite juppun de, chiku go-nen no tatemono desu. Eakon to barukonii ga ari, intaanetto mo tsukaemasu.",
         translation: "Jaraknya sepuluh menit berjalan kaki dari stasiun dan bangunannya berusia lima tahun. Tersedia AC dan balkon, serta internet.",
       },
       {
         japanese: <>静かな住宅地にありますが、近くにスーパーやコンビニもあるので、毎日の買い物に便利です。</>,
+        romaji: "Shizuka na juutakuchi ni arimasu ga, chikaku ni suupaa ya konbini mo aru node, mainichi no kaimono ni benri desu.",
         translation: "Hunian ini berada di kawasan perumahan yang tenang, tetapi ada supermarket dan minimarket di dekatnya sehingga praktis untuk belanja sehari-hari.",
       },
     ],
@@ -166,6 +169,7 @@ const content: IrodoriLessonContent = {
     instruction: "Bayangkan kamu akan pindah rumah. Tulis pesan kepada teman untuk meminta bantuan. Sebutkan hari pindahan, jenis bantuan yang diperlukan, dan alasan kamu akan sangat terbantu. Gunakan てもらえたら dengan ungkapan yang sesuai.",
     exampleLabel: "CONTOH ORISINAL FUDE",
     exampleJapanese: <>来週の土曜日に引っ越すんですが、荷物を運ぶのを手伝ってもらえたら、とても助かります。段ボールが十個ぐらいあります。もしよければ、午前十時ごろ来てもらえませんか。</>,
+    romaji: "Raishuu no doyoubi ni hikkosu n desu ga, nimotsu o hakobu no o tetsudatte moraetara, totemo tasukarimasu. Danbooru ga jukko gurai arimasu. Moshi yokereba, gozen juuji goro kite moraemasen ka?",
     exampleTranslation: "Saya akan pindah Sabtu depan. Saya akan sangat terbantu kalau kamu bisa membantu mengangkut barang. Ada sekitar sepuluh kardus. Kalau tidak keberatan, bisakah kamu datang sekitar pukul sepuluh pagi?",
     placeholder: "来週の土曜日に引っ越すんですが、...",
   },
