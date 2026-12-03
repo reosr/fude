@@ -43,9 +43,9 @@ export default function Sidebar() {
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const [xpFeedback, setXpFeedback] = useState<XpFeedback | null>(null);
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(
-    () => getFudeProfile().sidebarCollapsed ?? false
-  );
+  // Keep the first render identical on server and client. The saved
+  // preference is restored in the effect below after hydration.
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
 
   useEffect(() => {
     document.body.classList.toggle("fude-sidebar-collapsed", sidebarCollapsed);
