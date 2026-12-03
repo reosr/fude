@@ -68,9 +68,12 @@ const content: IrodoriLessonContent = {
     title: "初めての人も歓迎です",
     lead: "Baca pengumuman komunitas berikut. Perhatikan tujuan kegiatan, jadwal, biaya, dan cara menghubungi pengurus.",
     paragraphs: [
-      { japanese: <>地域交流サークルでは、新しいメンバーを募集しています。近所に住んでいる人なら、だれでも参加できます。日本語を勉強している人も歓迎です。</>, translation: "Komunitas pertukaran warga sedang mencari anggota baru. Siapa pun yang tinggal di sekitar sini boleh ikut. Orang yang sedang belajar bahasa Jepang juga diterima." },
-      { japanese: <>活動は毎月第二土曜日の午後二時から四時までです。市民センターの二階で、お茶を飲んだり、ゲームをしたり、いっしょに料理を作ったりします。</>, translation: "Kegiatan diadakan setiap Sabtu kedua setiap bulan, dari pukul dua sampai empat sore. Di lantai dua pusat kegiatan warga, peserta minum teh, bermain permainan, dan memasak bersama." },
-      { japanese: <>参加費は無料です。参加したい人は、金曜日までに受付で名前を知らせてください。初めて参加する人は、友だちといっしょに来てもいいです。</>, translation: "Biaya keikutsertaan gratis. Jika ingin ikut, beri tahu nama di meja penerimaan paling lambat hari Jumat. Peserta yang baru pertama kali datang boleh membawa teman." },
+      { japanese: <>地域交流サークルでは、新しいメンバーを募集しています。近所に住んでいる人なら、だれでも参加できます。日本語を勉強している人も歓迎です。</>,
+        romaji: "Chiiki kouryuu saakuru de wa, atarashii menbaa o bosh atomic shite imasu. Kinjo ni sunde iru hito nara, dare demo sanka dekimasu. Nihongo o benkyou shite iru hito mo kangei desu.", translation: "Komunitas pertukaran warga sedang mencari anggota baru. Siapa pun yang tinggal di sekitar sini boleh ikut. Orang yang sedang belajar bahasa Jepang juga diterima." },
+      { japanese: <>活動は毎月第二土曜日の午後二時から四時までです。市民センターの二階で、お茶を飲んだり、ゲームをしたり、いっしょに料理を作ったりします。</>,
+        romaji: "Katsudou wa maitsuki dai-ni doyoubi no gogo ni-ji kara yoji made desu. Shimin sentaa no nikai de, ocha o nondari, geemu o shitari, issho ni ryouri o tsukuttari shimasu.", translation: "Kegiatan diadakan setiap Sabtu kedua setiap bulan, dari pukul dua sampai empat sore. Di lantai dua pusat kegiatan warga, peserta minum teh, bermain permainan, dan memasak bersama." },
+      { japanese: <>参加費は無料です。参加したい人は、金曜日までに受付で名前を知らせてください。初めて参加する人は、友だちといっしょに来てもいいです。</>,
+        romaji: "Sankahi wa muryou desu. Sanka shitai hito wa, kinyoubi made ni uketsuke de namae o shirasete kudasai. Hajimete sanka suru hito wa, tomodachi to issho ni kite mo ii desu.", translation: "Biaya keikutsertaan gratis. Jika ingin ikut, beri tahu nama di meja penerimaan paling lambat hari Jumat. Peserta yang baru pertama kali datang boleh membawa teman." },
     ],
   },
   vocabRows: [
@@ -158,6 +161,7 @@ const content: IrodoriLessonContent = {
     instruction: "Bayangkan kamu akan bergabung dengan klub atau kegiatan komunitas. Tulis perkenalan singkat yang menyebutkan asal atau tempat tinggal, hobi, pengalaman, dan alasan ingin bergabung. Tambahkan satu hal yang ingin kamu coba bersama anggota lain.",
     exampleLabel: "CONTOH ORISINAL FUDE",
     exampleJapanese: <>はじめまして。ユイです。写真を撮ることが好きです。日本に来てから、町の景色を撮るようになりました。いろいろな人と話したいので、このサークルに参加したいと思いました。よろしくお願いします。</>,
+    romaji: "Hajimemashite. Yui desu. Shashin o toru koto ga suki desu. Nihon ni kite kara, machi no keshiki o toru you ni narimashita. Iroiro na hito to hanashitai node, kono saakuru ni sanka shitai to omoimashita. Yoroshiku onegaishimasu.",
     exampleTranslation: "Salam kenal. Saya Yui. Saya suka memotret. Sejak datang ke Jepang, saya mulai memotret pemandangan kota. Karena ingin berbicara dengan berbagai macam orang, saya ingin bergabung dengan komunitas ini. Senang berkenalan dengan kalian.",
     placeholder: "はじめまして。＿＿です。趣味は＿＿です。...",
   },
