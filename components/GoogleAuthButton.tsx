@@ -427,8 +427,7 @@ export default function GoogleAuthButton() {
                 <button
                   type="button"
                   onClick={handleRedirectLogin}
-                  disabled={busy}
-                  className="mt-3 w-full py-2 text-xs font-semibold text-[#A3A099] underline-offset-4 transition hover:text-[#EAE6DD] hover:underline disabled:opacity-50 md:hidden"
+                  className="mt-3 w-full py-2 text-xs font-semibold text-[#A3A099] underline-offset-4 transition hover:text-[#EAE6DD] hover:underline md:hidden"
                 >
                   Panel akun tidak muncul? Lanjut lewat halaman Google
                 </button>
