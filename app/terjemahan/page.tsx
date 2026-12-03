@@ -134,6 +134,39 @@ function getDictionaryResult(
   return joinUnique(entries.map((entry) => entry.word));
 }
 
+/**
+ * Indonesian "di atas meja" describes a physical position on the surface.
+ * Japanese で alone often means "at the table", so preserve the explicit
+ * surface relation for a small set of concrete objects.
+ */
+function clarifyIndonesianSurfaceLocation(
+  sourceText: string,
+  translatedText: string
+): string {
+  const locations: Array<{ pattern: RegExp; japaneseNouns: string[] }> = [
+    { pattern: /\bdi atas meja\b/i, japaneseNouns: ["テーブル", "机"] },
+    { pattern: /\bdi atas lantai\b/i, japaneseNouns: ["床"] },
+    { pattern: /\bdi atas kursi\b/i, japaneseNouns: ["椅子"] },
+    { pattern: /\bdi atas tempat tidur\b|\bdi atas ranjang\b/i, japaneseNouns: ["ベッド", "寝台"] },
+    { pattern: /\bdi atas atap\b/i, japaneseNouns: ["屋根"] },
+    { pattern: /\bdi atas panggung\b/i, japaneseNouns: ["ステージ", "舞台"] },
+    { pattern: /\bdi atas sofa\b/i, japaneseNouns: ["ソファ"] },
+  ];
+
+  const location = locations.find(({ pattern }) => pattern.test(sourceText));
+  if (!location) return translatedText;
+
+  let refined = translatedText;
+  for (const noun of location.japaneseNouns) {
+    refined = refined.replace(
+      new RegExp(noun + "で(?!の上で)", "g"),
+      noun + "の上で"
+    );
+  }
+
+  return refined;
+}
+
 export default function Terjemahan() {
   const { speed } = useAudioSpeed();
   const [input, setInput] = useState("");
@@ -147,7 +180,6 @@ export default function Terjemahan() {
 
   useEffect(() => {
     let active = true;
-    let controller: AbortController | null = null;
 
     if (!input.trim()) {
       setResult("");
@@ -171,8 +203,6 @@ export default function Terjemahan() {
     setResultSource("");
 
     const timer = window.setTimeout(async () => {
-      controller = new AbortController();
-
       try {
         // 1. Kata/ungkapan yang sudah tercakup materi Fude memakai kamus lokal.
         let dictionaryEntries: FudeTranslationEntry[] = [];
@@ -186,7 +216,7 @@ export default function Terjemahan() {
           console.warn("Kamus lokal Fude belum dapat dimuat:", dictionaryError);
         }
 
-        if (!active || controller?.signal.aborted) return;
+        if (!active) return;
 
         if (dictionaryEntries.length > 0) {
           setDictionaryMatches(dictionaryEntries);
@@ -209,13 +239,19 @@ export default function Terjemahan() {
         // 2. Ambil hasil yang pernah disimpan di browser ini sebelum meminta API.
         const cachedTranslation = getCachedTranslation(cacheKey);
         if (cachedTranslation) {
-          setResult(cachedTranslation);
+          const refinedCachedTranslation = isJapaneseInput
+            ? cachedTranslation
+            : clarifyIndonesianSurfaceLocation(normalizedInput, cachedTranslation);
+          setResult(refinedCachedTranslation);
           setResultSource("cache");
 
           if (isJapaneseInput) {
             setInputRomaji(getJapaneseRomaji(normalizedInput));
-          } else if (hasJapanese(cachedTranslation)) {
-            setResultRomaji(getJapaneseRomaji(cachedTranslation));
+          } else if (hasJapanese(refinedCachedTranslation)) {
+            setResultRomaji(getJapaneseRomaji(refinedCachedTranslation));
+          }
+          if (refinedCachedTranslation !== cachedTranslation) {
+            saveCachedTranslation(cacheKey, refinedCachedTranslation);
           }
           return;
         }
@@ -234,9 +270,10 @@ export default function Terjemahan() {
           q: normalizedInput,
         });
 
+        // Do not abort this fetch during React effect cleanup. The active flag
+        // below prevents stale requests from updating the page.
         const response = await fetch(
-          "https://translate.googleapis.com/translate_a/single?" + params.toString(),
-          { signal: controller.signal }
+          "https://translate.googleapis.com/translate_a/single?" + params.toString()
         );
 
         if (!response.ok) {
@@ -244,11 +281,15 @@ export default function Terjemahan() {
         }
 
         const data: unknown = await response.json();
-        const translatedText = readTranslatedText(data);
+        const rawTranslatedText = readTranslatedText(data);
 
-        if (!translatedText) {
+        if (!rawTranslatedText) {
           throw new Error("Translation response was empty.");
         }
+
+        const translatedText = isJapaneseInput
+          ? rawTranslatedText
+          : clarifyIndonesianSurfaceLocation(normalizedInput, rawTranslatedText);
 
         if (!active) return;
         setResult(translatedText);
@@ -259,7 +300,7 @@ export default function Terjemahan() {
           setResultRomaji(getJapaneseRomaji(translatedText));
         }
       } catch (error) {
-        if (controller?.signal.aborted) return;
+        if (!active) return;
         console.error(error);
         if (active) {
           setResult("Terjemahan belum tersedia. Coba lagi.");
@@ -271,12 +312,11 @@ export default function Terjemahan() {
       } finally {
         if (active) setIsLoading(false);
       }
-    }, 350);
+    }, 450);
 
     return () => {
       active = false;
       window.clearTimeout(timer);
-      controller?.abort();
     };
   }, [input]);
 
