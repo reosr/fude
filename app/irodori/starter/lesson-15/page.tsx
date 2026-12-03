@@ -409,22 +409,28 @@ const floorGuide = [
     floor: "Lantai 3",
     reading: "さんがい · sangai",
     name: "本・文房具・ホビー",
+    nameRomaji: "Hon・bunbougu・hobii",
     meaning: "Buku, alat tulis, dan hobi",
     items: "ノート・ボールペン・本・おもちゃ",
+    itemsRomaji: "Nooto・boorupen・hon・omocha",
   },
   {
     floor: "Lantai 2",
     reading: "にかい · nikai",
     name: "ファッション",
+    nameRomaji: "Fasshon",
     meaning: "Pakaian dan aksesori",
     items: "傘・バッグ・帽子・くつ下",
+    itemsRomaji: "Kasa・baggu・boushi・kutsushita",
   },
   {
     floor: "Lantai 1",
     reading: "いっかい · ikkai",
     name: "食品・サービス",
+    nameRomaji: "Shokuhin・saabisu",
     meaning: "Makanan dan layanan",
     items: "食品・サービスカウンター",
+    itemsRomaji: "Shokuhin・saabisu kauntaa",
   },
 ];
 
