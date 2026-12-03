@@ -136,10 +136,10 @@ const kanjiWords = [
 ];
 
 const dreamExamples = [
-  { title: "Mimpi atau harapan", jp: "将来、日本語の先生になりたいと思っています。", meaning: "Saya ingin menjadi guru bahasa Jepang di masa depan." },
-  { title: "Rencana yang dipikirkan", jp: "将来、自分の店を持とうと思います。", meaning: "Saya berpikir untuk memiliki toko sendiri di masa depan." },
-  { title: "Rencana yang lebih pasti", jp: "学校を卒業したら、大学に進学するつもりです。", meaning: "Setelah lulus sekolah, saya berencana melanjutkan ke universitas." },
-  { title: "Tujuan dan usaha", jp: "日本語を上手に話すために、毎日練習しています。", meaning: "Saya berlatih setiap hari agar bisa berbicara bahasa Jepang dengan baik." },
+  { title: "Mimpi atau harapan", jp: "将来、日本語の先生になりたいと思っています。", romaji: "Shourai, Nihongo no sensei ni naritai to omotte imasu.", meaning: "Saya ingin menjadi guru bahasa Jepang di masa depan." },
+  { title: "Rencana yang dipikirkan", jp: "将来、自分の店を持とうと思います。", romaji: "Shourai, jibun no mise o motou to omoimasu.", meaning: "Saya berpikir untuk memiliki toko sendiri di masa depan." },
+  { title: "Rencana yang lebih pasti", jp: "学校を卒業したら、大学に進学するつもりです。", romaji: "Gakkou o sotsugyou shitara, daigaku ni shingaku suru tsumori desu.", meaning: "Setelah lulus sekolah, saya berencana melanjutkan ke universitas." },
+  { title: "Tujuan dan usaha", jp: "日本語を上手に話すために、毎日練習しています。", romaji: "Nihongo o jouzu ni hanasu tame ni, mainichi renshuu shite imasu.", meaning: "Saya berlatih setiap hari agar bisa berbicara bahasa Jepang dengan baik." },
 ];
 
 const grammarNotes = [
@@ -275,7 +275,7 @@ export default function IrodoriElementaryTwoLessonEighteenPage() {
         <h2 className="text-sm font-bold text-[#EAE6DD]">Contoh impian dan tujuan</h2>
         <p className="text-xs leading-6 text-[#A9A398]">Impian setiap orang berbeda. Kamu boleh membicarakan tujuan belajar, hobi, kegiatan, atau pekerjaan yang ingin dijelajahi di masa depan.</p>
         <div className="grid gap-2 sm:grid-cols-2">
-          {dreamExamples.map((item) => <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="text-sm font-bold tracking-[0.02em] text-[#E5A9C4]">{item.title}</p><p className="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading allowIndexFallback>{item.jp}</JapaneseReading></p><p className="mt-1 text-[10px] leading-5 text-[#A9A398]">{item.meaning}</p></article>)}
+          {dreamExamples.map((item) => <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="text-sm font-bold tracking-[0.02em] text-[#E5A9C4]">{item.title}</p><p className="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading allowIndexFallback romaji={item.romaji}>{item.jp}</JapaneseReading></p><p className="mt-1 text-[10px] leading-5 text-[#A9A398]">{item.meaning}</p></article>)}
         </div>
       </section>
 
