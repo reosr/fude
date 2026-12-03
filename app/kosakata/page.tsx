@@ -145,12 +145,12 @@ export default function Kosakata() {
     }
   }, [speed]);
 
-  const playVocab = (kana: string) => {
+  const playVocab = (kana: string, audioUrl?: string) => {
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
     }
-    const audio = new Audio(`/audio/vocab/${encodeURIComponent(kana)}.mp3`);
+    const audio = new Audio(audioUrl || `/audio/vocab/${encodeURIComponent(kana)}.mp3`);
     audio.playbackRate = speed;
     audio.preservesPitch = true;
     audioRef.current = audio;
@@ -444,7 +444,10 @@ export default function Kosakata() {
 
                 <div className="flex gap-3 justify-center mt-6">
                   <button
-                    onClick={() => playVocab(selectedWord.kana)}
+                    onClick={() => playVocab(
+                      selectedWord.kana,
+                      sourceFilter === "irodori" ? selectedWord.audioUrl : undefined
+                    )}
                     className="w-full flex items-center justify-center gap-2 bg-[#C93438] text-white font-bold py-4 rounded-xl hover:bg-[#B02A2E] transition-colors shadow-lg shadow-[#C93438]/20"
                   >
                     <Volume2 size={20} />

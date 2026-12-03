@@ -29,6 +29,8 @@ export type VocabItem = {
   meaning: string;
   imageQuery?: string;
   imageUrl?: string;
+  /** Generated Qwen audio URL for Irodori vocabulary. */
+  audioUrl?: string;
   bab?: number;
   sources?: VocabSource[];
 };
@@ -288,6 +290,8 @@ export async function getUnlockedVocab(
 
       if (existing) {
         existing.meaning = mergeVocabularyMeanings(existing.meaning, vocab.meaning);
+        // Keep the generated Irodori MP3 even when this word merges with a Minna entry.
+        existing.audioUrl = existing.audioUrl ?? vocab.audioUrl;
         addSource(existing, source);
         registerVocab(existing);
         return;
