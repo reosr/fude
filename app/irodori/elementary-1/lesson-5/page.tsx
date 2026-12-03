@@ -518,26 +518,26 @@ export default function IrodoriElementaryOneLessonFivePage() {
           {
             title: "01 · Menghubungkan kata benda dan kata sifat",
             pattern: "N で、～ / ナA-で、～ / イA-くて、～",
-            example: <>この町は、とてもにぎやかで、便利です。／ 駅が近くて、便利です。</>,
+            example: <>この町は、とてもにぎやかで、便利です。／ 駅が近くて、便利です。</>, romaji: "Kono machi wa, totemo nigiyaka de, benri desu. / Eki ga chikakute, benri desu.",
             note: "Pola ini menggabungkan dua kalimat atau deskripsi. Kata benda dan kata sifat な menggunakan で: 田舎で、静かです. Kata sifat い mengubah い menjadi くて: 近い → 近くて, おいしい → おいしくて.",
           },
           {
             title: "02 · Menyatakan kontras dengan けど",
             pattern: "Nだ / ナA-だ / イA-い + けど、～",
-            example: <>この公園は、駅から遠いけど、きれいです。／ この町は田舎だけど、便利です。</>,
+            example: <>この公園は、駅から遠いけど、きれいです。／ この町は田舎だけど、便利です。</>, romaji: "Kono kouen wa, eki kara tooi kedo, kirei desu. / Kono machi wa inaka dakedo, benri desu.",
             note: "けど menghubungkan dua informasi yang berlawanan. Kata benda dan kata sifat な menggunakan だけど, sedangkan kata sifat い langsung diikuti けど: 遠いけど. Pola ini sering digunakan untuk menyampaikan kelebihan dan kekurangan suatu tempat.",
           },
           {
             title: "03 · Menyatakan hal yang dapat dilakukan",
             pattern: "V-る + ことができます",
-            example: <>公園で花を見ることができます。／ 図書館で本を読むことができます。</>,
+            example: <>公園で花を見ることができます。／ 図書館で本を読むことができます。</>, romaji: "Kouen de hana o miru koto ga dekimasu. / Toshokan de hon o yomu koto ga dekimasu.",
             note: "Gunakan kata kerja bentuk kamus sebelum ことができます untuk menyatakan kemampuan atau kegiatan yang tersedia. 見ます berubah menjadi 見る, lalu menjadi 見ることができます (bisa melihat).",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#8EAE93]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
