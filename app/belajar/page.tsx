@@ -694,7 +694,7 @@ const findWordAt = (index: number): string | null => {
       let particleAfterUnknown: string | null = null;
 
       while (j < cleanText.length && !/\s/.test(cleanText[j]) && !isPunctuation(cleanText[j])) {
-        const candidateParticle = findParticleAt(j);
+        const copulaHere = copulaEndings.find((c) => cleanText.startsWith(c, j)); if (copulaHere) { const afterCopula = j + copulaHere.length; if (isSeparator(afterCopula) || particles.some((p) => cleanText.startsWith(p, afterCopula))) break; } const candidateParticle = findParticleAt(j);
         if (
           candidateParticle &&
           shouldSplitParticle(j, candidateParticle, i)
