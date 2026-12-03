@@ -424,10 +424,10 @@ const wishWords = [
 ];
 
 const connectors = [
-  ["あと", "selain itu / juga", "Menambahkan rencana atau keinginan lain."],
-  ["それから", "setelah itu", "Mengurutkan dua kegiatan berdasarkan waktu."],
-  ["それに", "ditambah lagi", "Menambahkan kesan lain yang searah."],
-  ["でも", "tetapi", "Menghubungkan dua kesan yang berlawanan."],
+  ["あと", "selain itu / juga", "Menambahkan rencana atau keinginan lain.", "Ato"],
+  ["それから", "setelah itu", "Mengurutkan dua kegiatan berdasarkan waktu.", "Sorekara"],
+  ["それに", "ditambah lagi", "Menambahkan kesan lain yang searah.", "Sore ni"],
+  ["でも", "tetapi", "Menghubungkan dua kesan yang berlawanan.", "Demo"],
 ];
 
 const kanjiWords = [
@@ -603,9 +603,9 @@ export default function IrodoriPemulaLessonEighteenPage() {
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">UNGKAPAN PENGHUBUNG</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Pilih penghubung yang tepat</h2></div>
         <div className="grid gap-2 sm:grid-cols-2">
-          {connectors.map(([word, meaning, note]) => (
+          {connectors.map(([word, meaning, note, romaji]) => (
             <article key={word} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3">
-              <JapaneseReading allowIndexFallback translation={meaning} contentClassName="font-mincho text-lg leading-relaxed text-[#F1EBDD]" kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic text-[#D9B66D]" translationClassName="mt-1 text-xs font-bold text-[#D9B66D]">{word}</JapaneseReading>
+              <JapaneseReading allowIndexFallback romaji={romaji} translation={meaning} contentClassName="font-mincho text-lg leading-relaxed text-[#F1EBDD]" kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic text-[#D9B66D]" translationClassName="mt-1 text-xs font-bold text-[#D9B66D]">{word}</JapaneseReading>
               <p className="mt-1 text-[10px] leading-5 text-[#A9A398]">{note}</p>
             </article>
           ))}
@@ -699,6 +699,7 @@ export default function IrodoriPemulaLessonEighteenPage() {
           <p className="text-[9px] font-black tracking-[0.15em] text-[#D9B66D]">UNGGAHAN YUI · 日曜日</p>
           <JapaneseReading
             allowIndexFallback
+            romaji="Nichiyoubi, kouen e ikimashita. Obentou o tabemashita. Totemo tanoshikatta desu. Kondo wa, umi e ikitai desu."
             translation="Hari Minggu pergi ke taman. Makan bento. Sangat menyenangkan. Lain kali ingin pergi ke laut."
             contentClassName="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]"
             kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]"
