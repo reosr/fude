@@ -39,7 +39,7 @@ const favoriteSportsConversation: IrodoriUtterance[] = [
 const explainFavoriteConversation: IrodoriUtterance[] = [
   { speakerId: "akiko", japanese: <>ソウタさんは、どんなところが好きなんですか。</>, romaji: "Souta-san wa, donna tokoro ga suki na n desu ka?", translation: "Apa yang paling kamu sukai dari olahraga itu?", audioFileName: "irodori-preintermediate-01-a02-l01.mp3" },
   { speakerId: "sota", japanese: <>最後まで結果がわからないところです。どちらのチームもよく頑張るので。</>, romaji: "Saigo made kekka ga wakaranai tokoro desu. Dochira no chiimu mo yoku ganbaru node.", translation: "Saya suka karena kita tidak tahu siapa yang akan menang sampai pertandingan berakhir. Kedua tim sama-sama berjuang keras.", audioFileName: "irodori-preintermediate-01-a02-l02.mp3" },
-  { speakerId: "akiko", japanese: <>なるほど。私は、みんなで応援する雰囲気が好きです。</>, romaji: "Naruhodo. Watashi wa, minna de ouen suru funiki ga suki desu.", translation: "Oh, begitu. Saya suka suasana saat semua orang saling memberi semangat.", audioFileName: "irodori-preintermediate-01-a02-l03.mp3" },
+  { speakerId: "akiko", japanese: <>なるほど。私は、みんなで応援する雰囲気が好きです。</>, romaji: "Naruhodo. Watashi wa, minna de ouen suru fun'iki ga suki desu.", translation: "Oh, begitu. Saya suka suasana saat semua orang saling memberi semangat.", audioFileName: "irodori-preintermediate-01-a02-l03.mp3" },
   { speakerId: "sota", japanese: <>一緒に見ると、もっと楽しいですよね。</>, romaji: "Issho ni miru to, motto tanoshii desu yo ne.", translation: "Kalau menonton bersama, rasanya lebih menyenangkan, ya.", audioFileName: "irodori-preintermediate-01-a02-l04.mp3" },
 ];
 const inviteToEventConversation: IrodoriUtterance[] = [
