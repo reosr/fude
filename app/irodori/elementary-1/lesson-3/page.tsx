@@ -428,50 +428,50 @@ export default function IrodoriElementaryOneLessonThreePage() {
           {
             title: "01 · Menyatakan perubahan dengan ～になります",
             pattern: "N / ナA + になります · イA-い → イA-くなります",
-            example: <>春は<ruby>暖<rt>あたた</rt></ruby>かくなります。／ 夏は<ruby>休<rt>やす</rt></ruby>みになります。</>,
+            example: <>春は<ruby>暖<rt>あたた</rt></ruby>かくなります。／ 夏は<ruby>休<rt>やす</rt></ruby>みになります。</>, romaji: "Haru wa atatakaku narimasu. / Natsu wa yasumi ni narimasu.",
             note: "なります（なる）menunjukkan perubahan keadaan. Untuk kata benda dan kata sifat な, gunakan ～になります. Untuk kata sifat い, ubah akhiran い menjadi く sebelum なります. Contoh: 寒い → 寒くなります (menjadi dingin), すずしい → すずしくなります (menjadi sejuk).",
           },
           {
             title: "02 · Menyatakan yang paling dengan いちばん",
             pattern: "いちばん + ナA-です / イA-いです",
-            example: <>秋がいちばん<ruby>好<rt>す</rt></ruby>きです。／ 八月がいちばん<ruby>暑<rt>あつ</rt></ruby>いです。</>,
+            example: <>秋がいちばん<ruby>好<rt>す</rt></ruby>きです。／ 八月がいちばん<ruby>暑<rt>あつ</rt></ruby>いです。</>, romaji: "Aki ga ichiban suki desu. / Hachigatsu ga ichiban atsui desu.",
             note: "いちばん berarti “paling” ketika diletakkan sebelum kata sifat. Gunakan untuk menyatakan pilihan atau tingkat tertinggi dibandingkan pilihan lain.",
           },
           {
             title: "03 · Menyatakan suka atau kurang suka pada cuaca",
             pattern: "イA-い + のが好きです / 苦手です",
-            example: <>暑いのが<ruby>好<rt>す</rt></ruby>きです。／ <ruby>寒<rt>さむ</rt></ruby>いのが<ruby>苦手<rt>にがて</rt></ruby>です。</>,
+            example: <>暑いのが<ruby>好<rt>す</rt></ruby>きです。／ <ruby>寒<rt>さむ</rt></ruby>いのが<ruby>苦手<rt>にがて</rt></ruby>です。</>, romaji: "Atsui no ga suki desu. / Samui no ga nigate desu.",
             note: "の dapat mengikuti kata sifat い untuk menjadikannya hal atau keadaan yang dibicarakan. 苦手 adalah cara yang lebih halus untuk mengatakan kurang suka atau kurang nyaman. Dalam bentuk negatif, biasanya が berubah menjadi は: 寒いのは好きじゃないです.",
           },
           {
             title: "04 · Menjelaskan alasan dengan ～ですから",
             pattern: "Kalimat kata sifat + ですから",
-            example: <>秋が好きです。<ruby>景色<rt>けしき</rt></ruby>がきれいですから。</>,
+            example: <>秋が好きです。<ruby>景色<rt>けしき</rt></ruby>がきれいですから。</>, romaji: "Aki ga suki desu. Keshiki ga kirei desu kara.",
             note: "から di akhir kalimat memberikan alasan atas pernyataan sebelumnya. Pada pola ini, kata sifat tetap memakai です sebelum から. Contoh lain: 果物がおいしいですから (karena buah-buahan enak).",
           },
           {
             title: "05 · Menghubungkan alasan dan hasil dengan から",
             pattern: "S1 + から、S2",
-            example: <>暑いのが大好きですから、夏が好きです。</>,
+            example: <>暑いのが大好きですから、夏が好きです。</>, romaji: "Atsui no ga daisuki desu kara, natsu ga suki desu.",
             note: "から juga dapat diletakkan di tengah untuk menghubungkan dua kalimat. S1 adalah alasan dan S2 adalah hasil atau kesimpulannya. Bentuk ini dapat mengikuti kalimat kata benda, kata sifat, maupun kata kerja.",
           },
           {
             title: "06 · Memberi contoh dengan N1やN2",
             pattern: "N1 や N2（など）",
-            example: <>春は桜やチューリップなどの花が咲きます。</>,
+            example: <>春は桜やチューリップなどの花が咲きます。</>, romaji: "Haru wa sakura ya chuurippu nado no hana ga sakimasu.",
             note: "や menghubungkan kata benda sebagai contoh, bukan daftar yang lengkap. Artinya masih ada contoh lain selain yang disebutkan. など dapat ditambahkan setelah contoh terakhir.",
           },
           {
             title: "07 · Memberi contoh dengan N1とか（N2とか）",
             pattern: "N1 とか（N2 とか）",
-            example: <>秋は果物がおいしいです。ぶどうとか梨とか。</>,
+            example: <>秋は果物がおいしいです。ぶどうとか梨とか。</>, romaji: "Aki wa kudamono ga oishii desu. Budou toka nashi toka.",
             note: "とか juga digunakan untuk memberi contoh. Berbeda dengan や, とか dapat digunakan walaupun hanya menyebut satu contoh dan terasa lebih kasual dalam percakapan.",
           },
                 ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             <p className="text-sm font-bold tracking-[0.02em] text-[#8EAE93]">{item.title}</p>
             <p className="mt-2 font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
-            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
+            <p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
           </article>
         ))}
