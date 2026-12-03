@@ -26,13 +26,13 @@ function getVisibleJapaneseText(node: ReactNode): string {
 }
 
 function normalize(value: string): string {
-  return value.normalize("NFKC").replace(/\\s+/g, "");
+  return value.normalize("NFKC").replace(/\s+/g, "");
 }
 
 export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
   const pathname = usePathname();
   const route = pathname.match(
-    /^\\/irodori\\/(starter|elementary-1|elementary-2|pre-intermediate)\\/lesson-(\\d+)(?:\\/|$)/
+    /^\/irodori\/(starter|elementary-1|elementary-2|pre-intermediate)\/lesson-(\d+)(?:\/|$)/
   );
 
   if (!route) return null;
@@ -44,7 +44,7 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
       : route[1];
 
   const wordText = normalize(getVisibleJapaneseText(word));
-  const readingHead = reading.split(/\\s*[·•]\\s*/)[0]?.trim() ?? "";
+  const readingHead = reading.split(/\s*[·•]\s*/)[0]?.trim() ?? "";
   const kana = /[ぁ-ゖァ-ヺ]/.test(readingHead)
     ? normalize(readingHead)
     : /^[ぁ-ゖァ-ヺー]+$/.test(wordText)
@@ -53,7 +53,7 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
 
   if (!wordText || !kana) return null;
 
-  const lessonKey = `${courseId}/${Number(route[2])}`;
+  const lessonKey = \`\${courseId}/\${Number(route[2])}\`;
   const entryKey = JSON.stringify([wordText, kana]);
   const audioSrc = audioIndex[lessonKey]?.[entryKey];
 
