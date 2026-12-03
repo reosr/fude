@@ -432,6 +432,7 @@ const shopSigns = [
     reading: "Kayou kara nichiyou, juu-ji kara juuhachi-ji",
     meaning: "Selasa–Minggu pukul 10.00–18.00",
     closed: "月曜日 定休日",
+    closedRomaji: "Getsuyoubi teikyuu-bi",
     closedMeaning: "Libur rutin hari Senin",
   },
   {
@@ -441,6 +442,7 @@ const shopSigns = [
     reading: "Mainichi ku-ji kara juu-shichi-ji",
     meaning: "Setiap hari pukul 09.00–17.00",
     closed: "年中無休",
+    closedRomaji: "Nenjuu mukyuu",
     closedMeaning: "Buka setiap hari",
   },
 ];
