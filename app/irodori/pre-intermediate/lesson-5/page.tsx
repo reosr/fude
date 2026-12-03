@@ -135,19 +135,19 @@ const content: IrodoriLessonContent = {
     {
       title: "01 · Membandingkan sesuatu dengan benda atau makanan lain",
       pattern: "N1 みたいな N2",
-      example: <>サイウアは、ソーセージみたいな料理です。<br />きりたんぽは、ご飯を使ったおもちみたいな食べ物です。</>,
+      example: <>サイウアは、ソーセージみたいな料理です。<br />きりたんぽは、ご飯を使ったおもちみたいな食べ物です。</>, romaji: "Saiua wa, soosēji mitai na ryouri desu. / Kiritanpo wa, gohan o tsukatta omochi mitai na tabemono desu.",
       note: "N1 みたいな N2 berarti N2 yang mirip dengan N1. Pola ini berguna untuk menjelaskan makanan yang belum dikenal dengan membandingkannya dengan sesuatu yang lebih akrab. Karena みたいな menerangkan kata benda setelahnya, bentuk yang digunakan adalah みたいな + kata benda. Dalam situasi formal, みたいな dapat diganti dengan のような.",
     },
     {
       title: "02 · Mengubah kata sifat menjadi kata benda yang menyatakan tingkat atau sifat",
       pattern: "ナA-さ／イA-さ",
-      example: <>このカレーは、辛さを選べます。<br />この店は、料理のおいしさで人気があります。<br />本場の辛さにしてくれます。</>,
+      example: <>このカレーは、辛さを選べます。<br />この店は、料理のおいしさで人気があります。<br />本場の辛さにしてくれます。</>, romaji: "Kono karee wa, karasa o erabemasu. / Kono mise wa, ryouri no oishisa de ninki ga arimasu. / Honba no karasa ni shite kuremasu.",
       note: "さ ditambahkan pada kata sifat untuk membentuk kata benda yang menyatakan tingkat atau kualitas. Untuk kata sifat-i, hilangkan い lalu tambahkan さ, misalnya 辛い → 辛さ dan おいしい → おいしさ. Untuk kata sifat-na, tambahkan さ pada bentuk dasarnya, misalnya 静か → 静かさ. Maknanya sering setara dengan 'tingkat ...' atau 'kualitas ...'. Untuk kata sifat-na, hilangkan な sebelum menambahkan さ, misalnya 静かな → 静かさ. Perlu diingat, いい merupakan pengecualian dan berubah menjadi よさ, bukan いさ.",
     },
     {
       title: "03 · Menjelaskan benda atau makanan dengan cara santai",
       pattern: "S（普通形）やつ",
-      example: <>ご飯を丸めて、焼いたやつです。<br />野菜と肉を煮て、味をつけたやつですよ。</>,
+      example: <>ご飯を丸めて、焼いたやつです。<br />野菜と肉を煮て、味をつけたやつですよ。</>, romaji: "Gohan o marumete, yaita yatsu desu. / Yasai to niku o nite, aji o tsuketa yatsu desu yo.",
       note: "やつ digunakan dalam percakapan santai untuk menyebut benda atau makanan yang sudah dijelaskan sebelumnya. Dalam konteks ini, bentuk biasa sebuah kalimat menerangkan やつ, misalnya 焼いたやつ ('yang dipanggang'). やつ terdengar kasual, jadi untuk situasi lebih sopan gunakan もの, 料理, atau nama benda yang tepat.",
     },
   ],
