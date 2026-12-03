@@ -128,19 +128,19 @@ const content: IrodoriLessonContent = {
     {
       title: "01 · Menyampaikan dugaan berdasarkan keadaan yang terlihat",
       pattern: "S（普通形）みたいです／N みたいです／ナA みたいです",
-      example: <>エアコンが壊れたみたいです。<br />隣の部屋から水が漏れているみたいです。<br />この部屋は、少し寒いみたいです。</>,
+      example: <>エアコンが壊れたみたいです。<br />隣の部屋から水が漏れているみたいです。<br />この部屋は、少し寒いみたいです。</>, romaji: "Eakon ga kowareta mitai desu. / Tonari no heya kara mizu ga morete iru mitai desu. / Kono heya wa, sukoshi samui mitai desu.",
       note: "みたいです digunakan untuk menyampaikan dugaan atau kesan berdasarkan apa yang dilihat, didengar, atau dialami. Pembicara tidak menyatakan bahwa informasi itu pasti benar. Kata kerja dan kata sifat-i dapat menggunakan bentuk biasa sebelum みたいです. Kata benda dan kata sifat-na juga dapat langsung diikuti みたいです, misalnya 雨みたいです atau 元気みたいです. Dalam percakapan, pola ini terdengar natural untuk menjelaskan gejala sebelum memastikan penyebabnya.",
     },
     {
       title: "02 · Membuka percakapan dengan menjelaskan masalah secara halus",
       pattern: "S（普通形）んですが…",
-      example: <>エアコンが動かないんですが、見てもらえますか。<br />水道から水が漏れているんですが、どうしたらいいですか。</>,
+      example: <>エアコンが動かないんですが、見てもらえますか。<br />水道から水が漏れているんですが、どうしたらいいですか。</>, romaji: "Eakon ga ugokanai n desu ga, mite moraemasu ka? / Suidou kara mizu ga morete iru n desu ga, dou shitara ii desu ka?",
       note: "んですが digunakan untuk memperkenalkan keadaan atau masalah sebelum menyampaikan pertanyaan atau permintaan. Akhiran が membuat kalimat terasa belum selesai sehingga lawan bicara mendapat ruang untuk merespons. Pola ini sering digunakan saat menghubungi pengelola, meminta petunjuk, atau menjelaskan masalah kepada petugas. Dalam konteks formal, gunakan intonasi dan ungkapan yang sopan.",
     },
     {
       title: "03 · Menggunakan ungkapan sopan untuk hal yang berkaitan dengan lawan bicara",
       pattern: "お／ご + N",
-      example: <>お電話番号を教えていただけますか。<br />ご都合のいい時間を教えてください。</>,
+      example: <>お電話番号を教えていただけますか。<br />ご都合のいい時間を教えてください。</>, romaji: "Odenwa bangou o oshiete itadakemasu ka? / Gotsugou no ii jikan o oshiete kudasai.",
       note: "Awalan お dan ご dapat ditambahkan pada kata benda untuk menunjukkan rasa hormat kepada lawan bicara atau hal yang berkaitan dengannya. Contohnya お電話番号 dan ご都合. Pemilihan お atau ご bergantung pada kata yang mengikutinya; banyak kata asli Jepang menggunakan お, sedangkan banyak kata serapan Sino-Jepang menggunakan ご. Jangan menggunakannya untuk meninggikan hal milik diri sendiri.",
     },
   ],
