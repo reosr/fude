@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { BookOpen, Languages, Layers, Home, BookA, Sparkles, MessagesSquare, PanelLeftClose, PanelLeftOpen } from "lucide-react";
+import { BookOpen, BookText, Layers, Home, BookA, Sparkles, MessagesSquare, PanelLeftClose, PanelLeftOpen } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import ProfilePicture from "./ProfilePicture";
@@ -22,7 +22,7 @@ const tabs = [
   { href: "/", label: "Beranda", icon: Home },
   { href: "/belajar", label: "Belajar", icon: BookOpen },
   { href: "/ungkapan-praktis", label: "Ungkapan Praktis", icon: MessagesSquare },
-  { href: "/kosakata", label: "Kosakata", icon: Languages },
+  { href: "/kosakata", label: "Kosakata", icon: BookText },
   { href: "/flashcard", label: "Flashcard", icon: Layers },
   { href: "/konjugasi", label: "Konjugasi", icon: BookA },
 ];
