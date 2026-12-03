@@ -50,15 +50,16 @@ export type IrodoriLessonContent = {
   tags: string[];
   canDos: { id: string; source: string; text: string }[];
   conversations: { title: string; speakers: IrodoriSpeaker[]; utterances: IrodoriUtterance[] }[];
-  readingArticle?: { title: string; lead: string; paragraphs: { japanese: ReactNode; translation: string }[] };
+  readingArticle?: { title: string; lead: string; paragraphs: { japanese: ReactNode; romaji?: string; translation: string }[] };
   vocabRows: [string, string, string][];
   kanjiWords: [string, string, string][];
-  grammarNotes: { title: string; pattern: string; example: ReactNode; note: string }[];
+  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string }[];
   writingPractice: {
     title: string;
     instruction: string;
     exampleLabel: string;
     exampleJapanese: ReactNode;
+    romaji?: string;
     exampleTranslation: string;
     placeholder: string;
   };
@@ -139,7 +140,7 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
         <section className="space-y-4 rounded-2xl border border-[#80619B]/25 bg-[#2A2333]/60 p-4 md:p-5">
           <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">LATIHAN MEMBACA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{content.readingArticle.title}</JapaneseReading></h2><p className="mt-1 text-xs leading-6 text-[#A9A398]">{content.readingArticle.lead}</p></div>
           <article className="space-y-4 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            {content.readingArticle.paragraphs.map((paragraph, index) => <div key={index} className="border-b border-white/[0.06] pb-4 last:border-0 last:pb-0"><JapaneseReading allowIndexFallback translation={paragraph.translation} contentClassName="font-mincho text-base leading-8 text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#C8A9EA]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 text-xs leading-6 text-[#A9A398]">{paragraph.japanese}</JapaneseReading></div>)}
+            {content.readingArticle.paragraphs.map((paragraph, index) => <div key={index} className="border-b border-white/[0.06] pb-4 last:border-0 last:pb-0"><JapaneseReading allowIndexFallback romaji={paragraph.romaji} translation={paragraph.translation} contentClassName="font-mincho text-base leading-8 text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#C8A9EA]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 text-xs leading-6 text-[#A9A398]">{paragraph.japanese}</JapaneseReading></div>)}
           </article>
         </section>
       )}
@@ -160,13 +161,13 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">POLA TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Pola penting dalam pelajaran ini</h2></div>
-        {content.grammarNotes.map((item) => <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-sm font-bold tracking-[0.02em] text-[#C8A9EA]">{item.title}</p><p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p><p className="mt-2 font-mincho text-base leading-8 text-[#D6C2EC]"><JapaneseReading allowIndexFallback romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p><p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p></article>)}
+        {content.grammarNotes.map((item) => <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-sm font-bold tracking-[0.02em] text-[#C8A9EA]">{item.title}</p><p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p><p className="mt-2 font-mincho text-base leading-8 text-[#D6C2EC]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p><p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p></article>)}
       </section>
 
       <section className="space-y-4 rounded-2xl border border-[#80619B]/25 bg-[#2A2333]/60 p-4 md:p-5">
         <div className="flex items-center gap-2"><FileText size={16} className="text-[#C8A9EA]" /><h2 className="text-sm font-bold text-[#EAE6DD]">{content.writingPractice.title}</h2></div>
         <p className="text-xs leading-6 text-[#A9A398]">{content.writingPractice.instruction}</p>
-        <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="text-[9px] font-black tracking-[0.15em] text-[#C8A9EA]">{content.writingPractice.exampleLabel}</p><JapaneseReading allowIndexFallback translation={content.writingPractice.exampleTranslation} contentClassName="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#C8A9EA]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 text-[10px] leading-5 text-[#A9A398]">{content.writingPractice.exampleJapanese}</JapaneseReading></div>
+        <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="text-[9px] font-black tracking-[0.15em] text-[#C8A9EA]">{content.writingPractice.exampleLabel}</p><JapaneseReading allowIndexFallback romaji={content.writingPractice.romaji} translation={content.writingPractice.exampleTranslation} contentClassName="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#C8A9EA]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 text-[10px] leading-5 text-[#A9A398]">{content.writingPractice.exampleJapanese}</JapaneseReading></div>
         <label htmlFor={lessonId + "-draft"} className="block text-xs font-semibold text-[#C8A9EA]">Tulis jawabanmu dalam bahasa Jepang</label>
         <textarea id={lessonId + "-draft"} value={writingDraft} onChange={(event) => setWritingDraft(event.target.value)} rows={5} placeholder={content.writingPractice.placeholder} className="w-full resize-y rounded-xl border border-white/[0.1] bg-[#171411] px-3 py-3 font-mincho text-sm leading-7 text-[#F1EBDD] outline-none placeholder:text-[#746F65] focus:border-[#C8A9EA]/50" />
         <div className="flex items-center justify-between gap-3"><p className="text-[10px] text-[#817A73]">Draf hanya digunakan untuk latihan di halaman ini.</p><span className="text-[10px] tabular-nums text-[#C8A9EA]">{writingDraft.length} karakter</span></div>
