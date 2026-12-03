@@ -78,6 +78,7 @@ export interface FudeProfile {
   photoPositionX?: number;
   photoPositionY?: number;
   photoZoom?: number;
+  sidebarCollapsed?: boolean;
 }
 
 export interface LevelInfo {
@@ -114,6 +115,7 @@ export const DEFAULT_PROFILE: FudeProfile = {
   photoPositionX: 50,
   photoPositionY: 50,
   photoZoom: 1,
+  sidebarCollapsed: false,
 };
 
 // =====================================================
@@ -1195,7 +1197,14 @@ export function getFudeProfile(): FudeProfile {
   try {
     const raw = localStorage.getItem(PROFILE_KEY);
 
-    if (!raw) return DEFAULT_PROFILE;
+    if (!raw) {
+      return {
+        ...DEFAULT_PROFILE,
+        // Migrate the old per-browser preference when no profile field exists yet.
+        sidebarCollapsed:
+          localStorage.getItem("fude_sidebar_collapsed") === "true",
+      };
+    }
 
     const parsed = JSON.parse(raw);
 
@@ -1243,6 +1252,11 @@ export function getFudeProfile(): FudeProfile {
         typeof parsed.equippedFrameId === "string"
           ? parsed.equippedFrameId
           : DEFAULT_PROFILE.equippedFrameId,
+
+      sidebarCollapsed:
+        typeof parsed.sidebarCollapsed === "boolean"
+          ? parsed.sidebarCollapsed
+          : localStorage.getItem("fude_sidebar_collapsed") === "true",
     };
   } catch {
     return DEFAULT_PROFILE;

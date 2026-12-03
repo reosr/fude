@@ -12,6 +12,7 @@ import {
   getFudeProfile,
   getFudeXp,
   getLevelInfo,
+  saveFudeProfile,
   PROFILE_UPDATED_EVENT,
   XP_UPDATED_EVENT,
   type FudeProfile,
@@ -42,21 +43,21 @@ export default function Sidebar() {
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const [xpFeedback, setXpFeedback] = useState<XpFeedback | null>(null);
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
-  const [sidebarPreferenceLoaded, setSidebarPreferenceLoaded] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(
+    () => getFudeProfile().sidebarCollapsed ?? false
+  );
 
   useEffect(() => {
-    const savedPreference = window.localStorage.getItem("fude_sidebar_collapsed") === "true";
-    setSidebarCollapsed(savedPreference);
-    setSidebarPreferenceLoaded(true);
-  }, []);
-
-  useEffect(() => {
-    if (!sidebarPreferenceLoaded) return;
-
     document.body.classList.toggle("fude-sidebar-collapsed", sidebarCollapsed);
-    window.localStorage.setItem("fude_sidebar_collapsed", String(sidebarCollapsed));
-  }, [sidebarCollapsed, sidebarPreferenceLoaded]);
+    return () => {
+      document.body.classList.remove("fude-sidebar-collapsed");
+    };
+  }, [sidebarCollapsed]);
+
+  const updateSidebarCollapsed = (collapsed: boolean) => {
+    setSidebarCollapsed(collapsed);
+    saveFudeProfile({ sidebarCollapsed: collapsed });
+  };
 
   const previousXpRef = useRef<number | null>(null);
   const xpFeedbackIdRef = useRef(0);
@@ -80,7 +81,9 @@ export default function Sidebar() {
     };
 
     const refreshProfile = () => {
-      setProfile(getFudeProfile());
+      const nextProfile = getFudeProfile();
+      setProfile(nextProfile);
+      setSidebarCollapsed(nextProfile.sidebarCollapsed ?? false);
       void refreshPhoto();
     };
 
@@ -239,37 +242,58 @@ export default function Sidebar() {
       )}
 
       <aside
-        aria-hidden={sidebarCollapsed}
-        className={`hidden md:flex md:flex-col md:fixed md:inset-y-0 md:left-0 md:border-r md:border-[#33312E]/50 md:bg-[#1A1918]/80 md:backdrop-blur-xl z-40 overflow-hidden transition-[width] duration-300 ease-in-out ${
-          sidebarCollapsed ? "md:w-0 md:border-r-0 md:invisible" : "md:w-64 md:visible"
+        aria-label="Navigasi utama"
+        className={`hidden md:flex md:flex-col md:fixed md:inset-y-0 md:left-0 md:border-r md:border-[#33312E]/50 md:bg-[#1A1918]/90 md:backdrop-blur-xl z-40 overflow-hidden transition-[width] duration-300 ease-in-out ${
+          sidebarCollapsed ? "md:w-16" : "md:w-64"
         }`}
       >
-        <div className="p-6 border-b border-[#33312E]/50 flex items-center gap-3 min-w-0">
-          <Image
-            src="/logo.webp"
-            alt="Logo Fude"
-            width={32}
-            height={32}
-            className="h-8 w-8 object-contain"
-          />
-          <div>
-            <h1 className="text-xl font-bold text-[#EAE6DD]">Fude</h1>
-            <p className="text-[10px] text-[#A3A099] mt-0.5 tracking-wider uppercase font-semibold">
-              Nol sampai N1
-            </p>
-          </div>
-          <button
-            type="button"
-            onClick={() => setSidebarCollapsed(true)}
-            aria-label="Sembunyikan sidebar"
-            title="Sembunyikan sidebar"
-            className="ml-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-[#A3A099] transition-colors hover:bg-[#33312E] hover:text-[#EAE6DD]"
-          >
-            <PanelLeftClose size={18} />
-          </button>
+        <div
+          className={`flex shrink-0 items-center border-b border-[#33312E]/50 ${
+            sidebarCollapsed ? "justify-center p-3" : "gap-3 p-6"
+          }`}
+        >
+          {sidebarCollapsed ? (
+            <button
+              type="button"
+              onClick={() => updateSidebarCollapsed(false)}
+              aria-label="Tampilkan sidebar penuh"
+              title="Tampilkan sidebar penuh"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-xl text-[#D6AD4F] transition-colors hover:bg-[#33312E] hover:text-[#EAE6DD]"
+            >
+              <PanelLeftOpen size={19} />
+            </button>
+          ) : (
+            <>
+              <Image
+                src="/logo.webp"
+                alt="Logo Fude"
+                width={32}
+                height={32}
+                className="h-8 w-8 shrink-0 object-contain"
+              />
+              <div className="min-w-0">
+                <h1 className="text-xl font-bold text-[#EAE6DD]">Fude</h1>
+                <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#A3A099]">
+                  Nol sampai N1
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => updateSidebarCollapsed(true)}
+                aria-label="Ciutkan sidebar"
+                title="Ciutkan sidebar"
+                className="ml-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-[#A3A099] transition-colors hover:bg-[#33312E] hover:text-[#EAE6DD]"
+              >
+                <PanelLeftClose size={18} />
+              </button>
+            </>
+          )}
         </div>
 
-        <nav className="flex-1 p-3">
+        <nav
+          aria-label="Menu utama"
+          className={sidebarCollapsed ? "flex-1 p-2" : "flex-1 p-3"}
+        >
           {tabs.map((tab) => {
             const Icon = tab.icon;
             const isActive = path === tab.href;
@@ -277,58 +301,75 @@ export default function Sidebar() {
               <Link
                 key={tab.href}
                 href={tab.href}
+                aria-label={tab.label}
                 aria-current={isActive ? "page" : undefined}
-                className={`flex items-center gap-3 px-4 py-3 rounded-xl mb-1 transition-all ${
+                title={sidebarCollapsed ? tab.label : undefined}
+                className={`mb-1 flex items-center rounded-xl transition-all ${
+                  sidebarCollapsed
+                    ? "mx-auto h-11 w-11 justify-center px-0"
+                    : "gap-3 px-4 py-3"
+                } ${
                   isActive
                     ? "bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20"
-                    : "hover:bg-[#262523] text-[#A3A099] hover:text-[#EAE6DD]"
+                    : "text-[#A3A099] hover:bg-[#262523] hover:text-[#EAE6DD]"
                 }`}
               >
                 <Icon size={18} strokeWidth={isActive ? 2.5 : 2} />
-                <span className="flex-1 text-sm font-medium">{tab.label}</span>
+                {!sidebarCollapsed && (
+                  <span className="flex-1 text-sm font-medium">{tab.label}</span>
+                )}
               </Link>
             );
           })}
         </nav>
 
-        <div className="p-4 border-t border-[#33312E]/50">
-          <Link
-            href="/profil"
-            className="block bg-[#262523] hover:bg-[#33312E] transition-all rounded-xl p-3 group"
-          >
-            <div className="flex items-center gap-3">
+        <div
+          className={`shrink-0 border-t border-[#33312E]/50 ${
+            sidebarCollapsed ? "p-2" : "p-4"
+          }`}
+        >
+          {sidebarCollapsed ? (
+            <Link
+              href="/profil"
+              aria-label="Profil akun"
+              title="Profil akun"
+              className="mx-auto flex h-11 w-11 items-center justify-center rounded-xl transition-colors hover:bg-[#33312E]"
+            >
               <ProfilePicture
                 photoSrc={photoSrc}
                 photoPositionX={profile.photoPositionX}
                 photoPositionY={profile.photoPositionY}
                 photoZoom={profile.photoZoom}
-                size={46}
+                size={36}
               />
-              <div className="overflow-hidden flex-1 min-w-0">
-                <p className="text-sm font-bold text-[#EAE6DD] truncate group-hover:text-white">
-                  {profile.name}
-                </p>
-                <p className="text-[11px] text-[#B8860B] font-semibold mt-0.5">
-                  {levelInfo.rank} · LV. {levelInfo.level}
-                </p>
+            </Link>
+          ) : (
+            <Link
+              href="/profil"
+              className="group block rounded-xl bg-[#262523] p-3 transition-all hover:bg-[#33312E]"
+            >
+              <div className="flex items-center gap-3">
+                <ProfilePicture
+                  photoSrc={photoSrc}
+                  photoPositionX={profile.photoPositionX}
+                  photoPositionY={profile.photoPositionY}
+                  photoZoom={profile.photoZoom}
+                  size={46}
+                />
+                <div className="min-w-0 flex-1 overflow-hidden">
+                  <p className="truncate text-sm font-bold text-[#EAE6DD] group-hover:text-white">
+                    {profile.name}
+                  </p>
+                  <p className="mt-0.5 text-[11px] font-semibold text-[#B8860B]">
+                    {levelInfo.rank} · LV. {levelInfo.level}
+                  </p>
+                </div>
               </div>
-            </div>
-            {expBar}
-          </Link>
+              {expBar}
+            </Link>
+          )}
         </div>
       </aside>
-
-      {sidebarCollapsed && (
-        <button
-          type="button"
-          onClick={() => setSidebarCollapsed(false)}
-          aria-label="Tampilkan sidebar"
-          title="Tampilkan sidebar"
-          className="hidden md:inline-flex fixed left-3 top-4 z-[70] h-10 w-10 items-center justify-center rounded-xl border border-[#B8860B]/35 bg-[#1A1918]/95 text-[#EAE6DD] shadow-lg shadow-black/30 backdrop-blur-md transition-colors hover:bg-[#262523]"
-        >
-          <PanelLeftOpen size={18} />
-        </button>
-      )}
     </>
   );
 }

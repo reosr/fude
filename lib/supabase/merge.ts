@@ -152,6 +152,10 @@ function mergeProfile(
       typeof cloud.photoZoom === "number"
         ? Math.min(3, Math.max(1, cloud.photoZoom))
         : (local.photoZoom ?? 1),
+    sidebarCollapsed:
+      typeof cloud.sidebarCollapsed === "boolean"
+        ? cloud.sidebarCollapsed
+        : (local.sidebarCollapsed ?? false),
   };
 
   const localProfile = {
@@ -162,6 +166,7 @@ function mergeProfile(
     photoPositionX: local.photoPositionX ?? 50,
     photoPositionY: local.photoPositionY ?? 50,
     photoZoom: local.photoZoom ?? 1,
+    sidebarCollapsed: local.sidebarCollapsed ?? false,
   };
 
   if (sameJson(localProfile, cloudProfile)) {

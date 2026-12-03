@@ -30,6 +30,7 @@ import { PROFILE_PHOTO_UPDATED_EVENT, clearLocalProfilePhotoForLogout } from "..
 
 const ACCOUNT_LOCAL_KEYS = [
   PROFILE_KEY,
+  "fude_sidebar_collapsed",
   "fude_progress",
   XP_KEY,
   XP_REWARDS_KEY,

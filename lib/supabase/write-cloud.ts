@@ -66,6 +66,7 @@ export async function writeCloudFudeData(
     photoPositionX: data.profile.photoPositionX ?? 50,
     photoPositionY: data.profile.photoPositionY ?? 50,
     photoZoom: data.profile.photoZoom ?? 1,
+    sidebarCollapsed: data.profile.sidebarCollapsed ?? false,
   };
 
   if (!cloud.profile) {
