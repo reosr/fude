@@ -54,8 +54,28 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
   if (!wordText || !kana) return null;
 
   const lessonKey = \`\${courseId}/\${Number(route[2])}\`;
-  const entryKey = JSON.stringify([wordText, kana]);
-  const audioSrc = audioIndex[lessonKey]?.[entryKey];
+  const lessonEntries = audioIndex[lessonKey] ?? {};
+  const exactKey = kana ? JSON.stringify([wordText, kana]) : "";
+  let audioSrc = exactKey ? lessonEntries[exactKey] : undefined;
+
+  // Some older lesson cards only store romaji beside a Japanese term.
+  // Use the audio only when that kanji/kana surface has one unambiguous entry
+  // in the current lesson; never guess among homographs.
+  if (!audioSrc) {
+    const matchingUrls = [...new Set(
+      Object.entries(lessonEntries)
+        .filter(([key]) => {
+          try {
+            const [indexedWord] = JSON.parse(key) as [string, string];
+            return indexedWord === wordText;
+          } catch {
+            return false;
+          }
+        })
+        .map(([, url]) => url)
+    )];
+    if (matchingUrls.length === 1) audioSrc = matchingUrls[0];
+  }
 
   if (!audioSrc) return null;
 
