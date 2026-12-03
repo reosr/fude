@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:47:46+00:00",
+  "updated_at": "2026-12-03T07:48:24+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -48529,111 +48529,111 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/コンピューター.mp3": {
-      "fingerprint": "62539a7ad1f672fa66dc5599ce8deb5b37a1be7f421da4265ad7822d1d3bb586",
+      "fingerprint": "f64b494e1e316f388ebfde538be8231aa85f2677a6ea59ad188df91eb052f9b5",
       "output": "audio/vocab/コンピューター.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.889,
+          "duration_seconds": 0.886,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "コンピューター",
           "take": 1,
           "tts_text": "コンピューター。",
           "synthesis_duration_seconds": 0.7,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
             "input_duration_seconds": 0.95,
-            "output_duration_seconds": 0.889,
+            "output_duration_seconds": 0.886,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T10:43:48+00:00",
+      "generated_at": "2026-12-03T07:48:13+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/コーヒー.mp3": {
-      "fingerprint": "7aa236cd34f452c81ebe4a4618b115354c9ca380db1b9e07705c99bee8cd369d",
+      "fingerprint": "be3518e554ef4725b610b93687bd4025cd791f62e62c499fe70072d07bb13271",
       "output": "audio/vocab/コーヒー.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.634,
+          "duration_seconds": 0.723,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "コーヒー",
           "take": 1,
           "tts_text": "コーヒー。",
-          "synthesis_duration_seconds": 0.48,
+          "synthesis_duration_seconds": 0.58,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.7,
-            "output_duration_seconds": 0.634,
+            "input_duration_seconds": 0.79,
+            "output_duration_seconds": 0.723,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T10:43:51+00:00",
+      "generated_at": "2026-12-03T07:48:18+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/シャワー.mp3": {
-      "fingerprint": "0f33b2983f8a095fb2660d87c44c2d9c71949bbaf030a1c8d93e664afd6237c9",
+      "fingerprint": "536e3819e93a9606575ca208aef90370b11381069f234c5d4ba23d19821eae0f",
       "output": "audio/vocab/シャワー.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.912,
+          "duration_seconds": 0.76,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "シャワー",
-          "take": 2,
+          "take": 1,
           "tts_text": "シャワー。",
-          "synthesis_duration_seconds": 0.72,
+          "synthesis_duration_seconds": 0.5,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.96,
-            "output_duration_seconds": 0.912,
+            "input_duration_seconds": 0.76,
+            "output_duration_seconds": 0.76,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T10:50:55+00:00",
+      "generated_at": "2026-12-03T07:48:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/シャープペンシル.mp3": {
