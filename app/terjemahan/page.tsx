@@ -127,15 +127,25 @@ async function getJapaneseRomaji(text: string): Promise<string> {
 
     const data: unknown = await response.json();
     const segments = Array.isArray(data) && Array.isArray(data[0]) ? data[0] : [];
-    const marker = [...segments].reverse().find((segment: unknown) =>
+
+    // Google Translate's response shape is:
+    // [translations..., [field0, field1, translit_target, translit_source]]
+    // For Japanese input, field 3 is the romaji of the original source text.
+    const transliteration = [...segments].reverse().find((segment: unknown) =>
       Array.isArray(segment) &&
-      segment[0] === 1 &&
-      typeof segment[1] === "string"
+      segment.length >= 4 &&
+      typeof segment[3] === "string" &&
+      segment[3].trim().length > 0
     );
-    if (Array.isArray(marker)) {
-      const romanized = String(marker[1]).trim();
-      if (romanized && /[A-Za-z]/.test(romanized) && !hasJapanese(romanized)) {
-        return romanized;
+
+    if (Array.isArray(transliteration)) {
+      const romanizedSource = String(transliteration[3]).trim();
+      if (
+        romanizedSource &&
+        /[A-Za-z]/.test(romanizedSource) &&
+        !hasJapanese(romanizedSource)
+      ) {
+        return romanizedSource;
       }
     }
   } catch (error) {
