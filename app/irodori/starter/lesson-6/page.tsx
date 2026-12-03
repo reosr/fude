@@ -724,7 +724,7 @@ export default function IrodoriPemulaLessonSixPage() {
               >
                 {drinkMenu.map((item) => (
                   <option key={item.jp} value={item.jp}>
-                    <JapaneseReading allowIndexFallback>{item.jp}</JapaneseReading>
+                    {item.jp} ({item.reading.includes("·") ? item.reading.split("·").pop()?.trim() : item.reading})
                   </option>
                 ))}
               </select>
