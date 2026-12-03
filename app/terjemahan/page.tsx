@@ -2,68 +2,108 @@
 
 import { useState, useEffect } from "react";
 import { Volume2, Copy, Check } from "lucide-react";
+import { toRomaji } from "wanakana";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
+import { extractKanaFromRubyHtml } from "@/lib/japanese-text";
+import {
+  findFudeTranslationEntries,
+  type FudeTranslationEntry,
+} from "@/lib/translation-dictionary";
+
+type TranslationDirection = "ja-id" | "id-ja";
+type TranslationCacheEntry = {
+  translation: string;
+  savedAt: number;
+};
+type TranslationSource = "kamus" | "cache" | "google" | "";
+
+const TRANSLATION_CACHE_KEY = "fude_translation_cache_v1";
+const TRANSLATION_CACHE_TTL = 30 * 24 * 60 * 60 * 1000;
+const TRANSLATION_CACHE_LIMIT = 120;
 
 function hasJapanese(text: string): boolean {
   return /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/.test(text);
 }
 
-async function getJapaneseRomaji(
-  text: string,
-  signal: AbortSignal
-): Promise<string> {
+function normalizeCacheInput(text: string): string {
+  return text.normalize("NFKC").trim().replace(/\\s+/g, " ");
+}
+
+function getCacheKey(input: string, direction: TranslationDirection): string {
+  return direction + ":" + normalizeCacheInput(input);
+}
+
+function readTranslationCache(): Record<string, TranslationCacheEntry> {
+  try {
+    const raw = window.localStorage.getItem(TRANSLATION_CACHE_KEY);
+    if (!raw) return {};
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
+    return parsed as Record<string, TranslationCacheEntry>;
+  } catch {
+    return {};
+  }
+}
+
+function getCachedTranslation(
+  key: string
+): string | null {
+  try {
+    const cache = readTranslationCache();
+    const entry = cache[key];
+    if (
+      !entry ||
+      typeof entry.translation !== "string" ||
+      typeof entry.savedAt !== "number" ||
+      Date.now() - entry.savedAt > TRANSLATION_CACHE_TTL
+    ) {
+      return null;
+    }
+    return entry.translation;
+  } catch {
+    return null;
+  }
+}
+
+function saveCachedTranslation(key: string, translation: string): void {
+  try {
+    const now = Date.now();
+    const cache = readTranslationCache();
+    cache[key] = { translation, savedAt: now };
+
+    const retained = Object.entries(cache)
+      .filter(([, entry]) =>
+        typeof entry?.translation === "string" &&
+        typeof entry?.savedAt === "number" &&
+        now - entry.savedAt <= TRANSLATION_CACHE_TTL
+      )
+      .sort((a, b) => b[1].savedAt - a[1].savedAt)
+      .slice(0, TRANSLATION_CACHE_LIMIT);
+
+    window.localStorage.setItem(
+      TRANSLATION_CACHE_KEY,
+      JSON.stringify(Object.fromEntries(retained))
+    );
+  } catch {
+    // Cache is an optimization. Translation must still work when storage is unavailable.
+  }
+}
+
+/**
+ * Ubah teks Jepang ke romaji hanya melalui bacaan yang sudah ada di indeks
+ * bacaan Fude. Jika ada kanji yang belum dapat dibaca dengan yakin, kosongkan.
+ */
+function getJapaneseRomaji(text: string): string {
   if (!hasJapanese(text)) return "";
 
-  const params = new URLSearchParams();
-  params.append("client", "gtx");
-  params.append("sl", "ja");
-  params.append("tl", "en");
-  params.append("dt", "t");
-  params.append("dt", "rm");
-  params.append("q", text);
+  const reading = extractKanaFromRubyHtml(text, true);
+  if (!reading?.kana) return "";
 
   try {
-    const response = await fetch(
-      `https://translate.googleapis.com/translate_a/single?${params.toString()}`,
-      { signal }
-    );
-
-    if (response.ok) {
-      const data: unknown = await response.json();
-      const segments =
-        Array.isArray(data) && Array.isArray(data[0]) ? data[0] : [];
-
-      const romanizedText = segments
-        .map((segment: unknown) => {
-          if (Array.isArray(segment) && typeof segment[2] === "string") {
-            return segment[2];
-          }
-          return "";
-        })
-        .join("")
-        .trim();
-
-      if (
-        romanizedText &&
-        /[A-Za-z]/.test(romanizedText) &&
-        !hasJapanese(romanizedText)
-      ) {
-        return romanizedText;
-      }
-    }
-  } catch (error) {
-    if (signal.aborted) throw error;
-    // Kana-only fallback below is deterministic and does not guess kanji readings.
+    return toRomaji(reading.kana).trim();
+  } catch {
+    return "";
   }
-
-  // WanaKana accurately converts kana, but does not infer readings for kanji.
-  // Never show a partial or guessed romaji string for kanji-containing text.
-  if (!/[\u3400-\u9FFF]/.test(text)) {
-    const { toRomaji } = await import("wanakana");
-    return toRomaji(text);
-  }
-
-  return "";
 }
 
 function readTranslatedText(data: unknown): string {
@@ -80,12 +120,28 @@ function readTranslatedText(data: unknown): string {
     .trim();
 }
 
+function joinUnique(values: string[]): string {
+  return [...new Set(values.filter(Boolean))].join(" / ");
+}
+
+function getDictionaryResult(
+  entries: FudeTranslationEntry[],
+  direction: TranslationDirection
+): string {
+  if (direction === "ja-id") {
+    return joinUnique(entries.map((entry) => entry.meaning));
+  }
+  return joinUnique(entries.map((entry) => entry.word));
+}
+
 export default function Terjemahan() {
   const { speed } = useAudioSpeed();
   const [input, setInput] = useState("");
   const [result, setResult] = useState("");
   const [inputRomaji, setInputRomaji] = useState("");
   const [resultRomaji, setResultRomaji] = useState("");
+  const [dictionaryMatches, setDictionaryMatches] = useState<FudeTranslationEntry[]>([]);
+  const [resultSource, setResultSource] = useState<TranslationSource>("");
   const [isLoading, setIsLoading] = useState(false);
   const [copied, setCopied] = useState(false);
 
@@ -97,35 +153,94 @@ export default function Terjemahan() {
       setResult("");
       setInputRomaji("");
       setResultRomaji("");
+      setDictionaryMatches([]);
+      setResultSource("");
       setIsLoading(false);
       return;
     }
 
+    const normalizedInput = input.trim();
+    const isJapaneseInput = hasJapanese(normalizedInput);
+    const direction: TranslationDirection = isJapaneseInput ? "ja-id" : "id-ja";
+    const cacheKey = getCacheKey(normalizedInput, direction);
+
     setIsLoading(true);
     setInputRomaji("");
     setResultRomaji("");
+    setDictionaryMatches([]);
+    setResultSource("");
 
     const timer = window.setTimeout(async () => {
       controller = new AbortController();
 
       try {
-        const isJapaneseInput = hasJapanese(input);
+        // 1. Kata/ungkapan yang sudah tercakup materi Fude memakai kamus lokal.
+        let dictionaryEntries: FudeTranslationEntry[] = [];
+        try {
+          dictionaryEntries = await findFudeTranslationEntries(
+            normalizedInput,
+            direction
+          );
+        } catch (dictionaryError) {
+          // A dictionary chunk failure must not prevent the online translator from working.
+          console.warn("Kamus lokal Fude belum dapat dimuat:", dictionaryError);
+        }
+
+        if (!active || controller?.signal.aborted) return;
+
+        if (dictionaryEntries.length > 0) {
+          setDictionaryMatches(dictionaryEntries);
+          setResult(getDictionaryResult(dictionaryEntries, direction));
+          setResultSource("kamus");
+
+          if (isJapaneseInput) {
+            setInputRomaji(
+              joinUnique(dictionaryEntries.map((entry) => entry.romaji)) ||
+              getJapaneseRomaji(normalizedInput)
+            );
+          } else {
+            setResultRomaji(
+              joinUnique(dictionaryEntries.map((entry) => entry.romaji))
+            );
+          }
+          return;
+        }
+
+        // 2. Ambil hasil yang pernah disimpan di browser ini sebelum meminta API.
+        const cachedTranslation = getCachedTranslation(cacheKey);
+        if (cachedTranslation) {
+          setResult(cachedTranslation);
+          setResultSource("cache");
+
+          if (isJapaneseInput) {
+            setInputRomaji(getJapaneseRomaji(normalizedInput));
+          } else if (hasJapanese(cachedTranslation)) {
+            setResultRomaji(getJapaneseRomaji(cachedTranslation));
+          }
+          return;
+        }
+
+        // 3. Hanya teks yang belum ada di kamus/cache yang diteruskan ke Google.
+        if (isJapaneseInput) {
+          setInputRomaji(getJapaneseRomaji(normalizedInput));
+        }
+
         const targetLang = isJapaneseInput ? "id" : "ja";
         const params = new URLSearchParams({
           client: "gtx",
           sl: "auto",
           tl: targetLang,
           dt: "t",
-          q: input,
+          q: normalizedInput,
         });
 
         const response = await fetch(
-          `https://translate.googleapis.com/translate_a/single?${params.toString()}`,
+          "https://translate.googleapis.com/translate_a/single?" + params.toString(),
           { signal: controller.signal }
         );
 
         if (!response.ok) {
-          throw new Error(`Translation request failed: ${response.status}`);
+          throw new Error("Translation request failed: " + response.status);
         }
 
         const data: unknown = await response.json();
@@ -137,28 +252,11 @@ export default function Terjemahan() {
 
         if (!active) return;
         setResult(translatedText);
+        setResultSource("google");
+        saveCachedTranslation(cacheKey, translatedText);
 
-        const japaneseText = isJapaneseInput
-          ? input
-          : hasJapanese(translatedText)
-            ? translatedText
-            : "";
-
-        if (japaneseText) {
-          try {
-            const romaji = await getJapaneseRomaji(
-              japaneseText,
-              controller.signal
-            );
-            if (active) {
-              if (isJapaneseInput) setInputRomaji(romaji);
-              else setResultRomaji(romaji);
-            }
-          } catch (error) {
-            if (!controller.signal.aborted) {
-              console.warn("Romaji belum tersedia:", error);
-            }
-          }
+        if (!isJapaneseInput && hasJapanese(translatedText)) {
+          setResultRomaji(getJapaneseRomaji(translatedText));
         }
       } catch (error) {
         if (controller?.signal.aborted) return;
@@ -167,6 +265,8 @@ export default function Terjemahan() {
           setResult("Terjemahan belum tersedia. Coba lagi.");
           setInputRomaji("");
           setResultRomaji("");
+          setDictionaryMatches([]);
+          setResultSource("");
         }
       } finally {
         if (active) setIsLoading(false);
@@ -212,7 +312,7 @@ export default function Terjemahan() {
           Ketik kata atau kalimat. Hasil terjemahan muncul otomatis.
         </p>
         <p className="mt-2 text-[10px] leading-relaxed text-[#817A73]">
-          Menggunakan Google Translate. Periksa kembali ungkapan formal, konteks, dan makna yang memiliki beberapa kemungkinan.
+          Kata yang tersedia di kamus Fude diproses langsung. Kalimat dan kata di luar kamus menggunakan Google Translate.
         </p>
       </div>
 
@@ -238,6 +338,8 @@ export default function Terjemahan() {
                 setResult("");
                 setInputRomaji("");
                 setResultRomaji("");
+                setDictionaryMatches([]);
+                setResultSource("");
               }}
               className="text-xs font-bold text-[#A3A099] hover:text-[#EAE6DD] transition-colors"
             >
@@ -254,7 +356,18 @@ export default function Terjemahan() {
         <div className="p-4 bg-[#121110]/50 min-h-[160px] relative">
           {result ? (
             <div className="animate-in fade-in duration-300">
-              <p className="selectable-text text-xl font-medium text-[#EAE6DD] leading-relaxed">
+              <div className="flex items-center justify-between gap-3 mb-2">
+                <span className="text-[10px] uppercase tracking-wider text-[#817A73]">
+                  {resultSource === "kamus"
+                    ? "Kamus Fude"
+                    : resultSource === "cache"
+                      ? "Tersimpan di perangkat"
+                      : resultSource === "google"
+                        ? "Google Translate"
+                        : ""}
+                </span>
+              </div>
+              <p className="selectable-text text-xl font-medium text-[#EAE6DD] leading-relaxed whitespace-pre-line">
                 {result}
               </p>
               {resultRomaji && hasJapanese(result) && (
@@ -263,6 +376,31 @@ export default function Terjemahan() {
                   {resultRomaji}
                 </p>
               )}
+
+              {dictionaryMatches.length > 0 && (
+                <div className="mt-4 border-t border-[#33312E]/70 pt-3 space-y-3">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-[#A3A099]">
+                    Entri kamus Fude
+                  </p>
+                  {dictionaryMatches.map((entry, index) => (
+                    <div
+                      key={entry.word + "-" + entry.reading + "-" + index}
+                      className="rounded-xl bg-[#1E1D1B] border border-[#33312E] p-3"
+                    >
+                      <p className="text-base font-semibold text-[#EAE6DD]">
+                        {entry.word}
+                      </p>
+                      <p className="mt-1 text-xs text-[#D9B66D]">
+                        {entry.reading} · {entry.romaji}
+                      </p>
+                      <p className="mt-1 text-sm leading-relaxed text-[#A3A099]">
+                        {entry.meaning}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
+
               <div className="flex gap-3 mt-4">
                 <button
                   type="button"
@@ -296,7 +434,7 @@ export default function Terjemahan() {
       </div>
 
       <p className="text-[10px] leading-relaxed text-[#817A73]">
-        Romaji dibuat otomatis sebagai panduan baca. Bacaan kanji dapat berubah mengikuti kata dan konteks; untuk hasil yang tidak pasti, romaji tidak akan ditampilkan daripada menebak.
+        Romaji menggunakan bacaan yang tersedia di indeks Fude. Jika bacaan kanji tidak dapat dipastikan, romaji tidak ditampilkan daripada menebak. Cache terjemahan hanya tersimpan di browser yang digunakan.
       </p>
     </div>
   );
