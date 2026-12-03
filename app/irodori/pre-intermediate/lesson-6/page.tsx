@@ -151,19 +151,19 @@ const content: IrodoriLessonContent = {
     {
       title: "01 · Menyiapkan sesuatu terlebih dahulu untuk digunakan nanti",
       pattern: "V-ておく",
-      example: <>野菜を切っておきます。<br />忙しい日に食べられるように、スープを作っておきました。</>,
+      example: <>野菜を切っておきます。<br />忙しい日に食べられるように、スープを作っておきました。</>, romaji: "Yasai o kitte okimasu. / Isogashii hi ni taberareru you ni, suupu o tsukutte okimashita.",
       note: "V-ておく digunakan ketika melakukan sesuatu sebagai persiapan untuk waktu berikutnya. Kata kerja diubah ke bentuk て, lalu ditambah おく. Dalam percakapan, bentuk ini sering disingkat menjadi ～とく, misalnya 買っておく menjadi 買っとく. Bentuk lengkap lebih jelas untuk dipelajari dan lebih cocok digunakan dalam tulisan.",
     },
     {
       title: "02 · Menyatakan kecenderungan melakukan sesuatu",
       pattern: "V-ます（ます形の語幹）＋がち",
-      example: <>忙しいと、外食に頼りがちです。<br />野菜を買っても、冷蔵庫に入れたまま忘れがちです。</>,
+      example: <>忙しいと、外食に頼りがちです。<br />野菜を買っても、冷蔵庫に入れたまま忘れがちです。</>, romaji: "Isogashii to, gaishoku ni tayorigachi desu. / Yasai o katte mo, reizouko ni ireta mama wasuregachi desu.",
       note: "がち ditambahkan pada bentuk dasar kata kerja yang berasal dari bentuk ます tanpa ます, untuk menyatakan kecenderungan atau kebiasaan yang sering terjadi. Contohnya 頼ります → 頼りがち dan 忘れます → 忘れがち. Pola ini sering digunakan untuk hal yang kurang diharapkan atau kebiasaan yang ingin diperbaiki, tetapi tidak selalu bermakna negatif.",
     },
     {
       title: "03 · Mengajak lawan bicara berbagi pemahaman atau persetujuan",
       pattern: "S（普通形）じゃないですか",
-      example: <>外食って、やっぱりお金がかかるじゃないですか。<br />野菜を毎日食べるのは、大切じゃないですか。</>,
+      example: <>外食って、やっぱりお金がかかるじゃないですか。<br />野菜を毎日食べるのは、大切じゃないですか。</>, romaji: "Gaishoku tte, yappari okane ga kakaru janai desu ka? / Yasai o mainichi taberu no wa, taisetsu janai desu ka?",
       note: "じゃないですか digunakan dalam percakapan ketika pembicara menganggap informasi tersebut cukup dikenal atau mudah disetujui, lalu mengajak lawan bicara berbagi pemahaman. Ungkapan ini dapat memberi kesan 'kan?' atau 'ya, memang begitu, bukan?'. Gunakan sesuai kedekatan hubungan; dalam situasi formal atau ketika berbicara kepada orang yang perlu dihormati, pilih ungkapan yang lebih netral.",
     },
   ],
