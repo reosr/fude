@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:52:44+00:00",
+  "updated_at": "2026-12-03T07:55:19+00:00",
   "items": {
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
       "fingerprint": "27ce00516d522e99e90ebdad56bbd35f5d476cb8ed915d8d92e173ae13e40eba",
@@ -49249,147 +49249,147 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/フォーク.mp3": {
-      "fingerprint": "9d0aecc44e1e91667dac86400586ca0774fc932be61d2514b8258c89def906ff",
+      "fingerprint": "9677eb82bba3157aa7c85b17f0c4bac473d1f2f362022bc0c2c3e75d6fa54f08",
       "output": "audio/vocab/フォーク.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_b"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_b"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.586,
+          "duration_seconds": 0.6,
           "sample_rate": 24000,
-          "voice_id": "teen_female_b",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "フォーク",
-          "take": 1,
+          "take": 2,
           "tts_text": "フォーク。",
-          "synthesis_duration_seconds": 0.37,
+          "synthesis_duration_seconds": 0.38,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.59,
-            "output_duration_seconds": 0.586,
+            "input_duration_seconds": 0.6,
+            "output_duration_seconds": 0.6,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:13:23+00:00",
+      "generated_at": "2026-12-03T07:54:45+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/プレゼント.mp3": {
-      "fingerprint": "15aac1b079d23d376f430eae7b9f720701052eff39e9374e764cf5994d3f7c7f",
+      "fingerprint": "b4957a908d35944e6a0eca040e0066f7b73b07cb16ae5c065b2f271bf105d5d8",
       "output": "audio/vocab/プレゼント.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.775,
+          "duration_seconds": 0.888,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "プレゼント",
           "take": 1,
           "tts_text": "プレゼント。",
-          "synthesis_duration_seconds": 0.61,
+          "synthesis_duration_seconds": 0.69,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.84,
-            "output_duration_seconds": 0.775,
+            "input_duration_seconds": 0.95,
+            "output_duration_seconds": 0.888,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:13:28+00:00",
+      "generated_at": "2026-12-03T07:54:50+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/ベッド.mp3": {
-      "fingerprint": "75839414e315779c3c0d7e2b8dca9406d9d849f1aeffc166db70bf415308ca9a",
+      "fingerprint": "018b67e91b97033ba8fb0191fd07a8742da679cf3606c3be3d78eb0407c55c13",
       "output": "audio/vocab/ベッド.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_a"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_a"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.698,
+          "duration_seconds": 0.511,
           "sample_rate": 24000,
-          "voice_id": "teen_female_a",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ベッド",
           "take": 1,
           "tts_text": "ベッド。",
-          "synthesis_duration_seconds": 0.53,
+          "synthesis_duration_seconds": 0.33,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.76,
-            "output_duration_seconds": 0.698,
+            "input_duration_seconds": 0.57,
+            "output_duration_seconds": 0.511,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:13:31+00:00",
+      "generated_at": "2026-12-03T07:55:13+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/ホテル.mp3": {
-      "fingerprint": "45c0e6b68c053d85abd0294e26c0522d09d320855536aadfe8877ea8ef49a72b",
+      "fingerprint": "2c549fd35df8d370700d347655147c9a91cb0e847c1d70234440776fecd975a9",
       "output": "audio/vocab/ホテル.mp3",
       "voice_by_role": {
-        "teen_female": "teen_female_c"
+        "default": "fude_default_female"
       },
       "voice_ids": [
-        "teen_female_c"
+        "fude_default_female"
       ],
       "segments": [
         {
-          "duration_seconds": 0.581,
+          "duration_seconds": 0.567,
           "sample_rate": 24000,
-          "voice_id": "teen_female_c",
+          "voice_id": "fude_default_female",
           "http_status": 200,
           "input_text": "ホテル",
           "take": 1,
           "tts_text": "ホテル。",
-          "synthesis_duration_seconds": 0.41,
+          "synthesis_duration_seconds": 0.39,
           "audio_processing": {
-            "role": "teen_female",
+            "role": "default",
             "speed": 1.0,
-            "input_duration_seconds": 0.63,
-            "output_duration_seconds": 0.581,
+            "input_duration_seconds": 0.6,
+            "output_duration_seconds": 0.567,
             "filters": [
               "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
               "loudnorm=I=-16:TP=-1.5:LRA=11",
               "aresample=24000"
             ]
           },
-          "voice_role": "teen_female"
+          "voice_role": "default"
         }
       ],
-      "generated_at": "2026-11-30T11:16:28+00:00",
+      "generated_at": "2026-12-03T07:55:19+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/ボタン.mp3": {
