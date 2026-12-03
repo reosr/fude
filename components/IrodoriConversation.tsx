@@ -18,8 +18,8 @@ export interface IrodoriSpeaker {
 export interface IrodoriUtterance {
   speakerId: string;
   japanese: ReactNode;
-  /** Legacy field: tampilan romaji dibuat otomatis dari teks Jepang dan furigana. */
-  romaji?: string;
+  /** Romaji yang sudah ditulis dan diverifikasi manual. */
+  romaji: string;
   translation: string;
   audioFileName: string;
   audioSrc?: string | null;
@@ -350,6 +350,7 @@ export default function IrodoriConversation({
                   <JapaneseReading
                     allowIndexFallback
                     kana={kanaReading}
+                    romaji={utterance.romaji}
                     translation={utterance.translation}
                     contentClassName={`mt-1 block font-mincho text-xl leading-[2] text-[#F1EBDD] sm:text-2xl [&_rt]:text-[0.48em] [&_rt]:text-[#D6AD4F] ${
                       isActive ? "text-white" : ""
