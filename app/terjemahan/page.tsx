@@ -505,8 +505,6 @@ export default function Terjemahan() {
       audio.preload = "auto";
       audio.playbackRate = speed;
       audio.preservesPitch = true;
-      // Google Translate TTS may reject requests that include a page referrer.
-      audio.setAttribute("referrerpolicy", "no-referrer");
       audioRef.current = audio;
 
       const fallbackToBrowser = () => {
