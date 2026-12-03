@@ -67,6 +67,10 @@ export async function writeCloudFudeData(
     photoPositionY: data.profile.photoPositionY ?? 50,
     photoZoom: data.profile.photoZoom ?? 1,
     sidebarCollapsed: data.profile.sidebarCollapsed ?? false,
+    audioSpeed: data.profile.audioSpeed ?? 1,
+    activeVocabularyTrack: data.profile.activeVocabularyTrack ?? "minna",
+    activeIrodoriCourseId:
+      data.profile.activeIrodoriCourseId ?? "starter",
   };
 
   if (!cloud.profile) {

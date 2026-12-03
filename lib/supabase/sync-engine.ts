@@ -276,11 +276,15 @@ export async function connectAndSyncFudeNow(
   if (!getFudeSyncAccount()) {
     const [cloud] = await Promise.all([readCloudFudeData()]);
     const preferCloud = hasSavedCloudProgressData(cloud);
+    const preferCloudProfile = Boolean(cloud.profile);
 
     // Uji penggabungan terlebih dahulu tanpa menyentuh penyimpanan lokal.
     const initialPending = getPendingSyncChanges();
     const initialLocal = getLocalFudeSnapshot();
-    mergeFudeData(initialLocal, cloud, initialPending, { preferCloud });
+    mergeFudeData(initialLocal, cloud, initialPending, {
+      preferCloud,
+      preferCloudProfile,
+    });
 
     const {
       data: { user: currentUser },
@@ -295,7 +299,7 @@ export async function connectAndSyncFudeNow(
       throw new Error("Sesi berubah. Penghubungan perangkat dibatalkan.");
     }
 
-    if (preferCloud) {
+    if (preferCloud || preferCloudProfile) {
       // Ambil ulang snapshot setelah validasi sesi. Tidak ada await antara
       // snapshot ini dan apply agar progres akun tidak menimpa update baru.
       const latestPending = getPendingSyncChanges();
@@ -304,7 +308,10 @@ export async function connectAndSyncFudeNow(
         latestLocal,
         cloud,
         latestPending,
-        { preferCloud: true }
+        {
+          preferCloud,
+          preferCloudProfile,
+        }
       );
 
       applyMergedDataToLocal(accountData);

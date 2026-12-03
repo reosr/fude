@@ -14,6 +14,7 @@ import practicalVocabData from "@/data/practical-vocab.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
 import { buildVerbTypeMap, getVerbType, typeBadgeClass } from "../../components/verbType";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
+import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -131,6 +132,23 @@ export default function Kosakata() {
     active = false;
   };
 }, []);
+
+  useEffect(() => {
+    const refreshVocabularyTrack = () => {
+      const requestedCategory = new URLSearchParams(
+        window.location.search
+      ).get("category");
+
+      if (!requestedCategory) {
+        setSourceFilter(getActiveVocabularyTrack());
+      }
+    };
+
+    window.addEventListener(PROFILE_UPDATED_EVENT, refreshVocabularyTrack);
+    return () => {
+      window.removeEventListener(PROFILE_UPDATED_EVENT, refreshVocabularyTrack);
+    };
+  }, []);
 
   useEffect(() => {
     return () => {

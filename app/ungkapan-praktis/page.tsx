@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useStudyProgress } from "@/lib/study-progress";
 import {
+  ArrowLeft,
   ArrowRight,
   BookOpen,
   CheckCircle2,
@@ -130,6 +131,15 @@ export default function UngkapanPraktisPage() {
 
   return (
     <div className="mx-auto max-w-5xl space-y-7 pb-10">
+      <Link
+        href="/"
+        aria-label="Kembali ke Beranda"
+        className="inline-flex min-h-9 items-center gap-2 rounded-full border border-[#B8860B]/25 bg-[#1E1D1B]/70 px-3 text-xs font-semibold text-[#D9B66D] transition-colors hover:border-[#B8860B]/55 hover:bg-[#26231E]"
+      >
+        <ArrowLeft size={14} />
+        Kembali ke Beranda
+      </Link>
+
       <div className="flex items-start gap-3">
         <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#B8860B]/30 bg-[#B8860B]/10 text-[#D9B66D]">
           <MessageCircle size={24} />
