@@ -53,7 +53,7 @@ const parcelDeliveryConversation: IrodoriUtterance[] = [
 const hairSalonConversation: IrodoriUtterance[] = [
   { speakerId: "yui", japanese: <>前髪を少し短くしてください。</>, romaji: "Maegami o sukoshi mijikaku shite kudasai.", translation: "Tolong potong poni saya sedikit lebih pendek.", audioFileName: "irodori-elementary2-14-a04-l01.mp3" },
   { speakerId: "sota", japanese: <>どのぐらい切りますか。</>, romaji: "Dono gurai kirimasu ka?", translation: "Mau dipotong seberapa pendek?", audioFileName: "irodori-elementary2-14-a04-l02.mp3" },
-  { speakerId: "yui", japanese: <>一センチぐらい切ってください。全体は長く残してください。</>, romaji: "Issenti gurai kitte kudasai. Zentai wa nagaku nokoshite kudasai.", translation: "Tolong potong sekitar satu sentimeter. Bagian lainnya biarkan tetap panjang, ya.", audioFileName: "irodori-elementary2-14-a04-l03.mp3" },
+  { speakerId: "yui", japanese: <>一センチぐらい切ってください。全体は長く残してください。</>, romaji: "Issenchi gurai kitte kudasai. Zentai wa nagaku nokoshite kudasai.", translation: "Tolong potong sekitar satu sentimeter. Bagian lainnya biarkan tetap panjang, ya.", audioFileName: "irodori-elementary2-14-a04-l03.mp3" },
   { speakerId: "sota", japanese: <>わかりました。最後に鏡で確認してください。</>, romaji: "Wakarimashita. Saigo ni kagami de kakunin shite kudasai.", translation: "Baik. Terakhir, silakan periksa hasil potongannya di cermin.", audioFileName: "irodori-elementary2-14-a04-l04.mp3" },
 ];
 const internationalSupportConversation: IrodoriUtterance[] = [
