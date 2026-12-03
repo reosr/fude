@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { CSSProperties } from "react";
-import { BookOpen, Languages, Layers, Home, BookA } from "lucide-react";
+import { BookOpen, BookText, Layers, Home, BookA } from "lucide-react";
 
 const tabs = [
   { href: "/belajar", label: "Belajar", icon: BookOpen },
-  { href: "/kosakata", label: "Kosakata", icon: Languages },
+  { href: "/kosakata", label: "Kosakata", icon: BookText },
   { href: "/", label: "Beranda", icon: Home, isCenter: true },
   { href: "/flashcard", label: "Flashcard", icon: Layers },
   { href: "/konjugasi", label: "Konjugasi", icon: BookA },
