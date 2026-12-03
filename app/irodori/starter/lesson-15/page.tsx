@@ -400,8 +400,10 @@ const floorGuide = [
     floor: "Lantai 4",
     reading: "よんかい · yonkai",
     name: "家電・生活用品",
+    nameRomaji: "Kaden・seikatsu youhin",
     meaning: "Elektronik rumah tangga dan perlengkapan sehari-hari",
     items: "電池・懐中電灯・延長コード・お弁当箱",
+    itemsRomaji: "Denchi・kaichuu dentou・enchou koodo・obentoubako",
   },
   {
     floor: "Lantai 3",
@@ -570,8 +572,8 @@ export default function IrodoriPemulaLessonFifteenPage() {
             <article key={floor.floor} className="flex flex-col gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3 sm:flex-row sm:items-center">
               <div className="flex size-14 shrink-0 items-center justify-center rounded-lg border border-[#D6AD4F]/25 bg-[#D6AD4F]/10 font-mincho text-xl font-bold text-[#E7D2A1]">{floor.floor}</div>
               <div className="min-w-0 flex-1">
-                <JapaneseReading allowIndexFallback translation={floor.meaning} contentClassName="font-mincho text-base font-bold leading-relaxed text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#D9B66D]" translationClassName="mt-1 text-[10px] leading-5 text-[#A9A398]">{floor.name}</JapaneseReading>
-                <JapaneseReading allowIndexFallback contentClassName="mt-2 font-mincho text-xs leading-6 text-[#CFC8BA]" kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]" romajiClassName="mt-1 text-[10px] italic text-[#D9B66D]">{floor.items}</JapaneseReading>
+                <JapaneseReading allowIndexFallback romaji={floor.nameRomaji} translation={floor.meaning} contentClassName="font-mincho text-base font-bold leading-relaxed text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#D9B66D]" translationClassName="mt-1 text-[10px] leading-5 text-[#A9A398]">{floor.name}</JapaneseReading>
+                <JapaneseReading allowIndexFallback romaji={floor.itemsRomaji} contentClassName="mt-2 font-mincho text-xs leading-6 text-[#CFC8BA]" kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]" romajiClassName="mt-1 text-[10px] italic text-[#D9B66D]">{floor.items}</JapaneseReading>
               </div>
             </article>
           ))}
