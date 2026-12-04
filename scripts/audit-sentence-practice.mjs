@@ -115,6 +115,20 @@ function hasMarker(raw, kana, marker, sentenceGenerator) {
   if (marker === "ていません" && !raw.includes("まだ") && !kana.includes("まだ")) {
     return false;
   }
+  if (marker === "みたいです" && (raw.includes("てみたいです") || kana.includes("てみたいです"))) {
+    return false;
+  }
+  if (marker === "そうです" && (
+    raw === "そうです" ||
+    kana === "そうです" ||
+    raw === "はいそうです" ||
+    kana === "はいそうです"
+  )) {
+    return false;
+  }
+  if (marker === "もし" && (raw.includes("何もし") || kana.includes("なにもし"))) {
+    return false;
+  }
   return true;
 }
 
@@ -130,6 +144,10 @@ function findPotentialFutureMarker(example, currentChapter, patterns, sentenceGe
       kana.endsWith(normalize("ではありません")));
   if (isBab1PoliteNegative) return undefined;
 
+  const learnedMadaInN4Bab30 =
+    currentChapter.level === "N4" &&
+    currentChapter.bab === 30 &&
+    (raw.includes("まだ") || kana.includes("まだ"));
   const learnedMarkers = new Set(
     patterns
       .filter((pattern) =>
@@ -140,7 +158,8 @@ function findPotentialFutureMarker(example, currentChapter, patterns, sentenceGe
 
   const candidates = patterns
     .filter((pattern) =>
-      isAhead(pattern.level, pattern.bab, currentChapter.level, currentChapter.bab),
+      isAhead(pattern.level, pattern.bab, currentChapter.level, currentChapter.bab) &&
+      !(learnedMadaInN4Bab30 && pattern.id === "n4-b31-167"),
     )
     .flatMap((pattern) =>
       (pattern.markers ?? [])
@@ -1091,6 +1110,34 @@ async function main() {
     "ていません tanpa まだ adalah bentuk negatif kebiasaan/keadaan yang sudah muncul lebih awal, bukan pola 'belum melakukan'.",
   );
   assert(
+    !hasMarker(normalize("この料理を食べてみたいです"), normalize("この料理を食べてみたいです"), "みたいです", sentenceGenerator),
+    "TEMITAI_VS_MITAI_FALSE_POSITIVE",
+    "N4 Bab 40 → N4 Bab 47",
+    "てみたいです menyatakan ingin mencoba, bukan みたいです yang berarti seperti/tampaknya.",
+  );
+  assert(
+    !hasMarker(normalize("はい、そうです"), normalize("はい、そうです"), "そうです", sentenceGenerator),
+    "SOU_DESU_ACKNOWLEDGEMENT_FALSE_POSITIVE",
+    "N5 Bab 1 → N4 Bab 43",
+    "Ungkapan jawaban はい、そうです harus dikenali sebagai 'ya, benar', bukan grammar そうです.",
+  );
+  assert(
+    !hasMarker(normalize("日曜日は何もしませんでした"), normalize("にちようびはなにもしませんでした"), "もし", sentenceGenerator),
+    "NANIMOSHI_FALSE_CONDITIONAL_MARKER",
+    "N5 Bab 6 → N5 Bab 25",
+    "何もしませんでした berarti tidak melakukan apa pun, bukan もし sebagai penanda pengandaian.",
+  );
+  assert(
+    sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("日曜日は何もしませんでした"),
+      normalize("もし"),
+      [],
+    ),
+    "GENERIC_MARKER_HELPER_SANITY",
+    "N5 Bab 6",
+    "Helper overlap generic harus tetap mendeteksi substring mentah; keputusan semantik dilakukan oleh matcher konteks.",
+  );
+  assert(
     !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
       normalize("読んでください"),
       normalize("ください"),
@@ -1173,6 +1220,17 @@ async function main() {
     "N4_B31_NOT_YET_MARKER_MISSING",
     "N4 Bab 31",
     "Marker まだVていません harus tetap ada untuk membedakan bentuk 'belum'.",
+  );
+  assert(
+    !findPotentialFutureMarker(
+      "<ruby>宿題<rt>しゅくだい</rt></ruby>は まだ <ruby>終<rt>お</rt></ruby>わっていません。",
+      { level: "N4", bab: 30 },
+      recognitionPatterns,
+      sentenceGenerator,
+    ),
+    "N4_B30_LEARNED_MADA_NOT_EXEMPTED",
+    "N4 Bab 30 → N4 Bab 31",
+    "Contoh まだVていません yang sudah dipakai pada Bab 30 tidak boleh disebut sebagai pola Bab 31 yang belum dipelajari.",
   );
   assert(
     n4Bab38KnowThat?.markers?.includes("のを知っていますか") &&
