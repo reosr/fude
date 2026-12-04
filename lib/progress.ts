@@ -38,7 +38,7 @@ export function getN3Progress(): number {
 
   try {
     const saved = localStorage.getItem(N3_PROGRESS_KEY);
-    if (saved === null || !/^\\d+$/.test(saved)) return 1;
+    if (saved === null || !/^\d+$/.test(saved)) return 1;
 
     const chapter = Number(saved);
     return Number.isSafeInteger(chapter)
