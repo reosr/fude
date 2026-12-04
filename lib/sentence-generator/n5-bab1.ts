@@ -177,89 +177,127 @@ export function normalizeKanaForExercise(value: string, expectedKana: string): s
  * ditopikalisasi dengan は. Variasi ini diterima tanpa melonggarkan
  * pemeriksaan partikel は pada bagian lain kalimat.
  */
-const OPTIONAL_TIME_TOPIC_PREFIXES = [
-  "明々後日", "明明後日", "しあさって",
-  "明後日", "あさって",
-  "一昨日", "おととい",
-  "昨日", "さくじつ", "きのう",
-  "明日", "あした", "あす",
-  "今日", "こんにち", "きょう",
-  "今朝", "けさ",
-  "今晩", "こんばん",
-  "今夜", "こんや",
-  "昨夜", "さくや", "ゆうべ",
-  "先々週", "せんせんしゅう",
-  "再来週", "さらいしゅう",
-  "先週", "せんしゅう",
-  "今週", "こんしゅう",
-  "来週", "らいしゅう",
-  "今週末", "こんしゅうまつ",
-  "再来月", "さらいげつ",
-  "先月", "せんげつ",
-  "今月", "こんげつ",
-  "来月", "らいげつ",
-  "一昨年", "おととし",
-  "再来年", "さらいねん",
-  "去年", "きょねん",
-  "今年", "ことし",
-  "来年", "らいねん",
-  "週末", "しゅうまつ",
-  "午前中", "ごぜんちゅう",
-  "午前", "ごぜん",
-  "午後", "ごご",
-  "夕方", "ゆうがた",
-  "月曜日", "月曜", "げつようび", "げつよう",
-  "火曜日", "火曜", "かようび", "かよう",
-  "水曜日", "水曜", "すいようび", "すいよう",
-  "木曜日", "木曜", "もくようび", "もくよう",
-  "金曜日", "金曜", "きんようび", "きんよう",
-  "土曜日", "土曜", "どようび", "どよう",
-  "日曜日", "日曜", "にちようび", "にちよう",
-  "朝", "あさ",
-  "昼", "ひる",
-  "晩", "ばん",
-  "夜", "よる",
-].sort((left, right) => right.length - left.length);
+const OPTIONAL_TIME_TOPIC_GROUPS: Array<{ key: string; aliases: string[] }> = [
+  { key: "tomorrow", aliases: ["明日", "あした", "あす"] },
+  { key: "today", aliases: ["今日", "きょう"] },
+  { key: "yesterday", aliases: ["昨日", "きのう", "さくじつ"] },
+  { key: "day-before-yesterday", aliases: ["一昨日", "おととい"] },
+  { key: "day-after-tomorrow", aliases: ["明後日", "あさって"] },
+  { key: "three-days-from-now", aliases: ["明々後日", "明明後日", "しあさって"] },
+  { key: "this-morning", aliases: ["今朝", "けさ"] },
+  { key: "tonight-evening", aliases: ["今晩", "こんばん"] },
+  { key: "tonight", aliases: ["今夜", "こんや"] },
+  { key: "last-night", aliases: ["昨夜", "さくや", "ゆうべ"] },
+  { key: "this-week", aliases: ["今週", "こんしゅう"] },
+  { key: "last-week", aliases: ["先週", "せんしゅう"] },
+  { key: "next-week", aliases: ["来週", "らいしゅう"] },
+  { key: "week-after-next", aliases: ["再来週", "さらいしゅう"] },
+  { key: "two-weeks-ago", aliases: ["先々週", "せんせんしゅう"] },
+  { key: "this-weekend", aliases: ["今週末", "こんしゅうまつ"] },
+  { key: "weekend", aliases: ["週末", "しゅうまつ"] },
+  { key: "this-month", aliases: ["今月", "こんげつ"] },
+  { key: "last-month", aliases: ["先月", "せんげつ"] },
+  { key: "next-month", aliases: ["来月", "らいげつ"] },
+  { key: "month-after-next", aliases: ["再来月", "さらいげつ"] },
+  { key: "last-year", aliases: ["去年", "きょねん"] },
+  { key: "this-year", aliases: ["今年", "ことし"] },
+  { key: "next-year", aliases: ["来年", "らいねん"] },
+  { key: "year-after-next", aliases: ["再来年", "さらいねん"] },
+  { key: "year-before-last", aliases: ["一昨年", "おととし"] },
+  { key: "monday", aliases: ["月曜日", "月曜", "げつようび", "げつよう"] },
+  { key: "tuesday", aliases: ["火曜日", "火曜", "かようび", "かよう"] },
+  { key: "wednesday", aliases: ["水曜日", "水曜", "すいようび", "すいよう"] },
+  { key: "thursday", aliases: ["木曜日", "木曜", "もくようび", "もくよう"] },
+  { key: "friday", aliases: ["金曜日", "金曜", "きんようび", "きんよう"] },
+  { key: "saturday", aliases: ["土曜日", "土曜", "どようび", "どよう"] },
+  { key: "sunday", aliases: ["日曜日", "日曜", "にちようび", "にちよう"] },
+  { key: "forenoon", aliases: ["午前", "ごぜん"] },
+  { key: "afternoon", aliases: ["午後", "ごご"] },
+  { key: "morning-period", aliases: ["午前中", "ごぜんちゅう"] },
+  { key: "evening-period", aliases: ["夕方", "ゆうがた"] },
+];
+
+const JAPANESE_ANSWER_PUNCTUATION = new Set(
+  Array.from("、。！？?!,.・:;「」『』（）()"),
+);
+const TEMPORAL_PARTICLE_OR_SUFFIX_PREFIXES = [
+  "に", "の", "から", "まで", "ごろ", "頃", "じゅう", "中",
+];
 
 function normalizeJapaneseAnswerForComparison(value: string): string {
-  return value
-    .normalize("NFKC")
-    .replace(/[\\u30A1-\\u30F6\\u30FD-\\u30FE]/gu, (character) =>
-      String.fromCharCode(character.charCodeAt(0) - 0x60),
+  return Array.from(value.normalize("NFKC"), (character) => {
+    const codePoint = character.codePointAt(0) ?? 0;
+    if (
+      (codePoint >= 0x30a1 && codePoint <= 0x30f6) ||
+      (codePoint >= 0x30fd && codePoint <= 0x30fe)
+    ) {
+      return String.fromCharCode(codePoint - 0x60);
+    }
+    return character;
+  })
+    .filter((character) =>
+      character.trim() !== "" &&
+      !JAPANESE_ANSWER_PUNCTUATION.has(character),
     )
-    .toLocaleLowerCase("ja-JP")
-    .replace(/[\\s、。！？?!,.・:;「」『』（）()]/gu, "");
+    .join("")
+    .toLocaleLowerCase("ja-JP");
+}
+
+function getJapaneseAnswerComparisonVariants(value: string): Set<string> {
+  const normalized = normalizeJapaneseAnswerForComparison(value);
+  const variants = new Set<string>([normalized]);
+
+  for (const group of OPTIONAL_TIME_TOPIC_GROUPS) {
+    const matchingAlias = group.aliases
+      .map(normalizeJapaneseAnswerForComparison)
+      .sort((left, right) => right.length - left.length)
+      .find((alias) => normalized.startsWith(alias));
+
+    if (!matchingAlias) continue;
+
+    let remainder = normalized.slice(matchingAlias.length);
+    if (remainder.startsWith("は")) {
+      remainder = remainder.slice(1);
+    }
+
+    // Jangan menghapus は jika ia mengubah frasa waktu berpartikel,
+    // misalnya 明日には atau 明日の朝.
+    if (
+      TEMPORAL_PARTICLE_OR_SUFFIX_PREFIXES.some((suffix) =>
+        remainder.startsWith(suffix),
+      )
+    ) {
+      continue;
+    }
+
+    const canonicalPrefix = "__time_" + group.key + "__";
+    variants.add(canonicalPrefix + remainder);
+    variants.add(canonicalPrefix + "は" + remainder);
+  }
+
+  return variants;
 }
 
 /**
- * Dua bentuk dianggap setara jika berbeda hanya karena は ditambahkan
- * tepat setelah keterangan waktu yang dikenal di awal kalimat.
+ * Variasi yang diterima:
+ * - keterangan waktu yang sama ditulis dengan kanji atau kana yang lazim;
+ * - は boleh ada atau tidak tepat setelah keterangan waktu di awal kalimat.
+ *
+ * Partikel di posisi lain, dan に/の/から/まで yang mengikuti waktu,
+ * tetap dibedakan.
  */
 export function areEquivalentJapaneseAnswers(
   left: string,
   right: string,
 ): boolean {
-  const normalizedLeft = normalizeJapaneseAnswerForComparison(left);
-  const normalizedRight = normalizeJapaneseAnswerForComparison(right);
+  const leftVariants = getJapaneseAnswerComparisonVariants(left);
+  const rightVariants = getJapaneseAnswerComparisonVariants(right);
 
-  if (normalizedLeft === normalizedRight) return true;
+  for (const variant of leftVariants) {
+    if (rightVariants.has(variant)) return true;
+  }
 
-  return OPTIONAL_TIME_TOPIC_PREFIXES.some((prefix) => {
-    if (
-      !normalizedLeft.startsWith(prefix) ||
-      !normalizedRight.startsWith(prefix)
-    ) {
-      return false;
-    }
-
-    const leftRemainder = normalizedLeft.slice(prefix.length);
-    const rightRemainder = normalizedRight.slice(prefix.length);
-
-    return (
-      leftRemainder === "は" + rightRemainder ||
-      rightRemainder === "は" + leftRemainder
-    );
-  });
+  return false;
 }
 
 export function hasUncoveredGrammarMarkerOccurrence(
