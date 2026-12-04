@@ -23,6 +23,7 @@ const FILES = {
   grammarLexicon: "data/sentence-generator/grammar-pattern-lexicon.json",
   vocabularyLexicon: "data/sentence-generator/vocabulary-lexicon.json",
   component: "components/SentencePractice.tsx",
+  romaji: "components/JapaneseReading.tsx",
   generator: "lib/sentence-generator/n5-bab1.ts",
   chapterGenerator: "lib/sentence-generator/chapter-examples.ts",
 };
@@ -846,6 +847,7 @@ async function main() {
   const grammarLexicon = await readJson(FILES.grammarLexicon);
   const vocabularyLexicon = await readJson(FILES.vocabularyLexicon);
   const componentSource = await readText(FILES.component);
+  const romajiSource = await readText(FILES.romaji);
   const generatorSource = await readText(FILES.generator);
   const chapterGeneratorSource = await readText(FILES.chapterGenerator);
 
@@ -1079,7 +1081,8 @@ async function main() {
     ? componentSource.slice(checkerStart, checkerEnd)
     : "";
   assert(
-    checkerSource.includes("areEquivalentJapaneseAnswers") &&
+    checkerSource.includes("allowOptionalFirstPersonTopic") &&
+      checkerSource.includes("areEquivalentJapaneseAnswers") &&
       checkerSource.includes("exercise.acceptedAnswers") &&
       checkerSource.includes("exercise.acceptedKanaAnswers"),
     "ANSWER_CHECKER_CONTRACT_MISSING",
@@ -1218,6 +1221,93 @@ async function main() {
     "OPTIONAL_TIME_TOPIC_HA_KANA_VARIANT_NOT_ACCEPTED",
     "あしたはやく / あしたははやく",
     "Bentuk kana tanpa dan dengan partikel は setelah keterangan waktu harus diterima.",
+  );
+
+  const firstPersonOptions = { allowOptionalFirstPersonTopic: true };
+  const obligationKanji = "今日薬を飲まなければなりません";
+  const obligationWithWatashi = "今日私は薬を飲まなければなりません";
+  assert(
+    sentenceGenerator.areEquivalentJapaneseAnswers(
+      obligationWithWatashi,
+      obligationKanji,
+      firstPersonOptions,
+    ),
+    "OPTIONAL_WATASHI_TOPIC_NOT_ACCEPTED",
+    "今日私は / 今日",
+    "Jika prompt menyebut saya, 私は boleh ditambahkan setelah keterangan waktu.",
+  );
+  assert(
+    sentenceGenerator.areEquivalentJapaneseAnswers(
+      obligationKanji,
+      obligationWithWatashi,
+      firstPersonOptions,
+    ),
+    "OPTIONAL_WATASHI_TOPIC_NOT_SYMMETRIC",
+    "今日 / 今日私は",
+    "Jika prompt menyebut saya, penghilangan 私は juga harus diterima.",
+  );
+  assert(
+    !sentenceGenerator.areEquivalentJapaneseAnswers(
+      obligationWithWatashi,
+      obligationKanji,
+    ),
+    "OPTIONAL_WATASHI_TOPIC_ACCEPTED_WITHOUT_FIRST_PERSON_CONTEXT",
+    "今日私は / 今日",
+    "私 は tidak boleh dihilangkan otomatis jika prompt tidak menyebut orang pertama.",
+  );
+
+  const obligationKana = "きょうくすりをのまなければなりません";
+  const obligationKanaWithWatashi = "きょうわたしはくすりをのまなければなりません";
+  assert(
+    sentenceGenerator.areEquivalentJapaneseAnswers(
+      obligationKanaWithWatashi,
+      obligationKana,
+      firstPersonOptions,
+    ),
+    "OPTIONAL_WATASHI_KANA_NOT_ACCEPTED",
+    obligationKanaWithWatashi,
+    "Bentuk kana わたしは harus diterima untuk prompt orang pertama.",
+  );
+
+  const romajiWithWatashi = sentenceGenerator.normalizeKanaForExercise(
+    "kyou watashi wa kusuri o nomanakereba narimasen",
+    obligationKana,
+  );
+  assert(
+    sentenceGenerator.areEquivalentJapaneseAnswers(
+      romajiWithWatashi,
+      obligationKana,
+      firstPersonOptions,
+    ),
+    "OPTIONAL_WATASHI_ROMAJI_NOT_ACCEPTED",
+    "kyou watashi wa kusuri o nomanakereba narimasen",
+    "Romaji dengan watashi wa harus lolos normalisasi kana dan pemeriksaan jawaban.",
+    { converted: romajiWithWatashi, expected: obligationKana },
+  );
+
+  const obligationSegments = Array.from(
+    new Intl.Segmenter("ja", { granularity: "word" }).segment("まなければなりません。"),
+  ).map((part) => part.segment);
+  assert(
+    obligationSegments.some((part, index) =>
+      part === "な" &&
+      obligationSegments[index + 1] === "け" &&
+      obligationSegments[index + 2] === "れ" &&
+      obligationSegments[index + 3] === "ば",
+    ),
+    "ROMAJI_NAKEREREBA_SEGMENTATION_CASE_MISSING",
+    "なければ",
+    "Audit harus mencakup pemecahan なければ oleh Intl.Segmenter.",
+    obligationSegments,
+  );
+  assert(
+    romajiSource.includes('token.surface === "な"') &&
+      romajiSource.includes('tokens[index + 2]?.surface === "れ"') &&
+      romajiSource.includes('tokens[index + 3]?.surface === "ば"') &&
+      romajiSource.includes("mergeIntoPrevious(previous, tokens[index + 3])"),
+    "ROMAJI_NAKEREREBA_MERGE_MISSING",
+    FILES.romaji,
+    "Renderer romaji harus menyatukan rangkaian な・け・れ・ば menjadi satu bentuk kata.",
   );
 
   const answerNormalizerStart = componentSource.indexOf("function normalizeAnswer");
