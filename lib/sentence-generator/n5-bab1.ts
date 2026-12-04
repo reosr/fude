@@ -99,9 +99,12 @@ function getTermsByRole(
   role: string,
   vocabulary: SentenceGeneratorVocabEntry[],
 ): CatalogEntry[] {
-  return getAvailableCatalogEntries(vocabulary).filter((entry) =>
-    entry.grammarRoles.includes(role),
-  );
+  return getAvailableCatalogEntries(vocabulary)
+    .filter((entry) => entry.grammarRoles.includes(role))
+    .map((entry) => ({
+      ...entry,
+      meaning: entry.meaning.replace(/\s*;\s*/g, " / "),
+    }));
 }
 
 function makeExercise(
