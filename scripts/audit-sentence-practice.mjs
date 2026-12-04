@@ -1145,6 +1145,54 @@ async function main() {
     "Katakana setengah lebar juga harus dinormalisasi melalui NFKC.",
   );
 
+  const tomorrowWithoutTopic = "明日早く来なくてもいいです";
+  const tomorrowWithTopic = "明日は早く来なくてもいいです";
+  assert(
+    sentenceGenerator.areEquivalentJapaneseAnswers(
+      tomorrowWithoutTopic,
+      tomorrowWithTopic,
+    ),
+    "OPTIONAL_TIME_TOPIC_HA_NOT_ACCEPTED",
+    "明日 / 明日は",
+    "は setelah keterangan waktu di awal kalimat harus diterima sebagai variasi yang wajar.",
+  );
+  assert(
+    sentenceGenerator.areEquivalentJapaneseAnswers(
+      tomorrowWithTopic,
+      tomorrowWithoutTopic,
+    ),
+    "OPTIONAL_TIME_TOPIC_HA_NOT_SYMMETRIC",
+    "明日は / 明日",
+    "Variasi は harus diterima baik saat pengguna menambah maupun menghilangkannya.",
+  );
+  assert(
+    sentenceGenerator.areEquivalentJapaneseAnswers(
+      "あしたはやく来なくてもいいです",
+      "あしたははやく来なくてもいいです",
+    ),
+    "OPTIONAL_TIME_TOPIC_HA_KANA_VARIANT_NOT_ACCEPTED",
+    "あした / あしたは",
+    "Variasi は juga harus dapat dikenali dalam jawaban kana ketika bunyi は berikutnya berasal dari kata setelahnya.",
+  );
+  assert(
+    !sentenceGenerator.areEquivalentJapaneseAnswers(
+      "明日が早く来なくてもいいです",
+      tomorrowWithoutTopic,
+    ),
+    "TIME_TOPIC_NORMALIZER_ACCEPTS_WRONG_PARTICLE",
+    "明日が / 明日",
+    "Normalisasi は tidak boleh membuat partikel lain seperti が ikut dianggap setara.",
+  );
+  assert(
+    !sentenceGenerator.areEquivalentJapaneseAnswers(
+      "明日早く来る人は先生です",
+      "明日早く来る人先生です",
+    ),
+    "TIME_TOPIC_NORMALIZER_REMOVES_NON_TIME_HA",
+    "人は / 人",
+    "Partikel は di bagian lain kalimat tetap harus diperiksa.",
+  );
+
   const answerNormalizerStart = componentSource.indexOf("function normalizeAnswer");
   const answerNormalizerEnd = componentSource.indexOf("\n}", answerNormalizerStart);
   const answerNormalizerSource = answerNormalizerStart >= 0 && answerNormalizerEnd > answerNormalizerStart
