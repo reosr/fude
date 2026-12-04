@@ -365,7 +365,7 @@
         "の"
       ],
       "register": "Netral / bergantung konteks",
-      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks percakapan."
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b1-2",
@@ -446,7 +446,9 @@
         "これ",
         "それ",
         "あれ"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b2-7",
@@ -455,7 +457,9 @@
       "pattern": "N1 ですか、N2 ですか（pertanyaan pilihan） — Apakah N1 atau N2?",
       "meaning": "Apakah N1 atau N2?",
       "formula": "[Benda/topik] + は + [pilihan N1] + ですか、+ [pilihan N2] + ですか。<br>Jawaban: [pilihan yang benar] + です。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b2-8",
@@ -464,7 +468,9 @@
       "pattern": "N1 の N2（isi／jenis） — N2 tentang/berjenis N1",
       "meaning": "N2 tentang/berjenis N1",
       "formula": "[Keterangan isi, bidang, atau jenis] + の + [benda yang diterangkan]。<br>Contoh: 日本語 + の + 本。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b2-9",
@@ -473,7 +479,9 @@
       "pattern": "N1 の N2（kepemilikan） — N2 milik N1",
       "meaning": "N2 milik N1",
       "formula": "[Pemilik/orang] + の + [benda milik orang tersebut]。<br>Dalam kalimat: [Benda] + は + [pemilik] + の + です。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b2-10",
@@ -482,7 +490,9 @@
       "pattern": "N1 は N2 のです（menghilangkan kata benda yang sudah diketahui） — N1 adalah milik N2",
       "meaning": "N1 adalah milik N2",
       "formula": "[Benda/topik] + は + [pemilik] + の + です。<br>Gunakan ketika kata benda setelah の sudah jelas dari konteks dan tidak perlu diulang.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b2-11",
@@ -495,7 +505,9 @@
         "この",
         "その",
         "あの"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b3-12",
@@ -506,7 +518,9 @@
       "formula": "ここ + は + [nama tempat/fasilitas] + です。<br>ここ menunjuk tempat dekat pembicara.",
       "recognitionMarkers": [
         "ここ"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b3-13",
@@ -520,7 +534,9 @@
         "そこ",
         "あそこ",
         "どこ"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b3-14",
@@ -529,7 +545,9 @@
       "pattern": "[Tempat/benda/orang] は [nama tempat] です — N berada di [nama tempat]",
       "meaning": "N berada di [nama tempat]",
       "formula": "[Benda/orang/lokasi tujuan] + は + [nama tempat atau lantai] + です。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b3-15",
@@ -542,7 +560,9 @@
         "こちら",
         "そちら",
         "あちら"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b3-16",
@@ -553,7 +573,9 @@
       "formula": "Pertanyaan: [N] + は + どこの + N ですか。<br>Jawaban: [N] + は + [negara/perusahaan] + です。<br>どこの = dari negara/perusahaan mana.",
       "recognitionMarkers": [
         "どこ"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b3-17",
@@ -562,7 +584,9 @@
       "pattern": "N1 の N2（asal／buatan negara） — N2 dari/dibuat di N1",
       "meaning": "N2 dari/dibuat di N1",
       "formula": "[Negara/tempat asal] + の + [produk/benda]。<br>Contoh: 日本 + の + 車。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b3-18",
@@ -574,7 +598,9 @@
       "recognitionMarkers": [
         "いくら",
         "円"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b4-19",
@@ -587,7 +613,9 @@
         "何時",
         "時",
         "分"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b4-20",
@@ -596,7 +624,9 @@
       "pattern": "N は [hari dalam minggu] です — N jatuh pada hari ... / Hari apa?",
       "meaning": "N jatuh pada hari ... / Hari apa?",
       "formula": "[Hari/topik] + は + [nama hari] + です。<br>Pertanyaan: [hari/topik] + は + 何曜日（なんようび）+ ですか。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b4-21",
@@ -605,7 +635,9 @@
       "pattern": "N は [waktu buka/tutup] から [waktu] までです — N berlangsung/buka dari ... sampai ...",
       "meaning": "N berlangsung/buka dari ... sampai ...",
       "formula": "[Tempat/layanan] + は + [jam mulai] + から + [jam selesai] + まで + です。<br>から = mulai dari; まで = sampai dengan.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b4-22",
@@ -616,7 +648,9 @@
       "formula": "[Waktu spesifik: jam] + に + [kata kerja bentuk ます]。<br>Contoh: 六時 + に + 起きます。",
       "recognitionMarkers": [
         "時"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b4-23",
@@ -625,7 +659,9 @@
       "pattern": "[Jam mulai] から [jam selesai] まで Vます — Melakukan kegiatan dari ... sampai ...",
       "meaning": "Melakukan kegiatan dari ... sampai ...",
       "formula": "[Subjek/topik] + は + [waktu mulai] + から + [waktu selesai] + まで + [kata kerja bentuk ます]。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b4-24",
@@ -638,7 +674,9 @@
         "ませんでした",
         "ました",
         "ません"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b5-25",
@@ -651,7 +689,9 @@
         "行きます",
         "来ます",
         "帰ります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b5-26",
@@ -664,7 +704,9 @@
         "行きます",
         "来ます",
         "帰ります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b5-27",
@@ -677,7 +719,9 @@
         "行きます",
         "来ます",
         "帰ります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b5-28",
@@ -690,7 +734,9 @@
         "行きます",
         "来ます",
         "帰ります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b5-29",
@@ -701,7 +747,9 @@
       "formula": "Pertanyaan: [Orang] + の + <ruby>誕生日<rt>たんじょうび</rt></ruby> + は + 何月何日（なんがつなんにち）+ ですか。<br>Jawaban: [Orang] + の誕生日 + は + [bulan] + 月（がつ）+ [tanggal] + 日（にち）+ です。",
       "recognitionMarkers": [
         "誕生日"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b5-30",
@@ -712,7 +760,9 @@
       "formula": "Pertanyaan waktu kegiatan: いつ + [tempat/objek/keterangan] + Vますか。<br>Pertanyaan tanggal atau jadwal: [hal yang ditanyakan] + は + いつ + ですか。<br>Jawaban dapat berupa keterangan waktu relatif (来週、明日、今年) atau waktu/tanggal spesifik. <b>いつ tidak diikuti langsung oleh に</b>; tetapi jawaban berupa tanggal/jam tertentu dapat memakai に sesuai kebutuhan.",
       "recognitionMarkers": [
         "いつ"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b5-31",
@@ -721,7 +771,9 @@
       "pattern": "【Ungkapan tanya Bab 5】何で（なんで）Vますか／N で Vます — Dengan apa / menggunakan sarana apa ...?",
       "meaning": "Dengan apa / menggunakan sarana apa ...?",
       "formula": "Pertanyaan: [pelaku] + は + <ruby>何<rt>なん</rt></ruby>で + [tujuan] + へ + Vますか。<br>Jawaban: [kendaraan/sarana] + で + Vます。<br>Jika berjalan kaki, gunakan <ruby>歩<rt>ある</rt></ruby>いて + Vます, bukan kendaraan + で.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b5-32",
@@ -730,7 +782,9 @@
       "pattern": "【Ungkapan tanya Bab 5】だれと Vますか／N と Vます — Dengan siapa ...? / Melakukan kegiatan bersama seseorang",
       "meaning": "Dengan siapa ...? / Melakukan kegiatan bersama seseorang",
       "formula": "Pertanyaan: [pelaku] + は + だれと + Vますか。<br>Jawaban: [orang yang menyertai] + と + Vます。<br>Jika melakukan kegiatan sendirian: ひとりで + Vます (bukan ひとりと).",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b6-33",
@@ -741,7 +795,9 @@
       "formula": "[Objek langsung] + を + [kata kerja transitif bentuk ます]。<br>Pertanyaan: [Orang/topik] + は + 何を + しますか。<br>を ditulis を dan dibaca o sebagai partikel objek.",
       "recognitionMarkers": [
         "何を"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b6-34",
@@ -750,7 +806,9 @@
       "pattern": "N を します（melakukan kegiatan yang dinyatakan dengan kata benda） — Melakukan / bermain / mengadakan suatu kegiatan",
       "meaning": "Melakukan / bermain / mengadakan suatu kegiatan",
       "formula": "[Kata benda yang menyatakan kegiatan/aktivitas] + を + します。<br>Untuk kegiatan lampau: [N] + を + しました。<br>Untuk menyatakan kegiatan bersama: [orang] + と + [N] + を + します。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b6-35",
@@ -759,7 +817,9 @@
       "pattern": "Tempat で Vます — Melakukan kegiatan di suatu tempat",
       "meaning": "Melakukan kegiatan di suatu tempat",
       "formula": "[Tempat berlangsungnya aktivitas] + で + [kata kerja aktivitas]。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b6-36",
@@ -770,7 +830,9 @@
       "formula": "[Kata kerja pangkal ます] + ません + か。<br>Contoh perubahan: 行きます → 行きませんか。",
       "recognitionMarkers": [
         "ませんか"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b6-37",
@@ -781,7 +843,9 @@
       "formula": "[Kata kerja pangkal ます] + ましょう。<br>Contoh perubahan: 食べます → 食べましょう。",
       "recognitionMarkers": [
         "ましょう"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b6-38",
@@ -792,7 +856,9 @@
       "formula": "Kalimat/kegiatan pertama。 + それから、 + kalimat/kegiatan berikutnya。<br>それから diletakkan di awal bagian kedua untuk berarti “setelah itu/kemudian”.",
       "recognitionMarkers": [
         "それから"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b6-39",
@@ -801,7 +867,9 @@
       "pattern": "【Ungkapan pendukung】Kata tanya + も + predikat negatif — Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun",
       "meaning": "Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun",
       "formula": "何も + kata kerja negatif = tidak melakukan/memiliki apa pun。<br>どこへも + kata kerja perpindahan negatif = tidak pergi ke mana pun。<br>だれも + いません／いませんでした = tidak ada seorang pun。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b7-40",
@@ -810,7 +878,9 @@
       "pattern": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana",
       "meaning": "Melakukan sesuatu dengan alat/sarana",
       "formula": "[Alat atau sarana] + で + [kata kerja]。<br>Jika menyatakan cara membuat/menulis: [alat] + で + 書きます／作ります。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b7-41",
@@ -819,7 +889,9 @@
       "pattern": "Bahasa で Vます — Melakukan sesuatu dalam bahasa ...",
       "meaning": "Melakukan sesuatu dalam bahasa ...",
       "formula": "[Bahasa yang digunakan] + で + [kata kerja komunikasi/penulisan]。<br>Contoh kata kerja: 話します (berbicara), 書きます (menulis), 読みます (membaca).",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b7-42",
@@ -828,7 +900,9 @@
       "pattern": "N1 は [bahasa] で N2 です（terjemahan/ungkapan） — N1 dalam bahasa ... adalah N2",
       "meaning": "N1 dalam bahasa ... adalah N2",
       "formula": "[Kata/ungkapan] + は + [bahasa] + で + [padanan/terjemahan] + です。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b7-43",
@@ -837,7 +911,9 @@
       "pattern": "A は B に N を あげます — A memberikan N kepada B",
       "meaning": "A memberikan N kepada B",
       "formula": "[Pemberi] + は + [penerima] + に + [benda yang diberikan] + を + あげます。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b7-44",
@@ -846,7 +922,9 @@
       "pattern": "A は B に／から N を もらいます — A menerima N dari B",
       "meaning": "A menerima N dari B",
       "formula": "[Penerima] + は + [pemberi] + に／から + [benda yang diterima] + を + もらいます。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b7-45",
@@ -855,7 +933,9 @@
       "pattern": "もう Vました／まだです — Sudah ...? / Sudah. / Belum.",
       "meaning": "Sudah ...? / Sudah. / Belum.",
       "formula": "Pertanyaan: もう + [kata kerja bentuk ました] + か。<br>Jawaban sudah: はい、もう + [Vました]。<br>Jawaban belum: いいえ、まだです。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b8-46",
@@ -866,7 +946,9 @@
       "formula": "[Topik] + は + [い-adjektiva] + です。<br>[Topik] + は + [な-adjektiva] + です。<br>Contoh: 高いです／静かです。",
       "recognitionMarkers": [
         "で"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b8-47",
@@ -879,7 +961,9 @@
         "くないです",
         "じゃありません",
         "で"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b8-48",
@@ -890,7 +974,9 @@
       "formula": "い-adjektiva: [い-adj] + [kata benda]。<br>な-adjektiva: [な-adj] + な + [kata benda]。<br>Kalimat: [frasa adjektiva + N] + は + ... + です。",
       "recognitionMarkers": [
         "で"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b8-49",
@@ -901,7 +987,9 @@
       "formula": "Sangat: とても + [adjektiva positif] + です。<br>Tidak terlalu: あまり + [adjektiva negatif]。<br>Letakkan kata keterangan sebelum adjektiva.",
       "recognitionMarkers": [
         "で"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b8-50",
@@ -912,7 +1000,9 @@
       "formula": "[Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。<br>Jawaban: [topik] + は + [い-adjektiva／な-adjektiva] + です。",
       "recognitionMarkers": [
         "で"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b8-51",
@@ -923,7 +1013,9 @@
       "formula": "[Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。<br>Jawaban: [topik] + は + [い-adj + N／な-adj + な + N] + です。<br>どんな harus langsung diikuti kata benda.",
       "recognitionMarkers": [
         "で"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b8-52",
@@ -934,7 +1026,9 @@
       "formula": "[Kalimat 1 / informasi awal] + が、+ [kalimat 2 / informasi yang berlawanan atau membatasi]。<br>Untuk menghubungkan dua predikat, が diletakkan setelah predikat pertama dalam bentuk sopan: ～ですが、～。",
       "recognitionMarkers": [
         "で"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b8-53",
@@ -943,7 +1037,9 @@
       "pattern": "そして（menambahkan informasi atau sifat） — Dan / selain itu / kemudian",
       "meaning": "Dan / selain itu / kemudian",
       "formula": "[Kalimat 1]。そして、[kalimat 2 yang menambahkan informasi]。<br>そして umumnya diletakkan di awal kalimat kedua; tidak mengubah bentuk predikat.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b8-54",
@@ -954,7 +1050,9 @@
       "formula": "Jika kata benda tidak disebut ulang: [pemilik/topik] + の + [benda] + は + どれ + ですか。<br>Jika kata benda disebut: どの + [kata benda] + が + ... + ですか。<br><b>どれ</b> dapat berdiri sendiri; <b>どの</b> wajib diikuti kata benda.",
       "recognitionMarkers": [
         "で"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b9-55",
@@ -966,7 +1064,9 @@
       "recognitionMarkers": [
         "好き",
         "嫌い"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b9-56",
@@ -978,7 +1078,9 @@
       "recognitionMarkers": [
         "上手",
         "下手"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b9-57",
@@ -987,7 +1089,9 @@
       "pattern": "N が 分かります — Memahami/mengerti N",
       "meaning": "Memahami/mengerti N",
       "formula": "[Orang/topik] + は + [hal yang dipahami] + が + 分かります。<br>Derajat: よく／だいたい／少し + 分かります; あまり／ぜんぜん + 分かりません。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b9-58",
@@ -998,7 +1102,9 @@
       "formula": "[Orang/topik] + は + [benda, waktu, acara, atau hal abstrak] + が + あります。<br>Untuk orang/hewan yang dimiliki atau ada: gunakan います, bukan あります.",
       "recognitionMarkers": [
         "あります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b9-59",
@@ -1007,7 +1113,9 @@
       "pattern": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?",
       "meaning": "Karena ..., maka ... / Mengapa ...?",
       "formula": "[Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。<br>Pertanyaan: どうして + [kalimat] + か。<br>Jawaban: [alasan] + から。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b10-60",
@@ -1018,7 +1126,9 @@
       "formula": "[Lokasi] + に + [benda/tumbuhan yang ada] + が + あります。<br>Pertanyaan: [Lokasi] + に + 何（なに）+ が + ありますか。",
       "recognitionMarkers": [
         "あります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b10-61",
@@ -1029,7 +1139,9 @@
       "formula": "[Lokasi] + に + [orang/hewan yang ada] + が + います。<br>Pertanyaan: [Lokasi] + に + 誰（だれ）／何（なに）+ が + いますか。",
       "recognitionMarkers": [
         "います"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b10-62",
@@ -1041,7 +1153,9 @@
       "recognitionMarkers": [
         "います",
         "あります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b10-63",
@@ -1052,7 +1166,9 @@
       "formula": "[Benda/tumbuhan yang sudah diketahui] + は + [lokasi] + に + あります。<br>Pertanyaan: [N] + は + どこ + に + ありますか。",
       "recognitionMarkers": [
         "あります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b10-64",
@@ -1063,7 +1179,9 @@
       "formula": "[Manusia/hewan yang sudah diketahui] + は + [lokasi] + に + います。<br>Pertanyaan: [orang/hewan] + は + どこ + に + いますか。",
       "recognitionMarkers": [
         "います"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b10-65",
@@ -1076,7 +1194,9 @@
         "います",
         "あります",
         "や"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b11-66",
@@ -1092,7 +1212,9 @@
         "台",
         "本",
         "匹"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b11-67",
@@ -1103,7 +1225,9 @@
       "formula": "<b>Keberadaan:</b> tempat + に + benda/orang + が + jumlah + あります／います。<br><b>Tindakan:</b> objek + を + jumlah + kata kerja。<br><b>Jumlah yang menerangkan kata benda:</b> jumlah + の + kata benda (misalnya 80円の切手を1枚).",
       "recognitionMarkers": [
         "枚"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b11-68",
@@ -1114,7 +1238,9 @@
       "formula": "periode waktu + に + angka + <ruby>回<rt>かい</rt></ruby> + kata kerja。<br>Untuk bertanya: periode waktu + に + 何回（なんかい） + Vますか。",
       "recognitionMarkers": [
         "回"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b11-69",
@@ -1126,7 +1252,9 @@
       "recognitionMarkers": [
         "週間",
         "か月"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b11-70",
@@ -1135,7 +1263,9 @@
       "pattern": "〈A〉から〈B〉まで〈waktu tempuh〉かかります — Memerlukan waktu ... dari A sampai B",
       "meaning": "Memerlukan waktu ... dari A sampai B",
       "formula": "titik awal + から + titik akhir + まで + (kendaraan/alat で) + lama waktu + かかります。<br>Pertanyaan durasi: どのくらい／どれくらい + かかりますか。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b12-71",
@@ -1144,7 +1274,9 @@
       "pattern": "い-adjektiva／な-adjektiva／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau",
       "meaning": "Menyatakan keadaan atau identitas pada masa lampau",
       "formula": "<b>い-adjektiva:</b> ～い → ～かったです (lampau positif); ～い → ～くなかったです (lampau negatif).<br><b>な-adjektiva:</b> ～でした; negatif ～じゃありませんでした／～ではありませんでした.<br><b>Kata benda:</b> N + でした; negatif N + じゃありませんでした／ではありませんでした.<br><b>Pengecualian:</b> いい berubah menjadi よかったです (positif lampau) dan よくなかったです (negatif lampau), bukan いかったです.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b12-72",
@@ -1155,7 +1287,9 @@
       "formula": "hal yang dibandingkan + は + standar pembanding + より + adjektiva + です。<br>N1 は N2 より + い-adj／な-adj + です。",
       "recognitionMarkers": [
         "より"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b12-73",
@@ -1164,7 +1298,9 @@
       "pattern": "【Pengayaan perbandingan】N1 は N2 ほど Aくないです／Aじゃありません — N1 tidak se-... N2 / N1 tidak se-A seperti N2",
       "meaning": "N1 tidak se-... N2 / N1 tidak se-A seperti N2",
       "formula": "Untuk い-adjektiva: [N1] + は + [N2] + ほど + [い-adj tanpa い] + くないです。<br>Untuk な-adjektiva: [N1] + は + [N2] + ほど + [な-adj] + じゃありません。<br>Lebih formal: な-adj + ではありません。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b12-74",
@@ -1175,7 +1311,9 @@
       "formula": "Pertanyaan: N1 + と + N2 + と + どちら + が + A + ですか。<br>Jawaban: N1 + の + ほうが + A + です。<br>Jika keduanya sama-sama berlaku: どちらも + A + です。",
       "recognitionMarkers": [
         "のほうが"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b12-75",
@@ -1186,7 +1324,9 @@
       "formula": "kelompok + で + hal yang paling + が + いちばん + adjektiva + です。<br>Pertanyaan: kelompok + で + 何／どれ／だれ + が + いちばん + A + ですか。",
       "recognitionMarkers": [
         "いちばん"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b12-76",
@@ -1195,7 +1335,9 @@
       "pattern": "Ungkapan pendukung: まだ（masih／belum） — Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi",
       "meaning": "Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi",
       "formula": "まだ + kalimat positif = masih ...。<br>まだ + kalimat negatif = belum ...。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b13-77",
@@ -1204,7 +1346,9 @@
       "pattern": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda",
       "meaning": "Ingin memiliki atau mendapatkan suatu benda",
       "formula": "orang/topik + は + benda yang diinginkan + が + ほしいです。<br>Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b13-78",
@@ -1215,7 +1359,9 @@
       "formula": "ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。<br>食べます → 食べたいです。<br>Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。",
       "recognitionMarkers": [
         "たいです"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b13-79",
@@ -1224,7 +1370,9 @@
       "pattern": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu",
       "meaning": "Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu",
       "formula": "tempat + へ／に + (objek +) pangkal Vます + に + 行きます／来ます／帰ります。<br>Untuk kata benda kegiatan: tempat + へ／に + N + に + 行きます／来ます／帰ります。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b13-80",
@@ -1233,7 +1381,9 @@
       "pattern": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik",
       "meaning": "Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik",
       "formula": "kata tanya + か。<br>何か = sesuatu; どこか = suatu tempat; だれか = seseorang.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b14-81",
@@ -1242,7 +1392,9 @@
       "pattern": "Cara mengubah Vます menjadi bentuk て (3 golongan) — Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
       "meaning": "Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
       "formula": "<b>Langkah awal:</b> Kenali golongan kata kerjanya, lalu hilangkan ます untuk mendapatkan pangkal bentuk ます. Setelah itu, ikuti aturan golongannya berikut ini.<br><br><b>1. Kelompok I（五段動詞／godan）</b><br>Perhatikan kana terakhir pada pangkal setelah ます dihilangkan:<br>• い・ち・り → って：買います → 買い → 買って／待ちます → 待ち → 待って／帰ります → 帰り → 帰って。<br>• み・び・に → んで：飲みます → 飲み → 飲んで／遊びます → 遊び → 遊んで／死にます → 死に → 死んで。<br>• き → いて：書きます → 書き → 書いて。<br>• ぎ → いで：泳ぎます → 泳ぎ → 泳いで。<br>• し → して：話します → 話し → 話して。<br><b>Pengecualian penting:</b> 行きます → 行き → 行って (bukan <ruby>行<rt>い</rt></ruby>いて).<br><br><b>2. Kelompok II（一段動詞／ichidan）</b><br>Hilangkan ます, lalu tambahkan て pada pangkalnya. Contoh: 食べます → 食べ → 食べて; 見ます → 見 → 見て。<br><br><b>3. Kelompok III（不規則動詞／tidak beraturan）</b><br>Bentuknya khusus dan perlu dihafalkan:<br>• します → して。<br>• 来ます（きます）→ 来て（きて）。<br>• Kata benda + します mengikuti aturan yang sama: 勉強します → 勉強して。<br><br><b>Catatan mengenali golongan:</b> Kelompok II umumnya memiliki bentuk kamus berakhiran る dengan bunyi い／え sebelum る, tetapi ada pengecualian yang termasuk Kelompok I, misalnya 帰ります、入ります、走ります、知ります、切ります、要ります. Karena itu, pastikan golongan kata kerja diketahui; jangan menentukannya hanya dari bunyi pangkal bentuk ます.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk ini digunakan untuk permintaan, larangan, atau instruksi dengan ungkapan sopan."
     },
     {
       "id": "n5-b14-82",
@@ -1253,7 +1405,9 @@
       "formula": "Kata kerja bentuk ます → ubah dahulu menjadi bentuk て sesuai Kelompok I, II, atau III (lihat materi pertama Bab 14: Cara mengubah Vます menjadi bentuk て) + ください。",
       "recognitionMarkers": [
         "てください"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk ini digunakan untuk permintaan, larangan, atau instruksi dengan ungkapan sopan."
     },
     {
       "id": "n5-b14-83",
@@ -1264,7 +1418,9 @@
       "formula": "kata kerja bentuk ます → hilangkan ます → tambahkan ましょうか。<br>Contoh: 持ちます → 持ちましょうか。",
       "recognitionMarkers": [
         "ましょうか"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b14-84",
@@ -1273,7 +1429,9 @@
       "pattern": "Vて います（kegiatan yang sedang berlangsung） — Sedang melakukan sesuatu saat ini",
       "meaning": "Sedang melakukan sesuatu saat ini",
       "formula": "kata kerja bentuk て + います。<br>Bentuk tanya: Vて + いますか。<br>Jawaban negatif: Vて + いません。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b14-85",
@@ -1282,7 +1440,9 @@
       "pattern": "Pengayaan: Vます-stem + 方（かた） — Cara melakukan sesuatu",
       "meaning": "Cara melakukan sesuatu",
       "formula": "kata kerja bentuk ます → hilangkan ます + 方（かた）。<br>読みます → 読み方; 使います → 使い方.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b14-86",
@@ -1293,7 +1453,9 @@
       "formula": "kata kerja bentuk て + くださいませんか。<br>Bandingkan: Vてください (permintaan langsung dan sopan) → Vてくださいませんか (permintaan lebih halus).",
       "recognitionMarkers": [
         "てください"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk ini digunakan untuk permintaan, larangan, atau instruksi dengan ungkapan sopan."
     },
     {
       "id": "n5-b15-87",
@@ -1304,7 +1466,9 @@
       "formula": "meminta izin: kata kerja bentuk て + も + いいですか。<br>memberi izin: kata kerja bentuk て + も + いいです／いいですよ。<br>menolak dengan halus: すみません、ちょっと……。",
       "recognitionMarkers": [
         "てもいいです"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b15-88",
@@ -1315,7 +1479,9 @@
       "formula": "kata kerja bentuk て + は + いけません。<br>Dalam percakapan: ては → ちゃ; では → じゃ (misalnya 食べてはいけない → 食べちゃいけない).",
       "recognitionMarkers": [
         "てはいけません"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b15-89",
@@ -1326,7 +1492,9 @@
       "formula": "kata kerja bentuk て + います。<br>Subjek/topik + は + keterangan + Vて + います。",
       "recognitionMarkers": [
         "ています"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b15-90",
@@ -1337,7 +1505,9 @@
       "formula": "orang/topik + は + tempat (で) + kata kerja bentuk て + います。<br>Untuk pekerjaan, lokasi kerja biasanya ditandai で.",
       "recognitionMarkers": [
         "ています"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b15-91",
@@ -1348,7 +1518,9 @@
       "formula": "pertanyaan: N + を + <ruby>知<rt>し</rt></ruby>っていますか。<br>jawaban positif: はい、知っています。<br>jawaban negatif: いいえ、知りません。",
       "recognitionMarkers": [
         "ています"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b16-92",
@@ -1357,7 +1529,9 @@
       "pattern": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3",
       "meaning": "Melakukan V1, lalu V2, kemudian V3",
       "formula": "kata kerja 1 bentuk て + kata kerja 2 bentuk て + kata kerja 3 (bentuk sesuai waktu/jenis kalimat)。<br>Kata kerja terakhir menentukan bentuk sopan/lampau kalimat; kata kerja sebelumnya tetap berbentuk て.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b16-93",
@@ -1368,7 +1542,9 @@
       "formula": "kata kerja 1 bentuk て + から + kata kerja 2 (bentuk sesuai waktu/jenis kalimat)。<br>V1 harus selesai lebih dahulu sebelum V2 dilakukan.",
       "recognitionMarkers": [
         "てから"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b16-94",
@@ -1377,7 +1553,9 @@
       "pattern": "い-adj くて／な-adj で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan ...",
       "meaning": "Menghubungkan dua sifat atau keterangan: ... dan ...",
       "formula": "<b>い-adjektiva:</b> hilangkan い + くて (高い→高くて)。<br><b>な-adjektiva:</b> hilangkan な + で (静かな→静かで)。<br><b>Kata benda:</b> N + で。<br>Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b16-95",
@@ -1386,7 +1564,9 @@
       "pattern": "N1 は N2 が A です — Kalau mengenai N1, N2-nya bersifat ...",
       "meaning": "Kalau mengenai N1, N2-nya bersifat ...",
       "formula": "topik + は + bagian/ciri yang dibicarakan + が + adjektiva + です。<br>N1 は N2 が + い-adj／な-adj + です。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b16-96",
@@ -1395,7 +1575,9 @@
       "pattern": "Pengayaan: Vて、～（alasan atau pemicu reaksi） — Karena/mendengar/melihat V, lalu merasa atau mengalami ...",
       "meaning": "Karena/mendengar/melihat V, lalu merasa atau mengalami ...",
       "formula": "kata kerja bentuk て + klausa yang menyatakan perasaan/reaksi/keadaan。<br>Gunakan terutama ketika klausa kedua merupakan akibat alami atau reaksi pembicara.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b17-97",
@@ -1406,7 +1588,9 @@
       "formula": "kata kerja bentuk ない + で + ください。<br><b>Kelompok I:</b> ubah bunyi akhir ke baris あ + ない (う→わない).<br><b>Kelompok II:</b> る→ない。<br><b>Kelompok III:</b> する→しない、来る→こない.",
       "recognitionMarkers": [
         "ないでください"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk ini digunakan untuk permintaan, larangan, atau instruksi dengan ungkapan sopan."
     },
     {
       "id": "n5-b17-98",
@@ -1417,7 +1601,9 @@
       "formula": "kata kerja bentuk ない → hilangkan い terakhir + ければなりません。<br>行かない → 行かなければなりません。<br>Bentuk alternatif yang juga sering dipakai: Vなければいけません。",
       "recognitionMarkers": [
         "なければなりません"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk ini digunakan untuk permintaan, larangan, atau instruksi dengan ungkapan sopan."
     },
     {
       "id": "n5-b17-99",
@@ -1428,7 +1614,9 @@
       "formula": "kata kerja bentuk ない → hilangkan い terakhir + くてもいいです。<br>行かない → 行かなくてもいいです。",
       "recognitionMarkers": [
         "なくてもいいです"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk ini digunakan untuk permintaan, larangan, atau instruksi dengan ungkapan sopan."
     },
     {
       "id": "n5-b17-100",
@@ -1437,7 +1625,9 @@
       "pattern": "N は（取り立て・対比） — Mengenai N, ... / N (berbeda dengan hal lain), ...",
       "meaning": "Mengenai N, ... / N (berbeda dengan hal lain), ...",
       "formula": "kata/topik yang ingin dibatasi atau dibandingkan + は + keterangan/predikat。<br>Pola umum: Nは + kalimat.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b17-101",
@@ -1446,7 +1636,9 @@
       "pattern": "Ungkapan pendukung: batas waktu までに — Paling lambat ... / sebelum batas waktu ...",
       "meaning": "Paling lambat ... / sebelum batas waktu ...",
       "formula": "batas waktu + までに + tindakan yang harus selesai。<br>Bandingkan: まで = sampai (titik akhir); までに = paling lambat pada/sebelum batas waktu.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b17-102",
@@ -1455,7 +1647,9 @@
       "pattern": "Pengayaan: Vないで（tanpa melakukan V） — Melakukan tindakan utama tanpa melakukan V",
       "meaning": "Melakukan tindakan utama tanpa melakukan V",
       "formula": "kata kerja bentuk ない → hilangkan い + で + tindakan utama。<br>Contoh: 食べない → 食べないで + 出かけます。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk ini digunakan untuk permintaan, larangan, atau instruksi dengan ungkapan sopan."
     },
     {
       "id": "n5-b18-103",
@@ -1466,7 +1660,9 @@
       "formula": "<b>Jika kemampuan dinyatakan dengan kata benda:</b> N + が + できます。<br><b>Jika kemampuan dinyatakan dengan tindakan:</b> kata kerja bentuk kamus + ことができます。<br><b>Mengubah ます形 ke bentuk kamus:</b> kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.<br>ます形 tidak diletakkan langsung sebelum ことができます.",
       "recognitionMarkers": [
         "ことができます"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b18-104",
@@ -1477,7 +1673,9 @@
       "formula": "tempat/situasi + で + objek (を) + kata kerja bentuk kamus + ことができます。<br>Negatif: V bentuk kamus + ことができません。",
       "recognitionMarkers": [
         "ことができます"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b18-105",
@@ -1489,7 +1687,9 @@
       "recognitionMarkers": [
         "趣味",
         "ことです"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b18-106",
@@ -1500,7 +1700,9 @@
       "formula": "<b>Kata kerja:</b> V bentuk kamus + 前に + tindakan utama。<br><b>Kata benda:</b> N + の + 前に + tindakan utama。<br><b>Durasi + 前に:</b> jumlah waktu + 前に = ... yang lalu (dihitung mundur dari sekarang).",
       "recognitionMarkers": [
         "前に"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b19-107",
@@ -1509,7 +1711,9 @@
       "pattern": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19",
       "meaning": "Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19",
       "formula": "<b>Kelompok I:</b> う・つ・る→った; む・ぶ・ぬ→んだ; く→いた (pengecualian: 行く→行った); ぐ→いだ; す→した。<br><b>Kelompok II:</b> る→た。<br><b>Kelompok III:</b> する→した、来る→来た。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b19-108",
@@ -1520,7 +1724,9 @@
       "formula": "kata kerja bentuk た + ことが + あります。<br>Negatif: kata kerja bentuk た + ことが + ありません。<br>Penegasan “tidak pernah sama sekali”: 一度も + Vたことがありません。",
       "recognitionMarkers": [
         "たことがあります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b19-109",
@@ -1531,7 +1737,9 @@
       "formula": "kata kerja 1 bentuk た + り、kata kerja 2 bentuk た + り + します／しました。<br>Bentuk た + り dipakai untuk menyebut beberapa contoh kegiatan; kata kerja akhir menentukan waktu.",
       "recognitionMarkers": [
         "たり"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b19-110",
@@ -1542,7 +1750,9 @@
       "formula": "<b>い-adjektiva:</b> hilangkan い + く + なります (寒い→寒くなります)。<br><b>な-adjektiva:</b> kata sifat + に + なります (元気→元気になります)。<br><b>Kata benda:</b> N + に + なります (医者→医者になります)。",
       "recognitionMarkers": [
         "なります"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b20-111",
@@ -1553,7 +1763,9 @@
       "formula": "<b>Nonlampau positif:</b> bentuk kamus（辞書形）— 行きます→行く; 食べます→食べる; します→する; 来ます→来る。<br><b>Nonlampau negatif:</b> bentuk ない — 行きません→行かない; 食べません→食べない; しません→しない; 来ません→来ない。<br><b>Lampau positif:</b> bentuk た — 行きました→行った; 食べました→食べた; しました→した; 来ました→来た。<br><b>Lampau negatif:</b> bentuk なかった — 行きませんでした→行かなかった; 食べませんでした→食べなかった; しませんでした→しなかった; 来ませんでした→来なかった。",
       "recognitionMarkers": [
         "普通形"
-      ]
+      ],
+      "register": "Bentuk biasa (普通形)",
+      "registerNote": "Bentuk biasa lazim digunakan dalam percakapan akrab dan juga menjadi bentuk dasar untuk klausa tertentu. Ini berbeda dari bentuk sopan 丁寧体."
     },
     {
       "id": "n5-b20-112",
@@ -1564,7 +1776,9 @@
       "formula": "<b>Nonlampau positif:</b> ～い (高い)。<br><b>Nonlampau negatif:</b> ～くない (高くない)。<br><b>Lampau positif:</b> ～かった (高かった)。<br><b>Lampau negatif:</b> ～くなかった (高くなかった)。<br><b>Pengecualian:</b> いい → よくない／よかった／よくなかった.",
       "recognitionMarkers": [
         "普通形"
-      ]
+      ],
+      "register": "Bentuk biasa (普通形)",
+      "registerNote": "Bentuk biasa lazim digunakan dalam percakapan akrab dan juga menjadi bentuk dasar untuk klausa tertentu. Ini berbeda dari bentuk sopan 丁寧体."
     },
     {
       "id": "n5-b20-113",
@@ -1575,7 +1789,9 @@
       "formula": "<b>Nonlampau positif:</b> ～だ (静かだ)。<br><b>Nonlampau negatif:</b> ～じゃない (静かじゃない)。<br><b>Lampau positif:</b> ～だった (静かだった)。<br><b>Lampau negatif:</b> ～じゃなかった (静かじゃなかった)。<br>Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。",
       "recognitionMarkers": [
         "普通形"
-      ]
+      ],
+      "register": "Bentuk biasa (普通形)",
+      "registerNote": "Bentuk biasa lazim digunakan dalam percakapan akrab dan juga menjadi bentuk dasar untuk klausa tertentu. Ini berbeda dari bentuk sopan 丁寧体."
     },
     {
       "id": "n5-b20-114",
@@ -1586,7 +1802,9 @@
       "formula": "<b>Nonlampau positif:</b> N + だ。<br><b>Nonlampau negatif:</b> N + じゃない。<br><b>Lampau positif:</b> N + だった。<br><b>Lampau negatif:</b> N + じゃなかった。<br>Bentuk lebih formal/tertulis untuk negatif: N + ではない／ではなかった.",
       "recognitionMarkers": [
         "普通形"
-      ]
+      ],
+      "register": "Bentuk biasa (普通形)",
+      "registerNote": "Bentuk biasa lazim digunakan dalam percakapan akrab dan juga menjadi bentuk dasar untuk klausa tertentu. Ini berbeda dari bentuk sopan 丁寧体."
     },
     {
       "id": "n5-b20-115",
@@ -1595,7 +1813,9 @@
       "pattern": "普通体（ふつうたい） dalam percakapan akrab（perbedaan dengan 丁寧体（ていねいたい）） — Berbicara dengan gaya biasa kepada teman atau orang yang akrab",
       "meaning": "Berbicara dengan gaya biasa kepada teman atau orang yang akrab",
       "formula": "<b>丁寧体:</b> ～です／～ます。<br><b>普通体:</b> gunakan bentuk biasa dari kata kerja, い-adjektiva, な-adjektiva, dan kata benda. Dalam pertanyaan akrab, か sering dihilangkan dan intonasi naik dipakai.<br>Pilih gaya berdasarkan hubungan dengan lawan bicara; gunakan 丁寧体 kepada orang yang belum akrab atau dalam situasi formal.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Bentuk biasa (普通形)",
+      "registerNote": "Bentuk biasa lazim digunakan dalam percakapan akrab dan juga menjadi bentuk dasar untuk klausa tertentu. Ini berbeda dari bentuk sopan 丁寧体."
     },
     {
       "id": "n5-b21-116",
@@ -1606,7 +1826,9 @@
       "formula": "Kalimat bentuk biasa + と + 思います。<br><br>• Kata kerja: 行く／行かない／行った／行かなかった + と思います。<br>• い-adjektiva: 高い／高くない／高かった／高くなかった + と思います。<br>• な-adjektiva: 便利<strong>だ</strong>／便利<strong>じゃない</strong>／便利<strong>だった</strong>／便利<strong>じゃなかった</strong> + と思います。<br>• Kata benda: 学生<strong>だ</strong>／学生<strong>じゃない</strong>／学生<strong>だった</strong>／学生<strong>じゃなかった</strong> + と思います。<br>Bentuk sopan di akhir tetap 思います; bagian sebelum と harus bentuk biasa.",
       "recognitionMarkers": [
         "と思います"
-      ]
+      ],
+      "register": "Campuran: bentuk biasa + bentuk sopan",
+      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
     },
     {
       "id": "n5-b21-117",
@@ -1615,7 +1837,9 @@
       "pattern": "〈普通形〉と 思います（pendapat／opini） — Bagaimana pendapat tentang ...? / Saya berpendapat ...",
       "meaning": "Bagaimana pendapat tentang ...? / Saya berpendapat ...",
       "formula": "Topik + について + どう 思いますか。<br>Jawaban: (subjek) + [pendapat dalam bentuk biasa] + と 思います。<br>Untuk menyatakan setuju: わたしも そう 思います。<br>Untuk tidak setuju: わたしは そう 思いません／そうは 思いません。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Campuran: bentuk biasa + bentuk sopan",
+      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
     },
     {
       "id": "n5-b21-118",
@@ -1624,7 +1848,9 @@
       "pattern": "「文」／〈普通形〉と 言います（mengutip ucapan） — Mengatakan bahwa ... / berkata, “...”",
       "meaning": "Mengatakan bahwa ... / berkata, “...”",
       "formula": "Kutipan langsung: orang + は + 「ucapan persis seperti aslinya」 + と 言います／言いました。<br>Kutipan tidak langsung: orang + は + [isi ucapan dalam bentuk biasa] + と 言います／言いました。<br>Menanyakan isi ucapan: orang + は + 何と 言いましたか。<br>Jika penerima disebutkan: orang + は + penerima + に + ... と 言いました。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Campuran: bentuk biasa + bentuk sopan",
+      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
     },
     {
       "id": "n5-b21-119",
@@ -1635,7 +1861,9 @@
       "formula": "Kata kerja bentuk biasa + でしょう？<br>い-adjektiva bentuk biasa + でしょう？<br>な-adjektiva + でしょう？（tanpa だ）<br>Kata benda + でしょう？（tanpa だ）<br>Biasanya diucapkan dengan intonasi naik di akhir.<br><br>Contoh bentuk lampau yang juga dapat dipakai: Vた／Vなかった + でしょう？; い-adj かった／くなかった + でしょう？; な-adj／N だった／じゃなかった + でしょう？.",
       "recognitionMarkers": [
         "でしょう"
-      ]
+      ],
+      "register": "Campuran: bentuk biasa + bentuk sopan",
+      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
     },
     {
       "id": "n5-b21-120",
@@ -1644,7 +1872,9 @@
       "pattern": "【Ungkapan pendukung】N について — Tentang/mengenai N",
       "meaning": "Tentang/mengenai N",
       "formula": "Topik / kata benda + について + kata kerja seperti 話します・調べます・考えます。<br>Untuk bertanya pendapat: N + について + どう 思いますか。",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b21-121",
@@ -1653,7 +1883,9 @@
       "pattern": "【Ulasan pelajaran sebelumnya】N1 は N2 が Adj／V — Untuk N1, bagian N2 bersifat ... / Untuk N1, N2 ...",
       "meaning": "Untuk N1, bagian N2 bersifat ... / Untuk N1, N2 ...",
       "formula": "Topik + は + bagian／hal yang dijelaskan + が + adjektiva／kata kerja。<br>は menandai topik keseluruhan; が menandai bagian atau hal yang diberi keterangan.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b22-122",
@@ -1662,7 +1894,9 @@
       "pattern": "～は［文（普通形）+ N］です — N adalah ... yang ...",
       "meaning": "N adalah ... yang ...",
       "formula": "Topik + は + [klausa bentuk biasa + kata benda inti] + です。<br><br>Klausa penerang: <br>• Kata kerja: 買う／買った／買わない／買わなかった + N。<br>• い-adjektiva: 高い／高くない／高かった／高くなかった + N。<br>• な-adjektiva: 静かな／静かじゃない／静かだった／静かじゃなかった + N。<br>• Kata benda: 学生の／学生じゃない／学生だった／学生じゃなかった + N。<br>Klausa penerang ditempelkan langsung di depan N; tidak memakai の atau こと setelah seluruh klausa.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Campuran: bentuk biasa + bentuk sopan",
+      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
     },
     {
       "id": "n5-b22-123",
@@ -1671,7 +1905,9 @@
       "pattern": "［文（普通形）+ N］は ～です／Vます — N yang ... itu ...",
       "meaning": "N yang ... itu ...",
       "formula": "[Klausa bentuk biasa + kata benda inti] + は + predikat kalimat utama。<br>Frasa [文+N] bertindak sebagai topik; predikat sesudah は menjelaskan atau memberi informasi tentang kata benda tersebut.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Campuran: bentuk biasa + bentuk sopan",
+      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
     },
     {
       "id": "n5-b22-124",
@@ -1680,7 +1916,9 @@
       "pattern": "【Pola inti】［文（普通形）+ N］を Vます — Melakukan V terhadap N yang ...",
       "meaning": "Melakukan V terhadap N yang ...",
       "formula": "[Klausa penerang + kata benda] + を + kata kerja。<br>を menandai frasa benda hasil modifikasi sebagai objek kalimat utama.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Campuran: bentuk biasa + bentuk sopan",
+      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
     },
     {
       "id": "n5-b22-125",
@@ -1689,7 +1927,9 @@
       "pattern": "【Pola inti】［文（普通形）+ N］が Aです／Vます — N yang ... bersifat ... / N yang ... melakukan ...",
       "meaning": "N yang ... bersifat ... / N yang ... melakukan ...",
       "formula": "[Klausa penerang + kata benda] + が + adjektiva／kata kerja。<br>が menandai kata benda inti sebagai subjek atau fokus informasi.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Campuran: bentuk biasa + bentuk sopan",
+      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
     },
     {
       "id": "n5-b22-126",
@@ -1698,7 +1938,9 @@
       "pattern": "【Pola inti】V bentuk kamus + N が あります — Ada N untuk melakukan V / mempunyai sesuatu yang harus dilakukan",
       "meaning": "Ada N untuk melakukan V / mempunyai sesuatu yang harus dilakukan",
       "formula": "Kata kerja bentuk kamus + kata benda seperti 時間／約束／用事 + が + あります／ありません。<br>Makna: ada waktu/kesempatan/urusan untuk melakukan V.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b23-127",
@@ -1710,7 +1952,9 @@
       "recognitionMarkers": [
         "とき",
         "と"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b23-128",
@@ -1722,7 +1966,9 @@
       "recognitionMarkers": [
         "とき",
         "と"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b23-129",
@@ -1734,7 +1980,9 @@
       "recognitionMarkers": [
         "とき",
         "と"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b23-130",
@@ -1745,7 +1993,9 @@
       "formula": "Klausa kondisi: kata kerja bentuk kamus + と、+ hasil yang otomatis/berulang。<br>Biasanya berlaku untuk petunjuk, mekanisme, kebiasaan, dan akibat alamiah.",
       "recognitionMarkers": [
         "と"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b24-131",
@@ -1754,7 +2004,9 @@
       "pattern": "N を くれます（memberi kepada saya／kelompok saya） — Seseorang memberikan N kepada saya/kelompok saya",
       "meaning": "Seseorang memberikan N kepada saya/kelompok saya",
       "formula": "Pemberi + は + penerima (わたし／keluarga／kelompok saya) + に + benda + を + くれます／くれました。<br>Jika penerima sudah jelas dari konteks, frasa penerima dapat dihilangkan.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b24-132",
@@ -1763,7 +2015,9 @@
       "pattern": "Vて もらいます（menerima bantuan） — Menerima bantuan berupa tindakan V dari seseorang",
       "meaning": "Menerima bantuan berupa tindakan V dari seseorang",
       "formula": "Penerima bantuan + は + pemberi + に／から + [kata kerja bentuk て] + もらいます／もらいました。<br>Fokus kalimat adalah pihak yang menerima manfaat.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b24-133",
@@ -1772,7 +2026,9 @@
       "pattern": "Vて くれます（orang lain melakukan untuk saya／kelompok saya） — Seseorang berbaik hati melakukan V untuk saya/kelompok saya",
       "meaning": "Seseorang berbaik hati melakukan V untuk saya/kelompok saya",
       "formula": "Pemberi/pelaku + が／は + [kata kerja bentuk て] + くれます／くれました。<br>Penerima (わたし／kelompok saya) dapat disebut dengan に bila diperlukan, tetapi sering dihilangkan.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b24-134",
@@ -1781,7 +2037,9 @@
       "pattern": "Vて あげます（melakukan sesuatu untuk orang lain） — Melakukan V untuk orang lain",
       "meaning": "Melakukan V untuk orang lain",
       "formula": "Pelaku + は + penerima + に + [kata kerja bentuk て] + あげます／あげました。<br>Urutan: pihak yang melakukan bantuan → pihak yang menerima bantuan → tindakan.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b24-135",
@@ -1790,7 +2048,9 @@
       "pattern": "【Pengayaan／bentuk lebih sopan】Vて いただきます／くださいます — Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V",
       "meaning": "Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V",
       "formula": "Penerima + は + pemberi + に + Vて + いただきます。<br>Pemberi + が + Vて + くださいます。<br>いただく = menerima bantuan secara rendah hati; くださる = bentuk hormat dari くれる.",
-      "recognitionMarkers": []
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b25-136",
@@ -1801,7 +2061,9 @@
       "formula": "Kata kerja bentuk た + ら、+ klausa utama。<br>Kelompok I／II／III: ubah kata kerja ke bentuk た dahulu, lalu tambahkan ら.<br>Negatif: Vなかった + ら。<br>Klausa utama dapat berupa perintah, ajakan, keinginan, atau keputusan.",
       "recognitionMarkers": [
         "たら"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b25-137",
@@ -1812,7 +2074,9 @@
       "formula": "い-adjektiva: hilangkan い + かったら（安い → 安かったら）。<br>な-adjektiva: + だったら（静か → 静かだったら）。<br>Kata benda: + だったら（雨 → 雨だったら）。<br>Bentuk negatif: くなかったら／じゃなかったら.",
       "recognitionMarkers": [
         "たら"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b25-138",
@@ -1823,7 +2087,9 @@
       "formula": "もし + [kata kerja bentuk た + ら]、+ klausa utama。<br>もし bersifat opsional; たら tetap menjadi penanda syarat.",
       "recognitionMarkers": [
         "たら"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b25-139",
@@ -1834,7 +2100,9 @@
       "formula": "Kata kerja bentuk て + も、+ klausa utama。<br>Negatif: Vなくても、+ klausa utama。<br>て／で pada akhir bentuk て selalu ditambah も.",
       "recognitionMarkers": [
         "ても"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n5-b25-140",
@@ -1845,7 +2113,9 @@
       "formula": "い-adjektiva: hilangkan い + くても（高い → 高くても）。<br>な-adjektiva: + でも（静か → 静かでも）。<br>Kata benda: + でも（雨 → 雨でも）。<br>Negatif: くなくても／じゃなくても.",
       "recognitionMarkers": [
         "ても"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n4-b26-141",
