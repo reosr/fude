@@ -157,7 +157,10 @@
         "sentence-subject",
         "topic"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "あなた",
@@ -171,7 +174,10 @@
         "sentence-subject",
         "topic"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "あの人",
@@ -185,7 +191,10 @@
         "sentence-subject",
         "topic"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "皆さん",
@@ -198,7 +207,10 @@
         "sentence-subject",
         "topic"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "ミラーさん",
@@ -212,7 +224,10 @@
         "sentence-subject",
         "topic"
       ],
-      "source": "lesson-example"
+      "source": "lesson-example",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "サントスさん",
@@ -226,7 +241,10 @@
         "sentence-subject",
         "topic"
       ],
-      "source": "lesson-example"
+      "source": "lesson-example",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "ワットさん",
@@ -240,7 +258,10 @@
         "sentence-subject",
         "topic"
       ],
-      "source": "lesson-example"
+      "source": "lesson-example",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "～さん",
@@ -253,7 +274,10 @@
       "grammarRoles": [
         "name-suffix"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "～ちゃん",
@@ -266,7 +290,10 @@
       "grammarRoles": [
         "name-suffix"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "～君",
@@ -279,7 +306,10 @@
       "grammarRoles": [
         "name-suffix"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "先生",
@@ -293,7 +323,10 @@
         "identity-predicate",
         "affiliation-role"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "教師",
@@ -307,7 +340,10 @@
         "identity-predicate",
         "affiliation-role"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "学生",
@@ -321,7 +357,10 @@
         "identity-predicate",
         "affiliation-role"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "会社員",
@@ -333,7 +372,10 @@
       "grammarRoles": [
         "identity-predicate"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "社員",
@@ -346,7 +388,10 @@
         "identity-predicate",
         "affiliation-role"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "銀行員",
@@ -358,7 +403,10 @@
       "grammarRoles": [
         "identity-predicate"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "医者",
@@ -371,7 +419,10 @@
         "identity-predicate",
         "affiliation-role"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "研究者",
@@ -385,7 +436,11 @@
         "identity-predicate",
         "affiliation-role"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": false,
+      "practiceNote": "Kosakata tingkat lanjut untuk konteks Bab 1; tidak dipakai dalam latihan kalimat pemula."
     },
     {
       "word": "大学",
@@ -400,7 +455,10 @@
         "affiliation-organization",
         "place"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "病院",
@@ -414,7 +472,10 @@
         "affiliation-organization",
         "place"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "IMC",
@@ -426,7 +487,10 @@
       "grammarRoles": [
         "affiliation-organization"
       ],
-      "source": "lesson-example"
+      "source": "lesson-example",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "誰",
@@ -439,7 +503,10 @@
       "grammarRoles": [
         "question-subject"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "～歳",
@@ -451,7 +518,10 @@
       "grammarRoles": [
         "age-counter"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "何歳",
@@ -464,7 +534,10 @@
       "grammarRoles": [
         "age-question"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "妹",
@@ -478,7 +551,10 @@
         "age-subject",
         "topic"
       ],
-      "source": "lesson-example"
+      "source": "lesson-example",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "お兄さん",
@@ -492,7 +568,10 @@
         "age-subject",
         "topic"
       ],
-      "source": "lesson-example"
+      "source": "lesson-example",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "はい",
@@ -504,7 +583,10 @@
       "grammarRoles": [
         "response"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "いいえ",
@@ -516,7 +598,10 @@
       "grammarRoles": [
         "response"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "初めまして",
@@ -528,7 +613,10 @@
       "grammarRoles": [
         "greeting"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "どうぞよろしく",
@@ -540,7 +628,10 @@
       "grammarRoles": [
         "greeting"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "おはようございます",
@@ -552,7 +643,10 @@
       "grammarRoles": [
         "greeting"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "こんにちは",
@@ -564,7 +658,10 @@
       "grammarRoles": [
         "greeting"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "こんばんは",
@@ -576,7 +673,10 @@
       "grammarRoles": [
         "greeting"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "おやすみなさい",
@@ -588,7 +688,10 @@
       "grammarRoles": [
         "greeting"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "さようなら",
@@ -600,7 +703,10 @@
       "grammarRoles": [
         "greeting"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "ありがとうございます",
@@ -612,7 +718,10 @@
       "grammarRoles": [
         "polite-expression"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "すみません",
@@ -624,7 +733,10 @@
       "grammarRoles": [
         "polite-expression"
       ],
-      "source": "vocabulary"
+      "source": "vocabulary",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "ブラジル人",
@@ -637,7 +749,10 @@
       "grammarRoles": [
         "identity-predicate"
       ],
-      "source": "lesson-example"
+      "source": "lesson-example",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     },
     {
       "word": "インドネシア人",
@@ -650,7 +765,10 @@
       "grammarRoles": [
         "identity-predicate"
       ],
-      "source": "lesson-example"
+      "source": "lesson-example",
+      "introducedLevel": "N5",
+      "introducedBab": 1,
+      "practiceEligible": true
     }
   ],
   "affiliationRelations": [
@@ -671,12 +789,6 @@
       "organization": "大学",
       "role": "学生",
       "prompt": "Miller adalah mahasiswa universitas."
-    },
-    {
-      "subject": "ミラーさん",
-      "organization": "大学",
-      "role": "研究者",
-      "prompt": "Miller adalah peneliti di universitas."
     },
     {
       "subject": "サントスさん",
