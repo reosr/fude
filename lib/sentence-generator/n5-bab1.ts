@@ -295,6 +295,18 @@ const OPTIONAL_FIRST_PERSON_TOPIC_PREFIXES = [
   "わたくしわ",
 ];
 
+export function promptRequestsFirstPerson(prompt: string): boolean {
+  return /(?:^|\s)(?:saya|aku)\b/iu.test(prompt);
+}
+
+function getLeadingFirstPersonTopicVariants(value: string): Set<string> {
+  const variants = new Set<string>([value]);
+  for (const prefix of OPTIONAL_FIRST_PERSON_TOPIC_PREFIXES) {
+    if (value.startsWith(prefix)) variants.add(value.slice(prefix.length));
+  }
+  return variants;
+}
+
 function getTimeRemainderVariants(
   remainder: string,
   allowOptionalFirstPersonTopic: boolean,
@@ -352,6 +364,15 @@ export function areEquivalentJapaneseAnswers(
 
   if (normalizedLeft === normalizedRight) return true;
 
+  const allowFirstPerson = options.allowOptionalFirstPersonTopic === true;
+  if (allowFirstPerson) {
+    const leftFirstPersonVariants = getLeadingFirstPersonTopicVariants(normalizedLeft);
+    const rightFirstPersonVariants = getLeadingFirstPersonTopicVariants(normalizedRight);
+    for (const variant of leftFirstPersonVariants) {
+      if (rightFirstPersonVariants.has(variant)) return true;
+    }
+  }
+
   const leftTime = findLeadingTimeExpression(normalizedLeft);
   const rightTime = findLeadingTimeExpression(normalizedRight);
 
@@ -359,7 +380,6 @@ export function areEquivalentJapaneseAnswers(
     return false;
   }
 
-  const allowFirstPerson = options.allowOptionalFirstPersonTopic === true;
   const leftVariants = getTimeRemainderVariants(
     leftTime.remainder,
     allowFirstPerson,
