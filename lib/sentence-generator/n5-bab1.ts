@@ -233,6 +233,22 @@ export function buildN5Bab1ExercisePool(
   return exercises;
 }
 
+
+export interface SentenceVocabularyTerm {
+  word: string;
+  kana: string;
+  meaning: string;
+}
+
+/** Kosakata yang muncul di jawaban target untuk membantu diagnosis salah ketik. */
+export function getN5Bab1VocabularyTermsForExercise(
+  exercise: SentenceExercise,
+): SentenceVocabularyTerm[] {
+  return getAvailableCatalogEntries([] as SentenceGeneratorVocabEntry[])
+    .filter((entry) => exercise.answer.includes(entry.word) && entry.word.length > 1 && !entry.word.includes("～"))
+    .map(({ word, kana, meaning }) => ({ word, kana, meaning }));
+}
+
 /** Nama kategori tersedia untuk panel developer atau filter generator berikutnya. */
 export function getN5Bab1VocabularyCategoryLabels() {
   return vocabularyCatalog.categories.map(({ id, label }) => ({ id, label }));
