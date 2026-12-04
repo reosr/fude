@@ -680,9 +680,35 @@ function diagnoseAnswer(
     comparable.endsWith("じゃないです") ||
     comparable.endsWith("ではないです");
 
+  const isBareNaiAfterNoun =
+    exercise.grammarIndex === 1 &&
+    comparable.endsWith("はない") &&
+    !isPlainNegativeForm;
+
+  if (isBareNaiAfterNoun) {
+    const plainNegativePattern = patterns.find(
+      (pattern) => pattern.id === "plain-copula-negative",
+    );
+
+    addDiagnosis(
+      "ない tidak langsung digunakan untuk menyangkal kata benda",
+      "ない digunakan sebagai bentuk negatif kata kerja atau untuk menyatakan ketiadaan. Setelah kata benda seperti 医者, jangan langsung memakai 「はない」 untuk mengatakan “bukan dokter”. 「医者はいない」 berarti “tidak ada dokter”, sedangkan “Saya bukan dokter” menggunakan 「私は医者じゃない」 atau 「私は医者ではない」. Pola negatif kata benda bentuk biasa ini dipelajari di N5 Bab 20. Latihan ini meminta bentuk sopan: 「私は医者じゃありません」 atau 「私は医者ではありません」.",
+      plainNegativePattern ? {
+        id: plainNegativePattern.id,
+        level: plainNegativePattern.level,
+        bab: plainNegativePattern.bab,
+        pattern: plainNegativePattern.pattern,
+        meaning: plainNegativePattern.meaning,
+        register: plainNegativePattern.register,
+        registerNote: plainNegativePattern.registerNote,
+      } : undefined,
+    );
+  }
+
   if (
     exercise.grammarIndex === 1 &&
     !isPlainNegativeForm &&
+    !isBareNaiAfterNoun &&
     !comparable.endsWith("じゃありません") &&
     !comparable.endsWith("ではありません")
   ) {
