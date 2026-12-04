@@ -246,6 +246,8 @@ const ROMAJI_FORCED_COMPOUND_SURFACES = [
   "何曜日",
   "十歳",
   "誕生日",
+  "間に合",
+  "飛び出",
   "一回",
   "会社員",
   "旅行会社",
@@ -424,6 +426,102 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
 
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
+
+      // Kana-only vocabulary and endings that Intl.Segmenter splits into
+      // particle-shaped mora: ひ・ら・が・な, よ・か・っ・た, と・たん.
+      if (
+        surface === "ひ" &&
+        raw[index + 1]?.segment === "ら" &&
+        raw[index + 2]?.segment === "が" &&
+        raw[index + 3]?.segment === "な"
+      ) {
+        const last = raw[index + 3];
+        pushToken("ひらがな", tokenStart, start + last.index + last.segment.length);
+        index += 3;
+        continue;
+      }
+      if (
+        surface === "よ" &&
+        raw[index + 1]?.segment === "か" &&
+        raw[index + 2]?.segment === "っ" &&
+        raw[index + 3]?.segment === "た"
+      ) {
+        const last = raw[index + 3];
+        pushToken("よかった", tokenStart, start + last.index + last.segment.length);
+        index += 3;
+        continue;
+      }
+      if (
+        surface === "か" &&
+        raw[index + 1]?.segment === "っ" &&
+        raw[index + 2]?.segment === "た" &&
+        source.rubySpans.some((span) => span.end === tokenStart)
+      ) {
+        const last = raw[index + 2];
+        pushToken("かった", tokenStart, start + last.index + last.segment.length);
+        index += 2;
+        continue;
+      }
+      if (
+        surface === "しか" &&
+        raw[index + 1]?.segment === "っ" &&
+        raw[index + 2]?.segment === "た" &&
+        source.rubySpans.some((span) => span.end === tokenStart)
+      ) {
+        const last = raw[index + 2];
+        pushToken("しかった", tokenStart, start + last.index + last.segment.length);
+        index += 2;
+        continue;
+      }
+      if (surface === "と" && raw[index + 1]?.segment === "たん") {
+        const next = raw[index + 1];
+        pushToken("とたん", tokenStart, start + next.index + next.segment.length);
+        index += 1;
+        continue;
+      }
+      if (
+        surface === "な" &&
+        raw[index + 1]?.segment === "れ" &&
+        raw[index + 2]?.segment === "ば"
+      ) {
+        const last = raw[index + 2];
+        pushToken("なれば", tokenStart, start + last.index + last.segment.length);
+        index += 2;
+        continue;
+      }
+      if (
+        surface === "よ" &&
+        raw[index + 1]?.segment === "け" &&
+        raw[index + 2]?.segment === "れ" &&
+        raw[index + 3]?.segment === "ば"
+      ) {
+        const last = raw[index + 3];
+        pushToken("よければ", tokenStart, start + last.index + last.segment.length);
+        index += 3;
+        continue;
+      }
+      if (
+        surface === "い" &&
+        raw[index + 1]?.segment === "た" &&
+        raw[index + 2]?.segment === "だけ" &&
+        raw[index + 3]?.segment === "ま" &&
+        raw[index + 4]?.segment === "せん"
+      ) {
+        const last = raw[index + 4];
+        pushToken("いただけません", tokenStart, start + last.index + last.segment.length);
+        index += 4;
+        continue;
+      }
+      if (
+        surface === "や" &&
+        raw[index + 1]?.segment === "り" &&
+        ["ます", "ま", "る"].includes(raw[index + 2]?.segment ?? "")
+      ) {
+        const next = raw[index + 1];
+        pushToken("やり", tokenStart, start + next.index + next.segment.length);
+        index += 1;
+        continue;
+      }
 
       // はし／はしれ di awal klausa adalah kata leksikal (hashi/hashire),
       // bukan partikel topik wa + kata berikutnya.
@@ -947,8 +1045,69 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
-    // 〜られ is a single passive/potential ending even when Segmenter splits
+    // 泳いで／泳いだ: after a known g-row verb root, い + で／だ is
+    // the inflected verb ending, not two separate words.
+    if (
+      adjacent &&
+      previous?.fromRuby &&
+      token.surface === "い" &&
+      ROMAJI_OKURIGANA_G_VERB_ROOT_READINGS[previous.surface]?.has(toHiragana(previous.kana)) &&
+      ["で", "だ"].includes(next?.surface ?? "")
+    ) {
+      mergeIntoPrevious(previous, token);
+      if (next) mergeIntoPrevious(previous, next);
+      previous.fromRuby = false;
+      index += 1;
+      continue;
+    }
+
+    // Passive/potential ～られ／～され may be split as ら|れ or さ|れ.
+    // Keep the passive ending intact, including its polite suffix.
+    if (
+      adjacent &&
+      previous &&
+      ["ら", "さ", "か"].some((ending) => previous.surface.endsWith(ending)) &&
+      token.surface === "れ" &&
+      ["ま", "ます", "ました", "ません", "て", "た", "る", "ない", "ず"].includes(next?.surface ?? "") &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
+    // ～られ is a single passive/potential ending even when Segmenter splits
     // it into ら + れ: 帰られました → kaeraremashita.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "ら" &&
+      next?.surface === "れ" &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      mergeIntoPrevious(previous, next);
+      previous.fromRuby = false;
+      index += 1;
+      continue;
+    }
+
+    // 始まらない／始まれば: ら is okurigana after a stem ending ま.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "ら" &&
+      /ま$/u.test(previous.surface) &&
+      ["ない", "なく", "なかった", "れ", "れます", "れる"].includes(next?.surface ?? "") &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      continue;
+    }
+
+    // Passive/potential ～られる can also appear as ら + れ + polite ending.
+    // Join ら with the following れ even after the okurigana root has already
+    // been combined, so 食べられました -> taberaremashita.
     if (
       adjacent &&
       previous &&
@@ -1134,6 +1293,26 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // ～やすい／～やすかった: 読み + や + すか + っ + た
+    // must remain one derived adjective, not "yomi ya su katta".
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "や" &&
+      next?.surface === "すか" &&
+      tokens[index + 2]?.surface === "っ" &&
+      tokens[index + 3]?.surface === "た" &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      mergeIntoPrevious(previous, next);
+      mergeIntoPrevious(previous, tokens[index + 2]);
+      mergeIntoPrevious(previous, tokens[index + 3]);
+      previous.fromRuby = false;
+      index += 3;
+      continue;
+    }
+
     // ～やすい／～やすくない is one derived adjective after 分かりやる:
     // 分かりやすくない → wakariyasukunai, not "wakariya sukunai".
     if (
@@ -1291,7 +1470,10 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         token.surface === "たら" ||
         token.surface === "たり" ||
         token.surface === "だり" ||
+        token.surface === "かった" ||
+        token.surface === "くて" ||
         token.surface === "ながら" ||
+        token.surface === "がち" ||
         (token.surface === "い" &&
           /(?:した|べた|けた|めた|った|いた|みた|びた|りた|きた|えた)$/u.test(previous.surface)))
     ) {
