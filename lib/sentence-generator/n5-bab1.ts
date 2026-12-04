@@ -43,6 +43,21 @@ export interface SentenceGeneratorVocabEntry {
   meaning?: string;
 }
 
+export type SentenceType = "statement" | "question" | "transformation";
+
+export function inferSentenceType(value: string): Exclude<SentenceType, "transformation"> {
+  const text = value
+    .normalize("NFKC")
+    .replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/gi, "")
+    .replace(/<[^>]+>/g, "")
+    .trim();
+
+  if (/[?？]\\s*[。.!！?？]*$/u.test(text)) return "question";
+
+  const withoutEndingPunctuation = text.replace(/[。.!！?？\\s]+$/u, "");
+  return /か$/u.test(withoutEndingPunctuation) ? "question" : "statement";
+}
+
 export interface SentenceExercise {
   id: string;
   grammarIndex: number;
@@ -50,6 +65,7 @@ export interface SentenceExercise {
   answer: string;
   answerKana: string;
   answerHtml?: string;
+  sentenceType: SentenceType;
   acceptedAnswers: string[];
   acceptedKanaAnswers: string[];
 }
@@ -151,6 +167,7 @@ function makeExercise(
   acceptedAnswers: string[] = [answer],
   acceptedKanaAnswers: string[] = [answerKana],
   answerHtml?: string,
+  sentenceType: SentenceType = inferSentenceType(answerKana),
 ): SentenceExercise {
   return {
     id,
@@ -159,6 +176,7 @@ function makeExercise(
     answer,
     answerKana,
     answerHtml,
+    sentenceType,
     acceptedAnswers,
     acceptedKanaAnswers,
   };
