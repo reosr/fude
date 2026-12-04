@@ -2466,6 +2466,48 @@ async function main() {
       expected: "kyouiku ni oite.",
     },
     {
+      id: "COMPOUND_PARTICLE_NITSURETE",
+      surface: "年を取るにつれて。",
+      ruby: [["年", "とし"], ["取", "と"]],
+      expected: "toshi o toru ni tsurete.",
+    },
+    {
+      id: "COMPOUND_PARTICLE_NIYORUTO",
+      surface: "新聞によると。",
+      ruby: [["新聞", "しんぶん"]],
+      expected: "shinbun ni yoru to.",
+    },
+    {
+      id: "COMPOUND_PARTICLE_NIWATARU",
+      surface: "全国にわたる。",
+      ruby: [["全国", "ぜんこく"]],
+      expected: "zenkoku ni wataru.",
+    },
+    {
+      id: "COMPOUND_PARTICLE_NIMOKAKAWARAZU",
+      surface: "大雨にもかかわらず。",
+      ruby: [["大雨", "おおあめ"]],
+      expected: "ooame ni mo kakawarazu.",
+    },
+    {
+      id: "COMPOUND_PARTICLE_NISHITEWA",
+      surface: "子供にしては。",
+      ruby: [["子供", "こども"]],
+      expected: "kodomo ni shite wa.",
+    },
+    {
+      id: "COMPOUND_PARTICLE_TOTOMONI",
+      surface: "家族とともに。",
+      ruby: [["家族", "かぞく"]],
+      expected: "kazoku to tomo ni.",
+    },
+    {
+      id: "COMPOUND_PARTICLE_TOITTEMO",
+      surface: "旅行といっても。",
+      ruby: [["旅行", "りょこう"]],
+      expected: "ryokou to itte mo.",
+    },
+    {
       id: "HELLO_SPECIAL_READING",
       surface: "こんにちは。",
       ruby: [],
