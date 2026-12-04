@@ -535,33 +535,32 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       // 分かりやすい／分かりにくい: Intl.Segmenter may emit
       // りや + すくない or りに + く + か + っ + た. These are
       // derivational endings attached to 分かる, not separate words.
-      const previousIsWakaruStem =
-        raw[index - 1]?.segment === "か" &&
+      const previousIsWakaruRuby =
         source.rubySpans.some((span) =>
-          span.end === tokenStart - 1 &&
+          span.end === tokenStart &&
           source.surface.slice(span.start, span.end) === "分" &&
           toHiragana(span.reading) === "わ"
         );
       if (
-        previousIsWakaruStem &&
-        surface === "りや" &&
+        previousIsWakaruRuby &&
+        surface === "かりや" &&
         raw[index + 1]?.segment === "すくない"
       ) {
         const last = raw[index + 1];
-        pushToken("りやすくない", tokenStart, start + last.index + last.segment.length);
+        pushToken("かりやすくない", tokenStart, start + last.index + last.segment.length);
         index += 1;
         continue;
       }
       if (
-        previousIsWakaruStem &&
-        surface === "りに" &&
+        previousIsWakaruRuby &&
+        surface === "かりに" &&
         raw[index + 1]?.segment === "く" &&
         raw[index + 2]?.segment === "か" &&
         raw[index + 3]?.segment === "っ" &&
         raw[index + 4]?.segment === "た"
       ) {
         const last = raw[index + 4];
-        pushToken("りにくかった", tokenStart, start + last.index + last.segment.length);
+        pushToken("かりにくかった", tokenStart, start + last.index + last.segment.length);
         index += 4;
         continue;
       }
@@ -833,8 +832,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
     }
 
     if (!pushGap(cursor, source.surface.length)) return null;
-  } catch (error) {
-    console.error("[Fude romaji audit]", error);
+  } catch {
     return null;
   }
 
