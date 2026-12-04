@@ -287,6 +287,10 @@ export function getN5Bab1VocabularyTermsForExercise(
     .map(({ word, kana, meaning, grammarRoles }) => ({ word, kana, meaning, grammarRoles }));
 }
 
+export function getN5Bab1VocabularyRoles(word: string): string[] {
+  return vocabularyCatalog.entries.find((entry) => entry.word === word)?.grammarRoles ?? [];
+}
+
 /** Nama kategori tersedia untuk panel developer atau filter generator berikutnya. */
 export function getN5Bab1VocabularyCategoryLabels() {
   return vocabularyCatalog.categories.map(({ id, label }) => ({ id, label }));
