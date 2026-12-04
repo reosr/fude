@@ -1959,7 +1959,7 @@ async function main() {
         ["来週", "らいしゅう"],
         ["出張", "しゅっちょう"],
       ],
-      expected: "shachou wa raishuu shucchou saremashita.",
+      expected: "shachou wa raishuu shucchou saremasu.",
     },
     {
       id: "N4_ITADAKEMASEN_WITH_SOURCE_SPACE",
