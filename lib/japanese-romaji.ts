@@ -156,6 +156,17 @@ export function resolveRomaji(
 // Romanisasi satu potongan kana. Katakana digeser ke hiragana secara manual
 // dan ー diganti vokal sebelumnya, supaya コーヒー → "koohii", げーむ → "geemu",
 // serta huruf Latin (mis. "CD") tidak ikut diubah menjadi kana.
+const ROMAJI_FOREIGN_KANA_DIGRAPHS: Record<string, string> = {
+  "うぃ": "wi", "うぇ": "we", "うぉ": "wo",
+  "いぇ": "ye",
+  "くぁ": "kwa", "くぃ": "kwi", "くぇ": "kwe", "くぉ": "kwo",
+  "ぐぁ": "gwa", "ぐぃ": "gwi", "ぐぇ": "gwe", "ぐぉ": "gwo",
+  "しぇ": "she", "じぇ": "je", "ちぇ": "che",
+  "つぁ": "tsa", "つぃ": "tsi", "つぇ": "tse", "つぉ": "tso",
+  "てぃ": "ti", "でぃ": "di", "とぅ": "tu", "どぅ": "du",
+  "ふぁ": "fa", "ふぃ": "fi", "ふぇ": "fe", "ふぉ": "fo", "ふゅ": "fyu",
+};
+
 export function kanaToRomaji(source: string): string {
   let hiragana = "";
   for (const char of source) {
@@ -169,7 +180,25 @@ export function kanaToRomaji(source: string): string {
       hiragana += char;
     }
   }
-  return toRomaji(hiragana);
+
+  // WanaKana's basic transliteration can spell foreign small-kana pairs
+  // literally (てぃ → tei). Handle those pairs with their conventional
+  // loanword romanization (ティー → tii) without changing ordinary てい.
+  let result = "";
+  let kanaChunk = "";
+  for (let index = 0; index < hiragana.length; index += 1) {
+    const pair = hiragana.slice(index, index + 2);
+    const foreignSpelling = ROMAJI_FOREIGN_KANA_DIGRAPHS[pair];
+    if (foreignSpelling) {
+      result += toRomaji(kanaChunk) + foreignSpelling;
+      kanaChunk = "";
+      index += 1;
+    } else {
+      kanaChunk += hiragana[index];
+    }
+  }
+
+  return result + toRomaji(kanaChunk);
 }
 
 function isRomajiPunctuation(value: string): boolean {
