@@ -589,10 +589,13 @@ function diagnoseAnswer(
             "の digunakan sebagai pengganti は",
             "の menghubungkan dua kata benda, misalnya nama organisasi dengan jabatan atau peran. Pola の memang sudah dipelajari, tetapi fungsinya berbeda. Soal ini sedang menyatakan identitas Wat, jadi setelah ワットさん gunakan は sebagai penanda topik. の tidak dapat menggantikan は di posisi ini.",
             noPattern ? {
+              id: noPattern.id,
               level: noPattern.level,
               bab: noPattern.bab,
               pattern: noPattern.pattern,
               meaning: noPattern.meaning,
+              register: noPattern.register,
+              registerNote: noPattern.registerNote,
             } : undefined,
           );
         } else if (exercise.grammarIndex !== 4 && typedParticle !== "は") {
@@ -623,11 +626,14 @@ function diagnoseAnswer(
       "の membentuk hubungan yang tidak diminta oleh soal",
       "Pada pola N1 は N2 です, kata setelah は langsung menjelaskan identitas atau pekerjaan N1. Partikel の menghubungkan dua kata benda untuk menunjukkan kepemilikan atau hubungan. Dalam jawabanmu, 「あなたの社員」 berarti \"karyawan Anda\", bukan identitas yang diminta dalam soal: \"" + exercise.prompt + "\". Gunakan pola N1 は N2 です tanpa の di antara topik dan pekerjaan.",
       noPattern ? {
-        level: noPattern.level,
-        bab: noPattern.bab,
-        pattern: noPattern.pattern,
-        meaning: noPattern.meaning,
-      } : undefined,
+              id: noPattern.id,
+              level: noPattern.level,
+              bab: noPattern.bab,
+              pattern: noPattern.pattern,
+              meaning: noPattern.meaning,
+              register: noPattern.register,
+              registerNote: noPattern.registerNote,
+            } : undefined,
     );
   }
 
@@ -944,12 +950,16 @@ export default function SentencePractice({
                       <p className="mt-1 text-xs leading-5 text-[#A3A099]">
                         {diagnosis.patternLearningHint.meaning}
                       </p>
-                      <p className="mt-2 border-t border-sky-500/10 pt-2 text-xs text-[#C7C1B7]">
-                        Ragam bahasa: <span className="font-semibold text-sky-200">{diagnosis.patternLearningHint.register}</span>
-                      </p>
-                      <p className="mt-1 text-xs leading-5 text-[#A3A099]">
-                        {diagnosis.patternLearningHint.registerNote}
-                      </p>
+                      {diagnosis.patternLearningHint.register && (
+                        <p className="mt-2 border-t border-sky-500/10 pt-2 text-xs text-[#C7C1B7]">
+                          Ragam bahasa: <span className="font-semibold text-sky-200">{diagnosis.patternLearningHint.register}</span>
+                        </p>
+                      )}
+                      {diagnosis.patternLearningHint.registerNote && (
+                        <p className="mt-1 text-xs leading-5 text-[#A3A099]">
+                          {diagnosis.patternLearningHint.registerNote}
+                        </p>
+                      )}
                     </div>
                   )}
                   {diagnosis.vocabularyCorrection && (
