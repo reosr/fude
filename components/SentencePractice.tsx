@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { Check, Send } from "lucide-react";
-import { toKana, toRomaji } from "wanakana";
+import { toKana } from "wanakana";
 import JapaneseReading from "@/components/JapaneseReading";
 import {
   buildN5Bab1ExercisePool,
@@ -229,7 +229,7 @@ export default function SentencePractice({
             </p>
             <JapaneseReading
               html={feedback.exercise.answer}
-              romaji={toRomaji(feedback.exercise.answerKana)}
+              kana={feedback.exercise.answerKana}
               contentClassName="text-[#EAE6DD] text-lg md:text-xl font-mincho leading-[2.4] tracking-wide"
               kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
               romajiClassName="mt-1 text-xs italic text-[#B8860B]"
