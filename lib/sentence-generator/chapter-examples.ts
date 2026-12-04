@@ -14,8 +14,8 @@ export interface ChapterGrammarPattern {
 
 function stripRubyAndHtml(value: string): string {
   return value
-    .replace(/<ruby\\b[^>]*>([\\s\\S]*?)<rt\\b[^>]*>[\\s\\S]*?<\\/rt>([\\s\\S]*?)<\\/ruby>/gi, "$1$2")
-    .replace(/<br\\s*\\/?>/gi, " ")
+    .replace(/<ruby\b[^>]*>([\s\S]*?)<rt\b[^>]*>[\s\S]*?<\/rt>([\s\S]*?)<\/ruby>/gi, "$1$2")
+    .replace(/<br\s*\/?>/gi, " ")
     .replace(/<[^>]+>/g, "")
     .replace(/&nbsp;/g, " ")
     .replace(/&amp;/g, "&")
@@ -23,16 +23,16 @@ function stripRubyAndHtml(value: string): string {
     .replace(/&#39;/g, "'")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
-    .replace(/\\s+/g, " ")
+    .replace(/\s+/g, " ")
     .trim();
 }
 
 function splitDialogueSegments(value: string): string[] {
   return value
-    .split(/<br\\s*\\/?>|[\\r\\n]+|\\s*[—–―]\\s*|(?=[AB]\\s*[:：])/iu)
+    .split(/<br\s*\/?>|[\r\n]+|\s*[—–―]\s*|(?=[AB]\s*[:：])/iu)
     .map((segment) =>
       segment
-        .replace(/^\\s*[AB]\\s*[:：]\\s*/iu, "")
+        .replace(/^\s*[AB]\s*[:：]\s*/iu, "")
         .trim(),
     )
     .filter(Boolean);
@@ -84,7 +84,7 @@ export function buildChapterExampleExercisePool(
 
     if (/(?:→|⇒|⇢|↔)/u.test(html)) {
       const steps = html
-        .split(/\\s*(?:→|⇒|⇢|↔)\\s*/u)
+        .split(/\s*(?:→|⇒|⇢|↔)\s*/u)
         .map((step) => step.trim())
         .filter(Boolean);
       if (steps.length < 2 || !/て形|bentuk て/u.test(grammar.pattern ?? "")) {
