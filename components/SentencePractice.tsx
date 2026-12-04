@@ -255,7 +255,7 @@ function findKnownWrongVocabulary(
   exercise: SentenceExercise,
   targetTerms: ReturnType<typeof getN5Bab1VocabularyTermsForExercise>,
   lexicon: KnownVocabularyEntry[],
-): VocabularyCorrection | undefined {
+): VocabularyCorrection[] {
   const rawText = value.normalize("NFKC");
   const rawKana = toHiragana(toKana(value));
   const normalizedKana = normalizeAnswer(rawKana);
@@ -265,76 +265,134 @@ function findKnownWrongVocabulary(
     .filter(Boolean);
 
   const targetWords = new Set(targetTerms.map((term) => term.word));
-  const expectedRole = targetTerms.find((term) =>
-    term.grammarRoles.includes("identity-predicate") ||
-    term.grammarRoles.includes("affiliation-role"),
-  );
+  const startsAtBoundary = (text: string, position: number) => {
+    const previous = position > 0 ? Array.from(text.slice(0, position)).at(-1) ?? "" : "";
+    return !previous || /[はがをにへのもとので、。！？?!]/u.test(previous);
+  };
+  const endsAtBoundary = (text: string, position: number) => {
+    const after = text.slice(position);
+    return /^(?:です|でした|だ|である|じゃ|では|は|が|を|に|へ|の|も|と|から|まで|より|、|。|$)/u.test(after);
+  };
 
-  if (!expectedRole) return undefined;
+  const expectedTermFor = (usedTerm: KnownVocabularyEntry) => {
+    const preferredRoles = [
+      "sentence-subject",
+      "identity-predicate",
+      "affiliation-role",
+      "topic",
+    ];
+
+    for (const role of preferredRoles) {
+      if (!targetTerms.some((term) => term.grammarRoles.includes(role))) continue;
+      if (usedTerm.word === targetTerms.find((term) => term.grammarRoles.includes(role))?.word) continue;
+      if (usedTerm.word && lexicon.some((entry) => entry.word === usedTerm.word)) {
+        const target = targetTerms.find((term) => term.grammarRoles.includes(role));
+        if (target && !targetWords.has(usedTerm.word) &&
+            lexicon.find((entry) => entry.word === usedTerm.word)?.word === usedTerm.word) {
+          const usedLexicon = lexicon.find((entry) => entry.word === usedTerm.word);
+          if (usedLexicon && target.grammarRoles.some((targetRole) => usedLexicon.word === usedTerm.word && target.grammarRoles.includes(targetRole))) {
+            // This branch is only a fast existence check; role overlap is checked below.
+          }
+        }
+      }
+    }
+
+    const usedCatalogRoles = getN5Bab1VocabularyTermsForExercise(exercise);
+    const catalogEntry = usedCatalogRoles.find((entry) => entry.word === usedTerm.word);
+    if (!catalogEntry) return undefined;
+
+    for (const role of preferredRoles) {
+      if (!catalogEntry.grammarRoles.includes(role)) continue;
+      const target = targetTerms.find((term) =>
+        term.word !== usedTerm.word && term.grammarRoles.includes(role),
+      );
+      if (target) return target;
+    }
+
+    return undefined;
+  };
 
   const candidates = lexicon
     .filter((term) => term.word.length > 1 && !targetWords.has(term.word))
-    .filter((term) => {
+    .map((term) => {
       const termKana = normalizeAnswer(toHiragana(term.kana));
-      if (!termKana) return false;
+      if (!termKana) return undefined;
 
-      if (tokens.includes(termKana)) return true;
+      let position = Number.MAX_SAFE_INTEGER;
+      const tokenIndex = tokens.indexOf(termKana);
+      if (tokenIndex >= 0) {
+        position = tokenIndex;
+      } else {
+        let kanaPosition = normalizedKana.indexOf(termKana);
+        while (kanaPosition >= 0) {
+          const end = kanaPosition + termKana.length;
+          if (startsAtBoundary(normalizedKana, kanaPosition) &&
+              endsAtBoundary(normalizedKana, end)) {
+            position = kanaPosition;
+            break;
+          }
+          kanaPosition = normalizedKana.indexOf(termKana, kanaPosition + 1);
+        }
 
-      // Dukungan kanji/kana tanpa spasi. Awal kata boleh didahului partikel,
-      // tetapi jangan cocokkan 学校 sebagai potongan dari 日本語学校.
-      const startsAtBoundary = (text: string, position: number) => {
-        const previous = position > 0 ? Array.from(text.slice(0, position)).at(-1) ?? "" : "";
-        return !previous || /[はがをにへのもとで、。！？?!]/u.test(previous);
-      };
-      const endsAtBoundary = (text: string, position: number) => {
-        const after = text.slice(position);
-        return /^(?:です|でした|だ|である|じゃ|では|は|が|を|に|へ|の|も|と|から|まで|より|、|。|$)/u.test(after);
-      };
-
-      let surfacePosition = rawText.indexOf(term.word);
-      while (surfacePosition >= 0) {
-        const end = surfacePosition + term.word.length;
-        if (startsAtBoundary(rawText, surfacePosition) && endsAtBoundary(rawText, end)) return true;
-        surfacePosition = rawText.indexOf(term.word, surfacePosition + 1);
+        let surfacePosition = rawText.indexOf(term.word);
+        while (surfacePosition >= 0) {
+          const end = surfacePosition + term.word.length;
+          if (startsAtBoundary(rawText, surfacePosition) &&
+              endsAtBoundary(rawText, end)) {
+            position = Math.min(position, surfacePosition);
+            break;
+          }
+          surfacePosition = rawText.indexOf(term.word, surfacePosition + 1);
+        }
       }
 
-      let position = normalizedKana.indexOf(termKana);
-      while (position >= 0) {
-        const end = position + termKana.length;
-        if (startsAtBoundary(normalizedKana, position) && endsAtBoundary(normalizedKana, end)) return true;
-        position = normalizedKana.indexOf(termKana, position + 1);
-      }
-
-      return false;
+      if (position === Number.MAX_SAFE_INTEGER) return undefined;
+      return { term, position };
     })
-    .sort((a, b) => b.word.length - a.word.length);
+    .filter((item): item is { term: KnownVocabularyEntry; position: number } => Boolean(item))
+    .sort((a, b) => a.position - b.position);
 
-  const usedTerm = candidates[0];
-  if (!usedTerm) return undefined;
+  const corrections: VocabularyCorrection[] = [];
+  const seenUsedWords = new Set<string>();
 
-  const typedAsKana = tokens.find((token) =>
-    token === normalizeAnswer(toHiragana(usedTerm.kana)),
-  ) ?? usedTerm.kana;
+  for (const candidate of candidates) {
+    const usedTerm = candidate.term;
+    if (seenUsedWords.has(usedTerm.word)) continue;
+    seenUsedWords.add(usedTerm.word);
 
-  return {
-    kind: "meaning-mismatch",
-    typedFragment: typedAsKana,
-    word: expectedRole.word,
-    kana: expectedRole.kana,
-    meaning: expectedRole.meaning,
-    usedTerm: {
-      word: usedTerm.word,
-      kana: usedTerm.kana,
-      meaning: usedTerm.meaning,
-      level: usedTerm.level,
-      bab: usedTerm.bab,
-    },
-    explanation:
-      usedTerm.word + "（" + usedTerm.kana + "） berarti \"" + usedTerm.meaning +
-      "\", sedangkan soal meminta \"" + expectedRole.meaning + "\". Jadi, kata yang kamu pilih merupakan kosakata Jepang yang benar, tetapi maknanya tidak sesuai dengan informasi yang harus disampaikan. Gunakan " +
-      expectedRole.word + "（" + expectedRole.kana + "） untuk menyatakan \"" +
-      expectedRole.meaning + "\".",
-  };
+    const expectedTerm = expectedTermFor(usedTerm);
+    if (!expectedTerm) continue;
+
+    const termKana = normalizeAnswer(toHiragana(usedTerm.kana));
+    const typedAsKana = tokens.find((token) => token === termKana) ?? usedTerm.kana;
+    const cleanMeaning = (meaning: string) => meaning.replace(/\s*;\s*/g, " / ");
+    const role = expectedTerm.grammarRoles.includes("sentence-subject")
+      ? "topik kalimat"
+      : "identitas atau pekerjaan";
+
+    corrections.push({
+      kind: "meaning-mismatch",
+      typedFragment: typedAsKana,
+      word: expectedTerm.word,
+      kana: expectedTerm.kana,
+      meaning: cleanMeaning(expectedTerm.meaning),
+      usedTerm: {
+        word: usedTerm.word,
+        kana: usedTerm.kana,
+        meaning: cleanMeaning(usedTerm.meaning),
+        level: usedTerm.level,
+        bab: usedTerm.bab,
+      },
+      explanation:
+        usedTerm.word + "（" + usedTerm.kana + "） berarti \"" +
+        cleanMeaning(usedTerm.meaning) + "\". Pada kalimat ini, bagian tersebut berfungsi sebagai " +
+        role + ", tetapi arti yang diminta soal adalah \"" +
+        cleanMeaning(expectedTerm.meaning) + "\". Gunakan " +
+        expectedTerm.word + "（" + expectedTerm.kana + "） agar maknanya sesuai.",
+    });
+  }
+
+  return corrections;
 }
 
 const LEVEL_ORDER: Record<string, number> = {
@@ -446,17 +504,19 @@ function diagnoseAnswer(
     ? normalizeAnswer(exercise.answerKana)
     : normalizeAnswer(exercise.answer);
 
-  const meaningMismatch = findKnownWrongVocabulary(value, exercise, targetTerms, lexicon);
-  const vocabularyCorrection = meaningMismatch
+  const meaningMismatches = findKnownWrongVocabulary(value, exercise, targetTerms, lexicon);
+  const vocabularyCorrection = meaningMismatches.length > 0
     ? undefined
     : findLikelyVocabularyTypo(submittedKana, targetTerms);
 
-  if (meaningMismatch) {
-    diagnoses.push({
-      title: "Kata yang digunakan tidak sesuai dengan arti soal",
-      detail:
-        "Kata yang kamu tulis adalah kosakata Jepang yang benar, tetapi artinya berbeda dari kata yang diminta. Perhatikan perbandingan kosakata berikut.",
-      vocabularyCorrection: meaningMismatch,
+  if (meaningMismatches.length > 0) {
+    meaningMismatches.forEach((correction) => {
+      diagnoses.push({
+        title: "Kata yang digunakan tidak sesuai dengan arti soal",
+        detail:
+          "Kata yang kamu tulis adalah kosakata Jepang yang benar, tetapi maknanya tidak sesuai dengan bagian kalimat yang diminta.",
+        vocabularyCorrection: correction,
+      });
     });
   } else if (vocabularyCorrection) {
     diagnoses.push({
@@ -540,6 +600,25 @@ function diagnoseAnswer(
         );
       }
     }
+  }
+
+  if (exercise.grammarIndex === 0 && comparable.includes("の")) {
+    const noPattern = patterns.find((pattern) =>
+      pattern.level === currentLevel &&
+      pattern.bab === currentBab &&
+      pattern.id === "affiliation-no",
+    );
+
+    addDiagnosis(
+      "の membentuk hubungan yang tidak diminta oleh soal",
+      "Pada pola N1 は N2 です, kata setelah は langsung menjelaskan identitas atau pekerjaan N1. Frasa seperti 「あなたの社員」 berarti \"karyawan Anda\" karena の menghubungkan あなた dengan 社員. Soal ini meminta \"Saya adalah guru\", jadi gunakan 「私は教師です」 tanpa の di antara topik dan pekerjaan.",
+      noPattern ? {
+        level: noPattern.level,
+        bab: noPattern.bab,
+        pattern: noPattern.pattern,
+        meaning: noPattern.meaning,
+      } : undefined,
+    );
   }
 
   if (exercise.grammarIndex === 0) {
