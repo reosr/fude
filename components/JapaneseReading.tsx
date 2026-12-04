@@ -648,6 +648,25 @@ function getRomajiPartsForRubySpan(
     : null;
 }
 
+// Romanisasi satu potongan kana. Katakana digeser ke hiragana secara manual
+// dan ー diganti vokal sebelumnya, supaya コーヒー → "koohii", げーむ → "geemu",
+// serta huruf Latin (mis. "CD") tidak ikut diubah menjadi kana.
+function kanaToRomaji(source: string): string {
+  let hiragana = "";
+  for (const char of source) {
+    if (char === "ー" && hiragana) {
+      const vowel = toRomaji(hiragana.slice(-2)).slice(-1);
+      const long: Record<string, string> = { a: "あ", i: "い", u: "う", e: "え", o: "お" };
+      hiragana += long[vowel] ?? char;
+    } else if (/[ァ-ヶ]/.test(char)) {
+      hiragana += String.fromCharCode(char.charCodeAt(0) - 0x60);
+    } else {
+      hiragana += char;
+    }
+  }
+  return toRomaji(hiragana);
+}
+
 function isRomajiPunctuation(value: string): boolean {
   return /^[\s。、！？!?.,／/「」『』（）()「」・]+$/u.test(value);
 }
@@ -706,9 +725,6 @@ function romanizeJapaneseSource(source: RomajiSource): string | null {
     }
     tokens.push({
       surface,
-      // Jangan ubah ke hiragana di sini: toHiragana() mengubah オー menjadi おう
-      // (コーヒー → こうひい → "kouhii"). toRomaji() langsung pada katakana
-      // menghasilkan "koohii" sesuai gaya romaji di seluruh materi.
       kana: reading,
       start,
       end,
@@ -759,6 +775,14 @@ function romanizeJapaneseSource(source: RomajiSource): string | null {
         const deshitaEnd = start + next.index + next.segment.length;
         pushToken("でした", tokenStart, deshitaEnd);
         index += 1;
+        continue;
+      }
+
+      // "本はない" bisa terbaca sebagai satu kata "はない".
+      const particleNegative = /^(は|が|も)(ない|なかった)$/u.exec(surface);
+      if (particleNegative) {
+        pushToken(particleNegative[1], tokenStart, tokenStart + 1);
+        pushToken(particleNegative[2], tokenStart + 1, tokenEnd);
         continue;
       }
 
@@ -917,6 +941,19 @@ function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // っ di ujung potongan harus menyatu dengan suku kata berikutnya,
+    // kalau tidak konsonan gandanya hilang: い + っ + た → itta.
+    if (
+      adjacent &&
+      previous &&
+      !previous.punctuation &&
+      (/[っッ]$/u.test(previous.surface) || /^[っッ]/u.test(token.surface))
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
     // Awalan sopan お／ご melekat pada kata berikutnya: お名前 → onamae.
     if (
       adjacent &&
@@ -937,7 +974,10 @@ function romanizeJapaneseSource(source: RomajiSource): string | null {
       !ROMAJI_PARTICLES.has(token.surface) &&
       !ROMAJI_HONORIFICS.has(token.surface) &&
       !(token.surface === "なさい" && /(?:おやすみ|お休み)$/u.test(previous.surface)) &&
-      token.surface !== "し" &&
+      // し setelah satu kanji adalah okurigana (話し); setelah gabungan
+      // kanji biasanya bagian dari する (勉強して).
+      !(token.surface === "し" && previous.surface.length > 1) &&
+      !/^(じゃ|だ|だっ|だった|だろう|なら)/u.test(token.surface) &&
       !["です", "でした", "ます", "ました", "ません", "ましょう", "でしょう", "ください"].includes(token.surface)
     ) {
       mergeIntoPrevious(previous, token);
@@ -1006,6 +1046,7 @@ function romanizeJapaneseSource(source: RomajiSource): string | null {
     if (
       adjacent &&
       previous &&
+      !previousIsParticle &&
       (token.surface === "たい" ||
         token.surface === "た" ||
         token.surface === "ない" ||
@@ -1051,8 +1092,11 @@ function romanizeJapaneseSource(source: RomajiSource): string | null {
     if (
       adjacent &&
       previous &&
-      /ん$/u.test(previous.surface) &&
-      token.surface === "で"
+      ((token.surface === "で" &&
+        /ん$/u.test(previous.surface) &&
+        next?.surface !== "は") ||
+        // 読んだ: ん langsung setelah kanji adalah okurigana kata kerja.
+        (token.surface === "だ" && /[\u3400-\u9fff]ん$/u.test(previous.surface)))
     ) {
       mergeIntoPrevious(previous, token);
       continue;
@@ -1099,9 +1143,7 @@ function romanizeJapaneseSource(source: RomajiSource): string | null {
     } else if (token.surface === "を") {
       romanized = "o";
     } else {
-      // Expand katakana ー into its vowel before transliteration.
-      // WanaKana otherwise renders げーむ as ge-mu instead of geemu.
-      romanized = toRomaji(toHiragana(token.kana));
+      romanized = kanaToRomaji(token.kana);
     }
 
     if (romanized) output.push(romanized);
@@ -1209,8 +1251,12 @@ export default function JapaneseReading({
           return source;
         })();
   const segmentedRomaji = romanizeJapaneseSource(romajiSource);
+  const fallbackRomaji = kanaForRomaji ? kanaToRomaji(kanaForRomaji) : "";
+  // Jika masih ada kanji tanpa bacaan, hasilnya tidak layak ditampilkan;
+  // biarkan romaji eksplisit yang dipakai.
   const automaticRomaji =
-    segmentedRomaji ?? (kanaForRomaji ? toRomaji(toHiragana(kanaForRomaji)) : "");
+    segmentedRomaji ??
+    (/[\u3400-\u4dbf\u4e00-\u9fff々]/u.test(fallbackRomaji) ? "" : fallbackRomaji);
   // Di luar materi Irodori, hasil otomatis yang memakai ruby/bacaan sumber
   // menjadi sumber utama. Romaji eksplisit hanya menjadi fallback jika
   // pembentukan otomatis tidak menghasilkan teks; Irodori tetap memakai
