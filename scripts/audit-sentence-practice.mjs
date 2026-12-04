@@ -24,6 +24,7 @@ const FILES = {
   vocabularyLexicon: "data/sentence-generator/vocabulary-lexicon.json",
   component: "components/SentencePractice.tsx",
   generator: "lib/sentence-generator/n5-bab1.ts",
+  chapterGenerator: "lib/sentence-generator/chapter-examples.ts",
 };
 const LEVEL_RANK = { N5: 5, N4: 4, N3: 3, N2: 2, N1: 1 };
 const issues = [];
@@ -382,6 +383,201 @@ function auditGeneratedPool(generator, bab1) {
   return pools;
 }
 
+
+async function loadChapterExampleGenerator(generatorSource) {
+  const compiled = ts.transpileModule(generatorSource, {
+    compilerOptions: {
+      module: ts.ModuleKind.CommonJS,
+      target: ts.ScriptTarget.ES2022,
+      esModuleInterop: true,
+    },
+    reportDiagnostics: true,
+  });
+
+  const compileErrors = (compiled.diagnostics ?? []).filter(
+    (diagnostic) => diagnostic.category === ts.DiagnosticCategory.Error,
+  );
+  assert(
+    compileErrors.length === 0,
+    "CHAPTER_GENERATOR_TRANSPILE_FAILED",
+    FILES.chapterGenerator,
+    "Generator contoh bab tidak bisa ditranspilasi.",
+    compileErrors.map((diagnostic) =>
+      ts.flattenDiagnosticMessageText(diagnostic.messageText, "\\n"),
+    ),
+  );
+
+  const generatorPath = path.join(ROOT, FILES.chapterGenerator);
+  const generatorModule = new Module(generatorPath);
+  generatorModule.filename = generatorPath;
+  generatorModule.paths = Module._nodeModulePaths(path.dirname(generatorPath));
+  const originalRequire = generatorModule.require.bind(generatorModule);
+
+  generatorModule.require = (specifier) => {
+    if (specifier === "@/lib/japanese-text") {
+      return {
+        extractKanaFromRubyHtml(value) {
+          const kana = String(value ?? "")
+            .replace(
+              /<ruby\\b[^>]*>[\\s\\S]*?<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>[\\s\\S]*?<\\/ruby>/giu,
+              "$1",
+            )
+            .replace(/<[^>]+>/gu, "")
+            .replace(/&nbsp;/giu, " ")
+            .replace(/&amp;/giu, "&")
+            .replace(/&quot;/giu, '"')
+            .replace(/&#39;/giu, "'")
+            .replace(/&lt;/giu, "<")
+            .replace(/&gt;/giu, ">")
+            .replace(/\\s+/gu, " ")
+            .trim();
+          return /[\\u3040-\\u30ff]/u.test(kana) ? { kana, hasKanji: /[\\u3400-\\u9fff]/u.test(String(value)) } : null;
+        },
+      };
+    }
+    return originalRequire(specifier);
+  };
+
+  generatorModule._compile(compiled.outputText, generatorPath);
+  return generatorModule.exports;
+}
+
+function auditChapterExamplePools(generator, chapters, vocabularyEntries) {
+  assert(
+    typeof generator.buildChapterExampleExercisePool === "function",
+    "CHAPTER_GENERATOR_EXPORT_MISSING",
+    FILES.chapterGenerator,
+    "buildChapterExampleExercisePool tidak tersedia.",
+  );
+  if (typeof generator.buildChapterExampleExercisePool !== "function") return;
+
+  const ids = new Set();
+  let patternCount = 0;
+  let exerciseCount = 0;
+  let dialogueExerciseCount = 0;
+  let conjugationExerciseCount = 0;
+  const vocabularyByPair = new Map();
+
+  for (const chapter of chapters) {
+    const chapterVocabulary = chapter.vocab ?? [];
+    for (const item of chapterVocabulary) {
+      const key = String(item.kanji ?? "") + "|" + String(item.kana ?? "");
+      if (!vocabularyByPair.has(key)) {
+        vocabularyByPair.set(key, {
+          word: item.kanji,
+          kana: item.kana,
+          level: chapter.level,
+          bab: chapter.bab,
+        });
+      }
+    }
+
+    for (const [grammarIndex, grammar] of chapter.grammar.entries()) {
+      patternCount += 1;
+      const location = chapter.level + " Bab " + chapter.bab + " / pola " + (grammarIndex + 1);
+      const pool = generator.buildChapterExampleExercisePool(
+        grammarIndex,
+        grammar,
+        chapter.level,
+        chapter.bab,
+      );
+
+      assert(
+        pool.length > 0,
+        "EMPTY_CHAPTER_EXERCISE_POOL",
+        location,
+        "Pola grammar tidak menghasilkan latihan dari contoh yang tersedia.",
+        { pattern: grammar.pattern, examples: grammar.examples?.length ?? 0 },
+      );
+
+      for (const exercise of pool) {
+        exerciseCount += 1;
+        if (exercise.id.includes("-t")) dialogueExerciseCount += 1;
+        if (/^Ubah /u.test(exercise.prompt)) conjugationExerciseCount += 1;
+
+        assert(
+          !ids.has(exercise.id),
+          "DUPLICATE_CHAPTER_EXERCISE_ID",
+          exercise.id,
+          "ID latihan antar pola/bab harus unik.",
+        );
+        ids.add(exercise.id);
+
+        assert(
+          Boolean(exercise.prompt && exercise.answer && exercise.answerKana),
+          "CHAPTER_EXERCISE_INCOMPLETE",
+          exercise.id,
+          "Prompt, jawaban Jepang, dan kana harus tersedia.",
+        );
+        assert(
+          contains(exercise.acceptedAnswers, exercise.answer),
+          "CHAPTER_CANONICAL_ANSWER_NOT_ACCEPTED",
+          exercise.id,
+          "Jawaban Jepang utama tidak tercantum dalam acceptedAnswers.",
+        );
+        assert(
+          contains(exercise.acceptedKanaAnswers, exercise.answerKana),
+          "CHAPTER_CANONICAL_KANA_NOT_ACCEPTED",
+          exercise.id,
+          "Jawaban kana utama tidak tercantum dalam acceptedKanaAnswers.",
+        );
+        assert(
+          !/^[AB]\\s*[:：]/iu.test(exercise.prompt),
+          "DIALOGUE_PROMPT_LABEL_NOT_REMOVED",
+          exercise.id,
+          "Label A/B seharusnya tidak ikut menjadi bagian prompt.",
+        );
+        assert(
+          !/^[AB]\\s*[:：]/iu.test(exercise.answer),
+          "DIALOGUE_ANSWER_LABEL_NOT_REMOVED",
+          exercise.id,
+          "Label A/B seharusnya tidak ikut menjadi bagian jawaban.",
+        );
+      }
+    }
+  }
+
+  const lexiconPairs = new Map(
+    vocabularyEntries.map((entry) => [entry.word + "|" + entry.kana, entry]),
+  );
+  for (const [key, source] of vocabularyByPair) {
+    const entry = lexiconPairs.get(key);
+    assert(
+      Boolean(entry),
+      "CUMULATIVE_VOCABULARY_MISSING",
+      source.word + "（" + source.kana + "）",
+      "Kosakata dari materi bab belum masuk ke vocabulary lexicon.",
+    );
+    if (entry) {
+      assert(
+        entry.level === source.level && entry.bab === source.bab,
+        "CUMULATIVE_VOCABULARY_INTRODUCTION_MISMATCH",
+        source.word + "（" + source.kana + "）",
+        "Bab pengenalan di lexicon tidak sesuai dengan kemunculan pertama dalam materi.",
+        {
+          source: source.level + " Bab " + source.bab,
+          lexicon: entry.level + " Bab " + entry.bab,
+        },
+      );
+    }
+  }
+  for (const [key, entry] of lexiconPairs) {
+    assert(
+      vocabularyByPair.has(key),
+      "CUMULATIVE_VOCABULARY_ORPHAN",
+      entry.word + "（" + entry.kana + "）",
+      "Entri lexicon tidak ditemukan di daftar kosakata materi.",
+    );
+  }
+
+  metrics.chapterExamplePatternsTested = patternCount;
+  metrics.chapterExampleExercises = exerciseCount;
+  metrics.dialogueTurnExercises = dialogueExerciseCount;
+  metrics.conjugationExercises = conjugationExerciseCount;
+  metrics.uniqueCurriculumVocabulary = vocabularyByPair.size;
+  metrics.cumulativeVocabularyLexiconEntries = lexiconPairs.size;
+}
+
 async function main() {
   const chapters = await loadCurriculum();
   const catalog = await readJson(FILES.catalog);
@@ -389,6 +585,7 @@ async function main() {
   const vocabularyLexicon = await readJson(FILES.vocabularyLexicon);
   const componentSource = await readText(FILES.component);
   const generatorSource = await readText(FILES.generator);
+  const chapterGeneratorSource = await readText(FILES.chapterGenerator);
 
   const chapterMap = new Map();
   for (const chapter of chapters) {
@@ -602,6 +799,9 @@ async function main() {
     }
   }
 
+  const chapterGenerator = await loadChapterExampleGenerator(chapterGeneratorSource);
+  auditChapterExamplePools(chapterGenerator, chapters, vocabularyEntries);
+
   const checkerStart = componentSource.indexOf("function checkAnswer");
   const checkerEnd = componentSource.indexOf("function levenshteinDistance", checkerStart);
   const checkerSource = checkerStart >= 0 && checkerEnd > checkerStart
@@ -704,7 +904,10 @@ async function main() {
   console.log("Pola pendeteksi grammar: " + metrics.recognitionPatterns);
   console.log("Kemunculan kosakata dalam materi: " + metrics.vocabularyOccurrences);
   console.log("Entri lexicon kosakata: " + metrics.vocabularyLexiconEntries);
-  console.log("Generator yang diuji langsung: N5 Bab 1 (6 kelompok latihan)");
+  console.log("Generator Bab 1: 6 kelompok latihan");
+  console.log("Generator contoh bab: " + metrics.chapterExamplePatternsTested + " pola / " + metrics.chapterExampleExercises + " latihan");
+  console.log("Giliran dialog: " + metrics.dialogueTurnExercises + " | latihan konjugasi: " + metrics.conjugationExercises);
+  console.log("Kosakata kumulatif: " + metrics.uniqueCurriculumVocabulary + " pasangan kata-bacaan");
   console.log("Kandidat benturan marker grammar: " + metrics.potentialGrammarMarkerCollisions + " contoh / " + metrics.uniqueCollisionGroups + " kelompok");
   console.log("ERROR: " + errors.length + " | WARNING: " + warnings.length);
 
