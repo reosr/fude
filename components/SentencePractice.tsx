@@ -577,6 +577,15 @@ function hasGrammarMarker(value: string, kanaValue: string, marker: string): boo
     return false;
   }
 
+  // Bentuk れる／られる juga dipakai untuk potensial dan pasif di bab lebih awal.
+  // Untuk mendeteksi sonkeigo Bab 49, subjeknya harus orang yang dihormati.
+  if (["られます", "られました", "れます", "れました"].includes(marker)) {
+    const honorificSubject =
+      /^(?:先生|社長|部長|お客様|課長|教授|校長)(?:は|が)/u.test(value) ||
+      /^(?:せんせい|しゃちょう|ぶちょう|おきゃくさま|かちょう|きょうじゅ|こうちょう)(?:は|が)/u.test(kanaValue);
+    if (!honorificSubject) return false;
+  }
+
   // 「さんです」 mengandung urutan bunyi んです, tetapi bukan pola penjelasan N4.
   if (marker === "んです" && (value.includes("さんです") || kanaValue.includes("さんです"))) {
     return false;
