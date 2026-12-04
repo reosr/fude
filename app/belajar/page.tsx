@@ -1066,6 +1066,7 @@ const findWordAt = (index: number): string | null => {
                     key={`${babData.level}-${babData.chapterNumber ?? babData.bab}-${i}`}
                     grammarIndex={i}
                     grammar={g}
+                    chapterGrammar={babData.grammar ?? []}
                     vocabulary={babData.vocab ?? []}
                     level={babData.level}
                     bab={babData.chapterNumber ?? babData.bab}
