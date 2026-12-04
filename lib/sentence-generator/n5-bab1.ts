@@ -25,6 +25,8 @@ interface GrammarRecognitionPattern {
   markers: string[];
   pattern: string;
   meaning: string;
+  register: string;
+  registerNote: string;
 }
 
 const grammarPatternLexicon = grammarPatternLexiconData as {
