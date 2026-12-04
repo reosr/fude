@@ -1545,14 +1545,16 @@ async function main() {
 
   let romajiCasesPassed = 0;
   for (const testCase of romajiRegressionCases) {
+    let rubySearchFrom = 0;
     const rubySpans = testCase.ruby.map(([surface, reading]) => {
-      const start = testCase.surface.indexOf(surface);
+      const start = testCase.surface.indexOf(surface, rubySearchFrom);
       assert(
         start >= 0,
         "ROMAJI_TEST_RUBY_SURFACE_MISSING",
         testCase.id,
-        "Teks dasar untuk bacaan ruby tidak ditemukan: " + surface,
+        "Teks dasar untuk bacaan ruby tidak ditemukan setelah posisi sebelumnya: " + surface,
       );
+      if (start >= 0) rubySearchFrom = start + surface.length;
       return { start, end: start + surface.length, reading };
     });
     const actual = romajiEngine.romanizeJapaneseSource({
