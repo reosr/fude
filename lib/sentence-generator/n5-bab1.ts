@@ -135,7 +135,7 @@ export function buildN5Bab1ExercisePool(
           makeExercise(
             grammarIndex,
             "n5-b1-g3-" + subject.word + "-" + identity.word,
-            "Apakah " + subject.indonesian.toLocaleLowerCase("id-ID") + " " + identity.indonesian + "?",
+            "Apakah " + (subject.word === "私" ? "saya" : subject.word === "あの人" ? "orang itu" : subject.indonesian) + " " + identity.indonesian + "?",
             subject.word + "は" + identity.word + "ですか。",
             subject.kana + "は" + identity.kana + "ですか。",
           ),
