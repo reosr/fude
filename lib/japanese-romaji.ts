@@ -90,6 +90,10 @@ function getRomajiPartsForRubySpan(
   const fixedParts = ROMAJI_FIXED_RUBY_PHRASES[surface];
   if (fixedParts) return fixedParts;
 
+  // A ruby span without explicit spaces normally represents one lexical
+  // word. Do not split compounds such as 誕生日 into artificial fragments.
+  if (!/\\s/u.test(surface)) return null;
+
   const surfaceParts = Array.from(segmenter.segment(surface))
     .filter((part) => /\S/u.test(part.segment))
     .map((part) => part.segment);
@@ -167,6 +171,111 @@ function getRomajiReadingForRange(
   }
 
   return reading;
+}
+
+type ProcessedRomajiRubySpan = RomajiRubySpan & { atomic: boolean };
+
+// UniDic/Intl.Segmenter can split some established Fude vocabulary across
+// adjacent word segments even though the full reading is one lexical unit.
+const ROMAJI_FORCED_COMPOUND_SURFACES = [
+  "何階",
+  "何曜日",
+  "十歳",
+  "誕生日",
+  "一回",
+  "会社員",
+  "旅行会社",
+  "普通形",
+  "開きます",
+  "市場",
+  "非常口",
+  "降ります",
+  "富士山",
+  "ブラジル人",
+  "インドネシア人",
+  "アメリカ人",
+];
+
+function groupRubySpansByLexicalWord(
+  source: RomajiSource,
+  segmenter: JapaneseIntlSegmenter
+): ProcessedRomajiRubySpan[] {
+  const originalSpans = source.rubySpans
+    .filter(
+      (span) =>
+        span.start >= 0 &&
+        span.end <= source.surface.length &&
+        span.end > span.start
+    )
+    .sort((a, b) => a.start - b.start);
+
+  const ranges = Array.from(segmenter.segment(source.surface))
+    .filter((part) => /\\S/u.test(part.segment))
+    .map((part) => ({
+      start: part.index,
+      end: part.index + part.segment.length,
+    }));
+
+  for (const compound of ROMAJI_FORCED_COMPOUND_SURFACES) {
+    let searchFrom = 0;
+    while (searchFrom < source.surface.length) {
+      const start = source.surface.indexOf(compound, searchFrom);
+      if (start < 0) break;
+      ranges.push({ start, end: start + compound.length });
+      searchFrom = start + compound.length;
+    }
+  }
+
+  // Prefer a longer Fude lexical compound over smaller Segmenter fragments
+  // beginning at the same position.
+  ranges.sort((a, b) => a.start - b.start || b.end - a.end);
+
+  const consumed = new Set<number>();
+  const grouped: ProcessedRomajiRubySpan[] = [];
+
+  for (const range of ranges) {
+    const overlaps = originalSpans
+      .map((span, index) => ({ span, index }))
+      .filter(
+        ({ span }) =>
+          span.start < range.end && span.end > range.start
+      );
+
+    if (
+      overlaps.length === 0 ||
+      overlaps.some(
+        ({ span, index }) =>
+          consumed.has(index) ||
+          span.start < range.start ||
+          span.end > range.end
+      )
+    ) {
+      continue;
+    }
+
+    const reading = getRomajiReadingForRange(
+      source,
+      range.start,
+      range.end
+    );
+    if (reading === null) continue;
+
+    overlaps.forEach(({ index }) => consumed.add(index));
+    grouped.push({
+      start: range.start,
+      end: range.end,
+      reading,
+      atomic: true,
+    });
+  }
+
+  for (const [index, span] of originalSpans.entries()) {
+    if (!consumed.has(index)) {
+      grouped.push({ ...span, atomic: false });
+    }
+  }
+
+  return grouped.sort((a, b) => a.start - b.start || b.end - a.end);
 }
 
 export function romanizeJapaneseSource(source: RomajiSource): string | null {
@@ -329,9 +438,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
   };
 
   try {
-    const spans = source.rubySpans
-      .filter((span) => span.start >= 0 && span.end <= source.surface.length && span.end > span.start)
-      .sort((a, b) => a.start - b.start);
+    const spans = groupRubySpansByLexicalWord(source, segmenter);
     let cursor = 0;
 
     for (const span of spans) {
@@ -342,11 +449,13 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       if (!pushGap(cursor, span.start)) return null;
 
       const spanSurface = source.surface.slice(span.start, span.end);
-      const phraseParts = getRomajiPartsForRubySpan(
-        spanSurface,
-        span.reading,
-        segmenter
-      );
+      const phraseParts = span.atomic
+        ? null
+        : getRomajiPartsForRubySpan(
+            spanSurface,
+            span.reading,
+            segmenter
+          );
 
       if (phraseParts && phraseParts.length > 1) {
         let partStart = span.start;
@@ -414,6 +523,21 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       previous &&
       !previous.punctuation &&
       (/[っッ]$/u.test(previous.surface) || /^[っッ]/u.test(token.surface))
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
+    // Suffix kebangsaan 人 menempel pada nama negara yang ditulis katakana:
+    // ブラジル + 人 → burajirujin, bukan "burajiru jin".
+    if (
+      adjacent &&
+      previous &&
+      token.fromRuby &&
+      token.surface === "人" &&
+      /^[ァ-ヶー]+$/u.test(previous.surface) &&
+      /^(じん|にん)$/u.test(token.kana)
     ) {
       mergeIntoPrevious(previous, token);
       previous.fromRuby = false;
