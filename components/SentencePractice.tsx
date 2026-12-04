@@ -855,7 +855,7 @@ function getCumulativeVocabularyWords(
     examples
       .map((value) =>
         value
-          .replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/gi, "")
+          .replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "")
           .replace(/<[^>]+>/g, ""),
       )
       .join(" "),
@@ -865,7 +865,7 @@ function getCumulativeVocabularyWords(
       .map((value) =>
         value
           .replace(
-            /<ruby\\b[^>]*>[\\s\\S]*?<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>[\\s\\S]*?<\\/ruby>/gi,
+            /<ruby\b[^>]*>[\s\S]*?<rt\b[^>]*>([\s\S]*?)<\/rt>[\s\S]*?<\/ruby>/gi,
             "$1",
           )
           .replace(/<[^>]+>/g, ""),
