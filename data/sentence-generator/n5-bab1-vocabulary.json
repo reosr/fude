@@ -659,19 +659,43 @@
       "id": "n5-b1-g6-self-20",
       "prompt": "Saya berusia 20 tahun.",
       "answer": "私は二十歳です。",
-      "answerKana": "わたしははたちです。"
+      "answerKana": "わたしははたちです。",
+      "acceptedAnswers": [
+        "私は二十歳です。",
+        "私は二十才です。"
+      ],
+      "acceptedKanaAnswers": [
+        "わたしははたちです。",
+        "わたしはにじゅっさいです。"
+      ]
     },
     {
       "id": "n5-b1-g6-younger-sister-10",
       "prompt": "Adik perempuan saya berusia 10 tahun.",
       "answer": "妹は十歳です。",
-      "answerKana": "いもうとはじゅっさいです。"
+      "answerKana": "いもうとはじゅっさいです。",
+      "acceptedAnswers": [
+        "妹は十歳です。",
+        "妹は十才です。"
+      ],
+      "acceptedKanaAnswers": [
+        "いもうとはじゅっさいです。",
+        "いもうとはじっさいです。"
+      ]
     },
     {
       "id": "n5-b1-g6-miller-20",
       "prompt": "Miller berusia 20 tahun.",
       "answer": "ミラーさんは二十歳です。",
-      "answerKana": "みらーさんははたちです。"
+      "answerKana": "みらーさんははたちです。",
+      "acceptedAnswers": [
+        "ミラーさんは二十歳です。",
+        "ミラーさんは二十才です。"
+      ],
+      "acceptedKanaAnswers": [
+        "みらーさんははたちです。",
+        "みらーさんはにじゅっさいです。"
+      ]
     },
     {
       "id": "n5-b1-g6-brother-question",
