@@ -871,6 +871,49 @@ async function main() {
     FILES.generator,
     "Klasifikasi pertanyaan/pernyataan gagal pada contoh uji dasar.",
   );
+
+  const passportAnswer = "パスポートを忘れないでください。";
+  const normalizedPassport = sentenceGenerator.normalizeKanaForExercise(
+    passportAnswer,
+    passportAnswer,
+  );
+  for (const answer of [
+    "pasupouto wo wasurenaide kudasai",
+    "pasupouto o wasurenaide kudasai",
+    "pasupōto o wasurenaide kudasai",
+  ]) {
+    assert(
+      sentenceGenerator.normalizeKanaForExercise(answer, passportAnswer) === normalizedPassport,
+      "ROMAJI_LONG_VOWEL_OR_PARTICLE_VARIANT_REJECTED",
+      answer,
+      "Variasi Romaji ou/ō dan partikel を yang ditulis o/wo harus cocok dengan jawaban kanji.",
+      { normalizedAnswer: normalizedPassport },
+    );
+  }
+
+  const learnedRequestMarkers = ["てください", "ないでください"].map(normalize);
+  assert(
+    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("パスポートを忘れないでください"),
+      normalize("ください"),
+      learnedRequestMarkers,
+    ) &&
+      sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+        normalize("こちらでお待ちください"),
+        normalize("ください"),
+        learnedRequestMarkers,
+      ),
+    "LEARNED_GRAMMAR_MARKER_OVERLAP_REGRESSION",
+    FILES.generator,
+    "ください yang hanya menjadi bagian dari ないでください harus dianggap sudah dipelajari, tetapi ください mandiri pada お待ちください tetap dapat dikenali.",
+  );
+  assert(
+    componentSource.includes("isUncoveredFutureGrammarMarker") &&
+      componentSource.includes("hasUncoveredGrammarMarkerOccurrence"),
+    "LEARNED_GRAMMAR_MARKER_OVERLAP_GUARD_MISSING",
+    FILES.component,
+    "Pendeteksi grammar harus mengabaikan marker pendek yang seluruh kemunculannya sudah tercakup pola lama.",
+  );
   assert(
     componentSource.includes("isLearnedN5Bab1PoliteNegative") &&
       componentSource.includes("if (isLearnedN5Bab1PoliteNegative) return undefined"),
