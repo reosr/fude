@@ -37,9 +37,16 @@ const ROMAJI_PARTICLES = new Set([
 ]);
 
 const ROMAJI_OKURIGANA_K_VERB_ROOTS = new Set([
-  "書", "働", "行", "聞", "動", "開",
+  "書", "働", "行", "聞", "動", "開", "分",
 ]);
-const ROMAJI_OKURIGANA_G_VERB_ROOTS = new Set(["急"]);
+const ROMAJI_OKURIGANA_G_VERB_ROOT_READINGS: Record<string, Set<string>> = {
+  "急": new Set(["いそ"]),
+  "泳": new Set(["およ"]),
+};
+const ROMAJI_OKURIGANA_KA_ADJECTIVE_ROOT_READINGS: Record<string, Set<string>> = {
+  "静": new Set(["しず"]),
+};
+const ROMAJI_INDEFINITE_KA_NOUNS = new Set(["何", "誰"]);
 
 const ROMAJI_HONORIFICS = new Set(["さん", "ちゃん", "くん", "さま"]);
 
@@ -340,6 +347,20 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
 
+      // 静か adalah satu kata sifat-na: jangan pisahkan 静 + か menjadi
+      // "shizu ka". Khusus 静かな, pecah かな menjadi か + な agar
+      // hasilnya "shizuka na", bukan "shizukana".
+      const previousRubySpan = source.rubySpans.find(
+        (span) => span.end === tokenStart &&
+          source.surface.slice(span.start, span.end) === "静" &&
+          toHiragana(span.reading) === "しず"
+      );
+      if (surface === "かな" && previousRubySpan) {
+        pushToken("か", tokenStart, tokenStart + 1);
+        pushToken("な", tokenStart + 1, tokenEnd);
+        continue;
+      }
+
       // Ungkapan sopan ini merupakan dua kata, meskipun Segmenter
       // kadang mengembalikannya sebagai satu rangkaian.
       if (surface === "おやすみなさい") {
@@ -601,8 +622,17 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       adjacent &&
       previous?.fromRuby &&
       token.surface === "か" &&
-      ROMAJI_OKURIGANA_K_VERB_ROOTS.has(previous.surface) &&
-      ["ない", "なく"].includes(next?.surface ?? "")
+      (
+        (
+          ROMAJI_OKURIGANA_K_VERB_ROOTS.has(previous.surface) &&
+          (
+            ["ない", "なく", "なか", "り", "ら", "れ", "っ"].includes(next?.surface ?? "") ||
+            (previous.surface === "分" && next?.surface === "る")
+          )
+        ) ||
+        ROMAJI_INDEFINITE_KA_NOUNS.has(previous.surface) ||
+        ROMAJI_OKURIGANA_KA_ADJECTIVE_ROOT_READINGS[previous.surface]?.has(toHiragana(previous.kana))
+      )
     ) {
       mergeIntoPrevious(previous, token);
       previous.fromRuby = false;
@@ -612,14 +642,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       adjacent &&
       previous?.fromRuby &&
       token.surface === "が" &&
-      ROMAJI_OKURIGANA_G_VERB_ROOTS.has(previous.surface) &&
-      (
-        ["ない", "なく"].includes(next?.surface ?? "") ||
-        (next?.surface === "な" &&
-          tokens[index + 2]?.surface === "け" &&
-          tokens[index + 3]?.surface === "れ" &&
-          tokens[index + 4]?.surface === "ば")
-      )
+      ROMAJI_OKURIGANA_G_VERB_ROOT_READINGS[previous.surface]?.has(toHiragana(previous.kana))
     ) {
       mergeIntoPrevious(previous, token);
       previous.fromRuby = false;
