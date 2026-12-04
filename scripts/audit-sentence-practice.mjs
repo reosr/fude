@@ -1671,6 +1671,74 @@ async function main() {
       expected: "ugokanai.",
     },
     {
+      id: "MINNA_WAKARIMASEN_POLITE_NEGATIVE",
+      surface: "この漢字が分かりません。",
+      ruby: [
+        ["漢字", "かんじ"],
+        ["分", "わ"],
+      ],
+      expected: "kono kanji ga wakarimasen.",
+    },
+    {
+      id: "MINNA_WAKARIMASU_POLITE",
+      surface: "日本語が少し分かります。",
+      ruby: [
+        ["日本語", "にほんご"],
+        ["少", "すこ"],
+        ["分", "わ"],
+      ],
+      expected: "nihongo ga sukoshi wakarimasu.",
+    },
+    {
+      id: "MINNA_SHIZUKA_NA_ADJECTIVE",
+      surface: "静かな町です。",
+      ruby: [
+        ["静", "しず"],
+        ["町", "まち"],
+      ],
+      expected: "shizuka na machi desu.",
+    },
+    {
+      id: "MINNA_SHIZUKA_DESU",
+      surface: "町は静かです。",
+      ruby: [
+        ["町", "まち"],
+        ["静", "しず"],
+      ],
+      expected: "machi wa shizuka desu.",
+    },
+    {
+      id: "MINNA_OYOGANAI_NEGATIVE",
+      surface: "泳がない。",
+      ruby: [["泳", "およ"]],
+      expected: "oyoganai.",
+    },
+    {
+      id: "MINNA_MAGARU_VERB",
+      surface: "ここを右に曲がると、駅があります。",
+      ruby: [
+        ["右", "みぎ"],
+        ["曲", "ま"],
+        ["駅", "えき"],
+      ],
+      expected: "koko o migi ni magaru to, eki ga arimasu.",
+    },
+    {
+      id: "MINNA_NANIKA_INDEFINITE",
+      surface: "何か食べます。",
+      ruby: [["何", "なに"]],
+      expected: "nanika tabemasu.",
+    },
+    {
+      id: "MINNA_DAREKA_INDEFINITE",
+      surface: "誰かが来ます。",
+      ruby: [
+        ["誰", "だれ"],
+        ["来", "き"],
+      ],
+      expected: "dareka ga kimasu.",
+    },
+    {
       id: "MINNA_WAKARANAKUTE_NEGATIVE_CONNECTIVE",
       surface: "道が分からなくて。",
       ruby: [
