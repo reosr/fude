@@ -9,12 +9,15 @@ import {
   getN5Bab1VocabularyGroups,
   getN5Bab1VocabularyTermsForExercise,
   getSentenceGeneratorLexicon,
+  getSentenceGeneratorGrammarPatterns,
   type SentenceGeneratorVocabEntry,
   type SentenceExercise,
 } from "@/lib/sentence-generator/n5-bab1";
 
 interface SentencePracticeProps {
   grammarIndex: number;
+  level?: string;
+  bab?: number;
   grammar: {
     pattern?: string;
     formula?: string;
@@ -40,10 +43,18 @@ interface VocabularyCorrection {
   explanation: string;
 }
 
+interface PatternLearningHint {
+  level: string;
+  bab: number;
+  pattern: string;
+  meaning: string;
+}
+
 interface Diagnosis {
   title: string;
   detail: string;
   vocabularyCorrection?: VocabularyCorrection;
+  patternLearningHint?: PatternLearningHint;
 }
 
 interface AnswerFeedback {
@@ -326,11 +337,50 @@ function findKnownWrongVocabulary(
   };
 }
 
+function findFutureGrammarPattern(
+  value: string,
+  patterns: ReturnType<typeof getSentenceGeneratorGrammarPatterns>,
+  currentLevel: string,
+  currentBab: number,
+): PatternLearningHint | undefined {
+  const raw = normalizeAnswer(value);
+  const kana = normalizeAnswer(toHiragana(toKana(value)));
+  const candidates = patterns
+    .filter((pattern) => pattern.level === currentLevel && pattern.bab > currentBab)
+    .flatMap((pattern) =>
+      pattern.markers
+        .filter((marker) => {
+          const markerRaw = normalizeAnswer(marker);
+          const markerKana = normalizeAnswer(toHiragana(toKana(marker)));
+          return markerRaw.length >= 2 &&
+            (raw.includes(markerRaw) || kana.includes(markerKana));
+        })
+        .map((marker) => ({ pattern, marker })),
+    )
+    .sort((a, b) =>
+      b.marker.length - a.marker.length ||
+      a.pattern.bab - b.pattern.bab,
+    );
+
+  const match = candidates[0]?.pattern;
+  if (!match) return undefined;
+
+  return {
+    level: match.level,
+    bab: match.bab,
+    pattern: match.pattern,
+    meaning: match.meaning,
+  };
+}
+
 function diagnoseAnswer(
   value: string,
   exercise: SentenceExercise,
   targetTerms: ReturnType<typeof getN5Bab1VocabularyTermsForExercise>,
   lexicon: KnownVocabularyEntry[],
+  patterns: ReturnType<typeof getSentenceGeneratorGrammarPatterns>,
+  currentLevel: string,
+  currentBab: number,
 ): Diagnosis[] {
   const diagnoses: Diagnosis[] = [];
   const submitted = normalizeAnswer(value);
@@ -363,11 +413,32 @@ function diagnoseAnswer(
     });
   }
 
-  const addDiagnosis = (title: string, detail: string) => {
+  const addDiagnosis = (
+    title: string,
+    detail: string,
+    patternLearningHint?: PatternLearningHint,
+  ) => {
     if (!diagnoses.some((item) => item.title === title)) {
-      diagnoses.push({ title, detail });
+      diagnoses.push({ title, detail, patternLearningHint });
     }
   };
+
+  const futurePattern = findFutureGrammarPattern(
+    value,
+    patterns,
+    currentLevel,
+    currentBab,
+  );
+  if (futurePattern) {
+    diagnoses.push({
+      title: "Pola ini baru dipelajari di bab berikutnya",
+      detail:
+        "Bentuk yang kamu gunakan berkaitan dengan pola "" + futurePattern.pattern +
+        "". Materi ini diperkenalkan di " + futurePattern.level + " Bab " +
+        futurePattern.bab + ", jadi wajar kalau belum dipelajari pada bab yang sedang kamu kerjakan.",
+      patternLearningHint: futurePattern,
+    });
+  }
 
   const topicParticle = exercise.grammarIndex === 4 ? "も" : "は";
   const expectedTopicIndex = expectedComparable.indexOf(topicParticle);
@@ -382,6 +453,11 @@ function diagnoseAnswer(
           addDiagnosis(
             "Partikel は digunakan, padahal yang diminta adalah も",
             "は menandai topik biasa, sedangkan も menambahkan arti 'juga'. Karena kalimat Indonesia memakai kata 'juga', も harus menggantikan は pada posisi topik.",
+          );
+        } else if (exercise.grammarIndex !== 4 && typedParticle === "の") {
+          addDiagnosis(
+            "の digunakan sebagai pengganti は",
+            "の menghubungkan dua kata benda, misalnya untuk menunjukkan kepemilikan atau hubungan/afiliasi. Namun, soal ini sedang menyatakan identitas Wat. Karena Wat adalah topik yang dibicarakan, gunakan は setelah ワットさん. の tidak dapat menggantikan penanda topik pada posisi ini.",
           );
         } else if (exercise.grammarIndex !== 4 && typedParticle !== "は") {
           addDiagnosis(
@@ -401,7 +477,30 @@ function diagnoseAnswer(
   }
 
   if (exercise.grammarIndex === 0) {
-    if (comparable.endsWith("ですか")) {
+    const negativeEnding = comparable.endsWith("じゃありません") ||
+      comparable.endsWith("ではありません");
+
+    if (negativeEnding) {
+      const negativePattern = patterns.find((pattern) =>
+        pattern.level === currentLevel &&
+        pattern.bab === currentBab &&
+        pattern.markers.some((marker) =>
+          marker === "じゃありません" || marker === "ではありません",
+        ),
+      );
+
+      addDiagnosis(
+        "Bentuk negatif digunakan, padahal soal meminta pernyataan positif",
+        "じゃありません／ではありません berarti 'bukan'. Akhiran ini bukan berarti です hilang; kamu sudah menggunakan pola penyangkalan, sehingga makna kalimat berubah menjadi kebalikan dari soal. Soal meminta 'Wat adalah dokter', jadi gunakan bentuk afirmatif です. Pola penyangkalan ini dipelajari di " +
+          (negativePattern ? negativePattern.level + " Bab " + negativePattern.bab : currentLevel + " Bab " + currentBab) + ".",
+        negativePattern ? {
+          level: negativePattern.level,
+          bab: negativePattern.bab,
+          pattern: negativePattern.pattern,
+          meaning: negativePattern.meaning,
+        } : undefined,
+      );
+    } else if (comparable.endsWith("ですか")) {
       addDiagnosis(
         "Kamu menulis bentuk pertanyaan, padahal soal meminta pernyataan",
         "Akhiran ですか mengubah kalimat menjadi pertanyaan 'Apakah ...?'. Soal ini meminta pernyataan identitas, jadi gunakan です saja. Dalam Romaji, ubah 'desuka' menjadi 'desu' dengan menghilangkan 'ka'.",
@@ -409,7 +508,7 @@ function diagnoseAnswer(
     } else if (!comparable.endsWith("です")) {
       addDiagnosis(
         "Akhiran kalimat sopan belum lengkap",
-        "Pola pernyataan identitas memerlukan です setelah kata benda yang menjelaskan identitas atau status. Pastikan kalimat diakhiri です, bukan bentuk tanya atau bentuk lain.",
+        "Pola pernyataan identitas memerlukan です setelah kata benda yang menjelaskan identitas atau status. Pastikan kalimat diakhiri です, bukan bentuk tanya atau bentuk negatif.",
       );
     }
   }
@@ -477,6 +576,8 @@ export default function SentencePractice({
   grammarIndex,
   grammar,
   vocabulary,
+  level = "N5",
+  bab = 1,
 }: SentencePracticeProps) {
   const pool = useMemo(
     () => buildN5Bab1ExercisePool(grammarIndex, vocabulary),
@@ -541,6 +642,9 @@ export default function SentencePractice({
         currentExercise,
         getN5Bab1VocabularyTermsForExercise(currentExercise),
         getSentenceGeneratorLexicon(),
+        getSentenceGeneratorGrammarPatterns(),
+        level,
+        bab,
       ),
     });
     setAnswer("");
@@ -662,6 +766,22 @@ export default function SentencePractice({
                   <p className="mt-1 text-sm leading-6 text-[#C7C1B7]">
                     {diagnosis.detail}
                   </p>
+                  {diagnosis.patternLearningHint && (
+                    <div className="mt-3 rounded-md border border-sky-500/20 bg-sky-500/5 p-3">
+                      <p className="mb-1 text-[10px] font-semibold uppercase tracking-wide text-sky-300">
+                        Letak materi grammar
+                      </p>
+                      <p className="text-sm font-semibold text-[#EAE6DD]">
+                        {diagnosis.patternLearningHint.level} Bab {diagnosis.patternLearningHint.bab}
+                      </p>
+                      <p className="mt-1 text-xs font-semibold text-[#C7C1B7]">
+                        {diagnosis.patternLearningHint.pattern}
+                      </p>
+                      <p className="mt-1 text-xs leading-5 text-[#A3A099]">
+                        {diagnosis.patternLearningHint.meaning}
+                      </p>
+                    </div>
+                  )}
                   {diagnosis.vocabularyCorrection && (
                     <div className="mt-3 space-y-3 rounded-md border border-[#B8860B]/20 bg-[#121110]/70 p-3">
                       {diagnosis.vocabularyCorrection.usedTerm && (
@@ -681,7 +801,10 @@ export default function SentencePractice({
                             {diagnosis.vocabularyCorrection.usedTerm.word}
                           </JapaneseReading>
                           <p className="mt-1 text-[10px] text-[#817A73]">
-                            Ditemukan di kosakata {diagnosis.vocabularyCorrection.usedTerm.level} Bab {diagnosis.vocabularyCorrection.usedTerm.bab}.
+                            {diagnosis.vocabularyCorrection.usedTerm.level === level &&
+                            diagnosis.vocabularyCorrection.usedTerm.bab > bab
+                              ? "Materi ini baru diperkenalkan di " + diagnosis.vocabularyCorrection.usedTerm.level + " Bab " + diagnosis.vocabularyCorrection.usedTerm.bab + "; latihan kamu sekarang masih Bab " + bab + "."
+                              : "Ditemukan di kosakata " + diagnosis.vocabularyCorrection.usedTerm.level + " Bab " + diagnosis.vocabularyCorrection.usedTerm.bab + "."}
                           </p>
                         </div>
                       )}
