@@ -29,7 +29,7 @@ function stripRubyAndHtml(value: string): string {
 
 function splitDialogueSegments(value: string): string[] {
   return value
-    .split(/<br\\s*\\/?>|[\\r\\n]+|\\s+[—–―]\\s+/iu)
+    .split(/<br\\s*\\/?>|[\\r\\n]+|\\s*[—–―]\\s*|(?=[AB]\\s*[:：])/iu)
     .map((segment) =>
       segment
         .replace(/^\\s*[AB]\\s*[:：]\\s*/iu, "")
