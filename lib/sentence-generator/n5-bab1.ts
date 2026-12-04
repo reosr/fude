@@ -230,12 +230,17 @@ export function buildN5Bab1ExercisePool(
           ? [
             answer,
             subject.word + "は" + identity.word + "ではありません。",
+            // 日本語では話題が文脈から明らかな場合、主題を省略しても自然。
+            identity.word + "じゃありません。",
+            identity.word + "ではありません。",
           ]
           : [answer];
         const acceptedKanaAnswers = isNegative
           ? [
             answerKana,
             subject.kana + "は" + identity.kana + "ではありません。",
+            identity.kana + "じゃありません。",
+            identity.kana + "ではありません。",
           ]
           : [answerKana];
         const answerHtml =
