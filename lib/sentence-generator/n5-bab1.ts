@@ -72,58 +72,23 @@ export function isIuVerbInflection(value: string): boolean {
     /いい(?:ました|ます|ませんでした|ません)/u.test(kana);
 }
 
-const HIRAGANA_VOWELS: Record<string, string> = {
-  あ: "a", ぁ: "a", か: "a", さ: "a", た: "a", な: "a", は: "a", ま: "a", や: "a", ら: "a", わ: "a",
-  が: "a", ざ: "a", だ: "a", ば: "a", ぱ: "a", ゃ: "a",
-  い: "i", ぃ: "i", き: "i", し: "i", ち: "i", に: "i", ひ: "i", み: "i", り: "i",
-  ぎ: "i", じ: "i", ぢ: "i", び: "i", ぴ: "i",
-  う: "u", ぅ: "u", く: "u", す: "u", つ: "u", ぬ: "u", ふ: "u", む: "u", ゆ: "u", る: "u",
-  ぐ: "u", ず: "u", づ: "u", ぶ: "u", ぷ: "u", ゔ: "u", ゅ: "u",
-  え: "e", ぇ: "e", け: "e", せ: "e", て: "e", ね: "e", へ: "e", め: "e", れ: "e",
-  げ: "e", ぜ: "e", で: "e", べ: "e", ぺ: "e",
-  お: "o", ぉ: "o", こ: "o", そ: "o", と: "o", の: "o", ほ: "o", も: "o", よ: "o", ろ: "o",
-  ご: "o", ぞ: "o", ど: "o", ぼ: "o", ぽ: "o", ょ: "o",
-};
-
-function collapseLongVowelKana(value: string): string {
-  const chars = Array.from(value);
-  let result = "";
-
-  for (let index = 0; index < chars.length; index += 1) {
-    const current = chars[index];
-    const next = chars[index + 1];
-    const currentVowel = HIRAGANA_VOWELS[current];
-    const nextVowel = HIRAGANA_VOWELS[next];
-
-    result += current;
-
-    const isLongVowel = currentVowel && (
-      nextVowel === currentVowel ||
-      (currentVowel === "e" && next === "い") ||
-      (currentVowel === "o" && next === "う")
-    );
-
-    if (isLongVowel) {
-      result = result.slice(0, -1) + current + "ー";
-      index += 1;
-    }
-  }
-
-  return result;
-}
-
 /**
  * Normalisasi jawaban untuk pencocokan kana/Romaji.
- * - "wo" dan "o" yang berdiri sendiri diterima untuk partikel を.
- * - Romaji ou/oo/ō dan bentuk kana vokal panjang disetarakan.
- * Penggantian "o" hanya dilakukan pada token mandiri dan hanya jika jawaban
- * target memang memiliki partikel を.
+ * WanaKana mengubah Romaji menjadi kana sesuai ejaannya; kita tidak boleh
+ * menyatukan dua mora hanya karena vokalnya kebetulan sama (よろ ≠ よー).
+ *
+ * Variasi yang ditangani secara kontekstual:
+ * - "wo" dan "o" mandiri untuk partikel を jika target memang mengandung を;
+ * - "wa" menjadi は hanya pada posisi target yang memang は;
+ * - "zu" menjadi づ hanya pada posisi target yang memang づ (Hepburn);
+ * - ejaan Romaji tanpa simbol untuk sokuon akhir seperti 「えっ」.
  */
 export function normalizeKanaForExercise(value: string, expectedKana: string): string {
-  const expected = toHiragana(toKana(expectedKana));
+  const expected = toHiragana(toKana(expectedKana)).replace(/\s+/gu, "");
   let input = value.normalize("NFKC");
+  const isRomanized = /[a-zāīūēō]/iu.test(input);
 
-  if (/[a-zāīūēō]/iu.test(input)) {
+  if (isRomanized) {
     input = input
       .replace(/ā/giu, "aa")
       .replace(/ī/giu, "ii")
@@ -136,8 +101,34 @@ export function normalizeKanaForExercise(value: string, expectedKana: string): s
     }
   }
 
-  const kana = toHiragana(toKana(input));
-  return collapseLongVowelKana(kana)
+  const kanaChars = Array.from(toHiragana(toKana(input)).replace(/\s+/gu, ""));
+  const expectedChars = Array.from(expected);
+
+  if (isRomanized) {
+    for (let index = 0; index < Math.min(kanaChars.length, expectedChars.length); index += 1) {
+      if (expectedChars[index] === "は" && kanaChars[index] === "わ") {
+        kanaChars[index] = "は";
+      }
+      if (expectedChars[index] === "づ" && kanaChars[index] === "ず") {
+        kanaChars[index] = "づ";
+      }
+    }
+
+    const converted = kanaChars.join("");
+    const canonical = expectedChars.join("");
+
+    // 「えっ」は sering ditulis "e" dalam materi dasar; penutupan glotal
+    // tidak memiliki representasi Romaji sederhana yang konsisten.
+    if (canonical.endsWith("っ") && converted === canonical.slice(0, -1)) {
+      return canonical
+        .normalize("NFKC")
+        .toLocaleLowerCase("ja-JP")
+        .replace(/[\s、。！？?!,.・:;「」『』（）()]/gu, "");
+    }
+  }
+
+  return kanaChars
+    .join("")
     .normalize("NFKC")
     .toLocaleLowerCase("ja-JP")
     .replace(/[\s、。！？?!,.・:;「」『』（）()]/gu, "");
