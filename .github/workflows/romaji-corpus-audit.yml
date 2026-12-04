@@ -1,0 +1,66 @@
+name: Romaji Corpus Audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/bab-chunk-*.json"
+      - "data/n3-bunpou.json"
+      - "data/kosakata.json"
+      - "data/japanese-reading-index.json"
+      - "lib/japanese-romaji.ts"
+      - "lib/japanese-text.ts"
+      - "scripts/export-romaji-corpus.mjs"
+      - "scripts/compare-romaji-cutlet.py"
+      - ".github/workflows/romaji-corpus-audit.yml"
+  pull_request:
+    paths:
+      - "data/bab-chunk-*.json"
+      - "data/n3-bunpou.json"
+      - "data/kosakata.json"
+      - "data/japanese-reading-index.json"
+      - "lib/japanese-romaji.ts"
+      - "lib/japanese-text.ts"
+      - "scripts/export-romaji-corpus.mjs"
+      - "scripts/compare-romaji-cutlet.py"
+      - ".github/workflows/romaji-corpus-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Compare all Minna romaji with independent reference
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install Node dependencies
+        run: npm ci
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install independent Japanese romanization reference
+        run: python -m pip install --disable-pip-version-check cutlet unidic-lite
+      - name: Export every grammar example and curated vocabulary entry
+        run: node scripts/export-romaji-corpus.mjs romaji-corpus-source.json
+      - name: Compare Fude output against Cutlet
+        run: python scripts/compare-romaji-cutlet.py romaji-corpus-source.json --output romaji-corpus-audit.json
+      - name: Upload full comparison report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: romaji-corpus-audit-report
+          path: |
+            romaji-corpus-source.json
+            romaji-corpus-audit.json
+          if-no-files-found: ignore
