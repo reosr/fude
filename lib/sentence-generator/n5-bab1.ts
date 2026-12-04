@@ -99,16 +99,23 @@ function getAvailableCatalogEntries(
     const introducedEarlier =
       entry.introducedLevel === "N5" && entry.introducedBab <= 1;
     const appearsInCurrentVocabulary = availableWords.has(entry.word);
-    return (introducedEarlier || appearsInCurrentVocabulary) &&
-      entry.practiceEligible !== false;
+    return introducedEarlier || appearsInCurrentVocabulary;
   });
+}
+
+function getExerciseCatalogEntries(
+  vocabulary: SentenceGeneratorVocabEntry[],
+): CatalogEntry[] {
+  return getAvailableCatalogEntries(vocabulary).filter(
+    (entry) => entry.practiceEligible !== false,
+  );
 }
 
 function getTermsByRole(
   role: string,
   vocabulary: SentenceGeneratorVocabEntry[],
 ): CatalogEntry[] {
-  return getAvailableCatalogEntries(vocabulary)
+  return getExerciseCatalogEntries(vocabulary)
     .filter((entry) => entry.grammarRoles.includes(role))
     .map((entry) => ({
       ...entry,
@@ -250,7 +257,7 @@ export function buildN5Bab1ExercisePool(
   }
 
   if (grammarIndex === 3) {
-    const availableWords = new Set(getAvailableCatalogEntries(vocabulary).map((entry) => entry.word));
+    const availableWords = new Set(getExerciseCatalogEntries(vocabulary).map((entry) => entry.word));
 
     for (const relation of vocabularyCatalog.affiliationRelations) {
       if (
@@ -260,13 +267,13 @@ export function buildN5Bab1ExercisePool(
         continue;
       }
 
-      const subject = getAvailableCatalogEntries(vocabulary).find(
+      const subject = getExerciseCatalogEntries(vocabulary).find(
         (entry) => entry.word === relation.subject,
       );
-      const organization = getAvailableCatalogEntries(vocabulary).find(
+      const organization = getExerciseCatalogEntries(vocabulary).find(
         (entry) => entry.word === relation.organization,
       );
-      const role = getAvailableCatalogEntries(vocabulary).find(
+      const role = getExerciseCatalogEntries(vocabulary).find(
         (entry) => entry.word === relation.role,
       );
 
