@@ -540,7 +540,6 @@ export default function SentencePractice({
                         Kosakata yang seharusnya
                       </p>
                       <JapaneseReading
-                        html={diagnosis.vocabularyCorrection.word}
                         kana={diagnosis.vocabularyCorrection.kana}
                         translation={<span>{diagnosis.vocabularyCorrection.meaning}</span>}
                         contentClassName="text-[#EAE6DD] text-lg md:text-xl font-mincho leading-[2.3] tracking-wide"
@@ -548,7 +547,9 @@ export default function SentencePractice({
                         romajiClassName="mt-1 text-xs italic text-[#B8860B]"
                         translationClassName="mt-1 text-xs text-[#A3A099]"
                         allowIndexFallback
-                      />
+                      >
+                        {diagnosis.vocabularyCorrection.word}
+                      </JapaneseReading>
                       <p className="mt-2 text-xs leading-5 text-[#C7C1B7]">
                         {diagnosis.vocabularyCorrection.explanation}
                       </p>
