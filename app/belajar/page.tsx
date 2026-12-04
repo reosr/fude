@@ -17,24 +17,7 @@ import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, formatGrammarNotation } from "@/lib/japanese-text";
 
-let wanakanaModule: typeof import("wanakana") | null = null;
-let wanakanaPromise: Promise<typeof import("wanakana")> | null = null;
 
-const loadWanakana = async (): Promise<typeof import("wanakana")> => {
-  if (!wanakanaPromise) {
-    wanakanaPromise = import("wanakana")
-      .then((module) => {
-        wanakanaModule = module;
-        return module;
-      })
-      .catch((error) => {
-        wanakanaPromise = null;
-        throw error;
-      });
-  }
-
-  return wanakanaPromise;
-};
 
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
 
@@ -83,20 +66,7 @@ async function loadBabChunk(babNumber: number): Promise<any[]> {
   throw new Error(`Bab ${babNumber} tidak tersedia.`);
 }
 
-let vocabIndexPromise: Promise<any[]> | null = null;
 
-function loadVocabIndex(): Promise<any[]> {
-  if (!vocabIndexPromise) {
-    vocabIndexPromise = import("../../data/vocab-index.json")
-      .then((module) => module.default as any[])
-      .catch((error) => {
-        vocabIndexPromise = null;
-        throw error;
-      });
-  }
-
-  return vocabIndexPromise;
-}
 
 // --- KAMUS CONTOH KATA & ARTI (UI) ---
 const KANA_EXAMPLES: Record<string, { word: string, meaning: string }> = {
@@ -239,7 +209,6 @@ export default function Home() {
   const [grammarQuizData, setGrammarQuizData] = useState<any[] | null>(null); 
 
   const [loadedBabData, setLoadedBabData] = useState<any | null>(null);
-  const [vocabIndex, setVocabIndex] = useState<any[] | null>(null);
   const [isBabLoading, setIsBabLoading] = useState(false);
   const [babLoadError, setBabLoadError] = useState(false);
 
@@ -276,11 +245,8 @@ export default function Home() {
   setIsBabLoading(true);
   setBabLoadError(false);
 
- Promise.all([
-  loadBabChunk(selectedBab),
-  loadVocabIndex()
-])
-  .then(async ([chunk, vocab]) => {
+ loadBabChunk(selectedBab)
+  .then((chunk) => {
     if (!isActive) return;
 
     const fullBab = chunk.find(
@@ -291,18 +257,9 @@ export default function Home() {
       throw new Error(`Materi Bab ${selectedBab} tidak ditemukan.`);
     }
 
-    const hasRomajiExamples = fullBab.grammar?.some(
-      (g: any) => g.examples?.length > 0
-    );
-
-    if (hasRomajiExamples) {
-      await loadWanakana();
-    }
-
     if (!isActive) return;
 
     setLoadedBabData(fullBab);
-    setVocabIndex(vocab);
   })
   .catch((error) => {
     console.error("Gagal memuat materi:", error);
@@ -416,373 +373,6 @@ export default function Home() {
     audio.playbackRate = speed;
     audio.preservesPitch = true;
     audio.play().catch((err) => console.log("Audio belum ada:", err));
-  };
-
-  // ==========================================
-  // FUNGSI GET ROMAJI
-  // ==========================================
-  const getRomaji = (jpText: string, currentBab: number) => {
-    const unlockedVocabGroups = (vocabIndex || []).filter(
-      (group: any) => Number(group.bab) <= Number(currentBab)
-    );
-
-    const particles = [
-      "から", "まで", "より", "しか", "だけ", "など", "は", "が", "を",
-      "に", "で", "と", "へ", "も", "の", "か", "や", "ね", "よ",
-    ].sort((a, b) => b.length - a.length);
-
-    const grammarWords = [
-      "じゃありません", "ではありません", "でしょう", "でした", "です",
-      "ください", "なりません", "なら", "とき", "こと", "もの", "ところ",
-      "ため", "よう", "ほう", "な",
-    ];
-    const honorifics = ["さん", "ちゃん", "くん"]; const copulaEndings = ["じゃありませんでした", "ではありませんでした", "じゃありません", "ではありません", "でしょう", "でした", "です"];
-
-    const commonWords = [
-  // Kata tunjuk dan kata tanya
-  "これ", "それ", "あれ", "この", "その", "あの",
-  "ここ", "そこ", "あそこ", "どこ", "どちら", "どう",
-  "だれか", "なにか", "どこか", "いくつ", "ちょっと",
-
-  // Salam dan ungkapan
-  "こんにちは", "こんばんは", "はじめまして",
-  "おはようございます",
-
-  // Kata dengan は
-  "はなしている", "はなす", "はな", "はやい", "はじまる",
-  "はい", "はこ", "はこぶ", "はいる", "はし", "はしる",
-  "はじめる", "はじめて", "はなれる", "はたらく",
-  "はたけ", "はっぱ", "はなび", "はなみ", "はんぶん",
-  "はんたい", "はず", "はずかしい", "はかる",
-  "はれる", "はる", "はいしゃ", "はいゆう",
-
-  // Kata dengan へ
-  "へや", "へた", "へび", "へんじ", "へんか",
-  "へいわ", "へいき", "へる", "へらす",
-
-  // Kata dengan に
-  "にほん", "にほんご", "にく", "にわ", "にんじん",
-  "におい", "にがい", "にげる", "にる", "にぎる",
-  "にんき", "にゅうがく",
-
-  // Kata dengan と
-  "とけい", "ともだち", "とし", "としょかん",
-  "とおい", "とおる", "とぶ", "とまる", "とめる",
-  "とる", "とり", "とても", "ときどき",
-  "とくい", "とくべつ",
-
-  // Kata dengan で
-  "でんき", "でんしゃ", "でんわ", "でんち",
-  "でぐち", "でかける", "できる", "でる",
-  "であう", "でんとう",
-
-  // Kata dengan の dan も
-  "のみもの", "のむ", "のる", "のこる", "のこす",
-  "のりもの", "のど", "のぼる",
-  "もも", "もり", "もち", "もつ", "もらう",
-  "もどる", "もどす", "もの", "もんだい",
-  "もし", "もっと", "なつやすみ",
-
-  // Kata dengan が dan から
-  "がくせい", "がっこう", "がいこく",
-  "がいしゃ", "がんばる",
-  "からだ", "からい", "からす", "からあげ",
-  "よりみち",
-
-  // Kosakata umum lainnya
-  "りんご", "ごみ", "たばこ",
-  "ひらがな", "カタカナ", "となり", "うえ",
-  "した", "まえ", "うしろ", "なか", "そと",
-  "そば", "ちかく", "パン", "コーヒー",
-  "クラス", "みんな", "はさみ", "パソコン",
-  "テレビ", "ケーキ", "ボタン", "ニュース",
-  "おてあらい", "おにさん", "しずか",
-    ];
-
-    const dictionary = new Set<string>([
-      ...commonWords,
-      ...grammarWords,
-      ...honorifics,
-    ]);
-    const vocabKanji = new Set<string>();
-
-    unlockedVocabGroups.forEach((group: any) => {
-      group.vocab?.forEach((v: any) => {
-        if (v.kana) dictionary.add(v.kana);
-        if (v.kanji) vocabKanji.add(v.kanji);
-      });
-    });
-
-    const rubyRegex = /<ruby>([\s\S]*?)<rt>([\s\S]*?)<\/rt><\/ruby>/g;
-    let rubyMatch: RegExpExecArray | null;
-
-    while ((rubyMatch = rubyRegex.exec(jpText)) !== null) {
-      const base = rubyMatch[1].replace(/<[^>]*>/g, "").trim();
-      let reading = rubyMatch[2].replace(/<[^>]*>/g, "").trim();
-      const afterRuby = jpText.slice(rubyRegex.lastIndex);
-      const nextKana = afterRuby.match(/^[ぁ-ゖー]+/)?.[0] ?? "";
-      const isKnownVocab = vocabKanji.has(base);
-
-      if (!isKnownVocab) {
-        const trailingParticle = particles.find(
-          (particle) => base.endsWith(particle) && reading.endsWith(particle)
-        );
-        if (trailingParticle && base.length > trailingParticle.length) {
-          reading = reading.slice(0, -trailingParticle.length);
-        }
-      }
-
-      const tailIsParticle = particles.some((particle) => {
-        if (!nextKana.startsWith(particle)) return false;
-        const rest = nextKana.slice(particle.length);
-        return (
-          rest.length === 0 ||
-          /^(です|でした|でしょう|ください)/.test(rest)
-        );
-      });
-      const tailIsGrammar = grammarWords.some((word) => nextKana.startsWith(word));
-      const tailIsHonorific = honorifics.some((suffix) =>
-        nextKana.startsWith(suffix)
-      );
-      const rubyEndsAtWordBoundary =
-        nextKana.length === 0 || tailIsParticle || tailIsGrammar || tailIsHonorific;
-
-      const containsInternalGrammarBoundary =
-        !isKnownVocab && ["の", "こと", "とき"].some((part) => base.includes(part));
-
-      if (rubyEndsAtWordBoundary && reading && !containsInternalGrammarBoundary) {
-        dictionary.add(reading);
-      }
-    }
-
-    const sortedWords = Array.from(dictionary).sort(
-      (a, b) => b.length - a.length
-    );
-
-    const cleanText = (jpText || "")
-      .replace(/<ruby>[\s\S]*?<rt>([\s\S]*?)<\/rt><\/ruby>/g, "$1")
-      .replace(/<[^>]+>/g, "")
-      .normalize("NFC");
-
-    const isPunctuation = (char: string) => /[。、！？,.!?「」『』]/.test(char);
-    const isSeparator = (index: number) =>
-      index >= cleanText.length ||
-      /\s/.test(cleanText[index]) ||
-      isPunctuation(cleanText[index]);
-
-const findWordAt = (index: number): string | null => {
-  // Kenali nominal angka + えん / エン secara otomatis.
-  // Contoh: 80えん, 100えん, 1,000えん, ８０エン.
-  const yenMatch = cleanText.slice(index).match(
-    /^[0-9０-９]+(?:[,，][0-9０-９]{3})*(?:えん|エン)/
-  );
-
-  if (yenMatch) return yenMatch[0];
-
-  // Pencarian kosakata biasa.
-  for (const word of sortedWords) {
-    if (!cleanText.startsWith(word, index)) continue;
-
-    const end = index + word.length;
-    const rest = cleanText.slice(end);
-
-    const followedByParticle = particles.some((p) => rest.startsWith(p));
-    const followedByGrammar = grammarWords.some((g) => rest.startsWith(g));
-    const followedByHonorific = honorifics.some((h) => rest.startsWith(h));
-
-    if (
-      isSeparator(end) ||
-      followedByParticle ||
-      followedByGrammar ||
-      followedByHonorific
-    ) {
-      return word;
-    }
-  }
-
-  return null;
-};
-
-    const findParticleAt = (index: number): string | null =>
-      particles.find((particle) => cleanText.startsWith(particle, index)) ?? null;
-
-    type RomajiToken = {
-      text: string;
-      kind: "word" | "particle";
-      known: boolean;
-      end: number;
-    };
-
-    const tokens: RomajiToken[] = [];
-    let i = 0;
-
-    const shouldSplitParticle = (
-      position: number,
-      particle: string,
-      unknownStart?: number
-    ) => {
-      const afterParticle = position + particle.length;
-      const previousToken = tokens[tokens.length - 1];
-      const previousKnownIsAdjacent =
-        previousToken?.known && previousToken.end === position;
-      const nextWord = findWordAt(afterParticle);
-      const endsAtSeparator = isSeparator(afterParticle);
-      const unknownPrefix =
-        unknownStart === undefined
-          ? ""
-          : cleanText.slice(unknownStart, position);
-      const prefixHasKatakana = /[ァ-ヶ]/.test(unknownPrefix);
-
-      if (previousKnownIsAdjacent) return true;
-      if (unknownPrefix && nextWord) return true;
-      if (unknownPrefix && prefixHasKatakana && endsAtSeparator) return true;
-
-      if (
-        unknownPrefix &&
-        ["か", "ね", "よ"].includes(particle) &&
-        endsAtSeparator
-      ) {
-        return true;
-      }
-
-      const remaining = cleanText.slice(position);
-      if (
-        previousToken &&
-        remaining.startsWith(particle) &&
-        isSeparator(position + particle.length)
-      ) {
-        return true;
-      }
-
-      return false;
-    };
-
-    while (i < cleanText.length) {
-      const char = cleanText[i];
-
-      if (/\s/.test(char)) {
-        i++;
-        continue;
-      }
-
-      if (isPunctuation(char)) {
-        const punctuationMap: Record<string, string> = {
-          "。": ".",
-          "、": ",",
-          "！": "!",
-          "？": "?",
-        };
-        if (tokens.length > 0 && punctuationMap[char]) {
-          tokens[tokens.length - 1].text += punctuationMap[char];
-        }
-        i++;
-        continue;
-      }
-
-      const word = findWordAt(i);
-
-      if (word && grammarWords.includes(word)) {
-        tokens.push({
-          text: word,
-          kind: "word",
-          known: true,
-          end: i + word.length,
-        });
-        i += word.length;
-        continue;
-      }
-
-      const particle = findParticleAt(i);
-      if (particle && shouldSplitParticle(i, particle)) {
-        tokens.push({
-          text: particle,
-          kind: "particle",
-          known: false,
-          end: i + particle.length,
-        });
-        i += particle.length;
-        continue;
-      }
-
-      if (word) {
-        tokens.push({
-          text: word,
-          kind: "word",
-          known: true,
-          end: i + word.length,
-        });
-        i += word.length;
-        continue;
-      }
-
-      let j = i + 1;
-      let particleAfterUnknown: string | null = null;
-
-      while (j < cleanText.length && !/\s/.test(cleanText[j]) && !isPunctuation(cleanText[j])) {
-        const copulaHere = copulaEndings.find((c) => cleanText.startsWith(c, j)); if (copulaHere) { const afterCopula = j + copulaHere.length; if (isSeparator(afterCopula) || particles.some((p) => cleanText.startsWith(p, afterCopula))) break; } const candidateParticle = findParticleAt(j);
-        if (
-          candidateParticle &&
-          shouldSplitParticle(j, candidateParticle, i)
-        ) {
-          particleAfterUnknown = candidateParticle;
-          break;
-        }
-
-        const honorific = honorifics.find((suffix) =>
-          cleanText.startsWith(suffix, j)
-        );
-        const prefix = cleanText.slice(i, j);
-        if (
-          honorific &&
-          /[ァ-ヶ]/.test(prefix) &&
-          (isSeparator(j + honorific.length) ||
-            particles.some((p) => cleanText.startsWith(p, j + honorific.length)))
-        ) {
-          break;
-        }
-
-        j++;
-      }
-
-      if (j === i) j++;
-      const unknownWord = cleanText.slice(i, j);
-      tokens.push({
-        text: unknownWord,
-        kind: "word",
-        known: false,
-        end: j,
-      });
-      i = j;
-
-      if (particleAfterUnknown) {
-        tokens.push({
-          text: particleAfterUnknown,
-          kind: "particle",
-          known: false,
-          end: i + particleAfterUnknown.length,
-        });
-        i += particleAfterUnknown.length;
-      }
-    }
-
-    const specialReadings: Record<string, string> = {
-      "こんにちは": "konnichiwa",
-      "こんばんは": "konbanwa",
-    };
-
-    return tokens
-      .map((token) => {
-        if (token.kind === "particle") {
-          if (token.text === "は") return "wa";
-          if (token.text === "へ") return "e";
-          if (token.text === "を") return "o";
-        }
-        const normalizedToken = token.text.normalize("NFKC");
-
-        return specialReadings[normalizedToken] ?? wanakanaModule!.toRomaji(normalizedToken);
-      })
-      .filter(Boolean)
-      .join(" ");
   };
 
   if (!isLoaded) return null;
@@ -1051,7 +641,6 @@ const findWordAt = (index: number): string | null => {
                       <div key={index} className="bg-[#121110]/50 rounded-lg p-4 text-sm border border-[#33312E]/50">
                         <JapaneseReading
                           html={ex.kanji}
-                          romaji={babData.level === "N3" ? undefined : getRomaji(ex.kanji, babData.bab)}
                           translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id) }} />}
                           contentClassName="text-[#EAE6DD] text-lg md:text-2xl font-mincho leading-[2.8] pt-2 tracking-wide mb-1 [&_rt]:text-[0.5em]"
                           kanaClassName="mt-2 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
