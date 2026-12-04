@@ -137,6 +137,11 @@
       "id": "abstract-concepts",
       "label": "Konsep abstrak",
       "description": "Gagasan, nilai, proses, dan konsep umum."
+    },
+    {
+      "id": "nationalities",
+      "label": "Negara dan kebangsaan",
+      "description": "Nama negara dan sebutan kebangsaan yang muncul dalam contoh materi."
     }
   ],
   "entries": [
@@ -470,7 +475,7 @@
         "people"
       ],
       "grammarRoles": [
-        "sentence-subject",
+        "age-subject",
         "topic"
       ],
       "source": "lesson-example"
@@ -484,7 +489,7 @@
         "people"
       ],
       "grammarRoles": [
-        "sentence-subject",
+        "age-subject",
         "topic"
       ],
       "source": "lesson-example"
@@ -620,6 +625,32 @@
         "polite-expression"
       ],
       "source": "vocabulary"
+    },
+    {
+      "word": "ブラジル人",
+      "kana": "ぶらじるじん",
+      "meaning": "orang Brasil",
+      "categoryIds": [
+        "people",
+        "nationalities"
+      ],
+      "grammarRoles": [
+        "identity-predicate"
+      ],
+      "source": "lesson-example"
+    },
+    {
+      "word": "インドネシア人",
+      "kana": "いんどねしあじん",
+      "meaning": "orang Indonesia",
+      "categoryIds": [
+        "people",
+        "nationalities"
+      ],
+      "grammarRoles": [
+        "identity-predicate"
+      ],
+      "source": "lesson-example"
     }
   ],
   "affiliationRelations": [
