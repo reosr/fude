@@ -1,0 +1,1036 @@
+﻿bab,kanji,expected_kana,stored_romaji,cutlet_dictionary_reading,cutlet_romaji_from_kanji,cutlet_romaji_from_expected_kana,dictionary_reading_match,stored_romaji_match,meaning,status
+1,私,わたし,watashi,わたくし,watakushi,watashi,False,True,saya,READING_MISMATCH
+1,あなた,あなた,anata,あなた,anata,anata,True,True,Anda,MATCH
+1,あの人,あのひと,ano hito,あのひと,ano hito,ano hito,True,True,orang itu,MATCH
+1,皆さん,みなさん,minasan,みなさん,minasan,minasan,True,True,semua orang / hadirin,MATCH
+1,～さん,～さん,~san,,,,,,Sdr. / Ibu / Bapak (akhiran nama),SKIP_PLACEHOLDER
+1,～ちゃん,～ちゃん,~chan,,,,,,akhiran nama untuk anak kecil,SKIP_PLACEHOLDER
+1,～君,～くん,~kun,,,,,,akhiran nama untuk anak laki-laki,SKIP_PLACEHOLDER
+1,～人,～じん,~jin,,,,,,orang (kebangsaan),SKIP_PLACEHOLDER
+1,先生,せんせい,sensei,せんせい,sensei,sensei,True,True,guru,MATCH
+1,教師,きょうし,kyoushi,きょうし,kyoushi,kyoushi,True,True,guru/pengajar,MATCH
+1,学生,がくせい,gakusei,がくせい,gakusei,gaku sei,True,True,pelajar,MATCH
+1,会社員,かいしゃいん,kaishain,かいしゃいん,kaishain,ka i sha in,True,True,karyawan perusahaan,MATCH
+1,社員,しゃいん,shain,しゃいん,shain,sha in,True,True,karyawan,MATCH
+1,銀行員,ぎんこういん,ginkouin,ぎんこういん,ginkouin,ginkou in,True,True,pegawai bank,MATCH
+1,医者,いしゃ,isha,いしゃ,isha,isha,True,True,dokter,MATCH
+1,研究者,けんきゅうしゃ,kenkyuusha,けんきゅうしゃ,kenkyuusha,kenkyuusha,True,True,peneliti,MATCH
+1,大学,だいがく,daigaku,だいがく,daigaku,daigaku,True,True,universitas,MATCH
+1,病院,びょういん,byouin,びょういん,byouin,byouin,True,True,rumah sakit,MATCH
+1,誰,だれ,dare,だれ,dare,dare,True,True,siapa,MATCH
+1,～歳,～さい,~sai,,,,,,~tahun (umur),SKIP_PLACEHOLDER
+1,何歳,なんさい,nansai,なんさい,nansai,nansai,True,True,berapa umur,MATCH
+1,はい,はい,hai,はい,hai,hai,True,True,ya,MATCH
+1,いいえ,いいえ,iie,いいえ,iie,iie,True,True,tidak,MATCH
+1,初めまして,はじめまして,hajimemashite,はじめまして,hajimemashite,hajimemashite,True,True,senang berkenalan,MATCH
+1,どうぞよろしく,どうぞよろしく,douzo yoroshiku,どうぞよろしく,douzo yoroshiku,douzo yoroshiku,True,True,mohon bantuannya,MATCH
+1,おはようございます,おはようございます,ohayou gozaimasu,おはようございます,ohayou gozaimasu,ohayou gozaimasu,True,True,selamat pagi,MATCH
+1,こんにちは,こんにちは,konnichiwa,こんにちは,konnichiha,konnichiha,True,False,selamat siang,ROMAJI_DATA_MISMATCH
+1,こんばんは,こんばんは,konbanwa,こんばんは,konbanha,konbanha,True,False,selamat malam,ROMAJI_DATA_MISMATCH
+1,おやすみなさい,おやすみなさい,oyasuminasai,おやすみなさい,oyasumi nasai,oyasumi nasai,True,True,selamat tidur,MATCH
+1,さようなら,さようなら,sayounara,さようなら,sayounara,sayounara,True,True,selamat tinggal,MATCH
+1,ありがとうございます,ありがとうございます,arigatou gozaimasu,ありがとうございます,arigatou gozaimasu,arigatou gozaimasu,True,True,terima kasih,MATCH
+1,すみません,すみません,sumimasen,すみません,sumimasen,sumimasen,True,True,maaf / permisi,MATCH
+2,これ,これ,kore,これ,kore,kore,True,True,ini,MATCH
+2,それ,それ,sore,それ,sore,sore,True,True,itu,MATCH
+2,あれ,あれ,are,あれ,are,are,True,True,itu (jauh),MATCH
+2,この,この,kono,この,kono,kono,True,True,ini (diikuti kata benda),MATCH
+2,その,その,sono,その,sono,sono,True,True,itu (diikuti kata benda),MATCH
+2,あの,あの,ano,あの,ano,ano,True,True,"itu (jauh, diikuti kata benda)",MATCH
+2,本,ほん,hon,ほん,hon,hon,True,True,buku,MATCH
+2,辞書,じしょ,jisho,じしょ,jisho,jisho,True,True,kamus,MATCH
+2,雑誌,ざっし,zasshi,ざっし,zasshi,zasshi,True,True,majalah,MATCH
+2,新聞,しんぶん,shinbun,しんぶん,shinbun,shinbun,True,True,koran,MATCH
+2,ノート,ノート,nooto,のーと,nooto,nooto,True,True,buku catatan,MATCH
+2,手帳,てちょう,techou,てちょう,techou,techou,True,True,buku agenda,MATCH
+2,名刺,めいし,meishi,めいし,meishi,meishi,True,True,kartu nama,MATCH
+2,カード,カード,kaado,かーど,kaado,kaado,True,True,kartu,MATCH
+2,鉛筆,えんぴつ,enpitsu,えんぴつ,enpitsu,enpitsu,True,True,pensil,MATCH
+2,ボールペン,ボールペン,boorupen,ぼーるぺん,booru pen,booru pen,True,True,pulpen,MATCH
+2,シャープペンシル,シャープペンシル,shaapupenshiru,しゃーぷぺんしる,shaapu penshiru,shaapu penshiru,True,True,pensil mekanik,MATCH
+2,鞄,かばん,kaban,かばん,kaban,kaban,True,True,tas,MATCH
+2,時計,とけい,tokei,とけい,tokei,tokei,True,True,jam,MATCH
+2,傘,かさ,kasa,かさ,kasa,ka sa,True,True,payung,MATCH
+2,鍵,かぎ,kagi,かぎ,kagi,kagi,True,True,kunci,MATCH
+2,テープレコーダー,テープレコーダー,teepurekoodaa,てーぷれこーだー,teepu rekoodaa,teepu rekoodaa,True,True,tape recorder,MATCH
+2,テレビ,テレビ,terebi,てれび,terebi,terebi,True,True,televisi,MATCH
+2,ラジオ,ラジオ,rajio,らじお,rajio,rajio,True,True,radio,MATCH
+2,カメラ,カメラ,kamera,かめら,kamera,kamera,True,True,kamera,MATCH
+2,コンピューター,コンピューター,konpyuutaa,こんぴゅーたー,konpyuutaa,konpyuutaa,True,True,komputer,MATCH
+2,自動車,じどうしゃ,jidousha,じどうしゃ,jidousha,jidousha,True,True,mobil,MATCH
+2,机,つくえ,tsukue,つくえ,tsukue,tsukue,True,True,meja,MATCH
+2,椅子,いす,isu,いす,isu,isu,True,True,kursi,MATCH
+2,チョコレート,チョコレート,chokoreeto,ちょこれーと,chokoreeto,chokoreeto,True,True,cokelat,MATCH
+2,コーヒー,コーヒー,koohii,こーひー,koohii,koohii,True,True,kopi,MATCH
+2,お土産,おみやげ,omiyage,おみやげ,omiyage,omiyage,True,True,oleh-oleh,MATCH
+2,英語,えいご,eigo,えいご,eigo,eigo,True,True,bahasa Inggris,MATCH
+2,日本語,にほんご,nihongo,にっぽんご,nippon go,nihongo,False,True,bahasa Jepang,READING_MISMATCH
+2,～語,～ご,~go,,,,,,bahasa ~,SKIP_PLACEHOLDER
+2,何,なん,nan,なん,nan,nan,True,True,apa,MATCH
+2,そう,そう,sou,そう,sou,sou,True,True,begitu,MATCH
+2,違う,ちがう,chigau,ちがう,chigau,chigau,True,True,salah/beda,MATCH
+2,あのう,あのう,anou,あのう,ano u,ano u,True,True,hmm / permisi,MATCH
+2,えっ,えっ,e,えっ,e,e,True,True,eh? (terkejut),MATCH
+2,どうぞ,どうぞ,douzo,どうぞ,douzo,douzo,True,True,silakan,MATCH
+2,どうも,どうも,doumo,どうも,dou mo,dou mo,True,True,terima kasih / maaf,MATCH
+3,ここ,ここ,koko,ここ,koko,koko,True,True,di sini,MATCH
+3,そこ,そこ,soko,そこ,soko,soko,True,True,di situ,MATCH
+3,あそこ,あそこ,asoko,あそこ,asoko,asoko,True,True,di sana,MATCH
+3,どこ,どこ,doko,どこ,doko,doko,True,True,di mana,MATCH
+3,こちら,こちら,kochira,こちら,kochira,kochira,True,True,sebelah sini (sopan),MATCH
+3,そちら,そちら,sochira,そちら,sochira,sochira,True,True,sebelah situ (sopan),MATCH
+3,あちら,あちら,achira,あちら,achira,achira,True,True,sebelah sana (sopan),MATCH
+3,どちら,どちら,dochira,どちら,dochira,dochira,True,True,sebelah mana (sopan),MATCH
+3,教室,きょうしつ,kyoushitsu,きょうしつ,kyoushitsu,kyoushitsu,True,True,ruang kelas,MATCH
+3,食堂,しょくどう,shokudou,しょくどう,shokudou,shoku dou,True,True,kantin,MATCH
+3,事務所,じむしょ,jimusho,じむしょ,jimusho,ji musho,True,True,kantor,MATCH
+3,会議室,かいぎしつ,kaigishitsu,かいぎしつ,kaigishitsu,kaigishitsu,True,True,ruang rapat,MATCH
+3,受付,うけつけ,uketsuke,うけつけ,uketsuke,uketsuke,True,True,resepsionis,MATCH
+3,ロビー,ロビー,robii,ろびー,robii,robii,True,True,lobi,MATCH
+3,部屋,へや,heya,へや,heya,heya,True,True,kamar,MATCH
+3,トイレ,トイレ,toire,といれ,toire,toire,True,True,toilet,MATCH
+3,お手洗い,おてあらい,otearai,おてあらい,otearai,otearai,True,True,toilet (sopan),MATCH
+3,階段,かいだん,kaidan,かいだん,kaidan,kaidan,True,True,tangga,MATCH
+3,エレベーター,エレベーター,erebeetaa,えれべーたー,erebeetaa,erebeetaa,True,True,lift,MATCH
+3,エスカレーター,エスカレーター,esukareetaa,えすかれーたー,esukareetaa,esukareetaa,True,True,eskalator,MATCH
+3,自動販売機,じどうはんばいき,jidouhanbaiki,じどうはんばいき,jidou hanbai ki,jidou wa n bai ki,True,False,mesin penjual otomatis,ROMAJI_DATA_MISMATCH
+3,売店,ばいてん,baiten,ばいてん,baiten,bai ten,True,True,kios,MATCH
+3,電話,でんわ,denwa,でんわ,denwa,denwa,True,True,telepon,MATCH
+3,～階,～かい,~kai,,,,,,lantai ~,SKIP_PLACEHOLDER
+3,何階,なんがい,nangai,なんかい,nan kai,nan ga i,False,True,lantai berapa,READING_MISMATCH
+3,国,くに,kuni,くに,kuni,kuni,True,True,negara,MATCH
+3,会社,かいしゃ,kaisha,かいしゃ,kaisha,ka isha,True,True,perusahaan,MATCH
+3,いくら,いくら,ikura,いくら,ikura,ikura,True,True,berapa harganya,MATCH
+3,～円,～えん,~en,,,,,,~yen,SKIP_PLACEHOLDER
+3,百,ひゃく,hyaku,ひゃく,hyaku,hyaku,True,True,seratus,MATCH
+3,千,せん,sen,せん,sen,sen,True,True,seribu,MATCH
+3,万,まん,man,まん,man,ma n,True,True,sepuluh ribu,MATCH
+4,起きます,おきます,okimasu,おきます,okimasu,okimasu,True,True,bangun,MATCH
+4,寝ます,ねます,nemasu,ねます,nemasu,ne masu,True,True,tidur,MATCH
+4,働きます,はたらきます,hatarakimasu,はたらきます,hatarakimasu,hatarakimasu,True,True,bekerja,MATCH
+4,休みます,やすみます,yasumimasu,やすみます,yasumimasu,yasumimasu,True,True,libur/istirahat,MATCH
+4,勉強します,べんきょうします,benkyoushimasu,べんきょうします,benkyou shimasu,benkyou shimasu,True,True,belajar,MATCH
+4,終わります,おわります,owarimasu,おわります,owarimasu,owarimasu,True,True,selesai,MATCH
+4,始まります,はじまります,hajimarimasu,はじまります,hajimarimasu,hajimarimasu,True,True,dimulai,MATCH
+4,行きます,いきます,ikimasu,いきます,ikimasu,ikimasu,True,True,pergi,MATCH
+4,来ます,きます,kimasu,きます,kimasu,kimasu,True,True,datang,MATCH
+4,帰ります,かえります,kaerimasu,かえります,kaerimasu,kaerimasu,True,True,pulang,MATCH
+4,食べます,たべます,tabemasu,たべます,tabemasu,tabemasu,True,True,makan,MATCH
+4,飲みます,のみます,nomimasu,のみます,nomimasu,nomi masu,True,True,minum,MATCH
+4,読みます,よみます,yomimasu,よみます,yomimasu,yomimasu,True,True,membaca,MATCH
+4,書きます,かきます,kakimasu,かきます,kakimasu,kakimasu,True,True,menulis,MATCH
+4,聞きます,ききます,kikimasu,ききます,kikimasu,kikimasu,True,True,mendengar/bertanya,MATCH
+4,見ます,みます,mimasu,みます,mimasu,mimasu,True,True,melihat,MATCH
+4,買います,かいます,kaimasu,かいます,kaimasu,kaimasu,True,True,membeli,MATCH
+4,会います,あいます,aimasu,あいます,aimasu,aimasu,True,True,bertemu,MATCH
+4,今,いま,ima,いま,ima,ima,True,True,sekarang,MATCH
+4,～時,～じ,~ji,,,,,,jam ~,SKIP_PLACEHOLDER
+4,～分,～ふん/ぷん,~fun/pun,,,,,,menit ~,SKIP_PLACEHOLDER
+4,半,はん,han,はん,han,han,True,True,setengah,MATCH
+4,午前,ごぜん,gozen,ごぜん,gozen,gozen,True,True,AM / pagi,MATCH
+4,午後,ごご,gogo,ごご,gogo,gogo,True,True,PM / sore,MATCH
+4,朝,あさ,asa,あさ,asa,asa,True,True,pagi,MATCH
+4,昼,ひる,hiru,ひる,hiru,hiru,True,True,siang,MATCH
+4,夜,よる,yoru,よる,yoru,yoru,True,True,malam,MATCH
+4,晩,ばん,ban,ばん,ban,ban,True,True,malam,MATCH
+4,毎朝,まいあさ,maiasa,まいあさ,maiasa,ma i asa,True,True,setiap pagi,MATCH
+4,毎晩,まいばん,maiban,まいばん,maiban,maiban,True,True,setiap malam,MATCH
+4,毎日,まいにち,mainichi,まいにち,mainichi,mainichi,True,True,setiap hari,MATCH
+4,毎週,まいしゅう,maishuu,まいしゅう,maishuu,ma i shuu,True,True,setiap minggu,MATCH
+4,毎月,まいつき,maitsuki,まいつき,maitsuki,ma itsuki,True,True,setiap bulan,MATCH
+4,毎年,まいとし,maitoshi,まいとし,maitoshi,ma itoshi,True,True,setiap tahun,MATCH
+4,月曜日,げつようび,getsuyoubi,げつようひ,getsuyou hi,getsu youbi,False,True,Senin,READING_MISMATCH
+4,火曜日,かようび,kayoubi,かようひ,kayou hi,kayou bi,False,True,Selasa,READING_MISMATCH
+4,水曜日,すいようび,suiyoubi,すいようひ,suiyou hi,sui youbi,False,True,Rabu,READING_MISMATCH
+4,木曜日,もくようび,mokuyoubi,もくようひ,mokuyou hi,moku youbi,False,True,Kamis,READING_MISMATCH
+4,金曜日,きんようび,kinyoubi,きんようひ,kin'you hi,kin youbi,False,True,Jumat,READING_MISMATCH
+4,土曜日,どようび,doyoubi,どようひ,doyou hi,do youbi,False,True,Sabtu,READING_MISMATCH
+4,日曜日,にちようび,nichiyoubi,にちようひ,nichiyou hi,nichi youbi,False,True,Minggu,READING_MISMATCH
+4,何曜日,なんようび,nan'youbi,なんようひ,nan'you hi,nan youbi,False,False,hari apa,READING_MISMATCH
+4,1日,ついたち,tsuitachi,か,1ka,tsuitachi,False,True,tanggal 1,READING_MISMATCH
+4,2日,ふつか,futsuka,か,2ka,futsu ka,False,True,tanggal 2,READING_MISMATCH
+4,3日,みっか,mikka,か,3ka,mik ka,False,True,tanggal 3,READING_MISMATCH
+4,4日,よっか,yokka,か,4ka,yok ka,False,True,tanggal 4,READING_MISMATCH
+4,5日,いつか,itsuka,か,5ka,itsu ka,False,True,tanggal 5,READING_MISMATCH
+4,6日,むいか,muika,か,6ka,mui ka,False,True,tanggal 6,READING_MISMATCH
+4,7日,なのか,nanoka,か,7ka,na no ka,False,True,tanggal 7,READING_MISMATCH
+4,8日,ようか,youka,か,8ka,you ka,False,True,tanggal 8,READING_MISMATCH
+4,9日,ここのか,kokonoka,か,9ka,koko no ka,False,True,tanggal 9,READING_MISMATCH
+4,10日,とおか,tooka,か,10ka,too ka,False,True,tanggal 10,READING_MISMATCH
+4,14日,じゅうよっか,juuyokka,か,14ka,juu yok ka,False,True,tanggal 14,READING_MISMATCH
+4,20日,はつか,hatsuka,か,20ka,wa tsu ka,False,False,tanggal 20,READING_MISMATCH
+4,24日,にじゅうよっか,nijuuyokka,か,24ka,ni juu yok ka,False,True,tanggal 24,READING_MISMATCH
+4,何日,なんにち,nannichi,なんにち,nan nichi,nan nichi,True,True,tanggal berapa,MATCH
+4,いつ,いつ,itsu,いつ,itsu,itsu,True,True,kapan,MATCH
+4,誕生日,たんじょうび,tanjoubi,たんじょうひ,tanjou hi,tanjou bi,False,True,ulang tahun,READING_MISMATCH
+4,普通,ふつう,futsuu,ふつう,futsuu,futsuu,True,True,biasa,MATCH
+4,急行,きゅうこう,kyuukou,きゅうこう,kyuukou,kyuu kou,True,True,kereta cepat,MATCH
+4,特急,とっきゅう,tokkyuu,とっきゅう,tokkyuu,tokkyuu,True,True,kereta super cepat,MATCH
+4,次,つぎ,tsugi,つぎ,tsugi,tsugi,True,True,berikutnya,MATCH
+5,行きます,いきます,ikimasu,いきます,ikimasu,ikimasu,True,True,pergi,MATCH
+5,来ます,きます,kimasu,きます,kimasu,kimasu,True,True,datang,MATCH
+5,帰ります,かえります,kaerimasu,かえります,kaerimasu,kaerimasu,True,True,pulang,MATCH
+5,学校,がっこう,gakkou,がっこう,gakkou,gakkou,True,True,sekolah,MATCH
+5,家,いえ,ie,いえ,ie,ie,True,True,rumah,MATCH
+5,会社,かいしゃ,kaisha,かいしゃ,kaisha,ka isha,True,True,perusahaan,MATCH
+5,駅,えき,eki,えき,eki,eki,True,True,stasiun,MATCH
+5,電車,でんしゃ,densha,でんしゃ,densha,densha,True,True,kereta listrik,MATCH
+5,地下鉄,ちかてつ,chikatetsu,ちかてつ,chikatetsu,chika tetsu,True,True,kereta bawah tanah,MATCH
+5,新幹線,しんかんせん,shinkansen,しんかんせん,shinkansen,shin ka n sen,True,True,kereta cepat,MATCH
+5,バス,バス,basu,ばす,basu,basu,True,True,bus,MATCH
+5,タクシー,タクシー,takushii,たくしー,takushii,takushii,True,True,taksi,MATCH
+5,自転車,じてんしゃ,jitensha,じてんしゃ,jitensha,jitensha,True,True,sepeda,MATCH
+5,飛行機,ひこうき,hikouki,ひこうき,hikou ki,hikouki,True,True,pesawat,MATCH
+5,船,ふね,fune,ふね,fune,fune,True,True,kapal,MATCH
+5,車,くるま,kuruma,くるま,kuruma,kuruma,True,True,mobil,MATCH
+5,歩いて,あるいて,aruite,あるいて,aruite,aruite,True,True,dengan berjalan kaki,MATCH
+5,一人で,ひとりで,hitoride,ひとりで,hitori de,hitori de,True,True,sendirian,MATCH
+5,旅行,りょこう,ryokou,りょこう,ryokou,ryokou,True,True,perjalanan wisata,MATCH
+5,切符,きっぷ,kippu,きっぷ,kippu,kippu,True,True,tiket,MATCH
+5,入口,いりぐち,iriguchi,いりぐち,iriguchi,iriguchi,True,True,pintu masuk,MATCH
+5,出口,でぐち,deguchi,でぐち,deguchi,de guchi,True,True,pintu keluar,MATCH
+5,空港,くうこう,kuukou,くうこう,kuukou,kuu kou,True,True,bandara,MATCH
+5,東京,とうきょう,toukyou,とうきょう,tokyo,toukyou,True,True,Tokyo,MATCH
+5,京都,きょうと,kyouto,きょうと,kyoto,kyou to,True,True,Kyoto,MATCH
+5,大阪,おおさか,oosaka,おおさか,osaka,oosaka,True,True,Osaka,MATCH
+5,去年,きょねん,kyonen,きょねん,kyonen,kyonen,True,True,tahun lalu,MATCH
+5,来週,らいしゅう,raishuu,らいしゅう,raishuu,raishuu,True,True,minggu depan,MATCH
+5,～月,～がつ,~gatsu,,,,,,bulan ~,SKIP_PLACEHOLDER
+5,何月,なんがつ,nangatsu,なんがつ,nan gatsu,nan gatsu,True,True,bulan berapa,MATCH
+5,友達,ともだち,tomodachi,ともだち,tomodachi,tomodachi,True,True,teman,MATCH
+5,家族,かぞく,kazoku,かぞく,kazoku,kazoku,True,True,keluarga,MATCH
+5,映画,えいが,eiga,えいが,eiga,eiga,True,True,film,MATCH
+5,見る,みる,miru,みる,miru,miru,True,True,melihat/menonton,MATCH
+5,何,なに,nani,なん,nan,nani,False,True,apa,READING_MISMATCH
+5,誰,だれ,dare,だれ,dare,dare,True,True,siapa,MATCH
+6,食べます,たべます,tabemasu,たべます,tabemasu,tabemasu,True,True,makan,MATCH
+6,飲みます,のみます,nomimasu,のみます,nomimasu,nomi masu,True,True,minum,MATCH
+6,吸います,すいます,suimasu,すいます,suimasu,suimasu,True,True,mengisap/merokok,MATCH
+6,見ます,みます,mimasu,みます,mimasu,mimasu,True,True,melihat/menonton,MATCH
+6,聞きます,ききます,kikimasu,ききます,kikimasu,kikimasu,True,True,mendengar/bertanya,MATCH
+6,読みます,よみます,yomimasu,よみます,yomimasu,yomimasu,True,True,membaca,MATCH
+6,書きます,かきます,kakimasu,かきます,kakimasu,kakimasu,True,True,menulis,MATCH
+6,買います,かいます,kaimasu,かいます,kaimasu,kaimasu,True,True,membeli,MATCH
+6,撮ります,とります,torimasu,とります,torimasu,torimasu,True,True,memotret,MATCH
+6,します,します,shimasu,します,shimasu,shimasu,True,True,melakukan,MATCH
+6,会います,あいます,aimasu,あいます,aimasu,aimasu,True,True,bertemu,MATCH
+6,ご飯,ごはん,gohan,ごはん,gohan,gohan,True,True,nasi/makanan,MATCH
+6,パン,パン,pan,ぱん,pan,pan,True,True,roti,MATCH
+6,卵,たまご,tamago,たまご,tamago,tamago,True,True,telur,MATCH
+6,肉,にく,niku,にく,niku,niku,True,True,daging,MATCH
+6,魚,さかな,sakana,さかな,sakana,sakana,True,True,ikan,MATCH
+6,野菜,やさい,yasai,やさい,yasai,yasai,True,True,sayuran,MATCH
+6,果物,くだもの,kudamono,くだもの,kudamono,kudamono,True,True,buah,MATCH
+6,水,みず,mizu,みず,mizu,mizu,True,True,air,MATCH
+6,お茶,おちゃ,ocha,おちゃ,ocha,ocha,True,True,teh,MATCH
+6,牛乳,ぎゅうにゅう,gyuunyuu,ぎゅうにゅう,gyuunyuu,gyuunyuu,True,True,susu,MATCH
+6,ジュース,ジュース,juusu,じゅーす,juusu,juusu,True,True,jus,MATCH
+6,ビール,ビール,biiru,びーる,biiru,biiru,True,True,bir,MATCH
+6,お酒,おさけ,osake,おさけ,osake,osake,True,True,minuman keras/sake,MATCH
+6,たばこ,たばこ,tabako,たばこ,tabako,tabako,True,True,rokok,MATCH
+6,手紙,てがみ,tegami,てがみ,tegami,tegami,True,True,surat,MATCH
+6,レポート,レポート,repooto,れぽーと,repooto,repooto,True,True,laporan,MATCH
+6,写真,しゃしん,shashin,しゃしん,shashin,shashin,True,True,foto,MATCH
+6,店,みせ,mise,みせ,mise,mise,True,True,toko,MATCH
+6,図書館,としょかん,toshokan,としょかん,toshokan,to shokan,True,True,perpustakaan,MATCH
+6,公園,こうえん,kouen,こうえん,kouen,kouen,True,True,taman,MATCH
+6,一緒に,いっしょに,issho ni,いっしょに,issho ni,issho ni,True,True,bersama-sama,MATCH
+6,それから,それから,sorekara,それから,sore kara,sore kara,True,True,setelah itu,MATCH
+6,後で,あとで,atode,あとで,ato de,ato de,True,True,nanti,MATCH
+7,切ります,きります,kirimasu,きります,kirimasu,kirimasu,True,True,memotong,MATCH
+7,送ります,おくります,okurimasu,おくります,okurimasu,okurimasu,True,True,mengirim,MATCH
+7,貸します,かします,kashimasu,かします,kashimasu,ka shimasu,True,True,meminjamkan,MATCH
+7,借ります,かります,karimasu,かります,karimasu,karimasu,True,True,meminjam,MATCH
+7,教えます,おしえます,oshiemasu,おしえます,oshiemasu,oshiemasu,True,True,mengajar/memberitahu,MATCH
+7,習います,ならいます,naraimasu,ならいます,naraimasu,naraimasu,True,True,belajar dari seseorang,MATCH
+7,あげます,あげます,agemasu,あげます,agemasu,agemasu,True,True,memberi,MATCH
+7,もらいます,もらいます,moraimasu,もらいます,moraimasu,moraimasu,True,True,menerima,MATCH
+7,くれます,くれます,kuremasu,くれます,kuremasu,kuremasu,True,True,memberi (ke saya),MATCH
+7,かけます,かけます,kakemasu,かけます,kakemasu,kakemasu,True,True,menelepon,MATCH
+7,はし,はし,hashi,はし,hashi,hashi,True,True,sumpit,MATCH
+7,スプーン,スプーン,supuun,すぷーん,supuun,supuun,True,True,sendok,MATCH
+7,フォーク,フォーク,fooku,ふぉーく,fooku,fooku,True,True,garpu,MATCH
+7,ナイフ,ナイフ,naifu,ないふ,naifu,naifu,True,True,pisau,MATCH
+7,はさみ,はさみ,hasami,はさみ,hasami,hasami,True,True,gunting,MATCH
+7,パソコン,パソコン,pasokon,ぱそこん,pasokon,pasokon,True,True,komputer,MATCH
+7,シャワー,シャワー,shawaa,しゃわー,shawaa,shawaa,True,True,pancuran,MATCH
+7,お金,おかね,okane,おかね,okane,oka ne,True,True,uang,MATCH
+7,切符,きっぷ,kippu,きっぷ,kippu,kippu,True,True,tiket,MATCH
+7,切手,きって,kitte,きって,kitte,kitte,True,True,perangko,MATCH
+7,葉書,はがき,hagaki,はがき,hagaki,hagaki,True,True,kartu pos,MATCH
+7,封筒,ふうとう,fuutou,ふうとう,fuutou,fuutou,True,True,amplop,MATCH
+7,速達,そくたつ,sokutatsu,そくたつ,sokutatsu,so kuta tsu,True,True,surat kilat,MATCH
+7,書留,かきとめ,kakitome,かきとめ,kakitome,kakitome,True,True,surat tercatat,MATCH
+7,英語,えいご,eigo,えいご,eigo,eigo,True,True,bahasa Inggris,MATCH
+7,日本語,にほんご,nihongo,にっぽんご,nippon go,nihongo,False,True,bahasa Jepang,READING_MISMATCH
+7,何,なに,nani,なん,nan,nani,False,True,apa,READING_MISMATCH
+7,手紙,てがみ,tegami,てがみ,tegami,tegami,True,True,surat,MATCH
+7,花,はな,hana,はな,hana,hana,True,True,bunga,MATCH
+7,プレゼント,プレゼント,purezento,ぷれぜんと,purezento,purezento,True,True,hadiah,MATCH
+7,荷物,にもつ,nimotsu,にもつ,nimotsu,nimotsu,True,True,barang bawaan,MATCH
+7,お土産,おみやげ,omiyage,おみやげ,omiyage,omiyage,True,True,oleh-oleh,MATCH
+7,もう,もう,mou,もう,mou,mou,True,True,sudah,MATCH
+7,まだ,まだ,mada,まだ,mada,mada,True,True,belum,MATCH
+7,どうぞ,どうぞ,douzo,どうぞ,douzo,douzo,True,True,silakan,MATCH
+8,大きい,おおきい,ookii,おおきい,ookii,ookii,True,True,besar,MATCH
+8,小さい,ちいさい,chiisai,ちいさい,chiisai,chiisai,True,True,kecil,MATCH
+8,新しい,あたらしい,atarashii,あたらしい,atarashii,atarashii,True,True,baru,MATCH
+8,古い,ふるい,furui,ふるい,furui,furui,True,True,lama/tua,MATCH
+8,いい,いい,ii,いい,ii,ii,True,True,bagus,MATCH
+8,悪い,わるい,warui,わるい,warui,warui,True,True,buruk,MATCH
+8,暑い,あつい,atsui,あつい,atsui,atsui,True,True,panas (cuaca),MATCH
+8,寒い,さむい,samui,さむい,samui,samui,True,True,dingin (cuaca),MATCH
+8,熱い,あつい,atsui,あつい,atsui,atsui,True,True,panas (benda),MATCH
+8,冷たい,つめたい,tsumetai,つめたい,tsumetai,tsumetai,True,True,dingin (benda),MATCH
+8,高い,たかい,takai,たかい,takai,takai,True,True,tinggi/mahal,MATCH
+8,安い,やすい,yasui,やすい,yasui,yasui,True,True,murah,MATCH
+8,低い,ひくい,hikui,ひくい,hikui,hikui,True,True,rendah,MATCH
+8,おもしろい,おもしろい,omoshiroi,おもしろい,omoshiroi,omoshiroi,True,True,menarik,MATCH
+8,おいしい,おいしい,oishii,おいしい,oishii,oishii,True,True,enak,MATCH
+8,忙しい,いそがしい,isogashii,いそがしい,isogashii,isogashii,True,True,sibuk,MATCH
+8,楽しい,たのしい,tanoshii,たのしい,tanoshii,tanoshii,True,True,menyenangkan,MATCH
+8,難しい,むずかしい,muzukashii,むずかしい,muzukashii,muzukashii,True,True,sulit,MATCH
+8,優しい,やさしい,yasashii,やさしい,yasashii,yasashii,True,True,baik/lembut,MATCH
+8,暇,ひま,hima,ひま,hima,hima,True,True,senggang,MATCH
+8,きれい,きれい,kirei,きれい,kirei,kirei,True,True,cantik/bersih,MATCH
+8,町,まち,machi,まち,machi,machi,True,True,kota,MATCH
+8,家,いえ,ie,いえ,ie,ie,True,True,rumah,MATCH
+8,生活,せいかつ,seikatsu,せいかつ,seikatsu,seikatsu,True,True,kehidupan,MATCH
+8,部屋,へや,heya,へや,heya,heya,True,True,kamar,MATCH
+8,日本,にほん,nihon,にっぽん,nippon,nihon,False,True,Jepang,READING_MISMATCH
+8,どんな,どんな,donna,どんな,donna,donna,True,True,bagaimana/seperti apa,MATCH
+8,どの,どの,dono,どの,dono,dono,True,True,yang mana,MATCH
+8,とても,とても,totemo,とても,totemo,totemo,True,True,sangat,MATCH
+8,あまり,あまり,amari,あまり,amari,amari,True,True,tidak terlalu,MATCH
+8,そして,そして,soshite,そして,soshite,soshite,True,True,dan,MATCH
+9,わかります,わかります,wakarimasu,わかります,wakarimasu,wakarimasu,True,True,mengerti,MATCH
+9,あります,あります,arimasu,あります,arimasu,arimasu,True,True,ada/memiliki,MATCH
+9,好き,すき,suki,すき,suki,suki,True,True,suka,MATCH
+9,嫌い,きらい,kirai,きらい,kirai,kirai,True,True,tidak suka,MATCH
+9,上手,じょうず,jouzu,じょうず,jouzu,jouzu,True,True,mahir,MATCH
+9,下手,へた,heta,へた,heta,heta,True,True,kurang mahir,MATCH
+9,音楽,おんがく,ongaku,おんがく,ongaku,ongaku,True,True,musik,MATCH
+9,歌,うた,uta,うた,uta,uta,True,True,lagu,MATCH
+9,スポーツ,スポーツ,supootsu,すぽーつ,supootsu,supootsu,True,True,olahraga,MATCH
+9,ダンス,ダンス,dansu,だんす,dansu,dansu,True,True,dansa,MATCH
+9,映画,えいが,eiga,えいが,eiga,eiga,True,True,film,MATCH
+9,旅行,りょこう,ryokou,りょこう,ryokou,ryokou,True,True,perjalanan,MATCH
+9,料理,りょうり,ryouri,りょうり,ryouri,ryouri,True,True,masakan,MATCH
+9,時間,じかん,jikan,じかん,jikan,jikan,True,True,waktu,MATCH
+9,用事,ようじ,youji,ようじ,youji,youji,True,True,urusan,MATCH
+9,約束,やくそく,yakusoku,やくそく,yakusoku,yakusoku,True,True,janji,MATCH
+9,趣味,しゅみ,shumi,しゅみ,shumi,shumi,True,True,hobi,MATCH
+9,家族,かぞく,kazoku,かぞく,kazoku,kazoku,True,True,keluarga,MATCH
+9,兄弟,きょうだい,kyoudai,きょうだい,kyoudai,kyoudai,True,True,saudara kandung,MATCH
+9,よく,よく,yoku,よく,yoku,yoku,True,True,sering,MATCH
+9,大体,だいたい,daitai,だいたい,daitai,daitai,True,True,kira-kira,MATCH
+9,少し,すこし,sukoshi,すこし,sukoshi,sukoshi,True,True,sedikit,MATCH
+9,全然,ぜんぜん,zenzen,ぜんぜん,zenzen,zenzen,True,True,sama sekali,MATCH
+9,どうして,どうして,doushite,どうして,dou shite,dou shite,True,True,mengapa,MATCH
+9,から,から,kara,から,kara,kara,True,True,karena,MATCH
+10,上,うえ,ue,うえ,ue,ue,True,True,atas,MATCH
+10,下,した,shita,した,shita,shita,True,True,bawah,MATCH
+10,前,まえ,mae,まえ,mae,ma e,True,True,depan,MATCH
+10,後ろ,うしろ,ushiro,うしろ,ushiro,ushiro,True,True,belakang,MATCH
+10,右,みぎ,migi,みぎ,migi,migi,True,True,kanan,MATCH
+10,左,ひだり,hidari,ひだり,hidari,hidari,True,True,kiri,MATCH
+10,中,なか,naka,なか,naka,naka,True,True,dalam,MATCH
+10,外,そと,soto,そと,soto,soto,True,True,luar,MATCH
+10,隣,となり,tonari,となり,tonari,tonari,True,True,sebelah,MATCH
+10,近く,ちかく,chikaku,ちかく,chikaku,chikaku,True,True,dekat,MATCH
+10,間,あいだ,aida,ま,ma,aida,False,True,antara,READING_MISMATCH
+10,机,つくえ,tsukue,つくえ,tsukue,tsukue,True,True,meja,MATCH
+10,ベッド,ベッド,beddo,べっど,beddo,beddo,True,True,tempat tidur,MATCH
+10,本棚,ほんだな,hondana,ほんだな,hondana,hon da na,True,True,rak buku,MATCH
+10,椅子,いす,isu,いす,isu,isu,True,True,kursi,MATCH
+10,車,くるま,kuruma,くるま,kuruma,kuruma,True,True,mobil,MATCH
+10,猫,ねこ,neko,ねこ,neko,neko,True,True,kucing,MATCH
+10,犬,いぬ,inu,いぬ,inu,inu,True,True,anjing,MATCH
+10,木,き,ki,き,ki,ki,True,True,pohon,MATCH
+10,花,はな,hana,はな,hana,hana,True,True,bunga,MATCH
+10,公園,こうえん,kouen,こうえん,kouen,kouen,True,True,taman,MATCH
+10,病院,びょういん,byouin,びょういん,byouin,byouin,True,True,rumah sakit,MATCH
+10,銀行,ぎんこう,ginkou,ぎんこう,ginkou,ginkou,True,True,bank,MATCH
+10,郵便局,ゆうびんきょく,yuubinkyoku,ゆうびんきょく,yuubin kyoku,yuubin kyoku,True,True,kantor pos,MATCH
+10,学校,がっこう,gakkou,がっこう,gakkou,gakkou,True,True,sekolah,MATCH
+10,喫茶店,きっさてん,kissaten,きっさてん,kissaten,kissaten,True,True,kedai kopi,MATCH
+10,駅,えき,eki,えき,eki,eki,True,True,stasiun,MATCH
+10,子供,こども,kodomo,こども,kodomo,kodomo,True,True,anak,MATCH
+10,男,おとこ,otoko,おとこ,otoko,otoko,True,True,laki-laki,MATCH
+10,女,おんな,onna,おんな,onna,onna,True,True,perempuan,MATCH
+11,います,います,imasu,います,imasu,imasu,True,True,ada (orang/hewan),MATCH
+11,かかります,かかります,kakarimasu,かかります,kakarimasu,kakarimasu,True,True,membutuhkan (waktu/uang),MATCH
+11,休みます,やすみます,yasumimasu,やすみます,yasumimasu,yasumimasu,True,True,meliburkan diri,MATCH
+11,一つ,ひとつ,hitotsu,ひとつ,hitotsu,hitotsu,True,True,satu (benda),MATCH
+11,二つ,ふたつ,futatsu,ふたつ,futatsu,futatsu,True,True,dua (benda),MATCH
+11,三つ,みっつ,mittsu,みっつ,mittsu,mittsu,True,True,tiga (benda),MATCH
+11,一人,ひとり,hitori,ひとり,hitori,hitori,True,True,satu orang,MATCH
+11,二人,ふたり,futari,ふたり,futari,futari,True,True,dua orang,MATCH
+11,一枚,いちまい,ichimai,いちまい,ichimai,ichimai,True,True,satu lembar,MATCH
+11,一台,いちだい,ichidai,いちだい,ichi dai,i chidai,True,True,satu unit (mesin/kendaraan),MATCH
+11,一回,いっかい,ikkai,いちかい,ichi kai,ik ka i,False,True,satu kali,READING_MISMATCH
+11,国,くに,kuni,くに,kuni,kuni,True,True,negara,MATCH
+11,週間,しゅうかん,shuukan,しゅうかん,shuukan,shuukan,True,True,... minggu (durasi),MATCH
+11,か月,かげつ,kagetsu,かげつ,kagetsu,kage tsu,True,True,... bulan (durasi),MATCH
+11,年,ねん,nen,ねん,nen,nen,True,True,... tahun (durasi),MATCH
+11,りんご,りんご,ringo,りんご,ringo,ringo,True,True,apel,MATCH
+11,みかん,みかん,mikan,みかん,mikan,mikan,True,True,jeruk mandarin,MATCH
+11,切手,きって,kitte,きって,kitte,kitte,True,True,perangko,MATCH
+11,葉書,はがき,hagaki,はがき,hagaki,hagaki,True,True,kartu pos,MATCH
+11,どのくらい,どのくらい,donokurai,どのくらい,dono kurai,dono kurai,True,True,berapa lama/banyak,MATCH
+11,いくつ,いくつ,ikutsu,いくつ,ikutsu,ikutsu,True,True,berapa buah,MATCH
+12,天気,てんき,tenki,てんき,tenki,tenki,True,True,cuaca,MATCH
+12,雨,あめ,ame,あめ,ame,ame,True,True,hujan,MATCH
+12,雪,ゆき,yuki,ゆき,yuki,yuki,True,True,salju,MATCH
+12,風,かぜ,kaze,かぜ,kaze,kaze,True,True,angin,MATCH
+12,季節,きせつ,kisetsu,きせつ,kisetsu,kisetsu,True,True,musim,MATCH
+12,春,はる,haru,はる,haru,haru,True,True,musim semi,MATCH
+12,夏,なつ,natsu,なつ,natsu,natsu,True,True,musim panas,MATCH
+12,秋,あき,aki,あき,aki,aki,True,True,musim gugur,MATCH
+12,冬,ふゆ,fuyu,ふゆ,fuyu,fuyu,True,True,musim dingin,MATCH
+12,料理,りょうり,ryouri,りょうり,ryouri,ryouri,True,True,masakan,MATCH
+12,果物,くだもの,kudamono,くだもの,kudamono,kudamono,True,True,buah,MATCH
+12,暖かい,あたたかい,atatakai,あたたかい,atatakai,atatakai,True,True,hangat,MATCH
+12,涼しい,すずしい,suzushii,すずしい,suzushii,suzushii,True,True,sejuk,MATCH
+12,暑い,あつい,atsui,あつい,atsui,atsui,True,True,panas (cuaca),MATCH
+12,寒い,さむい,samui,さむい,samui,samui,True,True,dingin (cuaca),MATCH
+12,速い,はやい,hayai,はやい,hayai,hayai,True,True,cepat (kecepatan),MATCH
+12,早い,はやい,hayai,はやい,hayai,hayai,True,True,awal/cepat (waktu),MATCH
+12,遅い,おそい,osoi,おそい,osoi,osoi,True,True,lambat/terlambat,MATCH
+12,多い,おおい,ooi,おおい,ooi,ooi,True,True,banyak,MATCH
+12,少ない,すくない,sukunai,すくない,sukunai,sukunai,True,True,sedikit,MATCH
+12,おいしい,おいしい,oishii,おいしい,oishii,oishii,True,True,enak,MATCH
+12,人気がある,にんきがある,ninki ga aru,にんきがある,ninki ga aru,ninki ga aru,True,True,populer,MATCH
+12,どちら,どちら,dochira,どちら,dochira,dochira,True,True,yang mana (2 pilihan),MATCH
+12,どれ,どれ,dore,どれ,dore,dore,True,True,yang mana (3+ pilihan),MATCH
+12,一番,いちばん,ichiban,いちばん,ichiban,ichiban,True,True,paling,MATCH
+12,ずっと,ずっと,zutto,ずっと,zutto,zutto,True,True,jauh lebih,MATCH
+13,欲しい,ほしい,hoshii,ほしい,hoshii,hoshii,True,True,ingin memiliki,MATCH
+13,遊ぶ,あそぶ,asobu,あそぶ,asobu,asobu,True,True,bermain,MATCH
+13,泳ぐ,およぐ,oyogu,およぐ,oyogu,oyogu,True,True,berenang,MATCH
+13,会う,あう,au,あう,au,au,True,True,bertemu,MATCH
+13,迎える,むかえる,mukaeru,むかえる,mukaeru,mukaeru,True,True,menjemput,MATCH
+13,行く,いく,iku,いく,iku,iku,True,True,pergi,MATCH
+13,帰る,かえる,kaeru,かえる,kaeru,kaeru,True,True,pulang,MATCH
+13,買い物,かいもの,kaimono,かいもの,kaimono,kaimono,True,True,belanja,MATCH
+13,食事,しょくじ,shokuji,しょくじ,shokuji,shokuji,True,True,makan,MATCH
+13,花見,はなみ,hanami,はなみ,hanami,hanami,True,True,melihat bunga sakura,MATCH
+13,紅葉,こうよう,kouyou,こうよう,kouyou,kou you,True,True,daun musim gugur,MATCH
+13,旅行,りょこう,ryokou,りょこう,ryokou,ryokou,True,True,perjalanan,MATCH
+13,温泉,おんせん,onsen,おんせん,onsen,onsen,True,True,pemandian air panas,MATCH
+13,海,うみ,umi,うみ,umi,umi,True,True,laut,MATCH
+13,山,やま,yama,やま,yama,yama,True,True,gunung,MATCH
+13,美術館,びじゅつかん,bijutsukan,びじゅつかん,bijutsukan,bijutsukan,True,True,museum seni,MATCH
+13,動物園,どうぶつえん,doubutsuen,どうぶつえん,doubutsuen,dou butsu e n,True,True,kebun binatang,MATCH
+13,お弁当,おべんとう,obentou,おべんとう,obento,obentou,True,True,bekal,MATCH
+13,楽しい,たのしい,tanoshii,たのしい,tanoshii,tanoshii,True,True,menyenangkan,MATCH
+13,寂しい,さびしい,sabishii,さびしい,sabishii,sabishii,True,True,sepi/kesepian,MATCH
+13,広い,ひろい,hiroi,ひろい,hiroi,hiroi,True,True,luas,MATCH
+13,狭い,せまい,semai,せまい,semai,semai,True,True,sempit,MATCH
+13,若い,わかい,wakai,わかい,wakai,wakai,True,True,muda,MATCH
+13,忙しい,いそがしい,isogashii,いそがしい,isogashii,isogashii,True,True,sibuk,MATCH
+14,急ぐ,いそぐ,isogu,いそぐ,isogu,isogu,True,True,bergegas,MATCH
+14,飛ぶ,とぶ,tobu,とぶ,tobu,tobu,True,True,terbang/melompat,MATCH
+14,死ぬ,しぬ,shinu,しぬ,shinu,shinu,True,True,mati,MATCH
+14,待つ,まつ,matsu,まつ,matsu,matsu,True,True,menunggu,MATCH
+14,売る,うる,uru,うる,uru,uru,True,True,menjual,MATCH
+14,話す,はなす,hanasu,はなす,hanasu,hanasu,True,True,berbicara,MATCH
+14,書く,かく,kaku,かく,kaku,kaku,True,True,menulis,MATCH
+14,泳ぐ,およぐ,oyogu,およぐ,oyogu,oyogu,True,True,berenang,MATCH
+14,遊ぶ,あそぶ,asobu,あそぶ,asobu,asobu,True,True,bermain,MATCH
+14,飲む,のむ,nomu,のむ,nomu,nomu,True,True,minum,MATCH
+14,読む,よむ,yomu,よむ,yomu,yomu,True,True,membaca,MATCH
+14,帰る,かえる,kaeru,かえる,kaeru,kaeru,True,True,pulang,MATCH
+14,消す,けす,kesu,けす,kesu,kesu,True,True,mematikan,MATCH
+14,つける,つける,tsukeru,つける,tsukeru,tsukeru,True,True,menyalakan,MATCH
+14,開ける,あける,akeru,あける,akeru,akeru,True,True,membuka,MATCH
+14,閉める,しめる,shimeru,しめる,shimeru,shimeru,True,True,menutup,MATCH
+14,手,て,te,て,te,te,True,True,tangan,MATCH
+14,駐車場,ちゅうしゃじょう,chuushajou,ちゅうしゃじょう,chuushajou,chuushajou,True,True,tempat parkir,MATCH
+14,教科書,きょうかしょ,kyoukasho,きょうかしょ,kyoukasho,kyoukasho,True,True,buku pelajaran,MATCH
+14,辞書,じしょ,jisho,じしょ,jisho,jisho,True,True,kamus,MATCH
+14,名前,なまえ,namae,なまえ,namae,namae,True,True,nama,MATCH
+14,住所,じゅうしょ,juusho,じゅうしょ,juusho,juusho,True,True,alamat,MATCH
+14,電話番号,でんわばんごう,denwabangou,でんわばんごう,denwa bangou,denwa bangou,True,True,nomor telepon,MATCH
+14,番号,ばんごう,bangou,ばんごう,bangou,bangou,True,True,nomor,MATCH
+15,住む,すむ,sumu,すむ,sumu,sumu,True,True,tinggal,MATCH
+15,知る,しる,shiru,しる,shiru,shiru,True,True,mengetahui,MATCH
+15,働く,はたらく,hataraku,はたらく,hataraku,hataraku,True,True,bekerja,MATCH
+15,覚える,おぼえる,oboeru,おぼえる,oboeru,oboeru,True,True,mengingat/menghafal,MATCH
+15,忘れる,わすれる,wasureru,わすれる,wasureru,wasureru,True,True,lupa,MATCH
+15,入る,はいる,hairu,はいる,hairu,hairu,True,True,masuk,MATCH
+15,出る,でる,deru,でる,deru,deru,True,True,keluar,MATCH
+15,乗る,のる,noru,のる,noru,noru,True,True,naik (kendaraan),MATCH
+15,降りる,おりる,oriru,おりる,oriru,oriru,True,True,turun (kendaraan),MATCH
+15,座る,すわる,suwaru,すわる,suwaru,suwaru,True,True,duduk,MATCH
+15,立つ,たつ,tatsu,たつ,tatsu,tatsu,True,True,berdiri,MATCH
+15,使う,つかう,tsukau,つかう,tsukau,tsukau,True,True,menggunakan,MATCH
+15,写真,しゃしん,shashin,しゃしん,shashin,shashin,True,True,foto,MATCH
+15,禁煙,きんえん,kin'en,きんえん,kin'en,kin e n,True,False,dilarang merokok,ROMAJI_DATA_MISMATCH
+15,席,せき,seki,せき,seki,seki,True,True,tempat duduk,MATCH
+15,規則,きそく,kisoku,きそく,kisoku,kisoku,True,True,peraturan,MATCH
+15,時間,じかん,jikan,じかん,jikan,jikan,True,True,waktu,MATCH
+16,思い出します,おもいだします,omoidashimasu,おもいだします,omoidashimasu,omoidashimasu,True,True,mengingat/mengenang,MATCH
+16,忘れます,わすれます,wasuremasu,わすれます,wasuremasu,wasuremasu,True,True,lupa,MATCH
+16,慌てます,あわてます,awatemasu,あわてます,awatemasu,awatemasu,True,True,panik/tergesa-gesa,MATCH
+16,捨てます,すてます,sutemasu,すてます,sutemasu,sutemasu,True,True,membuang,MATCH
+16,残業します,ざんぎょうします,zangyoushimasu,ざんぎょうします,zangyou shimasu,zan gyou shimasu,True,True,kerja lembur,MATCH
+16,出張します,しゅっちょうします,shucchoushimasu,しゅっちょうします,shutchou shimasu,shutchou shimasu,True,False,perjalanan dinas,ROMAJI_DATA_MISMATCH
+16,連絡します,れんらくします,renrakushimasu,れんらくします,renraku shimasu,renraku shimasu,True,True,menghubungi,MATCH
+16,眠い,ねむい,nemui,ねむい,nemui,nemui,True,True,mengantuk,MATCH
+16,強い,つよい,tsuyoi,つよい,tsuyoi,tsuyoi,True,True,kuat,MATCH
+16,弱い,よわい,yowai,よわい,yowai,yowai,True,True,lemah,MATCH
+16,優しい,やさしい,yasashii,やさしい,yasashii,yasashii,True,True,baik hati,MATCH
+16,残念,ざんねん,zannen,ざんねん,zannen,zannen,True,True,sayang/disayangkan,MATCH
+16,おかしい,おかしい,okashii,おかしい,okashii,okashii,True,True,aneh/lucu,MATCH
+16,規則,きそく,kisoku,きそく,kisoku,kisoku,True,True,peraturan,MATCH
+16,禁煙,きんえん,kin'en,きんえん,kin'en,kin e n,True,False,dilarang merokok,ROMAJI_DATA_MISMATCH
+16,席,せき,seki,せき,seki,seki,True,True,tempat duduk,MATCH
+16,旅行会社,りょこうがいしゃ,ryokougaisha,りょこうかいしゃ,ryokou kaisha,ryokou ga isha,False,True,agen perjalanan,READING_MISMATCH
+16,事務所,じむしょ,jimusho,じむしょ,jimusho,ji musho,True,True,kantor,MATCH
+16,喫茶店,きっさてん,kissaten,きっさてん,kissaten,kissaten,True,True,kedai kopi,MATCH
+16,駐車場,ちゅうしゃじょう,chuushajou,ちゅうしゃじょう,chuushajou,chuushajou,True,True,tempat parkir,MATCH
+16,美術館,びじゅつかん,bijutsukan,びじゅつかん,bijutsukan,bijutsukan,True,True,museum seni,MATCH
+16,赤ちゃん,あかちゃん,akachan,あかちゃん,akachan,akachan,True,True,bayi,MATCH
+16,宇宙,うちゅう,uchuu,うちゅう,uchuu,uchuu,True,True,luar angkasa,MATCH
+16,社長,しゃちょう,shachou,しゃちょう,shachou,sha chou,True,True,direktur,MATCH
+16,課長,かちょう,kachou,かちょう,kachou,kachou,True,True,kepala seksi,MATCH
+16,部長,ぶちょう,buchou,ぶちょう,buchou,buchou,True,True,kepala bagian,MATCH
+16,それに,それに,soreni,それに,sore ni,sore ni,True,True,selain itu,MATCH
+16,それで,それで,sorede,それで,sore de,sore de,True,True,oleh karena itu,MATCH
+16,お世話になりました,おせわになりました,osewa ni narimashita,おせわになりました,osewa ni narimashita,osewa ni narimashita,True,True,terima kasih atas bantuannya,MATCH
+16,失礼します,しつれいします,shitsureishimasu,しつれいします,shitsurei shimasu,shitsurei shimasu,True,True,permisi,MATCH
+16,気をつけて,きをつけて,ki o tsukete,きをつけて,ki o tsukete,ki o tsukete,True,True,hati-hati,MATCH
+16,元気でね,げんきでね,genki de ne,げんきでね,genki de ne,genki de ne,True,True,jaga diri ya,MATCH
+16,また連絡します,またれんらくします,mata renrakushimasu,またれんらくします,mata renraku shimasu,mata renraku shimasu,True,True,nanti saya hubungi lagi,MATCH
+17,覚えます,おぼえます,oboemasu,おぼえます,oboemasu,oboemasu,True,True,menghafal,MATCH
+17,忘れます,わすれます,wasuremasu,わすれます,wasuremasu,wasuremasu,True,True,lupa,MATCH
+17,なくします,なくします,nakushimasu,なくします,nakushimasu,nakushimasu,True,True,kehilangan,MATCH
+17,払います,はらいます,haraimasu,はらいます,haraimasu,haraimasu,True,True,membayar,MATCH
+17,返します,かえします,kaeshimasu,かえします,kaeshimasu,kaeshimasu,True,True,mengembalikan,MATCH
+17,出かけます,でかけます,dekakemasu,でかけます,dekakemasu,dekakemasu,True,True,keluar rumah,MATCH
+17,脱ぎます,ぬぎます,nugimasu,ぬぎます,nugimasu,nugimasu,True,True,melepas (pakaian/sepatu),MATCH
+17,持って行きます,もっていきます,motte ikimasu,もっていきます,motte ikimasu,motte ikimasu,True,True,membawa pergi,MATCH
+17,持って来ます,もってきます,motte kimasu,もってきます,motte kimasu,motte kimasu,True,True,membawa datang,MATCH
+17,心配します,しんぱいします,shinpaishimasu,しんぱいします,shinpai shimasu,shinpai shimasu,True,True,khawatir,MATCH
+17,残業します,ざんぎょうします,zangyoushimasu,ざんぎょうします,zangyou shimasu,zan gyou shimasu,True,True,kerja lembur,MATCH
+17,出張します,しゅっちょうします,shucchoushimasu,しゅっちょうします,shutchou shimasu,shutchou shimasu,True,False,perjalanan dinas,ROMAJI_DATA_MISMATCH
+17,大切な,たいせつな,taisetsuna,たいせつな,taisetsu na,taisetsu na,True,True,penting,MATCH
+17,大丈夫な,だいじょうぶな,daijoubuna,だいじょうぶな,daijoubu na,daijoubu na,True,True,tidak apa-apa/aman,MATCH
+17,危ない,あぶない,abunai,あぶない,abunai,abunai,True,True,berbahaya,MATCH
+17,安全な,あんぜんな,anzenna,あんぜんな,anzen na,anzen na,True,True,aman,MATCH
+17,禁煙,きんえん,kin'en,きんえん,kin'en,kin e n,True,False,dilarang merokok,ROMAJI_DATA_MISMATCH
+17,規則,きそく,kisoku,きそく,kisoku,kisoku,True,True,peraturan,MATCH
+17,期限,きげん,kigen,きげん,kigen,kigen,True,True,batas waktu,MATCH
+17,宿題,しゅくだい,shukudai,しゅくだい,shukudai,shuku da i,True,True,pekerjaan rumah,MATCH
+17,財布,さいふ,saifu,さいふ,saifu,saifu,True,True,dompet,MATCH
+17,鍵,かぎ,kagi,かぎ,kagi,kagi,True,True,kunci,MATCH
+17,服,ふく,fuku,ふく,fuku,fuku,True,True,pakaian,MATCH
+17,書類,しょるい,shorui,しょるい,shorui,shorui,True,True,dokumen,MATCH
+17,理由,りゆう,riyuu,りゆう,riyuu,riyuu,True,True,alasan,MATCH
+17,お先に,おさきに,osakini,おさきに,osaki ni,osaki ni,True,True,duluan,MATCH
+17,お疲れ様でした,おつかれさまでした,otsukaresama deshita,おつかれさまでした,otsukaresama deshita,otsukaresama deshita,True,True,terima kasih atas kerja kerasnya,MATCH
+17,大変ですね,たいへんですね,taihen desu ne,たいへんですね,taihen desu ne,taihen desu ne,True,True,berat ya,MATCH
+18,できます,できます,dekimasu,できます,dekimasu,dekimasu,True,True,bisa/mampu,MATCH
+18,洗います,あらいます,araimasu,あらいます,araimasu,araimasu,True,True,mencuci,MATCH
+18,弾きます,ひきます,hikimasu,ひきます,hikimasu,hikimasu,True,True,memainkan (alat musik),MATCH
+18,歌います,うたいます,utaimasu,うたいます,utaimasu,utaimasu,True,True,bernyanyi,MATCH
+18,集めます,あつめます,atsumemasu,あつめます,atsumemasu,atsumemasu,True,True,mengumpulkan,MATCH
+18,捨てます,すてます,sutemasu,すてます,sutemasu,sutemasu,True,True,membuang,MATCH
+18,引きます,ひきます,hikimasu,ひきます,hikimasu,hikimasu,True,True,menarik,MATCH
+18,換えます,かえます,kaemasu,かえます,kaemasu,kaemasu,True,True,menukar,MATCH
+18,練習します,れんしゅうします,renshuushimasu,れんしゅうします,renshuu shimasu,renshuu shimasu,True,True,latihan,MATCH
+18,掃除します,そうじします,soujishimasu,そうじします,souji shimasu,souji shimasu,True,True,membersihkan,MATCH
+18,洗濯します,せんたくします,sentakushimasu,せんたくします,sentaku shimasu,sentaku shimasu,True,True,mencuci pakaian,MATCH
+18,趣味,しゅみ,shumi,しゅみ,shumi,shumi,True,True,hobi,MATCH
+18,興味,きょうみ,kyoumi,きょうみ,kyoumi,kyoumi,True,True,minat,MATCH
+18,夢,ゆめ,yume,ゆめ,yume,yume,True,True,mimpi,MATCH
+18,資格,しかく,shikaku,しかく,shikaku,shikaku,True,True,kualifikasi,MATCH
+18,経験,けいけん,keiken,けいけん,keiken,keiken,True,True,pengalaman,MATCH
+18,免許,めんきょ,menkyo,めんきょ,menkyo,men kyo,True,True,SIM/izin,MATCH
+18,歯,は,ha,は,ha,wa,True,False,gigi,ROMAJI_DATA_MISMATCH
+18,磨きます,みがきます,migakimasu,みがきます,migakimasu,migakimasu,True,True,menyikat (gigi),MATCH
+18,寝る前,ねるまえ,neru mae,ねるまえ,neru mae,neru mae,True,True,sebelum tidur,MATCH
+18,必ず,かならず,kanarazu,かならず,kanarazu,kanarazu,True,True,pasti,MATCH
+18,特に,とくに,toku ni,とくに,tokuni,tokuni,True,True,terutama,MATCH
+19,登ります,のぼります,noborimasu,のぼります,noborimasu,noborimasu,True,True,mendaki,MATCH
+19,泊まります,とまります,tomarimasu,とまります,tomarimasu,tomarimasu,True,True,menginap,MATCH
+19,参加します,さんかします,sankashimasu,さんかします,sanka shimasu,sanka shimasu,True,True,berpartisipasi,MATCH
+19,持って行きます,もっていきます,motte ikimasu,もっていきます,motte ikimasu,motte ikimasu,True,True,membawa pergi,MATCH
+19,疲れます,つかれます,tsukaremasu,つかれます,tsukaremasu,tsukaremasu,True,True,lelah,MATCH
+19,太ります,ふとります,futorimasu,ふとります,futorimasu,futorimasu,True,True,menjadi gemuk,MATCH
+19,痩せます,やせます,yasemasu,やせます,yasemasu,yasemasu,True,True,menjadi kurus,MATCH
+19,飼います,かいます,kaimasu,かいます,kaimasu,kaimasu,True,True,memelihara,MATCH
+19,鳴ります,なります,narimasu,なります,narimasu,narimasu,True,True,berbunyi,MATCH
+19,役に立ちます,やくにたちます,yaku ni tachimasu,やくにたちます,yaku ni tachimasu,yaku ni tachimasu,True,True,bermanfaat,MATCH
+19,勝ちます,かちます,kachimasu,かちます,kachimasu,kachimasu,True,True,menang,MATCH
+19,負けます,まけます,makemasu,まけます,makemasu,makemasu,True,True,kalah,MATCH
+19,お祭り,おまつり,omatsuri,おまつり,omatsuri,omatsuri,True,True,festival,MATCH
+19,神社,じんじゃ,jinja,じんじゃ,jinja,jinja,True,True,kuil Shinto,MATCH
+19,お寺,おてら,otera,おてら,otera,otera,True,True,kuil Buddha,MATCH
+19,一度,いちど,ichido,いちど,ichi do,ichi do,True,True,sekali,MATCH
+19,一度も,いちども,ichido mo,いちども,ichi do mo,ichi do mo,True,True,tidak pernah sama sekali,MATCH
+19,昔,むかし,mukashi,むかし,mukashi,mukashi,True,True,dahulu,MATCH
+19,昔々,むかしむかし,mukashi mukashi,むかしむかし,mukashimukashi,mukashimukashi,True,True,pada zaman dahulu kala,MATCH
+19,最近,さいきん,saikin,さいきん,saikin,saikin,True,True,akhir-akhir ini,MATCH
+19,先月,せんげつ,sengetsu,せんげつ,sengetsu,sengetsu,True,True,bulan lalu,MATCH
+19,今月,こんげつ,kongetsu,こんげつ,kongetsu,kon getsu,True,True,bulan ini,MATCH
+19,来月,らいげつ,raigetsu,らいげつ,raigetsu,rai getsu,True,True,bulan depan,MATCH
+19,去年,きょねん,kyonen,きょねん,kyonen,kyonen,True,True,tahun lalu,MATCH
+19,今年,ことし,kotoshi,ことし,kotoshi,kotoshi,True,True,tahun ini,MATCH
+19,来年,らいねん,rainen,らいねん,rainen,rai nen,True,True,tahun depan,MATCH
+20,普通形,ふつうけい,futsuukei,ふつうがた,futsuugata,futsuu kei,False,True,bentuk biasa,READING_MISMATCH
+20,丁寧形,ていねいけい,teineikei,ていねいけい,teineikei,teinei kei,True,True,bentuk sopan,MATCH
+20,会話,かいわ,kaiwa,かいわ,kaiwa,ka iwa,True,True,percakapan,MATCH
+20,意見,いけん,iken,いけん,iken,iken,True,True,pendapat,MATCH
+20,思います,おもいます,omoimasu,おもいます,omoimasu,omoimasu,True,True,berpikir,MATCH
+20,言います,いいます,iimasu,いいます,iimasu,iimasu,True,True,mengatakan,MATCH
+20,話します,はなします,hanashimasu,はなします,hanashimasu,hanashimasu,True,True,berbicara,MATCH
+20,読みます,よみます,yomimasu,よみます,yomimasu,yomimasu,True,True,membaca,MATCH
+20,書きます,かきます,kakimasu,かきます,kakimasu,kakimasu,True,True,menulis,MATCH
+20,聞きます,ききます,kikimasu,ききます,kikimasu,kikimasu,True,True,mendengar,MATCH
+20,見ます,みます,mimasu,みます,mimasu,mimasu,True,True,melihat,MATCH
+20,食べます,たべます,tabemasu,たべます,tabemasu,tabemasu,True,True,makan,MATCH
+20,飲みます,のみます,nomimasu,のみます,nomimasu,nomi masu,True,True,minum,MATCH
+20,来ます,きます,kimasu,きます,kimasu,kimasu,True,True,datang,MATCH
+20,します,します,shimasu,します,shimasu,shimasu,True,True,melakukan,MATCH
+20,忙しい,いそがしい,isogashii,いそがしい,isogashii,isogashii,True,True,sibuk,MATCH
+20,暇,ひま,hima,ひま,hima,hima,True,True,senggang,MATCH
+20,いい,いい,ii,いい,ii,ii,True,True,bagus,MATCH
+20,悪い,わるい,warui,わるい,warui,warui,True,True,buruk,MATCH
+20,高い,たかい,takai,たかい,takai,takai,True,True,mahal/tinggi,MATCH
+20,安い,やすい,yasui,やすい,yasui,yasui,True,True,murah,MATCH
+20,静か,しずか,shizuka,しずか,shizuka,shizuka,True,True,tenang,MATCH
+20,にぎやか,にぎやか,nigiyaka,にぎやか,nigiyaka,nigiyaka,True,True,ramai,MATCH
+20,学生,がくせい,gakusei,がくせい,gakusei,gaku sei,True,True,pelajar,MATCH
+20,先生,せんせい,sensei,せんせい,sensei,sensei,True,True,guru,MATCH
+20,雨,あめ,ame,あめ,ame,ame,True,True,hujan,MATCH
+20,降る,ふる,furu,ふる,furu,furu,True,True,turun (hujan),MATCH
+21,思います,おもいます,omoimasu,おもいます,omoimasu,omoimasu,True,True,berpikir,MATCH
+21,言います,いいます,iimasu,いいます,iimasu,iimasu,True,True,mengatakan,MATCH
+21,足ります,たります,tarimasu,たります,tarimasu,tarimasu,True,True,cukup,MATCH
+21,勝ちます,かちます,kachimasu,かちます,kachimasu,kachimasu,True,True,menang,MATCH
+21,負けます,まけます,makemasu,まけます,makemasu,makemasu,True,True,kalah,MATCH
+21,あります,あります,arimasu,あります,arimasu,arimasu,True,True,ada (waktu/uang),MATCH
+21,天気予報,てんきよほう,tenkiyohou,てんきよほう,tenki yohou,tenki yohou,True,True,prakiraan cuaca,MATCH
+21,雨,あめ,ame,あめ,ame,ame,True,True,hujan,MATCH
+21,雪,ゆき,yuki,ゆき,yuki,yuki,True,True,salju,MATCH
+21,風,かぜ,kaze,かぜ,kaze,kaze,True,True,angin,MATCH
+21,天気,てんき,tenki,てんき,tenki,tenki,True,True,cuaca,MATCH
+21,理由,りゆう,riyuu,りゆう,riyuu,riyuu,True,True,alasan,MATCH
+21,旅行,りょこう,ryokou,りょこう,ryokou,ryokou,True,True,perjalanan,MATCH
+21,予定,よてい,yotei,よてい,yotei,yotei,True,True,rencana,MATCH
+21,約束,やくそく,yakusoku,やくそく,yakusoku,yakusoku,True,True,janji,MATCH
+21,ニュース,ニュース,nyuusu,にゅーす,nyuusu,nyuusu,True,True,berita,MATCH
+21,会議,かいぎ,kaigi,かいぎ,kaigi,kaigi,True,True,rapat,MATCH
+21,台風,たいふう,taifuu,たいふう,taifuu,tai fuu,True,True,topan,MATCH
+21,たぶん,たぶん,tabun,たぶん,tabun,tabun,True,True,mungkin,MATCH
+22,住みます,すみます,sumimasu,すみます,sumimasu,sumimasu,True,True,tinggal,MATCH
+22,作ります,つくります,tsukurimasu,つくります,tsukurimasu,tsukurimasu,True,True,membuat,MATCH
+22,売ります,うります,urimasu,うります,urimasu,urimasu,True,True,menjual,MATCH
+22,着ます,きます,kimasu,きます,kimasu,kimasu,True,True,memakai (pakaian),MATCH
+22,知ります,しります,shirimasu,しります,shirimasu,shirimasu,True,True,mengetahui,MATCH
+22,持ちます,もちます,mochimasu,もちます,mochimasu,mochimasu,True,True,membawa/memegang,MATCH
+22,引っ越します,ひっこします,hikkoshimasu,ひっこします,hikkoshimasu,hikkoshimasu,True,True,pindah rumah,MATCH
+22,かけます,かけます,kakemasu,かけます,kakemasu,kakemasu,True,True,menelepon,MATCH
+22,飾ります,かざります,kazarimasu,かざります,kazarimasu,kazarimasu,True,True,menghias,MATCH
+22,似合います,にあいます,niaimasu,にあいます,niaimasu,ni aimasu,True,True,cocok (pakaian),MATCH
+22,建物,たてもの,tatemono,たてもの,tatemono,tatemono,True,True,bangunan,MATCH
+22,商品,しょうひん,shouhin,しょうひん,shouhin,shou hin,True,True,produk,MATCH
+22,場所,ばしょ,basho,ばしょ,basho,basho,True,True,tempat,MATCH
+22,道具,どうぐ,dougu,どうぐ,dougu,dougu,True,True,alat,MATCH
+22,人形,にんぎょう,ningyou,にんぎょう,ningyou,ningyou,True,True,boneka,MATCH
+22,機械,きかい,kikai,きかい,kikai,kikai,True,True,mesin,MATCH
+22,本,ほん,hon,ほん,hon,hon,True,True,buku,MATCH
+22,人,ひと,hito,ひと,hito,hito,True,True,orang,MATCH
+23,聞きます,ききます,kikimasu,ききます,kikimasu,kikimasu,True,True,mendengar/bertanya,MATCH
+23,回します,まわします,mawashimasu,まわします,mawashimasu,mawashimasu,True,True,memutar,MATCH
+23,押します,おします,oshimasu,おします,oshimasu,oshimasu,True,True,menekan,MATCH
+23,開きます,あきます,akimasu,ひらきます,hirakimasu,akimasu,False,True,terbuka,READING_MISMATCH
+23,閉まります,しまります,shimarimasu,しまります,shimarimasu,shimarimasu,True,True,tertutup,MATCH
+23,曲がります,まがります,magarimasu,まがります,magarimasu,magarimasu,True,True,berbelok,MATCH
+23,渡ります,わたります,watarimasu,わたります,watarimasu,watarimasu,True,True,menyeberang,MATCH
+23,取ります,とります,torimasu,とります,torimasu,torimasu,True,True,mengambil,MATCH
+23,故障,こしょう,koshou,こしょう,koshou,koshou,True,True,kerusakan,MATCH
+23,交差点,こうさてん,kousaten,こうさてん,kousa ten,kou sate n,True,True,persimpangan,MATCH
+23,信号,しんごう,shingou,しんごう,shingou,shingou,True,True,lampu lalu lintas,MATCH
+23,角,かど,kado,かく,kaku,ka do,False,True,sudut,READING_MISMATCH
+23,道,みち,michi,みち,michi,michi,True,True,jalan,MATCH
+23,地図,ちず,chizu,ちず,chizu,chizu,True,True,peta,MATCH
+23,ボタン,ボタン,botan,ぼたん,botan,botan,True,True,tombol,MATCH
+23,説明書,せつめいしょ,setsumeisho,せつめいしょ,setsumeisho,setsumeisho,True,True,buku petunjuk,MATCH
+23,自動,じどう,jidou,じどう,jidou,jidou,True,True,otomatis,MATCH
+24,くれます,くれます,kuremasu,くれます,kuremasu,kuremasu,True,True,memberi (ke saya),MATCH
+24,あげます,あげます,agemasu,あげます,agemasu,agemasu,True,True,memberi,MATCH
+24,もらいます,もらいます,moraimasu,もらいます,moraimasu,moraimasu,True,True,menerima,MATCH
+24,手伝います,てつだいます,tetsudaimasu,てつだいます,tetsudaimasu,tetsudaimasu,True,True,membantu,MATCH
+24,直します,なおします,naoshimasu,なおします,naoshimasu,naoshimasu,True,True,memperbaiki,MATCH
+24,教えます,おしえます,oshiemasu,おしえます,oshiemasu,oshiemasu,True,True,mengajari,MATCH
+24,紹介します,しょうかいします,shoukaishimasu,しょうかいします,shoukai shimasu,shoukai shimasu,True,True,memperkenalkan,MATCH
+24,案内します,あんないします,annaishimasu,あんないします,annai shimasu,annai shimasu,True,True,memandu,MATCH
+24,送ります,おくります,okurimasu,おくります,okurimasu,okurimasu,True,True,mengantar/mengirim,MATCH
+24,親,おや,oya,おや,oya,oya,True,True,orang tua,MATCH
+24,兄,あに,ani,あに,ani,a ni,True,True,kakak laki-laki,MATCH
+24,姉,あね,ane,あね,ane,a ne,True,True,kakak perempuan,MATCH
+24,弟,おとうと,otouto,おとうと,otouto,otouto,True,True,adik laki-laki,MATCH
+24,妹,いもうと,imouto,いもうと,imouto,imouto,True,True,adik perempuan,MATCH
+24,使い方,つかいかた,tsukaikata,つかいかた,tsukaikata,tsukaikata,True,True,cara pakai,MATCH
+24,パソコン,パソコン,pasokon,ぱそこん,pasokon,pasokon,True,True,komputer,MATCH
+25,考えます,かんがえます,kangaemasu,かんがえます,kangaemasu,kangaemasu,True,True,memikirkan,MATCH
+25,着きます,つきます,tsukimasu,つきます,tsukimasu,tsukimasu,True,True,tiba,MATCH
+25,太ります,ふとります,futorimasu,ふとります,futorimasu,futorimasu,True,True,menjadi gemuk,MATCH
+25,痩せます,やせます,yasemasu,やせます,yasemasu,yasemasu,True,True,menjadi kurus,MATCH
+25,届きます,とどきます,todokimasu,とどきます,todokimasu,todokimasu,True,True,sampai/terkirim,MATCH
+25,引きます,ひきます,hikimasu,ひきます,hikimasu,hikimasu,True,True,menarik,MATCH
+25,変わります,かわります,kawarimasu,かわります,kawarimasu,kawarimasu,True,True,berubah,MATCH
+25,もし,もし,moshi,もし,moshi,moshi,True,True,seandainya,MATCH
+25,場合,ばあい,baai,ばあい,baai,baai,True,True,kasus/keadaan,MATCH
+25,条件,じょうけん,jouken,じょうけん,jouken,jouken,True,True,syarat,MATCH
+25,試合,しあい,shiai,しあい,shiai,shiai,True,True,pertandingan,MATCH
+25,中止,ちゅうし,chuushi,ちゅうし,chuushi,chuushi,True,True,pembatalan,MATCH
+25,時間,じかん,jikan,じかん,jikan,jikan,True,True,waktu,MATCH
+25,都合,つごう,tsugou,つごう,tsugou,tsugou,True,True,keadaan/jadwal,MATCH
+25,間に合います,まにあいます,maniaimasu,まにあいます,maniaimasu,maniaimasu,True,True,tepat waktu,MATCH
+25,遅れます,おくれます,okuremasu,おくれます,okuremasu,okuremasu,True,True,terlambat,MATCH
+25,続けます,つづけます,tsuzukemasu,つづけます,tsuzukemasu,tsuzukemasu,True,True,melanjutkan,MATCH
+25,変えます,かえます,kaemasu,かえます,kaemasu,kaemasu,True,True,mengubah,MATCH
+25,選びます,えらびます,erabimasu,えらびます,erabimasu,erabimasu,True,True,memilih,MATCH
+25,決めます,きめます,kimemasu,きめます,kimemasu,kimemasu,True,True,memutuskan,MATCH
+26,見ます,みます,mimasu,みます,mimasu,mimasu,True,True,melihat,MATCH
+26,聞きます,ききます,kikimasu,ききます,kikimasu,kikimasu,True,True,mendengar/bertanya,MATCH
+26,話します,はなします,hanashimasu,はなします,hanashimasu,hanashimasu,True,True,berbicara,MATCH
+26,調べます,しらべます,shirabemasu,しらべます,shirabemasu,shirabemasu,True,True,memeriksa/menyelidiki,MATCH
+26,直します,なおします,naoshimasu,なおします,naoshimasu,naoshimasu,True,True,memperbaiki,MATCH
+26,熱,ねつ,netsu,ねつ,netsu,netsu,True,True,demam,MATCH
+26,病気,びょうき,byouki,びょうき,byouki,byouki,True,True,penyakit,MATCH
+26,薬,くすり,kusuri,くすり,kusuri,kusuri,True,True,obat,MATCH
+26,入院します,にゅういんします,nyuuinshimasu,にゅういんします,nyuuin shimasu,nyuuin shimasu,True,True,masuk rumah sakit,MATCH
+26,退院します,たいいんします,taiinshimasu,たいいんします,taiin shimasu,tai in shimasu,True,True,keluar rumah sakit,MATCH
+26,忘れ物,わすれもの,wasuremono,わすれもの,wasuremono,wasuremono,True,True,barang tertinggal,MATCH
+26,届きます,とどきます,todokimasu,とどきます,todokimasu,todokimasu,True,True,sampai/terkirim,MATCH
+26,警察,けいさつ,keisatsu,けいさつ,keisatsu,keisatsu,True,True,polisi,MATCH
+26,交番,こうばん,kouban,こうばん,kouban,kou ban,True,True,pos polisi,MATCH
+26,事故,じこ,jiko,じこ,jiko,jiko,True,True,kecelakaan,MATCH
+26,怪我,けが,kega,けが,kega,kega,True,True,luka/cedera,MATCH
+26,どうしたんですか,どうしたんですか,doushitandesuka,どうしたんですか,dou shita n desu ka,dou shita n desu ka,True,True,ada apa?/kenapa?,MATCH
+26,説明,せつめい,setsumei,せつめい,setsumei,setsumei,True,True,penjelasan,MATCH
+27,見えます,みえます,miemasu,みえます,miemasu,miemasu,True,True,terlihat,MATCH
+27,聞こえます,きこえます,kikoemasu,きこえます,kikoemasu,kikoemasu,True,True,terdengar,MATCH
+27,できます,できます,dekimasu,できます,dekimasu,dekimasu,True,True,bisa/terbentuk,MATCH
+27,走ります,はしります,hashirimasu,はしります,hashirimasu,hashirimasu,True,True,berlari,MATCH
+27,捕まえます,つかまえます,tsukamaemasu,つかまえます,tsukamaemasu,tsukamaemasu,True,True,menangkap,MATCH
+27,取ります,とります,torimasu,とります,torimasu,torimasu,True,True,mengambil,MATCH
+27,逃げます,にげます,nigemasu,にげます,nigemasu,nigemasu,True,True,kabur/melarikan diri,MATCH
+27,建てます,たてます,tatemasu,たてます,tatemasu,tatemasu,True,True,membangun,MATCH
+27,市場,いちば,ichiba,しじょう,shijou,ichiba,False,True,pasar,READING_MISMATCH
+27,屋上,おくじょう,okujou,おくじょう,okujou,okujou,True,True,atap gedung,MATCH
+27,景色,けしき,keshiki,けしき,keshiki,keshiki,True,True,pemandangan,MATCH
+27,音,おと,oto,おと,oto,oto,True,True,suara/bunyi,MATCH
+27,声,こえ,koe,こえ,koe,koe,True,True,suara (manusia),MATCH
+27,匂い,におい,nioi,におい,nioi,nioi,True,True,bau/aroma,MATCH
+27,免許,めんきょ,menkyo,めんきょ,menkyo,men kyo,True,True,SIM,MATCH
+27,運転,うんてん,unten,うんてん,unten,unten,True,True,mengemudi,MATCH
+27,自由,じゆう,jiyuu,じゆう,jiyuu,jiyuu,True,True,bebas,MATCH
+27,夢,ゆめ,yume,ゆめ,yume,yume,True,True,mimpi,MATCH
+28,売れます,うれます,uremasu,うれます,uremasu,uremasu,True,True,terjual laris,MATCH
+28,集まります,あつまります,atsumarimasu,あつまります,atsumarimasu,atsumarimasu,True,True,berkumpul,MATCH
+28,別れます,わかれます,wakaremasu,わかれます,wakaremasu,wakaremasu,True,True,berpisah,MATCH
+28,見つかります,みつかります,mitsukarimasu,みつかります,mitsukarimasu,mitsukarimasu,True,True,ditemukan,MATCH
+28,落とします,おとします,otoshimasu,おとします,otoshimasu,otoshimasu,True,True,menjatuhkan,MATCH
+28,引っ越します,ひっこします,hikkoshimasu,ひっこします,hikkoshimasu,hikkoshimasu,True,True,pindah rumah,MATCH
+28,慣れます,なれます,naremasu,なれます,naremasu,naremasu,True,True,terbiasa,MATCH
+28,田舎,いなか,inaka,いなか,inaka,inaka,True,True,pedesaan,MATCH
+28,都会,とかい,tokai,とかい,tokai,to ka i,True,True,perkotaan,MATCH
+28,交通,こうつう,koutsuu,こうつう,koutsuu,kou tsuu,True,True,transportasi/lalu lintas,MATCH
+28,祭り,まつり,matsuri,まつり,matsuri,matsuri,True,True,festival,MATCH
+28,田舎,いなか,inaka,いなか,inaka,inaka,True,True,desa,MATCH
+28,小説,しょうせつ,shousetsu,しょうせつ,shousetsu,shou setsu,True,True,novel,MATCH
+28,漫画,まんが,manga,まんが,manga,manga,True,True,komik,MATCH
+28,習慣,しゅうかん,shuukan,しゅうかん,shuukan,shuukan,True,True,kebiasaan,MATCH
+28,努力,どりょく,doryoku,どりょく,doryoku,dori ku,True,False,usaha,ROMAJI_DATA_MISMATCH
+28,それに,それに,soreni,それに,sore ni,sore ni,True,True,selain itu,MATCH
+29,開きます,あきます,akimasu,ひらきます,hirakimasu,akimasu,False,True,terbuka,READING_MISMATCH
+29,閉まります,しまります,shimarimasu,しまります,shimarimasu,shimarimasu,True,True,tertutup,MATCH
+29,止まります,とまります,tomarimasu,とまります,tomarimasu,tomarimasu,True,True,berhenti,MATCH
+29,壊れます,こわれます,kowaremasu,こわれます,kowaremasu,kowaremasu,True,True,rusak,MATCH
+29,つきます,つきます,tsukimasu,つきます,tsukimasu,tsukimasu,True,True,menyala,MATCH
+29,消えます,きえます,kiemasu,きえます,kiemasu,kiemasu,True,True,padam/mati,MATCH
+29,汚れます,よごれます,yogoremasu,よごれます,yogoremasu,yogoremasu,True,True,kotor,MATCH
+29,落ちます,おちます,ochimasu,おちます,ochimasu,ochimasu,True,True,jatuh,MATCH
+29,割れます,われます,waremasu,われます,waremasu,waremasu,True,True,pecah,MATCH
+29,しまいます,しまいます,shimaimasu,しまいます,shimaimasu,shimaimasu,True,True,menyimpan/menyelesaikan,MATCH
+29,壁,かべ,kabe,かべ,kabe,ka be,True,True,dinding,MATCH
+29,絵,え,e,え,e,e,True,True,lukisan/gambar,MATCH
+29,飾ります,かざります,kazarimasu,かざります,kazarimasu,kazarimasu,True,True,menghias,MATCH
+29,並べます,ならべます,narabemasu,ならべます,narabemasu,narabemasu,True,True,menyusun,MATCH
+29,置きます,おきます,okimasu,おきます,okimasu,okimasu,True,True,meletakkan,MATCH
+29,かけます,かけます,kakemasu,かけます,kakemasu,kakemasu,True,True,menggantung,MATCH
+29,戻します,もどします,modoshimasu,もどします,modoshimasu,modoshimasu,True,True,mengembalikan,MATCH
+29,なくします,なくします,nakushimasu,なくします,nakushimasu,nakushimasu,True,True,menghilangkan,MATCH
+30,貼ります,はります,harimasu,はります,harimasu,harimasu,True,True,menempel,MATCH
+30,掛けます,かけます,kakemasu,かけます,kakemasu,kakemasu,True,True,menggantung,MATCH
+30,飾ります,かざります,kazarimasu,かざります,kazarimasu,kazarimasu,True,True,menghias,MATCH
+30,並べます,ならべます,narabemasu,ならべます,narabemasu,narabemasu,True,True,menyusun,MATCH
+30,置きます,おきます,okimasu,おきます,okimasu,okimasu,True,True,meletakkan,MATCH
+30,用意します,よういします,youishimasu,よういします,youi shimasu,youi shimasu,True,True,menyiapkan,MATCH
+30,掃除します,そうじします,soujishimasu,そうじします,souji shimasu,souji shimasu,True,True,membersihkan,MATCH
+30,片づけます,かたづけます,katazukemasu,かたづけます,katazukemasu,katazukemasu,True,True,merapikan,MATCH
+30,準備,じゅんび,junbi,じゅんび,junbi,junbi,True,True,persiapan,MATCH
+30,用事,ようじ,youji,ようじ,youji,youji,True,True,urusan,MATCH
+30,予約,よやく,yoyaku,よやく,yoyaku,yo yaku,True,True,reservasi,MATCH
+30,忘れ物,わすれもの,wasuremono,わすれもの,wasuremono,wasuremono,True,True,barang tertinggal,MATCH
+30,財布,さいふ,saifu,さいふ,saifu,saifu,True,True,dompet,MATCH
+30,書類,しょるい,shorui,しょるい,shorui,shorui,True,True,dokumen,MATCH
+30,荷造り,にづくり,nizukuri,にづくり,nizukuri,ni zukuri,True,True,mengepak barang,MATCH
+30,出張,しゅっちょう,shucchou,しゅっちょう,shutchou,shutchou,True,False,perjalanan dinas,ROMAJI_DATA_MISMATCH
+30,旅行,りょこう,ryokou,りょこう,ryokou,ryokou,True,True,perjalanan,MATCH
+30,全部,ぜんぶ,zenbu,ぜんぶ,zenbu,zenbu,True,True,semua,MATCH
+30,うっかり,うっかり,ukkari,うっかり,ukkari,ukkari,True,True,tanpa sengaja/lalai,MATCH
+30,残します,のこします,nokoshimasu,のこします,nokoshimasu,nokoshimasu,True,True,menyisakan,MATCH
+30,間に合わせます,まにあわせます,maniawasemasu,まにあわせます,maniawasemasu,maniawasemasu,True,True,menyelesaikan tepat waktu,MATCH
+30,ホテル,ホテル,hoteru,ほてる,hoteru,hoteru,True,True,hotel,MATCH
+31,考えます,かんがえます,kangaemasu,かんがえます,kangaemasu,kangaemasu,True,True,memikirkan,MATCH
+31,決めます,きめます,kimemasu,きめます,kimemasu,kimemasu,True,True,memutuskan,MATCH
+31,続けます,つづけます,tsuzukemasu,つづけます,tsuzukemasu,tsuzukemasu,True,True,melanjutkan,MATCH
+31,予定,よてい,yotei,よてい,yotei,yotei,True,True,rencana,MATCH
+31,夢,ゆめ,yume,ゆめ,yume,yume,True,True,mimpi,MATCH
+31,目標,もくひょう,mokuhyou,もくひょう,mokuhyou,mokuhyou,True,True,target,MATCH
+31,将来,しょうらい,shourai,しょうらい,shourai,shourai,True,True,masa depan,MATCH
+31,留学,りゅうがく,ryuugaku,りゅうがく,ryuugaku,ryuu gaku,True,True,belajar di luar negeri,MATCH
+31,引っ越し,ひっこし,hikkoshi,ひっこし,hikkoshi,hikkoshi,True,True,pindah rumah,MATCH
+31,結婚,けっこん,kekkon,けっこん,kekkon,kekkon,True,True,pernikahan,MATCH
+31,就職,しゅうしょく,shuushoku,しゅうしょく,shuushoku,shuu shoku,True,True,mendapat pekerjaan,MATCH
+31,頑張ります,がんばります,ganbarimasu,がんばります,ganbarimasu,ganbarimasu,True,True,berusaha keras,MATCH
+31,〜つもりです,〜つもりです,~tsumori desu,,,,,,berniat untuk,SKIP_PLACEHOLDER
+31,〜予定です,〜よていです,~yotei desu,,,,,,dijadwalkan,SKIP_PLACEHOLDER
+31,〜かもしれません,〜かもしれません,~kamoshiremasen,,,,,,mungkin,SKIP_PLACEHOLDER
+32,病気,びょうき,byouki,びょうき,byouki,byouki,True,True,sakit,MATCH
+32,熱,ねつ,netsu,ねつ,netsu,netsu,True,True,demam,MATCH
+32,風邪,かぜ,kaze,かぜ,kaze,kaze,True,True,flu,MATCH
+32,薬,くすり,kusuri,くすり,kusuri,kusuri,True,True,obat,MATCH
+32,元気,げんき,genki,げんき,genki,genki,True,True,sehat/bersemangat,MATCH
+32,疲れます,つかれます,tsukaremasu,つかれます,tsukaremasu,tsukaremasu,True,True,lelah,MATCH
+32,休みます,やすみます,yasumimasu,やすみます,yasumimasu,yasumimasu,True,True,beristirahat,MATCH
+32,医者,いしゃ,isha,いしゃ,isha,isha,True,True,dokter,MATCH
+32,病院,びょういん,byouin,びょういん,byouin,byouin,True,True,rumah sakit,MATCH
+32,早い,はやい,hayai,はやい,hayai,hayai,True,True,awal,MATCH
+32,遅い,おそい,osoi,おそい,osoi,osoi,True,True,terlambat/lambat,MATCH
+32,無理,むり,muri,むり,muri,muri,True,True,memaksakan/paksa,MATCH
+32,無理をします,むりをします,muri o shimasu,むりをします,muri o shimasu,muri o shimasu,True,True,memaksakan diri,MATCH
+32,心配,しんぱい,shinpai,しんぱい,shinpai,shinpai,True,True,khawatir,MATCH
+32,大事,だいじ,daiji,だいじ,daiji,daiji,True,True,penting,MATCH
+32,大丈夫,だいじょうぶ,daijoubu,だいじょうぶ,daijoubu,daijoubu,True,True,tidak apa-apa,MATCH
+32,お大事に,おだいじに,odaiji ni,おだいじに,odaiji ni,odaiji ni,True,True,semoga lekas sembuh,MATCH
+33,逃げます,にげます,nigemasu,にげます,nigemasu,nigemasu,True,True,melarikan diri,MATCH
+33,触ります,さわります,sawarimasu,さわります,sawarimasu,sawarimasu,True,True,menyentuh,MATCH
+33,危ない,あぶない,abunai,あぶない,abunai,abunai,True,True,berbahaya,MATCH
+33,安全,あんぜん,anzen,あんぜん,anzen,anzen,True,True,aman,MATCH
+33,禁煙,きんえん,kin'en,きんえん,kin'en,kin e n,True,False,dilarang merokok,ROMAJI_DATA_MISMATCH
+33,規則,きそく,kisoku,きそく,kisoku,kisoku,True,True,peraturan,MATCH
+33,押す,おす,osu,おす,osu,osu,True,True,menekan/mendorong,MATCH
+33,引く,ひく,hiku,ひく,hiku,hiku,True,True,menarik,MATCH
+33,入る,はいる,hairu,はいる,hairu,hairu,True,True,masuk,MATCH
+33,出る,でる,deru,でる,deru,deru,True,True,keluar,MATCH
+33,止まる,とまる,tomaru,とまる,tomaru,tomaru,True,True,berhenti,MATCH
+33,非常口,ひじょうぐち,hijouguchi,ひじょうくち,hijou kuchi,hijou guchi,False,True,pintu darurat,READING_MISMATCH
+33,注意,ちゅうい,chuui,ちゅうい,chuui,chuui,True,True,hati-hati/perhatian,MATCH
+33,意味,いみ,imi,いみ,imi,imi,True,True,arti,MATCH
+33,〜な,〜な,~na,,,,,,jangan (perintah larangan),SKIP_PLACEHOLDER
+33,〜という意味です,〜といういみです,~to iu imi desu,,,,,,berarti ~,SKIP_PLACEHOLDER
+34,説明書,せつめいしょ,setsumeisho,せつめいしょ,setsumeisho,setsumeisho,True,True,buku petunjuk,MATCH
+34,順番,じゅんばん,junban,じゅんばん,junban,junban,True,True,urutan,MATCH
+34,手順,てじゅん,tejun,てじゅん,tejun,tejun,True,True,prosedur,MATCH
+34,そのまま,そのまま,sonomama,そのまま,sono mama,sono mama,True,True,apa adanya,MATCH
+34,必ず,かならず,kanarazu,かならず,kanarazu,kanarazu,True,True,pasti,MATCH
+34,途中,とちゅう,tochuu,とちゅう,tochuu,tochuu,True,True,di tengah jalan,MATCH
+34,完成,かんせい,kansei,かんせい,kansei,kansei,True,True,selesai,MATCH
+34,〜とおりに,〜とおりに,~toori ni,,,,,,sesuai dengan,SKIP_PLACEHOLDER
+34,〜あとで,〜あとで,~ato de,,,,,,setelah,SKIP_PLACEHOLDER
+34,〜ないで,〜ないで,~naide,,,,,,tanpa melakukan,SKIP_PLACEHOLDER
+34,書きます,かきます,kakimasu,かきます,kakimasu,kakimasu,True,True,menulis,MATCH
+34,読みます,よみます,yomimasu,よみます,yomimasu,yomimasu,True,True,membaca,MATCH
+34,切ります,きります,kirimasu,きります,kirimasu,kirimasu,True,True,memotong,MATCH
+34,貼ります,はります,harimasu,はります,harimasu,harimasu,True,True,menempel,MATCH
+35,条件,じょうけん,jouken,じょうけん,jouken,jouken,True,True,syarat,MATCH
+35,場合,ばあい,baai,ばあい,baai,baai,True,True,kasus/keadaan,MATCH
+35,練習,れんしゅう,renshuu,れんしゅう,renshuu,renshuu,True,True,latihan,MATCH
+35,経験,けいけん,keiken,けいけん,keiken,keiken,True,True,pengalaman,MATCH
+35,上手,じょうず,jouzu,じょうず,jouzu,jouzu,True,True,mahir,MATCH
+35,下手,へた,heta,へた,heta,heta,True,True,kurang mahir,MATCH
+35,安い,やすい,yasui,やすい,yasui,yasui,True,True,murah,MATCH
+35,高すぎます,たかすぎます,takasugimasu,たかすぎます,taka sugimasu,taka sugimasu,True,True,terlalu mahal,MATCH
+35,静か,しずか,shizuka,しずか,shizuka,shizuka,True,True,tenang,MATCH
+35,〜ば,〜ば,~ba,,,,,,jika,SKIP_PLACEHOLDER
+35,〜なければなりません,〜なければなりません,~nakereba narimasen,,,,,,harus,SKIP_PLACEHOLDER
+35,〜なくてもいいです,〜なくてもいいです,~nakutemo iidesu,,,,,,tidak perlu,SKIP_PLACEHOLDER
+36,習慣,しゅうかん,shuukan,しゅうかん,shuukan,shuukan,True,True,kebiasaan,MATCH
+36,健康,けんこう,kenkou,けんこう,kenkou,kenkou,True,True,kesehatan,MATCH
+36,続けます,つづけます,tsuzukemasu,つづけます,tsuzukemasu,tsuzukemasu,True,True,melanjutkan,MATCH
+36,避けます,さけます,sakemasu,さけます,sakemasu,sakemasu,True,True,menghindari,MATCH
+36,忘れます,わすれます,wasuremasu,わすれます,wasuremasu,wasuremasu,True,True,lupa,MATCH
+36,覚えます,おぼえます,oboemasu,おぼえます,oboemasu,oboemasu,True,True,menghafal/mengingat,MATCH
+36,上達します,じょうたつします,joutatsushimasu,じょうたつします,joutatsu shimasu,joutatsu shimasu,True,True,menjadi mahir,MATCH
+36,目標,もくひょう,mokuhyou,もくひょう,mokuhyou,mokuhyou,True,True,target,MATCH
+36,運動,うんどう,undou,うんどう,undou,un dou,True,True,olahraga,MATCH
+36,野菜,やさい,yasai,やさい,yasai,yasai,True,True,sayuran,MATCH
+36,甘い物,あまいもの,amaimono,あまいもの,amai mono,amai mono,True,True,makanan manis,MATCH
+36,〜ように,〜ように,~you ni,,,,,,agar/supaya,SKIP_PLACEHOLDER
+36,〜ようになりました,〜ようになりました,~you ni narimashita,,,,,,menjadi bisa/terbiasa,SKIP_PLACEHOLDER
+36,〜ようにしています,〜ようにしています,~you ni shiteimasu,,,,,,berusaha untuk,SKIP_PLACEHOLDER
+37,褒めます,ほめます,homemasu,ほめます,homemasu,homemasu,True,True,memuji,MATCH
+37,叱ります,しかります,shikarimasu,しかります,shikarimasu,shikarimasu,True,True,memarahi,MATCH
+37,招待します,しょうたいします,shoutaishimasu,しょうたいします,shoutai shimasu,shoutai shimasu,True,True,mengundang,MATCH
+37,紹介します,しょうかいします,shoukaishimasu,しょうかいします,shoukai shimasu,shoukai shimasu,True,True,memperkenalkan,MATCH
+37,発明します,はつめいします,hatsumeishimasu,はつめいします,hatsumei shimasu,hatsumei shimasu,True,True,menciptakan/menemukan,MATCH
+37,発見します,はっけんします,hakkenshimasu,はっけんします,hakken shimasu,hakken shimasu,True,True,menemukan,MATCH
+37,設計します,せっけいします,sekkeishimasu,せっけいします,sekkei shimasu,sekkei shimasu,True,True,merancang/mendesain,MATCH
+37,泥棒,どろぼう,dorobou,どろぼう,dorobou,dorobou,True,True,pencuri,MATCH
+37,警官,けいかん,keikan,けいかん,keikan,keikan,True,True,polisi,MATCH
+37,泥棒に〜,どろぼうに〜,dorobou ni ~,,,,,,di~(oleh pencuri),SKIP_PLACEHOLDER
+37,〜に〜を〜れます/られます,〜に〜を〜れます/られます,~ni ~o ~remasu/raremasu,,,,,,dikenai tindakan oleh,SKIP_PLACEHOLDER
+38,読書,どくしょ,dokusho,どくしょ,dokusho,dokusho,True,True,membaca buku,MATCH
+38,料理,りょうり,ryouri,りょうり,ryouri,ryouri,True,True,memasak,MATCH
+38,運動,うんどう,undou,うんどう,undou,un dou,True,True,olahraga,MATCH
+38,掃除,そうじ,souji,そうじ,souji,souji,True,True,bersih-bersih,MATCH
+38,忘れます,わすれます,wasuremasu,わすれます,wasuremasu,wasuremasu,True,True,lupa,MATCH
+38,知ります,しります,shirimasu,しります,shirimasu,shirimasu,True,True,mengetahui,MATCH
+38,楽しい,たのしい,tanoshii,たのしい,tanoshii,tanoshii,True,True,menyenangkan,MATCH
+38,難しい,むずかしい,muzukashii,むずかしい,muzukashii,muzukashii,True,True,sulit,MATCH
+38,上手,じょうず,jouzu,じょうず,jouzu,jouzu,True,True,mahir,MATCH
+38,下手,へた,heta,へた,heta,heta,True,True,kurang mahir,MATCH
+38,〜のは,〜のは,~no wa,,,,,,melakukan hal ~ adalah,SKIP_PLACEHOLDER
+38,〜のが,〜のが,~no ga,,,,,,melakukan hal ~ (subjek),SKIP_PLACEHOLDER
+38,〜のを,〜のを,~no o,,,,,,melakukan hal ~ (objek),SKIP_PLACEHOLDER
+39,病気,びょうき,byouki,びょうき,byouki,byouki,True,True,sakit/penyakit,MATCH
+39,約束,やくそく,yakusoku,やくそく,yakusoku,yakusoku,True,True,janji,MATCH
+39,理由,りゆう,riyuu,りゆう,riyuu,riyuu,True,True,alasan,MATCH
+39,目的,もくてき,mokuteki,もくてき,mokuteki,mokuteki,True,True,tujuan,MATCH
+39,健康,けんこう,kenkou,けんこう,kenkou,kenkou,True,True,kesehatan,MATCH
+39,家族,かぞく,kazoku,かぞく,kazoku,kazoku,True,True,keluarga,MATCH
+39,残念,ざんねん,zannen,ざんねん,zannen,zannen,True,True,sayang/disayangkan,MATCH
+39,休みます,やすみます,yasumimasu,やすみます,yasumimasu,yasumimasu,True,True,beristirahat/libur,MATCH
+39,〜ので,〜ので,~node,,,,,,karena,SKIP_PLACEHOLDER
+39,〜のに,〜のに,~noni,,,,,,padahal/meskipun,SKIP_PLACEHOLDER
+40,伝えます,つたえます,tsutaemasu,つたえます,tsutaemasu,tsutaemasu,True,True,menyampaikan,MATCH
+40,報告します,ほうこくします,houkokushimasu,ほうこくします,houkoku shimasu,houkoku shimasu,True,True,melaporkan,MATCH
+40,連絡します,れんらくします,renrakushimasu,れんらくします,renraku shimasu,renraku shimasu,True,True,menghubungi,MATCH
+40,確認します,かくにんします,kakuninshimasu,かくにんします,kakunin shimasu,kakunin shimasu,True,True,mengonfirmasi/memeriksa,MATCH
+40,調べます,しらべます,shirabemasu,しらべます,shirabemasu,shirabemasu,True,True,menyelidiki/memeriksa,MATCH
+40,試します,ためします,tameshimasu,ためします,tameshimasu,tameshimasu,True,True,mencoba/menguji,MATCH
+40,履きます,はきます,hakimasu,はきます,hakimasu,hakimasu,True,True,memakai (sepatu/celana),MATCH
+40,方法,ほうほう,houhou,ほうほう,houhou,houhou,True,True,metode/cara,MATCH
+40,〜かどうか,〜かどうか,~kadouka,,,,,,apakah ~ atau tidak,SKIP_PLACEHOLDER
+40,〜てみます,〜てみます,~temimasu,,,,,,mencoba melakukan,SKIP_PLACEHOLDER
+41,いただきます,いただきます,itadakimasu,いただきます,itadakimasu,itadakimasu,True,True,menerima (rendah hati),MATCH
+41,くださいます,くださいます,kudasaimasu,くださいます,kudasaimasu,kudasaimasu,True,True,memberi (hormat),MATCH
+41,やります,やります,yarimasu,やります,yarimasu,yarimasu,True,True,memberi (ke bawah),MATCH
+41,あげます,あげます,agemasu,あげます,agemasu,agemasu,True,True,memberi,MATCH
+41,もらいます,もらいます,moraimasu,もらいます,moraimasu,moraimasu,True,True,menerima,MATCH
+41,お祝い,おいわい,oiwai,おいわい,oiwai,oiwai,True,True,ucapan selamat,MATCH
+41,お礼,おれい,orei,おれい,orei,orei,True,True,ucapan terima kasih,MATCH
+41,記念,きねん,kinen,きねん,kinen,ki nen,True,True,kenang-kenangan,MATCH
+41,招待,しょうたい,shoutai,しょうたい,shoutai,shoutai,True,True,undangan,MATCH
+41,贈り物,おくりもの,okurimono,おくりもの,okurimono,okurimono,True,True,hadiah,MATCH
+41,お見舞い,おみまい,omimai,おみまい,omimai,omimai,True,True,menjenguk,MATCH
+41,名誉,めいよ,meiyo,めいよ,meiyo,meiyo,True,True,kehormatan,MATCH
+41,海外,かいがい,kaigai,かいがい,kaigai,ka igai,True,True,luar negeri,MATCH
+42,ために,ために,tame ni,ために,tame ni,tame ni,True,True,untuk/demi,MATCH
+42,のに,のに,no ni,のに,no ni,no ni,True,True,untuk (kegunaan),MATCH
+42,使います,つかいます,tsukaimasu,つかいます,tsukaimasu,tsukaimasu,True,True,menggunakan,MATCH
+42,役に立ちます,やくにたちます,yaku ni tachimasu,やくにたちます,yaku ni tachimasu,yaku ni tachimasu,True,True,berguna,MATCH
+42,費用,ひよう,hiyou,ひよう,hiyou,hiyou,True,True,biaya,MATCH
+42,時間,じかん,jikan,じかん,jikan,jikan,True,True,waktu,MATCH
+42,お金,おかね,okane,おかね,okane,oka ne,True,True,uang,MATCH
+42,かかります,かかります,kakarimasu,かかります,kakarimasu,kakarimasu,True,True,membutuhkan (waktu/uang),MATCH
+42,目的,もくてき,mokuteki,もくてき,mokuteki,mokuteki,True,True,tujuan,MATCH
+42,健康,けんこう,kenkou,けんこう,kenkou,kenkou,True,True,kesehatan,MATCH
+42,道具,どうぐ,dougu,どうぐ,dougu,dougu,True,True,alat,MATCH
+42,はさみ,はさみ,hasami,はさみ,hasami,hasami,True,True,gunting,MATCH
+42,紙,かみ,kami,かみ,kami,kami,True,True,kertas,MATCH
+42,切ります,きります,kirimasu,きります,kirimasu,kirimasu,True,True,memotong,MATCH
+43,そうです,そうです,sou desu,そうです,sou desu,sou desu,True,True,kelihatannya,MATCH
+43,てきます,てきます,tekimasu,てきます,tekimasu,tekimasu,True,True,pergi lalu kembali,MATCH
+43,様子,ようす,yousu,ようす,yousu,yousu,True,True,keadaan/tampilan,MATCH
+43,表情,ひょうじょう,hyoujou,ひょうじょう,hyoujou,hyoujou,True,True,ekspresi wajah,MATCH
+43,眠い,ねむい,nemui,ねむい,nemui,nemui,True,True,mengantuk,MATCH
+43,降ります,ふります,furimasu,おります,orimasu,furimasu,False,True,turun (hujan/salju),READING_MISMATCH
+43,晴れます,はれます,haremasu,はれます,haremasu,haremasu,True,True,cerah,MATCH
+43,ニュース,ニュース,nyuusu,にゅーす,nyuusu,nyuusu,True,True,berita,MATCH
+43,情報,じょうほう,jouhou,じょうほう,jouhou,jouhou,True,True,informasi,MATCH
+43,本当,ほんとう,hontou,ほんとう,hontou,hontou,True,True,benar/sungguhan,MATCH
+43,うれしい,うれしい,ureshii,うれしい,ureshii,ureshii,True,True,senang,MATCH
+43,悲しい,かなしい,kanashii,かなしい,kanashii,kanashii,True,True,sedih,MATCH
+43,怖い,こわい,kowai,こわい,kowai,kowai,True,True,takut,MATCH
+44,すぎます,すぎます,sugimasu,すぎます,sugimasu,sugimasu,True,True,terlalu,MATCH
+44,やすい,やすい,yasui,やすい,yasui,yasui,True,True,mudah untuk,MATCH
+44,にくい,にくい,nikui,にくい,nikui,nikui,True,True,sulit untuk,MATCH
+44,くします,くします,kushimasu,くします,ku shimasu,ku shimasu,True,True,membuat (i-adj),MATCH
+44,にします,にします,nishimasu,にします,ni shimasu,ni shimasu,True,True,membuat/memilih (na-adj/N),MATCH
+44,複雑,ふくざつ,fukuzatsu,ふくざつ,fukuzatsu,fukuzatsu,True,True,rumit/kompleks,MATCH
+44,簡単,かんたん,kantan,かんたん,kantan,kantan,True,True,mudah/sederhana,MATCH
+44,汚い,きたない,kitanai,きたない,kitanai,kitanai,True,True,kotor,MATCH
+44,重い,おもい,omoi,おもい,omoi,omoi,True,True,berat,MATCH
+44,軽い,かるい,karui,かるい,karui,karui,True,True,ringan,MATCH
+44,太い,ふとい,futoi,ふとい,futoi,futoi,True,True,tebal/gemuk,MATCH
+44,細い,ほそい,hosoi,ほそい,hosoi,hosoi,True,True,tipis/kurus,MATCH
+45,場合は,ばあいは,baai wa,ばあいは,baai wa,baai wa,True,True,dalam hal/kasus,MATCH
+45,のに,のに,no ni,のに,no ni,no ni,True,True,padahal/meskipun,MATCH
+45,地震,じしん,jishin,じしん,jishin,jishin,True,True,gempa bumi,MATCH
+45,火事,かじ,kaji,かじ,kaji,kaji,True,True,kebakaran,MATCH
+45,避難,ひなん,hinan,ひなん,hinan,hinan,True,True,evakuasi,MATCH
+45,非常口,ひじょうぐち,hijouguchi,ひじょうくち,hijou kuchi,hijou guchi,False,True,pintu darurat,READING_MISMATCH
+45,故障,こしょう,koshou,こしょう,koshou,koshou,True,True,kerusakan,MATCH
+45,削除,さくじょ,sakujo,さくじょ,sakujo,saku jo,True,True,penghapusan,MATCH
+45,大切,たいせつ,taisetsu,たいせつ,taisetsu,taisetsu,True,True,penting,MATCH
+45,直前,ちょくぜん,chokuzen,ちょくぜん,chokuzen,cho kuzen,True,True,tepat sebelum,MATCH
+46,ところです,ところです,tokoro desu,ところです,tokoro desu,tokoro desu,True,True,baru akan/sedang/baru saja,MATCH
+46,ばかり,ばかり,bakari,ばかり,bakari,bakari,True,True,baru saja,MATCH
+46,はずです,はずです,hazu desu,はずです,hazu desu,hazu desu,True,True,seharusnya/pasti,MATCH
+46,当然,とうぜん,touzen,とうぜん,touzen,touzen,True,True,wajar/tentu saja,MATCH
+46,証拠,しょうこ,shouko,しょうこ,shouko,shouko,True,True,bukti,MATCH
+46,事実,じじつ,jijitsu,じじつ,jijitsu,jijitsu,True,True,fakta,MATCH
+46,確実,かくじつ,kakujitsu,かくじつ,kakujitsu,kakujitsu,True,True,pasti/akurat,MATCH
+46,納得,なっとく,nattoku,なっとく,nattoku,nattoku,True,True,memahami/menerima,MATCH
+46,結論,けつろん,ketsuron,けつろん,ketsuron,ketsuron,True,True,kesimpulan,MATCH
+46,間違い,まちがい,machigai,まちがい,machigai,machigai,True,True,kesalahan,MATCH
+46,正しい,ただしい,tadashii,ただしい,tadashii,tadashii,True,True,benar,MATCH
+47,そうです,そうです,sou desu,そうです,sou desu,sou desu,True,True,katanya (kabar),MATCH
+47,ようです,ようです,you desu,ようです,you desu,you desu,True,True,sepertinya (dugaan),MATCH
+47,がします,がします,ga shimasu,がします,ga shimasu,ga shimasu,True,True,terasa/terdengar/tercium,MATCH
+47,噂,うわさ,uwasa,うわさ,uwasa,uwasa,True,True,rumor/gosip,MATCH
+47,情報,じょうほう,jouhou,じょうほう,jouhou,jouhou,True,True,informasi,MATCH
+47,様子,ようす,yousu,ようす,yousu,yousu,True,True,keadaan,MATCH
+47,雲,くも,kumo,くも,kumo,kumo,True,True,awan,MATCH
+47,羊,ひつじ,hitsuji,ひつじ,hitsuji,hitsuji,True,True,domba,MATCH
+47,似ます,にます,nimasu,にます,nimasu,nimasu,True,True,mirip,MATCH
+47,本物,ほんもの,honmono,ほんもの,honmono,honmono,True,True,barang asli,MATCH
+47,偽物,にせもの,nisemono,にせもの,nisemono,nisemono,True,True,barang palsu,MATCH
+47,信じます,しんじます,shinjimasu,しんじます,shinjimasu,shinjimasu,True,True,percaya,MATCH
+48,使役形,しえきけい,shiekikei,しえきけい,shiekikei,shi e kikei,True,True,bentuk kausatif (menyuruh),MATCH
+48,命令します,めいれいします,meireishimasu,めいれいします,meirei shimasu,meirei shimasu,True,True,memerintah,MATCH
+48,許可します,きょかします,kyokashimasu,きょかします,kyoka shimasu,kyo ka shimasu,True,True,mengizinkan,MATCH
+48,自由,じゆう,jiyuu,じゆう,jiyuu,jiyuu,True,True,bebas,MATCH
+48,保護者,ほごしゃ,hogosha,ほごしゃ,hogosha,hogosha,True,True,orang tua/wali,MATCH
+48,生徒,せいと,seito,せいと,seito,sei to,True,True,murid,MATCH
+48,休ませます,やすませます,yasumasemasu,やすませます,yasumasemasu,yasumasemasu,True,True,menyuruh/mengizinkan istirahat,MATCH
+48,待たせます,またせます,matasemasu,またせます,matasemasu,mata semasu,True,True,membuat menunggu,MATCH
+48,責任,せきにん,sekinin,せきにん,sekinin,sekinin,True,True,tanggung jawab,MATCH
+49,尊敬語,そんけいご,sonkeigo,そんけいご,sonkei go,son keigo,True,True,bahasa hormat,MATCH
+49,いらっしゃいます,いらっしゃいます,irasshaimasu,いらっしゃいます,irasshaimasu,irasshaimasu,True,True,pergi/datang/ada (hormat),MATCH
+49,召し上がります,めしあがります,meshiagarimasu,めしあがります,meshiagarimasu,meshiagarimasu,True,True,makan/minum (hormat),MATCH
+49,おっしゃいます,おっしゃいます,osshaimasu,おっしゃいます,osshaimasu,osshaimasu,True,True,berkata (hormat),MATCH
+49,ご覧になります,ごらんになります,goran ni narimasu,ごらんになります,goran ni narimasu,goran ni narimasu,True,True,melihat (hormat),MATCH
+49,なさいます,なさいます,nasaimasu,なさいます,nasaimasu,nasaimasu,True,True,melakukan (hormat),MATCH
+49,ご存じです,ごぞんじです,gozonji desu,ごぞんじです,gozonji desu,gozonji desu,True,True,mengetahui (hormat),MATCH
+49,お休みになります,おやすみになります,oyasumi ni narimasu,おやすみになります,oyasumi ni narimasu,oyasumi ni narimasu,True,True,tidur/istirahat (hormat),MATCH
+50,謙譲語,けんじょうご,kenjougo,けんじょうご,kenjou go,ken jougo,True,True,bahasa rendah hati,MATCH
+50,丁寧語,ていねいご,teineigo,ていねいご,teinei go,teineigo,True,True,bahasa sopan,MATCH
+50,参ります,まいります,mairimasu,まいります,mairimasu,mairimasu,True,True,pergi/datang (rendah hati),MATCH
+50,申します,もうします,moushimasu,もうします,moushimasu,mou shimasu,True,True,berkata/bernama (rendah hati),MATCH
+50,拝見します,はいけんします,haikenshimasu,はいけんします,haiken shimasu,wa iken shimasu,True,False,melihat (rendah hati),ROMAJI_DATA_MISMATCH
+50,伺います,うかがいます,ukagaimasu,うかがいます,ukagaimasu,ukagaimasu,True,True,bertanya/berkunjung (rendah hati),MATCH
+50,お目にかかります,おめにかかります,ome ni kakarimasu,おめにかかります,ome ni kakarimasu,ome ni kakarimasu,True,True,bertemu (rendah hati),MATCH
+50,いたします,いたします,itashimasu,いたします,itashimasu,itashimasu,True,True,melakukan (rendah hati),MATCH
+50,存じております,ぞんじております,zonjite orimasu,ぞんじております,zonjite orimasu,zonjite orimasu,True,True,mengetahui (rendah hati),MATCH
+50,ございます,ございます,gozaimasu,ございます,gozaimasu,gozaimasu,True,True,ada (sangat sopan),MATCH
+50,でございます,でございます,de gozaimasu,でございます,de gozaimasu,de gozaimasu,True,True,adalah (sangat sopan),MATCH
