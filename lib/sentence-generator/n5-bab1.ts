@@ -45,6 +45,7 @@ const vocabularyCatalog = catalog as {
     prompt: string;
     answer: string;
     answerKana: string;
+    acceptedAnswers?: string[];
     acceptedKanaAnswers?: string[];
   }>;
 };
@@ -222,7 +223,7 @@ export function buildN5Bab1ExercisePool(
           item.prompt,
           item.answer,
           item.answerKana,
-          [item.answer],
+          item.acceptedAnswers ?? [item.answer],
           item.acceptedKanaAnswers ?? [item.answerKana],
         ),
       );
