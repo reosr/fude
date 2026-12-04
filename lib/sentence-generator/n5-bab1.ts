@@ -1,5 +1,6 @@
 import catalog from "@/data/sentence-generator/n5-bab1-vocabulary.json";
 import vocabularyLexiconData from "@/data/sentence-generator/vocabulary-lexicon.json";
+import grammarPatternLexiconData from "@/data/sentence-generator/grammar-pattern-lexicon.json";
 
 interface VocabularyLexiconEntry {
   word: string;
@@ -15,6 +16,23 @@ const vocabularyLexicon = vocabularyLexiconData as {
 
 export function getSentenceGeneratorLexicon(): VocabularyLexiconEntry[] {
   return vocabularyLexicon.entries;
+}
+
+interface GrammarRecognitionPattern {
+  level: string;
+  bab: number;
+  id: string;
+  markers: string[];
+  pattern: string;
+  meaning: string;
+}
+
+const grammarPatternLexicon = grammarPatternLexiconData as {
+  patterns: GrammarRecognitionPattern[];
+};
+
+export function getSentenceGeneratorGrammarPatterns(): GrammarRecognitionPattern[] {
+  return grammarPatternLexicon.patterns;
 }
 
 export interface SentenceGeneratorVocabEntry {
