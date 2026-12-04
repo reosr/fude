@@ -71,6 +71,34 @@
           "うち"
         ],
         "explanation": "Kata kerja bentuk-た + ばかり menunjukkan bahwa kejadian baru saja terjadi menurut sudut pandang pembicara."
+      },
+      {
+        "id": "b51-v1",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti kenaikan atau peningkatan jumlah.",
+        "sentence": "この町では人口が年々（ ___ ）している。",
+        "answer": "増加",
+        "options": [
+          "増加",
+          "改善",
+          "発達",
+          "結局"
+        ],
+        "explanation": "増加（ぞうか）berarti kenaikan atau peningkatan jumlah."
+      },
+      {
+        "id": "b51-v2",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti memperbaiki atau melakukan pembenahan.",
+        "sentence": "会社は仕事のやり方を（ ___ ）した。",
+        "answer": "改善",
+        "options": [
+          "改善",
+          "発展",
+          "決定",
+          "成長"
+        ],
+        "explanation": "改善（かいぜん）berarti perbaikan atau pembenahan terhadap keadaan atau cara yang sudah ada."
       }
     ]
   },
@@ -146,6 +174,34 @@
           "を"
         ],
         "explanation": "Bentuk kehendak + とする menyatakan hendak melakukan sesuatu atau sedang berusaha memulainya."
+      },
+      {
+        "id": "b52-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pengaruh atau dampak.",
+        "sentence": "台風の（ ___ ）で、電車が運休になった。",
+        "answer": "影響",
+        "options": [
+          "影響",
+          "環境",
+          "成功",
+          "現象"
+        ],
+        "explanation": "影響（えいきょう）berarti pengaruh atau dampak yang ditimbulkan oleh sesuatu."
+      },
+      {
+        "id": "b52-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penyelesaian atau pemecahan masalah.",
+        "sentence": "話し合いの結果、問題を（ ___ ）できた。",
+        "answer": "解決",
+        "options": [
+          "解決",
+          "協力",
+          "結果",
+          "効果"
+        ],
+        "explanation": "解決（かいけつ）berarti menyelesaikan atau memecahkan masalah."
       }
     ]
   },
@@ -221,6 +277,34 @@
           "に限って"
         ],
         "explanation": "Dalam kalimat pasif, ～によって dapat menandai pelaku yang melakukan tindakan, khususnya pada karya atau hasil ciptaan."
+      },
+      {
+        "id": "b53-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti menyatakan pendapat dengan tegas.",
+        "sentence": "彼は自分の考えを強く（ ___ ）した。",
+        "answer": "主張",
+        "options": [
+          "主張",
+          "判断",
+          "比較",
+          "評価"
+        ],
+        "explanation": "主張（しゅちょう）berarti menyatakan atau mempertahankan pendapat dengan tegas."
+      },
+      {
+        "id": "b53-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penilaian atau evaluasi.",
+        "sentence": "この案は専門家に高く（ ___ ）された。",
+        "answer": "評価",
+        "options": [
+          "評価",
+          "賛成",
+          "希望",
+          "意識"
+        ],
+        "explanation": "評価（ひょうか）berarti penilaian atau evaluasi terhadap kualitas atau nilai sesuatu."
       }
     ]
   },
@@ -296,6 +380,34 @@
           "まで"
         ],
         "explanation": "～ば～ほど berarti 'semakin ..., semakin ...'. Bentuk pertama memakai bentuk-ば dan bagian kedua memakai ほど."
+      },
+      {
+        "id": "b54-v1",
+        "type": "vocab",
+        "question": "Pilih kata keterangan yang berarti segera atau seketika.",
+        "sentence": "問題が発生した場合は、（ ___ ）担当者に知らせてください。",
+        "answer": "直ちに",
+        "options": [
+          "直ちに",
+          "最終",
+          "以前",
+          "最中"
+        ],
+        "explanation": "直ちに（ただちに）berarti segera atau seketika, tanpa menunda."
+      },
+      {
+        "id": "b54-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti saat ini atau keadaan sekarang.",
+        "sentence": "彼は以前この町に住んでいたが、（ ___ ）は海外に住んでいる。",
+        "answer": "現在",
+        "options": [
+          "現在",
+          "過去",
+          "当時",
+          "最中"
+        ],
+        "explanation": "現在（げんざい）berarti sekarang atau keadaan pada masa ini."
       }
     ]
   }
