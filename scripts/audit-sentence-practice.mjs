@@ -1517,6 +1517,24 @@ async function main() {
       expected: "jikan ga areba, eiga o mimasu.",
     },
     {
+      id: "MINNA_IKANAKUTE_NEGATIVE_CONNECTIVE",
+      surface: "行かなくてもいいです。",
+      ruby: [["行", "い"]],
+      expected: "ikanakute mo ii desu.",
+    },
+    {
+      id: "MINNA_ISOGANAKEREBA_NEGATIVE_CONDITIONAL",
+      surface: "急がなければ。",
+      ruby: [["急", "いそ"]],
+      expected: "isoganakereba.",
+    },
+    {
+      id: "MINNA_HATARAKANAI_NEGATIVE",
+      surface: "働かない。",
+      ruby: [["働", "はたら"]],
+      expected: "hatarakanai.",
+    },
+    {
       id: "MINNA_WAKARANAKUTE_NEGATIVE_CONNECTIVE",
       surface: "道が分からなくて。",
       ruby: [
