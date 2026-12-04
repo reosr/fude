@@ -59,6 +59,10 @@ interface CatalogEntry {
   categoryIds: string[];
   grammarRoles: string[];
   source: "vocabulary" | "lesson-example";
+  introducedLevel: string;
+  introducedBab: number;
+  practiceEligible?: boolean;
+  practiceNote?: string;
 }
 
 interface CatalogCategory {
@@ -91,9 +95,13 @@ function getAvailableCatalogEntries(
 ): CatalogEntry[] {
   const availableWords = new Set(vocabulary.map((entry) => entry.kanji));
 
-  return vocabularyCatalog.entries.filter(
-    (entry) => entry.source === "lesson-example" || availableWords.has(entry.word),
-  );
+  return vocabularyCatalog.entries.filter((entry) => {
+    const introducedEarlier =
+      entry.introducedLevel === "N5" && entry.introducedBab <= 1;
+    const appearsInCurrentVocabulary = availableWords.has(entry.word);
+    return (introducedEarlier || appearsInCurrentVocabulary) &&
+      entry.practiceEligible !== false;
+  });
 }
 
 function getTermsByRole(
