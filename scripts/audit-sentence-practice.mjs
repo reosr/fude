@@ -24,6 +24,7 @@ const FILES = {
   vocabularyLexicon: "data/sentence-generator/vocabulary-lexicon.json",
   component: "components/SentencePractice.tsx",
   romaji: "components/JapaneseReading.tsx",
+  romajiEngine: "lib/japanese-romaji.ts",
   generator: "lib/sentence-generator/n5-bab1.ts",
   chapterGenerator: "lib/sentence-generator/chapter-examples.ts",
 };
@@ -327,6 +328,37 @@ async function loadGeneratorModule(generatorSource) {
 
   generatorModule._compile(compiled.outputText, generatorFilePath);
   return generatorModule.exports;
+}
+
+async function loadRomajiEngineModule(engineSource) {
+  const compiled = ts.transpileModule(engineSource, {
+    compilerOptions: {
+      module: ts.ModuleKind.CommonJS,
+      target: ts.ScriptTarget.ES2022,
+      esModuleInterop: true,
+    },
+    reportDiagnostics: true,
+  });
+
+  const compileErrors = (compiled.diagnostics ?? []).filter(
+    (diagnostic) => diagnostic.category === ts.DiagnosticCategory.Error,
+  );
+  assert(
+    compileErrors.length === 0,
+    "ROMAJI_ENGINE_TRANSPILE_FAILED",
+    FILES.romajiEngine,
+    "Mesin romaji tidak bisa ditranspilasi.",
+    compileErrors.map((diagnostic) =>
+      ts.flattenDiagnosticMessageText(diagnostic.messageText, "\n"),
+    ),
+  );
+
+  const enginePath = path.join(ROOT, FILES.romajiEngine);
+  const engineModule = new Module(enginePath);
+  engineModule.filename = enginePath;
+  engineModule.paths = Module._nodeModulePaths(path.dirname(enginePath));
+  engineModule._compile(compiled.outputText, enginePath);
+  return engineModule.exports;
 }
 
 function same(valueA, valueB) {
@@ -848,6 +880,11 @@ async function main() {
   const vocabularyLexicon = await readJson(FILES.vocabularyLexicon);
   const componentSource = await readText(FILES.component);
   const romajiSource = await readText(FILES.romaji);
+  const romajiEngineSource = await readText(FILES.romajiEngine);
+  const learningPageSource = await readText("app/belajar/page.tsx");
+  const readingPageSource = await readText("app/baca/page.tsx");
+  const vocabularyReadingSource = await readText("components/JapaneseVocabularyReading.tsx");
+  const irodoriConversationSource = await readText("components/IrodoriConversation.tsx");
   const generatorSource = await readText(FILES.generator);
   const chapterGeneratorSource = await readText(FILES.chapterGenerator);
 
@@ -1050,6 +1087,7 @@ async function main() {
   }
 
   const sentenceGenerator = await loadGeneratorModule(generatorSource);
+  const romajiEngine = await loadRomajiEngineModule(romajiEngineSource);
   const bab1 = chapterMap.get("N5-1");
   if (bab1) {
     const generator = sentenceGenerator;
@@ -1337,22 +1375,132 @@ async function main() {
     obligationSegments,
   );
   assert(
-    romajiSource.includes('token.surface === "な"') &&
-      romajiSource.includes('tokens[index + 2]?.surface === "れ"') &&
-      romajiSource.includes('tokens[index + 3]?.surface === "ば"') &&
-      romajiSource.includes("mergeIntoPrevious(previous, tokens[index + 3])"),
+    romajiEngineSource.includes('token.surface === "な"') &&
+      romajiEngineSource.includes('tokens[index + 2]?.surface === "れ"') &&
+      romajiEngineSource.includes('tokens[index + 3]?.surface === "ば"') &&
+      romajiEngineSource.includes("mergeIntoPrevious(previous, tokens[index + 3])"),
     "ROMAJI_NAKEREREBA_MERGE_MISSING",
-    FILES.romaji,
-    "Renderer romaji harus menyatukan rangkaian な・け・れ・ば menjadi satu bentuk kata.",
+    FILES.romajiEngine,
+    "Mesin romaji bersama harus menyatukan rangkaian な・け・れ・ば menjadi satu bentuk kata.",
   );
   assert(
-    romajiSource.includes("const romanization = shouldAllowAutomaticRomaji") &&
-      romajiSource.includes("automaticRomaji || explicitRomaji?.trim()") &&
-      romajiSource.includes("explicitRomaji?.trim() || automaticRomaji"),
+    romajiSource.includes("allowAutomaticRomajiProp ?? true") &&
+      romajiSource.includes("const romanization = shouldAllowAutomaticRomaji") &&
+      romajiSource.includes("automaticRomaji || explicitRomaji?.trim()"),
     "AUTOMATIC_ROMAJI_PRIORITY_MISSING",
     FILES.romaji,
-    "Di luar mode Irodori, romaji otomatis berbasis ruby/bacaan harus didahulukan; romaji eksplisit hanya fallback.",
+    "Romaji otomatis harus aktif secara default di semua halaman dan mendahului transkripsi manual.",
   );
+  assert(
+    !learningPageSource.includes("function getRomaji") &&
+      !learningPageSource.includes("getRomaji(ex.kanji"),
+    "DUPLICATE_STUDY_ROMAJI_GENERATOR",
+    "app/belajar/page.tsx",
+    "Halaman Belajar harus menggunakan mesin romaji bersama, bukan generator duplikat.",
+  );
+  assert(
+    !readingPageSource.includes("getRomajiSegmented") &&
+      !readingPageSource.includes("getRomajiLegacy") &&
+      !readingPageSource.includes("getRomaji(s.jp"),
+    "DUPLICATE_STORY_ROMAJI_GENERATOR",
+    "app/baca/page.tsx",
+    "Halaman Baca harus menggunakan mesin romaji bersama, bukan generator segmented/legacy terpisah.",
+  );
+  assert(
+    !vocabularyReadingSource.includes("allowAutomaticRomaji={false}") &&
+      !irodoriConversationSource.includes("allowAutomaticRomaji={false}"),
+    "ROMAJI_AUTOMATION_DISABLED_IN_SHARED_VIEWS",
+    "Tampilan kosakata/Irodori",
+    "Tampilan kosakata dan dialog Irodori tidak boleh mematikan mesin romaji bersama secara default.",
+  );
+
+  const romajiRegressionCases = [
+    {
+      id: "OBLIGATION_NAKEREREBA",
+      surface: "今日薬を飲まなければなりません。",
+      ruby: [
+        ["今日", "きょう"],
+        ["薬", "くすり"],
+        ["飲", "の"],
+      ],
+      expected: "kyou kusuri o nomanakereba narimasen.",
+    },
+    {
+      id: "PASSPORT_WASURENAIDE",
+      surface: "パスポートを忘れないでください。",
+      ruby: [["忘", "わす"]],
+      expected: "pasupooto o wasurenaide kudasai.",
+    },
+    {
+      id: "TIME_TOPIC_WA",
+      surface: "今日は早く来ます。",
+      ruby: [
+        ["今日", "きょう"],
+        ["早", "はや"],
+        ["来", "き"],
+      ],
+      expected: "kyou wa hayaku kimasu.",
+    },
+    {
+      id: "SOKUON_AND_DIRECTION_PARTICLE",
+      surface: "学校へ行きます。",
+      ruby: [
+        ["学校", "がっこう"],
+        ["行", "い"],
+      ],
+      expected: "gakkou e ikimasu.",
+    },
+    {
+      id: "KATAKANA_LONG_VOWEL",
+      surface: "コーヒーを飲みます。",
+      ruby: [["飲", "の"]],
+      expected: "koohii o nomimasu.",
+    },
+    {
+      id: "BENKYOU_SHITEIMASU",
+      surface: "私は日本語を勉強しています。",
+      ruby: [
+        ["私", "わたし"],
+        ["日本語", "にほんご"],
+        ["勉強", "べんきょう"],
+      ],
+      expected: "watashi wa nihongo o benkyou shite imasu.",
+    },
+    {
+      id: "HELLO_SPECIAL_READING",
+      surface: "こんにちは。",
+      ruby: [],
+      expected: "konnichiwa.",
+    },
+  ];
+
+  let romajiCasesPassed = 0;
+  for (const testCase of romajiRegressionCases) {
+    const rubySpans = testCase.ruby.map(([surface, reading]) => {
+      const start = testCase.surface.indexOf(surface);
+      assert(
+        start >= 0,
+        "ROMAJI_TEST_RUBY_SURFACE_MISSING",
+        testCase.id,
+        "Teks dasar untuk bacaan ruby tidak ditemukan: " + surface,
+      );
+      return { start, end: start + surface.length, reading };
+    });
+    const actual = romajiEngine.romanizeJapaneseSource({
+      surface: testCase.surface,
+      rubySpans,
+    });
+    assert(
+      actual === testCase.expected,
+      "ROMAJI_REGRESSION_MISMATCH",
+      testCase.id,
+      "Hasil romaji harus mengikuti ejaan Hepburn tanpa macron dan pemisahan kata yang konsisten.",
+      { actual, expected: testCase.expected },
+    );
+    if (actual === testCase.expected) romajiCasesPassed += 1;
+  }
+  metrics.sharedRomajiRegressionCases = romajiRegressionCases.length;
+  metrics.sharedRomajiRegressionCasesPassed = romajiCasesPassed;
 
   const answerNormalizerStart = componentSource.indexOf("function normalizeAnswer");
   const answerNormalizerEnd = componentSource.indexOf("\n}", answerNormalizerStart);
@@ -2006,6 +2154,7 @@ async function main() {
   console.log("Entri lexicon kosakata: " + metrics.vocabularyLexiconEntries);
   console.log("Generator Bab 1: 6 kelompok latihan");
   console.log("Generator contoh bab: " + metrics.chapterExamplePatternsTested + " pola / " + metrics.chapterExampleExercises + " latihan");
+  console.log("Tes regresi mesin romaji bersama: " + (metrics.sharedRomajiRegressionCasesPassed ?? 0) + "/" + (metrics.sharedRomajiRegressionCases ?? 0));
   console.log("Giliran dialog: " + metrics.dialogueTurnExercises + " | latihan konjugasi: " + metrics.conjugationExercises);
   console.log("Label kalimat: " + sentenceTypeCounts.statement + " pernyataan | " + sentenceTypeCounts.question + " pertanyaan | " + sentenceTypeCounts.transformation + " konjugasi");
   console.log("Kosakata kumulatif: " + metrics.uniqueCurriculumVocabulary + " pasangan kata-bacaan");
