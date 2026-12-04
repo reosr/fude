@@ -126,7 +126,12 @@ function hasMarker(raw, kana, marker, sentenceGenerator) {
   )) {
     return false;
   }
-  if (marker === "もし" && (raw.includes("何もし") || kana.includes("なにもし"))) {
+  if (marker === "もし" && (
+    raw.includes("何もし") ||
+    kana.includes("なにもし") ||
+    raw.includes("おもしろ") ||
+    kana.includes("おもしろ")
+  )) {
     return false;
   }
   return true;
@@ -1128,6 +1133,12 @@ async function main() {
     "何もしませんでした berarti tidak melakukan apa pun, bukan もし sebagai penanda pengandaian.",
   );
   assert(
+    !hasMarker(normalize("この映画はあまりおもしろくないです"), normalize("このえいがはあまりおもしろくないです"), "もし", sentenceGenerator),
+    "OMOSHIROI_FALSE_CONDITIONAL_MARKER",
+    "N5 Bab 8 → N5 Bab 25",
+    "おもしろい (menarik) tidak boleh terbaca sebagai もし (seandainya).",
+  );
+  assert(
     sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
       normalize("日曜日は何もしませんでした"),
       normalize("もし"),
@@ -1156,6 +1167,8 @@ async function main() {
   const n4Bab48CausativeRequest = markerRegistry.get("n4-b48-246");
   const n4Bab26PoliteRequest = markerRegistry.get("n4-b26-145");
   const n4Bab41Giving = markerRegistry.get("n4-b41-213");
+  const n4Bab44Change = markerRegistry.get("n4-b44-228");
+  const n4Bab44Choice = markerRegistry.get("n4-b44-229");
   const n5Bab24ReceivingHelp = markerRegistry.get("n5-b24-132");
   const n5Bab9Existence = markerRegistry.get("n5-b9-58");
   const n5Bab5Birthday = markerRegistry.get("n5-b5-29");
@@ -1169,6 +1182,16 @@ async function main() {
     "N4_B35_ADVICE_MARKER_MISSING",
     "N4 Bab 35",
     "Bentuk どうすればいいですか / どう読めばいいですか harus diregistrasi pada bab yang mengajarkannya.",
+  );
+  assert(
+    n4Bab44Change?.markers?.includes("くします") &&
+      n4Bab44Change.markers.includes("にします") &&
+      !n4Bab44Change.markers.includes("します") &&
+      n4Bab44Choice?.markers?.includes("にします") &&
+      !n4Bab44Choice.markers.includes("します"),
+    "N4_B44_MARKERS_TOO_BROAD",
+    "N4 Bab 44",
+    "Pola mengubah keadaan/memilih harus memakai konstruksi くします／にします, bukan します secara umum.",
   );
   assert(
     n4Bab42Usability?.markers?.includes("のにいい") &&
