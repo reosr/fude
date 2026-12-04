@@ -251,47 +251,24 @@ function normalizeJapaneseAnswerForComparison(value: string): string {
     .toLocaleLowerCase("ja-JP");
 }
 
-function getJapaneseAnswerComparisonVariants(value: string): Set<string> {
-  const normalized = normalizeJapaneseAnswerForComparison(value);
-  const variants = new Set<string>([normalized]);
-
+function findLeadingTimeExpression(
+  normalized: string,
+): { key: string; remainder: string } | undefined {
   for (const group of OPTIONAL_TIME_TOPIC_GROUPS) {
     const matchingAlias = group.aliases
       .map(normalizeJapaneseAnswerForComparison)
       .sort((left, right) => right.length - left.length)
       .find((alias) => normalized.startsWith(alias));
 
-    if (!matchingAlias) continue;
-
-    let remainder = normalized.slice(matchingAlias.length);
-    const startsWithLexicalHa = (text: string) =>
-      COMMON_LEXICAL_HA_PREFIXES.some((prefix) => text.startsWith(prefix));
-
-    if (remainder.startsWith("は") && !startsWithLexicalHa(remainder)) {
-      remainder = remainder.slice(1);
-    }
-
-    // Jangan menghapus は jika ia mengubah frasa waktu berpartikel,
-    // misalnya 明日には atau 明日の朝.
-    if (
-      TEMPORAL_PARTICLE_OR_SUFFIX_PREFIXES.some((suffix) =>
-        remainder.startsWith(suffix),
-      )
-    ) {
-      continue;
-    }
-
-    const canonicalPrefix = "__time_" + group.key + "__";
-    variants.add(canonicalPrefix + remainder);
-
-    // Jika sisa kalimat dimulai dengan kata berawalan は (mis. はやく),
-    // は tersebut bukan partikel topik dan tidak boleh dihilangkan/ditambah.
-    if (!startsWithLexicalHa(remainder)) {
-      variants.add(canonicalPrefix + "は" + remainder);
+    if (matchingAlias) {
+      return {
+        key: group.key,
+        remainder: normalized.slice(matchingAlias.length),
+      };
     }
   }
 
-  return variants;
+  return undefined;
 }
 
 /**
@@ -306,14 +283,42 @@ export function areEquivalentJapaneseAnswers(
   left: string,
   right: string,
 ): boolean {
-  const leftVariants = getJapaneseAnswerComparisonVariants(left);
-  const rightVariants = getJapaneseAnswerComparisonVariants(right);
+  const normalizedLeft = normalizeJapaneseAnswerForComparison(left);
+  const normalizedRight = normalizeJapaneseAnswerForComparison(right);
 
-  for (const variant of leftVariants) {
-    if (rightVariants.has(variant)) return true;
+  if (normalizedLeft === normalizedRight) return true;
+
+  const leftTime = findLeadingTimeExpression(normalizedLeft);
+  const rightTime = findLeadingTimeExpression(normalizedRight);
+
+  if (!leftTime || !rightTime || leftTime.key !== rightTime.key) {
+    return false;
   }
 
-  return false;
+  if (leftTime.remainder === rightTime.remainder) return true;
+
+  const leftStartsWithLexicalHa = COMMON_LEXICAL_HA_PREFIXES.some(
+    (prefix) => leftTime.remainder.startsWith(prefix),
+  );
+  const rightStartsWithLexicalHa = COMMON_LEXICAL_HA_PREFIXES.some(
+    (prefix) => rightTime.remainder.startsWith(prefix),
+  );
+
+  // Hanya lepaskan satu は yang benar-benar berada tepat setelah waktu.
+  // Jika sisa kalimat dimulai dengan kata seperti はやく, は tersebut
+  // adalah bagian dari kata, bukan partikel topik.
+  return (
+    (
+      leftTime.remainder.startsWith("は") &&
+      !leftStartsWithLexicalHa &&
+      leftTime.remainder.slice(1) === rightTime.remainder
+    ) ||
+    (
+      rightTime.remainder.startsWith("は") &&
+      !rightStartsWithLexicalHa &&
+      rightTime.remainder.slice(1) === leftTime.remainder
+    )
+  );
 }
 
 export function hasUncoveredGrammarMarkerOccurrence(
