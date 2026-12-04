@@ -636,8 +636,11 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       !ROMAJI_HONORIFICS.has(token.surface) &&
       !(token.surface === "なさい" && /(?:おやすみ|お休み)$/u.test(previous.surface)) &&
       // し setelah satu kanji adalah okurigana (話し); setelah gabungan
-      // kanji biasanya bagian dari する (勉強して).
-      !(token.surface === "し" && previous.surface.length > 1) &&
+      // kanji biasanya bagian dari する (勉強して／勉強しなければ).
+      !(
+        (token.surface === "し" || token.surface === "しな") &&
+        previous.surface.length > 1
+      ) &&
       !/^(じゃ|だ|だっ|だった|だろう|なら)/u.test(token.surface) &&
       !["です", "でした", "ます", "ました", "ません", "ましょう", "でしょう", "ください"].includes(token.surface)
     ) {
