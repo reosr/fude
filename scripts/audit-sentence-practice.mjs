@@ -2044,7 +2044,7 @@ async function main() {
       surface: "この本は読みやすかったです。",
       ruby: [
         ["本", "ほん"],
-        ["読み", "よみ"],
+        ["読", "よ"],
       ],
       expected: "kono hon wa yomiyasukatta desu.",
     },
@@ -2067,6 +2067,19 @@ async function main() {
         ["合", "あ"],
       ],
       expected: "densha ni maniawanakatta.",
+    },
+    {
+      id: "N4_MANIAWANAKATTA_WITH_MINNA_SPACES",
+      surface: "予約に 間に 合わなかった 場合は、受付に 連絡してください。",
+      ruby: [
+        ["予約", "よやく"],
+        ["間", "ま"],
+        ["合", "あ"],
+        ["場合", "ばあい"],
+        ["受付", "うけつけ"],
+        ["連絡", "れんらく"],
+      ],
+      expected: "yoyaku ni maniawanakatta baai wa, uketsuke ni renraku shite kudasai.",
     },
     {
       id: "N4_YARIMASHITA_VERB",
