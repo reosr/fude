@@ -530,6 +530,20 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // 分からない／わからなくて: から di sini adalah bagian dari kata kerja
+    // 分かる, bukan partikel asal. Bedakan lewat akar 分／わ dan akhiran negatif.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "から" &&
+      (previous.surface === "分" || previous.surface === "わ") &&
+      ["ない", "なく", "なか"].includes(next?.surface ?? "")
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
     // っ di ujung potongan harus menyatu dengan suku kata berikutnya,
     // kalau tidak konsonan gandanya hilang: い + っ + た → itta.
     if (
@@ -555,6 +569,49 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
     ) {
       mergeIntoPrevious(previous, token);
       previous.fromRuby = false;
+      continue;
+    }
+
+    // Bentuk kondisional 〜ければ / 〜れば harus dibaca sebagai satu akhiran.
+    // Intl.Segmenter sering memecah け・れ・ば atau け・ば menjadi kata terpisah.
+    if (
+      adjacent &&
+      previous &&
+      !previousIsParticle &&
+      token.surface === "け" &&
+      token.end === (next?.start ?? -1) &&
+      (
+        (next?.surface === "れ" &&
+          next.end === tokens[index + 2]?.start &&
+          tokens[index + 2]?.surface === "ば") ||
+        next?.surface === "ば"
+      )
+    ) {
+      mergeIntoPrevious(previous, token);
+      if (next) mergeIntoPrevious(previous, next);
+      if (next?.surface === "れ" && tokens[index + 2]?.surface === "ば") {
+        mergeIntoPrevious(previous, tokens[index + 2]);
+        index += 2;
+      } else {
+        index += 1;
+      }
+      previous.fromRuby = false;
+      continue;
+    }
+
+    // 〜れば (potential / conditional) juga dapat terbelah menjadi れ・ば.
+    if (
+      adjacent &&
+      previous &&
+      !previousIsParticle &&
+      token.surface === "れ" &&
+      next?.surface === "ば" &&
+      token.end === next.start
+    ) {
+      mergeIntoPrevious(previous, token);
+      mergeIntoPrevious(previous, next);
+      previous.fromRuby = false;
+      index += 1;
       continue;
     }
 
@@ -654,6 +711,8 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       (token.surface === "たい" ||
         token.surface === "た" ||
         token.surface === "ない" ||
+        token.surface === "なく" ||
+        token.surface === "なか" ||
         token.surface === "なかった" ||
         token.surface === "たら" ||
         (token.surface === "い" &&
