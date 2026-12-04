@@ -982,7 +982,7 @@ export default function SentencePractice({
               Jawaban yang lebih tepat
             </p>
             <JapaneseReading
-              html={feedback.exercise.answer}
+              html={feedback.exercise.answerHtml ?? feedback.exercise.answer}
               kana={feedback.exercise.answerKana}
               contentClassName="text-[#EAE6DD] text-lg md:text-xl font-mincho leading-[2.4] tracking-wide"
               kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
