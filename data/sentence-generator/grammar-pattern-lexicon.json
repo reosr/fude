@@ -114,14 +114,14 @@
     },
     {
       "level": "N5",
-      "bab": 7,
+      "bab": 14,
       "id": "te-requests",
       "markers": [
         "てください",
         "ないでください"
       ],
-      "pattern": "Vてください／Vないでください",
-      "meaning": "Meminta seseorang melakukan atau tidak melakukan sesuatu."
+      "pattern": "Vてください",
+      "meaning": "Meminta seseorang melakukan sesuatu dengan bentuk sopan."
     },
     {
       "level": "N5",
@@ -183,11 +183,12 @@
       "bab": 17,
       "id": "obligation",
       "markers": [
+        "ないでください",
         "なければなりません",
         "なくてもいいです"
       ],
-      "pattern": "Vなければなりません／なくてもいいです",
-      "meaning": "Menyatakan kewajiban atau sesuatu yang tidak wajib."
+      "pattern": "Vないでください／Vなければなりません／Vなくてもいいです",
+      "meaning": "Meminta seseorang untuk tidak melakukan sesuatu, menyatakan kewajiban, atau menyatakan sesuatu tidak wajib."
     },
     {
       "level": "N5",
