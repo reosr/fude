@@ -1208,6 +1208,18 @@ async function main() {
     "落としてしまいました adalah てしまう dari 落とす, bukan Nとして.",
   );
   assert(
+    !hasMarker(normalize("彼は約束を忘れるはずがありません"), normalize("かれはやくそくをわすれるはずがありません"), "れます", sentenceGenerator),
+    "WASUREる_FALSE_SONKEIGO_MARKER",
+    "N4 Bab 46 → N4 Bab 49",
+    "忘れる adalah kata kerja biasa bentuk kamus, bukan bentuk sopan sonkeigo 〜れます.",
+  );
+  assert(
+    hasMarker(normalize("社長は毎朝コーヒーを飲まれます"), normalize("しゃちょうはまいあさこーひーをのまれます"), "れます", sentenceGenerator),
+    "N4_B49_HONORIFIC_POLITE_SUFFIX_NOT_RECOGNIZED",
+    "N4 Bab 49",
+    "飲まれます harus tetap dikenali sebagai bentuk sonkeigo pasif yang sopan.",
+  );
+  assert(
     !hasMarker(normalize("山田さんは何と言いましたか"), normalize("やまださんはなんといいましたか"), "何と読みます", sentenceGenerator),
     "NANTO_IIMASHITA_FALSE_READING_MARKER",
     "N5 Bab 21 → N4 Bab 33",
@@ -1274,11 +1286,44 @@ async function main() {
     "Contoh alasan di Bab 9 tidak boleh memakai たいです yang baru diajarkan di Bab 13.",
   );
   const n5Bab9Existence = markerRegistry.get("n5-b9-58");
+  const n4Bab32 = chapters.find((chapter) => chapter.level === "N4" && chapter.bab === 32);
+  const n4Bab36 = chapters.find((chapter) => chapter.level === "N4" && chapter.bab === 36);
+  const n4Bab37 = chapters.find((chapter) => chapter.level === "N4" && chapter.bab === 37);
+  const n4Bab39 = chapters.find((chapter) => chapter.level === "N4" && chapter.bab === 39);
+  const n4Bab46 = chapters.find((chapter) => chapter.level === "N4" && chapter.bab === 46);
+  const n4Bab47 = chapters.find((chapter) => chapter.level === "N4" && chapter.bab === 47);
+  const collectExamples = (chapter) => (chapter?.grammar ?? [])
+    .flatMap((grammar) => grammar.examples ?? [])
+    .map((example) => stripHtml(example.kanji))
+    .join(" ");
+  assert(
+    !collectExamples(n4Bab32).includes("降りそうですから") &&
+      !collectExamples(n4Bab32).includes("遅れているので"),
+    "N4_B32_USES_FUTURE_SOU_OR_NODE",
+    "N4 Bab 32",
+    "Contoh Bab 32 harus memakai でしょう／かもしれません dan tidak boleh mendahului pola ので Bab 39.",
+  );
+  assert(
+    !collectExamples(n4Bab36).includes("のために") &&
+      !collectExamples(n4Bab37).includes("によって") &&
+      !collectExamples(n4Bab39).includes("住みやすい"),
+    "N4_B36_TO_B39_USES_FUTURE_GRAMMAR",
+    "N4 Bab 36–39",
+    "Contoh tidak boleh memperkenalkan のために／によって／やすい sebelum materi yang mengajarkannya.",
+  );
+  assert(
+    !collectExamples(n4Bab46).includes("からといって") &&
+      !collectExamples(n4Bab47).includes("ニュースによると"),
+    "N4_B46_B47_USES_FUTURE_N3_GRAMMAR",
+    "N4 Bab 46–47",
+    "Contoh Bab 46–47 tidak boleh menyisipkan からといって atau によると dari materi N3.",
+  );
   const n5Bab5Birthday = markerRegistry.get("n5-b5-29");
   const n4Bab31NotYet = markerRegistry.get("n4-b31-167");
   const n4Bab38KnowThat = markerRegistry.get("n4-b38-202");
   const n3Bab4Interval = markerRegistry.get("n3-b4-344");
   const n4Bab49SonkeigoRequest = markerRegistry.get("n4-b49-252");
+  const n4Bab49HonorificPassive = markerRegistry.get("n4-b49-249");
   const n4Bab33Reading = markerRegistry.get("n4-b33-177");
   const n5Bab15Ongoing = markerRegistry.get("n5-b15-89");
 
@@ -1395,6 +1440,14 @@ async function main() {
     "N4_B38_KNOW_THAT_MARKER_TOO_BROAD",
     "N4 Bab 38",
     "Pola Bab 38 harus mencocokkan klausa nominalisasi のを, bukan pertanyaan sederhana 知っていますか yang sudah muncul di Bab 15.",
+  );
+  assert(
+    n4Bab49HonorificPassive?.markers?.includes("られます") &&
+      n4Bab49HonorificPassive.markers.includes("れます") &&
+      !n4Bab49HonorificPassive.markers.includes("れる"),
+    "N4_B49_HONORIFIC_PASSIVE_MARKER_TOO_BROAD",
+    "N4 Bab 49",
+    "Marker sonkeigo pasif harus memakai akhiran sopan seperti られます／れます, bukan 〜れる yang cocok dengan kata kerja kamus biasa.",
   );
   assert(
     n4Bab49SonkeigoRequest?.markers?.includes("お待ちください") &&
