@@ -23,7 +23,8 @@ Audit membaca seluruh materi N5 Bab 1–25, N4 Bab 26–50, dan N3 Bab 1–4. Pe
 - audit terpisah per kelompok lima bab, berisi jumlah pola, contoh, latihan yang dihasilkan, kosakata, dan duplikasi kosakata dalam satu bab;
 - pemeriksaan tag furigana yang tidak seimbang/kosong, serta kanji di luar tag ruby;
 - pemeriksaan keselarasan jenis kalimat antara contoh Jepang dan terjemahan Indonesia setelah dialog dipecah per giliran;
-- normalisasi Romaji untuk variasi partikel を dan penulisan vokal panjang, plus uji regresi bentuk yang sudah dipelajari agar tidak salah dianggap pola baru;
+- pemeriksaan Romaji untuk setiap entri kosakata dalam kelompok lima bab dengan mengonversinya kembali ke kana; pemeriksaan menangani vokal panjang Katakana, batas mora ん sebelum bunyi y, は/わ, を/お, づ/ず, dan sokuon akhir seperti えっ;
+- uji regresi Romaji pada kalimat latihan dan bentuk grammar yang sudah dipelajari agar tidak salah dianggap pola baru;
 - pemecahan dialog menjadi giliran pendek dan latihan konjugasi untuk contoh perubahan bentuk;
 - kecocokan seluruh 860 pasangan kosakata–bacaan dengan daftar kosakata bab serta ketepatan bab pengenalan pertama, agar kamus kumulatif mengikuti urutan N5 → N4 → N3;
 - kandidat benturan ketika marker grammar masa depan muncul sebagai substring di contoh bab sebelumnya.
