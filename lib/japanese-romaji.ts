@@ -1,5 +1,4 @@
 import { toHiragana, toRomaji } from "wanakana";
-import { segmentTextByReadingIndex } from "@/lib/japanese-text";
 
 export interface RomajiRubySpan {
   start: number;
@@ -109,22 +108,10 @@ function getRomajiPartsForRubySpan(
     if (toHiragana(combinedReading) === toHiragana(reading)) return aligned;
   }
 
-  const indexedParts: RubyRomajiPart[] = [];
-  for (const part of surfaceParts) {
-    const readings = segmentTextByReadingIndex(part);
-    if (readings.some((item) => /[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]/u.test(item.text) && !item.reading)) {
-      return null;
-    }
-    indexedParts.push({
-      surface: part,
-      reading: readings.map((item) => item.reading ?? item.text).join(""),
-    });
-  }
-
-  const indexedReading = indexedParts.map((part) => part.reading).join("");
-  return toHiragana(indexedReading) === toHiragana(reading)
-    ? indexedParts
-    : null;
+  // Jika jumlah potongan tulisan dan bacaan tidak sejajar, pertahankan
+  // seluruh ruby sebagai satu unit leksikal. Ini lebih aman daripada menebak
+  // pembagian bacaan kanji tanpa kecocokan posisi yang pasti.
+  return null;
 }
 
 // Romanisasi satu potongan kana. Katakana digeser ke hiragana secara manual
