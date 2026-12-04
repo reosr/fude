@@ -231,6 +231,14 @@ function same(valueA, valueB) {
   return normalize(valueA) === normalize(valueB);
 }
 
+function isIndonesianQuestion(value) {
+  const text = String(value ?? "")
+    .replace(/\\s*\\([^()]*\\)\\s*$/u, "")
+    .trim();
+  return /[?？]\\s*$/u.test(text) ||
+    /^(?:apakah|siapa|apa|di mana|ke mana|kemana|kapan|mengapa|kenapa|bagaimana|berapa|yang mana)\\b/iu.test(text);
+}
+
 function contains(list, value) {
   return Array.isArray(list) && list.some((candidate) => same(candidate, value));
 }
@@ -475,11 +483,49 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
   let dialogueExerciseCount = 0;
   let conjugationExerciseCount = 0;
   const vocabularyByPair = new Map();
+  const fiveChapterBatches = [];
 
-  for (const chapter of chapters) {
+  for (const [chapterIndex, chapter] of chapters.entries()) {
+    const batchIndex = Math.floor(chapterIndex / 5);
+    const chapterLabel = chapter.level + " Bab " + chapter.bab;
+    if (!fiveChapterBatches[batchIndex]) {
+      fiveChapterBatches[batchIndex] = {
+        from: chapterLabel,
+        to: chapterLabel,
+        chapters: 0,
+        grammarPatterns: 0,
+        sourceExamples: 0,
+        vocabularyEntries: 0,
+        generatedExercises: 0,
+        statements: 0,
+        questions: 0,
+        conjugations: 0,
+        duplicateVocabulary: 0,
+      };
+    }
+    const batch = fiveChapterBatches[batchIndex];
+    batch.to = chapterLabel;
+    batch.chapters += 1;
+    batch.grammarPatterns += (chapter.grammar ?? []).length;
+    batch.sourceExamples += (chapter.grammar ?? []).reduce(
+      (total, item) => total + (item.examples ?? []).length,
+      0,
+    );
+
     const chapterVocabulary = chapter.vocab ?? [];
+    batch.vocabularyEntries += chapterVocabulary.length;
+    const seenChapterVocabulary = new Set();
     for (const item of chapterVocabulary) {
       const key = String(item.kanji ?? "") + "|" + String(item.kana ?? "");
+      assert(
+        !seenChapterVocabulary.has(key),
+        "DUPLICATE_CHAPTER_VOCABULARY",
+        chapterLabel + " / " + key,
+        "Pasangan kosakata-kanji dan bacaan muncul lebih dari sekali dalam bab yang sama.",
+      );
+      if (seenChapterVocabulary.has(key)) batch.duplicateVocabulary += 1;
+      seenChapterVocabulary.add(key);
+
       if (!vocabularyByPair.has(key)) {
         vocabularyByPair.set(key, {
           word: item.kanji,
@@ -492,7 +538,34 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
 
     for (const [grammarIndex, grammar] of chapter.grammar.entries()) {
       patternCount += 1;
-      const location = chapter.level + " Bab " + chapter.bab + " / pola " + (grammarIndex + 1);
+      const location = chapterLabel + " / pola " + (grammarIndex + 1);
+      for (const [exampleIndex, example] of (grammar.examples ?? []).entries()) {
+        const sourceLocation = location + " / contoh " + (exampleIndex + 1);
+        const rubyOpen = (String(example.kanji ?? "").match(/<ruby\\b/giu) ?? []).length;
+        const rubyClose = (String(example.kanji ?? "").match(/<\\/ruby>/giu) ?? []).length;
+        const rtOpen = (String(example.kanji ?? "").match(/<rt\\b/giu) ?? []).length;
+        const rtClose = (String(example.kanji ?? "").match(/<\\/rt>/giu) ?? []).length;
+        const emptyReading = [...String(example.kanji ?? "").matchAll(/<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>/giu)]
+          .some((match) => !String(match[1] ?? "").trim());
+        assert(
+          rubyOpen === rubyClose && rubyOpen === rtOpen && rtOpen === rtClose && !emptyReading,
+          "MALFORMED_FURIGANA",
+          sourceLocation,
+          "Tag ruby/rt tidak seimbang atau bacaan furigana kosong.",
+          { rubyOpen, rubyClose, rtOpen, rtClose, emptyReading },
+        );
+        const kanjiOutsideRuby = String(example.kanji ?? "")
+          .replace(/<ruby\\b[^>]*>[\\s\\S]*?<\\/ruby>/giu, "")
+          .replace(/<[^>]*>/gu, "");
+        assert(
+          !/[\\u3400-\\u9fff]/u.test(kanjiOutsideRuby),
+          "KANJI_MISSING_FURIGANA",
+          sourceLocation,
+          "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
+          { kanjiOutsideRuby },
+        );
+      }
+
       const pool = generator.buildChapterExampleExercisePool(
         grammarIndex,
         grammar,
@@ -510,9 +583,13 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
 
       for (const exercise of pool) {
         exerciseCount += 1;
+        batch.generatedExercises += 1;
         if (exercise.id.includes("-t")) dialogueExerciseCount += 1;
         const isConjugation = /^Ubah /u.test(exercise.prompt);
-        if (isConjugation) conjugationExerciseCount += 1;
+        if (isConjugation) {
+          conjugationExerciseCount += 1;
+          batch.conjugations += 1;
+        }
 
         const expectedSentenceType = isConjugation
           ? "transformation"
@@ -526,6 +603,24 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
         );
         if (exercise.sentenceType in sentenceTypeCounts) {
           sentenceTypeCounts[exercise.sentenceType] += 1;
+        }
+        if (exercise.sentenceType === "question") batch.questions += 1;
+        if (exercise.sentenceType === "statement") batch.statements += 1;
+
+        if (exercise.sentenceType !== "transformation") {
+          const promptIsQuestion = isIndonesianQuestion(exercise.prompt);
+          assert(
+            (exercise.sentenceType === "question") === promptIsQuestion,
+            "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
+            exercise.id,
+            "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
+            {
+              japaneseType: exercise.sentenceType,
+              promptType: promptIsQuestion ? "question" : "statement",
+              prompt: exercise.prompt,
+              answer: exercise.answer,
+            },
+          );
         }
 
         assert(
@@ -603,6 +698,7 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
     );
   }
 
+  metrics.fiveChapterBatches = fiveChapterBatches;
   metrics.chapterExamplePatternsTested = patternCount;
   metrics.chapterExampleExercises = exerciseCount;
   metrics.dialogueTurnExercises = dialogueExerciseCount;
@@ -1035,6 +1131,15 @@ async function main() {
   console.log("Giliran dialog: " + metrics.dialogueTurnExercises + " | latihan konjugasi: " + metrics.conjugationExercises);
   console.log("Label kalimat: " + sentenceTypeCounts.statement + " pernyataan | " + sentenceTypeCounts.question + " pertanyaan | " + sentenceTypeCounts.transformation + " konjugasi");
   console.log("Kosakata kumulatif: " + metrics.uniqueCurriculumVocabulary + " pasangan kata-bacaan");
+  console.log("\\nAudit per lima bab:");
+  for (const batch of metrics.fiveChapterBatches ?? []) {
+    console.log(
+      "- " + batch.from + "–" + batch.to +
+      " | " + batch.grammarPatterns + " pola | " + batch.sourceExamples +
+      " contoh | " + batch.generatedExercises + " latihan | " +
+      batch.vocabularyEntries + " kosakata | duplikat " + batch.duplicateVocabulary,
+    );
+  }
   console.log("Kandidat benturan marker grammar: " + metrics.potentialGrammarMarkerCollisions + " contoh / " + metrics.uniqueCollisionGroups + " kelompok");
   console.log("ERROR: " + errors.length + " | WARNING: " + warnings.length);
 
