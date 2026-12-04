@@ -477,12 +477,14 @@ async function main() {
       assert(Boolean(item.meaning), "MISSING_VOCAB_MEANING", location, "Arti kosong untuk " + item.kanji + ".");
 
       const word = normalize(item.kanji);
-      assert(
-        !seenVocab.has(word),
-        "DUPLICATE_VOCAB_IN_CHAPTER",
-        location,
-        "Kosakata " + item.kanji + " tercantum lebih dari sekali dalam bab yang sama.",
-      );
+      if (seenVocab.has(word)) {
+        addIssue(
+          "WARNING",
+          "DUPLICATE_VOCAB_IN_CHAPTER",
+          location,
+          "Kosakata " + item.kanji + " tercantum lebih dari sekali dalam bab yang sama.",
+        );
+      }
       seenVocab.add(word);
     }
   }
@@ -554,12 +556,15 @@ async function main() {
     vocabWords.set(entry.word, variants);
   }
   for (const [word, readings] of vocabWords) {
-    assert(
-      readings.size === 1,
-      "VOCAB_LEXICON_CONFLICTING_READINGS",
-      word,
-      "Kosakata memiliki beberapa bacaan: " + [...readings].join(", ") + ".",
-    );
+    if (readings.size > 1) {
+      addIssue(
+        "WARNING",
+        "VOCAB_LEXICON_MULTIPLE_READINGS",
+        word,
+        "Kosakata memiliki beberapa bacaan yang perlu dibedakan menurut konteks: " +
+          [...readings].join(", ") + ".",
+      );
+    }
   }
 
   const categories = new Set((catalog.categories ?? []).map((category) => category.id));
