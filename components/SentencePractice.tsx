@@ -337,6 +337,41 @@ function findKnownWrongVocabulary(
   };
 }
 
+const LEVEL_ORDER: Record<string, number> = {
+  N5: 5,
+  N4: 4,
+  N3: 3,
+  N2: 2,
+  N1: 1,
+};
+
+function isAheadInCurriculum(
+  targetLevel: string,
+  targetBab: number,
+  currentLevel: string,
+  currentBab: number,
+): boolean {
+  const targetRank = LEVEL_ORDER[targetLevel];
+  const currentRank = LEVEL_ORDER[currentLevel];
+
+  if (!targetRank || !currentRank) return false;
+  return targetRank < currentRank ||
+    (targetRank === currentRank && targetBab > currentBab);
+}
+
+function curriculumDistance(
+  targetLevel: string,
+  targetBab: number,
+  currentLevel: string,
+  currentBab: number,
+): number {
+  const targetRank = LEVEL_ORDER[targetLevel];
+  const currentRank = LEVEL_ORDER[currentLevel];
+  if (!targetRank || !currentRank) return Number.MAX_SAFE_INTEGER;
+  if (targetRank === currentRank) return targetBab - currentBab;
+  return (currentRank - targetRank) * 100 + targetBab;
+}
+
 function findFutureGrammarPattern(
   value: string,
   patterns: ReturnType<typeof getSentenceGeneratorGrammarPatterns>,
@@ -346,7 +381,9 @@ function findFutureGrammarPattern(
   const raw = normalizeAnswer(value);
   const kana = normalizeAnswer(toHiragana(toKana(value)));
   const candidates = patterns
-    .filter((pattern) => pattern.level === currentLevel && pattern.bab > currentBab)
+    .filter((pattern) =>
+      isAheadInCurriculum(pattern.level, pattern.bab, currentLevel, currentBab),
+    )
     .flatMap((pattern) =>
       pattern.markers
         .filter((marker) => {
@@ -358,8 +395,9 @@ function findFutureGrammarPattern(
         .map((marker) => ({ pattern, marker })),
     )
     .sort((a, b) =>
-      b.marker.length - a.marker.length ||
-      a.pattern.bab - b.pattern.bab,
+      curriculumDistance(a.pattern.level, a.pattern.bab, currentLevel, currentBab) -
+        curriculumDistance(b.pattern.level, b.pattern.bab, currentLevel, currentBab) ||
+      b.marker.length - a.marker.length,
     );
 
   const match = candidates[0]?.pattern;
@@ -801,9 +839,13 @@ export default function SentencePractice({
                             {diagnosis.vocabularyCorrection.usedTerm.word}
                           </JapaneseReading>
                           <p className="mt-1 text-[10px] text-[#817A73]">
-                            {diagnosis.vocabularyCorrection.usedTerm.level === level &&
-                            diagnosis.vocabularyCorrection.usedTerm.bab > bab
-                              ? "Materi ini baru diperkenalkan di " + diagnosis.vocabularyCorrection.usedTerm.level + " Bab " + diagnosis.vocabularyCorrection.usedTerm.bab + "; latihan kamu sekarang masih Bab " + bab + "."
+                            {isAheadInCurriculum(
+                              diagnosis.vocabularyCorrection.usedTerm.level,
+                              diagnosis.vocabularyCorrection.usedTerm.bab,
+                              level,
+                              bab,
+                            )
+                              ? "Materi ini baru diperkenalkan di " + diagnosis.vocabularyCorrection.usedTerm.level + " Bab " + diagnosis.vocabularyCorrection.usedTerm.bab + "; kosakata ini belum muncul sampai " + level + " Bab " + bab + "."
                               : "Ditemukan di kosakata " + diagnosis.vocabularyCorrection.usedTerm.level + " Bab " + diagnosis.vocabularyCorrection.usedTerm.bab + "."}
                           </p>
                         </div>
