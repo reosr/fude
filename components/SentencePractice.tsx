@@ -45,13 +45,13 @@ interface VocabularyCorrection {
 }
 
 interface PatternLearningHint {
-  id: string;
+  id?: string;
   level: string;
   bab: number;
   pattern: string;
   meaning: string;
-  register: string;
-  registerNote: string;
+  register?: string;
+  registerNote?: string;
 }
 
 interface Diagnosis {
