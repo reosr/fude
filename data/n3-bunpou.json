@@ -793,7 +793,69 @@
         ]
       }
     ],
-    "vocab": []
+    "vocab": [
+      {
+        "kanji": "改善",
+        "kana": "かいぜん",
+        "romaji": "kaizen",
+        "meaning": "perbaikan; pembenahan"
+      },
+      {
+        "kanji": "増加",
+        "kana": "ぞうか",
+        "romaji": "zouka",
+        "meaning": "kenaikan; peningkatan"
+      },
+      {
+        "kanji": "変化",
+        "kana": "へんか",
+        "romaji": "henka",
+        "meaning": "perubahan"
+      },
+      {
+        "kanji": "決定",
+        "kana": "けってい",
+        "romaji": "kettei",
+        "meaning": "keputusan; penetapan"
+      },
+      {
+        "kanji": "変更",
+        "kana": "へんこう",
+        "romaji": "henkou",
+        "meaning": "perubahan; pengubahan"
+      },
+      {
+        "kanji": "発展",
+        "kana": "はってん",
+        "romaji": "hatten",
+        "meaning": "perkembangan"
+      },
+      {
+        "kanji": "進歩",
+        "kana": "しんぽ",
+        "romaji": "shinpo",
+        "meaning": "kemajuan"
+      },
+      {
+        "kanji": "成長",
+        "kana": "せいちょう",
+        "romaji": "seichou",
+        "meaning": "pertumbuhan; perkembangan"
+      },
+      {
+        "kanji": "発達",
+        "kana": "はったつ",
+        "romaji": "hattatsu",
+        "meaning": "perkembangan; pertumbuhan kemampuan"
+      },
+      {
+        "kanji": "結局",
+        "kana": "けっきょく",
+        "romaji": "kekkyoku",
+        "meaning": "pada akhirnya; akhirnya"
+      }
+    ],
+    "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 2,
@@ -1828,7 +1890,69 @@
         ]
       }
     ],
-    "vocab": []
+    "vocab": [
+      {
+        "kanji": "結果",
+        "kana": "けっか",
+        "romaji": "kekka",
+        "meaning": "hasil; akibat"
+      },
+      {
+        "kanji": "影響",
+        "kana": "えいきょう",
+        "romaji": "eikyou",
+        "meaning": "pengaruh; dampak"
+      },
+      {
+        "kanji": "環境",
+        "kana": "かんきょう",
+        "romaji": "kankyou",
+        "meaning": "lingkungan"
+      },
+      {
+        "kanji": "状況",
+        "kana": "じょうきょう",
+        "romaji": "joukyou",
+        "meaning": "situasi; keadaan"
+      },
+      {
+        "kanji": "事情",
+        "kana": "じじょう",
+        "romaji": "jijou",
+        "meaning": "keadaan; latar belakang"
+      },
+      {
+        "kanji": "協力",
+        "kana": "きょうりょく",
+        "romaji": "kyouryoku",
+        "meaning": "kerja sama"
+      },
+      {
+        "kanji": "成功",
+        "kana": "せいこう",
+        "romaji": "seikou",
+        "meaning": "keberhasilan; sukses"
+      },
+      {
+        "kanji": "効果",
+        "kana": "こうか",
+        "romaji": "kouka",
+        "meaning": "efek; khasiat"
+      },
+      {
+        "kanji": "解決",
+        "kana": "かいけつ",
+        "romaji": "kaiketsu",
+        "meaning": "penyelesaian; pemecahan masalah"
+      },
+      {
+        "kanji": "現象",
+        "kana": "げんしょう",
+        "romaji": "genshou",
+        "meaning": "fenomena; gejala"
+      }
+    ],
+    "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 3,
@@ -2828,7 +2952,69 @@
         ]
       }
     ],
-    "vocab": []
+    "vocab": [
+      {
+        "kanji": "賛成",
+        "kana": "さんせい",
+        "romaji": "sansei",
+        "meaning": "persetujuan; setuju"
+      },
+      {
+        "kanji": "判断",
+        "kana": "はんだん",
+        "romaji": "handan",
+        "meaning": "penilaian; keputusan"
+      },
+      {
+        "kanji": "比較",
+        "kana": "ひかく",
+        "romaji": "hikaku",
+        "meaning": "perbandingan"
+      },
+      {
+        "kanji": "意識",
+        "kana": "いしき",
+        "romaji": "ishiki",
+        "meaning": "kesadaran"
+      },
+      {
+        "kanji": "態度",
+        "kana": "たいど",
+        "romaji": "taido",
+        "meaning": "sikap"
+      },
+      {
+        "kanji": "印象",
+        "kana": "いんしょう",
+        "romaji": "inshou",
+        "meaning": "kesan"
+      },
+      {
+        "kanji": "評価",
+        "kana": "ひょうか",
+        "romaji": "hyouka",
+        "meaning": "penilaian; evaluasi"
+      },
+      {
+        "kanji": "主張",
+        "kana": "しゅちょう",
+        "romaji": "shuchou",
+        "meaning": "pernyataan; pendapat yang ditegaskan"
+      },
+      {
+        "kanji": "考え",
+        "kana": "かんがえ",
+        "romaji": "kangae",
+        "meaning": "pikiran; pendapat"
+      },
+      {
+        "kanji": "希望",
+        "kana": "きぼう",
+        "romaji": "kibou",
+        "meaning": "harapan; keinginan"
+      }
+    ],
+    "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 4,
@@ -3798,6 +3984,68 @@
         ]
       }
     ],
-    "vocab": []
+    "vocab": [
+      {
+        "kanji": "以前",
+        "kana": "いぜん",
+        "romaji": "izen",
+        "meaning": "sebelumnya; dahulu"
+      },
+      {
+        "kanji": "期間",
+        "kana": "きかん",
+        "romaji": "kikan",
+        "meaning": "jangka waktu; periode"
+      },
+      {
+        "kanji": "最中",
+        "kana": "さいちゅう",
+        "romaji": "saichuu",
+        "meaning": "tengah berlangsung; di tengah-tengah"
+      },
+      {
+        "kanji": "限界",
+        "kana": "げんかい",
+        "romaji": "genkai",
+        "meaning": "batas; batas kemampuan"
+      },
+      {
+        "kanji": "可能",
+        "kana": "かのう",
+        "romaji": "kanou",
+        "meaning": "mungkin; memungkinkan"
+      },
+      {
+        "kanji": "以来",
+        "kana": "いらい",
+        "romaji": "irai",
+        "meaning": "sejak; semenjak"
+      },
+      {
+        "kanji": "当時",
+        "kana": "とうじ",
+        "romaji": "touji",
+        "meaning": "pada waktu itu"
+      },
+      {
+        "kanji": "最終",
+        "kana": "さいしゅう",
+        "romaji": "saishuu",
+        "meaning": "terakhir; final"
+      },
+      {
+        "kanji": "直ちに",
+        "kana": "ただちに",
+        "romaji": "tadachini",
+        "meaning": "segera; seketika"
+      },
+      {
+        "kanji": "日常",
+        "kana": "にちじょう",
+        "romaji": "nichijou",
+        "meaning": "sehari-hari; kehidupan sehari-hari"
+      }
+    ],
+    "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   }
 ]
