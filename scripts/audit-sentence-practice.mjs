@@ -1223,7 +1223,23 @@ async function main() {
     "Bentuk kana tanpa dan dengan partikel は setelah keterangan waktu harus diterima.",
   );
 
-  const firstPersonOptions = { allowOptionalFirstPersonTopic: true };
+  const firstPersonPrompt = "Hari ini saya harus minum obat.";
+  const thirdPersonPrompt = "Hari ini dia harus minum obat.";
+  assert(
+    sentenceGenerator.promptRequestsFirstPerson(firstPersonPrompt),
+    "FIRST_PERSON_PROMPT_NOT_DETECTED",
+    firstPersonPrompt,
+    "Prompt berisi saya harus mengaktifkan toleransi subjek orang pertama.",
+  );
+  assert(
+    !sentenceGenerator.promptRequestsFirstPerson(thirdPersonPrompt),
+    "THIRD_PERSON_PROMPT_WRONGLY_DETECTED_AS_FIRST_PERSON",
+    thirdPersonPrompt,
+    "Prompt orang ketiga tidak boleh mengaktifkan toleransi 私は.",
+  );
+  const firstPersonOptions = {
+    allowOptionalFirstPersonTopic: sentenceGenerator.promptRequestsFirstPerson(firstPersonPrompt),
+  };
   const obligationKanji = "今日薬を飲まなければなりません";
   const obligationWithWatashi = "今日私は薬を飲まなければなりません";
   assert(
@@ -1254,6 +1270,26 @@ async function main() {
     "OPTIONAL_WATASHI_TOPIC_ACCEPTED_WITHOUT_FIRST_PERSON_CONTEXT",
     "今日私は / 今日",
     "私 は tidak boleh dihilangkan otomatis jika prompt tidak menyebut orang pertama.",
+  );
+
+  assert(
+    sentenceGenerator.areEquivalentJapaneseAnswers(
+      "私は薬を飲みます",
+      "薬を飲みます",
+      firstPersonOptions,
+    ),
+    "OPTIONAL_WATASHI_WITHOUT_TIME_NOT_ACCEPTED",
+    "私は薬を飲みます / 薬を飲みます",
+    "Subjek 私は di awal kalimat boleh opsional saat prompt menyebut saya/aku, walaupun tidak ada keterangan waktu.",
+  );
+  assert(
+    !sentenceGenerator.areEquivalentJapaneseAnswers(
+      "私は薬を飲みます",
+      "薬を飲みます",
+    ),
+    "OPTIONAL_WATASHI_WITHOUT_CONTEXT_WRONGLY_ACCEPTED",
+    "私は薬を飲みます / 薬を飲みます",
+    "Subjek 私は tidak boleh diabaikan tanpa prompt orang pertama.",
   );
 
   const obligationKana = "きょうくすりをのまなければなりません";
@@ -1308,6 +1344,14 @@ async function main() {
     "ROMAJI_NAKEREREBA_MERGE_MISSING",
     FILES.romaji,
     "Renderer romaji harus menyatukan rangkaian な・け・れ・ば menjadi satu bentuk kata.",
+  );
+  assert(
+    romajiSource.includes("const romanization = shouldAllowAutomaticRomaji") &&
+      romajiSource.includes("automaticRomaji || explicitRomaji?.trim()") &&
+      romajiSource.includes("explicitRomaji?.trim() || automaticRomaji"),
+    "AUTOMATIC_ROMAJI_PRIORITY_MISSING",
+    FILES.romaji,
+    "Di luar mode Irodori, romaji otomatis berbasis ruby/bacaan harus didahulukan; romaji eksplisit hanya fallback.",
   );
 
   const answerNormalizerStart = componentSource.indexOf("function normalizeAnswer");
