@@ -10,6 +10,7 @@ import {
   getN5Bab1VocabularyTermsForExercise,
   getSentenceGeneratorLexicon,
   getSentenceGeneratorGrammarPatterns,
+  getN5Bab1VocabularyRoles,
   type SentenceGeneratorVocabEntry,
   type SentenceExercise,
 } from "@/lib/sentence-generator/n5-bab1";
@@ -263,8 +264,8 @@ function findKnownWrongVocabulary(
     .split(/[\s、。！？?!,.・:;「」『』（）()]+/u)
     .map(normalizeAnswer)
     .filter(Boolean);
-
   const targetWords = new Set(targetTerms.map((term) => term.word));
+
   const startsAtBoundary = (text: string, position: number) => {
     const previous = position > 0 ? Array.from(text.slice(0, position)).at(-1) ?? "" : "";
     return !previous || /[はがをにへのもとので、。！？?!]/u.test(previous);
@@ -274,7 +275,10 @@ function findKnownWrongVocabulary(
     return /^(?:です|でした|だ|である|じゃ|では|は|が|を|に|へ|の|も|と|から|まで|より|、|。|$)/u.test(after);
   };
 
-  const expectedTermFor = (usedTerm: KnownVocabularyEntry) => {
+  const submittedTopicIndex = normalizedKana.indexOf("は");
+
+  const expectedTermFor = (usedTerm: KnownVocabularyEntry, position: number) => {
+    const usedRoles = getN5Bab1VocabularyRoles(usedTerm.word);
     const preferredRoles = [
       "sentence-subject",
       "identity-predicate",
@@ -283,33 +287,21 @@ function findKnownWrongVocabulary(
     ];
 
     for (const role of preferredRoles) {
-      if (!targetTerms.some((term) => term.grammarRoles.includes(role))) continue;
-      if (usedTerm.word === targetTerms.find((term) => term.grammarRoles.includes(role))?.word) continue;
-      if (usedTerm.word && lexicon.some((entry) => entry.word === usedTerm.word)) {
-        const target = targetTerms.find((term) => term.grammarRoles.includes(role));
-        if (target && !targetWords.has(usedTerm.word) &&
-            lexicon.find((entry) => entry.word === usedTerm.word)?.word === usedTerm.word) {
-          const usedLexicon = lexicon.find((entry) => entry.word === usedTerm.word);
-          if (usedLexicon && target.grammarRoles.some((targetRole) => usedLexicon.word === usedTerm.word && target.grammarRoles.includes(targetRole))) {
-            // This branch is only a fast existence check; role overlap is checked below.
-          }
-        }
-      }
-    }
-
-    const usedCatalogRoles = getN5Bab1VocabularyTermsForExercise(exercise);
-    const catalogEntry = usedCatalogRoles.find((entry) => entry.word === usedTerm.word);
-    if (!catalogEntry) return undefined;
-
-    for (const role of preferredRoles) {
-      if (!catalogEntry.grammarRoles.includes(role)) continue;
+      if (!usedRoles.includes(role)) continue;
       const target = targetTerms.find((term) =>
         term.word !== usedTerm.word && term.grammarRoles.includes(role),
       );
       if (target) return target;
     }
 
-    return undefined;
+    // Untuk kosakata dari bab lain yang belum memiliki role khusus di katalog
+    // Bab 1, posisi kata membantu menentukan bagian kalimat yang sedang diisi.
+    const fallbackRoles = submittedTopicIndex >= 0 && position < submittedTopicIndex
+      ? ["sentence-subject", "topic"]
+      : ["identity-predicate", "affiliation-role"];
+    return targetTerms.find((term) =>
+      fallbackRoles.some((role) => term.grammarRoles.includes(role)),
+    );
   };
 
   const candidates = lexicon
@@ -319,31 +311,33 @@ function findKnownWrongVocabulary(
       if (!termKana) return undefined;
 
       let position = Number.MAX_SAFE_INTEGER;
+
       const tokenIndex = tokens.indexOf(termKana);
       if (tokenIndex >= 0) {
-        position = tokenIndex;
-      } else {
-        let kanaPosition = normalizedKana.indexOf(termKana);
-        while (kanaPosition >= 0) {
-          const end = kanaPosition + termKana.length;
-          if (startsAtBoundary(normalizedKana, kanaPosition) &&
-              endsAtBoundary(normalizedKana, end)) {
-            position = kanaPosition;
-            break;
-          }
-          kanaPosition = normalizedKana.indexOf(termKana, kanaPosition + 1);
-        }
+        const precedingTokens = tokens.slice(0, tokenIndex);
+        position = precedingTokens.reduce((total, token) => total + token.length, 0);
+      }
 
-        let surfacePosition = rawText.indexOf(term.word);
-        while (surfacePosition >= 0) {
-          const end = surfacePosition + term.word.length;
-          if (startsAtBoundary(rawText, surfacePosition) &&
-              endsAtBoundary(rawText, end)) {
-            position = Math.min(position, surfacePosition);
-            break;
-          }
-          surfacePosition = rawText.indexOf(term.word, surfacePosition + 1);
+      let kanaPosition = normalizedKana.indexOf(termKana);
+      while (kanaPosition >= 0) {
+        const end = kanaPosition + termKana.length;
+        if (startsAtBoundary(normalizedKana, kanaPosition) &&
+            endsAtBoundary(normalizedKana, end)) {
+          position = Math.min(position, kanaPosition);
+          break;
         }
+        kanaPosition = normalizedKana.indexOf(termKana, kanaPosition + 1);
+      }
+
+      let surfacePosition = rawText.indexOf(term.word);
+      while (surfacePosition >= 0) {
+        const end = surfacePosition + term.word.length;
+        if (startsAtBoundary(rawText, surfacePosition) &&
+            endsAtBoundary(rawText, end)) {
+          position = Math.min(position, surfacePosition);
+          break;
+        }
+        surfacePosition = rawText.indexOf(term.word, surfacePosition + 1);
       }
 
       if (position === Number.MAX_SAFE_INTEGER) return undefined;
@@ -358,10 +352,11 @@ function findKnownWrongVocabulary(
   for (const candidate of candidates) {
     const usedTerm = candidate.term;
     if (seenUsedWords.has(usedTerm.word)) continue;
-    seenUsedWords.add(usedTerm.word);
 
-    const expectedTerm = expectedTermFor(usedTerm);
+    const expectedTerm = expectedTermFor(usedTerm, candidate.position);
     if (!expectedTerm) continue;
+
+    seenUsedWords.add(usedTerm.word);
 
     const termKana = normalizeAnswer(toHiragana(usedTerm.kana));
     const typedAsKana = tokens.find((token) => token === termKana) ?? usedTerm.kana;
@@ -386,9 +381,9 @@ function findKnownWrongVocabulary(
       explanation:
         usedTerm.word + "（" + usedTerm.kana + "） berarti \"" +
         cleanMeaning(usedTerm.meaning) + "\". Pada kalimat ini, bagian tersebut berfungsi sebagai " +
-        role + ", tetapi arti yang diminta soal adalah \"" +
-        cleanMeaning(expectedTerm.meaning) + "\". Gunakan " +
-        expectedTerm.word + "（" + expectedTerm.kana + "） agar maknanya sesuai.",
+        role + ", tetapi soal meminta \"" + cleanMeaning(expectedTerm.meaning) +
+        "\". Gunakan " + expectedTerm.word + "（" + expectedTerm.kana +
+        "） agar maknanya sesuai.",
     });
   }
 
