@@ -139,7 +139,7 @@ function findPotentialFutureMarker(example, currentChapter, patterns, sentenceGe
     .flatMap((pattern) =>
       (pattern.markers ?? [])
         .filter((marker) => {
-          if (learnedMarkers.has(normalize(marker)) || !hasMarker(raw, kana, marker)) {
+          if (learnedMarkers.has(normalize(marker)) || !hasMarker(raw, kana, marker, sentenceGenerator)) {
             return false;
           }
           return sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
