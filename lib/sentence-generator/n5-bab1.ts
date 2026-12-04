@@ -105,12 +105,47 @@ export function normalizeKanaForExercise(value: string, expectedKana: string): s
   const expectedChars = Array.from(expected);
 
   if (isRomanized) {
+    const oVowelMora = new Set([
+      "お", "ぉ", "こ", "そ", "と", "の", "ほ", "も", "よ", "ろ",
+      "ご", "ぞ", "ど", "ぼ", "ぽ",
+    ]);
+    const yoonMora: Record<string, string> = {
+      ゃ: "や",
+      ゅ: "ゆ",
+      ょ: "よ",
+    };
+
     for (let index = 0; index < Math.min(kanaChars.length, expectedChars.length); index += 1) {
       if (expectedChars[index] === "は" && kanaChars[index] === "わ") {
         kanaChars[index] = "は";
       }
       if (expectedChars[index] === "づ" && kanaChars[index] === "ず") {
         kanaChars[index] = "づ";
+      }
+
+      // "kinyoubi" dan "nanyoubi" kadang dibaca WanaKana sebagai にょ.
+      // Jika kunci menyatakan ん + よ/や/ゆ, kembalikan batas moranya.
+      if (
+        expectedChars[index] === "ん" &&
+        expectedChars[index + 1] in yoonMora &&
+        kanaChars[index] === "に" &&
+        kanaChars[index + 1] === Object.keys(yoonMora).find(
+          (small) => yoonMora[small] === expectedChars[index + 1],
+        )
+      ) {
+        kanaChars[index] = "ん";
+        kanaChars[index + 1] = expectedChars[index + 1];
+      }
+
+      // Romaji "oo" menghasilkan おお, sementara katakana 長音符 (ー)
+      // pada kunci dibaca sebagai う setelah toHiragana.
+      if (
+        expectedChars[index] === "う" &&
+        kanaChars[index] === "お" &&
+        index > 0 &&
+        oVowelMora.has(expectedChars[index - 1])
+      ) {
+        kanaChars[index] = "う";
       }
     }
 
