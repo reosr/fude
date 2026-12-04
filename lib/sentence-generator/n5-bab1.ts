@@ -230,12 +230,25 @@ export function buildN5Bab1ExercisePool(
           ? [
             answer,
             subject.word + "は" + identity.word + "ではありません。",
+            // 私 sebagai topik orang pertama lazim dihilangkan jika konteksnya jelas.
+            ...(subject.word === "私"
+              ? [
+                identity.word + "じゃありません。",
+                identity.word + "ではありません。",
+              ]
+              : []),
           ]
           : [answer];
         const acceptedKanaAnswers = isNegative
           ? [
             answerKana,
             subject.kana + "は" + identity.kana + "ではありません。",
+            ...(subject.word === "私"
+              ? [
+                identity.kana + "じゃありません。",
+                identity.kana + "ではありません。",
+              ]
+              : []),
           ]
           : [answerKana];
         const answerHtml =
