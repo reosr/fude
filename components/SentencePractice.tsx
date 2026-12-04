@@ -443,6 +443,7 @@ export default function SentencePractice({
         </div>
       )}
 
+      {grammarIndex === 0 && (
       <details className="mt-4 border-t border-[#393530] pt-3">
         <summary className="cursor-pointer text-xs font-semibold text-[#A3A099] hover:text-[#EAE6DD]">
           Kelompok kosakata Bab 1
@@ -469,6 +470,7 @@ export default function SentencePractice({
           ))}
         </div>
       </details>
+      )}
     </section>
   );
 }
