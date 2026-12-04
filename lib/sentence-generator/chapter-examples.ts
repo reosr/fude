@@ -27,10 +27,46 @@ function stripRubyAndHtml(value: string): string {
     .trim();
 }
 
+function splitDialogueSegments(value: string): string[] {
+  return value
+    .split(/<br\\s*\\/?>|[\\r\\n]+|\\s+[—–―]\\s+/iu)
+    .map((segment) =>
+      segment
+        .replace(/^\\s*[AB]\\s*[:：]\\s*/iu, "")
+        .trim(),
+    )
+    .filter(Boolean);
+}
+
+function makeExercise(
+  grammarIndex: number,
+  id: string,
+  prompt: string,
+  answerHtml: string,
+): SentenceExercise | null {
+  const reading = extractKanaFromRubyHtml(answerHtml, true);
+  if (!reading?.kana) return null;
+
+  const answer = stripRubyAndHtml(answerHtml);
+  const cleanPrompt = stripRubyAndHtml(prompt);
+  if (answer.length < 2 || cleanPrompt.length < 2) return null;
+
+  return {
+    id,
+    grammarIndex,
+    prompt: cleanPrompt,
+    answer,
+    answerKana: reading.kana,
+    answerHtml,
+    acceptedAnswers: [answer],
+    acceptedKanaAnswers: [reading.kana],
+  };
+}
+
 /**
- * Gunakan contoh terjemahan yang memang ditulis untuk pola grammar aktif.
- * Contoh berupa perubahan bentuk/morfologi atau dialog dua giliran tidak
- * dijadikan soal satu-kalimat agar prompt tidak meminta terjemahan yang rancu.
+ * Buat latihan dari contoh resmi pada pola grammar aktif. Dialog dipecah
+ * menjadi giliran A/B agar setiap prompt tetap singkat dan dapat dijawab.
+ * Contoh perubahan bentuk dengan panah menjadi latihan konjugasi khusus.
  */
 export function buildChapterExampleExercisePool(
   grammarIndex: number,
@@ -45,26 +81,50 @@ export function buildChapterExampleExercisePool(
     const prompt = example.id?.trim() ?? "";
 
     if (!html || !prompt) return [];
-    if (/(?:→|⇒|⇢|↔)/u.test(html)) return [];
-    if (/(?:<br\\b|—|A\\s*[:：]|B\\s*[:：])/iu.test(html)) return [];
-    if (/[〜～]/u.test(html)) return [];
 
-    const reading = extractKanaFromRubyHtml(html, true);
-    if (!reading?.kana) return [];
+    if (/(?:→|⇒|⇢|↔)/u.test(html)) {
+      const steps = html
+        .split(/\\s*(?:→|⇒|⇢|↔)\\s*/u)
+        .map((step) => step.trim())
+        .filter(Boolean);
+      if (steps.length < 2 || !/て形|bentuk て/u.test(grammar.pattern ?? "")) {
+        return [];
+      }
 
-    const answer = stripRubyAndHtml(html);
-    const cleanPrompt = stripRubyAndHtml(prompt);
-    if (answer.length < 3 || cleanPrompt.length < 3) return [];
+      const source = stripRubyAndHtml(steps[0]);
+      const answer = makeExercise(
+        grammarIndex,
+        `chapter-${level.toLowerCase()}-${bab}-g${grammarIndex + 1}-e${exampleIndex + 1}`,
+        `Ubah 「${source}」 menjadi bentuk て.`,
+        steps[steps.length - 1],
+      );
+      return answer ? [answer] : [];
+    }
 
-    return [{
-      id: `chapter-${level.toLowerCase()}-${bab}-g${grammarIndex + 1}-e${exampleIndex + 1}`,
+    const japaneseSegments = splitDialogueSegments(html);
+    const indonesianSegments = splitDialogueSegments(prompt);
+
+    if (
+      japaneseSegments.length > 1 &&
+      japaneseSegments.length === indonesianSegments.length
+    ) {
+      return japaneseSegments.flatMap((segment, segmentIndex) => {
+        const exercise = makeExercise(
+          grammarIndex,
+          `chapter-${level.toLowerCase()}-${bab}-g${grammarIndex + 1}-e${exampleIndex + 1}-t${segmentIndex + 1}`,
+          indonesianSegments[segmentIndex],
+          segment,
+        );
+        return exercise ? [exercise] : [];
+      });
+    }
+
+    const exercise = makeExercise(
       grammarIndex,
-      prompt: cleanPrompt,
-      answer,
-      answerKana: reading.kana,
-      answerHtml: html,
-      acceptedAnswers: [answer],
-      acceptedKanaAnswers: [reading.kana],
-    }];
+      `chapter-${level.toLowerCase()}-${bab}-g${grammarIndex + 1}-e${exampleIndex + 1}`,
+      prompt,
+      html,
+    );
+    return exercise ? [exercise] : [];
   });
 }
