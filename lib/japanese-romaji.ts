@@ -428,6 +428,23 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
 
+      if (
+        source.surface.includes("読みやすかった") &&
+        ["や", "み"].includes(surface)
+      ) {
+        console.error("[ROMAJI_DEBUG_GAP]", {
+          surface,
+          tokenStart,
+          start,
+          rubySpans: source.rubySpans.map((span) => ({
+            surface: source.surface.slice(span.start, span.end),
+            reading: span.reading,
+            end: span.end,
+          })),
+          raw: raw.slice(index, index + 5).map((item) => item.segment),
+        });
+      }
+
       // Kana-only vocabulary and endings that Intl.Segmenter splits into
       // particle-shaped mora: ひ・ら・が・な, よ・か・っ・た, と・たん.
       if (
@@ -997,6 +1014,19 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       ? ROMAJI_PARTICLES.has(previous.surface)
       : false;
     const currentIsKana = /^[ぁ-ゖァ-ヺー]+$/u.test(token.surface);
+
+    if (source.surface.includes("読みやすかった") && token.surface === "や") {
+      console.error("[ROMAJI_DEBUG_MERGE]", {
+        previous: previous?.surface,
+        previousEnd: previous?.end,
+        tokenStart: token.start,
+        next: next?.surface,
+        next2: tokens[index + 2]?.surface,
+        next3: tokens[index + 3]?.surface,
+        adjacent,
+        previousIsParticle,
+      });
+    }
 
     if (token.punctuation) {
       merged.push(token);
