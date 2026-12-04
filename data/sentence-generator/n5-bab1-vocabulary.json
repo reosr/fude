@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 1,
+  "categories": [
+    {
+      "id": "people",
+      "label": "Orang",
+      "description": "Orang atau pihak yang dibicarakan dalam kalimat."
+    },
+    {
+      "id": "pronouns",
+      "label": "Kata ganti",
+      "description": "Kata yang menggantikan orang atau pihak."
+    },
+    {
+      "id": "names-and-address",
+      "label": "Nama dan sapaan",
+      "description": "Nama contoh dan bentuk sapaan kepada orang."
+    },
+    {
+      "id": "honorific-suffixes",
+      "label": "Akhiran nama",
+      "description": "Akhiran sopan atau akrab setelah nama."
+    },
+    {
+      "id": "occupations",
+      "label": "Pekerjaan dan peran",
+      "description": "Pekerjaan, profesi, dan status seseorang."
+    },
+    {
+      "id": "education",
+      "label": "Pendidikan",
+      "description": "Status dan lingkungan pendidikan."
+    },
+    {
+      "id": "organizations",
+      "label": "Organisasi",
+      "description": "Perusahaan atau lembaga yang berafiliasi dengan seseorang."
+    },
+    {
+      "id": "places",
+      "label": "Tempat dan institusi",
+      "description": "Lokasi atau institusi seperti universitas dan rumah sakit."
+    },
+    {
+      "id": "age",
+      "label": "Usia",
+      "description": "Ungkapan umur dan penghitung usia."
+    },
+    {
+      "id": "family",
+      "label": "Keluarga",
+      "description": "Anggota keluarga yang muncul dalam contoh materi."
+    },
+    {
+      "id": "question-words",
+      "label": "Kata tanya",
+      "description": "Kata untuk menanyakan orang atau informasi."
+    },
+    {
+      "id": "responses",
+      "label": "Jawaban singkat",
+      "description": "Ungkapan afirmasi dan negasi."
+    },
+    {
+      "id": "greetings",
+      "label": "Salam dan perkenalan",
+      "description": "Ungkapan salam dan perkenalan."
+    },
+    {
+      "id": "thanks-and-apologies",
+      "label": "Terima kasih dan permintaan maaf",
+      "description": "Ungkapan kesopanan sehari-hari."
+    }
+  ],
+  "entries": [
+    {
+      "word": "私",
+      "kana": "わたし",
+      "meaning": "saya",
+      "categoryIds": [
+        "people",
+        "pronouns"
+      ],
+      "grammarRoles": [
+        "sentence-subject",
+        "topic"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "あなた",
+      "kana": "あなた",
+      "meaning": "Anda",
+      "categoryIds": [
+        "people",
+        "pronouns"
+      ],
+      "grammarRoles": [
+        "sentence-subject",
+        "topic"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "あの人",
+      "kana": "あのひと",
+      "meaning": "orang itu",
+      "categoryIds": [
+        "people",
+        "pronouns"
+      ],
+      "grammarRoles": [
+        "sentence-subject",
+        "topic"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "皆さん",
+      "kana": "みなさん",
+      "meaning": "semua orang / hadirin",
+      "categoryIds": [
+        "people"
+      ],
+      "grammarRoles": [
+        "sentence-subject",
+        "topic"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "ミラーさん",
+      "kana": "みらーさん",
+      "meaning": "Miller",
+      "categoryIds": [
+        "people",
+        "names-and-address"
+      ],
+      "grammarRoles": [
+        "sentence-subject",
+        "topic"
+      ],
+      "source": "lesson-example"
+    },
+    {
+      "word": "サントスさん",
+      "kana": "さんとすさん",
+      "meaning": "Santos",
+      "categoryIds": [
+        "people",
+        "names-and-address"
+      ],
+      "grammarRoles": [
+        "sentence-subject",
+        "topic"
+      ],
+      "source": "lesson-example"
+    },
+    {
+      "word": "ワットさん",
+      "kana": "わっとさん",
+      "meaning": "Wat",
+      "categoryIds": [
+        "people",
+        "names-and-address"
+      ],
+      "grammarRoles": [
+        "sentence-subject",
+        "topic"
+      ],
+      "source": "lesson-example"
+    },
+    {
+      "word": "～さん",
+      "kana": "～さん",
+      "meaning": "Sdr. / Ibu / Bapak",
+      "categoryIds": [
+        "names-and-address",
+        "honorific-suffixes"
+      ],
+      "grammarRoles": [
+        "name-suffix"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "～ちゃん",
+      "kana": "～ちゃん",
+      "meaning": "akhiran nama akrab untuk anak kecil",
+      "categoryIds": [
+        "names-and-address",
+        "honorific-suffixes"
+      ],
+      "grammarRoles": [
+        "name-suffix"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "～君",
+      "kana": "～くん",
+      "meaning": "akhiran nama yang biasanya dipakai untuk laki-laki yang lebih muda/setara",
+      "categoryIds": [
+        "names-and-address",
+        "honorific-suffixes"
+      ],
+      "grammarRoles": [
+        "name-suffix"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "先生",
+      "kana": "せんせい",
+      "meaning": "guru; pengajar",
+      "categoryIds": [
+        "occupations",
+        "education"
+      ],
+      "grammarRoles": [
+        "identity-predicate",
+        "affiliation-role"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "教師",
+      "kana": "きょうし",
+      "meaning": "guru; pengajar",
+      "categoryIds": [
+        "occupations",
+        "education"
+      ],
+      "grammarRoles": [
+        "identity-predicate",
+        "affiliation-role"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "学生",
+      "kana": "がくせい",
+      "meaning": "pelajar; mahasiswa",
+      "categoryIds": [
+        "education",
+        "people"
+      ],
+      "grammarRoles": [
+        "identity-predicate",
+        "affiliation-role"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "会社員",
+      "kana": "かいしゃいん",
+      "meaning": "karyawan perusahaan",
+      "categoryIds": [
+        "occupations"
+      ],
+      "grammarRoles": [
+        "identity-predicate"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "社員",
+      "kana": "しゃいん",
+      "meaning": "karyawan",
+      "categoryIds": [
+        "occupations"
+      ],
+      "grammarRoles": [
+        "identity-predicate",
+        "affiliation-role"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "銀行員",
+      "kana": "ぎんこういん",
+      "meaning": "pegawai bank",
+      "categoryIds": [
+        "occupations"
+      ],
+      "grammarRoles": [
+        "identity-predicate"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "医者",
+      "kana": "いしゃ",
+      "meaning": "dokter",
+      "categoryIds": [
+        "occupations"
+      ],
+      "grammarRoles": [
+        "identity-predicate",
+        "affiliation-role"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "研究者",
+      "kana": "けんきゅうしゃ",
+      "meaning": "peneliti",
+      "categoryIds": [
+        "occupations",
+        "education"
+      ],
+      "grammarRoles": [
+        "identity-predicate",
+        "affiliation-role"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "大学",
+      "kana": "だいがく",
+      "meaning": "universitas",
+      "categoryIds": [
+        "education",
+        "organizations",
+        "places"
+      ],
+      "grammarRoles": [
+        "affiliation-organization",
+        "place"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "病院",
+      "kana": "びょういん",
+      "meaning": "rumah sakit",
+      "categoryIds": [
+        "organizations",
+        "places"
+      ],
+      "grammarRoles": [
+        "affiliation-organization",
+        "place"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "IMC",
+      "kana": "あいえむしー",
+      "meaning": "IMC (nama perusahaan dalam contoh)",
+      "categoryIds": [
+        "organizations"
+      ],
+      "grammarRoles": [
+        "affiliation-organization"
+      ],
+      "source": "lesson-example"
+    },
+    {
+      "word": "誰",
+      "kana": "だれ",
+      "meaning": "siapa",
+      "categoryIds": [
+        "question-words",
+        "people"
+      ],
+      "grammarRoles": [
+        "question-subject"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "～歳",
+      "kana": "～さい",
+      "meaning": "… tahun (usia)",
+      "categoryIds": [
+        "age"
+      ],
+      "grammarRoles": [
+        "age-counter"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "何歳",
+      "kana": "なんさい",
+      "meaning": "berapa umur",
+      "categoryIds": [
+        "age",
+        "question-words"
+      ],
+      "grammarRoles": [
+        "age-question"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "妹",
+      "kana": "いもうと",
+      "meaning": "adik perempuan",
+      "categoryIds": [
+        "family",
+        "people"
+      ],
+      "grammarRoles": [
+        "sentence-subject",
+        "topic"
+      ],
+      "source": "lesson-example"
+    },
+    {
+      "word": "お兄さん",
+      "kana": "おにいさん",
+      "meaning": "kakak laki-laki",
+      "categoryIds": [
+        "family",
+        "people"
+      ],
+      "grammarRoles": [
+        "sentence-subject",
+        "topic"
+      ],
+      "source": "lesson-example"
+    },
+    {
+      "word": "はい",
+      "kana": "はい",
+      "meaning": "ya",
+      "categoryIds": [
+        "responses"
+      ],
+      "grammarRoles": [
+        "response"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "いいえ",
+      "kana": "いいえ",
+      "meaning": "tidak",
+      "categoryIds": [
+        "responses"
+      ],
+      "grammarRoles": [
+        "response"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "初めまして",
+      "kana": "はじめまして",
+      "meaning": "senang berkenalan",
+      "categoryIds": [
+        "greetings"
+      ],
+      "grammarRoles": [
+        "greeting"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "どうぞよろしく",
+      "kana": "どうぞよろしく",
+      "meaning": "mohon bantuannya",
+      "categoryIds": [
+        "greetings"
+      ],
+      "grammarRoles": [
+        "greeting"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "おはようございます",
+      "kana": "おはようございます",
+      "meaning": "selamat pagi",
+      "categoryIds": [
+        "greetings"
+      ],
+      "grammarRoles": [
+        "greeting"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "こんにちは",
+      "kana": "こんにちは",
+      "meaning": "selamat siang",
+      "categoryIds": [
+        "greetings"
+      ],
+      "grammarRoles": [
+        "greeting"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "こんばんは",
+      "kana": "こんばんは",
+      "meaning": "selamat malam",
+      "categoryIds": [
+        "greetings"
+      ],
+      "grammarRoles": [
+        "greeting"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "おやすみなさい",
+      "kana": "おやすみなさい",
+      "meaning": "selamat tidur",
+      "categoryIds": [
+        "greetings"
+      ],
+      "grammarRoles": [
+        "greeting"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "さようなら",
+      "kana": "さようなら",
+      "meaning": "selamat tinggal",
+      "categoryIds": [
+        "greetings"
+      ],
+      "grammarRoles": [
+        "greeting"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "ありがとうございます",
+      "kana": "ありがとうございます",
+      "meaning": "terima kasih",
+      "categoryIds": [
+        "thanks-and-apologies"
+      ],
+      "grammarRoles": [
+        "polite-expression"
+      ],
+      "source": "vocabulary"
+    },
+    {
+      "word": "すみません",
+      "kana": "すみません",
+      "meaning": "maaf; permisi",
+      "categoryIds": [
+        "thanks-and-apologies"
+      ],
+      "grammarRoles": [
+        "polite-expression"
+      ],
+      "source": "vocabulary"
+    }
+  ],
+  "affiliationRelations": [
+    {
+      "subject": "ミラーさん",
+      "organization": "IMC",
+      "role": "社員",
+      "prompt": "Miller adalah karyawan IMC."
+    },
+    {
+      "subject": "ワットさん",
+      "organization": "大学",
+      "role": "先生",
+      "prompt": "Wat adalah guru di universitas."
+    },
+    {
+      "subject": "ミラーさん",
+      "organization": "大学",
+      "role": "学生",
+      "prompt": "Miller adalah mahasiswa universitas."
+    },
+    {
+      "subject": "ミラーさん",
+      "organization": "大学",
+      "role": "研究者",
+      "prompt": "Miller adalah peneliti di universitas."
+    },
+    {
+      "subject": "サントスさん",
+      "organization": "病院",
+      "role": "医者",
+      "prompt": "Santos adalah dokter di rumah sakit."
+    }
+  ],
+  "ageExercises": [
+    {
+      "id": "n5-b1-g6-self-20",
+      "prompt": "Saya berusia 20 tahun.",
+      "answer": "私は二十歳です。",
+      "answerKana": "わたしははたちです。"
+    },
+    {
+      "id": "n5-b1-g6-younger-sister-10",
+      "prompt": "Adik perempuan saya berusia 10 tahun.",
+      "answer": "妹は十歳です。",
+      "answerKana": "いもうとはじゅっさいです。"
+    },
+    {
+      "id": "n5-b1-g6-miller-20",
+      "prompt": "Miller berusia 20 tahun.",
+      "answer": "ミラーさんは二十歳です。",
+      "answerKana": "みらーさんははたちです。"
+    },
+    {
+      "id": "n5-b1-g6-brother-question",
+      "prompt": "Berapa umur kakak laki-laki Anda?",
+      "answer": "お兄さんは何歳ですか。",
+      "answerKana": "おにいさんはなんさいですか。"
+    },
+    {
+      "id": "n5-b1-g6-that-person-question",
+      "prompt": "Berapa umur orang itu?",
+      "answer": "あの人は何歳ですか。",
+      "answerKana": "あのひとはなんさいですか。"
+    }
+  ]
+}
