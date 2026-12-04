@@ -6,6 +6,7 @@ import { toHiragana, toKana } from "wanakana";
 import JapaneseReading from "@/components/JapaneseReading";
 import {
   buildN5Bab1ExercisePool,
+  areEquivalentJapaneseAnswers,
   getN5Bab1VocabularyTermsForExercise,
   getSentenceGeneratorLexicon,
   getSentenceGeneratorGrammarPatterns,
@@ -188,17 +189,18 @@ function getSentenceTypeDiagnosis(
 function checkAnswer(value: string, exercise: SentenceExercise): boolean {
   if (getSentenceTypeDiagnosis(value, exercise)) return false;
 
-  const submitted = normalizeAnswer(value);
-  const convertedKana = normalizeKanaSubmission(value, exercise);
-
   const exactJapaneseMatch = exercise.acceptedAnswers.some(
-    (answer) => normalizeAnswer(answer) === submitted,
+    (answer) => areEquivalentJapaneseAnswers(answer, value),
   );
 
+  const convertedKana = normalizeKanaSubmission(value, exercise);
   const kanaMatch = exercise.acceptedKanaAnswers.some(
     (answer) =>
-      normalizeAnswer(answer) === submitted ||
-      normalizeKanaForExercise(answer, exercise.answerKana) === convertedKana,
+      areEquivalentJapaneseAnswers(answer, value) ||
+      areEquivalentJapaneseAnswers(
+        normalizeKanaForExercise(answer, exercise.answerKana),
+        convertedKana,
+      ),
   );
 
   return exactJapaneseMatch || kanaMatch;
