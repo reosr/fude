@@ -34,7 +34,7 @@
             "id": "Belakangan ini saya jadi terbiasa bangun pagi."
           },
           {
-            "kanji": "<ruby>子<rt>こ</rt></ruby>どもは<ruby>一人<rt>ひとり</rt></ruby>で<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>られるようになった。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>られるようになった。",
             "id": "Anak itu sekarang sudah bisa memakai baju sendiri."
           }
         ]
@@ -1150,7 +1150,7 @@
         ],
         "examples": [
           {
-            "kanji": "この<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見<rt>み</rt></ruby>るたびに、<ruby>子<rt>こ</rt></ruby>どものころを<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>す。",
+            "kanji": "この<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見<rt>み</rt></ruby>るたびに、<ruby>子供<rt>こども</rt></ruby>のころを<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>す。",
             "id": "Setiap kali melihat foto ini, saya teringat masa kecil."
           },
           {
@@ -1196,7 +1196,7 @@
             "id": "Dia berusaha berbohong, tetapi langsung ketahuan."
           },
           {
-            "kanji": "<ruby>子<rt>こ</rt></ruby>どもは<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べようとしない。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>は<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べようとしない。",
             "id": "Anak itu tidak mau mencoba makan sayur."
           },
           {
@@ -1276,7 +1276,7 @@
             "id": "Kue ini kelihatannya sangat enak."
           },
           {
-            "kanji": "<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>楽<rt>たの</rt></ruby>しそうに<ruby>遊<rt>あそ</rt></ruby>んでいる。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>たちは<ruby>楽<rt>たの</rt></ruby>しそうに<ruby>遊<rt>あそ</rt></ruby>んでいる。",
             "id": "Anak-anak sedang bermain dengan terlihat gembira."
           }
         ]
@@ -2104,7 +2104,7 @@
             "id": "Padahal tahu, kok tidak mau memberi tahu."
           },
           {
-            "kanji": "<ruby>子<rt>こ</rt></ruby>どものくせに、<ruby>大人<rt>おとな</rt></ruby>みたいなことを<ruby>言<rt>い</rt></ruby>う。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>のくせに、<ruby>大人<rt>おとな</rt></ruby>みたいなことを<ruby>言<rt>い</rt></ruby>う。",
             "id": "Padahal masih anak-anak, bicaranya seperti orang dewasa."
           },
           {
@@ -2221,7 +2221,7 @@
             "id": "Bagi orang asing, bahasa hormat dalam bahasa Jepang itu sulit."
           },
           {
-            "kanji": "<ruby>子<rt>こ</rt></ruby>どもにとって、<ruby>遊<rt>あそ</rt></ruby>ぶことは<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>勉強<rt>べんきょう</rt></ruby>だ。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>にとって、<ruby>遊<rt>あそ</rt></ruby>ぶことは<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>勉強<rt>べんきょう</rt></ruby>だ。",
             "id": "Bagi anak-anak, bermain adalah pelajaran yang penting."
           }
         ]
@@ -2444,7 +2444,7 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>親<rt>おや</rt></ruby>から<ruby>見<rt>み</rt></ruby>ると、<ruby>子<rt>こ</rt></ruby>どもの<ruby>将来<rt>しょうらい</rt></ruby>は<ruby>心配<rt>しんぱい</rt></ruby>なものだ。",
+            "kanji": "<ruby>親<rt>おや</rt></ruby>から<ruby>見<rt>み</rt></ruby>ると、<ruby>子供<rt>こども</rt></ruby>の<ruby>将来<rt>しょうらい</rt></ruby>は<ruby>心配<rt>しんぱい</rt></ruby>なものだ。",
             "id": "Dari sudut pandang orang tua, masa depan anak memang mengkhawatirkan."
           },
           {
@@ -2486,7 +2486,7 @@
             "id": "Masalah ini ada di banyak negara, tidak terbatas di Jepang."
           },
           {
-            "kanji": "<ruby>子<rt>こ</rt></ruby>どもに<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>大人<rt>おとな</rt></ruby>もこのゲームを<ruby>楽<rt>たの</rt></ruby>しんでいる。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>大人<rt>おとな</rt></ruby>もこのゲームを<ruby>楽<rt>たの</rt></ruby>しんでいる。",
             "id": "Bukan hanya anak-anak, orang dewasa juga menikmati permainan ini."
           },
           {
@@ -2878,7 +2878,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda／Kata Kerja bentuk-ます (tanpa ます) + っぽい — agak ...; cenderung ...",
-        "formula": "[Kata Benda] + っぽい。<br>[Kata Kerja bentuk-ます, tanpa ます] + っぽい。<br>Contoh: 子どもっぽい、忘れっぽい、水っぽい。",
+        "formula": "[Kata Benda] + っぽい。<br>[Kata Kerja bentuk-ます, tanpa ます] + っぽい。<br>Contoh: <ruby>子供<rt>こども</rt></ruby>っぽい、忘れっぽい、水っぽい。",
         "meaning": "agak ...; mirip ...; cenderung ...",
         "explanation": "Digunakan untuk menyebut sesuatu yang memiliki kesan atau sifat seperti hal lain. Dengan kata benda, berarti “berkesan seperti ...”; dengan bentuk-ます tanpa ます dari verba, dapat menunjukkan kecenderungan melakukan sesuatu, sering untuk kebiasaan yang kurang baik.",
         "nuance": "Cenderung kasual dan subjektif; kadang mengandung kritik ringan.",
@@ -2896,7 +2896,7 @@
         ],
         "mistakes": [
           "Untuk verba, gunakan bentuk-ます tanpa ます: 忘れます → 忘れっぽい.",
-          "Perhatikan nuansa: っぽい dapat terdengar seperti kritik, misalnya 子どもっぽい."
+          "Perhatikan nuansa: っぽい dapat terdengar seperti kritik, misalnya <ruby>子供<rt>こども</rt></ruby>っぽい."
         ],
         "examples": [
           {
@@ -2904,7 +2904,7 @@
             "id": "Dia mudah lupa, jadi selalu membuat catatan."
           },
           {
-            "kanji": "その<ruby>服<rt>ふく</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>子<rt>こ</rt></ruby>どもっぽい。",
+            "kanji": "その<ruby>服<rt>ふく</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>子供<rt>こども</rt></ruby>っぽい。",
             "id": "Pakaian itu sedikit kekanak-kanakan."
           },
           {
@@ -3670,7 +3670,7 @@
             "id": "Untuk ukuran pertama kali membuatnya, hasilnya bagus."
           },
           {
-            "kanji": "<ruby>子<rt>こ</rt></ruby>どもにしては、<ruby>難<rt>むずか</rt></ruby>しい<ruby>漢字<rt>かんじ</rt></ruby>をよく<ruby>知<rt>し</rt></ruby>っている。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>にしては、<ruby>難<rt>むずか</rt></ruby>しい<ruby>漢字<rt>かんじ</rt></ruby>をよく<ruby>知<rt>し</rt></ruby>っている。",
             "id": "Untuk ukuran anak-anak, dia tahu banyak kanji yang sulit."
           },
           {
@@ -3788,7 +3788,7 @@
             "id": "Saya ingin menghargai kesempatan yang hanya datang satu kali."
           },
           {
-            "kanji": "<ruby>子<rt>こ</rt></ruby>どもは<ruby>一人<rt>ひとり</rt></ruby>きりで<ruby>留守番<rt>るすばん</rt></ruby>をしていた。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>きりで<ruby>留守番<rt>るすばん</rt></ruby>をしていた。",
             "id": "Anak itu sedang menjaga rumah sendirian."
           }
         ]
