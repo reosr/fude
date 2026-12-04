@@ -1076,22 +1076,16 @@ async function main() {
     FILES.generator,
     "Pendeteksi harus membedakan 言いました (berkata) dari いい (bagus).",
   );
+  const nakutemo = normalize("安くなくても、必要なら買います");
   assert(
-    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
-      normalize("安くなくても、必要なら買います"),
-      normalize("なくて"),
-      ["なくてもいいです"].map(normalize),
-    ),
+    !hasMarker(nakutemo, nakutemo, "なくて", sentenceGenerator),
     "NAKUTE_VS_NAKUTEMO_FALSE_POSITIVE",
     "N5 Bab 25 → N4 Bab 39",
     "なくて yang menjadi bagian dari なくても tidak boleh dianggap pola sebab N4 Bab 39.",
   );
+  const ongoingNegative = normalize("最近あまり運動していません");
   assert(
-    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
-      normalize("最近あまり運動していません"),
-      normalize("ていません"),
-      ["まだ"].map(normalize),
-    ),
+    !hasMarker(ongoingNegative, ongoingNegative, "ていません", sentenceGenerator),
     "TEIEMASEN_WITHOUT_MADA_FALSE_POSITIVE",
     "N4 Bab 28 → N4 Bab 31",
     "ていません tanpa まだ adalah bentuk negatif kebiasaan/keadaan yang sudah muncul lebih awal, bukan pola 'belum melakukan'.",
