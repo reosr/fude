@@ -17,6 +17,9 @@ Audit membaca seluruh materi N5 Bab 1–25, N4 Bab 26–50, dan N3 Bab 1–4. Pe
 - metadata ragam bahasa, level/bab, marker, dan entri kosakata;
 - referensi kategori, peran, dan relasi pada katalog generator;
 - generator N5 Bab 1 secara langsung, termasuk variasi tanpa 私 pada pernyataan/negatif, pertanyaan tanpa subjek 私, serta larangan menghilangkan subjek orang ketiga;
+- generator contoh untuk seluruh 358 pola grammar, memastikan setiap pola memiliki pool latihan, ID unik, prompt, jawaban Jepang, dan bacaan kana;
+- pemecahan dialog menjadi giliran pendek dan latihan konjugasi untuk contoh perubahan bentuk;
+- kecocokan seluruh 860 pasangan kosakata–bacaan dengan daftar kosakata bab serta ketepatan bab pengenalan pertama, agar kamus kumulatif mengikuti urutan N5 → N4 → N3;
 - kandidat benturan ketika marker grammar masa depan muncul sebagai substring di contoh bab sebelumnya.
 
 ## Arti status
@@ -25,6 +28,6 @@ Audit membaca seluruh materi N5 Bab 1–25, N4 Bab 26–50, dan N3 Bab 1–4. Pe
 - **PASS_WITH_REVIEW**: struktur dan kontrak lulus, tetapi ada kandidat yang perlu tinjauan.
 - **FAIL**: ada masalah struktural atau kontrak generator yang harus diperbaiki.
 
-Kandidat benturan marker adalah peringatan, bukan vonis bahwa contoh materi salah. Deteksi bahasa memakai aturan dan marker, bukan pemahaman semantik penuh. Kalimat yang ditandai perlu ditinjau; audit tidak mengklaim dapat memastikan seluruh terjemahan terdengar alami.
+Kandidat benturan marker adalah peringatan, bukan vonis bahwa contoh materi salah. Deteksi bahasa memakai aturan dan marker, bukan pemahaman semantik penuh. Kalimat yang ditandai perlu ditinjau; audit tidak mengklaim dapat memastikan seluruh terjemahan terdengar alami. Untuk pola selain N5 Bab 1, latihan saat ini diacak dari contoh terjemahan yang sudah tersimpan pada pola tersebut; kamus kosakata kumulatif dipakai untuk mengenali kosakata yang telah dipelajari dan mendeteksi kosakata dari bab berikutnya, bukan untuk merangkai kombinasi kalimat bebas.
 
 Workflow GitHub Actions menjalankan audit ini otomatis saat materi, generator, atau pemeriksa latihan berubah pada branch utama maupun pull request.
