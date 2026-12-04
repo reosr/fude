@@ -42,6 +42,11 @@ const ROMAJI_OKURIGANA_K_VERB_ROOTS = new Set([
 const ROMAJI_OKURIGANA_G_VERB_ROOT_READINGS: Record<string, Set<string>> = {
   "急": new Set(["いそ"]),
   "泳": new Set(["およ"]),
+  "下": new Set(["さ"]),
+  "曲": new Set(["ま"]),
+  "騒": new Set(["さわ"]),
+  "上": new Set(["あ"]),
+  "広": new Set(["ひろ"]),
 };
 const ROMAJI_OKURIGANA_KA_ADJECTIVE_ROOT_READINGS: Record<string, Set<string>> = {
   "静": new Set(["しず"]),
