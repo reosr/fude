@@ -3661,7 +3661,7 @@
           }
         ],
         "mistakes": [
-          "Sangat sering muncul setelah kata benda seperti 初めて, 子供, 初心者, atau setelah verba bentuk biasa.",
+          "Sangat sering muncul setelah kata benda seperti 初めて, <ruby>子供<rt>こども</rt></ruby>, 初心者, atau setelah verba bentuk biasa.",
           "Jangan gunakan jika hasilnya justru sesuai dengan standar yang diharapkan."
         ],
         "examples": [
