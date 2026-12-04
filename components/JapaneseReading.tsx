@@ -945,6 +945,30 @@ function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // Gabungkan rangkaian kewajiban 「なければ」 yang sering dipecah
+    // Intl.Segmenter menjadi な・け・れ・ば. Jika tidak digabung, romaji
+    // menjadi "no ma na ke re ba..." alih-alih "nomanakereba...".
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "な" &&
+      next?.surface === "け" &&
+      tokens[index + 2]?.surface === "れ" &&
+      tokens[index + 3]?.surface === "ば" &&
+      token.end === next.start &&
+      next.end === tokens[index + 2]?.start &&
+      tokens[index + 2]?.end === tokens[index + 3]?.start &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      mergeIntoPrevious(previous, next);
+      mergeIntoPrevious(previous, tokens[index + 2]);
+      mergeIntoPrevious(previous, tokens[index + 3]);
+      previous.fromRuby = false;
+      index += 3;
+      continue;
+    }
+
     // Bentuk て setelah okurigana, misalnya 遅れ + て → okurete.
     if (
       adjacent &&
