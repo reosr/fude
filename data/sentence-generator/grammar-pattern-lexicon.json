@@ -257,6 +257,16 @@
       ],
       "pattern": "N1 も N2 です",
       "meaning": "も berarti 'juga' dan menggantikan は saat informasi yang sama berlaku untuk topik lain."
+    },
+    {
+      "level": "N5",
+      "bab": 6,
+      "id": "after-that",
+      "markers": [
+        "それから"
+      ],
+      "pattern": "それから（mengurutkan kegiatan）",
+      "meaning": "Menghubungkan dua kegiatan secara berurutan: setelah itu atau kemudian."
     }
   ],
   "entries": [
