@@ -164,6 +164,12 @@ function hasMarker(raw, kana, marker, sentenceGenerator) {
   if (marker === "みたいです" && (raw.includes("住みたいです") || kana.includes("すみたいです"))) {
     return false;
   }
+  if (["られます", "られました", "れます", "れました"].includes(marker)) {
+    const honorificSubject =
+      /^(?:先生|社長|部長|お客様|課長|教授|校長)(?:は|が)/u.test(raw) ||
+      /^(?:せんせい|しゃちょう|ぶちょう|おきゃくさま|かちょう|きょうじゅ|こうちょう)(?:は|が)/u.test(kana);
+    if (!honorificSubject) return false;
+  }
   if (marker === "んです" && (raw.includes("さんです") || kana.includes("さんです"))) {
     return false;
   }
@@ -1218,6 +1224,18 @@ async function main() {
     "N4_B49_HONORIFIC_POLITE_SUFFIX_NOT_RECOGNIZED",
     "N4 Bab 49",
     "飲まれます harus tetap dikenali sebagai bentuk sonkeigo pasif yang sopan.",
+  );
+  assert(
+    !hasMarker(normalize("私は先生に褒められました"), normalize("わたしはせんせいにほめられました"), "られました", sentenceGenerator),
+    "PASSIVE_VS_SONKEIGO_SUBJECT_FALSE_POSITIVE",
+    "N4 Bab 37 → N4 Bab 49",
+    "私は先生に褒められました adalah bentuk pasif biasa; subjeknya bukan orang yang dihormati.",
+  );
+  assert(
+    !hasMarker(normalize("友達はわたしに花をくれました"), normalize("ともだちはわたしにはなをくれました"), "れました", sentenceGenerator),
+    "KUREMASHITA_VS_SONKEIGO_FALSE_POSITIVE",
+    "N5 Bab 24 → N4 Bab 49",
+    "くれました adalah bentuk lampau dari くれる, bukan sonkeigo.",
   );
   assert(
     !hasMarker(normalize("山田さんは何と言いましたか"), normalize("やまださんはなんといいましたか"), "何と読みます", sentenceGenerator),
