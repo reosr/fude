@@ -1079,7 +1079,8 @@ async function main() {
     ? componentSource.slice(checkerStart, checkerEnd)
     : "";
   assert(
-    checkerSource.includes("exercise.acceptedAnswers") &&
+    checkerSource.includes("areEquivalentJapaneseAnswers") &&
+      checkerSource.includes("exercise.acceptedAnswers") &&
       checkerSource.includes("exercise.acceptedKanaAnswers"),
     "ANSWER_CHECKER_CONTRACT_MISSING",
     FILES.component,
@@ -1147,15 +1148,23 @@ async function main() {
 
   const tomorrowWithoutTopic = "明日早く来なくてもいいです";
   const tomorrowWithTopic = "明日は早く来なくてもいいです";
-  assert(
-    sentenceGenerator.areEquivalentJapaneseAnswers(
-      tomorrowWithoutTopic,
-      tomorrowWithTopic,
-    ),
-    "OPTIONAL_TIME_TOPIC_HA_NOT_ACCEPTED",
-    "明日 / 明日は",
-    "は setelah keterangan waktu di awal kalimat harus diterima sebagai variasi yang wajar.",
-  );
+  const equivalenceCases = [
+    [tomorrowWithoutTopic, tomorrowWithTopic],
+    ["あした早く来なくてもいいです", tomorrowWithTopic],
+    ["きょう学校へ行きます", "今日は学校へ行きます"],
+    ["来週旅行します", "らいしゅうは旅行します"],
+    ["日曜日勉強します", "日曜日は勉強します"],
+    ["タバコを吸わないでください", "たばこを吸わないでください"],
+    ["ここでﾀﾊﾞｺを吸わないでください", "ここでたばこを吸わないでください"],
+  ];
+  for (const [withoutVariant, withVariant] of equivalenceCases) {
+    assert(
+      sentenceGenerator.areEquivalentJapaneseAnswers(withoutVariant, withVariant),
+      "JAPANESE_EQUIVALENT_VARIANT_NOT_ACCEPTED",
+      withoutVariant + " / " + withVariant,
+      "Penulisan kana/kanji yang setara dan は opsional setelah keterangan waktu harus diterima.",
+    );
+  }
   assert(
     sentenceGenerator.areEquivalentJapaneseAnswers(
       tomorrowWithTopic,
@@ -1164,15 +1173,6 @@ async function main() {
     "OPTIONAL_TIME_TOPIC_HA_NOT_SYMMETRIC",
     "明日は / 明日",
     "Variasi は harus diterima baik saat pengguna menambah maupun menghilangkannya.",
-  );
-  assert(
-    sentenceGenerator.areEquivalentJapaneseAnswers(
-      "あしたはやく来なくてもいいです",
-      "あしたははやく来なくてもいいです",
-    ),
-    "OPTIONAL_TIME_TOPIC_HA_KANA_VARIANT_NOT_ACCEPTED",
-    "あした / あしたは",
-    "Variasi は juga harus dapat dikenali dalam jawaban kana ketika bunyi は berikutnya berasal dari kata setelahnya.",
   );
   assert(
     !sentenceGenerator.areEquivalentJapaneseAnswers(
@@ -1191,6 +1191,33 @@ async function main() {
     "TIME_TOPIC_NORMALIZER_REMOVES_NON_TIME_HA",
     "人は / 人",
     "Partikel は di bagian lain kalimat tetap harus diperiksa.",
+  );
+  assert(
+    !sentenceGenerator.areEquivalentJapaneseAnswers(
+      "明日には学校へ行きます",
+      "明日学校へ行きます",
+    ),
+    "TIME_TOPIC_NORMALIZER_REMOVES_TEMPORAL_NI",
+    "明日には / 明日",
+    "Partikel に yang mengubah hubungan waktu tidak boleh terhapus.",
+  );
+  assert(
+    !sentenceGenerator.areEquivalentJapaneseAnswers(
+      "あしたはやく来ます",
+      "あしたやく来ます",
+    ),
+    "LEXICAL_HA_WRONGLY_REMOVED_AFTER_TIME",
+    "あしたはやく / あしたやく",
+    "は pada kata はやく tidak boleh dianggap sebagai partikel topik.",
+  );
+  assert(
+    !sentenceGenerator.areEquivalentJapaneseAnswers(
+      "あしたはやく来ます",
+      "あしたははやく来ます",
+    ),
+    "KANA_READING_COLLAPSES_TWO_HA_MORA",
+    "あしたはやく / あしたははやく",
+    "Partikel topik は harus tetap dibedakan dari bunyi は di awal kata はやく.",
   );
 
   const answerNormalizerStart = componentSource.indexOf("function normalizeAnswer");
