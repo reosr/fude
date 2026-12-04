@@ -138,19 +138,49 @@ function normalizeKanaSubmission(value: string, exercise: SentenceExercise): str
   return converted;
 }
 
+function getCasualNegativeVariants(source: string): string[] {
+  const withoutPunctuation = source.replace(/[。.!?！？]+$/u, "");
+  const base = withoutPunctuation.replace(
+    /(?:じゃありません|ではありません|じゃないです|ではないです|じゃない|ではない)$/u,
+    "",
+  );
+
+  if (base === withoutPunctuation) return [];
+
+  return ["じゃない", "ではない", "じゃないです", "ではないです"].map(
+    (ending) => base + ending,
+  );
+}
+
+function matchesCasualNegativeVariant(value: string, exercise: SentenceExercise): boolean {
+  if (exercise.grammarIndex !== 1) return false;
+
+  const submitted = normalizeAnswer(value);
+  const convertedKana = normalizeKanaSubmission(value, exercise);
+  const sourceAnswers = [
+    exercise.answer,
+    exercise.answerKana,
+    ...exercise.acceptedAnswers,
+    ...exercise.acceptedKanaAnswers,
+  ];
+  const alternatives = [...new Set(
+    sourceAnswers.flatMap(getCasualNegativeVariants).map(normalizeAnswer),
+  )];
+
+  // Cocokkan seluruh kalimat, bukan hanya akhiran, agar kesalahan partikel
+  // atau kosakata lain tidak ikut diterima.
+  return alternatives.includes(submitted) || alternatives.includes(convertedKana);
+}
+
 function getAnswerNote(value: string, exercise: SentenceExercise): string | undefined {
-  if (exercise.grammarIndex !== 1) return undefined;
+  if (!matchesCasualNegativeVariant(value, exercise)) return undefined;
 
   const normalized = normalizeKanaSubmission(value, exercise);
   if (normalized.endsWith("じゃない") || normalized.endsWith("ではない")) {
-    return "Maknanya sudah benar. じゃない／ではない adalah bentuk negatif kasual. Materi N5 Bab 1 sedang melatih bentuk sopan じゃありません／ではありません. Gunakan bentuk sopan tersebut saat ingin mengikuti pola yang sedang dipelajari.";
+    return "Maknanya sudah benar. じゃない／ではない adalah bentuk negatif kasual. Materi N5 Bab 1 melatih bentuk sopan じゃありません／ではありません.";
   }
 
-  if (normalized.endsWith("じゃないです") || normalized.endsWith("ではないです")) {
-    return "Maknanya sudah benar. Bentuk じゃないです／ではないです dapat digunakan dalam percakapan, sedangkan pola yang dicontohkan di materi N5 Bab 1 adalah じゃありません／ではありません.";
-  }
-
-  return undefined;
+  return "Maknanya sudah benar. じゃないです／ではないです dapat digunakan dalam percakapan, sedangkan materi N5 Bab 1 mencontohkan bentuk sopan じゃありません／ではありません.";
 }
 
 function checkAnswer(value: string, exercise: SentenceExercise): boolean {
@@ -167,14 +197,9 @@ function checkAnswer(value: string, exercise: SentenceExercise): boolean {
       normalizeAnswer(answer) === convertedKana,
   );
 
-  const acceptedNegativeForm = exercise.grammarIndex === 1 && (
-    convertedKana.endsWith("じゃない") ||
-    convertedKana.endsWith("ではない") ||
-    convertedKana.endsWith("じゃないです") ||
-    convertedKana.endsWith("ではないです")
-  );
-
-  return exactJapaneseMatch || kanaMatch || acceptedNegativeForm;
+  return exactJapaneseMatch ||
+    kanaMatch ||
+    matchesCasualNegativeVariant(value, exercise);
 }
 
 function levenshteinDistance(left: string, right: string): number {
