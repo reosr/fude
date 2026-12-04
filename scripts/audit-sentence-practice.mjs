@@ -1932,6 +1932,152 @@ async function main() {
       expected: "mainichi yasai o tabesaseraremashita.",
     },
     {
+      id: "N4_PASSIVE_TABERAREMASHITA",
+      surface: "私は弟にケーキを食べられました。",
+      ruby: [
+        ["私", "わたし"],
+        ["弟", "おとうと"],
+        ["食", "た"],
+      ],
+      expected: "watashi wa otouto ni keeki o taberaremashita.",
+    },
+    {
+      id: "N4_PASSIVE_YOBAREMASHITA",
+      surface: "田中さんは社長に呼ばれました。",
+      ruby: [
+        ["田中", "たなか"],
+        ["社長", "しゃちょう"],
+        ["呼", "よ"],
+      ],
+      expected: "tanaka san wa shachou ni yobaremashita.",
+    },
+    {
+      id: "N4_HONORIFIC_PASSIVE_SHUCCHOU_SAREMASU",
+      surface: "社長は来週出張されます。",
+      ruby: [
+        ["社長", "しゃちょう"],
+        ["来週", "らいしゅう"],
+        ["出張", "しゅっちょう"],
+      ],
+      expected: "shachou wa raishuu shucchou saremashita.",
+    },
+    {
+      id: "N4_ITADAKEMASEN_WITH_SOURCE_SPACE",
+      surface: "先に帰らせて いただけませんか。",
+      ruby: [
+        ["先", "さき"],
+        ["帰", "かえ"],
+      ],
+      expected: "saki ni kaerasete itadakemasen ka.",
+    },
+    {
+      id: "MINNA_OYOIDE_KUDASAI",
+      surface: "ゆっくり泳いでください。",
+      ruby: [["泳", "およ"]],
+      expected: "yukkuri oyoide kudasai.",
+    },
+    {
+      id: "MINNA_HIRAGANA_LEXICAL_WORD",
+      surface: "ひらがなを読むことができます。",
+      ruby: [["読む", "よむ"]],
+      expected: "hiragana o yomu koto ga dekimasu.",
+    },
+    {
+      id: "MINNA_SAMUKATTA_ADJECTIVE_PAST",
+      surface: "昨日は寒かったです。",
+      ruby: [
+        ["昨日", "きのう"],
+        ["寒", "さむ"],
+      ],
+      expected: "kinou wa samukatta desu.",
+    },
+    {
+      id: "MINNA_YOKATTA_ADJECTIVE_PAST",
+      surface: "天気がよかったです。",
+      ruby: [["天気", "てんき"]],
+      expected: "tenki ga yokatta desu.",
+    },
+    {
+      id: "MINNA_URESHIKATTA_ADJECTIVE_PAST",
+      surface: "友達に会って、とても嬉しかったです。",
+      ruby: [
+        ["友達", "ともだち"],
+        ["会", "あ"],
+        ["嬉", "うれ"],
+      ],
+      expected: "tomodachi ni atte, totemo ureshikatta desu.",
+    },
+    {
+      id: "N4_NAREBA_CONDITIONAL",
+      surface: "春になれば、桜が咲きます。",
+      ruby: [
+        ["春", "はる"],
+        ["桜", "さくら"],
+        ["咲", "さ"],
+      ],
+      expected: "haru ni nareba, sakura ga sakimasu.",
+    },
+    {
+      id: "N4_YOKEREBA_CONDITIONAL",
+      surface: "天気がよければ、散歩に行きます。",
+      ruby: [
+        ["天気", "てんき"],
+        ["散歩", "さんぽ"],
+        ["行", "い"],
+      ],
+      expected: "tenki ga yokereba, sanpo ni ikimasu.",
+    },
+    {
+      id: "N3_TOTAN_TOBIDASHITA_COMPOUND",
+      surface: "ドアを開けたとたん、猫が外へ飛び出した。",
+      ruby: [
+        ["開", "あ"],
+        ["猫", "ねこ"],
+        ["外", "そと"],
+        ["飛", "と"],
+        ["出", "だ"],
+      ],
+      expected: "doa o aketa totan, neko ga soto e tobidashita.",
+    },
+    {
+      id: "N4_YOMIYASUKATTA_ADJECTIVE_PAST",
+      surface: "この本は読みやすかったです。",
+      ruby: [
+        ["本", "ほん"],
+        ["読み", "よみ"],
+      ],
+      expected: "kono hon wa yomiyasukatta desu.",
+    },
+    {
+      id: "N3_NARIGACHI_SUFFIX",
+      surface: "忙しいと、食事が不規則になりがちだ。",
+      ruby: [
+        ["忙", "いそが"],
+        ["食事", "しょくじ"],
+        ["不規則", "ふきそく"],
+      ],
+      expected: "isogashii to, shokuji ga fukisoku ni narigachi da.",
+    },
+    {
+      id: "N3_MANIAWANAKATTA_COMPOUND",
+      surface: "電車に間に合わなかった。",
+      ruby: [
+        ["電車", "でんしゃ"],
+        ["間", "ま"],
+        ["合", "あ"],
+      ],
+      expected: "densha ni maniawanakatta.",
+    },
+    {
+      id: "N4_YARIMASHITA_VERB",
+      surface: "わたしは子どもに絵本をやりました。",
+      ruby: [
+        ["子ども", "こども"],
+        ["絵本", "えほん"],
+      ],
+      expected: "watashi wa kodomo ni ehon o yarimashita.",
+    },
+    {
       id: "N4_PASSIVE_NAKARETE",
       surface: "赤ちゃんに泣かれて、よく眠れませんでした。",
       ruby: [
