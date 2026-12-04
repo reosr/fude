@@ -1467,6 +1467,75 @@ async function main() {
       expected: "watashi wa nihongo o benkyou shite imasu.",
     },
     {
+      id: "SPLIT_RUBY_WEEKDAY_WORD",
+      surface: "今日は月曜日です。",
+      ruby: [
+        ["今日", "きょう"],
+        ["月", "げつ"],
+        ["曜", "よう"],
+        ["日", "び"],
+      ],
+      expected: "kyou wa getsuyoubi desu.",
+    },
+    {
+      id: "SPLIT_RUBY_NIHONGO_WORD",
+      surface: "日本語を勉強しています。",
+      ruby: [
+        ["日", "に"],
+        ["本", "ほん"],
+        ["語", "ご"],
+        ["勉", "べん"],
+        ["強", "きょう"],
+      ],
+      expected: "nihongo o benkyou shite imasu.",
+    },
+    {
+      id: "SPLIT_RUBY_NANJI_WORD",
+      surface: "何時に学校へ行きますか。",
+      ruby: [
+        ["何", "なん"],
+        ["時", "じ"],
+        ["学校", "がっこう"],
+        ["行", "い"],
+      ],
+      expected: "nanji ni gakkou e ikimasu ka.",
+    },
+    {
+      id: "SPLIT_RUBY_AGE_COUNTER",
+      surface: "妹は十歳です。",
+      ruby: [
+        ["妹", "いもうと"],
+        ["十", "じゅっ"],
+        ["歳", "さい"],
+      ],
+      expected: "imouto wa jussai desu.",
+    },
+    {
+      id: "SPLIT_RUBY_NATIONALITY_SUFFIX",
+      surface: "ブラジル人です。",
+      ruby: [["人", "じん"]],
+      expected: "burajirujin desu.",
+    },
+    {
+      id: "SPLIT_RUBY_PERSON_NAME",
+      surface: "山田さんは学生です。",
+      ruby: [
+        ["山", "やま"],
+        ["田", "だ"],
+        ["学生", "がくせい"],
+      ],
+      expected: "yamada san wa gakusei desu.",
+    },
+    {
+      id: "SPLIT_RUBY_BROTHER_HONORIFIC",
+      surface: "お兄さんは何歳ですか。",
+      ruby: [
+        ["兄", "にい"],
+        ["何歳", "なんさい"],
+      ],
+      expected: "oniisan wa nansai desu ka.",
+    },
+    {
       id: "HELLO_SPECIAL_READING",
       surface: "こんにちは。",
       ruby: [],
