@@ -253,7 +253,6 @@ interface KnownVocabularyEntry {
 
 function findKnownWrongVocabulary(
   value: string,
-  exercise: SentenceExercise,
   targetTerms: ReturnType<typeof getN5Bab1VocabularyTermsForExercise>,
   lexicon: KnownVocabularyEntry[],
 ): VocabularyCorrection[] {
@@ -499,7 +498,7 @@ function diagnoseAnswer(
     ? normalizeAnswer(exercise.answerKana)
     : normalizeAnswer(exercise.answer);
 
-  const meaningMismatches = findKnownWrongVocabulary(value, exercise, targetTerms, lexicon);
+  const meaningMismatches = findKnownWrongVocabulary(value, targetTerms, lexicon);
   const vocabularyCorrection = meaningMismatches.length > 0
     ? undefined
     : findLikelyVocabularyTypo(submittedKana, targetTerms);
@@ -606,7 +605,7 @@ function diagnoseAnswer(
 
     addDiagnosis(
       "の membentuk hubungan yang tidak diminta oleh soal",
-      "Pada pola N1 は N2 です, kata setelah は langsung menjelaskan identitas atau pekerjaan N1. Frasa seperti 「あなたの社員」 berarti \"karyawan Anda\" karena の menghubungkan あなた dengan 社員. Soal ini meminta \"Saya adalah guru\", jadi gunakan 「私は教師です」 tanpa の di antara topik dan pekerjaan.",
+      "Pada pola N1 は N2 です, kata setelah は langsung menjelaskan identitas atau pekerjaan N1. Partikel の menghubungkan dua kata benda untuk menunjukkan kepemilikan atau hubungan. Dalam jawabanmu, 「あなたの社員」 berarti \"karyawan Anda\", bukan identitas yang diminta dalam soal: \"" + exercise.prompt + "\". Gunakan pola N1 は N2 です tanpa の di antara topik dan pekerjaan.",
       noPattern ? {
         level: noPattern.level,
         bab: noPattern.bab,
@@ -631,7 +630,7 @@ function diagnoseAnswer(
 
       addDiagnosis(
         "Bentuk negatif digunakan, padahal soal meminta pernyataan positif",
-        "じゃありません／ではありません berarti 'bukan'. Akhiran ini bukan berarti です hilang; kamu sudah menggunakan pola penyangkalan, sehingga makna kalimat berubah menjadi kebalikan dari soal. Soal meminta 'Wat adalah dokter', jadi gunakan bentuk afirmatif です. Pola penyangkalan ini dipelajari di " +
+        "じゃありません／ではありません digunakan untuk menyangkal identitas dan berarti 'bukan'. Soal ini meminta pernyataan positif: \"" + exercise.prompt + "\". Karena itu, gunakan bentuk afirmatif です. Pola penyangkalan dipelajari di " +
           (negativePattern ? negativePattern.level + " Bab " + negativePattern.bab : currentLevel + " Bab " + currentBab) + ".",
         negativePattern ? {
           level: negativePattern.level,
