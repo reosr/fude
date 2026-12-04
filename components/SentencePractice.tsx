@@ -26,6 +26,9 @@ interface SentencePracticeProps {
     meaning?: string;
     examples?: Array<{ kanji?: string; id?: string }>;
   };
+  chapterGrammar?: Array<{
+    examples?: Array<{ kanji?: string; id?: string }>;
+  }>;
   vocabulary: SentenceGeneratorVocabEntry[];
 }
 
@@ -832,14 +835,55 @@ function getCumulativeVocabularyWords(
   currentLevel: string,
   currentBab: number,
   currentVocabulary: SentenceGeneratorVocabEntry[],
+  chapterGrammar: NonNullable<SentencePracticeProps["chapterGrammar"]> = [],
 ): Set<string> {
-  const learnedWords = getSentenceGeneratorLexicon()
+  const lexicon = getSentenceGeneratorLexicon();
+  const learnedWords = lexicon
     .filter((entry) =>
       !isAheadInCurriculum(entry.level, entry.bab, currentLevel, currentBab),
     )
     .map((entry) => entry.word);
 
   currentVocabulary.forEach((entry) => learnedWords.push(entry.kanji));
+
+  // Kosakata yang sudah muncul pada contoh grammar bab ini juga dianggap
+  // sudah diperkenalkan, meskipun entri kamus menempatkan kata itu di bab lain.
+  const examples = chapterGrammar.flatMap((item) =>
+    (item.examples ?? []).map((example) => example.kanji ?? ""),
+  );
+  const exampleSurface = normalizeAnswer(
+    examples
+      .map((value) =>
+        value
+          .replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/gi, "")
+          .replace(/<[^>]+>/g, ""),
+      )
+      .join(" "),
+  );
+  const exampleKana = normalizeAnswer(
+    examples
+      .map((value) =>
+        value
+          .replace(
+            /<ruby\\b[^>]*>[\\s\\S]*?<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>[\\s\\S]*?<\\/ruby>/gi,
+            "$1",
+          )
+          .replace(/<[^>]+>/g, ""),
+      )
+      .join(" "),
+  );
+
+  for (const entry of lexicon) {
+    const surface = normalizeAnswer(entry.word);
+    const reading = normalizeAnswer(entry.kana);
+    if (
+      (surface.length > 1 && exampleSurface.includes(surface)) ||
+      (reading.length > 1 && exampleKana.includes(reading))
+    ) {
+      learnedWords.push(entry.word);
+    }
+  }
+
   return new Set(learnedWords.filter(Boolean));
 }
 
@@ -917,6 +961,21 @@ function diagnoseChapterAnswer(
     });
   }
 
+  const expectedKana = normalizeAnswer(exercise.answerKana);
+  const submittedKana = normalizeKanaSubmission(value, exercise);
+  const addedQuestionEnding =
+    Boolean(expectedKana) &&
+    !expectedKana.endsWith("か") &&
+    submittedKana === expectedKana + "か";
+
+  if (addedQuestionEnding) {
+    diagnoses.push({
+      title: "Kalimat pernyataan berubah menjadi pertanyaan",
+      detail:
+        "Jawabanmu menambahkan 「か」 di akhir, sehingga kalimat yang seharusnya menyatakan informasi berubah menjadi pertanyaan. Untuk soal ini, gunakan kalimat pernyataan tanpa 「か」. 「です」 dan 「ですか」 sama-sama bentuk sopan (丁寧体); yang berubah adalah fungsi kalimatnya.",
+    });
+  }
+
   const futureVocabulary = findFutureVocabulary(
     value,
     lexicon,
@@ -951,6 +1010,7 @@ export default function SentencePractice({
   grammarIndex,
   grammar,
   vocabulary,
+  chapterGrammar = [],
   level = "N5",
   bab = 1,
 }: SentencePracticeProps) {
@@ -962,8 +1022,8 @@ export default function SentencePractice({
     [grammarIndex, vocabulary, grammar, level, bab, isLegacyBab1],
   );
   const cumulativeVocabulary = useMemo(
-    () => getCumulativeVocabularyWords(level, bab, vocabulary),
-    [level, bab, vocabulary],
+    () => getCumulativeVocabularyWords(level, bab, vocabulary, chapterGrammar),
+    [level, bab, vocabulary, chapterGrammar],
   );
 
   const [queue, setQueue] = useState<SentenceExercise[]>([]);
