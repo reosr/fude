@@ -161,12 +161,19 @@ function hasMarker(raw, kana, marker, sentenceGenerator) {
   if (marker === "として" && (
     raw.includes("としてしま") ||
     kana.includes("としてしま") ||
-    raw.includes("ようとして") ||
-    kana.includes("ようとして")
+    raw.includes("うとして") ||
+    kana.includes("うとして")
   )) {
     return false;
   }
   if (marker === "みたいです" && (raw.includes("住みたいです") || kana.includes("すみたいです"))) {
+    return false;
+  }
+  if (
+    ["れます", "れました", "られます", "られました"].includes(marker) &&
+    (raw.includes("くれます") || raw.includes("くれました") ||
+      kana.includes("くれます") || kana.includes("くれました"))
+  ) {
     return false;
   }
   if (["られます", "られました", "れます", "れました"].includes(marker)) {
@@ -174,6 +181,12 @@ function hasMarker(raw, kana, marker, sentenceGenerator) {
       /^(?:先生|社長|部長|お客様|課長|教授|校長)(?:は|が)/u.test(raw) ||
       /^(?:せんせい|しゃちょう|ぶちょう|おきゃくさま|かちょう|きょうじゅ|こうちょう)(?:は|が)/u.test(kana);
     if (!honorificSubject) return false;
+  }
+  if (marker === "らしい" && (
+    raw.includes("子どもらしい") ||
+    kana.includes("こどもらしい")
+  )) {
+    return false;
   }
   if (marker === "んです" && (raw.includes("さんです") || kana.includes("さんです"))) {
     return false;
@@ -1279,6 +1292,18 @@ async function main() {
     "KUREMASHITA_VS_SONKEIGO_FALSE_POSITIVE",
     "N5 Bab 24 → N4 Bab 49",
     "くれました adalah bentuk lampau dari くれる, bukan sonkeigo.",
+  );
+  assert(
+    !hasMarker(normalize("先生は妹に本をくれました"), normalize("せんせいはいもうとにほんをくれました"), "れました", sentenceGenerator),
+    "HONORIFIC_SUBJECT_KURERU_FALSE_SONKEIGO",
+    "N5 Bab 24 → N4 Bab 49",
+    "くれました tetap harus dibedakan dari sonkeigo meskipun subjek kalimatnya orang yang dihormati.",
+  );
+  assert(
+    !hasMarker(normalize("彼は子どもらしい考え方をします"), normalize("かれはこどもらしいかんがえかたをします"), "らしい", sentenceGenerator),
+    "KODOMO_RASHII_NOUN_SUFFIX_FALSE_POSITIVE",
+    "N4 Bab 47 → N3 Bab 1",
+    "子どもらしい memakai akhiran らしい bermakna 'seperti anak-anak', bukan pola dugaan/kabar.",
   );
   assert(
     !hasMarker(normalize("山田さんは何と言いましたか"), normalize("やまださんはなんといいましたか"), "何と読みます", sentenceGenerator),
