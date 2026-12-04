@@ -1486,6 +1486,34 @@ async function main() {
       expected: "watashi wa nihongo o benkyou shite imasu.",
     },
     {
+      id: "MINNA_KARI_NASAI_KANA_ONLY",
+      surface: "かりなさい。",
+      ruby: [],
+      expected: "karinasai.",
+    },
+    {
+      id: "MINNA_KARI_NAKEREBA_KANA_ONLY",
+      surface: "かりなければ。",
+      ruby: [],
+      expected: "karinakereba.",
+    },
+    {
+      id: "MINNA_KARI_NASAI_WITH_RUBY",
+      surface: "借りなさい。",
+      ruby: [["借", "か"]],
+      expected: "karinasai.",
+    },
+    {
+      id: "MINNA_HIITE_BAB16_CORPUS_EXAMPLE",
+      surface: "風邪を ひいて、学校を 休みました。",
+      ruby: [
+        ["風邪", "かぜ"],
+        ["学校", "がっこう"],
+        ["休", "やす"],
+      ],
+      expected: "kaze o hiite, gakkou o yasumimashita.",
+    },
+    {
       id: "MINNA_TARI_MITARI",
       surface: "見たり。",
       ruby: [["見", "み"]],
