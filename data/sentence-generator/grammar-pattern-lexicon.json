@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "description": "Recognized Japanese grammar markers mapped to the first lesson chapter where the related structure is taught in Fude. Detection is an educational hint, not a full parser.",
+  "description": "Indeks pola grammar dan ragam bahasa N5-N3. Informasi register membedakan bentuk sopan 丁寧体, bentuk biasa 普通形, bentuk hormat, campuran, dan struktur netral.",
   "patterns": [
     {
       "level": "N5",
@@ -11,7 +11,9 @@
         "ではありません"
       ],
       "pattern": "N1 は N2 じゃありません／ではありません",
-      "meaning": "Menyatakan bahwa identitas atau status seseorang bukan N2."
+      "meaning": "Menyatakan bahwa identitas atau status seseorang bukan N2.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk negatif sopan untuk menyatakan identitas atau status."
     },
     {
       "level": "N5",
@@ -21,7 +23,9 @@
         "ですか"
       ],
       "pattern": "N1 は N2 ですか",
-      "meaning": "Pertanyaan ya/tidak tentang identitas."
+      "meaning": "Pertanyaan ya/tidak tentang identitas.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Pertanyaan ya/tidak dengan kopula sopan です."
     },
     {
       "level": "N5",
@@ -36,7 +40,9 @@
         "あの"
       ],
       "pattern": "これ／それ／あれ・この／その／あの",
-      "meaning": "Menunjuk benda berdasarkan jarak dari pembicara dan lawan bicara."
+      "meaning": "Menunjuk benda berdasarkan jarak dari pembicara dan lawan bicara.",
+      "register": "Sopan pada contoh (丁寧体)",
+      "registerNote": "Kata penunjuknya netral; contoh pada materi menggunakan pola akhir です."
     },
     {
       "level": "N5",
@@ -52,7 +58,9 @@
         "どこ"
       ],
       "pattern": "ここ／そこ／あそこ・こちら／そちら／あちら",
-      "meaning": "Menunjukkan lokasi atau menanyakan tempat."
+      "meaning": "Menunjukkan lokasi atau menanyakan tempat.",
+      "register": "Sopan pada contoh (丁寧体)",
+      "registerNote": "Kata penunjuk tempatnya netral; contoh pada materi menggunakan pola akhir です."
     },
     {
       "level": "N5",
@@ -63,7 +71,9 @@
         "円"
       ],
       "pattern": "N は ～円です／いくらですか",
-      "meaning": "Menyatakan dan menanyakan harga."
+      "meaning": "Menyatakan dan menanyakan harga.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh menyatakan atau menanyakan harga menggunakan です／ですか."
     },
     {
       "level": "N5",
@@ -76,7 +86,9 @@
         "分"
       ],
       "pattern": "今 ～時 ～分です",
-      "meaning": "Menyebutkan waktu."
+      "meaning": "Menyebutkan waktu.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Pola penyebutan waktu menggunakan です."
     },
     {
       "level": "N5",
@@ -87,7 +99,9 @@
         "ませんでした"
       ],
       "pattern": "Vました／Vませんでした",
-      "meaning": "Menyatakan kegiatan yang sudah atau tidak dilakukan pada masa lampau."
+      "meaning": "Menyatakan kegiatan yang sudah atau tidak dilakukan pada masa lampau.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk ました／ませんでした termasuk bentuk sopan."
     },
     {
       "level": "N5",
@@ -99,7 +113,9 @@
         "帰ります"
       ],
       "pattern": "Tempat へ 行きます／来ます／帰ります",
-      "meaning": "Menyatakan gerakan pergi, datang, atau pulang."
+      "meaning": "Menyatakan gerakan pergi, datang, atau pulang.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "行きます／来ます／帰ります merupakan bentuk sopan ます."
     },
     {
       "level": "N5",
@@ -110,7 +126,9 @@
         "ましょう"
       ],
       "pattern": "Vませんか／Vましょう",
-      "meaning": "Mengajak atau mengusulkan kegiatan."
+      "meaning": "Mengajak atau mengusulkan kegiatan.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "ませんか／ましょう digunakan sebagai ajakan sopan."
     },
     {
       "level": "N5",
@@ -120,7 +138,9 @@
         "てください"
       ],
       "pattern": "Vてください",
-      "meaning": "Meminta seseorang melakukan sesuatu dengan bentuk sopan."
+      "meaning": "Meminta seseorang melakukan sesuatu dengan bentuk sopan.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "てください merupakan permintaan atau instruksi sopan."
     },
     {
       "level": "N5",
@@ -130,7 +150,9 @@
         "くないです"
       ],
       "pattern": "Kata sifat い／な bentuk negatif",
-      "meaning": "Menyatakan sifat dalam bentuk negatif."
+      "meaning": "Menyatakan sifat dalam bentuk negatif.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Penanda くないです merupakan bentuk negatif sopan."
     },
     {
       "level": "N5",
@@ -143,7 +165,9 @@
         "下手"
       ],
       "pattern": "N が 好き／嫌い／上手／下手です",
-      "meaning": "Menyatakan kesukaan, ketidaksukaan, atau kemampuan."
+      "meaning": "Menyatakan kesukaan, ketidaksukaan, atau kemampuan.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh menggunakan です setelah ungkapan suka, tidak suka, atau kemampuan."
     },
     {
       "level": "N5",
@@ -154,7 +178,9 @@
         "あります"
       ],
       "pattern": "N が います／あります",
-      "meaning": "Menyatakan keberadaan orang/hewan atau benda."
+      "meaning": "Menyatakan keberadaan orang/hewan atau benda.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "います／あります merupakan bentuk sopan dari いる／ある."
     },
     {
       "level": "N5",
@@ -164,7 +190,9 @@
         "たいです"
       ],
       "pattern": "Vたいです",
-      "meaning": "Menyatakan keinginan melakukan sesuatu."
+      "meaning": "Menyatakan keinginan melakukan sesuatu.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "たいです menggunakan akhiran sopan です."
     },
     {
       "level": "N5",
@@ -174,7 +202,9 @@
         "ています"
       ],
       "pattern": "Vています",
-      "meaning": "Menyatakan kegiatan yang sedang berlangsung atau keadaan hasil."
+      "meaning": "Menyatakan kegiatan yang sedang berlangsung atau keadaan hasil.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "ています merupakan bentuk sopan dari ている."
     },
     {
       "level": "N5",
@@ -186,7 +216,9 @@
         "なくてもいいです"
       ],
       "pattern": "Vないでください／Vなければなりません／Vなくてもいいです",
-      "meaning": "Meminta seseorang untuk tidak melakukan sesuatu, menyatakan kewajiban, atau menyatakan sesuatu tidak wajib."
+      "meaning": "Meminta seseorang untuk tidak melakukan sesuatu, menyatakan kewajiban, atau menyatakan sesuatu tidak wajib.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh meminta atau menjelaskan kewajiban dengan ungkapan sopan."
     },
     {
       "level": "N5",
@@ -196,7 +228,9 @@
         "ことができます"
       ],
       "pattern": "Vことができます",
-      "meaning": "Menyatakan kemampuan melakukan sesuatu."
+      "meaning": "Menyatakan kemampuan melakukan sesuatu.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "ことができます merupakan pola kemampuan dengan predikat sopan."
     },
     {
       "level": "N5",
@@ -206,7 +240,9 @@
         "たことがあります"
       ],
       "pattern": "Vたことがあります",
-      "meaning": "Menyatakan pengalaman yang pernah dilakukan."
+      "meaning": "Menyatakan pengalaman yang pernah dilakukan.",
+      "register": "Sopan (丁寧体)",
+      "registerNote": "たことがあります menggunakan bentuk sopan あります."
     },
     {
       "level": "N5",
@@ -216,7 +252,9 @@
         "と思います"
       ],
       "pattern": "普通形と思います",
-      "meaning": "Menyatakan pendapat atau pikiran."
+      "meaning": "Menyatakan pendapat atau pikiran.",
+      "register": "Campuran: bentuk biasa + bentuk sopan",
+      "registerNote": "Isi pendapat memakai bentuk biasa sebelum と; 思います sebagai predikat utama berbentuk sopan."
     },
     {
       "level": "N5",
@@ -226,7 +264,9 @@
         "とき"
       ],
       "pattern": "V／A／N とき",
-      "meaning": "Menyebutkan waktu ketika suatu keadaan atau kegiatan terjadi."
+      "meaning": "Menyebutkan waktu ketika suatu keadaan atau kegiatan terjadi.",
+      "register": "Netral / bergantung konteks",
+      "registerNote": "とき dapat mengikuti bentuk biasa; tingkat kesopanan ditentukan oleh predikat kalimat utama."
     },
     {
       "level": "N5",
@@ -236,7 +276,9 @@
         "たら"
       ],
       "pattern": "Vたら／Aたら／Nだったら",
-      "meaning": "Menyatakan syarat atau kondisi."
+      "meaning": "Menyatakan syarat atau kondisi.",
+      "register": "Netral / bergantung konteks",
+      "registerNote": "たら dapat dipakai dalam ragam sopan maupun biasa; predikat kalimat utama menentukan ragamnya."
     },
     {
       "level": "N5",
@@ -246,7 +288,9 @@
         "の"
       ],
       "pattern": "N1 は N2 の N3 です（所属）",
-      "meaning": "の menghubungkan dua kata benda, misalnya organisasi/perusahaan (N2) dan jabatan atau peran (N3)."
+      "meaning": "の menghubungkan dua kata benda, misalnya organisasi/perusahaan (N2) dan jabatan atau peran (N3).",
+      "register": "Sopan pada contoh (丁寧体)",
+      "registerNote": "の menghubungkan kata benda; contoh Bab 1 menggunakan です sebagai akhir kalimat sopan."
     },
     {
       "level": "N5",
@@ -256,7 +300,9 @@
         "も"
       ],
       "pattern": "N1 も N2 です",
-      "meaning": "も berarti 'juga' dan menggantikan は saat informasi yang sama berlaku untuk topik lain."
+      "meaning": "も berarti 'juga' dan menggantikan は saat informasi yang sama berlaku untuk topik lain.",
+      "register": "Sopan pada contoh (丁寧体)",
+      "registerNote": "も adalah partikel netral; contoh Bab 1 menggunakan です sebagai akhir kalimat sopan."
     },
     {
       "level": "N5",
@@ -266,7 +312,24 @@
         "それから"
       ],
       "pattern": "それから（mengurutkan kegiatan）",
-      "meaning": "Menghubungkan dua kegiatan secara berurutan: setelah itu atau kemudian."
+      "meaning": "Menghubungkan dua kegiatan secara berurutan: setelah itu atau kemudian.",
+      "register": "Netral / bergantung konteks",
+      "registerNote": "それから adalah kata penghubung urutan yang dapat dipakai dalam ragam sopan maupun biasa."
+    },
+    {
+      "level": "N5",
+      "bab": 20,
+      "id": "plain-copula-negative",
+      "markers": [
+        "じゃない",
+        "ではない",
+        "じゃなかった",
+        "ではなかった"
+      ],
+      "pattern": "Kata benda／な-adjektiva 普通形（bentuk biasa） — bentuk negatif じゃない／ではない",
+      "meaning": "Menyatakan identitas atau sifat dalam bentuk negatif biasa.",
+      "register": "Bentuk biasa (普通形)",
+      "registerNote": "じゃない lazim dalam percakapan akrab. ではない bernuansa lebih formal atau tertulis, tetapi keduanya bukan bentuk sopan 丁寧体."
     }
   ],
   "entries": [
@@ -283,7 +346,9 @@
         "ですか",
         "も",
         "の"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b1-1",
@@ -298,7 +363,9 @@
         "ですか",
         "も",
         "の"
-      ]
+      ],
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks percakapan."
     },
     {
       "id": "n5-b1-2",
@@ -313,7 +380,9 @@
         "ですか",
         "も",
         "の"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b1-3",
@@ -328,7 +397,9 @@
         "ですか",
         "も",
         "の"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b1-4",
@@ -343,7 +414,9 @@
         "ですか",
         "も",
         "の"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b1-5",
@@ -358,7 +431,9 @@
         "ですか",
         "も",
         "の"
-      ]
+      ],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n5-b2-6",
