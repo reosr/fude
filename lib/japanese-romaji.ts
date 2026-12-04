@@ -33,11 +33,18 @@ interface RomajiToken {
 
 const ROMAJI_PARTICLES = new Set([
   "は", "が", "を", "に", "で", "と", "へ", "も", "の", "か", "や", "ね", "よ", "な",
-  "から", "まで", "より", "しか", "だけ", "など", "って", "ので", "とか",
+  "から", "まで", "より", "しか", "だけ", "ほど", "くらい", "ぐらい", "ばかり", "さえ", "ずつ", "など", "として", "って", "ので", "とか",
 ]);
 
 // Nomina/frasa yang sering mengikuti verba tetapi bukan okurigana.
 // Jangan tempelkan こと／たび／べき ke kata kerja sebelumnya.
+// Compound postpositions that begin with に must keep に as its own romaji unit:
+// 日本語について -> nihongo ni tsuite; 先生に対して -> sensei ni taishite.
+const ROMAJI_NI_COMPOUND_PARTICLES = new Set([
+  "ついて", "とって", "よって", "対して", "対する", "関して", "関する",
+  "おいて", "おける", "わたって",
+]);
+
 const ROMAJI_NON_OKURIGANA_TOKENS = new Set([
   "こと", "もの", "ため", "とき", "ところ", "よう", "はず", "わけ",
   "たび", "べき", "ございます", "ございません",
@@ -308,6 +315,14 @@ function groupRubySpansByLexicalWord(
 
   for (const range of ranges) {
     const rangeSurface = source.surface.slice(range.start, range.end);
+    // Biarkan に + compound postposition diproses sebagai dua unit romaji.
+    // Ini juga mencegah ruby pada 対／関 menyerap に ke dalam satu token.
+    if (
+      rangeSurface.startsWith("に") &&
+      ROMAJI_NI_COMPOUND_PARTICLES.has(rangeSurface.slice(1))
+    ) {
+      continue;
+    }
     // Jangan satukan partikel dengan kata/frasa sesudahnya menjadi satu ruby
     // atomik. Contoh: を通して harus tetap "o tooshite", bukan "wotooshite".
     if (/^(?:を|に|で|と|へ|も|は|が)(?:通して|通じて|よって|には|なければ)/u.test(rangeSurface)) {
@@ -434,6 +449,17 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
 
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
+
+      // Pisahkan に dari compound postposition yang kadang dianggap satu token.
+      // Contoh: 日本語について -> nihongo ni tsuite; 私にとって -> watashi ni totte.
+      const niCompoundSuffix = surface.startsWith("に")
+        ? surface.slice(1)
+        : "";
+      if (ROMAJI_NI_COMPOUND_PARTICLES.has(niCompoundSuffix)) {
+        pushToken("に", tokenStart, tokenStart + 1);
+        pushToken(niCompoundSuffix, tokenStart + 1, tokenEnd);
+        continue;
+      }
 
       // Kana-only vocabulary and endings that Intl.Segmenter splits into
       // particle-shaped mora: ひ・ら・が・な, よ・か・っ・た, と・たん.
