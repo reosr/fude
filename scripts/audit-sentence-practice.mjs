@@ -1509,6 +1509,34 @@ async function main() {
       expected: "nihongo o benkyou shite imasu.",
     },
     {
+      id: "SPLIT_RUBY_STUDENT_ID",
+      surface: "学生証です。",
+      ruby: [
+        ["学生", "がくせい"],
+        ["証", "しょう"],
+      ],
+      expected: "gakuseishou desu.",
+    },
+    {
+      id: "SPLIT_RUBY_PARKING_LOT",
+      surface: "駐車場です。",
+      ruby: [
+        ["駐車", "ちゅうしゃ"],
+        ["場", "じょう"],
+      ],
+      expected: "chuushajou desu.",
+    },
+    {
+      id: "SPLIT_RUBY_VENDING_MACHINE",
+      surface: "自動販売機です。",
+      ruby: [
+        ["自動", "じどう"],
+        ["販売", "はんばい"],
+        ["機", "き"],
+      ],
+      expected: "jidouhanbaiki desu.",
+    },
+    {
       id: "SPLIT_RUBY_NANJI_WORD",
       surface: "何時に学校へ行きますか。",
       ruby: [
