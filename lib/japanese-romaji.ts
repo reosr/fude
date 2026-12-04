@@ -44,7 +44,7 @@ const ROMAJI_NON_OKURIGANA_TOKENS = new Set([
 ]);
 
 const ROMAJI_OKURIGANA_K_VERB_ROOTS = new Set([
-  "書", "働", "行", "聞", "動", "開", "分",
+  "書", "働", "行", "聞", "動", "開", "分", "泣", "描",
 ]);
 const ROMAJI_OKURIGANA_G_VERB_ROOT_READINGS: Record<string, Set<string>> = {
   "急": new Set(["いそ"]),
@@ -705,6 +705,20 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         }
       }
 
+      // 〜ていく: pisahkan て dari いく supaya 増えていく terbaca
+      // "fuete iku", bukan "fuetei ku".
+      if (
+        (surface === "てい" || surface === "でい" || surface === "ってい" || surface === "んでい") &&
+        raw[index + 1]?.segment === "く"
+      ) {
+        const first = surface.slice(0, -1);
+        pushToken(first, tokenStart, tokenEnd - 1);
+        const next = raw[index + 1];
+        pushToken("いく", tokenEnd - 1, start + next.index + next.segment.length);
+        index += 1;
+        continue;
+      }
+
       // Segmenter umumnya memecah てい + ます; satukan い + ます.
       if (
         (surface === "てい" || surface === "でい" || surface === "ってい" || surface === "んでい") &&
@@ -833,7 +847,8 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         (
           ROMAJI_OKURIGANA_K_VERB_ROOTS.has(previous.surface) &&
           (
-            ["ない", "なく", "なか", "り", "ら", "れ", "っ", "ず"].includes(next?.surface ?? "") ||
+            ["ない", "なく", "なか", "り", "ら", "れ", "っ", "ず", "せ"].includes(next?.surface ?? "") ||
+            (next?.surface ?? "").startsWith("り") ||
             (previous.surface === "分" && next?.surface === "る")
           )
         ) ||
@@ -852,6 +867,65 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       previous?.fromRuby &&
       token.surface === "が" &&
       ROMAJI_OKURIGANA_G_VERB_ROOT_READINGS[previous.surface]?.has(toHiragana(previous.kana))
+    ) {
+      mergeIntoPrevious(previous, token);
+      // Preserve the root marker so the remaining okurigana (れ／せ／ない)
+      // continues to join the same verb: 泳がれて／急がせます.
+      previous.fromRuby = true;
+      continue;
+    }
+
+    // 〜られ is a single passive/potential ending even when Segmenter splits
+    // it into ら + れ: 帰られました → kaeraremashita.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "ら" &&
+      next?.surface === "れ" &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      mergeIntoPrevious(previous, next);
+      previous.fromRuby = false;
+      index += 1;
+      continue;
+    }
+
+    // ～たら can also be split into た + ら: 飲んだら → nondara.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "ら" &&
+      /た$/u.test(previous.surface) &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      continue;
+    }
+
+    // Causative ～させる: attach さ to a verb stem, but keep the boundary
+    // after a multi-kanji noun (掃除させる → souji sas eru).
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "さ" &&
+      next?.surface === "せ" &&
+      !previousIsParticle &&
+      (/[ぁ-ゖァ-ヺー]$/u.test(previous.surface) || previous.surface.length === 1)
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
+    // The next せ is part of the causative stem. The polite ending after it
+    // is merged by the regular ます／ました rule below.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "せ" &&
+      ["ま", "ます", "る", "て", "ら", "ず"].includes(next?.surface ?? "") &&
+      !previousIsParticle
     ) {
       mergeIntoPrevious(previous, token);
       previous.fromRuby = false;
@@ -891,8 +965,10 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       adjacent &&
       previous &&
       token.surface === "よう" &&
-      next?.surface === "と" &&
-      /[ぁ-ゖァ-ヺー]$/u.test(previous.surface) &&
+      (
+        (next?.surface === "と" && /[ぁ-ゖァ-ヺー]$/u.test(previous.surface)) ||
+        (previous.surface === "来" && toHiragana(previous.kana) === "こ")
+      ) &&
       !previousIsParticle
     ) {
       mergeIntoPrevious(previous, token);
@@ -1006,6 +1082,12 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       !ROMAJI_PARTICLES.has(token.surface) &&
       !ROMAJI_HONORIFICS.has(token.surface) &&
       !ROMAJI_NON_OKURIGANA_TOKENS.has(token.surface) &&
+      !(
+        token.surface === "さ" &&
+        next?.surface === "せ" &&
+        previous.surface.length > 1 &&
+        /^[\u3400-\u4dbf\u4e00-\u9fff々]+$/u.test(previous.surface)
+      ) &&
       !(token.surface === "なさい" && /(?:おやすみ|お休み)$/u.test(previous.surface)) &&
       // し setelah satu kanji adalah okurigana (話し); setelah gabungan
       // kanji biasanya bagian dari する (勉強して／勉強しなければ).
