@@ -1726,7 +1726,10 @@ async function main() {
     {
       id: "MINNA_NANIKA_INDEFINITE",
       surface: "何か食べます。",
-      ruby: [["何", "なに"]],
+      ruby: [
+        ["何", "なに"],
+        ["食", "た"],
+      ],
       expected: "nanika tabemasu.",
     },
     {
