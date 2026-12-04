@@ -48,7 +48,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: pip
       - name: Install independent Japanese romanization reference
         run: python -m pip install --disable-pip-version-check cutlet unidic-lite
       - name: Export every grammar example and curated vocabulary entry
