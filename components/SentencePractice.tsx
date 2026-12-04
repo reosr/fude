@@ -559,10 +559,12 @@ function hasGrammarMarker(value: string, kanaValue: string, marker: string): boo
     return false;
   }
 
-  // 「落としてしまう」 adalah てしまう dari 落とす; との conjunction bukan N3 として.
+  // 「落としてしまう」 adalah てしまう dari 落とす; 「忘れようとしても」 memakai ようとする.
   if (marker === "として" && (
     value.includes("としてしま") ||
-    kanaValue.includes("としてしま")
+    kanaValue.includes("としてしま") ||
+    value.includes("ようとして") ||
+    kanaValue.includes("ようとして")
   )) {
     return false;
   }
