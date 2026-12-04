@@ -31,7 +31,8 @@ export default function LevelBadge({ currentBab }: LevelBadgeProps) {
     };
   }, []);
 
-  const jlptLevel = currentBab <= 25 ? "N5" : "N4";
+  const jlptLevel =
+    currentBab <= 25 ? "N5" : currentBab <= 50 ? "N4" : "N3";
 
   return (
     <div className="flex items-center gap-2 bg-gradient-to-r from-[#C93438]/20 to-[#B8860B]/20 border border-[#C93438]/30 px-3 py-1.5 rounded-full shadow-sm">
