@@ -1349,7 +1349,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       !ROMAJI_NON_OKURIGANA_TOKENS.has(token.surface) &&
       !(
         token.surface === "さ" &&
-        next?.surface === "せ" &&
+        ["せ", "れ"].includes(next?.surface ?? "") &&
         previous.surface.length > 1 &&
         /^[\u3400-\u4dbf\u4e00-\u9fff々]+$/u.test(previous.surface)
       ) &&
