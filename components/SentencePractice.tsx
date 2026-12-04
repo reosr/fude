@@ -62,6 +62,7 @@ interface AnswerFeedback {
   exercise: SentenceExercise;
   userAnswer: string;
   correct: boolean;
+  answerNote?: string;
   diagnoses?: Diagnosis[];
 }
 
@@ -137,6 +138,21 @@ function normalizeKanaSubmission(value: string, exercise: SentenceExercise): str
   return converted;
 }
 
+function getAnswerNote(value: string, exercise: SentenceExercise): string | undefined {
+  if (exercise.grammarIndex !== 1) return undefined;
+
+  const normalized = normalizeKanaSubmission(value, exercise);
+  if (normalized.endsWith("じゃない") || normalized.endsWith("ではない")) {
+    return "Maknanya sudah benar. じゃない／ではない adalah bentuk negatif kasual. Materi N5 Bab 1 sedang melatih bentuk sopan じゃありません／ではありません. Gunakan bentuk sopan tersebut saat ingin mengikuti pola yang sedang dipelajari.";
+  }
+
+  if (normalized.endsWith("じゃないです") || normalized.endsWith("ではないです")) {
+    return "Maknanya sudah benar. Bentuk じゃないです／ではないです dapat digunakan dalam percakapan, sedangkan pola yang dicontohkan di materi N5 Bab 1 adalah じゃありません／ではありません.";
+  }
+
+  return undefined;
+}
+
 function checkAnswer(value: string, exercise: SentenceExercise): boolean {
   const submitted = normalizeAnswer(value);
   const convertedKana = normalizeKanaSubmission(value, exercise);
@@ -151,7 +167,14 @@ function checkAnswer(value: string, exercise: SentenceExercise): boolean {
       normalizeAnswer(answer) === convertedKana,
   );
 
-  return exactJapaneseMatch || kanaMatch;
+  const acceptedNegativeForm = exercise.grammarIndex === 1 && (
+    convertedKana.endsWith("じゃない") ||
+    convertedKana.endsWith("ではない") ||
+    convertedKana.endsWith("じゃないです") ||
+    convertedKana.endsWith("ではないです")
+  );
+
+  return exactJapaneseMatch || kanaMatch || acceptedNegativeForm;
 }
 
 function levenshteinDistance(left: string, right: string): number {
@@ -771,11 +794,15 @@ export default function SentencePractice({
 
     const submittedAnswer = answer.trim();
     const correct = checkAnswer(submittedAnswer, currentExercise);
+    const answerNote = correct
+      ? getAnswerNote(submittedAnswer, currentExercise)
+      : undefined;
 
     setFeedback({
       exercise: currentExercise,
       userAnswer: submittedAnswer,
       correct,
+      answerNote,
       diagnoses: correct ? undefined : diagnoseAnswer(
         submittedAnswer,
         currentExercise,
@@ -864,7 +891,7 @@ export default function SentencePractice({
           <div className="flex items-center gap-2">
             {feedback.correct ? (
               <span className="rounded-full bg-emerald-500/10 px-2.5 py-1 text-xs font-bold text-emerald-300">
-                Jawaban benar
+                {feedback.answerNote ? "Makna benar · bentuk kasual" : "Jawaban benar"}
               </span>
             ) : (
               <span className="rounded-full bg-amber-500/10 px-2.5 py-1 text-xs font-bold text-amber-300">
@@ -872,6 +899,17 @@ export default function SentencePractice({
               </span>
             )}
           </div>
+
+          {feedback.answerNote && (
+            <div className="rounded-lg border border-sky-500/20 bg-sky-500/5 p-3">
+              <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-sky-300">
+                Catatan bentuk kalimat
+              </p>
+              <p className="text-sm leading-6 text-[#C7C1B7]">
+                {feedback.answerNote}
+              </p>
+            </div>
+          )}
 
           <div>
             <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-[#817A73]">
