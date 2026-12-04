@@ -498,6 +498,26 @@ function hasGrammarMarker(value: string, kanaValue: string, marker: string): boo
     return false;
   }
 
+  // 「食べてみたいです」 adalah "ingin mencoba makan", bukan pola みたいです (seperti/tampaknya).
+  if (marker === "みたいです" && (value.includes("てみたいです") || kanaValue.includes("てみたいです"))) {
+    return false;
+  }
+
+  // 「はい、そうです」 adalah ungkapan "ya, benar", bukan grammar hearsay/appearance.
+  if (marker === "そうです" && (
+    value === "そうです" ||
+    kanaValue === "そうです" ||
+    value === "はいそうです" ||
+    kanaValue === "はいそうです"
+  )) {
+    return false;
+  }
+
+  // 「何もしませんでした」 artinya tidak melakukan apa pun; bukan もし + pengandaian.
+  if (marker === "もし" && (value.includes("何もし") || kanaValue.includes("なにもし"))) {
+    return false;
+  }
+
   // Jangan membaca prefiks それ pada それから sebagai pola それ (Bab 2).
   if (marker === "それ" && (value.includes("それから") || kanaValue.includes("それから"))) {
     return false;
@@ -532,6 +552,13 @@ function findFutureGrammarPattern(
   const raw = normalizeAnswer(value);
   const kana = normalizeAnswer(toHiragana(toKana(value)));
 
+  // Di N4 Bab 30, penggunaan まだ untuk keadaan yang belum selesai sudah dicontohkan,
+  // termasuk まだ終わっていません / まだ来ていません. Jangan mengarahkan ini ke Bab 31.
+  const learnedMadaInN4Bab30 =
+    currentLevel === "N4" &&
+    currentBab === 30 &&
+    (raw.includes("まだ") || kana.includes("まだ"));
+
   // Bentuk negatif sopan kata benda ini sudah diajarkan di N5 Bab 1.
   // Abaikan deteksi pola lain yang hanya kebetulan cocok dengan potongan
   // di dalamnya, misalnya ません (Bab 4) atau せいで (N3 Bab 2) pada
@@ -555,7 +582,8 @@ function findFutureGrammarPattern(
 
   const candidates = patterns
     .filter((pattern) =>
-      isAheadInCurriculum(pattern.level, pattern.bab, currentLevel, currentBab),
+      isAheadInCurriculum(pattern.level, pattern.bab, currentLevel, currentBab) &&
+      !(learnedMadaInN4Bab30 && pattern.id === "n4-b31-167"),
     )
     .flatMap((pattern) =>
       pattern.markers
