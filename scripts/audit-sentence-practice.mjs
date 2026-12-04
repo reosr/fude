@@ -1385,11 +1385,30 @@ async function main() {
   );
   assert(
     romajiSource.includes("allowAutomaticRomajiProp ?? true") &&
-      romajiSource.includes("const romanization = shouldAllowAutomaticRomaji") &&
-      romajiSource.includes("automaticRomaji || explicitRomaji?.trim()"),
-    "AUTOMATIC_ROMAJI_PRIORITY_MISSING",
+      romajiSource.includes("resolveRomaji(") &&
+      romajiEngineSource.includes("export function resolveRomaji("),
+    "ROMAJI_SOURCE_PRIORITY_CONTRACT_MISSING",
     FILES.romaji,
-    "Romaji otomatis harus aktif secara default di semua halaman dan mendahului transkripsi manual.",
+    "Transkripsi manual yang sudah dikurasi harus menjadi sumber utama; romaji otomatis hanya dipakai sebagai fallback.",
+  );
+  assert(
+    romajiEngine.resolveRomaji("watashi", "watakushi") === "watashi",
+    "CURATED_ROMAJI_MUST_OVERRIDE_AUTOMATIC",
+    "JapaneseReading / 私",
+    "Romaji manual watashi tidak boleh ditimpa hasil otomatis watakushi.",
+  );
+  assert(
+    romajiEngine.resolveRomaji("  ", "kyou wa gakko e ikimasu.") ===
+      "kyou wa gakko e ikimasu.",
+    "AUTOMATIC_ROMAJI_FALLBACK_MISSING",
+    "JapaneseReading / kalimat tanpa transkripsi manual",
+    "Hasil otomatis harus tetap tersedia saat transkripsi manual kosong.",
+  );
+  assert(
+    romajiEngine.resolveRomaji(undefined, "generated", false) === "",
+    "AUTOMATIC_ROMAJI_DISABLE_FLAG_IGNORED",
+    "JapaneseReading / allowAutomaticRomaji",
+    "Saat romaji otomatis dinonaktifkan dan tidak ada transkripsi manual, baris romaji harus kosong.",
   );
   assert(
     !learningPageSource.includes("function getRomaji") &&
