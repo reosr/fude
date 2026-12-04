@@ -215,7 +215,7 @@ function diagnoseAnswer(value: string, exercise: SentenceExercise): Diagnosis | 
     };
   }
 
-  if (exercise.grammarIndex === 5 && !comparable.includes("さい") && !comparable.includes("はたち")) {
+  if (exercise.grammarIndex === 5 && !comparable.includes("さい") && !comparable.includes("はたち") && !comparable.includes("歳") && !comparable.includes("才")) {
     return {
       title: "Penghitung usia belum tepat",
       detail:
