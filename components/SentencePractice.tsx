@@ -267,20 +267,30 @@ function findKnownWrongVocabulary(
       const termKana = normalizeAnswer(toHiragana(term.kana));
       if (!termKana) return false;
 
-      if (rawText.includes(term.word)) return true;
       if (tokens.includes(termKana)) return true;
 
-      // Dukungan jawaban kana/kanji tanpa spasi: cocokkan hanya pada batas kata
-      // yang masuk akal, misalnya 学校です atau 学校に, bukan substring acak.
+      // Dukungan kanji/kana tanpa spasi. Awal kata boleh didahului partikel,
+      // tetapi jangan cocokkan 学校 sebagai potongan dari 日本語学校.
+      const startsAtBoundary = (text: string, position: number) => {
+        const previous = position > 0 ? Array.from(text.slice(0, position)).at(-1) ?? "" : "";
+        return !previous || /[はがをにへのもとで、。！？?!]/u.test(previous);
+      };
+      const endsAtBoundary = (text: string, position: number) => {
+        const after = text.slice(position);
+        return /^(?:です|でした|だ|である|じゃ|では|は|が|を|に|へ|の|も|と|から|まで|より|、|。|$)/u.test(after);
+      };
+
+      let surfacePosition = rawText.indexOf(term.word);
+      while (surfacePosition >= 0) {
+        const end = surfacePosition + term.word.length;
+        if (startsAtBoundary(rawText, surfacePosition) && endsAtBoundary(rawText, end)) return true;
+        surfacePosition = rawText.indexOf(term.word, surfacePosition + 1);
+      }
+
       let position = normalizedKana.indexOf(termKana);
       while (position >= 0) {
-        const before = normalizedKana.slice(0, position);
-        const after = normalizedKana.slice(position + termKana.length);
-        const previous = Array.from(before).at(-1) ?? "";
-        const beginsWord = !previous || !/[\u3040-\u30ff\u3400-\u9fff]/u.test(previous);
-        const endsWord = /^(?:です|でした|だ|である|じゃ|では|は|が|を|に|へ|の|も|と|から|まで|より|。|$)/u.test(after);
-
-        if (beginsWord && endsWord) return true;
+        const end = position + termKana.length;
+        if (startsAtBoundary(normalizedKana, position) && endsAtBoundary(normalizedKana, end)) return true;
         position = normalizedKana.indexOf(termKana, position + 1);
       }
 
