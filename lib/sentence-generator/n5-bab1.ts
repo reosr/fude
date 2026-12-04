@@ -130,6 +130,41 @@ export function normalizeKanaForExercise(value: string, expectedKana: string): s
     .replace(/[\s、。！？?!,.・:;「」『』（）()]/gu, "");
 }
 
+/**
+ * Menyaring marker masa depan yang hanya muncul sebagai bagian dari
+ * pola lebih panjang yang sudah dipelajari, misalnya 「ください」 di dalam
+ * 「ないでください」.
+ */
+export function hasUncoveredGrammarMarkerOccurrence(
+  text: string,
+  marker: string,
+  learnedMarkers: string[],
+): boolean {
+  if (!text || !marker) return false;
+
+  let position = text.indexOf(marker);
+  while (position >= 0) {
+    const end = position + marker.length;
+    const coveredByLearnedPattern = learnedMarkers.some((learned) => {
+      if (learned.length <= marker.length || !learned.includes(marker)) return false;
+
+      let learnedPosition = text.indexOf(learned);
+      while (learnedPosition >= 0) {
+        const learnedEnd = learnedPosition + learned.length;
+        if (position >= learnedPosition && end <= learnedEnd) return true;
+        learnedPosition = text.indexOf(learned, learnedPosition + 1);
+      }
+
+      return false;
+    });
+
+    if (!coveredByLearnedPattern) return true;
+    position = text.indexOf(marker, position + 1);
+  }
+
+  return false;
+}
+
 export interface SentenceExercise {
   id: string;
   grammarIndex: number;
