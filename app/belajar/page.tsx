@@ -929,75 +929,9 @@ const findWordAt = (index: number): string | null => {
             </div>
           )}
 
-          {babData.grammar && babData.grammar.length > 0 && (
-            <div className="space-y-4">
-              <h4 className="font-bold text-lg text-[#EAE6DD]">Pola Tata Bahasa</h4>
-              {babData.grammar.map((g: any, i: number) => (
-                <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-5 shadow-xl">
-                  <JapaneseReading html={formatGrammarNotation(g.pattern)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="font-bold text-xl text-[#EAE6DD] font-mincho leading-[2] pt-3 mb-1 [&_rt]:text-[0.55em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
-                  {g.table?.rows && (<div className="my-3 overflow-x-auto rounded-lg border border-[#44413D] bg-[#262523]"><p className="px-3 pt-3 text-xs font-bold text-[#B8860B]">{g.table.title || "RUMUS / PERUBAHAN"}</p><table className="w-full text-left text-sm"><thead><tr>{g.table.headers?.map((h: string, hi: number) => (<th key={hi} className="border-b border-[#44413D] px-3 py-2 text-xs font-bold text-[#B8860B]">{h}</th>))}</tr></thead><tbody>{g.table.rows.map((row: string[], ri: number) => (<tr key={ri} className="border-b border-[#33312E] last:border-0">{row.map((cell: string, ci: number) => (<td key={ci} className={"px-3 py-2 font-mincho text-base leading-[2] " + (ci === 0 ? "font-bold text-[#D6AD4F]" : "text-[#EAE6DD]")}><span dangerouslySetInnerHTML={{ __html: formatGrammarNotation(cell) }} /></td>))}</tr>))}</tbody></table>{g.table.note && (<p className="px-3 pb-3 pt-1 text-xs leading-5 text-[#A3A099]">{g.table.note}</p>)}</div>)} {g.formula && !g.table?.rows && (
-                    <div className="bg-[#262523] border border-[#44413D] rounded-lg p-3 my-3">
-                      <p className="text-xs font-bold text-[#B8860B] mb-1">RUMUS / PERUBAHAN</p>
-                      <JapaneseReading html={formatGrammarNotation(g.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-2 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
-                    </div>
-                  )}
-                  {g.explanation && <div className="text-sm text-[#A3A099] leading-relaxed mb-4 border-l-2 border-[#33312E] pl-3"><JapaneseReading html={formatGrammarNotation(g.explanation)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm text-[#A3A099] leading-relaxed" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" /></div>}
-                  {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
-                    <div className="my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
-                      {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span>{g.nuance}</p>}
-                      {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span>{g.memo}</p>}
-                      {g.register && <p><span className="font-bold text-[#D6AD4F]">Konteks pemakaian: </span>{g.register}</p>}
-                      {Array.isArray(g.compare) && g.compare.length > 0 && (
-                        <div className="space-y-2">
-                          <p className="font-bold text-[#D6AD4F]">Perbandingan dengan pola mirip</p>
-                          {g.compare.map((item: any, compareIndex: number) => (
-                            <p key={compareIndex}><span className="font-semibold text-[#EAE6DD]">{item.with}: </span>{item.diff}</p>
-                          ))}
-                        </div>
-                      )}
-                      {Array.isArray(g.mistakes) && g.mistakes.length > 0 && (
-                        <div>
-                          <p className="mb-1 font-bold text-[#D6AD4F]">Kesalahan yang perlu dihindari</p>
-                          <ul className="list-disc space-y-1 pl-5">
-                            {g.mistakes.map((mistake: string, mistakeIndex: number) => <li key={mistakeIndex}>{mistake}</li>)}
-                          </ul>
-                        </div>
-                      )}
-                    </div>
-                  )}
-                  <div className="space-y-3 mt-4">
-                    {g.examples && g.examples.map((ex: any, index: number) => (
-                      <div key={index} className="bg-[#121110]/50 rounded-lg p-4 text-sm border border-[#33312E]/50">
-                        <JapaneseReading
-                          html={ex.kanji}
-                          romaji={babData.level === "N3" ? undefined : getRomaji(ex.kanji, babData.bab)}
-                          translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id) }} />}
-                          contentClassName="text-[#EAE6DD] text-lg md:text-2xl font-mincho leading-[2.8] pt-2 tracking-wide mb-1 [&_rt]:text-[0.5em]"
-                          kanaClassName="mt-2 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
-                          romajiClassName="mt-1 text-sm md:text-base italic tracking-wide text-[#B8860B]"
-                          translationClassName="mt-3 border-t border-[#333132]/50 pt-3 text-sm leading-6 text-[#A3A099]"
-                          allowIndexFallback
-                        />
-                      </div>
-                    ))}
-                  </div>
-                  {babData.level === "N5" && babData.bab === 1 && (
-                    <SentencePractice
-                      grammarIndex={i}
-                      grammar={g}
-                      vocabulary={babData.vocab ?? []}
-                      level={babData.level}
-                      bab={babData.chapterNumber ?? babData.bab}
-                    />
-                  )}
-                </div>
-              ))}
-            </div>
-          )}
-
           {(isKanaBab || (Array.isArray(babData.vocab) && babData.vocab.length > 0)) && (
           <div className="space-y-4">
-            <h4 className="font-bold text-lg text-[#EAE6DD]">{isKanaBab ? "Daftar Huruf" : "Kosakata Baru"}</h4>
+            <h4 className="font-bold text-lg text-[#EAE6DD]">{isKanaBab ? "Daftar Huruf" : "Kosakata Bab Ini"}</h4>
             {babData.vocabAttribution && <p className="text-[11px] leading-relaxed text-[#817A73]">{babData.vocabAttribution}</p>}
             
             {isKanaBab ? (
@@ -1074,6 +1008,71 @@ const findWordAt = (index: number): string | null => {
               </div>
             )}
           </div>
+          )}
+
+          {babData.grammar && babData.grammar.length > 0 && (
+            <div className="space-y-4">
+              <h4 className="font-bold text-lg text-[#EAE6DD]">Pola Tata Bahasa</h4>
+              {babData.grammar.map((g: any, i: number) => (
+                <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-5 shadow-xl">
+                  <JapaneseReading html={formatGrammarNotation(g.pattern)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="font-bold text-xl text-[#EAE6DD] font-mincho leading-[2] pt-3 mb-1 [&_rt]:text-[0.55em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
+                  {g.table?.rows && (<div className="my-3 overflow-x-auto rounded-lg border border-[#44413D] bg-[#262523]"><p className="px-3 pt-3 text-xs font-bold text-[#B8860B]">{g.table.title || "RUMUS / PERUBAHAN"}</p><table className="w-full text-left text-sm"><thead><tr>{g.table.headers?.map((h: string, hi: number) => (<th key={hi} className="border-b border-[#44413D] px-3 py-2 text-xs font-bold text-[#B8860B]">{h}</th>))}</tr></thead><tbody>{g.table.rows.map((row: string[], ri: number) => (<tr key={ri} className="border-b border-[#33312E] last:border-0">{row.map((cell: string, ci: number) => (<td key={ci} className={"px-3 py-2 font-mincho text-base leading-[2] " + (ci === 0 ? "font-bold text-[#D6AD4F]" : "text-[#EAE6DD]")}><span dangerouslySetInnerHTML={{ __html: formatGrammarNotation(cell) }} /></td>))}</tr>))}</tbody></table>{g.table.note && (<p className="px-3 pb-3 pt-1 text-xs leading-5 text-[#A3A099]">{g.table.note}</p>)}</div>)} {g.formula && !g.table?.rows && (
+                    <div className="bg-[#262523] border border-[#44413D] rounded-lg p-3 my-3">
+                      <p className="text-xs font-bold text-[#B8860B] mb-1">RUMUS / PERUBAHAN</p>
+                      <JapaneseReading html={formatGrammarNotation(g.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-2 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
+                    </div>
+                  )}
+                  {g.explanation && <div className="text-sm text-[#A3A099] leading-relaxed mb-4 border-l-2 border-[#33312E] pl-3"><JapaneseReading html={formatGrammarNotation(g.explanation)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm text-[#A3A099] leading-relaxed" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" /></div>}
+                  {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
+                    <div className="my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
+                      {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span>{g.nuance}</p>}
+                      {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span>{g.memo}</p>}
+                      {g.register && <p><span className="font-bold text-[#D6AD4F]">Konteks pemakaian: </span>{g.register}</p>}
+                      {Array.isArray(g.compare) && g.compare.length > 0 && (
+                        <div className="space-y-2">
+                          <p className="font-bold text-[#D6AD4F]">Perbandingan dengan pola mirip</p>
+                          {g.compare.map((item: any, compareIndex: number) => (
+                            <p key={compareIndex}><span className="font-semibold text-[#EAE6DD]">{item.with}: </span>{item.diff}</p>
+                          ))}
+                        </div>
+                      )}
+                      {Array.isArray(g.mistakes) && g.mistakes.length > 0 && (
+                        <div>
+                          <p className="mb-1 font-bold text-[#D6AD4F]">Kesalahan yang perlu dihindari</p>
+                          <ul className="list-disc space-y-1 pl-5">
+                            {g.mistakes.map((mistake: string, mistakeIndex: number) => <li key={mistakeIndex}>{mistake}</li>)}
+                          </ul>
+                        </div>
+                      )}
+                    </div>
+                  )}
+                  <div className="space-y-3 mt-4">
+                    {g.examples && g.examples.map((ex: any, index: number) => (
+                      <div key={index} className="bg-[#121110]/50 rounded-lg p-4 text-sm border border-[#33312E]/50">
+                        <JapaneseReading
+                          html={ex.kanji}
+                          romaji={babData.level === "N3" ? undefined : getRomaji(ex.kanji, babData.bab)}
+                          translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id) }} />}
+                          contentClassName="text-[#EAE6DD] text-lg md:text-2xl font-mincho leading-[2.8] pt-2 tracking-wide mb-1 [&_rt]:text-[0.5em]"
+                          kanaClassName="mt-2 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
+                          romajiClassName="mt-1 text-sm md:text-base italic tracking-wide text-[#B8860B]"
+                          translationClassName="mt-3 border-t border-[#333132]/50 pt-3 text-sm leading-6 text-[#A3A099]"
+                          allowIndexFallback
+                        />
+                      </div>
+                    ))}
+                  </div>
+                  <SentencePractice
+                    key={`${babData.level}-${babData.chapterNumber ?? babData.bab}-${i}`}
+                    grammarIndex={i}
+                    grammar={g}
+                    vocabulary={babData.vocab ?? []}
+                    level={babData.level}
+                    bab={babData.chapterNumber ?? babData.bab}
+                  />
+                </div>
+              ))}
+            </div>
           )}
 
           <div className="pt-8 border-t border-[#33312E] mt-8">
