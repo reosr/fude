@@ -163,7 +163,12 @@ function findLikelyVocabularyTypo(
 ): VocabularyCorrection | undefined {
   const input = Array.from(normalizeAnswer(submittedKana));
   let best:
-    | { term: (typeof targetTerms)[number]; fragment: string; distance: number }
+    | {
+      term: (typeof targetTerms)[number];
+      fragment: string;
+      distance: number;
+      lengthDifference: number;
+    }
     | undefined;
 
   for (const term of targetTerms) {
@@ -185,12 +190,17 @@ function findLikelyVocabularyTypo(
         const distance = levenshteinDistance(fragment, target.join(""));
         const threshold = target.length >= 8 ? 2 : 1;
 
+        const lengthDifference = Math.abs(length - target.length);
         if (
           distance > 0 &&
           distance <= threshold &&
-          (!best || distance < best.distance || (distance === best.distance && target.length > Array.from(best.term.kana).length))
+          (
+            !best ||
+            distance < best.distance ||
+            (distance === best.distance && lengthDifference < best.lengthDifference)
+          )
         ) {
-          best = { term, fragment, distance };
+          best = { term, fragment, distance, lengthDifference };
         }
       }
     }
