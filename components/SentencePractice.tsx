@@ -8,6 +8,7 @@ import {
   buildN5Bab1ExercisePool,
   getN5Bab1VocabularyGroups,
   getN5Bab1VocabularyTermsForExercise,
+  getSentenceGeneratorLexicon,
   type SentenceGeneratorVocabEntry,
   type SentenceExercise,
 } from "@/lib/sentence-generator/n5-bab1";
@@ -24,10 +25,18 @@ interface SentencePracticeProps {
 }
 
 interface VocabularyCorrection {
+  kind: "typo" | "meaning-mismatch";
   typedFragment: string;
   word: string;
   kana: string;
   meaning: string;
+  usedTerm?: {
+    word: string;
+    kana: string;
+    meaning: string;
+    level: string;
+    bab: number;
+  };
   explanation: string;
 }
 
@@ -213,6 +222,7 @@ function findLikelyVocabularyTypo(
     : "Kata ini muncul dalam jawaban target untuk arti yang diminta. Cocokkan kembali tulisan dan bacaannya agar kosakata yang dipakai sesuai.";
 
   return {
+    kind: "typo",
     typedFragment: best.fragment,
     word: best.term.word,
     kana: best.term.kana,
@@ -221,10 +231,96 @@ function findLikelyVocabularyTypo(
   };
 }
 
+interface KnownVocabularyEntry {
+  word: string;
+  kana: string;
+  meaning: string;
+  level: string;
+  bab: number;
+}
+
+function findKnownWrongVocabulary(
+  value: string,
+  exercise: SentenceExercise,
+  targetTerms: ReturnType<typeof getN5Bab1VocabularyTermsForExercise>,
+  lexicon: KnownVocabularyEntry[],
+): VocabularyCorrection | undefined {
+  const rawText = value.normalize("NFKC");
+  const rawKana = toHiragana(toKana(value));
+  const normalizedKana = normalizeAnswer(rawKana);
+  const tokens = rawKana
+    .split(/[\s、。！？?!,.・:;「」『』（）()]+/u)
+    .map(normalizeAnswer)
+    .filter(Boolean);
+
+  const targetWords = new Set(targetTerms.map((term) => term.word));
+  const expectedRole = targetTerms.find((term) =>
+    term.grammarRoles.includes("identity-predicate") ||
+    term.grammarRoles.includes("affiliation-role"),
+  );
+
+  if (!expectedRole) return undefined;
+
+  const candidates = lexicon
+    .filter((term) => term.word.length > 1 && !targetWords.has(term.word))
+    .filter((term) => {
+      const termKana = normalizeAnswer(toHiragana(term.kana));
+      if (!termKana) return false;
+
+      if (rawText.includes(term.word)) return true;
+      if (tokens.includes(termKana)) return true;
+
+      // Dukungan jawaban kana/kanji tanpa spasi: cocokkan hanya pada batas kata
+      // yang masuk akal, misalnya 学校です atau 学校に, bukan substring acak.
+      let position = normalizedKana.indexOf(termKana);
+      while (position >= 0) {
+        const before = normalizedKana.slice(0, position);
+        const after = normalizedKana.slice(position + termKana.length);
+        const previous = Array.from(before).at(-1) ?? "";
+        const beginsWord = !previous || !/[\u3040-\u30ff\u3400-\u9fff]/u.test(previous);
+        const endsWord = /^(?:です|でした|だ|である|じゃ|では|は|が|を|に|へ|の|も|と|から|まで|より|。|$)/u.test(after);
+
+        if (beginsWord && endsWord) return true;
+        position = normalizedKana.indexOf(termKana, position + 1);
+      }
+
+      return false;
+    })
+    .sort((a, b) => b.word.length - a.word.length);
+
+  const usedTerm = candidates[0];
+  if (!usedTerm) return undefined;
+
+  const typedAsKana = tokens.find((token) =>
+    token === normalizeAnswer(toHiragana(usedTerm.kana)),
+  ) ?? usedTerm.kana;
+
+  return {
+    kind: "meaning-mismatch",
+    typedFragment: typedAsKana,
+    word: expectedRole.word,
+    kana: expectedRole.kana,
+    meaning: expectedRole.meaning,
+    usedTerm: {
+      word: usedTerm.word,
+      kana: usedTerm.kana,
+      meaning: usedTerm.meaning,
+      level: usedTerm.level,
+      bab: usedTerm.bab,
+    },
+    explanation:
+      usedTerm.word + "（" + usedTerm.kana + "） berarti \"" + usedTerm.meaning +
+      "\", sedangkan soal meminta \"" + expectedRole.meaning + "\". Jadi, kata yang kamu pilih merupakan kosakata Jepang yang benar, tetapi maknanya tidak sesuai dengan informasi yang harus disampaikan. Gunakan " +
+      expectedRole.word + "（" + expectedRole.kana + "） untuk menyatakan \"" +
+      expectedRole.meaning + "\".",
+  };
+}
+
 function diagnoseAnswer(
   value: string,
   exercise: SentenceExercise,
   targetTerms: ReturnType<typeof getN5Bab1VocabularyTermsForExercise>,
+  lexicon: KnownVocabularyEntry[],
 ): Diagnosis[] {
   const diagnoses: Diagnosis[] = [];
   const submitted = normalizeAnswer(value);
@@ -235,8 +331,19 @@ function diagnoseAnswer(
     ? normalizeAnswer(exercise.answerKana)
     : normalizeAnswer(exercise.answer);
 
-  const vocabularyCorrection = findLikelyVocabularyTypo(submittedKana, targetTerms);
-  if (vocabularyCorrection) {
+  const meaningMismatch = findKnownWrongVocabulary(value, exercise, targetTerms, lexicon);
+  const vocabularyCorrection = meaningMismatch
+    ? undefined
+    : findLikelyVocabularyTypo(submittedKana, targetTerms);
+
+  if (meaningMismatch) {
+    diagnoses.push({
+      title: "Kata yang digunakan tidak sesuai dengan arti soal",
+      detail:
+        "Kata yang kamu tulis adalah kosakata Jepang yang benar, tetapi artinya berbeda dari kata yang diminta. Perhatikan perbandingan kosakata berikut.",
+      vocabularyCorrection: meaningMismatch,
+    });
+  } else if (vocabularyCorrection) {
     diagnoses.push({
       title: "Kemungkinan salah ketik pada kosakata",
       detail:
@@ -423,6 +530,7 @@ export default function SentencePractice({
         submittedAnswer,
         currentExercise,
         getN5Bab1VocabularyTermsForExercise(currentExercise),
+        getSentenceGeneratorLexicon(),
       ),
     });
     setAnswer("");
@@ -545,22 +653,45 @@ export default function SentencePractice({
                     {diagnosis.detail}
                   </p>
                   {diagnosis.vocabularyCorrection && (
-                    <div className="mt-3 rounded-md border border-[#B8860B]/20 bg-[#121110]/70 p-3">
-                      <p className="mb-2 text-[10px] font-semibold uppercase tracking-wide text-[#D6AD4F]">
-                        Kosakata yang seharusnya
-                      </p>
-                      <JapaneseReading
-                        kana={diagnosis.vocabularyCorrection.kana}
-                        translation={<span>{diagnosis.vocabularyCorrection.meaning}</span>}
-                        contentClassName="text-[#EAE6DD] text-lg md:text-xl font-mincho leading-[2.3] tracking-wide"
-                        kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
-                        romajiClassName="mt-1 text-xs italic text-[#B8860B]"
-                        translationClassName="mt-1 text-xs text-[#A3A099]"
-                        allowIndexFallback
-                      >
-                        {diagnosis.vocabularyCorrection.word}
-                      </JapaneseReading>
-                      <p className="mt-2 text-xs leading-5 text-[#C7C1B7]">
+                    <div className="mt-3 space-y-3 rounded-md border border-[#B8860B]/20 bg-[#121110]/70 p-3">
+                      {diagnosis.vocabularyCorrection.usedTerm && (
+                        <div>
+                          <p className="mb-2 text-[10px] font-semibold uppercase tracking-wide text-amber-300">
+                            Kata yang kamu gunakan
+                          </p>
+                          <JapaneseReading
+                            kana={diagnosis.vocabularyCorrection.usedTerm.kana}
+                            translation={<span>{diagnosis.vocabularyCorrection.usedTerm.meaning}</span>}
+                            contentClassName="text-[#EAE6DD] text-lg md:text-xl font-mincho leading-[2.3] tracking-wide"
+                            kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
+                            romajiClassName="mt-1 text-xs italic text-[#B8860B]"
+                            translationClassName="mt-1 text-xs text-[#A3A099]"
+                            allowIndexFallback
+                          >
+                            {diagnosis.vocabularyCorrection.usedTerm.word}
+                          </JapaneseReading>
+                          <p className="mt-1 text-[10px] text-[#817A73]">
+                            Ditemukan di kosakata {diagnosis.vocabularyCorrection.usedTerm.level} Bab {diagnosis.vocabularyCorrection.usedTerm.bab}.
+                          </p>
+                        </div>
+                      )}
+                      <div>
+                        <p className="mb-2 text-[10px] font-semibold uppercase tracking-wide text-[#D6AD4F]">
+                          {diagnosis.vocabularyCorrection.usedTerm ? "Kata yang sesuai dengan soal" : "Kosakata yang seharusnya"}
+                        </p>
+                        <JapaneseReading
+                          kana={diagnosis.vocabularyCorrection.kana}
+                          translation={<span>{diagnosis.vocabularyCorrection.meaning}</span>}
+                          contentClassName="text-[#EAE6DD] text-lg md:text-xl font-mincho leading-[2.3] tracking-wide"
+                          kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
+                          romajiClassName="mt-1 text-xs italic text-[#B8860B]"
+                          translationClassName="mt-1 text-xs text-[#A3A099]"
+                          allowIndexFallback
+                        >
+                          {diagnosis.vocabularyCorrection.word}
+                        </JapaneseReading>
+                      </div>
+                      <p className="text-xs leading-5 text-[#C7C1B7]">
                         {diagnosis.vocabularyCorrection.explanation}
                       </p>
                     </div>
