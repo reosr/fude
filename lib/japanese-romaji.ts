@@ -1134,6 +1134,20 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // ～やすい／～やすくない is one derived adjective after 分かりやる:
+    // 分かりやすくない → wakariyasukunai, not "wakariya sukunai".
+    if (
+      adjacent &&
+      previous &&
+      ["すい", "すくない", "すかった", "すくなかった"].includes(token.surface) &&
+      /(?:分かりや|わかりや)$/u.test(previous.surface) &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
     // Awalan sopan お／ご melekat pada kata berikutnya: お名前 → onamae.
     if (
       adjacent &&
