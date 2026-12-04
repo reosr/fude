@@ -123,6 +123,12 @@ function shuffle<T>(items: T[]): T[] {
 function normalizeAnswer(value: string): string {
   return value
     .normalize("NFKC")
+    // Hiragana dan katakana adalah variasi penulisan dari bunyi yang sama.
+    // Ubah katakana standar menjadi hiragana untuk perbandingan, tanpa
+    // mengubah kanji atau menganggap bacaan kanji yang berbeda sebagai sama.
+    .replace(/[\u30A1-\u30F6\u30FD-\u30FE]/gu, (character) =>
+      String.fromCharCode(character.charCodeAt(0) - 0x60),
+    )
     .toLocaleLowerCase("ja-JP")
     .replace(/[\s、。！？?!,.・:;「」『』（）()]/gu, "");
 }
