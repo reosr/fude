@@ -914,21 +914,6 @@ const findWordAt = (index: number): string | null => {
             <p className="text-xs font-bold text-[#C93438] mt-2 bg-[#C93438]/10 inline-block px-2 py-1 rounded-md border border-[#C93438]/20">{isKanaBab ? "Materi Dasar" : `Level ${babData.level}`}</p>
           </div>
 
-          {babData.tips && (
-            <div className="bg-[#B8860B]/10 border border-[#B8860B]/30 rounded-xl p-4 shadow-sm mt-4">
-              <div className="flex items-center gap-2 mb-2"><span className="text-lg">💡</span><span className="text-sm font-bold text-[#B8860B]">Tips dan Nuansa Penting</span></div>
-              <JapaneseReading
-                html={addRubyFromParentheticalReadings(formatGrammarNotation(babData.tips))}
-                showKana={false}
-                showRomaji={false}
-                allowIndexFallback
-                contentClassName="text-sm leading-relaxed text-[#EAE6DD] whitespace-pre-wrap [&_rt]:text-[0.55em] [&_rt]:text-[#D6AD4F]"
-                kanaClassName="mt-3 font-mincho text-base leading-relaxed text-[#D6AD4F]"
-                romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]"
-              />
-            </div>
-          )}
-
           {(isKanaBab || (Array.isArray(babData.vocab) && babData.vocab.length > 0)) && (
           <div className="space-y-4">
             <h4 className="font-bold text-lg text-[#EAE6DD]">{isKanaBab ? "Daftar Huruf" : "Kosakata Bab Ini"}</h4>
@@ -1008,6 +993,21 @@ const findWordAt = (index: number): string | null => {
               </div>
             )}
           </div>
+          )}
+
+          {babData.tips && (
+            <div className="bg-[#B8860B]/10 border border-[#B8860B]/30 rounded-xl p-4 shadow-sm mt-4">
+              <div className="flex items-center gap-2 mb-2"><span className="text-lg">💡</span><span className="text-sm font-bold text-[#B8860B]">Tips dan Nuansa Penting</span></div>
+              <JapaneseReading
+                html={addRubyFromParentheticalReadings(formatGrammarNotation(babData.tips))}
+                showKana={false}
+                showRomaji={false}
+                allowIndexFallback
+                contentClassName="text-sm leading-relaxed text-[#EAE6DD] whitespace-pre-wrap [&_rt]:text-[0.55em] [&_rt]:text-[#D6AD4F]"
+                kanaClassName="mt-3 font-mincho text-base leading-relaxed text-[#D6AD4F]"
+                romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]"
+              />
+            </div>
           )}
 
           {babData.grammar && babData.grammar.length > 0 && (
