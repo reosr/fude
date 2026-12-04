@@ -18,6 +18,8 @@ Audit membaca seluruh materi N5 Bab 1–25, N4 Bab 26–50, dan N3 Bab 1–4. Pe
 - referensi kategori, peran, dan relasi pada katalog generator;
 - generator N5 Bab 1 secara langsung, termasuk variasi tanpa 私 pada pernyataan/negatif, pertanyaan tanpa subjek 私, serta larangan menghilangkan subjek orang ketiga;
 - generator contoh untuk seluruh 358 pola grammar, memastikan setiap pola memiliki pool latihan, ID unik, prompt, jawaban Jepang, dan bacaan kana;
+- klasifikasi otomatis setiap soal sebagai **Pernyataan** atau **Pertanyaan** berdasarkan bentuk kalimat Jepang; label **Konjugasi** dipakai untuk soal perubahan bentuk;
+- pemeriksaan dua arah yang menolak jawaban pertanyaan pada soal pernyataan dan jawaban pernyataan pada soal pertanyaan, dengan diagnosis yang menjelaskan perbedaan fungsi kalimat;
 - pemecahan dialog menjadi giliran pendek dan latihan konjugasi untuk contoh perubahan bentuk;
 - kecocokan seluruh 860 pasangan kosakata–bacaan dengan daftar kosakata bab serta ketepatan bab pengenalan pertama, agar kamus kumulatif mengikuti urutan N5 → N4 → N3;
 - kandidat benturan ketika marker grammar masa depan muncul sebagai substring di contoh bab sebelumnya.
