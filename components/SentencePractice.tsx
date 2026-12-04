@@ -12,6 +12,7 @@ import {
   getN5Bab1VocabularyRoles,
   type SentenceGeneratorVocabEntry,
   type SentenceExercise,
+  inferSentenceType,
 } from "@/lib/sentence-generator/n5-bab1";
 import { buildChapterExampleExercisePool } from "@/lib/sentence-generator/chapter-examples";
 
@@ -145,7 +146,39 @@ function normalizeKanaSubmission(value: string, exercise: SentenceExercise): str
 }
 
 
+function getSentenceTypeDiagnosis(
+  value: string,
+  exercise: SentenceExercise,
+): Diagnosis | undefined {
+  if (exercise.sentenceType === "transformation") return undefined;
+
+  const convertedKana = normalizeKanaSubmission(value, exercise);
+  const submittedType =
+    inferSentenceType(value) === "question" ||
+    inferSentenceType(convertedKana) === "question"
+      ? "question"
+      : "statement";
+
+  if (submittedType === exercise.sentenceType) return undefined;
+
+  if (exercise.sentenceType === "question") {
+    return {
+      title: "Soal meminta pertanyaan, tetapi jawabanmu berupa pernyataan",
+      detail:
+        "Jenis kalimat pada soal adalah PERTANYAAN, sedangkan jawabanmu terbaca sebagai PERNYATAAN. Tambahkan penanda tanya yang sesuai, biasanya 「か」 di akhir kalimat (misalnya 「です」 menjadi 「ですか」). Tanda tanya 「？」 juga menandai pertanyaan jika pola kalimatnya memang menggunakannya.",
+    };
+  }
+
+  return {
+    title: "Soal meminta pernyataan, tetapi jawabanmu berupa pertanyaan",
+    detail:
+      "Jenis kalimat pada soal adalah PERNYATAAN, sedangkan jawabanmu terbaca sebagai PERTANYAAN. Akhiran 「か」 atau tanda tanya mengubah fungsi kalimat menjadi pertanyaan. Hapus penanda tanya tersebut dan gunakan akhiran pernyataan yang diminta, misalnya 「です」, bukan 「ですか」.",
+  };
+}
+
 function checkAnswer(value: string, exercise: SentenceExercise): boolean {
+  if (getSentenceTypeDiagnosis(value, exercise)) return false;
+
   const submitted = normalizeAnswer(value);
   const convertedKana = normalizeKanaSubmission(value, exercise);
 
@@ -526,6 +559,9 @@ function diagnoseAnswer(
   currentBab: number,
 ): Diagnosis[] {
   const diagnoses: Diagnosis[] = [];
+  const sentenceTypeDiagnosis = getSentenceTypeDiagnosis(value, exercise);
+  if (sentenceTypeDiagnosis) return [sentenceTypeDiagnosis];
+
   const submitted = normalizeAnswer(value);
   const submittedKana = normalizeKanaSubmission(value, exercise);
   const isKanaOrRomaji = !/[\u3400-\u9fff]/u.test(value);
@@ -943,6 +979,9 @@ function diagnoseChapterAnswer(
   currentBab: number,
 ): Diagnosis[] {
   const diagnoses: Diagnosis[] = [];
+  const sentenceTypeDiagnosis = getSentenceTypeDiagnosis(value, exercise);
+  if (sentenceTypeDiagnosis) return [sentenceTypeDiagnosis];
+
   const futurePattern = findFutureGrammarPattern(
     value,
     patterns,
@@ -958,21 +997,6 @@ function diagnoseChapterAnswer(
         futurePattern.meaning + " dan baru dipelajari di " +
         futurePattern.level + " Bab " + futurePattern.bab + ".",
       patternLearningHint: futurePattern,
-    });
-  }
-
-  const expectedKana = normalizeAnswer(exercise.answerKana);
-  const submittedKana = normalizeKanaSubmission(value, exercise);
-  const addedQuestionEnding =
-    Boolean(expectedKana) &&
-    !expectedKana.endsWith("か") &&
-    submittedKana === expectedKana + "か";
-
-  if (addedQuestionEnding) {
-    diagnoses.push({
-      title: "Kalimat pernyataan berubah menjadi pertanyaan",
-      detail:
-        "Jawabanmu menambahkan 「か」 di akhir, sehingga kalimat yang seharusnya menyatakan informasi berubah menjadi pertanyaan. Untuk soal ini, gunakan kalimat pernyataan tanpa 「か」. 「です」 dan 「ですか」 sama-sama bentuk sopan (丁寧体); yang berubah adalah fungsi kalimatnya.",
     });
   }
 
@@ -1136,9 +1160,20 @@ export default function SentencePractice({
         </div>
       </div>
 
-      <p className="mb-2 text-xs text-[#A3A099]">
-        Terjemahkan kalimat berikut ke bahasa Jepang:
-      </p>
+      <div className="mb-2 flex items-center gap-2">
+        <span className="rounded-full border border-[#B8860B]/25 bg-[#B8860B]/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-[#D6AD4F]">
+          {currentExercise.sentenceType === "question"
+            ? "Pertanyaan"
+            : currentExercise.sentenceType === "transformation"
+              ? "Konjugasi"
+              : "Pernyataan"}
+        </span>
+        <p className="text-xs text-[#A3A099]">
+          {currentExercise.sentenceType === "transformation"
+            ? "Ubah bentuk kata sesuai instruksi:"
+            : "Terjemahkan kalimat berikut ke bahasa Jepang:"}
+        </p>
+      </div>
       <p className="mb-4 text-base font-semibold leading-relaxed text-[#EAE6DD]">
         {currentExercise.prompt}
       </p>
