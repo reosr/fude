@@ -36,6 +36,13 @@ const ROMAJI_PARTICLES = new Set([
   "から", "まで", "より", "しか", "だけ", "など", "って", "ので", "とか",
 ]);
 
+// Nomina/frasa yang sering mengikuti verba tetapi bukan okurigana.
+// Jangan tempelkan こと／たび／べき ke kata kerja sebelumnya.
+const ROMAJI_NON_OKURIGANA_TOKENS = new Set([
+  "こと", "もの", "ため", "とき", "ところ", "よう", "はず", "わけ",
+  "たび", "べき",
+]);
+
 const ROMAJI_OKURIGANA_K_VERB_ROOTS = new Set([
   "書", "働", "行", "聞", "動", "開", "分",
 ]);
@@ -265,6 +272,13 @@ function groupRubySpansByLexicalWord(
   const grouped: ProcessedRomajiRubySpan[] = [];
 
   for (const range of ranges) {
+    const rangeSurface = source.surface.slice(range.start, range.end);
+    // Jangan satukan partikel dengan kata/frasa sesudahnya menjadi satu ruby
+    // atomik. Contoh: を通して harus tetap "o tooshite", bukan "wotooshite".
+    if (/^(?:を|に|で|と|へ|も|は|が)(?:通して|通じて|よって|には|なければ)/u.test(rangeSurface)) {
+      continue;
+    }
+
     const overlaps = originalSpans
       .map((span, index) => ({ span, index }))
       .filter(
@@ -351,6 +365,102 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
 
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
+
+      // はし／はしれ di awal klausa adalah kata leksikal (hashi/hashire),
+      // bukan partikel topik wa + kata berikutnya.
+      const previousToken = tokens[tokens.length - 1];
+      if (
+        surface === "は" &&
+        (!previousToken || previousToken.punctuation) &&
+        raw[index + 1] &&
+        /^[ぁ-ゖァ-ヺー]+$/u.test(raw[index + 1].segment) &&
+        tokenEnd === start + raw[index + 1].index
+      ) {
+        const next = raw[index + 1];
+        pushToken("は" + next.segment, tokenStart, start + next.index + next.segment.length);
+        index += 1;
+        continue;
+      }
+
+      // もらう／もらいます／もらいました: も adalah awal verba,
+      // bukan partikel "juga".
+      if (surface === "も" && raw[index + 1]?.segment === "ら") {
+        const next = raw[index + 1];
+        const after = raw[index + 2];
+        const afterAfter = raw[index + 3];
+        if (after?.segment === "いま") {
+          pushToken("もらいま", tokenStart, start + after.index + after.segment.length);
+          index += 2;
+          continue;
+        }
+        if (after?.segment === "い" && afterAfter?.segment === "ます") {
+          pushToken("もらい", tokenStart, start + after.index + after.segment.length);
+          index += 2;
+          continue;
+        }
+        if (after?.segment === "う") {
+          pushToken("もらう", tokenStart, start + after.index + after.segment.length);
+          index += 2;
+          continue;
+        }
+        if (after?.segment === "い") {
+          pushToken("もらい", tokenStart, start + after.index + after.segment.length);
+          index += 2;
+          continue;
+        }
+        pushToken("もら", tokenStart, start + next.index + next.segment.length);
+        index += 1;
+        continue;
+      }
+
+      // Pecah pola/frasa yang memiliki batas kata jelas, meski Segmenter
+      // mengembalikannya sebagai satu token.
+      if (surface === "からには") {
+        pushToken("から", tokenStart, tokenStart + 2);
+        pushToken("に", tokenStart + 2, tokenStart + 3);
+        pushToken("は", tokenStart + 3, tokenEnd);
+        continue;
+      }
+      if (surface === "ですから") {
+        pushToken("です", tokenStart, tokenStart + 2);
+        pushToken("から", tokenStart + 2, tokenEnd);
+        continue;
+      }
+      if (surface === "すか") {
+        pushToken("す", tokenStart, tokenStart + 1);
+        pushToken("か", tokenStart + 1, tokenEnd);
+        continue;
+      }
+
+      // Counter か月 harus menjadi satu unit: 三か月 → sankagetsu.
+      if (
+        surface === "か" &&
+        (raw[index + 1]?.segment === "げつ" ||
+          (raw[index + 1]?.segment === "げ" && raw[index + 2]?.segment === "つ"))
+      ) {
+        const last = raw[index + (raw[index + 1]?.segment === "げつ" ? 1 : 2)];
+        pushToken("かげつ", tokenStart, start + last.index + last.segment.length);
+        index += raw[index + 1]?.segment === "げつ" ? 1 : 2;
+        continue;
+      }
+
+      // ください kadang terpisah oleh batas ruby menjadi くだ + さい.
+      if (surface === "くだ" && raw[index + 1]?.segment === "さい") {
+        const next = raw[index + 1];
+        pushToken("ください", tokenStart, start + next.index + next.segment.length);
+        index += 1;
+        continue;
+      }
+
+      // べきだ adalah frasa tersendiri setelah kata kerja: 持つべきだ
+      // → motsu beki da, bukan motsubekida.
+      if (surface === "べ" && raw[index + 1]?.segment === "きだ") {
+        const next = raw[index + 1];
+        pushToken("べき", tokenStart, tokenStart + 2);
+        pushToken("だ", tokenStart + 2, start + next.index + next.segment.length);
+        index += 1;
+        continue;
+      }
 
       // 静か adalah satu kata sifat-na: jangan pisahkan 静 + か menjadi
       // "shizu ka". Khusus 静かな, pecah かな menjadi か + な agar
@@ -773,6 +883,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       currentIsKana &&
       !ROMAJI_PARTICLES.has(token.surface) &&
       !ROMAJI_HONORIFICS.has(token.surface) &&
+      !ROMAJI_NON_OKURIGANA_TOKENS.has(token.surface) &&
       !(token.surface === "なさい" && /(?:おやすみ|お休み)$/u.test(previous.surface)) &&
       // し setelah satu kanji adalah okurigana (話し); setelah gabungan
       // kanji biasanya bagian dari する (勉強して／勉強しなければ).
@@ -980,6 +1091,19 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // Akhiran sopan ます juga dapat terbelah menjadi す + か pada
+    // pertanyaan ありますか. Satukan す dengan pangkal yang berakhir ま.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "す" &&
+      /ま$/u.test(previous.surface) &&
+      next?.surface === "か"
+    ) {
+      mergeIntoPrevious(previous, token);
+      continue;
+    }
+
     // Intl.Segmenter kadang memecah satu kata yang seluruhnya kana menjadi
     // fragmen satu karakter, misalnya ひ・い・て. Gabungkan fragmen pendek
     // yang bersebelahan, tetapi jangan menarik kata bantu utuh seperti
@@ -1000,6 +1124,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       (!previousIsParticle || isKariWordStart) &&
       !ROMAJI_PARTICLES.has(token.surface) &&
       !ROMAJI_HONORIFICS.has(token.surface) &&
+      !ROMAJI_NON_OKURIGANA_TOKENS.has(token.surface) &&
       !/^(?:じゃ|だ|だっ|だった|だろう|なら)/u.test(token.surface) &&
       !["です", "でした", "ます", "ました", "ません", "ましょう", "でしょう", "ください"].includes(token.surface)
     ) {
@@ -1008,7 +1133,15 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
-    // Partikel は／へ／を ditulis sesuai cara bacanya dalam kalimat.
+    // は hanya dibaca wa ketika berfungsi sebagai partikel setelah
+    // unsur sebelumnya. Di awal klausa, は dapat menjadi bunyi ha dalam
+    // kata seperti はし／はしれ.
+    if (token.surface === "は" && previous && !previous.punctuation) {
+      merged.push({ ...token, surface: "わ", kana: "わ" });
+      continue;
+    }
+
+    // Partikel を／へ ditulis sesuai cara bacanya dalam kalimat.
     merged.push({ ...token });
   }
 
