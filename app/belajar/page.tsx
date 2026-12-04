@@ -50,6 +50,14 @@ const allBabs = [...babsKana, ...babIndex];
 
 // PEMUAT CHUNK MATERI SESUAI NOMOR BAB
 async function loadBabChunk(babNumber: number): Promise<any[]> {
+  if (babNumber >= 51 && babNumber <= 54) {
+    const n3Modules = (await import("../../data/n3-bunpou.json")).default;
+    return n3Modules.map((module: any, index: number) => ({
+      ...module,
+      bab: index + 51,
+    }));
+  }
+
   if (babNumber >= 1 && babNumber <= 10) {
     return (await import("../../data/bab-chunk-1-to-10.json")).default;
   }
@@ -314,10 +322,13 @@ export default function Home() {
 
   let isActive = true;
 
-  import("../../data/grammar-quiz.json")
-    .then((module) => {
+  Promise.all([
+    import("../../data/grammar-quiz.json"),
+    import("../../data/n3-grammar-quiz.json"),
+  ])
+    .then(([baseModule, n3Module]) => {
       if (isActive) {
-        setGrammarQuizData(module.default);
+        setGrammarQuizData([...baseModule.default, ...n3Module.default]);
       }
     })
     .catch((error) => {
@@ -907,7 +918,7 @@ const findWordAt = (index: number): string | null => {
                       <div key={index} className="bg-[#121110]/50 rounded-lg p-4 text-sm border border-[#33312E]/50">
                         <JapaneseReading
                           html={ex.kanji}
-                          romaji={getRomaji(ex.kanji, babData.bab)}
+                          romaji={babData.level === "N3" ? undefined : getRomaji(ex.kanji, babData.bab)}
                           translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id) }} />}
                           contentClassName="text-[#EAE6DD] text-lg md:text-2xl font-mincho leading-[2.8] pt-2 tracking-wide mb-1 [&_rt]:text-[0.5em]"
                           kanaClassName="mt-2 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
@@ -923,6 +934,7 @@ const findWordAt = (index: number): string | null => {
             </div>
           )}
 
+          {(isKanaBab || (Array.isArray(babData.vocab) && babData.vocab.length > 0)) && (
           <div className="space-y-4">
             <h4 className="font-bold text-lg text-[#EAE6DD]">{isKanaBab ? "Daftar Huruf" : "Kosakata Baru"}</h4>
             
@@ -1000,6 +1012,7 @@ const findWordAt = (index: number): string | null => {
               </div>
             )}
           </div>
+          )}
 
           <div className="pt-8 border-t border-[#33312E] mt-8">
             <div className="flex items-center justify-between">
