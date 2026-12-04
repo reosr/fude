@@ -233,10 +233,10 @@ function same(valueA, valueB) {
 
 function isIndonesianQuestion(value) {
   const text = String(value ?? "")
-    .replace(/\\s*\\([^()]*\\)\\s*$/u, "")
+    .replace(/\s*\([^()]*\)\s*$/u, "")
     .trim();
-  return /[?？]\\s*$/u.test(text) ||
-    /^(?:apakah|siapa|apa|di mana|ke mana|kemana|kapan|mengapa|kenapa|bagaimana|berapa|yang mana)\\b/iu.test(text);
+  return /[?？]\s*$/u.test(text) ||
+    /^(?:apakah|siapa|apa|di mana|ke mana|kemana|kapan|mengapa|kenapa|bagaimana|berapa|yang mana)\b/iu.test(text);
 }
 
 function contains(list, value) {
@@ -541,11 +541,11 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
       const location = chapterLabel + " / pola " + (grammarIndex + 1);
       for (const [exampleIndex, example] of (grammar.examples ?? []).entries()) {
         const sourceLocation = location + " / contoh " + (exampleIndex + 1);
-        const rubyOpen = (String(example.kanji ?? "").match(/<ruby\\b/giu) ?? []).length;
-        const rubyClose = (String(example.kanji ?? "").match(/<\\/ruby>/giu) ?? []).length;
-        const rtOpen = (String(example.kanji ?? "").match(/<rt\\b/giu) ?? []).length;
-        const rtClose = (String(example.kanji ?? "").match(/<\\/rt>/giu) ?? []).length;
-        const emptyReading = [...String(example.kanji ?? "").matchAll(/<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>/giu)]
+        const rubyOpen = (String(example.kanji ?? "").match(/<ruby\b/giu) ?? []).length;
+        const rubyClose = (String(example.kanji ?? "").match(/<\/ruby>/giu) ?? []).length;
+        const rtOpen = (String(example.kanji ?? "").match(/<rt\b/giu) ?? []).length;
+        const rtClose = (String(example.kanji ?? "").match(/<\/rt>/giu) ?? []).length;
+        const emptyReading = [...String(example.kanji ?? "").matchAll(/<rt\b[^>]*>([\s\S]*?)<\/rt>/giu)]
           .some((match) => !String(match[1] ?? "").trim());
         assert(
           rubyOpen === rubyClose && rubyOpen === rtOpen && rtOpen === rtClose && !emptyReading,
@@ -555,10 +555,10 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
           { rubyOpen, rubyClose, rtOpen, rtClose, emptyReading },
         );
         const kanjiOutsideRuby = String(example.kanji ?? "")
-          .replace(/<ruby\\b[^>]*>[\\s\\S]*?<\\/ruby>/giu, "")
+          .replace(/<ruby\b[^>]*>[\s\S]*?<\/ruby>/giu, "")
           .replace(/<[^>]*>/gu, "");
         assert(
-          !/[\\u3400-\\u9fff]/u.test(kanjiOutsideRuby),
+          !/[\u3400-\u9fff]/u.test(kanjiOutsideRuby),
           "KANJI_MISSING_FURIGANA",
           sourceLocation,
           "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
@@ -1131,7 +1131,7 @@ async function main() {
   console.log("Giliran dialog: " + metrics.dialogueTurnExercises + " | latihan konjugasi: " + metrics.conjugationExercises);
   console.log("Label kalimat: " + sentenceTypeCounts.statement + " pernyataan | " + sentenceTypeCounts.question + " pertanyaan | " + sentenceTypeCounts.transformation + " konjugasi");
   console.log("Kosakata kumulatif: " + metrics.uniqueCurriculumVocabulary + " pasangan kata-bacaan");
-  console.log("\\nAudit per lima bab:");
+  console.log("\nAudit per lima bab:");
   for (const batch of metrics.fiveChapterBatches ?? []) {
     console.log(
       "- " + batch.from + "–" + batch.to +
