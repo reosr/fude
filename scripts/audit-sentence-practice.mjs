@@ -1831,6 +1831,179 @@ async function main() {
       expected: "raishuu, paatii o shimasu.",
     },
     {
+      id: "N4_CAUSATIVE_YASUMASEMASHITA",
+      surface: "母は娘を休ませました。",
+      ruby: [
+        ["母", "はは"],
+        ["娘", "むすめ"],
+        ["休", "やす"],
+      ],
+      expected: "haha wa musume o yasumasemashita.",
+    },
+    {
+      id: "N4_CAUSATIVE_ASOBASEMASHITA",
+      surface: "母は子どもを外で遊ばせました。",
+      ruby: [
+        ["母", "はは"],
+        ["子", "こ"],
+        ["外", "そと"],
+        ["遊", "あそ"],
+      ],
+      expected: "haha wa kodomo o soto de asobasemashita.",
+    },
+    {
+      id: "N4_CAUSATIVE_TABESASEMASHITA",
+      surface: "母は子どもに野菜を食べさせました。",
+      ruby: [
+        ["母", "はは"],
+        ["子", "こ"],
+        ["野菜", "やさい"],
+        ["食", "た"],
+      ],
+      expected: "haha wa kodomo ni yasai o tabesasemashita.",
+    },
+    {
+      id: "N4_CAUSATIVE_SOUJISASEMASHITA",
+      surface: "父は弟に部屋を掃除させました。",
+      ruby: [
+        ["父", "ちち"],
+        ["弟", "おとうと"],
+        ["部屋", "へや"],
+        ["掃除", "そうじ"],
+      ],
+      expected: "chichi wa otouto ni heya o souji sasemashita.",
+    },
+    {
+      id: "N4_CAUSATIVE_SHUCCHOUSASEMASU",
+      surface: "部長は田中さんを大阪へ出張させます。",
+      ruby: [
+        ["部長", "ぶちょう"],
+        ["田中", "たなか"],
+        ["大阪", "おおさか"],
+        ["出張", "しゅっちょう"],
+      ],
+      expected: "buchou wa tanaka san o oosaka e shucchou sasemasu.",
+    },
+    {
+      id: "N4_CAUSATIVE_KAERASETE_KUDASAI",
+      surface: "先に帰らせてください。",
+      ruby: [["帰", "かえ"]],
+      expected: "saki ni kaerasete kudasai.",
+    },
+    {
+      id: "N4_CAUSATIVE_TE_ITADAKEMASEN",
+      surface: "今日は早く帰らせていただけませんか。",
+      ruby: [
+        ["今日", "きょう"],
+        ["早", "はや"],
+        ["帰", "かえ"],
+      ],
+      expected: "kyou wa hayaku kaerasete itadakemasen ka.",
+    },
+    {
+      id: "N4_CAUSATIVE_TSUTAETE_ITADAKEMASEN",
+      surface: "伝えていただけませんか。",
+      ruby: [["伝", "つた"]],
+      expected: "tsutaete itadakemasen ka.",
+    },
+    {
+      id: "N3_CAUSATIVE_OKORASETESHIMATTA",
+      surface: "一言余計なことを言ったばかりに、友達を怒らせてしまった。",
+      ruby: [
+        ["一言", "ひとこと"],
+        ["余計", "よけい"],
+        ["友達", "ともだち"],
+        ["怒", "おこ"],
+      ],
+      expected: "hitokoto yokei na koto o itta bakari ni, tomodachi o okorasete shimatta.",
+    },
+    {
+      id: "N4_CAUSATIVEPASSIVE_TABESASERAREMASHITA",
+      surface: "毎日野菜を食べさせられました。",
+      ruby: [
+        ["毎日", "まいにち"],
+        ["野菜", "やさい"],
+        ["食", "た"],
+      ],
+      expected: "mainichi yasai o tabesaseraremashita.",
+    },
+    {
+      id: "N4_PASSIVE_NAKARETE",
+      surface: "赤ちゃんに泣かれて、よく眠れませんでした。",
+      ruby: [
+        ["赤ちゃん", "あかちゃん"],
+        ["泣", "な"],
+        ["眠", "ねむ"],
+      ],
+      expected: "akachan ni nakarete, yoku nemuremasen deshita.",
+    },
+    {
+      id: "N4_PASSIVE_EGAKAREMASHITA",
+      surface: "この絵はピカソに描かれました。",
+      ruby: [
+        ["絵", "え"],
+        ["描", "えが"],
+      ],
+      expected: "kono e wa pikaso ni egakaremashita.",
+    },
+    {
+      id: "N4_PASSIVE_HAJIMERAREMASEN",
+      surface: "本人が来ない限り、手続きは始められません。",
+      ruby: [
+        ["本人", "ほんにん"],
+        ["来", "こ"],
+        ["限", "かぎ"],
+        ["手続き", "てつづき"],
+        ["始", "はじ"],
+      ],
+      expected: "honnin ga konai kagiri, tetsuzuki wa hajimeraremasen.",
+    },
+    {
+      id: "N4_TARA_CONJUGATION_NONDARA",
+      surface: "この薬はいつ飲んだらいいですか。",
+      ruby: [
+        ["薬", "くすり"],
+        ["飲", "の"],
+      ],
+      expected: "kono kusuri wa itsu nondara ii desu ka.",
+    },
+    {
+      id: "N4_WAKARIYASUKUNAI",
+      surface: "この説明は分かりやすくないです。",
+      ruby: [
+        ["説明", "せつめい"],
+        ["分", "わ"],
+      ],
+      expected: "kono setsumei wa wakariyasukunai desu.",
+    },
+    {
+      id: "N4_WAKARINIKUKATTA",
+      surface: "この説明は分かりにくかったです。",
+      ruby: [
+        ["説明", "せつめい"],
+        ["分", "わ"],
+      ],
+      expected: "kono setsumei wa wakarinikukatta desu.",
+    },
+    {
+      id: "N3_TEIKU_FUETEIKU",
+      surface: "人口はこれからも増えていくでしょう。",
+      ruby: [
+        ["人口", "じんこう"],
+        ["増", "ふ"],
+      ],
+      expected: "jinkou wa korekara mo fuete iku deshou.",
+    },
+    {
+      id: "N4_KOYOU_VOLITIONAL_KURU",
+      surface: "来週、またここへ来よう。",
+      ruby: [
+        ["来週", "らいしゅう"],
+        ["来", "こ"],
+      ],
+      expected: "raishuu, mata koko e koyou.",
+    },
+    {
       id: "MINNA_WAKARANAI_NEGATIVE",
       surface: "分からない。",
       ruby: [["分", "わ"]],
