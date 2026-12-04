@@ -1535,6 +1535,30 @@ async function main() {
       expected: "hatarakanai.",
     },
     {
+      id: "MINNA_IKANAI_NEGATIVE",
+      surface: "行かない。",
+      ruby: [["行", "い"]],
+      expected: "ikanai.",
+    },
+    {
+      id: "MINNA_KIKANAKUTEMO_NEGATIVE",
+      surface: "聞かなくても。",
+      ruby: [["聞", "き"]],
+      expected: "kikanakute mo.",
+    },
+    {
+      id: "MINNA_ISOGANAKUTEMO_NEGATIVE",
+      surface: "急がなくても。",
+      ruby: [["急", "いそ"]],
+      expected: "isoganakute mo.",
+    },
+    {
+      id: "MINNA_UGOKANAI_NEGATIVE",
+      surface: "動かない。",
+      ruby: [["動", "うご"]],
+      expected: "ugokanai.",
+    },
+    {
       id: "MINNA_WAKARANAKUTE_NEGATIVE_CONNECTIVE",
       surface: "道が分からなくて。",
       ruby: [
