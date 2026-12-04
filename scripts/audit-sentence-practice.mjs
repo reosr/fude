@@ -158,7 +158,12 @@ function hasMarker(raw, kana, marker, sentenceGenerator) {
   if (marker === "かける" && (raw.includes("出かける") || kana.includes("でかける"))) {
     return false;
   }
-  if (marker === "として" && (raw.includes("としてしま") || kana.includes("としてしま"))) {
+  if (marker === "として" && (
+    raw.includes("としてしま") ||
+    kana.includes("としてしま") ||
+    raw.includes("ようとして") ||
+    kana.includes("ようとして")
+  )) {
     return false;
   }
   if (marker === "みたいです" && (raw.includes("住みたいです") || kana.includes("すみたいです"))) {
@@ -1232,6 +1237,12 @@ async function main() {
     "私は先生に褒められました adalah bentuk pasif biasa; subjeknya bukan orang yang dihormati.",
   );
   assert(
+    !hasMarker(normalize("忘れようとしても、忘れられない"), normalize("わすれようとしても、わすれられない"), "として", sentenceGenerator),
+    "YOU_TOSHITEMO_VS_N_TO_SHITE_FALSE_POSITIVE",
+    "N3 Bab 2 → N3 Bab 3",
+    "忘れようとしても memakai pola ようとする, bukan Nとして.",
+  );
+  assert(
     !hasMarker(normalize("友達はわたしに花をくれました"), normalize("ともだちはわたしにはなをくれました"), "れました", sentenceGenerator),
     "KUREMASHITA_VS_SONKEIGO_FALSE_POSITIVE",
     "N5 Bab 24 → N4 Bab 49",
@@ -1310,6 +1321,11 @@ async function main() {
   const n4Bab39 = chapters.find((chapter) => chapter.level === "N4" && chapter.bab === 39);
   const n4Bab46 = chapters.find((chapter) => chapter.level === "N4" && chapter.bab === 46);
   const n4Bab47 = chapters.find((chapter) => chapter.level === "N4" && chapter.bab === 47);
+  const n3Bab1 = chapters.find((chapter) => (chapter.level ?? "N3") === "N3" && Number(chapter.bab ?? chapter.chapterNumber) === 1);
+  const n3Bab1Examples = (n3Bab1?.grammar ?? [])
+    .flatMap((grammar) => grammar.examples ?? [])
+    .map((example) => stripHtml(example.kanji))
+    .join(" ");
   const collectExamples = (chapter) => (chapter?.grammar ?? [])
     .flatMap((grammar) => grammar.examples ?? [])
     .map((example) => stripHtml(example.kanji))
@@ -1330,6 +1346,12 @@ async function main() {
     "Contoh tidak boleh memperkenalkan のために／によって／やすい sebelum materi yang mengajarkannya.",
   );
   assert(
+    !n3Bab1Examples.includes("によると"),
+    "N3_B01_USES_N3_B02_NIYORUTO",
+    "N3 Bab 1",
+    "Contoh Bab 1 tidak boleh memakai によると yang baru diajarkan pada N3 Bab 2.",
+  );
+  assert(
     !collectExamples(n4Bab46).includes("からといって") &&
       !collectExamples(n4Bab47).includes("ニュースによると"),
     "N4_B46_B47_USES_FUTURE_N3_GRAMMAR",
@@ -1342,6 +1364,9 @@ async function main() {
   const n3Bab4Interval = markerRegistry.get("n3-b4-344");
   const n4Bab49SonkeigoRequest = markerRegistry.get("n4-b49-252");
   const n4Bab49HonorificPassive = markerRegistry.get("n4-b49-249");
+  const n5Bab24Giving = markerRegistry.get("n5-b24-131");
+  const n4Bab47Rashii = markerRegistry.get("n4-b47-243");
+  const n3Bab2VolitionalTry = markerRegistry.get("n3-b2-287");
   const n4Bab33Reading = markerRegistry.get("n4-b33-177");
   const n5Bab15Ongoing = markerRegistry.get("n5-b15-89");
 
@@ -1458,6 +1483,14 @@ async function main() {
     "N4_B38_KNOW_THAT_MARKER_TOO_BROAD",
     "N4 Bab 38",
     "Pola Bab 38 harus mencocokkan klausa nominalisasi のを, bukan pertanyaan sederhana 知っていますか yang sudah muncul di Bab 15.",
+  );
+  assert(
+    n5Bab24Giving?.markers?.includes("くれました") &&
+      n4Bab47Rashii?.markers?.includes("らしい") &&
+      n3Bab2VolitionalTry?.markers?.includes("ようとして"),
+    "LEARNED_VARIANT_MARKERS_MISSING",
+    "N5 Bab 24 / N4 Bab 47 / N3 Bab 2",
+    "Varian くれました, atribut らしい, dan ようとして harus tercatat di bab saat pertama dipelajari.",
   );
   assert(
     n4Bab49HonorificPassive?.markers?.includes("られます") &&
