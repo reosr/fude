@@ -864,9 +864,9 @@ async function main() {
     "Pemeriksa harus menolak jawaban dengan jenis kalimat yang berbeda dari label soal.",
   );
   assert(
-    generator.inferSentenceType("学校ですか。") === "question" &&
-      generator.inferSentenceType("学校です。") === "statement" &&
-      generator.inferSentenceType("どこへ行きます？") === "question",
+    sentenceGenerator.inferSentenceType("学校ですか。") === "question" &&
+      sentenceGenerator.inferSentenceType("学校です。") === "statement" &&
+      sentenceGenerator.inferSentenceType("どこへ行きます？") === "question",
     "SENTENCE_TYPE_CLASSIFIER_REGRESSION",
     FILES.generator,
     "Klasifikasi pertanyaan/pernyataan gagal pada contoh uji dasar.",
