@@ -923,6 +923,44 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // Segmenter dapat memisahkan akhiran なさい／ない／なく menjadi
+    // な + fragmen berikutnya. Dalam bentuk verba seperti 借りなさい dan
+    // 借りない, な adalah bagian dari konjugasi, bukan partikel tersendiri.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "な" &&
+      ["い", "く", "さい"].includes(next?.surface ?? "") &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
+    // Intl.Segmenter kadang memecah satu kata yang seluruhnya kana menjadi
+    // potongan kecil, misalnya ひ・い・て. Rangkai fragmen kana bersebelahan
+    // selama fragmen saat ini bukan partikel atau honorifik.
+    // Awalan か + り juga dirangkai sebagai awal kata (かり...), bukan
+    // dianggap partikel tanya か ketika keduanya tidak dipisahkan spasi.
+    const isKariWordStart =
+      previous?.surface === "か" && token.surface === "り";
+    if (
+      adjacent &&
+      previous &&
+      currentIsKana &&
+      /^[ぁ-ゖァ-ヺー]+$/u.test(previous.surface) &&
+      (!previousIsParticle || isKariWordStart) &&
+      !ROMAJI_PARTICLES.has(token.surface) &&
+      !ROMAJI_HONORIFICS.has(token.surface) &&
+      !/^(?:じゃ|だ|だっ|だった|だろう|なら)/u.test(token.surface) &&
+      !["です", "でした", "ます", "ました", "ません", "ましょう", "でしょう", "ください"].includes(token.surface)
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
     // Partikel は／へ／を ditulis sesuai cara bacanya dalam kalimat.
     merged.push({ ...token });
   }
