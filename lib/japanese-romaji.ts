@@ -247,6 +247,7 @@ const ROMAJI_FORCED_COMPOUND_SURFACES = [
   "十歳",
   "誕生日",
   "間に合",
+  "間に 合",
   "飛び出",
   "飛び出した",
   "一回",
@@ -367,11 +368,15 @@ function groupRubySpansByLexicalWord(
     );
     if (reading === null) continue;
 
+    const lexicalReading = ROMAJI_FORCED_COMPOUND_SURFACES.includes(rangeSurface)
+      ? reading.replace(/\\s+/gu, "")
+      : reading;
+
     overlaps.forEach(({ index }) => consumed.add(index));
     grouped.push({
       start: range.start,
       end: range.end,
-      reading,
+      reading: lexicalReading,
       atomic: true,
     });
   }
@@ -428,23 +433,6 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
 
-      if (
-        source.surface.includes("読みやすかった") &&
-        ["や", "み"].includes(surface)
-      ) {
-        console.error("[ROMAJI_DEBUG_GAP]", {
-          surface,
-          tokenStart,
-          start,
-          rubySpans: source.rubySpans.map((span) => ({
-            surface: source.surface.slice(span.start, span.end),
-            reading: span.reading,
-            end: span.end,
-          })),
-          raw: raw.slice(index, index + 5).map((item) => item.segment),
-        });
-      }
-
       // Kana-only vocabulary and endings that Intl.Segmenter splits into
       // particle-shaped mora: ひ・ら・が・な, よ・か・っ・た, と・たん.
       if (
@@ -491,8 +479,26 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         index += 2;
         continue;
       }
-      // 読みやすかった／書きやすかった: attach the derived 〜やすかった
-      // as one okurigana unit to the verb stem before particle-like "や" splits it.
+      // 読みやすかった／書きやすかった: in the source, ruby may cover
+      // only 読／書 while the okurigana み／き is a separate kana token.
+      if (
+        /^[ぁ-ゖ]$/u.test(surface) &&
+        raw[index + 1]?.segment === "や" &&
+        raw[index + 2]?.segment === "すか" &&
+        raw[index + 3]?.segment === "っ" &&
+        raw[index + 4]?.segment === "た" &&
+        source.rubySpans.some((span) =>
+          span.end === tokenStart &&
+          /^(?:よ|か|つか|かき)$/u.test(toHiragana(span.reading))
+        )
+      ) {
+        const last = raw[index + 4];
+        pushToken(surface + "やすかった", tokenStart, start + last.index + last.segment.length);
+        index += 4;
+        continue;
+      }
+
+      // Also support the form where ruby already includes the ます-stem.
       if (
         surface === "や" &&
         raw[index + 1]?.segment === "すか" &&
@@ -1014,19 +1020,6 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       ? ROMAJI_PARTICLES.has(previous.surface)
       : false;
     const currentIsKana = /^[ぁ-ゖァ-ヺー]+$/u.test(token.surface);
-
-    if (source.surface.includes("読みやすかった") && token.surface === "や") {
-      console.error("[ROMAJI_DEBUG_MERGE]", {
-        previous: previous?.surface,
-        previousEnd: previous?.end,
-        tokenStart: token.start,
-        next: next?.surface,
-        next2: tokens[index + 2]?.surface,
-        next3: tokens[index + 3]?.surface,
-        adjacent,
-        previousIsParticle,
-      });
-    }
 
     if (token.punctuation) {
       merged.push(token);
