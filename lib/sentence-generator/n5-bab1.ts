@@ -120,7 +120,7 @@ function escapeHtmlText(value: string): string {
 function renderTermWithReading(term: CatalogEntry): string {
   const surface = escapeHtmlText(term.word);
   const reading = escapeHtmlText(term.kana);
-  return /[\\u3400-\\u4dbf\\u4e00-\\u9fff々〆ヵヶ]/u.test(term.word)
+  return /[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]/u.test(term.word)
     ? "<ruby>" + surface + "<rt>" + reading + "</rt></ruby>"
     : surface;
 }
