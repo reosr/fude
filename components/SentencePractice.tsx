@@ -514,7 +514,12 @@ function hasGrammarMarker(value: string, kanaValue: string, marker: string): boo
   }
 
   // 「何もしませんでした」 artinya tidak melakukan apa pun; bukan もし + pengandaian.
-  if (marker === "もし" && (value.includes("何もし") || kanaValue.includes("なにもし"))) {
+  if (marker === "もし" && (
+    value.includes("何もし") ||
+    kanaValue.includes("なにもし") ||
+    value.includes("おもしろ") ||
+    kanaValue.includes("おもしろ")
+  )) {
     return false;
   }
 
