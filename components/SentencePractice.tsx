@@ -540,8 +540,30 @@ function hasGrammarMarker(value: string, kanaValue: string, marker: string): boo
     return false;
   }
 
-  // 欲しかった adalah bentuk lampau dari ほしい, bukan partikel pembatas しか.
-  if (marker === "しか" && (value.includes("欲しかった") || kanaValue.includes("ほしかった"))) {
+  // Bentuk lampau い-adjektiva seperti 忙しかった berakhir dengan しかった;
+  // itu bukan partikel しか yang berarti "hanya".
+  if (marker === "しか" && (
+    value.includes("欲しかった") ||
+    kanaValue.includes("ほしかった") ||
+    value.includes("しかった") ||
+    kanaValue.includes("しかった")
+  )) {
+    return false;
+  }
+
+  // 「出かける」 adalah kosakata "pergi keluar", bukan pola ます-stem + かける.
+  if (marker === "かける" && (
+    value.includes("出かける") ||
+    kanaValue.includes("でかける")
+  )) {
+    return false;
+  }
+
+  // 「落としてしまう」 adalah てしまう dari 落とす; との conjunction bukan N3 として.
+  if (marker === "として" && (
+    value.includes("としてしま") ||
+    kanaValue.includes("としてしま")
+  )) {
     return false;
   }
 
