@@ -36,6 +36,11 @@ const ROMAJI_PARTICLES = new Set([
   "から", "まで", "より", "しか", "だけ", "など", "って", "ので", "とか",
 ]);
 
+const ROMAJI_OKURIGANA_K_VERB_ROOTS = new Set([
+  "書", "働", "行", "聞", "動", "開",
+]);
+const ROMAJI_OKURIGANA_G_VERB_ROOTS = new Set(["急"]);
+
 const ROMAJI_HONORIFICS = new Set(["さん", "ちゃん", "くん", "さま"]);
 
 interface RubyRomajiPart {
@@ -530,6 +535,38 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // Beberapa okurigana verba kebetulan sama dengan partikel:
+    // 書かない／行かなくて memakai か, sedangkan 急がない memakai が.
+    // Hanya gabungkan untuk akar verba yang dikenal dan saat diikuti bentuk negatif.
+    if (
+      adjacent &&
+      previous?.fromRuby &&
+      token.surface === "か" &&
+      ROMAJI_OKURIGANA_K_VERB_ROOTS.has(previous.surface) &&
+      ["ない", "なく"].includes(next?.surface ?? "")
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+    if (
+      adjacent &&
+      previous?.fromRuby &&
+      token.surface === "が" &&
+      ROMAJI_OKURIGANA_G_VERB_ROOTS.has(previous.surface) &&
+      (
+        ["ない", "なく"].includes(next?.surface ?? "") ||
+        (next?.surface === "な" &&
+          tokens[index + 2]?.surface === "け" &&
+          tokens[index + 3]?.surface === "れ" &&
+          tokens[index + 4]?.surface === "ば")
+      )
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
     // 分からない／わからなくて: から di sini adalah bagian dari kata kerja
     // 分かる, bukan partikel asal. Bedakan lewat akar 分／わ dan akhiran negatif.
     if (
@@ -595,6 +632,19 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       } else {
         index += 1;
       }
+      previous.fromRuby = false;
+      continue;
+    }
+
+    // Suffix kondisional ば menempel pada kata sebelumnya, termasuk hasil
+    // segmentasi seperti あれ・ば dan いけ・ば.
+    if (
+      adjacent &&
+      previous &&
+      !previousIsParticle &&
+      token.surface === "ば"
+    ) {
+      mergeIntoPrevious(previous, token);
       previous.fromRuby = false;
       continue;
     }
