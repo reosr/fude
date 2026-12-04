@@ -1887,7 +1887,10 @@ async function main() {
     {
       id: "N4_CAUSATIVE_KAERASETE_KUDASAI",
       surface: "先に帰らせてください。",
-      ruby: [["帰", "かえ"]],
+      ruby: [
+        ["先", "さき"],
+        ["帰", "かえ"],
+      ],
       expected: "saki ni kaerasete kudasai.",
     },
     {
@@ -1912,6 +1915,7 @@ async function main() {
       ruby: [
         ["一言", "ひとこと"],
         ["余計", "よけい"],
+        ["言", "い"],
         ["友達", "ともだち"],
         ["怒", "おこ"],
       ],
