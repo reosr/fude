@@ -403,7 +403,7 @@ async function loadChapterExampleGenerator(generatorSource) {
     FILES.chapterGenerator,
     "Generator contoh bab tidak bisa ditranspilasi.",
     compileErrors.map((diagnostic) =>
-      ts.flattenDiagnosticMessageText(diagnostic.messageText, "\\n"),
+      ts.flattenDiagnosticMessageText(diagnostic.messageText, "\n"),
     ),
   );
 
@@ -419,7 +419,7 @@ async function loadChapterExampleGenerator(generatorSource) {
         extractKanaFromRubyHtml(value) {
           const kana = String(value ?? "")
             .replace(
-              /<ruby\\b[^>]*>[\\s\\S]*?<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>[\\s\\S]*?<\\/ruby>/giu,
+              /<ruby\b[^>]*>[\s\S]*?<rt\b[^>]*>([\s\S]*?)<\/rt>[\s\S]*?<\/ruby>/giu,
               "$1",
             )
             .replace(/<[^>]+>/gu, "")
@@ -429,9 +429,9 @@ async function loadChapterExampleGenerator(generatorSource) {
             .replace(/&#39;/giu, "'")
             .replace(/&lt;/giu, "<")
             .replace(/&gt;/giu, ">")
-            .replace(/\\s+/gu, " ")
+            .replace(/\s+/gu, " ")
             .trim();
-          return /[\\u3040-\\u30ff]/u.test(kana) ? { kana, hasKanji: /[\\u3400-\\u9fff]/u.test(String(value)) } : null;
+          return /[\u3040-\u30ff]/u.test(kana) ? { kana, hasKanji: /[\u3400-\u9fff]/u.test(String(value)) } : null;
         },
       };
     }
@@ -522,13 +522,13 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries) {
           "Jawaban kana utama tidak tercantum dalam acceptedKanaAnswers.",
         );
         assert(
-          !/^[AB]\\s*[:：]/iu.test(exercise.prompt),
+          !/^[AB]\s*[:：]/iu.test(exercise.prompt),
           "DIALOGUE_PROMPT_LABEL_NOT_REMOVED",
           exercise.id,
           "Label A/B seharusnya tidak ikut menjadi bagian prompt.",
         );
         assert(
-          !/^[AB]\\s*[:：]/iu.test(exercise.answer),
+          !/^[AB]\s*[:：]/iu.test(exercise.answer),
           "DIALOGUE_ANSWER_LABEL_NOT_REMOVED",
           exercise.id,
           "Label A/B seharusnya tidak ikut menjadi bagian jawaban.",
