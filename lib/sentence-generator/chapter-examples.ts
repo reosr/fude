@@ -1,5 +1,9 @@
 import { extractKanaFromRubyHtml } from "@/lib/japanese-text";
-import type { SentenceExercise } from "@/lib/sentence-generator/n5-bab1";
+import {
+  inferSentenceType,
+  type SentenceExercise,
+  type SentenceType,
+} from "@/lib/sentence-generator/n5-bab1";
 
 export interface ChapterGrammarExample {
   kanji?: string;
@@ -43,6 +47,7 @@ function makeExercise(
   id: string,
   prompt: string,
   answerHtml: string,
+  sentenceType?: SentenceType,
 ): SentenceExercise | null {
   const reading = extractKanaFromRubyHtml(answerHtml, true);
   if (!reading?.kana) return null;
@@ -58,6 +63,7 @@ function makeExercise(
     answer,
     answerKana: reading.kana,
     answerHtml,
+    sentenceType: sentenceType ?? inferSentenceType(reading.kana),
     acceptedAnswers: [answer],
     acceptedKanaAnswers: [reading.kana],
   };
@@ -97,6 +103,7 @@ export function buildChapterExampleExercisePool(
         `chapter-${level.toLowerCase()}-${bab}-g${grammarIndex + 1}-e${exampleIndex + 1}`,
         `Ubah 「${source}」 menjadi bentuk て.`,
         steps[steps.length - 1],
+        "transformation",
       );
       return answer ? [answer] : [];
     }
