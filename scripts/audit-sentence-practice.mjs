@@ -1486,6 +1486,64 @@ async function main() {
       expected: "watashi wa nihongo o benkyou shite imasu.",
     },
     {
+      id: "MINNA_KAKANAKUTE_NEGATIVE_CONNECTIVE",
+      surface: "書かなくて。",
+      ruby: [["書", "か"]],
+      expected: "kakanakute.",
+    },
+    {
+      id: "MINNA_KAKANAKUTEMO_NEGATIVE_PERMISSION",
+      surface: "名前を書かなくてもいいです。",
+      ruby: [
+        ["名前", "なまえ"],
+        ["書", "か"],
+      ],
+      expected: "namae o kakanakute mo ii desu.",
+    },
+    {
+      id: "MINNA_KAKEREBA_CONDITIONAL_POTENTIAL",
+      surface: "書ければいいです。",
+      ruby: [["書", "か"]],
+      expected: "kakereba ii desu.",
+    },
+    {
+      id: "MINNA_AREBA_CONDITIONAL_KANA_ONLY",
+      surface: "時間があれば、映画を見ます。",
+      ruby: [
+        ["時間", "じかん"],
+        ["映画", "えいが"],
+        ["見", "み"],
+      ],
+      expected: "jikan ga areba, eiga o mimasu.",
+    },
+    {
+      id: "MINNA_WAKARANAKUTE_NEGATIVE_CONNECTIVE",
+      surface: "道が分からなくて。",
+      ruby: [
+        ["道", "みち"],
+        ["分", "わ"],
+      ],
+      expected: "michi ga wakaranakute.",
+    },
+    {
+      id: "MINNA_YOKUNAKATTA_NEGATIVE_PAST",
+      surface: "よくなかったです。",
+      ruby: [],
+      expected: "yokunakatta desu.",
+    },
+    {
+      id: "MINNA_IKANAKEREBA_NEGATIVE_CONDITIONAL",
+      surface: "行かなければなりません。",
+      ruby: [["行", "い"]],
+      expected: "ikanakereba narimasen.",
+    },
+    {
+      id: "MINNA_BENKYOUSHINAKEREBA_NEGATIVE_CONDITIONAL",
+      surface: "勉強しなければなりません。",
+      ruby: [["勉強", "べんきょう"]],
+      expected: "benkyou shinakereba narimasen.",
+    },
+    {
       id: "SPLIT_RUBY_WEEKDAY_WORD",
       surface: "今日は月曜日です。",
       ruby: [
