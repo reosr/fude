@@ -836,7 +836,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       previous &&
       token.surface === "から" &&
       (previous.surface === "分" || previous.surface === "わ") &&
-      ["ない", "なく", "なか"].includes(next?.surface ?? "")
+      ["ない", "なく", "なか", "な"].includes(next?.surface ?? "")
     ) {
       mergeIntoPrevious(previous, token);
       previous.fromRuby = false;
@@ -867,6 +867,22 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       !previousIsParticle
     ) {
       mergeIntoPrevious(previous, token);
+      continue;
+    }
+
+    // Akhiran pembentuk kata sifat ～がたい menempel pada verba:
+    // 信じがたい／許しがたい／表しがたい.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "が" &&
+      next?.surface === "たい" &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      mergeIntoPrevious(previous, next);
+      previous.fromRuby = false;
+      index += 1;
       continue;
     }
 
