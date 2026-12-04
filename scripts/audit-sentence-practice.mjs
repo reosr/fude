@@ -940,7 +940,7 @@ async function main() {
     console.log("\nLaporan JSON: " + path.relative(ROOT, destination));
   }
 
-  console.log("\nCatatan: audit otomatis memeriksa struktur, cakupan registry, kontrak generator, dan kandidat benturan marker.");
+  console.log("\nCatatan: audit memeriksa struktur, kontrak generator Bab 1 dan seluruh pola bab, kecocokan kamus kumulatif, serta kandidat benturan marker.");
   console.log("Kealamian terjemahan dan ketepatan semantik tetap memerlukan tinjauan bahasa pada kasus yang ditandai.");
   process.exitCode = errors.length > 0 ? 1 : 0;
 }
