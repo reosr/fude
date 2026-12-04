@@ -435,8 +435,67 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         continue;
       }
 
-      // Segmenter umumnya memecah てい + ます; satukan い + ます
-      // menjadi "います" agar hasil akhirnya "mite imasu".
+      // てくれます／てくれました: pecah bentuk sambung dan くれる sebagai dua unit.
+      const teKureru = /^(て|で|って|んで)く$/u.exec(surface);
+      if (teKureru && raw[index + 1]?.segment === "れ") {
+        const prefixEnd = tokenStart + teKureru[1].length;
+        const next = raw[index + 1];
+        const nextStart = start + next.index;
+        pushToken(teKureru[1], tokenStart, prefixEnd);
+        pushToken("くれ", prefixEnd, nextStart + next.segment.length);
+        index += 1;
+        continue;
+      }
+
+      // ていただけませんか: pisahkan て + いただけ, lalu bentuk sopan.
+      const teItadaku = /^(て|で|って|んで)い$/u.exec(surface);
+      if (
+        teItadaku &&
+        raw[index + 1]?.segment === "た" &&
+        raw[index + 2]?.segment === "だけ"
+      ) {
+        const prefixEnd = tokenStart + teItadaku[1].length;
+        const last = raw[index + 2];
+        const suffixEnd = start + last.index + last.segment.length;
+        pushToken(teItadaku[1], tokenStart, prefixEnd);
+        pushToken("いただけ", prefixEnd, suffixEnd);
+        index += 2;
+        continue;
+      }
+
+      // ている／ていました／ていません: Segmenter kerap memecah
+      // てい + ま + した／せん atau てい + る／た.
+      if (teItadaku) {
+        const progressiveSuffixes = [
+          { parts: ["なか", "っ", "た"], reading: "いなかった" },
+          { parts: ["ま", "した"], reading: "いました" },
+          { parts: ["ま", "せん"], reading: "いません" },
+          { parts: ["ま", "しょう"], reading: "いましょう" },
+          { parts: ["ま", "す"], reading: "います" },
+          { parts: ["ました"], reading: "いました" },
+          { parts: ["ません"], reading: "いません" },
+          { parts: ["ます"], reading: "います" },
+          { parts: ["なかった"], reading: "いなかった" },
+          { parts: ["ない"], reading: "いない" },
+          { parts: ["た"], reading: "いた" },
+          { parts: ["る"], reading: "いる" },
+        ];
+        const match = progressiveSuffixes.find(({ parts }) =>
+          parts.every((part, offset) => raw[index + 1 + offset]?.segment === part)
+        );
+        if (match) {
+          const first = teItadaku[1];
+          const suffixStart = tokenStart + first.length;
+          const last = raw[index + match.parts.length];
+          const suffixEnd = start + last.index + last.segment.length;
+          pushToken(first, tokenStart, suffixStart);
+          pushToken(match.reading, suffixStart, suffixEnd);
+          index += match.parts.length;
+          continue;
+        }
+      }
+
+      // Segmenter umumnya memecah てい + ます; satukan い + ます.
       if (
         (surface === "てい" || surface === "でい" || surface === "ってい" || surface === "んでい") &&
         raw[index + 1]?.segment === "ます"
@@ -755,6 +814,17 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // てしまいます／てしまいました: rangkai しま + い(ま) sebelum akhiran sopan.
+    if (
+      adjacent &&
+      previous &&
+      previous.surface === "しま" &&
+      (token.surface === "い" || token.surface === "いま")
+    ) {
+      mergeIntoPrevious(previous, token);
+      continue;
+    }
+
     // Segmenter dapat memecah しました menjadi しま・した.
     if (
       adjacent &&
@@ -788,6 +858,9 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         token.surface === "なか" ||
         token.surface === "なかった" ||
         token.surface === "たら" ||
+        token.surface === "たり" ||
+        token.surface === "だり" ||
+        token.surface === "ながら" ||
         (token.surface === "い" &&
           /(?:した|べた|けた|めた|った|いた|みた|びた|りた|きた|えた)$/u.test(previous.surface)))
     ) {
