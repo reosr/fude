@@ -48,13 +48,13 @@ export type SentenceType = "statement" | "question" | "transformation";
 export function inferSentenceType(value: string): Exclude<SentenceType, "transformation"> {
   const text = value
     .normalize("NFKC")
-    .replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/gi, "")
+    .replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "")
     .replace(/<[^>]+>/g, "")
     .trim();
 
-  if (/[?？]\\s*[。.!！?？]*$/u.test(text)) return "question";
+  if (/[?？]\s*[。.!！?？]*$/u.test(text)) return "question";
 
-  const withoutEndingPunctuation = text.replace(/[。.!！?？\\s]+$/u, "");
+  const withoutEndingPunctuation = text.replace(/[。.!！?？\s]+$/u, "");
   return /か$/u.test(withoutEndingPunctuation) ? "question" : "statement";
 }
 
