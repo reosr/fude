@@ -189,17 +189,24 @@ function getSentenceTypeDiagnosis(
 function checkAnswer(value: string, exercise: SentenceExercise): boolean {
   if (getSentenceTypeDiagnosis(value, exercise)) return false;
 
+  // 私は boleh ditambahkan/dihilangkan hanya jika terjemahan soal memang
+  // menyebut subjek orang pertama ("saya" atau "aku").
+  const comparisonOptions = {
+    allowOptionalFirstPersonTopic: /(?:^|\\s)(?:saya|aku)\\b/iu.test(exercise.prompt),
+  };
+
   const exactJapaneseMatch = exercise.acceptedAnswers.some(
-    (answer) => areEquivalentJapaneseAnswers(answer, value),
+    (answer) => areEquivalentJapaneseAnswers(answer, value, comparisonOptions),
   );
 
   const convertedKana = normalizeKanaSubmission(value, exercise);
   const kanaMatch = exercise.acceptedKanaAnswers.some(
     (answer) =>
-      areEquivalentJapaneseAnswers(answer, value) ||
+      areEquivalentJapaneseAnswers(answer, value, comparisonOptions) ||
       areEquivalentJapaneseAnswers(
         normalizeKanaForExercise(answer, exercise.answerKana),
         convertedKana,
+        comparisonOptions,
       ),
   );
 
