@@ -47,6 +47,7 @@ export interface SentenceExercise {
   prompt: string;
   answer: string;
   answerKana: string;
+  answerHtml?: string;
   acceptedAnswers: string[];
   acceptedKanaAnswers: string[];
 }
@@ -107,6 +108,23 @@ function getTermsByRole(
     }));
 }
 
+function escapeHtmlText(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function renderTermWithReading(term: CatalogEntry): string {
+  const surface = escapeHtmlText(term.word);
+  const reading = escapeHtmlText(term.kana);
+  return /[\\u3400-\\u4dbf\\u4e00-\\u9fff々〆ヵヶ]/u.test(term.word)
+    ? "<ruby>" + surface + "<rt>" + reading + "</rt></ruby>"
+    : surface;
+}
+
 function makeExercise(
   grammarIndex: number,
   id: string,
@@ -115,6 +133,7 @@ function makeExercise(
   answerKana: string,
   acceptedAnswers: string[] = [answer],
   acceptedKanaAnswers: string[] = [answerKana],
+  answerHtml?: string,
 ): SentenceExercise {
   return {
     id,
@@ -122,6 +141,7 @@ function makeExercise(
     prompt,
     answer,
     answerKana,
+    answerHtml,
     acceptedAnswers,
     acceptedKanaAnswers,
   };
@@ -201,6 +221,9 @@ export function buildN5Bab1ExercisePool(
             subject.kana + "は" + identity.kana + "ではありません。",
           ]
           : [answerKana];
+        const answerHtml =
+          renderTermWithReading(subject) + particle +
+          renderTermWithReading(identity) + predicateEnding;
 
         exercises.push(
           makeExercise(
@@ -211,6 +234,7 @@ export function buildN5Bab1ExercisePool(
             answerKana,
             acceptedAnswers,
             acceptedKanaAnswers,
+            answerHtml,
           ),
         );
       }
@@ -240,6 +264,10 @@ export function buildN5Bab1ExercisePool(
 
       if (!subject || !organization || !role) continue;
 
+      const answerHtml =
+        renderTermWithReading(subject) + "は" +
+        renderTermWithReading(organization) + "の" +
+        renderTermWithReading(role) + "です。";
       exercises.push(
         makeExercise(
           grammarIndex,
@@ -247,6 +275,9 @@ export function buildN5Bab1ExercisePool(
           relation.prompt,
           relation.subject + "は" + relation.organization + "の" + relation.role + "です。",
           subject.kana + "は" + organization.kana + "の" + role.kana + "です。",
+          undefined,
+          undefined,
+          answerHtml,
         ),
       );
     }
