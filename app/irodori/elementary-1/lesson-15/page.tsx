@@ -10,17 +10,18 @@ import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
 import { formatGrammarNotation } from "@/lib/japanese-text";
 
+import { completeIrodoriLesson, saveIrodoriSelfEvaluation, useIrodoriProgress } from "@/lib/irodori-progress";
+import type { IrodoriRating } from "@/lib/irodori-progress";
+
 function getManualRomaji(reading: string): string | undefined {
-  const parts = reading.split(/\\s*[·•]\\s*/u);
+  const parts = reading.split(/\s*[·•]\s*/u);
   if (parts.length > 1) {
     return parts.slice(1).join(" · ").trim() || undefined;
   }
 
   const value = (parts[0] ?? "").trim();
-  return /^[A-Za-z][A-Za-z\\s'-]*$/u.test(value) ? value : undefined;
+  return /^[A-Za-z][A-Za-z\s'-]*$/u.test(value) ? value : undefined;
 }
-import { completeIrodoriLesson, saveIrodoriSelfEvaluation, useIrodoriProgress } from "@/lib/irodori-progress";
-import type { IrodoriRating } from "@/lib/irodori-progress";
 
 const speakers = IRODORI_SPEAKERS;
 const doctor = { ...speakers.akiko, name: "Dokter", role: "Dokter" };
