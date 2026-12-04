@@ -264,10 +264,10 @@ function getJapaneseAnswerComparisonVariants(value: string): Set<string> {
     if (!matchingAlias) continue;
 
     let remainder = normalized.slice(matchingAlias.length);
-    if (
-      remainder.startsWith("は") &&
-      !COMMON_LEXICAL_HA_PREFIXES.some((prefix) => remainder.startsWith(prefix))
-    ) {
+    const startsWithLexicalHa = (text: string) =>
+      COMMON_LEXICAL_HA_PREFIXES.some((prefix) => text.startsWith(prefix));
+
+    if (remainder.startsWith("は") && !startsWithLexicalHa(remainder)) {
       remainder = remainder.slice(1);
     }
 
@@ -283,7 +283,12 @@ function getJapaneseAnswerComparisonVariants(value: string): Set<string> {
 
     const canonicalPrefix = "__time_" + group.key + "__";
     variants.add(canonicalPrefix + remainder);
-    variants.add(canonicalPrefix + "は" + remainder);
+
+    // Jika sisa kalimat dimulai dengan kata berawalan は (mis. はやく),
+    // は tersebut bukan partikel topik dan tidak boleh dihilangkan/ditambah.
+    if (!startsWithLexicalHa(remainder)) {
+      variants.add(canonicalPrefix + "は" + remainder);
+    }
   }
 
   return variants;
