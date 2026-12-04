@@ -458,13 +458,29 @@ function findFutureGrammarPattern(
 ): PatternLearningHint | undefined {
   const raw = normalizeAnswer(value);
   const kana = normalizeAnswer(toHiragana(toKana(value)));
+
+  // Jangan tandai penanda grammar sebagai "belum dipelajari" jika bentuk yang
+  // sama sudah tercatat pada bab saat ini atau bab sebelumnya. Contohnya,
+  // じゃありません／ではありません sudah diajarkan di N5 Bab 1 dan muncul
+  // kembali sebagai bagian pola negatif な-adjektiva di bab berikutnya.
+  const learnedMarkers = new Set(
+    patterns
+      .filter((pattern) =>
+        !isAheadInCurriculum(pattern.level, pattern.bab, currentLevel, currentBab),
+      )
+      .flatMap((pattern) => pattern.markers.map((marker) => normalizeAnswer(marker))),
+  );
+
   const candidates = patterns
     .filter((pattern) =>
       isAheadInCurriculum(pattern.level, pattern.bab, currentLevel, currentBab),
     )
     .flatMap((pattern) =>
       pattern.markers
-        .filter((marker) => hasGrammarMarker(raw, kana, marker))
+        .filter((marker) =>
+          !learnedMarkers.has(normalizeAnswer(marker)) &&
+          hasGrammarMarker(raw, kana, marker),
+        )
         .map((marker) => ({ pattern, marker })),
     )
     .sort((a, b) =>
