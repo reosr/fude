@@ -1211,13 +1211,13 @@ async function main() {
     "は pada kata はやく tidak boleh dianggap sebagai partikel topik.",
   );
   assert(
-    !sentenceGenerator.areEquivalentJapaneseAnswers(
+    sentenceGenerator.areEquivalentJapaneseAnswers(
       "あしたはやく来ます",
       "あしたははやく来ます",
     ),
-    "KANA_READING_COLLAPSES_TWO_HA_MORA",
+    "OPTIONAL_TIME_TOPIC_HA_KANA_VARIANT_NOT_ACCEPTED",
     "あしたはやく / あしたははやく",
-    "Partikel topik は harus tetap dibedakan dari bunyi は di awal kata はやく.",
+    "Bentuk kana tanpa dan dengan partikel は setelah keterangan waktu harus diterima.",
   );
 
   const answerNormalizerStart = componentSource.indexOf("function normalizeAnswer");
