@@ -134,6 +134,28 @@ function hasMarker(raw, kana, marker, sentenceGenerator) {
   )) {
     return false;
   }
+  if (marker === "前に" && (
+    (raw.includes("の前に") || kana.includes("のまえに")) &&
+    (raw.endsWith("あります") || raw.endsWith("います") ||
+      kana.endsWith("あります") || kana.endsWith("います"))
+  )) {
+    return false;
+  }
+  if (marker === "の間に" && (
+    /と.+の間に/u.test(raw) ||
+    /と.+のあいだに/u.test(kana)
+  )) {
+    return false;
+  }
+  if (marker === "しか" && (raw.includes("欲しかった") || kana.includes("ほしかった"))) {
+    return false;
+  }
+  if (marker === "みたいです" && (raw.includes("住みたいです") || kana.includes("すみたいです"))) {
+    return false;
+  }
+  if (marker === "んです" && (raw.includes("さんです") || kana.includes("さんです"))) {
+    return false;
+  }
   return true;
 }
 
@@ -1139,6 +1161,42 @@ async function main() {
     "おもしろい (menarik) tidak boleh terbaca sebagai もし (seandainya).",
   );
   assert(
+    !hasMarker(normalize("駅の前に銀行があります"), normalize("えきのまえにぎんこうがあります"), "前に", sentenceGenerator),
+    "EKI_NO_MAE_LOCATION_FALSE_TEMPORAL_MARKER",
+    "N5 Bab 10 → N5 Bab 18",
+    "駅の前にあります adalah lokasi di depan stasiun, bukan pola waktu Vる前に.",
+  );
+  assert(
+    !hasMarker(normalize("郵便局は銀行と病院の間にあります"), normalize("ゆうびんきょくはぎんこうとびょういんのあいだにあります"), "の間に", sentenceGenerator),
+    "AIDA_LOCATION_FALSE_TEMPORAL_MARKER",
+    "N5 Bab 10 → N3 Bab 4",
+    "銀行と病院の間に menunjukkan lokasi di antara dua tempat, bukan rentang waktu N3.",
+  );
+  assert(
+    !hasMarker(normalize("去年は新しい自転車が欲しかったです"), normalize("きょねんはあたらしいじてんしゃがほしかったです"), "しか", sentenceGenerator),
+    "HOSHII_SHIKA_FALSE_POSITIVE",
+    "N5 Bab 13 → N4 Bab 27",
+    "欲しかった adalah bentuk lampau dari ほしい, bukan partikel しか.",
+  );
+  assert(
+    !hasMarker(normalize("山田さんは何と言いましたか"), normalize("やまださんはなんといいましたか"), "何と読みます", sentenceGenerator),
+    "NANTO_IIMASHITA_FALSE_READING_MARKER",
+    "N5 Bab 21 → N4 Bab 33",
+    "何と言いましたか menanyakan isi ucapan, bukan cara membaca tulisan.",
+  );
+  assert(
+    !hasMarker(normalize("静かな町に住みたいです"), normalize("しずかなまちにすみたいです"), "みたいです", sentenceGenerator),
+    "SUMITAI_VS_MITAI_FALSE_POSITIVE",
+    "N5 Bab 13 → N4 Bab 47",
+    "住みたいです menyatakan ingin tinggal, bukan berarti seperti/tampaknya.",
+  );
+  assert(
+    !hasMarker(normalize("わたしが昨日会った人は田中さんです"), normalize("わたしがきのうあったひとはたなかさんです"), "んです", sentenceGenerator),
+    "SAN_DESU_FALSE_EXPLANATORY_NDESU",
+    "N5 Bab 22 → N4 Bab 26",
+    "田中さんです mengandung bunyi さんです, bukan pola penjelasan んです.",
+  );
+  assert(
     sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
       normalize("日曜日は何もしませんでした"),
       normalize("もし"),
@@ -1187,6 +1245,9 @@ async function main() {
   const n4Bab31NotYet = markerRegistry.get("n4-b31-167");
   const n4Bab38KnowThat = markerRegistry.get("n4-b38-202");
   const n3Bab4Interval = markerRegistry.get("n3-b4-344");
+  const n4Bab49SonkeigoRequest = markerRegistry.get("n4-b49-252");
+  const n4Bab33Reading = markerRegistry.get("n4-b33-177");
+  const n5Bab15Ongoing = markerRegistry.get("n5-b15-89");
 
   assert(
     n4Bab35Advice?.markers?.includes("ばいいですか") &&
@@ -1281,6 +1342,27 @@ async function main() {
     "N4_B38_KNOW_THAT_MARKER_TOO_BROAD",
     "N4 Bab 38",
     "Pola Bab 38 harus mencocokkan klausa nominalisasi のを, bukan pertanyaan sederhana 知っていますか yang sudah muncul di Bab 15.",
+  );
+  assert(
+    n4Bab49SonkeigoRequest?.markers?.includes("お待ちください") &&
+      n4Bab49SonkeigoRequest.markers.includes("ご覧ください") &&
+      !n4Bab49SonkeigoRequest.markers.includes("ください"),
+    "N4_B49_SONKEIGO_REQUEST_MARKER_TOO_BROAD",
+    "N4 Bab 49",
+    "Permintaan sonkeigo Bab 49 harus dideteksi melalui bentuk お／ご + Vます-stem, bukan ください secara umum.",
+  );
+  assert(
+    n4Bab33Reading?.markers?.includes("何と読みます") &&
+      !n4Bab33Reading.markers.includes("何と"),
+    "N4_B33_READING_MARKER_TOO_BROAD",
+    "N4 Bab 33",
+    "Pola cara membaca harus memakai konstruksi 何と読みます, bukan marker 何と yang cocok dengan 何と言いました.",
+  );
+  assert(
+    n5Bab15Ongoing?.markers?.includes("ている"),
+    "N5_B15_TEIRU_PLAIN_MARKER_MISSING",
+    "N5 Bab 15",
+    "Bentuk biasa ている harus tercatat sebagai varian dari ています yang sudah dipelajari.",
   );
   assert(
     n3Bab4Interval?.markers?.includes("の間に") &&
