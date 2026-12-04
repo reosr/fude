@@ -1,0 +1,45 @@
+name: Sentence Practice Audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/bab-chunk-*.json"
+      - "data/n3-bunpou.json"
+      - "data/sentence-generator/**"
+      - "lib/sentence-generator/**"
+      - "components/SentencePractice.tsx"
+      - "scripts/audit-sentence-practice.mjs"
+      - "package.json"
+      - ".github/workflows/sentence-practice-audit.yml"
+  pull_request:
+    paths:
+      - "data/bab-chunk-*.json"
+      - "data/n3-bunpou.json"
+      - "data/sentence-generator/**"
+      - "lib/sentence-generator/**"
+      - "components/SentencePractice.tsx"
+      - "scripts/audit-sentence-practice.mjs"
+      - "package.json"
+      - ".github/workflows/sentence-practice-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Audit seluruh materi dan generator latihan kalimat
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Run sentence practice audit
+        run: npm run audit:sentences
