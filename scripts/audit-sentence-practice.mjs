@@ -460,7 +460,7 @@ async function loadChapterExampleGenerator(generatorSource, sentenceGenerator) {
   return generatorModule.exports;
 }
 
-function auditChapterExamplePools(generator, chapters, vocabularyEntries) {
+function auditChapterExamplePools(generator, chapters, vocabularyEntries, sentenceGenerator) {
   assert(
     typeof generator.buildChapterExampleExercisePool === "function",
     "CHAPTER_GENERATOR_EXPORT_MISSING",
@@ -516,7 +516,7 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries) {
 
         const expectedSentenceType = isConjugation
           ? "transformation"
-          : generator.inferSentenceType(exercise.answerKana);
+          : sentenceGenerator.inferSentenceType(exercise.answerKana);
         assert(
           exercise.sentenceType === expectedSentenceType,
           "CHAPTER_SENTENCE_TYPE_MISMATCH",
@@ -837,7 +837,12 @@ async function main() {
     chapterGeneratorSource,
     sentenceGenerator,
   );
-  auditChapterExamplePools(chapterGenerator, chapters, vocabularyEntries);
+  auditChapterExamplePools(
+    chapterGenerator,
+    chapters,
+    vocabularyEntries,
+    sentenceGenerator,
+  );
 
   const checkerStart = componentSource.indexOf("function checkAnswer");
   const checkerEnd = componentSource.indexOf("function levenshteinDistance", checkerStart);
