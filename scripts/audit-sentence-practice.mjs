@@ -1781,6 +1781,50 @@ async function main() {
       expected: "kochira de shoushou omachi kudasai.",
     },
     {
+      id: "MINNA_TABEZU_NI_NEGATIVE_CONNECTIVE",
+      surface: "食べずに帰りました。",
+      ruby: [
+        ["食", "た"],
+        ["帰", "かえ"],
+      ],
+      expected: "tabezu ni kaerimashita.",
+    },
+    {
+      id: "MINNA_AITAKATTA_PAST_DESIRE",
+      surface: "友達に会いたかった。",
+      ruby: [
+        ["友達", "ともだち"],
+        ["会", "あ"],
+      ],
+      expected: "tomodachi ni aitakatta.",
+    },
+    {
+      id: "MINNA_HOSHIKATTA_PAST_ADJECTIVE",
+      surface: "新しい自転車が欲しかったです。",
+      ruby: [
+        ["新", "あたら"],
+        ["自転車", "じてんしゃ"],
+        ["欲", "ほ"],
+      ],
+      expected: "atarashii jitensha ga hoshikatta desu.",
+    },
+    {
+      id: "MINNA_KATAZUKEYOU_VOLITIONAL",
+      surface: "部屋を片付けようと思います。",
+      ruby: [
+        ["部屋", "へや"],
+        ["片付", "かたづ"],
+        ["思", "おも"],
+      ],
+      expected: "heya o katazukeyou to omoimasu.",
+    },
+    {
+      id: "MINNA_MOUSHIWAKE_GOZAIMASEN",
+      surface: "申し訳ございません。",
+      ruby: [["申し訳", "もうしわけ"]],
+      expected: "moushiwake gozaimasen.",
+    },
+    {
       id: "MINNA_WAKARIMASU_POLITE",
       surface: "日本語が少し分かります。",
       ruby: [
