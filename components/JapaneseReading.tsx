@@ -1,7 +1,7 @@
 "use client";
 
 import { toHiragana } from "wanakana";
-import { kanaToRomaji, romanizeJapaneseSource, type RomajiSource } from "@/lib/japanese-romaji";
+import { kanaToRomaji, resolveRomaji, romanizeJapaneseSource, type RomajiSource } from "@/lib/japanese-romaji";
 import { cloneElement, isValidElement } from "react";
 import type { ReactElement, ReactNode } from "react";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, extractKanaFromReactNode, extractKanaFromRubyHtml, segmentTextByReadingIndex } from "@/lib/japanese-text";
@@ -626,9 +626,11 @@ export default function JapaneseReading({
     (/[\u3400-\u4dbf\u4e00-\u9fff々]/u.test(fallbackRomaji) ? "" : fallbackRomaji);
   // Hasil otomatis dari furigana menjadi sumber utama di semua halaman;
   // romaji manual hanya dipakai jika bacaan otomatis tidak tersedia.
-  const romanization = shouldAllowAutomaticRomaji
-    ? automaticRomaji || explicitRomaji?.trim() || ""
-    : explicitRomaji?.trim() || automaticRomaji;
+  const romanization = resolveRomaji(
+    explicitRomaji,
+    automaticRomaji,
+    shouldAllowAutomaticRomaji,
+  );
   const consistentRomajiClassName = [
     ...romajiClassName.split(" ").filter((className) => !className.startsWith("text-[#")),
     "text-[#D9B66D]",
