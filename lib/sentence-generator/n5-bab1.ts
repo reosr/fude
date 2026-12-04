@@ -195,11 +195,16 @@ export function buildN5Bab1ExercisePool(
   vocabulary: SentenceGeneratorVocabEntry[],
 ): SentenceExercise[] {
   const subjects = getTermsByRole("sentence-subject", vocabulary);
+  // Pertanyaan identitas Bab 1 ditujukan kepada lawan bicara/orang lain,
+  // bukan menanyakan identitas diri sendiri ("Apakah saya dokter?").
+  const exerciseSubjects = grammarIndex === 2
+    ? subjects.filter((subject) => subject.word !== "私")
+    : subjects;
   const identities = getTermsByRole("identity-predicate", vocabulary);
   const exercises: SentenceExercise[] = [];
 
   if (grammarIndex === 0 || grammarIndex === 1 || grammarIndex === 2 || grammarIndex === 4) {
-    for (const subject of subjects) {
+    for (const subject of exerciseSubjects) {
       for (const identity of identities) {
         const grammarSuffix = grammarIndex + 1;
         const isNegative = grammarIndex === 1;
@@ -228,7 +233,7 @@ export function buildN5Bab1ExercisePool(
 
         const canOmitFirstPersonTopic =
           subject.word === "私" &&
-          (grammarIndex === 0 || grammarIndex === 1 || grammarIndex === 2);
+          (grammarIndex === 0 || grammarIndex === 1);
         const acceptedAnswers = [
           answer,
           ...(isNegative
