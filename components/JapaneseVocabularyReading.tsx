@@ -61,7 +61,6 @@ export default function JapaneseVocabularyReading({
         kana={needsKana ? kana : undefined}
         romaji={romaji || undefined}
         translation={meaning}
-        allowAutomaticRomaji={false}
         contentClassName={contentClassName}
         kanaClassName={kanaClassName}
         romajiClassName={consistentRomajiClassName}
