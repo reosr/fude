@@ -493,9 +493,20 @@ function diagnoseAnswer(
             "は menandai topik biasa, sedangkan も menambahkan arti 'juga'. Karena kalimat Indonesia memakai kata 'juga', も harus menggantikan は pada posisi topik.",
           );
         } else if (exercise.grammarIndex !== 4 && typedParticle === "の") {
+          const noPattern = patterns.find((pattern) =>
+            pattern.level === currentLevel &&
+            pattern.bab === currentBab &&
+            pattern.id === "affiliation-no",
+          );
           addDiagnosis(
             "の digunakan sebagai pengganti は",
-            "の menghubungkan dua kata benda, misalnya untuk menunjukkan kepemilikan atau hubungan/afiliasi. Namun, soal ini sedang menyatakan identitas Wat. Karena Wat adalah topik yang dibicarakan, gunakan は setelah ワットさん. の tidak dapat menggantikan penanda topik pada posisi ini.",
+            "の menghubungkan dua kata benda, misalnya nama organisasi dengan jabatan atau peran. Pola の memang sudah dipelajari, tetapi fungsinya berbeda. Soal ini sedang menyatakan identitas Wat, jadi setelah ワットさん gunakan は sebagai penanda topik. の tidak dapat menggantikan は di posisi ini.",
+            noPattern ? {
+              level: noPattern.level,
+              bab: noPattern.bab,
+              pattern: noPattern.pattern,
+              meaning: noPattern.meaning,
+            } : undefined,
           );
         } else if (exercise.grammarIndex !== 4 && typedParticle !== "は") {
           addDiagnosis(
