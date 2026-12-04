@@ -872,7 +872,28 @@ async function main() {
     "Klasifikasi pertanyaan/pernyataan gagal pada contoh uji dasar.",
   );
 
-  const passportAnswer = "パスポートを忘れないでください。";
+  const passportChapter = chapters.find(
+    (chapter) => chapter.level === "N5" && chapter.bab === 17,
+  );
+  const passportPool = passportChapter
+    ? chapterGenerator.buildChapterExampleExercisePool(
+      0,
+      passportChapter.grammar[0],
+      "N5",
+      17,
+    )
+    : [];
+  const passportExercise = passportPool.find((exercise) =>
+    exercise.answer.includes("パスポート"),
+  );
+  assert(
+    Boolean(passportExercise),
+    "PASSPORT_REGRESSION_EXERCISE_MISSING",
+    "N5 Bab 17",
+    "Soal contoh 「パスポートを忘れないでください」 harus tersedia untuk uji Romaji.",
+  );
+  const passportAnswer = passportExercise?.answerKana ??
+    "パスポートをわすれないでください";
   const normalizedPassport = sentenceGenerator.normalizeKanaForExercise(
     passportAnswer,
     passportAnswer,
@@ -886,8 +907,12 @@ async function main() {
       sentenceGenerator.normalizeKanaForExercise(answer, passportAnswer) === normalizedPassport,
       "ROMAJI_LONG_VOWEL_OR_PARTICLE_VARIANT_REJECTED",
       answer,
-      "Variasi Romaji ou/ō dan partikel を yang ditulis o/wo harus cocok dengan jawaban kanji.",
-      { normalizedAnswer: normalizedPassport },
+      "Variasi Romaji ou/ō dan partikel を yang ditulis o/wo harus cocok dengan jawaban kana dari soal.",
+      {
+        normalizedAnswer: normalizedPassport,
+        normalizedSubmission: sentenceGenerator.normalizeKanaForExercise(answer, passportAnswer),
+        expectedKana: passportAnswer,
+      },
     );
   }
 
