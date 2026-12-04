@@ -1211,7 +1211,13 @@ export default function JapaneseReading({
   const segmentedRomaji = romanizeJapaneseSource(romajiSource);
   const automaticRomaji =
     segmentedRomaji ?? (kanaForRomaji ? toRomaji(toHiragana(kanaForRomaji)) : "");
-  const romanization = explicitRomaji?.trim() || (shouldAllowAutomaticRomaji ? automaticRomaji : "");
+  // Di luar materi Irodori, hasil otomatis yang memakai ruby/bacaan sumber
+  // menjadi sumber utama. Romaji eksplisit hanya menjadi fallback jika
+  // pembentukan otomatis tidak menghasilkan teks; Irodori tetap memakai
+  // ejaan manual yang telah disiapkan untuk dialog dan materi pelajarannya.
+  const romanization = shouldAllowAutomaticRomaji
+    ? automaticRomaji || explicitRomaji?.trim() || ""
+    : explicitRomaji?.trim() || automaticRomaji;
   const consistentRomajiClassName = [
     ...romajiClassName.split(" ").filter((className) => !className.startsWith("text-[#")),
     "text-[#D9B66D]",
