@@ -226,31 +226,33 @@ export function buildN5Bab1ExercisePool(
               ? subjectIndonesian + " juga " + identity.meaning + "."
               : subjectIndonesian + " adalah " + identity.meaning + ".";
 
-        const acceptedAnswers = isNegative
-          ? [
-            answer,
-            subject.word + "は" + identity.word + "ではありません。",
-            // 私 sebagai topik orang pertama lazim dihilangkan jika konteksnya jelas.
-            ...(subject.word === "私"
-              ? [
-                identity.word + "じゃありません。",
-                identity.word + "ではありません。",
-              ]
-              : []),
-          ]
-          : [answer];
-        const acceptedKanaAnswers = isNegative
-          ? [
-            answerKana,
-            subject.kana + "は" + identity.kana + "ではありません。",
-            ...(subject.word === "私"
-              ? [
-                identity.kana + "じゃありません。",
-                identity.kana + "ではありません。",
-              ]
-              : []),
-          ]
-          : [answerKana];
+        const canOmitFirstPersonTopic =
+          subject.word === "私" &&
+          (grammarIndex === 0 || grammarIndex === 1 || grammarIndex === 2);
+        const acceptedAnswers = [
+          answer,
+          ...(isNegative
+            ? [subject.word + "は" + identity.word + "ではありません。"]
+            : []),
+          ...(canOmitFirstPersonTopic
+            ? [
+              identity.word + (isNegative ? "じゃありません。" : isQuestion ? "ですか。" : "です。"),
+              ...(isNegative ? [identity.word + "ではありません。"] : []),
+            ]
+            : []),
+        ];
+        const acceptedKanaAnswers = [
+          answerKana,
+          ...(isNegative
+            ? [subject.kana + "は" + identity.kana + "ではありません。"]
+            : []),
+          ...(canOmitFirstPersonTopic
+            ? [
+              identity.kana + (isNegative ? "じゃありません。" : isQuestion ? "ですか。" : "です。"),
+              ...(isNegative ? [identity.kana + "ではありません。"] : []),
+            ]
+            : []),
+        ];
         const answerHtml =
           renderTermWithReading(subject) + particle +
           renderTermWithReading(identity) + predicateEnding;
@@ -322,8 +324,19 @@ export function buildN5Bab1ExercisePool(
           item.prompt,
           item.answer,
           item.answerKana,
-          item.acceptedAnswers ?? [item.answer],
-          item.acceptedKanaAnswers ?? [item.answerKana],
+          [
+            ...(item.acceptedAnswers ?? [item.answer]),
+            // Kalimat tentang diri sendiri tetap alami tanpa 私 jika konteksnya jelas.
+            ...(item.answer.startsWith("私は")
+              ? [item.answer.replace(/^私は/u, "")]
+              : []),
+          ],
+          [
+            ...(item.acceptedKanaAnswers ?? [item.answerKana]),
+            ...(item.answerKana.startsWith("わたしは")
+              ? [item.answerKana.replace(/^わたしは/u, "")]
+              : []),
+          ],
         ),
       );
     }
