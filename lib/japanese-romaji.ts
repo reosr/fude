@@ -118,6 +118,17 @@ function getRomajiPartsForRubySpan(
   return null;
 }
 
+/** Pilih transkripsi manual yang sudah dikurasi; otomatis menjadi fallback. */
+export function resolveRomaji(
+  explicitRomaji: string | undefined,
+  automaticRomaji: string | null | undefined,
+  allowAutomaticRomaji = true,
+): string {
+  const explicit = explicitRomaji?.trim();
+  if (explicit) return explicit;
+  return allowAutomaticRomaji ? automaticRomaji?.trim() ?? "" : "";
+}
+
 // Romanisasi satu potongan kana. Katakana digeser ke hiragana secara manual
 // dan ー diganti vokal sebelumnya, supaya コーヒー → "koohii", げーむ → "geemu",
 // serta huruf Latin (mis. "CD") tidak ikut diubah menjadi kana.
