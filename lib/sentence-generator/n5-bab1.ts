@@ -224,6 +224,14 @@ const TEMPORAL_PARTICLE_OR_SUFFIX_PREFIXES = [
   "に", "の", "から", "まで", "ごろ", "頃", "じゅう", "中",
 ];
 
+// Jika  は diikuti kata yang memang diawali bunyi は, misalnya はやく,
+// jangan keliru menganggap huruf pertama kata itu sebagai partikel topik.
+const COMMON_LEXICAL_HA_PREFIXES = [
+  "はや", "はじ", "はな", "はし", "はこ", "はた", "はん",
+  "はっ", "はる", "はれ", "はく", "はね", "はら", "はま",
+  "はむ", "はも", "はせ", "はと", "はう",
+];
+
 function normalizeJapaneseAnswerForComparison(value: string): string {
   return Array.from(value.normalize("NFKC"), (character) => {
     const codePoint = character.codePointAt(0) ?? 0;
@@ -256,7 +264,10 @@ function getJapaneseAnswerComparisonVariants(value: string): Set<string> {
     if (!matchingAlias) continue;
 
     let remainder = normalized.slice(matchingAlias.length);
-    if (remainder.startsWith("は")) {
+    if (
+      remainder.startsWith("は") &&
+      !COMMON_LEXICAL_HA_PREFIXES.some((prefix) => remainder.startsWith(prefix))
+    ) {
       remainder = remainder.slice(1);
     }
 
