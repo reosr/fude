@@ -487,6 +487,17 @@ function hasGrammarMarker(value: string, kanaValue: string, marker: string): boo
     return false;
   }
 
+  // 「なくて」 sebagai alasan tidak sama dengan 「なくても」 (meskipun tidak ...).
+  if (marker === "なくて" && (value.includes("なくても") || kanaValue.includes("なくても"))) {
+    return false;
+  }
+
+  // Pola N4 Bab 31 adalah 「まだ Vていません」. Bentuk 「Vていません」
+  // tanpa まだ sudah digunakan lebih awal untuk keadaan/kebiasaan negatif.
+  if (marker === "ていません" && !value.includes("まだ") && !kanaValue.includes("まだ")) {
+    return false;
+  }
+
   // Jangan membaca prefiks それ pada それから sebagai pola それ (Bab 2).
   if (marker === "それ" && (value.includes("それから") || kanaValue.includes("それから"))) {
     return false;
