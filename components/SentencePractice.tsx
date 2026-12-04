@@ -459,10 +459,19 @@ function findFutureGrammarPattern(
   const raw = normalizeAnswer(value);
   const kana = normalizeAnswer(toHiragana(toKana(value)));
 
+  // Bentuk negatif sopan kata benda ini sudah diajarkan di N5 Bab 1.
+  // Abaikan deteksi pola lain yang hanya kebetulan cocok dengan potongan
+  // di dalamnya, misalnya ません (Bab 4) atau せいで (N3 Bab 2) pada
+  // kalimat 「がくせいではありません」.
+  const isLearnedN5Bab1PoliteNegative =
+    currentLevel === "N5" &&
+    currentBab === 1 &&
+    (kana.endsWith("じゃありません") || kana.endsWith("ではありません"));
+
+  if (isLearnedN5Bab1PoliteNegative) return undefined;
+
   // Jangan tandai penanda grammar sebagai "belum dipelajari" jika bentuk yang
-  // sama sudah tercatat pada bab saat ini atau bab sebelumnya. Contohnya,
-  // じゃありません／ではありません sudah diajarkan di N5 Bab 1 dan muncul
-  // kembali sebagai bagian pola negatif な-adjektiva di bab berikutnya.
+  // sama sudah tercatat pada bab saat ini atau bab sebelumnya.
   const learnedMarkers = new Set(
     patterns
       .filter((pattern) =>
@@ -579,6 +588,39 @@ function diagnoseAnswer(
         futurePattern.bab + ".",
       patternLearningHint: futurePattern,
     });
+  }
+
+  if (
+    exercise.grammarIndex === 1 &&
+    (comparable.endsWith("じゃありません") || comparable.endsWith("ではありません")) &&
+    !/[^で]は/u.test(comparable)
+  ) {
+    const learnedNegativePattern = patterns.find((pattern) =>
+      pattern.level === currentLevel &&
+      pattern.bab === currentBab &&
+      pattern.markers.some((marker) =>
+        marker === "じゃありません" || marker === "ではありません",
+      ),
+    );
+
+    addDiagnosis(
+      "Pola negatif sudah benar, tetapi topik kalimat belum dicantumkan",
+      "じゃありません／ではありません adalah bentuk negatif sopan dan memang sudah dipelajari di " +
+        currentLevel + " Bab " + currentBab +
+        ". Namun, jawabanmu belum menyebutkan siapa atau apa yang sedang dibicarakan dengan partikel は. " +
+        "Untuk kalimat ini, tuliskan topik dan kata bendanya juga. Contoh: 「" +
+        exercise.answer.replace(/じゃありません/g, "ではありません") +
+        "」. Ragam bahasanya tetap sopan (丁寧体).",
+      learnedNegativePattern ? {
+        id: learnedNegativePattern.id,
+        level: learnedNegativePattern.level,
+        bab: learnedNegativePattern.bab,
+        pattern: learnedNegativePattern.pattern,
+        meaning: learnedNegativePattern.meaning,
+        register: learnedNegativePattern.register,
+        registerNote: learnedNegativePattern.registerNote,
+      } : undefined,
+    );
   }
 
   const topicParticle = exercise.grammarIndex === 4 ? "も" : "は";
