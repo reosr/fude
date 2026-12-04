@@ -1141,6 +1141,35 @@ async function main() {
     );
   }
 
+  const romajiReadingCases = [
+    ["douzo yoroshiku", "どうぞよろしく"],
+    ["konnichiwa", "こんにちは"],
+    ["konbanwa", "こんばんは"],
+    ["kin'en", "きんえん"],
+    ["nan'youbi", "なんようび"],
+    ["motte ikimasu", "もっていきます"],
+    ["niaimasu", "にあいます"],
+    ["katazukemasu", "かたづけます"],
+    ["nizukuri", "にづくり"],
+    ["oyasumi ni narimasu", "おやすみになります"],
+    ["e", "えっ"],
+  ];
+  for (const [romaji, kana] of romajiReadingCases) {
+    assert(
+      sentenceGenerator.normalizeKanaForExercise(romaji, kana) ===
+        sentenceGenerator.normalizeKanaForExercise(kana, kana),
+      "ROMAJI_COMMON_READING_VARIANT_REJECTED",
+      romaji + " → " + kana,
+      "Romaji harus tetap cocok dengan kana tanpa menyatukan mora bertetangga atau kehilangan aturan ん/は/づ.",
+      {
+        romaji,
+        kana,
+        converted: sentenceGenerator.normalizeKanaForExercise(romaji, kana),
+        expected: sentenceGenerator.normalizeKanaForExercise(kana, kana),
+      },
+    );
+  }
+
   const learnedN5B24Markers = ["てもらいます", "てもらいました", "てもらう", "てもらった"].map(normalize);
   assert(
     !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
