@@ -1,0 +1,302 @@
+[
+  {
+    "bab": 51,
+    "questions": [
+      {
+        "id": "b51-g1",
+        "type": "grammar",
+        "question": "Pola ようになる menunjukkan perubahan kemampuan atau kebiasaan. Lengkapi kalimat berikut.",
+        "sentence": "毎日練習したので、漢字が読める（ ___ ）なった。",
+        "answer": "ように",
+        "options": [
+          "ように",
+          "ことに",
+          "ために",
+          "ばかりに"
+        ],
+        "explanation": "Bentuk potensial 読める diikuti ようになる menyatakan perubahan kemampuan: sekarang menjadi bisa membaca kanji."
+      },
+      {
+        "id": "b51-g2",
+        "type": "grammar",
+        "question": "Pilih bentuk yang menyatakan usaha atau kebiasaan yang sengaja dijaga.",
+        "sentence": "健康のために、毎朝三十分歩くように（ ___ ）。",
+        "answer": "しています",
+        "options": [
+          "しています",
+          "なっています",
+          "決まっています",
+          "ばかりです"
+        ],
+        "explanation": "～ようにしています menyatakan usaha yang dilakukan secara sadar dan berulang untuk menjaga suatu kebiasaan."
+      },
+      {
+        "id": "b51-g3",
+        "type": "grammar",
+        "question": "Lengkapi kalimat dengan pola yang menyatakan keputusan atau pengaturan yang telah ditetapkan.",
+        "sentence": "来月から東京支店で働く（ ___ ）なりました。",
+        "answer": "ことに",
+        "options": [
+          "ことに",
+          "ように",
+          "ところに",
+          "ばかりに"
+        ],
+        "explanation": "～ことになりました menyatakan keputusan atau pengaturan yang telah ditetapkan, sering kali bukan keputusan pribadi pembicara."
+      },
+      {
+        "id": "b51-g4",
+        "type": "grammar",
+        "question": "Lengkapi kalimat dengan ungkapan dugaan kuat berdasarkan informasi yang diketahui.",
+        "sentence": "田中さんはもう家に帰っている（ ___ ）だから、電話してみよう。",
+        "answer": "はず",
+        "options": [
+          "はず",
+          "つもり",
+          "ところ",
+          "まま"
+        ],
+        "explanation": "～はずだ menyatakan bahwa sesuatu seharusnya benar berdasarkan alasan atau informasi yang dimiliki."
+      },
+      {
+        "id": "b51-g5",
+        "type": "grammar",
+        "question": "Pola ～たばかり menyatakan bahwa suatu kejadian baru saja berlangsung.",
+        "sentence": "この店は先月開店した（ ___ ）なので、まだ新しい。",
+        "answer": "ばかり",
+        "options": [
+          "ばかり",
+          "ところ",
+          "まま",
+          "うち"
+        ],
+        "explanation": "Kata kerja bentuk-た + ばかり menunjukkan bahwa kejadian baru saja terjadi menurut sudut pandang pembicara."
+      }
+    ]
+  },
+  {
+    "bab": 52,
+    "questions": [
+      {
+        "id": "b52-g1",
+        "type": "grammar",
+        "question": "Pilih pola sebab yang menunjukkan hasil positif atau rasa terima kasih.",
+        "sentence": "何度も練習した（ ___ ）、発表がうまくできた。",
+        "answer": "おかげで",
+        "options": [
+          "おかげで",
+          "せいで",
+          "ばかりに",
+          "ところで"
+        ],
+        "explanation": "～おかげで dipakai untuk menyebut sebab yang menghasilkan hal baik atau hasil yang disyukuri."
+      },
+      {
+        "id": "b52-g2",
+        "type": "grammar",
+        "question": "Lengkapi kalimat dengan pola yang berarti 'sesuai dengan'.",
+        "sentence": "説明書に書いてある（ ___ ）に、機械を操作してください。",
+        "answer": "とおり",
+        "options": [
+          "とおり",
+          "ついで",
+          "あまり",
+          "わり"
+        ],
+        "explanation": "～とおりに berarti melakukan sesuatu sesuai dengan contoh, instruksi, atau keadaan yang disebutkan."
+      },
+      {
+        "id": "b52-g3",
+        "type": "grammar",
+        "question": "Pilih pola yang menyatakan melakukan hal lain sekalian dalam kesempatan yang sama.",
+        "sentence": "駅へ行く（ ___ ）に、銀行でお金をおろした。",
+        "answer": "ついで",
+        "options": [
+          "ついで",
+          "たび",
+          "うち",
+          "せい"
+        ],
+        "explanation": "～ついでに menyatakan bahwa suatu tindakan tambahan dilakukan sekalian ketika ada keperluan utama."
+      },
+      {
+        "id": "b52-g4",
+        "type": "grammar",
+        "question": "Pilih kata yang menyatakan suatu tindakan dilakukan selama keadaan lain masih berlangsung.",
+        "sentence": "子どもが寝ている（ ___ ）に、夕食を作った。",
+        "answer": "間",
+        "options": [
+          "間",
+          "結果",
+          "理由",
+          "代わり"
+        ],
+        "explanation": "～間に menunjukkan bahwa suatu kejadian berlangsung dalam rentang waktu ketika keadaan atau kegiatan lain masih berlangsung."
+      },
+      {
+        "id": "b52-g5",
+        "type": "grammar",
+        "question": "Lengkapi pola yang menyatakan hendak melakukan sesuatu atau mulai berusaha melakukannya.",
+        "sentence": "彼は席を立とう（ ___ ）したが、電話が鳴った。",
+        "answer": "と",
+        "options": [
+          "と",
+          "に",
+          "で",
+          "を"
+        ],
+        "explanation": "Bentuk kehendak + とする menyatakan hendak melakukan sesuatu atau sedang berusaha memulainya."
+      }
+    ]
+  },
+  {
+    "bab": 53,
+    "questions": [
+      {
+        "id": "b53-g1",
+        "type": "grammar",
+        "question": "Pilih bentuk yang berarti melakukan sesuatu tanpa melakukan tindakan sebelumnya.",
+        "sentence": "朝ご飯を食べ（ ___ ）、学校へ行った。",
+        "answer": "ずに",
+        "options": [
+          "ずに",
+          "ながら",
+          "たびに",
+          "そうに"
+        ],
+        "explanation": "～ずに berarti 'tanpa melakukan ...'. Untuk 食べる, bentuknya adalah 食べずに."
+      },
+      {
+        "id": "b53-g2",
+        "type": "grammar",
+        "question": "Lengkapi kalimat dengan pola yang digunakan untuk memberi nasihat kuat.",
+        "sentence": "大切な約束は守る（ ___ ）です。",
+        "answer": "べき",
+        "options": [
+          "べき",
+          "わけ",
+          "はず",
+          "まま"
+        ],
+        "explanation": "Kata kerja bentuk kamus + べきだ menyatakan hal yang seharusnya dilakukan atau kewajiban dari sudut pandang pembicara."
+      },
+      {
+        "id": "b53-g3",
+        "type": "grammar",
+        "question": "Pilih ungkapan yang menunjukkan kritik karena seseorang melakukan sesuatu yang bertentangan dengan keadaan atau harapan.",
+        "sentence": "彼は何も知らない（ ___ ）、全部分かったように話している。",
+        "answer": "くせに",
+        "options": [
+          "くせに",
+          "おかげで",
+          "ついでに",
+          "とおりに"
+        ],
+        "explanation": "～くせに menyatakan kritik atau ketidakpuasan: padahal tidak tahu apa-apa, dia berbicara seolah-olah tahu semuanya."
+      },
+      {
+        "id": "b53-g4",
+        "type": "grammar",
+        "question": "Pilih pola yang menunjukkan sudut pandang atau penilaian seseorang.",
+        "sentence": "私に（ ___ ）、家族と過ごす時間が一番大切だ。",
+        "answer": "とって",
+        "options": [
+          "とって",
+          "対して",
+          "よって",
+          "つれて"
+        ],
+        "explanation": "～にとって berarti 'bagi ...' dan menunjukkan sudut pandang atau penilaian pihak yang disebutkan."
+      },
+      {
+        "id": "b53-g5",
+        "type": "grammar",
+        "question": "Lengkapi kalimat pasif dengan pola yang menunjukkan pelaku atau pihak yang melakukan tindakan.",
+        "sentence": "この建物は有名な建築家（ ___ ）設計された。",
+        "answer": "によって",
+        "options": [
+          "によって",
+          "にとって",
+          "について",
+          "に限って"
+        ],
+        "explanation": "Dalam kalimat pasif, ～によって dapat menandai pelaku yang melakukan tindakan, khususnya pada karya atau hasil ciptaan."
+      }
+    ]
+  },
+  {
+    "bab": 54,
+    "questions": [
+      {
+        "id": "b54-g1",
+        "type": "grammar",
+        "question": "Pilih pola yang berarti bahwa sesuatu belum tentu selalu benar.",
+        "sentence": "高い商品だからといって、必ず品質が良い（ ___ ）は限らない。",
+        "answer": "とは",
+        "options": [
+          "とは",
+          "ので",
+          "なら",
+          "ほど"
+        ],
+        "explanation": "～とは限らない menyatakan bahwa sesuatu tidak selalu benar atau belum tentu terjadi, meskipun ada alasan untuk mengiranya."
+      },
+      {
+        "id": "b54-g2",
+        "type": "grammar",
+        "question": "Lengkapi pola yang menyatakan suatu kejadian terjadi tepat setelah tindakan lain selesai.",
+        "sentence": "ドアを開けた（ ___ ）、猫が外へ飛び出した。",
+        "answer": "とたんに",
+        "options": [
+          "とたんに",
+          "最中に",
+          "以来",
+          "末に"
+        ],
+        "explanation": "～たとたん（に） menunjukkan bahwa kejadian berikutnya berlangsung seketika setelah tindakan pertama terjadi."
+      },
+      {
+        "id": "b54-g3",
+        "type": "grammar",
+        "question": "Pilih pola yang menyatakan suatu tindakan sedang berlangsung tepat pada waktu tertentu.",
+        "sentence": "今、会議の（ ___ ）なので、後でこちらから電話します。",
+        "answer": "最中",
+        "options": [
+          "最中",
+          "結果",
+          "以来",
+          "末"
+        ],
+        "explanation": "～最中に／最中だ menyatakan bahwa suatu kegiatan sedang berlangsung pada saat itu."
+      },
+      {
+        "id": "b54-g4",
+        "type": "grammar",
+        "question": "Pilih pola yang berarti 'sejak ...' dan menunjukkan keadaan yang terus berlanjut.",
+        "sentence": "日本に来て（ ___ ）、毎朝電車で通学しています。",
+        "answer": "以来",
+        "options": [
+          "以来",
+          "とたん",
+          "最中",
+          "ついで"
+        ],
+        "explanation": "～て以来 menyatakan bahwa sejak suatu peristiwa terjadi, keadaan atau kebiasaan tertentu terus berlanjut."
+      },
+      {
+        "id": "b54-g5",
+        "type": "grammar",
+        "question": "Lengkapi pola perbandingan yang menyatakan bahwa semakin sering berlatih, semakin mahir seseorang.",
+        "sentence": "練習すればする（ ___ ）、上手になります。",
+        "answer": "ほど",
+        "options": [
+          "ほど",
+          "だけ",
+          "しか",
+          "まで"
+        ],
+        "explanation": "～ば～ほど berarti 'semakin ..., semakin ...'. Bentuk pertama memakai bentuk-ば dan bagian kedua memakai ほど."
+      }
+    ]
+  }
+]
