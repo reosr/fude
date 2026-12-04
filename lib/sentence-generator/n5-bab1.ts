@@ -244,7 +244,7 @@ export interface SentenceVocabularyTerm {
 export function getN5Bab1VocabularyTermsForExercise(
   exercise: SentenceExercise,
 ): SentenceVocabularyTerm[] {
-  return getAvailableCatalogEntries([] as SentenceGeneratorVocabEntry[])
+  return vocabularyCatalog.entries
     .filter((entry) => exercise.answer.includes(entry.word) && entry.word.length > 1 && !entry.word.includes("～"))
     .map(({ word, kana, meaning }) => ({ word, kana, meaning }));
 }
