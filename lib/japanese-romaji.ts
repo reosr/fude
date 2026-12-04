@@ -92,7 +92,7 @@ function getRomajiPartsForRubySpan(
 
   // A ruby span without explicit spaces normally represents one lexical
   // word. Do not split compounds such as 誕生日 into artificial fragments.
-  if (!/\\s/u.test(surface)) return null;
+  if (!/\s/u.test(surface)) return null;
 
   const surfaceParts = Array.from(segmenter.segment(surface))
     .filter((part) => /\S/u.test(part.segment))
@@ -210,7 +210,7 @@ function groupRubySpansByLexicalWord(
     .sort((a, b) => a.start - b.start);
 
   const ranges = Array.from(segmenter.segment(source.surface))
-    .filter((part) => /\\S/u.test(part.segment))
+    .filter((part) => /\S/u.test(part.segment))
     .map((part) => ({
       start: part.index,
       end: part.index + part.segment.length,
