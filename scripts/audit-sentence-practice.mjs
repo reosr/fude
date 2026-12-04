@@ -1501,6 +1501,18 @@ async function main() {
       expected: "namae o kakanakute mo ii desu.",
     },
     {
+      id: "MINNA_BENKYOU_SURU_DICTIONARY_FORM",
+      surface: "勉強する。",
+      ruby: [["勉強", "べんきょう"]],
+      expected: "benkyou suru.",
+    },
+    {
+      id: "MINNA_BENKYOU_SUREBA_CONDITIONAL",
+      surface: "勉強すれば。",
+      ruby: [["勉強", "べんきょう"]],
+      expected: "benkyou sureba.",
+    },
+    {
       id: "MINNA_BENKYOU_SHIMASHITA_POLITE_PAST",
       surface: "勉強しました。",
       ruby: [["勉強", "べんきょう"]],
