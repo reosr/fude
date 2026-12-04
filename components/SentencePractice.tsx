@@ -13,6 +13,7 @@ import {
   type SentenceGeneratorVocabEntry,
   type SentenceExercise,
   inferSentenceType,
+  normalizeKanaForExercise,
 } from "@/lib/sentence-generator/n5-bab1";
 import { buildChapterExampleExercisePool } from "@/lib/sentence-generator/chapter-examples";
 
@@ -129,8 +130,8 @@ function normalizeAnswer(value: string): string {
  * jadi ubah kembali menjadi は hanya pada posisi partikel topik yang diharapkan.
  */
 function normalizeKanaSubmission(value: string, exercise: SentenceExercise): string {
-  let converted = normalizeAnswer(toHiragana(toKana(value)));
-  const expectedKana = normalizeAnswer(exercise.answerKana);
+  let converted = normalizeKanaForExercise(value, exercise.answerKana);
+  const expectedKana = normalizeKanaForExercise(exercise.answerKana, exercise.answerKana);
   const topicParticleIndex = expectedKana.indexOf("は");
 
   if (topicParticleIndex > 0) {
@@ -189,7 +190,7 @@ function checkAnswer(value: string, exercise: SentenceExercise): boolean {
   const kanaMatch = exercise.acceptedKanaAnswers.some(
     (answer) =>
       normalizeAnswer(answer) === submitted ||
-      normalizeAnswer(answer) === convertedKana,
+      normalizeKanaForExercise(answer, exercise.answerKana) === convertedKana,
   );
 
   return exactJapaneseMatch || kanaMatch;
@@ -487,6 +488,53 @@ function hasGrammarMarker(value: string, kanaValue: string, marker: string): boo
   return true;
 }
 
+function hasUncoveredMarkerOccurrence(
+  text: string,
+  marker: string,
+  learnedMarkers: string[],
+): boolean {
+  if (!text || !marker) return false;
+
+  let position = text.indexOf(marker);
+  while (position >= 0) {
+    const end = position + marker.length;
+    const coveredByLearnedPattern = learnedMarkers.some((learned) => {
+      if (learned.length <= marker.length || !learned.includes(marker)) return false;
+
+      let learnedPosition = text.indexOf(learned);
+      while (learnedPosition >= 0) {
+        const learnedEnd = learnedPosition + learned.length;
+        if (position >= learnedPosition && end <= learnedEnd) return true;
+        learnedPosition = text.indexOf(learned, learnedPosition + 1);
+      }
+
+      return false;
+    });
+
+    if (!coveredByLearnedPattern) return true;
+    position = text.indexOf(marker, position + 1);
+  }
+
+  return false;
+}
+
+function isUncoveredFutureGrammarMarker(
+  raw: string,
+  kana: string,
+  marker: string,
+  learnedMarkers: Set<string>,
+): boolean {
+  const learnedRaw = [...learnedMarkers].map(normalizeAnswer);
+  const learnedKana = [...learnedMarkers].map((item) =>
+    normalizeAnswer(toHiragana(toKana(item))),
+  );
+  const markerRaw = normalizeAnswer(marker);
+  const markerKana = normalizeAnswer(toHiragana(toKana(marker)));
+
+  return hasUncoveredMarkerOccurrence(raw, markerRaw, learnedRaw) ||
+    hasUncoveredMarkerOccurrence(kana, markerKana, learnedKana);
+}
+
 function findFutureGrammarPattern(
   value: string,
   patterns: ReturnType<typeof getSentenceGeneratorGrammarPatterns>,
@@ -525,7 +573,8 @@ function findFutureGrammarPattern(
       pattern.markers
         .filter((marker) =>
           !learnedMarkers.has(normalizeAnswer(marker)) &&
-          hasGrammarMarker(raw, kana, marker),
+          hasGrammarMarker(raw, kana, marker) &&
+          isUncoveredFutureGrammarMarker(raw, kana, marker, learnedMarkers),
         )
         .map((marker) => ({ pattern, marker })),
     )
