@@ -960,6 +960,7 @@ const findWordAt = (index: number): string | null => {
           {(isKanaBab || (Array.isArray(babData.vocab) && babData.vocab.length > 0)) && (
           <div className="space-y-4">
             <h4 className="font-bold text-lg text-[#EAE6DD]">{isKanaBab ? "Daftar Huruf" : "Kosakata Baru"}</h4>
+            {babData.vocabAttribution && <p className="text-[11px] leading-relaxed text-[#817A73]">{babData.vocabAttribution}</p>}
             
             {isKanaBab ? (
               <>
