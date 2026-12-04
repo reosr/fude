@@ -15,6 +15,7 @@ import {
   type SentenceExercise,
   inferSentenceType,
   normalizeKanaForExercise,
+  promptRequestsFirstPerson,
   hasUncoveredGrammarMarkerOccurrence,
   isIuVerbInflection,
 } from "@/lib/sentence-generator/n5-bab1";
@@ -192,7 +193,7 @@ function checkAnswer(value: string, exercise: SentenceExercise): boolean {
   // 私は boleh ditambahkan/dihilangkan hanya jika terjemahan soal memang
   // menyebut subjek orang pertama ("saya" atau "aku").
   const comparisonOptions = {
-    allowOptionalFirstPersonTopic: /(?:^|\\s)(?:saya|aku)\\b/iu.test(exercise.prompt),
+    allowOptionalFirstPersonTopic: promptRequestsFirstPerson(exercise.prompt),
   };
 
   const exactJapaneseMatch = exercise.acceptedAnswers.some(
