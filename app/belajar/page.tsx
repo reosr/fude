@@ -913,6 +913,29 @@ const findWordAt = (index: number): string | null => {
                     </div>
                   )}
                   {g.explanation && <div className="text-sm text-[#A3A099] leading-relaxed mb-4 border-l-2 border-[#33312E] pl-3"><JapaneseReading html={formatGrammarNotation(g.explanation)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm text-[#A3A099] leading-relaxed" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" /></div>}
+                  {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
+                    <div className="my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
+                      {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span>{g.nuance}</p>}
+                      {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span>{g.memo}</p>}
+                      {g.register && <p><span className="font-bold text-[#D6AD4F]">Konteks pemakaian: </span>{g.register}</p>}
+                      {Array.isArray(g.compare) && g.compare.length > 0 && (
+                        <div className="space-y-2">
+                          <p className="font-bold text-[#D6AD4F]">Perbandingan dengan pola mirip</p>
+                          {g.compare.map((item: any, compareIndex: number) => (
+                            <p key={compareIndex}><span className="font-semibold text-[#EAE6DD]">{item.with}: </span>{item.diff}</p>
+                          ))}
+                        </div>
+                      )}
+                      {Array.isArray(g.mistakes) && g.mistakes.length > 0 && (
+                        <div>
+                          <p className="mb-1 font-bold text-[#D6AD4F]">Kesalahan yang perlu dihindari</p>
+                          <ul className="list-disc space-y-1 pl-5">
+                            {g.mistakes.map((mistake: string, mistakeIndex: number) => <li key={mistakeIndex}>{mistake}</li>)}
+                          </ul>
+                        </div>
+                      )}
+                    </div>
+                  )}
                   <div className="space-y-3 mt-4">
                     {g.examples && g.examples.map((ex: any, index: number) => (
                       <div key={index} className="bg-[#121110]/50 rounded-lg p-4 text-sm border border-[#33312E]/50">
