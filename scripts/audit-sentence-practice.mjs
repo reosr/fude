@@ -147,7 +147,18 @@ function hasMarker(raw, kana, marker, sentenceGenerator) {
   )) {
     return false;
   }
-  if (marker === "しか" && (raw.includes("欲しかった") || kana.includes("ほしかった"))) {
+  if (marker === "しか" && (
+    raw.includes("欲しかった") ||
+    kana.includes("ほしかった") ||
+    raw.includes("しかった") ||
+    kana.includes("しかった")
+  )) {
+    return false;
+  }
+  if (marker === "かける" && (raw.includes("出かける") || kana.includes("でかける"))) {
+    return false;
+  }
+  if (marker === "として" && (raw.includes("としてしま") || kana.includes("としてしま"))) {
     return false;
   }
   if (marker === "みたいです" && (raw.includes("住みたいです") || kana.includes("すみたいです"))) {
@@ -1179,6 +1190,24 @@ async function main() {
     "欲しかった adalah bentuk lampau dari ほしい, bukan partikel しか.",
   );
   assert(
+    !hasMarker(normalize("昨日は忙しかったんです"), normalize("きのうはいそがしかったんです"), "しか", sentenceGenerator),
+    "ISOGASHIKATTA_SHIKA_FALSE_POSITIVE",
+    "N4 Bab 26 → N4 Bab 27",
+    "しかった pada 忙しかった adalah akhiran い-adjektiva lampau, bukan partikel しか.",
+  );
+  assert(
+    !hasMarker(normalize("出かける前に薬を飲んどきます"), normalize("でかけるまえにくすりをのんどきます"), "かける", sentenceGenerator),
+    "DEKAKERU_N3_KAKERU_FALSE_POSITIVE",
+    "N4 Bab 30 → N3 Bab 1",
+    "出かける berarti pergi keluar; bukan bentuk ます-stem + かける.",
+  );
+  assert(
+    !hasMarker(normalize("ケーキを落としてしまいました"), normalize("けーきをおとしてしまいました"), "として", sentenceGenerator),
+    "OTOSHITE_TOSHITЕ_FALSE_POSITIVE",
+    "N4 Bab 29 → N3 Bab 3",
+    "落としてしまいました adalah てしまう dari 落とす, bukan Nとして.",
+  );
+  assert(
     !hasMarker(normalize("山田さんは何と言いましたか"), normalize("やまださんはなんといいましたか"), "何と読みます", sentenceGenerator),
     "NANTO_IIMASHITA_FALSE_READING_MARKER",
     "N5 Bab 21 → N4 Bab 33",
@@ -1228,6 +1257,10 @@ async function main() {
   const n4Bab44Change = markerRegistry.get("n4-b44-228");
   const n4Bab44Choice = markerRegistry.get("n4-b44-229");
   const n4Bab50Humble = markerRegistry.get("n4-b50-254");
+  const n4Bab29Completion = markerRegistry.get("n4-b29-157");
+  const n4Bab30StateResult = markerRegistry.get("n4-b30-160");
+  const n4Bab30StateTopic = markerRegistry.get("n4-b30-161");
+  const n4Bab30LeaveState = markerRegistry.get("n4-b30-163");
   const n5Bab24ReceivingHelp = markerRegistry.get("n5-b24-132");
   const n5Chapter9 = chapters.find((chapter) => chapter.level === "N5" && chapter.bab === 9);
   const n5Chapter9GrammarText = (n5Chapter9?.grammar ?? [])
@@ -1263,6 +1296,26 @@ async function main() {
     "N4_B50_MARKERS_TOO_BROAD",
     "N4 Bab 50",
     "Kenjougo Bab 50 harus dideteksi melalui bentuk o/go + kata kerja, bukan します secara umum.",
+  );
+  assert(
+    n4Bab29Completion?.markers?.includes("てしまいます") &&
+      n4Bab29Completion.markers.includes("てしまいました"),
+    "N4_B29_TE_SHIMAU_MARKERS_MISSING",
+    "N4 Bab 29",
+    "てしまいます／てしまいました harus tercatat sebagai materi yang sudah dipelajari di Bab 29.",
+  );
+  assert(
+    n4Bab30StateResult?.markers?.includes("書いてあります") &&
+      n4Bab30StateTopic?.markers?.includes("書いてあります"),
+    "N4_B30_TEARU_MARKERS_MISSING",
+    "N4 Bab 30",
+    "てあります (termasuk 書いてあります) harus tercatat sebagai materi Bab 30 sebelum pendeteksi Bab 33.",
+  );
+  assert(
+    n4Bab30LeaveState?.markers?.includes("そのままにしといてください"),
+    "N4_B30_SONOMAMA_VARIANT_MISSING",
+    "N4 Bab 30",
+    "Variasi percakapan そのままにしといてください harus dikenali sebagai bentuk yang sedang dipelajari.",
   );
   assert(
     n4Bab44Change?.markers?.includes("くします") &&
