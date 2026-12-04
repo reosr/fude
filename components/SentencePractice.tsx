@@ -523,6 +523,43 @@ function hasGrammarMarker(value: string, kanaValue: string, marker: string): boo
     return false;
   }
 
+  // 前に + あります／います pada pola lokasi (駅の前にあります) bukan "sebelum".
+  if (marker === "前に" && (
+    (value.includes("の前に") || kanaValue.includes("のまえに")) &&
+    (value.endsWith("あります") || value.endsWith("います") ||
+      kanaValue.endsWith("あります") || kanaValue.endsWith("います"))
+  )) {
+    return false;
+  }
+
+  // XとYの間に pada konteks lokasi berarti "di antara X dan Y", bukan rentang waktu N3.
+  if (marker === "の間に" && (
+    /と.+の間に/u.test(value) ||
+    /と.+のあいだに/u.test(kanaValue)
+  )) {
+    return false;
+  }
+
+  // 欲しかった adalah bentuk lampau dari ほしい, bukan partikel pembatas しか.
+  if (marker === "しか" && (value.includes("欲しかった") || kanaValue.includes("ほしかった"))) {
+    return false;
+  }
+
+  // 「何と言いましたか」 menanyakan apa yang dikatakan, bukan cara membaca tulisan.
+  if (marker === "何と読みます" && (value.includes("何と言いました") || kanaValue.includes("なんといいました"))) {
+    return false;
+  }
+
+  // 「住みたいです」 adalah keinginan tinggal (N5 たい), bukan "seperti/tampaknya".
+  if (marker === "みたいです" && (value.includes("住みたいです") || kanaValue.includes("すみたいです"))) {
+    return false;
+  }
+
+  // 「さんです」 mengandung urutan bunyi んです, tetapi bukan pola penjelasan N4.
+  if (marker === "んです" && (value.includes("さんです") || kanaValue.includes("さんです"))) {
+    return false;
+  }
+
   // Jangan membaca prefiks それ pada それから sebagai pola それ (Bab 2).
   if (marker === "それ" && (value.includes("それから") || kanaValue.includes("それから"))) {
     return false;
