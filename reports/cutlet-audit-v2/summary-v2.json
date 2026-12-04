@@ -1,0 +1,28 @@
+{
+  "audit_version": 2,
+  "method": "Compare UniDic kana readings directly to Fude kana/furigana; vocabulary romaji checked using standalone kana-to-Hepburn conversion.",
+  "vocab": {
+    "total": 1035,
+    "audited": 1001,
+    "cutlet_reading_differs": 40,
+    "stored_romaji_differs_from_kana": 40,
+    "placeholder_skipped": 34
+  },
+  "minna_examples": {
+    "total_examples": 1247,
+    "with_ruby": 1235,
+    "comparable_full_ruby": 1235,
+    "cutlet_reading_differs": 234,
+    "without_ruby_skipped": 12,
+    "partial_ruby_skipped": 0
+  },
+  "jlpt": {
+    "all_japanese_strings_seen": 4684,
+    "ruby_strings_audited": 2235,
+    "comparable_full_ruby": 2169,
+    "cutlet_reading_differs": 347,
+    "partial_ruby_skipped": 66,
+    "no_ruby_skipped": 2449
+  },
+  "note": "A mismatch is a candidate for review, not automatically an error in Fude. Fude kana/furigana remains the source of truth."
+}
