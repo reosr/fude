@@ -109,7 +109,7 @@ function hasMarker(raw, kana, marker) {
   return true;
 }
 
-function findPotentialFutureMarker(example, currentChapter, patterns) {
+function findPotentialFutureMarker(example, currentChapter, patterns, sentenceGenerator) {
   const raw = normalize(stripHtml(example));
   const kana = normalize(exampleReadings(example));
 
@@ -135,9 +135,16 @@ function findPotentialFutureMarker(example, currentChapter, patterns) {
     )
     .flatMap((pattern) =>
       (pattern.markers ?? [])
-        .filter((marker) =>
-          !learnedMarkers.has(normalize(marker)) && hasMarker(raw, kana, marker),
-        )
+        .filter((marker) => {
+          if (learnedMarkers.has(normalize(marker)) || !hasMarker(raw, kana, marker)) {
+            return false;
+          }
+          return sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+            raw,
+            normalize(marker),
+            [...learnedMarkers],
+          );
+        })
         .map((marker) => ({ pattern, marker })),
     )
     .sort((left, right) =>
@@ -1048,7 +1055,12 @@ async function main() {
   for (const chapter of chapters) {
     for (const grammar of chapter.grammar) {
       for (const example of grammar.examples ?? []) {
-        const match = findPotentialFutureMarker(example.kanji, chapter, recognitionPatterns);
+        const match = findPotentialFutureMarker(
+          example.kanji,
+          chapter,
+          recognitionPatterns,
+          sentenceGenerator,
+        );
         if (!match) continue;
         collisionCount += 1;
         const groupKey = [
@@ -1137,7 +1149,9 @@ async function main() {
       "- " + batch.from + "–" + batch.to +
       " | " + batch.grammarPatterns + " pola | " + batch.sourceExamples +
       " contoh | " + batch.generatedExercises + " latihan | " +
-      batch.vocabularyEntries + " kosakata | duplikat " + batch.duplicateVocabulary,
+      batch.vocabularyEntries + " kosakata | " +
+      batch.statements + " pernyataan / " + batch.questions + " pertanyaan / " +
+      batch.conjugations + " konjugasi | duplikat " + batch.duplicateVocabulary,
     );
   }
   console.log("Kandidat benturan marker grammar: " + metrics.potentialGrammarMarkerCollisions + " contoh / " + metrics.uniqueCollisionGroups + " kelompok");
@@ -1151,6 +1165,13 @@ async function main() {
           item.detectedAt + " (" + item.count + " contoh)",
       );
       console.log("  Contoh: " + stripHtml(item.examples[0] ?? ""));
+    }
+  }
+
+  if (warnings.length > 0) {
+    console.log("\nPeringatan untuk ditinjau:");
+    for (const issue of warnings) {
+      console.log("- [" + issue.code + "] " + issue.location + ": " + issue.message);
     }
   }
 
