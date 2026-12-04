@@ -30,3 +30,33 @@ export function setProgress(bab: number): void {
     // Progres tetap bisa dibaca dari state halaman selama sesi berjalan.
   }
 }
+
+const N3_PROGRESS_KEY = "fude_progress_n3";
+
+export function getN3Progress(): number {
+  if (typeof window === "undefined") return 1;
+
+  try {
+    const saved = localStorage.getItem(N3_PROGRESS_KEY);
+    if (saved === null || !/^\\d+$/.test(saved)) return 1;
+
+    const chapter = Number(saved);
+    return Number.isSafeInteger(chapter)
+      ? Math.min(5, Math.max(1, chapter))
+      : 1;
+  } catch {
+    return 1;
+  }
+}
+
+export function setN3Progress(chapter: number): void {
+  if (typeof window === "undefined") return;
+  if (!Number.isSafeInteger(chapter) || chapter < 1) return;
+
+  try {
+    localStorage.setItem(N3_PROGRESS_KEY, String(Math.min(5, chapter)));
+    notifyFudeLocalDataChanged(N3_PROGRESS_KEY);
+  } catch {
+    // Progres N3 tetap tampil selama sesi berjalan.
+  }
+}
