@@ -1,6 +1,7 @@
 import catalog from "@/data/sentence-generator/n5-bab1-vocabulary.json";
 import vocabularyLexiconData from "@/data/sentence-generator/vocabulary-lexicon.json";
 import grammarPatternLexiconData from "@/data/sentence-generator/grammar-pattern-lexicon.json";
+import { toHiragana, toKana } from "wanakana";
 
 interface VocabularyLexiconEntry {
   word: string;
@@ -56,6 +57,77 @@ export function inferSentenceType(value: string): Exclude<SentenceType, "transfo
 
   const withoutEndingPunctuation = text.replace(/[。.!！?？\s]+$/u, "");
   return /か$/u.test(withoutEndingPunctuation) ? "question" : "statement";
+}
+
+const HIRAGANA_VOWELS: Record<string, string> = {
+  あ: "a", ぁ: "a", か: "a", さ: "a", た: "a", な: "a", は: "a", ま: "a", や: "a", ら: "a", わ: "a",
+  が: "a", ざ: "a", だ: "a", ば: "a", ぱ: "a", ゃ: "a",
+  い: "i", ぃ: "i", き: "i", し: "i", ち: "i", に: "i", ひ: "i", み: "i", り: "i",
+  ぎ: "i", じ: "i", ぢ: "i", び: "i", ぴ: "i",
+  う: "u", ぅ: "u", く: "u", す: "u", つ: "u", ぬ: "u", ふ: "u", む: "u", ゆ: "u", る: "u",
+  ぐ: "u", ず: "u", づ: "u", ぶ: "u", ぷ: "u", ゔ: "u", ゅ: "u",
+  え: "e", ぇ: "e", け: "e", せ: "e", て: "e", ね: "e", へ: "e", め: "e", れ: "e",
+  げ: "e", ぜ: "e", で: "e", べ: "e", ぺ: "e",
+  お: "o", ぉ: "o", こ: "o", そ: "o", と: "o", の: "o", ほ: "o", も: "o", よ: "o", ろ: "o",
+  ご: "o", ぞ: "o", ど: "o", ぼ: "o", ぽ: "o", ょ: "o",
+};
+
+function collapseLongVowelKana(value: string): string {
+  const chars = Array.from(value);
+  let result = "";
+
+  for (let index = 0; index < chars.length; index += 1) {
+    const current = chars[index];
+    const next = chars[index + 1];
+    const currentVowel = HIRAGANA_VOWELS[current];
+    const nextVowel = HIRAGANA_VOWELS[next];
+
+    result += current;
+
+    const isLongVowel = currentVowel && (
+      nextVowel === currentVowel ||
+      (currentVowel === "e" && next === "い") ||
+      (currentVowel === "o" && next === "う")
+    );
+
+    if (isLongVowel) {
+      result = result.slice(0, -1) + current + "ー";
+      index += 1;
+    }
+  }
+
+  return result;
+}
+
+/**
+ * Normalisasi jawaban untuk pencocokan kana/Romaji.
+ * - "wo" dan "o" yang berdiri sendiri diterima untuk partikel を.
+ * - Romaji ou/oo/ō dan bentuk kana vokal panjang disetarakan.
+ * Penggantian "o" hanya dilakukan pada token mandiri dan hanya jika jawaban
+ * target memang memiliki partikel を.
+ */
+export function normalizeKanaForExercise(value: string, expectedKana: string): string {
+  const expected = toHiragana(toKana(expectedKana));
+  let input = value.normalize("NFKC");
+
+  if (/[a-zāīūēō]/iu.test(input)) {
+    input = input
+      .replace(/ā/giu, "aa")
+      .replace(/ī/giu, "ii")
+      .replace(/ū/giu, "uu")
+      .replace(/ē/giu, "ei")
+      .replace(/ō/giu, "ou");
+
+    if (expected.includes("を")) {
+      input = input.replace(/(^|[\s、,])o(?=$|[\s、,.!?])/giu, "$1wo");
+    }
+  }
+
+  const kana = toHiragana(toKana(input));
+  return collapseLongVowelKana(kana)
+    .normalize("NFKC")
+    .toLocaleLowerCase("ja-JP")
+    .replace(/[\s、。！？?!,.・:;「」『』（）()]/gu, "");
 }
 
 export interface SentenceExercise {
