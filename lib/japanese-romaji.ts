@@ -41,8 +41,8 @@ const ROMAJI_PARTICLES = new Set([
 // Compound postpositions that begin with に must keep に as its own romaji unit:
 // 日本語について -> nihongo ni tsuite; 先生に対して -> sensei ni taishite.
 const ROMAJI_NI_COMPOUND_PARTICLES = new Set([
-  "ついて", "とって", "よって", "対して", "対する", "関して", "関する",
-  "おいて", "おける", "わたって",
+  "ついて", "とって", "よって", "よる", "対して", "対する", "関して", "関する",
+  "おいて", "おける", "つれて", "わたって", "わたる",
 ]);
 
 const ROMAJI_NON_OKURIGANA_TOKENS = new Set([
@@ -449,6 +449,36 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
 
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
+
+      // 「にもかかわらず」は に／も／かかわらず の境界を保つ。
+      if (surface === "にもかかわらず") {
+        pushToken("に", tokenStart, tokenStart + 1);
+        pushToken("も", tokenStart + 1, tokenStart + 2);
+        pushToken("かかわらず", tokenStart + 2, tokenEnd);
+        continue;
+      }
+
+      // 「にし + て」は に + して。ようにしています／にしては などに対応。
+      if (surface === "にし" && ["て", "ては"].includes(raw[index + 1]?.segment ?? "")) {
+        pushToken("に", tokenStart, tokenStart + 1);
+        pushToken("し", tokenStart + 1, tokenEnd);
+        continue;
+      }
+
+      // 「とい + って／えば」は と + いって／いえば。
+      if (surface === "とい" && ["って", "えば", "った"].includes(raw[index + 1]?.segment ?? "")) {
+        pushToken("と", tokenStart, tokenStart + 1);
+        pushToken("い", tokenStart + 1, tokenEnd);
+        continue;
+      }
+
+      // 「とともに」は と／とも／に の3単位を保つ。
+      if (surface === "とともに") {
+        pushToken("と", tokenStart, tokenStart + 1);
+        pushToken("とも", tokenStart + 1, tokenStart + 3);
+        pushToken("に", tokenStart + 3, tokenEnd);
+        continue;
+      }
 
       // Pisahkan に dari compound postposition yang kadang dianggap satu token.
       // Contoh: 日本語について -> nihongo ni tsuite; 私にとって -> watashi ni totte.
