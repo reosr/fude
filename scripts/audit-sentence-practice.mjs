@@ -1169,7 +1169,19 @@ async function main() {
   const n4Bab41Giving = markerRegistry.get("n4-b41-213");
   const n4Bab44Change = markerRegistry.get("n4-b44-228");
   const n4Bab44Choice = markerRegistry.get("n4-b44-229");
+  const n4Bab50Humble = markerRegistry.get("n4-b50-254");
   const n5Bab24ReceivingHelp = markerRegistry.get("n5-b24-132");
+  const n5Chapter9 = chapters.find((chapter) => chapter.level === "N5" && chapter.bab === 9);
+  const n5Chapter9GrammarText = (n5Chapter9?.grammar ?? [])
+    .flatMap((grammar) => grammar.examples ?? [])
+    .map((example) => String(example.kanji ?? "").replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/giu, ""))
+    .join(" ");
+  assert(
+    !n5Chapter9GrammarText.includes("たいです"),
+    "N5_B09_USES_FUTURE_TAI_GRAMMAR",
+    "N5 Bab 9",
+    "Contoh alasan di Bab 9 tidak boleh memakai たいです yang baru diajarkan di Bab 13.",
+  );
   const n5Bab9Existence = markerRegistry.get("n5-b9-58");
   const n5Bab5Birthday = markerRegistry.get("n5-b5-29");
   const n4Bab31NotYet = markerRegistry.get("n4-b31-167");
@@ -1182,6 +1194,14 @@ async function main() {
     "N4_B35_ADVICE_MARKER_MISSING",
     "N4 Bab 35",
     "Bentuk どうすればいいですか / どう読めばいいですか harus diregistrasi pada bab yang mengajarkannya.",
+  );
+  assert(
+    n4Bab50Humble?.markers?.includes("お持ちします") &&
+      n4Bab50Humble.markers.includes("ご案内します") &&
+      !n4Bab50Humble.markers.includes("します"),
+    "N4_B50_MARKERS_TOO_BROAD",
+    "N4 Bab 50",
+    "Kenjougo Bab 50 harus dideteksi melalui bentuk o/go + kata kerja, bukan します secara umum.",
   );
   assert(
     n4Bab44Change?.markers?.includes("くします") &&
