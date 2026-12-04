@@ -72,6 +72,71 @@
       "id": "thanks-and-apologies",
       "label": "Terima kasih dan permintaan maaf",
       "description": "Ungkapan kesopanan sehari-hari."
+    },
+    {
+      "id": "seasons",
+      "label": "Musim",
+      "description": "Kosakata tentang musim dan perubahan musim."
+    },
+    {
+      "id": "weather",
+      "label": "Cuaca",
+      "description": "Keadaan cuaca dan fenomena alam."
+    },
+    {
+      "id": "calendar-and-time",
+      "label": "Waktu dan kalender",
+      "description": "Jam, tanggal, hari, bulan, dan frekuensi."
+    },
+    {
+      "id": "food-and-drink",
+      "label": "Makanan dan minuman",
+      "description": "Makanan, minuman, rasa, dan kegiatan makan."
+    },
+    {
+      "id": "transportation",
+      "label": "Transportasi",
+      "description": "Kendaraan, perjalanan, dan perpindahan."
+    },
+    {
+      "id": "daily-life",
+      "label": "Kegiatan sehari-hari",
+      "description": "Aktivitas, rutinitas, dan pekerjaan rumah."
+    },
+    {
+      "id": "objects",
+      "label": "Benda",
+      "description": "Barang, alat, dan benda di lingkungan sekitar."
+    },
+    {
+      "id": "nature",
+      "label": "Alam",
+      "description": "Lingkungan alam, tumbuhan, dan bentang alam."
+    },
+    {
+      "id": "animals",
+      "label": "Hewan",
+      "description": "Nama dan istilah terkait hewan."
+    },
+    {
+      "id": "body-and-health",
+      "label": "Tubuh dan kesehatan",
+      "description": "Bagian tubuh, kondisi kesehatan, dan layanan kesehatan."
+    },
+    {
+      "id": "emotions-and-personality",
+      "label": "Perasaan dan sifat",
+      "description": "Emosi, kepribadian, dan karakter."
+    },
+    {
+      "id": "numbers-and-counters",
+      "label": "Angka dan penghitung",
+      "description": "Bilangan, satuan, dan penghitung benda."
+    },
+    {
+      "id": "abstract-concepts",
+      "label": "Konsep abstrak",
+      "description": "Gagasan, nilai, proses, dan konsep umum."
     }
   ],
   "entries": [
