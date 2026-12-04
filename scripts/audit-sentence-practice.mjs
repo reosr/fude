@@ -109,6 +109,12 @@ function hasMarker(raw, kana, marker, sentenceGenerator) {
   if (marker === "いい" && sentenceGenerator.isIuVerbInflection(raw + " " + kana)) {
     return false;
   }
+  if (marker === "なくて" && (raw.includes("なくても") || kana.includes("なくても"))) {
+    return false;
+  }
+  if (marker === "ていません" && !raw.includes("まだ") && !kana.includes("まだ")) {
+    return false;
+  }
   return true;
 }
 
@@ -1070,6 +1076,36 @@ async function main() {
     FILES.generator,
     "Pendeteksi harus membedakan 言いました (berkata) dari いい (bagus).",
   );
+  assert(
+    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("安くなくても、必要なら買います"),
+      normalize("なくて"),
+      ["なくてもいいです"].map(normalize),
+    ),
+    "NAKUTE_VS_NAKUTEMO_FALSE_POSITIVE",
+    "N5 Bab 25 → N4 Bab 39",
+    "なくて yang menjadi bagian dari なくても tidak boleh dianggap pola sebab N4 Bab 39.",
+  );
+  assert(
+    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("最近あまり運動していません"),
+      normalize("ていません"),
+      ["まだ"].map(normalize),
+    ),
+    "TEIEMASEN_WITHOUT_MADA_FALSE_POSITIVE",
+    "N4 Bab 28 → N4 Bab 31",
+    "ていません tanpa まだ adalah bentuk negatif kebiasaan/keadaan yang sudah muncul lebih awal, bukan pola 'belum melakukan'.",
+  );
+  assert(
+    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("読んでください"),
+      normalize("ください"),
+      ["てください", "でください"].map(normalize),
+    ),
+    "DEKUDASAI_LEARNED_VARIANT_FALSE_POSITIVE",
+    "N5 Bab 14 → N4 Bab 49",
+    "Permintaan でください sebagai varian てください yang sudah dipelajari tidak boleh dideteksi sebagai sonkeigo baru.",
+  );
 
   const markerRegistry = new Map(
     (grammarLexicon.patterns ?? []).map((pattern) => [pattern.id, pattern]),
@@ -1080,6 +1116,11 @@ async function main() {
   const n4Bab26PoliteRequest = markerRegistry.get("n4-b26-145");
   const n4Bab41Giving = markerRegistry.get("n4-b41-213");
   const n5Bab24ReceivingHelp = markerRegistry.get("n5-b24-132");
+  const n5Bab9Existence = markerRegistry.get("n5-b9-58");
+  const n5Bab5Birthday = markerRegistry.get("n5-b5-29");
+  const n4Bab31NotYet = markerRegistry.get("n4-b31-167");
+  const n4Bab38KnowThat = markerRegistry.get("n4-b38-202");
+  const n3Bab4Interval = markerRegistry.get("n3-b4-344");
 
   assert(
     n4Bab35Advice?.markers?.includes("ばいいですか") &&
@@ -1117,6 +1158,42 @@ async function main() {
     "N5_B24_TEMORAU_PAST_MARKER_MISSING",
     "N5 Bab 24",
     "Bentuk lampau てもらいました harus dikenali sebagai varian pola menerima bantuan.",
+  );
+  assert(
+    n5Bab9Existence?.markers?.includes("があります") &&
+      n5Bab9Existence.markers.includes("がいます"),
+    "N5_B09_EXISTENCE_MARKERS_MISSING",
+    "N5 Bab 9",
+    "Ungkapan あります／います pada bab ini harus ditandai sebagai sudah dipelajari sebelum Bab 10.",
+  );
+  assert(
+    n5Bab5Birthday?.markers?.includes("誕生日は") &&
+      n5Bab5Birthday.markers.includes("何月何日") &&
+      !n5Bab5Birthday.markers.includes("日です"),
+    "N5_B05_BIRTHDAY_MARKER_TOO_BROAD",
+    "N5 Bab 5",
+    "Marker Bab 5 tidak boleh menggunakan fragmen umum 日です yang cocok dengan 月曜日です.",
+  );
+  assert(
+    n4Bab31NotYet?.markers?.includes("ていません"),
+    "N4_B31_NOT_YET_MARKER_MISSING",
+    "N4 Bab 31",
+    "Marker まだVていません harus tetap ada untuk membedakan bentuk 'belum'.",
+  );
+  assert(
+    n4Bab38KnowThat?.markers?.includes("のを知っていますか") &&
+      !n4Bab38KnowThat.markers.includes("知っていますか"),
+    "N4_B38_KNOW_THAT_MARKER_TOO_BROAD",
+    "N4 Bab 38",
+    "Pola Bab 38 harus mencocokkan klausa nominalisasi のを, bukan pertanyaan sederhana 知っていますか yang sudah muncul di Bab 15.",
+  );
+  assert(
+    n3Bab4Interval?.markers?.includes("の間に") &&
+      n3Bab4Interval.markers.includes("ている間") &&
+      !n3Bab4Interval.markers.includes("間に"),
+    "N3_B04_INTERVAL_MARKER_TOO_BROAD",
+    "N3 Bab 4",
+    "Marker 間に perlu menyertakan struktur yang menunjukkan rentang waktu, bukan fragmen di 一週間に.",
   );
   assert(
     !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
