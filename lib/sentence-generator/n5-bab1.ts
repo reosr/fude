@@ -172,6 +172,96 @@ export function normalizeKanaForExercise(value: string, expectedKana: string): s
  * pola lebih panjang yang sudah dipelajari, misalnya 「ください」 di dalam
  * 「ないでください」.
  */
+/**
+ * Keterangan waktu di awal kalimat dapat berdiri tanpa partikel atau
+ * ditopikalisasi dengan は. Variasi ini diterima tanpa melonggarkan
+ * pemeriksaan partikel は pada bagian lain kalimat.
+ */
+const OPTIONAL_TIME_TOPIC_PREFIXES = [
+  "明々後日", "明明後日", "しあさって",
+  "明後日", "あさって",
+  "一昨日", "おととい",
+  "昨日", "さくじつ", "きのう",
+  "明日", "あした", "あす",
+  "今日", "こんにち", "きょう",
+  "今朝", "けさ",
+  "今晩", "こんばん",
+  "今夜", "こんや",
+  "昨夜", "さくや", "ゆうべ",
+  "先々週", "せんせんしゅう",
+  "再来週", "さらいしゅう",
+  "先週", "せんしゅう",
+  "今週", "こんしゅう",
+  "来週", "らいしゅう",
+  "今週末", "こんしゅうまつ",
+  "再来月", "さらいげつ",
+  "先月", "せんげつ",
+  "今月", "こんげつ",
+  "来月", "らいげつ",
+  "一昨年", "おととし",
+  "再来年", "さらいねん",
+  "去年", "きょねん",
+  "今年", "ことし",
+  "来年", "らいねん",
+  "週末", "しゅうまつ",
+  "午前中", "ごぜんちゅう",
+  "午前", "ごぜん",
+  "午後", "ごご",
+  "夕方", "ゆうがた",
+  "月曜日", "月曜", "げつようび", "げつよう",
+  "火曜日", "火曜", "かようび", "かよう",
+  "水曜日", "水曜", "すいようび", "すいよう",
+  "木曜日", "木曜", "もくようび", "もくよう",
+  "金曜日", "金曜", "きんようび", "きんよう",
+  "土曜日", "土曜", "どようび", "どよう",
+  "日曜日", "日曜", "にちようび", "にちよう",
+  "朝", "あさ",
+  "昼", "ひる",
+  "晩", "ばん",
+  "夜", "よる",
+].sort((left, right) => right.length - left.length);
+
+function normalizeJapaneseAnswerForComparison(value: string): string {
+  return value
+    .normalize("NFKC")
+    .replace(/[\\u30A1-\\u30F6\\u30FD-\\u30FE]/gu, (character) =>
+      String.fromCharCode(character.charCodeAt(0) - 0x60),
+    )
+    .toLocaleLowerCase("ja-JP")
+    .replace(/[\\s、。！？?!,.・:;「」『』（）()]/gu, "");
+}
+
+/**
+ * Dua bentuk dianggap setara jika berbeda hanya karena は ditambahkan
+ * tepat setelah keterangan waktu yang dikenal di awal kalimat.
+ */
+export function areEquivalentJapaneseAnswers(
+  left: string,
+  right: string,
+): boolean {
+  const normalizedLeft = normalizeJapaneseAnswerForComparison(left);
+  const normalizedRight = normalizeJapaneseAnswerForComparison(right);
+
+  if (normalizedLeft === normalizedRight) return true;
+
+  return OPTIONAL_TIME_TOPIC_PREFIXES.some((prefix) => {
+    if (
+      !normalizedLeft.startsWith(prefix) ||
+      !normalizedRight.startsWith(prefix)
+    ) {
+      return false;
+    }
+
+    const leftRemainder = normalizedLeft.slice(prefix.length);
+    const rightRemainder = normalizedRight.slice(prefix.length);
+
+    return (
+      leftRemainder === "は" + rightRemainder ||
+      rightRemainder === "は" + leftRemainder
+    );
+  });
+}
+
 export function hasUncoveredGrammarMarkerOccurrence(
   text: string,
   marker: string,
