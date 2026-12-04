@@ -15,6 +15,7 @@ import {
   inferSentenceType,
   normalizeKanaForExercise,
   hasUncoveredGrammarMarkerOccurrence,
+  isIuVerbInflection,
 } from "@/lib/sentence-generator/n5-bab1";
 import { buildChapterExampleExercisePool } from "@/lib/sentence-generator/chapter-examples";
 
@@ -479,6 +480,11 @@ function hasGrammarMarker(value: string, kanaValue: string, marker: string): boo
   // あの人 sudah menjadi kosakata orang pada N5 Bab 1, bukan pola demonstrativa Bab 2.
   if (marker === "あの") {
     return !value.includes("あの人") && !kanaValue.includes("あのひと");
+  }
+
+  // 「言いました／言います」 berasal dari kata kerja 言う, bukan adjektiva いい.
+  if (marker === "いい" && isIuVerbInflection(value + " " + kanaValue)) {
+    return false;
   }
 
   // Jangan membaca prefiks それ pada それから sebagai pola それ (Bab 2).
