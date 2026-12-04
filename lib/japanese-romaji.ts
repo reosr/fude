@@ -474,6 +474,20 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         index += 2;
         continue;
       }
+      // 読みやすかった／書きやすかった: attach the derived 〜やすかった
+      // as one okurigana unit to the verb stem before particle-like "や" splits it.
+      if (
+        surface === "や" &&
+        raw[index + 1]?.segment === "すか" &&
+        raw[index + 2]?.segment === "っ" &&
+        raw[index + 3]?.segment === "た" &&
+        source.rubySpans.some((span) => span.end === tokenStart)
+      ) {
+        const last = raw[index + 3];
+        pushToken("やすかった", tokenStart, start + last.index + last.segment.length);
+        index += 3;
+        continue;
+      }
       if (surface === "と" && raw[index + 1]?.segment === "たん") {
         const next = raw[index + 1];
         pushToken("とたん", tokenStart, start + next.index + next.segment.length);
@@ -1067,7 +1081,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
     if (
       adjacent &&
       previous &&
-      ["ら", "さ", "か"].some((ending) => previous.surface.endsWith(ending)) &&
+      ["ら", "さ", "か", "ば"].some((ending) => previous.surface.endsWith(ending)) &&
       token.surface === "れ" &&
       ["ま", "ます", "ました", "ません", "て", "た", "る", "ない", "ず"].includes(next?.surface ?? "") &&
       !previousIsParticle
