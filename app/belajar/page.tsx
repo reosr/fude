@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import babsKana from "../../data/hira-kata.json";
 import babIndex from "../../data/bab-index.json"; 
-import { getProgress, setProgress } from "../../lib/progress";
+import { getProgress, setProgress, getN3Progress, setN3Progress } from "../../lib/progress";
 import {
   awardChapterCompletionOnce,
 } from "../../lib/gamification";
@@ -55,6 +55,7 @@ async function loadBabChunk(babNumber: number): Promise<any[]> {
     return n3Modules.map((module: any, index: number) => ({
       ...module,
       bab: index + 51,
+      chapterNumber: index + 1,
     }));
   }
 
@@ -224,7 +225,8 @@ const levelGroups = [
 export default function Home() {
   const { speed } = useAudioSpeed();
   const kanaAudioRef = useRef<HTMLAudioElement | null>(null);
-  const [currentBab, setCurrentBab] = useState<number>(1); 
+  const [currentBab, setCurrentBab] = useState<number>(1);
+  const [n3CurrentBab, setN3CurrentBab] = useState<number>(1);
   const [selectedBab, setSelectedBab] = useState<number>(1); 
   const [viewMode, setViewMode] = useState<"level-select" | "grid" | "detail">("level-select");
   const [selectedGroupId, setSelectedGroupId] = useState<string | null>(null);
@@ -244,6 +246,7 @@ export default function Home() {
     const progress = getProgress();
     setCurrentBab(progress);
     setSelectedBab(progress);
+    setN3CurrentBab(getN3Progress());
     setIsLoaded(true);
   }, []);
 
@@ -342,7 +345,9 @@ export default function Home() {
 }, [showQuiz, grammarQuizData]);
 
   const handleOpenBab = (babNumber: number) => {
-    if (babNumber <= currentBab) { 
+    // Semua bab N3 dibuka sementara agar materi bisa diperiksa.
+    // Progres N3 tetap disimpan terpisah dari progres Minna no Nihongo.
+    if (selectedGroupId === "n3" || babNumber <= currentBab) {
       setSelectedBab(babNumber);
       setViewMode("detail");
       window.scrollTo(0, 0);
@@ -350,8 +355,10 @@ export default function Home() {
   };
 
   const handleComplete = () => {
-  // Reward EXP dan token diberikan satu kali per bab.
-  awardChapterCompletionOnce(selectedBab); if (selectedBab === 1) setShowLoginPrompt(true);
+  // Reward tetap unik per ID internal, termasuk untuk bab N3.
+  awardChapterCompletionOnce(selectedBab);
+  const isN3Group = selectedGroupId === "n3";
+  if (!isN3Group && selectedBab === 1) setShowLoginPrompt(true);
 
   const currentGroup = levelGroups.find(
     (g) => g.id === selectedGroupId
@@ -367,7 +374,13 @@ export default function Home() {
 
   const nextBab = selectedBab + 1;
 
-  if (nextBab > currentBab) {
+  if (isN3Group) {
+    const nextN3Chapter = nextBab - 50;
+    if (nextN3Chapter > n3CurrentBab) {
+      setN3Progress(nextN3Chapter);
+      setN3CurrentBab(nextN3Chapter);
+    }
+  } else if (nextBab > currentBab) {
     setProgress(nextBab);
     setCurrentBab(nextBab);
   }
@@ -787,7 +800,9 @@ const findWordAt = (index: number): string | null => {
           {levelGroups.map((group) => {
             const babsInGroup = allBabs.filter((b: any) => group.levels.includes(b.level));
             const totalBab = babsInGroup.length;
-            const completedBab = babsInGroup.filter((b: any) => b.bab < currentBab).length;
+            const completedBab = group.id === "n3"
+              ? Math.max(0, Math.min(totalBab, n3CurrentBab - 1))
+              : babsInGroup.filter((b: any) => b.bab < currentBab).length;
             const progressPercent = totalBab > 0 ? Math.round((completedBab / totalBab) * 100) : 0;
             return (
               <button key={group.id} onClick={() => { setSelectedGroupId(group.id); setViewMode("grid"); window.scrollTo(0, 0); }} className="group relative flex flex-col items-start p-6 rounded-2xl border bg-[#1E1D1B] border-[#33312E] hover:border-[#C93438]/80 hover:shadow-lg hover:shadow-[#C93438]/10 transition-all text-left h-full">
@@ -814,18 +829,31 @@ const findWordAt = (index: number): string | null => {
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6">
           <div className="flex items-center gap-4">
             <button onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }} className="p-2 rounded-full border border-[#33312E] hover:bg-[#262523] text-[#EAE6DD] transition-colors"><ArrowLeft size={20} /></button>
-            <div><h2 className="text-2xl md:text-3xl font-bold text-[#EAE6DD]">{currentGroup?.title}</h2><p className="text-[#A3A099] text-sm mt-1">{currentGroup?.subtitle}</p></div>
+            <div>
+              <h2 className="text-2xl md:text-3xl font-bold text-[#EAE6DD]">{currentGroup?.title}</h2>
+              <p className="text-[#A3A099] text-sm mt-1">
+                {selectedGroupId === "n3"
+                  ? "Bab N3 dimulai dari 1. Semua bab dibuka sementara untuk pengecekan materi; progresnya terpisah."
+                  : currentGroup?.subtitle}
+              </p>
+            </div>
           </div>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
           {babsToShow.map((bab: any) => {
-            const isLocked = bab.bab > currentBab;
-            const isCompleted = bab.bab < currentBab;
-            const isCurrent = bab.bab === currentBab;
+            const chapterNumber = bab.chapterNumber ?? bab.bab;
+            const isN3Group = selectedGroupId === "n3";
+            const isLocked = !isN3Group && bab.bab > currentBab;
+            const isCompleted = isN3Group
+              ? chapterNumber < n3CurrentBab
+              : bab.bab < currentBab;
+            const isCurrent = isN3Group
+              ? chapterNumber === n3CurrentBab
+              : bab.bab === currentBab;
             return (
               <button key={bab.bab} onClick={() => handleOpenBab(bab.bab)} disabled={isLocked} className={`relative flex flex-col items-start p-4 rounded-xl border text-left transition-all h-full ${isLocked ? "bg-[#1E1D1B]/50 border-[#33312E]/50 opacity-60 cursor-not-allowed" : isCurrent ? "bg-[#2A1618] border-[#C93438] ring-1 ring-[#C93438]/60 shadow-[0_0_28px_rgba(201,52,56,0.45)] hover:shadow-[0_0_36px_rgba(201,52,56,0.6)] active:scale-[0.98]" : "bg-[#1E1D1B] border-[#B8860B]/25 hover:border-[#B8860B]/60 active:scale-[0.98]"}`}>
                 <div className="flex justify-between items-center w-full mb-2">
-                  <span className={`text-xs font-bold px-2 py-0.5 rounded ${isLocked ? "bg-[#33312E] text-[#A3A099]" : isCompleted ? "bg-[#B8860B]/20 text-[#B8860B]" : "bg-[#C93438]/20 text-[#C93438]"}`}>{bab.level === "Kana" ? bab.title : `Bab ${bab.bab}`}</span>
+                  <span className={`text-xs font-bold px-2 py-0.5 rounded ${isLocked ? "bg-[#33312E] text-[#A3A099]" : isCompleted ? "bg-[#B8860B]/20 text-[#B8860B]" : "bg-[#C93438]/20 text-[#C93438]"}`}>{bab.level === "Kana" ? bab.title : `Bab ${chapterNumber}`}</span>
                   {isLocked ? <Lock size={16} className="text-[#A3A099]" /> : isCompleted ? <CheckCircle2 size={16} className="text-[#B8860B]" /> : <BookOpen size={16} className="text-[#C93438]" />}
                 </div>
                 <h3 className={`font-bold text-sm mb-1 line-clamp-2 ${isLocked ? "text-[#A3A099]" : "text-[#EAE6DD]"}`}>{bab.level === "Kana" ? `Belajar ${bab.title}` : bab.title}</h3>
@@ -873,7 +901,7 @@ const findWordAt = (index: number): string | null => {
           </button>
           <div className="pointer-events-auto inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
             <BookOpen size={13} className="text-[#B8860B]" />
-            <span>{isKanaBab ? babData.title : `Bab ${selectedBab}`}<span className="px-1 text-[#625E58]">/</span>{babData?.level}</span>
+            <span>{isKanaBab ? babData.title : `Bab ${babData?.chapterNumber ?? selectedBab}`}<span className="px-1 text-[#625E58]">/</span>{babData?.level}</span>
           </div>
         </div>
       </div>
@@ -881,7 +909,7 @@ const findWordAt = (index: number): string | null => {
       {babData ? (
         <div className="space-y-8">
           <div className="pb-2">
-            <h3 className="text-2xl font-bold text-[#EAE6DD]">{isKanaBab ? babData.title : `Bab ${babData.bab}: ${babData.title}`}</h3>
+            <h3 className="text-2xl font-bold text-[#EAE6DD]">{isKanaBab ? babData.title : `Bab ${babData.chapterNumber ?? babData.bab}: ${babData.title}`}</h3>
             <p className="text-xs font-bold text-[#C93438] mt-2 bg-[#C93438]/10 inline-block px-2 py-1 rounded-md border border-[#C93438]/20">{isKanaBab ? "Materi Dasar" : `Level ${babData.level}`}</p>
           </div>
 
