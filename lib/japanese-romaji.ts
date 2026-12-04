@@ -462,6 +462,51 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         continue;
       }
 
+      // 会いたかった: Segmenter memecah い + たか + っ + た.
+      // Rangkai sebagai infleksi satu verba: aitakatta.
+      if (
+        surface === "い" &&
+        raw[index + 1]?.segment === "たか" &&
+        raw[index + 2]?.segment === "っ" &&
+        raw[index + 3]?.segment === "た"
+      ) {
+        const last = raw[index + 3];
+        pushToken("いたかった", tokenStart, start + last.index + last.segment.length);
+        index += 3;
+        continue;
+      }
+
+      // 欲しかった: ほ + しか + っ + た → hoshikatta.
+      const previousRubyForHoshii = source.rubySpans.find(
+        (span) => span.end === tokenStart &&
+          source.surface.slice(span.start, span.end) === "欲" &&
+          toHiragana(span.reading) === "ほ"
+      );
+      if (
+        surface === "しか" &&
+        previousRubyForHoshii &&
+        raw[index + 1]?.segment === "っ" &&
+        raw[index + 2]?.segment === "た"
+      ) {
+        const last = raw[index + 2];
+        pushToken("しかった", tokenStart, start + last.index + last.segment.length);
+        index += 2;
+        continue;
+      }
+
+      // 申し訳ございません: ござ + いま + せん → gozaimasen.
+      if (
+        surface === "ご" &&
+        raw[index + 1]?.segment === "ざ" &&
+        raw[index + 2]?.segment === "いま" &&
+        raw[index + 3]?.segment === "せん"
+      ) {
+        const last = raw[index + 3];
+        pushToken("ございません", tokenStart, start + last.index + last.segment.length);
+        index += 3;
+        continue;
+      }
+
       // 静か adalah satu kata sifat-na: jangan pisahkan 静 + か menjadi
       // "shizu ka". Khusus 静かな, pecah かな menjadi か + な agar
       // hasilnya "shizuka na", bukan "shizukana".
@@ -759,7 +804,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         (
           ROMAJI_OKURIGANA_K_VERB_ROOTS.has(previous.surface) &&
           (
-            ["ない", "なく", "なか", "り", "ら", "れ", "っ"].includes(next?.surface ?? "") ||
+            ["ない", "なく", "なか", "り", "ら", "れ", "っ", "ず"].includes(next?.surface ?? "") ||
             (previous.surface === "分" && next?.surface === "る")
           )
         ) ||
@@ -808,6 +853,20 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
     ) {
       mergeIntoPrevious(previous, token);
       previous.fromRuby = false;
+      continue;
+    }
+
+    // Bentuk volisional ～よう menempel pada kata kerja jika diikuti と:
+    // 片付けようと → katazukeyou to. Nominal よう tidak ikut digabung.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "よう" &&
+      next?.surface === "と" &&
+      /[ぁ-ゖァ-ヺー]$/u.test(previous.surface) &&
+      !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
       continue;
     }
 
@@ -1051,6 +1110,18 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       previous &&
       previous.surface === "くだ" &&
       token.surface === "さい"
+    ) {
+      mergeIntoPrevious(previous, token);
+      continue;
+    }
+
+    // Bentuk negatif formal 〜ずに / 〜ず: 食べずに → tabezu ni.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "ず" &&
+      /[ぁ-ゖァ-ヺー]$/u.test(previous.surface) &&
+      !previousIsParticle
     ) {
       mergeIntoPrevious(previous, token);
       continue;
