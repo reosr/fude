@@ -1,4 +1,5 @@
 import { toHiragana, toRomaji } from "wanakana";
+import { segmentTextByReadingIndex } from "@/lib/japanese-text";
 
 export interface RomajiRubySpan {
   start: number;
