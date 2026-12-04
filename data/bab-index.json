@@ -252,21 +252,25 @@
   {
     "bab": 51,
     "level": "N3",
-    "title": "Perubahan, Keputusan, Dugaan, dan Waktu"
+    "title": "Perubahan, Keputusan, Dugaan, dan Waktu",
+    "chapterNumber": 1
   },
   {
     "bab": 52,
     "level": "N3",
-    "title": "Kesan, Sebab-Akibat, dan Urutan Kejadian"
+    "title": "Kesan, Sebab-Akibat, dan Urutan Kejadian",
+    "chapterNumber": 2
   },
   {
     "bab": 53,
     "level": "N3",
-    "title": "Nasihat, Penilaian, dan Sudut Pandang"
+    "title": "Nasihat, Penilaian, dan Sudut Pandang",
+    "chapterNumber": 3
   },
   {
     "bab": 54,
     "level": "N3",
-    "title": "Kesimpulan, Batasan, dan Hubungan Waktu"
+    "title": "Kesimpulan, Batasan, dan Hubungan Waktu",
+    "chapterNumber": 4
   }
 ]
