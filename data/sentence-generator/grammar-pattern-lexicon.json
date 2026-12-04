@@ -237,6 +237,26 @@
       ],
       "pattern": "Vたら／Aたら／Nだったら",
       "meaning": "Menyatakan syarat atau kondisi."
+    },
+    {
+      "level": "N5",
+      "bab": 1,
+      "id": "affiliation-no",
+      "markers": [
+        "の"
+      ],
+      "pattern": "N1 は N2 の N3 です（所属）",
+      "meaning": "の menghubungkan dua kata benda, misalnya organisasi/perusahaan (N2) dan jabatan atau peran (N3)."
+    },
+    {
+      "level": "N5",
+      "bab": 1,
+      "id": "also-mo",
+      "markers": [
+        "も"
+      ],
+      "pattern": "N1 も N2 です",
+      "meaning": "も berarti 'juga' dan menggantikan は saat informasi yang sama berlaku untuk topik lain."
     }
   ],
   "entries": [
