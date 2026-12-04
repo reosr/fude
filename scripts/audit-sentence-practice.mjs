@@ -397,7 +397,7 @@ function auditGeneratedPool(generator, bab1) {
 }
 
 
-async function loadChapterExampleGenerator(generatorSource) {
+async function loadChapterExampleGenerator(generatorSource, sentenceGenerator) {
   const compiled = ts.transpileModule(generatorSource, {
     compilerOptions: {
       module: ts.ModuleKind.CommonJS,
@@ -427,6 +427,11 @@ async function loadChapterExampleGenerator(generatorSource) {
   const originalRequire = generatorModule.require.bind(generatorModule);
 
   generatorModule.require = (specifier) => {
+    if (specifier === "@/lib/sentence-generator/n5-bab1") {
+      return {
+        inferSentenceType: sentenceGenerator.inferSentenceType,
+      };
+    }
     if (specifier === "@/lib/japanese-text") {
       return {
         extractKanaFromRubyHtml(value) {
@@ -813,9 +818,10 @@ async function main() {
     }
   }
 
+  const sentenceGenerator = await loadGeneratorModule(generatorSource);
   const bab1 = chapterMap.get("N5-1");
   if (bab1) {
-    const generator = await loadGeneratorModule(generatorSource);
+    const generator = sentenceGenerator;
     assert(
       typeof generator.buildN5Bab1ExercisePool === "function",
       "GENERATOR_EXPORT_MISSING",
@@ -827,7 +833,10 @@ async function main() {
     }
   }
 
-  const chapterGenerator = await loadChapterExampleGenerator(chapterGeneratorSource);
+  const chapterGenerator = await loadChapterExampleGenerator(
+    chapterGeneratorSource,
+    sentenceGenerator,
+  );
   auditChapterExamplePools(chapterGenerator, chapters, vocabularyEntries);
 
   const checkerStart = componentSource.indexOf("function checkAnswer");
