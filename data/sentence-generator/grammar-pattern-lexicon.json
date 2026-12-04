@@ -117,8 +117,7 @@
       "bab": 14,
       "id": "te-requests",
       "markers": [
-        "てください",
-        "ないでください"
+        "てください"
       ],
       "pattern": "Vてください",
       "meaning": "Meminta seseorang melakukan sesuatu dengan bentuk sopan."
@@ -128,8 +127,7 @@
       "bab": 8,
       "id": "adjective-negative",
       "markers": [
-        "くないです",
-        "じゃありません"
+        "くないです"
       ],
       "pattern": "Kata sifat い／な bentuk negatif",
       "meaning": "Menyatakan sifat dalam bentuk negatif."
