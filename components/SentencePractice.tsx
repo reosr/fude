@@ -861,10 +861,10 @@ function findFutureVocabulary(
       const before = position > 0 ? Array.from(text.slice(0, position)).at(-1) ?? "" : "";
       const afterText = text.slice(position + fragment.length);
       const leftBoundary =
-        !before || /[\\s、。！？?!,.・:;「」『』（）()はがをにへのもとで]/u.test(before);
+        !before || /[\s、。！？?!,.・:;「」『』（）()はがをにへのもとで]/u.test(before);
       const rightBoundary =
         !afterText ||
-        /^[\\s、。！？?!,.・:;「」『』（）()はがをにへのもとで]/u.test(afterText) ||
+        /^[\s、。！？?!,.・:;「」『』（）()はがをにへのもとで]/u.test(afterText) ||
         /^(?:です|でした|だ|じゃ|では|ます|ました|する|して|した|くない|くて|かった)/u.test(afterText);
 
       if (leftBoundary && rightBoundary) return true;
