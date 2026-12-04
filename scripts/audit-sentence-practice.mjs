@@ -1507,6 +1507,12 @@ async function main() {
       expected: "benkyou suru.",
     },
     {
+      id: "MINNA_RYOURI_SUREBA_CONDITIONAL",
+      surface: "料理すれば。",
+      ruby: [["料理", "りょうり"]],
+      expected: "ryouri sureba.",
+    },
+    {
       id: "MINNA_BENKYOU_SUREBA_CONDITIONAL",
       surface: "勉強すれば。",
       ruby: [["勉強", "べんきょう"]],
