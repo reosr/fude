@@ -938,17 +938,34 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // さい setelah な adalah akhiran perintah なさい, bukan kata baru.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "さい" &&
+      previous.surface.endsWith("な")
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
     // Intl.Segmenter kadang memecah satu kata yang seluruhnya kana menjadi
-    // potongan kecil, misalnya ひ・い・て. Rangkai fragmen kana bersebelahan
-    // selama fragmen saat ini bukan partikel atau honorifik.
+    // fragmen satu karakter, misalnya ひ・い・て. Gabungkan fragmen pendek
+    // yang bersebelahan, tetapi jangan menarik kata bantu utuh seperti
+    // なり／います ke kata sebelumnya.
     // Awalan か + り juga dirangkai sebagai awal kata (かり...), bukan
     // dianggap partikel tanya か ketika keduanya tidak dipisahkan spasi.
     const isKariWordStart =
       previous?.surface === "か" && token.surface === "り";
+    const isShortKanaFragment =
+      token.surface.length === 1 ||
+      /^(?:いて|いで|って|んで)$/u.test(token.surface);
     if (
       adjacent &&
       previous &&
       currentIsKana &&
+      isShortKanaFragment &&
       /^[ぁ-ゖァ-ヺー]+$/u.test(previous.surface) &&
       (!previousIsParticle || isKariWordStart) &&
       !ROMAJI_PARTICLES.has(token.surface) &&
