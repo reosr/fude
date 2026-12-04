@@ -29,6 +29,7 @@ const FILES = {
 const LEVEL_RANK = { N5: 5, N4: 4, N3: 3, N2: 2, N1: 1 };
 const issues = [];
 const metrics = {};
+const sentenceTypeCounts = { statement: 0, question: 0, transformation: 0 };
 const loadedJson = new Map();
 
 function addIssue(severity, code, location, message, details = undefined) {
@@ -263,6 +264,18 @@ function auditGeneratedPool(generator, bab1) {
       );
       ids.add(exercise.id);
 
+      const expectedSentenceType = generator.inferSentenceType(exercise.answerKana);
+      assert(
+        exercise.sentenceType === expectedSentenceType,
+        "SENTENCE_TYPE_MISMATCH",
+        exercise.id,
+        "Jenis kalimat harus sesuai dengan penanda tanya pada jawaban kanji/kana.",
+        { actual: exercise.sentenceType, expected: expectedSentenceType },
+      );
+      if (exercise.sentenceType in sentenceTypeCounts) {
+        sentenceTypeCounts[exercise.sentenceType] += 1;
+      }
+
       assert(
         Boolean(exercise.prompt && exercise.answer && exercise.answerKana),
         "INCOMPLETE_EXERCISE",
@@ -493,7 +506,22 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries) {
       for (const exercise of pool) {
         exerciseCount += 1;
         if (exercise.id.includes("-t")) dialogueExerciseCount += 1;
-        if (/^Ubah /u.test(exercise.prompt)) conjugationExerciseCount += 1;
+        const isConjugation = /^Ubah /u.test(exercise.prompt);
+        if (isConjugation) conjugationExerciseCount += 1;
+
+        const expectedSentenceType = isConjugation
+          ? "transformation"
+          : generator.inferSentenceType(exercise.answerKana);
+        assert(
+          exercise.sentenceType === expectedSentenceType,
+          "CHAPTER_SENTENCE_TYPE_MISMATCH",
+          exercise.id,
+          "Label jenis kalimat harus sesuai dengan contoh; soal perubahan bentuk harus berlabel konjugasi.",
+          { actual: exercise.sentenceType, expected: expectedSentenceType },
+        );
+        if (exercise.sentenceType in sentenceTypeCounts) {
+          sentenceTypeCounts[exercise.sentenceType] += 1;
+        }
 
         assert(
           !ids.has(exercise.id),
@@ -815,6 +843,21 @@ async function main() {
     "Pemeriksa jawaban tidak lagi membandingkan variasi kanji dan kana dari generator.",
   );
   assert(
+    checkerSource.includes("getSentenceTypeDiagnosis(value, exercise)") &&
+      componentSource.includes("inferSentenceType(convertedKana)"),
+    "SENTENCE_TYPE_ENFORCEMENT_MISSING",
+    FILES.component,
+    "Pemeriksa harus menolak jawaban dengan jenis kalimat yang berbeda dari label soal.",
+  );
+  assert(
+    generator.inferSentenceType("学校ですか。") === "question" &&
+      generator.inferSentenceType("学校です。") === "statement" &&
+      generator.inferSentenceType("どこへ行きます？") === "question",
+    "SENTENCE_TYPE_CLASSIFIER_REGRESSION",
+    FILES.generator,
+    "Klasifikasi pertanyaan/pernyataan gagal pada contoh uji dasar.",
+  );
+  assert(
     componentSource.includes("isLearnedN5Bab1PoliteNegative") &&
       componentSource.includes("if (isLearnedN5Bab1PoliteNegative) return undefined"),
     "BAB1_NEGATIVE_DETECTION_GUARD_MISSING",
@@ -874,6 +917,7 @@ async function main() {
     );
   }
 
+  metrics.sentenceTypeCounts = sentenceTypeCounts;
   metrics.chapters = chapters.length;
   metrics.grammarTopics = grammarTotal;
   metrics.vocabularyOccurrences = vocabularyOccurrences;
@@ -907,6 +951,7 @@ async function main() {
   console.log("Generator Bab 1: 6 kelompok latihan");
   console.log("Generator contoh bab: " + metrics.chapterExamplePatternsTested + " pola / " + metrics.chapterExampleExercises + " latihan");
   console.log("Giliran dialog: " + metrics.dialogueTurnExercises + " | latihan konjugasi: " + metrics.conjugationExercises);
+  console.log("Label kalimat: " + sentenceTypeCounts.statement + " pernyataan | " + sentenceTypeCounts.question + " pertanyaan | " + sentenceTypeCounts.transformation + " konjugasi");
   console.log("Kosakata kumulatif: " + metrics.uniqueCurriculumVocabulary + " pasangan kata-bacaan");
   console.log("Kandidat benturan marker grammar: " + metrics.potentialGrammarMarkerCollisions + " contoh / " + metrics.uniqueCollisionGroups + " kelompok");
   console.log("ERROR: " + errors.length + " | WARNING: " + warnings.length);
