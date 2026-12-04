@@ -279,9 +279,73 @@ function findLeadingTimeExpression(
  * Partikel di posisi lain, dan に/の/から/まで yang mengikuti waktu,
  * tetap dibedakan.
  */
+export interface JapaneseAnswerComparisonOptions {
+  /**
+   * Izinkan 私は／わたしは／わたくしは yang ditambahkan atau dihilangkan
+   * setelah keterangan waktu, hanya jika prompt memang menyebut "saya/aku".
+   */
+  allowOptionalFirstPersonTopic?: boolean;
+}
+
+const OPTIONAL_FIRST_PERSON_TOPIC_PREFIXES = [
+  "私は",
+  "わたしは",
+  "わたしわ",
+  "わたくしは",
+  "わたくしわ",
+];
+
+function getTimeRemainderVariants(
+  remainder: string,
+  allowOptionalFirstPersonTopic: boolean,
+): Set<string> {
+  const variants = new Set<string>([remainder]);
+  const queue = [remainder];
+
+  while (queue.length > 0) {
+    const current = queue.shift()!;
+
+    const startsWithLexicalHa = COMMON_LEXICAL_HA_PREFIXES.some(
+      (prefix) => current.startsWith(prefix),
+    );
+
+    // は opsional setelah keterangan waktu. Jangan menghapus は yang
+    // merupakan awal kata seperti はやく.
+    if (current.startsWith("は") && !startsWithLexicalHa) {
+      const withoutTimeTopic = current.slice(1);
+      if (!variants.has(withoutTimeTopic)) {
+        variants.add(withoutTimeTopic);
+        queue.push(withoutTimeTopic);
+      }
+    }
+
+    if (allowOptionalFirstPersonTopic) {
+      const firstPersonPrefix = OPTIONAL_FIRST_PERSON_TOPIC_PREFIXES.find(
+        (prefix) => current.startsWith(prefix),
+      );
+
+      if (firstPersonPrefix) {
+        const withoutFirstPerson = current.slice(firstPersonPrefix.length);
+        if (!variants.has(withoutFirstPerson)) {
+          variants.add(withoutFirstPerson);
+          queue.push(withoutFirstPerson);
+        }
+      }
+    }
+  }
+
+  return variants;
+}
+
+/**
+ * Membandingkan variasi penulisan Jepang tanpa menghapus partikel secara umum.
+ * は setelah keterangan waktu boleh opsional. 私は hanya opsional bila prompt
+ * secara eksplisit meminta kalimat orang pertama.
+ */
 export function areEquivalentJapaneseAnswers(
   left: string,
   right: string,
+  options: JapaneseAnswerComparisonOptions = {},
 ): boolean {
   const normalizedLeft = normalizeJapaneseAnswerForComparison(left);
   const normalizedRight = normalizeJapaneseAnswerForComparison(right);
@@ -295,30 +359,21 @@ export function areEquivalentJapaneseAnswers(
     return false;
   }
 
-  if (leftTime.remainder === rightTime.remainder) return true;
+  const allowFirstPerson = options.allowOptionalFirstPersonTopic === true;
+  const leftVariants = getTimeRemainderVariants(
+    leftTime.remainder,
+    allowFirstPerson,
+  );
+  const rightVariants = getTimeRemainderVariants(
+    rightTime.remainder,
+    allowFirstPerson,
+  );
 
-  const leftStartsWithLexicalHa = COMMON_LEXICAL_HA_PREFIXES.some(
-    (prefix) => leftTime.remainder.startsWith(prefix),
-  );
-  const rightStartsWithLexicalHa = COMMON_LEXICAL_HA_PREFIXES.some(
-    (prefix) => rightTime.remainder.startsWith(prefix),
-  );
+  for (const variant of leftVariants) {
+    if (rightVariants.has(variant)) return true;
+  }
 
-  // Hanya lepaskan satu は yang benar-benar berada tepat setelah waktu.
-  // Jika sisa kalimat dimulai dengan kata seperti はやく, は tersebut
-  // adalah bagian dari kata, bukan partikel topik.
-  return (
-    (
-      leftTime.remainder.startsWith("は") &&
-      !leftStartsWithLexicalHa &&
-      leftTime.remainder.slice(1) === rightTime.remainder
-    ) ||
-    (
-      rightTime.remainder.startsWith("は") &&
-      !rightStartsWithLexicalHa &&
-      rightTime.remainder.slice(1) === leftTime.remainder
-    )
-  );
+  return false;
 }
 
 export function hasUncoveredGrammarMarkerOccurrence(
