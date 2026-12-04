@@ -640,7 +640,9 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       )
     ) {
       mergeIntoPrevious(previous, token);
-      previous.fromRuby = false;
+      // Keep the ruby-root marker for the remaining okurigana.
+      // 分 + か + り must become wakari, not "waka ri".
+      previous.fromRuby = true;
       continue;
     }
     if (
