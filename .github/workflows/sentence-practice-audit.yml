@@ -42,4 +42,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Run sentence practice audit
-        run: npm run audit:sentences
+        run: npm run audit:sentences -- --json sentence-practice-audit.json
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sentence-practice-audit-report
+          path: sentence-practice-audit.json
+          if-no-files-found: ignore
