@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { Check, Send } from "lucide-react";
-import { toKana } from "wanakana";
+import { toHiragana, toKana } from "wanakana";
 import JapaneseReading from "@/components/JapaneseReading";
 import {
   buildN5Bab1ExercisePool,
@@ -90,7 +90,7 @@ function normalizeAnswer(value: string): string {
  * jadi ubah kembali menjadi は hanya pada posisi partikel topik yang diharapkan.
  */
 function normalizeKanaSubmission(value: string, exercise: SentenceExercise): string {
-  let converted = normalizeAnswer(toKana(value));
+  let converted = normalizeAnswer(toHiragana(toKana(value)));
   const expectedKana = normalizeAnswer(exercise.answerKana);
   const topicParticleIndex = expectedKana.indexOf("は");
 
@@ -133,7 +133,7 @@ function diagnoseAnswer(value: string, exercise: SentenceExercise): Diagnosis | 
   const expectedTopicIndex = expectedKana.indexOf(topicParticle);
 
   if (expectedTopicIndex > 0) {
-    const subject = expectedKana.slice(0, expectedTopicIndex);
+    const subject = expectedComparable.slice(0, expectedTopicIndex);
     if (comparable.startsWith(subject)) {
       const typedParticle = comparable.slice(subject.length, subject.length + 1);
       if (typedParticle && typedParticle !== topicParticle) {
@@ -189,7 +189,8 @@ function diagnoseAnswer(value: string, exercise: SentenceExercise): Diagnosis | 
   }
 
   if (exercise.grammarIndex === 3) {
-    const expectedParts = expectedKana.split("の");
+    const expectedComparableForNo = isKanaOrRomaji ? expectedKana : expectedSurface;
+    const expectedParts = expectedComparableForNo.split("の");
     if (expectedParts.length === 2) {
       const beforeNo = expectedParts[0];
       const afterNo = expectedParts[1].replace(/です$/, "");
