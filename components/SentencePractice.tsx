@@ -372,6 +372,28 @@ function curriculumDistance(
   return (currentRank - targetRank) * 100 + targetBab;
 }
 
+function hasGrammarMarker(value: string, kanaValue: string, marker: string): boolean {
+  const markerRaw = normalizeAnswer(marker);
+  const markerKana = normalizeAnswer(toHiragana(toKana(marker)));
+  if (markerRaw.length < 2) return false;
+
+  const hasRaw = value.includes(markerRaw);
+  const hasKana = kanaValue.includes(markerKana);
+  if (!hasRaw && !hasKana) return false;
+
+  // あの人 sudah menjadi kosakata orang pada N5 Bab 1, bukan pola demonstrativa Bab 2.
+  if (marker === "あの") {
+    return !value.includes("あの人") && !kanaValue.includes("あのひと");
+  }
+
+  // Jangan membaca prefiks それ pada それから sebagai pola それ (Bab 2).
+  if (marker === "それ" && (value.includes("それから") || kanaValue.includes("それから"))) {
+    return false;
+  }
+
+  return true;
+}
+
 function findFutureGrammarPattern(
   value: string,
   patterns: ReturnType<typeof getSentenceGeneratorGrammarPatterns>,
@@ -386,18 +408,13 @@ function findFutureGrammarPattern(
     )
     .flatMap((pattern) =>
       pattern.markers
-        .filter((marker) => {
-          const markerRaw = normalizeAnswer(marker);
-          const markerKana = normalizeAnswer(toHiragana(toKana(marker)));
-          return markerRaw.length >= 2 &&
-            (raw.includes(markerRaw) || kana.includes(markerKana));
-        })
+        .filter((marker) => hasGrammarMarker(raw, kana, marker))
         .map((marker) => ({ pattern, marker })),
     )
     .sort((a, b) =>
+      b.marker.length - a.marker.length ||
       curriculumDistance(a.pattern.level, a.pattern.bab, currentLevel, currentBab) -
-        curriculumDistance(b.pattern.level, b.pattern.bab, currentLevel, currentBab) ||
-      b.marker.length - a.marker.length,
+        curriculumDistance(b.pattern.level, b.pattern.bab, currentLevel, currentBab),
     );
 
   const match = candidates[0]?.pattern;
