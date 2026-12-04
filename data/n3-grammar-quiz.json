@@ -151,7 +151,7 @@
         "id": "b52-g4",
         "type": "grammar",
         "question": "Pilih kata yang menyatakan suatu tindakan dilakukan selama keadaan lain masih berlangsung.",
-        "sentence": "子どもが寝ている（ ___ ）に、夕食を作った。",
+        "sentence": "<ruby>子供<rt>こども</rt></ruby>が寝ている（ ___ ）に、夕食を作った。",
         "answer": "間",
         "options": [
           "間",
