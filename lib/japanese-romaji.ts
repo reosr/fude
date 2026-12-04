@@ -248,6 +248,7 @@ const ROMAJI_FORCED_COMPOUND_SURFACES = [
   "誕生日",
   "間に合",
   "飛び出",
+  "飛び出した",
   "一回",
   "会社員",
   "旅行会社",
