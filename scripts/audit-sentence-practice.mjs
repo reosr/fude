@@ -1070,6 +1070,69 @@ async function main() {
     FILES.generator,
     "Pendeteksi harus membedakan 言いました (berkata) dari いい (bagus).",
   );
+
+  const markerRegistry = new Map(
+    (grammarLexicon.patterns ?? []).map((pattern) => [pattern.id, pattern]),
+  );
+  const n4Bab35Advice = markerRegistry.get("n4-b35-188");
+  const n4Bab42Usability = markerRegistry.get("n4-b42-220");
+  const n4Bab48CausativeRequest = markerRegistry.get("n4-b48-246");
+  const n4Bab26PoliteRequest = markerRegistry.get("n4-b26-145");
+  const n4Bab41Giving = markerRegistry.get("n4-b41-213");
+  const n5Bab24ReceivingHelp = markerRegistry.get("n5-b24-132");
+
+  assert(
+    n4Bab35Advice?.markers?.includes("ばいいですか") &&
+      n4Bab35Advice.markers.includes("ればいいですか"),
+    "N4_B35_ADVICE_MARKER_MISSING",
+    "N4 Bab 35",
+    "Bentuk どうすればいいですか / どう読めばいいですか harus diregistrasi pada bab yang mengajarkannya.",
+  );
+  assert(
+    n4Bab42Usability?.markers?.includes("のにいい") &&
+      n4Bab42Usability.markers.includes("に便利です") &&
+      !n4Bab42Usability.markers.includes("いい") &&
+      !n4Bab42Usability.markers.includes("のに"),
+    "N4_B42_MARKERS_TOO_BROAD",
+    "N4 Bab 42",
+    "Pendeteksi kegunaan harus memakai konstruksi 「のにいい／に便利です」, bukan marker umum 「いい」 atau 「のに」.",
+  );
+  assert(
+    n4Bab48CausativeRequest?.markers?.includes("せていただけませんか") &&
+      !n4Bab48CausativeRequest.markers.includes("ていただけませんか") &&
+      n4Bab26PoliteRequest?.markers?.includes("いただけませんか"),
+    "N4_B48_CAUSATIVE_REQUEST_MARKER_TOO_BROAD",
+    "N4 Bab 26 / Bab 48",
+    "Permintaan Vていただけませんか pada Bab 26 harus dibedakan dari bentuk kausatif Bab 48.",
+  );
+  assert(
+    n4Bab41Giving?.markers?.includes("くださいました"),
+    "N4_B41_PAST_KUDASARU_MARKER_MISSING",
+    "N4 Bab 41",
+    "Bentuk lampau くださいました harus dikenali sebagai varian くださる yang sudah dipelajari.",
+  );
+  assert(
+    n5Bab24ReceivingHelp?.markers?.includes("てもらいました") &&
+      n5Bab24ReceivingHelp.markers.includes("てもらいます"),
+    "N5_B24_TEMORAU_PAST_MARKER_MISSING",
+    "N5 Bab 24",
+    "Bentuk lampau てもらいました harus dikenali sebagai varian pola menerima bantuan.",
+  );
+  assert(
+    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("駅までの道を教えていただけませんか"),
+      normalize("せていただけませんか"),
+      [],
+    ) &&
+      sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+        normalize("説明させていただけませんか"),
+        normalize("せていただけませんか"),
+        [],
+      ),
+    "N4_B48_CAUSATIVE_REQUEST_BOUNDARY_REGRESSION",
+    "N4 Bab 26 / Bab 48",
+    "Marker kausatif Bab 48 tidak boleh cocok pada 教えていただけませんか, tetapi harus cocok pada 説明させていただけませんか.",
+  );
   const learnedRequestMarkers = ["てください", "ないでください"].map(normalize);
   assert(
     !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
