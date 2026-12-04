@@ -45,10 +45,13 @@ interface VocabularyCorrection {
 }
 
 interface PatternLearningHint {
+  id: string;
   level: string;
   bab: number;
   pattern: string;
   meaning: string;
+  register: string;
+  registerNote: string;
 }
 
 interface Diagnosis {
@@ -62,7 +65,6 @@ interface AnswerFeedback {
   exercise: SentenceExercise;
   userAnswer: string;
   correct: boolean;
-  answerNote?: string;
   diagnoses?: Diagnosis[];
 }
 
@@ -138,50 +140,6 @@ function normalizeKanaSubmission(value: string, exercise: SentenceExercise): str
   return converted;
 }
 
-function getCasualNegativeVariants(source: string): string[] {
-  const withoutPunctuation = source.replace(/[。.!?！？]+$/u, "");
-  const base = withoutPunctuation.replace(
-    /(?:じゃありません|ではありません|じゃないです|ではないです|じゃない|ではない)$/u,
-    "",
-  );
-
-  if (base === withoutPunctuation) return [];
-
-  return ["じゃない", "ではない", "じゃないです", "ではないです"].map(
-    (ending) => base + ending,
-  );
-}
-
-function matchesCasualNegativeVariant(value: string, exercise: SentenceExercise): boolean {
-  if (exercise.grammarIndex !== 1) return false;
-
-  const submitted = normalizeAnswer(value);
-  const convertedKana = normalizeKanaSubmission(value, exercise);
-  const sourceAnswers = [
-    exercise.answer,
-    exercise.answerKana,
-    ...exercise.acceptedAnswers,
-    ...exercise.acceptedKanaAnswers,
-  ];
-  const alternatives = [...new Set(
-    sourceAnswers.flatMap(getCasualNegativeVariants).map(normalizeAnswer),
-  )];
-
-  // Cocokkan seluruh kalimat, bukan hanya akhiran, agar kesalahan partikel
-  // atau kosakata lain tidak ikut diterima.
-  return alternatives.includes(submitted) || alternatives.includes(convertedKana);
-}
-
-function getAnswerNote(value: string, exercise: SentenceExercise): string | undefined {
-  if (!matchesCasualNegativeVariant(value, exercise)) return undefined;
-
-  const normalized = normalizeKanaSubmission(value, exercise);
-  if (normalized.endsWith("じゃない") || normalized.endsWith("ではない")) {
-    return "Maknanya sudah benar. じゃない／ではない adalah bentuk negatif kasual. Materi N5 Bab 1 melatih bentuk sopan じゃありません／ではありません.";
-  }
-
-  return "Maknanya sudah benar. じゃないです／ではないです dapat digunakan dalam percakapan, sedangkan materi N5 Bab 1 mencontohkan bentuk sopan じゃありません／ではありません.";
-}
 
 function checkAnswer(value: string, exercise: SentenceExercise): boolean {
   const submitted = normalizeAnswer(value);
@@ -197,9 +155,7 @@ function checkAnswer(value: string, exercise: SentenceExercise): boolean {
       normalizeAnswer(answer) === convertedKana,
   );
 
-  return exactJapaneseMatch ||
-    kanaMatch ||
-    matchesCasualNegativeVariant(value, exercise);
+  return exactJapaneseMatch || kanaMatch;
 }
 
 function levenshteinDistance(left: string, right: string): number {
@@ -521,10 +477,13 @@ function findFutureGrammarPattern(
   if (!match) return undefined;
 
   return {
+    id: match.id,
     level: match.level,
     bab: match.bab,
     pattern: match.pattern,
     meaning: match.meaning,
+    register: match.register ?? "Netral / bergantung konteks",
+    registerNote: match.registerNote ?? "Ragam bahasa mengikuti bentuk akhir kalimat dan konteks penggunaannya.",
   };
 }
 
@@ -586,7 +545,16 @@ function diagnoseAnswer(
     currentLevel,
     currentBab,
   );
-  if (futurePattern) {
+  if (futurePattern?.id === "plain-copula-negative") {
+    diagnoses.push({
+      title: "Bentuk biasa digunakan pada latihan bentuk sopan",
+      detail:
+        "じゃない／ではない adalah bentuk negatif kata benda dalam 普通形（bentuk biasa）. Bentuk ini dipelajari di " +
+        futurePattern.level + " Bab " + futurePattern.bab +
+        ". Latihan ini sedang menguji bentuk sopan: じゃありません／ではありません.",
+      patternLearningHint: futurePattern,
+    });
+  } else if (futurePattern) {
     diagnoses.push({
       title: "Pola grammar di luar materi yang sedang dilatih",
       detail:
@@ -700,12 +668,21 @@ function diagnoseAnswer(
     }
   }
 
-  if (exercise.grammarIndex === 1 &&
-      !comparable.endsWith("じゃありません") &&
-      !comparable.endsWith("ではありません")) {
+  const isPlainNegativeForm =
+    comparable.endsWith("じゃない") ||
+    comparable.endsWith("ではない") ||
+    comparable.endsWith("じゃないです") ||
+    comparable.endsWith("ではないです");
+
+  if (
+    exercise.grammarIndex === 1 &&
+    !isPlainNegativeForm &&
+    !comparable.endsWith("じゃありません") &&
+    !comparable.endsWith("ではありません")
+  ) {
     addDiagnosis(
       "Bentuk negatif belum digunakan dengan tepat",
-      "Kalimat Indonesia memakai 'bukan', jadi identitas setelah は harus disangkal dengan じゃありません atau ではありません. ではありません lebih formal; keduanya tidak diikuti です lagi.",
+      "Kalimat Indonesia memakai 'bukan', jadi identitas setelah は harus disangkal dengan bentuk negatif sopan じゃありません atau ではありません.",
     );
   }
 
@@ -819,15 +796,11 @@ export default function SentencePractice({
 
     const submittedAnswer = answer.trim();
     const correct = checkAnswer(submittedAnswer, currentExercise);
-    const answerNote = correct
-      ? getAnswerNote(submittedAnswer, currentExercise)
-      : undefined;
 
     setFeedback({
       exercise: currentExercise,
       userAnswer: submittedAnswer,
       correct,
-      answerNote,
       diagnoses: correct ? undefined : diagnoseAnswer(
         submittedAnswer,
         currentExercise,
@@ -916,7 +889,7 @@ export default function SentencePractice({
           <div className="flex items-center gap-2">
             {feedback.correct ? (
               <span className="rounded-full bg-emerald-500/10 px-2.5 py-1 text-xs font-bold text-emerald-300">
-                {feedback.answerNote ? "Makna benar · bentuk kasual" : "Jawaban benar"}
+                Jawaban benar
               </span>
             ) : (
               <span className="rounded-full bg-amber-500/10 px-2.5 py-1 text-xs font-bold text-amber-300">
@@ -924,17 +897,6 @@ export default function SentencePractice({
               </span>
             )}
           </div>
-
-          {feedback.answerNote && (
-            <div className="rounded-lg border border-sky-500/20 bg-sky-500/5 p-3">
-              <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-sky-300">
-                Catatan bentuk kalimat
-              </p>
-              <p className="text-sm leading-6 text-[#C7C1B7]">
-                {feedback.answerNote}
-              </p>
-            </div>
-          )}
 
           <div>
             <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-[#817A73]">
@@ -981,6 +943,12 @@ export default function SentencePractice({
                       </p>
                       <p className="mt-1 text-xs leading-5 text-[#A3A099]">
                         {diagnosis.patternLearningHint.meaning}
+                      </p>
+                      <p className="mt-2 border-t border-sky-500/10 pt-2 text-xs text-[#C7C1B7]">
+                        Ragam bahasa: <span className="font-semibold text-sky-200">{diagnosis.patternLearningHint.register}</span>
+                      </p>
+                      <p className="mt-1 text-xs leading-5 text-[#A3A099]">
+                        {diagnosis.patternLearningHint.registerNote}
                       </p>
                     </div>
                   )}
