@@ -1680,6 +1680,106 @@ async function main() {
       expected: "kono kanji ga wakarimasen.",
     },
     {
+      id: "MINNA_HASHI_WORD_BEGINNING",
+      surface: "はしで食べます。",
+      ruby: [["食", "た"]],
+      expected: "hashi de tabemasu.",
+    },
+    {
+      id: "MINNA_HASHIRE_COMMAND_KANA",
+      surface: "はしれ！",
+      ruby: [],
+      expected: "hashire!",
+    },
+    {
+      id: "MINNA_MORAIMASHITA_POLITE_PAST",
+      surface: "母は先生から花をもらいました。",
+      ruby: [
+        ["母", "はは"],
+        ["先生", "せんせい"],
+        ["花", "はな"],
+      ],
+      expected: "haha wa sensei kara hana o moraimashita.",
+    },
+    {
+      id: "MINNA_ARIMASUKA_POLITE_QUESTION",
+      surface: "冷蔵庫に何がありますか。",
+      ruby: [
+        ["冷蔵庫", "れいぞうこ"],
+        ["何", "なに"],
+      ],
+      expected: "reizouko ni nani ga arimasu ka.",
+    },
+    {
+      id: "MINNA_SAN_KAGETSU_COUNTER",
+      surface: "三か月日本語を勉強しました。",
+      ruby: [
+        ["三", "さん"],
+        ["日本語", "にほんご"],
+        ["勉強", "べんきょう"],
+      ],
+      expected: "sankagetsu nihongo o benkyou shimashita.",
+    },
+    {
+      id: "MINNA_SUKI_DESU_KARA",
+      surface: "日本語が好きですから。",
+      ruby: [
+        ["日本語", "にほんご"],
+        ["好", "す"],
+      ],
+      expected: "nihongo ga suki desu kara.",
+    },
+    {
+      id: "MINNA_IKU_TABI_WORD_BOUNDARY",
+      surface: "学校へ行くたびに。",
+      ruby: [
+        ["学校", "がっこう"],
+        ["行", "い"],
+      ],
+      expected: "gakkou e iku tabi ni.",
+    },
+    {
+      id: "MINNA_KARANIHA_PARTICLE_PHRASE",
+      surface: "約束したからには、守ってください。",
+      ruby: [
+        ["約束", "やくそく"],
+        ["守", "まも"],
+      ],
+      expected: "yakusoku shita kara ni wa, mamotte kudasai.",
+    },
+    {
+      id: "MINNA_WO_TOOSHITTE_PARTICLE_BOUNDARY",
+      surface: "友達を通して、その人を知りました。",
+      ruby: [
+        ["友達", "ともだち"],
+        ["通", "とお"],
+        ["人", "ひと"],
+        ["知", "し"],
+      ],
+      expected: "tomodachi o tooshite, sono hito o shirimashita.",
+    },
+    {
+      id: "MINNA_BEKIDA_WORD_BOUNDARY",
+      surface: "持つべきだ。",
+      ruby: [["持", "も"]],
+      expected: "motsu beki da.",
+    },
+    {
+      id: "MINNA_HANASU_KOTO_WORD_BOUNDARY",
+      surface: "話すことだ。",
+      ruby: [["話", "はな"]],
+      expected: "hanasu koto da.",
+    },
+    {
+      id: "MINNA_OMACHI_KUDASAI",
+      surface: "こちらで少々お待ちください。",
+      ruby: [
+        ["少々", "しょうしょう"],
+        ["待", "ま"],
+      ],
+      expected: "kochira de shoushou omachi kudasai.",
+    },
+    {
       id: "MINNA_WAKARIMASU_POLITE",
       surface: "日本語が少し分かります。",
       ruby: [
