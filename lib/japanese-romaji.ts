@@ -369,7 +369,7 @@ function groupRubySpansByLexicalWord(
     if (reading === null) continue;
 
     const lexicalReading = ROMAJI_FORCED_COMPOUND_SURFACES.includes(rangeSurface)
-      ? reading.replace(/\\s+/gu, "")
+      ? reading.replace(/\s+/gu, "")
       : reading;
 
     overlaps.forEach(({ index }) => consumed.add(index));
