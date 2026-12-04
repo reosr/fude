@@ -1174,7 +1174,7 @@ async function main() {
   const n5Chapter9 = chapters.find((chapter) => chapter.level === "N5" && chapter.bab === 9);
   const n5Chapter9GrammarText = (n5Chapter9?.grammar ?? [])
     .flatMap((grammar) => grammar.examples ?? [])
-    .map((example) => String(example.kanji ?? "").replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/giu, ""))
+    .map((example) => String(example.kanji ?? "").replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/giu, ""))
     .join(" ");
   assert(
     !n5Chapter9GrammarText.includes("たいです"),
