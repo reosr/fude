@@ -1,0 +1,742 @@
+#!/usr/bin/env node
+
+import { readFile, mkdir, writeFile } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const Module = require("node:module");
+const ts = require("typescript");
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const CHAPTER_FILES = [
+  "data/bab-chunk-1-to-10.json",
+  "data/bab-chunk-11-to-20.json",
+  "data/bab-chunk-21-to-30.json",
+  "data/bab-chunk-31-to-40.json",
+  "data/bab-chunk-41-to-50.json",
+  "data/n3-bunpou.json",
+];
+const FILES = {
+  catalog: "data/sentence-generator/n5-bab1-vocabulary.json",
+  grammarLexicon: "data/sentence-generator/grammar-pattern-lexicon.json",
+  vocabularyLexicon: "data/sentence-generator/vocabulary-lexicon.json",
+  component: "components/SentencePractice.tsx",
+  generator: "lib/sentence-generator/n5-bab1.ts",
+};
+const LEVEL_RANK = { N5: 5, N4: 4, N3: 3, N2: 2, N1: 1 };
+const issues = [];
+const metrics = {};
+const loadedJson = new Map();
+
+function addIssue(severity, code, location, message, details = undefined) {
+  issues.push({ severity, code, location, message, ...(details ? { details } : {}) });
+}
+
+function assert(condition, code, location, message, details = undefined) {
+  if (!condition) addIssue("ERROR", code, location, message, details);
+}
+
+async function readText(relativePath) {
+  return readFile(path.join(ROOT, relativePath), "utf8");
+}
+
+async function readJson(relativePath) {
+  if (loadedJson.has(relativePath)) return loadedJson.get(relativePath);
+  const value = JSON.parse(await readText(relativePath));
+  loadedJson.set(relativePath, value);
+  return value;
+}
+
+function normalize(value) {
+  return String(value ?? "")
+    .normalize("NFKC")
+    .toLocaleLowerCase("ja-JP")
+    .replace(/[\s、。！？?!,.・:;「」『』（）()]/gu, "");
+}
+
+function stripHtml(value) {
+  return String(value ?? "")
+    .replace(/<ruby>([\s\S]*?)<rt>[\s\S]*?<\/rt><\/ruby>/giu, "$1")
+    .replace(/<br\s*\/?>/giu, " ")
+    .replace(/<[^>]+>/gu, "")
+    .replace(/&nbsp;/giu, " ")
+    .replace(/&amp;/giu, "&");
+}
+
+function exampleReadings(value) {
+  return String(value ?? "")
+    .replace(
+      /<ruby>([\s\S]*?)<rt>([\s\S]*?)<\/rt><\/ruby>/giu,
+      (_match, _surface, reading) => reading,
+    )
+    .replace(/<[^>]+>/gu, "")
+    .replace(/\s+/gu, "");
+}
+
+function isAhead(targetLevel, targetBab, currentLevel, currentBab) {
+  const targetRank = LEVEL_RANK[targetLevel];
+  const currentRank = LEVEL_RANK[currentLevel];
+  if (!targetRank || !currentRank) return false;
+  return targetRank < currentRank ||
+    (targetRank === currentRank && targetBab > currentBab);
+}
+
+function curriculumDistance(targetLevel, targetBab, currentLevel, currentBab) {
+  const targetRank = LEVEL_RANK[targetLevel];
+  const currentRank = LEVEL_RANK[currentLevel];
+  if (!targetRank || !currentRank) return Number.MAX_SAFE_INTEGER;
+  if (targetRank === currentRank) return targetBab - currentBab;
+  return (currentRank - targetRank) * 100 + targetBab;
+}
+
+function hasMarker(raw, kana, marker) {
+  const markerRaw = normalize(marker);
+  if (markerRaw.length < 2) return false;
+  const hasRaw = raw.includes(markerRaw);
+  const hasKana = kana.includes(normalize(marker));
+  if (!hasRaw && !hasKana) return false;
+
+  if (marker === "あの") {
+    return !raw.includes("あの人") && !kana.includes("あのひと");
+  }
+  if (marker === "それ" && (raw.includes("それから") || kana.includes("それから"))) {
+    return false;
+  }
+  return true;
+}
+
+function findPotentialFutureMarker(example, currentChapter, patterns) {
+  const raw = normalize(stripHtml(example));
+  const kana = normalize(exampleReadings(example));
+
+  // Keep this in sync with the explicit protection in SentencePractice.tsx.
+  const isBab1PoliteNegative =
+    currentChapter.level === "N5" &&
+    currentChapter.bab === 1 &&
+    (kana.endsWith(normalize("じゃありません")) ||
+      kana.endsWith(normalize("ではありません")));
+  if (isBab1PoliteNegative) return undefined;
+
+  const learnedMarkers = new Set(
+    patterns
+      .filter((pattern) =>
+        !isAhead(pattern.level, pattern.bab, currentChapter.level, currentChapter.bab),
+      )
+      .flatMap((pattern) => (pattern.markers ?? []).map(normalize)),
+  );
+
+  const candidates = patterns
+    .filter((pattern) =>
+      isAhead(pattern.level, pattern.bab, currentChapter.level, currentChapter.bab),
+    )
+    .flatMap((pattern) =>
+      (pattern.markers ?? [])
+        .filter((marker) =>
+          !learnedMarkers.has(normalize(marker)) && hasMarker(raw, kana, marker),
+        )
+        .map((marker) => ({ pattern, marker })),
+    )
+    .sort((left, right) =>
+      right.marker.length - left.marker.length ||
+      curriculumDistance(
+        left.pattern.level,
+        left.pattern.bab,
+        currentChapter.level,
+        currentChapter.bab,
+      ) -
+        curriculumDistance(
+          right.pattern.level,
+          right.pattern.bab,
+          currentChapter.level,
+          currentChapter.bab,
+        ),
+    );
+
+  return candidates[0];
+}
+
+async function loadCurriculum() {
+  const chapters = [];
+  for (const file of CHAPTER_FILES) {
+    const data = await readJson(file);
+    assert(Array.isArray(data), "CHAPTER_FILE_NOT_ARRAY", file, "File bab harus berisi array.");
+    if (!Array.isArray(data)) continue;
+
+    for (const item of data) {
+      const level = item.level ?? (file.endsWith("n3-bunpou.json") ? "N3" : undefined);
+      const bab = Number(item.chapterNumber ?? item.bab);
+      chapters.push({
+        level,
+        bab,
+        title: item.title ?? "(tanpa judul)",
+        grammar: Array.isArray(item.grammar) ? item.grammar : [],
+        vocab: Array.isArray(item.vocab) ? item.vocab : [],
+        file,
+      });
+    }
+  }
+  return chapters;
+}
+
+async function loadGeneratorModule(generatorSource) {
+  const compiled = ts.transpileModule(generatorSource, {
+    compilerOptions: {
+      module: ts.ModuleKind.CommonJS,
+      target: ts.ScriptTarget.ES2022,
+      esModuleInterop: true,
+      resolveJsonModule: true,
+    },
+    reportDiagnostics: true,
+  });
+
+  const compileErrors = (compiled.diagnostics ?? []).filter(
+    (diagnostic) => diagnostic.category === ts.DiagnosticCategory.Error,
+  );
+  assert(
+    compileErrors.length === 0,
+    "GENERATOR_TRANSPILE_FAILED",
+    FILES.generator,
+    "Generator tidak bisa ditranspilasi untuk pengujian otomatis.",
+    compileErrors.map((diagnostic) =>
+      ts.flattenDiagnosticMessageText(diagnostic.messageText, "\n"),
+    ),
+  );
+
+  const generatorFilePath = path.join(ROOT, FILES.generator);
+  const generatorModule = new Module(generatorFilePath);
+  generatorModule.filename = generatorFilePath;
+  generatorModule.paths = Module._nodeModulePaths(path.dirname(generatorFilePath));
+  const originalRequire = generatorModule.require.bind(generatorModule);
+
+  generatorModule.require = (specifier) => {
+    if (specifier.startsWith("@/data/")) {
+      const relativePath = specifier.slice(2);
+      if (!loadedJson.has(relativePath)) {
+        throw new Error("JSON generator belum dimuat: " + relativePath);
+      }
+      return loadedJson.get(relativePath);
+    }
+    return originalRequire(specifier);
+  };
+
+  generatorModule._compile(compiled.outputText, generatorFilePath);
+  return generatorModule.exports;
+}
+
+function same(valueA, valueB) {
+  return normalize(valueA) === normalize(valueB);
+}
+
+function contains(list, value) {
+  return Array.isArray(list) && list.some((candidate) => same(candidate, value));
+}
+
+function auditGeneratedPool(generator, bab1) {
+  const vocabulary = bab1.vocab.map((entry) => ({
+    kanji: entry.kanji,
+    kana: entry.kana,
+    meaning: entry.meaning,
+  }));
+  const pools = new Map();
+
+  for (let grammarIndex = 0; grammarIndex <= 5; grammarIndex += 1) {
+    const pool = generator.buildN5Bab1ExercisePool(grammarIndex, vocabulary);
+    pools.set(grammarIndex, pool);
+
+    assert(
+      pool.length > 0,
+      "EMPTY_GENERATED_POOL",
+      "N5 Bab 1 / grammarIndex " + grammarIndex,
+      "Generator tidak menghasilkan soal untuk pola ini.",
+    );
+
+    const ids = new Set();
+    for (const exercise of pool) {
+      assert(
+        !ids.has(exercise.id),
+        "DUPLICATE_EXERCISE_ID",
+        exercise.id,
+        "ID soal hasil generator duplikat.",
+      );
+      ids.add(exercise.id);
+
+      assert(
+        Boolean(exercise.prompt && exercise.answer && exercise.answerKana),
+        "INCOMPLETE_EXERCISE",
+        exercise.id,
+        "Prompt, jawaban Jepang, dan jawaban kana harus tersedia.",
+      );
+      assert(
+        contains(exercise.acceptedAnswers, exercise.answer),
+        "CANONICAL_ANSWER_NOT_ACCEPTED",
+        exercise.id,
+        "Jawaban Jepang utama tidak tercantum dalam acceptedAnswers.",
+      );
+      assert(
+        contains(exercise.acceptedKanaAnswers, exercise.answerKana),
+        "CANONICAL_KANA_NOT_ACCEPTED",
+        exercise.id,
+        "Jawaban kana utama tidak tercantum dalam acceptedKanaAnswers.",
+      );
+      assert(
+        new Set((exercise.acceptedAnswers ?? []).map(normalize)).size ===
+          (exercise.acceptedAnswers ?? []).length,
+        "DUPLICATE_ACCEPTED_ANSWER",
+        exercise.id,
+        "Daftar acceptedAnswers memiliki variasi duplikat.",
+      );
+      assert(
+        new Set((exercise.acceptedKanaAnswers ?? []).map(normalize)).size ===
+          (exercise.acceptedKanaAnswers ?? []).length,
+        "DUPLICATE_ACCEPTED_KANA",
+        exercise.id,
+        "Daftar acceptedKanaAnswers memiliki variasi duplikat.",
+      );
+    }
+    metrics["generatedExercisesGrammar" + grammarIndex] = pool.length;
+  }
+
+  const questionPool = pools.get(2) ?? [];
+  for (const exercise of questionPool) {
+    assert(
+      !/^apakah\s+saya\b/iu.test(exercise.prompt),
+      "UNNATURAL_FIRST_PERSON_QUESTION",
+      exercise.id,
+      "Pertanyaan identitas tidak seharusnya bertanya “Apakah saya ...?”.",
+    );
+    assert(
+      !exercise.answer.includes("私"),
+      "FIRST_PERSON_QUESTION_ANSWER",
+      exercise.id,
+      "Soal pertanyaan masih memakai 私 sebagai subjek.",
+    );
+  }
+
+  for (const grammarIndex of [0, 1]) {
+    const pool = pools.get(grammarIndex) ?? [];
+    const firstPerson = pool.find((exercise) => exercise.id.includes("-私-"));
+    assert(
+      Boolean(firstPerson),
+      "FIRST_PERSON_EXERCISE_MISSING",
+      "N5 Bab 1 / grammarIndex " + grammarIndex,
+      "Latihan pernyataan/negatif orang pertama tidak ditemukan.",
+    );
+
+    if (firstPerson) {
+      const subjectless = firstPerson.answer.replace(/^私は/u, "");
+      assert(
+        !same(subjectless, firstPerson.answer) &&
+          contains(firstPerson.acceptedAnswers, subjectless),
+        "FIRST_PERSON_TOPIC_CANNOT_BE_OMITTED",
+        firstPerson.id,
+        "Jawaban tanpa 私 belum diterima, padahal topiknya dapat dihilangkan.",
+      );
+      const subjectlessKana = firstPerson.answerKana.replace(/^わたしは/u, "");
+      assert(
+        contains(firstPerson.acceptedKanaAnswers, subjectlessKana),
+        "FIRST_PERSON_KANA_TOPIC_CANNOT_BE_OMITTED",
+        firstPerson.id,
+        "Jawaban kana tanpa わたしは belum diterima.",
+      );
+    }
+
+    const otherPerson = pool.find((exercise) => exercise.id.includes("-あの人-"));
+    if (otherPerson) {
+      const subjectless = otherPerson.answer.replace(/^あの人は/u, "");
+      assert(
+        !contains(otherPerson.acceptedAnswers, subjectless),
+        "NON_FIRST_PERSON_TOPIC_WRONGLY_OMITTED",
+        otherPerson.id,
+        "Jawaban untuk orang lain tidak boleh otomatis menerima penghilangan subjek.",
+      );
+    }
+  }
+
+  const ageSelf = (pools.get(5) ?? []).find((exercise) =>
+    exercise.id.includes("self-20"),
+  );
+  if (ageSelf) {
+    assert(
+      contains(ageSelf.acceptedAnswers, ageSelf.answer.replace(/^私は/u, "")),
+      "FIRST_PERSON_AGE_TOPIC_CANNOT_BE_OMITTED",
+      ageSelf.id,
+      "Jawaban umur orang pertama belum menerima bentuk tanpa 私.",
+    );
+    assert(
+      contains(ageSelf.acceptedKanaAnswers, ageSelf.answerKana.replace(/^わたしは/u, "")),
+      "FIRST_PERSON_AGE_KANA_TOPIC_CANNOT_BE_OMITTED",
+      ageSelf.id,
+      "Jawaban kana umur orang pertama belum menerima bentuk tanpa わたしは.",
+    );
+  } else {
+    addIssue(
+      "WARNING",
+      "FIRST_PERSON_AGE_CASE_NOT_FOUND",
+      "N5 Bab 1",
+      "Kasus latihan umur orang pertama tidak ditemukan; pemeriksaan penghilangan 私 untuk pola umur dilewati.",
+    );
+  }
+
+  return pools;
+}
+
+async function main() {
+  const chapters = await loadCurriculum();
+  const catalog = await readJson(FILES.catalog);
+  const grammarLexicon = await readJson(FILES.grammarLexicon);
+  const vocabularyLexicon = await readJson(FILES.vocabularyLexicon);
+  const componentSource = await readText(FILES.component);
+  const generatorSource = await readText(FILES.generator);
+
+  const chapterMap = new Map();
+  for (const chapter of chapters) {
+    const key = chapter.level + "-" + chapter.bab;
+    assert(
+      !chapterMap.has(key),
+      "DUPLICATE_CHAPTER",
+      key,
+      "Level dan nomor bab muncul lebih dari sekali.",
+    );
+    chapterMap.set(key, chapter);
+  }
+
+  const expectedChapters = [
+    ...Array.from({ length: 25 }, (_unused, index) => "N5-" + (index + 1)),
+    ...Array.from({ length: 25 }, (_unused, index) => "N4-" + (index + 26)),
+    ...Array.from({ length: 4 }, (_unused, index) => "N3-" + (index + 1)),
+  ];
+  const missingChapters = expectedChapters.filter((key) => !chapterMap.has(key));
+  const unexpectedChapters = [...chapterMap.keys()].filter(
+    (key) => !expectedChapters.includes(key),
+  );
+  assert(
+    chapters.length === 54 && missingChapters.length === 0 && unexpectedChapters.length === 0,
+    "CURRICULUM_CHAPTER_COVERAGE",
+    "Kurikulum",
+    "Audit mengharapkan 25 bab N5, 25 bab N4, dan 4 bab N3.",
+    { actual: chapters.length, missingChapters, unexpectedChapters },
+  );
+
+  let grammarTotal = 0;
+  let vocabularyOccurrences = 0;
+  const materialPatterns = new Map();
+
+  for (const chapter of chapters) {
+    const location = chapter.level + " Bab " + chapter.bab;
+    assert(
+      chapter.grammar.length > 0,
+      "EMPTY_CHAPTER_GRAMMAR",
+      location,
+      "Bab tidak memiliki materi grammar.",
+    );
+    assert(
+      chapter.vocab.length > 0,
+      "EMPTY_CHAPTER_VOCABULARY",
+      location,
+      "Bab tidak memiliki daftar kosakata.",
+    );
+
+    const seenPatterns = new Set();
+    for (const item of chapter.grammar) {
+      grammarTotal += 1;
+      const pattern = String(item.pattern ?? "").trim();
+      assert(Boolean(pattern), "MISSING_GRAMMAR_PATTERN", location, "Judul/pola grammar kosong.");
+      assert(Boolean(item.formula), "MISSING_GRAMMAR_FORMULA", location, "Formula kosong untuk " + pattern + ".");
+      assert(Boolean(item.meaning), "MISSING_GRAMMAR_MEANING", location, "Arti grammar kosong untuk " + pattern + ".");
+      assert(Boolean(item.explanation), "MISSING_GRAMMAR_EXPLANATION", location, "Penjelasan grammar kosong untuk " + pattern + ".");
+      assert(
+        Array.isArray(item.examples) && item.examples.length > 0,
+        "MISSING_GRAMMAR_EXAMPLES",
+        location,
+        "Contoh kalimat kosong untuk " + pattern + ".",
+      );
+
+      const normalizedPattern = normalize(pattern);
+      assert(
+        !seenPatterns.has(normalizedPattern),
+        "DUPLICATE_GRAMMAR_IN_CHAPTER",
+        location,
+        "Pola grammar duplikat: " + pattern + ".",
+      );
+      seenPatterns.add(normalizedPattern);
+      materialPatterns.set(chapter.level + "-" + chapter.bab + "-" + pattern, item);
+
+      for (const example of item.examples ?? []) {
+        assert(Boolean(example.kanji), "MISSING_EXAMPLE_JAPANESE", location, "Contoh Jepang kosong pada " + pattern + ".");
+        assert(Boolean(example.id), "MISSING_EXAMPLE_TRANSLATION", location, "Terjemahan Indonesia kosong pada " + pattern + ".");
+      }
+    }
+
+    const seenVocab = new Set();
+    for (const item of chapter.vocab) {
+      vocabularyOccurrences += 1;
+      assert(Boolean(item.kanji), "MISSING_VOCAB_WORD", location, "Tulisan kosakata kosong.");
+      assert(Boolean(item.kana), "MISSING_VOCAB_READING", location, "Bacaan kana kosong untuk " + item.kanji + ".");
+      assert(Boolean(item.meaning), "MISSING_VOCAB_MEANING", location, "Arti kosong untuk " + item.kanji + ".");
+
+      const word = normalize(item.kanji);
+      assert(
+        !seenVocab.has(word),
+        "DUPLICATE_VOCAB_IN_CHAPTER",
+        location,
+        "Kosakata " + item.kanji + " tercantum lebih dari sekali dalam bab yang sama.",
+      );
+      seenVocab.add(word);
+    }
+  }
+
+  const registryEntries = grammarLexicon.entries ?? [];
+  const recognitionPatterns = grammarLexicon.patterns ?? [];
+  const registryMap = new Map();
+  for (const entry of registryEntries) {
+    const key = entry.level + "-" + entry.bab + "-" + String(entry.pattern ?? "").trim();
+    registryMap.set(key, (registryMap.get(key) ?? 0) + 1);
+    assert(Boolean(entry.id), "GRAMMAR_REGISTRY_MISSING_ID", entry.level + " Bab " + entry.bab, "ID grammar kosong.");
+    assert(Boolean(entry.register), "GRAMMAR_REGISTER_MISSING", entry.level + " Bab " + entry.bab, "Ragam bahasa belum diisi untuk " + entry.pattern + ".");
+    assert(Boolean(entry.registerNote), "GRAMMAR_REGISTER_NOTE_MISSING", entry.level + " Bab " + entry.bab, "Catatan ragam bahasa belum diisi untuk " + entry.pattern + ".");
+  }
+
+  const duplicateRegistryIds = new Map();
+  for (const entry of registryEntries) {
+    duplicateRegistryIds.set(entry.id, (duplicateRegistryIds.get(entry.id) ?? 0) + 1);
+  }
+  for (const [id, count] of duplicateRegistryIds) {
+    assert(count === 1, "DUPLICATE_GRAMMAR_REGISTRY_ID", id, "ID grammar muncul " + count + " kali.");
+  }
+
+  for (const key of materialPatterns.keys()) {
+    assert(
+      registryMap.has(key),
+      "GRAMMAR_REGISTRY_ENTRY_MISSING",
+      key,
+      "Materi grammar tidak memiliki entri yang cocok di grammar-pattern-lexicon.json.",
+    );
+  }
+  for (const [key, count] of registryMap) {
+    assert(
+      materialPatterns.has(key),
+      "ORPHAN_GRAMMAR_REGISTRY_ENTRY",
+      key,
+      "Registry memiliki " + count + " entri yang tidak ditemukan di materi bab.",
+    );
+  }
+
+  const chapterKeys = new Set(chapterMap.keys());
+  const recognitionIds = new Map();
+  for (const pattern of recognitionPatterns) {
+    const key = pattern.level + "-" + pattern.bab;
+    assert(chapterKeys.has(key), "RECOGNITION_PATTERN_UNKNOWN_CHAPTER", key, "Pola deteksi " + pattern.id + " menunjuk bab yang tidak ada.");
+    assert(Boolean(pattern.id), "RECOGNITION_PATTERN_MISSING_ID", key, "Pola deteksi tidak memiliki ID.");
+    assert(Boolean(pattern.pattern), "RECOGNITION_PATTERN_MISSING_LABEL", key, "Pola deteksi tidak memiliki nama.");
+    assert(Boolean(pattern.meaning), "RECOGNITION_PATTERN_MISSING_MEANING", key, "Pola deteksi tidak memiliki arti.");
+    assert(Array.isArray(pattern.markers) && pattern.markers.length > 0, "RECOGNITION_PATTERN_NO_MARKERS", key, "Pola " + pattern.id + " tidak memiliki marker.");
+    assert(Boolean(pattern.register), "RECOGNITION_PATTERN_REGISTER_MISSING", key, "Ragam bahasa belum diisi pada " + pattern.id + ".");
+    assert(Boolean(pattern.registerNote), "RECOGNITION_PATTERN_REGISTER_NOTE_MISSING", key, "Catatan ragam bahasa belum diisi pada " + pattern.id + ".");
+    const idKey = key + "-" + pattern.id;
+    recognitionIds.set(idKey, (recognitionIds.get(idKey) ?? 0) + 1);
+  }
+  for (const [id, count] of recognitionIds) {
+    assert(count === 1, "DUPLICATE_RECOGNITION_PATTERN_ID", id, "ID pola deteksi muncul " + count + " kali.");
+  }
+
+  const vocabularyEntries = vocabularyLexicon.entries ?? [];
+  const vocabWords = new Map();
+  for (const entry of vocabularyEntries) {
+    const location = entry.level + " Bab " + entry.bab;
+    assert(chapterKeys.has(entry.level + "-" + entry.bab), "VOCAB_LEXICON_UNKNOWN_CHAPTER", location, "Kosakata " + entry.word + " menunjuk bab yang tidak ada.");
+    assert(Boolean(entry.word), "VOCAB_LEXICON_MISSING_WORD", location, "Tulisan kosakata kosong.");
+    assert(Boolean(entry.kana), "VOCAB_LEXICON_MISSING_READING", location, "Bacaan kosong untuk " + entry.word + ".");
+    assert(Boolean(entry.meaning), "VOCAB_LEXICON_MISSING_MEANING", location, "Arti kosong untuk " + entry.word + ".");
+    const variants = vocabWords.get(entry.word) ?? new Set();
+    variants.add(entry.kana);
+    vocabWords.set(entry.word, variants);
+  }
+  for (const [word, readings] of vocabWords) {
+    assert(
+      readings.size === 1,
+      "VOCAB_LEXICON_CONFLICTING_READINGS",
+      word,
+      "Kosakata memiliki beberapa bacaan: " + [...readings].join(", ") + ".",
+    );
+  }
+
+  const categories = new Set((catalog.categories ?? []).map((category) => category.id));
+  const catalogWords = new Map((catalog.entries ?? []).map((entry) => [entry.word, entry]));
+  for (const entry of catalog.entries ?? []) {
+    const location = "Katalog Bab 1 / " + entry.word;
+    assert(Boolean(entry.word && entry.kana && entry.meaning), "CATALOG_ENTRY_INCOMPLETE", location, "Kata, bacaan, dan arti harus diisi.");
+    assert(Boolean(entry.introducedLevel) && Number.isInteger(entry.introducedBab), "CATALOG_INTRODUCTION_MISSING", location, "Level dan bab pengenalan kosakata harus diisi.");
+    assert(Array.isArray(entry.grammarRoles) && entry.grammarRoles.length > 0, "CATALOG_ROLES_MISSING", location, "Peran kosakata untuk generator belum diisi.");
+    for (const categoryId of entry.categoryIds ?? []) {
+      assert(categories.has(categoryId), "CATALOG_CATEGORY_UNKNOWN", location, "Kategori " + categoryId + " tidak ditemukan.");
+    }
+  }
+
+  for (const relation of catalog.affiliationRelations ?? []) {
+    for (const field of ["subject", "organization", "role", "prompt"]) {
+      assert(Boolean(relation[field]), "AFFILIATION_RELATION_INCOMPLETE", "Katalog Bab 1", "Relasi afiliasi tidak memiliki " + field + ".");
+    }
+    for (const word of [relation.subject, relation.organization, relation.role]) {
+      assert(catalogWords.has(word), "AFFILIATION_REFERENCE_UNKNOWN", "Katalog Bab 1", "Relasi afiliasi merujuk kosakata " + word + " yang tidak ada.");
+    }
+  }
+
+  const bab1 = chapterMap.get("N5-1");
+  if (bab1) {
+    const generator = await loadGeneratorModule(generatorSource);
+    assert(
+      typeof generator.buildN5Bab1ExercisePool === "function",
+      "GENERATOR_EXPORT_MISSING",
+      FILES.generator,
+      "buildN5Bab1ExercisePool tidak tersedia.",
+    );
+    if (typeof generator.buildN5Bab1ExercisePool === "function") {
+      auditGeneratedPool(generator, bab1);
+    }
+  }
+
+  const checkerStart = componentSource.indexOf("function checkAnswer");
+  const checkerEnd = componentSource.indexOf("function levenshteinDistance", checkerStart);
+  const checkerSource = checkerStart >= 0 && checkerEnd > checkerStart
+    ? componentSource.slice(checkerStart, checkerEnd)
+    : "";
+  assert(
+    checkerSource.includes("exercise.acceptedAnswers") &&
+      checkerSource.includes("exercise.acceptedKanaAnswers"),
+    "ANSWER_CHECKER_CONTRACT_MISSING",
+    FILES.component,
+    "Pemeriksa jawaban tidak lagi membandingkan variasi kanji dan kana dari generator.",
+  );
+  assert(
+    componentSource.includes("isLearnedN5Bab1PoliteNegative") &&
+      componentSource.includes("if (isLearnedN5Bab1PoliteNegative) return undefined"),
+    "BAB1_NEGATIVE_DETECTION_GUARD_MISSING",
+    FILES.component,
+    "Perlindungan untuk じゃありません／ではありません di N5 Bab 1 hilang.",
+  );
+
+  const collisionGroups = new Map();
+  let collisionCount = 0;
+  for (const chapter of chapters) {
+    for (const grammar of chapter.grammar) {
+      for (const example of grammar.examples ?? []) {
+        const match = findPotentialFutureMarker(example.kanji, chapter, recognitionPatterns);
+        if (!match) continue;
+        collisionCount += 1;
+        const groupKey = [
+          chapter.level + " Bab " + chapter.bab,
+          match.marker,
+          match.pattern.level + " Bab " + match.pattern.bab,
+          match.pattern.pattern,
+        ].join("|");
+        const group = collisionGroups.get(groupKey) ?? {
+          sourceChapter: chapter.level + " Bab " + chapter.bab,
+          sourceGrammar: grammar.pattern,
+          marker: match.marker,
+          detectedAs: match.pattern.pattern,
+          detectedAt: match.pattern.level + " Bab " + match.pattern.bab,
+          examples: [],
+          count: 0,
+        };
+        group.count += 1;
+        if (group.examples.length < 3) group.examples.push(example.kanji);
+        collisionGroups.set(groupKey, group);
+      }
+    }
+  }
+
+  const sortedCollisions = [...collisionGroups.values()].sort(
+    (left, right) => right.count - left.count,
+  );
+  if (collisionCount > 0) {
+    addIssue(
+      "WARNING",
+      "POTENTIAL_GRAMMAR_MARKER_COLLISIONS",
+      "Pendeteksi grammar",
+      collisionCount + " contoh materi berpotensi cocok dengan marker grammar dari bab berikutnya karena pencocokan substring. Ini kandidat untuk ditinjau, bukan otomatis berarti materinya salah.",
+      sortedCollisions.slice(0, 25),
+    );
+  }
+  if (/\.includes\(markerRaw\)|\.includes\(markerKana\)/u.test(componentSource)) {
+    addIssue(
+      "WARNING",
+      "SUBSTRING_GRAMMAR_DETECTION",
+      FILES.component,
+      "Pendeteksi grammar memakai includes() sehingga fragmen di dalam kosakata dapat terbaca sebagai pola grammar. Audit contoh menampilkan kandidat benturan.",
+    );
+  }
+
+  metrics.chapters = chapters.length;
+  metrics.grammarTopics = grammarTotal;
+  metrics.vocabularyOccurrences = vocabularyOccurrences;
+  metrics.grammarRegistryEntries = registryEntries.length;
+  metrics.recognitionPatterns = recognitionPatterns.length;
+  metrics.vocabularyLexiconEntries = vocabularyEntries.length;
+  metrics.catalogEntries = (catalog.entries ?? []).length;
+  metrics.potentialGrammarMarkerCollisions = collisionCount;
+  metrics.uniqueCollisionGroups = collisionGroups.size;
+
+  const errors = issues.filter((issue) => issue.severity === "ERROR");
+  const warnings = issues.filter((issue) => issue.severity === "WARNING");
+  const report = {
+    generatedAt: new Date().toISOString(),
+    status: errors.length > 0 ? "FAIL" : warnings.length > 0 ? "PASS_WITH_REVIEW" : "PASS",
+    metrics,
+    summary: { errors: errors.length, warnings: warnings.length },
+    issues,
+    collisionGroups: sortedCollisions,
+  };
+
+  console.log("\nFUDE — AUDIT LATIHAN KALIMAT");
+  console.log("================================");
+  console.log("Status: " + report.status);
+  console.log("Bab diperiksa: " + metrics.chapters + " (N5 1–25, N4 26–50, N3 1–4)");
+  console.log("Materi grammar: " + metrics.grammarTopics);
+  console.log("Kecocokan registry grammar: " + metrics.grammarRegistryEntries + "/" + metrics.grammarTopics);
+  console.log("Pola pendeteksi grammar: " + metrics.recognitionPatterns);
+  console.log("Kemunculan kosakata dalam materi: " + metrics.vocabularyOccurrences);
+  console.log("Entri lexicon kosakata: " + metrics.vocabularyLexiconEntries);
+  console.log("Generator yang diuji langsung: N5 Bab 1 (6 kelompok latihan)");
+  console.log("Kandidat benturan marker grammar: " + metrics.potentialGrammarMarkerCollisions + " contoh / " + metrics.uniqueCollisionGroups + " kelompok");
+  console.log("ERROR: " + errors.length + " | WARNING: " + warnings.length);
+
+  if (sortedCollisions.length > 0) {
+    console.log("\nKandidat benturan marker paling sering:");
+    for (const item of sortedCollisions.slice(0, 10)) {
+      console.log(
+        "- " + item.sourceChapter + ": marker \"" + item.marker + "\" terbaca sebagai " +
+          item.detectedAt + " (" + item.count + " contoh)",
+      );
+      console.log("  Contoh: " + stripHtml(item.examples[0] ?? ""));
+    }
+  }
+
+  if (errors.length > 0) {
+    console.log("\nError yang harus diperbaiki:");
+    for (const issue of errors) {
+      console.log("- [" + issue.code + "] " + issue.location + ": " + issue.message);
+    }
+  }
+
+  const jsonArgIndex = process.argv.indexOf("--json");
+  if (jsonArgIndex >= 0) {
+    const destination = path.resolve(
+      ROOT,
+      process.argv[jsonArgIndex + 1] ?? "reports/sentence-practice-audit.json",
+    );
+    await mkdir(path.dirname(destination), { recursive: true });
+    await writeFile(destination, JSON.stringify(report, null, 2) + "\n", "utf8");
+    console.log("\nLaporan JSON: " + path.relative(ROOT, destination));
+  }
+
+  console.log("\nCatatan: audit otomatis memeriksa struktur, cakupan registry, kontrak generator, dan kandidat benturan marker.");
+  console.log("Kealamian terjemahan dan ketepatan semantik tetap memerlukan tinjauan bahasa pada kasus yang ditandai.");
+  process.exitCode = errors.length > 0 ? 1 : 0;
+}
+
+main().catch((error) => {
+  console.error("\nAudit gagal dijalankan:", error);
+  process.exitCode = 1;
+});
