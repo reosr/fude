@@ -350,7 +350,6 @@ export default function IrodoriConversation({
                   <JapaneseReading
                     allowIndexFallback
                     kana={kanaReading}
-                    allowAutomaticRomaji={false}
                     romaji={utterance.romaji}
                     translation={utterance.translation}
                     contentClassName={`mt-1 block font-mincho text-xl leading-[2] text-[#F1EBDD] sm:text-2xl [&_rt]:text-[0.48em] [&_rt]:text-[#D6AD4F] ${
