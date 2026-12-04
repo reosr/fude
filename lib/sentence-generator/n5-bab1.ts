@@ -110,9 +110,9 @@ export function normalizeKanaForExercise(value: string, expectedKana: string): s
       "ご", "ぞ", "ど", "ぼ", "ぽ",
     ]);
     const yoonMora: Record<string, string> = {
-      ゃ: "や",
-      ゅ: "ゆ",
-      ょ: "よ",
+      や: "ゃ",
+      ゆ: "ゅ",
+      よ: "ょ",
     };
 
     for (let index = 0; index < Math.min(kanaChars.length, expectedChars.length); index += 1) {
@@ -129,9 +129,7 @@ export function normalizeKanaForExercise(value: string, expectedKana: string): s
         expectedChars[index] === "ん" &&
         expectedChars[index + 1] in yoonMora &&
         kanaChars[index] === "に" &&
-        kanaChars[index + 1] === Object.keys(yoonMora).find(
-          (small) => yoonMora[small] === expectedChars[index + 1],
-        )
+        kanaChars[index + 1] === yoonMora[expectedChars[index + 1]]
       ) {
         kanaChars[index] = "ん";
         kanaChars[index + 1] = expectedChars[index + 1];
