@@ -127,10 +127,12 @@ function diagnoseAnswer(value: string, exercise: SentenceExercise): Diagnosis | 
   const submitted = normalizeAnswer(value);
   const submittedKana = normalizeKanaSubmission(value, exercise);
   const expectedKana = normalizeAnswer(exercise.answerKana);
+  const expectedSurface = normalizeAnswer(exercise.answer);
   const isKanaOrRomaji = !/[\u3400-\u9fff]/u.test(value);
   const comparable = isKanaOrRomaji ? submittedKana : submitted;
+  const expectedComparable = isKanaOrRomaji ? expectedKana : expectedSurface;
   const topicParticle = exercise.grammarIndex === 4 ? "も" : "は";
-  const expectedTopicIndex = expectedKana.indexOf(topicParticle);
+  const expectedTopicIndex = expectedComparable.indexOf(topicParticle);
 
   if (expectedTopicIndex > 0) {
     const subject = expectedComparable.slice(0, expectedTopicIndex);
