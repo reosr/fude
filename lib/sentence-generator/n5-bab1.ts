@@ -59,6 +59,19 @@ export function inferSentenceType(value: string): Exclude<SentenceType, "transfo
   return /か$/u.test(withoutEndingPunctuation) ? "question" : "statement";
 }
 
+/**
+ * 「言いました／言います」 dapat terbaca sebagai 「いい」 jika pencocokan
+ * grammar dilakukan dengan substring. Itu bentuk lampau/masu dari 言う,
+ * bukan adjektiva いい.
+ */
+export function isIuVerbInflection(value: string): boolean {
+  const raw = value.normalize("NFKC");
+  const kana = toHiragana(toKana(raw));
+  const rawForms = ["言いました", "言います", "言いませんでした", "言いません"];
+  return rawForms.some((form) => raw.includes(form)) ||
+    /いい(?:ました|ます|ませんでした|ません)/u.test(kana);
+}
+
 const HIRAGANA_VOWELS: Record<string, string> = {
   あ: "a", ぁ: "a", か: "a", さ: "a", た: "a", な: "a", は: "a", ま: "a", や: "a", ら: "a", わ: "a",
   が: "a", ざ: "a", だ: "a", ば: "a", ぱ: "a", ゃ: "a",
