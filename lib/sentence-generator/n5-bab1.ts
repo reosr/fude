@@ -1,4 +1,21 @@
 import catalog from "@/data/sentence-generator/n5-bab1-vocabulary.json";
+import vocabularyLexiconData from "@/data/sentence-generator/vocabulary-lexicon.json";
+
+interface VocabularyLexiconEntry {
+  word: string;
+  kana: string;
+  meaning: string;
+  level: string;
+  bab: number;
+}
+
+const vocabularyLexicon = vocabularyLexiconData as {
+  entries: VocabularyLexiconEntry[];
+};
+
+export function getSentenceGeneratorLexicon(): VocabularyLexiconEntry[] {
+  return vocabularyLexicon.entries;
+}
 
 export interface SentenceGeneratorVocabEntry {
   kanji: string;
@@ -243,10 +260,10 @@ export interface SentenceVocabularyTerm {
 /** Kosakata yang muncul di jawaban target untuk membantu diagnosis salah ketik. */
 export function getN5Bab1VocabularyTermsForExercise(
   exercise: SentenceExercise,
-): SentenceVocabularyTerm[] {
+): Array<SentenceVocabularyTerm & { grammarRoles: string[] }> {
   return vocabularyCatalog.entries
     .filter((entry) => exercise.answer.includes(entry.word) && entry.word.length > 1 && !entry.word.includes("～"))
-    .map(({ word, kana, meaning }) => ({ word, kana, meaning }));
+    .map(({ word, kana, meaning, grammarRoles }) => ({ word, kana, meaning, grammarRoles }));
 }
 
 /** Nama kategori tersedia untuk panel developer atau filter generator berikutnya. */
