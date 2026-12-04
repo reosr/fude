@@ -486,11 +486,11 @@ function diagnoseAnswer(
   );
   if (futurePattern) {
     diagnoses.push({
-      title: "Pola ini baru dipelajari di bab berikutnya",
+      title: "Pola grammar di luar materi yang sedang dilatih",
       detail:
-        "Bentuk yang kamu gunakan berkaitan dengan pola "" + futurePattern.pattern +
-        "". Materi ini diperkenalkan di " + futurePattern.level + " Bab " +
-        futurePattern.bab + ", jadi wajar kalau belum dipelajari pada bab yang sedang kamu kerjakan.",
+        "Jawabanmu menggunakan pola 「" + futurePattern.pattern + "」. Pola ini digunakan untuk " +
+        futurePattern.meaning + " dan dipelajari di " + futurePattern.level + " Bab " +
+        futurePattern.bab + ".",
       patternLearningHint: futurePattern,
     });
   }
