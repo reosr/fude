@@ -566,6 +566,18 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // Bentuk negatif permintaan 「ないで」 tetap satu kata:
+    // 忘れないでください → wasurenaide kudasai, bukan wasurenai de.
+    if (
+      adjacent &&
+      previous &&
+      token.surface === "で" &&
+      /ない$/u.test(previous.surface)
+    ) {
+      mergeIntoPrevious(previous, token);
+      continue;
+    }
+
     // Bentuk sambung setelah bunyi ん: 読ん + で → yonde.
     if (
       adjacent &&
