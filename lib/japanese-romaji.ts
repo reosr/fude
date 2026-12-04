@@ -40,7 +40,7 @@ const ROMAJI_PARTICLES = new Set([
 // Jangan tempelkan こと／たび／べき ke kata kerja sebelumnya.
 const ROMAJI_NON_OKURIGANA_TOKENS = new Set([
   "こと", "もの", "ため", "とき", "ところ", "よう", "はず", "わけ",
-  "たび", "べき",
+  "たび", "べき", "ございます", "ございません",
 ]);
 
 const ROMAJI_OKURIGANA_K_VERB_ROOTS = new Set([
