@@ -632,6 +632,7 @@ async function main() {
         collisionCount += 1;
         const groupKey = [
           chapter.level + " Bab " + chapter.bab,
+          grammar.pattern,
           match.marker,
           match.pattern.level + " Bab " + match.pattern.bab,
           match.pattern.pattern,
