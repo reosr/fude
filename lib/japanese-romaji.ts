@@ -730,6 +730,24 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
+    // Penghitung durasi ～か月: 三 + か + 月（げつ） adalah satu unit
+    // leksikal, bukan partikel か yang berdiri sendiri.
+    if (
+      adjacent &&
+      previous?.fromRuby &&
+      token.surface === "か" &&
+      next?.fromRuby &&
+      next.surface === "月" &&
+      toHiragana(next.kana) === "げつ" &&
+      token.end === next.start
+    ) {
+      mergeIntoPrevious(previous, token);
+      mergeIntoPrevious(previous, next);
+      previous.fromRuby = false;
+      index += 1;
+      continue;
+    }
+
     // Beberapa okurigana verba kebetulan sama dengan partikel:
     // 書かない／行かなくて memakai か, sedangkan 急がない memakai が.
     // Hanya gabungkan untuk akar verba yang dikenal dan saat diikuti bentuk negatif.
