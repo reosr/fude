@@ -7,6 +7,7 @@ import JapaneseReading from "@/components/JapaneseReading";
 import {
   buildN5Bab1ExercisePool,
   getN5Bab1VocabularyGroups,
+  getN5Bab1VocabularyTermsForExercise,
   type SentenceGeneratorVocabEntry,
   type SentenceExercise,
 } from "@/lib/sentence-generator/n5-bab1";
@@ -22,16 +23,25 @@ interface SentencePracticeProps {
   vocabulary: SentenceGeneratorVocabEntry[];
 }
 
+interface VocabularyCorrection {
+  typedFragment: string;
+  word: string;
+  kana: string;
+  meaning: string;
+  explanation: string;
+}
+
 interface Diagnosis {
   title: string;
   detail: string;
+  vocabularyCorrection?: VocabularyCorrection;
 }
 
 interface AnswerFeedback {
   exercise: SentenceExercise;
   userAnswer: string;
   correct: boolean;
-  diagnosis?: Diagnosis;
+  diagnoses?: Diagnosis[];
 }
 
 const PATTERN_GUIDES: Record<number, { structure: string; explanation: string }> = {
@@ -123,14 +133,115 @@ function checkAnswer(value: string, exercise: SentenceExercise): boolean {
   return exactJapaneseMatch || kanaMatch;
 }
 
-function diagnoseAnswer(value: string, exercise: SentenceExercise): Diagnosis | undefined {
+function levenshteinDistance(left: string, right: string): number {
+  const a = Array.from(left);
+  const b = Array.from(right);
+  const previous = Array.from({ length: b.length + 1 }, (_, index) => index);
+
+  for (let row = 1; row <= a.length; row += 1) {
+    let diagonal = previous[0];
+    previous[0] = row;
+
+    for (let column = 1; column <= b.length; column += 1) {
+      const oldValue = previous[column];
+      const substitutionCost = a[row - 1] === b[column - 1] ? 0 : 1;
+      previous[column] = Math.min(
+        previous[column] + 1,
+        previous[column - 1] + 1,
+        diagonal + substitutionCost,
+      );
+      diagonal = oldValue;
+    }
+  }
+
+  return previous[b.length];
+}
+
+function findLikelyVocabularyTypo(
+  submittedKana: string,
+  targetTerms: ReturnType<typeof getN5Bab1VocabularyTermsForExercise>,
+): VocabularyCorrection | undefined {
+  const input = Array.from(normalizeAnswer(submittedKana));
+  let best:
+    | { term: (typeof targetTerms)[number]; fragment: string; distance: number }
+    | undefined;
+
+  for (const term of targetTerms) {
+    const target = Array.from(normalizeAnswer(toHiragana(term.kana)));
+    if (target.length < 3) continue;
+
+    // Jika bacaan kata sudah muncul persis, jangan menandainya sebagai salah ketik.
+    const containsExactReading = input.some((_, start) =>
+      input.slice(start, start + target.length).join("") === target.join(""),
+    );
+    if (containsExactReading) continue;
+
+    const minimumLength = Math.max(2, target.length - 1);
+    const maximumLength = Math.min(input.length, target.length + 1);
+
+    for (let length = minimumLength; length <= maximumLength; length += 1) {
+      for (let start = 0; start + length <= input.length; start += 1) {
+        const fragment = input.slice(start, start + length).join("");
+        const distance = levenshteinDistance(fragment, target.join(""));
+        const threshold = target.length >= 8 ? 2 : 1;
+
+        if (
+          distance > 0 &&
+          distance <= threshold &&
+          (!best || distance < best.distance || (distance === best.distance && target.length > Array.from(best.term.kana).length))
+        ) {
+          best = { term, fragment, distance };
+        }
+      }
+    }
+  }
+
+  if (!best) return undefined;
+
+  const explanation = best.term.word === "銀行員"
+    ? "銀行員 berarti pegawai bank. Kata ini tersusun dari 銀行（ぎんこう）, yang berarti bank, dan 員（いん）, yang menunjukkan anggota atau pegawai. Perhatikan bunyi awal ぎ (gi), bukan ひ (hi)."
+    : "Kata ini muncul dalam jawaban target untuk arti yang diminta. Cocokkan kembali tulisan dan bacaannya agar kosakata yang dipakai sesuai.";
+
+  return {
+    typedFragment: best.fragment,
+    word: best.term.word,
+    kana: best.term.kana,
+    meaning: best.term.meaning,
+    explanation,
+  };
+}
+
+function diagnoseAnswer(
+  value: string,
+  exercise: SentenceExercise,
+  targetTerms: ReturnType<typeof getN5Bab1VocabularyTermsForExercise>,
+): Diagnosis[] {
+  const diagnoses: Diagnosis[] = [];
   const submitted = normalizeAnswer(value);
   const submittedKana = normalizeKanaSubmission(value, exercise);
-  const expectedKana = normalizeAnswer(exercise.answerKana);
-  const expectedSurface = normalizeAnswer(exercise.answer);
   const isKanaOrRomaji = !/[\u3400-\u9fff]/u.test(value);
   const comparable = isKanaOrRomaji ? submittedKana : submitted;
-  const expectedComparable = isKanaOrRomaji ? expectedKana : expectedSurface;
+  const expectedComparable = isKanaOrRomaji
+    ? normalizeAnswer(exercise.answerKana)
+    : normalizeAnswer(exercise.answer);
+
+  const vocabularyCorrection = findLikelyVocabularyTypo(submittedKana, targetTerms);
+  if (vocabularyCorrection) {
+    diagnoses.push({
+      title: "Kemungkinan salah ketik pada kosakata",
+      detail:
+        "Bagian yang kamu masukkan, \"" + vocabularyCorrection.typedFragment +
+        "\", mirip dengan bacaan kosakata yang seharusnya digunakan. Periksa bentuk dan bacaannya di bawah ini.",
+      vocabularyCorrection,
+    });
+  }
+
+  const addDiagnosis = (title: string, detail: string) => {
+    if (!diagnoses.some((item) => item.title === title)) {
+      diagnoses.push({ title, detail });
+    }
+  };
+
   const topicParticle = exercise.grammarIndex === 4 ? "も" : "は";
   const expectedTopicIndex = expectedComparable.indexOf(topicParticle);
 
@@ -138,98 +249,103 @@ function diagnoseAnswer(value: string, exercise: SentenceExercise): Diagnosis | 
     const subject = expectedComparable.slice(0, expectedTopicIndex);
     if (comparable.startsWith(subject)) {
       const typedParticle = comparable.slice(subject.length, subject.length + 1);
+
       if (typedParticle && typedParticle !== topicParticle) {
         if (exercise.grammarIndex === 4 && typedParticle === "は") {
-          return {
-            title: "Partikel は digunakan, padahal yang diminta adalah も",
-            detail:
-              "は menandai topik biasa, sedangkan も menambahkan arti 'juga'. Karena kalimat Indonesia memakai kata 'juga', も harus menggantikan は pada posisi topik.",
-          };
-        }
-
-        if (exercise.grammarIndex !== 4 && typedParticle !== "は") {
-          return {
-            title: "Partikel topik belum tepat",
-            detail:
-              "Pola ini memakai は untuk menandai orang atau hal yang sedang dibicarakan. Partikel lain seperti が atau を memiliki fungsi berbeda, sehingga tidak bisa otomatis menggantikan は di sini.",
-          };
+          addDiagnosis(
+            "Partikel は digunakan, padahal yang diminta adalah も",
+            "は menandai topik biasa, sedangkan も menambahkan arti 'juga'. Karena kalimat Indonesia memakai kata 'juga', も harus menggantikan は pada posisi topik.",
+          );
+        } else if (exercise.grammarIndex !== 4 && typedParticle !== "は") {
+          addDiagnosis(
+            "Partikel topik belum tepat",
+            "Pola ini memakai は untuk menandai orang atau hal yang sedang dibicarakan. Partikel lain seperti が atau を memiliki fungsi berbeda, sehingga tidak bisa otomatis menggantikan は di sini.",
+          );
         }
       }
 
       if (!typedParticle) {
-        return {
-          title: "Partikel setelah topik belum ditulis",
-          detail:
-            "Setelah subjek/topik, pola ini memerlukan は (atau も untuk makna 'juga'). Partikel tersebut menunjukkan hubungan antara topik dan informasi yang diterangkan.",
-        };
+        addDiagnosis(
+          "Partikel setelah topik belum ditulis",
+          "Setelah subjek/topik, pola ini memerlukan は (atau も untuk makna 'juga'). Partikel tersebut menunjukkan hubungan antara topik dan informasi yang diterangkan.",
+        );
       }
     }
   }
 
-  if (exercise.grammarIndex === 0 && !comparable.endsWith("です")) {
-    return {
-      title: "Akhiran kalimat sopan belum tepat",
-      detail:
-        "Pola pernyataan identitas ini memerlukan です setelah kata benda yang menjelaskan identitas atau status. Tanpa です, kalimat belum mengikuti bentuk sopan yang sedang dilatih.",
-    };
+  if (exercise.grammarIndex === 0) {
+    if (comparable.endsWith("ですか")) {
+      addDiagnosis(
+        "Kamu menulis bentuk pertanyaan, padahal soal meminta pernyataan",
+        "Akhiran ですか mengubah kalimat menjadi pertanyaan 'Apakah ...?'. Soal ini meminta pernyataan identitas, jadi gunakan です saja. Dalam Romaji, ubah 'desuka' menjadi 'desu' dengan menghilangkan 'ka'.",
+      );
+    } else if (!comparable.endsWith("です")) {
+      addDiagnosis(
+        "Akhiran kalimat sopan belum lengkap",
+        "Pola pernyataan identitas memerlukan です setelah kata benda yang menjelaskan identitas atau status. Pastikan kalimat diakhiri です, bukan bentuk tanya atau bentuk lain.",
+      );
+    }
   }
 
-  if (exercise.grammarIndex === 1 && !comparable.endsWith("じゃありません") && !comparable.endsWith("ではありません")) {
-    return {
-      title: "Bentuk negatif belum digunakan",
-      detail:
-        "Kalimat Indonesia memakai 'bukan', jadi identitas setelah は harus disangkal dengan じゃありません atau ではありません. ではありません lebih formal; keduanya tidak diikuti です lagi.",
-    };
+  if (exercise.grammarIndex === 1 &&
+      !comparable.endsWith("じゃありません") &&
+      !comparable.endsWith("ではありません")) {
+    addDiagnosis(
+      "Bentuk negatif belum digunakan dengan tepat",
+      "Kalimat Indonesia memakai 'bukan', jadi identitas setelah は harus disangkal dengan じゃありません atau ではありません. ではありません lebih formal; keduanya tidak diikuti です lagi.",
+    );
   }
 
   if (exercise.grammarIndex === 2 && !comparable.endsWith("ですか")) {
-    return {
-      title: "Penanda pertanyaan か belum ada",
-      detail:
-        "Kalimat ini menanyakan apakah suatu identitas benar. Tambahkan か setelah です. Urutan kata lainnya tidak perlu dibalik.",
-    };
+    addDiagnosis(
+      "Penanda pertanyaan か belum ada",
+      "Kalimat ini menanyakan apakah suatu identitas benar. Tambahkan か setelah です. Urutan kata lainnya tidak perlu dibalik.",
+    );
   }
 
   if (exercise.grammarIndex === 3) {
-    const expectedComparableForNo = isKanaOrRomaji ? expectedKana : expectedSurface;
-    const expectedParts = expectedComparableForNo.split("の");
+    const expectedParts = expectedComparable.split("の");
     if (expectedParts.length === 2) {
       const beforeNo = expectedParts[0];
       const afterNo = expectedParts[1].replace(/です$/, "");
       const missingNo = beforeNo + afterNo;
       if (comparable.includes(missingNo) && !comparable.includes("の")) {
-        return {
-          title: "Partikel penghubung の belum ada",
-          detail:
-            "の diperlukan untuk menghubungkan nama organisasi/tempat dengan peran seseorang di sana. Susunannya adalah organisasi + の + pekerjaan/peran, bukan menempelkan kedua kata benda begitu saja.",
-        };
+        addDiagnosis(
+          "Partikel penghubung の belum ada",
+          "の diperlukan untuk menghubungkan nama organisasi/tempat dengan peran seseorang di sana. Susunannya adalah organisasi + の + pekerjaan/peran, bukan menempelkan kedua kata benda begitu saja.",
+        );
       }
     }
   }
 
   if (exercise.grammarIndex === 4 && comparable.includes("は") && !comparable.includes("も")) {
-    return {
-      title: "Makna 'juga' belum ditandai",
-      detail:
-        "も menggantikan は ketika topik kedua memiliki informasi yang sama dengan topik sebelumnya. Menggunakan は saja membuat kalimat menjadi pernyataan biasa dan menghilangkan makna 'juga'.",
-    };
+    addDiagnosis(
+      "Makna 'juga' belum ditandai",
+      "も menggantikan は ketika topik kedua memiliki informasi yang sama dengan topik sebelumnya. Menggunakan は saja membuat kalimat menjadi pernyataan biasa dan menghilangkan makna 'juga'.",
+    );
   }
 
-  if (exercise.grammarIndex === 5 && !comparable.includes("さい") && !comparable.includes("はたち") && !comparable.includes("歳") && !comparable.includes("才")) {
-    return {
-      title: "Penghitung usia belum tepat",
-      detail:
-        "Umur memerlukan penghitung 歳. Perhatikan bacaan khusus seperti 十歳（じゅっさい） dan 二十歳（はたち）. Jangan menerjemahkan angka ke bahasa Jepang tanpa menyertakan penghitung usianya.",
-    };
+  if (exercise.grammarIndex === 5 &&
+      !comparable.includes("さい") &&
+      !comparable.includes("はたち") &&
+      !comparable.includes("歳") &&
+      !comparable.includes("才")) {
+    addDiagnosis(
+      "Penghitung usia belum tepat",
+      "Umur memerlukan penghitung 歳. Perhatikan bacaan khusus seperti 十歳（じゅっさい） dan 二十歳（はたち）. Jangan menerjemahkan angka ke bahasa Jepang tanpa menyertakan penghitung usianya.",
+    );
   }
 
-  return {
-    title: "Jawaban belum cocok dengan variasi yang tersimpan",
-    detail:
-      "Belum tentu seluruh kalimatmu salah. Prototipe ini memeriksa kecocokan dengan jawaban dan variasi yang sudah didaftarkan. Periksa kembali partikel, urutan kata, serta akhiran kalimat. Susunan alternatif yang benar bisa saja belum masuk ke daftar jawaban.",
-  };
+  if (diagnoses.length === 0) {
+    diagnoses.push({
+      title: "Jawaban belum cocok dengan variasi yang tersimpan",
+      detail:
+        "Belum tentu seluruh kalimatmu salah. Prototipe ini memeriksa kecocokan dengan jawaban dan variasi yang sudah didaftarkan. Periksa kembali kosakata, partikel, urutan kata, serta akhiran kalimat. Susunan alternatif yang benar bisa saja belum masuk ke daftar jawaban.",
+    });
+  }
+
+  return diagnoses;
 }
-
 export default function SentencePractice({
   grammarIndex,
   grammar,
@@ -293,7 +409,11 @@ export default function SentencePractice({
       exercise: currentExercise,
       userAnswer: submittedAnswer,
       correct,
-      diagnosis: correct ? undefined : diagnoseAnswer(submittedAnswer, currentExercise),
+      diagnoses: correct ? undefined : diagnoseAnswer(
+        submittedAnswer,
+        currentExercise,
+        getN5Bab1VocabularyTermsForExercise(currentExercise),
+      ),
     });
     setAnswer("");
 
@@ -398,17 +518,44 @@ export default function SentencePractice({
             </p>
           </div>
 
-          {!feedback.correct && feedback.diagnosis && (
-            <div className="rounded-lg border border-amber-500/20 bg-amber-500/5 p-3">
-              <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-amber-300">
-                Bagian yang perlu diperiksa
-              </p>
-              <p className="text-sm font-semibold text-[#EAE6DD]">
-                {feedback.diagnosis.title}
-              </p>
-              <p className="mt-1 text-sm leading-6 text-[#C7C1B7]">
-                {feedback.diagnosis.detail}
-              </p>
+          {!feedback.correct && feedback.diagnoses && feedback.diagnoses.length > 0 && (
+            <div className="space-y-2">
+              {feedback.diagnoses.map((diagnosis, index) => (
+                <div
+                  key={diagnosis.title + "-" + index}
+                  className="rounded-lg border border-amber-500/20 bg-amber-500/5 p-3"
+                >
+                  <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-amber-300">
+                    {diagnosis.vocabularyCorrection ? "Perbaikan kosakata" : "Bagian yang perlu diperiksa"}
+                  </p>
+                  <p className="text-sm font-semibold text-[#EAE6DD]">
+                    {diagnosis.title}
+                  </p>
+                  <p className="mt-1 text-sm leading-6 text-[#C7C1B7]">
+                    {diagnosis.detail}
+                  </p>
+                  {diagnosis.vocabularyCorrection && (
+                    <div className="mt-3 rounded-md border border-[#B8860B]/20 bg-[#121110]/70 p-3">
+                      <p className="mb-2 text-[10px] font-semibold uppercase tracking-wide text-[#D6AD4F]">
+                        Kosakata yang seharusnya
+                      </p>
+                      <JapaneseReading
+                        html={diagnosis.vocabularyCorrection.word}
+                        kana={diagnosis.vocabularyCorrection.kana}
+                        translation={<span>{diagnosis.vocabularyCorrection.meaning}</span>}
+                        contentClassName="text-[#EAE6DD] text-lg md:text-xl font-mincho leading-[2.3] tracking-wide"
+                        kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
+                        romajiClassName="mt-1 text-xs italic text-[#B8860B]"
+                        translationClassName="mt-1 text-xs text-[#A3A099]"
+                        allowIndexFallback
+                      />
+                      <p className="mt-2 text-xs leading-5 text-[#C7C1B7]">
+                        {diagnosis.vocabularyCorrection.explanation}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              ))}
             </div>
           )}
 
