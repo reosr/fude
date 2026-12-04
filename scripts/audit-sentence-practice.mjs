@@ -1825,6 +1825,41 @@ async function main() {
       expected: "moushiwake gozaimasen.",
     },
     {
+      id: "MINNA_WAKARANAI_NEGATIVE",
+      surface: "分からない。",
+      ruby: [["分", "わ"]],
+      expected: "wakaranai.",
+    },
+    {
+      id: "MINNA_WAKARANAKEREBA_N3_CONDITIONAL",
+      surface: "分からなければ、無理に答えません。",
+      ruby: [
+        ["分", "わ"],
+        ["無理", "むり"],
+        ["答", "こた"],
+      ],
+      expected: "wakaranakereba, muri ni kotaemasen.",
+    },
+    {
+      id: "N3_SHINJIGATAI_SUFFIX",
+      surface: "彼の話は信じがたい。",
+      ruby: [
+        ["彼", "かれ"],
+        ["話", "はなし"],
+        ["信", "しん"],
+      ],
+      expected: "kare no hanashi wa shinjigatai.",
+    },
+    {
+      id: "N3_DEKAKEYOU_VOLITIONAL",
+      surface: "出かけようと思います。",
+      ruby: [
+        ["出", "で"],
+        ["思", "おも"],
+      ],
+      expected: "dekakeyou to omoimasu.",
+    },
+    {
       id: "MINNA_WAKARIMASU_POLITE",
       surface: "日本語が少し分かります。",
       ruby: [
