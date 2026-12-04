@@ -580,6 +580,8 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
         grammarPatterns: 0,
         sourceExamples: 0,
         vocabularyEntries: 0,
+        romajiChecked: 0,
+        romajiMismatches: 0,
         generatedExercises: 0,
         statements: 0,
         questions: 0,
@@ -601,6 +603,36 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
     const seenChapterVocabulary = new Set();
     for (const item of chapterVocabulary) {
       const key = String(item.kanji ?? "") + "|" + String(item.kana ?? "");
+      assert(
+        Boolean(item.romaji),
+        "MISSING_VOCAB_ROMAJI",
+        chapterLabel + " / " + String(item.kanji ?? "(kosakata tanpa tulisan)"),
+        "Daftar kosakata bab harus menyediakan Romaji untuk setiap entri.",
+      );
+
+      const romaji = String(item.romaji ?? "").replace(/[~〜～]/gu, "").trim();
+      const kana = String(item.kana ?? "").replace(/[~〜～]/gu, "").trim();
+      if (romaji && kana) {
+        const expectedReading = sentenceGenerator.normalizeKanaForExercise(kana, kana);
+        const romajiReading = sentenceGenerator.normalizeKanaForExercise(romaji, kana);
+        batch.romajiChecked += 1;
+        if (romajiReading !== expectedReading) {
+          batch.romajiMismatches += 1;
+          addIssue(
+            "WARNING",
+            "VOCAB_ROMAJI_READING_MISMATCH",
+            chapterLabel + " / " + item.kanji,
+            "Romaji tidak berubah menjadi bacaan kana yang sama dengan kolom kana.",
+            {
+              romaji: item.romaji,
+              kana: item.kana,
+              converted: romajiReading,
+              expected: expectedReading,
+            },
+          );
+        }
+      }
+
       assert(
         !seenChapterVocabulary.has(key),
         "DUPLICATE_CHAPTER_VOCABULARY",
@@ -1674,7 +1706,8 @@ async function main() {
       "- " + batch.from + "–" + batch.to +
       " | " + batch.grammarPatterns + " pola | " + batch.sourceExamples +
       " contoh | " + batch.generatedExercises + " latihan | " +
-      batch.vocabularyEntries + " kosakata | " +
+      batch.vocabularyEntries + " kosakata | Romaji " +
+      batch.romajiChecked + " dicek / " + batch.romajiMismatches + " selisih | " +
       batch.statements + " pernyataan / " + batch.questions + " pertanyaan / " +
       batch.conjugations + " konjugasi | duplikat " + batch.duplicateVocabulary,
     );
