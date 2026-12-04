@@ -93,7 +93,7 @@ function curriculumDistance(targetLevel, targetBab, currentLevel, currentBab) {
   return (currentRank - targetRank) * 100 + targetBab;
 }
 
-function hasMarker(raw, kana, marker) {
+function hasMarker(raw, kana, marker, sentenceGenerator) {
   const markerRaw = normalize(marker);
   if (markerRaw.length < 2) return false;
   const hasRaw = raw.includes(markerRaw);
@@ -104,6 +104,9 @@ function hasMarker(raw, kana, marker) {
     return !raw.includes("あの人") && !kana.includes("あのひと");
   }
   if (marker === "それ" && (raw.includes("それから") || kana.includes("それから"))) {
+    return false;
+  }
+  if (marker === "いい" && sentenceGenerator.isIuVerbInflection(raw + " " + kana)) {
     return false;
   }
   return true;
@@ -1019,6 +1022,54 @@ async function main() {
     );
   }
 
+  const learnedN5B24Markers = ["てもらいます", "てもらいました", "てもらう", "てもらった"].map(normalize);
+  assert(
+    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("直してもらいました"),
+      normalize("ても"),
+      learnedN5B24Markers,
+    ),
+    "LEARNED_TEMORAU_FALSE_FUTURE_MARKER",
+    "N5 Bab 24 → Bab 25",
+    "てもらいました yang sudah dipelajari tidak boleh dibaca sebagai pola baru ても di Bab 25.",
+  );
+  assert(
+    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("辞書をくださいました"),
+      normalize("ください"),
+      ["くださいました", "くださいます"].map(normalize),
+    ),
+    "KUDASARU_PAST_FALSE_SONKEIGO_REQUEST",
+    "N4 Bab 41 → Bab 49",
+    "くださいました merupakan bentuk lampau くださる, bukan pola permintaan ください pada Bab 49.",
+  );
+  assert(
+    sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("お待ちください"),
+      normalize("ください"),
+      ["くださいました", "くださいます"].map(normalize),
+    ),
+    "SONKEIGO_REQUEST_MARKER_NOT_RECOGNIZED",
+    "N4 Bab 49",
+    "ください pada お待ちください harus tetap bisa dikenali sebagai pola permintaan sonkeigo.",
+  );
+  assert(
+    !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
+      normalize("どうすればいいですか"),
+      normalize("いい"),
+      ["ばいいですか", "ればいいですか"].map(normalize),
+    ),
+    "N4_B35_IIDESUKA_FUTURE_MARKER_COLLISION",
+    "N4 Bab 35 → Bab 42",
+    "いい pada どうすればいいですか merupakan bagian pola tanya-saran Bab 35, bukan marker baru Bab 42.",
+  );
+  assert(
+    sentenceGenerator.isIuVerbInflection("田中さんは明日休むと言いました") &&
+      !sentenceGenerator.isIuVerbInflection("これはいいです"),
+    "II_VERB_HOMOPHONE_GUARD_REGRESSION",
+    FILES.generator,
+    "Pendeteksi harus membedakan 言いました (berkata) dari いい (bagus).",
+  );
   const learnedRequestMarkers = ["てください", "ないでください"].map(normalize);
   assert(
     !sentenceGenerator.hasUncoveredGrammarMarkerOccurrence(
