@@ -20,6 +20,10 @@ Audit membaca seluruh materi N5 Bab 1–25, N4 Bab 26–50, dan N3 Bab 1–4. Pe
 - generator contoh untuk seluruh 358 pola grammar, memastikan setiap pola memiliki pool latihan, ID unik, prompt, jawaban Jepang, dan bacaan kana;
 - klasifikasi otomatis setiap soal sebagai **Pernyataan** atau **Pertanyaan** berdasarkan bentuk kalimat Jepang; label **Konjugasi** dipakai untuk soal perubahan bentuk;
 - pemeriksaan dua arah yang menolak jawaban pertanyaan pada soal pernyataan dan jawaban pernyataan pada soal pertanyaan, dengan diagnosis yang menjelaskan perbedaan fungsi kalimat;
+- audit terpisah per kelompok lima bab, berisi jumlah pola, contoh, latihan yang dihasilkan, kosakata, dan duplikasi kosakata dalam satu bab;
+- pemeriksaan tag furigana yang tidak seimbang/kosong, serta kanji di luar tag ruby;
+- pemeriksaan keselarasan jenis kalimat antara contoh Jepang dan terjemahan Indonesia setelah dialog dipecah per giliran;
+- normalisasi Romaji untuk variasi partikel を dan penulisan vokal panjang, plus uji regresi bentuk yang sudah dipelajari agar tidak salah dianggap pola baru;
 - pemecahan dialog menjadi giliran pendek dan latihan konjugasi untuk contoh perubahan bentuk;
 - kecocokan seluruh 860 pasangan kosakata–bacaan dengan daftar kosakata bab serta ketepatan bab pengenalan pertama, agar kamus kumulatif mengikuti urutan N5 → N4 → N3;
 - kandidat benturan ketika marker grammar masa depan muncul sebagai substring di contoh bab sebelumnya.
