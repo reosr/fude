@@ -6,7 +6,6 @@ import { toHiragana, toKana } from "wanakana";
 import JapaneseReading from "@/components/JapaneseReading";
 import {
   buildN5Bab1ExercisePool,
-  getN5Bab1VocabularyGroups,
   getN5Bab1VocabularyTermsForExercise,
   getSentenceGeneratorLexicon,
   getSentenceGeneratorGrammarPatterns,
@@ -14,6 +13,7 @@ import {
   type SentenceGeneratorVocabEntry,
   type SentenceExercise,
 } from "@/lib/sentence-generator/n5-bab1";
+import { buildChapterExampleExercisePool } from "@/lib/sentence-generator/chapter-examples";
 
 interface SentencePracticeProps {
   grammarIndex: number;
@@ -24,6 +24,7 @@ interface SentencePracticeProps {
     formula?: string;
     explanation?: string;
     meaning?: string;
+    examples?: Array<{ kanji?: string; id?: string }>;
   };
   vocabulary: SentenceGeneratorVocabEntry[];
 }
@@ -826,6 +827,126 @@ function diagnoseAnswer(
 
   return diagnoses;
 }
+
+function getCumulativeVocabularyWords(
+  currentLevel: string,
+  currentBab: number,
+  currentVocabulary: SentenceGeneratorVocabEntry[],
+): Set<string> {
+  const learnedWords = getSentenceGeneratorLexicon()
+    .filter((entry) =>
+      !isAheadInCurriculum(entry.level, entry.bab, currentLevel, currentBab),
+    )
+    .map((entry) => entry.word);
+
+  currentVocabulary.forEach((entry) => learnedWords.push(entry.kanji));
+  return new Set(learnedWords.filter(Boolean));
+}
+
+function findFutureVocabulary(
+  value: string,
+  lexicon: KnownVocabularyEntry[],
+  cumulativeVocabulary: Set<string>,
+  currentLevel: string,
+  currentBab: number,
+): KnownVocabularyEntry | undefined {
+  const raw = normalizeAnswer(value.normalize("NFKC"));
+  const kana = normalizeAnswer(toHiragana(toKana(value)));
+
+  const includesAtWordBoundary = (text: string, fragment: string) => {
+    if (!fragment || fragment.length < 2) return false;
+
+    let position = text.indexOf(fragment);
+    while (position >= 0) {
+      const before = position > 0 ? Array.from(text.slice(0, position)).at(-1) ?? "" : "";
+      const afterText = text.slice(position + fragment.length);
+      const leftBoundary =
+        !before || /[\\s、。！？?!,.・:;「」『』（）()はがをにへのもとで]/u.test(before);
+      const rightBoundary =
+        !afterText ||
+        /^[\\s、。！？?!,.・:;「」『』（）()はがをにへのもとで]/u.test(afterText) ||
+        /^(?:です|でした|だ|じゃ|では|ます|ました|する|して|した|くない|くて|かった)/u.test(afterText);
+
+      if (leftBoundary && rightBoundary) return true;
+      position = text.indexOf(fragment, position + 1);
+    }
+
+    return false;
+  };
+
+  return lexicon
+    .filter((entry) =>
+      !cumulativeVocabulary.has(entry.word) &&
+      isAheadInCurriculum(entry.level, entry.bab, currentLevel, currentBab) &&
+      entry.word.length > 1,
+    )
+    .sort((left, right) => right.word.length - left.word.length)
+    .find((entry) => {
+      const surface = normalizeAnswer(entry.word);
+      const reading = normalizeAnswer(toHiragana(entry.kana));
+      return includesAtWordBoundary(raw, surface) ||
+        includesAtWordBoundary(kana, reading);
+    });
+}
+
+function diagnoseChapterAnswer(
+  value: string,
+  exercise: SentenceExercise,
+  lexicon: KnownVocabularyEntry[],
+  cumulativeVocabulary: Set<string>,
+  patterns: ReturnType<typeof getSentenceGeneratorGrammarPatterns>,
+  currentLevel: string,
+  currentBab: number,
+): Diagnosis[] {
+  const diagnoses: Diagnosis[] = [];
+  const futurePattern = findFutureGrammarPattern(
+    value,
+    patterns,
+    currentLevel,
+    currentBab,
+  );
+
+  if (futurePattern) {
+    diagnoses.push({
+      title: "Pola grammar belum dipelajari pada bab ini",
+      detail:
+        "Jawabanmu menggunakan pola 「" + futurePattern.pattern + "」. Pola ini berarti " +
+        futurePattern.meaning + " dan baru dipelajari di " +
+        futurePattern.level + " Bab " + futurePattern.bab + ".",
+      patternLearningHint: futurePattern,
+    });
+  }
+
+  const futureVocabulary = findFutureVocabulary(
+    value,
+    lexicon,
+    cumulativeVocabulary,
+    currentLevel,
+    currentBab,
+  );
+
+  if (futureVocabulary) {
+    diagnoses.push({
+      title: "Kosakata berasal dari bab yang belum dipelajari",
+      detail:
+        futureVocabulary.word + "（" + futureVocabulary.kana + "） tercatat di " +
+        futureVocabulary.level + " Bab " + futureVocabulary.bab +
+        ". Daftar kosakata latihan saat ini baru mencakup materi sampai " +
+        currentLevel + " Bab " + currentBab + ".",
+    });
+  }
+
+  if (diagnoses.length === 0) {
+    diagnoses.push({
+      title: "Jawaban belum cocok dengan contoh yang tersedia",
+      detail:
+        "Contoh untuk pola ini berasal dari materi bab yang sedang dipelajari. Periksa kembali kosakata, partikel, bentuk kata, dan akhiran kalimat. Susunan lain yang benar mungkin belum tercatat sebagai variasi jawaban.",
+    });
+  }
+
+  return diagnoses;
+}
+
 export default function SentencePractice({
   grammarIndex,
   grammar,
@@ -833,13 +954,16 @@ export default function SentencePractice({
   level = "N5",
   bab = 1,
 }: SentencePracticeProps) {
+  const isLegacyBab1 = level === "N5" && bab === 1;
   const pool = useMemo(
-    () => buildN5Bab1ExercisePool(grammarIndex, vocabulary),
-    [grammarIndex, vocabulary],
+    () => isLegacyBab1
+      ? buildN5Bab1ExercisePool(grammarIndex, vocabulary)
+      : buildChapterExampleExercisePool(grammarIndex, grammar, level, bab),
+    [grammarIndex, vocabulary, grammar, level, bab, isLegacyBab1],
   );
-  const vocabularyGroups = useMemo(
-    () => getN5Bab1VocabularyGroups(vocabulary),
-    [vocabulary],
+  const cumulativeVocabulary = useMemo(
+    () => getCumulativeVocabularyWords(level, bab, vocabulary),
+    [level, bab, vocabulary],
   );
 
   const [queue, setQueue] = useState<SentenceExercise[]>([]);
@@ -891,15 +1015,25 @@ export default function SentencePractice({
       exercise: currentExercise,
       userAnswer: submittedAnswer,
       correct,
-      diagnoses: correct ? undefined : diagnoseAnswer(
-        submittedAnswer,
-        currentExercise,
-        getN5Bab1VocabularyTermsForExercise(currentExercise),
-        getSentenceGeneratorLexicon(),
-        getSentenceGeneratorGrammarPatterns(),
-        level,
-        bab,
-      ),
+      diagnoses: correct ? undefined : isLegacyBab1
+        ? diagnoseAnswer(
+          submittedAnswer,
+          currentExercise,
+          getN5Bab1VocabularyTermsForExercise(currentExercise),
+          getSentenceGeneratorLexicon(),
+          getSentenceGeneratorGrammarPatterns(),
+          level,
+          bab,
+        )
+        : diagnoseChapterAnswer(
+          submittedAnswer,
+          currentExercise,
+          getSentenceGeneratorLexicon(),
+          cumulativeVocabulary,
+          getSentenceGeneratorGrammarPatterns(),
+          level,
+          bab,
+        ),
     });
     setAnswer("");
 
@@ -915,17 +1049,31 @@ export default function SentencePractice({
     noticeTimer.current = setTimeout(() => setShowUpdatedNotice(false), 2000);
   };
 
-  if (!currentExercise) return null;
+  if (!currentExercise) {
+    return (
+      <section className="mt-5 rounded-xl border border-[#45413B] bg-[#1A1917] p-4 md:p-5">
+        <h4 className="font-bold text-[#EAE6DD]">Latihan menerjemahkan</h4>
+        <p className="mt-2 text-sm leading-6 text-[#A3A099]">
+          Contoh pada pola ini belum memiliki pasangan terjemahan dan bacaan yang cukup lengkap untuk dijadikan soal otomatis.
+        </p>
+      </section>
+    );
+  }
 
-  const guide = PATTERN_GUIDES[grammarIndex];
+  const guide = isLegacyBab1 ? PATTERN_GUIDES[grammarIndex] : undefined;
 
   return (
     <section className="mt-5 rounded-xl border border-[#B8860B]/30 bg-[#1A1917] p-4 md:p-5">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h4 className="font-bold text-[#EAE6DD]">Latihan menerjemahkan</h4>
-        <span className="rounded-full border border-[#B8860B]/30 bg-[#B8860B]/10 px-2.5 py-1 text-[10px] font-semibold tracking-wide text-[#D6AD4F]">
-          LATIHAN OPSIONAL
-        </span>
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="rounded-full border border-[#B8860B]/30 bg-[#B8860B]/10 px-2.5 py-1 text-[10px] font-semibold tracking-wide text-[#D6AD4F]">
+            LATIHAN OPSIONAL
+          </span>
+          <span className="text-[10px] text-[#817A73]">
+            Referensi kosakata: {cumulativeVocabulary.size} kata hingga {level} Bab {bab}
+          </span>
+        </div>
       </div>
 
       <p className="mb-2 text-xs text-[#A3A099]">
@@ -1135,34 +1283,6 @@ export default function SentencePractice({
         </div>
       )}
 
-      {grammarIndex === 0 && (
-      <details className="mt-4 border-t border-[#393530] pt-3">
-        <summary className="cursor-pointer text-xs font-semibold text-[#A3A099] hover:text-[#EAE6DD]">
-          Kelompok kosakata Bab 1
-        </summary>
-        <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {vocabularyGroups.map((group) => (
-            <div key={group.id} className="rounded-lg bg-[#121110]/60 p-3">
-              <p className="mb-1 text-xs font-bold text-[#D6AD4F]">{group.label}</p>
-              <p className="mb-2 text-[10px] leading-relaxed text-[#817A73]">
-                {group.description}
-              </p>
-              <div className="flex flex-wrap gap-1.5">
-                {group.words.map((word) => (
-                  <span
-                    key={group.id + "-" + word.word}
-                    title={word.meaning}
-                    className="rounded-md border border-[#393530] px-2 py-1 text-xs text-[#C7C1B7]"
-                  >
-                    {word.word}
-                  </span>
-                ))}
-              </div>
-            </div>
-          ))}
-        </div>
-      </details>
-      )}
     </section>
   );
 }
