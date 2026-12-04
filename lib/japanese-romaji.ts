@@ -198,7 +198,7 @@ export function kanaToRomaji(source: string): string {
     }
   }
 
-  return result + toRomaji(kanaChunk);
+  return (result + toRomaji(kanaChunk)).replace(/shutchou/gu, "shucchou");
 }
 
 function isRomajiPunctuation(value: string): boolean {
@@ -523,6 +523,49 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         continue;
       }
 
+      // でしょう may be split into で + しょう. Preserve it as one
+      // polite conjecture ending: 増えていくでしょう → fuete iku deshou.
+      if (surface === "で" && raw[index + 1]?.segment === "しょう") {
+        const next = raw[index + 1];
+        pushToken("でしょう", tokenStart, start + next.index + next.segment.length);
+        index += 1;
+        continue;
+      }
+
+      // 分かりやすい／分かりにくい: Intl.Segmenter may emit
+      // りや + すくない or りに + く + か + っ + た. These are
+      // derivational endings attached to 分かる, not separate words.
+      const previousIsWakaruStem =
+        raw[index - 1]?.segment === "か" &&
+        source.rubySpans.some((span) =>
+          span.end === tokenStart - 1 &&
+          source.surface.slice(span.start, span.end) === "分" &&
+          toHiragana(span.reading) === "わ"
+        );
+      if (
+        previousIsWakaruStem &&
+        surface === "りや" &&
+        raw[index + 1]?.segment === "すくない"
+      ) {
+        const last = raw[index + 1];
+        pushToken("りやすくない", tokenStart, start + last.index + last.segment.length);
+        index += 1;
+        continue;
+      }
+      if (
+        previousIsWakaruStem &&
+        surface === "りに" &&
+        raw[index + 1]?.segment === "く" &&
+        raw[index + 2]?.segment === "か" &&
+        raw[index + 3]?.segment === "っ" &&
+        raw[index + 4]?.segment === "た"
+      ) {
+        const last = raw[index + 4];
+        pushToken("りにくかった", tokenStart, start + last.index + last.segment.length);
+        index += 4;
+        continue;
+      }
+
       // 申し訳ございません: ござ + いま + せん → gozaimasen.
       if (
         surface === "ご" &&
@@ -790,7 +833,8 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
     }
 
     if (!pushGap(cursor, source.surface.length)) return null;
-  } catch {
+  } catch (error) {
+    console.error("[Fude romaji audit]", error);
     return null;
   }
 
@@ -896,7 +940,7 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       adjacent &&
       previous &&
       token.surface === "ら" &&
-      /た$/u.test(previous.surface) &&
+      /[ただ]$/u.test(previous.surface) &&
       !previousIsParticle
     ) {
       mergeIntoPrevious(previous, token);
