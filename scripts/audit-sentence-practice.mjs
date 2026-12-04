@@ -54,6 +54,10 @@ async function readJson(relativePath) {
 function normalize(value) {
   return String(value ?? "")
     .normalize("NFKC")
+    // Samakan katakana standar dan hiragana tanpa mengubah kanji.
+    .replace(/[\u30A1-\u30F6\u30FD-\u30FE]/gu, (character) =>
+      String.fromCharCode(character.charCodeAt(0) - 0x60),
+    )
     .toLocaleLowerCase("ja-JP")
     .replace(/[\s、。！？?!,.・:;「」『』（）()]/gu, "");
 }
@@ -1119,6 +1123,39 @@ async function main() {
   );
   const passportAnswer = passportExercise?.answerKana ??
     "パスポートをわすれないでください";
+
+  // Regresi: jawaban dengan katakana harus setara dengan bentuk hiragana.
+  assert(
+    normalize("タバコ") === normalize("たばこ"),
+    "KATAKANA_HIRAGANA_WORD_VARIANT_REJECTED",
+    "タバコ / たばこ",
+    "Variasi katakana dan hiragana untuk kata yang sama harus diterima.",
+  );
+  assert(
+    normalize("ここでタバコを吸わないでください") ===
+      normalize("ここでたばこを吸わないでください"),
+    "KATAKANA_HIRAGANA_SENTENCE_VARIANT_REJECTED",
+    "ここでタバコを吸わないでください",
+    "Kalimat dengan タバコ harus cocok dengan jawaban yang memakai たばこ.",
+  );
+  assert(
+    normalize("ﾀﾊﾞｺ") === normalize("たばこ"),
+    "HALFWIDTH_KATAKANA_VARIANT_REJECTED",
+    "ﾀﾊﾞｺ / たばこ",
+    "Katakana setengah lebar juga harus dinormalisasi melalui NFKC.",
+  );
+
+  const answerNormalizerStart = componentSource.indexOf("function normalizeAnswer");
+  const answerNormalizerEnd = componentSource.indexOf("\n}", answerNormalizerStart);
+  const answerNormalizerSource = answerNormalizerStart >= 0 && answerNormalizerEnd > answerNormalizerStart
+    ? componentSource.slice(answerNormalizerStart, answerNormalizerEnd + 2)
+    : "";
+  assert(
+    answerNormalizerSource.includes("charCodeAt(0) - 0x60"),
+    "PRODUCTION_KANA_SCRIPT_NORMALIZATION_MISSING",
+    FILES.component,
+    "Pemeriksa produksi harus menyamakan katakana dan hiragana sebelum membandingkan jawaban.",
+  );
   const normalizedPassport = sentenceGenerator.normalizeKanaForExercise(
     passportAnswer,
     passportAnswer,
