@@ -1825,6 +1825,12 @@ async function main() {
       expected: "moushiwake gozaimasen.",
     },
     {
+      id: "MINNA_PAATII_FOREIGN_SMALL_KANA",
+      surface: "来週、パーティーをします。",
+      ruby: [["来週", "らいしゅう"]],
+      expected: "raishuu, paatii o shimasu.",
+    },
+    {
       id: "MINNA_WAKARANAI_NEGATIVE",
       surface: "分からない。",
       ruby: [["分", "わ"]],
