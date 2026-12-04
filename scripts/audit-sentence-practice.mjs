@@ -1501,6 +1501,24 @@ async function main() {
       expected: "namae o kakanakute mo ii desu.",
     },
     {
+      id: "MINNA_BENKYOU_SHIMASHITA_POLITE_PAST",
+      surface: "勉強しました。",
+      ruby: [["勉強", "べんきょう"]],
+      expected: "benkyou shimashita.",
+    },
+    {
+      id: "MINNA_BENKYOU_SHINAKATTA_NEGATIVE_PAST",
+      surface: "勉強しなかった。",
+      ruby: [["勉強", "べんきょう"]],
+      expected: "benkyou shinakatta.",
+    },
+    {
+      id: "MINNA_BENKYOU_SHINAKUTE_NEGATIVE_CONNECTIVE",
+      surface: "勉強しなくてもいいです。",
+      ruby: [["勉強", "べんきょう"]],
+      expected: "benkyou shinakute mo ii desu.",
+    },
+    {
       id: "MINNA_KAKEREBA_CONDITIONAL_POTENTIAL",
       surface: "書ければいいです。",
       ruby: [["書", "か"]],
