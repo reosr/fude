@@ -27,6 +27,8 @@ const PREFERRED_ROMAJI_BY_KANA = new Map([
   ["こんばんは", "konbanwa"],
   ["ファックス", "fakkusu"],
   ["ファックスする", "fakkusu suru"],
+  ["フォーク", "fooku"],
+  ["ばあいは", "baai wa"],
 ]);
 
 // Both spellings of 出張 are established in Japanese learning dictionaries.
