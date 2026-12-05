@@ -460,6 +460,20 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
 
+      // Pola 〜ずにはいられない／〜ずにはいられません:
+      // Segmenter mengelompokkan は + い menjadi "はい". Di sini は adalah
+      // partikel wa setelah に, sedangkan いられる adalah verba berikutnya.
+      const previousToken = tokens[tokens.length - 1];
+      if (
+        surface === "はい" &&
+        previousToken?.surface === "に" &&
+        previousToken.end === tokenStart
+      ) {
+        pushToken("は", tokenStart, tokenStart + 1);
+        pushToken("い", tokenStart + 1, tokenEnd);
+        continue;
+      }
+
       // Segmenter membaca 〜てはいけない sebagai はい・け・ない.
       // Pisahkan は sebagai partikel "wa", lalu gabungkan sisa いけない.
       if (
