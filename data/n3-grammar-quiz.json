@@ -2275,5 +2275,220 @@
         "explanation": "確かめる（たしかめる）berarti memastikan atau memeriksa."
       }
     ]
+  },
+  {
+    "bab": 64,
+    "questions": [
+      {
+        "id": "b64-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pesanan atau memesan.",
+        "sentence": "レストランで料理を（ ___ ）しました。",
+        "answer": "注文",
+        "options": [
+          "注文",
+          "通信",
+          "投票",
+          "通過"
+        ],
+        "explanation": "注文（ちゅうもん）berarti pesanan atau tindakan memesan."
+      },
+      {
+        "id": "b64-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tabungan.",
+        "sentence": "毎月少しずつ（ ___ ）しています。",
+        "answer": "貯金",
+        "options": [
+          "貯金",
+          "支出",
+          "代金",
+          "損"
+        ],
+        "explanation": "貯金（ちょきん）berarti tabungan atau menabung."
+      },
+      {
+        "id": "b64-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti akhirnya.",
+        "sentence": "長い時間考えて、（ ___ ）答えを決めました。",
+        "answer": "遂に",
+        "options": [
+          "遂に",
+          "既に",
+          "直に",
+          "少々"
+        ],
+        "explanation": "遂に（ついに）berarti akhirnya atau pada akhirnya."
+      },
+      {
+        "id": "b64-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pergi-pulang ke sekolah.",
+        "sentence": "毎朝、電車で（ ___ ）しています。",
+        "answer": "通学",
+        "options": [
+          "通学",
+          "通行",
+          "通過",
+          "通勤"
+        ],
+        "explanation": "通学（つうがく）berarti bepergian ke sekolah secara rutin."
+      },
+      {
+        "id": "b64-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti komunikasi atau surat-menyurat.",
+        "sentence": "海外の友達とメールで（ ___ ）しています。",
+        "answer": "通信",
+        "options": [
+          "通信",
+          "通学",
+          "注文",
+          "定期"
+        ],
+        "explanation": "通信（つうしん）berarti komunikasi atau pertukaran informasi."
+      },
+      {
+        "id": "b64-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pergaulan atau hubungan sosial.",
+        "sentence": "地域の人との（ ___ ）を大切にしています。",
+        "answer": "付き合い",
+        "options": [
+          "付き合い",
+          "勤め",
+          "続き",
+          "包み"
+        ],
+        "explanation": "付き合い（つきあい）berarti pergaulan atau hubungan sosial."
+      },
+      {
+        "id": "b64-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kelanjutan atau sambungan.",
+        "sentence": "この本の（ ___ ）は来月出版されます。",
+        "answer": "続き",
+        "options": [
+          "続き",
+          "問い",
+          "答案",
+          "塵"
+        ],
+        "explanation": "続き（つづき）berarti kelanjutan atau sambungan."
+      },
+      {
+        "id": "b64-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti musim hujan di Jepang.",
+        "sentence": "日本では六月ごろから（ ___ ）が始まります。",
+        "answer": "梅雨",
+        "options": [
+          "梅雨",
+          "天候",
+          "大気",
+          "収穫"
+        ],
+        "explanation": "梅雨（つゆ）adalah musim hujan di Jepang."
+      },
+      {
+        "id": "b64-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti halte bus.",
+        "sentence": "次の（ ___ ）で降ります。",
+        "answer": "停留所",
+        "options": [
+          "停留所",
+          "頂上",
+          "停車",
+          "通り"
+        ],
+        "explanation": "停留所（ていりゅうじょ）berarti tempat pemberhentian bus atau tram."
+      },
+      {
+        "id": "b64-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti sesuai atau cocok.",
+        "sentence": "この仕事は彼の経験に（ ___ ）います。",
+        "answer": "適して",
+        "options": [
+          "適して",
+          "届いて",
+          "続いて",
+          "通して"
+        ],
+        "explanation": "適する（てきする）berarti cocok atau sesuai."
+      },
+      {
+        "id": "b64-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti filsafat.",
+        "sentence": "大学で（ ___ ）を勉強しています。",
+        "answer": "哲学",
+        "options": [
+          "哲学",
+          "道徳",
+          "動詞",
+          "伝統"
+        ],
+        "explanation": "哲学（てつがく）berarti filsafat."
+      },
+      {
+        "id": "b64-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tradisi.",
+        "sentence": "この祭りは長い（ ___ ）があります。",
+        "answer": "伝統",
+        "options": [
+          "伝統",
+          "典型",
+          "同一",
+          "独立"
+        ],
+        "explanation": "伝統（でんとう）berarti tradisi."
+      },
+      {
+        "id": "b64-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kata kerja.",
+        "sentence": "「食べる」は日本語の（ ___ ）です。",
+        "answer": "動詞",
+        "options": [
+          "動詞",
+          "単語",
+          "問い",
+          "答案"
+        ],
+        "explanation": "動詞（どうし）berarti kata kerja atau verba."
+      },
+      {
+        "id": "b64-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti rekan kerja.",
+        "sentence": "昼休みに（ ___ ）と食事をしました。",
+        "answer": "同僚",
+        "options": [
+          "同僚",
+          "住民",
+          "乗客",
+          "著者"
+        ],
+        "explanation": "同僚（どうりょう）berarti rekan kerja."
+      },
+      {
+        "id": "b64-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tiba-tiba atau mendadak.",
+        "sentence": "（ ___ ）雨が降り始めました。",
+        "answer": "突然",
+        "options": [
+          "突然",
+          "遂に",
+          "ところが",
+          "できれば"
+        ],
+        "explanation": "突然（とつぜん）berarti tiba-tiba atau mendadak."
+      }
+    ]
   }
 ]
