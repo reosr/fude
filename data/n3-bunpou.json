@@ -1602,9 +1602,9 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk kehendak + とする — hendak ...; berusaha ...",
-        "formula": "[Kata Kerja bentuk kehendak] + とする。<br>Contoh: 食べる → 食べよう + とする、行く → 行こう + とする。<br>Negatif: ～ようとしない（tidak mau berusaha）。",
+        "formula": "[Kata Kerja bentuk kehendak] + とする。<br>Contoh: 食べる → 食べよう + とする、行く → 行こう + とする。",
         "meaning": "(1) hendak ... (tepat akan melakukan) (2) berusaha ... (3) ～ようとしない = tidak mau ...",
-        "explanation": "Dipakai untuk <b>tepat pada saat mau melakukan</b> sesuatu, atau untuk usaha langsung yang dilakukan saat itu. Sering dipakai dalam pola ‘ketika baru mau ..., tiba-tiba ...’. Hasil akhirnya sering tidak terwujud atau terganggu. ～ようとしない berarti seseorang tidak mau berusaha sama sekali.",
+        "explanation": "Dipakai untuk menyatakan bahwa seseorang tepat akan melakukan sesuatu atau sedang berusaha memulainya. Sering dipakai dalam pola 'ketika baru mau ..., tiba-tiba ...'. Hasil akhirnya dapat terwujud atau justru terhenti karena ada hal yang menyela. Bentuk negatif ～ようとしない dibahas tersendiri di Bab 6.",
         "nuance": "Fokus pada momen ‘baru mau’ atau usaha di saat itu juga.",
         "memo": "Bentuk kehendak (ayo/mau) + とする = ‘berlagak mau ...’ atau ‘berupaya mau ...’.",
         "register": "Netral, lisan dan tulisan.",
@@ -1619,8 +1619,8 @@
           }
         ],
         "mistakes": [
-          "Harus bentuk kehendak, bukan bentuk-ます: ✕ 食べますとする → ◯ 食べようとする。",
-          "Hasil kalimat setelah ようとしたとき biasanya hal yang menyela atau menghalangi."
+          "Harus memakai bentuk kehendak, bukan bentuk-ます: ✕ 食べますとする → ◯ 食べようとする。",
+          "Bedakan ～ようとする (hendak atau mencoba melakukan) dari ～ようとしない (tidak mau berusaha melakukan)."
         ],
         "examples": [
           {
@@ -5820,7 +5820,7 @@
     "bab": 5,
     "level": "N3",
     "title": "N3 Bunpou 5: Penegasan, Pengecualian, dan Persiapan",
-    "tips": "Bab ini memperluas cara menegaskan, membatasi, memberi contoh, dan menjelaskan persiapan untuk suatu kegiatan. Perhatikan perbedaan pola yang terlihat mirip: どころか membantah perkiraan, sedangkan どころではない menyatakan keadaan tidak memungkinkan; に際して menyoroti kesempatan penting, sedangkan にあたって menekankan persiapan sebelum memulai. <br><br><b>Catatan cakupan:</b> Daftar tata bahasa JLPT N3 berbeda antar-sumber karena JLPT tidak menerbitkan satu daftar grammar resmi tetap. Pengelompokan ini merupakan kurikulum belajar Fude, bukan daftar resmi tunggal.",
+    "tips": "Bab ini memperluas cara menegaskan, membatasi, memberi contoh, dan menjelaskan persiapan untuk suatu kegiatan. Pola ～を込めて menambahkan nuansa perasaan atau harapan yang dicurahkan dalam suatu tindakan. Perhatikan perbedaan pola yang terlihat mirip: どころか membantah perkiraan, sedangkan どころではない menyatakan keadaan tidak memungkinkan; に際して menyoroti kesempatan penting, sedangkan にあたって menekankan persiapan sebelum memulai. <br><br><b>Catatan cakupan:</b> Daftar tata bahasa JLPT N3 berbeda antar-sumber karena JLPT tidak menerbitkan satu daftar grammar resmi tetap. Pengelompokan ini merupakan kurikulum belajar Fude, bukan daftar resmi tunggal.",
     "grammar": [
       {
         "level": "N3",
@@ -6123,6 +6123,48 @@
           {
             "kanji": "<ruby>友人<rt>ゆうじん</rt></ruby>の<ruby>勧<rt>すす</rt></ruby>めをきっかけに、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>学<rt>まな</rt></ruby>び<ruby>始<rt>はじ</rt></ruby>めた。",
             "id": "Saya mulai belajar bahasa Jepang setelah mendapat saran dari teman."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + を込めて — dengan penuh ...; disertai ...",
+        "formula": "[Kata Benda yang menyatakan perasaan, harapan, atau niat] + を込めて。<br>Menerangkan kata benda: [Kata Benda] + を込めた + [Kata Benda]。",
+        "meaning": "dengan sepenuh hati; dengan menyertakan perasaan, harapan, atau niat",
+        "explanation": "Pola ini dipakai ketika seseorang melakukan sesuatu sambil menyertakan perasaan atau harapan tertentu. Kata benda sebelum を込めて biasanya berupa perasaan atau niat, misalnya 感謝 (rasa terima kasih), 心 (hati), 願い (harapan), dan 気持ち (perasaan). Bentuk を込めた dipakai untuk menerangkan kata benda, sedangkan を込めて menerangkan cara suatu tindakan dilakukan.",
+        "nuance": "Menekankan perasaan atau niat yang dimasukkan ke dalam tindakan atau hasil karya.",
+        "memo": "込める berarti memasukkan atau mencurahkan. Jadi, 気持ちを込めて berarti melakukan sesuatu sambil mencurahkan perasaan.",
+        "register": "Netral; sering dipakai dalam ucapan, surat, karya, dan kegiatan yang melibatkan perasaan.",
+        "compare": [
+          {
+            "with": "～を通じて／を通して",
+            "diff": "を込めて menekankan perasaan atau niat yang dicurahkan; を通じて／を通して menekankan perantara atau proses."
+          },
+          {
+            "with": "～に向けて",
+            "diff": "に向けて menunjukkan arah atau sasaran; を込めて menunjukkan perasaan atau harapan yang disertakan."
+          }
+        ],
+        "mistakes": [
+          "Kata sebelum を込めて biasanya berupa perasaan atau niat, bukan tempat atau alat.",
+          "Jangan tertukar dengan を通じて yang berarti melalui atau sepanjang."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>心<rt>こころ</rt></ruby>を<ruby>込<rt>こ</rt></ruby>めて<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。",
+            "id": "Saya memasak dengan sepenuh hati."
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>感謝<rt>かんしゃ</rt></ruby>を<ruby>込<rt>こ</rt></ruby>めて、<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いた。",
+            "id": "Saya menulis surat sebagai ungkapan terima kasih kepada guru."
+          },
+          {
+            "kanji": "<ruby>願<rt>ねが</rt></ruby>いを<ruby>込<rt>こ</rt></ruby>めて、<ruby>星<rt>ほし</rt></ruby>に<ruby>祈<rt>いの</rt></ruby>った。",
+            "id": "Saya memanjatkan doa kepada bintang dengan menyertakan sebuah harapan."
+          },
+          {
+            "kanji": "この<ruby>歌<rt>うた</rt></ruby>には、<ruby>平和<rt>へいわ</rt></ruby>への<ruby>思<rt>おも</rt></ruby>いが<ruby>込<rt>こ</rt></ruby>められている。",
+            "id": "Lagu ini mengandung harapan akan perdamaian."
           }
         ]
       },
@@ -7010,42 +7052,47 @@
     "bab": 6,
     "level": "N3",
     "title": "N3 Bunpou 6: Keinginan, Upaya, dan Persyaratan",
-    "tips": "Bab ini menambah pola untuk <b>usaha dan keengganan</b> (ようとする／ようとしない), <b>keinginan dan saran</b> (てほしい, たがる, たらどうですか), <b>penyesalan dan izin</b> (ばよかった, てもかまわない), serta <b>syarat dan risiko</b> (場合, ないことには, にしても, とはいえ, かねる, かねない, おそれがある).<br><br><b>Perhatikan perbedaan:</b> ～かねる berarti sulit/tidak dapat melakukan, sedangkan ～かねない berarti ada kemungkinan buruk terjadi. ～てもかまわない berarti boleh; ～なくてもかまわない berarti tidak perlu.",
+    "tips": "Bab ini membahas <b>keinginan dan saran</b> (てほしい, たがる, たらどうですか, てごらん), <b>usaha dan sikap</b> (ようとしない, つもりで, ながらも), <b>penyesalan dan izin</b> (ばよかった, てもかまわない), serta <b>syarat dan risiko</b> (場合, ないことには, にしても, とはいえ, かねる, かねない, おそれがある). Pola ～ようとする sudah dipelajari di Bab 2; di sini fokusnya adalah bentuk negatif ～ようとしない. <br><br><b>Perhatikan perbedaan:</b> ～かねる berarti sulit/tidak dapat melakukan, sedangkan ～かねない berarti ada kemungkinan buruk terjadi. ～てもかまわない berarti boleh; ～なくてもかまわない berarti tidak perlu. ～ながらも menyatakan pertentangan, bukan dua kegiatan yang dilakukan bersamaan.",
     "grammar": [
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk kehendak + とする — mencoba / hendak ...",
-        "formula": "[Kata Kerja bentuk kehendak] + とする。<br>Contoh perubahan: 行く → 行こう → 行こうとする。<br>Bentuk lampau: ～ようとした (sempat mencoba / baru hendak ...)。",
-        "meaning": "mencoba melakukan ...; hendak melakukan ...",
-        "explanation": "Pola ini menyatakan bahwa seseorang mulai berniat atau mencoba melakukan sesuatu. Dalam konteks tertentu, ～ようとした berarti tindakan itu hampir dimulai; dalam konteks lain, artinya benar-benar berusaha melakukannya. Kalimat setelahnya sering menjelaskan apakah tindakan itu berhasil atau terhenti.",
-        "nuance": "Fokusnya pada usaha atau momen sebelum tindakan dilakukan, bukan kebiasaan jangka panjang.",
-        "memo": "Jangan tertukar dengan ～ようにする yang berarti sengaja membiasakan diri atau berusaha menjaga suatu kebiasaan.",
-        "register": "Netral; sering digunakan dalam percakapan dan tulisan.",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun ...",
+        "formula": "[Kata Kerja bentuk-ます tanpa ます] + ながらも。<br>[Kata Sifat-い] + ながらも。<br>[Kata Benda／Kata Sifat-な] + でありながらも。",
+        "meaning": "meskipun ...; walaupun ...; kendati ...",
+        "explanation": "Pola ini menghubungkan dua keadaan yang terasa bertentangan. Bagian pertama menyatakan keadaan atau perasaan yang biasanya membuat tindakan berikutnya sulit dilakukan, tetapi tindakan atau keadaan kedua tetap terjadi. Bentuk ini lebih sering terasa dalam tulisan atau ungkapan yang agak formal dibandingkan ～けれども. Untuk kata benda dan kata sifat-な, bentuk でありながらも dapat digunakan.",
+        "nuance": "Menekankan bahwa sesuatu tetap terjadi walaupun ada keadaan yang berlawanan.",
+        "memo": "ながら berarti 'sambil' dalam pola lain. Namun ながらも di sini menyatakan pertentangan: 'meskipun begitu'.",
+        "register": "Netral hingga agak formal; umum dalam tulisan dan percakapan yang tertata.",
         "compare": [
           {
-            "with": "～ようにする",
-            "diff": "ようとする = sedang mencoba / hendak melakukan satu tindakan. ようにする = berusaha menjadikan sesuatu kebiasaan."
+            "with": "～ものの",
+            "diff": "Keduanya menyatakan pertentangan. ながらも menonjolkan bahwa keadaan kedua tetap berlangsung; ものの sering menyatakan hasil yang berlawanan dengan harapan."
+          },
+          {
+            "with": "～一方で",
+            "diff": "一方で membandingkan dua sisi; ながらも menyatakan satu hal tetap terjadi meskipun ada keadaan yang bertentangan."
           }
         ],
         "mistakes": [
-          "Jangan menambahkan とした setelah bentuk kamus biasa: 行くとした bukan bentuk pola ini; gunakan 行こうとした."
+          "Untuk kata kerja, gunakan bentuk-ます tanpa ます: 感じます → 感じながらも.",
+          "Jangan tertukar dengan ながら yang berarti melakukan dua kegiatan secara bersamaan, seperti 音楽を聞きながら勉強する."
         ],
         "examples": [
           {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>へ<ruby>行<rt>い</rt></ruby>こうとしたとき、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた。",
-            "id": "Saat saya hendak pergi ke stasiun, hujan mulai turun."
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>忙<rt>いそが</rt></ruby>しいながらも、<ruby>毎日<rt>まいにち</rt></ruby><ruby>運動<rt>うんどう</rt></ruby>している。",
+            "id": "Meskipun sibuk, dia tetap berolahraga setiap hari."
           },
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>何度<rt>なんど</rt></ruby>も<ruby>説明<rt>せつめい</rt></ruby>しようとした。",
-            "id": "Dia berkali-kali mencoba menjelaskan."
+            "kanji": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>狭<rt>せま</rt></ruby>いながらも、とても<ruby>使<rt>つか</rt></ruby>いやすい。",
+            "id": "Meskipun sempit, ruangan ini sangat nyaman digunakan."
           },
           {
-            "kanji": "<ruby>窓<rt>まど</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めようとしたとき、<ruby>風<rt>かぜ</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>くなった。",
-            "id": "Saat hendak menutup jendela, angin mulai bertiup kencang."
+            "kanji": "<ruby>不安<rt>ふあん</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じながらも、<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>発表<rt>はっぴょう</rt></ruby>した。",
+            "id": "Meskipun merasa cemas, dia tetap melakukan presentasi seorang diri."
           },
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>か<ruby>説明<rt>せつめい</rt></ruby>しようとしたが、<ruby>時間<rt>じかん</rt></ruby>がなかった。",
-            "id": "Dia berusaha menjelaskan sesuatu, tetapi tidak ada waktu."
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>でありながらも、<ruby>彼<rt>かれ</rt></ruby>は<ruby>大人<rt>おとな</rt></ruby>のように<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いている。",
+            "id": "Walaupun masih anak-anak, dia bersikap tenang seperti orang dewasa."
           }
         ]
       },
@@ -7083,6 +7130,48 @@
           {
             "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>何度<rt>なんど</rt></ruby><ruby>呼<rt>よ</rt></ruby>んでも、なかなか<ruby>起<rt>お</rt></ruby>きようとしなかった。",
             "id": "Meskipun dipanggil berkali-kali, adik laki-laki saya tidak kunjung mau bangun."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-た + つもりで／つもりだった — dengan niat ...; mengira sudah ...",
+        "formula": "[Kata Kerja bentuk kamus] + つもりで：dengan niat melakukan ...。<br>[Kata Kerja bentuk-た] + つもりで：seolah-olah sudah melakukan ...。<br>[Kata Kerja bentuk kamus] + つもりだった：tadinya berniat ...。<br>[Kata Kerja bentuk-た] + つもりだった：mengira sudah melakukan ...。",
+        "meaning": "dengan niat ...; seolah-olah ...; tadinya berniat ...; mengira sudah ...",
+        "explanation": "つもりで menunjukkan niat atau anggapan yang menjadi dasar suatu tindakan. Dengan bentuk kamus, pola ini menyatakan niat untuk melakukan sesuatu. Dengan bentuk-た, pola ini dapat berarti bertindak seolah-olah sesuatu sudah dilakukan. Bentuk つもりだった menyatakan niat atau anggapan pada masa lalu; konteks setelahnya sering menunjukkan bahwa kenyataannya berbeda.",
+        "nuance": "Menjelaskan niat atau keyakinan pembicara, yang belum tentu sesuai dengan kenyataan.",
+        "memo": "Perhatikan bentuk kata kerja sebelum つもり: bentuk kamus berhubungan dengan niat melakukan, sedangkan bentuk-た sering berhubungan dengan anggapan bahwa sesuatu sudah dilakukan.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～予定だ",
+            "diff": "予定だ menyebut rencana atau jadwal secara lebih faktual. つもり menekankan niat atau anggapan pribadi."
+          },
+          {
+            "with": "～ふりをする",
+            "diff": "ふりをする berarti sengaja berpura-pura di depan orang lain; Vたつもりで dapat berarti bertindak berdasarkan anggapan seolah-olah sudah melakukan sesuatu."
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap つもりだった selalu berarti rencana yang batal. Bentuk Vた + つもりだった juga dapat berarti 'mengira sudah melakukannya'.",
+          "Pastikan terjemahan mengikuti konteks: niat, anggapan, atau tindakan seolah-olah."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>来年<rt>らいねん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>へ<ruby>留学<rt>りゅうがく</rt></ruby>するつもりで、<ruby>今<rt>いま</rt></ruby>から<ruby>貯金<rt>ちょきん</rt></ruby>している。",
+            "id": "Saya mulai menabung dari sekarang dengan niat belajar di Jepang tahun depan."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>になったつもりで、<ruby>子供<rt>こども</rt></ruby>たちに<ruby>説明<rt>せつめい</rt></ruby>した。",
+            "id": "Dia menjelaskan kepada anak-anak seolah-olah dirinya seorang guru."
+          },
+          {
+            "kanji": "メモを<ruby>書<rt>か</rt></ruby>いたつもりだったが、ノートには<ruby>何<rt>なに</rt></ruby>も<ruby>書<rt>か</rt></ruby>いていなかった。",
+            "id": "Saya mengira sudah menulis catatan, tetapi ternyata tidak ada tulisan apa pun di buku."
+          },
+          {
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>くつもりだったが、<ruby>急<rt>きゅう</rt></ruby>に<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた。",
+            "id": "Dia tadinya berniat pergi berbelanja, tetapi tiba-tiba hujan mulai turun."
           }
         ]
       },
@@ -7194,6 +7283,48 @@
           {
             "kanji": "<ruby>道<rt>みち</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からなければ、<ruby>駅員<rt>えきいん</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてみたらどうですか。",
             "id": "Kalau tidak tahu jalannya, bagaimana kalau bertanya kepada petugas stasiun?"
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + ごらん — cobalah ...",
+        "formula": "[Kata Kerja bentuk-て] + ごらん。<br>Bentuk lebih halus: ～てごらんなさい。",
+        "meaning": "cobalah ...; coba lakukan ...",
+        "explanation": "Pola ini digunakan untuk mendorong seseorang mencoba melakukan sesuatu. Biasanya terdengar akrab dan sering dipakai oleh orang yang lebih tua kepada anak, guru kepada murid dalam suasana santai, atau di antara orang yang dekat. Karena dapat terdengar seperti memberi instruksi dari posisi lebih tinggi, hindari memakainya kepada atasan atau orang yang belum akrab.",
+        "nuance": "Ajakan atau saran untuk mencoba sendiri, bukan perintah resmi.",
+        "memo": "ごらん berasal dari bentuk hormat dari 見る, tetapi dalam pola ini berfungsi sebagai ungkapan ajakan untuk mencoba.",
+        "register": "Akrab dan cenderung informal.",
+        "compare": [
+          {
+            "with": "～てみる",
+            "diff": "てみる menyatakan mencoba melakukan sesuatu secara netral. てごらん mengajak atau menyarankan orang lain untuk mencoba."
+          },
+          {
+            "with": "～てください",
+            "diff": "てください adalah permintaan sopan. てごらん lebih akrab dan tidak cocok untuk semua lawan bicara."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai てごらん kepada atasan atau orang yang perlu dihormati; gunakan ～てみてください.",
+          "Bentuk ini mengajak orang lain mencoba, bukan menyatakan bahwa pembicara sendiri sedang mencoba."
+        ],
+        "examples": [
+          {
+            "kanji": "ちょっとこの<ruby>料理<rt>りょうり</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてごらん。",
+            "id": "Coba cicipi masakan ini."
+          },
+          {
+            "kanji": "<ruby>分<rt>わ</rt></ruby>からない<ruby>言葉<rt>ことば</rt></ruby>があったら、<ruby>辞書<rt>じしょ</rt></ruby>で<ruby>調<rt>しら</rt></ruby>べてごらん。",
+            "id": "Kalau ada kata yang tidak kamu pahami, coba cari di kamus."
+          },
+          {
+            "kanji": "<ruby>自分<rt>じぶん</rt></ruby>で<ruby>一度<rt>いちど</rt></ruby><ruby>考<rt>かんが</rt></ruby>えてごらん。",
+            "id": "Coba pikirkan sendiri sekali."
+          },
+          {
+            "kanji": "ここから<ruby>外<rt>そと</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>を<ruby>見<rt>み</rt></ruby>てごらん。",
+            "id": "Coba lihat pemandangan di luar dari sini."
           }
         ]
       },
@@ -7996,7 +8127,7 @@
     "bab": 7,
     "level": "N3",
     "title": "N3 Bunpou 7: Tindakan, Penyelesaian, dan Pengalaman",
-    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman. <b>Kata kerja gabungan</b> seperti ～合う, ～上げる, ～切る, ～込む, ～直す, ～抜く, dan ～通す mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu.<br><br><b>Perhatikan perbedaan:</b> ～切る menekankan penyelesaian atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan sampai akhir. ～てしょうがない menyatakan perasaan yang sangat kuat, sedangkan ～てもしょうがない berarti tidak ada gunanya melakukan sesuatu.",
+    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. <b>Kata kerja gabungan</b> seperti ～合う, ～上げる, ～切る, ～込む, ～直す, ～抜く, dan ～通す mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, dan ～ても始まらない membantu menyatakan penyelesaian atau tindakan yang lebih mendesak. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan penyelesaian atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan sampai akhir. ～てしょうがない menyatakan perasaan yang sangat kuat, sedangkan ～てもしょうがない berarti tidak ada gunanya melakukan sesuatu. ～ても始まらない juga mendorong pembicara beralih ke tindakan yang lebih berguna.",
     "grammar": [
       {
         "level": "N3",
@@ -8439,6 +8570,132 @@
           {
             "kanji": "<ruby>失敗<rt>しっぱい</rt></ruby>してはじめて、<ruby>準備<rt>じゅんび</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>さに<ruby>気<rt>き</rt></ruby>づいた。",
             "id": "Baru setelah gagal, saya menyadari pentingnya persiapan."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て／bentuk-ないで + 済む — selesai atau cukup dengan ...",
+        "formula": "[Kata Kerja bentuk-て] + 済む：cukup diselesaikan dengan melakukan ...。<br>[Kata Kerja bentuk-ないで／ずに] + 済む：tidak perlu melakukan ...。<br>[Kata Benda] + で済む：cukup dengan ...。",
+        "meaning": "cukup dengan ...; selesai tanpa perlu ...; dapat diatasi dengan ...",
+        "explanation": "Pola ini menyatakan bahwa suatu urusan selesai atau dapat diatasi dengan cara yang disebutkan. Bentuk ～て済む menunjukkan tindakan yang cukup dilakukan untuk menyelesaikan masalah. Bentuk ～ないで済む／～ずに済む menyatakan bahwa suatu tindakan tidak perlu dilakukan. Bentuk kata benda + で済む menyatakan bahwa sesuatu dapat diselesaikan hanya dengan hal tersebut.",
+        "nuance": "Menekankan bahwa penyelesaian tidak membutuhkan tindakan atau biaya yang lebih besar.",
+        "memo": "済む berarti selesai atau terselesaikan. Perhatikan apakah bentuk sebelum 済む menyatakan tindakan yang dilakukan atau tindakan yang tidak perlu dilakukan.",
+        "register": "Netral; sering dipakai dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～なくてもいい",
+            "diff": "なくてもいい menyatakan bahwa sesuatu tidak wajib dilakukan. ずに済む menekankan bahwa pada akhirnya tindakan itu tidak perlu dilakukan karena keadaan memungkinkan."
+          },
+          {
+            "with": "～だけで済む",
+            "diff": "だけで済む menekankan bahwa sesuatu cukup dilakukan sebatas itu; て済む menekankan cara penyelesaian."
+          }
+        ],
+        "mistakes": [
+          "～ないで済む／～ずに済む berarti tidak perlu melakukan tindakan tersebut; jangan diterjemahkan sebagai 'selesai dengan tidak melakukan' secara kaku.",
+          "Untuk kata benda, gunakan で済む, bukan を済む."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>電話<rt>でんわ</rt></ruby>で<ruby>確認<rt>かくにん</rt></ruby>すれば、わざわざ<ruby>店<rt>みせ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>かずに<ruby>済<rt>す</rt></ruby>む。",
+            "id": "Kalau memastikan lewat telepon, kita tidak perlu repot-repot pergi ke toko."
+          },
+          {
+            "kanji": "<ruby>軽<rt>かる</rt></ruby>いけがで<ruby>済<rt>す</rt></ruby>んだので、<ruby>入院<rt>にゅういん</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>はなかった。",
+            "id": "Karena hanya mengalami luka ringan, tidak perlu sampai dirawat di rumah sakit."
+          },
+          {
+            "kanji": "<ruby>今回<rt>こんかい</rt></ruby>は<ruby>短<rt>みじか</rt></ruby>い<ruby>説明<rt>せつめい</rt></ruby>だけで<ruby>済<rt>す</rt></ruby>みました。",
+            "id": "Kali ini urusannya cukup diselesaikan dengan penjelasan singkat."
+          },
+          {
+            "kanji": "<ruby>誤解<rt>ごかい</rt></ruby>が<ruby>解<rt>と</rt></ruby>けて、<ruby>謝<rt>あやま</rt></ruby>らずに<ruby>済<rt>す</rt></ruby>んだ。",
+            "id": "Setelah kesalahpahaman teratasi, saya tidak perlu meminta maaf."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ている + 場合じゃない／場合ではない — bukan waktunya untuk ...",
+        "formula": "[Kata Kerja bentuk-ている] + 場合じゃない。<br>Bentuk lebih formal: [Kata Kerja bentuk-ている] + 場合ではない。",
+        "meaning": "bukan waktunya untuk ...; sekarang bukan saatnya ...",
+        "explanation": "Ungkapan ini dipakai ketika pembicara menilai bahwa keadaan saat ini terlalu mendesak untuk melakukan kegiatan yang sedang disebutkan. Biasanya diikuti alasan atau tindakan yang seharusnya segera dilakukan. Bentuk じゃない lebih percakapan, sedangkan ではない lebih tertata dan formal.",
+        "nuance": "Menunjukkan urgensi: ada hal yang lebih penting untuk segera dilakukan.",
+        "memo": "場合 berarti keadaan atau kesempatan. 場合じゃない secara harfiah menyatakan bahwa keadaan sekarang tidak cocok untuk melakukan hal tersebut.",
+        "register": "Percakapan; bentuk ではない dapat dipakai dalam tulisan.",
+        "compare": [
+          {
+            "with": "～どころではない",
+            "diff": "どころではない menyatakan keadaan tidak memungkinkan untuk melakukan sesuatu. 場合じゃない menekankan bahwa sekarang bukan waktunya karena ada hal yang lebih mendesak."
+          },
+          {
+            "with": "～てはいられない",
+            "diff": "てはいられない menyatakan tidak bisa terus melakukan sesuatu; 場合じゃない menyoroti situasi yang mendesak."
+          }
+        ],
+        "mistakes": [
+          "Pola ini biasanya memakai bentuk-ている, bukan bentuk kamus langsung.",
+          "Ungkapan ini bernada tegas; hindari jika ingin menyampaikan permintaan yang sangat halus."
+        ],
+        "examples": [
+          {
+            "kanji": "もう<ruby>時間<rt>じかん</rt></ruby>がない。のんびりしている<ruby>場合<rt>ばあい</rt></ruby>じゃない。",
+            "id": "Waktu sudah tidak banyak. Ini bukan saatnya bersantai."
+          },
+          {
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>は<ruby>来週<rt>らいしゅう</rt></ruby>だ。<ruby>遊<rt>あそ</rt></ruby>んでいる<ruby>場合<rt>ばあい</rt></ruby>ではない。",
+            "id": "Ujiannya minggu depan. Ini bukan waktunya bermain."
+          },
+          {
+            "kanji": "<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りが<ruby>近<rt>ちか</rt></ruby>いので、<ruby>迷<rt>まよ</rt></ruby>っている<ruby>場合<rt>ばあい</rt></ruby>じゃない。",
+            "id": "Batas waktunya sudah dekat, jadi ini bukan saatnya ragu-ragu."
+          },
+          {
+            "kanji": "<ruby>困<rt>こま</rt></ruby>っている<ruby>場合<rt>ばあい</rt></ruby>ではない。まず<ruby>先生<rt>せんせい</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>しよう。",
+            "id": "Ini bukan saatnya hanya kebingungan. Pertama-tama, mari berkonsultasi dengan guru."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + も始まらない — tidak ada gunanya ...",
+        "formula": "[Kata Kerja bentuk-て] + も始まらない。",
+        "meaning": "tidak ada gunanya ...; melakukan ... tidak akan mengubah keadaan",
+        "explanation": "Pola ini menyatakan bahwa melakukan tindakan tertentu tidak akan membantu menyelesaikan keadaan atau membawa kemajuan. Sering dipakai untuk mengingatkan agar tidak terus mengeluh, menyesal, atau khawatir, lalu mengajak mencari tindakan yang lebih berguna.",
+        "nuance": "Menilai suatu tindakan tidak akan membawa penyelesaian, kemudian mengarahkan perhatian ke langkah berikutnya.",
+        "memo": "始まらない berarti 'tidak akan dimulai'. Dalam ungkapan ini, maksudnya keadaan tidak akan maju atau berubah hanya dengan melakukan hal tersebut.",
+        "register": "Netral; sering muncul dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～てもしょうがない／しかたがない",
+            "diff": "Keduanya dapat berarti tidak ada gunanya. ても始まらない sering mengarahkan pembicara untuk beralih ke tindakan lain; てもしょうがない lebih menekankan bahwa keadaan tidak dapat diubah."
+          },
+          {
+            "with": "～ても無駄だ",
+            "diff": "ても無駄だ menyatakan usaha sia-sia secara lebih langsung; ても始まらない terdengar seperti dorongan agar tidak berhenti pada tindakan tersebut."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk-て sebelum も: 心配する → 心配しても始まらない.",
+          "Bagian sebelum pola ini biasanya berupa tindakan yang tidak menghasilkan kemajuan, seperti mengeluh, menyesal, atau khawatir."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>終<rt>お</rt></ruby>わったことを<ruby>後悔<rt>こうかい</rt></ruby>しても<ruby>始<rt>はじ</rt></ruby>まらない。",
+            "id": "Tidak ada gunanya menyesali sesuatu yang sudah berlalu."
+          },
+          {
+            "kanji": "ここで<ruby>文句<rt>もんく</rt></ruby>を<ruby>言<rt>い</rt></ruby>っても<ruby>始<rt>はじ</rt></ruby>まらない。",
+            "id": "Mengeluh di sini tidak akan menyelesaikan apa pun."
+          },
+          {
+            "kanji": "<ruby>心配<rt>しんぱい</rt></ruby>しても<ruby>始<rt>はじ</rt></ruby>まらないから、できることを<ruby>考<rt>かんが</rt></ruby>えよう。",
+            "id": "Tidak ada gunanya terus khawatir, jadi mari pikirkan apa yang bisa dilakukan."
+          },
+          {
+            "kanji": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>悩<rt>なや</rt></ruby>んでいても<ruby>始<rt>はじ</rt></ruby>まらない。<ruby>先生<rt>せんせい</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>してみよう。",
+            "id": "Tidak ada gunanya terus memikirkan masalah sendirian. Mari coba berkonsultasi dengan guru."
           }
         ]
       },
@@ -9019,7 +9276,7 @@
     "bab": 8,
     "level": "N3",
     "title": "N3 Bunpou 8: Syarat, Kecenderungan, dan Penghubung",
-    "tips": "Bab ini melengkapi pola N3 yang belum tercakup pada tujuh bab sebelumnya. Materi dibagi menjadi <b>aturan dan penyangkalan</b> (ことにしている, ことになっている, ないことはない), <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味, だらけ, 向き, 向け, あまり), serta <b>penghubung dan rentang</b> (ところが, なぜなら, 途中で, から～にかけて, をはじめ).<br><br><b>Catatan:</b> beberapa pola mempunyai arti yang mirip dengan materi sebelumnya, tetapi fungsi atau bentuknya berbeda. Perhatikan bagian perbandingan dan kesalahan umum agar tidak tertukar.",
+    "tips": "Bab ini melengkapi pola N3 yang belum tercakup pada tujuh bab sebelumnya. Materi dibagi menjadi <b>aturan dan penyangkalan</b> (ことにしている, ことになっている, ないことはない), <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味, だらけ, 向き, 向け, あまり), serta <b>penghubung dan sudut pandang</b> (ところが, なぜなら, 途中で, から～にかけて, をはじめ, に反して, というのは, は別として). <br><br><b>Catatan:</b> beberapa pola mempunyai arti yang mirip dengan materi sebelumnya, tetapi fungsi atau bentuknya berbeda. Perhatikan bagian perbandingan dan kesalahan umum agar tidak tertukar.",
     "grammar": [
       {
         "level": "N3",
@@ -9647,6 +9904,132 @@
           {
             "kanji": "<ruby>社長<rt>しゃちょう</rt></ruby>をはじめ、<ruby>社員<rt>しゃいん</rt></ruby><ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>清掃活動<rt>せいそうかつどう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>した。",
             "id": "Semua karyawan, termasuk direktur perusahaan, ikut serta dalam kegiatan bersih-bersih."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + に反して／に反する — bertentangan dengan ...",
+        "formula": "[Kata Benda] + に反して + Kalimat。<br>[Kata Benda] + に反する + Kata Benda。",
+        "meaning": "bertentangan dengan ...; berlawanan dengan ...; tidak sesuai dengan ...",
+        "explanation": "Pola ini digunakan ketika kenyataan atau tindakan tidak sesuai dengan harapan, perkiraan, keinginan, atau aturan. に反して menghubungkan kata benda dengan pernyataan berikutnya. に反する dipakai sebelum kata benda untuk menerangkan sesuatu yang bertentangan dengan hal tersebut.",
+        "nuance": "Menonjolkan perbedaan antara yang diharapkan atau ditetapkan dan kenyataan yang terjadi.",
+        "memo": "反する berarti bertentangan atau melawan. Kata benda yang sering muncul sebelumnya antara lain 予想 (perkiraan), 期待 (harapan), 希望 (keinginan), dan 規則 (peraturan).",
+        "register": "Netral hingga formal; sering digunakan dalam berita dan tulisan.",
+        "compare": [
+          {
+            "with": "～に対して",
+            "diff": "に対して dapat berarti terhadap atau sebagai perbandingan. に反して secara khusus menyatakan pertentangan."
+          },
+          {
+            "with": "～とは限らない",
+            "diff": "とは限らない menyatakan bahwa sesuatu belum tentu benar; に反して menyatakan kenyataan yang berlawanan dengan harapan atau aturan."
+          }
+        ],
+        "mistakes": [
+          "Gunakan に反して sebelum kalimat, sedangkan に反する digunakan untuk menerangkan kata benda berikutnya.",
+          "Jangan mengartikan に反して sebagai 'terhadap' secara umum; maknanya adalah bertentangan dengan."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>予想<rt>よそう</rt></ruby>に<ruby>反<rt>はん</rt></ruby>して、<ruby>試験<rt>しけん</rt></ruby>はそれほど<ruby>難<rt>むずか</rt></ruby>しくなかった。",
+            "id": "Bertentangan dengan perkiraan, ujiannya ternyata tidak terlalu sulit."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>行動<rt>こうどう</rt></ruby>は、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>期待<rt>きたい</rt></ruby>に<ruby>反<rt>はん</rt></ruby>していた。",
+            "id": "Tindakannya bertentangan dengan harapan kami."
+          },
+          {
+            "kanji": "<ruby>規則<rt>きそく</rt></ruby>に<ruby>反<rt>はん</rt></ruby>する<ruby>行為<rt>こうい</rt></ruby>は<ruby>禁止<rt>きんし</rt></ruby>されています。",
+            "id": "Tindakan yang bertentangan dengan peraturan dilarang."
+          },
+          {
+            "kanji": "<ruby>親<rt>おや</rt></ruby>の<ruby>希望<rt>きぼう</rt></ruby>に<ruby>反<rt>はん</rt></ruby>して、<ruby>彼<rt>かれ</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>の<ruby>道<rt>みち</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んだ。",
+            "id": "Bertentangan dengan keinginan orang tuanya, dia memilih jalan yang berbeda."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kalimat／Kata Benda + というのは — yang dimaksud ... adalah ...",
+        "formula": "[Kata Benda] + というのは、説明／定義。<br>[Kalimat bentuk biasa] + というのは、説明／評価。",
+        "meaning": "yang dimaksud ... adalah ...; ... itu berarti ...; mengenai fakta bahwa ...",
+        "explanation": "というのは digunakan untuk memperkenalkan istilah atau hal yang akan dijelaskan. Pola ini sering muncul ketika pembicara memberi definisi, menerangkan maksud sebuah kata, atau mengangkat suatu fakta sebagai topik pembicaraan. Untuk memberi definisi, sering diikuti ～ことだ／～ものだ. Jika didahului kalimat lengkap, pola ini dapat memperkenalkan fakta yang kemudian ditanggapi.",
+        "nuance": "Mengundang penjelasan atau definisi tentang istilah maupun suatu keadaan.",
+        "memo": "Bedakan というのは dari ということだ. というのは memperkenalkan hal yang akan dijelaskan; ということだ sering merangkum makna atau menyampaikan kabar.",
+        "register": "Netral; umum dalam percakapan penjelasan dan tulisan.",
+        "compare": [
+          {
+            "with": "～ということだ",
+            "diff": "というのは membuka penjelasan tentang suatu istilah atau fakta; ということだ menyatakan kesimpulan, makna, atau kabar."
+          },
+          {
+            "with": "～とは",
+            "diff": "とは juga memperkenalkan definisi dan sering terasa lebih ringkas atau formal. というのは lebih mudah muncul dalam penjelasan percakapan."
+          }
+        ],
+        "mistakes": [
+          "Setelah istilah + というのは, berikan definisi atau penjelasan yang benar-benar menerangkan istilah tersebut.",
+          "Jangan tertukar antara というのは (membuka penjelasan) dan ということだ (merangkum atau menyampaikan informasi)."
+        ],
+        "examples": [
+          {
+            "kanji": "「<ruby>敬語<rt>けいご</rt></ruby>」というのは、<ruby>相手<rt>あいて</rt></ruby>に<ruby>敬意<rt>けいい</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>す<ruby>言葉<rt>ことば</rt></ruby>です。",
+            "id": "Keigo adalah ungkapan yang menunjukkan rasa hormat kepada lawan bicara."
+          },
+          {
+            "kanji": "<ruby>留学<rt>りゅうがく</rt></ruby>というのは、<ruby>外国<rt>がいこく</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>することです。",
+            "id": "Belajar di luar negeri berarti menempuh pendidikan di negara lain."
+          },
+          {
+            "kanji": "<ruby>一人暮<rt>ひとりぐ</rt></ruby>らしというのは、<ruby>家族<rt>かぞく</rt></ruby>と<ruby>離<rt>はな</rt></ruby>れて<ruby>生活<rt>せいかつ</rt></ruby>することです。",
+            "id": "Hidup sendiri berarti menjalani kehidupan terpisah dari keluarga."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>が<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>しているというのは、<ruby>本当<rt>ほんとう</rt></ruby>ですか。",
+            "id": "Benarkah bahwa dia berlatih setiap hari?"
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + は別として — terlepas dari ...; selain ...",
+        "formula": "[Kata Benda] + は別として、Kalimat。<br>[Kata Benda／Kalimat bentuk biasa] + かどうかは別として、Kalimat。",
+        "meaning": "terlepas dari ...; selain ...; dengan mengesampingkan ...",
+        "explanation": "Pola ini dipakai untuk mengesampingkan satu hal agar pembicara dapat membicarakan hal lain. Ungkapan ini dapat digunakan ketika hal yang disebutkan belum dinilai, tidak ingin dibahas sekarang, atau dianggap sebagai persoalan yang terpisah. Bentuk かどうかは別として berarti 'terlepas dari apakah ... atau tidak'.",
+        "nuance": "Mengesampingkan satu topik sementara untuk menegaskan hal lain.",
+        "memo": "別として berarti 'sebagai hal yang terpisah'. Fokus kalimat biasanya berada pada informasi setelah koma.",
+        "register": "Netral; sering dipakai dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～を問わず",
+            "diff": "を問わず menyatakan tidak memandang atau tanpa membedakan. は別として mengesampingkan satu hal agar pembahasan beralih ke hal lain."
+          },
+          {
+            "with": "～にかかわらず",
+            "diff": "にかかわらず berarti terlepas dari kondisi tertentu; は別として berarti kondisi tersebut tidak dibahas atau dinilai dalam pernyataan utama."
+          }
+        ],
+        "mistakes": [
+          "Bagian setelah は別として biasanya berisi pokok pernyataan yang ingin ditekankan.",
+          "Untuk arti 'apakah ... atau tidak', gunakan bentuk かどうかは別として."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>冗談<rt>じょうだん</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>として、<ruby>真剣<rt>しんけん</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>えてみよう。",
+            "id": "Terlepas dari bercandanya, mari kita pikirkan dengan serius."
+          },
+          {
+            "kanji": "<ruby>値段<rt>ねだん</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>として、この<ruby>商品<rt>しょうひん</rt></ruby>は<ruby>使<rt>つか</rt></ruby>いやすい。",
+            "id": "Terlepas dari harganya, produk ini mudah digunakan."
+          },
+          {
+            "kanji": "<ruby>交通<rt>こうつう</rt></ruby>の<ruby>便利<rt>べんり</rt></ruby>さは<ruby>別<rt>べつ</rt></ruby>として、この<ruby>町<rt>まち</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かで<ruby>暮<rt>く</rt></ruby>らしやすい。",
+            "id": "Terlepas dari kemudahan transportasinya, kota ini tenang dan nyaman untuk ditinggali."
+          },
+          {
+            "kanji": "<ruby>好<rt>す</rt></ruby>きかどうかは<ruby>別<rt>べつ</rt></ruby>として、<ruby>一度<rt>いちど</rt></ruby><ruby>読<rt>よ</rt></ruby>んでみてください。",
+            "id": "Terlepas dari apakah kamu menyukainya atau tidak, cobalah membacanya sekali."
           }
         ]
       },
