@@ -55,6 +55,28 @@ const tests = [
     expected: "watashi wa gakusei desu",
   },
   {
+    name: "こそ sebagai partikel penegas dipisah dari kata benda ber-kanji",
+    source: {
+      surface: "私こそ学生です",
+      rubySpans: [
+        { start: 0, end: 1, reading: "わたし" },
+        { start: 3, end: 5, reading: "がくせい" },
+      ],
+    },
+    expected: "watashi koso gakusei desu",
+  },
+  {
+    name: "こそ tetap dipisah setelah kata benda yang berfurigana",
+    source: {
+      surface: "先生こそ必要です",
+      rubySpans: [
+        { start: 0, end: 2, reading: "せんせい" },
+        { start: 4, end: 6, reading: "ひつよう" },
+      ],
+    },
+    expected: "sensei koso hitsuyou desu",
+  },
+  {
     name: "を sebagai partikel dibaca o",
     source: {
       surface: "私は本を読みます",
