@@ -2705,5 +2705,220 @@
         "explanation": "風景（ふうけい）berarti pemandangan atau lanskap."
       }
     ]
+  },
+  {
+    "bab": 66,
+    "questions": [
+      {
+        "id": "b66-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mempercayakan atau menyerahkan suatu tugas.",
+        "sentence": "この仕事は経験のある人に（ ___ ）ことにしました。",
+        "answer": "任せる",
+        "options": [
+          "任せる",
+          "守る",
+          "戻す",
+          "結ぶ"
+        ],
+        "explanation": "任せる（まかせる）berarti mempercayakan atau menyerahkan sesuatu kepada orang lain."
+      },
+      {
+        "id": "b66-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti semakin atau makin lama makin.",
+        "sentence": "新しい技術は（ ___ ）進歩しています。",
+        "answer": "ますます",
+        "options": [
+          "ますます",
+          "まるで",
+          "滅多に",
+          "やがて"
+        ],
+        "explanation": "ますます berarti semakin atau makin lama makin."
+      },
+      {
+        "id": "b66-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mempelajari secara mendalam.",
+        "sentence": "大学で日本の歴史を（ ___ ）つもりです。",
+        "answer": "学ぶ",
+        "options": [
+          "学ぶ",
+          "求める",
+          "用いる",
+          "許す"
+        ],
+        "explanation": "学ぶ（まなぶ）berarti belajar atau mempelajari."
+      },
+      {
+        "id": "b66-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mematuhi atau melindungi.",
+        "sentence": "学校の規則を（ ___ ）ことは大切です。",
+        "answer": "守る",
+        "options": [
+          "守る",
+          "無視",
+          "命じる",
+          "戻す"
+        ],
+        "explanation": "守る（まもる）berarti menjaga, melindungi, atau mematuhi aturan."
+      },
+      {
+        "id": "b66-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kalau-kalau atau seandainya terjadi sesuatu.",
+        "sentence": "（ ___ ）のために、連絡先をメモしておきます。",
+        "answer": "万一",
+        "options": [
+          "万一",
+          "唯一",
+          "やや",
+          "まさか"
+        ],
+        "explanation": "万一（まんいち）digunakan untuk menyatakan kemungkinan yang jarang terjadi."
+      },
+      {
+        "id": "b66-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti daya tarik atau pesona.",
+        "sentence": "この町の一番の（ ___ ）は美しい自然です。",
+        "answer": "魅力",
+        "options": [
+          "魅力",
+          "模様",
+          "要素",
+          "役"
+        ],
+        "explanation": "魅力（みりょく）berarti daya tarik atau pesona."
+      },
+      {
+        "id": "b66-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti seandainya atau kalau misalnya.",
+        "sentence": "（ ___ ）時間があれば、旅行に行きたいです。",
+        "answer": "もしも",
+        "options": [
+          "もしも",
+          "まるで",
+          "寧ろ",
+          "尤も"
+        ],
+        "explanation": "もしも memperkenalkan kondisi andaian: seandainya atau kalau misalnya."
+      },
+      {
+        "id": "b66-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mengembalikan ke keadaan semula.",
+        "sentence": "借りた本は明日、図書館に（ ___ ）ます。",
+        "answer": "戻し",
+        "options": [
+          "戻し",
+          "結び",
+          "求め",
+          "用い"
+        ],
+        "explanation": "戻す（もどす）berarti mengembalikan atau menaruh kembali."
+      },
+      {
+        "id": "b66-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti berdasarkan atau berlandaskan.",
+        "sentence": "この映画は実際にあった話に（ ___ ）います。",
+        "answer": "基づいて",
+        "options": [
+          "基づいて",
+          "向かって",
+          "離れて",
+          "満ちて"
+        ],
+        "explanation": "基づく（もとづく）berarti berdasarkan atau berlandaskan sesuatu."
+      },
+      {
+        "id": "b66-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti cerita atau kisah.",
+        "sentence": "この本には面白い（ ___ ）が書かれています。",
+        "answer": "物語",
+        "options": [
+          "物語",
+          "物音",
+          "模様",
+          "物質"
+        ],
+        "explanation": "物語（ものがたり）berarti cerita atau kisah."
+      },
+      {
+        "id": "b66-v11",
+        "type": "vocab",
+        "question": "Pilih ungkapan yang berarti singkatnya atau intinya.",
+        "sentence": "（ ___ ）、準備が足りなかったということです。",
+        "answer": "要するに",
+        "options": [
+          "要するに",
+          "やがて",
+          "滅多に",
+          "ますます"
+        ],
+        "explanation": "要するに digunakan untuk merangkum: singkatnya atau intinya."
+      },
+      {
+        "id": "b66-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti anggaran.",
+        "sentence": "今年の旅行の（ ___ ）を決めました。",
+        "answer": "予算",
+        "options": [
+          "予算",
+          "料金",
+          "要求",
+          "要点"
+        ],
+        "explanation": "予算（よさん）berarti anggaran."
+      },
+      {
+        "id": "b66-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti prakiraan atau ramalan.",
+        "sentence": "天気（ ___ ）によると、明日は晴れるそうです。",
+        "answer": "予報",
+        "options": [
+          "予報",
+          "予算",
+          "要素",
+          "連続"
+        ],
+        "explanation": "予報（よほう）berarti prakiraan atau ramalan, misalnya prakiraan cuaca."
+      },
+      {
+        "id": "b66-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti biaya atau tarif.",
+        "sentence": "このホテルの一泊の（ ___ ）はいくらですか。",
+        "answer": "料金",
+        "options": [
+          "料金",
+          "予算",
+          "郵便",
+          "役"
+        ],
+        "explanation": "料金（りょうきん）berarti biaya, tarif, atau ongkos."
+      },
+      {
+        "id": "b66-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti berturut-turut atau berurutan.",
+        "sentence": "三日（ ___ ）雨が降っています。",
+        "answer": "連続して",
+        "options": [
+          "連続して",
+          "唯一",
+          "豊かに",
+          "容易に"
+        ],
+        "explanation": "連続（れんぞく）berarti berlangsung secara berurutan atau berturut-turut."
+      }
+    ]
   }
 ]
