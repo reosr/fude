@@ -1153,6 +1153,66 @@
         "kana": "ます",
         "romaji": "masu",
         "meaning": "bertambah; meningkat"
+      },
+      {
+        "kanji": "終える",
+        "kana": "おえる",
+        "romaji": "oeru",
+        "meaning": "menyelesaikan; mengakhiri"
+      },
+      {
+        "kanji": "製品",
+        "kana": "せいひん",
+        "romaji": "seihin",
+        "meaning": "produk; barang hasil produksi"
+      },
+      {
+        "kanji": "記入",
+        "kana": "きにゅう",
+        "romaji": "kinyuu",
+        "meaning": "pengisian; mengisi formulir"
+      },
+      {
+        "kanji": "どうしても",
+        "kana": "どうしても",
+        "romaji": "doushitemo",
+        "meaning": "bagaimanapun juga; dengan segala cara"
+      },
+      {
+        "kanji": "全く",
+        "kana": "まったく",
+        "romaji": "mattaku",
+        "meaning": "sama sekali; sepenuhnya"
+      },
+      {
+        "kanji": "まさに",
+        "kana": "まさに",
+        "romaji": "masani",
+        "meaning": "tepat sekali; benar-benar"
+      },
+      {
+        "kanji": "両替",
+        "kana": "りょうがえ",
+        "romaji": "ryougae",
+        "meaning": "penukaran uang"
+      },
+      {
+        "kanji": "当たる",
+        "kana": "あたる",
+        "romaji": "ataru",
+        "meaning": "mengenai; tepat sasaran; berhasil"
+      },
+      {
+        "kanji": "相続",
+        "kana": "そうぞく",
+        "romaji": "souzoku",
+        "meaning": "pewarisan; warisan"
+      },
+      {
+        "kanji": "ミス",
+        "kana": "ミス",
+        "romaji": "misu",
+        "meaning": "kesalahan; kekeliruan"
       }
     ],
     "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
@@ -2550,6 +2610,66 @@
         "kana": "できごと",
         "romaji": "dekigoto",
         "meaning": "kejadian; peristiwa"
+      },
+      {
+        "kanji": "苦労",
+        "kana": "くろう",
+        "romaji": "kurou",
+        "meaning": "kesulitan; jerih payah"
+      },
+      {
+        "kanji": "国境",
+        "kana": "こっきょう",
+        "romaji": "kokkyou",
+        "meaning": "perbatasan negara"
+      },
+      {
+        "kanji": "左右",
+        "kana": "さゆう",
+        "romaji": "sayuu",
+        "meaning": "kiri dan kanan; memengaruhi; mengendalikan"
+      },
+      {
+        "kanji": "操作",
+        "kana": "そうさ",
+        "romaji": "sousa",
+        "meaning": "pengoperasian; mengendalikan"
+      },
+      {
+        "kanji": "出会う",
+        "kana": "であう",
+        "romaji": "deau",
+        "meaning": "bertemu secara kebetulan"
+      },
+      {
+        "kanji": "悩む",
+        "kana": "なやむ",
+        "romaji": "nayamu",
+        "meaning": "merasa khawatir; menghadapi masalah"
+      },
+      {
+        "kanji": "述べる",
+        "kana": "のべる",
+        "romaji": "noberu",
+        "meaning": "menyatakan; mengutarakan"
+      },
+      {
+        "kanji": "平和",
+        "kana": "へいわ",
+        "romaji": "heiwa",
+        "meaning": "kedamaian; perdamaian"
+      },
+      {
+        "kanji": "迷惑",
+        "kana": "めいわく",
+        "romaji": "meiwaku",
+        "meaning": "gangguan; kerepotan; menyusahkan"
+      },
+      {
+        "kanji": "面倒",
+        "kana": "めんどう",
+        "romaji": "mendou",
+        "meaning": "kesulitan; merepotkan"
       }
     ],
     "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
@@ -3912,6 +4032,66 @@
         "kana": "わだい",
         "romaji": "wadai",
         "meaning": "topik; bahan pembicaraan"
+      },
+      {
+        "kanji": "応じる",
+        "kana": "おうじる",
+        "romaji": "oujiru",
+        "meaning": "menanggapi; memenuhi; menerima"
+      },
+      {
+        "kanji": "かなり",
+        "kana": "かなり",
+        "romaji": "kanari",
+        "meaning": "cukup; lumayan; sangat"
+      },
+      {
+        "kanji": "記事",
+        "kana": "きじ",
+        "romaji": "kiji",
+        "meaning": "artikel; berita"
+      },
+      {
+        "kanji": "記者",
+        "kana": "きしゃ",
+        "romaji": "kisha",
+        "meaning": "wartawan; reporter"
+      },
+      {
+        "kanji": "決まり",
+        "kana": "きまり",
+        "romaji": "kimari",
+        "meaning": "ketentuan; aturan; keputusan"
+      },
+      {
+        "kanji": "気味",
+        "kana": "きみ",
+        "romaji": "kimi",
+        "meaning": "rasa; kecenderungan sedikit"
+      },
+      {
+        "kanji": "注目",
+        "kana": "ちゅうもく",
+        "romaji": "chuumoku",
+        "meaning": "perhatian; sorotan"
+      },
+      {
+        "kanji": "大した",
+        "kana": "たいした",
+        "romaji": "taishita",
+        "meaning": "hebat; berarti; penting"
+      },
+      {
+        "kanji": "利益",
+        "kana": "りえき",
+        "romaji": "rieki",
+        "meaning": "keuntungan; manfaat"
+      },
+      {
+        "kanji": "題",
+        "kana": "だい",
+        "romaji": "dai",
+        "meaning": "judul; pokok bahasan; tema"
       }
     ],
     "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
@@ -5244,6 +5424,66 @@
         "kana": "そのうち",
         "romaji": "sonouchi",
         "meaning": "nanti; pada waktunya"
+      },
+      {
+        "kanji": "いつでも",
+        "kana": "いつでも",
+        "romaji": "itsudemo",
+        "meaning": "kapan saja; setiap saat"
+      },
+      {
+        "kanji": "頃",
+        "kana": "ころ",
+        "romaji": "koro",
+        "meaning": "sekitar waktu; masa"
+      },
+      {
+        "kanji": "今回",
+        "kana": "こんかい",
+        "romaji": "konkai",
+        "meaning": "kali ini"
+      },
+      {
+        "kanji": "しきりに",
+        "kana": "しきりに",
+        "romaji": "shikirini",
+        "meaning": "berulang kali; terus-menerus"
+      },
+      {
+        "kanji": "正午",
+        "kana": "しょうご",
+        "romaji": "shougo",
+        "meaning": "tengah hari; pukul dua belas siang"
+      },
+      {
+        "kanji": "長期",
+        "kana": "ちょうき",
+        "romaji": "chouki",
+        "meaning": "jangka panjang"
+      },
+      {
+        "kanji": "程度",
+        "kana": "ていど",
+        "romaji": "teido",
+        "meaning": "tingkat; kadar; perkiraan"
+      },
+      {
+        "kanji": "途端",
+        "kana": "とたん",
+        "romaji": "totan",
+        "meaning": "tepat saat; sesaat setelah"
+      },
+      {
+        "kanji": "夜明け",
+        "kana": "よあけ",
+        "romaji": "yoake",
+        "meaning": "fajar; waktu subuh"
+      },
+      {
+        "kanji": "年月",
+        "kana": "としつき",
+        "romaji": "toshitsuki",
+        "meaning": "bulan dan tahun; waktu yang panjang"
       }
     ],
     "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
@@ -6295,6 +6535,66 @@
         "kana": "たいかい",
         "romaji": "taikai",
         "meaning": "pertemuan besar; turnamen"
+      },
+      {
+        "kanji": "活動",
+        "kana": "かつどう",
+        "romaji": "katsudou",
+        "meaning": "kegiatan; aktivitas"
+      },
+      {
+        "kanji": "組合",
+        "kana": "くみあい",
+        "romaji": "kumiai",
+        "meaning": "serikat; perkumpulan"
+      },
+      {
+        "kanji": "契約",
+        "kana": "けいやく",
+        "romaji": "keiyaku",
+        "meaning": "kontrak; perjanjian"
+      },
+      {
+        "kanji": "貢献",
+        "kana": "こうけん",
+        "romaji": "kouken",
+        "meaning": "kontribusi; sumbangan"
+      },
+      {
+        "kanji": "広告",
+        "kana": "こうこく",
+        "romaji": "koukoku",
+        "meaning": "iklan; periklanan"
+      },
+      {
+        "kanji": "断る",
+        "kana": "ことわる",
+        "romaji": "kotowaru",
+        "meaning": "menolak; menampik"
+      },
+      {
+        "kanji": "誘う",
+        "kana": "さそう",
+        "romaji": "sasou",
+        "meaning": "mengajak; mengundang"
+      },
+      {
+        "kanji": "代理",
+        "kana": "だいり",
+        "romaji": "dairi",
+        "meaning": "perwakilan; bertindak atas nama orang lain"
+      },
+      {
+        "kanji": "手伝い",
+        "kana": "てつだい",
+        "romaji": "tetsudai",
+        "meaning": "bantuan; membantu"
+      },
+      {
+        "kanji": "共に",
+        "kana": "ともに",
+        "romaji": "tomoni",
+        "meaning": "bersama; turut serta"
       }
     ]
   }
