@@ -20295,5 +20295,602 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 20,
+    "level": "N3",
+    "title": "Kosakata N3 12: Keluarga, Fasilitas, dan Kehidupan Sehari-hari",
+    "tips": "Bab ini menambah kosakata untuk membicarakan kondisi fisik, keluarga, fasilitas umum, rumah, pekerjaan, dan pengelolaan informasi. Perhatikan perbedaan <b>列車</b> dan <b>電車</b>, serta <b>保証</b> dan <b>保障</b>. Kosakata dalam bab ini dipilih agar dapat langsung dipakai dalam percakapan dan bacaan tingkat menengah.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "身体",
+        "kana": "しんたい",
+        "romaji": "shintai",
+        "meaning": "tubuh; badan (istilah formal)"
+      },
+      {
+        "kanji": "身長",
+        "kana": "しんちょう",
+        "romaji": "shinchou",
+        "meaning": "tinggi badan"
+      },
+      {
+        "kanji": "膝",
+        "kana": "ひざ",
+        "romaji": "hiza",
+        "meaning": "lutut"
+      },
+      {
+        "kanji": "肌",
+        "kana": "はだ",
+        "romaji": "hada",
+        "meaning": "kulit"
+      },
+      {
+        "kanji": "母親",
+        "kana": "ははおや",
+        "romaji": "hahaoya",
+        "meaning": "ibu; seorang ibu"
+      },
+      {
+        "kanji": "夫婦",
+        "kana": "ふうふ",
+        "romaji": "fuufu",
+        "meaning": "suami istri; pasangan menikah"
+      },
+      {
+        "kanji": "婦人",
+        "kana": "ふじん",
+        "romaji": "fujin",
+        "meaning": "perempuan; wanita (ungkapan formal)"
+      },
+      {
+        "kanji": "本人",
+        "kana": "ほんにん",
+        "romaji": "honnin",
+        "meaning": "orang yang bersangkutan; orang itu sendiri"
+      },
+      {
+        "kanji": "列車",
+        "kana": "れっしゃ",
+        "romaji": "ressha",
+        "meaning": "kereta api"
+      },
+      {
+        "kanji": "歩道",
+        "kana": "ほどう",
+        "romaji": "hodou",
+        "meaning": "trotoar; jalur pejalan kaki"
+      },
+      {
+        "kanji": "方向",
+        "kana": "ほうこう",
+        "romaji": "houkou",
+        "meaning": "arah; haluan"
+      },
+      {
+        "kanji": "横切る",
+        "kana": "よこぎる",
+        "romaji": "yokogiru",
+        "meaning": "menyeberangi; melintasi"
+      },
+      {
+        "kanji": "塀",
+        "kana": "へい",
+        "romaji": "hei",
+        "meaning": "pagar tembok; tembok pembatas"
+      },
+      {
+        "kanji": "ベンチ",
+        "kana": "ベンチ",
+        "romaji": "benchi",
+        "meaning": "bangku panjang"
+      },
+      {
+        "kanji": "毛布",
+        "kana": "もうふ",
+        "romaji": "moufu",
+        "meaning": "selimut"
+      },
+      {
+        "kanji": "紐",
+        "kana": "ひも",
+        "romaji": "himo",
+        "meaning": "tali; pita pengikat"
+      },
+      {
+        "kanji": "床",
+        "kana": "ゆか",
+        "romaji": "yuka",
+        "meaning": "lantai"
+      },
+      {
+        "kanji": "様子",
+        "kana": "ようす",
+        "romaji": "yousu",
+        "meaning": "keadaan; kondisi; penampilan"
+      },
+      {
+        "kanji": "冷静",
+        "kana": "れいせい",
+        "romaji": "reisei",
+        "meaning": "tenang; berkepala dingin"
+      },
+      {
+        "kanji": "ぼんやり",
+        "kana": "ぼんやり",
+        "romaji": "bon'yari",
+        "meaning": "dengan pandangan kosong; samar-samar"
+      },
+      {
+        "kanji": "僅か",
+        "kana": "わずか",
+        "romaji": "wazuka",
+        "meaning": "sedikit; hanya sejumlah kecil"
+      },
+      {
+        "kanji": "豊富",
+        "kana": "ほうふ",
+        "romaji": "houfu",
+        "meaning": "melimpah; kaya akan"
+      },
+      {
+        "kanji": "無駄",
+        "kana": "むだ",
+        "romaji": "muda",
+        "meaning": "sia-sia; pemborosan"
+      },
+      {
+        "kanji": "保存",
+        "kana": "ほぞん",
+        "romaji": "hozon",
+        "meaning": "penyimpanan; pelestarian"
+      },
+      {
+        "kanji": "保証",
+        "kana": "ほしょう",
+        "romaji": "hoshou",
+        "meaning": "jaminan; garansi"
+      },
+      {
+        "kanji": "論文",
+        "kana": "ろんぶん",
+        "romaji": "ronbun",
+        "meaning": "makalah; karya tulis ilmiah"
+      },
+      {
+        "kanji": "労働",
+        "kana": "ろうどう",
+        "romaji": "roudou",
+        "meaning": "tenaga kerja; pekerjaan"
+      },
+      {
+        "kanji": "譲る",
+        "kana": "ゆずる",
+        "romaji": "yuzuru",
+        "meaning": "memberikan; menyerahkan; mengalah"
+      },
+      {
+        "kanji": "訪問",
+        "kana": "ほうもん",
+        "romaji": "houmon",
+        "meaning": "kunjungan; mengunjungi"
+      },
+      {
+        "kanji": "見送り",
+        "kana": "みおくり",
+        "romaji": "miokuri",
+        "meaning": "mengantar kepergian; melepas keberangkatan"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Tubuh dan kondisi fisik",
+        "explanation": "Kosakata ini digunakan untuk membicarakan tubuh dan kondisi fisik secara umum. 身体 merupakan istilah yang lebih formal untuk tubuh, sedangkan 身長 khusus merujuk pada tinggi badan.",
+        "focusWords": [
+          "身体",
+          "身長",
+          "膝",
+          "肌"
+        ],
+        "collocations": [
+          {
+            "phrase": "身体を動かす",
+            "meaning": "menggerakkan tubuh; beraktivitas fisik"
+          },
+          {
+            "phrase": "身長を測る",
+            "meaning": "mengukur tinggi badan"
+          },
+          {
+            "phrase": "膝が痛む",
+            "meaning": "lutut terasa sakit"
+          },
+          {
+            "phrase": "肌が乾燥する",
+            "meaning": "kulit menjadi kering"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "毎朝少し歩いて、<ruby>身体<rt>しんたい</rt></ruby>を動かすようにしている。",
+            "translation": "Setiap pagi saya berjalan sebentar dan berusaha tetap menggerakkan tubuh."
+          },
+          {
+            "kanji": "健康診断で<ruby>身長<rt>しんちょう</rt></ruby>と体重を測った。",
+            "translation": "Saya mengukur tinggi dan berat badan saat pemeriksaan kesehatan."
+          },
+          {
+            "kanji": "階段を上りすぎて、<ruby>膝<rt>ひざ</rt></ruby>が痛くなった。",
+            "translation": "Karena terlalu banyak menaiki tangga, lutut saya menjadi sakit."
+          },
+          {
+            "kanji": "冬は空気が乾燥するので、<ruby>肌<rt>はだ</rt></ruby>の手入れに気をつけている。",
+            "translation": "Karena udara menjadi kering pada musim dingin, saya memperhatikan perawatan kulit."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "身体 dan 体",
+            "text": "身体（しんたい）berarti tubuh secara keseluruhan dan cenderung bernuansa lebih formal. 体（からだ）lebih umum dalam percakapan sehari-hari."
+          },
+          {
+            "title": "身長",
+            "text": "身長 hanya mengacu pada tinggi badan seseorang, bukan ukuran atau tinggi suatu benda."
+          }
+        ]
+      },
+      {
+        "title": "Keluarga dan hubungan sosial",
+        "explanation": "Kata-kata ini membantu menjelaskan anggota keluarga, pasangan, dan orang yang menjadi pihak langsung dalam suatu urusan. Perhatikan bahwa 本人 menekankan orang yang bersangkutan itu sendiri.",
+        "focusWords": [
+          "母親",
+          "夫婦",
+          "婦人",
+          "本人"
+        ],
+        "collocations": [
+          {
+            "phrase": "母親に相談する",
+            "meaning": "berkonsultasi dengan ibu"
+          },
+          {
+            "phrase": "夫婦で話し合う",
+            "meaning": "berdiskusi sebagai pasangan suami istri"
+          },
+          {
+            "phrase": "本人に確認する",
+            "meaning": "memastikan langsung kepada orang yang bersangkutan"
+          },
+          {
+            "phrase": "婦人向けのサービス",
+            "meaning": "layanan yang ditujukan untuk perempuan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "母親は毎週、近所の図書館へ通っている。",
+            "translation": "Ibu pergi ke perpustakaan di dekat rumah setiap minggu."
+          },
+          {
+            "kanji": "夫婦で家計について話し合った。",
+            "translation": "Pasangan suami istri itu berdiskusi mengenai keuangan rumah tangga."
+          },
+          {
+            "kanji": "予約を変更する前に、本人に確認してください。",
+            "translation": "Sebelum mengubah reservasi, pastikan terlebih dahulu kepada orang yang bersangkutan."
+          },
+          {
+            "kanji": "この施設では、婦人向けの相談も受け付けている。",
+            "translation": "Fasilitas ini juga menerima konsultasi yang ditujukan untuk perempuan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "母親",
+            "text": "母親（ははおや）menyebut seorang ibu dalam konteks keluarga. Saat berbicara tentang ibu sendiri kepada orang lain, 母（はは）sering lebih sesuai."
+          },
+          {
+            "title": "婦人",
+            "text": "婦人（ふじん）bernuansa formal dan sering digunakan dalam nama layanan, organisasi, atau kategori. 女性（じょせい）lebih umum untuk menyebut perempuan secara netral."
+          },
+          {
+            "title": "本人",
+            "text": "本人 menekankan orang itu sendiri, bukan keluarga, wakil, atau orang lain yang berbicara atas namanya."
+          }
+        ]
+      },
+      {
+        "title": "Transportasi dan ruang publik",
+        "explanation": "Kosakata ini sering digunakan ketika menjelaskan perjalanan, arah, dan fasilitas untuk pejalan kaki. 列車 berarti kereta api secara umum, sedangkan 歩道 adalah jalur khusus pejalan kaki.",
+        "focusWords": [
+          "列車",
+          "歩道",
+          "方向",
+          "横切る"
+        ],
+        "collocations": [
+          {
+            "phrase": "列車に乗る",
+            "meaning": "naik kereta api"
+          },
+          {
+            "phrase": "歩道を歩く",
+            "meaning": "berjalan di trotoar"
+          },
+          {
+            "phrase": "反対の方向へ進む",
+            "meaning": "bergerak ke arah yang berlawanan"
+          },
+          {
+            "phrase": "道路を横切る",
+            "meaning": "menyeberangi jalan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>列車<rt>れっしゃ</rt></ruby>は次の駅で止まります。",
+            "translation": "Kereta ini berhenti di stasiun berikutnya."
+          },
+          {
+            "kanji": "歩道に自転車を置かないでください。",
+            "translation": "Tolong jangan meletakkan sepeda di trotoar."
+          },
+          {
+            "kanji": "駅を出たら、北の<ruby>方向<rt>ほうこう</rt></ruby>へ進んでください。",
+            "translation": "Setelah keluar dari stasiun, silakan bergerak ke arah utara."
+          },
+          {
+            "kanji": "道路を<ruby>横切る</ruby>前に、左右を確認しましょう。",
+            "translation": "Sebelum menyeberangi jalan, mari periksa kiri dan kanan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "列車 dan 電車",
+            "text": "列車（れっしゃ）merujuk pada kereta api secara umum. 電車（でんしゃ）secara khusus berarti kereta yang menggunakan tenaga listrik."
+          },
+          {
+            "title": "歩道",
+            "text": "歩道 adalah bagian jalan yang disediakan untuk pejalan kaki, berbeda dari 車道（しゃどう）yang digunakan kendaraan."
+          }
+        ]
+      },
+      {
+        "title": "Rumah dan perlengkapan",
+        "explanation": "Kosakata ini digunakan untuk menyebut bagian rumah dan benda yang sering dipakai dalam kegiatan sehari-hari.",
+        "focusWords": [
+          "塀",
+          "ベンチ",
+          "毛布",
+          "紐",
+          "床"
+        ],
+        "collocations": [
+          {
+            "phrase": "塀を直す",
+            "meaning": "memperbaiki pagar tembok"
+          },
+          {
+            "phrase": "ベンチに座る",
+            "meaning": "duduk di bangku panjang"
+          },
+          {
+            "phrase": "毛布をかける",
+            "meaning": "menyelimuti dengan selimut"
+          },
+          {
+            "phrase": "紐を結ぶ",
+            "meaning": "mengikat tali"
+          },
+          {
+            "phrase": "床を拭く",
+            "meaning": "mengelap lantai"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "古い<ruby>塀<rt>へい</rt></ruby>を直すために、近所の人たちが協力した。",
+            "translation": "Para tetangga bekerja sama untuk memperbaiki pagar tembok yang sudah tua."
+          },
+          {
+            "kanji": "公園のベンチに座って、友人を待った。",
+            "translation": "Saya duduk di bangku taman sambil menunggu teman."
+          },
+          {
+            "kanji": "寒かったので、毛布をもう一枚かけた。",
+            "translation": "Karena dingin, saya menambahkan satu selimut lagi."
+          },
+          {
+            "kanji": "荷物の紐がほどけないように、しっかり結んだ。",
+            "translation": "Saya mengikat tali barang bawaan dengan kuat agar tidak terlepas."
+          },
+          {
+            "kanji": "食事の前に、床をきれいに拭いておいた。",
+            "translation": "Sebelum makan, saya sudah mengelap lantai hingga bersih."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "塀",
+            "text": "塀（へい）は pagar atau tembok pembatas, biasanya dibangun mengelilingi rumah atau lahan. Untuk dinding bagian dalam rumah, 壁（かべ）lebih umum."
+          },
+          {
+            "title": "床",
+            "text": "Dalam materi ini, 床 dibaca ゆか dan berarti lantai. Kanji 床 memiliki bacaan lain dalam kosakata tertentu, sehingga bacaannya harus mengikuti konteks."
+          }
+        ]
+      },
+      {
+        "title": "Pekerjaan, studi, dan kegiatan sosial",
+        "explanation": "Kosakata ini digunakan saat mengunjungi tempat, melepas keberangkatan seseorang, membahas pekerjaan, atau menyerahkan hasil tulisan.",
+        "focusWords": [
+          "訪問",
+          "見送り",
+          "論文",
+          "労働",
+          "譲る"
+        ],
+        "collocations": [
+          {
+            "phrase": "会社を訪問する",
+            "meaning": "mengunjungi perusahaan"
+          },
+          {
+            "phrase": "駅まで見送りに行く",
+            "meaning": "pergi ke stasiun untuk mengantar keberangkatan"
+          },
+          {
+            "phrase": "論文を提出する",
+            "meaning": "menyerahkan makalah atau karya tulis ilmiah"
+          },
+          {
+            "phrase": "労働時間を短縮する",
+            "meaning": "memperpendek jam kerja"
+          },
+          {
+            "phrase": "席を譲る",
+            "meaning": "memberikan tempat duduk kepada orang lain"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "来週、取引先の会社を<ruby>訪問</ruby>する予定です。",
+            "translation": "Minggu depan saya berencana mengunjungi perusahaan mitra bisnis."
+          },
+          {
+            "kanji": "友人が留学するので、駅まで<ruby>見送り</ruby>に行った。",
+            "translation": "Karena teman saya akan belajar di luar negeri, saya pergi ke stasiun untuk mengantarnya."
+          },
+          {
+            "kanji": "先生に<ruby>論文</ruby>の内容を確認してもらった。",
+            "translation": "Saya meminta guru memeriksa isi karya tulis saya."
+          },
+          {
+            "kanji": "働く人の<ruby>労働</ruby>条件について話し合う必要がある。",
+            "translation": "Kita perlu berdiskusi mengenai kondisi kerja para pekerja."
+          },
+          {
+            "kanji": "電車でお年寄りに席を<ruby>譲</ruby>った。",
+            "translation": "Saya memberikan tempat duduk kepada orang lanjut usia di kereta."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "訪問",
+            "text": "訪問 berarti datang ke suatu tempat untuk menemui orang atau melakukan keperluan tertentu. Kata ini lebih formal daripada 行く."
+          },
+          {
+            "title": "見送り",
+            "text": "見送り berfokus pada tindakan mengantar seseorang saat berangkat. 見送りに行く adalah ungkapan yang umum."
+          },
+          {
+            "title": "譲る",
+            "text": "譲る dapat berarti menyerahkan sesuatu kepada orang lain atau mengalah, misalnya 譲り合う berarti saling mengalah."
+          }
+        ]
+      },
+      {
+        "title": "Keadaan, kualitas, dan pengelolaan",
+        "explanation": "Kosakata ini digunakan untuk menjelaskan situasi, cara menilai keadaan, jumlah yang sedikit atau melimpah, serta pengelolaan barang dan informasi.",
+        "focusWords": [
+          "様子",
+          "冷静",
+          "ぼんやり",
+          "僅か",
+          "豊富",
+          "無駄",
+          "保存",
+          "保証"
+        ],
+        "collocations": [
+          {
+            "phrase": "様子を見る",
+            "meaning": "mengamati keadaan; melihat perkembangannya"
+          },
+          {
+            "phrase": "冷静に判断する",
+            "meaning": "menilai dengan tenang"
+          },
+          {
+            "phrase": "ぼんやり眺める",
+            "meaning": "memandang dengan tatapan kosong"
+          },
+          {
+            "phrase": "僅かな違い",
+            "meaning": "perbedaan yang sangat kecil"
+          },
+          {
+            "phrase": "豊富な経験",
+            "meaning": "pengalaman yang luas"
+          },
+          {
+            "phrase": "時間を無駄にする",
+            "meaning": "membuang-buang waktu"
+          },
+          {
+            "phrase": "データを保存する",
+            "meaning": "menyimpan data"
+          },
+          {
+            "phrase": "保証期間",
+            "meaning": "masa garansi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "彼の<ruby>様子<rt>ようす</rt></ruby>がいつもと違うので、声をかけた。",
+            "translation": "Karena keadaannya berbeda dari biasanya, saya menyapanya."
+          },
+          {
+            "kanji": "問題が起きても、<ruby>冷静</ruby>に対応することが大切だ。",
+            "translation": "Meskipun masalah terjadi, penting untuk menanganinya dengan tenang."
+          },
+          {
+            "kanji": "休日は窓の外を<ruby>ぼんやり</ruby>眺めていた。",
+            "translation": "Pada hari libur, saya memandang ke luar jendela dengan tatapan kosong."
+          },
+          {
+            "kanji": "二つの商品の値段には、<ruby>僅か</ruby>な差しかなかった。",
+            "translation": "Harga kedua produk itu hanya memiliki sedikit perbedaan."
+          },
+          {
+            "kanji": "この地域は自然が<ruby>豊富</ruby>で、多くの人が訪れる。",
+            "translation": "Daerah ini kaya akan alam sehingga banyak orang berkunjung."
+          },
+          {
+            "kanji": "同じ作業を何度もやり直すのは、時間の<ruby>無駄</ruby>になる。",
+            "translation": "Mengulang pekerjaan yang sama berkali-kali hanya akan membuang waktu."
+          },
+          {
+            "kanji": "大切な写真や書類は、別の場所にも<ruby>保存</ruby>しておこう。",
+            "translation": "Mari simpan foto dan dokumen penting di tempat lain juga."
+          },
+          {
+            "kanji": "この製品には一年間の<ruby>保証</ruby>が付いている。",
+            "translation": "Produk ini dilengkapi garansi selama satu tahun."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "様子",
+            "text": "様子 berarti keadaan atau penampilan yang dapat diamati. 様子を見る dapat berarti mengamati dulu sebelum memutuskan tindakan."
+          },
+          {
+            "title": "冷静",
+            "text": "冷静 menggambarkan sikap tetap tenang dan tidak terbawa emosi ketika menghadapi situasi."
+          },
+          {
+            "title": "保証 dan 保障",
+            "text": "保証 berarti jaminan atau garansi atas kualitas/ketentuan. 保障 lebih dekat dengan perlindungan atau jaminan keamanan dan hak."
+          },
+          {
+            "title": "無駄",
+            "text": "無駄 digunakan untuk sesuatu yang tidak menghasilkan manfaat atau hanya membuang waktu, tenaga, maupun biaya."
+          }
+        ]
+      }
+    ]
   }
 ]
