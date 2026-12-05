@@ -8639,6 +8639,14 @@
           {
             "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>甘<rt>あま</rt></ruby>い<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>をあまり<ruby>飲<rt>の</rt></ruby>まないことにしています。",
             "id": "Demi kesehatan, saya membiasakan diri untuk tidak terlalu sering minum minuman manis."
+          },
+          {
+            "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>食事<rt>しょくじ</rt></ruby>をすることにしている。",
+            "id": "Saya menetapkan kebiasaan makan bersama keluarga pada akhir pekan."
+          },
+          {
+            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のため、<ruby>夜遅<rt>よるおそ</rt></ruby>くに<ruby>食<rt>た</rt></ruby>べないことにしています。",
+            "id": "Demi kesehatan, saya membiasakan diri untuk tidak makan larut malam."
           }
         ]
       },
@@ -8668,6 +8676,14 @@
           {
             "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでおくことになっています。",
             "id": "Sudah menjadi ketentuan bahwa bahan rapat harus dibaca terlebih dahulu sebelum rapat."
+          },
+          {
+            "kanji": "この<ruby>建物<rt>たてもの</rt></ruby>では、<ruby>入口<rt>いりぐち</rt></ruby>で<ruby>靴<rt>くつ</rt></ruby>を<ruby>脱<rt>ぬ</rt></ruby>ぐことになっている。",
+            "id": "Di gedung ini, sudah menjadi peraturan untuk melepas sepatu di pintu masuk."
+          },
+          {
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>月曜日<rt>げつようび</rt></ruby>に<ruby>開<rt>ひら</rt></ruby>かれることになっています。",
+            "id": "Rapat sudah ditetapkan berlangsung setiap hari Senin."
           }
         ]
       },
@@ -8697,6 +8713,14 @@
           {
             "kanji": "その<ruby>店<rt>みせ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>遠<rt>とお</rt></ruby>いですが、<ruby>歩<rt>ある</rt></ruby>いて<ruby>行<rt>い</rt></ruby>けないことはありません。",
             "id": "Toko itu memang agak jauh, tetapi bukannya tidak mungkin didatangi dengan berjalan kaki."
+          },
+          {
+            "kanji": "その<ruby>方法<rt>ほうほう</rt></ruby>で<ruby>解決<rt>かいけつ</rt></ruby>できないことはないが、かなり<ruby>時間<rt>じかん</rt></ruby>がかかる。",
+            "id": "Bukan berarti masalah itu tidak bisa diselesaikan dengan cara tersebut, tetapi akan memakan banyak waktu."
+          },
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>が<ruby>食<rt>た</rt></ruby>べられないことはないが、<ruby>辛<rt>から</rt></ruby>いものは<ruby>苦手<rt>にがて</rt></ruby>だ。",
+            "id": "Bukan berarti saya tidak bisa makan masakan Jepang, tetapi saya kurang suka makanan pedas."
           }
         ]
       },
@@ -8726,6 +8750,14 @@
           {
             "kanji": "いくら<ruby>忙<rt>いそが</rt></ruby>しくても、<ruby>朝<rt>あさ</rt></ruby>ごはんは<ruby>食<rt>た</rt></ruby>べます。",
             "id": "Sesibuk apa pun, saya tetap sarapan."
+          },
+          {
+            "kanji": "いくら<ruby>説明<rt>せつめい</rt></ruby>しても、<ruby>彼<rt>かれ</rt></ruby>はなかなか<ruby>納得<rt>なっとく</rt></ruby>しなかった。",
+            "id": "Sebanyak apa pun dijelaskan, dia tetap sulit menerimanya."
+          },
+          {
+            "kanji": "いくら<ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くても、<ruby>品質<rt>ひんしつ</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>ければ<ruby>買<rt>か</rt></ruby>いません。",
+            "id": "Semurah apa pun harganya, saya tidak akan membelinya jika kualitasnya buruk."
           }
         ]
       },
@@ -8755,6 +8787,14 @@
           {
             "kanji": "たとえ<ruby>遠<rt>とお</rt></ruby>くても、<ruby>会<rt>あ</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きたいです。",
             "id": "Sekalipun jauh, saya ingin pergi menemuinya."
+          },
+          {
+            "kanji": "たとえ<ruby>失敗<rt>しっぱい</rt></ruby>しても、<ruby>最後<rt>さいご</rt></ruby>までやってみます。",
+            "id": "Sekalipun gagal, saya akan tetap mencoba sampai akhir."
+          },
+          {
+            "kanji": "たとえ<ruby>遠<rt>とお</rt></ruby>くても、<ruby>必要<rt>ひつよう</rt></ruby>なら<ruby>自分<rt>じぶん</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Sekalipun jauh, kalau memang perlu saya akan pergi sendiri."
           }
         ]
       },
@@ -8784,6 +8824,14 @@
           {
             "kanji": "<ruby>住所<rt>じゅうしょ</rt></ruby>さえ<ruby>分<rt>わ</rt></ruby>かれば、<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ることができます。",
             "id": "Asalkan alamatnya diketahui, surat bisa dikirim."
+          },
+          {
+            "kanji": "<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>書類<rt>しょるい</rt></ruby>さえそろえば、すぐに<ruby>手続<rt>てつづ</rt></ruby>きできます。",
+            "id": "Asalkan dokumen yang diperlukan sudah lengkap, prosedurnya bisa segera dilakukan."
+          },
+          {
+            "kanji": "<ruby>時間<rt>じかん</rt></ruby>さえあれば、この<ruby>問題<rt>もんだい</rt></ruby>を<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>えられます。",
+            "id": "Asalkan ada waktu, kita bisa memikirkan masalah ini bersama."
           }
         ]
       },
@@ -8813,6 +8861,14 @@
           {
             "kanji": "<ruby>何度<rt>なんど</rt></ruby>も<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>ってこそ、よい<ruby>解決方法<rt>かいけつほうほう</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかります。",
             "id": "Justru dengan berdiskusi berkali-kali, kita dapat menemukan penyelesaian yang baik."
+          },
+          {
+            "kanji": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみてこそ、この<ruby>機能<rt>きのう</rt></ruby>の<ruby>便利<rt>べんり</rt></ruby>さが<ruby>分<rt>わ</rt></ruby>かる。",
+            "id": "Justru setelah mencobanya sendiri, kita bisa memahami kegunaan fitur ini."
+          },
+          {
+            "kanji": "<ruby>努力<rt>どりょく</rt></ruby>してこそ、<ruby>目標<rt>もくひょう</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づける。",
+            "id": "Justru dengan berusaha, kita bisa semakin dekat dengan tujuan."
           }
         ]
       },
@@ -8842,6 +8898,14 @@
           {
             "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>でたまらない。",
             "id": "Saya sangat khawatir dengan hasil ujian."
+          },
+          {
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>が<ruby>気<rt>き</rt></ruby>になってたまらない。",
+            "id": "Saya sangat penasaran dan tidak bisa berhenti memikirkan hasil ujian."
+          },
+          {
+            "kanji": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>故郷<rt>こきょう</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>りたくてたまらない。",
+            "id": "Saya sangat ingin pulang ke kampung halaman setelah sekian lama."
           }
         ]
       },
@@ -8871,6 +8935,14 @@
           {
             "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>ごとに<ruby>規則<rt>きそく</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>います。",
             "id": "Setiap perusahaan memiliki peraturan yang berbeda."
+          },
+          {
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>季節<rt>きせつ</rt></ruby>ごとに<ruby>景色<rt>けしき</rt></ruby>が<ruby>変<rt>か</rt></ruby>わる。",
+            "id": "Di wilayah ini, pemandangannya berubah setiap musim."
+          },
+          {
+            "kanji": "この<ruby>機械<rt>きかい</rt></ruby>は、<ruby>使用<rt>しよう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に<ruby>三時間<rt>さんじかん</rt></ruby>ごとに<ruby>点検<rt>てんけん</rt></ruby>してください。",
+            "id": "Mesin ini harus diperiksa setiap tiga jam sebelum digunakan."
           }
         ]
       },
@@ -8900,6 +8972,14 @@
           {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れ<ruby>気味<rt>ぎみ</rt></ruby>で、<ruby>到着<rt>とうちゃく</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おそ</rt></ruby>くなりそうです。",
             "id": "Kereta agak terlambat, jadi sepertinya akan tiba sedikit lebih lambat."
+          },
+          {
+            "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>が<ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>疲<rt>つか</rt></ruby>れ<ruby>気味<rt>ぎみ</rt></ruby>です。",
+            "id": "Akhir-akhir ini pekerjaan sedang sibuk dan saya agak kelelahan."
+          },
+          {
+            "kanji": "このところ<ruby>運動不足<rt>うんどうぶそく</rt></ruby><ruby>気味<rt>ぎみ</rt></ruby>なので、<ruby>歩<rt>ある</rt></ruby>くようにしています。",
+            "id": "Belakangan ini saya merasa agak kurang olahraga, jadi saya berusaha lebih banyak berjalan."
           }
         ]
       },
@@ -8929,6 +9009,14 @@
           {
             "kanji": "<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>泥<rt>どろ</rt></ruby>だらけになって<ruby>帰<rt>かえ</rt></ruby>ってきた。",
             "id": "Anak-anak pulang dalam keadaan penuh lumpur."
+          },
+          {
+            "kanji": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>は<ruby>書類<rt>しょるい</rt></ruby>だらけで、<ruby>必要<rt>ひつよう</rt></ruby>なものが<ruby>見<rt>み</rt></ruby>つからない。",
+            "id": "Di atas meja penuh dokumen sehingga barang yang diperlukan tidak ditemukan."
+          },
+          {
+            "kanji": "かばんの<ruby>中<rt>なか</rt></ruby>がごみだらけになっていた。",
+            "id": "Bagian dalam tas sudah penuh dengan sampah."
           }
         ]
       },
@@ -8958,6 +9046,14 @@
           {
             "kanji": "この<ruby>町<rt>まち</rt></ruby>には、<ruby>家族<rt>かぞく</rt></ruby><ruby>向<rt>む</rt></ruby>きのホテルが<ruby>多<rt>おお</rt></ruby>いです。",
             "id": "Di kota ini ada banyak hotel yang cocok untuk keluarga."
+          },
+          {
+            "kanji": "この<ruby>教材<rt>きょうざい</rt></ruby>は、<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>し<ruby>始<rt>はじ</rt></ruby>めた<ruby>人<rt>ひと</rt></ruby><ruby>向<rt>む</rt></ruby>きです。",
+            "id": "Bahan ajar ini cocok untuk orang yang baru mulai belajar kanji."
+          },
+          {
+            "kanji": "このコースは、<ruby>短期間<rt>たんきかん</rt></ruby>で<ruby>会話<rt>かいわ</rt></ruby>を<ruby>練習<rt>れんしゅう</rt></ruby>したい<ruby>人<rt>ひと</rt></ruby><ruby>向<rt>む</rt></ruby>きだ。",
+            "id": "Kursus ini cocok bagi orang yang ingin berlatih percakapan dalam waktu singkat."
           }
         ]
       },
@@ -8987,6 +9083,14 @@
           {
             "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>新<rt>あたら</rt></ruby>しいサービスを<ruby>始<rt>はじ</rt></ruby>めました。",
             "id": "Perusahaan memulai layanan baru yang ditujukan untuk pelajar."
+          },
+          {
+            "kanji": "この<ruby>雑誌<rt>ざっし</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らす<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>向<rt>む</rt></ruby>けに<ruby>作<rt>つく</rt></ruby>られている。",
+            "id": "Majalah ini dibuat untuk orang asing yang tinggal di Jepang."
+          },
+          {
+            "kanji": "<ruby>子供<rt>こども</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>番組<rt>ばんぐみ</rt></ruby>なので、<ruby>言葉<rt>ことば</rt></ruby>がとても<ruby>分<rt>わ</rt></ruby>かりやすい。",
+            "id": "Karena merupakan acara yang ditujukan untuk anak-anak, bahasanya sangat mudah dipahami."
           }
         ]
       },
@@ -9016,6 +9120,14 @@
           {
             "kanji": "<ruby>緊張<rt>きんちょう</rt></ruby>するあまり、<ruby>名前<rt>なまえ</rt></ruby>を<ruby>言<rt>い</rt></ruby>うのを<ruby>忘<rt>わす</rt></ruby>れてしまいました。",
             "id": "Karena terlalu gugup, saya sampai lupa menyebutkan nama."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>緊張<rt>きんちょう</rt></ruby>のあまり、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>言<rt>い</rt></ruby>い<ruby>間違<rt>まちが</rt></ruby>えた。",
+            "id": "Karena terlalu gugup, dia sampai salah menyebut namanya sendiri."
+          },
+          {
+            "kanji": "<ruby>忙<rt>いそが</rt></ruby>しさのあまり、<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べるのを<ruby>忘<rt>わす</rt></ruby>れてしまった。",
+            "id": "Karena terlalu sibuk, saya sampai lupa makan siang."
           }
         ]
       },
@@ -9045,6 +9157,14 @@
           {
             "kanji": "<ruby>父<rt>ちち</rt></ruby>に<ruby>代<rt>か</rt></ruby>わり、<ruby>兄<rt>あに</rt></ruby>が<ruby>式<rt>しき</rt></ruby>であいさつをしました。",
             "id": "Kakak laki-laki memberikan sambutan dalam acara itu mewakili ayah."
+          },
+          {
+            "kanji": "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、<ruby>私<rt>わたし</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>説明<rt>せつめい</rt></ruby>します。",
+            "id": "Menggantikan kepala bagian, saya yang akan menjelaskan dalam rapat."
+          },
+          {
+            "kanji": "<ruby>父<rt>ちち</rt></ruby>に<ruby>代<rt>か</rt></ruby>わり、<ruby>私<rt>わたし</rt></ruby>が<ruby>家族<rt>かぞく</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して<ruby>挨拶<rt>あいさつ</rt></ruby>しました。",
+            "id": "Mewakili ayah, saya menyampaikan salam atas nama keluarga."
           }
         ]
       },
@@ -9074,6 +9194,14 @@
           {
             "kanji": "<ruby>関東地方<rt>かんとうちほう</rt></ruby>から<ruby>東北地方<rt>とうほくちほう</rt></ruby>にかけて、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っています。",
             "id": "Salju sedang turun di wilayah yang membentang dari Kanto hingga Tohoku."
+          },
+          {
+            "kanji": "この<ruby>地方<rt>ちほう</rt></ruby>では、<ruby>六月<rt>ろくがつ</rt></ruby>から<ruby>七月<rt>しちがつ</rt></ruby>にかけて<ruby>雨<rt>あめ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い。",
+            "id": "Di daerah ini, hujan sering turun dari sekitar Juni hingga Juli."
+          },
+          {
+            "kanji": "<ruby>北海道<rt>ほっかいどう</rt></ruby>では、<ruby>夕方<rt>ゆうがた</rt></ruby>から<ruby>夜<rt>よる</rt></ruby>にかけて<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>予報<rt>よほう</rt></ruby>です。",
+            "id": "Di Hokkaido, diperkirakan salju akan turun dari sore hingga malam."
           }
         ]
       },
@@ -9103,6 +9231,14 @@
           {
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>をはじめ、<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>しました。",
             "id": "Semua orang, termasuk guru sebagai salah satu pihak utama, mengikuti rapat."
+          },
+          {
+            "kanji": "<ruby>京都<rt>きょうと</rt></ruby>をはじめ、<ruby>日本<rt>にほん</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>町<rt>まち</rt></ruby>には<ruby>古<rt>ふる</rt></ruby>い<ruby>寺<rt>てら</rt></ruby>があります。",
+            "id": "Di banyak kota Jepang, termasuk Kyoto, terdapat kuil-kuil tua."
+          },
+          {
+            "kanji": "<ruby>社長<rt>しゃちょう</rt></ruby>をはじめ、<ruby>社員<rt>しゃいん</rt></ruby><ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>清掃活動<rt>せいそうかつどう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>した。",
+            "id": "Semua karyawan, termasuk direktur perusahaan, ikut serta dalam kegiatan bersih-bersih."
           }
         ]
       },
@@ -9132,6 +9268,14 @@
           {
             "kanji": "<ruby>簡単<rt>かんたん</rt></ruby>な<ruby>問題<rt>もんだい</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>った。ところが、<ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>つけるのに<ruby>一時間<rt>いちじかん</rt></ruby>もかかった。",
             "id": "Saya mengira soal itu mudah. Namun kenyataannya, saya membutuhkan waktu sampai satu jam untuk menemukan jawabannya."
+          },
+          {
+            "kanji": "<ruby>早<rt>はや</rt></ruby>めに<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>た。ところが、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まってしまった。",
+            "id": "Saya berangkat dari rumah lebih awal. Namun ternyata keretanya berhenti beroperasi."
+          },
+          {
+            "kanji": "<ruby>何度<rt>なんど</rt></ruby>も<ruby>練習<rt>れんしゅう</rt></ruby>した。ところが、<ruby>本番<rt>ほんばん</rt></ruby>ではうまくできなかった。",
+            "id": "Saya sudah berlatih berkali-kali. Namun, saat pelaksanaan sebenarnya saya tidak bisa melakukannya dengan baik."
           }
         ]
       },
@@ -9161,6 +9305,14 @@
           {
             "kanji": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>出<rt>で</rt></ruby>かけません。なぜなら、まだ<ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>お</rt></ruby>わっていないからです。",
             "id": "Hari ini saya tidak pergi keluar. Sebabnya, pekerjaan saya masih belum selesai."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>はこの<ruby>町<rt>まち</rt></ruby>に<ruby>住<rt>す</rt></ruby>み<ruby>続<rt>つづ</rt></ruby>けたい。なぜなら、<ruby>自然<rt>しぜん</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて<ruby>静<rt>しず</rt></ruby>かだからだ。",
+            "id": "Saya ingin terus tinggal di kota ini. Alasannya, alamnya masih banyak dan suasananya tenang."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>にこの<ruby>仕事<rt>しごと</rt></ruby>を<ruby>任<rt>まか</rt></ruby>せました。なぜなら、<ruby>経験<rt>けいけん</rt></ruby>が<ruby>豊富<rt>ほうふ</rt></ruby>だからです。",
+            "id": "Saya mempercayakan pekerjaan ini kepadanya. Alasannya, dia memiliki banyak pengalaman."
           }
         ]
       },
@@ -9190,6 +9342,14 @@
           {
             "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>突然<rt>とつぜん</rt></ruby><ruby>電気<rt>でんき</rt></ruby>が<ruby>消<rt>き</rt></ruby>えました。",
             "id": "Di tengah rapat, listrik tiba-tiba padam."
+          },
+          {
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>急<rt>きゅう</rt></ruby>に<ruby>停電<rt>ていでん</rt></ruby>した。",
+            "id": "Di tengah rapat, tiba-tiba listrik padam."
+          },
+          {
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>へ<ruby>向<rt>む</rt></ruby>かう<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>昔<rt>むかし</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>った。",
+            "id": "Di tengah perjalanan menuju stasiun, saya bertemu teman lama."
           }
         ]
       },
@@ -9219,6 +9379,14 @@
           {
             "kanji": "<ruby>人<rt>ひと</rt></ruby>の<ruby>秘密<rt>ひみつ</rt></ruby>を<ruby>決<rt>けっ</rt></ruby>して<ruby>話<rt>はな</rt></ruby>してはいけません。",
             "id": "Kita sama sekali tidak boleh membicarakan rahasia orang lain."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>決<rt>けっ</rt></ruby>して<ruby>約束<rt>やくそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>らない。",
+            "id": "Dia sama sekali tidak pernah mengingkari janji."
+          },
+          {
+            "kanji": "この<ruby>秘密<rt>ひみつ</rt></ruby>を<ruby>決<rt>けっ</rt></ruby>して<ruby>他<rt>ほか</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に<ruby>話<rt>はな</rt></ruby>さないでください。",
+            "id": "Tolong jangan pernah menceritakan rahasia ini kepada orang lain."
           }
         ]
       },
@@ -9248,6 +9416,14 @@
           {
             "kanji": "<ruby>別<rt>べつ</rt></ruby>に<ruby>嫌<rt>きら</rt></ruby>いではありませんが、あまり<ruby>食<rt>た</rt></ruby>べません。",
             "id": "Bukan berarti saya tidak suka, tetapi saya memang tidak terlalu sering memakannya."
+          },
+          {
+            "kanji": "その<ruby>映画<rt>えいが</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>に<ruby>面白<rt>おもしろ</rt></ruby>くなかった。",
+            "id": "Film itu tidak terlalu menarik."
+          },
+          {
+            "kanji": "<ruby>別<rt>べつ</rt></ruby>に<ruby>怒<rt>おこ</rt></ruby>っているわけではありません。",
+            "id": "Bukan berarti saya sedang marah."
           }
         ]
       }
