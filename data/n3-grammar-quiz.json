@@ -658,5 +658,234 @@
         "explanation": "Kata kerja bentuk biasa あふれる diikuti おそれがあります untuk menyatakan risiko sungai meluap."
       }
     ]
+  },
+  {
+    "bab": 57,
+    "questions": [
+      {
+        "id": "b57-g1",
+        "type": "grammar",
+        "question": "Pola 合う menunjukkan tindakan yang dilakukan secara timbal balik. Lengkapi kalimat berikut.",
+        "sentence": "二人はよく話し（ ___ ）、問題を解決した。",
+        "answer": "合って",
+        "options": [
+          "合って",
+          "切って",
+          "上げて",
+          "直して"
+        ],
+        "explanation": "話します menjadi batang 話し, lalu ditambah 合う. 話し合う berarti berdiskusi atau saling bertukar pendapat."
+      },
+      {
+        "id": "b57-g2",
+        "type": "grammar",
+        "question": "Pilih pola yang menekankan bahwa laporan berhasil diselesaikan sampai tuntas.",
+        "sentence": "一週間かけて、報告書を書き（ ___ ）。",
+        "answer": "上げた",
+        "options": [
+          "上げた",
+          "込んだ",
+          "直した",
+          "合った"
+        ],
+        "explanation": "書き上げる berarti menyelesaikan tulisan atau karya sampai tuntas. Kalimat ini memakai bentuk lampau 書き上げた."
+      },
+      {
+        "id": "b57-g3",
+        "type": "grammar",
+        "question": "切れない menyatakan tidak sanggup menghabiskan atau menyelesaikan seluruhnya.",
+        "sentence": "この量は一人では食べ（ ___ ）。",
+        "answer": "切れない",
+        "options": [
+          "切れない",
+          "上げない",
+          "合わない",
+          "通さない"
+        ],
+        "explanation": "食べ切れない berarti tidak sanggup menghabiskan semuanya. Bentuk ini berasal dari batang 食べ + 切れない."
+      },
+      {
+        "id": "b57-g4",
+        "type": "grammar",
+        "question": "Pilih kata kerja gabungan yang berarti memikirkan sesuatu secara mendalam.",
+        "sentence": "彼は長い間、何かを考え（ ___ ）いた。",
+        "answer": "込んで",
+        "options": [
+          "込んで",
+          "直して",
+          "抜いて",
+          "通して"
+        ],
+        "explanation": "考え込む berarti tenggelam dalam pikiran atau berpikir secara mendalam. Bentuk て-nya adalah 考え込んで."
+      },
+      {
+        "id": "b57-g5",
+        "type": "grammar",
+        "question": "直す dipakai ketika tindakan diulang untuk memperbaiki hasil sebelumnya.",
+        "sentence": "作文に間違いがあったので、書き（ ___ ）。",
+        "answer": "直した",
+        "options": [
+          "直した",
+          "通した",
+          "合った",
+          "込んだ"
+        ],
+        "explanation": "書き直す berarti menulis ulang untuk memperbaiki kesalahan. Bentuk lampau-nya adalah 書き直した."
+      },
+      {
+        "id": "b57-g6",
+        "type": "grammar",
+        "question": "抜く menekankan ketekunan untuk terus berusaha sampai akhir.",
+        "sentence": "何度も失敗したが、最後までやり（ ___ ）。",
+        "answer": "抜いた",
+        "options": [
+          "抜いた",
+          "切れない",
+          "込んだ",
+          "上げた"
+        ],
+        "explanation": "やり抜く berarti tetap berusaha sampai akhir meskipun mengalami kesulitan. Kalimat memakai bentuk lampau やり抜いた."
+      },
+      {
+        "id": "b57-g7",
+        "type": "grammar",
+        "question": "通す dapat menunjukkan tindakan yang diteruskan dari awal sampai akhir.",
+        "sentence": "この小説は面白くて、一日で最後まで読み（ ___ ）。",
+        "answer": "通した",
+        "options": [
+          "通した",
+          "直した",
+          "合った",
+          "込んだ"
+        ],
+        "explanation": "読み通す berarti membaca sampai selesai tanpa berhenti di tengah. Bentuk lampau-nya adalah 読み通した."
+      },
+      {
+        "id": "b57-g8",
+        "type": "grammar",
+        "question": "ようがない menunjukkan bahwa tidak ada cara untuk melakukan suatu tindakan.",
+        "sentence": "情報が少なすぎて、原因を調べ（ ___ ）。",
+        "answer": "ようがない",
+        "options": [
+          "ようがない",
+          "ずにはいられない",
+          "たて",
+          "ぶりに"
+        ],
+        "explanation": "調べようがない berarti tidak ada cara untuk menyelidiki. よう mengikuti batang bentuk-ます 調べ."
+      },
+      {
+        "id": "b57-g9",
+        "type": "grammar",
+        "question": "Pilih pola yang menyatakan tidak bisa menahan diri untuk tertawa.",
+        "sentence": "その話を聞いて、笑わ（ ___ ）。",
+        "answer": "ずにはいられなかった",
+        "options": [
+          "ずにはいられなかった",
+          "てしょうがなかった",
+          "ふりをした",
+          "たものだ"
+        ],
+        "explanation": "笑わない berubah menjadi 笑わずにはいられない, yang berarti tidak bisa menahan diri untuk tertawa."
+      },
+      {
+        "id": "b57-g10",
+        "type": "grammar",
+        "question": "Pola てしょうがない menyatakan perasaan atau keadaan yang sangat kuat.",
+        "sentence": "昨日よく眠れなかったので、眠くて（ ___ ）。",
+        "answer": "しょうがない",
+        "options": [
+          "しょうがない",
+          "ようがない",
+          "ずにはいられない",
+          "ぶりに"
+        ],
+        "explanation": "眠くてしょうがない berarti sangat mengantuk sampai sulit diabaikan. Ini berbeda dari ～てもしょうがない yang berarti tidak ada gunanya melakukan sesuatu."
+      },
+      {
+        "id": "b57-g11",
+        "type": "grammar",
+        "question": "てはじめて menekankan bahwa pemahaman baru muncul setelah pengalaman tertentu.",
+        "sentence": "日本に来て（ ___ ）、この習慣の意味が分かった。",
+        "answer": "はじめて",
+        "options": [
+          "はじめて",
+          "たて",
+          "ぶりに",
+          "ものだ"
+        ],
+        "explanation": "日本に来てはじめて berarti baru setelah datang ke Jepang, pembicara memahami arti kebiasaan tersebut."
+      },
+      {
+        "id": "b57-g12",
+        "type": "grammar",
+        "question": "たて digunakan untuk menyebut sesuatu yang baru selesai dibuat atau diproses.",
+        "sentence": "この店の焼き（ ___ ）のパンは香りがいい。",
+        "answer": "たて",
+        "options": [
+          "たて",
+          "ものだ",
+          "ふり",
+          "ようがない"
+        ],
+        "explanation": "焼きたてのパン berarti roti yang baru dipanggang. たて lazim dipakai pada gabungan kata tertentu seperti 焼きたて dan 炊きたて."
+      },
+      {
+        "id": "b57-g13",
+        "type": "grammar",
+        "question": "たものだ digunakan untuk mengenang kebiasaan yang sering dilakukan pada masa lalu.",
+        "sentence": "子どものころ、毎日この公園で遊んだ（ ___ ）。",
+        "answer": "ものだ",
+        "options": [
+          "ものだ",
+          "ぶりに",
+          "たて",
+          "ようがない"
+        ],
+        "explanation": "遊んだものだ mengenang kebiasaan yang sering dilakukan pada masa lalu, bukan satu kejadian tunggal."
+      },
+      {
+        "id": "b57-g14",
+        "type": "grammar",
+        "question": "ぶりに menyatakan bahwa suatu tindakan dilakukan lagi setelah rentang waktu tertentu.",
+        "sentence": "三年（ ___ ）に、先生に会った。",
+        "answer": "ぶり",
+        "options": [
+          "ぶり",
+          "ものだ",
+          "たて",
+          "ふり"
+        ],
+        "explanation": "三年ぶりに berarti bertemu lagi setelah jeda tiga tahun. ぶり mengikuti keterangan jangka waktu."
+      },
+      {
+        "id": "b57-g15",
+        "type": "grammar",
+        "question": "ふりをする digunakan untuk menyatakan tindakan berpura-pura.",
+        "sentence": "本当は知っているのに、知らない（ ___ ）をした。",
+        "answer": "ふり",
+        "options": [
+          "ふり",
+          "よう",
+          "上げ",
+          "ぶり"
+        ],
+        "explanation": "知らないふりをする berarti berpura-pura tidak tahu. Untuk kata kerja, bentuk biasa dapat langsung diikuti ふり."
+      },
+      {
+        "id": "b57-g16",
+        "type": "grammar",
+        "question": "Pilih kata kerja gabungan yang berarti saling membantu.",
+        "sentence": "困ったときは、お互いに助け（ ___ ）ましょう。",
+        "answer": "合い",
+        "options": [
+          "合い",
+          "抜き",
+          "切り",
+          "通し"
+        ],
+        "explanation": "助け合う berarti saling membantu. Kalimat memakai bentuk ajakan sopan 助け合いましょう."
+      }
+    ]
   }
 ]
