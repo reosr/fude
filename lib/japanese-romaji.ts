@@ -1740,8 +1740,8 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         .replace(/！/g, "!")
         .replace(/？/g, "?")
         .replace(/／/g, "/")
-        .replace(/[「『]/g, '"')
-        .replace(/[」』]/g, '"');
+        .replace(/[「『]/g, "\uE000")
+        .replace(/[」』]/g, "\uE001");
 
       if (punctuation === "/") {
         output.push("/");
@@ -1777,7 +1777,9 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
     .join(" ")
     .replace(/\s+([.,!?])/g, "$1")
     .replace(/\s*\/\s*/g, " / ")
-    .replace(/"\s+/g, '"')
-    .replace(/\s+"/g, '"')
+    // Opening quote: remove the following gap; closing quote: remove the preceding gap.
+    // Keep the normal word boundary after a closing quote (e.g. "kin'en" wa).
+    .replace(/\uE000\s*/g, '"')
+    .replace(/\s*\uE001/g, '"')
     .trim();
 }

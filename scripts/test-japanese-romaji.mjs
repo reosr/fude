@@ -100,6 +100,14 @@ const tests = [
     expected: "gakkou e ikimasu",
   },
   {
+    name: "spasi setelah tanda kutip penutup tetap ada sebelum partikel",
+    source: {
+      surface: "「禁煙」は",
+      rubySpans: [{ start: 1, end: 3, reading: "きんえん" }],
+    },
+    expected: "\"kin'en\" wa",
+  },
+  {
     name: "ようこそ tetap menjadi satu kata, bukan you koso",
     source: { surface: "ようこそ", rubySpans: [] },
     expected: "youkoso",
