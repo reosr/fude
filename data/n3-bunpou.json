@@ -13394,5 +13394,501 @@
         "meaning": "biaya; tarif; ongkos"
       }
     ]
+  },
+  {
+    "bab": 17,
+    "level": "N3",
+    "title": "Kosakata N3 9: Kegiatan, Budaya, dan Masyarakat",
+    "tips": "Paket tambahan ini memperluas kosakata untuk konteks pekerjaan, masyarakat, budaya, serta ekspresi sehari-hari. Perhatikan kata penghubung seperti だが, さて, さらに, dan だって karena fungsi dan nuansanya berbeda.",
+    "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "議会",
+        "kana": "ぎかい",
+        "romaji": "gikai",
+        "meaning": "parlemen; dewan perwakilan"
+      },
+      {
+        "kanji": "岸",
+        "kana": "きし",
+        "romaji": "kishi",
+        "meaning": "tepi sungai; pantai"
+      },
+      {
+        "kanji": "銀",
+        "kana": "ぎん",
+        "romaji": "gin",
+        "meaning": "perak; perak logam"
+      },
+      {
+        "kanji": "管",
+        "kana": "くだ",
+        "romaji": "kuda",
+        "meaning": "pipa; tabung"
+      },
+      {
+        "kanji": "下り",
+        "kana": "くだり",
+        "romaji": "kudari",
+        "meaning": "kereta arah luar kota dari Tokyo; perjalanan ke arah selatan/barat"
+      },
+      {
+        "kanji": "計",
+        "kana": "けい",
+        "romaji": "kei",
+        "meaning": "rencana; hitungan"
+      },
+      {
+        "kanji": "幸い",
+        "kana": "さいわい",
+        "romaji": "saiwai",
+        "meaning": "untungnya; kebahagiaan"
+      },
+      {
+        "kanji": "サイン",
+        "kana": "サイン",
+        "romaji": "sain",
+        "meaning": "tanda; tanda tangan; tanda tangan artis"
+      },
+      {
+        "kanji": "境",
+        "kana": "さかい",
+        "romaji": "sakai",
+        "meaning": "batas; perbatasan; keadaan batin"
+      },
+      {
+        "kanji": "盛り",
+        "kana": "さかり",
+        "romaji": "sakari",
+        "meaning": "puncak; masa terbaik; musim penuh"
+      },
+      {
+        "kanji": "作業",
+        "kana": "さぎょう",
+        "romaji": "sagyou",
+        "meaning": "pekerjaan; proses kerja; operasi"
+      },
+      {
+        "kanji": "作物",
+        "kana": "さくもつ",
+        "romaji": "sakumotsu",
+        "meaning": "hasil pertanian; tanaman pangan"
+      },
+      {
+        "kanji": "桜",
+        "kana": "さくら",
+        "romaji": "sakura",
+        "meaning": "bunga sakura; pohon sakura"
+      },
+      {
+        "kanji": "指す",
+        "kana": "さす",
+        "romaji": "sasu",
+        "meaning": "menunjuk; mengarahkan"
+      },
+      {
+        "kanji": "座席",
+        "kana": "ざせき",
+        "romaji": "zaseki",
+        "meaning": "tempat duduk; kursi"
+      },
+      {
+        "kanji": "作家",
+        "kana": "さっか",
+        "romaji": "sakka",
+        "meaning": "penulis; pengarang; seniman"
+      },
+      {
+        "kanji": "作曲",
+        "kana": "さっきょく",
+        "romaji": "sakkyoku",
+        "meaning": "komposisi musik; menggubah musik"
+      },
+      {
+        "kanji": "ざっと",
+        "kana": "ざっと",
+        "romaji": "zatto",
+        "meaning": "secara garis besar; kira-kira"
+      },
+      {
+        "kanji": "さっぱり",
+        "kana": "さっぱり",
+        "romaji": "sappari",
+        "meaning": "segar; lega; rapi; sama sekali tidak (dengan negatif)"
+      },
+      {
+        "kanji": "さて",
+        "kana": "さて",
+        "romaji": "sate",
+        "meaning": "nah; sekarang; baiklah"
+      },
+      {
+        "kanji": "砂漠",
+        "kana": "さばく",
+        "romaji": "sabaku",
+        "meaning": "gurun"
+      },
+      {
+        "kanji": "差別",
+        "kana": "さべつ",
+        "romaji": "sabetsu",
+        "meaning": "diskriminasi; pembedaan yang tidak adil"
+      },
+      {
+        "kanji": "作法",
+        "kana": "さほう",
+        "romaji": "sahou",
+        "meaning": "tata krama; sopan santun"
+      },
+      {
+        "kanji": "様々",
+        "kana": "さまざま",
+        "romaji": "samazama",
+        "meaning": "bermacam-macam; beraneka ragam"
+      },
+      {
+        "kanji": "皿",
+        "kana": "さら",
+        "romaji": "sara",
+        "meaning": "piring; pinggan"
+      },
+      {
+        "kanji": "更に",
+        "kana": "さらに",
+        "romaji": "sarani",
+        "meaning": "selanjutnya; terlebih lagi; semakin"
+      },
+      {
+        "kanji": "去る",
+        "kana": "さる",
+        "romaji": "saru",
+        "meaning": "pergi; meninggalkan; berlalu"
+      },
+      {
+        "kanji": "騒ぎ",
+        "kana": "さわぎ",
+        "romaji": "sawagi",
+        "meaning": "keributan; kegaduhan"
+      },
+      {
+        "kanji": "ジーンズ",
+        "kana": "ジーンズ",
+        "romaji": "jiinzu",
+        "meaning": "celana jins"
+      },
+      {
+        "kanji": "ジェット機",
+        "kana": "ジェットき",
+        "romaji": "jettoki",
+        "meaning": "pesawat jet"
+      },
+      {
+        "kanji": "詩人",
+        "kana": "しじん",
+        "romaji": "shijin",
+        "meaning": "penyair"
+      },
+      {
+        "kanji": "思想",
+        "kana": "しそう",
+        "romaji": "shisou",
+        "meaning": "pemikiran; gagasan"
+      },
+      {
+        "kanji": "舌",
+        "kana": "した",
+        "romaji": "shita",
+        "meaning": "lidah"
+      },
+      {
+        "kanji": "品",
+        "kana": "しな",
+        "romaji": "shina",
+        "meaning": "barang; produk; benda"
+      },
+      {
+        "kanji": "支配",
+        "kana": "しはい",
+        "romaji": "shihai",
+        "meaning": "kendali; penguasaan; pemerintahan"
+      },
+      {
+        "kanji": "芝生",
+        "kana": "しばふ",
+        "romaji": "shibafu",
+        "meaning": "rumput halaman; lapangan rumput"
+      },
+      {
+        "kanji": "資本",
+        "kana": "しほん",
+        "romaji": "shihon",
+        "meaning": "modal; kapital"
+      },
+      {
+        "kanji": "霜",
+        "kana": "しも",
+        "romaji": "shimo",
+        "meaning": "embun beku; bunga es"
+      },
+      {
+        "kanji": "借金",
+        "kana": "しゃっきん",
+        "romaji": "shakkin",
+        "meaning": "utang; pinjaman"
+      },
+      {
+        "kanji": "州",
+        "kana": "しゅう",
+        "romaji": "shuu",
+        "meaning": "negara bagian; provinsi administratif"
+      },
+      {
+        "kanji": "宗教",
+        "kana": "しゅうきょう",
+        "romaji": "shuukyou",
+        "meaning": "agama; kepercayaan keagamaan"
+      },
+      {
+        "kanji": "主義",
+        "kana": "しゅぎ",
+        "romaji": "shugi",
+        "meaning": "prinsip; paham; ideologi"
+      },
+      {
+        "kanji": "章",
+        "kana": "しょう",
+        "romaji": "shou",
+        "meaning": "bab; bagian dalam buku"
+      },
+      {
+        "kanji": "上京",
+        "kana": "じょうきょう",
+        "romaji": "joukyou",
+        "meaning": "pergi ke Tokyo; datang ke ibu kota"
+      },
+      {
+        "kanji": "上等",
+        "kana": "じょうとう",
+        "romaji": "joutou",
+        "meaning": "bermutu tinggi; kelas atas"
+      },
+      {
+        "kanji": "少年",
+        "kana": "しょうねん",
+        "romaji": "shounen",
+        "meaning": "anak laki-laki; remaja laki-laki"
+      },
+      {
+        "kanji": "消防",
+        "kana": "しょうぼう",
+        "romaji": "shoubou",
+        "meaning": "pemadam kebakaran; layanan pemadam"
+      },
+      {
+        "kanji": "女王",
+        "kana": "じょおう",
+        "romaji": "joou",
+        "meaning": "ratu"
+      },
+      {
+        "kanji": "食卓",
+        "kana": "しょくたく",
+        "romaji": "shokutaku",
+        "meaning": "meja makan"
+      },
+      {
+        "kanji": "食物",
+        "kana": "しょくもつ",
+        "romaji": "shokumotsu",
+        "meaning": "makanan; bahan pangan"
+      },
+      {
+        "kanji": "食糧",
+        "kana": "しょくりょう",
+        "romaji": "shokuryou",
+        "meaning": "persediaan pangan; bahan makanan"
+      },
+      {
+        "kanji": "書物",
+        "kana": "しょもつ",
+        "romaji": "shomotsu",
+        "meaning": "buku; karya tulis"
+      },
+      {
+        "kanji": "女優",
+        "kana": "じょゆう",
+        "romaji": "joyuu",
+        "meaning": "aktris"
+      },
+      {
+        "kanji": "印",
+        "kana": "しるし",
+        "romaji": "shirushi",
+        "meaning": "tanda; simbol; bukti"
+      },
+      {
+        "kanji": "城",
+        "kana": "しろ",
+        "romaji": "shiro",
+        "meaning": "kastel; benteng bersejarah"
+      },
+      {
+        "kanji": "信仰",
+        "kana": "しんこう",
+        "romaji": "shinkou",
+        "meaning": "keyakinan; kepercayaan agama"
+      },
+      {
+        "kanji": "審判",
+        "kana": "しんぱん",
+        "romaji": "shinpan",
+        "meaning": "wasit; penilaian; pengadilan"
+      },
+      {
+        "kanji": "人類",
+        "kana": "じんるい",
+        "romaji": "jinrui",
+        "meaning": "umat manusia; kemanusiaan"
+      },
+      {
+        "kanji": "巣",
+        "kana": "す",
+        "romaji": "su",
+        "meaning": "sarang"
+      },
+      {
+        "kanji": "スープ",
+        "kana": "スープ",
+        "romaji": "suupu",
+        "meaning": "sup"
+      },
+      {
+        "kanji": "末",
+        "kana": "すえ",
+        "romaji": "sue",
+        "meaning": "akhir; ujung; bagian terakhir"
+      },
+      {
+        "kanji": "筋",
+        "kana": "すじ",
+        "romaji": "suji",
+        "meaning": "garis; alur; urat otot"
+      },
+      {
+        "kanji": "スタンド",
+        "kana": "スタンド",
+        "romaji": "sutando",
+        "meaning": "tempat berdiri; dudukan; tribun"
+      },
+      {
+        "kanji": "石炭",
+        "kana": "せきたん",
+        "romaji": "sekitan",
+        "meaning": "batu bara"
+      },
+      {
+        "kanji": "責める",
+        "kana": "せめる",
+        "romaji": "semeru",
+        "meaning": "menyalahkan; menegur; mengkritik"
+      },
+      {
+        "kanji": "善",
+        "kana": "ぜん",
+        "romaji": "zen",
+        "meaning": "kebaikan; kebajikan"
+      },
+      {
+        "kanji": "だが",
+        "kana": "だが",
+        "romaji": "daga",
+        "meaning": "tetapi; namun"
+      },
+      {
+        "kanji": "経つ",
+        "kana": "たつ",
+        "romaji": "tatsu",
+        "meaning": "berlalu; melewati (waktu)"
+      },
+      {
+        "kanji": "達する",
+        "kana": "たっする",
+        "romaji": "tassuru",
+        "meaning": "mencapai; sampai pada"
+      },
+      {
+        "kanji": "だって",
+        "kana": "だって",
+        "romaji": "datte",
+        "meaning": "karena; bahkan; juga"
+      },
+      {
+        "kanji": "たっぷり",
+        "kana": "たっぷり",
+        "romaji": "tappuri",
+        "meaning": "berlimpah; banyak; penuh"
+      },
+      {
+        "kanji": "たとえ",
+        "kana": "たとえ",
+        "romaji": "tatoe",
+        "meaning": "perumpamaan; kiasan"
+      },
+      {
+        "kanji": "いらっしゃい",
+        "kana": "いらっしゃい",
+        "romaji": "irasshai",
+        "meaning": "selamat datang"
+      },
+      {
+        "kanji": "お昼",
+        "kana": "おひる",
+        "romaji": "ohiru",
+        "meaning": "siang; makan siang"
+      },
+      {
+        "kanji": "おめでとう",
+        "kana": "おめでとう",
+        "romaji": "omedetou",
+        "meaning": "selamat; ucapan selamat"
+      },
+      {
+        "kanji": "恩",
+        "kana": "おん",
+        "romaji": "on",
+        "meaning": "budi; kebaikan yang diterima; rasa berutang budi"
+      },
+      {
+        "kanji": "音",
+        "kana": "おん",
+        "romaji": "on",
+        "meaning": "bunyi; suara; nada"
+      },
+      {
+        "kanji": "いずれ",
+        "kana": "いずれ",
+        "romaji": "izure",
+        "meaning": "salah satu; yang mana; pada akhirnya"
+      },
+      {
+        "kanji": "オーバー",
+        "kana": "オーバー",
+        "romaji": "oobaa",
+        "meaning": "mantel; berlebihan; melampaui"
+      },
+      {
+        "kanji": "男の人",
+        "kana": "おとこのひと",
+        "romaji": "otokonohito",
+        "meaning": "laki-laki; pria"
+      },
+      {
+        "kanji": "温暖",
+        "kana": "おんだん",
+        "romaji": "ondan",
+        "meaning": "hangat; kehangatan iklim"
+      }
+    ]
   }
 ]
