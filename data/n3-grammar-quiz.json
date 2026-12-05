@@ -1630,5 +1630,220 @@
         "explanation": "企業（きぎょう）berarti perusahaan atau badan usaha."
       }
     ]
+  },
+  {
+    "bab": 61,
+    "questions": [
+      {
+        "id": "b61-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kebetulan atau secara tidak sengaja.",
+        "sentence": "駅で昔の友達に（ ___ ）会いました。",
+        "answer": "偶然",
+        "options": [
+          "偶然",
+          "具体",
+          "区別",
+          "敬意"
+        ],
+        "explanation": "偶然（ぐうぜん）berarti kebetulan atau tanpa direncanakan."
+      },
+      {
+        "id": "b61-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti konkret atau spesifik.",
+        "sentence": "もっと（ ___ ）的な例を出してください。",
+        "answer": "具体",
+        "options": [
+          "具体",
+          "豪華",
+          "幸福",
+          "最高"
+        ],
+        "explanation": "具体（ぐたい）berarti konkret atau spesifik."
+      },
+      {
+        "id": "b61-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tidur nyenyak.",
+        "sentence": "昨日は疲れていたので、夜は（ ___ ）眠れました。",
+        "answer": "ぐっすり",
+        "options": [
+          "ぐっすり",
+          "偶然",
+          "極",
+          "これら"
+        ],
+        "explanation": "ぐっすり berarti tidur dengan nyenyak."
+      },
+      {
+        "id": "b61-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti membedakan atau pembedaan.",
+        "sentence": "二つの言葉の意味を（ ___ ）してください。",
+        "answer": "区別",
+        "options": [
+          "区別",
+          "構成",
+          "計算",
+          "合計"
+        ],
+        "explanation": "区別（くべつ）berarti pembedaan atau tindakan membedakan."
+      },
+      {
+        "id": "b61-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penghidupan atau kehidupan sehari-hari.",
+        "sentence": "この町は静かで、（ ___ ）やすいです。",
+        "answer": "暮らし",
+        "options": [
+          "暮らし",
+          "候補",
+          "芸術",
+          "言語"
+        ],
+        "explanation": "暮らし（くらし）berarti kehidupan sehari-hari atau penghidupan."
+      },
+      {
+        "id": "b61-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti rasa hormat.",
+        "sentence": "相手に（ ___ ）を示すことが大切です。",
+        "answer": "敬意",
+        "options": [
+          "敬意",
+          "幸運",
+          "苦痛",
+          "見当"
+        ],
+        "explanation": "敬意（けいい）berarti rasa hormat atau penghormatan."
+      },
+      {
+        "id": "b61-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perhitungan.",
+        "sentence": "この問題は簡単なので、すぐに（ ___ ）できます。",
+        "answer": "計算",
+        "options": [
+          "計算",
+          "掲示",
+          "訓練",
+          "建築"
+        ],
+        "explanation": "計算（けいさん）berarti perhitungan atau menghitung."
+      },
+      {
+        "id": "b61-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti seni atau kesenian.",
+        "sentence": "日本の伝統的な（ ___ ）に興味があります。",
+        "answer": "芸術",
+        "options": [
+          "芸術",
+          "航空",
+          "経営",
+          "県"
+        ],
+        "explanation": "芸術（げいじゅつ）berarti seni atau kesenian."
+      },
+      {
+        "id": "b61-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tiket atau kupon.",
+        "sentence": "駅で新幹線の（ ___ ）を買いました。",
+        "answer": "券",
+        "options": [
+          "券",
+          "県",
+          "語",
+          "組"
+        ],
+        "explanation": "券（けん）berarti tiket, kupon, atau sertifikat."
+      },
+      {
+        "id": "b61-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti bahasa.",
+        "sentence": "日本語は学ぶ価値のある（ ___ ）だと思います。",
+        "answer": "言語",
+        "options": [
+          "言語",
+          "建設",
+          "煙",
+          "位"
+        ],
+        "explanation": "言語（げんご）berarti bahasa."
+      },
+      {
+        "id": "b61-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti konstitusi atau undang-undang dasar.",
+        "sentence": "国の基本的なルールは（ ___ ）に書かれています。",
+        "answer": "憲法",
+        "options": [
+          "憲法",
+          "国語",
+          "後者",
+          "小包"
+        ],
+        "explanation": "憲法（けんぽう）berarti konstitusi atau undang-undang dasar."
+      },
+      {
+        "id": "b61-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti jumlah keseluruhan atau total.",
+        "sentence": "品物の値段を全部足すと、（ ___ ）はいくらですか。",
+        "answer": "合計",
+        "options": [
+          "合計",
+          "差",
+          "際",
+          "見当"
+        ],
+        "explanation": "合計（ごうけい）berarti jumlah keseluruhan atau total."
+      },
+      {
+        "id": "b61-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kampung halaman.",
+        "sentence": "夏休みには（ ___ ）へ帰る予定です。",
+        "answer": "故郷",
+        "options": [
+          "故郷",
+          "劇場",
+          "国会",
+          "黒板"
+        ],
+        "explanation": "故郷（こきょう）berarti kampung halaman atau tanah kelahiran."
+      },
+      {
+        "id": "b61-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mengatasi atau menanggulangi.",
+        "sentence": "努力して苦手なことを（ ___ ）しました。",
+        "answer": "克服",
+        "options": [
+          "克服",
+          "吸収",
+          "越す",
+          "組む"
+        ],
+        "explanation": "克服（こくふく）berarti mengatasi atau menanggulangi kesulitan."
+      },
+      {
+        "id": "b61-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti keramaian atau kepadatan.",
+        "sentence": "朝の駅は人で（ ___ ）しています。",
+        "answer": "混雑",
+        "options": [
+          "混雑",
+          "幸福",
+          "偶然",
+          "豪華"
+        ],
+        "explanation": "混雑（こんざつ）berarti keramaian atau kepadatan."
+      }
+    ]
   }
 ]
