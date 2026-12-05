@@ -19504,5 +19504,1864 @@
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
     "sourceEntryId": "openjlpt-1b8be0151e"
+  },
+  {
+    "kanji": "合図する",
+    "kana": "あいずする",
+    "romaji": "aizu suru",
+    "meaning": "memberi isyarat; memberi tanda",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-7d26b9a262",
+    "sourceMeaningsEn": [
+      "sign",
+      "signal"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "握手する",
+    "kana": "あくしゅする",
+    "romaji": "akushu suru",
+    "meaning": "berjabat tangan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-6312892cc5",
+    "sourceMeaningsEn": [
+      "handshake"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "暗記する",
+    "kana": "あんきする",
+    "romaji": "anki suru",
+    "meaning": "menghafal",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-1e8e1ca3dc",
+    "sourceMeaningsEn": [
+      "memorization",
+      "learning by heart"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "安定する",
+    "kana": "あんていする",
+    "romaji": "antei suru",
+    "meaning": "menjadi stabil; menstabilkan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-7a5bf31b8a",
+    "sourceMeaningsEn": [
+      "stability",
+      "equilibrium"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "維持する",
+    "kana": "いじする",
+    "romaji": "iji suru",
+    "meaning": "mempertahankan; menjaga",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-9b83e5a1d0",
+    "sourceMeaningsEn": [
+      "maintenance",
+      "preservation"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "意識する",
+    "kana": "いしきする",
+    "romaji": "ishiki suru",
+    "meaning": "menyadari; memperhatikan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-adfd2f59c3",
+    "sourceMeaningsEn": [
+      "consciousness",
+      "senses"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "一致する",
+    "kana": "いっちする",
+    "romaji": "itchi suru",
+    "meaning": "cocok; sesuai; bertepatan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-10f3cfd7c0",
+    "sourceMeaningsEn": [
+      "coincidence",
+      "agreement",
+      "conformity"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "移動する",
+    "kana": "いどうする",
+    "romaji": "idou suru",
+    "meaning": "berpindah; memindahkan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-3fec9b37a7",
+    "sourceMeaningsEn": [
+      "removal",
+      "migration",
+      "movement"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "居眠りする",
+    "kana": "いねむりする",
+    "romaji": "inemuri suru",
+    "meaning": "tertidur sejenak; ketiduran",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-19f535bb08",
+    "sourceMeaningsEn": [
+      "dozing",
+      "nodding off"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "違反する",
+    "kana": "いはんする",
+    "romaji": "ihan suru",
+    "meaning": "melanggar (aturan/hukum)",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-dc23b8e07b",
+    "sourceMeaningsEn": [
+      "violation (of law)",
+      "transgression",
+      "infringement",
+      "breach"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "依頼する",
+    "kana": "いらいする",
+    "romaji": "irai suru",
+    "meaning": "meminta; memohon bantuan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-9654422570",
+    "sourceMeaningsEn": [
+      "request",
+      "commission",
+      "dispatch",
+      "dependence",
+      "trust"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "いらいらする",
+    "kana": "いらいらする",
+    "romaji": "iraira suru",
+    "meaning": "merasa kesal; menjadi jengkel",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "vs",
+      "n",
+      "adv",
+      "adv-to",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-99f743f623",
+    "sourceMeaningsEn": [
+      "getting nervous",
+      "irritation"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "印刷する",
+    "kana": "いんさつする",
+    "romaji": "insatsu suru",
+    "meaning": "mencetak",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-c943d4f77a",
+    "sourceMeaningsEn": [
+      "printing"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "引退する",
+    "kana": "いんたいする",
+    "romaji": "intai suru",
+    "meaning": "pensiun; mengundurkan diri",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-5514dc4a90",
+    "sourceMeaningsEn": [
+      "retire"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "引用する",
+    "kana": "いんようする",
+    "romaji": "in'you suru",
+    "meaning": "mengutip",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-1c2d4445fd",
+    "sourceMeaningsEn": [
+      "quotation",
+      "citation"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "うがいする",
+    "kana": "うがいする",
+    "romaji": "ugai suru",
+    "meaning": "berkumur",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-b73c4e0e07",
+    "sourceMeaningsEn": [
+      "gargle",
+      "rinse mouth"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "影響する",
+    "kana": "えいきょうする",
+    "romaji": "eikyou suru",
+    "meaning": "berpengaruh; memengaruhi",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-ef5af5c903",
+    "sourceMeaningsEn": [
+      "influence",
+      "effect"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "営業する",
+    "kana": "えいぎょうする",
+    "romaji": "eigyou suru",
+    "meaning": "beroperasi; menjalankan usaha",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-b43c2524a1",
+    "sourceMeaningsEn": [
+      "business",
+      "trade",
+      "management"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "延期する",
+    "kana": "えんきする",
+    "romaji": "enki suru",
+    "meaning": "menunda; mengundurkan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-25232583e5",
+    "sourceMeaningsEn": [
+      "postponement",
+      "adjournment"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "演技する",
+    "kana": "えんぎする",
+    "romaji": "engi suru",
+    "meaning": "berakting; memerankan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-cb6a8a28be",
+    "sourceMeaningsEn": [
+      "acting",
+      "performance"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "援助する",
+    "kana": "えんじょする",
+    "romaji": "enjo suru",
+    "meaning": "membantu; memberikan bantuan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-cc5a9c3372",
+    "sourceMeaningsEn": [
+      "assistance",
+      "aid",
+      "support"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "演説する",
+    "kana": "えんぜつする",
+    "romaji": "enzetsu suru",
+    "meaning": "berpidato",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-33abea1364",
+    "sourceMeaningsEn": [
+      "speech",
+      "address"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "演奏する",
+    "kana": "えんそうする",
+    "romaji": "ensou suru",
+    "meaning": "memainkan (alat musik); mempertunjukkan musik",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-ec9c550d48",
+    "sourceMeaningsEn": [
+      "musical performance"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "横断する",
+    "kana": "おうだんする",
+    "romaji": "oudan suru",
+    "meaning": "menyeberangi; melintasi",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-d41f9ccc20",
+    "sourceMeaningsEn": [
+      "crossing"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "おしゃべりする",
+    "kana": "おしゃべりする",
+    "romaji": "oshaberi suru",
+    "meaning": "mengobrol; bercakap-cakap",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-1d8d5ad8d9",
+    "sourceMeaningsEn": [
+      "chattering",
+      "talk",
+      "idle talk"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "汚染する",
+    "kana": "おせんする",
+    "romaji": "osen suru",
+    "meaning": "mencemari; menjadi tercemar",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-bd7e02e772",
+    "sourceMeaningsEn": [
+      "pollution",
+      "contamination"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "解決する",
+    "kana": "かいけつする",
+    "romaji": "kaiketsu suru",
+    "meaning": "menyelesaikan; terpecahkan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-f25bc9cd9e",
+    "sourceMeaningsEn": [
+      "settlement",
+      "solution",
+      "resolution"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "会合する",
+    "kana": "かいごうする",
+    "romaji": "kaigou suru",
+    "meaning": "mengadakan pertemuan; berkumpul",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-986fdb6fe9",
+    "sourceMeaningsEn": [
+      "meeting",
+      "assembly"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "開始する",
+    "kana": "かいしする",
+    "romaji": "kaishi suru",
+    "meaning": "memulai; mulai",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-4275479fa8",
+    "sourceMeaningsEn": [
+      "start",
+      "commencement",
+      "beginning"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "解釈する",
+    "kana": "かいしゃくする",
+    "romaji": "kaishaku suru",
+    "meaning": "menafsirkan; menginterpretasikan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-bb3089103b",
+    "sourceMeaningsEn": [
+      "explanation",
+      "interpretation"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "外出する",
+    "kana": "がいしゅつする",
+    "romaji": "gaishutsu suru",
+    "meaning": "pergi keluar",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-ea99623528",
+    "sourceMeaningsEn": [
+      "outing",
+      "going out"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "改善する",
+    "kana": "かいぜんする",
+    "romaji": "kaizen suru",
+    "meaning": "memperbaiki; menjadi lebih baik",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-cd41ab95cf",
+    "sourceMeaningsEn": [
+      "betterment",
+      "improvement"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "回復する",
+    "kana": "かいふくする",
+    "romaji": "kaifuku suru",
+    "meaning": "pulih; memulihkan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-3af04ce9d1",
+    "sourceMeaningsEn": [
+      "recovery (from illness)",
+      "improvement",
+      "rehabilitation",
+      "restoration"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "覚悟する",
+    "kana": "かくごする",
+    "romaji": "kakugo suru",
+    "meaning": "mempersiapkan diri; membulatkan tekad",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-c231d12e3a",
+    "sourceMeaningsEn": [
+      "resolution",
+      "resignation",
+      "readiness",
+      "preparedness"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "学習する",
+    "kana": "がくしゅうする",
+    "romaji": "gakushuu suru",
+    "meaning": "mempelajari; belajar",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-bcb8af927c",
+    "sourceMeaningsEn": [
+      "study",
+      "learning"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "拡大する",
+    "kana": "かくだいする",
+    "romaji": "kakudai suru",
+    "meaning": "meluas; memperluas",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-adc631a6f6",
+    "sourceMeaningsEn": [
+      "magnification",
+      "enlargement"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "がっかりする",
+    "kana": "がっかりする",
+    "romaji": "gakkari suru",
+    "meaning": "merasa kecewa",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "vs",
+      "adv"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-ca8605d113",
+    "sourceMeaningsEn": [
+      "feel disappointed",
+      "be dejected",
+      "lose heart"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "活動する",
+    "kana": "かつどうする",
+    "romaji": "katsudou suru",
+    "meaning": "beraktivitas; berkegiatan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-791cdda968",
+    "sourceMeaningsEn": [
+      "action",
+      "activity"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "活用する",
+    "kana": "かつようする",
+    "romaji": "katsuyou suru",
+    "meaning": "memanfaatkan; menggunakan secara efektif",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-70a5d45f7c",
+    "sourceMeaningsEn": [
+      "conjugation",
+      "practical use"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "我慢する",
+    "kana": "がまんする",
+    "romaji": "gaman suru",
+    "meaning": "menahan; bersabar; bertahan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-f55f2622af",
+    "sourceMeaningsEn": [
+      "patience",
+      "endurance",
+      "perseverance"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "歓迎する",
+    "kana": "かんげいする",
+    "romaji": "kangei suru",
+    "meaning": "menyambut; menerima dengan senang hati",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-26061bc72e",
+    "sourceMeaningsEn": [
+      "welcome",
+      "reception"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "観光する",
+    "kana": "かんこうする",
+    "romaji": "kankou suru",
+    "meaning": "berwisata; melakukan wisata",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-d883d813ef",
+    "sourceMeaningsEn": [
+      "sightseeing"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "観察する",
+    "kana": "かんさつする",
+    "romaji": "kansatsu suru",
+    "meaning": "mengamati; mengobservasi",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-888b58c5e4",
+    "sourceMeaningsEn": [
+      "observation",
+      "survey"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "感謝する",
+    "kana": "かんしゃする",
+    "romaji": "kansha suru",
+    "meaning": "berterima kasih; mensyukuri",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-56f1bac262",
+    "sourceMeaningsEn": [
+      "thanks",
+      "gratitude"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "感心する",
+    "kana": "かんしんする",
+    "romaji": "kanshin suru",
+    "meaning": "merasa kagum; terkesan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-847a57a03d",
+    "sourceMeaningsEn": [
+      "admiration",
+      "Well done!"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "完成する",
+    "kana": "かんせいする",
+    "romaji": "kansei suru",
+    "meaning": "menyelesaikan; menjadi selesai",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "both",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-a380b73ffa",
+    "sourceMeaningsEn": [
+      "complete",
+      "completion",
+      "perfection",
+      "accomplishment"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "感動する",
+    "kana": "かんどうする",
+    "romaji": "kandou suru",
+    "meaning": "terharu; tersentuh",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-90ae05137c",
+    "sourceMeaningsEn": [
+      "being deeply moved",
+      "excitement",
+      "impression",
+      "deep emotion"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "監督する",
+    "kana": "かんとくする",
+    "romaji": "kantoku suru",
+    "meaning": "mengawasi; menyutradarai",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-13e4d7359c",
+    "sourceMeaningsEn": [
+      "supervision",
+      "control",
+      "superintendence"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "管理する",
+    "kana": "かんりする",
+    "romaji": "kanri suru",
+    "meaning": "mengelola; mengatur",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-8a5bd5d9d1",
+    "sourceMeaningsEn": [
+      "control",
+      "management (e.g. of a business)"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
+  },
+  {
+    "kanji": "関連する",
+    "kana": "かんれんする",
+    "romaji": "kanren suru",
+    "meaning": "berkaitan; berhubungan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional Indonesian lexical review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-a3438025b5",
+    "sourceMeaningsEn": [
+      "relation",
+      "connection",
+      "relevance"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Pelengkap lain dapat memakai partikel berbeda sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat."
   }
 ]
