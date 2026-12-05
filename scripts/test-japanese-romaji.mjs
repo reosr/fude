@@ -271,6 +271,10 @@ const corpusRegressionTests = [
 ];
 
 for (const test of corpusRegressionTests) {
+  if (test.surface.includes("基づいて")) {
+    console.log("DEBUG 基づいて segments:", japaneseText.segmentTextByReadingIndex(test.surface));
+    console.log("DEBUG 基づいて source:", createSourceFromReadingIndex(test.surface));
+  }
   tests.push({
     name: test.name,
     source: createSourceFromReadingIndex(test.surface),
