@@ -62,6 +62,39 @@ PREFERRED_ROMAJI_BY_KANA = {
     "それはいいですね。": "sore wa ii desu ne.",
     "それはいけませんね。": "sore wa ikemasen ne.",
     "うーん。": "uun.",
+    "困ったなあ。": "komatta naa.",
+    "ちょっとお願いがあるんですが。": "chotto onegai ga arun desu ga.",
+    "お先にどうぞ。": "osaki ni douzo.",
+    "ああ、よかった。": "aa, yokatta.",
+    "覚えていません。": "oboete imasen.",
+    "ご苦労さま。": "gokurousama.",
+    "何かご希望がありますか。": "nanika gokibou ga arimasu ka.",
+    "～とか、～とか": "~ toka, ~ toka.",
+    "これでいいですか。": "kore de ii desu ka.",
+    "これで終わりましょう。": "kore de owarimashou.",
+    "よかったですね。": "yokatta desu ne.",
+    "あ、いけない。": "a, ikenai.",
+    "お先に失礼します。": "osaki ni shitsurei shimasu.",
+    "お疲れさまでした。": "otsukaresama deshita.",
+    "どうでしょうか。": "dou deshou ka.",
+    "どうなさいますか。": "dou nasaimasu ka.",
+    "どういう風になさいますか。": "dou iu fuu ni nasaimasu ka.",
+    "みたいにしてください。": "mitai ni shite kudasai.",
+    "これでよろしいでしょうか。": "kore de yoroshii deshou ka.",
+    "どうもお疲れ様でした。": "doumo otsukaresama deshita.",
+    "DVD（ディーブイディー）": "DVD (diibuidii)",
+    "楽しみにしています。": "tanoshimi ni shite imasu.",
+    "以上です。": "ijou desu.",
+    "申し訳ありません。": "moushiwake arimasen.",
+    "お待たせしました。": "omatase shimashita.",
+    "今いいでしょうか。": "ima ii deshou ka.",
+    "どちらさまでしょうか。": "dochira sama deshou ka.",
+    "構いません。": "kamaimasen.",
+    "いいことですね。": "ii koto desu ne.",
+    "お忙しいですか。": "oisogashii desu ka.",
+    "よろしくお伝えください。": "yoroshiku otsutae kudasai.",
+    "失礼いたします。": "shitsurei itashimasu.",
+    "一言よろしいでしょうか。": "hitokoto yoroshii deshou ka.",
 }
 APPROVED_ROMAJI_VARIANTS_BY_KANA = {
     "しゅっちょう": {"shucchou"},
@@ -81,7 +114,7 @@ def is_approved_lexical_spelling(kana: str, manual: str) -> bool:
 
 def is_plain_japanese_kana(value: str) -> bool:
     return bool(value) and not re.search(
-        r"[^ぁ-ゖァ-ヺー・\s。、！？!?「」『』（）()]", value
+        r"[^ぁ-ゖァ-ヺー・\s。、！？!?「」『』（）()～〜~A-Za-z0-9]", value
     )
 
 
