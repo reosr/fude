@@ -410,5 +410,108 @@
         "explanation": "現在（げんざい）berarti sekarang atau keadaan pada masa ini."
       }
     ]
+  },
+  {
+    "bab": 55,
+    "questions": [
+      {
+        "id": "b55-g1",
+        "type": "grammar",
+        "question": "Pola こそ dipakai untuk menegaskan unsur yang sedang dibicarakan. Lengkapi kalimat berikut.",
+        "sentence": "今年（ ___ ）、日本語の試験に合格したい。",
+        "answer": "こそ",
+        "options": [
+          "こそ",
+          "も",
+          "しか",
+          "だけ"
+        ],
+        "explanation": "今年こそ menegaskan tekad bahwa “tahun inilah” waktu yang benar-benar diharapkan untuk lulus."
+      },
+      {
+        "id": "b55-g2",
+        "type": "grammar",
+        "question": "Pilih pola yang menegaskan bahwa kegagalan justru menjadi alasan penting untuk menemukan cara yang tepat.",
+        "sentence": "何度も失敗した（ ___ ）、この方法を見つけられた。",
+        "answer": "からこそ",
+        "options": [
+          "からこそ",
+          "ばかりでなく",
+          "ところで",
+          "に際して"
+        ],
+        "explanation": "～からこそ menonjolkan sebab yang sangat penting: justru karena berkali-kali gagal, cara ini akhirnya ditemukan."
+      },
+      {
+        "id": "b55-g3",
+        "type": "grammar",
+        "question": "Pilih pola yang menyatakan bahwa keadaan saat ini tidak memungkinkan seseorang melakukan kegiatan tersebut.",
+        "sentence": "明日は試験なので、遊んでいる（ ___ ）。",
+        "answer": "どころではない",
+        "options": [
+          "どころではない",
+          "どころか",
+          "というより",
+          "に限る"
+        ],
+        "explanation": "～どころではない berarti bukan waktunya atau tidak memungkinkan untuk melakukan sesuatu karena ada hal yang lebih mendesak."
+      },
+      {
+        "id": "b55-g4",
+        "type": "grammar",
+        "question": "Pilih pola untuk memberikan beberapa contoh sebelum menyebut kategori umumnya.",
+        "sentence": "京都や奈良（ ___ ）町を訪れたい。",
+        "answer": "といった",
+        "options": [
+          "といった",
+          "に限って",
+          "からこそ",
+          "に先立って"
+        ],
+        "explanation": "AやBといったN berarti kategori N yang contohnya adalah A dan B."
+      },
+      {
+        "id": "b55-g5",
+        "type": "grammar",
+        "question": "Pilih pola yang berarti “terlepas dari apakah ... atau tidak”.",
+        "sentence": "雨が降るかどうか（ ___ ）、試合は行われる。",
+        "answer": "にかかわらず",
+        "options": [
+          "にかかわらず",
+          "にもかかわらず",
+          "に比べて",
+          "の上に"
+        ],
+        "explanation": "～かどうかにかかわらず berarti suatu hal tetap berlaku, entah kondisi yang disebut terjadi atau tidak. Berbeda dari にもかかわらず yang berarti “meskipun”."
+      },
+      {
+        "id": "b55-v1",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti “kewarganegaraan”.",
+        "sentence": "応募するときは、年齢と（ ___ ）を記入してください。",
+        "answer": "国籍",
+        "options": [
+          "国籍",
+          "中心",
+          "例外",
+          "現実"
+        ],
+        "explanation": "国籍（こくせき）berarti kewarganegaraan."
+      },
+      {
+        "id": "b55-v2",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti “pengecualian”.",
+        "sentence": "この規則には一つだけ（ ___ ）があります。",
+        "answer": "例外",
+        "options": [
+          "例外",
+          "対象",
+          "専門",
+          "参加"
+        ],
+        "explanation": "例外（れいがい）berarti pengecualian, yaitu hal yang tidak mengikuti aturan umum."
+      }
+    ]
   }
 ]
