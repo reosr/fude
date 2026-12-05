@@ -453,6 +453,17 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
 
+      // N + すると terdiri dari nomina/verba suru + partikel kutipan と.
+      // Contoh: 出張すると → shucchou suru to, bukan shucchousuruto.
+      if (
+        surface === "すると" &&
+        tokens[tokens.length - 1]?.end === tokenStart
+      ) {
+        pushToken("する", tokenStart, tokenStart + 2);
+        pushToken("と", tokenStart + 2, tokenEnd);
+        continue;
+      }
+
       // にかかわらず: Intl.Segmenter dapat memecah akhiran menjadi
       // に・か・かわら・ず. Pertahankan pola sebagai "ni kakawarazu".
       if (
