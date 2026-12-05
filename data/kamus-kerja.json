@@ -14342,7 +14342,31 @@
     "type": "Ichidan",
     "jlptLevel": "N5",
     "transitivity": "intransitive",
-    "transitivityNote": "Mengalami kepanikan atau tergesa-gesa."
+    "transitivityNote": "Mengalami kepanikan atau tergesa-gesa.",
+    "examples": [
+      {
+        "ja": "遅れそうだったので、慌てて家を出ました。",
+        "furigana": "{遅|おく}れそうだったので、{慌|あわ}てて{家|いえ}を{出|で}ました。",
+        "translation": "Karena sepertinya akan terlambat, saya buru-buru keluar rumah.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "残業する",
@@ -14352,7 +14376,31 @@
     "type": "Irregular",
     "jlptLevel": "N5",
     "transitivity": "intransitive",
-    "transitivityNote": "Melakukan pekerjaan lembur."
+    "transitivityNote": "Melakukan pekerjaan lembur.",
+    "examples": [
+      {
+        "ja": "昨日は会社で二時間残業しました。",
+        "furigana": "{昨日|きのう}は{会社|かいしゃ}で{二時間|にじかん}{残業|ざんぎょう}しました。",
+        "translation": "Kemarin saya bekerja lembur selama dua jam di perusahaan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "出張する",
@@ -14362,7 +14410,31 @@
     "type": "Irregular",
     "jlptLevel": "N5",
     "transitivity": "intransitive",
-    "transitivityNote": "Pergi untuk urusan pekerjaan."
+    "transitivityNote": "Pergi untuk urusan pekerjaan.",
+    "examples": [
+      {
+        "ja": "父は来週、大阪へ出張します。",
+        "furigana": "{父|ちち}は{来週|らいしゅう}、{大阪|おおさか}へ{出張|しゅっちょう}します。",
+        "translation": "Ayah akan melakukan perjalanan dinas ke Osaka minggu depan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "失礼する",
@@ -14371,7 +14443,20 @@
     "meaning": "bersikap tidak sopan; permisi (meninggalkan tempat)",
     "type": "Irregular",
     "jlptLevel": "N5",
-    "transitivity": "unreviewed"
+    "transitivity": "unreviewed",
+    "examples": [
+      {
+        "ja": "では、先に失礼します。",
+        "furigana": "では、{先|さき}に{失礼|しつれい}します。",
+        "translation": "Kalau begitu, saya permisi lebih dulu.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "持って行く",
@@ -14381,7 +14466,31 @@
     "type": "Godan",
     "jlptLevel": "N5",
     "transitivity": "transitive",
-    "transitivityNote": "Membawa suatu benda ke tempat lain."
+    "transitivityNote": "Membawa suatu benda ke tempat lain.",
+    "examples": [
+      {
+        "ja": "明日は傘を持って行きます。",
+        "furigana": "{明日|あした}は{傘|かさ}を{持|も}って{行|い}きます。",
+        "translation": "Besok saya akan membawa payung.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "心配する",
@@ -14391,7 +14500,38 @@
     "type": "Irregular",
     "jlptLevel": "N5",
     "transitivity": "both",
-    "transitivityNote": "Dapat menyatakan rasa khawatir atau mengkhawatirkan seseorang/sesuatu."
+    "transitivityNote": "Dapat menyatakan rasa khawatir atau mengkhawatirkan seseorang/sesuatu.",
+    "examples": [
+      {
+        "ja": "母は私の帰りを心配しています。",
+        "furigana": "{母|はは}は{私|わたし}の{帰|かえ}りを{心配|しんぱい}しています。",
+        "translation": "Ibu mengkhawatirkan kepulangan saya.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "参加する",
@@ -14401,7 +14541,31 @@
     "type": "Irregular",
     "jlptLevel": "N5",
     "transitivity": "intransitive",
-    "transitivityNote": "Bergabung dalam kegiatan; sasaran biasanya ditandai に."
+    "transitivityNote": "Bergabung dalam kegiatan; sasaran biasanya ditandai に.",
+    "examples": [
+      {
+        "ja": "来月の会議に参加します。",
+        "furigana": "{来月|らいげつ}の{会議|かいぎ}に{参加|さんか}します。",
+        "translation": "Saya akan mengikuti rapat bulan depan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "似合う",
@@ -14411,7 +14575,31 @@
     "type": "Godan",
     "jlptLevel": "N5",
     "transitivity": "intransitive",
-    "transitivityNote": "Sesuatu cocok dengan seseorang atau hal lain."
+    "transitivityNote": "Sesuatu cocok dengan seseorang atau hal lain.",
+    "examples": [
+      {
+        "ja": "その服はあなたによく似合います。",
+        "furigana": "その{服|ふく}はあなたによく{似合|にあ}います。",
+        "translation": "Pakaian itu sangat cocok untukmu.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "売れる",
@@ -14420,7 +14608,31 @@
     "meaning": "terjual; laku",
     "type": "Ichidan",
     "jlptLevel": "N4",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "examples": [
+      {
+        "ja": "この店では、その本がよく売れています。",
+        "furigana": "この{店|みせ}では、その{本|ほん}がよく{売|う}れています。",
+        "translation": "Buku itu laris terjual di toko ini.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "しまう",
@@ -14429,7 +14641,31 @@
     "meaning": "menyimpan; membereskan; menyelesaikan",
     "type": "Godan",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "使った道具を棚にしまいました。",
+        "furigana": "{使|つか}った{道具|どうぐ}を{棚|たな}にしまいました。",
+        "translation": "Saya menyimpan alat yang sudah dipakai ke rak.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "戻す",
@@ -14438,7 +14674,31 @@
     "meaning": "mengembalikan; memulihkan ke keadaan semula",
     "type": "Godan",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "借りた本を図書館に戻しました。",
+        "furigana": "{借|か}りた{本|ほん}を{図書館|としょかん}に{戻|もど}しました。",
+        "translation": "Saya mengembalikan buku yang dipinjam ke perpustakaan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "残す",
@@ -14447,7 +14707,31 @@
     "meaning": "menyisakan; meninggalkan",
     "type": "Godan",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "昼ご飯を少し残しました。",
+        "furigana": "{昼|ひる}ご{飯|はん}を{少|すこ}し{残|のこ}しました。",
+        "translation": "Saya menyisakan sedikit makan siang.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "間に合わせる",
@@ -14456,7 +14740,31 @@
     "meaning": "menyelesaikan tepat waktu; membuat sesuatu cukup untuk kebutuhan",
     "type": "Ichidan",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "締め切りに間に合わせるため、早く始めました。",
+        "furigana": "{締|し}め{切|き}りに{間|ま}に{合|あ}わせるため、{早|はや}く{始|はじ}めました。",
+        "translation": "Saya mulai lebih awal agar selesai sebelum tenggat.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "無理をする",
@@ -14465,7 +14773,31 @@
     "meaning": "memaksakan diri; melakukan sesuatu secara berlebihan",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "examples": [
+      {
+        "ja": "体調が悪いときは、無理をしないでください。",
+        "furigana": "{体調|たいちょう}が{悪|わる}いときは、{無理|むり}をしないでください。",
+        "translation": "Saat kondisi tubuh sedang tidak baik, jangan memaksakan diri.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "避ける",
@@ -14474,7 +14806,31 @@
     "meaning": "menghindari; menjauhi",
     "type": "Ichidan",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "人が多い時間を避けて出かけました。",
+        "furigana": "{人|ひと}が{多|おお}い{時間|じかん}を{避|さ}けて{出|で}かけました。",
+        "translation": "Saya pergi dengan menghindari waktu ketika banyak orang.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "上達する",
@@ -14483,7 +14839,31 @@
     "meaning": "menjadi semakin mahir; mengalami kemajuan keterampilan",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "examples": [
+      {
+        "ja": "毎日練習して、会話が上達しました。",
+        "furigana": "{毎日|まいにち}{練習|れんしゅう}して、{会話|かいわ}が{上達|じょうたつ}しました。",
+        "translation": "Dengan berlatih setiap hari, kemampuan percakapan saya meningkat.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "招待する",
@@ -14492,7 +14872,31 @@
     "meaning": "mengundang",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "友達を誕生日会に招待しました。",
+        "furigana": "{友達|ともだち}を{誕生日会|たんじょうびかい}に{招待|しょうたい}しました。",
+        "translation": "Saya mengundang teman ke pesta ulang tahun.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "発明する",
@@ -14501,7 +14905,31 @@
     "meaning": "menciptakan; menemukan (invensi)",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "その科学者は新しい道具を発明しました。",
+        "furigana": "その{科学者|かがくしゃ}は{新|あたら}しい{道具|どうぐ}を{発明|はつめい}しました。",
+        "translation": "Ilmuwan itu menciptakan alat baru.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "発見する",
@@ -14510,7 +14938,31 @@
     "meaning": "menemukan; mendapati",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "研究者が新しい方法を発見しました。",
+        "furigana": "{研究者|けんきゅうしゃ}が{新|あたら}しい{方法|ほうほう}を{発見|はっけん}しました。",
+        "translation": "Peneliti menemukan metode baru.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "設計する",
@@ -14519,7 +14971,31 @@
     "meaning": "merancang; mendesain",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "兄は新しい家を設計しています。",
+        "furigana": "{兄|あに}は{新|あたら}しい{家|いえ}を{設計|せっけい}しています。",
+        "translation": "Kakak laki-laki saya sedang merancang rumah baru.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "報告する",
@@ -14528,7 +15004,31 @@
     "meaning": "melaporkan; menyampaikan laporan",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "調査の結果を先生に報告しました。",
+        "furigana": "{調査|ちょうさ}の{結果|けっか}を{先生|せんせい}に{報告|ほうこく}しました。",
+        "translation": "Saya melaporkan hasil survei kepada guru.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "確認する",
@@ -14537,7 +15037,31 @@
     "meaning": "memastikan; memeriksa; mengonfirmasi",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "出発する前に、時間を確認してください。",
+        "furigana": "{出発|しゅっぱつ}する{前|まえ}に、{時間|じかん}を{確認|かくにん}してください。",
+        "translation": "Tolong periksa waktunya sebelum berangkat.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "試す",
@@ -14546,7 +15070,31 @@
     "meaning": "mencoba; menguji",
     "type": "Godan",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "新しい方法を試してみました。",
+        "furigana": "{新|あたら}しい{方法|ほうほう}を{試|ため}してみました。",
+        "translation": "Saya mencoba metode baru.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "おっしゃる",
@@ -14555,7 +15103,20 @@
     "meaning": "berkata (bentuk hormat)",
     "type": "Godan",
     "jlptLevel": "N4",
-    "transitivity": "unreviewed"
+    "transitivity": "unreviewed",
+    "examples": [
+      {
+        "ja": "先生がおっしゃったことをメモしました。",
+        "furigana": "{先生|せんせい}がおっしゃったことをメモしました。",
+        "translation": "Saya mencatat hal yang dikatakan guru.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "お目にかかる",
@@ -14564,7 +15125,31 @@
     "meaning": "bertemu (bentuk rendah hati)",
     "type": "Godan",
     "jlptLevel": "N4",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "examples": [
+      {
+        "ja": "先生にお目にかかれて、うれしく思います。",
+        "furigana": "{先生|せんせい}にお{目|め}にかかれて、うれしく{思|おも}います。",
+        "translation": "Saya senang bisa bertemu dengan guru.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "存じる",
@@ -14573,7 +15158,31 @@
     "meaning": "mengetahui; mengenal (bentuk rendah hati)",
     "type": "Ichidan",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "その方のお名前は存じております。",
+        "furigana": "その{方|かた}のお{名前|なまえ}は{存|ぞん}じております。",
+        "translation": "Saya mengetahui nama orang tersebut.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "命令する",
@@ -14582,7 +15191,31 @@
     "meaning": "memerintah; memberikan perintah",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "部長は社員にすぐ戻るよう命令しました。",
+        "furigana": "{部長|ぶちょう}は{社員|しゃいん}にすぐ{戻|もど}るよう{命令|めいれい}しました。",
+        "translation": "Kepala bagian memerintahkan karyawan untuk segera kembali.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "許可する",
@@ -14591,7 +15224,31 @@
     "meaning": "mengizinkan; memberikan izin",
     "type": "Irregular",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "先生は学生に辞書を使うことを許可しました。",
+        "furigana": "{先生|せんせい}は{学生|がくせい}に{辞書|じしょ}を{使|つか}うことを{許可|きょか}しました。",
+        "translation": "Guru mengizinkan siswa menggunakan kamus.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "くださる",
@@ -14600,7 +15257,31 @@
     "meaning": "memberi (bentuk hormat)",
     "type": "Godan",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "先生がこの本をくださいました。",
+        "furigana": "{先生|せんせい}がこの{本|ほん}をくださいました。",
+        "translation": "Guru memberikan buku ini kepada saya.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "やる",
@@ -14609,7 +15290,31 @@
     "meaning": "memberi (kepada orang/hewan yang lebih muda atau akrab); melakukan",
     "type": "Godan",
     "jlptLevel": "N4",
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "examples": [
+      {
+        "ja": "毎朝、犬にえさをやっています。",
+        "furigana": "{毎朝|まいあさ}、{犬|いぬ}にえさをやっています。",
+        "translation": "Setiap pagi saya memberi makan anjing.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "お休みになる",
@@ -14618,7 +15323,31 @@
     "meaning": "tidur/beristirahat (bentuk hormat)",
     "type": "Godan",
     "jlptLevel": "N4",
-    "transitivity": "intransitive"
+    "transitivity": "intransitive",
+    "examples": [
+      {
+        "ja": "先生はもうお休みになりました。",
+        "furigana": "{先生|せんせい}はもうお{休|やす}みになりました。",
+        "translation": "Guru sudah beristirahat.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivityEvidence": "provisional_curriculum_assignment"
   },
   {
     "kanji": "愛する",
@@ -14633,7 +15362,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-41df1c11e3"
+    "sourceEntryId": "openjlpt-41df1c11e3",
+    "examples": [
+      {
+        "ja": "彼は家族を深く愛しています。",
+        "furigana": "{彼|かれ}は{家族|かぞく}を{深|ふか}く{愛|あい}しています。",
+        "translation": "Dia sangat menyayangi keluarganya.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "諦める",
@@ -14648,7 +15399,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-8ff67241d3"
+    "sourceEntryId": "openjlpt-8ff67241d3",
+    "examples": [
+      {
+        "ja": "難しい問題でも、すぐに諦めないでください。",
+        "furigana": "{難|むずか}しい{問題|もんだい}でも、すぐに{諦|あきら}めないでください。",
+        "translation": "Bahkan untuk soal yang sulit, jangan langsung menyerah.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "飽きる",
@@ -14663,7 +15436,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-2d5b06d1fa"
+    "sourceEntryId": "openjlpt-2d5b06d1fa",
+    "examples": [
+      {
+        "ja": "同じ料理を毎日食べて、飽きてしまいました。",
+        "furigana": "{同|おな}じ{料理|りょうり}を{毎日|まいにち}{食|た}べて、{飽|あ}きてしまいました。",
+        "translation": "Saya bosan karena makan masakan yang sama setiap hari.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "預ける",
@@ -14678,7 +15473,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-9092a33de5"
+    "sourceEntryId": "openjlpt-9092a33de5",
+    "examples": [
+      {
+        "ja": "旅行の間、荷物をホテルに預けました。",
+        "furigana": "{旅行|りょこう}の{間|あいだ}、{荷物|にもつ}をホテルに{預|あず}けました。",
+        "translation": "Selama perjalanan, saya menitipkan barang bawaan di hotel.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "与える",
@@ -14693,7 +15510,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-264ec34f18"
+    "sourceEntryId": "openjlpt-264ec34f18",
+    "examples": [
+      {
+        "ja": "この経験は私に大きな影響を与えました。",
+        "furigana": "この{経験|けいけん}は{私|わたし}に{大|おお}きな{影響|えいきょう}を{与|あた}えました。",
+        "translation": "Pengalaman ini memberikan pengaruh besar kepada saya.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "当たる",
@@ -14708,7 +15547,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-0c74b17f50"
+    "sourceEntryId": "openjlpt-0c74b17f50",
+    "examples": [
+      {
+        "ja": "天気予報が当たりました。",
+        "furigana": "{天気予報|てんきよほう}が{当|あ}たりました。",
+        "translation": "Ramalan cuaca itu tepat.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "扱う",
@@ -14723,7 +15584,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-c0dfcb262d"
+    "sourceEntryId": "openjlpt-c0dfcb262d",
+    "examples": [
+      {
+        "ja": "この店では、外国の食品も扱っています。",
+        "furigana": "この{店|みせ}では、{外国|がいこく}の{食品|しょくひん}も{扱|あつか}っています。",
+        "translation": "Toko ini juga menjual produk makanan dari luar negeri.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "現れる",
@@ -14738,7 +15621,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-0ca5c40581"
+    "sourceEntryId": "openjlpt-0ca5c40581",
+    "examples": [
+      {
+        "ja": "空に大きな虹が現れました。",
+        "furigana": "{空|そら}に{大|おお}きな{虹|にじ}が{現|あらわ}れました。",
+        "translation": "Pelangi besar muncul di langit.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "合わせる",
@@ -14753,7 +15658,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-458adfb568"
+    "sourceEntryId": "openjlpt-458adfb568",
+    "examples": [
+      {
+        "ja": "時計の時間を正確に合わせてください。",
+        "furigana": "{時計|とけい}の{時間|じかん}を{正確|せいかく}に{合|あ}わせてください。",
+        "translation": "Tolong sesuaikan waktu pada jam dengan tepat.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "受け取る",
@@ -14768,7 +15695,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-ae7bf4b275"
+    "sourceEntryId": "openjlpt-ae7bf4b275",
+    "examples": [
+      {
+        "ja": "駅で荷物を受け取りました。",
+        "furigana": "{駅|えき}で{荷物|にもつ}を{受|う}け{取|と}りました。",
+        "translation": "Saya menerima barang bawaan di stasiun.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "失う",
@@ -14783,7 +15732,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-13fe04cb12"
+    "sourceEntryId": "openjlpt-13fe04cb12",
+    "examples": [
+      {
+        "ja": "彼は大切な機会を失いました。",
+        "furigana": "{彼|かれ}は{大切|たいせつ}な{機会|きかい}を{失|うしな}いました。",
+        "translation": "Dia kehilangan kesempatan yang berharga.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "移す",
@@ -14798,7 +15769,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-2d11008b0c"
+    "sourceEntryId": "openjlpt-2d11008b0c",
+    "examples": [
+      {
+        "ja": "荷物を別の部屋に移しました。",
+        "furigana": "{荷物|にもつ}を{別|べつ}の{部屋|へや}に{移|うつ}しました。",
+        "translation": "Saya memindahkan barang bawaan ke kamar lain.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "疑う",
@@ -14813,7 +15806,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-60e8b7bc2b"
+    "sourceEntryId": "openjlpt-60e8b7bc2b",
+    "examples": [
+      {
+        "ja": "私はその話を疑っています。",
+        "furigana": "{私|わたし}はその{話|はなし}を{疑|うたが}っています。",
+        "translation": "Saya meragukan cerita itu.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "得る",
@@ -14828,7 +15843,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-8c4965a193"
+    "sourceEntryId": "openjlpt-8c4965a193",
+    "examples": [
+      {
+        "ja": "この経験から多くのことを得ました。",
+        "furigana": "この{経験|けいけん}から{多|おお}くのことを{得|え}ました。",
+        "translation": "Saya memperoleh banyak hal dari pengalaman ini.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "応じる",
@@ -14843,7 +15880,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-0b5703de3f"
+    "sourceEntryId": "openjlpt-0b5703de3f",
+    "examples": [
+      {
+        "ja": "お客様の希望に応じて、予定を変更します。",
+        "furigana": "お{客様|きゃくさま}の{希望|きぼう}に{応|おう}じて、{予定|よてい}を{変更|へんこう}します。",
+        "translation": "Kami akan mengubah jadwal sesuai permintaan pelanggan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "追う",
@@ -14858,7 +15917,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-a2eee93db1"
+    "sourceEntryId": "openjlpt-a2eee93db1",
+    "examples": [
+      {
+        "ja": "子どもはボールを追って走りました。",
+        "furigana": "{子|こ}どもはボールを{追|お}って{走|はし}りました。",
+        "translation": "Anak itu berlari mengejar bola.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "起こる",
@@ -14873,7 +15954,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-45aa3b4b69"
+    "sourceEntryId": "openjlpt-45aa3b4b69",
+    "examples": [
+      {
+        "ja": "昨日、町で大きな事故が起こりました。",
+        "furigana": "{昨日|きのう}、{町|まち}で{大|おお}きな{事故|じこ}が{起|お}こりました。",
+        "translation": "Kemarin terjadi kecelakaan besar di kota.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "加える",
@@ -14888,7 +15991,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-7aaf7b56d7"
+    "sourceEntryId": "openjlpt-7aaf7b56d7",
+    "examples": [
+      {
+        "ja": "最後に塩を少し加えてください。",
+        "furigana": "{最後|さいご}に{塩|しお}を{少|すこ}し{加|くわ}えてください。",
+        "translation": "Terakhir, tambahkan sedikit garam.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "暮らす",
@@ -14903,7 +16028,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-1d220e4cd9"
+    "sourceEntryId": "openjlpt-1d220e4cd9",
+    "examples": [
+      {
+        "ja": "祖父母は田舎で暮らしています。",
+        "furigana": "{祖父母|そふぼ}は{田舎|いなか}で{暮|く}らしています。",
+        "translation": "Kakek dan nenek tinggal di desa.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "繰り返す",
@@ -14918,7 +16065,36 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-c2750be66b"
+    "sourceEntryId": "openjlpt-c2750be66b",
+    "examples": [
+      {
+        "ja": "同じ間違いを繰り返さないようにしてください。",
+        "furigana": "{同|おな}じ{間違|まちが}いを{繰|く}り{返|かえ}さないようにしてください。",
+        "translation": "Tolong jangan mengulangi kesalahan yang sama.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "加わる",
@@ -14933,7 +16109,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-bc1d83a773"
+    "sourceEntryId": "openjlpt-bc1d83a773",
+    "examples": [
+      {
+        "ja": "新しいメンバーがチームに加わりました。",
+        "furigana": "{新|あたら}しいメンバーがチームに{加|くわ}わりました。",
+        "translation": "Anggota baru bergabung dengan tim.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "越える",
@@ -14948,7 +16146,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-5dbb5639ea"
+    "sourceEntryId": "openjlpt-5dbb5639ea",
+    "examples": [
+      {
+        "ja": "この橋を越えると、駅が見えます。",
+        "furigana": "この{橋|はし}を{越|こ}えると、{駅|えき}が{見|み}えます。",
+        "translation": "Setelah melewati jembatan ini, stasiun akan terlihat.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "異なる",
@@ -14963,7 +16183,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-28bac43acc"
+    "sourceEntryId": "openjlpt-28bac43acc",
+    "examples": [
+      {
+        "ja": "国によって習慣が異なります。",
+        "furigana": "{国|くに}によって{習慣|しゅうかん}が{異|こと}なります。",
+        "translation": "Kebiasaan berbeda-beda bergantung pada negara.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "断る",
@@ -14978,7 +16220,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-6cd948ec5d"
+    "sourceEntryId": "openjlpt-6cd948ec5d",
+    "examples": [
+      {
+        "ja": "友達からの誘いを断りました。",
+        "furigana": "{友達|ともだち}からの{誘|さそ}いを{断|ことわ}りました。",
+        "translation": "Saya menolak ajakan dari teman.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "好む",
@@ -14993,7 +16257,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-02122dbf6e"
+    "sourceEntryId": "openjlpt-02122dbf6e",
+    "examples": [
+      {
+        "ja": "父は静かな場所を好みます。",
+        "furigana": "{父|ちち}は{静|しず}かな{場所|ばしょ}を{好|この}みます。",
+        "translation": "Ayah menyukai tempat yang tenang.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "転ぶ",
@@ -15008,7 +16294,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-9c146d3363"
+    "sourceEntryId": "openjlpt-9c146d3363",
+    "examples": [
+      {
+        "ja": "子どもが公園で転びました。",
+        "furigana": "{子|こ}どもが{公園|こうえん}で{転|ころ}びました。",
+        "translation": "Anak itu terjatuh di taman.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "逆らう",
@@ -15023,7 +16331,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-2fe9fb3327"
+    "sourceEntryId": "openjlpt-2fe9fb3327",
+    "examples": [
+      {
+        "ja": "親の意見に逆らうつもりはありません。",
+        "furigana": "{親|おや}の{意見|いけん}に{逆|さか}らうつもりはありません。",
+        "translation": "Saya tidak berniat menentang pendapat orang tua.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "叫ぶ",
@@ -15038,7 +16368,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-af53cba50b"
+    "sourceEntryId": "openjlpt-af53cba50b",
+    "examples": [
+      {
+        "ja": "助けを求めて大声で叫びました。",
+        "furigana": "{助|たす}けを{求|もと}めて{大声|おおごえ}で{叫|さけ}びました。",
+        "translation": "Saya berteriak keras untuk meminta bantuan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "覚ます",
@@ -15053,7 +16405,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-cc270e7f06"
+    "sourceEntryId": "openjlpt-cc270e7f06",
+    "examples": [
+      {
+        "ja": "大きな音で目を覚ましました。",
+        "furigana": "{大|おお}きな{音|おと}で{目|め}を{覚|さ}ましました。",
+        "translation": "Saya terbangun karena suara keras.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "覚める",
@@ -15068,7 +16442,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-9e9186ae73"
+    "sourceEntryId": "openjlpt-9e9186ae73",
+    "examples": [
+      {
+        "ja": "朝早く目が覚めました。",
+        "furigana": "{朝|あさ}{早|はや}く{目|め}が{覚|さ}めました。",
+        "translation": "Saya terbangun pagi-pagi.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "沈む",
@@ -15083,7 +16479,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-0983432238"
+    "sourceEntryId": "openjlpt-0983432238",
+    "examples": [
+      {
+        "ja": "夕日が海に沈んでいきます。",
+        "furigana": "{夕日|ゆうひ}が{海|うみ}に{沈|しず}んでいきます。",
+        "translation": "Matahari terbenam di laut.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "従う",
@@ -15098,7 +16516,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-658adc9590"
+    "sourceEntryId": "openjlpt-658adc9590",
+    "examples": [
+      {
+        "ja": "説明書の指示に従ってください。",
+        "furigana": "{説明書|せつめいしょ}の{指示|しじ}に{従|したが}ってください。",
+        "translation": "Tolong ikuti petunjuk dalam buku panduan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "支払う",
@@ -15113,7 +16553,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-c91a6e26c5"
+    "sourceEntryId": "openjlpt-c91a6e26c5",
+    "examples": [
+      {
+        "ja": "料金は受付で支払ってください。",
+        "furigana": "{料金|りょうきん}は{受付|うけつけ}で{支払|しはら}ってください。",
+        "translation": "Silakan membayar biaya di bagian pendaftaran.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "示す",
@@ -15128,7 +16590,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-bab0ffb17a"
+    "sourceEntryId": "openjlpt-bab0ffb17a",
+    "examples": [
+      {
+        "ja": "このグラフは売上の変化を示しています。",
+        "furigana": "このグラフは{売上|うりあげ}の{変化|へんか}を{示|しめ}しています。",
+        "translation": "Grafik ini menunjukkan perubahan penjualan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "占める",
@@ -15143,7 +16627,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-f797ab74cc"
+    "sourceEntryId": "openjlpt-f797ab74cc",
+    "examples": [
+      {
+        "ja": "この商品は売上全体の三割を占めています。",
+        "furigana": "この{商品|しょうひん}は{売上|うりあげ}{全体|ぜんたい}の{三割|さんわり}を{占|し}めています。",
+        "translation": "Produk ini mencakup 30 persen dari total penjualan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "しゃべる",
@@ -15158,7 +16664,36 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-6b76d0e68b"
+    "sourceEntryId": "openjlpt-6b76d0e68b",
+    "examples": [
+      {
+        "ja": "休み時間に友達としゃべりました。",
+        "furigana": "{休|やす}み{時間|じかん}に{友達|ともだち}としゃべりました。",
+        "translation": "Saya mengobrol dengan teman saat jam istirahat.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      },
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "救う",
@@ -15173,7 +16708,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-5a0d393100"
+    "sourceEntryId": "openjlpt-5a0d393100",
+    "examples": [
+      {
+        "ja": "医師が多くの人を救いました。",
+        "furigana": "{医師|いし}が{多|おお}くの{人|ひと}を{救|すく}いました。",
+        "translation": "Dokter itu menyelamatkan banyak orang.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung",
+        "pattern": "N を V",
+        "note": "Pola pengenalan awal untuk sense transitif pada entri ini. Pelengkap lain dapat muncul sesuai konteks.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "優れる",
@@ -15188,7 +16745,29 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-87985bf157"
+    "sourceEntryId": "openjlpt-87985bf157",
+    "examples": [
+      {
+        "ja": "この製品は性能に優れています。",
+        "furigana": "この{製品|せいひん}は{性能|せいのう}に{優|すぐ}れています。",
+        "translation": "Produk ini unggul dalam hal kinerja.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ],
+    "usagePatterns": [
+      {
+        "particle": "が",
+        "role": "subjek / hal yang mengalami tindakan atau keadaan",
+        "pattern": "N が V",
+        "note": "Pola pengenalan awal untuk sense intransitif pada entri ini. Tujuan, lokasi, atau pihak terkait dapat memakai partikel lain.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
   },
   {
     "kanji": "進める",
@@ -15198,7 +16777,18 @@
     "type": "Ichidan",
     "jlptLevel": "N3",
     "transitivity": "unreviewed",
-    "source": "Fude N3 curriculum"
+    "source": "Fude N3 curriculum",
+    "examples": [
+      {
+        "ja": "計画を少しずつ進めています。",
+        "furigana": "{計画|けいかく}を少しずつ{進|すす}めています。",
+        "translation": "Saya sedang menjalankan rencana itu sedikit demi sedikit.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
   },
   {
     "kanji": "取り組む",
@@ -15208,7 +16798,18 @@
     "type": "Godan",
     "jlptLevel": "N3",
     "transitivity": "unreviewed",
-    "source": "Fude N3 curriculum"
+    "source": "Fude N3 curriculum",
+    "examples": [
+      {
+        "ja": "学生たちは環境問題に取り組んでいます。",
+        "furigana": "{学生|がくせい}たちは{環境問題|かんきょうもんだい}に{取|と}り{組|く}んでいます。",
+        "translation": "Para siswa sedang menangani masalah lingkungan.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
   },
   {
     "kanji": "除く",
@@ -15218,6 +16819,17 @@
     "type": "Godan",
     "jlptLevel": "N3",
     "transitivity": "unreviewed",
-    "source": "Fude N3 curriculum"
+    "source": "Fude N3 curriculum",
+    "examples": [
+      {
+        "ja": "この料金には税金を除いた金額が表示されています。",
+        "furigana": "この{料金|りょうきん}には{税金|ぜいきん}を{除|のぞ}いた{金額|きんがく}が{表示|ひょうじ}されています。",
+        "translation": "Pada biaya ini ditampilkan jumlah yang belum termasuk pajak.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat Jepang dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
   }
 ]
