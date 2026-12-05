@@ -8516,6 +8516,206 @@
       "formula": "[Kata Benda] + に基づいて + [tindakan/keputusan]。<br>[Kata Benda] + に基づく + [Kata Benda]。",
       "register": "Formal / tertulis",
       "registerNote": "Formal; lazim dalam tulisan, laporan, dan penjelasan resmi."
+    },
+    {
+      "id": "n3-b5-358",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + こそ — justru ...; ...lah (penegasan)",
+      "meaning": "justru ...; inilah ... yang benar-benar ...; penegasan kuat",
+      "formula": "[Kata Benda/topik yang ingin ditekankan] + こそ。<br>Sering dipakai bersama 今度・今年・あなた・これ, dan sebagainya.",
+      "register": "Netral; sering muncul dalam percakapan, slogan, dan tulisan.",
+      "registerNote": "Netral; sering muncul dalam percakapan, slogan, dan tulisan."
+    },
+    {
+      "id": "n3-b5-359",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kalimat bentuk biasa + からこそ — justru karena ...",
+      "meaning": "justru karena ...; tepat karena alasan itulah ...",
+      "formula": "[Kata Kerja/Kata Sifat-い bentuk biasa] + からこそ。<br>[Kata Benda/Kata Sifat-な] + だからこそ。",
+      "register": "Netral; sering dipakai dalam percakapan maupun tulisan.",
+      "registerNote": "Netral; sering dipakai dalam percakapan maupun tulisan."
+    },
+    {
+      "id": "n3-b5-360",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kalimat bentuk biasa + ばかりでなく — bukan hanya ..., tetapi juga ...",
+      "meaning": "bukan hanya ... tetapi juga ...; tidak saja ..., bahkan ...",
+      "formula": "[Kata Kerja/Kata Sifat-い bentuk biasa] + ばかりでなく。<br>[Kata Benda/Kata Sifat-な] + である + ばかりでなく。<br>Bagian kedua sering diikuti も.",
+      "register": "Netral hingga formal; cukup sering muncul dalam tulisan.",
+      "registerNote": "Netral hingga formal; cukup sering muncul dalam tulisan."
+    },
+    {
+      "id": "n3-b5-361",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + はもちろん — ..., tentu saja ... juga",
+      "meaning": "..., tentu saja ... juga; bukan hanya ..., tetapi ... pun",
+      "formula": "[Hal utama] + はもちろん、[hal tambahan] + も ...。<br>Bagian pertama dianggap sudah sewajarnya, lalu pembicara menambahkan hal lain.",
+      "register": "Netral; dapat digunakan dalam percakapan dan tulisan.",
+      "registerNote": "Netral; dapat digunakan dalam percakapan dan tulisan."
+    },
+    {
+      "id": "n3-b5-362",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kalimat bentuk biasa + 上に — selain ..., ditambah lagi ...",
+      "meaning": "selain ...; ditambah lagi ...; bukan hanya ..., tetapi juga ...",
+      "formula": "[Kata Kerja/Kata Sifat-い bentuk biasa] + 上に。<br>[Kata Sifat-な] + な + 上に。<br>[Kata Benda] + である + 上に。",
+      "register": "Netral hingga formal.",
+      "registerNote": "Netral hingga formal."
+    },
+    {
+      "id": "n3-b5-363",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + といった + Kata Benda — seperti ..., dan sejenisnya",
+      "meaning": "seperti ...; ... dan sejenisnya",
+      "formula": "[Contoh A・B・C] + といった + [kelompok/kategori umum]。<br>Sering dipakai setelah beberapa contoh untuk menyebut kategori yang lebih luas.",
+      "register": "Netral; sering ditemukan dalam tulisan dan penjelasan.",
+      "registerNote": "Netral; sering ditemukan dalam tulisan dan penjelasan."
+    },
+    {
+      "id": "n3-b5-364",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + を中心に — berpusat pada ...; dengan ... sebagai pusat",
+      "meaning": "berpusat pada ...; dengan ... sebagai pusat; terutama ...",
+      "formula": "[Orang/kegiatan/tempat utama] + を中心に（して）+ [kegiatan/keadaan]。<br>Untuk menerangkan kata benda: [N] + を中心とした + [N].",
+      "register": "Netral hingga formal; umum dalam laporan dan penjelasan kegiatan.",
+      "registerNote": "Netral hingga formal; umum dalam laporan dan penjelasan kegiatan."
+    },
+    {
+      "id": "n3-b5-365",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + をきっかけに — dengan ... sebagai pemicu/titik awal",
+      "meaning": "berawal dari ...; dipicu oleh ...; menjadikan ... sebagai kesempatan untuk mulai",
+      "formula": "[Kata Benda] + をきっかけに（して）。<br>[Kalimat bentuk biasa] + のをきっかけに。",
+      "register": "Netral; sangat umum dalam percakapan dan tulisan.",
+      "registerNote": "Netral; sangat umum dalam percakapan dan tulisan."
+    },
+    {
+      "id": "n3-b5-366",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kalimat bentuk biasa + どころか — bukan hanya tidak ..., bahkan ...; jauh dari ...",
+      "meaning": "bukan hanya tidak ... tetapi justru ...; jauh dari ...; apalagi ...",
+      "formula": "[Kata Kerja/Kata Sifat bentuk biasa] + どころか。<br>[Kata Benda] + どころか。<br>Bagian sesudahnya sering menunjukkan keadaan yang jauh berbeda atau lebih kuat.",
+      "register": "Netral; dapat terasa tegas tergantung konteks.",
+      "registerNote": "Netral; dapat terasa tegas tergantung konteks."
+    },
+    {
+      "id": "n3-b5-367",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Kerja bentuk kamus + どころではない — bukan waktunya/keadaannya untuk ...",
+      "meaning": "bukan waktunya untuk ...; tidak dalam keadaan yang memungkinkan untuk ...",
+      "formula": "[Kata Kerja bentuk kamus] + どころではない。<br>[Kata Benda] + どころではない。",
+      "register": "Netral; umum dalam percakapan.",
+      "registerNote": "Netral; umum dalam percakapan."
+    },
+    {
+      "id": "n3-b5-368",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kalimat biasa + というより — bukan ... melainkan lebih tepat ...",
+      "meaning": "bukan ... melainkan lebih tepat disebut ...; daripada mengatakan ..., lebih tepat ...",
+      "formula": "[Kata Benda/Kata Sifat/Kata Kerja] + というより + [ungkapan yang lebih tepat]。",
+      "register": "Netral; sering digunakan dalam percakapan.",
+      "registerNote": "Netral; sering digunakan dalam percakapan."
+    },
+    {
+      "id": "n3-b5-369",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Kerja bentuk kamus + くらいなら — daripada ..., lebih baik ...",
+      "meaning": "daripada ... (yang tidak diinginkan), lebih baik ...",
+      "formula": "[Kata Kerja bentuk kamus] + くらいなら、[pilihan lain] + ほうがいい。<br>Sering dipakai ketika pembicara menilai tindakan pertama sangat tidak diinginkan.",
+      "register": "Netral; umum dalam percakapan.",
+      "registerNote": "Netral; umum dalam percakapan."
+    },
+    {
+      "id": "n3-b5-370",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda/Kata Kerja bentuk kamus + に限る — yang terbaik adalah ...",
+      "meaning": "tidak ada yang lebih baik daripada ...; paling baik ...",
+      "formula": "[Kata Benda] + に限る。<br>[Kata Kerja bentuk kamus] + に限る。<br>Dalam penggunaan ini, pola menyatakan pilihan yang paling disukai atau dianggap paling baik.",
+      "register": "Netral; sering dipakai dalam percakapan.",
+      "registerNote": "Netral; sering dipakai dalam percakapan."
+    },
+    {
+      "id": "n3-b5-371",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + に限って — justru pada ...; khusus ...",
+      "meaning": "justru pada saat ...; khusus untuk ...; kalau ... pasti tidak ... (bergantung konteks)",
+      "formula": "[Waktu/orang/keadaan tertentu] + に限って。<br>Dapat menyatakan kejadian yang ironisnya terjadi tepat pada waktu tertentu, atau keyakinan khusus tentang seseorang.",
+      "register": "Netral; sangat umum dalam percakapan.",
+      "registerNote": "Netral; sangat umum dalam percakapan."
+    },
+    {
+      "id": "n3-b5-372",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + にかけては — kalau menyangkut ...; dalam hal ...",
+      "meaning": "kalau menyangkut ...; dalam hal ...; mengenai kemampuan ...",
+      "formula": "[Bidang/kemampuan tertentu] + にかけては + [penilaian/keunggulan]。<br>Biasanya digunakan ketika membicarakan kemampuan atau keahlian.",
+      "register": "Netral; sering dipakai dalam percakapan.",
+      "registerNote": "Netral; sering dipakai dalam percakapan."
+    },
+    {
+      "id": "n3-b5-373",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + を問わず — tanpa memandang ...; terlepas dari ...",
+      "meaning": "tanpa memandang ...; terlepas dari ...; tidak membedakan ...",
+      "formula": "[Kategori/keadaan] + を<ruby>問<rt>と</rt></ruby>わず + [pernyataan yang berlaku umum]。<br>Sering digunakan bersama 年齢・性別・国籍・経験.",
+      "register": "Formal; sering muncul dalam pengumuman, formulir, dan tulisan.",
+      "registerNote": "Formal; sering muncul dalam pengumuman, formulir, dan tulisan."
+    },
+    {
+      "id": "n3-b5-374",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda/Kalimat + にかかわらず — terlepas dari ...; apakah ... atau tidak",
+      "meaning": "terlepas dari ...; tanpa memandang ...; entah ... atau tidak",
+      "formula": "[Kata Benda] + にかかわらず。<br>[Kata Kerja bentuk biasa + かどうか] + にかかわらず。<br>Sering dipakai untuk menyatakan bahwa hasil atau aturan tidak berubah.",
+      "register": "Netral hingga formal.",
+      "registerNote": "Netral hingga formal."
+    },
+    {
+      "id": "n3-b5-375",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda/Kata Kerja bentuk kamus + に際して — pada saat ...; dalam rangka ...",
+      "meaning": "pada saat ...; dalam rangka ...; ketika menghadapi suatu kesempatan penting",
+      "formula": "[Kata Benda] + に<ruby>際<rt>さい</rt></ruby>して。<br>[Kata Kerja bentuk kamus] + に<ruby>際<rt>さい</rt></ruby>して。<br>Bentuk sebelum kata benda: に際しての + [Kata Benda].",
+      "register": "Formal; lazim dalam sambutan, pengumuman, dan tulisan resmi.",
+      "registerNote": "Formal; lazim dalam sambutan, pengumuman, dan tulisan resmi."
+    },
+    {
+      "id": "n3-b5-376",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda/Kata Kerja bentuk kamus + にあたって — ketika akan ...; dalam rangka memulai ...",
+      "meaning": "ketika akan ...; dalam rangka ...; pada awal pelaksanaan ...",
+      "formula": "[Kata Benda] + にあたって。<br>[Kata Kerja bentuk kamus] + にあたって。<br>Bentuk sebelum kata benda: にあたっての + [Kata Benda].",
+      "register": "Formal hingga netral; banyak dipakai dalam sambutan dan penjelasan resmi.",
+      "registerNote": "Formal hingga netral; banyak dipakai dalam sambutan dan penjelasan resmi."
+    },
+    {
+      "id": "n3-b5-377",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda/Kata Kerja bentuk kamus + に先立って — sebelum ...; mendahului ...",
+      "meaning": "sebelum ...; mendahului ...; sebagai langkah persiapan sebelum ...",
+      "formula": "[Kata Benda] + に<ruby>先立<rt>さきだ</rt></ruby>って。<br>[Kata Kerja bentuk kamus] + に<ruby>先立<rt>さきだ</rt></ruby>って。<br>Bentuk sebelum kata benda: に先立つ + [Kata Benda].",
+      "register": "Formal; sering dipakai dalam berita, pengumuman, dan tulisan.",
+      "registerNote": "Formal; sering dipakai dalam berita, pengumuman, dan tulisan."
     }
   ]
 }
