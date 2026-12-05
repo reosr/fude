@@ -289,6 +289,11 @@ const corpusRegressionTests = [
     expected: "kare wa nagai aida butai de ensou o tsuzuke, kyonen intai shita.",
   },
   {
+    name: "今日中 is one lexical compound in romaji",
+    surface: "仕事が多すぎて、今日中にはやり切れない。",
+    expected: "shigoto ga oosugite, kyoujuu ni wa yarikirenai.",
+  },
+  {
     name: "明るさ keeps its lexical reading as one adjective noun",
     surface: "二つの色はよく似ているが、明るさが少し微妙に違う。",
     expected: "futatsu no iro wa yoku nite iru ga, akarusa ga sukoshi bimyou ni chigau.",
