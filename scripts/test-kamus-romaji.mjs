@@ -25,6 +25,7 @@ const SOURCES = [
 const PREFERRED_ROMAJI_BY_KANA = new Map([
   ["こんにちは", "konnichiwa"],
   ["こんばんは", "konbanwa"],
+  ["はつか", "hatsuka"],
   ["ファックス", "fakkusu"],
   ["ファックスする", "fakkusu suru"],
   ["フォーク", "fooku"],
