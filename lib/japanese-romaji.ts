@@ -709,10 +709,10 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
 
       // はし／はしれ di awal klausa adalah kata leksikal (hashi/hashire),
       // bukan partikel topik wa + kata berikutnya.
-      const previousToken = tokens[tokens.length - 1];
+      const precedingToken = tokens[tokens.length - 1];
       if (
         surface === "は" &&
-        (!previousToken || previousToken.punctuation) &&
+        (!precedingToken || precedingToken.punctuation) &&
         raw[index + 1] &&
         /^[ぁ-ゖァ-ヺー]+$/u.test(raw[index + 1].segment) &&
         tokenEnd === start + raw[index + 1].index
