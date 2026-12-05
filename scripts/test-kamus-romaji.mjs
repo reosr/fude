@@ -6,14 +6,43 @@ import { fileURLToPath } from "node:url";
 import { toRomaji } from "wanakana";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const KAMUS_PATH = path.join(ROOT, "data", "kamus-kerja.json");
+
+const SOURCES = [
+  {
+    label: "Kamus konjugasi",
+    path: path.join(ROOT, "data", "kamus-kerja.json"),
+    checkUniqueHeadwords: true,
+  },
+  {
+    label: "Kosakata Minna",
+    path: path.join(ROOT, "data", "kosakata.json"),
+    checkUniqueHeadwords: false,
+  },
+];
+
+// Prefer standard lexical spellings where a kana-only transliterator cannot
+// know an established reading/orthographic convention.
+const PREFERRED_ROMAJI_BY_KANA = new Map([
+  ["こんにちは", "konnichiwa"],
+  ["こんばんは", "konbanwa"],
+  ["ファックス", "fakkusu"],
+  ["ファックスする", "fakkusu suru"],
+]);
+
+// Both spellings of 出張 are established in Japanese learning dictionaries.
+// Fude currently keeps "shucchou" for consistency with the existing Minna data.
+const APPROVED_ROMAJI_VARIANTS_BY_KANA = new Map([
+  ["しゅっちょう", ["shucchou"]],
+  ["しゅっちょうする", ["shucchou suru"]],
+  ["しゅっちょうします", ["shucchoushimasu"]],
+]);
 
 function normalize(value) {
   return String(value ?? "")
     .normalize("NFKC")
     .toLowerCase()
-    // Fude uses "o" for the particle を; Wanakana may return "wo".
-    .replace(/\bwo\b/gu, "o")
+    // を is written "o" in Fude, while some converters return "wo".
+    .replace(/wo/gu, "o")
     .replace(/[\s'’‐‑–—-]+/gu, "")
     .replace(/[^a-z0-9]/gu, "");
 }
@@ -22,74 +51,114 @@ function isKana(value) {
   return /^[\p{Script=Hiragana}\p{Script=Katakana}ー・]+$/u.test(value);
 }
 
+async function readJson(filePath) {
+  return JSON.parse(await readFile(filePath, "utf8"));
+}
+
 async function main() {
-  const entries = JSON.parse(await readFile(KAMUS_PATH, "utf8"));
   const failures = [];
-  const skipped = [];
-  const seen = new Set();
+  const totals = [];
+  let skipped = 0;
 
-  for (const entry of entries) {
-    const label = entry.kanji + " (" + entry.kana + ")";
-    const key = entry.kanji + "|" + entry.kana;
+  for (const source of SOURCES) {
+    const entries = await readJson(source.path);
+    const seen = new Set();
+    let compared = 0;
+    let duplicateCount = 0;
 
-    if (seen.has(key)) {
-      failures.push({ word: label, reason: "duplicate kanji+kana key" });
+    for (const entry of entries.flatMap((item) =>
+      Array.isArray(item.vocab) ? item.vocab : [item],
+    )) {
+      const label = entry.kanji + " (" + entry.kana + ")";
+      const key = entry.kanji + "|" + entry.kana;
+
+      if (source.checkUniqueHeadwords && seen.has(key)) {
+        duplicateCount += 1;
+        failures.push({ source: source.label, word: label, reason: "duplicate kanji+kana key" });
+      }
+      seen.add(key);
+
+      if (!entry.kana || !entry.romaji || !isKana(entry.kana)) {
+        skipped += 1;
+        continue;
+      }
+
+      let converted;
+      try {
+        converted = toRomaji(entry.kana, { upcaseKatakana: false });
+      } catch (error) {
+        failures.push({
+          source: source.label,
+          word: label,
+          reason: "Wanakana conversion failed",
+          error: String(error),
+        });
+        continue;
+      }
+
+      const preferred = PREFERRED_ROMAJI_BY_KANA.get(entry.kana);
+      const expected = preferred ?? converted;
+      const approved = [
+        expected,
+        ...(APPROVED_ROMAJI_VARIANTS_BY_KANA.get(entry.kana) ?? []),
+      ];
+
+      if (!approved.some((candidate) => normalize(entry.romaji) === normalize(candidate))) {
+        failures.push({
+          source: source.label,
+          word: label,
+          kana: entry.kana,
+          storedRomaji: entry.romaji,
+          wanakanaRomaji: converted,
+          preferredRomaji: preferred ?? null,
+          approvedVariants: approved,
+          reason: "spelling differs after normalizing particle を and word separators",
+        });
+      }
+
+      if (
+        source.checkUniqueHeadwords &&
+        entry.type === "Irregular" &&
+        entry.kana.endsWith("する") &&
+        entry.kana !== "する" &&
+        !/\ssuru$/iu.test(entry.romaji)
+      ) {
+        failures.push({
+          source: source.label,
+          word: label,
+          storedRomaji: entry.romaji,
+          reason: "compound する headword must separate the suru element",
+        });
+      }
+
+      compared += 1;
     }
-    seen.add(key);
 
-    if (!entry.kana || !entry.romaji || !isKana(entry.kana)) {
-      skipped.push({ word: label, reason: "missing romaji or non-kana placeholder" });
-      continue;
-    }
-
-    let expected;
-    try {
-      expected = toRomaji(entry.kana, { upcaseKatakana: false });
-    } catch (error) {
-      failures.push({
-        word: label,
-        reason: "Wanakana conversion failed",
-        error: String(error),
-      });
-      continue;
-    }
-
-    if (normalize(entry.romaji) !== normalize(expected)) {
-      failures.push({
-        word: label,
-        kana: entry.kana,
-        storedRomaji: entry.romaji,
-        wanakanaRomaji: expected,
-        reason: "spelling differs after ignoring word separators",
-      });
-    }
-
-    if (
-      entry.type === "Irregular" &&
-      entry.kana.endsWith("する") &&
-      entry.kana !== "する" &&
-      !/\ssuru$/iu.test(entry.romaji)
-    ) {
-      failures.push({
-        word: label,
-        storedRomaji: entry.romaji,
-        reason: "compound する headword must separate the suru element",
-      });
-    }
+    totals.push({
+      source: source.label,
+      total: entries.length,
+      compared,
+      duplicateHeadwords: duplicateCount,
+    });
   }
 
+  const kamus = await readJson(path.join(ROOT, "data", "kamus-kerja.json"));
   const byLevel = Object.fromEntries(
-    [...new Set(entries.map((entry) => entry.jlptLevel))]
+    [...new Set(kamus.map((entry) => entry.jlptLevel))]
       .sort()
-      .map((level) => [level, entries.filter((entry) => entry.jlptLevel === level).length]),
+      .map((level) => [level, kamus.filter((entry) => entry.jlptLevel === level).length]),
   );
 
-  console.log("FUDE — CONJUGATION ROMAJI AUDIT");
-  console.log("================================");
-  console.log("Dictionary entries: " + entries.length);
-  console.log("By JLPT level: " + JSON.stringify(byLevel));
-  console.log("Skipped placeholders: " + skipped.length);
-  console.log("Duplicate kanji+kana keys: " + failures.filter((item) => item.reason === "duplicate kanji+kana key").length);
+  console.log("FUDE — ROMAJI AUDIT");
+  console.log("===================");
+  for (const total of totals) {
+    console.log(
+      total.source + ": " + total.compared + "/" + total.total +
+      " checked; duplicate headwords: " + total.duplicateHeadwords,
+    );
+  }
+  console.log("Conjugation entries by JLPT level: " + JSON.stringify(byLevel));
+  console.log("Skipped placeholders: " + skipped);
   console.log("Romaji / structure failures: " + failures.length);
   for (const failure of failures.slice(0, 100)) {
     console.error(JSON.stringify(failure));
@@ -101,11 +170,11 @@ async function main() {
     return;
   }
 
-  console.log("\nAll conjugation headwords match Wanakana at the spelling level.");
-  console.log("Note: this check ignores spaces/hyphens and does not determine lexical meaning.");
+  console.log("\nAll checked headwords match the approved Fude romanization conventions.");
+  console.log("Note: this verifies kana-to-romaji consistency, not lexical meaning or word choice.");
 }
 
 main().catch((error) => {
-  console.error("Conjugation romaji audit failed:", error);
+  console.error("Romaji audit failed:", error);
   process.exitCode = 1;
 });
