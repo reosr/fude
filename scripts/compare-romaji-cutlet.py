@@ -34,6 +34,42 @@ def flatten(value: str) -> str:
     return re.sub(r"[^a-z0-9]", "", normalize(value))
 
 
+def compare_surface_reference(candidate: str, surface_reference: str | None) -> str:
+    """Cross-check Cutlet's kana result against the original kanji surface.
+
+    This is diagnostic only: kanji-to-reading conversion may select a different
+    valid reading (e.g. 日本語), so it must never override the supplied furigana.
+    """
+    if not surface_reference:
+        return "UNAVAILABLE"
+    if normalize(candidate) == normalize(surface_reference):
+        return "MATCH_EXACT"
+    if flatten(candidate) == flatten(surface_reference):
+        return "MATCH_WORD_BOUNDARIES"
+    return "DIFFERS"
+
+
+PREFERRED_ROMAJI_BY_KANA = {
+    "こんにちは": "konnichiwa",
+    "こんばんは": "konbanwa",
+    "はつか": "hatsuka",
+}
+APPROVED_ROMAJI_VARIANTS_BY_KANA = {
+    "しゅっちょう": {"shucchou"},
+    "しゅっちょうする": {"shucchou suru"},
+    "しゅっちょうします": {"shucchoushimasu"},
+}
+
+
+def is_approved_lexical_spelling(kana: str, manual: str) -> bool:
+    normalized_manual = flatten(manual)
+    preferred = PREFERRED_ROMAJI_BY_KANA.get(kana)
+    approved = set(APPROVED_ROMAJI_VARIANTS_BY_KANA.get(kana, set()))
+    if preferred:
+        approved.add(preferred)
+    return any(normalized_manual == flatten(value) for value in approved)
+
+
 def is_plain_japanese_kana(value: str) -> bool:
     return bool(value) and not re.search(
         r"[^ぁ-ゖァ-ヺー・\s。、！？!?「」『』（）()]", value
@@ -62,6 +98,15 @@ def main() -> int:
     vocabulary_spacing = 0
     vocabulary_spelling = 0
     vocabulary_skipped = 0
+    approved_vocabulary_spellings = 0
+    automatic_surface_checks = {
+        "MATCH_EXACT": 0, "MATCH_WORD_BOUNDARIES": 0,
+        "DIFFERS": 0, "UNAVAILABLE": 0,
+    }
+    vocabulary_surface_checks = {
+        "MATCH_EXACT": 0, "MATCH_WORD_BOUNDARIES": 0,
+        "DIFFERS": 0, "UNAVAILABLE": 0,
+    }
 
     for row in source.get("examples", []):
         kana = row.get("kana")
@@ -92,6 +137,8 @@ def main() -> int:
 
         fude_normalized = normalize(fude)
         reference_normalized = normalize(reference)
+        surface_check = compare_surface_reference(fude, surface_reference)
+        automatic_surface_checks[surface_check] += 1
         if fude_normalized == reference_normalized:
             automatic_exact += 1
             continue
@@ -111,6 +158,7 @@ def main() -> int:
             "fudeNormalized": fude_normalized,
             "cutletNormalized": reference_normalized,
             "difference": difference,
+            "surfaceCrossCheck": surface_check,
         })
 
     for row in source.get("vocabulary", []):
@@ -141,8 +189,17 @@ def main() -> int:
 
         manual_normalized = normalize(manual)
         reference_normalized = normalize(reference)
+        surface_check = compare_surface_reference(manual, surface_reference)
+        vocabulary_surface_checks[surface_check] += 1
         if manual_normalized == reference_normalized:
             vocabulary_exact += 1
+            continue
+        # These readings are lexical/orthographic conventions already covered
+        # by the dedicated Wanakana audit; Cutlet's kana tokenizer is not the
+        # authority for them (e.g. greetings and 出張).
+        if is_approved_lexical_spelling(kana, manual):
+            vocabulary_exact += 1
+            approved_vocabulary_spellings += 1
             continue
 
         if flatten(manual) == flatten(reference):
@@ -160,6 +217,7 @@ def main() -> int:
             "manualNormalized": manual_normalized,
             "cutletNormalized": reference_normalized,
             "difference": difference,
+            "surfaceCrossCheck": surface_check,
         })
 
     summary = {
@@ -167,10 +225,13 @@ def main() -> int:
         "automaticExactMatches": automatic_exact,
         "automaticWordBoundaryDifferences": automatic_spacing,
         "automaticSpellingDifferences": automatic_spelling,
+        "automaticSurfaceCrossCheck": automatic_surface_checks,
         "curatedVocabularyCompared": vocabulary_exact + vocabulary_spacing + vocabulary_spelling,
+        "curatedVocabularyApprovedLexicalVariants": approved_vocabulary_spellings,
         "curatedVocabularyExactMatches": vocabulary_exact,
         "curatedVocabularyWordBoundaryDifferences": vocabulary_spacing,
         "curatedVocabularySpellingDifferences": vocabulary_spelling,
+        "curatedVocabularySurfaceCrossCheck": vocabulary_surface_checks,
         "curatedVocabularySkipped": vocabulary_skipped,
         "examplesSkippedByExporter": source.get("metrics", {}).get("skippedExamples", 0),
     }
@@ -195,11 +256,14 @@ def main() -> int:
     print("Contoh otomatis dibandingkan: " + str(summary["automaticExamplesCompared"]))
     print("  Sama persis setelah normalisasi: " + str(automatic_exact))
     print("  Beda batas kata/spasi: " + str(automatic_spacing))
-    print("  Beda susunan ejaan: " + str(automatic_spelling))
+    print("  Beda susunan ejaan (perlu ditinjau, bukan verdict otomatis): " + str(automatic_spelling))
+    print("  Pemeriksaan tambahan dari tulisan kanji: " + json.dumps(automatic_surface_checks, ensure_ascii=False))
     print("Kosakata manual dibandingkan: " + str(summary["curatedVocabularyCompared"]))
     print("  Sama persis setelah normalisasi: " + str(vocabulary_exact))
     print("  Beda batas kata/spasi: " + str(vocabulary_spacing))
     print("  Beda susunan ejaan: " + str(vocabulary_spelling))
+    print("  Variasi leksikal yang sudah disetujui: " + str(approved_vocabulary_spellings))
+    print("  Pemeriksaan tambahan dari tulisan kanji: " + json.dumps(vocabulary_surface_checks, ensure_ascii=False))
     print("Kosakata dilewati (placeholder/non-kana): " + str(vocabulary_skipped))
     print("Contoh dilewati exporter: " + str(summary["examplesSkippedByExporter"]))
     print("Laporan lengkap: " + str(output_path))
