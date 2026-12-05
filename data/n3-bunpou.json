@@ -10914,5 +10914,501 @@
         "meaning": "bakat; kemampuan alami"
       }
     ]
+  },
+  {
+    "bab": 12,
+    "level": "N3",
+    "title": "Kosakata N3 4: Pendidikan, Pekerjaan, dan Kehidupan",
+    "tips": "Paket ini berisi kosakata tentang pendidikan, pekerjaan, layanan, kehidupan masyarakat, dan aktivitas sehari-hari. Perhatikan perbedaan kata yang mirip, misalnya 支給 (pemberian tunjangan) dan 支出 (pengeluaran), serta 信用 dan 信頼 yang sama-sama berhubungan dengan kepercayaan.",
+    "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "参考",
+        "kana": "さんこう",
+        "romaji": "sankou",
+        "meaning": "referensi; acuan; bahan pertimbangan"
+      },
+      {
+        "kanji": "酸素",
+        "kana": "さんそ",
+        "romaji": "sanso",
+        "meaning": "oksigen"
+      },
+      {
+        "kanji": "詩",
+        "kana": "し",
+        "romaji": "shi",
+        "meaning": "puisi; syair"
+      },
+      {
+        "kanji": "幸せ",
+        "kana": "しあわせ",
+        "romaji": "shiawase",
+        "meaning": "kebahagiaan; bahagia"
+      },
+      {
+        "kanji": "直に",
+        "kana": "じかに",
+        "romaji": "jikani",
+        "meaning": "secara langsung; tanpa perantara"
+      },
+      {
+        "kanji": "しかも",
+        "kana": "しかも",
+        "romaji": "shikamo",
+        "meaning": "terlebih lagi; bahkan; selain itu"
+      },
+      {
+        "kanji": "直",
+        "kana": "じき",
+        "romaji": "jiki",
+        "meaning": "segera; tidak lama lagi"
+      },
+      {
+        "kanji": "支給",
+        "kana": "しきゅう",
+        "romaji": "shikyuu",
+        "meaning": "pemberian; pembayaran tunjangan"
+      },
+      {
+        "kanji": "刺激",
+        "kana": "しげき",
+        "romaji": "shigeki",
+        "meaning": "rangsangan; dorongan; stimulus"
+      },
+      {
+        "kanji": "支出",
+        "kana": "ししゅつ",
+        "romaji": "shishutsu",
+        "meaning": "pengeluaran; biaya yang dikeluarkan"
+      },
+      {
+        "kanji": "自身",
+        "kana": "じしん",
+        "romaji": "jishin",
+        "meaning": "diri sendiri"
+      },
+      {
+        "kanji": "次第",
+        "kana": "しだい",
+        "romaji": "shidai",
+        "meaning": "urutan; keadaan; tergantung pada"
+      },
+      {
+        "kanji": "したがって",
+        "kana": "したがって",
+        "romaji": "shitagatte",
+        "meaning": "oleh karena itu; dengan demikian"
+      },
+      {
+        "kanji": "質",
+        "kana": "しつ",
+        "romaji": "shitsu",
+        "meaning": "mutu; kualitas; sifat"
+      },
+      {
+        "kanji": "失業",
+        "kana": "しつぎょう",
+        "romaji": "shitsugyou",
+        "meaning": "pengangguran; kehilangan pekerjaan"
+      },
+      {
+        "kanji": "じっと",
+        "kana": "じっと",
+        "romaji": "jitto",
+        "meaning": "diam-diam; tanpa bergerak; dengan saksama"
+      },
+      {
+        "kanji": "実に",
+        "kana": "じつに",
+        "romaji": "jitsuni",
+        "meaning": "sungguh; benar-benar; memang"
+      },
+      {
+        "kanji": "失望",
+        "kana": "しつぼう",
+        "romaji": "shitsubou",
+        "meaning": "kekecewaan; rasa kecewa"
+      },
+      {
+        "kanji": "指導",
+        "kana": "しどう",
+        "romaji": "shidou",
+        "meaning": "bimbingan; pengarahan"
+      },
+      {
+        "kanji": "芝居",
+        "kana": "しばい",
+        "romaji": "shibai",
+        "meaning": "drama; pertunjukan teater"
+      },
+      {
+        "kanji": "支払",
+        "kana": "しはらい",
+        "romaji": "shiharai",
+        "meaning": "pembayaran"
+      },
+      {
+        "kanji": "自慢",
+        "kana": "じまん",
+        "romaji": "jiman",
+        "meaning": "kebanggaan; membanggakan diri"
+      },
+      {
+        "kanji": "事務",
+        "kana": "じむ",
+        "romaji": "jimu",
+        "meaning": "pekerjaan administrasi; urusan kantor"
+      },
+      {
+        "kanji": "じゃあ",
+        "kana": "じゃあ",
+        "romaji": "jaa",
+        "meaning": "kalau begitu; baiklah"
+      },
+      {
+        "kanji": "週",
+        "kana": "しゅう",
+        "romaji": "shuu",
+        "meaning": "minggu"
+      },
+      {
+        "kanji": "周囲",
+        "kana": "しゅうい",
+        "romaji": "shuui",
+        "meaning": "sekitar; lingkungan sekeliling"
+      },
+      {
+        "kanji": "収穫",
+        "kana": "しゅうかく",
+        "romaji": "shuukaku",
+        "meaning": "panen; hasil panen"
+      },
+      {
+        "kanji": "渋滞",
+        "kana": "じゅうたい",
+        "romaji": "juutai",
+        "meaning": "kemacetan; kepadatan lalu lintas"
+      },
+      {
+        "kanji": "住宅",
+        "kana": "じゅうたく",
+        "romaji": "juutaku",
+        "meaning": "rumah tinggal; perumahan"
+      },
+      {
+        "kanji": "住民",
+        "kana": "じゅうみん",
+        "romaji": "juumin",
+        "meaning": "penduduk; warga setempat"
+      },
+      {
+        "kanji": "修理",
+        "kana": "しゅうり",
+        "romaji": "shuuri",
+        "meaning": "perbaikan; reparasi"
+      },
+      {
+        "kanji": "宿泊",
+        "kana": "しゅくはく",
+        "romaji": "shukuhaku",
+        "meaning": "menginap; penginapan"
+      },
+      {
+        "kanji": "出身",
+        "kana": "しゅっしん",
+        "romaji": "shusshin",
+        "meaning": "asal daerah; lulusan dari"
+      },
+      {
+        "kanji": "首都",
+        "kana": "しゅと",
+        "romaji": "shuto",
+        "meaning": "ibu kota"
+      },
+      {
+        "kanji": "主要",
+        "kana": "しゅよう",
+        "romaji": "shuyou",
+        "meaning": "utama; pokok"
+      },
+      {
+        "kanji": "需要",
+        "kana": "じゅよう",
+        "romaji": "juyou",
+        "meaning": "permintaan; kebutuhan pasar"
+      },
+      {
+        "kanji": "種類",
+        "kana": "しゅるい",
+        "romaji": "shurui",
+        "meaning": "jenis; macam"
+      },
+      {
+        "kanji": "順",
+        "kana": "じゅん",
+        "romaji": "jun",
+        "meaning": "urutan; giliran"
+      },
+      {
+        "kanji": "順調",
+        "kana": "じゅんちょう",
+        "romaji": "junchou",
+        "meaning": "berjalan lancar; sesuai rencana"
+      },
+      {
+        "kanji": "賞",
+        "kana": "しょう",
+        "romaji": "shou",
+        "meaning": "hadiah; penghargaan"
+      },
+      {
+        "kanji": "奨学金",
+        "kana": "しょうがくきん",
+        "romaji": "shougakukin",
+        "meaning": "beasiswa"
+      },
+      {
+        "kanji": "乗客",
+        "kana": "じょうきゃく",
+        "romaji": "joukyaku",
+        "meaning": "penumpang"
+      },
+      {
+        "kanji": "正直",
+        "kana": "しょうじき",
+        "romaji": "shoujiki",
+        "meaning": "jujur; kejujuran"
+      },
+      {
+        "kanji": "常識",
+        "kana": "じょうしき",
+        "romaji": "joushiki",
+        "meaning": "akal sehat; pengetahuan umum"
+      },
+      {
+        "kanji": "少々",
+        "kana": "しょうしょう",
+        "romaji": "shoushou",
+        "meaning": "sebentar; sedikit"
+      },
+      {
+        "kanji": "冗談",
+        "kana": "じょうだん",
+        "romaji": "joudan",
+        "meaning": "lelucon; gurauan"
+      },
+      {
+        "kanji": "商人",
+        "kana": "しょうにん",
+        "romaji": "shounin",
+        "meaning": "pedagang"
+      },
+      {
+        "kanji": "商売",
+        "kana": "しょうばい",
+        "romaji": "shoubai",
+        "meaning": "perdagangan; bisnis"
+      },
+      {
+        "kanji": "消費",
+        "kana": "しょうひ",
+        "romaji": "shouhi",
+        "meaning": "konsumsi; pemakaian"
+      },
+      {
+        "kanji": "職",
+        "kana": "しょく",
+        "romaji": "shoku",
+        "meaning": "pekerjaan; jabatan"
+      },
+      {
+        "kanji": "職業",
+        "kana": "しょくぎょう",
+        "romaji": "shokugyou",
+        "meaning": "profesi; pekerjaan"
+      },
+      {
+        "kanji": "食品",
+        "kana": "しょくひん",
+        "romaji": "shokuhin",
+        "meaning": "bahan makanan; produk pangan"
+      },
+      {
+        "kanji": "植物",
+        "kana": "しょくぶつ",
+        "romaji": "shokubutsu",
+        "meaning": "tumbuhan; tanaman"
+      },
+      {
+        "kanji": "食料",
+        "kana": "しょくりょう",
+        "romaji": "shokuryou",
+        "meaning": "bahan pangan; persediaan makanan"
+      },
+      {
+        "kanji": "書斎",
+        "kana": "しょさい",
+        "romaji": "shosai",
+        "meaning": "ruang kerja; ruang baca pribadi"
+      },
+      {
+        "kanji": "助手",
+        "kana": "じょしゅ",
+        "romaji": "joshu",
+        "meaning": "asisten; pembantu"
+      },
+      {
+        "kanji": "署名",
+        "kana": "しょめい",
+        "romaji": "shomei",
+        "meaning": "tanda tangan; penandatanganan"
+      },
+      {
+        "kanji": "知らせ",
+        "kana": "しらせ",
+        "romaji": "shirase",
+        "meaning": "berita; pemberitahuan"
+      },
+      {
+        "kanji": "進学",
+        "kana": "しんがく",
+        "romaji": "shingaku",
+        "meaning": "melanjutkan pendidikan ke jenjang lebih tinggi"
+      },
+      {
+        "kanji": "神経",
+        "kana": "しんけい",
+        "romaji": "shinkei",
+        "meaning": "saraf; kepekaan"
+      },
+      {
+        "kanji": "人工",
+        "kana": "じんこう",
+        "romaji": "jinkou",
+        "meaning": "buatan manusia; artifisial"
+      },
+      {
+        "kanji": "診察",
+        "kana": "しんさつ",
+        "romaji": "shinsatsu",
+        "meaning": "pemeriksaan medis"
+      },
+      {
+        "kanji": "信じる",
+        "kana": "しんじる",
+        "romaji": "shinjiru",
+        "meaning": "percaya; meyakini"
+      },
+      {
+        "kanji": "人生",
+        "kana": "じんせい",
+        "romaji": "jinsei",
+        "meaning": "kehidupan manusia; perjalanan hidup"
+      },
+      {
+        "kanji": "新鮮",
+        "kana": "しんせん",
+        "romaji": "shinsen",
+        "meaning": "segar"
+      },
+      {
+        "kanji": "人物",
+        "kana": "じんぶつ",
+        "romaji": "jinbutsu",
+        "meaning": "tokoh; sosok; karakter seseorang"
+      },
+      {
+        "kanji": "親友",
+        "kana": "しんゆう",
+        "romaji": "shin'yuu",
+        "meaning": "teman dekat; sahabat karib"
+      },
+      {
+        "kanji": "信用",
+        "kana": "しんよう",
+        "romaji": "shin'you",
+        "meaning": "kepercayaan; kredibilitas"
+      },
+      {
+        "kanji": "信頼",
+        "kana": "しんらい",
+        "romaji": "shinrai",
+        "meaning": "kepercayaan; keyakinan terhadap seseorang"
+      },
+      {
+        "kanji": "心理",
+        "kana": "しんり",
+        "romaji": "shinri",
+        "meaning": "psikologi; keadaan batin"
+      },
+      {
+        "kanji": "水準",
+        "kana": "すいじゅん",
+        "romaji": "suijun",
+        "meaning": "standar; tingkat; taraf"
+      },
+      {
+        "kanji": "推薦",
+        "kana": "すいせん",
+        "romaji": "suisen",
+        "meaning": "rekomendasi; usulan"
+      },
+      {
+        "kanji": "スイッチ",
+        "kana": "スイッチ",
+        "romaji": "suitchi",
+        "meaning": "sakelar; tombol pengalih"
+      },
+      {
+        "kanji": "睡眠",
+        "kana": "すいみん",
+        "romaji": "suimin",
+        "meaning": "tidur; waktu tidur"
+      },
+      {
+        "kanji": "数字",
+        "kana": "すうじ",
+        "romaji": "suuji",
+        "meaning": "angka; bilangan"
+      },
+      {
+        "kanji": "姿",
+        "kana": "すがた",
+        "romaji": "sugata",
+        "meaning": "sosok; penampilan; bentuk"
+      },
+      {
+        "kanji": "スケート",
+        "kana": "スケート",
+        "romaji": "sukeeto",
+        "meaning": "seluncur es; olahraga seluncur"
+      },
+      {
+        "kanji": "過ごす",
+        "kana": "すごす",
+        "romaji": "sugosu",
+        "meaning": "melewatkan waktu; menjalani"
+      },
+      {
+        "kanji": "勧める",
+        "kana": "すすめる",
+        "romaji": "susumeru",
+        "meaning": "menyarankan; merekomendasikan"
+      },
+      {
+        "kanji": "スター",
+        "kana": "スター",
+        "romaji": "sutaa",
+        "meaning": "bintang; selebritas"
+      },
+      {
+        "kanji": "スタイル",
+        "kana": "スタイル",
+        "romaji": "sutairu",
+        "meaning": "gaya; model"
+      }
+    ]
   }
 ]
