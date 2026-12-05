@@ -6597,5 +6597,871 @@
         "meaning": "bersama; turut serta"
       }
     ]
+  },
+  {
+    "bab": 6,
+    "level": "N3",
+    "title": "N3 Bunpou 6: Keinginan, Upaya, dan Persyaratan",
+    "tips": "Bab ini menambah pola untuk <b>usaha dan keengganan</b> (ようとする／ようとしない), <b>keinginan dan saran</b> (てほしい, たがる, たらどうですか), <b>penyesalan dan izin</b> (ばよかった, てもかまわない), serta <b>syarat dan risiko</b> (場合, ないことには, にしても, とはいえ, かねる, かねない, おそれがある).<br><br><b>Perhatikan perbedaan:</b> ～かねる berarti sulit/tidak dapat melakukan, sedangkan ～かねない berarti ada kemungkinan buruk terjadi. ～てもかまわない berarti boleh; ～なくてもかまわない berarti tidak perlu.",
+    "grammar": [
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kehendak + とする — mencoba / hendak ...",
+        "formula": "[Kata Kerja bentuk kehendak] + とする。<br>Contoh perubahan: 行く → 行こう → 行こうとする。<br>Bentuk lampau: ～ようとした (sempat mencoba / baru hendak ...)。",
+        "meaning": "mencoba melakukan ...; hendak melakukan ...",
+        "explanation": "Pola ini menyatakan bahwa seseorang mulai berniat atau mencoba melakukan sesuatu. Dalam konteks tertentu, ～ようとした berarti tindakan itu hampir dimulai; dalam konteks lain, artinya benar-benar berusaha melakukannya. Kalimat setelahnya sering menjelaskan apakah tindakan itu berhasil atau terhenti.",
+        "nuance": "Fokusnya pada usaha atau momen sebelum tindakan dilakukan, bukan kebiasaan jangka panjang.",
+        "memo": "Jangan tertukar dengan ～ようにする yang berarti sengaja membiasakan diri atau berusaha menjaga suatu kebiasaan.",
+        "register": "Netral; sering digunakan dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～ようにする",
+            "diff": "ようとする = sedang mencoba / hendak melakukan satu tindakan. ようにする = berusaha menjadikan sesuatu kebiasaan."
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan とした setelah bentuk kamus biasa: 行くとした bukan bentuk pola ini; gunakan 行こうとした."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>へ<ruby>行<rt>い</rt></ruby>こうとしたとき、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた。",
+            "id": "Saat saya hendak pergi ke stasiun, hujan mulai turun."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>何度<rt>なんど</rt></ruby>も<ruby>説明<rt>せつめい</rt></ruby>しようとした。",
+            "id": "Dia berkali-kali mencoba menjelaskan."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kehendak + としない — tidak mau / enggan ...",
+        "formula": "[Kata Kerja bentuk kehendak] + としない。<br>Contoh: 食べる → 食べよう → 食べようとしない。",
+        "meaning": "tidak mau mencoba ...; enggan melakukan ...",
+        "explanation": "Pola ini menggambarkan seseorang yang tidak menunjukkan kemauan untuk melakukan sesuatu, meskipun ada kesempatan atau dorongan. Biasanya dipakai untuk membicarakan orang lain, bukan untuk menyatakan larangan.",
+        "nuance": "Menggambarkan sikap enggan atau penolakan dari orang yang menjadi subjek.",
+        "memo": "Pasangan negatif dari ～ようとする.",
+        "register": "Netral; kadang terdengar kritis bergantung konteks.",
+        "compare": [
+          {
+            "with": "～ない",
+            "diff": "ない hanya menyatakan tindakan tidak dilakukan. ようとしない menyoroti bahwa orang tersebut tidak mau atau tidak berusaha melakukannya."
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap ～ようとしない sebagai bentuk perintah. Pola ini menjelaskan sikap subjek."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べようとしない。",
+            "id": "Adik laki-laki saya tidak mau makan sayur."
+          },
+          {
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>間違<rt>まちが</rt></ruby>いを<ruby>認<rt>みと</rt></ruby>めようとしなかった。",
+            "id": "Dia tidak mau mengakui kesalahannya sendiri."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + ほしい — ingin orang lain melakukan ...",
+        "formula": "[Orang yang diharapkan bertindak] + に + [Kata Kerja bentuk-て] + ほしい。<br>Contoh: 友達に手伝ってほしい。",
+        "meaning": "ingin seseorang melakukan sesuatu",
+        "explanation": "Dipakai untuk menyatakan keinginan pembicara agar orang lain melakukan suatu tindakan. Orang yang diharapkan melakukan tindakan biasanya ditandai に. Pola ini mengungkapkan keinginan pembicara, bukan perintah langsung.",
+        "nuance": "Kekuatan permintaan bergantung pada konteks dan hubungan antarorang. Untuk permintaan langsung, tambahkan ungkapan yang lebih sopan.",
+        "memo": "Subjek yang menginginkan sesuatu sering dihilangkan jika sudah jelas dari konteks.",
+        "register": "Netral; gunakan bentuk yang lebih halus saat berbicara kepada orang yang perlu dihormati.",
+        "compare": [
+          {
+            "with": "～てください",
+            "diff": "てください meminta lawan bicara melakukan sesuatu. てほしい menyatakan bahwa pembicara menginginkan seseorang melakukan sesuatu."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai を untuk menandai orang yang diharapkan bertindak pada pola dasar ini; umumnya gunakan に."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>にもう<ruby>少<rt>すこ</rt></ruby>し<ruby>待<rt>ま</rt></ruby>ってほしい。",
+            "id": "Saya ingin teman saya menunggu sedikit lebih lama."
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>にもう<ruby>一度<rt>いちど</rt></ruby><ruby>説明<rt>せつめい</rt></ruby>してほしいです。",
+            "id": "Saya ingin guru menjelaskannya sekali lagi."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + たがる — terlihat ingin ...",
+        "formula": "[Kata Kerja bentuk-ます tanpa ます] + たがる。<br>Keadaan yang sedang tampak: ～たがっている。<br>Contoh: 遊びます → 遊び + たがっている。",
+        "meaning": "terlihat ingin ...; menunjukkan keinginan untuk ...",
+        "explanation": "Pola ini digunakan ketika pembicara mengamati keinginan orang lain dari perilakunya. Untuk keinginan diri sendiri, biasanya gunakan ～たい. Bentuk ～たがっている sering dipakai untuk menggambarkan keinginan yang sedang tampak.",
+        "nuance": "Pembicara menyimpulkan keinginan orang lain dari tanda yang terlihat; bukan membaca pikiran orang tersebut.",
+        "memo": "たい = keinginan yang dirasakan sendiri. たがる = keinginan orang lain yang tampak dari luar.",
+        "register": "Netral; umum untuk membicarakan anak, teman, atau orang ketiga.",
+        "compare": [
+          {
+            "with": "～たい",
+            "diff": "私は行きたい = saya ingin pergi. 子どもは行きたがっている = anak itu terlihat ingin pergi."
+          }
+        ],
+        "mistakes": [
+          "Untuk menyatakan keinginan diri sendiri, hindari memakai ～たがる sebagai bentuk biasa."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>は<ruby>外<rt>そと</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>びたがっている。",
+            "id": "Anak itu terlihat ingin bermain di luar."
+          },
+          {
+            "kanji": "<ruby>妹<rt>いもうと</rt></ruby>はその<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みたがっている。",
+            "id": "Adik perempuan saya terlihat ingin membaca buku itu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-たら + どうですか — bagaimana kalau ...?",
+        "formula": "[Kata Kerja bentuk-たら] + どうですか。<br>Contoh: 休む → 休んだらどうですか。",
+        "meaning": "bagaimana kalau ...?; mengapa tidak ...?",
+        "explanation": "Pola ini dipakai untuk memberi saran atau menyarankan pilihan. Bentuk ～たら membuat saran terdengar sebagai salah satu kemungkinan, bukan perintah. Pilih kata dan intonasi yang sesuai agar saran tidak terdengar memaksa.",
+        "nuance": "Lebih berupa usulan daripada kewajiban.",
+        "memo": "Dapat dijawab dengan menerima, menolak, atau mempertimbangkan saran tersebut.",
+        "register": "Netral dan cukup umum dalam percakapan.",
+        "compare": [
+          {
+            "with": "～べきだ",
+            "diff": "べきだ menyatakan penilaian bahwa sesuatu seharusnya dilakukan. たらどうですか menawarkan saran kepada lawan bicara."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk-たら, bukan bentuk kamus langsung sebelum どうですか."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>疲<rt>つか</rt></ruby>れているなら、<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>んだらどうですか。",
+            "id": "Kalau kamu lelah, bagaimana kalau istirahat sebentar?"
+          },
+          {
+            "kanji": "<ruby>分<rt>わ</rt></ruby>からなければ、<ruby>先生<rt>せんせい</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いたらどうですか。",
+            "id": "Kalau tidak mengerti, bagaimana kalau bertanya kepada guru?"
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ば + よかった — seharusnya ...; menyesal tidak ...",
+        "formula": "[Kata Kerja bentuk-ば] + よかった。<br>Penyesalan negatif: [Kata Kerja bentuk-ない tanpa ない] + なければよかった。<br>Contoh: 行く → 行けばよかった。",
+        "meaning": "seharusnya ...; menyesal karena tidak melakukan ...",
+        "explanation": "Pola ini menyatakan penyesalan setelah suatu kejadian. Pembicara merasa bahwa pilihan atau tindakan lain akan lebih baik. Bentuk negatif ～なければよかった menyatakan penyesalan karena telah melakukan sesuatu yang sebenarnya sebaiknya tidak dilakukan.",
+        "nuance": "Menilai tindakan masa lalu dari sudut pandang sekarang.",
+        "memo": "Gunakan bentuk-ば sebelum よかった; jangan menambahkan です di antara bentuk tersebut.",
+        "register": "Netral; umum dalam percakapan.",
+        "compare": [
+          {
+            "with": "～たほうがよかった",
+            "diff": "Keduanya dapat menyatakan penyesalan. ～ばよかった sering terasa lebih langsung sebagai ‘andai saja’."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk kamus langsung: ✕ 行くよかった → ◯ 行けばよかった."
+        ],
+        "examples": [
+          {
+            "kanji": "もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ればよかった。",
+            "id": "Seharusnya saya berangkat dari rumah lebih awal."
+          },
+          {
+            "kanji": "あんなことを<ruby>言<rt>い</rt></ruby>わなければよかった。",
+            "id": "Seharusnya saya tidak mengatakan hal seperti itu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + もかまわない — tidak masalah kalau ...",
+        "formula": "[Kata Kerja bentuk-て] + もかまわない。<br>Pertanyaan izin: ～てもかまいませんか。",
+        "meaning": "boleh ...; tidak masalah jika ...",
+        "explanation": "Pola ini menyatakan bahwa suatu tindakan diperbolehkan atau tidak menjadi masalah. Bentuk かまわない menunjukkan bahwa pembicara tidak keberatan. Dalam situasi formal, かまいません terdengar lebih sopan.",
+        "nuance": "Fokus pada tidak adanya keberatan; bukan berarti tindakan itu wajib dilakukan.",
+        "memo": "Pola ini mirip ～てもいい, tetapi かまわない sedikit lebih tegas atau formal.",
+        "register": "Netral sampai formal, bergantung pada bentuk akhirnya.",
+        "compare": [
+          {
+            "with": "～てもいい",
+            "diff": "Maknanya hampir sama. てもかまわない menekankan bahwa pembicara tidak keberatan."
+          }
+        ],
+        "mistakes": [
+          "Perhatikan bahwa verba harus berbentuk-て sebelum もかまわない."
+        ],
+        "examples": [
+          {
+            "kanji": "ここに<ruby>座<rt>すわ</rt></ruby>ってもかまいませんか。",
+            "id": "Apakah tidak masalah kalau saya duduk di sini?"
+          },
+          {
+            "kanji": "この<ruby>資料<rt>しりょう</rt></ruby>は<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>ってもかまいません。",
+            "id": "Tidak masalah jika dokumen ini dibawa pulang."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ない + なくてもかまわない — tidak perlu ...",
+        "formula": "[Kata Kerja bentuk-ない tanpa ない] + なくてもかまわない。<br>Contoh: 行かない → 行かなくてもかまわない。",
+        "meaning": "tidak perlu ...; boleh tidak ...",
+        "explanation": "Pola ini menyatakan bahwa suatu tindakan tidak diwajibkan. Orang yang diajak bicara boleh tidak melakukannya dan hal itu tidak menjadi masalah. Bentuk ini berbeda dari larangan: bukan berarti tindakan tersebut tidak boleh dilakukan.",
+        "nuance": "Memberi pilihan atau menghapus kewajiban.",
+        "memo": "Bandingkan ～なくてはいけない yang berarti ‘harus’ dengan ～なくてもかまわない yang berarti ‘tidak perlu’.",
+        "register": "Netral sampai formal.",
+        "compare": [
+          {
+            "with": "～なくてはいけない",
+            "diff": "なくてはいけない = wajib. なくてもかまわない = tidak wajib."
+          }
+        ],
+        "mistakes": [
+          "Jangan menafsirkan pola ini sebagai larangan. Pola ini justru menyatakan bahwa tindakan boleh tidak dilakukan."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>食<rt>た</rt></ruby>べなくてもかまいません。",
+            "id": "Tidak perlu menghabiskan semuanya."
+          },
+          {
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>は<ruby>来<rt>こ</rt></ruby>なくてもかまいません。",
+            "id": "Besok tidak perlu datang."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Bentuk biasa／Kata Benda + の + 場合（は）— jika / dalam hal ...",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + 場合（は）。<br>[Kata Sifat-な] + な + 場合（は）。<br>[Kata Benda] + の + 場合（は）。",
+        "meaning": "jika ...; dalam hal ...; apabila terjadi ...",
+        "explanation": "場合 digunakan untuk menetapkan kondisi atau situasi tertentu, terutama ketika menjelaskan prosedur, aturan, atau langkah yang perlu dilakukan. Dibandingkan とき, 場合 lebih menekankan ‘dalam kondisi tersebut’ dan sering muncul dalam penjelasan formal.",
+        "nuance": "Sering digunakan dalam instruksi, pengumuman, dan aturan.",
+        "memo": "Bentuk sambungannya: kata benda + の場合, kata sifat-な + な場合.",
+        "register": "Netral sampai formal; sering muncul dalam tulisan.",
+        "compare": [
+          {
+            "with": "～とき",
+            "diff": "とき menunjuk waktu ketika sesuatu terjadi. 場合 menyoroti kondisi atau situasi yang menjadi syarat."
+          }
+        ],
+        "mistakes": [
+          "Jangan lupa の setelah kata benda dan な setelah kata sifat-な."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>試合<rt>しあい</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>します。",
+            "id": "Jika hujan turun, pertandingan akan dibatalkan."
+          },
+          {
+            "kanji": "<ruby>事故<rt>じこ</rt></ruby>の<ruby>場合<rt>ばあい</rt></ruby>は、このボタンを<ruby>押<rt>お</rt></ruby>してください。",
+            "id": "Dalam keadaan darurat/kecelakaan, tekan tombol ini."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak ...",
+        "formula": "[Kata Kerja bentuk-ない] + ことには + [hasil negatif].<br>Contoh: 見てみないことには、分からない。",
+        "meaning": "kalau tidak ... terlebih dahulu, ... tidak bisa / tidak akan ...",
+        "explanation": "Pola ini menyatakan bahwa suatu hal tidak mungkin dipastikan atau dilakukan sebelum tindakan atau syarat tertentu terpenuhi. Bagian setelah ことには umumnya berbentuk negatif, sehingga kedua bagian membentuk hubungan prasyarat.",
+        "nuance": "Menekankan bahwa tindakan pertama adalah syarat yang tidak bisa dilewati.",
+        "memo": "Pola ini sering dipakai ketika pembicara menolak menyimpulkan sesuatu sebelum memeriksa atau mengalaminya sendiri.",
+        "register": "Netral; cukup sering dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～ない限り",
+            "diff": "ない限り berarti ‘selama syarat tidak terpenuhi’. ないことには menekankan bahwa tanpa langkah pertama, hasil berikutnya tidak dapat dicapai."
+          }
+        ],
+        "mistakes": [
+          "Bagian setelah ことには umumnya negatif; jangan mengubahnya menjadi kesimpulan positif tanpa alasan."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみないことには、<ruby>便利<rt>べんり</rt></ruby>かどうか<ruby>分<rt>わ</rt></ruby>かりません。",
+            "id": "Kalau belum mencobanya sendiri, kita tidak tahu apakah benda itu praktis atau tidak."
+          },
+          {
+            "kanji": "<ruby>本人<rt>ほんにん</rt></ruby>に<ruby>聞<rt>き</rt></ruby>かないことには、<ruby>理由<rt>りゆう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からない。",
+            "id": "Kalau tidak bertanya langsung kepada orangnya, alasannya tidak akan diketahui."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda／Kalimat bentuk biasa + にしても — sekalipun ...; bahkan jika ...",
+        "formula": "[Kata Benda] + にしても。<br>[Kata Kerja／Kata Sifat bentuk biasa] + にしても。",
+        "meaning": "sekalipun ...; bahkan jika ...; meskipun mempertimbangkan ...",
+        "explanation": "にしても dipakai untuk menyatakan bahwa suatu penilaian atau kesimpulan tetap berlaku meskipun kondisi tertentu dipertimbangkan. Pola ini juga dapat digunakan untuk mengakui satu keadaan, lalu menyampaikan bahwa hal lain tetap tidak dapat diterima atau tidak berubah.",
+        "nuance": "Pembicara menerima kemungkinan atau keadaan tertentu, tetapi menegaskan batas atau pendapatnya.",
+        "memo": "Dalam kalimat tertentu, にしても dapat berarti ‘kalaupun begitu’ atau ‘meskipun demikian’.",
+        "register": "Netral sampai formal.",
+        "compare": [
+          {
+            "with": "～としても",
+            "diff": "Keduanya dapat menyatakan ‘sekalipun’. にしても sering mengakui suatu keadaan; としても lebih jelas menempatkan kondisi sebagai asumsi."
+          }
+        ],
+        "mistakes": [
+          "Pastikan konteks kalimat menunjukkan konsesi atau pengandaian, bukan sekadar urutan kata."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>冗談<rt>じょうだん</rt></ruby>にしても、その<ruby>言<rt>い</rt></ruby>い<ruby>方<rt>かた</rt></ruby>はよくありません。",
+            "id": "Sekalipun itu bercanda, cara bicara seperti itu tidak baik."
+          },
+          {
+            "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいにしても、<ruby>連絡<rt>れんらく</rt></ruby>ぐらいはしてください。",
+            "id": "Sekalipun sibuk, setidaknya tolong beri kabar."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kalimat bentuk biasa + とはいえ — meskipun ...; walaupun ...",
+        "formula": "[Kalimat bentuk biasa] + とはいえ。<br>[Kata Benda] + とはいえ。<br>[Kata Sifat-な] + とはいえ。",
+        "meaning": "meskipun ...; walaupun demikian ...",
+        "explanation": "とはいえ mengakui bahwa pernyataan sebelumnya benar, tetapi kemudian menambahkan fakta yang membatasi atau berlawanan. Pola ini sering muncul dalam tulisan dan penjelasan yang lebih formal.",
+        "nuance": "Kurang lebih berarti ‘memang benar ..., tetapi ...’.",
+        "memo": "Biasanya diikuti klausa yang menunjukkan pengecualian atau kenyataan yang berbeda dari dugaan awal.",
+        "register": "Netral sampai formal; lebih sering dalam tulisan daripada percakapan santai.",
+        "compare": [
+          {
+            "with": "～ものの",
+            "diff": "Keduanya menyatakan pertentangan. とはいえ terasa seperti mengakui suatu fakta sebelum memberi batasan; ものの menghubungkan dua fakta yang berlawanan."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai とはいえ tanpa hubungan kontras yang jelas dengan kalimat setelahnya."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>春<rt>はる</rt></ruby>とはいえ、<ruby>朝<rt>あさ</rt></ruby>はまだ<ruby>寒<rt>さむ</rt></ruby>い。",
+            "id": "Meskipun sudah musim semi, pagi hari masih dingin."
+          },
+          {
+            "kanji": "<ruby>経験者<rt>けいけんしゃ</rt></ruby>とはいえ、<ruby>失敗<rt>しっぱい</rt></ruby>することはあります。",
+            "id": "Meskipun sudah berpengalaman, seseorang tetap bisa melakukan kesalahan."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + かねる — sulit / tidak dapat ...",
+        "formula": "[Kata Kerja bentuk-ます tanpa ます] + かねる。<br>Bentuk sopan: ～かねます。<br>Contoh: 答えます → 答え + かねます。",
+        "meaning": "tidak dapat ...; merasa sulit untuk ... (penolakan halus)",
+        "explanation": "Pola ini digunakan untuk menyampaikan bahwa pembicara sulit atau tidak dapat melakukan sesuatu. Sering dipakai dalam layanan pelanggan, pekerjaan, atau situasi formal untuk menolak permintaan dengan lebih halus daripada mengatakan できません secara langsung.",
+        "nuance": "Penolakan disampaikan secara resmi dan tidak terlalu blak-blakan.",
+        "memo": "Biasanya mengikuti verba yang menunjukkan tindakan atau keputusan, misalnya 判断する, 認める, お答えする.",
+        "register": "Formal; lazim dalam layanan, bisnis, dan pengumuman.",
+        "compare": [
+          {
+            "with": "～かねない",
+            "diff": "かねる = tidak dapat / sulit melakukan. かねない = ada kemungkinan suatu hal buruk terjadi."
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan bentuk kamus penuh sebelum かねる. Gunakan batang bentuk-ます."
+        ],
+        "examples": [
+          {
+            "kanji": "その<ruby>質問<rt>しつもん</rt></ruby>にはお<ruby>答<rt>こた</rt></ruby>えしかねます。",
+            "id": "Kami tidak dapat menjawab pertanyaan tersebut."
+          },
+          {
+            "kanji": "<ruby>今<rt>いま</rt></ruby>すぐには<ruby>判断<rt>はんだん</rt></ruby>しかねます。",
+            "id": "Saya belum dapat mengambil keputusan saat ini."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + かねない — bisa saja berisiko ...",
+        "formula": "[Kata Kerja bentuk-ます tanpa ます] + かねない。<br>Contoh: 誤解を招きます → 誤解を招き + かねない。",
+        "meaning": "bisa saja ...; berpotensi menimbulkan ... (biasanya hasil buruk)",
+        "explanation": "Pola ini menyatakan kemungkinan bahwa suatu tindakan atau keadaan dapat berujung pada hasil yang tidak diinginkan. Biasanya digunakan untuk memperingatkan adanya risiko, bukan untuk menyatakan kemungkinan netral.",
+        "nuance": "Mengandung nada waspada atau peringatan.",
+        "memo": "Sering digunakan bersama verba seperti 誤解を招く, 事故につながる, dan 信頼を失う.",
+        "register": "Netral sampai formal, terutama dalam tulisan dan penjelasan.",
+        "compare": [
+          {
+            "with": "～おそれがある",
+            "diff": "Keduanya memperingatkan risiko. かねない menyoroti tindakan yang dapat menimbulkan akibat buruk; おそれがある sering dipakai dalam pengumuman atau prediksi formal."
+          }
+        ],
+        "mistakes": [
+          "Jangan menyamakan かねない dengan かねる; keduanya berbeda makna."
+        ],
+        "examples": [
+          {
+            "kanji": "その<ruby>発言<rt>はつげん</rt></ruby>は、<ruby>誤解<rt>ごかい</rt></ruby>を<ruby>招<rt>まね</rt></ruby>きかねない。",
+            "id": "Pernyataan itu bisa saja menimbulkan kesalahpahaman."
+          },
+          {
+            "kanji": "<ruby>確認<rt>かくにん</rt></ruby>しないと、<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>失<rt>うしな</rt></ruby>いかねません。",
+            "id": "Kalau tidak diperiksa, informasi penting bisa saja hilang."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja／Kata Benda の + おそれがある — ada risiko / dikhawatirkan ...",
+        "formula": "[Kata Kerja bentuk biasa] + おそれがある。<br>[Kata Benda] + の + おそれがある。<br>Bentuk sopan: ～おそれがあります。",
+        "meaning": "ada risiko ...; dikhawatirkan ...; ada kemungkinan buruk ...",
+        "explanation": "Pola ini digunakan dalam peringatan atau penjelasan formal untuk menyatakan kemungkinan terjadinya sesuatu yang tidak diinginkan. Sering ditemukan pada pemberitahuan cuaca, keselamatan, kesehatan, dan laporan.",
+        "nuance": "Lebih formal dan berhati-hati daripada sekadar mengatakan かもしれない.",
+        "memo": "Biasanya dipakai untuk akibat negatif, bukan untuk harapan atau kemungkinan yang menyenangkan.",
+        "register": "Formal; sering muncul dalam pengumuman dan tulisan informatif.",
+        "compare": [
+          {
+            "with": "～かもしれない",
+            "diff": "かもしれない menyatakan kemungkinan umum. おそれがある secara khusus menyoroti risiko atau akibat yang dikhawatirkan."
+          }
+        ],
+        "mistakes": [
+          "Untuk kata benda, gunakan の sebelum おそれがある."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>大雨<rt>おおあめ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>くと、<ruby>川<rt>かわ</rt></ruby>があふれるおそれがあります。",
+            "id": "Jika hujan lebat terus berlanjut, ada risiko sungai meluap."
+          },
+          {
+            "kanji": "この<ruby>道<rt>みち</rt></ruby>は<ruby>夜<rt>よる</rt></ruby>になると、<ruby>凍結<rt>とうけつ</rt></ruby>のおそれがあります。",
+            "id": "Jalan ini berisiko membeku saat malam hari."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "kanji": "愛する",
+        "kana": "あいする",
+        "romaji": "ai suru",
+        "meaning": "mencintai; menyayangi"
+      },
+      {
+        "kanji": "諦める",
+        "kana": "あきらめる",
+        "romaji": "akirameru",
+        "meaning": "menyerah; mengurungkan niat"
+      },
+      {
+        "kanji": "預ける",
+        "kana": "あずける",
+        "romaji": "azukeru",
+        "meaning": "menitipkan; mempercayakan"
+      },
+      {
+        "kanji": "与える",
+        "kana": "あたえる",
+        "romaji": "ataeru",
+        "meaning": "memberikan"
+      },
+      {
+        "kanji": "合わせる",
+        "kana": "あわせる",
+        "romaji": "awaseru",
+        "meaning": "menyesuaikan; mencocokkan"
+      },
+      {
+        "kanji": "受け取る",
+        "kana": "うけとる",
+        "romaji": "uketoru",
+        "meaning": "menerima"
+      },
+      {
+        "kanji": "失う",
+        "kana": "うしなう",
+        "romaji": "ushinau",
+        "meaning": "kehilangan"
+      },
+      {
+        "kanji": "移す",
+        "kana": "うつす",
+        "romaji": "utsusu",
+        "meaning": "memindahkan; mengalihkan"
+      },
+      {
+        "kanji": "疑う",
+        "kana": "うたがう",
+        "romaji": "utagau",
+        "meaning": "meragukan; mencurigai"
+      },
+      {
+        "kanji": "得る",
+        "kana": "える",
+        "romaji": "eru",
+        "meaning": "memperoleh; mendapatkan"
+      },
+      {
+        "kanji": "追う",
+        "kana": "おう",
+        "romaji": "ou",
+        "meaning": "mengejar"
+      },
+      {
+        "kanji": "加える",
+        "kana": "くわえる",
+        "romaji": "kuwaeru",
+        "meaning": "menambahkan"
+      },
+      {
+        "kanji": "暮らす",
+        "kana": "くらす",
+        "romaji": "kurasu",
+        "meaning": "hidup; menjalani kehidupan"
+      },
+      {
+        "kanji": "越える",
+        "kana": "こえる",
+        "romaji": "koeru",
+        "meaning": "melampaui; menyeberangi"
+      },
+      {
+        "kanji": "異なる",
+        "kana": "ことなる",
+        "romaji": "kotonaru",
+        "meaning": "berbeda"
+      },
+      {
+        "kanji": "好む",
+        "kana": "このむ",
+        "romaji": "konomu",
+        "meaning": "menyukai; lebih memilih"
+      },
+      {
+        "kanji": "転ぶ",
+        "kana": "ころぶ",
+        "romaji": "korobu",
+        "meaning": "terjatuh"
+      },
+      {
+        "kanji": "逆らう",
+        "kana": "さからう",
+        "romaji": "sakarau",
+        "meaning": "menentang; melawan"
+      },
+      {
+        "kanji": "叫ぶ",
+        "kana": "さけぶ",
+        "romaji": "sakebu",
+        "meaning": "berteriak"
+      },
+      {
+        "kanji": "覚ます",
+        "kana": "さます",
+        "romaji": "samasu",
+        "meaning": "membangunkan; menyadarkan"
+      },
+      {
+        "kanji": "覚める",
+        "kana": "さめる",
+        "romaji": "sameru",
+        "meaning": "terbangun; sadar"
+      },
+      {
+        "kanji": "沈む",
+        "kana": "しずむ",
+        "romaji": "shizumu",
+        "meaning": "tenggelam; merosot"
+      },
+      {
+        "kanji": "従う",
+        "kana": "したがう",
+        "romaji": "shitagau",
+        "meaning": "mengikuti; mematuhi"
+      },
+      {
+        "kanji": "支払う",
+        "kana": "しはらう",
+        "romaji": "shiharau",
+        "meaning": "membayar"
+      },
+      {
+        "kanji": "示す",
+        "kana": "しめす",
+        "romaji": "shimesu",
+        "meaning": "menunjukkan; memperlihatkan"
+      },
+      {
+        "kanji": "占める",
+        "kana": "しめる",
+        "romaji": "shimeru",
+        "meaning": "menempati; mengambil porsi"
+      },
+      {
+        "kanji": "しゃべる",
+        "kana": "しゃべる",
+        "romaji": "shaberu",
+        "meaning": "berbicara; mengobrol"
+      },
+      {
+        "kanji": "救う",
+        "kana": "すくう",
+        "romaji": "sukuu",
+        "meaning": "menyelamatkan"
+      },
+      {
+        "kanji": "優れる",
+        "kana": "すぐれる",
+        "romaji": "sugureru",
+        "meaning": "unggul; lebih baik"
+      },
+      {
+        "kanji": "当てる",
+        "kana": "あてる",
+        "romaji": "ateru",
+        "meaning": "mengenakan; menebak dengan tepat"
+      },
+      {
+        "kanji": "抱く",
+        "kana": "いだく",
+        "romaji": "idaku",
+        "meaning": "memeluk; menyimpan perasaan atau harapan"
+      },
+      {
+        "kanji": "至る",
+        "kana": "いたる",
+        "romaji": "itaru",
+        "meaning": "sampai pada; mencapai"
+      },
+      {
+        "kanji": "祝う",
+        "kana": "いわう",
+        "romaji": "iwau",
+        "meaning": "merayakan; mengucapkan selamat"
+      },
+      {
+        "kanji": "動かす",
+        "kana": "うごかす",
+        "romaji": "ugokasu",
+        "meaning": "menggerakkan; memindahkan"
+      },
+      {
+        "kanji": "訴える",
+        "kana": "うったえる",
+        "romaji": "uttaeru",
+        "meaning": "mengadukan; mengajukan gugatan; menyampaikan keluhan"
+      },
+      {
+        "kanji": "うなる",
+        "kana": "うなる",
+        "romaji": "unaru",
+        "meaning": "mengerang; menggeram"
+      },
+      {
+        "kanji": "奪う",
+        "kana": "うばう",
+        "romaji": "ubau",
+        "meaning": "merebut; merampas"
+      },
+      {
+        "kanji": "裏切る",
+        "kana": "うらぎる",
+        "romaji": "uragiru",
+        "meaning": "mengkhianati"
+      },
+      {
+        "kanji": "描く",
+        "kana": "えがく",
+        "romaji": "egaku",
+        "meaning": "menggambar; melukiskan"
+      },
+      {
+        "kanji": "追い付く",
+        "kana": "おいつく",
+        "romaji": "oitsuku",
+        "meaning": "menyusul; berhasil mengejar"
+      },
+      {
+        "kanji": "覆う",
+        "kana": "おおう",
+        "romaji": "oou",
+        "meaning": "menutupi; menyelubungi"
+      },
+      {
+        "kanji": "贈る",
+        "kana": "おくる",
+        "romaji": "okuru",
+        "meaning": "memberikan sebagai hadiah"
+      },
+      {
+        "kanji": "収める",
+        "kana": "おさめる",
+        "romaji": "osameru",
+        "meaning": "menyimpan; memasukkan; memperoleh"
+      },
+      {
+        "kanji": "恐れる",
+        "kana": "おそれる",
+        "romaji": "osoreru",
+        "meaning": "takut; mengkhawatirkan"
+      },
+      {
+        "kanji": "劣る",
+        "kana": "おとる",
+        "romaji": "otoru",
+        "meaning": "lebih rendah; kalah dibandingkan"
+      },
+      {
+        "kanji": "溺れる",
+        "kana": "おぼれる",
+        "romaji": "oboreru",
+        "meaning": "tenggelam; terlalu larut dalam sesuatu"
+      },
+      {
+        "kanji": "お目に掛かる",
+        "kana": "おめにかかる",
+        "romaji": "omenikakaru",
+        "meaning": "bertemu (ungkapan rendah hati)"
+      },
+      {
+        "kanji": "居る",
+        "kana": "おる",
+        "romaji": "oru",
+        "meaning": "ada; berada (ungkapan rendah hati)"
+      },
+      {
+        "kanji": "降ろす",
+        "kana": "おろす",
+        "romaji": "orosu",
+        "meaning": "menurunkan; mengeluarkan dari kendaraan"
+      },
+      {
+        "kanji": "飼う",
+        "kana": "かう",
+        "romaji": "kau",
+        "meaning": "memelihara (hewan)"
+      },
+      {
+        "kanji": "換える",
+        "kana": "かえる",
+        "romaji": "kaeru",
+        "meaning": "menukar; mengganti"
+      },
+      {
+        "kanji": "替える",
+        "kana": "かえる",
+        "romaji": "kaeru",
+        "meaning": "mengganti dengan yang lain"
+      },
+      {
+        "kanji": "抱える",
+        "kana": "かかえる",
+        "romaji": "kakaeru",
+        "meaning": "mengangkat atau membawa di lengan; menanggung"
+      },
+      {
+        "kanji": "輝く",
+        "kana": "かがやく",
+        "romaji": "kagayaku",
+        "meaning": "bersinar; berkilau"
+      },
+      {
+        "kanji": "罹る",
+        "kana": "かかる",
+        "romaji": "kakaru",
+        "meaning": "terjangkit; menderita (penyakit)"
+      },
+      {
+        "kanji": "限る",
+        "kana": "かぎる",
+        "romaji": "kagiru",
+        "meaning": "membatasi; terbatas pada"
+      },
+      {
+        "kanji": "隠す",
+        "kana": "かくす",
+        "romaji": "kakusu",
+        "meaning": "menyembunyikan"
+      },
+      {
+        "kanji": "隠れる",
+        "kana": "かくれる",
+        "romaji": "kakureru",
+        "meaning": "bersembunyi; tersembunyi"
+      },
+      {
+        "kanji": "欠ける",
+        "kana": "かける",
+        "romaji": "kakeru",
+        "meaning": "kurang; menjadi tidak lengkap; gompal"
+      },
+      {
+        "kanji": "囲む",
+        "kana": "かこむ",
+        "romaji": "kakomu",
+        "meaning": "mengelilingi; mengepung"
+      },
+      {
+        "kanji": "稼ぐ",
+        "kana": "かせぐ",
+        "romaji": "kasegu",
+        "meaning": "mencari nafkah; menghasilkan uang"
+      },
+      {
+        "kanji": "数える",
+        "kana": "かぞえる",
+        "romaji": "kazoeru",
+        "meaning": "menghitung"
+      },
+      {
+        "kanji": "語る",
+        "kana": "かたる",
+        "romaji": "kataru",
+        "meaning": "menceritakan; membicarakan"
+      },
+      {
+        "kanji": "被る",
+        "kana": "かぶる",
+        "romaji": "kaburu",
+        "meaning": "memakai (di kepala); menanggung (kerugian)"
+      },
+      {
+        "kanji": "刈る",
+        "kana": "かる",
+        "romaji": "karu",
+        "meaning": "memotong; memangkas; memanen"
+      },
+      {
+        "kanji": "気に入る",
+        "kana": "きにいる",
+        "romaji": "kiniiru",
+        "meaning": "menyukai; cocok di hati"
+      },
+      {
+        "kanji": "嫌う",
+        "kana": "きらう",
+        "romaji": "kirau",
+        "meaning": "tidak suka; membenci"
+      },
+      {
+        "kanji": "切れる",
+        "kana": "きれる",
+        "romaji": "kireru",
+        "meaning": "terpotong; tajam; habis atau terputus"
+      },
+      {
+        "kanji": "腐る",
+        "kana": "くさる",
+        "romaji": "kusaru",
+        "meaning": "membusuk"
+      },
+      {
+        "kanji": "下す",
+        "kana": "くだす",
+        "romaji": "kudasu",
+        "meaning": "menurunkan; menjatuhkan (keputusan)"
+      }
+    ],
+    "vocabAttribution": "Kosakata verba N3 dalam bab ini diadaptasi dari OpenJLPT (CC BY-SA 4.0). Makna Bahasa Indonesia diselaraskan untuk materi Fude. Referensi sumber: https://github.com/evanclan/OpenJLPT."
   }
 ]
