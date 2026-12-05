@@ -96,6 +96,52 @@ const APPROVED_ROMAJI_VARIANTS_BY_KANA = new Map([
   ["しゅっちょうします", ["shucchoushimasu"]],
 ]);
 
+const ROMAJI_FORMATTING_BY_SURFACE = new Map([
+  ["サンドイッチ", "sandoitchi"],
+  ["ボランティア", "borantia"],
+  ["パーティールーム", "paatii ruumu"],
+  ["ミーティング", "miitingu"],
+  ["それはいいですね。", "sore wa ii desu ne."],
+  ["それはいけませんね。", "sore wa ikemasen ne."],
+  ["ファイト", "faito"],
+  ["ファイル", "fairu"],
+  ["うーん。", "uun."],
+  ["困ったなあ。", "komatta naa."],
+  ["ちょっとお願いがあるんですが。", "chotto onegai ga arun desu ga."],
+  ["お先にどうぞ。", "osaki ni douzo."],
+  ["ああ、よかった。", "aa, yokatta."],
+  ["覚えていません。", "oboete imasen."],
+  ["ご苦労さま。", "gokurousama."],
+  ["何かご希望がありますか。", "nanika gokibou ga arimasu ka."],
+  ["～とか、～とか", "~ toka, ~ toka."],
+  ["これでいいですか。", "kore de ii desu ka."],
+  ["これで終わりましょう。", "kore de owarimashou."],
+  ["よかったですね。", "yokatta desu ne."],
+  ["あ、いけない。", "a, ikenai."],
+  ["お先に失礼します。", "osaki ni shitsurei shimasu."],
+  ["お疲れさまでした。", "otsukaresama deshita."],
+  ["どうでしょうか。", "dou deshou ka."],
+  ["どうなさいますか。", "dou nasaimasu ka."],
+  ["どういう風になさいますか。", "dou iu fuu ni nasaimasu ka."],
+  ["みたいにしてください。", "mitai ni shite kudasai."],
+  ["これでよろしいでしょうか。", "kore de yoroshii deshou ka."],
+  ["どうもお疲れ様でした。", "doumo otsukaresama deshita."],
+  ["DVD（ディーブイディー）", "DVD (diibuidii)"],
+  ["楽しみにしています。", "tanoshimi ni shite imasu."],
+  ["以上です。", "ijou desu."],
+  ["申し訳ありません。", "moushiwake arimasen."],
+  ["お待たせしました。", "omatase shimashita."],
+  ["今いいでしょうか。", "ima ii deshou ka."],
+  ["どちらさまでしょうか。", "dochira sama deshou ka."],
+  ["構いません。", "kamaimasen."],
+  ["いいことですね。", "ii koto desu ne."],
+  ["お忙しいですか。", "oisogashii desu ka."],
+  ["よろしくお伝えください。", "yoroshiku otsutae kudasai."],
+  ["失礼いたします。", "shitsurei itashimasu."],
+  ["一言よろしいでしょうか。", "hitokoto yoroshii deshou ka."],
+  ["ダイニングキッチン", "dainingu kicchin"],
+  ["実は", "jitsu wa"],
+]);
 function normalize(value) {
   return String(value ?? "")
     .normalize("NFKC")
@@ -173,6 +219,26 @@ async function main() {
           preferredRomaji: preferred ?? null,
           approvedVariants: approved,
           reason: "spelling differs after normalizing particle を and word separators",
+        });
+      }
+
+      const requiredRomajiFormat = ROMAJI_FORMATTING_BY_SURFACE.get(entry.kanji);
+      if (requiredRomajiFormat && entry.romaji.trim() !== requiredRomajiFormat) {
+        failures.push({
+          source: source.label,
+          word: label,
+          storedRomaji: entry.romaji,
+          expectedRomajiFormat: requiredRomajiFormat,
+          reason: "romaji spacing or punctuation differs from the curated display format",
+        });
+      }
+
+      if (/[。、！？「」『』（）]/u.test(entry.romaji)) {
+        failures.push({
+          source: source.label,
+          word: label,
+          storedRomaji: entry.romaji,
+          reason: "romaji must use Latin punctuation, not Japanese punctuation",
         });
       }
 
