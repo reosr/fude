@@ -20888,5 +20888,610 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 21,
+    "level": "N3",
+    "title": "Kosakata N3 13: Tubuh, Lingkungan, dan Hubungan Sosial",
+    "tips": "Bab ini memperluas kosakata untuk membicarakan kesehatan, pertanian, lingkungan, pekerjaan sehari-hari, dan hubungan sosial. Perhatikan perbedaan <b>灰（はい）</b> yang berarti abu dan <b>埃（ほこり）</b> yang berarti debu. Selain itu, <b>農家（のうか）</b> dapat menunjuk rumah tangga petani, sedangkan <b>農民（のうみん）</b> menunjuk orang yang bekerja sebagai petani.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "心臓",
+        "kana": "しんぞう",
+        "romaji": "shinzou",
+        "meaning": "jantung"
+      },
+      {
+        "kanji": "手術",
+        "kana": "しゅじゅつ",
+        "romaji": "shujutsu",
+        "meaning": "operasi; pembedahan"
+      },
+      {
+        "kanji": "骨",
+        "kana": "ほね",
+        "romaji": "hone",
+        "meaning": "tulang"
+      },
+      {
+        "kanji": "腹",
+        "kana": "はら",
+        "romaji": "hara",
+        "meaning": "perut; bagian abdomen"
+      },
+      {
+        "kanji": "胸",
+        "kana": "むね",
+        "romaji": "mune",
+        "meaning": "dada; bagian dada"
+      },
+      {
+        "kanji": "農家",
+        "kana": "のうか",
+        "romaji": "nouka",
+        "meaning": "keluarga petani; rumah tangga yang bertani"
+      },
+      {
+        "kanji": "農民",
+        "kana": "のうみん",
+        "romaji": "noumin",
+        "meaning": "petani; kaum tani"
+      },
+      {
+        "kanji": "原",
+        "kana": "はら",
+        "romaji": "hara",
+        "meaning": "padang; hamparan tanah terbuka"
+      },
+      {
+        "kanji": "湾",
+        "kana": "わん",
+        "romaji": "wan",
+        "meaning": "teluk"
+      },
+      {
+        "kanji": "灰",
+        "kana": "はい",
+        "romaji": "hai",
+        "meaning": "abu"
+      },
+      {
+        "kanji": "炎",
+        "kana": "ほのお",
+        "romaji": "honoo",
+        "meaning": "nyala api"
+      },
+      {
+        "kanji": "埃",
+        "kana": "ほこり",
+        "romaji": "hokori",
+        "meaning": "debu"
+      },
+      {
+        "kanji": "燃える",
+        "kana": "もえる",
+        "romaji": "moeru",
+        "meaning": "terbakar; menyala"
+      },
+      {
+        "kanji": "羽",
+        "kana": "はね",
+        "romaji": "hane",
+        "meaning": "bulu; sayap burung"
+      },
+      {
+        "kanji": "残す",
+        "kana": "のこす",
+        "romaji": "nokosu",
+        "meaning": "meninggalkan; menyisakan"
+      },
+      {
+        "kanji": "乗せる",
+        "kana": "のせる",
+        "romaji": "noseru",
+        "meaning": "menaikkan; membawa seseorang atau sesuatu"
+      },
+      {
+        "kanji": "支える",
+        "kana": "ささえる",
+        "romaji": "sasaeru",
+        "meaning": "menopang; mendukung"
+      },
+      {
+        "kanji": "張る",
+        "kana": "はる",
+        "romaji": "haru",
+        "meaning": "menempelkan; memasang; merentangkan"
+      },
+      {
+        "kanji": "針",
+        "kana": "はり",
+        "romaji": "hari",
+        "meaning": "jarum; jarum jam"
+      },
+      {
+        "kanji": "破る",
+        "kana": "やぶる",
+        "romaji": "yaburu",
+        "meaning": "merobek; melanggar aturan atau janji"
+      },
+      {
+        "kanji": "分ける",
+        "kana": "わける",
+        "romaji": "wakeru",
+        "meaning": "membagi; memisahkan"
+      },
+      {
+        "kanji": "割る",
+        "kana": "わる",
+        "romaji": "waru",
+        "meaning": "memecahkan; membagi"
+      },
+      {
+        "kanji": "微笑む",
+        "kana": "ほほえむ",
+        "romaji": "hohoemu",
+        "meaning": "tersenyum tipis"
+      },
+      {
+        "kanji": "誇り",
+        "kana": "ほこり",
+        "romaji": "hokori",
+        "meaning": "kebanggaan"
+      },
+      {
+        "kanji": "喜び",
+        "kana": "よろこび",
+        "romaji": "yorokobi",
+        "meaning": "kegembiraan; sukacita"
+      },
+      {
+        "kanji": "別れ",
+        "kana": "わかれ",
+        "romaji": "wakare",
+        "meaning": "perpisahan"
+      },
+      {
+        "kanji": "愉快",
+        "kana": "ゆかい",
+        "romaji": "yukai",
+        "meaning": "menyenangkan; menggembirakan"
+      },
+      {
+        "kanji": "悪口",
+        "kana": "わるくち",
+        "romaji": "warukuchi",
+        "meaning": "ucapan buruk; hinaan"
+      },
+      {
+        "kanji": "論争",
+        "kana": "ろんそう",
+        "romaji": "ronsou",
+        "meaning": "perdebatan sengit; kontroversi"
+      },
+      {
+        "kanji": "流行",
+        "kana": "りゅうこう",
+        "romaji": "ryuukou",
+        "meaning": "tren; mode; sesuatu yang sedang populer"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Tubuh dan kesehatan",
+        "explanation": "Kosakata ini dipakai untuk membicarakan bagian tubuh dan tindakan medis secara umum. 心臓 adalah organ yang memompa darah, sedangkan 胸 menunjuk bagian dada. 手術 digunakan untuk tindakan pembedahan.",
+        "focusWords": [
+          "心臓",
+          "手術",
+          "骨",
+          "腹",
+          "胸"
+        ],
+        "collocations": [
+          {
+            "phrase": "心臓が動く",
+            "meaning": "jantung berdetak"
+          },
+          {
+            "phrase": "手術を受ける",
+            "meaning": "menjalani operasi"
+          },
+          {
+            "phrase": "骨を丈夫にする",
+            "meaning": "memperkuat tulang"
+          },
+          {
+            "phrase": "腹が痛む",
+            "meaning": "perut terasa sakit"
+          },
+          {
+            "phrase": "胸がいっぱいになる",
+            "meaning": "merasa sangat terharu"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>心臓<rt>しんぞう</rt></ruby>は休まずに、体全体へ血液を送っている。",
+            "translation": "Jantung terus mengirimkan darah ke seluruh tubuh tanpa berhenti."
+          },
+          {
+            "kanji": "<ruby>手術<rt>しゅじゅつ</rt></ruby>の前に、医師から説明を受けた。",
+            "translation": "Sebelum operasi, saya menerima penjelasan dari dokter."
+          },
+          {
+            "kanji": "<ruby>骨<rt>ほね</rt></ruby>を丈夫に保つために、毎日の食事に気をつけている。",
+            "translation": "Saya memperhatikan makanan sehari-hari untuk menjaga tulang tetap kuat."
+          },
+          {
+            "kanji": "食べすぎて、<ruby>腹<rt>はら</rt></ruby>が痛くなった。",
+            "translation": "Karena makan terlalu banyak, perut saya terasa sakit."
+          },
+          {
+            "kanji": "友人から温かい言葉をもらい、<ruby>胸<rt>むね</rt></ruby>がいっぱいになった。",
+            "translation": "Saya sangat terharu setelah menerima kata-kata hangat dari teman."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "心臓 dan 胸",
+            "text": "心臓（しんぞう）adalah organ jantung di dalam tubuh. 胸（むね）adalah bagian dada; kata ini juga digunakan untuk menggambarkan perasaan, misalnya 胸がいっぱいになる."
+          },
+          {
+            "title": "腹",
+            "text": "腹（はら）berarti perut atau bagian abdomen. Dalam percakapan, お腹（おなか）lebih umum dan terdengar lebih halus."
+          },
+          {
+            "title": "手術",
+            "text": "手術 berarti tindakan operasi atau pembedahan. Ungkapan yang umum adalah 手術を受ける (menjalani operasi) dan 手術をする (melakukan operasi)."
+          }
+        ]
+      },
+      {
+        "title": "Pertanian dan kehidupan pedesaan",
+        "explanation": "農家 merujuk pada keluarga atau rumah tangga yang menjalankan kegiatan pertanian, sedangkan 農民 menyebut orang-orang yang bekerja sebagai petani. 原 dapat digunakan untuk menyebut hamparan tanah yang terbuka.",
+        "focusWords": [
+          "農家",
+          "農民",
+          "原"
+        ],
+        "collocations": [
+          {
+            "phrase": "農家を営む",
+            "meaning": "menjalankan usaha pertanian"
+          },
+          {
+            "phrase": "農民が働く",
+            "meaning": "para petani bekerja"
+          },
+          {
+            "phrase": "広い原が広がる",
+            "meaning": "hamparan padang yang luas terbentang"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "祖父母は小さな<ruby>農家<rt>のうか</rt></ruby>を営んでいる。",
+            "translation": "Kakek dan nenek menjalankan usaha pertanian kecil."
+          },
+          {
+            "kanji": "この村では、多くの<ruby>農民<rt>のうみん</rt></ruby>が米や野菜を育てている。",
+            "translation": "Di desa ini, banyak petani menanam padi dan sayuran."
+          },
+          {
+            "kanji": "春になると、広い<ruby>原<rt>はら</rt></ruby>に草花が見られる。",
+            "translation": "Saat musim semi tiba, bunga-bunga liar dapat terlihat di padang yang luas."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "農家 dan 農民",
+            "text": "農家（のうか）dapat menunjuk keluarga atau rumah tangga petani, juga usaha pertaniannya. 農民（のうみん）menunjuk orang-orang yang bekerja sebagai petani."
+          },
+          {
+            "title": "原",
+            "text": "原（はら）berarti hamparan tanah terbuka atau padang. Kata ini juga muncul dalam nama tempat dan gabungan kata."
+          }
+        ]
+      },
+      {
+        "title": "Alam, lingkungan, dan perubahan",
+        "explanation": "Kosakata ini membantu menjelaskan teluk, abu, nyala api, debu, proses terbakar, serta bagian tubuh burung. Perhatikan perbedaan 灰 yang berarti abu dan 埃 yang berarti debu.",
+        "focusWords": [
+          "湾",
+          "灰",
+          "炎",
+          "埃",
+          "燃える",
+          "羽"
+        ],
+        "collocations": [
+          {
+            "phrase": "湾の景色",
+            "meaning": "pemandangan teluk"
+          },
+          {
+            "phrase": "灰が残る",
+            "meaning": "abu masih tersisa"
+          },
+          {
+            "phrase": "炎が上がる",
+            "meaning": "nyala api membesar atau menjulang"
+          },
+          {
+            "phrase": "埃を払う",
+            "meaning": "membersihkan debu"
+          },
+          {
+            "phrase": "木が燃える",
+            "meaning": "kayu terbakar"
+          },
+          {
+            "phrase": "鳥の羽",
+            "meaning": "bulu burung"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "船は美しい<ruby>湾<rt>わん</rt></ruby>の中をゆっくり進んでいった。",
+            "translation": "Kapal itu bergerak perlahan di dalam teluk yang indah."
+          },
+          {
+            "kanji": "ストーブの近くに、少し<ruby>灰<rt>はい</rt></ruby>が残っていた。",
+            "translation": "Masih ada sedikit abu di dekat pemanas."
+          },
+          {
+            "kanji": "暖炉の<ruby>炎<rt>ほのお</rt></ruby>が部屋を明るくしている。",
+            "translation": "Nyala api perapian menerangi ruangan."
+          },
+          {
+            "kanji": "机の上の<ruby>埃<rt>ほこり</rt></ruby>を布で拭いた。",
+            "translation": "Saya mengelap debu di atas meja dengan kain."
+          },
+          {
+            "kanji": "乾いた葉が<ruby>燃<rt>も</rt></ruby>えて、煙が上がった。",
+            "translation": "Daun-daun kering terbakar dan asap mengepul."
+          },
+          {
+            "kanji": "鳥の<ruby>羽<rt>はね</rt></ruby>が風に乗って、庭に落ちてきた。",
+            "translation": "Bulu burung terbawa angin dan jatuh ke taman."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "灰 dan 埃",
+            "text": "灰（はい）adalah abu yang tersisa setelah sesuatu terbakar. 埃（ほこり）adalah debu yang menempel atau berkumpul di permukaan benda."
+          },
+          {
+            "title": "炎 dan 燃える",
+            "text": "炎（ほのお）adalah nyala api yang terlihat. 燃える（もえる）adalah kata kerja yang berarti terbakar atau menyala."
+          },
+          {
+            "title": "羽",
+            "text": "羽（はね）dapat berarti bulu atau sayap burung. Dalam konteks penghitung, kanji 羽 juga memiliki penggunaan khusus sebagai penghitung hewan tertentu."
+          }
+        ]
+      },
+      {
+        "title": "Tindakan, pekerjaan, dan pengelolaan benda",
+        "explanation": "Kata kerja ini sering dipakai dalam kegiatan sehari-hari: menyisakan sesuatu, menaikkan penumpang atau barang, menopang, memasang, menjahit, melanggar aturan, dan membagi sesuatu.",
+        "focusWords": [
+          "残す",
+          "乗せる",
+          "支える",
+          "張る",
+          "針",
+          "破る",
+          "分ける",
+          "割る"
+        ],
+        "collocations": [
+          {
+            "phrase": "料理を残す",
+            "meaning": "menyisakan makanan"
+          },
+          {
+            "phrase": "車に乗せる",
+            "meaning": "menaikkan seseorang ke mobil"
+          },
+          {
+            "phrase": "生活を支える",
+            "meaning": "menopang kehidupan"
+          },
+          {
+            "phrase": "壁にポスターを張る",
+            "meaning": "menempelkan poster di dinding"
+          },
+          {
+            "phrase": "針に糸を通す",
+            "meaning": "memasukkan benang ke jarum"
+          },
+          {
+            "phrase": "規則を破る",
+            "meaning": "melanggar peraturan"
+          },
+          {
+            "phrase": "二つに分ける",
+            "meaning": "membagi menjadi dua"
+          },
+          {
+            "phrase": "卵を割る",
+            "meaning": "memecahkan telur"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "料理を少し<ruby>残<rt>のこ</rt></ruby>して、後で食べることにした。",
+            "translation": "Saya memutuskan untuk menyisakan sedikit makanan dan memakannya nanti."
+          },
+          {
+            "kanji": "運転手は子供を車に<ruby>乗<rt>の</rt></ruby>せた。",
+            "translation": "Pengemudi itu menaikkan anak tersebut ke mobil."
+          },
+          {
+            "kanji": "古い橋を太い柱が<ruby>支<rt>ささ</rt></ruby>えている。",
+            "translation": "Jembatan tua itu ditopang oleh tiang-tiang yang tebal."
+          },
+          {
+            "kanji": "壁に新しいポスターを<ruby>張<rt>は</rt></ruby>った。",
+            "translation": "Saya menempelkan poster baru di dinding."
+          },
+          {
+            "kanji": "母は<ruby>針<rt>はり</rt></ruby>に糸を通して、ボタンを直した。",
+            "translation": "Ibu memasukkan benang ke jarum lalu memperbaiki kancing."
+          },
+          {
+            "kanji": "規則を<ruby>破<rt>やぶ</rt></ruby>ると、ほかの人に迷惑がかかる。",
+            "translation": "Jika melanggar peraturan, orang lain juga akan dirugikan."
+          },
+          {
+            "kanji": "大きな仕事を三つに<ruby>分<rt>わ</rt></ruby>けて、順番に進めた。",
+            "translation": "Saya membagi pekerjaan besar menjadi tiga bagian dan mengerjakannya secara berurutan."
+          },
+          {
+            "kanji": "卵をボウルに<ruby>割<rt>わ</rt></ruby>って、よく混ぜた。",
+            "translation": "Saya memecahkan telur ke dalam mangkuk lalu mengaduknya hingga rata."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "乗せる dan 乗る",
+            "text": "乗せる（のせる）adalah kata kerja transitif: seseorang menaikkan penumpang atau barang. 乗る（のる）berarti naik atau menumpang, dari sudut pandang orang yang naik."
+          },
+          {
+            "title": "張る",
+            "text": "張る（はる）dapat berarti menempelkan atau memasang sesuatu, misalnya ポスターを張る. Kata ini juga digunakan untuk sesuatu yang direntangkan atau dibentangkan."
+          },
+          {
+            "title": "破る dan 割る",
+            "text": "破る（やぶる）digunakan untuk merobek kertas atau melanggar aturan/janji. 割る（わる）digunakan untuk memecahkan benda atau membagi sesuatu."
+          },
+          {
+            "title": "針",
+            "text": "針（はり）berarti jarum jahit atau jarum jam. Ungkapan 針に糸を通す berarti memasukkan benang ke jarum."
+          }
+        ]
+      },
+      {
+        "title": "Perasaan, sikap, dan hubungan",
+        "explanation": "Kosakata ini digunakan untuk menggambarkan senyum, kebanggaan, kegembiraan, perpisahan, dan suasana yang menyenangkan.",
+        "focusWords": [
+          "微笑む",
+          "誇り",
+          "喜び",
+          "別れ",
+          "愉快"
+        ],
+        "collocations": [
+          {
+            "phrase": "優しく微笑む",
+            "meaning": "tersenyum dengan lembut"
+          },
+          {
+            "phrase": "誇りを持つ",
+            "meaning": "memiliki rasa bangga"
+          },
+          {
+            "phrase": "喜びを感じる",
+            "meaning": "merasakan kegembiraan"
+          },
+          {
+            "phrase": "別れを惜しむ",
+            "meaning": "merasa berat berpisah"
+          },
+          {
+            "phrase": "愉快な出来事",
+            "meaning": "peristiwa yang menyenangkan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "彼女は私の話を聞いて、優しく<ruby>微笑<rt>ほほえ</rt></ruby>んだ。",
+            "translation": "Dia tersenyum lembut setelah mendengarkan cerita saya."
+          },
+          {
+            "kanji": "地域の伝統を守ることは、私たちの<ruby>誇<rt>ほこ</rt></ruby>りだ。",
+            "translation": "Menjaga tradisi daerah merupakan kebanggaan kami."
+          },
+          {
+            "kanji": "合格の知らせを聞いたとき、大きな<ruby>喜<rt>よろこ</rt></ruby>びを感じた。",
+            "translation": "Saat mendengar kabar kelulusan, saya merasakan kegembiraan yang besar."
+          },
+          {
+            "kanji": "駅で友人との<ruby>別<rt>わか</rt></ruby>れを惜しんだ。",
+            "translation": "Saya merasa berat berpisah dengan teman di stasiun."
+          },
+          {
+            "kanji": "旅行中に、<ruby>愉快<rt>ゆかい</rt></ruby>な出来事がたくさんあった。",
+            "translation": "Selama perjalanan, ada banyak kejadian yang menyenangkan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "微笑む",
+            "text": "微笑む（ほほえむ）berarti tersenyum lembut atau tipis. Kata ini lebih menggambarkan ekspresi wajah daripada tertawa."
+          },
+          {
+            "title": "誇り",
+            "text": "誇り（ほこり）adalah rasa bangga atau sesuatu yang menjadi kebanggaan. Jangan tertukar dengan 埃（ほこり）yang berarti debu; bacaannya sama tetapi kanjinya berbeda."
+          },
+          {
+            "title": "愉快",
+            "text": "愉快（ゆかい）berarti menyenangkan atau menggembirakan. Sering dipakai untuk menggambarkan suasana, orang, atau pengalaman."
+          }
+        ]
+      },
+      {
+        "title": "Komunikasi, perdebatan, dan tren",
+        "explanation": "Kosakata ini membantu membicarakan ucapan yang menyakiti orang lain, perdebatan antara pendapat, dan hal-hal yang sedang populer di masyarakat.",
+        "focusWords": [
+          "悪口",
+          "論争",
+          "流行"
+        ],
+        "collocations": [
+          {
+            "phrase": "悪口を言う",
+            "meaning": "mengucapkan hinaan; membicarakan keburukan seseorang"
+          },
+          {
+            "phrase": "論争が続く",
+            "meaning": "perdebatan terus berlangsung"
+          },
+          {
+            "phrase": "流行に遅れる",
+            "meaning": "tertinggal dari tren"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "人の<ruby>悪口<rt>わるくち</rt></ruby>を言うのはよくない。",
+            "translation": "Tidak baik mengucapkan hinaan tentang orang lain."
+          },
+          {
+            "kanji": "二つの意見の違いから、長い<ruby>論争<rt>ろんそう</rt></ruby>が続いた。",
+            "translation": "Karena perbedaan dua pendapat, perdebatan panjang terus berlangsung."
+          },
+          {
+            "kanji": "最近、この形のかばんが若者の間で<ruby>流行<rt>りゅうこう</rt></ruby>している。",
+            "translation": "Akhir-akhir ini, tas dengan model ini sedang populer di kalangan anak muda."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "悪口",
+            "text": "悪口（わるくち）adalah ucapan buruk atau hinaan tentang seseorang. Ungkapan 悪口を言う berarti mengucapkan hal buruk tentang orang lain."
+          },
+          {
+            "title": "論争",
+            "text": "論争（ろんそう）adalah perdebatan yang cukup sengit atau berkepanjangan karena perbedaan pendapat."
+          },
+          {
+            "title": "流行",
+            "text": "流行（りゅうこう）berarti tren atau sesuatu yang sedang populer. Ungkapan 流行している berarti sedang menjadi tren."
+          }
+        ]
+      }
+    ]
   }
 ]
