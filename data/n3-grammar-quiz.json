@@ -4410,5 +4410,220 @@
         "explanation": "保証（ほしょう）berarti jaminan atau garansi. Jangan tertukar dengan 保障 yang berarti perlindungan atau jaminan keamanan."
       }
     ]
+  },
+  {
+    "bab": 71,
+    "questions": [
+      {
+        "id": "b71-v1",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti organ jantung.",
+        "sentence": "（ ___ ）は全身に血液を送る大切な器官です。",
+        "answer": "心臓",
+        "options": [
+          "心臓",
+          "胸",
+          "腹",
+          "骨"
+        ],
+        "explanation": "心臓（しんぞう）berarti jantung, yaitu organ yang memompa darah ke seluruh tubuh."
+      },
+      {
+        "id": "b71-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti operasi atau pembedahan.",
+        "sentence": "医師は来週、患者の（ ___ ）を行う予定です。",
+        "answer": "手術",
+        "options": [
+          "手術",
+          "農業",
+          "論争",
+          "別れ"
+        ],
+        "explanation": "手術（しゅじゅつ）berarti operasi atau tindakan pembedahan."
+      },
+      {
+        "id": "b71-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti keluarga atau rumah tangga petani.",
+        "sentence": "この地域では、代々（ ___ ）を営んでいる家が多い。",
+        "answer": "農家",
+        "options": [
+          "農家",
+          "農民",
+          "農地",
+          "農作"
+        ],
+        "explanation": "農家（のうか）dapat menunjuk keluarga atau rumah tangga yang menjalankan usaha pertanian."
+      },
+      {
+        "id": "b71-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti teluk.",
+        "sentence": "船は静かな（ ___ ）に入っていった。",
+        "answer": "湾",
+        "options": [
+          "湾",
+          "原",
+          "農家",
+          "胸"
+        ],
+        "explanation": "湾（わん）berarti teluk, yaitu bagian laut yang menjorok ke daratan."
+      },
+      {
+        "id": "b71-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti abu, sisa dari sesuatu yang terbakar.",
+        "sentence": "火が消えた後、地面に白い（ ___ ）が残っていた。",
+        "answer": "灰",
+        "options": [
+          "灰",
+          "埃",
+          "炎",
+          "羽"
+        ],
+        "explanation": "灰（はい）berarti abu. Jangan tertukar dengan 埃（ほこり）yang berarti debu."
+      },
+      {
+        "id": "b71-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti nyala api.",
+        "sentence": "暖炉の（ ___ ）を見ながら、家族で話をした。",
+        "answer": "炎",
+        "options": [
+          "炎",
+          "灰",
+          "湾",
+          "骨"
+        ],
+        "explanation": "炎（ほのお）berarti nyala api yang terlihat."
+      },
+      {
+        "id": "b71-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti debu.",
+        "sentence": "棚にたまった（ ___ ）をきれいに拭いた。",
+        "answer": "埃",
+        "options": [
+          "埃",
+          "灰",
+          "羽",
+          "原"
+        ],
+        "explanation": "埃（ほこり）berarti debu yang menempel atau berkumpul pada permukaan."
+      },
+      {
+        "id": "b71-v8",
+        "type": "vocab",
+        "question": "Pilih kata kerja intransitif yang berarti terbakar atau menyala.",
+        "sentence": "乾いた木はよく（ ___ ）。",
+        "answer": "燃える",
+        "options": [
+          "燃える",
+          "残す",
+          "乗せる",
+          "分ける"
+        ],
+        "explanation": "燃える（もえる）adalah kata kerja intransitif yang berarti terbakar atau menyala."
+      },
+      {
+        "id": "b71-v9",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menyisakan sesuatu.",
+        "sentence": "食べられない分は、無理をせずに（ ___ ）ことにした。",
+        "answer": "残す",
+        "options": [
+          "残す",
+          "割る",
+          "支える",
+          "張る"
+        ],
+        "explanation": "残す（のこす）berarti meninggalkan atau menyisakan sesuatu."
+      },
+      {
+        "id": "b71-v10",
+        "type": "vocab",
+        "question": "Pilih kata kerja transitif yang berarti menaikkan seseorang atau sesuatu ke kendaraan.",
+        "sentence": "駅で友人を車に（ ___ ）、家まで送った。",
+        "answer": "乗せて",
+        "options": [
+          "乗せて",
+          "乗って",
+          "燃えて",
+          "分けて"
+        ],
+        "explanation": "乗せる（のせる）berarti menaikkan atau membawa penumpang/barang. 乗る（のる）berarti naik atau menumpang dari sudut pandang orang yang naik."
+      },
+      {
+        "id": "b71-v11",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menopang atau mendukung.",
+        "sentence": "家族みんなで協力して、生活を（ ___ ）いる。",
+        "answer": "支えて",
+        "options": [
+          "支えて",
+          "破って",
+          "割って",
+          "残して"
+        ],
+        "explanation": "支える（ささえる）berarti menopang atau mendukung."
+      },
+      {
+        "id": "b71-v12",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menempelkan atau memasang poster.",
+        "sentence": "壁に新しいポスターを（ ___ ）。",
+        "answer": "張った",
+        "options": [
+          "張った",
+          "割った",
+          "残した",
+          "乗せた"
+        ],
+        "explanation": "張る（はる）dapat berarti menempelkan atau memasang sesuatu, seperti poster."
+      },
+      {
+        "id": "b71-v13",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti melanggar aturan.",
+        "sentence": "規則を（ ___ ）と、ほかの人にも迷惑がかかる。",
+        "answer": "破る",
+        "options": [
+          "破る",
+          "分ける",
+          "支える",
+          "微笑む"
+        ],
+        "explanation": "破る（やぶる）dapat berarti merobek atau melanggar aturan maupun janji."
+      },
+      {
+        "id": "b71-v14",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti perdebatan sengit atau kontroversi.",
+        "sentence": "その問題について、専門家の間で長い（ ___ ）が続いている。",
+        "answer": "論争",
+        "options": [
+          "論争",
+          "流行",
+          "喜び",
+          "別れ"
+        ],
+        "explanation": "論争（ろんそう）berarti perdebatan sengit atau kontroversi karena perbedaan pendapat."
+      },
+      {
+        "id": "b71-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tren atau sesuatu yang sedang populer.",
+        "sentence": "最近、若者の間でこの音楽が（ ___ ）している。",
+        "answer": "流行",
+        "options": [
+          "流行",
+          "誇り",
+          "微笑み",
+          "農民"
+        ],
+        "explanation": "流行（りゅうこう）berarti tren atau sesuatu yang sedang populer."
+      }
+    ]
   }
 ]
