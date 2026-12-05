@@ -125,6 +125,14 @@ const tests = [
     expected: "tabete wa narimasen",
   },
   {
+    name: "〜てはいけません memisahkan は dari はいけません",
+    source: {
+      surface: "触ってはいけません",
+      rubySpans: [{ start: 0, end: 1, reading: "さわ" }],
+    },
+    expected: "sawatte wa ikemasen",
+  },
+  {
     name: "を sebagai partikel dibaca o",
     source: {
       surface: "私は本を読みます",
