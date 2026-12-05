@@ -273,6 +273,21 @@ const corpusRegressionTests = [
     surface: "彼は長い間舞台で演奏を続け、去年引退した。",
     expected: "kare wa nagai aida butai de ensou o tsuzuke, kyonen intai shita.",
   },
+  {
+    name: "明るさ keeps its lexical reading as one adjective noun",
+    surface: "二つの色はよく似ているが、明るさが少し微妙に違う。",
+    expected: "futatsu no iro wa yoku nite iru ga, akarusa ga sukoshi bimyou ni chigau.",
+  },
+  {
+    name: "通れません uses the intransitive passage reading",
+    surface: "この道路は工事のため、しばらく通れません。",
+    expected: "kono douro wa kouji no tame, shibaraku tooremasen.",
+  },
+  {
+    name: "一年を通して reads 通して as tooshite",
+    surface: "熱帯の地域では、一年を通して気温が高い。",
+    expected: "nettai no chiiki de wa, ichinen o tooshite kion ga takai.",
+  },
 ];
 
 for (const test of corpusRegressionTests) {
