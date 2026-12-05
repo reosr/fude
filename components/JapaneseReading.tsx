@@ -624,8 +624,8 @@ export default function JapaneseReading({
   const automaticRomaji =
     segmentedRomaji ??
     (/[\u3400-\u4dbf\u4e00-\u9fff々]/u.test(fallbackRomaji) ? "" : fallbackRomaji);
-  // Hasil otomatis dari furigana menjadi sumber utama di semua halaman;
-  // romaji manual hanya dipakai jika bacaan otomatis tidak tersedia.
+  // Romaji manual yang sudah dikurasi menjadi sumber utama;
+  // hasil otomatis dari furigana menjadi fallback bila data manual kosong.
   const romanization = resolveRomaji(
     explicitRomaji,
     automaticRomaji,
