@@ -508,7 +508,84 @@ export default function Home() {
           <div className="space-y-4">
             <h4 className="font-bold text-lg text-[#EAE6DD]">{isKanaBab ? "Daftar Huruf" : "Kosakata Bab Ini"}</h4>
             {babData.vocabAttribution && <p className="text-[11px] leading-relaxed text-[#817A73]">{babData.vocabAttribution}</p>}
-            
+
+            {!isKanaBab && Array.isArray(babData.vocabLessons) && babData.vocabLessons.length > 0 && (
+              <div className="space-y-4 mt-5">
+                <div className="space-y-1">
+                  <h4 className="font-bold text-lg text-[#EAE6DD]">Belajar Pemakaian Kosakata</h4>
+                  <p className="text-xs leading-relaxed text-[#A3A099]">
+                    Pelajari kelompok kata berdasarkan konteks, perhatikan pasangan kata yang umum, lalu baca contoh kalimat dan artinya.
+                  </p>
+                </div>
+                {babData.vocabLessons.map((lesson: any, lessonIndex: number) => (
+                  <section key={lessonIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-4">
+                    <div className="space-y-2">
+                      <h5 className="font-bold text-base md:text-lg text-[#D6AD4F]">{lesson.title}</h5>
+                      <p className="text-sm leading-6 text-[#C7C1B7]">{lesson.explanation}</p>
+                    </div>
+
+                    {Array.isArray(lesson.focusWords) && lesson.focusWords.length > 0 && (
+                      <div className="space-y-2">
+                        <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Kata fokus</p>
+                        <div className="flex flex-wrap gap-2">
+                          {lesson.focusWords.map((word: string) => {
+                            const vocabItem = babData.vocab.find((item: any) => item.kanji === word);
+                            return (
+                              <span key={word} className="inline-flex items-center gap-1.5 rounded-lg border border-[#44413D] bg-[#121110]/70 px-2.5 py-1.5">
+                                <span className="font-mincho text-base text-[#EAE6DD]">{word}</span>
+                                {vocabItem?.kana && <span className="text-[10px] text-[#D6AD4F]">{vocabItem.kana}</span>}
+                              </span>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    )}
+
+                    {Array.isArray(lesson.collocations) && lesson.collocations.length > 0 && (
+                      <div className="space-y-2">
+                        <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Pasangan kata yang umum</p>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                          {lesson.collocations.map((item: any, itemIndex: number) => (
+                            <div key={itemIndex} className="rounded-lg border border-[#33312E]/80 bg-[#121110]/50 px-3 py-2">
+                              <JapaneseReading
+                                html={item.phrase}
+                                translation={item.meaning}
+                                showRomaji={false}
+                                allowIndexFallback
+                                contentClassName="font-mincho text-base leading-relaxed text-[#EAE6DD]"
+                                kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
+                                romajiClassName="mt-1 text-xs italic text-[#A9A398]"
+                                translationClassName="mt-1 text-xs leading-5 text-[#A3A099]"
+                              />
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {Array.isArray(lesson.examples) && lesson.examples.length > 0 && (
+                      <div className="space-y-2">
+                        <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Contoh kalimat dan terjemahan</p>
+                        {lesson.examples.map((example: any, exampleIndex: number) => (
+                          <div key={exampleIndex} className="rounded-lg border border-[#33312E]/70 bg-[#121110]/60 p-3 md:p-4">
+                            <JapaneseReading
+                              html={example.kanji}
+                              translation={example.translation}
+                              allowIndexFallback
+                              contentClassName="font-mincho text-lg md:text-xl leading-[2.4] text-[#EAE6DD] tracking-wide"
+                              kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]"
+                              romajiClassName="mt-1 text-sm italic tracking-wide text-[#A9A398]"
+                              translationClassName="mt-2 border-t border-[#33312E]/70 pt-2 text-sm leading-6 text-[#A3A099]"
+                            />
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </section>
+                ))}
+              </div>
+            )}
+
             {isKanaBab ? (
               <>
               <div className="mt-4 grid grid-cols-3 gap-2" role="group" aria-label="Pilih kelompok kana">
