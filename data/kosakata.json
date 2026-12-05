@@ -9042,7 +9042,7 @@
       {
         "kanji": "困ったなあ。",
         "kana": "こまったなあ。",
-        "romaji": "komattanaa。",
+        "romaji": "komatta naa.",
         "meaning": "aduh, bagaimana ini?",
         "imageQuery": "What shall I do?",
         "imageUrl": "https://loremflickr.com/400/300/what-shall-i-do"
@@ -9860,7 +9860,7 @@
       {
         "kanji": "ちょっとお願いがあるんですが。",
         "kana": "ちょっとおねがいがあるんですが。",
-        "romaji": "chottoonegaigaarundesuga。",
+        "romaji": "chotto onegai ga arun desu ga.",
         "meaning": "sebenarnya saya ada permintaan kecil",
         "imageQuery": "I have a favor to ask.",
         "imageUrl": "https://loremflickr.com/400/300/i-have-a-favor-to-ask"
@@ -10249,7 +10249,7 @@
       {
         "kanji": "お先にどうぞ。",
         "kana": "おさきにどうぞ。",
-        "romaji": "osakinidouzo。",
+        "romaji": "osaki ni douzo.",
         "meaning": "silakan duluan",
         "imageQuery": "Go ahead, please.",
         "imageUrl": "https://loremflickr.com/400/300/go-ahead-please"
@@ -10257,7 +10257,7 @@
       {
         "kanji": "ああ、よかった。",
         "kana": "ああ、よかった。",
-        "romaji": "aa、yokatta。",
+        "romaji": "aa, yokatta.",
         "meaning": "ah, syukurlah",
         "imageQuery": "Thank goodness!",
         "imageUrl": "https://loremflickr.com/400/300/thank-goodness"
@@ -10273,7 +10273,7 @@
       {
         "kanji": "覚えていません。",
         "kana": "おぼえていません。",
-        "romaji": "oboeteimasen。",
+        "romaji": "oboete imasen.",
         "meaning": "saya tidak ingat",
         "imageQuery": "I don't remember.",
         "imageUrl": "https://loremflickr.com/400/300/i-don-t-remember"
@@ -10758,7 +10758,7 @@
       {
         "kanji": "ご苦労さま。",
         "kana": "ごくろうさま。",
-        "romaji": "gokurousama。",
+        "romaji": "gokurousama.",
         "meaning": "terima kasih atas kerja kerasnya (kepada bawahan)",
         "imageQuery": "Thank you for your hard work. (to a subordinate)",
         "imageUrl": "https://loremflickr.com/400/300/thank-you-for-your-hard-work-to-a-subordinate"
@@ -10774,7 +10774,7 @@
       {
         "kanji": "何かご希望がありますか。",
         "kana": "なにかごきぼうがありますか。",
-        "romaji": "nanikagokibougaarimasuka。",
+        "romaji": "nanika gokibou ga arimasu ka.",
         "meaning": "apakah ada permintaan khusus?",
         "imageQuery": "Do you have any requests?",
         "imageUrl": "https://loremflickr.com/400/300/do-you-have-any-requests"
@@ -10798,7 +10798,7 @@
       {
         "kanji": "～とか、～とか",
         "kana": "～とか、～とか",
-        "romaji": "～toka、～toka",
+        "romaji": "~ toka, ~ toka.",
         "meaning": "~ dan ~, misalnya",
         "imageQuery": "~, ~, and so on",
         "imageUrl": "https://loremflickr.com/400/300/and-so-on"
@@ -12506,7 +12506,7 @@
       {
         "kanji": "これでいいですか。",
         "kana": "これでいいですか。",
-        "romaji": "koredeiidesuka。",
+        "romaji": "kore de ii desu ka.",
         "meaning": "apakah begini sudah benar?",
         "imageQuery": "Is this all right?",
         "imageUrl": "https://loremflickr.com/400/300/is-this-all-right"
@@ -12839,7 +12839,7 @@
       {
         "kanji": "これで終わりましょう。",
         "kana": "これでおわりましょう。",
-        "romaji": "koredeowarimashou。",
+        "romaji": "kore de owarimashou.",
         "meaning": "mari kita akhiri sampai di sini",
         "imageQuery": "We'll finish now.",
         "imageUrl": "https://loremflickr.com/400/300/we-ll-finish-now"
@@ -13649,7 +13649,7 @@
       {
         "kanji": "よかったですね。",
         "kana": "よかったですね。",
-        "romaji": "yokattadesune。",
+        "romaji": "yokatta desu ne.",
         "meaning": "syukurlah; bagus sekali",
         "imageQuery": "That's lucky, isn't it?",
         "imageUrl": "https://loremflickr.com/400/300/that-s-lucky-isn-t-it"
@@ -14030,7 +14030,7 @@
       {
         "kanji": "あ、いけない。",
         "kana": "あ、いけない。",
-        "romaji": "a、ikenai。",
+        "romaji": "a, ikenai.",
         "meaning": "aduh, gawat; oh, tidak",
         "imageQuery": "Oops!",
         "imageUrl": "https://loremflickr.com/400/300/oops"
@@ -14038,7 +14038,7 @@
       {
         "kanji": "お先に失礼します。",
         "kana": "おさきにしつれいします。",
-        "romaji": "osakinishitsureishimasu。",
+        "romaji": "osaki ni shitsurei shimasu.",
         "meaning": "permisi, saya pulang lebih dahulu",
         "imageQuery": "Excuse me (for leaving before you).",
         "imageUrl": "https://loremflickr.com/400/300/excuse-me-for-leaving-before-you"
@@ -14515,7 +14515,7 @@
       {
         "kanji": "お疲れさまでした。",
         "kana": "おつかれさまでした。",
-        "romaji": "otsukaresamadeshita。",
+        "romaji": "otsukaresama deshita.",
         "meaning": "terima kasih atas kerja kerasnya",
         "imageQuery": "Thank you for your hard work.",
         "imageUrl": "https://loremflickr.com/400/300/thank-you-for-your-hard-work"
@@ -14936,7 +14936,7 @@
       {
         "kanji": "どうでしょうか。",
         "kana": "どうでしょうか。",
-        "romaji": "doudeshouka。",
+        "romaji": "dou deshou ka.",
         "meaning": "bagaimana menurut Anda?",
         "imageQuery": "How is~?",
         "imageUrl": "https://loremflickr.com/400/300/how-is"
@@ -16572,7 +16572,7 @@
       {
         "kanji": "どうなさいますか。",
         "kana": "どうなさいますか。",
-        "romaji": "dounasaimasuka。",
+        "romaji": "dou nasaimasu ka.",
         "meaning": "Anda ingin bagaimana? (ungkapan sopan)",
         "imageQuery": "What can I do for you?",
         "imageUrl": "https://loremflickr.com/400/300/what-can-i-do-for-you"
@@ -16580,7 +16580,7 @@
       {
         "kanji": "どういう風になさいますか。",
         "kana": "どういうふうになさいますか。",
-        "romaji": "douiufuuninasaimasuka。",
+        "romaji": "dou iu fuu ni nasaimasu ka.",
         "meaning": "Anda ingin dibuat seperti apa?",
         "imageQuery": "How would you like it done?",
         "imageUrl": "https://loremflickr.com/400/300/how-would-you-like-it-done"
@@ -16596,7 +16596,7 @@
       {
         "kanji": "みたいにしてください。",
         "kana": "みたいにしてください。",
-        "romaji": "mitainishitekudasai。",
+        "romaji": "mitai ni shite kudasai.",
         "meaning": "tolong buat seperti ~",
         "imageQuery": "Do it like ~.",
         "imageUrl": "https://loremflickr.com/400/300/do-it-like"
@@ -16604,7 +16604,7 @@
       {
         "kanji": "これでよろしいでしょうか。",
         "kana": "これでよろしいでしょうか。",
-        "romaji": "koredeyoroshiideshouka。",
+        "romaji": "kore de yoroshii deshou ka.",
         "meaning": "apakah ini sudah sesuai?",
         "imageQuery": "Would this be all right?",
         "imageUrl": "https://loremflickr.com/400/300/would-this-be-all-right"
@@ -16612,7 +16612,7 @@
       {
         "kanji": "どうもお疲れ様でした。",
         "kana": "どうもおつかれさまでした。",
-        "romaji": "doumootsukaresamadeshita。",
+        "romaji": "doumo otsukaresama deshita.",
         "meaning": "terima kasih atas kesabaran/kerja keras Anda",
         "imageQuery": "Thank you for being patient.",
         "imageUrl": "https://loremflickr.com/400/300/thank-you-for-being-patient"
@@ -16620,7 +16620,7 @@
       {
         "kanji": "DVD（ディーブイディー）",
         "kana": "DVD（ディーブイディー）",
-        "romaji": "DVD（deiibuideii）",
+        "romaji": "DVD (diibuidii)",
         "meaning": "DVD",
         "imageQuery": "DVD",
         "imageUrl": "https://loremflickr.com/400/300/dvd"
@@ -16849,7 +16849,7 @@
       {
         "kanji": "楽しみにしています。",
         "kana": "たのしみに しています。",
-        "romaji": "tanoshimini shiteimasu。",
+        "romaji": "tanoshimi ni shite imasu.",
         "meaning": "menantikan; tidak sabar menunggu",
         "imageQuery": "be looking forward to",
         "imageUrl": "https://loremflickr.com/400/300/be-looking-forward-to"
@@ -16857,7 +16857,7 @@
       {
         "kanji": "以上です。",
         "kana": "いじょうです。",
-        "romaji": "ijoudesu。",
+        "romaji": "ijou desu.",
         "meaning": "sekian; itu saja",
         "imageQuery": "That's all.",
         "imageUrl": "https://loremflickr.com/400/300/that-s-all"
@@ -17038,7 +17038,7 @@
       {
         "kanji": "申し訳ありません。",
         "kana": "もうしわけありません。",
-        "romaji": "moushiwakearimasen。",
+        "romaji": "moushiwake arimasen.",
         "meaning": "mohon maaf",
         "imageQuery": "I'm sorry.",
         "imageUrl": "https://loremflickr.com/400/300/i-m-sorry"
@@ -17182,7 +17182,7 @@
       {
         "kanji": "お待たせしました。",
         "kana": "おまたせしました。",
-        "romaji": "omataseshimashita。",
+        "romaji": "omatase shimashita.",
         "meaning": "maaf telah membuat Anda menunggu",
         "imageQuery": "Sorry to have kept you waiting.",
         "imageUrl": "https://loremflickr.com/400/300/sorry-to-have-kept-you-waiting"
@@ -17214,7 +17214,7 @@
       {
         "kanji": "今いいでしょうか。",
         "kana": "いまいいでしょうか。",
-        "romaji": "imaiideshouka。",
+        "romaji": "ima ii deshou ka.",
         "meaning": "apakah sekarang waktunya tepat?",
         "imageQuery": "May I bother you now?",
         "imageUrl": "https://loremflickr.com/400/300/may-i-bother-you-now"
@@ -17222,7 +17222,7 @@
       {
         "kanji": "どちらさまでしょうか。",
         "kana": "どちらさまでしょうか。",
-        "romaji": "dochirasamadeshouka。",
+        "romaji": "dochira sama deshou ka.",
         "meaning": "dengan siapa saya berbicara? (ungkapan telepon)",
         "imageQuery": "Who is this, please?",
         "imageUrl": "https://loremflickr.com/400/300/who-is-this-please"
@@ -17784,7 +17784,7 @@
       {
         "kanji": "構いません。",
         "kana": "かまいません。",
-        "romaji": "kamaimasen。",
+        "romaji": "kamaimasen.",
         "meaning": "tidak masalah; tidak keberatan",
         "imageQuery": "it's all right.",
         "imageUrl": "https://loremflickr.com/400/300/it-s-all-right"
@@ -17808,7 +17808,7 @@
       {
         "kanji": "いいことですね。",
         "kana": "いいことですね。",
-        "romaji": "iikotodesune。",
+        "romaji": "ii koto desu ne.",
         "meaning": "bagus sekali; itu hal yang baik",
         "imageQuery": "That's good.",
         "imageUrl": "https://loremflickr.com/400/300/that-s-good"
@@ -17816,7 +17816,7 @@
       {
         "kanji": "お忙しいですか。",
         "kana": "おいそがしいですか。",
-        "romaji": "oisogashiidesuka。",
+        "romaji": "oisogashii desu ka.",
         "meaning": "apakah Anda sedang sibuk?",
         "imageQuery": "Are you busy?",
         "imageUrl": "https://loremflickr.com/400/300/are-you-busy"
@@ -18029,7 +18029,7 @@
       {
         "kanji": "よろしくお伝えください。",
         "kana": "よろしくおつたえください。",
-        "romaji": "yoroshikuotsutaekudasai。",
+        "romaji": "yoroshiku otsutae kudasai.",
         "meaning": "tolong sampaikan salam saya",
         "imageQuery": "please say hello.",
         "imageUrl": "https://loremflickr.com/400/300/please-say-hello"
@@ -18037,7 +18037,7 @@
       {
         "kanji": "失礼いたします。",
         "kana": "しつれいいたします。",
-        "romaji": "shitsureiitashimasu。",
+        "romaji": "shitsurei itashimasu.",
         "meaning": "permisi; saya pamit (sangat sopan)",
         "imageQuery": "Good bye.",
         "imageUrl": "https://loremflickr.com/400/300/good-bye"
@@ -18338,7 +18338,7 @@
       {
         "kanji": "一言よろしいでしょうか。",
         "kana": "ひとことよろしいでしょうか。",
-        "romaji": "hitokotoyoroshiideshouka。",
+        "romaji": "hitokoto yoroshii deshou ka.",
         "meaning": "bolehkah saya menyampaikan sepatah kata?",
         "imageQuery": "May I say one word?",
         "imageUrl": "https://loremflickr.com/400/300/may-i-say-one-word"
