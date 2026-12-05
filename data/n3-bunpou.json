@@ -12898,5 +12898,501 @@
         "meaning": "sisi; arah; pihak"
       }
     ]
+  },
+  {
+    "bab": 16,
+    "level": "N3",
+    "title": "Kosakata N3 8: Masyarakat, Makna, dan Konsep",
+    "tips": "Paket ini memuat kosakata seputar hubungan sosial, kegiatan, gagasan, penilaian, dan konsep umum. Perhatikan kata penghubung dan adverbia seperti まるで, ますます, 寧ろ, 滅多に, やがて, dan 要するに karena nuansanya sangat bergantung pada konteks kalimat.",
+    "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "迷子",
+        "kana": "まいご",
+        "romaji": "maigo",
+        "meaning": "anak yang tersesat"
+      },
+      {
+        "kanji": "任せる",
+        "kana": "まかせる",
+        "romaji": "makaseru",
+        "meaning": "mempercayakan; menyerahkan kepada"
+      },
+      {
+        "kanji": "まさか",
+        "kana": "まさか",
+        "romaji": "masaka",
+        "meaning": "masa mungkin; tidak disangka"
+      },
+      {
+        "kanji": "ますます",
+        "kana": "ますます",
+        "romaji": "masumasu",
+        "meaning": "semakin; makin lama makin"
+      },
+      {
+        "kanji": "街",
+        "kana": "まち",
+        "romaji": "machi",
+        "meaning": "kota; jalan di kawasan perkotaan"
+      },
+      {
+        "kanji": "祭",
+        "kana": "まつり",
+        "romaji": "matsuri",
+        "meaning": "festival; perayaan"
+      },
+      {
+        "kanji": "学ぶ",
+        "kana": "まなぶ",
+        "romaji": "manabu",
+        "meaning": "belajar; mempelajari secara mendalam"
+      },
+      {
+        "kanji": "真似",
+        "kana": "まね",
+        "romaji": "mane",
+        "meaning": "tiruan; meniru"
+      },
+      {
+        "kanji": "守る",
+        "kana": "まもる",
+        "romaji": "mamoru",
+        "meaning": "melindungi; mematuhi; menjaga"
+      },
+      {
+        "kanji": "まるで",
+        "kana": "まるで",
+        "romaji": "marude",
+        "meaning": "seolah-olah; benar-benar"
+      },
+      {
+        "kanji": "回す",
+        "kana": "まわす",
+        "romaji": "mawasu",
+        "meaning": "memutar; mengedarkan"
+      },
+      {
+        "kanji": "回り",
+        "kana": "まわり",
+        "romaji": "mawari",
+        "meaning": "sekeliling; lingkungan sekitar"
+      },
+      {
+        "kanji": "万一",
+        "kana": "まんいち",
+        "romaji": "man'ichi",
+        "meaning": "kalau-kalau; seandainya terjadi sesuatu"
+      },
+      {
+        "kanji": "味方",
+        "kana": "みかた",
+        "romaji": "mikata",
+        "meaning": "pihak yang mendukung; sekutu"
+      },
+      {
+        "kanji": "見事",
+        "kana": "みごと",
+        "romaji": "migoto",
+        "meaning": "mengagumkan; luar biasa; berhasil dengan baik"
+      },
+      {
+        "kanji": "満ちる",
+        "kana": "みちる",
+        "romaji": "michiru",
+        "meaning": "penuh; terisi; mencapai puncak"
+      },
+      {
+        "kanji": "見舞い",
+        "kana": "みまい",
+        "romaji": "mimai",
+        "meaning": "kunjungan untuk menjenguk; ungkapan simpati"
+      },
+      {
+        "kanji": "土産",
+        "kana": "みやげ",
+        "romaji": "miyage",
+        "meaning": "oleh-oleh; cendera mata"
+      },
+      {
+        "kanji": "明後日",
+        "kana": "みょうごにち",
+        "romaji": "myougonichi",
+        "meaning": "lusa"
+      },
+      {
+        "kanji": "未来",
+        "kana": "みらい",
+        "romaji": "mirai",
+        "meaning": "masa depan"
+      },
+      {
+        "kanji": "魅力",
+        "kana": "みりょく",
+        "romaji": "miryoku",
+        "meaning": "daya tarik; pesona"
+      },
+      {
+        "kanji": "向かい",
+        "kana": "むかい",
+        "romaji": "mukai",
+        "meaning": "seberang; sisi yang berhadapan"
+      },
+      {
+        "kanji": "迎え",
+        "kana": "むかえ",
+        "romaji": "mukae",
+        "meaning": "penjemputan; orang yang datang menjemput"
+      },
+      {
+        "kanji": "向く",
+        "kana": "むく",
+        "romaji": "muku",
+        "meaning": "menghadap; cocok untuk"
+      },
+      {
+        "kanji": "向ける",
+        "kana": "むける",
+        "romaji": "mukeru",
+        "meaning": "mengarah ke; mengarahkan"
+      },
+      {
+        "kanji": "無視",
+        "kana": "むし",
+        "romaji": "mushi",
+        "meaning": "mengabaikan; tidak menghiraukan"
+      },
+      {
+        "kanji": "虫歯",
+        "kana": "むしば",
+        "romaji": "mushiba",
+        "meaning": "gigi berlubang; karies gigi"
+      },
+      {
+        "kanji": "寧ろ",
+        "kana": "むしろ",
+        "romaji": "mushiro",
+        "meaning": "justru; lebih baik; sebaliknya"
+      },
+      {
+        "kanji": "結ぶ",
+        "kana": "むすぶ",
+        "romaji": "musubu",
+        "meaning": "mengikat; menghubungkan; menjalin"
+      },
+      {
+        "kanji": "夢中",
+        "kana": "むちゅう",
+        "romaji": "muchuu",
+        "meaning": "asyik; tenggelam dalam sesuatu"
+      },
+      {
+        "kanji": "明確",
+        "kana": "めいかく",
+        "romaji": "meikaku",
+        "meaning": "jelas; tegas; terdefinisi"
+      },
+      {
+        "kanji": "命じる",
+        "kana": "めいじる",
+        "romaji": "meijiru",
+        "meaning": "memerintahkan; menugaskan"
+      },
+      {
+        "kanji": "名人",
+        "kana": "めいじん",
+        "romaji": "meijin",
+        "meaning": "ahli; pakar; maestro"
+      },
+      {
+        "kanji": "命令",
+        "kana": "めいれい",
+        "romaji": "meirei",
+        "meaning": "perintah; instruksi"
+      },
+      {
+        "kanji": "滅多に",
+        "kana": "めったに",
+        "romaji": "mettani",
+        "meaning": "jarang (biasanya dengan bentuk negatif)"
+      },
+      {
+        "kanji": "メモ",
+        "kana": "メモ",
+        "romaji": "memo",
+        "meaning": "catatan singkat; memo"
+      },
+      {
+        "kanji": "メンバー",
+        "kana": "メンバー",
+        "romaji": "menbaa",
+        "meaning": "anggota; personel"
+      },
+      {
+        "kanji": "申し訳",
+        "kana": "もうしわけ",
+        "romaji": "moushiwake",
+        "meaning": "permintaan maaf; alasan pembelaan"
+      },
+      {
+        "kanji": "木曜",
+        "kana": "もくよう",
+        "romaji": "mokuyou",
+        "meaning": "hari Kamis (bentuk singkat 木曜日)"
+      },
+      {
+        "kanji": "文字",
+        "kana": "もじ",
+        "romaji": "moji",
+        "meaning": "huruf; karakter tulisan"
+      },
+      {
+        "kanji": "もしも",
+        "kana": "もしも",
+        "romaji": "moshimo",
+        "meaning": "seandainya; kalau misalnya"
+      },
+      {
+        "kanji": "持ち上げる",
+        "kana": "もちあげる",
+        "romaji": "mochiageru",
+        "meaning": "mengangkat; mengangkat ke atas"
+      },
+      {
+        "kanji": "用いる",
+        "kana": "もちいる",
+        "romaji": "mochiiru",
+        "meaning": "menggunakan; memanfaatkan"
+      },
+      {
+        "kanji": "尤も",
+        "kana": "もっとも",
+        "romaji": "mottomo",
+        "meaning": "memang benar; wajar; meskipun demikian"
+      },
+      {
+        "kanji": "元",
+        "kana": "もと",
+        "romaji": "moto",
+        "meaning": "asal; sumber; keadaan semula"
+      },
+      {
+        "kanji": "戻す",
+        "kana": "もどす",
+        "romaji": "modosu",
+        "meaning": "mengembalikan; menaruh kembali"
+      },
+      {
+        "kanji": "基づく",
+        "kana": "もとづく",
+        "romaji": "motozuku",
+        "meaning": "berdasarkan; berlandaskan"
+      },
+      {
+        "kanji": "求める",
+        "kana": "もとめる",
+        "romaji": "motomeru",
+        "meaning": "mencari; meminta; menginginkan"
+      },
+      {
+        "kanji": "物音",
+        "kana": "ものおと",
+        "romaji": "monooto",
+        "meaning": "suara; bunyi yang terdengar"
+      },
+      {
+        "kanji": "物語",
+        "kana": "ものがたり",
+        "romaji": "monogatari",
+        "meaning": "cerita; kisah"
+      },
+      {
+        "kanji": "物事",
+        "kana": "ものごと",
+        "romaji": "monogoto",
+        "meaning": "segala hal; berbagai perkara"
+      },
+      {
+        "kanji": "模様",
+        "kana": "もよう",
+        "romaji": "moyou",
+        "meaning": "pola; corak; keadaan"
+      },
+      {
+        "kanji": "やがて",
+        "kana": "やがて",
+        "romaji": "yagate",
+        "meaning": "tak lama kemudian; akhirnya"
+      },
+      {
+        "kanji": "役",
+        "kana": "やく",
+        "romaji": "yaku",
+        "meaning": "peran; tugas; fungsi"
+      },
+      {
+        "kanji": "約",
+        "kana": "やく",
+        "romaji": "yaku",
+        "meaning": "sekitar; kira-kira"
+      },
+      {
+        "kanji": "厄介",
+        "kana": "やっかい",
+        "romaji": "yakkai",
+        "meaning": "merepotkan; masalah; beban"
+      },
+      {
+        "kanji": "宿",
+        "kana": "やど",
+        "romaji": "yado",
+        "meaning": "penginapan; tempat bermalam"
+      },
+      {
+        "kanji": "雇う",
+        "kana": "やとう",
+        "romaji": "yatou",
+        "meaning": "mempekerjakan; mengangkat sebagai pegawai"
+      },
+      {
+        "kanji": "屋根",
+        "kana": "やね",
+        "romaji": "yane",
+        "meaning": "atap"
+      },
+      {
+        "kanji": "やや",
+        "kana": "やや",
+        "romaji": "yaya",
+        "meaning": "agak; sedikit; lumayan"
+      },
+      {
+        "kanji": "唯一",
+        "kana": "ゆいいつ",
+        "romaji": "yuiitsu",
+        "meaning": "satu-satunya; hanya satu"
+      },
+      {
+        "kanji": "勇気",
+        "kana": "ゆうき",
+        "romaji": "yuuki",
+        "meaning": "keberanian"
+      },
+      {
+        "kanji": "優秀",
+        "kana": "ゆうしゅう",
+        "romaji": "yuushuu",
+        "meaning": "unggul; sangat baik; berprestasi"
+      },
+      {
+        "kanji": "優勝",
+        "kana": "ゆうしょう",
+        "romaji": "yuushou",
+        "meaning": "juara; kemenangan kejuaraan"
+      },
+      {
+        "kanji": "友情",
+        "kana": "ゆうじょう",
+        "romaji": "yuujou",
+        "meaning": "persahabatan"
+      },
+      {
+        "kanji": "友人",
+        "kana": "ゆうじん",
+        "romaji": "yuujin",
+        "meaning": "teman; sahabat"
+      },
+      {
+        "kanji": "有能",
+        "kana": "ゆうのう",
+        "romaji": "yuunou",
+        "meaning": "cakap; kompeten; mampu"
+      },
+      {
+        "kanji": "郵便",
+        "kana": "ゆうびん",
+        "romaji": "yuubin",
+        "meaning": "pos; layanan surat-menyurat"
+      },
+      {
+        "kanji": "有利",
+        "kana": "ゆうり",
+        "romaji": "yuuri",
+        "meaning": "menguntungkan; memiliki keuntungan"
+      },
+      {
+        "kanji": "豊か",
+        "kana": "ゆたか",
+        "romaji": "yutaka",
+        "meaning": "kaya; melimpah; makmur"
+      },
+      {
+        "kanji": "許す",
+        "kana": "ゆるす",
+        "romaji": "yurusu",
+        "meaning": "mengizinkan; memaafkan"
+      },
+      {
+        "kanji": "容易",
+        "kana": "ようい",
+        "romaji": "youi",
+        "meaning": "mudah; sederhana"
+      },
+      {
+        "kanji": "要求",
+        "kana": "ようきゅう",
+        "romaji": "youkyuu",
+        "meaning": "permintaan; tuntutan"
+      },
+      {
+        "kanji": "用心",
+        "kana": "ようじん",
+        "romaji": "youjin",
+        "meaning": "kehati-hatian; kewaspadaan"
+      },
+      {
+        "kanji": "要するに",
+        "kana": "ようするに",
+        "romaji": "yousuruni",
+        "meaning": "singkatnya; intinya"
+      },
+      {
+        "kanji": "要素",
+        "kana": "ようそ",
+        "romaji": "youso",
+        "meaning": "unsur; elemen"
+      },
+      {
+        "kanji": "要点",
+        "kana": "ようてん",
+        "romaji": "youten",
+        "meaning": "pokok utama; inti pembahasan"
+      },
+      {
+        "kanji": "予算",
+        "kana": "よさん",
+        "romaji": "yosan",
+        "meaning": "anggaran"
+      },
+      {
+        "kanji": "予報",
+        "kana": "よほう",
+        "romaji": "yohou",
+        "meaning": "prakiraan; ramalan"
+      },
+      {
+        "kanji": "連続",
+        "kana": "れんぞく",
+        "romaji": "renzoku",
+        "meaning": "berurutan; berturut-turut; kesinambungan"
+      },
+      {
+        "kanji": "料金",
+        "kana": "りょうきん",
+        "romaji": "ryoukin",
+        "meaning": "biaya; tarif; ongkos"
+      }
+    ]
   }
 ]
