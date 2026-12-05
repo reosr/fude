@@ -11410,5 +11410,501 @@
         "meaning": "gaya; model"
       }
     ]
+  },
+  {
+    "bab": 13,
+    "level": "N3",
+    "title": "Kosakata N3 5: Sifat, Penalaran, dan Masyarakat",
+    "tips": "Paket ini mencakup kata sifat, penghubung, konsep sosial, serta kata yang dipakai untuk menyatakan alasan, perbandingan, dan keadaan. Perhatikan kata penghubung seperti すなわち, そこで, それでも, それとも karena fungsi tiap kata berbeda.",
+    "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "頭痛",
+        "kana": "ずつう",
+        "romaji": "zutsuu",
+        "meaning": "sakit kepala"
+      },
+      {
+        "kanji": "すてき",
+        "kana": "すてき",
+        "romaji": "suteki",
+        "meaning": "menawan; bagus sekali; indah"
+      },
+      {
+        "kanji": "既に",
+        "kana": "すでに",
+        "romaji": "sudeni",
+        "meaning": "sudah; sebelumnya"
+      },
+      {
+        "kanji": "すなわち",
+        "kana": "すなわち",
+        "romaji": "sunawachi",
+        "meaning": "yaitu; dengan kata lain"
+      },
+      {
+        "kanji": "全て",
+        "kana": "すべて",
+        "romaji": "subete",
+        "meaning": "semua; seluruhnya"
+      },
+      {
+        "kanji": "済ませる",
+        "kana": "すませる",
+        "romaji": "sumaseru",
+        "meaning": "menyelesaikan; membereskan"
+      },
+      {
+        "kanji": "鋭い",
+        "kana": "するどい",
+        "romaji": "surudoi",
+        "meaning": "tajam; peka"
+      },
+      {
+        "kanji": "税",
+        "kana": "ぜい",
+        "romaji": "zei",
+        "meaning": "pajak"
+      },
+      {
+        "kanji": "性格",
+        "kana": "せいかく",
+        "romaji": "seikaku",
+        "meaning": "kepribadian; karakter"
+      },
+      {
+        "kanji": "清潔",
+        "kana": "せいけつ",
+        "romaji": "seiketsu",
+        "meaning": "bersih; higienis"
+      },
+      {
+        "kanji": "制限",
+        "kana": "せいげん",
+        "romaji": "seigen",
+        "meaning": "batasan; pembatasan"
+      },
+      {
+        "kanji": "精神",
+        "kana": "せいしん",
+        "romaji": "seishin",
+        "meaning": "pikiran; semangat; jiwa"
+      },
+      {
+        "kanji": "成人",
+        "kana": "せいじん",
+        "romaji": "seijin",
+        "meaning": "orang dewasa; kedewasaan"
+      },
+      {
+        "kanji": "精々",
+        "kana": "せいぜい",
+        "romaji": "seizei",
+        "meaning": "paling banyak; semaksimal mungkin"
+      },
+      {
+        "kanji": "贅沢",
+        "kana": "ぜいたく",
+        "romaji": "zeitaku",
+        "meaning": "kemewahan; bermewah-mewahan"
+      },
+      {
+        "kanji": "青年",
+        "kana": "せいねん",
+        "romaji": "seinen",
+        "meaning": "pemuda; kaum muda"
+      },
+      {
+        "kanji": "政府",
+        "kana": "せいふ",
+        "romaji": "seifu",
+        "meaning": "pemerintah"
+      },
+      {
+        "kanji": "生物",
+        "kana": "せいぶつ",
+        "romaji": "seibutsu",
+        "meaning": "makhluk hidup; organisme"
+      },
+      {
+        "kanji": "生命",
+        "kana": "せいめい",
+        "romaji": "seimei",
+        "meaning": "kehidupan; nyawa"
+      },
+      {
+        "kanji": "世間",
+        "kana": "せけん",
+        "romaji": "seken",
+        "meaning": "masyarakat; dunia umum"
+      },
+      {
+        "kanji": "説",
+        "kana": "せつ",
+        "romaji": "setsu",
+        "meaning": "teori; pendapat"
+      },
+      {
+        "kanji": "設計",
+        "kana": "せっけい",
+        "romaji": "sekkei",
+        "meaning": "rancangan; desain"
+      },
+      {
+        "kanji": "絶対",
+        "kana": "ぜったい",
+        "romaji": "zettai",
+        "meaning": "mutlak; pasti"
+      },
+      {
+        "kanji": "絶滅",
+        "kana": "ぜつめつ",
+        "romaji": "zetsumetsu",
+        "meaning": "kepunahan; punah"
+      },
+      {
+        "kanji": "節約",
+        "kana": "せつやく",
+        "romaji": "setsuyaku",
+        "meaning": "penghematan; berhemat"
+      },
+      {
+        "kanji": "専攻",
+        "kana": "せんこう",
+        "romaji": "senkou",
+        "meaning": "bidang studi utama; jurusan"
+      },
+      {
+        "kanji": "全国",
+        "kana": "ぜんこく",
+        "romaji": "zenkoku",
+        "meaning": "seluruh negeri; nasional"
+      },
+      {
+        "kanji": "前者",
+        "kana": "ぜんしゃ",
+        "romaji": "zensha",
+        "meaning": "yang disebut pertama; pihak pertama"
+      },
+      {
+        "kanji": "選手",
+        "kana": "せんしゅ",
+        "romaji": "senshu",
+        "meaning": "pemain; atlet"
+      },
+      {
+        "kanji": "センター",
+        "kana": "センター",
+        "romaji": "sentaa",
+        "meaning": "pusat; sentra"
+      },
+      {
+        "kanji": "象",
+        "kana": "ぞう",
+        "romaji": "zou",
+        "meaning": "gajah"
+      },
+      {
+        "kanji": "想像",
+        "kana": "そうぞう",
+        "romaji": "souzou",
+        "meaning": "imajinasi; membayangkan"
+      },
+      {
+        "kanji": "装置",
+        "kana": "そうち",
+        "romaji": "souchi",
+        "meaning": "peralatan; perangkat; alat"
+      },
+      {
+        "kanji": "相当",
+        "kana": "そうとう",
+        "romaji": "soutou",
+        "meaning": "cukup besar; sepadan; sesuai"
+      },
+      {
+        "kanji": "速度",
+        "kana": "そくど",
+        "romaji": "sokudo",
+        "meaning": "kecepatan; laju"
+      },
+      {
+        "kanji": "底",
+        "kana": "そこ",
+        "romaji": "soko",
+        "meaning": "dasar; bagian bawah"
+      },
+      {
+        "kanji": "そこで",
+        "kana": "そこで",
+        "romaji": "sokode",
+        "meaning": "oleh karena itu; lalu; pada saat itu"
+      },
+      {
+        "kanji": "注ぐ",
+        "kana": "そそぐ",
+        "romaji": "sosogu",
+        "meaning": "menuangkan; mencurahkan"
+      },
+      {
+        "kanji": "育つ",
+        "kana": "そだつ",
+        "romaji": "sodatsu",
+        "meaning": "tumbuh; dibesarkan"
+      },
+      {
+        "kanji": "そっくり",
+        "kana": "そっくり",
+        "romaji": "sokkuri",
+        "meaning": "sangat mirip; persis seperti"
+      },
+      {
+        "kanji": "そっと",
+        "kana": "そっと",
+        "romaji": "sotto",
+        "meaning": "dengan pelan; diam-diam"
+      },
+      {
+        "kanji": "袖",
+        "kana": "そで",
+        "romaji": "sode",
+        "meaning": "lengan baju"
+      },
+      {
+        "kanji": "備える",
+        "kana": "そなえる",
+        "romaji": "sonaeru",
+        "meaning": "menyiapkan; melengkapi; memiliki"
+      },
+      {
+        "kanji": "ソファー",
+        "kana": "ソファー",
+        "romaji": "sofaa",
+        "meaning": "sofa"
+      },
+      {
+        "kanji": "粗末",
+        "kana": "そまつ",
+        "romaji": "somatsu",
+        "meaning": "sederhana; seadanya; kurang baik"
+      },
+      {
+        "kanji": "それぞれ",
+        "kana": "それぞれ",
+        "romaji": "sorezore",
+        "meaning": "masing-masing; setiap orang/benda"
+      },
+      {
+        "kanji": "それでも",
+        "kana": "それでも",
+        "romaji": "soredemo",
+        "meaning": "meskipun begitu; walaupun demikian"
+      },
+      {
+        "kanji": "それと",
+        "kana": "それと",
+        "romaji": "soreto",
+        "meaning": "dan juga; selain itu"
+      },
+      {
+        "kanji": "それとも",
+        "kana": "それとも",
+        "romaji": "soretomo",
+        "meaning": "atau; ataukah"
+      },
+      {
+        "kanji": "損",
+        "kana": "そん",
+        "romaji": "son",
+        "meaning": "kerugian; tidak menguntungkan"
+      },
+      {
+        "kanji": "尊敬",
+        "kana": "そんけい",
+        "romaji": "sonkei",
+        "meaning": "rasa hormat; menghormati"
+      },
+      {
+        "kanji": "存在",
+        "kana": "そんざい",
+        "romaji": "sonzai",
+        "meaning": "keberadaan; eksistensi"
+      },
+      {
+        "kanji": "尊重",
+        "kana": "そんちょう",
+        "romaji": "sonchou",
+        "meaning": "penghormatan; menghargai"
+      },
+      {
+        "kanji": "他",
+        "kana": "た",
+        "romaji": "ta",
+        "meaning": "yang lain; selain itu"
+      },
+      {
+        "kanji": "田",
+        "kana": "た",
+        "romaji": "ta",
+        "meaning": "sawah; lahan padi"
+      },
+      {
+        "kanji": "対",
+        "kana": "たい",
+        "romaji": "tai",
+        "meaning": "lawan; pasangan; versus"
+      },
+      {
+        "kanji": "台",
+        "kana": "だい",
+        "romaji": "dai",
+        "meaning": "dudukan; alas; kata penghitung mesin/kendaraan"
+      },
+      {
+        "kanji": "大",
+        "kana": "だい",
+        "romaji": "dai",
+        "meaning": "besar; utama"
+      },
+      {
+        "kanji": "体育",
+        "kana": "たいいく",
+        "romaji": "taiiku",
+        "meaning": "pendidikan jasmani; olahraga sekolah"
+      },
+      {
+        "kanji": "体温",
+        "kana": "たいおん",
+        "romaji": "taion",
+        "meaning": "suhu tubuh"
+      },
+      {
+        "kanji": "大気",
+        "kana": "たいき",
+        "romaji": "taiki",
+        "meaning": "atmosfer; udara"
+      },
+      {
+        "kanji": "代金",
+        "kana": "だいきん",
+        "romaji": "daikin",
+        "meaning": "harga; uang pembayaran"
+      },
+      {
+        "kanji": "退屈",
+        "kana": "たいくつ",
+        "romaji": "taikutsu",
+        "meaning": "kebosanan; membosankan"
+      },
+      {
+        "kanji": "滞在",
+        "kana": "たいざい",
+        "romaji": "taizai",
+        "meaning": "tinggal sementara; kunjungan"
+      },
+      {
+        "kanji": "大使",
+        "kana": "たいし",
+        "romaji": "taishi",
+        "meaning": "duta besar"
+      },
+      {
+        "kanji": "大臣",
+        "kana": "だいじん",
+        "romaji": "daijin",
+        "meaning": "menteri"
+      },
+      {
+        "kanji": "対する",
+        "kana": "たいする",
+        "romaji": "taisuru",
+        "meaning": "menghadapi; terhadap; berkenaan dengan"
+      },
+      {
+        "kanji": "大半",
+        "kana": "たいはん",
+        "romaji": "taihan",
+        "meaning": "sebagian besar; mayoritas"
+      },
+      {
+        "kanji": "大部分",
+        "kana": "だいぶぶん",
+        "romaji": "daibubun",
+        "meaning": "sebagian besar; mayoritas"
+      },
+      {
+        "kanji": "ダイヤ",
+        "kana": "ダイヤ",
+        "romaji": "daiya",
+        "meaning": "jadwal (kereta); berlian"
+      },
+      {
+        "kanji": "平ら",
+        "kana": "たいら",
+        "romaji": "taira",
+        "meaning": "rata; datar"
+      },
+      {
+        "kanji": "大陸",
+        "kana": "たいりく",
+        "romaji": "tairiku",
+        "meaning": "benua"
+      },
+      {
+        "kanji": "互い",
+        "kana": "たがい",
+        "romaji": "tagai",
+        "meaning": "saling; satu sama lain"
+      },
+      {
+        "kanji": "宝",
+        "kana": "たから",
+        "romaji": "takara",
+        "meaning": "harta; benda berharga"
+      },
+      {
+        "kanji": "宅",
+        "kana": "たく",
+        "romaji": "taku",
+        "meaning": "rumah; kediaman"
+      },
+      {
+        "kanji": "だけど",
+        "kana": "だけど",
+        "romaji": "dakedo",
+        "meaning": "tetapi; namun"
+      },
+      {
+        "kanji": "確かめる",
+        "kana": "たしかめる",
+        "romaji": "tashikameru",
+        "meaning": "memastikan; memeriksa"
+      },
+      {
+        "kanji": "多少",
+        "kana": "たしょう",
+        "romaji": "tashou",
+        "meaning": "sedikit banyak; agak; sejumlah"
+      },
+      {
+        "kanji": "助ける",
+        "kana": "たすける",
+        "romaji": "tasukeru",
+        "meaning": "menolong; membantu"
+      },
+      {
+        "kanji": "ただ",
+        "kana": "ただ",
+        "romaji": "tada",
+        "meaning": "gratis; hanya; sekadar"
+      },
+      {
+        "kanji": "立ち上がる",
+        "kana": "たちあがる",
+        "romaji": "tachiagaru",
+        "meaning": "berdiri; bangkit"
+      }
+    ]
   }
 ]
