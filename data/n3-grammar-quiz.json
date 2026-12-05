@@ -513,5 +513,150 @@
         "explanation": "例外（れいがい）berarti pengecualian, yaitu hal yang tidak mengikuti aturan umum."
       }
     ]
+  },
+  {
+    "bab": 56,
+    "questions": [
+      {
+        "id": "b56-g1",
+        "type": "grammar",
+        "question": "Pola ようとする menyatakan seseorang sedang mencoba atau hendak melakukan sesuatu. Lengkapi kalimat berikut.",
+        "sentence": "部屋を出（ ___ ）としたとき、先生に呼ばれた。",
+        "answer": "よう",
+        "options": [
+          "よう",
+          "ため",
+          "そう",
+          "こと"
+        ],
+        "explanation": "出る berubah menjadi bentuk kehendak 出よう, lalu diikuti とした. Kalimatnya berarti 'Saat hendak keluar kamar, saya dipanggil guru.'"
+      },
+      {
+        "id": "b56-g2",
+        "type": "grammar",
+        "question": "Pilih bentuk yang menyatakan keinginan pembicara agar orang lain menunggu sedikit lebih lama.",
+        "sentence": "友達にもう少し待って（ ___ ）。",
+        "answer": "ほしい",
+        "options": [
+          "ほしい",
+          "たがる",
+          "かねる",
+          "ばよかった"
+        ],
+        "explanation": "Kata kerja bentuk-て + ほしい menyatakan bahwa pembicara ingin orang lain melakukan tindakan tersebut."
+      },
+      {
+        "id": "b56-g3",
+        "type": "grammar",
+        "question": "Gunakan たがる untuk menggambarkan keinginan yang tampak pada orang lain.",
+        "sentence": "子どもは外で遊び（ ___ ）がっている。",
+        "answer": "た",
+        "options": [
+          "た",
+          "て",
+          "ば",
+          "よう"
+        ],
+        "explanation": "遊びます menjadi batang 遊び, lalu ditambah たがる. Bentuk 遊びたがっている menggambarkan anak yang terlihat ingin bermain."
+      },
+      {
+        "id": "b56-g4",
+        "type": "grammar",
+        "question": "Pola ばよかった digunakan untuk menyatakan penyesalan atas tindakan masa lalu.",
+        "sentence": "もっと早く家を出れ（ ___ ）よかった。",
+        "answer": "ば",
+        "options": [
+          "ば",
+          "て",
+          "たら",
+          "ように"
+        ],
+        "explanation": "出る berubah ke bentuk-ば yaitu 出れば, sehingga 出ればよかった berarti 'seharusnya berangkat lebih awal'."
+      },
+      {
+        "id": "b56-g5",
+        "type": "grammar",
+        "question": "Lengkapi bentuk yang berarti tidak wajib melakukan sesuatu.",
+        "sentence": "今日は学校へ行か（ ___ ）てもかまいません。",
+        "answer": "なく",
+        "options": [
+          "なく",
+          "ない",
+          "なかった",
+          "なければ"
+        ],
+        "explanation": "行かない berubah menjadi 行かなくてもかまいません. Artinya hari ini tidak perlu pergi ke sekolah."
+      },
+      {
+        "id": "b56-g6",
+        "type": "grammar",
+        "question": "場合 digunakan untuk menyebut kondisi atau situasi tertentu.",
+        "sentence": "雨が降った（ ___ ）、試合は中止になります。",
+        "answer": "場合は",
+        "options": [
+          "場合は",
+          "ついでに",
+          "あまり",
+          "ところで"
+        ],
+        "explanation": "雨が降った場合は berarti 'jika hujan turun'. 場合 menekankan kondisi yang menjadi syarat."
+      },
+      {
+        "id": "b56-g7",
+        "type": "grammar",
+        "question": "Pola ないことには menyatakan bahwa sesuatu tidak dapat dipastikan sebelum syaratnya dilakukan.",
+        "sentence": "実際に使ってみ（ ___ ）、便利かどうか分かりません。",
+        "answer": "ないことには",
+        "options": [
+          "ないことには",
+          "たばかりで",
+          "ようになると",
+          "にしたがって"
+        ],
+        "explanation": "使ってみないことには berarti 'kalau belum mencobanya sendiri'. Klausa berikutnya memakai bentuk negatif 分かりません."
+      },
+      {
+        "id": "b56-g8",
+        "type": "grammar",
+        "question": "Pilih pola untuk memperingatkan bahwa suatu tindakan dapat menimbulkan akibat buruk.",
+        "sentence": "その発言は、誤解を招き（ ___ ）。",
+        "answer": "かねない",
+        "options": [
+          "かねない",
+          "かねる",
+          "たがる",
+          "てほしい"
+        ],
+        "explanation": "招き + かねない menyatakan bahwa pernyataan tersebut berpotensi menimbulkan kesalahpahaman. Jangan tertukar dengan かねる yang berarti tidak dapat atau sulit melakukan."
+      },
+      {
+        "id": "b56-g9",
+        "type": "grammar",
+        "question": "Lengkapi pola konsesi yang berarti 'meskipun sudah musim semi'.",
+        "sentence": "春（ ___ ）、朝はまだ寒い。",
+        "answer": "とはいえ",
+        "options": [
+          "とはいえ",
+          "に限って",
+          "に加えて",
+          "ばかりに"
+        ],
+        "explanation": "春とはいえ mengakui bahwa sekarang musim semi, lalu menyampaikan fakta yang berlawanan: pagi hari masih dingin."
+      },
+      {
+        "id": "b56-g10",
+        "type": "grammar",
+        "question": "Pola おそれがある digunakan untuk menyatakan risiko atau kemungkinan buruk.",
+        "sentence": "大雨が続くと、川があふれる（ ___ ）があります。",
+        "answer": "おそれ",
+        "options": [
+          "おそれ",
+          "つもり",
+          "わけ",
+          "はず"
+        ],
+        "explanation": "Kata kerja bentuk biasa あふれる diikuti おそれがあります untuk menyatakan risiko sungai meluap."
+      }
+    ]
   }
 ]
