@@ -158,11 +158,11 @@ export function resolveRomaji(
   const explicit = explicitRomaji?.trim();
   const automatic = automaticRomaji?.trim();
 
-  // Utamakan hasil dari teks Jepang + furigana agar ejaan dan spasi
-  // konsisten di semua halaman. Romaji manual tetap menjadi fallback
-  // ketika pembacaan otomatis tidak tersedia atau sengaja dinonaktifkan.
+  // Transkripsi manual yang sudah dikurasi menjadi sumber utama.
+  // Hasil otomatis hanya dipakai saat romaji manual kosong dan fallback diizinkan.
+  if (explicit) return explicit;
   if (allowAutomaticRomaji && automatic) return automatic;
-  return explicit ?? "";
+  return "";
 }
 
 // Romanisasi satu potongan kana. Katakana digeser ke hiragana secara manual
@@ -270,6 +270,8 @@ const ROMAJI_FORCED_COMPOUND_SURFACES = [
   "普通形",
   // 分かる harus diperlakukan sebagai satu akar verba sebelum akhiran ません／ます.
   "分かり",
+  "分かりやすくない",
+  "分かりにくかった",
   "開きます",
   "市場",
   "非常口",
