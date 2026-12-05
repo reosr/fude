@@ -165,6 +165,23 @@ function getKanaFromSource(source) {
   return result;
 }
 
+function getUncoveredKanjiRuns(source) {
+  const covered = new Array(source.surface.length).fill(false);
+  for (const span of source.rubySpans) {
+    for (let index = span.start; index < span.end; index += 1) covered[index] = true;
+  }
+  const runs = [];
+  let current = "";
+  for (let index = 0; index < source.surface.length; index += 1) {
+    const character = source.surface[index];
+    const isKanji = /[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]/u.test(character);
+    if (isKanji && !covered[index]) current += character;
+    else if (current) { runs.push(current); current = ""; }
+  }
+  if (current) runs.push(current);
+  return runs;
+}
+
 function stripHtml(value) {
   return String(value ?? "")
     .replace(/<br\s*\/?>/gi, " ")
@@ -222,6 +239,7 @@ async function main() {
           if (!kana || !fudeRomaji) {
             skipped.push({
               ...row,
+              uncoveredKanjiRuns: getUncoveredKanjiRuns(source),
               reason: !kana ? "reading unavailable for one or more kanji" : "Fude romanizer returned null",
             });
           } else {
@@ -256,6 +274,7 @@ async function main() {
           if (!kana || !fudeRomaji) {
             skipped.push({
               ...row,
+              uncoveredKanjiRuns: getUncoveredKanjiRuns(source),
               reason: !kana ? "reading unavailable for one or more kanji" : "Fude romanizer returned null",
             });
           } else {
