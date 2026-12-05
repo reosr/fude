@@ -65,10 +65,11 @@ async function main() {
     const seen = new Set();
     let compared = 0;
     let duplicateCount = 0;
-
-    for (const entry of entries.flatMap((item) =>
+    const flatEntries = entries.flatMap((item) =>
       Array.isArray(item.vocab) ? item.vocab : [item],
-    )) {
+    );
+
+    for (const entry of flatEntries) {
       const label = entry.kanji + " (" + entry.kana + ")";
       const key = entry.kanji + "|" + entry.kana;
 
@@ -136,7 +137,7 @@ async function main() {
 
     totals.push({
       source: source.label,
-      total: entries.length,
+      total: flatEntries.length,
       compared,
       duplicateHeadwords: duplicateCount,
     });
