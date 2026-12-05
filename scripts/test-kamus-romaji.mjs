@@ -73,7 +73,7 @@ function normalize(value) {
 }
 
 function isKana(value) {
-  return /^[\p{Script=Hiragana}\p{Script=Katakana}ー・]+$/u.test(value);
+  return /^[\p{Script=Hiragana}\p{Script=Katakana}ー・。、！？!?「」『』（）()]+$/u.test(value);
 }
 
 async function readJson(filePath) {
