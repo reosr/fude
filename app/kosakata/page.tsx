@@ -2,7 +2,7 @@
 
 import { getUnlockedVocab, getVocabSourceLabel, type VocabItem } from "../../lib/vocab";
 import { useState, useEffect, useRef } from "react";
-import { getProgress } from "../../lib/progress";
+import { getProgress, getN3Progress } from "../../lib/progress";
 import { getMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
 import { Search, X, Volume2 } from "lucide-react";
@@ -59,13 +59,14 @@ export default function Kosakata() {
   const { speed } = useAudioSpeed();
   const [allVocab, setAllVocab] = useState<VocabItem[]>([]);
   const [currentBab, setCurrentBab] = useState<number>(1);
+  const [currentN3Bab, setCurrentN3Bab] = useState<number>(1);
   const [search, setSearch] = useState("");
   const [isLoaded, setIsLoaded] = useState(false);
   const [selectedWord, setSelectedWord] = useState<VocabItem | null>(null);
   const [memorized, setMemorized] = useState<string[]>([]);
   const [memFilter, setMemFilter] = useState<"all" | "belum" | "sudah">("all");
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
-  const [sourceFilter, setSourceFilter] = useState<VocabTrack | "practical">("minna");
+  const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
@@ -74,6 +75,7 @@ export default function Kosakata() {
 
   const loadData = async () => {
     const progress = getProgress();
+    const n3Progress = getN3Progress();
     const requestedCategory = new URLSearchParams(window.location.search).get("category");
     const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
 
@@ -84,6 +86,7 @@ export default function Kosakata() {
       setSourceFilter(getActiveVocabularyTrack());
     }
     setCurrentBab(progress);
+    setCurrentN3Bab(n3Progress);
 
     try {
       const rawVocab = await getUnlockedVocab(progress, {
@@ -194,9 +197,10 @@ export default function Kosakata() {
 
 
   const selectedPracticalCategory = practicalVocabData.find((category) => category.id === categoryFilter);
-  const hasSource = (item: VocabItem, sourceType: "minna" | "irodori" | "practical") =>
+  const hasSource = (item: VocabItem, sourceType: "minna" | "n3" | "irodori" | "practical") =>
     item.sources?.some((source) => source.type === sourceType) ?? false;
   const minnaCount = allVocab.filter((item) => hasSource(item, "minna")).length;
+  const n3Count = allVocab.filter((item) => hasSource(item, "n3")).length;
   const irodoriCount = allVocab.filter((item) => hasSource(item, "irodori")).length;
   const selectedIrodoriSource = allVocab
     .flatMap((item) => item.sources ?? [])
@@ -206,11 +210,13 @@ export default function Kosakata() {
     : "Irodori";
   const sourceFilteredVocab = sourceFilter === "minna"
     ? allVocab.filter((item) => hasSource(item, "minna"))
-    : sourceFilter === "irodori"
-      ? allVocab.filter((item) => hasSource(item, "irodori"))
-      : allVocab.filter((item) => hasSource(item, "practical") && (!categoryFilter || item.sources?.some(
-          (source) => source.type === "practical" && source.categoryId === categoryFilter
-        )));
+    : sourceFilter === "n3"
+      ? allVocab.filter((item) => hasSource(item, "n3"))
+      : sourceFilter === "irodori"
+        ? allVocab.filter((item) => hasSource(item, "irodori"))
+        : allVocab.filter((item) => hasSource(item, "practical") && (!categoryFilter || item.sources?.some(
+            (source) => source.type === "practical" && source.categoryId === categoryFilter
+          )));
   const memorizedCount = sourceFilteredVocab.filter((v) => memorized.includes(getMemorizedVocabKey(v))).length;
   const notMemorizedCount = sourceFilteredVocab.length - memorizedCount;
 
@@ -238,7 +244,9 @@ export default function Kosakata() {
               ? `${sourceFilteredVocab.length} kosakata dari Ungkapan Praktis · ${selectedPracticalCategory.label}.`
               : sourceFilter === "minna"
                 ? `${sourceFilteredVocab.length} kosakata dari Minna no Nihongo (sampai Bab ${currentBab}).`
-                : `${sourceFilteredVocab.length} kosakata dari ${selectedIrodoriLabel}.`}
+                : sourceFilter === "n3"
+                  ? `${sourceFilteredVocab.length} kosakata N3 (sampai Bab ${currentN3Bab}).`
+                  : `${sourceFilteredVocab.length} kosakata dari ${selectedIrodoriLabel}.`}
           </p>
           {categoryFilter && (
             <button
@@ -283,6 +291,7 @@ export default function Kosakata() {
         <div className="flex flex-wrap gap-2">
           {([
             { key: "minna", label: "Minna no Nihongo", count: minnaCount },
+            { key: "n3", label: "N3", count: n3Count },
             { key: "irodori", label: selectedIrodoriLabel, count: irodoriCount },
           ] as const).map((tab) => (
             <button
@@ -290,7 +299,7 @@ export default function Kosakata() {
               type="button"
               onClick={() => {
                 setSourceFilter(tab.key);
-                setActiveVocabularyTrack(tab.key);
+                if (tab.key !== "n3") setActiveVocabularyTrack(tab.key);
                 setMemFilter("all");
               }}
               className={`rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
