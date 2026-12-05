@@ -26,6 +26,18 @@ function normalizeKanaForAlignment(value: string): string {
 }
 
 /**
+ * Beberapa kata mengandung kana berulang yang membuat penyelarasan otomatis
+ * ambigu, padahal bacaan leksikalnya sudah diketahui dengan pasti.
+ */
+const FIXED_READING_SEGMENTS: Record<string, JapaneseReadingSegment[]> = {
+  "長い間": [
+    { text: "長", reading: "なが" },
+    { text: "い" },
+    { text: "間", reading: "あいだ" },
+  ],
+};
+
+/**
  * Pecah satu entri indeks menjadi ruby khusus kanji dan teks kana biasa.
  * Jika posisi okurigana tidak bisa dipastikan secara unik, jangan membuat ruby.
  */
@@ -34,6 +46,14 @@ function splitWordByReading(
   reading: string
 ): JapaneseReadingSegment[] | null {
   if (!word || !reading || KANJI_RE.test(reading)) return null;
+
+  const fixedSegments = FIXED_READING_SEGMENTS[word];
+  if (fixedSegments) {
+    const fixedReading = fixedSegments.map((segment) => segment.reading ?? segment.text).join("");
+    if (normalizeKanaForAlignment(fixedReading) === normalizeKanaForAlignment(reading)) {
+      return fixedSegments;
+    }
+  }
 
   const parts: Array<{ type: "kanji" | "kana"; text: string; normalized: string }> = [];
   for (const character of Array.from(word)) {
