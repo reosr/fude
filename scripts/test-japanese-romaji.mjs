@@ -239,6 +239,21 @@ const tests = [
 
 const corpusRegressionTests = [
   {
+    name: "〜ずにはいられませんでした keeps は as the wa particle",
+    surface: "その話を聞いて、笑わずにはいられませんでした。",
+    expected: "sono hanashi o kiite, warawazu ni wa iraremasen deshita.",
+  },
+  {
+    name: "〜ずにはいられない keeps は separate after に",
+    surface: "困っている人を見ると、助けずにはいられない。",
+    expected: "komatte iru hito o miru to, tasukezu ni wa irarenai.",
+  },
+  {
+    name: "思い出さずにはいられない keeps the wa particle",
+    surface: "その映画を見ると、昔のことを思い出さずにはいられない。",
+    expected: "sono eiga o miru to, mukashi no koto o omoidasazu ni wa irarenai.",
+  },
+  {
     name: "忘れて uses わすれて and not a corrupted reading",
     surface: "彼は研究に熱中して、時間を忘れてしまった。",
     expected: "kare wa kenkyuu ni netchuu shite, jikan o wasurete shimatta.",
