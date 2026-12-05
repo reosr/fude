@@ -6021,6 +6021,776 @@
       "meaning": "berbicara",
       "level": "N5",
       "bab": 14
+    },
+    {
+      "word": "能力",
+      "kana": "のうりょく",
+      "meaning": "kemampuan; kecakapan",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "機会",
+      "kana": "きかい",
+      "meaning": "kesempatan; peluang",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "計画",
+      "kana": "けいかく",
+      "meaning": "rencana; perencanaan",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "予想",
+      "kana": "よそう",
+      "meaning": "perkiraan; dugaan",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "期待",
+      "kana": "きたい",
+      "meaning": "harapan; ekspektasi",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "可能性",
+      "kana": "かのうせい",
+      "meaning": "kemungkinan; potensi",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "進める",
+      "kana": "すすめる",
+      "meaning": "melanjutkan; memajukan",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "続ける",
+      "kana": "つづける",
+      "meaning": "melanjutkan; meneruskan",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "取り組む",
+      "kana": "とりくむ",
+      "meaning": "mengupayakan; menangani dengan sungguh-sungguh",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "達成",
+      "kana": "たっせい",
+      "meaning": "pencapaian; mencapai tujuan",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "進化",
+      "kana": "しんか",
+      "meaning": "evolusi; perkembangan",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "発明",
+      "kana": "はつめい",
+      "meaning": "penemuan; menciptakan sesuatu",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "工夫",
+      "kana": "くふう",
+      "meaning": "akal; cara kreatif; upaya mencari cara",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "実現",
+      "kana": "じつげん",
+      "meaning": "perwujudan; realisasi",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "習得",
+      "kana": "しゅうとく",
+      "meaning": "penguasaan; mempelajari hingga dikuasai",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "上達",
+      "kana": "じょうたつ",
+      "meaning": "kemajuan keterampilan; semakin mahir",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "完了",
+      "kana": "かんりょう",
+      "meaning": "penyelesaian; selesai",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "決心",
+      "kana": "けっしん",
+      "meaning": "tekad; keputusan bulat",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "意欲",
+      "kana": "いよく",
+      "meaning": "kemauan; motivasi",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "方針",
+      "kana": "ほうしん",
+      "meaning": "kebijakan; arah atau prinsip tindakan",
+      "level": "N3",
+      "bab": 1
+    },
+    {
+      "word": "原因",
+      "kana": "げんいん",
+      "meaning": "penyebab; sebab",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "発生",
+      "kana": "はっせい",
+      "meaning": "terjadinya; munculnya",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "状態",
+      "kana": "じょうたい",
+      "meaning": "keadaan; kondisi",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "被害",
+      "kana": "ひがい",
+      "meaning": "kerusakan; kerugian akibat suatu kejadian",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "災害",
+      "kana": "さいがい",
+      "meaning": "bencana",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "対策",
+      "kana": "たいさく",
+      "meaning": "langkah penanganan; tindakan pencegahan",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "予防",
+      "kana": "よぼう",
+      "meaning": "pencegahan",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "防止",
+      "kana": "ぼうし",
+      "meaning": "pencegahan; penghindaran",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "不注意",
+      "kana": "ふちゅうい",
+      "meaning": "kelalaian; kurang berhati-hati",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "解釈",
+      "kana": "かいしゃく",
+      "meaning": "penafsiran; interpretasi",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "根拠",
+      "kana": "こんきょ",
+      "meaning": "dasar; bukti pendukung",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "予測",
+      "kana": "よそく",
+      "meaning": "prediksi; perkiraan",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "急増",
+      "kana": "きゅうぞう",
+      "meaning": "peningkatan tajam",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "減少",
+      "kana": "げんしょう",
+      "meaning": "penurunan; pengurangan",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "回復",
+      "kana": "かいふく",
+      "meaning": "pemulihan",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "悪化",
+      "kana": "あっか",
+      "meaning": "perburukan; memburuk",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "被害者",
+      "kana": "ひがいしゃ",
+      "meaning": "korban",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "影響力",
+      "kana": "えいきょうりょく",
+      "meaning": "pengaruh; daya pengaruh",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "再発",
+      "kana": "さいはつ",
+      "meaning": "terulangnya kejadian; kambuh",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "誤解",
+      "kana": "ごかい",
+      "meaning": "kesalahpahaman; salah paham",
+      "level": "N3",
+      "bab": 2
+    },
+    {
+      "word": "反対",
+      "kana": "はんたい",
+      "meaning": "pertentangan; penolakan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "議論",
+      "kana": "ぎろん",
+      "meaning": "diskusi; perdebatan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "提案",
+      "kana": "ていあん",
+      "meaning": "usulan; pengajuan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "批判",
+      "kana": "ひはん",
+      "meaning": "kritik; kecaman",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "反論",
+      "kana": "はんろん",
+      "meaning": "sanggahan; bantahan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "立場",
+      "kana": "たちば",
+      "meaning": "posisi; sudut pandang",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "価値",
+      "kana": "かち",
+      "meaning": "nilai; harga atau keberhargaan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "表現",
+      "kana": "ひょうげん",
+      "meaning": "ungkapan; ekspresi",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "理解",
+      "kana": "りかい",
+      "meaning": "pemahaman",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "知識",
+      "kana": "ちしき",
+      "meaning": "pengetahuan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "特徴",
+      "kana": "とくちょう",
+      "meaning": "ciri khas; karakteristik",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "長所",
+      "kana": "ちょうしょ",
+      "meaning": "kelebihan; sisi positif",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "短所",
+      "kana": "たんしょ",
+      "meaning": "kekurangan; sisi lemah",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "欠点",
+      "kana": "けってん",
+      "meaning": "kekurangan; kelemahan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "利点",
+      "kana": "りてん",
+      "meaning": "keuntungan; kelebihan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "優先",
+      "kana": "ゆうせん",
+      "meaning": "prioritas; mendahulukan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "選択",
+      "kana": "せんたく",
+      "meaning": "pilihan; pemilihan",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "決断",
+      "kana": "けつだん",
+      "meaning": "keputusan; ketegasan memilih",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "客観",
+      "kana": "きゃっかん",
+      "meaning": "sudut pandang objektif",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "基準",
+      "kana": "きじゅん",
+      "meaning": "standar; kriteria",
+      "level": "N3",
+      "bab": 3
+    },
+    {
+      "word": "範囲",
+      "kana": "はんい",
+      "meaning": "cakupan; rentang",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "締め切り",
+      "kana": "しめきり",
+      "meaning": "batas akhir; tenggat",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "最初",
+      "kana": "さいしょ",
+      "meaning": "awal; pertama",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "直後",
+      "kana": "ちょくご",
+      "meaning": "tepat sesudah; segera setelah",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "同時",
+      "kana": "どうじ",
+      "meaning": "waktu yang sama; bersamaan",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "間隔",
+      "kana": "かんかく",
+      "meaning": "jarak; selang waktu",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "一瞬",
+      "kana": "いっしゅん",
+      "meaning": "sekejap; sesaat",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "瞬間",
+      "kana": "しゅんかん",
+      "meaning": "momen; saat",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "長期間",
+      "kana": "ちょうきかん",
+      "meaning": "jangka panjang; periode lama",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "短期間",
+      "kana": "たんきかん",
+      "meaning": "jangka pendek; periode singkat",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "継続",
+      "kana": "けいぞく",
+      "meaning": "kelanjutan; keberlangsungan",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "延長",
+      "kana": "えんちょう",
+      "meaning": "perpanjangan",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "延期",
+      "kana": "えんき",
+      "meaning": "penundaan; pengunduran jadwal",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "中断",
+      "kana": "ちゅうだん",
+      "meaning": "penghentian sementara; jeda",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "終了",
+      "kana": "しゅうりょう",
+      "meaning": "akhir; penyelesaian",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "有効",
+      "kana": "ゆうこう",
+      "meaning": "berlaku; sah; efektif",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "無効",
+      "kana": "むこう",
+      "meaning": "tidak berlaku; tidak sah",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "日程",
+      "kana": "にってい",
+      "meaning": "jadwal; susunan agenda",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "翌日",
+      "kana": "よくじつ",
+      "meaning": "hari berikutnya",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "前日",
+      "kana": "ぜんじつ",
+      "meaning": "hari sebelumnya",
+      "level": "N3",
+      "bab": 4
+    },
+    {
+      "word": "中心",
+      "kana": "ちゅうしん",
+      "meaning": "pusat; inti",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "対象",
+      "kana": "たいしょう",
+      "meaning": "sasaran; objek",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "年齢",
+      "kana": "ねんれい",
+      "meaning": "usia; umur",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "国籍",
+      "kana": "こくせき",
+      "meaning": "kewarganegaraan",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "参加",
+      "kana": "さんか",
+      "meaning": "partisipasi; keikutsertaan",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "参加者",
+      "kana": "さんかしゃ",
+      "meaning": "peserta",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "研究",
+      "kana": "けんきゅう",
+      "meaning": "penelitian; riset",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "調査",
+      "kana": "ちょうさ",
+      "meaning": "survei; penyelidikan",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "報告",
+      "kana": "ほうこく",
+      "meaning": "laporan; pelaporan",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "出発",
+      "kana": "しゅっぱつ",
+      "meaning": "keberangkatan; berangkat",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "到着",
+      "kana": "とうちゃく",
+      "meaning": "kedatangan; tiba",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "開会",
+      "kana": "かいかい",
+      "meaning": "pembukaan acara/rapat",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "式",
+      "kana": "しき",
+      "meaning": "upacara; seremoni",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "普及",
+      "kana": "ふきゅう",
+      "meaning": "penyebaran; pemasyarakatan",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "現実",
+      "kana": "げんじつ",
+      "meaning": "kenyataan; realitas",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "実際",
+      "kana": "じっさい",
+      "meaning": "kenyataannya; sebenarnya",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "例外",
+      "kana": "れいがい",
+      "meaning": "pengecualian",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "除く",
+      "kana": "のぞく",
+      "meaning": "mengecualikan; mengeluarkan",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "限定",
+      "kana": "げんてい",
+      "meaning": "pembatasan; terbatas",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "関係",
+      "kana": "かんけい",
+      "meaning": "hubungan; keterkaitan",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "分野",
+      "kana": "ぶんや",
+      "meaning": "bidang",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "専門",
+      "kana": "せんもん",
+      "meaning": "keahlian khusus; bidang spesialisasi",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "得意",
+      "kana": "とくい",
+      "meaning": "mahir; unggul dalam",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "苦手",
+      "kana": "にがて",
+      "meaning": "kurang mahir; tidak pandai",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "多数",
+      "kana": "たすう",
+      "meaning": "jumlah besar; mayoritas",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "少数",
+      "kana": "しょうすう",
+      "meaning": "jumlah kecil; minoritas",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "主に",
+      "kana": "おもに",
+      "meaning": "terutama; pada umumnya",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "基礎",
+      "kana": "きそ",
+      "meaning": "dasar; fondasi",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "応援",
+      "kana": "おうえん",
+      "meaning": "dukungan; memberi semangat",
+      "level": "N3",
+      "bab": 5
+    },
+    {
+      "word": "共通",
+      "kana": "きょうつう",
+      "meaning": "kesamaan; umum bagi beberapa pihak",
+      "level": "N3",
+      "bab": 5
     }
   ]
 }
