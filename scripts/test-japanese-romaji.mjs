@@ -60,8 +60,8 @@ const tests = [
       surface: "私は本を読みます",
       rubySpans: [
         { start: 0, end: 1, reading: "わたし" },
-        { start: 3, end: 4, reading: "ほん" },
-        { start: 5, end: 6, reading: "よ" },
+        { start: 2, end: 3, reading: "ほん" },
+        { start: 4, end: 5, reading: "よ" },
       ],
     },
     expected: "watashi wa hon o yomimasu",
