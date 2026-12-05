@@ -35,6 +35,7 @@ const PREFERRED_ROMAJI_BY_KANA = new Map([
   ["ファックスする", "fakkusu suru"],
   ["フォーク", "fooku"],
   ["ばあいは", "baai wa"],
+  ["〜のは", "~no wa"],
   ["サンドイッチ", "sandoitchi"],
   ["ボランティア", "borantia"],
   ["パーティールーム", "paatii ruumu"],
