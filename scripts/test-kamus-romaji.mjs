@@ -43,6 +43,7 @@ const PREFERRED_ROMAJI_BY_KANA = new Map([
   ["ファイル", "fairu"],
   ["それはいいですね。", "sore wa ii desu ne."],
   ["それはいけませんね。", "sore wa ikemasen ne."],
+  ["うーん。", "uun."],
   // These are established lexical or loanword spellings that a kana-only
   // converter may not reproduce without lexical/context awareness.
   ["あるいは", "aruiwa"],
