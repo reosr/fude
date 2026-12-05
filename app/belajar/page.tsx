@@ -678,9 +678,12 @@ export default function Home() {
                           {lesson.focusWords.map((word: string) => {
                             const vocabItem = babData.vocab.find((item: any) => item.kanji === word);
                             return (
-                              <span key={word} className="inline-flex items-center gap-1.5 rounded-lg border border-[#44413D] bg-[#121110]/70 px-2.5 py-1.5">
-                                <span className="font-mincho text-base text-[#EAE6DD]">{word}</span>
-                                {vocabItem?.kana && <span className="text-[10px] text-[#D6AD4F]">{vocabItem.kana}</span>}
+                              <span key={word} className="inline-flex flex-col items-start gap-0.5 rounded-lg border border-[#44413D] bg-[#121110]/70 px-2.5 py-1.5">
+                                <span className="flex items-baseline gap-1.5">
+                                  <span className="font-mincho text-base text-[#EAE6DD]">{word}</span>
+                                  {vocabItem?.kana && <span className="text-[10px] text-[#D6AD4F]">{vocabItem.kana}</span>}
+                                </span>
+                                {vocabItem?.romaji && <span className="text-[9px] italic leading-none text-[#A9A398]">{vocabItem.romaji}</span>}
                               </span>
                             );
                           })}
@@ -697,7 +700,6 @@ export default function Home() {
                               <JapaneseReading
                                 html={item.phrase}
                                 translation={item.meaning}
-                                showRomaji={false}
                                 allowIndexFallback
                                 contentClassName="font-mincho text-base leading-relaxed text-[#EAE6DD]"
                                 kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
