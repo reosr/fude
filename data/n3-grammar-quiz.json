@@ -1200,5 +1200,220 @@
         "explanation": "別に～ない berarti tidak terlalu atau tidak secara khusus; nuansanya bergantung pada konteks."
       }
     ]
+  },
+  {
+    "bab": 59,
+    "questions": [
+      {
+        "id": "b59-v1",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti berjabat tangan.",
+        "sentence": "式のあとで、二人は（ ___ ）をした。",
+        "answer": "握手",
+        "options": [
+          "握手",
+          "暗記",
+          "引用",
+          "演技"
+        ],
+        "explanation": "握手（あくしゅ）berarti jabat tangan atau tindakan berjabat tangan."
+      },
+      {
+        "id": "b59-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kesalahan atau kekeliruan.",
+        "sentence": "作文に（ ___ ）があったので、直しました。",
+        "answer": "誤り",
+        "options": [
+          "誤り",
+          "現れ",
+          "辺り",
+          "祝い"
+        ],
+        "explanation": "誤り（あやまり）berarti kesalahan atau kekeliruan."
+      },
+      {
+        "id": "b59-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti segala jenis atau semua.",
+        "sentence": "この店では（ ___ ）商品を売っています。",
+        "answer": "あらゆる",
+        "options": [
+          "あらゆる",
+          "いつまでも",
+          "あるいは",
+          "思わず"
+        ],
+        "explanation": "あらゆる berarti segala atau semua jenis."
+      },
+      {
+        "id": "b59-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti menghafal.",
+        "sentence": "漢字を（ ___ ）するために、何度も書きます。",
+        "answer": "暗記",
+        "options": [
+          "暗記",
+          "印刷",
+          "引用",
+          "依頼"
+        ],
+        "explanation": "暗記（あんき）berarti hafalan atau tindakan menghafal."
+      },
+      {
+        "id": "b59-v5",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti perpindahan atau pergerakan.",
+        "sentence": "駅から空港までの（ ___ ）に一時間かかります。",
+        "answer": "移動",
+        "options": [
+          "移動",
+          "引退",
+          "演技",
+          "横断"
+        ],
+        "explanation": "移動（いどう）berarti perpindahan atau pergerakan."
+      },
+      {
+        "id": "b59-v6",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti pelanggaran aturan atau hukum.",
+        "sentence": "スピード違反は交通ルールの（ ___ ）です。",
+        "answer": "違反",
+        "options": [
+          "違反",
+          "一致",
+          "依頼",
+          "引用"
+        ],
+        "explanation": "違反（いはん）berarti pelanggaran."
+      },
+      {
+        "id": "b59-v7",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti permintaan atau permohonan.",
+        "sentence": "先生に資料の確認を（ ___ ）しました。",
+        "answer": "依頼",
+        "options": [
+          "依頼",
+          "引用",
+          "引退",
+          "印刷"
+        ],
+        "explanation": "依頼（いらい）berarti permintaan, permohonan, atau penugasan."
+      },
+      {
+        "id": "b59-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti layanan atau perawatan medis.",
+        "sentence": "この地域では、夜間の（ ___ ）も受けられます。",
+        "answer": "医療",
+        "options": [
+          "医療",
+          "栄養",
+          "衛星",
+          "永遠"
+        ],
+        "explanation": "医療（いりょう）berarti perawatan atau layanan medis."
+      },
+      {
+        "id": "b59-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pencetakan.",
+        "sentence": "この資料は明日までに（ ___ ）してください。",
+        "answer": "印刷",
+        "options": [
+          "印刷",
+          "演奏",
+          "演説",
+          "引用"
+        ],
+        "explanation": "印刷（いんさつ）berarti pencetakan atau proses mencetak."
+      },
+      {
+        "id": "b59-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kutipan atau pengutipan.",
+        "sentence": "レポートを書くときは、本から文章を（ ___ ）する場合があります。",
+        "answer": "引用",
+        "options": [
+          "引用",
+          "暗記",
+          "握手",
+          "引退"
+        ],
+        "explanation": "引用（いんよう）berarti kutipan atau tindakan mengutip."
+      },
+      {
+        "id": "b59-v11",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti laku terjual.",
+        "sentence": "この商品はよく（ ___ ）います。",
+        "answer": "売れて",
+        "options": [
+          "売れて",
+          "移動して",
+          "引退して",
+          "一致して"
+        ],
+        "explanation": "売れる（うれる）berarti laku terjual."
+      },
+      {
+        "id": "b59-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti nutrisi atau gizi.",
+        "sentence": "健康のために、（ ___ ）のバランスに気をつけています。",
+        "answer": "栄養",
+        "options": [
+          "栄養",
+          "医療",
+          "汚染",
+          "永遠"
+        ],
+        "explanation": "栄養（えいよう）berarti nutrisi atau gizi."
+      },
+      {
+        "id": "b59-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti wajah tersenyum.",
+        "sentence": "彼女はいつも明るい（ ___ ）を見せてくれます。",
+        "answer": "笑顔",
+        "options": [
+          "笑顔",
+          "老い",
+          "痛み",
+          "現れ"
+        ],
+        "explanation": "笑顔（えがお）berarti senyuman atau wajah yang tersenyum."
+      },
+      {
+        "id": "b59-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pencemaran atau polusi.",
+        "sentence": "川の水の（ ___ ）を防ぐ必要があります。",
+        "answer": "汚染",
+        "options": [
+          "汚染",
+          "栄養",
+          "異常",
+          "演技"
+        ],
+        "explanation": "汚染（おせん）berarti pencemaran atau polusi."
+      },
+      {
+        "id": "b59-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tanpa sadar atau spontan.",
+        "sentence": "驚いて、（ ___ ）声が出ました。",
+        "answer": "思わず",
+        "options": [
+          "思わず",
+          "おそらく",
+          "あんまり",
+          "いつまでも"
+        ],
+        "explanation": "思わず（おもわず）berarti tanpa sadar atau secara spontan."
+      }
+    ]
   }
 ]
