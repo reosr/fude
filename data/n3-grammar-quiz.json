@@ -656,6 +656,76 @@
           "はず"
         ],
         "explanation": "Kata kerja bentuk biasa あふれる diikuti おそれがあります untuk menyatakan risiko sungai meluap."
+      },
+      {
+        "id": "b56-g11",
+        "type": "grammar",
+        "question": "Pola てもかまわない menyatakan bahwa suatu tindakan diperbolehkan. Pilih bentuk yang tepat.",
+        "sentence": "説明の途中で質問し（ ___ ）。",
+        "answer": "てもかまいません",
+        "options": [
+          "てもかまいません",
+          "なくてもかまいません",
+          "たがっています",
+          "かねません"
+        ],
+        "explanation": "質問してもかまいません berarti 'tidak masalah kalau bertanya'. Pola ini dipakai untuk memberi atau meminta izin."
+      },
+      {
+        "id": "b56-g12",
+        "type": "grammar",
+        "question": "場合 dipakai untuk menyebut kondisi tertentu yang menjadi dasar tindakan berikutnya.",
+        "sentence": "申込内容に変更がある（ ___ ）、事務局へ連絡してください。",
+        "answer": "場合は",
+        "options": [
+          "場合は",
+          "ついでに",
+          "結果",
+          "最中に"
+        ],
+        "explanation": "変更がある場合は berarti 'jika ada perubahan'. Bagian setelah 場合は menjelaskan tindakan yang perlu dilakukan dalam kondisi tersebut."
+      },
+      {
+        "id": "b56-g13",
+        "type": "grammar",
+        "question": "Pilih pola yang menunjukkan bahwa tindakan berisiko menimbulkan akibat yang tidak diinginkan.",
+        "sentence": "個人情報を公開すると、思わぬトラブルを招き（ ___ ）。",
+        "answer": "かねない",
+        "options": [
+          "かねない",
+          "かねます",
+          "たがります",
+          "ばよかった"
+        ],
+        "explanation": "招きかねない menyatakan kemungkinan buruk yang perlu diwaspadai. Berbeda dari かねる yang berarti sulit atau tidak dapat melakukan sesuatu."
+      },
+      {
+        "id": "b56-g14",
+        "type": "grammar",
+        "question": "Lengkapi pola ないことには untuk menyatakan bahwa penilaian tidak dapat dilakukan sebelum suatu syarat terpenuhi.",
+        "sentence": "実物を見（ ___ ）、品質を判断できません。",
+        "answer": "ないことには",
+        "options": [
+          "ないことには",
+          "たところで",
+          "る一方で",
+          "たばかりで"
+        ],
+        "explanation": "見ないことには berarti 'kalau belum melihatnya sendiri'. Pola ini biasanya diikuti klausa negatif seperti 判断できません."
+      },
+      {
+        "id": "b56-g15",
+        "type": "grammar",
+        "question": "Pilih bentuk sopan yang menyatakan penutur tidak dapat menyanggupi permintaan.",
+        "sentence": "申し訳ありませんが、その条件ではお引き受け（ ___ ）。",
+        "answer": "しかねます",
+        "options": [
+          "しかねます",
+          "しかねません",
+          "したがります",
+          "すればよかったです"
+        ],
+        "explanation": "お引き受けしかねます adalah penolakan formal dan halus: 'kami tidak dapat menyanggupi'. しかねません justru menyatakan kemungkinan buruk."
       }
     ]
   },
