@@ -4195,5 +4195,220 @@
         "explanation": "物価（ぶっか）berarti harga barang secara umum atau tingkat harga."
       }
     ]
+  },
+  {
+    "bab": 70,
+    "questions": [
+      {
+        "id": "b70-v1",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti tubuh atau badan secara keseluruhan.",
+        "sentence": "健康のために、毎日少しずつ（ ___ ）を動かしている。",
+        "answer": "身体",
+        "options": [
+          "身体",
+          "方向",
+          "様子",
+          "床"
+        ],
+        "explanation": "身体（しんたい）berarti tubuh atau badan secara keseluruhan. Kata ini bernuansa lebih formal daripada 体（からだ）."
+      },
+      {
+        "id": "b70-v2",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti tinggi badan.",
+        "sentence": "健康診断で（ ___ ）を測った。",
+        "answer": "身長",
+        "options": [
+          "身長",
+          "身内",
+          "身体",
+          "方向"
+        ],
+        "explanation": "身長（しんちょう）berarti tinggi badan seseorang."
+      },
+      {
+        "id": "b70-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti lutut.",
+        "sentence": "長い時間歩いたので、（ ___ ）が少し痛くなった。",
+        "answer": "膝",
+        "options": [
+          "膝",
+          "肌",
+          "紐",
+          "床"
+        ],
+        "explanation": "膝（ひざ）berarti lutut."
+      },
+      {
+        "id": "b70-v4",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti pasangan suami istri.",
+        "sentence": "あの（ ___ ）は、いつも一緒に買い物をしている。",
+        "answer": "夫婦",
+        "options": [
+          "夫婦",
+          "婦人",
+          "母親",
+          "本人"
+        ],
+        "explanation": "夫婦（ふうふ）berarti pasangan suami istri."
+      },
+      {
+        "id": "b70-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang menekankan orang yang bersangkutan itu sendiri.",
+        "sentence": "申込書の内容は、必ず（ ___ ）に確認してください。",
+        "answer": "本人",
+        "options": [
+          "本人",
+          "母親",
+          "夫婦",
+          "訪問"
+        ],
+        "explanation": "本人（ほんにん）berarti orang yang bersangkutan atau orang itu sendiri."
+      },
+      {
+        "id": "b70-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kereta api.",
+        "sentence": "駅で次の（ ___ ）が来るのを待っている。",
+        "answer": "列車",
+        "options": [
+          "列車",
+          "歩道",
+          "方向",
+          "塀"
+        ],
+        "explanation": "列車（れっしゃ）berarti kereta api secara umum."
+      },
+      {
+        "id": "b70-v7",
+        "type": "vocab",
+        "question": "Pilih kata untuk jalur khusus pejalan kaki di tepi jalan.",
+        "sentence": "自転車は（ ___ ）ではなく、決められた場所を走ってください。",
+        "answer": "歩道",
+        "options": [
+          "歩道",
+          "線路",
+          "床",
+          "塀"
+        ],
+        "explanation": "歩道（ほどう）berarti trotoar atau jalur pejalan kaki."
+      },
+      {
+        "id": "b70-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti arah atau haluan.",
+        "sentence": "地図を見て、駅へ行く（ ___ ）を確かめた。",
+        "answer": "方向",
+        "options": [
+          "方向",
+          "様子",
+          "保証",
+          "保存"
+        ],
+        "explanation": "方向（ほうこう）berarti arah atau haluan."
+      },
+      {
+        "id": "b70-v9",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menyeberangi atau melintasi.",
+        "sentence": "道路を（ ___ ）ときは、左右をよく確認してください。",
+        "answer": "横切る",
+        "options": [
+          "横切る",
+          "譲る",
+          "保存する",
+          "見送る"
+        ],
+        "explanation": "横切る（よこぎる）berarti menyeberangi atau melintasi sesuatu."
+      },
+      {
+        "id": "b70-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti selimut.",
+        "sentence": "寒かったので、もう一枚（ ___ ）をかけて寝た。",
+        "answer": "毛布",
+        "options": [
+          "毛布",
+          "紐",
+          "ベンチ",
+          "床"
+        ],
+        "explanation": "毛布（もうふ）berarti selimut."
+      },
+      {
+        "id": "b70-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tali atau pita pengikat.",
+        "sentence": "箱が開かないように、（ ___ ）でしっかり結んだ。",
+        "answer": "紐",
+        "options": [
+          "紐",
+          "肌",
+          "膝",
+          "塀"
+        ],
+        "explanation": "紐（ひも）berarti tali atau pita pengikat."
+      },
+      {
+        "id": "b70-v12",
+        "type": "vocab",
+        "question": "Pilih kosakata yang berarti keadaan atau kondisi yang tampak.",
+        "sentence": "彼の（ ___ ）がいつもと違うので、少し心配になった。",
+        "answer": "様子",
+        "options": [
+          "様子",
+          "身長",
+          "労働",
+          "論文"
+        ],
+        "explanation": "様子（ようす）berarti keadaan, kondisi, atau penampilan yang dapat diamati."
+      },
+      {
+        "id": "b70-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tenang dan tidak mudah terbawa emosi.",
+        "sentence": "急な変更があっても、（ ___ ）に対応することが大切だ。",
+        "answer": "冷静",
+        "options": [
+          "冷静",
+          "豊富",
+          "無駄",
+          "僅か"
+        ],
+        "explanation": "冷静（れいせい）berarti tenang atau berkepala dingin."
+      },
+      {
+        "id": "b70-v14",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menyimpan atau mengarsipkan data.",
+        "sentence": "大切なファイルは、別の場所にも（ ___ ）しておいてください。",
+        "answer": "保存",
+        "options": [
+          "保存",
+          "保証",
+          "訪問",
+          "見送り"
+        ],
+        "explanation": "保存（ほぞん）berarti penyimpanan atau tindakan menyimpan sesuatu agar tetap terjaga."
+      },
+      {
+        "id": "b70-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti jaminan atau garansi produk.",
+        "sentence": "この商品には一年間の（ ___ ）が付いている。",
+        "answer": "保証",
+        "options": [
+          "保証",
+          "保存",
+          "労働",
+          "論文"
+        ],
+        "explanation": "保証（ほしょう）berarti jaminan atau garansi. Jangan tertukar dengan 保障 yang berarti perlindungan atau jaminan keamanan."
+      }
+    ]
   }
 ]
