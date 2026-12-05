@@ -453,12 +453,29 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
 
-      // Pola larangan 〜てはいけない／〜てはならない: は adalah partikel
-      // penanda kontras, sehingga dibaca "wa", bukan bagian dari "ikenai".
-      const prohibition = /^(は)(いけない|いけません|ならない|なりません|だめ|だめです)$/u.exec(surface);
-      if (prohibition) {
-        pushToken(prohibition[1], tokenStart, tokenStart + 1);
-        pushToken(prohibition[2], tokenStart + 1, tokenEnd);
+      // Segmenter membaca 〜てはいけない sebagai はい・け・ない.
+      // Pisahkan は sebagai partikel "wa", lalu gabungkan sisa いけない.
+      if (
+        surface === "はい" &&
+        raw[index + 1]?.segment === "け" &&
+        raw[index + 2]?.segment === "ない"
+      ) {
+        const last = raw[index + 2];
+        pushToken("は", tokenStart, tokenStart + 1);
+        pushToken("いけない", tokenStart + 1, start + last.index + last.segment.length);
+        index += 2;
+        continue;
+      }
+      if (
+        surface === "はい" &&
+        raw[index + 1]?.segment === "け" &&
+        raw[index + 2]?.segment === "ま" &&
+        raw[index + 3]?.segment === "せん"
+      ) {
+        const last = raw[index + 3];
+        pushToken("は", tokenStart, tokenStart + 1);
+        pushToken("いけません", tokenStart + 1, start + last.index + last.segment.length);
+        index += 3;
         continue;
       }
 
