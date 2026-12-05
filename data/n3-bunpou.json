@@ -10418,5 +10418,501 @@
         "meaning": "hari Jumat (bentuk singkat 金曜日)"
       }
     ]
+  },
+  {
+    "bab": 11,
+    "level": "N3",
+    "title": "Kosakata N3 3: Konsep, Masyarakat, dan Budaya",
+    "tips": "Paket kosakata ini berisi kata yang sering dipakai untuk menjelaskan konsep, perbedaan, kegiatan masyarakat, seni, pendidikan, dan kehidupan sehari-hari. Perhatikan pemakaian kata dalam konteks, khususnya kata yang memiliki lebih dari satu arti.",
+    "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "偶然",
+        "kana": "ぐうぜん",
+        "romaji": "guuzen",
+        "meaning": "kebetulan; secara tidak sengaja"
+      },
+      {
+        "kanji": "臭い",
+        "kana": "くさい",
+        "romaji": "kusai",
+        "meaning": "berbau; bau tidak sedap"
+      },
+      {
+        "kanji": "具体",
+        "kana": "ぐたい",
+        "romaji": "gutai",
+        "meaning": "konkret; spesifik"
+      },
+      {
+        "kanji": "苦痛",
+        "kana": "くつう",
+        "romaji": "kutsuu",
+        "meaning": "rasa sakit; penderitaan"
+      },
+      {
+        "kanji": "ぐっすり",
+        "kana": "ぐっすり",
+        "romaji": "gussuri",
+        "meaning": "tertidur nyenyak"
+      },
+      {
+        "kanji": "区別",
+        "kana": "くべつ",
+        "romaji": "kubetsu",
+        "meaning": "perbedaan; pembedaan; membedakan"
+      },
+      {
+        "kanji": "組",
+        "kana": "くみ",
+        "romaji": "kumi",
+        "meaning": "kelompok; regu; set"
+      },
+      {
+        "kanji": "組む",
+        "kana": "くむ",
+        "romaji": "kumu",
+        "meaning": "menyusun; merangkai; bekerja sama"
+      },
+      {
+        "kanji": "位",
+        "kana": "くらい",
+        "romaji": "kurai",
+        "meaning": "tingkat; peringkat; kira-kira"
+      },
+      {
+        "kanji": "暮らし",
+        "kana": "くらし",
+        "romaji": "kurashi",
+        "meaning": "kehidupan sehari-hari; penghidupan"
+      },
+      {
+        "kanji": "クラシック",
+        "kana": "クラシック",
+        "romaji": "kurashikku",
+        "meaning": "klasik; musik klasik"
+      },
+      {
+        "kanji": "グラス",
+        "kana": "グラス",
+        "romaji": "gurasu",
+        "meaning": "gelas"
+      },
+      {
+        "kanji": "クリーム",
+        "kana": "クリーム",
+        "romaji": "kuriimu",
+        "meaning": "krim"
+      },
+      {
+        "kanji": "クリスマス",
+        "kana": "クリスマス",
+        "romaji": "kurisumasu",
+        "meaning": "Natal"
+      },
+      {
+        "kanji": "訓練",
+        "kana": "くんれん",
+        "romaji": "kunren",
+        "meaning": "latihan; pelatihan"
+      },
+      {
+        "kanji": "敬意",
+        "kana": "けいい",
+        "romaji": "keii",
+        "meaning": "rasa hormat; penghormatan"
+      },
+      {
+        "kanji": "経営",
+        "kana": "けいえい",
+        "romaji": "keiei",
+        "meaning": "pengelolaan; manajemen usaha"
+      },
+      {
+        "kanji": "警告",
+        "kana": "けいこく",
+        "romaji": "keikoku",
+        "meaning": "peringatan; imbauan"
+      },
+      {
+        "kanji": "計算",
+        "kana": "けいさん",
+        "romaji": "keisan",
+        "meaning": "perhitungan; menghitung"
+      },
+      {
+        "kanji": "掲示",
+        "kana": "けいじ",
+        "romaji": "keiji",
+        "meaning": "pengumuman; pemberitahuan yang dipasang"
+      },
+      {
+        "kanji": "芸術",
+        "kana": "げいじゅつ",
+        "romaji": "geijutsu",
+        "meaning": "seni; kesenian"
+      },
+      {
+        "kanji": "ケース",
+        "kana": "ケース",
+        "romaji": "keesu",
+        "meaning": "kasus; wadah; kotak"
+      },
+      {
+        "kanji": "劇",
+        "kana": "げき",
+        "romaji": "geki",
+        "meaning": "drama; pertunjukan"
+      },
+      {
+        "kanji": "劇場",
+        "kana": "げきじょう",
+        "romaji": "gekijou",
+        "meaning": "gedung pertunjukan; teater"
+      },
+      {
+        "kanji": "欠陥",
+        "kana": "けっかん",
+        "romaji": "kekkan",
+        "meaning": "cacat; kekurangan; kerusakan"
+      },
+      {
+        "kanji": "煙",
+        "kana": "けむり",
+        "romaji": "kemuri",
+        "meaning": "asap"
+      },
+      {
+        "kanji": "券",
+        "kana": "けん",
+        "romaji": "ken",
+        "meaning": "tiket; kupon; sertifikat"
+      },
+      {
+        "kanji": "県",
+        "kana": "けん",
+        "romaji": "ken",
+        "meaning": "prefektur; provinsi di Jepang"
+      },
+      {
+        "kanji": "言語",
+        "kana": "げんご",
+        "romaji": "gengo",
+        "meaning": "bahasa"
+      },
+      {
+        "kanji": "建設",
+        "kana": "けんせつ",
+        "romaji": "kensetsu",
+        "meaning": "pembangunan; konstruksi"
+      },
+      {
+        "kanji": "建築",
+        "kana": "けんちく",
+        "romaji": "kenchiku",
+        "meaning": "arsitektur; pembangunan gedung"
+      },
+      {
+        "kanji": "見当",
+        "kana": "けんとう",
+        "romaji": "kentou",
+        "meaning": "perkiraan; petunjuk; arah yang kira-kira benar"
+      },
+      {
+        "kanji": "憲法",
+        "kana": "けんぽう",
+        "romaji": "kenpou",
+        "meaning": "konstitusi; undang-undang dasar"
+      },
+      {
+        "kanji": "語",
+        "kana": "ご",
+        "romaji": "go",
+        "meaning": "kata; bahasa"
+      },
+      {
+        "kanji": "幸運",
+        "kana": "こううん",
+        "romaji": "kouun",
+        "meaning": "keberuntungan; nasib baik"
+      },
+      {
+        "kanji": "講演",
+        "kana": "こうえん",
+        "romaji": "kouen",
+        "meaning": "ceramah; kuliah umum"
+      },
+      {
+        "kanji": "硬貨",
+        "kana": "こうか",
+        "romaji": "kouka",
+        "meaning": "uang logam; koin"
+      },
+      {
+        "kanji": "高価",
+        "kana": "こうか",
+        "romaji": "kouka",
+        "meaning": "mahal; bernilai tinggi"
+      },
+      {
+        "kanji": "豪華",
+        "kana": "ごうか",
+        "romaji": "gouka",
+        "meaning": "mewah; megah"
+      },
+      {
+        "kanji": "航空",
+        "kana": "こうくう",
+        "romaji": "koukuu",
+        "meaning": "penerbangan; aviasi"
+      },
+      {
+        "kanji": "光景",
+        "kana": "こうけい",
+        "romaji": "koukei",
+        "meaning": "pemandangan; adegan yang terlihat"
+      },
+      {
+        "kanji": "合計",
+        "kana": "ごうけい",
+        "romaji": "goukei",
+        "meaning": "jumlah keseluruhan; total"
+      },
+      {
+        "kanji": "交際",
+        "kana": "こうさい",
+        "romaji": "kousai",
+        "meaning": "pergaulan; hubungan sosial"
+      },
+      {
+        "kanji": "後者",
+        "kana": "こうしゃ",
+        "romaji": "kousha",
+        "meaning": "yang disebut belakangan; pihak kedua"
+      },
+      {
+        "kanji": "構成",
+        "kana": "こうせい",
+        "romaji": "kousei",
+        "meaning": "susunan; komposisi; struktur"
+      },
+      {
+        "kanji": "高速",
+        "kana": "こうそく",
+        "romaji": "kousoku",
+        "meaning": "kecepatan tinggi; jalan tol"
+      },
+      {
+        "kanji": "幸福",
+        "kana": "こうふく",
+        "romaji": "koufuku",
+        "meaning": "kebahagiaan"
+      },
+      {
+        "kanji": "候補",
+        "kana": "こうほ",
+        "romaji": "kouho",
+        "meaning": "calon; kandidat"
+      },
+      {
+        "kanji": "コーチ",
+        "kana": "コーチ",
+        "romaji": "koochi",
+        "meaning": "pelatih; melatih"
+      },
+      {
+        "kanji": "コード",
+        "kana": "コード",
+        "romaji": "koodo",
+        "meaning": "kode; kabel"
+      },
+      {
+        "kanji": "氷",
+        "kana": "こおり",
+        "romaji": "koori",
+        "meaning": "es"
+      },
+      {
+        "kanji": "凍る",
+        "kana": "こおる",
+        "romaji": "kooru",
+        "meaning": "membeku"
+      },
+      {
+        "kanji": "語学",
+        "kana": "ごがく",
+        "romaji": "gogaku",
+        "meaning": "pembelajaran bahasa; studi bahasa"
+      },
+      {
+        "kanji": "呼吸",
+        "kana": "こきゅう",
+        "romaji": "kokyuu",
+        "meaning": "pernapasan; bernapas"
+      },
+      {
+        "kanji": "故郷",
+        "kana": "こきょう",
+        "romaji": "kokyou",
+        "meaning": "kampung halaman; tanah kelahiran"
+      },
+      {
+        "kanji": "極",
+        "kana": "ごく",
+        "romaji": "goku",
+        "meaning": "sangat; amat"
+      },
+      {
+        "kanji": "国語",
+        "kana": "こくご",
+        "romaji": "kokugo",
+        "meaning": "bahasa nasional; mata pelajaran bahasa Jepang"
+      },
+      {
+        "kanji": "黒板",
+        "kana": "こくばん",
+        "romaji": "kokuban",
+        "meaning": "papan tulis"
+      },
+      {
+        "kanji": "克服",
+        "kana": "こくふく",
+        "romaji": "kokufuku",
+        "meaning": "mengatasi; menanggulangi"
+      },
+      {
+        "kanji": "国民",
+        "kana": "こくみん",
+        "romaji": "kokumin",
+        "meaning": "rakyat; warga negara"
+      },
+      {
+        "kanji": "穀物",
+        "kana": "こくもつ",
+        "romaji": "kokumotsu",
+        "meaning": "biji-bijian; serealia"
+      },
+      {
+        "kanji": "腰",
+        "kana": "こし",
+        "romaji": "koshi",
+        "meaning": "pinggang; bagian pinggul"
+      },
+      {
+        "kanji": "個人",
+        "kana": "こじん",
+        "romaji": "kojin",
+        "meaning": "individu; pribadi"
+      },
+      {
+        "kanji": "越す",
+        "kana": "こす",
+        "romaji": "kosu",
+        "meaning": "melewati; melampaui; pindah"
+      },
+      {
+        "kanji": "国家",
+        "kana": "こっか",
+        "romaji": "kokka",
+        "meaning": "negara; bangsa"
+      },
+      {
+        "kanji": "国会",
+        "kana": "こっかい",
+        "romaji": "kokkai",
+        "meaning": "parlemen Jepang"
+      },
+      {
+        "kanji": "小包",
+        "kana": "こづつみ",
+        "romaji": "kozutsumi",
+        "meaning": "paket; kiriman pos"
+      },
+      {
+        "kanji": "諺",
+        "kana": "ことわざ",
+        "romaji": "kotowaza",
+        "meaning": "peribahasa; pepatah"
+      },
+      {
+        "kanji": "粉",
+        "kana": "こな",
+        "romaji": "kona",
+        "meaning": "tepung; bubuk"
+      },
+      {
+        "kanji": "コピー",
+        "kana": "コピー",
+        "romaji": "kopii",
+        "meaning": "salinan; fotokopi"
+      },
+      {
+        "kanji": "小麦",
+        "kana": "こむぎ",
+        "romaji": "komugi",
+        "meaning": "gandum"
+      },
+      {
+        "kanji": "小屋",
+        "kana": "こや",
+        "romaji": "koya",
+        "meaning": "pondok; gubuk"
+      },
+      {
+        "kanji": "これら",
+        "kana": "これら",
+        "romaji": "korera",
+        "meaning": "ini semua; hal-hal ini"
+      },
+      {
+        "kanji": "混雑",
+        "kana": "こんざつ",
+        "romaji": "konzatsu",
+        "meaning": "keramaian; kepadatan; kemacetan"
+      },
+      {
+        "kanji": "困難",
+        "kana": "こんなん",
+        "romaji": "konnan",
+        "meaning": "kesulitan; keadaan sulit"
+      },
+      {
+        "kanji": "今日",
+        "kana": "こんにち",
+        "romaji": "konnichi",
+        "meaning": "hari ini; masa kini"
+      },
+      {
+        "kanji": "差",
+        "kana": "さ",
+        "romaji": "sa",
+        "meaning": "perbedaan; selisih"
+      },
+      {
+        "kanji": "際",
+        "kana": "さい",
+        "romaji": "sai",
+        "meaning": "saat; kesempatan; ketika"
+      },
+      {
+        "kanji": "最高",
+        "kana": "さいこう",
+        "romaji": "saikou",
+        "meaning": "tertinggi; terbaik; paling"
+      },
+      {
+        "kanji": "最低",
+        "kana": "さいてい",
+        "romaji": "saitei",
+        "meaning": "terendah; paling buruk; minimum"
+      },
+      {
+        "kanji": "才能",
+        "kana": "さいのう",
+        "romaji": "sainou",
+        "meaning": "bakat; kemampuan alami"
+      }
+    ]
   }
 ]
