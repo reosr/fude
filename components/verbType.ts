@@ -123,7 +123,7 @@ function buildVerbSurfaceForms(verb: VerbEntry): VerbSurfaceForm[] {
       const specialForms: Record<string, string> = {
         masu, te, ta, nai, potential, volitional, conditional, imperative, passive, causative,
         teIru: te + "いる",
-        causativeMasu: causative + "ます",
+        causativeMasu: causative.slice(0, -1) + "ます",
       };
       Object.entries(specialForms).forEach(([name, value]) => {
         const suffix = value.startsWith(kanaStem) ? value.slice(kanaStem.length) : value;
