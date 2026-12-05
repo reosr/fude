@@ -1,0 +1,105 @@
+#!/usr/bin/env node
+
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { readFile } from "node:fs/promises";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const Module = require("node:module");
+const ts = require("typescript");
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+async function loadTypeScriptModule(relativePath) {
+  const filename = path.join(ROOT, relativePath);
+  const source = await readFile(filename, "utf8");
+  const compiled = ts.transpileModule(source, {
+    compilerOptions: {
+      module: ts.ModuleKind.CommonJS,
+      target: ts.ScriptTarget.ES2022,
+      esModuleInterop: true,
+    },
+    reportDiagnostics: true,
+  });
+  const errors = (compiled.diagnostics ?? []).filter(
+    (item) => item.category === ts.DiagnosticCategory.Error,
+  );
+  if (errors.length) {
+    throw new Error(errors.map((item) => ts.flattenDiagnosticMessageText(item.messageText, "\n")).join("\n"));
+  }
+
+  const loaded = new Module(filename);
+  loaded.filename = filename;
+  loaded.paths = Module._nodeModulePaths(path.dirname(filename));
+  loaded._compile(compiled.outputText, filename);
+  return loaded.exports;
+}
+
+const { romanizeJapaneseSource } = await loadTypeScriptModule("lib/japanese-romaji.ts");
+
+const tests = [
+  {
+    name: "分かりません tidak terpecah menjadi wa + karimasen",
+    source: { surface: "分かりません", rubySpans: [{ start: 0, end: 1, reading: "わ" }] },
+    expected: "wakarimasen",
+  },
+  {
+    name: "は sebagai partikel dibaca wa",
+    source: {
+      surface: "私は学生です",
+      rubySpans: [
+        { start: 0, end: 1, reading: "わたし" },
+        { start: 2, end: 4, reading: "がくせい" },
+      ],
+    },
+    expected: "watashi wa gakusei desu",
+  },
+  {
+    name: "を sebagai partikel dibaca o",
+    source: {
+      surface: "私は本を読みます",
+      rubySpans: [
+        { start: 0, end: 1, reading: "わたし" },
+        { start: 3, end: 4, reading: "ほん" },
+        { start: 5, end: 6, reading: "よ" },
+      ],
+    },
+    expected: "watashi wa hon o yomimasu",
+  },
+  {
+    name: "へ sebagai partikel arah dibaca e",
+    source: {
+      surface: "学校へ行きます",
+      rubySpans: [
+        { start: 0, end: 2, reading: "がっこう" },
+        { start: 3, end: 4, reading: "い" },
+      ],
+    },
+    expected: "gakkou e ikimasu",
+  },
+  {
+    name: "こんにちは memakai ejaan sapaan konvensional",
+    source: { surface: "こんにちは", rubySpans: [] },
+    expected: "konnichiwa",
+  },
+];
+
+let failures = 0;
+for (const test of tests) {
+  const actual = romanizeJapaneseSource(test.source);
+  if (actual !== test.expected) {
+    failures += 1;
+    console.error("FAIL:", test.name);
+    console.error("  expected:", test.expected);
+    console.error("  actual:  ", actual);
+  } else {
+    console.log("PASS:", test.name);
+  }
+}
+
+if (failures) {
+  console.error(`\n${failures} dari ${tests.length} tes romaji gagal.`);
+  process.exitCode = 1;
+} else {
+  console.log(`\nSemua ${tests.length} tes romaji lulus.`);
+}
