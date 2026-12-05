@@ -9,7 +9,7 @@ import { Search, X, Volume2 } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
-import verbTypeData from "../../data/verb-type-index.json";
+import verbTypeData from "../../data/kamus-kerja.json";
 import practicalVocabData from "@/data/practical-vocab.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
 import { buildVerbTypeMap, getVerbType, typeBadgeClass } from "../../components/verbType";
