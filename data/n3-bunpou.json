@@ -13890,5 +13890,500 @@
         "meaning": "hangat; kehangatan iklim"
       }
     ]
+  },
+  {
+    "bab": 18,
+    "level": "N3",
+    "title": "Kosakata N3 10: Kehidupan, Hubungan, dan Lingkungan",
+    "tips": "Fokus bab ini adalah kosakata untuk hubungan antarmanusia, pendidikan dan pekerjaan, lingkungan, serta kegiatan sehari-hari. Perhatikan perbedaan kata yang mirip, seperti 地位（ちい／kedudukan）dan 地域（ちいき／wilayah）, serta 単位（たんい／satuan atau kredit belajar）dan 単語（たんご／kata atau kosakata）。<br><br><b>Ungkapan penting:</b> ちゃんと berarti melakukan sesuatu dengan benar; 何とか berarti berhasil dengan suatu cara; ところで digunakan untuk beralih topik; なぜなら memperkenalkan alasan.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "黙る",
+        "kana": "だまる",
+        "romaji": "damaru",
+        "meaning": "diam; tetap tidak berbicara"
+      },
+      {
+        "kanji": "試し",
+        "kana": "ためし",
+        "romaji": "tameshi",
+        "meaning": "percobaan; uji coba"
+      },
+      {
+        "kanji": "便り",
+        "kana": "たより",
+        "romaji": "tayori",
+        "meaning": "kabar; surat atau pesan dari seseorang"
+      },
+      {
+        "kanji": "頼る",
+        "kana": "たよる",
+        "romaji": "tayoru",
+        "meaning": "mengandalkan; bergantung pada"
+      },
+      {
+        "kanji": "誰か",
+        "kana": "だれか",
+        "romaji": "dareka",
+        "meaning": "seseorang"
+      },
+      {
+        "kanji": "段",
+        "kana": "だん",
+        "romaji": "dan",
+        "meaning": "tingkat; anak tangga; tahap"
+      },
+      {
+        "kanji": "単位",
+        "kana": "たんい",
+        "romaji": "tan'i",
+        "meaning": "satuan; kredit mata pelajaran/kuliah"
+      },
+      {
+        "kanji": "単語",
+        "kana": "たんご",
+        "romaji": "tango",
+        "meaning": "kata; kosakata"
+      },
+      {
+        "kanji": "誕生",
+        "kana": "たんじょう",
+        "romaji": "tanjou",
+        "meaning": "kelahiran"
+      },
+      {
+        "kanji": "担当",
+        "kana": "たんとう",
+        "romaji": "tantou",
+        "meaning": "penanggung jawab; bagian yang ditangani"
+      },
+      {
+        "kanji": "単なる",
+        "kana": "たんなる",
+        "romaji": "tannaru",
+        "meaning": "sekadar; hanya"
+      },
+      {
+        "kanji": "単に",
+        "kana": "たんに",
+        "romaji": "tanni",
+        "meaning": "hanya; semata-mata"
+      },
+      {
+        "kanji": "地位",
+        "kana": "ちい",
+        "romaji": "chii",
+        "meaning": "kedudukan; status sosial"
+      },
+      {
+        "kanji": "地域",
+        "kana": "ちいき",
+        "romaji": "chiiki",
+        "meaning": "wilayah; kawasan"
+      },
+      {
+        "kanji": "チーム",
+        "kana": "チーム",
+        "romaji": "chiimu",
+        "meaning": "tim; regu"
+      },
+      {
+        "kanji": "知恵",
+        "kana": "ちえ",
+        "romaji": "chie",
+        "meaning": "kebijaksanaan; akal"
+      },
+      {
+        "kanji": "地下",
+        "kana": "ちか",
+        "romaji": "chika",
+        "meaning": "bawah tanah; ruang bawah tanah"
+      },
+      {
+        "kanji": "違い",
+        "kana": "ちがい",
+        "romaji": "chigai",
+        "meaning": "perbedaan"
+      },
+      {
+        "kanji": "違いない",
+        "kana": "ちがいない",
+        "romaji": "chigainai",
+        "meaning": "pasti; tidak diragukan lagi"
+      },
+      {
+        "kanji": "地球",
+        "kana": "ちきゅう",
+        "romaji": "chikyuu",
+        "meaning": "Bumi"
+      },
+      {
+        "kanji": "地区",
+        "kana": "ちく",
+        "romaji": "chiku",
+        "meaning": "distrik; kawasan"
+      },
+      {
+        "kanji": "遅刻",
+        "kana": "ちこく",
+        "romaji": "chikoku",
+        "meaning": "keterlambatan; datang terlambat"
+      },
+      {
+        "kanji": "知事",
+        "kana": "ちじ",
+        "romaji": "chiji",
+        "meaning": "gubernur prefektur"
+      },
+      {
+        "kanji": "父親",
+        "kana": "ちちおや",
+        "romaji": "chichioya",
+        "meaning": "ayah; orang tua laki-laki"
+      },
+      {
+        "kanji": "知能",
+        "kana": "ちのう",
+        "romaji": "chinou",
+        "meaning": "kecerdasan; kemampuan intelektual"
+      },
+      {
+        "kanji": "地方",
+        "kana": "ちほう",
+        "romaji": "chihou",
+        "meaning": "daerah; wilayah lokal"
+      },
+      {
+        "kanji": "チャンス",
+        "kana": "チャンス",
+        "romaji": "chansu",
+        "meaning": "kesempatan; peluang"
+      },
+      {
+        "kanji": "ちゃんと",
+        "kana": "ちゃんと",
+        "romaji": "chanto",
+        "meaning": "dengan benar; sebagaimana mestinya"
+      },
+      {
+        "kanji": "中央",
+        "kana": "ちゅうおう",
+        "romaji": "chuuou",
+        "meaning": "pusat; bagian tengah"
+      },
+      {
+        "kanji": "中学",
+        "kana": "ちゅうがく",
+        "romaji": "chuugaku",
+        "meaning": "sekolah menengah pertama"
+      },
+      {
+        "kanji": "中古",
+        "kana": "ちゅうこ",
+        "romaji": "chuuko",
+        "meaning": "barang bekas; barang second"
+      },
+      {
+        "kanji": "駐車",
+        "kana": "ちゅうしゃ",
+        "romaji": "chuusha",
+        "meaning": "parkir"
+      },
+      {
+        "kanji": "昼食",
+        "kana": "ちゅうしょく",
+        "romaji": "chuushoku",
+        "meaning": "makan siang"
+      },
+      {
+        "kanji": "ちょうだい",
+        "kana": "ちょうだい",
+        "romaji": "choudai",
+        "meaning": "tolong berikan; bentuk santai untuk meminta sesuatu"
+      },
+      {
+        "kanji": "直接",
+        "kana": "ちょくせつ",
+        "romaji": "chokusetsu",
+        "meaning": "secara langsung"
+      },
+      {
+        "kanji": "掴む",
+        "kana": "つかむ",
+        "romaji": "tsukamu",
+        "meaning": "menggenggam; menangkap"
+      },
+      {
+        "kanji": "抵抗",
+        "kana": "ていこう",
+        "romaji": "teikou",
+        "meaning": "perlawanan; penolakan; hambatan"
+      },
+      {
+        "kanji": "独身",
+        "kana": "どくしん",
+        "romaji": "dokushin",
+        "meaning": "lajang; belum menikah"
+      },
+      {
+        "kanji": "どこか",
+        "kana": "どこか",
+        "romaji": "dokoka",
+        "meaning": "di suatu tempat; entah di mana"
+      },
+      {
+        "kanji": "ところで",
+        "kana": "ところで",
+        "romaji": "tokorode",
+        "meaning": "omong-omong; ngomong-ngomong"
+      },
+      {
+        "kanji": "土地",
+        "kana": "とち",
+        "romaji": "tochi",
+        "meaning": "tanah; lahan"
+      },
+      {
+        "kanji": "飛び出す",
+        "kana": "とびだす",
+        "romaji": "tobidasu",
+        "meaning": "meloncat keluar; bergegas keluar"
+      },
+      {
+        "kanji": "トラック",
+        "kana": "トラック",
+        "romaji": "torakku",
+        "meaning": "truk"
+      },
+      {
+        "kanji": "ドラマ",
+        "kana": "ドラマ",
+        "romaji": "dorama",
+        "meaning": "drama; serial drama"
+      },
+      {
+        "kanji": "取れる",
+        "kana": "とれる",
+        "romaji": "toreru",
+        "meaning": "terlepas; dapat diambil; dapat diperoleh"
+      },
+      {
+        "kanji": "泥",
+        "kana": "どろ",
+        "romaji": "doro",
+        "meaning": "lumpur"
+      },
+      {
+        "kanji": "どんなに",
+        "kana": "どんなに",
+        "romaji": "donnani",
+        "meaning": "betapa; seberapa; bagaimanapun"
+      },
+      {
+        "kanji": "トンネル",
+        "kana": "トンネル",
+        "romaji": "tonneru",
+        "meaning": "terowongan"
+      },
+      {
+        "kanji": "内容",
+        "kana": "ないよう",
+        "romaji": "naiyou",
+        "meaning": "isi; kandungan; rincian"
+      },
+      {
+        "kanji": "なお",
+        "kana": "なお",
+        "romaji": "nao",
+        "meaning": "masih; selain itu; lebih lanjut"
+      },
+      {
+        "kanji": "仲",
+        "kana": "なか",
+        "romaji": "naka",
+        "meaning": "hubungan; keakraban"
+      },
+      {
+        "kanji": "流す",
+        "kana": "ながす",
+        "romaji": "nagasu",
+        "meaning": "mengalirkan; membiarkan mengalir"
+      },
+      {
+        "kanji": "仲間",
+        "kana": "なかま",
+        "romaji": "nakama",
+        "meaning": "rekan; kawan satu kelompok"
+      },
+      {
+        "kanji": "眺める",
+        "kana": "ながめる",
+        "romaji": "nagameru",
+        "meaning": "memandang; memperhatikan dari kejauhan"
+      },
+      {
+        "kanji": "流れる",
+        "kana": "ながれる",
+        "romaji": "nagareru",
+        "meaning": "mengalir; bergerak mengalir"
+      },
+      {
+        "kanji": "無し",
+        "kana": "なし",
+        "romaji": "nashi",
+        "meaning": "tanpa; tidak ada"
+      },
+      {
+        "kanji": "なぜなら",
+        "kana": "なぜなら",
+        "romaji": "nazenara",
+        "meaning": "karena; sebab"
+      },
+      {
+        "kanji": "謎",
+        "kana": "なぞ",
+        "romaji": "nazo",
+        "meaning": "teka-teki; misteri"
+      },
+      {
+        "kanji": "何か",
+        "kana": "なにか",
+        "romaji": "nanika",
+        "meaning": "sesuatu"
+      },
+      {
+        "kanji": "なにも",
+        "kana": "なにも",
+        "romaji": "nanimo",
+        "meaning": "tidak ada apa pun (umumnya dipakai dengan bentuk negatif)"
+      },
+      {
+        "kanji": "怠ける",
+        "kana": "なまける",
+        "romaji": "namakeru",
+        "meaning": "bermalas-malasan; melalaikan kewajiban"
+      },
+      {
+        "kanji": "波",
+        "kana": "なみ",
+        "romaji": "nami",
+        "meaning": "ombak; gelombang"
+      },
+      {
+        "kanji": "涙",
+        "kana": "なみだ",
+        "romaji": "namida",
+        "meaning": "air mata"
+      },
+      {
+        "kanji": "何で",
+        "kana": "なんで",
+        "romaji": "nande",
+        "meaning": "mengapa; dengan apa"
+      },
+      {
+        "kanji": "何でも",
+        "kana": "なんでも",
+        "romaji": "nandemo",
+        "meaning": "apa saja; segala sesuatu"
+      },
+      {
+        "kanji": "何とか",
+        "kana": "なんとか",
+        "romaji": "nantoka",
+        "meaning": "bagaimanapun; dengan suatu cara"
+      },
+      {
+        "kanji": "似合う",
+        "kana": "にあう",
+        "romaji": "niau",
+        "meaning": "cocok; serasi"
+      },
+      {
+        "kanji": "握る",
+        "kana": "にぎる",
+        "romaji": "nigiru",
+        "meaning": "menggenggam; memegang erat"
+      },
+      {
+        "kanji": "日光",
+        "kana": "にっこう",
+        "romaji": "nikkou",
+        "meaning": "sinar matahari"
+      },
+      {
+        "kanji": "にっこり",
+        "kana": "にっこり",
+        "romaji": "nikkori",
+        "meaning": "tersenyum lebar; tersenyum manis"
+      },
+      {
+        "kanji": "日中",
+        "kana": "にっちゅう",
+        "romaji": "nitchuu",
+        "meaning": "siang hari; pada siang hari"
+      },
+      {
+        "kanji": "入場",
+        "kana": "にゅうじょう",
+        "romaji": "nyuujou",
+        "meaning": "masuk ke tempat acara; masuk/izin masuk"
+      },
+      {
+        "kanji": "抜く",
+        "kana": "ぬく",
+        "romaji": "nuku",
+        "meaning": "mencabut; mengeluarkan; menghilangkan"
+      },
+      {
+        "kanji": "抜ける",
+        "kana": "ぬける",
+        "romaji": "nukeru",
+        "meaning": "terlepas; tercabut; tertinggal/hilang"
+      },
+      {
+        "kanji": "布",
+        "kana": "ぬの",
+        "romaji": "nuno",
+        "meaning": "kain; bahan kain"
+      },
+      {
+        "kanji": "根",
+        "kana": "ね",
+        "romaji": "ne",
+        "meaning": "akar"
+      },
+      {
+        "kanji": "願い",
+        "kana": "ねがい",
+        "romaji": "negai",
+        "meaning": "keinginan; permohonan"
+      },
+      {
+        "kanji": "願う",
+        "kana": "ねがう",
+        "romaji": "negau",
+        "meaning": "berharap; memohon"
+      },
+      {
+        "kanji": "熱中",
+        "kana": "ねっちゅう",
+        "romaji": "netchuu",
+        "meaning": "antusiasme; terlalu asyik pada sesuatu"
+      },
+      {
+        "kanji": "年間",
+        "kana": "ねんかん",
+        "romaji": "nenkan",
+        "meaning": "jangka waktu satu tahun; selama ... tahun"
+      },
+      {
+        "kanji": "年代",
+        "kana": "ねんだい",
+        "romaji": "nendai",
+        "meaning": "dekade; kurun waktu; era"
+      }
+    ]
   }
 ]
