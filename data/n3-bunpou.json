@@ -11906,5 +11906,501 @@
         "meaning": "berdiri; bangkit"
       }
     ]
+  },
+  {
+    "bab": 14,
+    "level": "N3",
+    "title": "Kosakata N3 6: Aktivitas, Informasi, dan Perjalanan",
+    "tips": "Paket ini memuat kosakata tentang aktivitas harian, sekolah, pekerjaan, komunikasi, perjalanan, serta peristiwa. Perhatikan pasangan yang mirip seperti 勤め dan 務め: bacaannya sama, tetapi fokus maknanya berbeda.",
+    "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "注文",
+        "kana": "ちゅうもん",
+        "romaji": "chuumon",
+        "meaning": "pesanan; memesan"
+      },
+      {
+        "kanji": "頂上",
+        "kana": "ちょうじょう",
+        "romaji": "choujou",
+        "meaning": "puncak; bagian tertinggi"
+      },
+      {
+        "kanji": "貯金",
+        "kana": "ちょきん",
+        "romaji": "chokin",
+        "meaning": "tabungan; menabung"
+      },
+      {
+        "kanji": "著者",
+        "kana": "ちょしゃ",
+        "romaji": "chosha",
+        "meaning": "penulis; pengarang"
+      },
+      {
+        "kanji": "塵",
+        "kana": "ちり",
+        "romaji": "chiri",
+        "meaning": "debu; kotoran halus"
+      },
+      {
+        "kanji": "遂に",
+        "kana": "ついに",
+        "romaji": "tsuini",
+        "meaning": "akhirnya; pada akhirnya"
+      },
+      {
+        "kanji": "通過",
+        "kana": "つうか",
+        "romaji": "tsuuka",
+        "meaning": "melewati; lintasan; kelulusan tahap"
+      },
+      {
+        "kanji": "通学",
+        "kana": "つうがく",
+        "romaji": "tsuugaku",
+        "meaning": "pergi-pulang ke sekolah"
+      },
+      {
+        "kanji": "通行",
+        "kana": "つうこう",
+        "romaji": "tsuukou",
+        "meaning": "lalu lintas; perjalanan lewat"
+      },
+      {
+        "kanji": "通信",
+        "kana": "つうしん",
+        "romaji": "tsuushin",
+        "meaning": "komunikasi; surat-menyurat; transmisi"
+      },
+      {
+        "kanji": "疲れ",
+        "kana": "つかれ",
+        "romaji": "tsukare",
+        "meaning": "kelelahan; rasa letih"
+      },
+      {
+        "kanji": "付き合い",
+        "kana": "つきあい",
+        "romaji": "tsukiai",
+        "meaning": "pergaulan; hubungan sosial"
+      },
+      {
+        "kanji": "就く",
+        "kana": "つく",
+        "romaji": "tsuku",
+        "meaning": "menempati posisi; mulai bekerja; belajar di bawah bimbingan"
+      },
+      {
+        "kanji": "付ける",
+        "kana": "つける",
+        "romaji": "tsukeru",
+        "meaning": "menempelkan; menambahkan; memasang"
+      },
+      {
+        "kanji": "土",
+        "kana": "つち",
+        "romaji": "tsuchi",
+        "meaning": "tanah; bumi"
+      },
+      {
+        "kanji": "続き",
+        "kana": "つづき",
+        "romaji": "tsuzuki",
+        "meaning": "kelanjutan; sambungan"
+      },
+      {
+        "kanji": "包み",
+        "kana": "つつみ",
+        "romaji": "tsutsumi",
+        "meaning": "bungkusan; paket"
+      },
+      {
+        "kanji": "勤め",
+        "kana": "つとめ",
+        "romaji": "tsutome",
+        "meaning": "pekerjaan; tugas; pengabdian"
+      },
+      {
+        "kanji": "務め",
+        "kana": "つとめ",
+        "romaji": "tsutome",
+        "meaning": "tugas; kewajiban; peran yang dijalankan"
+      },
+      {
+        "kanji": "繋ぐ",
+        "kana": "つなぐ",
+        "romaji": "tsunagu",
+        "meaning": "menghubungkan; menyambungkan"
+      },
+      {
+        "kanji": "角",
+        "kana": "つの",
+        "romaji": "tsuno",
+        "meaning": "tanduk"
+      },
+      {
+        "kanji": "翼",
+        "kana": "つばさ",
+        "romaji": "tsubasa",
+        "meaning": "sayap"
+      },
+      {
+        "kanji": "詰める",
+        "kana": "つめる",
+        "romaji": "tsumeru",
+        "meaning": "memasukkan hingga penuh; memadatkan; merinci"
+      },
+      {
+        "kanji": "積もる",
+        "kana": "つもる",
+        "romaji": "tsumoru",
+        "meaning": "menumpuk; terakumulasi"
+      },
+      {
+        "kanji": "梅雨",
+        "kana": "つゆ",
+        "romaji": "tsuyu",
+        "meaning": "musim hujan di Jepang"
+      },
+      {
+        "kanji": "辛い",
+        "kana": "つらい",
+        "romaji": "tsurai",
+        "meaning": "berat; menyakitkan; sulit dijalani"
+      },
+      {
+        "kanji": "釣",
+        "kana": "つり",
+        "romaji": "tsuri",
+        "meaning": "memancing; kegiatan memancing"
+      },
+      {
+        "kanji": "連れ",
+        "kana": "つれ",
+        "romaji": "tsure",
+        "meaning": "teman; orang yang menemani"
+      },
+      {
+        "kanji": "出会い",
+        "kana": "であい",
+        "romaji": "deai",
+        "meaning": "pertemuan; perjumpaan"
+      },
+      {
+        "kanji": "定期",
+        "kana": "ていき",
+        "romaji": "teiki",
+        "meaning": "jangka waktu tetap; berkala"
+      },
+      {
+        "kanji": "停留所",
+        "kana": "ていりゅうじょ",
+        "romaji": "teiryuujo",
+        "meaning": "halte; tempat pemberhentian bus/tram"
+      },
+      {
+        "kanji": "適する",
+        "kana": "てきする",
+        "romaji": "tekisuru",
+        "meaning": "cocok; sesuai"
+      },
+      {
+        "kanji": "適度",
+        "kana": "てきど",
+        "romaji": "tekido",
+        "meaning": "secukupnya; tingkat yang sesuai"
+      },
+      {
+        "kanji": "できれば",
+        "kana": "できれば",
+        "romaji": "dekireba",
+        "meaning": "kalau memungkinkan; sebisa mungkin"
+      },
+      {
+        "kanji": "手品",
+        "kana": "てじな",
+        "romaji": "tejina",
+        "meaning": "sulap; trik sulap"
+      },
+      {
+        "kanji": "ですから",
+        "kana": "ですから",
+        "romaji": "desukara",
+        "meaning": "karena itu; oleh sebab itu"
+      },
+      {
+        "kanji": "鉄",
+        "kana": "てつ",
+        "romaji": "tetsu",
+        "meaning": "besi"
+      },
+      {
+        "kanji": "哲学",
+        "kana": "てつがく",
+        "romaji": "tetsugaku",
+        "meaning": "filsafat"
+      },
+      {
+        "kanji": "鉄道",
+        "kana": "てつどう",
+        "romaji": "tetsudou",
+        "meaning": "perkeretaapian; jalur kereta"
+      },
+      {
+        "kanji": "徹夜",
+        "kana": "てつや",
+        "romaji": "tetsuya",
+        "meaning": "begadang semalaman"
+      },
+      {
+        "kanji": "典型",
+        "kana": "てんけい",
+        "romaji": "tenkei",
+        "meaning": "contoh khas; tipikal"
+      },
+      {
+        "kanji": "天候",
+        "kana": "てんこう",
+        "romaji": "tenkou",
+        "meaning": "cuaca; kondisi cuaca"
+      },
+      {
+        "kanji": "電子",
+        "kana": "でんし",
+        "romaji": "denshi",
+        "meaning": "elektron; elektronik"
+      },
+      {
+        "kanji": "テント",
+        "kana": "テント",
+        "romaji": "tento",
+        "meaning": "tenda"
+      },
+      {
+        "kanji": "伝統",
+        "kana": "でんとう",
+        "romaji": "dentou",
+        "meaning": "tradisi"
+      },
+      {
+        "kanji": "天然",
+        "kana": "てんねん",
+        "romaji": "tennen",
+        "meaning": "alami; natural"
+      },
+      {
+        "kanji": "問い",
+        "kana": "とい",
+        "romaji": "toi",
+        "meaning": "pertanyaan; persoalan"
+      },
+      {
+        "kanji": "塔",
+        "kana": "とう",
+        "romaji": "tou",
+        "meaning": "menara; pagoda"
+      },
+      {
+        "kanji": "答案",
+        "kana": "とうあん",
+        "romaji": "touan",
+        "meaning": "lembar jawaban ujian"
+      },
+      {
+        "kanji": "同一",
+        "kana": "どういつ",
+        "romaji": "douitsu",
+        "meaning": "sama; identik"
+      },
+      {
+        "kanji": "動詞",
+        "kana": "どうし",
+        "romaji": "doushi",
+        "meaning": "kata kerja; verba"
+      },
+      {
+        "kanji": "道徳",
+        "kana": "どうとく",
+        "romaji": "doutoku",
+        "meaning": "moral; etika"
+      },
+      {
+        "kanji": "投票",
+        "kana": "とうひょう",
+        "romaji": "touhyou",
+        "meaning": "pemungutan suara; memberikan suara"
+      },
+      {
+        "kanji": "同様",
+        "kana": "どうよう",
+        "romaji": "douyou",
+        "meaning": "serupa; sama seperti"
+      },
+      {
+        "kanji": "同僚",
+        "kana": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "rekan kerja"
+      },
+      {
+        "kanji": "道路",
+        "kana": "どうろ",
+        "romaji": "douro",
+        "meaning": "jalan raya"
+      },
+      {
+        "kanji": "通す",
+        "kana": "とおす",
+        "romaji": "toosu",
+        "meaning": "membiarkan lewat; meneruskan; mempertahankan"
+      },
+      {
+        "kanji": "通り",
+        "kana": "とおり",
+        "romaji": "toori",
+        "meaning": "jalan; sesuai dengan; sebagaimana"
+      },
+      {
+        "kanji": "通り過ぎる",
+        "kana": "とおりすぎる",
+        "romaji": "toorisugiru",
+        "meaning": "melewati; berlalu"
+      },
+      {
+        "kanji": "時",
+        "kana": "とき",
+        "romaji": "toki",
+        "meaning": "waktu; saat; kesempatan"
+      },
+      {
+        "kanji": "解く",
+        "kana": "とく",
+        "romaji": "toku",
+        "meaning": "melepaskan; membuka ikatan"
+      },
+      {
+        "kanji": "独特",
+        "kana": "どくとく",
+        "romaji": "dokutoku",
+        "meaning": "khas; unik"
+      },
+      {
+        "kanji": "独立",
+        "kana": "どくりつ",
+        "romaji": "dokuritsu",
+        "meaning": "kemerdekaan; kemandirian"
+      },
+      {
+        "kanji": "解ける",
+        "kana": "とける",
+        "romaji": "tokeru",
+        "meaning": "terlepas; terurai; terlepas ikatannya"
+      },
+      {
+        "kanji": "ところが",
+        "kana": "ところが",
+        "romaji": "tokoroga",
+        "meaning": "akan tetapi; namun ternyata"
+      },
+      {
+        "kanji": "登山",
+        "kana": "とざん",
+        "romaji": "tozan",
+        "meaning": "mendaki gunung"
+      },
+      {
+        "kanji": "都市",
+        "kana": "とし",
+        "romaji": "toshi",
+        "meaning": "kota; perkotaan"
+      },
+      {
+        "kanji": "図書",
+        "kana": "としょ",
+        "romaji": "tosho",
+        "meaning": "buku; bahan bacaan"
+      },
+      {
+        "kanji": "閉じる",
+        "kana": "とじる",
+        "romaji": "tojiru",
+        "meaning": "menutup; menutup rapat"
+      },
+      {
+        "kanji": "突然",
+        "kana": "とつぜん",
+        "romaji": "totsuzen",
+        "meaning": "tiba-tiba; mendadak"
+      },
+      {
+        "kanji": "トップ",
+        "kana": "トップ",
+        "romaji": "toppu",
+        "meaning": "puncak; posisi teratas"
+      },
+      {
+        "kanji": "届く",
+        "kana": "とどく",
+        "romaji": "todoku",
+        "meaning": "sampai; tiba; terjangkau"
+      },
+      {
+        "kanji": "飛ばす",
+        "kana": "とばす",
+        "romaji": "tobasu",
+        "meaning": "melewati; melompati; menghilangkan bagian"
+      },
+      {
+        "kanji": "留める",
+        "kana": "とめる",
+        "romaji": "tomeru",
+        "meaning": "mengikat; memasang; menghentikan"
+      },
+      {
+        "kanji": "友",
+        "kana": "とも",
+        "romaji": "tomo",
+        "meaning": "teman; sahabat"
+      },
+      {
+        "kanji": "土曜",
+        "kana": "どよう",
+        "romaji": "doyou",
+        "meaning": "hari Sabtu (bentuk singkat 土曜日)"
+      },
+      {
+        "kanji": "ドライブ",
+        "kana": "ドライブ",
+        "romaji": "doraibu",
+        "meaning": "perjalanan dengan mobil; berkendara"
+      },
+      {
+        "kanji": "トランプ",
+        "kana": "トランプ",
+        "romaji": "toranpu",
+        "meaning": "kartu remi"
+      },
+      {
+        "kanji": "取り上げる",
+        "kana": "とりあげる",
+        "romaji": "toriageru",
+        "meaning": "mengangkat topik; mengambil; membahas"
+      },
+      {
+        "kanji": "ドレス",
+        "kana": "ドレス",
+        "romaji": "doresu",
+        "meaning": "gaun"
+      },
+      {
+        "kanji": "流れ",
+        "kana": "ながれ",
+        "romaji": "nagare",
+        "meaning": "aliran; arus; jalannya suatu proses"
+      }
+    ]
   }
 ]
