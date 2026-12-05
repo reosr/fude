@@ -68,8 +68,11 @@ def main() -> int:
         fude = row.get("fudeRomaji")
         if not kana or not fude:
             continue
+        reference_input = row.get("surface") or kana
         try:
-            reference = converter.romaji(kana)
+            # Prefer original Japanese writing: Cutlet can tokenize kanji words
+            # more reliably than a kana-only reading such as かいしゃいん.
+            reference = converter.romaji(reference_input)
         except Exception as error:  # Keep auditing other rows if one token fails.
             example_results.append({
                 **row,
@@ -94,6 +97,7 @@ def main() -> int:
 
         example_results.append({
             **row,
+            "cutletInput": reference_input,
             "cutletRomaji": reference,
             "fudeNormalized": fude_normalized,
             "cutletNormalized": reference_normalized,
@@ -106,8 +110,10 @@ def main() -> int:
         if not kana or not manual or not is_plain_japanese_kana(kana):
             vocabulary_skipped += 1
             continue
+        reference_input = row.get("surface") or kana
         try:
-            reference = converter.romaji(kana)
+            # Keep vocabulary comparisons aligned with their written headwords.
+            reference = converter.romaji(reference_input)
         except Exception as error:
             vocabulary_results.append({
                 **row,
@@ -132,6 +138,7 @@ def main() -> int:
 
         vocabulary_results.append({
             **row,
+            "cutletInput": reference_input,
             "cutletRomaji": reference,
             "manualNormalized": manual_normalized,
             "cutletNormalized": reference_normalized,
