@@ -9426,5 +9426,501 @@
         "meaning": "penerapan; aplikasi aturan"
       }
     ]
+  },
+  {
+    "bab": 9,
+    "level": "N3",
+    "title": "Kosakata N3 1: Kehidupan dan Aktivitas",
+    "tips": "Paket kosakata tambahan N3. Pelajari kata beserta cara baca dan maknanya, lalu perhatikan penggunaannya dalam kalimat dan konteks. Paket berikutnya akan terbuka secara berurutan setelah bab ini diselesaikan.",
+    "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "愛情",
+        "kana": "あいじょう",
+        "romaji": "aijou",
+        "meaning": "kasih sayang; afeksi"
+      },
+      {
+        "kanji": "アイロン",
+        "kana": "アイロン",
+        "romaji": "airon",
+        "meaning": "setrika listrik"
+      },
+      {
+        "kanji": "握手",
+        "kana": "あくしゅ",
+        "romaji": "akushu",
+        "meaning": "berjabat tangan; jabat tangan"
+      },
+      {
+        "kanji": "辺り",
+        "kana": "あたり",
+        "romaji": "atari",
+        "meaning": "sekitar; daerah sekitar"
+      },
+      {
+        "kanji": "あちこち",
+        "kana": "あちこち",
+        "romaji": "achikochi",
+        "meaning": "di sana-sini; ke berbagai tempat"
+      },
+      {
+        "kanji": "穴",
+        "kana": "あな",
+        "romaji": "ana",
+        "meaning": "lubang"
+      },
+      {
+        "kanji": "油",
+        "kana": "あぶら",
+        "romaji": "abura",
+        "meaning": "minyak"
+      },
+      {
+        "kanji": "誤り",
+        "kana": "あやまり",
+        "romaji": "ayamari",
+        "meaning": "kesalahan; kekeliruan"
+      },
+      {
+        "kanji": "嵐",
+        "kana": "あらし",
+        "romaji": "arashi",
+        "meaning": "badai; topan"
+      },
+      {
+        "kanji": "あらゆる",
+        "kana": "あらゆる",
+        "romaji": "arayuru",
+        "meaning": "segala; setiap; semua jenis"
+      },
+      {
+        "kanji": "表す",
+        "kana": "あらわす",
+        "romaji": "arawasu",
+        "meaning": "mengungkapkan; menyatakan; menunjukkan"
+      },
+      {
+        "kanji": "現れ",
+        "kana": "あらわれ",
+        "romaji": "araware",
+        "meaning": "perwujudan; manifestasi; tanda yang tampak"
+      },
+      {
+        "kanji": "あるいは",
+        "kana": "あるいは",
+        "romaji": "aruiwa",
+        "meaning": "atau; mungkin"
+      },
+      {
+        "kanji": "泡",
+        "kana": "あわ",
+        "romaji": "awa",
+        "meaning": "gelembung; buih"
+      },
+      {
+        "kanji": "案",
+        "kana": "あん",
+        "romaji": "an",
+        "meaning": "rencana; gagasan; rancangan"
+      },
+      {
+        "kanji": "暗記",
+        "kana": "あんき",
+        "romaji": "anki",
+        "meaning": "hafalan; menghafal"
+      },
+      {
+        "kanji": "あんまり",
+        "kana": "あんまり",
+        "romaji": "anmari",
+        "meaning": "tidak terlalu; tidak begitu"
+      },
+      {
+        "kanji": "行き",
+        "kana": "いき",
+        "romaji": "iki",
+        "meaning": "perjalanan pergi; arah keberangkatan"
+      },
+      {
+        "kanji": "いけない",
+        "kana": "いけない",
+        "romaji": "ikenai",
+        "meaning": "tidak boleh; tidak baik; keliru"
+      },
+      {
+        "kanji": "異常",
+        "kana": "いじょう",
+        "romaji": "ijou",
+        "meaning": "keadaan tidak normal; kelainan"
+      },
+      {
+        "kanji": "泉",
+        "kana": "いずみ",
+        "romaji": "izumi",
+        "meaning": "mata air; sumber air"
+      },
+      {
+        "kanji": "板",
+        "kana": "いた",
+        "romaji": "ita",
+        "meaning": "papan; lempengan"
+      },
+      {
+        "kanji": "いたずら",
+        "kana": "いたずら",
+        "romaji": "itazura",
+        "meaning": "kenakalan; usil; lelucon jahil"
+      },
+      {
+        "kanji": "痛み",
+        "kana": "いたみ",
+        "romaji": "itami",
+        "meaning": "rasa sakit; nyeri; penderitaan"
+      },
+      {
+        "kanji": "一家",
+        "kana": "いっか",
+        "romaji": "ikka",
+        "meaning": "sebuah keluarga; seisi rumah"
+      },
+      {
+        "kanji": "一種",
+        "kana": "いっしゅ",
+        "romaji": "isshu",
+        "meaning": "sejenis; satu jenis"
+      },
+      {
+        "kanji": "一体",
+        "kana": "いったい",
+        "romaji": "ittai",
+        "meaning": "sebenarnya; apa sebenarnya (untuk penekanan pertanyaan)"
+      },
+      {
+        "kanji": "一致",
+        "kana": "いっち",
+        "romaji": "itchi",
+        "meaning": "kesesuaian; kecocokan; kesepakatan"
+      },
+      {
+        "kanji": "一般",
+        "kana": "いっぱん",
+        "romaji": "ippan",
+        "meaning": "umum; secara umum"
+      },
+      {
+        "kanji": "いつまでも",
+        "kana": "いつまでも",
+        "romaji": "itsumademo",
+        "meaning": "selamanya; terus-menerus"
+      },
+      {
+        "kanji": "移動",
+        "kana": "いどう",
+        "romaji": "idou",
+        "meaning": "perpindahan; pergerakan"
+      },
+      {
+        "kanji": "従兄弟",
+        "kana": "いとこ",
+        "romaji": "itoko",
+        "meaning": "sepupu laki-laki"
+      },
+      {
+        "kanji": "稲",
+        "kana": "いね",
+        "romaji": "ine",
+        "meaning": "tanaman padi"
+      },
+      {
+        "kanji": "居眠り",
+        "kana": "いねむり",
+        "romaji": "inemuri",
+        "meaning": "tertidur sejenak; mengantuk hingga tertidur"
+      },
+      {
+        "kanji": "命",
+        "kana": "いのち",
+        "romaji": "inochi",
+        "meaning": "nyawa; kehidupan; takdir"
+      },
+      {
+        "kanji": "違反",
+        "kana": "いはん",
+        "romaji": "ihan",
+        "meaning": "pelanggaran"
+      },
+      {
+        "kanji": "衣服",
+        "kana": "いふく",
+        "romaji": "ifuku",
+        "meaning": "pakaian; busana"
+      },
+      {
+        "kanji": "居間",
+        "kana": "いま",
+        "romaji": "ima",
+        "meaning": "ruang keluarga"
+      },
+      {
+        "kanji": "依頼",
+        "kana": "いらい",
+        "romaji": "irai",
+        "meaning": "permintaan; permohonan; penugasan"
+      },
+      {
+        "kanji": "医療",
+        "kana": "いりょう",
+        "romaji": "iryou",
+        "meaning": "perawatan medis; layanan kesehatan"
+      },
+      {
+        "kanji": "岩",
+        "kana": "いわ",
+        "romaji": "iwa",
+        "meaning": "batu besar; karang"
+      },
+      {
+        "kanji": "祝い",
+        "kana": "いわい",
+        "romaji": "iwai",
+        "meaning": "perayaan; ucapan selamat"
+      },
+      {
+        "kanji": "言わば",
+        "kana": "いわば",
+        "romaji": "iwaba",
+        "meaning": "bisa dikatakan; ibaratnya"
+      },
+      {
+        "kanji": "いわゆる",
+        "kana": "いわゆる",
+        "romaji": "iwayuru",
+        "meaning": "yang disebut; yang dikenal sebagai"
+      },
+      {
+        "kanji": "インク",
+        "kana": "インク",
+        "romaji": "inku",
+        "meaning": "tinta"
+      },
+      {
+        "kanji": "印刷",
+        "kana": "いんさつ",
+        "romaji": "insatsu",
+        "meaning": "percetakan; pencetakan"
+      },
+      {
+        "kanji": "引退",
+        "kana": "いんたい",
+        "romaji": "intai",
+        "meaning": "pensiun; pengunduran diri"
+      },
+      {
+        "kanji": "引用",
+        "kana": "いんよう",
+        "romaji": "in'you",
+        "meaning": "kutipan; pengutipan"
+      },
+      {
+        "kanji": "うがい",
+        "kana": "うがい",
+        "romaji": "ugai",
+        "meaning": "berkumur"
+      },
+      {
+        "kanji": "兎",
+        "kana": "うさぎ",
+        "romaji": "usagi",
+        "meaning": "kelinci"
+      },
+      {
+        "kanji": "牛",
+        "kana": "うし",
+        "romaji": "ushi",
+        "meaning": "sapi; ternak sapi"
+      },
+      {
+        "kanji": "生まれ",
+        "kana": "うまれ",
+        "romaji": "umare",
+        "meaning": "kelahiran; tempat asal kelahiran"
+      },
+      {
+        "kanji": "売れる",
+        "kana": "うれる",
+        "romaji": "ureru",
+        "meaning": "laku terjual"
+      },
+      {
+        "kanji": "運",
+        "kana": "うん",
+        "romaji": "un",
+        "meaning": "keberuntungan; nasib"
+      },
+      {
+        "kanji": "柄",
+        "kana": "え",
+        "romaji": "e",
+        "meaning": "gagang; pegangan"
+      },
+      {
+        "kanji": "永遠",
+        "kana": "えいえん",
+        "romaji": "eien",
+        "meaning": "keabadian; selamanya"
+      },
+      {
+        "kanji": "衛星",
+        "kana": "えいせい",
+        "romaji": "eisei",
+        "meaning": "satelit"
+      },
+      {
+        "kanji": "栄養",
+        "kana": "えいよう",
+        "romaji": "eiyou",
+        "meaning": "nutrisi; gizi"
+      },
+      {
+        "kanji": "笑顔",
+        "kana": "えがお",
+        "romaji": "egao",
+        "meaning": "senyuman; wajah tersenyum"
+      },
+      {
+        "kanji": "エネルギー",
+        "kana": "エネルギー",
+        "romaji": "enerugii",
+        "meaning": "energi; tenaga"
+      },
+      {
+        "kanji": "円",
+        "kana": "えん",
+        "romaji": "en",
+        "meaning": "lingkaran; yen"
+      },
+      {
+        "kanji": "演技",
+        "kana": "えんぎ",
+        "romaji": "engi",
+        "meaning": "akting; peragaan"
+      },
+      {
+        "kanji": "演説",
+        "kana": "えんぜつ",
+        "romaji": "enzetsu",
+        "meaning": "pidato; orasi"
+      },
+      {
+        "kanji": "演奏",
+        "kana": "えんそう",
+        "romaji": "ensou",
+        "meaning": "pertunjukan musik; permainan musik"
+      },
+      {
+        "kanji": "老い",
+        "kana": "おい",
+        "romaji": "oi",
+        "meaning": "usia tua; proses menua"
+      },
+      {
+        "kanji": "王",
+        "kana": "おう",
+        "romaji": "ou",
+        "meaning": "raja; penguasa"
+      },
+      {
+        "kanji": "王様",
+        "kana": "おうさま",
+        "romaji": "ousama",
+        "meaning": "raja"
+      },
+      {
+        "kanji": "王子",
+        "kana": "おうじ",
+        "romaji": "ouji",
+        "meaning": "pangeran"
+      },
+      {
+        "kanji": "横断",
+        "kana": "おうだん",
+        "romaji": "oudan",
+        "meaning": "penyeberangan; melintasi"
+      },
+      {
+        "kanji": "大家",
+        "kana": "おおや",
+        "romaji": "ooya",
+        "meaning": "pemilik rumah; tuan tanah"
+      },
+      {
+        "kanji": "丘",
+        "kana": "おか",
+        "romaji": "oka",
+        "meaning": "bukit"
+      },
+      {
+        "kanji": "沖",
+        "kana": "おき",
+        "romaji": "oki",
+        "meaning": "laut lepas; perairan lepas pantai"
+      },
+      {
+        "kanji": "奥",
+        "kana": "おく",
+        "romaji": "oku",
+        "meaning": "bagian dalam; jauh di dalam"
+      },
+      {
+        "kanji": "おしゃべり",
+        "kana": "おしゃべり",
+        "romaji": "oshaberi",
+        "meaning": "obrolan; banyak bicara; cerewet"
+      },
+      {
+        "kanji": "汚染",
+        "kana": "おせん",
+        "romaji": "osen",
+        "meaning": "pencemaran; polusi"
+      },
+      {
+        "kanji": "おそらく",
+        "kana": "おそらく",
+        "romaji": "osoraku",
+        "meaning": "barangkali; kemungkinan besar"
+      },
+      {
+        "kanji": "鬼",
+        "kana": "おに",
+        "romaji": "oni",
+        "meaning": "oni; makhluk dalam cerita rakyat Jepang"
+      },
+      {
+        "kanji": "帯",
+        "kana": "おび",
+        "romaji": "obi",
+        "meaning": "ikat pinggang; sabuk kimono"
+      },
+      {
+        "kanji": "オフィス",
+        "kana": "オフィス",
+        "romaji": "ofisu",
+        "meaning": "kantor"
+      },
+      {
+        "kanji": "思わず",
+        "kana": "おもわず",
+        "romaji": "omowazu",
+        "meaning": "tanpa sadar; secara spontan"
+      },
+      {
+        "kanji": "泳ぎ",
+        "kana": "およぎ",
+        "romaji": "oyogi",
+        "meaning": "renang; gerakan berenang"
+      }
+    ]
   }
 ]
