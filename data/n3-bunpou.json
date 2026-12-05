@@ -947,7 +947,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk-ば + のに — padahal kalau ..., hasilnya ...",
-        "formula": "[Kata Kerja bentuk-ば] + のに。<br>[Kata Sifat-い bentuk-ければ] + のに。<br>[Kata Sifat-な／Kata Benda] + なら／であれば + のに。",
+        "formula": "[Kata Kerja bentuk-ば／Kata Sifat-い bentuk-ければ] + [klausa hasil] + のに。<br>[Kata Benda／Kata Sifat-な] + なら + [klausa hasil] + のに。",
         "meaning": "padahal kalau ...; andai saja ...; seharusnya ...",
         "explanation": "Pola ini menyatakan bahwa hasil yang diharapkan tidak terjadi, padahal syarat tertentu seandainya terpenuhi akan menghasilkan keadaan yang berbeda. Kalimat sering berisi rasa kecewa, penyesalan, atau keluhan. Bagian akibat dapat disebutkan setelah のに atau dihilangkan karena sudah dipahami dari konteks.",
         "nuance": "Menunjukkan jarak antara kenyataan dan hasil yang diharapkan.",
