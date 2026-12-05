@@ -38,6 +38,7 @@ type VerbData = {
   transitivity?: string;
   transitivityPairId?: string;
   transitivityPairRole?: string;
+  transitivityAuditStatus?: string;
   pairedVerb?: { kanji: string; kana: string };
   transitivityNote?: string;
   teIruMeaning?: string;
@@ -720,6 +721,7 @@ useEffect(() => {
   };
 
   const getTransitivity = (verb: VerbData): string => {
+    if (verb.transitivityAuditStatus === "pending_manual_review") return "unreviewed";
     const value = (verb.transitivity || "unreviewed").toLowerCase();
     return ["transitive", "intransitive", "both"].includes(value) ? value : "unreviewed";
   };
@@ -1120,7 +1122,11 @@ return (
                           <p className="text-sm font-bold text-[#EAE6DD]">Pola Penggunaan</p>
                           <p className="text-sm text-[#A3A099] mt-1 leading-relaxed">Pola inti untuk makna kata kerja ini. Partikel lain dapat muncul sesuai konteks.</p>
                         </div>
-                        <span className="text-[10px] text-[#B8860B] border border-[#B8860B]/30 bg-[#B8860B]/10 rounded-md px-2 py-1">Pola umum</span>
+                        {selectedVerb.usagePatternReviewStatus === "pending_manual_review" ? (
+                            <span className="text-[10px] text-amber-300 border border-amber-500/30 bg-amber-500/10 rounded-md px-2 py-1">Pola sementara</span>
+                          ) : (
+                            <span className="text-[10px] text-[#B8860B] border border-[#B8860B]/30 bg-[#B8860B]/10 rounded-md px-2 py-1">Pola umum</span>
+                          )}
                       </div>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                         {selectedVerb.usagePatterns.map((pattern: NonNullable<VerbData["usagePatterns"]>[number], index: number) => (
