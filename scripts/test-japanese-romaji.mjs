@@ -35,7 +35,7 @@ async function loadTypeScriptModule(relativePath) {
   return loaded.exports;
 }
 
-const { romanizeJapaneseSource } = await loadTypeScriptModule("lib/japanese-romaji.ts");
+const { romanizeJapaneseSource, resolveRomaji } = await loadTypeScriptModule("lib/japanese-romaji.ts");
 
 const tests = [
   {
@@ -82,6 +82,28 @@ const tests = [
     source: { surface: "こんにちは", rubySpans: [] },
     expected: "konnichiwa",
   },
+  {
+    name: "分かりやすくない mempertahankan satu akar verba",
+    source: {
+      surface: "この説明は分かりやすくないです。",
+      rubySpans: [
+        { start: 2, end: 4, reading: "せつめい" },
+        { start: 5, end: 6, reading: "わ" },
+      ],
+    },
+    expected: "kono setsumei wa wakariyasukunai desu.",
+  },
+  {
+    name: "分かりにくかった mempertahankan satu akar verba",
+    source: {
+      surface: "この説明は分かりにくかったです。",
+      rubySpans: [
+        { start: 2, end: 4, reading: "せつめい" },
+        { start: 5, end: 6, reading: "わ" },
+      ],
+    },
+    expected: "kono setsumei wa wakarinikukatta desu.",
+  },
 ];
 
 let failures = 0;
@@ -97,9 +119,44 @@ for (const test of tests) {
   }
 }
 
+const priorityTests = [
+  {
+    name: "romaji manual watashi mengalahkan bacaan kamus watakushi",
+    explicit: "watashi",
+    automatic: "watakushi",
+    allowAutomatic: true,
+    expected: "watashi",
+  },
+  {
+    name: "romaji otomatis tetap menjadi fallback saat manual kosong",
+    explicit: "  ",
+    automatic: "kyou wa gakko e ikimasu.",
+    allowAutomatic: true,
+    expected: "kyou wa gakko e ikimasu.",
+  },
+  {
+    name: "flag penonaktifan otomatis tetap dihormati",
+    explicit: undefined,
+    automatic: "generated",
+    allowAutomatic: false,
+    expected: "",
+  },
+];
+for (const test of priorityTests) {
+  const actual = resolveRomaji(test.explicit, test.automatic, test.allowAutomatic);
+  if (actual !== test.expected) {
+    failures += 1;
+    console.error("FAIL:", test.name);
+    console.error("  expected:", test.expected);
+    console.error("  actual:  ", actual);
+  } else {
+    console.log("PASS:", test.name);
+  }
+}
+
 if (failures) {
-  console.error(`\n${failures} dari ${tests.length} tes romaji gagal.`);
+  console.error(`\n${failures} dari ${tests.length + priorityTests.length} tes romaji gagal.`);
   process.exitCode = 1;
 } else {
-  console.log(`\nSemua ${tests.length} tes romaji lulus.`);
+  console.log(`\nSemua ${tests.length + priorityTests.length} tes romaji lulus.`);
 }
