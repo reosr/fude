@@ -52,6 +52,7 @@ type VerbData = {
     patternStatus?: string;
   }[];
   usagePatternCaveat?: string;
+  usagePatternReviewStatus?: string;
   examples?: {
     ja: string;
     romaji?: string;
