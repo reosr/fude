@@ -1071,6 +1071,20 @@
           "ばかりでなく"
         ],
         "explanation": "Kata benda + に先立って berarti 'sebelum ...'. Penyelenggara memberikan penjelasan sebelum acara resmi dimulai."
+      },
+      {
+        "id": "b55-g16",
+        "type": "grammar",
+        "question": "Pola を込めて menyatakan perasaan atau harapan yang dicurahkan dalam suatu tindakan. Lengkapi kalimat berikut.",
+        "sentence": "感謝の気持ちを（ ___ ）、先生に手紙を書いた。",
+        "answer": "込めて",
+        "options": [
+          "込めて",
+          "通じて",
+          "比べて",
+          "反して"
+        ],
+        "explanation": "気持ちを込めて berarti melakukan sesuatu sambil mencurahkan perasaan. Kalimat ini berarti menulis surat kepada guru dengan mencurahkan rasa terima kasih."
       }
     ]
   },
@@ -1080,16 +1094,16 @@
       {
         "id": "b56-g1",
         "type": "grammar",
-        "question": "Pola ようとする menyatakan seseorang sedang mencoba atau hendak melakukan sesuatu. Lengkapi kalimat berikut.",
-        "sentence": "部屋を出（ ___ ）としたとき、先生に呼ばれた。",
-        "answer": "よう",
+        "question": "Pola ながらも menyatakan bahwa suatu keadaan tetap terjadi meskipun ada keadaan yang berlawanan. Lengkapi kalimat berikut.",
+        "sentence": "彼は忙しい（ ___ ）、毎日運動している。",
+        "answer": "ながらも",
         "options": [
-          "よう",
-          "ため",
-          "そう",
-          "こと"
+          "ながらも",
+          "どころか",
+          "ついでに",
+          "に応じて"
         ],
-        "explanation": "出る berubah menjadi bentuk kehendak 出よう, lalu diikuti とした. Kalimatnya berarti 'Saat hendak keluar kamar, saya dipanggil guru.'"
+        "explanation": "忙しいながらも menyatakan 'meskipun sibuk'. Pola ini menekankan bahwa tindakan kedua tetap dilakukan walaupun ada keadaan yang bertentangan."
       },
       {
         "id": "b56-g2",
@@ -1286,6 +1300,34 @@
           "すればよかったです"
         ],
         "explanation": "お引き受けしかねます adalah penolakan formal dan halus: 'kami tidak dapat menyanggupi'. しかねません justru menyatakan kemungkinan buruk."
+      },
+      {
+        "id": "b56-g16",
+        "type": "grammar",
+        "question": "Pola つもりで dapat menyatakan niat atau anggapan yang menjadi dasar suatu tindakan. Lengkapi kalimat berikut.",
+        "sentence": "来年、日本へ留学する（ ___ ）、今から貯金している。",
+        "answer": "つもりで",
+        "options": [
+          "つもりで",
+          "場合で",
+          "ことから",
+          "ところで"
+        ],
+        "explanation": "Kata kerja bentuk kamus + つもりで menyatakan niat melakukan sesuatu. Kalimat ini berarti menabung dari sekarang dengan niat belajar di Jepang tahun depan."
+      },
+      {
+        "id": "b56-g17",
+        "type": "grammar",
+        "question": "Ungkapan てごらん digunakan untuk mengajak seseorang mencoba melakukan sesuatu dalam suasana akrab. Lengkapi kalimat berikut.",
+        "sentence": "この料理を一度食べて（ ___ ）。",
+        "answer": "ごらん",
+        "options": [
+          "ごらん",
+          "みたい",
+          "おそれがある",
+          "かねる"
+        ],
+        "explanation": "食べてごらん berarti 'coba cicipi'. Ungkapan ini akrab dan tidak cocok untuk semua lawan bicara."
       }
     ]
   },
@@ -1515,6 +1557,48 @@
           "通し"
         ],
         "explanation": "助け合う berarti saling membantu. Kalimat memakai bentuk ajakan sopan 助け合いましょう."
+      },
+      {
+        "id": "b57-g17",
+        "type": "grammar",
+        "question": "Pola ～ずに済む menyatakan bahwa suatu tindakan tidak perlu dilakukan karena keadaan memungkinkan. Lengkapi kalimat berikut.",
+        "sentence": "電話で確認すれば、店へ行かずに（ ___ ）。",
+        "answer": "済む",
+        "options": [
+          "済む",
+          "始まらない",
+          "切る",
+          "合う"
+        ],
+        "explanation": "行かずに済む berarti tidak perlu pergi. Tindakan dapat diselesaikan cukup dengan memastikan lewat telepon."
+      },
+      {
+        "id": "b57-g18",
+        "type": "grammar",
+        "question": "Ungkapan ～ている場合じゃない menyatakan bahwa sekarang bukan waktunya melakukan sesuatu. Lengkapi kalimat berikut.",
+        "sentence": "締め切りが近いので、迷っている（ ___ ）。",
+        "answer": "場合じゃない",
+        "options": [
+          "場合じゃない",
+          "つもりだった",
+          "わけがない",
+          "ばかりか"
+        ],
+        "explanation": "迷っている場合じゃない berarti 'ini bukan saatnya ragu-ragu' karena batas waktu sudah dekat."
+      },
+      {
+        "id": "b57-g19",
+        "type": "grammar",
+        "question": "Pola ～ても始まらない menyatakan bahwa suatu tindakan tidak akan membawa kemajuan atau penyelesaian. Lengkapi kalimat berikut.",
+        "sentence": "ここで文句を言っても（ ___ ）。",
+        "answer": "始まらない",
+        "options": [
+          "始まらない",
+          "済む",
+          "上げる",
+          "向ける"
+        ],
+        "explanation": "文句を言っても始まらない berarti mengeluh di sini tidak akan menyelesaikan apa pun."
       }
     ]
   },
@@ -1828,6 +1912,48 @@
           "いくら"
         ],
         "explanation": "別に～ない berarti tidak terlalu atau tidak secara khusus; nuansanya bergantung pada konteks."
+      },
+      {
+        "id": "b58-g23",
+        "type": "grammar",
+        "question": "Pola に反して menyatakan bahwa kenyataan bertentangan dengan harapan atau perkiraan. Lengkapi kalimat berikut.",
+        "sentence": "予想に（ ___ ）、試験はそれほど難しくなかった。",
+        "answer": "反して",
+        "options": [
+          "反して",
+          "対して",
+          "応じて",
+          "沿って"
+        ],
+        "explanation": "予想に反して berarti bertentangan dengan perkiraan. Kalimat ini menyatakan bahwa ujian ternyata tidak terlalu sulit, berbeda dari dugaan."
+      },
+      {
+        "id": "b58-g24",
+        "type": "grammar",
+        "question": "Pola というのは digunakan untuk memperkenalkan istilah atau hal yang akan dijelaskan. Lengkapi kalimat berikut.",
+        "sentence": "「敬語」（ ___ ）、相手に敬意を示す言葉です。",
+        "answer": "というのは",
+        "options": [
+          "というのは",
+          "というより",
+          "ということだ",
+          "としたら"
+        ],
+        "explanation": "敬語というのは memperkenalkan istilah 敬語 untuk kemudian diberi definisi atau penjelasan."
+      },
+      {
+        "id": "b58-g25",
+        "type": "grammar",
+        "question": "Pola は別として digunakan untuk mengesampingkan satu hal dan menekankan hal lain. Lengkapi kalimat berikut.",
+        "sentence": "冗談は（ ___ ）、真剣に考えてみよう。",
+        "answer": "別として",
+        "options": [
+          "別として",
+          "反して",
+          "おかげで",
+          "にしたがって"
+        ],
+        "explanation": "冗談は別として berarti 'terlepas dari bercandanya'; pembicara mengesampingkan lelucon dan mengajak berpikir serius."
       }
     ]
   },
