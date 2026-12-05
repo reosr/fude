@@ -3135,5 +3135,220 @@
         "explanation": "たっぷり berarti banyak, berlimpah, atau dalam jumlah yang cukup besar."
       }
     ]
+  },
+  {
+    "bab": 68,
+    "questions": [
+      {
+        "id": "b68-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kabar atau surat dari seseorang.",
+        "sentence": "遠くに住んでいる友達から、久しぶりに（ ___ ）が届いた。",
+        "answer": "便り",
+        "options": [
+          "便り",
+          "内容",
+          "単語",
+          "段"
+        ],
+        "explanation": "便り（たより）berarti kabar atau surat/pesan dari seseorang."
+      },
+      {
+        "id": "b68-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mengandalkan atau bergantung pada seseorang.",
+        "sentence": "困ったときは、一人で悩まずに友達を（ ___ ）といい。",
+        "answer": "頼る",
+        "options": [
+          "頼る",
+          "黙る",
+          "掴む",
+          "抜く"
+        ],
+        "explanation": "頼る（たよる）berarti mengandalkan atau bergantung pada seseorang."
+      },
+      {
+        "id": "b68-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti satuan atau kredit mata kuliah.",
+        "sentence": "大学を卒業するためには、必要な（ ___ ）を取らなければならない。",
+        "answer": "単位",
+        "options": [
+          "単位",
+          "単語",
+          "担当",
+          "年代"
+        ],
+        "explanation": "単位（たんい）berarti satuan; dalam konteks pendidikan, kredit mata pelajaran/kuliah."
+      },
+      {
+        "id": "b68-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penanggung jawab atau bagian yang ditangani.",
+        "sentence": "この仕事は、田中さんが（ ___ ）しています。",
+        "answer": "担当",
+        "options": [
+          "担当",
+          "抵抗",
+          "入場",
+          "駐車"
+        ],
+        "explanation": "担当（たんとう）berarti tanggung jawab atau bagian yang ditangani seseorang."
+      },
+      {
+        "id": "b68-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti wilayah atau kawasan.",
+        "sentence": "この（ ___ ）では、毎年夏に大きな祭りが開かれる。",
+        "answer": "地域",
+        "options": [
+          "地域",
+          "地位",
+          "地区",
+          "地方"
+        ],
+        "explanation": "地域（ちいき）berarti wilayah atau kawasan."
+      },
+      {
+        "id": "b68-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kebijaksanaan atau akal.",
+        "sentence": "昔の人々の（ ___ ）から、多くのことを学ぶことができる。",
+        "answer": "知恵",
+        "options": [
+          "知恵",
+          "知能",
+          "知事",
+          "単語"
+        ],
+        "explanation": "知恵（ちえ）berarti kebijaksanaan atau akal."
+      },
+      {
+        "id": "b68-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perbedaan.",
+        "sentence": "二つの商品の（ ___ ）をよく比べてから選んでください。",
+        "answer": "違い",
+        "options": [
+          "違い",
+          "内容",
+          "仲",
+          "段"
+        ],
+        "explanation": "違い（ちがい）berarti perbedaan."
+      },
+      {
+        "id": "b68-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti keterlambatan atau datang terlambat.",
+        "sentence": "電車が遅れたため、授業に（ ___ ）してしまった。",
+        "answer": "遅刻",
+        "options": [
+          "遅刻",
+          "入場",
+          "誕生",
+          "担当"
+        ],
+        "explanation": "遅刻（ちこく）berarti keterlambatan atau datang terlambat."
+      },
+      {
+        "id": "b68-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti barang bekas atau barang second.",
+        "sentence": "新車ではなく、状態のよい（ ___ ）の車を買った。",
+        "answer": "中古",
+        "options": [
+          "中古",
+          "中央",
+          "地下",
+          "土地"
+        ],
+        "explanation": "中古（ちゅうこ）berarti bekas atau pernah dipakai."
+      },
+      {
+        "id": "b68-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti parkir.",
+        "sentence": "この場所は（ ___ ）禁止なので、車を止めないでください。",
+        "answer": "駐車",
+        "options": [
+          "駐車",
+          "抵抗",
+          "入場",
+          "担当"
+        ],
+        "explanation": "駐車（ちゅうしゃ）berarti memarkir kendaraan atau parkir."
+      },
+      {
+        "id": "b68-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti makan siang.",
+        "sentence": "会議は午後一時からなので、その前に（ ___ ）を食べます。",
+        "answer": "昼食",
+        "options": [
+          "昼食",
+          "内容",
+          "誕生",
+          "地域"
+        ],
+        "explanation": "昼食（ちゅうしょく）berarti makan siang."
+      },
+      {
+        "id": "b68-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti secara langsung.",
+        "sentence": "詳しい説明は、担当者に（ ___ ）聞いてください。",
+        "answer": "直接",
+        "options": [
+          "直接",
+          "単に",
+          "なお",
+          "ちゃんと"
+        ],
+        "explanation": "直接（ちょくせつ）berarti secara langsung, tanpa perantara."
+      },
+      {
+        "id": "b68-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti rekan atau kawan satu kelompok.",
+        "sentence": "同じ目標に向かって努力する（ ___ ）がいると心強い。",
+        "answer": "仲間",
+        "options": [
+          "仲間",
+          "便り",
+          "地区",
+          "段"
+        ],
+        "explanation": "仲間（なかま）berarti rekan atau kawan yang berada dalam kelompok yang sama."
+      },
+      {
+        "id": "b68-v14",
+        "type": "vocab",
+        "question": "Pilih ungkapan yang berarti berhasil melakukan sesuatu dengan suatu cara.",
+        "sentence": "難しい問題だったが、友達に手伝ってもらって（ ___ ）解決できた。",
+        "answer": "何とか",
+        "options": [
+          "何とか",
+          "なぜなら",
+          "どこか",
+          "なにも"
+        ],
+        "explanation": "何とか（なんとか）berarti dengan suatu cara atau bagaimanapun juga."
+      },
+      {
+        "id": "b68-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti dekade atau kurun waktu sepuluh tahun.",
+        "sentence": "この建物は1980（ ___ ）に建てられたものです。",
+        "answer": "年代",
+        "options": [
+          "年代",
+          "年間",
+          "日中",
+          "昼食"
+        ],
+        "explanation": "年代（ねんだい）berarti era atau kurun waktu, misalnya 1980年代 (dekade 1980-an)."
+      }
+    ]
   }
 ]
