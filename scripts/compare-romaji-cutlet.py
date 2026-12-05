@@ -68,11 +68,19 @@ def main() -> int:
         fude = row.get("fudeRomaji")
         if not kana or not fude:
             continue
-        reference_input = row.get("surface") or kana
+        # Compare spellings from the same kana/furigana reading Fude used.
+        # A kanji-only converter may choose another valid reading (私=watakushi,
+        # 日本=nippon), which is not evidence that Fude's ruby reading is wrong.
+        reference_input = kana
+        surface_reference = None
         try:
-            # Prefer original Japanese writing: Cutlet can tokenize kanji words
-            # more reliably than a kana-only reading such as かいしゃいん.
             reference = converter.romaji(reference_input)
+            surface = row.get("surface")
+            if surface and surface != reference_input:
+                try:
+                    surface_reference = converter.romaji(surface)
+                except Exception:
+                    surface_reference = None
         except Exception as error:  # Keep auditing other rows if one token fails.
             example_results.append({
                 **row,
@@ -99,6 +107,7 @@ def main() -> int:
             **row,
             "cutletInput": reference_input,
             "cutletRomaji": reference,
+            "surfaceCutletRomaji": surface_reference,
             "fudeNormalized": fude_normalized,
             "cutletNormalized": reference_normalized,
             "difference": difference,
@@ -110,10 +119,17 @@ def main() -> int:
         if not kana or not manual or not is_plain_japanese_kana(kana):
             vocabulary_skipped += 1
             continue
-        reference_input = row.get("surface") or kana
+        # Use the stored kana: surface-only kanji conversion can select a different reading.
+        reference_input = kana
+        surface_reference = None
         try:
-            # Keep vocabulary comparisons aligned with their written headwords.
             reference = converter.romaji(reference_input)
+            surface = row.get("surface")
+            if surface and surface != reference_input:
+                try:
+                    surface_reference = converter.romaji(surface)
+                except Exception:
+                    surface_reference = None
         except Exception as error:
             vocabulary_results.append({
                 **row,
@@ -140,6 +156,7 @@ def main() -> int:
             **row,
             "cutletInput": reference_input,
             "cutletRomaji": reference,
+            "surfaceCutletRomaji": surface_reference,
             "manualNormalized": manual_normalized,
             "cutletNormalized": reference_normalized,
             "difference": difference,
