@@ -268,6 +268,11 @@ const corpusRegressionTests = [
     surface: "出張のときは、駅に近いホテルに宿泊することが多い。",
     expected: "shucchou no toki wa, eki ni chikai hoteru ni shukuhaku suru koto ga ooi.",
   },
+  {
+    name: "長い間 separates the repeated kana alignment correctly",
+    surface: "彼は長い間舞台で演奏を続け、去年引退した。",
+    expected: "kare wa nagai aida butai de ensou o tsuzuke, kyonen intai shita.",
+  },
 ];
 
 for (const test of corpusRegressionTests) {
