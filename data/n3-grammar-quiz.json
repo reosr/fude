@@ -1845,5 +1845,220 @@
         "explanation": "混雑（こんざつ）berarti keramaian atau kepadatan."
       }
     ]
+  },
+  {
+    "bab": 62,
+    "questions": [
+      {
+        "id": "b62-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti referensi atau acuan.",
+        "sentence": "レポートを書くとき、この本を（ ___ ）にしてください。",
+        "answer": "参考",
+        "options": [
+          "参考",
+          "刺激",
+          "支給",
+          "支出"
+        ],
+        "explanation": "参考（さんこう）berarti referensi atau bahan acuan."
+      },
+      {
+        "id": "b62-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti oleh karena itu atau dengan demikian.",
+        "sentence": "雨が降っている。（ ___ ）、試合は中止になりました。",
+        "answer": "したがって",
+        "options": [
+          "したがって",
+          "しかも",
+          "じっと",
+          "直に"
+        ],
+        "explanation": "したがって menghubungkan alasan dengan kesimpulan: oleh karena itu."
+      },
+      {
+        "id": "b62-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pengangguran.",
+        "sentence": "景気が悪くなり、（ ___ ）する人が増えました。",
+        "answer": "失業",
+        "options": [
+          "失業",
+          "支給",
+          "修理",
+          "進学"
+        ],
+        "explanation": "失業（しつぎょう）berarti kehilangan pekerjaan atau pengangguran."
+      },
+      {
+        "id": "b62-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti bimbingan atau pengarahan.",
+        "sentence": "先生の（ ___ ）を受けながら、研究を進めました。",
+        "answer": "指導",
+        "options": [
+          "指導",
+          "推薦",
+          "署名",
+          "支出"
+        ],
+        "explanation": "指導（しどう）berarti bimbingan atau pengarahan."
+      },
+      {
+        "id": "b62-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pekerjaan administrasi atau urusan kantor.",
+        "sentence": "今日は一日中、会社で（ ___ ）をしていました。",
+        "answer": "事務",
+        "options": [
+          "事務",
+          "商売",
+          "収穫",
+          "宿泊"
+        ],
+        "explanation": "事務（じむ）berarti pekerjaan administrasi atau urusan kantor."
+      },
+      {
+        "id": "b62-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penduduk atau warga setempat.",
+        "sentence": "この町の（ ___ ）は地域の行事に参加しています。",
+        "answer": "住民",
+        "options": [
+          "住民",
+          "乗客",
+          "観客",
+          "商人"
+        ],
+        "explanation": "住民（じゅうみん）berarti penduduk atau warga setempat."
+      },
+      {
+        "id": "b62-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kemacetan lalu lintas.",
+        "sentence": "事故のため、高速道路で（ ___ ）が起きています。",
+        "answer": "渋滞",
+        "options": [
+          "渋滞",
+          "収穫",
+          "刺激",
+          "修理"
+        ],
+        "explanation": "渋滞（じゅうたい）berarti kemacetan atau kepadatan lalu lintas."
+      },
+      {
+        "id": "b62-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti beasiswa.",
+        "sentence": "大学から（ ___ ）をもらって、勉強を続けています。",
+        "answer": "奨学金",
+        "options": [
+          "奨学金",
+          "支給",
+          "信用",
+          "推薦"
+        ],
+        "explanation": "奨学金（しょうがくきん）berarti beasiswa."
+      },
+      {
+        "id": "b62-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penumpang.",
+        "sentence": "バスの（ ___ ）は全員降りました。",
+        "answer": "乗客",
+        "options": [
+          "乗客",
+          "住民",
+          "助手",
+          "人物"
+        ],
+        "explanation": "乗客（じょうきゃく）berarti penumpang."
+      },
+      {
+        "id": "b62-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti akal sehat atau pengetahuan umum.",
+        "sentence": "それは（ ___ ）で考えれば分かることです。",
+        "answer": "常識",
+        "options": [
+          "常識",
+          "心理",
+          "水準",
+          "種類"
+        ],
+        "explanation": "常識（じょうしき）berarti akal sehat atau pengetahuan umum."
+      },
+      {
+        "id": "b62-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti profesi atau pekerjaan.",
+        "sentence": "将来、どんな（ ___ ）に就きたいですか。",
+        "answer": "職業",
+        "options": [
+          "職業",
+          "職",
+          "事務",
+          "商売"
+        ],
+        "explanation": "職業（しょくぎょう）berarti profesi atau pekerjaan."
+      },
+      {
+        "id": "b62-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pemeriksaan medis.",
+        "sentence": "病院で医師の（ ___ ）を受けました。",
+        "answer": "診察",
+        "options": [
+          "診察",
+          "指導",
+          "修理",
+          "収穫"
+        ],
+        "explanation": "診察（しんさつ）berarti pemeriksaan medis."
+      },
+      {
+        "id": "b62-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti rekomendasi atau usulan.",
+        "sentence": "先生から大学院への進学を（ ___ ）されました。",
+        "answer": "推薦",
+        "options": [
+          "推薦",
+          "知らせ",
+          "信用",
+          "支出"
+        ],
+        "explanation": "推薦（すいせん）berarti rekomendasi atau usulan."
+      },
+      {
+        "id": "b62-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tidur atau waktu tidur.",
+        "sentence": "健康のために、十分な（ ___ ）を取ってください。",
+        "answer": "睡眠",
+        "options": [
+          "睡眠",
+          "神経",
+          "人生",
+          "姿"
+        ],
+        "explanation": "睡眠（すいみん）berarti tidur atau waktu tidur."
+      },
+      {
+        "id": "b62-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti merekomendasikan atau menyarankan.",
+        "sentence": "友達にこの本を（ ___ ）ました。",
+        "answer": "勧め",
+        "options": [
+          "勧め",
+          "過ごし",
+          "信じ",
+          "支え"
+        ],
+        "explanation": "勧める（すすめる）berarti menyarankan atau merekomendasikan."
+      }
+    ]
   }
 ]
