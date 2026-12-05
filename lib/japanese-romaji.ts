@@ -270,7 +270,9 @@ const ROMAJI_FORCED_COMPOUND_SURFACES = [
   "普通形",
   // 分かる harus diperlakukan sebagai satu akar verba sebelum akhiran ません／ます.
   "分かり",
+  "分かりやすい",
   "分かりやすくない",
+  "分かりにくい",
   "分かりにくかった",
   "開きます",
   "市場",
@@ -351,19 +353,6 @@ function groupRubySpansByLexicalWord(
       overlappingRuby.length > 0 &&
       trailingKana &&
       ROMAJI_PARTICLES.has(trailingKana)
-    ) {
-      continue;
-    }
-
-    // 分かりやすい／分かりにくい adalah bentuk turunan dari 分かる.
-    // Jangan atomisasi kanji + akhiran ini menjadi satu ruby panjang; suffix
-    // harus digabungkan oleh aturan okurigana sesudahnya.
-    if (
-      overlappingRuby.length === 1 &&
-      overlappingRuby[0].start === range.start &&
-      source.surface.slice(overlappingRuby[0].start, overlappingRuby[0].end) === "分" &&
-      toHiragana(overlappingRuby[0].reading) === "わ" &&
-      /^(?:かりやすくない|かりにくかった)$/u.test(trailingKana)
     ) {
       continue;
     }
