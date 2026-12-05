@@ -211,6 +211,48 @@
           "わけに"
         ],
         "explanation": "Kata kerja bentuk kamus + ために menyatakan tujuan: belajar bahasa Jepang setiap hari agar dapat masuk universitas di Jepang."
+      },
+      {
+        "id": "b51-g16",
+        "type": "grammar",
+        "question": "Pola bentuk-ば + いい digunakan untuk memberi saran praktis. Lengkapi kalimat berikut.",
+        "sentence": "分からないことがあれば、先生に（ ___ ）。",
+        "answer": "聞けばいい",
+        "options": [
+          "聞けばいい",
+          "聞かなければならない",
+          "聞いたばかりだ",
+          "聞こうとする"
+        ],
+        "explanation": "聞けばいい berarti 'sebaiknya bertanya'. Bentuk-ば dari 聞く adalah 聞けば, lalu diikuti いい."
+      },
+      {
+        "id": "b51-g17",
+        "type": "grammar",
+        "question": "Pola bentuk-ば + よかった menyatakan penyesalan tentang tindakan yang seharusnya dilakukan. Lengkapi kalimat berikut.",
+        "sentence": "もっと早く出発すれ（ ___ ）。",
+        "answer": "ばよかった",
+        "options": [
+          "ばよかった",
+          "ばいい",
+          "のに",
+          "ところだ"
+        ],
+        "explanation": "出発すればよかった berarti 'seharusnya berangkat lebih awal'. Pola ini menyatakan penyesalan setelah kesempatan berlalu."
+      },
+      {
+        "id": "b51-g18",
+        "type": "grammar",
+        "question": "Pola bentuk-ば + のに menyatakan hasil yang diharapkan tetapi tidak terjadi. Lengkapi kalimat berikut.",
+        "sentence": "もう少し時間があれ（ ___ ）、全部読めるのに。",
+        "answer": "ば",
+        "options": [
+          "ば",
+          "ても",
+          "ので",
+          "ながら"
+        ],
+        "explanation": "あれば〜のに menyatakan 'andai saja ada waktu, saya bisa membaca semuanya'."
       }
     ]
   },
@@ -426,6 +468,20 @@
           "に沿って"
         ],
         "explanation": "Kata benda + によると／によれば berarti 'menurut ...' dan digunakan untuk menyebut sumber informasi."
+      },
+      {
+        "id": "b52-g16",
+        "type": "grammar",
+        "question": "Pola どんなに～ても menekankan bahwa hasil tidak berubah seberapa pun tingkat keadaannya. Lengkapi kalimat berikut.",
+        "sentence": "どんなに忙しく（ ___ ）、約束は守ります。",
+        "answer": "ても",
+        "options": [
+          "ても",
+          "たら",
+          "ば",
+          "のに"
+        ],
+        "explanation": "忙しくても adalah bentuk kata sifat-い + ても. Artinya 'sesibuk apa pun, saya tetap menepati janji'."
       }
     ]
   },
@@ -641,6 +697,48 @@
           "限らず"
         ],
         "explanation": "Kata benda + に関して berarti 'mengenai' atau 'berkenaan dengan', dan sering dipakai dalam konteks formal."
+      },
+      {
+        "id": "b53-g16",
+        "type": "grammar",
+        "question": "Pola A は B ほど～ない menyatakan bahwa A tidak mencapai tingkat B. Lengkapi kalimat berikut.",
+        "sentence": "今年は去年（ ___ ）寒くない。",
+        "answer": "ほど",
+        "options": [
+          "ほど",
+          "まで",
+          "しか",
+          "だけ"
+        ],
+        "explanation": "今年は去年ほど寒くない berarti 'tahun ini tidak sedingin tahun lalu'. Pola ほど～ない membandingkan tingkat dua hal."
+      },
+      {
+        "id": "b53-g17",
+        "type": "grammar",
+        "question": "めったに digunakan bersama bentuk negatif untuk menyatakan frekuensi yang sangat rendah. Lengkapi kalimat berikut.",
+        "sentence": "祖父は（ ___ ）怒らない。",
+        "answer": "めったに",
+        "options": [
+          "めったに",
+          "すでに",
+          "だんだん",
+          "たまたま"
+        ],
+        "explanation": "めったに怒らない berarti 'jarang marah'. Pola ini umumnya dipasangkan dengan kata kerja bentuk negatif."
+      },
+      {
+        "id": "b53-g18",
+        "type": "grammar",
+        "question": "Pola ～もあれば～もある menyatakan bahwa dua sisi atau jenis sama-sama ada. Lengkapi kalimat berikut.",
+        "sentence": "この町には古い建物（ ___ ）、新しい建物もある。",
+        "answer": "もあれば",
+        "options": [
+          "もあれば",
+          "にしたがって",
+          "の代わりに",
+          "にもかかわらず"
+        ],
+        "explanation": "古い建物もあれば、新しい建物もある berarti ada bangunan lama dan ada pula bangunan baru."
       }
     ]
   },
@@ -856,6 +954,20 @@
           "に比べて"
         ],
         "explanation": "～にもかかわらず berarti 'meskipun'. Acara tetap berlangsung sesuai jadwal kendati hujan deras."
+      },
+      {
+        "id": "b54-g16",
+        "type": "grammar",
+        "question": "Pola kata kerja bentuk-た + 上で menekankan bahwa suatu tindakan dilakukan setelah langkah sebelumnya selesai. Lengkapi kalimat berikut.",
+        "sentence": "内容を確認した（ ___ ）、書類に署名してください。",
+        "answer": "上で",
+        "options": [
+          "上で",
+          "のに",
+          "ために",
+          "ながらも"
+        ],
+        "explanation": "確認した上で berarti 'setelah memeriksa'. Tindakan memeriksa dilakukan lebih dahulu sebelum menandatangani dokumen."
       }
     ]
   },
@@ -1085,6 +1197,20 @@
           "反して"
         ],
         "explanation": "気持ちを込めて berarti melakukan sesuatu sambil mencurahkan perasaan. Kalimat ini berarti menulis surat kepada guru dengan mencurahkan rasa terima kasih."
+      },
+      {
+        "id": "b55-g17",
+        "type": "grammar",
+        "question": "Pola ～代わりに menyatakan pengganti atau pertukaran. Lengkapi kalimat berikut.",
+        "sentence": "母の（ ___ ）、私が買い物に行きます。",
+        "answer": "代わりに",
+        "options": [
+          "代わりに",
+          "に対して",
+          "について",
+          "につれて"
+        ],
+        "explanation": "母の代わりに berarti 'menggantikan ibu'. Untuk kata benda, pola ini menggunakan の代わりに."
       }
     ]
   },
@@ -1328,6 +1454,20 @@
           "かねる"
         ],
         "explanation": "食べてごらん berarti 'coba cicipi'. Ungkapan ini akrab dan tidak cocok untuk semua lawan bicara."
+      },
+      {
+        "id": "b56-g18",
+        "type": "grammar",
+        "question": "Pola bentuk-て + ばかりいる menyatakan bahwa seseorang terus-menerus hanya melakukan satu tindakan. Lengkapi kalimat berikut.",
+        "sentence": "弟はゲームをして（ ___ ）、宿題をしない。",
+        "answer": "ばかりいて",
+        "options": [
+          "ばかりいて",
+          "上げて",
+          "切って",
+          "直して"
+        ],
+        "explanation": "してばかりいて menyatakan bahwa adik terus-menerus bermain gim dan tidak mengerjakan pekerjaan rumah."
       }
     ]
   },
@@ -1599,6 +1739,20 @@
           "向ける"
         ],
         "explanation": "文句を言っても始まらない berarti mengeluh di sini tidak akan menyelesaikan apa pun."
+      },
+      {
+        "id": "b57-g20",
+        "type": "grammar",
+        "question": "Pola bentuk-て + もしょうがない menyatakan bahwa suatu tindakan tidak ada gunanya dilakukan. Lengkapi kalimat berikut.",
+        "sentence": "終わったことを悔やんで（ ___ ）。",
+        "answer": "もしょうがない",
+        "options": [
+          "もしょうがない",
+          "ばかりいる",
+          "ようがない",
+          "ことになっている"
+        ],
+        "explanation": "悔やんでもしょうがない berarti 'tidak ada gunanya menyesali hal yang sudah berlalu'. Jangan tertukar dengan てしょうがない yang menyatakan perasaan sangat kuat."
       }
     ]
   },
@@ -1954,6 +2108,20 @@
           "にしたがって"
         ],
         "explanation": "冗談は別として berarti 'terlepas dari bercandanya'; pembicara mengesampingkan lelucon dan mengajak berpikir serius."
+      },
+      {
+        "id": "b58-g26",
+        "type": "grammar",
+        "question": "Pola とても～ない menyatakan bahwa sesuatu sama sekali tidak mungkin atau tidak sanggup dilakukan. Lengkapi kalimat berikut.",
+        "sentence": "この量は一人では（ ___ ）食べられない。",
+        "answer": "とても",
+        "options": [
+          "とても",
+          "ときどき",
+          "だんだん",
+          "そろそろ"
+        ],
+        "explanation": "とても～ない berarti 'sama sekali tidak sanggup/tidak mungkin'. Di sini, とても memperkuat bentuk negatif 食べられない."
       }
     ]
   },
