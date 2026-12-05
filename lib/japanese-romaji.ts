@@ -453,6 +453,15 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
 
+      // Pola larangan 〜てはいけない／〜てはならない: は adalah partikel
+      // penanda kontras, sehingga dibaca "wa", bukan bagian dari "ikenai".
+      const prohibition = /^(は)(いけない|いけません|ならない|なりません|だめ|だめです)$/u.exec(surface);
+      if (prohibition) {
+        pushToken(prohibition[1], tokenStart, tokenStart + 1);
+        pushToken(prohibition[2], tokenStart + 1, tokenEnd);
+        continue;
+      }
+
       // N + すると terdiri dari nomina/verba suru + partikel kutipan と.
       // Contoh: 出張すると → shucchou suru to, bukan shucchousuruto.
       if (
