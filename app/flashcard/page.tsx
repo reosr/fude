@@ -398,7 +398,7 @@ useEffect(() => {
               type="button"
               onClick={() => {
                 setSourceFilter(tab.key);
-                if (tab.key !== "n3") setActiveVocabularyTrack(tab.key);
+                setActiveVocabularyTrack(tab.key);
                 setCurrentIndex(0);
                 setIsFlipped(false);
               }}
