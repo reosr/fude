@@ -101,6 +101,14 @@ const tests = [
     expected: "ni kakawarazu",
   },
   {
+    name: "nomina + すると memisahkan verba する dan partikel kutipan と",
+    source: {
+      surface: "出張すると",
+      rubySpans: [{ start: 0, end: 2, reading: "しゅっちょう" }],
+    },
+    expected: "shucchou suru to",
+  },
+  {
     name: "を sebagai partikel dibaca o",
     source: {
       surface: "私は本を読みます",
