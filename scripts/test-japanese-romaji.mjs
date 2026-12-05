@@ -109,6 +109,22 @@ const tests = [
     expected: "shucchou suru to",
   },
   {
+    name: "〜てはいけない membaca は sebagai partikel wa",
+    source: {
+      surface: "吸ってはいけない",
+      rubySpans: [{ start: 0, end: 1, reading: "す" }],
+    },
+    expected: "sutte wa ikenai",
+  },
+  {
+    name: "〜てはなりません membaca は sebagai partikel wa",
+    source: {
+      surface: "食べてはなりません",
+      rubySpans: [{ start: 0, end: 1, reading: "た" }],
+    },
+    expected: "tabete wa narimasen",
+  },
+  {
     name: "を sebagai partikel dibaca o",
     source: {
       surface: "私は本を読みます",
