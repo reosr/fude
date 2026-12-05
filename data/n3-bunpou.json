@@ -20406,10 +20406,10 @@
         "meaning": "lantai"
       },
       {
-        "kanji": "様子",
-        "kana": "ようす",
-        "romaji": "yousu",
-        "meaning": "keadaan; kondisi; penampilan"
+        "kanji": "礼儀",
+        "kana": "れいぎ",
+        "romaji": "reigi",
+        "meaning": "tata krama; sopan santun"
       },
       {
         "kanji": "冷静",
@@ -20436,10 +20436,10 @@
         "meaning": "melimpah; kaya akan"
       },
       {
-        "kanji": "無駄",
-        "kana": "むだ",
-        "romaji": "muda",
-        "meaning": "sia-sia; pemborosan"
+        "kanji": "わがまま",
+        "kana": "わがまま",
+        "romaji": "wagamama",
+        "meaning": "sifat egois; kemauan sendiri"
       },
       {
         "kanji": "保存",
@@ -20454,10 +20454,10 @@
         "meaning": "jaminan; garansi"
       },
       {
-        "kanji": "論文",
-        "kana": "ろんぶん",
-        "romaji": "ronbun",
-        "meaning": "makalah; karya tulis ilmiah"
+        "kanji": "連想",
+        "kana": "れんそう",
+        "romaji": "rensou",
+        "meaning": "asosiasi; hal yang terlintas dalam pikiran"
       },
       {
         "kanji": "労働",
@@ -20548,7 +20548,8 @@
           "母親",
           "夫婦",
           "婦人",
-          "本人"
+          "本人",
+          "礼儀"
         ],
         "collocations": [
           {
@@ -20566,6 +20567,10 @@
           {
             "phrase": "婦人向けのサービス",
             "meaning": "layanan yang ditujukan untuk perempuan"
+          },
+          {
+            "phrase": "礼儀を守る",
+            "meaning": "menjaga tata krama"
           }
         ],
         "examples": [
@@ -20584,6 +20589,10 @@
           {
             "kanji": "この施設では、婦人向けの相談も受け付けている。",
             "translation": "Fasilitas ini juga menerima konsultasi yang ditujukan untuk perempuan."
+          },
+          {
+            "kanji": "人と話すときは、相手への<ruby>礼儀<rt>れいぎ</rt></ruby>を忘れないようにしよう。",
+            "translation": "Saat berbicara dengan orang lain, mari jangan melupakan tata krama terhadap lawan bicara."
           }
         ],
         "usageNotes": [
@@ -20598,6 +20607,10 @@
           {
             "title": "本人",
             "text": "本人 menekankan orang itu sendiri, bukan keluarga, wakil, atau orang lain yang berbicara atas namanya."
+          },
+          {
+            "title": "礼儀",
+            "text": "礼儀（れいぎ）berarti tata krama atau sopan santun yang diharapkan dalam hubungan sosial."
           }
         ]
       },
@@ -20728,7 +20741,7 @@
         "focusWords": [
           "訪問",
           "見送り",
-          "論文",
+          "連想",
           "労働",
           "譲る"
         ],
@@ -20742,8 +20755,8 @@
             "meaning": "pergi ke stasiun untuk mengantar keberangkatan"
           },
           {
-            "phrase": "論文を提出する",
-            "meaning": "menyerahkan makalah atau karya tulis ilmiah"
+            "phrase": "言葉から連想する",
+            "meaning": "mengasosiasikan sesuatu dari sebuah kata"
           },
           {
             "phrase": "労働時間を短縮する",
@@ -20764,8 +20777,8 @@
             "translation": "Karena teman saya akan belajar di luar negeri, saya pergi ke stasiun untuk mengantarnya."
           },
           {
-            "kanji": "先生に<ruby>論文</ruby>の内容を確認してもらった。",
-            "translation": "Saya meminta guru memeriksa isi karya tulis saya."
+            "kanji": "この言葉を聞くと、子供のころの思い出を<ruby>連想</ruby>する。",
+            "translation": "Ketika mendengar kata ini, saya teringat kenangan masa kecil."
           },
           {
             "kanji": "働く人の<ruby>労働</ruby>条件について話し合う必要がある。",
@@ -20778,16 +20791,12 @@
         ],
         "usageNotes": [
           {
-            "title": "訪問",
-            "text": "訪問 berarti datang ke suatu tempat untuk menemui orang atau melakukan keperluan tertentu. Kata ini lebih formal daripada 行く."
-          },
-          {
-            "title": "見送り",
-            "text": "見送り berfokus pada tindakan mengantar seseorang saat berangkat. 見送りに行く adalah ungkapan yang umum."
-          },
-          {
             "title": "譲る",
             "text": "譲る dapat berarti menyerahkan sesuatu kepada orang lain atau mengalah, misalnya 譲り合う berarti saling mengalah."
+          },
+          {
+            "title": "連想",
+            "text": "連想（れんそう）berarti menghubungkan suatu kata, gambar, atau hal dengan sesuatu yang terlintas dalam pikiran."
           }
         ]
       },
@@ -20795,20 +20804,15 @@
         "title": "Keadaan, kualitas, dan pengelolaan",
         "explanation": "Kosakata ini digunakan untuk menjelaskan situasi, cara menilai keadaan, jumlah yang sedikit atau melimpah, serta pengelolaan barang dan informasi.",
         "focusWords": [
-          "様子",
           "冷静",
           "ぼんやり",
           "僅か",
           "豊富",
-          "無駄",
+          "わがまま",
           "保存",
           "保証"
         ],
         "collocations": [
-          {
-            "phrase": "様子を見る",
-            "meaning": "mengamati keadaan; melihat perkembangannya"
-          },
           {
             "phrase": "冷静に判断する",
             "meaning": "menilai dengan tenang"
@@ -20826,23 +20830,19 @@
             "meaning": "pengalaman yang luas"
           },
           {
-            "phrase": "時間を無駄にする",
-            "meaning": "membuang-buang waktu"
-          },
-          {
             "phrase": "データを保存する",
             "meaning": "menyimpan data"
           },
           {
             "phrase": "保証期間",
             "meaning": "masa garansi"
+          },
+          {
+            "phrase": "わがままを言う",
+            "meaning": "bersikap egois; memaksakan keinginan sendiri"
           }
         ],
         "examples": [
-          {
-            "kanji": "彼の<ruby>様子<rt>ようす</rt></ruby>がいつもと違うので、声をかけた。",
-            "translation": "Karena keadaannya berbeda dari biasanya, saya menyapanya."
-          },
           {
             "kanji": "問題が起きても、<ruby>冷静</ruby>に対応することが大切だ。",
             "translation": "Meskipun masalah terjadi, penting untuk menanganinya dengan tenang."
@@ -20860,23 +20860,19 @@
             "translation": "Daerah ini kaya akan alam sehingga banyak orang berkunjung."
           },
           {
-            "kanji": "同じ作業を何度もやり直すのは、時間の<ruby>無駄</ruby>になる。",
-            "translation": "Mengulang pekerjaan yang sama berkali-kali hanya akan membuang waktu."
-          },
-          {
             "kanji": "大切な写真や書類は、別の場所にも<ruby>保存</ruby>しておこう。",
             "translation": "Mari simpan foto dan dokumen penting di tempat lain juga."
           },
           {
             "kanji": "この製品には一年間の<ruby>保証</ruby>が付いている。",
             "translation": "Produk ini dilengkapi garansi selama satu tahun."
+          },
+          {
+            "kanji": "子供が<ruby>わがまま</ruby>を言って、なかなか帰ろうとしなかった。",
+            "translation": "Anak itu terus memaksakan keinginannya dan tidak kunjung mau pulang."
           }
         ],
         "usageNotes": [
-          {
-            "title": "様子",
-            "text": "様子 berarti keadaan atau penampilan yang dapat diamati. 様子を見る dapat berarti mengamati dulu sebelum memutuskan tindakan."
-          },
           {
             "title": "冷静",
             "text": "冷静 menggambarkan sikap tetap tenang dan tidak terbawa emosi ketika menghadapi situasi."
@@ -20886,8 +20882,8 @@
             "text": "保証 berarti jaminan atau garansi atas kualitas/ketentuan. 保障 lebih dekat dengan perlindungan atau jaminan keamanan dan hak."
           },
           {
-            "title": "無駄",
-            "text": "無駄 digunakan untuk sesuatu yang tidak menghasilkan manfaat atau hanya membuang waktu, tenaga, maupun biaya."
+            "title": "わがまま",
+            "text": "わがまま berarti mementingkan keinginan sendiri tanpa cukup mempertimbangkan orang lain. Ungkapan わがままを言う berarti memaksakan keinginan."
           }
         ]
       }
