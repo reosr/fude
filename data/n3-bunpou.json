@@ -7463,5 +7463,900 @@
       }
     ],
     "vocabAttribution": "Kosakata verba N3 dalam bab ini diadaptasi dari OpenJLPT (CC BY-SA 4.0). Makna Bahasa Indonesia diselaraskan untuk materi Fude. Referensi sumber: https://github.com/evanclan/OpenJLPT."
+  },
+  {
+    "bab": 7,
+    "level": "N3",
+    "title": "N3 Bunpou 7: Tindakan, Penyelesaian, dan Pengalaman",
+    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman. <b>Kata kerja gabungan</b> seperti ～合う, ～上げる, ～切る, ～込む, ～直す, ～抜く, dan ～通す mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu.<br><br><b>Perhatikan perbedaan:</b> ～切る menekankan penyelesaian atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan sampai akhir. ～てしょうがない menyatakan perasaan yang sangat kuat, sedangkan ～てもしょうがない berarti tidak ada gunanya melakukan sesuatu.",
+    "grammar": [
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 合う — saling melakukan ...",
+        "formula": "[Batang bentuk-ます] + 合う。<br>話します → 話し合う。<br>助けます → 助け合う。",
+        "meaning": "saling melakukan suatu tindakan; melakukan bersama secara timbal balik",
+        "explanation": "Pola ini menggabungkan dua tindakan untuk menunjukkan bahwa dua orang atau lebih melakukan sesuatu satu sama lain. Maknanya bukan sekadar melakukan aktivitas yang sama pada waktu bersamaan, tetapi ada hubungan timbal balik antarorang.",
+        "nuance": "Biasanya dipakai untuk tindakan yang melibatkan dua pihak atau lebih, seperti berdiskusi, membantu, atau memahami satu sama lain.",
+        "memo": "Perhatikan batang bentuk-ます: 話します menjadi 話し, lalu ditambah 合う.",
+        "register": "Netral; sering digunakan dalam percakapan maupun tulisan.",
+        "compare": [
+          {
+            "with": "一緒に + Kata Kerja",
+            "diff": "一緒に hanya menyatakan melakukan sesuatu bersama. 合う menekankan tindakan timbal balik, misalnya saling membantu."
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan bentuk kamus langsung sebelum 合う: gunakan 話し合う, bukan 話す合う."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>二人<rt>ふたり</rt></ruby>はよく<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>って、<ruby>問題<rt>もんだい</rt></ruby>を<ruby>解決<rt>かいけつ</rt></ruby>しました。",
+            "id": "Keduanya berdiskusi dan menyelesaikan masalah."
+          },
+          {
+            "kanji": "<ruby>困<rt>こま</rt></ruby>ったときは、お<ruby>互<rt>たが</rt></ruby>いに<ruby>助<rt>たす</rt></ruby>け<ruby>合<rt>あ</rt></ruby>いましょう。",
+            "id": "Saat mengalami kesulitan, mari saling membantu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 上げる — menyelesaikan sampai tuntas",
+        "formula": "[Batang bentuk-ます] + 上げる。<br>書きます → 書き上げる。<br>作ります → 作り上げる。",
+        "meaning": "menyelesaikan sesuatu sampai tuntas; menghasilkan sesuatu melalui proses",
+        "explanation": "Pola ini menekankan bahwa suatu pekerjaan atau karya berhasil diselesaikan. Sering digunakan untuk tulisan, karya, bangunan, atau hasil yang membutuhkan proses dan usaha.",
+        "nuance": "Menyoroti hasil akhir yang berhasil diwujudkan, bukan sekadar tindakan yang dilakukan.",
+        "memo": "Contoh umum: 書き上げる (menyelesaikan tulisan), 作り上げる (membangun atau menciptakan sampai selesai).",
+        "register": "Netral sampai tulisan; lazim untuk pekerjaan dan karya.",
+        "compare": [
+          {
+            "with": "～切る",
+            "diff": "上げる menekankan tercapainya hasil akhir. 切る menekankan bahwa tindakan dilakukan sepenuhnya atau sampai habis."
+          }
+        ],
+        "mistakes": [
+          "Pola ini tidak berarti 'mengangkat ke atas' secara harfiah pada semua kata; baca sebagai kata kerja gabungan sesuai konteks."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>かけて、<ruby>報告書<rt>ほうこくしょ</rt></ruby>を<ruby>書<rt>か</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げました。",
+            "id": "Saya menyelesaikan laporan itu setelah mengerjakannya selama satu minggu."
+          },
+          {
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>長<rt>なが</rt></ruby>い<ruby>時間<rt>じかん</rt></ruby>をかけて、<ruby>作品<rt>さくひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げた。",
+            "id": "Dia menghasilkan karya itu melalui proses yang panjang."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 切る — melakukan sampai habis/tuntas",
+        "formula": "[Batang bentuk-ます] + 切る。<br>食べます → 食べ切る。<br>走ります → 走り切る。",
+        "meaning": "menghabiskan seluruhnya; menuntaskan suatu tindakan",
+        "explanation": "Pola ini menekankan bahwa tindakan dilakukan sampai selesai atau seluruh jumlahnya habis. Pola ini sering dipakai untuk makanan, pekerjaan, jarak, atau hal yang mempunyai batas akhir.",
+        "nuance": "Menekankan penyelesaian penuh atau tidak tersisa.",
+        "memo": "Bentuk lampau: ～切った. Bentuk negatif: ～切らない.",
+        "register": "Netral; sering muncul dalam percakapan.",
+        "compare": [
+          {
+            "with": "～抜く",
+            "diff": "切る menekankan tindakan selesai atau habis. 抜く menekankan ketekunan bertahan sampai akhir meskipun sulit."
+          }
+        ],
+        "mistakes": [
+          "Bedakan 食べ切る (menghabiskan semuanya) dengan 食べ終わる (selesai makan); fokus maknanya tidak selalu sama."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>量<rt>りょう</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>を、<ruby>一人<rt>ひとり</rt></ruby>で<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>食<rt>た</rt></ruby>べ<ruby>切<rt>き</rt></ruby>りました。",
+            "id": "Saya menghabiskan semua makanan sebanyak ini sendirian."
+          },
+          {
+            "kanji": "<ruby>最後<rt>さいご</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>り<ruby>切<rt>き</rt></ruby>ることができた。",
+            "id": "Saya berhasil berlari sampai garis akhir."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 切れない — tidak sanggup menyelesaikan semuanya",
+        "formula": "[Batang bentuk-ます] + 切れない。<br>食べます → 食べ切れない。<br>使います → 使い切れない。",
+        "meaning": "tidak mampu menghabiskan atau menyelesaikan semuanya",
+        "explanation": "Ini adalah bentuk negatif dari kata kerja gabungan ～切る. Gunakan ketika jumlah, durasi, atau tingkat kesulitan membuat suatu hal tidak mungkin diselesaikan seluruhnya.",
+        "nuance": "Sering menunjukkan bahwa jumlah atau bebannya terlalu besar bagi kemampuan atau waktu yang tersedia.",
+        "memo": "食べ切れない berarti tidak sanggup menghabiskan semuanya; bukan sekadar tidak ingin makan.",
+        "register": "Netral; umum dalam percakapan.",
+        "compare": [
+          {
+            "with": "～切る",
+            "diff": "切る menyatakan berhasil menuntaskan semuanya. 切れない menyatakan tidak mampu menuntaskannya."
+          }
+        ],
+        "mistakes": [
+          "Jangan tertukar dengan 切らない, yang hanya menyatakan tidak melakukan tindakan sampai tuntas atau tidak menghabiskan."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>量<rt>りょう</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>では<ruby>食<rt>た</rt></ruby>べ<ruby>切<rt>き</rt></ruby>れません。",
+            "id": "Jumlah sebanyak ini tidak sanggup saya habiskan sendirian."
+          },
+          {
+            "kanji": "<ruby>仕事<rt>しごと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>すぎて、<ruby>今日<rt>きょう</rt></ruby><ruby>中<rt>じゅう</rt></ruby>にはやり<ruby>切<rt>き</rt></ruby>れない。",
+            "id": "Pekerjaannya terlalu banyak sehingga tidak bisa diselesaikan semuanya hari ini."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 込む — masuk ke dalam atau melakukan secara mendalam",
+        "formula": "[Batang bentuk-ます] + 込む。<br>乗ります → 乗り込む。<br>考えます → 考え込む。",
+        "meaning": "masuk ke dalam; melakukan sesuatu secara mendalam atau intens",
+        "explanation": "込む dapat memberi makna gerakan menuju bagian dalam, seperti masuk ke kendaraan, atau memperdalam tindakan/keadaan, seperti berpikir dengan serius. Arti tepatnya bergantung pada kata kerja gabungannya.",
+        "nuance": "Maknanya tidak selalu 'masuk secara fisik'; pada 考え込む, misalnya, maknanya adalah tenggelam dalam pikiran.",
+        "memo": "Pelajari kata gabungan yang umum sebagai satu kosakata: 飛び込む, 乗り込む, 考え込む.",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "～続ける",
+            "diff": "続ける menekankan tindakan berlangsung terus. 込む dapat menandai gerakan ke dalam atau tindakan yang dilakukan dengan mendalam."
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan semua kata kerja + 込む secara harfiah sebagai 'masuk'; periksa makna gabungannya."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>長<rt>なが</rt></ruby>い<ruby>時間<rt>じかん</rt></ruby>、<ruby>何<rt>なに</rt></ruby>かを<ruby>考<rt>かんが</rt></ruby>え<ruby>込<rt>こ</rt></ruby>んでいました。",
+            "id": "Dia sedang memikirkan sesuatu secara mendalam dalam waktu yang lama."
+          },
+          {
+            "kanji": "<ruby>乗客<rt>じょうきゃく</rt></ruby>が<ruby>次々<rt>つぎつぎ</rt></ruby>とバスに<ruby>乗<rt>の</rt></ruby>り<ruby>込<rt>こ</rt></ruby>んだ。",
+            "id": "Para penumpang naik ke bus satu demi satu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 直す — melakukan kembali untuk memperbaiki",
+        "formula": "[Batang bentuk-ます] + 直す。<br>書きます → 書き直す。<br>考えます → 考え直す。",
+        "meaning": "mengulang atau melakukan kembali dengan tujuan memperbaiki",
+        "explanation": "Gunakan pola ini ketika suatu tindakan perlu dilakukan sekali lagi karena ada kesalahan, hasilnya kurang baik, atau ingin memperbaikinya. Tindakan kedua biasanya dilakukan dengan sengaja untuk menghasilkan versi yang lebih tepat.",
+        "nuance": "Bukan sekadar mengulangi; sering ada tujuan untuk memperbaiki hasil sebelumnya.",
+        "memo": "Contoh: 書き直す (menulis ulang), 考え直す (mempertimbangkan kembali), やり直す (mengerjakan ulang).",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "もう一度 + Kata Kerja",
+            "diff": "もう一度 menyatakan pengulangan satu kali lagi. 直す menambahkan nuansa memperbaiki atau mengoreksi."
+          }
+        ],
+        "mistakes": [
+          "Pastikan konteksnya memang mengulang untuk memperbaiki, bukan hanya melakukan hal yang sama sekali lagi."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>間違<rt>まちが</rt></ruby>いがあったので、<ruby>作文<rt>さくぶん</rt></ruby>を<ruby>書<rt>か</rt></ruby>き<ruby>直<rt>なお</rt></ruby>しました。",
+            "id": "Karena ada kesalahan, saya menulis ulang karangan itu."
+          },
+          {
+            "kanji": "<ruby>計画<rt>けいかく</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby><ruby>考<rt>かんが</rt></ruby>え<ruby>直<rt>なお</rt></ruby>したほうがいい。",
+            "id": "Sebaiknya kita mempertimbangkan kembali rencana itu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 抜く — bertahan sampai akhir",
+        "formula": "[Batang bentuk-ます] + 抜く。<br>考えます → 考え抜く。<br>やります → やり抜く。",
+        "meaning": "terus berusaha sampai tuntas; menyelesaikan dengan ketekunan",
+        "explanation": "Pola ini menekankan ketekunan untuk terus melakukan sesuatu sampai akhir, meskipun prosesnya sulit atau melelahkan. Sering digunakan untuk usaha, perjuangan, berpikir, atau pekerjaan jangka panjang.",
+        "nuance": "Fokusnya pada keteguhan dan usaha sepanjang proses, bukan hanya hasil akhirnya.",
+        "memo": "Bentuk lampau ～抜いた sering dipakai untuk menceritakan usaha yang berhasil diselesaikan.",
+        "register": "Netral sampai tulisan.",
+        "compare": [
+          {
+            "with": "～切る",
+            "diff": "切る menyoroti tindakan yang selesai atau habis. 抜く menyoroti usaha untuk bertahan sampai akhir."
+          }
+        ],
+        "mistakes": [
+          "Jangan menyamakan ～抜く dengan ～出す; keduanya membentuk kata kerja gabungan dengan makna berbeda."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>何度<rt>なんど</rt></ruby><ruby>失敗<rt>しっぱい</rt></ruby>しても、<ruby>最後<rt>さいご</rt></ruby>までやり<ruby>抜<rt>ぬ</rt></ruby>きました。",
+            "id": "Meskipun berkali-kali gagal, saya terus berusaha sampai akhir."
+          },
+          {
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>はよく<ruby>考<rt>かんが</rt></ruby>え<ruby>抜<rt>ぬ</rt></ruby>いて、<ruby>答<rt>こた</rt></ruby>えを<ruby>出<rt>だ</rt></ruby>した。",
+            "id": "Dia berpikir dengan sungguh-sungguh sebelum menemukan jawabannya."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 通す — melakukan sampai selesai atau mempertahankan sikap",
+        "formula": "[Batang bentuk-ます] + 通す。<br>読みます → 読み通す。<br>押します → 押し通す。",
+        "meaning": "melakukan sesuatu dari awal sampai akhir; tetap mempertahankan suatu tindakan atau pendirian",
+        "explanation": "Pola ini menyatakan bahwa tindakan diteruskan sampai akhir tanpa berhenti di tengah jalan. Pada kata tertentu, pola ini juga bermakna mempertahankan pendirian atau keputusan meskipun ada tekanan.",
+        "nuance": "Makna gabungannya bergantung pada kata kerja dasar: 読み通す berarti membaca sampai selesai, sedangkan 押し通す berarti tetap mempertahankan pendirian.",
+        "memo": "Contoh yang mudah dikenali: 読み通す, やり通す, 押し通す.",
+        "register": "Netral sampai tulisan.",
+        "compare": [
+          {
+            "with": "～抜く",
+            "diff": "Keduanya dapat menekankan ketekunan. 通す lebih menyoroti tindakan yang diteruskan tanpa terputus; 抜く lebih menonjolkan usaha dan ketahanan."
+          }
+        ],
+        "mistakes": [
+          "Jangan otomatis menerjemahkan 通す sebagai 'melewatkan'; pada kata kerja gabungan ini maknanya adalah meneruskan sampai akhir."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>小説<rt>しょうせつ</rt></ruby>は<ruby>長<rt>なが</rt></ruby>いですが、<ruby>一日<rt>いちにち</rt></ruby>で<ruby>読<rt>よ</rt></ruby>み<ruby>通<rt>とお</rt></ruby>しました。",
+            "id": "Novel ini panjang, tetapi saya membacanya sampai selesai dalam satu hari."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>最後<rt>さいご</rt></ruby>まで<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>押<rt>お</rt></ruby>し<ruby>通<rt>とお</rt></ruby>した。",
+            "id": "Dia tetap mempertahankan pendapatnya sampai akhir."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + ようがない — tidak ada cara untuk ...",
+        "formula": "[Batang bentuk-ます] + ようがない。<br>調べます → 調べようがない。<br>知ります → 知りようがない。",
+        "meaning": "tidak ada cara atau kemungkinan untuk melakukan sesuatu",
+        "explanation": "Pola ini digunakan ketika suatu tindakan tidak mungkin dilakukan karena tidak tersedia cara, informasi, atau sarana yang diperlukan. Bentuk ini lebih menekankan ketiadaan jalan untuk melakukan sesuatu daripada sekadar tidak mampu.",
+        "nuance": "Sering digunakan bersama verba seperti 確かめる, 調べる, 知る, dan 説明する.",
+        "memo": "よう di sini berarti cara atau metode; jadi ようがない = tidak ada cara.",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "～できない",
+            "diff": "できない menyatakan tidak bisa. ようがない menekankan bahwa tidak tersedia cara untuk melakukannya."
+          }
+        ],
+        "mistakes": [
+          "Gunakan batang bentuk-ます, bukan bentuk kamus penuh: 調べようがない, bukan 調べるようがない."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なすぎて、<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べようがありません。",
+            "id": "Informasinya terlalu sedikit sehingga tidak ada cara untuk menyelidiki penyebabnya."
+          },
+          {
+            "kanji": "<ruby>何<rt>なに</rt></ruby>も<ruby>聞<rt>き</rt></ruby>いていないので、<ruby>確<rt>たし</rt></ruby>かめようがない。",
+            "id": "Karena belum mendengar apa pun, tidak ada cara untuk memastikannya."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ない (ない diganti ず) + ずにはいられない — tidak bisa menahan diri untuk ...",
+        "formula": "[Kata Kerja bentuk-ない, ない diganti ず] + にはいられない。<br>笑わない → 笑わずにはいられない。<br>する → せずにはいられない。",
+        "meaning": "tidak bisa menahan diri untuk melakukan sesuatu; mau tidak mau ...",
+        "explanation": "Pola ini menyatakan dorongan perasaan atau reaksi yang begitu kuat sehingga pembicara tidak mampu menahan diri untuk melakukan tindakan tersebut. Biasanya berkaitan dengan emosi, reaksi spontan, atau sesuatu yang sulit diabaikan.",
+        "nuance": "Bukan kewajiban dari luar; dorongannya terasa berasal dari perasaan atau reaksi diri sendiri.",
+        "memo": "Pengecualian penting: する menjadi せずにはいられない, bukan しずにはいられない.",
+        "register": "Netral sampai tulisan.",
+        "compare": [
+          {
+            "with": "～ないではいられない",
+            "diff": "Keduanya hampir sama makna. ～ずにはいられない cenderung lebih formal atau bernuansa tulisan."
+          }
+        ],
+        "mistakes": [
+          "Jangan lupa perubahan khusus する → せず. Untuk verba lain, ubah ない menjadi ず."
+        ],
+        "examples": [
+          {
+            "kanji": "その<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>笑<rt>わら</rt></ruby>わずにはいられませんでした。",
+            "id": "Setelah mendengar cerita itu, saya tidak bisa menahan diri untuk tertawa."
+          },
+          {
+            "kanji": "<ruby>困<rt>こま</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>助<rt>たす</rt></ruby>けずにはいられない。",
+            "id": "Ketika melihat orang yang kesulitan, saya tidak bisa menahan diri untuk membantu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な bentuk-で + しょうがない／しかたがない",
+        "formula": "Kata Kerja bentuk-て + しょうがない／しかたがない。<br>Kata Sifat-い: 眠い → 眠くてしょうがない。<br>Kata Sifat-な: 心配だ → 心配でしょうがない。",
+        "meaning": "sangat ...; tidak tahan merasakan ...; terasa begitu ...",
+        "explanation": "Pola ini menyatakan bahwa suatu perasaan, keadaan, atau sensasi terasa sangat kuat hingga sulit diabaikan. Sering dipakai dengan rasa kantuk, kekhawatiran, rasa ingin tahu, atau emosi lain.",
+        "nuance": "Menekankan kuatnya perasaan atau keadaan yang sedang dialami pembicara.",
+        "memo": "しょうがない adalah bentuk percakapan dari しかたがない. Keduanya dapat digunakan setelah bentuk yang sesuai.",
+        "register": "Netral; しょうがない lebih sering dalam percakapan, しかたがない sedikit lebih formal.",
+        "compare": [
+          {
+            "with": "～てもしょうがない",
+            "diff": "眠くてしょうがない berarti sangat mengantuk. てもしょうがない berarti tidak ada gunanya melakukan sesuatu."
+          }
+        ],
+        "mistakes": [
+          "Bedakan ～てしょうがない (perasaan sangat kuat) dari ～てもしょうがない (tidak ada gunanya melakukan sesuatu)."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>はよく<ruby>眠<rt>ねむ</rt></ruby>れなかったので、<ruby>眠<rt>ねむ</rt></ruby>くてしょうがない。",
+            "id": "Karena kemarin tidak bisa tidur nyenyak, saya sangat mengantuk."
+          },
+          {
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>が<ruby>気<rt>き</rt></ruby>になってしかたがありません。",
+            "id": "Saya sangat penasaran dengan hasil ujian."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + はじめて — baru setelah ... untuk pertama kalinya",
+        "formula": "[Kata Kerja bentuk-て] + はじめて。<br>日本に来ます → 日本に来てはじめて。",
+        "meaning": "baru setelah mengalami atau melakukan sesuatu, ...; untuk pertama kalinya setelah ...",
+        "explanation": "Pola ini menunjukkan bahwa suatu pemahaman, pengalaman, atau kejadian baru terjadi setelah tindakan atau pengalaman sebelumnya. Bagian setelah はじめて sering berisi hal yang baru disadari, dipahami, atau dialami.",
+        "nuance": "Menyoroti bahwa tindakan atau pengalaman pertama merupakan titik awal bagi pemahaman atau kejadian berikutnya.",
+        "memo": "Biasanya diikuti kalimat yang menyatakan hal baru yang disadari atau dialami.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～てから",
+            "diff": "てから hanya menyatakan urutan waktu. てはじめて menekankan bahwa hal berikutnya baru terjadi atau dipahami setelah pengalaman tersebut."
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan はじめて di sini hanya sebagai 'pertama kali' tanpa melihat hubungan sebab dan pengalaman sebelumnya."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てはじめて、この<ruby>習慣<rt>しゅうかん</rt></ruby>の<ruby>意味<rt>いみ</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かりました。",
+            "id": "Baru setelah datang ke Jepang, saya memahami arti kebiasaan ini."
+          },
+          {
+            "kanji": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>生活<rt>せいかつ</rt></ruby>してはじめて、<ruby>家族<rt>かぞく</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>さに<ruby>気<rt>き</rt></ruby>づいた。",
+            "id": "Baru setelah hidup sendiri, saya menyadari betapa pentingnya keluarga."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + たて — baru selesai dibuat atau dilakukan",
+        "formula": "[Batang bentuk-ます] + たて + Kata Benda。<br>焼きます → 焼きたてのパン。<br>炊きます → 炊きたてのご飯。",
+        "meaning": "baru selesai dibuat; masih baru dan segar",
+        "explanation": "たて digunakan pada sejumlah kata kerja untuk menekankan bahwa sesuatu baru saja selesai dibuat atau diproses. Pola ini sering dipakai untuk makanan yang baru dimasak atau dipanggang.",
+        "nuance": "Tidak semua kata kerja dapat digabungkan secara alami dengan たて; pelajari bentuk yang umum sebagai kosakata tetap.",
+        "memo": "Contoh umum: 焼きたて, 炊きたて, 出来たて.",
+        "register": "Netral; sering digunakan dalam percakapan dan iklan makanan.",
+        "compare": [
+          {
+            "with": "～たばかり",
+            "diff": "たばかり adalah pola tata bahasa yang lebih luas untuk kejadian yang terasa baru. たて terutama digunakan pada kata tertentu untuk menyatakan hasil yang baru dibuat."
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan たて secara bebas ke semua kata kerja; perhatikan kata gabungan yang memang lazim."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>の<ruby>焼<rt>や</rt></ruby>きたてのパンは、とてもいい<ruby>香<rt>かお</rt></ruby>りがします。",
+            "id": "Roti yang baru dipanggang di toko ini beraroma sangat harum."
+          },
+          {
+            "kanji": "<ruby>炊<rt>た</rt></ruby>きたてのご<ruby>飯<rt>はん</rt></ruby>はおいしいですね。",
+            "id": "Nasi yang baru matang memang enak, ya."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-た + ものだ — dahulu sering ...",
+        "formula": "[Kata Kerja bentuk-た] + ものだ。<br>遊びます → 遊んだものだ。",
+        "meaning": "dahulu sering melakukan sesuatu; mengenang kebiasaan masa lalu",
+        "explanation": "Pola ini digunakan untuk mengenang tindakan atau kebiasaan yang sering dilakukan pada masa lalu dan sekarang sudah tidak dilakukan lagi, atau tidak sesering dahulu. Biasanya bernuansa nostalgia.",
+        "nuance": "Menggambarkan kebiasaan atau pengalaman yang diingat dengan perasaan tertentu, bukan sekadar satu kejadian lampau.",
+        "memo": "Sering disertai keterangan waktu seperti 子どものころ (waktu kecil) atau 昔 (dahulu).",
+        "register": "Netral sampai tulisan; dapat bernuansa nostalgia.",
+        "compare": [
+          {
+            "with": "～たことがある",
+            "diff": "たことがある menyatakan pernah mengalami satu atau beberapa kali. たものだ mengenang kebiasaan yang sering terjadi pada masa lalu."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai pola ini untuk satu kejadian lampau yang tidak memiliki nuansa kebiasaan atau kenangan."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>のころ、よくこの<ruby>川<rt>かわ</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>いだものです。",
+            "id": "Waktu kecil, saya dahulu sering berenang di sungai ini."
+          },
+          {
+            "kanji": "<ruby>学生<rt>がくせい</rt></ruby>のころは、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>夜遅<rt>よるおそ</rt></ruby>くまで<ruby>話<rt>はな</rt></ruby>したものだ。",
+            "id": "Saat masih pelajar, saya dahulu sering berbincang dengan teman sampai larut malam."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Jangka waktu + ぶりに — untuk pertama kalinya setelah ...",
+        "formula": "[Jangka waktu] + ぶりに + Kata Kerja。<br>三年 + ぶりに + 会う。<br>久しぶりに = setelah sekian lama.",
+        "meaning": "melakukan sesuatu lagi setelah jeda waktu tertentu",
+        "explanation": "ぶりに digunakan setelah keterangan jangka waktu untuk menyatakan bahwa suatu tindakan terjadi lagi setelah rentang waktu tersebut. Bentuk ini menyoroti lamanya jeda sejak kejadian terakhir.",
+        "nuance": "Umumnya digunakan dengan rentang seperti 一週間, 三か月, atau 十年. 久しぶりに adalah ungkapan yang sangat umum.",
+        "memo": "三年ぶりに会った = bertemu lagi setelah tiga tahun.",
+        "register": "Netral; sering digunakan dalam percakapan.",
+        "compare": [
+          {
+            "with": "～以来",
+            "diff": "以来 menandai sesuatu yang berlanjut sejak waktu tertentu. ぶりに menandai tindakan yang terjadi lagi setelah jeda waktu."
+          }
+        ],
+        "mistakes": [
+          "Jangan mengartikan 三年ぶり sebagai 'selama tiga tahun'; artinya setelah jeda tiga tahun."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>三年<rt>さんねん</rt></ruby>ぶりに<ruby>先生<rt>せんせい</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いました。",
+            "id": "Saya bertemu guru lagi setelah tiga tahun."
+          },
+          {
+            "kanji": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>友達<rt>ともだち</rt></ruby>と<ruby>話<rt>はな</rt></ruby>しました。",
+            "id": "Saya berbincang dengan teman setelah sekian lama."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk biasa／Kata Benda + の + ふりをする — berpura-pura ...",
+        "formula": "[Kata Kerja bentuk biasa] + ふりをする。<br>[Kata Benda] + の + ふりをする。<br>知らない + ふりをする／先生 + の + ふりをする。",
+        "meaning": "berpura-pura; menunjukkan seolah-olah suatu keadaan benar",
+        "explanation": "Pola ini digunakan ketika seseorang sengaja menunjukkan sikap atau perilaku seolah-olah sesuatu benar, padahal kenyataannya tidak demikian. Dapat digunakan dengan verba, kata benda, atau ungkapan yang menggambarkan keadaan.",
+        "nuance": "Biasanya mengandung unsur kesengajaan untuk membuat orang lain percaya pada keadaan yang tidak sebenarnya.",
+        "memo": "Contoh umum: 寝たふりをする (berpura-pura tidur), 知らないふりをする (berpura-pura tidak tahu).",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "～ように見える",
+            "diff": "ように見える menyatakan kesan dari pengamat. ふりをする menyatakan bahwa subjek sengaja berpura-pura."
+          }
+        ],
+        "mistakes": [
+          "Untuk kata benda, gunakan の sebelum ふり: 先生のふりをする."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>本当<rt>ほんとう</rt></ruby>は<ruby>知<rt>し</rt></ruby>っているのに、<ruby>知<rt>し</rt></ruby>らないふりをしました。",
+            "id": "Padahal sebenarnya tahu, dia berpura-pura tidak tahu."
+          },
+          {
+            "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>寝<rt>ね</rt></ruby>たふりをしていました。",
+            "id": "Adik laki-laki saya berpura-pura tidur."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "kanji": "相手",
+        "kana": "あいて",
+        "romaji": "aite",
+        "meaning": "lawan bicara; pasangan; pihak yang terlibat"
+      },
+      {
+        "kanji": "明かり",
+        "kana": "あかり",
+        "romaji": "akari",
+        "meaning": "cahaya; penerangan"
+      },
+      {
+        "kanji": "汗",
+        "kana": "あせ",
+        "romaji": "ase",
+        "meaning": "keringat"
+      },
+      {
+        "kanji": "合図",
+        "kana": "あいず",
+        "romaji": "aizu",
+        "meaning": "isyarat; tanda"
+      },
+      {
+        "kanji": "意志",
+        "kana": "いし",
+        "romaji": "ishi",
+        "meaning": "kehendak; tekad"
+      },
+      {
+        "kanji": "意思",
+        "kana": "いし",
+        "romaji": "ishi",
+        "meaning": "niat; maksud"
+      },
+      {
+        "kanji": "息",
+        "kana": "いき",
+        "romaji": "iki",
+        "meaning": "napas"
+      },
+      {
+        "kanji": "勢い",
+        "kana": "いきおい",
+        "romaji": "ikioi",
+        "meaning": "daya; momentum; semangat"
+      },
+      {
+        "kanji": "行き先",
+        "kana": "いきさき",
+        "romaji": "ikisaki",
+        "meaning": "tujuan; tempat yang dituju"
+      },
+      {
+        "kanji": "生き物",
+        "kana": "いきもの",
+        "romaji": "ikimono",
+        "meaning": "makhluk hidup"
+      },
+      {
+        "kanji": "医師",
+        "kana": "いし",
+        "romaji": "ishi",
+        "meaning": "dokter; tenaga medis"
+      },
+      {
+        "kanji": "怒り",
+        "kana": "いかり",
+        "romaji": "ikari",
+        "meaning": "kemarahan"
+      },
+      {
+        "kanji": "遠慮",
+        "kana": "えんりょ",
+        "romaji": "enryo",
+        "meaning": "sungkan; menahan diri"
+      },
+      {
+        "kanji": "応募",
+        "kana": "おうぼ",
+        "romaji": "oubo",
+        "meaning": "pendaftaran; lamaran"
+      },
+      {
+        "kanji": "お互い",
+        "kana": "おたがい",
+        "romaji": "otagai",
+        "meaning": "satu sama lain"
+      },
+      {
+        "kanji": "思い出",
+        "kana": "おもいで",
+        "romaji": "omoide",
+        "meaning": "kenangan"
+      },
+      {
+        "kanji": "親戚",
+        "kana": "しんせき",
+        "romaji": "shinseki",
+        "meaning": "kerabat; saudara"
+      },
+      {
+        "kanji": "影",
+        "kana": "かげ",
+        "romaji": "kage",
+        "meaning": "bayangan"
+      },
+      {
+        "kanji": "片付け",
+        "kana": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "beres-beres; merapikan"
+      },
+      {
+        "kanji": "感謝",
+        "kana": "かんしゃ",
+        "romaji": "kansha",
+        "meaning": "rasa terima kasih; apresiasi"
+      },
+      {
+        "kanji": "記憶",
+        "kana": "きおく",
+        "romaji": "kioku",
+        "meaning": "ingatan; memori"
+      },
+      {
+        "kanji": "規則",
+        "kana": "きそく",
+        "romaji": "kisoku",
+        "meaning": "peraturan"
+      },
+      {
+        "kanji": "気分",
+        "kana": "きぶん",
+        "romaji": "kibun",
+        "meaning": "suasana hati; perasaan"
+      },
+      {
+        "kanji": "休憩",
+        "kana": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "istirahat; jeda"
+      },
+      {
+        "kanji": "興味",
+        "kana": "きょうみ",
+        "romaji": "kyoumi",
+        "meaning": "minat; ketertarikan"
+      },
+      {
+        "kanji": "羨ましい",
+        "kana": "うらやましい",
+        "romaji": "urayamashii",
+        "meaning": "iri; menginginkan hal yang dimiliki orang lain"
+      },
+      {
+        "kanji": "幼い",
+        "kana": "おさない",
+        "romaji": "osanai",
+        "meaning": "masih kecil; kekanak-kanakan"
+      },
+      {
+        "kanji": "恐ろしい",
+        "kana": "おそろしい",
+        "romaji": "osoroshii",
+        "meaning": "mengerikan; menakutkan"
+      },
+      {
+        "kanji": "賢い",
+        "kana": "かしこい",
+        "romaji": "kashikoi",
+        "meaning": "cerdas; bijaksana"
+      },
+      {
+        "kanji": "堅い",
+        "kana": "かたい",
+        "romaji": "katai",
+        "meaning": "teguh; kokoh (misalnya janji atau sikap)"
+      },
+      {
+        "kanji": "硬い",
+        "kana": "かたい",
+        "romaji": "katai",
+        "meaning": "keras (misalnya benda atau permukaan)"
+      },
+      {
+        "kanji": "悔しい",
+        "kana": "くやしい",
+        "romaji": "kuyashii",
+        "meaning": "kesal atau kecewa karena kalah/gagal"
+      },
+      {
+        "kanji": "苦しい",
+        "kana": "くるしい",
+        "romaji": "kurushii",
+        "meaning": "sulit; menyakitkan; sesak"
+      },
+      {
+        "kanji": "詳しい",
+        "kana": "くわしい",
+        "romaji": "kuwashii",
+        "meaning": "paham mendalam; terperinci"
+      },
+      {
+        "kanji": "親しい",
+        "kana": "したしい",
+        "romaji": "shitashii",
+        "meaning": "akrab; dekat"
+      },
+      {
+        "kanji": "鈍い",
+        "kana": "にぶい",
+        "romaji": "nibui",
+        "meaning": "tumpul; lambat menangkap"
+      },
+      {
+        "kanji": "激しい",
+        "kana": "はげしい",
+        "romaji": "hageshii",
+        "meaning": "hebat; intens; keras"
+      },
+      {
+        "kanji": "珍しい",
+        "kana": "めずらしい",
+        "romaji": "mezurashii",
+        "meaning": "langka; tidak biasa"
+      },
+      {
+        "kanji": "明らか",
+        "kana": "あきらか",
+        "romaji": "akiraka",
+        "meaning": "jelas; nyata"
+      },
+      {
+        "kanji": "新た",
+        "kana": "あらた",
+        "romaji": "arata",
+        "meaning": "baru; segar (gaya formal)"
+      },
+      {
+        "kanji": "意外",
+        "kana": "いがい",
+        "romaji": "igai",
+        "meaning": "tidak terduga"
+      },
+      {
+        "kanji": "偉大",
+        "kana": "いだい",
+        "romaji": "idai",
+        "meaning": "agung; luar biasa"
+      },
+      {
+        "kanji": "一般的",
+        "kana": "いっぱんてき",
+        "romaji": "ippanteki",
+        "meaning": "umum; lazim"
+      },
+      {
+        "kanji": "穏やか",
+        "kana": "おだやか",
+        "romaji": "odayaka",
+        "meaning": "tenang; damai"
+      },
+      {
+        "kanji": "快適",
+        "kana": "かいてき",
+        "romaji": "kaiteki",
+        "meaning": "nyaman"
+      },
+      {
+        "kanji": "確実",
+        "kana": "かくじつ",
+        "romaji": "kakujitsu",
+        "meaning": "pasti; terjamin"
+      },
+      {
+        "kanji": "貴重",
+        "kana": "きちょう",
+        "romaji": "kichou",
+        "meaning": "berharga; bernilai"
+      },
+      {
+        "kanji": "公平",
+        "kana": "こうへい",
+        "romaji": "kouhei",
+        "meaning": "adil; tidak memihak"
+      },
+      {
+        "kanji": "真剣",
+        "kana": "しんけん",
+        "romaji": "shinken",
+        "meaning": "serius; sungguh-sungguh"
+      },
+      {
+        "kanji": "不思議",
+        "kana": "ふしぎ",
+        "romaji": "fushigi",
+        "meaning": "aneh; misterius"
+      },
+      {
+        "kanji": "相変わらず",
+        "kana": "あいかわらず",
+        "romaji": "aikawarazu",
+        "meaning": "seperti biasa; tetap saja"
+      },
+      {
+        "kanji": "あいにく",
+        "kana": "あいにく",
+        "romaji": "ainiku",
+        "meaning": "sayangnya; kebetulan tidak menguntungkan"
+      },
+      {
+        "kanji": "案外",
+        "kana": "あんがい",
+        "romaji": "angai",
+        "meaning": "ternyata; di luar dugaan"
+      },
+      {
+        "kanji": "あんなに",
+        "kana": "あんなに",
+        "romaji": "annani",
+        "meaning": "sebanyak itu; sampai sejauh itu"
+      },
+      {
+        "kanji": "一度に",
+        "kana": "いちどに",
+        "romaji": "ichidoni",
+        "meaning": "sekaligus; pada saat yang sama"
+      },
+      {
+        "kanji": "一層",
+        "kana": "いっそう",
+        "romaji": "issou",
+        "meaning": "semakin; lebih lagi"
+      },
+      {
+        "kanji": "いつの間にか",
+        "kana": "いつのまにか",
+        "romaji": "itsunomanika",
+        "meaning": "tanpa terasa; sebelum disadari"
+      },
+      {
+        "kanji": "うっかり",
+        "kana": "うっかり",
+        "romaji": "ukkari",
+        "meaning": "tanpa sengaja karena lalai"
+      },
+      {
+        "kanji": "大いに",
+        "kana": "おおいに",
+        "romaji": "ooini",
+        "meaning": "sangat; dalam kadar besar"
+      },
+      {
+        "kanji": "恐らく",
+        "kana": "おそらく",
+        "romaji": "osoraku",
+        "meaning": "barangkali; kemungkinan besar"
+      },
+      {
+        "kanji": "すっかり",
+        "kana": "すっかり",
+        "romaji": "sukkari",
+        "meaning": "sepenuhnya; seluruhnya"
+      },
+      {
+        "kanji": "たまたま",
+        "kana": "たまたま",
+        "romaji": "tamatama",
+        "meaning": "kebetulan"
+      },
+      {
+        "kanji": "つまり",
+        "kana": "つまり",
+        "romaji": "tsumari",
+        "meaning": "dengan kata lain; jadi"
+      },
+      {
+        "kanji": "どうやら",
+        "kana": "どうやら",
+        "romaji": "douyara",
+        "meaning": "tampaknya; rupanya"
+      },
+      {
+        "kanji": "とにかく",
+        "kana": "とにかく",
+        "romaji": "tonikaku",
+        "meaning": "bagaimanapun; pokoknya"
+      },
+      {
+        "kanji": "やっと",
+        "kana": "やっと",
+        "romaji": "yatto",
+        "meaning": "akhirnya; dengan susah payah"
+      },
+      {
+        "kanji": "ようやく",
+        "kana": "ようやく",
+        "romaji": "youyaku",
+        "meaning": "akhirnya; pada akhirnya"
+      },
+      {
+        "kanji": "わざと",
+        "kana": "わざと",
+        "romaji": "wazato",
+        "meaning": "dengan sengaja"
+      },
+      {
+        "kanji": "わざわざ",
+        "kana": "わざわざ",
+        "romaji": "wazawaza",
+        "meaning": "sengaja menyempatkan diri; sampai repot-repot"
+      },
+      {
+        "kanji": "一応",
+        "kana": "いちおう",
+        "romaji": "ichiou",
+        "meaning": "untuk sementara; sebagai langkah awal"
+      }
+    ],
+    "vocabAttribution": "Kosakata bab ini dipilih untuk memperluas kata benda, kata sifat, dan kata keterangan N3. Kategori kata diperiksa dengan referensi daftar kosakata N3 Yatta JLPT (https://www.yattajlpt.com/vocabulary/n3); terjemahan Bahasa Indonesia disusun untuk materi Fude."
   }
 ]
