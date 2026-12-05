@@ -4287,7 +4287,7 @@
         "id": "b70-v7",
         "type": "vocab",
         "question": "Pilih kata untuk jalur khusus pejalan kaki di tepi jalan.",
-        "sentence": "自転車は（ ___ ）ではなく、決められた場所を走ってください。",
+        "sentence": "（ ___ ）を歩くときは、自転車に気をつけてください。",
         "answer": "歩道",
         "options": [
           "歩道",
