@@ -19422,7 +19422,7 @@
         "meaning": "petir; guntur"
       },
       {
-        "kanji": "河",
+        "kanji": "川",
         "kana": "かわ",
         "romaji": "kawa",
         "meaning": "sungai"
@@ -19788,7 +19788,7 @@
         "meaning": "demonstrasi; aksi unjuk rasa"
       },
       {
-        "kanji": "年寄",
+        "kanji": "年寄り",
         "kana": "としより",
         "romaji": "toshiyori",
         "meaning": "orang lanjut usia"
@@ -20022,7 +20022,7 @@
         "explanation": "Kata-kata ini membantu menjelaskan cuaca, lingkungan alam, dan bentuk permukaan bumi.",
         "focusWords": [
           "雷",
-          "河",
+          "川",
           "自然",
           "太陽",
           "地平線",
@@ -20035,7 +20035,7 @@
             "meaning": "guntur menggelegar"
           },
           {
-            "phrase": "河が流れる",
+            "phrase": "川が流れる",
             "meaning": "sungai mengalir"
           },
           {
@@ -20049,7 +20049,7 @@
             "translation": "Guntur yang keras terdengar tengah malam dan membangunkan saya."
           },
           {
-            "kanji": "この町には美しい河が流れていて、夏になると多くの人が訪れる。",
+            "kanji": "この町には美しい川が流れていて、夏になると多くの人が訪れる。",
             "translation": "Sungai yang indah mengalir di kota ini dan banyak orang berkunjung saat musim panas."
           },
           {
@@ -20064,7 +20064,7 @@
         "usageNotes": [
           {
             "title": "河 dan 川",
-            "text": "河 berarti sungai dan sering muncul dalam tulisan atau nama sungai. 川 lebih umum dalam percakapan."
+            "text": "川 adalah penulisan yang paling umum untuk kata “sungai” (かわ). 河 juga dapat dibaca かわ, tetapi cenderung bernuansa sastra atau digunakan untuk menyebut sungai besar. Dalam kata majemuk, 河 juga muncul dengan bacaan on’yomi, misalnya 河川（かせん）."
           },
           {
             "title": "地平線",
