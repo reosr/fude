@@ -48,24 +48,24 @@ function makeExercise(
   prompt: string,
   answerHtml: string,
   sentenceType?: SentenceType,
+  allowExactJapaneseOnly = false,
 ): SentenceExercise | null {
   const reading = extractKanaFromRubyHtml(answerHtml, true);
-  if (!reading?.kana) return null;
 
   const answer = stripRubyAndHtml(answerHtml);
   const cleanPrompt = stripRubyAndHtml(prompt);
-  if (answer.length < 2 || cleanPrompt.length < 2) return null;
+  if ((!reading?.kana && !allowExactJapaneseOnly) || answer.length < 2 || cleanPrompt.length < 2) return null;
 
   return {
     id,
     grammarIndex,
     prompt: cleanPrompt,
     answer,
-    answerKana: reading.kana,
+    answerKana: reading?.kana ?? "",
     answerHtml,
-    sentenceType: sentenceType ?? inferSentenceType(reading.kana),
+    sentenceType: sentenceType ?? inferSentenceType(reading?.kana ?? answer),
     acceptedAnswers: [answer],
-    acceptedKanaAnswers: [reading.kana],
+    acceptedKanaAnswers: reading?.kana ? [reading.kana] : [],
   };
 }
 
@@ -104,6 +104,7 @@ export function buildChapterExampleExercisePool(
         `Ubah 「${source}」 menjadi bentuk て.`,
         steps[steps.length - 1],
         "transformation",
+        level === "N3",
       );
       return answer ? [answer] : [];
     }
@@ -121,6 +122,8 @@ export function buildChapterExampleExercisePool(
           `chapter-${level.toLowerCase()}-${bab}-g${grammarIndex + 1}-e${exampleIndex + 1}-t${segmentIndex + 1}`,
           indonesianSegments[segmentIndex],
           segment,
+          undefined,
+          level === "N3",
         );
         return exercise ? [exercise] : [];
       });
@@ -131,6 +134,8 @@ export function buildChapterExampleExercisePool(
       `chapter-${level.toLowerCase()}-${bab}-g${grammarIndex + 1}-e${exampleIndex + 1}`,
       prompt,
       html,
+      undefined,
+      level === "N3",
     );
     return exercise ? [exercise] : [];
   });
