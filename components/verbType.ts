@@ -169,6 +169,14 @@ function buildVerbSurfaceForms(verb: VerbEntry): VerbSurfaceForm[] {
     );
   }
 
+  // Ungkapan Minna yang mempertahankan bentuk kata kerja dalam konteks sopan.
+  if (verb.kanji === "存じる" && verb.kana === "ぞんじる") {
+    add("存じております", "ぞんじております");
+  }
+  if (verb.kanji === "連絡する" && verb.kana === "れんらくする") {
+    add("また連絡します", "またれんらくします");
+  }
+
   // Beberapa daftar kosakata menulis verba sebagai bentuk masu; cocokkan seluruh
   // pasangan ejaan dan bacaan, bukan hanya potongan kana yang bisa homofon.
   return [...forms.values()];
