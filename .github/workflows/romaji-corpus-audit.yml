@@ -7,6 +7,8 @@ on:
       - "data/bab-chunk-*.json"
       - "data/n3-bunpou.json"
       - "data/kosakata.json"
+      - "data/kamus-kerja.json"
+      - "scripts/test-kamus-romaji.mjs"
       - "data/japanese-reading-index.json"
       - "lib/japanese-romaji.ts"
       - "scripts/test-japanese-romaji.mjs"
@@ -20,6 +22,8 @@ on:
       - "data/bab-chunk-*.json"
       - "data/n3-bunpou.json"
       - "data/kosakata.json"
+      - "data/kamus-kerja.json"
+      - "scripts/test-kamus-romaji.mjs"
       - "data/japanese-reading-index.json"
       - "lib/japanese-romaji.ts"
       - "scripts/test-japanese-romaji.mjs"
@@ -56,6 +60,8 @@ jobs:
         run: python -m pip install --disable-pip-version-check cutlet unidic-lite
       - name: Run romaji regression tests
         run: node scripts/test-japanese-romaji.mjs
+      - name: Audit every conjugation dictionary headword against Wanakana
+        run: node scripts/test-kamus-romaji.mjs
       - name: Export every grammar example and curated vocabulary entry
         run: node scripts/export-romaji-corpus.mjs romaji-corpus-source.json
       - name: Compare Fude output against Cutlet
