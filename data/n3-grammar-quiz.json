@@ -2490,5 +2490,220 @@
         "explanation": "突然（とつぜん）berarti tiba-tiba atau mendadak."
       }
     ]
+  },
+  {
+    "bab": 65,
+    "questions": [
+      {
+        "id": "b65-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mengantarkan atau mengirimkan.",
+        "sentence": "店の人が荷物を家まで（ ___ ）してくれました。",
+        "answer": "配達",
+        "options": [
+          "配達",
+          "販売",
+          "発見",
+          "訪問"
+        ],
+        "explanation": "配達（はいたつ）berarti pengantaran atau pengiriman barang."
+      },
+      {
+        "id": "b65-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mengukur.",
+        "sentence": "この箱の長さを（ ___ ）ください。",
+        "answer": "計って",
+        "options": [
+          "計って",
+          "伸ばして",
+          "望んで",
+          "省いて"
+        ],
+        "explanation": "計る（はかる）berarti mengukur atau menakar."
+      },
+      {
+        "id": "b65-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tepuk tangan.",
+        "sentence": "発表が終わると、会場から大きな（ ___ ）が起こりました。",
+        "answer": "拍手",
+        "options": [
+          "拍手",
+          "否定",
+          "反抗",
+          "始まり"
+        ],
+        "explanation": "拍手（はくしゅ）berarti tepuk tangan."
+      },
+      {
+        "id": "b65-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti museum.",
+        "sentence": "週末に歴史の（ ___ ）へ行きました。",
+        "answer": "博物館",
+        "options": [
+          "博物館",
+          "劇場",
+          "停留所",
+          "書斎"
+        ],
+        "explanation": "博物館（はくぶつかん）berarti museum."
+      },
+      {
+        "id": "b65-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penemuan.",
+        "sentence": "科学者たちは新しい星を（ ___ ）しました。",
+        "answer": "発見",
+        "options": [
+          "発見",
+          "販売",
+          "否定",
+          "分析"
+        ],
+        "explanation": "発見（はっけん）berarti penemuan atau tindakan menemukan."
+      },
+      {
+        "id": "b65-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti berdiskusi bersama.",
+        "sentence": "問題について、クラスのみんなで（ ___ ）ました。",
+        "answer": "話し合い",
+        "options": [
+          "話し合い",
+          "配達",
+          "拍手",
+          "飛行"
+        ],
+        "explanation": "話し合う（はなしあう）berarti berdiskusi atau membicarakan sesuatu bersama."
+      },
+      {
+        "id": "b65-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti adegan atau situasi.",
+        "sentence": "この映画で一番好きな（ ___ ）は最後の場面です。",
+        "answer": "場面",
+        "options": [
+          "場面",
+          "表面",
+          "部分",
+          "始まり"
+        ],
+        "explanation": "場面（ばめん）berarti adegan atau situasi."
+      },
+      {
+        "id": "b65-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penyangkalan atau penolakan.",
+        "sentence": "彼はその意見を（ ___ ）しました。",
+        "answer": "否定",
+        "options": [
+          "否定",
+          "尊重",
+          "発見",
+          "拍手"
+        ],
+        "explanation": "否定（ひてい）berarti penyangkalan atau penolakan."
+      },
+      {
+        "id": "b65-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kerumunan orang.",
+        "sentence": "駅は帰宅する人で（ ___ ）になっていました。",
+        "answer": "人込み",
+        "options": [
+          "人込み",
+          "風景",
+          "場",
+          "端"
+        ],
+        "explanation": "人込み（ひとごみ）berarti kerumunan orang."
+      },
+      {
+        "id": "b65-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti rahasia.",
+        "sentence": "これはまだ誰にも話していない（ ___ ）です。",
+        "answer": "秘密",
+        "options": [
+          "秘密",
+          "表",
+          "文",
+          "部分"
+        ],
+        "explanation": "秘密（ひみつ）berarti rahasia."
+      },
+      {
+        "id": "b65-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kesetaraan.",
+        "sentence": "すべての人が平等に学べる社会を目指します。",
+        "answer": "平等",
+        "options": [
+          "平等",
+          "不利",
+          "不正",
+          "莫大"
+        ],
+        "explanation": "平等（びょうどう）berarti kesetaraan atau keadilan."
+      },
+      {
+        "id": "b65-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti suasana atau atmosfer.",
+        "sentence": "このカフェは落ち着いた（ ___ ）があります。",
+        "answer": "雰囲気",
+        "options": [
+          "雰囲気",
+          "風景",
+          "表面",
+          "場面"
+        ],
+        "explanation": "雰囲気（ふんいき）berarti suasana atau atmosfer."
+      },
+      {
+        "id": "b65-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti analisis.",
+        "sentence": "集めたデータを使って、結果を（ ___ ）します。",
+        "answer": "分析",
+        "options": [
+          "分析",
+          "発車",
+          "計算",
+          "飛行"
+        ],
+        "explanation": "分析（ぶんせき）berarti analisis atau menganalisis."
+      },
+      {
+        "id": "b65-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti rata-rata.",
+        "sentence": "クラスのテストの点数の（ ___ ）を計算しました。",
+        "answer": "平均",
+        "options": [
+          "平均",
+          "莫大",
+          "秒",
+          "幅"
+        ],
+        "explanation": "平均（へいきん）berarti rata-rata."
+      },
+      {
+        "id": "b65-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pemandangan.",
+        "sentence": "山の上から美しい（ ___ ）が見えます。",
+        "answer": "風景",
+        "options": [
+          "風景",
+          "表面",
+          "場",
+          "灯"
+        ],
+        "explanation": "風景（ふうけい）berarti pemandangan atau lanskap."
+      }
+    ]
   }
 ]
