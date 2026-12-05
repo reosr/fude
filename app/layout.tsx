@@ -47,7 +47,9 @@ export default function RootLayout({
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
       >
         <AudioSpeedProvider>
-          <MobileBackButton />
+          <Suspense fallback={null}>
+            <MobileBackButton />
+          </Suspense>
           <DisableRightClick />
           <FudeSyncManager />
 
