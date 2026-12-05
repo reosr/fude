@@ -103,29 +103,33 @@ function buildVerbSurfaceForms(verb: VerbEntry): VerbSurfaceForm[] {
       const addGodan = (kanjiSuffix: string, kanaSuffix: string) =>
         add(kanjiStem + kanjiSuffix, kanaStem + kanaSuffix);
 
-      addGodan(row.i + "ます", row.i + "ます");
-      addGodan(te.slice(kanaStem.length), te.slice(kanaStem.length));
-      add(kanjiStem + te.slice(kanaStem.length) + "いる", te + "いる");
-      addGodan(ta.slice(kanaStem.length), ta.slice(kanaStem.length));
-      addGodan(row.a + "ない", row.a + "ない");
-      addGodan(row.e + "る", row.e + "る");
-      addGodan(row.o + "う", row.o + "う");
-      addGodan(row.e + "ば", row.e + "ば");
-      addGodan(row.e, row.e);
-      addGodan(row.a + "れる", row.a + "れる");
-      addGodan(row.a + "せる", row.a + "せる");
-      addGodan(row.a + "せます", row.a + "せます");
+      if (!honorific) {
+        addGodan(row.i + "ます", row.i + "ます");
+        addGodan(te.slice(kanaStem.length), te.slice(kanaStem.length));
+        add(kanjiStem + te.slice(kanaStem.length) + "いる", te + "いる");
+        addGodan(ta.slice(kanaStem.length), ta.slice(kanaStem.length));
+        addGodan(row.a + "ない", row.a + "ない");
+        addGodan(row.e + "る", row.e + "る");
+        addGodan(row.o + "う", row.o + "う");
+        addGodan(row.e + "ば", row.e + "ば");
+        addGodan(row.e, row.e);
+        addGodan(row.a + "れる", row.a + "れる");
+        addGodan(row.a + "せる", row.a + "せる");
+        addGodan(row.a + "せます", row.a + "せます");
+      }
 
-      // Bentuk khusus untuk ある, kata kerja hormat, dan 行く sudah dicakup
-      // sebagai pasangan kanji/kana terpisah agar filter tidak mengandalkan akhiran saja.
+      // Bentuk khusus untuk ある, kata kerja hormat, dan 行く.
       const specialForms: Record<string, string> = {
         masu, te, ta, nai, potential, volitional, conditional, imperative, passive, causative,
         teIru: te + "いる",
         causativeMasu: causative + "ます",
       };
-      Object.values(specialForms).forEach((value) => {
+      Object.entries(specialForms).forEach(([name, value]) => {
         const suffix = value.startsWith(kanaStem) ? value.slice(kanaStem.length) : value;
-        add(kanjiStem + suffix, value);
+        const kanjiForm = kana === "ある" && name === "nai"
+          ? "ない"
+          : kanjiStem + suffix;
+        add(kanjiForm, value);
       });
     }
   } else if (verb.type === "Ichidan" && kana.endsWith("る")) {
@@ -178,6 +182,7 @@ function buildVerbSurfaceForms(verb: VerbEntry): VerbSurfaceForm[] {
 export function buildVerbTypeMap(data: VerbEntry[]): Map<string, string> {
   const map = new Map<string, string>();
   const kanjiTypes = new Map<string, Set<string>>();
+  const kanaTypes = new Map<string, Set<string>>();
   const add = (key: string, type: string) => {
     if (key && !map.has(key)) map.set(key, type);
   };
@@ -186,6 +191,9 @@ export function buildVerbTypeMap(data: VerbEntry[]): Map<string, string> {
     // Daftarkan bentuk kamus dan bentuk turunannya sebagai pasangan tulisan/bacaan.
     buildVerbSurfaceForms(v).forEach((form) => {
       add(`${form.kanji}-${form.kana}`, v.type);
+      const knownKanaTypes = kanaTypes.get(form.kana) ?? new Set<string>();
+      knownKanaTypes.add(v.type);
+      kanaTypes.set(form.kana, knownKanaTypes);
     });
 
     const knownTypes = kanjiTypes.get(v.kanji) ?? new Set<VerbType>();
@@ -201,9 +209,12 @@ export function buildVerbTypeMap(data: VerbEntry[]): Map<string, string> {
     }
   });
 
-  // Fallback kanji hanya dipasang bila tidak ada lebih dari satu tipe untuk kanji itu.
+  // Fallback tulisan/bacaan hanya dipasang bila tidak ada homofon dengan tipe berbeda.
   kanjiTypes.forEach((types, kanji) => {
     if (types.size === 1) add(kanji, Array.from(types)[0]);
+  });
+  kanaTypes.forEach((types, kana) => {
+    if (types.size === 1) add(`kana:${kana}`, Array.from(types)[0]);
   });
 
   return map;
@@ -218,6 +229,7 @@ export function getVerbType(
 ): string | undefined {
   return (
     map.get(`${kanji}-${kana}`) ??
+    map.get(`kana:${kana}`) ??
     map.get(kanji) ??
     (romaji ? map.get(`romaji:${normRomaji(romaji)}`) : undefined)
   );
