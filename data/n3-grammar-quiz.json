@@ -2920,5 +2920,220 @@
         "explanation": "連続（れんぞく）berarti berlangsung secara berurutan atau berturut-turut."
       }
     ]
+  },
+  {
+    "bab": 67,
+    "questions": [
+      {
+        "id": "b67-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti dewan perwakilan atau parlemen.",
+        "sentence": "新しい法律について、（ ___ ）で話し合われました。",
+        "answer": "議会",
+        "options": [
+          "議会",
+          "宗教",
+          "主義",
+          "章"
+        ],
+        "explanation": "議会（ぎかい）berarti parlemen atau dewan perwakilan."
+      },
+      {
+        "id": "b67-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti batas atau perbatasan.",
+        "sentence": "この川が二つの町の（ ___ ）になっています。",
+        "answer": "境",
+        "options": [
+          "境",
+          "岸",
+          "末",
+          "筋"
+        ],
+        "explanation": "境（さかい）berarti batas atau perbatasan."
+      },
+      {
+        "id": "b67-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pekerjaan atau proses kerja.",
+        "sentence": "工場では毎日さまざまな（ ___ ）が行われています。",
+        "answer": "作業",
+        "options": [
+          "作業",
+          "作家",
+          "作法",
+          "作曲"
+        ],
+        "explanation": "作業（さぎょう）berarti pekerjaan atau proses kerja."
+      },
+      {
+        "id": "b67-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti hasil pertanian atau tanaman pangan.",
+        "sentence": "この地域では米や野菜などの（ ___ ）を作っています。",
+        "answer": "作物",
+        "options": [
+          "作物",
+          "芝生",
+          "石炭",
+          "食卓"
+        ],
+        "explanation": "作物（さくもつ）berarti hasil pertanian atau tanaman pangan."
+      },
+      {
+        "id": "b67-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tempat duduk.",
+        "sentence": "こちらの（ ___ ）にお座りください。",
+        "answer": "座席",
+        "options": [
+          "座席",
+          "境",
+          "管",
+          "章"
+        ],
+        "explanation": "座席（ざせき）berarti tempat duduk."
+      },
+      {
+        "id": "b67-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penulis atau pengarang.",
+        "sentence": "彼は有名な小説家で、多くの本を書いた（ ___ ）です。",
+        "answer": "作家",
+        "options": [
+          "作家",
+          "詩人",
+          "女優",
+          "審判"
+        ],
+        "explanation": "作家（さっか）berarti penulis atau pengarang."
+      },
+      {
+        "id": "b67-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti bermacam-macam atau beraneka ragam.",
+        "sentence": "この店には（ ___ ）な商品があります。",
+        "answer": "様々",
+        "options": [
+          "様々",
+          "幸い",
+          "上等",
+          "たっぷり"
+        ],
+        "explanation": "様々（さまざま）berarti bermacam-macam atau beraneka ragam."
+      },
+      {
+        "id": "b67-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti terlebih lagi atau selanjutnya.",
+        "sentence": "この方法は簡単です。（ ___ ）、時間も節約できます。",
+        "answer": "更に",
+        "options": [
+          "更に",
+          "さて",
+          "だが",
+          "いずれ"
+        ],
+        "explanation": "更に（さらに）berarti terlebih lagi atau selanjutnya."
+      },
+      {
+        "id": "b67-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti keributan atau kegaduhan.",
+        "sentence": "駅の前で大きな（ ___ ）がありました。",
+        "answer": "騒ぎ",
+        "options": [
+          "騒ぎ",
+          "作業",
+          "信仰",
+          "善"
+        ],
+        "explanation": "騒ぎ（さわぎ）berarti keributan atau kegaduhan."
+      },
+      {
+        "id": "b67-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti diskriminasi.",
+        "sentence": "誰に対しても公平であるべきで、（ ___ ）はいけません。",
+        "answer": "差別",
+        "options": [
+          "差別",
+          "主義",
+          "思想",
+          "信仰"
+        ],
+        "explanation": "差別（さべつ）berarti diskriminasi atau pembedaan yang tidak adil."
+      },
+      {
+        "id": "b67-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tata krama atau sopan santun.",
+        "sentence": "食事の（ ___ ）を守ることは大切です。",
+        "answer": "作法",
+        "options": [
+          "作法",
+          "作曲",
+          "支配",
+          "資本"
+        ],
+        "explanation": "作法（さほう）berarti tata krama atau sopan santun."
+      },
+      {
+        "id": "b67-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti modal atau kapital.",
+        "sentence": "新しい会社を始めるには十分な（ ___ ）が必要です。",
+        "answer": "資本",
+        "options": [
+          "資本",
+          "借金",
+          "銀",
+          "州"
+        ],
+        "explanation": "資本（しほん）berarti modal atau kapital."
+      },
+      {
+        "id": "b67-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti bab atau bagian dalam buku.",
+        "sentence": "この本は全部で十（ ___ ）あります。",
+        "answer": "章",
+        "options": [
+          "章",
+          "末",
+          "筋",
+          "印"
+        ],
+        "explanation": "章（しょう）berarti bab atau bagian dalam buku."
+      },
+      {
+        "id": "b67-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti sudah berlalu (waktu).",
+        "sentence": "日本に来てから、もう三年が（ ___ ）。",
+        "answer": "経ちました",
+        "options": [
+          "経ちました",
+          "達しました",
+          "去りました",
+          "指しました"
+        ],
+        "explanation": "経つ（たつ）digunakan untuk menyatakan waktu yang telah berlalu."
+      },
+      {
+        "id": "b67-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti berlimpah atau banyak.",
+        "sentence": "この地域には自然が（ ___ ）あります。",
+        "answer": "たっぷり",
+        "options": [
+          "たっぷり",
+          "さっぱり",
+          "ざっと",
+          "まさか"
+        ],
+        "explanation": "たっぷり berarti banyak, berlimpah, atau dalam jumlah yang cukup besar."
+      }
+    ]
   }
 ]
