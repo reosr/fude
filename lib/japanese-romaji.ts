@@ -461,17 +461,48 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       const tokenEnd = tokenStart + surface.length;
 
       // Pola 〜ずにはいられない／〜ずにはいられません:
-      // Segmenter mengelompokkan は + い menjadi "はい". Di sini は adalah
-      // partikel wa setelah に, sedangkan いられる adalah verba berikutnya.
+      // Segmenter dapat memecahnya menjadi はい・ら・れ・ま・せん・でした.
+      // Setelah partikel に, pisahkan は dan satukan いられ... sebagai verba.
       const previousToken = tokens[tokens.length - 1];
       if (
-        surface === "はい" &&
         previousToken?.surface === "に" &&
         previousToken.end === tokenStart
       ) {
-        pushToken("は", tokenStart, tokenStart + 1);
-        pushToken("い", tokenStart + 1, tokenEnd);
-        continue;
+        const rawTail = raw.slice(index).map((item) => item.segment).join("");
+        const forms = [
+          { suffix: "ませんでした", verb: "いられません", tail: "でした" },
+          { suffix: "ません", verb: "いられません", tail: "" },
+          { suffix: "なかった", verb: "いられなかった", tail: "" },
+          { suffix: "ない", verb: "いられない", tail: "" },
+          { suffix: "ました", verb: "いられました", tail: "" },
+          { suffix: "ます", verb: "いられます", tail: "" },
+          { suffix: "る", verb: "いられる", tail: "" },
+        ];
+        const matchedForm = forms.find((form) =>
+          rawTail.startsWith("はいられ" + form.suffix)
+        );
+
+        if (matchedForm) {
+          const wholeSurface = "は" + matchedForm.verb + matchedForm.tail;
+          const wholeEnd = tokenStart + wholeSurface.length;
+          pushToken("は", tokenStart, tokenStart + 1);
+          const verbEnd = tokenStart + 1 + matchedForm.verb.length;
+          pushToken(matchedForm.verb, tokenStart + 1, verbEnd);
+          if (matchedForm.tail) {
+            pushToken(matchedForm.tail, verbEnd, wholeEnd);
+          }
+
+          let consumedLength = 0;
+          let consumedSegments = 0;
+          while (index + consumedSegments < raw.length && consumedLength < wholeSurface.length) {
+            consumedLength += raw[index + consumedSegments].segment.length;
+            consumedSegments += 1;
+          }
+          if (consumedLength === wholeSurface.length) {
+            index += consumedSegments - 1;
+            continue;
+          }
+        }
       }
 
       // Segmenter membaca 〜てはいけない sebagai はい・け・ない.
