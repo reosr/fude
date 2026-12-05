@@ -33,7 +33,7 @@ interface RomajiToken {
 
 const ROMAJI_PARTICLES = new Set([
   "は", "が", "を", "に", "で", "と", "へ", "も", "の", "か", "や", "ね", "よ", "な",
-  "から", "まで", "より", "しか", "だけ", "ほど", "くらい", "ぐらい", "ばかり", "さえ", "ずつ", "など", "として", "って", "ので", "とか", "こそ",
+  "から", "まで", "より", "しか", "だけ", "ほど", "くらい", "ぐらい", "ばかり", "さえ", "ずつ", "など", "として", "って", "ので", "とか", "こそ", "でも",
 ]);
 
 // Nomina/frasa yang sering mengikuti verba tetapi bukan okurigana.
@@ -267,6 +267,12 @@ const ROMAJI_FORCED_COMPOUND_SURFACES = [
   "間に 合",
   "読みやすかった",
   "書きやすかった",
+  "基づいて",
+  "基づいた",
+  "基づき",
+  "基づかない",
+  "基づかず",
+  "基づけば",
   "飛び出",
   "飛び出した",
   "一回",
@@ -954,6 +960,20 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         continue;
       }
 
+      // かまいません adalah satu bentuk sopan dari かまう.
+      // Segmenter memecahnya menjadi か・ま・いま・せん.
+      if (
+        surface === "か" &&
+        raw[index + 1]?.segment === "ま" &&
+        raw[index + 2]?.segment === "いま" &&
+        raw[index + 3]?.segment === "せん"
+      ) {
+        const last = raw[index + 3];
+        pushToken("かまいません", tokenStart, start + last.index + last.segment.length);
+        index += 3;
+        continue;
+      }
+
       // Pisahkan たん／だん dari ん ketika menjadi bentuk penjelas んです.
       if (
         (surface === "たん" || surface === "だん") &&
@@ -975,6 +995,25 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
           tokenStart + first.length,
           tokenEnd
         );
+        continue;
+      }
+
+      // いるんです／いるんですね: Segmenter may split んで + すね.
+      // Restore ん + です + sentence-final particle, not "nde sune".
+      if (
+        surface === "んで" &&
+        /^す(?:ね|か|よ|が)?$/u.test(raw[index + 1]?.segment ?? "")
+      ) {
+        const next = raw[index + 1];
+        const nextStart = start + next.index;
+        const desuEnd = nextStart + 1;
+        pushToken("ん", tokenStart, tokenStart + 1);
+        pushToken("です", tokenStart + 1, desuEnd);
+        const trailingParticle = next.segment.slice(1);
+        if (trailingParticle) {
+          pushToken(trailingParticle, desuEnd, nextStart + next.segment.length);
+        }
+        index += 1;
         continue;
       }
 
@@ -1144,7 +1183,9 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
     const previousIsParticle = previous
       ? ROMAJI_PARTICLES.has(previous.surface)
       : false;
-    const currentIsKana = /^[ぁ-ゖァ-ヺー]+$/u.test(token.surface);
+    // Okurigana adalah hiragana; katakana berikutnya biasanya kata baru
+    // (近いホテル → chikai hoteru), bukan bagian dari kata berfurigana.
+    const currentIsKana = /^[ぁ-ゖー]+$/u.test(token.surface);
 
     if (token.punctuation) {
       merged.push(token);
