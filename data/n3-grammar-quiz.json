@@ -563,11 +563,11 @@
         "id": "b56-g4",
         "type": "grammar",
         "question": "Pola ばよかった digunakan untuk menyatakan penyesalan atas tindakan masa lalu.",
-        "sentence": "もっと早く家を出れ（ ___ ）よかった。",
-        "answer": "ば",
+        "sentence": "もっと早く家を出（ ___ ）よかった。",
+        "answer": "れば",
         "options": [
-          "ば",
-          "て",
+          "れば",
+          "って",
           "たら",
           "ように"
         ],
