@@ -8358,5 +8358,1073 @@
       }
     ],
     "vocabAttribution": "Kosakata bab ini dipilih untuk memperluas kata benda, kata sifat, dan kata keterangan N3. Kategori kata diperiksa dengan referensi daftar kosakata N3 Yatta JLPT (https://www.yattajlpt.com/vocabulary/n3); terjemahan Bahasa Indonesia disusun untuk materi Fude."
+  },
+  {
+    "bab": 8,
+    "level": "N3",
+    "title": "N3 Bunpou 8: Syarat, Kecenderungan, dan Penghubung",
+    "tips": "Bab ini melengkapi pola N3 yang belum tercakup pada tujuh bab sebelumnya. Materi dibagi menjadi <b>aturan dan penyangkalan</b> (ことにしている, ことになっている, ないことはない), <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味, だらけ, 向き, 向け, あまり), serta <b>penghubung dan rentang</b> (ところが, なぜなら, 途中で, から～にかけて, をはじめ).<br><br><b>Catatan:</b> beberapa pola mempunyai arti yang mirip dengan materi sebelumnya, tetapi fungsi atau bentuknya berbeda. Perhatikan bagian perbandingan dan kesalahan umum agar tidak tertukar.",
+    "grammar": [
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことにしている — membiasakan diri / menetapkan aturan pribadi",
+        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことにしている。<br>毎朝歩くことにしている。<br>夜遅く食べないことにしている。",
+        "meaning": "menetapkan sesuatu sebagai kebiasaan atau aturan pribadi dan terus menjalaninya",
+        "explanation": "Pola ini menyatakan keputusan pribadi yang sudah dijadikan kebiasaan atau aturan tetap. Berbeda dari ～ことにする yang menekankan keputusan saat ini, ～ことにしている menekankan bahwa keputusan itu sudah dijalankan secara berulang.",
+        "nuance": "Sering dipakai saat menjelaskan aturan hidup, kebiasaan belajar, atau hal yang sengaja dihindari.",
+        "memo": "ことにする = memutuskan; ことにしている = sudah menetapkan dan terus menjalankan keputusan itu.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～ようにしている",
+            "diff": "ことにしている menekankan keputusan atau aturan pribadi. ようにしている menekankan usaha untuk menjaga perilaku agar terjadi."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk lampau ことにした jika yang ingin ditekankan adalah kebiasaan yang masih dijalankan sekarang."
+        ],
+        "examples": [
+          {
+            "kanji": "毎朝<ruby>三十分<rt>さんじゅっぷん</rt></ruby>歩くことにしています。",
+            "id": "Saya menetapkan kebiasaan berjalan kaki selama tiga puluh menit setiap pagi."
+          },
+          {
+            "kanji": "健康のために、甘い飲み物をあまり飲まないことにしています。",
+            "id": "Demi kesehatan, saya membiasakan diri untuk tidak terlalu sering minum minuman manis."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah menjadi aturan atau ketentuan",
+        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことになっている。<br>授業中は携帯電話を使わないことになっている。",
+        "meaning": "sudah ditetapkan sebagai aturan, jadwal, atau ketentuan",
+        "explanation": "Pola ini digunakan untuk menyatakan aturan, kebijakan, atau jadwal yang berlaku. Biasanya bukan keputusan pribadi pembicara, melainkan ketentuan dari sekolah, perusahaan, organisasi, atau kesepakatan bersama.",
+        "nuance": "Menekankan ketentuan yang sudah berlaku, bukan keputusan yang baru dibuat.",
+        "memo": "ことになる = diputuskan/ditetapkan; ことになっている = ketentuan itu sekarang berlaku.",
+        "register": "Netral sampai formal.",
+        "compare": [
+          {
+            "with": "～ことにしている",
+            "diff": "ことになっている menyatakan aturan atau keputusan yang berlaku secara eksternal; ことにしている menyatakan aturan yang ditetapkan diri sendiri."
+          }
+        ],
+        "mistakes": [
+          "Jangan menyamakan pola ini dengan ことになった yang hanya melaporkan keputusan atau pengaturan yang terjadi."
+        ],
+        "examples": [
+          {
+            "kanji": "この図書館では、本を二週間借りられることになっています。",
+            "id": "Di perpustakaan ini, buku boleh dipinjam selama dua minggu."
+          },
+          {
+            "kanji": "会議の前に、資料を読んでおくことになっています。",
+            "id": "Sudah menjadi ketentuan bahwa bahan rapat harus dibaca terlebih dahulu sebelum rapat."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin ...",
+        "formula": "[Kata Kerja bentuk-ない] + ことはない。<br>行かない → 行かないことはない。",
+        "meaning": "bukan berarti tidak ...; bukannya sama sekali tidak ...",
+        "explanation": "Pola ini menyangkal pernyataan negatif secara sebagian. Pembicara menyatakan bahwa sesuatu masih mungkin atau kadang dilakukan, meskipun tidak selalu, tidak terlalu suka, atau ada batasan tertentu.",
+        "nuance": "Sering mengandung nuansa mengakui sesuatu dengan sedikit keraguan atau penjelasan tambahan.",
+        "memo": "Bedakan dengan V bentuk kamus + ことはない = tidak perlu melakukan V.",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "V bentuk kamus + ことはない",
+            "diff": "行かないことはない = bukan berarti saya tidak pergi. 行くことはない = tidak perlu pergi."
+          }
+        ],
+        "mistakes": [
+          "Perhatikan bentuk sebelum ことはない. Ada ない sebelum こと pada pola ini, sehingga maknanya berbeda dari 'tidak perlu'."
+        ],
+        "examples": [
+          {
+            "kanji": "魚は食べないことはありませんが、肉のほうが好きです。",
+            "id": "Bukan berarti saya tidak makan ikan, tetapi saya lebih suka daging."
+          },
+          {
+            "kanji": "その店は少し遠いですが、歩いて行けないことはありません。",
+            "id": "Toko itu memang agak jauh, tetapi bukannya tidak mungkin didatangi dengan berjalan kaki."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "いくら + Kalimat bentuk-て + も — sebanyak atau sekeras apa pun ..., tetap ...",
+        "formula": "いくら + [Kata Kerja bentuk-て] + も。<br>いくら説明しても、分かってもらえない。",
+        "meaning": "betapapun; seberapa banyak/sekeras apa pun ...",
+        "explanation": "Pola ini menyatakan bahwa hasil tidak berubah meskipun tingkat, jumlah, atau usaha ditingkatkan. Sering digunakan untuk menekankan bahwa sesuatu tetap terjadi atau tidak terjadi dalam kondisi apa pun.",
+        "nuance": "いくら sering menekankan jumlah atau usaha; bagian setelah ても menunjukkan hasil yang tetap.",
+        "memo": "Kata sifat juga dapat digunakan: いくら高くても買いません。",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "たとえ～ても",
+            "diff": "いくら menyoroti kadar atau jumlah. たとえ menyoroti kemungkinan atau keadaan hipotetis."
+          }
+        ],
+        "mistakes": [
+          "Jangan mengartikan いくら sebagai pertanyaan harga jika diikuti pola ても."
+        ],
+        "examples": [
+          {
+            "kanji": "いくら<ruby>練習<rt>れんしゅう</rt></ruby>しても、まだ<ruby>上手<rt>じょうず</rt></ruby>にできません。",
+            "id": "Sebanyak apa pun saya berlatih, saya masih belum bisa melakukannya dengan baik."
+          },
+          {
+            "kanji": "いくら<ruby>忙<rt>いそが</rt></ruby>しくても、<ruby>朝<rt>あさ</rt></ruby>ごはんは食べます。",
+            "id": "Sesibuk apa pun, saya tetap sarapan."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "たとえ + Kalimat bentuk-て + も — sekalipun ...; walaupun seandainya ...",
+        "formula": "たとえ + [Kalimat bentuk-て／Kata Sifat／Kata Benda] + も。<br>たとえ雨が降っても、出かけます。",
+        "meaning": "sekalipun; walaupun seandainya",
+        "explanation": "Pola ini menyatakan bahwa hasil atau keputusan tidak akan berubah meskipun kondisi tertentu terjadi. Sering digunakan untuk memperkenalkan keadaan yang dianggap sulit, tidak menguntungkan, atau hanya sebagai kemungkinan.",
+        "nuance": "たとえ memberi penekanan pada kondisi hipotetis; kalimat utama menyatakan sikap atau hasil yang tetap.",
+        "memo": "Dapat dipakai bersama たとえ～ても atau たとえ～でも.",
+        "register": "Netral sampai tulisan.",
+        "compare": [
+          {
+            "with": "いくら～ても",
+            "diff": "たとえ menekankan 'sekalipun kondisi itu terjadi'. いくら menekankan tingkat atau jumlah yang setinggi apa pun."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk ても tanpa memastikan bagian utama benar-benar menunjukkan hasil yang tidak berubah."
+        ],
+        "examples": [
+          {
+            "kanji": "たとえ<ruby>失敗<rt>しっぱい</rt></ruby>しても、もう一度<ruby>挑戦<rt>ちょうせん</rt></ruby>します。",
+            "id": "Sekalipun gagal, saya akan mencoba sekali lagi."
+          },
+          {
+            "kanji": "たとえ<ruby>遠<rt>とお</rt></ruby>くても、会いに行きたいです。",
+            "id": "Sekalipun jauh, saya ingin pergi menemuinya."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + さえ + ～ば — asalkan ...; jika hanya ...",
+        "formula": "[Kata Benda] + さえ + [Kata Kerja bentuk-ば]。<br>時間さえあれば、手伝えます。",
+        "meaning": "asalkan ...; jika hanya ... saja sudah cukup",
+        "explanation": "Konstruksi ini menyatakan bahwa satu syarat tertentu saja sudah cukup untuk mewujudkan hasil. さえ menyoroti syarat minimum yang diperlukan.",
+        "nuance": "Sering diterjemahkan 'asalkan' atau 'kalau ... saja ada/sudah cukup'.",
+        "memo": "Contoh lain: お金さえあれば、買える。／練習さえすれば、上達する。",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "N + さえ",
+            "diff": "N + さえ berarti 'bahkan N'. N + さえ + ～ば membentuk syarat minimum: 'asalkan N ...'."
+          }
+        ],
+        "mistakes": [
+          "Jangan berhenti pada arti 'bahkan'. Perhatikan bentuk ～ば setelah さえ untuk memahami hubungan syarat."
+        ],
+        "examples": [
+          {
+            "kanji": "時間さえあれば、最後まで手伝えます。",
+            "id": "Asalkan ada waktu, saya bisa membantu sampai selesai."
+          },
+          {
+            "kanji": "住所さえ分かれば、手紙を送ることができます。",
+            "id": "Asalkan alamatnya diketahui, surat bisa dikirim."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + こそ — justru setelah/dengan melakukan ..., barulah ...",
+        "formula": "[Kata Kerja bentuk-て] + こそ。<br>実際に使ってこそ、便利さが分かる。",
+        "meaning": "justru dengan/setelah ...; hanya setelah ... barulah ...",
+        "explanation": "Pola ini menegaskan bahwa suatu tindakan atau pengalaman merupakan syarat penting untuk memahami atau mencapai sesuatu. Bagian setelah こそ biasanya menjelaskan hasil atau makna yang baru terlihat melalui tindakan tersebut.",
+        "nuance": "Menekankan pentingnya pengalaman nyata, bukan hanya pengetahuan atau dugaan.",
+        "memo": "こそ memberi penekanan kuat pada unsur yang mendahuluinya.",
+        "register": "Netral sampai tulisan.",
+        "compare": [
+          {
+            "with": "～てはじめて",
+            "diff": "てはじめて menyoroti bahwa sesuatu baru diketahui setelah pengalaman. てこそ menegaskan bahwa tindakan tersebutlah yang membuat hasil atau pemahaman menjadi mungkin."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai こそ sebagai penghubung netral tanpa makna penegasan."
+        ],
+        "examples": [
+          {
+            "kanji": "自分で<ruby>経験<rt>けいけん</rt></ruby>してこそ、本当の<ruby>意味<rt>いみ</rt></ruby>が分かります。",
+            "id": "Justru setelah mengalaminya sendiri, kita bisa memahami makna yang sebenarnya."
+          },
+          {
+            "kanji": "何度も話し合ってこそ、よい<ruby>解決方法<rt>かいけつほうほう</rt></ruby>が見つかります。",
+            "id": "Justru dengan berdiskusi berkali-kali, kita dapat menemukan penyelesaian yang baik."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な bentuk-で + たまらない — sangat ...; tak tertahankan",
+        "formula": "[Bentuk-て] + たまらない。<br>会いたくてたまらない。<br>暑くてたまらない。",
+        "meaning": "sangat ...; terasa begitu kuat sampai sulit ditahan",
+        "explanation": "Pola ini menyatakan perasaan, keinginan, atau sensasi yang sangat kuat dan sulit dikendalikan. Sering digunakan dengan rasa ingin bertemu, penasaran, khawatir, haus, atau panas.",
+        "nuance": "Lebih kuat dan emosional daripada sekadar ～たい atau ～ている.",
+        "memo": "Bentuknya serupa dengan ～てしょうがない yang sudah dipelajari; keduanya menyatakan intensitas perasaan.",
+        "register": "Netral; sering digunakan dalam percakapan.",
+        "compare": [
+          {
+            "with": "～てしょうがない",
+            "diff": "Keduanya mirip. たまらない sering memberi kesan lebih kuat atau lebih emosional; しょうがない lebih umum untuk keadaan yang terasa sangat kuat."
+          }
+        ],
+        "mistakes": [
+          "Jangan samakan ～てたまらない dengan ～てもたまらない. Bentuk てもたまらない bukan pola intensitas perasaan ini."
+        ],
+        "examples": [
+          {
+            "kanji": "久しぶりに家族に会いたくてたまりません。",
+            "id": "Saya sangat ingin bertemu keluarga setelah sekian lama."
+          },
+          {
+            "kanji": "試験の結果が心配でたまらない。",
+            "id": "Saya sangat khawatir dengan hasil ujian."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + ごとに — setiap ...; tiap-tiap ...",
+        "formula": "[Kata Benda／Jangka waktu] + ごとに。<br>三日ごとに薬を飲む。",
+        "meaning": "setiap; tiap kali; pada setiap interval",
+        "explanation": "ごとに digunakan untuk menyatakan bahwa sesuatu terjadi berulang pada setiap unit, interval, atau kejadian tertentu. Dapat mengikuti durasi, jumlah, kelompok, atau peristiwa.",
+        "nuance": "Menekankan pengulangan yang berlaku untuk setiap unit secara teratur.",
+        "memo": "Contoh: 一週間ごとに (setiap satu minggu), 人ごとに (setiap orang), 試験ごとに (setiap ujian).",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "～たびに",
+            "diff": "ごとに menyoroti setiap unit atau interval. たびに menyoroti setiap kali suatu kejadian berlangsung."
+          }
+        ],
+        "mistakes": [
+          "Jangan mencampur ごとに dengan ごと yang berarti 'masing-masing' dalam konstruksi lain."
+        ],
+        "examples": [
+          {
+            "kanji": "この薬は三時間ごとに飲んでください。",
+            "id": "Silakan minum obat ini setiap tiga jam."
+          },
+          {
+            "kanji": "会うたびに、彼は少しずつ<ruby>成長<rt>せいちょう</rt></ruby>している。",
+            "id": "Setiap kali bertemu, dia tumbuh sedikit demi sedikit."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + 気味 — agak ...; cenderung menunjukkan gejala ...",
+        "formula": "[Kata Benda／Batang bentuk-ます] + 気味。<br>風邪気味／遅れ気味。",
+        "meaning": "agak; sedikit menunjukkan kecenderungan atau gejala",
+        "explanation": "気味 digunakan ketika seseorang atau sesuatu menunjukkan gejala atau kecenderungan ringan ke arah tertentu. Sering dipakai untuk kondisi yang dirasa kurang baik, misalnya terlambat, lelah, atau mulai sakit.",
+        "nuance": "Menunjukkan gejala ringan, bukan keadaan yang sudah pasti atau sangat parah.",
+        "memo": "Contoh umum: 風邪気味 (agak flu), 疲れ気味 (agak lelah), 遅れ気味 (sedikit terlambat).",
+        "register": "Netral; sering digunakan dalam laporan dan percakapan.",
+        "compare": [
+          {
+            "with": "～がち",
+            "diff": "気味 menyatakan keadaan yang tampak agak demikian saat ini. がち menyatakan kecenderungan sesuatu sering terjadi."
+          }
+        ],
+        "mistakes": [
+          "Tidak semua kata benda cocok ditambah 気味; biasanya dipakai untuk keadaan atau gejala yang dapat dirasakan."
+        ],
+        "examples": [
+          {
+            "kanji": "最近、少し風邪気味なので、早く寝ています。",
+            "id": "Akhir-akhir ini saya agak menunjukkan gejala flu, jadi saya tidur lebih awal."
+          },
+          {
+            "kanji": "電車が遅れ気味で、到着が少し遅くなりそうです。",
+            "id": "Kereta agak terlambat, jadi sepertinya akan tiba sedikit lebih lambat."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + だらけ — penuh dengan ...; dipenuhi ...",
+        "formula": "[Kata Benda] + だらけ。<br>ほこりだらけ／間違いだらけ。",
+        "meaning": "penuh dengan; dipenuhi oleh banyak ...",
+        "explanation": "だらけ menyatakan bahwa sesuatu dipenuhi atau tertutup oleh hal tertentu. Sering digunakan untuk sesuatu yang dianggap tidak diinginkan, seperti debu, lumpur, kesalahan, atau luka.",
+        "nuance": "Biasanya bernada negatif atau menunjukkan keadaan yang berantakan/tidak ideal.",
+        "memo": "Berbeda dari いっぱい yang netral; だらけ sering membawa penilaian negatif.",
+        "register": "Netral; lazim dalam percakapan.",
+        "compare": [
+          {
+            "with": "～まみれ",
+            "diff": "だらけ digunakan luas untuk berbagai hal yang memenuhi sesuatu, termasuk hal abstrak seperti kesalahan. まみれ lebih sering untuk sesuatu yang menempel atau melumuri permukaan."
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan だらけ sebagai 'banyak' yang netral tanpa memperhatikan nuansa negatifnya."
+        ],
+        "examples": [
+          {
+            "kanji": "このレポートは間違いだらけです。",
+            "id": "Laporan ini penuh dengan kesalahan."
+          },
+          {
+            "kanji": "子どもたちは泥だらけになって帰ってきた。",
+            "id": "Anak-anak pulang dalam keadaan penuh lumpur."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + 向き — cocok untuk ...; sesuai bagi ...",
+        "formula": "[Sasaran atau jenis orang] + 向き。<br>初心者向きの本。",
+        "meaning": "cocok untuk; sesuai bagi karakteristik atau kebutuhan ...",
+        "explanation": "向き digunakan untuk menyatakan bahwa sesuatu cocok bagi kelompok atau kebutuhan tertentu berdasarkan sifat atau tingkat kesulitannya. Fokusnya pada kesesuaian.",
+        "nuance": "Menilai bahwa sesuatu memang cocok untuk kelompok tersebut, bukan semata-mata dibuat khusus untuk mereka.",
+        "memo": "Contoh: 子ども向き (cocok untuk anak-anak), 初心者向き (cocok untuk pemula).",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "～向け",
+            "diff": "向き = cocok/sesuai untuk. 向け = dibuat, ditujukan, atau diarahkan untuk sasaran tertentu."
+          }
+        ],
+        "mistakes": [
+          "Jangan tertukar dengan 向け yang lebih menekankan target atau tujuan produk/kegiatan."
+        ],
+        "examples": [
+          {
+            "kanji": "この本は初心者向きです。",
+            "id": "Buku ini cocok untuk pemula."
+          },
+          {
+            "kanji": "この町には、家族向きのホテルが多いです。",
+            "id": "Di kota ini ada banyak hotel yang cocok untuk keluarga."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + 向け — ditujukan untuk ...; dibuat bagi ...",
+        "formula": "[Sasaran] + 向けの + Kata Benda。<br>外国人向けの案内。",
+        "meaning": "ditujukan untuk; dirancang atau disiapkan bagi ...",
+        "explanation": "向け digunakan ketika suatu produk, layanan, informasi, atau kegiatan secara khusus disiapkan untuk kelompok sasaran tertentu. Fokusnya adalah tujuan pembuat atau penyelenggara.",
+        "nuance": "Menggambarkan siapa target yang dituju oleh sesuatu.",
+        "memo": "Contoh: 学生向けのサービス (layanan untuk pelajar), 海外向けの商品 (produk untuk pasar luar negeri).",
+        "register": "Netral sampai formal.",
+        "compare": [
+          {
+            "with": "～向き",
+            "diff": "向け menandai target yang dituju. 向き menilai sesuatu cocok untuk kelompok tersebut."
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan 向け sebagai 'cocok' tanpa memperhatikan bahwa fokusnya adalah sasaran yang dituju."
+        ],
+        "examples": [
+          {
+            "kanji": "これは外国人向けの生活ガイドです。",
+            "id": "Ini adalah panduan kehidupan yang ditujukan untuk orang asing."
+          },
+          {
+            "kanji": "会社は学生向けの新しいサービスを始めました。",
+            "id": "Perusahaan memulai layanan baru yang ditujukan untuk pelajar."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus／Kata Benda の + あまり（に） — terlalu ... sehingga ...",
+        "formula": "[Kata Kerja bentuk kamus] + あまり（に）。<br>[Kata Benda] + の + あまり（に）。",
+        "meaning": "karena terlalu ...; akibat ... yang berlebihan",
+        "explanation": "Pola ini menyatakan bahwa suatu perasaan, tindakan, atau keadaan menjadi begitu kuat/berlebihan sehingga menimbulkan akibat tertentu. Biasanya akibatnya tidak direncanakan atau melampaui batas yang wajar.",
+        "nuance": "Sering digunakan dengan emosi atau keadaan seperti terkejut, senang, sedih, khawatir, dan sibuk.",
+        "memo": "Bentuk umum: 心配のあまり, 驚きのあまり, 緊張するあまり.",
+        "register": "Netral sampai tulisan.",
+        "compare": [
+          {
+            "with": "～すぎて",
+            "diff": "すぎて menyatakan tingkat yang berlebihan secara luas. あまり menyoroti keadaan berlebihan yang menjadi penyebab suatu akibat."
+          }
+        ],
+        "mistakes": [
+          "Perhatikan bentuk penghubung: Kata Benda memerlukan の, sedangkan kata kerja dapat memakai bentuk kamus."
+        ],
+        "examples": [
+          {
+            "kanji": "彼はうれしさのあまり、涙を流しました。",
+            "id": "Karena terlalu bahagia, dia sampai meneteskan air mata."
+          },
+          {
+            "kanji": "緊張するあまり、名前を言うのを忘れてしまいました。",
+            "id": "Karena terlalu gugup, saya sampai lupa menyebutkan nama."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + に代わって／に代わり — menggantikan ...; mewakili ...",
+        "formula": "[Kata Benda] + に代わって／に代わり + Kalimat。<br>部長に代わって、私が説明します。",
+        "meaning": "sebagai pengganti; mewakili; menggantikan peran ...",
+        "explanation": "Pola ini digunakan ketika seseorang atau sesuatu mengambil alih peran, tugas, atau posisi pihak lain. Dapat juga digunakan untuk menyatakan bahwa sesuatu yang baru menggantikan sesuatu yang lama.",
+        "nuance": "に代わって lebih umum dalam percakapan; に代わり cenderung lebih ringkas dan formal.",
+        "memo": "Contoh: 父に代わって (mewakili ayah), 電話に代わる手段 (sarana pengganti telepon).",
+        "register": "Netral sampai formal.",
+        "compare": [
+          {
+            "with": "～の代わりに",
+            "diff": "Keduanya dapat bermakna pengganti. に代わって sering menekankan mengambil alih peran, sedangkan の代わりに juga sering berarti memilih satu hal sebagai substitusi."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan に代わって jika maksudnya hanya 'sebagai tambahan'; pola ini mengandung makna substitusi atau perwakilan."
+        ],
+        "examples": [
+          {
+            "kanji": "今日は先生に代わって、私が授業をします。",
+            "id": "Hari ini saya mengajar sebagai pengganti guru."
+          },
+          {
+            "kanji": "父に代わり、兄が式であいさつをしました。",
+            "id": "Kakak laki-laki memberikan sambutan dalam acara itu mewakili ayah."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + から + Kata Benda + にかけて — dari ... sampai sekitar ...",
+        "formula": "[Awal rentang] + から + [Akhir rentang] + にかけて。<br>夕方から夜にかけて、雨が降るでしょう。",
+        "meaning": "dari ... sampai ...; sepanjang rentang waktu atau wilayah",
+        "explanation": "Pola ini menunjukkan rentang waktu atau wilayah yang cakupannya kira-kira dari titik awal hingga titik akhir. Batasnya sering tidak setegas ～から～まで.",
+        "nuance": "Menekankan rentang atau area, bukan batas awal dan akhir yang sangat pasti.",
+        "memo": "Umum digunakan dalam ramalan cuaca, berita, dan deskripsi wilayah atau waktu.",
+        "register": "Netral sampai tulisan.",
+        "compare": [
+          {
+            "with": "～から～まで",
+            "diff": "から～まで biasanya menunjukkan batas awal dan akhir yang jelas. から～にかけて menunjukkan rentang yang lebih perkiraan."
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap にかけて selalu berarti 'sampai' dengan batas yang tepat."
+        ],
+        "examples": [
+          {
+            "kanji": "今夜から明日の朝にかけて、強い雨が降るそうです。",
+            "id": "Kabarnya hujan deras akan turun mulai malam ini hingga sekitar besok pagi."
+          },
+          {
+            "kanji": "関東地方から東北地方にかけて、雪が降っています。",
+            "id": "Salju sedang turun di wilayah yang membentang dari Kanto hingga Tohoku."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama",
+        "formula": "[Contoh utama] + をはじめ（として） + kelompok。<br>東京をはじめ、多くの町で ...",
+        "meaning": "dimulai dari; dengan ... sebagai contoh utama; termasuk ...",
+        "explanation": "Pola ini memperkenalkan satu contoh utama, lalu menunjukkan bahwa masih ada banyak contoh lain dalam kelompok yang sama. Contoh yang disebut biasanya terkenal, penting, atau mewakili kelompok tersebut.",
+        "nuance": "Tidak hanya membicarakan satu contoh; ada kelompok yang lebih luas setelahnya.",
+        "memo": "Sering muncul dalam tulisan, berita, atau pemaparan formal.",
+        "register": "Netral sampai formal.",
+        "compare": [
+          {
+            "with": "～など",
+            "diff": "など hanya memberi contoh. をはじめ menonjolkan contoh utama sebelum menyebut kelompok yang lebih luas."
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan をはじめ sebagai 'pertama kali'; dalam pola ini maknanya adalah memperkenalkan contoh utama."
+        ],
+        "examples": [
+          {
+            "kanji": "東京をはじめ、日本の多くの町で外国人観光客が増えています。",
+            "id": "Wisatawan asing meningkat di banyak kota di Jepang, dimulai dari Tokyo."
+          },
+          {
+            "kanji": "先生をはじめ、全員が会議に参加しました。",
+            "id": "Semua orang, termasuk guru sebagai salah satu pihak utama, mengikuti rapat."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "ところが — tetapi ternyata ...; namun kenyataannya ...",
+        "formula": "[Harapan／perkiraan／pernyataan]。ところが、[hasil yang berlawanan]。",
+        "meaning": "tetapi ternyata; namun kenyataannya; di luar dugaan",
+        "explanation": "ところが adalah kata penghubung yang memperkenalkan hasil atau keadaan yang berbeda dari perkiraan, harapan, atau informasi sebelumnya. Biasanya mengandung unsur kejutan atau pertentangan yang cukup kuat.",
+        "nuance": "Bukan sekadar kontras biasa; hasil setelah ところが sering tidak sesuai dugaan.",
+        "memo": "Digunakan di awal kalimat kedua sebagai kata penghubung.",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "しかし",
+            "diff": "しかし menyatakan pertentangan secara umum. ところが sering menekankan bahwa kenyataan ternyata berlawanan dengan dugaan."
+          }
+        ],
+        "mistakes": [
+          "Jangan menyambungkan kata benda langsung dengan ところが sebagai pola akhir kalimat; gunakan sebagai penghubung antarkalimat."
+        ],
+        "examples": [
+          {
+            "kanji": "晴れると思っていました。ところが、午後から雨が降り始めました。",
+            "id": "Saya mengira cuaca akan cerah. Namun ternyata, hujan mulai turun sejak siang."
+          },
+          {
+            "kanji": "簡単な問題だと思った。ところが、答えを見つけるのに一時間もかかった。",
+            "id": "Saya mengira soal itu mudah. Namun kenyataannya, saya membutuhkan waktu sampai satu jam untuk menemukan jawabannya."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "なぜなら + Alasan + からだ — alasannya adalah karena ...",
+        "formula": "[Pernyataan atau kesimpulan]。なぜなら、[alasan] + からだ。",
+        "meaning": "alasannya karena; sebabnya adalah ...",
+        "explanation": "なぜなら digunakan untuk memperkenalkan alasan yang menjelaskan pernyataan sebelumnya. Biasanya diikuti klausa yang diakhiri からだ atau からです.",
+        "nuance": "Cocok untuk menjelaskan pendapat, keputusan, atau alasan secara runtut.",
+        "memo": "Urutan umum: pendapat/kesimpulan → なぜなら → alasan + からだ.",
+        "register": "Netral sampai tulisan.",
+        "compare": [
+          {
+            "with": "～ので／～から",
+            "diff": "ので dan から menghubungkan alasan langsung dengan akibat. なぜなら sering membuka kalimat penjelas setelah pernyataan lebih dulu disampaikan."
+          }
+        ],
+        "mistakes": [
+          "Jangan berhenti setelah なぜなら; berikan alasan yang menjelaskan pernyataan sebelumnya."
+        ],
+        "examples": [
+          {
+            "kanji": "私はこの町が好きです。なぜなら、静かで住みやすいからです。",
+            "id": "Saya menyukai kota ini. Alasannya karena kota ini tenang dan nyaman untuk ditinggali."
+          },
+          {
+            "kanji": "今日は出かけません。なぜなら、まだ仕事が終わっていないからです。",
+            "id": "Hari ini saya tidak pergi keluar. Sebabnya, pekerjaan saya masih belum selesai."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda／Kata Kerja bentuk kamus + 途中で — di tengah ...; sebelum selesai ...",
+        "formula": "[Kata Benda の／Kata Kerja bentuk kamus] + 途中で。<br>帰る途中で／会議の途中で。",
+        "meaning": "di tengah perjalanan/proses; ketika ... belum selesai",
+        "explanation": "途中で menunjukkan bahwa sesuatu terjadi ketika suatu perjalanan, pekerjaan, kegiatan, atau proses masih berlangsung dan belum mencapai akhir.",
+        "nuance": "Menekankan bahwa kejadian berlangsung di tengah proses, bukan setelah selesai.",
+        "memo": "Bentuk: 駅へ行く途中で (di tengah perjalanan ke stasiun), 会議の途中で (di tengah rapat).",
+        "register": "Netral.",
+        "compare": [
+          {
+            "with": "～最中に",
+            "diff": "最中に menyoroti saat kegiatan sedang berlangsung tepat pada waktunya. 途中で menyoroti titik di tengah perjalanan atau proses."
+          }
+        ],
+        "mistakes": [
+          "Untuk kata benda, gunakan の: 会議の途中で. Untuk kata kerja, gunakan bentuk kamus."
+        ],
+        "examples": [
+          {
+            "kanji": "学校へ行く途中で、友達に会いました。",
+            "id": "Di tengah perjalanan ke sekolah, saya bertemu teman."
+          },
+          {
+            "kanji": "会議の途中で、突然電気が消えました。",
+            "id": "Di tengah rapat, listrik tiba-tiba padam."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "決して + Kalimat negatif — sama sekali tidak; tidak akan pernah",
+        "formula": "決して + [Kalimat bentuk negatif]。<br>決して忘れません。",
+        "meaning": "sama sekali tidak; tidak akan pernah",
+        "explanation": "決して digunakan bersama bentuk negatif untuk menegaskan bahwa sesuatu tidak terjadi atau tidak akan dilakukan dalam keadaan apa pun. Memberi penekanan kuat pada penyangkalan atau janji.",
+        "nuance": "Lebih tegas daripada sekadar ～ない; dapat digunakan dalam larangan, penegasan, atau janji.",
+        "memo": "Umum: 決して～ない／決して～ません.",
+        "register": "Netral sampai formal.",
+        "compare": [
+          {
+            "with": "全然～ない",
+            "diff": "全然 menyatakan tidak sama sekali dan lazim dalam percakapan. 決して memberi penegasan atau tekad yang lebih kuat."
+          }
+        ],
+        "mistakes": [
+          "決して biasanya perlu diikuti bentuk negatif; jangan gunakan sebagai penguat positif biasa."
+        ],
+        "examples": [
+          {
+            "kanji": "この約束を決して忘れません。",
+            "id": "Saya tidak akan pernah melupakan janji ini."
+          },
+          {
+            "kanji": "人の秘密を決して話してはいけません。",
+            "id": "Kita sama sekali tidak boleh membicarakan rahasia orang lain."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "別に + Kalimat negatif — tidak terlalu ...; tidak secara khusus ...",
+        "formula": "別に + [Kalimat negatif]。<br>別に困っていません。",
+        "meaning": "tidak terlalu; tidak secara khusus; tidak ada hal tertentu yang ...",
+        "explanation": "別に digunakan bersama bentuk negatif untuk menyatakan bahwa sesuatu tidak terlalu menjadi masalah, tidak ada hal khusus, atau pembicara tidak memiliki preferensi/keadaan tertentu.",
+        "nuance": "Dalam percakapan, nada suara dapat membuatnya terdengar santai atau agak dingin; konteks sangat penting.",
+        "memo": "別にいいです = tidak masalah/tidak apa-apa dalam konteks tertentu; arti pastinya bergantung pada situasi.",
+        "register": "Percakapan; kurang cocok untuk tulisan formal.",
+        "compare": [
+          {
+            "with": "特に～ない",
+            "diff": "特に～ない lebih netral dan berarti 'tidak secara khusus'. 別に～ない lebih percakapan dan dapat mengandung sikap acuh/tidak terlalu peduli."
+          }
+        ],
+        "mistakes": [
+          "Jangan selalu menerjemahkan 別に sebagai 'berbeda'. Dalam pola ini, maknanya 'tidak terlalu/tidak khusus'."
+        ],
+        "examples": [
+          {
+            "kanji": "別に急いでいませんから、ゆっくり来てください。",
+            "id": "Saya tidak sedang terburu-buru, jadi silakan datang dengan santai."
+          },
+          {
+            "kanji": "別に嫌いではありませんが、あまり食べません。",
+            "id": "Bukan berarti saya tidak suka, tetapi saya memang tidak terlalu sering memakannya."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "kanji": "影響",
+        "kana": "えいきょう",
+        "romaji": "eikyou",
+        "meaning": "pengaruh; dampak"
+      },
+      {
+        "kanji": "原因",
+        "kana": "げんいん",
+        "romaji": "gen'in",
+        "meaning": "penyebab; sebab"
+      },
+      {
+        "kanji": "結果",
+        "kana": "けっか",
+        "romaji": "kekka",
+        "meaning": "hasil; akibat"
+      },
+      {
+        "kanji": "目的",
+        "kana": "もくてき",
+        "romaji": "mokuteki",
+        "meaning": "tujuan"
+      },
+      {
+        "kanji": "手段",
+        "kana": "しゅだん",
+        "romaji": "shudan",
+        "meaning": "cara; sarana"
+      },
+      {
+        "kanji": "方法",
+        "kana": "ほうほう",
+        "romaji": "houhou",
+        "meaning": "metode; cara"
+      },
+      {
+        "kanji": "条件",
+        "kana": "じょうけん",
+        "romaji": "jouken",
+        "meaning": "syarat; kondisi"
+      },
+      {
+        "kanji": "規則",
+        "kana": "きそく",
+        "romaji": "kisoku",
+        "meaning": "peraturan"
+      },
+      {
+        "kanji": "制度",
+        "kana": "せいど",
+        "romaji": "seido",
+        "meaning": "sistem;制度"
+      },
+      {
+        "kanji": "習慣",
+        "kana": "しゅうかん",
+        "romaji": "shuukan",
+        "meaning": "kebiasaan"
+      },
+      {
+        "kanji": "責任",
+        "kana": "せきにん",
+        "romaji": "sekinin",
+        "meaning": "tanggung jawab"
+      },
+      {
+        "kanji": "役割",
+        "kana": "やくわり",
+        "romaji": "yakuwari",
+        "meaning": "peran; tugas"
+      },
+      {
+        "kanji": "代表",
+        "kana": "だいひょう",
+        "romaji": "daihyou",
+        "meaning": "perwakilan; wakil"
+      },
+      {
+        "kanji": "代わり",
+        "kana": "かわり",
+        "romaji": "kawari",
+        "meaning": "pengganti; gantinya"
+      },
+      {
+        "kanji": "範囲",
+        "kana": "はんい",
+        "romaji": "han'i",
+        "meaning": "rentang; cakupan"
+      },
+      {
+        "kanji": "期間",
+        "kana": "きかん",
+        "romaji": "kikan",
+        "meaning": "jangka waktu; periode"
+      },
+      {
+        "kanji": "途中",
+        "kana": "とちゅう",
+        "romaji": "tochuu",
+        "meaning": "di tengah perjalanan/proses"
+      },
+      {
+        "kanji": "全体",
+        "kana": "ぜんたい",
+        "romaji": "zentai",
+        "meaning": "keseluruhan"
+      },
+      {
+        "kanji": "一部",
+        "kana": "いちぶ",
+        "romaji": "ichibu",
+        "meaning": "sebagian; satu bagian"
+      },
+      {
+        "kanji": "一方",
+        "kana": "いっぽう",
+        "romaji": "ippou",
+        "meaning": "satu sisi; pihak lain"
+      },
+      {
+        "kanji": "反対",
+        "kana": "はんたい",
+        "romaji": "hantai",
+        "meaning": "pertentangan; kebalikan"
+      },
+      {
+        "kanji": "賛成",
+        "kana": "さんせい",
+        "romaji": "sansei",
+        "meaning": "persetujuan; setuju"
+      },
+      {
+        "kanji": "反省",
+        "kana": "はんせい",
+        "romaji": "hansei",
+        "meaning": "introspeksi; evaluasi diri"
+      },
+      {
+        "kanji": "判断",
+        "kana": "はんだん",
+        "romaji": "handan",
+        "meaning": "penilaian; keputusan"
+      },
+      {
+        "kanji": "評価",
+        "kana": "ひょうか",
+        "romaji": "hyouka",
+        "meaning": "penilaian; evaluasi"
+      },
+      {
+        "kanji": "確認",
+        "kana": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "konfirmasi; pemeriksaan"
+      },
+      {
+        "kanji": "証明",
+        "kana": "しょうめい",
+        "romaji": "shoumei",
+        "meaning": "bukti; pembuktian"
+      },
+      {
+        "kanji": "説明",
+        "kana": "せつめい",
+        "romaji": "setsumei",
+        "meaning": "penjelasan"
+      },
+      {
+        "kanji": "提案",
+        "kana": "ていあん",
+        "romaji": "teian",
+        "meaning": "usulan; proposal"
+      },
+      {
+        "kanji": "意見",
+        "kana": "いけん",
+        "romaji": "iken",
+        "meaning": "pendapat"
+      },
+      {
+        "kanji": "情報",
+        "kana": "じょうほう",
+        "romaji": "jouhou",
+        "meaning": "informasi"
+      },
+      {
+        "kanji": "知識",
+        "kana": "ちしき",
+        "romaji": "chishiki",
+        "meaning": "pengetahuan"
+      },
+      {
+        "kanji": "経験",
+        "kana": "けいけん",
+        "romaji": "keiken",
+        "meaning": "pengalaman"
+      },
+      {
+        "kanji": "努力",
+        "kana": "どりょく",
+        "romaji": "doryoku",
+        "meaning": "usaha; upaya"
+      },
+      {
+        "kanji": "成功",
+        "kana": "せいこう",
+        "romaji": "seikou",
+        "meaning": "keberhasilan"
+      },
+      {
+        "kanji": "失敗",
+        "kana": "しっぱい",
+        "romaji": "shippai",
+        "meaning": "kegagalan"
+      },
+      {
+        "kanji": "成績",
+        "kana": "せいせき",
+        "romaji": "seiseki",
+        "meaning": "hasil; nilai (ujian/kerja)"
+      },
+      {
+        "kanji": "集中",
+        "kana": "しゅうちゅう",
+        "romaji": "shuuchuu",
+        "meaning": "konsentrasi; pemusatan"
+      },
+      {
+        "kanji": "準備",
+        "kana": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "persiapan"
+      },
+      {
+        "kanji": "予定",
+        "kana": "よてい",
+        "romaji": "yotei",
+        "meaning": "rencana; jadwal"
+      },
+      {
+        "kanji": "計画",
+        "kana": "けいかく",
+        "romaji": "keikaku",
+        "meaning": "rencana; perencanaan"
+      },
+      {
+        "kanji": "変更",
+        "kana": "へんこう",
+        "romaji": "henkou",
+        "meaning": "perubahan; pengubahan"
+      },
+      {
+        "kanji": "対応",
+        "kana": "たいおう",
+        "romaji": "taiou",
+        "meaning": "penanganan; tanggapan"
+      },
+      {
+        "kanji": "解決",
+        "kana": "かいけつ",
+        "romaji": "kaiketsu",
+        "meaning": "penyelesaian; pemecahan"
+      },
+      {
+        "kanji": "改善",
+        "kana": "かいぜん",
+        "romaji": "kaizen",
+        "meaning": "perbaikan; pembenahan"
+      },
+      {
+        "kanji": "発生",
+        "kana": "はっせい",
+        "romaji": "hassei",
+        "meaning": "terjadinya; munculnya"
+      },
+      {
+        "kanji": "増加",
+        "kana": "ぞうか",
+        "romaji": "zouka",
+        "meaning": "peningkatan; kenaikan"
+      },
+      {
+        "kanji": "減少",
+        "kana": "げんしょう",
+        "romaji": "genshou",
+        "meaning": "penurunan; pengurangan"
+      },
+      {
+        "kanji": "変化",
+        "kana": "へんか",
+        "romaji": "henka",
+        "meaning": "perubahan"
+      },
+      {
+        "kanji": "傾向",
+        "kana": "けいこう",
+        "romaji": "keikou",
+        "meaning": "kecenderungan; tren"
+      },
+      {
+        "kanji": "可能性",
+        "kana": "かのうせい",
+        "romaji": "kanousei",
+        "meaning": "kemungkinan; potensi"
+      },
+      {
+        "kanji": "十分",
+        "kana": "じゅうぶん",
+        "romaji": "juubun",
+        "meaning": "cukup; memadai"
+      },
+      {
+        "kanji": "必要",
+        "kana": "ひつよう",
+        "romaji": "hitsuyou",
+        "meaning": "perlu; kebutuhan"
+      },
+      {
+        "kanji": "無理",
+        "kana": "むり",
+        "romaji": "muri",
+        "meaning": "tidak mungkin; memaksakan diri"
+      },
+      {
+        "kanji": "適切",
+        "kana": "てきせつ",
+        "romaji": "tekisetsu",
+        "meaning": "tepat; sesuai"
+      },
+      {
+        "kanji": "正確",
+        "kana": "せいかく",
+        "romaji": "seikaku",
+        "meaning": "akurat; tepat"
+      },
+      {
+        "kanji": "複雑",
+        "kana": "ふくざつ",
+        "romaji": "fukuzatsu",
+        "meaning": "rumit; kompleks"
+      },
+      {
+        "kanji": "単純",
+        "kana": "たんじゅん",
+        "romaji": "tanjun",
+        "meaning": "sederhana; simpel"
+      },
+      {
+        "kanji": "重要",
+        "kana": "じゅうよう",
+        "romaji": "juuyou",
+        "meaning": "penting"
+      },
+      {
+        "kanji": "重大",
+        "kana": "じゅうだい",
+        "romaji": "juudai",
+        "meaning": "serius; sangat penting"
+      },
+      {
+        "kanji": "深刻",
+        "kana": "しんこく",
+        "romaji": "shinkoku",
+        "meaning": "serius; parah"
+      },
+      {
+        "kanji": "急激",
+        "kana": "きゅうげき",
+        "romaji": "kyuugeki",
+        "meaning": "drastis; mendadak"
+      },
+      {
+        "kanji": "徐々に",
+        "kana": "じょじょに",
+        "romaji": "jojo ni",
+        "meaning": "sedikit demi sedikit; secara bertahap"
+      },
+      {
+        "kanji": "次第に",
+        "kana": "しだいに",
+        "romaji": "shidai ni",
+        "meaning": "berangsur-angsur; semakin lama semakin"
+      },
+      {
+        "kanji": "特に",
+        "kana": "とくに",
+        "romaji": "toku ni",
+        "meaning": "terutama; khususnya"
+      },
+      {
+        "kanji": "別に",
+        "kana": "べつに",
+        "romaji": "betsu ni",
+        "meaning": "tidak terlalu; tidak secara khusus"
+      },
+      {
+        "kanji": "決して",
+        "kana": "けっして",
+        "romaji": "kesshite",
+        "meaning": "sama sekali tidak; tidak pernah"
+      },
+      {
+        "kanji": "およそ",
+        "kana": "およそ",
+        "romaji": "oyoso",
+        "meaning": "kira-kira; kurang lebih"
+      },
+      {
+        "kanji": "少なくとも",
+        "kana": "すくなくとも",
+        "romaji": "sukunakutomo",
+        "meaning": "setidaknya; paling tidak"
+      },
+      {
+        "kanji": "少しも",
+        "kana": "すこしも",
+        "romaji": "sukoshimo",
+        "meaning": "sedikit pun tidak (dengan negatif)"
+      }
+    ]
   }
 ]
