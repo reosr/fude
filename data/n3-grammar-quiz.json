@@ -1415,5 +1415,220 @@
         "explanation": "思わず（おもわず）berarti tanpa sadar atau secara spontan."
       }
     ]
+  },
+  {
+    "bab": 60,
+    "questions": [
+      {
+        "id": "b60-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti akuntansi atau pembayaran.",
+        "sentence": "食事のあとで、レストランの（ ___ ）をしました。",
+        "answer": "会計",
+        "options": [
+          "会計",
+          "外交",
+          "観察",
+          "管理"
+        ],
+        "explanation": "会計（かいけい）berarti akuntansi atau pembayaran tagihan."
+      },
+      {
+        "id": "b60-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti diplomasi atau hubungan luar negeri.",
+        "sentence": "二つの国の（ ___ ）についてニュースで説明していました。",
+        "answer": "外交",
+        "options": [
+          "外交",
+          "家事",
+          "観光",
+          "競技"
+        ],
+        "explanation": "外交（がいこう）berarti diplomasi atau hubungan luar negeri."
+      },
+      {
+        "id": "b60-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti aroma atau keharuman.",
+        "sentence": "この花はとてもよい（ ___ ）がします。",
+        "answer": "香り",
+        "options": [
+          "香り",
+          "活気",
+          "疑問",
+          "気候"
+        ],
+        "explanation": "香り（かおり）berarti aroma atau keharuman."
+      },
+      {
+        "id": "b60-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tekad atau kesiapan mental.",
+        "sentence": "彼は一人で留学する（ ___ ）ができています。",
+        "answer": "覚悟",
+        "options": [
+          "覚悟",
+          "我慢",
+          "観客",
+          "勘定"
+        ],
+        "explanation": "覚悟（かくご）berarti tekad atau kesiapan mental untuk menghadapi sesuatu."
+      },
+      {
+        "id": "b60-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti 'tidak selalu' atau 'belum tentu'.",
+        "sentence": "値段が高ければ、（ ___ ）品質がよいとは限りません。",
+        "answer": "必ずしも",
+        "options": [
+          "必ずしも",
+          "いつまでも",
+          "かわいそう",
+          "がっかり"
+        ],
+        "explanation": "必ずしも biasanya dipakai dengan bentuk negatif dan berarti tidak selalu atau belum tentu."
+      },
+      {
+        "id": "b60-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti saham.",
+        "sentence": "父は会社の（ ___ ）について勉強しています。",
+        "answer": "株",
+        "options": [
+          "株",
+          "金庫",
+          "金銭",
+          "金属"
+        ],
+        "explanation": "株（かぶ）dapat berarti saham atau bagian kepemilikan perusahaan."
+      },
+      {
+        "id": "b60-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti menahan diri atau bersabar.",
+        "sentence": "もう少し（ ___ ）してください。",
+        "answer": "我慢",
+        "options": [
+          "我慢",
+          "覚悟",
+          "感心",
+          "供給"
+        ],
+        "explanation": "我慢（がまん）berarti kesabaran atau tindakan menahan diri."
+      },
+      {
+        "id": "b60-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mata pelajaran.",
+        "sentence": "大学では好きな（ ___ ）を選ぶことができます。",
+        "answer": "科目",
+        "options": [
+          "科目",
+          "学期",
+          "学者",
+          "学問"
+        ],
+        "explanation": "科目（かもく）berarti mata pelajaran atau mata kuliah."
+      },
+      {
+        "id": "b60-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penonton.",
+        "sentence": "会場には多くの（ ___ ）が集まりました。",
+        "answer": "観客",
+        "options": [
+          "観客",
+          "患者",
+          "教授",
+          "技師"
+        ],
+        "explanation": "観客（かんきゃく）berarti penonton atau hadirin."
+      },
+      {
+        "id": "b60-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pengamatan atau observasi.",
+        "sentence": "鳥の行動を毎日（ ___ ）しています。",
+        "answer": "観察",
+        "options": [
+          "観察",
+          "観光",
+          "開始",
+          "外出"
+        ],
+        "explanation": "観察（かんさつ）berarti pengamatan atau observasi."
+      },
+      {
+        "id": "b60-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pasien.",
+        "sentence": "病院では医師が（ ___ ）を診ています。",
+        "answer": "患者",
+        "options": [
+          "患者",
+          "観客",
+          "画家",
+          "議長"
+        ],
+        "explanation": "患者（かんじゃ）berarti pasien."
+      },
+      {
+        "id": "b60-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti berkaitan dengan atau mengenai.",
+        "sentence": "この本は日本の歴史に（ ___ ）内容です。",
+        "answer": "関する",
+        "options": [
+          "関する",
+          "感じる",
+          "帰宅",
+          "供給"
+        ],
+        "explanation": "関する（かんする）berarti berkaitan dengan atau mengenai suatu topik."
+      },
+      {
+        "id": "b60-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pengelolaan atau manajemen.",
+        "sentence": "会社の情報を正しく（ ___ ）する必要があります。",
+        "answer": "管理",
+        "options": [
+          "管理",
+          "観察",
+          "吸収",
+          "救助"
+        ],
+        "explanation": "管理（かんり）berarti pengelolaan atau manajemen."
+      },
+      {
+        "id": "b60-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti suhu udara.",
+        "sentence": "今日は（ ___ ）が昨日より低いです。",
+        "answer": "気温",
+        "options": [
+          "気温",
+          "気候",
+          "機嫌",
+          "香り"
+        ],
+        "explanation": "気温（きおん）berarti suhu udara."
+      },
+      {
+        "id": "b60-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perusahaan atau badan usaha.",
+        "sentence": "この地域には新しい（ ___ ）ができました。",
+        "answer": "企業",
+        "options": [
+          "企業",
+          "機関",
+          "議会",
+          "局"
+        ],
+        "explanation": "企業（きぎょう）berarti perusahaan atau badan usaha."
+      }
+    ]
   }
 ]
