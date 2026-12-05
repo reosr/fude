@@ -903,7 +903,7 @@ async function main() {
   const expectedChapters = [
     ...Array.from({ length: 25 }, (_unused, index) => "N5-" + (index + 1)),
     ...Array.from({ length: 25 }, (_unused, index) => "N4-" + (index + 26)),
-    ...Array.from({ length: 4 }, (_unused, index) => "N3-" + (index + 1)),
+    ...Array.from({ length: 5 }, (_unused, index) => "N3-" + (index + 1)),
   ];
   const missingChapters = expectedChapters.filter((key) => !chapterMap.has(key));
   const unexpectedChapters = [...chapterMap.keys()].filter(
