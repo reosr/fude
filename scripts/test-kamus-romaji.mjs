@@ -35,6 +35,17 @@ const PREFERRED_ROMAJI_BY_KANA = new Map([
   ["ファックスする", "fakkusu suru"],
   ["フォーク", "fooku"],
   ["ばあいは", "baai wa"],
+  // These are established lexical or loanword spellings that a kana-only
+  // converter may not reproduce without lexical/context awareness.
+  ["あるいは", "aruiwa"],
+  ["じつは", "jitsu wa"],
+  ["オフィス", "ofisu"],
+  ["ソファー", "sofaa"],
+  ["サンドイッチ", "sandoicchi"],
+  ["パーティー", "paatii"],
+  ["それはおもしろいですね", "sore wa omoshiroi desu ne"],
+  ["ダイニングキッチン", "dainingu kicchin"],
+  ["キッチン", "kicchin"],
 ]);
 
 // Both spellings of 出張 are established in Japanese learning dictionaries.
