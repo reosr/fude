@@ -100,6 +100,19 @@ const tests = [
     expected: "gakkou e ikimasu",
   },
   {
+    name: "ようこそ tetap menjadi satu kata, bukan you koso",
+    source: { surface: "ようこそ", rubySpans: [] },
+    expected: "youkoso",
+  },
+  {
+    name: "だからこそ memisahkan koso dari kata penghubung",
+    source: {
+      surface: "だからこそ必要です",
+      rubySpans: [{ start: 5, end: 7, reading: "ひつよう" }],
+    },
+    expected: "dakara koso hitsuyou desu",
+  },
+  {
     name: "こんにちは memakai ejaan sapaan konvensional",
     source: { surface: "こんにちは", rubySpans: [] },
     expected: "konnichiwa",
