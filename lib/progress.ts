@@ -54,7 +54,7 @@ export function setN3Progress(chapter: number): void {
   if (!Number.isSafeInteger(chapter) || chapter < 1) return;
 
   try {
-    localStorage.setItem(N3_PROGRESS_KEY, String(Math.min(5, chapter)));
+    localStorage.setItem(N3_PROGRESS_KEY, String(Math.min(100, chapter)));
     notifyFudeLocalDataChanged(N3_PROGRESS_KEY);
   } catch {
     // Progres N3 tetap tampil selama sesi berjalan.
