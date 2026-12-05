@@ -2060,5 +2060,220 @@
         "explanation": "勧める（すすめる）berarti menyarankan atau merekomendasikan."
       }
     ]
+  },
+  {
+    "bab": 63,
+    "questions": [
+      {
+        "id": "b63-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti 'sudah' atau 'sebelumnya'.",
+        "sentence": "会議は（ ___ ）始まっています。",
+        "answer": "既に",
+        "options": [
+          "既に",
+          "全て",
+          "相当",
+          "そこで"
+        ],
+        "explanation": "既に（すでに）berarti sudah atau sebelumnya."
+      },
+      {
+        "id": "b63-v2",
+        "type": "vocab",
+        "question": "Pilih penghubung yang berarti 'yaitu' atau 'dengan kata lain'.",
+        "sentence": "彼は医師です。（ ___ ）、病気を治す仕事をしています。",
+        "answer": "すなわち",
+        "options": [
+          "すなわち",
+          "それでも",
+          "それとも",
+          "そっと"
+        ],
+        "explanation": "すなわち digunakan untuk menjelaskan kembali sesuatu dengan kata lain."
+      },
+      {
+        "id": "b63-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pembatasan atau batasan.",
+        "sentence": "この図書館には利用時間の（ ___ ）があります。",
+        "answer": "制限",
+        "options": [
+          "制限",
+          "節約",
+          "速度",
+          "存在"
+        ],
+        "explanation": "制限（せいげん）berarti pembatasan atau batasan."
+      },
+      {
+        "id": "b63-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kepribadian atau karakter.",
+        "sentence": "彼女は明るい（ ___ ）をしています。",
+        "answer": "性格",
+        "options": [
+          "性格",
+          "精神",
+          "生命",
+          "世間"
+        ],
+        "explanation": "性格（せいかく）berarti kepribadian atau karakter seseorang."
+      },
+      {
+        "id": "b63-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pemerintah.",
+        "sentence": "（ ___ ）は新しい制度を発表しました。",
+        "answer": "政府",
+        "options": [
+          "政府",
+          "世間",
+          "青年",
+          "大使"
+        ],
+        "explanation": "政府（せいふ）berarti pemerintah."
+      },
+      {
+        "id": "b63-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penghematan.",
+        "sentence": "電気を使いすぎないように、毎日（ ___ ）しています。",
+        "answer": "節約",
+        "options": [
+          "節約",
+          "制限",
+          "想像",
+          "設計"
+        ],
+        "explanation": "節約（せつやく）berarti penghematan atau tindakan berhemat."
+      },
+      {
+        "id": "b63-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti jurusan atau bidang studi utama.",
+        "sentence": "大学では経済学を（ ___ ）しています。",
+        "answer": "専攻",
+        "options": [
+          "専攻",
+          "設計",
+          "尊重",
+          "推薦"
+        ],
+        "explanation": "専攻（せんこう）berarti bidang studi utama atau jurusan."
+      },
+      {
+        "id": "b63-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti yang disebut pertama dari dua hal.",
+        "sentence": "（ ___ ）は電車で、後者はバスです。",
+        "answer": "前者",
+        "options": [
+          "前者",
+          "後者",
+          "他",
+          "互い"
+        ],
+        "explanation": "前者（ぜんしゃ）berarti yang disebut pertama; lawannya adalah 後者."
+      },
+      {
+        "id": "b63-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti imajinasi atau membayangkan.",
+        "sentence": "将来の生活を（ ___ ）してみましょう。",
+        "answer": "想像",
+        "options": [
+          "想像",
+          "設計",
+          "尊敬",
+          "制限"
+        ],
+        "explanation": "想像（そうぞう）berarti imajinasi atau tindakan membayangkan."
+      },
+      {
+        "id": "b63-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti menuangkan atau mencurahkan.",
+        "sentence": "カップにお茶を（ ___ ）ください。",
+        "answer": "注いで",
+        "options": [
+          "注いで",
+          "育って",
+          "備えて",
+          "確かめて"
+        ],
+        "explanation": "注ぐ（そそぐ）berarti menuangkan; juga dapat berarti mencurahkan perhatian atau usaha."
+      },
+      {
+        "id": "b63-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti masing-masing.",
+        "sentence": "学生は（ ___ ）違う意見を持っています。",
+        "answer": "それぞれ",
+        "options": [
+          "それぞれ",
+          "すなわち",
+          "それとも",
+          "ただ"
+        ],
+        "explanation": "それぞれ berarti masing-masing atau setiap orang/benda secara terpisah."
+      },
+      {
+        "id": "b63-v12",
+        "type": "vocab",
+        "question": "Pilih penghubung yang berarti 'meskipun begitu'.",
+        "sentence": "雨が降っています。（ ___ ）、出かける予定です。",
+        "answer": "それでも",
+        "options": [
+          "それでも",
+          "それと",
+          "それとも",
+          "そこで"
+        ],
+        "explanation": "それでも berarti meskipun begitu atau walaupun demikian."
+      },
+      {
+        "id": "b63-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti keberadaan atau eksistensi.",
+        "sentence": "この地域には古い建物がまだ（ ___ ）しています。",
+        "answer": "存在",
+        "options": [
+          "存在",
+          "尊重",
+          "損",
+          "大半"
+        ],
+        "explanation": "存在（そんざい）berarti keberadaan atau eksistensi."
+      },
+      {
+        "id": "b63-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti saling atau satu sama lain.",
+        "sentence": "二人は（ ___ ）助け合っています。",
+        "answer": "互い",
+        "options": [
+          "互い",
+          "他",
+          "対",
+          "宅"
+        ],
+        "explanation": "互い（たがい）berarti satu sama lain atau saling."
+      },
+      {
+        "id": "b63-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti memastikan atau memeriksa.",
+        "sentence": "出発する前に、時間をもう一度（ ___ ）ください。",
+        "answer": "確かめて",
+        "options": [
+          "確かめて",
+          "立ち上がって",
+          "助けて",
+          "過ごして"
+        ],
+        "explanation": "確かめる（たしかめる）berarti memastikan atau memeriksa."
+      }
+    ]
   }
 ]
