@@ -91,6 +91,7 @@ def main() -> int:
 
     example_results = []
     vocabulary_results = []
+    skipped_example_suggestions = []
     automatic_exact = 0
     automatic_spacing = 0
     automatic_spelling = 0
@@ -160,6 +161,29 @@ def main() -> int:
             "difference": difference,
             "surfaceCrossCheck": surface_check,
         })
+
+    # The exporter skips examples when Fude's reading index cannot resolve
+    # every kanji. Keep them visible in the report and ask Cutlet for a candidate
+    # whole-sentence romanization; this is a suggestion for review, not an
+    # automatic replacement of the source data.
+    for row in source.get("skipped", []):
+        surface = row.get("surface")
+        if not surface:
+            continue
+        try:
+            suggested_romaji = converter.romaji(surface)
+            skipped_example_suggestions.append({
+                **row,
+                "cutletRomajiSuggestion": suggested_romaji,
+                "suggestionStatus": "REVIEW_REQUIRED",
+            })
+        except Exception as error:
+            skipped_example_suggestions.append({
+                **row,
+                "cutletRomajiSuggestion": None,
+                "suggestionStatus": "REFERENCE_ERROR",
+                "error": str(error),
+            })
 
     for row in source.get("vocabulary", []):
         kana = row.get("kana")
@@ -234,6 +258,7 @@ def main() -> int:
         "curatedVocabularySurfaceCrossCheck": vocabulary_surface_checks,
         "curatedVocabularySkipped": vocabulary_skipped,
         "examplesSkippedByExporter": source.get("metrics", {}).get("skippedExamples", 0),
+        "skippedExamplesWithCutletSuggestion": len(skipped_example_suggestions),
     }
 
     report = {
@@ -244,6 +269,7 @@ def main() -> int:
         "automaticRomajiDifferences": example_results,
         "curatedVocabularyDifferences": vocabulary_results,
         "exporterSkippedExamples": source.get("skipped", []),
+        "skippedExampleCutletSuggestions": skipped_example_suggestions,
     }
     output_path.write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n",
@@ -266,6 +292,7 @@ def main() -> int:
     print("  Pemeriksaan tambahan dari tulisan kanji: " + json.dumps(vocabulary_surface_checks, ensure_ascii=False))
     print("Kosakata dilewati (placeholder/non-kana): " + str(vocabulary_skipped))
     print("Contoh dilewati exporter: " + str(summary["examplesSkippedByExporter"]))
+    print("Contoh yang mendapat saran Cutlet (perlu ditinjau): " + str(summary["skippedExamplesWithCutletSuggestion"]))
     print("Laporan lengkap: " + str(output_path))
 
     # This audit is a differential report, not an automatic verdict:
