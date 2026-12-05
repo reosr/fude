@@ -10,7 +10,7 @@ import { ArrowLeft, ArrowRight, RotateCcw, Play, Pause, CheckCircle2, Eye, EyeOf
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
-import verbTypeData from "../../data/verb-type-index.json";
+import verbTypeData from "../../data/kamus-kerja.json";
 import practicalVocabData from "@/data/practical-vocab.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
 import { buildVerbTypeMap, getVerbType, typeBadgeClass } from "../../components/verbType";
@@ -111,6 +111,7 @@ export default function Flashcard() {
   const [memorized, setMemorized] = useState<string[]>([]);
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
+  const [wordTypeFilter, setWordTypeFilter] = useState<"all" | "verbs" | "general">("all");
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
@@ -220,7 +221,16 @@ useEffect(() => {
           ? card.sources?.some((source) => source.type === "irodori")
           : card.sources?.some((source) => source.type === "practical" && (!categoryFilter || source.categoryId === categoryFilter))
   );
-  const filteredDeck = sourceDeck.filter((card) => !memorized.includes(getMemorizedVocabKey(card)));
+  const isVerbCard = (card: VocabItem) =>
+    getVerbType(verbTypeMap, card.kanji, card.kana, card.romaji) !== undefined;
+  const verbDeck = sourceDeck.filter(isVerbCard);
+  const generalDeck = sourceDeck.filter((card) => !isVerbCard(card));
+  const typeFilteredDeck = wordTypeFilter === "verbs"
+    ? verbDeck
+    : wordTypeFilter === "general"
+      ? generalDeck
+      : sourceDeck;
+  const filteredDeck = typeFilteredDeck.filter((card) => !memorized.includes(getMemorizedVocabKey(card)));
   const safeCurrentIndex = filteredDeck.length > 0
     ? currentIndex % filteredDeck.length
     : 0;
@@ -266,6 +276,19 @@ useEffect(() => {
               : "Semua kartu di jalur ini sudah kamu hafal! Hebat!"}
       </p>
       <div className="flex flex-wrap items-center justify-center gap-2">
+        {wordTypeFilter !== "all" && (
+          <button
+            type="button"
+            onClick={() => {
+              setWordTypeFilter("all");
+              setCurrentIndex(0);
+              setIsFlipped(false);
+            }}
+            className="rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
+          >
+            Tampilkan semua jenis kata
+          </button>
+        )}
         {categoryFilter && (
           <button
             type="button"
@@ -413,6 +436,31 @@ useEffect(() => {
           ))}
         </div>
       )}
+
+      <div className="w-full max-w-md flex flex-wrap gap-2 relative z-20">
+        {([
+          { key: "all", label: "Semua tipe", count: sourceDeck.length },
+          { key: "verbs", label: "Kata kerja", count: verbDeck.length },
+          { key: "general", label: "Kosakata umum", count: generalDeck.length },
+        ] as const).map((filter) => (
+          <button
+            key={filter.key}
+            type="button"
+            onClick={() => {
+              setWordTypeFilter(filter.key);
+              setCurrentIndex(0);
+              setIsFlipped(false);
+            }}
+            className={`rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
+              wordTypeFilter === filter.key
+                ? "border-[#B8860B]/60 bg-[#B8860B]/15 text-[#E7C46A]"
+                : "border-[#33312E] bg-[#1E1D1B]/80 text-[#A3A099] hover:text-[#EAE6DD]"
+            }`}
+          >
+            {filter.label} ({filter.count})
+          </button>
+        ))}
+      </div>
 
       <div className="w-full max-w-md flex justify-between items-center text-xs font-bold text-[#A3A099] mt-1 md:mt-4 relative z-20">
         <span>ANTRIAN {safeCurrentIndex + 1} DARI {filteredDeck.length} KARTU</span>
