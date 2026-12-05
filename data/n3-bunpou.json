@@ -7570,6 +7570,12 @@
     ],
     "vocab": [
       {
+        "kanji": "愛する",
+        "kana": "あいする",
+        "romaji": "ai suru",
+        "meaning": "mencintai; menyayangi"
+      },
+      {
         "kanji": "諦める",
         "kana": "あきらめる",
         "romaji": "akirameru",
@@ -7748,12 +7754,6 @@
         "kana": "いだく",
         "romaji": "idaku",
         "meaning": "memeluk; menyimpan perasaan atau harapan"
-      },
-      {
-        "kanji": "愛する",
-        "kana": "あいする",
-        "romaji": "ai suru",
-        "meaning": "mencintai; menyayangi"
       },
       {
         "kanji": "至る",
