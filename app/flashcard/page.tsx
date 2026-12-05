@@ -110,7 +110,7 @@ export default function Flashcard() {
   
   const [memorized, setMemorized] = useState<string[]>([]);
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
-  const [sourceFilter, setSourceFilter] = useState<VocabTrack | "practical">("minna");
+  const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
@@ -214,9 +214,11 @@ useEffect(() => {
   const sourceDeck = deck.filter((card) =>
     sourceFilter === "minna"
       ? card.sources?.some((source) => source.type === "minna")
-      : sourceFilter === "irodori"
-        ? card.sources?.some((source) => source.type === "irodori")
-        : card.sources?.some((source) => source.type === "practical" && (!categoryFilter || source.categoryId === categoryFilter))
+      : sourceFilter === "n3"
+        ? card.sources?.some((source) => source.type === "n3")
+        : sourceFilter === "irodori"
+          ? card.sources?.some((source) => source.type === "irodori")
+          : card.sources?.some((source) => source.type === "practical" && (!categoryFilter || source.categoryId === categoryFilter))
   );
   const filteredDeck = sourceDeck.filter((card) => !memorized.includes(getMemorizedVocabKey(card)));
   const safeCurrentIndex = filteredDeck.length > 0
@@ -388,6 +390,7 @@ useEffect(() => {
         <div className="w-full max-w-md flex flex-wrap gap-2 relative z-20">
           {([
             { key: "minna", label: "Minna no Nihongo" },
+            { key: "n3", label: "N3" },
             { key: "irodori", label: "Irodori" },
           ] as const).map((tab) => (
             <button
@@ -395,7 +398,7 @@ useEffect(() => {
               type="button"
               onClick={() => {
                 setSourceFilter(tab.key);
-                setActiveVocabularyTrack(tab.key);
+                if (tab.key !== "n3") setActiveVocabularyTrack(tab.key);
                 setCurrentIndex(0);
                 setIsFlipped(false);
               }}
