@@ -2,7 +2,7 @@
 
 import { getFudeProfile, saveFudeProfile } from "./gamification";
 
-export type VocabTrack = "minna" | "irodori";
+export type VocabTrack = "minna" | "irodori" | "n3";
 export type IrodoriCourseId =
   | "starter"
   | "elementary-1"
