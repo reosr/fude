@@ -261,6 +261,7 @@ type ProcessedRomajiRubySpan = RomajiRubySpan & { atomic: boolean };
 const ROMAJI_FORCED_COMPOUND_SURFACES = [
   "何階",
   "何曜日",
+  "今日中",
   "十歳",
   "誕生日",
   "間に合",
