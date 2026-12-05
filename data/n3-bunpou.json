@@ -10762,8 +10762,7 @@
           "愛情",
           "握手",
           "笑顔",
-          "おしゃべり",
-          "祝い"
+          "おしゃべり"
         ],
         "collocations": [
           {
@@ -10805,7 +10804,6 @@
           "誤り",
           "異常",
           "違反",
-          "依頼",
           "汚染"
         ],
         "collocations": [
@@ -11344,7 +11342,6 @@
         "explanation": "学習 menekankan proses belajar, sedangkan 学問 lebih dekat dengan bidang ilmu atau kajian akademis. 科目 adalah mata pelajaran atau mata kuliah, dan 学期 adalah periode semester.",
         "focusWords": [
           "学習",
-          "学問",
           "科目",
           "学期",
           "教授",
@@ -11387,12 +11384,11 @@
         "title": "Perusahaan dan keuangan",
         "explanation": "価格 adalah harga atau nilai jual barang. 会計 dapat menunjuk pada pembayaran maupun bidang akuntansi. 供給 berarti pasokan, sedangkan 金融 berhubungan dengan kegiatan keuangan.",
         "focusWords": [
-          "会計",
           "価格",
-          "株",
+          "会計",
           "企業",
-          "管理",
           "供給",
+          "管理",
           "金融"
         ],
         "collocations": [
@@ -11933,8 +11929,7 @@
           "具体",
           "区別",
           "見当",
-          "計算",
-          "構成"
+          "計算"
         ],
         "collocations": [
           {
@@ -11977,8 +11972,7 @@
           "劇",
           "劇場",
           "講演",
-          "交際",
-          "故郷"
+          "交際"
         ],
         "collocations": [
           {
@@ -12518,10 +12512,6 @@
           "支給",
           "支出",
           "支払",
-          "失業",
-          "事務",
-          "商売",
-          "消費",
           "職業"
         ],
         "collocations": [
@@ -12565,10 +12555,7 @@
           "住宅",
           "収穫",
           "新鮮",
-          "睡眠",
-          "指導",
-          "信用",
-          "信頼"
+          "睡眠"
         ],
         "collocations": [
           {
@@ -13108,9 +13095,7 @@
           "すなわち",
           "そこで",
           "それでも",
-          "それとも",
-          "それぞれ",
-          "既に"
+          "それとも"
         ],
         "collocations": [
           {
@@ -13150,13 +13135,9 @@
         "explanation": "生物 berarti makhluk hidup, sedangkan 生命 menekankan kehidupan atau nyawa. 絶滅 berarti kepunahan suatu jenis makhluk hidup. 節約 adalah tindakan menghemat, sementara 清潔 menggambarkan keadaan bersih dan higienis.",
         "focusWords": [
           "生物",
-          "生命",
           "絶滅",
           "節約",
-          "清潔",
-          "政府",
-          "全国",
-          "世間"
+          "清潔"
         ],
         "collocations": [
           {
@@ -13696,10 +13677,7 @@
           "通学",
           "通行",
           "通過",
-          "通信",
-          "定期",
-          "停留所",
-          "鉄道"
+          "通信"
         ],
         "collocations": [
           {
@@ -13725,8 +13703,8 @@
             "translation": "Karena ada pekerjaan konstruksi, jalan ini dilarang dilalui pada malam hari."
           },
           {
-            "kanji": "電車は次の駅を<ruby>通過<rt>つうか</rt></ruby>するので、降りる人は注意してください。",
-            "translation": "Kereta akan melewati stasiun berikutnya, jadi penumpang yang hendak turun harap berhati-hati."
+            "kanji": "この電車は次の駅を<ruby>通過<rt>つうか</rt></ruby>します。",
+            "translation": "Kereta ini akan melewati stasiun berikutnya tanpa berhenti."
           },
           {
             "kanji": "山の中では<ruby>通信<rt>つうしん</rt></ruby>が不安定になることがある。",
@@ -13742,7 +13720,6 @@
           "務め",
           "就く",
           "付き合い",
-          "繋ぐ",
           "伝統"
         ],
         "collocations": [
@@ -13765,12 +13742,12 @@
             "translation": "Kakak perempuan saya bekerja di sebuah penerbit di Tokyo."
           },
           {
-            "kanji": "私は今回のイベントで司会の<ruby>務<rt>つと</rt></ruby>めを担当する。",
+            "kanji": "私は今回のイベントで司会を<ruby>務<rt>つと</rt></ruby>める。",
             "translation": "Saya bertugas menjadi pembawa acara dalam kegiatan kali ini."
           },
           {
-            "kanji": "大学を卒業してから、銀行に<ruby>就<rt>つ</rt></ruby>いた。",
-            "translation": "Setelah lulus universitas, saya mulai bekerja di bank."
+            "kanji": "大学を卒業してから、銀行員の職に<ruby>就<rt>つ</rt></ruby>いた。",
+            "translation": "Setelah lulus universitas, saya mulai bekerja sebagai pegawai bank."
           },
           {
             "kanji": "地域の人々との<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>いを通じて、昔からの<ruby>伝統<rt>でんとう</rt></ruby>を学んだ。",
@@ -14283,9 +14260,7 @@
           "望む",
           "伸ばす",
           "計る",
-          "発見",
           "話し合う",
-          "販売",
           "分析"
         ],
         "collocations": [
@@ -14329,9 +14304,7 @@
           "微妙",
           "平等",
           "風景",
-          "雰囲気",
-          "普段",
-          "無事"
+          "雰囲気"
         ],
         "collocations": [
           {
@@ -14871,11 +14844,7 @@
           "任せる",
           "味方",
           "守る",
-          "命じる",
-          "命令",
-          "雇う",
-          "友人",
-          "友情"
+          "雇う"
         ],
         "collocations": [
           {
@@ -14916,10 +14885,7 @@
         "focusWords": [
           "まさか",
           "ますます",
-          "まるで",
-          "万一",
           "滅多に",
-          "やがて",
           "要するに"
         ],
         "collocations": [
@@ -15460,10 +15426,7 @@
           "議会",
           "作業",
           "作物",
-          "差別",
-          "支配",
-          "借金",
-          "境"
+          "差別"
         ],
         "collocations": [
           {
@@ -15504,16 +15467,13 @@
         "focusWords": [
           "作曲",
           "食卓",
-          "食物",
           "作法",
-          "宗教",
-          "上京",
-          "女優"
+          "上京"
         ],
         "collocations": [
           {
-            "phrase": "曲を作曲する",
-            "meaning": "menggubah lagu"
+            "phrase": "映画音楽を作曲する",
+            "meaning": "menggubah musik untuk film"
           },
           {
             "phrase": "食卓を囲む",
@@ -16049,8 +16009,7 @@
           "仲",
           "チーム",
           "仲間",
-          "知恵",
-          "直接"
+          "知恵"
         ],
         "collocations": [
           {
@@ -16093,9 +16052,7 @@
           "内容",
           "遅刻",
           "駐車",
-          "ところで",
-          "なぜなら",
-          "何とか"
+          "ところで"
         ],
         "collocations": [
           {
@@ -16634,10 +16591,7 @@
           "給料",
           "収入",
           "金額",
-          "現金",
-          "支店",
-          "材料",
-          "サービス"
+          "現金"
         ],
         "collocations": [
           {
@@ -16679,10 +16633,7 @@
           "雷",
           "河",
           "自然",
-          "咳",
-          "太陽",
-          "地平線",
-          "熱帯"
+          "咳"
         ],
         "collocations": [
           {
