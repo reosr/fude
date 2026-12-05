@@ -61,6 +61,7 @@ PREFERRED_ROMAJI_BY_KANA = {
     "ファイル": "fairu",
     "それはいいですね。": "sore wa ii desu ne.",
     "それはいけませんね。": "sore wa ikemasen ne.",
+    "うーん。": "uun.",
 }
 APPROVED_ROMAJI_VARIANTS_BY_KANA = {
     "しゅっちょう": {"shucchou"},
