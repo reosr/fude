@@ -43,6 +43,11 @@ const ROMAJI_PARTICLES = new Set([
 const ROMAJI_NI_COMPOUND_PARTICLES = new Set([
   "ついて", "とって", "よって", "よる", "対して", "対する", "関して", "関する",
   "おいて", "おける", "つれて", "わたって", "わたる",
+  // Batas partikel に harus tetap terlihat sebelum ungkapan tata bahasa:
+  // に際して → ni saishite; にあたって → ni atatte.
+  "際して", "際し", "あたって", "あたり", "応じて", "応じた",
+  "基づいて", "基づき", "伴って", "伴い", "向けて", "沿って",
+  "比べて", "加えて",
 ]);
 
 const ROMAJI_NON_OKURIGANA_TOKENS = new Set([
@@ -447,6 +452,26 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
 
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
+
+      // にかかわらず: Intl.Segmenter dapat memecah akhiran menjadi
+      // に・か・かわら・ず. Pertahankan pola sebagai "ni kakawarazu".
+      if (
+        surface === "に" &&
+        raw[index + 1]?.segment === "か" &&
+        raw[index + 2]?.segment === "かわら" &&
+        raw[index + 3]?.segment === "ず"
+      ) {
+        const firstSuffix = raw[index + 1];
+        const lastSuffix = raw[index + 3];
+        pushToken("に", tokenStart, tokenEnd);
+        pushToken(
+          "かかわらず",
+          start + firstSuffix.index,
+          start + lastSuffix.index + lastSuffix.segment.length
+        );
+        index += 3;
+        continue;
+      }
 
       // 「だからこそ」は一語として結合せず、だから／こそを分ける。
       if (surface === "だからこそ") {
