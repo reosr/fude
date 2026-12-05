@@ -887,5 +887,318 @@
         "explanation": "助け合う berarti saling membantu. Kalimat memakai bentuk ajakan sopan 助け合いましょう."
       }
     ]
+  },
+  {
+    "bab": 58,
+    "questions": [
+      {
+        "id": "b58-g1",
+        "type": "grammar",
+        "question": "Pilih pola untuk menyatakan kebiasaan yang sengaja ditetapkan sendiri.",
+        "sentence": "毎日、日本語のニュースを聞くことに（ ___ ）。",
+        "answer": "しています",
+        "options": [
+          "しています",
+          "なっています",
+          "決まっています",
+          "あります"
+        ],
+        "explanation": "ことにしている menyatakan keputusan pribadi yang terus dijalankan sebagai kebiasaan."
+      },
+      {
+        "id": "b58-g2",
+        "type": "grammar",
+        "question": "Pilih pola untuk menyatakan aturan resmi yang berlaku.",
+        "sentence": "この学校では、教室で食べ物を食べないことに（ ___ ）。",
+        "answer": "なっています",
+        "options": [
+          "なっています",
+          "しています",
+          "しました",
+          "あります"
+        ],
+        "explanation": "ことになっている menyatakan ketentuan atau aturan yang berlaku, bukan kebiasaan pribadi."
+      },
+      {
+        "id": "b58-g3",
+        "type": "grammar",
+        "question": "Pilih bentuk yang berarti 'bukan berarti tidak bisa'.",
+        "sentence": "少し難しいですが、私にもできないことは（ ___ ）。",
+        "answer": "ありません",
+        "options": [
+          "ありません",
+          "しません",
+          "なりません",
+          "いません"
+        ],
+        "explanation": "できないことはありません berarti bukan berarti tidak bisa; masih ada kemungkinan untuk melakukannya."
+      },
+      {
+        "id": "b58-g4",
+        "type": "grammar",
+        "question": "Lengkapi kalimat dengan pola yang menyatakan hasil tetap sama betapapun besarnya usaha.",
+        "sentence": "いくら説明して（ ___ ）、彼は納得しなかった。",
+        "answer": "も",
+        "options": [
+          "も",
+          "ば",
+          "ので",
+          "から"
+        ],
+        "explanation": "いくら～ても menyatakan bahwa hasil tidak berubah meskipun usaha atau tingkatnya ditambah."
+      },
+      {
+        "id": "b58-g5",
+        "type": "grammar",
+        "question": "Pilih pola untuk menyatakan 'sekalipun hujan turun'.",
+        "sentence": "たとえ雨が降っ（ ___ ）、試合を続けます。",
+        "answer": "ても",
+        "options": [
+          "ても",
+          "ので",
+          "たら",
+          "から"
+        ],
+        "explanation": "たとえ～ても menyatakan bahwa keputusan atau hasil tetap berlaku sekalipun kondisi tersebut terjadi."
+      },
+      {
+        "id": "b58-g6",
+        "type": "grammar",
+        "question": "Pilih bentuk syarat minimum: 'asalkan ada waktu'.",
+        "sentence": "時間さえあれ（ ___ ）、手伝えます。",
+        "answer": "ば",
+        "options": [
+          "ば",
+          "ても",
+          "ので",
+          "なら"
+        ],
+        "explanation": "さえ～ば menekankan bahwa satu syarat minimum saja sudah cukup."
+      },
+      {
+        "id": "b58-g7",
+        "type": "grammar",
+        "question": "Pilih pola yang menegaskan bahwa pengalaman langsunglah yang membuat seseorang memahami.",
+        "sentence": "自分で使っ（ ___ ）、この道具の便利さが分かる。",
+        "answer": "てこそ",
+        "options": [
+          "てこそ",
+          "たばかり",
+          "ながら",
+          "ように"
+        ],
+        "explanation": "てこそ menegaskan bahwa hasil atau pemahaman baru dapat dicapai melalui tindakan tersebut."
+      },
+      {
+        "id": "b58-g8",
+        "type": "grammar",
+        "question": "Lengkapi pola yang menyatakan perasaan sangat kuat.",
+        "sentence": "試験の結果が心配で（ ___ ）。",
+        "answer": "たまらない",
+        "options": [
+          "たまらない",
+          "ごとに",
+          "向け",
+          "だらけ"
+        ],
+        "explanation": "心配でたまらない berarti sangat khawatir sampai sulit menahan perasaan tersebut."
+      },
+      {
+        "id": "b58-g9",
+        "type": "grammar",
+        "question": "Pilih kata yang menyatakan pengulangan pada setiap interval.",
+        "sentence": "この薬は四時間（ ___ ）に飲んでください。",
+        "answer": "ごと",
+        "options": [
+          "ごと",
+          "向き",
+          "だらけ",
+          "途中"
+        ],
+        "explanation": "四時間ごとに berarti setiap empat jam."
+      },
+      {
+        "id": "b58-g10",
+        "type": "grammar",
+        "question": "Pilih pola untuk menyatakan gejala ringan atau kecenderungan saat ini.",
+        "sentence": "最近、少し疲れ（ ___ ）です。",
+        "answer": "気味",
+        "options": [
+          "気味",
+          "だらけ",
+          "向け",
+          "ごと"
+        ],
+        "explanation": "疲れ気味 berarti agak lelah atau menunjukkan gejala kelelahan."
+      },
+      {
+        "id": "b58-g11",
+        "type": "grammar",
+        "question": "Pilih pola yang menyatakan sesuatu dipenuhi kesalahan.",
+        "sentence": "この文章は間違い（ ___ ）です。",
+        "answer": "だらけ",
+        "options": [
+          "だらけ",
+          "向き",
+          "ごと",
+          "気味"
+        ],
+        "explanation": "間違いだらけ berarti penuh dengan kesalahan dan biasanya bernada negatif."
+      },
+      {
+        "id": "b58-g12",
+        "type": "grammar",
+        "question": "Pilih kata untuk menyatakan buku yang cocok untuk pemula.",
+        "sentence": "これは初心者（ ___ ）の本です。",
+        "answer": "向き",
+        "options": [
+          "向き",
+          "向け",
+          "ごと",
+          "代わり"
+        ],
+        "explanation": "初心者向き berarti cocok untuk pemula."
+      },
+      {
+        "id": "b58-g13",
+        "type": "grammar",
+        "question": "Pilih kata untuk menyatakan panduan yang ditujukan bagi wisatawan.",
+        "sentence": "これは観光客（ ___ ）の案内です。",
+        "answer": "向け",
+        "options": [
+          "向け",
+          "向き",
+          "ごと",
+          "気味"
+        ],
+        "explanation": "観光客向け berarti informasi yang disiapkan khusus untuk wisatawan."
+      },
+      {
+        "id": "b58-g14",
+        "type": "grammar",
+        "question": "Pilih pola penyebab karena suatu perasaan terlalu kuat.",
+        "sentence": "うれしさの（ ___ ）、涙が出ました。",
+        "answer": "あまり",
+        "options": [
+          "あまり",
+          "ごと",
+          "向け",
+          "途中"
+        ],
+        "explanation": "うれしさのあまり berarti karena terlalu bahagia sampai menangis."
+      },
+      {
+        "id": "b58-g15",
+        "type": "grammar",
+        "question": "Pilih pola yang berarti 'mewakili kepala bagian'.",
+        "sentence": "部長に（ ___ ）、私が説明します。",
+        "answer": "代わって",
+        "options": [
+          "代わって",
+          "向けて",
+          "ごとに",
+          "比べて"
+        ],
+        "explanation": "部長に代わって berarti menggantikan atau mewakili kepala bagian."
+      },
+      {
+        "id": "b58-g16",
+        "type": "grammar",
+        "question": "Lengkapi rentang waktu yang batasnya bersifat perkiraan.",
+        "sentence": "夕方から夜（ ___ ）かけて、雨が降るでしょう。",
+        "answer": "に",
+        "options": [
+          "に",
+          "を",
+          "が",
+          "で"
+        ],
+        "explanation": "から～にかけて menyatakan rentang waktu atau wilayah yang kira-kira dari titik awal hingga akhir."
+      },
+      {
+        "id": "b58-g17",
+        "type": "grammar",
+        "question": "Pilih pola untuk memperkenalkan contoh utama lalu kelompok yang lebih luas.",
+        "sentence": "京都（ ___ ）、多くの町に古い寺があります。",
+        "answer": "をはじめ",
+        "options": [
+          "をはじめ",
+          "に対して",
+          "によって",
+          "にとって"
+        ],
+        "explanation": "をはじめ memperkenalkan contoh utama sebelum menyebut banyak contoh lain."
+      },
+      {
+        "id": "b58-g18",
+        "type": "grammar",
+        "question": "Pilih penghubung ketika kenyataan ternyata berlawanan dengan perkiraan.",
+        "sentence": "簡単だと思いました。ところ（ ___ ）、とても難しかったです。",
+        "answer": "が",
+        "options": [
+          "が",
+          "で",
+          "に",
+          "を"
+        ],
+        "explanation": "ところが memperkenalkan hasil yang tidak sesuai dengan dugaan sebelumnya."
+      },
+      {
+        "id": "b58-g19",
+        "type": "grammar",
+        "question": "Pilih penghubung yang memperkenalkan alasan atas pernyataan sebelumnya.",
+        "sentence": "私はこの町が好きです。なぜなら、静かで便利だ（ ___ ）です。",
+        "answer": "から",
+        "options": [
+          "から",
+          "ので",
+          "のに",
+          "まで"
+        ],
+        "explanation": "なぜなら biasanya diikuti alasan yang diakhiri からだ／からです."
+      },
+      {
+        "id": "b58-g20",
+        "type": "grammar",
+        "question": "Pilih pola yang menunjukkan kejadian terjadi saat proses belum selesai.",
+        "sentence": "駅へ行く（ ___ ）で、友達に会いました。",
+        "answer": "途中",
+        "options": [
+          "途中",
+          "結果",
+          "代わり",
+          "範囲"
+        ],
+        "explanation": "行く途中で berarti di tengah perjalanan menuju suatu tempat."
+      },
+      {
+        "id": "b58-g21",
+        "type": "grammar",
+        "question": "Pilih adverbia yang menegaskan 'tidak akan pernah lupa'.",
+        "sentence": "この約束を（ ___ ）忘れません。",
+        "answer": "決して",
+        "options": [
+          "決して",
+          "別に",
+          "およそ",
+          "たまたま"
+        ],
+        "explanation": "決して dipakai bersama bentuk negatif untuk penyangkalan atau janji yang kuat."
+      },
+      {
+        "id": "b58-g22",
+        "type": "grammar",
+        "question": "Pilih ungkapan percakapan yang berarti 'tidak terlalu terburu-buru'.",
+        "sentence": "（ ___ ）急いでいませんから、ゆっくり来てください。",
+        "answer": "別に",
+        "options": [
+          "別に",
+          "決して",
+          "たとえ",
+          "いくら"
+        ],
+        "explanation": "別に～ない berarti tidak terlalu atau tidak secara khusus; nuansanya bergantung pada konteks."
+      }
+    ]
   }
 ]
