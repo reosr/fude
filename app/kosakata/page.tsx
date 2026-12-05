@@ -299,7 +299,7 @@ export default function Kosakata() {
               type="button"
               onClick={() => {
                 setSourceFilter(tab.key);
-                if (tab.key !== "n3") setActiveVocabularyTrack(tab.key);
+                setActiveVocabularyTrack(tab.key);
                 setMemFilter("all");
               }}
               className={`rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
