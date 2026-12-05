@@ -156,8 +156,13 @@ export function resolveRomaji(
   allowAutomaticRomaji = true,
 ): string {
   const explicit = explicitRomaji?.trim();
-  if (explicit) return explicit;
-  return allowAutomaticRomaji ? automaticRomaji?.trim() ?? "" : "";
+  const automatic = automaticRomaji?.trim();
+
+  // Utamakan hasil dari teks Jepang + furigana agar ejaan dan spasi
+  // konsisten di semua halaman. Romaji manual tetap menjadi fallback
+  // ketika pembacaan otomatis tidak tersedia atau sengaja dinonaktifkan.
+  if (allowAutomaticRomaji && automatic) return automatic;
+  return explicit ?? "";
 }
 
 // Romanisasi satu potongan kana. Katakana digeser ke hiragana secara manual
