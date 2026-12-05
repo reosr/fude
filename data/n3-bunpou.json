@@ -10753,6 +10753,94 @@
         "romaji": "oyogi",
         "meaning": "renang; gerakan berenang"
       }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Perasaan dan hubungan",
+        "explanation": "愛情 adalah kasih sayang yang dirasakan atau diberikan; 笑顔 adalah ekspresi senyum; 握手 adalah tindakan berjabat tangan. Kata-kata ini membantu menjelaskan interaksi dan perasaan dalam kehidupan sehari-hari.",
+        "focusWords": [
+          "愛情",
+          "握手",
+          "笑顔",
+          "おしゃべり",
+          "祝い"
+        ],
+        "collocations": [
+          {
+            "phrase": "愛情を注ぐ",
+            "meaning": "mencurahkan kasih sayang"
+          },
+          {
+            "phrase": "握手を交わす",
+            "meaning": "saling berjabat tangan"
+          },
+          {
+            "phrase": "笑顔を見せる",
+            "meaning": "menunjukkan senyuman"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "祖母は孫に深い<ruby>愛情<rt>あいじょう</rt></ruby>を<ruby>注<rt>そそ</rt></ruby>いでいる。",
+            "translation": "Nenek mencurahkan kasih sayang yang besar kepada cucunya."
+          },
+          {
+            "kanji": "会議の前に、担当者と<ruby>握手<rt>あくしゅ</rt></ruby>を<ruby>交<rt>か</rt></ruby>わした。",
+            "translation": "Sebelum rapat, saya berjabat tangan dengan penanggung jawab."
+          },
+          {
+            "kanji": "彼女は私を見ると、ほっとしたような<ruby>笑顔<rt>えがお</rt></ruby>を見せた。",
+            "translation": "Saat melihat saya, dia menunjukkan senyuman lega."
+          },
+          {
+            "kanji": "久しぶりに会った友人と、近況についてゆっくりおしゃべりした。",
+            "translation": "Saya mengobrol santai tentang kabar terbaru dengan teman yang sudah lama tidak ditemui."
+          }
+        ]
+      },
+      {
+        "title": "Mengenali masalah",
+        "explanation": "誤り adalah kesalahan pada informasi atau tindakan; 異常 berarti keadaan tidak normal; 違反 berarti pelanggaran aturan. Kata-kata ini sering dipakai dalam petunjuk, laporan, atau situasi yang membutuhkan tindakan.",
+        "focusWords": [
+          "誤り",
+          "異常",
+          "違反",
+          "依頼",
+          "汚染"
+        ],
+        "collocations": [
+          {
+            "phrase": "誤りを訂正する",
+            "meaning": "memperbaiki kesalahan"
+          },
+          {
+            "phrase": "異常が見つかる",
+            "meaning": "ditemukan ketidaknormalan"
+          },
+          {
+            "phrase": "規則に違反する",
+            "meaning": "melanggar peraturan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "説明書に<ruby>誤<rt>あやま</rt></ruby>りを見つけたので、担当者に知らせた。",
+            "translation": "Karena menemukan kesalahan pada buku petunjuk, saya memberi tahu penanggung jawab."
+          },
+          {
+            "kanji": "機械に<ruby>異常<rt>いじょう</rt></ruby>が見つかったため、すぐに使用を中止した。",
+            "translation": "Karena ditemukan ketidaknormalan pada mesin, penggunaannya segera dihentikan."
+          },
+          {
+            "kanji": "交通規則に<ruby>違反<rt>いはん</rt></ruby>すると、事故につながることがある。",
+            "translation": "Melanggar peraturan lalu lintas terkadang dapat menyebabkan kecelakaan."
+          },
+          {
+            "kanji": "川の<ruby>汚染<rt>おせん</rt></ruby>を防ぐために、ごみを捨てないようにしましょう。",
+            "translation": "Untuk mencegah pencemaran sungai, mari jangan membuang sampah sembarangan."
+          }
+        ]
+      }
     ]
   },
   {
@@ -11248,6 +11336,97 @@
         "kana": "きんよう",
         "romaji": "kin'you",
         "meaning": "hari Jumat (bentuk singkat 金曜日)"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Belajar dan pendidikan",
+        "explanation": "学習 menekankan proses belajar, sedangkan 学問 lebih dekat dengan bidang ilmu atau kajian akademis. 科目 adalah mata pelajaran atau mata kuliah, dan 学期 adalah periode semester.",
+        "focusWords": [
+          "学習",
+          "学問",
+          "科目",
+          "学期",
+          "教授",
+          "学者"
+        ],
+        "collocations": [
+          {
+            "phrase": "学習を続ける",
+            "meaning": "melanjutkan proses belajar"
+          },
+          {
+            "phrase": "科目を選ぶ",
+            "meaning": "memilih mata pelajaran"
+          },
+          {
+            "phrase": "学期が始まる",
+            "meaning": "semester dimulai"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "毎日少しずつ<ruby>学習<rt>がくしゅう</rt></ruby>を続けることが大切です。",
+            "translation": "Penting untuk melanjutkan belajar sedikit demi sedikit setiap hari."
+          },
+          {
+            "kanji": "大学では、自分の興味に合わせて<ruby>科目<rt>かもく</rt></ruby>を選ぶことができる。",
+            "translation": "Di universitas, kita dapat memilih mata kuliah sesuai minat sendiri."
+          },
+          {
+            "kanji": "新しい<ruby>学期<rt>がっき</rt></ruby>が始まる前に、必要な本をそろえた。",
+            "translation": "Saya menyiapkan buku-buku yang diperlukan sebelum semester baru dimulai."
+          },
+          {
+            "kanji": "その<ruby>教授<rt>きょうじゅ</rt></ruby>は長年、日本の歴史を研究している<ruby>学者<rt>がくしゃ</rt></ruby>です。",
+            "translation": "Profesor itu adalah ilmuwan yang telah meneliti sejarah Jepang selama bertahun-tahun."
+          }
+        ]
+      },
+      {
+        "title": "Perusahaan dan keuangan",
+        "explanation": "価格 adalah harga atau nilai jual barang. 会計 dapat menunjuk pada pembayaran maupun bidang akuntansi. 供給 berarti pasokan, sedangkan 金融 berhubungan dengan kegiatan keuangan.",
+        "focusWords": [
+          "会計",
+          "価格",
+          "株",
+          "企業",
+          "管理",
+          "供給",
+          "金融"
+        ],
+        "collocations": [
+          {
+            "phrase": "価格が上がる",
+            "meaning": "harga naik"
+          },
+          {
+            "phrase": "会計を済ませる",
+            "meaning": "menyelesaikan pembayaran"
+          },
+          {
+            "phrase": "商品の供給",
+            "meaning": "pasokan barang"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この商品の<ruby>価格<rt>かかく</rt></ruby>は、去年より少し高くなった。",
+            "translation": "Harga produk ini sedikit lebih tinggi daripada tahun lalu."
+          },
+          {
+            "kanji": "食事の後で、レジで<ruby>会計<rt>かいけい</rt></ruby>を済ませた。",
+            "translation": "Setelah makan, saya menyelesaikan pembayaran di kasir."
+          },
+          {
+            "kanji": "企業は商品の安定した<ruby>供給<rt>きょうきゅう</rt></ruby>を目指して、生産を<ruby>管理<rt>かんり</rt></ruby>している。",
+            "translation": "Perusahaan mengelola produksi untuk menjaga pasokan produk tetap stabil."
+          },
+          {
+            "kanji": "金融に関するニュースを毎朝確認している。",
+            "translation": "Saya memeriksa berita yang berkaitan dengan keuangan setiap pagi."
+          }
+        ]
       }
     ]
   },
@@ -11745,6 +11924,95 @@
         "romaji": "sainou",
         "meaning": "bakat; kemampuan alami"
       }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Menjelaskan gagasan",
+        "explanation": "具体 berarti konkret atau spesifik. 区別 dipakai untuk membedakan dua hal, sedangkan 見当 berarti perkiraan atau arah yang masuk akal. Gunakan kata-kata ini saat menyampaikan analisis dan kesimpulan.",
+        "focusWords": [
+          "具体",
+          "区別",
+          "見当",
+          "計算",
+          "構成"
+        ],
+        "collocations": [
+          {
+            "phrase": "具体的に説明する",
+            "meaning": "menjelaskan secara konkret"
+          },
+          {
+            "phrase": "違いを区別する",
+            "meaning": "membedakan perbedaannya"
+          },
+          {
+            "phrase": "見当をつける",
+            "meaning": "membuat perkiraan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "計画を実行する前に、必要な作業を<ruby>具体的<rt>ぐたいてき</rt></ruby>に説明してください。",
+            "translation": "Sebelum menjalankan rencana, jelaskan pekerjaan yang diperlukan secara konkret."
+          },
+          {
+            "kanji": "この二つの言葉は意味が似ているので、正しく<ruby>区別<rt>くべつ</rt></ruby>する必要がある。",
+            "translation": "Karena arti kedua kata ini mirip, kita perlu membedakannya dengan tepat."
+          },
+          {
+            "kanji": "地図を見ても場所が分からず、どの方向へ行けばいいか<ruby>見当<rt>けんとう</rt></ruby>がつかなかった。",
+            "translation": "Meskipun melihat peta, saya tidak tahu lokasinya dan tidak bisa memperkirakan arah yang harus dituju."
+          },
+          {
+            "kanji": "まず費用を<ruby>計算<rt>けいさん</rt></ruby>してから、全体の計画を考えましょう。",
+            "translation": "Mari hitung biayanya terlebih dahulu, lalu pikirkan rencana secara keseluruhan."
+          }
+        ]
+      },
+      {
+        "title": "Budaya dan seni",
+        "explanation": "芸術 mencakup seni secara luas, sedangkan 劇 dan 劇場 berhubungan dengan drama serta tempat pertunjukan. 講演 adalah ceramah atau kuliah umum, sedangkan 交際 menunjuk pada hubungan sosial atau pergaulan.",
+        "focusWords": [
+          "芸術",
+          "劇",
+          "劇場",
+          "講演",
+          "交際",
+          "故郷"
+        ],
+        "collocations": [
+          {
+            "phrase": "芸術を楽しむ",
+            "meaning": "menikmati seni"
+          },
+          {
+            "phrase": "講演を聞く",
+            "meaning": "mendengarkan ceramah"
+          },
+          {
+            "phrase": "交際が広い",
+            "meaning": "memiliki pergaulan yang luas"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この町では、伝統的な<ruby>芸術<rt>げいじゅつ</rt></ruby>を学べる教室が開かれている。",
+            "translation": "Di kota ini dibuka kelas untuk mempelajari seni tradisional."
+          },
+          {
+            "kanji": "週末に友人と<ruby>劇場<rt>げきじょう</rt></ruby>へ行き、新しい<ruby>劇<rt>げき</rt></ruby>を見た。",
+            "translation": "Akhir pekan lalu saya pergi ke teater bersama teman dan menonton drama baru."
+          },
+          {
+            "kanji": "大学で環境問題についての<ruby>講演<rt>こうえん</rt></ruby>を聞いた。",
+            "translation": "Saya mendengarkan ceramah tentang masalah lingkungan di universitas."
+          },
+          {
+            "kanji": "彼は仕事を通じて、さまざまな人と<ruby>交際<rt>こうさい</rt></ruby>するようになった。",
+            "translation": "Melalui pekerjaannya, dia mulai bergaul dengan berbagai macam orang."
+          }
+        ]
+      }
     ]
   },
   {
@@ -12240,6 +12508,100 @@
         "kana": "スタイル",
         "romaji": "sutairu",
         "meaning": "gaya; model"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Pekerjaan dan pembayaran",
+        "explanation": "支給 berarti pemberian seperti tunjangan, sedangkan 支出 adalah uang yang dikeluarkan. 支払 berarti pembayaran. 失業 berarti kehilangan pekerjaan atau keadaan menganggur.",
+        "focusWords": [
+          "支給",
+          "支出",
+          "支払",
+          "失業",
+          "事務",
+          "商売",
+          "消費",
+          "職業"
+        ],
+        "collocations": [
+          {
+            "phrase": "手当を支給する",
+            "meaning": "memberikan tunjangan"
+          },
+          {
+            "phrase": "支出を減らす",
+            "meaning": "mengurangi pengeluaran"
+          },
+          {
+            "phrase": "料金を支払う",
+            "meaning": "membayar biaya"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "会社は来月から、社員に通勤手当を<ruby>支給<rt>しきゅう</rt></ruby>する。",
+            "translation": "Mulai bulan depan, perusahaan akan memberikan tunjangan transportasi kepada karyawan."
+          },
+          {
+            "kanji": "毎月の<ruby>支出<rt>ししゅつ</rt></ruby>を記録すると、お金の使い方が分かりやすくなる。",
+            "translation": "Dengan mencatat pengeluaran bulanan, cara kita menggunakan uang menjadi lebih mudah dipahami."
+          },
+          {
+            "kanji": "公共料金は、毎月決められた日までに<ruby>支払<rt>しはら</rt></ruby>ってください。",
+            "translation": "Tolong bayar tagihan layanan umum paling lambat pada tanggal yang ditentukan setiap bulan."
+          },
+          {
+            "kanji": "父は長い間、同じ<ruby>職業<rt>しょくぎょう</rt></ruby>で働き続けている。",
+            "translation": "Ayah sudah lama terus bekerja di profesi yang sama."
+          }
+        ]
+      },
+      {
+        "title": "Warga, kesehatan, dan kualitas hidup",
+        "explanation": "住民 adalah orang yang tinggal di suatu wilayah. 住宅 menunjuk pada rumah atau bangunan tempat tinggal. 収穫 biasanya dipakai untuk hasil panen. 新鮮 berarti segar, sedangkan 睡眠 adalah tidur sebagai kebutuhan tubuh.",
+        "focusWords": [
+          "住民",
+          "住宅",
+          "収穫",
+          "新鮮",
+          "睡眠",
+          "指導",
+          "信用",
+          "信頼"
+        ],
+        "collocations": [
+          {
+            "phrase": "住民の意見",
+            "meaning": "pendapat warga"
+          },
+          {
+            "phrase": "新鮮な野菜",
+            "meaning": "sayuran segar"
+          },
+          {
+            "phrase": "十分な睡眠",
+            "meaning": "tidur yang cukup"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "町の<ruby>住民<rt>じゅうみん</rt></ruby>は、公園をきれいにする活動に参加した。",
+            "translation": "Warga kota ikut serta dalam kegiatan membersihkan taman."
+          },
+          {
+            "kanji": "この地域では、新しい<ruby>住宅<rt>じゅうたく</rt></ruby>が次々に建てられている。",
+            "translation": "Di wilayah ini, rumah-rumah baru terus dibangun satu demi satu."
+          },
+          {
+            "kanji": "農家の人たちは、秋の<ruby>収穫<rt>しゅうかく</rt></ruby>に向けて準備を進めている。",
+            "translation": "Para petani sedang melanjutkan persiapan untuk panen musim gugur."
+          },
+          {
+            "kanji": "健康を保つためには、<ruby>新鮮<rt>しんせん</rt></ruby>な食べ物と十分な<ruby>睡眠<rt>すいみん</rt></ruby>が大切です。",
+            "translation": "Untuk menjaga kesehatan, makanan segar dan tidur yang cukup sangat penting."
+          }
+        ]
       }
     ]
   },
@@ -12737,6 +13099,98 @@
         "romaji": "tachiagaru",
         "meaning": "berdiri; bangkit"
       }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Kata penghubung dan alur penjelasan",
+        "explanation": "すなわち memperjelas atau menyatakan kembali suatu hal dengan kata lain. したがって menyatakan akibat atau kesimpulan. それでも menunjukkan pertentangan, sedangkan それとも dipakai saat menawarkan pilihan dalam pertanyaan.",
+        "focusWords": [
+          "すなわち",
+          "そこで",
+          "それでも",
+          "それとも",
+          "それぞれ",
+          "既に"
+        ],
+        "collocations": [
+          {
+            "phrase": "すなわち〜ということだ",
+            "meaning": "dengan kata lain, artinya ..."
+          },
+          {
+            "phrase": "したがって、〜",
+            "meaning": "oleh karena itu, ..."
+          },
+          {
+            "phrase": "それとも〜",
+            "meaning": "atau ... (pilihan)"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この商品は再利用できる。<ruby>すなわち</ruby>、何度も使えるということだ。",
+            "translation": "Produk ini dapat digunakan kembali. Dengan kata lain, produk ini bisa dipakai berkali-kali."
+          },
+          {
+            "kanji": "電車が止まっている。<ruby>したがって</ruby>、別の交通手段を探さなければならない。",
+            "translation": "Kereta sedang berhenti beroperasi. Oleh karena itu, kita harus mencari sarana transportasi lain."
+          },
+          {
+            "kanji": "道に迷ってしまった。<ruby>そこで</ruby>、近くの人に駅への行き方を聞いた。",
+            "translation": "Saya tersesat. Karena itu, saya bertanya kepada orang di dekat situ tentang jalan ke stasiun."
+          },
+          {
+            "kanji": "今日は忙しい。<ruby>それでも</ruby>、約束した時間には必ず行きます。",
+            "translation": "Hari ini saya sibuk. Meskipun begitu, saya pasti datang pada waktu yang sudah dijanjikan."
+          }
+        ]
+      },
+      {
+        "title": "Lingkungan dan kehidupan",
+        "explanation": "生物 berarti makhluk hidup, sedangkan 生命 menekankan kehidupan atau nyawa. 絶滅 berarti kepunahan suatu jenis makhluk hidup. 節約 adalah tindakan menghemat, sementara 清潔 menggambarkan keadaan bersih dan higienis.",
+        "focusWords": [
+          "生物",
+          "生命",
+          "絶滅",
+          "節約",
+          "清潔",
+          "政府",
+          "全国",
+          "世間"
+        ],
+        "collocations": [
+          {
+            "phrase": "生物の種類",
+            "meaning": "jenis-jenis makhluk hidup"
+          },
+          {
+            "phrase": "絶滅の危機",
+            "meaning": "ancaman kepunahan"
+          },
+          {
+            "phrase": "水を節約する",
+            "meaning": "menghemat air"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この森には、珍しい<ruby>生物<rt>せいぶつ</rt></ruby>が数多く生息している。",
+            "translation": "Di hutan ini hidup banyak makhluk hidup yang langka."
+          },
+          {
+            "kanji": "環境の変化によって、多くの動物が<ruby>絶滅<rt>ぜつめつ</rt></ruby>の危機に直面している。",
+            "translation": "Akibat perubahan lingkungan, banyak hewan menghadapi ancaman kepunahan."
+          },
+          {
+            "kanji": "水不足に備えて、家庭でも水を<ruby>節約<rt>せつやく</rt></ruby>する必要がある。",
+            "translation": "Untuk menghadapi kekurangan air, rumah tangga juga perlu menghemat air."
+          },
+          {
+            "kanji": "食品を扱う場所では、いつも手や道具を<ruby>清潔<rt>せいけつ</rt></ruby>にしておきましょう。",
+            "translation": "Di tempat yang menangani makanan, mari selalu menjaga kebersihan tangan dan peralatan."
+          }
+        ]
+      }
     ]
   },
   {
@@ -13232,6 +13686,97 @@
         "kana": "ながれ",
         "romaji": "nagare",
         "meaning": "aliran; arus; jalannya suatu proses"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Transportasi dan komunikasi",
+        "explanation": "通学 berarti perjalanan rutin ke sekolah, sedangkan 通行 menunjuk pada lalu lintas atau kegiatan melintas. 通過 berarti melewati suatu tempat atau tahap. 通信 digunakan untuk komunikasi atau pengiriman informasi.",
+        "focusWords": [
+          "通学",
+          "通行",
+          "通過",
+          "通信",
+          "定期",
+          "停留所",
+          "鉄道"
+        ],
+        "collocations": [
+          {
+            "phrase": "通学に時間がかかる",
+            "meaning": "perjalanan ke sekolah memakan waktu"
+          },
+          {
+            "phrase": "通行を禁止する",
+            "meaning": "melarang lalu lintas melintas"
+          },
+          {
+            "phrase": "通信が途切れる",
+            "meaning": "komunikasi terputus"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "弟は毎朝バスで<ruby>通学<rt>つうがく</rt></ruby>している。",
+            "translation": "Adik laki-laki saya pergi ke sekolah dengan bus setiap pagi."
+          },
+          {
+            "kanji": "工事のため、この道路は夜間の<ruby>通行<rt>つうこう</rt></ruby>が禁止されている。",
+            "translation": "Karena ada pekerjaan konstruksi, jalan ini dilarang dilalui pada malam hari."
+          },
+          {
+            "kanji": "電車は次の駅を<ruby>通過<rt>つうか</rt></ruby>するので、降りる人は注意してください。",
+            "translation": "Kereta akan melewati stasiun berikutnya, jadi penumpang yang hendak turun harap berhati-hati."
+          },
+          {
+            "kanji": "山の中では<ruby>通信<rt>つうしん</rt></ruby>が不安定になることがある。",
+            "translation": "Di daerah pegunungan, komunikasi terkadang menjadi tidak stabil."
+          }
+        ]
+      },
+      {
+        "title": "Pekerjaan, peran, dan hubungan",
+        "explanation": "勤め dan 務め sama-sama dibaca つとめ, tetapi pemakaiannya berbeda. 勤め biasanya berarti pekerjaan atau tempat seseorang bekerja. 務め berarti tugas, kewajiban, atau peran yang harus dijalankan. 就く berarti mulai menempati jabatan atau pekerjaan.",
+        "focusWords": [
+          "勤め",
+          "務め",
+          "就く",
+          "付き合い",
+          "繋ぐ",
+          "伝統"
+        ],
+        "collocations": [
+          {
+            "phrase": "会社に勤める",
+            "meaning": "bekerja di perusahaan"
+          },
+          {
+            "phrase": "役目を務める",
+            "meaning": "menjalankan suatu peran"
+          },
+          {
+            "phrase": "仕事に就く",
+            "meaning": "mulai bekerja atau menempati pekerjaan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "姉は東京の出版社に<ruby>勤<rt>つと</rt></ruby>めている。",
+            "translation": "Kakak perempuan saya bekerja di sebuah penerbit di Tokyo."
+          },
+          {
+            "kanji": "私は今回のイベントで司会の<ruby>務<rt>つと</rt></ruby>めを担当する。",
+            "translation": "Saya bertugas menjadi pembawa acara dalam kegiatan kali ini."
+          },
+          {
+            "kanji": "大学を卒業してから、銀行に<ruby>就<rt>つ</rt></ruby>いた。",
+            "translation": "Setelah lulus universitas, saya mulai bekerja di bank."
+          },
+          {
+            "kanji": "地域の人々との<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>いを通じて、昔からの<ruby>伝統<rt>でんとう</rt></ruby>を学んだ。",
+            "translation": "Melalui hubungan dengan warga setempat, saya mempelajari tradisi yang sudah ada sejak dahulu."
+          }
+        ]
       }
     ]
   },
@@ -13729,6 +14274,98 @@
         "romaji": "hou",
         "meaning": "sisi; arah; pihak"
       }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Aktivitas dan proses kerja",
+        "explanation": "望む berarti menginginkan atau berharap. 伸ばす dapat berarti memanjangkan secara fisik maupun mengembangkan kemampuan. 計る dipakai untuk mengukur atau menakar. 話し合う berarti berdiskusi bersama, sementara 分析 adalah proses menelaah sesuatu secara sistematis.",
+        "focusWords": [
+          "望む",
+          "伸ばす",
+          "計る",
+          "発見",
+          "話し合う",
+          "販売",
+          "分析"
+        ],
+        "collocations": [
+          {
+            "phrase": "成績を伸ばす",
+            "meaning": "meningkatkan nilai"
+          },
+          {
+            "phrase": "時間を計る",
+            "meaning": "mengukur waktu"
+          },
+          {
+            "phrase": "問題点を分析する",
+            "meaning": "menganalisis masalah"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "彼女は将来、海外で働くことを<ruby>望<rt>のぞ</rt></ruby>んでいる。",
+            "translation": "Dia berharap dapat bekerja di luar negeri pada masa depan."
+          },
+          {
+            "kanji": "毎日練習すれば、少しずつ日本語の力を<ruby>伸<rt>の</rt></ruby>ばすことができる。",
+            "translation": "Jika berlatih setiap hari, kemampuan bahasa Jepang dapat dikembangkan sedikit demi sedikit."
+          },
+          {
+            "kanji": "料理を始める前に、材料の重さを<ruby>計<rt>はか</rt></ruby>っておいた。",
+            "translation": "Sebelum mulai memasak, saya mengukur berat bahan-bahannya."
+          },
+          {
+            "kanji": "会議では全員で問題について<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>い、原因を<ruby>分析<rt>ぶんせき</rt></ruby>した。",
+            "translation": "Dalam rapat, semua orang berdiskusi tentang masalah tersebut dan menganalisis penyebabnya."
+          }
+        ]
+      },
+      {
+        "title": "Penilaian dan suasana",
+        "explanation": "否定 berarti menyangkal atau menyatakan bahwa sesuatu tidak benar. 微妙 menggambarkan perbedaan yang halus atau situasi yang sulit dinilai dengan tegas. 平等 berarti setara atau adil. 雰囲気 adalah suasana yang terasa di suatu tempat atau kelompok.",
+        "focusWords": [
+          "否定",
+          "微妙",
+          "平等",
+          "風景",
+          "雰囲気",
+          "普段",
+          "無事"
+        ],
+        "collocations": [
+          {
+            "phrase": "意見を否定する",
+            "meaning": "menyangkal pendapat"
+          },
+          {
+            "phrase": "平等に扱う",
+            "meaning": "memperlakukan secara setara"
+          },
+          {
+            "phrase": "雰囲気が変わる",
+            "meaning": "suasana berubah"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "相手の意見をすぐに<ruby>否定<rt>ひてい</rt></ruby>せず、まず理由を聞いてみましょう。",
+            "translation": "Jangan langsung menyangkal pendapat orang lain; dengarkan alasannya terlebih dahulu."
+          },
+          {
+            "kanji": "二つの色はよく似ているが、明るさが少し<ruby>微妙<rt>びみょう</rt></ruby>に違う。",
+            "translation": "Kedua warna itu mirip, tetapi tingkat kecerahannya sedikit berbeda."
+          },
+          {
+            "kanji": "学校では、すべての生徒を<ruby>平等<rt>びょうどう</rt></ruby>に扱うことが大切だ。",
+            "translation": "Di sekolah, penting untuk memperlakukan semua siswa secara setara."
+          },
+          {
+            "kanji": "窓から見える山の<ruby>風景<rt>ふうけい</rt></ruby>が、部屋の<ruby>雰囲気<rt>ふんいき</rt></ruby>を明るくしている。",
+            "translation": "Pemandangan gunung dari jendela membuat suasana ruangan terasa lebih cerah."
+          }
+        ]
+      }
     ]
   },
   {
@@ -14224,6 +14861,99 @@
         "kana": "りょうきん",
         "romaji": "ryoukin",
         "meaning": "biaya; tarif; ongkos"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Hubungan, tanggung jawab, dan peran",
+        "explanation": "任せる berarti mempercayakan pekerjaan atau keputusan kepada orang lain. 味方 adalah pihak yang mendukung. 守る dapat berarti melindungi maupun mematuhi aturan. 雇う berarti mempekerjakan seseorang.",
+        "focusWords": [
+          "任せる",
+          "味方",
+          "守る",
+          "命じる",
+          "命令",
+          "雇う",
+          "友人",
+          "友情"
+        ],
+        "collocations": [
+          {
+            "phrase": "仕事を任せる",
+            "meaning": "mempercayakan pekerjaan"
+          },
+          {
+            "phrase": "規則を守る",
+            "meaning": "mematuhi peraturan"
+          },
+          {
+            "phrase": "人を雇う",
+            "meaning": "mempekerjakan orang"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この仕事は経験のある先輩に<ruby>任<rt>まか</rt></ruby>せたほうがいい。",
+            "translation": "Sebaiknya pekerjaan ini dipercayakan kepada senior yang berpengalaman."
+          },
+          {
+            "kanji": "困ったとき、友人がいつも私の<ruby>味方<rt>みかた</rt></ruby>になってくれる。",
+            "translation": "Saat mengalami kesulitan, teman selalu berada di pihak saya."
+          },
+          {
+            "kanji": "安全のために、決められた規則を<ruby>守<rt>まも</rt></ruby>ってください。",
+            "translation": "Demi keselamatan, harap patuhi peraturan yang sudah ditetapkan."
+          },
+          {
+            "kanji": "会社は新しい店を開くために、スタッフを何人か<ruby>雇<rt>やと</rt></ruby>った。",
+            "translation": "Perusahaan mempekerjakan beberapa staf untuk membuka toko baru."
+          }
+        ]
+      },
+      {
+        "title": "Nuansa dan penekanan",
+        "explanation": "まさか menunjukkan keterkejutan atau ketidakpercayaan terhadap sesuatu yang tidak disangka. ますます berarti semakin meningkat. 滅多に biasanya dipakai bersama bentuk negatif untuk menyatakan sesuatu yang jarang terjadi. 要するに merangkum inti penjelasan.",
+        "focusWords": [
+          "まさか",
+          "ますます",
+          "まるで",
+          "万一",
+          "滅多に",
+          "やがて",
+          "要するに"
+        ],
+        "collocations": [
+          {
+            "phrase": "ますます忙しくなる",
+            "meaning": "semakin sibuk"
+          },
+          {
+            "phrase": "滅多に〜ない",
+            "meaning": "jarang sekali ..."
+          },
+          {
+            "phrase": "要するに〜",
+            "meaning": "singkatnya ..."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>まさか</ruby>彼が今日来るとは思わなかった。",
+            "translation": "Saya sama sekali tidak menyangka dia akan datang hari ini."
+          },
+          {
+            "kanji": "この町は観光客が増えて、<ruby>ますます</ruby>にぎやかになっている。",
+            "translation": "Wisatawan di kota ini bertambah dan suasananya semakin ramai."
+          },
+          {
+            "kanji": "私は忙しいので、平日の昼間に映画を見ることは<ruby>滅多<rt>めった</rt></ruby>にない。",
+            "translation": "Karena sibuk, saya jarang menonton film pada siang hari di hari kerja."
+          },
+          {
+            "kanji": "<ruby>要<rt>よう</rt></ruby>するに、準備を早く始めれば問題を減らせるということです。",
+            "translation": "Singkatnya, jika persiapan dimulai lebih awal, masalah dapat dikurangi."
+          }
+        ]
       }
     ]
   },
@@ -14721,6 +15451,98 @@
         "romaji": "ondan",
         "meaning": "hangat; kehangatan iklim"
       }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Masyarakat dan pekerjaan",
+        "explanation": "議会 adalah lembaga perwakilan atau parlemen. 作業 adalah pekerjaan atau proses untuk menyelesaikan sesuatu. 作物 berarti tanaman hasil pertanian. 差別 berarti perlakuan tidak adil terhadap orang atau kelompok.",
+        "focusWords": [
+          "議会",
+          "作業",
+          "作物",
+          "差別",
+          "支配",
+          "借金",
+          "境"
+        ],
+        "collocations": [
+          {
+            "phrase": "議会で話し合う",
+            "meaning": "membahas dalam sidang dewan"
+          },
+          {
+            "phrase": "作業を進める",
+            "meaning": "melanjutkan pekerjaan"
+          },
+          {
+            "phrase": "差別をなくす",
+            "meaning": "menghapus diskriminasi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "新しい条例について、<ruby>議会<rt>ぎかい</rt></ruby>で話し合いが行われた。",
+            "translation": "Pembahasan mengenai peraturan daerah yang baru dilakukan di dewan."
+          },
+          {
+            "kanji": "工場では安全を確認してから、次の<ruby>作業<rt>さぎょう</rt></ruby>を始める。",
+            "translation": "Di pabrik, pekerjaan berikutnya dimulai setelah keselamatan diperiksa."
+          },
+          {
+            "kanji": "この地域では、米や野菜などの<ruby>作物<rt>さくもつ</rt></ruby>が育てられている。",
+            "translation": "Di wilayah ini, tanaman pangan seperti padi dan sayuran dibudidayakan."
+          },
+          {
+            "kanji": "学校では、国籍や文化による<ruby>差別<rt>さべつ</rt></ruby>をなくすための教育を行っている。",
+            "translation": "Sekolah mengadakan pendidikan untuk menghapus diskriminasi berdasarkan kewarganegaraan dan budaya."
+          }
+        ]
+      },
+      {
+        "title": "Budaya dan kebiasaan",
+        "explanation": "作曲 berarti menggubah musik. 食卓 adalah meja makan, sedangkan 食物 berarti makanan atau bahan pangan secara umum. 作法 menunjuk pada tata krama atau cara melakukan sesuatu dengan sopan.",
+        "focusWords": [
+          "作曲",
+          "食卓",
+          "食物",
+          "作法",
+          "宗教",
+          "上京",
+          "女優"
+        ],
+        "collocations": [
+          {
+            "phrase": "曲を作曲する",
+            "meaning": "menggubah lagu"
+          },
+          {
+            "phrase": "食卓を囲む",
+            "meaning": "berkumpul mengelilingi meja makan"
+          },
+          {
+            "phrase": "作法を学ぶ",
+            "meaning": "mempelajari tata krama"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "彼は映画やドラマの音楽を<ruby>作曲<rt>さっきょく</rt></ruby>している。",
+            "translation": "Dia menggubah musik untuk film dan drama."
+          },
+          {
+            "kanji": "家族全員で<ruby>食卓<rt>しょくたく</rt></ruby>を囲み、夕食を楽しんだ。",
+            "translation": "Seluruh keluarga berkumpul di meja makan dan menikmati makan malam."
+          },
+          {
+            "kanji": "日本の伝統的な<ruby>作法<rt>さほう</rt></ruby>を学ぶために、茶道の教室に通っている。",
+            "translation": "Saya mengikuti kelas upacara minum teh untuk mempelajari tata krama tradisional Jepang."
+          },
+          {
+            "kanji": "東京へ<ruby>上京<rt>じょうきょう</rt></ruby>したとき、初めて一人で生活を始めた。",
+            "translation": "Ketika pergi ke Tokyo, saya mulai hidup mandiri untuk pertama kalinya."
+          }
+        ]
+      }
     ]
   },
   {
@@ -15216,6 +16038,98 @@
         "romaji": "nendai",
         "meaning": "dekade; kurun waktu; era"
       }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Hubungan sosial dan kerja sama",
+        "explanation": "担当 berarti bagian atau tugas yang menjadi tanggung jawab seseorang. 頼る berarti mengandalkan seseorang atau sesuatu. 仲 menunjukkan hubungan atau keakraban, sedangkan チーム dan 仲間 dipakai untuk membicarakan kelompok dan rekan.",
+        "focusWords": [
+          "担当",
+          "頼る",
+          "仲",
+          "チーム",
+          "仲間",
+          "知恵",
+          "直接"
+        ],
+        "collocations": [
+          {
+            "phrase": "仕事を担当する",
+            "meaning": "bertanggung jawab atas pekerjaan"
+          },
+          {
+            "phrase": "人に頼る",
+            "meaning": "mengandalkan seseorang"
+          },
+          {
+            "phrase": "仲間と協力する",
+            "meaning": "bekerja sama dengan rekan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この問題は私が<ruby>担当<rt>たんとう</rt></ruby>しますので、何かあれば知らせてください。",
+            "translation": "Masalah ini akan saya tangani, jadi beri tahu saya jika ada sesuatu."
+          },
+          {
+            "kanji": "困ったときは、一人で悩まずに信頼できる人を<ruby>頼<rt>たよ</rt></ruby>ってください。",
+            "translation": "Saat mengalami kesulitan, jangan memikirkannya sendirian; andalkanlah orang yang dapat dipercaya."
+          },
+          {
+            "kanji": "二人は学生のころから<ruby>仲<rt>なか</rt></ruby>がよく、今でもよく一緒に出かける。",
+            "translation": "Keduanya sudah akrab sejak masa sekolah dan masih sering pergi bersama sampai sekarang."
+          },
+          {
+            "kanji": "チームの<ruby>仲間<rt>なかま</rt></ruby>と知恵を出し合って、問題を解決した。",
+            "translation": "Kami saling menyumbangkan ide bersama rekan satu tim untuk menyelesaikan masalah."
+          }
+        ]
+      },
+      {
+        "title": "Tempat dan penyampaian informasi",
+        "explanation": "直接 berarti secara langsung, tanpa perantara. 内容 adalah isi atau rincian sesuatu. 遅刻 berarti datang terlambat, sedangkan 駐車 berarti memarkir kendaraan. ところで dapat dipakai untuk berpindah topik dalam percakapan.",
+        "focusWords": [
+          "直接",
+          "内容",
+          "遅刻",
+          "駐車",
+          "ところで",
+          "なぜなら",
+          "何とか"
+        ],
+        "collocations": [
+          {
+            "phrase": "直接話す",
+            "meaning": "berbicara secara langsung"
+          },
+          {
+            "phrase": "内容を確認する",
+            "meaning": "memeriksa isi"
+          },
+          {
+            "phrase": "遅刻しない",
+            "meaning": "tidak datang terlambat"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "詳しい<ruby>内容<rt>ないよう</rt></ruby>を知りたいので、担当者に<ruby>直接<rt>ちょくせつ</rt></ruby>聞いてみた。",
+            "translation": "Karena ingin mengetahui rinciannya, saya bertanya langsung kepada penanggung jawab."
+          },
+          {
+            "kanji": "電車が遅れたため、会議に<ruby>遅刻<rt>ちこく</rt></ruby>してしまった。",
+            "translation": "Karena kereta terlambat, saya akhirnya terlambat menghadiri rapat."
+          },
+          {
+            "kanji": "この建物の前には車を<ruby>駐車<rt>ちゅうしゃ</rt></ruby>しないでください。",
+            "translation": "Tolong jangan memarkir mobil di depan gedung ini."
+          },
+          {
+            "kanji": "<ruby>ところで</ruby>、来週の予定はもう決まりましたか。",
+            "translation": "Ngomong-ngomong, apakah jadwal minggu depan sudah ditentukan?"
+          }
+        ]
+      }
     ]
   },
   {
@@ -15710,6 +16624,98 @@
         "kana": "ぶっか",
         "romaji": "bukka",
         "meaning": "harga barang; tingkat harga"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Pekerjaan, pendapatan, dan transaksi",
+        "explanation": "給料 adalah gaji yang diterima dari pekerjaan, sedangkan 収入 memiliki arti lebih luas, yaitu seluruh pemasukan. 金額 menunjuk pada jumlah uang tertentu. 現金 berarti uang tunai.",
+        "focusWords": [
+          "給料",
+          "収入",
+          "金額",
+          "現金",
+          "支店",
+          "材料",
+          "サービス"
+        ],
+        "collocations": [
+          {
+            "phrase": "給料をもらう",
+            "meaning": "menerima gaji"
+          },
+          {
+            "phrase": "収入が増える",
+            "meaning": "pendapatan bertambah"
+          },
+          {
+            "phrase": "現金で支払う",
+            "meaning": "membayar dengan uang tunai"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "今月は残業が多かったので、いつもより<ruby>給料<rt>きゅうりょう</rt></ruby>が高かった。",
+            "translation": "Bulan ini saya menerima gaji lebih besar daripada biasanya karena lembur cukup banyak."
+          },
+          {
+            "kanji": "家族の<ruby>収入<rt>しゅうにゅう</rt></ruby>と支出を毎月確認している。",
+            "translation": "Saya memeriksa pemasukan dan pengeluaran keluarga setiap bulan."
+          },
+          {
+            "kanji": "注文する前に、合計の<ruby>金額<rt>きんがく</rt></ruby>を確かめてください。",
+            "translation": "Sebelum memesan, pastikan jumlah total uangnya."
+          },
+          {
+            "kanji": "この店では、カードだけでなく<ruby>現金<rt>げんきん</rt></ruby>でも支払うことができる。",
+            "translation": "Di toko ini, pembayaran dapat dilakukan dengan uang tunai maupun kartu."
+          }
+        ]
+      },
+      {
+        "title": "Alam, cuaca, dan keadaan tubuh",
+        "explanation": "雷 adalah guntur atau petir, sedangkan 河 berarti sungai. 自然 merujuk pada alam atau keadaan yang alami. 咳 adalah batuk. 熱帯 menunjuk pada wilayah tropis, dan 地平線 adalah garis cakrawala.",
+        "focusWords": [
+          "雷",
+          "河",
+          "自然",
+          "咳",
+          "太陽",
+          "地平線",
+          "熱帯"
+        ],
+        "collocations": [
+          {
+            "phrase": "雷が鳴る",
+            "meaning": "guntur menggelegar"
+          },
+          {
+            "phrase": "自然を守る",
+            "meaning": "melindungi alam"
+          },
+          {
+            "phrase": "咳が出る",
+            "meaning": "batuk"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "夜中に大きな<ruby>雷<rt>かみなり</rt></ruby>が鳴って、目が覚めた。",
+            "translation": "Guntur yang keras terdengar tengah malam dan membangunkan saya."
+          },
+          {
+            "kanji": "この町には美しい<ruby>河<rt>かわ</rt></ruby>が流れていて、夏になると多くの人が訪れる。",
+            "translation": "Sungai yang indah mengalir di kota ini dan banyak orang berkunjung saat musim panas."
+          },
+          {
+            "kanji": "<ruby>自然<rt>しぜん</rt></ruby>を守るために、ごみを減らす努力を続けている。",
+            "translation": "Kami terus berusaha mengurangi sampah demi melindungi alam."
+          },
+          {
+            "kanji": "朝から<ruby>咳<rt>せき</rt></ruby>が出るので、今日は家でゆっくり休むことにした。",
+            "translation": "Karena sejak pagi saya batuk, hari ini saya memutuskan untuk beristirahat di rumah."
+          }
+        ]
       }
     ]
   }
