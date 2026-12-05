@@ -10,7 +10,7 @@
         "pattern": "Kata Kerja bentuk kamus + ようになる — menjadi (bisa/terbiasa) ...",
         "formula": "[Kata Kerja bentuk kamus] + ようになる（perubahan kebiasaan/keadaan）。<br>Untuk “jadi bisa”: [bentuk potensial] + ようになる。<br>Contoh: 話す → 話せるようになる。<br>Untuk “jadi tidak bisa/tidak lagi”: perhatikan bentuk negatif yang sesuai, mis. 話せなくなる。",
         "meaning": "menjadi bisa / menjadi terbiasa ... (ada perubahan dari dulu ke sekarang)",
-        "explanation": "Pola ini dipakai kalau <b>keadaan berubah</b>: dulu tidak bisa atau tidak biasa, sekarang bisa atau sudah biasa. Perubahannya terjadi <b>pelan-pelan</b>, bukan sekejap. Cocok untuk menceritakan kemajuan belajar atau perubahan kebiasaan. Kalau maksudnya “jadi bisa”, kata kerjanya diubah dulu ke bentuk potensial (話せる, 食べられる). Untuk kebiasaan, bentuk kamus dapat dipakai langsung (早く起きるようになる). Untuk kemampuan, gunakan bentuk potensial (話せるようになる). Untuk hilangnya kemampuan atau perubahan negatif, bentuk seperti ～なくなる／～られなくなる sering lebih tepat.",
+        "explanation": "Pola ini dipakai kalau <b>keadaan berubah</b>: dulu tidak bisa atau tidak biasa, sekarang bisa atau sudah biasa. Perubahan itu dapat berlangsung bertahap atau muncul karena keadaan berubah; yang penting, ada perbedaan antara kondisi sebelumnya dan kondisi sekarang. Cocok untuk menceritakan kemajuan belajar atau perubahan kebiasaan. Kalau maksudnya “jadi bisa”, kata kerjanya diubah dulu ke bentuk potensial (話せる, 食べられる). Untuk kebiasaan, bentuk kamus dapat dipakai langsung (早く起きるようになる). Untuk kemampuan, gunakan bentuk potensial (話せるようになる). Untuk hilangnya kemampuan atau perubahan negatif, bentuk seperti ～なくなる／～られなくなる sering lebih tepat.",
         "nuance": "Menekankan hasil dari sebuah proses: ‘sekarang sudah begini’.",
         "memo": "なる = menjadi. ようになる = ‘sampai pada keadaan yang ...’.",
         "register": "Netral, dipakai di lisan maupun tulisan.",
@@ -22,7 +22,7 @@
         ],
         "mistakes": [
           "Bentuk potensial jangan terlupa: 話すようになった = jadi (mulai) sering berbicara; 話せるようになった = jadi bisa berbicara.",
-          "Tidak dipakai untuk perubahan yang terjadi seketika dalam sekali kejadian."
+          "Jangan memakai pola ini hanya untuk menyatakan satu tindakan baru saja terjadi; pola ini menyoroti perubahan keadaan, kebiasaan, atau kemampuan."
         ],
         "examples": [
           {
@@ -280,7 +280,7 @@
         "pattern": "Kalimat bentuk biasa + らしい — katanya ...; kelihatannya ...",
         "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + らしい。<br>[Kata Sifat-な／Kata Benda] (tanpa だ) + らしい。<br>Arti lain (khas/pantas): [Kata Benda] + らしい + [Kata Benda]。",
         "meaning": "(1) katanya ...; kelihatannya ... (2) khas ...; pantas sebagai ...",
-        "explanation": "らしい punya <b>dua arti</b>. <b>Arti pertama</b>: menyampaikan dugaan berdasarkan kabar atau bukti tidak langsung (dari orang, berita, atau tanda-tanda). Pembicara tidak melihat sendiri. <b>Arti kedua</b>: ‘sesuai sifat khasnya’, misalnya 春らしい = ‘terasa seperti musim semi’, 学生らしい = ‘pantas sebagai pelajar’.",
+        "explanation": "らしい punya <b>dua arti</b>. <b>Arti pertama</b>: menyampaikan dugaan berdasarkan kabar atau bukti tidak langsung (dari orang, berita, atau tanda-tanda). Dasarnya dapat berupa kabar atau petunjuk tidak langsung; pembicara tidak menyatakannya sebagai hasil pengamatan langsung yang pasti. <b>Arti kedua</b>: ‘sesuai sifat khasnya’, misalnya 春らしい = ‘terasa seperti musim semi’, 学生らしい = ‘pantas sebagai pelajar’.",
         "nuance": "Informasi berasal dari luar pembicara; ada sedikit jarak: ‘konon’.",
         "memo": "らしい ≈ ‘konon / katanya’ (arti 1) dan ‘ala / khas’ (arti 2).",
         "register": "Lisan dan tulisan, netral.",
@@ -431,12 +431,12 @@
             "id": "Populasi kota terus semakin berkurang."
           },
           {
-            "kanji": "<ruby>仕事<rt>しごと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>休<rt>やす</rt></ruby>む<ruby>時間<rt>じかん</rt></ruby>がない。",
-            "id": "Pekerjaan terus bertambah, sementara waktu istirahat tidak ada."
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>空<rt>あ</rt></ruby>き<ruby>家<rt>や</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>だ。",
+            "id": "Di wilayah ini, jumlah rumah kosong terus bertambah."
           },
           {
-            "kanji": "この<ruby>町<rt>まち</rt></ruby>では、<ruby>人口<rt>じんこう</rt></ruby>が<ruby>減<rt>へ</rt></ruby>る<ruby>一方<rt>いっぽう</rt></ruby>だ。",
-            "id": "Di kota ini, jumlah penduduk terus menurun."
+            "kanji": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>複雑<rt>ふくざつ</rt></ruby>になる<ruby>一方<rt>いっぽう</rt></ruby>だ。",
+            "id": "Masalah ini terus menjadi semakin rumit."
           }
         ]
       },
@@ -1429,7 +1429,7 @@
         "compare": [
           {
             "with": "～らしい",
-            "diff": "ようだ = berdasarkan kesan atau pengamatan pembicara sendiri. らしい = berdasarkan kabar atau informasi dari pihak lain."
+            "diff": "ようだ lebih menonjolkan kesimpulan dari petunjuk yang ditangkap pembicara; らしい sering didasari kabar atau indikasi tidak langsung. Dalam pemakaian dugaan, batas keduanya dapat tumpang tindih."
           }
         ],
         "mistakes": [
@@ -2220,7 +2220,7 @@
             "id": "Sepanjang tahun, wilayah ini hangat."
           },
           {
-            "kanji": "<ruby>留学<rt>りゅうがく</rt></ruby>を<ruby>通<rt>とお</rt></ruby>じて、さまざまな<ruby>文化<rt>ぶんか</rt></ruby>を<ruby>学<rt>まな</rt></ruby>んだ。",
+            "kanji": "<ruby>留学<rt>りゅうがく</rt></ruby>を<ruby>通<rt>つう</rt></ruby>じて、さまざまな<ruby>文化<rt>ぶんか</rt></ruby>を<ruby>学<rt>まな</rt></ruby>んだ。",
             "id": "Melalui studi di luar negeri, saya mempelajari berbagai budaya."
           }
         ]
@@ -3060,8 +3060,8 @@
             "id": "Kalau ingin jago bahasa Jepang, sebaiknya bicaralah setiap hari."
           },
           {
-            "kanji": "<ruby>太<rt>ふと</rt></ruby>らないためには、<ruby>食<rt>た</rt></ruby>べすぎないことだ。",
-            "id": "Supaya tidak gemuk, sebaiknya jangan makan berlebihan."
+            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>を<ruby>保<rt>たも</rt></ruby>ちたいなら、<ruby>毎日<rt>まいにち</rt></ruby><ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>眠<rt>ねむ</rt></ruby>ることだ。",
+            "id": "Kalau ingin menjaga kesehatan, sebaiknya tidur cukup setiap hari."
           },
           {
             "kanji": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>したければ、あきらめずに<ruby>勉強<rt>べんきょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けることだ。",
@@ -5038,8 +5038,8 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>ったので、<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れるところだった。",
-            "id": "Karena berlari sampai stasiun, saya hampir terlambat naik kereta."
+            "kanji": "<ruby>寝坊<rt>ねぼう</rt></ruby>したので、<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れるところだった。",
+            "id": "Karena bangun kesiangan, saya hampir ketinggalan kereta."
           },
           {
             "kanji": "<ruby>危<rt>あや</rt></ruby>うく<ruby>財布<rt>さいふ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れるところでした。",
@@ -5130,7 +5130,7 @@
             "id": "Saat saya sedang tidur, hujan mulai turun."
           },
           {
-            "kanji": "<ruby>夏休<rt>なつやす</rt></ruby>みの<ruby>間<rt>あいだ</rt></ruby>に、<ruby>日本語<rt>にほんご</rt></ruby>をもっと<ruby>勉強<rt>べんきょう</rt></ruby>したい。",
+            "kanji": "<ruby>夏休<rt>なつやす</rt></ruby>みの<ruby>間<rt>あいだ</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>をもっと<ruby>勉強<rt>べんきょう</rt></ruby>したい。",
             "id": "Selama liburan musim panas, saya ingin belajar bahasa Jepang lebih banyak."
           },
           {
