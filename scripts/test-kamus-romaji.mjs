@@ -45,7 +45,6 @@ const PREFERRED_ROMAJI_BY_KANA = new Map([
   ["パーティー", "paatii"],
   ["それはおもしろいですね", "sore wa omoshiroi desu ne"],
   ["ダイニングキッチン", "dainingu kicchin"],
-  ["キッチン", "kicchin"],
 ]);
 
 // Both spellings of 出張 are established in Japanese learning dictionaries.
