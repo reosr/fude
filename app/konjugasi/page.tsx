@@ -399,6 +399,9 @@ function getFormMeaning(verb: VerbData, formId: string): string {
     case "nai":
       return `Bentuk negatif: menyatakan tidak melakukan atau tidak mengalami ${base}.`;
     case "potential":
+      if (verb.kana === "ある") {
+        return "Pengecualian: ある tidak memakai bentuk potensial biasa. Untuk menyatakan sesuatu bisa ada atau mungkin terjadi, gunakan あり得る（ありうる／ありえる）。";
+      }
       return `Bentuk potensial: menyatakan bisa atau mampu melakukan/mengalami ${base}.`;
     case "volitional":
       return `Bentuk ajakan atau niat: “ayo/mari …” atau “akan …”, sesuai konteks.`;
