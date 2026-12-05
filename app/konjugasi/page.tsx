@@ -55,7 +55,7 @@ type VerbData = {
   usagePatternReviewStatus?: string;
   examples?: {
     ja: string;
-    romaji?: string;
+    romaji: string;
     furigana?: string;
     translation: string;
     source?: string;
@@ -110,37 +110,6 @@ function escapeHtml(value: string): string {
     "'": "&#39;",
   };
   return value.replace(/[&<>"']/g, (char) => entities[char] || char);
-}
-
-function furiganaToKana(source: string): string {
-  return source.replace(/\{[^|{}]+\|([^{}]+)\}/g, "$1");
-}
-
-// WanaKana mengubah bunyi kana secara harfiah, tetapi tidak selalu tahu
-// kapan は / へ / を berfungsi sebagai partikel. Normalisasi ini menangani
-// pola partikel yang dapat dikenali dari batas furigana dan bentuk umum.
-function normalizeParticlePronunciation(source: string): string {
-  return source
-    // Partikel setelah kelompok kanji yang diberi furigana.
-    .replace(/(\})は/g, "$1わ")
-    .replace(/(\})へ/g, "$1え")
-    // Partikel setelah kata katakana, misalnya ドアは / アメリカへ.
-    .replace(/([ァ-ヺー])は(?=[ぁ-ゖァ-ヺー一-龯{}、。！？]|$)/g, "$1わ")
-    .replace(/([ァ-ヺー])へ(?=[ぁ-ゖァ-ヺー一-龯{}、。！？]|$)/g, "$1え")
-    // Pronomina/keterangan tempat yang lazim ditulis dengan kana.
-    .replace(/(これ|それ|あれ|どれ|ここ|そこ|あそこ|どこ|わたし|わたしたち|わたくし|ぼく|ぼくたち|かれ|かれら|かのじょ|みんな|みなさん|あなた|おまえ|なに)は/g, "$1わ")
-    // Hindari mengubah bacaan leksikal seperti に入る・と話す・の花.
-    .replace(/(ここ|そこ|あそこ|どこ)へ/g, "$1え")
-    // を sebagai partikel objek/jalur dilafalkan "o", bukan "wo".
-    .replace(/を/g, "お")
-    // Ejaan baku untuk dua salam yang mengandung は secara leksikal.
-    .replace(/こんにちは/g, "こんにちわ")
-    .replace(/こんばんは/g, "こんばんわ");
-}
-
-function romanizeExample(furiganaSource: string): string {
-  const particleAwareSource = normalizeParticlePronunciation(furiganaSource);
-  return wanakanaModule!.toRomaji(furiganaToKana(particleAwareSource));
 }
 
 // Ambil bentuk tulisan yang terlihat dari HTML ruby, tanpa mengambil isi furigana.
@@ -1174,8 +1143,7 @@ return (
                       <p className="text-xs font-bold text-[#EAE6DD] mb-2">Contoh Kalimat</p>
                       <div className="grid grid-cols-1 gap-2">
                         {selectedVerb.examples.map((example: NonNullable<VerbData["examples"]>[number], index: number) => {
-                          const romajiSource = example.furigana || "";
-                          const romajiText = example.romaji || (romajiSource ? romanizeExample(romajiSource) : "");
+                          const romajiText = example.romaji;
                           return (
                             <div key={`${example.sourceId || "example"}-${index}`} className="rounded-lg border border-[#33312E] bg-[#1E1D1B] p-3">
                               <JapaneseReading
