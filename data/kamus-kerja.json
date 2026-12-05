@@ -30352,7 +30352,7 @@
     "examples": [
       {
         "ja": "この問題は私が何とかします。",
-        "furigana": "この{問題|もんだい}は{私|わたし}が何とかします。",
+        "furigana": "この{問題|もんだい}は{私|わたし}が{何|なん}とかします。",
         "romaji": "kono mondai wa watashi ga nantoka shimasu.",
         "translation": "Masalah ini akan saya usahakan untuk saya atasi.",
         "source": "Contoh orisinal untuk proyek ini",
