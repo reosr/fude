@@ -913,7 +913,7 @@ async function main() {
     chapters.length === 55 && missingChapters.length === 0 && unexpectedChapters.length === 0,
     "CURRICULUM_CHAPTER_COVERAGE",
     "Kurikulum",
-    "Audit mengharapkan 25 bab N5, 25 bab N4, dan 4 bab N3.",
+    "Audit mengharapkan 25 bab N5, 25 bab N4, dan 5 bab N3.",
     { actual: chapters.length, missingChapters, unexpectedChapters },
   );
 
