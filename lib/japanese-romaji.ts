@@ -448,6 +448,13 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       const tokenStart = start + part.index;
       const tokenEnd = tokenStart + surface.length;
 
+      // 「だからこそ」は一語として結合せず、だから／こそを分ける。
+      if (surface === "だからこそ") {
+        pushToken("だから", tokenStart, tokenStart + 3);
+        pushToken("こそ", tokenStart + 3, tokenEnd);
+        continue;
+      }
+
       // 「にもかかわらず」は に／も／かかわらず の境界を保つ。
       if (surface === "にもかかわらず") {
         pushToken("に", tokenStart, tokenStart + 1);
