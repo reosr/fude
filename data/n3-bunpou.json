@@ -8385,11 +8385,11 @@
         ],
         "examples": [
           {
-            "kanji": "毎朝<ruby>三十分<rt>さんじゅっぷん</rt></ruby>歩くことにしています。",
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>三十分<rt>さんじゅっぷん</rt></ruby><ruby>歩<rt>ある</rt></ruby>くことにしています。",
             "id": "Saya menetapkan kebiasaan berjalan kaki selama tiga puluh menit setiap pagi."
           },
           {
-            "kanji": "健康のために、甘い飲み物をあまり飲まないことにしています。",
+            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>甘<rt>あま</rt></ruby>い<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>をあまり<ruby>飲<rt>の</rt></ruby>まないことにしています。",
             "id": "Demi kesehatan, saya membiasakan diri untuk tidak terlalu sering minum minuman manis."
           }
         ]
@@ -8414,11 +8414,11 @@
         ],
         "examples": [
           {
-            "kanji": "この図書館では、本を二週間借りられることになっています。",
+            "kanji": "この<ruby>図書館<rt>としょかん</rt></ruby>では、<ruby>本<rt>ほん</rt></ruby>を<ruby>二週間<rt>にしゅうかん</rt></ruby><ruby>借<rt>か</rt></ruby>りられることになっています。",
             "id": "Di perpustakaan ini, buku boleh dipinjam selama dua minggu."
           },
           {
-            "kanji": "会議の前に、資料を読んでおくことになっています。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでおくことになっています。",
             "id": "Sudah menjadi ketentuan bahwa bahan rapat harus dibaca terlebih dahulu sebelum rapat."
           }
         ]
@@ -8443,11 +8443,11 @@
         ],
         "examples": [
           {
-            "kanji": "魚は食べないことはありませんが、肉のほうが好きです。",
+            "kanji": "<ruby>魚<rt>さかな</rt></ruby>は<ruby>食<rt>た</rt></ruby>べないことはありませんが、<ruby>肉<rt>にく</rt></ruby>のほうが<ruby>好<rt>す</rt></ruby>きです。",
             "id": "Bukan berarti saya tidak makan ikan, tetapi saya lebih suka daging."
           },
           {
-            "kanji": "その店は少し遠いですが、歩いて行けないことはありません。",
+            "kanji": "その<ruby>店<rt>みせ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>遠<rt>とお</rt></ruby>いですが、<ruby>歩<rt>ある</rt></ruby>いて<ruby>行<rt>い</rt></ruby>けないことはありません。",
             "id": "Toko itu memang agak jauh, tetapi bukannya tidak mungkin didatangi dengan berjalan kaki."
           }
         ]
@@ -8476,7 +8476,7 @@
             "id": "Sebanyak apa pun saya berlatih, saya masih belum bisa melakukannya dengan baik."
           },
           {
-            "kanji": "いくら<ruby>忙<rt>いそが</rt></ruby>しくても、<ruby>朝<rt>あさ</rt></ruby>ごはんは食べます。",
+            "kanji": "いくら<ruby>忙<rt>いそが</rt></ruby>しくても、<ruby>朝<rt>あさ</rt></ruby>ごはんは<ruby>食<rt>た</rt></ruby>べます。",
             "id": "Sesibuk apa pun, saya tetap sarapan."
           }
         ]
@@ -8501,11 +8501,11 @@
         ],
         "examples": [
           {
-            "kanji": "たとえ<ruby>失敗<rt>しっぱい</rt></ruby>しても、もう一度<ruby>挑戦<rt>ちょうせん</rt></ruby>します。",
+            "kanji": "たとえ<ruby>失敗<rt>しっぱい</rt></ruby>しても、もう<ruby>一度<rt>いちど</rt></ruby><ruby>挑戦<rt>ちょうせん</rt></ruby>します。",
             "id": "Sekalipun gagal, saya akan mencoba sekali lagi."
           },
           {
-            "kanji": "たとえ<ruby>遠<rt>とお</rt></ruby>くても、会いに行きたいです。",
+            "kanji": "たとえ<ruby>遠<rt>とお</rt></ruby>くても、<ruby>会<rt>あ</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きたいです。",
             "id": "Sekalipun jauh, saya ingin pergi menemuinya."
           }
         ]
@@ -8530,11 +8530,11 @@
         ],
         "examples": [
           {
-            "kanji": "時間さえあれば、最後まで手伝えます。",
+            "kanji": "<ruby>時間<rt>じかん</rt></ruby>さえあれば、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>手伝<rt>てつだ</rt></ruby>えます。",
             "id": "Asalkan ada waktu, saya bisa membantu sampai selesai."
           },
           {
-            "kanji": "住所さえ分かれば、手紙を送ることができます。",
+            "kanji": "<ruby>住所<rt>じゅうしょ</rt></ruby>さえ<ruby>分<rt>わ</rt></ruby>かれば、<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ることができます。",
             "id": "Asalkan alamatnya diketahui, surat bisa dikirim."
           }
         ]
@@ -8559,11 +8559,11 @@
         ],
         "examples": [
           {
-            "kanji": "自分で<ruby>経験<rt>けいけん</rt></ruby>してこそ、本当の<ruby>意味<rt>いみ</rt></ruby>が分かります。",
+            "kanji": "<ruby>自分<rt>じぶん</rt></ruby>で<ruby>経験<rt>けいけん</rt></ruby>してこそ、<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>意味<rt>いみ</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かります。",
             "id": "Justru setelah mengalaminya sendiri, kita bisa memahami makna yang sebenarnya."
           },
           {
-            "kanji": "何度も話し合ってこそ、よい<ruby>解決方法<rt>かいけつほうほう</rt></ruby>が見つかります。",
+            "kanji": "<ruby>何度<rt>なんど</rt></ruby>も<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>ってこそ、よい<ruby>解決方法<rt>かいけつほうほう</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかります。",
             "id": "Justru dengan berdiskusi berkali-kali, kita dapat menemukan penyelesaian yang baik."
           }
         ]
@@ -8588,11 +8588,11 @@
         ],
         "examples": [
           {
-            "kanji": "久しぶりに家族に会いたくてたまりません。",
+            "kanji": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>家族<rt>かぞく</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたくてたまりません。",
             "id": "Saya sangat ingin bertemu keluarga setelah sekian lama."
           },
           {
-            "kanji": "試験の結果が心配でたまらない。",
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>でたまらない。",
             "id": "Saya sangat khawatir dengan hasil ujian."
           }
         ]
@@ -8617,11 +8617,11 @@
         ],
         "examples": [
           {
-            "kanji": "この薬は三時間ごとに飲んでください。",
+            "kanji": "この<ruby>薬<rt>くすり</rt></ruby>は<ruby>三時間<rt>さんじかん</rt></ruby>ごとに<ruby>飲<rt>の</rt></ruby>んでください。",
             "id": "Silakan minum obat ini setiap tiga jam."
           },
           {
-            "kanji": "会うたびに、彼は少しずつ<ruby>成長<rt>せいちょう</rt></ruby>している。",
+            "kanji": "<ruby>会<rt>あ</rt></ruby>うたびに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>成長<rt>せいちょう</rt></ruby>している。",
             "id": "Setiap kali bertemu, dia tumbuh sedikit demi sedikit."
           }
         ]
@@ -8646,11 +8646,11 @@
         ],
         "examples": [
           {
-            "kanji": "最近、少し風邪気味なので、早く寝ています。",
+            "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>少<rt>すこ</rt></ruby>し<ruby>風邪<rt>かぜ</rt></ruby><ruby>気味<rt>ぎみ</rt></ruby>なので、<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ています。",
             "id": "Akhir-akhir ini saya agak menunjukkan gejala flu, jadi saya tidur lebih awal."
           },
           {
-            "kanji": "電車が遅れ気味で、到着が少し遅くなりそうです。",
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れ<ruby>気味<rt>ぎみ</rt></ruby>で、<ruby>到着<rt>とうちゃく</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おそ</rt></ruby>くなりそうです。",
             "id": "Kereta agak terlambat, jadi sepertinya akan tiba sedikit lebih lambat."
           }
         ]
@@ -8675,11 +8675,11 @@
         ],
         "examples": [
           {
-            "kanji": "このレポートは間違いだらけです。",
+            "kanji": "このレポートは<ruby>間違<rt>まちが</rt></ruby>いだらけです。",
             "id": "Laporan ini penuh dengan kesalahan."
           },
           {
-            "kanji": "子どもたちは泥だらけになって帰ってきた。",
+            "kanji": "<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>泥<rt>どろ</rt></ruby>だらけになって<ruby>帰<rt>かえ</rt></ruby>ってきた。",
             "id": "Anak-anak pulang dalam keadaan penuh lumpur."
           }
         ]
@@ -8704,11 +8704,11 @@
         ],
         "examples": [
           {
-            "kanji": "この本は初心者向きです。",
+            "kanji": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>初心者<rt>しょしんしゃ</rt></ruby><ruby>向<rt>む</rt></ruby>きです。",
             "id": "Buku ini cocok untuk pemula."
           },
           {
-            "kanji": "この町には、家族向きのホテルが多いです。",
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>には、<ruby>家族<rt>かぞく</rt></ruby><ruby>向<rt>む</rt></ruby>きのホテルが<ruby>多<rt>おお</rt></ruby>いです。",
             "id": "Di kota ini ada banyak hotel yang cocok untuk keluarga."
           }
         ]
@@ -8733,11 +8733,11 @@
         ],
         "examples": [
           {
-            "kanji": "これは外国人向けの生活ガイドです。",
+            "kanji": "これは<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>生活<rt>せいかつ</rt></ruby>ガイドです。",
             "id": "Ini adalah panduan kehidupan yang ditujukan untuk orang asing."
           },
           {
-            "kanji": "会社は学生向けの新しいサービスを始めました。",
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>新<rt>あたら</rt></ruby>しいサービスを<ruby>始<rt>はじ</rt></ruby>めました。",
             "id": "Perusahaan memulai layanan baru yang ditujukan untuk pelajar."
           }
         ]
@@ -8762,11 +8762,11 @@
         ],
         "examples": [
           {
-            "kanji": "彼はうれしさのあまり、涙を流しました。",
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>はうれしさのあまり、<ruby>涙<rt>なみだ</rt></ruby>を<ruby>流<rt>なが</rt></ruby>しました。",
             "id": "Karena terlalu bahagia, dia sampai meneteskan air mata."
           },
           {
-            "kanji": "緊張するあまり、名前を言うのを忘れてしまいました。",
+            "kanji": "<ruby>緊張<rt>きんちょう</rt></ruby>するあまり、<ruby>名前<rt>なまえ</rt></ruby>を<ruby>言<rt>い</rt></ruby>うのを<ruby>忘<rt>わす</rt></ruby>れてしまいました。",
             "id": "Karena terlalu gugup, saya sampai lupa menyebutkan nama."
           }
         ]
@@ -8791,11 +8791,11 @@
         ],
         "examples": [
           {
-            "kanji": "今日は先生に代わって、私が授業をします。",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、<ruby>私<rt>わたし</rt></ruby>が<ruby>授業<rt>じゅぎょう</rt></ruby>をします。",
             "id": "Hari ini saya mengajar sebagai pengganti guru."
           },
           {
-            "kanji": "父に代わり、兄が式であいさつをしました。",
+            "kanji": "<ruby>父<rt>ちち</rt></ruby>に<ruby>代<rt>か</rt></ruby>わり、<ruby>兄<rt>あに</rt></ruby>が<ruby>式<rt>しき</rt></ruby>であいさつをしました。",
             "id": "Kakak laki-laki memberikan sambutan dalam acara itu mewakili ayah."
           }
         ]
@@ -8820,11 +8820,11 @@
         ],
         "examples": [
           {
-            "kanji": "今夜から明日の朝にかけて、強い雨が降るそうです。",
+            "kanji": "<ruby>今夜<rt>こんや</rt></ruby>から<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけて、<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るそうです。",
             "id": "Kabarnya hujan deras akan turun mulai malam ini hingga sekitar besok pagi."
           },
           {
-            "kanji": "関東地方から東北地方にかけて、雪が降っています。",
+            "kanji": "<ruby>関東地方<rt>かんとうちほう</rt></ruby>から<ruby>東北地方<rt>とうほくちほう</rt></ruby>にかけて、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っています。",
             "id": "Salju sedang turun di wilayah yang membentang dari Kanto hingga Tohoku."
           }
         ]
@@ -8849,11 +8849,11 @@
         ],
         "examples": [
           {
-            "kanji": "東京をはじめ、日本の多くの町で外国人観光客が増えています。",
+            "kanji": "<ruby>東京<rt>とうきょう</rt></ruby>をはじめ、<ruby>日本<rt>にほん</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>町<rt>まち</rt></ruby>で<ruby>外国人観光客<rt>がいこくじんかんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
             "id": "Wisatawan asing meningkat di banyak kota di Jepang, dimulai dari Tokyo."
           },
           {
-            "kanji": "先生をはじめ、全員が会議に参加しました。",
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>をはじめ、<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>しました。",
             "id": "Semua orang, termasuk guru sebagai salah satu pihak utama, mengikuti rapat."
           }
         ]
@@ -8878,11 +8878,11 @@
         ],
         "examples": [
           {
-            "kanji": "晴れると思っていました。ところが、午後から雨が降り始めました。",
+            "kanji": "<ruby>晴<rt>は</rt></ruby>れると<ruby>思<rt>おも</rt></ruby>っていました。ところが、<ruby>午後<rt>ごご</rt></ruby>から<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めました。",
             "id": "Saya mengira cuaca akan cerah. Namun ternyata, hujan mulai turun sejak siang."
           },
           {
-            "kanji": "簡単な問題だと思った。ところが、答えを見つけるのに一時間もかかった。",
+            "kanji": "<ruby>簡単<rt>かんたん</rt></ruby>な<ruby>問題<rt>もんだい</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>った。ところが、<ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>つけるのに<ruby>一時間<rt>いちじかん</rt></ruby>もかかった。",
             "id": "Saya mengira soal itu mudah. Namun kenyataannya, saya membutuhkan waktu sampai satu jam untuk menemukan jawabannya."
           }
         ]
@@ -8907,11 +8907,11 @@
         ],
         "examples": [
           {
-            "kanji": "私はこの町が好きです。なぜなら、静かで住みやすいからです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>はこの<ruby>町<rt>まち</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。なぜなら、<ruby>静<rt>しず</rt></ruby>かで<ruby>住<rt>す</rt></ruby>みやすいからです。",
             "id": "Saya menyukai kota ini. Alasannya karena kota ini tenang dan nyaman untuk ditinggali."
           },
           {
-            "kanji": "今日は出かけません。なぜなら、まだ仕事が終わっていないからです。",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>出<rt>で</rt></ruby>かけません。なぜなら、まだ<ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>お</rt></ruby>わっていないからです。",
             "id": "Hari ini saya tidak pergi keluar. Sebabnya, pekerjaan saya masih belum selesai."
           }
         ]
@@ -8936,11 +8936,11 @@
         ],
         "examples": [
           {
-            "kanji": "学校へ行く途中で、友達に会いました。",
+            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いました。",
             "id": "Di tengah perjalanan ke sekolah, saya bertemu teman."
           },
           {
-            "kanji": "会議の途中で、突然電気が消えました。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>突然<rt>とつぜん</rt></ruby><ruby>電気<rt>でんき</rt></ruby>が<ruby>消<rt>き</rt></ruby>えました。",
             "id": "Di tengah rapat, listrik tiba-tiba padam."
           }
         ]
@@ -8965,11 +8965,11 @@
         ],
         "examples": [
           {
-            "kanji": "この約束を決して忘れません。",
+            "kanji": "この<ruby>約束<rt>やくそく</rt></ruby>を<ruby>決<rt>けっ</rt></ruby>して<ruby>忘<rt>わす</rt></ruby>れません。",
             "id": "Saya tidak akan pernah melupakan janji ini."
           },
           {
-            "kanji": "人の秘密を決して話してはいけません。",
+            "kanji": "<ruby>人<rt>ひと</rt></ruby>の<ruby>秘密<rt>ひみつ</rt></ruby>を<ruby>決<rt>けっ</rt></ruby>して<ruby>話<rt>はな</rt></ruby>してはいけません。",
             "id": "Kita sama sekali tidak boleh membicarakan rahasia orang lain."
           }
         ]
@@ -8994,11 +8994,11 @@
         ],
         "examples": [
           {
-            "kanji": "別に急いでいませんから、ゆっくり来てください。",
+            "kanji": "<ruby>別<rt>べつ</rt></ruby>に<ruby>急<rt>いそ</rt></ruby>いでいませんから、ゆっくり<ruby>来<rt>き</rt></ruby>てください。",
             "id": "Saya tidak sedang terburu-buru, jadi silakan datang dengan santai."
           },
           {
-            "kanji": "別に嫌いではありませんが、あまり食べません。",
+            "kanji": "<ruby>別<rt>べつ</rt></ruby>に<ruby>嫌<rt>きら</rt></ruby>いではありませんが、あまり<ruby>食<rt>た</rt></ruby>べません。",
             "id": "Bukan berarti saya tidak suka, tetapi saya memang tidak terlalu sering memakannya."
           }
         ]
