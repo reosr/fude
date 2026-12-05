@@ -229,6 +229,40 @@ async function main() {
           }
         }
       }
+
+      // Include N3 vocabulary-lesson examples in the same independent romaji audit.
+      for (let lessonIndex = 0; lessonIndex < (chapter.vocabLessons ?? []).length; lessonIndex += 1) {
+        const lesson = chapter.vocabLessons[lessonIndex];
+        for (let exampleIndex = 0; exampleIndex < (lesson.examples ?? []).length; exampleIndex += 1) {
+          const example = lesson.examples[exampleIndex];
+          if (typeof example.kanji !== "string" || !example.kanji.trim()) continue;
+
+          const source = createRomajiSourceFromHtml(
+            example.kanji,
+            japaneseText.segmentTextByReadingIndex,
+          );
+          const kana = getKanaFromSource(source);
+          const fudeRomaji = romajiEngine.romanizeJapaneseSource(source);
+          const row = {
+            id: level + "-Bab-" + chapterNumber + "-vocab-lesson-" + (lessonIndex + 1) + "-example-" + (exampleIndex + 1),
+            sourceFile: relativePath,
+            level,
+            chapter: chapterNumber,
+            grammar: "Kosakata: " + String(lesson.title ?? "Submateri " + (lessonIndex + 1)),
+            surface: source.surface,
+            kana,
+            fudeRomaji,
+          };
+          if (!kana || !fudeRomaji) {
+            skipped.push({
+              ...row,
+              reason: !kana ? "reading unavailable for one or more kanji" : "Fude romanizer returned null",
+            });
+          } else {
+            examples.push(row);
+          }
+        }
+      }
     }
   }
 
@@ -238,7 +272,25 @@ async function main() {
     for (const entry of chapter.vocab ?? []) {
       if (!entry.kana || !entry.romaji) continue;
       vocabulary.push({
-        id: "Bab-" + chapter.bab + "-" + entry.kanji,
+        id: "Minna-Bab-" + chapter.bab + "-" + entry.kanji,
+        level: entry.level ?? chapter.level ?? "N5/N4",
+        surface: entry.kanji,
+        kana: entry.kana,
+        manualRomaji: entry.romaji,
+      });
+    }
+  }
+
+  // Audit every headword in the N3 curriculum too; the earlier exporter only
+  // included Minna vocabulary, which left all 1,451 N3 words out of comparison.
+  const n3VocabularyData = await readJson("data/n3-bunpou.json");
+  for (const chapter of n3VocabularyData) {
+    for (const entry of chapter.vocab ?? []) {
+      if (!entry.kana || !entry.romaji) continue;
+      vocabulary.push({
+        id: "N3-Bab-" + chapter.bab + "-" + entry.kanji,
+        level: "N3",
+        bab: chapter.bab,
         surface: entry.kanji,
         kana: entry.kana,
         manualRomaji: entry.romaji,
@@ -248,7 +300,7 @@ async function main() {
 
   const output = {
     generatedAt: new Date().toISOString(),
-    scope: "Minna no Nihongo N5/N4 corpus, N3 Bunpou corpus, and all curated Minna vocabulary entries",
+    scope: "Minna N5/N4, all N3 Bunpou and vocabulary-lesson examples, Minna vocabulary, and all N3 vocabulary headwords",
     metrics: {
       chapterFiles: CHAPTER_FILES.length,
       automaticRomajiExamples: examples.length,
