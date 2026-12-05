@@ -268,7 +268,7 @@ const ROMAJI_FORCED_COMPOUND_SURFACES = [
   "会社員",
   "旅行会社",
   "普通形",
-  // 분かる harus diperlakukan sebagai satu akar verba sebelum akhiran ません／ます.
+  // 分かる harus diperlakukan sebagai satu akar verba sebelum akhiran ません／ます.
   "分かり",
   "開きます",
   "市場",
