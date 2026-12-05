@@ -10,7 +10,7 @@ const Module = require("node:module");
 const ts = require("typescript");
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
-async function loadTypeScriptModule(relativePath) {
+async function loadTypeScriptModule(relativePath, customRequire = undefined) {
   const filename = path.join(ROOT, relativePath);
   const source = await readFile(filename, "utf8");
   const compiled = ts.transpileModule(source, {
@@ -31,11 +31,43 @@ async function loadTypeScriptModule(relativePath) {
   const loaded = new Module(filename);
   loaded.filename = filename;
   loaded.paths = Module._nodeModulePaths(path.dirname(filename));
+  const originalRequire = loaded.require.bind(loaded);
+  loaded.require = (specifier) => {
+    const result = customRequire?.(specifier);
+    if (result?.found) return result.value;
+    return originalRequire(specifier);
+  };
   loaded._compile(compiled.outputText, filename);
   return loaded.exports;
 }
 
 const { romanizeJapaneseSource, resolveRomaji } = await loadTypeScriptModule("lib/japanese-romaji.ts");
+const readingIndex = JSON.parse(
+  await readFile(path.join(ROOT, "data", "japanese-reading-index.json"), "utf8"),
+);
+const japaneseText = await loadTypeScriptModule(
+  "lib/japanese-text.ts",
+  (specifier) => specifier === "@/data/japanese-reading-index.json"
+    ? { found: true, value: readingIndex }
+    : { found: false },
+);
+
+function createSourceFromReadingIndex(surface) {
+  const segments = japaneseText.segmentTextByReadingIndex(surface);
+  const rubySpans = [];
+  let cursor = 0;
+
+  for (const segment of segments) {
+    const start = cursor;
+    cursor += segment.text.length;
+    if (segment.reading) {
+      rubySpans.push({ start, end: cursor, reading: segment.reading });
+    }
+  }
+
+  return { surface, rubySpans };
+}
+
 
 const tests = [
   {
@@ -204,6 +236,47 @@ const tests = [
     expected: "kono setsumei wa wakarinikukatta desu.",
   },
 ];
+
+const corpusRegressionTests = [
+  {
+    name: "忘れて uses わすれて and not a corrupted reading",
+    surface: "彼は研究に熱中して、時間を忘れてしまった。",
+    expected: "kare wa kenkyuu ni netchuu shite, jikan o wasurete shimatta.",
+  },
+  {
+    name: "基づいて stays as one verb form",
+    surface: "この小説は作者の経験に基づいて書かれている。",
+    expected: "kono shousetsu wa sakusha no keiken ni motozuite kakarete iru.",
+  },
+  {
+    name: "いるんですね keeps the explanatory ん separate",
+    surface: "毎日練習しているんですね。発音が自然なわけです。",
+    expected: "mainichi renshuu shite irun desu ne. hatsuon ga shizen na wake desu.",
+  },
+  {
+    name: "かまいません remains one word",
+    surface: "この部屋では、日本語で話してもかまいません。",
+    expected: "kono heya de wa, nihongo de hanashite mo kamaimasen.",
+  },
+  {
+    name: "海外でも preserves the boundary after 海外",
+    surface: "この会社は海外でも商品を販売している。",
+    expected: "kono kaisha wa kaigai demo shouhin o hanbai shite iru.",
+  },
+  {
+    name: "近いホテル keeps the adjective and noun separate",
+    surface: "出張のときは、駅に近いホテルに宿泊することが多い。",
+    expected: "shucchou no toki wa, eki ni chikai hoteru ni shukuhaku suru koto ga ooi.",
+  },
+];
+
+for (const test of corpusRegressionTests) {
+  tests.push({
+    name: test.name,
+    source: createSourceFromReadingIndex(test.surface),
+    expected: test.expected,
+  });
+}
 
 let failures = 0;
 for (const test of tests) {
