@@ -9,6 +9,7 @@ on:
       - "data/kosakata.json"
       - "data/japanese-reading-index.json"
       - "lib/japanese-romaji.ts"
+      - "components/JapaneseReading.tsx"
       - "lib/japanese-text.ts"
       - "scripts/export-romaji-corpus.mjs"
       - "scripts/compare-romaji-cutlet.py"
