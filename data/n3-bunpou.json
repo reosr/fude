@@ -10838,6 +10838,341 @@
             "translation": "Untuk mencegah pencemaran sungai, mari jangan membuang sampah sembarangan."
           }
         ]
+      },
+      {
+        "title": "Benda rumah tangga dan benda sehari-hari",
+        "explanation": "Kata-kata ini menamai benda yang ditemui di rumah, kantor, atau tempat umum. Beberapa kata memiliki arti konkret dan sering muncul dalam deskripsi aktivitas sehari-hari.",
+        "focusWords": [
+          "アイロン",
+          "穴",
+          "油",
+          "板",
+          "柄",
+          "帯",
+          "インク",
+          "オフィス"
+        ],
+        "collocations": [
+          {
+            "phrase": "アイロンをかける",
+            "meaning": "menyetrika pakaian"
+          },
+          {
+            "phrase": "穴を開ける",
+            "meaning": "membuat lubang"
+          },
+          {
+            "phrase": "油を使う",
+            "meaning": "menggunakan minyak"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "シャツにアイロンをかけてから、出かけた。",
+            "translation": "Saya menyetrika kemeja sebelum pergi."
+          },
+          {
+            "kanji": "壁に小さな穴が開いている。",
+            "translation": "Ada lubang kecil di dinding."
+          },
+          {
+            "kanji": "この料理には少し油を使います。",
+            "translation": "Masakan ini menggunakan sedikit minyak."
+          },
+          {
+            "kanji": "オフィスの机に新しいインクと紙を用意した。",
+            "translation": "Saya menyiapkan tinta dan kertas di meja kantor."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "穴",
+            "text": "穴 berarti lubang atau rongga. Untuk menyebut tindakan membuat lubang, gunakan 穴を開ける."
+          },
+          {
+            "title": "油",
+            "text": "油 dapat berarti minyak masak atau minyak secara umum. Maknanya ditentukan oleh konteks."
+          }
+        ]
+      },
+      {
+        "title": "Alam, cuaca, dan sumber daya",
+        "explanation": "Kata-kata ini digunakan untuk menggambarkan alam, bentuk permukaan bumi, cuaca, dan sumber daya.",
+        "focusWords": [
+          "嵐",
+          "泡",
+          "泉",
+          "稲",
+          "岩",
+          "沖",
+          "丘",
+          "エネルギー"
+        ],
+        "collocations": [
+          {
+            "phrase": "嵐が来る",
+            "meaning": "badai datang"
+          },
+          {
+            "phrase": "泡が立つ",
+            "meaning": "buih terbentuk"
+          },
+          {
+            "phrase": "エネルギーを使う",
+            "meaning": "menggunakan energi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "夜の間に嵐が通り過ぎ、朝には空が晴れていた。",
+            "translation": "Badai berlalu pada malam hari dan langit cerah pada pagi harinya."
+          },
+          {
+            "kanji": "せっけんを使うと、水に細かい泡が立つ。",
+            "translation": "Saat menggunakan sabun, buih-buih kecil terbentuk di air."
+          },
+          {
+            "kanji": "山の近くにきれいな泉がある。",
+            "translation": "Ada mata air yang jernih di dekat gunung."
+          },
+          {
+            "kanji": "この地域では、太陽の光を利用してエネルギーを作っている。",
+            "translation": "Di wilayah ini, energi dihasilkan dengan memanfaatkan cahaya matahari."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "沖",
+            "text": "沖 berarti perairan lepas pantai, bukan pantai itu sendiri."
+          },
+          {
+            "title": "稲",
+            "text": "稲 adalah tanaman padi yang masih tumbuh di sawah. Setelah dipanen dan menjadi beras, istilahnya berbeda."
+          }
+        ]
+      },
+      {
+        "title": "Keluarga, orang, dan makhluk hidup",
+        "explanation": "Kosakata ini membantu menjelaskan hubungan keluarga, orang, serta tokoh atau hewan yang muncul dalam cerita.",
+        "focusWords": [
+          "一家",
+          "従兄弟",
+          "兎",
+          "牛",
+          "王",
+          "王様",
+          "王子",
+          "鬼"
+        ],
+        "collocations": [
+          {
+            "phrase": "一家で出かける",
+            "meaning": "pergi bersama seluruh keluarga"
+          },
+          {
+            "phrase": "従兄弟に会う",
+            "meaning": "bertemu sepupu"
+          },
+          {
+            "phrase": "牛を飼う",
+            "meaning": "memelihara sapi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "夏休みに一家で海へ出かけた。",
+            "translation": "Saat liburan musim panas, seluruh keluarga pergi ke laut."
+          },
+          {
+            "kanji": "久しぶりに従兄弟に会って、子供のころの話をした。",
+            "translation": "Saya bertemu sepupu setelah lama tidak berjumpa dan membicarakan masa kecil."
+          },
+          {
+            "kanji": "祖父は若いころ、牛を飼っていたそうです。",
+            "translation": "Konon, kakek memelihara sapi ketika masih muda."
+          },
+          {
+            "kanji": "その物語には、王様と王子、そして鬼が登場する。",
+            "translation": "Dalam cerita itu muncul seorang raja, pangeran, dan oni."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "従兄弟",
+            "text": "従兄弟 berarti sepupu laki-laki dalam penulisan yang dicantumkan pada daftar ini. Dalam percakapan, bentuk いとこ juga umum."
+          },
+          {
+            "title": "鬼",
+            "text": "鬼 merujuk pada makhluk dalam cerita rakyat Jepang, bukan selalu hantu."
+          }
+        ]
+      },
+      {
+        "title": "Kegiatan, perpindahan, dan proses",
+        "explanation": "Kata-kata ini membantu menjelaskan perpindahan, aktivitas, dan proses yang berlangsung.",
+        "focusWords": [
+          "移動",
+          "行き",
+          "横断",
+          "印刷",
+          "引用",
+          "引退",
+          "演技",
+          "演奏"
+        ],
+        "collocations": [
+          {
+            "phrase": "場所を移動する",
+            "meaning": "berpindah tempat"
+          },
+          {
+            "phrase": "道路を横断する",
+            "meaning": "menyeberangi jalan"
+          },
+          {
+            "phrase": "文章を引用する",
+            "meaning": "mengutip tulisan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "会場内を移動するときは、案内表示に従ってください。",
+            "translation": "Saat berpindah di dalam lokasi acara, ikuti petunjuk arah."
+          },
+          {
+            "kanji": "道路を横断するときは、左右をよく確認しましょう。",
+            "translation": "Saat menyeberangi jalan, periksalah kanan dan kiri dengan saksama."
+          },
+          {
+            "kanji": "レポートには、参考文献から文章を引用した。",
+            "translation": "Dalam laporan, saya mengutip tulisan dari referensi."
+          },
+          {
+            "kanji": "彼は長い間舞台で演奏を続け、去年引退した。",
+            "translation": "Dia terus tampil bermain musik di panggung selama bertahun-tahun dan pensiun tahun lalu."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "行き",
+            "text": "行き dapat berarti arah atau perjalanan pergi, misalnya 東京行きの電車 (kereta tujuan Tokyo)."
+          },
+          {
+            "title": "引用",
+            "text": "引用 adalah tindakan mengutip sumber. Dalam tulisan akademis, sumber kutipan perlu disebutkan."
+          }
+        ]
+      },
+      {
+        "title": "Kesehatan, tubuh, dan layanan",
+        "explanation": "Kosakata ini sering digunakan dalam situasi kesehatan, perawatan diri, dan layanan sehari-hari.",
+        "focusWords": [
+          "痛み",
+          "医療",
+          "うがい",
+          "栄養",
+          "依頼",
+          "いけない",
+          "衣服"
+        ],
+        "collocations": [
+          {
+            "phrase": "痛みがある",
+            "meaning": "merasakan sakit"
+          },
+          {
+            "phrase": "医療を受ける",
+            "meaning": "mendapatkan layanan medis"
+          },
+          {
+            "phrase": "うがいをする",
+            "meaning": "berkumur"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "階段から落ちて、足に痛みが残った。",
+            "translation": "Setelah jatuh dari tangga, rasa sakit masih terasa di kaki."
+          },
+          {
+            "kanji": "この地域では、子供も安心して医療を受けられる。",
+            "translation": "Di wilayah ini, anak-anak juga dapat memperoleh layanan medis dengan aman."
+          },
+          {
+            "kanji": "外から帰ったら、手を洗ってうがいをしてください。",
+            "translation": "Setelah pulang dari luar, cucilah tangan dan berkumurlah."
+          },
+          {
+            "kanji": "健康を保つには、十分な栄養を取ることが大切です。",
+            "translation": "Untuk menjaga kesehatan, penting untuk mendapatkan nutrisi yang cukup."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "いけない",
+            "text": "いけない dapat berarti tidak boleh atau tidak baik. Dalam pola ～てはいけない, kata ini menyatakan larangan."
+          },
+          {
+            "title": "依頼",
+            "text": "依頼 adalah permintaan yang biasanya cukup formal, misalnya bantuan atau pekerjaan yang diminta kepada orang lain."
+          }
+        ]
+      },
+      {
+        "title": "Konsep, informasi, dan cara menyatakan pendapat",
+        "explanation": "Kata-kata ini dipakai untuk menjelaskan gagasan, menyatakan sesuatu, atau menyusun informasi.",
+        "focusWords": [
+          "あらゆる",
+          "あるいは",
+          "表す",
+          "現れ",
+          "案",
+          "暗記",
+          "一致",
+          "一般"
+        ],
+        "collocations": [
+          {
+            "phrase": "気持ちを表す",
+            "meaning": "mengungkapkan perasaan"
+          },
+          {
+            "phrase": "意見が一致する",
+            "meaning": "pendapat sejalan"
+          },
+          {
+            "phrase": "案を出す",
+            "meaning": "mengajukan usulan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この記号は危険を表している。",
+            "translation": "Simbol ini menunjukkan bahaya."
+          },
+          {
+            "kanji": "二人の意見が一致したので、計画を進めることにした。",
+            "translation": "Karena pendapat keduanya sejalan, kami memutuskan melanjutkan rencana."
+          },
+          {
+            "kanji": "会議では、問題を解決するための案がいくつも出された。",
+            "translation": "Dalam rapat, beberapa usulan untuk menyelesaikan masalah diajukan."
+          },
+          {
+            "kanji": "試験の前に、重要な言葉を暗記した。",
+            "translation": "Sebelum ujian, saya menghafal kata-kata penting."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "あるいは",
+            "text": "あるいは menyatakan pilihan seperti 'atau', dengan nuansa cenderung lebih tertulis atau formal."
+          },
+          {
+            "title": "現れ",
+            "text": "現れ adalah nomina yang berarti perwujudan atau tanda yang tampak. Kata kerja dasarnya adalah 現れる."
+          }
+        ]
       }
     ]
   },
@@ -11423,6 +11758,337 @@
             "translation": "Saya memeriksa berita yang berkaitan dengan keuangan setiap pagi."
           }
         ]
+      },
+      {
+        "title": "Perusahaan, lembaga, dan hubungan antarnegara",
+        "explanation": "Kata-kata ini digunakan dalam konteks organisasi dan hubungan masyarakat. 企業 adalah perusahaan, 外交 berhubungan dengan hubungan luar negeri, dan 機関 dapat berarti lembaga atau institusi.",
+        "focusWords": [
+          "企業",
+          "外交",
+          "機関",
+          "局",
+          "監督",
+          "管理",
+          "関連"
+        ],
+        "collocations": [
+          {
+            "phrase": "企業で働く",
+            "meaning": "bekerja di perusahaan"
+          },
+          {
+            "phrase": "外交関係",
+            "meaning": "hubungan diplomatik"
+          },
+          {
+            "phrase": "情報を管理する",
+            "meaning": "mengelola informasi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この企業は海外にも支店を持っている。",
+            "translation": "Perusahaan ini juga memiliki cabang di luar negeri."
+          },
+          {
+            "kanji": "両国は外交について話し合う予定です。",
+            "translation": "Kedua negara berencana membahas hubungan diplomatik."
+          },
+          {
+            "kanji": "この機関では、留学生の相談を受け付けている。",
+            "translation": "Lembaga ini menerima konsultasi dari pelajar internasional."
+          },
+          {
+            "kanji": "個人情報は厳しく管理しなければならない。",
+            "translation": "Informasi pribadi harus dikelola dengan ketat."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "機関",
+            "text": "機関 dapat berarti organisasi resmi atau mekanisme suatu alat. Maknanya ditentukan oleh konteks."
+          },
+          {
+            "title": "関連",
+            "text": "関連する berarti memiliki hubungan atau keterkaitan dengan sesuatu."
+          }
+        ]
+      },
+      {
+        "title": "Perasaan, sikap, dan reaksi",
+        "explanation": "Kata-kata ini membantu menyatakan perasaan, sikap terhadap sesuatu, dan reaksi seseorang.",
+        "focusWords": [
+          "覚悟",
+          "我慢",
+          "がっかり",
+          "気の毒",
+          "機嫌",
+          "感心",
+          "感じる"
+        ],
+        "collocations": [
+          {
+            "phrase": "覚悟を決める",
+            "meaning": "memantapkan tekad"
+          },
+          {
+            "phrase": "我慢する",
+            "meaning": "menahan diri"
+          },
+          {
+            "phrase": "機嫌がいい",
+            "meaning": "suasana hati sedang baik"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "何が起きても最後まで続ける覚悟を決めた。",
+            "translation": "Saya memantapkan tekad untuk terus melanjutkan sampai akhir apa pun yang terjadi."
+          },
+          {
+            "kanji": "電車が来るまで、寒さを我慢して待った。",
+            "translation": "Saya menahan dingin sambil menunggu sampai kereta datang."
+          },
+          {
+            "kanji": "試合に負けて、選手たちはがっかりしていた。",
+            "translation": "Para pemain kecewa karena kalah dalam pertandingan."
+          },
+          {
+            "kanji": "彼は小さな子供にも親切で、本当に感心した。",
+            "translation": "Dia bahkan ramah kepada anak kecil, dan saya benar-benar kagum."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "我慢",
+            "text": "我慢 berarti menahan rasa tidak nyaman atau keinginan. Bentuk 我慢する lazim digunakan."
+          },
+          {
+            "title": "気の毒",
+            "text": "気の毒 menyatakan rasa kasihan atau simpati kepada orang lain."
+          }
+        ]
+      },
+      {
+        "title": "Perjalanan, pengamatan, dan kegiatan umum",
+        "explanation": "Kosakata ini sering muncul saat membicarakan kegiatan di luar rumah, pariwisata, pengamatan, dan pertolongan.",
+        "focusWords": [
+          "外出",
+          "観光",
+          "観察",
+          "観客",
+          "帰宅",
+          "患者",
+          "救助",
+          "競技"
+        ],
+        "collocations": [
+          {
+            "phrase": "外出する",
+            "meaning": "pergi keluar"
+          },
+          {
+            "phrase": "観光客が増える",
+            "meaning": "jumlah wisatawan bertambah"
+          },
+          {
+            "phrase": "患者を救助する",
+            "meaning": "menyelamatkan pasien"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "今日は外出する予定がないので、家で勉強する。",
+            "translation": "Hari ini saya tidak berencana pergi keluar, jadi saya belajar di rumah."
+          },
+          {
+            "kanji": "この町には毎年多くの観光客が訪れる。",
+            "translation": "Setiap tahun banyak wisatawan mengunjungi kota ini."
+          },
+          {
+            "kanji": "動物の行動を長い時間観察した。",
+            "translation": "Saya mengamati perilaku hewan dalam waktu yang lama."
+          },
+          {
+            "kanji": "事故の後、救助隊が患者を病院へ運んだ。",
+            "translation": "Setelah kecelakaan, tim penyelamat membawa pasien ke rumah sakit."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "観客 dan 観光客",
+            "text": "観客 adalah penonton suatu acara; 観光客 adalah wisatawan yang mengunjungi suatu tempat."
+          },
+          {
+            "title": "帰宅",
+            "text": "帰宅 berarti pulang ke rumah. Kata ini lebih formal daripada 帰る."
+          }
+        ]
+      },
+      {
+        "title": "Uang, aset, dan bahan",
+        "explanation": "Kelompok ini mencakup kosakata yang berkaitan dengan uang, investasi, dan benda berbahan tertentu.",
+        "focusWords": [
+          "株",
+          "金",
+          "金庫",
+          "金銭",
+          "金属",
+          "金融",
+          "基本"
+        ],
+        "collocations": [
+          {
+            "phrase": "株を買う",
+            "meaning": "membeli saham"
+          },
+          {
+            "phrase": "金庫に保管する",
+            "meaning": "menyimpan di brankas"
+          },
+          {
+            "phrase": "金属で作る",
+            "meaning": "membuat dari logam"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "父は株について勉強している。",
+            "translation": "Ayah sedang mempelajari tentang saham."
+          },
+          {
+            "kanji": "大切な書類は金庫に保管してある。",
+            "translation": "Dokumen penting disimpan di brankas."
+          },
+          {
+            "kanji": "この部品は丈夫な金属で作られている。",
+            "translation": "Komponen ini dibuat dari logam yang kuat."
+          },
+          {
+            "kanji": "金融に関する知識は、生活の中でも役に立つ。",
+            "translation": "Pengetahuan tentang keuangan juga berguna dalam kehidupan sehari-hari."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "金と金銭",
+            "text": "金 dapat berarti uang secara umum. 金銭 adalah istilah yang lebih formal untuk uang atau urusan keuangan."
+          },
+          {
+            "title": "株",
+            "text": "株 dalam konteks ekonomi berarti saham. Dalam konteks lain, kanji ini dapat memiliki makna berbeda."
+          }
+        ]
+      },
+      {
+        "title": "Sifat, kemampuan, dan keadaan",
+        "explanation": "Kata sifat ini digunakan untuk menilai keadaan, ukuran, atau kemampuan seseorang maupun benda.",
+        "focusWords": [
+          "きつい",
+          "奇妙",
+          "器用",
+          "強力",
+          "巨大",
+          "気候",
+          "筋肉"
+        ],
+        "collocations": [
+          {
+            "phrase": "仕事がきつい",
+            "meaning": "pekerjaannya berat"
+          },
+          {
+            "phrase": "奇妙な音",
+            "meaning": "suara yang aneh"
+          },
+          {
+            "phrase": "器用に作る",
+            "meaning": "membuat dengan terampil"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この仕事は時間が長くて、かなりきつい。",
+            "translation": "Pekerjaan ini memakan waktu lama dan cukup berat."
+          },
+          {
+            "kanji": "夜中に奇妙な音が聞こえた。",
+            "translation": "Saya mendengar suara aneh pada tengah malam."
+          },
+          {
+            "kanji": "彼女は器用なので、細かいものも上手に作れる。",
+            "translation": "Dia terampil sehingga dapat membuat benda-benda kecil dengan baik."
+          },
+          {
+            "kanji": "この地域には巨大な建物が建てられた。",
+            "translation": "Sebuah bangunan raksasa dibangun di wilayah ini."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "きつい",
+            "text": "きつい dapat menggambarkan sesuatu yang ketat, berat, intens, atau menyengat."
+          },
+          {
+            "title": "器用",
+            "text": "器用 berarti terampil atau cekatan, terutama untuk pekerjaan yang membutuhkan ketelitian."
+          }
+        ]
+      },
+      {
+        "title": "Komunikasi, penilaian, dan hubungan sosial",
+        "explanation": "Kata-kata ini digunakan dalam pembicaraan, penilaian, dan hubungan dengan orang lain.",
+        "focusWords": [
+          "疑問",
+          "感心",
+          "関する",
+          "関連",
+          "寄付",
+          "競技",
+          "行儀"
+        ],
+        "collocations": [
+          {
+            "phrase": "疑問を持つ",
+            "meaning": "memiliki pertanyaan atau keraguan"
+          },
+          {
+            "phrase": "寄付をする",
+            "meaning": "memberikan donasi"
+          },
+          {
+            "phrase": "重要性を強調する",
+            "meaning": "menekankan pentingnya"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "説明を聞いても、まだいくつか疑問が残っている。",
+            "translation": "Meskipun sudah mendengar penjelasan, masih ada beberapa pertanyaan."
+          },
+          {
+            "kanji": "この団体は災害の被災者に寄付をした。",
+            "translation": "Organisasi ini memberikan donasi kepada korban bencana."
+          },
+          {
+            "kanji": "先生は安全の重要性を強調した。",
+            "translation": "Guru menekankan pentingnya keselamatan."
+          },
+          {
+            "kanji": "食事のときの行儀に気をつけましょう。",
+            "translation": "Mari perhatikan tata krama saat makan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "関する dan 関連する",
+            "text": "関する berarti berkenaan dengan atau mengenai. 関連する menekankan adanya hubungan antara dua hal."
+          },
+          {
+            "title": "行儀",
+            "text": "行儀 berkaitan dengan tata krama dan perilaku yang dianggap sopan dalam situasi sosial."
+          }
+        ]
       }
     ]
   },
@@ -12004,6 +12670,333 @@
           {
             "kanji": "彼は仕事を通じて、さまざまな人と<ruby>交際<rt>こうさい</rt></ruby>するようになった。",
             "translation": "Melalui pekerjaannya, dia mulai bergaul dengan berbagai macam orang."
+          }
+        ]
+      },
+      {
+        "title": "Bahasa, gagasan, dan penjelasan",
+        "explanation": "言語 dan 語学 berkaitan dengan bahasa atau pembelajaran bahasa, sedangkan 語 berarti kata atau bahasa tertentu. 前者 dan 後者 membantu merujuk pada dua hal yang sudah disebut.",
+        "focusWords": [
+          "言語",
+          "語",
+          "語学",
+          "諺",
+          "後者",
+          "これら"
+        ],
+        "collocations": [
+          {
+            "phrase": "言語を学ぶ",
+            "meaning": "mempelajari bahasa"
+          },
+          {
+            "phrase": "語学を勉強する",
+            "meaning": "belajar ilmu bahasa"
+          },
+          {
+            "phrase": "諺を覚える",
+            "meaning": "menghafal peribahasa"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "言語を学ぶと、その国の文化も理解しやすくなる。",
+            "translation": "Dengan mempelajari bahasa, budaya negara tersebut juga menjadi lebih mudah dipahami."
+          },
+          {
+            "kanji": "前者は安く、後者は長く使えるという特徴がある。",
+            "translation": "Yang pertama murah, sedangkan yang kedua memiliki keunggulan dapat digunakan lama."
+          },
+          {
+            "kanji": "語学の勉強では、毎日少しずつ練習することが大切だ。",
+            "translation": "Dalam belajar bahasa, penting untuk berlatih sedikit demi sedikit setiap hari."
+          },
+          {
+            "kanji": "祖父から日本の古い諺を教えてもらった。",
+            "translation": "Kakek mengajari saya peribahasa Jepang kuno."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "前者 dan 後者",
+            "text": "前者 menunjuk hal yang disebut pertama, sedangkan 後者 menunjuk hal yang disebut belakangan."
+          },
+          {
+            "title": "言語 dan 語学",
+            "text": "言語 berarti bahasa sebagai sistem komunikasi. 語学 berarti studi atau pembelajaran bahasa."
+          }
+        ]
+      },
+      {
+        "title": "Pembangunan, arsitektur, dan teknologi",
+        "explanation": "建設 berfokus pada proses pembangunan, sementara 建築 lebih dekat dengan bidang atau hasil arsitektur. 設計 berarti rancangan atau proses merancang.",
+        "focusWords": [
+          "建設",
+          "建築",
+          "高速",
+          "劇場",
+          "ケース"
+        ],
+        "collocations": [
+          {
+            "phrase": "道路を建設する",
+            "meaning": "membangun jalan"
+          },
+          {
+            "phrase": "建築を学ぶ",
+            "meaning": "mempelajari arsitektur"
+          },
+          {
+            "phrase": "装置を設計する",
+            "meaning": "merancang perangkat"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "新しい橋の建設が来月から始まる。",
+            "translation": "Pembangunan jembatan baru akan dimulai bulan depan."
+          },
+          {
+            "kanji": "彼は大学で建築を学んでいる。",
+            "translation": "Dia mempelajari arsitektur di universitas."
+          },
+          {
+            "kanji": "この装置は温度を自動で調整する。",
+            "translation": "Perangkat ini mengatur suhu secara otomatis."
+          },
+          {
+            "kanji": "劇場の設計には、安全性も考えなければならない。",
+            "translation": "Dalam merancang gedung teater, keselamatan juga harus dipertimbangkan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "建設 dan 建築",
+            "text": "建設 lebih umum untuk proses membangun fasilitas atau infrastruktur. 建築 berkaitan dengan arsitektur dan pembangunan gedung."
+          },
+          {
+            "title": "装置",
+            "text": "装置 adalah perangkat atau alat yang memiliki fungsi tertentu, sering dipakai dalam konteks teknis."
+          }
+        ]
+      },
+      {
+        "title": "Negara, pemerintahan, dan kehidupan publik",
+        "explanation": "憲法 adalah konstitusi, 国会 adalah parlemen, dan 候補 berarti calon atau kandidat. Kata-kata ini sering muncul dalam berita atau bacaan formal.",
+        "focusWords": [
+          "憲法",
+          "国語",
+          "国民",
+          "国家",
+          "国会",
+          "候補",
+          "県"
+        ],
+        "collocations": [
+          {
+            "phrase": "憲法を守る",
+            "meaning": "mematuhi konstitusi"
+          },
+          {
+            "phrase": "国会で話し合う",
+            "meaning": "membahas di parlemen"
+          },
+          {
+            "phrase": "候補を選ぶ",
+            "meaning": "memilih kandidat"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "憲法は国の基本的な決まりを定めている。",
+            "translation": "Konstitusi menetapkan aturan dasar negara."
+          },
+          {
+            "kanji": "国会では、新しい法律について話し合っている。",
+            "translation": "Di parlemen, undang-undang baru sedang dibahas."
+          },
+          {
+            "kanji": "選挙では、候補者の考えをよく聞くことが大切だ。",
+            "translation": "Dalam pemilihan, penting untuk mendengarkan gagasan para kandidat dengan saksama."
+          },
+          {
+            "kanji": "県によって、使われる方言が少し違う。",
+            "translation": "Dialek yang digunakan sedikit berbeda bergantung pada prefektur."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "国家 dan 国民",
+            "text": "国家 berarti negara sebagai entitas atau sistem politik. 国民 berarti rakyat atau warga negara."
+          },
+          {
+            "title": "候補",
+            "text": "候補 berarti calon atau kandidat. 候補者 umum digunakan untuk menyebut orang yang mencalonkan diri."
+          }
+        ]
+      },
+      {
+        "title": "Kelompok, organisasi, dan interaksi sosial",
+        "explanation": "組 dan 組む dapat berhubungan dengan kelompok atau tindakan menyusun sesuatu. 個人 menekankan satu orang, sedangkan 経営 berarti mengelola usaha atau organisasi.",
+        "focusWords": [
+          "組",
+          "組む",
+          "個人",
+          "交際",
+          "経営",
+          "混雑",
+          "候補"
+        ],
+        "collocations": [
+          {
+            "phrase": "グループを組む",
+            "meaning": "membentuk kelompok"
+          },
+          {
+            "phrase": "会社を経営する",
+            "meaning": "mengelola perusahaan"
+          },
+          {
+            "phrase": "個人の意見",
+            "meaning": "pendapat pribadi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "学生は三人ずつ組になって、会話を練習した。",
+            "translation": "Para siswa membentuk kelompok yang terdiri dari tiga orang untuk berlatih percakapan."
+          },
+          {
+            "kanji": "彼女は小さな店を経営している。",
+            "translation": "Dia mengelola sebuah toko kecil."
+          },
+          {
+            "kanji": "個人の考えを尊重することが大切だ。",
+            "translation": "Penting untuk menghargai pemikiran pribadi."
+          },
+          {
+            "kanji": "駅は朝の通勤時間にとても混雑する。",
+            "translation": "Stasiun sangat ramai pada jam berangkat kerja pagi."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "組 dan 組む",
+            "text": "組 dapat berarti kelompok atau pasangan, sedangkan 組む adalah kata kerja seperti membentuk kelompok, menyusun, atau bekerja sama."
+          },
+          {
+            "title": "個人",
+            "text": "個人 menekankan satu orang atau kepentingan pribadi."
+          }
+        ]
+      },
+      {
+        "title": "Alam, bahan, dan keadaan fisik",
+        "explanation": "Kelompok ini menggambarkan bahan alam, cuaca, dan kondisi fisik. 凍る adalah kata kerja yang berarti membeku, sedangkan 氷 adalah es sebagai benda.",
+        "focusWords": [
+          "煙",
+          "氷",
+          "凍る",
+          "穀物",
+          "小麦",
+          "粉",
+          "腰"
+        ],
+        "collocations": [
+          {
+            "phrase": "煙が出る",
+            "meaning": "asap keluar"
+          },
+          {
+            "phrase": "水が凍る",
+            "meaning": "air membeku"
+          },
+          {
+            "phrase": "小麦粉を使う",
+            "meaning": "menggunakan tepung terigu"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "隣の家から煙が出ているのが見えた。",
+            "translation": "Saya melihat asap keluar dari rumah sebelah."
+          },
+          {
+            "kanji": "寒い夜には、池の水が凍ることがある。",
+            "translation": "Pada malam yang dingin, air kolam terkadang membeku."
+          },
+          {
+            "kanji": "小麦粉でパンを作った。",
+            "translation": "Saya membuat roti dari tepung terigu."
+          },
+          {
+            "kanji": "腰に痛みがあるので、重い物を持たないようにしている。",
+            "translation": "Karena pinggang terasa sakit, saya berusaha tidak mengangkat benda berat."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "氷 dan 凍る",
+            "text": "氷 adalah es sebagai benda atau zat. 凍る adalah kata kerja yang berarti membeku."
+          },
+          {
+            "title": "小麦 dan 粉",
+            "text": "小麦 berarti gandum, sedangkan 粉 berarti bubuk atau tepung. 小麦粉 berarti tepung terigu."
+          }
+        ]
+      },
+      {
+        "title": "Perasaan, keberuntungan, dan kesulitan",
+        "explanation": "Kata-kata ini membantu menggambarkan pengalaman batin, rasa sakit, dan keadaan hidup.",
+        "focusWords": [
+          "苦痛",
+          "幸運",
+          "幸福",
+          "困難",
+          "欠陥",
+          "極",
+          "最低"
+        ],
+        "collocations": [
+          {
+            "phrase": "苦痛を感じる",
+            "meaning": "merasakan penderitaan"
+          },
+          {
+            "phrase": "幸運に恵まれる",
+            "meaning": "dikaruniai keberuntungan"
+          },
+          {
+            "phrase": "困難を乗り越える",
+            "meaning": "mengatasi kesulitan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "長い間、強い苦痛に悩まされていた。",
+            "translation": "Untuk waktu yang lama, dia terganggu oleh penderitaan yang berat."
+          },
+          {
+            "kanji": "幸運にも、最後の切符を買うことができた。",
+            "translation": "Untungnya, saya berhasil membeli tiket terakhir."
+          },
+          {
+            "kanji": "家族と過ごす時間に幸福を感じる。",
+            "translation": "Saya merasakan kebahagiaan saat menghabiskan waktu bersama keluarga."
+          },
+          {
+            "kanji": "困難な状況でも、協力すれば解決できることがある。",
+            "translation": "Bahkan dalam situasi sulit, ada masalah yang dapat diselesaikan melalui kerja sama."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "幸運 dan 幸福",
+            "text": "幸運 berarti keberuntungan atau nasib baik, sedangkan 幸福 berarti kebahagiaan."
+          },
+          {
+            "title": "困難",
+            "text": "困難 menunjukkan kesulitan yang cukup besar untuk diatasi."
           }
         ]
       }
@@ -12589,6 +13582,334 @@
             "translation": "Untuk menjaga kesehatan, makanan segar dan tidur yang cukup sangat penting."
           }
         ]
+      },
+      {
+        "title": "Kesehatan, tubuh, dan pemeriksaan",
+        "explanation": "Kosakata ini menjelaskan kondisi tubuh, pemeriksaan, dan layanan kesehatan.",
+        "focusWords": [
+          "酸素",
+          "神経",
+          "診察",
+          "睡眠",
+          "自身",
+          "信じる"
+        ],
+        "collocations": [
+          {
+            "phrase": "酸素を吸う",
+            "meaning": "menghirup oksigen"
+          },
+          {
+            "phrase": "診察を受ける",
+            "meaning": "menjalani pemeriksaan medis"
+          },
+          {
+            "phrase": "体温を測る",
+            "meaning": "mengukur suhu tubuh"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "人間は呼吸をして酸素を体に取り入れる。",
+            "translation": "Manusia bernapas dan memasukkan oksigen ke dalam tubuh."
+          },
+          {
+            "kanji": "熱が続いたので、病院で診察を受けた。",
+            "translation": "Karena demam terus berlanjut, saya menjalani pemeriksaan di rumah sakit."
+          },
+          {
+            "kanji": "毎朝、体温を測って記録している。",
+            "translation": "Setiap pagi saya mengukur dan mencatat suhu tubuh."
+          },
+          {
+            "kanji": "健康を保つためには、十分な睡眠が必要です。",
+            "translation": "Untuk menjaga kesehatan, tidur yang cukup diperlukan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "診察",
+            "text": "診察 adalah pemeriksaan yang dilakukan tenaga medis. 診断 lebih menekankan penentuan penyakit atau kondisi."
+          },
+          {
+            "title": "神経",
+            "text": "神経 berarti saraf dan juga dapat dipakai dalam ungkapan yang berkaitan dengan kepekaan."
+          }
+        ]
+      },
+      {
+        "title": "Pendidikan, bimbingan, dan masa depan",
+        "explanation": "Kosakata ini sering muncul dalam pembahasan sekolah, universitas, dan rencana masa depan. 進学 berarti melanjutkan pendidikan ke jenjang yang lebih tinggi.",
+        "focusWords": [
+          "進学",
+          "奨学金",
+          "指導",
+          "推薦",
+          "助手",
+          "署名",
+          "参考"
+        ],
+        "collocations": [
+          {
+            "phrase": "大学に進学する",
+            "meaning": "melanjutkan ke universitas"
+          },
+          {
+            "phrase": "奨学金を受ける",
+            "meaning": "menerima beasiswa"
+          },
+          {
+            "phrase": "先生の指導を受ける",
+            "meaning": "mendapat bimbingan guru"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "高校を卒業したら、大学に進学したい。",
+            "translation": "Setelah lulus SMA, saya ingin melanjutkan ke universitas."
+          },
+          {
+            "kanji": "彼女は奨学金を受けて、海外の大学で勉強している。",
+            "translation": "Dia menerima beasiswa dan belajar di universitas luar negeri."
+          },
+          {
+            "kanji": "先生の指導のおかげで、研究の方法がよく分かった。",
+            "translation": "Berkat bimbingan guru, saya memahami metode penelitian dengan baik."
+          },
+          {
+            "kanji": "申込書には、本人が署名してください。",
+            "translation": "Pada formulir pendaftaran, orang yang bersangkutan harus membubuhkan tanda tangan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "進学",
+            "text": "進学 adalah melanjutkan ke jenjang pendidikan berikutnya, bukan sekadar pindah sekolah."
+          },
+          {
+            "title": "推薦",
+            "text": "推薦 berarti rekomendasi. 推薦する digunakan ketika merekomendasikan seseorang atau sesuatu."
+          }
+        ]
+      },
+      {
+        "title": "Makanan, konsumsi, dan kebutuhan sehari-hari",
+        "explanation": "Kata-kata ini muncul saat membicarakan produk makanan, konsumsi, dan kebutuhan rumah tangga.",
+        "focusWords": [
+          "食品",
+          "食料",
+          "消費",
+          "植物",
+          "収穫",
+          "新鮮"
+        ],
+        "collocations": [
+          {
+            "phrase": "食品を買う",
+            "meaning": "membeli produk makanan"
+          },
+          {
+            "phrase": "食料を確保する",
+            "meaning": "menjamin persediaan pangan"
+          },
+          {
+            "phrase": "消費を減らす",
+            "meaning": "mengurangi konsumsi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この店では、安全な食品を販売している。",
+            "translation": "Toko ini menjual produk makanan yang aman."
+          },
+          {
+            "kanji": "災害に備えて、食料を家に保管しておく。",
+            "translation": "Untuk bersiap menghadapi bencana, simpan persediaan makanan di rumah."
+          },
+          {
+            "kanji": "電気の消費を減らすために、使わない部屋の電気を消した。",
+            "translation": "Untuk mengurangi konsumsi listrik, saya mematikan lampu di ruangan yang tidak digunakan."
+          },
+          {
+            "kanji": "植物は太陽の光と水を使って成長する。",
+            "translation": "Tumbuhan tumbuh dengan memanfaatkan cahaya matahari dan air."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "食品 dan 食料",
+            "text": "食品 adalah produk atau bahan pangan sebagai barang konsumsi. 食料 lebih menekankan makanan sebagai persediaan atau kebutuhan pangan."
+          },
+          {
+            "title": "食物",
+            "text": "食物 berarti makanan atau zat yang dimakan secara umum."
+          }
+        ]
+      },
+      {
+        "title": "Masyarakat, tempat tinggal, dan layanan",
+        "explanation": "Kosakata ini digunakan untuk menggambarkan warga, lingkungan tempat tinggal, dan layanan dalam masyarakat.",
+        "focusWords": [
+          "住民",
+          "住宅",
+          "周囲",
+          "首都",
+          "主要",
+          "宿泊",
+          "需要"
+        ],
+        "collocations": [
+          {
+            "phrase": "住民の意見",
+            "meaning": "pendapat warga"
+          },
+          {
+            "phrase": "住宅を建てる",
+            "meaning": "membangun rumah"
+          },
+          {
+            "phrase": "ホテルに宿泊する",
+            "meaning": "menginap di hotel"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "住民の意見を聞いてから、新しい公園を設計した。",
+            "translation": "Setelah mendengarkan pendapat warga, taman baru dirancang."
+          },
+          {
+            "kanji": "駅の周囲には新しい住宅が増えている。",
+            "translation": "Di sekitar stasiun, rumah-rumah baru semakin banyak."
+          },
+          {
+            "kanji": "東京は日本の首都です。",
+            "translation": "Tokyo adalah ibu kota Jepang."
+          },
+          {
+            "kanji": "出張のときは、駅に近いホテルに宿泊することが多い。",
+            "translation": "Saat perjalanan dinas, saya sering menginap di hotel dekat stasiun."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "住民 dan 住宅",
+            "text": "住民 menunjuk orang yang tinggal di suatu wilayah. 住宅 menunjuk bangunan atau hunian tempat mereka tinggal."
+          },
+          {
+            "title": "宿泊",
+            "text": "宿泊 berarti menginap atau tinggal sementara di tempat penginapan."
+          }
+        ]
+      },
+      {
+        "title": "Hubungan, kepercayaan, dan sikap",
+        "explanation": "Kata-kata ini membantu membicarakan hubungan sosial dan penilaian terhadap orang lain.",
+        "focusWords": [
+          "信用",
+          "信頼",
+          "親友",
+          "自慢",
+          "正直",
+          "人物",
+          "人生"
+        ],
+        "collocations": [
+          {
+            "phrase": "信用を失う",
+            "meaning": "kehilangan kepercayaan"
+          },
+          {
+            "phrase": "信頼できる人",
+            "meaning": "orang yang dapat dipercaya"
+          },
+          {
+            "phrase": "正直に話す",
+            "meaning": "berbicara dengan jujur"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "一度うそをつくと、周りの人から信用を失うことがある。",
+            "translation": "Jika sekali berbohong, seseorang bisa kehilangan kepercayaan orang-orang di sekitarnya."
+          },
+          {
+            "kanji": "困ったときに相談できる親友がいる。",
+            "translation": "Saya memiliki sahabat yang bisa diajak berkonsultasi saat kesulitan."
+          },
+          {
+            "kanji": "彼は正直な人物として知られている。",
+            "translation": "Dia dikenal sebagai sosok yang jujur."
+          },
+          {
+            "kanji": "人生について、家族とゆっくり話し合った。",
+            "translation": "Saya berbicara santai dengan keluarga tentang kehidupan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "信用 dan 信頼",
+            "text": "信用 sering berhubungan dengan kredibilitas atau keandalan. 信頼 lebih menekankan rasa percaya yang diberikan kepada seseorang atau organisasi."
+          },
+          {
+            "title": "親友",
+            "text": "親友 adalah teman yang sangat dekat atau sahabat karib."
+          }
+        ]
+      },
+      {
+        "title": "Istilah, penghubung, dan penekanan",
+        "explanation": "Kata-kata ini membantu menyusun penjelasan dan menghubungkan informasi.",
+        "focusWords": [
+          "しかも",
+          "したがって",
+          "じゃあ",
+          "少々",
+          "実に",
+          "じっと",
+          "順調"
+        ],
+        "collocations": [
+          {
+            "phrase": "しかも〜",
+            "meaning": "terlebih lagi ..."
+          },
+          {
+            "phrase": "したがって〜",
+            "meaning": "oleh karena itu ..."
+          },
+          {
+            "phrase": "少々お待ちください",
+            "meaning": "harap menunggu sebentar"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この店は安い。しかも、駅から近い。",
+            "translation": "Toko ini murah. Terlebih lagi, lokasinya dekat stasiun."
+          },
+          {
+            "kanji": "道が凍っている。したがって、車の運転には注意が必要だ。",
+            "translation": "Jalan sedang membeku. Oleh karena itu, perlu berhati-hati saat mengemudi."
+          },
+          {
+            "kanji": "じゃあ、会議は午後三時に始めましょう。",
+            "translation": "Kalau begitu, mari mulai rapat pukul tiga sore."
+          },
+          {
+            "kanji": "受付で少々お待ちくださいと言われた。",
+            "translation": "Di resepsionis saya diminta menunggu sebentar."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "しかも dan したがって",
+            "text": "しかも menambahkan informasi yang memperkuat pernyataan sebelumnya. したがって menyatakan akibat atau kesimpulan logis."
+          },
+          {
+            "title": "じゃあ",
+            "text": "じゃあ adalah bentuk percakapan yang santai dari では. Gunakan dengan orang yang akrab."
+          }
+        ]
       }
     ]
   },
@@ -13169,6 +14490,335 @@
           {
             "kanji": "食品を扱う場所では、いつも手や道具を<ruby>清潔<rt>せいけつ</rt></ruby>にしておきましょう。",
             "translation": "Di tempat yang menangani makanan, mari selalu menjaga kebersihan tangan dan peralatan."
+          }
+        ]
+      },
+      {
+        "title": "Sifat, kepribadian, dan keadaan",
+        "explanation": "Kata-kata ini digunakan untuk menggambarkan sifat seseorang atau keadaan suatu benda.",
+        "focusWords": [
+          "性格",
+          "清潔",
+          "鋭い",
+          "精神",
+          "成人",
+          "贅沢",
+          "青年"
+        ],
+        "collocations": [
+          {
+            "phrase": "性格が明るい",
+            "meaning": "berkepribadian ceria"
+          },
+          {
+            "phrase": "清潔に保つ",
+            "meaning": "menjaga tetap bersih"
+          },
+          {
+            "phrase": "鋭い意見",
+            "meaning": "pendapat yang tajam"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "彼女は明るい性格で、誰とでもすぐに話せる。",
+            "translation": "Dia berkepribadian ceria dan bisa segera berbicara dengan siapa saja."
+          },
+          {
+            "kanji": "食品を扱う場所は清潔に保たなければならない。",
+            "translation": "Tempat yang menangani makanan harus dijaga tetap bersih."
+          },
+          {
+            "kanji": "彼は問題の大切な点を鋭く指摘した。",
+            "translation": "Dia menunjukkan poin penting dari masalah itu dengan tajam."
+          },
+          {
+            "kanji": "精神的に疲れたときは、少し休むことも必要だ。",
+            "translation": "Saat lelah secara mental, beristirahat sebentar juga diperlukan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "鋭い",
+            "text": "鋭い dapat menggambarkan benda tajam, tetapi juga pendapat, pengamatan, atau pertanyaan yang tepat."
+          },
+          {
+            "title": "精神",
+            "text": "精神 berkaitan dengan pikiran atau kondisi mental, berbeda dari 体 yang menunjuk tubuh."
+          }
+        ]
+      },
+      {
+        "title": "Pemerintahan, masyarakat, dan aturan",
+        "explanation": "Kosakata ini muncul dalam bacaan sosial dan berita. 政府 berarti pemerintah, 世間 berarti masyarakat umum atau pandangan publik, sedangkan 全国 berarti seluruh negeri.",
+        "focusWords": [
+          "政府",
+          "世間",
+          "全国",
+          "成人",
+          "税",
+          "絶対",
+          "制限"
+        ],
+        "collocations": [
+          {
+            "phrase": "政府が発表する",
+            "meaning": "pemerintah mengumumkan"
+          },
+          {
+            "phrase": "全国に広がる",
+            "meaning": "menyebar ke seluruh negeri"
+          },
+          {
+            "phrase": "税を払う",
+            "meaning": "membayar pajak"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "政府は新しい制度について説明した。",
+            "translation": "Pemerintah menjelaskan sistem yang baru."
+          },
+          {
+            "kanji": "この祭りは全国で知られている。",
+            "translation": "Festival ini dikenal di seluruh negeri."
+          },
+          {
+            "kanji": "成人になると、できることや責任も増える。",
+            "translation": "Ketika menjadi orang dewasa, hal yang dapat dilakukan dan tanggung jawab juga bertambah."
+          },
+          {
+            "kanji": "世間の意見だけでなく、自分でよく考えることが大切だ。",
+            "translation": "Penting untuk berpikir sendiri dengan baik, bukan hanya mengikuti pendapat masyarakat."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "全国",
+            "text": "全国 berarti seluruh wilayah negara."
+          },
+          {
+            "title": "世間",
+            "text": "世間 dapat berarti masyarakat secara umum atau pandangan publik."
+          }
+        ]
+      },
+      {
+        "title": "Kata penghubung dan susunan pendapat",
+        "explanation": "Kata penghubung membantu menyusun alur penjelasan. すなわち memperjelas, そこで menyatakan tindakan yang diambil sebagai respons, dan それでも menunjukkan bahwa sesuatu tetap dilakukan meskipun ada hambatan.",
+        "focusWords": [
+          "そこで",
+          "それぞれ",
+          "それでも",
+          "それと",
+          "それとも",
+          "だけど",
+          "すなわち"
+        ],
+        "collocations": [
+          {
+            "phrase": "そこで、〜",
+            "meaning": "karena itu, ..."
+          },
+          {
+            "phrase": "それぞれ違う",
+            "meaning": "masing-masing berbeda"
+          },
+          {
+            "phrase": "それでも続ける",
+            "meaning": "tetap melanjutkan meskipun begitu"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "電車が止まっていた。そこで、バスで会社へ行った。",
+            "translation": "Kereta berhenti beroperasi. Karena itu, saya pergi ke kantor dengan bus."
+          },
+          {
+            "kanji": "学生はそれぞれ違う目標を持っている。",
+            "translation": "Setiap siswa memiliki tujuan yang berbeda."
+          },
+          {
+            "kanji": "難しい仕事だった。それでも、最後までやり遂げた。",
+            "translation": "Pekerjaan itu sulit. Meskipun begitu, saya menyelesaikannya sampai akhir."
+          },
+          {
+            "kanji": "この方法は簡単だ。すなわち、特別な道具は必要ない。",
+            "translation": "Cara ini sederhana. Dengan kata lain, tidak diperlukan alat khusus."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "それでも",
+            "text": "それでも menyatakan bahwa tindakan atau keadaan tetap berlangsung meskipun ada hal yang berlawanan."
+          },
+          {
+            "title": "それとも",
+            "text": "それとも digunakan untuk menawarkan pilihan dalam pertanyaan. Jangan tertukar dengan それでも."
+          }
+        ]
+      },
+      {
+        "title": "Benda, lingkungan, dan persiapan",
+        "explanation": "Kata-kata berikut digunakan untuk menjelaskan benda, lingkungan, dan tindakan mempersiapkan sesuatu.",
+        "focusWords": [
+          "装置",
+          "底",
+          "袖",
+          "ソファー",
+          "備える",
+          "大気",
+          "大陸"
+        ],
+        "collocations": [
+          {
+            "phrase": "災害に備える",
+            "meaning": "bersiap menghadapi bencana"
+          },
+          {
+            "phrase": "装置を使う",
+            "meaning": "menggunakan perangkat"
+          },
+          {
+            "phrase": "大気を調べる",
+            "meaning": "meneliti atmosfer"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "災害に備えて、水や食料を用意している。",
+            "translation": "Saya menyiapkan air dan makanan untuk menghadapi bencana."
+          },
+          {
+            "kanji": "この装置は温度を自動で調整する。",
+            "translation": "Perangkat ini mengatur suhu secara otomatis."
+          },
+          {
+            "kanji": "コップの底に少し水が残っている。",
+            "translation": "Sedikit air masih tersisa di dasar gelas."
+          },
+          {
+            "kanji": "大陸によって、気候や動物の種類が違う。",
+            "translation": "Iklim dan jenis hewan berbeda-beda menurut benua."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "備える",
+            "text": "備える dapat berarti mempersiapkan sesuatu atau memiliki suatu fasilitas."
+          },
+          {
+            "title": "底",
+            "text": "底 adalah bagian paling bawah atau dasar, misalnya 箱の底."
+          }
+        ]
+      },
+      {
+        "title": "Kegiatan, perubahan, dan hasil",
+        "explanation": "Kelompok ini berisi kata kerja dan kata keterangan untuk menjelaskan tindakan dan perubahan.",
+        "focusWords": [
+          "育つ",
+          "注ぐ",
+          "そっと",
+          "確かめる",
+          "助ける",
+          "立ち上がる"
+        ],
+        "collocations": [
+          {
+            "phrase": "植物が育つ",
+            "meaning": "tanaman tumbuh"
+          },
+          {
+            "phrase": "水を注ぐ",
+            "meaning": "menuangkan air"
+          },
+          {
+            "phrase": "事実を確かめる",
+            "meaning": "memastikan fakta"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この植物は日当たりのよい場所でよく育つ。",
+            "translation": "Tanaman ini tumbuh dengan baik di tempat yang terkena sinar matahari."
+          },
+          {
+            "kanji": "コップに水を注いでください。",
+            "translation": "Tolong tuangkan air ke dalam gelas."
+          },
+          {
+            "kanji": "赤ちゃんが寝ているので、そっとドアを閉めた。",
+            "translation": "Karena bayi sedang tidur, saya menutup pintu dengan pelan."
+          },
+          {
+            "kanji": "提出する前に、名前と日付を確かめた。",
+            "translation": "Sebelum menyerahkan, saya memastikan nama dan tanggalnya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "注ぐ",
+            "text": "注ぐ berarti menuangkan cairan, tetapi juga mencurahkan perhatian atau usaha, misalnya 努力を注ぐ."
+          },
+          {
+            "title": "そっと",
+            "text": "そっと menjelaskan tindakan yang dilakukan dengan pelan atau tanpa menarik perhatian."
+          }
+        ]
+      },
+      {
+        "title": "Jumlah, tingkat, dan perbandingan",
+        "explanation": "Kata-kata ini dipakai untuk menjelaskan jumlah, tingkat, dan perbandingan.",
+        "focusWords": [
+          "相当",
+          "速度",
+          "多少",
+          "大半",
+          "大部分",
+          "平ら",
+          "他"
+        ],
+        "collocations": [
+          {
+            "phrase": "相当な時間",
+            "meaning": "waktu yang cukup lama"
+          },
+          {
+            "phrase": "速度を上げる",
+            "meaning": "meningkatkan kecepatan"
+          },
+          {
+            "phrase": "多少の違い",
+            "meaning": "sedikit perbedaan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この作業には相当な時間がかかった。",
+            "translation": "Pekerjaan ini memerlukan waktu yang cukup lama."
+          },
+          {
+            "kanji": "雨が強くなったので、車の速度を落とした。",
+            "translation": "Karena hujan semakin deras, saya mengurangi kecepatan mobil."
+          },
+          {
+            "kanji": "二つの製品には多少の違いがある。",
+            "translation": "Ada sedikit perbedaan antara kedua produk."
+          },
+          {
+            "kanji": "参加者の大半は学生だった。",
+            "translation": "Sebagian besar peserta adalah siswa."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "大半 dan 大部分",
+            "text": "Keduanya berarti sebagian besar. 大半 sering merujuk pada mayoritas atau lebih dari setengah."
+          },
+          {
+            "title": "相当",
+            "text": "相当 dapat berarti cukup besar dalam tingkat atau kuantitas, atau sepadan dalam perbandingan."
           }
         ]
       }
@@ -13752,6 +15402,335 @@
           {
             "kanji": "地域の人々との<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>いを通じて、昔からの<ruby>伝統<rt>でんとう</rt></ruby>を学んだ。",
             "translation": "Melalui hubungan dengan warga setempat, saya mempelajari tradisi yang sudah ada sejak dahulu."
+          }
+        ]
+      },
+      {
+        "title": "Tempat, perjalanan, dan benda yang dibawa",
+        "explanation": "Kosakata ini membantu mendeskripsikan tempat serta benda dalam perjalanan atau kegiatan luar ruang.",
+        "focusWords": [
+          "頂上",
+          "土",
+          "角",
+          "翼",
+          "包み",
+          "ドレス",
+          "テント"
+        ],
+        "collocations": [
+          {
+            "phrase": "山の頂上",
+            "meaning": "puncak gunung"
+          },
+          {
+            "phrase": "荷物を包む",
+            "meaning": "membungkus barang"
+          },
+          {
+            "phrase": "テントを張る",
+            "meaning": "mendirikan tenda"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "朝早く山の頂上に着いた。",
+            "translation": "Saya tiba di puncak gunung pagi-pagi."
+          },
+          {
+            "kanji": "子供は公園で土を使って遊んでいた。",
+            "translation": "Anak itu bermain menggunakan tanah di taman."
+          },
+          {
+            "kanji": "プレゼントをきれいな紙で包んだ。",
+            "translation": "Saya membungkus hadiah dengan kertas yang bagus."
+          },
+          {
+            "kanji": "キャンプ場でテントを張って一晩過ごした。",
+            "translation": "Saya mendirikan tenda di area perkemahan dan menghabiskan satu malam di sana."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "角",
+            "text": "角 dapat berarti sudut atau tanduk. Cara membaca dan maknanya bergantung pada konteks."
+          },
+          {
+            "title": "翼",
+            "text": "翼 adalah sayap, terutama sayap burung atau pesawat."
+          }
+        ]
+      },
+      {
+        "title": "Proses, perubahan, dan penyelesaian",
+        "explanation": "Kata-kata ini menjelaskan perubahan yang akhirnya terjadi, kelanjutan suatu hal, dan penyelesaian proses.",
+        "focusWords": [
+          "遂に",
+          "続き",
+          "通す",
+          "通り",
+          "通り過ぎる",
+          "解く",
+          "解ける"
+        ],
+        "collocations": [
+          {
+            "phrase": "遂に完成する",
+            "meaning": "akhirnya selesai"
+          },
+          {
+            "phrase": "最後まで通す",
+            "meaning": "mempertahankan sampai akhir"
+          },
+          {
+            "phrase": "問題を解く",
+            "meaning": "memecahkan soal"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "長い準備の後、遂に新しい店が開店した。",
+            "translation": "Setelah persiapan panjang, akhirnya toko baru dibuka."
+          },
+          {
+            "kanji": "物語の続きが気になって、最後まで読んだ。",
+            "translation": "Saya penasaran dengan kelanjutan cerita sehingga membacanya sampai akhir."
+          },
+          {
+            "kanji": "先生の説明を聞いて、難しい問題が解けた。",
+            "translation": "Setelah mendengarkan penjelasan guru, saya berhasil menyelesaikan soal yang sulit."
+          },
+          {
+            "kanji": "駅を通り過ぎてしまったので、次の駅で降りた。",
+            "translation": "Saya melewati stasiun tujuan, jadi turun di stasiun berikutnya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "解く dan 解ける",
+            "text": "解く adalah bentuk transitif: seseorang memecahkan atau melepaskan sesuatu. 解ける menunjukkan sesuatu dapat terpecahkan atau terlepas."
+          },
+          {
+            "title": "通り",
+            "text": "通り dapat berarti jalan, atau 'sesuai dengan' pada pola 説明書の通りに."
+          }
+        ]
+      },
+      {
+        "title": "Kegiatan rutin dan hubungan sosial",
+        "explanation": "Kata-kata ini berguna untuk membicarakan hubungan sehari-hari, pekerjaan, dan komunikasi dengan orang lain.",
+        "focusWords": [
+          "付き合い",
+          "出会い",
+          "同僚",
+          "連れ",
+          "伝統",
+          "友"
+        ],
+        "collocations": [
+          {
+            "phrase": "友人と付き合う",
+            "meaning": "bergaul dengan teman"
+          },
+          {
+            "phrase": "新しい出会い",
+            "meaning": "pertemuan baru"
+          },
+          {
+            "phrase": "同僚と協力する",
+            "meaning": "bekerja sama dengan rekan kerja"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "近所の人との付き合いを大切にしている。",
+            "translation": "Saya menghargai hubungan dengan orang-orang di lingkungan sekitar."
+          },
+          {
+            "kanji": "旅行先で新しい出会いがあった。",
+            "translation": "Saya mendapat pertemuan baru saat bepergian."
+          },
+          {
+            "kanji": "同僚と相談して、仕事の順番を決めた。",
+            "translation": "Saya berdiskusi dengan rekan kerja dan menentukan urutan pekerjaan."
+          },
+          {
+            "kanji": "この地域には古い伝統が今も残っている。",
+            "translation": "Tradisi lama masih bertahan di wilayah ini."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "付き合い",
+            "text": "付き合い mencakup hubungan sosial, pergaulan, atau menemani seseorang."
+          },
+          {
+            "title": "出会い",
+            "text": "出会い menekankan peristiwa atau kesempatan pertemuan."
+          }
+        ]
+      },
+      {
+        "title": "Perjalanan, tugas, dan ukuran waktu",
+        "explanation": "Kelompok ini memuat kosakata untuk jadwal, perjalanan, dan pekerjaan yang berlangsung dalam periode tertentu.",
+        "focusWords": [
+          "定期",
+          "停留所",
+          "徹夜",
+          "典型",
+          "天候",
+          "鉄道",
+          "時"
+        ],
+        "collocations": [
+          {
+            "phrase": "定期券を買う",
+            "meaning": "membeli tiket berlangganan"
+          },
+          {
+            "phrase": "バスの停留所",
+            "meaning": "halte bus"
+          },
+          {
+            "phrase": "徹夜で働く",
+            "meaning": "bekerja semalaman"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "毎日電車で通うので、定期券を買った。",
+            "translation": "Karena setiap hari bepergian dengan kereta, saya membeli tiket berlangganan."
+          },
+          {
+            "kanji": "次の停留所で降ります。",
+            "translation": "Saya akan turun di halte berikutnya."
+          },
+          {
+            "kanji": "徹夜で勉強したので、朝はとても眠かった。",
+            "translation": "Karena belajar semalaman, saya sangat mengantuk pada pagi hari."
+          },
+          {
+            "kanji": "この地域の天候は季節によって大きく変わる。",
+            "translation": "Cuaca di wilayah ini banyak berubah bergantung pada musim."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "定期",
+            "text": "定期 berarti jangka waktu tetap atau berkala. 定期券 adalah tiket transportasi berlangganan."
+          },
+          {
+            "title": "停留所",
+            "text": "停留所 adalah tempat kendaraan umum berhenti, seperti halte bus atau trem."
+          }
+        ]
+      },
+      {
+        "title": "Benda, informasi, dan kegiatan umum",
+        "explanation": "Kata-kata ini sering ditemukan pada bacaan, petunjuk, dan percakapan tentang benda atau kegiatan.",
+        "focusWords": [
+          "電子",
+          "伝統",
+          "答案",
+          "投票",
+          "道路",
+          "図書",
+          "トップ"
+        ],
+        "collocations": [
+          {
+            "phrase": "電子メール",
+            "meaning": "surat elektronik"
+          },
+          {
+            "phrase": "答案を出す",
+            "meaning": "menyerahkan lembar jawaban"
+          },
+          {
+            "phrase": "投票する",
+            "meaning": "memberikan suara"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "電子メールで資料を送ってください。",
+            "translation": "Tolong kirim dokumen melalui email."
+          },
+          {
+            "kanji": "試験が終わったら、答案を前に出してください。",
+            "translation": "Setelah ujian selesai, serahkan lembar jawaban ke depan."
+          },
+          {
+            "kanji": "選挙では、自分の考えに近い候補者に投票した。",
+            "translation": "Dalam pemilihan, saya memberikan suara kepada kandidat yang gagasannya paling dekat dengan saya."
+          },
+          {
+            "kanji": "この道路は工事のため、しばらく通れません。",
+            "translation": "Jalan ini tidak dapat dilewati untuk sementara karena ada pekerjaan konstruksi."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "答案",
+            "text": "答案 adalah lembar jawaban atau jawaban tertulis dalam ujian."
+          },
+          {
+            "title": "投票",
+            "text": "投票 adalah tindakan memberikan suara. 投票する digunakan untuk menyatakan berpartisipasi dalam pemungutan suara."
+          }
+        ]
+      },
+      {
+        "title": "Perilaku, kemampuan, dan sifat",
+        "explanation": "Kosakata ini digunakan untuk menjelaskan tindakan atau ciri seseorang.",
+        "focusWords": [
+          "適する",
+          "適度",
+          "できれば",
+          "独特",
+          "独立",
+          "飛ばす",
+          "留める"
+        ],
+        "collocations": [
+          {
+            "phrase": "目的に適する",
+            "meaning": "sesuai dengan tujuan"
+          },
+          {
+            "phrase": "適度な運動",
+            "meaning": "olahraga secukupnya"
+          },
+          {
+            "phrase": "独立する",
+            "meaning": "menjadi mandiri"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この方法は初心者に適している。",
+            "translation": "Metode ini cocok untuk pemula."
+          },
+          {
+            "kanji": "健康のために、適度な運動を続けている。",
+            "translation": "Demi kesehatan, saya terus melakukan olahraga secukupnya."
+          },
+          {
+            "kanji": "できれば、明日までに返事をください。",
+            "translation": "Kalau memungkinkan, tolong beri jawaban paling lambat besok."
+          },
+          {
+            "kanji": "この地方には独特な文化が残っている。",
+            "translation": "Budaya yang khas masih bertahan di daerah ini."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "適する dan 適度",
+            "text": "適する berarti cocok atau sesuai untuk sesuatu. 適度 berarti kadar yang tepat atau secukupnya."
+          },
+          {
+            "title": "できれば",
+            "text": "できれば berarti 'kalau memungkinkan'. Ungkapan ini membantu melembutkan permintaan."
           }
         ]
       }
@@ -14338,6 +16317,335 @@
             "translation": "Pemandangan gunung dari jendela membuat suasana ruangan terasa lebih cerah."
           }
         ]
+      },
+      {
+        "title": "Gerakan, tindakan, dan perubahan posisi",
+        "explanation": "Kata-kata ini menjelaskan berbagai gerakan fisik, seperti menarik, melepaskan, memisahkan, dan menyentuh.",
+        "focusWords": [
+          "放す",
+          "離す",
+          "離れる",
+          "引っ張る",
+          "触れる",
+          "振る",
+          "震える"
+        ],
+        "collocations": [
+          {
+            "phrase": "手を放す",
+            "meaning": "melepaskan tangan"
+          },
+          {
+            "phrase": "距離を離す",
+            "meaning": "menjauhkan jarak"
+          },
+          {
+            "phrase": "ひもを引っ張る",
+            "meaning": "menarik tali"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "子供はつないでいた手を放して走り出した。",
+            "translation": "Anak itu melepaskan tangan yang sedang dipegang lalu mulai berlari."
+          },
+          {
+            "kanji": "危ないので、火から十分に離れてください。",
+            "translation": "Karena berbahaya, menjauhlah cukup jauh dari api."
+          },
+          {
+            "kanji": "重い箱を引っ張って、部屋の隅へ移動した。",
+            "translation": "Saya menarik kotak berat ke sudut ruangan."
+          },
+          {
+            "kanji": "寒さで手が震えて、細かい作業ができなかった。",
+            "translation": "Karena kedinginan, tangan saya gemetar dan tidak bisa melakukan pekerjaan yang teliti."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "放す dan 離す",
+            "text": "放す berarti melepaskan sesuatu yang sedang dipegang atau ditahan. 離す berarti menjauhkan atau memisahkan dua hal."
+          },
+          {
+            "title": "離れる",
+            "text": "離れる adalah bentuk intransitif: sesuatu atau seseorang menjauh atau terpisah."
+          }
+        ]
+      },
+      {
+        "title": "Menyusun, merangkum, dan menjelaskan informasi",
+        "explanation": "Kosakata ini digunakan untuk menjelaskan isi informasi, menyederhanakan proses, atau menyampaikan hasil analisis.",
+        "focusWords": [
+          "省く",
+          "部分",
+          "文",
+          "表",
+          "分析",
+          "否定",
+          "含む"
+        ],
+        "collocations": [
+          {
+            "phrase": "説明を省く",
+            "meaning": "menyingkat penjelasan"
+          },
+          {
+            "phrase": "表にまとめる",
+            "meaning": "merangkum dalam tabel"
+          },
+          {
+            "phrase": "原因を分析する",
+            "meaning": "menganalisis penyebab"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "時間がないので、細かい説明を省いて要点だけ話します。",
+            "translation": "Karena tidak ada waktu, saya melewatkan penjelasan rinci dan hanya membahas poin utama."
+          },
+          {
+            "kanji": "調査の結果を表にまとめた。",
+            "translation": "Saya merangkum hasil penelitian dalam tabel."
+          },
+          {
+            "kanji": "この文章には大切な情報が含まれている。",
+            "translation": "Tulisan ini memuat informasi penting."
+          },
+          {
+            "kanji": "問題の原因を分析してから、改善方法を考えた。",
+            "translation": "Setelah menganalisis penyebab masalah, saya memikirkan cara memperbaikinya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "省く",
+            "text": "省く berarti menghilangkan atau tidak menyertakan bagian tertentu untuk mempersingkat."
+          },
+          {
+            "title": "含む",
+            "text": "含む berarti mencakup atau mengandung. Bentuk 含まれる digunakan ketika sesuatu termasuk di dalamnya."
+          }
+        ]
+      },
+      {
+        "title": "Jumlah, ukuran, dan perbandingan",
+        "explanation": "Kosakata ini membantu menjelaskan ukuran, lebar, kesetaraan, serta jumlah yang besar atau rata-rata.",
+        "focusWords": [
+          "幅",
+          "莫大",
+          "等しい",
+          "秒",
+          "平均",
+          "分",
+          "不利"
+        ],
+        "collocations": [
+          {
+            "phrase": "幅が広い",
+            "meaning": "lebarnya luas"
+          },
+          {
+            "phrase": "莫大な費用",
+            "meaning": "biaya yang sangat besar"
+          },
+          {
+            "phrase": "平均を出す",
+            "meaning": "menghitung rata-rata"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この川は幅が広く、向こう岸まで遠い。",
+            "translation": "Sungai ini lebar dan tepi seberangnya jauh."
+          },
+          {
+            "kanji": "新しい設備を作るには莫大な費用が必要だ。",
+            "translation": "Diperlukan biaya yang sangat besar untuk membuat fasilitas baru."
+          },
+          {
+            "kanji": "二つの長さはほぼ等しい。",
+            "translation": "Kedua panjang itu hampir sama."
+          },
+          {
+            "kanji": "クラス全体の平均点を計算した。",
+            "translation": "Saya menghitung nilai rata-rata seluruh kelas."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "等しい",
+            "text": "等しい berarti sama atau setara, dan sering dipakai dalam perbandingan ukuran atau nilai."
+          },
+          {
+            "title": "不利",
+            "text": "不利 berarti berada pada posisi yang kurang menguntungkan. Lawan katanya adalah 有利."
+          }
+        ]
+      },
+      {
+        "title": "Keadaan, penampilan, dan suasana",
+        "explanation": "Kata-kata ini membantu menggambarkan tempat, situasi, dan cara seseorang bertindak.",
+        "focusWords": [
+          "場面",
+          "場",
+          "風景",
+          "服装",
+          "雰囲気",
+          "普段",
+          "無事"
+        ],
+        "collocations": [
+          {
+            "phrase": "大切な場面",
+            "meaning": "adegan penting"
+          },
+          {
+            "phrase": "服装を選ぶ",
+            "meaning": "memilih pakaian"
+          },
+          {
+            "phrase": "無事に着く",
+            "meaning": "tiba dengan selamat"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "映画の最後の場面が特に印象に残った。",
+            "translation": "Adegan terakhir film itu sangat membekas."
+          },
+          {
+            "kanji": "会場の雰囲気はとても落ち着いていた。",
+            "translation": "Suasana tempat acara sangat tenang."
+          },
+          {
+            "kanji": "面接では、清潔な服装を心がけましょう。",
+            "translation": "Saat wawancara, usahakan mengenakan pakaian yang rapi dan bersih."
+          },
+          {
+            "kanji": "全員が無事に家へ帰ったと聞いて安心した。",
+            "translation": "Saya lega mendengar bahwa semua orang pulang dengan selamat."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "場面 dan 場",
+            "text": "場面 adalah adegan atau situasi tertentu. 場 berarti tempat, lokasi, atau kesempatan secara umum."
+          },
+          {
+            "title": "風景 dan 雰囲気",
+            "text": "風景 adalah pemandangan yang terlihat. 雰囲気 adalah suasana atau kesan yang dirasakan."
+          }
+        ]
+      },
+      {
+        "title": "Pekerjaan, kegiatan, dan hasil",
+        "explanation": "Kelompok ini mencakup kata-kata yang sering digunakan dalam laporan, pekerjaan, dan proses produksi.",
+        "focusWords": [
+          "発見",
+          "販売",
+          "働き",
+          "不正",
+          "不自由",
+          "不利",
+          "プロ"
+        ],
+        "collocations": [
+          {
+            "phrase": "新しい方法を発見する",
+            "meaning": "menemukan cara baru"
+          },
+          {
+            "phrase": "商品を販売する",
+            "meaning": "menjual produk"
+          },
+          {
+            "phrase": "不正を防ぐ",
+            "meaning": "mencegah kecurangan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "研究者は新しい事実を発見した。",
+            "translation": "Peneliti menemukan fakta baru."
+          },
+          {
+            "kanji": "この会社は海外でも商品を販売している。",
+            "translation": "Perusahaan ini juga menjual produk di luar negeri."
+          },
+          {
+            "kanji": "この機械は作業の効率を高める働きがある。",
+            "translation": "Mesin ini memiliki fungsi meningkatkan efisiensi kerja."
+          },
+          {
+            "kanji": "試験で不正をしてはいけません。",
+            "translation": "Jangan melakukan kecurangan dalam ujian."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "働き",
+            "text": "働き adalah nomina yang berarti fungsi atau kinerja, selain makna pekerjaan."
+          },
+          {
+            "title": "不正",
+            "text": "不正 berarti tindakan yang tidak sah atau curang."
+          }
+        ]
+      },
+      {
+        "title": "Ekspresi spontan dan tingkat intensitas",
+        "explanation": "Kata-kata ini memperkuat deskripsi tentang perasaan, jumlah, atau cara tindakan dilakukan.",
+        "focusWords": [
+          "のんびり",
+          "びっくり",
+          "微妙",
+          "ふと",
+          "普段",
+          "不自由"
+        ],
+        "collocations": [
+          {
+            "phrase": "のんびり過ごす",
+            "meaning": "menghabiskan waktu dengan santai"
+          },
+          {
+            "phrase": "びっくりする",
+            "meaning": "terkejut"
+          },
+          {
+            "phrase": "ふと思い出す",
+            "meaning": "tiba-tiba teringat"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "休みの日は家でのんびり過ごしたい。",
+            "translation": "Pada hari libur, saya ingin menghabiskan waktu dengan santai di rumah."
+          },
+          {
+            "kanji": "大きな音がして、みんなびっくりした。",
+            "translation": "Terdengar suara keras dan semua orang terkejut."
+          },
+          {
+            "kanji": "昔の友人のことをふと思い出した。",
+            "translation": "Saya tiba-tiba teringat teman lama."
+          },
+          {
+            "kanji": "この二つの色は似ているが、微妙に違う。",
+            "translation": "Kedua warna ini mirip, tetapi berbeda sedikit."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "ふと",
+            "text": "ふと menunjukkan sesuatu yang terjadi tanpa direncanakan atau muncul tiba-tiba dalam pikiran."
+          },
+          {
+            "title": "びっくり",
+            "text": "びっくり digunakan untuk reaksi terkejut. Bentuk umum: びっくりする."
+          }
+        ]
       }
     ]
   },
@@ -14920,6 +17228,337 @@
             "translation": "Singkatnya, jika persiapan dimulai lebih awal, masalah dapat dikurangi."
           }
         ]
+      },
+      {
+        "title": "Gerakan, arah, dan perubahan",
+        "explanation": "Kata-kata ini digunakan untuk menggambarkan arah, gerakan, atau perubahan posisi.",
+        "focusWords": [
+          "向かい",
+          "向く",
+          "向ける",
+          "回す",
+          "回り",
+          "戻す",
+          "結ぶ"
+        ],
+        "collocations": [
+          {
+            "phrase": "向かい側",
+            "meaning": "sisi seberang"
+          },
+          {
+            "phrase": "顔を向ける",
+            "meaning": "menghadapkan wajah"
+          },
+          {
+            "phrase": "元に戻す",
+            "meaning": "mengembalikan seperti semula"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "郵便局は銀行の向かいにあります。",
+            "translation": "Kantor pos berada di seberang bank."
+          },
+          {
+            "kanji": "この仕事は細かい作業が好きな人に向いている。",
+            "translation": "Pekerjaan ini cocok untuk orang yang menyukai pekerjaan teliti."
+          },
+          {
+            "kanji": "椅子を窓のほうに向けてください。",
+            "translation": "Tolong arahkan kursi ke jendela."
+          },
+          {
+            "kanji": "使い終わった道具は元の場所に戻してください。",
+            "translation": "Setelah selesai digunakan, kembalikan alat ke tempat semula."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "向く dan 向ける",
+            "text": "向く adalah intransitif: sesuatu menghadap atau cocok. 向ける adalah transitif: seseorang mengarahkan sesuatu."
+          },
+          {
+            "title": "向かい",
+            "text": "向かい menunjuk tempat yang berada tepat di seberang."
+          }
+        ]
+      },
+      {
+        "title": "Keunggulan, kemampuan, dan hubungan",
+        "explanation": "Kosakata ini membantu menjelaskan kemampuan, daya tarik, persahabatan, dan keberhasilan.",
+        "focusWords": [
+          "魅力",
+          "優秀",
+          "有能",
+          "優勝",
+          "友情",
+          "友人",
+          "勇気"
+        ],
+        "collocations": [
+          {
+            "phrase": "魅力がある",
+            "meaning": "memiliki daya tarik"
+          },
+          {
+            "phrase": "優秀な学生",
+            "meaning": "siswa berprestasi"
+          },
+          {
+            "phrase": "勇気を出す",
+            "meaning": "memberanikan diri"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この町の魅力は、自然と古い建物が残っていることだ。",
+            "translation": "Daya tarik kota ini adalah alam dan bangunan-bangunan tuanya yang masih terjaga."
+          },
+          {
+            "kanji": "彼女は優秀な学生として先生に知られている。",
+            "translation": "Dia dikenal oleh guru sebagai siswa berprestasi."
+          },
+          {
+            "kanji": "新しい仕事に挑戦するには勇気が必要だ。",
+            "translation": "Diperlukan keberanian untuk mencoba pekerjaan baru."
+          },
+          {
+            "kanji": "長い間の友情をこれからも大切にしたい。",
+            "translation": "Saya ingin terus menjaga persahabatan yang sudah lama terjalin."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "優秀 dan 有能",
+            "text": "優秀 menekankan kualitas atau prestasi yang sangat baik. 有能 menekankan kemampuan untuk melakukan tugas dengan cakap."
+          },
+          {
+            "title": "優勝",
+            "text": "優勝 berarti menjadi juara atau memenangkan kejuaraan."
+          }
+        ]
+      },
+      {
+        "title": "Perubahan, kemungkinan, dan pengandaian",
+        "explanation": "Kata-kata ini membantu menyatakan kemungkinan, kondisi yang tidak terduga, serta perubahan yang berlangsung kemudian.",
+        "focusWords": [
+          "まさか",
+          "万一",
+          "もしも",
+          "やがて",
+          "唯一",
+          "やや",
+          "ますます"
+        ],
+        "collocations": [
+          {
+            "phrase": "万一に備える",
+            "meaning": "bersiap jika terjadi sesuatu"
+          },
+          {
+            "phrase": "もしも〜なら",
+            "meaning": "seandainya ..."
+          },
+          {
+            "phrase": "やがて分かる",
+            "meaning": "akhirnya akan diketahui"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "まさか彼が約束を忘れるとは思わなかった。",
+            "translation": "Saya tidak menyangka dia akan melupakan janji."
+          },
+          {
+            "kanji": "万一の場合に備えて、連絡先を確認しておこう。",
+            "translation": "Untuk berjaga-jaga jika terjadi sesuatu, mari periksa informasi kontak."
+          },
+          {
+            "kanji": "もしも時間があれば、一緒に博物館へ行きませんか。",
+            "translation": "Seandainya ada waktu, maukah pergi ke museum bersama?"
+          },
+          {
+            "kanji": "努力を続ければ、やがて結果が出るでしょう。",
+            "translation": "Jika terus berusaha, pada akhirnya hasilnya akan terlihat."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "万一 dan もしも",
+            "text": "Keduanya dapat menyatakan pengandaian, tetapi 万一 lebih menekankan kemungkinan yang jarang atau keadaan darurat."
+          },
+          {
+            "title": "やがて",
+            "text": "やがて berarti setelah beberapa waktu atau pada akhirnya."
+          }
+        ]
+      },
+      {
+        "title": "Perintah, tanggung jawab, dan kewaspadaan",
+        "explanation": "Kelompok ini berisi kata-kata yang muncul saat membicarakan tugas, penggunaan benda, dan perintah.",
+        "focusWords": [
+          "命じる",
+          "命令",
+          "用いる",
+          "用心",
+          "要求",
+          "任せる",
+          "守る"
+        ],
+        "collocations": [
+          {
+            "phrase": "仕事を命じる",
+            "meaning": "memerintahkan suatu pekerjaan"
+          },
+          {
+            "phrase": "用心する",
+            "meaning": "berhati-hati"
+          },
+          {
+            "phrase": "道具を用いる",
+            "meaning": "menggunakan alat"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "上司は担当者に新しい仕事を命じた。",
+            "translation": "Atasan memberi tugas baru kepada penanggung jawab."
+          },
+          {
+            "kanji": "この機械を用いる前に、説明書を読んでください。",
+            "translation": "Sebelum menggunakan mesin ini, bacalah buku petunjuk."
+          },
+          {
+            "kanji": "夜道を歩くときは十分に用心してください。",
+            "translation": "Berhati-hatilah saat berjalan di jalan pada malam hari."
+          },
+          {
+            "kanji": "会社は利用者からの要求に応えようとしている。",
+            "translation": "Perusahaan berusaha memenuhi permintaan para pengguna."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "命じる dan 命令",
+            "text": "命じる adalah kata kerja 'memerintahkan'. 命令 adalah nomina 'perintah'."
+          },
+          {
+            "title": "用いる dan 使う",
+            "text": "用いる berarti menggunakan dan bernuansa lebih formal daripada 使う."
+          }
+        ]
+      },
+      {
+        "title": "Kata benda dan istilah abstrak",
+        "explanation": "Kata-kata ini digunakan dalam pembahasan gagasan, sumber, bentuk, serta unsur suatu hal.",
+        "focusWords": [
+          "文字",
+          "元",
+          "物音",
+          "物語",
+          "物事",
+          "模様",
+          "要素",
+          "要点"
+        ],
+        "collocations": [
+          {
+            "phrase": "文字を書く",
+            "meaning": "menulis huruf"
+          },
+          {
+            "phrase": "要点をまとめる",
+            "meaning": "merangkum pokok utama"
+          },
+          {
+            "phrase": "物語を読む",
+            "meaning": "membaca cerita"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この文字は昔の書き方で書かれている。",
+            "translation": "Huruf ini ditulis dengan gaya penulisan lama."
+          },
+          {
+            "kanji": "話し合いの前に、問題の要点を整理した。",
+            "translation": "Sebelum berdiskusi, saya menyusun pokok-pokok masalah."
+          },
+          {
+            "kanji": "部屋の外から不思議な物音が聞こえた。",
+            "translation": "Terdengar suara aneh dari luar ruangan."
+          },
+          {
+            "kanji": "この物語には、家族の大切さが描かれている。",
+            "translation": "Cerita ini menggambarkan pentingnya keluarga."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "要素 dan 要点",
+            "text": "要素 adalah unsur pembentuk sesuatu. 要点 adalah inti atau poin penting yang perlu diperhatikan."
+          },
+          {
+            "title": "物音",
+            "text": "物音 adalah bunyi yang terdengar dari benda atau aktivitas, sering digunakan ketika sumber suaranya belum jelas."
+          }
+        ]
+      },
+      {
+        "title": "Jumlah, keadaan, dan penilaian",
+        "explanation": "Kata-kata ini membantu menjelaskan kualitas, jumlah, dan tingkat suatu keadaan.",
+        "focusWords": [
+          "豊か",
+          "容易",
+          "有利",
+          "やや",
+          "唯一",
+          "約",
+          "要素"
+        ],
+        "collocations": [
+          {
+            "phrase": "自然が豊か",
+            "meaning": "alamnya melimpah"
+          },
+          {
+            "phrase": "容易にできる",
+            "meaning": "dapat dilakukan dengan mudah"
+          },
+          {
+            "phrase": "有利な条件",
+            "meaning": "syarat yang menguntungkan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この地域は自然が豊かで、空気もきれいだ。",
+            "translation": "Wilayah ini kaya akan alam dan udaranya juga bersih."
+          },
+          {
+            "kanji": "この作業は簡単そうに見えるが、容易にはできない。",
+            "translation": "Pekerjaan ini terlihat sederhana, tetapi tidak mudah dilakukan."
+          },
+          {
+            "kanji": "早く準備を始めたほうが、有利な立場になれる。",
+            "translation": "Dengan mulai bersiap lebih awal, kita bisa berada dalam posisi yang menguntungkan."
+          },
+          {
+            "kanji": "参加者は約百人だった。",
+            "translation": "Pesertanya sekitar seratus orang."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "容易",
+            "text": "容易 berarti mudah atau tidak sulit. Dalam tulisan, sering digunakan bersama に: 容易にできる."
+          },
+          {
+            "title": "有利",
+            "text": "有利 berarti memiliki keuntungan atau berada di posisi yang menguntungkan, lawan dari 不利."
+          }
+        ]
       }
     ]
   },
@@ -15500,6 +18139,335 @@
           {
             "kanji": "東京へ<ruby>上京<rt>じょうきょう</rt></ruby>したとき、初めて一人で生活を始めた。",
             "translation": "Ketika pergi ke Tokyo, saya mulai hidup mandiri untuk pertama kalinya."
+          }
+        ]
+      },
+      {
+        "title": "Masyarakat, aturan, dan hubungan sosial",
+        "explanation": "Kosakata ini digunakan dalam bacaan mengenai masyarakat, kekuasaan, dan perilaku sosial.",
+        "focusWords": [
+          "議会",
+          "差別",
+          "支配",
+          "宗教",
+          "州",
+          "主義"
+        ],
+        "collocations": [
+          {
+            "phrase": "議会で決める",
+            "meaning": "memutuskan di dewan"
+          },
+          {
+            "phrase": "差別をなくす",
+            "meaning": "menghapus diskriminasi"
+          },
+          {
+            "phrase": "支配を受ける",
+            "meaning": "berada di bawah kendali"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "新しい条例について、議会で話し合いが行われた。",
+            "translation": "Pembahasan mengenai peraturan daerah yang baru dilakukan di dewan."
+          },
+          {
+            "kanji": "学校では差別をなくすための教育を行っている。",
+            "translation": "Sekolah mengadakan pendidikan untuk menghapus diskriminasi."
+          },
+          {
+            "kanji": "長い間、その地域は外国の支配を受けていた。",
+            "translation": "Untuk waktu yang lama, wilayah itu berada di bawah kekuasaan negara asing."
+          },
+          {
+            "kanji": "宗教や文化の違いを尊重することが大切だ。",
+            "translation": "Penting untuk menghormati perbedaan agama dan budaya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "差別",
+            "text": "差別 berarti membedakan atau memperlakukan secara tidak adil. Dalam konteks sosial, kata ini biasanya memiliki konotasi negatif."
+          },
+          {
+            "title": "支配",
+            "text": "支配 berarti menguasai atau mengendalikan."
+          }
+        ]
+      },
+      {
+        "title": "Pertanian, alam, dan bahan",
+        "explanation": "Kata-kata ini berguna untuk membicarakan lingkungan alam, hasil pertanian, dan sumber bahan.",
+        "focusWords": [
+          "作物",
+          "砂漠",
+          "霜",
+          "石炭",
+          "巣",
+          "芝生",
+          "桜"
+        ],
+        "collocations": [
+          {
+            "phrase": "作物を育てる",
+            "meaning": "menanam tanaman pangan"
+          },
+          {
+            "phrase": "砂漠を旅する",
+            "meaning": "melakukan perjalanan di gurun"
+          },
+          {
+            "phrase": "石炭を使う",
+            "meaning": "menggunakan batu bara"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この地域では米や野菜などの作物を育てている。",
+            "translation": "Di wilayah ini, tanaman pangan seperti padi dan sayuran dibudidayakan."
+          },
+          {
+            "kanji": "砂漠では昼と夜の気温の差が大きい。",
+            "translation": "Di gurun, perbedaan suhu siang dan malam sangat besar."
+          },
+          {
+            "kanji": "朝、庭の草に霜がついていた。",
+            "translation": "Pada pagi hari, embun beku menempel pada rumput di taman."
+          },
+          {
+            "kanji": "昔は石炭を燃料として使うことが多かった。",
+            "translation": "Dahulu batu bara sering digunakan sebagai bahan bakar."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "作物",
+            "text": "作物 berarti tanaman yang dibudidayakan untuk dipanen, bukan tanaman liar secara umum."
+          },
+          {
+            "title": "霜",
+            "text": "霜 adalah embun beku yang terbentuk di permukaan benda saat suhu sangat rendah."
+          }
+        ]
+      },
+      {
+        "title": "Seni, bahasa, dan hasil karya",
+        "explanation": "Kata-kata ini digunakan untuk membicarakan karya seni, tulisan, dan pertunjukan.",
+        "focusWords": [
+          "作曲",
+          "詩人",
+          "思想",
+          "章",
+          "書物",
+          "女優",
+          "上等"
+        ],
+        "collocations": [
+          {
+            "phrase": "曲を作曲する",
+            "meaning": "menggubah lagu"
+          },
+          {
+            "phrase": "詩人の作品",
+            "meaning": "karya penyair"
+          },
+          {
+            "phrase": "本の一章",
+            "meaning": "satu bab dalam buku"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "彼は映画のために新しい曲を作曲した。",
+            "translation": "Dia menggubah lagu baru untuk film."
+          },
+          {
+            "kanji": "その詩人は自然をテーマにした作品を多く書いている。",
+            "translation": "Penyair itu banyak menulis karya bertema alam."
+          },
+          {
+            "kanji": "この本の最初の章には、基本的な考え方が説明されている。",
+            "translation": "Bab pertama buku ini menjelaskan pemikiran dasar."
+          },
+          {
+            "kanji": "彼女は有名な女優として知られている。",
+            "translation": "Dia dikenal sebagai aktris terkenal."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "作曲",
+            "text": "作曲 berarti menciptakan atau menggubah musik. Orang yang melakukan kegiatan ini disebut 作曲家."
+          },
+          {
+            "title": "章 dan 書物",
+            "text": "章 adalah bab dalam buku. 書物 berarti buku atau karya tulis secara umum."
+          }
+        ]
+      },
+      {
+        "title": "Tindakan, proses, dan waktu",
+        "explanation": "Kata-kata ini membantu menjelaskan proses, waktu yang berlalu, serta tindakan menyelesaikan atau meninggalkan sesuatu.",
+        "focusWords": [
+          "去る",
+          "経つ",
+          "達する",
+          "責める",
+          "騒ぎ",
+          "末",
+          "作業"
+        ],
+        "collocations": [
+          {
+            "phrase": "時間が経つ",
+            "meaning": "waktu berlalu"
+          },
+          {
+            "phrase": "目標に達する",
+            "meaning": "mencapai tujuan"
+          },
+          {
+            "phrase": "その場を去る",
+            "meaning": "meninggalkan tempat itu"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "時間が経つにつれて、町の様子が変わってきた。",
+            "translation": "Seiring berjalannya waktu, keadaan kota mulai berubah."
+          },
+          {
+            "kanji": "長い努力の末、ようやく目標に達した。",
+            "translation": "Setelah usaha yang panjang, akhirnya tujuan tercapai."
+          },
+          {
+            "kanji": "彼は何も言わずにその場を去った。",
+            "translation": "Dia meninggalkan tempat itu tanpa mengatakan apa pun."
+          },
+          {
+            "kanji": "小さなことで人を責めるべきではない。",
+            "translation": "Kita tidak seharusnya menyalahkan orang lain karena hal kecil."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "経つ",
+            "text": "経つ digunakan untuk menyatakan waktu berlalu, misalnya 三年が経つ."
+          },
+          {
+            "title": "達する",
+            "text": "達する berarti mencapai batas, tingkat, atau tujuan tertentu."
+          }
+        ]
+      },
+      {
+        "title": "Kebiasaan, tata krama, dan kegiatan bersama",
+        "explanation": "Kata-kata ini berguna untuk membahas tata krama, makanan, kehidupan keluarga, dan kebiasaan sosial.",
+        "focusWords": [
+          "作法",
+          "食卓",
+          "食物",
+          "宗教",
+          "上京",
+          "女優",
+          "恩"
+        ],
+        "collocations": [
+          {
+            "phrase": "作法を守る",
+            "meaning": "mematuhi tata krama"
+          },
+          {
+            "phrase": "食卓を囲む",
+            "meaning": "berkumpul di meja makan"
+          },
+          {
+            "phrase": "恩を返す",
+            "meaning": "membalas budi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "日本の伝統的な作法を学ぶために、茶道の教室に通っている。",
+            "translation": "Saya mengikuti kelas upacara minum teh untuk mempelajari tata krama tradisional Jepang."
+          },
+          {
+            "kanji": "家族全員で食卓を囲んだ。",
+            "translation": "Seluruh keluarga berkumpul di meja makan."
+          },
+          {
+            "kanji": "食物を大切にし、残さないようにしている。",
+            "translation": "Saya menghargai makanan dan berusaha tidak menyisakannya."
+          },
+          {
+            "kanji": "助けてもらった人に、いつか恩を返したい。",
+            "translation": "Suatu hari saya ingin membalas budi orang yang telah membantu saya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "作法",
+            "text": "作法 adalah tata krama atau cara melakukan sesuatu sesuai aturan kesopanan."
+          },
+          {
+            "title": "恩",
+            "text": "恩 berarti kebaikan atau bantuan yang diterima dari orang lain."
+          }
+        ]
+      },
+      {
+        "title": "Kata keterangan dan penghubung percakapan",
+        "explanation": "Kata-kata ini menambah nuansa dalam percakapan. さて digunakan untuk berpindah ke hal berikutnya, だが menunjukkan pertentangan, dan たっぷり menyatakan jumlah yang banyak atau cukup.",
+        "focusWords": [
+          "だが",
+          "だって",
+          "さて",
+          "ざっと",
+          "さっぱり",
+          "たっぷり",
+          "たとえ"
+        ],
+        "collocations": [
+          {
+            "phrase": "さて、始めましょう",
+            "meaning": "baiklah, mari kita mulai"
+          },
+          {
+            "phrase": "たっぷり時間がある",
+            "meaning": "memiliki banyak waktu"
+          },
+          {
+            "phrase": "ざっと目を通す",
+            "meaning": "membaca sekilas"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "さて、次の問題について考えましょう。",
+            "translation": "Baiklah, mari pikirkan soal berikutnya."
+          },
+          {
+            "kanji": "雨が降っていた。だが、試合は予定どおり行われた。",
+            "translation": "Hujan turun. Namun, pertandingan tetap diadakan sesuai jadwal."
+          },
+          {
+            "kanji": "出発までまだたっぷり時間がある。",
+            "translation": "Masih ada banyak waktu sebelum keberangkatan."
+          },
+          {
+            "kanji": "提出する前に、書類にざっと目を通した。",
+            "translation": "Sebelum menyerahkan, saya membaca dokumen itu sekilas."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "だが",
+            "text": "だが berarti 'tetapi/namun' dan lebih banyak ditemukan dalam tulisan atau narasi."
+          },
+          {
+            "title": "たっぷり",
+            "text": "たっぷり menyatakan jumlah yang melimpah atau lebih dari cukup."
           }
         ]
       }
@@ -16086,6 +19054,333 @@
             "translation": "Ngomong-ngomong, apakah jadwal minggu depan sudah ditentukan?"
           }
         ]
+      },
+      {
+        "title": "Tempat, wilayah, dan geografi",
+        "explanation": "Kata-kata ini dipakai untuk menggambarkan lokasi, wilayah, dan lingkungan tempat tinggal.",
+        "focusWords": [
+          "地下",
+          "地区",
+          "地方",
+          "地球",
+          "土地",
+          "中央",
+          "地位"
+        ],
+        "collocations": [
+          {
+            "phrase": "地下にある店",
+            "meaning": "toko yang berada di bawah tanah"
+          },
+          {
+            "phrase": "地区の代表",
+            "meaning": "perwakilan distrik"
+          },
+          {
+            "phrase": "土地を買う",
+            "meaning": "membeli tanah"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "駅の地下に大きなスーパーがある。",
+            "translation": "Ada supermarket besar di bawah tanah stasiun."
+          },
+          {
+            "kanji": "この地区では、毎年祭りが開かれる。",
+            "translation": "Di distrik ini, festival diadakan setiap tahun."
+          },
+          {
+            "kanji": "地方によって、食べ物や方言が違う。",
+            "translation": "Makanan dan dialek berbeda-beda menurut daerah."
+          },
+          {
+            "kanji": "地球の環境を守るために、できることから始めよう。",
+            "translation": "Mari mulai dari hal yang bisa kita lakukan untuk melindungi lingkungan bumi."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "地区 dan 地方",
+            "text": "地区 adalah kawasan atau distrik yang lebih spesifik. 地方 lebih luas dan dapat menunjuk suatu daerah."
+          },
+          {
+            "title": "土地",
+            "text": "土地 berarti tanah atau lahan, sering dipakai dalam konteks lokasi dan kepemilikan."
+          }
+        ]
+      },
+      {
+        "title": "Orang, keluarga, dan hubungan",
+        "explanation": "Kata-kata ini menamai orang atau hubungan antarorang.",
+        "focusWords": [
+          "父親",
+          "仲間",
+          "仲",
+          "独身",
+          "知事",
+          "誰か"
+        ],
+        "collocations": [
+          {
+            "phrase": "父親になる",
+            "meaning": "menjadi seorang ayah"
+          },
+          {
+            "phrase": "仲間と協力する",
+            "meaning": "bekerja sama dengan rekan"
+          },
+          {
+            "phrase": "独身の人",
+            "meaning": "orang yang belum menikah"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "父親は毎朝子供を学校へ送っている。",
+            "translation": "Ayah mengantar anaknya ke sekolah setiap pagi."
+          },
+          {
+            "kanji": "困ったときは、仲間に相談するといい。",
+            "translation": "Saat mengalami kesulitan, sebaiknya berkonsultasi dengan rekan."
+          },
+          {
+            "kanji": "彼はまだ独身で、一人で暮らしている。",
+            "translation": "Dia masih belum menikah dan tinggal sendirian."
+          },
+          {
+            "kanji": "誰かが玄関の前に立っている。",
+            "translation": "Seseorang sedang berdiri di depan pintu masuk."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "父親",
+            "text": "父親 berarti ayah atau orang tua laki-laki. 父 lebih sering digunakan saat menyebut ayah sendiri."
+          },
+          {
+            "title": "独身",
+            "text": "独身 berarti belum menikah atau lajang, bukan berarti hidup sendirian."
+          }
+        ]
+      },
+      {
+        "title": "Komunikasi, isi pesan, dan alasan",
+        "explanation": "Kata-kata ini sering digunakan dalam percakapan dan penjelasan. 内容 berarti isi atau rincian, なお dapat menambahkan informasi, dan なぜなら memperkenalkan alasan.",
+        "focusWords": [
+          "内容",
+          "なお",
+          "なぜなら",
+          "何とか",
+          "何でも",
+          "何で",
+          "ところで"
+        ],
+        "collocations": [
+          {
+            "phrase": "内容を確認する",
+            "meaning": "memeriksa isi"
+          },
+          {
+            "phrase": "なぜなら〜からだ",
+            "meaning": "alasannya karena ..."
+          },
+          {
+            "phrase": "何とか間に合う",
+            "meaning": "bagaimanapun berhasil tepat waktu"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "説明の内容をもう一度確認してください。",
+            "translation": "Tolong periksa isi penjelasan sekali lagi."
+          },
+          {
+            "kanji": "この店は人気がある。なぜなら、料理がおいしいからだ。",
+            "translation": "Toko ini populer. Alasannya, makanannya lezat."
+          },
+          {
+            "kanji": "何とか締め切りに間に合った。",
+            "translation": "Bagaimanapun juga saya berhasil tepat waktu sebelum tenggat."
+          },
+          {
+            "kanji": "ところで、明日の予定はどうなりましたか。",
+            "translation": "Ngomong-ngomong, bagaimana jadwal besok?"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "なぜなら",
+            "text": "なぜなら memperkenalkan alasan dan biasanya diikuti penjelasan, sering diakhiri からだ atau ためだ."
+          },
+          {
+            "title": "何とか",
+            "text": "何とか berarti berhasil dengan suatu cara atau upaya, meskipun situasinya sulit."
+          }
+        ]
+      },
+      {
+        "title": "Tindakan, gerakan, dan reaksi",
+        "explanation": "Kelompok ini berisi kata kerja yang menggambarkan gerakan, reaksi, dan perubahan tindakan.",
+        "focusWords": [
+          "黙る",
+          "掴む",
+          "抵抗",
+          "飛び出す",
+          "取れる",
+          "流す",
+          "流れる"
+        ],
+        "collocations": [
+          {
+            "phrase": "黙って聞く",
+            "meaning": "mendengarkan tanpa berbicara"
+          },
+          {
+            "phrase": "手を掴む",
+            "meaning": "menggenggam tangan"
+          },
+          {
+            "phrase": "水が流れる",
+            "meaning": "air mengalir"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "先生が話している間は、静かに黙って聞いてください。",
+            "translation": "Saat guru berbicara, dengarkanlah dengan tenang tanpa berbicara."
+          },
+          {
+            "kanji": "子供が母親の手を強く掴んだ。",
+            "translation": "Anak itu menggenggam tangan ibunya dengan erat."
+          },
+          {
+            "kanji": "危険を感じて、建物の外へ飛び出した。",
+            "translation": "Karena merasakan bahaya, dia bergegas keluar dari gedung."
+          },
+          {
+            "kanji": "この汚れは水で簡単に取れる。",
+            "translation": "Noda ini dapat dihilangkan dengan mudah menggunakan air."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "飛び出す",
+            "text": "飛び出す berarti meloncat atau bergegas keluar secara tiba-tiba."
+          },
+          {
+            "title": "取れる",
+            "text": "取れる dapat berarti terlepas, terambil, atau dapat diperoleh."
+          }
+        ]
+      },
+      {
+        "title": "Perjalanan, kendaraan, dan fasilitas umum",
+        "explanation": "Kata-kata ini berkaitan dengan perjalanan, parkir, dan fasilitas.",
+        "focusWords": [
+          "中古",
+          "駐車",
+          "入場",
+          "トンネル",
+          "トラック"
+        ],
+        "collocations": [
+          {
+            "phrase": "中古の車",
+            "meaning": "mobil bekas"
+          },
+          {
+            "phrase": "駐車場を探す",
+            "meaning": "mencari tempat parkir"
+          },
+          {
+            "phrase": "入場券を買う",
+            "meaning": "membeli tiket masuk"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "中古の自転車を買って、通学に使っている。",
+            "translation": "Saya membeli sepeda bekas dan menggunakannya untuk pergi ke sekolah."
+          },
+          {
+            "kanji": "駅の近くで駐車場を探した。",
+            "translation": "Saya mencari tempat parkir di dekat stasiun."
+          },
+          {
+            "kanji": "会場に入る前に入場券を見せてください。",
+            "translation": "Tolong tunjukkan tiket masuk sebelum memasuki tempat acara."
+          },
+          {
+            "kanji": "長いトンネルを抜けると、海が見えた。",
+            "translation": "Setelah melewati terowongan panjang, laut terlihat."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "中古",
+            "text": "中古 digunakan untuk barang bekas yang pernah dipakai, misalnya 中古車."
+          },
+          {
+            "title": "入場",
+            "text": "入場 berarti masuk ke tempat acara atau fasilitas. 入場券 adalah tiket masuk."
+          }
+        ]
+      },
+      {
+        "title": "Kondisi, kebiasaan, dan ungkapan",
+        "explanation": "Kata-kata ini membantu menyatakan intensitas, keadaan, dan ungkapan sehari-hari.",
+        "focusWords": [
+          "どんなに",
+          "怠ける",
+          "熱中",
+          "涙",
+          "波",
+          "願い",
+          "願う"
+        ],
+        "collocations": [
+          {
+            "phrase": "どんなに忙しくても",
+            "meaning": "sesibuk apa pun"
+          },
+          {
+            "phrase": "仕事を怠ける",
+            "meaning": "bermalas-malasan dalam pekerjaan"
+          },
+          {
+            "phrase": "願いがかなう",
+            "meaning": "keinginan terkabul"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "どんなに忙しくても、家族と話す時間を作っている。",
+            "translation": "Sesibuk apa pun, saya selalu menyediakan waktu untuk berbicara dengan keluarga."
+          },
+          {
+            "kanji": "仕事を怠けると、周りの人に迷惑がかかる。",
+            "translation": "Jika bermalas-malasan dalam pekerjaan, orang-orang di sekitar akan terganggu."
+          },
+          {
+            "kanji": "彼は研究に熱中して、時間を忘れてしまった。",
+            "translation": "Dia terlalu asyik meneliti sampai lupa waktu."
+          },
+          {
+            "kanji": "長い間努力して、ようやく願いがかなった。",
+            "translation": "Setelah berusaha lama, akhirnya keinginannya terkabul."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "どんなに",
+            "text": "どんなに sering digunakan bersama ～ても untuk berarti 'seberapa pun' atau 'bagaimanapun'."
+          },
+          {
+            "title": "願い dan 願う",
+            "text": "願い adalah nomina 'keinginan/permohonan', sedangkan 願う adalah kata kerja 'berharap/memohon'."
+          }
+        ]
       }
     ]
   },
@@ -16665,6 +19960,337 @@
           {
             "kanji": "朝から<ruby>咳<rt>せき</rt></ruby>が出るので、今日は家でゆっくり休むことにした。",
             "translation": "Karena sejak pagi saya batuk, hari ini saya memutuskan untuk beristirahat di rumah."
+          }
+        ]
+      },
+      {
+        "title": "Kegiatan ekonomi, pekerjaan, dan transaksi",
+        "explanation": "Kata-kata ini digunakan untuk membahas uang, pekerjaan, serta transaksi. 給料 adalah gaji dari pekerjaan, 収入 berarti pemasukan secara umum, dan 金額 adalah jumlah uang.",
+        "focusWords": [
+          "給料",
+          "収入",
+          "金額",
+          "現金",
+          "支店",
+          "サービス"
+        ],
+        "collocations": [
+          {
+            "phrase": "給料をもらう",
+            "meaning": "menerima gaji"
+          },
+          {
+            "phrase": "収入が増える",
+            "meaning": "pendapatan bertambah"
+          },
+          {
+            "phrase": "現金で支払う",
+            "meaning": "membayar dengan uang tunai"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "今月は残業が多かったので、いつもより給料が高かった。",
+            "translation": "Bulan ini saya menerima gaji lebih besar daripada biasanya karena lembur cukup banyak."
+          },
+          {
+            "kanji": "家族の収入と支出を毎月確認している。",
+            "translation": "Saya memeriksa pemasukan dan pengeluaran keluarga setiap bulan."
+          },
+          {
+            "kanji": "注文する前に、合計の金額を確かめてください。",
+            "translation": "Sebelum memesan, pastikan jumlah total uangnya."
+          },
+          {
+            "kanji": "この店では、カードだけでなく現金でも支払うことができる。",
+            "translation": "Di toko ini, pembayaran dapat dilakukan dengan uang tunai maupun kartu."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "給料 dan 収入",
+            "text": "給料 adalah gaji yang diterima dari pekerjaan. 収入 lebih luas, mencakup semua pemasukan."
+          },
+          {
+            "title": "金額",
+            "text": "金額 berarti jumlah uang tertentu, biasanya dipakai ketika membicarakan harga atau biaya."
+          }
+        ]
+      },
+      {
+        "title": "Alam, cuaca, dan bentang wilayah",
+        "explanation": "Kata-kata ini membantu menjelaskan cuaca, lingkungan alam, dan bentuk permukaan bumi.",
+        "focusWords": [
+          "雷",
+          "河",
+          "自然",
+          "太陽",
+          "地平線",
+          "谷",
+          "熱帯"
+        ],
+        "collocations": [
+          {
+            "phrase": "雷が鳴る",
+            "meaning": "guntur menggelegar"
+          },
+          {
+            "phrase": "河が流れる",
+            "meaning": "sungai mengalir"
+          },
+          {
+            "phrase": "自然を守る",
+            "meaning": "melindungi alam"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "夜中に大きな雷が鳴って、目が覚めた。",
+            "translation": "Guntur yang keras terdengar tengah malam dan membangunkan saya."
+          },
+          {
+            "kanji": "この町には美しい河が流れていて、夏になると多くの人が訪れる。",
+            "translation": "Sungai yang indah mengalir di kota ini dan banyak orang berkunjung saat musim panas."
+          },
+          {
+            "kanji": "太陽が地平線の向こうに沈んでいった。",
+            "translation": "Matahari terbenam di balik garis cakrawala."
+          },
+          {
+            "kanji": "熱帯の地域では、一年を通して気温が高い。",
+            "translation": "Di wilayah tropis, suhu udara tinggi sepanjang tahun."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "河 dan 川",
+            "text": "河 berarti sungai dan sering muncul dalam tulisan atau nama sungai. 川 lebih umum dalam percakapan."
+          },
+          {
+            "title": "地平線",
+            "text": "地平線 adalah garis cakrawala di daratan atau laut."
+          }
+        ]
+      },
+      {
+        "title": "Tubuh, perasaan, dan hubungan",
+        "explanation": "Kata-kata ini dipakai untuk menjelaskan kondisi tubuh, perasaan, dan hubungan antarmanusia.",
+        "focusWords": [
+          "傷",
+          "苦しむ",
+          "恋",
+          "恋人",
+          "食欲",
+          "咳",
+          "喧嘩",
+          "叱る"
+        ],
+        "collocations": [
+          {
+            "phrase": "傷が残る",
+            "meaning": "bekas luka tertinggal"
+          },
+          {
+            "phrase": "恋人と出かける",
+            "meaning": "pergi bersama kekasih"
+          },
+          {
+            "phrase": "食欲がない",
+            "meaning": "tidak nafsu makan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "転んで、ひざに小さな傷ができた。",
+            "translation": "Saya terjatuh dan mendapat luka kecil di lutut."
+          },
+          {
+            "kanji": "彼は大きな問題に直面して苦しんでいた。",
+            "translation": "Dia mengalami kesulitan karena menghadapi masalah besar."
+          },
+          {
+            "kanji": "彼女は恋人と一緒に映画を見に行った。",
+            "translation": "Dia pergi menonton film bersama kekasihnya."
+          },
+          {
+            "kanji": "風邪をひいて、食欲がなくなった。",
+            "translation": "Saya kehilangan nafsu makan karena masuk angin."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "恋 dan 恋人",
+            "text": "恋 berarti cinta atau perasaan asmara. 恋人 adalah orang yang menjadi pasangan atau kekasih."
+          },
+          {
+            "title": "叱る",
+            "text": "叱る berarti menegur atau memarahi seseorang karena tindakannya dianggap salah."
+          }
+        ]
+      },
+      {
+        "title": "Rumah tangga, makanan, dan perlengkapan",
+        "explanation": "Kosakata ini sering muncul dalam konteks memasak, perlengkapan rumah, dan kebutuhan sehari-hari.",
+        "focusWords": [
+          "材料",
+          "鍋",
+          "生",
+          "タオル",
+          "チーズ",
+          "茶",
+          "セット"
+        ],
+        "collocations": [
+          {
+            "phrase": "材料を切る",
+            "meaning": "memotong bahan"
+          },
+          {
+            "phrase": "鍋で煮る",
+            "meaning": "merebus dalam panci"
+          },
+          {
+            "phrase": "生の野菜",
+            "meaning": "sayuran mentah"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "料理を始める前に、材料を全部そろえた。",
+            "translation": "Sebelum mulai memasak, saya menyiapkan semua bahan."
+          },
+          {
+            "kanji": "寒い日は鍋料理を食べることが多い。",
+            "translation": "Pada hari yang dingin, kami sering makan hidangan hot pot."
+          },
+          {
+            "kanji": "生の野菜はよく洗ってから食べてください。",
+            "translation": "Cucilah sayuran mentah dengan baik sebelum dimakan."
+          },
+          {
+            "kanji": "旅行に行く前に、新しいタオルをセットで買った。",
+            "translation": "Sebelum bepergian, saya membeli satu set handuk baru."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "生",
+            "text": "生 dapat berarti mentah atau belum dimasak, misalnya 生の魚. Kanji ini memiliki bacaan dan makna berbeda dalam kata lain."
+          },
+          {
+            "title": "材料",
+            "text": "材料 adalah bahan yang digunakan untuk membuat sesuatu, baik bahan makanan maupun bahan pekerjaan."
+          }
+        ]
+      },
+      {
+        "title": "Peristiwa, hukum, dan kehidupan masyarakat",
+        "explanation": "Kata-kata ini digunakan saat membicarakan lembaga, kejadian, layanan, dan kehidupan masyarakat.",
+        "focusWords": [
+          "刑事",
+          "裁判",
+          "首相",
+          "大統領",
+          "デモ",
+          "世紀",
+          "農業",
+          "年寄"
+        ],
+        "collocations": [
+          {
+            "phrase": "裁判を受ける",
+            "meaning": "menjalani persidangan"
+          },
+          {
+            "phrase": "首相が発表する",
+            "meaning": "perdana menteri mengumumkan"
+          },
+          {
+            "phrase": "農業を営む",
+            "meaning": "menjalankan usaha pertanian"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "刑事は事件について詳しく調べている。",
+            "translation": "Detektif sedang menyelidiki perkara itu secara terperinci."
+          },
+          {
+            "kanji": "裁判では証拠が重要になる。",
+            "translation": "Dalam persidangan, bukti menjadi hal penting."
+          },
+          {
+            "kanji": "首相は新しい政策について説明した。",
+            "translation": "Perdana menteri menjelaskan kebijakan baru."
+          },
+          {
+            "kanji": "この地域では、多くの人が農業に従事している。",
+            "translation": "Di wilayah ini, banyak orang bekerja di bidang pertanian."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "刑事",
+            "text": "刑事 dapat berarti polisi yang menangani perkara pidana atau hal yang berkaitan dengan pidana."
+          },
+          {
+            "title": "年寄",
+            "text": "年寄 adalah orang lanjut usia. Bentuk yang lebih sopan dan umum adalah 年配の人 atau 高齢者."
+          }
+        ]
+      },
+      {
+        "title": "Ungkapan, intensitas, dan kejadian",
+        "explanation": "Kata-kata ini memberi penekanan pada sesuatu yang mengejutkan, terjadi tiba-tiba, atau sulit ditahan.",
+        "focusWords": [
+          "実は",
+          "急に",
+          "たまらない",
+          "とんでもない",
+          "人気",
+          "度",
+          "望み"
+        ],
+        "collocations": [
+          {
+            "phrase": "実は〜",
+            "meaning": "sebenarnya ..."
+          },
+          {
+            "phrase": "急に変わる",
+            "meaning": "berubah tiba-tiba"
+          },
+          {
+            "phrase": "人気がある",
+            "meaning": "populer"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "実は、昨日新しい仕事が決まったんです。",
+            "translation": "Sebenarnya, kemarin saya mendapat pekerjaan baru."
+          },
+          {
+            "kanji": "空が急に暗くなって、雨が降り始めた。",
+            "translation": "Langit tiba-tiba menjadi gelap dan hujan mulai turun."
+          },
+          {
+            "kanji": "この店のケーキはおいしくてたまらない。",
+            "translation": "Kue di toko ini sangat lezat sampai sulit ditahan."
+          },
+          {
+            "kanji": "そんな値段で売るなんて、とんでもない話だ。",
+            "translation": "Menjualnya dengan harga seperti itu sungguh tidak masuk akal."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "実は",
+            "text": "実は dipakai untuk memperkenalkan informasi yang sebenarnya atau sesuatu yang mungkin belum diketahui lawan bicara."
+          },
+          {
+            "title": "たまらない",
+            "text": "たまらない dapat menegaskan perasaan yang sangat kuat, seperti keinginan atau rasa suka."
           }
         ]
       }
