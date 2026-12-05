@@ -9922,5 +9922,501 @@
         "meaning": "renang; gerakan berenang"
       }
     ]
+  },
+  {
+    "bab": 10,
+    "level": "N3",
+    "title": "Kosakata N3 2: Studi, Pekerjaan, dan Kehidupan Sosial",
+    "tips": "Paket ini memperluas kosakata yang sering muncul dalam konteks pendidikan, pekerjaan, masyarakat, kegiatan, dan hubungan sehari-hari. Perhatikan kata yang memiliki bacaan sama tetapi arti berbeda, serta gunakan konteks kalimat untuk menentukan maknanya.",
+    "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "会",
+        "kana": "かい",
+        "romaji": "kai",
+        "meaning": "pertemuan; rapat; perkumpulan"
+      },
+      {
+        "kanji": "回",
+        "kana": "かい",
+        "romaji": "kai",
+        "meaning": "kata penghitung jumlah kejadian atau pengulangan"
+      },
+      {
+        "kanji": "絵画",
+        "kana": "かいが",
+        "romaji": "kaiga",
+        "meaning": "lukisan; seni lukis"
+      },
+      {
+        "kanji": "会計",
+        "kana": "かいけい",
+        "romaji": "kaikei",
+        "meaning": "akuntansi; pembayaran; bagian kasir"
+      },
+      {
+        "kanji": "外交",
+        "kana": "がいこう",
+        "romaji": "gaikou",
+        "meaning": "diplomasi; hubungan luar negeri"
+      },
+      {
+        "kanji": "開始",
+        "kana": "かいし",
+        "romaji": "kaishi",
+        "meaning": "permulaan; dimulainya suatu kegiatan"
+      },
+      {
+        "kanji": "外出",
+        "kana": "がいしゅつ",
+        "romaji": "gaishutsu",
+        "meaning": "pergi keluar; kegiatan bepergian"
+      },
+      {
+        "kanji": "香り",
+        "kana": "かおり",
+        "romaji": "kaori",
+        "meaning": "aroma; harum; wangi"
+      },
+      {
+        "kanji": "画家",
+        "kana": "がか",
+        "romaji": "gaka",
+        "meaning": "pelukis"
+      },
+      {
+        "kanji": "価格",
+        "kana": "かかく",
+        "romaji": "kakaku",
+        "meaning": "harga; nilai jual"
+      },
+      {
+        "kanji": "化学",
+        "kana": "かがく",
+        "romaji": "kagaku",
+        "meaning": "ilmu kimia"
+      },
+      {
+        "kanji": "覚悟",
+        "kana": "かくご",
+        "romaji": "kakugo",
+        "meaning": "tekad; kesiapan mental"
+      },
+      {
+        "kanji": "学者",
+        "kana": "がくしゃ",
+        "romaji": "gakusha",
+        "meaning": "ilmuwan; cendekiawan"
+      },
+      {
+        "kanji": "学習",
+        "kana": "がくしゅう",
+        "romaji": "gakushuu",
+        "meaning": "pembelajaran; kegiatan belajar"
+      },
+      {
+        "kanji": "学問",
+        "kana": "がくもん",
+        "romaji": "gakumon",
+        "meaning": "ilmu pengetahuan; kajian akademis"
+      },
+      {
+        "kanji": "加減",
+        "kana": "かげん",
+        "romaji": "kagen",
+        "meaning": "tingkat; takaran; penyesuaian"
+      },
+      {
+        "kanji": "家事",
+        "kana": "かじ",
+        "romaji": "kaji",
+        "meaning": "pekerjaan rumah tangga"
+      },
+      {
+        "kanji": "肩",
+        "kana": "かた",
+        "romaji": "kata",
+        "meaning": "bahu"
+      },
+      {
+        "kanji": "勝ち",
+        "kana": "かち",
+        "romaji": "kachi",
+        "meaning": "kemenangan; keunggulan"
+      },
+      {
+        "kanji": "がっかり",
+        "kana": "がっかり",
+        "romaji": "gakkari",
+        "meaning": "kecewa; merasa patah semangat"
+      },
+      {
+        "kanji": "活気",
+        "kana": "かっき",
+        "romaji": "kakki",
+        "meaning": "semangat; suasana yang hidup"
+      },
+      {
+        "kanji": "学期",
+        "kana": "がっき",
+        "romaji": "gakki",
+        "meaning": "semester; masa belajar"
+      },
+      {
+        "kanji": "必ずしも",
+        "kana": "かならずしも",
+        "romaji": "kanarazushimo",
+        "meaning": "tidak selalu; belum tentu (biasanya dengan bentuk negatif)"
+      },
+      {
+        "kanji": "金",
+        "kana": "かね",
+        "romaji": "kane",
+        "meaning": "uang"
+      },
+      {
+        "kanji": "金持ち",
+        "kana": "かねもち",
+        "romaji": "kanemochi",
+        "meaning": "orang kaya"
+      },
+      {
+        "kanji": "株",
+        "kana": "かぶ",
+        "romaji": "kabu",
+        "meaning": "saham"
+      },
+      {
+        "kanji": "我慢",
+        "kana": "がまん",
+        "romaji": "gaman",
+        "meaning": "kesabaran; menahan diri"
+      },
+      {
+        "kanji": "髪の毛",
+        "kana": "かみのけ",
+        "romaji": "kaminoke",
+        "meaning": "rambut kepala"
+      },
+      {
+        "kanji": "科目",
+        "kana": "かもく",
+        "romaji": "kamoku",
+        "meaning": "mata pelajaran; mata kuliah"
+      },
+      {
+        "kanji": "かもしれない",
+        "kana": "かもしれない",
+        "romaji": "kamoshirenai",
+        "meaning": "mungkin; barangkali"
+      },
+      {
+        "kanji": "火曜",
+        "kana": "かよう",
+        "romaji": "kayou",
+        "meaning": "hari Selasa (bentuk singkat 火曜日)"
+      },
+      {
+        "kanji": "かわいそう",
+        "kana": "かわいそう",
+        "romaji": "kawaisou",
+        "meaning": "kasihan; menyedihkan"
+      },
+      {
+        "kanji": "かわいらしい",
+        "kana": "かわいらしい",
+        "romaji": "kawairashii",
+        "meaning": "imut; elok; menggemaskan"
+      },
+      {
+        "kanji": "観客",
+        "kana": "かんきゃく",
+        "romaji": "kankyaku",
+        "meaning": "penonton; hadirin"
+      },
+      {
+        "kanji": "観光",
+        "kana": "かんこう",
+        "romaji": "kankou",
+        "meaning": "wisata; pariwisata"
+      },
+      {
+        "kanji": "観察",
+        "kana": "かんさつ",
+        "romaji": "kansatsu",
+        "meaning": "pengamatan; observasi"
+      },
+      {
+        "kanji": "患者",
+        "kana": "かんじゃ",
+        "romaji": "kanja",
+        "meaning": "pasien"
+      },
+      {
+        "kanji": "勘定",
+        "kana": "かんじょう",
+        "romaji": "kanjou",
+        "meaning": "tagihan; perhitungan"
+      },
+      {
+        "kanji": "感じる",
+        "kana": "かんじる",
+        "romaji": "kanjiru",
+        "meaning": "merasakan; merasa"
+      },
+      {
+        "kanji": "感心",
+        "kana": "かんしん",
+        "romaji": "kanshin",
+        "meaning": "kagum; rasa kagum"
+      },
+      {
+        "kanji": "関する",
+        "kana": "かんする",
+        "romaji": "kansuru",
+        "meaning": "berkaitan dengan; mengenai"
+      },
+      {
+        "kanji": "監督",
+        "kana": "かんとく",
+        "romaji": "kantoku",
+        "meaning": "pengawasan; sutradara; pelatih"
+      },
+      {
+        "kanji": "管理",
+        "kana": "かんり",
+        "romaji": "kanri",
+        "meaning": "pengelolaan; manajemen"
+      },
+      {
+        "kanji": "関連",
+        "kana": "かんれん",
+        "romaji": "kanren",
+        "meaning": "hubungan; keterkaitan"
+      },
+      {
+        "kanji": "気温",
+        "kana": "きおん",
+        "romaji": "kion",
+        "meaning": "suhu udara"
+      },
+      {
+        "kanji": "機関",
+        "kana": "きかん",
+        "romaji": "kikan",
+        "meaning": "lembaga; institusi; mekanisme"
+      },
+      {
+        "kanji": "企業",
+        "kana": "きぎょう",
+        "romaji": "kigyou",
+        "meaning": "perusahaan; badan usaha"
+      },
+      {
+        "kanji": "機嫌",
+        "kana": "きげん",
+        "romaji": "kigen",
+        "meaning": "suasana hati; keadaan perasaan"
+      },
+      {
+        "kanji": "気候",
+        "kana": "きこう",
+        "romaji": "kikou",
+        "meaning": "iklim"
+      },
+      {
+        "kanji": "生地",
+        "kana": "きじ",
+        "romaji": "kiji",
+        "meaning": "kain; bahan pakaian"
+      },
+      {
+        "kanji": "技師",
+        "kana": "ぎし",
+        "romaji": "gishi",
+        "meaning": "insinyur; teknisi"
+      },
+      {
+        "kanji": "帰宅",
+        "kana": "きたく",
+        "romaji": "kitaku",
+        "meaning": "pulang ke rumah"
+      },
+      {
+        "kanji": "議長",
+        "kana": "ぎちょう",
+        "romaji": "gichou",
+        "meaning": "ketua rapat; pimpinan sidang"
+      },
+      {
+        "kanji": "きつい",
+        "kana": "きつい",
+        "romaji": "kitsui",
+        "meaning": "ketat; berat; intens"
+      },
+      {
+        "kanji": "気の毒",
+        "kana": "きのどく",
+        "romaji": "kinodoku",
+        "meaning": "kasihan; patut disayangkan"
+      },
+      {
+        "kanji": "寄付",
+        "kana": "きふ",
+        "romaji": "kifu",
+        "meaning": "donasi; sumbangan"
+      },
+      {
+        "kanji": "基本",
+        "kana": "きほん",
+        "romaji": "kihon",
+        "meaning": "dasar; prinsip dasar"
+      },
+      {
+        "kanji": "奇妙",
+        "kana": "きみょう",
+        "romaji": "kimyou",
+        "meaning": "aneh; ganjil"
+      },
+      {
+        "kanji": "疑問",
+        "kana": "ぎもん",
+        "romaji": "gimon",
+        "meaning": "pertanyaan; keraguan"
+      },
+      {
+        "kanji": "逆",
+        "kana": "ぎゃく",
+        "romaji": "gyaku",
+        "meaning": "kebalikan; terbalik"
+      },
+      {
+        "kanji": "キャプテン",
+        "kana": "キャプテン",
+        "romaji": "kyaputen",
+        "meaning": "kapten; ketua tim"
+      },
+      {
+        "kanji": "級",
+        "kana": "きゅう",
+        "romaji": "kyuu",
+        "meaning": "tingkat; kelas; peringkat"
+      },
+      {
+        "kanji": "吸収",
+        "kana": "きゅうしゅう",
+        "romaji": "kyuushuu",
+        "meaning": "penyerapan; menyerap"
+      },
+      {
+        "kanji": "救助",
+        "kana": "きゅうじょ",
+        "romaji": "kyuujo",
+        "meaning": "pertolongan; penyelamatan"
+      },
+      {
+        "kanji": "器用",
+        "kana": "きよう",
+        "romaji": "kiyou",
+        "meaning": "terampil; cekatan"
+      },
+      {
+        "kanji": "競技",
+        "kana": "きょうぎ",
+        "romaji": "kyougi",
+        "meaning": "pertandingan; cabang olahraga"
+      },
+      {
+        "kanji": "行儀",
+        "kana": "ぎょうぎ",
+        "romaji": "gyougi",
+        "meaning": "sopan santun; tata krama"
+      },
+      {
+        "kanji": "供給",
+        "kana": "きょうきゅう",
+        "romaji": "kyoukyuu",
+        "meaning": "pasokan; penyediaan"
+      },
+      {
+        "kanji": "教授",
+        "kana": "きょうじゅ",
+        "romaji": "kyouju",
+        "meaning": "profesor; pengajaran"
+      },
+      {
+        "kanji": "強調",
+        "kana": "きょうちょう",
+        "romaji": "kyouchou",
+        "meaning": "penekanan; penegasan"
+      },
+      {
+        "kanji": "恐怖",
+        "kana": "きょうふ",
+        "romaji": "kyoufu",
+        "meaning": "ketakutan; rasa takut"
+      },
+      {
+        "kanji": "強力",
+        "kana": "きょうりょく",
+        "romaji": "kyouryoku",
+        "meaning": "kuat; ampuh"
+      },
+      {
+        "kanji": "局",
+        "kana": "きょく",
+        "romaji": "kyoku",
+        "meaning": "biro; departemen; kantor layanan"
+      },
+      {
+        "kanji": "巨大",
+        "kana": "きょだい",
+        "romaji": "kyodai",
+        "meaning": "sangat besar; raksasa"
+      },
+      {
+        "kanji": "霧",
+        "kana": "きり",
+        "romaji": "kiri",
+        "meaning": "kabut"
+      },
+      {
+        "kanji": "金庫",
+        "kana": "きんこ",
+        "romaji": "kinko",
+        "meaning": "brankas; lemari besi"
+      },
+      {
+        "kanji": "金銭",
+        "kana": "きんせん",
+        "romaji": "kinsen",
+        "meaning": "uang; urusan keuangan"
+      },
+      {
+        "kanji": "金属",
+        "kana": "きんぞく",
+        "romaji": "kinzoku",
+        "meaning": "logam"
+      },
+      {
+        "kanji": "筋肉",
+        "kana": "きんにく",
+        "romaji": "kinniku",
+        "meaning": "otot"
+      },
+      {
+        "kanji": "金融",
+        "kana": "きんゆう",
+        "romaji": "kin'yuu",
+        "meaning": "keuangan; bidang finansial"
+      },
+      {
+        "kanji": "金曜",
+        "kana": "きんよう",
+        "romaji": "kin'you",
+        "meaning": "hari Jumat (bentuk singkat 金曜日)"
+      }
+    ]
   }
 ]
