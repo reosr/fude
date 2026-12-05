@@ -1371,13 +1371,15 @@ export default function SentencePractice({
           type="text"
           value={answer}
           onChange={(event) => setAnswer(event.target.value)}
-          placeholder="Ketik dalam bahasa Jepang atau Romaji..."
+          placeholder={currentExercise.answerKana ? "Ketik dalam bahasa Jepang atau Romaji..." : "Ketik kalimat Jepang dengan kanji sesuai contoh..."}
           autoComplete="off"
           className="font-mincho w-full rounded-lg border border-[#45413B] bg-[#121110] px-3.5 py-3 text-base text-[#EAE6DD] outline-none transition placeholder:text-[#77716A] focus:border-[#B8860B] focus:ring-1 focus:ring-[#B8860B]/40"
         />
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="text-[11px] text-[#817A73]">
-            Bisa menggunakan kanji, kana, atau Romaji.
+            {currentExercise.answerKana
+              ? "Bisa menggunakan kanji, kana, atau Romaji."
+              : "Gunakan tulisan Jepang/kanji sesuai contoh; variasi kana dan Romaji belum tersedia untuk latihan ini."}
           </p>
           <button
             type="submit"
