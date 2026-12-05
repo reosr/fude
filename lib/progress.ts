@@ -42,7 +42,7 @@ export function getN3Progress(): number {
 
     const chapter = Number(saved);
     return Number.isSafeInteger(chapter)
-      ? Math.min(5, Math.max(1, chapter))
+      ? Math.min(100, Math.max(1, chapter))
       : 1;
   } catch {
     return 1;
