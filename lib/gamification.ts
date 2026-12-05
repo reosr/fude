@@ -70,7 +70,7 @@ export const JLPT_LEVEL_TOKEN_REWARDS: Record<string, number> = {
 // =====================================================
 
 export type FudeAudioSpeed = 0.75 | 0.85 | 0.9 | 1 | 1.15;
-export type FudeVocabTrack = "minna" | "irodori";
+export type FudeVocabTrack = "minna" | "irodori" | "n3";
 export type FudeIrodoriCourseId =
   | "starter"
   | "elementary-1"
@@ -1218,11 +1218,10 @@ function readAudioSpeedPreference(value: unknown): FudeAudioSpeed {
 }
 
 function readVocabularyTrackPreference(value: unknown): FudeVocabTrack {
-  if (value === "minna" || value === "irodori") return value;
+  if (value === "minna" || value === "irodori" || value === "n3") return value;
   try {
-    return localStorage.getItem("fude_active_vocab_track_v1") === "irodori"
-      ? "irodori"
-      : "minna";
+    const saved = localStorage.getItem("fude_active_vocab_track_v1");
+    return saved === "irodori" || saved === "n3" ? saved : "minna";
   } catch {
     return "minna";
   }
