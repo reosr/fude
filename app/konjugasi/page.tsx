@@ -785,7 +785,7 @@ useEffect(() => {
       ? conjugationsData.find((v: ConjugatedVerb) => v.kanji === selectedVerb.pairedVerb?.kanji && v.kana === selectedVerb.pairedVerb?.kana)
       : undefined;
 
-  const levelFilters = ["N5", "N4", "N5/N4"];
+  const levelFilters = ["N5", "N4", "N5/N4", "N3"];
 
 if (isLoadingKamus) {
   return (
