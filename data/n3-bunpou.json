@@ -973,6 +973,186 @@
         "kana": "ほうしん",
         "romaji": "houshin",
         "meaning": "kebijakan; arah atau prinsip tindakan"
+      },
+      {
+        "kanji": "維持",
+        "kana": "いじ",
+        "romaji": "iji",
+        "meaning": "pemeliharaan; mempertahankan"
+      },
+      {
+        "kanji": "拡大",
+        "kana": "かくだい",
+        "romaji": "kakudai",
+        "meaning": "perluasan"
+      },
+      {
+        "kanji": "減る",
+        "kana": "へる",
+        "romaji": "heru",
+        "meaning": "berkurang"
+      },
+      {
+        "kanji": "実行",
+        "kana": "じっこう",
+        "romaji": "jikkou",
+        "meaning": "pelaksanaan; menjalankan"
+      },
+      {
+        "kanji": "実施",
+        "kana": "じっし",
+        "romaji": "jisshi",
+        "meaning": "pelaksanaan; penerapan"
+      },
+      {
+        "kanji": "実験",
+        "kana": "じっけん",
+        "romaji": "jikken",
+        "meaning": "percobaan; eksperimen"
+      },
+      {
+        "kanji": "試す",
+        "kana": "ためす",
+        "romaji": "tamesu",
+        "meaning": "mencoba; menguji"
+      },
+      {
+        "kanji": "手段",
+        "kana": "しゅだん",
+        "romaji": "shudan",
+        "meaning": "cara; sarana"
+      },
+      {
+        "kanji": "成績",
+        "kana": "せいせき",
+        "romaji": "seiseki",
+        "meaning": "hasil; nilai; prestasi"
+      },
+      {
+        "kanji": "修正",
+        "kana": "しゅうせい",
+        "romaji": "shuusei",
+        "meaning": "perbaikan; koreksi"
+      },
+      {
+        "kanji": "発表",
+        "kana": "はっぴょう",
+        "romaji": "happyou",
+        "meaning": "pengumuman; presentasi"
+      },
+      {
+        "kanji": "発行",
+        "kana": "はっこう",
+        "romaji": "hakkou",
+        "meaning": "penerbitan; mengeluarkan"
+      },
+      {
+        "kanji": "生じる",
+        "kana": "しょうじる",
+        "romaji": "shoujiru",
+        "meaning": "timbul; terjadi"
+      },
+      {
+        "kanji": "安定",
+        "kana": "あんてい",
+        "romaji": "antei",
+        "meaning": "stabilitas; kestabilan"
+      },
+      {
+        "kanji": "工場",
+        "kana": "こうば",
+        "romaji": "kouba",
+        "meaning": "pabrik"
+      },
+      {
+        "kanji": "完全",
+        "kana": "かんぜん",
+        "romaji": "kanzen",
+        "meaning": "sempurna; lengkap"
+      },
+      {
+        "kanji": "急速",
+        "kana": "きゅうそく",
+        "romaji": "kyuusoku",
+        "meaning": "cepat; pesat"
+      },
+      {
+        "kanji": "加わる",
+        "kana": "くわわる",
+        "romaji": "kuwawaru",
+        "meaning": "bergabung; bertambah"
+      },
+      {
+        "kanji": "合格",
+        "kana": "ごうかく",
+        "romaji": "goukaku",
+        "meaning": "lulus; memenuhi syarat"
+      },
+      {
+        "kanji": "交換",
+        "kana": "こうかん",
+        "romaji": "koukan",
+        "meaning": "pertukaran; menukar"
+      },
+      {
+        "kanji": "ゴール",
+        "kana": "ゴール",
+        "romaji": "gooru",
+        "meaning": "tujuan akhir; garis finis"
+      },
+      {
+        "kanji": "作品",
+        "kana": "さくひん",
+        "romaji": "sakuhin",
+        "meaning": "karya"
+      },
+      {
+        "kanji": "しまう",
+        "kana": "しまう",
+        "romaji": "shimau",
+        "meaning": "menyelesaikan; menutup; melakukan sampai tuntas"
+      },
+      {
+        "kanji": "製造",
+        "kana": "せいぞう",
+        "romaji": "seizou",
+        "meaning": "produksi; pembuatan"
+      },
+      {
+        "kanji": "前進",
+        "kana": "ぜんしん",
+        "romaji": "zenshin",
+        "meaning": "kemajuan; bergerak maju"
+      },
+      {
+        "kanji": "次々",
+        "kana": "つぎつぎ",
+        "romaji": "tsugitsugi",
+        "meaning": "berturut-turut; satu demi satu"
+      },
+      {
+        "kanji": "徹底",
+        "kana": "てってい",
+        "romaji": "tettei",
+        "meaning": "menyeluruh; tuntas"
+      },
+      {
+        "kanji": "伸びる",
+        "kana": "のびる",
+        "romaji": "nobiru",
+        "meaning": "bertambah; berkembang"
+      },
+      {
+        "kanji": "減らす",
+        "kana": "へらす",
+        "romaji": "herasu",
+        "meaning": "mengurangi"
+      },
+      {
+        "kanji": "増す",
+        "kana": "ます",
+        "romaji": "masu",
+        "meaning": "bertambah; meningkat"
       }
     ],
     "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
@@ -2190,6 +2370,186 @@
         "kana": "ごかい",
         "romaji": "gokai",
         "meaning": "kesalahpahaman; salah paham"
+      },
+      {
+        "kanji": "現れる",
+        "kana": "あらわれる",
+        "romaji": "arawareru",
+        "meaning": "muncul; tampak"
+      },
+      {
+        "kanji": "現す",
+        "kana": "あらわす",
+        "romaji": "arawasu",
+        "meaning": "menunjukkan; memperlihatkan"
+      },
+      {
+        "kanji": "起こる",
+        "kana": "おこる",
+        "romaji": "okoru",
+        "meaning": "terjadi"
+      },
+      {
+        "kanji": "防ぐ",
+        "kana": "ふせぐ",
+        "romaji": "fusegu",
+        "meaning": "mencegah; melindungi"
+      },
+      {
+        "kanji": "避ける",
+        "kana": "さける",
+        "romaji": "sakeru",
+        "meaning": "menghindari"
+      },
+      {
+        "kanji": "火災",
+        "kana": "かさい",
+        "romaji": "kasai",
+        "meaning": "kebakaran"
+      },
+      {
+        "kanji": "事件",
+        "kana": "じけん",
+        "romaji": "jiken",
+        "meaning": "peristiwa; insiden"
+      },
+      {
+        "kanji": "処理",
+        "kana": "しょり",
+        "romaji": "shori",
+        "meaning": "pengolahan; penanganan"
+      },
+      {
+        "kanji": "混乱",
+        "kana": "こんらん",
+        "romaji": "konran",
+        "meaning": "kekacauan; kebingungan"
+      },
+      {
+        "kanji": "機能",
+        "kana": "きのう",
+        "romaji": "kinou",
+        "meaning": "fungsi"
+      },
+      {
+        "kanji": "役割",
+        "kana": "やくわり",
+        "romaji": "yakuwari",
+        "meaning": "peran; tugas"
+      },
+      {
+        "kanji": "正確",
+        "kana": "せいかく",
+        "romaji": "seikaku",
+        "meaning": "tepat; akurat"
+      },
+      {
+        "kanji": "経由",
+        "kana": "けいゆ",
+        "romaji": "keiyu",
+        "meaning": "melalui; lewat"
+      },
+      {
+        "kanji": "不足",
+        "kana": "ふそく",
+        "romaji": "fusoku",
+        "meaning": "kekurangan; tidak mencukupi"
+      },
+      {
+        "kanji": "現場",
+        "kana": "げんば",
+        "romaji": "genba",
+        "meaning": "lokasi kejadian; lapangan"
+      },
+      {
+        "kanji": "調子",
+        "kana": "ちょうし",
+        "romaji": "choushi",
+        "meaning": "kondisi; keadaan"
+      },
+      {
+        "kanji": "扱う",
+        "kana": "あつかう",
+        "romaji": "atsukau",
+        "meaning": "menangani; memperlakukan"
+      },
+      {
+        "kanji": "位置",
+        "kana": "いち",
+        "romaji": "ichi",
+        "meaning": "posisi; letak"
+      },
+      {
+        "kanji": "及ぼす",
+        "kana": "およぼす",
+        "romaji": "oyobosu",
+        "meaning": "memberikan; menimbulkan (pengaruh)"
+      },
+      {
+        "kanji": "害",
+        "kana": "がい",
+        "romaji": "gai",
+        "meaning": "bahaya; kerugian"
+      },
+      {
+        "kanji": "効く",
+        "kana": "きく",
+        "romaji": "kiku",
+        "meaning": "berkhasiat; efektif"
+      },
+      {
+        "kanji": "景気",
+        "kana": "けいき",
+        "romaji": "keiki",
+        "meaning": "kondisi ekonomi; keadaan bisnis"
+      },
+      {
+        "kanji": "検査",
+        "kana": "けんさ",
+        "romaji": "kensa",
+        "meaning": "pemeriksaan; inspeksi"
+      },
+      {
+        "kanji": "現状",
+        "kana": "げんじょう",
+        "romaji": "genjou",
+        "meaning": "keadaan saat ini"
+      },
+      {
+        "kanji": "資源",
+        "kana": "しげん",
+        "romaji": "shigen",
+        "meaning": "sumber daya"
+      },
+      {
+        "kanji": "事態",
+        "kana": "じたい",
+        "romaji": "jitai",
+        "meaning": "situasi; keadaan"
+      },
+      {
+        "kanji": "障害",
+        "kana": "しょうがい",
+        "romaji": "shougai",
+        "meaning": "hambatan; gangguan"
+      },
+      {
+        "kanji": "症状",
+        "kana": "しょうじょう",
+        "romaji": "shoujou",
+        "meaning": "gejala"
+      },
+      {
+        "kanji": "損害",
+        "kana": "そんがい",
+        "romaji": "songai",
+        "meaning": "kerusakan; kerugian"
+      },
+      {
+        "kanji": "出来事",
+        "kana": "できごと",
+        "romaji": "dekigoto",
+        "meaning": "kejadian; peristiwa"
       }
     ],
     "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
@@ -3372,6 +3732,186 @@
         "kana": "きじゅん",
         "romaji": "kijun",
         "meaning": "standar; kriteria"
+      },
+      {
+        "kanji": "評判",
+        "kana": "ひょうばん",
+        "romaji": "hyouban",
+        "meaning": "reputasi; penilaian orang"
+      },
+      {
+        "kanji": "批評",
+        "kana": "ひひょう",
+        "romaji": "hihyou",
+        "meaning": "ulasan; kritik"
+      },
+      {
+        "kanji": "承認",
+        "kana": "しょうにん",
+        "romaji": "shounin",
+        "meaning": "persetujuan; pengakuan"
+      },
+      {
+        "kanji": "認める",
+        "kana": "みとめる",
+        "romaji": "mitomeru",
+        "meaning": "mengakui; menerima"
+      },
+      {
+        "kanji": "不満",
+        "kana": "ふまん",
+        "romaji": "fuman",
+        "meaning": "ketidakpuasan"
+      },
+      {
+        "kanji": "満足",
+        "kana": "まんぞく",
+        "romaji": "manzoku",
+        "meaning": "kepuasan; puas"
+      },
+      {
+        "kanji": "検討",
+        "kana": "けんとう",
+        "romaji": "kentou",
+        "meaning": "pertimbangan; pembahasan"
+      },
+      {
+        "kanji": "考慮",
+        "kana": "こうりょ",
+        "romaji": "kouryo",
+        "meaning": "pertimbangan"
+      },
+      {
+        "kanji": "感情",
+        "kana": "かんじょう",
+        "romaji": "kanjou",
+        "meaning": "perasaan; emosi"
+      },
+      {
+        "kanji": "好み",
+        "kana": "このみ",
+        "romaji": "konomi",
+        "meaning": "selera; kesukaan"
+      },
+      {
+        "kanji": "関心",
+        "kana": "かんしん",
+        "romaji": "kanshin",
+        "meaning": "minat; perhatian"
+      },
+      {
+        "kanji": "不安",
+        "kana": "ふあん",
+        "romaji": "fuan",
+        "meaning": "kecemasan; rasa khawatir"
+      },
+      {
+        "kanji": "緊張",
+        "kana": "きんちょう",
+        "romaji": "kinchou",
+        "meaning": "ketegangan; gugup"
+      },
+      {
+        "kanji": "慎重",
+        "kana": "しんちょう",
+        "romaji": "shinchou",
+        "meaning": "berhati-hati; cermat"
+      },
+      {
+        "kanji": "積極的",
+        "kana": "せっきょくてき",
+        "romaji": "sekkyokuteki",
+        "meaning": "aktif; proaktif"
+      },
+      {
+        "kanji": "適切",
+        "kana": "てきせつ",
+        "romaji": "tekisetsu",
+        "meaning": "tepat; sesuai"
+      },
+      {
+        "kanji": "飽きる",
+        "kana": "あきる",
+        "romaji": "akiru",
+        "meaning": "bosan; kehilangan minat"
+      },
+      {
+        "kanji": "いらいら",
+        "kana": "いらいら",
+        "romaji": "iraira",
+        "meaning": "kesal; jengkel"
+      },
+      {
+        "kanji": "悲しむ",
+        "kana": "かなしむ",
+        "romaji": "kanashimu",
+        "meaning": "bersedih; berduka"
+      },
+      {
+        "kanji": "感じ",
+        "kana": "かんじ",
+        "romaji": "kanji",
+        "meaning": "perasaan; kesan"
+      },
+      {
+        "kanji": "感動",
+        "kana": "かんどう",
+        "romaji": "kandou",
+        "meaning": "terharu; terkesan mendalam"
+      },
+      {
+        "kanji": "気付く",
+        "kana": "きづく",
+        "romaji": "kizuku",
+        "meaning": "menyadari; memperhatikan"
+      },
+      {
+        "kanji": "見解",
+        "kana": "けんかい",
+        "romaji": "kenkai",
+        "meaning": "pandangan; pendapat"
+      },
+      {
+        "kanji": "重視",
+        "kana": "じゅうし",
+        "romaji": "juushi",
+        "meaning": "mengutamakan; memberi perhatian penting"
+      },
+      {
+        "kanji": "整理",
+        "kana": "せいり",
+        "romaji": "seiri",
+        "meaning": "penataan; merapikan"
+      },
+      {
+        "kanji": "通じる",
+        "kana": "つうじる",
+        "romaji": "tsuujiru",
+        "meaning": "terhubung; memahami; tersampaikan"
+      },
+      {
+        "kanji": "不平",
+        "kana": "ふへい",
+        "romaji": "fuhei",
+        "meaning": "keluhan; ketidakpuasan"
+      },
+      {
+        "kanji": "文句",
+        "kana": "もんく",
+        "romaji": "monku",
+        "meaning": "keluhan; keberatan"
+      },
+      {
+        "kanji": "論じる",
+        "kana": "ろんじる",
+        "romaji": "ronjiru",
+        "meaning": "membahas; memperdebatkan"
+      },
+      {
+        "kanji": "話題",
+        "kana": "わだい",
+        "romaji": "wadai",
+        "meaning": "topik; bahan pembicaraan"
       }
     ],
     "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
@@ -4524,6 +5064,186 @@
         "kana": "ぜんじつ",
         "romaji": "zenjitsu",
         "meaning": "hari sebelumnya"
+      },
+      {
+        "kanji": "日付",
+        "kana": "ひづけ",
+        "romaji": "hizuke",
+        "meaning": "tanggal"
+      },
+      {
+        "kanji": "時期",
+        "kana": "じき",
+        "romaji": "jiki",
+        "meaning": "masa; periode"
+      },
+      {
+        "kanji": "時刻",
+        "kana": "じこく",
+        "romaji": "jikoku",
+        "meaning": "waktu; saat tertentu"
+      },
+      {
+        "kanji": "半ば",
+        "kana": "なかば",
+        "romaji": "nakaba",
+        "meaning": "pertengahan"
+      },
+      {
+        "kanji": "近頃",
+        "kana": "ちかごろ",
+        "romaji": "chikagoro",
+        "meaning": "akhir-akhir ini; belakangan ini"
+      },
+      {
+        "kanji": "再び",
+        "kana": "ふたたび",
+        "romaji": "futatabi",
+        "meaning": "sekali lagi; kembali"
+      },
+      {
+        "kanji": "しばしば",
+        "kana": "しばしば",
+        "romaji": "shibashiba",
+        "meaning": "sering kali"
+      },
+      {
+        "kanji": "常に",
+        "kana": "つねに",
+        "romaji": "tsuneni",
+        "meaning": "selalu; senantiasa"
+      },
+      {
+        "kanji": "たびたび",
+        "kana": "たびたび",
+        "romaji": "tabitabi",
+        "meaning": "berulang kali; sering"
+      },
+      {
+        "kanji": "現在",
+        "kana": "げんざい",
+        "romaji": "genzai",
+        "meaning": "saat ini; sekarang"
+      },
+      {
+        "kanji": "先日",
+        "kana": "せんじつ",
+        "romaji": "senjitsu",
+        "meaning": "beberapa hari yang lalu"
+      },
+      {
+        "kanji": "永久",
+        "kana": "えいきゅう",
+        "romaji": "eikyuu",
+        "meaning": "selamanya; kekal"
+      },
+      {
+        "kanji": "現代",
+        "kana": "げんだい",
+        "romaji": "gendai",
+        "meaning": "zaman modern; masa kini"
+      },
+      {
+        "kanji": "一生",
+        "kana": "いっしょう",
+        "romaji": "isshou",
+        "meaning": "seumur hidup"
+      },
+      {
+        "kanji": "一時",
+        "kana": "いちじ",
+        "romaji": "ichiji",
+        "meaning": "sementara; untuk sesaat"
+      },
+      {
+        "kanji": "空き",
+        "kana": "あき",
+        "romaji": "aki",
+        "meaning": "waktu luang; ruang kosong"
+      },
+      {
+        "kanji": "明ける",
+        "kana": "あける",
+        "romaji": "akeru",
+        "meaning": "fajar menyingsing; menjadi terang"
+      },
+      {
+        "kanji": "いつか",
+        "kana": "いつか",
+        "romaji": "itsuka",
+        "meaning": "suatu saat; kelak"
+      },
+      {
+        "kanji": "一方",
+        "kana": "いっぽう",
+        "romaji": "ippou",
+        "meaning": "di sisi lain; sementara itu"
+      },
+      {
+        "kanji": "今に",
+        "kana": "いまに",
+        "romaji": "imani",
+        "meaning": "sebentar lagi; pada waktunya"
+      },
+      {
+        "kanji": "今にも",
+        "kana": "いまにも",
+        "romaji": "imanimo",
+        "meaning": "kapan saja; sebentar lagi"
+      },
+      {
+        "kanji": "過去",
+        "kana": "かこ",
+        "romaji": "kako",
+        "meaning": "masa lalu"
+      },
+      {
+        "kanji": "休暇",
+        "kana": "きゅうか",
+        "romaji": "kyuuka",
+        "meaning": "liburan; cuti"
+      },
+      {
+        "kanji": "近代",
+        "kana": "きんだい",
+        "romaji": "kindai",
+        "meaning": "zaman modern"
+      },
+      {
+        "kanji": "癖",
+        "kana": "くせ",
+        "romaji": "kuse",
+        "meaning": "kebiasaan; tabiat"
+      },
+      {
+        "kanji": "繰り返す",
+        "kana": "くりかえす",
+        "romaji": "kurikaesu",
+        "meaning": "mengulang"
+      },
+      {
+        "kanji": "暮れ",
+        "kana": "くれ",
+        "romaji": "kure",
+        "meaning": "akhir tahun; senja"
+      },
+      {
+        "kanji": "月曜",
+        "kana": "げつよう",
+        "romaji": "getsuyou",
+        "meaning": "hari Senin"
+      },
+      {
+        "kanji": "今後",
+        "kana": "こんご",
+        "romaji": "kongo",
+        "meaning": "mulai sekarang; selanjutnya"
+      },
+      {
+        "kanji": "そのうち",
+        "kana": "そのうち",
+        "romaji": "sonouchi",
+        "meaning": "nanti; pada waktunya"
       }
     ],
     "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
@@ -5395,6 +6115,186 @@
         "kana": "きょうつう",
         "romaji": "kyoutsuu",
         "meaning": "kesamaan; umum bagi beberapa pihak"
+      },
+      {
+        "kanji": "欠席",
+        "kana": "けっせき",
+        "romaji": "kesseki",
+        "meaning": "ketidakhadiran; tidak hadir"
+      },
+      {
+        "kanji": "申し込む",
+        "kana": "もうしこむ",
+        "romaji": "moushikomu",
+        "meaning": "mendaftar; mengajukan permohonan"
+      },
+      {
+        "kanji": "招く",
+        "kana": "まねく",
+        "romaji": "maneku",
+        "meaning": "mengundang; mendatangkan"
+      },
+      {
+        "kanji": "許可",
+        "kana": "きょか",
+        "romaji": "kyoka",
+        "meaning": "izin; perizinan"
+      },
+      {
+        "kanji": "禁止",
+        "kana": "きんし",
+        "romaji": "kinshi",
+        "meaning": "larangan; melarang"
+      },
+      {
+        "kanji": "使用",
+        "kana": "しよう",
+        "romaji": "shiyou",
+        "meaning": "penggunaan; pemakaian"
+      },
+      {
+        "kanji": "提出",
+        "kana": "ていしゅつ",
+        "romaji": "teishutsu",
+        "meaning": "penyerahan; mengumpulkan"
+      },
+      {
+        "kanji": "援助",
+        "kana": "えんじょ",
+        "romaji": "enjo",
+        "meaning": "bantuan; pertolongan"
+      },
+      {
+        "kanji": "組織",
+        "kana": "そしき",
+        "romaji": "soshiki",
+        "meaning": "organisasi; struktur"
+      },
+      {
+        "kanji": "団体",
+        "kana": "だんたい",
+        "romaji": "dantai",
+        "meaning": "kelompok; organisasi"
+      },
+      {
+        "kanji": "代表",
+        "kana": "だいひょう",
+        "romaji": "daihyou",
+        "meaning": "perwakilan; wakil"
+      },
+      {
+        "kanji": "義務",
+        "kana": "ぎむ",
+        "romaji": "gimu",
+        "meaning": "kewajiban"
+      },
+      {
+        "kanji": "権利",
+        "kana": "けんり",
+        "romaji": "kenri",
+        "meaning": "hak"
+      },
+      {
+        "kanji": "制度",
+        "kana": "せいど",
+        "romaji": "seido",
+        "meaning": "sistem; institusi"
+      },
+      {
+        "kanji": "集まり",
+        "kana": "あつまり",
+        "romaji": "atsumari",
+        "meaning": "perkumpulan; pertemuan"
+      },
+      {
+        "kanji": "委員",
+        "kana": "いいん",
+        "romaji": "iin",
+        "meaning": "anggota komite"
+      },
+      {
+        "kanji": "会員",
+        "kana": "かいいん",
+        "romaji": "kaiin",
+        "meaning": "anggota; keanggotaan"
+      },
+      {
+        "kanji": "会合",
+        "kana": "かいごう",
+        "romaji": "kaigou",
+        "meaning": "pertemuan; rapat"
+      },
+      {
+        "kanji": "係",
+        "kana": "かかり",
+        "romaji": "kakari",
+        "meaning": "petugas; orang yang bertanggung jawab"
+      },
+      {
+        "kanji": "活用",
+        "kana": "かつよう",
+        "romaji": "katsuyou",
+        "meaning": "pemanfaatan; penggunaan efektif"
+      },
+      {
+        "kanji": "歓迎",
+        "kana": "かんげい",
+        "romaji": "kangei",
+        "meaning": "sambutan; menyambut"
+      },
+      {
+        "kanji": "議員",
+        "kana": "ぎいん",
+        "romaji": "giin",
+        "meaning": "anggota parlemen; anggota dewan"
+      },
+      {
+        "kanji": "共同",
+        "kana": "きょうどう",
+        "romaji": "kyoudou",
+        "meaning": "bersama; kerja sama"
+      },
+      {
+        "kanji": "グループ",
+        "kana": "グループ",
+        "romaji": "guruupu",
+        "meaning": "kelompok"
+      },
+      {
+        "kanji": "集団",
+        "kana": "しゅうだん",
+        "romaji": "shuudan",
+        "meaning": "kelompok; kumpulan"
+      },
+      {
+        "kanji": "出版",
+        "kana": "しゅっぱん",
+        "romaji": "shuppan",
+        "meaning": "penerbitan"
+      },
+      {
+        "kanji": "請求",
+        "kana": "せいきゅう",
+        "romaji": "seikyuu",
+        "meaning": "tagihan; tuntutan; permintaan resmi"
+      },
+      {
+        "kanji": "正式",
+        "kana": "せいしき",
+        "romaji": "seishiki",
+        "meaning": "resmi; formal"
+      },
+      {
+        "kanji": "全員",
+        "kana": "ぜんいん",
+        "romaji": "zen'in",
+        "meaning": "semua anggota; seluruh orang"
+      },
+      {
+        "kanji": "大会",
+        "kana": "たいかい",
+        "romaji": "taikai",
+        "meaning": "pertemuan besar; turnamen"
       }
     ]
   }
