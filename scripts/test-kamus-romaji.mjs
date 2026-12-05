@@ -18,6 +18,11 @@ const SOURCES = [
     path: path.join(ROOT, "data", "kosakata.json"),
     checkUniqueHeadwords: false,
   },
+  {
+    label: "Kosakata N3",
+    path: path.join(ROOT, "data", "n3-bunpou.json"),
+    checkUniqueHeadwords: true,
+  },
 ];
 
 // Prefer standard lexical spellings where a kana-only transliterator cannot
