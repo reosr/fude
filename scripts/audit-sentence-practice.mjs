@@ -910,7 +910,7 @@ async function main() {
     (key) => !expectedChapters.includes(key),
   );
   assert(
-    chapters.length === 54 && missingChapters.length === 0 && unexpectedChapters.length === 0,
+    chapters.length === 55 && missingChapters.length === 0 && unexpectedChapters.length === 0,
     "CURRICULUM_CHAPTER_COVERAGE",
     "Kurikulum",
     "Audit mengharapkan 25 bab N5, 25 bab N4, dan 4 bab N3.",
