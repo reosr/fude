@@ -99,6 +99,118 @@
           "成長"
         ],
         "explanation": "改善（かいぜん）berarti perbaikan atau pembenahan terhadap keadaan atau cara yang sudah ada."
+      },
+      {
+        "id": "b51-g8",
+        "type": "grammar",
+        "question": "ようになる menyatakan perubahan kemampuan atau keadaan yang terjadi seiring waktu.",
+        "sentence": "日本に来てから、自分で料理をする（ ___ ）なった。",
+        "answer": "ように",
+        "options": [
+          "ように",
+          "ことに",
+          "ために",
+          "ところに"
+        ],
+        "explanation": "Kata kerja bentuk kamus + ようになる menunjukkan perubahan kebiasaan atau kemampuan. 料理をするようになった berarti 'menjadi terbiasa memasak sendiri'."
+      },
+      {
+        "id": "b51-g9",
+        "type": "grammar",
+        "question": "ようにしている menyatakan usaha sadar yang dilakukan secara berulang.",
+        "sentence": "忘れ物をしないように、前の晩にかばんを準備するように（ ___ ）。",
+        "answer": "している",
+        "options": [
+          "している",
+          "なっている",
+          "決まっている",
+          "してしまう"
+        ],
+        "explanation": "～ようにしている menunjukkan kebiasaan yang sengaja dijaga agar tujuan tertentu tercapai."
+      },
+      {
+        "id": "b51-g10",
+        "type": "grammar",
+        "question": "Pilih pola untuk menyatakan keputusan pribadi yang dibuat oleh pembicara.",
+        "sentence": "健康のために、甘い飲み物を飲まない（ ___ ）した。",
+        "answer": "ことに",
+        "options": [
+          "ことに",
+          "ように",
+          "わけに",
+          "ところに"
+        ],
+        "explanation": "Kata kerja bentuk biasa + ことにする menyatakan keputusan yang dibuat sendiri. 飲まないことにした berarti memutuskan untuk tidak minum."
+      },
+      {
+        "id": "b51-g11",
+        "type": "grammar",
+        "question": "Pilih pola untuk menyatakan keputusan atau pengaturan yang sudah ditetapkan.",
+        "sentence": "来週の会議はオンラインで行う（ ___ ）なりました。",
+        "answer": "ことに",
+        "options": [
+          "ことに",
+          "ように",
+          "はずに",
+          "ばかりに"
+        ],
+        "explanation": "～ことになりました menyatakan bahwa suatu keputusan atau pengaturan telah ditetapkan, bukan semata-mata keputusan pribadi pembicara."
+      },
+      {
+        "id": "b51-g12",
+        "type": "grammar",
+        "question": "はずだ dipakai untuk menyimpulkan sesuatu berdasarkan informasi atau alasan yang masuk akal.",
+        "sentence": "彼はもう家を出たのだから、そろそろ駅に着く（ ___ ）です。",
+        "answer": "はず",
+        "options": [
+          "はず",
+          "つもり",
+          "わけ",
+          "まま"
+        ],
+        "explanation": "～はずだ menyatakan perkiraan kuat berdasarkan informasi yang diketahui: seharusnya dia segera tiba di stasiun."
+      },
+      {
+        "id": "b51-g13",
+        "type": "grammar",
+        "question": "Pilih ところ yang menunjukkan kegiatan akan segera dimulai.",
+        "sentence": "これから昼ご飯を食べる（ ___ ）です。",
+        "answer": "ところ",
+        "options": [
+          "ところ",
+          "ばかり",
+          "まま",
+          "わけ"
+        ],
+        "explanation": "Kata kerja bentuk kamus + ところだ menyatakan tindakan yang tepat akan dilakukan. 食べるところです berarti 'baru akan makan'."
+      },
+      {
+        "id": "b51-g14",
+        "type": "grammar",
+        "question": "わけではない menyangkal kesimpulan secara keseluruhan, bukan menolak semua hal.",
+        "sentence": "日本語が嫌いな（ ___ ）ではないが、漢字は難しいと思う。",
+        "answer": "わけ",
+        "options": [
+          "わけ",
+          "はず",
+          "ところ",
+          "つもり"
+        ],
+        "explanation": "～わけではない berarti 'bukan berarti ...'. Pembicara tidak membenci bahasa Jepang, tetapi merasa kanji sulit."
+      },
+      {
+        "id": "b51-g15",
+        "type": "grammar",
+        "question": "Pilih pola untuk menyatakan tujuan suatu tindakan.",
+        "sentence": "日本の大学に入る（ ___ ）、毎日日本語を勉強している。",
+        "answer": "ために",
+        "options": [
+          "ために",
+          "ばかりに",
+          "ところに",
+          "わけに"
+        ],
+        "explanation": "Kata kerja bentuk kamus + ために menyatakan tujuan: belajar bahasa Jepang setiap hari agar dapat masuk universitas di Jepang."
       }
     ]
   },
@@ -202,6 +314,118 @@
           "効果"
         ],
         "explanation": "解決（かいけつ）berarti menyelesaikan atau memecahkan masalah."
+      },
+      {
+        "id": "b52-g8",
+        "type": "grammar",
+        "question": "うちに menunjukkan bahwa tindakan dilakukan selagi keadaan tertentu masih berlangsung.",
+        "sentence": "若い（ ___ ）に、いろいろな経験をしたほうがいい。",
+        "answer": "うち",
+        "options": [
+          "うち",
+          "たび",
+          "ついで",
+          "せい"
+        ],
+        "explanation": "～うちに berarti 'selagi masih ...'. Kalimat ini menyarankan mengumpulkan pengalaman selagi masih muda."
+      },
+      {
+        "id": "b52-g9",
+        "type": "grammar",
+        "question": "たびに menyatakan bahwa suatu hal terjadi setiap kali peristiwa lain terjadi.",
+        "sentence": "この写真を見る（ ___ ）、家族旅行を思い出す。",
+        "answer": "たびに",
+        "options": [
+          "たびに",
+          "ついでに",
+          "うちに",
+          "おかげで"
+        ],
+        "explanation": "Kata kerja bentuk kamus + たびに berarti 'setiap kali'. Setiap kali melihat foto ini, pembicara teringat perjalanan keluarga."
+      },
+      {
+        "id": "b52-g10",
+        "type": "grammar",
+        "question": "Pilih pola sebab yang menyatakan akibat buruk atau hal yang disesalkan.",
+        "sentence": "疲れの（ ___ ）で、約束を忘れてしまった。",
+        "answer": "せい",
+        "options": [
+          "せい",
+          "おかげ",
+          "ついで",
+          "とおり"
+        ],
+        "explanation": "～せいで digunakan untuk menyebut penyebab hasil yang buruk atau tidak diinginkan. ～おかげで umumnya dipakai untuk hasil positif."
+      },
+      {
+        "id": "b52-g11",
+        "type": "grammar",
+        "question": "につれて menunjukkan perubahan yang berjalan seiring dengan perubahan lain.",
+        "sentence": "年齢を重ねる（ ___ ）、考え方も変わってきた。",
+        "answer": "につれて",
+        "options": [
+          "につれて",
+          "ついでに",
+          "たびに",
+          "ばかりに"
+        ],
+        "explanation": "Kata kerja bentuk kamus + につれて menyatakan dua perubahan yang berlangsung secara bertahap dan saling berkaitan."
+      },
+      {
+        "id": "b52-g12",
+        "type": "grammar",
+        "question": "に伴って menyatakan perubahan atau kejadian lain yang menyertai suatu perubahan.",
+        "sentence": "人口の増加に（ ___ ）、住宅の需要も高まっている。",
+        "answer": "伴って",
+        "options": [
+          "伴って",
+          "比べて",
+          "限って",
+          "関して"
+        ],
+        "explanation": "～に伴って berarti 'seiring dengan' atau 'disertai oleh'. Peningkatan jumlah penduduk diikuti kenaikan kebutuhan perumahan."
+      },
+      {
+        "id": "b52-g13",
+        "type": "grammar",
+        "question": "そうだ bentuk penampilan digunakan untuk menyampaikan kesan berdasarkan apa yang terlihat.",
+        "sentence": "このケーキはとてもおいし（ ___ ）ですね。",
+        "answer": "そう",
+        "options": [
+          "そう",
+          "らしい",
+          "よう",
+          "みたい"
+        ],
+        "explanation": "Kata sifat-い tanpa い + そうだ menyatakan kesan dari penampilan. おいしそう berarti 'kelihatannya enak'."
+      },
+      {
+        "id": "b52-g14",
+        "type": "grammar",
+        "question": "がち menyatakan kecenderungan yang sering terjadi dan umumnya bernuansa kurang baik.",
+        "sentence": "忙しいと、食事を抜き（ ___ ）になる。",
+        "answer": "がち",
+        "options": [
+          "がち",
+          "っぽい",
+          "だらけ",
+          "向け"
+        ],
+        "explanation": "Batang kata kerja bentuk-ます + がち menunjukkan kecenderungan. 食事を抜きがち berarti cenderung sering melewatkan waktu makan."
+      },
+      {
+        "id": "b52-g15",
+        "type": "grammar",
+        "question": "Pilih ungkapan yang memperkenalkan sumber informasi atau laporan.",
+        "sentence": "天気予報（ ___ ）、明日は大雨になるそうです。",
+        "answer": "によると",
+        "options": [
+          "によると",
+          "につれて",
+          "に応じて",
+          "に沿って"
+        ],
+        "explanation": "Kata benda + によると／によれば berarti 'menurut ...' dan digunakan untuk menyebut sumber informasi."
       }
     ]
   },
@@ -305,6 +529,118 @@
           "意識"
         ],
         "explanation": "評価（ひょうか）berarti penilaian atau evaluasi terhadap kualitas atau nilai sesuatu."
+      },
+      {
+        "id": "b53-g8",
+        "type": "grammar",
+        "question": "ことだ dapat digunakan untuk memberi saran atau nasihat yang kuat.",
+        "sentence": "日本語を上達させたいなら、毎日声に出して読む（ ___ ）だ。",
+        "answer": "こと",
+        "options": [
+          "こと",
+          "もの",
+          "わけ",
+          "はず"
+        ],
+        "explanation": "Kata kerja bentuk kamus + ことだ memberikan nasihat: kalau ingin meningkatkan bahasa Jepang, sebaiknya membaca dengan suara keras setiap hari."
+      },
+      {
+        "id": "b53-g9",
+        "type": "grammar",
+        "question": "べきだ menyatakan hal yang dianggap seharusnya dilakukan.",
+        "sentence": "一度引き受けた仕事は、最後まで責任を持つ（ ___ ）だ。",
+        "answer": "べき",
+        "options": [
+          "べき",
+          "がち",
+          "っぽい",
+          "かけ"
+        ],
+        "explanation": "Kata kerja bentuk kamus + べきだ menyatakan kewajiban atau tindakan yang seharusnya dilakukan menurut penilaian pembicara."
+      },
+      {
+        "id": "b53-g10",
+        "type": "grammar",
+        "question": "として menunjukkan peran, kedudukan, atau status seseorang.",
+        "sentence": "私は留学生（ ___ ）日本で経済を勉強しています。",
+        "answer": "として",
+        "options": [
+          "として",
+          "にとって",
+          "に対して",
+          "によって"
+        ],
+        "explanation": "Kata benda + として berarti 'sebagai'. 留学生として menjelaskan status atau peran pembicara."
+      },
+      {
+        "id": "b53-g11",
+        "type": "grammar",
+        "question": "に対して dapat menunjukkan sasaran suatu tindakan atau sikap terhadap seseorang.",
+        "sentence": "先生は学生（ ___ ）、いつも公平に接している。",
+        "answer": "に対して",
+        "options": [
+          "に対して",
+          "にとって",
+          "について",
+          "によって"
+        ],
+        "explanation": "Kata benda + に対して menunjukkan pihak yang menjadi sasaran sikap atau tindakan. Di sini guru bersikap adil terhadap para siswa."
+      },
+      {
+        "id": "b53-g12",
+        "type": "grammar",
+        "question": "によって dapat menunjukkan bahwa hasil atau keadaan berbeda tergantung pada orang atau hal yang dimaksud.",
+        "sentence": "考え方は人（ ___ ）違うので、一つの答えだけが正しいとは限らない。",
+        "answer": "によって",
+        "options": [
+          "によって",
+          "にとって",
+          "に対して",
+          "に限って"
+        ],
+        "explanation": "～によって berarti 'tergantung pada' dalam konteks ini. Cara berpikir berbeda-beda bergantung pada orangnya."
+      },
+      {
+        "id": "b53-g13",
+        "type": "grammar",
+        "question": "っぽい menyatakan kesan memiliki sifat tertentu atau kecenderungan.",
+        "sentence": "彼は忘れ（ ___ ）ので、いつも予定をメモしている。",
+        "answer": "っぽい",
+        "options": [
+          "っぽい",
+          "がたい",
+          "がち",
+          "だらけ"
+        ],
+        "explanation": "Batang kata kerja bentuk-ます + っぽい dapat menunjukkan kecenderungan. 忘れっぽい berarti mudah lupa."
+      },
+      {
+        "id": "b53-g14",
+        "type": "grammar",
+        "question": "がたい menyatakan bahwa suatu tindakan atau perasaan sangat sulit dilakukan atau diterima.",
+        "sentence": "その説明は複雑すぎて、すぐには理解し（ ___ ）。",
+        "answer": "がたい",
+        "options": [
+          "がたい",
+          "がち",
+          "っぽい",
+          "やすい"
+        ],
+        "explanation": "Batang kata kerja bentuk-ます + がたい berarti sulit untuk melakukan sesuatu. 理解しがたい berarti sulit dipahami."
+      },
+      {
+        "id": "b53-g15",
+        "type": "grammar",
+        "question": "に関して digunakan untuk menyebut topik yang menjadi pokok pembicaraan, biasanya bernuansa formal.",
+        "sentence": "新しい制度に（ ___ ）、担当者から説明がありました。",
+        "answer": "関して",
+        "options": [
+          "関して",
+          "とって",
+          "よって",
+          "限らず"
+        ],
+        "explanation": "Kata benda + に関して berarti 'mengenai' atau 'berkenaan dengan', dan sering dipakai dalam konteks formal."
       }
     ]
   },
@@ -408,6 +744,118 @@
           "最中"
         ],
         "explanation": "現在（げんざい）berarti sekarang atau keadaan pada masa ini."
+      },
+      {
+        "id": "b54-g8",
+        "type": "grammar",
+        "question": "ところだった menyatakan bahwa sesuatu hampir terjadi, tetapi akhirnya tidak terjadi.",
+        "sentence": "急いで家を出たので、財布を忘れる（ ___ ）だった。",
+        "answer": "ところ",
+        "options": [
+          "ところ",
+          "最中",
+          "末",
+          "以来"
+        ],
+        "explanation": "Kata kerja bentuk kamus + ところだった berarti 'hampir saja ...'. Kejadian yang disebut nyaris terjadi."
+      },
+      {
+        "id": "b54-g9",
+        "type": "grammar",
+        "question": "ところに／ところへ menunjukkan bahwa suatu kejadian muncul tepat pada saat kegiatan atau keadaan tertentu.",
+        "sentence": "出かけようとしていた（ ___ ）に、友達が訪ねてきた。",
+        "answer": "ところ",
+        "options": [
+          "ところ",
+          "たび",
+          "ついで",
+          "結果"
+        ],
+        "explanation": "～ところに／ところへ berarti 'tepat ketika ...'. Kedatangan teman terjadi pada saat pembicara hendak pergi."
+      },
+      {
+        "id": "b54-g10",
+        "type": "grammar",
+        "question": "間に dipakai ketika suatu kejadian terjadi dalam rentang waktu kegiatan atau keadaan lain.",
+        "sentence": "母が買い物に行っている（ ___ ）に、私は部屋を掃除した。",
+        "answer": "間",
+        "options": [
+          "間",
+          "最中",
+          "末",
+          "以来"
+        ],
+        "explanation": "～間に menandai bahwa suatu tindakan berlangsung dalam periode ketika kegiatan lain sedang berlangsung."
+      },
+      {
+        "id": "b54-g11",
+        "type": "grammar",
+        "question": "次第 menyatakan bahwa tindakan berikutnya akan dilakukan segera setelah suatu hal selesai.",
+        "sentence": "資料が届き（ ___ ）、内容を確認して連絡します。",
+        "answer": "次第",
+        "options": [
+          "次第",
+          "最中",
+          "末に",
+          "以来"
+        ],
+        "explanation": "Batang kata kerja bentuk-ます + 次第 berarti 'segera setelah'. 届き次第 berarti segera setelah dokumen tiba."
+      },
+      {
+        "id": "b54-g12",
+        "type": "grammar",
+        "question": "末に menunjukkan hasil yang dicapai setelah melalui proses atau usaha yang panjang.",
+        "sentence": "何度も話し合った（ ___ ）、ようやく結論が出た。",
+        "answer": "末に",
+        "options": [
+          "末に",
+          "最中に",
+          "とたんに",
+          "間に"
+        ],
+        "explanation": "Kata kerja bentuk-た + 末に menunjukkan hasil akhir setelah melalui proses panjang atau berbagai pertimbangan."
+      },
+      {
+        "id": "b54-g13",
+        "type": "grammar",
+        "question": "ない限り menyatakan bahwa sesuatu tidak akan terjadi atau berlaku kecuali syarat tertentu terpenuhi.",
+        "sentence": "本人が同意しない（ ___ ）、この情報は公開できません。",
+        "answer": "限り",
+        "options": [
+          "限り",
+          "最中",
+          "末",
+          "以来"
+        ],
+        "explanation": "～ない限り berarti 'selama tidak ...' atau 'kecuali jika ...'. Publikasi tidak dapat dilakukan tanpa persetujuan orang tersebut."
+      },
+      {
+        "id": "b54-g14",
+        "type": "grammar",
+        "question": "にしては menyatakan bahwa hasil atau keadaan tidak sesuai dengan perkiraan berdasarkan suatu standar.",
+        "sentence": "初めて作った（ ___ ）、この料理はとてもおいしい。",
+        "answer": "にしては",
+        "options": [
+          "にしては",
+          "に比べて",
+          "にわたって",
+          "において"
+        ],
+        "explanation": "～にしては berarti 'untuk ukuran ...'. Hasil masakan dinilai lebih baik daripada yang diperkirakan untuk percobaan pertama."
+      },
+      {
+        "id": "b54-g15",
+        "type": "grammar",
+        "question": "にもかかわらず menunjukkan bahwa hasil tetap terjadi meskipun ada keadaan yang seharusnya menghalanginya.",
+        "sentence": "大雨だった（ ___ ）、イベントは予定どおり行われた。",
+        "answer": "にもかかわらず",
+        "options": [
+          "にもかかわらず",
+          "とは限らず",
+          "からには",
+          "に比べて"
+        ],
+        "explanation": "～にもかかわらず berarti 'meskipun'. Acara tetap berlangsung sesuai jadwal kendati hujan deras."
       }
     ]
   },
@@ -511,6 +959,118 @@
           "参加"
         ],
         "explanation": "例外（れいがい）berarti pengecualian, yaitu hal yang tidak mengikuti aturan umum."
+      },
+      {
+        "id": "b55-g8",
+        "type": "grammar",
+        "question": "ばかりでなく menambahkan informasi lain dengan arti 'bukan hanya ..., tetapi juga ...'.",
+        "sentence": "この店は料理がおいしい（ ___ ）、値段も安い。",
+        "answer": "ばかりでなく",
+        "options": [
+          "ばかりでなく",
+          "どころではなく",
+          "に限って",
+          "に先立って"
+        ],
+        "explanation": "～ばかりでなく menghubungkan dua sifat atau fakta: makanannya enak dan harganya juga murah."
+      },
+      {
+        "id": "b55-g9",
+        "type": "grammar",
+        "question": "上に menambahkan alasan atau sifat lain yang searah dengan informasi sebelumnya.",
+        "sentence": "このホテルは駅に近い（ ___ ）、部屋も広い。",
+        "answer": "上に",
+        "options": [
+          "上に",
+          "どころか",
+          "に際して",
+          "に限る"
+        ],
+        "explanation": "～上に berarti 'selain itu' dan menambahkan informasi lain yang memperkuat gambaran yang sama."
+      },
+      {
+        "id": "b55-g10",
+        "type": "grammar",
+        "question": "を中心に menunjukkan bahwa suatu kegiatan atau perhatian berpusat pada hal tertentu.",
+        "sentence": "この地域では、駅前（ ___ ）新しい店が増えている。",
+        "answer": "を中心に",
+        "options": [
+          "を中心に",
+          "を問わず",
+          "にかかわらず",
+          "に先立って"
+        ],
+        "explanation": "Kata benda + を中心に berarti 'berpusat pada' atau 'terutama di sekitar'. Dalam kalimat ini, toko baru bertambah di sekitar depan stasiun."
+      },
+      {
+        "id": "b55-g11",
+        "type": "grammar",
+        "question": "をきっかけに menunjukkan bahwa suatu peristiwa menjadi pemicu dimulainya perubahan atau tindakan baru.",
+        "sentence": "友人の紹介（ ___ ）、新しい仕事を始めることになった。",
+        "answer": "をきっかけに",
+        "options": [
+          "をきっかけに",
+          "を中心に",
+          "に限って",
+          "に際して"
+        ],
+        "explanation": "～をきっかけに berarti 'dengan ... sebagai pemicu'. Perkenalan dari teman menjadi awal dimulainya pekerjaan baru."
+      },
+      {
+        "id": "b55-g12",
+        "type": "grammar",
+        "question": "に限る dapat digunakan untuk menyatakan bahwa suatu pilihan dianggap paling baik.",
+        "sentence": "疲れたときは、早く寝る（ ___ ）。",
+        "answer": "に限る",
+        "options": [
+          "に限る",
+          "に限って",
+          "を問わず",
+          "ばかりか"
+        ],
+        "explanation": "Kata kerja bentuk kamus + に限る berarti 'yang terbaik adalah ...'. Jangan tertukar dengan に限って yang memiliki beberapa fungsi lain."
+      },
+      {
+        "id": "b55-g13",
+        "type": "grammar",
+        "question": "を問わず menyatakan bahwa suatu ketentuan berlaku tanpa membedakan kategori tertentu.",
+        "sentence": "この講座は経験の有無（ ___ ）、誰でも参加できます。",
+        "answer": "を問わず",
+        "options": [
+          "を問わず",
+          "に比べて",
+          "に際して",
+          "からこそ"
+        ],
+        "explanation": "～を問わず berarti 'tanpa memandang'. Kegiatan ini terbuka baik bagi yang berpengalaman maupun yang belum."
+      },
+      {
+        "id": "b55-g14",
+        "type": "grammar",
+        "question": "に際して digunakan dalam situasi formal untuk menyebut kesempatan atau momen penting.",
+        "sentence": "入学（ ___ ）、必要な書類を提出してください。",
+        "answer": "に際して",
+        "options": [
+          "に際して",
+          "にかかわらず",
+          "どころか",
+          "というより"
+        ],
+        "explanation": "Kata benda + に際して berarti 'pada saat' atau 'dalam rangka', sering dipakai untuk momen resmi atau penting."
+      },
+      {
+        "id": "b55-g15",
+        "type": "grammar",
+        "question": "に先立って menunjukkan bahwa suatu persiapan atau tindakan dilakukan sebelum kegiatan utama.",
+        "sentence": "開会（ ___ ）、主催者が注意事項を説明した。",
+        "answer": "に先立って",
+        "options": [
+          "に先立って",
+          "にあたって",
+          "を中心に",
+          "ばかりでなく"
+        ],
+        "explanation": "Kata benda + に先立って berarti 'sebelum ...'. Penyelenggara memberikan penjelasan sebelum acara resmi dimulai."
       }
     ]
   },
