@@ -77,6 +77,30 @@ const tests = [
     expected: "sensei koso hitsuyou desu",
   },
   {
+    name: "に際して memisahkan partikel に dari ungkapan 際して",
+    source: {
+      surface: "卒業に際して",
+      rubySpans: [
+        { start: 0, end: 2, reading: "そつぎょう" },
+        { start: 3, end: 4, reading: "さい" },
+      ],
+    },
+    expected: "sotsugyou ni saishite",
+  },
+  {
+    name: "にあたって memisahkan partikel に dari ungkapan あたって",
+    source: {
+      surface: "始めるにあたって",
+      rubySpans: [{ start: 0, end: 1, reading: "はじ" }],
+    },
+    expected: "hajimeru ni atatte",
+  },
+  {
+    name: "にかかわらず tidak memecah かかわらず menjadi tiga bagian",
+    source: { surface: "にかかわらず", rubySpans: [] },
+    expected: "ni kakawarazu",
+  },
+  {
     name: "を sebagai partikel dibaca o",
     source: {
       surface: "私は本を読みます",
