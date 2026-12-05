@@ -859,6 +859,132 @@
             "id": "Menurut informasi yang diberikan, pendaftaran dibuka sampai pukul lima sore."
           }
         ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ば + いい — sebaiknya ...; bagaimana kalau ...",
+        "formula": "[Kata Kerja bentuk-ば] + いい／いいですか。<br>Untuk bertanya tentang cara: どうすればいいですか。<br>Bentuk negatif: [Kata Kerja bentuk-ない tanpa い] + ければいい。",
+        "meaning": "sebaiknya ...; cukup ...; bagaimana kalau ...",
+        "explanation": "Pola ini digunakan untuk memberi saran atau menanyakan tindakan yang paling tepat. Dalam bentuk pernyataan, ～ばいい menyarankan solusi yang sederhana atau cukup dilakukan. Dalam pertanyaan どうすればいいですか, pembicara meminta petunjuk tentang apa yang sebaiknya dilakukan.",
+        "nuance": "Saran yang langsung dan praktis; tidak selalu sekuat kewajiban.",
+        "memo": "どうすればいいですか berarti 'apa yang sebaiknya saya lakukan?'.",
+        "register": "Netral; どうすればいいですか umum dalam percakapan sopan.",
+        "compare": [
+          {
+            "with": "～ほうがいい",
+            "diff": "ほうがいい memberi saran berdasarkan perbandingan atau penilaian pembicara. ばいい menunjukkan cara atau tindakan yang cukup dilakukan untuk menyelesaikan masalah."
+          },
+          {
+            "with": "～べきだ",
+            "diff": "べきだ menyatakan kewajiban atau penilaian moral yang lebih tegas; ばいい biasanya berupa saran praktis."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk-ば: 聞く → 聞けば, する → すれば, 来る → 来れば.",
+          "Dalam pertanyaan, jangan lupa pola umum どうすればいいですか."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>分<rt>わ</rt></ruby>からないことがあれば、<ruby>先生<rt>せんせい</rt></ruby>に<ruby>聞<rt>き</rt></ruby>けばいい。",
+            "id": "Kalau ada yang tidak dipahami, sebaiknya tanyakan kepada guru."
+          },
+          {
+            "kanji": "<ruby>道<rt>みち</rt></ruby>に<ruby>迷<rt>まよ</rt></ruby>ったら、<ruby>近<rt>ちか</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>に<ruby>尋<rt>たず</rt></ruby>ねればいいですよ。",
+            "id": "Kalau tersesat, kamu bisa bertanya kepada orang di dekatmu."
+          },
+          {
+            "kanji": "<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からなければ、<ruby>説明書<rt>せつめいしょ</rt></ruby>を<ruby>読<rt>よ</rt></ruby>めばいい。",
+            "id": "Kalau tidak tahu cara menggunakannya, sebaiknya baca buku petunjuk."
+          },
+          {
+            "kanji": "<ruby>疲<rt>つか</rt></ruby>れているなら、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ればいい。",
+            "id": "Kalau sedang lelah, sebaiknya tidur lebih awal hari ini."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ば + よかった — seharusnya ...; menyesal karena tidak ...",
+        "formula": "[Kata Kerja bentuk-ば] + よかった。<br>Penyesalan karena tidak melakukan: [Kata Kerja bentuk-ない tanpa い] + ければよかった。<br>Contoh: 行く → 行けばよかった／行かなければよかった。",
+        "meaning": "seharusnya ...; andai saja ...; menyesal karena tidak ...",
+        "explanation": "Pola ini menyatakan penyesalan setelah suatu kesempatan berlalu. Pembicara merasa bahwa tindakan lain akan menghasilkan keadaan yang lebih baik. Bentuk positif menyatakan penyesalan karena tidak melakukan sesuatu, sedangkan bentuk negatif menyatakan penyesalan karena justru melakukan sesuatu.",
+        "nuance": "Menilai kembali keputusan masa lalu dengan perasaan menyesal.",
+        "memo": "Bandingkan apa yang benar-benar dilakukan dengan tindakan yang menurut pembicara seharusnya dilakukan.",
+        "register": "Netral; sering dipakai dalam percakapan.",
+        "compare": [
+          {
+            "with": "～たらよかった",
+            "diff": "Keduanya sering dapat saling menggantikan untuk menyatakan penyesalan. ～ばよかった menonjolkan kondisi yang seharusnya dipilih."
+          },
+          {
+            "with": "～ば～のに",
+            "diff": "ばよかった berfokus pada penyesalan pembicara sendiri; ば～のに sering menekankan hasil yang diharapkan tetapi tidak terjadi."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk kamus langsung: ✕ 行くよかった → ◯ 行けばよかった.",
+          "行かなければよかった berarti menyesal karena melakukan sesuatu; maknanya berbeda dari 行けばよかった."
+        ],
+        "examples": [
+          {
+            "kanji": "もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ればよかった。",
+            "id": "Seharusnya saya berangkat dari rumah lebih awal."
+          },
+          {
+            "kanji": "<ruby>分<rt>わ</rt></ruby>からないところを<ruby>先生<rt>せんせい</rt></ruby>に<ruby>聞<rt>き</rt></ruby>けばよかった。",
+            "id": "Seharusnya saya menanyakan bagian yang tidak saya pahami kepada guru."
+          },
+          {
+            "kanji": "<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>天気<rt>てんき</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べておけばよかった。",
+            "id": "Seharusnya saya memeriksa cuaca sebelum perjalanan."
+          },
+          {
+            "kanji": "あんなことを<ruby>言<rt>い</rt></ruby>わなければよかった。",
+            "id": "Seharusnya saya tidak mengatakan hal seperti itu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kalimat bentuk-ば + のに — padahal kalau ..., hasilnya ...",
+        "formula": "[Kata Kerja bentuk-ば] + のに。<br>[Kata Sifat-い bentuk-ければ] + のに。<br>[Kata Sifat-な／Kata Benda] + なら／であれば + のに。",
+        "meaning": "padahal kalau ...; andai saja ...; seharusnya ...",
+        "explanation": "Pola ini menyatakan bahwa hasil yang diharapkan tidak terjadi, padahal syarat tertentu seandainya terpenuhi akan menghasilkan keadaan yang berbeda. Kalimat sering berisi rasa kecewa, penyesalan, atau keluhan. Bagian akibat dapat disebutkan setelah のに atau dihilangkan karena sudah dipahami dari konteks.",
+        "nuance": "Menunjukkan jarak antara kenyataan dan hasil yang diharapkan.",
+        "memo": "ば～のに sering dipakai saat pembicara merasa keadaan bisa lebih baik jika syarat tertentu terpenuhi.",
+        "register": "Netral hingga bernuansa emosional; banyak digunakan dalam percakapan.",
+        "compare": [
+          {
+            "with": "～ばよかった",
+            "diff": "ばよかった menyatakan penyesalan pembicara atas pilihan masa lalu. ば～のに menonjolkan hasil yang seharusnya terjadi jika syaratnya terpenuhi."
+          },
+          {
+            "with": "～のに",
+            "diff": "のに juga dapat menyatakan pertentangan 'padahal'. Dalam pola ini, klausa bersyarat dengan ば menyatakan kondisi yang tidak terpenuhi."
+          }
+        ],
+        "mistakes": [
+          "Perhatikan konteks waktu: hasil dapat berupa keadaan sekarang atau hasil masa lalu.",
+          "Jangan tertukar dengan ばいい yang memberi saran; ば～のに mengungkapkan hasil yang tidak terwujud."
+        ],
+        "examples": [
+          {
+            "kanji": "もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>れば、<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>ったのに。",
+            "id": "Andai saja saya berangkat dari rumah lebih awal, saya pasti sempat naik kereta."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>が<ruby>来<rt>く</rt></ruby>れば、みんな<ruby>安心<rt>あんしん</rt></ruby>するのに。",
+            "id": "Andai saja dia datang, semua orang pasti merasa lega."
+          },
+          {
+            "kanji": "<ruby>時間<rt>じかん</rt></ruby>があれば、この<ruby>本<rt>ほん</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>まで<ruby>読<rt>よ</rt></ruby>めるのに。",
+            "id": "Andai saja ada waktu, saya bisa membaca buku ini sampai selesai."
+          },
+          {
+            "kanji": "<ruby>先<rt>さき</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>してくれれば、<ruby>駅<rt>えき</rt></ruby>まで<ruby>迎<rt>むか</rt></ruby>えに<ruby>行<rt>い</rt></ruby>ったのに。",
+            "id": "Andai saja kamu menghubungi saya lebih dulu, saya pasti sudah datang menjemputmu di stasiun."
+          }
+        ]
       }
     ],
     "vocab": [
@@ -2392,6 +2518,48 @@
             "id": "Setelah berdiskusi berkali-kali, diputuskanlah usulan yang dapat diterima semua orang."
           }
         ]
+      },
+      {
+        "level": "N3",
+        "pattern": "どんなに + Kalimat bentuk-て + も — seberapa pun ...; bagaimanapun ...",
+        "formula": "どんなに + Kata Sifat-い／Kata Kerja bentuk-て + も。<br>Kata Sifat-な: どんなに + Kata Sifat-な + でも。<br>Contoh: どんなに忙しくても、諦めない。",
+        "meaning": "seberapa pun ...; betapapun ...; bagaimanapun ...",
+        "explanation": "Pola ini menegaskan bahwa hasil atau sikap pada klausa utama tidak berubah, meskipun tingkat atau keadaan pada bagian awal berubah sangat jauh. Dapat dipakai dengan kata sifat dan kata kerja. Sering digunakan untuk menekankan keteguhan, kesulitan, atau batas kemampuan.",
+        "nuance": "Menekankan bahwa tingkat yang sangat tinggi sekalipun tidak mengubah hasil.",
+        "memo": "どんなに berarti 'sampai tingkat seperti apa pun'.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～いくら～ても",
+            "diff": "Keduanya dapat berarti 'bagaimanapun'. いくら sering menonjolkan jumlah atau usaha; どんなに menekankan tingkat atau derajat suatu keadaan."
+          },
+          {
+            "with": "～たとえ～ても",
+            "diff": "たとえ secara eksplisit membingkai suatu kondisi sebagai pengandaian; どんなに menekankan seberapa tinggi atau kuat tingkatnya."
+          }
+        ],
+        "mistakes": [
+          "Kata Sifat-い memakai bentuk-くても: 高い → 高くても.",
+          "Kata Sifat-な memakai でも: 静か → 静かでも."
+        ],
+        "examples": [
+          {
+            "kanji": "どんなに<ruby>忙<rt>いそが</rt></ruby>しくても、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>は<ruby>食<rt>た</rt></ruby>べるようにしている。",
+            "id": "Sesibuk apa pun, saya berusaha tetap sarapan."
+          },
+          {
+            "kanji": "どんなに<ruby>説明<rt>せつめい</rt></ruby>しても、<ruby>彼<rt>かれ</rt></ruby>は<ruby>納得<rt>なっとく</rt></ruby>しなかった。",
+            "id": "Seberapa banyak pun dijelaskan, dia tetap tidak bisa menerima penjelasan itu."
+          },
+          {
+            "kanji": "どんなに<ruby>遠<rt>とお</rt></ruby>くても、<ruby>会<rt>あ</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きたい。",
+            "id": "Sejauh apa pun tempatnya, saya ingin pergi menemuinya."
+          },
+          {
+            "kanji": "どんなに<ruby>練習<rt>れんしゅう</rt></ruby>しても、<ruby>最初<rt>さいしょ</rt></ruby>はうまくできないことがある。",
+            "id": "Seberapa keras pun berlatih, terkadang pada awalnya kita tetap belum bisa melakukannya dengan baik."
+          }
+        ]
       }
     ],
     "vocab": [
@@ -3894,6 +4062,132 @@
             "id": "Sulit untuk menerima kenyataan bahwa usaha bertahun-tahun menjadi sia-sia."
           }
         ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + ほど + Kalimat negatif — tidak ... sampai tingkat ...",
+        "formula": "[Kata Benda／Kata Kerja／Kata Sifat bentuk biasa] + ほど + Kalimat negatif。<br>Pola perbandingan: A は B ほど ～ない。",
+        "meaning": "tidak ... sebesar/sebaik/sepenting ...; tidak se ...",
+        "explanation": "Pola ini membandingkan dua hal dengan menyatakan bahwa hal pertama tidak mencapai tingkat hal kedua. Kata ほど menunjukkan tingkat atau ukuran. Bentuk yang sering dipakai adalah A は B ほど ～ない, misalnya 'A tidak se... B'.",
+        "nuance": "Membatasi tingkat atau ukuran sesuatu melalui perbandingan.",
+        "memo": "Dalam pola ini, ほど biasanya menjadi tolok ukur pembanding, sedangkan kalimat setelahnya berbentuk negatif.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～ば～ほど",
+            "diff": "ば～ほど menyatakan hubungan meningkat: 'semakin ..., semakin ...'. ほど～ない menyatakan bahwa sesuatu tidak mencapai tingkat pembanding."
+          },
+          {
+            "with": "～に比べて",
+            "diff": "に比べて membandingkan dua hal secara langsung; ほど～ない menegaskan bahwa tingkat A lebih rendah daripada B."
+          }
+        ],
+        "mistakes": [
+          "Bagian setelah ほど harus berupa bentuk negatif.",
+          "Urutan umum adalah A は B ほど ～ない; jangan membalik hal yang menjadi tolok ukur."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>ほど<ruby>寒<rt>さむ</rt></ruby>くない。",
+            "id": "Tahun ini tidak sedingin tahun lalu."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は<ruby>兄<rt>あに</rt></ruby>ほど<ruby>背<rt>せ</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くない。",
+            "id": "Tinggi badan saya tidak setinggi kakak laki-laki saya."
+          },
+          {
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>はあの<ruby>店<rt>みせ</rt></ruby>ほど<ruby>高<rt>たか</rt></ruby>くない。",
+            "id": "Toko ini tidak semahal toko itu."
+          },
+          {
+            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったほど<ruby>難<rt>むずか</rt></ruby>しくなかった。",
+            "id": "Bahasa Jepang ternyata tidak sesulit yang saya pikirkan."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "めったに + Kalimat negatif — jarang ...",
+        "formula": "めったに + Kata Kerja bentuk-ない。<br>Contoh: めったに行かない／めったに食べない。",
+        "meaning": "jarang ...; hampir tidak pernah ...",
+        "explanation": "めったに dipakai bersama bentuk negatif untuk menyatakan bahwa suatu kejadian sangat jarang berlangsung. Ungkapan ini menunjukkan frekuensi rendah, bukan kemustahilan. Dalam banyak konteks, nuansanya lebih kuat daripada あまり～ない.",
+        "nuance": "Menekankan bahwa suatu tindakan hanya terjadi pada kesempatan yang sangat sedikit.",
+        "memo": "めったに hampir selalu dipasangkan dengan bentuk negatif dalam penggunaan ini.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～あまり～ない",
+            "diff": "あまり～ない berarti 'tidak terlalu/ tidak banyak'. めったに～ない menekankan bahwa kejadian itu sangat jarang."
+          },
+          {
+            "with": "～全然～ない",
+            "diff": "全然～ない berarti sama sekali tidak; めったに～ない masih memungkinkan kejadian itu sesekali terjadi."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk negatif setelah めったに.",
+          "Jangan mengartikannya sebagai 'tidak pernah sama sekali'; untuk itu gunakan 全然～ない atau 一度も～ない sesuai konteks."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>祖父<rt>そふ</rt></ruby>はめったに<ruby>怒<rt>おこ</rt></ruby>らない。",
+            "id": "Kakek saya jarang marah."
+          },
+          {
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>にはめったに<ruby>来<rt>こ</rt></ruby>ない。",
+            "id": "Saya jarang datang ke toko ini."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>忙<rt>いそが</rt></ruby>しくて、めったに<ruby>休<rt>やす</rt></ruby>まない。",
+            "id": "Dia sibuk dan jarang beristirahat."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>はめったに<ruby>夜更<rt>よふ</rt></ruby>かしをしない。",
+            "id": "Saya jarang begadang."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + もあれば + Kata Benda + もある／Kata Kerja bentuk-ば + も — ada yang ... dan ada pula yang ...",
+        "formula": "[Kata Benda] + もあれば、[Kata Benda] + もある。<br>[Kata Kerja bentuk-ば] + [Kata Kerja] + も。<br>Contoh: 良い点もあれば、悪い点もある。",
+        "meaning": "ada yang ... dan ada pula yang ...; baik ... maupun ...",
+        "explanation": "Pola ini menyebutkan dua sisi, jenis, atau keadaan yang sama-sama ada. Bentuk kata benda yang sering dipakai adalah ～もあれば～もある. Untuk kata kerja, bentuk-ば dapat diikuti pengulangan kata kerja atau pernyataan lain, seperti 料理もすれば掃除もする.",
+        "nuance": "Menunjukkan bahwa suatu hal memiliki lebih dari satu sisi atau bahwa beberapa hal berlaku bersamaan.",
+        "memo": "Pola ini sering dipakai untuk membandingkan sisi positif dan negatif atau variasi dalam satu kelompok.",
+        "register": "Netral; umum dalam penjelasan dan tulisan.",
+        "compare": [
+          {
+            "with": "～ばかりでなく",
+            "diff": "ばかりでなく menambahkan informasi kedua dengan makna 'bukan hanya ... tetapi juga ...'. もあれば～もある menampilkan dua sisi atau jenis yang sama-sama ada."
+          },
+          {
+            "with": "～一方で",
+            "diff": "一方で membandingkan dua sisi secara eksplisit; もあれば～もある menekankan keberadaan beberapa variasi."
+          }
+        ],
+        "mistakes": [
+          "Bentuk kata benda lazimnya memakai もあれば di bagian pertama dan もある／もいる di bagian kedua.",
+          "Untuk kata kerja, pastikan kata kerja pertama berubah ke bentuk-ば."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>には<ruby>古<rt>ふる</rt></ruby>い<ruby>建物<rt>たてもの</rt></ruby>もあれば、<ruby>新<rt>あたら</rt></ruby>しい<ruby>建物<rt>たてもの</rt></ruby>もある。",
+            "id": "Di kota ini ada bangunan lama dan ada pula bangunan baru."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>もすれば、<ruby>掃除<rt>そうじ</rt></ruby>もする。",
+            "id": "Dia memasak sekaligus membersihkan rumah."
+          },
+          {
+            "kanji": "この<ruby>仕事<rt>しごと</rt></ruby>には、<ruby>楽<rt>たの</rt></ruby>しいところもあれば、<ruby>大変<rt>たいへん</rt></ruby>なところもある。",
+            "id": "Pekerjaan ini memiliki sisi yang menyenangkan, tetapi ada pula sisi yang berat."
+          },
+          {
+            "kanji": "<ruby>休日<rt>きゅうじつ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごす<ruby>人<rt>ひと</rt></ruby>もいれば、<ruby>外<rt>そと</rt></ruby>へ<ruby>出<rt>で</rt></ruby>かける<ruby>人<rt>ひと</rt></ruby>もいる。",
+            "id": "Pada hari libur, ada orang yang menghabiskan waktu di rumah dan ada pula yang pergi keluar."
+          }
+        ]
       }
     ],
     "vocab": [
@@ -5390,6 +5684,48 @@
             "id": "Novel ini ditulis berdasarkan pengalaman penulisnya."
           }
         ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-た／bentuk kamus + 上で — setelah ...; dalam melakukan ...",
+        "formula": "[Kata Kerja bentuk-た] + 上で：setelah melakukan ...。<br>[Kata Kerja bentuk kamus] + 上で：dalam melakukan ...; ketika ...。<br>[Kata Benda] + の上で：dalam hal ...。",
+        "meaning": "setelah ...; setelah mempertimbangkan ...; dalam melakukan ...",
+        "explanation": "Pola ini memiliki dua penggunaan penting. Dengan kata kerja bentuk-た, ～た上で berarti melakukan tindakan pertama lebih dulu, kemudian melanjutkan ke tindakan berikutnya. Dengan bentuk kamus, ～る上で berarti 'dalam melakukan sesuatu' atau 'ketika menjalankan suatu hal'. Bentuk kata benda + の上で membatasi sudut pandang atau bidang pembahasan.",
+        "nuance": "Menekankan bahwa suatu tindakan dilakukan setelah persiapan atau sebagai bagian dari proses tertentu.",
+        "memo": "Jangan tertukar dengan 上に yang berarti 'selain itu/ditambah lagi'.",
+        "register": "Netral hingga formal; sering digunakan dalam petunjuk, prosedur, dan tulisan.",
+        "compare": [
+          {
+            "with": "～てから",
+            "diff": "てから menyatakan urutan waktu secara langsung. た上で menekankan bahwa tindakan pertama diselesaikan atau dipertimbangkan sebelum langkah berikutnya."
+          },
+          {
+            "with": "～上に",
+            "diff": "上に berarti 'selain itu' dan menambahkan informasi; 上で membahas urutan atau konteks pelaksanaan."
+          }
+        ],
+        "mistakes": [
+          "Bentuk lampau た sebelum 上で tidak selalu berarti kejadian jauh di masa lalu; pola ini menekankan urutan tindakan.",
+          "Untuk arti 'dalam melakukan', gunakan bentuk kamus, bukan bentuk-た."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>内容<rt>ないよう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>した<ruby>上<rt>うえ</rt></ruby>で、<ruby>書類<rt>しょるい</rt></ruby>に<ruby>署名<rt>しょめい</rt></ruby>してください。",
+            "id": "Setelah memeriksa isinya, silakan tanda tangani dokumen tersebut."
+          },
+          {
+            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>と<ruby>相談<rt>そうだん</rt></ruby>した<ruby>上<rt>うえ</rt></ruby>で、<ruby>進学先<rt>しんがくさき</rt></ruby>を<ruby>決<rt>き</rt></ruby>めた。",
+            "id": "Saya menentukan sekolah lanjutan setelah berdiskusi dengan keluarga."
+          },
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>生活<rt>せいかつ</rt></ruby>する<ruby>上<rt>うえ</rt></ruby>で、<ruby>言葉<rt>ことば</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+            "id": "Dalam menjalani kehidupan di Jepang, mempelajari bahasa merupakan hal penting."
+          },
+          {
+            "kanji": "<ruby>仕事<rt>しごと</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>で、<ruby>相手<rt>あいて</rt></ruby>との<ruby>信頼関係<rt>しんらいかんけい</rt></ruby>はとても<ruby>重要<rt>じゅうよう</rt></ruby>です。",
+            "id": "Dalam pekerjaan, hubungan saling percaya dengan orang lain sangat penting."
+          }
+        ]
       }
     ],
     "vocab": [
@@ -6623,6 +6959,48 @@
             "id": "Sebelum acara dibuka, penyelenggara menjelaskan hal-hal yang perlu diperhatikan."
           }
         ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda の／Kata Kerja bentuk kamus + 代わりに — sebagai pengganti ...; sebagai imbalan ...",
+        "formula": "[Kata Benda] + の代わりに。<br>[Kata Kerja bentuk kamus] + 代わりに。<br>Untuk pertukaran: [Tindakan A] + 代わりに + [Tindakan B]。",
+        "meaning": "sebagai pengganti ...; alih-alih ...; sebagai imbalan ...",
+        "explanation": "代わりに digunakan ketika satu orang, benda, atau tindakan menggantikan yang lain. Pola ini juga menyatakan pertukaran atau keseimbangan: seseorang melakukan satu hal sebagai ganti hal lainnya. Maknanya ditentukan oleh hubungan antara dua bagian kalimat.",
+        "nuance": "Menunjukkan substitusi atau hubungan timbal balik antara dua tindakan.",
+        "memo": "に代わって sering menekankan seseorang bertindak mewakili orang lain; 代わりに lebih luas, termasuk memilih tindakan lain atau memberi imbalan.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～に代わって／に代わり",
+            "diff": "に代わって sering dipakai untuk menggantikan atau mewakili seseorang. 代わりに dapat berarti alih-alih melakukan sesuatu atau sebagai pertukaran."
+          },
+          {
+            "with": "～代わりに (imbalan)",
+            "diff": "Dalam makna imbalan, dua bagian kalimat menunjukkan pertukaran: satu pihak melakukan A, sebagai gantinya pihak lain melakukan B."
+          }
+        ],
+        "mistakes": [
+          "Untuk kata benda, gunakan の: 母の代わりに.",
+          "Untuk kata kerja, gunakan bentuk kamus: 車で行く代わりに."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>の<ruby>代<rt>か</rt></ruby>わりに、<ruby>私<rt>わたし</rt></ruby>が<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya akan pergi berbelanja menggantikan ibu."
+          },
+          {
+            "kanji": "<ruby>車<rt>くるま</rt></ruby>で<ruby>行<rt>い</rt></ruby>く<ruby>代<rt>か</rt></ruby>わりに、<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>行<rt>い</rt></ruby>くことにした。",
+            "id": "Saya memutuskan untuk pergi naik kereta alih-alih menggunakan mobil."
+          },
+          {
+            "kanji": "<ruby>兄<rt>あに</rt></ruby>が<ruby>料理<rt>りょうり</rt></ruby>をする<ruby>代<rt>か</rt></ruby>わりに、<ruby>私<rt>わたし</rt></ruby>は<ruby>後片付<rt>あとかたづ</rt></ruby>けをする。",
+            "id": "Sebagai gantinya, kakak laki-laki saya memasak dan saya membereskan peralatan setelah makan."
+          },
+          {
+            "kanji": "<ruby>手伝<rt>てつだ</rt></ruby>ってもらった<ruby>代<rt>か</rt></ruby>わりに、<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>ぶのを<ruby>手伝<rt>てつだ</rt></ruby>った。",
+            "id": "Sebagai balasan karena sudah dibantu, saya membantu membawakan barang."
+          }
+        ]
       }
     ],
     "vocab": [
@@ -7695,6 +8073,48 @@
           {
             "kanji": "<ruby>対策<rt>たいさく</rt></ruby>を<ruby>取<rt>と</rt></ruby>らなければ、<ruby>被害<rt>ひがい</rt></ruby>がさらに<ruby>広<rt>ひろ</rt></ruby>がるおそれがある。",
             "id": "Jika tidak mengambil tindakan pencegahan, kerusakannya dikhawatirkan akan semakin meluas."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + ばかりいる — terus-menerus hanya ...",
+        "formula": "[Kata Kerja bentuk-て] + ばかりいる。<br>Bentuk lampau: [Kata Kerja bentuk-て] + ばかりいた。",
+        "meaning": "terus-menerus ...; hanya melakukan ... saja",
+        "explanation": "Pola ini menyatakan bahwa seseorang berulang kali melakukan satu tindakan, seolah-olah tidak melakukan hal lain. Sering dipakai ketika pembicara merasa tindakan itu berlebihan atau tidak seimbang. Nuansanya dapat berupa kritik ringan atau kekhawatiran, bergantung pada konteks.",
+        "nuance": "Menekankan pengulangan satu tindakan secara berlebihan atau satu sisi.",
+        "memo": "ばかり berarti 'hanya/terus-menerus' dalam pola ini.",
+        "register": "Netral; sering dipakai dalam percakapan.",
+        "compare": [
+          {
+            "with": "～っぱなし",
+            "diff": "てばかりいる menekankan tindakan yang dilakukan berulang kali. っぱなし menekankan keadaan yang dibiarkan tanpa dibereskan atau dihentikan."
+          },
+          {
+            "with": "～ている",
+            "diff": "ている hanya menyatakan kegiatan atau keadaan; てばかりいる menambahkan kesan bahwa tindakan itu dilakukan terus-menerus."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk-て sebelum ばかりいる: 食べる → 食べてばかりいる.",
+          "Jangan tertukar dengan たばかり yang berarti 'baru saja selesai melakukan'."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>弟<rt>おとうと</rt></ruby>はゲームをしてばかりいる。",
+            "id": "Adik laki-laki saya terus-menerus bermain gim saja."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>文句<rt>もんく</rt></ruby>を<ruby>言<rt>い</rt></ruby>ってばかりいて、<ruby>何<rt>なに</rt></ruby>もしない。",
+            "id": "Dia terus-menerus mengeluh dan tidak melakukan apa pun."
+          },
+          {
+            "kanji": "<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>で<ruby>寝<rt>ね</rt></ruby>てばかりいた。",
+            "id": "Saat hari libur, saya hanya tidur di rumah terus."
+          },
+          {
+            "kanji": "この<ruby>子<rt>こ</rt></ruby>は<ruby>甘<rt>あま</rt></ruby>いものを<ruby>食<rt>た</rt></ruby>べてばかりいて、<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べない。",
+            "id": "Anak ini terus-menerus hanya makan makanan manis dan tidak makan sayur."
           }
         ]
       }
@@ -8844,6 +9264,48 @@
           {
             "kanji": "<ruby>知<rt>し</rt></ruby>らないふりをしないで、<ruby>正直<rt>しょうじき</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。",
             "id": "Jangan berpura-pura tidak tahu; jawablah dengan jujur."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + もしょうがない／もしかたがない — tidak ada gunanya ...",
+        "formula": "[Kata Kerja bentuk-て] + もしょうがない。<br>Varian yang lebih lengkap: [Kata Kerja bentuk-て] + もしかたがない。",
+        "meaning": "tidak ada gunanya ...; tidak bisa berbuat apa-apa meskipun ...",
+        "explanation": "Pola ini digunakan ketika tindakan atau perasaan tertentu tidak akan mengubah keadaan atau menyelesaikan masalah. Sering dipakai untuk mengatakan bahwa mengeluh, menyesal, atau terus menunggu tidak akan membantu. Bentuk しかたがない memiliki arti serupa dan terasa sedikit lebih tertata.",
+        "nuance": "Menunjukkan bahwa tindakan tersebut tidak menghasilkan perubahan atau solusi.",
+        "memo": "しょうがない adalah bentuk percakapan dari しかたがない.",
+        "register": "Netral; しょうがない lebih percakapan, しかたがない lebih tertata.",
+        "compare": [
+          {
+            "with": "～てしょうがない",
+            "diff": "てしょうがない menyatakan perasaan atau kondisi yang sangat kuat, seperti 寂しくてしょうがない. てもしょうがない berarti tidak ada gunanya melakukan sesuatu."
+          },
+          {
+            "with": "～ても始まらない",
+            "diff": "Keduanya menyatakan tindakan yang tidak membawa kemajuan. ても始まらない sering mendorong pembicara beralih ke langkah lain; てもしょうがない menekankan bahwa tindakan itu sia-sia atau tidak dapat mengubah keadaan."
+          }
+        ],
+        "mistakes": [
+          "Perhatikan partikel も: bentuknya Vて + もしょうがない, bukan Vてしょうがない.",
+          "Terjemahkan berdasarkan konteks sebagai 'tidak ada gunanya', bukan 'sangat ...'."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>今<rt>いま</rt></ruby>さら<ruby>悔<rt>く</rt></ruby>やんでもしょうがない。",
+            "id": "Sekarang tidak ada gunanya menyesali hal itu."
+          },
+          {
+            "kanji": "<ruby>終<rt>お</rt></ruby>わったことを<ruby>心配<rt>しんぱい</rt></ruby>してもしかたがない。",
+            "id": "Tidak ada gunanya mengkhawatirkan sesuatu yang sudah berlalu."
+          },
+          {
+            "kanji": "ここで<ruby>待<rt>ま</rt></ruby>っていてもしょうがないから、<ruby>先<rt>さき</rt></ruby>に<ruby>行<rt>い</rt></ruby>こう。",
+            "id": "Tidak ada gunanya terus menunggu di sini, jadi mari berangkat lebih dulu."
+          },
+          {
+            "kanji": "<ruby>分<rt>わ</rt></ruby>からないまま<ruby>一人<rt>ひとり</rt></ruby>で<ruby>悩<rt>なや</rt></ruby>んでいてもしかたがない。",
+            "id": "Tidak ada gunanya terus memikirkan masalah sendirian tanpa memahaminya."
           }
         ]
       }
@@ -10215,6 +10677,48 @@
           {
             "kanji": "<ruby>別<rt>べつ</rt></ruby>に<ruby>怒<rt>おこ</rt></ruby>っているわけではありません。",
             "id": "Bukan berarti saya sedang marah."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "とても + Kalimat negatif — sama sekali tidak mungkin ...; tidak sanggup ...",
+        "formula": "とても + Kata Kerja bentuk potensial negatif／Kata Kerja bentuk negatif。<br>Contoh: とてもできない／とても食べられない。",
+        "meaning": "sama sekali tidak mungkin ...; tidak sanggup ...; benar-benar tidak bisa ...",
+        "explanation": "Dalam pola ini, とても dipakai bersama kalimat negatif untuk menyatakan bahwa sesuatu berada di luar kemampuan atau tidak mungkin dilakukan dalam keadaan tersebut. Maknanya lebih kuat daripada 'tidak terlalu'. Sering dipakai ketika tugas, jumlah, atau tingkat kesulitan terasa melampaui kemampuan.",
+        "nuance": "Menekankan ketidakmungkinan atau ketidakmampuan yang sangat kuat.",
+        "memo": "Perhatikan bahwa とても juga dapat berarti 'sangat' dalam kalimat positif; arti 'sama sekali tidak mungkin' muncul bersama bentuk negatif.",
+        "register": "Netral; umum dalam percakapan.",
+        "compare": [
+          {
+            "with": "～あまり～ない",
+            "diff": "あまり～ない berarti 'tidak terlalu'. とても～ない berarti 'sama sekali tidak mungkin/tidak sanggup' dan lebih kuat."
+          },
+          {
+            "with": "～どうしても～ない",
+            "diff": "どうしても～ない menyatakan sesuatu tidak dapat dilakukan meskipun sudah berusaha atau mencoba berbagai cara; とても～ない menekankan bahwa hal itu melampaui kemampuan atau batas yang ada."
+          }
+        ],
+        "mistakes": [
+          "Untuk makna 'tidak sanggup', gunakan bentuk potensial negatif bila sesuai: 食べられない, 解けない.",
+          "Jangan menerjemahkan とても～ない sebagai 'tidak terlalu' karena intensitasnya jauh lebih kuat."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>量<rt>りょう</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>ではとても<ruby>食<rt>た</rt></ruby>べられない。",
+            "id": "Jumlah sebanyak ini sama sekali tidak sanggup saya habiskan sendirian."
+          },
+          {
+            "kanji": "<ruby>今<rt>いま</rt></ruby>から<ruby>出発<rt>しゅっぱつ</rt></ruby>しても、<ruby>約束<rt>やくそく</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>にはとても<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
+            "id": "Sekalipun berangkat sekarang, saya sama sekali tidak akan sempat tiba pada waktu yang dijanjikan."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>には、その<ruby>仕事<rt>しごと</rt></ruby>を<ruby>一日<rt>いちにち</rt></ruby>で<ruby>終<rt>お</rt></ruby>えることはとてもできない。",
+            "id": "Saya benar-benar tidak sanggup menyelesaikan pekerjaan itu dalam satu hari."
+          },
+          {
+            "kanji": "こんなに<ruby>難<rt>むずか</rt></ruby>しい<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>の<ruby>私<rt>わたし</rt></ruby>にはとても<ruby>解<rt>と</rt></ruby>けない。",
+            "id": "Soal sesulit ini sama sekali tidak bisa saya selesaikan dengan kemampuan saya saat ini."
           }
         ]
       }
