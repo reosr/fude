@@ -34,7 +34,7 @@ const allBabs = [...babsKana, ...babIndex];
 
 // PEMUAT CHUNK MATERI SESUAI NOMOR BAB
 async function loadBabChunk(babNumber: number): Promise<any[]> {
-  if (babNumber >= 51 && babNumber <= 64) {
+  if (babNumber >= 51 && babNumber <= 65) {
     const n3Modules = (await import("../../data/n3-bunpou.json")).default;
     return n3Modules.map((module: any, index: number) => ({
       ...module,
