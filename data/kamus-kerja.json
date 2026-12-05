@@ -30146,5 +30146,347 @@
         "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
       }
     ]
+  },
+  {
+    "kanji": "きちんとする",
+    "kana": "きちんとする",
+    "romaji": "kichinto suru",
+    "meaning": "melakukan dengan rapi dan benar; bersikap tertib",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags (adverbial する verb); provisional sense classification",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "adv",
+      "vs"
+    ],
+    "transitivityNote": "Klasifikasi awal untuk verba する berbentuk adverbial; transitivitas masih menunggu tinjauan manual.",
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-a4e6e6b186",
+    "sourceMeaningsEn": [
+      "precisely",
+      "accurately"
+    ],
+    "usagePatterns": [],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola penggunaan verba adverbial + する ini masih perlu tinjauan manual berdasarkan konteks dan contoh kalimat.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "彼はいつもきちんとしています。",
+        "furigana": "{彼|かれ}はいつもきちんとしています。",
+        "romaji": "kare wa itsumo kichinto shite imasu.",
+        "translation": "Dia selalu rapi dan tertib.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
+  },
+  {
+    "kanji": "さっぱりする",
+    "kana": "さっぱりする",
+    "romaji": "sappari suru",
+    "meaning": "merasa segar atau lega; menjadi terasa bersih dan ringan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags (adverbial する verb); provisional sense classification",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "transitivityNote": "Klasifikasi awal untuk verba する berbentuk adverbial; transitivitas masih menunggu tinjauan manual.",
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-e4e0df7a25",
+    "sourceMeaningsEn": [
+      "feeling refreshed",
+      "feeling relieved",
+      "neat",
+      "trimmed"
+    ],
+    "usagePatterns": [],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola penggunaan verba adverbial + する ini masih perlu tinjauan manual berdasarkan konteks dan contoh kalimat.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "シャワーを浴びると、気分がさっぱりします。",
+        "furigana": "シャワーを{浴|あ}びると、{気分|きぶん}がさっぱりします。",
+        "romaji": "shawaa o abiru to, kibun ga sappari shimasu.",
+        "translation": "Setelah mandi, badan terasa segar.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
+  },
+  {
+    "kanji": "じっとする",
+    "kana": "じっとする",
+    "romaji": "jitto suru",
+    "meaning": "tetap diam; tidak bergerak",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags (adverbial する verb); provisional sense classification",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "adv",
+      "vs"
+    ],
+    "transitivityNote": "Klasifikasi awal untuk verba する berbentuk adverbial; transitivitas masih menunggu tinjauan manual.",
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-622adb5718",
+    "sourceMeaningsEn": [
+      "fixedly",
+      "firmly",
+      "patiently",
+      "quietly"
+    ],
+    "usagePatterns": [],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola penggunaan verba adverbial + する ini masih perlu tinjauan manual berdasarkan konteks dan contoh kalimat.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "ここでじっとしてください。",
+        "furigana": "ここでじっとしてください。",
+        "romaji": "koko de jitto shite kudasai.",
+        "translation": "Tolong tetap diam di sini.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
+  },
+  {
+    "kanji": "ちゃんとする",
+    "kana": "ちゃんとする",
+    "romaji": "chanto suru",
+    "meaning": "melakukan sesuatu dengan benar; bersikap sebagaimana mestinya",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags (adverbial する verb); provisional sense classification",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "adv",
+      "vs"
+    ],
+    "transitivityNote": "Klasifikasi awal untuk verba する berbentuk adverbial; transitivitas masih menunggu tinjauan manual.",
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-5c3831a496",
+    "sourceMeaningsEn": [
+      "perfectly",
+      "properly",
+      "exactly"
+    ],
+    "usagePatterns": [],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola penggunaan verba adverbial + する ini masih perlu tinjauan manual berdasarkan konteks dan contoh kalimat.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "これからはもっとちゃんとします。",
+        "furigana": "これからはもっとちゃんとします。",
+        "romaji": "korekara wa motto chanto shimasu.",
+        "translation": "Mulai sekarang saya akan bersikap lebih baik dan bertanggung jawab.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
+  },
+  {
+    "kanji": "何とかする",
+    "kana": "なんとかする",
+    "romaji": "nantoka suru",
+    "meaning": "mengusahakan jalan keluar; berusaha mengatasi sesuatu",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags (adverbial する verb); provisional sense classification",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "adv",
+      "vs"
+    ],
+    "transitivityNote": "Klasifikasi awal untuk verba する berbentuk adverbial; transitivitas masih menunggu tinjauan manual.",
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-39dd361425",
+    "sourceMeaningsEn": [
+      "somehow",
+      "anyhow",
+      "one way or another"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "hal atau masalah yang diusahakan penyelesaiannya",
+        "pattern": "N を何とかする",
+        "note": "Menandai hal yang ingin diatasi; rincian pola bergantung pada konteks kalimat.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola penggunaan verba adverbial + する ini masih perlu tinjauan manual berdasarkan konteks dan contoh kalimat.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "この問題は私が何とかします。",
+        "furigana": "この{問題|もんだい}は{私|わたし}が何とかします。",
+        "romaji": "kono mondai wa watashi ga nantoka shimasu.",
+        "translation": "Masalah ini akan saya usahakan untuk saya atasi.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
+  },
+  {
+    "kanji": "にっこりする",
+    "kana": "にっこりする",
+    "romaji": "nikkori suru",
+    "meaning": "tersenyum manis; tersenyum lebar dengan senang",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags (adverbial する verb); provisional sense classification",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "transitivityNote": "Klasifikasi awal untuk verba する berbentuk adverbial; transitivitas masih menunggu tinjauan manual.",
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-fca12641c2",
+    "sourceMeaningsEn": [
+      "smile sweetly",
+      "smile",
+      "grin"
+    ],
+    "usagePatterns": [],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola penggunaan verba adverbial + する ini masih perlu tinjauan manual berdasarkan konteks dan contoh kalimat.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "彼女は写真を見て、にっこりしました。",
+        "furigana": "{彼女|かのじょ}は{写真|しゃしん}を{見|み}て、にっこりしました。",
+        "romaji": "kanojo wa shashin o mite, nikkori shimashita.",
+        "translation": "Dia tersenyum manis setelah melihat foto.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
+  },
+  {
+    "kanji": "ぼんやりする",
+    "kana": "ぼんやりする",
+    "romaji": "bon'yari suru",
+    "meaning": "melamun; berada dalam keadaan pikiran kosong atau tidak fokus",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags (adverbial する verb); provisional sense classification",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "transitivityNote": "Klasifikasi awal untuk verba する berbentuk adverbial; transitivitas masih menunggu tinjauan manual.",
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-20410e72ff",
+    "sourceMeaningsEn": [
+      "absent-minded",
+      "block-head",
+      "dim",
+      "faint",
+      "vague"
+    ],
+    "usagePatterns": [],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola penggunaan verba adverbial + する ini masih perlu tinjauan manual berdasarkan konteks dan contoh kalimat.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "休みの日は家でぼんやりしています。",
+        "furigana": "{休|やす}みの{日|ひ}は{家|いえ}でぼんやりしています。",
+        "romaji": "yasumi no hi wa ie de bonyari shite imasu.",
+        "translation": "Pada hari libur, saya sering melamun di rumah.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
+  },
+  {
+    "kanji": "ゆっくりする",
+    "kana": "ゆっくりする",
+    "romaji": "yukkuri suru",
+    "meaning": "bersantai; beristirahat dengan tenang",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags (adverbial する verb); provisional sense classification",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "adv",
+      "adv-to",
+      "vs"
+    ],
+    "transitivityNote": "Klasifikasi awal untuk verba する berbentuk adverbial; transitivitas masih menunggu tinjauan manual.",
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-ccd27b3d04",
+    "sourceMeaningsEn": [
+      "slowly",
+      "at ease"
+    ],
+    "usagePatterns": [],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola penggunaan verba adverbial + する ini masih perlu tinjauan manual berdasarkan konteks dan contoh kalimat.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "今日は家でゆっくりします。",
+        "furigana": "{今日|きょう}は{家|いえ}でゆっくりします。",
+        "romaji": "kyou wa ie de yukkuri shimasu.",
+        "translation": "Hari ini saya akan bersantai di rumah.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
   }
 ]

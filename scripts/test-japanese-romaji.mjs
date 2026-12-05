@@ -120,6 +120,44 @@ const tests = [
     },
     expected: "dakara koso hitsuyou desu",
   },
+
+  {
+    name: "contoh N3 今度こそ memisahkan partikel penegas",
+    source: {
+      surface: "今度こそ、試験に合格したい。",
+      rubySpans: [
+        { start: 0, end: 2, reading: "こんど" },
+        { start: 5, end: 7, reading: "しけん" },
+        { start: 8, end: 10, reading: "ごうかく" },
+      ],
+    },
+    expected: "kondo koso, shiken ni goukaku shitai.",
+  },
+  {
+    name: "contoh N3 あなたこそ memisahkan partikel dari pronomina",
+    source: {
+      surface: "あなたこそ、私が探していた人です。",
+      rubySpans: [
+        { start: 6, end: 7, reading: "わたし" },
+        { start: 8, end: 9, reading: "さが" },
+        { start: 13, end: 14, reading: "ひと" },
+      ],
+    },
+    expected: "anata koso, watashi ga sagashite ita hito desu.",
+  },
+  {
+    name: "contoh N3 努力こそ memisahkan partikel dari kata benda ber-kanji",
+    source: {
+      surface: "毎日の小さな努力こそ、大切です。",
+      rubySpans: [
+        { start: 0, end: 2, reading: "まいにち" },
+        { start: 3, end: 4, reading: "ちい" },
+        { start: 6, end: 8, reading: "どりょく" },
+        { start: 11, end: 13, reading: "たいせつ" },
+      ],
+    },
+    expected: "mainichi no chiisana doryoku koso, taisetsu desu.",
+  },
   {
     name: "こんにちは memakai ejaan sapaan konvensional",
     source: { surface: "こんにちは", rubySpans: [] },
