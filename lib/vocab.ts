@@ -1,13 +1,16 @@
 import { getCompletedIrodoriLessons, isIrodoriLessonUnlocked } from "./irodori-progress";
 import { getActiveIrodoriCourseId, normalizeIrodoriCourseId } from "./vocab-preferences";
 import { getVocabIdentityKey, normalizeVocabIdentityPart } from "./vocab-identity";
+import { getN3Progress } from "./progress";
 
 let kosakataPromise: Promise<MinnaVocabGroup[]> | null = null;
+let n3VocabPromise: Promise<N3VocabGroup[]> | null = null;
 let irodoriVocabPromise: Promise<IrodoriVocabLesson[]> | null = null;
 let practicalVocabPromise: Promise<PracticalVocabCategory[]> | null = null;
 
 export type VocabSource =
   | { type: "minna"; bab: number }
+  | { type: "n3"; bab: number }
   | {
       type: "irodori";
       courseId: string;
@@ -36,6 +39,11 @@ export type VocabItem = {
 };
 
 type MinnaVocabGroup = {
+  bab: number;
+  vocab: Omit<VocabItem, "bab" | "sources">[];
+};
+
+type N3VocabGroup = {
   bab: number;
   vocab: Omit<VocabItem, "bab" | "sources">[];
 };
@@ -147,6 +155,19 @@ async function loadKosakata(): Promise<MinnaVocabGroup[]> {
   return kosakataPromise;
 }
 
+async function loadN3Vocab(): Promise<N3VocabGroup[]> {
+  if (!n3VocabPromise) {
+    n3VocabPromise = import("../data/n3-bunpou.json")
+      .then((module) => module.default as N3VocabGroup[])
+      .catch((error) => {
+        n3VocabPromise = null;
+        throw error;
+      });
+  }
+
+  return n3VocabPromise;
+}
+
 async function loadIrodoriVocab(): Promise<IrodoriVocabLesson[]> {
   if (!irodoriVocabPromise) {
     irodoriVocabPromise = import("../data/irodori-vocab.json")
@@ -175,6 +196,7 @@ async function loadPracticalVocab(): Promise<PracticalVocabCategory[]> {
 
 function getSourceKey(source: VocabSource): string {
   if (source.type === "minna") return `minna:${source.bab}`;
+  if (source.type === "n3") return `n3:${source.bab}`;
   if (source.type === "irodori") return `irodori:${source.courseId}:${source.lessonId}`;
   return `practical:${source.categoryId}`;
 }
@@ -198,6 +220,7 @@ export function getVocabSourceLabel(item: VocabItem): string {
 
   return sources.map((source) => {
     if (source.type === "minna") return `Bab ${source.bab}`;
+    if (source.type === "n3") return `N3 Bab ${source.bab}`;
     if (source.type === "practical") return `Ungkapan Praktis · ${source.categoryLabel}`;
 
     const shortCourse = source.courseId === "elementary1"
@@ -217,8 +240,9 @@ export async function getUnlockedVocab(
   currentBab: number,
   options: { practicalCategoryId?: string | null } = {}
 ): Promise<VocabItem[]> {
-  const [allKosakata, allIrodoriVocab, allPracticalVocab] = await Promise.all([
+  const [allKosakata, allN3Vocab, allIrodoriVocab, allPracticalVocab] = await Promise.all([
     loadKosakata(),
+    loadN3Vocab(),
     loadIrodoriVocab(),
     loadPracticalVocab(),
   ]);
@@ -265,6 +289,30 @@ export async function getUnlockedVocab(
           bab: Number(group.bab),
           sources: [{ type: "minna", bab: Number(group.bab) }],
         };
+        registerVocab(item);
+        result.push(item);
+      });
+    });
+
+  // N3 memakai progres terpisah dari Minna. Bab yang sedang terbuka langsung
+  // masuk ke daftar kosakata; bab yang belum terbuka tidak ikut ditampilkan.
+  const unlockedN3Chapter = getN3Progress();
+  allN3Vocab
+    .filter((group) => Number(group.bab) <= unlockedN3Chapter)
+    .sort((a, b) => Number(a.bab) - Number(b.bab))
+    .forEach((group) => {
+      group.vocab.forEach((vocab) => {
+        const source: VocabSource = { type: "n3", bab: Number(group.bab) };
+        const existing = findExistingVocab(vocab);
+
+        if (existing) {
+          existing.meaning = mergeVocabularyMeanings(existing.meaning, vocab.meaning);
+          addSource(existing, source);
+          registerVocab(existing);
+          return;
+        }
+
+        const item: VocabItem = { ...vocab, sources: [source] };
         registerVocab(item);
         result.push(item);
       });
