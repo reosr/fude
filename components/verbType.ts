@@ -16,6 +16,7 @@ export type VerbEntry = {
   type: string;
   jlptLevel?: string;
   transitivity?: string;
+  transitivityAuditStatus?: string;
   transitivityPairId?: string;
   transitivityPairRole?: string;
   pairedVerb?: { kanji: string; kana: string };
@@ -248,7 +249,9 @@ export function getVerbType(
 export function buildVerbTransitivityMap(data: VerbEntry[]): Map<string, VerbTransitivity> {
   const map = new Map<string, VerbTransitivity>();
   data.forEach((verb) => {
-    const value = verb.transitivity ?? "unreviewed";
+    const value = verb.transitivityAuditStatus === "pending_manual_review"
+      ? "unreviewed"
+      : verb.transitivity ?? "unreviewed";
     map.set(`${verb.kanji}-${verb.kana}`, value as VerbTransitivity);
   });
   return map;
