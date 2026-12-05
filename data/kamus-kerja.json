@@ -29945,7 +29945,19 @@
     ],
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
-    "meaningReviewStatus": "ai_localized_pending_manual_review"
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "日本の歴史に関する資料を集めています。",
+        "furigana": "{日本|にほん}の{歴史|れきし}に{関|かん}する{資料|しりょう}を{集|あつ}めています。",
+        "romaji": "nihon no rekishi ni kansuru shiryou o atsumete imasu.",
+        "translation": "Saya sedang mengumpulkan bahan yang berkaitan dengan sejarah Jepang.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
   },
   {
     "kanji": "対する",
@@ -29980,7 +29992,19 @@
     ],
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
-    "meaningReviewStatus": "ai_localized_pending_manual_review"
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "その質問に対する答えを考えています。",
+        "furigana": "その{質問|しつもん}に{対|たい}する{答|こた}えを{考|かんが}えています。",
+        "romaji": "sono shitsumon ni tai suru kotae o kangaete imasu.",
+        "translation": "Saya sedang memikirkan jawaban untuk pertanyaan itu.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
   },
   {
     "kanji": "達する",
@@ -30015,7 +30039,19 @@
     ],
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
-    "meaningReviewStatus": "ai_localized_pending_manual_review"
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "気温は三十度に達しました。",
+        "furigana": "{気温|きおん}は{三十度|さんじゅうど}に{達|たっ}しました。",
+        "romaji": "kion wa sanjuu do ni tasshimashita.",
+        "translation": "Suhu mencapai 30 derajat.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
   },
   {
     "kanji": "適する",
@@ -30050,7 +30086,19 @@
     ],
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
-    "meaningReviewStatus": "ai_localized_pending_manual_review"
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "この方法は初心者に適しています。",
+        "furigana": "この{方法|ほうほう}は{初心者|しょしんしゃ}に{適|てき}しています。",
+        "romaji": "kono houhou wa shoshinsha ni teki shite imasu.",
+        "translation": "Metode ini cocok untuk pemula.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
   },
   {
     "kanji": "罰する",
@@ -30085,6 +30133,18 @@
     ],
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
-    "meaningReviewStatus": "ai_localized_pending_manual_review"
+    "meaningReviewStatus": "ai_localized_pending_manual_review",
+    "examples": [
+      {
+        "ja": "法律はそれに違反した人を罰します。",
+        "furigana": "{法律|ほうりつ}はそれに{違反|いはん}した{人|ひと}を{罰|ばっ}します。",
+        "romaji": "houritsu wa sore ni ihan shita hito o basshimasu.",
+        "translation": "Hukum menghukum orang yang melanggarnya.",
+        "source": "Contoh orisinal untuk proyek ini",
+        "license": "Original content",
+        "exampleReviewStatus": "original_sentence_written",
+        "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
+      }
+    ]
   }
 ]
