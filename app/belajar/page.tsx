@@ -565,13 +565,61 @@ export default function Home() {
               </div>
               </>
             ) : (
-              <div className="space-y-4">
-                <div className="space-y-1">
-                  <h5 className="text-sm font-bold text-[#D6AD4F]">30 Kosakata Baru</h5>
-                  <p className="text-xs leading-relaxed text-[#A3A099]">Pelajari 30 kata inti pada bab ini terlebih dahulu. Kosakata lainnya tetap tersedia sebagai materi tambahan.</p>
+              babData.level === "N3" ? (
+                <div className="space-y-4">
+                  <div className="space-y-1">
+                    <h5 className="text-sm font-bold text-[#D6AD4F]">30 Kosakata Baru</h5>
+                    <p className="text-xs leading-relaxed text-[#A3A099]">Pelajari 30 kata inti pada bab ini terlebih dahulu. Kosakata lainnya tetap tersedia sebagai materi tambahan.</p>
+                  </div>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    {babData.vocab.slice(0, 30).map((v: any, i: number) => (
+                      <div key={v.kanji || i} className="glass-card p-4 shadow-xl transition-all duration-300 hover:border-[#C93438]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(201,52,56,0.12)] active:scale-[0.98] active:border-[#C93438]/60">
+                        <JapaneseReading
+                          allowIndexFallback
+                          kana={v.kana}
+                          romaji={v.romaji}
+                          translation={v.meaning}
+                          contentClassName="block font-mincho text-2xl md:text-3xl leading-relaxed text-[#EAE6DD]"
+                          kanaClassName="mt-1 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
+                          romajiClassName="mt-1 text-sm italic text-[#A9A398]"
+                          translationClassName="mt-3 border-t border-[#33312E]/70 pt-3 text-sm leading-6 text-[#A3A099]"
+                        >
+                          {v.kanji}
+                        </JapaneseReading>
+                      </div>
+                    ))}
+                  </div>
+                  {babData.vocab.length > 30 && (
+                    <details className="overflow-hidden rounded-xl border border-[#44413D] bg-[#1A1917]/80">
+                      <summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-[#D6AD4F] transition hover:bg-[#262523]">
+                        Kosakata Tambahan (opsional) · {babData.vocab.length - 30} kata
+                      </summary>
+                      <div className="border-t border-[#33312E] p-3">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    {babData.vocab.slice(30).map((v: any, i: number) => (
+                      <div key={v.kanji || i} className="glass-card p-4 shadow-xl transition-all duration-300 hover:border-[#C93438]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(201,52,56,0.12)] active:scale-[0.98] active:border-[#C93438]/60">
+                        <JapaneseReading
+                          allowIndexFallback
+                          kana={v.kana}
+                          romaji={v.romaji}
+                          translation={v.meaning}
+                          contentClassName="block font-mincho text-2xl md:text-3xl leading-relaxed text-[#EAE6DD]"
+                          kanaClassName="mt-1 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
+                          romajiClassName="mt-1 text-sm italic text-[#A9A398]"
+                          translationClassName="mt-3 border-t border-[#33312E]/70 pt-3 text-sm leading-6 text-[#A3A099]"
+                        >
+                          {v.kanji}
+                        </JapaneseReading>
+                      </div>
+                    ))}
+                  </div>
+                      </div>
+                    </details>
+                  )}
                 </div>
+              ) : (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                  {babData.vocab.slice(0, 30).map((v: any, i: number) => (
+                  {babData.vocab.map((v: any, i: number) => (
                     <div key={v.kanji || i} className="glass-card p-4 shadow-xl transition-all duration-300 hover:border-[#C93438]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(201,52,56,0.12)] active:scale-[0.98] active:border-[#C93438]/60">
                       <JapaneseReading
                         allowIndexFallback
@@ -588,34 +636,7 @@ export default function Home() {
                     </div>
                   ))}
                 </div>
-                {babData.vocab.length > 30 && (
-                  <details className="overflow-hidden rounded-xl border border-[#44413D] bg-[#1A1917]/80">
-                    <summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-[#D6AD4F] transition hover:bg-[#262523]">
-                      Kosakata Tambahan (opsional) · {babData.vocab.length - 30} kata
-                    </summary>
-                    <div className="border-t border-[#33312E] p-3">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                  {babData.vocab.slice(30).map((v: any, i: number) => (
-                    <div key={v.kanji || i} className="glass-card p-4 shadow-xl transition-all duration-300 hover:border-[#C93438]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(201,52,56,0.12)] active:scale-[0.98] active:border-[#C93438]/60">
-                      <JapaneseReading
-                        allowIndexFallback
-                        kana={v.kana}
-                        romaji={v.romaji}
-                        translation={v.meaning}
-                        contentClassName="block font-mincho text-2xl md:text-3xl leading-relaxed text-[#EAE6DD]"
-                        kanaClassName="mt-1 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
-                        romajiClassName="mt-1 text-sm italic text-[#A9A398]"
-                        translationClassName="mt-3 border-t border-[#33312E]/70 pt-3 text-sm leading-6 text-[#A3A099]"
-                      >
-                        {v.kanji}
-                      </JapaneseReading>
-                    </div>
-                  ))}
-                </div>
-                    </div>
-                  </details>
-                )}
-              </div>
+              )
 
             )}
           </div>
