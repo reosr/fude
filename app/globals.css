@@ -334,26 +334,26 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
 
 /* Preserve the intended responsive scale after the Japanese font-size adjustment. */
 @media (min-width: 640px) {
-  .font-mincho.sm\\:text-base { font-size: 1.125rem !important; }
-  .font-mincho.sm\\:text-lg { font-size: 1.25rem !important; }
-  .font-mincho.sm\\:text-xl { font-size: 1.375rem !important; }
-  .font-mincho.sm\\:text-2xl { font-size: 1.65rem !important; }
-  .font-mincho.sm\\:text-3xl { font-size: 2.0625rem !important; }
+  .font-mincho.sm\:text-base { font-size: 1.125rem !important; }
+  .font-mincho.sm\:text-lg { font-size: 1.25rem !important; }
+  .font-mincho.sm\:text-xl { font-size: 1.375rem !important; }
+  .font-mincho.sm\:text-2xl { font-size: 1.65rem !important; }
+  .font-mincho.sm\:text-3xl { font-size: 2.0625rem !important; }
 }
 
 @media (min-width: 768px) {
-  .font-mincho.md\\:text-base { font-size: 1.125rem !important; }
-  .font-mincho.md\\:text-lg { font-size: 1.25rem !important; }
-  .font-mincho.md\\:text-xl { font-size: 1.375rem !important; }
-  .font-mincho.md\\:text-2xl { font-size: 1.65rem !important; }
-  .font-mincho.md\\:text-3xl { font-size: 2.0625rem !important; }
+  .font-mincho.md\:text-base { font-size: 1.125rem !important; }
+  .font-mincho.md\:text-lg { font-size: 1.25rem !important; }
+  .font-mincho.md\:text-xl { font-size: 1.375rem !important; }
+  .font-mincho.md\:text-2xl { font-size: 1.65rem !important; }
+  .font-mincho.md\:text-3xl { font-size: 2.0625rem !important; }
 }
 
 @media (min-width: 1024px) {
-  .font-mincho.lg\\:text-base { font-size: 1.125rem !important; }
-  .font-mincho.lg\\:text-lg { font-size: 1.25rem !important; }
-  .font-mincho.lg\\:text-xl { font-size: 1.375rem !important; }
-  .font-mincho.lg\\:text-2xl { font-size: 1.65rem !important; }
-  .font-mincho.lg\\:text-3xl { font-size: 2.0625rem !important; }
+  .font-mincho.lg\:text-base { font-size: 1.125rem !important; }
+  .font-mincho.lg\:text-lg { font-size: 1.25rem !important; }
+  .font-mincho.lg\:text-xl { font-size: 1.375rem !important; }
+  .font-mincho.lg\:text-2xl { font-size: 1.65rem !important; }
+  .font-mincho.lg\:text-3xl { font-size: 2.0625rem !important; }
 }
 
