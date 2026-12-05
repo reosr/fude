@@ -360,6 +360,12 @@ function makeRubyHtml(verb: VerbData, formKana: string): string {
 }
 
 function romanizeForm(verb: VerbData, formKana: string): string {
+  // A small っ immediately before する geminates the first consonant of the suffix.
+  // Romanize the complete form so たっする / ばっする become tassuru / bassuru.
+  if (verb.type === "Irregular" && verb.kana.endsWith("っする")) {
+    return wanakanaModule!.toRomaji(formKana);
+  }
+
   if (verb.type === "Irregular" && verb.kana.endsWith("する")) {
     const prefixKana = verb.kana.slice(0, -2);
     const prefixRomaji = verb.romaji.replace(/\s*suru$/i, "").trim();

@@ -123,6 +123,7 @@ async function main() {
         source.checkUniqueHeadwords &&
         entry.type === "Irregular" &&
         entry.kana.endsWith("する") &&
+        !entry.kana.endsWith("っする") &&
         entry.kana !== "する" &&
         !/\ssuru$/iu.test(entry.romaji)
       ) {
@@ -146,6 +147,27 @@ async function main() {
   }
 
   const kamus = await readJson(path.join(ROOT, "data", "kamus-kerja.json"));
+  const specialSokuonForms = [
+    ["たっする", "tassuru"],
+    ["たっします", "tasshimasu"],
+    ["たっして", "tasshite"],
+    ["ばっする", "bassuru"],
+    ["ばっします", "basshimasu"],
+    ["ばっして", "basshite"],
+  ];
+  for (const [kana, expected] of specialSokuonForms) {
+    const actual = toRomaji(kana, { upcaseKatakana: false });
+    if (normalize(actual) !== normalize(expected)) {
+      failures.push({
+        source: "Sokuon suru regression",
+        kana,
+        wanakanaRomaji: actual,
+        expected,
+        reason: "sokuon before する must carry its doubled consonant into romanization",
+      });
+    }
+  }
+
   const byLevel = Object.fromEntries(
     [...new Set(kamus.map((entry) => entry.jlptLevel))]
       .sort()

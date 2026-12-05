@@ -29912,5 +29912,179 @@
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola sementara berdasarkan klasifikasi awal; partikel dan makna tepatnya tetap bergantung pada konteks kalimat.",
     "meaningReviewStatus": "ai_localized_pending_manual_review"
+  },
+  {
+    "kanji": "関する",
+    "kana": "かんする",
+    "romaji": "kan suru",
+    "meaning": "berkaitan dengan; mengenai",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional lexical pattern review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "vs-s"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-556dac7db6",
+    "sourceMeaningsEn": [
+      "to concern",
+      "to be related"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "に",
+        "role": "topik atau hal yang berkaitan",
+        "pattern": "N に関する N",
+        "note": "Frasa penghubung untuk menerangkan kata benda yang berhubungan dengan topik.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review"
+  },
+  {
+    "kanji": "対する",
+    "kana": "たいする",
+    "romaji": "tai suru",
+    "meaning": "berhadapan dengan; terhadap",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional lexical pattern review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "vs-s"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-486445bd56",
+    "sourceMeaningsEn": [
+      "to face",
+      "to confront",
+      "to oppose"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "に",
+        "role": "sasaran atau pihak yang dihadapi",
+        "pattern": "N に対する N",
+        "note": "Menandai pihak atau hal yang menjadi sasaran sikap, tindakan, atau perbandingan.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review"
+  },
+  {
+    "kanji": "達する",
+    "kana": "たっする",
+    "romaji": "tassuru",
+    "meaning": "mencapai; sampai pada",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional lexical pattern review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "vs-s",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-356b9404ce",
+    "sourceMeaningsEn": [
+      "to reach",
+      "to get to"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "に",
+        "role": "tujuan atau tingkat yang dicapai",
+        "pattern": "N に達する",
+        "note": "Menunjukkan bahwa sesuatu mencapai tujuan, jumlah, atau tingkat tertentu.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review"
+  },
+  {
+    "kanji": "適する",
+    "kana": "てきする",
+    "romaji": "teki suru",
+    "meaning": "cocok untuk; sesuai dengan",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional lexical pattern review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "vs-s",
+      "vi"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-ca16268bbb",
+    "sourceMeaningsEn": [
+      "to fit",
+      "to suit"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "に",
+        "role": "standar atau kebutuhan yang sesuai",
+        "pattern": "N に適する",
+        "note": "Menunjukkan kecocokan dengan tujuan, keadaan, atau kebutuhan.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review"
+  },
+  {
+    "kanji": "罰する",
+    "kana": "ばっする",
+    "romaji": "bassuru",
+    "meaning": "menghukum; menjatuhkan hukuman kepada",
+    "type": "Irregular",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityEvidence": "OpenJLPT POS tags; provisional lexical pattern review",
+    "transitivityAuditStatus": "pending_manual_review",
+    "transitivitySourceTags": [
+      "vs-s",
+      "vt"
+    ],
+    "source": "OpenJLPT",
+    "sourceUrl": "https://github.com/evanclan/OpenJLPT",
+    "license": "CC BY-SA 4.0",
+    "sourceEntryId": "openjlpt-b57a219b43",
+    "sourceMeaningsEn": [
+      "to punish",
+      "to penalize"
+    ],
+    "usagePatterns": [
+      {
+        "particle": "を",
+        "role": "objek langsung yang dikenai hukuman",
+        "pattern": "N を罰する",
+        "note": "Menandai pihak yang menerima hukuman.",
+        "patternStatus": "provisional_pos_based"
+      }
+    ],
+    "usagePatternReviewStatus": "pending_manual_review",
+    "usagePatternCaveat": "Pola partikel ini masih perlu tinjauan manual bersama contoh kalimat dan makna spesifik.",
+    "meaningReviewStatus": "ai_localized_pending_manual_review"
   }
 ]
