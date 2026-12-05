@@ -53,6 +53,14 @@ PREFERRED_ROMAJI_BY_KANA = {
     "こんにちは": "konnichiwa",
     "こんばんは": "konbanwa",
     "はつか": "hatsuka",
+    "サンドイッチ": "sandoitchi",
+    "ボランティア": "borantia",
+    "パーティールーム": "paatii ruumu",
+    "ミーティング": "miitingu",
+    "ファイト": "faito",
+    "ファイル": "fairu",
+    "それはいいですね。": "sore wa ii desu ne.",
+    "それはいけませんね。": "sore wa ikemasen ne.",
 }
 APPROVED_ROMAJI_VARIANTS_BY_KANA = {
     "しゅっちょう": {"shucchou"},
