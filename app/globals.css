@@ -286,3 +286,49 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
     border-radius: 1rem;
   }
 }
+
+/* Fude Japanese readability: clearer kanji strokes and a modest size increase. */
+.font-mincho {
+  -webkit-text-stroke: 0.12px currentColor;
+  text-rendering: optimizeLegibility;
+}
+
+/* Keep furigana delicate so it does not compete with the kanji. */
+.font-mincho rt {
+  -webkit-text-stroke: 0;
+}
+
+/* Raise Japanese text by roughly 10–15% while leaving Indonesian and romaji alone. */
+.font-mincho.text-sm {
+  font-size: 1rem !important;
+}
+
+.font-mincho.text-base {
+  font-size: 1.125rem !important;
+}
+
+.font-mincho.text-lg {
+  font-size: 1.25rem !important;
+}
+
+.font-mincho.text-xl {
+  font-size: 1.375rem !important;
+}
+
+.font-mincho.text-2xl {
+  font-size: 1.65rem !important;
+}
+
+.font-mincho.text-3xl {
+  font-size: 2.0625rem !important;
+}
+
+/* Small vocabulary-card labels were previously too compact on phones. */
+.font-mincho[class~="text-[13px]"] {
+  font-size: 0.9375rem !important;
+}
+
+.font-mincho[class~="text-[14px]"] {
+  font-size: 1rem !important;
+}
+
