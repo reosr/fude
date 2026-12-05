@@ -9006,34 +9006,10 @@
     ],
     "vocab": [
       {
-        "kanji": "影響",
-        "kana": "えいきょう",
-        "romaji": "eikyou",
-        "meaning": "pengaruh; dampak"
-      },
-      {
-        "kanji": "原因",
-        "kana": "げんいん",
-        "romaji": "gen'in",
-        "meaning": "penyebab; sebab"
-      },
-      {
-        "kanji": "結果",
-        "kana": "けっか",
-        "romaji": "kekka",
-        "meaning": "hasil; akibat"
-      },
-      {
         "kanji": "目的",
         "kana": "もくてき",
         "romaji": "mokuteki",
         "meaning": "tujuan"
-      },
-      {
-        "kanji": "手段",
-        "kana": "しゅだん",
-        "romaji": "shudan",
-        "meaning": "cara; sarana"
       },
       {
         "kanji": "方法",
@@ -9048,18 +9024,6 @@
         "meaning": "syarat; kondisi"
       },
       {
-        "kanji": "規則",
-        "kana": "きそく",
-        "romaji": "kisoku",
-        "meaning": "peraturan"
-      },
-      {
-        "kanji": "制度",
-        "kana": "せいど",
-        "romaji": "seido",
-        "meaning": "sistem;制度"
-      },
-      {
         "kanji": "習慣",
         "kana": "しゅうかん",
         "romaji": "shuukan",
@@ -9072,34 +9036,10 @@
         "meaning": "tanggung jawab"
       },
       {
-        "kanji": "役割",
-        "kana": "やくわり",
-        "romaji": "yakuwari",
-        "meaning": "peran; tugas"
-      },
-      {
-        "kanji": "代表",
-        "kana": "だいひょう",
-        "romaji": "daihyou",
-        "meaning": "perwakilan; wakil"
-      },
-      {
         "kanji": "代わり",
         "kana": "かわり",
         "romaji": "kawari",
         "meaning": "pengganti; gantinya"
-      },
-      {
-        "kanji": "範囲",
-        "kana": "はんい",
-        "romaji": "han'i",
-        "meaning": "rentang; cakupan"
-      },
-      {
-        "kanji": "期間",
-        "kana": "きかん",
-        "romaji": "kikan",
-        "meaning": "jangka waktu; periode"
       },
       {
         "kanji": "途中",
@@ -9120,40 +9060,10 @@
         "meaning": "sebagian; satu bagian"
       },
       {
-        "kanji": "一方",
-        "kana": "いっぽう",
-        "romaji": "ippou",
-        "meaning": "satu sisi; pihak lain"
-      },
-      {
-        "kanji": "反対",
-        "kana": "はんたい",
-        "romaji": "hantai",
-        "meaning": "pertentangan; kebalikan"
-      },
-      {
-        "kanji": "賛成",
-        "kana": "さんせい",
-        "romaji": "sansei",
-        "meaning": "persetujuan; setuju"
-      },
-      {
         "kanji": "反省",
         "kana": "はんせい",
         "romaji": "hansei",
         "meaning": "introspeksi; evaluasi diri"
-      },
-      {
-        "kanji": "判断",
-        "kana": "はんだん",
-        "romaji": "handan",
-        "meaning": "penilaian; keputusan"
-      },
-      {
-        "kanji": "評価",
-        "kana": "ひょうか",
-        "romaji": "hyouka",
-        "meaning": "penilaian; evaluasi"
       },
       {
         "kanji": "確認",
@@ -9174,12 +9084,6 @@
         "meaning": "penjelasan"
       },
       {
-        "kanji": "提案",
-        "kana": "ていあん",
-        "romaji": "teian",
-        "meaning": "usulan; proposal"
-      },
-      {
         "kanji": "意見",
         "kana": "いけん",
         "romaji": "iken",
@@ -9190,12 +9094,6 @@
         "kana": "じょうほう",
         "romaji": "jouhou",
         "meaning": "informasi"
-      },
-      {
-        "kanji": "知識",
-        "kana": "ちしき",
-        "romaji": "chishiki",
-        "meaning": "pengetahuan"
       },
       {
         "kanji": "経験",
@@ -9210,22 +9108,10 @@
         "meaning": "usaha; upaya"
       },
       {
-        "kanji": "成功",
-        "kana": "せいこう",
-        "romaji": "seikou",
-        "meaning": "keberhasilan"
-      },
-      {
         "kanji": "失敗",
         "kana": "しっぱい",
         "romaji": "shippai",
         "meaning": "kegagalan"
-      },
-      {
-        "kanji": "成績",
-        "kana": "せいせき",
-        "romaji": "seiseki",
-        "meaning": "hasil; nilai (ujian/kerja)"
       },
       {
         "kanji": "集中",
@@ -9246,70 +9132,16 @@
         "meaning": "rencana; jadwal"
       },
       {
-        "kanji": "計画",
-        "kana": "けいかく",
-        "romaji": "keikaku",
-        "meaning": "rencana; perencanaan"
-      },
-      {
-        "kanji": "変更",
-        "kana": "へんこう",
-        "romaji": "henkou",
-        "meaning": "perubahan; pengubahan"
-      },
-      {
         "kanji": "対応",
         "kana": "たいおう",
         "romaji": "taiou",
         "meaning": "penanganan; tanggapan"
       },
       {
-        "kanji": "解決",
-        "kana": "かいけつ",
-        "romaji": "kaiketsu",
-        "meaning": "penyelesaian; pemecahan"
-      },
-      {
-        "kanji": "改善",
-        "kana": "かいぜん",
-        "romaji": "kaizen",
-        "meaning": "perbaikan; pembenahan"
-      },
-      {
-        "kanji": "発生",
-        "kana": "はっせい",
-        "romaji": "hassei",
-        "meaning": "terjadinya; munculnya"
-      },
-      {
-        "kanji": "増加",
-        "kana": "ぞうか",
-        "romaji": "zouka",
-        "meaning": "peningkatan; kenaikan"
-      },
-      {
-        "kanji": "減少",
-        "kana": "げんしょう",
-        "romaji": "genshou",
-        "meaning": "penurunan; pengurangan"
-      },
-      {
-        "kanji": "変化",
-        "kana": "へんか",
-        "romaji": "henka",
-        "meaning": "perubahan"
-      },
-      {
         "kanji": "傾向",
         "kana": "けいこう",
         "romaji": "keikou",
         "meaning": "kecenderungan; tren"
-      },
-      {
-        "kanji": "可能性",
-        "kana": "かのうせい",
-        "romaji": "kanousei",
-        "meaning": "kemungkinan; potensi"
       },
       {
         "kanji": "十分",
@@ -9328,18 +9160,6 @@
         "kana": "むり",
         "romaji": "muri",
         "meaning": "tidak mungkin; memaksakan diri"
-      },
-      {
-        "kanji": "適切",
-        "kana": "てきせつ",
-        "romaji": "tekisetsu",
-        "meaning": "tepat; sesuai"
-      },
-      {
-        "kanji": "正確",
-        "kana": "せいかく",
-        "romaji": "seikaku",
-        "meaning": "akurat; tepat"
       },
       {
         "kanji": "複雑",
@@ -9424,6 +9244,186 @@
         "kana": "すこしも",
         "romaji": "sukoshimo",
         "meaning": "sedikit pun tidak (dengan negatif)"
+      },
+      {
+        "kanji": "省略",
+        "kana": "しょうりゃく",
+        "romaji": "shouryaku",
+        "meaning": "penghilangan; penyingkatan"
+      },
+      {
+        "kanji": "手配",
+        "kana": "てはい",
+        "romaji": "tehai",
+        "meaning": "pengaturan; persiapan"
+      },
+      {
+        "kanji": "余裕",
+        "kana": "よゆう",
+        "romaji": "yoyuu",
+        "meaning": "kelonggaran; waktu luang"
+      },
+      {
+        "kanji": "余分",
+        "kana": "よぶん",
+        "romaji": "yobun",
+        "meaning": "kelebihan; tambahan yang tidak diperlukan"
+      },
+      {
+        "kanji": "非常",
+        "kana": "ひじょう",
+        "romaji": "hijou",
+        "meaning": "luar biasa; sangat"
+      },
+      {
+        "kanji": "通常",
+        "kana": "つうじょう",
+        "romaji": "tsuujou",
+        "meaning": "biasanya; keadaan normal"
+      },
+      {
+        "kanji": "記録",
+        "kana": "きろく",
+        "romaji": "kiroku",
+        "meaning": "catatan; rekaman"
+      },
+      {
+        "kanji": "順序",
+        "kana": "じゅんじょ",
+        "romaji": "junjo",
+        "meaning": "urutan; susunan"
+      },
+      {
+        "kanji": "過程",
+        "kana": "かてい",
+        "romaji": "katei",
+        "meaning": "proses; tahapan"
+      },
+      {
+        "kanji": "段階",
+        "kana": "だんかい",
+        "romaji": "dankai",
+        "meaning": "tahap; tingkatan"
+      },
+      {
+        "kanji": "手間",
+        "kana": "てま",
+        "romaji": "tema",
+        "meaning": "waktu dan tenaga; kerepotan"
+      },
+      {
+        "kanji": "効率",
+        "kana": "こうりつ",
+        "romaji": "kouritsu",
+        "meaning": "efisiensi"
+      },
+      {
+        "kanji": "損失",
+        "kana": "そんしつ",
+        "romaji": "sonshitsu",
+        "meaning": "kehilangan; kerugian"
+      },
+      {
+        "kanji": "収益",
+        "kana": "しゅうえき",
+        "romaji": "shuueki",
+        "meaning": "pendapatan; keuntungan"
+      },
+      {
+        "kanji": "財産",
+        "kana": "ざいさん",
+        "romaji": "zaisan",
+        "meaning": "harta; kekayaan"
+      },
+      {
+        "kanji": "税金",
+        "kana": "ぜいきん",
+        "romaji": "zeikin",
+        "meaning": "pajak"
+      },
+      {
+        "kanji": "保険",
+        "kana": "ほけん",
+        "romaji": "hoken",
+        "meaning": "asuransi"
+      },
+      {
+        "kanji": "申請",
+        "kana": "しんせい",
+        "romaji": "shinsei",
+        "meaning": "permohonan; pengajuan resmi"
+      },
+      {
+        "kanji": "支援",
+        "kana": "しえん",
+        "romaji": "shien",
+        "meaning": "dukungan; bantuan"
+      },
+      {
+        "kanji": "対立",
+        "kana": "たいりつ",
+        "romaji": "tairitsu",
+        "meaning": "pertentangan; konflik"
+      },
+      {
+        "kanji": "競争",
+        "kana": "きょうそう",
+        "romaji": "kyousou",
+        "meaning": "persaingan"
+      },
+      {
+        "kanji": "協議",
+        "kana": "きょうぎ",
+        "romaji": "kyougi",
+        "meaning": "musyawarah; pembahasan bersama"
+      },
+      {
+        "kanji": "行動",
+        "kana": "こうどう",
+        "romaji": "koudou",
+        "meaning": "tindakan; perilaku"
+      },
+      {
+        "kanji": "姿勢",
+        "kana": "しせい",
+        "romaji": "shisei",
+        "meaning": "sikap; postur"
+      },
+      {
+        "kanji": "反応",
+        "kana": "はんのう",
+        "romaji": "hannou",
+        "meaning": "reaksi; tanggapan"
+      },
+      {
+        "kanji": "感覚",
+        "kana": "かんかく",
+        "romaji": "kankaku",
+        "meaning": "indra; perasaan"
+      },
+      {
+        "kanji": "原則",
+        "kana": "げんそく",
+        "romaji": "gensoku",
+        "meaning": "prinsip; aturan dasar"
+      },
+      {
+        "kanji": "法則",
+        "kana": "ほうそく",
+        "romaji": "housoku",
+        "meaning": "hukum; kaidah"
+      },
+      {
+        "kanji": "規模",
+        "kana": "きぼ",
+        "romaji": "kibo",
+        "meaning": "skala; ukuran"
+      },
+      {
+        "kanji": "適用",
+        "kana": "てきよう",
+        "romaji": "tekiyou",
+        "meaning": "penerapan; aplikasi aturan"
       }
     ]
   }
