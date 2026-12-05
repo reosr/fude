@@ -12402,5 +12402,501 @@
         "meaning": "aliran; arus; jalannya suatu proses"
       }
     ]
+  },
+  {
+    "bab": 15,
+    "level": "N3",
+    "title": "Kosakata N3 7: Pekerjaan, Ekspresi, dan Informasi",
+    "tips": "Paket ini menggabungkan kata kerja dan kata benda untuk membicarakan kegiatan, proses, informasi, dan interaksi sosial. Perhatikan kata berpasangan seperti 放す dan 離す: bacaannya sama, tetapi penulisannya dan nuansa pemakaiannya berbeda.",
+    "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "望む",
+        "kana": "のぞむ",
+        "romaji": "nozomu",
+        "meaning": "menginginkan; berharap"
+      },
+      {
+        "kanji": "後",
+        "kana": "のち",
+        "romaji": "nochi",
+        "meaning": "setelah itu; kemudian; kelak"
+      },
+      {
+        "kanji": "ノック",
+        "kana": "ノック",
+        "romaji": "nokku",
+        "meaning": "ketukan; mengetuk"
+      },
+      {
+        "kanji": "伸ばす",
+        "kana": "のばす",
+        "romaji": "nobasu",
+        "meaning": "memanjangkan; mengembangkan; meregangkan"
+      },
+      {
+        "kanji": "昇る",
+        "kana": "のぼる",
+        "romaji": "noboru",
+        "meaning": "naik; terbit; mendaki"
+      },
+      {
+        "kanji": "のんびり",
+        "kana": "のんびり",
+        "romaji": "nonbiri",
+        "meaning": "santai; tanpa terburu-buru"
+      },
+      {
+        "kanji": "場",
+        "kana": "ば",
+        "romaji": "ba",
+        "meaning": "tempat; lokasi; bidang"
+      },
+      {
+        "kanji": "パーセント",
+        "kana": "パーセント",
+        "romaji": "paasento",
+        "meaning": "persen"
+      },
+      {
+        "kanji": "配達",
+        "kana": "はいたつ",
+        "romaji": "haitatsu",
+        "meaning": "pengantaran; pengiriman"
+      },
+      {
+        "kanji": "俳優",
+        "kana": "はいゆう",
+        "romaji": "haiyuu",
+        "meaning": "aktor; pemeran"
+      },
+      {
+        "kanji": "パイロット",
+        "kana": "パイロット",
+        "romaji": "pairotto",
+        "meaning": "pilot"
+      },
+      {
+        "kanji": "博士",
+        "kana": "はかせ",
+        "romaji": "hakase",
+        "meaning": "doktor; gelar doktor"
+      },
+      {
+        "kanji": "計る",
+        "kana": "はかる",
+        "romaji": "hakaru",
+        "meaning": "mengukur; menakar"
+      },
+      {
+        "kanji": "拍手",
+        "kana": "はくしゅ",
+        "romaji": "hakushu",
+        "meaning": "tepuk tangan"
+      },
+      {
+        "kanji": "莫大",
+        "kana": "ばくだい",
+        "romaji": "bakudai",
+        "meaning": "sangat besar; luar biasa banyak"
+      },
+      {
+        "kanji": "博物館",
+        "kana": "はくぶつかん",
+        "romaji": "hakubutsukan",
+        "meaning": "museum"
+      },
+      {
+        "kanji": "端",
+        "kana": "はし",
+        "romaji": "hashi",
+        "meaning": "ujung; tepi"
+      },
+      {
+        "kanji": "始まり",
+        "kana": "はじまり",
+        "romaji": "hajimari",
+        "meaning": "awal; permulaan"
+      },
+      {
+        "kanji": "外す",
+        "kana": "はずす",
+        "romaji": "hazusu",
+        "meaning": "melepas; mengeluarkan"
+      },
+      {
+        "kanji": "旗",
+        "kana": "はた",
+        "romaji": "hata",
+        "meaning": "bendera"
+      },
+      {
+        "kanji": "畑",
+        "kana": "はたけ",
+        "romaji": "hatake",
+        "meaning": "ladang; kebun"
+      },
+      {
+        "kanji": "働き",
+        "kana": "はたらき",
+        "romaji": "hataraki",
+        "meaning": "pekerjaan; fungsi; kinerja"
+      },
+      {
+        "kanji": "発見",
+        "kana": "はっけん",
+        "romaji": "hakken",
+        "meaning": "penemuan; menemukan"
+      },
+      {
+        "kanji": "発車",
+        "kana": "はっしゃ",
+        "romaji": "hassha",
+        "meaning": "keberangkatan kendaraan"
+      },
+      {
+        "kanji": "話し合う",
+        "kana": "はなしあう",
+        "romaji": "hanashiau",
+        "meaning": "berdiskusi; membicarakan bersama"
+      },
+      {
+        "kanji": "放す",
+        "kana": "はなす",
+        "romaji": "hanasu",
+        "meaning": "melepaskan; membebaskan"
+      },
+      {
+        "kanji": "離す",
+        "kana": "はなす",
+        "romaji": "hanasu",
+        "meaning": "memisahkan; menjauhkan"
+      },
+      {
+        "kanji": "離れる",
+        "kana": "はなれる",
+        "romaji": "hanareru",
+        "meaning": "terpisah; menjauh; meninggalkan"
+      },
+      {
+        "kanji": "幅",
+        "kana": "はば",
+        "romaji": "haba",
+        "meaning": "lebar; luas bentang"
+      },
+      {
+        "kanji": "省く",
+        "kana": "はぶく",
+        "romaji": "habuku",
+        "meaning": "menghilangkan; meniadakan; menyingkat"
+      },
+      {
+        "kanji": "場面",
+        "kana": "ばめん",
+        "romaji": "bamen",
+        "meaning": "adegan; situasi; suasana"
+      },
+      {
+        "kanji": "番",
+        "kana": "ばん",
+        "romaji": "ban",
+        "meaning": "nomor urut; giliran"
+      },
+      {
+        "kanji": "反抗",
+        "kana": "はんこう",
+        "romaji": "hankou",
+        "meaning": "perlawanan; pembangkangan"
+      },
+      {
+        "kanji": "販売",
+        "kana": "はんばい",
+        "romaji": "hanbai",
+        "meaning": "penjualan; pemasaran"
+      },
+      {
+        "kanji": "灯",
+        "kana": "ひ",
+        "romaji": "hi",
+        "meaning": "cahaya; lampu"
+      },
+      {
+        "kanji": "ピクニック",
+        "kana": "ピクニック",
+        "romaji": "pikunikku",
+        "meaning": "piknik"
+      },
+      {
+        "kanji": "飛行",
+        "kana": "ひこう",
+        "romaji": "hikou",
+        "meaning": "penerbangan; terbang"
+      },
+      {
+        "kanji": "びっくり",
+        "kana": "びっくり",
+        "romaji": "bikkuri",
+        "meaning": "terkejut; kaget"
+      },
+      {
+        "kanji": "引っ張る",
+        "kana": "ひっぱる",
+        "romaji": "hipparu",
+        "meaning": "menarik; meregangkan"
+      },
+      {
+        "kanji": "否定",
+        "kana": "ひてい",
+        "romaji": "hitei",
+        "meaning": "penyangkalan; penolakan"
+      },
+      {
+        "kanji": "ビデオ",
+        "kana": "ビデオ",
+        "romaji": "bideo",
+        "meaning": "video; rekaman video"
+      },
+      {
+        "kanji": "人込み",
+        "kana": "ひとごみ",
+        "romaji": "hitogomi",
+        "meaning": "kerumunan orang"
+      },
+      {
+        "kanji": "等しい",
+        "kana": "ひとしい",
+        "romaji": "hitoshii",
+        "meaning": "sama; setara"
+      },
+      {
+        "kanji": "独り",
+        "kana": "ひとり",
+        "romaji": "hitori",
+        "meaning": "sendirian; seorang diri"
+      },
+      {
+        "kanji": "一人一人",
+        "kana": "ひとりひとり",
+        "romaji": "hitorihitori",
+        "meaning": "setiap orang; satu per satu"
+      },
+      {
+        "kanji": "秘密",
+        "kana": "ひみつ",
+        "romaji": "himitsu",
+        "meaning": "rahasia"
+      },
+      {
+        "kanji": "微妙",
+        "kana": "びみょう",
+        "romaji": "bimyou",
+        "meaning": "halus; samar; sulit dibedakan"
+      },
+      {
+        "kanji": "表",
+        "kana": "ひょう",
+        "romaji": "hyou",
+        "meaning": "tabel; daftar; bagan"
+      },
+      {
+        "kanji": "秒",
+        "kana": "びょう",
+        "romaji": "byou",
+        "meaning": "detik"
+      },
+      {
+        "kanji": "平等",
+        "kana": "びょうどう",
+        "romaji": "byoudou",
+        "meaning": "kesetaraan; keadilan"
+      },
+      {
+        "kanji": "表面",
+        "kana": "ひょうめん",
+        "romaji": "hyoumen",
+        "meaning": "permukaan; sisi luar"
+      },
+      {
+        "kanji": "広がる",
+        "kana": "ひろがる",
+        "romaji": "hirogaru",
+        "meaning": "menyebar; meluas"
+      },
+      {
+        "kanji": "風景",
+        "kana": "ふうけい",
+        "romaji": "fuukei",
+        "meaning": "pemandangan; lanskap"
+      },
+      {
+        "kanji": "服装",
+        "kana": "ふくそう",
+        "romaji": "fukusou",
+        "meaning": "pakaian; busana"
+      },
+      {
+        "kanji": "含む",
+        "kana": "ふくむ",
+        "romaji": "fukumu",
+        "meaning": "mencakup; mengandung"
+      },
+      {
+        "kanji": "無事",
+        "kana": "ぶじ",
+        "romaji": "buji",
+        "meaning": "selamat; tanpa masalah"
+      },
+      {
+        "kanji": "不自由",
+        "kana": "ふじゆう",
+        "romaji": "fujiyuu",
+        "meaning": "tidak leluasa; keterbatasan; ketidaknyamanan"
+      },
+      {
+        "kanji": "不正",
+        "kana": "ふせい",
+        "romaji": "fusei",
+        "meaning": "ketidakadilan; kecurangan"
+      },
+      {
+        "kanji": "舞台",
+        "kana": "ぶたい",
+        "romaji": "butai",
+        "meaning": "panggung; pentas"
+      },
+      {
+        "kanji": "双子",
+        "kana": "ふたご",
+        "romaji": "futago",
+        "meaning": "anak kembar; sepasang kembar"
+      },
+      {
+        "kanji": "普段",
+        "kana": "ふだん",
+        "romaji": "fudan",
+        "meaning": "biasanya; sehari-hari"
+      },
+      {
+        "kanji": "物質",
+        "kana": "ぶっしつ",
+        "romaji": "busshitsu",
+        "meaning": "materi; zat"
+      },
+      {
+        "kanji": "物理",
+        "kana": "ぶつり",
+        "romaji": "butsuri",
+        "meaning": "fisika"
+      },
+      {
+        "kanji": "筆",
+        "kana": "ふで",
+        "romaji": "fude",
+        "meaning": "kuas tulis; kuas kaligrafi"
+      },
+      {
+        "kanji": "ふと",
+        "kana": "ふと",
+        "romaji": "futo",
+        "meaning": "tiba-tiba; tanpa sengaja"
+      },
+      {
+        "kanji": "部分",
+        "kana": "ぶぶん",
+        "romaji": "bubun",
+        "meaning": "bagian; sebagian"
+      },
+      {
+        "kanji": "プラス",
+        "kana": "プラス",
+        "romaji": "purasu",
+        "meaning": "plus; tambahan; nilai positif"
+      },
+      {
+        "kanji": "プラン",
+        "kana": "プラン",
+        "romaji": "puran",
+        "meaning": "rencana; rancangan"
+      },
+      {
+        "kanji": "不利",
+        "kana": "ふり",
+        "romaji": "furi",
+        "meaning": "kerugian; posisi yang tidak menguntungkan"
+      },
+      {
+        "kanji": "振る",
+        "kana": "ふる",
+        "romaji": "furu",
+        "meaning": "melambaikan; menggoyangkan"
+      },
+      {
+        "kanji": "震える",
+        "kana": "ふるえる",
+        "romaji": "furueru",
+        "meaning": "gemetar; bergetar"
+      },
+      {
+        "kanji": "ブレーキ",
+        "kana": "ブレーキ",
+        "romaji": "bureeki",
+        "meaning": "rem"
+      },
+      {
+        "kanji": "触れる",
+        "kana": "ふれる",
+        "romaji": "fureru",
+        "meaning": "menyentuh; menyinggung suatu topik"
+      },
+      {
+        "kanji": "プロ",
+        "kana": "プロ",
+        "romaji": "puro",
+        "meaning": "profesional; ahli"
+      },
+      {
+        "kanji": "分",
+        "kana": "ぶん",
+        "romaji": "bun",
+        "meaning": "bagian; porsi"
+      },
+      {
+        "kanji": "文",
+        "kana": "ぶん",
+        "romaji": "bun",
+        "meaning": "kalimat; tulisan"
+      },
+      {
+        "kanji": "雰囲気",
+        "kana": "ふんいき",
+        "romaji": "fun'iki",
+        "meaning": "suasana; atmosfer"
+      },
+      {
+        "kanji": "分析",
+        "kana": "ぶんせき",
+        "romaji": "bunseki",
+        "meaning": "analisis; menganalisis"
+      },
+      {
+        "kanji": "文明",
+        "kana": "ぶんめい",
+        "romaji": "bunmei",
+        "meaning": "peradaban"
+      },
+      {
+        "kanji": "平均",
+        "kana": "へいきん",
+        "romaji": "heikin",
+        "meaning": "rata-rata; rerata"
+      },
+      {
+        "kanji": "方",
+        "kana": "ほう",
+        "romaji": "hou",
+        "meaning": "sisi; arah; pihak"
+      }
+    ]
   }
 ]
