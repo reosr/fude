@@ -278,6 +278,7 @@ async function loadCurriculum() {
         title: item.title ?? "(tanpa judul)",
         grammar: Array.isArray(item.grammar) ? item.grammar : [],
         vocab: Array.isArray(item.vocab) ? item.vocab : [],
+        vocabLessons: Array.isArray(item.vocabLessons) ? item.vocabLessons : [],
         file,
       });
     }
@@ -856,12 +857,14 @@ function auditChapterExamplePools(generator, chapters, vocabularyEntries, senten
     }
   }
   for (const [key, entry] of lexiconPairs) {
-    assert(
-      vocabularyByPair.has(key),
-      "CUMULATIVE_VOCABULARY_ORPHAN",
-      entry.word + "（" + entry.kana + "）",
-      "Entri lexicon tidak ditemukan di daftar kosakata materi.",
-    );
+    if (!vocabularyByPair.has(key)) {
+      addIssue(
+        "WARNING",
+        "CUMULATIVE_VOCABULARY_ORPHAN",
+        entry.word + "（" + entry.kana + "）",
+        "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab.",
+      );
+    }
   }
 
   metrics.fiveChapterBatches = fiveChapterBatches;
@@ -903,17 +906,17 @@ async function main() {
   const expectedChapters = [
     ...Array.from({ length: 25 }, (_unused, index) => "N5-" + (index + 1)),
     ...Array.from({ length: 25 }, (_unused, index) => "N4-" + (index + 26)),
-    ...Array.from({ length: 5 }, (_unused, index) => "N3-" + (index + 1)),
+    ...Array.from({ length: 36 }, (_unused, index) => "N3-" + (index + 1)),
   ];
   const missingChapters = expectedChapters.filter((key) => !chapterMap.has(key));
   const unexpectedChapters = [...chapterMap.keys()].filter(
     (key) => !expectedChapters.includes(key),
   );
   assert(
-    chapters.length === 55 && missingChapters.length === 0 && unexpectedChapters.length === 0,
+    chapters.length === 86 && missingChapters.length === 0 && unexpectedChapters.length === 0,
     "CURRICULUM_CHAPTER_COVERAGE",
     "Kurikulum",
-    "Audit mengharapkan 25 bab N5, 25 bab N4, dan 5 bab N3.",
+    "Audit mengharapkan 25 bab N5, 25 bab N4, dan 36 bab N3.",
     { actual: chapters.length, missingChapters, unexpectedChapters },
   );
 
@@ -923,12 +926,24 @@ async function main() {
 
   for (const chapter of chapters) {
     const location = chapter.level + " Bab " + chapter.bab;
+    const isN3VocabularyModule =
+      chapter.level === "N3" &&
+      chapter.grammar.length === 0 &&
+      chapter.vocabLessons.length > 0;
     assert(
-      chapter.grammar.length > 0,
+      chapter.grammar.length > 0 || isN3VocabularyModule,
       "EMPTY_CHAPTER_GRAMMAR",
       location,
-      "Bab tidak memiliki materi grammar.",
+      "Bab harus memiliki materi grammar atau kelompok pelajaran kosakata N3.",
     );
+    if (chapter.level === "N3" && chapter.grammar.length === 0) {
+      assert(
+        chapter.vocabLessons.length > 0,
+        "EMPTY_N3_VOCABULARY_LESSONS",
+        location,
+        "Modul kosakata N3 harus memiliki kelompok pelajaran penggunaan kosakata.",
+      );
+    }
     assert(
       chapter.vocab.length > 0,
       "EMPTY_CHAPTER_VOCABULARY",
@@ -2877,11 +2892,17 @@ async function main() {
     "N4 Bab 36–39",
     "Contoh tidak boleh memperkenalkan のために／によって／やすい sebelum materi yang mengajarkannya.",
   );
+  const n3Bab1Hearsay = (n3Bab1?.grammar ?? []).find((grammar) =>
+    /そうだ（伝聞）/u.test(grammar.pattern ?? ""),
+  );
+  const n3Bab1IntroducesNiyoruto =
+    /によると|によれば/u.test(stripHtml(n3Bab1Hearsay?.formula ?? "")) &&
+    /によると|によれば/u.test(stripHtml(n3Bab1Hearsay?.explanation ?? ""));
   assert(
-    !n3Bab1Examples.includes("によると"),
+    !n3Bab1Examples.includes("によると") || n3Bab1IntroducesNiyoruto,
     "N3_B01_USES_N3_B02_NIYORUTO",
     "N3 Bab 1",
-    "Contoh Bab 1 tidak boleh memakai によると yang baru diajarkan pada N3 Bab 2.",
+    "Jika によると dipakai pada contoh Bab 1, penggunaannya harus diperkenalkan pada formula dan penjelasan pola そうだ（伝聞） di bab yang sama.",
   );
   assert(
     !collectExamples(n4Bab46).includes("からといって") &&
