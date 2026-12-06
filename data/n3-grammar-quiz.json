@@ -1290,16 +1290,16 @@
       {
         "id": "b56-g4",
         "type": "grammar",
-        "question": "Pola ばよかった digunakan untuk menyatakan penyesalan atas tindakan masa lalu.",
-        "sentence": "もっと早く家を出（ ___ ）よかった。",
-        "answer": "れば",
+        "question": "～たらどうですか digunakan untuk memberikan saran kepada orang lain sebagai salah satu pilihan. Lengkapi kalimat berikut.",
+        "sentence": "少し疲れているなら、早く帰っ（ ___ ）。",
+        "answer": "たらどうですか",
         "options": [
-          "れば",
-          "って",
-          "たら",
-          "ように"
+          "たらどうですか",
+          "てもかまいません",
+          "てごらん",
+          "つつある"
         ],
-        "explanation": "出る berubah ke bentuk-ば yaitu 出れば, sehingga 出ればよかった berarti 'seharusnya berangkat lebih awal'."
+        "explanation": "Kata kerja bentuk-たら + どうですか digunakan untuk menyarankan suatu tindakan: 'bagaimana kalau ...?' Pola ini memberi saran kepada lawan bicara, bukan meminta saran untuk diri sendiri."
       },
       {
         "id": "b56-g5",
@@ -1416,30 +1416,30 @@
       {
         "id": "b56-g13",
         "type": "grammar",
-        "question": "Pilih pola yang menunjukkan bahwa tindakan berisiko menimbulkan akibat yang tidak diinginkan.",
-        "sentence": "個人情報を公開すると、思わぬトラブルを招き（ ___ ）。",
-        "answer": "かねない",
+        "question": "～てまで menyatakan bahwa seseorang sampai melakukan sesuatu yang jauh／berlebihan demi tujuan tertentu. Lengkapi kalimat berikut.",
+        "sentence": "健康を犠牲にし（ ___ ）、その仕事を続ける必要はない。",
+        "answer": "てまで",
         "options": [
-          "かねない",
-          "かねます",
-          "たがります",
-          "ばよかった"
+          "てまで",
+          "ながらも",
+          "つつある",
+          "ずに"
         ],
-        "explanation": "招きかねない menyatakan kemungkinan buruk yang perlu diwaspadai. Berbeda dari かねる yang berarti sulit atau tidak dapat melakukan sesuatu."
+        "explanation": "～てまで menekankan tindakan yang sampai dilakukan meskipun harus mengorbankan atau melewati batas tertentu. Kalimat ini menyatakan bahwa seseorang tidak perlu sampai mengorbankan kesehatan demi pekerjaan."
       },
       {
         "id": "b56-g14",
         "type": "grammar",
-        "question": "Lengkapi pola ないことには untuk menyatakan bahwa penilaian tidak dapat dilakukan sebelum suatu syarat terpenuhi.",
-        "sentence": "実物を見（ ___ ）、品質を判断できません。",
-        "answer": "ないことには",
+        "question": "～ながらも menyatakan bahwa keadaan kedua tetap terjadi meskipun ada keadaan yang bertentangan. Lengkapi kalimat berikut.",
+        "sentence": "彼は不安を感じ（ ___ ）、新しい仕事に挑戦した。",
+        "answer": "ながらも",
         "options": [
-          "ないことには",
+          "ながらも",
+          "場合は",
           "たところで",
-          "る一方で",
-          "たばかりで"
+          "おそれがある"
         ],
-        "explanation": "見ないことには berarti 'kalau belum melihatnya sendiri'. Pola ini biasanya diikuti klausa negatif seperti 判断できません."
+        "explanation": "Batang bentuk-ます + ながらも menyatakan konsesi: meskipun merasa cemas, dia tetap mencoba pekerjaan baru."
       },
       {
         "id": "b56-g15",
