@@ -5349,5 +5349,220 @@
         "explanation": "録画する（ろくがする）berarti merekam video, berbeda dari 録音する yang merekam suara."
       }
     ]
+  },
+  {
+    "bab": 74,
+    "questions": [
+      {
+        "id": "b74-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti festival budaya sekolah.",
+        "sentence": "学校の（ ___ ）では、学生たちが作品を展示します。",
+        "answer": "文化祭",
+        "options": [
+          "文化祭",
+          "展覧会",
+          "競技",
+          "試合"
+        ],
+        "explanation": "文化祭（ぶんかさい）adalah festival budaya, biasanya diselenggarakan oleh sekolah."
+      },
+      {
+        "id": "b74-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tiket masuk.",
+        "sentence": "（ ___ ）は、入口で買うことができます。",
+        "answer": "入場券",
+        "options": [
+          "入場券",
+          "記念品",
+          "道具",
+          "得点"
+        ],
+        "explanation": "入場券（にゅうじょうけん）adalah tiket untuk masuk ke suatu tempat atau acara."
+      },
+      {
+        "id": "b74-v3",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti tampil dalam sebuah program atau acara.",
+        "sentence": "あの役者は、新しいドラマに（ ___ ）します。",
+        "answer": "出演",
+        "options": [
+          "出演",
+          "出場",
+          "展示",
+          "観戦"
+        ],
+        "explanation": "出演する（しゅつえんする）berarti tampil sebagai pengisi acara, program, drama, atau pertunjukan."
+      },
+      {
+        "id": "b74-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti aktor atau pemain peran.",
+        "sentence": "あの（ ___ ）は、新しいドラマに出演します。",
+        "answer": "役者",
+        "options": [
+          "役者",
+          "監督",
+          "審査員",
+          "出演者"
+        ],
+        "explanation": "役者（やくしゃ）adalah aktor atau orang yang memainkan suatu peran."
+      },
+      {
+        "id": "b74-v5",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memandu jalannya acara.",
+        "sentence": "兄は学校のイベントで（ ___ ）をします。",
+        "answer": "司会",
+        "options": [
+          "司会",
+          "対戦",
+          "審査",
+          "撮影"
+        ],
+        "explanation": "司会する（しかいする）berarti menjadi pembawa acara atau memandu acara."
+      },
+      {
+        "id": "b74-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti museum seni rupa.",
+        "sentence": "この（ ___ ）では、地元の画家の作品を展示しています。",
+        "answer": "美術館",
+        "options": [
+          "美術館",
+          "競技場",
+          "会場",
+          "展覧会"
+        ],
+        "explanation": "美術館（びじゅつかん）adalah museum yang menampilkan karya seni rupa."
+      },
+      {
+        "id": "b74-v7",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menikmati dan mengapresiasi karya seni.",
+        "sentence": "静かな部屋で絵を（ ___ ）すると、細かい部分まで楽しめます。",
+        "answer": "鑑賞",
+        "options": [
+          "鑑賞",
+          "観覧",
+          "観戦",
+          "撮影"
+        ],
+        "explanation": "鑑賞する（かんしょうする）berarti menikmati dan mengapresiasi karya seni."
+      },
+      {
+        "id": "b74-v8",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memotret atau mengambil gambar.",
+        "sentence": "展示品を（ ___ ）する前に、係の人に確認してください。",
+        "answer": "撮影",
+        "options": [
+          "撮影",
+          "展示",
+          "表彰",
+          "出演"
+        ],
+        "explanation": "撮影する（さつえいする）berarti mengambil foto atau merekam gambar."
+      },
+      {
+        "id": "b74-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti cabang atau kegiatan olahraga yang diperlombakan.",
+        "sentence": "（ ___ ）によって、必要な道具や練習方法が違います。",
+        "answer": "競技",
+        "options": [
+          "競技",
+          "趣味",
+          "種目",
+          "芸能"
+        ],
+        "explanation": "競技（きょうぎ）adalah kegiatan atau cabang yang dipertandingkan."
+      },
+      {
+        "id": "b74-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pertandingan.",
+        "sentence": "昨日の（ ___ ）は、最後まで結果が分かりませんでした。",
+        "answer": "試合",
+        "options": [
+          "試合",
+          "発表会",
+          "展覧会",
+          "文化祭"
+        ],
+        "explanation": "試合（しあい）berarti pertandingan antara pemain atau tim."
+      },
+      {
+        "id": "b74-v11",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menonton pertandingan olahraga.",
+        "sentence": "大きな競技場でサッカーの試合を（ ___ ）しました。",
+        "answer": "観戦",
+        "options": [
+          "観戦",
+          "観覧",
+          "鑑賞",
+          "出演"
+        ],
+        "explanation": "観戦する（かんせんする）khusus digunakan untuk menonton pertandingan olahraga."
+      },
+      {
+        "id": "b74-v12",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti ikut serta sebagai peserta dalam kompetisi.",
+        "sentence": "今年、姉は県の大会に（ ___ ）します。",
+        "answer": "出場",
+        "options": [
+          "出場",
+          "出演",
+          "表彰",
+          "展示"
+        ],
+        "explanation": "出場する（しゅつじょうする）berarti mengikuti pertandingan atau kompetisi sebagai peserta."
+      },
+      {
+        "id": "b74-v13",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti bertanding melawan pihak lain.",
+        "sentence": "決勝で、地元のチームと強いチームが（ ___ ）しました。",
+        "answer": "対戦",
+        "options": [
+          "対戦",
+          "審査",
+          "司会",
+          "撮影"
+        ],
+        "explanation": "対戦する（たいせんする）berarti berhadapan sebagai lawan dalam pertandingan."
+      },
+      {
+        "id": "b74-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti juri atau anggota penilai.",
+        "sentence": "作品は、専門家の（ ___ ）によって審査されます。",
+        "answer": "審査員",
+        "options": [
+          "審査員",
+          "出演者",
+          "役者",
+          "監督"
+        ],
+        "explanation": "審査員（しんさいん）adalah orang yang bertugas menilai karya atau penampilan."
+      },
+      {
+        "id": "b74-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti suvenir atau barang kenang-kenangan.",
+        "sentence": "入賞した人には、小さな（ ___ ）をプレゼントします。",
+        "answer": "記念品",
+        "options": [
+          "記念品",
+          "入場券",
+          "道具",
+          "得点"
+        ],
+        "explanation": "記念品（きねんひん）adalah benda yang diberikan atau disimpan sebagai kenang-kenangan."
+      }
+    ]
   }
 ]
