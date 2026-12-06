@@ -5779,5 +5779,220 @@
         "explanation": "漁獲量（ぎょかくりょう）adalah jumlah ikan atau hasil laut yang berhasil ditangkap."
       }
     ]
+  },
+  {
+    "bab": 76,
+    "questions": [
+      {
+        "id": "b76-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti arsitek.",
+        "sentence": "（ ___ ）が、家の設計図を作りました。",
+        "answer": "建築家",
+        "options": [
+          "建築家",
+          "管理人",
+          "工務店",
+          "建材"
+        ],
+        "explanation": "建築家（けんちくか）adalah orang yang merancang bangunan."
+      },
+      {
+        "id": "b76-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti gambar rancangan atau cetak biru.",
+        "sentence": "工事を始める前に、（ ___ ）を確認してください。",
+        "answer": "設計図",
+        "options": [
+          "設計図",
+          "敷地",
+          "建築",
+          "建材"
+        ],
+        "explanation": "設計図（せっけいず）adalah gambar yang menunjukkan rancangan teknis suatu bangunan."
+      },
+      {
+        "id": "b76-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti balok penyangga horizontal pada bangunan.",
+        "sentence": "天井の中には、建物を支える（ ___ ）があります。",
+        "answer": "梁",
+        "options": [
+          "梁",
+          "柱",
+          "建材",
+          "敷金"
+        ],
+        "explanation": "梁（はり）adalah balok yang membantu menopang struktur bangunan."
+      },
+      {
+        "id": "b76-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kemampuan mengurangi perpindahan panas.",
+        "sentence": "この家は（ ___ ）性能が高く、冬でも室内が暖かいです。",
+        "answer": "断熱",
+        "options": [
+          "断熱",
+          "防音",
+          "防水",
+          "耐震"
+        ],
+        "explanation": "断熱（だんねつ）berkaitan dengan isolasi atau pengurangan perpindahan panas."
+      },
+      {
+        "id": "b76-v5",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memperbarui tampilan atau interior.",
+        "sentence": "店の雰囲気を変えるために、内装を（ ___ ）しました。",
+        "answer": "改装",
+        "options": [
+          "改装",
+          "改築",
+          "修繕",
+          "施工"
+        ],
+        "explanation": "改装する（かいそうする）berarti merenovasi atau memperbarui tampilan, terutama interior."
+      },
+      {
+        "id": "b76-v6",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memperbaiki bagian bangunan yang rusak.",
+        "sentence": "雨漏りがするので、屋根を（ ___ ）する必要があります。",
+        "answer": "修繕",
+        "options": [
+          "修繕",
+          "改装",
+          "増築",
+          "建築"
+        ],
+        "explanation": "修繕する（しゅうぜんする）berarti memperbaiki bagian yang rusak."
+      },
+      {
+        "id": "b76-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perusahaan konstruksi lokal.",
+        "sentence": "家の改装について、近くの（ ___ ）に相談しました。",
+        "answer": "工務店",
+        "options": [
+          "工務店",
+          "不動産",
+          "管理人",
+          "建築家"
+        ],
+        "explanation": "工務店（こうむてん）adalah perusahaan yang menangani pembangunan atau renovasi bangunan."
+      },
+      {
+        "id": "b76-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti properti atau real estat.",
+        "sentence": "駅の近くで（ ___ ）会社を探しています。",
+        "answer": "不動産",
+        "options": [
+          "不動産",
+          "賃貸",
+          "敷金",
+          "敷地"
+        ],
+        "explanation": "不動産（ふどうさん）berarti properti, seperti tanah dan bangunan."
+      },
+      {
+        "id": "b76-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti uang jaminan sewa rumah.",
+        "sentence": "契約するときに、家賃とは別に（ ___ ）を払いました。",
+        "answer": "敷金",
+        "options": [
+          "敷金",
+          "運賃",
+          "料金",
+          "建材"
+        ],
+        "explanation": "敷金（しききん）adalah uang jaminan yang dibayarkan saat menyewa rumah di Jepang."
+      },
+      {
+        "id": "b76-v10",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti pindah rumah.",
+        "sentence": "来月、駅に近いアパートへ（ ___ ）予定です。",
+        "answer": "引っ越す",
+        "options": [
+          "引っ越す",
+          "建て替える",
+          "増築する",
+          "施工する"
+        ],
+        "explanation": "引っ越す（ひっこす）berarti pindah tempat tinggal."
+      },
+      {
+        "id": "b76-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti jaringan atau instalasi pipa.",
+        "sentence": "古い建物なので、台所の（ ___ ）を確認しました。",
+        "answer": "配管",
+        "options": [
+          "配管",
+          "排水",
+          "水道",
+          "給湯"
+        ],
+        "explanation": "配管（はいかん）adalah jaringan pipa untuk menyalurkan air atau gas."
+      },
+      {
+        "id": "b76-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penyediaan air panas.",
+        "sentence": "このアパートには、各部屋に（ ___ ）設備があります。",
+        "answer": "給湯",
+        "options": [
+          "給湯",
+          "排水",
+          "防水",
+          "水道"
+        ],
+        "explanation": "給湯（きゅうとう）berarti penyediaan air panas."
+      },
+      {
+        "id": "b76-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti ketahanan terhadap gempa.",
+        "sentence": "この学校は、（ ___ ）の基準を満たしています。",
+        "answer": "耐震",
+        "options": [
+          "耐震",
+          "断熱",
+          "防音",
+          "防水"
+        ],
+        "explanation": "耐震（たいしん）berarti kemampuan atau rancangan bangunan untuk menahan guncangan gempa."
+      },
+      {
+        "id": "b76-v14",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menambah bagian bangunan.",
+        "sentence": "家族が増えたので、二階に部屋を（ ___ ）予定です。",
+        "answer": "増築する",
+        "options": [
+          "増築する",
+          "改装する",
+          "修繕する",
+          "建築する"
+        ],
+        "explanation": "増築する（ぞうちくする）berarti menambahkan bagian baru pada bangunan yang sudah ada."
+      },
+      {
+        "id": "b76-v15",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mengganti bangunan lama dengan bangunan baru.",
+        "sentence": "古い建物は、来年（ ___ ）ことになりました。",
+        "answer": "建て替える",
+        "options": [
+          "建て替える",
+          "引っ越す",
+          "施工する",
+          "修繕する"
+        ],
+        "explanation": "建て替える（たてかえる）berarti membangun kembali dengan mengganti bangunan lama."
+      }
+    ]
   }
 ]
