@@ -5134,5 +5134,220 @@
         "explanation": "引き落とす（ひきおとす）berarti menarik atau mendebit uang dari rekening, sering kali secara otomatis."
       }
     ]
+  },
+  {
+    "bab": 73,
+    "questions": [
+      {
+        "id": "b73-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti baterai.",
+        "sentence": "スマートフォンの（ ___ ）が切れて、連絡できなくなりました。",
+        "answer": "電池",
+        "options": [
+          "電池",
+          "電波",
+          "画面",
+          "機能"
+        ],
+        "explanation": "電池（でんち）berarti baterai, yaitu sumber energi pada perangkat."
+      },
+      {
+        "id": "b73-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti fungsi atau fitur perangkat.",
+        "sentence": "このアプリには、便利な（ ___ ）がたくさんあります。",
+        "answer": "機能",
+        "options": [
+          "機能",
+          "機種",
+          "画質",
+          "電源"
+        ],
+        "explanation": "機能（きのう）berarti fungsi atau fitur yang dapat digunakan."
+      },
+      {
+        "id": "b73-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti sinyal radio.",
+        "sentence": "山の近くでは（ ___ ）が弱く、電話がつながりにくいです。",
+        "answer": "電波",
+        "options": [
+          "電波",
+          "通信",
+          "音声",
+          "映像"
+        ],
+        "explanation": "電波（でんぱ）berarti gelombang radio atau sinyal yang digunakan dalam komunikasi nirkabel."
+      },
+      {
+        "id": "b73-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perangkat pengguna seperti ponsel atau terminal komputer.",
+        "sentence": "この（ ___ ）をパソコンに接続すると、データを送れます。",
+        "answer": "端末",
+        "options": [
+          "端末",
+          "機能",
+          "画面",
+          "電池"
+        ],
+        "explanation": "端末（たんまつ）merujuk pada perangkat yang digunakan untuk mengakses atau mengolah informasi."
+      },
+      {
+        "id": "b73-v5",
+        "type": "vocab",
+        "question": "Perangkat tidak berfungsi sebagaimana mestinya. Pilih kata yang tepat.",
+        "sentence": "プリンターが（ ___ ）したので、修理に出しました。",
+        "answer": "故障",
+        "options": [
+          "故障",
+          "設定",
+          "通信",
+          "再生"
+        ],
+        "explanation": "故障（こしょう）berarti kerusakan atau kondisi ketika perangkat tidak berfungsi."
+      },
+      {
+        "id": "b73-v6",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memasang kamera atau perangkat di suatu tempat.",
+        "sentence": "入口が見えるように、壁にカメラを（ ___ ）ました。",
+        "answer": "取り付け",
+        "options": [
+          "取り付け",
+          "取り外し",
+          "停止し",
+          "受信し"
+        ],
+        "explanation": "取り付ける（とりつける）berarti memasang sesuatu pada tempatnya."
+      },
+      {
+        "id": "b73-v7",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menghubungkan perangkat.",
+        "sentence": "スマートフォンをパソコンに（ ___ ）すると、写真を移せます。",
+        "answer": "接続",
+        "options": [
+          "接続",
+          "検索",
+          "削除",
+          "録音"
+        ],
+        "explanation": "接続する（せつぞくする）berarti menghubungkan dua perangkat atau sistem."
+      },
+      {
+        "id": "b73-v8",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mencari informasi atau data.",
+        "sentence": "必要な情報をインターネットで（ ___ ）しました。",
+        "answer": "検索",
+        "options": [
+          "検索",
+          "送信",
+          "停止",
+          "充電"
+        ],
+        "explanation": "検索する（けんさくする）berarti mencari informasi atau data."
+      },
+      {
+        "id": "b73-v9",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memasukkan teks atau data ke dalam formulir.",
+        "sentence": "申込フォームに名前と住所を（ ___ ）してください。",
+        "answer": "入力",
+        "options": [
+          "入力",
+          "受信",
+          "再生",
+          "修理"
+        ],
+        "explanation": "入力する（にゅうりょくする）berarti memasukkan data ke dalam sistem."
+      },
+      {
+        "id": "b73-v10",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti membagikan dokumen atau informasi dengan orang lain.",
+        "sentence": "会議の資料をチーム全員と（ ___ ）しました。",
+        "answer": "共有",
+        "options": [
+          "共有",
+          "故障",
+          "録画",
+          "設定"
+        ],
+        "explanation": "共有する（きょうゆうする）berarti berbagi atau menggunakan sesuatu secara bersama."
+      },
+      {
+        "id": "b73-v11",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mengirimkan berkas kepada orang lain.",
+        "sentence": "完成したファイルを担当者に（ ___ ）しました。",
+        "answer": "送信",
+        "options": [
+          "送信",
+          "受信",
+          "停止",
+          "削除"
+        ],
+        "explanation": "送信する（そうしんする）berarti mengirimkan pesan atau data."
+      },
+      {
+        "id": "b73-v12",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menerima data atau pesan.",
+        "sentence": "サーバーから新しいデータを（ ___ ）しました。",
+        "answer": "受信",
+        "options": [
+          "受信",
+          "送信",
+          "録音",
+          "起動"
+        ],
+        "explanation": "受信する（じゅしんする）berarti menerima informasi atau data."
+      },
+      {
+        "id": "b73-v13",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menghapus data atau berkas.",
+        "sentence": "不要なファイルを（ ___ ）しました。",
+        "answer": "削除",
+        "options": [
+          "削除",
+          "共有",
+          "充電",
+          "録画"
+        ],
+        "explanation": "削除する（さくじょする）berarti menghapus data atau berkas."
+      },
+      {
+        "id": "b73-v14",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memutar kembali rekaman audio atau video.",
+        "sentence": "録音した音声を（ ___ ）して、内容を確認しました。",
+        "answer": "再生",
+        "options": [
+          "再生",
+          "録画",
+          "停止",
+          "入力"
+        ],
+        "explanation": "再生する（さいせいする）berarti memutar kembali rekaman."
+      },
+      {
+        "id": "b73-v15",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti merekam gambar bergerak atau video.",
+        "sentence": "旅行中の様子を（ ___ ）して、家族に送りました。",
+        "answer": "録画",
+        "options": [
+          "録画",
+          "録音",
+          "受信",
+          "検索"
+        ],
+        "explanation": "録画する（ろくがする）berarti merekam video, berbeda dari 録音する yang merekam suara."
+      }
+    ]
   }
 ]
