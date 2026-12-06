@@ -1874,8 +1874,8 @@
       {
         "id": "b58-g9",
         "type": "grammar",
-        "question": "Pilih kata yang menyatakan pengulangan pada setiap interval.",
-        "sentence": "この薬は四時間（ ___ ）に飲んでください。",
+        "question": "Pilih kata yang menyatakan pengulangan pada setiap interval waktu.",
+        "sentence": "この機械は四時間（ ___ ）に点検してください。",
         "answer": "ごと",
         "options": [
           "ごと",
@@ -1883,7 +1883,7 @@
           "だらけ",
           "途中"
         ],
-        "explanation": "四時間ごとに berarti setiap empat jam."
+        "explanation": "四時間ごとに berarti 'setiap empat jam'. ごとに menunjukkan bahwa pemeriksaan dilakukan berulang pada setiap interval waktu tersebut."
       },
       {
         "id": "b58-g10",
