@@ -18363,33 +18363,33 @@
         ],
         "collocations": [
           {
-            "phrase": "給料をもらう",
+            "phrase": "<ruby>給料<rt>きゅうりょう</rt></ruby>をもらう",
             "meaning": "menerima gaji"
           },
           {
-            "phrase": "収入が増える",
+            "phrase": "<ruby>収入<rt>しゅうにゅう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える",
             "meaning": "pendapatan bertambah"
           },
           {
-            "phrase": "現金で支払う",
+            "phrase": "<ruby>現金<rt>げんきん</rt></ruby>で<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>う",
             "meaning": "membayar dengan uang tunai"
           }
         ],
         "examples": [
           {
-            "kanji": "今月は残業が多かったので、いつもより<ruby>給料<rt>きゅうりょう</rt></ruby>が高かった。",
+            "kanji": "<ruby>今月<rt>こんげつ</rt></ruby>は<ruby>残業<rt>ざんぎょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったので、いつもより<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>高<rt>たか</rt></ruby>かった。",
             "translation": "Bulan ini saya menerima gaji lebih besar daripada biasanya karena lembur cukup banyak."
           },
           {
-            "kanji": "家族の<ruby>収入<rt>しゅうにゅう</rt></ruby>と支出を毎月確認している。",
+            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>の<ruby>収入<rt>しゅうにゅう</rt></ruby>と<ruby>支出<rt>ししゅつ</rt></ruby>を<ruby>毎月<rt>まいつき</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>している。",
             "translation": "Saya memeriksa pemasukan dan pengeluaran keluarga setiap bulan."
           },
           {
-            "kanji": "注文する前に、合計の<ruby>金額<rt>きんがく</rt></ruby>を確かめてください。",
+            "kanji": "<ruby>注文<rt>ちゅうもん</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>合計<rt>ごうけい</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめてください。",
             "translation": "Sebelum memesan, pastikan jumlah total uangnya."
           },
           {
-            "kanji": "この店では、カードだけでなく<ruby>現金<rt>げんきん</rt></ruby>でも支払うことができる。",
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、カードだけでなく<ruby>現金<rt>げんきん</rt></ruby>でも<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>うことができる。",
             "translation": "Di toko ini, pembayaran dapat dilakukan dengan uang tunai maupun kartu."
           }
         ],
@@ -18413,33 +18413,33 @@
         ],
         "collocations": [
           {
-            "phrase": "雷が鳴る",
+            "phrase": "<ruby>雷<rt>かみなり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>る",
             "meaning": "guntur menggelegar"
           },
           {
-            "phrase": "自然を守る",
+            "phrase": "<ruby>自然<rt>しぜん</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
             "meaning": "melindungi alam"
           },
           {
-            "phrase": "咳が出る",
+            "phrase": "<ruby>咳<rt>せき</rt></ruby>が<ruby>出<rt>で</rt></ruby>る",
             "meaning": "batuk"
           }
         ],
         "examples": [
           {
-            "kanji": "夜中に大きな<ruby>雷<rt>かみなり</rt></ruby>が鳴って、目が覚めた。",
+            "kanji": "<ruby>夜中<rt>よなか</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>雷<rt>かみなり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>って、<ruby>目<rt>め</rt></ruby>が<ruby>覚<rt>さ</rt></ruby>めた。",
             "translation": "Guntur yang keras terdengar tengah malam dan membangunkan saya."
           },
           {
-            "kanji": "この町には美しい<ruby>川<rt>かわ</rt></ruby>が流れていて、夏になると多くの人が訪れる。",
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>には<ruby>美<rt>うつく</rt></ruby>しい<ruby>川<rt>かわ</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れていて、<ruby>夏<rt>なつ</rt></ruby>になると<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れる。",
             "translation": "Sungai yang indah mengalir di kota ini dan banyak orang berkunjung saat musim panas."
           },
           {
-            "kanji": "<ruby>自然<rt>しぜん</rt></ruby>を守るために、ごみを減らす努力を続けている。",
+            "kanji": "<ruby>自然<rt>しぜん</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るために、ごみを<ruby>減<rt>へ</rt></ruby>らす<ruby>努力<rt>どりょく</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けている。",
             "translation": "Kami terus berusaha mengurangi sampah demi melindungi alam."
           },
           {
-            "kanji": "朝から<ruby>咳<rt>せき</rt></ruby>が出るので、今日は家でゆっくり休むことにした。",
+            "kanji": "<ruby>朝<rt>あさ</rt></ruby>から<ruby>咳<rt>せき</rt></ruby>が<ruby>出<rt>で</rt></ruby>るので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>でゆっくり<ruby>休<rt>やす</rt></ruby>むことにした。",
             "translation": "Karena sejak pagi saya batuk, hari ini saya memutuskan untuk beristirahat di rumah."
           }
         ],
@@ -18462,41 +18462,41 @@
         ],
         "collocations": [
           {
-            "phrase": "給料をもらう",
+            "phrase": "<ruby>給料<rt>きゅうりょう</rt></ruby>をもらう",
             "meaning": "menerima gaji"
           },
           {
-            "phrase": "収入が増える",
+            "phrase": "<ruby>収入<rt>しゅうにゅう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える",
             "meaning": "pendapatan bertambah"
           },
           {
-            "phrase": "現金で支払う",
+            "phrase": "<ruby>現金<rt>げんきん</rt></ruby>で<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>う",
             "meaning": "membayar dengan uang tunai"
           }
         ],
         "examples": [
           {
-            "kanji": "今月は残業が多かったので、いつもより給料が高かった。",
+            "kanji": "<ruby>今月<rt>こんげつ</rt></ruby>は<ruby>残業<rt>ざんぎょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったので、いつもより<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>高<rt>たか</rt></ruby>かった。",
             "translation": "Bulan ini saya menerima gaji lebih besar daripada biasanya karena lembur cukup banyak."
           },
           {
-            "kanji": "家族の収入と支出を毎月確認している。",
+            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>の<ruby>収入<rt>しゅうにゅう</rt></ruby>と<ruby>支出<rt>ししゅつ</rt></ruby>を<ruby>毎月<rt>まいつき</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>している。",
             "translation": "Saya memeriksa pemasukan dan pengeluaran keluarga setiap bulan."
           },
           {
-            "kanji": "注文する前に、合計の金額を確かめてください。",
+            "kanji": "<ruby>注文<rt>ちゅうもん</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>合計<rt>ごうけい</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめてください。",
             "translation": "Sebelum memesan, pastikan jumlah total uangnya."
           },
           {
-            "kanji": "この店では、カードだけでなく現金でも支払うことができる。",
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、カードだけでなく<ruby>現金<rt>げんきん</rt></ruby>でも<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>うことができる。",
             "translation": "Di toko ini, pembayaran dapat dilakukan dengan uang tunai maupun kartu."
           },
           {
-            "kanji": "この町の駅前に、新しい銀行の支店ができた。",
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>の<ruby>駅前<rt>えきまえ</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>支店<rt>してん</rt></ruby>ができた。",
             "translation": "Sebuah cabang bank baru dibuka di depan stasiun kota ini."
           },
           {
-            "kanji": "この店では、誕生日の客にデザートをサービスしている。",
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>誕生日<rt>たんじょうび</rt></ruby>の<ruby>客<rt>きゃく</rt></ruby>にデザートをサービスしている。",
             "translation": "Di toko ini, pelanggan yang berulang tahun mendapat hidangan penutup gratis."
           }
         ],
@@ -18530,37 +18530,37 @@
         ],
         "collocations": [
           {
-            "phrase": "雷が鳴る",
+            "phrase": "<ruby>雷<rt>かみなり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>る",
             "meaning": "guntur menggelegar"
           },
           {
-            "phrase": "川が流れる",
+            "phrase": "<ruby>川<rt>かわ</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れる",
             "meaning": "sungai mengalir"
           },
           {
-            "phrase": "自然を守る",
+            "phrase": "<ruby>自然<rt>しぜん</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
             "meaning": "melindungi alam"
           }
         ],
         "examples": [
           {
-            "kanji": "夜中に大きな雷が鳴って、目が覚めた。",
+            "kanji": "<ruby>夜中<rt>よなか</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>雷<rt>かみなり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>って、<ruby>目<rt>め</rt></ruby>が<ruby>覚<rt>さ</rt></ruby>めた。",
             "translation": "Guntur yang keras terdengar tengah malam dan membangunkan saya."
           },
           {
-            "kanji": "この町には美しい川が流れていて、夏になると多くの人が訪れる。",
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>には<ruby>美<rt>うつく</rt></ruby>しい<ruby>川<rt>かわ</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れていて、<ruby>夏<rt>なつ</rt></ruby>になると<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れる。",
             "translation": "Sungai yang indah mengalir di kota ini dan banyak orang berkunjung saat musim panas."
           },
           {
-            "kanji": "太陽が地平線の向こうに沈んでいった。",
+            "kanji": "<ruby>太陽<rt>たいよう</rt></ruby>が<ruby>地平線<rt>ちへいせん</rt></ruby>の<ruby>向<rt>む</rt></ruby>こうに<ruby>沈<rt>しず</rt></ruby>んでいった。",
             "translation": "Matahari terbenam di balik garis cakrawala."
           },
           {
-            "kanji": "熱帯の地域では、一年を通して気温が高い。",
+            "kanji": "<ruby>熱帯<rt>ねったい</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>一年<rt>いちねん</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して<ruby>気温<rt>きおん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い。",
             "translation": "Di wilayah tropis, suhu udara tinggi sepanjang tahun."
           },
           {
-            "kanji": "山に<ruby>囲<rt>かこ</rt></ruby>まれた深い谷に、小さな村がある。",
+            "kanji": "<ruby>山<rt>やま</rt></ruby>に<ruby>囲<rt>かこ</rt></ruby>まれた<ruby>深<rt>ふか</rt></ruby>い<ruby>谷<rt>たに</rt></ruby>に、<ruby>小<rt>ちい</rt></ruby>さな<ruby>村<rt>むら</rt></ruby>がある。",
             "translation": "Ada sebuah desa kecil di lembah dalam yang dikelilingi pegunungan."
           }
         ],
@@ -18594,49 +18594,49 @@
         ],
         "collocations": [
           {
-            "phrase": "傷が残る",
+            "phrase": "<ruby>傷<rt>きず</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>る",
             "meaning": "bekas luka tertinggal"
           },
           {
-            "phrase": "恋人と出かける",
+            "phrase": "<ruby>恋人<rt>こいびと</rt></ruby>と<ruby>出<rt>で</rt></ruby>かける",
             "meaning": "pergi bersama kekasih"
           },
           {
-            "phrase": "食欲がない",
+            "phrase": "<ruby>食欲<rt>しょくよく</rt></ruby>がない",
             "meaning": "tidak nafsu makan"
           }
         ],
         "examples": [
           {
-            "kanji": "転んで、ひざに小さな傷ができた。",
+            "kanji": "<ruby>転<rt>ころ</rt></ruby>んで、ひざに<ruby>小<rt>ちい</rt></ruby>さな<ruby>傷<rt>きず</rt></ruby>ができた。",
             "translation": "Saya terjatuh dan mendapat luka kecil di lutut."
           },
           {
-            "kanji": "彼は大きな問題に直面して苦しんでいた。",
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>問題<rt>もんだい</rt></ruby>に<ruby>直面<rt>ちょくめん</rt></ruby>して<ruby>苦<rt>くる</rt></ruby>しんでいた。",
             "translation": "Dia mengalami kesulitan karena menghadapi masalah besar."
           },
           {
-            "kanji": "彼女は恋人と一緒に映画を見に行った。",
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>恋人<rt>こいびと</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
             "translation": "Dia pergi menonton film bersama kekasihnya."
           },
           {
-            "kanji": "風邪をひいて、食欲がなくなった。",
+            "kanji": "<ruby>風邪<rt>かぜ</rt></ruby>をひいて、<ruby>食欲<rt>しょくよく</rt></ruby>がなくなった。",
             "translation": "Saya kehilangan nafsu makan karena masuk angin."
           },
           {
-            "kanji": "長い間病気で苦しんでいたが、治療を続けて少しずつ元気になった。",
+            "kanji": "<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby><ruby>病気<rt>びょうき</rt></ruby>で<ruby>苦<rt>くる</rt></ruby>しんでいたが、<ruby>治療<rt>ちりょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けて<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>元気<rt>げんき</rt></ruby>になった。",
             "translation": "Dia telah lama menderita sakit, tetapi terus menjalani perawatan dan perlahan-lahan pulih."
           },
           {
-            "kanji": "風邪をひいて咳が出るので、今日は早く寝ることにした。",
+            "kanji": "<ruby>風邪<rt>かぜ</rt></ruby>をひいて<ruby>咳<rt>せき</rt></ruby>が<ruby>出<rt>で</rt></ruby>るので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ることにした。",
             "translation": "Karena pilek dan batuk, hari ini saya memutuskan untuk tidur lebih awal."
           },
           {
-            "kanji": "友人と意見が<ruby>合<rt>あ</rt></ruby>わず、少し喧嘩してしまった。",
+            "kanji": "<ruby>友人<rt>ゆうじん</rt></ruby>と<ruby>意見<rt>いけん</rt></ruby>が<ruby>合<rt>あ</rt></ruby>わず、<ruby>少<rt>すこ</rt></ruby>し<ruby>喧嘩<rt>けんか</rt></ruby>してしまった。",
             "translation": "Saya berbeda pendapat dengan teman dan akhirnya sedikit bertengkar."
           },
           {
-            "kanji": "先生は危険なことをした生徒を静かに<ruby>叱<rt>しか</rt></ruby>った。",
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>危険<rt>きけん</rt></ruby>なことをした<ruby>生徒<rt>せいと</rt></ruby>を<ruby>静<rt>しず</rt></ruby>かに<ruby>叱<rt>しか</rt></ruby>った。",
             "translation": "Guru menegur dengan tenang murid yang melakukan hal berbahaya."
           }
         ],
@@ -18669,33 +18669,33 @@
         ],
         "collocations": [
           {
-            "phrase": "材料を切る",
+            "phrase": "<ruby>材料<rt>ざいりょう</rt></ruby>を<ruby>切<rt>き</rt></ruby>る",
             "meaning": "memotong bahan"
           },
           {
-            "phrase": "鍋で煮る",
+            "phrase": "<ruby>鍋<rt>なべ</rt></ruby>で<ruby>煮<rt>に</rt></ruby>る",
             "meaning": "merebus dalam panci"
           },
           {
-            "phrase": "生の野菜",
+            "phrase": "<ruby>生<rt>なま</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>",
             "meaning": "sayuran mentah"
           }
         ],
         "examples": [
           {
-            "kanji": "料理を始める前に、材料を全部そろえた。",
+            "kanji": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>材料<rt>ざいりょう</rt></ruby>を<ruby>全部<rt>ぜんぶ</rt></ruby>そろえた。",
             "translation": "Sebelum mulai memasak, saya menyiapkan semua bahan."
           },
           {
-            "kanji": "寒い日は鍋料理を食べることが多い。",
+            "kanji": "<ruby>寒<rt>さむ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>は<ruby>鍋<rt>なべ</rt></ruby><ruby>料理<rt>りょうり</rt></ruby>を<ruby>食<rt>た</rt></ruby>べることが<ruby>多<rt>おお</rt></ruby>い。",
             "translation": "Pada hari yang dingin, kami sering makan hidangan hot pot."
           },
           {
-            "kanji": "生の野菜はよく洗ってから食べてください。",
+            "kanji": "<ruby>生<rt>なま</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>はよく<ruby>洗<rt>あら</rt></ruby>ってから<ruby>食<rt>た</rt></ruby>べてください。",
             "translation": "Cucilah sayuran mentah dengan baik sebelum dimakan."
           },
           {
-            "kanji": "旅行に行く前に、新しいタオルをセットで買った。",
+            "kanji": "<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しいタオルをセットで<ruby>買<rt>か</rt></ruby>った。",
             "translation": "Sebelum bepergian, saya membeli satu set handuk baru."
           },
           {
@@ -18703,7 +18703,7 @@
             "translation": "Saya meletakkan keju di atas roti lalu memanggangnya di oven."
           },
           {
-            "kanji": "食事の後に温かいお茶を飲むと、気持ちが落ち着く。",
+            "kanji": "<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>後<rt>あと</rt></ruby>に<ruby>温<rt>あたた</rt></ruby>かいお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>むと、<ruby>気持<rt>きも</rt></ruby>ちが<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>く。",
             "translation": "Minum teh hangat setelah makan membuat perasaan menjadi tenang."
           }
         ],
@@ -18737,53 +18737,53 @@
         ],
         "collocations": [
           {
-            "phrase": "裁判を受ける",
+            "phrase": "<ruby>裁判<rt>さいばん</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "menjalani persidangan"
           },
           {
-            "phrase": "首相が発表する",
+            "phrase": "<ruby>首相<rt>しゅしょう</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>する",
             "meaning": "perdana menteri mengumumkan"
           },
           {
-            "phrase": "農業を営む",
+            "phrase": "<ruby>農業<rt>のうぎょう</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む",
             "meaning": "menjalankan usaha pertanian"
           }
         ],
         "examples": [
           {
-            "kanji": "刑事は事件について詳しく調べている。",
+            "kanji": "<ruby>刑事<rt>けいじ</rt></ruby>は<ruby>事件<rt>じけん</rt></ruby>について<ruby>詳<rt>くわ</rt></ruby>しく<ruby>調<rt>しら</rt></ruby>べている。",
             "translation": "Detektif sedang menyelidiki perkara itu secara terperinci."
           },
           {
-            "kanji": "裁判では証拠が重要になる。",
+            "kanji": "<ruby>裁判<rt>さいばん</rt></ruby>では<ruby>証拠<rt>しょうこ</rt></ruby>が<ruby>重要<rt>じゅうよう</rt></ruby>になる。",
             "translation": "Dalam persidangan, bukti menjadi hal penting."
           },
           {
-            "kanji": "首相は新しい政策について説明した。",
+            "kanji": "<ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>政策<rt>せいさく</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>した。",
             "translation": "Perdana menteri menjelaskan kebijakan baru."
           },
           {
-            "kanji": "この地域では、多くの人が農業に従事している。",
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>農業<rt>のうぎょう</rt></ruby>に<ruby>従事<rt>じゅうじ</rt></ruby>している。",
             "translation": "Di wilayah ini, banyak orang bekerja di bidang pertanian."
           },
           {
-            "kanji": "この事件を裁判するには、さらに証拠が必要だ。",
+            "kanji": "この<ruby>事件<rt>じけん</rt></ruby>を<ruby>裁判<rt>さいばん</rt></ruby>するには、さらに<ruby>証拠<rt>しょうこ</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>だ。",
             "translation": "Untuk mengadili perkara ini, masih diperlukan bukti tambahan."
           },
           {
-            "kanji": "大統領は国民に向けて、新しい方針を発表した。",
+            "kanji": "<ruby>大統領<rt>だいとうりょう</rt></ruby>は<ruby>国民<rt>こくみん</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて、<ruby>新<rt>あたら</rt></ruby>しい<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>した。",
             "translation": "Presiden mengumumkan kebijakan baru kepada rakyat."
           },
           {
-            "kanji": "駅前では、環境を守るためのデモが<ruby>行<rt>おこな</rt></ruby>われていた。",
+            "kanji": "<ruby>駅前<rt>えきまえ</rt></ruby>では、<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るためのデモが<ruby>行<rt>おこな</rt></ruby>われていた。",
             "translation": "Di depan stasiun sedang berlangsung demonstrasi untuk melindungi lingkungan."
           },
           {
-            "kanji": "<ruby>二十世紀<rt>にじゅっせいき</rt></ruby>には、科学や技術が大きく発展した。",
+            "kanji": "<ruby>二十世紀<rt>にじゅっせいき</rt></ruby>には、<ruby>科学<rt>かがく</rt></ruby>や<ruby>技術<rt>ぎじゅつ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>発展<rt>はってん</rt></ruby>した。",
             "translation": "Pada abad ke-20, ilmu pengetahuan dan teknologi berkembang pesat."
           },
           {
-            "kanji": "この公園には、年寄りから子供まで多くの人が集まる。",
+            "kanji": "この<ruby>公園<rt>こうえん</rt></ruby>には、<ruby>年<rt>とし</rt></ruby><ruby>寄<rt>よ</rt></ruby>りから<ruby>子供<rt>こども</rt></ruby>まで<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まる。",
             "translation": "Banyak orang berkumpul di taman ini, mulai dari orang lanjut usia hingga anak-anak."
           }
         ],
@@ -18817,41 +18817,41 @@
         ],
         "collocations": [
           {
-            "phrase": "実は〜",
+            "phrase": "<ruby>実<rt>じつ</rt></ruby>は〜",
             "meaning": "sebenarnya ..."
           },
           {
-            "phrase": "急に変わる",
+            "phrase": "<ruby>急<rt>きゅう</rt></ruby>に<ruby>変<rt>か</rt></ruby>わる",
             "meaning": "berubah tiba-tiba"
           },
           {
-            "phrase": "人気がある",
+            "phrase": "<ruby>人気<rt>にんき</rt></ruby>がある",
             "meaning": "populer"
           }
         ],
         "examples": [
           {
-            "kanji": "実は、昨日新しい仕事が決まったんです。",
+            "kanji": "<ruby>実<rt>じつ</rt></ruby>は、<ruby>昨日<rt>きのう</rt></ruby><ruby>新<rt>あたら</rt></ruby>しい<ruby>仕事<rt>しごと</rt></ruby>が<ruby>決<rt>き</rt></ruby>まったんです。",
             "translation": "Sebenarnya, kemarin saya mendapat pekerjaan baru."
           },
           {
-            "kanji": "空が急に暗くなって、雨が降り始めた。",
+            "kanji": "<ruby>空<rt>そら</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>暗<rt>くら</rt></ruby>くなって、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた。",
             "translation": "Langit tiba-tiba menjadi gelap dan hujan mulai turun."
           },
           {
-            "kanji": "この店のケーキはおいしくてたまらない。",
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>のケーキはおいしくてたまらない。",
             "translation": "Kue di toko ini sangat lezat sampai sulit ditahan."
           },
           {
-            "kanji": "そんな値段で売るなんて、とんでもない話だ。",
+            "kanji": "そんな<ruby>値段<rt>ねだん</rt></ruby>で<ruby>売<rt>う</rt></ruby>るなんて、とんでもない<ruby>話<rt>はなし</rt></ruby>だ。",
             "translation": "Menjualnya dengan harga seperti itu sungguh tidak masuk akal."
           },
           {
-            "kanji": "日本へ行く度に、新しい発見がある。",
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>度<rt>たび</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>発見<rt>はっけん</rt></ruby>がある。",
             "translation": "Setiap kali pergi ke Jepang, selalu ada penemuan baru."
           },
           {
-            "kanji": "まだ成功する望みは残っているので、あきらめないでください。",
+            "kanji": "まだ<ruby>成功<rt>せいこう</rt></ruby>する<ruby>望<rt>のぞ</rt></ruby>みは<ruby>残<rt>のこ</rt></ruby>っているので、あきらめないでください。",
             "translation": "Harapan untuk berhasil masih ada, jadi jangan menyerah."
           }
         ],
