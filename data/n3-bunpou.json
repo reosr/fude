@@ -27622,5 +27622,586 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 29,
+    "level": "N3",
+    "title": "Kosakata N3 21: Hukum, Pengadilan, dan Politik",
+    "tips": "Bab ini membahas hukum, proses persidangan, penyelidikan, peran pihak-pihak dalam pengadilan, serta pemilihan umum. Perhatikan perbedaan <b>容疑者</b> (tersangka) dan <b>被告</b> (tergugat/terdakwa), serta <b>有罪</b> (dinyatakan bersalah) dan <b>無罪</b> (tidak terbukti bersalah). Kata kerja penting meliputi <b>逮捕する</b>, <b>起訴する</b>, <b>弁護する</b>, <b>釈放する</b>, dan <b>処罰する</b>.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "法律",
+        "kana": "ほうりつ",
+        "romaji": "houritsu",
+        "meaning": "hukum; undang-undang"
+      },
+      {
+        "kanji": "裁判",
+        "kana": "さいばん",
+        "romaji": "saiban",
+        "meaning": "persidangan; pengadilan"
+      },
+      {
+        "kanji": "裁判所",
+        "kana": "さいばんしょ",
+        "romaji": "saibansho",
+        "meaning": "pengadilan; gedung pengadilan"
+      },
+      {
+        "kanji": "裁判官",
+        "kana": "さいばんかん",
+        "romaji": "saibankan",
+        "meaning": "hakim"
+      },
+      {
+        "kanji": "弁護士",
+        "kana": "べんごし",
+        "romaji": "bengoshi",
+        "meaning": "pengacara; advokat"
+      },
+      {
+        "kanji": "判決",
+        "kana": "はんけつ",
+        "romaji": "hanketsu",
+        "meaning": "putusan pengadilan"
+      },
+      {
+        "kanji": "犯罪",
+        "kana": "はんざい",
+        "romaji": "hanzai",
+        "meaning": "kejahatan; tindak kriminal"
+      },
+      {
+        "kanji": "容疑者",
+        "kana": "ようぎしゃ",
+        "romaji": "yougisha",
+        "meaning": "tersangka"
+      },
+      {
+        "kanji": "証拠",
+        "kana": "しょうこ",
+        "romaji": "shouko",
+        "meaning": "bukti"
+      },
+      {
+        "kanji": "捜査",
+        "kana": "そうさ",
+        "romaji": "sousa",
+        "meaning": "penyelidikan; investigasi"
+      },
+      {
+        "kanji": "逮捕する",
+        "kana": "たいほする",
+        "romaji": "taiho suru",
+        "meaning": "menangkap; melakukan penangkapan"
+      },
+      {
+        "kanji": "罰金",
+        "kana": "ばっきん",
+        "romaji": "bakkin",
+        "meaning": "denda uang"
+      },
+      {
+        "kanji": "刑罰",
+        "kana": "けいばつ",
+        "romaji": "keibatsu",
+        "meaning": "hukuman pidana"
+      },
+      {
+        "kanji": "被告",
+        "kana": "ひこく",
+        "romaji": "hikoku",
+        "meaning": "tergugat; terdakwa"
+      },
+      {
+        "kanji": "原告",
+        "kana": "げんこく",
+        "romaji": "genkoku",
+        "meaning": "penggugat"
+      },
+      {
+        "kanji": "警察署",
+        "kana": "けいさつしょ",
+        "romaji": "keisatsusho",
+        "meaning": "kantor polisi"
+      },
+      {
+        "kanji": "警察官",
+        "kana": "けいさつかん",
+        "romaji": "keisatsukan",
+        "meaning": "petugas polisi"
+      },
+      {
+        "kanji": "有罪",
+        "kana": "ゆうざい",
+        "romaji": "yuuzai",
+        "meaning": "bersalah; terbukti bersalah"
+      },
+      {
+        "kanji": "無罪",
+        "kana": "むざい",
+        "romaji": "muzai",
+        "meaning": "tidak bersalah; tidak terbukti bersalah"
+      },
+      {
+        "kanji": "証言",
+        "kana": "しょうげん",
+        "romaji": "shougen",
+        "meaning": "kesaksian"
+      },
+      {
+        "kanji": "懲役",
+        "kana": "ちょうえき",
+        "romaji": "choueki",
+        "meaning": "hukuman penjara dengan kerja menurut sistem hukum Jepang"
+      },
+      {
+        "kanji": "釈放する",
+        "kana": "しゃくほうする",
+        "romaji": "shakuhou suru",
+        "meaning": "membebaskan dari tahanan"
+      },
+      {
+        "kanji": "処罰する",
+        "kana": "しょばつする",
+        "romaji": "shobatsu suru",
+        "meaning": "menghukum; menjatuhkan sanksi"
+      },
+      {
+        "kanji": "起訴する",
+        "kana": "きそする",
+        "romaji": "kiso suru",
+        "meaning": "mengajukan tuntutan pidana"
+      },
+      {
+        "kanji": "弁護する",
+        "kana": "べんごする",
+        "romaji": "bengo suru",
+        "meaning": "membela secara hukum"
+      },
+      {
+        "kanji": "政治",
+        "kana": "せいじ",
+        "romaji": "seiji",
+        "meaning": "politik"
+      },
+      {
+        "kanji": "政党",
+        "kana": "せいとう",
+        "romaji": "seitou",
+        "meaning": "partai politik"
+      },
+      {
+        "kanji": "政治家",
+        "kana": "せいじか",
+        "romaji": "seijika",
+        "meaning": "politikus"
+      },
+      {
+        "kanji": "候補者",
+        "kana": "こうほしゃ",
+        "romaji": "kouhosha",
+        "meaning": "kandidat; calon"
+      },
+      {
+        "kanji": "選挙",
+        "kana": "せんきょ",
+        "romaji": "senkyo",
+        "meaning": "pemilihan umum; pemilu"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Hukum dan lembaga pengadilan",
+        "explanation": "法律 adalah aturan resmi yang berlaku di suatu negara. 裁判 merupakan proses pemeriksaan dan pemutusan perkara, 裁判所 adalah lembaga atau tempat persidangan, 裁判官 adalah orang yang memeriksa perkara, sedangkan 判決 merupakan keputusan resmi dari pengadilan.",
+        "focusWords": [
+          "法律",
+          "裁判",
+          "裁判所",
+          "裁判官",
+          "判決"
+        ],
+        "collocations": [
+          {
+            "phrase": "法律を守る",
+            "meaning": "mematuhi hukum"
+          },
+          {
+            "phrase": "裁判を受ける",
+            "meaning": "menjalani persidangan"
+          },
+          {
+            "phrase": "裁判所に行く",
+            "meaning": "pergi ke pengadilan"
+          },
+          {
+            "phrase": "裁判官の判断",
+            "meaning": "pertimbangan hakim"
+          },
+          {
+            "phrase": "判決が出る",
+            "meaning": "putusan pengadilan dikeluarkan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この国では、法律に基づいて裁判が行われます。",
+            "translation": "Di negara ini, persidangan dilaksanakan berdasarkan hukum."
+          },
+          {
+            "kanji": "裁判所では、裁判官が事件について判断します。",
+            "translation": "Di pengadilan, hakim memberikan penilaian mengenai perkara."
+          },
+          {
+            "kanji": "裁判を受ける前に、法律について説明を受けました。",
+            "translation": "Sebelum menjalani persidangan, saya menerima penjelasan mengenai hukum."
+          },
+          {
+            "kanji": "裁判官は、提出された資料を確認してから判決を出します。",
+            "translation": "Hakim memeriksa dokumen yang diajukan sebelum mengeluarkan putusan."
+          },
+          {
+            "kanji": "判決の内容は、後で新聞に発表されました。",
+            "translation": "Isi putusan tersebut kemudian diumumkan di surat kabar."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "法律 dan 裁判",
+            "text": "法律（ほうりつ）adalah aturan yang berlaku secara resmi. 裁判（さいばん）adalah proses untuk memeriksa dan memutus perkara berdasarkan hukum."
+          },
+          {
+            "title": "裁判所 dan 裁判官",
+            "text": "裁判所（さいばんしょ）adalah lembaganya, sedangkan 裁判官（さいばんかん）adalah orang yang memeriksa dan memutus perkara."
+          }
+        ]
+      },
+      {
+        "title": "Kejahatan dan penyelidikan",
+        "explanation": "犯罪 berarti tindakan kejahatan. 容疑者 adalah orang yang dicurigai terlibat, sedangkan 証拠 adalah hal yang digunakan untuk mendukung atau memeriksa suatu dugaan. 捜査 berarti kegiatan penyelidikan, dan 逮捕する berarti melakukan penangkapan secara resmi.",
+        "focusWords": [
+          "犯罪",
+          "容疑者",
+          "証拠",
+          "捜査",
+          "逮捕する"
+        ],
+        "collocations": [
+          {
+            "phrase": "犯罪を防ぐ",
+            "meaning": "mencegah kejahatan"
+          },
+          {
+            "phrase": "容疑者を調べる",
+            "meaning": "memeriksa tersangka"
+          },
+          {
+            "phrase": "証拠を集める",
+            "meaning": "mengumpulkan bukti"
+          },
+          {
+            "phrase": "捜査を続ける",
+            "meaning": "melanjutkan penyelidikan"
+          },
+          {
+            "phrase": "容疑者を逮捕する",
+            "meaning": "menangkap tersangka"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "警察は、犯罪の疑いがある事件について捜査を始めました。",
+            "translation": "Polisi mulai menyelidiki perkara yang diduga berkaitan dengan tindak kejahatan."
+          },
+          {
+            "kanji": "警察官は、容疑者から話を聞きました。",
+            "translation": "Petugas polisi mendengarkan keterangan dari tersangka."
+          },
+          {
+            "kanji": "集めた証拠を確認してから、捜査を続けます。",
+            "translation": "Penyelidikan akan dilanjutkan setelah bukti yang terkumpul diperiksa."
+          },
+          {
+            "kanji": "警察は、事件に関係があると考えられる人を逮捕しました。",
+            "translation": "Polisi menangkap orang yang dianggap memiliki hubungan dengan perkara tersebut."
+          },
+          {
+            "kanji": "捜査の結果、事件の事実が少しずつ明らかになりました。",
+            "translation": "Sebagai hasil penyelidikan, fakta perkara itu sedikit demi sedikit menjadi jelas."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "犯罪 dan 容疑者",
+            "text": "犯罪（はんざい）adalah tindak kejahatan. 容疑者（ようぎしゃ）adalah orang yang dicurigai terlibat, tetapi status tersangka tidak dengan sendirinya berarti orang tersebut telah terbukti bersalah."
+          },
+          {
+            "title": "証拠 dan 捜査",
+            "text": "証拠（しょうこ）adalah bukti yang diperiksa. 捜査（そうさ）adalah proses penyelidikan untuk mengetahui fakta suatu perkara."
+          }
+        ]
+      },
+      {
+        "title": "Orang-orang dalam proses hukum",
+        "explanation": "弁護士 memberikan bantuan dan pembelaan hukum. 被告 adalah pihak yang digugat atau didakwa dalam perkara, sedangkan 原告 adalah pihak yang mengajukan gugatan. 警察署 adalah kantor polisi, dan 警察官 adalah petugas polisi.",
+        "focusWords": [
+          "弁護士",
+          "被告",
+          "原告",
+          "警察署",
+          "警察官"
+        ],
+        "collocations": [
+          {
+            "phrase": "弁護士に相談する",
+            "meaning": "berkonsultasi dengan pengacara"
+          },
+          {
+            "phrase": "被告の主張",
+            "meaning": "pernyataan atau argumen terdakwa"
+          },
+          {
+            "phrase": "原告が訴える",
+            "meaning": "penggugat mengajukan gugatan"
+          },
+          {
+            "phrase": "警察署に届ける",
+            "meaning": "melapor ke kantor polisi"
+          },
+          {
+            "phrase": "警察官に質問する",
+            "meaning": "bertanya kepada petugas polisi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "困ったことがあれば、弁護士に相談することができます。",
+            "translation": "Jika menghadapi masalah, kita dapat berkonsultasi dengan pengacara."
+          },
+          {
+            "kanji": "裁判では、原告と被告がそれぞれ自分の意見を述べます。",
+            "translation": "Dalam persidangan, penggugat dan tergugat masing-masing menyampaikan pendapatnya."
+          },
+          {
+            "kanji": "弁護士は、被告の立場を考えて説明しました。",
+            "translation": "Pengacara memberikan penjelasan dengan mempertimbangkan posisi terdakwa."
+          },
+          {
+            "kanji": "落とし物を見つけたので、近くの警察署に届けました。",
+            "translation": "Karena menemukan barang yang hilang, saya menyerahkannya ke kantor polisi terdekat."
+          },
+          {
+            "kanji": "警察官は、町の人に交通安全について話しました。",
+            "translation": "Petugas polisi berbicara kepada warga kota mengenai keselamatan lalu lintas."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "弁護士",
+            "text": "弁護士（べんごし）adalah ahli hukum yang memberikan nasihat dan bantuan hukum, termasuk mewakili atau membela klien."
+          },
+          {
+            "title": "被告 dan 原告",
+            "text": "Dalam perkara perdata, 被告（ひこく）adalah pihak yang digugat dan 原告（げんこく）adalah pihak yang menggugat. Dalam perkara pidana, 被告 lebih tepat diterjemahkan sebagai terdakwa."
+          }
+        ]
+      },
+      {
+        "title": "Putusan dan hukuman",
+        "explanation": "有罪 berarti dinyatakan bersalah, sedangkan 無罪 berarti tidak terbukti bersalah. 証言 adalah keterangan yang diberikan sebagai kesaksian. 罰金 merupakan hukuman berupa pembayaran uang, sementara 刑罰 dan 懲役 berkaitan dengan jenis hukuman pidana.",
+        "focusWords": [
+          "有罪",
+          "無罪",
+          "証言",
+          "罰金",
+          "懲役"
+        ],
+        "collocations": [
+          {
+            "phrase": "有罪と判断される",
+            "meaning": "dinyatakan bersalah"
+          },
+          {
+            "phrase": "無罪の判決",
+            "meaning": "putusan tidak bersalah"
+          },
+          {
+            "phrase": "証言をする",
+            "meaning": "memberikan kesaksian"
+          },
+          {
+            "phrase": "罰金を払う",
+            "meaning": "membayar denda"
+          },
+          {
+            "phrase": "懲役を受ける",
+            "meaning": "menjalani hukuman penjara"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "裁判の結果、被告は無罪になりました。",
+            "translation": "Sebagai hasil persidangan, terdakwa dinyatakan tidak bersalah."
+          },
+          {
+            "kanji": "証人の証言が、裁判で重要な役割を果たしました。",
+            "translation": "Kesaksian saksi memainkan peran penting dalam persidangan."
+          },
+          {
+            "kanji": "法律に違反すると、罰金を払わなければならない場合があります。",
+            "translation": "Jika melanggar hukum, ada kalanya seseorang harus membayar denda."
+          },
+          {
+            "kanji": "判決によって、被告に刑罰が与えられました。",
+            "translation": "Berdasarkan putusan, hukuman pidana dijatuhkan kepada terdakwa."
+          },
+          {
+            "kanji": "懲役の期間は、犯罪の内容などによって決まります。",
+            "translation": "Lamanya hukuman penjara ditentukan antara lain berdasarkan jenis tindak kejahatannya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "有罪 dan 無罪",
+            "text": "有罪（ゆうざい）berarti dinyatakan bersalah oleh pengadilan. 無罪（むざい）berarti tidak bersalah atau tidak terbukti bersalah."
+          },
+          {
+            "title": "罰金 dan 懲役",
+            "text": "罰金（ばっきん）adalah hukuman berupa pembayaran uang. 懲役（ちょうえき）adalah hukuman pidana berupa penjara dengan kewajiban kerja menurut sistem hukum Jepang."
+          }
+        ]
+      },
+      {
+        "title": "Tindakan dan proses hukum",
+        "explanation": "逮捕する berarti melakukan penangkapan. 起訴する berarti mengajukan tuntutan pidana melalui proses penuntutan. 弁護する berarti membela seseorang secara hukum, 釈放する berarti membebaskan seseorang dari tahanan, sedangkan 処罰する berarti menjatuhkan hukuman atau sanksi.",
+        "focusWords": [
+          "逮捕する",
+          "起訴する",
+          "弁護する",
+          "釈放する",
+          "処罰する"
+        ],
+        "collocations": [
+          {
+            "phrase": "容疑者を逮捕する",
+            "meaning": "menangkap tersangka"
+          },
+          {
+            "phrase": "容疑者を起訴する",
+            "meaning": "mengajukan tuntutan pidana terhadap tersangka"
+          },
+          {
+            "phrase": "被告を弁護する",
+            "meaning": "membela terdakwa"
+          },
+          {
+            "phrase": "容疑者を釈放する",
+            "meaning": "membebaskan tersangka dari tahanan"
+          },
+          {
+            "phrase": "法律に従って処罰する",
+            "meaning": "menghukum sesuai hukum"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "警察は容疑者を逮捕し、関係する資料を確認しました。",
+            "translation": "Polisi menangkap tersangka dan memeriksa dokumen yang berkaitan."
+          },
+          {
+            "kanji": "検察は、集めた証拠を確認してから容疑者を起訴しました。",
+            "translation": "Pihak kejaksaan mengajukan tuntutan terhadap tersangka setelah memeriksa bukti yang terkumpul."
+          },
+          {
+            "kanji": "弁護士は、裁判で被告を弁護しました。",
+            "translation": "Pengacara membela terdakwa dalam persidangan."
+          },
+          {
+            "kanji": "十分な証拠がなかったため、その人は釈放されました。",
+            "translation": "Karena tidak terdapat cukup bukti, orang tersebut dibebaskan dari tahanan."
+          },
+          {
+            "kanji": "法律に従って、公平に処罰することが大切です。",
+            "translation": "Penting untuk menjatuhkan hukuman secara adil sesuai hukum."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "逮捕する dan 起訴する",
+            "text": "逮捕する（たいほする）adalah tindakan penangkapan. 起訴する（きそする）adalah tindakan mengajukan tuntutan pidana; keduanya merupakan tahap yang berbeda."
+          },
+          {
+            "title": "釈放する dan 処罰する",
+            "text": "釈放する（しゃくほうする）berarti membebaskan seseorang dari tahanan. 処罰する（しょばつする）berarti menjatuhkan hukuman atau sanksi."
+          }
+        ]
+      },
+      {
+        "title": "Politik dan pemilihan umum",
+        "explanation": "政治 berarti urusan pemerintahan dan pengelolaan negara atau masyarakat. 政党 adalah organisasi politik, 政治家 adalah orang yang aktif dalam politik, 候補者 adalah orang yang mencalonkan diri, dan 選挙 adalah proses pemilihan umum.",
+        "focusWords": [
+          "政治",
+          "政党",
+          "政治家",
+          "候補者",
+          "選挙"
+        ],
+        "collocations": [
+          {
+            "phrase": "政治に関心を持つ",
+            "meaning": "memiliki ketertarikan pada politik"
+          },
+          {
+            "phrase": "政党に所属する",
+            "meaning": "bergabung dengan partai politik"
+          },
+          {
+            "phrase": "政治家として活動する",
+            "meaning": "beraktivitas sebagai politikus"
+          },
+          {
+            "phrase": "候補者を選ぶ",
+            "meaning": "memilih kandidat"
+          },
+          {
+            "phrase": "選挙に参加する",
+            "meaning": "berpartisipasi dalam pemilihan umum"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "若い人も、社会や政治について考えることが大切です。",
+            "translation": "Penting bagi generasi muda juga untuk memikirkan masyarakat dan politik."
+          },
+          {
+            "kanji": "それぞれの政党が、異なる政策を発表しました。",
+            "translation": "Masing-masing partai politik mengumumkan kebijakan yang berbeda."
+          },
+          {
+            "kanji": "政治家は、市民の意見を聞く必要があります。",
+            "translation": "Politikus perlu mendengarkan pendapat warga."
+          },
+          {
+            "kanji": "選挙の前に、候補者が自分の考えを説明しました。",
+            "translation": "Sebelum pemilihan umum, para kandidat menjelaskan pemikiran mereka."
+          },
+          {
+            "kanji": "選挙では、候補者の政策をよく確認してから投票しましょう。",
+            "translation": "Dalam pemilihan umum, mari periksa kebijakan para kandidat dengan saksama sebelum memberikan suara."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "政治 dan 政党",
+            "text": "政治（せいじ）adalah kegiatan atau urusan mengelola negara dan masyarakat. 政党（せいとう）adalah organisasi yang menghimpun orang dengan tujuan dan kebijakan politik tertentu."
+          },
+          {
+            "title": "候補者 dan 選挙",
+            "text": "候補者（こうほしゃ）adalah orang yang menjadi calon dalam pemilihan. 選挙（せんきょ）adalah proses memilih wakil atau pemimpin melalui pemberian suara."
+          }
+        ]
+      }
+    ]
   }
 ]
