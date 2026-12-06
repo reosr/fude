@@ -6424,5 +6424,220 @@
         "explanation": "分別する（ぶんべつする）berarti memilah atau memisahkan barang berdasarkan jenisnya."
       }
     ]
+  },
+  {
+    "bab": 79,
+    "questions": [
+      {
+        "id": "b79-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti hukum atau undang-undang.",
+        "sentence": "この国では、（ ___ ）に従って問題を解決します。",
+        "answer": "法律",
+        "options": [
+          "法律",
+          "判決",
+          "証拠",
+          "犯罪"
+        ],
+        "explanation": "法律（ほうりつ）berarti hukum atau undang-undang."
+      },
+      {
+        "id": "b79-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pengadilan.",
+        "sentence": "事件について話し合うために、（ ___ ）へ行きました。",
+        "answer": "裁判所",
+        "options": [
+          "裁判所",
+          "警察署",
+          "政党",
+          "選挙"
+        ],
+        "explanation": "裁判所（さいばんしょ）adalah lembaga atau tempat untuk memeriksa perkara."
+      },
+      {
+        "id": "b79-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti hakim.",
+        "sentence": "（ ___ ）が、証拠を確認して判決を出しました。",
+        "answer": "裁判官",
+        "options": [
+          "裁判官",
+          "弁護士",
+          "政治家",
+          "候補者"
+        ],
+        "explanation": "裁判官（さいばんかん）adalah orang yang memeriksa dan memutus perkara di pengadilan."
+      },
+      {
+        "id": "b79-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pengacara.",
+        "sentence": "裁判の前に、（ ___ ）に相談しました。",
+        "answer": "弁護士",
+        "options": [
+          "弁護士",
+          "容疑者",
+          "警察官",
+          "裁判官"
+        ],
+        "explanation": "弁護士（べんごし）adalah ahli hukum yang memberikan bantuan atau pembelaan hukum."
+      },
+      {
+        "id": "b79-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti putusan pengadilan.",
+        "sentence": "裁判のあとで、正式な（ ___ ）が出ました。",
+        "answer": "判決",
+        "options": [
+          "判決",
+          "証言",
+          "捜査",
+          "罰金"
+        ],
+        "explanation": "判決（はんけつ）adalah keputusan resmi yang dikeluarkan pengadilan."
+      },
+      {
+        "id": "b79-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tersangka.",
+        "sentence": "警察は、事件の（ ___ ）から話を聞きました。",
+        "answer": "容疑者",
+        "options": [
+          "容疑者",
+          "原告",
+          "裁判官",
+          "候補者"
+        ],
+        "explanation": "容疑者（ようぎしゃ）adalah orang yang dicurigai terlibat dalam suatu perkara."
+      },
+      {
+        "id": "b79-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti bukti.",
+        "sentence": "警察は、事件に関係する（ ___ ）を集めています。",
+        "answer": "証拠",
+        "options": [
+          "証拠",
+          "法律",
+          "政党",
+          "判決"
+        ],
+        "explanation": "証拠（しょうこ）adalah sesuatu yang digunakan untuk mendukung atau memeriksa suatu dugaan."
+      },
+      {
+        "id": "b79-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penyelidikan.",
+        "sentence": "警察は、事件について（ ___ ）を続けています。",
+        "answer": "捜査",
+        "options": [
+          "捜査",
+          "選挙",
+          "裁判",
+          "政治"
+        ],
+        "explanation": "捜査（そうさ）berarti penyelidikan terhadap suatu perkara."
+      },
+      {
+        "id": "b79-v9",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menangkap.",
+        "sentence": "警察は容疑者を（ ___ ）しました。",
+        "answer": "逮捕",
+        "options": [
+          "逮捕",
+          "起訴",
+          "弁護",
+          "釈放"
+        ],
+        "explanation": "逮捕する（たいほする）berarti menangkap seseorang secara resmi."
+      },
+      {
+        "id": "b79-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti denda uang.",
+        "sentence": "交通規則に違反したため、（ ___ ）を払いました。",
+        "answer": "罰金",
+        "options": [
+          "罰金",
+          "懲役",
+          "証拠",
+          "判決"
+        ],
+        "explanation": "罰金（ばっきん）adalah hukuman berupa pembayaran uang."
+      },
+      {
+        "id": "b79-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti terdakwa.",
+        "sentence": "（ ___ ）は、裁判で自分の意見を述べました。",
+        "answer": "被告",
+        "options": [
+          "被告",
+          "原告",
+          "証人",
+          "候補者"
+        ],
+        "explanation": "被告（ひこく）adalah pihak yang digugat atau didakwa dalam perkara."
+      },
+      {
+        "id": "b79-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penggugat.",
+        "sentence": "（ ___ ）は、裁判所に問題を説明しました。",
+        "answer": "原告",
+        "options": [
+          "原告",
+          "被告",
+          "容疑者",
+          "警察官"
+        ],
+        "explanation": "原告（げんこく）adalah pihak yang mengajukan gugatan dalam perkara perdata."
+      },
+      {
+        "id": "b79-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tidak bersalah atau tidak terbukti bersalah.",
+        "sentence": "裁判の結果、その人は（ ___ ）になりました。",
+        "answer": "無罪",
+        "options": [
+          "無罪",
+          "有罪",
+          "犯罪",
+          "刑罰"
+        ],
+        "explanation": "無罪（むざい）berarti tidak bersalah atau tidak terbukti bersalah."
+      },
+      {
+        "id": "b79-v14",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti membela secara hukum.",
+        "sentence": "弁護士は、裁判で被告を（ ___ ）しました。",
+        "answer": "弁護",
+        "options": [
+          "弁護",
+          "処罰",
+          "逮捕",
+          "起訴"
+        ],
+        "explanation": "弁護する（べんごする）berarti memberikan pembelaan hukum."
+      },
+      {
+        "id": "b79-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pemilihan umum.",
+        "sentence": "次の（ ___ ）では、候補者の考えをよく確認しましょう。",
+        "answer": "選挙",
+        "options": [
+          "選挙",
+          "政党",
+          "政治",
+          "裁判"
+        ],
+        "explanation": "選挙（せんきょ）adalah proses pemilihan umum."
+      }
+    ]
   }
 ]
