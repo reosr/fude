@@ -30931,6 +30931,13 @@
             "kanji": "<ruby>交通事故<rt>こうつうじこ</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐために、<ruby>周囲<rt>しゅうい</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>してください。",
             "translation": "Untuk mencegah kecelakaan lalu lintas, perhatikan keadaan di sekitar dengan saksama."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menggunakan sarana transportasi",
+            "formula": "[Pelaku/topik] は + [Sarana transportasi] を + 利用する。",
+            "explanation": "を menandai sarana transportasi yang digunakan. Kata kerja 利用する menyatakan penggunaan layanan atau fasilitas."
+          }
         ]
       },
       {
@@ -30979,6 +30986,13 @@
           {
             "kanji": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>として<ruby>働<rt>はたら</rt></ruby>くために、<ruby>運転免許<rt>うんてんめんきょ</rt></ruby>を<ruby>取得<rt>しゅとく</rt></ruby>しました。",
             "translation": "Saya memperoleh SIM agar dapat bekerja sebagai pengemudi."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan pekerjaan atau tempat bekerja",
+            "formula": "[Orang] は + [Pekerjaan] として + 働く。",
+            "explanation": "として menandai peran atau posisi yang dijalankan. Contoh: 運転手として働く berarti bekerja sebagai pengemudi."
           }
         ]
       },
@@ -31029,6 +31043,13 @@
             "kanji": "<ruby>乗<rt>の</rt></ruby>り<ruby>過<rt>す</rt></ruby>ごしてしまったので、<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>降<rt>お</rt></ruby>りました。",
             "translation": "Karena terlanjur melewati stasiun tujuan, saya turun di stasiun berikutnya."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan perpindahan dari satu kendaraan ke kendaraan lain",
+            "formula": "[Kendaraan/jalur asal] から + [Kendaraan/jalur tujuan] に + 乗り換える。",
+            "explanation": "から menandai kendaraan atau jalur yang ditinggalkan, sedangkan に menandai kendaraan atau jalur yang digunakan setelah berpindah."
+          }
         ]
       },
       {
@@ -31077,6 +31098,13 @@
           {
             "kanji": "<ruby>大雪<rt>おおゆき</rt></ruby>のため、<ruby>一部<rt>いちぶ</rt></ruby>のバスが<ruby>運休<rt>うんきゅう</rt></ruby>しています。",
             "translation": "Karena salju lebat, sebagian layanan bus dibatalkan sementara."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan keterlambatan atau pembatalan layanan",
+            "formula": "[Kendaraan/layanan] が + 遅延する／運休する。",
+            "explanation": "が menandai layanan yang mengalami keadaan tersebut. 遅延する berarti terlambat, sedangkan 運休する berarti layanan dibatalkan atau dihentikan sementara."
           }
         ]
       },
@@ -31127,6 +31155,13 @@
             "kanji": "<ruby>特急<rt>とっきゅう</rt></ruby>は<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>目的地<rt>もくてきち</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きます。",
             "translation": "Kereta ekspres terbatas sampai ke tujuan lebih cepat daripada kereta yang berhenti di setiap stasiun."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan kondisi layanan dan jenis kereta",
+            "formula": "[Kereta/layanan] が + 遅延する。／[Penumpang] は + [Jenis kereta] に + 乗る。",
+            "explanation": "が menandai layanan yang terlambat. に menandai kendaraan yang dinaiki, misalnya 特急に乗る."
+          }
         ]
       },
       {
@@ -31175,6 +31210,13 @@
           {
             "kanji": "<ruby>大<rt>おお</rt></ruby>きな<ruby>荷物<rt>にもつ</rt></ruby>は、<ruby>宅配便<rt>たくはいびん</rt></ruby>で<ruby>送<rt>おく</rt></ruby>ることにしました。",
             "translation": "Saya memutuskan untuk mengirim barang besar itu menggunakan layanan kurir."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Mengirim barang menggunakan layanan tertentu",
+            "formula": "[Barang] を + [Layanan pengiriman] で + 送る。",
+            "explanation": "を menandai barang yang dikirim, sedangkan で menunjukkan sarana atau layanan yang digunakan."
           }
         ]
       }
@@ -31453,6 +31495,13 @@
             "kanji": "<ruby>分<rt>わ</rt></ruby>からないことがあれば、<ruby>行政機関<rt>ぎょうせいきかん</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>で<ruby>確認<rt>かくにん</rt></ruby>してください。",
             "translation": "Jika ada hal yang tidak dipahami, silakan memastikannya di loket instansi pemerintahan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Mengurus prosedur di kantor pemerintahan",
+            "formula": "[Tempat/loket] で + [Prosedur] を + する。",
+            "explanation": "で menandai tempat mengurus administrasi, sedangkan を menandai prosedur yang dilakukan."
+          }
         ]
       },
       {
@@ -31501,6 +31550,13 @@
           {
             "kanji": "<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>印鑑登録<rt>いんかんとうろく</rt></ruby>をしてから、<ruby>登録<rt>とうろく</rt></ruby>の<ruby>証明書<rt>しょうめいしょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りました。",
             "translation": "Setelah mendaftarkan cap pribadi di kantor kota, saya menerima surat keterangannya."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Memperoleh dokumen kependudukan",
+            "formula": "[Orang] は + [Dokumen] を + 取得する。",
+            "explanation": "を menandai dokumen yang diperoleh. 取得する digunakan untuk memperoleh dokumen atau hak secara resmi."
           }
         ]
       },
@@ -31551,6 +31607,13 @@
             "kanji": "<ruby>代理<rt>だいり</rt></ruby>で<ruby>申請<rt>しんせい</rt></ruby>する<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>委任状<rt>いにんじょう</rt></ruby>も<ruby>必要<rt>ひつよう</rt></ruby>です。",
             "translation": "Jika mengajukan permohonan sebagai wakil, surat kuasa juga diperlukan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Memverifikasi identitas dan mengajukan dokumen",
+            "formula": "[Petugas/lembaga] は + [Identitas] を + 確認する。／[Pemohon] は + [Formulir] に + 記入する。",
+            "explanation": "を menandai identitas yang diperiksa. に menandai formulir tempat informasi dituliskan."
+          }
         ]
       },
       {
@@ -31599,6 +31662,13 @@
           {
             "kanji": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したら、<ruby>住所変更<rt>じゅうしょへんこう</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れずに<ruby>届<rt>とど</rt></ruby>け<ruby>出<rt>で</rt></ruby>てください。",
             "translation": "Setelah pindah, jangan lupa melaporkan perubahan alamat."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Membubuhkan cap pada dokumen",
+            "formula": "[Dokumen] に + [Cap pribadi] を + 捺印する。",
+            "explanation": "に menandai dokumen yang diberi cap, sedangkan を menandai cap yang dibubuhkan."
           }
         ]
       },
@@ -31649,6 +31719,13 @@
             "kanji": "<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>書類<rt>しょるい</rt></ruby>がそろうと、<ruby>申請<rt>しんせい</rt></ruby>が<ruby>正式<rt>せいしき</rt></ruby>に<ruby>受理<rt>じゅり</rt></ruby>されます。",
             "translation": "Setelah semua dokumen yang diperlukan lengkap, permohonan akan diterima secara resmi."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Melaporkan perpindahan tempat tinggal",
+            "formula": "[Orang] は + [Laporan pindah] を + [Kantor pemerintahan] に + 提出する。",
+            "explanation": "を menandai laporan yang diserahkan, sedangkan に menandai kantor atau loket tujuan penyerahan."
+          }
         ]
       },
       {
@@ -31697,6 +31774,13 @@
           {
             "kanji": "<ruby>結婚<rt>けっこん</rt></ruby>したあとで、<ruby>婚姻届<rt>こんいんとどけ</rt></ruby>を<ruby>役所<rt>やくしょ</rt></ruby>に<ruby>提出<rt>ていしゅつ</rt></ruby>しました。",
             "translation": "Setelah menikah, saya menyerahkan laporan pernikahan ke kantor pemerintahan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Mengurus penerbitan ulang dan pembayaran resmi",
+            "formula": "[Dokumen] を + 再発行する。／[Pajak/iuran] を + 納付する。",
+            "explanation": "を menandai dokumen yang diterbitkan ulang atau kewajiban yang dibayar. 再発行する berarti menerbitkan kembali, sedangkan 納付する berarti membayar kewajiban resmi."
           }
         ]
       }
@@ -31975,6 +32059,13 @@
             "kanji": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>改良<rt>かいりょう</rt></ruby>して、<ruby>生産性<rt>せいさんせい</rt></ruby>を<ruby>高<rt>たか</rt></ruby>めました。",
             "translation": "Dengan menyempurnakan mesin, produktivitas meningkat."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menjelaskan kegiatan produksi dan bahan baku",
+            "formula": "[Pabrik/perusahaan] は + [Barang] を + [Jumlah] 生産する。",
+            "explanation": "を menandai barang yang dihasilkan. 生産量 menyatakan jumlah produksi, sedangkan 生産性 menyatakan tingkat produktivitas."
+          }
         ]
       },
       {
@@ -32023,6 +32114,13 @@
           {
             "kanji": "<ruby>製品<rt>せいひん</rt></ruby>ができるまでには、いくつもの<ruby>工程<rt>こうてい</rt></ruby>があります。",
             "translation": "Ada beberapa tahapan sebelum sebuah produk selesai dibuat."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Mengolah dan merakit komponen",
+            "formula": "[Bahan/komponen] を + 加工する／組み立てる。",
+            "explanation": "を menandai bahan atau bagian yang dikenai tindakan. 加工する berarti mengolah, sedangkan 組み立てる berarti merakit."
           }
         ]
       },
@@ -32073,6 +32171,13 @@
             "kanji": "<ruby>新製品<rt>しんせいひん</rt></ruby>を<ruby>発売<rt>はつばい</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>試作品<rt>しさくひん</rt></ruby>を<ruby>試<rt>ため</rt></ruby>しました。",
             "translation": "Sebelum meluncurkan produk baru, kami menguji purwarupanya."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan proses produksi massal",
+            "formula": "[Perusahaan/pabrik] は + [Produk] を + 大量生産する。",
+            "explanation": "を menandai produk yang dibuat dalam jumlah besar. 生産ライン dan 製造工程 menjelaskan jalur serta tahapan pembuatannya."
+          }
         ]
       },
       {
@@ -32121,6 +32226,13 @@
           {
             "kanji": "<ruby>出荷<rt>しゅっか</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>作業員<rt>さぎょういん</rt></ruby>が<ruby>検品<rt>けんぴん</rt></ruby>をして<ruby>不良品<rt>ふりょうひん</rt></ruby>を<ruby>分<rt>わ</rt></ruby>けます。",
             "translation": "Sebelum dikirim, pekerja memeriksa barang dan memisahkan produk yang cacat."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Membuat produk percobaan dan mengelola stok",
+            "formula": "[Perusahaan] は + [Produk] を + 試作する。／[Pihak] は + [Persediaan] を + 管理する。",
+            "explanation": "を menandai produk yang dibuat sebagai percobaan atau persediaan yang dikelola."
           }
         ]
       },
@@ -32171,6 +32283,13 @@
             "kanji": "<ruby>長<rt>なが</rt></ruby>く<ruby>使<rt>つか</rt></ruby>えるように、<ruby>材料<rt>ざいりょう</rt></ruby>の<ruby>耐久性<rt>たいきゅうせい</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べています。",
             "translation": "Kami memeriksa daya tahan bahan agar dapat digunakan dalam waktu lama."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Memastikan kesesuaian produk dengan standar",
+            "formula": "[Produk] が + [Standar] に + 合っているか + 確認する。",
+            "explanation": "が menandai produk yang diperiksa. に合っている berarti sesuai dengan standar, sedangkan か menjadikan bagian tersebut hal yang diperiksa."
+          }
         ]
       },
       {
@@ -32219,6 +32338,13 @@
           {
             "kanji": "<ruby>注文<rt>ちゅうもん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えても、<ruby>納期<rt>のうき</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることが<ruby>大切<rt>たいせつ</rt></ruby>です。",
             "translation": "Meskipun pesanan meningkat, memenuhi tenggat penyerahan tetap penting."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Memenuhi tenggat dan mengendalikan biaya produksi",
+            "formula": "[Pihak/pabrik] は + [原価] を + 計算する。／[Pihak] は + [納期] を + 守る。",
+            "explanation": "を menandai biaya yang dihitung atau tenggat yang harus dipenuhi. 原価 adalah biaya pokok produksi dan 納期 adalah batas waktu penyerahan."
           }
         ]
       }
@@ -32497,6 +32623,13 @@
             "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しい<ruby>社員<rt>しゃいん</rt></ruby>を<ruby>採用<rt>さいよう</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
             "translation": "Perusahaan berencana merekrut karyawan baru bulan depan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan mulai bekerja atau berganti pekerjaan",
+            "formula": "[Orang] は + [Perusahaan] に + 就職する。／[Orang] は + 転職する。",
+            "explanation": "に menandai perusahaan tempat seseorang mulai bekerja. 転職する berarti berpindah pekerjaan atau perusahaan."
+          }
         ]
       },
       {
@@ -32545,6 +32678,13 @@
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>お</rt></ruby>わらず、<ruby>残業<rt>ざんぎょう</rt></ruby>をしました。",
             "translation": "Kemarin pekerjaan belum selesai, jadi saya lembur."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan tempat dan kondisi kerja",
+            "formula": "[Orang] は + [Tempat kerja] に + 勤務する。／[Orang] は + 残業する。",
+            "explanation": "に menandai tempat atau organisasi tempat seseorang bekerja. 残業する berarti bekerja melewati jam kerja biasa."
           }
         ]
       },
@@ -32595,6 +32735,13 @@
             "kanji": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>業績<rt>ぎょうせき</rt></ruby>がよかったので、<ruby>賞与<rt>しょうよ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えました。",
             "translation": "Tahun ini bonus meningkat karena kinerja perusahaan baik."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan penerimaan gaji dan bonus",
+            "formula": "[Pekerja] は + [Perusahaan] から + [給与／賞与] を + 受け取る。",
+            "explanation": "から menandai pihak yang memberikan pembayaran, sedangkan を menandai gaji atau bonus yang diterima."
+          }
         ]
       },
       {
@@ -32643,6 +32790,13 @@
           {
             "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>制度<rt>せいど</rt></ruby>では、<ruby>育児休暇<rt>いくじきゅうか</rt></ruby>や<ruby>産休<rt>さんきゅう</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>できます。",
             "translation": "Dalam sistem perusahaan ini, cuti pengasuhan anak dan cuti melahirkan dapat digunakan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan pengambilan cuti atau tunjangan",
+            "formula": "[Karyawan] は + [Jenis cuti/tunjangan] を + 取得する／受ける。",
+            "explanation": "を menandai jenis cuti atau tunjangan yang diperoleh. 取得する sering digunakan untuk mengambil hak secara resmi."
           }
         ]
       },
@@ -32693,6 +32847,13 @@
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>契約社員<rt>けいやくしゃいん</rt></ruby>として<ruby>三年<rt>さんねん</rt></ruby><ruby>働<rt>はたら</rt></ruby>いています。",
             "translation": "Dia sudah bekerja sebagai karyawan kontrak selama tiga tahun."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Membuat kontrak kerja",
+            "formula": "[Pekerja/perusahaan] は + [Pihak lain] と + [雇用契約] を + 結ぶ。",
+            "explanation": "と menandai pihak yang membuat perjanjian bersama, sedangkan を menandai kontrak yang dibuat."
+          }
         ]
       },
       {
@@ -32741,6 +32902,13 @@
           {
             "kanji": "<ruby>面接<rt>めんせつ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>までに<ruby>履歴書<rt>りれきしょ</rt></ruby>を<ruby>用意<rt>ようい</rt></ruby>してください。",
             "translation": "Silakan siapkan CV sebelum hari wawancara."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Melamar pekerjaan dan menyerahkan CV",
+            "formula": "[Pelamar] は + [Pekerjaan/lowongan] に + 応募する。／[Pelamar] は + [履歴書] を + 提出する。",
+            "explanation": "に menandai pekerjaan atau lowongan yang dilamar. を menandai CV yang diserahkan."
           }
         ]
       }
@@ -33019,6 +33187,13 @@
             "kanji": "<ruby>洋室<rt>ようしつ</rt></ruby>より<ruby>和室<rt>わしつ</rt></ruby>のほうが<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>くという<ruby>人<rt>ひと</rt></ruby>もいます。",
             "translation": "Ada juga orang yang merasa kamar bergaya Jepang lebih menenangkan daripada kamar bergaya Barat."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan tempat menginap",
+            "formula": "[Orang/wisatawan] は + [Penginapan] に + 泊まる。",
+            "explanation": "に menandai tempat seseorang menginap. 旅館 dan 民宿 merupakan jenis tempat penginapan."
+          }
         ]
       },
       {
@@ -33067,6 +33242,13 @@
           {
             "kanji": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>は<ruby>観光案内所<rt>かんこうあんないじょ</rt></ruby>で<ruby>町<rt>まち</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>をもらいました。",
             "translation": "Wisatawan mendapatkan peta kota di pusat informasi wisata."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menjelaskan wisatawan dan tempat informasi",
+            "formula": "[Wisatawan] は + [Tempat wisata] を + 訪れる。／[Wisatawan] は + [Pusat informasi] で + 情報を得る。",
+            "explanation": "を menandai tempat yang dikunjungi, sedangkan で menandai tempat memperoleh informasi."
           }
         ]
       },
@@ -33117,6 +33299,13 @@
             "kanji": "<ruby>帰<rt>かえ</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>土産店<rt>みやげてん</rt></ruby>で<ruby>小<rt>ちい</rt></ruby>さな<ruby>人形<rt>にんぎょう</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
             "translation": "Sebelum pulang, saya membeli boneka kecil di toko suvenir."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Membeli produk khas dan memilih oleh-oleh",
+            "formula": "[Orang] は + [Tempat] で + [Produk khas] を + 買う。",
+            "explanation": "で menandai lokasi pembelian, sedangkan を menandai produk yang dibeli."
+          }
         ]
       },
       {
@@ -33165,6 +33354,13 @@
           {
             "kanji": "<ruby>個人旅行<rt>こじんりょこう</rt></ruby>では、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>行動<rt>こうどう</rt></ruby>できます。",
             "translation": "Dalam perjalanan mandiri, kita dapat beraktivitas sesuai jadwal sendiri."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyusun rencana perjalanan",
+            "formula": "[Orang/agen] は + [旅行日程] を + 立てる。／[Orang] は + [Perjalanan kelompok] に + 参加する。",
+            "explanation": "を menandai jadwal yang disusun, sedangkan に menandai kegiatan atau perjalanan yang diikuti."
           }
         ]
       },
@@ -33215,6 +33411,13 @@
             "kanji": "<ruby>到着<rt>とうちゃく</rt></ruby>したら、<ruby>受付<rt>うけつけ</rt></ruby>で<ruby>チェックイン<rt>チェックイン</rt></ruby>をしてください。",
             "translation": "Setelah tiba, silakan melakukan check-in di bagian resepsionis."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Memeriksa ketersediaan kamar dan melakukan check-in",
+            "formula": "[Penginapan] は + [空室／満室] だ。／[Tamu] は + [ホテル] に + チェックインする。",
+            "explanation": "空室 dan 満室 menjelaskan ketersediaan kamar. に menandai tempat tujuan untuk check-in."
+          }
         ]
       },
       {
@@ -33263,6 +33466,13 @@
           {
             "kanji": "<ruby>海外<rt>かいがい</rt></ruby>へ<ruby>旅行<rt>りょこう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>旅行保険<rt>りょこうほけん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りました。",
             "translation": "Sebelum bepergian ke luar negeri, saya mengikuti asuransi perjalanan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan lama menginap dan biaya perjalanan",
+            "formula": "[Orang] は + [Penginapan] に + 連泊する。／[Orang] は + [旅行保険] に + 入る。",
+            "explanation": "に menandai tempat menginap atau layanan asuransi yang diikuti. 連泊する berarti menginap beberapa malam berturut-turut."
           }
         ]
       }
