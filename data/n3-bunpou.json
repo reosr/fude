@@ -11835,7 +11835,7 @@
             "translation": "Di sawah, tanaman padi mulai berisi saat musim gugur."
           },
           {
-            "kanji": "<ruby>丘<rt>おか</rt></ruby>の上から、<ruby>沖<rt>おき</rt></ruby>に浮かぶ大きな<ruby>岩<rt>いわ</rt></ruby>を眺めた。",
+            "kanji": "<ruby>丘<rt>おか</rt></ruby>の上から、<ruby>沖<rt>おき</rt></ruby>に見える大きな<ruby>岩<rt>いわ</rt></ruby>を眺めた。",
             "translation": "Dari atas bukit, saya memandang batu besar yang tampak di perairan lepas pantai."
           }
         ],
@@ -12555,7 +12555,7 @@
         "kanji": "局",
         "kana": "きょく",
         "romaji": "kyoku",
-        "meaning": "biro; departemen; kantor layanan"
+        "meaning": "instansi atau bagian layanan; kantor atau stasiun penyiaran (sering muncul sebagai unsur kata majemuk)"
       },
       {
         "kanji": "巨大",
@@ -12877,8 +12877,8 @@
             "translation": "Setelah pertandingan berakhir, para penonton satu per satu pulang ke rumah."
           },
           {
-            "kanji": "選手たちは全国大会でさまざまな<ruby>競技<rt>きょうぎ</rt></ruby>を行った。",
-            "translation": "Para atlet mengikuti berbagai cabang pertandingan dalam kejuaraan nasional."
+            "kanji": "選手たちは全国大会で<ruby>競技<rt>きょうぎ</rt></ruby>し、優勝を目指している。",
+            "translation": "Para atlet bertanding dalam kejuaraan nasional dan berusaha meraih kemenangan."
           }
         ],
         "usageNotes": [
@@ -13894,7 +13894,7 @@
             "translation": "Stasiun sangat ramai pada jam berangkat kerja pagi."
           },
           {
-            "kanji": "彼らは同じ目標に向かって、一つのチームを<ruby>組<rt>く</rt></ruby>んだ。",
+            "kanji": "彼らは同じ目標に向かってチームを<ruby>組<rt>く</rt></ruby>んだ。",
             "translation": "Mereka membentuk satu tim dengan tujuan yang sama."
           },
           {
@@ -14941,7 +14941,8 @@
           "少々",
           "実に",
           "じっとする",
-          "順調"
+          "順調",
+          "次第"
         ],
         "collocations": [
           {
@@ -14955,6 +14956,10 @@
           {
             "phrase": "少々お待ちください",
             "meaning": "harap menunggu sebentar"
+          },
+          {
+            "phrase": "準備ができ次第、連絡します",
+            "meaning": "Saya akan menghubungi segera setelah persiapan selesai"
           }
         ],
         "examples": [
@@ -14985,6 +14990,10 @@
           {
             "kanji": "準備は<ruby>順調<rt>じゅんちょう</rt></ruby>に進んでいるので、予定どおり開催できそうです。",
             "translation": "Persiapan berjalan lancar, jadi acara tampaknya bisa diselenggarakan sesuai jadwal."
+          },
+          {
+            "kanji": "資料が届き次第、内容を確認します。",
+            "translation": "Segera setelah dokumen tiba, saya akan memeriksa isinya."
           }
         ],
         "usageNotes": [
@@ -14995,6 +15004,10 @@
           {
             "title": "じゃあ",
             "text": "じゃあ adalah bentuk percakapan yang santai dari では. Gunakan dengan orang yang akrab."
+          },
+          {
+            "title": "次第",
+            "text": "次第 dapat berarti urutan atau keadaan; N次第で berarti bergantung pada N, sedangkan batang bentuk-ます + 次第 berarti segera setelah tindakan selesai."
           }
         ]
       }
