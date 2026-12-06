@@ -29932,5 +29932,194 @@
         "meaning": "tenggat waktu penyerahan atau penyelesaian pesanan"
       }
     ]
+  },
+  {
+    "bab": 35,
+    "level": "N3",
+    "title": "Kosakata N3 27: Dunia Kerja dan Ketenagakerjaan",
+    "tips": "Bab ini membahas proses mencari pekerjaan, status kepegawaian, jam kerja, gaji, dan hak pekerja. Perhatikan perbedaan <b>就職</b> (mulai mendapatkan atau memasuki pekerjaan), <b>転職</b> (berpindah pekerjaan), dan <b>退職</b> (berhenti dari pekerjaan). <br><br><b>Imbalan kerja:</b> <b>給与</b> adalah istilah umum untuk gaji atau imbalan pekerja, sedangkan <b>賃金</b> sering digunakan untuk upah atas pekerjaan. <b>月給</b> dihitung per bulan dan <b>時給</b> per jam. <b>賞与</b> adalah bonus, sementara <b>手当</b> merupakan tunjangan untuk kebutuhan atau kondisi tertentu. <br><br><b>Status pekerjaan:</b> <b>正社員</b> adalah karyawan reguler/tetap, <b>契約社員</b> bekerja berdasarkan kontrak berjangka, dan <b>派遣社員</b> ditempatkan melalui perusahaan penyalur tenaga kerja. <b>アルバイト</b> dan <b>パート</b> sama-sama merujuk pada pekerjaan paruh waktu, tetapi pemakaiannya dapat berbeda menurut tempat kerja dan kebiasaan. <br><br><b>Hak dan waktu istirahat:</b> <b>有給休暇</b> adalah cuti berbayar, <b>育児休暇</b> berkaitan dengan pengasuhan anak, dan <b>産休</b> adalah cuti melahirkan.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "雇用",
+        "kana": "こよう",
+        "romaji": "koyou",
+        "meaning": "mempekerjakan; hubungan kerja antara pemberi kerja dan pekerja"
+      },
+      {
+        "kanji": "採用",
+        "kana": "さいよう",
+        "romaji": "saiyou",
+        "meaning": "penerimaan atau perekrutan calon pekerja"
+      },
+      {
+        "kanji": "就職",
+        "kana": "しゅうしょく",
+        "romaji": "shuushoku",
+        "meaning": "mendapatkan pekerjaan; mulai bekerja di suatu perusahaan atau organisasi"
+      },
+      {
+        "kanji": "転職",
+        "kana": "てんしょく",
+        "romaji": "tenshoku",
+        "meaning": "berganti pekerjaan atau berpindah perusahaan"
+      },
+      {
+        "kanji": "退職",
+        "kana": "たいしょく",
+        "romaji": "taishoku",
+        "meaning": "berhenti atau mengundurkan diri dari pekerjaan"
+      },
+      {
+        "kanji": "勤務",
+        "kana": "きんむ",
+        "romaji": "kinmu",
+        "meaning": "dinas; bekerja dalam suatu posisi atau tempat kerja"
+      },
+      {
+        "kanji": "勤務先",
+        "kana": "きんむさき",
+        "romaji": "kinmusaki",
+        "meaning": "tempat seseorang bekerja; kantor atau perusahaan tempat bekerja"
+      },
+      {
+        "kanji": "勤務時間",
+        "kana": "きんむじかん",
+        "romaji": "kinmu jikan",
+        "meaning": "jam kerja"
+      },
+      {
+        "kanji": "残業",
+        "kana": "ざんぎょう",
+        "romaji": "zangyou",
+        "meaning": "kerja lembur"
+      },
+      {
+        "kanji": "休日出勤",
+        "kana": "きゅうじつしゅっきん",
+        "romaji": "kyuujitsu shukkin",
+        "meaning": "masuk kerja pada hari libur"
+      },
+      {
+        "kanji": "給与",
+        "kana": "きゅうよ",
+        "romaji": "kyuuyo",
+        "meaning": "gaji atau imbalan yang diterima pekerja"
+      },
+      {
+        "kanji": "賃金",
+        "kana": "ちんぎん",
+        "romaji": "chingin",
+        "meaning": "upah atau imbalan atas pekerjaan"
+      },
+      {
+        "kanji": "月給",
+        "kana": "げっきゅう",
+        "romaji": "gekkyuu",
+        "meaning": "gaji bulanan"
+      },
+      {
+        "kanji": "時給",
+        "kana": "じきゅう",
+        "romaji": "jikyuu",
+        "meaning": "upah per jam"
+      },
+      {
+        "kanji": "賞与",
+        "kana": "しょうよ",
+        "romaji": "shouyo",
+        "meaning": "bonus atau tunjangan tambahan, biasanya dibayarkan berkala"
+      },
+      {
+        "kanji": "手当",
+        "kana": "てあて",
+        "romaji": "teate",
+        "meaning": "tunjangan atau tambahan pembayaran untuk keperluan tertentu"
+      },
+      {
+        "kanji": "福利厚生",
+        "kana": "ふくりこうせい",
+        "romaji": "fukuri kousei",
+        "meaning": "tunjangan dan fasilitas kesejahteraan karyawan"
+      },
+      {
+        "kanji": "有給休暇",
+        "kana": "ゆうきゅうきゅうか",
+        "romaji": "yuukyuu kyuuka",
+        "meaning": "cuti berbayar"
+      },
+      {
+        "kanji": "育児休暇",
+        "kana": "いくじきゅうか",
+        "romaji": "ikuji kyuuka",
+        "meaning": "cuti untuk mengasuh anak"
+      },
+      {
+        "kanji": "産休",
+        "kana": "さんきゅう",
+        "romaji": "sankyuu",
+        "meaning": "cuti melahirkan"
+      },
+      {
+        "kanji": "労働条件",
+        "kana": "ろうどうじょうけん",
+        "romaji": "roudou jouken",
+        "meaning": "syarat dan kondisi kerja"
+      },
+      {
+        "kanji": "雇用契約",
+        "kana": "こようけいやく",
+        "romaji": "koyou keiyaku",
+        "meaning": "kontrak kerja"
+      },
+      {
+        "kanji": "契約社員",
+        "kana": "けいやくしゃいん",
+        "romaji": "keiyaku shain",
+        "meaning": "karyawan yang bekerja berdasarkan kontrak untuk jangka waktu tertentu"
+      },
+      {
+        "kanji": "正社員",
+        "kana": "せいしゃいん",
+        "romaji": "seishain",
+        "meaning": "karyawan tetap dengan status pegawai reguler"
+      },
+      {
+        "kanji": "派遣社員",
+        "kana": "はけんしゃいん",
+        "romaji": "haken shain",
+        "meaning": "pekerja yang ditempatkan melalui perusahaan penyalur tenaga kerja"
+      },
+      {
+        "kanji": "アルバイト",
+        "kana": "アルバイト",
+        "romaji": "arubaito",
+        "meaning": "pekerjaan paruh waktu; pekerja paruh waktu"
+      },
+      {
+        "kanji": "パート",
+        "kana": "パート",
+        "romaji": "paato",
+        "meaning": "pekerjaan paruh waktu, umumnya dengan jam kerja lebih singkat"
+      },
+      {
+        "kanji": "募集",
+        "kana": "ぼしゅう",
+        "romaji": "boshuu",
+        "meaning": "perekrutan atau pembukaan lowongan"
+      },
+      {
+        "kanji": "応募",
+        "kana": "おうぼ",
+        "romaji": "oubo",
+        "meaning": "lamaran atau tindakan melamar pekerjaan/kegiatan"
+      },
+      {
+        "kanji": "履歴書",
+        "kana": "りれきしょ",
+        "romaji": "rirekisho",
+        "meaning": "daftar riwayat hidup; CV"
+      }
+    ]
   }
 ]
