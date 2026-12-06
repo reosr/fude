@@ -443,7 +443,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + つつある — sedang dalam proses ...",
-        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + つつある。<br>Contoh: 変わります（かわります／berubah） → 変わり + つつある。",
+        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + つつある。<br>Contoh: 変わります（かわります／berubah） → 変わり（かわり／batang kata kerja 変わる） + つつある。",
         "meaning": "sedang berangsur ...; sedang dalam proses ...",
         "explanation": "Menunjukkan bahwa suatu perubahan atau proses <b>sedang berlangsung secara bertahap</b>. Pola ini lebih sering muncul dalam bahasa tulisan, laporan, berita, atau penjelasan formal. Subjeknya biasanya keadaan atau proses, bukan kegiatan sehari-hari yang dilakukan saat ini.",
         "nuance": "Lebih formal dan objektif daripada ～ている; menekankan proses perubahan yang belum selesai.",
@@ -1728,7 +1728,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk kehendak + とする — hendak ...; berusaha ...",
-        "formula": "[Kata Kerja bentuk kehendak] + とする。<br>Contoh: 食べる（たべる／makan） → 食べよう + とする、行く（いく／pergi） → 行こう + とする。",
+        "formula": "[Kata Kerja bentuk kehendak] + とする。<br>Contoh: 食べる（たべる／makan） → 食べよう（たべよう／ingin makan） + とする；行く（いく／pergi） → 行こう（いこう／ingin pergi） + とする。",
         "meaning": "(1) hendak ... (tepat akan melakukan) (2) berusaha ... (3) ～ようとしない = tidak mau ...",
         "explanation": "Dipakai untuk menyatakan bahwa seseorang tepat akan melakukan sesuatu atau sedang berusaha memulainya. Sering dipakai dalam pola 'ketika baru mau ..., tiba-tiba ...'. Hasil akhirnya dapat terwujud atau justru terhenti karena ada hal yang menyela. Bentuk negatif ～ようとしない dibahas tersendiri di Bab 6.",
         "nuance": "Fokus pada momen ‘baru mau’ atau usaha di saat itu juga.",
@@ -1934,7 +1934,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk kamus／Kata Benda + に伴って — seiring dengan ...; disertai ...",
-        "formula": "[Kata Kerja bentuk kamus] + に伴って。<br>[Kata Benda] + に伴って／に伴う + [Kata Benda]。<br>Kanji: ～に伴って／～に伴う。",
+        "formula": "[Kata Kerja bentuk kamus] + に伴って（ともなって／seiring dengan）。<br>[Kata Benda] + に伴って（ともなって／seiring dengan）／に伴う（ともなう／menyertai） + [Kata Benda]。",
         "meaning": "seiring dengan ...; bersamaan dengan ...; disertai ...",
         "explanation": "Dipakai untuk menyatakan bahwa suatu perubahan atau kejadian <b>diikuti perubahan lain</b>. Lebih formal daripada につれて dan sering muncul pada laporan, berita, atau penjelasan sosial. Bentuk ～に伴う dipakai sebelum kata benda untuk menerangkan sesuatu yang menyertai suatu perubahan.",
         "nuance": "Hubungan dua perubahan atau akibat yang muncul bersama; terasa objektif dan formal.",
@@ -2144,7 +2144,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + に応じて — sesuai dengan ...; menurut ...",
-        "formula": "[Kata Benda] + に応じて + [tindakan/hasil]。<br>[Kata Benda] + に応じた + [Kata Benda]。",
+        "formula": "[Kata Benda] + に応じて（おうじて／sesuai dengan） + [tindakan/hasil]。<br>[Kata Benda] + に応じた（おうじた／yang disesuaikan dengan） + [Kata Benda]。",
         "meaning": "sesuai dengan ...; berdasarkan ...; menyesuaikan dengan ...",
         "explanation": "Dipakai ketika tindakan, keputusan, atau perlakuan disesuaikan menurut kebutuhan, keadaan, tingkat, atau perubahan tertentu. Pola ini sering muncul dalam konteks layanan, aturan, pendidikan, dan penjelasan formal.",
         "nuance": "Ada penyesuaian yang mengikuti kondisi atau kebutuhan, bukan sekadar perubahan yang terjadi bersamaan.",
@@ -2186,7 +2186,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + を通じて／を通して — melalui ...; sepanjang ...",
-        "formula": "[Kata Benda] + を通じて／を通して + [kalimat]。<br>Untuk rentang waktu, dapat berarti “sepanjang ...”; untuk sarana, berarti “melalui ...”.",
+        "formula": "[Kata Benda] + を通じて（つうじて／melalui; sepanjang）／を通して（とおして／melalui; lewat） + [kalimat]。<br>Untuk rentang waktu, dapat berarti “sepanjang ...”; untuk sarana, berarti “melalui ...”。",
         "meaning": "(1) melalui ... (perantara/sarana) (2) sepanjang ... (seluruh periode)",
         "explanation": "Pola ini memiliki dua makna yang berhubungan. Pertama, menunjukkan perantara atau sarana yang digunakan untuk melakukan sesuatu. Kedua, menunjukkan sesuatu berlangsung selama seluruh periode tertentu. ～を通じて dan ～を通して sering dapat saling menggantikan, tetapi pilihan ungkapan dapat bergantung pada konteks.",
         "nuance": "Menunjukkan media/perantara atau rentang waktu yang mencakup keseluruhan periode.",
@@ -2228,7 +2228,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + に沿って — mengikuti ...; sesuai dengan ...",
-        "formula": "[Kata Benda] + に沿って + [tindakan]。<br>[Kata Benda] + に沿った + [Kata Benda]。",
+        "formula": "[Kata Benda] + に沿って（そって／mengikuti; sesuai dengan） + [tindakan]。<br>[Kata Benda] + に沿った（そった／yang mengikuti atau sesuai dengan） + [Kata Benda]。",
         "meaning": "mengikuti ...; sesuai dengan ...; sepanjang ...",
         "explanation": "Menunjukkan bahwa tindakan atau rencana dilakukan mengikuti garis, jalur, kebijakan, harapan, atau pedoman tertentu. Dapat digunakan secara konkret untuk jalur fisik dan secara abstrak untuk kebijakan atau rencana.",
         "nuance": "Ada acuan atau garis pedoman yang diikuti; terasa seperti berjalan “sepanjang” suatu arahan.",
@@ -2480,7 +2480,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-た／Kata Benda の + 結果 — sebagai hasil ...; setelah ... hasilnya ...",
-        "formula": "[Kata Kerja bentuk-た] + 結果（けっか／hasil）。<br>[Kata Benda] + の + 結果（けっか／hasil）。<br>Sering dipakai dengan 調べた結果（けっか／hasil）／話し合った結果／その結果。",
+        "formula": "[Kata Kerja bentuk-た] + 結果（けっか／hasil）。<br>[Kata Benda] + の + 結果（けっか／hasil）。<br>Contoh: 調べた（しらべた／telah menyelidiki）結果（けっか／hasil）／話し合った（はなしあった／telah membahas bersama）結果（けっか／hasil）／その結果（けっか／hasil）.",
         "meaning": "sebagai hasil ...; setelah ... akhirnya ...; hasilnya ...",
         "explanation": "Dipakai untuk memperkenalkan hasil dari tindakan, pemeriksaan, diskusi, atau proses tertentu. Dapat digunakan untuk hasil yang baik atau buruk. Berbeda dari 末に, 結果（けっか／hasil） lebih langsung menyoroti hasil, sedangkan 末に lebih menonjolkan lamanya proses.",
         "nuance": "Hubungan tindakan/proses dengan hasil yang diperoleh.",
@@ -3436,7 +3436,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + に関して — mengenai ...; berkenaan dengan ...",
-        "formula": "[Kata Benda] + に関して + [kalimat]。<br>[Kata Benda] + に関する（かんする／berkaitan dengan; mengenai） + [Kata Benda]。",
+        "formula": "[Kata Benda] + に関して（かんして／mengenai） + [kalimat]。<br>[Kata Benda] + に関する（かんする／berkaitan dengan; mengenai） + [Kata Benda]。",
         "meaning": "mengenai ...; berkenaan dengan ...",
         "explanation": "Dipakai untuk menyebut topik atau ruang lingkup yang terkait dengan suatu pembahasan. Dibanding について, に関して terasa lebih formal dan sering muncul dalam pengumuman, laporan, dokumen, atau penjelasan yang terstruktur.",
         "nuance": "Nada formal dan fokus pada perkara atau ruang lingkup yang sedang dibahas.",
@@ -3520,7 +3520,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + に限らず — tidak terbatas pada ...; bukan hanya ...",
-        "formula": "[Kata Benda] + に限らず + [cakupan yang lebih luas]。<br>Sering dipasangkan dengan ～も／～にも。",
+        "formula": "[Kata Benda] + に限らず（かぎらず／tidak terbatas pada） + [cakupan yang lebih luas]。<br>Sering dipasangkan dengan ～も／～にも。",
         "meaning": "tidak terbatas pada ...; bukan hanya ...; baik ... maupun ...",
         "explanation": "Dipakai untuk menyatakan bahwa sesuatu tidak hanya berlaku bagi kategori yang disebutkan, tetapi juga mencakup kategori lain. Sering digunakan untuk memperluas cakupan dari kelompok tertentu ke kelompok yang lebih umum.",
         "nuance": "Memperluas cakupan; tidak membatasi pernyataan pada satu kelompok.",
@@ -3562,7 +3562,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + に加えて — ditambah ...; selain ... juga ...",
-        "formula": "[Kata Benda] + に加えて、[tambahan]。<br>[Kata Benda] + に加え + [tambahan]。",
+        "formula": "[Kata Benda] + に加えて（くわえて／ditambah; selain itu）、[tambahan]。<br>[Kata Benda] + に加え（くわえ／ditambah; selain itu） + [tambahan]。",
         "meaning": "ditambah ...; selain ... juga ...; di samping ...",
         "explanation": "Dipakai untuk menambahkan unsur lain pada hal yang sudah disebut. Bagian kedua memperluas informasi, jumlah, kondisi, atau alasan. Bentuk に加え terasa sedikit lebih ringkas dan formal daripada に加えて.",
         "nuance": "Menambahkan unsur baru yang setara atau relevan dengan unsur pertama.",
@@ -3856,7 +3856,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない (ない diganti ざる) + を得ない — terpaksa harus ...",
-        "formula": "[Kata Kerja bentuk-ない, buang ない lalu tambah ざる] + を得ない。<br>Pengecualian: する → せざるを得ない。来る（くる／datang） → 来ざるを得ない（こざるをえない）。",
+        "formula": "[Kata Kerja bentuk-ない, buang ない lalu tambah ざる] + を得ない（をえない／tidak punya pilihan selain）。<br>Pengecualian: する → せざるを得ない（せざるをえない／terpaksa melakukan）。来る（くる／datang） → 来ざるを得ない（こざるをえない／terpaksa datang）。",
         "meaning": "tidak dapat menghindari ...; terpaksa harus ...",
         "explanation": "Dipakai untuk menyatakan bahwa karena keadaan, bukti, aturan, atau alasan kuat, pembicara tidak punya pilihan selain melakukan sesuatu. Nuansanya lebih formal dan objektif daripada しかない. Sering muncul dalam tulisan, diskusi, atau berita.",
         "nuance": "Keterpaksaan karena keadaan atau alasan yang sulit dihindari, bukan sekadar pilihan pribadi.",
@@ -4024,7 +4024,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + がたい — sulit untuk ...; tidak sanggup ...",
-        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + がたい。<br>Contoh: 信じます（しんじます／percaya） → 信じがたい; 許します → 許しがたい。",
+        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + がたい。<br>Contoh: 信じます（しんじます／percaya） → 信じがたい（しんじがたい／sulit dipercaya）；許します（ゆるします／memaafkan） → 許しがたい（ゆるしがたい／sulit dimaafkan）。",
         "meaning": "sulit untuk ...; sukar diterima/dipercaya; tidak sanggup ...",
         "explanation": "Menyatakan bahwa seseorang sulit melakukan sesuatu secara psikologis, moral, atau karena perasaan yang kuat. Sering dipakai dengan verba seperti 信じる（しんじる／percaya）, 許す（ゆるす／mengizinkan; memaafkan）, 理解する（りかいする／memahami）, atau 忘れる（わすれる／lupa）. Lebih formal daripada ～にくい dan tidak selalu menunjukkan kesulitan fisik.",
         "nuance": "Ada hambatan batin atau penilaian; tindakan terasa sulit diterima atau dilakukan.",
@@ -4150,7 +4150,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + もあれば + Kata Benda + もある／Kata Kerja bentuk-ば + も — ada yang ... dan ada pula yang ...",
-        "formula": "[Kata Benda] + もあれば、[Kata Benda] + もある。<br>[Kata Kerja bentuk-ば] + [Kata Kerja] + も。<br>Contoh: 良い点もあれば、悪い（わるい／buruk / tidak baik）点もある。",
+        "formula": "[Kata Benda] + もあれば + [Kata Benda] + もある／[Kata Kerja bentuk-ば] + [Kata Kerja] + も。<br>Contoh: 良い点（よいてん／sisi baik）もあれば、悪い点（わるいてん／sisi buruk）もある。",
         "meaning": "ada yang ... dan ada pula yang ...; baik ... maupun ...",
         "explanation": "Pola ini menyebutkan dua sisi, jenis, atau keadaan yang sama-sama ada. Bentuk kata benda yang sering dipakai adalah ～もあれば～もある. Untuk kata kerja, bentuk-ば dapat diikuti pengulangan kata kerja atau pernyataan lain, seperti 料理（りょうり／masakan; hidangan）もすれば掃除（そうじ／bersih-bersih）もする.",
         "nuance": "Menunjukkan bahwa suatu hal memiliki lebih dari satu sisi atau bahwa beberapa hal berlaku bersamaan.",
@@ -4977,7 +4977,7 @@
       {
         "level": "N3",
         "pattern": "Bentuk-ば + bentuk kamus / kata sifat + ほど — semakin ..., semakin ...",
-        "formula": "<b>Kata Kerja:</b> [Bentuk-ば] + [Kata Kerja bentuk kamus yang sama] + ほど。<br><b>Kata Sifat-い:</b> [A-ければ] + [A bentuk biasa] + ほど。<br><b>Kata Sifat-な:</b> [A-なら] + [A-な] + ほど (mis. 静か（しずか／tenang atau sunyi）なら静かなほど)。<br><b>Kata Benda:</b> [Nであればある] + ほど。",
+        "formula": "<b>Kata Kerja:</b> [Bentuk-ば] + [Kata Kerja bentuk kamus yang sama] + ほど。<br><b>Kata Sifat-い:</b> [A-ければ] + [A bentuk biasa] + ほど。<br><b>Kata Sifat-な:</b> [A-なら] + [A-な] + ほど（contoh: 静か（しずか／tenang atau sunyi）なら静かなほど）。<br><b>Kata Benda:</b> [Nであればある] + ほど。",
         "meaning": "semakin ... semakin ...; makin ... makin ...",
         "explanation": "Pola ini menyatakan bahwa ketika tingkat atau jumlah suatu hal meningkat, keadaan lain juga berubah sejalan dengannya. Bagian pertama biasanya mengulang kata yang sama dalam bentuk pengandaian dan bentuk biasa. Hasilnya dapat meningkat atau menurun, tergantung isi kalimat. Pada kata sifat-な dan kata benda, bentuk pengulangan bisa berbeda dari pola verba/kata sifat-い. Contoh umum: 静か（しずか／tenang atau sunyi）なら静かなほど、経験（けいけん／pengalaman）があればあるほど。",
         "nuance": "Menunjukkan hubungan bertingkat: perubahan pada satu sisi diikuti perubahan pada sisi lainnya.",
@@ -5142,7 +5142,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 次第 — segera setelah ...",
-        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + 次第、[tindakan berikutnya]。<br>Makna lain: [Kata Benda] + 次第で／次第だ = bergantung pada ...",
+        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + 次第（しだい／segera setelah）。<br>Makna lain: [Kata Benda] + 次第で（しだいで／bergantung pada）／次第だ（しだいだ／bergantung pada keadaan）。",
         "meaning": "(1) segera setelah ... (2) bergantung pada ...",
         "explanation": "次第 memiliki dua penggunaan penting. Dengan bentuk-ます tanpa ます, 次第 berarti “segera setelah” dan sering digunakan dalam pengumuman atau komunikasi formal. Dengan kata benda, 次第で／次第だ menyatakan bahwa hasil bergantung pada suatu faktor.",
         "nuance": "Makna pertama formal dan segera; makna kedua menunjukkan faktor penentu.",
@@ -5268,7 +5268,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない／Kata Benda + ない限り — selama tidak ...; kecuali jika ...",
-        "formula": "[Kata Kerja bentuk-ない] + 限り。<br>[Kata Benda／Kata Sifat-な] + でない限り。<br>Bentuk positif yang berdekatan: [Kata Kerja bentuk kamus] + 限り = selama ... (sepanjang kondisi berlaku).",
+        "formula": "[Kata Kerja bentuk-ない] + 限り（かぎり／selama atau selama tidak）。<br>[Kata Benda／Kata Sifat-な] + でない限り（でないかぎり／selama bukan）。<br>Bentuk positif: [Kata Kerja bentuk kamus] + 限り（かぎり／selama） = sepanjang kondisi berlaku。",
         "meaning": "selama tidak ...; kecuali jika ...; jika ... tidak terjadi, ...",
         "explanation": "Dalam bentuk negatif, pola ini menyatakan bahwa suatu hasil tidak akan berubah kecuali syarat tertentu terpenuhi. Bagian sesudahnya sering menyatakan hal yang tidak mungkin, tidak dapat berubah, atau tidak akan dilakukan. Perlu dibedakan dari bentuk positif ～限り yang berarti “selama/sejauh”.",
         "nuance": "Menetapkan batas atau syarat yang harus dipenuhi agar sesuatu berubah.",
@@ -5646,7 +5646,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + に基づいて — berdasarkan ...",
-        "formula": "[Kata Benda] + に基づいて + [tindakan/keputusan]。<br>[Kata Benda] + に基づく（もとづく／berdasarkan; berlandaskan） + [Kata Benda]。",
+        "formula": "[Kata Benda] + に基づいて（にもとづいて／berdasarkan） + [tindakan/keputusan]。<br>[Kata Benda] + に基づく（にもとづく／berlandaskan atau berdasarkan） + [Kata Benda]。",
         "meaning": "berdasarkan ...; dengan berlandaskan ...",
         "explanation": "Dipakai ketika tindakan, keputusan, atau penjelasan dibuat berdasarkan data, fakta, aturan, prinsip, atau bukti tertentu. Bentuk に基づく（もとづく／berdasarkan; berlandaskan） digunakan sebelum kata benda. Pola ini terasa formal dan sering dipakai dalam laporan atau argumen.",
         "nuance": "Menunjukkan dasar atau landasan yang menjadi acuan, bukan sekadar informasi tambahan.",
@@ -6465,7 +6465,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + を込めて — dengan penuh ...; disertai ...",
-        "formula": "[Kata Benda yang menyatakan perasaan, harapan, atau niat] + を込めて。<br>Menerangkan kata benda: [Kata Benda] + を込めた + [Kata Benda]。",
+        "formula": "[Kata Benda yang menyatakan perasaan, harapan, atau niat] + を込めて（をこめて／dengan penuh ...）。<br>Menerangkan kata benda: [Kata Benda] + を込めた（をこめた／yang dibuat dengan penuh ...） + [Kata Benda]。",
         "meaning": "dengan sepenuh hati; dengan menyertakan perasaan, harapan, atau niat",
         "explanation": "Pola ini dipakai ketika seseorang melakukan sesuatu sambil menyertakan perasaan atau harapan tertentu. Kata benda sebelum を込めて biasanya berupa perasaan atau niat, misalnya 感謝 (rasa terima kasih), 心 (hati), 願い（ねがい／keinginan; permohonan） (harapan), dan 気持ち（きもち／perasaan） (perasaan). Bentuk を込めた dipakai untuk menerangkan kata benda, sedangkan を込めて menerangkan cara suatu tindakan dilakukan.",
         "nuance": "Menekankan perasaan atau niat yang dimasukkan ke dalam tindakan atau hasil karya.",
@@ -6773,7 +6773,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + を問わず — tanpa memandang ...; terlepas dari ...",
-        "formula": "[Kategori/keadaan] + を<ruby>問<rt>と</rt></ruby>わず + [pernyataan yang berlaku umum]。<br>Sering digunakan bersama 年齢（ねんれい／usia）・性別・国籍（こくせき／kewarganegaraan）・経験（けいけん／pengalaman）.",
+        "formula": "[Kategori/keadaan] + を問わず（をとわず／tanpa memandang atau tanpa membedakan） + [pernyataan yang berlaku umum]。<br>Sering digunakan bersama 年齢（ねんれい／usia）・性別（せいべつ／jenis kelamin）・国籍（こくせき／kewarganegaraan）・経験（けいけん／pengalaman）。",
         "meaning": "tanpa memandang ...; terlepas dari ...; tidak membedakan ...",
         "explanation": "を問わず menyatakan bahwa suatu aturan, kesempatan, atau kegiatan berlaku tanpa membedakan kategori yang disebut sebelumnya. Pola ini sering dipakai dalam pengumuman dan tulisan formal.",
         "nuance": "Menekankan bahwa kategori tertentu tidak menjadi syarat atau pembeda.",
@@ -6849,7 +6849,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda/Kata Kerja bentuk kamus + に際して — pada saat ...; dalam rangka ...",
-        "formula": "[Kata Benda] + に<ruby>際<rt>さい</rt></ruby>して。<br>[Kata Kerja bentuk kamus] + に<ruby>際<rt>さい</rt></ruby>して。<br>Bentuk sebelum kata benda: に際しての + [Kata Benda].",
+        "formula": "[Kata Benda] + に際して（にさいして／pada saat atau dalam rangka）。<br>[Kata Kerja bentuk kamus] + に際して（にさいして／ketika akan melakukan）。<br>Bentuk sebelum kata benda: に際しての（にさいしての／yang berkaitan dengan saat ...） + [Kata Benda]。",
         "meaning": "pada saat ...; dalam rangka ...; ketika menghadapi suatu kesempatan penting",
         "explanation": "に際して digunakan untuk menyebut waktu atau kesempatan penting ketika suatu tindakan dilakukan. Pola ini sering muncul pada acara resmi, perubahan besar, atau situasi yang memerlukan persiapan. Nada bahasanya formal.",
         "nuance": "Menyoroti suatu kesempatan penting sebagai titik waktu untuk melakukan tindakan.",
@@ -7477,7 +7477,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk kehendak + としない — tidak mau / enggan ...",
-        "formula": "[Kata Kerja bentuk kehendak] + としない。<br>Contoh: 食べる（たべる／makan） → 食べよう → 食べようとしない。",
+        "formula": "[Kata Kerja bentuk kehendak] + としない。<br>Contoh: 食べる（たべる／makan） → 食べよう（たべよう／ingin makan） + としない（tidak mau atau tidak berusaha untuk）。",
         "meaning": "tidak mau mencoba ...; enggan melakukan ...",
         "explanation": "Pola ini menggambarkan seseorang yang tidak menunjukkan kemauan untuk melakukan sesuatu, meskipun ada kesempatan atau dorongan. Biasanya dipakai untuk membicarakan orang lain, bukan untuk menyatakan larangan.",
         "nuance": "Menggambarkan sikap enggan atau penolakan dari orang yang menjadi subjek.",
@@ -7593,7 +7593,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + たがる — terlihat ingin ...",
-        "formula": "[Kata Kerja bentuk-ます tanpa ます] + たがる。<br>Keadaan yang sedang tampak: ～たがっている。<br>Contoh: 遊びます → 遊び + たがっている。",
+        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + たがる。<br>Keadaan yang sedang tampak: ～たがっている。<br>Contoh: 遊びます（あそびます／bermain） → 遊び（あそび／batang kata kerja） + たがっている（tampak ingin bermain）。",
         "meaning": "terlihat ingin ...; menunjukkan keinginan untuk ...",
         "explanation": "Pola ini digunakan ketika pembicara mengamati keinginan orang lain dari perilakunya. Untuk keinginan diri sendiri, biasanya gunakan ～たい. Bentuk ～たがっている sering dipakai untuk menggambarkan keinginan yang sedang tampak.",
         "nuance": "Pembicara menyimpulkan keinginan orang lain dari tanda yang terlihat; bukan membaca pikiran orang tersebut.",
@@ -7783,7 +7783,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない + なくてもかまわない — tidak perlu ...",
-        "formula": "[Kata Kerja bentuk-ない tanpa ない] + なくてもかまわない。<br>Contoh: 行かない → 行かなくてもかまわない。",
+        "formula": "[Kata Kerja bentuk-ない, tanpa ない] + なくてもかまわない。<br>Contoh: 行かない（いかない／tidak pergi） → 行かなくてもかまわない（いかなくてもかまわない／tidak masalah bila tidak pergi）。",
         "meaning": "tidak perlu ...; boleh tidak ...",
         "explanation": "Pola ini menyatakan bahwa suatu tindakan tidak diwajibkan. Orang yang diajak bicara boleh tidak melakukannya dan hal itu tidak menjadi masalah. Bentuk ini berbeda dari larangan: bukan berarti tindakan tersebut tidak boleh dilakukan.",
         "nuance": "Memberi pilihan atau menghapus kewajiban.",
@@ -8005,7 +8005,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + かねない — bisa saja berisiko ...",
-        "formula": "[Kata Kerja bentuk-ます tanpa ます] + かねない。<br>Contoh: 誤解を招きます → 誤解を招き + かねない。",
+        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + かねない。<br>Contoh: 誤解（ごかい／kesalahpahaman）を招きます（まねきます／mengundang） → 誤解を招き（まねき／batang kata kerja） + かねない（berisiko menimbulkan）。",
         "meaning": "bisa saja ...; berpotensi menimbulkan ... (biasanya hasil buruk)",
         "explanation": "Pola ini menyatakan kemungkinan bahwa suatu tindakan atau keadaan dapat berujung pada hasil yang tidak diinginkan. Biasanya digunakan untuk memperingatkan adanya risiko, bukan untuk menyatakan kemungkinan netral.",
         "nuance": "Mengandung nada waspada atau peringatan.",
@@ -9891,7 +9891,7 @@
       {
         "level": "N3",
         "pattern": "たとえ + Kalimat bentuk-て + も — sekalipun ...; walaupun seandainya ...",
-        "formula": "たとえ + [Kalimat bentuk-て／Kata Sifat／Kata Benda] + も。<br>たとえ雨が降っても、出かけます（でかけます／keluar rumah）。",
+        "formula": "たとえ + [Kalimat bentuk-て／Kata Sifat／Kata Benda] + も。<br>Contoh: たとえ雨（あめ／hujan）が降っても（ふっても／meskipun turun）、出かけます（でかけます／keluar rumah）。",
         "meaning": "sekalipun; walaupun seandainya",
         "explanation": "Pola ini menyatakan bahwa hasil atau keputusan tidak akan berubah meskipun kondisi tertentu terjadi. Sering digunakan untuk memperkenalkan keadaan yang dianggap sulit, tidak menguntungkan, atau hanya sebagai kemungkinan.",
         "nuance": "たとえ memberi penekanan pada kondisi hipotetis; kalimat utama menyatakan sikap atau hasil yang tetap.",
@@ -10039,7 +10039,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + ごとに — setiap ...; tiap-tiap ...",
-        "formula": "[Kata Benda／Jangka waktu] + ごとに。<br>三日ごとに薬を飲む（のむ／minum）。",
+        "formula": "[Kata Benda／Jangka waktu] + ごとに。<br>Contoh: 三日（みっか／tiga hari）ごとに薬（くすり／obat）を飲む（のむ／minum）。",
         "meaning": "setiap; tiap kali; pada setiap interval",
         "explanation": "ごとに digunakan untuk menyatakan bahwa sesuatu terjadi berulang pada setiap unit, interval, atau kejadian tertentu. Dapat mengikuti durasi, jumlah, kelompok, atau peristiwa.",
         "nuance": "Menekankan pengulangan yang berlaku untuk setiap unit secara teratur.",
@@ -10187,7 +10187,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + 向け — ditujukan untuk ...; dibuat bagi ...",
-        "formula": "[Sasaran] + 向けの + Kata Benda。<br>外国（がいこく／luar negeri; negara lain）人向けの案内（あんない／petunjuk atau informasi）。",
+        "formula": "[Sasaran] + 向け（むけ／ditujukan untuk）の + Kata Benda。<br>Contoh: 外国人（がいこくじん／orang asing）向け（むけ／ditujukan untuk）の案内（あんない／petunjuk atau informasi）。",
         "meaning": "ditujukan untuk; dirancang atau disiapkan bagi ...",
         "explanation": "向け digunakan ketika suatu produk, layanan, informasi, atau kegiatan secara khusus disiapkan untuk kelompok sasaran tertentu. Fokusnya adalah tujuan pembuat atau penyelenggara.",
         "nuance": "Menggambarkan siapa target yang dituju oleh sesuatu.",
@@ -10261,7 +10261,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + に代わって／に代わり — menggantikan ...; mewakili ...",
-        "formula": "[Kata Benda] + に代わって／に代わり（かわり／pengganti; sebagai gantinya） + Kalimat。<br>部長（ぶちょう／kepala bagian）に代わって、私が説明（せつめい／penjelasan）します。",
+        "formula": "[Kata Benda] + に代わって（にかわって／menggantikan atau mewakili）／に代わり（にかわり／sebagai pengganti） + Kalimat。<br>Contoh: 部長（ぶちょう／kepala bagian）に代わって、私（わたし／saya）が説明します（せつめいします／menjelaskan）。",
         "meaning": "sebagai pengganti; mewakili; menggantikan peran ...",
         "explanation": "Pola ini digunakan ketika seseorang atau sesuatu mengambil alih peran, tugas, atau posisi pihak lain. Dapat juga digunakan untuk menyatakan bahwa sesuatu yang baru menggantikan sesuatu yang lama.",
         "nuance": "に代わって lebih umum dalam percakapan; に代わり（かわり／pengganti; sebagai gantinya） cenderung lebih ringkas dan formal.",
@@ -10298,7 +10298,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + から + Kata Benda + にかけて — dari ... sampai sekitar ...",
-        "formula": "[Awal rentang] + から + [Akhir rentang] + にかけて。<br>夕方（ゆうがた／sore hari）から夜にかけて、雨が降る（あめがふる／hujan turun）でしょう。",
+        "formula": "[Awal rentang] + から + [Akhir rentang] + にかけて。<br>Contoh: 夕方（ゆうがた／sore hari）から夜（よる／malam）にかけて、雨（あめ／hujan）が降る（ふる／turun）でしょう。",
         "meaning": "dari ... sampai ...; sepanjang rentang waktu atau wilayah",
         "explanation": "Pola ini menunjukkan rentang waktu atau wilayah yang cakupannya kira-kira dari titik awal hingga titik akhir. Batasnya sering tidak setegas ～から～まで.",
         "nuance": "Menekankan rentang atau area, bukan batas awal dan akhir yang sangat pasti.",
@@ -10335,7 +10335,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama",
-        "formula": "[Contoh utama] + をはじめ（として） + kelompok。<br>東京（とうきょう／tokyo）をはじめ、多くの町で ...",
+        "formula": "[Contoh utama] + をはじめ（として） + kelompok。<br>Contoh: 東京（とうきょう／Tokyo）をはじめ（sebagai contoh utama）、多くの町（おおくのまち／banyak kota）で ...",
         "meaning": "dimulai dari; dengan ... sebagai contoh utama; termasuk ...",
         "explanation": "Pola ini memperkenalkan satu contoh utama, lalu menunjukkan bahwa masih ada banyak contoh lain dalam kelompok yang sama. Contoh yang disebut biasanya terkenal, penting, atau mewakili kelompok tersebut.",
         "nuance": "Tidak hanya membicarakan satu contoh; ada kelompok yang lebih luas setelahnya.",
@@ -10372,7 +10372,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + に反して／に反する — bertentangan dengan ...",
-        "formula": "[Kata Benda] + に反して + Kalimat。<br>[Kata Benda] + に反する + Kata Benda。",
+        "formula": "[Kata Benda] + に反して（にはんして／bertentangan dengan） + Kalimat。<br>[Kata Benda] + に反する（にはんする／yang bertentangan dengan） + Kata Benda。",
         "meaning": "bertentangan dengan ...; berlawanan dengan ...; tidak sesuai dengan ...",
         "explanation": "Pola ini digunakan ketika kenyataan atau tindakan tidak sesuai dengan harapan, perkiraan, keinginan, atau aturan. に反して menghubungkan kata benda dengan pernyataan berikutnya. に反する dipakai sebelum kata benda untuk menerangkan sesuatu yang bertentangan dengan hal tersebut.",
         "nuance": "Menonjolkan perbedaan antara yang diharapkan atau ditetapkan dan kenyataan yang terjadi.",
