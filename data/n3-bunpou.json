@@ -22472,45 +22472,45 @@
         ],
         "collocations": [
           {
-            "phrase": "土壌を調べる",
+            "phrase": "<ruby>土壌<rt>どじょう</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べる",
             "meaning": "memeriksa kondisi tanah"
           },
           {
-            "phrase": "肥料をまく",
+            "phrase": "<ruby>肥料<rt>ひりょう</rt></ruby>をまく",
             "meaning": "menaburkan pupuk"
           },
           {
-            "phrase": "農薬を使う",
+            "phrase": "<ruby>農薬<rt>のうやく</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う",
             "meaning": "menggunakan pestisida"
           },
           {
-            "phrase": "品種を選ぶ",
+            "phrase": "<ruby>品種<rt>ひんしゅ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
             "meaning": "memilih varietas"
           },
           {
-            "phrase": "温室で育てる",
+            "phrase": "<ruby>温室<rt>おんしつ</rt></ruby>で<ruby>育<rt>そだ</rt></ruby>てる",
             "meaning": "menanam di rumah kaca"
           }
         ],
         "examples": [
           {
-            "kanji": "この地域の<ruby>土壌<rt>どじょう</rt></ruby>は、野菜の栽培に<ruby>適<rt>てき</rt></ruby>しています。",
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>の<ruby>土壌<rt>どじょう</rt></ruby>は、<ruby>野菜<rt>やさい</rt></ruby>の<ruby>栽培<rt>さいばい</rt></ruby>に<ruby>適<rt>てき</rt></ruby>しています。",
             "translation": "Tanah di wilayah ini cocok untuk budidaya sayuran."
           },
           {
-            "kanji": "作物を育てる前に、土に<ruby>肥料<rt>ひりょう</rt></ruby>を混ぜます。",
+            "kanji": "<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てる<ruby>前<rt>まえ</rt></ruby>に、<ruby>土<rt>つち</rt></ruby>に<ruby>肥料<rt>ひりょう</rt></ruby>を<ruby>混<rt>ま</rt></ruby>ぜます。",
             "translation": "Sebelum menanam tanaman, pupuk dicampurkan ke tanah."
           },
           {
-            "kanji": "<ruby>農薬<rt>のうやく</rt></ruby>を使うときは、使用量を守る必要があります。",
+            "kanji": "<ruby>農薬<rt>のうやく</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うときは、<ruby>使用量<rt>しようりょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る<ruby>必要<rt>ひつよう</rt></ruby>があります。",
             "translation": "Saat menggunakan pestisida, jumlah pemakaiannya harus sesuai aturan."
           },
           {
-            "kanji": "同じ野菜でも、<ruby>品種<rt>ひんしゅ</rt></ruby>によって味や形が違います。",
+            "kanji": "<ruby>同<rt>おな</rt></ruby>じ<ruby>野菜<rt>やさい</rt></ruby>でも、<ruby>品種<rt>ひんしゅ</rt></ruby>によって<ruby>味<rt>あじ</rt></ruby>や<ruby>形<rt>かたち</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>います。",
             "translation": "Meskipun jenis sayurannya sama, rasa dan bentuknya berbeda bergantung pada varietas."
           },
           {
-            "kanji": "冬でも野菜を<ruby>育てられる<rt>そだてられる</rt></ruby>ように、<ruby>温室<rt>おんしつ</rt></ruby>を利用しています。",
+            "kanji": "<ruby>冬<rt>ふゆ</rt></ruby>でも<ruby>野菜<rt>やさい</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てられるように、<ruby>温室<rt>おんしつ</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>しています。",
             "translation": "Kami menggunakan rumah kaca agar sayuran tetap dapat ditanam meskipun pada musim dingin."
           }
         ],
@@ -22548,45 +22548,45 @@
         ],
         "collocations": [
           {
-            "phrase": "田んぼに水を入れる",
+            "phrase": "<ruby>田<rt>た</rt></ruby>んぼに<ruby>水<rt>みず</rt></ruby>を<ruby>入<rt>い</rt></ruby>れる",
             "meaning": "mengairi sawah"
           },
           {
-            "phrase": "種まきの時期",
+            "phrase": "<ruby>種<rt>たね</rt></ruby>まきの<ruby>時期<rt>じき</rt></ruby>",
             "meaning": "waktu penaburan benih"
           },
           {
-            "phrase": "田植えをする",
+            "phrase": "<ruby>田<rt>た</rt></ruby><ruby>植<rt>う</rt></ruby>えをする",
             "meaning": "menanam bibit padi"
           },
           {
-            "phrase": "野菜を栽培する",
+            "phrase": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>栽培<rt>さいばい</rt></ruby>する",
             "meaning": "membudidayakan sayuran"
           },
           {
-            "phrase": "米を栽培する",
+            "phrase": "<ruby>米<rt>こめ</rt></ruby>を<ruby>栽培<rt>さいばい</rt></ruby>する",
             "meaning": "menanam padi"
           }
         ],
         "examples": [
           {
-            "kanji": "春になると、<ruby>田んぼ<rt>たんぼ</rt></ruby>で<ruby>種まき<rt>たねまき</rt></ruby>の準備を始めます。",
+            "kanji": "<ruby>春<rt>はる</rt></ruby>になると、<ruby>田<rt>た</rt></ruby>んぼで<ruby>種<rt>たね</rt></ruby>まきの<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。",
             "translation": "Saat musim semi tiba, persiapan menabur benih dimulai di sawah."
           },
           {
-            "kanji": "この地域では、毎年六月に<ruby>田植え<rt>たうえ</rt></ruby>をします。",
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>毎年<rt>まいとし</rt></ruby><ruby>六月<rt>ろくがつ</rt></ruby>に<ruby>田<rt>た</rt></ruby><ruby>植<rt>う</rt></ruby>えをします。",
             "translation": "Di wilayah ini, penanaman bibit padi dilakukan setiap bulan Juni."
           },
           {
-            "kanji": "米を安定して<ruby>栽培<rt>さいばい</rt></ruby>するには、水の管理が大切です。",
+            "kanji": "<ruby>米<rt>こめ</rt></ruby>を<ruby>安定<rt>あんてい</rt></ruby>して<ruby>栽培<rt>さいばい</rt></ruby>するには、<ruby>水<rt>みず</rt></ruby>の<ruby>管理<rt>かんり</rt></ruby>が<ruby>大切<rt>たいせつ</rt></ruby>です。",
             "translation": "Untuk membudidayakan padi secara stabil, pengelolaan air sangat penting."
           },
           {
-            "kanji": "田んぼに水を入れてから、田植えを始めます。",
+            "kanji": "<ruby>田<rt>た</rt></ruby>んぼに<ruby>水<rt>みず</rt></ruby>を<ruby>入<rt>い</rt></ruby>れてから、<ruby>田<rt>た</rt></ruby><ruby>植<rt>う</rt></ruby>えを<ruby>始<rt>はじ</rt></ruby>めます。",
             "translation": "Setelah mengairi sawah, penanaman bibit padi dimulai."
           },
           {
-            "kanji": "種まきの時期は、地域の気候によって変わります。",
+            "kanji": "<ruby>種<rt>たね</rt></ruby>まきの<ruby>時期<rt>じき</rt></ruby>は、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>気候<rt>きこう</rt></ruby>によって<ruby>変<rt>か</rt></ruby>わります。",
             "translation": "Waktu penaburan benih berubah bergantung pada iklim wilayah."
           }
         ],
@@ -22624,45 +22624,45 @@
         ],
         "collocations": [
           {
-            "phrase": "農地を守る",
+            "phrase": "<ruby>農地<rt>のうち</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
             "meaning": "melindungi lahan pertanian"
           },
           {
-            "phrase": "稲作が盛んだ",
+            "phrase": "<ruby>稲作<rt>いなさく</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んだ",
             "meaning": "budidaya padi berkembang pesat"
           },
           {
-            "phrase": "果樹を育てる",
+            "phrase": "<ruby>果樹<rt>かじゅ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てる",
             "meaning": "menanam pohon buah"
           },
           {
-            "phrase": "畑を耕す",
+            "phrase": "<ruby>畑<rt>はたけ</rt></ruby>を<ruby>耕<rt>たがや</rt></ruby>す",
             "meaning": "mengolah ladang"
           },
           {
-            "phrase": "土を耕す",
+            "phrase": "<ruby>土<rt>つち</rt></ruby>を<ruby>耕<rt>たがや</rt></ruby>す",
             "meaning": "mengolah tanah"
           }
         ],
         "examples": [
           {
-            "kanji": "この町では、広い<ruby>農地<rt>のうち</rt></ruby>を利用して野菜を作っています。",
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>では、<ruby>広<rt>ひろ</rt></ruby>い<ruby>農地<rt>のうち</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>して<ruby>野菜<rt>やさい</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っています。",
             "translation": "Di kota ini, lahan pertanian yang luas digunakan untuk menanam sayuran."
           },
           {
-            "kanji": "この地方では、昔から<ruby>稲作<rt>いなさく</rt></ruby>が<ruby>盛ん<rt>さかん</rt></ruby>です。",
+            "kanji": "この<ruby>地方<rt>ちほう</rt></ruby>では、<ruby>昔<rt>むかし</rt></ruby>から<ruby>稲作<rt>いなさく</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んです。",
             "translation": "Di daerah ini, budidaya padi telah berkembang sejak dahulu."
           },
           {
-            "kanji": "<ruby>果樹<rt>かじゅ</rt></ruby>を育てるには、土と気候の<ruby>両方<rt>りょうほう</rt></ruby>が重要です。",
+            "kanji": "<ruby>果樹<rt>かじゅ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てるには、<ruby>土<rt>つち</rt></ruby>と<ruby>気候<rt>きこう</rt></ruby>の<ruby>両方<rt>りょうほう</rt></ruby>が<ruby>重要<rt>じゅうよう</rt></ruby>です。",
             "translation": "Untuk menanam pohon buah, kondisi tanah dan iklim sama-sama penting."
           },
           {
-            "kanji": "農家の人たちは、春になる前に畑を<ruby>耕します<rt>たがやします</rt></ruby>。",
+            "kanji": "<ruby>農家<rt>のうか</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>春<rt>はる</rt></ruby>になる<ruby>前<rt>まえ</rt></ruby>に<ruby>畑<rt>はたけ</rt></ruby>を<ruby>耕<rt>たがや</rt></ruby>します。",
             "translation": "Para petani mengolah ladang sebelum musim semi tiba."
           },
           {
-            "kanji": "農地を大切に使うことは、将来の食料生産にもつながります。",
+            "kanji": "<ruby>農地<rt>のうち</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>うことは、<ruby>将来<rt>しょうらい</rt></ruby>の<ruby>食料生産<rt>しょくりょうせいさん</rt></ruby>にもつながります。",
             "translation": "Memanfaatkan lahan pertanian dengan baik juga berhubungan dengan produksi pangan di masa depan."
           }
         ],
@@ -22701,45 +22701,45 @@
         ],
         "collocations": [
           {
-            "phrase": "農協に相談する",
+            "phrase": "<ruby>農協<rt>のうきょう</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>する",
             "meaning": "berkonsultasi dengan koperasi pertanian"
           },
           {
-            "phrase": "地元の農産物",
+            "phrase": "<ruby>地元<rt>じもと</rt></ruby>の<ruby>農産物<rt>のうさんぶつ</rt></ruby>",
             "meaning": "hasil pertanian setempat"
           },
           {
-            "phrase": "苗木を植え付ける",
+            "phrase": "<ruby>苗木<rt>なえぎ</rt></ruby>を<ruby>植<rt>う</rt></ruby>え<ruby>付<rt>つ</rt></ruby>ける",
             "meaning": "menanam bibit pohon"
           },
           {
-            "phrase": "作物を育成する",
+            "phrase": "<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>育成<rt>いくせい</rt></ruby>する",
             "meaning": "membesarkan tanaman"
           },
           {
-            "phrase": "野菜を出荷する",
+            "phrase": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>出荷<rt>しゅっか</rt></ruby>する",
             "meaning": "mengirim sayuran untuk dijual"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>農協<rt>のうきょう</rt></ruby>では、農家に必要な情報を<ruby>提供<rt>ていきょう</rt></ruby>しています。",
+            "kanji": "<ruby>農協<rt>のうきょう</rt></ruby>では、<ruby>農家<rt>のうか</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>提供<rt>ていきょう</rt></ruby>しています。",
             "translation": "Koperasi pertanian menyediakan informasi yang dibutuhkan para petani."
           },
           {
-            "kanji": "この市場では、地元の<ruby>農産物<rt>のうさんぶつ</rt></ruby>を販売しています。",
+            "kanji": "この<ruby>市場<rt>いちば</rt></ruby>では、<ruby>地元<rt>じもと</rt></ruby>の<ruby>農産物<rt>のうさんぶつ</rt></ruby>を<ruby>販売<rt>はんばい</rt></ruby>しています。",
             "translation": "Pasar ini menjual hasil pertanian setempat."
           },
           {
-            "kanji": "春に新しい果樹の<ruby>苗木<rt>なえぎ</rt></ruby>を<ruby>植え付けました<rt>うえつけました</rt></ruby>。",
+            "kanji": "<ruby>春<rt>はる</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>果樹<rt>かじゅ</rt></ruby>の<ruby>苗木<rt>なえぎ</rt></ruby>を<ruby>植<rt>う</rt></ruby>え<ruby>付<rt>つ</rt></ruby>けました。",
             "translation": "Pada musim semi, kami menanam bibit pohon buah yang baru."
           },
           {
-            "kanji": "農家は、作物を丁寧に<ruby>育成しています<rt>いくせいしています</rt></ruby>。",
+            "kanji": "<ruby>農家<rt>のうか</rt></ruby>は、<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>育成<rt>いくせい</rt></ruby>しています。",
             "translation": "Para petani membudidayakan tanaman dengan cermat."
           },
           {
-            "kanji": "収穫した野菜は、<ruby>選別<rt>せんべつ</rt></ruby>してから市場へ<ruby>出荷します<rt>しゅっかします</rt></ruby>。",
+            "kanji": "<ruby>収穫<rt>しゅうかく</rt></ruby>した<ruby>野菜<rt>やさい</rt></ruby>は、<ruby>選別<rt>せんべつ</rt></ruby>してから<ruby>市場<rt>いちば</rt></ruby>へ<ruby>出荷<rt>しゅっか</rt></ruby>します。",
             "translation": "Sayuran yang sudah dipanen disortir sebelum dikirim ke pasar."
           }
         ],
@@ -22782,45 +22782,45 @@
         ],
         "collocations": [
           {
-            "phrase": "果物が実る",
+            "phrase": "<ruby>果物<rt>くだもの</rt></ruby>が<ruby>実<rt>みの</rt></ruby>る",
             "meaning": "buah menjadi matang"
           },
           {
-            "phrase": "不作が続く",
+            "phrase": "<ruby>不作<rt>ふさく</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く",
             "meaning": "gagal panen terus berlanjut"
           },
           {
-            "phrase": "豊作に恵まれる",
+            "phrase": "<ruby>豊作<rt>ほうさく</rt></ruby>に<ruby>恵<rt>めぐ</rt></ruby>まれる",
             "meaning": "mendapat hasil panen melimpah"
           },
           {
-            "phrase": "凶作になる",
+            "phrase": "<ruby>凶作<rt>きょうさく</rt></ruby>になる",
             "meaning": "mengalami gagal panen berat"
           },
           {
-            "phrase": "収穫量が増える",
+            "phrase": "<ruby>収穫量<rt>しゅうかくりょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える",
             "meaning": "jumlah hasil panen meningkat"
           }
         ],
         "examples": [
           {
-            "kanji": "秋になると、田んぼの稲が<ruby>実ります<rt>みのります</rt></ruby>。",
+            "kanji": "<ruby>秋<rt>あき</rt></ruby>になると、<ruby>田<rt>た</rt></ruby>んぼの<ruby>稲<rt>いね</rt></ruby>が<ruby>実<rt>みの</rt></ruby>ります。",
             "translation": "Saat musim gugur tiba, bulir padi di sawah mulai berisi."
           },
           {
-            "kanji": "雨が<ruby>少ない<rt>すくない</rt></ruby>ため、今年は<ruby>不作<rt>ふさく</rt></ruby>でした。",
+            "kanji": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ないため、<ruby>今年<rt>ことし</rt></ruby>は<ruby>不作<rt>ふさく</rt></ruby>でした。",
             "translation": "Karena hujan sedikit, hasil panen tahun ini buruk."
           },
           {
-            "kanji": "天候に<ruby>恵まれ<rt>めぐまれ</rt></ruby>、今年は<ruby>豊作<rt>ほうさく</rt></ruby>となりました。",
+            "kanji": "<ruby>天候<rt>てんこう</rt></ruby>に<ruby>恵<rt>めぐ</rt></ruby>まれ、<ruby>今年<rt>ことし</rt></ruby>は<ruby>豊作<rt>ほうさく</rt></ruby>となりました。",
             "translation": "Karena cuacanya mendukung, tahun ini menjadi tahun panen melimpah."
           },
           {
-            "kanji": "長い<ruby>日照り<rt>ひでり</rt></ruby>が続き、地域では<ruby>凶作<rt>きょうさく</rt></ruby>が心配されています。",
+            "kanji": "<ruby>長<rt>なが</rt></ruby>い<ruby>日<rt>ひ</rt></ruby><ruby>照<rt>で</rt></ruby>りが<ruby>続<rt>つづ</rt></ruby>き、<ruby>地域<rt>ちいき</rt></ruby>では<ruby>凶作<rt>きょうさく</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>されています。",
             "translation": "Kekeringan yang berkepanjangan membuat warga khawatir akan gagal panen berat."
           },
           {
-            "kanji": "今年の米の<ruby>収穫量<rt>しゅうかくりょう</rt></ruby>は、去年より多いです。",
+            "kanji": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>米<rt>こめ</rt></ruby>の<ruby>収穫量<rt>しゅうかくりょう</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>より<ruby>多<rt>おお</rt></ruby>いです。",
             "translation": "Jumlah panen beras tahun ini lebih banyak daripada tahun lalu."
           }
         ],
@@ -22861,45 +22861,45 @@
         ],
         "collocations": [
           {
-            "phrase": "漁業が盛んだ",
+            "phrase": "<ruby>漁業<rt>ぎょぎょう</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んだ",
             "meaning": "perikanan berkembang pesat"
           },
           {
-            "phrase": "魚を養殖する",
+            "phrase": "<ruby>魚<rt>さかな</rt></ruby>を<ruby>養殖<rt>ようしょく</rt></ruby>する",
             "meaning": "membudidayakan ikan"
           },
           {
-            "phrase": "水産業を支える",
+            "phrase": "<ruby>水産業<rt>すいさんぎょう</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>える",
             "meaning": "mendukung industri perikanan"
           },
           {
-            "phrase": "漁港に戻る",
+            "phrase": "<ruby>漁港<rt>ぎょこう</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>る",
             "meaning": "kembali ke pelabuhan perikanan"
           },
           {
-            "phrase": "漁船で沖へ出る",
+            "phrase": "<ruby>漁船<rt>ぎょせん</rt></ruby>で<ruby>沖<rt>おき</rt></ruby>へ<ruby>出<rt>で</rt></ruby>る",
             "meaning": "melaut dengan kapal penangkap ikan"
           }
         ],
         "examples": [
           {
-            "kanji": "この町では、昔から<ruby>漁業<rt>ぎょぎょう</rt></ruby>が盛んです。",
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>では、<ruby>昔<rt>むかし</rt></ruby>から<ruby>漁業<rt>ぎょぎょう</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んです。",
             "translation": "Di kota ini, kegiatan perikanan sudah berkembang sejak dahulu."
           },
           {
-            "kanji": "<ruby>近年<rt>きんねん</rt></ruby>、魚を<ruby>養殖<rt>ようしょく</rt></ruby>する技術が進歩しています。",
+            "kanji": "<ruby>近年<rt>きんねん</rt></ruby>、<ruby>魚<rt>さかな</rt></ruby>を<ruby>養殖<rt>ようしょく</rt></ruby>する<ruby>技術<rt>ぎじゅつ</rt></ruby>が<ruby>進歩<rt>しんぽ</rt></ruby>しています。",
             "translation": "Dalam beberapa tahun terakhir, teknologi budidaya ikan semakin maju."
           },
           {
-            "kanji": "<ruby>水産業<rt>すいさんぎょう</rt></ruby>を支えるために、<ruby>漁港<rt>ぎょこう</rt></ruby>の設備が<ruby>整えられました<rt>ととのえられました</rt></ruby>。",
+            "kanji": "<ruby>水産業<rt>すいさんぎょう</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>えるために、<ruby>漁港<rt>ぎょこう</rt></ruby>の<ruby>設備<rt>せつび</rt></ruby>が<ruby>整<rt>ととの</rt></ruby>えられました。",
             "translation": "Fasilitas pelabuhan perikanan ditingkatkan untuk mendukung industri perikanan."
           },
           {
-            "kanji": "<ruby>漁師<rt>りょうし</rt></ruby>たちは<ruby>早朝<rt>そうちょう</rt></ruby>に<ruby>漁船<rt>ぎょせん</rt></ruby>で沖へ向かいます。",
+            "kanji": "<ruby>漁師<rt>りょうし</rt></ruby>たちは<ruby>早朝<rt>そうちょう</rt></ruby>に<ruby>漁船<rt>ぎょせん</rt></ruby>で<ruby>沖<rt>おき</rt></ruby>へ<ruby>向<rt>む</rt></ruby>かいます。",
             "translation": "Para nelayan berangkat menuju laut lepas dengan kapal penangkap ikan pada pagi-pagi sekali."
           },
           {
-            "kanji": "今年は海の状態が安定し、<ruby>漁獲量<rt>ぎょかくりょう</rt></ruby>が<ruby>増えました<rt>ふえました</rt></ruby>。",
+            "kanji": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>が<ruby>安定<rt>あんてい</rt></ruby>し、<ruby>漁獲量<rt>ぎょかくりょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えました。",
             "translation": "Tahun ini kondisi laut stabil dan jumlah tangkapan ikan meningkat."
           }
         ],
