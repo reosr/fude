@@ -32633,7 +32633,7 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>この<rt>この</rt></ruby>会社は、<ruby>通勤<rt>つうきん</rt></ruby>手当などの<ruby>福利厚生<rt>ふくりこうせい</rt></ruby>が<ruby>充実<rt>じゅうじつ</rt></ruby>しています。",
+            "kanji": "<ruby>この<rt>この</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>通勤<rt>つうきん</rt></ruby><ruby>手当<rt>てあて</rt></ruby>などの<ruby>福利厚生<rt>ふくりこうせい</rt></ruby>が<ruby>充実<rt>じゅうじつ</rt></ruby>しています。",
             "translation": "Perusahaan ini menyediakan fasilitas kesejahteraan karyawan yang baik, termasuk tunjangan transportasi."
           },
           {
@@ -33253,7 +33253,7 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>出張<rt>しゅっちょう</rt></ruby>で、<ruby>同<rt>おな</rt></ruby>じホテルに三<ruby>泊<rt>ぱく</rt></ruby><ruby>連泊<rt>れんぱく</rt></ruby>しました。",
+            "kanji": "<ruby>出張<rt>しゅっちょう</rt></ruby>で、<ruby>同<rt>おな</rt></ruby>じホテルに<ruby>三泊<rt>さんぱく</rt></ruby>しました。",
             "translation": "Untuk perjalanan dinas, saya menginap tiga malam berturut-turut di hotel yang sama."
           },
           {
