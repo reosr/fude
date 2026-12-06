@@ -8597,8 +8597,8 @@
         "register": "Netral sampai tulisan; lazim untuk pekerjaan dan karya.",
         "compare": [
           {
-            "with": "～切る（きる／memotong）",
-            "diff": "上げる（あげる／menyelesaikan hingga tuntas） menekankan tercapainya hasil akhir. 切る（きる／memotong） menekankan bahwa tindakan dilakukan sepenuhnya atau sampai habis."
+            "with": "～切る（きる／menuntaskan; menghabiskan）",
+            "diff": "上げる（あげる／menyelesaikan hingga tuntas） menekankan tercapainya hasil akhir. 切る（きる／menuntaskan; menghabiskan） menekankan bahwa tindakan dilakukan sepenuhnya atau sampai habis."
           }
         ],
         "mistakes": [
@@ -8634,8 +8634,8 @@
         "register": "Netral; sering muncul dalam percakapan.",
         "compare": [
           {
-            "with": "～抜く（ぬく／mencabut; mengeluarkan; melewatkan）",
-            "diff": "切る（きる／menuntaskan; menghabiskan） menekankan tindakan selesai atau habis. 抜く（ぬく／mencabut; mengeluarkan; melewatkan） menekankan ketekunan bertahan sampai akhir meskipun sulit."
+            "with": "～抜く（ぬく／bertahan atau menuntaskan sampai akhir）",
+            "diff": "切る（きる／menuntaskan; menghabiskan） menekankan tindakan selesai atau habis. 抜く（ぬく／bertahan atau menuntaskan sampai akhir） menekankan ketekunan bertahan sampai akhir meskipun sulit."
           }
         ],
         "mistakes": [
@@ -8704,7 +8704,7 @@
         "meaning": "masuk ke dalam; melakukan sesuatu secara mendalam atau intens",
         "explanation": "込む（こむ／masuk ke dalam; melakukan secara mendalam） dapat memberi makna gerakan menuju bagian dalam, seperti masuk ke kendaraan, atau memperdalam tindakan/keadaan, seperti berpikir dengan serius. Arti tepatnya bergantung pada kata kerja gabungannya.",
         "nuance": "Maknanya tidak selalu 'masuk secara fisik'; pada 考え（かんがえ／pikiran; pendapat）込む（こむ／masuk ke dalam; melakukan secara mendalam）, misalnya, maknanya adalah tenggelam dalam pikiran.",
-        "memo": "Pelajari kata gabungan yang umum sebagai satu kosakata: 飛び込む（こむ／masuk ke dalam; melakukan secara mendalam）, 乗り込む, 考え（かんがえ／pikiran; pendapat）込む.",
+        "memo": "Pelajari kata gabungan sebagai satu kosakata: 飛び込む（とびこむ／melompat atau masuk ke dalam）、乗り込む（のりこむ／masuk atau naik ke dalam kendaraan）、考え込む（かんがえこむ／berpikir secara mendalam）。",
         "register": "Netral.",
         "compare": [
           {
@@ -8741,7 +8741,7 @@
         "meaning": "mengulang atau melakukan kembali dengan tujuan memperbaiki",
         "explanation": "Gunakan pola ini ketika suatu tindakan perlu dilakukan sekali lagi karena ada kesalahan, hasilnya kurang baik, atau ingin memperbaikinya. Tindakan kedua biasanya dilakukan dengan sengaja untuk menghasilkan versi yang lebih tepat.",
         "nuance": "Bukan sekadar mengulangi; sering ada tujuan untuk memperbaiki hasil sebelumnya.",
-        "memo": "Contoh: 書き直す（なおす／melakukan ulang untuk memperbaiki） (menulis ulang), 考え（かんがえ／pikiran; pendapat）直す (mempertimbangkan kembali), やり直す (mengerjakan ulang).",
+        "memo": "Contoh: 書き直す（かきなおす／menulis ulang）、考え直す（かんがえなおす／mempertimbangkan kembali）、やり直す（やりなおす／mengerjakan ulang）。",
         "register": "Netral.",
         "compare": [
           {
@@ -8782,8 +8782,8 @@
         "register": "Netral sampai tulisan.",
         "compare": [
           {
-            "with": "～切る（きる／memotong）",
-            "diff": "切る（きる／memotong） menyoroti tindakan yang selesai atau habis. 抜く（ぬく／bertahan atau menuntaskan sampai akhir） menyoroti usaha untuk bertahan sampai akhir."
+            "with": "～切る（きる／menuntaskan; menghabiskan）",
+            "diff": "切る（きる／menuntaskan; menghabiskan） menyoroti tindakan yang selesai atau habis. 抜く（ぬく／bertahan atau menuntaskan sampai akhir） menyoroti usaha untuk bertahan sampai akhir."
           }
         ],
         "mistakes": [
@@ -8819,8 +8819,8 @@
         "register": "Netral sampai tulisan.",
         "compare": [
           {
-            "with": "～抜く（ぬく／mencabut; mengeluarkan; melewatkan）",
-            "diff": "Keduanya dapat menekankan ketekunan. 通す（とおす／meneruskan sampai akhir; mempertahankan） lebih menyoroti tindakan yang diteruskan tanpa terputus; 抜く（ぬく／mencabut; mengeluarkan; melewatkan） lebih menonjolkan usaha dan ketahanan."
+            "with": "～抜く（ぬく／bertahan atau menuntaskan sampai akhir）",
+            "diff": "Keduanya dapat menekankan ketekunan. 通す（とおす／meneruskan sampai akhir; mempertahankan） lebih menyoroti tindakan yang diteruskan tanpa terputus; 抜く（ぬく／bertahan atau menuntaskan sampai akhir） lebih menonjolkan usaha dan ketahanan."
           }
         ],
         "mistakes": [
