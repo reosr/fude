@@ -371,7 +371,7 @@ export function addRubyFromReadingIndex(value: string): string {
 
   return fragments.map((fragment) => {
     if (fragment.startsWith("<") && fragment.endsWith(">")) {
-      const tag = /^<\\s*(\\/?)\\s*([a-z][a-z0-9-]*)/i.exec(fragment);
+      const tag = /^<\s*(\/?)\s*([a-z][a-z0-9-]*)/i.exec(fragment);
       if (tag?.[2].toLowerCase() === "ruby") {
         rubyDepth = tag[1] ? Math.max(0, rubyDepth - 1) : rubyDepth + 1;
       }
