@@ -24778,9 +24778,7 @@
         "focusWords": [
           "節電する",
           "分別する",
-          "回収する",
-          "再利用",
-          "ごみ"
+          "回収する"
         ],
         "collocations": [
           {
@@ -25263,7 +25261,8 @@
           "無罪",
           "証言",
           "罰金",
-          "拘禁刑"
+          "拘禁刑",
+          "刑罰"
         ],
         "collocations": [
           {
@@ -25332,7 +25331,6 @@
         "title": "Tindakan dan proses hukum",
         "explanation": "逮捕する berarti melakukan penangkapan. 起訴する berarti mengajukan tuntutan pidana melalui proses penuntutan. 弁護する berarti membela seseorang secara hukum, 釈放する berarti membebaskan seseorang dari tahanan, sedangkan 処罰する berarti menjatuhkan hukuman atau sanksi.",
         "focusWords": [
-          "逮捕する",
           "起訴する",
           "弁護する",
           "釈放する",
