@@ -31499,8 +31499,9 @@
         "sentencePatterns": [
           {
             "title": "Mengurus prosedur di kantor pemerintahan",
-            "formula": "[Tempat/loket] で + [Prosedur] を + する。",
-            "explanation": "で menandai tempat mengurus administrasi, sedangkan を menandai prosedur yang dilakukan."
+            "formula": "[Warga/pemohon] は + 市役所（しやくしょ／kantor pemerintahan kota）で + 手続き（てつづき／prosedur administrasi）を + する（melakukan atau mengurus）。",
+            "explanation": "は memperkenalkan warga yang mengurus keperluan. で menandai tempat pengurusan, sedangkan を menandai prosedur yang dilakukan. 手続きをする berarti mengurus prosedur administrasi.",
+            "sourcePhrase": "市役所で手続きをする"
           }
         ]
       },
@@ -31555,8 +31556,9 @@
         "sentencePatterns": [
           {
             "title": "Memperoleh dokumen kependudukan",
-            "formula": "[Orang] は + [Dokumen] を + 取得する。",
-            "explanation": "を menandai dokumen yang diperoleh. 取得する digunakan untuk memperoleh dokumen atau hak secara resmi."
+            "formula": "[Pemohon] は + 住民票（じゅうみんひょう／salinan catatan kependudukan）を + 取得する（しゅとくする／memperoleh secara resmi）。",
+            "explanation": "は memperkenalkan orang yang mengajukan permintaan. を menandai dokumen yang diperoleh. 取得する（しゅとくする／memperoleh secara resmi） digunakan untuk mendapatkan dokumen atau hak melalui prosedur resmi.",
+            "sourcePhrase": "住民票を取得する"
           }
         ]
       },
@@ -31610,9 +31612,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Memverifikasi identitas dan mengajukan dokumen",
-            "formula": "[Petugas/lembaga] は + [Identitas] を + 確認する。／[Pemohon] は + [Formulir] に + 記入する。",
-            "explanation": "を menandai identitas yang diperiksa. に menandai formulir tempat informasi dituliskan."
+            "title": "Memverifikasi identitas dan mengisi formulir",
+            "formula": "[Petugas] は + 身分証明書（みぶんしょうめいしょ／dokumen identitas）を + 確認する（かくにんする／memeriksa）。／[Pemohon] は + 申込書（もうしこみしょ／formulir permohonan）に + 記入する（きにゅうする／mengisi）。",
+            "explanation": "を menandai dokumen identitas yang diperiksa. に menandai formulir tempat informasi ditulis. 確認する（かくにんする／memeriksa） dan 記入する（きにゅうする／mengisi） menjelaskan dua tindakan administrasi yang berbeda.",
+            "sourcePhrase": "身分証明書を確認する／申込書に記入する"
           }
         ]
       },
@@ -31666,9 +31669,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Membubuhkan cap pada dokumen",
-            "formula": "[Dokumen] に + [Cap pribadi] を + 捺印する。",
-            "explanation": "に menandai dokumen yang diberi cap, sedangkan を menandai cap yang dibubuhkan."
+            "title": "Membubuhkan cap pribadi pada dokumen",
+            "formula": "[Pemohon] は + 書類（しょるい／dokumen）に + 実印（じついん／cap pribadi terdaftar）を + 捺印する（なついんする／membubuhkan cap）。",
+            "explanation": "は memperkenalkan orang yang melakukan tindakan. に menandai dokumen tempat cap dibubuhkan, sedangkan を menandai cap yang digunakan. 捺印する（なついんする／membubuhkan cap） adalah ungkapan formal dalam administrasi.",
+            "sourcePhrase": "書類に実印を捺印する"
           }
         ]
       },
@@ -31692,7 +31696,7 @@
             "meaning": "mengajukan laporan pindah keluar"
           },
           {
-            "phrase": "undefinedが<ruby>受理<rt>じゅり</rt></ruby>される",
+            "phrase": "書類が受理される",
             "meaning": "dokumen diterima secara resmi"
           }
         ],
@@ -31723,8 +31727,9 @@
         "sentencePatterns": [
           {
             "title": "Melaporkan perpindahan tempat tinggal",
-            "formula": "[Orang] は + [Laporan pindah] を + [Kantor pemerintahan] に + 提出する。",
-            "explanation": "を menandai laporan yang diserahkan, sedangkan に menandai kantor atau loket tujuan penyerahan."
+            "formula": "[Pemohon] は + 転入届（てんにゅうとどけ／laporan pindah masuk）を + 市役所（しやくしょ／kantor pemerintahan kota）に + 提出する（ていしゅつする／menyerahkan）。",
+            "explanation": "は memperkenalkan pemohon. を menandai laporan yang diserahkan, sedangkan に menandai kantor tujuan penyerahan. 提出する（ていしゅつする／menyerahkan secara resmi） digunakan untuk dokumen administrasi.",
+            "sourcePhrase": "転入届を市役所に提出する"
           }
         ]
       },
@@ -31779,8 +31784,8 @@
         "sentencePatterns": [
           {
             "title": "Mengurus penerbitan ulang dan pembayaran resmi",
-            "formula": "[Dokumen] を + 再発行する。／[Pajak/iuran] を + 納付する。",
-            "explanation": "を menandai dokumen yang diterbitkan ulang atau kewajiban yang dibayar. 再発行する berarti menerbitkan kembali, sedangkan 納付する berarti membayar kewajiban resmi."
+            "formula": "[Pemohon] は + 証明書（しょうめいしょ／surat keterangan）を + 再発行する（さいはっこうする／menerbitkan kembali）。／[Wajib pajak] は + 税金（ぜいきん／pajak）を + 納付する（のうふする／membayar kewajiban resmi）。",
+            "explanation": "を menandai dokumen yang diterbitkan ulang atau pajak yang dibayar. 再発行する（さいはっこうする／menerbitkan kembali） digunakan untuk mengganti dokumen, sedangkan 納付する（のうふする／membayar kewajiban resmi） digunakan untuk pajak dan iuran."
           }
         ]
       }
@@ -32062,9 +32067,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menjelaskan kegiatan produksi dan bahan baku",
-            "formula": "[Pabrik/perusahaan] は + [Barang] を + [Jumlah] 生産する。",
-            "explanation": "を menandai barang yang dihasilkan. 生産量 menyatakan jumlah produksi, sedangkan 生産性 menyatakan tingkat produktivitas."
+            "title": "Menyatakan kegiatan produksi dan bahan baku",
+            "formula": "[Pabrik/perusahaan] は + 原材料（げんざいりょう／bahan baku）から + [Produk] を + 生産する（せいさんする／memproduksi）。",
+            "explanation": "は memperkenalkan pihak yang memproduksi. から menandai bahan asal, sedangkan を menandai barang yang dihasilkan. 生産する（せいさんする／memproduksi） digunakan untuk menyatakan kegiatan menghasilkan barang.",
+            "sourcePhrase": "原材料から製品を生産する"
           }
         ]
       },
@@ -32119,8 +32125,9 @@
         "sentencePatterns": [
           {
             "title": "Mengolah dan merakit komponen",
-            "formula": "[Bahan/komponen] を + 加工する／組み立てる。",
-            "explanation": "を menandai bahan atau bagian yang dikenai tindakan. 加工する berarti mengolah, sedangkan 組み立てる berarti merakit."
+            "formula": "[Pekerja/pabrik] は + 部品（ぶひん／komponen）を + 加工する（かこうする／mengolah）／組み立てる（くみたてる／merakit）。",
+            "explanation": "は memperkenalkan pihak yang melakukan pekerjaan. を menandai komponen yang diolah atau dirakit. 加工する（かこうする／mengolah） mengubah bentuk atau sifat bahan, sedangkan 組み立てる（くみたてる／merakit） menyatukan beberapa bagian.",
+            "sourcePhrase": "部品を加工する／部品を組み立てる"
           }
         ]
       },
@@ -32175,8 +32182,9 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan proses produksi massal",
-            "formula": "[Perusahaan/pabrik] は + [Produk] を + 大量生産する。",
-            "explanation": "を menandai produk yang dibuat dalam jumlah besar. 生産ライン dan 製造工程 menjelaskan jalur serta tahapan pembuatannya."
+            "formula": "[Perusahaan/pabrik] は + [Produk] を + 大量生産する（たいりょうせいさんする／memproduksi secara massal）。",
+            "explanation": "は memperkenalkan perusahaan atau pabrik. を menandai produk yang dihasilkan. 大量生産する（たいりょうせいさんする／memproduksi secara massal） berarti membuat produk dalam jumlah besar.",
+            "sourcePhrase": "製品を大量生産する"
           }
         ]
       },
@@ -32231,8 +32239,9 @@
         "sentencePatterns": [
           {
             "title": "Membuat produk percobaan dan mengelola stok",
-            "formula": "[Perusahaan] は + [Produk] を + 試作する。／[Pihak] は + [Persediaan] を + 管理する。",
-            "explanation": "を menandai produk yang dibuat sebagai percobaan atau persediaan yang dikelola."
+            "formula": "[Perusahaan] は + 新製品（しんせいひん／produk baru）を + 試作する（しさくする／membuat purwarupa）。／[Petugas] は + 在庫（ざいこ／persediaan atau stok）を + 管理する（かんりする／mengelola）。",
+            "explanation": "を menandai produk yang dibuat sebagai percobaan atau stok yang dikelola. 試作する（しさくする／membuat purwarupa） digunakan untuk membuat versi awal produk, sedangkan 管理する（かんりする／mengelola） digunakan untuk mengatur persediaan.",
+            "sourcePhrase": "新製品を試作する／在庫を管理する"
           }
         ]
       },
@@ -32287,8 +32296,9 @@
         "sentencePatterns": [
           {
             "title": "Memastikan kesesuaian produk dengan standar",
-            "formula": "[Produk] が + [Standar] に + 合っているか + 確認する。",
-            "explanation": "が menandai produk yang diperiksa. に合っている berarti sesuai dengan standar, sedangkan か menjadikan bagian tersebut hal yang diperiksa."
+            "formula": "[Petugas] は + 製品（せいひん／produk）が + 規格（きかく／standar atau spesifikasi）に + 合っている（あっている／sesuai）か + 確認する（かくにんする／memeriksa）。",
+            "explanation": "は memperkenalkan petugas yang memeriksa. が menandai produk yang dinilai, sedangkan に menandai standar pembanding. 〜に合っているか確認する berarti memeriksa apakah sesuatu sudah sesuai dengan standar.",
+            "sourcePhrase": "製品が規格に合っているか確認する"
           }
         ]
       },
@@ -32342,9 +32352,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Memenuhi tenggat dan mengendalikan biaya produksi",
-            "formula": "[Pihak/pabrik] は + [原価] を + 計算する。／[Pihak] は + [納期] を + 守る。",
-            "explanation": "を menandai biaya yang dihitung atau tenggat yang harus dipenuhi. 原価 adalah biaya pokok produksi dan 納期 adalah batas waktu penyerahan."
+            "title": "Memenuhi tenggat dan menghitung biaya produksi",
+            "formula": "[Pabrik/pihak] は + 原価（げんか／biaya pokok produksi）を + 計算する（けいさんする／menghitung）。／[Pihak] は + 納期（のうき／tenggat penyerahan）を + 守る（まもる／memenuhi atau menepati）。",
+            "explanation": "を menandai biaya yang dihitung atau tenggat yang harus dipenuhi. 原価（げんか／biaya pokok produksi） adalah biaya untuk menghasilkan barang, sedangkan 納期（のうき／tenggat penyerahan） adalah batas waktu penyelesaian atau pengiriman.",
+            "sourcePhrase": "原価を計算する／納期を守る"
           }
         ]
       }
@@ -32627,8 +32638,9 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan mulai bekerja atau berganti pekerjaan",
-            "formula": "[Orang] は + [Perusahaan] に + 就職する。／[Orang] は + 転職する。",
-            "explanation": "に menandai perusahaan tempat seseorang mulai bekerja. 転職する berarti berpindah pekerjaan atau perusahaan."
+            "formula": "[Orang] は + 会社（かいしゃ／perusahaan）に + 就職する（しゅうしょくする／mulai bekerja）。／[Orang] は + 別の会社（べつのかいしゃ／perusahaan lain）に + 転職する（てんしょくする／berpindah pekerjaan）。",
+            "explanation": "に menandai perusahaan tempat seseorang mulai bekerja atau pindah bekerja. 就職する（しゅうしょくする／mulai bekerja） digunakan untuk memasuki pekerjaan, sedangkan 転職する（てんしょくする／berpindah pekerjaan） berarti berganti pekerjaan atau perusahaan.",
+            "sourcePhrase": "会社に就職する／別の会社に転職する"
           }
         ]
       },
@@ -32683,8 +32695,9 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan tempat dan kondisi kerja",
-            "formula": "[Orang] は + [Tempat kerja] に + 勤務する。／[Orang] は + 残業する。",
-            "explanation": "に menandai tempat atau organisasi tempat seseorang bekerja. 残業する berarti bekerja melewati jam kerja biasa."
+            "formula": "[Orang] は + [Perusahaan/tempat kerja] に + 勤務する（きんむする／bekerja atau bertugas）。／[Orang] は + 残業（ざんぎょう／kerja lembur）を + する（melakukan）。",
+            "explanation": "に menandai perusahaan atau tempat seseorang bertugas. 残業をする berarti bekerja melewati jam kerja biasa. Kedua pola ini menjelaskan tempat bekerja dan kondisi jam kerja.",
+            "sourcePhrase": "会社に勤務する／残業をする"
           }
         ]
       },
@@ -32739,8 +32752,9 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan penerimaan gaji dan bonus",
-            "formula": "[Pekerja] は + [Perusahaan] から + [給与／賞与] を + 受け取る。",
-            "explanation": "から menandai pihak yang memberikan pembayaran, sedangkan を menandai gaji atau bonus yang diterima."
+            "formula": "[Pekerja] は + [Perusahaan] から + 給与（きゅうよ／gaji）／賞与（しょうよ／bonus）を + 受け取る（うけとる／menerima）。",
+            "explanation": "は memperkenalkan pekerja. から menandai pihak yang memberikan pembayaran, sedangkan を menandai gaji atau bonus yang diterima. 受け取る（うけとる／menerima） digunakan untuk menerima uang atau barang.",
+            "sourcePhrase": "給与を受け取る／賞与を受け取る"
           }
         ]
       },
@@ -32794,9 +32808,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan pengambilan cuti atau tunjangan",
-            "formula": "[Karyawan] は + [Jenis cuti/tunjangan] を + 取得する／受ける。",
-            "explanation": "を menandai jenis cuti atau tunjangan yang diperoleh. 取得する sering digunakan untuk mengambil hak secara resmi."
+            "title": "Menyatakan penerimaan tunjangan dan pengambilan cuti",
+            "formula": "[Karyawan] は + 通勤手当（つうきんてあて／tunjangan transportasi）を + 受ける（うける／menerima）。／[Karyawan] は + 有給休暇（ゆうきゅうきゅうか／cuti berbayar）を + 取得する（しゅとくする／mengambil secara resmi）。",
+            "explanation": "を menandai tunjangan atau hak cuti yang diterima. 受ける（うける／menerima） digunakan untuk tunjangan, sedangkan 取得する（しゅとくする／mengambil atau memperoleh secara resmi） lazim dipakai untuk hak cuti.",
+            "sourcePhrase": "通勤手当を受ける／有給休暇を取得する"
           }
         ]
       },
@@ -32851,8 +32866,9 @@
         "sentencePatterns": [
           {
             "title": "Membuat kontrak kerja",
-            "formula": "[Pekerja/perusahaan] は + [Pihak lain] と + [雇用契約] を + 結ぶ。",
-            "explanation": "と menandai pihak yang membuat perjanjian bersama, sedangkan を menandai kontrak yang dibuat."
+            "formula": "[Pekerja/perusahaan] は + [Pihak lain] と + 雇用契約（こようけいやく／kontrak kerja）を + 結ぶ（むすぶ／membuat atau mengikat perjanjian）。",
+            "explanation": "と menandai pihak yang membuat perjanjian bersama. を menandai kontrak yang dibuat. 結ぶ（むすぶ／membuat atau mengikat perjanjian） digunakan dalam ungkapan kontrak atau kesepakatan.",
+            "sourcePhrase": "雇用契約を結ぶ"
           }
         ]
       },
@@ -32907,8 +32923,9 @@
         "sentencePatterns": [
           {
             "title": "Melamar pekerjaan dan menyerahkan CV",
-            "formula": "[Pelamar] は + [Pekerjaan/lowongan] に + 応募する。／[Pelamar] は + [履歴書] を + 提出する。",
-            "explanation": "に menandai pekerjaan atau lowongan yang dilamar. を menandai CV yang diserahkan."
+            "formula": "[Pelamar] は + [Lowongan/pekerjaan] に + 応募する（おうぼする／melamar）。／[Pelamar] は + 履歴書（りれきしょ／daftar riwayat hidup atau CV）を + 提出する（ていしゅつする／menyerahkan）。",
+            "explanation": "に menandai pekerjaan atau lowongan yang dilamar. を menandai CV yang diserahkan. 応募する（おうぼする／melamar） digunakan untuk mengajukan diri pada pekerjaan atau seleksi.",
+            "sourcePhrase": "仕事に応募する／履歴書を提出する"
           }
         ]
       }
@@ -33191,8 +33208,9 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan tempat menginap",
-            "formula": "[Orang/wisatawan] は + [Penginapan] に + 泊まる。",
-            "explanation": "に menandai tempat seseorang menginap. 旅館 dan 民宿 merupakan jenis tempat penginapan."
+            "formula": "[Wisatawan] は + 旅館（りょかん／penginapan tradisional Jepang）に + 泊まる（とまる／menginap）。",
+            "explanation": "は memperkenalkan orang yang menginap. に menandai tempat menginap, sedangkan 泊まる（とまる／menginap） digunakan untuk tinggal sementara selama satu malam atau lebih.",
+            "sourcePhrase": "旅館に泊まる"
           }
         ]
       },
@@ -33246,9 +33264,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menjelaskan wisatawan dan tempat informasi",
-            "formula": "[Wisatawan] は + [Tempat wisata] を + 訪れる。／[Wisatawan] は + [Pusat informasi] で + 情報を得る。",
-            "explanation": "を menandai tempat yang dikunjungi, sedangkan で menandai tempat memperoleh informasi."
+            "title": "Menyatakan kunjungan ke tempat wisata dan pencarian informasi",
+            "formula": "[Wisatawan] は + 観光地（かんこうち／daerah wisata）を + 訪れる（おとずれる／mengunjungi）。／[Wisatawan] は + 観光案内所（かんこうあんないじょ／pusat informasi wisata）で + 地図（ちず／peta）を + もらう（menerima）。",
+            "explanation": "を menandai tempat yang dikunjungi. で menandai lokasi memperoleh informasi, sedangkan 地図をもらう berarti menerima peta di pusat informasi wisata.",
+            "sourcePhrase": "観光地を訪れる／観光案内所で地図をもらう"
           }
         ]
       },
@@ -33303,8 +33322,9 @@
         "sentencePatterns": [
           {
             "title": "Membeli produk khas dan memilih oleh-oleh",
-            "formula": "[Orang] は + [Tempat] で + [Produk khas] を + 買う。",
-            "explanation": "で menandai lokasi pembelian, sedangkan を menandai produk yang dibeli."
+            "formula": "[Wisatawan] は + 地元（じもと／daerah setempat）の + 名物（めいぶつ／produk khas）を + 買う（かう／membeli）。／[Wisatawan] は + 土産店（みやげてん／toko suvenir）で + お土産（おみやげ／oleh-oleh）を + 選ぶ（えらぶ／memilih）。",
+            "explanation": "の menghubungkan daerah dengan produk khasnya. を menandai barang yang dibeli atau dipilih, sedangkan で menunjukkan lokasi memilih oleh-oleh.",
+            "sourcePhrase": "地元の名物を買う／土産店でお土産を選ぶ"
           }
         ]
       },
@@ -33358,9 +33378,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyusun rencana perjalanan",
-            "formula": "[Orang/agen] は + [旅行日程] を + 立てる。／[Orang] は + [Perjalanan kelompok] に + 参加する。",
-            "explanation": "を menandai jadwal yang disusun, sedangkan に menandai kegiatan atau perjalanan yang diikuti."
+            "title": "Menyusun rencana perjalanan dan mengikuti wisata kelompok",
+            "formula": "[Orang/agen] は + 旅行日程（りょこうにってい／jadwal perjalanan）を + 立てる（たてる／menyusun）。／[Orang] は + 団体旅行（だんたいりょこう／perjalanan kelompok）に + 参加する（さんかする／ikut serta）。",
+            "explanation": "を menandai jadwal yang disusun, sedangkan に menandai kegiatan atau perjalanan yang diikuti. 立てる（たてる／menyusun） dipakai dalam ungkapan membuat rencana.",
+            "sourcePhrase": "旅行日程を立てる／団体旅行に参加する"
           }
         ]
       },
@@ -33415,8 +33436,9 @@
         "sentencePatterns": [
           {
             "title": "Memeriksa ketersediaan kamar dan melakukan check-in",
-            "formula": "[Penginapan] は + [空室／満室] だ。／[Tamu] は + [ホテル] に + チェックインする。",
-            "explanation": "空室 dan 満室 menjelaskan ketersediaan kamar. に menandai tempat tujuan untuk check-in."
+            "formula": "[Wisatawan] は + 空室（くうしつ／kamar kosong） が + あるか + 確認する（かくにんする／memeriksa）。／[Tamu] は + ホテル（hotel）で + チェックインする（melakukan check-in）。",
+            "explanation": "が menandai kamar kosong yang dicari tahu keberadaannya. あるか確認する berarti memeriksa apakah sesuatu tersedia. で menandai hotel sebagai tempat melakukan check-in.",
+            "sourcePhrase": "空室があるか確認する／ホテルでチェックインする"
           }
         ]
       },
@@ -33470,9 +33492,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan lama menginap dan biaya perjalanan",
-            "formula": "[Orang] は + [Penginapan] に + 連泊する。／[Orang] は + [旅行保険] に + 入る。",
-            "explanation": "に menandai tempat menginap atau layanan asuransi yang diikuti. 連泊する berarti menginap beberapa malam berturut-turut."
+            "title": "Menyatakan lama menginap dan asuransi perjalanan",
+            "formula": "[Wisatawan] は + [Penginapan] に + 連泊する（れんぱくする／menginap beberapa malam berturut-turut）。／[Wisatawan] は + 旅行保険（りょこうほけん／asuransi perjalanan）に + 入る（はいる／mengikuti atau mendaftar）。",
+            "explanation": "に menandai tempat menginap atau layanan asuransi yang diikuti. 連泊する（れんぱくする／menginap beberapa malam berturut-turut） menyatakan tinggal beberapa malam tanpa berpindah penginapan, sedangkan 保険に入る berarti mendaftar asuransi.",
+            "sourcePhrase": "連泊する／旅行保険に入る"
           }
         ]
       }
