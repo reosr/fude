@@ -3,84 +3,89 @@
     "bab": 1,
     "level": "N3",
     "title": "N3 Bunpou 1: Perubahan, Keputusan, Dugaan, dan Waktu",
-    "tips": "Bab ini berisi 21 pola bunpou yang dikelompokkan berdasarkan fungsi dan nuansa, bukan dibatasi pada jumlah tertentu. Kelompoknya: <b>perubahan dan keputusan</b> (ようになる, ようにする, ことにする, ことになる), <b>dugaan dan penjelasan</b> (はずだ, らしい, わけではない), <b>waktu</b> (ところだ, たばかり), dan <b>tujuan/sebab</b> (ために). <br><br><b>Istilah bentuk kata kerja yang dipakai:</b><br>• <b>Bentuk kamus</b> = bentuk dasar di kamus, mis. 食べる（たべる／makan）, 行く（いく／pergi）.<br>• <b>Bentuk-ない</b> = bentuk negatif biasa, mis. 食べない.<br>• <b>Bentuk-た</b> = bentuk lampau biasa, mis. 食べた.<br>• <b>Bentuk-ている</b> = sedang/keadaan berlangsung, mis. 食べている.<br>• <b>Bentuk biasa</b> = bentuk tidak sopan: 食べる（たべる／makan）／食べない／食べた／食べなかった.<br>• <b>Bentuk potensial</b> = bisa melakukan, mis. 食べられる（たべられる／bisa makan）, 話せる（はなせる／bisa berbicara）.<br><br><b>Catatan cakupan:</b> Pengelompokan ini adalah kurikulum belajar tingkat N3 yang disusun dari beberapa referensi pembelajaran. JLPT tidak menerbitkan satu daftar grammar resmi tetap; tingkat dan jumlah pola dapat berbeda antar-sumber.",
+    "tips": "Bab ini memusatkan perhatian pada <b>keputusan dan hasilnya</b> (ことにする, ことになる), <b>perubahan dan proses</b> (一方だ, つつある, かける, てくる／ていく), serta <b>cara menyatakan sikap dan penilaian</b> (に決まっている, ものか, ことは～が, というものではない). Bab ini juga memperkenalkan cara mengingat kembali informasi (っけ), melaporkan temuan setelah mencoba atau memeriksa sesuatu (たところ), serta menyampaikan pandangan umum yang diterima (とされている).<br><br><b>Pemisahan dari N4:</b> pola ようになる, ようにする, はず, ところだ (tahap waktu), たばかり, らしい (dugaan/kabar), dan そうだ (伝聞) tidak diajarkan ulang sebagai pola baru di bab ini. Penggunaan ために di bab ini difokuskan pada makna <b>sebab</b>, bukan tujuan yang telah dipelajari di N4. Perhatikan juga bahwa ～ばかりだ di bab ini berarti perubahan yang terus meningkat／memburuk, bukan ～たばかり yang berarti baru saja.",
     "grammar": [
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus + ようになる — menjadi (bisa/terbiasa) ...",
-        "formula": "[Kata Kerja bentuk kamus] + ようになる（perubahan kebiasaan/keadaan）。<br>Untuk “jadi bisa”: [bentuk potensial] + ようになる。<br>Contoh: 話す（はなす／berbicara） → 話せる（はなせる／bisa berbicara）ようになる。<br>Untuk “jadi tidak bisa/tidak lagi”: perhatikan bentuk negatif yang sesuai, mis. 話せなくなる（はなせなくなる／menjadi tidak bisa berbicara）。",
-        "meaning": "menjadi bisa / menjadi terbiasa ... (ada perubahan dari dulu ke sekarang)",
-        "explanation": "Pola ini dipakai kalau <b>keadaan berubah</b>: dulu tidak bisa atau tidak biasa, sekarang bisa atau sudah biasa. Perubahan itu dapat berlangsung bertahap atau muncul karena keadaan berubah; yang penting, ada perbedaan antara kondisi sebelumnya dan kondisi sekarang. Cocok untuk menceritakan kemajuan belajar atau perubahan kebiasaan. Kalau maksudnya “jadi bisa”, kata kerjanya diubah dulu ke bentuk potensial (話せる（はなせる／bisa berbicara）, 食べられる（たべられる／bisa makan）). Untuk kebiasaan, bentuk kamus dapat dipakai langsung (早く（はやく／lebih awal / cepat）起きる（おきる／bangun）ようになる). Untuk kemampuan, gunakan bentuk potensial (話せるようになる). Untuk hilangnya kemampuan atau perubahan negatif, bentuk seperti ～なくなる／～られなくなる sering lebih tepat.",
-        "nuance": "Menekankan hasil dari sebuah proses: ‘sekarang sudah begini’.",
-        "memo": "なる = menjadi. ようになる = ‘sampai pada keadaan yang ...’.",
-        "register": "Netral, dipakai di lisan maupun tulisan.",
+        "pattern": "Partikel akhir ～っけ — apa tadi?; ... ya? (mengingat kembali)",
+        "formula": "<b>Kata Kerja:</b> [bentuk biasa] + っけ。<br><b>Kata Sifat-い:</b> [bentuk biasa] + っけ。<br><b>Kata Sifat-な／Kata Benda:</b> [bentuk biasa + だ] + っけ。<br><b>Bentuk sopan:</b> ～でしたっけ／～ましたっけ。",
+        "meaning": "apa tadi?; ... ya? (mengulang informasi yang pernah diketahui sambil mencoba mengingat atau memastikan)",
+        "explanation": "～っけ dipakai ketika pembicara sedang <b>mengingat kembali informasi yang pernah diketahui</b> atau memastikan ingatannya kepada lawan bicara. Pola ini bukan pertanyaan untuk mencari informasi yang benar-benar baru. Dalam percakapan akrab, bentuk biasa seperti 何時からだっけ sering dipakai. Saat berbicara lebih sopan, gunakan でしたっけ／ましたっけ.",
+        "nuance": "Ada kesan sedang mengingat atau mengecek memori: “tadi ... apa, ya?” Bukan sekadar partikel tanya biasa.",
+        "memo": "Bandingkan: 何時ですか = sekarang bertanya jam berapa; 何時でしたっけ = pernah tahu/jadwalnya pernah dibahas, tetapi sedang memastikan lagi.",
+        "register": "っけ bersifat santai. Bentuk でしたっけ／ましたっけ lebih sopan dan cocok untuk memastikan informasi kepada orang yang dihormati.",
         "compare": [
           {
-            "with": "～ようにする",
-            "diff": "ようになる = keadaan berubah (hasil). ようにする = kamu sengaja berusaha."
+            "with": "～か (pertanyaan biasa)",
+            "diff": "～か meminta informasi; ～っけ menandakan pembicara sedang mengingat atau mengecek informasi yang pernah diketahui."
+          },
+          {
+            "with": "～でしたっけ",
+            "diff": "Ini bentuk sopan untuk mengonfirmasi ingatan, bukan pola yang berbeda makna."
           }
         ],
         "mistakes": [
-          "Bentuk potensial jangan terlupa: 話す（はなす／berbicara）ようになった = jadi (mulai) sering berbicara; 話せる（はなせる／bisa berbicara）ようになった = jadi bisa berbicara.",
-          "Jangan memakai pola ini hanya untuk menyatakan satu tindakan baru saja terjadi; pola ini menyoroti perubahan keadaan, kebiasaan, atau kemampuan."
+          "Jangan gunakan ～っけ seolah-olah pembicara sama sekali belum pernah mengetahui jawabannya; pola ini biasanya mengandung unsur mengingat kembali.",
+          "Untuk kata benda atau kata sifat-な, bentuk biasa umumnya memakai だっけ; untuk keadaan lampau gunakan だったっけ."
         ],
         "examples": [
           {
-            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>したので、<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せるようになりました。",
-            "id": "Karena berlatih setiap hari, saya jadi bisa berbicara bahasa Jepang."
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>からだっけ。",
+            "id": "Besok rapat mulai jam berapa, ya? (Saya sedang mencoba mengingat.)"
           },
           {
-            "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きるようになりました。",
-            "id": "Belakangan ini saya jadi terbiasa bangun pagi."
+            "kanji": "この<ruby>漢字<rt>かんじ</rt></ruby>、<ruby>前<rt>まえ</rt></ruby>にも<ruby>習<rt>なら</rt></ruby>ったっけ。",
+            "id": "Kanji ini pernah kita pelajari sebelumnya, ya?"
           },
           {
-            "kanji": "<ruby>子供<rt>こども</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>られるようになった。",
-            "id": "Anak itu sekarang sudah bisa memakai baju sendiri."
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>、<ruby>提出日<rt>ていしゅつび</rt></ruby>は<ruby>金曜日<rt>きんようび</rt></ruby>でしたっけ。",
+            "id": "Sensei, tenggat pengumpulannya hari Jumat, ya?"
           },
           {
-            "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>字幕<rt>じまく</rt></ruby>がなくても<ruby>日本語<rt>にほんご</rt></ruby>のニュースが<ruby>分<rt>わ</rt></ruby>かるようになった。",
-            "id": "Belakangan ini saya jadi bisa memahami berita bahasa Jepang meskipun tanpa subtitle."
+            "kanji": "あの<ruby>店<rt>みせ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>、<ruby>何<rt>なん</rt></ruby>だったっけ。",
+            "id": "Nama toko itu apa tadi, ya?"
           }
         ]
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ようにする — berusaha agar ...",
-        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ようにする。<br>Kebiasaan yang terus dijaga: ～ようにしている。<br>Meminta dengan halus: ～ようにしてください。",
-        "meaning": "berusaha agar ...; membiasakan diri untuk ...; memastikan ...",
-        "explanation": "Dipakai kalau kamu <b>sengaja berusaha</b> melakukan atau tidak melakukan sesuatu. Biasanya untuk hal yang butuh kesadaran dan belum tentu selalu berhasil. ～ようにしている menunjukkan bahwa usaha itu sudah menjadi kebiasaan yang terus dijaga. Saat dipakai untuk meminta (～ようにしてください), nadanya lebih halus daripada perintah langsung.",
-        "nuance": "Ada usaha sadar, tetapi bukan paksaan mutlak.",
-        "memo": "する = melakukan. Jadi ようにする = ‘melakukan upaya supaya ...’. Bandingkan dengan なる yang berubah sendiri.",
-        "register": "Netral, sangat umum di percakapan.",
+        "pattern": "Kata Kerja bentuk kamus + ものか／もんか — mana mungkin ...!; tidak akan ...!",
+        "formula": "[Kata Kerja bentuk kamus] + ものか。<br>Bentuk percakapan yang lebih santai: [Kata Kerja bentuk kamus] + もんか。<br>Sering muncul dalam kalimat retoris seperti 誰が～ものか。",
+        "meaning": "mana mungkin ...!; tidak akan ...!; masa saya mau ...! (penolakan atau penyangkalan yang sangat tegas)",
+        "explanation": "～ものか menyatakan <b>penolakan, ketidakpercayaan, atau bantahan yang kuat</b>. Bentuk ini sering berupa pertanyaan retoris: pembicara tidak benar-benar meminta jawaban, melainkan menegaskan bahwa ia sama sekali tidak akan melakukan atau menerima sesuatu. ～もんか adalah bentuk percakapan yang lebih santai.",
+        "nuance": "Jauh lebih emosional dan tegas daripada sekadar mengatakan ～ない. Kalimat dapat terdengar keras, menantang, atau penuh tekad.",
+        "memo": "Pikirkan makna “mana mungkin aku ...!” atau “tidak akan pernah ...!” sesuai konteks.",
+        "register": "Ekspresif dan cenderung kasual. Hindari dalam percakapan formal atau ketika perlu menjaga kesopanan.",
         "compare": [
           {
-            "with": "～ようになる",
-            "diff": "ようにする = kamu yang berusaha. ようになる = keadaan berubah dengan sendirinya."
+            "with": "～ないつもりだ",
+            "diff": "～ないつもりだ menyatakan niat untuk tidak melakukan sesuatu secara relatif netral; ～ものか menunjukkan penolakan yang lebih emosional dan tegas."
           },
           {
-            "with": "～ことにする",
-            "diff": "ことにする = memutuskan (sekali jadi). ようにする = berusaha menjaga kebiasaan."
+            "with": "～に決まっている",
+            "diff": "～に決まっている menegaskan keyakinan bahwa sesuatu pasti begitu; ～ものか menolak atau menyangkal dengan kuat."
           }
         ],
         "mistakes": [
-          "Tidak dipakai untuk hal di luar kendali, mis. ✕ 明日（あした／besok）は雨が降らないようにする。"
+          "Jangan memakai ～ものか untuk penolakan sopan kepada atasan atau pelanggan; pilih ungkapan yang lebih halus.",
+          "Jangan menafsirkan setiap kalimat dengan ～ものか sebagai pertanyaan sungguhan. Biasanya kalimat itu merupakan penegasan retoris."
         ],
         "examples": [
           {
-            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べるようにしています。",
-            "id": "Saya berusaha makan sayur setiap hari."
+            "kanji": "<ruby>二度<rt>にど</rt></ruby>とあんな<ruby>店<rt>みせ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くものか。",
+            "id": "Aku tidak akan pernah pergi ke toko seperti itu lagi."
           },
           {
-            "kanji": "<ruby>夜<rt>よる</rt></ruby>は<ruby>甘<rt>あま</rt></ruby>いものを<ruby>食<rt>た</rt></ruby>べないようにしている。",
-            "id": "Pada malam hari saya berusaha tidak makan yang manis."
+            "kanji": "あんな<ruby>無責任<rt>むせきにん</rt></ruby>な<ruby>説明<rt>せつめい</rt></ruby>を<ruby>信<rt>しん</rt></ruby>じるものか。",
+            "id": "Mana mungkin aku percaya penjelasan yang tidak bertanggung jawab seperti itu!"
           },
           {
-            "kanji": "<ruby>授業<rt>じゅぎょう</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れないようにしてください。",
-            "id": "Usahakan jangan terlambat ke kelas."
+            "kanji": "こんなことで<ruby>夢<rt>ゆめ</rt></ruby>を<ruby>諦<rt>あきら</rt></ruby>めるものか。",
+            "id": "Aku tidak akan menyerah pada impian hanya karena hal seperti ini!"
           },
           {
-            "kanji": "<ruby>忘<rt>わす</rt></ruby>れないように、<ruby>予定<rt>よてい</rt></ruby>を<ruby>手帳<rt>てちょう</rt></ruby>に<ruby>書<rt>か</rt></ruby>くようにしています。",
-            "id": "Saya membiasakan diri menulis jadwal di buku agenda agar tidak lupa."
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>だけで<ruby>納得<rt>なっとく</rt></ruby>するものか。",
+            "id": "Mana mungkin aku puas hanya dengan kata-katanya!"
           }
         ]
       },
@@ -160,198 +165,211 @@
       },
       {
         "level": "N3",
-        "pattern": "Kalimat bentuk biasa + はずだ — seharusnya ...; pasti ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + はずだ。<br>[Kata Sifat-な] + な + はずだ。<br>[Kata Benda] + の + はずだ。<br>Kebalikannya: ～はずがない（tidak mungkin）／～ないはずだ（seharusnya tidak）。",
-        "meaning": "seharusnya ...; pasti ... (dugaan kuat berdasarkan alasan)",
-        "explanation": "はずだ dipakai ketika kamu <b>punya alasan yang masuk akal</b> untuk yakin bahwa sesuatu benar atau akan terjadi, misalnya dari jadwal, pengalaman, atau perhitungan. Tingkat yakinnya tinggi. Kalau kenyataannya ternyata meleset, pakai ～はずだったのに (‘padahal seharusnya ...’). ～はずがない berarti ‘tidak mungkin’.",
-        "nuance": "Keyakinan berdasar logika atau alasan, bukan sekadar firasat.",
-        "memo": "Seperti bilang ‘menurut hitunganku sih begitu’.",
-        "register": "Lisan dan tulisan, netral.",
+        "pattern": "Kata Kerja bentuk-た + ところ — setelah melakukan ..., ternyata ...",
+        "formula": "[Kata Kerja bentuk-た] + ところ、[hasil／temuan yang diketahui setelah tindakan]。<br>Sering digunakan setelah kegiatan seperti 調べる（menyelidiki）, 聞く（bertanya）, 電話する（menelepon）, atau 試す（mencoba）。",
+        "meaning": "setelah melakukan ... ternyata ...; ketika mencoba ..., hasilnya ...",
+        "explanation": "～たところ dipakai ketika pembicara melakukan suatu tindakan, lalu <b>menemukan hasil atau fakta setelah tindakan tersebut</b>. Bagian kedua biasanya berisi hasil pemeriksaan, jawaban, atau keadaan yang baru diketahui. Pola ini sering digunakan dalam laporan atau cerita yang menyampaikan hasil tindakan.",
+        "nuance": "Fokusnya bukan pada waktu “baru saja”, melainkan pada temuan yang muncul setelah tindakan dilakukan.",
+        "memo": "Perhatikan bentuk kalimat: ～たところ、hasil/temuan. Bagian kedua biasanya berupa fakta yang diketahui, bukan permintaan atau ajakan.",
+        "register": "Netral hingga agak formal; umum dalam penjelasan, laporan, dan cerita pengalaman.",
         "compare": [
           {
-            "with": "～かもしれない",
-            "diff": "かもしれない = mungkin saja (yakin rendah). はずだ = seharusnya (yakin tinggi)."
+            "with": "～たところだ (N4)",
+            "diff": "～たところだ yang mengakhiri kalimat berarti tindakan baru saja selesai. ～たところ、... diikuti hasil atau temuan yang diketahui setelah tindakan."
+          },
+          {
+            "with": "～たら",
+            "diff": "～たら dapat sekadar menunjukkan urutan waktu; ～たところ lebih menonjolkan hasil yang ditemukan setelah mencoba atau memeriksa sesuatu."
           }
         ],
         "mistakes": [
-          "Tidak dipakai untuk menyatakan niat atau kemauan sendiri; untuk itu pakai ～つもりだ.",
-          "Perhatikan sambungan: Kata Sifat-な + な, Kata Benda + の."
+          "Jangan menambahkan だ／です di antara ところ dan hasil yang akan dilaporkan. Untuk makna temuan, lanjutkan dengan klausa hasil.",
+          "Bagian kedua umumnya melaporkan fakta atau temuan, bukan perintah, ajakan, atau keinginan pembicara."
         ],
         "examples": [
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>十年<rt>じゅうねん</rt></ruby><ruby>住<rt>す</rt></ruby>んでいたから、<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>なはずだ。",
-            "id": "Dia sudah tinggal di Jepang sepuluh tahun, jadi bahasa Jepangnya seharusnya bagus."
+            "kanji": "<ruby>店<rt>みせ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>したところ、<ruby>今日<rt>きょう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みだと<ruby>分<rt>わ</rt></ruby>かった。",
+            "id": "Setelah menelepon toko itu, ternyata saya mengetahui bahwa hari ini mereka tutup."
           },
           {
-            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>三時<rt>さんじ</rt></ruby>からのはずです。",
-            "id": "Rapatnya seharusnya mulai dari jam tiga."
+            "kanji": "<ruby>詳<rt>くわ</rt></ruby>しく<ruby>調<rt>しら</rt></ruby>べたところ、<ruby>数字<rt>すうじ</rt></ruby>に<ruby>誤<rt>あやま</rt></ruby>りが<ruby>見<rt>み</rt></ruby>つかった。",
+            "id": "Setelah memeriksanya dengan teliti, ternyata ditemukan kesalahan pada angkanya."
           },
           {
-            "kanji": "あんなに<ruby>練習<rt>れんしゅう</rt></ruby>したのだから、<ruby>負<rt>ま</rt></ruby>けるはずがない。",
-            "id": "Sudah berlatih sebanyak itu, tidak mungkin kalah."
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>したところ、<ruby>別<rt>べつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてもらった。",
+            "id": "Setelah berkonsultasi dengan guru, saya diberi tahu cara yang lain."
           },
           {
-            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みのはずだったのに、<ruby>仕事<rt>しごと</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ってしまった。",
-            "id": "Seharusnya hari ini libur, tetapi malah ada pekerjaan."
+            "kanji": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみたところ、<ruby>思<rt>おも</rt></ruby>ったより<ruby>操作<rt>そうさ</rt></ruby>が<ruby>簡単<rt>かんたん</rt></ruby>だった。",
+            "id": "Setelah mencobanya langsung, ternyata pengoperasiannya lebih mudah daripada yang saya kira."
           }
         ]
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja + ところだ — hendak / sedang / baru saja",
-        "formula": "[Kata Kerja bentuk kamus] + ところだ → <b>hendak, baru mau</b>。<br>[Kata Kerja bentuk-ている] + ところだ → <b>sedang</b>。<br>[Kata Kerja bentuk-た] + ところだ → <b>baru saja selesai</b>。",
-        "meaning": "tepat pada tahap: baru mau mulai / sedang berlangsung / baru saja selesai",
-        "explanation": "Kata ところ aslinya berarti ‘tempat’, tetapi di pola ini artinya ‘titik waktu’. Jadi ところだ menunjukkan <b>tahap yang tepat</b> dari sebuah kegiatan: sebelum mulai, sedang berjalan, atau baru selesai. Kalimatnya sering dipakai untuk menjawab telepon atau pertanyaan seperti ‘lagi apa?’ atau ‘sudah sampai?’.",
-        "nuance": "Menunjuk satu titik waktu yang sangat sempit.",
-        "memo": "Bayangkan garis waktu: [kamus + ところ = mau mulai] → [ている + ところ = sedang] → [た + ところ = baru selesai].",
-        "register": "Lisan dan tulisan, netral.",
+        "pattern": "Batang bentuk-ます + つつ／つつも — sambil ...; meskipun ...",
+        "formula": "[Batang Kata Kerja bentuk-ます] + つつ、[tindakan lain]。<br>[Batang Kata Kerja bentuk-ます] + つつも、[hasil yang berlawanan／tetap terjadi]。",
+        "meaning": "sambil melakukan ...; meskipun menyadari／merasakan ..., tetap ...",
+        "explanation": "～つつ memiliki dua penggunaan. <b>Simultan:</b> dua tindakan dilakukan pada waktu yang sama. <b>Konsesif:</b> pembicara mengetahui atau merasakan suatu hal, tetapi tindakan yang berlawanan tetap dilakukan. Bentuk ～つつも sering memperjelas makna “meskipun ...”. Pola ini terutama muncul dalam bahasa tulisan atau ungkapan yang lebih formal.",
+        "nuance": "Lebih tertulis dan formal dibandingkan ～ながら. Untuk makna konsesif, pola ini sering menggambarkan pertentangan antara kesadaran/perasaan dan tindakan.",
+        "memo": "Bedakan dari ～つつある yang juga ada di bab ini: ～つつ = sambil／meskipun; ～つつある = sedang berangsur mengalami perubahan.",
+        "register": "Formal atau tertulis. Dalam percakapan sehari-hari, ～ながら lebih lazim untuk dua tindakan yang berlangsung bersamaan.",
         "compare": [
           {
-            "with": "～たばかり",
-            "diff": "たところ = baru beberapa menit lalu dan fokus pada ‘titik waktunya’. たばかり = ‘baru’ menurut perasaan pembicara, bisa juga sebulan yang lalu."
+            "with": "～ながら",
+            "diff": "～ながら lebih alami dalam percakapan sehari-hari. ～つつ lebih formal dan sering dipakai dalam tulisan; ～つつも menonjolkan pertentangan."
+          },
+          {
+            "with": "～つつある",
+            "diff": "～つつ menyatakan dua tindakan bersamaan atau keadaan konsesif. ～つつある menyatakan perubahan yang sedang berlangsung secara bertahap."
           }
         ],
         "mistakes": [
-          "Tidak dipakai untuk kebiasaan umum.",
-          "Untuk ‘baru’ yang agak lama, jangan pakai ところ: ✕ 先月（せんげつ／bulan lalu）来たところです → ◯ 先月来たばかりです。"
+          "Pola ini melekat pada batang bentuk-ます, bukan bentuk kamus atau bentuk-て: 聞きます → 聞きつつ.",
+          "Jangan menyamakan ～つつ dengan ～つつある. Akhiran ある mengubah makna menjadi proses perubahan yang berangsur."
         ],
         "examples": [
           {
-            "kanji": "これから<ruby>出<rt>で</rt></ruby>かけるところです。",
-            "id": "Saya baru mau berangkat."
+            "kanji": "<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きつつ、レポートを<ruby>書<rt>か</rt></ruby>いた。",
+            "id": "Saya menulis laporan sambil mendengarkan musik."
           },
           {
-            "kanji": "<ruby>今<rt>いま</rt></ruby>、ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べているところです。",
-            "id": "Sekarang saya sedang makan."
+            "kanji": "<ruby>悪<rt>わる</rt></ruby>いと<ruby>知<rt>し</rt></ruby>りつつ、<ruby>同<rt>おな</rt></ruby>じことを<ruby>繰<rt>く</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>してしまった。",
+            "id": "Meskipun tahu bahwa itu salah, saya tetap mengulang hal yang sama."
           },
           {
-            "kanji": "さっき<ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたところです。",
-            "id": "Saya baru saja sampai di rumah."
+            "kanji": "<ruby>不安<rt>ふあん</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じつつも、<ruby>新<rt>あたら</rt></ruby>しい<ruby>仕事<rt>しごと</rt></ruby>に<ruby>挑戦<rt>ちょうせん</rt></ruby>した。",
+            "id": "Meskipun merasa cemas, saya tetap mencoba pekerjaan baru."
           },
           {
-            "kanji": "ちょうど<ruby>今<rt>いま</rt></ruby>、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しているところです。",
-            "id": "Saya sedang memeriksa dokumen tepat saat ini."
+            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>に<ruby>良<rt>よ</rt></ruby>くないと<ruby>思<rt>おも</rt></ruby>いつつ、<ruby>夜更<rt>よふ</rt></ruby>かしをやめられない。",
+            "id": "Meskipun tahu itu tidak baik untuk kesehatan, saya tidak bisa berhenti tidur larut malam."
           }
         ]
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk-た + ばかりだ — baru saja ...",
-        "formula": "[Kata Kerja bentuk-た] + ばかり + だ／です。<br>Menerangkan kata benda: [Kata Kerja bentuk-た] + ばかりの + [Kata Benda]。",
-        "meaning": "baru saja ...",
-        "explanation": "Dipakai ketika sesuatu <b>baru terjadi</b> menurut perasaan pembicara. Tidak ada batas waktu pasti: lima menit atau sebulan lalu boleh, asal terasa ‘baru’. Kalimatnya biasanya disambung dengan akibat, misalnya ‘jadi belum ...’ atau ‘kok sudah ...’.",
-        "nuance": "‘Baru’ secara subjektif; sering bernada kaget atau memberi alasan.",
-        "memo": "ばかり = ‘hanya sebatas’. Jadi たばかり = ‘baru sebatas melakukan itu’.",
-        "register": "Netral, sangat umum di percakapan.",
+        "pattern": "Kalimat bentuk biasa + とされている — dianggap／dipandang bahwa ...",
+        "formula": "[Kalimat bentuk biasa] + とされている。<br>[Kata Benda／Kata Sifat-な] + だ + とされている。<br>Bentuk yang menerangkan kata benda: [Kalimat bentuk biasa] + とされる + [Kata Benda]。",
+        "meaning": "dianggap bahwa ...; secara umum dipandang／diyakini bahwa ...",
+        "explanation": "～とされている menyampaikan pandangan, penilaian, atau anggapan yang telah diterima secara luas oleh suatu kelompok, masyarakat, atau bidang pengetahuan. Pola ini sering muncul dalam tulisan informatif, berita, laporan, dan penjelasan akademis. Pembicara tidak sekadar meneruskan kabar pribadi, tetapi menyampaikan pandangan yang dianggap berlaku secara umum.",
+        "nuance": "Memberi jarak dari pendapat pribadi penulis: sesuatu disampaikan sebagai pandangan yang umum diterima atau dianggap benar oleh pihak tertentu.",
+        "memo": "Pola ini sering dipakai dalam penjelasan: ～とされている (dianggap), ～と考えられている (diperkirakan／dianggap), ～と言われている (dikatakan). Nuansanya tidak selalu sama.",
+        "register": "Formal; sering muncul dalam tulisan informatif, berita, laporan, dan teks akademis.",
         "compare": [
           {
-            "with": "～たところだ",
-            "diff": "たところ = titik waktu yang sempit. たばかり = rentang ‘baru’ yang lebih longgar."
+            "with": "～そうだ (kabar, N4)",
+            "diff": "～そうだ meneruskan kabar dari sumber tertentu. ～とされている menyampaikan pandangan atau penilaian yang dianggap berlaku secara luas."
           },
           {
-            "with": "Kata Benda＋ばかり",
-            "diff": "Artinya lain, yaitu ‘melulu’. Contoh: ゲームばかりしている = main game melulu."
+            "with": "～と考えられている",
+            "diff": "Keduanya menyampaikan pandangan umum. ～と考えられている lebih eksplisit menekankan proses berpikir atau penilaian; ～とされている menyoroti status sebagai pandangan yang diterima."
           }
         ],
         "mistakes": [
-          "Kata Kerja bentuk-て + ばかりいる artinya ‘terus-terusan’, bukan ‘baru saja’ (mis. 寝てばかりいる = tidur terus)."
+          "Jangan menggunakannya untuk kabar pribadi yang belum jelas sumber atau penerimaannya; untuk kabar biasa, ～そうだ atau ～らしい mungkin lebih sesuai.",
+          "Pastikan klausa sebelum とされている membentuk pernyataan yang lengkap."
         ],
         "examples": [
           {
-            "kanji": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たばかりで、まだ<ruby>友達<rt>ともだち</rt></ruby>がいません。",
-            "id": "Saya baru saja datang ke Jepang, jadi belum punya teman."
+            "kanji": "この<ruby>建物<rt>たてもの</rt></ruby>は、<ruby>百年以上前<rt>ひゃくねんいじょうまえ</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられたとされている。",
+            "id": "Bangunan ini dianggap telah dibangun lebih dari seratus tahun yang lalu."
           },
           {
-            "kanji": "<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べたばかりなのに、もうおなかがすいた。",
-            "id": "Padahal baru saja makan siang, sudah lapar lagi."
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>から<ruby>交通<rt>こうつう</rt></ruby>の<ruby>要所<rt>ようしょ</rt></ruby>だったとされている。",
+            "id": "Wilayah ini dianggap telah menjadi titik penting transportasi sejak dahulu."
           },
           {
-            "kanji": "<ruby>買<rt>か</rt></ruby>ったばかりのスマホを<ruby>落<rt>お</rt></ruby>としてしまった。",
-            "id": "Ponsel yang baru saja dibeli malah terjatuh."
+            "kanji": "その<ruby>発見<rt>はっけん</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>を<ruby>変<rt>か</rt></ruby>えたとされている。",
+            "id": "Penemuan itu dianggap telah mengubah sejarah Jepang."
           },
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>はゲームばかりしている。",
-            "id": "(Arti lain) Dia main game melulu."
+            "kanji": "<ruby>一般<rt>いっぱん</rt></ruby>に、<ruby>睡眠<rt>すいみん</rt></ruby>は<ruby>記憶<rt>きおく</rt></ruby>の<ruby>整理<rt>せいり</rt></ruby>に<ruby>重要<rt>じゅうよう</rt></ruby>だとされている。",
+            "id": "Secara umum, tidur dianggap penting untuk proses pengaturan ingatan."
           }
         ]
       },
       {
         "level": "N3",
-        "pattern": "Kalimat bentuk biasa + らしい — katanya ...; kelihatannya ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + らしい。<br>[Kata Sifat-な／Kata Benda] (tanpa だ) + らしい。<br>Arti lain (khas/pantas): [Kata Benda] + らしい + [Kata Benda]。",
-        "meaning": "(1) katanya ...; kelihatannya ... (2) khas ...; pantas sebagai ...",
-        "explanation": "らしい punya <b>dua arti</b>. <b>Arti pertama</b>: menyampaikan dugaan berdasarkan kabar atau bukti tidak langsung (dari orang, berita, atau tanda-tanda). Dasarnya dapat berupa kabar atau petunjuk tidak langsung; pembicara tidak menyatakannya sebagai hasil pengamatan langsung yang pasti. <b>Arti kedua</b>: ‘sesuai sifat khasnya’, misalnya 春らしい = ‘terasa seperti musim semi’, 学生（がくせい／pelajar; mahasiswa）らしい = ‘pantas sebagai pelajar’.",
-        "nuance": "Informasi berasal dari luar pembicara; ada sedikit jarak: ‘konon’.",
-        "memo": "らしい ≈ ‘konon / katanya’ (arti 1) dan ‘ala / khas’ (arti 2).",
-        "register": "Lisan dan tulisan, netral.",
+        "pattern": "Kalimat bentuk biasa + ことは～が — memang ..., tetapi ...",
+        "formula": "<b>Kata Kerja:</b> [bentuk biasa] + ことは + [kata kerja yang sama] + が。<br><b>Kata Sifat-い:</b> [bentuk biasa] + ことは + [kata sifat yang sama] + が。<br><b>Kata Sifat-な:</b> [bentuk な] + ことは + [bentuk だ] + が。<br><b>Kata Benda:</b> [である] + ことは + [bentuk である] + が。",
+        "meaning": "memang ... tetapi ...; ... memang benar, hanya saja ...",
+        "explanation": "Pola ～ことは～が mengakui bahwa hal pertama memang benar, lalu menambahkan batasan, kekurangan, atau fakta lain yang berlawanan. Kata kerja atau kata sifat biasanya diulang agar pembicara menegaskan bahwa ia tidak menyangkal hal pertama, tetapi ingin memberikan penilaian yang lebih seimbang.",
+        "nuance": "“Memang iya, tetapi ...”. Bagian setelah が sering berisi catatan, pengecualian, atau hal yang membatasi penilaian pertama.",
+        "memo": "Ulangi predikat yang sama pada kedua bagian: おいしいことはおいしいが ...; 行くことは行くが ...",
+        "register": "Netral. Sering dipakai dalam percakapan maupun tulisan untuk memberi penilaian yang tidak hitam-putih.",
         "compare": [
           {
-            "with": "～そうだ (kabar)",
-            "diff": "そうだ hanya menyampaikan kabar apa adanya. らしい ada unsur dugaan pembicara dari kabar atau tanda-tanda itu. Pola ～ようだ／みたい akan dibahas di batch berikutnya."
+            "with": "～ものの",
+            "diff": "～ものの menyatakan konsesi dengan dua fakta yang berlawanan. ～ことは～が mengakui predikat pertama dengan mengulangnya, lalu memberi catatan atau batasan."
+          },
+          {
+            "with": "～ながらも",
+            "diff": "～ながらも lebih ringkas dan menandai pertentangan; ～ことは～が lebih eksplisit karena predikat pertama diulang."
           }
         ],
         "mistakes": [
-          "Kata Sifat-な dan Kata Benda: buang だ. ✕ 静か（しずか／tenang atau sunyi）だらしい → ◯ 静からしい。",
-          "Arti ‘khas’ untuk gender bisa terdengar stereotip; lebih aman dengan contoh seperti 春らしい, 学生（がくせい／pelajar; mahasiswa）らしい."
+          "Jangan menghilangkan pengulangan predikat: pola ini dibentuk dengan mengulang kata kerja atau kata sifat yang sama.",
+          "Bagian setelah が perlu memberi catatan atau batasan yang membuat penilaian menjadi lebih seimbang."
         ],
         "examples": [
           {
-            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るらしい。",
-            "id": "Katanya, besok akan hujan."
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>はおいしいことはおいしいが、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>高<rt>たか</rt></ruby>い。",
+            "id": "Masakan di restoran ini memang enak, tetapi harganya agak mahal."
           },
           {
-            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>来週<rt>らいしゅう</rt></ruby>、<ruby>結婚<rt>けっこん</rt></ruby>するらしいよ。",
-            "id": "Katanya Tanaka-san akan menikah minggu depan."
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>に<ruby>頼<rt>たの</rt></ruby>むことは<ruby>頼<rt>たの</rt></ruby>むが、<ruby>返事<rt>へんじ</rt></ruby>は<ruby>期待<rt>きたい</rt></ruby>しないほうがいい。",
+            "id": "Meminta bantuannya memang akan saya lakukan, tetapi sebaiknya jangan terlalu berharap pada jawabannya."
           },
           {
-            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>春<rt>はる</rt></ruby>らしい<ruby>暖<rt>あたた</rt></ruby>かい<ruby>日<rt>ひ</rt></ruby>ですね。",
-            "id": "Hari ini hangat, benar-benar seperti musim semi, ya."
+            "kanji": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かなことは<ruby>静<rt>しず</rt></ruby>かだが、<ruby>駅<rt>えき</rt></ruby>から<ruby>遠<rt>とお</rt></ruby>い。",
+            "id": "Kamar ini memang tenang, tetapi letaknya jauh dari stasiun."
           },
           {
-            "kanji": "<ruby>学生<rt>がくせい</rt></ruby>らしい<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>なさい。",
-            "id": "Pakailah pakaian yang pantas untuk seorang pelajar."
+            "kanji": "この<ruby>製品<rt>せいひん</rt></ruby>は<ruby>高級品<rt>こうきゅうひん</rt></ruby>であることは<ruby>高級品<rt>こうきゅうひん</rt></ruby>だが、<ruby>機能<rt>きのう</rt></ruby>は<ruby>意外<rt>いがい</rt></ruby>と<ruby>少<rt>すく</rt></ruby>ない。",
+            "id": "Produk ini memang tergolong barang kelas atas, tetapi fungsinya ternyata sedikit."
           }
         ]
       },
       {
         "level": "N3",
-        "pattern": "Kalimat bentuk biasa + わけではない — bukan berarti ...",
-        "formula": "[Kalimat bentuk biasa] + わけではない。<br>[Kata Sifat-な] + な + わけではない。<br>[Kata Benda] + な／という + わけではない。<br>Bentuk sopan: ～わけではありません。",
-        "meaning": "bukan berarti ...; tidak selalu ...",
-        "explanation": "Dipakai untuk <b>meluruskan kesalahpahaman</b> atau menolak kesimpulan yang mungkin muncul dari ucapan sebelumnya. Ini bukan penyangkalan biasa, tetapi ‘tidak sepenuhnya begitu’. Biasanya disusul dengan alasan atau pengecualian (kalimat dengan が／ただ／けど).",
-        "nuance": "Negasi sebagian; menyiratkan ‘tetapi ...’.",
-        "memo": "わけ = alasan atau duduk perkara. わけではない = ‘duduk perkaranya bukan begitu’.",
-        "register": "Lisan dan tulisan, netral.",
+        "pattern": "Kalimat bentuk biasa + というものではない — bukan berarti selalu ...; tidak selalu benar bahwa ...",
+        "formula": "[Kalimat bentuk biasa] + というものではない。<br>Untuk menolak anggapan umum: [pernyataan atau generalisasi] + というものではない。",
+        "meaning": "bukan berarti ...; tidak selalu benar bahwa ...; ... bukanlah sesuatu yang otomatis terjadi hanya karena ...",
+        "explanation": "～というものではない digunakan untuk menolak anggapan yang terlalu sederhana atau generalisasi seolah-olah sesuatu selalu benar. Pola ini tidak hanya menyangkal satu kejadian tertentu, tetapi menegaskan bahwa hubungan atau aturan yang dianggap umum tidak selalu berlaku. Sering dipakai dalam penjelasan, nasihat, dan tulisan argumentatif.",
+        "nuance": "Lebih menekankan penolakan terhadap prinsip atau anggapan umum daripada penyangkalan terbatas pada satu situasi.",
+        "memo": "Bandingkan dengan ～わけではない yang sudah diperkenalkan sebagai pengayaan N4: ～というものではない lebih cocok untuk membantah generalisasi seperti “kalau X, pasti Y”.",
+        "register": "Netral hingga formal; sering muncul dalam penjelasan dan tulisan argumentatif.",
         "compare": [
           {
-            "with": "～ない",
-            "diff": "ない = tidak (tegas). わけではない = bukan berarti begitu (meluruskan)."
+            "with": "～わけではない (pengayaan N4)",
+            "diff": "～わけではない menyangkal atau membatasi kesimpulan tertentu. ～というものではない membantah anggapan umum atau aturan yang dianggap selalu berlaku."
           },
           {
-            "with": "～わけがない",
-            "diff": "わけがない = mustahil (sangat kuat), mirip ～はずがない."
+            "with": "～とは限らない",
+            "diff": "～とは限らない menyatakan bahwa sesuatu belum tentu benar. ～というものではない sering menolak cara berpikir atau generalisasi yang terlalu sederhana."
           }
         ],
         "mistakes": [
-          "Jangan dipakai kalau maksudnya ‘tidak’ yang tegas; pakai bentuk ない biasa.",
-          "わけではない dan わけがない artinya sangat berbeda."
+          "Jangan menganggap pola ini hanya berarti “tidak”. Biasanya ada anggapan umum yang sedang dikoreksi.",
+          "Bagian sebelum というものではない harus berupa pernyataan yang utuh."
         ],
         "examples": [
           {
-            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>嫌<rt>きら</rt></ruby>いなわけではありません。ただ、<ruby>時間<rt>じかん</rt></ruby>がないだけです。",
-            "id": "Bukan berarti saya benci bahasa Jepang. Hanya saja saya tidak punya waktu."
+            "kanji": "<ruby>努力<rt>どりょく</rt></ruby>すれば<ruby>必<rt>かなら</rt></ruby>ず<ruby>成功<rt>せいこう</rt></ruby>するというものではない。",
+            "id": "Bukan berarti seseorang pasti berhasil hanya karena sudah berusaha."
           },
           {
-            "kanji": "この<ruby>料理<rt>りょうり</rt></ruby>は<ruby>辛<rt>から</rt></ruby>いが、<ruby>食<rt>た</rt></ruby>べられないわけではない。",
-            "id": "Masakan ini pedas, tetapi bukan berarti tidak bisa dimakan."
+            "kanji": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>ければ、<ruby>品質<rt>ひんしつ</rt></ruby>も<ruby>良<rt>よ</rt></ruby>いというものではない。",
+            "id": "Bukan berarti kualitasnya juga bagus hanya karena harganya mahal."
           },
           {
-            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>しているわけではないが、<ruby>週<rt>しゅう</rt></ruby>に<ruby>三回<rt>さんかい</rt></ruby>はしている。",
-            "id": "Bukan berarti saya belajar setiap hari, tetapi seminggu tiga kali saya belajar."
+            "kanji": "<ruby>経験<rt>けいけん</rt></ruby>が<ruby>長<rt>なが</rt></ruby>ければ、<ruby>誰<rt>だれ</rt></ruby>でも<ruby>上手<rt>じょうず</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えられるというものではない。",
+            "id": "Bukan berarti siapa pun bisa mengajar dengan baik hanya karena pengalamannya panjang."
           },
           {
-            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>しているからといって、すぐに<ruby>上達<rt>じょうたつ</rt></ruby>するわけではない。",
-            "id": "Hanya karena belajar setiap hari, bukan berarti kemampuan langsung meningkat."
+            "kanji": "<ruby>規則<rt>きそく</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やせば、<ruby>問題<rt>もんだい</rt></ruby>が<ruby>解決<rt>かいけつ</rt></ruby>するというものではない。",
+            "id": "Bukan berarti masalah akan terselesaikan hanya dengan menambah peraturan."
           }
         ]
       },
@@ -605,48 +623,6 @@
           {
             "kanji": "こんなに<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>準備<rt>じゅんび</rt></ruby>したのだから、<ruby>発表<rt>はっぴょう</rt></ruby>は<ruby>成功<rt>せいこう</rt></ruby>するに<ruby>決<rt>き</rt></ruby>まっている。",
             "id": "Karena sudah mempersiapkannya dengan begitu cermat, presentasinya pasti akan berhasil."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kalimat bentuk biasa + そうだ（伝聞）— katanya ...; menurut kabar ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + そうだ。<br>[Kata Sifat-な／Kata Benda] + だそうだ。<br>Sering didahului sumber informasi: ～によると／～によれば。",
-        "meaning": "katanya ...; saya dengar bahwa ...",
-        "explanation": "Dipakai untuk menyampaikan informasi yang didengar atau dibaca dari sumber lain, bukan hasil pengamatan langsung pembicara. Sumbernya dapat disebutkan dengan ～によると／～によれば. Pola ini umum di percakapan maupun berita.",
-        "nuance": "Meneruskan kabar tanpa menyatakan bahwa pembicara melihat atau memastikan sendiri.",
-        "memo": "伝聞（でんぶん） = informasi yang didengar dari orang atau sumber lain.",
-        "register": "Netral; bentuk sopan dan bentuk biasa sama-sama digunakan.",
-        "compare": [
-          {
-            "with": "～らしい",
-            "diff": "そうだ（伝聞（でんぶん／kabar yang didengar dari orang lain）） menyampaikan kabar dari sumber tertentu dengan relatif langsung; らしい dapat menyampaikan kabar sekaligus dugaan pembicara."
-          },
-          {
-            "with": "～そうだ（様態（ようたい／keadaan atau penampakan））",
-            "diff": "そうだ（伝聞（でんぶん／kabar yang didengar dari orang lain）） memakai bentuk biasa dan berarti “katanya”; そうだ（様態（ようたい／keadaan atau penampakan）） memakai bentuk-ます tanpa ます atau bentuk sifat tertentu dan berarti “kelihatannya”."
-          }
-        ],
-        "mistakes": [
-          "Kata benda dan kata sifat-な memakai だ sebelum そうだ: 学生（がくせい／pelajar; mahasiswa）だそうだ、元気（げんき／sehat atau bersemangat）だそうだ.",
-          "Jangan tertukar dengan そうだ（様態（ようたい／keadaan atau penampakan）） yang memiliki aturan sambungan berbeda."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るそうです。",
-            "id": "Katanya, besok akan hujan."
-          },
-          {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>来週<rt>らいしゅう</rt></ruby><ruby>休<rt>やす</rt></ruby>むそうです。",
-            "id": "Saya dengar guru akan libur minggu depan."
-          },
-          {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>店<rt>みせ</rt></ruby>はとても<ruby>静<rt>しず</rt></ruby>かだそうです。",
-            "id": "Katanya toko baru itu sangat tenang."
-          },
-          {
-            "kanji": "<ruby>天気予報<rt>てんきよほう</rt></ruby>によると、<ruby>明日<rt>あした</rt></ruby>は<ruby>気温<rt>きおん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がるそうです。",
-            "id": "Menurut ramalan cuaca, suhu besok akan meningkat."
           }
         ]
       },
@@ -1415,46 +1391,8 @@
     "bab": 2,
     "level": "N3",
     "title": "N3 Bunpou 2: Kesan, Sebab-Akibat, dan Urutan Kejadian",
-    "tips": "Bab ini berisi 27 pola bunpou yang dikelompokkan berdasarkan fungsi dan nuansa, bukan dibatasi pada jumlah tertentu. Kelompoknya: <b>dugaan dari kesan</b> (ようだ／みたい), <b>sebab</b> (せいで, おかげで), <b>tujuan</b> (ように), <b>cara dan kesempatan</b> (とおりに, ついでに, うちに, たびに), serta <b>usaha dan kecenderungan</b> (ようとする, がち). <br><br><b>Istilah baru:</b><br>• <b>Bentuk-ます (tanpa ます)</b> = bentuk kata kerja sebelum ます, mis. 食べます（たべます／makan） → 食べ, 飲みます（のみます／minum） → 飲み.<br>• <b>Bentuk kehendak</b> = bentuk ‘ayo/mau’, mis. 食べる（たべる／makan） → 食べよう, 行く（いく／pergi） → 行こう, する → しよう, 来る（くる／datang） → 来よう.<br><br><b>Catatan cakupan:</b> Pengelompokan ini adalah kurikulum belajar tingkat N3 yang disusun dari beberapa referensi pembelajaran. JLPT tidak menerbitkan satu daftar grammar resmi tetap; tingkat dan jumlah pola dapat berbeda antar-sumber.",
+    "tips": "Bab ini membahas cara menghubungkan sebab, kesempatan, dan perubahan. Kelompok utamanya meliputi <b>sebab serta akibat</b> (せいで, おかげで, あまり, ばかりに, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> (につれて, にしたがって, に伴って, とともに). Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa, sedangkan ～ものがある dipakai untuk menilai daya atau kesan yang dimiliki sesuatu.<br><br><b>Pemisahan dari N4:</b> ～ようだ／みたいだ, ～ように (tujuan), ～とおりに, dan ～そうだ (様態／kesan dari penampilan) sudah dibahas di materi N4 Fude sehingga tidak diulang sebagai pola baru di sini.",
     "grammar": [
-      {
-        "level": "N3",
-        "pattern": "Kalimat bentuk biasa + ようだ／みたいだ — tampaknya ...; seperti ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ようだ。<br>[Kata Sifat-な] + な + ようだ。<br>[Kata Benda] + の + ようだ。<br>Versi santai: ～みたいだ（Kata Sifat-な dan Kata Benda <b>tanpa</b> な／の）。<br>Arti ‘seperti’ (perumpamaan): [Kata Benda] + のようだ／みたいだ。",
-        "meaning": "(1) tampaknya ...; sepertinya ... (kesimpulan dari kesan pembicara) (2) seperti ... (perumpamaan)",
-        "explanation": "ようだ dipakai ketika pembicara <b>menyimpulkan sesuatu dari apa yang ia lihat, dengar, atau rasakan sendiri</b>. Jadi dasarnya adalah kesan langsung, bukan kabar dari orang lain. Arti keduanya adalah perumpamaan, yaitu ‘seperti’ atau ‘mirip’. みたいだ adalah versi percakapan yang lebih santai. Untuk kata benda dan kata sifat-な, perhatikan perbedaan sambungan: 学生（がくせい／pelajar; mahasiswa）のようだ／学生みたいだ dan 静か（しずか／tenang atau sunyi）なようだ／静かみたいだ. ～みたいだ lebih santai dan sering muncul dalam percakapan.",
-        "nuance": "Dugaan berdasarkan kesan atau pengamatan pembicara sendiri.",
-        "memo": "ようだ = ‘ada kesan bahwa ...’. Bandingkan らしい = ‘katanya’ (kabar dari luar).",
-        "register": "ようだ: netral, lisan dan tulisan. みたいだ: santai, percakapan sehari-hari.",
-        "compare": [
-          {
-            "with": "～らしい",
-            "diff": "ようだ lebih menonjolkan kesimpulan dari petunjuk yang ditangkap pembicara; らしい sering didasari kabar atau indikasi tidak langsung. Dalam pemakaian dugaan, batas keduanya dapat tumpang tindih."
-          }
-        ],
-        "mistakes": [
-          "Pada みたい, jangan tambahkan だ atau の: ✕ 日本（にほん／jepang）人だみたい → ◯ 日本人（ほんにん／orang yang bersangkutan; orang itu sendiri）みたい。",
-          "Pada ようだ, Kata Sifat-な memakai な dan Kata Benda memakai の: 静か（しずか／tenang atau sunyi）なようだ, 学生（がくせい／pelajar; mahasiswa）のようだ。"
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>部屋<rt>へや</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>がついているから、<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>家<rt>いえ</rt></ruby>にいるようだ。",
-            "id": "Lampu kamarnya menyala, jadi sepertinya Tanaka-san ada di rumah."
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>風邪<rt>かぜ</rt></ruby>をひいたようで、<ruby>元気<rt>げんき</rt></ruby>がない。",
-            "id": "Sepertinya dia masuk angin, dia tampak lesu."
-          },
-          {
-            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>人形<rt>にんぎょう</rt></ruby>のようにかわいい。",
-            "id": "Dia imut seperti boneka."
-          },
-          {
-            "kanji": "あの<ruby>人<rt>ひと</rt></ruby>は<ruby>日本人<rt>にほんじん</rt></ruby>みたいですね。",
-            "id": "Orang itu sepertinya orang Jepang, ya."
-          }
-        ]
-      },
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + せいで／せいか — gara-gara ...",
@@ -1532,82 +1470,6 @@
           {
             "kanji": "A:「お<ruby>元気<rt>げんき</rt></ruby>ですか。」<br>B:「おかげさまで、<ruby>元気<rt>げんき</rt></ruby>です。」",
             "id": "A: “Apa kabar?”<br>B: “Berkat doa Anda, saya baik-baik saja.”"
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Kerja + ように — supaya ...; (menyuruh) agar ...",
-        "formula": "<b>Tujuan:</b> [Kata Kerja bentuk kamus／bentuk-ない／bentuk potensial] + ように + [kalimat]。<br><b>Permintaan tidak langsung:</b> [Kata Kerja bentuk kamus／bentuk-ない] + ように + 言う（いう／berkata）／頼む（たのむ／meminta）／注意する（ちゅういする／memperhatikan; berhati-hati）。",
-        "meaning": "(1) supaya ...; agar bisa ... (tujuan) (2) menyuruh/meminta agar ... (kalimat tidak langsung)",
-        "explanation": "<b>Tujuan:</b> ように dipakai ketika yang dituju adalah <b>keadaan yang diharapkan terjadi</b>. Pelaku di dua bagian kalimat boleh berbeda, dan kata kerjanya sering bentuk potensial, bentuk-ない, atau kata kerja tak disengaja seperti 聞こえる（きこえる／terdengar; dapat didengar）, 見える（みえる／terlihat; tampak）, わかる. <b>Permintaan tidak langsung:</b> dipakai untuk menyampaikan perintah atau permintaan orang lain, mirip ‘dia menyuruh saya agar ...’.",
-        "nuance": "Tujuan berupa keadaan yang diharapkan, bukan tindakan langsung.",
-        "memo": "ように = ‘supaya jadi begini’. Kalau ada kata kerja potensial atau ない, hampir pasti ように, bukan ために.",
-        "register": "Netral; sangat umum di percakapan dan tulisan.",
-        "compare": [
-          {
-            "with": "～ために (tujuan)",
-            "diff": "ために = pelaku sama dan kata kerja yang disengaja. ように = pelaku boleh berbeda, atau kata kerja potensial／ない／tak disengaja."
-          }
-        ],
-        "mistakes": [
-          "Dengan bentuk potensial, jangan pakai ために: ✕ 行けるために → ◯ 行けるように。",
-          "Pada permintaan tidak langsung, kalimat tidak diakhiri ください; cukup ～ように言った／頼んだ."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せるように、<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>しています。",
-            "id": "Supaya bisa berbicara bahasa Jepang, saya berlatih setiap hari."
-          },
-          {
-            "kanji": "<ruby>忘<rt>わす</rt></ruby>れないように、メモしておきます。",
-            "id": "Supaya tidak lupa, saya akan mencatatnya."
-          },
-          {
-            "kanji": "<ruby>後<rt>うし</rt></ruby>ろの<ruby>人<rt>ひと</rt></ruby>にも<ruby>聞<rt>き</rt></ruby>こえるように、<ruby>大<rt>おお</rt></ruby>きな<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>してください。",
-            "id": "Bicaralah dengan suara keras supaya orang di belakang juga bisa mendengar."
-          },
-          {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>に、<ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れないように<ruby>言<rt>い</rt></ruby>いました。",
-            "id": "Guru menyuruh murid-murid agar tidak lupa mengerjakan PR."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Kerja／Kata Benda + とおりに — sesuai dengan ...",
-        "formula": "[Kata Kerja bentuk kamus／bentuk-た] + とおり(に)。<br>[Kata Benda] + の + とおり(に)。<br>[Kata Benda] + どおり(に) <b>(tanpa の)</b>。",
-        "meaning": "sesuai dengan ...; persis seperti ...",
-        "explanation": "とおりに berarti ‘persis mengikuti’ sesuatu: perkataan, petunjuk, rencana, atau dugaan. Ada dua bentuk yang perlu diingat: kalau di depannya Kata Kerja atau Kata Benda + の, tulisannya <b>とおり</b>. Kalau Kata Benda langsung (tanpa の), bunyinya berubah menjadi <b>どおり</b>, misalnya 予定（よてい／rencana; jadwal）どおり, 時間（じかん／waktu）どおり.",
-        "nuance": "Mengikuti sesuatu dengan persis, tanpa perubahan.",
-        "memo": "とおり = ‘jalan’. ‘Melewati jalan yang sama’ = ‘mengikuti persis’.",
-        "register": "Netral, lisan dan tulisan.",
-        "compare": [
-          {
-            "with": "～ように",
-            "diff": "とおりに = persis sama. ように = mirip atau seperti (tidak harus persis)."
-          }
-        ],
-        "mistakes": [
-          "Jangan campur: ✕ 予定（よてい／rencana; jadwal）のどおり → ◯ 予定どおり ／ 予定のとおり。",
-          "Pada Kata Kerja, bentuk-た dipakai untuk hal yang sudah terjadi: 言ったとおり (seperti yang sudah dikatakan)."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>言<rt>い</rt></ruby>われたとおりにやってみました。",
-            "id": "Saya mencoba melakukannya sesuai yang dikatakan guru."
-          },
-          {
-            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>予定<rt>よてい</rt></ruby>どおりに<ruby>到着<rt>とうちゃく</rt></ruby>した。",
-            "id": "Kereta tiba sesuai jadwal."
-          },
-          {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>が<ruby>思<rt>おも</rt></ruby>ったとおり、<ruby>彼<rt>かれ</rt></ruby>は<ruby>来<rt>こ</rt></ruby>なかった。",
-            "id": "Seperti yang saya duga, dia tidak datang."
-          },
-          {
-            "kanji": "<ruby>地図<rt>ちず</rt></ruby>のとおりに<ruby>行<rt>い</rt></ruby>ったら、すぐ<ruby>着<rt>つ</rt></ruby>いた。",
-            "id": "Setelah berjalan sesuai peta, saya langsung sampai."
           }
         ]
       },
@@ -1802,48 +1664,6 @@
           {
             "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいと、<ruby>食事<rt>しょくじ</rt></ruby>が<ruby>不規則<rt>ふきそく</rt></ruby>になりがちだ。",
             "id": "Kalau sibuk, jadwal makan cenderung jadi tidak teratur."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い (tanpa い) + そうだ（様態）— kelihatannya ...",
-        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + そうだ。<br>[Kata Sifat-い, tanpa い] + そうだ。<br>[Kata Sifat-な] + そうだ。<br>Pengecualian umum: いい → よさそうだ; ない → なさそうだ。",
-        "meaning": "kelihatannya ...; tampak akan ...; terlihat ...",
-        "explanation": "Dipakai untuk menyatakan kesan dari apa yang tampak atau dirasakan pembicara. Dengan kata kerja, pola ini sering berarti sesuatu tampak akan segera terjadi; dengan kata sifat, pola ini menggambarkan penampilan atau keadaan yang terlihat. Untuk menyatakan kabar dari orang lain, gunakan そうだ（伝聞（でんぶん／kabar yang didengar dari orang lain））.",
-        "nuance": "Dugaan berdasarkan tanda yang terlihat atau kesan langsung, bukan kabar dari sumber lain.",
-        "memo": "Bentuk-ます tanpa ます + そうだ untuk verba; buang い pada kata sifat-い.",
-        "register": "Netral; sangat umum dalam percakapan.",
-        "compare": [
-          {
-            "with": "～ようだ／みたいだ",
-            "diff": "そうだ（様態（ようたい／keadaan atau penampakan）） berfokus pada kesan yang tampak; ようだ／みたいだ lebih luas dan dapat berupa kesimpulan dari beberapa petunjuk."
-          },
-          {
-            "with": "～そうだ（伝聞（でんぶん／kabar yang didengar dari orang lain））",
-            "diff": "様態（ようたい／keadaan atau penampakan） = “kelihatannya”; 伝聞（でんぶん／kabar yang didengar dari orang lain） = “katanya”. Bentuk sambungannya berbeda."
-          }
-        ],
-        "mistakes": [
-          "Jangan memakai bentuk biasa langsung: ✕ おいしいそうだ untuk makna “kelihatannya enak”; gunakan おいしそうだ.",
-          "いい berubah menjadi よさそうだ, sedangkan ない menjadi なさそうだ."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くなってきた。<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りそうだ。",
-            "id": "Langit mulai gelap. Sepertinya akan hujan."
-          },
-          {
-            "kanji": "このケーキはとてもおいしそうです。",
-            "id": "Kue ini kelihatannya sangat enak."
-          },
-          {
-            "kanji": "<ruby>子供<rt>こども</rt></ruby>たちは<ruby>楽<rt>たの</rt></ruby>しそうに<ruby>遊<rt>あそ</rt></ruby>んでいる。",
-            "id": "Anak-anak sedang bermain dengan terlihat gembira."
-          },
-          {
-            "kanji": "この<ruby>料理<rt>りょうり</rt></ruby>は<ruby>辛<rt>から</rt></ruby>そうだが、<ruby>食<rt>た</rt></ruby>べてみるとそれほどでもない。",
-            "id": "Masakan ini kelihatannya pedas, tetapi setelah dicoba ternyata tidak terlalu pedas."
           }
         ]
       },
@@ -2560,6 +2380,90 @@
             "id": "Seberapa keras pun berlatih, terkadang pada awalnya kita tetap belum bisa melakukannya dengan baik."
           }
         ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk biasa + 限りでは — sejauh yang ...; sepanjang yang diketahui／diperiksa",
+        "formula": "[Kata Kerja bentuk biasa, terutama 知る／見る／聞く／調べる] + 限りでは。<br>Contoh bentuk yang sering dipakai: 私が知っている限りでは、調べた限りでは、見た限りでは。",
+        "meaning": "sejauh yang diketahui／dilihat／didengar／diperiksa; berdasarkan informasi yang tersedia",
+        "explanation": "～限りでは membatasi pernyataan pada <b>jangkauan pengetahuan, pengamatan, atau pemeriksaan pembicara</b>. Artinya, pembicara tidak mengklaim mengetahui seluruh keadaan; kesimpulannya hanya berlaku sejauh informasi yang sudah diperoleh.",
+        "nuance": "Menunjukkan batas bukti atau informasi yang dimiliki. Karena itu, ungkapan ini sering dipakai untuk memberi jawaban yang berhati-hati.",
+        "memo": "私が知っている限りでは = sejauh yang saya tahu. 調べた限りでは = berdasarkan hasil pemeriksaan yang sudah dilakukan.",
+        "register": "Netral hingga formal; umum dalam laporan, penjelasan, dan jawaban yang berhati-hati.",
+        "compare": [
+          {
+            "with": "～限り (asalkan／selama)",
+            "diff": "～限りでは membatasi cakupan pengetahuan atau pengamatan. ～限り tanpa では sering menyatakan kondisi yang terus berlaku, seperti 体が動く限り."
+          },
+          {
+            "with": "～によると／によれば",
+            "diff": "～によると menyebut sumber informasi. ～限りでは membatasi kesimpulan pada apa yang diketahui atau diperiksa pembicara."
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan ～限りでは sebagai kepastian mutlak; ungkapan ini justru menunjukkan batas informasi yang tersedia.",
+          "Untuk pola ini, kata kerja seperti 知る, 見る, 聞く, dan 調べる sangat lazim digunakan."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が<ruby>知<rt>し</rt></ruby>っている<ruby>限<rt>かぎ</rt></ruby>りでは、この<ruby>店<rt>みせ</rt></ruby>は<ruby>日曜日<rt>にちようび</rt></ruby>も<ruby>営業<rt>えいぎょう</rt></ruby>している。",
+            "id": "Sejauh yang saya tahu, toko ini juga buka pada hari Minggu."
+          },
+          {
+            "kanji": "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>した<ruby>限<rt>かぎ</rt></ruby>りでは、<ruby>大<rt>おお</rt></ruby>きな<ruby>問題<rt>もんだい</rt></ruby>は<ruby>見<rt>み</rt></ruby>つからなかった。",
+            "id": "Berdasarkan dokumen yang sudah diperiksa, tidak ditemukan masalah besar."
+          },
+          {
+            "kanji": "<ruby>見<rt>み</rt></ruby>た<ruby>限<rt>かぎ</rt></ruby>りでは、<ruby>建物<rt>たてもの</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>損傷<rt>そんしょう</rt></ruby>はない。",
+            "id": "Sejauh yang terlihat, tidak ada kerusakan besar pada bangunan itu."
+          },
+          {
+            "kanji": "<ruby>現在<rt>げんざい</rt></ruby><ruby>分<rt>わ</rt></ruby>かっている<ruby>限<rt>かぎ</rt></ruby>りでは、<ruby>計画<rt>けいかく</rt></ruby>に<ruby>変更<rt>へんこう</rt></ruby>はありません。",
+            "id": "Sejauh yang diketahui saat ini, tidak ada perubahan pada rencana tersebut."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Klausa penjelas + ものがある — ada sesuatu yang ...; memiliki daya／kesan yang ...",
+        "formula": "[Klausa bentuk biasa yang menjelaskan kualitas／pengaruh] + ものがある。<br>[Kata Sifat-い] + ものがある。<br>[Kata Sifat-な] + な + ものがある。",
+        "meaning": "ada sesuatu yang mengesankan／menyentuh／menarik pada ...; memiliki daya atau kualitas tertentu",
+        "explanation": "～ものがある dipakai untuk menilai bahwa seseorang, karya, tindakan, atau keadaan memiliki <b>suatu kualitas atau daya yang kuat</b> sehingga menimbulkan kesan tertentu pada orang yang mengamatinya. “もの” di sini bukan benda konkret, melainkan kualitas atau unsur yang sulit dijelaskan secara singkat.",
+        "nuance": "Sering dipakai saat memberi penilaian terhadap karya, penampilan, ucapan, atau pengalaman. Ungkapan ini membuat penilaian terdengar lebih reflektif daripada sekadar mengatakan “bagus” atau “menarik”.",
+        "memo": "Contoh ungkapan: 心を動かすものがある (ada sesuatu yang menggerakkan hati), 考えさせられるものがある (ada sesuatu yang membuat orang berpikir).",
+        "register": "Netral hingga formal; lazim dalam ulasan, tulisan, dan penilaian yang agak reflektif.",
+        "compare": [
+          {
+            "with": "～ところがある",
+            "diff": "～ところがある menunjuk sisi atau bagian tertentu dari seseorang／sesuatu. ～ものがある menekankan kesan atau daya yang ditimbulkan oleh kualitas tersebut."
+          },
+          {
+            "with": "～ものだ",
+            "diff": "～ものだ dapat menyatakan kebiasaan, kewajaran, atau kenangan. ～ものがある menyatakan adanya kualitas atau kesan yang terasa kuat."
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan もの sebagai benda fisik dalam pola ini; maknanya adalah kualitas, daya, atau unsur yang menimbulkan kesan.",
+          "Gunakan pola ini ketika ingin menyampaikan penilaian yang memiliki dasar atau kesan tertentu, bukan sebagai pengganti umum untuk あります."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>作品<rt>さくひん</rt></ruby>には、<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>の<ruby>心<rt>こころ</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かすものがある。",
+            "id": "Karya ini memiliki sesuatu yang mampu menggerakkan hati orang yang melihatnya."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>演奏<rt>えんそう</rt></ruby>には、<ruby>人<rt>ひと</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>きつけるものがある。",
+            "id": "Permainannya memiliki daya tarik yang memikat orang."
+          },
+          {
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>の<ruby>風景<rt>ふうけい</rt></ruby>には、どこか<ruby>懐<rt>なつ</rt></ruby>かしいものがある。",
+            "id": "Pemandangan kota ini memiliki sesuatu yang terasa akrab dan membangkitkan kenangan."
+          },
+          {
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>には、<ruby>考<rt>かんが</rt></ruby>えさせられるものがある。",
+            "id": "Kata-katanya mengandung sesuatu yang membuat orang merenung."
+          }
+        ]
       }
     ],
     "vocab": [
@@ -2990,7 +2894,7 @@
     "bab": 3,
     "level": "N3",
     "title": "N3 Bunpou 3: Nasihat, Penilaian, dan Sudut Pandang",
-    "tips": "Bab ini berisi 26 pola bunpou yang dikelompokkan berdasarkan fungsi dan nuansa, bukan dibatasi pada jumlah tertentu. Kelompoknya: <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって), serta <b>dua pola praktis</b> (ずに, っぱなし). <br><br><b>Perhatikan perbedaan empat pola sudut pandang:</b><br>• <b>として</b> = sebagai (peran).<br>• <b>にとって</b> = bagi (penilaian dari sudut pandang seseorang).<br>• <b>に対して</b> = terhadap (arah sikap) atau sedangkan (kontras).<br>• <b>によって</b> = tergantung, oleh, atau melalui.<br><br><b>Catatan cakupan:</b> Pengelompokan ini adalah kurikulum belajar tingkat N3 yang disusun dari beberapa referensi pembelajaran. JLPT tidak menerbitkan satu daftar grammar resmi tetap; tingkat dan jumlah pola dapat berbeda antar-sumber.",
+    "tips": "Bab ini membahas <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって), serta <b>pembatasan dan penegasan</b> (に限らず, に加えて, のみならず, ものの, 反面, からといって, を得ない, にすぎない, にほかならない).<br><br><b>Perhatikan perbedaan empat pola sudut pandang:</b><br>• <b>として</b> = sebagai (peran).<br>• <b>にとって</b> = bagi (penilaian dari sudut pandang seseorang).<br>• <b>に対して</b> = terhadap (arah sikap／tindakan) atau sedangkan (kontras).<br>• <b>によって</b> = tergantung, oleh, atau melalui.<br><br>～にほかならない menegaskan identitas atau alasan yang dianggap tepat; jangan tertukar dengan ～に違いない yang menyatakan dugaan kuat, atau ～にすぎない yang membatasi sesuatu sebagai “hanya”.",
     "grammar": [
       {
         "level": "N3",
@@ -4188,6 +4092,48 @@
             "id": "Pada hari libur, ada orang yang menghabiskan waktu di rumah dan ada pula yang pergi keluar."
           }
         ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + にほかならない — tidak lain adalah ...; tepat merupakan ...",
+        "formula": "[Kata Benda／frasa nomina] + にほかならない。<br>[Kata Kerja bentuk biasa] + こと + にほかならない。",
+        "meaning": "tidak lain adalah ...; tepat merupakan ...; tidak ada yang lebih tepat selain ...",
+        "explanation": "～にほかならない menegaskan bahwa sesuatu <b>tidak lain adalah</b> hal yang disebutkan. Pembicara menyatakan identifikasi atau penjelasan dengan tegas, bukan sekadar menebak. Pola ini sering dipakai untuk menekankan penyebab, hakikat, atau makna sebenarnya dari suatu hal.",
+        "nuance": "Tegas dan eksklusif: hal yang disebutkan dianggap sebagai penjelasan yang paling tepat, bukan sekadar salah satu kemungkinan.",
+        "memo": "Contoh: 成功の理由は努力にほかならない = alasan keberhasilan itu tidak lain adalah usaha.",
+        "register": "Formal; sering muncul dalam tulisan argumentatif, pidato, dan penjelasan yang menekankan kesimpulan.",
+        "compare": [
+          {
+            "with": "～に違いない",
+            "diff": "～に違いない menyatakan dugaan kuat tentang sesuatu yang belum dipastikan. ～にほかならない menyatakan identifikasi atau penjelasan yang ditegaskan sebagai tepat."
+          },
+          {
+            "with": "～にすぎない",
+            "diff": "～にすぎない merendahkan／membatasi sesuatu sebagai “hanya”. ～にほかならない justru menegaskan bahwa sesuatu “tidak lain adalah” hal tersebut."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai ～にほかならない untuk dugaan biasa; pola ini menyatakan penegasan, bukan perkiraan.",
+          "Bentuk yang paling umum melekat pada kata benda atau frasa nomina. Untuk kata kerja, gunakan bentuk nominal seperti ～こと."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>成功<rt>せいこう</rt></ruby>は、<ruby>長年<rt>ながねん</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>にほかならない。",
+            "id": "Keberhasilan ini tidak lain adalah hasil dari usaha selama bertahun-tahun."
+          },
+          {
+            "kanji": "この<ruby>計画<rt>けいかく</rt></ruby>の<ruby>目的<rt>もくてき</rt></ruby>は、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることにほかならない。",
+            "id": "Tujuan rencana ini tidak lain adalah menjaga keamanan wilayah."
+          },
+          {
+            "kanji": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>は、<ruby>利用者<rt>りようしゃ</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>を<ruby>反映<rt>はんえい</rt></ruby>した<ruby>結果<rt>けっか</rt></ruby>にほかならない。",
+            "id": "Perubahan kali ini tidak lain merupakan hasil dari mencermati pendapat para pengguna."
+          },
+          {
+            "kanji": "その<ruby>行動<rt>こうどう</rt></ruby>は、<ruby>周囲<rt>しゅうい</rt></ruby>への<ruby>思<rt>おも</rt></ruby>いやりにほかならない。",
+            "id": "Tindakan itu tidak lain merupakan bentuk kepedulian terhadap orang-orang di sekitarnya."
+          }
+        ]
       }
     ],
     "vocab": [
@@ -4618,7 +4564,7 @@
     "bab": 4,
     "level": "N3",
     "title": "N3 Bunpou 4: Kesimpulan, Batasan, dan Hubungan Waktu",
-    "tips": "Bab ini berisi 26 pola bunpou yang dikelompokkan berdasarkan fungsi dan nuansa, bukan dibatasi pada jumlah tertentu. Kelompoknya: <b>kesimpulan dan penyangkalan</b> (わけだ, わけがない, とは限らない), <b>kewajiban dan saran</b> (わけにはいかない, ことはない), serta <b>waktu dan perbandingan</b> (たとたん, 最中（さいちゅう／tengah-tengah suatu kegiatan）に, て以来（いらい／sejak）, に比べて, ば～ほど).<br><br><b>Istilah bentuk kata kerja yang dipakai:</b><br>• <b>Bentuk biasa</b> = bentuk kasual: 食べる（たべる／makan）／食べない／食べた／食べなかった.<br>• <b>Bentuk-て</b> = bentuk sambung, mis. 食べる（たべる／makan） → 食べて, 行く（いく／pergi） → 行って.<br>• <b>Bentuk-た</b> = bentuk lampau biasa, mis. 食べる（たべる／makan） → 食べた, 行く（いく／pergi） → 行った.<br>• <b>Bentuk-ば</b> = bentuk pengandaian, mis. 食べる（たべる／makan） → 食べれば, 行く（いく／pergi） → 行けば, する → すれば.<br><br><b>Catatan cakupan:</b> Pengelompokan ini adalah kurikulum belajar tingkat N3 yang disusun dari beberapa referensi pembelajaran. JLPT tidak menerbitkan satu daftar grammar resmi tetap; tingkat dan jumlah pola dapat berbeda antar-sumber.",
+    "tips": "Bab ini memperdalam <b>kesimpulan dan penyangkalan</b> (わけだ, わけがない, とは限らない), <b>kewajiban dan batasan tindakan</b> (わけにはいかない, ことはない, ない限り, からでないと), serta <b>hubungan waktu dan urutan kejadian</b> (たとたん, 最中に, て以来, 間／間に, 次第, 末に, ところだった, ところに). Bab ini juga membahas perbandingan dan konsesi (に比べて, にしては, にもかかわらず), rentang, serta dasar suatu keputusan (にわたって, において, に基づいて, 上で).<br><br><b>Catatan:</b> Pola perbandingan ～ば～ほど sudah dipelajari di N4 Fude, sehingga tidak diulang sebagai materi baru N3.",
     "grammar": [
       {
         "level": "N3",
@@ -4971,45 +4917,6 @@
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>機種<rt>きしゅ</rt></ruby>に<ruby>比<rt>くら</rt></ruby>べて、この<ruby>機種<rt>きしゅ</rt></ruby>は<ruby>電池<rt>でんち</rt></ruby>が<ruby>長持<rt>ながも</rt></ruby>ちする。",
             "id": "Dibandingkan model baru, baterai model ini lebih tahan lama."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Bentuk-ば + bentuk kamus / kata sifat + ほど — semakin ..., semakin ...",
-        "formula": "<b>Kata Kerja:</b> [Bentuk-ば] + [Kata Kerja bentuk kamus yang sama] + ほど。<br><b>Kata Sifat-い:</b> [A-ければ] + [A bentuk biasa] + ほど。<br><b>Kata Sifat-な:</b> [A-なら] + [A-な] + ほど（contoh: 静か（しずか／tenang atau sunyi）なら静かなほど）。<br><b>Kata Benda:</b> [Nであればある] + ほど。",
-        "meaning": "semakin ... semakin ...; makin ... makin ...",
-        "explanation": "Pola ini menyatakan bahwa ketika tingkat atau jumlah suatu hal meningkat, keadaan lain juga berubah sejalan dengannya. Bagian pertama biasanya mengulang kata yang sama dalam bentuk pengandaian dan bentuk biasa. Hasilnya dapat meningkat atau menurun, tergantung isi kalimat. Pada kata sifat-な dan kata benda, bentuk pengulangan bisa berbeda dari pola verba/kata sifat-い. Contoh umum: 静か（しずか／tenang atau sunyi）なら静かなほど、経験（けいけん／pengalaman）があればあるほど。",
-        "nuance": "Menunjukkan hubungan bertingkat: perubahan pada satu sisi diikuti perubahan pada sisi lainnya.",
-        "memo": "読めば読む（よむ／membaca）ほど = semakin banyak membaca, semakin ...; 安ければ安い（やすい／murah）ほど = semakin murah, semakin ...",
-        "register": "Netral, digunakan dalam percakapan dan tulisan.",
-        "compare": [
-          {
-            "with": "～たびに",
-            "diff": "ば～ほど menunjukkan perubahan tingkat yang saling berkaitan. たびに menunjukkan bahwa suatu hal terjadi setiap kali peristiwa lain berulang."
-          }
-        ],
-        "mistakes": [
-          "Untuk Kata Kerja, bentuk-ば diikuti kata kerja yang sama dalam bentuk kamus: 読めば読む（よむ／membaca）ほど。",
-          "Untuk Kata Sifat-い, bentuk pengandaian dan bentuk biasa harus sesuai: 安ければ安い（やすい／murah）ほど。",
-          "Jangan memakai bentuk kamus biasa dua kali tanpa mengubah bagian pertama: kata kerja memerlukan bentuk-ば pada bagian pertama."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>は<ruby>勉強<rt>べんきょう</rt></ruby>すればするほど、おもしろくなる。",
-            "id": "Semakin belajar bahasa Jepang, semakin menarik rasanya."
-          },
-          {
-            "kanji": "<ruby>考<rt>かんが</rt></ruby>えれば<ruby>考<rt>かんが</rt></ruby>えるほど、<ruby>分<rt>わ</rt></ruby>からなくなってきた。",
-            "id": "Semakin dipikirkan, saya justru semakin tidak mengerti."
-          },
-          {
-            "kanji": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かなら<ruby>静<rt>しず</rt></ruby>かなほど、<ruby>勉強<rt>べんきょう</rt></ruby>に<ruby>集中<rt>しゅうちゅう</rt></ruby>できる。",
-            "id": "Semakin tenang ruangan ini, semakin mudah berkonsentrasi untuk belajar."
-          },
-          {
-            "kanji": "<ruby>読<rt>よ</rt></ruby>めば<ruby>読<rt>よ</rt></ruby>むほど、この<ruby>小説<rt>しょうせつ</rt></ruby>の<ruby>面白<rt>おもしろ</rt></ruby>さが<ruby>分<rt>わ</rt></ruby>かる。",
-            "id": "Semakin banyak dibaca, semakin saya memahami menariknya novel ini."
           }
         ]
       },
