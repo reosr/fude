@@ -29743,5 +29743,194 @@
         "meaning": "formulir pernyataan atau pelaporan resmi"
       }
     ]
+  },
+  {
+    "bab": 34,
+    "level": "N3",
+    "title": "Kosakata N3 26: Industri Manufaktur dan Proses Produksi",
+    "tips": "Bab ini membahas kegiatan manufaktur, bahan baku, perakitan, tahapan produksi, dan pemeriksaan mutu barang. Perhatikan perbedaan <b>生産量</b> (jumlah barang yang dihasilkan) dan <b>生産性</b> (produktivitas, yaitu hasil dibandingkan dengan sumber daya atau waktu yang digunakan). <br><br><b>Tahapan produksi:</b> <b>工程</b> berarti tahapan atau proses kerja secara umum, sedangkan <b>製造工程</b> secara khusus merujuk pada tahapan pembuatan barang. <b>組み立てる</b> berarti merakit bagian-bagian, sementara <b>加工する</b> berarti mengolah bahan agar bentuk atau sifatnya berubah. <br><br><b>Uji mutu produk:</b> <b>試作品</b> adalah produk percobaan atau purwarupa sebelum produksi reguler. <b>検品</b> merupakan pemeriksaan barang, dan <b>不良品</b> adalah barang yang tidak memenuhi standar. Bedakan juga <b>規格</b> (standar atau spesifikasi) dari <b>規格品</b> (barang yang dibuat sesuai standar). <br><br><b>Biaya dan jadwal:</b> <b>原価</b> adalah biaya pokok suatu barang, sedangkan <b>納期</b> adalah tenggat waktu penyerahannya.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "製造業",
+        "kana": "せいぞうぎょう",
+        "romaji": "seizougyou",
+        "meaning": "industri manufaktur"
+      },
+      {
+        "kanji": "生産",
+        "kana": "せいさん",
+        "romaji": "seisan",
+        "meaning": "produksi; kegiatan menghasilkan barang"
+      },
+      {
+        "kanji": "生産量",
+        "kana": "せいさんりょう",
+        "romaji": "seisanryou",
+        "meaning": "jumlah produksi"
+      },
+      {
+        "kanji": "生産性",
+        "kana": "せいさんせい",
+        "romaji": "seisansei",
+        "meaning": "produktivitas"
+      },
+      {
+        "kanji": "原材料",
+        "kana": "げんざいりょう",
+        "romaji": "genzairyou",
+        "meaning": "bahan baku; bahan mentah untuk produksi"
+      },
+      {
+        "kanji": "部品",
+        "kana": "ぶひん",
+        "romaji": "buhin",
+        "meaning": "komponen; suku cadang"
+      },
+      {
+        "kanji": "加工する",
+        "kana": "かこうする",
+        "romaji": "kakou suru",
+        "meaning": "mengolah atau memproses bahan menjadi bentuk lain"
+      },
+      {
+        "kanji": "組み立てる",
+        "kana": "くみたてる",
+        "romaji": "kumitateru",
+        "meaning": "merakit; menyusun bagian-bagian menjadi satu"
+      },
+      {
+        "kanji": "組立ライン",
+        "kana": "くみたてライン",
+        "romaji": "kumitate rain",
+        "meaning": "jalur perakitan di pabrik"
+      },
+      {
+        "kanji": "工程",
+        "kana": "こうてい",
+        "romaji": "koutei",
+        "meaning": "tahapan atau proses kerja dalam produksi"
+      },
+      {
+        "kanji": "製造工程",
+        "kana": "せいぞうこうてい",
+        "romaji": "seizou koutei",
+        "meaning": "tahapan proses manufaktur"
+      },
+      {
+        "kanji": "生産ライン",
+        "kana": "せいさんライン",
+        "romaji": "seisan rain",
+        "meaning": "jalur produksi"
+      },
+      {
+        "kanji": "大量生産",
+        "kana": "たいりょうせいさん",
+        "romaji": "tairyouseisan",
+        "meaning": "produksi massal"
+      },
+      {
+        "kanji": "量産する",
+        "kana": "りょうさんする",
+        "romaji": "ryousan suru",
+        "meaning": "memproduksi dalam jumlah besar"
+      },
+      {
+        "kanji": "試作品",
+        "kana": "しさくひん",
+        "romaji": "shisakuhin",
+        "meaning": "produk purwarupa; barang hasil produksi percobaan"
+      },
+      {
+        "kanji": "試作する",
+        "kana": "しさくする",
+        "romaji": "shisaku suru",
+        "meaning": "membuat produk percobaan atau prototipe"
+      },
+      {
+        "kanji": "製造元",
+        "kana": "せいぞうもと",
+        "romaji": "seizoumoto",
+        "meaning": "produsen; pihak atau tempat yang membuat suatu barang"
+      },
+      {
+        "kanji": "在庫管理",
+        "kana": "ざいこかんり",
+        "romaji": "zaiko kanri",
+        "meaning": "pengelolaan persediaan barang"
+      },
+      {
+        "kanji": "検品",
+        "kana": "けんぴん",
+        "romaji": "kenpin",
+        "meaning": "pemeriksaan barang untuk memastikan kondisi dan jumlahnya"
+      },
+      {
+        "kanji": "不良品",
+        "kana": "ふりょうひん",
+        "romaji": "furyouhin",
+        "meaning": "produk cacat; barang yang tidak memenuhi standar"
+      },
+      {
+        "kanji": "規格",
+        "kana": "きかく",
+        "romaji": "kikaku",
+        "meaning": "standar atau spesifikasi yang ditetapkan"
+      },
+      {
+        "kanji": "規格品",
+        "kana": "きかくひん",
+        "romaji": "kikakuhin",
+        "meaning": "barang yang dibuat sesuai standar tertentu"
+      },
+      {
+        "kanji": "標準化",
+        "kana": "ひょうじゅんか",
+        "romaji": "hyoujunka",
+        "meaning": "standardisasi; penyeragaman standar"
+      },
+      {
+        "kanji": "品質保証",
+        "kana": "ひんしつほしょう",
+        "romaji": "hinshitsu hoshou",
+        "meaning": "jaminan kualitas produk"
+      },
+      {
+        "kanji": "耐久性",
+        "kana": "たいきゅうせい",
+        "romaji": "taikyuusei",
+        "meaning": "daya tahan; ketahanan suatu barang"
+      },
+      {
+        "kanji": "産業",
+        "kana": "さんぎょう",
+        "romaji": "sangyou",
+        "meaning": "industri; sektor kegiatan ekonomi"
+      },
+      {
+        "kanji": "製造現場",
+        "kana": "せいぞうげんば",
+        "romaji": "seizou genba",
+        "meaning": "area atau tempat berlangsungnya proses produksi"
+      },
+      {
+        "kanji": "作業員",
+        "kana": "さぎょういん",
+        "romaji": "sagyouin",
+        "meaning": "pekerja yang melakukan pekerjaan operasional"
+      },
+      {
+        "kanji": "原価",
+        "kana": "げんか",
+        "romaji": "genka",
+        "meaning": "biaya pokok produksi; biaya dasar suatu barang"
+      },
+      {
+        "kanji": "納期",
+        "kana": "のうき",
+        "romaji": "nouki",
+        "meaning": "tenggat waktu penyerahan atau penyelesaian pesanan"
+      }
+    ]
   }
 ]
