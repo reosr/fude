@@ -21820,10 +21820,10 @@
         "meaning": "suami istri; pasangan menikah"
       },
       {
-        "kanji": "婦人",
-        "kana": "ふじん",
-        "romaji": "fujin",
-        "meaning": "perempuan; wanita (ungkapan formal)"
+        "kanji": "設置する",
+        "kana": "せっちする",
+        "romaji": "setchi suru",
+        "meaning": "memasang; menempatkan peralatan atau fasilitas"
       },
       {
         "kanji": "保存する",
@@ -21836,6 +21836,12 @@
         "kana": "ほんにん",
         "romaji": "honnin",
         "meaning": "orang yang bersangkutan; orang itu sendiri"
+      },
+      {
+        "kanji": "点検する",
+        "kana": "てんけんする",
+        "romaji": "tenken suru",
+        "meaning": "memeriksa kondisi; melakukan inspeksi"
       },
       {
         "kanji": "列車",
@@ -21934,12 +21940,6 @@
         "meaning": "sedikit; hanya sejumlah kecil"
       },
       {
-        "kanji": "豊富",
-        "kana": "ほうふ",
-        "romaji": "houfu",
-        "meaning": "melimpah; kaya akan"
-      },
-      {
         "kanji": "わがまま",
         "kana": "わがまま",
         "romaji": "wagamama",
@@ -21950,6 +21950,312 @@
         "kana": "みおくり",
         "romaji": "miokuri",
         "meaning": "mengantar kepergian; melepas keberangkatan"
+      },
+      {
+        "kanji": "婦人",
+        "kana": "ふじん",
+        "romaji": "fujin",
+        "meaning": "perempuan; wanita (ungkapan formal)"
+      },
+      {
+        "kanji": "豊富",
+        "kana": "ほうふ",
+        "romaji": "houfu",
+        "meaning": "melimpah; kaya akan"
+      },
+      {
+        "kanji": "首",
+        "kana": "くび",
+        "romaji": "kubi",
+        "meaning": "leher"
+      },
+      {
+        "kanji": "背中",
+        "kana": "せなか",
+        "romaji": "senaka",
+        "meaning": "punggung"
+      },
+      {
+        "kanji": "髪",
+        "kana": "かみ",
+        "romaji": "kami",
+        "meaning": "rambut"
+      },
+      {
+        "kanji": "指",
+        "kana": "ゆび",
+        "romaji": "yubi",
+        "meaning": "jari tangan"
+      },
+      {
+        "kanji": "爪",
+        "kana": "つめ",
+        "romaji": "tsume",
+        "meaning": "kuku"
+      },
+      {
+        "kanji": "歯",
+        "kana": "は",
+        "romaji": "ha",
+        "meaning": "gigi"
+      },
+      {
+        "kanji": "額",
+        "kana": "ひたい",
+        "romaji": "hitai",
+        "meaning": "dahi"
+      },
+      {
+        "kanji": "頬",
+        "kana": "ほお",
+        "romaji": "hoo",
+        "meaning": "pipi"
+      },
+      {
+        "kanji": "背骨",
+        "kana": "せぼね",
+        "romaji": "sebone",
+        "meaning": "tulang belakang"
+      },
+      {
+        "kanji": "足首",
+        "kana": "あしくび",
+        "romaji": "ashikubi",
+        "meaning": "pergelangan kaki"
+      },
+      {
+        "kanji": "肘",
+        "kana": "ひじ",
+        "romaji": "hiji",
+        "meaning": "siku"
+      },
+      {
+        "kanji": "玄関",
+        "kana": "げんかん",
+        "romaji": "genkan",
+        "meaning": "pintu masuk rumah; area genkan"
+      },
+      {
+        "kanji": "寝室",
+        "kana": "しんしつ",
+        "romaji": "shinshitsu",
+        "meaning": "kamar tidur"
+      },
+      {
+        "kanji": "廊下",
+        "kana": "ろうか",
+        "romaji": "rouka",
+        "meaning": "koridor; lorong"
+      },
+      {
+        "kanji": "階段",
+        "kana": "かいだん",
+        "romaji": "kaidan",
+        "meaning": "tangga"
+      },
+      {
+        "kanji": "天井",
+        "kana": "てんじょう",
+        "romaji": "tenjou",
+        "meaning": "langit-langit"
+      },
+      {
+        "kanji": "壁",
+        "kana": "かべ",
+        "romaji": "kabe",
+        "meaning": "dinding"
+      },
+      {
+        "kanji": "窓",
+        "kana": "まど",
+        "romaji": "mado",
+        "meaning": "jendela"
+      },
+      {
+        "kanji": "戸",
+        "kana": "と",
+        "romaji": "to",
+        "meaning": "pintu; daun pintu geser"
+      },
+      {
+        "kanji": "棚",
+        "kana": "たな",
+        "romaji": "tana",
+        "meaning": "rak"
+      },
+      {
+        "kanji": "引き出し",
+        "kana": "ひきだし",
+        "romaji": "hikidashi",
+        "meaning": "laci"
+      },
+      {
+        "kanji": "家具",
+        "kana": "かぐ",
+        "romaji": "kagu",
+        "meaning": "perabot; furnitur"
+      },
+      {
+        "kanji": "台所",
+        "kana": "だいどころ",
+        "romaji": "daidokoro",
+        "meaning": "dapur"
+      },
+      {
+        "kanji": "家賃",
+        "kana": "やちん",
+        "romaji": "yachin",
+        "meaning": "uang sewa rumah"
+      },
+      {
+        "kanji": "住所",
+        "kana": "じゅうしょ",
+        "romaji": "juusho",
+        "meaning": "alamat tempat tinggal"
+      },
+      {
+        "kanji": "近所",
+        "kana": "きんじょ",
+        "romaji": "kinjo",
+        "meaning": "lingkungan sekitar; tetangga sekitar"
+      },
+      {
+        "kanji": "日用品",
+        "kana": "にちようひん",
+        "romaji": "nichiyouhin",
+        "meaning": "barang kebutuhan sehari-hari"
+      },
+      {
+        "kanji": "掃除する",
+        "kana": "そうじする",
+        "romaji": "souji suru",
+        "meaning": "membersihkan"
+      },
+      {
+        "kanji": "洗濯する",
+        "kana": "せんたくする",
+        "romaji": "sentaku suru",
+        "meaning": "mencuci pakaian"
+      },
+      {
+        "kanji": "壊れる",
+        "kana": "こわれる",
+        "romaji": "kowareru",
+        "meaning": "rusak; mengalami kerusakan"
+      },
+      {
+        "kanji": "壊す",
+        "kana": "こわす",
+        "romaji": "kowasu",
+        "meaning": "merusakkan; memecahkan"
+      },
+      {
+        "kanji": "直す",
+        "kana": "なおす",
+        "romaji": "naosu",
+        "meaning": "memperbaiki; membetulkan"
+      },
+      {
+        "kanji": "直る",
+        "kana": "なおる",
+        "romaji": "naoru",
+        "meaning": "menjadi baik; berhasil diperbaiki"
+      },
+      {
+        "kanji": "貸す",
+        "kana": "かす",
+        "romaji": "kasu",
+        "meaning": "meminjamkan"
+      },
+      {
+        "kanji": "借りる",
+        "kana": "かりる",
+        "romaji": "kariru",
+        "meaning": "meminjam"
+      },
+      {
+        "kanji": "返す",
+        "kana": "かえす",
+        "romaji": "kaesu",
+        "meaning": "mengembalikan"
+      },
+      {
+        "kanji": "預かる",
+        "kana": "あずかる",
+        "romaji": "azukaru",
+        "meaning": "menerima titipan; menyimpan untuk orang lain"
+      },
+      {
+        "kanji": "届ける",
+        "kana": "とどける",
+        "romaji": "todokeru",
+        "meaning": "mengantarkan; menyerahkan hingga sampai"
+      },
+      {
+        "kanji": "留守",
+        "kana": "るす",
+        "romaji": "rusu",
+        "meaning": "tidak berada di rumah; rumah sedang kosong"
+      },
+      {
+        "kanji": "留守番",
+        "kana": "るすばん",
+        "romaji": "rusuban",
+        "meaning": "menjaga rumah saat penghuni pergi"
+      },
+      {
+        "kanji": "家庭",
+        "kana": "かてい",
+        "romaji": "katei",
+        "meaning": "keluarga; rumah tangga"
+      },
+      {
+        "kanji": "生活費",
+        "kana": "せいかつひ",
+        "romaji": "seikatsuhi",
+        "meaning": "biaya hidup"
+      },
+      {
+        "kanji": "建物",
+        "kana": "たてもの",
+        "romaji": "tatemono",
+        "meaning": "bangunan"
+      },
+      {
+        "kanji": "屋外",
+        "kana": "おくがい",
+        "romaji": "okugai",
+        "meaning": "luar ruangan"
+      },
+      {
+        "kanji": "屋内",
+        "kana": "おくない",
+        "romaji": "okunai",
+        "meaning": "dalam ruangan"
+      },
+      {
+        "kanji": "庭",
+        "kana": "にわ",
+        "romaji": "niwa",
+        "meaning": "halaman; taman"
+      },
+      {
+        "kanji": "郵便受け",
+        "kana": "ゆうびんうけ",
+        "romaji": "yuubinuke",
+        "meaning": "kotak surat"
+      },
+      {
+        "kanji": "冷蔵庫",
+        "kana": "れいぞうこ",
+        "romaji": "reizouko",
+        "meaning": "lemari es; kulkas"
+      },
+      {
+        "kanji": "浴室",
+        "kana": "よくしつ",
+        "romaji": "yokushitsu",
+        "meaning": "kamar mandi; ruang untuk mandi"
       }
     ],
     "vocabLessons": [
@@ -22278,7 +22584,9 @@
           "豊富",
           "わがまま",
           "保存する",
-          "保証する"
+          "保証する",
+          "設置する",
+          "点検する"
         ],
         "collocations": [
           {
@@ -22308,6 +22616,14 @@
           {
             "phrase": "わがままを言う",
             "meaning": "bersikap egois; memaksakan keinginan sendiri"
+          },
+          {
+            "phrase": "設備を設置する",
+            "meaning": "memasang fasilitas atau peralatan"
+          },
+          {
+            "phrase": "機械を点検する",
+            "meaning": "memeriksa mesin"
           }
         ],
         "examples": [
@@ -22338,6 +22654,14 @@
           {
             "kanji": "子供がわがままを言って、なかなか帰ろうとしなかった。",
             "translation": "Anak itu terus memaksakan keinginannya dan tidak kunjung mau pulang."
+          },
+          {
+            "kanji": "新しい部屋にエアコンを設置した。",
+            "translation": "Saya memasang AC di kamar yang baru."
+          },
+          {
+            "kanji": "使う前に、機械に異常がないか点検してください。",
+            "translation": "Sebelum digunakan, periksalah apakah mesin mengalami kelainan."
           }
         ],
         "usageNotes": [
@@ -22352,6 +22676,158 @@
           {
             "title": "わがまま",
             "text": "わがまま berarti mementingkan keinginan sendiri tanpa cukup mempertimbangkan orang lain. Ungkapan わがままを言う berarti memaksakan keinginan."
+          },
+          {
+            "title": "設置する dan 点検する",
+            "text": "設置する berarti memasang atau menempatkan peralatan/fasilitas. 点検する berarti memeriksa kondisinya untuk memastikan semuanya berfungsi dengan baik."
+          }
+        ]
+      },
+      {
+        "title": "Bagian tubuh dan perawatan diri",
+        "explanation": "Kosakata ini memperluas nama bagian tubuh yang sering muncul dalam percakapan, petunjuk, dan penjelasan kondisi fisik.",
+        "focusWords": [
+          "首",
+          "背中",
+          "髪",
+          "指",
+          "歯",
+          "足首",
+          "肘",
+          "背骨"
+        ],
+        "collocations": [
+          {
+            "phrase": "首が痛む",
+            "meaning": "leher terasa sakit"
+          },
+          {
+            "phrase": "髪を洗う",
+            "meaning": "mencuci rambut"
+          },
+          {
+            "phrase": "歯を磨く",
+            "meaning": "menggosok gigi"
+          },
+          {
+            "phrase": "足首を痛める",
+            "meaning": "mencederai pergelangan kaki"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "長時間同じ姿勢でいると、首や背中が痛くなることがある。",
+            "translation": "Jika berada dalam posisi yang sama terlalu lama, leher dan punggung terkadang terasa sakit."
+          },
+          {
+            "kanji": "髪を洗った後は、よく乾かしてください。",
+            "translation": "Setelah mencuci rambut, keringkanlah dengan baik."
+          },
+          {
+            "kanji": "指を切らないように、包丁を使うときは注意してください。",
+            "translation": "Berhati-hatilah saat menggunakan pisau agar jari tidak teriris."
+          },
+          {
+            "kanji": "歯を健康に保つために、毎日丁寧に磨いている。",
+            "translation": "Saya menggosok gigi dengan teliti setiap hari agar gigi tetap sehat."
+          },
+          {
+            "kanji": "転んで足首を痛めたので、しばらく走らないことにした。",
+            "translation": "Karena terjatuh dan mencederai pergelangan kaki, saya memutuskan untuk tidak berlari untuk sementara."
+          },
+          {
+            "kanji": "重い物を持つときは、背骨に負担をかけないように注意する。",
+            "translation": "Saat mengangkat benda berat, berhati-hatilah agar tidak membebani tulang belakang."
+          },
+          {
+            "kanji": "食事中は肘をテーブルにつかないようにしましょう。",
+            "translation": "Saat makan, usahakan untuk tidak meletakkan siku di atas meja."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "首 dan 頭",
+            "text": "首 berarti leher, sedangkan 頭 berarti kepala. Keduanya menunjuk bagian tubuh yang berbeda."
+          },
+          {
+            "title": "背中 dan 背骨",
+            "text": "背中 adalah bagian punggung yang terlihat dari luar. 背骨 adalah tulang belakang di dalam tubuh."
+          }
+        ]
+      },
+      {
+        "title": "Rumah dan kehidupan sehari-hari",
+        "explanation": "Kosakata ini digunakan untuk menyebut ruang dan bagian rumah, kebutuhan rumah tangga, serta urusan sehari-hari di lingkungan tempat tinggal.",
+        "focusWords": [
+          "玄関",
+          "寝室",
+          "廊下",
+          "階段",
+          "家賃",
+          "住所",
+          "近所",
+          "日用品"
+        ],
+        "collocations": [
+          {
+            "phrase": "玄関で靴を脱ぐ",
+            "meaning": "melepas sepatu di pintu masuk"
+          },
+          {
+            "phrase": "家賃を払う",
+            "meaning": "membayar uang sewa"
+          },
+          {
+            "phrase": "住所を変更する",
+            "meaning": "mengubah alamat"
+          },
+          {
+            "phrase": "日用品を買う",
+            "meaning": "membeli barang kebutuhan sehari-hari"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "玄関で靴を脱いでから、家に入ってください。",
+            "translation": "Silakan lepas sepatu di pintu masuk sebelum masuk ke rumah."
+          },
+          {
+            "kanji": "寝室の窓を開けて、空気を入れ替えた。",
+            "translation": "Saya membuka jendela kamar tidur untuk mengganti udara."
+          },
+          {
+            "kanji": "廊下や階段に物を置かないでください。",
+            "translation": "Tolong jangan meletakkan barang di koridor atau tangga."
+          },
+          {
+            "kanji": "家賃は毎月の月末までに払う必要がある。",
+            "translation": "Uang sewa rumah harus dibayar paling lambat setiap akhir bulan."
+          },
+          {
+            "kanji": "引っ越したので、市役所で住所変更の手続きをした。",
+            "translation": "Karena pindah rumah, saya mengurus perubahan alamat di balai kota."
+          },
+          {
+            "kanji": "近所の店で、毎日使う日用品を買った。",
+            "translation": "Saya membeli barang kebutuhan sehari-hari di toko sekitar rumah."
+          },
+          {
+            "kanji": "冷蔵庫が故障したので、修理を頼んだ。",
+            "translation": "Karena kulkas rusak, saya meminta seseorang memperbaikinya."
+          },
+          {
+            "kanji": "天井の照明を新しいものに取り替えた。",
+            "translation": "Saya mengganti lampu langit-langit dengan yang baru."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "家賃 dan 生活費",
+            "text": "家賃 adalah biaya untuk menyewa tempat tinggal. 生活費 lebih luas, mencakup biaya makan, transportasi, utilitas, dan kebutuhan sehari-hari."
+          },
+          {
+            "title": "廊下 dan 階段",
+            "text": "廊下 adalah lorong atau koridor di dalam bangunan. 階段 adalah rangkaian anak tangga untuk berpindah lantai."
           }
         ]
       }
