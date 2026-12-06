@@ -5564,5 +5564,220 @@
         "explanation": "記念品（きねんひん）adalah benda yang diberikan atau disimpan sebagai kenang-kenangan."
       }
     ]
+  },
+  {
+    "bab": 75,
+    "questions": [
+      {
+        "id": "b75-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti lapisan tanah tempat tanaman tumbuh.",
+        "sentence": "この地域の（ ___ ）は、野菜の栽培に適しています。",
+        "answer": "土壌",
+        "options": [
+          "土壌",
+          "肥料",
+          "品種",
+          "温室"
+        ],
+        "explanation": "土壌（どじょう）berarti tanah atau lapisan tanah yang menjadi tempat tanaman tumbuh."
+      },
+      {
+        "id": "b75-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pupuk.",
+        "sentence": "作物を育てる前に、土に（ ___ ）を混ぜます。",
+        "answer": "肥料",
+        "options": [
+          "肥料",
+          "農薬",
+          "農地",
+          "農産物"
+        ],
+        "explanation": "肥料（ひりょう）adalah bahan yang ditambahkan ke tanah untuk membantu pertumbuhan tanaman."
+      },
+      {
+        "id": "b75-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pestisida.",
+        "sentence": "（ ___ ）を使うときは、使用量を守る必要があります。",
+        "answer": "農薬",
+        "options": [
+          "農薬",
+          "肥料",
+          "品種",
+          "漁業"
+        ],
+        "explanation": "農薬（のうやく）digunakan untuk mengendalikan hama atau penyakit tanaman."
+      },
+      {
+        "id": "b75-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti varietas tanaman.",
+        "sentence": "同じ野菜でも、（ ___ ）によって味や形が違います。",
+        "answer": "品種",
+        "options": [
+          "品種",
+          "土壌",
+          "温室",
+          "農協"
+        ],
+        "explanation": "品種（ひんしゅ）adalah jenis atau varietas tanaman."
+      },
+      {
+        "id": "b75-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti rumah kaca untuk menanam.",
+        "sentence": "冬でも野菜を育てられるように、（ ___ ）を利用しています。",
+        "answer": "温室",
+        "options": [
+          "温室",
+          "田んぼ",
+          "農地",
+          "漁港"
+        ],
+        "explanation": "温室（おんしつ）adalah bangunan untuk menanam dengan kondisi lingkungan yang lebih terkontrol."
+      },
+      {
+        "id": "b75-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti sawah.",
+        "sentence": "春になると、（ ___ ）で種まきの準備を始めます。",
+        "answer": "田んぼ",
+        "options": [
+          "田んぼ",
+          "温室",
+          "農協",
+          "漁港"
+        ],
+        "explanation": "田んぼ（たんぼ）berarti sawah."
+      },
+      {
+        "id": "b75-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penaburan benih.",
+        "sentence": "（ ___ ）の時期は、地域の気候によって変わります。",
+        "answer": "種まき",
+        "options": [
+          "種まき",
+          "田植え",
+          "稲作",
+          "収穫量"
+        ],
+        "explanation": "種まき（たねまき）adalah kegiatan menaburkan atau menanam benih."
+      },
+      {
+        "id": "b75-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kegiatan menanam bibit padi di sawah.",
+        "sentence": "この地域では、毎年六月に（ ___ ）をします。",
+        "answer": "田植え",
+        "options": [
+          "田植え",
+          "種まき",
+          "稲作",
+          "出荷"
+        ],
+        "explanation": "田植え（たうえ）secara khusus berarti menanam bibit padi di sawah."
+      },
+      {
+        "id": "b75-v9",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti membudidayakan tanaman.",
+        "sentence": "米を安定して（ ___ ）するには、水の管理が大切です。",
+        "answer": "栽培",
+        "options": [
+          "栽培",
+          "耕作",
+          "出荷",
+          "養殖"
+        ],
+        "explanation": "栽培する（さいばいする）berarti membudidayakan atau menanam dan merawat tanaman."
+      },
+      {
+        "id": "b75-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti lahan pertanian.",
+        "sentence": "この町では、広い（ ___ ）を利用して野菜を作っています。",
+        "answer": "農地",
+        "options": [
+          "農地",
+          "農協",
+          "果樹",
+          "温室"
+        ],
+        "explanation": "農地（のうち）adalah lahan yang digunakan untuk kegiatan pertanian."
+      },
+      {
+        "id": "b75-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti budidaya padi.",
+        "sentence": "この地方では、昔から（ ___ ）が盛んです。",
+        "answer": "稲作",
+        "options": [
+          "稲作",
+          "漁業",
+          "水産業",
+          "農協"
+        ],
+        "explanation": "稲作（いなさく）berarti kegiatan budidaya padi."
+      },
+      {
+        "id": "b75-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti koperasi pertanian.",
+        "sentence": "（ ___ ）では、農家に必要な情報を提供しています。",
+        "answer": "農協",
+        "options": [
+          "農協",
+          "農地",
+          "農薬",
+          "漁港"
+        ],
+        "explanation": "農協（のうきょう）adalah koperasi pertanian yang mendukung para petani."
+      },
+      {
+        "id": "b75-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mengirim hasil produksi untuk dijual.",
+        "sentence": "収穫した野菜は、選別してから市場へ（ ___ ）します。",
+        "answer": "出荷",
+        "options": [
+          "出荷",
+          "栽培",
+          "育成",
+          "養殖"
+        ],
+        "explanation": "出荷する（しゅっかする）berarti mengirim barang hasil produksi ke pasar atau pembeli."
+      },
+      {
+        "id": "b75-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti panen melimpah.",
+        "sentence": "天候に恵まれ、今年は（ ___ ）となりました。",
+        "answer": "豊作",
+        "options": [
+          "豊作",
+          "不作",
+          "凶作",
+          "漁獲量"
+        ],
+        "explanation": "豊作（ほうさく）berarti hasil panen yang melimpah."
+      },
+      {
+        "id": "b75-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti jumlah tangkapan ikan.",
+        "sentence": "今年は海の状態が安定し、（ ___ ）が増えました。",
+        "answer": "漁獲量",
+        "options": [
+          "漁獲量",
+          "収穫量",
+          "水産業",
+          "漁船"
+        ],
+        "explanation": "漁獲量（ぎょかくりょう）adalah jumlah ikan atau hasil laut yang berhasil ditangkap."
+      }
+    ]
   }
 ]
