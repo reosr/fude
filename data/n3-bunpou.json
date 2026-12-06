@@ -12767,10 +12767,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "harga naik",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "価格が上がる"
+            "title": "Menyatakan kenaikan harga",
+            "formula": "[Barang] の + 価格 が + 上がる。",
+            "explanation": "の menghubungkan barang dengan harganya, sedangkan が menandai harga yang mengalami kenaikan. 上がる berarti naik."
           }
         ]
       },
@@ -14157,10 +14156,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "asap keluar",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "煙が出る"
+            "title": "Menyatakan asap keluar dari suatu sumber",
+            "formula": "[Tempat/sumber] から + 煙 が + 出る。",
+            "explanation": "から menandai sumber atau tempat asal, sedangkan が menandai hal yang keluar. 出る berarti keluar atau muncul."
           }
         ]
       },
@@ -16208,10 +16206,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "tanaman tumbuh",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "植物が育つ"
+            "title": "Menyatakan tempat tanaman tumbuh",
+            "formula": "[Topik] は + [Tempat] で + [Tanaman] が + 育つ。",
+            "explanation": "で menandai tempat berlangsungnya proses, sedangkan が menandai tanaman atau hal yang tumbuh. 育つ adalah kata kerja intransitif."
           }
         ]
       },
@@ -17220,10 +17217,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "surat elektronik",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "電子メール"
+            "title": "Mengirim dokumen melalui email",
+            "formula": "[Pelaku/topik] は + [Dokumen] を + 電子メール で + 送る。",
+            "explanation": "を menandai dokumen yang dikirim, sedangkan で menandai media atau sarana pengiriman."
           }
         ]
       },
@@ -18985,10 +18981,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "sisi seberang",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "向かい側"
+            "title": "Menyatakan letak di seberang suatu tempat",
+            "formula": "[Tempat A] は + [Tempat B] の + 向かいに + ある。",
+            "explanation": "の menghubungkan dua tempat, sedangkan 向かいに menyatakan posisi berhadapan atau di seberang. ある digunakan untuk menyatakan keberadaan benda atau tempat."
           }
         ]
       },
@@ -20996,10 +20991,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "berbicara secara langsung",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "直接話す"
+            "title": "Bertanya atau berbicara langsung kepada seseorang",
+            "formula": "[Pihak/orang] に + 直接 + [Kata kerja komunikasi]。",
+            "explanation": "に menandai pihak yang menjadi tujuan komunikasi, sedangkan 直接 menerangkan bahwa kegiatan dilakukan secara langsung tanpa perantara."
           }
         ]
       },
@@ -21067,10 +21061,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "toko yang berada di bawah tanah",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "地下にある店"
+            "title": "Menyatakan keberadaan sesuatu di suatu tempat",
+            "formula": "[Tempat] に + [Benda/tempat] が + ある。",
+            "explanation": "に menandai lokasi keberadaan, が menandai benda atau tempat yang ada, dan ある menyatakan keberadaan benda atau tempat."
           }
         ]
       },
@@ -24518,10 +24511,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "membutuhkan biaya",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "費用がかかる"
+            "title": "Menyatakan biaya yang diperlukan untuk suatu kegiatan",
+            "formula": "[Prosedur/kegiatan] に + [Biaya] が + かかる。",
+            "explanation": "に menandai kegiatan atau prosedur yang membutuhkan biaya, sedangkan が menandai biaya yang diperlukan. かかる berarti memerlukan atau memakan biaya/waktu."
           }
         ]
       },
@@ -26030,10 +26022,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "cabang olahraga atletik",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "陸上競技"
+            "title": "Menonton pertandingan di arena olahraga",
+            "formula": "[Tempat/arena] で + [Pertandingan] を + 観戦する。",
+            "explanation": "で menandai tempat kegiatan berlangsung, sedangkan を menandai pertandingan yang ditonton."
           }
         ]
       },
@@ -27344,10 +27335,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "perusahaan properti",
-            "formula": "[Topik] は + [Kata benda/keterangan] です。",
-            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
-            "sourcePhrase": "不動産会社"
+            "title": "Mencari perusahaan properti di suatu lokasi",
+            "formula": "[Lokasi] で + [Perusahaan/objek] を + 探す。",
+            "explanation": "で menandai lokasi pencarian, sedangkan を menandai hal yang dicari."
           }
         ]
       },
