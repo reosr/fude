@@ -10224,7 +10224,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk kamus／Kata Benda + の／Kata Sifat-な + な + あまり（に） — terlalu ... sehingga ...",
-        "formula": "[Kata Kerja bentuk kamus] + あまり（に）。<br>[Kata Benda] + の + あまり（に）。<br>[Kata Sifat-な] + な + あまり（に）。<br>[Kata Sifat-い bentuk-さ] + の + あまり（に）。<br>Contoh: 緊張（きんちょう／rasa gugup）のあまり、名前（なまえ／nama）を忘れてしまった（わすれてしまった／akhirnya lupa）。",
+        "formula": "[Kata Kerja bentuk kamus] + あまり（に）。<br>[Kata Benda] + の + あまり（に）。<br>[Kata Sifat-な] + な + あまり（に）。<br>[Kata Sifat-い bentuk-さ] + の + あまり（に）。／あまりの + [Kata Benda dari Kata Sifat-い bentuk-さ] + に。<br>Contoh: 緊張（きんちょう／rasa gugup）のあまり、名前（なまえ／nama）を忘れてしまった（わすれてしまった／akhirnya lupa）。／あまりの暑さ（あつさ／panas yang luar biasa）に、頭（あたま／kepala）がくらくらした（terasa pusing）。",
         "meaning": "terlalu ... sehingga ...; karena ... yang berlebihan, timbul akibat tertentu",
         "explanation": "Pola ini menyatakan bahwa perasaan, tindakan, atau keadaan mencapai tingkat yang sangat kuat sehingga menimbulkan akibat tertentu. Bentuk yang umum antara lain kata kerja bentuk kamus + あまり, kata benda + のあまり, kata sifat-な + なあまり, dan kata sifat-い yang diubah menjadi kata benda dengan ～さ + のあまり. Akibatnya sering tidak disengaja atau tidak diharapkan.",
         "nuance": "Sering dipakai untuk perasaan yang sangat kuat seperti gugup, khawatir, gembira, atau terkejut. Jangan menyamakan pola ini dengan あまり～ない yang berarti 'tidak terlalu ...'.",
@@ -10335,7 +10335,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama",
-        "formula": "[Contoh utama] + をはじめ（として） + kelompok。<br>東京（とうきょう／Tokyo）をはじめ（とする／termasuk sebagai contoh utama）、多く（おおく／banyak）の町（まち／kota）で外国人観光客（がいこくじんかんこうきゃく／wisatawan asing）が増えています（ふえています／bertambah）。",
+        "formula": "[Contoh utama] + をはじめ + kelompok。<br>[Contoh utama] + をはじめとする + Kata Benda kelompok。<br>Contoh: 東京（とうきょう／Tokyo）をはじめ、多く（おおく／banyak）の町（まち／kota）で外国人観光客（がいこくじんかんこうきゃく／wisatawan asing）が増えています（ふえています／bertambah）。",
         "meaning": "dimulai dari; dengan ... sebagai contoh utama; termasuk ...",
         "explanation": "Pola ini memperkenalkan satu contoh utama, lalu menunjukkan bahwa masih ada banyak contoh lain dalam kelompok yang sama. Contoh yang disebut biasanya terkenal, penting, atau mewakili kelompok tersebut.",
         "nuance": "Tidak hanya membicarakan satu contoh; ada kelompok yang lebih luas setelahnya.",
