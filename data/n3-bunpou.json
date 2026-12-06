@@ -210,7 +210,7 @@
         "pattern": "Batang bentuk-ます + つつ／つつも — sambil ...; meskipun ...",
         "formula": "[Batang Kata Kerja bentuk-ます] + つつ、[tindakan lain]。<br>[Batang Kata Kerja bentuk-ます] + つつも、[hasil yang berlawanan／tetap terjadi]。",
         "meaning": "sambil melakukan ...; meskipun menyadari／merasakan ..., tetap ...",
-        "explanation": "～つつ memiliki dua penggunaan. <b>Simultan:</b> dua tindakan dilakukan pada waktu yang sama. <b>Konsesif:</b> pembicara mengetahui atau merasakan suatu hal, tetapi tindakan yang berlawanan tetap dilakukan. Bentuk ～つつも sering memperjelas makna “meskipun ...”. Pola ini terutama muncul dalam bahasa tulisan atau ungkapan yang lebih formal.",
+        "explanation": "Pada N3, fokus utama ～つつ（も）adalah penggunaan yang lebih tertulis untuk menyatakan bahwa pembicara <b>menyadari atau merasakan suatu keadaan, tetapi tetap melakukan hal yang bertentangan</b>. Contohnya, seseorang mengetahui sesuatu itu buruk, tetapi tetap melakukannya. Bentuk ～つつ juga dapat menyatakan dua tindakan yang berlangsung bersamaan, tetapi makna “sambil” sudah diperkenalkan melalui ～ながら di N4; di sini perhatian utamanya adalah nuansa konsesif dan gaya bahasa yang lebih formal.",
         "nuance": "Lebih tertulis dan formal dibandingkan ～ながら. Untuk makna konsesif, pola ini sering menggambarkan pertentangan antara kesadaran/perasaan dan tindakan.",
         "memo": "Bedakan dari ～つつある yang juga ada di bab ini: ～つつ = sambil／meskipun; ～つつある = sedang berangsur mengalami perubahan.",
         "register": "Formal atau tertulis. Dalam percakapan sehari-hari, ～ながら lebih lazim untuk dua tindakan yang berlangsung bersamaan.",
@@ -222,6 +222,10 @@
           {
             "with": "～つつある",
             "diff": "～つつ menyatakan dua tindakan bersamaan atau keadaan konsesif. ～つつある menyatakan perubahan yang sedang berlangsung secara bertahap."
+          },
+          {
+            "with": "～ながら (N4)／～ながらも (Bab 6 N3)",
+            "diff": "～ながら (N4) umumnya dipakai untuk dua kegiatan bersamaan dalam percakapan. ～つつも lebih tertulis dan sering menonjolkan pertentangan antara kesadaran／perasaan dengan tindakan. ～ながらも di Bab 6 dapat menghubungkan keadaan atau sifat yang bertentangan."
           }
         ],
         "mistakes": [
@@ -2908,20 +2912,24 @@
         "pattern": "Kata Kerja bentuk-ない (tanpa ない) + ずに — tanpa ...",
         "formula": "[Kata Kerja bentuk-ない, tanpa ない] + ずに。<br>Contoh: <ruby>食<rt>た</rt></ruby>べない → <ruby>食<rt>た</rt></ruby>べずに、<ruby>行<rt>い</rt></ruby>かない → <ruby>行<rt>い</rt></ruby>かずに。<br>Pengecualian: する → <b>せずに</b>。<br>Pengecualian penting: する → せずに; 来る（くる）→ 来ずに（こずに）。",
         "meaning": "tanpa melakukan ...; tidak ... lalu ...",
-        "explanation": "Dipakai untuk menyatakan melakukan sesuatu <b>tanpa</b> melakukan hal yang lain, misalnya ‘pergi tanpa sarapan’. Artinya sama seperti ～ないで, tetapi ずに terdengar lebih tertulis atau lebih formal.",
+        "explanation": "～ずに menyatakan melakukan suatu tindakan <b>tanpa melakukan tindakan lain</b>. Maknanya sepadan dengan ～ないで yang telah dipelajari di N4, tetapi ～ずに merupakan bentuk yang lebih tertulis dan formal. Pada level ini, perhatian utamanya adalah pembentukan dari bentuk-ない, pemakaian dalam narasi／tulisan, serta perubahan khusus seperti する → せずに dan 来る → 来ずに.",
         "nuance": "Kegiatan utama dilakukan tanpa kegiatan yang biasanya menyertai.",
         "memo": "ない → ず. Hanya satu pengecualian yang harus dihafal: する → せずに.",
         "register": "Lebih tertulis atau formal daripada ～ないで.",
         "compare": [
           {
-            "with": "～ないで",
-            "diff": "Artinya sama. ないで lebih umum di percakapan. ずに lebih tertulis dan sedikit lebih kaku."
+            "with": "～ないで (N4)",
+            "diff": "Makna dasarnya sama, yaitu 'tanpa melakukan'. ないで lebih umum dalam percakapan sehari-hari; ずに lebih tertulis dan formal."
+          },
+          {
+            "with": "～ないでください",
+            "diff": "ないでください merupakan permintaan agar seseorang tidak melakukan sesuatu. ずに menyatakan bahwa tindakan lain dilakukan tanpa melakukan hal tersebut."
           }
         ],
         "mistakes": [
-          "する harus menjadi せずに, bukan ✕ しずに。",
-          "Kata kerja harus dalam bentuk-ない yang dibuang ない-nya, bukan bentuk-ます.",
-          "Untuk 来る（くる／datang）, bentuknya 来ずに（こずに）, bukan bentuk yang dibentuk secara teratur dari こない."
+          "Jangan menganggap ～ずに sebagai pola dengan makna baru yang sepenuhnya berbeda dari ～ないで. Perbedaan utamanya terletak pada bentuk dan register.",
+          "する berubah menjadi せずに, bukan しずに.",
+          "来る（くる）berubah menjadi 来ずに（こずに）."
         ],
         "examples": [
           {
@@ -7351,18 +7359,22 @@
         "pattern": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun ...",
         "formula": "[Kata Kerja bentuk-ます tanpa ます] + ながらも。<br>[Kata Sifat-い] + ながらも。<br>[Kata Benda／Kata Sifat-な] + でありながらも。",
         "meaning": "meskipun ...; walaupun ...; kendati ...",
-        "explanation": "Pola ini menghubungkan dua keadaan yang terasa bertentangan. Bagian pertama menyatakan keadaan atau perasaan yang biasanya membuat tindakan berikutnya sulit dilakukan, tetapi tindakan atau keadaan kedua tetap terjadi. Bentuk ini lebih sering terasa dalam tulisan atau ungkapan yang agak formal dibandingkan ～けれども. Untuk kata benda dan kata sifat-な, bentuk でありながらも dapat digunakan.",
+        "explanation": "Pada materi ini, ～ながらも digunakan untuk <b>menghubungkan dua keadaan yang bertentangan</b>: keadaan pertama biasanya membuat tindakan berikutnya terasa tidak mudah dilakukan, tetapi tindakan atau keadaan kedua tetap terjadi. Fokus N3 adalah makna konsesif 'meskipun ...'. Jangan mencampurnya dengan ～ながら (N4) yang menyatakan dua kegiatan dilakukan bersamaan.",
         "nuance": "Menekankan bahwa sesuatu tetap terjadi walaupun ada keadaan yang berlawanan.",
         "memo": "ながら berarti 'sambil' dalam pola lain. Namun ながらも di sini menyatakan pertentangan: 'meskipun begitu'.",
         "register": "Netral hingga agak formal; umum dalam tulisan dan percakapan yang tertata.",
         "compare": [
           {
-            "with": "～ものの",
-            "diff": "Keduanya menyatakan pertentangan. ながらも menonjolkan bahwa keadaan kedua tetap berlangsung; ものの sering menyatakan hasil yang berlawanan dengan harapan."
+            "with": "～ながら (N4)",
+            "diff": "～ながら menyatakan dua kegiatan yang dilakukan bersamaan, seperti 音楽を聞きながら勉強する. ～ながらも menyatakan pertentangan: meskipun ada keadaan／perasaan tertentu, hal lain tetap terjadi."
           },
           {
-            "with": "～一方（いっぽう／satu arah; satu sisi）で",
-            "diff": "一方（いっぽう／satu arah; satu sisi）で membandingkan dua sisi; ながらも menyatakan satu hal tetap terjadi meskipun ada keadaan yang bertentangan."
+            "with": "～つつも (Bab 1 N3)",
+            "diff": "Keduanya dapat menyatakan konsesi. ～つつも lebih formal dan sering mengandung nuansa menyadari atau mengetahui sesuatu tetapi tetap bertindak; ～ながらも lebih luas untuk keadaan atau sifat yang bertentangan."
+          },
+          {
+            "with": "～ものの",
+            "diff": "～ものの sering menunjukkan bahwa hasil tidak sesuai harapan. ～ながらも menonjolkan bahwa keadaan kedua tetap berlangsung meskipun ada keadaan pertama."
           }
         ],
         "mistakes": [
@@ -7552,8 +7564,12 @@
         "register": "Netral dan cukup umum dalam percakapan.",
         "compare": [
           {
+            "with": "どうしたらいいですか (N4)",
+            "diff": "どうしたらいいですか meminta saran untuk diri sendiri: 'saya sebaiknya bagaimana?'. ～たらどうですか memberi saran kepada orang lain: 'bagaimana kalau kamu ...?'."
+          },
+          {
             "with": "～べきだ",
-            "diff": "べきだ menyatakan penilaian bahwa sesuatu seharusnya dilakukan. たらどうですか menawarkan saran kepada lawan bicara."
+            "diff": "べきだ menyatakan penilaian bahwa sesuatu seharusnya dilakukan. たらどうですか menawarkan salah satu pilihan dengan nada saran."
           }
         ],
         "mistakes": [
@@ -7710,8 +7726,12 @@
         "register": "Netral sampai formal.",
         "compare": [
           {
-            "with": "～なくてはいけない",
-            "diff": "なくてはいけない = wajib. なくてもかまわない = tidak wajib."
+            "with": "～なくてもいい (N5)",
+            "diff": "Maknanya sama-sama menyatakan bahwa tindakan tidak wajib dilakukan. ～なくてもかまわない terasa lebih formal dan tegas menyatakan bahwa tidak melakukannya bukan masalah."
+          },
+          {
+            "with": "～てもかまわない",
+            "diff": "～てもかまわない memberi izin untuk melakukan; ～なくてもかまわない menyatakan bahwa seseorang boleh tidak melakukannya."
           }
         ],
         "mistakes": [
@@ -9681,6 +9701,10 @@
           {
             "with": "～ようにしている",
             "diff": "ことにしている menekankan keputusan atau aturan pribadi. ようにしている menekankan usaha untuk menjaga perilaku agar terjadi."
+          },
+          {
+            "with": "～ことにする (Bab 1 N3)",
+            "diff": "ことにする menyatakan keputusan pribadi yang dibuat. ことにしている menekankan bahwa keputusan tersebut sudah dijadikan kebiasaan／aturan yang terus dijalankan."
           }
         ],
         "mistakes": [
