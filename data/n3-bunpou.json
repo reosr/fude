@@ -28784,5 +28784,586 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 31,
+    "level": "N3",
+    "title": "Kosakata N3 23: Layanan Kesehatan dan Perawatan Medis",
+    "tips": "Bab ini membahas pemeriksaan, diagnosis, fasilitas kesehatan, rawat inap, pengobatan, resep, penggunaan obat, gejala, dan keadaan darurat. Perhatikan perbedaan <b>診察</b> (pemeriksaan pasien), <b>診断</b> (menentukan kondisi medis), <b>治療</b> (pengobatan), <b>入院する</b> (rawat inap), <b>退院する</b> (keluar dari rawat inap), dan <b>通院する</b> (berobat jalan).",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "診療",
+        "kana": "しんりょう",
+        "romaji": "shinryou",
+        "meaning": "pelayanan medis; praktik klinis"
+      },
+      {
+        "kanji": "診察",
+        "kana": "しんさつ",
+        "romaji": "shinsatsu",
+        "meaning": "pemeriksaan medis"
+      },
+      {
+        "kanji": "診断",
+        "kana": "しんだん",
+        "romaji": "shindan",
+        "meaning": "diagnosis"
+      },
+      {
+        "kanji": "診断する",
+        "kana": "しんだんする",
+        "romaji": "shindan suru",
+        "meaning": "mendiagnosis"
+      },
+      {
+        "kanji": "医療機関",
+        "kana": "いりょうきかん",
+        "romaji": "iryou kikan",
+        "meaning": "institusi atau fasilitas layanan kesehatan"
+      },
+      {
+        "kanji": "看護師",
+        "kana": "かんごし",
+        "romaji": "kangoshi",
+        "meaning": "perawat"
+      },
+      {
+        "kanji": "診療所",
+        "kana": "しんりょうじょ",
+        "romaji": "shinryoujo",
+        "meaning": "klinik; tempat praktik medis"
+      },
+      {
+        "kanji": "病院",
+        "kana": "びょういん",
+        "romaji": "byouin",
+        "meaning": "rumah sakit"
+      },
+      {
+        "kanji": "病室",
+        "kana": "びょうしつ",
+        "romaji": "byoushitsu",
+        "meaning": "kamar pasien"
+      },
+      {
+        "kanji": "病棟",
+        "kana": "びょうとう",
+        "romaji": "byoutou",
+        "meaning": "bangsal rumah sakit"
+      },
+      {
+        "kanji": "入院する",
+        "kana": "にゅういんする",
+        "romaji": "nyuuin suru",
+        "meaning": "dirawat inap"
+      },
+      {
+        "kanji": "退院する",
+        "kana": "たいいんする",
+        "romaji": "taiin suru",
+        "meaning": "keluar dari rumah sakit setelah rawat inap"
+      },
+      {
+        "kanji": "通院する",
+        "kana": "つういんする",
+        "romaji": "tsuuin suru",
+        "meaning": "berobat jalan; rutin pergi ke rumah sakit"
+      },
+      {
+        "kanji": "治療",
+        "kana": "ちりょう",
+        "romaji": "chiryou",
+        "meaning": "perawatan; pengobatan"
+      },
+      {
+        "kanji": "治療する",
+        "kana": "ちりょうする",
+        "romaji": "chiryou suru",
+        "meaning": "merawat; mengobati"
+      },
+      {
+        "kanji": "療法",
+        "kana": "りょうほう",
+        "romaji": "ryouhou",
+        "meaning": "terapi; metode pengobatan"
+      },
+      {
+        "kanji": "処方する",
+        "kana": "しょほうする",
+        "romaji": "shohou suru",
+        "meaning": "meresepkan obat"
+      },
+      {
+        "kanji": "処方箋",
+        "kana": "しょほうせん",
+        "romaji": "shohousen",
+        "meaning": "resep dokter"
+      },
+      {
+        "kanji": "薬局",
+        "kana": "やっきょく",
+        "romaji": "yakkyoku",
+        "meaning": "apotek"
+      },
+      {
+        "kanji": "薬剤師",
+        "kana": "やくざいし",
+        "romaji": "yakuzaishi",
+        "meaning": "apoteker"
+      },
+      {
+        "kanji": "服用する",
+        "kana": "ふくようする",
+        "romaji": "fukuyou suru",
+        "meaning": "meminum atau mengonsumsi obat"
+      },
+      {
+        "kanji": "感染する",
+        "kana": "かんせんする",
+        "romaji": "kansen suru",
+        "meaning": "terinfeksi; tertular"
+      },
+      {
+        "kanji": "感染症",
+        "kana": "かんせんしょう",
+        "romaji": "kansenshou",
+        "meaning": "penyakit infeksi"
+      },
+      {
+        "kanji": "発熱",
+        "kana": "はつねつ",
+        "romaji": "hatsunetsu",
+        "meaning": "demam; peningkatan suhu tubuh"
+      },
+      {
+        "kanji": "吐き気",
+        "kana": "はきけ",
+        "romaji": "hakike",
+        "meaning": "rasa mual"
+      },
+      {
+        "kanji": "血圧",
+        "kana": "けつあつ",
+        "romaji": "ketsuatsu",
+        "meaning": "tekanan darah"
+      },
+      {
+        "kanji": "健康診断",
+        "kana": "けんこうしんだん",
+        "romaji": "kenkou shindan",
+        "meaning": "pemeriksaan kesehatan"
+      },
+      {
+        "kanji": "救急車",
+        "kana": "きゅうきゅうしゃ",
+        "romaji": "kyuukyuusha",
+        "meaning": "ambulans"
+      },
+      {
+        "kanji": "応急処置",
+        "kana": "おうきゅうしょち",
+        "romaji": "oukyuu shochi",
+        "meaning": "pertolongan pertama"
+      },
+      {
+        "kanji": "血液検査",
+        "kana": "けつえきけんさ",
+        "romaji": "ketsueki kensa",
+        "meaning": "tes darah"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Pemeriksaan dan diagnosis",
+        "explanation": "診療 adalah pelayanan atau kegiatan praktik medis, sedangkan 診察 berarti pemeriksaan kondisi pasien. 診断 adalah hasil penilaian medis atau diagnosis; 診断する berarti menentukan diagnosis berdasarkan gejala dan hasil pemeriksaan. 医療機関 merupakan istilah umum untuk tempat atau institusi yang menyediakan layanan kesehatan.",
+        "focusWords": [
+          "診療",
+          "診察",
+          "診断",
+          "診断する",
+          "医療機関"
+        ],
+        "collocations": [
+          {
+            "phrase": "診療を受ける",
+            "meaning": "mendapatkan pelayanan medis"
+          },
+          {
+            "phrase": "医師の診察",
+            "meaning": "pemeriksaan oleh dokter"
+          },
+          {
+            "phrase": "病気を診断する",
+            "meaning": "mendiagnosis penyakit"
+          },
+          {
+            "phrase": "正確な診断",
+            "meaning": "diagnosis yang akurat"
+          },
+          {
+            "phrase": "医療機関を受診する",
+            "meaning": "memeriksakan diri ke fasilitas kesehatan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "診察を受ける前に、受付で診察券を出してください。",
+            "translation": "Sebelum diperiksa, silakan tunjukkan kartu pasien di bagian pendaftaran."
+          },
+          {
+            "kanji": "医師は検査の結果を見て、病名を診断しました。",
+            "translation": "Dokter melihat hasil pemeriksaan lalu mendiagnosis penyakitnya."
+          },
+          {
+            "kanji": "この医療機関では、さまざまな病気の診療を行っています。",
+            "translation": "Fasilitas kesehatan ini memberikan pelayanan untuk berbagai penyakit."
+          },
+          {
+            "kanji": "正確に診断するためには、症状を詳しく伝えることが大切です。",
+            "translation": "Agar diagnosis akurat, penting untuk menjelaskan gejala secara terperinci."
+          },
+          {
+            "kanji": "具合が悪いときは、早めに医療機関で診察を受けましょう。",
+            "translation": "Saat merasa tidak sehat, sebaiknya segera periksakan diri ke fasilitas kesehatan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "診察 dan 診断",
+            "text": "診察（しんさつ）adalah tindakan memeriksa pasien. 診断（しんだん）adalah kesimpulan medis mengenai kondisi pasien."
+          },
+          {
+            "title": "診療",
+            "text": "診療（しんりょう）mencakup pelayanan medis, termasuk pemeriksaan dan penanganan pasien."
+          }
+        ]
+      },
+      {
+        "title": "Petugas dan fasilitas rumah sakit",
+        "explanation": "看護師 adalah tenaga kesehatan yang merawat pasien. 診療所 biasanya merupakan fasilitas medis yang lebih kecil daripada rumah sakit. 病院 adalah rumah sakit, 病室 merupakan kamar tempat pasien dirawat, dan 病棟 adalah bagian atau bangunan rumah sakit yang menampung pasien.",
+        "focusWords": [
+          "看護師",
+          "診療所",
+          "病院",
+          "病室",
+          "病棟"
+        ],
+        "collocations": [
+          {
+            "phrase": "看護師に相談する",
+            "meaning": "berkonsultasi dengan perawat"
+          },
+          {
+            "phrase": "近くの診療所",
+            "meaning": "klinik di dekat sini"
+          },
+          {
+            "phrase": "病院で働く",
+            "meaning": "bekerja di rumah sakit"
+          },
+          {
+            "phrase": "病室に入る",
+            "meaning": "masuk ke kamar pasien"
+          },
+          {
+            "phrase": "病棟を案内する",
+            "meaning": "menunjukkan lokasi bangsal rumah sakit"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "看護師が病室で患者の体温を測っています。",
+            "translation": "Perawat sedang mengukur suhu tubuh pasien di kamar rawat."
+          },
+          {
+            "kanji": "近くの診療所で、健康について相談しました。",
+            "translation": "Saya berkonsultasi mengenai kesehatan di klinik dekat rumah."
+          },
+          {
+            "kanji": "病院の入口で、入院している家族の病棟を確認しました。",
+            "translation": "Di pintu masuk rumah sakit, saya memastikan bangsal tempat anggota keluarga dirawat."
+          },
+          {
+            "kanji": "病室に入る前に、手をきれいに洗ってください。",
+            "translation": "Sebelum masuk ke kamar pasien, harap cuci tangan dengan bersih."
+          },
+          {
+            "kanji": "この病院には、看護師が二十四時間勤務している病棟があります。",
+            "translation": "Rumah sakit ini memiliki bangsal yang dijaga perawat selama 24 jam."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "病院 dan 診療所",
+            "text": "病院（びょういん）は rumah sakit. 診療所（しんりょうじょ）は klinik atau tempat praktik medis yang umumnya lebih kecil."
+          },
+          {
+            "title": "病室 dan 病棟",
+            "text": "病室（びょうしつ）は kamar pasien. 病棟（びょうとう）は bagian atau bangunan yang berisi kamar-kamar pasien."
+          }
+        ]
+      },
+      {
+        "title": "Perawatan dan rawat inap",
+        "explanation": "治療 berarti perawatan atau pengobatan untuk menangani penyakit. 治療する adalah kata kerjanya, sedangkan 療法 berarti cara atau metode terapi tertentu. 入院する berarti menjalani rawat inap, 退院する berarti keluar setelah perawatan inap selesai, dan 通院する berarti datang ke rumah sakit atau klinik untuk perawatan jalan secara berkala.",
+        "focusWords": [
+          "入院する",
+          "退院する",
+          "通院する",
+          "治療",
+          "治療する"
+        ],
+        "collocations": [
+          {
+            "phrase": "治療を続ける",
+            "meaning": "melanjutkan pengobatan"
+          },
+          {
+            "phrase": "治療方法を選ぶ",
+            "meaning": "memilih metode pengobatan"
+          },
+          {
+            "phrase": "三日間入院する",
+            "meaning": "dirawat inap selama tiga hari"
+          },
+          {
+            "phrase": "無事に退院する",
+            "meaning": "keluar dari rumah sakit dengan selamat"
+          },
+          {
+            "phrase": "定期的に通院する",
+            "meaning": "rutin berobat jalan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "医師の説明を受けて、三日間入院することになりました。",
+            "translation": "Setelah mendapat penjelasan dokter, saya harus menjalani rawat inap selama tiga hari."
+          },
+          {
+            "kanji": "体調がよくなったので、来週退院する予定です。",
+            "translation": "Karena kondisi saya membaik, saya berencana keluar dari rumah sakit minggu depan."
+          },
+          {
+            "kanji": "祖父は薬を受け取りに、毎月病院へ通院しています。",
+            "translation": "Kakek pergi ke rumah sakit setiap bulan untuk mendapatkan obat."
+          },
+          {
+            "kanji": "この病気の治療には、時間がかかる場合があります。",
+            "translation": "Pengobatan penyakit ini terkadang membutuhkan waktu."
+          },
+          {
+            "kanji": "症状に合わせて、適切な方法で治療します。",
+            "translation": "Pasien dirawat dengan metode yang sesuai dengan gejalanya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "入院する dan 退院する",
+            "text": "入院する（にゅういんする）berarti masuk rumah sakit untuk rawat inap. 退院する（たいいんする）berarti keluar dari rumah sakit setelah perawatan inap selesai."
+          },
+          {
+            "title": "通院する",
+            "text": "通院する（つういんする）digunakan ketika seseorang datang ke rumah sakit atau klinik secara berkala tanpa harus menginap."
+          }
+        ]
+      },
+      {
+        "title": "Resep dan penggunaan obat",
+        "explanation": "処方する berarti dokter meresepkan obat. 処方箋 adalah resep tertulis yang dapat dibawa ke apotek. 薬局 adalah apotek, sedangkan 薬剤師 adalah tenaga profesional yang menangani obat. 服用する berarti mengonsumsi obat sesuai aturan yang diberikan.",
+        "focusWords": [
+          "処方する",
+          "処方箋",
+          "薬局",
+          "薬剤師",
+          "服用する"
+        ],
+        "collocations": [
+          {
+            "phrase": "薬を処方する",
+            "meaning": "meresepkan obat"
+          },
+          {
+            "phrase": "処方箋を出す",
+            "meaning": "menyerahkan resep"
+          },
+          {
+            "phrase": "薬局で薬を受け取る",
+            "meaning": "menerima obat di apotek"
+          },
+          {
+            "phrase": "薬剤師に相談する",
+            "meaning": "berkonsultasi dengan apoteker"
+          },
+          {
+            "phrase": "薬を正しく服用する",
+            "meaning": "mengonsumsi obat dengan benar"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "医師が症状に合わせて薬を処方しました。",
+            "translation": "Dokter meresepkan obat sesuai dengan gejalanya."
+          },
+          {
+            "kanji": "処方箋を持って、病院の近くにある薬局へ行きました。",
+            "translation": "Saya membawa resep ke apotek yang berada dekat rumah sakit."
+          },
+          {
+            "kanji": "薬剤師が薬の使い方と注意点を説明してくれました。",
+            "translation": "Apoteker menjelaskan cara menggunakan obat dan hal-hal yang perlu diperhatikan."
+          },
+          {
+            "kanji": "薬を服用する前に、説明書をよく読んでください。",
+            "translation": "Sebelum mengonsumsi obat, bacalah petunjuknya dengan saksama."
+          },
+          {
+            "kanji": "分からないことがあれば、薬剤師に質問しましょう。",
+            "translation": "Jika ada hal yang tidak dipahami, tanyakan kepada apoteker."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "処方する dan 処方箋",
+            "text": "処方する（しょほうする）adalah tindakan meresepkan. 処方箋（しょほうせん）adalah dokumen resep yang diberikan oleh dokter."
+          },
+          {
+            "title": "服用する",
+            "text": "服用する（ふくようする）berarti mengonsumsi obat. Ikuti petunjuk dokter atau apoteker mengenai penggunaan obat."
+          }
+        ]
+      },
+      {
+        "title": "Gejala dan penyakit infeksi",
+        "explanation": "感染する berarti terinfeksi atau tertular. 感染症 adalah penyakit yang disebabkan oleh infeksi. 発熱 berarti demam atau kenaikan suhu tubuh, 吐き気 berarti rasa mual, dan 血圧 adalah tekanan darah. Kata-kata ini sering digunakan saat menjelaskan kondisi tubuh kepada tenaga medis.",
+        "focusWords": [
+          "感染する",
+          "感染症",
+          "発熱",
+          "吐き気",
+          "血圧"
+        ],
+        "collocations": [
+          {
+            "phrase": "感染症を予防する",
+            "meaning": "mencegah penyakit infeksi"
+          },
+          {
+            "phrase": "ウイルスに感染する",
+            "meaning": "terinfeksi virus"
+          },
+          {
+            "phrase": "発熱が続く",
+            "meaning": "demam terus berlanjut"
+          },
+          {
+            "phrase": "吐き気がする",
+            "meaning": "merasa mual"
+          },
+          {
+            "phrase": "血圧を測る",
+            "meaning": "mengukur tekanan darah"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "感染症を予防するために、外から帰ったら手を洗います。",
+            "translation": "Untuk mencegah penyakit infeksi, saya mencuci tangan setelah pulang dari luar."
+          },
+          {
+            "kanji": "ウイルスに感染した可能性があるため、医療機関に相談しました。",
+            "translation": "Karena ada kemungkinan terinfeksi virus, saya berkonsultasi dengan fasilitas kesehatan."
+          },
+          {
+            "kanji": "発熱が続いているので、今日は学校を休みます。",
+            "translation": "Karena demam terus berlanjut, hari ini saya tidak masuk sekolah."
+          },
+          {
+            "kanji": "吐き気があるときは、無理をせずに医師に相談してください。",
+            "translation": "Saat merasa mual, jangan memaksakan diri dan berkonsultasilah dengan dokter."
+          },
+          {
+            "kanji": "健康管理のために、毎朝血圧を測っています。",
+            "translation": "Untuk menjaga kesehatan, saya mengukur tekanan darah setiap pagi."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "感染する dan 感染症",
+            "text": "感染する（かんせんする）は terinfeksi atau tertular. 感染症（かんせんしょう）は penyakit yang disebabkan oleh infeksi."
+          },
+          {
+            "title": "発熱 dan 吐き気",
+            "text": "発熱（はつねつ）berarti demam atau peningkatan suhu tubuh. 吐き気（はきけ）berarti rasa mual."
+          }
+        ]
+      },
+      {
+        "title": "Pemeriksaan kesehatan dan keadaan darurat",
+        "explanation": "健康診断 adalah pemeriksaan kesehatan untuk mengetahui kondisi tubuh. 血液検査 merupakan tes darah. 救急車 adalah ambulans yang digunakan dalam keadaan darurat, sedangkan 応急処置 adalah pertolongan pertama sebelum penanganan medis lebih lanjut. 療法 digunakan dalam istilah nama terapi atau metode pengobatan.",
+        "focusWords": [
+          "健康診断",
+          "救急車",
+          "応急処置",
+          "血液検査",
+          "療法"
+        ],
+        "collocations": [
+          {
+            "phrase": "年に一度健康診断を受ける",
+            "meaning": "menjalani pemeriksaan kesehatan setahun sekali"
+          },
+          {
+            "phrase": "救急車を呼ぶ",
+            "meaning": "memanggil ambulans"
+          },
+          {
+            "phrase": "応急処置を受ける",
+            "meaning": "mendapatkan pertolongan pertama"
+          },
+          {
+            "phrase": "血液検査の結果",
+            "meaning": "hasil tes darah"
+          },
+          {
+            "phrase": "運動療法を取り入れる",
+            "meaning": "memasukkan terapi olahraga ke dalam perawatan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "会社では、年に一度健康診断を受けることになっています。",
+            "translation": "Di perusahaan, kami diwajibkan menjalani pemeriksaan kesehatan setahun sekali."
+          },
+          {
+            "kanji": "急に具合が悪くなった人がいたので、救急車を呼びました。",
+            "translation": "Karena ada orang yang tiba-tiba merasa tidak enak badan, kami memanggil ambulans."
+          },
+          {
+            "kanji": "けがをした人は、病院へ行く前に応急処置を受けました。",
+            "translation": "Orang yang terluka mendapatkan pertolongan pertama sebelum pergi ke rumah sakit."
+          },
+          {
+            "kanji": "血液検査の結果は、来週説明してもらう予定です。",
+            "translation": "Hasil tes darah rencananya akan dijelaskan kepada saya minggu depan."
+          },
+          {
+            "kanji": "医師は、患者の状態に合わせて運動療法を勧めました。",
+            "translation": "Dokter menyarankan terapi olahraga sesuai dengan kondisi pasien."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "健康診断 dan 血液検査",
+            "text": "健康診断（けんこうしんだん）は pemeriksaan kesehatan secara umum. 血液検査（けつえきけんさ）は pemeriksaan sampel darah."
+          },
+          {
+            "title": "救急車 dan 応急処置",
+            "text": "救急車（きゅうきゅうしゃ）は ambulans. 応急処置（おうきゅうしょち）は pertolongan awal sebelum penanganan medis lebih lanjut."
+          }
+        ]
+      }
+    ]
   }
 ]
