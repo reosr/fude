@@ -24627,5 +24627,610 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 24,
+    "level": "N3",
+    "title": "Kosakata N3 16: Seni, Pertunjukan, Pameran, dan Olahraga",
+    "tips": "Bab ini membahas kegiatan seni dan olahraga, mulai dari acara sekolah, pertunjukan, pameran karya, sampai pertandingan. Perhatikan perbedaan <b>鑑賞する</b> (menikmati dan mengapresiasi karya seni), <b>観覧する</b> (melihat atau menonton suatu acara/pameran), dan <b>観戦する</b> (menonton pertandingan olahraga). <b>出演する</b> berarti tampil sebagai pengisi acara, sedangkan <b>出場する</b> berarti ikut serta sebagai peserta kompetisi.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "発表会",
+        "kana": "はっぴょうかい",
+        "romaji": "happyoukai",
+        "meaning": "acara presentasi; pertunjukan hasil latihan"
+      },
+      {
+        "kanji": "入場券",
+        "kana": "にゅうじょうけん",
+        "romaji": "nyuujouken",
+        "meaning": "tiket masuk"
+      },
+      {
+        "kanji": "出演する",
+        "kana": "しゅつえんする",
+        "romaji": "shutsuen suru",
+        "meaning": "tampil; ikut berperan dalam acara atau program"
+      },
+      {
+        "kanji": "展示する",
+        "kana": "てんじする",
+        "romaji": "tenji suru",
+        "meaning": "memamerkan; memajang"
+      },
+      {
+        "kanji": "美術館",
+        "kana": "びじゅつかん",
+        "romaji": "bijutsukan",
+        "meaning": "museum seni rupa"
+      },
+      {
+        "kanji": "競技",
+        "kana": "きょうぎ",
+        "romaji": "kyougi",
+        "meaning": "cabang atau kegiatan olahraga yang diperlombakan"
+      },
+      {
+        "kanji": "試合",
+        "kana": "しあい",
+        "romaji": "shiai",
+        "meaning": "pertandingan"
+      },
+      {
+        "kanji": "道具",
+        "kana": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "alat; perlengkapan"
+      },
+      {
+        "kanji": "趣味",
+        "kana": "しゅみ",
+        "romaji": "shumi",
+        "meaning": "hobi; kegemaran"
+      },
+      {
+        "kanji": "撮影する",
+        "kana": "さつえいする",
+        "romaji": "satsuei suru",
+        "meaning": "memotret; mengambil gambar atau video"
+      },
+      {
+        "kanji": "鑑賞する",
+        "kana": "かんしょうする",
+        "romaji": "kanshou suru",
+        "meaning": "menikmati dan mengapresiasi karya seni"
+      },
+      {
+        "kanji": "展覧会",
+        "kana": "てんらんかい",
+        "romaji": "tenrankai",
+        "meaning": "pameran karya seni atau benda"
+      },
+      {
+        "kanji": "文化祭",
+        "kana": "ぶんかさい",
+        "romaji": "bunkasai",
+        "meaning": "festival budaya (biasanya di sekolah)"
+      },
+      {
+        "kanji": "会場",
+        "kana": "かいじょう",
+        "romaji": "kaijou",
+        "meaning": "tempat penyelenggaraan acara; venue"
+      },
+      {
+        "kanji": "審査する",
+        "kana": "しんさする",
+        "romaji": "shinsa suru",
+        "meaning": "menilai; melakukan penjurian"
+      },
+      {
+        "kanji": "審査員",
+        "kana": "しんさいん",
+        "romaji": "shinsain",
+        "meaning": "juri; anggota penilai"
+      },
+      {
+        "kanji": "出場する",
+        "kana": "しゅつじょうする",
+        "romaji": "shutsujou suru",
+        "meaning": "ikut bertanding; tampil dalam kompetisi"
+      },
+      {
+        "kanji": "芸能",
+        "kana": "げいのう",
+        "romaji": "geinou",
+        "meaning": "seni pertunjukan; dunia hiburan"
+      },
+      {
+        "kanji": "役者",
+        "kana": "やくしゃ",
+        "romaji": "yakusha",
+        "meaning": "aktor; pemain peran"
+      },
+      {
+        "kanji": "司会する",
+        "kana": "しかいする",
+        "romaji": "shikai suru",
+        "meaning": "memandu acara; menjadi pembawa acara"
+      },
+      {
+        "kanji": "観覧する",
+        "kana": "かんらんする",
+        "romaji": "kanran suru",
+        "meaning": "menonton atau melihat suatu pameran/acara"
+      },
+      {
+        "kanji": "出演者",
+        "kana": "しゅつえんしゃ",
+        "romaji": "shutsuensha",
+        "meaning": "orang yang tampil; pengisi acara"
+      },
+      {
+        "kanji": "表彰する",
+        "kana": "ひょうしょうする",
+        "romaji": "hyoushou suru",
+        "meaning": "memberi penghargaan; memberikan apresiasi resmi"
+      },
+      {
+        "kanji": "記念品",
+        "kana": "きねんひん",
+        "romaji": "kinenhin",
+        "meaning": "suvenir; barang kenang-kenangan"
+      },
+      {
+        "kanji": "監督",
+        "kana": "かんとく",
+        "romaji": "kantoku",
+        "meaning": "pelatih; sutradara"
+      },
+      {
+        "kanji": "対戦する",
+        "kana": "たいせんする",
+        "romaji": "taisen suru",
+        "meaning": "bertanding melawan"
+      },
+      {
+        "kanji": "得点",
+        "kana": "とくてん",
+        "romaji": "tokuten",
+        "meaning": "poin; nilai yang diperoleh dalam pertandingan"
+      },
+      {
+        "kanji": "種目",
+        "kana": "しゅもく",
+        "romaji": "shumoku",
+        "meaning": "jenis cabang atau nomor perlombaan"
+      },
+      {
+        "kanji": "競技場",
+        "kana": "きょうぎじょう",
+        "romaji": "kyougijou",
+        "meaning": "stadion; arena olahraga"
+      },
+      {
+        "kanji": "観戦する",
+        "kana": "かんせんする",
+        "romaji": "kansen suru",
+        "meaning": "menonton pertandingan olahraga"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Festival budaya, presentasi, dan pameran",
+        "explanation": "Kosakata ini digunakan untuk membicarakan acara yang diselenggarakan di sekolah atau masyarakat. 文化祭 biasanya merupakan festival budaya sekolah, 発表会 adalah acara untuk menampilkan hasil latihan atau karya, sedangkan 展覧会 berfokus pada pameran benda atau karya.",
+        "focusWords": [
+          "文化祭",
+          "発表会",
+          "展覧会",
+          "会場",
+          "入場券"
+        ],
+        "collocations": [
+          {
+            "phrase": "学校の文化祭",
+            "meaning": "festival budaya sekolah"
+          },
+          {
+            "phrase": "音楽の発表会",
+            "meaning": "acara pertunjukan musik"
+          },
+          {
+            "phrase": "写真の展覧会",
+            "meaning": "pameran foto"
+          },
+          {
+            "phrase": "発表会の会場",
+            "meaning": "tempat acara presentasi"
+          },
+          {
+            "phrase": "入場券を買う",
+            "meaning": "membeli tiket masuk"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "学校の<ruby>文化祭<rt>ぶんかさい</rt></ruby>では、学生たちが<ruby>作品<rt>さくひん</rt></ruby>を<ruby>展示<rt>てんじ</rt></ruby>します。",
+            "translation": "Di festival budaya sekolah, para siswa memamerkan karya mereka."
+          },
+          {
+            "kanji": "来月、この町で写真の<ruby>展覧会<rt>てんらんかい</rt></ruby>があります。",
+            "translation": "Bulan depan, ada pameran foto di kota ini."
+          },
+          {
+            "kanji": "<ruby>発表会<rt>はっぴょうかい</rt></ruby>の<ruby>会場<rt>かいじょう</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>の近くにあります。",
+            "translation": "Tempat acara presentasi berada dekat stasiun."
+          },
+          {
+            "kanji": "<ruby>入場券<rt>にゅうじょうけん</rt></ruby>は、<ruby>入口<rt>いりぐち</rt></ruby>で買うことができます。",
+            "translation": "Tiket masuk dapat dibeli di pintu masuk."
+          },
+          {
+            "kanji": "文化祭では、音楽の発表会もあります。",
+            "translation": "Di festival budaya itu juga ada acara pertunjukan musik."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "文化祭 dan 発表会",
+            "text": "文化祭（ぶんかさい）adalah acara festival yang berisi beragam kegiatan budaya. 発表会（はっぴょうかい）lebih khusus pada kegiatan menampilkan hasil latihan, karya, atau kemampuan."
+          },
+          {
+            "title": "展覧会",
+            "text": "展覧会（てんらんかい）umumnya digunakan untuk pameran karya seni, foto, atau benda yang dipajang agar dapat dilihat pengunjung."
+          },
+          {
+            "title": "会場 dan 入場券",
+            "text": "会場（かいじょう）adalah tempat acara berlangsung. 入場券（にゅうじょうけん）adalah tiket yang diperlukan untuk masuk."
+          }
+        ]
+      },
+      {
+        "title": "Dunia hiburan dan orang-orang di panggung",
+        "explanation": "Kelompok ini membahas pekerjaan dan peran orang dalam acara hiburan. 役者 adalah orang yang memainkan peran, 出演者 adalah siapa pun yang tampil, dan 司会する berarti memandu jalannya acara.",
+        "focusWords": [
+          "芸能",
+          "役者",
+          "出演する",
+          "出演者",
+          "司会する"
+        ],
+        "collocations": [
+          {
+            "phrase": "芸能の仕事",
+            "meaning": "pekerjaan di dunia hiburan"
+          },
+          {
+            "phrase": "有名な役者",
+            "meaning": "aktor terkenal"
+          },
+          {
+            "phrase": "番組に出演する",
+            "meaning": "tampil dalam sebuah program"
+          },
+          {
+            "phrase": "出演者を紹介する",
+            "meaning": "memperkenalkan para pengisi acara"
+          },
+          {
+            "phrase": "イベントの司会をする",
+            "meaning": "memandu sebuah acara"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>芸能<rt>げいのう</rt></ruby>の仕事に<ruby>興味<rt>きょうみ</rt></ruby>があり、番組をよく見ています。",
+            "translation": "Saya tertarik pada pekerjaan di dunia hiburan dan sering menonton acara televisi."
+          },
+          {
+            "kanji": "あの<ruby>役者<rt>やくしゃ</rt></ruby>は、新しいドラマに<ruby>出演<rt>しゅつえん</rt></ruby>します。",
+            "translation": "Aktor itu akan tampil dalam drama baru."
+          },
+          {
+            "kanji": "有名な<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>が、イベントに集まりました。",
+            "translation": "Para pengisi acara terkenal berkumpul di acara tersebut."
+          },
+          {
+            "kanji": "兄は学校のイベントで<ruby>司会<rt>しかい</rt></ruby>をします。",
+            "translation": "Kakak laki-laki saya menjadi pembawa acara dalam kegiatan sekolah."
+          },
+          {
+            "kanji": "この役者は、子供向けの番組にも出演しています。",
+            "translation": "Aktor ini juga tampil dalam acara yang ditujukan untuk anak-anak."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "役者 dan 出演者",
+            "text": "役者（やくしゃ）adalah aktor atau pemain peran. 出演者（しゅつえんしゃ）lebih luas: siapa pun yang tampil dalam acara, termasuk penyanyi, pembicara, atau tamu."
+          },
+          {
+            "title": "出演する",
+            "text": "出演する（しゅつえんする）berarti tampil di acara, program, drama, atau pertunjukan. Pola yang sering dipakai adalah 番組に出演する."
+          },
+          {
+            "title": "司会する",
+            "text": "司会する（しかいする）berarti memandu jalannya acara. Dalam percakapan, bentuk 司会をする juga sangat umum."
+          }
+        ]
+      },
+      {
+        "title": "Museum, apresiasi seni, dan dokumentasi",
+        "explanation": "Kosakata ini dipakai saat mengunjungi museum atau pameran. 鑑賞する menekankan kegiatan menikmati dan mengapresiasi karya, 観覧する berarti melihat atau meninjau sesuatu, sedangkan 撮影する berarti mengambil gambar atau video.",
+        "focusWords": [
+          "美術館",
+          "展示する",
+          "鑑賞する",
+          "観覧する",
+          "撮影する"
+        ],
+        "collocations": [
+          {
+            "phrase": "美術館を訪れる",
+            "meaning": "mengunjungi museum seni"
+          },
+          {
+            "phrase": "作品を展示する",
+            "meaning": "memamerkan karya"
+          },
+          {
+            "phrase": "絵画を鑑賞する",
+            "meaning": "menikmati dan mengapresiasi lukisan"
+          },
+          {
+            "phrase": "展示室を観覧する",
+            "meaning": "melihat ruang pameran"
+          },
+          {
+            "phrase": "写真を撮影する",
+            "meaning": "mengambil foto"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>美術館<rt>びじゅつかん</rt></ruby>では、地元の画家の作品を<ruby>展示<rt>てんじ</rt></ruby>しています。",
+            "translation": "Museum seni ini memamerkan karya para pelukis setempat."
+          },
+          {
+            "kanji": "静かな部屋で絵を<ruby>鑑賞<rt>かんしょう</rt></ruby>すると、細かい部分まで楽しめます。",
+            "translation": "Dengan menikmati lukisan di ruangan yang tenang, kita dapat mengapresiasi detail-detail kecilnya."
+          },
+          {
+            "kanji": "来場者は二階の展示室も<ruby>観覧<rt>かんらん</rt></ruby>できます。",
+            "translation": "Pengunjung juga dapat melihat ruang pameran di lantai dua."
+          },
+          {
+            "kanji": "展示品を<ruby>撮影<rt>さつえい</rt></ruby>する前に、係の人に確認してください。",
+            "translation": "Sebelum memotret benda pameran, silakan tanyakan kepada petugas."
+          },
+          {
+            "kanji": "美術館の中では、作品を撮影できない場所もあります。",
+            "translation": "Di dalam museum seni, ada juga tempat yang melarang pengunjung memotret karya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "鑑賞する dan 観覧する",
+            "text": "鑑賞する（かんしょうする）menekankan pengalaman menikmati atau mengapresiasi karya seni. 観覧する（かんらんする）lebih umum untuk melihat pameran, pertunjukan, atau suatu tempat."
+          },
+          {
+            "title": "撮影する",
+            "text": "撮影する（さつえいする）dapat berarti mengambil foto maupun merekam gambar bergerak. Perhatikan aturan tempat sebelum mengambil gambar."
+          },
+          {
+            "title": "美術館",
+            "text": "美術館（びじゅつかん）adalah museum yang terutama menampilkan karya seni rupa, seperti lukisan dan patung."
+          }
+        ]
+      },
+      {
+        "title": "Cabang olahraga dan pertandingan",
+        "explanation": "Kelompok ini digunakan untuk menyebut olahraga yang diperlombakan dan kegiatan menonton pertandingan. 競技 berarti kegiatan atau cabang yang dipertandingkan, 試合 adalah pertandingan tertentu, dan 種目 menunjukkan nomor atau jenis cabang yang diikuti.",
+        "focusWords": [
+          "競技",
+          "試合",
+          "種目",
+          "競技場",
+          "観戦する"
+        ],
+        "collocations": [
+          {
+            "phrase": "陸上競技",
+            "meaning": "cabang olahraga atletik"
+          },
+          {
+            "phrase": "サッカーの試合",
+            "meaning": "pertandingan sepak bola"
+          },
+          {
+            "phrase": "好きな種目",
+            "meaning": "cabang atau nomor yang disukai"
+          },
+          {
+            "phrase": "競技場で行う",
+            "meaning": "mengadakan di arena olahraga"
+          },
+          {
+            "phrase": "試合を観戦する",
+            "meaning": "menonton pertandingan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>競技<rt>きょうぎ</rt></ruby>によって、必要な<ruby>道具<rt>どうぐ</rt></ruby>や練習方法が違います。",
+            "translation": "Peralatan dan cara berlatih berbeda-beda bergantung pada cabang olahraganya."
+          },
+          {
+            "kanji": "昨日の<ruby>試合<rt>しあい</rt></ruby>は、最後まで結果が分かりませんでした。",
+            "translation": "Hasil pertandingan kemarin tidak dapat diketahui sampai akhir."
+          },
+          {
+            "kanji": "水泳は、私が一番好きな<ruby>種目<rt>しゅもく</rt></ruby>です。",
+            "translation": "Renang adalah cabang yang paling saya sukai."
+          },
+          {
+            "kanji": "大きな<ruby>競技場<rt>きょうぎじょう</rt></ruby>でサッカーの試合を<ruby>観戦<rt>かんせん</rt></ruby>しました。",
+            "translation": "Saya menonton pertandingan sepak bola di stadion besar."
+          },
+          {
+            "kanji": "家族と一緒に試合を観戦する予定です。",
+            "translation": "Saya berencana menonton pertandingan bersama keluarga."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "競技 dan 種目",
+            "text": "競技（きょうぎ）menunjuk kegiatan atau cabang olahraga yang dipertandingkan. 種目（しゅもく）menunjuk jenis atau nomor tertentu dalam suatu kompetisi."
+          },
+          {
+            "title": "試合",
+            "text": "試合（しあい）adalah satu pertandingan antara dua pihak atau lebih. Kata ini juga digunakan untuk pertandingan non-olahraga, misalnya permainan."
+          },
+          {
+            "title": "観戦する",
+            "text": "観戦する（かんせんする）khusus digunakan untuk menonton pertandingan olahraga, bukan untuk sekadar melihat pameran."
+          }
+        ]
+      },
+      {
+        "title": "Peserta, lawan, dan perolehan poin",
+        "explanation": "Kosakata ini berguna untuk menceritakan jalannya kompetisi. 出場する berarti ikut sebagai peserta, 対戦する berarti berhadapan melawan pihak lain, 得点 adalah poin yang diperoleh, dan 監督 mengarahkan strategi tim.",
+        "focusWords": [
+          "出場する",
+          "対戦する",
+          "得点",
+          "監督",
+          "道具"
+        ],
+        "collocations": [
+          {
+            "phrase": "大会に出場する",
+            "meaning": "ikut serta dalam turnamen"
+          },
+          {
+            "phrase": "強いチームと対戦する",
+            "meaning": "bertanding melawan tim yang kuat"
+          },
+          {
+            "phrase": "得点を取る",
+            "meaning": "mendapatkan poin"
+          },
+          {
+            "phrase": "監督の指示",
+            "meaning": "instruksi pelatih"
+          },
+          {
+            "phrase": "競技に必要な道具",
+            "meaning": "peralatan yang dibutuhkan untuk olahraga"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "今年、姉は県の大会に<ruby>出場<rt>しゅつじょう</rt></ruby>します。",
+            "translation": "Tahun ini, kakak perempuan saya akan mengikuti turnamen tingkat prefektur."
+          },
+          {
+            "kanji": "決勝で、地元のチームと強いチームが<ruby>対戦<rt>たいせん</rt></ruby>しました。",
+            "translation": "Di babak final, tim setempat bertanding melawan tim yang kuat."
+          },
+          {
+            "kanji": "後半に<ruby>得点<rt>とくてん</rt></ruby>して、チームは勝ちました。",
+            "translation": "Tim mencetak poin pada babak kedua dan menang."
+          },
+          {
+            "kanji": "<ruby>監督<rt>かんとく</rt></ruby>は、試合の前に選手たちへ作戦を説明しました。",
+            "translation": "Pelatih menjelaskan strategi kepada para pemain sebelum pertandingan."
+          },
+          {
+            "kanji": "試合に必要な<ruby>道具<rt>どうぐ</rt></ruby>は、前の日に準備しておきましょう。",
+            "translation": "Mari siapkan perlengkapan yang diperlukan untuk pertandingan sehari sebelumnya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "出場する dan 出演する",
+            "text": "出場する（しゅつじょうする）berarti menjadi peserta dalam pertandingan atau kompetisi. 出演する（しゅつえんする）berarti tampil sebagai pengisi acara, misalnya dalam drama atau program televisi."
+          },
+          {
+            "title": "対戦する",
+            "text": "対戦する（たいせんする）digunakan ketika dua pemain atau tim saling menjadi lawan. Biasanya diikuti dengan と, misalnya Aチームと対戦する."
+          },
+          {
+            "title": "監督",
+            "text": "Dalam olahraga, 監督（かんとく）berarti pelatih kepala. Dalam dunia film, kata yang sama juga berarti sutradara."
+          }
+        ]
+      },
+      {
+        "title": "Penjurian dan penghargaan",
+        "explanation": "Kelompok terakhir membahas proses menilai karya atau penampilan dan memberikan apresiasi. 審査する berarti memeriksa atau menilai berdasarkan kriteria, 審査員 adalah orang yang melakukan penilaian, dan 表彰する berarti memberikan penghargaan secara resmi.",
+        "focusWords": [
+          "審査する",
+          "審査員",
+          "表彰する",
+          "記念品",
+          "趣味"
+        ],
+        "collocations": [
+          {
+            "phrase": "作品を審査する",
+            "meaning": "menilai sebuah karya"
+          },
+          {
+            "phrase": "審査員を務める",
+            "meaning": "bertugas sebagai juri"
+          },
+          {
+            "phrase": "優秀な人を表彰する",
+            "meaning": "memberikan penghargaan kepada orang berprestasi"
+          },
+          {
+            "phrase": "記念品を受け取る",
+            "meaning": "menerima suvenir atau kenang-kenangan"
+          },
+          {
+            "phrase": "写真が趣味だ",
+            "meaning": "hobi saya adalah fotografi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "作品は、専門家の<ruby>審査員<rt>しんさいん</rt></ruby>によって<ruby>審査<rt>しんさ</rt></ruby>されます。",
+            "translation": "Karya-karya akan dinilai oleh para juri yang ahli."
+          },
+          {
+            "kanji": "審査員は、一つ一つの作品を丁寧に審査しました。",
+            "translation": "Para juri menilai setiap karya dengan cermat."
+          },
+          {
+            "kanji": "結果が決まったら、優秀な参加者を<ruby>表彰<rt>ひょうしょう</rt></ruby>します。",
+            "translation": "Setelah hasilnya ditetapkan, peserta yang berprestasi akan diberi penghargaan."
+          },
+          {
+            "kanji": "入賞した人には、小さな<ruby>記念品<rt>きねんひん</rt></ruby>をプレゼントします。",
+            "translation": "Orang yang memenangkan penghargaan akan diberi suvenir kecil."
+          },
+          {
+            "kanji": "写真を撮ることが私の<ruby>趣味<rt>しゅみ</rt></ruby>です。",
+            "translation": "Memotret adalah hobi saya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "審査する dan 表彰する",
+            "text": "審査する（しんさする）adalah proses menilai berdasarkan kriteria. 表彰する（ひょうしょうする）adalah tindakan memberikan penghargaan kepada orang atau kelompok yang dianggap berprestasi."
+          },
+          {
+            "title": "審査員",
+            "text": "審査員（しんさいん）adalah orang yang bertugas menilai karya, penampilan, atau peserta kompetisi."
+          },
+          {
+            "title": "記念品 dan 趣味",
+            "text": "記念品（きねんひん）adalah benda yang diberikan atau disimpan sebagai kenang-kenangan. 趣味（しゅみ）adalah kegiatan yang dilakukan karena disukai pada waktu luang."
+          }
+        ]
+      }
+    ]
   }
 ]
