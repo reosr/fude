@@ -19477,7 +19477,7 @@
             "translation": "Di negara bagian ini, parlemen dijalankan oleh wakil-wakil yang dipilih warga."
           },
           {
-            "kanji": "民主主義という主義のもとで、国民が政治に参加する。",
+            "kanji": "民主主義のもとで、国民が政治に参加する。",
             "translation": "Di bawah prinsip demokrasi, warga negara ikut berpartisipasi dalam politik."
           },
           {
@@ -19743,6 +19743,10 @@
           {
             "kanji": "有名な女優が出演する映画を、家族と一緒に見に行った。",
             "translation": "Saya pergi menonton film yang dibintangi aktris terkenal bersama keluarga."
+          },
+          {
+            "kanji": "兄は大学を卒業してから上京し、会社で働き始めた。",
+            "translation": "Kakak laki-laki saya pergi ke Tokyo setelah lulus dari universitas, lalu mulai bekerja di sebuah perusahaan."
           }
         ],
         "usageNotes": [
@@ -21414,8 +21418,8 @@
             "translation": "Sebuah cabang bank baru dibuka di depan stasiun kota ini."
           },
           {
-            "kanji": "このホテルは、宿泊客に丁寧なサービスをしている。",
-            "translation": "Hotel ini memberikan layanan yang ramah kepada para tamu."
+            "kanji": "この店では、誕生日の客にデザートをサービスしている。",
+            "translation": "Di toko ini, pelanggan yang berulang tahun mendapat hidangan penutup gratis."
           }
         ],
         "usageNotes": [
@@ -21668,8 +21672,8 @@
             "translation": "Di wilayah ini, banyak orang bekerja di bidang pertanian."
           },
           {
-            "kanji": "裁判所は集められた証拠をもとに、事件を裁判する。",
-            "translation": "Pengadilan mengadili perkara berdasarkan bukti-bukti yang telah dikumpulkan."
+            "kanji": "この事件を裁判するには、さらに証拠が必要だ。",
+            "translation": "Untuk mengadili perkara ini, masih diperlukan bukti tambahan."
           },
           {
             "kanji": "大統領は国民に向けて、新しい方針を発表した。",
@@ -22242,7 +22246,7 @@
       {
         "kanji": "郵便受け",
         "kana": "ゆうびんうけ",
-        "romaji": "yuubinuke",
+        "romaji": "yuubin'uke",
         "meaning": "kotak surat"
       },
       {
