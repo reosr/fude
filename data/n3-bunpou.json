@@ -27039,5 +27039,588 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 28,
+    "level": "N3",
+    "title": "Kosakata N3 20: Lingkungan, Energi, dan Bencana Alam",
+    "tips": "Bab ini membahas pencemaran, penghematan sumber daya, perubahan iklim, bencana alam, evakuasi, serta pembangkit listrik. Perhatikan perbedaan <b>廃棄物</b> (limbah), <b>ごみ</b> (sampah sehari-hari), <b>復旧する</b> (memulihkan fungsi/fasilitas), dan <b>復興する</b> (membangun kembali kehidupan masyarakat). Kata kerja baru seperti <b>避難する</b>, <b>節電する</b>, <b>分別する</b>, dan <b>回収する</b> juga dimasukkan.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "汚染",
+        "kana": "おせん",
+        "romaji": "osen",
+        "meaning": "pencemaran; polusi"
+      },
+      {
+        "kanji": "大気汚染",
+        "kana": "たいきおせん",
+        "romaji": "taiki osen",
+        "meaning": "pencemaran udara"
+      },
+      {
+        "kanji": "水質汚染",
+        "kana": "すいしつおせん",
+        "romaji": "suishitsu osen",
+        "meaning": "pencemaran kualitas air"
+      },
+      {
+        "kanji": "廃棄物",
+        "kana": "はいきぶつ",
+        "romaji": "haikibutsu",
+        "meaning": "limbah; bahan buangan"
+      },
+      {
+        "kanji": "ごみ",
+        "kana": "ごみ",
+        "romaji": "gomi",
+        "meaning": "sampah"
+      },
+      {
+        "kanji": "再利用",
+        "kana": "さいりよう",
+        "romaji": "sairiyou",
+        "meaning": "penggunaan kembali; pemanfaatan ulang"
+      },
+      {
+        "kanji": "節約",
+        "kana": "せつやく",
+        "romaji": "setsuyaku",
+        "meaning": "penghematan"
+      },
+      {
+        "kanji": "二酸化炭素",
+        "kana": "にさんかたんそ",
+        "romaji": "nisankatanso",
+        "meaning": "karbon dioksida"
+      },
+      {
+        "kanji": "排出量",
+        "kana": "はいしゅつりょう",
+        "romaji": "haishutsuryou",
+        "meaning": "jumlah emisi; volume yang dikeluarkan"
+      },
+      {
+        "kanji": "温暖化",
+        "kana": "おんだんか",
+        "romaji": "ondanka",
+        "meaning": "pemanasan; peningkatan suhu"
+      },
+      {
+        "kanji": "地球温暖化",
+        "kana": "ちきゅうおんだんか",
+        "romaji": "chikyuu ondanka",
+        "meaning": "pemanasan global"
+      },
+      {
+        "kanji": "異常気象",
+        "kana": "いじょうきしょう",
+        "romaji": "ijou kishou",
+        "meaning": "cuaca ekstrem; fenomena cuaca tidak normal"
+      },
+      {
+        "kanji": "洪水",
+        "kana": "こうずい",
+        "romaji": "kouzui",
+        "meaning": "banjir"
+      },
+      {
+        "kanji": "津波",
+        "kana": "つなみ",
+        "romaji": "tsunami",
+        "meaning": "tsunami"
+      },
+      {
+        "kanji": "火山",
+        "kana": "かざん",
+        "romaji": "kazan",
+        "meaning": "gunung berapi"
+      },
+      {
+        "kanji": "噴火",
+        "kana": "ふんか",
+        "romaji": "funka",
+        "meaning": "letusan gunung berapi"
+      },
+      {
+        "kanji": "避難する",
+        "kana": "ひなんする",
+        "romaji": "hinan suru",
+        "meaning": "mengungsi; menyelamatkan diri ke tempat aman"
+      },
+      {
+        "kanji": "避難所",
+        "kana": "ひなんじょ",
+        "romaji": "hinanjo",
+        "meaning": "tempat pengungsian"
+      },
+      {
+        "kanji": "救援",
+        "kana": "きゅうえん",
+        "romaji": "kyuuen",
+        "meaning": "bantuan; pertolongan darurat"
+      },
+      {
+        "kanji": "復旧する",
+        "kana": "ふっきゅうする",
+        "romaji": "fukkyuu suru",
+        "meaning": "memulihkan; mengembalikan ke keadaan semula"
+      },
+      {
+        "kanji": "復興する",
+        "kana": "ふっこうする",
+        "romaji": "fukkou suru",
+        "meaning": "membangun kembali; memulihkan kehidupan masyarakat"
+      },
+      {
+        "kanji": "発電",
+        "kana": "はつでん",
+        "romaji": "hatsuden",
+        "meaning": "pembangkit listrik; produksi listrik"
+      },
+      {
+        "kanji": "電力",
+        "kana": "でんりょく",
+        "romaji": "denryoku",
+        "meaning": "tenaga listrik; daya listrik"
+      },
+      {
+        "kanji": "太陽光",
+        "kana": "たいようこう",
+        "romaji": "taiyoukou",
+        "meaning": "cahaya matahari; tenaga surya"
+      },
+      {
+        "kanji": "風力",
+        "kana": "ふうりょく",
+        "romaji": "fuuryoku",
+        "meaning": "tenaga angin"
+      },
+      {
+        "kanji": "発電所",
+        "kana": "はつでんしょ",
+        "romaji": "hatsudensho",
+        "meaning": "pembangkit listrik"
+      },
+      {
+        "kanji": "原子力",
+        "kana": "げんしりょく",
+        "romaji": "genshiryoku",
+        "meaning": "tenaga nuklir"
+      },
+      {
+        "kanji": "節電する",
+        "kana": "せつでんする",
+        "romaji": "setsuden suru",
+        "meaning": "menghemat penggunaan listrik"
+      },
+      {
+        "kanji": "分別する",
+        "kana": "ぶんべつする",
+        "romaji": "bunbetsu suru",
+        "meaning": "memilah; memisahkan berdasarkan jenis"
+      },
+      {
+        "kanji": "回収する",
+        "kana": "かいしゅうする",
+        "romaji": "kaishuu suru",
+        "meaning": "mengumpulkan kembali; mengambil untuk didaur ulang"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Pencemaran dan limbah",
+        "explanation": "Kelompok ini membahas masalah pencemaran lingkungan dan bahan buangan. 汚染 berarti pencemaran secara umum. 大気汚染 secara khusus adalah pencemaran udara, sedangkan 水質汚染 berkaitan dengan penurunan kualitas air. 廃棄物 berarti limbah atau bahan buangan, sementara ごみ adalah sampah dalam penggunaan sehari-hari.",
+        "focusWords": [
+          "汚染",
+          "大気汚染",
+          "水質汚染",
+          "廃棄物",
+          "ごみ"
+        ],
+        "collocations": [
+          {
+            "phrase": "環境汚染を防ぐ",
+            "meaning": "mencegah pencemaran lingkungan"
+          },
+          {
+            "phrase": "大気汚染が進む",
+            "meaning": "pencemaran udara semakin parah"
+          },
+          {
+            "phrase": "水質汚染の原因",
+            "meaning": "penyebab pencemaran kualitas air"
+          },
+          {
+            "phrase": "廃棄物を処理する",
+            "meaning": "mengolah limbah"
+          },
+          {
+            "phrase": "ごみを捨てる",
+            "meaning": "membuang sampah"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "工場から出る廃棄物を、安全に処理する必要があります。",
+            "translation": "Limbah yang dihasilkan pabrik perlu diolah dengan aman."
+          },
+          {
+            "kanji": "大気汚染を防ぐために、車の利用を減らしています。",
+            "translation": "Untuk mencegah pencemaran udara, penggunaan mobil sedang dikurangi."
+          },
+          {
+            "kanji": "汚染された水が、近くの川に流れ込んでいます。",
+            "translation": "Air yang tercemar sedang mengalir ke sungai di dekat sini."
+          },
+          {
+            "kanji": "水質汚染の原因を調べるために、川の水を確認しました。",
+            "translation": "Kami memeriksa air sungai untuk mencari penyebab pencemaran kualitas air."
+          },
+          {
+            "kanji": "ごみを決められた場所に出すことが大切です。",
+            "translation": "Penting untuk membuang sampah di tempat yang telah ditentukan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "汚染 dan 大気汚染",
+            "text": "汚染（おせん）adalah istilah umum untuk pencemaran. 大気汚染（たいきおせん）secara khusus berarti pencemaran udara."
+          },
+          {
+            "title": "廃棄物 dan ごみ",
+            "text": "廃棄物（はいきぶつ）lebih formal dan sering dipakai dalam konteks industri atau pengelolaan limbah. ごみ lebih umum untuk sampah sehari-hari."
+          }
+        ]
+      },
+      {
+        "title": "Penghematan sumber daya dan pemanasan global",
+        "explanation": "Kelompok ini membahas cara mengurangi penggunaan sumber daya dan dampaknya terhadap iklim. 再利用 berarti memakai kembali barang atau bahan. 節約 adalah penghematan, sedangkan 二酸化炭素 dan 排出量 sering muncul saat membicarakan emisi. 温暖化 berarti pemanasan, dan 地球温暖化 secara khusus merujuk pada pemanasan global.",
+        "focusWords": [
+          "再利用",
+          "節約",
+          "二酸化炭素",
+          "排出量",
+          "温暖化",
+          "地球温暖化"
+        ],
+        "collocations": [
+          {
+            "phrase": "資源を再利用する",
+            "meaning": "menggunakan kembali sumber daya"
+          },
+          {
+            "phrase": "電気を節約する",
+            "meaning": "menghemat listrik"
+          },
+          {
+            "phrase": "二酸化炭素を減らす",
+            "meaning": "mengurangi karbon dioksida"
+          },
+          {
+            "phrase": "排出量を調べる",
+            "meaning": "memeriksa jumlah emisi"
+          },
+          {
+            "phrase": "地球温暖化を防ぐ",
+            "meaning": "mencegah pemanasan global"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "使わなくなった物を再利用すれば、ごみを減らせます。",
+            "translation": "Jika barang yang sudah tidak digunakan dipakai kembali, jumlah sampah dapat dikurangi."
+          },
+          {
+            "kanji": "電気や水を節約することは、大切な取り組みの一つです。",
+            "translation": "Menghemat listrik dan air merupakan salah satu upaya yang penting."
+          },
+          {
+            "kanji": "二酸化炭素の排出量を減らすために、車の利用を見直しています。",
+            "translation": "Penggunaan mobil sedang ditinjau kembali untuk mengurangi jumlah emisi karbon dioksida."
+          },
+          {
+            "kanji": "地球温暖化が進むと、気温が高くなると言われています。",
+            "translation": "Dikatakan bahwa suhu udara akan meningkat seiring berlanjutnya pemanasan global."
+          },
+          {
+            "kanji": "温暖化の影響で、冬の気温も変わってきました。",
+            "translation": "Akibat pemanasan, suhu pada musim dingin juga mulai berubah."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "再利用",
+            "text": "再利用（さいりよう）berarti menggunakan kembali barang atau bahan, sehingga tidak langsung dibuang setelah satu kali digunakan."
+          },
+          {
+            "title": "温暖化 dan 地球温暖化",
+            "text": "温暖化（おんだんか）berarti proses pemanasan secara umum. 地球温暖化（ちきゅうおんだんか）secara khusus berarti peningkatan suhu rata-rata bumi."
+          }
+        ]
+      },
+      {
+        "title": "Cuaca ekstrem dan bencana alam",
+        "explanation": "Kosakata ini digunakan untuk menjelaskan kondisi cuaca yang tidak biasa dan bencana alam. 異常気象 adalah fenomena cuaca yang menyimpang dari keadaan normal. 洪水 berarti banjir, 津波 adalah tsunami, 火山 adalah gunung berapi, dan 噴火 berarti letusan gunung berapi.",
+        "focusWords": [
+          "異常気象",
+          "洪水",
+          "津波",
+          "火山",
+          "噴火"
+        ],
+        "collocations": [
+          {
+            "phrase": "異常気象が続く",
+            "meaning": "cuaca ekstrem terus berlangsung"
+          },
+          {
+            "phrase": "洪水が発生する",
+            "meaning": "banjir terjadi"
+          },
+          {
+            "phrase": "津波に備える",
+            "meaning": "bersiap menghadapi tsunami"
+          },
+          {
+            "phrase": "火山の近く",
+            "meaning": "dekat gunung berapi"
+          },
+          {
+            "phrase": "火山が噴火する",
+            "meaning": "gunung berapi meletus"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "異常気象が続き、農作物に大きな影響が出ています。",
+            "translation": "Cuaca ekstrem terus berlangsung dan memberikan dampak besar terhadap hasil pertanian."
+          },
+          {
+            "kanji": "大雨のため、町の一部で洪水が発生しました。",
+            "translation": "Akibat hujan deras, banjir terjadi di sebagian wilayah kota."
+          },
+          {
+            "kanji": "海の近くでは、津波に備えて避難の方法を確認します。",
+            "translation": "Di dekat laut, cara evakuasi diperiksa sebagai persiapan menghadapi tsunami."
+          },
+          {
+            "kanji": "この地域には火山があり、ときどき噴火します。",
+            "translation": "Di daerah ini terdapat gunung berapi yang sesekali meletus."
+          },
+          {
+            "kanji": "火山が噴火した場合は、安全な場所へ移動してください。",
+            "translation": "Jika gunung berapi meletus, silakan berpindah ke tempat yang aman."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "異常気象",
+            "text": "異常気象（いじょうきしょう）digunakan untuk kondisi cuaca yang berbeda secara mencolok dari pola normal, misalnya suhu yang tidak biasa atau hujan ekstrem."
+          },
+          {
+            "title": "火山 dan 噴火",
+            "text": "火山（かざん）adalah gunung berapi. 噴火（ふんか）adalah peristiwa keluarnya material dari gunung berapi."
+          }
+        ]
+      },
+      {
+        "title": "Evakuasi dan pemulihan setelah bencana",
+        "explanation": "Kelompok ini berisi kosakata yang sering digunakan dalam pemberitahuan bencana dan berita pemulihan wilayah. 避難する berarti mengungsi ke tempat aman, 避難所 adalah tempat pengungsian, dan 救援 berarti bantuan darurat. 復旧する berfokus pada pemulihan fasilitas atau keadaan agar kembali berfungsi, sedangkan 復興する lebih luas, yaitu membangun kembali kehidupan dan kegiatan masyarakat.",
+        "focusWords": [
+          "避難する",
+          "避難所",
+          "救援",
+          "復旧する",
+          "復興する"
+        ],
+        "collocations": [
+          {
+            "phrase": "安全な場所へ避難する",
+            "meaning": "mengungsi ke tempat aman"
+          },
+          {
+            "phrase": "避難所を開設する",
+            "meaning": "membuka tempat pengungsian"
+          },
+          {
+            "phrase": "救援物資を送る",
+            "meaning": "mengirim bantuan darurat"
+          },
+          {
+            "phrase": "道路を復旧する",
+            "meaning": "memulihkan jalan"
+          },
+          {
+            "phrase": "地域の復興を進める",
+            "meaning": "melanjutkan pemulihan wilayah"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "危険を感じたら、すぐに避難してください。",
+            "translation": "Jika merasa berada dalam bahaya, segera mengungsi."
+          },
+          {
+            "kanji": "避難所では、水や食料が用意されています。",
+            "translation": "Di tempat pengungsian, air dan bahan makanan telah disediakan."
+          },
+          {
+            "kanji": "災害の後、各地から救援物資が届きました。",
+            "translation": "Setelah bencana, bantuan darurat tiba dari berbagai daerah."
+          },
+          {
+            "kanji": "壊れた道路を復旧するために、多くの人が働いています。",
+            "translation": "Banyak orang bekerja untuk memulihkan jalan yang rusak."
+          },
+          {
+            "kanji": "町の人々が協力して、被災地の復興を進めています。",
+            "translation": "Warga kota bekerja sama untuk melanjutkan pemulihan daerah yang terdampak bencana."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "避難する dan 避難所",
+            "text": "避難する（ひなんする）adalah tindakan berpindah ke tempat aman. 避難所（ひなんじょ）adalah tempat yang digunakan untuk berlindung sementara."
+          },
+          {
+            "title": "復旧する dan 復興する",
+            "text": "復旧する（ふっきゅうする）berfokus pada pemulihan fungsi atau kondisi, seperti jalan dan listrik. 復興する（ふっこうする）mencakup pembangunan kembali wilayah dan kehidupan masyarakat setelah bencana."
+          }
+        ]
+      },
+      {
+        "title": "Pembangkit listrik dan sumber energi",
+        "explanation": "Kelompok ini membahas produksi dan sumber tenaga listrik. 発電 berarti menghasilkan listrik, 電力 berarti tenaga listrik, dan 発電所 adalah fasilitas tempat listrik dihasilkan. 太陽光 dan 風力 digunakan sebagai sumber energi, sedangkan 原子力 berkaitan dengan tenaga nuklir.",
+        "focusWords": [
+          "発電",
+          "電力",
+          "太陽光",
+          "風力",
+          "発電所",
+          "原子力"
+        ],
+        "collocations": [
+          {
+            "phrase": "発電を行う",
+            "meaning": "melakukan pembangkitan listrik"
+          },
+          {
+            "phrase": "太陽光を利用する",
+            "meaning": "memanfaatkan tenaga surya"
+          },
+          {
+            "phrase": "風力発電",
+            "meaning": "pembangkit listrik tenaga angin"
+          },
+          {
+            "phrase": "発電所を建設する",
+            "meaning": "membangun pembangkit listrik"
+          },
+          {
+            "phrase": "原子力を利用する",
+            "meaning": "memanfaatkan tenaga nuklir"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この発電所では、太陽光を使って電力を作っています。",
+            "translation": "Pembangkit listrik ini menghasilkan tenaga listrik dengan memanfaatkan sinar matahari."
+          },
+          {
+            "kanji": "風力を利用した発電は、天気によって量が変わります。",
+            "translation": "Produksi listrik yang memanfaatkan tenaga angin berubah sesuai cuaca."
+          },
+          {
+            "kanji": "電力が足りないときは、別の発電所から電気を送ります。",
+            "translation": "Saat tenaga listrik tidak mencukupi, listrik dikirim dari pembangkit lain."
+          },
+          {
+            "kanji": "原子力による発電について、町で話し合いが行われました。",
+            "translation": "Pembahasan mengenai pembangkitan listrik dengan tenaga nuklir telah diadakan di kota."
+          },
+          {
+            "kanji": "発電の方法を選ぶときは、安全性も考える必要があります。",
+            "translation": "Saat memilih metode pembangkitan listrik, aspek keselamatan juga perlu dipertimbangkan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "発電 dan 電力",
+            "text": "発電（はつでん）adalah kegiatan menghasilkan listrik. 電力（でんりょく）adalah tenaga atau daya listrik yang dihasilkan dan digunakan."
+          },
+          {
+            "title": "太陽光 dan 風力",
+            "text": "太陽光（たいようこう）adalah cahaya matahari yang dapat dimanfaatkan sebagai sumber energi. 風力（ふうりょく）adalah tenaga dari angin."
+          }
+        ]
+      },
+      {
+        "title": "Pemilahan sampah dan penghematan listrik",
+        "explanation": "Kelompok terakhir berisi tindakan yang dapat dilakukan dalam kehidupan sehari-hari. 節電する berarti mengurangi pemakaian listrik. 分別する berarti memilah sampah berdasarkan jenisnya, sedangkan 回収する berarti mengumpulkan kembali barang atau bahan agar dapat dikelola atau dimanfaatkan ulang.",
+        "focusWords": [
+          "節電する",
+          "分別する",
+          "回収する",
+          "再利用",
+          "ごみ"
+        ],
+        "collocations": [
+          {
+            "phrase": "電気を節電する",
+            "meaning": "menghemat penggunaan listrik"
+          },
+          {
+            "phrase": "ごみを分別する",
+            "meaning": "memilah sampah"
+          },
+          {
+            "phrase": "古い製品を回収する",
+            "meaning": "mengumpulkan kembali produk lama"
+          },
+          {
+            "phrase": "資源を再利用する",
+            "meaning": "memanfaatkan kembali sumber daya"
+          },
+          {
+            "phrase": "ごみの量を減らす",
+            "meaning": "mengurangi jumlah sampah"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "使わない部屋の電気を消して、節電するようにしています。",
+            "translation": "Saya membiasakan diri menghemat listrik dengan mematikan lampu di kamar yang tidak digunakan."
+          },
+          {
+            "kanji": "ごみを分別して、決められた日に出してください。",
+            "translation": "Silakan pilah sampah dan buang pada hari yang telah ditentukan."
+          },
+          {
+            "kanji": "市は古い家電製品を回収しています。",
+            "translation": "Pemerintah kota sedang mengumpulkan kembali peralatan elektronik rumah tangga yang lama."
+          },
+          {
+            "kanji": "回収したびんや紙は、再利用されます。",
+            "translation": "Botol dan kertas yang telah dikumpulkan akan digunakan kembali."
+          },
+          {
+            "kanji": "資源を無駄にしないために、ごみの量を減らしましょう。",
+            "translation": "Mari kurangi jumlah sampah agar sumber daya tidak terbuang sia-sia."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "節電する dan 節約する",
+            "text": "節電する（せつでんする）secara khusus berarti menghemat listrik. 節約する（せつやくする）lebih luas, misalnya menghemat air, uang, waktu, atau bahan bakar."
+          },
+          {
+            "title": "分別する dan 回収する",
+            "text": "分別する（ぶんべつする）adalah memilah berdasarkan kategori. 回収する（かいしゅうする）adalah mengumpulkan barang atau bahan yang sudah digunakan."
+          }
+        ]
+      }
+    ]
   }
 ]
