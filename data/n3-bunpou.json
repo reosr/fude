@@ -23857,9 +23857,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menjalani operasi",
-            "formula": "[Pelaku/topik] は + [Objek] を + 受ける。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 受ける di akhir.",
+            "title": "Menjalani operasi",
+            "formula": "[Pasien] は + [Dokter/rumah sakit] から + 手術（しゅじゅつ／operasi）を + 受ける（うける／menjalani atau menerima）。",
+            "explanation": "は memperkenalkan pasien. から dapat menunjukkan pihak atau tenaga medis yang melakukan tindakan, sedangkan を menandai tindakan medis yang dijalani. 手術を受ける berarti menjalani operasi.",
             "sourcePhrase": "手術を受ける"
           }
         ]
@@ -23912,10 +23912,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menjalankan usaha pertanian",
-            "formula": "[Pelaku/topik] は + [Objek] を + 営む。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 営む di akhir.",
-            "sourcePhrase": "農家を営む"
+            "title": "Menjalankan usaha pertanian",
+            "formula": "[Pelaku/petani] は + 農業（のうぎょう／pertanian）を + 営む（いとなむ／menjalankan usaha）。",
+            "explanation": "は memperkenalkan orang yang menjalankan usaha. を menandai bidang usaha yang dikelola. 営む（いとなむ／menjalankan atau mengelola usaha） digunakan untuk kegiatan usaha seperti pertanian atau bisnis. Ungkapan yang tepat adalah 農業を営む, bukan 農家を営む.",
+            "sourcePhrase": "農業を営む"
           }
         ]
       },
@@ -23998,9 +23998,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "pemandangan teluk",
-            "formula": "[Kata benda 1] の + [Kata benda 2]。",
-            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "title": "Menyatakan pemandangan teluk",
+            "formula": "湾（わん／teluk）の + 景色（けしき／pemandangan）。",
+            "explanation": "の menghubungkan dua kata benda. 湾（わん／teluk） menerangkan lokasi, sedangkan 景色（けしき／pemandangan） menyatakan hal yang dilihat. 湾の景色 berarti pemandangan teluk.",
             "sourcePhrase": "湾の景色"
           }
         ]
@@ -24106,9 +24106,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menyisakan makanan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 残す。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 残す di akhir.",
+            "title": "Menyisakan makanan",
+            "formula": "[Pelaku] は + 料理（りょうり／masakan）を + 残す（のこす／menyisakan）。",
+            "explanation": "は memperkenalkan orang yang melakukan tindakan. を menandai makanan atau masakan yang disisakan. 残す（のこす／menyisakan） adalah kata kerja transitif; bandingkan dengan 残る（のこる／tertinggal）.",
             "sourcePhrase": "料理を残す"
           }
         ]
@@ -24183,9 +24183,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "tersenyum dengan lembut",
-            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 微笑む。",
-            "explanation": "微笑む menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "title": "Tersenyum dengan lembut",
+            "formula": "[Pelaku] は + [Pihak/hal yang ditanggapi] に + 優しく（やさしく／dengan lembut）+ 微笑む（ほほえむ／tersenyum）。",
+            "explanation": "は memperkenalkan orang yang tersenyum. に dapat menunjukkan orang yang menerima senyuman atau hal yang ditanggapi. 優しく（やさしく／dengan lembut） menerangkan cara tersenyum, sedangkan 微笑む（ほほえむ／tersenyum） menjadi kata kerja utama.",
             "sourcePhrase": "優しく微笑む"
           }
         ]
@@ -24242,9 +24242,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mengucapkan hinaan; membicarakan keburukan seseorang",
-            "formula": "[Pelaku/topik] は + [Objek] を + 言う。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 言う di akhir.",
+            "title": "Mengucapkan hinaan atau membicarakan keburukan orang",
+            "formula": "[Pelaku] は + [Orang yang dibicarakan] の + 悪口（わるぐち／hinaan atau keburukan seseorang）を + 言う（いう／mengatakan）。",
+            "explanation": "の menghubungkan orang yang dibicarakan dengan hinaan tentang dirinya. を menandai hal yang diucapkan. 言う（いう／mengatakan） menjadi kata kerja utama. Ungkapan 悪口を言う berarti mengatakan hal buruk tentang seseorang.",
             "sourcePhrase": "悪口を言う"
           }
         ]
@@ -24512,8 +24512,8 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan biaya yang diperlukan untuk suatu kegiatan",
-            "formula": "[Prosedur/kegiatan] に + [Biaya] が + かかる。",
-            "explanation": "に menandai kegiatan atau prosedur yang membutuhkan biaya, sedangkan が menandai biaya yang diperlukan. かかる berarti memerlukan atau memakan biaya/waktu."
+            "formula": "[Prosedur/kegiatan] に + 費用（ひよう／biaya） が + かかる（memerlukan atau memakan biaya）。",
+            "explanation": "に menandai kegiatan atau prosedur yang membutuhkan biaya. が menandai biaya yang diperlukan. 費用（ひよう／biaya）がかかる berarti kegiatan tersebut memerlukan biaya."
           }
         ]
       },
@@ -24592,9 +24592,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memeriksa stok",
-            "formula": "[Pelaku/topik] は + [Objek] を + 確認する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 確認する di akhir.",
+            "title": "Memeriksa stok barang",
+            "formula": "[Pelaku/petugas] は + 在庫（ざいこ／stok atau persediaan）を + 確認する（かくにんする／memeriksa atau memastikan）。",
+            "explanation": "は memperkenalkan orang yang melakukan pemeriksaan. を menandai stok yang diperiksa. 確認する（かくにんする／memeriksa atau memastikan） digunakan untuk memastikan jumlah atau kondisi persediaan.",
             "sourcePhrase": "在庫を確認する"
           }
         ]
@@ -24665,9 +24665,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "membeli produk",
-            "formula": "[Pelaku/topik] は + [Objek] を + 購入する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 購入する di akhir.",
+            "title": "Membeli produk",
+            "formula": "[Pembeli] は + 商品（しょうひん／produk atau barang dagangan）を + 購入する（こうにゅうする／membeli）。",
+            "explanation": "は memperkenalkan pembeli. を menandai produk yang dibeli. 購入する（こうにゅうする／membeli） lebih formal daripada 買う（かう／membeli） dan sering muncul dalam transaksi atau tulisan bisnis.",
             "sourcePhrase": "商品を購入する"
           }
         ]
@@ -24751,9 +24751,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menerima permohonan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 受け付ける。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 受け付ける di akhir.",
+            "title": "Menerima permohonan",
+            "formula": "[Loket/lembaga] は + [Permohonan/dokumen] を + 受け付ける（うけつける／menerima atau melayani）。",
+            "explanation": "は memperkenalkan loket atau lembaga yang menerima permohonan. を menandai dokumen atau permohonan yang diterima. 受け付ける（うけつける／menerima atau melayani） lazim dipakai untuk pendaftaran dan layanan administrasi.",
             "sourcePhrase": "申請を受け付ける"
           }
         ]
@@ -24806,9 +24806,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mentransfer ke rekening yang ditentukan",
-            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 振り込む。",
-            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 振り込む di akhir.",
+            "title": "Mentransfer uang ke rekening yang ditentukan",
+            "formula": "[Pengirim] は + 指定口座（していこうざ／rekening yang ditentukan）に + [Uang/biaya] を + 振り込む（ふりこむ／mentransfer）。",
+            "explanation": "は memperkenalkan pengirim. に menandai rekening tujuan, sedangkan を menandai uang yang dikirim. 振り込む（ふりこむ／mentransfer） digunakan untuk memasukkan uang ke rekening bank.",
             "sourcePhrase": "指定口座に振り込む"
           }
         ]
@@ -24870,9 +24870,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "membatalkan acara",
-            "formula": "[Pelaku/topik] は + [Objek] を + 中止する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 中止する di akhir.",
+            "title": "Membatalkan acara atau kegiatan",
+            "formula": "[Penyelenggara] は + [Acara/kegiatan] を + 中止する（ちゅうしする／membatalkan atau menghentikan）。",
+            "explanation": "は memperkenalkan pihak yang mengambil keputusan. を menandai acara atau kegiatan yang dihentikan. 中止する（ちゅうしする／membatalkan atau menghentikan） digunakan ketika kegiatan tidak jadi dilaksanakan atau dihentikan.",
             "sourcePhrase": "イベントを中止する"
           }
         ]
@@ -25143,9 +25143,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memeriksa tampilan layar",
-            "formula": "[Pelaku/topik] は + [Objek] を + 確認する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 確認する di akhir.",
+            "title": "Memeriksa tampilan layar",
+            "formula": "[Pengguna] は + 画面（がめん／layar）を + 確認する（かくにんする／memeriksa）。",
+            "explanation": "は memperkenalkan pengguna. を menandai layar atau tampilan yang diperiksa. 確認する（かくにんする／memeriksa atau memastikan） digunakan untuk mengecek informasi atau kondisi layar.",
             "sourcePhrase": "画面を確認する"
           }
         ]
@@ -25225,9 +25225,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "komunikasi menjadi tidak stabil",
-            "formula": "[Topik] は + [Subjek/keadaan] が + [Kata sifat-な] + に + なる。",
-            "explanation": "が menandai hal yang mengalami perubahan. Kata sifat-な menggunakan bentuk dasar sebelum に + なる untuk menyatakan perubahan keadaan.",
+            "title": "Menyatakan komunikasi menjadi tidak stabil",
+            "formula": "通信（つうしん／komunikasi）が + 不安定（ふあんてい／tidak stabil）に + なる（menjadi）。",
+            "explanation": "が menandai komunikasi yang mengalami perubahan. 不安定（ふあんてい／tidak stabil） adalah kata sifat-な; sebelum なる gunakan bentuk 不安定に. Pola [Kata Benda] が + [Kata Sifat-な] に + なる menyatakan perubahan keadaan.",
             "sourcePhrase": "通信が不安定になる"
           }
         ]
@@ -25293,9 +25293,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "perangkat mengalami kerusakan",
-            "formula": "[Topik] は + [Subjek/hal] が + 故障する。",
-            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "title": "Menyatakan perangkat mengalami kerusakan",
+            "formula": "[Topik/perangkat] は + 機器（きき／perangkat atau peralatan） が + 故障する（こしょうする／mengalami kerusakan）。",
+            "explanation": "は memperkenalkan perangkat yang dibicarakan. が menandai perangkat yang mengalami kerusakan. 故障する（こしょうする／mengalami kerusakan） digunakan untuk mesin, alat elektronik, dan peralatan.",
             "sourcePhrase": "機器が故障する"
           }
         ]
@@ -25379,9 +25379,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mencari informasi",
-            "formula": "[Pelaku/topik] は + [Objek] を + 検索する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 検索する di akhir.",
+            "title": "Mencari informasi",
+            "formula": "[Pengguna] は + 情報（じょうほう／informasi）を + 検索する（けんさくする／mencari）。",
+            "explanation": "は memperkenalkan orang yang mencari. を menandai informasi yang dicari. 検索する（けんさくする／mencari melalui pencarian） lazim digunakan untuk mencari informasi atau data dengan perangkat digital.",
             "sourcePhrase": "情報を検索する"
           }
         ]
@@ -25453,9 +25453,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menonton video",
-            "formula": "[Pelaku/topik] は + [Objek] を + 見る。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 見る di akhir.",
+            "title": "Menonton video",
+            "formula": "[Penonton] は + 映像（えいぞう／video atau rekaman visual）を + 見る（みる／melihat atau menonton）。",
+            "explanation": "は memperkenalkan orang yang menonton. を menandai video atau tayangan yang dilihat. 見る（みる／melihat atau menonton） menjadi kata kerja utama.",
             "sourcePhrase": "映像を見る"
           }
         ]
@@ -25523,9 +25523,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menyalakan komputer",
-            "formula": "[Pelaku/topik] は + [Objek] を + 起動する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 起動する di akhir.",
+            "title": "Menyalakan komputer atau menjalankan aplikasi",
+            "formula": "[Pengguna] は + [Perangkat/aplikasi] を + 起動する（きどうする／menyalakan atau menjalankan）。",
+            "explanation": "は memperkenalkan pengguna. を menandai perangkat atau aplikasi yang dijalankan. 起動する（きどうする／menyalakan atau menjalankan） dipakai untuk komputer, aplikasi, dan mesin.",
             "sourcePhrase": "パソコンを起動する"
           }
         ]
@@ -25791,9 +25791,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "festival budaya sekolah",
-            "formula": "[Kata benda 1] の + [Kata benda 2]。",
-            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "title": "Menyatakan festival budaya sekolah",
+            "formula": "学校（がっこう／sekolah）の + 文化祭（ぶんかさい／festival budaya）。",
+            "explanation": "の menghubungkan dua kata benda. 学校（がっこう／sekolah） menerangkan tempat atau penyelenggara, sedangkan 文化祭（ぶんかさい／festival budaya） menyebut acaranya.",
             "sourcePhrase": "学校の文化祭"
           }
         ]
@@ -25868,9 +25868,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "pekerjaan di dunia hiburan",
-            "formula": "[Kata benda 1] の + [Kata benda 2]。",
-            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "title": "Menyatakan pekerjaan di dunia hiburan",
+            "formula": "芸能（げいのう／dunia hiburan） の + 仕事（しごと／pekerjaan）。",
+            "explanation": "の menghubungkan dua kata benda. 芸能（げいのう／dunia hiburan） menerangkan bidang, sedangkan 仕事（しごと／pekerjaan） menyebut aktivitas atau profesinya.",
             "sourcePhrase": "芸能の仕事"
           }
         ]
@@ -25945,9 +25945,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memamerkan karya",
-            "formula": "[Pelaku/topik] は + [Objek] を + 展示する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 展示する di akhir.",
+            "title": "Memamerkan karya",
+            "formula": "[Museum/pelaku] は + 作品（さくひん／karya）を + 展示する（てんじする／memamerkan）。",
+            "explanation": "は memperkenalkan pihak yang memamerkan. を menandai karya yang ditampilkan. 展示する（てんじする／memamerkan） digunakan untuk karya seni, benda koleksi, dan produk di pameran.",
             "sourcePhrase": "作品を展示する"
           }
         ]
@@ -26023,8 +26023,8 @@
         "sentencePatterns": [
           {
             "title": "Menonton pertandingan di arena olahraga",
-            "formula": "[Tempat/arena] で + [Pertandingan] を + 観戦する。",
-            "explanation": "で menandai tempat kegiatan berlangsung, sedangkan を menandai pertandingan yang ditonton."
+            "formula": "[Tempat/arena] で + [Pertandingan/cabang olahraga] を + 観戦する（かんせんする／menonton pertandingan）。",
+            "explanation": "で menandai tempat kegiatan berlangsung. を menandai pertandingan yang ditonton. 観戦する（かんせんする／menonton pertandingan） khusus digunakan untuk menyaksikan pertandingan olahraga."
           }
         ]
       },
@@ -26098,9 +26098,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "ikut serta dalam turnamen",
-            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 出場する。",
-            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 出場する di akhir.",
+            "title": "Mengikuti turnamen",
+            "formula": "[Peserta/tim] は + [Turnamen/kompetisi] に + 出場する（しゅつじょうする／ikut bertanding）。",
+            "explanation": "は memperkenalkan peserta atau tim. に menandai turnamen yang diikuti. 出場する（しゅつじょうする／ikut bertanding atau tampil） digunakan untuk mengikuti kompetisi atau acara.",
             "sourcePhrase": "大会に出場する"
           }
         ]
@@ -26175,9 +26175,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menilai sebuah karya",
-            "formula": "[Pelaku/topik] は + [Objek] を + 審査する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 審査する di akhir.",
+            "title": "Menilai sebuah karya",
+            "formula": "[Juri/pihak penilai] は + 作品（さくひん／karya）を + 審査する（しんさする／menilai）。",
+            "explanation": "は memperkenalkan orang atau pihak yang menilai. を menandai karya yang dinilai. 審査する（しんさする／menilai atau memeriksa secara resmi） digunakan dalam lomba, seleksi, dan penilaian.",
             "sourcePhrase": "作品を審査する"
           }
         ]
