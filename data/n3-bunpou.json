@@ -11682,6 +11682,14 @@
             "kanji": "久しぶりに会った友人と、近況についてゆっくりおしゃべりした。",
             "translation": "Saya mengobrol santai tentang kabar terbaru dengan teman yang sudah lama tidak ditemui."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mencurahkan kasih sayang",
+            "formula": "[Pelaku/topik] は + [Objek] を + 注ぐ。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 注ぐ di akhir.",
+            "sourcePhrase": "愛情を注ぐ"
+          }
         ]
       },
       {
@@ -11723,6 +11731,14 @@
           {
             "kanji": "<ruby>川<rt>かわ</rt></ruby>を<ruby>汚染<rt>おせん</rt></ruby>しないように、ごみを<ruby>正<rt>ただ</rt></ruby>しく<ruby>処分<rt>しょぶん</rt></ruby>しましょう。",
             "translation": "Agar tidak mencemari sungai, mari buang sampah dengan benar."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "ditemukan ketidaknormalan",
+            "formula": "[Topik] は + [Subjek/hal] が + 見つかる。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "異常が見つかる"
           }
         ]
       },
@@ -11783,6 +11799,14 @@
           {
             "title": "油",
             "text": "油 dapat berarti minyak masak atau minyak secara umum. Maknanya ditentukan oleh konteks."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyetrika pakaian",
+            "formula": "[Pelaku/topik] は + [Objek] を + かける。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja かける di akhir.",
+            "sourcePhrase": "アイロンをかける"
           }
         ]
       },
@@ -11848,6 +11872,14 @@
             "title": "稲",
             "text": "稲 adalah tanaman padi yang masih tumbuh di sawah. Setelah dipanen dan menjadi beras, istilahnya berbeda."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "buih terbentuk",
+            "formula": "[Topik] は + [Subjek/hal] が + 立つ。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "泡が立つ"
+          }
         ]
       },
       {
@@ -11907,6 +11939,14 @@
           {
             "title": "鬼",
             "text": "鬼 merujuk pada makhluk dalam cerita rakyat Jepang, bukan selalu hantu."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "pergi bersama seluruh keluarga",
+            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 出かける。",
+            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 出かける di akhir.",
+            "sourcePhrase": "一家で出かける"
           }
         ]
       },
@@ -11976,6 +12016,14 @@
             "title": "演奏する",
             "text": "演奏する berarti memainkan alat musik atau membawakan karya musik. Untuk menyebut alat musik yang dimainkan, gunakan ～を演奏する。"
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyeberangi jalan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 横断する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 横断する di akhir.",
+            "sourcePhrase": "道路を横断する"
+          }
         ]
       },
       {
@@ -12038,6 +12086,14 @@
           {
             "title": "依頼",
             "text": "依頼 adalah permintaan yang biasanya cukup formal, misalnya bantuan atau pekerjaan yang diminta kepada orang lain."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "merasakan sakit",
+            "formula": "[Topik] は + [Subjek/hal] が + ある。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "痛みがある"
           }
         ]
       },
@@ -12106,6 +12162,14 @@
           {
             "title": "現れ",
             "text": "現れ adalah nomina yang berarti perwujudan atau tanda yang tampak. Kata kerja dasarnya adalah 現れる."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mengungkapkan perasaan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 表す。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 表す di akhir.",
+            "sourcePhrase": "気持ちを表す"
           }
         ]
       }
@@ -12648,6 +12712,14 @@
             "kanji": "その<ruby>教授<rt>きょうじゅ</rt></ruby>は長年、日本の歴史を研究している<ruby>学者<rt>がくしゃ</rt></ruby>です。",
             "translation": "Profesor itu adalah ilmuwan yang telah meneliti sejarah Jepang selama bertahun-tahun."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "melanjutkan proses belajar",
+            "formula": "[Pelaku/topik] は + [Objek] を + 続ける。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 続ける di akhir.",
+            "sourcePhrase": "学習を続ける"
+          }
         ]
       },
       {
@@ -12691,6 +12763,14 @@
           {
             "kanji": "金融に関するニュースを毎朝確認している。",
             "translation": "Saya memeriksa berita yang berkaitan dengan keuangan setiap pagi."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "harga naik",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "価格が上がる"
           }
         ]
       },
@@ -12759,6 +12839,14 @@
             "title": "局",
             "text": "局 sering muncul sebagai bagian dari kata seperti 放送局 (stasiun penyiaran), 郵便局 (kantor pos), dan 薬局 (apotek)."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "bekerja di perusahaan",
+            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 働く。",
+            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 働く di akhir.",
+            "sourcePhrase": "企業で働く"
+          }
         ]
       },
       {
@@ -12826,6 +12914,14 @@
             "title": "気の毒",
             "text": "気の毒 menyatakan rasa kasihan atau simpati kepada orang lain."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memantapkan tekad",
+            "formula": "[Pelaku/topik] は + [Objek] を + 決める。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 決める di akhir.",
+            "sourcePhrase": "覚悟を決める"
+          }
         ]
       },
       {
@@ -12890,6 +12986,14 @@
             "title": "帰宅",
             "text": "帰宅 berarti pulang ke rumah. Kata ini lebih formal daripada 帰る."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "pergi keluar",
+            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 外出する。",
+            "explanation": "外出する menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "sourcePhrase": "外出する"
+          }
         ]
       },
       {
@@ -12952,6 +13056,14 @@
           {
             "title": "株",
             "text": "株 dalam konteks ekonomi berarti saham. Dalam konteks lain, kanji ini dapat memiliki makna berbeda."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyimpan di brankas",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 保管する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 保管する di akhir.",
+            "sourcePhrase": "金庫に保管する"
           }
         ]
       },
@@ -13020,6 +13132,14 @@
             "title": "器用",
             "text": "器用 berarti terampil atau cekatan, terutama untuk pekerjaan yang membutuhkan ketelitian."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "pekerjaannya berat",
+            "formula": "[Topik] は + [Subjek/hal] が + [Kata sifat-い]。",
+            "explanation": "が menandai hal yang memiliki sifat atau keadaan tersebut; kata sifat-い berfungsi sebagai predikat.",
+            "sourcePhrase": "仕事がきつい"
+          }
         ]
       },
       {
@@ -13086,6 +13206,14 @@
           {
             "title": "行儀",
             "text": "行儀 berkaitan dengan tata krama dan perilaku yang dianggap sopan dalam situasi sosial."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memiliki pertanyaan atau keraguan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 持つ。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 持つ di akhir.",
+            "sourcePhrase": "疑問を持つ"
           }
         ]
       }
@@ -13627,6 +13755,14 @@
             "kanji": "まず費用を<ruby>計算<rt>けいさん</rt></ruby>してから、全体の計画を考えましょう。",
             "translation": "Mari hitung biayanya terlebih dahulu, lalu pikirkan rencana secara keseluruhan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menjelaskan secara konkret",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 説明する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 説明する di akhir.",
+            "sourcePhrase": "具体的に説明する"
+          }
         ]
       },
       {
@@ -13669,6 +13805,14 @@
           {
             "kanji": "彼は仕事を通じて、さまざまな人と<ruby>交際<rt>こうさい</rt></ruby>するようになった。",
             "translation": "Melalui pekerjaannya, dia mulai bergaul dengan berbagai macam orang."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mendengarkan ceramah",
+            "formula": "[Pelaku/topik] は + [Objek] を + 聞く。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 聞く di akhir.",
+            "sourcePhrase": "講演を聞く"
           }
         ]
       },
@@ -13723,6 +13867,14 @@
           {
             "title": "言語 dan 語学",
             "text": "言語 berarti bahasa sebagai sistem komunikasi. 語学 berarti studi atau pembelajaran bahasa."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mempelajari bahasa",
+            "formula": "[Pelaku/topik] は + [Objek] を + 学ぶ。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 学ぶ di akhir.",
+            "sourcePhrase": "言語を学ぶ"
           }
         ]
       },
@@ -13780,6 +13932,14 @@
           {
             "title": "装置",
             "text": "装置 adalah perangkat atau alat yang memiliki fungsi tertentu, sering dipakai dalam konteks teknis."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membangun jalan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 建設する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 建設する di akhir.",
+            "sourcePhrase": "道路を建設する"
           }
         ]
       },
@@ -13848,6 +14008,14 @@
             "title": "候補",
             "text": "候補 berarti calon atau kandidat. 候補者 umum digunakan untuk menyebut orang yang mencalonkan diri."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membahas di parlemen",
+            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 話し合う。",
+            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 話し合う di akhir.",
+            "sourcePhrase": "国会で話し合う"
+          }
         ]
       },
       {
@@ -13915,6 +14083,14 @@
             "title": "個人",
             "text": "個人 menekankan satu orang atau kepentingan pribadi."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membentuk kelompok",
+            "formula": "[Pelaku/topik] は + [Objek] を + 組む。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 組む di akhir.",
+            "sourcePhrase": "グループを組む"
+          }
         ]
       },
       {
@@ -13977,6 +14153,14 @@
           {
             "title": "小麦 dan 粉",
             "text": "小麦 berarti gandum, sedangkan 粉 berarti bubuk atau tepung. 小麦粉 berarti tepung terigu."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "asap keluar",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "煙が出る"
           }
         ]
       },
@@ -14044,6 +14228,14 @@
           {
             "title": "困難",
             "text": "困難 menunjukkan kesulitan yang cukup besar untuk diatasi."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "merasakan penderitaan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 感じる。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 感じる di akhir.",
+            "sourcePhrase": "苦痛を感じる"
           }
         ]
       }
@@ -14585,6 +14777,14 @@
             "kanji": "父は長い間、同じ<ruby>職業<rt>しょくぎょう</rt></ruby>で働き続けている。",
             "translation": "Ayah sudah lama terus bekerja di profesi yang sama."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memberikan tunjangan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 支給する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 支給する di akhir.",
+            "sourcePhrase": "手当を支給する"
+          }
         ]
       },
       {
@@ -14627,6 +14827,14 @@
           {
             "kanji": "健康を保つためには、<ruby>新鮮<rt>しんせん</rt></ruby>な食べ物と十分な<ruby>睡眠<rt>すいみん</rt></ruby>が大切です。",
             "translation": "Untuk menjaga kesehatan, makanan segar dan tidur yang cukup sangat penting."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "pendapat warga",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "住民の意見"
           }
         ]
       },
@@ -14693,6 +14901,14 @@
           {
             "title": "神経",
             "text": "神経 berarti saraf dan juga dapat dipakai dalam ungkapan yang berkaitan dengan kepekaan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menghirup oksigen",
+            "formula": "[Pelaku/topik] は + [Objek] を + 吸う。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 吸う di akhir.",
+            "sourcePhrase": "酸素を吸う"
           }
         ]
       },
@@ -14761,6 +14977,14 @@
             "title": "推薦",
             "text": "推薦 berarti rekomendasi. 推薦する digunakan ketika merekomendasikan seseorang atau sesuatu."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "melanjutkan ke universitas",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 進学する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 進学する di akhir.",
+            "sourcePhrase": "大学に進学する"
+          }
         ]
       },
       {
@@ -14814,6 +15038,14 @@
           {
             "title": "食物",
             "text": "食物 berarti makanan atau zat yang dimakan secara umum."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mengurangi konsumsi",
+            "formula": "[Pelaku/topik] は + [Objek] を + 減らす。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 減らす di akhir.",
+            "sourcePhrase": "消費を減らす"
           }
         ]
       },
@@ -14869,6 +15101,14 @@
           {
             "title": "宿泊",
             "text": "宿泊 berarti menginap atau tinggal sementara di tempat penginapan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "pendapat warga",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "住民の意見"
           }
         ]
       },
@@ -14928,6 +15168,14 @@
           {
             "title": "親友",
             "text": "親友 adalah teman yang sangat dekat atau sahabat karib."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "kehilangan kepercayaan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 失う。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 失う di akhir.",
+            "sourcePhrase": "信用を失う"
           }
         ]
       },
@@ -15008,6 +15256,14 @@
           {
             "title": "次第",
             "text": "次第 dapat berarti urutan atau keadaan; N次第で berarti bergantung pada N, sedangkan batang bentuk-ます + 次第 berarti segera setelah tindakan selesai."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "terlebih lagi ...",
+            "formula": "[Informasi pertama]。しかも + [Informasi tambahan]。",
+            "explanation": "しかも menambahkan informasi lain yang memperkuat atau menonjolkan informasi sebelumnya.",
+            "sourcePhrase": "しかも〜"
           }
         ]
       }
@@ -15549,6 +15805,14 @@
             "kanji": "今日は忙しい。それでも、約束した時間には必ず行きます。",
             "translation": "Hari ini saya sibuk. Meskipun begitu, saya pasti datang pada waktu yang sudah dijanjikan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "dengan kata lain, artinya ...",
+            "formula": "[Pernyataan]。すなわち + [Penjelasan ulang] + ということだ。",
+            "explanation": "すなわち memperkenalkan penjelasan ulang atau inti pernyataan sebelumnya. ということだ menandai arti atau kesimpulan yang dimaksud.",
+            "sourcePhrase": "すなわち〜ということだ"
+          }
         ]
       },
       {
@@ -15590,6 +15854,14 @@
           {
             "kanji": "食品を扱う場所では、いつも手や道具を<ruby>清潔<rt>せいけつ</rt></ruby>にしておきましょう。",
             "translation": "Di tempat yang menangani makanan, mari selalu menjaga kebersihan tangan dan peralatan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "jenis-jenis makhluk hidup",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "生物の種類"
           }
         ]
       },
@@ -15650,6 +15922,14 @@
             "title": "精神",
             "text": "精神 berkaitan dengan pikiran atau kondisi mental, berbeda dari 体 yang menunjuk tubuh."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "berkepribadian ceria",
+            "formula": "[Topik] は + [Subjek/hal] が + [Kata sifat-い]。",
+            "explanation": "が menandai hal yang memiliki sifat atau keadaan tersebut; kata sifat-い berfungsi sebagai predikat.",
+            "sourcePhrase": "性格が明るい"
+          }
         ]
       },
       {
@@ -15708,6 +15988,14 @@
           {
             "title": "世間",
             "text": "世間 dapat berarti masyarakat secara umum atau pandangan publik."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "pemerintah mengumumkan",
+            "formula": "[Topik] は + [Subjek/hal] が + 発表する。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "政府が発表する"
           }
         ]
       },
@@ -15776,6 +16064,14 @@
             "title": "それとも",
             "text": "それとも digunakan untuk menawarkan pilihan dalam pertanyaan. Jangan tertukar dengan それでも."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "karena itu, ...",
+            "formula": "[Masalah/keadaan]。そこで + [Tindakan atau solusi]。",
+            "explanation": "そこで memperkenalkan tindakan atau keputusan sebagai tanggapan terhadap keadaan sebelumnya.",
+            "sourcePhrase": "そこで、〜"
+          }
         ]
       },
       {
@@ -15839,6 +16135,14 @@
             "title": "底",
             "text": "底 adalah bagian paling bawah atau dasar, misalnya 箱の底."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "bersiap menghadapi bencana",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 備える。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 備える di akhir.",
+            "sourcePhrase": "災害に備える"
+          }
         ]
       },
       {
@@ -15901,6 +16205,14 @@
             "title": "そっと",
             "text": "そっと menjelaskan tindakan yang dilakukan dengan pelan atau tanpa menarik perhatian."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "tanaman tumbuh",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "植物が育つ"
+          }
         ]
       },
       {
@@ -15959,6 +16271,14 @@
           {
             "title": "相当",
             "text": "相当 dapat berarti cukup besar dalam tingkat atau kuantitas, atau sepadan dalam perbandingan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "waktu yang cukup lama",
+            "formula": "[Kata sifat-な] な + [Kata benda]。",
+            "explanation": "Kata sifat-な diikuti な ketika menerangkan kata benda.",
+            "sourcePhrase": "相当な時間"
           }
         ]
       }
@@ -16500,6 +16820,14 @@
             "kanji": "山の中では<ruby>通信<rt>つうしん</rt></ruby>が不安定になることがある。",
             "translation": "Di daerah pegunungan, komunikasi terkadang menjadi tidak stabil."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "perjalanan ke sekolah memakan waktu",
+            "formula": "[Kegiatan/tujuan] に + [Waktu/biaya] が + かかる。",
+            "explanation": "に menandai kegiatan atau tujuan yang membutuhkan sesuatu, sedangkan が menandai waktu atau biaya yang diperlukan.",
+            "sourcePhrase": "通学に時間がかかる"
+          }
         ]
       },
       {
@@ -16542,6 +16870,14 @@
           {
             "kanji": "地域の人々との<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>いを通じて、昔からの<ruby>伝統<rt>でんとう</rt></ruby>を学んだ。",
             "translation": "Melalui hubungan dengan warga setempat, saya mempelajari tradisi yang sudah ada sejak dahulu."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mulai bekerja atau menempati pekerjaan",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 就く。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 就く di akhir.",
+            "sourcePhrase": "仕事に就く"
           }
         ]
       },
@@ -16614,6 +16950,14 @@
             "title": "翼",
             "text": "翼 adalah sayap, terutama sayap burung atau pesawat."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "puncak gunung",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "山の頂上"
+          }
         ]
       },
       {
@@ -16668,6 +17012,14 @@
           {
             "title": "通り",
             "text": "通り dapat berarti jalan, atau 'sesuai dengan' pada pola 説明書の通りに."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mempertahankan sampai akhir",
+            "formula": "[Pelaku/topik] は + [Batas] まで + [Tempat/cara/sarana/kelompok] で + 通す。",
+            "explanation": "Setiap partikel menandai fungsi unsur sebelum kata kerja. Perhatikan urutannya pada frasa contoh, lalu letakkan kata kerja di akhir kalimat.",
+            "sourcePhrase": "最後まで通す"
           }
         ]
       },
@@ -16727,6 +17079,14 @@
             "title": "出会い",
             "text": "出会い menekankan peristiwa atau kesempatan pertemuan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "bergaul dengan teman",
+            "formula": "[Pelaku/topik] は + [Mitra/pihak] と + 付き合う。",
+            "explanation": "Partikel と menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 付き合う di akhir.",
+            "sourcePhrase": "友人と付き合う"
+          }
         ]
       },
       {
@@ -16785,6 +17145,14 @@
           {
             "title": "停留所",
             "text": "停留所 adalah tempat kendaraan umum berhenti, seperti halte bus atau trem."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membeli tiket berlangganan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 買う。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 買う di akhir.",
+            "sourcePhrase": "定期券を買う"
           }
         ]
       },
@@ -16849,6 +17217,14 @@
             "title": "投票",
             "text": "投票 adalah tindakan memberikan suara. 投票する digunakan untuk menyatakan berpartisipasi dalam pemungutan suara."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "surat elektronik",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "電子メール"
+          }
         ]
       },
       {
@@ -16907,6 +17283,14 @@
           {
             "title": "できれば",
             "text": "できれば berarti 'kalau memungkinkan'. Ungkapan ini membantu melembutkan permintaan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "sesuai dengan tujuan",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 適する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 適する di akhir.",
+            "sourcePhrase": "目的に適する"
           }
         ]
       }
@@ -17449,6 +17833,14 @@
             "kanji": "会議では全員で問題について<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>い、原因を<ruby>分析<rt>ぶんせき</rt></ruby>した。",
             "translation": "Dalam rapat, semua orang berdiskusi tentang masalah tersebut dan menganalisis penyebabnya."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mengukur waktu",
+            "formula": "[Pelaku/topik] は + [Objek] を + 計る。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 計る di akhir.",
+            "sourcePhrase": "時間を計る"
+          }
         ]
       },
       {
@@ -17491,6 +17883,14 @@
           {
             "kanji": "窓から見える山の<ruby>風景<rt>ふうけい</rt></ruby>が、部屋の<ruby>雰囲気<rt>ふんいき</rt></ruby>を明るくしている。",
             "translation": "Pemandangan gunung dari jendela membuat suasana ruangan terasa lebih cerah."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyangkal pendapat",
+            "formula": "[Pelaku/topik] は + [Objek] を + 否定する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 否定する di akhir.",
+            "sourcePhrase": "意見を否定する"
           }
         ]
       },
@@ -17555,6 +17955,14 @@
             "title": "離れる",
             "text": "離れる adalah bentuk intransitif: sesuatu atau seseorang menjauh atau terpisah."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "melepaskan tangan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 放す。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 放す di akhir.",
+            "sourcePhrase": "手を放す"
+          }
         ]
       },
       {
@@ -17617,6 +18025,14 @@
           {
             "title": "含む",
             "text": "含む berarti mencakup atau mengandung. Bentuk 含まれる digunakan ketika sesuatu termasuk di dalamnya."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyingkat penjelasan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 省く。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 省く di akhir.",
+            "sourcePhrase": "説明を省く"
           }
         ]
       },
@@ -17685,6 +18101,14 @@
             "title": "不利",
             "text": "不利 berarti berada pada posisi yang kurang menguntungkan. Lawan katanya adalah 有利."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "lebarnya luas",
+            "formula": "[Topik] は + [Subjek/hal] が + [Kata sifat-い]。",
+            "explanation": "が menandai hal yang memiliki sifat atau keadaan tersebut; kata sifat-い berfungsi sebagai predikat.",
+            "sourcePhrase": "幅が広い"
+          }
         ]
       },
       {
@@ -17743,6 +18167,14 @@
           {
             "title": "風景 dan 雰囲気",
             "text": "風景 adalah pemandangan yang terlihat. 雰囲気 adalah suasana atau kesan yang dirasakan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "adegan penting",
+            "formula": "[Kata sifat-な] な + [Kata benda]。",
+            "explanation": "Kata sifat-な diikuti な ketika menerangkan kata benda.",
+            "sourcePhrase": "大切な場面"
           }
         ]
       },
@@ -17807,6 +18239,14 @@
             "title": "不正",
             "text": "不正 berarti tindakan yang tidak sah atau curang."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menemukan cara baru",
+            "formula": "[Pelaku/topik] は + [Objek] を + 発見する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 発見する di akhir.",
+            "sourcePhrase": "新しい方法を発見する"
+          }
         ]
       },
       {
@@ -17864,6 +18304,14 @@
           {
             "title": "びっくり",
             "text": "びっくり digunakan untuk reaksi terkejut. Bentuk umum: びっくりする."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menghabiskan waktu dengan santai",
+            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 過ごす。",
+            "explanation": "過ごす menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "sourcePhrase": "のんびり過ごす"
           }
         ]
       }
@@ -18405,6 +18853,14 @@
             "kanji": "会社は新しい店を開くために、スタッフを何人か<ruby>雇<rt>やと</rt></ruby>った。",
             "translation": "Perusahaan mempekerjakan beberapa staf untuk membuka toko baru."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mematuhi peraturan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 守る。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 守る di akhir.",
+            "sourcePhrase": "規則を守る"
+          }
         ]
       },
       {
@@ -18446,6 +18902,14 @@
           {
             "kanji": "<ruby>要<rt>よう</rt></ruby>するに、準備を早く始めれば問題を減らせるということです。",
             "translation": "Singkatnya, jika persiapan dimulai lebih awal, masalah dapat dikurangi."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "semakin sibuk",
+            "formula": "[Topik] は + [Kata sifat-い] く + なる。",
+            "explanation": "Kata sifat-い diubah menjadi bentuk 〜く sebelum なる untuk menyatakan perubahan keadaan.",
+            "sourcePhrase": "ますます忙しくなる"
           }
         ]
       },
@@ -18518,6 +18982,14 @@
             "title": "向かい",
             "text": "向かい menunjuk tempat yang berada tepat di seberang."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "sisi seberang",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "向かい側"
+          }
         ]
       },
       {
@@ -18576,6 +19048,14 @@
           {
             "title": "優勝",
             "text": "優勝 berarti menjadi juara atau memenangkan kejuaraan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memiliki daya tarik",
+            "formula": "[Topik] は + [Subjek/hal] が + ある。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "魅力がある"
           }
         ]
       },
@@ -18640,6 +19120,14 @@
             "title": "やがて",
             "text": "やがて berarti setelah beberapa waktu atau pada akhirnya."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "bersiap jika terjadi sesuatu",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 備える。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 備える di akhir.",
+            "sourcePhrase": "万一に備える"
+          }
         ]
       },
       {
@@ -18702,6 +19190,14 @@
           {
             "title": "用いる dan 使う",
             "text": "用いる berarti menggunakan dan bernuansa lebih formal daripada 使う."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memerintahkan suatu pekerjaan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 命じる。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 命じる di akhir.",
+            "sourcePhrase": "仕事を命じる"
           }
         ]
       },
@@ -18766,6 +19262,14 @@
           {
             "title": "物音",
             "text": "物音 adalah bunyi yang terdengar dari benda atau aktivitas, sering digunakan ketika sumber suaranya belum jelas."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menulis huruf",
+            "formula": "[Pelaku/topik] は + [Objek] を + 書く。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 書く di akhir.",
+            "sourcePhrase": "文字を書く"
           }
         ]
       },
@@ -18833,6 +19337,14 @@
           {
             "title": "有利",
             "text": "有利 berarti memiliki keuntungan atau berada di posisi yang menguntungkan, lawan dari 不利."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "alamnya melimpah",
+            "formula": "[Topik] は + [Bidang/hal] が + [Kata sifat-な] だ。",
+            "explanation": "が menandai hal yang memiliki sifat tersebut. Kata sifat-な menjelaskan keadaan atau karakteristik.",
+            "sourcePhrase": "自然が豊か"
           }
         ]
       }
@@ -19382,6 +19894,14 @@
             "kanji": "出身や考え方の違いを理由に、人を差別してはいけない。",
             "translation": "Kita tidak boleh mendiskriminasi orang karena perbedaan asal daerah atau cara berpikir."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membahas dalam sidang dewan",
+            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 話し合う。",
+            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 話し合う di akhir.",
+            "sourcePhrase": "議会で話し合う"
+          }
         ]
       },
       {
@@ -19423,6 +19943,14 @@
           {
             "kanji": "東京へ<ruby>上京<rt>じょうきょう</rt></ruby>したとき、初めて一人で生活を始めた。",
             "translation": "Ketika pergi ke Tokyo, saya mulai hidup mandiri untuk pertama kalinya."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menggubah musik untuk film",
+            "formula": "[Pelaku/topik] は + [Objek] を + 作曲する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 作曲する di akhir.",
+            "sourcePhrase": "映画音楽を作曲する"
           }
         ]
       },
@@ -19494,6 +20022,14 @@
             "title": "支配",
             "text": "支配 berarti menguasai atau mengendalikan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menghapus diskriminasi",
+            "formula": "[Pelaku/topik] は + [Objek] を + なくす。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja なくす di akhir.",
+            "sourcePhrase": "差別をなくす"
+          }
         ]
       },
       {
@@ -19560,6 +20096,14 @@
           {
             "title": "霜",
             "text": "霜 adalah embun beku yang terbentuk di permukaan benda saat suhu sangat rendah."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menanam tanaman pangan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 育てる。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 育てる di akhir.",
+            "sourcePhrase": "作物を育てる"
           }
         ]
       },
@@ -19628,6 +20172,14 @@
             "title": "章 dan 書物",
             "text": "章 adalah bab dalam buku. 書物 berarti buku atau karya tulis secara umum."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menggubah lagu",
+            "formula": "[Pelaku/topik] は + [Objek] を + 作曲する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 作曲する di akhir.",
+            "sourcePhrase": "曲を作曲する"
+          }
         ]
       },
       {
@@ -19690,6 +20242,14 @@
           {
             "title": "達する",
             "text": "達する berarti mencapai batas, tingkat, atau tujuan tertentu."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "waktu berlalu",
+            "formula": "[Topik] は + [Subjek/hal] が + 経つ。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "時間が経つ"
           }
         ]
       },
@@ -19758,6 +20318,14 @@
             "title": "恩",
             "text": "恩 berarti kebaikan atau bantuan yang diterima dari orang lain."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mematuhi tata krama",
+            "formula": "[Pelaku/topik] は + [Objek] を + 守る。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 守る di akhir.",
+            "sourcePhrase": "作法を守る"
+          }
         ]
       },
       {
@@ -19824,6 +20392,14 @@
           {
             "title": "たっぷり",
             "text": "たっぷり menyatakan jumlah yang melimpah atau lebih dari cukup."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "baiklah, mari kita mulai",
+            "formula": "さて、+ [Topik/kegiatan berikutnya]。",
+            "explanation": "さて digunakan untuk mengalihkan pembicaraan atau memulai tahap berikutnya.",
+            "sourcePhrase": "さて、始めましょう"
           }
         ]
       }
@@ -20366,6 +20942,14 @@
             "kanji": "チームの<ruby>仲間<rt>なかま</rt></ruby>と知恵を出し合って、問題を解決した。",
             "translation": "Kami saling menyumbangkan ide bersama rekan satu tim untuk menyelesaikan masalah."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "bertanggung jawab atas pekerjaan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 担当する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 担当する di akhir.",
+            "sourcePhrase": "仕事を担当する"
+          }
         ]
       },
       {
@@ -20408,6 +20992,14 @@
           {
             "kanji": "ところで、来週の予定はもう決まりましたか。",
             "translation": "Ngomong-ngomong, apakah jadwal minggu depan sudah ditentukan?"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "berbicara secara langsung",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "直接話す"
           }
         ]
       },
@@ -20472,6 +21064,14 @@
             "title": "土地",
             "text": "土地 berarti tanah atau lahan, sering dipakai dalam konteks lokasi dan kepemilikan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "toko yang berada di bawah tanah",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "地下にある店"
+          }
         ]
       },
       {
@@ -20529,6 +21129,14 @@
           {
             "title": "独身",
             "text": "独身 berarti belum menikah atau lajang, bukan berarti hidup sendirian."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menjadi seorang ayah",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + なる。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja なる di akhir.",
+            "sourcePhrase": "父親になる"
           }
         ]
       },
@@ -20597,6 +21205,14 @@
             "title": "何とか",
             "text": "何とか berarti berhasil dengan suatu cara atau upaya, meskipun situasinya sulit."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memeriksa isi",
+            "formula": "[Pelaku/topik] は + [Objek] を + 確認する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 確認する di akhir.",
+            "sourcePhrase": "内容を確認する"
+          }
         ]
       },
       {
@@ -20660,6 +21276,14 @@
             "title": "取れる",
             "text": "取れる dapat berarti terlepas, terambil, atau dapat diperoleh."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mendengarkan tanpa berbicara",
+            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 聞く。",
+            "explanation": "聞く menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "sourcePhrase": "黙って聞く"
+          }
         ]
       },
       {
@@ -20720,6 +21344,14 @@
           {
             "title": "入場",
             "text": "入場 berarti masuk ke tempat acara atau fasilitas. 入場券 adalah tiket masuk."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mobil bekas",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "中古の車"
           }
         ]
       },
@@ -20787,6 +21419,14 @@
           {
             "title": "願い dan 願う",
             "text": "願い adalah nomina 'keinginan/permohonan', sedangkan 願う adalah kata kerja 'berharap/memohon'."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "sesibuk apa pun",
+            "formula": "どんなに + [Kata sifat-い] + くても、[Kalimat utama]。",
+            "explanation": "どんなに ... くても berarti 'seberapa pun ...', lalu diikuti keadaan atau hasil yang tetap berlaku.",
+            "sourcePhrase": "どんなに忙しくても"
           }
         ]
       }
@@ -21327,6 +21967,14 @@
             "kanji": "この店では、カードだけでなく<ruby>現金<rt>げんきん</rt></ruby>でも支払うことができる。",
             "translation": "Di toko ini, pembayaran dapat dilakukan dengan uang tunai maupun kartu."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membayar dengan uang tunai",
+            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 支払う。",
+            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 支払う di akhir.",
+            "sourcePhrase": "現金で支払う"
+          }
         ]
       },
       {
@@ -21368,6 +22016,14 @@
           {
             "kanji": "朝から<ruby>咳<rt>せき</rt></ruby>が出るので、今日は家でゆっくり休むことにした。",
             "translation": "Karena sejak pagi saya batuk, hari ini saya memutuskan untuk beristirahat di rumah."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "guntur menggelegar",
+            "formula": "[Topik] は + [Subjek/hal] が + 鳴る。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "雷が鳴る"
           }
         ]
       },
@@ -21431,6 +22087,14 @@
             "title": "金額",
             "text": "金額 berarti jumlah uang tertentu, biasanya dipakai ketika membicarakan harga atau biaya."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membayar dengan uang tunai",
+            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 支払う。",
+            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 支払う di akhir.",
+            "sourcePhrase": "現金で支払う"
+          }
         ]
       },
       {
@@ -21489,6 +22153,14 @@
           {
             "title": "地平線",
             "text": "地平線 adalah garis cakrawala di daratan atau laut."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "guntur menggelegar",
+            "formula": "[Topik] は + [Subjek/hal] が + 鳴る。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "雷が鳴る"
           }
         ]
       },
@@ -21562,6 +22234,14 @@
             "title": "叱る",
             "text": "叱る berarti menegur atau memarahi seseorang karena tindakannya dianggap salah."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "bekas luka tertinggal",
+            "formula": "[Topik] は + [Subjek/hal] が + 残る。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "傷が残る"
+          }
         ]
       },
       {
@@ -21624,6 +22304,14 @@
           {
             "title": "材料",
             "text": "材料 adalah bahan yang digunakan untuk membuat sesuatu, baik bahan makanan maupun bahan pekerjaan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memotong bahan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 切る。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 切る di akhir.",
+            "sourcePhrase": "材料を切る"
           }
         ]
       },
@@ -21701,6 +22389,14 @@
             "title": "年寄り",
             "text": "年寄り adalah orang lanjut usia. Bentuk yang lebih sopan dan umum adalah 年配の人 atau 高齢者."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "perdana menteri mengumumkan",
+            "formula": "[Topik] は + [Subjek/hal] が + 発表する。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "首相が発表する"
+          }
         ]
       },
       {
@@ -21763,6 +22459,14 @@
           {
             "title": "たまらない",
             "text": "たまらない dapat menegaskan perasaan yang sangat kuat, seperti keinginan atau rasa suka."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "sebenarnya ...",
+            "formula": "実は、+ [Fakta/kalimat utama]。",
+            "explanation": "実は dipakai untuk memperkenalkan informasi sebenarnya yang mungkin belum diketahui lawan bicara.",
+            "sourcePhrase": "実は〜"
           }
         ]
       }
@@ -22317,6 +23021,14 @@
             "title": "身長",
             "text": "身長 hanya mengacu pada tinggi badan seseorang, bukan ukuran atau tinggi suatu benda."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menggerakkan tubuh; beraktivitas fisik",
+            "formula": "[Pelaku/topik] は + [Objek] を + 動かす。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 動かす di akhir.",
+            "sourcePhrase": "身体を動かす"
+          }
         ]
       },
       {
@@ -22390,6 +23102,14 @@
             "title": "礼儀",
             "text": "礼儀（れいぎ）berarti tata krama atau sopan santun yang diharapkan dalam hubungan sosial."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "berkonsultasi dengan ibu",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 相談する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 相談する di akhir.",
+            "sourcePhrase": "母親に相談する"
+          }
         ]
       },
       {
@@ -22445,6 +23165,14 @@
           {
             "title": "歩道",
             "text": "歩道 adalah bagian jalan yang disediakan untuk pejalan kaki, berbeda dari 車道（しゃどう）yang digunakan kendaraan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyeberangi jalan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 横切る。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 横切る di akhir.",
+            "sourcePhrase": "道路を横切る"
           }
         ]
       },
@@ -22511,6 +23239,14 @@
             "title": "床",
             "text": "Dalam materi ini, 床 dibaca ゆか dan berarti lantai. Kanji 床 memiliki bacaan lain dalam kosakata tertentu, sehingga bacaannya harus mengikuti konteks."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memperbaiki pagar tembok",
+            "formula": "[Pelaku/topik] は + [Objek] を + 直す。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 直す di akhir.",
+            "sourcePhrase": "塀を直す"
+          }
         ]
       },
       {
@@ -22575,6 +23311,14 @@
           {
             "title": "連想",
             "text": "連想（れんそう）berarti menghubungkan suatu kata, gambar, atau hal dengan sesuatu yang terlintas dalam pikiran."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mengunjungi perusahaan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 訪問する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 訪問する di akhir.",
+            "sourcePhrase": "会社を訪問する"
           }
         ]
       },
@@ -22685,6 +23429,14 @@
             "title": "設置する dan 点検する",
             "text": "設置する berarti memasang atau menempatkan peralatan/fasilitas. 点検する berarti memeriksa kondisinya untuk memastikan semuanya berfungsi dengan baik."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memandang dengan tatapan kosong",
+            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 眺める。",
+            "explanation": "眺める menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "sourcePhrase": "ぼんやり眺める"
+          }
         ]
       },
       {
@@ -22756,6 +23508,14 @@
           {
             "title": "背中 dan 背骨",
             "text": "背中 adalah bagian punggung yang terlihat dari luar. 背骨 adalah tulang belakang di dalam tubuh."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "leher terasa sakit",
+            "formula": "[Topik] は + [Subjek/hal] が + 痛む。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "首が痛む"
           }
         ]
       },
@@ -22832,6 +23592,14 @@
           {
             "title": "廊下 dan 階段",
             "text": "廊下 adalah lorong atau koridor di dalam bangunan. 階段 adalah rangkaian anak tangga untuk berpindah lantai."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "melepas sepatu di pintu masuk",
+            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana/kelompok] で + [Objek] を + 脱ぐ。",
+            "explanation": "で menandai tempat, cara, sarana, atau kelompok yang melakukan kegiatan; を menandai objek yang dikenai tindakan.",
+            "sourcePhrase": "玄関で靴を脱ぐ"
           }
         ]
       }
@@ -23093,6 +23861,14 @@
             "title": "手術",
             "text": "手術 berarti tindakan operasi atau pembedahan. Ungkapan yang umum adalah 手術を受ける (menjalani operasi) dan 手術をする (melakukan operasi)."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menjalani operasi",
+            "formula": "[Pelaku/topik] は + [Objek] を + 受ける。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 受ける di akhir.",
+            "sourcePhrase": "手術を受ける"
+          }
         ]
       },
       {
@@ -23139,6 +23915,14 @@
           {
             "title": "原",
             "text": "原（はら）berarti hamparan tanah terbuka atau padang. Kata ini juga muncul dalam nama tempat dan gabungan kata."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menjalankan usaha pertanian",
+            "formula": "[Pelaku/topik] は + [Objek] を + 営む。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 営む di akhir.",
+            "sourcePhrase": "農家を営む"
           }
         ]
       },
@@ -23217,6 +24001,14 @@
           {
             "title": "羽",
             "text": "羽（はね）dapat berarti bulu atau sayap burung. Dalam konteks penghitung, kanji 羽 juga memiliki penggunaan khusus sebagai penghitung hewan tertentu."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "pemandangan teluk",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "湾の景色"
           }
         ]
       },
@@ -23318,6 +24110,14 @@
             "title": "針",
             "text": "針（はり）berarti jarum jahit atau jarum jam. Ungkapan 針に糸を通す berarti memasukkan benang ke jarum."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyisakan makanan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 残す。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 残す di akhir.",
+            "sourcePhrase": "料理を残す"
+          }
         ]
       },
       {
@@ -23387,6 +24187,14 @@
             "title": "愉快",
             "text": "愉快（ゆかい）berarti menyenangkan atau menggembirakan. Sering dipakai untuk menggambarkan suasana, orang, atau pengalaman."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "tersenyum dengan lembut",
+            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 微笑む。",
+            "explanation": "微笑む menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "sourcePhrase": "優しく微笑む"
+          }
         ]
       },
       {
@@ -23437,6 +24245,14 @@
           {
             "title": "流行",
             "text": "流行（りゅうこう）berarti tren atau sesuatu yang sedang populer. Ungkapan 流行している berarti sedang menjadi tren."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mengucapkan hinaan; membicarakan keburukan seseorang",
+            "formula": "[Pelaku/topik] は + [Objek] を + 言う。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 言う di akhir.",
+            "sourcePhrase": "悪口を言う"
           }
         ]
       }
@@ -23699,6 +24515,14 @@
             "title": "口座 dan 残高",
             "text": "口座（こうざ）adalah rekening, sedangkan 残高（ざんだか）adalah jumlah uang yang masih tercatat di rekening tersebut."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membutuhkan biaya",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "費用がかかる"
+          }
         ]
       },
       {
@@ -23773,6 +24597,14 @@
             "title": "契約",
             "text": "契約（けいやく）adalah perjanjian yang disepakati oleh pihak-pihak terkait. Ungkapan umum: 契約を結ぶ dan 契約を解約する."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memeriksa stok",
+            "formula": "[Pelaku/topik] は + [Objek] を + 確認する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 確認する di akhir.",
+            "sourcePhrase": "在庫を確認する"
+          }
         ]
       },
       {
@@ -23837,6 +24669,14 @@
           {
             "title": "返金する",
             "text": "返金する（へんきんする）berfokus pada uang yang dikembalikan kepada pembeli atau pelanggan. Kata ini sering muncul bersama 代金（だいきん）."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membeli produk",
+            "formula": "[Pelaku/topik] は + [Objek] を + 購入する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 購入する di akhir.",
+            "sourcePhrase": "商品を購入する"
           }
         ]
       },
@@ -23916,6 +24756,14 @@
             "title": "取り消す dan 解約する",
             "text": "取り消す（とりけす）membatalkan pesanan atau reservasi tertentu. 解約する（かいやくする）mengakhiri hubungan kontrak atau langganan yang sedang berlaku."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menerima permohonan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 受け付ける。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 受け付ける di akhir.",
+            "sourcePhrase": "申請を受け付ける"
+          }
         ]
       },
       {
@@ -23962,6 +24810,14 @@
           {
             "title": "引き落とす",
             "text": "引き落とす（ひきおとす）berarti menarik atau mendebit uang dari rekening. Bentuk pasif 引き落とされる sering digunakan untuk tagihan otomatis."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mentransfer ke rekening yang ditentukan",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 振り込む。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 振り込む di akhir.",
+            "sourcePhrase": "指定口座に振り込む"
           }
         ]
       },
@@ -24018,6 +24874,14 @@
           {
             "title": "確保する dan 浪費する",
             "text": "確保する（かくほする）berarti memastikan sesuatu tersedia atau aman digunakan. 浪費する（ろうひする）berarti memakai uang, waktu, atau tenaga secara berlebihan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membatalkan acara",
+            "formula": "[Pelaku/topik] は + [Objek] を + 中止する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 中止する di akhir.",
+            "sourcePhrase": "イベントを中止する"
           }
         ]
       }
@@ -24284,6 +25148,14 @@
             "title": "設定",
             "text": "設定（せってい）adalah pengaturan yang dapat diubah, misalnya kecerahan layar, bahasa, atau jaringan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memeriksa tampilan layar",
+            "formula": "[Pelaku/topik] は + [Objek] を + 確認する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 確認する di akhir.",
+            "sourcePhrase": "画面を確認する"
+          }
         ]
       },
       {
@@ -24358,6 +25230,14 @@
             "title": "接続する",
             "text": "接続する（せつぞくする）berarti menghubungkan dua perangkat atau sistem. Pola yang umum adalah AをBに接続する."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "komunikasi menjadi tidak stabil",
+            "formula": "[Topik] は + [Subjek/keadaan] が + [Kata sifat-な] + に + なる。",
+            "explanation": "が menandai hal yang mengalami perubahan. Kata sifat-な menggunakan bentuk dasar sebelum に + なる untuk menyatakan perubahan keadaan.",
+            "sourcePhrase": "通信が不安定になる"
+          }
         ]
       },
       {
@@ -24417,6 +25297,14 @@
           {
             "title": "取り付ける dan 取り外す",
             "text": "取り付ける（とりつける）berarti memasang sesuatu pada tempatnya. 取り外す（とりはずす）berarti melepaskan sesuatu yang sebelumnya terpasang."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "perangkat mengalami kerusakan",
+            "formula": "[Topik] は + [Subjek/hal] が + 故障する。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "機器が故障する"
           }
         ]
       },
@@ -24496,6 +25384,14 @@
             "title": "共有する dan 削除する",
             "text": "共有する（きょうゆうする）berarti membagikan atau menggunakan sesuatu secara bersama. 削除する（さくじょする）berarti menghapus data atau berkas."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mencari informasi",
+            "formula": "[Pelaku/topik] は + [Objek] を + 検索する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 検索する di akhir.",
+            "sourcePhrase": "情報を検索する"
+          }
         ]
       },
       {
@@ -24562,6 +25458,14 @@
             "title": "再生する",
             "text": "再生する（さいせいする）berarti memutar kembali rekaman audio atau video agar dapat didengarkan atau ditonton."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menonton video",
+            "formula": "[Pelaku/topik] は + [Objek] を + 見る。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 見る di akhir.",
+            "sourcePhrase": "映像を見る"
+          }
         ]
       },
       {
@@ -24623,6 +25527,14 @@
           {
             "title": "再起動する",
             "text": "再起動する（さいきどうする）berarti memulai ulang perangkat atau sistem setelah sebelumnya berjalan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyalakan komputer",
+            "formula": "[Pelaku/topik] は + [Objek] を + 起動する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 起動する di akhir.",
+            "sourcePhrase": "パソコンを起動する"
           }
         ]
       }
@@ -24884,6 +25796,14 @@
             "title": "会場 dan 入場券",
             "text": "会場（かいじょう）adalah tempat acara berlangsung. 入場券（にゅうじょうけん）adalah tiket yang diperlukan untuk masuk."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "festival budaya sekolah",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "学校の文化祭"
+          }
         ]
       },
       {
@@ -24952,6 +25872,14 @@
           {
             "title": "司会する",
             "text": "司会する（しかいする）berarti memandu jalannya acara. Dalam percakapan, bentuk 司会をする juga sangat umum."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "pekerjaan di dunia hiburan",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "芸能の仕事"
           }
         ]
       },
@@ -25022,6 +25950,14 @@
             "title": "美術館",
             "text": "美術館（びじゅつかん）adalah museum yang terutama menampilkan karya seni rupa, seperti lukisan dan patung."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memamerkan karya",
+            "formula": "[Pelaku/topik] は + [Objek] を + 展示する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 展示する di akhir.",
+            "sourcePhrase": "作品を展示する"
+          }
         ]
       },
       {
@@ -25090,6 +26026,14 @@
           {
             "title": "観戦する",
             "text": "観戦する（かんせんする）khusus digunakan untuk menonton pertandingan olahraga, bukan untuk sekadar melihat pameran."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "cabang olahraga atletik",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "陸上競技"
           }
         ]
       },
@@ -25160,6 +26104,14 @@
             "title": "監督",
             "text": "Dalam olahraga, 監督（かんとく）berarti pelatih kepala. Dalam dunia film, kata yang sama juga berarti sutradara."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "ikut serta dalam turnamen",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 出場する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 出場する di akhir.",
+            "sourcePhrase": "大会に出場する"
+          }
         ]
       },
       {
@@ -25228,6 +26180,14 @@
           {
             "title": "記念品 dan 趣味",
             "text": "記念品（きねんひん）adalah benda yang diberikan atau disimpan sebagai kenang-kenangan. 趣味（しゅみ）adalah kegiatan yang dilakukan karena disukai pada waktu luang."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menilai sebuah karya",
+            "formula": "[Pelaku/topik] は + [Objek] を + 審査する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 審査する di akhir.",
+            "sourcePhrase": "作品を審査する"
           }
         ]
       }
@@ -25489,6 +26449,14 @@
             "title": "品種 dan 温室",
             "text": "品種（ひんしゅ）adalah varietas tanaman. 温室（おんしつ）adalah bangunan yang membantu mengatur kondisi seperti suhu dan kelembapan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menaburkan pupuk",
+            "formula": "[Pelaku/topik] は + [Objek] を + まく。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja まく di akhir.",
+            "sourcePhrase": "肥料をまく"
+          }
         ]
       },
       {
@@ -25557,6 +26525,14 @@
             "title": "栽培する",
             "text": "栽培する（さいばいする）mencakup proses membudidayakan tanaman, mulai dari penanaman sampai perawatan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mengairi sawah",
+            "formula": "[Pelaku/topik] は + [Tujuan/target/tempat/penerima] に + [Objek] を + 入れる。",
+            "explanation": "に menandai sasaran, tujuan, atau tempat tujuan; を menandai objek yang dikenai tindakan.",
+            "sourcePhrase": "田んぼに水を入れる"
+          }
         ]
       },
       {
@@ -25624,6 +26600,14 @@
           {
             "title": "耕す",
             "text": "耕す（たがやす）berarti membalik atau mengolah tanah agar siap ditanami. Objeknya biasanya tanah atau ladang."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "melindungi lahan pertanian",
+            "formula": "[Pelaku/topik] は + [Objek] を + 守る。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 守る di akhir.",
+            "sourcePhrase": "農地を守る"
           }
         ]
       },
@@ -25698,6 +26682,14 @@
             "title": "出荷する",
             "text": "出荷する（しゅっかする）digunakan ketika hasil produksi dikirim dari tempat produksi menuju pasar, toko, atau pembeli."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "berkonsultasi dengan koperasi pertanian",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 相談する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 相談する di akhir.",
+            "sourcePhrase": "農協に相談する"
+          }
         ]
       },
       {
@@ -25766,6 +26758,14 @@
           {
             "title": "収穫量",
             "text": "収穫量（しゅうかくりょう）adalah jumlah hasil yang dipanen, misalnya jumlah beras dalam satu musim."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "buah menjadi matang",
+            "formula": "[Topik] は + [Subjek/hal] が + 実る。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "果物が実る"
           }
         ]
       },
@@ -25841,6 +26841,14 @@
           {
             "title": "漁獲量",
             "text": "漁獲量（ぎょかくりょう）menyatakan jumlah ikan atau hasil laut yang berhasil ditangkap."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "perikanan berkembang pesat",
+            "formula": "[Topik] は + [Bidang/hal] が + [Kata sifat-な] だ。",
+            "explanation": "が menandai hal yang memiliki sifat tersebut. Kata sifat-な menjelaskan keadaan atau karakteristik.",
+            "sourcePhrase": "漁業が盛んだ"
           }
         ]
       }
@@ -26102,6 +27110,14 @@
             "title": "敷地 dan 工事",
             "text": "敷地（しきち）adalah area atau lahan tempat bangunan berada. 工事（こうじ）adalah pekerjaan pembangunan, pemasangan, atau perbaikan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "rencana pembangunan",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "建築の計画"
+          }
         ]
       },
       {
@@ -26170,6 +27186,14 @@
           {
             "title": "断熱 dan 防音",
             "text": "断熱（だんねつ）berkaitan dengan mengurangi perpindahan panas. 防音（ぼうおん）berkaitan dengan mengurangi masuk atau keluarnya suara."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menopang balok",
+            "formula": "[Pelaku/topik] は + [Objek] を + 支える。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 支える di akhir.",
+            "sourcePhrase": "梁を支える"
           }
         ]
       },
@@ -26240,6 +27264,14 @@
             "title": "施工する dan 工務店",
             "text": "施工する（せこうする）berarti melaksanakan pekerjaan sesuai rancangan. 工務店（こうむてん）adalah perusahaan konstruksi yang menangani pembangunan atau renovasi."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membangun ulang atau mengubah struktur rumah",
+            "formula": "[Pelaku/topik] は + [Objek] を + 改築する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 改築する di akhir.",
+            "sourcePhrase": "家を改築する"
+          }
         ]
       },
       {
@@ -26308,6 +27340,14 @@
           {
             "title": "管理人 dan 引っ越す",
             "text": "管理人（かんりにん）adalah orang yang mengelola atau menjaga gedung. 引っ越す（ひっこす）berarti pindah tempat tinggal."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "perusahaan properti",
+            "formula": "[Topik] は + [Kata benda/keterangan] です。",
+            "explanation": "Kata benda dapat digunakan sebagai predikat dengan です untuk menyatakan identitas, kategori, atau informasi mengenai topik.",
+            "sourcePhrase": "不動産会社"
           }
         ]
       },
@@ -26378,6 +27418,14 @@
             "title": "給湯 dan 防水",
             "text": "給湯（きゅうとう）berarti penyediaan air panas. 防水（ぼうすい）berarti perlindungan agar air tidak merembes masuk."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menggunakan air leding",
+            "formula": "[Pelaku/topik] は + [Objek] を + 使う。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 使う di akhir.",
+            "sourcePhrase": "水道を使う"
+          }
         ]
       },
       {
@@ -26446,6 +27494,14 @@
           {
             "title": "増築する dan 建て替える",
             "text": "増築する（ぞうちくする）berarti menambahkan bagian baru pada bangunan yang sudah ada. 建て替える（たてかえる）berarti mengganti bangunan lama dengan membangun yang baru."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "bersiap menghadapi gempa",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 備える。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 備える di akhir.",
+            "sourcePhrase": "地震に備える"
           }
         ]
       }
@@ -26703,6 +27759,14 @@
             "title": "課題 dan 資料",
             "text": "課題（かだい）adalah tugas atau persoalan yang perlu ditangani. 資料（しりょう）adalah bahan referensi seperti dokumen, data, atau gambar yang mendukung pekerjaan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyelidiki suatu daerah",
+            "formula": "[Pelaku/topik] は + [Objek] を + 調査する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 調査する di akhir.",
+            "sourcePhrase": "地域を調査する"
+          }
         ]
       },
       {
@@ -26767,6 +27831,14 @@
           {
             "title": "測定 dan 測る",
             "text": "測定（そくてい）adalah kata benda yang berarti pengukuran. 測る（はかる）adalah kata kerja yang berarti mengukur, misalnya waktu, panjang, atau suhu."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyusun hipotesis",
+            "formula": "[Pelaku/topik] は + [Objek] を + 立てる。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 立てる di akhir.",
+            "sourcePhrase": "仮説を立てる"
           }
         ]
       },
@@ -26833,6 +27905,14 @@
             "title": "検討 dan 結論",
             "text": "検討（けんとう）adalah proses mempertimbangkan sebelum mengambil keputusan. 結論（けつろん）adalah keputusan atau kesimpulan yang diperoleh setelah proses berpikir atau pembahasan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menganalisis data",
+            "formula": "[Pelaku/topik] は + [Objek] を + 分析する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 分析する di akhir.",
+            "sourcePhrase": "データを分析する"
+          }
         ]
       },
       {
@@ -26897,6 +27977,14 @@
           {
             "title": "証明 dan 理論",
             "text": "証明（しょうめい）berarti menunjukkan dengan bukti bahwa sesuatu benar. 理論（りろん）adalah kerangka penjelasan yang membantu menerangkan suatu fenomena."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menemukan fakta baru",
+            "formula": "[Pelaku/topik] は + [Objek] を + 発見する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 発見する di akhir.",
+            "sourcePhrase": "新しい事実を発見する"
           }
         ]
       },
@@ -26967,6 +28055,14 @@
             "title": "影響",
             "text": "影響（えいきょう）sering dipakai dengan pola 影響を与える (memberikan pengaruh) atau 影響を受ける (menerima dampak)."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "urutan langkah pekerjaan",
+            "formula": "[Kata benda 1] の + [Kata benda 2]。",
+            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "sourcePhrase": "作業の手順"
+          }
         ]
       },
       {
@@ -27035,6 +28131,14 @@
           {
             "title": "改良する",
             "text": "改良する（かいりょうする）berarti memperbaiki bagian atau fungsi agar hasilnya menjadi lebih baik. Berbeda dari 修理する yang lebih berfokus pada memperbaiki sesuatu yang rusak."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyempurnakan produk",
+            "formula": "[Pelaku/topik] は + [Objek] を + 改良する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 改良する di akhir.",
+            "sourcePhrase": "製品を改良する"
           }
         ]
       }
@@ -27292,6 +28396,14 @@
             "title": "廃棄物 dan ごみ",
             "text": "廃棄物（はいきぶつ）lebih formal dan sering dipakai dalam konteks industri atau pengelolaan limbah. ごみ lebih umum untuk sampah sehari-hari."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mencegah pencemaran lingkungan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 防ぐ。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 防ぐ di akhir.",
+            "sourcePhrase": "環境汚染を防ぐ"
+          }
         ]
       },
       {
@@ -27358,6 +28470,14 @@
             "title": "温暖化 dan 地球温暖化",
             "text": "温暖化（おんだんか）berarti proses pemanasan secara umum. 地球温暖化（ちきゅうおんだんか）secara khusus berarti peningkatan suhu rata-rata bumi."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menggunakan kembali sumber daya",
+            "formula": "[Pelaku/topik] は + [Objek] を + 再利用する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 再利用する di akhir.",
+            "sourcePhrase": "資源を再利用する"
+          }
         ]
       },
       {
@@ -27423,6 +28543,14 @@
             "title": "火山 dan 噴火",
             "text": "火山（かざん）adalah gunung berapi. 噴火（ふんか）adalah peristiwa keluarnya material dari gunung berapi."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "cuaca ekstrem terus berlangsung",
+            "formula": "[Topik] は + [Subjek/hal] が + 続く。",
+            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "sourcePhrase": "異常気象が続く"
+          }
         ]
       },
       {
@@ -27487,6 +28615,14 @@
           {
             "title": "復旧する dan 復興する",
             "text": "復旧する（ふっきゅうする）berfokus pada pemulihan fungsi atau kondisi, seperti jalan dan listrik. 復興する（ふっこうする）mencakup pembangunan kembali wilayah dan kehidupan masyarakat setelah bencana."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memulihkan jalan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 復旧する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 復旧する di akhir.",
+            "sourcePhrase": "道路を復旧する"
           }
         ]
       },
@@ -27554,6 +28690,14 @@
             "title": "太陽光 dan 風力",
             "text": "太陽光（たいようこう）adalah cahaya matahari yang dapat dimanfaatkan sebagai sumber energi. 風力（ふうりょく）adalah tenaga dari angin."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "melakukan pembangkitan listrik",
+            "formula": "[Pelaku/topik] は + [Objek] を + 行う。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 行う di akhir.",
+            "sourcePhrase": "発電を行う"
+          }
         ]
       },
       {
@@ -27618,6 +28762,14 @@
           {
             "title": "分別する dan 回収する",
             "text": "分別する（ぶんべつする）adalah memilah berdasarkan kategori. 回収する（かいしゅうする）adalah mengumpulkan barang atau bahan yang sudah digunakan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menghemat penggunaan listrik",
+            "formula": "[Pelaku/topik] は + [Objek] を + 節電する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 節電する di akhir.",
+            "sourcePhrase": "電気を節電する"
           }
         ]
       }
@@ -27875,6 +29027,14 @@
             "title": "裁判所 dan 裁判官",
             "text": "裁判所（さいばんしょ）adalah lembaganya, sedangkan 裁判官（さいばんかん）adalah orang yang memeriksa dan memutus perkara."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menjalani persidangan",
+            "formula": "[Pelaku/topik] は + [Objek] を + 受ける。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 受ける di akhir.",
+            "sourcePhrase": "裁判を受ける"
+          }
         ]
       },
       {
@@ -27939,6 +29099,14 @@
           {
             "title": "証拠 dan 捜査",
             "text": "証拠（しょうこ）adalah bukti yang diperiksa. 捜査（そうさ）adalah proses penyelidikan untuk mengetahui fakta suatu perkara."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mengumpulkan bukti",
+            "formula": "[Pelaku/topik] は + [Objek] を + 集める。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 集める di akhir.",
+            "sourcePhrase": "証拠を集める"
           }
         ]
       },
@@ -28005,6 +29173,14 @@
             "title": "被告 dan 原告",
             "text": "Dalam perkara perdata, 被告（ひこく）adalah pihak yang digugat dan 原告（げんこく）adalah pihak yang menggugat. Dalam perkara pidana, 被告 lebih tepat diterjemahkan sebagai terdakwa."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "berkonsultasi dengan pengacara",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 相談する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 相談する di akhir.",
+            "sourcePhrase": "弁護士に相談する"
+          }
         ]
       },
       {
@@ -28069,6 +29245,14 @@
           {
             "title": "罰金 dan 拘禁刑",
             "text": "罰金（ばっきん）adalah hukuman berupa pembayaran uang. 拘禁刑（こうきんけい）adalah pidana berupa penempatan di lembaga pemasyarakatan. Di Jepang, 拘禁刑 menggantikan 懲役 dan 禁錮 sejak 1 Juni 2025; pekerjaan atau pembinaan dapat diberikan sesuai kebutuhan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "dinyatakan bersalah",
+            "formula": "[Pihak/hal] は + [Status/penilaian] と + 判断される。",
+            "explanation": "と menandai status atau hasil penilaian; 判断される merupakan bentuk pasif yang menyatakan bahwa pihak tersebut dinilai demikian.",
+            "sourcePhrase": "有罪と判断される"
           }
         ]
       },
@@ -28135,6 +29319,14 @@
             "title": "釈放する dan 処罰する",
             "text": "釈放する（しゃくほうする）berarti membebaskan seseorang dari tahanan. 処罰する（しょばつする）berarti menjatuhkan hukuman atau sanksi."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menangkap tersangka",
+            "formula": "[Pelaku/topik] は + [Objek] を + 逮捕する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 逮捕する di akhir.",
+            "sourcePhrase": "容疑者を逮捕する"
+          }
         ]
       },
       {
@@ -28199,6 +29391,14 @@
           {
             "title": "候補者 dan 選挙",
             "text": "候補者（こうほしゃ）adalah orang yang menjadi calon dalam pemilihan. 選挙（せんきょ）adalah proses memilih wakil atau pemimpin melalui pemberian suara."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memilih kandidat",
+            "formula": "[Pelaku/topik] は + [Objek] を + 選ぶ。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 選ぶ di akhir.",
+            "sourcePhrase": "候補者を選ぶ"
           }
         ]
       }
@@ -28456,6 +29656,14 @@
             "title": "新聞社 dan 報道機関",
             "text": "新聞社（しんぶんしゃ）secara khusus adalah perusahaan surat kabar. 報道機関（ほうどうきかん）mencakup berbagai lembaga pemberitaan."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memberitakan secara akurat",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 報道する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 報道する di akhir.",
+            "sourcePhrase": "正確に報道する"
+          }
         ]
       },
       {
@@ -28520,6 +29728,14 @@
           {
             "title": "情報源",
             "text": "情報源（じょうほうげん）adalah sumber asal informasi. Saat membaca berita, perhatikan siapa atau lembaga apa yang menjadi sumbernya."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "melakukan peliputan di lokasi",
+            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 取材する。",
+            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 取材する di akhir.",
+            "sourcePhrase": "現場で取材する"
           }
         ]
       },
@@ -28586,6 +29802,14 @@
             "title": "出版社 dan 編集者",
             "text": "出版社（しゅっぱんしゃ）adalah perusahaan penerbit. 編集者（へんしゅうしゃ）adalah orang yang memeriksa dan menyunting naskah."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menulis naskah",
+            "formula": "[Pelaku/topik] は + [Objek] を + 書く。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 書く di akhir.",
+            "sourcePhrase": "原稿を書く"
+          }
         ]
       },
       {
@@ -28650,6 +29874,14 @@
           {
             "title": "見出し dan 特集",
             "text": "見出し（みだし）adalah judul tulisan. 特集（とくしゅう）adalah rubrik khusus yang membahas satu topik secara terperinci."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "membaca majalah",
+            "formula": "[Pelaku/topik] は + [Objek] を + 読む。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 読む di akhir.",
+            "sourcePhrase": "雑誌を読む"
           }
         ]
       },
@@ -28716,6 +29948,14 @@
             "title": "伝達する dan 発信する",
             "text": "伝達する（でんたつする）menekankan penyampaian kepada pihak yang dituju. 発信する（はっしんする）menekankan penyebaran informasi dari sumbernya."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "memuat artikel",
+            "formula": "[Pelaku/topik] は + [Objek] を + 掲載する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 掲載する di akhir.",
+            "sourcePhrase": "記事を掲載する"
+          }
         ]
       },
       {
@@ -28780,6 +30020,14 @@
           {
             "title": "番組 dan 視聴者",
             "text": "番組（ばんぐみ）adalah acara siaran. 視聴者（しちょうしゃ）adalah orang yang menonton atau menyimak program."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menyiarkan berita",
+            "formula": "[Pelaku/topik] は + [Objek] を + 放送する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 放送する di akhir.",
+            "sourcePhrase": "ニュースを放送する"
           }
         ]
       }
@@ -29037,6 +30285,20 @@
             "title": "診療",
             "text": "診療（しんりょう）mencakup pelayanan medis, termasuk pemeriksaan dan penanganan pasien."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan kegiatan yang dilakukan sebelum tindakan lain",
+            "formula": "[Kata kerja bentuk kamus] + 前に + [kegiatan berikutnya]。",
+            "explanation": "前に berarti 'sebelum'. Kata kerja sebelum 前に memakai bentuk kamus, lalu diikuti tindakan yang dilakukan setelahnya.",
+            "sourcePhrase": "診察を受ける前に"
+          },
+          {
+            "title": "Menyatakan tempat melakukan suatu tindakan",
+            "formula": "[Tempat] で + [Objek] を + [Kata kerja]。",
+            "explanation": "で menandai tempat berlangsungnya tindakan, sedangkan を menandai objek yang dikenai tindakan. Kata kerja diletakkan di akhir klausa.",
+            "sourcePhrase": "受付で診察券を出す"
+          }
         ]
       },
       {
@@ -29101,6 +30363,14 @@
           {
             "title": "病室 dan 病棟",
             "text": "病室（びょうしつ）は kamar pasien. 病棟（びょうとう）は bagian atau bangunan yang berisi kamar-kamar pasien."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "berkonsultasi dengan perawat",
+            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 相談する。",
+            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 相談する di akhir.",
+            "sourcePhrase": "看護師に相談する"
           }
         ]
       },
@@ -29167,6 +30437,14 @@
             "title": "通院する",
             "text": "通院する（つういんする）digunakan ketika seseorang datang ke rumah sakit atau klinik secara berkala tanpa harus menginap."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "dirawat inap selama tiga hari",
+            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 入院する。",
+            "explanation": "入院する menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "sourcePhrase": "三日間入院する"
+          }
         ]
       },
       {
@@ -29231,6 +30509,14 @@
           {
             "title": "服用する",
             "text": "服用する（ふくようする）berarti mengonsumsi obat. Ikuti petunjuk dokter atau apoteker mengenai penggunaan obat."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "meresepkan obat",
+            "formula": "[Pelaku/topik] は + [Objek] を + 処方する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 処方する di akhir.",
+            "sourcePhrase": "薬を処方する"
           }
         ]
       },
@@ -29297,6 +30583,14 @@
             "title": "発熱 dan 吐き気",
             "text": "発熱（はつねつ）berarti demam atau peningkatan suhu tubuh. 吐き気（はきけ）berarti rasa mual."
           }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "mencegah penyakit infeksi",
+            "formula": "[Pelaku/topik] は + [Objek] を + 予防する。",
+            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 予防する di akhir.",
+            "sourcePhrase": "感染症を予防する"
+          }
         ]
       },
       {
@@ -29361,6 +30655,14 @@
           {
             "title": "救急車 dan 応急処置",
             "text": "救急車（きゅうきゅうしゃ）は ambulans. 応急処置（おうきゅうしょち）は pertolongan awal sebelum penanganan medis lebih lanjut."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "menjalani pemeriksaan kesehatan setahun sekali",
+            "formula": "[Pelaku/topik] は + [Tujuan/target/tempat/penerima] に + [Objek] を + 受ける。",
+            "explanation": "に menandai sasaran, tujuan, atau tempat tujuan; を menandai objek yang dikenai tindakan.",
+            "sourcePhrase": "年に一度健康診断を受ける"
           }
         ]
       }
@@ -29553,6 +30855,43 @@
         "romaji": "takuhaibin",
         "meaning": "layanan pengiriman paket ke alamat penerima"
       }
+    ],
+    "sentencePatterns": [
+      {
+        "title": "Menggunakan sarana transportasi",
+        "formula": "[Pelaku/topik] は + [Sarana transportasi] を + 利用する。",
+        "explanation": "を menandai sarana atau layanan transportasi yang digunakan.",
+        "example": "通勤には、電車などの交通機関を利用しています。",
+        "translation": "Untuk pergi bekerja, saya menggunakan sarana transportasi seperti kereta."
+      },
+      {
+        "title": "Menyatakan perpindahan dari asal ke tujuan",
+        "formula": "[Tempat asal] から + [Tempat tujuan] まで + [Kendaraan] で + 移動する。",
+        "explanation": "から menandai titik awal, まで menandai batas tujuan, dan で menandai sarana transportasi.",
+        "example": "駅から会社までバスで通勤しています。",
+        "translation": "Saya pergi bekerja dengan bus dari stasiun sampai kantor."
+      },
+      {
+        "title": "Menyatakan perpindahan jalur atau kendaraan",
+        "formula": "[Jalur/kendaraan asal] から + [Jalur/kendaraan tujuan] に + 乗り換える。",
+        "explanation": "から menandai jalur atau kendaraan yang ditinggalkan, sedangkan に menandai jalur atau kendaraan setelah berpindah.",
+        "example": "次の駅で地下鉄からJRに乗り換えてください。",
+        "translation": "Silakan berpindah dari kereta bawah tanah ke JR di stasiun berikutnya."
+      },
+      {
+        "title": "Menyatakan keterlambatan layanan transportasi",
+        "formula": "[Kendaraan/layanan] が + 遅延する。",
+        "explanation": "が menandai layanan yang mengalami keterlambatan.",
+        "example": "大雨のため、電車が遅延しています。",
+        "translation": "Karena hujan lebat, kereta sedang mengalami keterlambatan."
+      },
+      {
+        "title": "Menyatakan pengiriman barang dengan layanan tertentu",
+        "formula": "[Barang] を + [Layanan pengiriman] で + 送る。",
+        "explanation": "を menandai barang yang dikirim, sedangkan で menunjukkan sarana atau layanan yang digunakan.",
+        "example": "荷物を宅配便で送りました。",
+        "translation": "Saya mengirim paket menggunakan layanan pengiriman."
+      }
     ]
   },
   {
@@ -29741,6 +31080,43 @@
         "kana": "しんこくしょ",
         "romaji": "shinkokusho",
         "meaning": "formulir pernyataan atau pelaporan resmi"
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "title": "Mengurus prosedur di kantor pemerintahan",
+        "formula": "[Tempat/loket] で + [Prosedur] を + する。",
+        "explanation": "で menandai tempat mengurus administrasi dan を menandai prosedur yang dilakukan.",
+        "example": "市役所の窓口で住所変更の手続きをしました。",
+        "translation": "Saya mengurus prosedur perubahan alamat di loket kantor pemerintahan kota."
+      },
+      {
+        "title": "Menyerahkan dokumen kepada loket",
+        "formula": "[Dokumen] を + [Loket/pihak penerima] に + 提出する。",
+        "explanation": "を menandai dokumen yang diserahkan; に menandai pihak atau tempat tujuan penyerahan.",
+        "example": "必要書類を市役所の窓口に提出してください。",
+        "translation": "Silakan serahkan dokumen yang diperlukan ke loket kantor pemerintahan kota."
+      },
+      {
+        "title": "Memverifikasi identitas",
+        "formula": "[Petugas/lembaga] は + [Identitas] を + 確認する。",
+        "explanation": "を menandai identitas atau informasi yang diperiksa.",
+        "example": "手続きをする前に、身分証明書で本人確認をします。",
+        "translation": "Sebelum mengurus prosedur, identitas akan diverifikasi menggunakan dokumen identitas."
+      },
+      {
+        "title": "Menyatakan dokumen diterima secara resmi",
+        "formula": "[Dokumen/permohonan] が + 受理される。",
+        "explanation": "が menandai dokumen yang diterima; 受理される adalah bentuk pasif dari 受理する.",
+        "example": "提出した申込書は、正式に受理されました。",
+        "translation": "Formulir permohonan yang diserahkan telah diterima secara resmi."
+      },
+      {
+        "title": "Membubuhkan cap pada dokumen",
+        "formula": "[Dokumen] に + [Cap pribadi] を + 押す／捺印する。",
+        "explanation": "に menandai dokumen yang diberi cap; を menandai cap yang dibubuhkan.",
+        "example": "必要書類に実印を捺印してください。",
+        "translation": "Silakan bubuhkan cap resmi pada dokumen yang diperlukan."
       }
     ]
   },
@@ -29931,6 +31307,43 @@
         "romaji": "nouki",
         "meaning": "tenggat waktu penyerahan atau penyelesaian pesanan"
       }
+    ],
+    "sentencePatterns": [
+      {
+        "title": "Mengolah bahan menjadi produk atau komponen",
+        "formula": "[Bahan baku] を + 加工する。",
+        "explanation": "を menandai bahan yang diolah; 加工する berarti memproses bahan menjadi bentuk atau sifat lain.",
+        "example": "工場では原材料を加工して部品を作ります。",
+        "translation": "Di pabrik, bahan baku diolah untuk membuat komponen."
+      },
+      {
+        "title": "Merakit bagian-bagian menjadi satu",
+        "formula": "[Komponen] を + 組み立てる。",
+        "explanation": "を menandai bagian-bagian yang dirakit menjadi satu produk.",
+        "example": "作業員が部品を組み立てています。",
+        "translation": "Pekerja sedang merakit komponen."
+      },
+      {
+        "title": "Memeriksa barang sebelum dikirim",
+        "formula": "[Barang/produk] を + 検品する。",
+        "explanation": "を menandai produk yang diperiksa untuk memastikan kondisi dan jumlahnya.",
+        "example": "出荷する前に、製品を一つずつ検品します。",
+        "translation": "Sebelum dikirim, setiap produk diperiksa satu per satu."
+      },
+      {
+        "title": "Memastikan produk sesuai standar",
+        "formula": "[Produk] が + [Standar] に + 合っているか + 確認する。",
+        "explanation": "に合っている berarti sesuai dengan standar atau ketentuan. か menjadikan bagian tersebut hal yang diperiksa.",
+        "example": "製品が規格に合っているか確認します。",
+        "translation": "Kami memeriksa apakah produk sesuai dengan spesifikasi."
+      },
+      {
+        "title": "Mengelola jumlah produksi dan persediaan",
+        "formula": "[Pihak/pabrik] は + [Jumlah produksi/persediaan] を + 管理する。",
+        "explanation": "を menandai hal yang dikelola; 管理する berarti mengatur atau mengelola.",
+        "example": "工場では生産量と在庫を管理しています。",
+        "translation": "Di pabrik, jumlah produksi dan persediaan dikelola."
+      }
     ]
   },
   {
@@ -30120,6 +31533,43 @@
         "romaji": "rirekisho",
         "meaning": "daftar riwayat hidup; CV"
       }
+    ],
+    "sentencePatterns": [
+      {
+        "title": "Menyatakan tempat mulai bekerja",
+        "formula": "[Orang] は + [Perusahaan/lembaga] に + 就職する。",
+        "explanation": "に menandai perusahaan atau lembaga tempat seseorang mulai bekerja.",
+        "example": "大学を卒業してから、製造会社に就職しました。",
+        "translation": "Setelah lulus universitas, saya mulai bekerja di perusahaan manufaktur."
+      },
+      {
+        "title": "Menyatakan perekrutan pekerja",
+        "formula": "[Perusahaan] は + [Posisi/pekerja] を + 募集する。",
+        "explanation": "を menandai posisi atau orang yang sedang dicari oleh perusahaan.",
+        "example": "その会社は新しい作業員を募集しています。",
+        "translation": "Perusahaan itu sedang merekrut pekerja baru."
+      },
+      {
+        "title": "Menyatakan berhenti dari pekerjaan",
+        "formula": "[Orang] は + [Perusahaan/tempat kerja] を + 退職する。",
+        "explanation": "を menandai tempat kerja atau perusahaan yang ditinggalkan saat seseorang berhenti bekerja.",
+        "example": "父は今年の三月に会社を退職しました。",
+        "translation": "Ayah berhenti bekerja dari perusahaan pada bulan Maret tahun ini."
+      },
+      {
+        "title": "Membuat perjanjian kerja",
+        "formula": "[Pekerja/perusahaan] は + [Pihak lain] と + [Kontrak] を + 結ぶ。",
+        "explanation": "と menandai pihak yang membuat perjanjian bersama; を menandai kontrak yang dibuat.",
+        "example": "入社するとき、会社と雇用契約を結びました。",
+        "translation": "Saat mulai bekerja, saya membuat kontrak kerja dengan perusahaan."
+      },
+      {
+        "title": "Mengambil cuti berbayar",
+        "formula": "[Karyawan] は + [Jenis cuti] を + 取得する。",
+        "explanation": "を menandai hak atau jenis cuti yang diambil; 取得する berarti memperoleh atau mengambil secara resmi.",
+        "example": "正社員は条件を満たすと、有給休暇を取得できます。",
+        "translation": "Karyawan tetap dapat mengambil cuti berbayar jika memenuhi persyaratan."
+      }
     ]
   },
   {
@@ -30308,6 +31758,43 @@
         "kana": "りょこうほけん",
         "romaji": "ryokou hoken",
         "meaning": "asuransi perjalanan"
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "title": "Menyatakan tempat menginap",
+        "formula": "[Orang/wisatawan] は + [Penginapan] に + 泊まる／宿泊する。",
+        "explanation": "に menandai tempat seseorang menginap.",
+        "example": "京都では、伝統的な旅館に泊まりました。",
+        "translation": "Di Kyoto, saya menginap di ryokan tradisional."
+      },
+      {
+        "title": "Mengunjungi tempat wisata",
+        "formula": "[Wisatawan] は + [Tempat wisata] を + 訪れる。",
+        "explanation": "を menandai tempat yang dikunjungi.",
+        "example": "多くの観光客が京都の名所を訪れます。",
+        "translation": "Banyak wisatawan mengunjungi tempat-tempat terkenal di Kyoto."
+      },
+      {
+        "title": "Memesan kamar penginapan",
+        "formula": "[Orang] は + [Kamar] を + 予約する。",
+        "explanation": "を menandai kamar atau layanan yang dipesan.",
+        "example": "旅行会社を通してホテルの客室を予約しました。",
+        "translation": "Saya memesan kamar hotel melalui agen perjalanan."
+      },
+      {
+        "title": "Melakukan check-in",
+        "formula": "[Tamu] は + [Penginapan] に + チェックインする。",
+        "explanation": "に menandai tempat tujuan untuk melakukan check-in.",
+        "example": "午後三時にホテルにチェックインしました。",
+        "translation": "Saya melakukan check-in di hotel pukul tiga sore."
+      },
+      {
+        "title": "Menyatakan bentuk perjalanan",
+        "formula": "[Orang/keluarga] は + [Kelompok/cara perjalanan] で + 旅行する。",
+        "explanation": "で menandai bentuk atau cara perjalanan, misalnya perjalanan kelompok atau perjalanan pribadi.",
+        "example": "今回は家族で個人旅行を楽しみました。",
+        "translation": "Kali ini kami menikmati perjalanan pribadi bersama keluarga."
       }
     ]
   }
