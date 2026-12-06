@@ -29365,5 +29365,194 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 32,
+    "level": "N3",
+    "title": "Kosakata N3 24: Transportasi, Perjalanan, dan Logistik",
+    "tips": "Bab ini membahas sarana transportasi, perjalanan harian, tiket, layanan kereta, serta pengiriman barang. Perhatikan perbedaan <b>交通機関</b> (sarana atau jaringan transportasi), <b>交通手段</b> (cara yang dipilih untuk bepergian), dan <b>交通費</b> (biaya perjalanan). <br><br><b>Ungkapan perjalanan:</b> <b>片道</b> berarti satu arah, sedangkan <b>往復</b> berarti pulang-pergi. <b>乗り換え</b> adalah berpindah kendaraan atau jalur; <b>乗り過ごす</b> berarti melewati tempat turun, sedangkan <b>乗り遅れる</b> berarti ketinggalan kendaraan. <br><br><b>Istilah layanan transportasi:</b> <b>始発</b> adalah keberangkatan pertama dan <b>終電</b> adalah kereta terakhir. <b>運休する</b> berarti layanan dibatalkan atau dihentikan sementara, sementara <b>遅延する</b> berarti mengalami keterlambatan. Untuk logistik, bedakan <b>貨物</b> (barang muatan), <b>物流</b> (sistem distribusi barang), dan <b>宅配便</b> (layanan pengiriman paket).",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "交通機関",
+        "kana": "こうつうきかん",
+        "romaji": "koutsuu kikan",
+        "meaning": "sarana atau jaringan transportasi umum"
+      },
+      {
+        "kanji": "交通手段",
+        "kana": "こうつうしゅだん",
+        "romaji": "koutsuu shudan",
+        "meaning": "cara atau sarana untuk bepergian"
+      },
+      {
+        "kanji": "交通費",
+        "kana": "こうつうひ",
+        "romaji": "koutsuuhi",
+        "meaning": "biaya transportasi"
+      },
+      {
+        "kanji": "交通事故",
+        "kana": "こうつうじこ",
+        "romaji": "koutsuu jiko",
+        "meaning": "kecelakaan lalu lintas"
+      },
+      {
+        "kanji": "交通規則",
+        "kana": "こうつうきそく",
+        "romaji": "koutsuu kisoku",
+        "meaning": "peraturan lalu lintas"
+      },
+      {
+        "kanji": "交通整理",
+        "kana": "こうつうせいり",
+        "romaji": "koutsuu seiri",
+        "meaning": "pengaturan lalu lintas"
+      },
+      {
+        "kanji": "通勤する",
+        "kana": "つうきんする",
+        "romaji": "tsuukin suru",
+        "meaning": "pergi dan pulang kerja; melakukan perjalanan rutin ke tempat kerja"
+      },
+      {
+        "kanji": "運転手",
+        "kana": "うんてんしゅ",
+        "romaji": "untenshu",
+        "meaning": "pengemudi; sopir"
+      },
+      {
+        "kanji": "運転免許",
+        "kana": "うんてんめんきょ",
+        "romaji": "unten menkyo",
+        "meaning": "surat izin mengemudi (SIM)"
+      },
+      {
+        "kanji": "定期券",
+        "kana": "ていきけん",
+        "romaji": "teikiken",
+        "meaning": "kartu atau tiket perjalanan berlangganan untuk periode tertentu"
+      },
+      {
+        "kanji": "回数券",
+        "kana": "かいすうけん",
+        "romaji": "kaisuuken",
+        "meaning": "tiket untuk beberapa kali perjalanan"
+      },
+      {
+        "kanji": "片道",
+        "kana": "かたみち",
+        "romaji": "katamichi",
+        "meaning": "perjalanan satu arah"
+      },
+      {
+        "kanji": "往復",
+        "kana": "おうふく",
+        "romaji": "oufuku",
+        "meaning": "perjalanan pulang-pergi"
+      },
+      {
+        "kanji": "乗り換え",
+        "kana": "のりかえ",
+        "romaji": "norikae",
+        "meaning": "perpindahan kendaraan atau jalur; transit"
+      },
+      {
+        "kanji": "乗り過ごす",
+        "kana": "のりすごす",
+        "romaji": "norisugosu",
+        "meaning": "melewati stasiun atau halte tujuan karena tidak turun"
+      },
+      {
+        "kanji": "乗り遅れる",
+        "kana": "のりおくれる",
+        "romaji": "noriokureru",
+        "meaning": "terlambat hingga ketinggalan kendaraan"
+      },
+      {
+        "kanji": "始発",
+        "kana": "しはつ",
+        "romaji": "shihatsu",
+        "meaning": "keberangkatan pertama; kereta atau bus pertama hari itu"
+      },
+      {
+        "kanji": "終電",
+        "kana": "しゅうでん",
+        "romaji": "shuuden",
+        "meaning": "kereta terakhir pada hari itu"
+      },
+      {
+        "kanji": "運行する",
+        "kana": "うんこうする",
+        "romaji": "unkou suru",
+        "meaning": "beroperasi atau menjalankan layanan transportasi"
+      },
+      {
+        "kanji": "運休する",
+        "kana": "うんきゅうする",
+        "romaji": "unkyuu suru",
+        "meaning": "membatalkan atau menghentikan sementara layanan transportasi"
+      },
+      {
+        "kanji": "遅延する",
+        "kana": "ちえんする",
+        "romaji": "chien suru",
+        "meaning": "mengalami keterlambatan; tertunda"
+      },
+      {
+        "kanji": "車掌",
+        "kana": "しゃしょう",
+        "romaji": "shashou",
+        "meaning": "kondektur kereta"
+      },
+      {
+        "kanji": "改札口",
+        "kana": "かいさつぐち",
+        "romaji": "kaisatsuguchi",
+        "meaning": "gerbang pemeriksaan tiket di stasiun"
+      },
+      {
+        "kanji": "乗車券",
+        "kana": "じょうしゃけん",
+        "romaji": "joushaken",
+        "meaning": "tiket naik kendaraan; tiket perjalanan"
+      },
+      {
+        "kanji": "特急",
+        "kana": "とっきゅう",
+        "romaji": "tokkyuu",
+        "meaning": "kereta ekspres terbatas; layanan ekspres khusus"
+      },
+      {
+        "kanji": "各駅停車",
+        "kana": "かくえきていしゃ",
+        "romaji": "kakueki teisha",
+        "meaning": "kereta lokal yang berhenti di setiap stasiun"
+      },
+      {
+        "kanji": "通行止め",
+        "kana": "つうこうどめ",
+        "romaji": "tsuukoudome",
+        "meaning": "penutupan jalan; larangan melintas"
+      },
+      {
+        "kanji": "貨物",
+        "kana": "かもつ",
+        "romaji": "kamotsu",
+        "meaning": "barang muatan; kargo"
+      },
+      {
+        "kanji": "物流",
+        "kana": "ぶつりゅう",
+        "romaji": "butsuryuu",
+        "meaning": "logistik; aliran dan distribusi barang"
+      },
+      {
+        "kanji": "宅配便",
+        "kana": "たくはいびん",
+        "romaji": "takuhaibin",
+        "meaning": "layanan pengiriman paket ke alamat penerima"
+      }
+    ]
   }
 ]
