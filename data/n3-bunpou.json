@@ -19076,37 +19076,37 @@
         ],
         "collocations": [
           {
-            "phrase": "身体を動かす",
+            "phrase": "<ruby>身体<rt>しんたい</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かす",
             "meaning": "menggerakkan tubuh; beraktivitas fisik"
           },
           {
-            "phrase": "身長を測る",
+            "phrase": "<ruby>身長<rt>しんちょう</rt></ruby>を<ruby>測<rt>はか</rt></ruby>る",
             "meaning": "mengukur tinggi badan"
           },
           {
-            "phrase": "膝が痛む",
+            "phrase": "<ruby>膝<rt>ひざ</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>む",
             "meaning": "lutut terasa sakit"
           },
           {
-            "phrase": "肌が乾燥する",
+            "phrase": "<ruby>肌<rt>はだ</rt></ruby>が<ruby>乾燥<rt>かんそう</rt></ruby>する",
             "meaning": "kulit menjadi kering"
           }
         ],
         "examples": [
           {
-            "kanji": "毎朝少し歩いて、<ruby>身体<rt>しんたい</rt></ruby>を動かすようにしている。",
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>少<rt>すこ</rt></ruby>し<ruby>歩<rt>ある</rt></ruby>いて、<ruby>身体<rt>しんたい</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かすようにしている。",
             "translation": "Setiap pagi saya berjalan sebentar dan berusaha tetap menggerakkan tubuh."
           },
           {
-            "kanji": "健康診断で<ruby>身長<rt>しんちょう</rt></ruby>と体重を測った。",
+            "kanji": "<ruby>健康診断<rt>けんこうしんだん</rt></ruby>で<ruby>身長<rt>しんちょう</rt></ruby>と<ruby>体重<rt>たいじゅう</rt></ruby>を<ruby>測<rt>はか</rt></ruby>った。",
             "translation": "Saya mengukur tinggi dan berat badan saat pemeriksaan kesehatan."
           },
           {
-            "kanji": "階段を上りすぎて、<ruby>膝<rt>ひざ</rt></ruby>が痛くなった。",
+            "kanji": "<ruby>階段<rt>かいだん</rt></ruby>を<ruby>上<rt>のぼ</rt></ruby>りすぎて、<ruby>膝<rt>ひざ</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>くなった。",
             "translation": "Karena terlalu banyak menaiki tangga, lutut saya menjadi sakit."
           },
           {
-            "kanji": "冬は空気が乾燥するので、<ruby>肌<rt>はだ</rt></ruby>の手入れに気をつけている。",
+            "kanji": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>空気<rt>くうき</rt></ruby>が<ruby>乾燥<rt>かんそう</rt></ruby>するので、<ruby>肌<rt>はだ</rt></ruby>の<ruby>手<rt>て</rt></ruby><ruby>入<rt>い</rt></ruby>れに<ruby>気<rt>き</rt></ruby>をつけている。",
             "translation": "Karena udara menjadi kering pada musim dingin, saya memperhatikan perawatan kulit."
           }
         ],
@@ -19140,45 +19140,45 @@
         ],
         "collocations": [
           {
-            "phrase": "母親に相談する",
+            "phrase": "<ruby>母親<rt>ははおや</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>する",
             "meaning": "berkonsultasi dengan ibu"
           },
           {
-            "phrase": "夫婦で話し合う",
+            "phrase": "<ruby>夫婦<rt>ふうふ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>う",
             "meaning": "berdiskusi sebagai pasangan suami istri"
           },
           {
-            "phrase": "本人に確認する",
+            "phrase": "<ruby>本人<rt>ほんにん</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>する",
             "meaning": "memastikan langsung kepada orang yang bersangkutan"
           },
           {
-            "phrase": "婦人向けのサービス",
+            "phrase": "<ruby>婦人<rt>ふじん</rt></ruby><ruby>向<rt>む</rt></ruby>けのサービス",
             "meaning": "layanan yang ditujukan untuk perempuan"
           },
           {
-            "phrase": "礼儀を守る",
+            "phrase": "<ruby>礼儀<rt>れいぎ</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
             "meaning": "menjaga tata krama"
           }
         ],
         "examples": [
           {
-            "kanji": "母親は毎週、近所の図書館へ通っている。",
+            "kanji": "<ruby>母親<rt>ははおや</rt></ruby>は<ruby>毎週<rt>まいしゅう</rt></ruby>、<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>通<rt>かよ</rt></ruby>っている。",
             "translation": "Ibu pergi ke perpustakaan di dekat rumah setiap minggu."
           },
           {
-            "kanji": "夫婦で家計について話し合った。",
+            "kanji": "<ruby>夫婦<rt>ふうふ</rt></ruby>で<ruby>家計<rt>かけい</rt></ruby>について<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>った。",
             "translation": "Pasangan suami istri itu berdiskusi mengenai keuangan rumah tangga."
           },
           {
-            "kanji": "予約を変更する前に、本人に確認してください。",
+            "kanji": "<ruby>予約<rt>よやく</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>本人<rt>ほんにん</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>してください。",
             "translation": "Sebelum mengubah reservasi, pastikan terlebih dahulu kepada orang yang bersangkutan."
           },
           {
-            "kanji": "この施設では、婦人向けの相談も受け付けている。",
+            "kanji": "この<ruby>施設<rt>しせつ</rt></ruby>では、<ruby>婦人<rt>ふじん</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>相談<rt>そうだん</rt></ruby>も<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けている。",
             "translation": "Fasilitas ini juga menerima konsultasi yang ditujukan untuk perempuan."
           },
           {
-            "kanji": "人と話すときは、相手への<ruby>礼儀<rt>れいぎ</rt></ruby>を忘れないようにしよう。",
+            "kanji": "<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>すときは、<ruby>相手<rt>あいて</rt></ruby>への<ruby>礼儀<rt>れいぎ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れないようにしよう。",
             "translation": "Saat berbicara dengan orang lain, mari jangan melupakan tata krama terhadap lawan bicara."
           }
         ],
@@ -19220,37 +19220,37 @@
         ],
         "collocations": [
           {
-            "phrase": "列車に乗る",
+            "phrase": "<ruby>列車<rt>れっしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る",
             "meaning": "naik kereta api"
           },
           {
-            "phrase": "歩道を歩く",
+            "phrase": "<ruby>歩道<rt>ほどう</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>く",
             "meaning": "berjalan di trotoar"
           },
           {
-            "phrase": "反対の方向へ進む",
+            "phrase": "<ruby>反対<rt>はんたい</rt></ruby>の<ruby>方向<rt>ほうこう</rt></ruby>へ<ruby>進<rt>すす</rt></ruby>む",
             "meaning": "bergerak ke arah yang berlawanan"
           },
           {
-            "phrase": "道路を横切る",
+            "phrase": "<ruby>道路<rt>どうろ</rt></ruby>を<ruby>横<rt>よこ</rt></ruby><ruby>切<rt>ぎ</rt></ruby>る",
             "meaning": "menyeberangi jalan"
           }
         ],
         "examples": [
           {
-            "kanji": "この<ruby>列車<rt>れっしゃ</rt></ruby>は次の駅で止まります。",
+            "kanji": "この<ruby>列車<rt>れっしゃ</rt></ruby>は<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>止<rt>と</rt></ruby>まります。",
             "translation": "Kereta ini berhenti di stasiun berikutnya."
           },
           {
-            "kanji": "歩道に自転車を置かないでください。",
+            "kanji": "<ruby>歩道<rt>ほどう</rt></ruby>に<ruby>自転車<rt>じてんしゃ</rt></ruby>を<ruby>置<rt>お</rt></ruby>かないでください。",
             "translation": "Tolong jangan meletakkan sepeda di trotoar."
           },
           {
-            "kanji": "駅を出たら、北の<ruby>方向<rt>ほうこう</rt></ruby>へ進んでください。",
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>を<ruby>出<rt>で</rt></ruby>たら、<ruby>北<rt>きた</rt></ruby>の<ruby>方向<rt>ほうこう</rt></ruby>へ<ruby>進<rt>すす</rt></ruby>んでください。",
             "translation": "Setelah keluar dari stasiun, silakan bergerak ke arah utara."
           },
           {
-            "kanji": "道路を横切る前に、左右を確認しましょう。",
+            "kanji": "<ruby>道路<rt>どうろ</rt></ruby>を<ruby>横<rt>よこ</rt></ruby><ruby>切<rt>ぎ</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>左右<rt>さゆう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しましょう。",
             "translation": "Sebelum menyeberangi jalan, mari periksa kiri dan kanan."
           }
         ],
@@ -19283,45 +19283,45 @@
         ],
         "collocations": [
           {
-            "phrase": "塀を直す",
+            "phrase": "<ruby>塀<rt>へい</rt></ruby>を<ruby>直<rt>なお</rt></ruby>す",
             "meaning": "memperbaiki pagar tembok"
           },
           {
-            "phrase": "ベンチに座る",
+            "phrase": "ベンチに<ruby>座<rt>すわ</rt></ruby>る",
             "meaning": "duduk di bangku panjang"
           },
           {
-            "phrase": "毛布をかける",
+            "phrase": "<ruby>毛布<rt>もうふ</rt></ruby>をかける",
             "meaning": "menyelimuti dengan selimut"
           },
           {
-            "phrase": "紐を結ぶ",
+            "phrase": "<ruby>紐<rt>ひも</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ",
             "meaning": "mengikat tali"
           },
           {
-            "phrase": "床を拭く",
+            "phrase": "<ruby>床<rt>ゆか</rt></ruby>を<ruby>拭<rt>ふ</rt></ruby>く",
             "meaning": "mengelap lantai"
           }
         ],
         "examples": [
           {
-            "kanji": "古い<ruby>塀<rt>へい</rt></ruby>を直すために、近所の人たちが協力した。",
+            "kanji": "<ruby>古<rt>ふる</rt></ruby>い<ruby>塀<rt>へい</rt></ruby>を<ruby>直<rt>なお</rt></ruby>すために、<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちが<ruby>協力<rt>きょうりょく</rt></ruby>した。",
             "translation": "Para tetangga bekerja sama untuk memperbaiki pagar tembok yang sudah tua."
           },
           {
-            "kanji": "公園のベンチに座って、友人を待った。",
+            "kanji": "<ruby>公園<rt>こうえん</rt></ruby>のベンチに<ruby>座<rt>すわ</rt></ruby>って、<ruby>友人<rt>ゆうじん</rt></ruby>を<ruby>待<rt>ま</rt></ruby>った。",
             "translation": "Saya duduk di bangku taman sambil menunggu teman."
           },
           {
-            "kanji": "寒かったので、毛布をもう一枚かけた。",
+            "kanji": "<ruby>寒<rt>さむ</rt></ruby>かったので、<ruby>毛布<rt>もうふ</rt></ruby>をもう<ruby>一枚<rt>いちまい</rt></ruby>かけた。",
             "translation": "Karena dingin, saya menambahkan satu selimut lagi."
           },
           {
-            "kanji": "荷物の紐がほどけないように、しっかり結んだ。",
+            "kanji": "<ruby>荷物<rt>にもつ</rt></ruby>の<ruby>紐<rt>ひも</rt></ruby>がほどけないように、しっかり<ruby>結<rt>むす</rt></ruby>んだ。",
             "translation": "Saya mengikat tali barang bawaan dengan kuat agar tidak terlepas."
           },
           {
-            "kanji": "食事の前に、床をきれいに拭いておいた。",
+            "kanji": "<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>床<rt>ゆか</rt></ruby>をきれいに<ruby>拭<rt>ふ</rt></ruby>いておいた。",
             "translation": "Sebelum makan, saya sudah mengelap lantai hingga bersih."
           }
         ],
@@ -19355,45 +19355,45 @@
         ],
         "collocations": [
           {
-            "phrase": "会社を訪問する",
+            "phrase": "<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>訪問<rt>ほうもん</rt></ruby>する",
             "meaning": "mengunjungi perusahaan"
           },
           {
-            "phrase": "駅まで見送りに行く",
+            "phrase": "<ruby>駅<rt>えき</rt></ruby>まで<ruby>見<rt>み</rt></ruby><ruby>送<rt>おく</rt></ruby>りに<ruby>行<rt>い</rt></ruby>く",
             "meaning": "pergi ke stasiun untuk mengantar keberangkatan"
           },
           {
-            "phrase": "言葉から連想する",
+            "phrase": "<ruby>言葉<rt>ことば</rt></ruby>から<ruby>連想<rt>れんそう</rt></ruby>する",
             "meaning": "mengasosiasikan sesuatu dari sebuah kata"
           },
           {
-            "phrase": "労働時間を短縮する",
+            "phrase": "<ruby>労働時間<rt>ろうどうじかん</rt></ruby>を<ruby>短縮<rt>たんしゅく</rt></ruby>する",
             "meaning": "memperpendek jam kerja"
           },
           {
-            "phrase": "席を譲る",
+            "phrase": "<ruby>席<rt>せき</rt></ruby>を<ruby>譲<rt>ゆず</rt></ruby>る",
             "meaning": "memberikan tempat duduk kepada orang lain"
           }
         ],
         "examples": [
           {
-            "kanji": "来週、取引先の会社を訪問する予定です。",
+            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>、<ruby>取引先<rt>とりひきさき</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>訪問<rt>ほうもん</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
             "translation": "Minggu depan saya berencana mengunjungi perusahaan mitra bisnis."
           },
           {
-            "kanji": "友人が留学するので、駅まで見送りに行った。",
+            "kanji": "<ruby>友人<rt>ゆうじん</rt></ruby>が<ruby>留学<rt>りゅうがく</rt></ruby>するので、<ruby>駅<rt>えき</rt></ruby>まで<ruby>見<rt>み</rt></ruby><ruby>送<rt>おく</rt></ruby>りに<ruby>行<rt>い</rt></ruby>った。",
             "translation": "Karena teman saya akan belajar di luar negeri, saya pergi ke stasiun untuk mengantarnya."
           },
           {
-            "kanji": "この言葉を聞くと、子供のころの思い出を連想する。",
+            "kanji": "この<ruby>言葉<rt>ことば</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くと、<ruby>子供<rt>こども</rt></ruby>のころの<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>を<ruby>連想<rt>れんそう</rt></ruby>する。",
             "translation": "Ketika mendengar kata ini, saya teringat kenangan masa kecil."
           },
           {
-            "kanji": "働く人の労働条件について話し合う必要がある。",
+            "kanji": "<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>労働条件<rt>ろうどうじょうけん</rt></ruby>について<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>う<ruby>必要<rt>ひつよう</rt></ruby>がある。",
             "translation": "Kita perlu berdiskusi mengenai kondisi kerja para pekerja."
           },
           {
-            "kanji": "電車でお年寄りに席を譲った。",
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>でお<ruby>年<rt>とし</rt></ruby><ruby>寄<rt>よ</rt></ruby>りに<ruby>席<rt>せき</rt></ruby>を<ruby>譲<rt>ゆず</rt></ruby>った。",
             "translation": "Saya memberikan tempat duduk kepada orang lanjut usia di kereta."
           }
         ],
@@ -19426,77 +19426,77 @@
         ],
         "collocations": [
           {
-            "phrase": "冷静に判断する",
+            "phrase": "<ruby>冷静<rt>れいせい</rt></ruby>に<ruby>判断<rt>はんだん</rt></ruby>する",
             "meaning": "menilai dengan tenang"
           },
           {
-            "phrase": "ぼんやり眺める",
+            "phrase": "ぼんやり<ruby>眺<rt>なが</rt></ruby>める",
             "meaning": "memandang dengan tatapan kosong"
           },
           {
-            "phrase": "僅かな違い",
+            "phrase": "<ruby>僅<rt>わず</rt></ruby>かな<ruby>違<rt>ちが</rt></ruby>い",
             "meaning": "perbedaan yang sangat kecil"
           },
           {
-            "phrase": "豊富な経験",
+            "phrase": "<ruby>豊富<rt>ほうふ</rt></ruby>な<ruby>経験<rt>けいけん</rt></ruby>",
             "meaning": "pengalaman yang luas"
           },
           {
-            "phrase": "データを保存する",
+            "phrase": "データを<ruby>保存<rt>ほぞん</rt></ruby>する",
             "meaning": "menyimpan data"
           },
           {
-            "phrase": "保証期間",
+            "phrase": "<ruby>保証<rt>ほしょう</rt></ruby><ruby>期<rt>き</rt></ruby><ruby>間<rt>かん</rt></ruby>",
             "meaning": "masa garansi"
           },
           {
-            "phrase": "わがままを言う",
+            "phrase": "わがままを<ruby>言<rt>い</rt></ruby>う",
             "meaning": "bersikap egois; memaksakan keinginan sendiri"
           },
           {
-            "phrase": "設備を設置する",
+            "phrase": "<ruby>設備<rt>せつび</rt></ruby>を<ruby>設置<rt>せっち</rt></ruby>する",
             "meaning": "memasang fasilitas atau peralatan"
           },
           {
-            "phrase": "機械を点検する",
+            "phrase": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>点検<rt>てんけん</rt></ruby>する",
             "meaning": "memeriksa mesin"
           }
         ],
         "examples": [
           {
-            "kanji": "問題が起きても、冷静に対応することが大切だ。",
+            "kanji": "<ruby>問題<rt>もんだい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きても、<ruby>冷静<rt>れいせい</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>することが<ruby>大切<rt>たいせつ</rt></ruby>だ。",
             "translation": "Meskipun masalah terjadi, penting untuk menanganinya dengan tenang."
           },
           {
-            "kanji": "休日は窓の外をぼんやり眺めていた。",
+            "kanji": "<ruby>休日<rt>きゅうじつ</rt></ruby>は<ruby>窓<rt>まど</rt></ruby>の<ruby>外<rt>そと</rt></ruby>をぼんやり<ruby>眺<rt>なが</rt></ruby>めていた。",
             "translation": "Pada hari libur, saya memandang ke luar jendela dengan tatapan kosong."
           },
           {
-            "kanji": "二つの商品の値段には、僅かな差しかなかった。",
+            "kanji": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>には、<ruby>僅<rt>わず</rt></ruby>かな<ruby>差<rt>さ</rt></ruby>しかなかった。",
             "translation": "Harga kedua produk itu hanya memiliki sedikit perbedaan."
           },
           {
-            "kanji": "この地域は自然が豊富で、多くの人が訪れる。",
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>は<ruby>自然<rt>しぜん</rt></ruby>が<ruby>豊富<rt>ほうふ</rt></ruby>で、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れる。",
             "translation": "Daerah ini kaya akan alam sehingga banyak orang berkunjung."
           },
           {
-            "kanji": "大切な写真や書類は、別の場所にも保存しておこう。",
+            "kanji": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>写真<rt>しゃしん</rt></ruby>や<ruby>書類<rt>しょるい</rt></ruby>は、<ruby>別<rt>べつ</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>にも<ruby>保存<rt>ほぞん</rt></ruby>しておこう。",
             "translation": "Mari simpan foto dan dokumen penting di tempat lain juga."
           },
           {
-            "kanji": "この製品には一年間の保証が付いている。",
+            "kanji": "この<ruby>製品<rt>せいひん</rt></ruby>には<ruby>一年間<rt>いちねんかん</rt></ruby>の<ruby>保証<rt>ほしょう</rt></ruby>が<ruby>付<rt>つ</rt></ruby>いている。",
             "translation": "Produk ini dilengkapi garansi selama satu tahun."
           },
           {
-            "kanji": "子供がわがままを言って、なかなか帰ろうとしなかった。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>がわがままを<ruby>言<rt>い</rt></ruby>って、なかなか<ruby>帰<rt>かえ</rt></ruby>ろうとしなかった。",
             "translation": "Anak itu terus memaksakan keinginannya dan tidak kunjung mau pulang."
           },
           {
-            "kanji": "新しい部屋にエアコンを<ruby>設置<rt>せっち</rt></ruby>した。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>部屋<rt>へや</rt></ruby>にエアコンを<ruby>設置<rt>せっち</rt></ruby>した。",
             "translation": "Saya memasang AC di kamar yang baru."
           },
           {
-            "kanji": "使う前に、機械に異常がないか点検してください。",
+            "kanji": "<ruby>使<rt>つか</rt></ruby>う<ruby>前<rt>まえ</rt></ruby>に、<ruby>機械<rt>きかい</rt></ruby>に<ruby>異常<rt>いじょう</rt></ruby>がないか<ruby>点検<rt>てんけん</rt></ruby>してください。",
             "translation": "Sebelum digunakan, periksalah apakah mesin mengalami kelainan."
           }
         ],
@@ -19538,49 +19538,49 @@
         ],
         "collocations": [
           {
-            "phrase": "首が痛む",
+            "phrase": "<ruby>首<rt>くび</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>む",
             "meaning": "leher terasa sakit"
           },
           {
-            "phrase": "髪を洗う",
+            "phrase": "<ruby>髪<rt>かみ</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>う",
             "meaning": "mencuci rambut"
           },
           {
-            "phrase": "歯を磨く",
+            "phrase": "<ruby>歯<rt>は</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>く",
             "meaning": "menggosok gigi"
           },
           {
-            "phrase": "足首を痛める",
+            "phrase": "<ruby>足首<rt>あしくび</rt></ruby>を<ruby>痛<rt>いた</rt></ruby>める",
             "meaning": "mencederai pergelangan kaki"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>長時間<rt>ちょうじかん</rt></ruby>同じ姿勢でいると、首や背中が痛くなることがある。",
+            "kanji": "<ruby>長時間<rt>ちょうじかん</rt></ruby><ruby>同<rt>おな</rt></ruby>じ<ruby>姿勢<rt>しせい</rt></ruby>でいると、<ruby>首<rt>くび</rt></ruby>や<ruby>背中<rt>せなか</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>くなることがある。",
             "translation": "Jika berada dalam posisi yang sama terlalu lama, leher dan punggung terkadang terasa sakit."
           },
           {
-            "kanji": "髪を洗った後は、よく<ruby>乾<rt>かわ</rt></ruby>かしてください。",
+            "kanji": "<ruby>髪<rt>かみ</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>った<ruby>後<rt>あと</rt></ruby>は、よく<ruby>乾<rt>かわ</rt></ruby>かしてください。",
             "translation": "Setelah mencuci rambut, keringkanlah dengan baik."
           },
           {
-            "kanji": "指を<ruby>切<rt>き</rt></ruby>らないように、<ruby>包丁<rt>ほうちょう</rt></ruby>を使うときは注意してください。",
+            "kanji": "<ruby>指<rt>ゆび</rt></ruby>を<ruby>切<rt>き</rt></ruby>らないように、<ruby>包丁<rt>ほうちょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うときは<ruby>注意<rt>ちゅうい</rt></ruby>してください。",
             "translation": "Berhati-hatilah saat menggunakan pisau agar jari tidak teriris."
           },
           {
-            "kanji": "歯を健康に保つために、毎日丁寧に<ruby>磨<rt>みが</rt></ruby>いている。",
+            "kanji": "<ruby>歯<rt>は</rt></ruby>を<ruby>健康<rt>けんこう</rt></ruby>に<ruby>保<rt>たも</rt></ruby>つために、<ruby>毎日<rt>まいにち</rt></ruby><ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>磨<rt>みが</rt></ruby>いている。",
             "translation": "Saya menggosok gigi dengan teliti setiap hari agar gigi tetap sehat."
           },
           {
-            "kanji": "転んで足首を<ruby>痛<rt>いた</rt></ruby>めたので、しばらく<ruby>走<rt>はし</rt></ruby>らないことにした。",
+            "kanji": "<ruby>転<rt>ころ</rt></ruby>んで<ruby>足首<rt>あしくび</rt></ruby>を<ruby>痛<rt>いた</rt></ruby>めたので、しばらく<ruby>走<rt>はし</rt></ruby>らないことにした。",
             "translation": "Karena terjatuh dan mencederai pergelangan kaki, saya memutuskan untuk tidak berlari untuk sementara."
           },
           {
-            "kanji": "重い物を持つときは、背骨に<ruby>負担<rt>ふたん</rt></ruby>をかけないように注意する。",
+            "kanji": "<ruby>重<rt>おも</rt></ruby>い<ruby>物<rt>もの</rt></ruby>を<ruby>持<rt>も</rt></ruby>つときは、<ruby>背骨<rt>せぼね</rt></ruby>に<ruby>負担<rt>ふたん</rt></ruby>をかけないように<ruby>注意<rt>ちゅうい</rt></ruby>する。",
             "translation": "Saat mengangkat benda berat, berhati-hatilah agar tidak membebani tulang belakang."
           },
           {
-            "kanji": "食事中は<ruby>肘<rt>ひじ</rt></ruby>をテーブルにつかないようにしましょう。",
+            "kanji": "<ruby>食事<rt>しょくじ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>は<ruby>肘<rt>ひじ</rt></ruby>をテーブルにつかないようにしましょう。",
             "translation": "Saat makan, usahakan untuk tidak meletakkan siku di atas meja."
           }
         ],
@@ -19614,53 +19614,53 @@
         ],
         "collocations": [
           {
-            "phrase": "玄関で靴を脱ぐ",
+            "phrase": "<ruby>玄関<rt>げんかん</rt></ruby>で<ruby>靴<rt>くつ</rt></ruby>を<ruby>脱<rt>ぬ</rt></ruby>ぐ",
             "meaning": "melepas sepatu di pintu masuk"
           },
           {
-            "phrase": "家賃を払う",
+            "phrase": "<ruby>家賃<rt>やちん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う",
             "meaning": "membayar uang sewa"
           },
           {
-            "phrase": "住所を変更する",
+            "phrase": "<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>する",
             "meaning": "mengubah alamat"
           },
           {
-            "phrase": "日用品を買う",
+            "phrase": "<ruby>日用品<rt>にちようひん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
             "meaning": "membeli barang kebutuhan sehari-hari"
           }
         ],
         "examples": [
           {
-            "kanji": "玄関で靴を脱いでから、家に入ってください。",
+            "kanji": "<ruby>玄関<rt>げんかん</rt></ruby>で<ruby>靴<rt>くつ</rt></ruby>を<ruby>脱<rt>ぬ</rt></ruby>いでから、<ruby>家<rt>いえ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってください。",
             "translation": "Silakan lepas sepatu di pintu masuk sebelum masuk ke rumah."
           },
           {
-            "kanji": "<ruby>寝室<rt>しんしつ</rt></ruby>の窓を開けて、空気を<ruby>入<rt>い</rt></ruby>れ<ruby>替<rt>か</rt></ruby>えた。",
+            "kanji": "<ruby>寝室<rt>しんしつ</rt></ruby>の<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けて、<ruby>空気<rt>くうき</rt></ruby>を<ruby>入<rt>い</rt></ruby>れ<ruby>替<rt>か</rt></ruby>えた。",
             "translation": "Saya membuka jendela kamar tidur untuk mengganti udara."
           },
           {
-            "kanji": "廊下や階段に物を置かないでください。",
+            "kanji": "<ruby>廊下<rt>ろうか</rt></ruby>や<ruby>階段<rt>かいだん</rt></ruby>に<ruby>物<rt>もの</rt></ruby>を<ruby>置<rt>お</rt></ruby>かないでください。",
             "translation": "Tolong jangan meletakkan barang di koridor atau tangga."
           },
           {
-            "kanji": "家賃は毎月の月末までに払う必要がある。",
+            "kanji": "<ruby>家賃<rt>やちん</rt></ruby>は<ruby>毎月<rt>まいつき</rt></ruby>の<ruby>月末<rt>げつまつ</rt></ruby>までに<ruby>払<rt>はら</rt></ruby>う<ruby>必要<rt>ひつよう</rt></ruby>がある。",
             "translation": "Uang sewa rumah harus dibayar paling lambat setiap akhir bulan."
           },
           {
-            "kanji": "引っ越したので、市役所で住所変更の手続きをした。",
+            "kanji": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したので、<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>住所変更<rt>じゅうしょへんこう</rt></ruby>の<ruby>手<rt>て</rt></ruby><ruby>続<rt>つづ</rt></ruby>きをした。",
             "translation": "Karena pindah rumah, saya mengurus perubahan alamat di balai kota."
           },
           {
-            "kanji": "近所の店で、毎日使う日用品を買った。",
+            "kanji": "<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>で、<ruby>毎日<rt>まいにち</rt></ruby><ruby>使<rt>つか</rt></ruby>う<ruby>日用品<rt>にちようひん</rt></ruby>を<ruby>買<rt>か</rt></ruby>った。",
             "translation": "Saya membeli barang kebutuhan sehari-hari di toko sekitar rumah."
           },
           {
-            "kanji": "冷蔵庫が故障したので、修理を<ruby>頼<rt>たの</rt></ruby>んだ。",
+            "kanji": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>が<ruby>故障<rt>こしょう</rt></ruby>したので、<ruby>修理<rt>しゅうり</rt></ruby>を<ruby>頼<rt>たの</rt></ruby>んだ。",
             "translation": "Karena kulkas rusak, saya meminta seseorang memperbaikinya."
           },
           {
-            "kanji": "天井の照明を新しいものに<ruby>取<rt>と</rt></ruby>り<ruby>替<rt>か</rt></ruby>えた。",
+            "kanji": "<ruby>天井<rt>てんじょう</rt></ruby>の<ruby>照明<rt>しょうめい</rt></ruby>を<ruby>新<rt>あたら</rt></ruby>しいものに<ruby>取<rt>と</rt></ruby>り<ruby>替<rt>か</rt></ruby>えた。",
             "translation": "Saya mengganti lampu langit-langit dengan yang baru."
           }
         ],
