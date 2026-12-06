@@ -25051,45 +25051,45 @@
         ],
         "collocations": [
           {
-            "phrase": "法律を守る",
+            "phrase": "<ruby>法律<rt>ほうりつ</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
             "meaning": "mematuhi hukum"
           },
           {
-            "phrase": "裁判を受ける",
+            "phrase": "<ruby>裁判<rt>さいばん</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "menjalani persidangan"
           },
           {
-            "phrase": "裁判所に行く",
+            "phrase": "<ruby>裁判所<rt>さいばんしょ</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>く",
             "meaning": "pergi ke pengadilan"
           },
           {
-            "phrase": "裁判官の判断",
+            "phrase": "<ruby>裁判官<rt>さいばんかん</rt></ruby>の<ruby>判断<rt>はんだん</rt></ruby>",
             "meaning": "pertimbangan hakim"
           },
           {
-            "phrase": "判決が出る",
+            "phrase": "<ruby>判決<rt>はんけつ</rt></ruby>が<ruby>出<rt>で</rt></ruby>る",
             "meaning": "putusan pengadilan dikeluarkan"
           }
         ],
         "examples": [
           {
-            "kanji": "この国では、法律に基づいて裁判が行われます。",
+            "kanji": "この<ruby>国<rt>くに</rt></ruby>では、<ruby>法律<rt>ほうりつ</rt></ruby>に<ruby>基<rt>もと</rt></ruby>づいて<ruby>裁判<rt>さいばん</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われます。",
             "translation": "Di negara ini, persidangan dilaksanakan berdasarkan hukum."
           },
           {
-            "kanji": "裁判所では、裁判官が事件について判断します。",
+            "kanji": "<ruby>裁判所<rt>さいばんしょ</rt></ruby>では、<ruby>裁判官<rt>さいばんかん</rt></ruby>が<ruby>事件<rt>じけん</rt></ruby>について<ruby>判断<rt>はんだん</rt></ruby>します。",
             "translation": "Di pengadilan, hakim memberikan penilaian mengenai perkara."
           },
           {
-            "kanji": "裁判を受ける前に、法律について説明を受けました。",
+            "kanji": "<ruby>裁判<rt>さいばん</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける<ruby>前<rt>まえ</rt></ruby>に、<ruby>法律<rt>ほうりつ</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>を<ruby>受<rt>う</rt></ruby>けました。",
             "translation": "Sebelum menjalani persidangan, saya menerima penjelasan mengenai hukum."
           },
           {
-            "kanji": "裁判官は、提出された資料を確認してから判決を出します。",
+            "kanji": "<ruby>裁判官<rt>さいばんかん</rt></ruby>は、<ruby>提出<rt>ていしゅつ</rt></ruby>された<ruby>資料<rt>しりょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから<ruby>判決<rt>はんけつ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>します。",
             "translation": "Hakim memeriksa dokumen yang diajukan sebelum mengeluarkan putusan."
           },
           {
-            "kanji": "判決の内容は、後で新聞に発表されました。",
+            "kanji": "<ruby>判決<rt>はんけつ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>は、<ruby>後<rt>あと</rt></ruby>で<ruby>新聞<rt>しんぶん</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>されました。",
             "translation": "Isi putusan tersebut kemudian diumumkan di surat kabar."
           }
         ],
@@ -25124,45 +25124,45 @@
         ],
         "collocations": [
           {
-            "phrase": "犯罪を防ぐ",
+            "phrase": "<ruby>犯罪<rt>はんざい</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐ",
             "meaning": "mencegah kejahatan"
           },
           {
-            "phrase": "容疑者を調べる",
+            "phrase": "<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べる",
             "meaning": "memeriksa tersangka"
           },
           {
-            "phrase": "証拠を集める",
+            "phrase": "<ruby>証拠<rt>しょうこ</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>める",
             "meaning": "mengumpulkan bukti"
           },
           {
-            "phrase": "捜査を続ける",
+            "phrase": "<ruby>捜査<rt>そうさ</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける",
             "meaning": "melanjutkan penyelidikan"
           },
           {
-            "phrase": "容疑者を逮捕する",
+            "phrase": "<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>逮捕<rt>たいほ</rt></ruby>する",
             "meaning": "menangkap tersangka"
           }
         ],
         "examples": [
           {
-            "kanji": "警察は、犯罪の疑いがある事件について捜査を始めました。",
+            "kanji": "<ruby>警察<rt>けいさつ</rt></ruby>は、<ruby>犯罪<rt>はんざい</rt></ruby>の<ruby>疑<rt>うたが</rt></ruby>いがある<ruby>事件<rt>じけん</rt></ruby>について<ruby>捜査<rt>そうさ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。",
             "translation": "Polisi mulai menyelidiki perkara yang diduga berkaitan dengan tindak kejahatan."
           },
           {
-            "kanji": "警察官は、容疑者から話を聞きました。",
+            "kanji": "<ruby>警察官<rt>けいさつかん</rt></ruby>は、<ruby>容疑者<rt>ようぎしゃ</rt></ruby>から<ruby>話<rt>はな</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きました。",
             "translation": "Petugas polisi mendengarkan keterangan dari tersangka."
           },
           {
-            "kanji": "集めた証拠を確認してから、捜査を続けます。",
+            "kanji": "<ruby>集<rt>あつ</rt></ruby>めた<ruby>証拠<rt>しょうこ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから、<ruby>捜査<rt>そうさ</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けます。",
             "translation": "Penyelidikan akan dilanjutkan setelah bukti yang terkumpul diperiksa."
           },
           {
-            "kanji": "警察は、事件に関係があると考えられる人を逮捕しました。",
+            "kanji": "<ruby>警察<rt>けいさつ</rt></ruby>は、<ruby>事件<rt>じけん</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>があると<ruby>考<rt>かんが</rt></ruby>えられる<ruby>人<rt>ひと</rt></ruby>を<ruby>逮捕<rt>たいほ</rt></ruby>しました。",
             "translation": "Polisi menangkap orang yang dianggap memiliki hubungan dengan perkara tersebut."
           },
           {
-            "kanji": "捜査の結果、事件の事実が少しずつ明らかになりました。",
+            "kanji": "<ruby>捜査<rt>そうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>、<ruby>事件<rt>じけん</rt></ruby>の<ruby>事実<rt>じじつ</rt></ruby>が<ruby>少し<rt>すこし</rt></ruby>ずつ<ruby>明<rt>あき</rt></ruby>らかになりました。",
             "translation": "Sebagai hasil penyelidikan, fakta perkara itu sedikit demi sedikit menjadi jelas."
           }
         ],
@@ -25197,45 +25197,45 @@
         ],
         "collocations": [
           {
-            "phrase": "弁護士に相談する",
+            "phrase": "<ruby>弁護士<rt>べんごし</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>する",
             "meaning": "berkonsultasi dengan pengacara"
           },
           {
-            "phrase": "被告の主張",
+            "phrase": "<ruby>被告<rt>ひこく</rt></ruby>の<ruby>主張<rt>しゅちょう</rt></ruby>",
             "meaning": "pernyataan atau argumen terdakwa"
           },
           {
-            "phrase": "原告が訴える",
+            "phrase": "<ruby>原告<rt>げんこく</rt></ruby>が<ruby>訴<rt>うった</rt></ruby>える",
             "meaning": "penggugat mengajukan gugatan"
           },
           {
-            "phrase": "警察署に届ける",
+            "phrase": "<ruby>警察署<rt>けいさつしょ</rt></ruby>に<ruby>届け<rt>とど</rt></ruby>る",
             "meaning": "melapor ke kantor polisi"
           },
           {
-            "phrase": "警察官に質問する",
+            "phrase": "<ruby>警察官<rt>けいさつかん</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>する",
             "meaning": "bertanya kepada petugas polisi"
           }
         ],
         "examples": [
           {
-            "kanji": "困ったことがあれば、弁護士に相談することができます。",
+            "kanji": "<ruby>困<rt>こま</rt></ruby>ったことがあれば、<ruby>弁護士<rt>べんごし</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>することができます。",
             "translation": "Jika menghadapi masalah, kita dapat berkonsultasi dengan pengacara."
           },
           {
-            "kanji": "裁判では、原告と被告がそれぞれ自分の意見を述べます。",
+            "kanji": "<ruby>裁判<rt>さいばん</rt></ruby>では、<ruby>原告<rt>げんこく</rt></ruby>と<ruby>被告<rt>ひこく</rt></ruby>がそれぞれ<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>述<rt>の</rt></ruby>べます。",
             "translation": "Dalam persidangan, penggugat dan tergugat masing-masing menyampaikan pendapatnya."
           },
           {
-            "kanji": "弁護士は、被告の立場を考えて説明しました。",
+            "kanji": "<ruby>弁護士<rt>べんごし</rt></ruby>は、<ruby>被告<rt>ひこく</rt></ruby>の<ruby>立場<rt>たちば</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えて<ruby>説明<rt>せつめい</rt></ruby>しました。",
             "translation": "Pengacara memberikan penjelasan dengan mempertimbangkan posisi terdakwa."
           },
           {
-            "kanji": "落とし物を見つけたので、近くの警察署に届けました。",
+            "kanji": "<ruby>落<rt>お</rt></ruby>とし<ruby>物<rt>もの</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけたので、<ruby>近<rt>ちか</rt></ruby>くの<ruby>警察署<rt>けいさつしょ</rt></ruby>に<ruby>届け<rt>とど</rt></ruby>ました。",
             "translation": "Karena menemukan barang yang hilang, saya menyerahkannya ke kantor polisi terdekat."
           },
           {
-            "kanji": "警察官は、町の人に交通安全について話しました。",
+            "kanji": "<ruby>警察官<rt>けいさつかん</rt></ruby>は、<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に<ruby>交通安全<rt>こうつうあんぜん</rt></ruby>について<ruby>話<rt>はな</rt></ruby>しました。",
             "translation": "Petugas polisi berbicara kepada warga kota mengenai keselamatan lalu lintas."
           }
         ],
@@ -25271,45 +25271,45 @@
         ],
         "collocations": [
           {
-            "phrase": "有罪と判断される",
+            "phrase": "<ruby>有罪<rt>ゆうざい</rt></ruby>と<ruby>判断<rt>はんだん</rt></ruby>される",
             "meaning": "dinyatakan bersalah"
           },
           {
-            "phrase": "無罪の判決",
+            "phrase": "<ruby>無罪<rt>むざい</rt></ruby>の<ruby>判決<rt>はんけつ</rt></ruby>",
             "meaning": "putusan tidak bersalah"
           },
           {
-            "phrase": "証言をする",
+            "phrase": "<ruby>証言<rt>しょうげん</rt></ruby>をする",
             "meaning": "memberikan kesaksian"
           },
           {
-            "phrase": "罰金を払う",
+            "phrase": "<ruby>罰金<rt>ばっきん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う",
             "meaning": "membayar denda"
           },
           {
-            "phrase": "拘禁刑が言い渡される",
+            "phrase": "<ruby>拘禁刑<rt>こうきんけい</rt></ruby>が<ruby>言<rt>い</rt></ruby>い<ruby>渡<rt>わた</rt></ruby>される",
             "meaning": "pidana kurungan dijatuhkan"
           }
         ],
         "examples": [
           {
-            "kanji": "裁判の結果、被告は無罪になりました。",
+            "kanji": "<ruby>裁判<rt>さいばん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>、<ruby>被告<rt>ひこく</rt></ruby>は<ruby>無罪<rt>むざい</rt></ruby>になりました。",
             "translation": "Sebagai hasil persidangan, terdakwa dinyatakan tidak bersalah."
           },
           {
-            "kanji": "証人の証言が、裁判で重要な役割を果たしました。",
+            "kanji": "<ruby>証人<rt>しょうにん</rt></ruby>の<ruby>証言<rt>しょうげん</rt></ruby>が、<ruby>裁判<rt>さいばん</rt></ruby>で<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>役割<rt>やくわり</rt></ruby>を<ruby>果<rt>は</rt></ruby>たしました。",
             "translation": "Kesaksian saksi memainkan peran penting dalam persidangan."
           },
           {
-            "kanji": "法律に違反すると、罰金を払わなければならない場合があります。",
+            "kanji": "<ruby>法律<rt>ほうりつ</rt></ruby>に<ruby>違反<rt>いはん</rt></ruby>すると、<ruby>罰金<rt>ばっきん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>わなければならない<ruby>場合<rt>ばあい</rt></ruby>があります。",
             "translation": "Jika melanggar hukum, ada kalanya seseorang harus membayar denda."
           },
           {
-            "kanji": "判決によって、被告に刑罰が与えられました。",
+            "kanji": "<ruby>判決<rt>はんけつ</rt></ruby>によって、<ruby>被告<rt>ひこく</rt></ruby>に<ruby>刑罰<rt>けいばつ</rt></ruby>が<ruby>与<rt>あた</rt></ruby>えられました。",
             "translation": "Berdasarkan putusan, hukuman pidana dijatuhkan kepada terdakwa."
           },
           {
-            "kanji": "拘禁刑では、必要に<ruby>応<rt>おう</rt></ruby>じて作業や指導を行うことができます。",
+            "kanji": "<ruby>拘禁刑<rt>こうきんけい</rt></ruby>では、<ruby>必要<rt>ひつよう</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じて<ruby>作業<rt>さぎょう</rt></ruby>や<ruby>指導<rt>しどう</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>うことができます。",
             "translation": "Dalam sistem pidana kurungan Jepang, pekerjaan atau pembinaan dapat diberikan sesuai kebutuhan."
           }
         ],
@@ -25343,45 +25343,45 @@
         ],
         "collocations": [
           {
-            "phrase": "容疑者を逮捕する",
+            "phrase": "<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>逮捕<rt>たいほ</rt></ruby>する",
             "meaning": "menangkap tersangka"
           },
           {
-            "phrase": "容疑者を起訴する",
+            "phrase": "<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>起訴<rt>きそ</rt></ruby>する",
             "meaning": "mengajukan tuntutan pidana terhadap tersangka"
           },
           {
-            "phrase": "被告を弁護する",
+            "phrase": "<ruby>被告<rt>ひこく</rt></ruby>を<ruby>弁護<rt>べんご</rt></ruby>する",
             "meaning": "membela terdakwa"
           },
           {
-            "phrase": "容疑者を釈放する",
+            "phrase": "<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>釈放<rt>しゃくほう</rt></ruby>する",
             "meaning": "membebaskan tersangka dari tahanan"
           },
           {
-            "phrase": "法律に従って処罰する",
+            "phrase": "<ruby>法律<rt>ほうりつ</rt></ruby>に<ruby>従<rt>したが</rt></ruby>って<ruby>処罰<rt>しょばつ</rt></ruby>する",
             "meaning": "menghukum sesuai hukum"
           }
         ],
         "examples": [
           {
-            "kanji": "警察は容疑者を逮捕し、関係する資料を確認しました。",
+            "kanji": "<ruby>警察<rt>けいさつ</rt></ruby>は<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>逮捕<rt>たいほ</rt></ruby>し、<ruby>関係<rt>かんけい</rt></ruby>する<ruby>資料<rt>しりょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
             "translation": "Polisi menangkap tersangka dan memeriksa dokumen yang berkaitan."
           },
           {
-            "kanji": "検察は、集めた証拠を確認してから容疑者を起訴しました。",
+            "kanji": "<ruby>検察<rt>けんさつ</rt></ruby>は、<ruby>集<rt>あつ</rt></ruby>めた<ruby>証拠<rt>しょうこ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>起訴<rt>きそ</rt></ruby>しました。",
             "translation": "Pihak kejaksaan mengajukan tuntutan terhadap tersangka setelah memeriksa bukti yang terkumpul."
           },
           {
-            "kanji": "弁護士は、裁判で被告を弁護しました。",
+            "kanji": "<ruby>弁護士<rt>べんごし</rt></ruby>は、<ruby>裁判<rt>さいばん</rt></ruby>で<ruby>被告<rt>ひこく</rt></ruby>を<ruby>弁護<rt>べんご</rt></ruby>しました。",
             "translation": "Pengacara membela terdakwa dalam persidangan."
           },
           {
-            "kanji": "十分な証拠がなかったため、その人は釈放されました。",
+            "kanji": "<ruby>十分<rt>じゅうぶん</rt></ruby>な<ruby>証拠<rt>しょうこ</rt></ruby>がなかったため、その<ruby>人<rt>ひと</rt></ruby>は<ruby>釈放<rt>しゃくほう</rt></ruby>されました。",
             "translation": "Karena tidak terdapat cukup bukti, orang tersebut dibebaskan dari tahanan."
           },
           {
-            "kanji": "法律に従って、公平に処罰することが大切です。",
+            "kanji": "<ruby>法律<rt>ほうりつ</rt></ruby>に<ruby>従<rt>したが</rt></ruby>って、<ruby>公平<rt>こうへい</rt></ruby>に<ruby>処罰<rt>しょばつ</rt></ruby>することが<ruby>大切<rt>たいせつ</rt></ruby>です。",
             "translation": "Penting untuk menjatuhkan hukuman secara adil sesuai hukum."
           }
         ],
@@ -25416,45 +25416,45 @@
         ],
         "collocations": [
           {
-            "phrase": "政治に関心を持つ",
+            "phrase": "<ruby>政治<rt>せいじ</rt></ruby>に<ruby>関心<rt>かんしん</rt></ruby>を<ruby>持<rt>も</rt></ruby>つ",
             "meaning": "memiliki ketertarikan pada politik"
           },
           {
-            "phrase": "政党に所属する",
+            "phrase": "<ruby>政党<rt>せいとう</rt></ruby>に<ruby>所属<rt>しょぞく</rt></ruby>する",
             "meaning": "bergabung dengan partai politik"
           },
           {
-            "phrase": "政治家として活動する",
+            "phrase": "<ruby>政治家<rt>せいじか</rt></ruby>として<ruby>活動<rt>かつどう</rt></ruby>する",
             "meaning": "beraktivitas sebagai politikus"
           },
           {
-            "phrase": "候補者を選ぶ",
+            "phrase": "<ruby>候補者<rt>こうほしゃ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
             "meaning": "memilih kandidat"
           },
           {
-            "phrase": "選挙に参加する",
+            "phrase": "<ruby>選挙<rt>せんきょ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>する",
             "meaning": "berpartisipasi dalam pemilihan umum"
           }
         ],
         "examples": [
           {
-            "kanji": "若い人も、社会や政治について考えることが大切です。",
+            "kanji": "<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>も、<ruby>社会<rt>しゃかい</rt></ruby>や<ruby>政治<rt>せいじ</rt></ruby>について<ruby>考<rt>かんが</rt></ruby>えることが<ruby>大切<rt>たいせつ</rt></ruby>です。",
             "translation": "Penting bagi generasi muda juga untuk memikirkan masyarakat dan politik."
           },
           {
-            "kanji": "それぞれの政党が、異なる政策を発表しました。",
+            "kanji": "それぞれの<ruby>政党<rt>せいとう</rt></ruby>が、<ruby>異<rt>こと</rt></ruby>なる<ruby>政策<rt>せいさく</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
             "translation": "Masing-masing partai politik mengumumkan kebijakan yang berbeda."
           },
           {
-            "kanji": "政治家は、市民の意見を聞く必要があります。",
+            "kanji": "<ruby>政治家<rt>せいじか</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>聞<rt>き</rt></ruby>く<ruby>必要<rt>ひつよう</rt></ruby>があります。",
             "translation": "Politikus perlu mendengarkan pendapat warga."
           },
           {
-            "kanji": "選挙の前に、候補者が自分の考えを説明しました。",
+            "kanji": "<ruby>選挙<rt>せんきょ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>候補者<rt>こうほしゃ</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>の<ruby>考<rt>かんが</rt></ruby>えを<ruby>説明<rt>せつめい</rt></ruby>しました。",
             "translation": "Sebelum pemilihan umum, para kandidat menjelaskan pemikiran mereka."
           },
           {
-            "kanji": "選挙では、候補者の政策をよく確認してから投票しましょう。",
+            "kanji": "<ruby>選挙<rt>せんきょ</rt></ruby>では、<ruby>候補者<rt>こうほしゃ</rt></ruby>の<ruby>政策<rt>せいさく</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>してから<ruby>投票<rt>とうひょう</rt></ruby>しましょう。",
             "translation": "Dalam pemilihan umum, mari periksa kebijakan para kandidat dengan saksama sebelum memberikan suara."
           }
         ],
