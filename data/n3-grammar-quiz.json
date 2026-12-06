@@ -6209,5 +6209,220 @@
         "explanation": "改良する（かいりょうする）berarti memperbaiki atau menyempurnakan agar kualitas atau fungsinya meningkat."
       }
     ]
+  },
+  {
+    "bab": 78,
+    "questions": [
+      {
+        "id": "b78-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pencemaran udara.",
+        "sentence": "車が増えると、（ ___ ）が進む可能性があります。",
+        "answer": "大気汚染",
+        "options": [
+          "大気汚染",
+          "水質汚染",
+          "再利用",
+          "温暖化"
+        ],
+        "explanation": "大気汚染（たいきおせん）adalah pencemaran udara."
+      },
+      {
+        "id": "b78-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti limbah atau bahan buangan.",
+        "sentence": "工場から出る（ ___ ）を安全に処理します。",
+        "answer": "廃棄物",
+        "options": [
+          "廃棄物",
+          "電力",
+          "太陽光",
+          "救援"
+        ],
+        "explanation": "廃棄物（はいきぶつ）adalah limbah atau bahan buangan."
+      },
+      {
+        "id": "b78-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penggunaan kembali.",
+        "sentence": "使わなくなった物を（ ___ ）することができます。",
+        "answer": "再利用",
+        "options": [
+          "再利用",
+          "節約",
+          "噴火",
+          "発電"
+        ],
+        "explanation": "再利用（さいりよう）berarti menggunakan kembali barang atau bahan."
+      },
+      {
+        "id": "b78-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti karbon dioksida.",
+        "sentence": "（ ___ ）の排出量を減らすことが大切です。",
+        "answer": "二酸化炭素",
+        "options": [
+          "二酸化炭素",
+          "廃棄物",
+          "原子力",
+          "太陽光"
+        ],
+        "explanation": "二酸化炭素（にさんかたんそ）adalah karbon dioksida."
+      },
+      {
+        "id": "b78-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti cuaca ekstrem atau fenomena cuaca tidak normal.",
+        "sentence": "（ ___ ）によって、農作物に影響が出ています。",
+        "answer": "異常気象",
+        "options": [
+          "異常気象",
+          "地球温暖化",
+          "水質汚染",
+          "風力"
+        ],
+        "explanation": "異常気象（いじょうきしょう）adalah kondisi atau fenomena cuaca yang tidak normal."
+      },
+      {
+        "id": "b78-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti banjir.",
+        "sentence": "大雨が続き、町で（ ___ ）が発生しました。",
+        "answer": "洪水",
+        "options": [
+          "洪水",
+          "津波",
+          "噴火",
+          "温暖化"
+        ],
+        "explanation": "洪水（こうずい）berarti banjir."
+      },
+      {
+        "id": "b78-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti letusan gunung berapi.",
+        "sentence": "火山の（ ___ ）に注意してください。",
+        "answer": "噴火",
+        "options": [
+          "噴火",
+          "発電",
+          "回収",
+          "汚染"
+        ],
+        "explanation": "噴火（ふんか）adalah letusan gunung berapi."
+      },
+      {
+        "id": "b78-v8",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mengungsi.",
+        "sentence": "危険を感じたら、すぐに（ ___ ）してください。",
+        "answer": "避難",
+        "options": [
+          "避難",
+          "復旧",
+          "節電",
+          "分別"
+        ],
+        "explanation": "避難する（ひなんする）berarti mengungsi ke tempat aman."
+      },
+      {
+        "id": "b78-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tempat pengungsian.",
+        "sentence": "近くの（ ___ ）に集まってください。",
+        "answer": "避難所",
+        "options": [
+          "避難所",
+          "発電所",
+          "工場",
+          "火山"
+        ],
+        "explanation": "避難所（ひなんじょ）adalah tempat untuk berlindung atau mengungsi sementara."
+      },
+      {
+        "id": "b78-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti bantuan darurat.",
+        "sentence": "被災地に水や食料などの（ ___ ）が届きました。",
+        "answer": "救援",
+        "options": [
+          "救援",
+          "排出量",
+          "節約",
+          "噴火"
+        ],
+        "explanation": "救援（きゅうえん）berarti bantuan atau pertolongan darurat."
+      },
+      {
+        "id": "b78-v11",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memulihkan fasilitas atau keadaan.",
+        "sentence": "壊れた道路を（ ___ ）する作業が続いています。",
+        "answer": "復旧",
+        "options": [
+          "復旧",
+          "復興",
+          "発電",
+          "分別"
+        ],
+        "explanation": "復旧する（ふっきゅうする）berarti memulihkan fungsi atau kondisi, misalnya jalan dan jaringan listrik."
+      },
+      {
+        "id": "b78-v12",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menghemat penggunaan listrik.",
+        "sentence": "使わない電気を消して、（ ___ ）するようにしましょう。",
+        "answer": "節電",
+        "options": [
+          "節電",
+          "回収",
+          "噴火",
+          "再利用"
+        ],
+        "explanation": "節電する（せつでんする）berarti menghemat penggunaan listrik."
+      },
+      {
+        "id": "b78-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tenaga angin.",
+        "sentence": "（ ___ ）を利用して電気を作ります。",
+        "answer": "風力",
+        "options": [
+          "風力",
+          "太陽光",
+          "原子力",
+          "電力"
+        ],
+        "explanation": "風力（ふうりょく）adalah tenaga yang berasal dari angin."
+      },
+      {
+        "id": "b78-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tenaga nuklir.",
+        "sentence": "（ ___ ）による発電について話し合いました。",
+        "answer": "原子力",
+        "options": [
+          "原子力",
+          "太陽光",
+          "風力",
+          "二酸化炭素"
+        ],
+        "explanation": "原子力（げんしりょく）berarti tenaga nuklir."
+      },
+      {
+        "id": "b78-v15",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memilah berdasarkan jenis.",
+        "sentence": "ごみを（ ___ ）してから、決められた日に出します。",
+        "answer": "分別",
+        "options": [
+          "分別",
+          "回収",
+          "復旧",
+          "避難"
+        ],
+        "explanation": "分別する（ぶんべつする）berarti memilah atau memisahkan barang berdasarkan jenisnya."
+      }
+    ]
   }
 ]
