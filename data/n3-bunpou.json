@@ -21820,45 +21820,45 @@
         ],
         "collocations": [
           {
-            "phrase": "学校の文化祭",
+            "phrase": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>文化祭<rt>ぶんかさい</rt></ruby>",
             "meaning": "festival budaya sekolah"
           },
           {
-            "phrase": "音楽の発表会",
+            "phrase": "<ruby>音楽<rt>おんがく</rt></ruby>の<ruby>発表会<rt>はっぴょうかい</rt></ruby>",
             "meaning": "acara pertunjukan musik"
           },
           {
-            "phrase": "写真の展覧会",
+            "phrase": "<ruby>写真<rt>しゃしん</rt></ruby>の<ruby>展覧会<rt>てんらんかい</rt></ruby>",
             "meaning": "pameran foto"
           },
           {
-            "phrase": "発表会の会場",
+            "phrase": "<ruby>発表会<rt>はっぴょうかい</rt></ruby>の<ruby>会場<rt>かいじょう</rt></ruby>",
             "meaning": "tempat acara presentasi"
           },
           {
-            "phrase": "入場券を買う",
+            "phrase": "<ruby>入場券<rt>にゅうじょうけん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
             "meaning": "membeli tiket masuk"
           }
         ],
         "examples": [
           {
-            "kanji": "学校の<ruby>文化祭<rt>ぶんかさい</rt></ruby>では、学生たちが<ruby>作品<rt>さくひん</rt></ruby>を<ruby>展示<rt>てんじ</rt></ruby>します。",
+            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>文化祭<rt>ぶんかさい</rt></ruby>では、<ruby>学生<rt>がくせい</rt></ruby>たちが<ruby>作品<rt>さくひん</rt></ruby>を<ruby>展示<rt>てんじ</rt></ruby>します。",
             "translation": "Di festival budaya sekolah, para siswa memamerkan karya mereka."
           },
           {
-            "kanji": "来月、この町で写真の<ruby>展覧会<rt>てんらんかい</rt></ruby>があります。",
+            "kanji": "<ruby>来<rt>く</rt></ruby><ruby>月<rt>つき</rt></ruby>、この<ruby>町<rt>まち</rt></ruby>で<ruby>写真<rt>しゃしん</rt></ruby>の<ruby>展覧会<rt>てんらんかい</rt></ruby>があります。",
             "translation": "Bulan depan, ada pameran foto di kota ini."
           },
           {
-            "kanji": "<ruby>発表会<rt>はっぴょうかい</rt></ruby>の<ruby>会場<rt>かいじょう</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>の近くにあります。",
+            "kanji": "<ruby>発表会<rt>はっぴょうかい</rt></ruby>の<ruby>会場<rt>かいじょう</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにあります。",
             "translation": "Tempat acara presentasi berada dekat stasiun."
           },
           {
-            "kanji": "<ruby>入場券<rt>にゅうじょうけん</rt></ruby>は、<ruby>入口<rt>いりぐち</rt></ruby>で買うことができます。",
+            "kanji": "<ruby>入場券<rt>にゅうじょうけん</rt></ruby>は、<ruby>入口<rt>いりぐち</rt></ruby>で<ruby>買<rt>か</rt></ruby>うことができます。",
             "translation": "Tiket masuk dapat dibeli di pintu masuk."
           },
           {
-            "kanji": "文化祭では、音楽の発表会もあります。",
+            "kanji": "<ruby>文化祭<rt>ぶんかさい</rt></ruby>では、<ruby>音楽<rt>おんがく</rt></ruby>の<ruby>発表会<rt>はっぴょうかい</rt></ruby>もあります。",
             "translation": "Di festival budaya itu juga ada acara pertunjukan musik."
           }
         ],
@@ -21897,45 +21897,45 @@
         ],
         "collocations": [
           {
-            "phrase": "芸能の仕事",
+            "phrase": "<ruby>芸能<rt>げいのう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>",
             "meaning": "pekerjaan di dunia hiburan"
           },
           {
-            "phrase": "有名な役者",
+            "phrase": "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>役者<rt>やくしゃ</rt></ruby>",
             "meaning": "aktor terkenal"
           },
           {
-            "phrase": "番組に出演する",
+            "phrase": "<ruby>番組<rt>ばんぐみ</rt></ruby>に<ruby>出演<rt>しゅつえん</rt></ruby>する",
             "meaning": "tampil dalam sebuah program"
           },
           {
-            "phrase": "出演者を紹介する",
+            "phrase": "<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>する",
             "meaning": "memperkenalkan para pengisi acara"
           },
           {
-            "phrase": "イベントの司会をする",
+            "phrase": "イベントの<ruby>司会<rt>しかい</rt></ruby>をする",
             "meaning": "memandu sebuah acara"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>芸能<rt>げいのう</rt></ruby>の仕事に<ruby>興味<rt>きょうみ</rt></ruby>があり、番組をよく見ています。",
+            "kanji": "<ruby>芸能<rt>げいのう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>に<ruby>興味<rt>きょうみ</rt></ruby>があり、<ruby>番組<rt>ばんぐみ</rt></ruby>をよく<ruby>見<rt>み</rt></ruby>ています。",
             "translation": "Saya tertarik pada pekerjaan di dunia hiburan dan sering menonton acara televisi."
           },
           {
-            "kanji": "あの<ruby>役者<rt>やくしゃ</rt></ruby>は、新しいドラマに<ruby>出演<rt>しゅつえん</rt></ruby>します。",
+            "kanji": "あの<ruby>役者<rt>やくしゃ</rt></ruby>は、<ruby>新<rt>あたら</rt></ruby>しいドラマに<ruby>出演<rt>しゅつえん</rt></ruby>します。",
             "translation": "Aktor itu akan tampil dalam drama baru."
           },
           {
-            "kanji": "有名な<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>が、イベントに集まりました。",
+            "kanji": "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>が、イベントに<ruby>集<rt>あつ</rt></ruby>まりました。",
             "translation": "Para pengisi acara terkenal berkumpul di acara tersebut."
           },
           {
-            "kanji": "兄は学校のイベントで<ruby>司会<rt>しかい</rt></ruby>をします。",
+            "kanji": "<ruby>兄<rt>あに</rt></ruby>は<ruby>学校<rt>がっこう</rt></ruby>のイベントで<ruby>司会<rt>しかい</rt></ruby>をします。",
             "translation": "Kakak laki-laki saya menjadi pembawa acara dalam kegiatan sekolah."
           },
           {
-            "kanji": "この役者は、子供向けの番組にも出演しています。",
+            "kanji": "この<ruby>役者<rt>やくしゃ</rt></ruby>は、<ruby>子供<rt>こども</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>番組<rt>ばんぐみ</rt></ruby>にも<ruby>出演<rt>しゅつえん</rt></ruby>しています。",
             "translation": "Aktor ini juga tampil dalam acara yang ditujukan untuk anak-anak."
           }
         ],
@@ -21974,45 +21974,45 @@
         ],
         "collocations": [
           {
-            "phrase": "美術館を訪れる",
+            "phrase": "<ruby>美術館<rt>びじゅつかん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる",
             "meaning": "mengunjungi museum seni"
           },
           {
-            "phrase": "作品を展示する",
+            "phrase": "<ruby>作品<rt>さくひん</rt></ruby>を<ruby>展示<rt>てんじ</rt></ruby>する",
             "meaning": "memamerkan karya"
           },
           {
-            "phrase": "絵画を鑑賞する",
+            "phrase": "<ruby>絵画<rt>かいが</rt></ruby>を<ruby>鑑賞<rt>かんしょう</rt></ruby>する",
             "meaning": "menikmati dan mengapresiasi lukisan"
           },
           {
-            "phrase": "展示室を観覧する",
+            "phrase": "<ruby>展示室<rt>てんじしつ</rt></ruby>を<ruby>観覧<rt>かんらん</rt></ruby>する",
             "meaning": "melihat ruang pameran"
           },
           {
-            "phrase": "写真を撮影する",
+            "phrase": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮影<rt>さつえい</rt></ruby>する",
             "meaning": "mengambil foto"
           }
         ],
         "examples": [
           {
-            "kanji": "この<ruby>美術館<rt>びじゅつかん</rt></ruby>では、地元の画家の作品を<ruby>展示<rt>てんじ</rt></ruby>しています。",
+            "kanji": "この<ruby>美術館<rt>びじゅつかん</rt></ruby>では、<ruby>地元<rt>じもと</rt></ruby>の<ruby>画家<rt>がか</rt></ruby>の<ruby>作品<rt>さくひん</rt></ruby>を<ruby>展示<rt>てんじ</rt></ruby>しています。",
             "translation": "Museum seni ini memamerkan karya para pelukis setempat."
           },
           {
-            "kanji": "静かな部屋で絵を<ruby>鑑賞<rt>かんしょう</rt></ruby>すると、細かい部分まで楽しめます。",
+            "kanji": "<ruby>静<rt>しず</rt></ruby>かな<ruby>部屋<rt>へや</rt></ruby>で<ruby>絵<rt>え</rt></ruby>を<ruby>鑑賞<rt>かんしょう</rt></ruby>すると、<ruby>細<rt>こま</rt></ruby>かい<ruby>部分<rt>ぶぶん</rt></ruby>まで<ruby>楽<rt>たの</rt></ruby>しめます。",
             "translation": "Dengan menikmati lukisan di ruangan yang tenang, kita dapat mengapresiasi detail-detail kecilnya."
           },
           {
-            "kanji": "来場者は二階の展示室も<ruby>観覧<rt>かんらん</rt></ruby>できます。",
+            "kanji": "<ruby>来場者<rt>らいじょうしゃ</rt></ruby>は<ruby>二階<rt>にかい</rt></ruby>の<ruby>展示室<rt>てんじしつ</rt></ruby>も<ruby>観覧<rt>かんらん</rt></ruby>できます。",
             "translation": "Pengunjung juga dapat melihat ruang pameran di lantai dua."
           },
           {
-            "kanji": "展示品を<ruby>撮影<rt>さつえい</rt></ruby>する前に、係の人に確認してください。",
+            "kanji": "<ruby>展示品<rt>てんじひん</rt></ruby>を<ruby>撮影<rt>さつえい</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>係<rt>かかり</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>してください。",
             "translation": "Sebelum memotret benda pameran, silakan tanyakan kepada petugas."
           },
           {
-            "kanji": "美術館の中では、作品を撮影できない場所もあります。",
+            "kanji": "<ruby>美術館<rt>びじゅつかん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では、<ruby>作品<rt>さくひん</rt></ruby>を<ruby>撮影<rt>さつえい</rt></ruby>できない<ruby>場所<rt>ばしょ</rt></ruby>もあります。",
             "translation": "Di dalam museum seni, ada juga tempat yang melarang pengunjung memotret karya."
           }
         ],
@@ -22051,45 +22051,45 @@
         ],
         "collocations": [
           {
-            "phrase": "陸上競技",
+            "phrase": "<ruby>陸上競技<rt>りくじょうきょうぎ</rt></ruby>",
             "meaning": "cabang olahraga atletik"
           },
           {
-            "phrase": "サッカーの試合",
+            "phrase": "サッカーの<ruby>試合<rt>しあい</rt></ruby>",
             "meaning": "pertandingan sepak bola"
           },
           {
-            "phrase": "好きな種目",
+            "phrase": "<ruby>好<rt>す</rt></ruby>きな<ruby>種目<rt>しゅもく</rt></ruby>",
             "meaning": "cabang atau nomor yang disukai"
           },
           {
-            "phrase": "競技場で行う",
+            "phrase": "<ruby>競技場<rt>きょうぎじょう</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>う",
             "meaning": "mengadakan di arena olahraga"
           },
           {
-            "phrase": "試合を観戦する",
+            "phrase": "<ruby>試合<rt>しあい</rt></ruby>を<ruby>観戦<rt>かんせん</rt></ruby>する",
             "meaning": "menonton pertandingan"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>競技<rt>きょうぎ</rt></ruby>によって、必要な<ruby>道具<rt>どうぐ</rt></ruby>や練習方法が違います。",
+            "kanji": "<ruby>競技<rt>きょうぎ</rt></ruby>によって、<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>道具<rt>どうぐ</rt></ruby>や<ruby>練習方法<rt>れんしゅうほうほう</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>います。",
             "translation": "Peralatan dan cara berlatih berbeda-beda bergantung pada cabang olahraganya."
           },
           {
-            "kanji": "昨日の<ruby>試合<rt>しあい</rt></ruby>は、最後まで結果が分かりませんでした。",
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>結果<rt>けっか</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かりませんでした。",
             "translation": "Hasil pertandingan kemarin tidak dapat diketahui sampai akhir."
           },
           {
-            "kanji": "水泳は、私が一番好きな<ruby>種目<rt>しゅもく</rt></ruby>です。",
+            "kanji": "<ruby>水泳<rt>すいえい</rt></ruby>は、<ruby>私<rt>わたし</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>好<rt>す</rt></ruby>きな<ruby>種目<rt>しゅもく</rt></ruby>です。",
             "translation": "Renang adalah cabang yang paling saya sukai."
           },
           {
-            "kanji": "大きな<ruby>競技場<rt>きょうぎじょう</rt></ruby>でサッカーの試合を<ruby>観戦<rt>かんせん</rt></ruby>しました。",
+            "kanji": "<ruby>大<rt>おお</rt></ruby>きな<ruby>競技場<rt>きょうぎじょう</rt></ruby>でサッカーの<ruby>試合<rt>しあい</rt></ruby>を<ruby>観戦<rt>かんせん</rt></ruby>しました。",
             "translation": "Saya menonton pertandingan sepak bola di stadion besar."
           },
           {
-            "kanji": "家族と一緒に試合を観戦する予定です。",
+            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>試合<rt>しあい</rt></ruby>を<ruby>観戦<rt>かんせん</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
             "translation": "Saya berencana menonton pertandingan bersama keluarga."
           }
         ],
@@ -22127,45 +22127,45 @@
         ],
         "collocations": [
           {
-            "phrase": "大会に出場する",
+            "phrase": "<ruby>大会<rt>たいかい</rt></ruby>に<ruby>出場<rt>しゅつじょう</rt></ruby>する",
             "meaning": "ikut serta dalam turnamen"
           },
           {
-            "phrase": "強いチームと対戦する",
+            "phrase": "<ruby>強<rt>つよ</rt></ruby>いチームと<ruby>対戦<rt>たいせん</rt></ruby>する",
             "meaning": "bertanding melawan tim yang kuat"
           },
           {
-            "phrase": "得点を取る",
+            "phrase": "<ruby>得点<rt>とくてん</rt></ruby>を<ruby>取<rt>と</rt></ruby>る",
             "meaning": "mendapatkan poin"
           },
           {
-            "phrase": "監督の指示",
+            "phrase": "<ruby>監督<rt>かんとく</rt></ruby>の<ruby>指示<rt>しじ</rt></ruby>",
             "meaning": "instruksi pelatih"
           },
           {
-            "phrase": "競技に必要な道具",
+            "phrase": "<ruby>競技<rt>きょうぎ</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>道具<rt>どうぐ</rt></ruby>",
             "meaning": "peralatan yang dibutuhkan untuk olahraga"
           }
         ],
         "examples": [
           {
-            "kanji": "今年、姉は県の大会に<ruby>出場<rt>しゅつじょう</rt></ruby>します。",
+            "kanji": "<ruby>今年<rt>ことし</rt></ruby>、<ruby>姉<rt>あね</rt></ruby>は<ruby>県<rt>けん</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>に<ruby>出場<rt>しゅつじょう</rt></ruby>します。",
             "translation": "Tahun ini, kakak perempuan saya akan mengikuti turnamen tingkat prefektur."
           },
           {
-            "kanji": "決勝で、地元のチームと強いチームが<ruby>対戦<rt>たいせん</rt></ruby>しました。",
+            "kanji": "<ruby>決勝<rt>けっしょう</rt></ruby>で、<ruby>地元<rt>じもと</rt></ruby>のチームと<ruby>強<rt>つよ</rt></ruby>いチームが<ruby>対戦<rt>たいせん</rt></ruby>しました。",
             "translation": "Di babak final, tim setempat bertanding melawan tim yang kuat."
           },
           {
-            "kanji": "後半に<ruby>得点<rt>とくてん</rt></ruby>して、チームは勝ちました。",
+            "kanji": "<ruby>後半<rt>こうはん</rt></ruby>に<ruby>得点<rt>とくてん</rt></ruby>して、チームは<ruby>勝<rt>か</rt></ruby>ちました。",
             "translation": "Tim mencetak poin pada babak kedua dan menang."
           },
           {
-            "kanji": "<ruby>監督<rt>かんとく</rt></ruby>は、試合の前に選手たちへ作戦を説明しました。",
+            "kanji": "<ruby>監督<rt>かんとく</rt></ruby>は、<ruby>試合<rt>しあい</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>選手<rt>せんしゅ</rt></ruby>たちへ<ruby>作戦<rt>さくせん</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>しました。",
             "translation": "Pelatih menjelaskan strategi kepada para pemain sebelum pertandingan."
           },
           {
-            "kanji": "試合に必要な<ruby>道具<rt>どうぐ</rt></ruby>は、前の日に準備しておきましょう。",
+            "kanji": "<ruby>試合<rt>しあい</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>道具<rt>どうぐ</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>準備<rt>じゅんび</rt></ruby>しておきましょう。",
             "translation": "Mari siapkan perlengkapan yang diperlukan untuk pertandingan sehari sebelumnya."
           }
         ],
@@ -22204,45 +22204,45 @@
         ],
         "collocations": [
           {
-            "phrase": "作品を審査する",
+            "phrase": "<ruby>作品<rt>さくひん</rt></ruby>を<ruby>審査<rt>しんさ</rt></ruby>する",
             "meaning": "menilai sebuah karya"
           },
           {
-            "phrase": "審査員を務める",
+            "phrase": "<ruby>審査員<rt>しんさいん</rt></ruby>を<ruby>務<rt>つと</rt></ruby>める",
             "meaning": "bertugas sebagai juri"
           },
           {
-            "phrase": "優秀な人を表彰する",
+            "phrase": "<ruby>優秀<rt>ゆうしゅう</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>を<ruby>表彰<rt>ひょうしょう</rt></ruby>する",
             "meaning": "memberikan penghargaan kepada orang berprestasi"
           },
           {
-            "phrase": "記念品を受け取る",
+            "phrase": "<ruby>記念品<rt>きねんひん</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る",
             "meaning": "menerima suvenir atau kenang-kenangan"
           },
           {
-            "phrase": "写真が趣味だ",
+            "phrase": "<ruby>写真<rt>しゃしん</rt></ruby>が<ruby>趣味<rt>しゅみ</rt></ruby>だ",
             "meaning": "hobi saya adalah fotografi"
           }
         ],
         "examples": [
           {
-            "kanji": "作品は、専門家の<ruby>審査員<rt>しんさいん</rt></ruby>によって<ruby>審査<rt>しんさ</rt></ruby>されます。",
+            "kanji": "<ruby>作品<rt>さくひん</rt></ruby>は、<ruby>専門家<rt>せんもんか</rt></ruby>の<ruby>審査員<rt>しんさいん</rt></ruby>によって<ruby>審査<rt>しんさ</rt></ruby>されます。",
             "translation": "Karya-karya akan dinilai oleh para juri yang ahli."
           },
           {
-            "kanji": "審査員は、一つ一つの作品を丁寧に審査しました。",
+            "kanji": "<ruby>審査員<rt>しんさいん</rt></ruby>は、<ruby>一<rt>ひと</rt></ruby>つ<ruby>一<rt>ひと</rt></ruby>つの<ruby>作品<rt>さくひん</rt></ruby>を<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>審査<rt>しんさ</rt></ruby>しました。",
             "translation": "Para juri menilai setiap karya dengan cermat."
           },
           {
-            "kanji": "結果が決まったら、優秀な参加者を<ruby>表彰<rt>ひょうしょう</rt></ruby>します。",
+            "kanji": "<ruby>結果<rt>けっか</rt></ruby>が<ruby>決<rt>き</rt></ruby>まったたら、<ruby>優秀<rt>ゆうしゅう</rt></ruby>な<ruby>参加者<rt>さんかしゃ</rt></ruby>を<ruby>表彰<rt>ひょうしょう</rt></ruby>します。",
             "translation": "Setelah hasilnya ditetapkan, peserta yang berprestasi akan diberi penghargaan."
           },
           {
-            "kanji": "入賞した人には、小さな<ruby>記念品<rt>きねんひん</rt></ruby>をプレゼントします。",
+            "kanji": "<ruby>入賞<rt>にゅうしょう</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>には、<ruby>小<rt>ちい</rt></ruby>さな<ruby>記念品<rt>きねんひん</rt></ruby>をプレゼントします。",
             "translation": "Orang yang memenangkan penghargaan akan diberi suvenir kecil."
           },
           {
-            "kanji": "写真を撮ることが私の<ruby>趣味<rt>しゅみ</rt></ruby>です。",
+            "kanji": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ることが<ruby>私<rt>わたし</rt></ruby>の<ruby>趣味<rt>しゅみ</rt></ruby>です。",
             "translation": "Memotret adalah hobi saya."
           }
         ],
