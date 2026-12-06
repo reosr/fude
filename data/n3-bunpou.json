@@ -30121,5 +30121,194 @@
         "meaning": "daftar riwayat hidup; CV"
       }
     ]
+  },
+  {
+    "bab": 36,
+    "level": "N3",
+    "title": "Kosakata N3 28: Pariwisata, Penginapan, dan Perjalanan Wisata",
+    "tips": "Bab ini membahas tempat menginap, jenis penginapan Jepang, layanan wisata, serta biaya perjalanan. Perhatikan perbedaan <b>旅館</b> (penginapan tradisional Jepang) dan <b>民宿</b> (penginapan sederhana yang umumnya dikelola keluarga atau penduduk setempat). <br><br><b>Jenis perjalanan:</b> <b>団体旅行</b> adalah perjalanan dalam kelompok, sedangkan <b>個人旅行</b> dilakukan secara mandiri. <b>添乗員</b> merupakan petugas yang mendampingi rombongan wisata. <b>日帰り</b> berarti bepergian tanpa menginap dan pulang pada hari yang sama; <b>連泊する</b> berarti menginap beberapa malam berturut-turut. <br><br><b>Layanan penginapan:</b> <b>空室</b> berarti masih ada kamar yang tersedia, sedangkan <b>満室</b> berarti semua kamar telah terisi. <b>チェックイン</b> adalah proses kedatangan dan penerimaan kamar, sementara <b>チェックアウト</b> adalah proses meninggalkan dan mengembalikan kamar. <br><br><b>Biaya perjalanan:</b> <b>宿泊料金</b> adalah tarif kamar, <b>宿泊費</b> adalah biaya untuk menginap, dan <b>旅費</b> mencakup biaya perjalanan secara lebih luas. <b>旅行代理店</b> merujuk pada agen perjalanan, sedangkan <b>旅行会社</b> adalah perusahaan yang bergerak dalam layanan perjalanan.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "宿泊施設",
+        "kana": "しゅくはくしせつ",
+        "romaji": "shukuhaku shisetsu",
+        "meaning": "fasilitas atau tempat untuk menginap"
+      },
+      {
+        "kanji": "旅館",
+        "kana": "りょかん",
+        "romaji": "ryokan",
+        "meaning": "penginapan tradisional Jepang"
+      },
+      {
+        "kanji": "民宿",
+        "kana": "みんしゅく",
+        "romaji": "minshuku",
+        "meaning": "penginapan sederhana yang dikelola keluarga atau penduduk setempat"
+      },
+      {
+        "kanji": "客室",
+        "kana": "きゃくしつ",
+        "romaji": "kyakushitsu",
+        "meaning": "kamar tamu; kamar penginapan atau hotel"
+      },
+      {
+        "kanji": "和室",
+        "kana": "わしつ",
+        "romaji": "washitsu",
+        "meaning": "kamar bergaya Jepang, biasanya beralaskan tatami"
+      },
+      {
+        "kanji": "洋室",
+        "kana": "ようしつ",
+        "romaji": "youshitsu",
+        "meaning": "kamar bergaya Barat"
+      },
+      {
+        "kanji": "宿泊客",
+        "kana": "しゅくはくきゃく",
+        "romaji": "shukuhaku kyaku",
+        "meaning": "tamu yang menginap di suatu penginapan"
+      },
+      {
+        "kanji": "観光地",
+        "kana": "かんこうち",
+        "romaji": "kankouchi",
+        "meaning": "daerah atau tempat tujuan wisata"
+      },
+      {
+        "kanji": "観光客",
+        "kana": "かんこうきゃく",
+        "romaji": "kankoukyaku",
+        "meaning": "wisatawan; pengunjung tempat wisata"
+      },
+      {
+        "kanji": "観光案内所",
+        "kana": "かんこうあんないじょ",
+        "romaji": "kankou annaijo",
+        "meaning": "pusat informasi pariwisata"
+      },
+      {
+        "kanji": "観光名所",
+        "kana": "かんこうめいしょ",
+        "romaji": "kankou meisho",
+        "meaning": "objek wisata terkenal; tempat wisata utama"
+      },
+      {
+        "kanji": "名所",
+        "kana": "めいしょ",
+        "romaji": "meisho",
+        "meaning": "tempat terkenal atau tempat yang memiliki nilai khusus untuk dikunjungi"
+      },
+      {
+        "kanji": "名物",
+        "kana": "めいぶつ",
+        "romaji": "meibutsu",
+        "meaning": "produk, makanan, atau hal khas dari suatu daerah"
+      },
+      {
+        "kanji": "土産店",
+        "kana": "みやげてん",
+        "romaji": "miyageten",
+        "meaning": "toko suvenir atau toko oleh-oleh"
+      },
+      {
+        "kanji": "旅行代理店",
+        "kana": "りょこうだいりてん",
+        "romaji": "ryokou dairiten",
+        "meaning": "agen perjalanan yang menjual atau mengatur layanan wisata"
+      },
+      {
+        "kanji": "旅行会社",
+        "kana": "りょこうがいしゃ",
+        "romaji": "ryokou gaisha",
+        "meaning": "perusahaan perjalanan atau perusahaan pariwisata"
+      },
+      {
+        "kanji": "旅行日程",
+        "kana": "りょこうにってい",
+        "romaji": "ryokou nittei",
+        "meaning": "jadwal atau susunan kegiatan perjalanan"
+      },
+      {
+        "kanji": "団体旅行",
+        "kana": "だんたいりょこう",
+        "romaji": "dantai ryokou",
+        "meaning": "perjalanan wisata yang dilakukan secara berkelompok"
+      },
+      {
+        "kanji": "個人旅行",
+        "kana": "こじんりょこう",
+        "romaji": "kojin ryokou",
+        "meaning": "perjalanan wisata yang diatur dan dilakukan secara mandiri"
+      },
+      {
+        "kanji": "添乗員",
+        "kana": "てんじょういん",
+        "romaji": "tenjouin",
+        "meaning": "pendamping perjalanan atau petugas yang menemani rombongan wisata"
+      },
+      {
+        "kanji": "空室",
+        "kana": "くうしつ",
+        "romaji": "kuushitsu",
+        "meaning": "kamar kosong yang tersedia untuk disewa atau ditempati"
+      },
+      {
+        "kanji": "満室",
+        "kana": "まんしつ",
+        "romaji": "manshitsu",
+        "meaning": "keadaan ketika semua kamar telah terisi"
+      },
+      {
+        "kanji": "宿泊料金",
+        "kana": "しゅくはくりょうきん",
+        "romaji": "shukuhaku ryoukin",
+        "meaning": "tarif atau biaya menginap"
+      },
+      {
+        "kanji": "チェックイン",
+        "kana": "チェックイン",
+        "romaji": "chekkuin",
+        "meaning": "proses melapor kedatangan dan menerima kamar di penginapan"
+      },
+      {
+        "kanji": "チェックアウト",
+        "kana": "チェックアウト",
+        "romaji": "chekkuauto",
+        "meaning": "proses melapor kepulangan dan mengembalikan kamar"
+      },
+      {
+        "kanji": "連泊する",
+        "kana": "れんぱくする",
+        "romaji": "renpaku suru",
+        "meaning": "menginap beberapa malam berturut-turut di tempat yang sama"
+      },
+      {
+        "kanji": "日帰り",
+        "kana": "ひがえり",
+        "romaji": "higaeri",
+        "meaning": "perjalanan pergi dan pulang pada hari yang sama tanpa menginap"
+      },
+      {
+        "kanji": "宿泊費",
+        "kana": "しゅくはくひ",
+        "romaji": "shukuhakuhi",
+        "meaning": "biaya penginapan; biaya untuk bermalam"
+      },
+      {
+        "kanji": "旅費",
+        "kana": "りょひ",
+        "romaji": "ryohi",
+        "meaning": "biaya perjalanan secara keseluruhan"
+      },
+      {
+        "kanji": "旅行保険",
+        "kana": "りょこうほけん",
+        "romaji": "ryokou hoken",
+        "meaning": "asuransi perjalanan"
+      }
+    ]
   }
 ]
