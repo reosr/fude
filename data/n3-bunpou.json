@@ -25845,5 +25845,610 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 26,
+    "level": "N3",
+    "title": "Kosakata N3 18: Konstruksi, Arsitektur, dan Properti",
+    "tips": "Bab ini membahas perencanaan dan pembangunan gedung, perbaikan rumah, properti sewaan, serta fasilitas bangunan. Perhatikan perbedaan <b>建築</b> (bidang atau kegiatan membangun), <b>改築する</b> (mengubah atau membangun ulang struktur), <b>改装する</b> (memperbarui tampilan atau interior), dan <b>修繕する</b> (memperbaiki bagian yang rusak).",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "建築",
+        "kana": "けんちく",
+        "romaji": "kenchiku",
+        "meaning": "arsitektur; kegiatan membangun gedung"
+      },
+      {
+        "kanji": "建築家",
+        "kana": "けんちくか",
+        "romaji": "kenchikuka",
+        "meaning": "arsitek"
+      },
+      {
+        "kanji": "設計図",
+        "kana": "せっけいず",
+        "romaji": "sekkeizu",
+        "meaning": "gambar rancangan; cetak biru"
+      },
+      {
+        "kanji": "敷地",
+        "kana": "しきち",
+        "romaji": "shikichi",
+        "meaning": "lahan atau area tempat bangunan didirikan"
+      },
+      {
+        "kanji": "工事",
+        "kana": "こうじ",
+        "romaji": "kouji",
+        "meaning": "pekerjaan konstruksi; proyek pembangunan"
+      },
+      {
+        "kanji": "柱",
+        "kana": "はしら",
+        "romaji": "hashira",
+        "meaning": "tiang; pilar bangunan"
+      },
+      {
+        "kanji": "梁",
+        "kana": "はり",
+        "romaji": "hari",
+        "meaning": "balok penyangga horizontal pada bangunan"
+      },
+      {
+        "kanji": "建材",
+        "kana": "けんざい",
+        "romaji": "kenzai",
+        "meaning": "bahan bangunan"
+      },
+      {
+        "kanji": "断熱",
+        "kana": "だんねつ",
+        "romaji": "dannetsu",
+        "meaning": "isolasi panas; penahan perpindahan panas"
+      },
+      {
+        "kanji": "防音",
+        "kana": "ぼうおん",
+        "romaji": "bouon",
+        "meaning": "peredam suara; kedap suara"
+      },
+      {
+        "kanji": "改築する",
+        "kana": "かいちくする",
+        "romaji": "kaichiku suru",
+        "meaning": "membangun ulang atau mengubah struktur bangunan"
+      },
+      {
+        "kanji": "改装する",
+        "kana": "かいそうする",
+        "romaji": "kaisou suru",
+        "meaning": "merenovasi atau memperbarui tampilan interior"
+      },
+      {
+        "kanji": "修繕する",
+        "kana": "しゅうぜんする",
+        "romaji": "shuuzen suru",
+        "meaning": "memperbaiki bagian bangunan yang rusak"
+      },
+      {
+        "kanji": "施工する",
+        "kana": "せこうする",
+        "romaji": "sekou suru",
+        "meaning": "melaksanakan pekerjaan konstruksi"
+      },
+      {
+        "kanji": "工務店",
+        "kana": "こうむてん",
+        "romaji": "koumuten",
+        "meaning": "perusahaan konstruksi atau kontraktor lokal"
+      },
+      {
+        "kanji": "不動産",
+        "kana": "ふどうさん",
+        "romaji": "fudousan",
+        "meaning": "properti; real estat"
+      },
+      {
+        "kanji": "賃貸",
+        "kana": "ちんたい",
+        "romaji": "chintai",
+        "meaning": "penyewaan; properti yang disewakan"
+      },
+      {
+        "kanji": "敷金",
+        "kana": "しききん",
+        "romaji": "shikikin",
+        "meaning": "uang jaminan sewa rumah"
+      },
+      {
+        "kanji": "管理人",
+        "kana": "かんりにん",
+        "romaji": "kanrinin",
+        "meaning": "pengelola atau penjaga gedung"
+      },
+      {
+        "kanji": "引っ越す",
+        "kana": "ひっこす",
+        "romaji": "hikkosu",
+        "meaning": "pindah rumah; pindah tempat tinggal"
+      },
+      {
+        "kanji": "水道",
+        "kana": "すいどう",
+        "romaji": "suidou",
+        "meaning": "saluran air; layanan air leding"
+      },
+      {
+        "kanji": "配管",
+        "kana": "はいかん",
+        "romaji": "haikan",
+        "meaning": "instalasi atau jaringan pipa"
+      },
+      {
+        "kanji": "排水",
+        "kana": "はいすい",
+        "romaji": "haisui",
+        "meaning": "saluran pembuangan air; drainase"
+      },
+      {
+        "kanji": "給湯",
+        "kana": "きゅうとう",
+        "romaji": "kyuutou",
+        "meaning": "penyediaan air panas"
+      },
+      {
+        "kanji": "防水",
+        "kana": "ぼうすい",
+        "romaji": "bousui",
+        "meaning": "kedap air; perlindungan dari air"
+      },
+      {
+        "kanji": "地震",
+        "kana": "じしん",
+        "romaji": "jishin",
+        "meaning": "gempa bumi"
+      },
+      {
+        "kanji": "耐震",
+        "kana": "たいしん",
+        "romaji": "taishin",
+        "meaning": "ketahanan terhadap gempa"
+      },
+      {
+        "kanji": "電気工事",
+        "kana": "でんきこうじ",
+        "romaji": "denki kouji",
+        "meaning": "pekerjaan instalasi listrik"
+      },
+      {
+        "kanji": "増築する",
+        "kana": "ぞうちくする",
+        "romaji": "zouchiku suru",
+        "meaning": "menambah bangunan atau memperluas bangunan yang sudah ada"
+      },
+      {
+        "kanji": "建て替える",
+        "kana": "たてかえる",
+        "romaji": "tatekaeru",
+        "meaning": "membangun kembali dengan mengganti bangunan lama"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Perencanaan bangunan dan area konstruksi",
+        "explanation": "Kelompok ini digunakan ketika membicarakan rancangan awal sebuah bangunan. 建築 adalah bidang atau kegiatan membangun, 建築家 merancang bangunan, 設計図 menunjukkan rancangan teknis, sedangkan 敷地 adalah lahan tempat bangunan didirikan.",
+        "focusWords": [
+          "建築",
+          "建築家",
+          "設計図",
+          "敷地",
+          "工事"
+        ],
+        "collocations": [
+          {
+            "phrase": "建築の計画",
+            "meaning": "rencana pembangunan"
+          },
+          {
+            "phrase": "建築家に相談する",
+            "meaning": "berkonsultasi dengan arsitek"
+          },
+          {
+            "phrase": "設計図を確認する",
+            "meaning": "memeriksa gambar rancangan"
+          },
+          {
+            "phrase": "敷地の広さ",
+            "meaning": "luas lahan bangunan"
+          },
+          {
+            "phrase": "工事を始める",
+            "meaning": "memulai pekerjaan konstruksi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>敷地<rt>しきち</rt></ruby>に、新しい建物を<ruby>建築<rt>けんちく</rt></ruby>する予定です。",
+            "translation": "Di lahan ini, rencananya akan dibangun gedung baru."
+          },
+          {
+            "kanji": "<ruby>建築家<rt>けんちくか</rt></ruby>が、家の<ruby>設計図<rt>せっけいず</rt></ruby>を作りました。",
+            "translation": "Arsitek membuat gambar rancangan rumah."
+          },
+          {
+            "kanji": "<ruby>工事<rt>こうじ</rt></ruby>を始める前に、近所の人へ説明しました。",
+            "translation": "Sebelum pekerjaan konstruksi dimulai, kami menjelaskannya kepada warga sekitar."
+          },
+          {
+            "kanji": "この敷地は広いので、二つの建物を建てられます。",
+            "translation": "Lahan ini luas, jadi dua bangunan dapat didirikan."
+          },
+          {
+            "kanji": "設計図を少し変更してから、工事を始めることになりました。",
+            "translation": "Setelah sedikit mengubah gambar rancangan, pekerjaan konstruksi diputuskan untuk dimulai."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "建築 dan 建築家",
+            "text": "建築（けんちく）merujuk pada bidang atau kegiatan merancang dan membangun bangunan. 建築家（けんちくか）adalah orang yang merancang bangunan."
+          },
+          {
+            "title": "設計図",
+            "text": "設計図（せっけいず）adalah gambar yang menunjukkan rancangan dan ukuran bangunan sebelum dibangun."
+          },
+          {
+            "title": "敷地 dan 工事",
+            "text": "敷地（しきち）adalah area atau lahan tempat bangunan berada. 工事（こうじ）adalah pekerjaan pembangunan, pemasangan, atau perbaikan."
+          }
+        ]
+      },
+      {
+        "title": "Struktur bangunan dan bahan konstruksi",
+        "explanation": "Kelompok ini membahas bagian yang menopang bangunan dan bahan yang digunakan. 柱 adalah tiang vertikal, 梁 adalah balok penyangga, sedangkan 断熱 dan 防音 menjelaskan kemampuan bangunan menahan panas dan suara.",
+        "focusWords": [
+          "柱",
+          "梁",
+          "建材",
+          "断熱",
+          "防音"
+        ],
+        "collocations": [
+          {
+            "phrase": "柱を立てる",
+            "meaning": "memasang tiang"
+          },
+          {
+            "phrase": "梁を支える",
+            "meaning": "menopang balok"
+          },
+          {
+            "phrase": "建材を選ぶ",
+            "meaning": "memilih bahan bangunan"
+          },
+          {
+            "phrase": "断熱性能が高い",
+            "meaning": "memiliki kemampuan isolasi panas yang tinggi"
+          },
+          {
+            "phrase": "防音設備を付ける",
+            "meaning": "memasang peralatan kedap suara"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この建物は、太い<ruby>柱<rt>はしら</rt></ruby>で屋根を<ruby>支えています<rt>ささえています</rt></ruby>。",
+            "translation": "Bangunan ini menopang atap dengan tiang-tiang yang tebal."
+          },
+          {
+            "kanji": "<ruby>天井<rt>てんじょう</rt></ruby>の中には、建物を支える<ruby>梁<rt>はり</rt></ruby>があります。",
+            "translation": "Di dalam langit-langit terdapat balok yang menopang bangunan."
+          },
+          {
+            "kanji": "家を建てるときは、安全な<ruby>建材<rt>けんざい</rt></ruby>を選ぶことが大切です。",
+            "translation": "Saat membangun rumah, penting untuk memilih bahan bangunan yang aman."
+          },
+          {
+            "kanji": "この家は<ruby>断熱<rt>だんねつ</rt></ruby>性能が高く、冬でも<ruby>室内<rt>しつない</rt></ruby>が暖かいです。",
+            "translation": "Rumah ini memiliki isolasi panas yang baik sehingga bagian dalamnya tetap hangat saat musim dingin."
+          },
+          {
+            "kanji": "隣の部屋の音が<ruby>聞こえない<rt>きこえない</rt></ruby>ように、壁に<ruby>防音材<rt>ぼうおんざい</rt></ruby>を<ruby>使いました<rt>つかいました</rt></ruby>。",
+            "translation": "Kami menggunakan bahan peredam suara pada dinding agar suara dari kamar sebelah tidak terdengar."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "柱 dan 梁",
+            "text": "柱（はしら）は penyangga vertikal, sedangkan 梁（はり）は balok horizontal yang membantu menopang struktur bangunan."
+          },
+          {
+            "title": "建材",
+            "text": "建材（けんざい）mencakup bahan yang digunakan untuk membangun, misalnya kayu, beton, kaca, dan bahan pelapis."
+          },
+          {
+            "title": "断熱 dan 防音",
+            "text": "断熱（だんねつ）berkaitan dengan mengurangi perpindahan panas. 防音（ぼうおん）berkaitan dengan mengurangi masuk atau keluarnya suara."
+          }
+        ]
+      },
+      {
+        "title": "Renovasi, perbaikan, dan pelaksanaan proyek",
+        "explanation": "Kosakata ini digunakan untuk membicarakan perubahan pada bangunan yang sudah ada. 改築する mengubah atau membangun ulang bagian struktur, 改装する memperbarui tampilan atau interior, sedangkan 修繕する memperbaiki kerusakan.",
+        "focusWords": [
+          "改築する",
+          "改装する",
+          "修繕する",
+          "施工する",
+          "工務店"
+        ],
+        "collocations": [
+          {
+            "phrase": "家を改築する",
+            "meaning": "membangun ulang atau mengubah struktur rumah"
+          },
+          {
+            "phrase": "店を改装する",
+            "meaning": "merenovasi tampilan toko"
+          },
+          {
+            "phrase": "屋根を修繕する",
+            "meaning": "memperbaiki atap"
+          },
+          {
+            "phrase": "工事を施工する",
+            "meaning": "melaksanakan pekerjaan konstruksi"
+          },
+          {
+            "phrase": "工務店に依頼する",
+            "meaning": "meminta bantuan perusahaan konstruksi"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>古く<rt>ふるく</rt></ruby>なった家を<ruby>改築<rt>かいちく</rt></ruby>することにしました。",
+            "translation": "Kami memutuskan untuk mengubah atau membangun ulang rumah yang sudah tua."
+          },
+          {
+            "kanji": "店の雰囲気を変えるために、<ruby>内装<rt>ないそう</rt></ruby>を<ruby>改装<rt>かいそう</rt></ruby>しました。",
+            "translation": "Kami merenovasi interior untuk mengubah suasana toko."
+          },
+          {
+            "kanji": "<ruby>雨漏り<rt>あまもり</rt></ruby>がするので、屋根を<ruby>修繕<rt>しゅうぜん</rt></ruby>する必要があります。",
+            "translation": "Karena terjadi kebocoran saat hujan, atap perlu diperbaiki."
+          },
+          {
+            "kanji": "専門の会社が、この建物の工事を<ruby>施工<rt>せこう</rt></ruby>しています。",
+            "translation": "Perusahaan khusus sedang melaksanakan pekerjaan konstruksi gedung ini."
+          },
+          {
+            "kanji": "家の改装について、近くの<ruby>工務店<rt>こうむてん</rt></ruby>に相談しました。",
+            "translation": "Saya berkonsultasi dengan perusahaan konstruksi setempat tentang renovasi rumah."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "改築する dan 改装する",
+            "text": "改築する（かいちくする）berfokus pada perubahan struktur atau pembangunan ulang. 改装する（かいそうする）lebih sering berkaitan dengan pembaruan interior atau tampilan."
+          },
+          {
+            "title": "修繕する",
+            "text": "修繕する（しゅうぜんする）berarti memperbaiki bagian bangunan yang rusak agar dapat digunakan kembali."
+          },
+          {
+            "title": "施工する dan 工務店",
+            "text": "施工する（せこうする）berarti melaksanakan pekerjaan sesuai rancangan. 工務店（こうむてん）adalah perusahaan konstruksi yang menangani pembangunan atau renovasi."
+          }
+        ]
+      },
+      {
+        "title": "Properti sewaan dan pindah tempat tinggal",
+        "explanation": "Kelompok ini digunakan dalam urusan mencari rumah atau mengelola bangunan. 不動産 berarti properti atau real estat, 賃貸 berkaitan dengan penyewaan, 敷金 adalah uang jaminan, dan 管理人 mengurus bangunan.",
+        "focusWords": [
+          "不動産",
+          "賃貸",
+          "敷金",
+          "管理人",
+          "引っ越す"
+        ],
+        "collocations": [
+          {
+            "phrase": "不動産会社",
+            "meaning": "perusahaan properti"
+          },
+          {
+            "phrase": "賃貸マンション",
+            "meaning": "apartemen sewaan"
+          },
+          {
+            "phrase": "敷金を払う",
+            "meaning": "membayar uang jaminan sewa"
+          },
+          {
+            "phrase": "管理人に連絡する",
+            "meaning": "menghubungi pengelola gedung"
+          },
+          {
+            "phrase": "来月引っ越す",
+            "meaning": "pindah rumah bulan depan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "駅の近くで<ruby>不動産<rt>ふどうさん</rt></ruby>会社を探しています。",
+            "translation": "Saya sedang mencari perusahaan properti di dekat stasiun."
+          },
+          {
+            "kanji": "この建物には、学生向けの<ruby>賃貸<rt>ちんたい</rt></ruby>の部屋があります。",
+            "translation": "Di gedung ini terdapat kamar sewaan untuk pelajar."
+          },
+          {
+            "kanji": "契約するときに、家賃とは別に<ruby>敷金<rt>しききん</rt></ruby>を<ruby>払いました<rt>はらいました</rt></ruby>。",
+            "translation": "Saat membuat kontrak, saya membayar uang jaminan selain uang sewa."
+          },
+          {
+            "kanji": "水道の問題について、建物の<ruby>管理人<rt>かんりにん</rt></ruby>に連絡しました。",
+            "translation": "Saya menghubungi pengelola gedung mengenai masalah saluran air."
+          },
+          {
+            "kanji": "来月、駅に近いアパートへ<ruby>引っ越す<rt>ひっこす</rt></ruby>予定です。",
+            "translation": "Bulan depan, saya berencana pindah ke apartemen dekat stasiun."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "不動産",
+            "text": "不動産（ふどうさん）merujuk pada properti seperti tanah dan bangunan. 不動産会社 biasanya membantu jual-beli atau penyewaan properti."
+          },
+          {
+            "title": "賃貸 dan 敷金",
+            "text": "賃貸（ちんたい）berkaitan dengan menyewakan atau menyewa properti. 敷金（しききん）adalah uang jaminan yang dibayarkan ketika menyewa rumah di Jepang."
+          },
+          {
+            "title": "管理人 dan 引っ越す",
+            "text": "管理人（かんりにん）adalah orang yang mengelola atau menjaga gedung. 引っ越す（ひっこす）berarti pindah tempat tinggal."
+          }
+        ]
+      },
+      {
+        "title": "Instalasi air dan perlindungan bangunan",
+        "explanation": "Kosakata ini muncul ketika membicarakan fasilitas dasar sebuah rumah. 水道 adalah layanan atau saluran air, 配管 merupakan jaringan pipa, 排水 adalah sistem pembuangan air, dan 給湯 berkaitan dengan penyediaan air panas.",
+        "focusWords": [
+          "水道",
+          "配管",
+          "排水",
+          "給湯",
+          "防水"
+        ],
+        "collocations": [
+          {
+            "phrase": "水道を使う",
+            "meaning": "menggunakan air leding"
+          },
+          {
+            "phrase": "配管を確認する",
+            "meaning": "memeriksa instalasi pipa"
+          },
+          {
+            "phrase": "排水の問題",
+            "meaning": "masalah pembuangan air"
+          },
+          {
+            "phrase": "給湯設備",
+            "meaning": "peralatan penyedia air panas"
+          },
+          {
+            "phrase": "防水工事",
+            "meaning": "pekerjaan pelapisan kedap air"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この家では、<ruby>井戸<rt>いど</rt></ruby>ではなく<ruby>水道<rt>すいどう</rt></ruby>を使っています。",
+            "translation": "Rumah ini menggunakan air leding, bukan air sumur."
+          },
+          {
+            "kanji": "古い建物なので、台所の<ruby>配管<rt>はいかん</rt></ruby>を確認しました。",
+            "translation": "Karena bangunannya sudah tua, kami memeriksa instalasi pipa dapur."
+          },
+          {
+            "kanji": "大雨の後、庭の<ruby>排水<rt>はいすい</rt></ruby>がうまくいかなくなりました。",
+            "translation": "Setelah hujan deras, sistem pembuangan air di halaman tidak berfungsi dengan baik."
+          },
+          {
+            "kanji": "このアパートには、<ruby>各部屋<rt>かくへや</rt></ruby>に<ruby>給湯<rt>きゅうとう</rt></ruby>設備があります。",
+            "translation": "Apartemen ini memiliki fasilitas penyedia air panas di setiap kamar."
+          },
+          {
+            "kanji": "屋上に<ruby>防水<rt>ぼうすい</rt></ruby>の工事をして、雨が入らないようにしました。",
+            "translation": "Kami melakukan pekerjaan pelapisan kedap air di atap agar air hujan tidak masuk."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "水道",
+            "text": "水道（すいどう）は saluran dan layanan air yang disalurkan ke rumah atau bangunan."
+          },
+          {
+            "title": "配管 dan 排水",
+            "text": "配管（はいかん）adalah jaringan pipa yang menyalurkan air atau gas. 排水（はいすい）adalah aliran atau sistem untuk membuang air bekas."
+          },
+          {
+            "title": "給湯 dan 防水",
+            "text": "給湯（きゅうとう）berarti penyediaan air panas. 防水（ぼうすい）berarti perlindungan agar air tidak merembes masuk."
+          }
+        ]
+      },
+      {
+        "title": "Ketahanan gempa dan perubahan bangunan",
+        "explanation": "Kelompok terakhir membahas keamanan bangunan dan perubahan ukurannya. 耐震 menunjukkan kemampuan menahan guncangan gempa, 電気工事 berkaitan dengan instalasi listrik, 増築する menambah bagian bangunan, sedangkan 建て替える mengganti bangunan lama dengan bangunan baru.",
+        "focusWords": [
+          "地震",
+          "耐震",
+          "電気工事",
+          "増築する",
+          "建て替える"
+        ],
+        "collocations": [
+          {
+            "phrase": "地震に備える",
+            "meaning": "bersiap menghadapi gempa"
+          },
+          {
+            "phrase": "耐震設計",
+            "meaning": "rancangan tahan gempa"
+          },
+          {
+            "phrase": "電気工事を行う",
+            "meaning": "melakukan pekerjaan instalasi listrik"
+          },
+          {
+            "phrase": "部屋を増築する",
+            "meaning": "menambah ruangan"
+          },
+          {
+            "phrase": "古い建物を建て替える",
+            "meaning": "membangun kembali gedung lama"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "日本では、<ruby>地震<rt>じしん</rt></ruby>に<ruby>備えた<rt>そなえた</rt></ruby>建物が多く<ruby>建てられています<rt>たてられています</rt></ruby>。",
+            "translation": "Di Jepang, banyak bangunan dibangun dengan persiapan menghadapi gempa."
+          },
+          {
+            "kanji": "この学校は、<ruby>耐震<rt>たいしん</rt></ruby>の基準を<ruby>満たしています<rt>みたしています</rt></ruby>。",
+            "translation": "Sekolah ini memenuhi standar ketahanan terhadap gempa."
+          },
+          {
+            "kanji": "新しい照明を取り付けるために、<ruby>電気工事<rt>でんきこうじ</rt></ruby>を<ruby>行いました<rt>おこないました</rt></ruby>。",
+            "translation": "Kami melakukan pekerjaan instalasi listrik untuk memasang lampu baru."
+          },
+          {
+            "kanji": "家族が<ruby>増えた<rt>ふえた</rt></ruby>ので、二階に部屋を<ruby>増築<rt>ぞうちく</rt></ruby>する予定です。",
+            "translation": "Karena jumlah anggota keluarga bertambah, kami berencana menambah ruangan di lantai dua."
+          },
+          {
+            "kanji": "古い建物は安全上の理由で、来年<ruby>建て替える<rt>たてかえる</rt></ruby>ことになりました。",
+            "translation": "Karena alasan keselamatan, gedung lama diputuskan untuk dibangun kembali tahun depan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "地震 dan 耐震",
+            "text": "地震（じしん）は gempa bumi. 耐震（たいしん）berarti kemampuan atau rancangan yang membuat bangunan lebih mampu menahan guncangan gempa."
+          },
+          {
+            "title": "電気工事",
+            "text": "電気工事（でんきこうじ）adalah pekerjaan pemasangan, perbaikan, atau pengubahan instalasi listrik."
+          },
+          {
+            "title": "増築する dan 建て替える",
+            "text": "増築する（ぞうちくする）berarti menambahkan bagian baru pada bangunan yang sudah ada. 建て替える（たてかえる）berarti mengganti bangunan lama dengan membangun yang baru."
+          }
+        ]
+      }
+    ]
   }
 ]
