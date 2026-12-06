@@ -19892,9 +19892,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "membahas dalam sidang dewan",
-            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 話し合う。",
-            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 話し合う di akhir.",
+            "title": "Membahas suatu hal dalam sidang dewan",
+            "formula": "[Pihak/anggota dewan] は + [Topik] について + 議会（ぎかい／dewan atau parlemen）で + 話し合う（はなしあう／membahas bersama）。",
+            "explanation": "は memperkenalkan pihak yang berdiskusi. について menandai topik pembahasan, sedangkan で menunjukkan tempat diskusi berlangsung. 話し合う（はなしあう／membahas bersama） berarti bertukar pendapat untuk membicarakan suatu hal.",
             "sourcePhrase": "議会で話し合う"
           }
         ]
@@ -19942,9 +19942,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menggubah musik untuk film",
-            "formula": "[Pelaku/topik] は + [Objek] を + 作曲する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 作曲する di akhir.",
+            "title": "Menggubah musik untuk film",
+            "formula": "[Pelaku] は + 映画（えいが／film）のために + 音楽（おんがく／musik）を + 作曲する（さっきょくする／menggubah musik）。",
+            "explanation": "は memperkenalkan orang yang menggubah musik. のために menyatakan tujuan atau karya yang dibuatkan musik. を menandai musik yang digubah, sedangkan 作曲する（さっきょくする／menggubah musik） menjadi kata kerja utama.",
             "sourcePhrase": "映画音楽を作曲する"
           }
         ]
@@ -20020,9 +20020,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menghapus diskriminasi",
-            "formula": "[Pelaku/topik] は + [Objek] を + なくす。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja なくす di akhir.",
+            "title": "Menghapus diskriminasi",
+            "formula": "[Lembaga/pihak] は + 差別（さべつ／diskriminasi）を + なくす（menghapus）。",
+            "explanation": "は memperkenalkan pihak yang mengambil tindakan. を menandai hal yang ingin dihilangkan. なくす berarti menghilangkan atau menghapus sesuatu; ungkapan 差別をなくす berarti menghapus diskriminasi.",
             "sourcePhrase": "差別をなくす"
           }
         ]
@@ -20095,9 +20095,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menanam tanaman pangan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 育てる。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 育てる di akhir.",
+            "title": "Membudidayakan tanaman pangan",
+            "formula": "[Pelaku/petani] は + 作物（さくもつ／tanaman pangan atau hasil pertanian）を + 育てる（そだてる／menanam atau membudidayakan）。",
+            "explanation": "は memperkenalkan orang yang melakukan kegiatan pertanian. を menandai tanaman yang dibudidayakan. 育てる（そだてる／menanam atau membesarkan） adalah kata kerja transitif yang memerlukan objek.",
             "sourcePhrase": "作物を育てる"
           }
         ]
@@ -20170,9 +20170,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menggubah lagu",
-            "formula": "[Pelaku/topik] は + [Objek] を + 作曲する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 作曲する di akhir.",
+            "title": "Menggubah lagu",
+            "formula": "[Pelaku] は + [Film/karya] のために + 曲（きょく／lagu atau musik）を + 作曲する（さっきょくする／menggubah musik）。",
+            "explanation": "のために menyatakan karya yang menjadi tujuan pembuatan musik. を menandai lagu yang digubah. 作曲する（さっきょくする／menggubah musik） digunakan untuk menciptakan musik atau melodi.",
             "sourcePhrase": "曲を作曲する"
           }
         ]
@@ -20241,9 +20241,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "waktu berlalu",
-            "formula": "[Topik] は + [Subjek/hal] が + 経つ。",
-            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "title": "Menyatakan waktu berlalu",
+            "formula": "[Waktu/masa] が + 経つ（たつ／berlalu）。",
+            "explanation": "が menandai waktu yang berlalu. 経つ（たつ／berlalu） digunakan untuk menyatakan berjalannya waktu, misalnya 時間が経つ（じかんがたつ／waktu berlalu）.",
             "sourcePhrase": "時間が経つ"
           }
         ]
@@ -20316,9 +20316,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mematuhi tata krama",
-            "formula": "[Pelaku/topik] は + [Objek] を + 守る。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 守る di akhir.",
+            "title": "Mematuhi tata krama",
+            "formula": "[Pelaku] は + 作法（さほう／tata krama atau cara yang benar）を + 守る（まもる／mematuhi）。",
+            "explanation": "は memperkenalkan orang yang bertindak. を menandai tata krama atau aturan yang dijaga. 守る（まもる／mematuhi atau menaati） dapat digunakan untuk tata krama, peraturan, janji, dan batas waktu.",
             "sourcePhrase": "作法を守る"
           }
         ]
@@ -20391,9 +20391,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "baiklah, mari kita mulai",
-            "formula": "さて、+ [Topik/kegiatan berikutnya]。",
-            "explanation": "さて digunakan untuk mengalihkan pembicaraan atau memulai tahap berikutnya.",
+            "title": "Mengalihkan pembicaraan ke hal berikutnya",
+            "formula": "さて、+ [Topik/kegiatan berikutnya] + を + 始めましょう（はじめましょう／mari mulai）。",
+            "explanation": "さて digunakan untuk mengalihkan pembicaraan atau memulai tahap berikutnya. Setelah さて, sebutkan topik atau kegiatan yang akan dibahas.",
             "sourcePhrase": "さて、始めましょう"
           }
         ]
@@ -20940,9 +20940,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "bertanggung jawab atas pekerjaan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 担当する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 担当する di akhir.",
+            "title": "Bertanggung jawab atas suatu pekerjaan",
+            "formula": "[Pelaku/orang yang bertanggung jawab] は + 仕事（しごと／pekerjaan）を + 担当する（たんとうする／menangani atau bertanggung jawab atas）。",
+            "explanation": "は memperkenalkan orang yang bertanggung jawab. を menandai pekerjaan atau tugas yang ditangani. 担当する（たんとうする／menangani） digunakan untuk menyatakan tanggung jawab atas tugas tertentu.",
             "sourcePhrase": "仕事を担当する"
           }
         ]
@@ -20991,9 +20991,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Bertanya atau berbicara langsung kepada seseorang",
-            "formula": "[Pihak/orang] に + 直接 + [Kata kerja komunikasi]。",
-            "explanation": "に menandai pihak yang menjadi tujuan komunikasi, sedangkan 直接 menerangkan bahwa kegiatan dilakukan secara langsung tanpa perantara."
+            "title": "Bertanya langsung kepada seseorang",
+            "formula": "[Pelaku] は + [Pihak yang ditanya] に + [Isi/hal yang ditanyakan] を + 直接（ちょくせつ／secara langsung）聞く（きく／bertanya atau mendengarkan）。",
+            "explanation": "は memperkenalkan orang yang bertanya. に menandai pihak yang dituju, sedangkan を menandai isi yang ditanyakan. 直接（ちょくせつ／secara langsung） menerangkan bahwa komunikasi dilakukan tanpa perantara."
           }
         ]
       },
@@ -21062,8 +21062,8 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan keberadaan sesuatu di suatu tempat",
-            "formula": "[Tempat] に + [Benda/tempat] が + ある。",
-            "explanation": "に menandai lokasi keberadaan, が menandai benda atau tempat yang ada, dan ある menyatakan keberadaan benda atau tempat."
+            "formula": "[Tempat] の + 地下（ちか／bagian bawah tanah）に + [Benda/tempat] が + ある（ada）。",
+            "explanation": "の menghubungkan tempat dengan bagian bawah tanahnya. に menandai lokasi keberadaan, が menandai benda atau tempat yang ada, dan ある menyatakan keberadaan benda atau tempat."
           }
         ]
       },
@@ -21126,9 +21126,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menjadi seorang ayah",
-            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + なる。",
-            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja なる di akhir.",
+            "title": "Menyatakan perubahan status menjadi ayah",
+            "formula": "[Orang] は + 父親（ちちおや／ayah）に + なる（menjadi）。",
+            "explanation": "は memperkenalkan orang yang mengalami perubahan status. 父親（ちちおや／ayah）に menunjukkan status baru, sedangkan なる berarti menjadi. Pola [Kata Benda] に + なる digunakan untuk menyatakan perubahan menjadi suatu status atau keadaan.",
             "sourcePhrase": "父親になる"
           }
         ]
@@ -21201,9 +21201,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memeriksa isi",
-            "formula": "[Pelaku/topik] は + [Objek] を + 確認する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 確認する di akhir.",
+            "title": "Memeriksa isi atau rincian",
+            "formula": "[Pelaku] は + 内容（ないよう／isi atau rincian）を + 確認する（かくにんする／memeriksa atau memastikan）。",
+            "explanation": "は memperkenalkan orang yang melakukan pemeriksaan. を menandai isi atau rincian yang diperiksa. 確認する（かくにんする／memeriksa atau memastikan） digunakan untuk memastikan bahwa informasi sudah benar atau lengkap.",
             "sourcePhrase": "内容を確認する"
           }
         ]
@@ -21272,9 +21272,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mendengarkan tanpa berbicara",
-            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 聞く。",
-            "explanation": "聞く menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "title": "Mendengarkan tanpa berbicara",
+            "formula": "[Pelaku] は + [Pembicaraan/penjelasan] を + 黙って（だまって／tanpa berbicara）+ 聞く（きく／mendengarkan）。",
+            "explanation": "を menandai pembicaraan yang didengarkan. 黙って（だまって／tanpa berbicara） menerangkan cara mendengarkan, sedangkan 聞く（きく／mendengarkan） menjadi kata kerja utama.",
             "sourcePhrase": "黙って聞く"
           }
         ]
@@ -21341,9 +21341,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mobil bekas",
-            "formula": "[Kata benda 1] の + [Kata benda 2]。",
-            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "title": "Menyatakan mobil bekas",
+            "formula": "中古（ちゅうこ／bekas） の + 車（くるま／mobil）。",
+            "explanation": "中古（ちゅうこ／bekas） menerangkan kondisi barang yang pernah digunakan. の menghubungkan kata penerang dengan kata benda 車（くるま／mobil）, sehingga 中古の車 berarti mobil bekas.",
             "sourcePhrase": "中古の車"
           }
         ]
@@ -21416,9 +21416,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "sesibuk apa pun",
-            "formula": "どんなに + [Kata sifat-い] + くても、[Kalimat utama]。",
-            "explanation": "どんなに ... くても berarti 'seberapa pun ...', lalu diikuti keadaan atau hasil yang tetap berlaku.",
+            "title": "Menyatakan keadaan sekalipun sangat ...",
+            "formula": "どんなに + [Kata Sifat-い bentuk-く] + ても、[Kalimat utama]。<br>Contoh perubahan: 忙しい（いそがしい／sibuk） → 忙しくても（いそがしくても／sekalipun sibuk）。",
+            "explanation": "どんなに ... ても berarti “seberapa pun ...” atau “sekalipun ...”. Kata sifat-い diubah menjadi bentuk-く, lalu ditambah ても. Kalimat utama menjelaskan hal yang tetap berlaku meskipun keadaannya demikian.",
             "sourcePhrase": "どんなに忙しくても"
           }
         ]
@@ -21963,9 +21963,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "membayar dengan uang tunai",
-            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 支払う。",
-            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 支払う di akhir.",
+            "title": "Membayar menggunakan uang tunai",
+            "formula": "[Pembeli/pelaku] は + 現金（げんきん／uang tunai）で + [Biaya/barang] を + 支払う（しはらう／membayar）。",
+            "explanation": "は memperkenalkan pihak yang membayar. で menandai cara atau sarana pembayaran, sedangkan を menandai biaya atau tagihan yang dibayar. 支払う（しはらう／membayar） digunakan untuk pembayaran barang, jasa, atau tagihan.",
             "sourcePhrase": "現金で支払う"
           }
         ]
@@ -22013,9 +22013,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "guntur menggelegar",
-            "formula": "[Topik] は + [Subjek/hal] が + 鳴る。",
-            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "title": "Menyatakan guntur berbunyi",
+            "formula": "[Keterangan waktu] + 雷（かみなり／guntur） が + 鳴る（なる／berbunyi atau menggelegar）。",
+            "explanation": "雷（かみなり／guntur）が menjadi subjek yang menghasilkan bunyi. 鳴る（なる／berbunyi atau menggelegar） digunakan untuk bunyi guntur, bel, alarm, dan suara lainnya.",
             "sourcePhrase": "雷が鳴る"
           }
         ]
@@ -22083,10 +22083,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "membayar dengan uang tunai",
-            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 支払う。",
-            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 支払う di akhir.",
-            "sourcePhrase": "現金で支払う"
+            "title": "Menyatakan penghasilan bertambah",
+            "formula": "[Kata Benda (pemasukan/penghasilan)] が + 増える（ふえる／bertambah）。",
+            "explanation": "が menandai hal yang jumlahnya meningkat. 増える（ふえる／bertambah） adalah kata kerja intransitif; misalnya 収入（しゅうにゅう／penghasilan）が増える berarti penghasilan bertambah.",
+            "sourcePhrase": "収入が増える"
           }
         ]
       },
@@ -22150,10 +22150,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "guntur menggelegar",
-            "formula": "[Topik] は + [Subjek/hal] が + 鳴る。",
-            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
-            "sourcePhrase": "雷が鳴る"
+            "title": "Menyatakan sungai mengalir",
+            "formula": "川（かわ／sungai）が + 流れる（ながれる／mengalir）。",
+            "explanation": "川（かわ／sungai）が menjadi subjek, sedangkan 流れる（ながれる／mengalir） menyatakan gerakan air dari satu tempat ke tempat lain. Kata kerja ini tidak memerlukan objek langsung.",
+            "sourcePhrase": "川が流れる"
           }
         ]
       },
@@ -22230,9 +22230,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "bekas luka tertinggal",
-            "formula": "[Topik] は + [Subjek/hal] が + 残る。",
-            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "title": "Menyatakan bekas luka tertinggal",
+            "formula": "[Bagian tubuh/tempat] に + 傷（きず／luka atau bekas luka）が + 残る（のこる／tertinggal）。",
+            "explanation": "に menunjukkan bagian tubuh atau tempat bekas luka berada. が menandai luka yang tertinggal. 残る（のこる／tertinggal atau tersisa） menyatakan bahwa sesuatu masih ada setelah kejadian berlalu.",
             "sourcePhrase": "傷が残る"
           }
         ]
@@ -22301,9 +22301,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memotong bahan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 切る。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 切る di akhir.",
+            "title": "Memotong bahan",
+            "formula": "[Pelaku] は + 材料（ざいりょう／bahan）を + 切る（きる／memotong）。",
+            "explanation": "は memperkenalkan orang yang melakukan kegiatan. を menandai bahan yang dipotong. 切る（きる／memotong） digunakan untuk memotong bahan makanan, kertas, kain, atau benda lain.",
             "sourcePhrase": "材料を切る"
           }
         ]
@@ -22385,10 +22385,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "perdana menteri mengumumkan",
-            "formula": "[Topik] は + [Subjek/hal] が + 発表する。",
-            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
-            "sourcePhrase": "首相が発表する"
+            "title": "Menyatakan perdana menteri mengumumkan kebijakan",
+            "formula": "首相（しゅしょう／perdana menteri）が + [Kebijakan/informasi] を + 発表する（はっぴょうする／mengumumkan）。",
+            "explanation": "が menandai pihak yang melakukan pengumuman. を menandai kebijakan atau informasi yang diumumkan. 発表する（はっぴょうする／mengumumkan atau mempresentasikan） sering digunakan untuk pengumuman resmi.",
+            "sourcePhrase": "首相が政策を発表する"
           }
         ]
       },
@@ -22456,9 +22456,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "sebenarnya ...",
-            "formula": "実は、+ [Fakta/kalimat utama]。",
-            "explanation": "実は dipakai untuk memperkenalkan informasi sebenarnya yang mungkin belum diketahui lawan bicara.",
+            "title": "Memperkenalkan informasi sebenarnya",
+            "formula": "実は（じつは／sebenarnya）、+ [Fakta/kalimat utama]。",
+            "explanation": "実は（じつは／sebenarnya） digunakan di awal kalimat untuk memperkenalkan fakta atau informasi yang mungkin belum diketahui lawan bicara.",
             "sourcePhrase": "実は〜"
           }
         ]
@@ -23017,9 +23017,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menggerakkan tubuh; beraktivitas fisik",
-            "formula": "[Pelaku/topik] は + [Objek] を + 動かす。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 動かす di akhir.",
+            "title": "Menggerakkan tubuh",
+            "formula": "[Pelaku] は + 身体（しんたい／tubuh）を + 動かす（うごかす／menggerakkan）。",
+            "explanation": "は memperkenalkan orang yang melakukan tindakan. を menandai tubuh atau benda yang digerakkan. 動かす（うごかす／menggerakkan） adalah kata kerja transitif yang membutuhkan objek.",
             "sourcePhrase": "身体を動かす"
           }
         ]
@@ -23098,9 +23098,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "berkonsultasi dengan ibu",
-            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 相談する。",
-            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 相談する di akhir.",
+            "title": "Berkonsultasi dengan ibu",
+            "formula": "[Pelaku] は + 母親（ははおや／ibu）に + [Masalah/topik] を + 相談する（そうだんする／berkonsultasi）。",
+            "explanation": "は memperkenalkan orang yang meminta saran. に menandai pihak yang diajak berkonsultasi, sedangkan を menandai masalah atau topik yang dibicarakan. 相談する（そうだんする／berkonsultasi） digunakan untuk meminta pendapat atau saran.",
             "sourcePhrase": "母親に相談する"
           }
         ]
@@ -23162,9 +23162,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menyeberangi jalan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 横切る。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 横切る di akhir.",
+            "title": "Menyeberangi jalan",
+            "formula": "[Pelaku] は + 道路（どうろ／jalan raya）を + 横切る（よこぎる／menyeberangi atau melintasi）。",
+            "explanation": "は memperkenalkan orang yang bergerak. を menandai jalan atau area yang dilintasi. 横切る（よこぎる／menyeberangi atau melintasi） digunakan untuk bergerak melintasi suatu area dari satu sisi ke sisi lain.",
             "sourcePhrase": "道路を横切る"
           }
         ]
@@ -23235,9 +23235,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memperbaiki pagar tembok",
-            "formula": "[Pelaku/topik] は + [Objek] を + 直す。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 直す di akhir.",
+            "title": "Memperbaiki pagar tembok",
+            "formula": "[Pelaku] は + 塀（へい／pagar tembok）を + 直す（なおす／memperbaiki）。",
+            "explanation": "は memperkenalkan orang yang melakukan perbaikan. を menandai benda yang diperbaiki. 直す（なおす／memperbaiki） digunakan untuk memperbaiki benda, kesalahan, atau keadaan.",
             "sourcePhrase": "塀を直す"
           }
         ]
@@ -23308,9 +23308,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mengunjungi perusahaan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 訪問する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 訪問する di akhir.",
+            "title": "Mengunjungi perusahaan",
+            "formula": "[Pelaku] は + 会社（かいしゃ／perusahaan）を + 訪問する（ほうもんする／mengunjungi）。",
+            "explanation": "は memperkenalkan orang yang berkunjung. を menandai tempat atau lembaga yang dikunjungi. 訪問する（ほうもんする／mengunjungi） lazim dipakai untuk kunjungan resmi atau kunjungan ke organisasi.",
             "sourcePhrase": "会社を訪問する"
           }
         ]
@@ -23425,9 +23425,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memandang dengan tatapan kosong",
-            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 眺める。",
-            "explanation": "眺める menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "title": "Memandang dengan santai atau tanpa perhatian khusus",
+            "formula": "[Pelaku] は + [Pemandangan/objek] を + ぼんやり + 眺める（ながめる／memandang）。",
+            "explanation": "を menandai pemandangan atau objek yang dipandang. ぼんやり menerangkan cara memandang, yaitu tanpa fokus atau tanpa perhatian yang kuat. 眺める（ながめる／memandang atau memperhatikan pemandangan） menjadi kata kerja utama.",
             "sourcePhrase": "ぼんやり眺める"
           }
         ]
@@ -23505,9 +23505,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "leher terasa sakit",
-            "formula": "[Topik] は + [Subjek/hal] が + 痛む。",
-            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "title": "Menyatakan leher terasa sakit",
+            "formula": "首（くび／leher）が + 痛む（いたむ／terasa sakit）。",
+            "explanation": "首（くび／leher）が menjadi subjek yang mengalami rasa sakit. 痛む（いたむ／terasa sakit atau nyeri） digunakan untuk menyatakan bagian tubuh yang terasa nyeri.",
             "sourcePhrase": "首が痛む"
           }
         ]
@@ -23589,9 +23589,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "melepas sepatu di pintu masuk",
-            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana/kelompok] で + [Objek] を + 脱ぐ。",
-            "explanation": "で menandai tempat, cara, sarana, atau kelompok yang melakukan kegiatan; を menandai objek yang dikenai tindakan.",
+            "title": "Melepas sepatu di pintu masuk rumah",
+            "formula": "[Pelaku] は + 玄関（げんかん／pintu masuk rumah）で + 靴（くつ／sepatu）を + 脱ぐ（ぬぐ／melepas）。",
+            "explanation": "は memperkenalkan orang yang melakukan tindakan. で menandai tempat tindakan dilakukan, sedangkan を menandai sepatu yang dilepas. 脱ぐ（ぬぐ／melepas） digunakan untuk melepas pakaian, sepatu, atau aksesori yang dikenakan.",
             "sourcePhrase": "玄関で靴を脱ぐ"
           }
         ]
