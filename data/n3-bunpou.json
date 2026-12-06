@@ -15341,9 +15341,9 @@
       },
       {
         "kanji": "他",
-        "kana": "た",
-        "romaji": "ta",
-        "meaning": "yang lain; selain itu"
+        "kana": "ほか",
+        "romaji": "hoka",
+        "meaning": "lain; yang lain; selain itu"
       },
       {
         "kanji": "田",
@@ -15367,7 +15367,7 @@
         "kanji": "大",
         "kana": "だい",
         "romaji": "dai",
-        "meaning": "besar; utama"
+        "meaning": "besar; utama (sering digunakan sebagai awalan dalam kata majemuk)"
       },
       {
         "kanji": "体育",
@@ -15534,19 +15534,19 @@
         ],
         "examples": [
           {
-            "kanji": "この商品は再利用できる。<ruby>すなわち</ruby>、何度も使えるということだ。",
+            "kanji": "この商品は再利用できる。すなわち、何度も使えるということだ。",
             "translation": "Produk ini dapat digunakan kembali. Dengan kata lain, produk ini bisa dipakai berkali-kali."
           },
           {
-            "kanji": "電車が止まっている。<ruby>したがって</ruby>、別の交通手段を探さなければならない。",
+            "kanji": "電車が止まっている。したがって、別の交通手段を探さなければならない。",
             "translation": "Kereta sedang berhenti beroperasi. Oleh karena itu, kita harus mencari sarana transportasi lain."
           },
           {
-            "kanji": "道に迷ってしまった。<ruby>そこで</ruby>、近くの人に駅への行き方を聞いた。",
+            "kanji": "道に迷ってしまった。そこで、近くの人に駅への行き方を聞いた。",
             "translation": "Saya tersesat. Karena itu, saya bertanya kepada orang di dekat situ tentang jalan ke stasiun."
           },
           {
-            "kanji": "今日は忙しい。<ruby>それでも</ruby>、約束した時間には必ず行きます。",
+            "kanji": "今日は忙しい。それでも、約束した時間には必ず行きます。",
             "translation": "Hari ini saya sibuk. Meskipun begitu, saya pasti datang pada waktu yang sudah dijanjikan."
           }
         ]
@@ -15635,6 +15635,10 @@
           {
             "kanji": "精神的に疲れたときは、少し休むことも必要だ。",
             "translation": "Saat lelah secara mental, beristirahat sebentar juga diperlukan."
+          },
+          {
+            "kanji": "<ruby>成人<rt>せいじん</rt></ruby>を迎えた<ruby>青年<rt>せいねん</rt></ruby>が、初めて自分の給料で<ruby>贅沢<rt>ぜいたく</rt></ruby>な食事をした。",
+            "translation": "Seorang pemuda yang baru memasuki usia dewasa menikmati hidangan mewah untuk pertama kalinya dengan gajinya sendiri."
           }
         ],
         "usageNotes": [
@@ -15690,6 +15694,10 @@
           {
             "kanji": "世間の意見だけでなく、自分でよく考えることが大切だ。",
             "translation": "Penting untuk berpikir sendiri dengan baik, bukan hanya mengikuti pendapat masyarakat."
+          },
+          {
+            "kanji": "<ruby>政府<rt>せいふ</rt></ruby>は安全を守るため、この地域への立ち入りを<ruby>制限<rt>せいげん</rt></ruby>している。危険な場所には<ruby>絶対<rt>ぜったい</rt></ruby>に入らないでください。",
+            "translation": "Demi keselamatan, pemerintah membatasi akses masuk ke wilayah ini. Jangan sekali-kali memasuki tempat yang berbahaya."
           }
         ],
         "usageNotes": [
@@ -15745,6 +15753,18 @@
           {
             "kanji": "この方法は簡単だ。すなわち、特別な道具は必要ない。",
             "translation": "Cara ini sederhana. Dengan kata lain, tidak diperlukan alat khusus."
+          },
+          {
+            "kanji": "買い物に行くので、牛乳とパンをお願いします。それと、卵も買ってきてください。",
+            "translation": "Saya akan pergi berbelanja, jadi tolong beli susu dan roti. Selain itu, belikan juga telur."
+          },
+          {
+            "kanji": "昼食はカレーにしますか。それとも、うどんにしますか。",
+            "translation": "Untuk makan siang, mau makan kari atau udon?"
+          },
+          {
+            "kanji": "この店は少し遠い。だけど、料理がおいしいので、よく来ている。",
+            "translation": "Restoran ini agak jauh. Namun, karena makanannya enak, saya sering datang."
           }
         ],
         "usageNotes": [
@@ -15800,6 +15820,14 @@
           {
             "kanji": "大陸によって、気候や動物の種類が違う。",
             "translation": "Iklim dan jenis hewan berbeda-beda menurut benua."
+          },
+          {
+            "kanji": "シャツの<ruby>袖<rt>そで</rt></ruby>が長かったので、少し折り返した。",
+            "translation": "Karena lengan kemeja terlalu panjang, saya melipatnya sedikit."
+          },
+          {
+            "kanji": "疲れたので、ソファーに座って少し休んだ。",
+            "translation": "Karena lelah, saya duduk di sofa dan beristirahat sebentar."
           }
         ],
         "usageNotes": [
@@ -15854,6 +15882,14 @@
           {
             "kanji": "提出する前に、名前と日付を確かめた。",
             "translation": "Sebelum menyerahkan, saya memastikan nama dan tanggalnya."
+          },
+          {
+            "kanji": "道に迷っていた観光客を<ruby>助<rt>たす</rt></ruby>けるため、駅まで案内した。",
+            "translation": "Saya mengantar wisatawan yang tersesat ke stasiun untuk membantunya."
+          },
+          {
+            "kanji": "彼は椅子から<ruby>立<rt>た</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>がり、窓の外を見た。",
+            "translation": "Dia berdiri dari kursi lalu melihat ke luar jendela."
           }
         ],
         "usageNotes": [
@@ -15909,6 +15945,10 @@
           {
             "kanji": "参加者の大半は学生だった。",
             "translation": "Sebagian besar peserta adalah siswa."
+          },
+          {
+            "kanji": "この地域の<ruby>大部分<rt>だいぶぶん</rt></ruby>は<ruby>平<rt>たい</rt></ruby>らな土地で、<ruby>他<rt>ほか</rt></ruby>の地域より農業が盛んだ。",
+            "translation": "Sebagian besar wilayah ini berupa tanah datar, dan pertaniannya lebih maju dibandingkan wilayah lain."
           }
         ],
         "usageNotes": [
@@ -16077,7 +16117,7 @@
         "meaning": "menghubungkan; menyambungkan"
       },
       {
-        "kanji": "釣",
+        "kanji": "釣り",
         "kana": "つり",
         "romaji": "tsuri",
         "meaning": "memancing; kegiatan memancing"
@@ -16449,8 +16489,8 @@
             "translation": "Adik laki-laki saya pergi ke sekolah dengan bus setiap pagi."
           },
           {
-            "kanji": "工事のため、この道路は夜間の<ruby>通行<rt>つうこう</rt></ruby>が禁止されている。",
-            "translation": "Karena ada pekerjaan konstruksi, jalan ini dilarang dilalui pada malam hari."
+            "kanji": "工事のため、この道路は夜間に多くの車が<ruby>通行<rt>つうこう</rt></ruby>する。歩行者は歩道を歩いてください。",
+            "translation": "Karena ada pekerjaan konstruksi, banyak kendaraan melintas di jalan ini pada malam hari. Pejalan kaki diminta menggunakan trotoar."
           },
           {
             "kanji": "この電車は次の駅を<ruby>通過<rt>つうか</rt></ruby>します。",
@@ -16547,12 +16587,24 @@
           {
             "kanji": "キャンプ場でテントを張って一晩過ごした。",
             "translation": "Saya mendirikan tenda di area perkemahan dan menghabiskan satu malam di sana."
+          },
+          {
+            "kanji": "鹿の<ruby>角<rt>つの</rt></ruby>は、毎年少しずつ生え変わる。",
+            "translation": "Tanduk rusa berganti sedikit demi sedikit setiap tahun."
+          },
+          {
+            "kanji": "鳥は大きな<ruby>翼<rt>つばさ</rt></ruby>を広げて空を飛んだ。",
+            "translation": "Burung itu membentangkan sayapnya yang besar lalu terbang di langit."
+          },
+          {
+            "kanji": "彼女はパーティーに青いドレスを着て出席した。",
+            "translation": "Dia menghadiri pesta dengan mengenakan gaun biru."
           }
         ],
         "usageNotes": [
           {
             "title": "角",
-            "text": "角 dapat berarti sudut atau tanduk. Cara membaca dan maknanya bergantung pada konteks."
+            "text": "Dalam daftar ini, 角 dibaca つの dan berarti tanduk. Untuk sudut atau pojok, 角 biasanya dibaca かど; bacaannya bergantung pada konteks."
           },
           {
             "title": "翼",
@@ -16656,6 +16708,10 @@
           {
             "kanji": "この地域には古い伝統が今も残っている。",
             "translation": "Tradisi lama masih bertahan di wilayah ini."
+          },
+          {
+            "kanji": "旅行には友人を連れ、いくつかの町を訪れた。",
+            "translation": "Saya membawa seorang teman dalam perjalanan dan mengunjungi beberapa kota."
           }
         ],
         "usageNotes": [
@@ -16711,6 +16767,10 @@
           {
             "kanji": "この地域の天候は季節によって大きく変わる。",
             "translation": "Cuaca di wilayah ini banyak berubah bergantung pada musim."
+          },
+          {
+            "kanji": "この鉄道は、地方を走る列車の典型的な例だ。旅行する時に利用する人も多い。",
+            "translation": "Jalur kereta ini merupakan contoh khas kereta yang melayani daerah setempat. Banyak orang juga menggunakannya saat bepergian."
           }
         ],
         "usageNotes": [
@@ -16766,6 +16826,14 @@
           {
             "kanji": "この道路は工事のため、しばらく通れません。",
             "translation": "Jalan ini tidak dapat dilewati untuk sementara karena ada pekerjaan konstruksi."
+          },
+          {
+            "kanji": "この図書館では、地域の伝統に関する資料も読める。",
+            "translation": "Di perpustakaan ini, kita juga dapat membaca bahan bacaan tentang tradisi setempat."
+          },
+          {
+            "kanji": "今月の売り上げトップは、この新しい商品だ。",
+            "translation": "Produk baru inilah yang menempati posisi penjualan teratas bulan ini."
           }
         ],
         "usageNotes": [
@@ -16821,6 +16889,10 @@
           {
             "kanji": "この地方には独特な文化が残っている。",
             "translation": "Budaya yang khas masih bertahan di daerah ini."
+          },
+          {
+            "kanji": "重要なページを飛ばさずに読み、書類をクリップで留めた。",
+            "translation": "Saya membaca tanpa melewatkan halaman penting, lalu menjepit dokumen itu dengan klip."
           }
         ],
         "usageNotes": [
@@ -16908,7 +16980,7 @@
         "kanji": "博士",
         "kana": "はかせ",
         "romaji": "hakase",
-        "meaning": "doktor; gelar doktor"
+        "meaning": "doktor; pakar atau ahli (orang yang memiliki gelar doktor)"
       },
       {
         "kanji": "莫大",
@@ -17184,7 +17256,7 @@
         "kanji": "不自由する",
         "kana": "ふじゆうする",
         "romaji": "fujiyuu suru",
-        "meaning": "mengalami keterbatasan; tidak leluasa"
+        "meaning": "mengalami kesulitan atau keterbatasan; tidak leluasa"
       },
       {
         "kanji": "不正",
@@ -17460,6 +17532,14 @@
           {
             "kanji": "寒さで手が震えて、細かい作業ができなかった。",
             "translation": "Karena kedinginan, tangan saya gemetar dan tidak bisa melakukan pekerjaan yang teliti."
+          },
+          {
+            "kanji": "展示品には触れないでください。",
+            "translation": "Tolong jangan menyentuh benda-benda yang dipamerkan."
+          },
+          {
+            "kanji": "出発するとき、駅のホームで友人に手を振った。",
+            "translation": "Saat berangkat, saya melambaikan tangan kepada teman di peron stasiun."
           }
         ],
         "usageNotes": [
@@ -17515,6 +17595,14 @@
           {
             "kanji": "問題の原因を分析してから、改善方法を考えた。",
             "translation": "Setelah menganalisis penyebab masalah, saya memikirkan cara memperbaikinya."
+          },
+          {
+            "kanji": "この報告書には、調査で分かった重要な部分が含まれている。",
+            "translation": "Laporan ini mencakup bagian penting yang ditemukan melalui penelitian."
+          },
+          {
+            "kanji": "相手の意見をすぐに否定せず、理由を確かめてから判断しよう。",
+            "translation": "Jangan langsung menyangkal pendapat orang lain; periksa alasannya dahulu sebelum mengambil keputusan."
           }
         ],
         "usageNotes": [
@@ -17570,6 +17658,18 @@
           {
             "kanji": "クラス全体の平均点を計算した。",
             "translation": "Saya menghitung nilai rata-rata seluruh kelas."
+          },
+          {
+            "kanji": "この時計は一秒ごとに音が鳴り、時間を知らせる。",
+            "translation": "Jam ini berbunyi setiap satu detik untuk memberi tahu waktu."
+          },
+          {
+            "kanji": "料理を三人分に分けて、テーブルに並べた。",
+            "translation": "Saya membagi makanan menjadi tiga porsi lalu menatanya di meja."
+          },
+          {
+            "kanji": "経験が少ない人は、この競技で不利になることがある。",
+            "translation": "Orang yang kurang berpengalaman terkadang berada pada posisi yang kurang menguntungkan dalam kompetisi ini."
           }
         ],
         "usageNotes": [
@@ -17625,6 +17725,10 @@
           {
             "kanji": "全員が無事に家へ帰ったと聞いて安心した。",
             "translation": "Saya lega mendengar bahwa semua orang pulang dengan selamat."
+          },
+          {
+            "kanji": "普段は通らない道を歩いたら、きれいな風景を見つけた。",
+            "translation": "Ketika berjalan di jalan yang biasanya tidak saya lewati, saya menemukan pemandangan yang indah."
           }
         ],
         "usageNotes": [
@@ -17680,6 +17784,14 @@
           {
             "kanji": "試験で不正をしてはいけません。",
             "translation": "Jangan melakukan kecurangan dalam ujian."
+          },
+          {
+            "kanji": "停電が続き、日常生活に不自由することがあった。",
+            "translation": "Ketika pemadaman listrik berlanjut, kehidupan sehari-hari menjadi tidak leluasa."
+          },
+          {
+            "kanji": "経験の浅い選手は、プロの試合で不利になることがある。",
+            "translation": "Atlet yang kurang berpengalaman terkadang berada dalam posisi yang kurang menguntungkan dalam pertandingan profesional."
           }
         ],
         "usageNotes": [
@@ -17734,6 +17846,10 @@
           {
             "kanji": "この二つの色は似ているが、微妙に違う。",
             "translation": "Kedua warna ini mirip, tetapi berbeda sedikit."
+          },
+          {
+            "kanji": "普段使っている道具が壊れると、仕事に不自由することがある。",
+            "translation": "Jika peralatan yang biasa digunakan rusak, pekerjaan terkadang menjadi sulit dilakukan."
           }
         ],
         "usageNotes": [
@@ -17773,7 +17889,7 @@
         "kanji": "まさか",
         "kana": "まさか",
         "romaji": "masaka",
-        "meaning": "masa mungkin; tidak disangka"
+        "meaning": "masa iya; tidak disangka; tidak mungkin (bergantung konteks)"
       },
       {
         "kanji": "ますます",
@@ -17873,8 +17989,8 @@
       },
       {
         "kanji": "明後日",
-        "kana": "みょうごにち",
-        "romaji": "myougonichi",
+        "kana": "あさって",
+        "romaji": "asatte",
         "meaning": "lusa"
       },
       {
@@ -18312,11 +18428,11 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>まさか</ruby>彼が今日来るとは思わなかった。",
+            "kanji": "まさか彼が今日来るとは思わなかった。",
             "translation": "Saya sama sekali tidak menyangka dia akan datang hari ini."
           },
           {
-            "kanji": "この町は観光客が増えて、<ruby>ますます</ruby>にぎやかになっている。",
+            "kanji": "この町は観光客が増えて、ますますにぎやかになっている。",
             "translation": "Wisatawan di kota ini bertambah dan suasananya semakin ramai."
           },
           {
@@ -18371,6 +18487,22 @@
           {
             "kanji": "使い終わった道具は元の場所に戻してください。",
             "translation": "Setelah selesai digunakan, kembalikan alat ke tempat semula."
+          },
+          {
+            "kanji": "この窓は南を向いている。",
+            "translation": "Jendela ini menghadap ke selatan."
+          },
+          {
+            "kanji": "係の人がハンドルを回すと、機械が動き始めた。",
+            "translation": "Ketika petugas memutar pegangan, mesin mulai bergerak."
+          },
+          {
+            "kanji": "町の回りには、新しい住宅が増えている。",
+            "translation": "Di sekitar kota, jumlah perumahan baru semakin bertambah."
+          },
+          {
+            "kanji": "人と人の心を結ぶのは、日々の小さな思いやりだ。",
+            "translation": "Hal yang menghubungkan hati antarmanusia adalah perhatian kecil dalam kehidupan sehari-hari."
           }
         ],
         "usageNotes": [
@@ -18426,6 +18558,10 @@
           {
             "kanji": "長い間の友情をこれからも大切にしたい。",
             "translation": "Saya ingin terus menjaga persahabatan yang sudah lama terjalin."
+          },
+          {
+            "kanji": "友人は有能な選手として知られ、全国大会で優勝した。",
+            "translation": "Teman saya dikenal sebagai atlet yang cakap dan menjadi juara dalam kejuaraan nasional."
           }
         ],
         "usageNotes": [
@@ -18481,6 +18617,14 @@
           {
             "kanji": "努力を続ければ、やがて結果が出るでしょう。",
             "translation": "Jika terus berusaha, pada akhirnya hasilnya akan terlihat."
+          },
+          {
+            "kanji": "この町で唯一の映画館が、来月閉館することになった。",
+            "translation": "Satu-satunya bioskop di kota ini akan ditutup bulan depan."
+          },
+          {
+            "kanji": "今日は昨日よりやや暖かく、会場はますますにぎやかになってきた。",
+            "translation": "Hari ini sedikit lebih hangat daripada kemarin, dan tempat acara semakin ramai."
           }
         ],
         "usageNotes": [
@@ -18536,6 +18680,14 @@
           {
             "kanji": "会社は利用者からの要求に応えようとしている。",
             "translation": "Perusahaan berusaha memenuhi permintaan para pengguna."
+          },
+          {
+            "kanji": "監督は選手に最後まで走るよう命令した。",
+            "translation": "Pelatih memerintahkan para atlet untuk terus berlari sampai akhir."
+          },
+          {
+            "kanji": "仕事を任されたら、最後まで責任を持って取り組み、会社の規則を守ろう。",
+            "translation": "Jika diberi tanggung jawab atas suatu pekerjaan, kerjakan dengan penuh tanggung jawab sampai akhir dan patuhi peraturan perusahaan."
           }
         ],
         "usageNotes": [
@@ -18592,6 +18744,14 @@
           {
             "kanji": "この物語には、家族の大切さが描かれている。",
             "translation": "Cerita ini menggambarkan pentingnya keluarga."
+          },
+          {
+            "kanji": "物事の原因を考えるときは、情報の元を確かめることが大切だ。",
+            "translation": "Saat memikirkan penyebab suatu hal, penting untuk memastikan sumber informasinya."
+          },
+          {
+            "kanji": "この模様は、小さな要素を組み合わせて作られている。",
+            "translation": "Pola ini dibuat dengan menggabungkan unsur-unsur kecil."
           }
         ],
         "usageNotes": [
@@ -18647,6 +18807,18 @@
           {
             "kanji": "参加者は約百人だった。",
             "translation": "Pesertanya sekitar seratus orang."
+          },
+          {
+            "kanji": "この地域の気温は平年よりやや高い。",
+            "translation": "Suhu di wilayah ini sedikit lebih tinggi daripada rata-rata tahunan."
+          },
+          {
+            "kanji": "この島で唯一の水源は、山の近くにある。",
+            "translation": "Satu-satunya sumber air di pulau ini berada di dekat gunung."
+          },
+          {
+            "kanji": "水は生命を支える大切な要素の一つだ。",
+            "translation": "Air adalah salah satu unsur penting yang menopang kehidupan."
           }
         ],
         "usageNotes": [
