@@ -26450,5 +26450,594 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 27,
+    "level": "N3",
+    "title": "Kosakata N3 19: Penelitian, Eksperimen, dan Pengembangan",
+    "tips": "Bab ini membahas kosakata penelitian, eksperimen, analisis, penemuan, penulisan hasil, dan penerapan teknologi. Perhatikan perbedaan <b>研究</b> (penelitian mendalam), <b>調査</b> (penyelidikan atau survei), <b>発見</b> (menemukan hal yang sudah ada), dan <b>発明</b> (menciptakan hal baru). Kata kerja seperti <b>調べる</b>, <b>比べる</b>, <b>測る</b>, <b>開発する</b>, dan <b>改良する</b> juga dimasukkan ke daftar kosakata baru.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "研究",
+        "kana": "けんきゅう",
+        "romaji": "kenkyuu",
+        "meaning": "penelitian; riset"
+      },
+      {
+        "kanji": "研究者",
+        "kana": "けんきゅうしゃ",
+        "romaji": "kenkyuusha",
+        "meaning": "peneliti"
+      },
+      {
+        "kanji": "実験",
+        "kana": "じっけん",
+        "romaji": "jikken",
+        "meaning": "eksperimen; percobaan"
+      },
+      {
+        "kanji": "調査",
+        "kana": "ちょうさ",
+        "romaji": "chousa",
+        "meaning": "penyelidikan; survei"
+      },
+      {
+        "kanji": "分析",
+        "kana": "ぶんせき",
+        "romaji": "bunseki",
+        "meaning": "analisis"
+      },
+      {
+        "kanji": "観察",
+        "kana": "かんさつ",
+        "romaji": "kansatsu",
+        "meaning": "pengamatan; observasi"
+      },
+      {
+        "kanji": "発見",
+        "kana": "はっけん",
+        "romaji": "hakken",
+        "meaning": "penemuan; menemukan"
+      },
+      {
+        "kanji": "発明",
+        "kana": "はつめい",
+        "romaji": "hatsumei",
+        "meaning": "penemuan; invensi"
+      },
+      {
+        "kanji": "証明",
+        "kana": "しょうめい",
+        "romaji": "shoumei",
+        "meaning": "pembuktian; membuktikan"
+      },
+      {
+        "kanji": "仮説",
+        "kana": "かせつ",
+        "romaji": "kasetsu",
+        "meaning": "hipotesis; dugaan sementara"
+      },
+      {
+        "kanji": "資料",
+        "kana": "しりょう",
+        "romaji": "shiryou",
+        "meaning": "bahan atau dokumen referensi; data pendukung"
+      },
+      {
+        "kanji": "測定",
+        "kana": "そくてい",
+        "romaji": "sokutei",
+        "meaning": "pengukuran"
+      },
+      {
+        "kanji": "比較",
+        "kana": "ひかく",
+        "romaji": "hikaku",
+        "meaning": "perbandingan"
+      },
+      {
+        "kanji": "検討",
+        "kana": "けんとう",
+        "romaji": "kentou",
+        "meaning": "pertimbangan; peninjauan"
+      },
+      {
+        "kanji": "まとめる",
+        "kana": "まとめる",
+        "romaji": "matomeru",
+        "meaning": "merangkum; menyusun menjadi satu"
+      },
+      {
+        "kanji": "調べる",
+        "kana": "しらべる",
+        "romaji": "shiraberu",
+        "meaning": "menyelidiki; mencari tahu"
+      },
+      {
+        "kanji": "比べる",
+        "kana": "くらべる",
+        "romaji": "kuraberu",
+        "meaning": "membandingkan"
+      },
+      {
+        "kanji": "測る",
+        "kana": "はかる",
+        "romaji": "hakaru",
+        "meaning": "mengukur"
+      },
+      {
+        "kanji": "結論",
+        "kana": "けつろん",
+        "romaji": "ketsuron",
+        "meaning": "kesimpulan"
+      },
+      {
+        "kanji": "課題",
+        "kana": "かだい",
+        "romaji": "kadai",
+        "meaning": "tugas; persoalan yang perlu diselesaikan"
+      },
+      {
+        "kanji": "手順",
+        "kana": "てじゅん",
+        "romaji": "tejun",
+        "meaning": "urutan langkah; prosedur"
+      },
+      {
+        "kanji": "影響",
+        "kana": "えいきょう",
+        "romaji": "eikyou",
+        "meaning": "pengaruh; dampak"
+      },
+      {
+        "kanji": "理論",
+        "kana": "りろん",
+        "romaji": "riron",
+        "meaning": "teori"
+      },
+      {
+        "kanji": "技術",
+        "kana": "ぎじゅつ",
+        "romaji": "gijutsu",
+        "meaning": "teknik; teknologi"
+      },
+      {
+        "kanji": "記述",
+        "kana": "きじゅつ",
+        "romaji": "kijutsu",
+        "meaning": "deskripsi; uraian tertulis"
+      },
+      {
+        "kanji": "実用化する",
+        "kana": "じつようかする",
+        "romaji": "jitsuyouka suru",
+        "meaning": "menerapkan menjadi sesuatu yang dapat digunakan secara praktis"
+      },
+      {
+        "kanji": "開発する",
+        "kana": "かいはつする",
+        "romaji": "kaihatsu suru",
+        "meaning": "mengembangkan"
+      },
+      {
+        "kanji": "導入する",
+        "kana": "どうにゅうする",
+        "romaji": "dounyuu suru",
+        "meaning": "memperkenalkan; menerapkan atau memasukkan sistem baru"
+      },
+      {
+        "kanji": "応用する",
+        "kana": "おうようする",
+        "romaji": "ouyou suru",
+        "meaning": "menerapkan; mengaplikasikan"
+      },
+      {
+        "kanji": "改良する",
+        "kana": "かいりょうする",
+        "romaji": "kairyou suru",
+        "meaning": "memperbaiki; menyempurnakan"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Penelitian dan sumber informasi",
+        "explanation": "Kelompok ini dipakai ketika membicarakan kegiatan riset dan bahan yang diperlukan. 研究 berarti penelitian, 研究者 adalah orang yang melakukan penelitian, sedangkan 調査 lebih menekankan kegiatan mengumpulkan informasi untuk mengetahui keadaan atau fakta. 課題 adalah hal yang perlu dikerjakan atau diselesaikan, dan 資料 merupakan dokumen atau bahan pendukung.",
+        "focusWords": [
+          "研究",
+          "研究者",
+          "調査",
+          "課題",
+          "資料"
+        ],
+        "collocations": [
+          {
+            "phrase": "研究を続ける",
+            "meaning": "melanjutkan penelitian"
+          },
+          {
+            "phrase": "研究者として働く",
+            "meaning": "bekerja sebagai peneliti"
+          },
+          {
+            "phrase": "地域を調査する",
+            "meaning": "menyelidiki suatu daerah"
+          },
+          {
+            "phrase": "課題を解決する",
+            "meaning": "menyelesaikan persoalan"
+          },
+          {
+            "phrase": "資料を集める",
+            "meaning": "mengumpulkan bahan atau dokumen"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "大学の研究者が、この地域の水を調査しています。",
+            "translation": "Peneliti universitas sedang menyelidiki air di daerah ini."
+          },
+          {
+            "kanji": "研究を始める前に、必要な資料を集めました。",
+            "translation": "Sebelum memulai penelitian, kami mengumpulkan bahan yang diperlukan."
+          },
+          {
+            "kanji": "今回の調査では、三つの課題が見つかりました。",
+            "translation": "Dalam penyelidikan kali ini, ditemukan tiga persoalan."
+          },
+          {
+            "kanji": "研究者は資料を読んで、問題の原因を調べることにしました。",
+            "translation": "Peneliti memutuskan untuk membaca dokumen dan mencari tahu penyebab masalah."
+          },
+          {
+            "kanji": "この研究は、地域の人々の協力を得て進めています。",
+            "translation": "Penelitian ini dilaksanakan dengan memperoleh kerja sama dari masyarakat setempat."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "研究 dan 調査",
+            "text": "研究（けんきゅう）berfokus pada kegiatan mempelajari suatu bidang atau persoalan secara mendalam. 調査（ちょうさ）berfokus pada pengumpulan informasi untuk mengetahui fakta atau keadaan."
+          },
+          {
+            "title": "課題 dan 資料",
+            "text": "課題（かだい）adalah tugas atau persoalan yang perlu ditangani. 資料（しりょう）adalah bahan referensi seperti dokumen, data, atau gambar yang mendukung pekerjaan."
+          }
+        ]
+      },
+      {
+        "title": "Eksperimen dan pengamatan",
+        "explanation": "Kosakata ini digunakan untuk menjelaskan cara menguji dugaan dan mengamati suatu hal. 実験 adalah percobaan untuk memeriksa sesuatu, 仮説 merupakan dugaan sementara yang akan diuji, 観察 berarti memperhatikan perubahan atau keadaan, sedangkan 測定 dan 測る berkaitan dengan pengukuran.",
+        "focusWords": [
+          "実験",
+          "仮説",
+          "観察",
+          "測定",
+          "測る"
+        ],
+        "collocations": [
+          {
+            "phrase": "実験を行う",
+            "meaning": "melakukan eksperimen"
+          },
+          {
+            "phrase": "仮説を立てる",
+            "meaning": "menyusun hipotesis"
+          },
+          {
+            "phrase": "変化を観察する",
+            "meaning": "mengamati perubahan"
+          },
+          {
+            "phrase": "温度を測定する",
+            "meaning": "mengukur suhu"
+          },
+          {
+            "phrase": "長さを測る",
+            "meaning": "mengukur panjang"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "実験の前に、結果について仮説を立てます。",
+            "translation": "Sebelum eksperimen dimulai, kami menyusun hipotesis mengenai hasilnya."
+          },
+          {
+            "kanji": "研究者は、植物の成長を毎日観察しています。",
+            "translation": "Peneliti mengamati pertumbuhan tanaman setiap hari."
+          },
+          {
+            "kanji": "時間を正確に測るために、新しい機械を使います。",
+            "translation": "Kami menggunakan alat baru untuk mengukur waktu dengan akurat."
+          },
+          {
+            "kanji": "測定の結果を、ノートに記録してください。",
+            "translation": "Catat hasil pengukuran di buku catatan."
+          },
+          {
+            "kanji": "同じ方法で三回実験して、同じ結果になるか確認します。",
+            "translation": "Kami melakukan eksperimen tiga kali dengan metode yang sama untuk memastikan apakah hasilnya juga sama."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "実験 dan 観察",
+            "text": "実験（じっけん）melibatkan percobaan atau pengujian. 観察（かんさつ）berarti mengamati keadaan atau perubahan; pengamatan tidak selalu melibatkan percobaan."
+          },
+          {
+            "title": "測定 dan 測る",
+            "text": "測定（そくてい）adalah kata benda yang berarti pengukuran. 測る（はかる）adalah kata kerja yang berarti mengukur, misalnya waktu, panjang, atau suhu."
+          }
+        ]
+      },
+      {
+        "title": "Analisis dan perbandingan",
+        "explanation": "Setelah informasi terkumpul, data dapat dianalisis dan dibandingkan. 分析 berarti menguraikan informasi agar lebih mudah dipahami. 比較 adalah perbandingan sebagai kegiatan atau konsep, sedangkan 比べる adalah kata kerja 'membandingkan'. 検討 dipakai ketika mempertimbangkan sesuatu dengan cermat, dan 結論 adalah hasil akhir dari pembahasan.",
+        "focusWords": [
+          "分析",
+          "比較",
+          "比べる",
+          "検討",
+          "結論"
+        ],
+        "collocations": [
+          {
+            "phrase": "データを分析する",
+            "meaning": "menganalisis data"
+          },
+          {
+            "phrase": "二つの方法を比較する",
+            "meaning": "membandingkan dua metode"
+          },
+          {
+            "phrase": "結果を比べる",
+            "meaning": "membandingkan hasil"
+          },
+          {
+            "phrase": "計画を検討する",
+            "meaning": "mempertimbangkan rencana"
+          },
+          {
+            "phrase": "結論を出す",
+            "meaning": "menarik kesimpulan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "集めたデータを分析すると、違いがよく分かります。",
+            "translation": "Dengan menganalisis data yang terkumpul, perbedaannya akan terlihat dengan jelas."
+          },
+          {
+            "kanji": "二つの方法を比較して、どちらがよいか考えます。",
+            "translation": "Kami membandingkan dua metode lalu memikirkan mana yang lebih baik."
+          },
+          {
+            "kanji": "二つの資料を比べると、内容の違いが分かります。",
+            "translation": "Jika membandingkan dua dokumen, perbedaan isinya akan terlihat."
+          },
+          {
+            "kanji": "新しい計画を実行する前に、十分に検討します。",
+            "translation": "Sebelum menjalankan rencana baru, kami mempertimbangkannya dengan matang."
+          },
+          {
+            "kanji": "全ての結果を確認してから、最後に結論を出します。",
+            "translation": "Setelah memeriksa semua hasil, kami akhirnya menarik kesimpulan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "分析 dan 比較",
+            "text": "分析（ぶんせき）berarti menguraikan data atau informasi untuk memahami bagian dan hubungannya. 比較（ひかく）berarti melihat persamaan atau perbedaan antara dua hal atau lebih."
+          },
+          {
+            "title": "検討 dan 結論",
+            "text": "検討（けんとう）adalah proses mempertimbangkan sebelum mengambil keputusan. 結論（けつろん）adalah keputusan atau kesimpulan yang diperoleh setelah proses berpikir atau pembahasan."
+          }
+        ]
+      },
+      {
+        "title": "Penemuan dan pengetahuan ilmiah",
+        "explanation": "Kelompok ini membahas hasil penelitian dan perkembangan pengetahuan. 発見 berarti menemukan sesuatu yang sebelumnya belum diketahui, sedangkan 発明 adalah menciptakan sesuatu yang baru. 証明 berarti membuktikan bahwa sesuatu benar. 理論 merupakan penjelasan yang disusun berdasarkan pemikiran atau bukti, dan 技術 berkaitan dengan kemampuan atau metode praktis.",
+        "focusWords": [
+          "発見",
+          "発明",
+          "証明",
+          "理論",
+          "技術"
+        ],
+        "collocations": [
+          {
+            "phrase": "新しい事実を発見する",
+            "meaning": "menemukan fakta baru"
+          },
+          {
+            "phrase": "道具を発明する",
+            "meaning": "menciptakan alat"
+          },
+          {
+            "phrase": "正しさを証明する",
+            "meaning": "membuktikan kebenaran"
+          },
+          {
+            "phrase": "理論を説明する",
+            "meaning": "menjelaskan teori"
+          },
+          {
+            "phrase": "新しい技術を使う",
+            "meaning": "menggunakan teknologi baru"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "研究者は調査中に、新しい生物を発見しました。",
+            "translation": "Peneliti menemukan makhluk hidup baru saat melakukan penyelidikan."
+          },
+          {
+            "kanji": "この発明によって、作業の時間が短くなりました。",
+            "translation": "Berkat penemuan ini, waktu pengerjaan menjadi lebih singkat."
+          },
+          {
+            "kanji": "実験を重ねて、その理論が正しいことを証明します。",
+            "translation": "Melalui eksperimen yang dilakukan berulang kali, kami membuktikan bahwa teori tersebut benar."
+          },
+          {
+            "kanji": "新しい技術を使えば、作業をもっと簡単にできます。",
+            "translation": "Dengan menggunakan teknologi baru, pekerjaan dapat dibuat jauh lebih mudah."
+          },
+          {
+            "kanji": "その理論は、まだ十分に説明されていません。",
+            "translation": "Teori tersebut masih belum dijelaskan secara memadai."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "発見 dan 発明",
+            "text": "発見（はっけん）は menemukan sesuatu yang sudah ada tetapi belum diketahui. 発明（はつめい）adalah menciptakan sesuatu yang sebelumnya belum ada, seperti alat atau metode baru."
+          },
+          {
+            "title": "証明 dan 理論",
+            "text": "証明（しょうめい）berarti menunjukkan dengan bukti bahwa sesuatu benar. 理論（りろん）adalah kerangka penjelasan yang membantu menerangkan suatu fenomena."
+          }
+        ]
+      },
+      {
+        "title": "Prosedur dan penulisan hasil",
+        "explanation": "Saat melakukan penelitian atau pekerjaan, urutan langkah perlu dipahami dan hasilnya perlu dicatat. 手順 berarti urutan langkah atau prosedur. 記述 berarti menjelaskan sesuatu dalam bentuk tulisan. まとめる berarti menyatukan atau merangkum informasi, sedangkan 調べる berarti mencari tahu atau memeriksa. 影響 digunakan untuk menyebut dampak suatu hal terhadap hal lain.",
+        "focusWords": [
+          "手順",
+          "記述",
+          "まとめる",
+          "調べる",
+          "影響"
+        ],
+        "collocations": [
+          {
+            "phrase": "作業の手順",
+            "meaning": "urutan langkah pekerjaan"
+          },
+          {
+            "phrase": "結果を記述する",
+            "meaning": "menguraikan hasil secara tertulis"
+          },
+          {
+            "phrase": "情報をまとめる",
+            "meaning": "merangkum informasi"
+          },
+          {
+            "phrase": "原因を調べる",
+            "meaning": "menyelidiki penyebab"
+          },
+          {
+            "phrase": "大きな影響を与える",
+            "meaning": "memberikan dampak besar"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "作業を始める前に、手順をよく確認してください。",
+            "translation": "Sebelum mulai bekerja, periksa urutan langkahnya dengan saksama."
+          },
+          {
+            "kanji": "レポートには、実験の方法と結果を記述します。",
+            "translation": "Dalam laporan, tuliskan metode dan hasil eksperimen."
+          },
+          {
+            "kanji": "集めた情報を一つの資料にまとめます。",
+            "translation": "Kami merangkum informasi yang terkumpul ke dalam satu dokumen."
+          },
+          {
+            "kanji": "必要な言葉の意味を、辞書で調べることができます。",
+            "translation": "Kita dapat mencari arti kata yang diperlukan di kamus."
+          },
+          {
+            "kanji": "新しい技術が、私たちの生活にどんな影響を与えるか考えます。",
+            "translation": "Kami memikirkan dampak seperti apa yang diberikan teknologi baru terhadap kehidupan kita."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "手順 dan 方法",
+            "text": "手順（てじゅん）menekankan urutan langkah yang harus dilakukan. 方法（ほうほう）lebih umum dan berarti cara atau metode."
+          },
+          {
+            "title": "記述 dan まとめる",
+            "text": "記述（きじゅつ）berfokus pada penjelasan tertulis. まとめる berfokus pada menyusun beberapa informasi menjadi ringkasan atau satu kesatuan."
+          },
+          {
+            "title": "影響",
+            "text": "影響（えいきょう）sering dipakai dengan pola 影響を与える (memberikan pengaruh) atau 影響を受ける (menerima dampak)."
+          }
+        ]
+      },
+      {
+        "title": "Pengembangan dan penerapan teknologi",
+        "explanation": "Kosakata ini digunakan ketika hasil penelitian dikembangkan menjadi sesuatu yang dapat digunakan. 開発する berarti mengembangkan, 実用化する berarti membuat hasil pengembangan dapat digunakan secara praktis, 導入する berarti mulai menggunakan sistem atau metode baru, 応用する berarti menerapkan pengetahuan pada bidang lain, dan 改良する berarti memperbaiki agar kualitas atau fungsinya meningkat.",
+        "focusWords": [
+          "実用化する",
+          "開発する",
+          "導入する",
+          "応用する",
+          "改良する"
+        ],
+        "collocations": [
+          {
+            "phrase": "新しい技術を実用化する",
+            "meaning": "menerapkan teknologi baru agar dapat digunakan secara praktis"
+          },
+          {
+            "phrase": "新しい製品を開発する",
+            "meaning": "mengembangkan produk baru"
+          },
+          {
+            "phrase": "新しい制度を導入する",
+            "meaning": "menerapkan sistem atau aturan baru"
+          },
+          {
+            "phrase": "理論を別の分野に応用する",
+            "meaning": "menerapkan teori pada bidang lain"
+          },
+          {
+            "phrase": "製品を改良する",
+            "meaning": "menyempurnakan produk"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "大学で開発した技術を、工場で実用化する予定です。",
+            "translation": "Teknologi yang dikembangkan di universitas rencananya akan diterapkan di pabrik."
+          },
+          {
+            "kanji": "新しいシステムを導入する前に、使い方を説明します。",
+            "translation": "Sebelum menerapkan sistem baru, kami akan menjelaskan cara penggunaannya."
+          },
+          {
+            "kanji": "この理論は、別の分野にも応用することができます。",
+            "translation": "Teori ini juga dapat diterapkan pada bidang lain."
+          },
+          {
+            "kanji": "使いやすくするために、製品を改良する必要があります。",
+            "translation": "Produk ini perlu disempurnakan agar lebih mudah digunakan."
+          },
+          {
+            "kanji": "利用者の意見を聞きながら、少しずつ改良します。",
+            "translation": "Kami menyempurnakannya sedikit demi sedikit sambil mendengarkan pendapat para pengguna."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "開発する dan 実用化する",
+            "text": "開発する（かいはつする）adalah proses membuat atau mengembangkan sesuatu. 実用化する（じつようかする）adalah tahap ketika hasil pengembangan mulai dapat digunakan dalam praktik."
+          },
+          {
+            "title": "導入する dan 応用する",
+            "text": "導入する（どうにゅうする）berarti mulai memasukkan atau menggunakan sistem, alat, atau metode baru. 応用する（おうようする）berarti menggunakan pengetahuan atau metode yang sudah ada untuk kebutuhan atau bidang lain."
+          },
+          {
+            "title": "改良する",
+            "text": "改良する（かいりょうする）berarti memperbaiki bagian atau fungsi agar hasilnya menjadi lebih baik. Berbeda dari 修理する yang lebih berfokus pada memperbaiki sesuatu yang rusak."
+          }
+        ]
+      }
+    ]
   }
 ]
