@@ -4919,5 +4919,220 @@
         "explanation": "流行（りゅうこう）berarti tren atau sesuatu yang sedang populer."
       }
     ]
+  },
+  {
+    "bab": 72,
+    "questions": [
+      {
+        "id": "b72-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti biaya layanan atau administrasi.",
+        "sentence": "銀行で送金するときは、一定の（ ___ ）が必要です。",
+        "answer": "手数料",
+        "options": [
+          "手数料",
+          "領収書",
+          "残高",
+          "在庫"
+        ],
+        "explanation": "手数料（てすうりょう）adalah biaya yang dibayar untuk layanan atau proses tertentu."
+      },
+      {
+        "id": "b72-v2",
+        "type": "vocab",
+        "question": "Dokumen apa yang menjadi bukti bahwa pembayaran sudah dilakukan?",
+        "sentence": "支払いが終わったので、店員に（ ___ ）をもらいました。",
+        "answer": "領収書",
+        "options": [
+          "領収書",
+          "契約",
+          "商品",
+          "品質"
+        ],
+        "explanation": "領収書（りょうしゅうしょ）adalah kuitansi atau bukti pembayaran."
+      },
+      {
+        "id": "b72-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti saldo rekening.",
+        "sentence": "銀行の口座にいくら残っているか、（ ___ ）を確認してください。",
+        "answer": "残高",
+        "options": [
+          "残高",
+          "支出",
+          "費用",
+          "在庫"
+        ],
+        "explanation": "残高（ざんだか）adalah jumlah uang atau saldo yang masih tersisa di rekening."
+      },
+      {
+        "id": "b72-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti persediaan atau stok barang.",
+        "sentence": "人気の商品は、すぐに（ ___ ）がなくなることがあります。",
+        "answer": "在庫",
+        "options": [
+          "在庫",
+          "契約",
+          "領収書",
+          "手数料"
+        ],
+        "explanation": "在庫（ざいこ）adalah persediaan barang yang masih tersedia."
+      },
+      {
+        "id": "b72-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kontrak atau perjanjian.",
+        "sentence": "新しい（ ___ ）を結ぶ前に、内容を確認してください。",
+        "answer": "契約",
+        "options": [
+          "契約",
+          "取引",
+          "支出",
+          "残高"
+        ],
+        "explanation": "契約（けいやく）adalah perjanjian yang disepakati oleh pihak-pihak terkait."
+      },
+      {
+        "id": "b72-v6",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti membeli atau melakukan pembelian.",
+        "sentence": "必要な部品をオンラインで（ ___ ）しました。",
+        "answer": "購入",
+        "options": [
+          "購入",
+          "発送",
+          "返却",
+          "解約"
+        ],
+        "explanation": "購入する（こうにゅうする）berarti membeli atau melakukan pembelian."
+      },
+      {
+        "id": "b72-v7",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mengirim barang kepada pemesan.",
+        "sentence": "ご注文の商品は、明日の午後に（ ___ ）します。",
+        "answer": "発送",
+        "options": [
+          "発送",
+          "返金",
+          "中止",
+          "更新"
+        ],
+        "explanation": "発送する（はっそうする）berarti mengirim barang atau memproses pengirimannya."
+      },
+      {
+        "id": "b72-v8",
+        "type": "vocab",
+        "question": "Barang yang sudah dibeli dikembalikan ke toko karena ukurannya tidak cocok. Kata kerja yang tepat adalah ...",
+        "sentence": "サイズが合わなかったので、商品を（ ___ ）しました。",
+        "answer": "返品",
+        "options": [
+          "返品",
+          "返却",
+          "返金",
+          "再開"
+        ],
+        "explanation": "返品する（へんぴんする）digunakan untuk mengembalikan barang yang sudah dibeli."
+      },
+      {
+        "id": "b72-v9",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang tepat untuk mengembalikan buku pinjaman ke perpustakaan.",
+        "sentence": "図書館から借りた本を期限までに（ ___ ）してください。",
+        "answer": "返却",
+        "options": [
+          "返却",
+          "返品",
+          "購入",
+          "宣伝"
+        ],
+        "explanation": "返却する（へんきゃくする）berarti mengembalikan barang yang dipinjam."
+      },
+      {
+        "id": "b72-v10",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mengembalikan uang pembayaran.",
+        "sentence": "商品に問題があったため、店は代金を（ ___ ）しました。",
+        "answer": "返金",
+        "options": [
+          "返金",
+          "返却",
+          "発送",
+          "確保"
+        ],
+        "explanation": "返金する（へんきんする）berarti mengembalikan uang kepada pembeli atau pelanggan."
+      },
+      {
+        "id": "b72-v11",
+        "type": "vocab",
+        "question": "Pilih kata kerja dari sudut pandang loket atau pihak yang menerima permohonan.",
+        "sentence": "この窓口では、平日の午前中に申請を（ ___ ）ています。",
+        "answer": "受け付け",
+        "options": [
+          "受け付け",
+          "届け出",
+          "取り消し",
+          "引き落とし"
+        ],
+        "explanation": "受け付ける（うけつける）berarti menerima permohonan, pendaftaran, atau pesanan."
+      },
+      {
+        "id": "b72-v12",
+        "type": "vocab",
+        "question": "Ketika alamat tempat tinggal berubah, seseorang harus melaporkannya secara resmi. Pilih kata yang tepat.",
+        "sentence": "住所が変わった場合は、市役所に（ ___ ）てください。",
+        "answer": "届け出",
+        "options": [
+          "届け出",
+          "申し込み",
+          "取り消し",
+          "浪費"
+        ],
+        "explanation": "届け出る（とどけでる）berarti melaporkan atau memberitahukan sesuatu secara resmi."
+      },
+      {
+        "id": "b72-v13",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang tepat untuk membatalkan reservasi tertentu.",
+        "sentence": "予約の日時を間違えたので、すぐに予約を（ ___ ）ことにしました。",
+        "answer": "取り消す",
+        "options": [
+          "取り消す",
+          "更新する",
+          "再開する",
+          "確保する"
+        ],
+        "explanation": "取り消す（とりけす）digunakan untuk membatalkan pesanan, reservasi, atau tindakan tertentu."
+      },
+      {
+        "id": "b72-v14",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mengirim uang ke rekening tujuan.",
+        "sentence": "参加費は、指定された口座に（ ___ ）んでください。",
+        "answer": "振り込",
+        "options": [
+          "振り込",
+          "引き落と",
+          "受け付け",
+          "取り消"
+        ],
+        "explanation": "振り込む（ふりこむ）berarti mentransfer uang ke rekening tujuan."
+      },
+      {
+        "id": "b72-v15",
+        "type": "vocab",
+        "question": "Tagihan bulanan yang diambil otomatis dari rekening menggunakan kata kerja ...",
+        "sentence": "家賃は毎月、銀行口座から自動的に（ ___ ）とされます。",
+        "answer": "引き落",
+        "options": [
+          "引き落",
+          "振り込",
+          "取り消",
+          "届け出"
+        ],
+        "explanation": "引き落とす（ひきおとす）berarti menarik atau mendebit uang dari rekening, sering kali secara otomatis."
+      }
+    ]
   }
 ]
