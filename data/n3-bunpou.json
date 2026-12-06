@@ -8552,20 +8552,20 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 合う — saling melakukan ...",
-        "formula": "[Batang bentuk-ます] + 合う（あう／cocok）。<br>話します（はなします／berbicara） → 話し合う（はなしあう／berdiskusi; membicarakan bersama）。<br>助けます → 助け合う（あう／cocok）。",
+        "formula": "[Batang bentuk-ます] + 合う（あう／saling melakukan; timbal balik）。<br>話します（はなします／berbicara） → 話し合う（はなしあう／berdiskusi; membicarakan bersama）。<br>助けます（たすけます／membantu） → 助け合う（たすけあう／saling membantu）。",
         "meaning": "saling melakukan suatu tindakan; melakukan bersama secara timbal balik",
         "explanation": "Pola ini menggabungkan dua tindakan untuk menunjukkan bahwa dua orang atau lebih melakukan sesuatu satu sama lain. Maknanya bukan sekadar melakukan aktivitas yang sama pada waktu bersamaan, tetapi ada hubungan timbal balik antarorang.",
         "nuance": "Biasanya dipakai untuk tindakan yang melibatkan dua pihak atau lebih, seperti berdiskusi, membantu, atau memahami satu sama lain.",
-        "memo": "Perhatikan batang bentuk-ます: 話します（はなします／berbicara） menjadi 話し, lalu ditambah 合う（あう／cocok）.",
+        "memo": "Perhatikan batang bentuk-ます: 話します（はなします／berbicara） menjadi 話し, lalu ditambah 合う（あう／saling melakukan; timbal balik）.",
         "register": "Netral; sering digunakan dalam percakapan maupun tulisan.",
         "compare": [
           {
             "with": "一緒に（いっしょに／bersama-sama） + Kata Kerja",
-            "diff": "一緒に（いっしょに／bersama-sama） hanya menyatakan melakukan sesuatu bersama. 合う（あう／cocok） menekankan tindakan timbal balik, misalnya saling membantu."
+            "diff": "一緒に（いっしょに／bersama-sama） hanya menyatakan melakukan sesuatu bersama. 合う（あう／saling melakukan; timbal balik） menekankan tindakan timbal balik, misalnya saling membantu."
           }
         ],
         "mistakes": [
-          "Jangan menambahkan bentuk kamus langsung sebelum 合う（あう／cocok）: gunakan 話し合う（はなしあう／berdiskusi; membicarakan bersama）, bukan 話す（はなす／berbicara）合う."
+          "Jangan menambahkan bentuk kamus langsung sebelum 合う（あう／saling melakukan; timbal balik）: gunakan 話し合う（はなしあう／berdiskusi; membicarakan bersama）, bukan 話す（はなす／berbicara）合う."
         ],
         "examples": [
           {
@@ -8589,16 +8589,16 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 上げる — menyelesaikan sampai tuntas",
-        "formula": "[Batang bentuk-ます] + 上げる（あげる／memberi）。<br>書きます（かきます／menulis） → 書き上げる（あげる／memberi）。<br>作ります（つくります／membuat） → 作り上げる（あげる／memberi）。",
+        "formula": "[Batang bentuk-ます] + 上げる（あげる／menyelesaikan hingga tuntas）。<br>書きます（かきます／menulis） → 書き上げる（かきあげる／menyelesaikan penulisan）。<br>作ります（つくります／membuat） → 作り上げる（つくりあげる／mewujudkan atau menyelesaikan pembuatan）。",
         "meaning": "menyelesaikan sesuatu sampai tuntas; menghasilkan sesuatu melalui proses",
         "explanation": "Pola ini menekankan bahwa suatu pekerjaan atau karya berhasil diselesaikan. Sering digunakan untuk tulisan, karya, bangunan, atau hasil yang membutuhkan proses dan usaha.",
         "nuance": "Menyoroti hasil akhir yang berhasil diwujudkan, bukan sekadar tindakan yang dilakukan.",
-        "memo": "Contoh umum: 書き上げる（あげる／memberi） (menyelesaikan tulisan), 作り上げる (membangun atau menciptakan sampai selesai).",
+        "memo": "Contoh umum: 書き上げる（あげる／menyelesaikan hingga tuntas） (menyelesaikan tulisan), 作り上げる (membangun atau menciptakan sampai selesai).",
         "register": "Netral sampai tulisan; lazim untuk pekerjaan dan karya.",
         "compare": [
           {
             "with": "～切る（きる／memotong）",
-            "diff": "上げる（あげる／memberi） menekankan tercapainya hasil akhir. 切る（きる／memotong） menekankan bahwa tindakan dilakukan sepenuhnya atau sampai habis."
+            "diff": "上げる（あげる／menyelesaikan hingga tuntas） menekankan tercapainya hasil akhir. 切る（きる／memotong） menekankan bahwa tindakan dilakukan sepenuhnya atau sampai habis."
           }
         ],
         "mistakes": [
@@ -8626,7 +8626,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 切る — melakukan sampai habis/tuntas",
-        "formula": "[Batang bentuk-ます] + 切る（きる／memotong）。<br>食べます（たべます／makan） → 食べ切る（きる／memotong）。<br>走ります（はしります／berlari） → 走り切る（きる／memotong）。",
+        "formula": "[Batang bentuk-ます] + 切る（きる／menuntaskan; menghabiskan）。<br>食べます（たべます／makan） → 食べ切る（たべきる／menghabiskan seluruhnya）。<br>走ります（はしります／berlari） → 走り切る（はしりきる／berlari sampai tuntas）。",
         "meaning": "menghabiskan seluruhnya; menuntaskan suatu tindakan",
         "explanation": "Pola ini menekankan bahwa tindakan dilakukan sampai selesai atau seluruh jumlahnya habis. Pola ini sering dipakai untuk makanan, pekerjaan, jarak, atau hal yang mempunyai batas akhir.",
         "nuance": "Menekankan penyelesaian penuh atau tidak tersisa.",
@@ -8635,11 +8635,11 @@
         "compare": [
           {
             "with": "～抜く（ぬく／mencabut; mengeluarkan; melewatkan）",
-            "diff": "切る（きる／memotong） menekankan tindakan selesai atau habis. 抜く（ぬく／mencabut; mengeluarkan; melewatkan） menekankan ketekunan bertahan sampai akhir meskipun sulit."
+            "diff": "切る（きる／menuntaskan; menghabiskan） menekankan tindakan selesai atau habis. 抜く（ぬく／mencabut; mengeluarkan; melewatkan） menekankan ketekunan bertahan sampai akhir meskipun sulit."
           }
         ],
         "mistakes": [
-          "Bedakan 食べ切る（きる／memotong） (menghabiskan semuanya) dengan 食べ終わる（おわる／selesai） (selesai makan); fokus maknanya tidak selalu sama."
+          "Bedakan 食べ切る（きる／menuntaskan; menghabiskan） (menghabiskan semuanya) dengan 食べ終わる（おわる／selesai） (selesai makan); fokus maknanya tidak selalu sama."
         ],
         "examples": [
           {
@@ -8663,16 +8663,16 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 切れない — tidak sanggup menyelesaikan semuanya",
-        "formula": "[Batang bentuk-ます] + 切れない。<br>食べます（たべます／makan） → 食べ切れない。<br>使います（つかいます／menggunakan） → 使い切れない。",
+        "formula": "[Batang bentuk-ます] + 切れない（tidak sanggup menuntaskan atau menghabiskan）。<br>食べます（たべます／makan） → 食べ切れない（たべきれない／tidak sanggup menghabiskan semuanya）。<br>使います（つかいます／menggunakan） → 使い切れない（つかいきれない／tidak dapat menggunakan semuanya sampai habis）。",
         "meaning": "tidak mampu menghabiskan atau menyelesaikan semuanya",
-        "explanation": "Ini adalah bentuk negatif dari kata kerja gabungan ～切る（きる／memotong）. Gunakan ketika jumlah, durasi, atau tingkat kesulitan membuat suatu hal tidak mungkin diselesaikan seluruhnya.",
+        "explanation": "Ini adalah bentuk negatif dari kata kerja gabungan ～切る（きる／menuntaskan; menghabiskan）. Gunakan ketika jumlah, durasi, atau tingkat kesulitan membuat suatu hal tidak mungkin diselesaikan seluruhnya.",
         "nuance": "Sering menunjukkan bahwa jumlah atau bebannya terlalu besar bagi kemampuan atau waktu yang tersedia.",
         "memo": "食べ切れない berarti tidak sanggup menghabiskan semuanya; bukan sekadar tidak ingin makan.",
         "register": "Netral; umum dalam percakapan.",
         "compare": [
           {
-            "with": "～切る（きる／memotong）",
-            "diff": "切る（きる／memotong） menyatakan berhasil menuntaskan semuanya. 切れない menyatakan tidak mampu menuntaskannya."
+            "with": "～切る（きる／menuntaskan; menghabiskan）",
+            "diff": "切る（きる／menuntaskan; menghabiskan） menyatakan berhasil menuntaskan semuanya. 切れない menyatakan tidak mampu menuntaskannya."
           }
         ],
         "mistakes": [
@@ -8700,20 +8700,20 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 込む — masuk ke dalam atau melakukan secara mendalam",
-        "formula": "[Batang bentuk-ます] + 込む（こむ／menjadi ramai/padat）。<br>乗ります → 乗り込む（こむ／menjadi ramai/padat）。<br>考えます（かんがえます／memikirkan） → 考え（かんがえ／pikiran; pendapat）込む（こむ／menjadi ramai/padat）。",
+        "formula": "[Batang bentuk-ます] + 込む（こむ／masuk ke dalam; melakukan secara mendalam）。<br>乗ります（のります／naik） → 乗り込む（のりこむ／masuk atau naik ke dalam kendaraan）。<br>考えます（かんがえます／memikirkan） → 考え込む（かんがえこむ／berpikir secara mendalam）。",
         "meaning": "masuk ke dalam; melakukan sesuatu secara mendalam atau intens",
-        "explanation": "込む（こむ／menjadi ramai/padat） dapat memberi makna gerakan menuju bagian dalam, seperti masuk ke kendaraan, atau memperdalam tindakan/keadaan, seperti berpikir dengan serius. Arti tepatnya bergantung pada kata kerja gabungannya.",
-        "nuance": "Maknanya tidak selalu 'masuk secara fisik'; pada 考え（かんがえ／pikiran; pendapat）込む（こむ／menjadi ramai/padat）, misalnya, maknanya adalah tenggelam dalam pikiran.",
-        "memo": "Pelajari kata gabungan yang umum sebagai satu kosakata: 飛び込む（こむ／menjadi ramai/padat）, 乗り込む, 考え（かんがえ／pikiran; pendapat）込む.",
+        "explanation": "込む（こむ／masuk ke dalam; melakukan secara mendalam） dapat memberi makna gerakan menuju bagian dalam, seperti masuk ke kendaraan, atau memperdalam tindakan/keadaan, seperti berpikir dengan serius. Arti tepatnya bergantung pada kata kerja gabungannya.",
+        "nuance": "Maknanya tidak selalu 'masuk secara fisik'; pada 考え（かんがえ／pikiran; pendapat）込む（こむ／masuk ke dalam; melakukan secara mendalam）, misalnya, maknanya adalah tenggelam dalam pikiran.",
+        "memo": "Pelajari kata gabungan yang umum sebagai satu kosakata: 飛び込む（こむ／masuk ke dalam; melakukan secara mendalam）, 乗り込む, 考え（かんがえ／pikiran; pendapat）込む.",
         "register": "Netral.",
         "compare": [
           {
             "with": "～続ける（つづける／melanjutkan）",
-            "diff": "続ける（つづける／melanjutkan） menekankan tindakan berlangsung terus. 込む（こむ／menjadi ramai/padat） dapat menandai gerakan ke dalam atau tindakan yang dilakukan dengan mendalam."
+            "diff": "続ける（つづける／melanjutkan） menekankan tindakan berlangsung terus. 込む（こむ／masuk ke dalam; melakukan secara mendalam） dapat menandai gerakan ke dalam atau tindakan yang dilakukan dengan mendalam."
           }
         ],
         "mistakes": [
-          "Jangan menerjemahkan semua kata kerja + 込む（こむ／menjadi ramai/padat） secara harfiah sebagai 'masuk'; periksa makna gabungannya."
+          "Jangan menerjemahkan semua kata kerja + 込む（こむ／masuk ke dalam; melakukan secara mendalam） secara harfiah sebagai 'masuk'; periksa makna gabungannya."
         ],
         "examples": [
           {
@@ -8737,16 +8737,16 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 直す — melakukan kembali untuk memperbaiki",
-        "formula": "[Batang bentuk-ます] + 直す（なおす／memperbaiki）。<br>書きます（かきます／menulis） → 書き直す（なおす／memperbaiki）。<br>考えます（かんがえます／memikirkan） → 考え（かんがえ／pikiran; pendapat）直す（なおす／memperbaiki）。",
+        "formula": "[Batang bentuk-ます] + 直す（なおす／melakukan ulang untuk memperbaiki）。<br>書きます（かきます／menulis） → 書き直す（かきなおす／menulis ulang untuk memperbaiki）。<br>考えます（かんがえます／memikirkan） → 考え直す（かんがえなおす／mempertimbangkan kembali）。",
         "meaning": "mengulang atau melakukan kembali dengan tujuan memperbaiki",
         "explanation": "Gunakan pola ini ketika suatu tindakan perlu dilakukan sekali lagi karena ada kesalahan, hasilnya kurang baik, atau ingin memperbaikinya. Tindakan kedua biasanya dilakukan dengan sengaja untuk menghasilkan versi yang lebih tepat.",
         "nuance": "Bukan sekadar mengulangi; sering ada tujuan untuk memperbaiki hasil sebelumnya.",
-        "memo": "Contoh: 書き直す（なおす／memperbaiki） (menulis ulang), 考え（かんがえ／pikiran; pendapat）直す (mempertimbangkan kembali), やり直す (mengerjakan ulang).",
+        "memo": "Contoh: 書き直す（なおす／melakukan ulang untuk memperbaiki） (menulis ulang), 考え（かんがえ／pikiran; pendapat）直す (mempertimbangkan kembali), やり直す (mengerjakan ulang).",
         "register": "Netral.",
         "compare": [
           {
             "with": "もう一度（いちど／sekali; satu kali） + Kata Kerja",
-            "diff": "もう一度（いちど／sekali; satu kali） menyatakan pengulangan satu kali lagi. 直す（なおす／memperbaiki） menambahkan nuansa memperbaiki atau mengoreksi."
+            "diff": "もう一度（いちど／sekali; satu kali） menyatakan pengulangan satu kali lagi. 直す（なおす／melakukan ulang untuk memperbaiki） menambahkan nuansa memperbaiki atau mengoreksi."
           }
         ],
         "mistakes": [
@@ -8774,7 +8774,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 抜く — bertahan sampai akhir",
-        "formula": "[Batang bentuk-ます] + 抜く（ぬく／mencabut; mengeluarkan; melewatkan）。<br>考えます（かんがえます／memikirkan） → 考え（かんがえ／pikiran; pendapat）抜く（ぬく／mencabut; mengeluarkan; melewatkan）。<br>やります → やり抜く（ぬく／mencabut; mengeluarkan; melewatkan）。",
+        "formula": "[Batang bentuk-ます] + 抜く（ぬく／bertahan atau menuntaskan sampai akhir）。<br>考えます（かんがえます／memikirkan） → 考え抜く（かんがえぬく／memikirkan dengan sungguh-sungguh sampai tuntas）。<br>やります（やります／melakukan） → やり抜く（やりぬく／menuntaskan sampai akhir）。",
         "meaning": "terus berusaha sampai tuntas; menyelesaikan dengan ketekunan",
         "explanation": "Pola ini menekankan ketekunan untuk terus melakukan sesuatu sampai akhir, meskipun prosesnya sulit atau melelahkan. Sering digunakan untuk usaha, perjuangan, berpikir, atau pekerjaan jangka panjang.",
         "nuance": "Fokusnya pada keteguhan dan usaha sepanjang proses, bukan hanya hasil akhirnya.",
@@ -8783,11 +8783,11 @@
         "compare": [
           {
             "with": "～切る（きる／memotong）",
-            "diff": "切る（きる／memotong） menyoroti tindakan yang selesai atau habis. 抜く（ぬく／mencabut; mengeluarkan; melewatkan） menyoroti usaha untuk bertahan sampai akhir."
+            "diff": "切る（きる／memotong） menyoroti tindakan yang selesai atau habis. 抜く（ぬく／bertahan atau menuntaskan sampai akhir） menyoroti usaha untuk bertahan sampai akhir."
           }
         ],
         "mistakes": [
-          "Jangan menyamakan ～抜く（ぬく／mencabut; mengeluarkan; melewatkan） dengan ～出す（だす／mengeluarkan）; keduanya membentuk kata kerja gabungan dengan makna berbeda."
+          "Jangan menyamakan ～抜く（ぬく／bertahan atau menuntaskan sampai akhir） dengan ～出す（だす／mengeluarkan）; keduanya membentuk kata kerja gabungan dengan makna berbeda."
         ],
         "examples": [
           {
@@ -8811,20 +8811,20 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 通す — melakukan sampai selesai atau mempertahankan sikap",
-        "formula": "[Batang bentuk-ます] + 通す（とおす／melewatkan; meneruskan; membiarkan lewat）。<br>読みます（よみます／membaca） → 読み通す（とおす／melewatkan; meneruskan; membiarkan lewat）。<br>押します（おします／membubuhkan cap; menekan） → 押し通す（とおす／melewatkan; meneruskan; membiarkan lewat）。",
+        "formula": "[Batang bentuk-ます] + 通す（とおす／meneruskan sampai akhir; mempertahankan）。<br>読みます（よみます／membaca） → 読み通す（よみとおす／membaca sampai selesai）。<br>押します（おします／menekan） → 押し通す（おしとおす／mempertahankan pendirian）。",
         "meaning": "melakukan sesuatu dari awal sampai akhir; tetap mempertahankan suatu tindakan atau pendirian",
         "explanation": "Pola ini menyatakan bahwa tindakan diteruskan sampai akhir tanpa berhenti di tengah jalan. Pada kata tertentu, pola ini juga bermakna mempertahankan pendirian atau keputusan meskipun ada tekanan.",
-        "nuance": "Makna gabungannya bergantung pada kata kerja dasar: 読み通す（とおす／melewatkan; meneruskan; membiarkan lewat） berarti membaca sampai selesai, sedangkan 押し通す berarti tetap mempertahankan pendirian.",
-        "memo": "Contoh yang mudah dikenali: 読み通す（とおす／melewatkan; meneruskan; membiarkan lewat）, やり通す, 押し通す.",
+        "nuance": "Makna gabungannya bergantung pada kata kerja dasar: 読み通す（とおす／meneruskan sampai akhir; mempertahankan） berarti membaca sampai selesai, sedangkan 押し通す berarti tetap mempertahankan pendirian.",
+        "memo": "Contoh yang mudah dikenali: 読み通す（とおす／meneruskan sampai akhir; mempertahankan）, やり通す, 押し通す.",
         "register": "Netral sampai tulisan.",
         "compare": [
           {
             "with": "～抜く（ぬく／mencabut; mengeluarkan; melewatkan）",
-            "diff": "Keduanya dapat menekankan ketekunan. 通す（とおす／melewatkan; meneruskan; membiarkan lewat） lebih menyoroti tindakan yang diteruskan tanpa terputus; 抜く（ぬく／mencabut; mengeluarkan; melewatkan） lebih menonjolkan usaha dan ketahanan."
+            "diff": "Keduanya dapat menekankan ketekunan. 通す（とおす／meneruskan sampai akhir; mempertahankan） lebih menyoroti tindakan yang diteruskan tanpa terputus; 抜く（ぬく／mencabut; mengeluarkan; melewatkan） lebih menonjolkan usaha dan ketahanan."
           }
         ],
         "mistakes": [
-          "Jangan otomatis menerjemahkan 通す（とおす／melewatkan; meneruskan; membiarkan lewat） sebagai 'melewatkan'; pada kata kerja gabungan ini maknanya adalah meneruskan sampai akhir."
+          "Jangan otomatis menerjemahkan 通す（とおす／meneruskan sampai akhir; mempertahankan） sebagai 'melewatkan'; pada kata kerja gabungan ini maknanya adalah meneruskan sampai akhir."
         ],
         "examples": [
           {
@@ -9780,7 +9780,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah menjadi aturan atau ketentuan",
-        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことになっている。<br>授業（じゅぎょう／pelajaran atau kelas）中は携帯電話（けいたいでんわ／hP; ponsel）を使わないことになっている。",
+        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことになっている。<br>授業（じゅぎょう／pelajaran atau kelas）中は携帯電話（けいたいでんわ／ponsel）を使わないことになっている。",
         "meaning": "sudah ditetapkan sebagai aturan, jadwal, atau ketentuan",
         "explanation": "Pola ini digunakan untuk menyatakan aturan, kebijakan, atau jadwal yang berlaku. Biasanya bukan keputusan pribadi pembicara, melainkan ketentuan dari sekolah, perusahaan, organisasi, atau kesepakatan bersama.",
         "nuance": "Menekankan ketentuan yang sudah berlaku, bukan keputusan yang baru dibuat.",
@@ -9928,7 +9928,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + さえ + ～ば — asalkan ...; jika hanya ...",
-        "formula": "[Kata Benda] + さえ + [Kata Kerja bentuk-ば]。<br>時間（じかん／waktu）さえあれば、手伝えます（つたえます／menyampaikan）。",
+        "formula": "[Kata Benda] + さえ + [Kata Kerja bentuk-ば]。<br>時間（じかん／waktu）さえあれば、手伝えます（てつだえます／bisa membantu）。",
         "meaning": "asalkan ...; jika hanya ... saja sudah cukup",
         "explanation": "Konstruksi ini menyatakan bahwa satu syarat tertentu saja sudah cukup untuk mewujudkan hasil. さえ menyoroti syarat minimum yang diperlukan.",
         "nuance": "Sering diterjemahkan 'asalkan' atau 'kalau ... saja ada/sudah cukup'.",
