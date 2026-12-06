@@ -28203,5 +28203,586 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 30,
+    "level": "N3",
+    "title": "Kosakata N3 22: Berita, Jurnalistik, dan Penerbitan",
+    "tips": "Bab ini membahas pemberitaan, peliputan, sumber informasi, penerbitan, penyuntingan, majalah, kontribusi pembaca, serta penyiaran digital. Perhatikan perbedaan <b>取材する</b> (mengumpulkan informasi untuk berita), <b>編集する</b> (menyunting naskah), <b>掲載する</b> (memuat tulisan), <b>投稿する</b> (mengirim kontribusi), dan <b>配信する</b> (mendistribusikan konten secara digital).",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "報道",
+        "kana": "ほうどう",
+        "romaji": "houdou",
+        "meaning": "pelaporan berita; pemberitaan"
+      },
+      {
+        "kanji": "報道する",
+        "kana": "ほうどうする",
+        "romaji": "houdou suru",
+        "meaning": "melaporkan berita; memberitakan"
+      },
+      {
+        "kanji": "新聞",
+        "kana": "しんぶん",
+        "romaji": "shinbun",
+        "meaning": "surat kabar; koran"
+      },
+      {
+        "kanji": "新聞社",
+        "kana": "しんぶんしゃ",
+        "romaji": "shinbunsha",
+        "meaning": "perusahaan surat kabar"
+      },
+      {
+        "kanji": "報道機関",
+        "kana": "ほうどうきかん",
+        "romaji": "houdou kikan",
+        "meaning": "lembaga media massa"
+      },
+      {
+        "kanji": "速報",
+        "kana": "そくほう",
+        "romaji": "sokuhou",
+        "meaning": "berita kilat"
+      },
+      {
+        "kanji": "取材",
+        "kana": "しゅざい",
+        "romaji": "shuzai",
+        "meaning": "peliputan; pengumpulan informasi untuk berita"
+      },
+      {
+        "kanji": "取材する",
+        "kana": "しゅざいする",
+        "romaji": "shuzai suru",
+        "meaning": "melakukan peliputan"
+      },
+      {
+        "kanji": "情報源",
+        "kana": "じょうほうげん",
+        "romaji": "jouhougen",
+        "meaning": "sumber informasi"
+      },
+      {
+        "kanji": "筆者",
+        "kana": "ひっしゃ",
+        "romaji": "hissha",
+        "meaning": "penulis suatu tulisan"
+      },
+      {
+        "kanji": "原稿",
+        "kana": "げんこう",
+        "romaji": "genkou",
+        "meaning": "naskah; manuskrip"
+      },
+      {
+        "kanji": "出版社",
+        "kana": "しゅっぱんしゃ",
+        "romaji": "shuppansha",
+        "meaning": "penerbit"
+      },
+      {
+        "kanji": "編集する",
+        "kana": "へんしゅうする",
+        "romaji": "henshuu suru",
+        "meaning": "menyunting; mengedit"
+      },
+      {
+        "kanji": "編集者",
+        "kana": "へんしゅうしゃ",
+        "romaji": "henshuusha",
+        "meaning": "editor; penyunting"
+      },
+      {
+        "kanji": "書籍",
+        "kana": "しょせき",
+        "romaji": "shoseki",
+        "meaning": "buku; bahan pustaka"
+      },
+      {
+        "kanji": "雑誌",
+        "kana": "ざっし",
+        "romaji": "zasshi",
+        "meaning": "majalah"
+      },
+      {
+        "kanji": "週刊誌",
+        "kana": "しゅうかんし",
+        "romaji": "shuukanshi",
+        "meaning": "majalah mingguan"
+      },
+      {
+        "kanji": "見出し",
+        "kana": "みだし",
+        "romaji": "midashi",
+        "meaning": "judul berita; tajuk"
+      },
+      {
+        "kanji": "特集",
+        "kana": "とくしゅう",
+        "romaji": "tokushuu",
+        "meaning": "liputan atau rubrik khusus"
+      },
+      {
+        "kanji": "連載",
+        "kana": "れんさい",
+        "romaji": "rensai",
+        "meaning": "seri tulisan; penerbitan bersambung"
+      },
+      {
+        "kanji": "掲載する",
+        "kana": "けいさいする",
+        "romaji": "keisai suru",
+        "meaning": "memuat tulisan atau gambar"
+      },
+      {
+        "kanji": "読者",
+        "kana": "どくしゃ",
+        "romaji": "dokusha",
+        "meaning": "pembaca"
+      },
+      {
+        "kanji": "投稿する",
+        "kana": "とうこうする",
+        "romaji": "toukou suru",
+        "meaning": "mengirim tulisan atau kontribusi"
+      },
+      {
+        "kanji": "伝達する",
+        "kana": "でんたつする",
+        "romaji": "dentatsu suru",
+        "meaning": "menyampaikan; meneruskan informasi"
+      },
+      {
+        "kanji": "発信する",
+        "kana": "はっしんする",
+        "romaji": "hasshin suru",
+        "meaning": "menyebarkan informasi"
+      },
+      {
+        "kanji": "放送局",
+        "kana": "ほうそうきょく",
+        "romaji": "housoukyoku",
+        "meaning": "stasiun penyiaran"
+      },
+      {
+        "kanji": "放送する",
+        "kana": "ほうそうする",
+        "romaji": "housou suru",
+        "meaning": "menyiarkan"
+      },
+      {
+        "kanji": "番組",
+        "kana": "ばんぐみ",
+        "romaji": "bangumi",
+        "meaning": "acara; program siaran"
+      },
+      {
+        "kanji": "視聴者",
+        "kana": "しちょうしゃ",
+        "romaji": "shichousha",
+        "meaning": "pemirsa"
+      },
+      {
+        "kanji": "配信する",
+        "kana": "はいしんする",
+        "romaji": "haishin suru",
+        "meaning": "mendistribusikan konten secara digital"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Pemberitaan dan media massa",
+        "explanation": "報道 berarti pemberitaan atau pelaporan berita, sedangkan 報道する adalah kata kerjanya. 新聞 adalah surat kabar dan 新聞社 adalah perusahaan yang menerbitkannya. 報道機関 merupakan istilah luas untuk lembaga yang menyampaikan berita kepada masyarakat.",
+        "focusWords": [
+          "報道",
+          "報道する",
+          "新聞",
+          "新聞社",
+          "報道機関"
+        ],
+        "collocations": [
+          {
+            "phrase": "正確に報道する",
+            "meaning": "memberitakan secara akurat"
+          },
+          {
+            "phrase": "新聞を読む",
+            "meaning": "membaca surat kabar"
+          },
+          {
+            "phrase": "新聞社で働く",
+            "meaning": "bekerja di perusahaan surat kabar"
+          },
+          {
+            "phrase": "報道機関の役割",
+            "meaning": "peran lembaga media"
+          },
+          {
+            "phrase": "海外の出来事を報道する",
+            "meaning": "memberitakan peristiwa luar negeri"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "報道機関には、社会で起きている出来事を正確に伝える役割があります。",
+            "translation": "Lembaga media memiliki peran menyampaikan secara akurat peristiwa yang terjadi di masyarakat."
+          },
+          {
+            "kanji": "この新聞社は、国内だけでなく海外のニュースも報道しています。",
+            "translation": "Perusahaan surat kabar ini memberitakan berita dari luar negeri, bukan hanya dari dalam negeri."
+          },
+          {
+            "kanji": "毎朝、新聞を読んで社会の動きを確認しています。",
+            "translation": "Setiap pagi, saya membaca koran untuk mengetahui perkembangan masyarakat."
+          },
+          {
+            "kanji": "大きな事件が起きると、多くの報道機関が現場に集まります。",
+            "translation": "Ketika terjadi peristiwa besar, banyak lembaga media berkumpul di lokasi kejadian."
+          },
+          {
+            "kanji": "正しい情報を報道することは、メディアにとって重要です。",
+            "translation": "Menyampaikan informasi yang benar merupakan hal penting bagi media."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "報道 dan 報道する",
+            "text": "報道（ほうどう）adalah kata benda yang berarti pemberitaan. 報道する adalah kata kerja yang berarti memberitakan suatu peristiwa."
+          },
+          {
+            "title": "新聞社 dan 報道機関",
+            "text": "新聞社（しんぶんしゃ）secara khusus adalah perusahaan surat kabar. 報道機関（ほうどうきかん）mencakup berbagai lembaga pemberitaan."
+          }
+        ]
+      },
+      {
+        "title": "Peliputan dan sumber informasi",
+        "explanation": "取材 adalah kegiatan mengumpulkan informasi untuk berita atau tulisan. 取材する berarti melakukan peliputan, misalnya dengan mengunjungi lokasi dan bertanya kepada narasumber. 情報源 adalah asal informasi. 筆者 merupakan orang yang menulis suatu teks, sedangkan 速報 adalah berita yang disampaikan dengan cepat.",
+        "focusWords": [
+          "速報",
+          "取材",
+          "取材する",
+          "情報源",
+          "筆者"
+        ],
+        "collocations": [
+          {
+            "phrase": "現場で取材する",
+            "meaning": "melakukan peliputan di lokasi"
+          },
+          {
+            "phrase": "取材を受ける",
+            "meaning": "menerima wawancara atau peliputan"
+          },
+          {
+            "phrase": "情報源を確認する",
+            "meaning": "memeriksa sumber informasi"
+          },
+          {
+            "phrase": "筆者の考え",
+            "meaning": "pemikiran penulis"
+          },
+          {
+            "phrase": "速報を伝える",
+            "meaning": "menyampaikan berita kilat"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "記者は現場で取材をして、関係者に話を聞きました。",
+            "translation": "Wartawan melakukan peliputan di lokasi dan mendengarkan keterangan pihak terkait."
+          },
+          {
+            "kanji": "記事を書く前に、情報源が正しいかどうか確認します。",
+            "translation": "Sebelum menulis artikel, saya memeriksa apakah sumber informasinya benar."
+          },
+          {
+            "kanji": "速報によると、試合の結果はまだ決まっていないそうです。",
+            "translation": "Menurut berita kilat, hasil pertandingan rupanya masih belum ditentukan."
+          },
+          {
+            "kanji": "この文章では、筆者の考えが分かりやすく説明されています。",
+            "translation": "Dalam tulisan ini, pemikiran penulis dijelaskan dengan mudah dipahami."
+          },
+          {
+            "kanji": "取材する際には、相手の話を最後まで聞くことが大切です。",
+            "translation": "Saat melakukan wawancara, penting untuk mendengarkan lawan bicara sampai selesai."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "取材 dan 取材する",
+            "text": "取材（しゅざい）adalah kegiatan mengumpulkan bahan atau keterangan. 取材する berarti melakukan kegiatan tersebut."
+          },
+          {
+            "title": "情報源",
+            "text": "情報源（じょうほうげん）adalah sumber asal informasi. Saat membaca berita, perhatikan siapa atau lembaga apa yang menjadi sumbernya."
+          }
+        ]
+      },
+      {
+        "title": "Penerbitan dan penyuntingan",
+        "explanation": "出版社 adalah perusahaan penerbitan. 編集する berarti menyunting naskah, dan 編集者 adalah orang yang bertanggung jawab atas penyuntingan. 原稿 merupakan naskah sebelum diterbitkan, sedangkan 書籍 berarti buku atau bahan pustaka.",
+        "focusWords": [
+          "原稿",
+          "出版社",
+          "編集する",
+          "編集者",
+          "書籍"
+        ],
+        "collocations": [
+          {
+            "phrase": "原稿を書く",
+            "meaning": "menulis naskah"
+          },
+          {
+            "phrase": "出版社に原稿を送る",
+            "meaning": "mengirim naskah ke penerbit"
+          },
+          {
+            "phrase": "文章を編集する",
+            "meaning": "menyunting tulisan"
+          },
+          {
+            "phrase": "編集者と相談する",
+            "meaning": "berkonsultasi dengan editor"
+          },
+          {
+            "phrase": "書籍を出版する",
+            "meaning": "menerbitkan buku"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "筆者は完成した原稿を出版社に送りました。",
+            "translation": "Penulis mengirimkan naskah yang telah selesai kepada penerbit."
+          },
+          {
+            "kanji": "編集者は、文章の表現や内容を確認します。",
+            "translation": "Editor memeriksa ungkapan dan isi tulisan."
+          },
+          {
+            "kanji": "この出版社は、外国語を学ぶ人のための書籍を出しています。",
+            "translation": "Penerbit ini menerbitkan buku untuk orang yang mempelajari bahasa asing."
+          },
+          {
+            "kanji": "原稿を編集する前に、全体の構成を考えました。",
+            "translation": "Sebelum menyunting naskah, saya memikirkan susunan keseluruhannya."
+          },
+          {
+            "kanji": "新しい書籍を出版するまでには、多くの人が関わっています。",
+            "translation": "Banyak orang terlibat sampai sebuah buku baru diterbitkan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "原稿 dan 書籍",
+            "text": "原稿（げんこう）adalah naskah dalam proses persiapan atau penyuntingan. 書籍（しょせき）adalah buku sebagai suatu terbitan."
+          },
+          {
+            "title": "出版社 dan 編集者",
+            "text": "出版社（しゅっぱんしゃ）adalah perusahaan penerbit. 編集者（へんしゅうしゃ）adalah orang yang memeriksa dan menyunting naskah."
+          }
+        ]
+      },
+      {
+        "title": "Majalah dan susunan tulisan",
+        "explanation": "雑誌 adalah majalah secara umum, sedangkan 週刊誌 adalah majalah yang terbit setiap minggu. 見出し merupakan judul singkat yang menarik perhatian pembaca. 特集 adalah bagian khusus yang membahas satu tema, sedangkan 連載 adalah tulisan yang diterbitkan bersambung.",
+        "focusWords": [
+          "雑誌",
+          "週刊誌",
+          "見出し",
+          "特集",
+          "連載"
+        ],
+        "collocations": [
+          {
+            "phrase": "雑誌を読む",
+            "meaning": "membaca majalah"
+          },
+          {
+            "phrase": "週刊誌の見出し",
+            "meaning": "judul pada majalah mingguan"
+          },
+          {
+            "phrase": "特集を組む",
+            "meaning": "menyusun rubrik khusus"
+          },
+          {
+            "phrase": "連載を楽しみにする",
+            "meaning": "menantikan tulisan bersambung"
+          },
+          {
+            "phrase": "特集記事を読む",
+            "meaning": "membaca artikel khusus"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "駅の売店で、旅行に関する雑誌を買いました。",
+            "translation": "Saya membeli majalah tentang perjalanan di kios stasiun."
+          },
+          {
+            "kanji": "週刊誌の見出しを見て、記事の内容に興味を持ちました。",
+            "translation": "Setelah melihat judul majalah mingguan, saya tertarik pada isi artikelnya."
+          },
+          {
+            "kanji": "今月の雑誌では、日本の伝統文化を特集しています。",
+            "translation": "Majalah bulan ini memuat rubrik khusus tentang budaya tradisional Jepang."
+          },
+          {
+            "kanji": "この連載は人気があり、毎週多くの読者が読んでいます。",
+            "translation": "Tulisan bersambung ini populer dan setiap minggu dibaca oleh banyak pembaca."
+          },
+          {
+            "kanji": "見出しだけで判断せず、記事の内容も読むようにしましょう。",
+            "translation": "Jangan menilai hanya dari judul; biasakan juga membaca isi artikelnya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "雑誌 dan 週刊誌",
+            "text": "雑誌（ざっし）adalah majalah secara umum. 週刊誌（しゅうかんし）adalah majalah yang diterbitkan setiap minggu."
+          },
+          {
+            "title": "見出し dan 特集",
+            "text": "見出し（みだし）adalah judul tulisan. 特集（とくしゅう）adalah rubrik khusus yang membahas satu topik secara terperinci."
+          }
+        ]
+      },
+      {
+        "title": "Pembaca dan penyebaran tulisan",
+        "explanation": "読者 adalah orang yang membaca tulisan atau terbitan. 投稿する berarti mengirim tulisan atau materi untuk dimuat. 掲載する berarti memuat tulisan atau gambar di media. 伝達する menekankan penyampaian informasi kepada pihak lain, sedangkan 発信する menekankan tindakan menyebarkan informasi dari suatu sumber.",
+        "focusWords": [
+          "掲載する",
+          "読者",
+          "投稿する",
+          "伝達する",
+          "発信する"
+        ],
+        "collocations": [
+          {
+            "phrase": "記事を掲載する",
+            "meaning": "memuat artikel"
+          },
+          {
+            "phrase": "読者の意見",
+            "meaning": "pendapat pembaca"
+          },
+          {
+            "phrase": "写真を投稿する",
+            "meaning": "mengirim atau mengunggah foto"
+          },
+          {
+            "phrase": "情報を正確に伝達する",
+            "meaning": "menyampaikan informasi secara akurat"
+          },
+          {
+            "phrase": "新しい情報を発信する",
+            "meaning": "menyebarkan informasi baru"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "新聞に読者の意見を掲載することがあります。",
+            "translation": "Ada kalanya pendapat pembaca dimuat di surat kabar."
+          },
+          {
+            "kanji": "読者から届いた質問に、編集者が答えました。",
+            "translation": "Editor menjawab pertanyaan yang diterima dari para pembaca."
+          },
+          {
+            "kanji": "学校の新聞に、自分の意見を投稿しました。",
+            "translation": "Saya mengirimkan pendapat untuk dimuat di surat kabar sekolah."
+          },
+          {
+            "kanji": "大切な情報を関係者全員に正確に伝達してください。",
+            "translation": "Sampaikan informasi penting secara akurat kepada semua pihak terkait."
+          },
+          {
+            "kanji": "インターネットを使って、地域の活動について情報を発信しています。",
+            "translation": "Kami menyebarkan informasi mengenai kegiatan daerah dengan menggunakan internet."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "投稿する dan 掲載する",
+            "text": "投稿する（とうこうする）berarti mengirim tulisan atau foto. 掲載する（けいさいする）berarti memuatnya di media; mengirim belum tentu berarti langsung dimuat."
+          },
+          {
+            "title": "伝達する dan 発信する",
+            "text": "伝達する（でんたつする）menekankan penyampaian kepada pihak yang dituju. 発信する（はっしんする）menekankan penyebaran informasi dari sumbernya."
+          }
+        ]
+      },
+      {
+        "title": "Penyiaran dan distribusi konten",
+        "explanation": "放送局 adalah stasiun yang menyiarkan program. 放送する berarti menyiarkan melalui radio atau televisi, sedangkan 番組 adalah acara siaran. 視聴者 merupakan orang yang menonton program. 配信する berarti mendistribusikan konten melalui layanan digital atau jaringan.",
+        "focusWords": [
+          "放送局",
+          "放送する",
+          "番組",
+          "視聴者",
+          "配信する"
+        ],
+        "collocations": [
+          {
+            "phrase": "放送局で働く",
+            "meaning": "bekerja di stasiun penyiaran"
+          },
+          {
+            "phrase": "ニュースを放送する",
+            "meaning": "menyiarkan berita"
+          },
+          {
+            "phrase": "人気の番組",
+            "meaning": "program populer"
+          },
+          {
+            "phrase": "視聴者の意見",
+            "meaning": "pendapat pemirsa"
+          },
+          {
+            "phrase": "動画を配信する",
+            "meaning": "mendistribusikan video secara digital"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この放送局は、毎朝ニュースを放送しています。",
+            "translation": "Stasiun penyiaran ini menyiarkan berita setiap pagi."
+          },
+          {
+            "kanji": "子供向けの番組は、分かりやすい言葉で説明しています。",
+            "translation": "Program untuk anak-anak menjelaskan sesuatu dengan kata-kata yang mudah dipahami."
+          },
+          {
+            "kanji": "番組の最後に、視聴者からの質問を紹介しました。",
+            "translation": "Di akhir acara, pertanyaan dari para pemirsa diperkenalkan."
+          },
+          {
+            "kanji": "この会社は、インターネットで音楽や映像を配信しています。",
+            "translation": "Perusahaan ini mendistribusikan musik dan video melalui internet."
+          },
+          {
+            "kanji": "視聴者の反応を確認して、次の番組の内容を考えます。",
+            "translation": "Kami memeriksa tanggapan pemirsa lalu memikirkan isi program berikutnya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "放送する dan 配信する",
+            "text": "放送する（ほうそうする）umumnya untuk siaran radio atau televisi. 配信する（はいしんする）sering digunakan untuk distribusi konten melalui internet."
+          },
+          {
+            "title": "番組 dan 視聴者",
+            "text": "番組（ばんぐみ）adalah acara siaran. 視聴者（しちょうしゃ）adalah orang yang menonton atau menyimak program."
+          }
+        ]
+      }
+    ]
   }
 ]
