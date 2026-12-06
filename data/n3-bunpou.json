@@ -7708,38 +7708,43 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk-ば + よかった — seharusnya ...; menyesal tidak ...",
-        "formula": "[Kata Kerja bentuk-ば] + よかった。<br>Penyesalan negatif: [Kata Kerja bentuk-ない tanpa ない] + なければよかった。<br>Contoh: 行く（いく／pergi） → 行けばよかった。",
-        "meaning": "seharusnya ...; menyesal karena tidak melakukan ...",
-        "explanation": "Pola ini menyatakan penyesalan setelah suatu kejadian. Pembicara merasa bahwa pilihan atau tindakan lain akan lebih baik. Bentuk negatif ～なければよかった menyatakan penyesalan karena telah melakukan sesuatu yang sebenarnya sebaiknya tidak dilakukan.",
-        "nuance": "Menilai tindakan masa lalu dari sudut pandang sekarang.",
-        "memo": "Gunakan bentuk-ば sebelum よかった; jangan menambahkan です di antara bentuk tersebut.",
-        "register": "Netral; umum dalam percakapan.",
+        "pattern": "Kata Kerja bentuk-て + まで — sampai-sampai melakukan ...; bahkan rela melakukan ...",
+        "formula": "[Kata Kerja bentuk-て] + まで（sampai-sampai melakukan ...）。<br>Contoh: 会社（かいしゃ／perusahaan）を休んで（やすんで／mengambil cuti）まで、コンサートに行きました（いきました／pergi）。",
+        "meaning": "sampai-sampai melakukan ...; bahkan rela melakukan sesuatu yang tidak biasa demi ...",
+        "explanation": "Pola ini menekankan bahwa seseorang melakukan tindakan yang cukup ekstrem, tidak biasa, atau merepotkan demi mencapai tujuan atau memenuhi keinginan. Tindakan sebelum まで menunjukkan hal yang sampai rela dilakukan, sedangkan kalimat sesudahnya menjelaskan tujuan atau konteksnya.",
+        "nuance": "Dapat menunjukkan keterkejutan, kritik, atau tekad yang kuat, bergantung pada konteks. Pola ini bukan sekadar penanda batas waktu atau urutan seperti ～まで biasa.",
+        "memo": "Sambungkan dengan bentuk-て: 休む → 休んでまで、借りる → 借りてまで、徹夜する → 徹夜してまで。",
+        "register": "Netral; sering digunakan dalam percakapan maupun tulisan.",
         "compare": [
           {
-            "with": "～たほうがよかった",
-            "diff": "Keduanya dapat menyatakan penyesalan. ～ばよかった sering terasa lebih langsung sebagai ‘andai saja’."
+            "with": "～ても",
+            "diff": "～ても berarti 'meskipun melakukan ...'. ～てまで menekankan bahwa tindakan yang dilakukan merupakan langkah ekstrem atau sesuatu yang sebenarnya tidak biasa dilakukan."
+          },
+          {
+            "with": "～まで",
+            "diff": "Kata benda + まで dapat menandai batas tempat atau waktu. ～てまで menekankan tindakan yang sampai rela dilakukan."
           }
         ],
         "mistakes": [
-          "Jangan memakai bentuk kamus langsung: ✕ 行く（いく／pergi）よかった → ◯ 行けばよかった."
+          "Jangan menerjemahkan ～てまで sebagai 'sampai waktu ...'; pola ini menekankan tindakan yang dilakukan sampai sejauh itu.",
+          "Letakkan bentuk-て tepat sebelum まで, misalnya 休んでまで atau 借りてまで."
         ],
         "examples": [
           {
-            "kanji": "もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ればよかった。",
-            "id": "Seharusnya saya berangkat dari rumah lebih awal."
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んでまで、その<ruby>試合<rt>しあい</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+            "id": "Dia sampai mengambil cuti kerja demi pergi menonton pertandingan itu."
           },
           {
-            "kanji": "あんなことを<ruby>言<rt>い</rt></ruby>わなければよかった。",
-            "id": "Seharusnya saya tidak mengatakan hal seperti itu."
+            "kanji": "<ruby>借金<rt>しゃっきん</rt></ruby>をしてまで、<ruby>新<rt>あたら</rt></ruby>しい<ruby>車<rt>くるま</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>必要<rt>ひつよう</rt></ruby>はない。",
+            "id": "Tidak perlu sampai berutang hanya untuk membeli mobil baru."
           },
           {
-            "kanji": "<ruby>出発<rt>しゅっぱつ</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>すればよかった。",
-            "id": "Seharusnya saya memeriksa waktu keberangkatan."
+            "kanji": "<ruby>徹夜<rt>てつや</rt></ruby>してまで、このレポートを<ruby>今日中<rt>きょうじゅう</rt></ruby>に<ruby>終<rt>お</rt></ruby>わらせるつもりはない。",
+            "id": "Saya tidak berniat sampai begadang semalaman hanya untuk menyelesaikan laporan ini hari ini."
           },
           {
-            "kanji": "あのとき、<ruby>本当<rt>ほんとう</rt></ruby>のことを<ruby>話<rt>はな</rt></ruby>せばよかった。",
-            "id": "Seharusnya waktu itu saya mengatakan yang sebenarnya."
+            "kanji": "<ruby>人<rt>ひと</rt></ruby>に<ruby>迷惑<rt>めいわく</rt></ruby>をかけてまで、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>希望<rt>きぼう</rt></ruby>を<ruby>通<rt>とお</rt></ruby>したくない。",
+            "id": "Saya tidak ingin memaksakan keinginan sendiri sampai harus merepotkan orang lain."
           }
         ]
       },
@@ -10245,8 +10250,8 @@
             "id": "Karena terlalu gugup, saya sampai lupa nama."
           },
           {
-            "kanji": "<ruby>心配<rt>しんぱい</rt></ruby>のあまり、<ruby>何度<rt>なんど</rt></ruby>も<ruby>電話<rt>でんわ</rt></ruby>をかけてしまった。",
-            "id": "Karena terlalu khawatir, saya sampai menelepon berkali-kali."
+            "kanji": "<ruby>不安<rt>ふあん</rt></ruby>なあまり、<ruby>何度<rt>なんど</rt></ruby>も<ruby>予定<rt>よてい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してしまった。",
+            "id": "Karena terlalu cemas, saya sampai memeriksa jadwal berulang kali."
           },
           {
             "kanji": "<ruby>驚<rt>おどろ</rt></ruby>くあまり、<ruby>声<rt>こえ</rt></ruby>も<ruby>出<rt>で</rt></ruby>なかった。",
@@ -12939,8 +12944,8 @@
             "translation": "Dia mempelajari arsitektur di universitas."
           },
           {
-            "kanji": "この装置は温度を自動で調整する。",
-            "translation": "Perangkat ini mengatur suhu secara otomatis."
+            "kanji": "<ruby>道路<rt>どうろ</rt></ruby>の<ruby>建設<rt>けんせつ</rt></ruby>には、<ruby>長<rt>なが</rt></ruby>い<ruby>時間<rt>じかん</rt></ruby>と<ruby>多<rt>おお</rt></ruby>くの<ruby>費用<rt>ひよう</rt></ruby>がかかる。",
+            "translation": "Pembangunan jalan membutuhkan waktu lama dan biaya yang besar."
           },
           {
             "kanji": "劇場の設計には、安全性も考えなければならない。",
