@@ -26443,9 +26443,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menaburkan pupuk",
-            "formula": "[Pelaku/topik] は + [Objek] を + まく。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja まく di akhir.",
+            "title": "Menaburkan pupuk",
+            "formula": "[Petani/pelaku] は + 肥料（ひりょう／pupuk）を + まく（menaburkan）。",
+            "explanation": "は memperkenalkan petani atau pelaku. を menandai pupuk yang ditaburkan. まく digunakan untuk menyebarkan benih, pupuk, atau bahan lain ke permukaan tanah.",
             "sourcePhrase": "肥料をまく"
           }
         ]
@@ -26519,9 +26519,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mengairi sawah",
-            "formula": "[Pelaku/topik] は + [Tujuan/target/tempat/penerima] に + [Objek] を + 入れる。",
-            "explanation": "に menandai sasaran, tujuan, atau tempat tujuan; を menandai objek yang dikenai tindakan.",
+            "title": "Mengairi sawah",
+            "formula": "[Petani/pelaku] は + 田んぼ（たんぼ／sawah）に + 水（みず／air）を + 入れる（いれる／memasukkan atau mengalirkan）。",
+            "explanation": "は memperkenalkan pelaku. に menandai sawah sebagai tempat tujuan air, sedangkan を menandai air yang dimasukkan. 入れる（いれる／memasukkan） digunakan untuk memasukkan atau mengalirkan air ke sawah.",
             "sourcePhrase": "田んぼに水を入れる"
           }
         ]
@@ -26595,9 +26595,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "melindungi lahan pertanian",
-            "formula": "[Pelaku/topik] は + [Objek] を + 守る。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 守る di akhir.",
+            "title": "Melindungi lahan pertanian",
+            "formula": "[Petani/lembaga] は + 農地（のうち／lahan pertanian）を + 守る（まもる／melindungi）。",
+            "explanation": "は memperkenalkan pihak yang menjaga lahan. を menandai lahan pertanian yang dilindungi. 守る（まもる／melindungi atau menjaga） juga digunakan untuk aturan, alam, dan keselamatan.",
             "sourcePhrase": "農地を守る"
           }
         ]
@@ -26676,9 +26676,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "berkonsultasi dengan koperasi pertanian",
-            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 相談する。",
-            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 相談する di akhir.",
+            "title": "Berkonsultasi dengan koperasi pertanian",
+            "formula": "[Petani/pelaku] は + 農協（のうきょう／koperasi pertanian）に + [Masalah/hal yang ingin ditanyakan] を + 相談する（そうだんする／berkonsultasi）。",
+            "explanation": "は memperkenalkan petani yang meminta saran. に menandai pihak yang diajak berkonsultasi, sedangkan を menandai masalah atau topik pembicaraan. 相談する（そうだんする／berkonsultasi） digunakan untuk meminta pendapat atau bantuan.",
             "sourcePhrase": "農協に相談する"
           }
         ]
@@ -26753,9 +26753,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "buah menjadi matang",
-            "formula": "[Topik] は + [Subjek/hal] が + 実る。",
-            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "title": "Menyatakan buah mulai berbuah atau matang",
+            "formula": "果物（くだもの／buah-buahan）が + 実る（みのる／berbuah atau menghasilkan buah）。",
+            "explanation": "が menandai buah atau tanaman yang menghasilkan buah. 実る（みのる／berbuah atau menghasilkan buah） digunakan untuk menyatakan tanaman mulai menghasilkan buah atau hasil panen.",
             "sourcePhrase": "果物が実る"
           }
         ]
@@ -26836,9 +26836,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "perikanan berkembang pesat",
-            "formula": "[Topik] は + [Bidang/hal] が + [Kata sifat-な] だ。",
-            "explanation": "が menandai hal yang memiliki sifat tersebut. Kata sifat-な menjelaskan keadaan atau karakteristik.",
+            "title": "Menyatakan perikanan berkembang pesat",
+            "formula": "漁業（ぎょぎょう／perikanan）が + 盛ん（さかん／aktif atau berkembang pesat）だ。",
+            "explanation": "が menandai bidang yang memiliki keadaan tersebut. 盛ん（さかん／aktif atau berkembang pesat） adalah kata sifat-な; dalam pola ini digunakan sebagai predikat dengan だ.",
             "sourcePhrase": "漁業が盛んだ"
           }
         ]
@@ -27104,9 +27104,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "rencana pembangunan",
-            "formula": "[Kata benda 1] の + [Kata benda 2]。",
-            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "title": "Menyatakan rencana pembangunan",
+            "formula": "建築（けんちく／pembangunan atau arsitektur）の + 計画（けいかく／rencana）。",
+            "explanation": "の menghubungkan dua kata benda. 建築（けんちく／pembangunan atau arsitektur） menerangkan bidang, sedangkan 計画（けいかく／rencana） menyatakan rancangan yang dibuat.",
             "sourcePhrase": "建築の計画"
           }
         ]
@@ -27181,9 +27181,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menopang balok",
-            "formula": "[Pelaku/topik] は + [Objek] を + 支える。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 支える di akhir.",
+            "title": "Menopang balok bangunan",
+            "formula": "[Tiang/struktur penopang] は + 梁（はり／balok bangunan）を + 支える（ささえる／menopang）。",
+            "explanation": "は memperkenalkan struktur yang menopang. を menandai balok yang ditopang. 支える（ささえる／menopang atau menyangga） digunakan untuk struktur bangunan maupun hal abstrak seperti kehidupan.",
             "sourcePhrase": "梁を支える"
           }
         ]
@@ -27258,9 +27258,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "membangun ulang atau mengubah struktur rumah",
-            "formula": "[Pelaku/topik] は + [Objek] を + 改築する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 改築する di akhir.",
+            "title": "Membangun ulang atau mengubah struktur rumah",
+            "formula": "[Pemilik/pihak pelaksana] は + 家（いえ／rumah）を + 改築する（かいちくする／membangun ulang atau mengubah struktur）。",
+            "explanation": "は memperkenalkan pihak yang melakukan pekerjaan. を menandai rumah yang diubah atau dibangun ulang. 改築する（かいちくする／membangun ulang atau mengubah struktur bangunan） berbeda dari 改装する（かいそうする／merenovasi tampilan atau interior）。",
             "sourcePhrase": "家を改築する"
           }
         ]
@@ -27336,8 +27336,8 @@
         "sentencePatterns": [
           {
             "title": "Mencari perusahaan properti di suatu lokasi",
-            "formula": "[Lokasi] で + [Perusahaan/objek] を + 探す。",
-            "explanation": "で menandai lokasi pencarian, sedangkan を menandai hal yang dicari."
+            "formula": "[Pelaku] は + [Lokasi] で + 不動産会社（ふどうさんがいしゃ／perusahaan properti）を + 探す（さがす／mencari）。",
+            "explanation": "は memperkenalkan orang yang mencari. で menandai lokasi pencarian, sedangkan を menandai perusahaan yang dicari. 探す（さがす／mencari） menjadi kata kerja utama."
           }
         ]
       },
@@ -27411,9 +27411,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menggunakan air leding",
-            "formula": "[Pelaku/topik] は + [Objek] を + 使う。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 使う di akhir.",
+            "title": "Menggunakan air leding",
+            "formula": "[Pengguna] は + 水道（すいどう／air leding atau saluran air）を + 使う（つかう／menggunakan）。",
+            "explanation": "は memperkenalkan orang atau pihak yang menggunakan. を menandai air leding atau fasilitas air yang digunakan. 使う（つかう／menggunakan） menjadi kata kerja utama.",
             "sourcePhrase": "水道を使う"
           }
         ]
@@ -27488,9 +27488,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "bersiap menghadapi gempa",
-            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 備える。",
-            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 備える di akhir.",
+            "title": "Bersiap menghadapi gempa",
+            "formula": "[Pelaku/lembaga] は + 地震（じしん／gempa bumi）に + 備える（そなえる／bersiap menghadapi）。",
+            "explanation": "は memperkenalkan pihak yang melakukan persiapan. に menandai bencana atau kejadian yang diantisipasi. 備える（そなえる／bersiap atau mempersiapkan） digunakan untuk menyatakan tindakan berjaga-jaga sebelum sesuatu terjadi.",
             "sourcePhrase": "地震に備える"
           }
         ]
@@ -27752,9 +27752,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menyelidiki suatu daerah",
-            "formula": "[Pelaku/topik] は + [Objek] を + 調査する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 調査する di akhir.",
+            "title": "Menyelidiki suatu daerah",
+            "formula": "[Peneliti/pelaku] は + 地域（ちいき／wilayah atau daerah）を + 調査する（ちょうさする／menyelidiki atau meneliti）。",
+            "explanation": "は memperkenalkan pihak yang melakukan penyelidikan. を menandai wilayah atau objek yang diteliti. 調査する（ちょうさする／menyelidiki atau meneliti） digunakan untuk mengumpulkan dan memeriksa informasi.",
             "sourcePhrase": "地域を調査する"
           }
         ]
@@ -27825,9 +27825,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menyusun hipotesis",
-            "formula": "[Pelaku/topik] は + [Objek] を + 立てる。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 立てる di akhir.",
+            "title": "Menyusun hipotesis",
+            "formula": "[Peneliti] は + 仮説（かせつ／hipotesis atau dugaan sementara）を + 立てる（たてる／menyusun）。",
+            "explanation": "は memperkenalkan peneliti. を menandai hipotesis yang disusun. 立てる（たてる／menyusun atau membuat） digunakan dalam ungkapan 仮説を立てる untuk merumuskan dugaan yang akan diuji.",
             "sourcePhrase": "仮説を立てる"
           }
         ]
@@ -27898,9 +27898,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menganalisis data",
-            "formula": "[Pelaku/topik] は + [Objek] を + 分析する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 分析する di akhir.",
+            "title": "Menganalisis data",
+            "formula": "[Peneliti] は + データ（data）を + 分析する（ぶんせきする／menganalisis）。",
+            "explanation": "は memperkenalkan pihak yang melakukan analisis. を menandai data yang dianalisis. 分析する（ぶんせきする／menganalisis） berarti memeriksa data atau informasi secara terperinci untuk memahami pola dan hubungan.",
             "sourcePhrase": "データを分析する"
           }
         ]
@@ -27971,9 +27971,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menemukan fakta baru",
-            "formula": "[Pelaku/topik] は + [Objek] を + 発見する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 発見する di akhir.",
+            "title": "Menemukan fakta baru",
+            "formula": "[Peneliti] は + 新しい（あたらしい／baru）事実（じじつ／fakta）を + 発見する（はっけんする／menemukan）。",
+            "explanation": "を menandai fakta yang ditemukan. 新しい（あたらしい／baru） menerangkan 事実（じじつ／fakta）. 発見する（はっけんする／menemukan） digunakan ketika menemukan sesuatu yang sebelumnya belum diketahui.",
             "sourcePhrase": "新しい事実を発見する"
           }
         ]
@@ -28048,9 +28048,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "urutan langkah pekerjaan",
-            "formula": "[Kata benda 1] の + [Kata benda 2]。",
-            "explanation": "の menghubungkan dua kata benda. Kata benda pertama menerangkan kepemilikan, asal, jenis, atau hubungan dengan kata benda kedua.",
+            "title": "Menyatakan urutan langkah pekerjaan",
+            "formula": "作業（さぎょう／pekerjaan atau proses） の + 手順（てじゅん／urutan langkah）。",
+            "explanation": "の menghubungkan dua kata benda. 作業（さぎょう／pekerjaan atau proses） menerangkan kegiatan, sedangkan 手順（てじゅん／urutan langkah） menyebut urutan yang harus diikuti.",
             "sourcePhrase": "作業の手順"
           }
         ]
@@ -28125,9 +28125,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menyempurnakan produk",
-            "formula": "[Pelaku/topik] は + [Objek] を + 改良する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 改良する di akhir.",
+            "title": "Menyempurnakan produk",
+            "formula": "[Perusahaan/pengembang] は + 製品（せいひん／produk）を + 改良する（かいりょうする／menyempurnakan atau memperbaiki）。",
+            "explanation": "は memperkenalkan pihak yang melakukan perbaikan. を menandai produk yang disempurnakan. 改良する（かいりょうする／menyempurnakan atau memperbaiki） berarti meningkatkan mutu atau fungsi sesuatu.",
             "sourcePhrase": "製品を改良する"
           }
         ]
@@ -28389,9 +28389,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mencegah pencemaran lingkungan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 防ぐ。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 防ぐ di akhir.",
+            "title": "Mencegah pencemaran lingkungan",
+            "formula": "[Pemerintah/lembaga/masyarakat] は + 環境汚染（かんきょうおせん／pencemaran lingkungan）を + 防ぐ（ふせぐ／mencegah）。",
+            "explanation": "は memperkenalkan pihak yang melakukan pencegahan. を menandai pencemaran yang dicegah. 防ぐ（ふせぐ／mencegah atau menghalangi） digunakan untuk mencegah pencemaran, kecelakaan, dan masalah lainnya.",
             "sourcePhrase": "環境汚染を防ぐ"
           }
         ]
@@ -28463,9 +28463,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menggunakan kembali sumber daya",
-            "formula": "[Pelaku/topik] は + [Objek] を + 再利用する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 再利用する di akhir.",
+            "title": "Menggunakan kembali sumber daya",
+            "formula": "[Pelaku/masyarakat] は + 資源（しげん／sumber daya）を + 再利用する（さいりようする／menggunakan kembali）。",
+            "explanation": "は memperkenalkan pihak yang melakukan tindakan. を menandai sumber daya yang digunakan kembali. 再利用する（さいりようする／menggunakan kembali） berarti memanfaatkan lagi barang atau bahan yang masih dapat digunakan.",
             "sourcePhrase": "資源を再利用する"
           }
         ]
@@ -28536,9 +28536,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "cuaca ekstrem terus berlangsung",
-            "formula": "[Topik] は + [Subjek/hal] が + 続く。",
-            "explanation": "が menandai subjek atau hal yang mengalami tindakan, perubahan, atau keadaan. は memperkenalkan topik pembicaraan.",
+            "title": "Menyatakan cuaca ekstrem terus berlangsung",
+            "formula": "異常気象（いじょうきしょう／cuaca tidak normal atau ekstrem）が + 続く（つづく／berlanjut）。",
+            "explanation": "が menandai fenomena cuaca yang berlangsung terus. 続く（つづく／berlanjut） adalah kata kerja intransitif yang menyatakan keadaan atau peristiwa tidak segera berakhir.",
             "sourcePhrase": "異常気象が続く"
           }
         ]
@@ -28609,9 +28609,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memulihkan jalan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 復旧する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 復旧する di akhir.",
+            "title": "Memulihkan jalan setelah bencana",
+            "formula": "[Pemerintah/petugas] は + 道路（どうろ／jalan）を + 復旧する（ふっきゅうする／memulihkan）。",
+            "explanation": "は memperkenalkan pihak yang melakukan pemulihan. を menandai jalan atau fasilitas yang diperbaiki agar kembali berfungsi. 復旧する（ふっきゅうする／memulihkan） umum dipakai untuk jalan, jaringan listrik, dan fasilitas setelah bencana.",
             "sourcePhrase": "道路を復旧する"
           }
         ]
@@ -28683,9 +28683,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "melakukan pembangkitan listrik",
-            "formula": "[Pelaku/topik] は + [Objek] を + 行う。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 行う di akhir.",
+            "title": "Menyatakan kegiatan pembangkitan listrik",
+            "formula": "[Pembangkit/lembaga] は + [Sumber energi] で + 発電（はつでん／pembangkitan listrik）を + 行う（おこなう／melakukan）。",
+            "explanation": "は memperkenalkan pihak yang menghasilkan listrik. で menandai sumber atau sarana energi, を menandai kegiatan pembangkitan listrik, dan 行う（おこなう／melakukan） menjadi kata kerja utama.",
             "sourcePhrase": "発電を行う"
           }
         ]
@@ -28702,8 +28702,8 @@
         ],
         "collocations": [
           {
-            "phrase": "電気を節電する",
-            "meaning": "menghemat penggunaan listrik"
+            "phrase": "節電する",
+            "meaning": "menghemat listrik"
           },
           {
             "phrase": "ごみを分別する",
@@ -28756,10 +28756,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menghemat penggunaan listrik",
-            "formula": "[Pelaku/topik] は + [Objek] を + 節電する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 節電する di akhir.",
-            "sourcePhrase": "電気を節電する"
+            "title": "Menyatakan upaya menghemat listrik",
+            "formula": "[Pelaku/rumah tangga/lembaga] は + 節電する（せつでんする／menghemat listrik）。",
+            "explanation": "節電する（せつでんする／menghemat listrik） merupakan gabungan kata benda 節電（せつでん／penghematan listrik） dan する. Karena itu, ungkapan ini cukup digunakan sebagai predikat tanpa menambahkan objek 電気を.",
+            "sourcePhrase": "節電する"
           }
         ]
       }
