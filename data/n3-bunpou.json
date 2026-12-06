@@ -443,7 +443,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + つつある — sedang dalam proses ...",
-        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + つつある。<br>Contoh: 変わります（かわります／berubah） → 変わり（かわり／batang kata kerja 変わる） + つつある。",
+        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + つつある。<br>Contoh: 変わります（かわります／berubah） → 変わり（かわり／batang kata kerja） + つつある。Bentuk kamus: 変わる（かわる／berubah）。",
         "meaning": "sedang berangsur ...; sedang dalam proses ...",
         "explanation": "Menunjukkan bahwa suatu perubahan atau proses <b>sedang berlangsung secara bertahap</b>. Pola ini lebih sering muncul dalam bahasa tulisan, laporan, berita, atau penjelasan formal. Subjeknya biasanya keadaan atau proses, bukan kegiatan sehari-hari yang dilakukan saat ini.",
         "nuance": "Lebih formal dan objektif daripada ～ている; menekankan proses perubahan yang belum selesai.",
@@ -8005,7 +8005,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + かねない — bisa saja berisiko ...",
-        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + かねない。<br>Contoh: 誤解（ごかい／kesalahpahaman）を招きます（まねきます／mengundang） → 誤解を招き（まねき／batang kata kerja） + かねない（berisiko menimbulkan）。",
+        "formula": "[Kata Kerja bentuk-ます, tanpa ます] + かねない。<br>Contoh: 誤解（ごかい／kesalahpahaman）を招きます（まねきます／mengundang） → 誤解（ごかい／kesalahpahaman）を招き（まねき／batang kata kerja） + かねない（berisiko menimbulkan）。",
         "meaning": "bisa saja ...; berpotensi menimbulkan ... (biasanya hasil buruk)",
         "explanation": "Pola ini menyatakan kemungkinan bahwa suatu tindakan atau keadaan dapat berujung pada hasil yang tidak diinginkan. Biasanya digunakan untuk memperingatkan adanya risiko, bukan untuk menyatakan kemungkinan netral.",
         "nuance": "Mengandung nada waspada atau peringatan.",
@@ -8885,7 +8885,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない (ない diganti ず) + ずにはいられない — tidak bisa menahan diri untuk ...",
-        "formula": "[Kata Kerja bentuk-ない, ない diganti ず] + にはいられない。<br>笑わない → 笑わずにはいられない（わらわずにはいられない／tidak bisa menahan tawa）。<br>する → せずにはいられない。",
+        "formula": "[Kata Kerja bentuk-ない, ない diganti ず] + ずにはいられない。<br>Contoh: 笑わない（わらわない／tidak tertawa） → 笑わずにはいられない（わらわずにはいられない／tidak bisa menahan tawa）。<br>する → せずにはいられない。",
         "meaning": "tidak bisa menahan diri untuk melakukan sesuatu; mau tidak mau ...",
         "explanation": "Pola ini menyatakan dorongan perasaan atau reaksi yang begitu kuat sehingga pembicara tidak mampu menahan diri untuk melakukan tindakan tersebut. Biasanya berkaitan dengan emosi, reaksi spontan, atau sesuatu yang sulit diabaikan.",
         "nuance": "Bukan kewajiban dari luar; dorongannya terasa berasal dari perasaan atau reaksi diri sendiri.",
@@ -8959,7 +8959,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-て + はじめて — baru setelah ... untuk pertama kalinya",
-        "formula": "[Kata Kerja bentuk-て] + はじめて。<br>日本（にほん／jepang）に来ます（きます／datang） → 日本に来てはじめて。",
+        "formula": "[Kata Kerja bentuk-て] + はじめて。<br>Contoh: 日本（にほん／Jepang）に来ます（きます／datang） → 日本に来てはじめて（にほんにきてはじめて／baru setelah datang ke Jepang untuk pertama kalinya）。",
         "meaning": "baru setelah mengalami atau melakukan sesuatu, ...; untuk pertama kalinya setelah ...",
         "explanation": "Pola ini menunjukkan bahwa suatu pemahaman, pengalaman, atau kejadian baru terjadi setelah tindakan atau pengalaman sebelumnya. Bagian setelah はじめて sering berisi hal yang baru disadari, dipahami, atau dialami.",
         "nuance": "Menyoroti bahwa tindakan atau pengalaman pertama merupakan titik awal bagi pemahaman atau kejadian berikutnya.",
@@ -9122,7 +9122,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + たて — baru selesai dibuat atau dilakukan",
-        "formula": "[Batang bentuk-ます] + たて + Kata Benda。<br>焼きます（やきます／memanggang; membakar） → 焼きたてのパン。<br>炊きます → 炊きたてのご飯（ごはん／nasi atau makanan）。",
+        "formula": "[Batang bentuk-ます] + たて + Kata Benda。<br>焼きます（やきます／memanggang） → 焼きたてのパン（やきたてのパン／roti yang baru dipanggang）。<br>炊きます（たきます／memasak nasi） → 炊きたてのご飯（たきたてのごはん／nasi yang baru matang）。",
         "meaning": "baru selesai dibuat; masih baru dan segar",
         "explanation": "たて digunakan pada sejumlah kata kerja untuk menekankan bahwa sesuatu baru saja selesai dibuat atau diproses. Pola ini sering dipakai untuk makanan yang baru dimasak atau dipanggang.",
         "nuance": "Tidak semua kata kerja dapat digabungkan secara alami dengan たて; pelajari bentuk yang umum sebagai kosakata tetap.",
@@ -9159,7 +9159,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-た + ものだ — dahulu sering ...",
-        "formula": "[Kata Kerja bentuk-た] + ものだ。<br>遊びます → 遊んだものだ。",
+        "formula": "[Kata Kerja bentuk-た] + ものだ。<br>遊びます（あそびます／bermain） → 遊んだものだ（あそんだものだ／dahulu sering bermain）。",
         "meaning": "dahulu sering melakukan sesuatu; mengenang kebiasaan masa lalu",
         "explanation": "Pola ini digunakan untuk mengenang tindakan atau kebiasaan yang sering dilakukan pada masa lalu dan sekarang sudah tidak dilakukan lagi, atau tidak sesering dahulu. Biasanya bernuansa nostalgia.",
         "nuance": "Menggambarkan kebiasaan atau pengalaman yang diingat dengan perasaan tertentu, bukan sekadar satu kejadian lampau.",
@@ -9196,7 +9196,7 @@
       {
         "level": "N3",
         "pattern": "Jangka waktu + ぶりに — untuk pertama kalinya setelah ...",
-        "formula": "[Jangka waktu] + ぶりに + Kata Kerja。<br>三年 + ぶりに + 会う（あう／bertemu）。<br>久しぶり（ひさしぶり／sudah lama tidak bertemu）に = setelah sekian lama.",
+        "formula": "[Jangka waktu] + ぶりに + Kata Kerja。<br>三年（さんねん／tiga tahun） + ぶりに + 会う（あう／bertemu）。<br>久しぶり（ひさしぶり／sudah lama tidak bertemu）に = setelah sekian lama.",
         "meaning": "melakukan sesuatu lagi setelah jeda waktu tertentu",
         "explanation": "ぶりに digunakan setelah keterangan jangka waktu untuk menyatakan bahwa suatu tindakan terjadi lagi setelah rentang waktu tersebut. Bentuk ini menyoroti lamanya jeda sejak kejadian terakhir.",
         "nuance": "Umumnya digunakan dengan rentang seperti 一週間（いっしゅうかん／satu minggu）, 三か月（かげつ／... bulan (durasi)）, atau 十年. 久しぶり（ひさしぶり／sudah lama tidak bertemu）に adalah ungkapan yang sangat umum.",
@@ -9233,7 +9233,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk biasa／Kata Benda + の + ふりをする — berpura-pura ...",
-        "formula": "[Kata Kerja bentuk biasa] + ふりをする。<br>[Kata Benda] + の + ふりをする。<br>知らない + ふりをする／先生（せんせい／guru） + の + ふりをする。",
+        "formula": "[Kata Kerja bentuk biasa] + ふりをする。<br>[Kata Benda] + の + ふりをする。<br>知らない（しらない／tidak tahu） + ふりをする／先生（せんせい／guru） + の + ふりをする。",
         "meaning": "berpura-pura; menunjukkan seolah-olah suatu keadaan benar",
         "explanation": "Pola ini digunakan ketika seseorang sengaja menunjukkan sikap atau perilaku seolah-olah sesuatu benar, padahal kenyataannya tidak demikian. Dapat digunakan dengan verba, kata benda, atau ungkapan yang menggambarkan keadaan.",
         "nuance": "Biasanya mengandung unsur kesengajaan untuk membuat orang lain percaya pada keadaan yang tidak sebenarnya.",
@@ -9780,7 +9780,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah menjadi aturan atau ketentuan",
-        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことになっている。<br>授業（じゅぎょう／pelajaran atau kelas）中は携帯電話（けいたいでんわ／ponsel）を使わないことになっている。",
+        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことになっている。<br>授業中（じゅぎょうちゅう／selama pelajaran）は + 携帯電話（けいたいでんわ／ponsel）を + 使わない（つかわない／tidak menggunakan）ことになっている。",
         "meaning": "sudah ditetapkan sebagai aturan, jadwal, atau ketentuan",
         "explanation": "Pola ini digunakan untuk menyatakan aturan, kebijakan, atau jadwal yang berlaku. Biasanya bukan keputusan pribadi pembicara, melainkan ketentuan dari sekolah, perusahaan, organisasi, atau kesepakatan bersama.",
         "nuance": "Menekankan ketentuan yang sudah berlaku, bukan keputusan yang baru dibuat.",
@@ -9817,7 +9817,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin ...",
-        "formula": "[Kata Kerja bentuk-ない] + ことはない。<br>行かない → 行かないことはない。",
+        "formula": "[Kata Kerja bentuk-ない] + ことはない。<br>行かない（いかない／tidak pergi） → 行かないことはない（いかないことはない／bukan berarti tidak pergi; masih mungkin pergi）。",
         "meaning": "bukan berarti tidak ...; bukannya sama sekali tidak ...",
         "explanation": "Pola ini menyangkal pernyataan negatif secara sebagian. Pembicara menyatakan bahwa sesuatu masih mungkin atau kadang dilakukan, meskipun tidak selalu, tidak terlalu suka, atau ada batasan tertentu.",
         "nuance": "Sering mengandung nuansa mengakui sesuatu dengan sedikit keraguan atau penjelasan tambahan.",
@@ -10076,7 +10076,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + 気味 — agak ...; cenderung menunjukkan gejala ...",
-        "formula": "[Kata Benda／Batang bentuk-ます] + 気味（きみ／rasa; kecenderungan sedikit）。<br>風邪（かぜ／flu）気味（きみ／rasa; kecenderungan sedikit）／遅れ気味。",
+        "formula": "[Kata Benda／Batang bentuk-ます] + 気味（きみ／agak; cenderung menunjukkan gejala）。<br>風邪（かぜ／flu）気味（ぎみ／agak flu）／遅れ（おくれ／keterlambatan）気味（ぎみ／agak terlambat）。",
         "meaning": "agak; sedikit menunjukkan kecenderungan atau gejala",
         "explanation": "気味（きみ／rasa; kecenderungan sedikit） digunakan ketika seseorang atau sesuatu menunjukkan gejala atau kecenderungan ringan ke arah tertentu. Sering dipakai untuk kondisi yang dirasa kurang baik, misalnya terlambat, lelah, atau mulai sakit.",
         "nuance": "Menunjukkan gejala ringan, bukan keadaan yang sudah pasti atau sangat parah.",
@@ -10335,7 +10335,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama",
-        "formula": "[Contoh utama] + をはじめ（として） + kelompok。<br>Contoh: 東京（とうきょう／Tokyo）をはじめ（sebagai contoh utama）、多くの町（おおくのまち／banyak kota）で ...",
+        "formula": "[Contoh utama] + をはじめ（として） + kelompok。<br>Contoh: 東京（とうきょう／Tokyo）をはじめ（sebagai contoh utama）、多く（おおく／banyak）の町（まち／kota）で ...",
         "meaning": "dimulai dari; dengan ... sebagai contoh utama; termasuk ...",
         "explanation": "Pola ini memperkenalkan satu contoh utama, lalu menunjukkan bahwa masih ada banyak contoh lain dalam kelompok yang sama. Contoh yang disebut biasanya terkenal, penting, atau mewakili kelompok tersebut.",
         "nuance": "Tidak hanya membicarakan satu contoh; ada kelompok yang lebih luas setelahnya.",
