@@ -12918,7 +12918,7 @@
           {
             "title": "Memantapkan tekad",
             "formula": "[Kata Benda (pelaku)] は + 覚悟（かくご／tekad atau kesiapan）を + 決める（きめる／memantapkan）。",
-            "explanation": "を menandai tekad atau kesiapan yang ditetapkan. Ungkapan 覚悟を決める berarti memantapkan hati atau memutuskan untuk siap menghadapi sesuatu.",
+            "explanation": "の menandai hal yang ditetapkan sebagai tekad. Ungkapan 覚悟（かくご／tekad atau kesiapan）を決める（きめる／memantapkan） berarti memantapkan hati atau memutuskan untuk siap menghadapi sesuatu.",
             "sourcePhrase": "覚悟を決める"
           }
         ]
@@ -13211,7 +13211,7 @@
           {
             "title": "Memiliki pertanyaan atau keraguan",
             "formula": "[Kata Benda (orang)] は + 疑問（ぎもん／pertanyaan atau keraguan）を + 持つ（もつ／memiliki）。",
-            "explanation": "は memperkenalkan orang yang memiliki pertanyaan atau keraguan. を menandai hal yang dimiliki. 疑問を持つ berarti memiliki pertanyaan atau merasa ragu terhadap sesuatu.",
+            "explanation": "は memperkenalkan orang yang memiliki pertanyaan atau keraguan. を menandai hal yang dimiliki. Ungkapan 疑問（ぎもん／pertanyaan atau keraguan）を持つ（もつ／memiliki） berarti memiliki pertanyaan atau merasa ragu terhadap sesuatu.",
             "sourcePhrase": "疑問を持つ"
           }
         ]
@@ -13759,7 +13759,7 @@
           {
             "title": "Menjelaskan secara konkret",
             "formula": "[Kata Benda (pelaku)] は + [Kata Benda (penerima penjelasan)] に + [Kata Benda (isi penjelasan)] を + 具体的（ぐたいてき／konkret）に + 説明する（せつめいする／menjelaskan）。",
-            "explanation": "は memperkenalkan orang yang menjelaskan. に menandai pihak yang menerima penjelasan, sedangkan を menandai isi yang dijelaskan. 具体的に menjelaskan bahwa penjelasan diberikan secara jelas dan terperinci.",
+            "explanation": "は memperkenalkan orang yang menjelaskan. に menandai pihak yang menerima penjelasan, sedangkan を menandai isi yang dijelaskan. 具体的（ぐたいてき／konkret）に berarti secara konkret, jelas, dan terperinci.",
             "sourcePhrase": "具体的に説明する"
           }
         ]
@@ -14831,7 +14831,7 @@
           {
             "title": "Menyatakan hubungan antara warga dan pendapat",
             "formula": "住民（じゅうみん／warga）の + 意見（いけん／pendapat）。",
-            "explanation": "の menghubungkan dua kata benda. 住民の意見 berarti pendapat yang berasal dari warga. Kata benda pertama menerangkan pemilik, asal, atau pihak yang berkaitan dengan kata benda kedua.",
+            "explanation": "の menghubungkan dua kata benda. 住民（じゅうみん／warga） の 意見（いけん／pendapat） berarti pendapat yang berasal dari warga. Kata benda pertama menerangkan pemilik, asal, atau pihak yang berkaitan dengan kata benda kedua.",
             "sourcePhrase": "住民の意見"
           }
         ]
@@ -15105,7 +15105,7 @@
           {
             "title": "Mendengarkan pendapat warga",
             "formula": "[Kata Benda (pelaku)] は + 住民（じゅうみん／warga）の + 意見（いけん／pendapat）を + 聞く（きく／mendengarkan）。",
-            "explanation": "の menghubungkan warga dengan pendapat mereka. を menandai pendapat yang didengarkan. 聞く（きく／mendengarkan） menjadi kata kerja utama; pola ini berbeda dari rumus frasa 住民の意見 yang hanya menghubungkan dua kata benda.",
+            "explanation": "の menghubungkan warga dengan pendapat mereka. を menandai pendapat yang didengarkan. 聞く（きく／mendengarkan） menjadi kata kerja utama; pola ini berbeda dari frasa 住民（じゅうみん／warga）の意見（いけん／pendapat） yang hanya menghubungkan dua kata benda.",
             "sourcePhrase": "住民の意見を聞く"
           }
         ]
@@ -15260,7 +15260,7 @@
           {
             "title": "Menambahkan informasi dengan penekanan",
             "formula": "[Informasi pertama]。しかも + [Informasi tambahan]。",
-            "explanation": "しかも digunakan di awal informasi tambahan untuk menambahkan fakta yang memperkuat atau menonjolkan informasi sebelumnya. Bagian setelah しかも dapat berupa kalimat lengkap.",
+            "explanation": "は memperkenalkan orang yang kehilangan sesuatu. を menandai hal yang hilang. 信用（しんよう／kepercayaan）を失う（うしなう／kehilangan） berarti kehilangan kepercayaan dari orang lain.",
             "sourcePhrase": "しかも〜"
           }
         ]
@@ -16274,7 +16274,7 @@
           {
             "title": "Menyatakan jumlah waktu yang cukup besar",
             "formula": "相当（そうとう／cukup besar atau cukup banyak）な + 時間（じかん／waktu）。",
-            "explanation": "相当（そうとう） merupakan kata sifat-な. Saat menerangkan kata benda, tambahkan な sebelum kata benda: 相当な時間 berarti waktu yang cukup lama atau cukup banyak.",
+            "explanation": "相当（そうとう／cukup besar atau cukup banyak） merupakan kata sifat-な. Saat menerangkan kata benda, tambahkan な sebelum kata benda: 相当な時間（そうとうなじかん／waktu yang cukup lama atau banyak）。",
             "sourcePhrase": "相当な時間"
           }
         ]
@@ -16873,7 +16873,7 @@
           {
             "title": "Menyatakan mulai bekerja atau menempati pekerjaan",
             "formula": "[Pelaku] は + 仕事（しごと／pekerjaan）に + 就く（つく／mulai bekerja atau menempati posisi）。",
-            "explanation": "は memperkenalkan orang yang mulai bekerja. に menandai pekerjaan atau posisi yang dimasuki. 就く（つく／menempati atau mulai menjalani） sering dipakai dalam ungkapan 仕事に就く.",
+            "explanation": "は memperkenalkan orang yang mulai bekerja. に menandai pekerjaan atau posisi yang dimasuki. 就く（つく／menempati atau mulai menjalani） sering dipakai dalam ungkapan 仕事（しごと／pekerjaan）に就く（つく／menempati pekerjaan）。",
             "sourcePhrase": "仕事に就く"
           }
         ]
@@ -17081,7 +17081,7 @@
           {
             "title": "Menyatakan hubungan pergaulan",
             "formula": "[Pelaku] は + 友人（ゆうじん／teman）と + 付き合う（つきあう／bergaul atau menjalin hubungan）。",
-            "explanation": "と menandai orang yang menjadi mitra dalam hubungan. 付き合う（つきあう） dapat berarti bergaul, menjalin hubungan, atau berinteraksi secara berkelanjutan sesuai konteks.",
+            "explanation": "と menandai orang yang menjadi mitra dalam hubungan. 付き合う（つきあう／bergaul atau menjalin hubungan） dapat berarti bergaul, menjalin hubungan, atau berinteraksi secara berkelanjutan sesuai konteks.",
             "sourcePhrase": "友人と付き合う"
           }
         ]
@@ -18169,7 +18169,7 @@
           {
             "title": "Menyatakan situasi yang penting",
             "formula": "大切（たいせつ／penting）な + 場面（ばめん／situasi atau adegan）。",
-            "explanation": "大切（たいせつ） adalah kata sifat-な. Saat menerangkan kata benda, tambahkan な: 大切な場面 berarti situasi atau adegan yang penting.",
+            "explanation": "大切（たいせつ／penting） adalah kata sifat-な. Saat menerangkan kata benda, tambahkan な: 大切な場面（たいせつなばめん／situasi atau adegan yang penting）。",
             "sourcePhrase": "大切な場面"
           }
         ]
@@ -20022,7 +20022,7 @@
           {
             "title": "Menghapus diskriminasi",
             "formula": "[Lembaga/pihak] は + 差別（さべつ／diskriminasi）を + なくす（menghapus）。",
-            "explanation": "は memperkenalkan pihak yang mengambil tindakan. を menandai hal yang ingin dihilangkan. なくす berarti menghilangkan atau menghapus sesuatu; ungkapan 差別をなくす berarti menghapus diskriminasi.",
+            "explanation": "は memperkenalkan pihak yang mengambil tindakan. を menandai hal yang ingin dihilangkan. なくす berarti menghilangkan atau menghapus sesuatu; ungkapan 差別（さべつ／diskriminasi）をなくす berarti menghapus diskriminasi.",
             "sourcePhrase": "差別をなくす"
           }
         ]
@@ -20243,7 +20243,7 @@
           {
             "title": "Menyatakan waktu berlalu",
             "formula": "[Waktu/masa] が + 経つ（たつ／berlalu）。",
-            "explanation": "が menandai waktu yang berlalu. 経つ（たつ／berlalu） digunakan untuk menyatakan berjalannya waktu, misalnya 時間が経つ（じかんがたつ／waktu berlalu）.",
+            "explanation": "が menandai waktu yang berlalu. 経つ（たつ／berlalu） digunakan untuk menyatakan berjalannya waktu, misalnya 時間（じかん／waktu）が経つ（たつ／berlalu）。",
             "sourcePhrase": "時間が経つ"
           }
         ]
@@ -21343,7 +21343,7 @@
           {
             "title": "Menyatakan mobil bekas",
             "formula": "中古（ちゅうこ／bekas） の + 車（くるま／mobil）。",
-            "explanation": "中古（ちゅうこ／bekas） menerangkan kondisi barang yang pernah digunakan. の menghubungkan kata penerang dengan kata benda 車（くるま／mobil）, sehingga 中古の車 berarti mobil bekas.",
+            "explanation": "中古（ちゅうこ／bekas） menerangkan kondisi barang yang pernah digunakan. の menghubungkan kata penerang dengan kata benda 車（くるま／mobil）, sehingga 中古の車（ちゅうこのくるま／mobil bekas） berarti mobil bekas.",
             "sourcePhrase": "中古の車"
           }
         ]
@@ -21417,7 +21417,7 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan keadaan sekalipun sangat ...",
-            "formula": "どんなに + [Kata Sifat-い bentuk-く] + ても、[Kalimat utama]。<br>Contoh perubahan: 忙しい（いそがしい／sibuk） → 忙しくても（いそがしくても／sekalipun sibuk）。",
+            "formula": "どんなに + [Kata Sifat-い bentuk-く] + ても、[Kalimat utama]。 Contoh perubahan: 忙しい（いそがしい／sibuk） → 忙しくても（いそがしくても／sekalipun sibuk）。",
             "explanation": "どんなに ... ても berarti “seberapa pun ...” atau “sekalipun ...”. Kata sifat-い diubah menjadi bentuk-く, lalu ditambah ても. Kalimat utama menjelaskan hal yang tetap berlaku meskipun keadaannya demikian.",
             "sourcePhrase": "どんなに忙しくても"
           }
@@ -22085,7 +22085,7 @@
           {
             "title": "Menyatakan penghasilan bertambah",
             "formula": "[Kata Benda (pemasukan/penghasilan)] が + 増える（ふえる／bertambah）。",
-            "explanation": "が menandai hal yang jumlahnya meningkat. 増える（ふえる／bertambah） adalah kata kerja intransitif; misalnya 収入（しゅうにゅう／penghasilan）が増える berarti penghasilan bertambah.",
+            "explanation": "が menandai hal yang jumlahnya meningkat. 増える（ふえる／bertambah） adalah kata kerja intransitif; misalnya 収入（しゅうにゅう／penghasilan）が増える（ふえる／bertambah） berarti penghasilan bertambah.",
             "sourcePhrase": "収入が増える"
           }
         ]
@@ -23858,8 +23858,8 @@
         "sentencePatterns": [
           {
             "title": "Menjalani operasi",
-            "formula": "[Pasien] は + [Dokter/rumah sakit] から + 手術（しゅじゅつ／operasi）を + 受ける（うける／menjalani atau menerima）。",
-            "explanation": "は memperkenalkan pasien. から dapat menunjukkan pihak atau tenaga medis yang melakukan tindakan, sedangkan を menandai tindakan medis yang dijalani. 手術を受ける berarti menjalani operasi.",
+            "formula": "[Pasien] は + 手術（しゅじゅつ／operasi）を + 受ける（うける／menjalani）。",
+            "explanation": "は memperkenalkan pasien. を menandai tindakan medis yang dijalani. 手術（しゅじゅつ／operasi）を受ける（うける／menjalani） berarti menjalani operasi; ungkapan ini tidak memerlukan partikel から untuk menyebut dokter atau rumah sakit.",
             "sourcePhrase": "手術を受ける"
           }
         ]
@@ -23914,7 +23914,7 @@
           {
             "title": "Menjalankan usaha pertanian",
             "formula": "[Pelaku/petani] は + 農業（のうぎょう／pertanian）を + 営む（いとなむ／menjalankan usaha）。",
-            "explanation": "は memperkenalkan orang yang menjalankan usaha. を menandai bidang usaha yang dikelola. 営む（いとなむ／menjalankan atau mengelola usaha） digunakan untuk kegiatan usaha seperti pertanian atau bisnis. Ungkapan yang tepat adalah 農業を営む, bukan 農家を営む.",
+            "explanation": "は memperkenalkan orang yang menjalankan usaha. を menandai bidang usaha yang dikelola. 営む（いとなむ／menjalankan atau mengelola usaha） digunakan untuk kegiatan usaha seperti pertanian atau bisnis. Ungkapan yang tepat untuk menjalankan usaha pertanian adalah 農業（のうぎょう／pertanian）を営む（いとなむ／menjalankan usaha）。",
             "sourcePhrase": "農業を営む"
           }
         ]
@@ -24000,7 +24000,7 @@
           {
             "title": "Menyatakan pemandangan teluk",
             "formula": "湾（わん／teluk）の + 景色（けしき／pemandangan）。",
-            "explanation": "の menghubungkan dua kata benda. 湾（わん／teluk） menerangkan lokasi, sedangkan 景色（けしき／pemandangan） menyatakan hal yang dilihat. 湾の景色 berarti pemandangan teluk.",
+            "explanation": "の menghubungkan dua kata benda. 湾（わん／teluk） menerangkan lokasi, sedangkan 景色（けしき／pemandangan） menyatakan hal yang dilihat. 湾の景色（わんのけしき／pemandangan teluk） berarti pemandangan teluk.",
             "sourcePhrase": "湾の景色"
           }
         ]
@@ -24244,7 +24244,7 @@
           {
             "title": "Mengucapkan hinaan atau membicarakan keburukan orang",
             "formula": "[Pelaku] は + [Orang yang dibicarakan] の + 悪口（わるぐち／hinaan atau keburukan seseorang）を + 言う（いう／mengatakan）。",
-            "explanation": "の menghubungkan orang yang dibicarakan dengan hinaan tentang dirinya. を menandai hal yang diucapkan. 言う（いう／mengatakan） menjadi kata kerja utama. Ungkapan 悪口を言う berarti mengatakan hal buruk tentang seseorang.",
+            "explanation": "の menghubungkan orang yang dibicarakan dengan hinaan tentang dirinya. を menandai hal yang diucapkan. 言う（いう／mengatakan） menjadi kata kerja utama. Ungkapan 悪口（わるぐち／hinaan atau keburukan seseorang）を言う（いう／mengatakan） berarti mengatakan hal buruk tentang seseorang.",
             "sourcePhrase": "悪口を言う"
           }
         ]
@@ -25227,7 +25227,7 @@
           {
             "title": "Menyatakan komunikasi menjadi tidak stabil",
             "formula": "通信（つうしん／komunikasi）が + 不安定（ふあんてい／tidak stabil）に + なる（menjadi）。",
-            "explanation": "が menandai komunikasi yang mengalami perubahan. 不安定（ふあんてい／tidak stabil） adalah kata sifat-な; sebelum なる gunakan bentuk 不安定に. Pola [Kata Benda] が + [Kata Sifat-な] に + なる menyatakan perubahan keadaan.",
+            "explanation": "が menandai komunikasi yang mengalami perubahan. 不安定（ふあんてい／tidak stabil） adalah kata sifat-な; sebelum なる digunakan bentuk 不安定に（ふあんていに／menjadi tidak stabil）. Pola [Kata Benda] が + [Kata Sifat-な] に + なる menyatakan perubahan keadaan.",
             "sourcePhrase": "通信が不安定になる"
           }
         ]
@@ -27827,7 +27827,7 @@
           {
             "title": "Menyusun hipotesis",
             "formula": "[Peneliti] は + 仮説（かせつ／hipotesis atau dugaan sementara）を + 立てる（たてる／menyusun）。",
-            "explanation": "は memperkenalkan peneliti. を menandai hipotesis yang disusun. 立てる（たてる／menyusun atau membuat） digunakan dalam ungkapan 仮説を立てる untuk merumuskan dugaan yang akan diuji.",
+            "explanation": "は memperkenalkan peneliti. を menandai hipotesis yang disusun. 立てる（たてる／menyusun atau membuat） digunakan dalam ungkapan 仮説（かせつ／hipotesis atau dugaan sementara）を立てる（たてる／menyusun） untuk merumuskan dugaan yang akan diuji.",
             "sourcePhrase": "仮説を立てる"
           }
         ]
@@ -28758,7 +28758,7 @@
           {
             "title": "Menyatakan upaya menghemat listrik",
             "formula": "[Pelaku/rumah tangga/lembaga] は + 節電する（せつでんする／menghemat listrik）。",
-            "explanation": "節電する（せつでんする／menghemat listrik） merupakan gabungan kata benda 節電（せつでん／penghematan listrik） dan する. Karena itu, ungkapan ini cukup digunakan sebagai predikat tanpa menambahkan objek 電気を.",
+            "explanation": "節電する（せつでんする／menghemat listrik） merupakan gabungan kata benda 節電（せつでん／penghematan listrik） dan する. Karena itu, ungkapan ini cukup digunakan sebagai predikat tanpa menambahkan objek yang mengulang arti penghematan listrik.",
             "sourcePhrase": "節電する"
           }
         ]
@@ -29022,7 +29022,7 @@
           {
             "title": "Menjalani persidangan",
             "formula": "[Pihak/orang] は + 裁判（さいばん／persidangan atau proses pengadilan）を + 受ける（うける／menjalani atau menerima）。",
-            "explanation": "は memperkenalkan orang atau pihak yang terlibat. を menandai proses hukum yang dijalani. 裁判を受ける berarti menjalani persidangan atau diadili。",
+            "explanation": "は memperkenalkan orang atau pihak yang terlibat. を menandai proses hukum yang dijalani. 裁判（さいばん／persidangan atau proses pengadilan）を受ける（うける／menjalani） berarti menjalani persidangan atau diadili.",
             "sourcePhrase": "裁判を受ける"
           }
         ]
@@ -30279,8 +30279,8 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan hal yang dilakukan sebelum pemeriksaan dokter",
-            "formula": "[Pasien] は + 診察（しんさつ／pemeriksaan dokter）を + 受ける（うける／menjalani）前に + [Tindakan berikutnya]。",
-            "explanation": "診察を受ける berarti menjalani pemeriksaan dokter. 前に（まえに／sebelum） diletakkan setelah kata kerja bentuk kamus untuk menyatakan bahwa tindakan berikutnya dilakukan sebelum pemeriksaan tersebut。",
+            "formula": "[Pasien] は + 診察（しんさつ／pemeriksaan dokter）を + 受ける（うける／menjalani）前（まえ／sebelum）に + [Tindakan berikutnya]。",
+            "explanation": "診察（しんさつ／pemeriksaan dokter）を受ける（うける／menjalani） berarti menjalani pemeriksaan dokter. 前（まえ／sebelum）に diletakkan setelah kata kerja bentuk kamus untuk menyatakan bahwa tindakan berikutnya dilakukan sebelum pemeriksaan tersebut.",
             "sourcePhrase": "診察を受ける前に"
           },
           {
@@ -30651,7 +30651,7 @@
           {
             "title": "Menjalani pemeriksaan kesehatan setahun sekali",
             "formula": "年（ねん／tahun）に一度（いちど／sekali）+ [Orang] は + 健康診断（けんこうしんだん／pemeriksaan kesehatan）を + 受ける（うける／menjalani）。",
-            "explanation": "年に一度（ねんにいちど／setahun sekali） menyatakan frekuensi. は memperkenalkan orang yang menjalani pemeriksaan, sedangkan を menandai pemeriksaan kesehatan yang dilakukan. 受ける（うける／menerima atau menjalani） digunakan untuk pemeriksaan atau layanan。",
+            "explanation": "年（ねん／tahun）に一度（いちど／sekali） menyatakan frekuensi “setahun sekali”. は memperkenalkan orang yang menjalani pemeriksaan, sedangkan を menandai pemeriksaan kesehatan yang dilakukan. 受ける（うける／menerima atau menjalani） digunakan untuk pemeriksaan atau layanan.",
             "sourcePhrase": "年に一度健康診断を受ける"
           }
         ]
@@ -30992,7 +30992,7 @@
           {
             "title": "Menyatakan pekerjaan sebagai pengemudi",
             "formula": "[Orang] は + 運転手（うんてんしゅ／pengemudi）として + 働く（はたらく／bekerja）。",
-            "explanation": "は memperkenalkan orang yang menjalankan pekerjaan. として menandai peran atau profesi, sedangkan 働く（はたらく／bekerja） menjadi kata kerja utama. 運転手として働く berarti bekerja sebagai pengemudi。"
+            "explanation": "は memperkenalkan orang yang menjalankan pekerjaan. として menandai peran atau profesi, sedangkan 働く（はたらく／bekerja） menjadi kata kerja utama. 運転手（うんてんしゅ／pengemudi）として働く（はたらく／bekerja） berarti bekerja sebagai pengemudi."
           }
         ]
       },
@@ -31048,7 +31048,7 @@
           {
             "title": "Menyatakan perpindahan kendaraan",
             "formula": "[Penumpang] は + [Kendaraan/jalur asal] から + [Kendaraan/jalur tujuan] に + 乗り換える（のりかえる／berpindah atau berganti kendaraan）。",
-            "explanation": "は memperkenalkan penumpang. から menandai kendaraan atau jalur yang ditinggalkan, sedangkan に menandai kendaraan atau jalur yang digunakan setelah berpindah. 乗り換える（のりかえる／berganti kendaraan） digunakan untuk transit。"
+            "explanation": "は memperkenalkan penumpang. から menandai kendaraan atau jalur yang ditinggalkan, sedangkan に menandai kendaraan atau jalur yang digunakan setelah berpindah. 乗り換える（のりかえる／berganti kendaraan） digunakan untuk transit."
           }
         ]
       },
@@ -31500,7 +31500,7 @@
           {
             "title": "Mengurus prosedur di kantor pemerintahan",
             "formula": "[Warga/pemohon] は + 市役所（しやくしょ／kantor pemerintahan kota）で + 手続き（てつづき／prosedur administrasi）を + する（melakukan atau mengurus）。",
-            "explanation": "は memperkenalkan warga yang mengurus keperluan. で menandai tempat pengurusan, sedangkan を menandai prosedur yang dilakukan. 手続きをする berarti mengurus prosedur administrasi.",
+            "explanation": "は memperkenalkan warga yang mengurus keperluan. で menandai tempat pengurusan, sedangkan を menandai prosedur yang dilakukan. 手続きをする（てつづきをする／mengurus prosedur） berarti mengurus prosedur administrasi.",
             "sourcePhrase": "市役所で手続きをする"
           }
         ]
@@ -32297,7 +32297,7 @@
           {
             "title": "Memastikan kesesuaian produk dengan standar",
             "formula": "[Petugas] は + 製品（せいひん／produk）が + 規格（きかく／standar atau spesifikasi）に + 合っている（あっている／sesuai）か + 確認する（かくにんする／memeriksa）。",
-            "explanation": "は memperkenalkan petugas yang memeriksa. が menandai produk yang dinilai, sedangkan に menandai standar pembanding. 〜に合っているか確認する berarti memeriksa apakah sesuatu sudah sesuai dengan standar.",
+            "explanation": "は memperkenalkan petugas yang memeriksa. が menandai produk yang dinilai, sedangkan に menandai standar pembanding. 規格（きかく／standar atau spesifikasi）に合っている（あっている／sesuai）か確認する（かくにんする／memeriksa） berarti memeriksa apakah sesuatu sudah sesuai dengan standar.",
             "sourcePhrase": "製品が規格に合っているか確認する"
           }
         ]
@@ -32696,7 +32696,7 @@
           {
             "title": "Menyatakan tempat dan kondisi kerja",
             "formula": "[Orang] は + [Perusahaan/tempat kerja] に + 勤務する（きんむする／bekerja atau bertugas）。／[Orang] は + 残業（ざんぎょう／kerja lembur）を + する（melakukan）。",
-            "explanation": "に menandai perusahaan atau tempat seseorang bertugas. 残業をする berarti bekerja melewati jam kerja biasa. Kedua pola ini menjelaskan tempat bekerja dan kondisi jam kerja.",
+            "explanation": "に menandai perusahaan atau tempat seseorang bertugas. 残業（ざんぎょう／kerja lembur）をする berarti bekerja melewati jam kerja biasa. Kedua pola ini menjelaskan tempat bekerja dan kondisi jam kerja.",
             "sourcePhrase": "会社に勤務する／残業をする"
           }
         ]
@@ -33266,7 +33266,7 @@
           {
             "title": "Menyatakan kunjungan ke tempat wisata dan pencarian informasi",
             "formula": "[Wisatawan] は + 観光地（かんこうち／daerah wisata）を + 訪れる（おとずれる／mengunjungi）。／[Wisatawan] は + 観光案内所（かんこうあんないじょ／pusat informasi wisata）で + 地図（ちず／peta）を + もらう（menerima）。",
-            "explanation": "を menandai tempat yang dikunjungi. で menandai lokasi memperoleh informasi, sedangkan 地図をもらう berarti menerima peta di pusat informasi wisata.",
+            "explanation": "を menandai tempat yang dikunjungi. で menandai lokasi memperoleh informasi, sedangkan 地図（ちず／peta）をもらう（menerima） berarti menerima peta di pusat informasi wisata.",
             "sourcePhrase": "観光地を訪れる／観光案内所で地図をもらう"
           }
         ]
@@ -33436,8 +33436,8 @@
         "sentencePatterns": [
           {
             "title": "Memeriksa ketersediaan kamar dan melakukan check-in",
-            "formula": "[Wisatawan] は + 空室（くうしつ／kamar kosong） が + あるか + 確認する（かくにんする／memeriksa）。／[Tamu] は + ホテル（hotel）で + チェックインする（melakukan check-in）。",
-            "explanation": "が menandai kamar kosong yang dicari tahu keberadaannya. あるか確認する berarti memeriksa apakah sesuatu tersedia. で menandai hotel sebagai tempat melakukan check-in.",
+            "formula": "[Wisatawan] は + [Penginapan] に + 空室（くうしつ／kamar kosong）が + あるか + 確認する（かくにんする／memeriksa）。／[Tamu] は + ホテル（hotel）で + チェックインする（melakukan check-in）。",
+            "explanation": "が menandai kamar kosong yang dicari tahu keberadaannya. あるか確認する（あるかかくにんする／memeriksa apakah tersedia） berarti memastikan apakah masih ada kamar. で menandai hotel sebagai tempat melakukan check-in.",
             "sourcePhrase": "空室があるか確認する／ホテルでチェックインする"
           }
         ]
@@ -33494,7 +33494,7 @@
           {
             "title": "Menyatakan lama menginap dan asuransi perjalanan",
             "formula": "[Wisatawan] は + [Penginapan] に + 連泊する（れんぱくする／menginap beberapa malam berturut-turut）。／[Wisatawan] は + 旅行保険（りょこうほけん／asuransi perjalanan）に + 入る（はいる／mengikuti atau mendaftar）。",
-            "explanation": "に menandai tempat menginap atau layanan asuransi yang diikuti. 連泊する（れんぱくする／menginap beberapa malam berturut-turut） menyatakan tinggal beberapa malam tanpa berpindah penginapan, sedangkan 保険に入る berarti mendaftar asuransi.",
+            "explanation": "に menandai tempat menginap atau layanan asuransi yang diikuti. 連泊する（れんぱくする／menginap beberapa malam berturut-turut） menyatakan tinggal beberapa malam tanpa berpindah penginapan, sedangkan 保険（ほけん／asuransi）に入る（はいる／mendaftar atau mengikuti） berarti mendaftar asuransi.",
             "sourcePhrase": "連泊する／旅行保険に入る"
           }
         ]
