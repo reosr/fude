@@ -11150,7 +11150,7 @@
     "bab": 9,
     "level": "N3",
     "title": "Kosakata N3 1: Kehidupan dan Aktivitas",
-    "tips": "Paket kosakata tambahan N3. Pelajari kata beserta cara baca dan maknanya, lalu perhatikan penggunaannya dalam kalimat dan konteks. Paket berikutnya akan terbuka secara berurutan setelah bab ini diselesaikan.",
+    "tips": "Bab ini memuat 30 kosakata target yang dipilih untuk dipelajari secara bertahap. Pelajari kanji, kana, romaji, dan arti setiap kata; lalu gunakan contoh kalimat serta pola ungkapan sebagai konteks.",
     "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
     "grammar": [],
     "vocab": [
@@ -11171,18 +11171,6 @@
         "kana": "アイロン",
         "romaji": "airon",
         "meaning": "setrika listrik"
-      },
-      {
-        "kanji": "辺り",
-        "kana": "あたり",
-        "romaji": "atari",
-        "meaning": "sekitar; daerah sekitar"
-      },
-      {
-        "kanji": "あちこちする",
-        "kana": "あちこちする",
-        "romaji": "achikochi suru",
-        "meaning": "bergerak ke sana kemari; berpindah-pindah tempat; (pembicaraan/urutan) melompat-lompat dan tidak runtut"
       },
       {
         "kanji": "穴",
@@ -11227,70 +11215,16 @@
         "meaning": "segala; setiap; semua jenis"
       },
       {
-        "kanji": "いたずらする",
-        "kana": "いたずらする",
-        "romaji": "itazura suru",
-        "meaning": "berbuat usil; mengerjai"
-      },
-      {
-        "kanji": "現れ",
-        "kana": "あらわれ",
-        "romaji": "araware",
-        "meaning": "perwujudan; manifestasi; tanda yang tampak"
-      },
-      {
-        "kanji": "あるいは",
-        "kana": "あるいは",
-        "romaji": "aruiwa",
-        "meaning": "atau; mungkin"
-      },
-      {
-        "kanji": "一致する",
-        "kana": "いっちする",
-        "romaji": "itchi suru",
-        "meaning": "sesuai; cocok; sependapat"
-      },
-      {
         "kanji": "泡",
         "kana": "あわ",
         "romaji": "awa",
         "meaning": "gelembung; buih"
       },
       {
-        "kanji": "案",
-        "kana": "あん",
-        "romaji": "an",
-        "meaning": "rencana; gagasan; rancangan"
-      },
-      {
         "kanji": "移動する",
         "kana": "いどうする",
         "romaji": "idou suru",
         "meaning": "berpindah; memindahkan"
-      },
-      {
-        "kanji": "あんまり",
-        "kana": "あんまり",
-        "romaji": "anmari",
-        "meaning": "tidak terlalu; tidak begitu (umumnya dalam kalimat negatif); terlalu/sangat (dalam ungkapan penekanan tertentu)"
-      },
-      {
-        "kanji": "居眠りする",
-        "kana": "いねむりする",
-        "romaji": "inemuri suru",
-        "meaning": "ketiduran; tertidur sejenak tanpa sengaja (misalnya saat duduk atau belajar)"
-      },
-      {
-        "kanji": "行き",
-        "kana": "いき",
-        "romaji": "iki",
-        "meaning": "tujuan; arah keberangkatan (misalnya 東京行き = tujuan Tokyo)"
-      },
-      {
-        "kanji": "いけない",
-        "kana": "いけない",
-        "romaji": "ikenai",
-        "meaning": "tidak boleh; tidak baik; keliru"
       },
       {
         "kanji": "違反する",
@@ -11311,12 +11245,6 @@
         "meaning": "mata air; sumber air"
       },
       {
-        "kanji": "依頼する",
-        "kana": "いらいする",
-        "romaji": "irai suru",
-        "meaning": "meminta; memohon bantuan"
-      },
-      {
         "kanji": "板",
         "kana": "いた",
         "romaji": "ita",
@@ -11335,30 +11263,6 @@
         "meaning": "sebuah keluarga; seisi rumah"
       },
       {
-        "kanji": "一種",
-        "kana": "いっしゅ",
-        "romaji": "isshu",
-        "meaning": "sejenis; satu jenis"
-      },
-      {
-        "kanji": "一体",
-        "kana": "いったい",
-        "romaji": "ittai",
-        "meaning": "sebenarnya; apa sebenarnya (untuk penekanan pertanyaan)"
-      },
-      {
-        "kanji": "一般",
-        "kana": "いっぱん",
-        "romaji": "ippan",
-        "meaning": "umum; secara umum"
-      },
-      {
-        "kanji": "いつまでも",
-        "kana": "いつまでも",
-        "romaji": "itsumademo",
-        "meaning": "selamanya; terus-menerus"
-      },
-      {
         "kanji": "従兄弟",
         "kana": "いとこ",
         "romaji": "itoko",
@@ -11371,58 +11275,10 @@
         "meaning": "tanaman padi"
       },
       {
-        "kanji": "命",
-        "kana": "いのち",
-        "romaji": "inochi",
-        "meaning": "nyawa; kehidupan; takdir"
-      },
-      {
-        "kanji": "衣服",
-        "kana": "いふく",
-        "romaji": "ifuku",
-        "meaning": "pakaian; busana"
-      },
-      {
-        "kanji": "居間",
-        "kana": "いま",
-        "romaji": "ima",
-        "meaning": "ruang keluarga"
-      },
-      {
         "kanji": "医療",
         "kana": "いりょう",
         "romaji": "iryou",
         "meaning": "perawatan medis; layanan kesehatan"
-      },
-      {
-        "kanji": "岩",
-        "kana": "いわ",
-        "romaji": "iwa",
-        "meaning": "batu besar; karang"
-      },
-      {
-        "kanji": "祝い",
-        "kana": "いわい",
-        "romaji": "iwai",
-        "meaning": "perayaan; ucapan selamat"
-      },
-      {
-        "kanji": "言わば",
-        "kana": "いわば",
-        "romaji": "iwaba",
-        "meaning": "bisa dikatakan; ibaratnya"
-      },
-      {
-        "kanji": "いわゆる",
-        "kana": "いわゆる",
-        "romaji": "iwayuru",
-        "meaning": "yang disebut; yang dikenal sebagai"
-      },
-      {
-        "kanji": "インク",
-        "kana": "インク",
-        "romaji": "inku",
-        "meaning": "tinta"
       },
       {
         "kanji": "印刷する",
@@ -11431,22 +11287,10 @@
         "meaning": "mencetak"
       },
       {
-        "kanji": "引退する",
-        "kana": "いんたいする",
-        "romaji": "intai suru",
-        "meaning": "pensiun; mengakhiri karier atau berhenti dari kegiatan profesional"
-      },
-      {
         "kanji": "引用する",
         "kana": "いんようする",
         "romaji": "in'you suru",
         "meaning": "mengutip"
-      },
-      {
-        "kanji": "うがいする",
-        "kana": "うがいする",
-        "romaji": "ugai suru",
-        "meaning": "berkumur"
       },
       {
         "kanji": "兎",
@@ -11461,42 +11305,6 @@
         "meaning": "sapi; ternak sapi"
       },
       {
-        "kanji": "生まれ",
-        "kana": "うまれ",
-        "romaji": "umare",
-        "meaning": "kelahiran; tempat asal kelahiran"
-      },
-      {
-        "kanji": "売れる",
-        "kana": "うれる",
-        "romaji": "ureru",
-        "meaning": "laku terjual"
-      },
-      {
-        "kanji": "運",
-        "kana": "うん",
-        "romaji": "un",
-        "meaning": "keberuntungan; nasib"
-      },
-      {
-        "kanji": "柄",
-        "kana": "え",
-        "romaji": "e",
-        "meaning": "gagang; pegangan"
-      },
-      {
-        "kanji": "永遠",
-        "kana": "えいえん",
-        "romaji": "eien",
-        "meaning": "keabadian; selamanya"
-      },
-      {
-        "kanji": "衛星",
-        "kana": "えいせい",
-        "romaji": "eisei",
-        "meaning": "satelit"
-      },
-      {
         "kanji": "栄養",
         "kana": "えいよう",
         "romaji": "eiyou",
@@ -11509,88 +11317,10 @@
         "meaning": "senyuman; wajah tersenyum"
       },
       {
-        "kanji": "エネルギー",
-        "kana": "エネルギー",
-        "romaji": "enerugii",
-        "meaning": "energi; tenaga"
-      },
-      {
-        "kanji": "円",
-        "kana": "えん",
-        "romaji": "en",
-        "meaning": "lingkaran; yen"
-      },
-      {
-        "kanji": "演技する",
-        "kana": "えんぎする",
-        "romaji": "engi suru",
-        "meaning": "berakting; memerankan"
-      },
-      {
-        "kanji": "演説する",
-        "kana": "えんぜつする",
-        "romaji": "enzetsu suru",
-        "meaning": "berpidato"
-      },
-      {
-        "kanji": "演奏する",
-        "kana": "えんそうする",
-        "romaji": "ensou suru",
-        "meaning": "memainkan alat musik; membawakan karya musik"
-      },
-      {
-        "kanji": "老い",
-        "kana": "おい",
-        "romaji": "oi",
-        "meaning": "usia tua; proses menua"
-      },
-      {
-        "kanji": "王",
-        "kana": "おう",
-        "romaji": "ou",
-        "meaning": "raja; penguasa"
-      },
-      {
-        "kanji": "王様",
-        "kana": "おうさま",
-        "romaji": "ousama",
-        "meaning": "raja"
-      },
-      {
-        "kanji": "王子",
-        "kana": "おうじ",
-        "romaji": "ouji",
-        "meaning": "pangeran"
-      },
-      {
         "kanji": "横断する",
         "kana": "おうだんする",
         "romaji": "oudan suru",
         "meaning": "menyeberangi; melintasi"
-      },
-      {
-        "kanji": "大家",
-        "kana": "おおや",
-        "romaji": "ooya",
-        "meaning": "pemilik rumah; tuan tanah"
-      },
-      {
-        "kanji": "丘",
-        "kana": "おか",
-        "romaji": "oka",
-        "meaning": "bukit"
-      },
-      {
-        "kanji": "沖",
-        "kana": "おき",
-        "romaji": "oki",
-        "meaning": "laut lepas; perairan lepas pantai"
-      },
-      {
-        "kanji": "奥",
-        "kana": "おく",
-        "romaji": "oku",
-        "meaning": "bagian dalam; jauh di dalam"
       },
       {
         "kanji": "おしゃべりする",
@@ -11603,42 +11333,6 @@
         "kana": "おせんする",
         "romaji": "osen suru",
         "meaning": "mencemari; menyebabkan polusi"
-      },
-      {
-        "kanji": "おそらく",
-        "kana": "おそらく",
-        "romaji": "osoraku",
-        "meaning": "barangkali; kemungkinan besar"
-      },
-      {
-        "kanji": "鬼",
-        "kana": "おに",
-        "romaji": "oni",
-        "meaning": "oni; makhluk dalam cerita rakyat Jepang"
-      },
-      {
-        "kanji": "帯",
-        "kana": "おび",
-        "romaji": "obi",
-        "meaning": "ikat pinggang; sabuk kimono"
-      },
-      {
-        "kanji": "オフィス",
-        "kana": "オフィス",
-        "romaji": "ofisu",
-        "meaning": "kantor"
-      },
-      {
-        "kanji": "思わず",
-        "kana": "おもわず",
-        "romaji": "omowazu",
-        "meaning": "tanpa sadar; secara spontan"
-      },
-      {
-        "kanji": "泳ぎ",
-        "kana": "およぎ",
-        "romaji": "oyogi",
-        "meaning": "renang; gerakan berenang"
       }
     ],
     "vocabLessons": [
@@ -11749,11 +11443,7 @@
           "アイロン",
           "穴",
           "油",
-          "板",
-          "柄",
-          "帯",
-          "インク",
-          "オフィス"
+          "板"
         ],
         "collocations": [
           {
@@ -11817,11 +11507,7 @@
           "嵐",
           "泡",
           "泉",
-          "稲",
-          "岩",
-          "沖",
-          "丘",
-          "エネルギー"
+          "稲"
         ],
         "collocations": [
           {
@@ -11889,11 +11575,7 @@
           "一家",
           "従兄弟",
           "兎",
-          "牛",
-          "王",
-          "王様",
-          "王子",
-          "鬼"
+          "牛"
         ],
         "collocations": [
           {
@@ -11955,13 +11637,9 @@
         "explanation": "Kata-kata ini membantu menjelaskan perpindahan, aktivitas, dan proses yang berlangsung.",
         "focusWords": [
           "移動する",
-          "行き",
           "横断する",
           "印刷する",
-          "引用する",
-          "引退する",
-          "演技する",
-          "演奏する"
+          "引用する"
         ],
         "collocations": [
           {
@@ -12032,11 +11710,7 @@
         "focusWords": [
           "痛み",
           "医療",
-          "うがいする",
-          "栄養",
-          "依頼する",
-          "いけない",
-          "衣服"
+          "栄養"
         ],
         "collocations": [
           {
@@ -12102,13 +11776,8 @@
         "explanation": "Kata-kata ini dipakai untuk menjelaskan gagasan, menyatakan sesuatu, atau menyusun informasi.",
         "focusWords": [
           "あらゆる",
-          "あるいは",
           "表す",
-          "現れ",
-          "案",
-          "暗記する",
-          "一致する",
-          "一般"
+          "暗記する"
         ],
         "collocations": [
           {
@@ -12179,40 +11848,10 @@
     "bab": 10,
     "level": "N3",
     "title": "Kosakata N3 2: Studi, Pekerjaan, dan Kehidupan Sosial",
-    "tips": "Paket ini memperluas kosakata yang sering muncul dalam konteks pendidikan, pekerjaan, masyarakat, kegiatan, dan hubungan sehari-hari. Perhatikan kata yang memiliki bacaan sama tetapi arti berbeda, serta gunakan konteks kalimat untuk menentukan maknanya.",
+    "tips": "Bab ini memuat 30 kosakata target yang dipilih untuk dipelajari secara bertahap. Pelajari kanji, kana, romaji, dan arti setiap kata; lalu gunakan contoh kalimat serta pola ungkapan sebagai konteks.",
     "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
     "grammar": [],
     "vocab": [
-      {
-        "kanji": "会",
-        "kana": "かい",
-        "romaji": "kai",
-        "meaning": "pertemuan; rapat; perkumpulan"
-      },
-      {
-        "kanji": "会計する",
-        "kana": "かいけいする",
-        "romaji": "kaikei suru",
-        "meaning": "menghitung atau membayar tagihan"
-      },
-      {
-        "kanji": "回",
-        "kana": "かい",
-        "romaji": "kai",
-        "meaning": "kata penghitung jumlah kejadian atau pengulangan"
-      },
-      {
-        "kanji": "絵画",
-        "kana": "かいが",
-        "romaji": "kaiga",
-        "meaning": "lukisan; seni lukis"
-      },
-      {
-        "kanji": "開始する",
-        "kana": "かいしする",
-        "romaji": "kaishi suru",
-        "meaning": "memulai"
-      },
       {
         "kanji": "外交",
         "kana": "がいこう",
@@ -12220,22 +11859,10 @@
         "meaning": "diplomasi; hubungan luar negeri"
       },
       {
-        "kanji": "香り",
-        "kana": "かおり",
-        "romaji": "kaori",
-        "meaning": "aroma; harum; wangi"
-      },
-      {
         "kanji": "外出する",
         "kana": "がいしゅつする",
         "romaji": "gaishutsu suru",
         "meaning": "pergi keluar"
-      },
-      {
-        "kanji": "画家",
-        "kana": "がか",
-        "romaji": "gaka",
-        "meaning": "pelukis"
       },
       {
         "kanji": "覚悟する",
@@ -12250,12 +11877,6 @@
         "meaning": "harga; nilai jual"
       },
       {
-        "kanji": "化学",
-        "kana": "かがく",
-        "romaji": "kagaku",
-        "meaning": "ilmu kimia"
-      },
-      {
         "kanji": "学習する",
         "kana": "がくしゅうする",
         "romaji": "gakushuu suru",
@@ -12268,52 +11889,16 @@
         "meaning": "ilmuwan; cendekiawan"
       },
       {
-        "kanji": "学問",
-        "kana": "がくもん",
-        "romaji": "gakumon",
-        "meaning": "ilmu pengetahuan; kajian akademis"
-      },
-      {
-        "kanji": "加減する",
-        "kana": "かげんする",
-        "romaji": "kagen suru",
-        "meaning": "menyesuaikan; mengatur takaran"
-      },
-      {
-        "kanji": "家事",
-        "kana": "かじ",
-        "romaji": "kaji",
-        "meaning": "pekerjaan rumah tangga"
-      },
-      {
-        "kanji": "肩",
-        "kana": "かた",
-        "romaji": "kata",
-        "meaning": "bahu"
-      },
-      {
         "kanji": "がっかりする",
         "kana": "がっかりする",
         "romaji": "gakkari suru",
         "meaning": "merasa kecewa"
       },
       {
-        "kanji": "勝ち",
-        "kana": "かち",
-        "romaji": "kachi",
-        "meaning": "kemenangan; keunggulan"
-      },
-      {
         "kanji": "我慢する",
         "kana": "がまんする",
         "romaji": "gaman suru",
         "meaning": "menahan diri; menahan rasa sakit, keinginan, atau keadaan yang tidak nyaman"
-      },
-      {
-        "kanji": "活気",
-        "kana": "かっき",
-        "romaji": "kakki",
-        "meaning": "semangat; suasana yang hidup"
       },
       {
         "kanji": "学期",
@@ -12328,28 +11913,10 @@
         "meaning": "berwisata"
       },
       {
-        "kanji": "必ずしも",
-        "kana": "かならずしも",
-        "romaji": "kanarazushimo",
-        "meaning": "tidak selalu; belum tentu (biasanya dengan bentuk negatif)"
-      },
-      {
-        "kanji": "金",
-        "kana": "かね",
-        "romaji": "kane",
-        "meaning": "uang; uang tunai (bacaan かね)"
-      },
-      {
         "kanji": "観察する",
         "kana": "かんさつする",
         "romaji": "kansatsu suru",
         "meaning": "mengamati"
-      },
-      {
-        "kanji": "金持ち",
-        "kana": "かねもち",
-        "romaji": "kanemochi",
-        "meaning": "orang kaya"
       },
       {
         "kanji": "株",
@@ -12358,40 +11925,10 @@
         "meaning": "saham"
       },
       {
-        "kanji": "髪の毛",
-        "kana": "かみのけ",
-        "romaji": "kaminoke",
-        "meaning": "rambut kepala"
-      },
-      {
         "kanji": "科目",
         "kana": "かもく",
         "romaji": "kamoku",
         "meaning": "mata pelajaran; mata kuliah"
-      },
-      {
-        "kanji": "かもしれない",
-        "kana": "かもしれない",
-        "romaji": "kamoshirenai",
-        "meaning": "mungkin; barangkali"
-      },
-      {
-        "kanji": "火曜",
-        "kana": "かよう",
-        "romaji": "kayou",
-        "meaning": "hari Selasa (bentuk singkat 火曜日)"
-      },
-      {
-        "kanji": "かわいそう",
-        "kana": "かわいそう",
-        "romaji": "kawaisou",
-        "meaning": "kasihan; menyedihkan"
-      },
-      {
-        "kanji": "かわいらしい",
-        "kana": "かわいらしい",
-        "romaji": "kawairashii",
-        "meaning": "imut; elok; menggemaskan"
       },
       {
         "kanji": "観客",
@@ -12400,58 +11937,16 @@
         "meaning": "penonton; hadirin"
       },
       {
-        "kanji": "患者",
-        "kana": "かんじゃ",
-        "romaji": "kanja",
-        "meaning": "pasien"
-      },
-      {
-        "kanji": "勘定する",
-        "kana": "かんじょうする",
-        "romaji": "kanjou suru",
-        "meaning": "menghitung tagihan; memperhitungkan"
-      },
-      {
-        "kanji": "感じる",
-        "kana": "かんじる",
-        "romaji": "kanjiru",
-        "meaning": "merasakan; merasa"
-      },
-      {
-        "kanji": "感心する",
-        "kana": "かんしんする",
-        "romaji": "kanshin suru",
-        "meaning": "merasa kagum"
-      },
-      {
         "kanji": "関する",
         "kana": "かんする",
         "romaji": "kansuru",
         "meaning": "berkaitan dengan; mengenai"
       },
       {
-        "kanji": "監督する",
-        "kana": "かんとくする",
-        "romaji": "kantoku suru",
-        "meaning": "mengawasi; menyutradarai"
-      },
-      {
         "kanji": "管理する",
         "kana": "かんりする",
         "romaji": "kanri suru",
         "meaning": "mengelola; mengatur"
-      },
-      {
-        "kanji": "関連する",
-        "kana": "かんれんする",
-        "romaji": "kanren suru",
-        "meaning": "berkaitan; berhubungan"
-      },
-      {
-        "kanji": "気温",
-        "kana": "きおん",
-        "romaji": "kion",
-        "meaning": "suhu udara"
       },
       {
         "kanji": "機関",
@@ -12472,58 +11967,16 @@
         "meaning": "suasana hati; keadaan perasaan"
       },
       {
-        "kanji": "気候",
-        "kana": "きこう",
-        "romaji": "kikou",
-        "meaning": "iklim"
-      },
-      {
-        "kanji": "生地",
-        "kana": "きじ",
-        "romaji": "kiji",
-        "meaning": "kain; bahan pakaian; adonan (untuk roti atau kue), bergantung pada konteks"
-      },
-      {
-        "kanji": "技師",
-        "kana": "ぎし",
-        "romaji": "gishi",
-        "meaning": "insinyur; teknisi"
-      },
-      {
-        "kanji": "帰宅する",
-        "kana": "きたくする",
-        "romaji": "kitaku suru",
-        "meaning": "pulang ke rumah"
-      },
-      {
-        "kanji": "議長",
-        "kana": "ぎちょう",
-        "romaji": "gichou",
-        "meaning": "ketua rapat; pimpinan sidang"
-      },
-      {
         "kanji": "きつい",
         "kana": "きつい",
         "romaji": "kitsui",
         "meaning": "ketat; berat; intens"
       },
       {
-        "kanji": "気の毒",
-        "kana": "きのどく",
-        "romaji": "kinodoku",
-        "meaning": "merasa kasihan; menyedihkan atau patut disayangkan (tentang keadaan seseorang)"
-      },
-      {
         "kanji": "寄付する",
         "kana": "きふする",
         "romaji": "kifu suru",
         "meaning": "menyumbang; berdonasi"
-      },
-      {
-        "kanji": "基本",
-        "kana": "きほん",
-        "romaji": "kihon",
-        "meaning": "dasar; prinsip dasar"
       },
       {
         "kanji": "奇妙",
@@ -12538,46 +11991,10 @@
         "meaning": "pertanyaan; keraguan"
       },
       {
-        "kanji": "逆",
-        "kana": "ぎゃく",
-        "romaji": "gyaku",
-        "meaning": "kebalikan; terbalik"
-      },
-      {
-        "kanji": "キャプテン",
-        "kana": "キャプテン",
-        "romaji": "kyaputen",
-        "meaning": "kapten; ketua tim"
-      },
-      {
-        "kanji": "級",
-        "kana": "きゅう",
-        "romaji": "kyuu",
-        "meaning": "tingkat; kelas; peringkat"
-      },
-      {
-        "kanji": "吸収する",
-        "kana": "きゅうしゅうする",
-        "romaji": "kyuushuu suru",
-        "meaning": "menyerap"
-      },
-      {
-        "kanji": "救助する",
-        "kana": "きゅうじょする",
-        "romaji": "kyuujo suru",
-        "meaning": "menolong; menyelamatkan"
-      },
-      {
         "kanji": "器用",
         "kana": "きよう",
         "romaji": "kiyou",
         "meaning": "terampil; cekatan"
-      },
-      {
-        "kanji": "競技する",
-        "kana": "きょうぎする",
-        "romaji": "kyougi suru",
-        "meaning": "bertanding; mengikuti kompetisi"
       },
       {
         "kanji": "行儀",
@@ -12586,52 +12003,10 @@
         "meaning": "sopan santun; tata krama"
       },
       {
-        "kanji": "供給する",
-        "kana": "きょうきゅうする",
-        "romaji": "kyoukyuu suru",
-        "meaning": "memasok; menyediakan"
-      },
-      {
-        "kanji": "教授する",
-        "kana": "きょうじゅする",
-        "romaji": "kyouju suru",
-        "meaning": "mengajar; memberikan pengajaran"
-      },
-      {
-        "kanji": "強調する",
-        "kana": "きょうちょうする",
-        "romaji": "kyouchou suru",
-        "meaning": "menekankan"
-      },
-      {
-        "kanji": "恐怖",
-        "kana": "きょうふ",
-        "romaji": "kyoufu",
-        "meaning": "ketakutan; rasa takut"
-      },
-      {
         "kanji": "強力",
         "kana": "きょうりょく",
         "romaji": "kyouryoku",
         "meaning": "kuat; ampuh"
-      },
-      {
-        "kanji": "局",
-        "kana": "きょく",
-        "romaji": "kyoku",
-        "meaning": "instansi atau bagian layanan; kantor atau stasiun penyiaran (sering muncul sebagai unsur kata majemuk)"
-      },
-      {
-        "kanji": "巨大",
-        "kana": "きょだい",
-        "romaji": "kyodai",
-        "meaning": "sangat besar; raksasa"
-      },
-      {
-        "kanji": "霧",
-        "kana": "きり",
-        "romaji": "kiri",
-        "meaning": "kabut"
       },
       {
         "kanji": "金庫",
@@ -12652,22 +12027,10 @@
         "meaning": "logam"
       },
       {
-        "kanji": "筋肉",
-        "kana": "きんにく",
-        "romaji": "kinniku",
-        "meaning": "otot"
-      },
-      {
         "kanji": "金融",
         "kana": "きんゆう",
         "romaji": "kin'yuu",
         "meaning": "keuangan; bidang finansial"
-      },
-      {
-        "kanji": "金曜",
-        "kana": "きんよう",
-        "romaji": "kin'you",
-        "meaning": "hari Jumat (bentuk singkat 金曜日)"
       }
     ],
     "vocabLessons": [
@@ -12678,7 +12041,6 @@
           "学習する",
           "科目",
           "学期",
-          "教授する",
           "学者"
         ],
         "collocations": [
@@ -12727,10 +12089,7 @@
         "explanation": "価格 adalah harga atau nilai jual barang. 会計 dapat menunjuk pada pembayaran maupun bidang akuntansi. 供給 berarti pasokan, sedangkan 金融 berhubungan dengan kegiatan keuangan.",
         "focusWords": [
           "価格",
-          "会計する",
           "企業",
-          "供給する",
-          "管理する",
           "金融"
         ],
         "collocations": [
@@ -12777,13 +12136,9 @@
         "title": "Perusahaan, lembaga, dan hubungan antarnegara",
         "explanation": "Kata-kata ini digunakan dalam konteks organisasi dan hubungan masyarakat. 企業 adalah perusahaan, 外交 berhubungan dengan hubungan luar negeri, dan 機関 dapat berarti lembaga atau institusi.",
         "focusWords": [
-          "企業",
           "外交",
           "機関",
-          "局",
-          "監督する",
-          "管理する",
-          "関連する"
+          "管理する"
         ],
         "collocations": [
           {
@@ -12855,10 +12210,7 @@
           "覚悟する",
           "我慢する",
           "がっかりする",
-          "気の毒",
-          "機嫌",
-          "感心する",
-          "感じる"
+          "機嫌"
         ],
         "collocations": [
           {
@@ -12930,11 +12282,7 @@
           "外出する",
           "観光する",
           "観察する",
-          "観客",
-          "帰宅する",
-          "患者",
-          "救助する",
-          "競技する"
+          "観客"
         ],
         "collocations": [
           {
@@ -13000,12 +12348,9 @@
         "explanation": "Kelompok ini mencakup kosakata yang berkaitan dengan uang, investasi, dan benda berbahan tertentu.",
         "focusWords": [
           "株",
-          "金",
           "金庫",
           "金銭",
-          "金属",
-          "金融",
-          "基本"
+          "金属"
         ],
         "collocations": [
           {
@@ -13073,10 +12418,7 @@
           "きつい",
           "奇妙",
           "器用",
-          "強力",
-          "巨大",
-          "気候",
-          "筋肉"
+          "強力"
         ],
         "collocations": [
           {
@@ -13146,11 +12488,8 @@
         "explanation": "Kata-kata ini digunakan dalam pembicaraan, penilaian, dan hubungan dengan orang lain.",
         "focusWords": [
           "疑問",
-          "感心する",
-          "関する",
-          "関連する",
           "寄付する",
-          "競技する",
+          "関する",
           "行儀"
         ],
         "collocations": [
@@ -13222,27 +12561,15 @@
     "bab": 11,
     "level": "N3",
     "title": "Kosakata N3 3: Konsep, Masyarakat, dan Budaya",
-    "tips": "Paket kosakata ini berisi kata yang sering dipakai untuk menjelaskan konsep, perbedaan, kegiatan masyarakat, seni, pendidikan, dan kehidupan sehari-hari. Perhatikan pemakaian kata dalam konteks, khususnya kata yang memiliki lebih dari satu arti.",
+    "tips": "Bab ini memuat 30 kosakata target yang dipilih untuk dipelajari secara bertahap. Pelajari kanji, kana, romaji, dan arti setiap kata; lalu gunakan contoh kalimat serta pola ungkapan sebagai konteks.",
     "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
     "grammar": [],
     "vocab": [
-      {
-        "kanji": "偶然",
-        "kana": "ぐうぜん",
-        "romaji": "guuzen",
-        "meaning": "kebetulan; secara tidak sengaja"
-      },
       {
         "kanji": "区別する",
         "kana": "くべつする",
         "romaji": "kubetsu suru",
         "meaning": "membedakan"
-      },
-      {
-        "kanji": "臭い",
-        "kana": "くさい",
-        "romaji": "kusai",
-        "meaning": "bau tidak sedap; berbau busuk (kata sifat くさい)"
       },
       {
         "kanji": "具体",
@@ -13263,18 +12590,6 @@
         "meaning": "rasa sakit; penderitaan"
       },
       {
-        "kanji": "ぐっすり",
-        "kana": "ぐっすり",
-        "romaji": "gussuri",
-        "meaning": "tertidur nyenyak"
-      },
-      {
-        "kanji": "訓練する",
-        "kana": "くんれんする",
-        "romaji": "kunren suru",
-        "meaning": "melatih; berlatih"
-      },
-      {
         "kanji": "組",
         "kana": "くみ",
         "romaji": "kumi",
@@ -13287,64 +12602,10 @@
         "meaning": "mengelola usaha; menjalankan perusahaan"
       },
       {
-        "kanji": "位",
-        "kana": "くらい",
-        "romaji": "kurai",
-        "meaning": "tingkat; derajat; peringkat; kira-kira/sekitar (くらい)"
-      },
-      {
-        "kanji": "暮らし",
-        "kana": "くらし",
-        "romaji": "kurashi",
-        "meaning": "kehidupan sehari-hari; penghidupan"
-      },
-      {
-        "kanji": "警告する",
-        "kana": "けいこくする",
-        "romaji": "keikoku suru",
-        "meaning": "memperingatkan"
-      },
-      {
-        "kanji": "クラシック",
-        "kana": "クラシック",
-        "romaji": "kurashikku",
-        "meaning": "klasik; musik klasik"
-      },
-      {
-        "kanji": "グラス",
-        "kana": "グラス",
-        "romaji": "gurasu",
-        "meaning": "gelas"
-      },
-      {
         "kanji": "計算する",
         "kana": "けいさんする",
         "romaji": "keisan suru",
         "meaning": "menghitung"
-      },
-      {
-        "kanji": "クリーム",
-        "kana": "クリーム",
-        "romaji": "kuriimu",
-        "meaning": "krim"
-      },
-      {
-        "kanji": "クリスマス",
-        "kana": "クリスマス",
-        "romaji": "kurisumasu",
-        "meaning": "Natal"
-      },
-      {
-        "kanji": "掲示する",
-        "kana": "けいじする",
-        "romaji": "keiji suru",
-        "meaning": "memasang pengumuman"
-      },
-      {
-        "kanji": "敬意",
-        "kana": "けいい",
-        "romaji": "keii",
-        "meaning": "rasa hormat; penghormatan"
       },
       {
         "kanji": "建設する",
@@ -13357,12 +12618,6 @@
         "kana": "げいじゅつ",
         "romaji": "geijutsu",
         "meaning": "seni; kesenian"
-      },
-      {
-        "kanji": "ケース",
-        "kana": "ケース",
-        "romaji": "keesu",
-        "meaning": "kasus; wadah; kotak"
       },
       {
         "kanji": "建築する",
@@ -13389,28 +12644,10 @@
         "meaning": "memberikan ceramah"
       },
       {
-        "kanji": "欠陥",
-        "kana": "けっかん",
-        "romaji": "kekkan",
-        "meaning": "cacat; kekurangan; kerusakan"
-      },
-      {
         "kanji": "煙",
         "kana": "けむり",
         "romaji": "kemuri",
         "meaning": "asap"
-      },
-      {
-        "kanji": "券",
-        "kana": "けん",
-        "romaji": "ken",
-        "meaning": "tiket; kupon; sertifikat"
-      },
-      {
-        "kanji": "県",
-        "kana": "けん",
-        "romaji": "ken",
-        "meaning": "prefektur di Jepang (unit administratif setingkat provinsi)"
       },
       {
         "kanji": "言語",
@@ -13431,70 +12668,16 @@
         "meaning": "konstitusi; undang-undang dasar"
       },
       {
-        "kanji": "語",
-        "kana": "ご",
-        "romaji": "go",
-        "meaning": "kata; bahasa"
-      },
-      {
         "kanji": "幸運",
         "kana": "こううん",
         "romaji": "kouun",
         "meaning": "keberuntungan; nasib baik"
       },
       {
-        "kanji": "硬貨",
-        "kana": "こうか",
-        "romaji": "kouka",
-        "meaning": "uang logam; koin"
-      },
-      {
-        "kanji": "高価",
-        "kana": "こうか",
-        "romaji": "kouka",
-        "meaning": "mahal; bernilai tinggi"
-      },
-      {
-        "kanji": "豪華",
-        "kana": "ごうか",
-        "romaji": "gouka",
-        "meaning": "mewah; megah"
-      },
-      {
-        "kanji": "航空",
-        "kana": "こうくう",
-        "romaji": "koukuu",
-        "meaning": "penerbangan; aviasi"
-      },
-      {
-        "kanji": "光景",
-        "kana": "こうけい",
-        "romaji": "koukei",
-        "meaning": "pemandangan; adegan yang terlihat"
-      },
-      {
-        "kanji": "合計する",
-        "kana": "ごうけいする",
-        "romaji": "goukei suru",
-        "meaning": "menjumlahkan; menghitung total"
-      },
-      {
-        "kanji": "交際する",
-        "kana": "こうさいする",
-        "romaji": "kousai suru",
-        "meaning": "bergaul; menjalin hubungan"
-      },
-      {
         "kanji": "後者",
         "kana": "こうしゃ",
         "romaji": "kousha",
         "meaning": "yang disebut belakangan; pihak kedua"
-      },
-      {
-        "kanji": "構成する",
-        "kana": "こうせいする",
-        "romaji": "kousei suru",
-        "meaning": "menyusun; membentuk"
       },
       {
         "kanji": "高速",
@@ -13507,24 +12690,6 @@
         "kana": "こうふく",
         "romaji": "koufuku",
         "meaning": "kebahagiaan"
-      },
-      {
-        "kanji": "候補",
-        "kana": "こうほ",
-        "romaji": "kouho",
-        "meaning": "calon; kandidat"
-      },
-      {
-        "kanji": "コーチする",
-        "kana": "コーチする",
-        "romaji": "koochi suru",
-        "meaning": "melatih; menjadi pelatih"
-      },
-      {
-        "kanji": "コード",
-        "kana": "コード",
-        "romaji": "koodo",
-        "meaning": "kode; kabel"
       },
       {
         "kanji": "氷",
@@ -13545,70 +12710,10 @@
         "meaning": "pembelajaran bahasa; studi bahasa"
       },
       {
-        "kanji": "呼吸する",
-        "kana": "こきゅうする",
-        "romaji": "kokyuu suru",
-        "meaning": "bernapas"
-      },
-      {
-        "kanji": "故郷",
-        "kana": "こきょう",
-        "romaji": "kokyou",
-        "meaning": "kampung halaman; tanah kelahiran"
-      },
-      {
-        "kanji": "極",
-        "kana": "ごく",
-        "romaji": "goku",
-        "meaning": "sangat; amat"
-      },
-      {
-        "kanji": "国語",
-        "kana": "こくご",
-        "romaji": "kokugo",
-        "meaning": "bahasa nasional; mata pelajaran bahasa Jepang"
-      },
-      {
-        "kanji": "黒板",
-        "kana": "こくばん",
-        "romaji": "kokuban",
-        "meaning": "papan tulis"
-      },
-      {
-        "kanji": "克服する",
-        "kana": "こくふくする",
-        "romaji": "kokufuku suru",
-        "meaning": "mengatasi; menanggulangi"
-      },
-      {
         "kanji": "国民",
         "kana": "こくみん",
         "romaji": "kokumin",
         "meaning": "rakyat; warga negara"
-      },
-      {
-        "kanji": "穀物",
-        "kana": "こくもつ",
-        "romaji": "kokumotsu",
-        "meaning": "biji-bijian; serealia"
-      },
-      {
-        "kanji": "腰",
-        "kana": "こし",
-        "romaji": "koshi",
-        "meaning": "pinggang; bagian pinggul"
-      },
-      {
-        "kanji": "個人",
-        "kana": "こじん",
-        "romaji": "kojin",
-        "meaning": "individu; pribadi"
-      },
-      {
-        "kanji": "越す",
-        "kana": "こす",
-        "romaji": "kosu",
-        "meaning": "melewati; melampaui; pindah"
       },
       {
         "kanji": "国家",
@@ -13623,28 +12728,10 @@
         "meaning": "parlemen Jepang"
       },
       {
-        "kanji": "小包",
-        "kana": "こづつみ",
-        "romaji": "kozutsumi",
-        "meaning": "paket; kiriman pos"
-      },
-      {
         "kanji": "諺",
         "kana": "ことわざ",
         "romaji": "kotowaza",
         "meaning": "peribahasa; pepatah"
-      },
-      {
-        "kanji": "粉",
-        "kana": "こな",
-        "romaji": "kona",
-        "meaning": "tepung; bubuk"
-      },
-      {
-        "kanji": "コピー",
-        "kana": "コピー",
-        "romaji": "kopii",
-        "meaning": "salinan; fotokopi"
       },
       {
         "kanji": "小麦",
@@ -13653,64 +12740,10 @@
         "meaning": "gandum"
       },
       {
-        "kanji": "小屋",
-        "kana": "こや",
-        "romaji": "koya",
-        "meaning": "pondok; gubuk"
-      },
-      {
-        "kanji": "これら",
-        "kana": "これら",
-        "romaji": "korera",
-        "meaning": "ini semua; hal-hal ini"
-      },
-      {
-        "kanji": "混雑する",
-        "kana": "こんざつする",
-        "romaji": "konzatsu suru",
-        "meaning": "menjadi ramai; dipadati orang"
-      },
-      {
         "kanji": "困難",
         "kana": "こんなん",
         "romaji": "konnan",
         "meaning": "kesulitan; keadaan sulit"
-      },
-      {
-        "kanji": "今日",
-        "kana": "こんにち",
-        "romaji": "konnichi",
-        "meaning": "hari ini; masa kini/sekarang (bacaan こんにち, bernuansa lebih formal)"
-      },
-      {
-        "kanji": "差",
-        "kana": "さ",
-        "romaji": "sa",
-        "meaning": "perbedaan; selisih"
-      },
-      {
-        "kanji": "際",
-        "kana": "さい",
-        "romaji": "sai",
-        "meaning": "saat; kesempatan; ketika"
-      },
-      {
-        "kanji": "最高",
-        "kana": "さいこう",
-        "romaji": "saikou",
-        "meaning": "tertinggi; terbaik; paling"
-      },
-      {
-        "kanji": "最低",
-        "kana": "さいてい",
-        "romaji": "saitei",
-        "meaning": "terendah; paling buruk; minimum"
-      },
-      {
-        "kanji": "才能",
-        "kana": "さいのう",
-        "romaji": "sainou",
-        "meaning": "bakat; kemampuan alami"
       }
     ],
     "vocabLessons": [
@@ -13771,8 +12804,7 @@
           "芸術",
           "劇",
           "劇場",
-          "講演する",
-          "交際する"
+          "講演する"
         ],
         "collocations": [
           {
@@ -13820,11 +12852,9 @@
         "explanation": "言語 dan 語学 berkaitan dengan bahasa atau pembelajaran bahasa, sedangkan 語 berarti kata atau bahasa tertentu. 前者 dan 後者 membantu merujuk pada dua hal yang sudah disebut.",
         "focusWords": [
           "言語",
-          "語",
           "語学",
           "諺",
-          "後者",
-          "これら"
+          "後者"
         ],
         "collocations": [
           {
@@ -13883,9 +12913,7 @@
         "focusWords": [
           "建設する",
           "建築する",
-          "高速",
-          "劇場",
-          "ケース"
+          "高速"
         ],
         "collocations": [
           {
@@ -13947,12 +12975,9 @@
         "explanation": "憲法 adalah konstitusi, 国会 adalah parlemen, dan 候補 berarti calon atau kandidat. Kata-kata ini sering muncul dalam berita atau bacaan formal.",
         "focusWords": [
           "憲法",
-          "国語",
           "国民",
           "国家",
-          "国会",
-          "候補",
-          "県"
+          "国会"
         ],
         "collocations": [
           {
@@ -14023,11 +13048,7 @@
         "focusWords": [
           "組",
           "組む",
-          "個人",
-          "交際する",
-          "経営する",
-          "混雑する",
-          "候補"
+          "経営する"
         ],
         "collocations": [
           {
@@ -14099,10 +13120,7 @@
           "煙",
           "氷",
           "凍る",
-          "穀物",
-          "小麦",
-          "粉",
-          "腰"
+          "小麦"
         ],
         "collocations": [
           {
@@ -14169,10 +13187,7 @@
           "苦痛",
           "幸運",
           "幸福",
-          "困難",
-          "欠陥",
-          "極",
-          "最低"
+          "困難"
         ],
         "collocations": [
           {
@@ -14243,16 +13258,10 @@
     "bab": 12,
     "level": "N3",
     "title": "Kosakata N3 4: Pendidikan, Pekerjaan, dan Kehidupan",
-    "tips": "Paket ini berisi kosakata tentang pendidikan, pekerjaan, layanan, kehidupan masyarakat, dan aktivitas sehari-hari. Perhatikan perbedaan kata yang mirip, misalnya 支給 (pemberian tunjangan) dan 支出 (pengeluaran), serta 信用 dan 信頼 yang sama-sama berhubungan dengan kepercayaan.",
+    "tips": "Bab ini memuat 30 kosakata target yang dipilih untuk dipelajari secara bertahap. Pelajari kanji, kana, romaji, dan arti setiap kata; lalu gunakan contoh kalimat serta pola ungkapan sebagai konteks.",
     "vocabAttribution": "Sumber daftar: OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG. Data sumber berlisensi CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Glos Bahasa Indonesia disusun dan disunting untuk Fude. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
     "grammar": [],
     "vocab": [
-      {
-        "kanji": "参考",
-        "kana": "さんこう",
-        "romaji": "sankou",
-        "meaning": "referensi; acuan; bahan pertimbangan"
-      },
       {
         "kanji": "支給する",
         "kana": "しきゅうする",
@@ -14266,30 +13275,6 @@
         "meaning": "oksigen"
       },
       {
-        "kanji": "詩",
-        "kana": "し",
-        "romaji": "shi",
-        "meaning": "puisi; syair"
-      },
-      {
-        "kanji": "刺激する",
-        "kana": "しげきする",
-        "romaji": "shigeki suru",
-        "meaning": "merangsang; mendorong"
-      },
-      {
-        "kanji": "幸せ",
-        "kana": "しあわせ",
-        "romaji": "shiawase",
-        "meaning": "kebahagiaan; bahagia"
-      },
-      {
-        "kanji": "直に",
-        "kana": "じかに",
-        "romaji": "jikani",
-        "meaning": "secara langsung; tanpa perantara"
-      },
-      {
         "kanji": "支出する",
         "kana": "ししゅつする",
         "romaji": "shishutsu suru",
@@ -14300,30 +13285,6 @@
         "kana": "しかも",
         "romaji": "shikamo",
         "meaning": "terlebih lagi; bahkan; selain itu"
-      },
-      {
-        "kanji": "じっとする",
-        "kana": "じっとする",
-        "romaji": "jitto suru",
-        "meaning": "diam tanpa bergerak; memperhatikan dengan saksama"
-      },
-      {
-        "kanji": "直",
-        "kana": "じき",
-        "romaji": "jiki",
-        "meaning": "segera; tidak lama lagi"
-      },
-      {
-        "kanji": "自身",
-        "kana": "じしん",
-        "romaji": "jishin",
-        "meaning": "diri sendiri"
-      },
-      {
-        "kanji": "失望する",
-        "kana": "しつぼうする",
-        "romaji": "shitsubou suru",
-        "meaning": "merasa kecewa"
       },
       {
         "kanji": "次第",
@@ -14344,76 +13305,10 @@
         "meaning": "membimbing; mengarahkan"
       },
       {
-        "kanji": "質",
-        "kana": "しつ",
-        "romaji": "shitsu",
-        "meaning": "mutu; kualitas; sifat"
-      },
-      {
-        "kanji": "失業",
-        "kana": "しつぎょう",
-        "romaji": "shitsugyou",
-        "meaning": "pengangguran; kehilangan pekerjaan; keadaan tidak memiliki pekerjaan"
-      },
-      {
-        "kanji": "自慢する",
-        "kana": "じまんする",
-        "romaji": "jiman suru",
-        "meaning": "membanggakan; memamerkan sesuatu yang dianggap kelebihan (kadang bernuansa menyombongkan diri)"
-      },
-      {
-        "kanji": "実に",
-        "kana": "じつに",
-        "romaji": "jitsuni",
-        "meaning": "sungguh; benar-benar; sangat"
-      },
-      {
-        "kanji": "収穫する",
-        "kana": "しゅうかくする",
-        "romaji": "shuukaku suru",
-        "meaning": "memanen"
-      },
-      {
-        "kanji": "芝居",
-        "kana": "しばい",
-        "romaji": "shibai",
-        "meaning": "drama; pertunjukan teater"
-      },
-      {
         "kanji": "支払",
         "kana": "しはらい",
         "romaji": "shiharai",
         "meaning": "pembayaran"
-      },
-      {
-        "kanji": "渋滞する",
-        "kana": "じゅうたいする",
-        "romaji": "juutai suru",
-        "meaning": "mengalami kemacetan"
-      },
-      {
-        "kanji": "事務",
-        "kana": "じむ",
-        "romaji": "jimu",
-        "meaning": "pekerjaan administrasi; urusan kantor"
-      },
-      {
-        "kanji": "じゃあ",
-        "kana": "じゃあ",
-        "romaji": "jaa",
-        "meaning": "kalau begitu; baiklah"
-      },
-      {
-        "kanji": "修理する",
-        "kana": "しゅうりする",
-        "romaji": "shuuri suru",
-        "meaning": "memperbaiki"
-      },
-      {
-        "kanji": "週",
-        "kana": "しゅう",
-        "romaji": "shuu",
-        "meaning": "minggu"
       },
       {
         "kanji": "周囲",
@@ -14440,22 +13335,10 @@
         "meaning": "menginap"
       },
       {
-        "kanji": "出身",
-        "kana": "しゅっしん",
-        "romaji": "shusshin",
-        "meaning": "asal daerah; lulusan dari"
-      },
-      {
         "kanji": "首都",
         "kana": "しゅと",
         "romaji": "shuto",
         "meaning": "ibu kota"
-      },
-      {
-        "kanji": "主要",
-        "kana": "しゅよう",
-        "romaji": "shuyou",
-        "meaning": "utama; pokok"
       },
       {
         "kanji": "需要",
@@ -14464,40 +13347,10 @@
         "meaning": "permintaan; kebutuhan pasar"
       },
       {
-        "kanji": "種類",
-        "kana": "しゅるい",
-        "romaji": "shurui",
-        "meaning": "jenis; macam"
-      },
-      {
-        "kanji": "順",
-        "kana": "じゅん",
-        "romaji": "jun",
-        "meaning": "urutan; giliran"
-      },
-      {
-        "kanji": "順調",
-        "kana": "じゅんちょう",
-        "romaji": "junchou",
-        "meaning": "berjalan lancar; sesuai rencana"
-      },
-      {
-        "kanji": "賞",
-        "kana": "しょう",
-        "romaji": "shou",
-        "meaning": "hadiah; penghargaan"
-      },
-      {
         "kanji": "奨学金",
         "kana": "しょうがくきん",
         "romaji": "shougakukin",
         "meaning": "beasiswa"
-      },
-      {
-        "kanji": "乗客",
-        "kana": "じょうきゃく",
-        "romaji": "joukyaku",
-        "meaning": "penumpang"
       },
       {
         "kanji": "正直",
@@ -14506,46 +13359,10 @@
         "meaning": "jujur; kejujuran"
       },
       {
-        "kanji": "常識",
-        "kana": "じょうしき",
-        "romaji": "joushiki",
-        "meaning": "akal sehat; pengetahuan umum"
-      },
-      {
-        "kanji": "少々",
-        "kana": "しょうしょう",
-        "romaji": "shoushou",
-        "meaning": "sebentar; sedikit"
-      },
-      {
-        "kanji": "冗談",
-        "kana": "じょうだん",
-        "romaji": "joudan",
-        "meaning": "lelucon; gurauan"
-      },
-      {
-        "kanji": "商人",
-        "kana": "しょうにん",
-        "romaji": "shounin",
-        "meaning": "pedagang"
-      },
-      {
-        "kanji": "商売する",
-        "kana": "しょうばいする",
-        "romaji": "shoubai suru",
-        "meaning": "berdagang; menjalankan usaha"
-      },
-      {
         "kanji": "消費する",
         "kana": "しょうひする",
         "romaji": "shouhi suru",
         "meaning": "mengonsumsi; menggunakan"
-      },
-      {
-        "kanji": "職",
-        "kana": "しょく",
-        "romaji": "shoku",
-        "meaning": "pekerjaan; jabatan"
       },
       {
         "kanji": "職業",
@@ -14560,40 +13377,10 @@
         "meaning": "bahan makanan; produk pangan"
       },
       {
-        "kanji": "植物",
-        "kana": "しょくぶつ",
-        "romaji": "shokubutsu",
-        "meaning": "tumbuhan; tanaman"
-      },
-      {
         "kanji": "食料",
         "kana": "しょくりょう",
         "romaji": "shokuryou",
         "meaning": "bahan pangan; persediaan makanan"
-      },
-      {
-        "kanji": "書斎",
-        "kana": "しょさい",
-        "romaji": "shosai",
-        "meaning": "ruang kerja; ruang baca pribadi"
-      },
-      {
-        "kanji": "助手",
-        "kana": "じょしゅ",
-        "romaji": "joshu",
-        "meaning": "asisten; pembantu"
-      },
-      {
-        "kanji": "署名する",
-        "kana": "しょめいする",
-        "romaji": "shomei suru",
-        "meaning": "menandatangani"
-      },
-      {
-        "kanji": "知らせ",
-        "kana": "しらせ",
-        "romaji": "shirase",
-        "meaning": "berita; pemberitahuan"
       },
       {
         "kanji": "進学する",
@@ -14608,12 +13395,6 @@
         "meaning": "saraf; kepekaan"
       },
       {
-        "kanji": "人工",
-        "kana": "じんこう",
-        "romaji": "jinkou",
-        "meaning": "buatan manusia; artifisial"
-      },
-      {
         "kanji": "診察する",
         "kana": "しんさつする",
         "romaji": "shinsatsu suru",
@@ -14626,22 +13407,10 @@
         "meaning": "percaya; meyakini"
       },
       {
-        "kanji": "人生",
-        "kana": "じんせい",
-        "romaji": "jinsei",
-        "meaning": "kehidupan manusia; perjalanan hidup"
-      },
-      {
         "kanji": "新鮮",
         "kana": "しんせん",
         "romaji": "shinsen",
         "meaning": "segar"
-      },
-      {
-        "kanji": "人物",
-        "kana": "じんぶつ",
-        "romaji": "jinbutsu",
-        "meaning": "tokoh; sosok; karakter seseorang"
       },
       {
         "kanji": "親友",
@@ -14662,76 +13431,16 @@
         "meaning": "memercayai; menaruh kepercayaan"
       },
       {
-        "kanji": "心理",
-        "kana": "しんり",
-        "romaji": "shinri",
-        "meaning": "psikologi; keadaan batin"
-      },
-      {
-        "kanji": "水準",
-        "kana": "すいじゅん",
-        "romaji": "suijun",
-        "meaning": "standar; tingkat; taraf"
-      },
-      {
         "kanji": "推薦する",
         "kana": "すいせんする",
         "romaji": "suisen suru",
         "meaning": "merekomendasikan"
       },
       {
-        "kanji": "スイッチ",
-        "kana": "スイッチ",
-        "romaji": "suitchi",
-        "meaning": "sakelar; tombol pengalih"
-      },
-      {
         "kanji": "睡眠",
         "kana": "すいみん",
         "romaji": "suimin",
         "meaning": "tidur; waktu tidur"
-      },
-      {
-        "kanji": "数字",
-        "kana": "すうじ",
-        "romaji": "suuji",
-        "meaning": "angka; bilangan"
-      },
-      {
-        "kanji": "姿",
-        "kana": "すがた",
-        "romaji": "sugata",
-        "meaning": "sosok; penampilan; bentuk"
-      },
-      {
-        "kanji": "スケートする",
-        "kana": "スケートする",
-        "romaji": "sukeeto suru",
-        "meaning": "bermain seluncur es"
-      },
-      {
-        "kanji": "過ごす",
-        "kana": "すごす",
-        "romaji": "sugosu",
-        "meaning": "melewatkan waktu; menjalani"
-      },
-      {
-        "kanji": "勧める",
-        "kana": "すすめる",
-        "romaji": "susumeru",
-        "meaning": "menyarankan; menganjurkan; merekomendasikan"
-      },
-      {
-        "kanji": "スター",
-        "kana": "スター",
-        "romaji": "sutaa",
-        "meaning": "bintang; selebritas"
-      },
-      {
-        "kanji": "スタイル",
-        "kana": "スタイル",
-        "romaji": "sutairu",
-        "meaning": "gaya; model"
       }
     ],
     "vocabLessons": [
@@ -14791,7 +13500,6 @@
         "focusWords": [
           "住民",
           "住宅",
-          "収穫する",
           "新鮮",
           "睡眠"
         ],
@@ -14843,8 +13551,6 @@
           "酸素",
           "神経",
           "診察する",
-          "睡眠",
-          "自身",
           "信じる"
         ],
         "collocations": [
@@ -14917,10 +13623,7 @@
           "進学する",
           "奨学金",
           "指導する",
-          "推薦する",
-          "助手",
-          "署名する",
-          "参考"
+          "推薦する"
         ],
         "collocations": [
           {
@@ -14991,10 +13694,7 @@
         "focusWords": [
           "食品",
           "食料",
-          "消費する",
-          "植物",
-          "収穫する",
-          "新鮮"
+          "消費する"
         ],
         "collocations": [
           {
@@ -15051,11 +13751,8 @@
         "title": "Masyarakat, tempat tinggal, dan layanan",
         "explanation": "Kosakata ini digunakan untuk menggambarkan warga, lingkungan tempat tinggal, dan layanan dalam masyarakat.",
         "focusWords": [
-          "住民",
-          "住宅",
           "周囲",
           "首都",
-          "主要",
           "宿泊する",
           "需要"
         ],
@@ -15117,10 +13814,7 @@
           "信用する",
           "信頼する",
           "親友",
-          "自慢する",
-          "正直",
-          "人物",
-          "人生"
+          "正直"
         ],
         "collocations": [
           {
@@ -15183,11 +13877,6 @@
         "focusWords": [
           "しかも",
           "したがって",
-          "じゃあ",
-          "少々",
-          "実に",
-          "じっとする",
-          "順調",
           "次第"
         ],
         "collocations": [
