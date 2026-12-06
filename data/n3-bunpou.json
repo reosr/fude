@@ -30882,6 +30882,302 @@
         "example": "荷物を宅配便で送りました。",
         "translation": "Saya mengirim paket menggunakan layanan pengiriman."
       }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Sarana transportasi dan aturan lalu lintas",
+        "explanation": "Kelompok ini membahas sarana untuk bepergian dan aturan di jalan. 交通機関（こうつうきかん／sarana transportasi） menunjuk layanan atau jaringan transportasi, sedangkan 交通手段（こうつうしゅだん／cara bepergian） menekankan pilihan yang digunakan seseorang. 交通費（こうつうひ／biaya transportasi） adalah biaya yang dikeluarkan untuk perjalanan.",
+        "focusWords": [
+          "交通機関",
+          "交通手段",
+          "交通費",
+          "交通事故",
+          "交通規則"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>交通機関<rt>こうつうきかん</rt></ruby>を利用する",
+            "meaning": "menggunakan sarana transportasi"
+          },
+          {
+            "phrase": "<ruby>交通手段<rt>こうつうしゅだん</rt></ruby>を選ぶ",
+            "meaning": "memilih cara bepergian"
+          },
+          {
+            "phrase": "<ruby>交通規則<rt>こうつうきそく</rt></ruby>を守る",
+            "meaning": "mematuhi peraturan lalu lintas"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "交通機関 dan 交通手段",
+            "text": "交通機関（こうつうきかん）は sarana atau jaringan transportasi seperti kereta dan bus. 交通手段（こうつうしゅだん）は cara yang dipilih untuk bepergian, misalnya kereta, sepeda, atau berjalan kaki."
+          },
+          {
+            "title": "交通事故 dan 交通規則",
+            "text": "交通事故（こうつうじこ）は kecelakaan lalu lintas. 交通規則（こうつうきそく）は aturan yang perlu dipatuhi saat menggunakan jalan."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>東京<rt>とうきょう</rt></ruby>では、<ruby>電車<rt>でんしゃ</rt></ruby>や<ruby>バス<rt>バス</rt></ruby>などの<ruby>交通機関<rt>こうつうきかん</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いです。",
+            "translation": "Di Tokyo, banyak orang menggunakan sarana transportasi seperti kereta dan bus."
+          },
+          {
+            "kanji": "<ruby>自転車<rt>じてんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>るときも、<ruby>交通規則<rt>こうつうきそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>らなければなりません。",
+            "translation": "Saat bersepeda pun, kita harus mematuhi peraturan lalu lintas."
+          },
+          {
+            "kanji": "<ruby>交通事故<rt>こうつうじこ</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐために、<ruby>周囲<rt>しゅうい</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "translation": "Untuk mencegah kecelakaan lalu lintas, perhatikan keadaan di sekitar dengan saksama."
+          }
+        ]
+      },
+      {
+        "title": "Pengaturan lalu lintas dan perjalanan kerja",
+        "explanation": "交通整理（こうつうせいり／pengaturan lalu lintas） biasanya dilakukan untuk menjaga kelancaran dan keselamatan jalan. 通勤する（つうきんする／pergi-pulang kerja） menjelaskan perjalanan rutin menuju tempat kerja. 運転手（うんてんしゅ／pengemudi） adalah orang yang mengemudikan kendaraan.",
+        "focusWords": [
+          "交通整理",
+          "通勤する",
+          "運転手",
+          "運転免許",
+          "定期券"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>交通整理<rt>こうつうせいり</rt></ruby>をする",
+            "meaning": "mengatur lalu lintas"
+          },
+          {
+            "phrase": "<ruby>運転免許<rt>うんてんめんきょ</rt></ruby>を取る",
+            "meaning": "mendapatkan surat izin mengemudi"
+          },
+          {
+            "phrase": "<ruby>定期券<rt>ていきけん</rt></ruby>を買う",
+            "meaning": "membeli tiket berlangganan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "通勤する",
+            "text": "通勤する（つうきんする）は digunakan untuk perjalanan rutin dari rumah ke tempat kerja. Untuk perjalanan rutin ke sekolah, gunakan 通学する（つうがくする／pergi ke sekolah secara rutin）."
+          },
+          {
+            "title": "運転免許 dan 定期券",
+            "text": "運転免許（うんてんめんきょ）は izin untuk mengemudikan kendaraan. 定期券（ていきけん）は tiket berlangganan yang berlaku selama periode tertentu."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>では、<ruby>警察官<rt>けいさつかん</rt></ruby>が<ruby>交通整理<rt>こうつうせいり</rt></ruby>をしています。",
+            "translation": "Di depan stasiun, polisi sedang mengatur lalu lintas."
+          },
+          {
+            "kanji": "<ruby>父<rt>ちち</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>通勤<rt>つうきん</rt></ruby>しています。",
+            "translation": "Ayah pergi dan pulang kerja menggunakan kereta setiap hari."
+          },
+          {
+            "kanji": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>として<ruby>働<rt>はたら</rt></ruby>くために、<ruby>運転免許<rt>うんてんめんきょ</rt></ruby>を<ruby>取得<rt>しゅとく</rt></ruby>しました。",
+            "translation": "Saya memperoleh SIM agar dapat bekerja sebagai pengemudi."
+          }
+        ]
+      },
+      {
+        "title": "Tiket perjalanan dan perpindahan kendaraan",
+        "explanation": "回数券（かいすうけん／tiket beberapa kali perjalanan） digunakan untuk sejumlah perjalanan. 片道（かたみち／satu arah） berlawanan dengan 往復（おうふく／pulang-pergi）. 乗り換え（のりかえ／transit） berarti berpindah jalur atau kendaraan untuk melanjutkan perjalanan.",
+        "focusWords": [
+          "回数券",
+          "片道",
+          "往復",
+          "乗り換え",
+          "乗り過ごす"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>回数券<rt>かいすうけん</rt></ruby>を使う",
+            "meaning": "menggunakan tiket beberapa kali perjalanan"
+          },
+          {
+            "phrase": "<ruby>片道<rt>かたみち</rt></ruby>の乗車券",
+            "meaning": "tiket perjalanan satu arah"
+          },
+          {
+            "phrase": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>乗り換え<rt>のりかえ</rt></ruby>をする",
+            "meaning": "transit di stasiun berikutnya"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "片道 dan 往復",
+            "text": "片道（かたみち）は tiket atau perjalanan satu arah. 往復（おうふく）は perjalanan pergi-pulang. Keduanya sering dipakai saat membeli tiket."
+          },
+          {
+            "title": "乗り換え dan 乗り過ごす",
+            "text": "乗り換え（のりかえ）は berpindah ke kendaraan atau jalur lain. 乗り過ごす（のりすごす）は melewati stasiun atau halte tujuan karena tidak turun."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>旅行<rt>りょこう</rt></ruby>のときは、<ruby>片道<rt>かたみち</rt></ruby>ではなく<ruby>往復<rt>おうふく</rt></ruby>の<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
+            "translation": "Saat bepergian, saya membeli tiket pulang-pergi, bukan tiket satu arah."
+          },
+          {
+            "kanji": "<ruby>この<rt>この</rt></ruby>バスでは、<ruby>回数券<rt>かいすうけん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うことができます。",
+            "translation": "Di bus ini, kita dapat menggunakan tiket beberapa kali perjalanan."
+          },
+          {
+            "kanji": "<ruby>乗<rt>の</rt></ruby>り<ruby>過<rt>す</rt></ruby>ごしてしまったので、<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>降<rt>お</rt></ruby>りました。",
+            "translation": "Karena terlanjur melewati stasiun tujuan, saya turun di stasiun berikutnya."
+          }
+        ]
+      },
+      {
+        "title": "Jadwal kereta dan gangguan layanan",
+        "explanation": "始発（しはつ／kereta atau bus pertama） dan 終電（しゅうでん／kereta terakhir） berkaitan dengan waktu layanan harian. 運行する（うんこうする／beroperasi） menjelaskan layanan yang berjalan, sedangkan 運休する（うんきゅうする／dibatalkan sementara） berarti layanan tidak dijalankan.",
+        "focusWords": [
+          "乗り遅れる",
+          "始発",
+          "終電",
+          "運行する",
+          "運休する"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>始発<rt>しはつ</rt></ruby>に乗る",
+            "meaning": "naik kendaraan pertama hari itu"
+          },
+          {
+            "phrase": "<ruby>終電<rt>しゅうでん</rt></ruby>に間に合う",
+            "meaning": "sempat mengejar kereta terakhir"
+          },
+          {
+            "phrase": "<ruby>台風<rt>たいふう</rt></ruby>で<ruby>運休<rt>うんきゅう</rt></ruby>する",
+            "meaning": "dibatalkan karena topan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "乗り遅れる dan 乗り過ごす",
+            "text": "乗り遅れる（のりおくれる）は terlambat sehingga kendaraan sudah berangkat. 乗り過ごす（のりすごす）は sudah naik kendaraan, tetapi melewati tempat turun."
+          },
+          {
+            "title": "運行する dan 運休する",
+            "text": "運行する（うんこうする）は layanan berjalan sesuai jadwal atau rute. 運休する（うんきゅうする）は layanan dibatalkan atau dihentikan sementara."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>寝坊<rt>ねぼう</rt></ruby>して、<ruby>始発<rt>しはつ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れました。",
+            "translation": "Saya bangun kesiangan dan ketinggalan kendaraan pertama."
+          },
+          {
+            "kanji": "<ruby>終電<rt>しゅうでん</rt></ruby>に<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>うように、<ruby>早<rt>はや</rt></ruby>めに<ruby>駅<rt>えき</rt></ruby>へ<ruby>向<rt>む</rt></ruby>かいました。",
+            "translation": "Saya berangkat menuju stasiun lebih awal agar sempat mengejar kereta terakhir."
+          },
+          {
+            "kanji": "<ruby>大雪<rt>おおゆき</rt></ruby>のため、<ruby>一部<rt>いちぶ</rt></ruby>のバスが<ruby>運休<rt>うんきゅう</rt></ruby>しています。",
+            "translation": "Karena salju lebat, sebagian layanan bus dibatalkan sementara."
+          }
+        ]
+      },
+      {
+        "title": "Layanan stasiun dan jenis kereta",
+        "explanation": "車掌（しゃしょう／kondektur） membantu pelayanan di dalam kereta. 改札口（かいさつぐち／gerbang tiket） merupakan tempat penumpang masuk atau keluar area peron. 特急（とっきゅう／kereta ekspres terbatas） biasanya berhenti di lebih sedikit stasiun daripada 各駅停車（かくえきていしゃ／kereta yang berhenti di setiap stasiun）.",
+        "focusWords": [
+          "遅延する",
+          "車掌",
+          "改札口",
+          "乗車券",
+          "特急"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅延<rt>ちえん</rt></ruby>する",
+            "meaning": "kereta mengalami keterlambatan"
+          },
+          {
+            "phrase": "<ruby>改札口<rt>かいさつぐち</rt></ruby>を通る",
+            "meaning": "melewati gerbang tiket"
+          },
+          {
+            "phrase": "<ruby>特急<rt>とっきゅう</rt></ruby>に乗る",
+            "meaning": "naik kereta ekspres terbatas"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "特急 dan 各駅停車",
+            "text": "特急（とっきゅう）は kereta ekspres terbatas yang berhenti di stasiun tertentu. 各駅停車（かくえきていしゃ）は layanan lokal yang berhenti di setiap stasiun."
+          },
+          {
+            "title": "遅延する",
+            "text": "遅延する（ちえんする）は mengalami keterlambatan. Kata ini sering dipakai pada pemberitahuan layanan transportasi."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅延<rt>ちえん</rt></ruby>したため、<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れました。",
+            "translation": "Karena kereta mengalami keterlambatan, saya terlambat menghadiri rapat."
+          },
+          {
+            "kanji": "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから、<ruby>改札口<rt>かいさつぐち</rt></ruby>を<ruby>通<rt>とお</rt></ruby>ってください。",
+            "translation": "Setelah memeriksa tiket, silakan melewati gerbang pemeriksaan tiket."
+          },
+          {
+            "kanji": "<ruby>特急<rt>とっきゅう</rt></ruby>は<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>目的地<rt>もくてきち</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きます。",
+            "translation": "Kereta ekspres terbatas sampai ke tujuan lebih cepat daripada kereta yang berhenti di setiap stasiun."
+          }
+        ]
+      },
+      {
+        "title": "Jalan raya, kargo, dan pengiriman",
+        "explanation": "通行止め（つうこうどめ／penutupan jalan） berarti kendaraan atau orang tidak boleh melintas. 貨物（かもつ／muatan atau kargo） adalah barang yang diangkut, sedangkan 物流（ぶつりゅう／logistik） mencakup aliran dan distribusi barang. 宅配便（たくはいびん／layanan pengiriman paket） mengantarkan barang ke alamat penerima.",
+        "focusWords": [
+          "各駅停車",
+          "通行止め",
+          "貨物",
+          "物流",
+          "宅配便"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>道路<rt>どうろ</rt></ruby>が<ruby>通行止め<rt>つうこうどめ</rt></ruby>になる",
+            "meaning": "jalan ditutup untuk dilalui"
+          },
+          {
+            "phrase": "<ruby>貨物<rt>かもつ</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>ぶ",
+            "meaning": "mengangkut kargo"
+          },
+          {
+            "phrase": "<ruby>宅配便<rt>たくはいびん</rt></ruby>で<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>送<rt>おく</rt></ruby>る",
+            "meaning": "mengirim paket menggunakan layanan kurir"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "貨物 dan 物流",
+            "text": "貨物（かもつ）は barang atau muatan yang diangkut. 物流（ぶつりゅう）は sistem yang mengatur penyimpanan, pengangkutan, dan distribusi barang."
+          },
+          {
+            "title": "宅配便",
+            "text": "宅配便（たくはいびん）は layanan pengiriman paket ke alamat penerima. Ungkapan ini umum digunakan saat membicarakan pengiriman barang."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>事故<rt>じこ</rt></ruby>のため、この<ruby>道路<rt>どうろ</rt></ruby>は<ruby>通行止め<rt>つうこうどめ</rt></ruby>になっています。",
+            "translation": "Karena kecelakaan, jalan ini sedang ditutup untuk lalu lintas."
+          },
+          {
+            "kanji": "<ruby>港<rt>みなと</rt></ruby>では、<ruby>貨物<rt>かもつ</rt></ruby>を<ruby>船<rt>ふね</rt></ruby>に<ruby>積<rt>つ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>んでいます。",
+            "translation": "Di pelabuhan, kargo sedang dimuat ke kapal."
+          },
+          {
+            "kanji": "<ruby>大<rt>おお</rt></ruby>きな<ruby>荷物<rt>にもつ</rt></ruby>は、<ruby>宅配便<rt>たくはいびん</rt></ruby>で<ruby>送<rt>おく</rt></ruby>ることにしました。",
+            "translation": "Saya memutuskan untuk mengirim barang besar itu menggunakan layanan kurir."
+          }
+        ]
+      }
     ]
   },
   {
@@ -31107,6 +31403,302 @@
         "explanation": "に menandai dokumen yang diberi cap; を menandai cap yang dibubuhkan.",
         "example": "必要書類に実印を捺印してください。",
         "translation": "Silakan bubuhkan cap resmi pada dokumen yang diperlukan."
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Kantor pemerintahan dan loket pelayanan",
+        "explanation": "行政機関（ぎょうせいきかん／instansi pemerintahan） mencakup lembaga yang menangani urusan publik. 市役所（しやくしょ／kantor pemerintahan kota） dan 区役所（くやくしょ／kantor distrik） menyediakan pelayanan administrasi melalui 窓口（まどぐち／loket pelayanan）.",
+        "focusWords": [
+          "行政機関",
+          "市役所",
+          "区役所",
+          "窓口",
+          "手続き"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>手続き<rt>てつづき</rt></ruby>をする",
+            "meaning": "mengurus prosedur di kantor pemerintahan kota"
+          },
+          {
+            "phrase": "<ruby>区役所<rt>くやくしょ</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>",
+            "meaning": "loket kantor pemerintahan distrik"
+          },
+          {
+            "phrase": "<ruby>行政機関<rt>ぎょうせいきかん</rt></ruby>に<ruby>問い合わせる<rt>といあわせる</rt></ruby>",
+            "meaning": "menghubungi instansi pemerintahan untuk bertanya"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "市役所 dan 区役所",
+            "text": "市役所（しやくしょ）は kantor pemerintahan kota. 区役所（くやくしょ）は kantor pemerintahan distrik atau ward. Nama kantor bergantung pada pembagian administrasi wilayah."
+          },
+          {
+            "title": "窓口",
+            "text": "窓口（まどぐち）は loket atau bagian yang menerima pertanyaan dan dokumen. Kata ini dapat dipakai di kantor pemerintahan, bank, dan tempat pelayanan lainnya."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>するために、<ruby>市役所<rt>しやくしょ</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+            "translation": "Saya pergi ke loket kantor pemerintahan kota untuk mengubah alamat."
+          },
+          {
+            "kanji": "<ruby>区役所<rt>くやくしょ</rt></ruby>では、<ruby>住民<rt>じゅうみん</rt></ruby>に<ruby>関<rt>かん</rt></ruby>するさまざまな<ruby>手続き<rt>てつづき</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けています。",
+            "translation": "Kantor distrik menerima berbagai urusan administrasi yang berkaitan dengan warga."
+          },
+          {
+            "kanji": "<ruby>分<rt>わ</rt></ruby>からないことがあれば、<ruby>行政機関<rt>ぎょうせいきかん</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>で<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "translation": "Jika ada hal yang tidak dipahami, silakan memastikannya di loket instansi pemerintahan."
+          }
+        ]
+      },
+      {
+        "title": "Dokumen kependudukan dan catatan keluarga",
+        "explanation": "証明書（しょうめいしょ／surat keterangan） adalah dokumen resmi yang membuktikan suatu informasi. 住民票（じゅうみんひょう／catatan kependudukan） memuat data tempat tinggal, sedangkan 戸籍（こせき／catatan keluarga） mencatat hubungan keluarga secara resmi.",
+        "focusWords": [
+          "証明書",
+          "住民票",
+          "戸籍",
+          "印鑑",
+          "印鑑登録"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>住民票<rt>じゅうみんひょう</rt></ruby>を<ruby>取得<rt>しゅとく</rt></ruby>する",
+            "meaning": "mengurus atau memperoleh salinan catatan kependudukan"
+          },
+          {
+            "phrase": "<ruby>戸籍<rt>こせき</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa catatan keluarga"
+          },
+          {
+            "phrase": "<ruby>印鑑登録<rt>いんかんとうろく</rt></ruby>をする",
+            "meaning": "mendaftarkan cap pribadi secara resmi"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "住民票 dan 戸籍",
+            "text": "住民票（じゅうみんひょう）は catatan data kependudukan atau tempat tinggal. 戸籍（こせき）は catatan resmi hubungan keluarga. Keduanya merupakan dokumen yang berbeda."
+          },
+          {
+            "title": "印鑑 dan 印鑑登録",
+            "text": "印鑑（いんかん）は cap atau stempel pribadi. 印鑑登録（いんかんとうろく）は proses pendaftaran cap tersebut secara resmi."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>銀行<rt>ぎんこう</rt></ruby>で<ruby>手続<rt>てつづ</rt></ruby>きをするために、<ruby>住民票<rt>じゅうみんひょう</rt></ruby>の<ruby>証明書<rt>しょうめいしょ</rt></ruby>を<ruby>用意<rt>ようい</rt></ruby>しました。",
+            "translation": "Saya menyiapkan dokumen catatan kependudukan untuk mengurus prosedur di bank."
+          },
+          {
+            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>の<ruby>関係<rt>かんけい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>するために、<ruby>戸籍<rt>こせき</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べました。",
+            "translation": "Saya memeriksa catatan keluarga untuk memastikan hubungan antaranggota keluarga."
+          },
+          {
+            "kanji": "<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>印鑑登録<rt>いんかんとうろく</rt></ruby>をしてから、<ruby>登録<rt>とうろく</rt></ruby>の<ruby>証明書<rt>しょうめいしょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りました。",
+            "translation": "Setelah mendaftarkan cap pribadi di kantor kota, saya menerima surat keterangannya."
+          }
+        ]
+      },
+      {
+        "title": "Verifikasi identitas dan dokumen permohonan",
+        "explanation": "本人確認（ほんにんかくにん／verifikasi identitas） memastikan bahwa orang yang mengurus suatu hal adalah pihak yang bersangkutan. 身分証明書（みぶんしょうめいしょ／dokumen identitas） dan 必要書類（ひつようしょるい／dokumen yang diperlukan） sering diminta saat mengajukan permohonan.",
+        "focusWords": [
+          "本人確認",
+          "身分証明書",
+          "必要書類",
+          "申込書",
+          "委任状"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>身分証明書<rt>みぶんしょうめいしょ</rt></ruby>を<ruby>提示<rt>ていじ</rt></ruby>する",
+            "meaning": "menunjukkan dokumen identitas"
+          },
+          {
+            "phrase": "<ruby>必要書類<rt>ひつようしょるい</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>する",
+            "meaning": "menyerahkan dokumen yang diperlukan"
+          },
+          {
+            "phrase": "<ruby>申込書<rt>もうしこみしょ</rt></ruby>に<ruby>記入<rt>きにゅう</rt></ruby>する",
+            "meaning": "mengisi formulir permohonan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "本人確認",
+            "text": "本人確認（ほんにんかくにん）は pemeriksaan untuk memastikan identitas orang yang sedang mengajukan layanan."
+          },
+          {
+            "title": "委任状",
+            "text": "委任状（いにんじょう）は surat kuasa yang memberikan wewenang kepada orang lain untuk mengurus suatu hal."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>受付<rt>うけつけ</rt></ruby>で<ruby>身分証明書<rt>みぶんしょうめいしょ</rt></ruby>を<ruby>見<rt>み</rt></ruby>せて、<ruby>本人確認<rt>ほんにんかくにん</rt></ruby>をしました。",
+            "translation": "Saya menunjukkan dokumen identitas di bagian pendaftaran untuk menjalani verifikasi identitas."
+          },
+          {
+            "kanji": "<ruby>申込書<rt>もうしこみしょ</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>内容<rt>ないよう</rt></ruby>を<ruby>記入<rt>きにゅう</rt></ruby>してください。",
+            "translation": "Silakan isi informasi yang diperlukan pada formulir permohonan."
+          },
+          {
+            "kanji": "<ruby>代理<rt>だいり</rt></ruby>で<ruby>申請<rt>しんせい</rt></ruby>する<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>委任状<rt>いにんじょう</rt></ruby>も<ruby>必要<rt>ひつよう</rt></ruby>です。",
+            "translation": "Jika mengajukan permohonan sebagai wakil, surat kuasa juga diperlukan."
+          }
+        ]
+      },
+      {
+        "title": "Wakil, cap pribadi, dan perubahan alamat",
+        "explanation": "代理人（だいりにん／wakil atau kuasa） mengurus sesuatu atas nama orang lain. 捺印する（なついんする／membubuhkan cap） berarti memberi cap pada dokumen. 実印（じついん／cap terdaftar） berbeda dari 認印（みとめいん／cap biasa yang tidak terdaftar).",
+        "focusWords": [
+          "代理人",
+          "捺印する",
+          "実印",
+          "認印",
+          "住所変更"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>代理人<rt>だいりにん</rt></ruby>に<ruby>手続<rt>てつづ</rt></ruby>きを<ruby>頼<rt>たの</rt></ruby>む",
+            "meaning": "meminta wakil mengurus prosedur"
+          },
+          {
+            "phrase": "<ruby>書類<rt>しょるい</rt></ruby>に<ruby>実印<rt>じついん</rt></ruby>を<ruby>捺印<rt>なついん</rt></ruby>する",
+            "meaning": "membubuhkan cap terdaftar pada dokumen"
+          },
+          {
+            "phrase": "<ruby>住所変更<rt>じゅうしょへんこう</rt></ruby>を<ruby>届<rt>とど</rt></ruby>け<ruby>出<rt>で</rt></ruby>る",
+            "meaning": "melaporkan perubahan alamat"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "実印 dan 認印",
+            "text": "実印（じついん）は cap yang sudah didaftarkan secara resmi. 認印（みとめいん）は cap pribadi biasa yang tidak didaftarkan."
+          },
+          {
+            "title": "代理人",
+            "text": "代理人（だいりにん）は orang yang bertindak sebagai wakil. Surat kuasa seperti 委任状（いにんじょう） dapat diperlukan agar wakil dapat mengurus prosedur."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>本人<rt>ほんにん</rt></ruby>が<ruby>行<rt>い</rt></ruby>けないため、<ruby>代理人<rt>だいりにん</rt></ruby>に<ruby>手続<rt>てつづ</rt></ruby>きを<ruby>頼<rt>たの</rt></ruby>みました。",
+            "translation": "Karena orang yang bersangkutan tidak bisa datang, saya meminta seorang wakil mengurus prosedurnya."
+          },
+          {
+            "kanji": "<ruby>契約<rt>けいやく</rt></ruby>の<ruby>書類<rt>しょるい</rt></ruby>に<ruby>実印<rt>じついん</rt></ruby>を<ruby>捺印<rt>なついん</rt></ruby>しました。",
+            "translation": "Saya membubuhkan cap terdaftar pada dokumen kontrak."
+          },
+          {
+            "kanji": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したら、<ruby>住所変更<rt>じゅうしょへんこう</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れずに<ruby>届<rt>とど</rt></ruby>け<ruby>出<rt>で</rt></ruby>てください。",
+            "translation": "Setelah pindah, jangan lupa melaporkan perubahan alamat."
+          }
+        ]
+      },
+      {
+        "title": "Laporan pindah dan pendaftaran penduduk",
+        "explanation": "転入届（てんにゅうとどけ／laporan pindah masuk） diserahkan saat seseorang pindah ke wilayah administrasi baru. 転出届（てんしゅつとどけ／laporan pindah keluar） dipakai untuk melaporkan kepindahan dari wilayah lama. 住民登録（じゅうみんとうろく／pendaftaran penduduk） berkaitan dengan pencatatan alamat.",
+        "focusWords": [
+          "転入届",
+          "転出届",
+          "住民登録",
+          "受理する",
+          "有効期限"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>転入届<rt>てんにゅうとどけ</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>する",
+            "meaning": "menyerahkan laporan pindah masuk"
+          },
+          {
+            "phrase": "<ruby>転出届<rt>てんしゅつとどけ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す",
+            "meaning": "mengajukan laporan pindah keluar"
+          },
+          {
+            "phrase": "undefinedが<ruby>受理<rt>じゅり</rt></ruby>される",
+            "meaning": "dokumen diterima secara resmi"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "転入届 dan 転出届",
+            "text": "転入届（てんにゅうとどけ）は dilaporkan saat pindah masuk ke wilayah baru. 転出届（てんしゅつとどけ）は dilaporkan saat pindah keluar dari wilayah sebelumnya."
+          },
+          {
+            "title": "有効期限",
+            "text": "有効期限（ゆうこうきげん）は batas waktu suatu dokumen atau izin masih berlaku."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>市<rt>し</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したので、<ruby>転入届<rt>てんにゅうとどけ</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>しました。",
+            "translation": "Karena pindah ke kota baru, saya menyerahkan laporan pindah masuk."
+          },
+          {
+            "kanji": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す<ruby>前<rt>まえ</rt></ruby>に、<ruby>転出届<rt>てんしゅつとどけ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す<ruby>必要<rt>ひつよう</rt></ruby>があります。",
+            "translation": "Sebelum pindah, kita perlu mengajukan laporan pindah keluar."
+          },
+          {
+            "kanji": "<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>書類<rt>しょるい</rt></ruby>がそろうと、<ruby>申請<rt>しんせい</rt></ruby>が<ruby>正式<rt>せいしき</rt></ruby>に<ruby>受理<rt>じゅり</rt></ruby>されます。",
+            "translation": "Setelah semua dokumen yang diperlukan lengkap, permohonan akan diterima secara resmi."
+          }
+        ]
+      },
+      {
+        "title": "Penerbitan ulang, pembayaran, dan laporan resmi",
+        "explanation": "再発行する（さいはっこうする／menerbitkan kembali） digunakan ketika dokumen pengganti diperlukan. 納付する（のうふする／membayar atau menyetorkan kewajiban resmi） sering dipakai untuk pajak atau iuran. 転居届、婚姻届, dan 申告書 merupakan jenis dokumen yang berbeda sesuai urusannya.",
+        "focusWords": [
+          "再発行する",
+          "納付する",
+          "転居届",
+          "婚姻届",
+          "申告書"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>証明書<rt>しょうめいしょ</rt></ruby>を<ruby>再発行<rt>さいはっこう</rt></ruby>する",
+            "meaning": "menerbitkan kembali surat keterangan"
+          },
+          {
+            "phrase": "<ruby>税金<rt>ぜいきん</rt></ruby>を<ruby>納付<rt>のうふ</rt></ruby>する",
+            "meaning": "membayar pajak"
+          },
+          {
+            "phrase": "<ruby>婚姻届<rt>こんいんとどけ</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>する",
+            "meaning": "menyerahkan laporan pernikahan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "転居届 dan 転入届",
+            "text": "転居届（てんきょとどけ）は perubahan alamat dalam wilayah administrasi yang sama. 転入届（てんにゅうとどけ）は pindah masuk dari wilayah administrasi lain."
+          },
+          {
+            "title": "申告書",
+            "text": "申告書（しんこくしょ）は formulir untuk menyampaikan atau melaporkan informasi secara resmi, misalnya data pajak."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>証明書<rt>しょうめいしょ</rt></ruby>をなくしたので、<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>再発行<rt>さいはっこう</rt></ruby>してもらいました。",
+            "translation": "Karena kehilangan surat keterangan penting, saya meminta kantor kota menerbitkannya kembali."
+          },
+          {
+            "kanji": "<ruby>期限<rt>きげん</rt></ruby>までに<ruby>税金<rt>ぜいきん</rt></ruby>を<ruby>納付<rt>のうふ</rt></ruby>してください。",
+            "translation": "Silakan bayar pajak sebelum batas waktunya."
+          },
+          {
+            "kanji": "<ruby>結婚<rt>けっこん</rt></ruby>したあとで、<ruby>婚姻届<rt>こんいんとどけ</rt></ruby>を<ruby>役所<rt>やくしょ</rt></ruby>に<ruby>提出<rt>ていしゅつ</rt></ruby>しました。",
+            "translation": "Setelah menikah, saya menyerahkan laporan pernikahan ke kantor pemerintahan."
+          }
+        ]
       }
     ]
   },
@@ -31334,6 +31926,302 @@
         "example": "工場では生産量と在庫を管理しています。",
         "translation": "Di pabrik, jumlah produksi dan persediaan dikelola."
       }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Industri manufaktur dan kegiatan produksi",
+        "explanation": "製造業（せいぞうぎょう／industri manufaktur） menghasilkan barang melalui proses pengolahan bahan. 生産（せいさん／produksi） adalah kegiatan menghasilkan produk. 生産量（せいさんりょう／jumlah produksi） menunjukkan banyaknya barang, sedangkan 生産性（せいさんせい／produktivitas） membandingkan hasil dengan sumber daya yang digunakan.",
+        "focusWords": [
+          "製造業",
+          "生産",
+          "生産量",
+          "生産性",
+          "原材料"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>製造業<rt>せいぞうぎょう</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
+            "meaning": "bekerja di industri manufaktur"
+          },
+          {
+            "phrase": "<ruby>生産量<rt>せいさんりょう</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やす",
+            "meaning": "meningkatkan jumlah produksi"
+          },
+          {
+            "phrase": "<ruby>原材料<rt>げんざいりょう</rt></ruby>を<ruby>確保<rt>かくほ</rt></ruby>する",
+            "meaning": "memastikan ketersediaan bahan baku"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "生産量 dan 生産性",
+            "text": "生産量（せいさんりょう）は jumlah barang yang dihasilkan. 生産性（せいさんせい）は tingkat efisiensi hasil dibandingkan dengan tenaga, waktu, atau sumber daya yang dipakai."
+          },
+          {
+            "title": "原材料",
+            "text": "原材料（げんざいりょう）は bahan dasar yang digunakan untuk membuat produk."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>製造業<rt>せいぞうぎょう</rt></ruby>では、<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>が<ruby>使<rt>つか</rt></ruby>われています。",
+            "translation": "Di industri manufaktur Jepang, teknologi baru digunakan."
+          },
+          {
+            "kanji": "<ruby>工場<rt>こうじょう</rt></ruby>は<ruby>生産量<rt>せいさんりょう</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすために、<ruby>原材料<rt>げんざいりょう</rt></ruby>の<ruby>仕入<rt>しい</rt></ruby>れを<ruby>見直<rt>みなお</rt></ruby>しました。",
+            "translation": "Pabrik meninjau kembali pembelian bahan baku untuk meningkatkan jumlah produksi."
+          },
+          {
+            "kanji": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>改良<rt>かいりょう</rt></ruby>して、<ruby>生産性<rt>せいさんせい</rt></ruby>を<ruby>高<rt>たか</rt></ruby>めました。",
+            "translation": "Dengan menyempurnakan mesin, produktivitas meningkat."
+          }
+        ]
+      },
+      {
+        "title": "Komponen, pengolahan, dan perakitan",
+        "explanation": "部品（ぶひん／komponen） merupakan bagian yang digunakan untuk membentuk produk. 加工する（かこうする／mengolah bahan） mengubah bentuk atau sifat bahan, sedangkan 組み立てる（くみたてる／merakit） menyatukan bagian-bagian menjadi satu produk.",
+        "focusWords": [
+          "部品",
+          "加工する",
+          "組み立てる",
+          "組立ライン",
+          "工程"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>加工<rt>かこう</rt></ruby>する",
+            "meaning": "mengolah komponen"
+          },
+          {
+            "phrase": "<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てる",
+            "meaning": "merakit komponen"
+          },
+          {
+            "phrase": "<ruby>組立ライン<rt>くみたてライン</rt></ruby>で<ruby>作業<rt>さぎょう</rt></ruby>する",
+            "meaning": "bekerja di jalur perakitan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "加工する dan 組み立てる",
+            "text": "加工する（かこうする）は mengolah bahan atau komponen. 組み立てる（くみたてる）は menyatukan beberapa bagian menjadi satu barang."
+          },
+          {
+            "title": "工程",
+            "text": "工程（こうてい）は tahapan dalam suatu proses kerja. Kata ini dapat digunakan untuk menyebut urutan produksi."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>工場<rt>こうじょう</rt></ruby>では、<ruby>原材料<rt>げんざいりょう</rt></ruby>を<ruby>加工<rt>かこう</rt></ruby>して<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。",
+            "translation": "Di pabrik, bahan baku diolah untuk membuat komponen."
+          },
+          {
+            "kanji": "<ruby>作業員<rt>さぎょういん</rt></ruby>が<ruby>組立ライン<rt>くみたてライン</rt></ruby>で<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てています。",
+            "translation": "Pekerja sedang merakit komponen di jalur perakitan."
+          },
+          {
+            "kanji": "<ruby>製品<rt>せいひん</rt></ruby>ができるまでには、いくつもの<ruby>工程<rt>こうてい</rt></ruby>があります。",
+            "translation": "Ada beberapa tahapan sebelum sebuah produk selesai dibuat."
+          }
+        ]
+      },
+      {
+        "title": "Jalur produksi dan produksi massal",
+        "explanation": "製造工程（せいぞうこうてい／tahapan manufaktur） menjelaskan urutan pembuatan barang. 生産ライン（せいさんライン／jalur produksi） merupakan rangkaian proses produksi. 大量生産（たいりょうせいさん／produksi massal） menghasilkan banyak barang dengan proses yang teratur.",
+        "focusWords": [
+          "製造工程",
+          "生産ライン",
+          "大量生産",
+          "量産する",
+          "試作品"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>製造工程<rt>せいぞうこうてい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa tahapan manufaktur"
+          },
+          {
+            "phrase": "<ruby>生産ライン<rt>せいさんライン</rt></ruby>を<ruby>止<rt>と</rt></ruby>める",
+            "meaning": "menghentikan jalur produksi"
+          },
+          {
+            "phrase": "<ruby>試作品<rt>しさくひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る",
+            "meaning": "membuat produk purwarupa"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "大量生産 dan 量産する",
+            "text": "大量生産（たいりょうせいさん）は produksi massal. 量産する（りょうさんする）は kata kerja yang berarti memproduksi barang dalam jumlah besar."
+          },
+          {
+            "title": "試作品",
+            "text": "試作品（しさくひん）は contoh produk yang dibuat untuk diuji sebelum produksi reguler."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>製造工程<rt>せいぞうこうてい</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>して、<ruby>生産ライン<rt>せいさんライン</rt></ruby>の<ruby>効率<rt>こうりつ</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げました。",
+            "translation": "Kami memperbaiki tahapan manufaktur dan meningkatkan efisiensi jalur produksi."
+          },
+          {
+            "kanji": "<ruby>需要<rt>じゅよう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたため、この<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>大量生産<rt>たいりょうせいさん</rt></ruby>することになりました。",
+            "translation": "Karena permintaan meningkat, produk ini diputuskan untuk diproduksi secara massal."
+          },
+          {
+            "kanji": "<ruby>新製品<rt>しんせいひん</rt></ruby>を<ruby>発売<rt>はつばい</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>試作品<rt>しさくひん</rt></ruby>を<ruby>試<rt>ため</rt></ruby>しました。",
+            "translation": "Sebelum meluncurkan produk baru, kami menguji purwarupanya."
+          }
+        ]
+      },
+      {
+        "title": "Uji coba produk dan pengelolaan persediaan",
+        "explanation": "試作する（しさくする／membuat produk percobaan） dilakukan sebelum produk diproduksi secara reguler. 製造元（せいぞうもと／produsen） menunjukkan pihak yang membuat barang. 在庫管理（ざいこかんり／pengelolaan stok） dan 検品（けんぴん／pemeriksaan barang） membantu menjaga kelancaran produksi.",
+        "focusWords": [
+          "試作する",
+          "製造元",
+          "在庫管理",
+          "検品",
+          "不良品"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>新製品<rt>しんせいひん</rt></ruby>を<ruby>試作<rt>しさく</rt></ruby>する",
+            "meaning": "membuat percobaan produk baru"
+          },
+          {
+            "phrase": "<ruby>在庫管理<rt>ざいこかんり</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
+            "meaning": "melakukan pengelolaan stok"
+          },
+          {
+            "phrase": "<ruby>不良品<rt>ふりょうひん</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>除<rt>のぞ</rt></ruby>く",
+            "meaning": "memisahkan produk cacat"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "試作する dan 試作品",
+            "text": "試作する（しさくする）は tindakan membuat produk percobaan. 試作品（しさくひん）は produk percobaan yang dihasilkan."
+          },
+          {
+            "title": "検品 dan 不良品",
+            "text": "検品（けんぴん）は pemeriksaan kondisi dan jumlah barang. 不良品（ふりょうひん）は barang yang cacat atau tidak memenuhi standar."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新製品<rt>しんせいひん</rt></ruby>を<ruby>試作<rt>しさく</rt></ruby>して、<ruby>性能<rt>せいのう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
+            "translation": "Perusahaan membuat produk percobaan dan memeriksa kinerjanya."
+          },
+          {
+            "kanji": "<ruby>製造元<rt>せいぞうもと</rt></ruby>に<ruby>問い合わせて<rt>といあわせて</rt></ruby>、<ruby>部品<rt>ぶひん</rt></ruby>の<ruby>在庫<rt>ざいこ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
+            "translation": "Saya menghubungi produsen dan memastikan ketersediaan komponen."
+          },
+          {
+            "kanji": "<ruby>出荷<rt>しゅっか</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>作業員<rt>さぎょういん</rt></ruby>が<ruby>検品<rt>けんぴん</rt></ruby>をして<ruby>不良品<rt>ふりょうひん</rt></ruby>を<ruby>分<rt>わ</rt></ruby>けます。",
+            "translation": "Sebelum dikirim, pekerja memeriksa barang dan memisahkan produk yang cacat."
+          }
+        ]
+      },
+      {
+        "title": "Standar produk dan jaminan kualitas",
+        "explanation": "規格（きかく／standar atau spesifikasi） menentukan ukuran atau ketentuan produk. 規格品（きかくひん／barang sesuai standar） dibuat mengikuti ketentuan tersebut. 標準化（ひょうじゅんか／standardisasi） membantu menyeragamkan proses, sementara 品質保証（ひんしつほしょう／jaminan kualitas） menjaga mutu produk.",
+        "focusWords": [
+          "規格",
+          "規格品",
+          "標準化",
+          "品質保証",
+          "耐久性"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>規格<rt>きかく</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う",
+            "meaning": "sesuai dengan standar"
+          },
+          {
+            "phrase": "<ruby>品質保証<rt>ひんしつほしょう</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
+            "meaning": "melakukan jaminan kualitas"
+          },
+          {
+            "phrase": "<ruby>耐久性<rt>たいきゅうせい</rt></ruby>を<ruby>高<rt>たか</rt></ruby>める",
+            "meaning": "meningkatkan daya tahan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "規格 dan 規格品",
+            "text": "規格（きかく）は standar atau spesifikasi. 規格品（きかくひん）は produk yang dibuat agar sesuai dengan standar itu."
+          },
+          {
+            "title": "耐久性",
+            "text": "耐久性（たいきゅうせい）は daya tahan barang terhadap penggunaan atau kondisi tertentu dalam jangka waktu tertentu."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>製品<rt>せいひん</rt></ruby>が<ruby>規格<rt>きかく</rt></ruby>に<ruby>合<rt>あ</rt></ruby>っているか、<ruby>出荷<rt>しゅっか</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>します。",
+            "translation": "Sebelum pengiriman, kami memeriksa apakah produk sesuai dengan spesifikasi."
+          },
+          {
+            "kanji": "<ruby>標準化<rt>ひょうじゅんか</rt></ruby>によって、<ruby>工場<rt>こうじょう</rt></ruby>ごとの<ruby>作業<rt>さぎょう</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いが<ruby>少<rt>すく</rt></ruby>なくなりました。",
+            "translation": "Melalui standardisasi, perbedaan cara kerja antar-pabrik berkurang."
+          },
+          {
+            "kanji": "<ruby>長<rt>なが</rt></ruby>く<ruby>使<rt>つか</rt></ruby>えるように、<ruby>材料<rt>ざいりょう</rt></ruby>の<ruby>耐久性<rt>たいきゅうせい</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べています。",
+            "translation": "Kami memeriksa daya tahan bahan agar dapat digunakan dalam waktu lama."
+          }
+        ]
+      },
+      {
+        "title": "Tempat produksi, pekerja, dan biaya",
+        "explanation": "産業（さんぎょう／industri） merupakan bidang kegiatan ekonomi. 製造現場（せいぞうげんば／area produksi） adalah tempat barang dibuat, sedangkan 作業員（さぎょういん／pekerja operasional） melakukan pekerjaan langsung. 原価（げんか／biaya pokok produksi） dan 納期（のうき／tenggat penyerahan） penting dalam pengelolaan produksi.",
+        "focusWords": [
+          "産業",
+          "製造現場",
+          "作業員",
+          "原価",
+          "納期"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>製造現場<rt>せいぞうげんば</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
+            "meaning": "bekerja di area produksi"
+          },
+          {
+            "phrase": "<ruby>原価<rt>げんか</rt></ruby>を<ruby>計算<rt>けいさん</rt></ruby>する",
+            "meaning": "menghitung biaya pokok"
+          },
+          {
+            "phrase": "<ruby>納期<rt>のうき</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
+            "meaning": "memenuhi tenggat penyerahan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "原価 dan 価格",
+            "text": "原価（げんか）は biaya dasar untuk membuat atau memperoleh barang. 価格（かかく）は harga jual atau harga yang ditetapkan untuk barang."
+          },
+          {
+            "title": "納期",
+            "text": "納期（のうき）は tanggal atau batas waktu barang harus diserahkan kepada pemesan."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>製造現場<rt>せいぞうげんば</rt></ruby>では、<ruby>作業員<rt>さぎょういん</rt></ruby>が<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけながら<ruby>働<rt>はたら</rt></ruby>いています。",
+            "translation": "Di area produksi, para pekerja bekerja sambil memperhatikan keselamatan."
+          },
+          {
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>部品<rt>ぶひん</rt></ruby>の<ruby>原価<rt>げんか</rt></ruby>を<ruby>計算<rt>けいさん</rt></ruby>しました。",
+            "translation": "Kami menghitung biaya pokok komponen baru."
+          },
+          {
+            "kanji": "<ruby>注文<rt>ちゅうもん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えても、<ruby>納期<rt>のうき</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることが<ruby>大切<rt>たいせつ</rt></ruby>です。",
+            "translation": "Meskipun pesanan meningkat, memenuhi tenggat penyerahan tetap penting."
+          }
+        ]
+      }
     ]
   },
   {
@@ -31560,6 +32448,302 @@
         "example": "正社員は条件を満たすと、有給休暇を取得できます。",
         "translation": "Karyawan tetap dapat mengambil cuti berbayar jika memenuhi persyaratan."
       }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Status pekerjaan dan perubahan karier",
+        "explanation": "雇用（こよう／hubungan kerja atau mempekerjakan） berkaitan dengan hubungan antara pekerja dan pemberi kerja. 採用（さいよう／perekrutan） adalah proses menerima pekerja. 就職（しゅうしょく／mulai bekerja） berbeda dari 転職（てんしょく／berganti pekerjaan） dan 退職（たいしょく／berhenti bekerja）.",
+        "focusWords": [
+          "雇用",
+          "採用",
+          "就職",
+          "転職",
+          "退職"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>就職<rt>しゅうしょく</rt></ruby>する",
+            "meaning": "mulai bekerja di perusahaan"
+          },
+          {
+            "phrase": "<ruby>別<rt>べつ</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>転職<rt>てんしょく</rt></ruby>する",
+            "meaning": "berpindah ke perusahaan lain"
+          },
+          {
+            "phrase": "<ruby>社員<rt>しゃいん</rt></ruby>を<ruby>採用<rt>さいよう</rt></ruby>する",
+            "meaning": "merekrut karyawan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "就職 dan 転職",
+            "text": "就職（しゅうしょく）は mulai memasuki dunia kerja atau memperoleh pekerjaan. 転職（てんしょく）は berpindah dari pekerjaan atau perusahaan yang satu ke yang lain."
+          },
+          {
+            "title": "退職",
+            "text": "退職（たいしょく）は berhenti atau mengundurkan diri dari pekerjaan. Kata ini tidak sama dengan 転職 yang menekankan perpindahan ke pekerjaan lain."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>してから、<ruby>食品<rt>しょくひん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>就職<rt>しゅうしょく</rt></ruby>しました。",
+            "translation": "Setelah lulus universitas, saya mulai bekerja di perusahaan makanan."
+          },
+          {
+            "kanji": "<ruby>兄<rt>あに</rt></ruby>は<ruby>経験<rt>けいけん</rt></ruby>を<ruby>生<rt>い</rt></ruby>かすために、<ruby>転職<rt>てんしょく</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えています。",
+            "translation": "Kakak laki-laki saya sedang mempertimbangkan pindah pekerjaan untuk memanfaatkan pengalamannya."
+          },
+          {
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しい<ruby>社員<rt>しゃいん</rt></ruby>を<ruby>採用<rt>さいよう</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+            "translation": "Perusahaan berencana merekrut karyawan baru bulan depan."
+          }
+        ]
+      },
+      {
+        "title": "Tempat kerja dan jam kerja",
+        "explanation": "勤務（きんむ／dinas atau bekerja di suatu tempat） menjelaskan kegiatan kerja. 勤務先（きんむさき／tempat bekerja） adalah kantor atau perusahaan tempat seseorang bekerja. 勤務時間（きんむじかん／jam kerja） menunjukkan waktu kerja, sedangkan 残業（ざんぎょう／lembur） dan 休日出勤（きゅうじつしゅっきん／masuk kerja pada hari libur） merupakan kondisi kerja khusus.",
+        "focusWords": [
+          "勤務",
+          "勤務先",
+          "勤務時間",
+          "残業",
+          "休日出勤"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>勤務先<rt>きんむさき</rt></ruby>に<ruby>到着<rt>とうちゃく</rt></ruby>する",
+            "meaning": "tiba di tempat kerja"
+          },
+          {
+            "phrase": "<ruby>勤務時間<rt>きんむじかん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa jam kerja"
+          },
+          {
+            "phrase": "<ruby>残業<rt>ざんぎょう</rt></ruby>をする",
+            "meaning": "melakukan kerja lembur"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "勤務 dan 勤務先",
+            "text": "勤務（きんむ）は kegiatan bekerja atau dinas. 勤務先（きんむさき）は tempat atau organisasi tempat seseorang bekerja."
+          },
+          {
+            "title": "残業 dan 休日出勤",
+            "text": "残業（ざんぎょう）は bekerja melewati jam kerja biasa. 休日出勤（きゅうじつしゅっきん）は masuk kerja pada hari yang seharusnya libur."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>勤務先<rt>きんむさき</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>いところにあります。",
+            "translation": "Tempat kerja baru saya berada dekat dari stasiun."
+          },
+          {
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に<ruby>勤務時間<rt>きんむじかん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
+            "translation": "Setiap pagi, saya memeriksa jam kerja sebelum mulai bekerja."
+          },
+          {
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>お</rt></ruby>わらず、<ruby>残業<rt>ざんぎょう</rt></ruby>をしました。",
+            "translation": "Kemarin pekerjaan belum selesai, jadi saya lembur."
+          }
+        ]
+      },
+      {
+        "title": "Gaji dan imbalan kerja",
+        "explanation": "給与（きゅうよ／gaji atau imbalan pekerja） merupakan istilah umum untuk pembayaran kepada karyawan. 賃金（ちんぎん／upah） juga berarti imbalan kerja. 月給（げっきゅう／gaji bulanan） dan 時給（じきゅう／upah per jam） membedakan dasar perhitungan, sedangkan 賞与（しょうよ／bonus） biasanya dibayarkan secara berkala.",
+        "focusWords": [
+          "給与",
+          "賃金",
+          "月給",
+          "時給",
+          "賞与"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>給与<rt>きゅうよ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る",
+            "meaning": "menerima gaji"
+          },
+          {
+            "phrase": "<ruby>時給<rt>じきゅう</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
+            "meaning": "bekerja dengan upah per jam"
+          },
+          {
+            "phrase": "<ruby>賞与<rt>しょうよ</rt></ruby>が<ruby>支給<rt>しきゅう</rt></ruby>される",
+            "meaning": "bonus dibayarkan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "月給 dan 時給",
+            "text": "月給（げっきゅう）は gaji yang dihitung per bulan. 時給（じきゅう）は upah yang dihitung berdasarkan jumlah jam kerja."
+          },
+          {
+            "title": "給与 dan 賞与",
+            "text": "給与（きゅうよ）は pembayaran kerja secara umum. 賞与（しょうよ）は bonus atau pembayaran tambahan, sering diberikan pada waktu tertentu."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>毎月<rt>まいつき</rt></ruby>の<ruby>給与<rt>きゅうよ</rt></ruby>は、<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>口座<rt>こうざ</rt></ruby>に<ruby>振<rt>ふ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>まれます。",
+            "translation": "Gaji bulanan ditransfer ke rekening bank."
+          },
+          {
+            "kanji": "<ruby>学生<rt>がくせい</rt></ruby>のとき、<ruby>時給<rt>じきゅう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をしていました。",
+            "translation": "Saat masih menjadi pelajar, saya bekerja dengan upah per jam."
+          },
+          {
+            "kanji": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>業績<rt>ぎょうせき</rt></ruby>がよかったので、<ruby>賞与<rt>しょうよ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えました。",
+            "translation": "Tahun ini bonus meningkat karena kinerja perusahaan baik."
+          }
+        ]
+      },
+      {
+        "title": "Tunjangan dan cuti",
+        "explanation": "手当（てあて／tunjangan） merupakan pembayaran tambahan untuk kebutuhan atau kondisi tertentu. 福利厚生（ふくりこうせい／fasilitas kesejahteraan karyawan） mencakup manfaat di luar gaji. 有給休暇（ゆうきゅうきゅうか／cuti berbayar）, 育児休暇（いくじきゅうか／cuti pengasuhan anak）, dan 産休（さんきゅう／cuti melahirkan） memiliki tujuan yang berbeda.",
+        "focusWords": [
+          "手当",
+          "福利厚生",
+          "有給休暇",
+          "育児休暇",
+          "産休"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>通勤<rt>つうきん</rt></ruby>手当を<ruby>受<rt>う</rt></ruby>ける",
+            "meaning": "menerima tunjangan transportasi"
+          },
+          {
+            "phrase": "<ruby>有給休暇<rt>ゆうきゅうきゅうか</rt></ruby>を<ruby>取得<rt>しゅとく</rt></ruby>する",
+            "meaning": "mengambil cuti berbayar"
+          },
+          {
+            "phrase": "<ruby>福利厚生<rt>ふくりこうせい</rt></ruby>が<ruby>充実<rt>じゅうじつ</rt></ruby>している",
+            "meaning": "fasilitas kesejahteraan karyawan yang lengkap"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "手当",
+            "text": "手当（てあて）は tambahan pembayaran untuk kebutuhan tertentu, seperti transportasi atau tempat tinggal."
+          },
+          {
+            "title": "育児休暇 dan 産休",
+            "text": "育児休暇（いくじきゅうか）は cuti untuk mengasuh anak. 産休（さんきゅう）は cuti yang berkaitan dengan masa sebelum dan sesudah melahirkan."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>この<rt>この</rt></ruby>会社は、<ruby>通勤<rt>つうきん</rt></ruby>手当などの<ruby>福利厚生<rt>ふくりこうせい</rt></ruby>が<ruby>充実<rt>じゅうじつ</rt></ruby>しています。",
+            "translation": "Perusahaan ini menyediakan fasilitas kesejahteraan karyawan yang baik, termasuk tunjangan transportasi."
+          },
+          {
+            "kanji": "<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>有給休暇<rt>ゆうきゅうきゅうか</rt></ruby>を<ruby>三日<rt>みっか</rt></ruby><ruby>取得<rt>しゅとく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+            "translation": "Bulan depan, saya berencana mengambil cuti berbayar selama tiga hari."
+          },
+          {
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>制度<rt>せいど</rt></ruby>では、<ruby>育児休暇<rt>いくじきゅうか</rt></ruby>や<ruby>産休<rt>さんきゅう</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>できます。",
+            "translation": "Dalam sistem perusahaan ini, cuti pengasuhan anak dan cuti melahirkan dapat digunakan."
+          }
+        ]
+      },
+      {
+        "title": "Kontrak kerja dan status karyawan",
+        "explanation": "労働条件（ろうどうじょうけん／syarat kerja） menjelaskan ketentuan pekerjaan. 雇用契約（こようけいやく／kontrak kerja） menetapkan hubungan kerja. 契約社員（けいやくしゃいん／karyawan kontrak）, 正社員（せいしゃいん／karyawan reguler）, dan 派遣社員（はけんしゃいん／pekerja yang ditempatkan melalui perusahaan penyalur） memiliki status kerja yang berbeda.",
+        "focusWords": [
+          "労働条件",
+          "雇用契約",
+          "契約社員",
+          "正社員",
+          "派遣社員"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>労働条件<rt>ろうどうじょうけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa syarat kerja"
+          },
+          {
+            "phrase": "<ruby>雇用契約<rt>こようけいやく</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ",
+            "meaning": "membuat kontrak kerja"
+          },
+          {
+            "phrase": "<ruby>正社員<rt>せいしゃいん</rt></ruby>として<ruby>採用<rt>さいよう</rt></ruby>される",
+            "meaning": "diterima sebagai karyawan reguler"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "契約社員 dan 正社員",
+            "text": "契約社員（けいやくしゃいん）は bekerja berdasarkan kontrak dengan jangka waktu tertentu. 正社員（せいしゃいん）は karyawan reguler yang bekerja sebagai pegawai tetap sesuai ketentuan perusahaan."
+          },
+          {
+            "title": "派遣社員",
+            "text": "派遣社員（はけんしゃいん）は pekerja yang dipekerjakan melalui perusahaan penyalur dan ditempatkan di tempat kerja lain."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>入社<rt>にゅうしゃ</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>労働条件<rt>ろうどうじょうけん</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "translation": "Sebelum mulai bekerja, periksalah syarat kerja dengan saksama."
+          },
+          {
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>と<ruby>雇用契約<rt>こようけいやく</rt></ruby>を<ruby>結<rt>むす</rt></ruby>んでから、<ruby>仕事<rt>しごと</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。",
+            "translation": "Saya mulai bekerja setelah membuat kontrak kerja dengan perusahaan."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>契約社員<rt>けいやくしゃいん</rt></ruby>として<ruby>三年<rt>さんねん</rt></ruby><ruby>働<rt>はたら</rt></ruby>いています。",
+            "translation": "Dia sudah bekerja sebagai karyawan kontrak selama tiga tahun."
+          }
+        ]
+      },
+      {
+        "title": "Pekerjaan paruh waktu dan proses melamar",
+        "explanation": "アルバイト dan パート sama-sama merujuk pada pekerjaan paruh waktu, tetapi pemakaiannya dapat berbeda menurut tempat kerja. 募集（ぼしゅう／perekrutan atau lowongan） menunjukkan bahwa pekerja sedang dicari. 応募（おうぼ／melamar） adalah tindakan mengajukan diri, biasanya dengan 履歴書（りれきしょ／daftar riwayat hidup atau CV）.",
+        "focusWords": [
+          "アルバイト",
+          "パート",
+          "募集",
+          "応募",
+          "履歴書"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>求人<rt>きゅうじん</rt></ruby>を<ruby>募集<rt>ぼしゅう</rt></ruby>する",
+            "meaning": "membuka lowongan pekerjaan"
+          },
+          {
+            "phrase": "<ruby>仕事<rt>しごと</rt></ruby>に<ruby>応募<rt>おうぼ</rt></ruby>する",
+            "meaning": "melamar pekerjaan"
+          },
+          {
+            "phrase": "<ruby>履歴書<rt>りれきしょ</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>する",
+            "meaning": "menyerahkan daftar riwayat hidup"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "アルバイト dan パート",
+            "text": "アルバイト（arubaito） dan パート（paato） sama-sama berarti pekerjaan paruh waktu. Perbedaan nuansanya bergantung pada kebiasaan perusahaan dan jenis pekerjaan."
+          },
+          {
+            "title": "募集 dan 応募",
+            "text": "募集（ぼしゅう）は pihak yang mencari pekerja. 応募（おうぼ）は orang yang mengajukan diri untuk mengisi lowongan."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>店<rt>みせ</rt></ruby>でアルバイトを<ruby>募集<rt>ぼしゅう</rt></ruby>しています。",
+            "translation": "Sebuah toko dekat stasiun sedang membuka lowongan pekerjaan paruh waktu."
+          },
+          {
+            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>掲示板<rt>けいじばん</rt></ruby>で<ruby>見<rt>み</rt></ruby>た<ruby>仕事<rt>しごと</rt></ruby>に<ruby>応募<rt>おうぼ</rt></ruby>しました。",
+            "translation": "Saya melamar pekerjaan yang saya lihat di papan pengumuman universitas."
+          },
+          {
+            "kanji": "<ruby>面接<rt>めんせつ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>までに<ruby>履歴書<rt>りれきしょ</rt></ruby>を<ruby>用意<rt>ようい</rt></ruby>してください。",
+            "translation": "Silakan siapkan CV sebelum hari wawancara."
+          }
+        ]
+      }
     ]
   },
   {
@@ -31785,6 +32969,302 @@
         "explanation": "で menandai bentuk atau cara perjalanan, misalnya perjalanan kelompok atau perjalanan pribadi.",
         "example": "今回は家族で個人旅行を楽しみました。",
         "translation": "Kali ini kami menikmati perjalanan pribadi bersama keluarga."
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Tempat menginap dan jenis kamar",
+        "explanation": "宿泊施設（しゅくはくしせつ／fasilitas penginapan） mencakup hotel, 旅館（りょかん／penginapan tradisional Jepang）, dan 民宿（みんしゅく／penginapan sederhana yang dikelola keluarga). 客室（きゃくしつ／kamar tamu） dapat berupa 和室（わしつ／kamar gaya Jepang） atau 洋室（ようしつ／kamar gaya Barat）.",
+        "focusWords": [
+          "宿泊施設",
+          "旅館",
+          "民宿",
+          "客室",
+          "和室"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>旅館<rt>りょかん</rt></ruby>に<ruby>泊<rt>と</rt></ruby>まる",
+            "meaning": "menginap di penginapan tradisional Jepang"
+          },
+          {
+            "phrase": "<ruby>民宿<rt>みんしゅく</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>する",
+            "meaning": "memesan penginapan sederhana"
+          },
+          {
+            "phrase": "<ruby>和室<rt>わしつ</rt></ruby>の<ruby>客室<rt>きゃくしつ</rt></ruby>",
+            "meaning": "kamar bergaya Jepang"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "旅館 dan 民宿",
+            "text": "旅館（りょかん）は penginapan tradisional Jepang. 民宿（みんしゅく）は penginapan sederhana yang sering dikelola oleh keluarga atau penduduk setempat."
+          },
+          {
+            "title": "和室 dan 洋室",
+            "text": "和室（わしつ）は kamar bergaya Jepang, sering menggunakan tatami. 洋室（ようしつ）は kamar bergaya Barat."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>京都<rt>きょうと</rt></ruby>では、<ruby>旅館<rt>りょかん</rt></ruby>に<ruby>泊<rt>と</rt></ruby>まって<ruby>和室<rt>わしつ</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごしました。",
+            "translation": "Di Kyoto, saya menginap di ryokan dan menghabiskan waktu di kamar bergaya Jepang."
+          },
+          {
+            "kanji": "<ruby>海<rt>うみ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにある<ruby>民宿<rt>みんしゅく</rt></ruby>の<ruby>客室<rt>きゃくしつ</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>しました。",
+            "translation": "Saya memesan kamar di penginapan sederhana dekat laut."
+          },
+          {
+            "kanji": "<ruby>洋室<rt>ようしつ</rt></ruby>より<ruby>和室<rt>わしつ</rt></ruby>のほうが<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>くという<ruby>人<rt>ひと</rt></ruby>もいます。",
+            "translation": "Ada juga orang yang merasa kamar bergaya Jepang lebih menenangkan daripada kamar bergaya Barat."
+          }
+        ]
+      },
+      {
+        "title": "Tamu dan pusat informasi wisata",
+        "explanation": "宿泊客（しゅくはくきゃく／tamu yang menginap） adalah orang yang menggunakan layanan penginapan. 観光地（かんこうち／daerah wisata） dan 観光客（かんこうきゃく／wisatawan） berkaitan dengan kegiatan wisata. 観光案内所（かんこうあんないじょ／pusat informasi wisata） menyediakan informasi bagi pengunjung.",
+        "focusWords": [
+          "洋室",
+          "宿泊客",
+          "観光地",
+          "観光客",
+          "観光案内所"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>宿泊客<rt>しゅくはくきゃく</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>える",
+            "meaning": "menyambut tamu penginapan"
+          },
+          {
+            "phrase": "<ruby>観光地<rt>かんこうち</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる",
+            "meaning": "mengunjungi daerah wisata"
+          },
+          {
+            "phrase": "<ruby>観光案内所<rt>かんこうあんないじょ</rt></ruby>で<ruby>地図<rt>ちず</rt></ruby>をもらう",
+            "meaning": "mendapatkan peta di pusat informasi wisata"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "観光地 dan 観光客",
+            "text": "観光地（かんこうち）は tempat atau daerah tujuan wisata. 観光客（かんこうきゃく）は orang yang mengunjungi tempat tersebut."
+          },
+          {
+            "title": "観光案内所",
+            "text": "観光案内所（かんこうあんないじょ）は tempat untuk memperoleh peta, informasi, dan panduan mengenai daerah wisata."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>この<rt>この</rt></ruby>ホテルには、<ruby>海外<rt>かいがい</rt></ruby>からの<ruby>宿泊客<rt>しゅくはくきゃく</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くいます。",
+            "translation": "Hotel ini juga memiliki banyak tamu yang berasal dari luar negeri."
+          },
+          {
+            "kanji": "<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>には、<ruby>家族<rt>かぞく</rt></ruby>と<ruby>観光地<rt>かんこうち</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れます。",
+            "translation": "Pada hari libur, saya mengunjungi tempat wisata bersama keluarga."
+          },
+          {
+            "kanji": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>は<ruby>観光案内所<rt>かんこうあんないじょ</rt></ruby>で<ruby>町<rt>まち</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>をもらいました。",
+            "translation": "Wisatawan mendapatkan peta kota di pusat informasi wisata."
+          }
+        ]
+      },
+      {
+        "title": "Objek wisata dan produk khas daerah",
+        "explanation": "観光名所（かんこうめいしょ／objek wisata terkenal） dan 名所（めいしょ／tempat terkenal） merupakan lokasi yang banyak dikunjungi. 名物（めいぶつ／produk atau makanan khas daerah） sering dibeli sebagai oleh-oleh di 土産店（みやげてん／toko suvenir). 旅行代理店（りょこうだいりてん／agen perjalanan） membantu mengatur perjalanan wisata.",
+        "focusWords": [
+          "観光名所",
+          "名所",
+          "名物",
+          "土産店",
+          "旅行代理店"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>観光名所<rt>かんこうめいしょ</rt></ruby>を<ruby>案内<rt>あんない</rt></ruby>する",
+            "meaning": "memandu ke objek wisata terkenal"
+          },
+          {
+            "phrase": "<ruby>地元<rt>じもと</rt></ruby>の<ruby>名物<rt>めいぶつ</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
+            "meaning": "membeli produk khas daerah setempat"
+          },
+          {
+            "phrase": "<ruby>土産店<rt>みやげてん</rt></ruby>でお<ruby>土産<rt>みやげ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
+            "meaning": "memilih oleh-oleh di toko suvenir"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "観光名所 dan 名所",
+            "text": "観光名所（かんこうめいしょ）は objek wisata yang terkenal. 名所（めいしょ）は tempat terkenal secara umum, termasuk tempat yang dikenal karena sejarah atau keindahannya."
+          },
+          {
+            "title": "名物",
+            "text": "名物（めいぶつ）は makanan, produk, atau hal yang menjadi ciri khas suatu daerah."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>旅行代理店<rt>りょこうだいりてん</rt></ruby>で<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>観光名所<rt>かんこうめいしょ</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>してもらいました。",
+            "translation": "Saya mendapat rekomendasi objek wisata terkenal dari agen perjalanan."
+          },
+          {
+            "kanji": "<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>名物<rt>めいぶつ</rt></ruby>を<ruby>家族<rt>かぞく</rt></ruby>へのお<ruby>土産<rt>みやげ</rt></ruby>にしました。",
+            "translation": "Saya menjadikan makanan khas Osaka sebagai oleh-oleh untuk keluarga."
+          },
+          {
+            "kanji": "<ruby>帰<rt>かえ</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>土産店<rt>みやげてん</rt></ruby>で<ruby>小<rt>ちい</rt></ruby>さな<ruby>人形<rt>にんぎょう</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
+            "translation": "Sebelum pulang, saya membeli boneka kecil di toko suvenir."
+          }
+        ]
+      },
+      {
+        "title": "Perusahaan perjalanan dan jenis wisata",
+        "explanation": "旅行会社（りょこうがいしゃ／perusahaan perjalanan） mengelola layanan perjalanan. 旅行日程（りょこうにってい／jadwal perjalanan） berisi susunan kegiatan. 団体旅行（だんたいりょこう／perjalanan kelompok） dilakukan bersama rombongan, sedangkan 個人旅行（こじんりょこう／perjalanan mandiri） diatur sendiri. 添乗員（てんじょういん／pendamping wisata） menemani rombongan.",
+        "focusWords": [
+          "旅行会社",
+          "旅行日程",
+          "団体旅行",
+          "個人旅行",
+          "添乗員"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>旅行日程<rt>りょこうにってい</rt></ruby>を<ruby>立<rt>た</rt></ruby>てる",
+            "meaning": "menyusun jadwal perjalanan"
+          },
+          {
+            "phrase": "<ruby>団体旅行<rt>だんたいりょこう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>する",
+            "meaning": "mengikuti perjalanan kelompok"
+          },
+          {
+            "phrase": "<ruby>添乗員<rt>てんじょういん</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>する",
+            "meaning": "bertanya kepada pendamping wisata"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "団体旅行 dan 個人旅行",
+            "text": "団体旅行（だんたいりょこう）は perjalanan bersama rombongan. 個人旅行（こじんりょこう）は perjalanan yang diatur sendiri atau dilakukan secara mandiri."
+          },
+          {
+            "title": "添乗員",
+            "text": "添乗員（てんじょういん）は petugas yang menemani dan membantu rombongan selama perjalanan wisata."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>旅行会社<rt>りょこうがいしゃ</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>して、<ruby>旅行日程<rt>りょこうにってい</rt></ruby>を<ruby>決<rt>き</rt></ruby>めました。",
+            "translation": "Saya berkonsultasi dengan perusahaan perjalanan lalu menentukan jadwal wisata."
+          },
+          {
+            "kanji": "<ruby>初<rt>はじ</rt></ruby>めての<ruby>場所<rt>ばしょ</rt></ruby>だったので、<ruby>団体旅行<rt>だんたいりょこう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>しました。",
+            "translation": "Karena tempat itu belum pernah saya kunjungi, saya mengikuti perjalanan kelompok."
+          },
+          {
+            "kanji": "<ruby>個人旅行<rt>こじんりょこう</rt></ruby>では、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>行動<rt>こうどう</rt></ruby>できます。",
+            "translation": "Dalam perjalanan mandiri, kita dapat beraktivitas sesuai jadwal sendiri."
+          }
+        ]
+      },
+      {
+        "title": "Ketersediaan kamar dan proses check-in",
+        "explanation": "空室（くうしつ／kamar yang masih tersedia） dan 満室（まんしつ／semua kamar sudah terisi） digunakan untuk menyampaikan ketersediaan kamar. 宿泊料金（しゅくはくりょうきん／tarif menginap） menunjukkan biaya kamar. チェックイン（check-in） adalah proses menerima kamar dan チェックアウト（check-out） adalah proses meninggalkan kamar.",
+        "focusWords": [
+          "空室",
+          "満室",
+          "宿泊料金",
+          "チェックイン",
+          "チェックアウト"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>空室<rt>くうしつ</rt></ruby>があるか<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa apakah masih ada kamar kosong"
+          },
+          {
+            "phrase": "<ruby>宿泊料金<rt>しゅくはくりょうきん</rt></ruby>を<ruby>比較<rt>ひかく</rt></ruby>する",
+            "meaning": "membandingkan tarif penginapan"
+          },
+          {
+            "phrase": "<ruby>午後<rt>ごご</rt></ruby>三<ruby>時<rt>じ</rt></ruby>に<ruby>ホテル<rt>ホテル</rt></ruby>で<ruby>チェックイン<rt>チェックイン</rt></ruby>する",
+            "meaning": "melakukan check-in di hotel pukul tiga sore"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "空室 dan 満室",
+            "text": "空室（くうしつ）は kamar yang masih tersedia. 満室（まんしつ）は keadaan ketika semua kamar sudah terisi."
+          },
+          {
+            "title": "チェックイン dan チェックアウト",
+            "text": "チェックインは proses melapor kedatangan dan menerima kamar. チェックアウトは proses melapor kepulangan dan mengembalikan kamar."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>今週末<rt>こんしゅうまつ</rt></ruby>は<ruby>満室<rt>まんしつ</rt></ruby>のホテルが<ruby>多<rt>おお</rt></ruby>いそうです。",
+            "translation": "Kabarnya banyak hotel yang sudah penuh pada akhir pekan ini."
+          },
+          {
+            "kanji": "<ruby>予約<rt>よやく</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>宿泊料金<rt>しゅくはくりょうきん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
+            "translation": "Sebelum memesan, saya memeriksa tarif penginapan."
+          },
+          {
+            "kanji": "<ruby>到着<rt>とうちゃく</rt></ruby>したら、<ruby>受付<rt>うけつけ</rt></ruby>で<ruby>チェックイン<rt>チェックイン</rt></ruby>をしてください。",
+            "translation": "Setelah tiba, silakan melakukan check-in di bagian resepsionis."
+          }
+        ]
+      },
+      {
+        "title": "Lama menginap dan biaya perjalanan",
+        "explanation": "連泊する（れんぱくする／menginap beberapa malam berturut-turut） berarti tinggal di penginapan yang sama selama beberapa malam. 日帰り（ひがえり／pergi dan pulang pada hari yang sama） tidak memerlukan menginap. 宿泊費（しゅくはくひ／biaya penginapan） merupakan bagian dari 旅費（りょひ／biaya perjalanan), sedangkan 旅行保険（りょこうほけん／asuransi perjalanan） memberi perlindungan selama perjalanan.",
+        "focusWords": [
+          "連泊する",
+          "日帰り",
+          "宿泊費",
+          "旅費",
+          "旅行保険"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>連泊<rt>れんぱく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>だ",
+            "meaning": "berencana menginap beberapa malam berturut-turut"
+          },
+          {
+            "phrase": "<ruby>宿泊費<rt>しゅくはくひ</rt></ruby>を<ruby>節約<rt>せつやく</rt></ruby>する",
+            "meaning": "menghemat biaya penginapan"
+          },
+          {
+            "phrase": "<ruby>旅行保険<rt>りょこうほけん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る",
+            "meaning": "mengikuti asuransi perjalanan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "連泊する dan 日帰り",
+            "text": "連泊する（れんぱくする）は menginap beberapa malam berturut-turut. 日帰り（ひがえり）は perjalanan yang selesai pada hari yang sama tanpa menginap."
+          },
+          {
+            "title": "宿泊費 dan 旅費",
+            "text": "宿泊費（しゅくはくひ）は biaya untuk menginap. 旅費（りょひ）は biaya perjalanan secara keseluruhan, yang dapat mencakup transportasi dan penginapan."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>出張<rt>しゅっちょう</rt></ruby>で、<ruby>同<rt>おな</rt></ruby>じホテルに三<ruby>泊<rt>ぱく</rt></ruby><ruby>連泊<rt>れんぱく</rt></ruby>しました。",
+            "translation": "Untuk perjalanan dinas, saya menginap tiga malam berturut-turut di hotel yang sama."
+          },
+          {
+            "kanji": "<ruby>京都<rt>きょうと</rt></ruby>へは<ruby>日帰り<rt>ひがえり</rt></ruby>で<ruby>行<rt>い</rt></ruby>くこともできます。",
+            "translation": "Kita juga bisa pergi ke Kyoto dan pulang pada hari yang sama."
+          },
+          {
+            "kanji": "<ruby>海外<rt>かいがい</rt></ruby>へ<ruby>旅行<rt>りょこう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>旅行保険<rt>りょこうほけん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りました。",
+            "translation": "Sebelum bepergian ke luar negeri, saya mengikuti asuransi perjalanan."
+          }
+        ]
       }
     ]
   }
