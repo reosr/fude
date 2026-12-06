@@ -29020,9 +29020,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menjalani persidangan",
-            "formula": "[Pelaku/topik] は + [Objek] を + 受ける。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 受ける di akhir.",
+            "title": "Menjalani persidangan",
+            "formula": "[Pihak/orang] は + 裁判（さいばん／persidangan atau proses pengadilan）を + 受ける（うける／menjalani atau menerima）。",
+            "explanation": "は memperkenalkan orang atau pihak yang terlibat. を menandai proses hukum yang dijalani. 裁判を受ける berarti menjalani persidangan atau diadili。",
             "sourcePhrase": "裁判を受ける"
           }
         ]
@@ -29093,9 +29093,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mengumpulkan bukti",
-            "formula": "[Pelaku/topik] は + [Objek] を + 集める。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 集める di akhir.",
+            "title": "Mengumpulkan bukti",
+            "formula": "[Penyelidik/petugas] は + 証拠（しょうこ／bukti）を + 集める（あつめる／mengumpulkan）。",
+            "explanation": "は memperkenalkan pihak yang melakukan penyelidikan. を menandai bukti yang dikumpulkan. 集める（あつめる／mengumpulkan） digunakan untuk mengumpulkan dokumen, informasi, atau barang bukti。",
             "sourcePhrase": "証拠を集める"
           }
         ]
@@ -29166,9 +29166,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "berkonsultasi dengan pengacara",
-            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 相談する。",
-            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 相談する di akhir.",
+            "title": "Berkonsultasi dengan pengacara",
+            "formula": "[Orang/pihak] は + 弁護士（べんごし／pengacara）に + [Masalah hukum] を + 相談する（そうだんする／berkonsultasi）。",
+            "explanation": "は memperkenalkan orang yang meminta saran. に menandai pihak yang diajak berkonsultasi, sedangkan を menandai masalah yang dibicarakan. 相談する（そうだんする／berkonsultasi） digunakan untuk meminta pendapat atau bantuan。",
             "sourcePhrase": "弁護士に相談する"
           }
         ]
@@ -29239,9 +29239,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "dinyatakan bersalah",
-            "formula": "[Pihak/hal] は + [Status/penilaian] と + 判断される。",
-            "explanation": "と menandai status atau hasil penilaian; 判断される merupakan bentuk pasif yang menyatakan bahwa pihak tersebut dinilai demikian.",
+            "title": "Menyatakan seseorang dinilai bersalah",
+            "formula": "[Terdakwa/pihak] は + 有罪（ゆうざい／bersalah secara hukum）と + 判断される（はんだんされる／dinilai atau diputuskan）。",
+            "explanation": "は memperkenalkan orang yang dinilai. と menandai status atau hasil penilaian, sedangkan 判断される（はんだんされる／dinilai atau diputuskan） adalah bentuk pasif yang menyatakan hasil penilaian pihak lain。",
             "sourcePhrase": "有罪と判断される"
           }
         ]
@@ -29312,9 +29312,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menangkap tersangka",
-            "formula": "[Pelaku/topik] は + [Objek] を + 逮捕する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 逮捕する di akhir.",
+            "title": "Menangkap tersangka",
+            "formula": "[Polisi/petugas] は + 容疑者（ようぎしゃ／tersangka）を + 逮捕する（たいほする／menangkap）。",
+            "explanation": "は memperkenalkan pihak yang melakukan penangkapan. を menandai orang yang ditangkap. 逮捕する（たいほする／menangkap） digunakan dalam konteks penegakan hukum。",
             "sourcePhrase": "容疑者を逮捕する"
           }
         ]
@@ -29385,9 +29385,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memilih kandidat",
-            "formula": "[Pelaku/topik] は + [Objek] を + 選ぶ。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 選ぶ di akhir.",
+            "title": "Memilih kandidat",
+            "formula": "[Pemilih/partai] は + 候補者（こうほしゃ／kandidat atau calon）を + 選ぶ（えらぶ／memilih）。",
+            "explanation": "は memperkenalkan pihak yang memilih. を menandai kandidat yang dipilih. 選ぶ（えらぶ／memilih） digunakan untuk menentukan seseorang atau sesuatu dari beberapa pilihan。",
             "sourcePhrase": "候補者を選ぶ"
           }
         ]
@@ -29649,9 +29649,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memberitakan secara akurat",
-            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 報道する。",
-            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 報道する di akhir.",
+            "title": "Memberitakan informasi secara akurat",
+            "formula": "[Media/jurnalis] は + [Informasi/peristiwa] を + 正確（せいかく／akurat）に + 報道する（ほうどうする／memberitakan）。",
+            "explanation": "は memperkenalkan media atau jurnalis. を menandai informasi yang diberitakan. 正確に（せいかくに／secara akurat） menerangkan cara penyampaian, sedangkan 報道する（ほうどうする／memberitakan） digunakan untuk menyampaikan berita kepada publik。",
             "sourcePhrase": "正確に報道する"
           }
         ]
@@ -29722,9 +29722,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "melakukan peliputan di lokasi",
-            "formula": "[Pelaku/topik] は + [Tempat/cara/sarana] で + 取材する。",
-            "explanation": "Partikel で menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 取材する di akhir.",
+            "title": "Melakukan peliputan di lokasi",
+            "formula": "[Jurnalis] は + 現場（げんば／lokasi kejadian）で + 取材する（しゅざいする／melakukan peliputan atau mencari informasi）。",
+            "explanation": "は memperkenalkan jurnalis. で menandai lokasi kegiatan peliputan. 取材する（しゅざいする／melakukan peliputan atau mencari informasi） digunakan untuk mengumpulkan informasi melalui wawancara dan pengamatan。",
             "sourcePhrase": "現場で取材する"
           }
         ]
@@ -29795,9 +29795,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menulis naskah",
-            "formula": "[Pelaku/topik] は + [Objek] を + 書く。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 書く di akhir.",
+            "title": "Menulis naskah",
+            "formula": "[Penulis/jurnalis] は + 原稿（げんこう／naskah atau manuskrip）を + 書く（かく／menulis）。",
+            "explanation": "は memperkenalkan orang yang menulis. を menandai naskah yang ditulis. 原稿（げんこう／naskah） dapat berupa tulisan untuk buku, artikel, pidato, atau siaran。",
             "sourcePhrase": "原稿を書く"
           }
         ]
@@ -29868,9 +29868,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "membaca majalah",
-            "formula": "[Pelaku/topik] は + [Objek] を + 読む。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 読む di akhir.",
+            "title": "Membaca majalah",
+            "formula": "[Pembaca] は + 雑誌（ざっし／majalah）を + 読む（よむ／membaca）。",
+            "explanation": "は memperkenalkan orang yang membaca. を menandai majalah yang dibaca. 読む（よむ／membaca） menjadi kata kerja utama。",
             "sourcePhrase": "雑誌を読む"
           }
         ]
@@ -29941,9 +29941,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "memuat artikel",
-            "formula": "[Pelaku/topik] は + [Objek] を + 掲載する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 掲載する di akhir.",
+            "title": "Memuat artikel",
+            "formula": "[Media/penerbit] は + 記事（きじ／artikel）を + 掲載する（けいさいする／memuat atau menerbitkan）。",
+            "explanation": "は memperkenalkan media atau penerbit. を menandai artikel yang dimuat. 掲載する（けいさいする／memuat atau menerbitkan） digunakan untuk menerbitkan tulisan atau gambar di media。",
             "sourcePhrase": "記事を掲載する"
           }
         ]
@@ -30014,9 +30014,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menyiarkan berita",
-            "formula": "[Pelaku/topik] は + [Objek] を + 放送する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 放送する di akhir.",
+            "title": "Menyiarkan berita",
+            "formula": "[Stasiun penyiaran/media] は + ニュース（berita）を + 放送する（ほうそうする／menyiarkan）。",
+            "explanation": "は memperkenalkan stasiun atau media penyiaran. を menandai berita yang disiarkan. 放送する（ほうそうする／menyiarkan） digunakan untuk menayangkan berita, acara, atau program melalui media penyiaran。",
             "sourcePhrase": "ニュースを放送する"
           }
         ]
@@ -30278,15 +30278,15 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan kegiatan yang dilakukan sebelum tindakan lain",
-            "formula": "[Kata kerja bentuk kamus] + 前に + [kegiatan berikutnya]。",
-            "explanation": "前に berarti 'sebelum'. Kata kerja sebelum 前に memakai bentuk kamus, lalu diikuti tindakan yang dilakukan setelahnya.",
+            "title": "Menyatakan hal yang dilakukan sebelum pemeriksaan dokter",
+            "formula": "[Pasien] は + 診察（しんさつ／pemeriksaan dokter）を + 受ける（うける／menjalani）前に + [Tindakan berikutnya]。",
+            "explanation": "診察を受ける berarti menjalani pemeriksaan dokter. 前に（まえに／sebelum） diletakkan setelah kata kerja bentuk kamus untuk menyatakan bahwa tindakan berikutnya dilakukan sebelum pemeriksaan tersebut。",
             "sourcePhrase": "診察を受ける前に"
           },
           {
-            "title": "Menyatakan tempat melakukan suatu tindakan",
-            "formula": "[Tempat] で + [Objek] を + [Kata kerja]。",
-            "explanation": "で menandai tempat berlangsungnya tindakan, sedangkan を menandai objek yang dikenai tindakan. Kata kerja diletakkan di akhir klausa.",
+            "title": "Menyatakan tempat menyerahkan kartu pasien",
+            "formula": "[Pasien] は + 受付（うけつけ／resepsionis atau loket pendaftaran）で + 診察券（しんさつけん／kartu pasien）を + 出す（だす／menyerahkan）。",
+            "explanation": "は memperkenalkan pasien. で menandai tempat tindakan dilakukan, yaitu loket pendaftaran. を menandai kartu pasien yang diserahkan, sedangkan 出す（だす／mengeluarkan atau menyerahkan） menjadi kata kerja utama。",
             "sourcePhrase": "受付で診察券を出す"
           }
         ]
@@ -30357,9 +30357,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "berkonsultasi dengan perawat",
-            "formula": "[Pelaku/topik] は + [Tempat/tujuan/target] に + 相談する。",
-            "explanation": "Partikel に menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 相談する di akhir.",
+            "title": "Berkonsultasi dengan perawat",
+            "formula": "[Pasien/keluarga] は + 看護師（かんごし／perawat）に + [Masalah atau gejala] を + 相談する（そうだんする／berkonsultasi）。",
+            "explanation": "は memperkenalkan orang yang meminta bantuan. に menandai perawat yang diajak berkonsultasi, sedangkan を menandai masalah atau gejala yang dibicarakan. 相談する（そうだんする／berkonsultasi） digunakan untuk meminta saran。",
             "sourcePhrase": "看護師に相談する"
           }
         ]
@@ -30430,9 +30430,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "dirawat inap selama tiga hari",
-            "formula": "[Keterangan waktu/tempat] + [Pelaku/topik] は + 入院する。",
-            "explanation": "入院する menjadi predikat utama. Tambahkan topik dan keterangan waktu atau tempat sesuai informasi yang ingin disampaikan.",
+            "title": "Menjalani rawat inap selama tiga hari",
+            "formula": "[Pasien] は + 三日間（みっかかん／selama tiga hari）+ 入院する（にゅういんする／menjalani rawat inap）。",
+            "explanation": "三日間（みっかかん／selama tiga hari） menyatakan durasi. 入院する（にゅういんする／menjalani rawat inap） berarti tinggal di rumah sakit untuk mendapatkan perawatan。",
             "sourcePhrase": "三日間入院する"
           }
         ]
@@ -30503,9 +30503,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "meresepkan obat",
-            "formula": "[Pelaku/topik] は + [Objek] を + 処方する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 処方する di akhir.",
+            "title": "Meresepkan obat",
+            "formula": "[Dokter] は + [Pasien] に + 薬（くすり／obat）を + 処方する（しょほうする／meresepkan）。",
+            "explanation": "は memperkenalkan dokter yang memberikan resep. に menandai pasien penerima resep, sedangkan を menandai obat yang diresepkan. 処方する（しょほうする／meresepkan） digunakan dalam konteks pelayanan medis。",
             "sourcePhrase": "薬を処方する"
           }
         ]
@@ -30576,9 +30576,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "mencegah penyakit infeksi",
-            "formula": "[Pelaku/topik] は + [Objek] を + 予防する。",
-            "explanation": "Partikel を menandai fungsi unsur sebelum kata kerja. Pilih kata atau frasa yang sesuai dengan fungsi tersebut, lalu letakkan kata kerja 予防する di akhir.",
+            "title": "Mencegah penyakit infeksi",
+            "formula": "[Pelaku/lembaga] は + 感染症（かんせんしょう／penyakit infeksi）を + 予防する（よぼうする／mencegah）。",
+            "explanation": "は memperkenalkan pihak yang melakukan pencegahan. を menandai penyakit yang dicegah. 予防する（よぼうする／mencegah） digunakan untuk tindakan pencegahan penyakit atau masalah kesehatan。",
             "sourcePhrase": "感染症を予防する"
           }
         ]
@@ -30649,9 +30649,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "menjalani pemeriksaan kesehatan setahun sekali",
-            "formula": "[Pelaku/topik] は + [Tujuan/target/tempat/penerima] に + [Objek] を + 受ける。",
-            "explanation": "に menandai sasaran, tujuan, atau tempat tujuan; を menandai objek yang dikenai tindakan.",
+            "title": "Menjalani pemeriksaan kesehatan setahun sekali",
+            "formula": "年（ねん／tahun）に一度（いちど／sekali）+ [Orang] は + 健康診断（けんこうしんだん／pemeriksaan kesehatan）を + 受ける（うける／menjalani）。",
+            "explanation": "年に一度（ねんにいちど／setahun sekali） menyatakan frekuensi. は memperkenalkan orang yang menjalani pemeriksaan, sedangkan を menandai pemeriksaan kesehatan yang dilakukan. 受ける（うける／menerima atau menjalani） digunakan untuk pemeriksaan atau layanan。",
             "sourcePhrase": "年に一度健康診断を受ける"
           }
         ]
@@ -30935,8 +30935,8 @@
         "sentencePatterns": [
           {
             "title": "Menggunakan sarana transportasi",
-            "formula": "[Pelaku/topik] は + [Sarana transportasi] を + 利用する。",
-            "explanation": "を menandai sarana transportasi yang digunakan. Kata kerja 利用する menyatakan penggunaan layanan atau fasilitas."
+            "formula": "[Pelaku] は + 交通機関（こうつうきかん／sarana transportasi）を + 利用する（りようする／menggunakan）。",
+            "explanation": "は memperkenalkan orang yang bepergian. を menandai sarana transportasi yang digunakan. 利用する（りようする／menggunakan atau memanfaatkan layanan） dapat dipakai untuk kereta, bus, dan fasilitas umum。"
           }
         ]
       },
@@ -30990,9 +30990,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan pekerjaan atau tempat bekerja",
-            "formula": "[Orang] は + [Pekerjaan] として + 働く。",
-            "explanation": "として menandai peran atau posisi yang dijalankan. Contoh: 運転手として働く berarti bekerja sebagai pengemudi."
+            "title": "Menyatakan pekerjaan sebagai pengemudi",
+            "formula": "[Orang] は + 運転手（うんてんしゅ／pengemudi）として + 働く（はたらく／bekerja）。",
+            "explanation": "は memperkenalkan orang yang menjalankan pekerjaan. として menandai peran atau profesi, sedangkan 働く（はたらく／bekerja） menjadi kata kerja utama. 運転手として働く berarti bekerja sebagai pengemudi。"
           }
         ]
       },
@@ -31046,9 +31046,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan perpindahan dari satu kendaraan ke kendaraan lain",
-            "formula": "[Kendaraan/jalur asal] から + [Kendaraan/jalur tujuan] に + 乗り換える。",
-            "explanation": "から menandai kendaraan atau jalur yang ditinggalkan, sedangkan に menandai kendaraan atau jalur yang digunakan setelah berpindah."
+            "title": "Menyatakan perpindahan kendaraan",
+            "formula": "[Penumpang] は + [Kendaraan/jalur asal] から + [Kendaraan/jalur tujuan] に + 乗り換える（のりかえる／berpindah atau berganti kendaraan）。",
+            "explanation": "は memperkenalkan penumpang. から menandai kendaraan atau jalur yang ditinggalkan, sedangkan に menandai kendaraan atau jalur yang digunakan setelah berpindah. 乗り換える（のりかえる／berganti kendaraan） digunakan untuk transit。"
           }
         ]
       },
@@ -31103,8 +31103,8 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan keterlambatan atau pembatalan layanan",
-            "formula": "[Kendaraan/layanan] が + 遅延する／運休する。",
-            "explanation": "が menandai layanan yang mengalami keadaan tersebut. 遅延する berarti terlambat, sedangkan 運休する berarti layanan dibatalkan atau dihentikan sementara."
+            "formula": "[Kendaraan/layanan] が + 遅延する（ちえんする／mengalami keterlambatan）／運休する（うんきゅうする／dihentikan atau dibatalkan）。",
+            "explanation": "が menandai layanan yang mengalami keadaan tersebut. 遅延する（ちえんする／mengalami keterlambatan） menyatakan layanan terlambat, sedangkan 運休する（うんきゅうする／dihentikan atau dibatalkan） menyatakan layanan tidak beroperasi。"
           }
         ]
       },
@@ -31158,9 +31158,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan kondisi layanan dan jenis kereta",
-            "formula": "[Kereta/layanan] が + 遅延する。／[Penumpang] は + [Jenis kereta] に + 乗る。",
-            "explanation": "が menandai layanan yang terlambat. に menandai kendaraan yang dinaiki, misalnya 特急に乗る."
+            "title": "Menyatakan naik kereta tertentu",
+            "formula": "[Penumpang] は + 特急（とっきゅう／kereta ekspres terbatas）に + 乗る（のる／naik）。",
+            "explanation": "は memperkenalkan penumpang. に menandai kendaraan yang dinaiki. 乗る（のる／naik） digunakan dengan partikel に untuk menyatakan menaiki kereta, bus, atau kendaraan lain。"
           }
         ]
       },
@@ -31214,9 +31214,9 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Mengirim barang menggunakan layanan tertentu",
-            "formula": "[Barang] を + [Layanan pengiriman] で + 送る。",
-            "explanation": "を menandai barang yang dikirim, sedangkan で menunjukkan sarana atau layanan yang digunakan."
+            "title": "Mengirim paket melalui layanan kurir",
+            "formula": "[Pengirim] は + 荷物（にもつ／paket atau barang bawaan）を + 宅配便（たくはいびん／layanan kurir）で + 送る（おくる／mengirim）。",
+            "explanation": "は memperkenalkan pengirim. を menandai paket yang dikirim, sedangkan で menandai sarana atau layanan pengiriman. 送る（おくる／mengirim） menjadi kata kerja utama。"
           }
         ]
       }
