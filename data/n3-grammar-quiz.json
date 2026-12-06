@@ -482,6 +482,20 @@
           "のに"
         ],
         "explanation": "忙しくても adalah bentuk kata sifat-い + ても. Artinya 'sesibuk apa pun, saya tetap menepati janji'."
+      },
+      {
+        "id": "b52-g17",
+        "type": "grammar",
+        "question": "～あまり（に） menyatakan akibat dari keadaan atau perasaan yang terlalu kuat. Lengkapi kalimat berikut.",
+        "sentence": "緊張の（ ___ ）、名前を言い間違えた。",
+        "answer": "あまり",
+        "options": [
+          "あまり",
+          "せいで",
+          "ついでに",
+          "代わりに"
+        ],
+        "explanation": "Kata benda + の + あまり menyatakan bahwa keadaan yang berlebihan menjadi penyebab suatu akibat. Di sini, karena terlalu gugup, pembicara sampai salah menyebut nama."
       }
     ]
   },
@@ -1304,16 +1318,16 @@
       {
         "id": "b56-g6",
         "type": "grammar",
-        "question": "場合 digunakan untuk menyebut kondisi atau situasi tertentu.",
-        "sentence": "雨が降った（ ___ ）、試合は中止になります。",
-        "answer": "場合は",
+        "question": "～たところで menyatakan bahwa sekalipun suatu tindakan dilakukan, hasilnya tetap tidak berubah. Lengkapi kalimat berikut.",
+        "sentence": "今さら謝った（ ___ ）、相手の気持ちは変わらない。",
+        "answer": "ところで",
         "options": [
+          "ところで",
           "場合は",
           "ついでに",
-          "あまり",
-          "ところで"
+          "うちに"
         ],
-        "explanation": "雨が降った場合は berarti 'jika hujan turun'. 場合 menekankan kondisi yang menjadi syarat."
+        "explanation": "Kata kerja bentuk-た + ところで berarti 'sekalipun ... tetap ...'. Di sini, meminta maaf sekarang tidak akan mengubah perasaan orang tersebut."
       },
       {
         "id": "b56-g7",
@@ -1388,16 +1402,16 @@
       {
         "id": "b56-g12",
         "type": "grammar",
-        "question": "場合 dipakai untuk menyebut kondisi tertentu yang menjadi dasar tindakan berikutnya.",
-        "sentence": "申込内容に変更がある（ ___ ）、事務局へ連絡してください。",
-        "answer": "場合は",
+        "question": "にしても dapat menyatakan 'sekalipun demikian／meskipun begitu'. Lengkapi kalimat berikut.",
+        "sentence": "彼が参加しないに（ ___ ）、会議は予定どおり行います。",
+        "answer": "しても",
         "options": [
-          "場合は",
-          "ついでに",
-          "結果",
-          "最中に"
+          "しても",
+          "つれて",
+          "よって",
+          "ついでに"
         ],
-        "explanation": "変更がある場合は berarti 'jika ada perubahan'. Bagian setelah 場合は menjelaskan tindakan yang perlu dilakukan dalam kondisi tersebut."
+        "explanation": "～にしても menyatakan konsesi: sekalipun dia tidak ikut, rapat tetap akan dilaksanakan sesuai jadwal."
       },
       {
         "id": "b56-g13",
@@ -1444,16 +1458,16 @@
       {
         "id": "b56-g16",
         "type": "grammar",
-        "question": "Pola つもりで dapat menyatakan niat atau anggapan yang menjadi dasar suatu tindakan. Lengkapi kalimat berikut.",
-        "sentence": "来年、日本へ留学する（ ___ ）、今から貯金している。",
-        "answer": "つもりで",
+        "question": "～たつもりだった menyatakan bahwa pembicara mengira suatu tindakan sudah dilakukan, tetapi kenyataannya berbeda. Lengkapi kalimat berikut.",
+        "sentence": "必要な書類は全部出した（ ___ ）だったが、一枚足りなかった。",
+        "answer": "つもり",
         "options": [
-          "つもりで",
-          "場合で",
-          "ことから",
-          "ところで"
+          "つもり",
+          "はず",
+          "ところ",
+          "ばかり"
         ],
-        "explanation": "Kata kerja bentuk kamus + つもりで menyatakan niat melakukan sesuatu. Kalimat ini berarti menabung dari sekarang dengan niat belajar di Jepang tahun depan."
+        "explanation": "V bentuk-た + つもりだった menunjukkan anggapan bahwa suatu tindakan sudah dilakukan. Dalam kalimat ini, pembicara mengira semua dokumen telah diserahkan, tetapi ternyata masih kurang satu."
       },
       {
         "id": "b56-g17",
