@@ -19886,45 +19886,45 @@
         ],
         "collocations": [
           {
-            "phrase": "心臓が動く",
+            "phrase": "<ruby>心臓<rt>しんぞう</rt></ruby>が<ruby>動<rt>うご</rt></ruby>く",
             "meaning": "jantung berdetak"
           },
           {
-            "phrase": "手術を受ける",
+            "phrase": "<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "menjalani operasi"
           },
           {
-            "phrase": "骨を丈夫にする",
+            "phrase": "<ruby>骨<rt>ほね</rt></ruby>を<ruby>丈夫<rt>じょうぶ</rt></ruby>にする",
             "meaning": "memperkuat tulang"
           },
           {
-            "phrase": "腹が痛む",
+            "phrase": "<ruby>腹<rt>はら</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>む",
             "meaning": "perut terasa sakit"
           },
           {
-            "phrase": "胸がいっぱいになる",
+            "phrase": "<ruby>胸<rt>むね</rt></ruby>がいっぱいになる",
             "meaning": "merasa sangat terharu"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>心臓<rt>しんぞう</rt></ruby>は休まずに、体全体へ血液を送っている。",
+            "kanji": "<ruby>心臓<rt>しんぞう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>まずに、<ruby>体全体<rt>からだぜんたい</rt></ruby>へ<ruby>血液<rt>けつえき</rt></ruby>を<ruby>送<rt>おく</rt></ruby>っている。",
             "translation": "Jantung terus mengirimkan darah ke seluruh tubuh tanpa berhenti."
           },
           {
-            "kanji": "<ruby>手術<rt>しゅじゅつ</rt></ruby>の前に、医師から説明を受けた。",
+            "kanji": "<ruby>手術<rt>しゅじゅつ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>医師<rt>いし</rt></ruby>から<ruby>説明<rt>せつめい</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた。",
             "translation": "Sebelum operasi, saya menerima penjelasan dari dokter."
           },
           {
-            "kanji": "<ruby>骨<rt>ほね</rt></ruby>を丈夫に保つために、毎日の食事に気をつけている。",
+            "kanji": "<ruby>骨<rt>ほね</rt></ruby>を<ruby>丈夫<rt>じょうぶ</rt></ruby>に<ruby>保<rt>たも</rt></ruby>つために、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>食事<rt>しょくじ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけている。",
             "translation": "Saya memperhatikan makanan sehari-hari untuk menjaga tulang tetap kuat."
           },
           {
-            "kanji": "食べすぎて、<ruby>腹<rt>はら</rt></ruby>が痛くなった。",
+            "kanji": "<ruby>食<rt>た</rt></ruby>べすぎて、<ruby>腹<rt>はら</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>くなった。",
             "translation": "Karena makan terlalu banyak, perut saya terasa sakit."
           },
           {
-            "kanji": "友人から温かい言葉をもらい、<ruby>胸<rt>むね</rt></ruby>がいっぱいになった。",
+            "kanji": "<ruby>友人<rt>ゆうじん</rt></ruby>から<ruby>温<rt>あたた</rt></ruby>かい<ruby>言葉<rt>ことば</rt></ruby>をもらい、<ruby>胸<rt>むね</rt></ruby>がいっぱいになった。",
             "translation": "Saya sangat terharu setelah menerima kata-kata hangat dari teman."
           }
         ],
@@ -19961,29 +19961,29 @@
         ],
         "collocations": [
           {
-            "phrase": "農家を営む",
+            "phrase": "<ruby>農家<rt>のうか</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む",
             "meaning": "menjalankan usaha pertanian"
           },
           {
-            "phrase": "農民が働く",
+            "phrase": "<ruby>農民<rt>のうみん</rt></ruby>が<ruby>働<rt>はたら</rt></ruby>く",
             "meaning": "para petani bekerja"
           },
           {
-            "phrase": "広い原が広がる",
+            "phrase": "<ruby>広<rt>ひろ</rt></ruby>い<ruby>原<rt>はら</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がる",
             "meaning": "hamparan padang yang luas terbentang"
           }
         ],
         "examples": [
           {
-            "kanji": "祖父母は小さな<ruby>農家<rt>のうか</rt></ruby>を営んでいる。",
+            "kanji": "<ruby>祖父母<rt>そふぼ</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さな<ruby>農家<rt>のうか</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>んでいる。",
             "translation": "Kakek dan nenek menjalankan usaha pertanian kecil."
           },
           {
-            "kanji": "この村では、多くの<ruby>農民<rt>のうみん</rt></ruby>が米や野菜を育てている。",
+            "kanji": "この<ruby>村<rt>むら</rt></ruby>では、<ruby>多<rt>おお</rt></ruby>くの<ruby>農民<rt>のうみん</rt></ruby>が<ruby>米<rt>こめ</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てている。",
             "translation": "Di desa ini, banyak petani menanam padi dan sayuran."
           },
           {
-            "kanji": "春になると、広い<ruby>原<rt>はら</rt></ruby>に草花が見られる。",
+            "kanji": "<ruby>春<rt>はる</rt></ruby>になると、<ruby>広<rt>ひろ</rt></ruby>い<ruby>原<rt>はら</rt></ruby>に<ruby>草花<rt>くさばな</rt></ruby>が<ruby>見<rt>み</rt></ruby>られる。",
             "translation": "Saat musim semi tiba, bunga-bunga liar dapat terlihat di padang yang luas."
           }
         ],
@@ -20019,53 +20019,53 @@
         ],
         "collocations": [
           {
-            "phrase": "湾の景色",
+            "phrase": "<ruby>湾<rt>わん</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>",
             "meaning": "pemandangan teluk"
           },
           {
-            "phrase": "灰が残る",
+            "phrase": "<ruby>灰<rt>はい</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>る",
             "meaning": "abu masih tersisa"
           },
           {
-            "phrase": "炎が上がる",
+            "phrase": "<ruby>炎<rt>ほのお</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる",
             "meaning": "nyala api membesar atau menjulang"
           },
           {
-            "phrase": "埃を払う",
+            "phrase": "<ruby>埃<rt>ほこり</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う",
             "meaning": "membersihkan debu"
           },
           {
-            "phrase": "木が燃える",
+            "phrase": "<ruby>木<rt>き</rt></ruby>が<ruby>燃<rt>も</rt></ruby>える",
             "meaning": "kayu terbakar"
           },
           {
-            "phrase": "鳥の羽",
+            "phrase": "<ruby>鳥<rt>とり</rt></ruby>の<ruby>羽<rt>はね</rt></ruby>",
             "meaning": "bulu burung"
           }
         ],
         "examples": [
           {
-            "kanji": "船は美しい<ruby>湾<rt>わん</rt></ruby>の中をゆっくり進んでいった。",
+            "kanji": "<ruby>船<rt>ふね</rt></ruby>は<ruby>美<rt>うつく</rt></ruby>しい<ruby>湾<rt>わん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>をゆっくり<ruby>進<rt>すす</rt></ruby>んでいった。",
             "translation": "Kapal itu bergerak perlahan di dalam teluk yang indah."
           },
           {
-            "kanji": "ストーブの近くに、少し<ruby>灰<rt>はい</rt></ruby>が残っていた。",
+            "kanji": "ストーブの<ruby>近<rt>ちか</rt></ruby>くに、<ruby>少<rt>すこ</rt></ruby>し<ruby>灰<rt>はい</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>っていた。",
             "translation": "Masih ada sedikit abu di dekat pemanas."
           },
           {
-            "kanji": "暖炉の<ruby>炎<rt>ほのお</rt></ruby>が部屋を明るくしている。",
+            "kanji": "<ruby>暖炉<rt>だんろ</rt></ruby>の<ruby>炎<rt>ほのお</rt></ruby>が<ruby>部屋<rt>へや</rt></ruby>を<ruby>明<rt>あか</rt></ruby>るくしている。",
             "translation": "Nyala api perapian menerangi ruangan."
           },
           {
-            "kanji": "机の上の<ruby>埃<rt>ほこり</rt></ruby>を布で拭いた。",
+            "kanji": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>あ</rt></ruby>の<ruby>埃<rt>ほこり</rt></ruby>を<ruby>布<rt>ぬの</rt></ruby>で<ruby>拭<rt>ふ</rt></ruby>いた。",
             "translation": "Saya mengelap debu di atas meja dengan kain."
           },
           {
-            "kanji": "乾いた葉が<ruby>燃<rt>も</rt></ruby>えて、煙が上がった。",
+            "kanji": "<ruby>乾<rt>かわ</rt></ruby>いた<ruby>葉<rt>は</rt></ruby>が<ruby>燃<rt>も</rt></ruby>えて、<ruby>煙<rt>けむり</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった。",
             "translation": "Daun-daun kering terbakar dan asap mengepul."
           },
           {
-            "kanji": "鳥の<ruby>羽<rt>はね</rt></ruby>が風に乗って、庭に落ちてきた。",
+            "kanji": "<ruby>鳥<rt>とり</rt></ruby>の<ruby>羽<rt>はね</rt></ruby>が<ruby>風<rt>かぜ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>って、<ruby>庭<rt>にわ</rt></ruby>に<ruby>落<rt>お</rt></ruby>ちてきた。",
             "translation": "Bulu burung terbawa angin dan jatuh ke taman."
           }
         ],
@@ -20107,69 +20107,69 @@
         ],
         "collocations": [
           {
-            "phrase": "料理を残す",
+            "phrase": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>残<rt>のこ</rt></ruby>す",
             "meaning": "menyisakan makanan"
           },
           {
-            "phrase": "車に乗せる",
+            "phrase": "<ruby>車<rt>くるま</rt></ruby>に<ruby>乗<rt>の</rt></ruby>せる",
             "meaning": "menaikkan seseorang ke mobil"
           },
           {
-            "phrase": "生活を支える",
+            "phrase": "<ruby>生活<rt>せいかつ</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>える",
             "meaning": "menopang kehidupan"
           },
           {
-            "phrase": "壁にポスターを張る",
+            "phrase": "<ruby>壁<rt>かべ</rt></ruby>にポスターを<ruby>張<rt>は</rt></ruby>る",
             "meaning": "menempelkan poster di dinding"
           },
           {
-            "phrase": "針に糸を通す",
+            "phrase": "<ruby>針<rt>はり</rt></ruby>に<ruby>糸<rt>いと</rt></ruby>を<ruby>通<rt>とお</rt></ruby>す",
             "meaning": "memasukkan benang ke jarum"
           },
           {
-            "phrase": "規則を破る",
+            "phrase": "<ruby>規則<rt>きそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>る",
             "meaning": "melanggar peraturan"
           },
           {
-            "phrase": "二つに分ける",
+            "phrase": "<ruby>二<rt>ふた</rt></ruby>つに<ruby>分<rt>わ</rt></ruby>ける",
             "meaning": "membagi menjadi dua"
           },
           {
-            "phrase": "卵を割る",
+            "phrase": "<ruby>卵<rt>たまご</rt></ruby>を<ruby>割<rt>わ</rt></ruby>る",
             "meaning": "memecahkan telur"
           }
         ],
         "examples": [
           {
-            "kanji": "料理を少し<ruby>残<rt>のこ</rt></ruby>して、後で食べることにした。",
+            "kanji": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>少<rt>すこ</rt></ruby>し<ruby>残<rt>のこ</rt></ruby>して、<ruby>後<rt>あと</rt></ruby>で<ruby>食<rt>た</rt></ruby>べることにした。",
             "translation": "Saya memutuskan untuk menyisakan sedikit makanan dan memakannya nanti."
           },
           {
-            "kanji": "運転手は子供を車に<ruby>乗<rt>の</rt></ruby>せた。",
+            "kanji": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>は<ruby>子供<rt>こども</rt></ruby>を<ruby>車<rt>くるま</rt></ruby>に<ruby>乗<rt>の</rt></ruby>せた。",
             "translation": "Pengemudi itu menaikkan anak tersebut ke mobil."
           },
           {
-            "kanji": "古い橋を太い柱が<ruby>支<rt>ささ</rt></ruby>えている。",
+            "kanji": "<ruby>古<rt>ふる</rt></ruby>い<ruby>橋<rt>はし</rt></ruby>を<ruby>太<rt>ふと</rt></ruby>い<ruby>柱<rt>はしら</rt></ruby>が<ruby>支<rt>ささ</rt></ruby>えている。",
             "translation": "Jembatan tua itu ditopang oleh tiang-tiang yang tebal."
           },
           {
-            "kanji": "壁に新しいポスターを<ruby>張<rt>は</rt></ruby>った。",
+            "kanji": "<ruby>壁<rt>かべ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しいポスターを<ruby>張<rt>は</rt></ruby>った。",
             "translation": "Saya menempelkan poster baru di dinding."
           },
           {
-            "kanji": "母は<ruby>針<rt>はり</rt></ruby>に糸を通して、ボタンを直した。",
+            "kanji": "<ruby>母<rt>はは</rt></ruby>は<ruby>針<rt>はり</rt></ruby>に<ruby>糸<rt>いと</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して、ボタンを<ruby>直<rt>なお</rt></ruby>した。",
             "translation": "Ibu memasukkan benang ke jarum lalu memperbaiki kancing."
           },
           {
-            "kanji": "規則を<ruby>破<rt>やぶ</rt></ruby>ると、ほかの人に迷惑がかかる。",
+            "kanji": "<ruby>規則<rt>きそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>ると、ほかの<ruby>人<rt>ひと</rt></ruby>に<ruby>迷惑<rt>めいわく</rt></ruby>がかかる。",
             "translation": "Jika melanggar peraturan, orang lain juga akan dirugikan."
           },
           {
-            "kanji": "大きな仕事を三つに<ruby>分<rt>わ</rt></ruby>けて、順番に進めた。",
+            "kanji": "<ruby>大<rt>おお</rt></ruby>きな<ruby>仕事<rt>しごと</rt></ruby>を<ruby>三<rt>み</rt></ruby>つに<ruby>分<rt>わ</rt></ruby>けて、<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>進<rt>すす</rt></ruby>めた。",
             "translation": "Saya membagi pekerjaan besar menjadi tiga bagian dan mengerjakannya secara berurutan."
           },
           {
-            "kanji": "卵をボウルに<ruby>割<rt>わ</rt></ruby>って、よく混ぜた。",
+            "kanji": "<ruby>卵<rt>たまご</rt></ruby>をボウルに<ruby>割<rt>わ</rt></ruby>って、よく<ruby>混<rt>ま</rt></ruby>ぜた。",
             "translation": "Saya memecahkan telur ke dalam mangkuk lalu mengaduknya hingga rata."
           }
         ],
@@ -20212,45 +20212,45 @@
         ],
         "collocations": [
           {
-            "phrase": "優しく微笑む",
+            "phrase": "<ruby>優<rt>やさ</rt></ruby>しく<ruby>微笑<rt>ほほえ</rt></ruby>む",
             "meaning": "tersenyum dengan lembut"
           },
           {
-            "phrase": "誇りを持つ",
+            "phrase": "<ruby>誇<rt>ほこ</rt></ruby>りを<ruby>持<rt>も</rt></ruby>つ",
             "meaning": "memiliki rasa bangga"
           },
           {
-            "phrase": "喜びを感じる",
+            "phrase": "<ruby>喜<rt>よろこ</rt></ruby>びを<ruby>感<rt>かん</rt></ruby>じる",
             "meaning": "merasakan kegembiraan"
           },
           {
-            "phrase": "別れを惜しむ",
+            "phrase": "<ruby>別<rt>わか</rt></ruby>れを<ruby>惜<rt>お</rt></ruby>しむ",
             "meaning": "merasa berat berpisah"
           },
           {
-            "phrase": "愉快な出来事",
+            "phrase": "<ruby>愉快<rt>ゆかい</rt></ruby>な<ruby>出来事<rt>できごと</rt></ruby>",
             "meaning": "peristiwa yang menyenangkan"
           }
         ],
         "examples": [
           {
-            "kanji": "彼女は私の話を聞いて、優しく<ruby>微笑<rt>ほほえ</rt></ruby>んだ。",
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>優<rt>やさ</rt></ruby>しく<ruby>微笑<rt>ほほえ</rt></ruby>んだ。",
             "translation": "Dia tersenyum lembut setelah mendengarkan cerita saya."
           },
           {
-            "kanji": "地域の伝統を守ることは、私たちの<ruby>誇<rt>ほこ</rt></ruby>りだ。",
+            "kanji": "<ruby>地域<rt>ちいき</rt></ruby>の<ruby>伝統<rt>でんとう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることは、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>誇<rt>ほこ</rt></ruby>りだ。",
             "translation": "Menjaga tradisi daerah merupakan kebanggaan kami."
           },
           {
-            "kanji": "合格の知らせを聞いたとき、大きな<ruby>喜<rt>よろこ</rt></ruby>びを感じた。",
+            "kanji": "<ruby>合格<rt>ごうかく</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせを<ruby>聞<rt>き</rt></ruby>いたとき、<ruby>大<rt>おお</rt></ruby>きな<ruby>喜<rt>よろこ</rt></ruby>びを<ruby>感<rt>かん</rt></ruby>じた。",
             "translation": "Saat mendengar kabar kelulusan, saya merasakan kegembiraan yang besar."
           },
           {
-            "kanji": "駅で友人との<ruby>別<rt>わか</rt></ruby>れを惜しんだ。",
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>で<ruby>友人<rt>ゆうじん</rt></ruby>との<ruby>別<rt>わか</rt></ruby>れを<ruby>惜<rt>お</rt></ruby>しんだ。",
             "translation": "Saya merasa berat berpisah dengan teman di stasiun."
           },
           {
-            "kanji": "旅行中に、<ruby>愉快<rt>ゆかい</rt></ruby>な出来事がたくさんあった。",
+            "kanji": "<ruby>旅行中<rt>りょこうちゅう</rt></ruby>に、<ruby>愉快<rt>ゆかい</rt></ruby>な<ruby>出来事<rt>できごと</rt></ruby>がたくさんあった。",
             "translation": "Selama perjalanan, ada banyak kejadian yang menyenangkan."
           }
         ],
@@ -20287,29 +20287,29 @@
         ],
         "collocations": [
           {
-            "phrase": "悪口を言う",
+            "phrase": "<ruby>悪口<rt>わるくち</rt></ruby>を<ruby>言<rt>い</rt></ruby>う",
             "meaning": "mengucapkan hinaan; membicarakan keburukan seseorang"
           },
           {
-            "phrase": "論争が続く",
+            "phrase": "<ruby>論争<rt>ろんそう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く",
             "meaning": "perdebatan terus berlangsung"
           },
           {
-            "phrase": "流行に遅れる",
+            "phrase": "<ruby>流行<rt>りゅうこう</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れる",
             "meaning": "tertinggal dari tren"
           }
         ],
         "examples": [
           {
-            "kanji": "人の<ruby>悪口<rt>わるくち</rt></ruby>を言うのはよくない。",
+            "kanji": "<ruby>人<rt>ひと</rt></ruby>の<ruby>悪口<rt>わるくち</rt></ruby>を<ruby>言<rt>い</rt></ruby>うのはよくない。",
             "translation": "Tidak baik mengucapkan hinaan tentang orang lain."
           },
           {
-            "kanji": "二つの意見の違いから、長い<ruby>論争<rt>ろんそう</rt></ruby>が続いた。",
+            "kanji": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>意見<rt>いけん</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いから、<ruby>長<rt>なが</rt></ruby>い<ruby>論争<rt>ろんそう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いた。",
             "translation": "Karena perbedaan dua pendapat, perdebatan panjang terus berlangsung."
           },
           {
-            "kanji": "最近、この形のかばんが若者の間で<ruby>流行<rt>りゅうこう</rt></ruby>している。",
+            "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、この<ruby>形<rt>かたち</rt></ruby>のかばんが<ruby>若者<rt>わかもの</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で<ruby>流行<rt>りゅうこう</rt></ruby>している。",
             "translation": "Akhir-akhir ini, tas dengan model ini sedang populer di kalangan anak muda."
           }
         ],
