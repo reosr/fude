@@ -6174,7 +6174,7 @@
           }
         ],
         "mistakes": [
-          "Jangan menambahkan は setelah こそ pada posisi yang sama: ✕ 今度こそは (dapat muncul dalam penggunaan tertentu, tetapi pola dasarnya cukup 今度こそ).",
+          "は／が boleh ditambahkan setelah こそ untuk memberi penekanan tambahan: 今度こそは／彼こそが。Bentuk tanpa は／が juga benar.",
           "Jangan menerjemahkan こそ sebagai “juga” secara otomatis."
         ],
         "examples": [
@@ -7540,7 +7540,7 @@
             "id": "Saya mulai menabung dari sekarang dengan niat belajar di Jepang tahun depan."
           },
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>になったつもりで、<ruby>子供<rt>こども</rt></ruby>たちに<ruby>説明<rt>せつめい</rt></ruby>した。",
+            "kanji": "<ruby>自分<rt>じぶん</rt></ruby>が<ruby>先生<rt>せんせい</rt></ruby>になったつもりで、<ruby>子供<rt>こども</rt></ruby>たちに<ruby>説明<rt>せつめい</rt></ruby>した。",
             "id": "Dia menjelaskan kepada anak-anak seolah-olah dirinya seorang guru."
           },
           {
@@ -7667,9 +7667,9 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-て + ごらん — cobalah ...",
-        "formula": "[Kata Kerja bentuk-て] + ごらん。<br>Bentuk lebih halus: ～てごらんなさい。",
+        "formula": "[Kata Kerja bentuk-て] + ごらん。<br>Bentuk yang lebih tegas: ～てごらんなさい（lebih bernada perintah; sering digunakan oleh orang yang lebih tua/atasan kepada yang lebih muda/bawahan）。",
         "meaning": "cobalah ...; coba lakukan ...",
-        "explanation": "Pola ini digunakan untuk mendorong seseorang mencoba melakukan sesuatu. Biasanya terdengar akrab dan sering dipakai oleh orang yang lebih tua kepada anak, guru kepada murid dalam suasana santai, atau di antara orang yang dekat. Karena dapat terdengar seperti memberi instruksi dari posisi lebih tinggi, hindari memakainya kepada atasan atau orang yang belum akrab.",
+        "explanation": "Pola ini digunakan untuk mendorong seseorang mencoba melakukan sesuatu. Biasanya terdengar akrab dan sering dipakai oleh orang yang lebih tua kepada anak, guru kepada murid dalam suasana santai, atau di antara orang yang dekat. Bentuk ～てごらんなさい lebih tegas dan dapat terdengar seperti perintah dari posisi lebih tinggi. Hindari memakai ～てごらん／～てごらんなさい kepada atasan atau orang yang belum akrab.",
         "nuance": "Ajakan atau saran untuk mencoba sendiri, bukan perintah resmi.",
         "memo": "ごらん berasal dari bentuk hormat dari 見る, tetapi dalam pola ini berfungsi sebagai ungkapan ajakan untuk mencoba.",
         "register": "Akrab dan cenderung informal.",
@@ -9147,12 +9147,12 @@
             "id": "Nasi yang baru matang memang enak, ya."
           },
           {
-            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>焼<rt>や</rt></ruby>きたてのパンが<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>並<rt>なら</rt></ruby>ぶ。",
-            "id": "Di toko ini, roti yang baru dipanggang dijajakan setiap pagi."
+            "kanji": "<ruby>揚<rt>あ</rt></ruby>げたての<ruby>天<rt>てん</rt></ruby>ぷらは、<ruby>衣<rt>ころも</rt></ruby>がさくさくしている。",
+            "id": "Tempura yang baru digoreng memiliki lapisan luar yang renyah."
           },
           {
-            "kanji": "<ruby>炊<rt>た</rt></ruby>きたてのご<ruby>飯<rt>はん</rt></ruby>は、いい<ruby>香<rt>かお</rt></ruby>りがする。",
-            "id": "Nasi yang baru matang memiliki aroma yang harum."
+            "kanji": "できたての<ruby>料理<rt>りょうり</rt></ruby>をテーブルに<ruby>運<rt>はこ</rt></ruby>びました。",
+            "id": "Saya membawa hidangan yang baru selesai dibuat ke meja."
           }
         ]
       },
@@ -9184,8 +9184,8 @@
             "id": "Saat masih pelajar, saya dahulu sering berbincang dengan teman sampai larut malam."
           },
           {
-            "kanji": "<ruby>学生時代<rt>がくせいじだい</rt></ruby>は、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>夜遅<rt>よるおそ</rt></ruby>くまで<ruby>話<rt>はな</rt></ruby>したものです。",
-            "id": "Dulu semasa menjadi siswa, saya sering berbincang dengan teman sampai larut malam."
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>のころ、<ruby>夏休<rt>なつやす</rt></ruby>みになると<ruby>祖父母<rt>そふぼ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>へ<ruby>遊<rt>あそ</rt></ruby>びに<ruby>行<rt>い</rt></ruby>ったものです。",
+            "id": "Waktu kecil, setiap liburan musim panas saya sering pergi bermain ke rumah kakek-nenek."
           },
           {
             "kanji": "<ruby>子供<rt>こども</rt></ruby>のころは、<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>毎日<rt>まいにち</rt></ruby><ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>遠<rt>とお</rt></ruby>くまで<ruby>出<rt>で</rt></ruby>かけたものだ。",
@@ -9854,7 +9854,7 @@
       {
         "level": "N3",
         "pattern": "いくら + Kalimat bentuk-て + も — sebanyak atau sekeras apa pun ..., tetap ...",
-        "formula": "いくら + [Kata Kerja bentuk-て] + も。<br>いくら説明しても、分かってもらえない。",
+        "formula": "いくら + [Kata Kerja bentuk-て] + も。<br>いくら + [Kata Sifat-い bentuk-くて] + も。<br>いくら + [Kata Sifat-な／Kata Benda] + でも。",
         "meaning": "betapapun; seberapa banyak/sekeras apa pun ...",
         "explanation": "Pola ini menyatakan bahwa hasil tidak berubah meskipun tingkat, jumlah, atau usaha ditingkatkan. Sering digunakan untuk menekankan bahwa sesuatu tetap terjadi atau tidak terjadi dalam kondisi apa pun.",
         "nuance": "いくら sering menekankan jumlah atau usaha; bagian setelah ても menunjukkan hasil yang tetap.",
@@ -10002,7 +10002,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な bentuk-で + たまらない — sangat ...; tak tertahankan",
-        "formula": "[Bentuk-て] + たまらない。<br>会いたくてたまらない。<br>暑くてたまらない。",
+        "formula": "[Kata Kerja bentuk-て／bentuk-たい menjadi たくて] + たまらない。<br>[Kata Sifat-い bentuk-くて] + たまらない。<br>[Kata Sifat-な] + で + たまらない。",
         "meaning": "sangat ...; terasa begitu kuat sampai sulit ditahan",
         "explanation": "Pola ini menyatakan perasaan, keinginan, atau sensasi yang sangat kuat dan sulit dikendalikan. Sering digunakan dengan rasa ingin bertemu, penasaran, khawatir, haus, atau panas.",
         "nuance": "Lebih kuat dan emosional daripada sekadar ～たい atau ～ている.",
@@ -10027,8 +10027,8 @@
             "id": "Saya sangat khawatir dengan hasil ujian."
           },
           {
-            "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>が<ruby>気<rt>き</rt></ruby>になってたまらない。",
-            "id": "Saya sangat penasaran dan tidak bisa berhenti memikirkan hasil ujian."
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>作品<rt>さくひん</rt></ruby>の<ruby>続<rt>つづ</rt></ruby>きが<ruby>気<rt>き</rt></ruby>になってたまらない。",
+            "id": "Saya sangat penasaran dengan kelanjutan karya baru itu."
           },
           {
             "kanji": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>故郷<rt>こきょう</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>りたくてたまらない。",
@@ -10056,8 +10056,8 @@
         ],
         "examples": [
           {
-            "kanji": "この<ruby>薬<rt>くすり</rt></ruby>は<ruby>三時間<rt>さんじかん</rt></ruby>ごとに<ruby>飲<rt>の</rt></ruby>んでください。",
-            "id": "Silakan minum obat ini setiap tiga jam."
+            "kanji": "この<ruby>機械<rt>きかい</rt></ruby>は<ruby>三時間<rt>さんじかん</rt></ruby>ごとに<ruby>点検<rt>てんけん</rt></ruby>してください。",
+            "id": "Mesin ini harap diperiksa setiap tiga jam."
           },
           {
             "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>ごとに<ruby>規則<rt>きそく</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>います。",
@@ -10327,8 +10327,8 @@
             "id": "Di daerah ini, hujan sering turun dari sekitar Juni hingga Juli."
           },
           {
-            "kanji": "<ruby>北海道<rt>ほっかいどう</rt></ruby>では、<ruby>夕方<rt>ゆうがた</rt></ruby>から<ruby>夜<rt>よる</rt></ruby>にかけて<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>予報<rt>よほう</rt></ruby>です。",
-            "id": "Di Hokkaido, diperkirakan salju akan turun dari sore hingga malam."
+            "kanji": "<ruby>朝<rt>あさ</rt></ruby>から<ruby>昼<rt>ひる</rt></ruby>にかけて、<ruby>気温<rt>きおん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がるそうです。",
+            "id": "Kabarnya, suhu akan meningkat dari pagi hingga sekitar siang."
           }
         ]
       },
@@ -10360,8 +10360,8 @@
             "id": "Semua orang, termasuk guru sebagai salah satu pihak utama, mengikuti rapat."
           },
           {
-            "kanji": "<ruby>京都<rt>きょうと</rt></ruby>をはじめ、<ruby>日本<rt>にほん</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>町<rt>まち</rt></ruby>には<ruby>古<rt>ふる</rt></ruby>い<ruby>寺<rt>てら</rt></ruby>があります。",
-            "id": "Di banyak kota Jepang, termasuk Kyoto, terdapat kuil-kuil tua."
+            "kanji": "この<ruby>大学<rt>だいがく</rt></ruby>では、<ruby>留学生<rt>りゅうがくせい</rt></ruby>をはじめ、さまざまな<ruby>学生<rt>がくせい</rt></ruby>が<ruby>地域<rt>ちいき</rt></ruby>の<ruby>活動<rt>かつどう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>している。",
+            "id": "Di universitas ini, beragam mahasiswa, termasuk mahasiswa asing, berpartisipasi dalam kegiatan setempat."
           },
           {
             "kanji": "<ruby>社長<rt>しゃちょう</rt></ruby>をはじめ、<ruby>社員<rt>しゃいん</rt></ruby><ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>清掃活動<rt>せいそうかつどう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>した。",
@@ -10572,7 +10572,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda／Kata Kerja bentuk kamus + 途中で — di tengah ...; sebelum selesai ...",
-        "formula": "[Kata Benda の／Kata Kerja bentuk kamus] + 途中で。<br>帰る途中で／会議の途中で。",
+        "formula": "[Kata Benda] + の + 途中で。<br>[Kata Kerja bentuk kamus／bentuk-ている] + 途中で。",
         "meaning": "di tengah perjalanan/proses; ketika ... belum selesai",
         "explanation": "途中で menunjukkan bahwa sesuatu terjadi ketika suatu perjalanan, pekerjaan, kegiatan, atau proses masih berlangsung dan belum mencapai akhir.",
         "nuance": "Menekankan bahwa kejadian berlangsung di tengah proses, bukan setelah selesai.",
@@ -10597,8 +10597,8 @@
             "id": "Di tengah rapat, listrik tiba-tiba padam."
           },
           {
-            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>急<rt>きゅう</rt></ruby>に<ruby>停電<rt>ていでん</rt></ruby>した。",
-            "id": "Di tengah rapat, tiba-tiba listrik padam."
+            "kanji": "レポートを<ruby>書<rt>か</rt></ruby>いている<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>友達<rt>ともだち</rt></ruby>から<ruby>電話<rt>でんわ</rt></ruby>がかかってきた。",
+            "id": "Saat sedang menulis laporan, teman menelepon."
           },
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>へ<ruby>向<rt>む</rt></ruby>かう<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>昔<rt>むかし</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>った。",
