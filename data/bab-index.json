@@ -434,5 +434,35 @@
     "level": "N3",
     "title": "Layanan Kesehatan dan Perawatan Medis",
     "chapterNumber": 31
+  },
+  {
+    "bab": 82,
+    "level": "N3",
+    "title": "Transportasi, Perjalanan, dan Logistik",
+    "chapterNumber": 32
+  },
+  {
+    "bab": 83,
+    "level": "N3",
+    "title": "Administrasi Publik, Dokumen, dan Kependudukan",
+    "chapterNumber": 33
+  },
+  {
+    "bab": 84,
+    "level": "N3",
+    "title": "Industri Manufaktur dan Proses Produksi",
+    "chapterNumber": 34
+  },
+  {
+    "bab": 85,
+    "level": "N3",
+    "title": "Dunia Kerja dan Ketenagakerjaan",
+    "chapterNumber": 35
+  },
+  {
+    "bab": 86,
+    "level": "N3",
+    "title": "Pariwisata, Penginapan, dan Perjalanan Wisata",
+    "chapterNumber": 36
   }
 ]
