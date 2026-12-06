@@ -21168,49 +21168,49 @@
         ],
         "collocations": [
           {
-            "phrase": "画面を確認する",
+            "phrase": "<ruby>画面<rt>がめん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
             "meaning": "memeriksa tampilan layar"
           },
           {
-            "phrase": "電池が切れる",
+            "phrase": "<ruby>電池<rt>でんち</rt></ruby>が<ruby>切<rt>き</rt></ruby>れる",
             "meaning": "baterai habis"
           },
           {
-            "phrase": "便利な機能",
+            "phrase": "<ruby>便利<rt>べんり</rt></ruby>な<ruby>機能<rt>きのう</rt></ruby>",
             "meaning": "fitur yang praktis"
           },
           {
-            "phrase": "設定を変える",
+            "phrase": "<ruby>設定<rt>せってい</rt></ruby>を<ruby>変<rt>か</rt></ruby>える",
             "meaning": "mengubah pengaturan"
           },
           {
-            "phrase": "電源を入れる／切る",
+            "phrase": "<ruby>電源<rt>でんげん</rt></ruby>を<ruby>入<rt>い</rt></ruby>れる／<ruby>切<rt>き</rt></ruby>る",
             "meaning": "menyalakan atau mematikan daya"
           },
           {
-            "phrase": "新しい機種",
+            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>機種<rt>きしゅ</rt></ruby>",
             "meaning": "model perangkat baru"
           }
         ],
         "examples": [
           {
-            "kanji": "この<ruby>機種<rt>きしゅ</rt></ruby>には、便利な<ruby>機能<rt>きのう</rt></ruby>がいくつもあります。",
+            "kanji": "この<ruby>機種<rt>きしゅ</rt></ruby>には、<ruby>便利<rt>べんり</rt></ruby>な<ruby>機能<rt>きのう</rt></ruby>がいくつもあります。",
             "translation": "Model ini memiliki beberapa fitur yang praktis."
           },
           {
-            "kanji": "スマートフォンの<ruby>画面<rt>がめん</rt></ruby>が暗いときは、<ruby>設定<rt>せってい</rt></ruby>を確認してください。",
+            "kanji": "スマートフォンの<ruby>画面<rt>がめん</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>いときは、<ruby>設定<rt>せってい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
             "translation": "Saat layar ponsel pintar terlihat gelap, periksalah pengaturannya."
           },
           {
-            "kanji": "外出中に<ruby>電池<rt>でんち</rt></ruby>が切れて、連絡できなくなりました。",
+            "kanji": "<ruby>外出中<rt>がいしゅつちゅう</rt></ruby>に<ruby>電池<rt>でんち</rt></ruby>が<ruby>切<rt>き</rt></ruby>れて、<ruby>連絡<rt>れんらく</rt></ruby>できなくなりました。",
             "translation": "Baterai habis saat saya berada di luar sehingga saya tidak bisa menghubungi siapa pun."
           },
           {
-            "kanji": "使わないときは、<ruby>電源<rt>でんげん</rt></ruby>を切っておきましょう。",
+            "kanji": "<ruby>使<rt>つか</rt></ruby>わないときは、<ruby>電源<rt>でんげん</rt></ruby>を<ruby>切<rt>き</rt></ruby>っておきましょう。",
             "translation": "Saat tidak digunakan, sebaiknya matikan dayanya."
           },
           {
-            "kanji": "画面の明るさは、設定から変えられます。",
+            "kanji": "<ruby>画面<rt>がめん</rt></ruby>の<ruby>明<rt>あか</rt></ruby>るさは、<ruby>設定<rt>せってい</rt></ruby>から<ruby>変<rt>か</rt></ruby>えられます。",
             "translation": "Kecerahan layar dapat diubah melalui pengaturan."
           }
         ],
@@ -21250,49 +21250,49 @@
         ],
         "collocations": [
           {
-            "phrase": "通信が不安定になる",
+            "phrase": "<ruby>通信<rt>つうしん</rt></ruby>が<ruby>不安定<rt>ふあんてい</rt></ruby>になる",
             "meaning": "komunikasi menjadi tidak stabil"
           },
           {
-            "phrase": "電波が弱い",
+            "phrase": "<ruby>電波<rt>でんぱ</rt></ruby>が<ruby>弱<rt>よわ</rt></ruby>い",
             "meaning": "sinyalnya lemah"
           },
           {
-            "phrase": "端末を操作する",
+            "phrase": "<ruby>端末<rt>たんまつ</rt></ruby>を<ruby>操作<rt>そうさ</rt></ruby>する",
             "meaning": "mengoperasikan perangkat pengguna"
           },
           {
-            "phrase": "機器を接続する",
+            "phrase": "<ruby>機器<rt>きき</rt></ruby>を<ruby>接続<rt>せつぞく</rt></ruby>する",
             "meaning": "menghubungkan perangkat"
           },
           {
-            "phrase": "パソコンに接続する",
+            "phrase": "パソコンに<ruby>接続<rt>せつぞく</rt></ruby>する",
             "meaning": "menyambungkan ke komputer"
           },
           {
-            "phrase": "スマートフォンを充電する",
+            "phrase": "スマートフォンを<ruby>充電<rt>じゅうでん</rt></ruby>する",
             "meaning": "mengisi daya ponsel pintar"
           }
         ],
         "examples": [
           {
-            "kanji": "山間部では<ruby>電波<rt>でんぱ</rt></ruby>が弱く、<ruby>通信<rt>つうしん</rt></ruby>が不安定になることがあります。",
+            "kanji": "<ruby>山間部<rt>さんかんぶ</rt></ruby>では<ruby>電波<rt>でんぱ</rt></ruby>が<ruby>弱<rt>よわ</rt></ruby>く、<ruby>通信<rt>つうしん</rt></ruby>が<ruby>不安定<rt>ふあんてい</rt></ruby>になることがあります。",
             "translation": "Di daerah pegunungan, sinyal bisa lemah dan komunikasi terkadang menjadi tidak stabil."
           },
           {
-            "kanji": "この<ruby>端末<rt>たんまつ</rt></ruby>をパソコンに<ruby>接続<rt>せつぞく</rt></ruby>すると、データを送れます。",
+            "kanji": "この<ruby>端末<rt>たんまつ</rt></ruby>をパソコンに<ruby>接続<rt>せつぞく</rt></ruby>すると、データを<ruby>送<rt>おく</rt></ruby>れます。",
             "translation": "Dengan menghubungkan perangkat ini ke komputer, data dapat dikirim."
           },
           {
-            "kanji": "外出する前に、スマートフォンを<ruby>充電<rt>じゅうでん</rt></ruby>しておいてください。",
+            "kanji": "<ruby>外出<rt>がいしゅつ</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、スマートフォンを<ruby>充電<rt>じゅうでん</rt></ruby>しておいてください。",
             "translation": "Sebelum pergi, pastikan ponsel pintar sudah diisi dayanya."
           },
           {
-            "kanji": "この<ruby>機器<rt>きき</rt></ruby>は、複数の端末と接続できます。",
+            "kanji": "この<ruby>機器<rt>きき</rt></ruby>は、<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>端末<rt>たんまつ</rt></ruby>と<ruby>接続<rt>せつぞく</rt></ruby>できます。",
             "translation": "Perangkat ini dapat dihubungkan dengan beberapa terminal."
           },
           {
-            "kanji": "通信機器を使う場所によって、電波の強さが変わります。",
+            "kanji": "<ruby>通信機器<rt>つうしんきき</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>場所<rt>ばしょ</rt></ruby>によって、<ruby>電波<rt>でんぱ</rt></ruby>の<ruby>強<rt>つよ</rt></ruby>さが<ruby>変<rt>か</rt></ruby>わります。",
             "translation": "Kekuatan sinyal berubah bergantung pada tempat perangkat komunikasi digunakan."
           }
         ],
@@ -21330,41 +21330,41 @@
         ],
         "collocations": [
           {
-            "phrase": "機器が故障する",
+            "phrase": "<ruby>機器<rt>きき</rt></ruby>が<ruby>故障<rt>こしょう</rt></ruby>する",
             "meaning": "perangkat mengalami kerusakan"
           },
           {
-            "phrase": "修理に出す",
+            "phrase": "<ruby>修理<rt>しゅうり</rt></ruby>に<ruby>出<rt>だ</rt></ruby>す",
             "meaning": "membawa barang untuk diperbaiki"
           },
           {
-            "phrase": "カメラを取り付ける",
+            "phrase": "カメラを<ruby>取<rt>と</rt></ruby>り<ruby>付<rt>つ</rt></ruby>ける",
             "meaning": "memasang kamera"
           },
           {
-            "phrase": "ケーブルを取り外す",
+            "phrase": "ケーブルを<ruby>取<rt>と</rt></ruby>り<ruby>外<rt>はず</rt></ruby>す",
             "meaning": "melepas kabel"
           },
           {
-            "phrase": "故障の原因",
+            "phrase": "<ruby>故障<rt>こしょう</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>",
             "meaning": "penyebab kerusakan"
           }
         ],
         "examples": [
           {
-            "kanji": "プリンターが<ruby>故障<rt>こしょう</rt></ruby>したので、<ruby>修理<rt>しゅうり</rt></ruby>に出しました。",
+            "kanji": "プリンターが<ruby>故障<rt>こしょう</rt></ruby>したので、<ruby>修理<rt>しゅうり</rt></ruby>に<ruby>出<rt>だ</rt></ruby>しました。",
             "translation": "Karena printer rusak, saya membawanya untuk diperbaiki."
           },
           {
-            "kanji": "新しいカメラを壁に<ruby>取り付<rt>とりつ</rt></ruby>けました。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しいカメラを<ruby>壁<rt>かべ</rt></ruby>に<ruby>取<rt>と</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けました。",
             "translation": "Saya memasang kamera baru di dinding."
           },
           {
-            "kanji": "作業が終わったら、ケーブルを<ruby>取り外<rt>とりはず</rt></ruby>してください。",
+            "kanji": "<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったら、ケーブルを<ruby>取<rt>と</rt></ruby>り<ruby>外<rt>はず</rt></ruby>してください。",
             "translation": "Setelah pekerjaan selesai, silakan lepaskan kabelnya."
           },
           {
-            "kanji": "<ruby>故障<rt>こしょう</rt></ruby>の原因を調べてから、修理の方法を決めます。",
+            "kanji": "<ruby>故障<rt>こしょう</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べてから、<ruby>修理<rt>しゅうり</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>決<rt>き</rt></ruby>めます。",
             "translation": "Setelah memeriksa penyebab kerusakan, kami akan menentukan cara memperbaikinya."
           }
         ],
@@ -21400,53 +21400,53 @@
         ],
         "collocations": [
           {
-            "phrase": "情報を検索する",
+            "phrase": "<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>検索<rt>けんさく</rt></ruby>する",
             "meaning": "mencari informasi"
           },
           {
-            "phrase": "名前を入力する",
+            "phrase": "<ruby>名前<rt>なまえ</rt></ruby>を<ruby>入力<rt>にゅうりょく</rt></ruby>する",
             "meaning": "memasukkan nama"
           },
           {
-            "phrase": "資料を共有する",
+            "phrase": "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>する",
             "meaning": "membagikan dokumen"
           },
           {
-            "phrase": "ファイルを送信する",
+            "phrase": "ファイルを<ruby>送信<rt>そうしん</rt></ruby>する",
             "meaning": "mengirim berkas"
           },
           {
-            "phrase": "メッセージを受信する",
+            "phrase": "メッセージを<ruby>受信<rt>じゅしん</rt></ruby>する",
             "meaning": "menerima pesan"
           },
           {
-            "phrase": "データを削除する",
+            "phrase": "データを<ruby>削除<rt>さくじょ</rt></ruby>する",
             "meaning": "menghapus data"
           }
         ],
         "examples": [
           {
-            "kanji": "必要な情報を<ruby>検索<rt>けんさく</rt></ruby>して、結果をチームで<ruby>共有<rt>きょうゆう</rt></ruby>しました。",
+            "kanji": "<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>検索<rt>けんさく</rt></ruby>して、<ruby>結果<rt>けっか</rt></ruby>をチームで<ruby>共有<rt>きょうゆう</rt></ruby>しました。",
             "translation": "Saya mencari informasi yang diperlukan, lalu membagikan hasilnya kepada tim."
           },
           {
-            "kanji": "申込フォームに名前と住所を<ruby>入力<rt>にゅうりょく</rt></ruby>してください。",
+            "kanji": "<ruby>申込<rt>もうしこみ</rt></ruby>フォームに<ruby>名前<rt>なまえ</rt></ruby>と<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>入力<rt>にゅうりょく</rt></ruby>してください。",
             "translation": "Silakan masukkan nama dan alamat ke formulir pendaftaran."
           },
           {
-            "kanji": "会議の資料をチーム全員と共有しました。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>をチーム<ruby>全員<rt>ぜんいん</rt></ruby>と<ruby>共有<rt>きょうゆう</rt></ruby>しました。",
             "translation": "Saya membagikan dokumen rapat kepada seluruh anggota tim."
           },
           {
-            "kanji": "完成したファイルを担当者に<ruby>送信<rt>そうしん</rt></ruby>しました。",
+            "kanji": "<ruby>完成<rt>かんせい</rt></ruby>したファイルを<ruby>担当者<rt>たんとうしゃ</rt></ruby>に<ruby>送信<rt>そうしん</rt></ruby>しました。",
             "translation": "Saya mengirim berkas yang sudah selesai kepada petugas yang bertanggung jawab."
           },
           {
-            "kanji": "<ruby>受信<rt>じゅしん</rt></ruby>したメッセージを確認してから返信してください。",
+            "kanji": "<ruby>受信<rt>じゅしん</rt></ruby>したメッセージを<ruby>確認<rt>かくにん</rt></ruby>してから<ruby>返信<rt>へんしん</rt></ruby>してください。",
             "translation": "Setelah memeriksa pesan yang diterima, silakan balas."
           },
           {
-            "kanji": "不要なデータを<ruby>削除<rt>さくじょ</rt></ruby>すると、空き容量を増やせます。",
+            "kanji": "<ruby>不要<rt>ふよう</rt></ruby>なデータを<ruby>削除<rt>さくじょ</rt></ruby>すると、<ruby>空<rt>あ</rt></ruby>き<ruby>容量<rt>ようりょう</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やせます。",
             "translation": "Dengan menghapus data yang tidak diperlukan, ruang penyimpanan kosong dapat bertambah."
           }
         ],
@@ -21486,41 +21486,41 @@
         ],
         "collocations": [
           {
-            "phrase": "映像を見る",
+            "phrase": "<ruby>映像<rt>えいぞう</rt></ruby>を<ruby>見<rt>み</rt></ruby>る",
             "meaning": "menonton video"
           },
           {
-            "phrase": "画質がよい",
+            "phrase": "<ruby>画質<rt>がしつ</rt></ruby>がよい",
             "meaning": "kualitas gambarnya bagus"
           },
           {
-            "phrase": "音声を再生する",
+            "phrase": "<ruby>音声<rt>おんせい</rt></ruby>を<ruby>再生<rt>さいせい</rt></ruby>する",
             "meaning": "memutar audio"
           },
           {
-            "phrase": "会話を録音する",
+            "phrase": "<ruby>会話<rt>かいわ</rt></ruby>を<ruby>録音<rt>ろくおん</rt></ruby>する",
             "meaning": "merekam percakapan"
           },
           {
-            "phrase": "試合を録画する",
+            "phrase": "<ruby>試合<rt>しあい</rt></ruby>を<ruby>録画<rt>ろくが</rt></ruby>する",
             "meaning": "merekam pertandingan"
           }
         ],
         "examples": [
           {
-            "kanji": "この<ruby>映像<rt>えいぞう</rt></ruby>は<ruby>画質<rt>がしつ</rt></ruby>がよく、細かいところまではっきり見えます。",
+            "kanji": "この<ruby>映像<rt>えいぞう</rt></ruby>は<ruby>画質<rt>がしつ</rt></ruby>がよく、<ruby>細<rt>こま</rt></ruby>かいところまではっきり<ruby>見<rt>み</rt></ruby>えます。",
             "translation": "Video ini memiliki kualitas gambar yang baik sehingga detail kecil terlihat jelas."
           },
           {
-            "kanji": "会議の内容を<ruby>録音<rt>ろくおん</rt></ruby>して、あとで聞き直しました。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>を<ruby>録音<rt>ろくおん</rt></ruby>して、あとで<ruby>聞<rt>き</rt></ruby>き<ruby>直<rt>なお</rt></ruby>ました。",
             "translation": "Saya merekam isi rapat dan mendengarkannya kembali nanti."
           },
           {
-            "kanji": "旅行中の様子を<ruby>録画<rt>ろくが</rt></ruby>して、家族に送りました。",
+            "kanji": "<ruby>旅行中<rt>りょこうちゅう</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>録画<rt>ろくが</rt></ruby>して、<ruby>家族<rt>かぞく</rt></ruby>に<ruby>送<rt>おく</rt></ruby>りました。",
             "translation": "Saya merekam kegiatan selama perjalanan dan mengirim videonya kepada keluarga."
           },
           {
-            "kanji": "録音した<ruby>音声<rt>おんせい</rt></ruby>を<ruby>再生<rt>さいせい</rt></ruby>して、内容を確認しました。",
+            "kanji": "<ruby>録音<rt>ろくおん</rt></ruby>した<ruby>音声<rt>おんせい</rt></ruby>を<ruby>再生<rt>さいせい</rt></ruby>して、<ruby>内容<rt>ないよう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
             "translation": "Saya memutar audio yang direkam untuk memeriksa isinya."
           }
         ],
@@ -21556,41 +21556,41 @@
         ],
         "collocations": [
           {
-            "phrase": "パソコンを起動する",
+            "phrase": "パソコンを<ruby>起動<rt>きどう</rt></ruby>する",
             "meaning": "menyalakan komputer"
           },
           {
-            "phrase": "アプリを起動する",
+            "phrase": "アプリを<ruby>起動<rt>きどう</rt></ruby>する",
             "meaning": "menjalankan aplikasi"
           },
           {
-            "phrase": "機械を停止する",
+            "phrase": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>停止<rt>ていし</rt></ruby>する",
             "meaning": "menghentikan mesin"
           },
           {
-            "phrase": "一時的に停止する",
+            "phrase": "<ruby>一時的<rt>いちじてき</rt></ruby>に<ruby>停止<rt>ていし</rt></ruby>する",
             "meaning": "menghentikan untuk sementara"
           },
           {
-            "phrase": "再起動する",
+            "phrase": "<ruby>再起動<rt>さいきどう</rt></ruby>する",
             "meaning": "memulai ulang perangkat"
           }
         ],
         "examples": [
           {
-            "kanji": "作業を始める前に、パソコンを<ruby>起動<rt>きどう</rt></ruby>してください。",
+            "kanji": "<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、パソコンを<ruby>起動<rt>きどう</rt></ruby>してください。",
             "translation": "Sebelum mulai bekerja, silakan nyalakan komputer."
           },
           {
-            "kanji": "点検中は、安全のために機械を<ruby>停止<rt>ていし</rt></ruby>します。",
+            "kanji": "<ruby>点検中<rt>てんけんちゅう</rt></ruby>は、<ruby>安全<rt>あんぜん</rt></ruby>のために<ruby>機械<rt>きかい</rt></ruby>を<ruby>停止<rt>ていし</rt></ruby>します。",
             "translation": "Selama pemeriksaan, mesin dihentikan demi keselamatan."
           },
           {
-            "kanji": "アプリが起動しないときは、端末を再起動してみてください。",
+            "kanji": "アプリが<ruby>起動<rt>きどう</rt></ruby>しないときは、<ruby>端末<rt>たんまつ</rt></ruby>を<ruby>再起動<rt>さいきどう</rt></ruby>してみてください。",
             "translation": "Jika aplikasi tidak berjalan, cobalah memulai ulang perangkat."
           },
           {
-            "kanji": "更新中は、電源を切らないでください。",
+            "kanji": "<ruby>更新中<rt>こうしんちゅう</rt></ruby>は、<ruby>電源<rt>でんげん</rt></ruby>を<ruby>切<rt>き</rt></ruby>らないでください。",
             "translation": "Jangan matikan daya saat pembaruan sedang berlangsung."
           }
         ],
