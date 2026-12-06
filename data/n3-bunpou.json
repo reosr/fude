@@ -24022,5 +24022,610 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 23,
+    "level": "N3",
+    "title": "Kosakata N3 15: Perangkat Digital, Komunikasi, dan Media",
+    "tips": "Bab ini membahas perangkat digital, pengaturan, sinyal, pertukaran data, dan media. Perhatikan perbedaan <b>送信する</b> (mengirim data) dan <b>受信する</b> (menerima data), serta <b>録音する</b> (merekam suara) dan <b>録画する</b> (merekam video). <b>起動する</b> berarti menjalankan perangkat atau aplikasi, sedangkan <b>停止する</b> berarti menghentikan operasinya.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "画面",
+        "kana": "がめん",
+        "romaji": "gamen",
+        "meaning": "layar; tampilan layar"
+      },
+      {
+        "kanji": "電池",
+        "kana": "でんち",
+        "romaji": "denchi",
+        "meaning": "baterai"
+      },
+      {
+        "kanji": "機能",
+        "kana": "きのう",
+        "romaji": "kinou",
+        "meaning": "fungsi; fitur"
+      },
+      {
+        "kanji": "設定",
+        "kana": "せってい",
+        "romaji": "settei",
+        "meaning": "pengaturan; setelan"
+      },
+      {
+        "kanji": "通信",
+        "kana": "つうしん",
+        "romaji": "tsuushin",
+        "meaning": "komunikasi; transmisi data"
+      },
+      {
+        "kanji": "電波",
+        "kana": "でんぱ",
+        "romaji": "denpa",
+        "meaning": "gelombang radio; sinyal"
+      },
+      {
+        "kanji": "端末",
+        "kana": "たんまつ",
+        "romaji": "tanmatsu",
+        "meaning": "terminal; perangkat pengguna"
+      },
+      {
+        "kanji": "機器",
+        "kana": "きき",
+        "romaji": "kiki",
+        "meaning": "peralatan; perangkat"
+      },
+      {
+        "kanji": "故障",
+        "kana": "こしょう",
+        "romaji": "koshou",
+        "meaning": "kerusakan; malafungsi"
+      },
+      {
+        "kanji": "修理",
+        "kana": "しゅうり",
+        "romaji": "shuuri",
+        "meaning": "perbaikan"
+      },
+      {
+        "kanji": "映像",
+        "kana": "えいぞう",
+        "romaji": "eizou",
+        "meaning": "gambar bergerak; video"
+      },
+      {
+        "kanji": "音声",
+        "kana": "おんせい",
+        "romaji": "onsei",
+        "meaning": "suara; audio"
+      },
+      {
+        "kanji": "画質",
+        "kana": "がしつ",
+        "romaji": "gashitsu",
+        "meaning": "kualitas gambar"
+      },
+      {
+        "kanji": "電源",
+        "kana": "でんげん",
+        "romaji": "dengen",
+        "meaning": "sumber daya listrik; daya perangkat"
+      },
+      {
+        "kanji": "機種",
+        "kana": "きしゅ",
+        "romaji": "kishu",
+        "meaning": "jenis atau model perangkat"
+      },
+      {
+        "kanji": "共有する",
+        "kana": "きょうゆうする",
+        "romaji": "kyouyuu suru",
+        "meaning": "berbagi; menggunakan bersama"
+      },
+      {
+        "kanji": "送信する",
+        "kana": "そうしんする",
+        "romaji": "soushin suru",
+        "meaning": "mengirimkan data atau pesan"
+      },
+      {
+        "kanji": "受信する",
+        "kana": "じゅしんする",
+        "romaji": "jushin suru",
+        "meaning": "menerima data atau pesan"
+      },
+      {
+        "kanji": "起動する",
+        "kana": "きどうする",
+        "romaji": "kidou suru",
+        "meaning": "menyalakan; menjalankan perangkat atau aplikasi"
+      },
+      {
+        "kanji": "停止する",
+        "kana": "ていしする",
+        "romaji": "teishi suru",
+        "meaning": "menghentikan; menonaktifkan sementara"
+      },
+      {
+        "kanji": "再生する",
+        "kana": "さいせいする",
+        "romaji": "saisei suru",
+        "meaning": "memutar kembali audio atau video"
+      },
+      {
+        "kanji": "録音する",
+        "kana": "ろくおんする",
+        "romaji": "rokuon suru",
+        "meaning": "merekam suara"
+      },
+      {
+        "kanji": "録画する",
+        "kana": "ろくがする",
+        "romaji": "rokuga suru",
+        "meaning": "merekam video"
+      },
+      {
+        "kanji": "取り付ける",
+        "kana": "とりつける",
+        "romaji": "toritsukeru",
+        "meaning": "memasang; menempelkan perangkat"
+      },
+      {
+        "kanji": "取り外す",
+        "kana": "とりはずす",
+        "romaji": "torihazusu",
+        "meaning": "melepas; mencopot perangkat"
+      },
+      {
+        "kanji": "接続する",
+        "kana": "せつぞくする",
+        "romaji": "setsuzoku suru",
+        "meaning": "menghubungkan; menyambungkan"
+      },
+      {
+        "kanji": "削除する",
+        "kana": "さくじょする",
+        "romaji": "sakujo suru",
+        "meaning": "menghapus data atau berkas"
+      },
+      {
+        "kanji": "検索する",
+        "kana": "けんさくする",
+        "romaji": "kensaku suru",
+        "meaning": "mencari informasi atau data"
+      },
+      {
+        "kanji": "入力する",
+        "kana": "にゅうりょくする",
+        "romaji": "nyuuryoku suru",
+        "meaning": "memasukkan data; menginput"
+      },
+      {
+        "kanji": "充電する",
+        "kana": "じゅうでんする",
+        "romaji": "juuden suru",
+        "meaning": "mengisi daya baterai"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Layar, baterai, dan pengaturan perangkat",
+        "explanation": "Kelompok ini digunakan untuk menjelaskan tampilan dan fungsi perangkat elektronik, kondisi baterai, serta pengaturan yang dapat diubah pengguna. 機種 merujuk pada model perangkat, sedangkan 機能 menjelaskan hal yang dapat dilakukan perangkat tersebut.",
+        "focusWords": [
+          "画面",
+          "電池",
+          "機能",
+          "設定",
+          "電源",
+          "機種"
+        ],
+        "collocations": [
+          {
+            "phrase": "画面を確認する",
+            "meaning": "memeriksa tampilan layar"
+          },
+          {
+            "phrase": "電池が切れる",
+            "meaning": "baterai habis"
+          },
+          {
+            "phrase": "便利な機能",
+            "meaning": "fitur yang praktis"
+          },
+          {
+            "phrase": "設定を変える",
+            "meaning": "mengubah pengaturan"
+          },
+          {
+            "phrase": "電源を入れる／切る",
+            "meaning": "menyalakan atau mematikan daya"
+          },
+          {
+            "phrase": "新しい機種",
+            "meaning": "model perangkat baru"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>機種<rt>きしゅ</rt></ruby>には、便利な<ruby>機能<rt>きのう</rt></ruby>がいくつもあります。",
+            "translation": "Model ini memiliki beberapa fitur yang praktis."
+          },
+          {
+            "kanji": "スマートフォンの<ruby>画面<rt>がめん</rt></ruby>が暗いときは、<ruby>設定<rt>せってい</rt></ruby>を確認してください。",
+            "translation": "Saat layar ponsel pintar terlihat gelap, periksalah pengaturannya."
+          },
+          {
+            "kanji": "外出中に<ruby>電池<rt>でんち</rt></ruby>が切れて、連絡できなくなりました。",
+            "translation": "Baterai habis saat saya berada di luar sehingga saya tidak bisa menghubungi siapa pun."
+          },
+          {
+            "kanji": "使わないときは、<ruby>電源<rt>でんげん</rt></ruby>を切っておきましょう。",
+            "translation": "Saat tidak digunakan, sebaiknya matikan dayanya."
+          },
+          {
+            "kanji": "画面の明るさは、設定から変えられます。",
+            "translation": "Kecerahan layar dapat diubah melalui pengaturan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "機種 dan 機能",
+            "text": "機種（きしゅ）adalah jenis atau model perangkat tertentu. 機能（きのう）adalah fungsi atau fitur yang tersedia pada perangkat itu."
+          },
+          {
+            "title": "電池 dan 電源",
+            "text": "電池（でんち）adalah baterai yang menyimpan energi. 電源（でんげん）merujuk pada sumber daya atau daya yang mengoperasikan perangkat."
+          },
+          {
+            "title": "設定",
+            "text": "設定（せってい）adalah pengaturan yang dapat diubah, misalnya kecerahan layar, bahasa, atau jaringan."
+          }
+        ]
+      },
+      {
+        "title": "Sinyal, komunikasi, dan koneksi",
+        "explanation": "Kosakata ini digunakan ketika membicarakan komunikasi digital, sinyal, dan hubungan antarperangkat. 電波 menunjukkan gelombang atau sinyal radio, sedangkan 通信 merujuk pada proses pertukaran informasi.",
+        "focusWords": [
+          "通信",
+          "電波",
+          "端末",
+          "機器",
+          "接続する",
+          "充電する"
+        ],
+        "collocations": [
+          {
+            "phrase": "通信が不安定になる",
+            "meaning": "komunikasi menjadi tidak stabil"
+          },
+          {
+            "phrase": "電波が弱い",
+            "meaning": "sinyalnya lemah"
+          },
+          {
+            "phrase": "端末を操作する",
+            "meaning": "mengoperasikan perangkat pengguna"
+          },
+          {
+            "phrase": "機器を接続する",
+            "meaning": "menghubungkan perangkat"
+          },
+          {
+            "phrase": "パソコンに接続する",
+            "meaning": "menyambungkan ke komputer"
+          },
+          {
+            "phrase": "スマートフォンを充電する",
+            "meaning": "mengisi daya ponsel pintar"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "山間部では<ruby>電波<rt>でんぱ</rt></ruby>が弱く、<ruby>通信<rt>つうしん</rt></ruby>が不安定になることがあります。",
+            "translation": "Di daerah pegunungan, sinyal bisa lemah dan komunikasi terkadang menjadi tidak stabil."
+          },
+          {
+            "kanji": "この<ruby>端末<rt>たんまつ</rt></ruby>をパソコンに<ruby>接続<rt>せつぞく</rt></ruby>すると、データを送れます。",
+            "translation": "Dengan menghubungkan perangkat ini ke komputer, data dapat dikirim."
+          },
+          {
+            "kanji": "外出する前に、スマートフォンを<ruby>充電<rt>じゅうでん</rt></ruby>しておいてください。",
+            "translation": "Sebelum pergi, pastikan ponsel pintar sudah diisi dayanya."
+          },
+          {
+            "kanji": "この<ruby>機器<rt>きき</rt></ruby>は、複数の端末と接続できます。",
+            "translation": "Perangkat ini dapat dihubungkan dengan beberapa terminal."
+          },
+          {
+            "kanji": "通信機器を使う場所によって、電波の強さが変わります。",
+            "translation": "Kekuatan sinyal berubah bergantung pada tempat perangkat komunikasi digunakan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "通信 dan 電波",
+            "text": "通信（つうしん）adalah kegiatan atau proses mengirim dan menerima informasi. 電波（でんぱ）adalah gelombang radio yang digunakan untuk komunikasi nirkabel."
+          },
+          {
+            "title": "端末 dan 機器",
+            "text": "端末（たんまつ）sering merujuk pada perangkat yang digunakan pengguna, seperti ponsel atau komputer. 機器（きき）adalah istilah umum untuk peralatan atau perangkat."
+          },
+          {
+            "title": "接続する",
+            "text": "接続する（せつぞくする）berarti menghubungkan dua perangkat atau sistem. Pola yang umum adalah AをBに接続する."
+          }
+        ]
+      },
+      {
+        "title": "Kerusakan, perbaikan, dan pemasangan",
+        "explanation": "Kelompok ini digunakan ketika menjelaskan kondisi perangkat yang bermasalah serta tindakan memperbaiki, memasang, atau melepas suatu komponen. 故障 adalah keadaan ketika perangkat tidak bekerja sebagaimana mestinya, sedangkan 修理 adalah tindakan memperbaikinya.",
+        "focusWords": [
+          "故障",
+          "修理",
+          "取り付ける",
+          "取り外す"
+        ],
+        "collocations": [
+          {
+            "phrase": "機器が故障する",
+            "meaning": "perangkat mengalami kerusakan"
+          },
+          {
+            "phrase": "修理に出す",
+            "meaning": "membawa barang untuk diperbaiki"
+          },
+          {
+            "phrase": "カメラを取り付ける",
+            "meaning": "memasang kamera"
+          },
+          {
+            "phrase": "ケーブルを取り外す",
+            "meaning": "melepas kabel"
+          },
+          {
+            "phrase": "故障の原因",
+            "meaning": "penyebab kerusakan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "プリンターが<ruby>故障<rt>こしょう</rt></ruby>したので、<ruby>修理<rt>しゅうり</rt></ruby>に出しました。",
+            "translation": "Karena printer rusak, saya membawanya untuk diperbaiki."
+          },
+          {
+            "kanji": "新しいカメラを壁に<ruby>取り付<rt>とりつ</rt></ruby>けました。",
+            "translation": "Saya memasang kamera baru di dinding."
+          },
+          {
+            "kanji": "作業が終わったら、ケーブルを<ruby>取り外<rt>とりはず</rt></ruby>してください。",
+            "translation": "Setelah pekerjaan selesai, silakan lepaskan kabelnya."
+          },
+          {
+            "kanji": "<ruby>故障<rt>こしょう</rt></ruby>の原因を調べてから、修理の方法を決めます。",
+            "translation": "Setelah memeriksa penyebab kerusakan, kami akan menentukan cara memperbaikinya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "故障 dan 修理",
+            "text": "故障（こしょう）menunjukkan kondisi perangkat yang rusak atau tidak berfungsi. 修理（しゅうり）adalah tindakan memperbaiki perangkat tersebut."
+          },
+          {
+            "title": "取り付ける dan 取り外す",
+            "text": "取り付ける（とりつける）berarti memasang sesuatu pada tempatnya. 取り外す（とりはずす）berarti melepaskan sesuatu yang sebelumnya terpasang."
+          }
+        ]
+      },
+      {
+        "title": "Pencarian, input, dan pertukaran data",
+        "explanation": "Kosakata ini digunakan ketika mencari, memasukkan, menghapus, dan membagikan informasi secara digital. 送信する dan 受信する menjelaskan dua arah pertukaran data: pihak pengirim dan pihak penerima.",
+        "focusWords": [
+          "共有する",
+          "送信する",
+          "受信する",
+          "削除する",
+          "検索する",
+          "入力する"
+        ],
+        "collocations": [
+          {
+            "phrase": "情報を検索する",
+            "meaning": "mencari informasi"
+          },
+          {
+            "phrase": "名前を入力する",
+            "meaning": "memasukkan nama"
+          },
+          {
+            "phrase": "資料を共有する",
+            "meaning": "membagikan dokumen"
+          },
+          {
+            "phrase": "ファイルを送信する",
+            "meaning": "mengirim berkas"
+          },
+          {
+            "phrase": "メッセージを受信する",
+            "meaning": "menerima pesan"
+          },
+          {
+            "phrase": "データを削除する",
+            "meaning": "menghapus data"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "必要な情報を<ruby>検索<rt>けんさく</rt></ruby>して、結果をチームで<ruby>共有<rt>きょうゆう</rt></ruby>しました。",
+            "translation": "Saya mencari informasi yang diperlukan, lalu membagikan hasilnya kepada tim."
+          },
+          {
+            "kanji": "申込フォームに名前と住所を<ruby>入力<rt>にゅうりょく</rt></ruby>してください。",
+            "translation": "Silakan masukkan nama dan alamat ke formulir pendaftaran."
+          },
+          {
+            "kanji": "会議の資料をチーム全員と共有しました。",
+            "translation": "Saya membagikan dokumen rapat kepada seluruh anggota tim."
+          },
+          {
+            "kanji": "完成したファイルを担当者に<ruby>送信<rt>そうしん</rt></ruby>しました。",
+            "translation": "Saya mengirim berkas yang sudah selesai kepada petugas yang bertanggung jawab."
+          },
+          {
+            "kanji": "<ruby>受信<rt>じゅしん</rt></ruby>したメッセージを確認してから返信してください。",
+            "translation": "Setelah memeriksa pesan yang diterima, silakan balas."
+          },
+          {
+            "kanji": "不要なデータを<ruby>削除<rt>さくじょ</rt></ruby>すると、空き容量を増やせます。",
+            "translation": "Dengan menghapus data yang tidak diperlukan, ruang penyimpanan kosong dapat bertambah."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "送信する dan 受信する",
+            "text": "送信する（そうしんする）berarti mengirim informasi dari perangkat atau pihak pengirim. 受信する（じゅしんする）berarti menerima informasi pada perangkat atau pihak penerima."
+          },
+          {
+            "title": "検索する dan 入力する",
+            "text": "検索する（けんさくする）adalah mencari informasi atau data. 入力する（にゅうりょくする）adalah memasukkan teks, angka, atau data ke dalam sistem."
+          },
+          {
+            "title": "共有する dan 削除する",
+            "text": "共有する（きょうゆうする）berarti membagikan atau menggunakan sesuatu secara bersama. 削除する（さくじょする）berarti menghapus data atau berkas."
+          }
+        ]
+      },
+      {
+        "title": "Audio, video, dan kualitas media",
+        "explanation": "Kelompok ini digunakan ketika membicarakan media digital. 映像 berarti gambar bergerak atau video, 音声 berarti suara, sedangkan 画質 menjelaskan tingkat kejernihan gambar. 録音 dan 録画 dibedakan berdasarkan jenis rekaman yang dibuat.",
+        "focusWords": [
+          "映像",
+          "音声",
+          "画質",
+          "再生する",
+          "録音する",
+          "録画する"
+        ],
+        "collocations": [
+          {
+            "phrase": "映像を見る",
+            "meaning": "menonton video"
+          },
+          {
+            "phrase": "画質がよい",
+            "meaning": "kualitas gambarnya bagus"
+          },
+          {
+            "phrase": "音声を再生する",
+            "meaning": "memutar audio"
+          },
+          {
+            "phrase": "会話を録音する",
+            "meaning": "merekam percakapan"
+          },
+          {
+            "phrase": "試合を録画する",
+            "meaning": "merekam pertandingan"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>映像<rt>えいぞう</rt></ruby>は<ruby>画質<rt>がしつ</rt></ruby>がよく、細かいところまではっきり見えます。",
+            "translation": "Video ini memiliki kualitas gambar yang baik sehingga detail kecil terlihat jelas."
+          },
+          {
+            "kanji": "会議の内容を<ruby>録音<rt>ろくおん</rt></ruby>して、あとで聞き直しました。",
+            "translation": "Saya merekam isi rapat dan mendengarkannya kembali nanti."
+          },
+          {
+            "kanji": "旅行中の様子を<ruby>録画<rt>ろくが</rt></ruby>して、家族に送りました。",
+            "translation": "Saya merekam kegiatan selama perjalanan dan mengirim videonya kepada keluarga."
+          },
+          {
+            "kanji": "録音した<ruby>音声<rt>おんせい</rt></ruby>を<ruby>再生<rt>さいせい</rt></ruby>して、内容を確認しました。",
+            "translation": "Saya memutar audio yang direkam untuk memeriksa isinya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "映像 dan 音声",
+            "text": "映像（えいぞう）merujuk pada gambar bergerak atau bagian visual dari video. 音声（おんせい）merujuk pada suara atau audio."
+          },
+          {
+            "title": "録音する dan 録画する",
+            "text": "録音する（ろくおんする）digunakan untuk merekam suara. 録画する（ろくがする）digunakan untuk merekam gambar bergerak atau video."
+          },
+          {
+            "title": "再生する",
+            "text": "再生する（さいせいする）berarti memutar kembali rekaman audio atau video agar dapat didengarkan atau ditonton."
+          }
+        ]
+      },
+      {
+        "title": "Menjalankan dan menghentikan perangkat",
+        "explanation": "Kedua kata kerja ini sering muncul dalam petunjuk penggunaan perangkat dan perangkat lunak. 起動する berarti memulai operasi perangkat atau aplikasi, sedangkan 停止する berarti menghentikan operasinya.",
+        "focusWords": [
+          "起動する",
+          "停止する"
+        ],
+        "collocations": [
+          {
+            "phrase": "パソコンを起動する",
+            "meaning": "menyalakan komputer"
+          },
+          {
+            "phrase": "アプリを起動する",
+            "meaning": "menjalankan aplikasi"
+          },
+          {
+            "phrase": "機械を停止する",
+            "meaning": "menghentikan mesin"
+          },
+          {
+            "phrase": "一時的に停止する",
+            "meaning": "menghentikan untuk sementara"
+          },
+          {
+            "phrase": "再起動する",
+            "meaning": "memulai ulang perangkat"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "作業を始める前に、パソコンを<ruby>起動<rt>きどう</rt></ruby>してください。",
+            "translation": "Sebelum mulai bekerja, silakan nyalakan komputer."
+          },
+          {
+            "kanji": "点検中は、安全のために機械を<ruby>停止<rt>ていし</rt></ruby>します。",
+            "translation": "Selama pemeriksaan, mesin dihentikan demi keselamatan."
+          },
+          {
+            "kanji": "アプリが起動しないときは、端末を再起動してみてください。",
+            "translation": "Jika aplikasi tidak berjalan, cobalah memulai ulang perangkat."
+          },
+          {
+            "kanji": "更新中は、電源を切らないでください。",
+            "translation": "Jangan matikan daya saat pembaruan sedang berlangsung."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "起動する",
+            "text": "起動する（きどうする）digunakan untuk memulai operasi komputer, ponsel, aplikasi, atau sistem."
+          },
+          {
+            "title": "停止する",
+            "text": "停止する（ていしする）berarti menghentikan operasi atau gerakan. Kata ini sering digunakan dalam instruksi teknis dan pengumuman."
+          },
+          {
+            "title": "再起動する",
+            "text": "再起動する（さいきどうする）berarti memulai ulang perangkat atau sistem setelah sebelumnya berjalan."
+          }
+        ]
+      }
+    ]
   }
 ]
