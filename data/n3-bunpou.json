@@ -2092,43 +2092,47 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk-た／Kata Benda の + あまり — terlalu ... sehingga ...",
-        "formula": "[Kata Kerja bentuk-た] + あまり。<br>[Kata Benda] + の + あまり。<br>Sering digunakan dengan keadaan/perasaan yang berlebihan seperti 驚き、心配（しんぱい／khawatir）、緊張、喜び（よろこび／kegembiraan; sukacita）。",
-        "meaning": "karena terlalu ...; akibat ... yang berlebihan",
-        "explanation": "Dipakai ketika suatu perasaan atau keadaan mencapai tingkat yang sangat tinggi dan menghasilkan akibat tertentu. Sering mengikuti kata benda yang menyatakan emosi atau verba bentuk-た. Akibatnya kerap tidak disengaja atau di luar perkiraan.",
-        "nuance": "Menekankan tingkat yang berlebihan sebagai penyebab suatu akibat.",
-        "memo": "あまり = terlalu banyak/berlebihan. “Karena terlalu ... akhirnya ...”.",
-        "register": "Netral hingga formal; banyak muncul dalam narasi dan tulisan.",
+        "pattern": "Kata Kerja／Kata Benda／Kata Sifat + あまり（に） — terlalu ... sehingga ...",
+        "formula": "<b>Kata Kerja:</b> [bentuk kamus／bentuk-た] + あまり（に）。<br><b>Kata Benda:</b> [Kata Benda] + の + あまり（に）。<br><b>Kata Sifat-な:</b> [Kata Sifat-な] + な + あまり（に）。<br><b>Kata Sifat-い:</b> [bentuk-さ] + の + あまり（に）／あまりの + [bentuk-さ] + に。",
+        "meaning": "karena terlalu ...; akibat keadaan atau perasaan yang berlebihan",
+        "explanation": "～あまり（に）menyatakan bahwa perasaan, tindakan, atau keadaan mencapai tingkat yang sangat kuat sehingga menimbulkan akibat tertentu. Bentuk ini dapat mengikuti kata kerja, kata benda, dan kata sifat. Akibatnya sering tidak disengaja, di luar perkiraan, atau menjadi sesuatu yang sulit dikendalikan. Ungkapan ini lebih menekankan <b>tingkat yang berlebihan sebagai penyebab</b> daripada sekadar menyatakan bahwa sesuatu “terlalu” banyak.",
+        "nuance": "Sering digunakan dengan emosi atau kondisi yang intens, seperti kekhawatiran, kegembiraan, ketegangan, atau kesibukan. Akibat yang muncul biasanya tidak direncanakan.",
+        "memo": "Contoh: 緊張のあまり、名前を忘れた = karena terlalu gugup, saya sampai lupa nama.",
+        "register": "Netral hingga formal; cukup sering muncul dalam tulisan dan narasi.",
         "compare": [
           {
-            "with": "～ために（sebab）",
-            "diff": "ために menyatakan sebab secara umum; あまり menekankan bahwa tingkat perasaan/keadaan terlalu kuat."
+            "with": "～すぎて",
+            "diff": "すぎて menyatakan tingkat yang berlebihan secara umum. あまり（に）menonjolkan keadaan atau perasaan yang berlebihan sebagai penyebab suatu akibat."
           },
           {
             "with": "～せいで",
-            "diff": "せいで memberi nuansa menyalahkan sebab; あまり menjelaskan akibat dari keadaan yang berlebihan."
+            "diff": "せいで memberi nuansa menyalahkan sebab. あまり（に）menjelaskan bahwa tingkat suatu perasaan／keadaan yang berlebihan memicu akibat."
+          },
+          {
+            "with": "～ため（に）",
+            "diff": "ため（に）menyatakan sebab secara lebih objektif. あまり（に）menekankan intensitas atau tingkat yang berlebihan."
           }
         ],
         "mistakes": [
-          "Pola ini sering dipakai untuk perasaan yang sangat kuat, bukan setiap alasan biasa.",
-          "Untuk kata benda, gunakan のあまり."
+          "Untuk kata benda, gunakan の sebelum あまり; untuk kata sifat-な gunakan な.",
+          "Jangan memakai あまり（に）hanya sebagai pengganti すぎる. Pola ini biasanya diikuti akibat dari keadaan yang sangat kuat."
         ],
         "examples": [
-          {
-            "kanji": "<ruby>驚<rt>おどろ</rt></ruby>きのあまり、<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>なかった。",
-            "id": "Karena terlalu terkejut, suara saya tidak keluar."
-          },
           {
             "kanji": "<ruby>心配<rt>しんぱい</rt></ruby>のあまり、<ruby>何度<rt>なんど</rt></ruby>も<ruby>電話<rt>でんわ</rt></ruby>をかけてしまった。",
             "id": "Karena terlalu khawatir, saya sampai menelepon berkali-kali."
           },
           {
-            "kanji": "<ruby>緊張<rt>きんちょう</rt></ruby>したあまり、<ruby>名前<rt>なまえ</rt></ruby>を<ruby>言<rt>い</rt></ruby>い<ruby>間違<rt>まちが</rt></ruby>えた。",
-            "id": "Karena terlalu gugup, saya salah menyebut nama."
+            "kanji": "<ruby>緊張<rt>きんちょう</rt></ruby>のあまり、<ruby>名前<rt>なまえ</rt></ruby>を<ruby>言<rt>い</rt></ruby>い<ruby>間違<rt>まちが</rt></ruby>えた。",
+            "id": "Karena terlalu gugup, saya sampai salah menyebut nama."
           },
           {
-            "kanji": "<ruby>緊張<rt>きんちょう</rt></ruby>のあまり、<ruby>言<rt>い</rt></ruby>いたいことを<ruby>忘<rt>わす</rt></ruby>れてしまった。",
-            "id": "Karena terlalu gugup, saya sampai lupa apa yang ingin saya katakan."
+            "kanji": "あまりの<ruby>暑<rt>あつ</rt></ruby>さに、<ruby>頭<rt>あたま</rt></ruby>がくらくらした。",
+            "id": "Karena panas yang luar biasa, kepala saya terasa pusing."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>考<rt>かんが</rt></ruby>えすぎるあまり、<ruby>決断<rt>けつだん</rt></ruby>できなくなった。",
+            "id": "Karena terlalu banyak berpikir, dia akhirnya tidak bisa mengambil keputusan."
           }
         ]
       },
@@ -7340,7 +7344,7 @@
     "bab": 6,
     "level": "N3",
     "title": "N3 Bunpou 6: Keinginan, Upaya, dan Persyaratan",
-    "tips": "Bab ini membahas <b>keinginan dan saran</b> (てほしい, たがる, たらどうですか, てごらん), <b>usaha dan sikap</b> (ようとしない, つもりで, ながらも), <b>penyesalan dan izin</b> (ばよかった, てもかまわない), serta <b>syarat dan risiko</b> (場合（ばあい／kasus; keadaan）, ないことには, にしても, とはいえ, かねる, かねない, おそれがある). Pola ～ようとする sudah dipelajari di Bab 2; di sini fokusnya adalah bentuk negatif ～ようとしない. <br><br><b>Perhatikan perbedaan:</b> ～かねる berarti sulit/tidak dapat melakukan, sedangkan ～かねない berarti ada kemungkinan buruk terjadi. ～てもかまわない berarti boleh; ～なくてもかまわない berarti tidak perlu. ～ながらも menyatakan pertentangan, bukan dua kegiatan yang dilakukan bersamaan.",
+    "tips": "Bab ini membahas <b>keinginan dan saran</b> (てほしい, たがる, たらどうですか, てごらん), <b>usaha dan sikap</b> (ようとしない, ながらも, つもりだった), <b>penyesalan dan izin</b> (ばよかった, てもかまわない), serta <b>syarat dan risiko</b> (たところで, ないことには, にしても, とはいえ, かねる, かねない, おそれがある). Pola ～ようとする sudah dipelajari di Bab 2; di sini fokusnya adalah bentuk negatif ～ようとしない.<br><br><b>Pemisahan dari N4:</b> ～つもりです (V kamus／Vない + つもり) menyatakan niat dan sudah dipelajari di N4. Di bab ini, ～たつもりだった dipakai untuk menyatakan anggapan bahwa sesuatu sudah dilakukan, sedangkan ～Nのつもりで menyatakan maksud atau sikap. ～たところで berbeda dari ～たところ di Bab 1: yang pertama berarti 'sekalipun ... tetap ...', sedangkan yang kedua melaporkan temuan setelah tindakan.",
     "grammar": [
       {
         "level": "N3",
@@ -7423,43 +7427,43 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／bentuk-た + つもりで／つもりだった — dengan niat ...; mengira sudah ...",
-        "formula": "[Kata Kerja bentuk kamus] + つもりで：dengan niat melakukan ...。<br>[Kata Kerja bentuk-た] + つもりで：seolah-olah sudah melakukan ...。<br>[Kata Kerja bentuk kamus] + つもりだった：tadinya berniat ...。<br>[Kata Kerja bentuk-た] + つもりだった：mengira sudah melakukan ...。",
-        "meaning": "dengan niat ...; seolah-olah ...; tadinya berniat ...; mengira sudah ...",
-        "explanation": "つもりで menunjukkan niat atau anggapan yang menjadi dasar suatu tindakan. Dengan bentuk kamus, pola ini menyatakan niat untuk melakukan sesuatu. Dengan bentuk-た, pola ini dapat berarti bertindak seolah-olah sesuatu sudah dilakukan. Bentuk つもりだった menyatakan niat atau anggapan pada masa lalu; konteks setelahnya sering menunjukkan bahwa kenyataannya berbeda.",
-        "nuance": "Menjelaskan niat atau keyakinan pembicara, yang belum tentu sesuai dengan kenyataan.",
-        "memo": "Perhatikan bentuk kata kerja sebelum つもり: bentuk kamus berhubungan dengan niat melakukan, sedangkan bentuk-た sering berhubungan dengan anggapan bahwa sesuatu sudah dilakukan.",
-        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "pattern": "Kata Kerja bentuk-た／Kata Benda の + つもりで／つもりだった — mengira sudah ...; dengan maksud sebagai ...",
+        "formula": "<b>Mengira sudah melakukan:</b> [Kata Kerja bentuk-た] + つもりだった。<br><b>Bertindak dengan anggapan:</b> [Kata Kerja bentuk-た] + つもりで + [tindakan]。<br><b>Maksud sebagai sesuatu:</b> [Kata Benda] + の + つもりで／つもりだった。",
+        "meaning": "mengira sudah melakukan sesuatu (padahal kenyataannya berbeda); melakukan atau mengatakan sesuatu dengan maksud sebagai ...",
+        "explanation": "Entri N3 ini tidak mengulang pola dasar ～つもりです yang menyatakan niat melakukan sesuatu (sudah dipelajari di N4). Fokusnya adalah dua penggunaan yang lebih lanjut: <b>Vた + つもりだった</b> saat pembicara mengira suatu tindakan sudah dilakukan, tetapi kenyataannya belum／tidak sesuai; dan <b>Nのつもりで</b> saat seseorang melakukan atau mengatakan sesuatu dengan maksud sebagai hal tertentu, misalnya sebagai lelucon.",
+        "nuance": "Sering menunjukkan perbedaan antara anggapan pribadi dan kenyataan, atau antara maksud pembicara dan dampak yang diterima orang lain.",
+        "memo": "～つもりです (V kamus／Vない) = berniat; ～つもりだった (Vた) = mengira sudah melakukan, tetapi mungkin kenyataannya tidak begitu.",
+        "register": "Netral; sering digunakan dalam percakapan dan penjelasan pengalaman.",
         "compare": [
           {
-            "with": "～予定（よてい／rencana; jadwal）だ",
-            "diff": "予定（よてい／rencana; jadwal）だ menyebut rencana atau jadwal secara lebih faktual. つもり menekankan niat atau anggapan pribadi."
+            "with": "～つもりです (N4)",
+            "diff": "V kamus／Vない + つもりです menyatakan niat atau rencana. Entri N3 ini menekankan Vた + つもりだった sebagai anggapan bahwa sesuatu sudah dilakukan, atau Nのつもりで sebagai maksud／sikap."
           },
           {
-            "with": "～ふりをする",
-            "diff": "ふりをする berarti sengaja berpura-pura di depan orang lain; Vたつもりで dapat berarti bertindak berdasarkan anggapan seolah-olah sudah melakukan sesuatu."
+            "with": "～ふりをする (Bab 7)",
+            "diff": "ふりをする berarti sengaja berpura-pura di depan orang lain. Vたつもりだった dapat menunjukkan anggapan keliru pembicara sendiri, bukan pura-pura."
           }
         ],
         "mistakes": [
-          "Jangan menganggap つもりだった selalu berarti rencana yang batal. Bentuk Vた + つもりだった juga dapat berarti 'mengira sudah melakukannya'.",
-          "Pastikan terjemahan mengikuti konteks: niat, anggapan, atau tindakan seolah-olah."
+          "Jangan memakai V kamus + つもりです sebagai materi baru di sini; bentuk dasar untuk menyatakan niat sudah dipelajari di N4.",
+          "Vた + つもりだった tidak selalu membuktikan bahwa tindakan benar-benar sudah dilakukan; konteks dapat menunjukkan bahwa pembicara hanya mengira sudah melakukannya."
         ],
         "examples": [
           {
-            "kanji": "<ruby>来年<rt>らいねん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>へ<ruby>留学<rt>りゅうがく</rt></ruby>するつもりで、<ruby>今<rt>いま</rt></ruby>から<ruby>貯金<rt>ちょきん</rt></ruby>している。",
-            "id": "Saya mulai menabung dari sekarang dengan niat belajar di Jepang tahun depan."
+            "kanji": "<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>説明<rt>せつめい</rt></ruby>したつもりだったが、<ruby>相手<rt>あいて</rt></ruby>には<ruby>伝<rt>つた</rt></ruby>わっていなかった。",
+            "id": "Saya mengira sudah menjelaskan semuanya, tetapi ternyata orang itu belum memahaminya."
           },
           {
-            "kanji": "<ruby>自分<rt>じぶん</rt></ruby>が<ruby>先生<rt>せんせい</rt></ruby>になったつもりで、<ruby>子供<rt>こども</rt></ruby>たちに<ruby>説明<rt>せつめい</rt></ruby>した。",
-            "id": "Dia menjelaskan kepada anak-anak seolah-olah dirinya seorang guru."
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>冗談<rt>じょうだん</rt></ruby>のつもりで<ruby>言<rt>い</rt></ruby>ったが、<ruby>相手<rt>あいて</rt></ruby>を<ruby>傷<rt>きず</rt></ruby>つけてしまった。",
+            "id": "Dia bermaksud mengatakannya sebagai lelucon, tetapi malah menyakiti orang lain."
           },
           {
-            "kanji": "メモを<ruby>書<rt>か</rt></ruby>いたつもりだったが、ノートには<ruby>何<rt>なに</rt></ruby>も<ruby>書<rt>か</rt></ruby>いていなかった。",
-            "id": "Saya mengira sudah menulis catatan, tetapi ternyata tidak ada tulisan apa pun di buku."
+            "kanji": "<ruby>自分<rt>じぶん</rt></ruby>では<ruby>正<rt>ただ</rt></ruby>しく<ruby>書<rt>か</rt></ruby>いたつもりだったが、<ruby>読<rt>よ</rt></ruby>み<ruby>返<rt>かえ</rt></ruby>すと<ruby>間違<rt>まちが</rt></ruby>いが<ruby>残<rt>のこ</rt></ruby>っていた。",
+            "id": "Saya mengira sudah menulisnya dengan benar, tetapi setelah membacanya kembali ternyata masih ada kesalahan."
           },
           {
-            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>くつもりだったが、<ruby>急<rt>きゅう</rt></ruby>に<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた。",
-            "id": "Dia tadinya berniat pergi berbelanja, tetapi tiba-tiba hujan mulai turun."
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>メールを<ruby>送<rt>おく</rt></ruby>ったつもりだったが、<ruby>送信<rt>そうしん</rt></ruby>できていなかった。",
+            "id": "Saya mengira sudah mengirim email kemarin, tetapi ternyata email itu belum terkirim."
           }
         ]
       },
@@ -7734,38 +7738,43 @@
       },
       {
         "level": "N3",
-        "pattern": "Bentuk biasa／Kata Benda + の + 場合（は）— jika / dalam hal ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + 場合（は）。<br>[Kata Sifat-な] + な + 場合（は）。<br>[Kata Benda] + の + 場合（は）。",
-        "meaning": "jika ...; dalam hal ...; apabila terjadi ...",
-        "explanation": "場合（ばあい／kasus; keadaan） digunakan untuk menetapkan kondisi atau situasi tertentu, terutama ketika menjelaskan prosedur, aturan, atau langkah yang perlu dilakukan. Dibandingkan とき, 場合 lebih menekankan ‘dalam kondisi tersebut’ dan sering muncul dalam penjelasan formal.",
-        "nuance": "Sering digunakan dalam instruksi, pengumuman, dan aturan.",
-        "memo": "Bentuk sambungannya: kata benda + の場合（ばあい／kasus; keadaan）, kata sifat-な + な場合.",
-        "register": "Netral sampai formal; sering muncul dalam tulisan.",
+        "pattern": "Kata Kerja bentuk-た + ところで — sekalipun ..., hasilnya tetap ...; percuma jika ...",
+        "formula": "[Kata Kerja bentuk-た] + ところで、[hasil yang tidak berubah／tidak diharapkan]。<br>Sering didahului いくら／どんなに untuk menegaskan bahwa sebesar apa pun usaha dilakukan, hasilnya tetap sama.",
+        "meaning": "sekalipun melakukan ..., tetap ...; walaupun ..., hasilnya tidak akan berubah",
+        "explanation": "～たところで menyatakan bahwa sekalipun suatu tindakan dilakukan, <b>hasil yang diharapkan tetap tidak akan tercapai atau keadaan tidak akan berubah</b>. Pola ini sering dipakai saat pembicara menganggap suatu usaha sudah terlambat, tidak efektif, atau tidak akan menyelesaikan masalah. Klausa berikutnya sering berupa bentuk negatif atau hasil yang tidak diinginkan.",
+        "nuance": "Mengandung penilaian bahwa tindakan tersebut tidak akan banyak membantu. Maknanya lebih dekat dengan “percuma jika ...” daripada “setelah melakukan ...”.",
+        "memo": "Bandingkan dua pola yang bentuknya mirip: ～たところ、... = setelah melakukan ..., ternyata ...; ～たところで、... = sekalipun melakukan ..., hasilnya tetap ...",
+        "register": "Netral hingga tertulis; sering dipakai dalam argumen atau penilaian terhadap suatu usaha.",
         "compare": [
           {
-            "with": "～とき",
-            "diff": "とき menunjuk waktu ketika sesuatu terjadi. 場合（ばあい／kasus; keadaan） menyoroti kondisi atau situasi yang menjadi syarat."
+            "with": "～たところ (Bab 1)",
+            "diff": "～たところ、... melaporkan hasil atau temuan setelah tindakan dilakukan. ～たところで、... menyatakan bahwa tindakan itu tidak akan mengubah hasil."
+          },
+          {
+            "with": "～ても",
+            "diff": "ても menyatakan konsesi umum, yaitu 'meskipun'. たところで lebih kuat menyiratkan bahwa usaha tersebut percuma atau tidak akan mengubah keadaan."
           }
         ],
         "mistakes": [
-          "Jangan lupa の setelah kata benda dan な setelah kata sifat-な."
+          "Jangan menyamakan ～たところで dengan ～たところ. Penambahan で mengubah makna menjadi konsesi yang sering bernuansa sia-sia.",
+          "Pastikan klausa setelah ところで menunjukkan hasil yang tetap tidak berubah, tidak tercapai, atau kurang diharapkan."
         ],
         "examples": [
           {
-            "kanji": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>試合<rt>しあい</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>します。",
-            "id": "Jika hujan turun, pertandingan akan dibatalkan."
+            "kanji": "<ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>開始時間<rt>かいしじかん</rt></ruby>には<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
+            "id": "Sekalipun bergegas mulai sekarang, saya tetap tidak akan sempat tiba pada waktu mulai."
           },
           {
-            "kanji": "<ruby>事故<rt>じこ</rt></ruby>の<ruby>場合<rt>ばあい</rt></ruby>は、このボタンを<ruby>押<rt>お</rt></ruby>してください。",
-            "id": "Dalam keadaan darurat/kecelakaan, tekan tombol ini."
+            "kanji": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>悩<rt>なや</rt></ruby>んだところで、<ruby>答<rt>こた</rt></ruby>えは<ruby>見<rt>み</rt></ruby>つからない。",
+            "id": "Sekalipun memikirkannya sendirian, jawabannya tidak akan ditemukan."
           },
           {
-            "kanji": "<ruby>地震<rt>じしん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きた<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>机<rt>つくえ</rt></ruby>の<ruby>下<rt>した</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってください。",
-            "id": "Jika terjadi gempa, masuklah ke bawah meja."
+            "kanji": "<ruby>今<rt>いま</rt></ruby>さら<ruby>謝<rt>あやま</rt></ruby>ったところで、<ruby>相手<rt>あいて</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちは<ruby>変<rt>か</rt></ruby>わらない。",
+            "id": "Sekalipun meminta maaf sekarang, perasaan orang itu tidak akan berubah."
           },
           {
-            "kanji": "<ruby>予約<rt>よやく</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>する<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>前日<rt>ぜんじつ</rt></ruby>までにご<ruby>連絡<rt>れんらく</rt></ruby>ください。",
-            "id": "Jika ingin mengubah reservasi, harap hubungi kami paling lambat sehari sebelumnya."
+            "kanji": "いくら<ruby>説明<rt>せつめい</rt></ruby>したところで、<ruby>彼<rt>かれ</rt></ruby>は<ruby>納得<rt>なっとく</rt></ruby>しないだろう。",
+            "id": "Seberapa banyak pun dijelaskan, dia mungkin tetap tidak akan menerimanya."
           }
         ]
       },
@@ -8967,6 +8976,10 @@
           {
             "with": "～てはいられない",
             "diff": "てはいられない menyatakan tidak bisa terus melakukan sesuatu; 場合（ばあい／kasus; keadaan）じゃない menyoroti situasi yang mendesak."
+          },
+          {
+            "with": "～場合は (N4)",
+            "diff": "場合は menyebut kondisi／situasi yang menjadi dasar tindakan. ～ている場合じゃない／ではない berarti 'sekarang bukan waktunya untuk ...' karena ada hal yang lebih mendesak."
           }
         ],
         "mistakes": [
@@ -9653,7 +9666,7 @@
     "bab": 8,
     "level": "N3",
     "title": "N3 Bunpou 8: Syarat, Kecenderungan, dan Penghubung",
-    "tips": "Bab ini melengkapi pola N3 yang belum tercakup pada tujuh bab sebelumnya. Materi dibagi menjadi <b>aturan dan penyangkalan</b> (ことにしている, ことになっている, ないことはない), <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味（きみ／rasa; kecenderungan sedikit）, だらけ, 向き（むき／arah; posisi menghadap）, 向け, あまり), serta <b>penghubung dan sudut pandang</b> (ところが, なぜなら, 途中で（とちゅうで／di tengah jalan）, から～にかけて, をはじめ, に反して, というのは, は別として). <br><br><b>Catatan:</b> beberapa pola mempunyai arti yang mirip dengan materi sebelumnya, tetapi fungsi atau bentuknya berbeda. Perhatikan bagian perbandingan dan kesalahan umum agar tidak tertukar.",
+    "tips": "Bab ini melengkapi pola N3 yang belum tercakup pada tujuh bab sebelumnya. Materi dibagi menjadi <b>aturan dan penyangkalan</b> (ことにしている, ことになっている, ないことはない), <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味（きみ／rasa; kecenderungan sedikit）, だらけ, 向き（むき／arah; posisi menghadap）, 向け), serta <b>penghubung dan sudut pandang</b> (ところが, なぜなら, 途中で（とちゅうで／di tengah jalan）, から～にかけて, をはじめ, に反して, というのは, は別として).<br><br><b>Catatan:</b> ～あまり（に） sudah digabung dalam satu pelajaran lengkap di Bab 2 agar semua bentuk sambungannya dipelajari bersama, bukan diulang di dua bab.",
     "grammar": [
       {
         "level": "N3",
@@ -10133,43 +10146,6 @@
           {
             "kanji": "<ruby>子供<rt>こども</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>番組<rt>ばんぐみ</rt></ruby>なので、<ruby>言葉<rt>ことば</rt></ruby>がとても<ruby>分<rt>わ</rt></ruby>かりやすい。",
             "id": "Karena merupakan acara yang ditujukan untuk anak-anak, bahasanya sangat mudah dipahami."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／Kata Benda + の／Kata Sifat-な + な + あまり（に） — terlalu ... sehingga ...",
-        "formula": "[Kata Kerja bentuk kamus] + あまり（に）。<br>[Kata Benda] + の + あまり（に）。<br>[Kata Sifat-な] + な + あまり（に）。<br>[Kata Sifat-い bentuk-さ] + の + あまり（に）。／あまりの + [Kata Benda dari Kata Sifat-い bentuk-さ] + に。<br>Contoh: 緊張（きんちょう／rasa gugup）のあまり、名前（なまえ／nama）を忘れてしまった（わすれてしまった／akhirnya lupa）。／あまりの暑さ（あつさ／panas yang luar biasa）に、頭（あたま／kepala）がくらくらした（terasa pusing）。",
-        "meaning": "terlalu ... sehingga ...; karena ... yang berlebihan, timbul akibat tertentu",
-        "explanation": "Pola ini menyatakan bahwa perasaan, tindakan, atau keadaan mencapai tingkat yang sangat kuat sehingga menimbulkan akibat tertentu. Bentuk yang umum antara lain kata kerja bentuk kamus + あまり, kata benda + のあまり, kata sifat-な + なあまり, dan kata sifat-い yang diubah menjadi kata benda dengan ～さ + のあまり. Akibatnya sering tidak disengaja atau tidak diharapkan.",
-        "nuance": "Sering dipakai untuk perasaan yang sangat kuat seperti gugup, khawatir, gembira, atau terkejut. Jangan menyamakan pola ini dengan あまり～ない yang berarti 'tidak terlalu ...'.",
-        "memo": "Bentuk umum: 心配（しんぱい／khawatir）のあまり, 驚きのあまり, 緊張する（きんちょうする／menegang; merasa gugup）あまり.",
-        "register": "Netral sampai tulisan.",
-        "compare": [
-          {
-            "with": "～すぎて",
-            "diff": "すぎて menyatakan tingkat yang berlebihan secara luas. あまり menyoroti keadaan berlebihan yang menjadi penyebab suatu akibat."
-          }
-        ],
-        "mistakes": [
-          "Perhatikan bentuk penghubung: Kata Benda memerlukan の, sedangkan kata kerja dapat memakai bentuk kamus."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>緊張<rt>きんちょう</rt></ruby>のあまり、<ruby>名前<rt>なまえ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れてしまった。",
-            "id": "Karena terlalu gugup, saya sampai lupa nama."
-          },
-          {
-            "kanji": "<ruby>不安<rt>ふあん</rt></ruby>なあまり、<ruby>何度<rt>なんど</rt></ruby>も<ruby>予定<rt>よてい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してしまった。",
-            "id": "Karena terlalu cemas, saya sampai memeriksa jadwal berulang kali."
-          },
-          {
-            "kanji": "<ruby>驚<rt>おどろ</rt></ruby>くあまり、<ruby>声<rt>こえ</rt></ruby>も<ruby>出<rt>で</rt></ruby>なかった。",
-            "id": "Karena terlalu terkejut, saya sampai tidak bisa berkata-kata."
-          },
-          {
-            "kanji": "あまりの<ruby>暑<rt>あつ</rt></ruby>さに、<ruby>頭<rt>あたま</rt></ruby>がくらくらした。",
-            "id": "Karena panas yang luar biasa, kepala saya terasa pusing."
           }
         ]
       },
