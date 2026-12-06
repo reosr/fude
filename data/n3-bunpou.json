@@ -375,44 +375,47 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／Kata Benda の + ために — untuk ...; karena ...",
-        "formula": "<b>Tujuan:</b> [Kata Kerja bentuk kamus] + ために／[Kata Benda] + の + ために。<br><b>Sebab:</b> [Kalimat bentuk biasa／Kata Benda + の] + ために。",
-        "meaning": "(1) untuk / demi ... (tujuan) (2) karena ... (sebab, bahasa formal)",
-        "explanation": "ために punya <b>dua fungsi</b>. <b>Tujuan</b>: ‘untuk’ atau ‘demi’, dengan syarat pelakunya sama di kedua bagian kalimat. <b>Sebab</b>: ‘karena’ dalam bahasa yang lebih formal, biasanya untuk kejadian objektif seperti bencana, gangguan, atau berita. Dalam percakapan sehari-hari, untuk sebab lebih sering dipakai から atau ので. Pada makna tujuan, bagian pertama biasanya menyatakan tujuan yang disengaja dan pelaku tindakan utama umumnya sama atau terkait erat dengan tujuan itu. Jika fokusnya keadaan yang diharapkan, kemampuan, atau tindakan yang tidak sepenuhnya dapat dikendalikan, ～ように sering lebih alami. Pada makna sebab, ために terasa lebih tertulis dan objektif daripada から／ので.",
-        "nuance": "Tujuan = niat orang yang melakukannya. Sebab = penjelasan formal dan objektif.",
-        "memo": "ため = ‘demi / bagi’.",
-        "register": "Tujuan: netral. Sebab: formal, tulisan atau berita.",
+        "pattern": "Kalimat bentuk biasa／Kata Benda の + ため（に） — karena ...; akibat ... (sebab)",
+        "formula": "<b>Kata Kerja／Kata Sifat-い:</b> [bentuk biasa] + ため（に）、[akibat]。<br><b>Kata Sifat-な:</b> [bentuk biasa + な] + ため（に）、[akibat]。<br><b>Kata Benda:</b> [Kata Benda] + の + ため（に）、[akibat]。",
+        "meaning": "karena ...; akibat ... (menjelaskan sebab dengan gaya lebih formal dan objektif)",
+        "explanation": "Pada materi N3 ini, ～ため（に）difokuskan pada <b>makna sebab</b>. Pola ini menjelaskan alasan atau keadaan yang menyebabkan suatu akibat, dan sering digunakan dalam laporan, pemberitahuan, serta tulisan informatif. Sebabnya dapat berupa peristiwa, kondisi, atau keadaan yang berdampak pada hal lain. Dalam percakapan sehari-hari, ～から／～ので sering terasa lebih alami.",
+        "nuance": "Cenderung formal dan objektif. Sering dipakai untuk menjelaskan gangguan, perubahan jadwal, kondisi, atau sebab suatu keadaan.",
+        "memo": "Contoh: 大雪のため、電車が運休した = karena salju lebat, kereta dibatalkan. Makna tujuan ～ために ('untuk/demi') sudah dipelajari di N4 dan tidak diulang sebagai materi baru di sini.",
+        "register": "Lebih formal／tertulis dibanding ～から dan ～ので; umum dalam pengumuman, laporan, dan berita.",
         "compare": [
           {
-            "with": "～ように (tujuan)",
-            "diff": "ために = pelaku sama dan kata kerja yang disengaja. ように = pelaku berbeda, atau kata kerja bentuk potensial／ない. Contoh: 日本語（にほんご／bahasa Jepang）が話せる（はなせる／bisa berbicara）ように、勉強している。"
+            "with": "～から",
+            "diff": "から lebih langsung dan umum dalam percakapan; ため（に）lebih formal dan sering menyampaikan sebab yang objektif."
           },
           {
-            "with": "～ので／から (sebab)",
-            "diff": "ので／から lebih natural di percakapan dan boleh diikuti permintaan atau ajakan."
+            "with": "～ので",
+            "diff": "ので terdengar lebih lembut dan mudah dipakai sebelum permintaan atau ajakan. ため（に）lebih sering menjelaskan akibat atau keadaan dalam tulisan."
+          },
+          {
+            "with": "～ために (tujuan, N4)",
+            "diff": "Makna tujuan berarti 'untuk/demi' dan sudah diajarkan di N4. Entri N3 ini hanya membahas ため（に）sebagai sebab."
           }
         ],
         "mistakes": [
-          "Untuk tujuan, jangan dipakai dengan bentuk potensial: ✕ 話せる（はなせる／bisa berbicara）ために → ◯ 話せるように。",
-          "Untuk sebab, tidak boleh diikuti kalimat permintaan, ajakan, atau perintah.",
-          "Jangan menganggap “pelaku harus selalu sama” sebagai aturan mutlak; periksa apakah bagian tujuan berupa tindakan sengaja atau keadaan yang diharapkan."
+          "Jangan mencampur dua makna ために. Di materi ini, ため（に）berarti 'karena', bukan 'untuk mencapai tujuan'.",
+          "Untuk sebab, bagian setelah ため（に）biasanya menjelaskan akibat atau keadaan yang terjadi; hindari menggunakannya langsung sebelum perintah atau ajakan."
         ],
         "examples": [
           {
-            "kanji": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くために、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。",
-            "id": "Saya belajar bahasa Jepang untuk bekerja di Jepang."
+            "kanji": "<ruby>大雪<rt>おおゆき</rt></ruby>のため、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>一時<rt>いちじ</rt></ruby><ruby>運休<rt>うんきゅう</rt></ruby>した。",
+            "id": "Karena salju lebat, kereta sempat dibatalkan."
           },
           {
-            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>のために、<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>働<rt>はたら</rt></ruby>いています。",
-            "id": "Saya bekerja keras demi keluarga."
+            "kanji": "<ruby>台風<rt>たいふう</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づいているため、<ruby>船<rt>ふね</rt></ruby>は<ruby>欠航<rt>けっこう</rt></ruby>になった。",
+            "id": "Karena topan sedang mendekat, kapal tidak jadi berangkat."
           },
           {
-            "kanji": "<ruby>台風<rt>たいふう</rt></ruby>のために、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まりました。",
-            "id": "Karena topan, kereta berhenti."
+            "kanji": "<ruby>工事<rt>こうじ</rt></ruby>のため、<ruby>道路<rt>どうろ</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>が<ruby>通行止<rt>つうこうど</rt></ruby>めになっている。",
+            "id": "Karena pekerjaan konstruksi, sebagian jalan sedang ditutup untuk lalu lintas."
           },
           {
-            "kanji": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>するために、<ruby>毎晩<rt>まいばん</rt></ruby><ruby>復習<rt>ふくしゅう</rt></ruby>しています。",
-            "id": "Saya mengulang pelajaran setiap malam agar lulus ujian."
+            "kanji": "<ruby>交通事故<rt>こうつうじこ</rt></ruby>があったため、バスの<ruby>到着<rt>とうちゃく</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れた。",
+            "id": "Karena terjadi kecelakaan lalu lintas, kedatangan bus terlambat."
           }
         ]
       },
