@@ -25680,45 +25680,45 @@
         ],
         "collocations": [
           {
-            "phrase": "正確に報道する",
+            "phrase": "<ruby>正確<rt>せいかく</rt></ruby>に<ruby>報道<rt>ほうどう</rt></ruby>する",
             "meaning": "memberitakan secara akurat"
           },
           {
-            "phrase": "新聞を読む",
+            "phrase": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む",
             "meaning": "membaca surat kabar"
           },
           {
-            "phrase": "新聞社で働く",
+            "phrase": "<ruby>新聞社<rt>しんぶんしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
             "meaning": "bekerja di perusahaan surat kabar"
           },
           {
-            "phrase": "報道機関の役割",
+            "phrase": "<ruby>報道機関<rt>ほうどうきかん</rt></ruby>の<ruby>役割<rt>やくわり</rt></ruby>",
             "meaning": "peran lembaga media"
           },
           {
-            "phrase": "海外の出来事を報道する",
+            "phrase": "<ruby>海外<rt>かいがい</rt></ruby>の<ruby>出来事<rt>できごと</rt></ruby>を<ruby>報道<rt>ほうどう</rt></ruby>する",
             "meaning": "memberitakan peristiwa luar negeri"
           }
         ],
         "examples": [
           {
-            "kanji": "報道機関には、社会で起きている出来事を正確に伝える役割があります。",
+            "kanji": "<ruby>報道機関<rt>ほうどうきかん</rt></ruby>には、<ruby>社会<rt>しゃかい</rt></ruby>で<ruby>起<rt>お</rt></ruby>きている<ruby>出来事<rt>できごと</rt></ruby>を<ruby>正確<rt>せいかく</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>える<ruby>役割<rt>やくわり</rt></ruby>があります。",
             "translation": "Lembaga media memiliki peran menyampaikan secara akurat peristiwa yang terjadi di masyarakat."
           },
           {
-            "kanji": "この新聞社は、国内だけでなく海外のニュースも報道しています。",
+            "kanji": "この<ruby>新聞社<rt>しんぶんしゃ</rt></ruby>は、<ruby>国内<rt>こくない</rt></ruby>だけでなく<ruby>海外<rt>かいがい</rt></ruby>のニュースも<ruby>報道<rt>ほうどう</rt></ruby>しています。",
             "translation": "Perusahaan surat kabar ini memberitakan berita dari luar negeri, bukan hanya dari dalam negeri."
           },
           {
-            "kanji": "毎朝、新聞を読んで社会の動きを確認しています。",
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで<ruby>社会<rt>しゃかい</rt></ruby>の<ruby>動<rt>うご</rt></ruby>きを<ruby>確認<rt>かくにん</rt></ruby>しています。",
             "translation": "Setiap pagi, saya membaca koran untuk mengetahui perkembangan masyarakat."
           },
           {
-            "kanji": "大きな事件が起きると、多くの報道機関が現場に集まります。",
+            "kanji": "<ruby>大<rt>おお</rt></ruby>きな<ruby>事件<rt>じけん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きると、<ruby>多<rt>おお</rt></ruby>くの<ruby>報道機関<rt>ほうどうきかん</rt></ruby>が<ruby>現場<rt>げんば</rt></ruby>に<ruby>集<rt>あつ</rt></ruby>まります。",
             "translation": "Ketika terjadi peristiwa besar, banyak lembaga media berkumpul di lokasi kejadian."
           },
           {
-            "kanji": "正しい情報を報道することは、メディアにとって重要です。",
+            "kanji": "<ruby>正<rt>ただ</rt></ruby>しい<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>報道<rt>ほうどう</rt></ruby>することは、メディアにとって<ruby>重要<rt>じゅうよう</rt></ruby>です。",
             "translation": "Menyampaikan informasi yang benar merupakan hal penting bagi media."
           }
         ],
@@ -25753,45 +25753,45 @@
         ],
         "collocations": [
           {
-            "phrase": "現場で取材する",
+            "phrase": "<ruby>現場<rt>げんば</rt></ruby>で<ruby>取材<rt>しゅざい</rt></ruby>する",
             "meaning": "melakukan peliputan di lokasi"
           },
           {
-            "phrase": "取材を受ける",
+            "phrase": "<ruby>取材<rt>しゅざい</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "menerima wawancara atau peliputan"
           },
           {
-            "phrase": "情報源を確認する",
+            "phrase": "<ruby>情報源<rt>じょうほうげん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
             "meaning": "memeriksa sumber informasi"
           },
           {
-            "phrase": "筆者の考え",
+            "phrase": "<ruby>筆者<rt>ひっしゃ</rt></ruby>の<ruby>考<rt>かんが</rt></ruby>え",
             "meaning": "pemikiran penulis"
           },
           {
-            "phrase": "速報を伝える",
+            "phrase": "<ruby>速報<rt>そくほう</rt></ruby>を<ruby>伝<rt>つた</rt></ruby>える",
             "meaning": "menyampaikan berita kilat"
           }
         ],
         "examples": [
           {
-            "kanji": "記者は現場で取材をして、関係者に話を聞きました。",
+            "kanji": "<ruby>記者<rt>きしゃ</rt></ruby>は<ruby>現場<rt>げんば</rt></ruby>で<ruby>取材<rt>しゅざい</rt></ruby>をして、<ruby>関係者<rt>かんけいしゃ</rt></ruby>に<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きました。",
             "translation": "Wartawan melakukan peliputan di lokasi dan mendengarkan keterangan pihak terkait."
           },
           {
-            "kanji": "記事を書く前に、情報源が正しいかどうか確認します。",
+            "kanji": "<ruby>記事<rt>きじ</rt></ruby>を<ruby>書<rt>か</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に、<ruby>情報源<rt>じょうほうげん</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しいかどうか<ruby>確認<rt>かくにん</rt></ruby>します。",
             "translation": "Sebelum menulis artikel, saya memeriksa apakah sumber informasinya benar."
           },
           {
-            "kanji": "速報によると、試合の結果はまだ決まっていないそうです。",
+            "kanji": "<ruby>速報<rt>そくほう</rt></ruby>によると、<ruby>試合<rt>しあい</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>はまだ<ruby>決<rt>き</rt></ruby>まっていないそうです。",
             "translation": "Menurut berita kilat, hasil pertandingan rupanya masih belum ditentukan."
           },
           {
-            "kanji": "この文章では、筆者の考えが分かりやすく説明されています。",
+            "kanji": "この<ruby>文章<rt>ぶんしょう</rt></ruby>では、<ruby>筆者<rt>ひっしゃ</rt></ruby>の<ruby>考<rt>かんが</rt></ruby>えが<ruby>分<rt>わ</rt></ruby>かりやすく<ruby>説明<rt>せつめい</rt></ruby>されています。",
             "translation": "Dalam tulisan ini, pemikiran penulis dijelaskan dengan mudah dipahami."
           },
           {
-            "kanji": "取材する際には、相手の話を最後まで聞くことが大切です。",
+            "kanji": "<ruby>取材<rt>しゅざい</rt></ruby>する<ruby>際<rt>さい</rt></ruby>には、<ruby>相手<rt>あいて</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>まで<ruby>聞<rt>き</rt></ruby>くことが<ruby>大切<rt>たいせつ</rt></ruby>です。",
             "translation": "Saat melakukan wawancara, penting untuk mendengarkan lawan bicara sampai selesai."
           }
         ],
@@ -25826,45 +25826,45 @@
         ],
         "collocations": [
           {
-            "phrase": "原稿を書く",
+            "phrase": "<ruby>原稿<rt>げんこう</rt></ruby>を<ruby>書<rt>か</rt></ruby>く",
             "meaning": "menulis naskah"
           },
           {
-            "phrase": "出版社に原稿を送る",
+            "phrase": "<ruby>出版社<rt>しゅっぱんしゃ</rt></ruby>に<ruby>原稿<rt>げんこう</rt></ruby>を<ruby>送<rt>おく</rt></ruby>る",
             "meaning": "mengirim naskah ke penerbit"
           },
           {
-            "phrase": "文章を編集する",
+            "phrase": "<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>編集<rt>へんしゅう</rt></ruby>する",
             "meaning": "menyunting tulisan"
           },
           {
-            "phrase": "編集者と相談する",
+            "phrase": "<ruby>編集者<rt>へんしゅうしゃ</rt></ruby>と<ruby>相談<rt>そうだん</rt></ruby>する",
             "meaning": "berkonsultasi dengan editor"
           },
           {
-            "phrase": "書籍を出版する",
+            "phrase": "<ruby>書籍<rt>しょせき</rt></ruby>を<ruby>出版<rt>しゅっぱん</rt></ruby>する",
             "meaning": "menerbitkan buku"
           }
         ],
         "examples": [
           {
-            "kanji": "筆者は完成した原稿を出版社に送りました。",
+            "kanji": "<ruby>筆者<rt>ひっしゃ</rt></ruby>は<ruby>完成<rt>かんせい</rt></ruby>した<ruby>原稿<rt>げんこう</rt></ruby>を<ruby>出版社<rt>しゅっぱんしゃ</rt></ruby>に<ruby>送<rt>おく</rt></ruby>りました。",
             "translation": "Penulis mengirimkan naskah yang telah selesai kepada penerbit."
           },
           {
-            "kanji": "編集者は、文章の表現や内容を確認します。",
+            "kanji": "<ruby>編集者<rt>へんしゅうしゃ</rt></ruby>は、<ruby>文章<rt>ぶんしょう</rt></ruby>の<ruby>表現<rt>ひょうげん</rt></ruby>や<ruby>内容<rt>ないよう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
             "translation": "Editor memeriksa ungkapan dan isi tulisan."
           },
           {
-            "kanji": "この出版社は、外国語を学ぶ人のための書籍を出しています。",
+            "kanji": "この<ruby>出版社<rt>しゅっぱんしゃ</rt></ruby>は、<ruby>外国語<rt>がいこくご</rt></ruby>を<ruby>学<rt>まな</rt></ruby>ぶ<ruby>人<rt>ひと</rt></ruby>のための<ruby>書籍<rt>しょせき</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しています。",
             "translation": "Penerbit ini menerbitkan buku untuk orang yang mempelajari bahasa asing."
           },
           {
-            "kanji": "原稿を編集する前に、全体の構成を考えました。",
+            "kanji": "<ruby>原稿<rt>げんこう</rt></ruby>を<ruby>編集<rt>へんしゅう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>全体<rt>ぜんたい</rt></ruby>の<ruby>構成<rt>こうせい</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えました。",
             "translation": "Sebelum menyunting naskah, saya memikirkan susunan keseluruhannya."
           },
           {
-            "kanji": "新しい書籍を出版するまでには、多くの人が関わっています。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>書籍<rt>しょせき</rt></ruby>を<ruby>出版<rt>しゅっぱん</rt></ruby>するまでには、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>関<rt>かか</rt></ruby>わっています。",
             "translation": "Banyak orang terlibat sampai sebuah buku baru diterbitkan."
           }
         ],
@@ -25899,45 +25899,45 @@
         ],
         "collocations": [
           {
-            "phrase": "雑誌を読む",
+            "phrase": "<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む",
             "meaning": "membaca majalah"
           },
           {
-            "phrase": "週刊誌の見出し",
+            "phrase": "<ruby>週刊誌<rt>しゅうかんし</rt></ruby>の<ruby>見出し<rt>みだし</rt></ruby>",
             "meaning": "judul pada majalah mingguan"
           },
           {
-            "phrase": "特集を組む",
+            "phrase": "<ruby>特集<rt>とくしゅう</rt></ruby>を<ruby>組<rt>く</rt></ruby>む",
             "meaning": "menyusun rubrik khusus"
           },
           {
-            "phrase": "連載を楽しみにする",
+            "phrase": "<ruby>連載<rt>れんさい</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみにする",
             "meaning": "menantikan tulisan bersambung"
           },
           {
-            "phrase": "特集記事を読む",
+            "phrase": "<ruby>特集<rt>とくしゅう</rt></ruby><ruby>記事<rt>きじ</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む",
             "meaning": "membaca artikel khusus"
           }
         ],
         "examples": [
           {
-            "kanji": "駅の売店で、旅行に関する雑誌を買いました。",
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>売店<rt>ばいてん</rt></ruby>で、<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>関<rt>かか</rt></ruby>する<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
             "translation": "Saya membeli majalah tentang perjalanan di kios stasiun."
           },
           {
-            "kanji": "週刊誌の見出しを見て、記事の内容に興味を持ちました。",
+            "kanji": "<ruby>週刊誌<rt>しゅうかんし</rt></ruby>の<ruby>見出し<rt>みだし</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>に<ruby>興味<rt>きょうみ</rt></ruby>を<ruby>持<rt>も</rt></ruby>ちました。",
             "translation": "Setelah melihat judul majalah mingguan, saya tertarik pada isi artikelnya."
           },
           {
-            "kanji": "今月の雑誌では、日本の伝統文化を特集しています。",
+            "kanji": "<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>雑誌<rt>ざっし</rt></ruby>では、<ruby>日本<rt>にほん</rt></ruby>の<ruby>伝統文化<rt>でんとうぶんか</rt></ruby>を<ruby>特集<rt>とくしゅう</rt></ruby>しています。",
             "translation": "Majalah bulan ini memuat rubrik khusus tentang budaya tradisional Jepang."
           },
           {
-            "kanji": "この連載は人気があり、毎週多くの読者が読んでいます。",
+            "kanji": "この<ruby>連載<rt>れんさい</rt></ruby>は<ruby>人気<rt>にんき</rt></ruby>があり、<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>多<rt>おお</rt></ruby>くの<ruby>読者<rt>どくしゃ</rt></ruby>が<ruby>読<rt>よ</rt></ruby>んでいます。",
             "translation": "Tulisan bersambung ini populer dan setiap minggu dibaca oleh banyak pembaca."
           },
           {
-            "kanji": "見出しだけで判断せず、記事の内容も読むようにしましょう。",
+            "kanji": "<ruby>見出し<rt>みだし</rt></ruby>だけで<ruby>判断<rt>はんだん</rt></ruby>せず、<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>も<ruby>読<rt>よ</rt></ruby>むようにしましょう。",
             "translation": "Jangan menilai hanya dari judul; biasakan juga membaca isi artikelnya."
           }
         ],
@@ -25972,45 +25972,45 @@
         ],
         "collocations": [
           {
-            "phrase": "記事を掲載する",
+            "phrase": "<ruby>記事<rt>きじ</rt></ruby>を<ruby>掲載<rt>けいさい</rt></ruby>する",
             "meaning": "memuat artikel"
           },
           {
-            "phrase": "読者の意見",
+            "phrase": "<ruby>読者<rt>どくしゃ</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>",
             "meaning": "pendapat pembaca"
           },
           {
-            "phrase": "写真を投稿する",
+            "phrase": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>投稿<rt>とうこう</rt></ruby>する",
             "meaning": "mengirim atau mengunggah foto"
           },
           {
-            "phrase": "情報を正確に伝達する",
+            "phrase": "<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>正確<rt>せいかく</rt></ruby>に<ruby>伝達<rt>でんたつ</rt></ruby>する",
             "meaning": "menyampaikan informasi secara akurat"
           },
           {
-            "phrase": "新しい情報を発信する",
+            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>発信<rt>はっしん</rt></ruby>する",
             "meaning": "menyebarkan informasi baru"
           }
         ],
         "examples": [
           {
-            "kanji": "新聞に読者の意見を掲載することがあります。",
+            "kanji": "<ruby>新聞<rt>しんぶん</rt></ruby>に<ruby>読者<rt>どくしゃ</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>掲載<rt>けいさい</rt></ruby>することがあります。",
             "translation": "Ada kalanya pendapat pembaca dimuat di surat kabar."
           },
           {
-            "kanji": "読者から届いた質問に、編集者が答えました。",
+            "kanji": "<ruby>読者<rt>どくしゃ</rt></ruby>から<ruby>届<rt>とど</rt></ruby>いた<ruby>質問<rt>しつもん</rt></ruby>に、<ruby>編集者<rt>へんしゅうしゃ</rt></ruby>が<ruby>答<rt>こた</rt></ruby>えました。",
             "translation": "Editor menjawab pertanyaan yang diterima dari para pembaca."
           },
           {
-            "kanji": "学校の新聞に、自分の意見を投稿しました。",
+            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>新聞<rt>しんぶん</rt></ruby>に、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>投稿<rt>とうこう</rt></ruby>しました。",
             "translation": "Saya mengirimkan pendapat untuk dimuat di surat kabar sekolah."
           },
           {
-            "kanji": "大切な情報を関係者全員に正確に伝達してください。",
+            "kanji": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>関係者<rt>かんけいしゃ</rt></ruby><ruby>全員<rt>ぜんいん</rt></ruby>に<ruby>正確<rt>せいかく</rt></ruby>に<ruby>伝達<rt>でんたつ</rt></ruby>してください。",
             "translation": "Sampaikan informasi penting secara akurat kepada semua pihak terkait."
           },
           {
-            "kanji": "インターネットを使って、地域の活動について情報を発信しています。",
+            "kanji": "インターネットを<ruby>使<rt>つか</rt></ruby>って、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>活動<rt>かつどう</rt></ruby>について<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>発信<rt>はっしん</rt></ruby>しています。",
             "translation": "Kami menyebarkan informasi mengenai kegiatan daerah dengan menggunakan internet."
           }
         ],
@@ -26045,45 +26045,45 @@
         ],
         "collocations": [
           {
-            "phrase": "放送局で働く",
+            "phrase": "<ruby>放送局<rt>ほうそうきょく</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
             "meaning": "bekerja di stasiun penyiaran"
           },
           {
-            "phrase": "ニュースを放送する",
+            "phrase": "ニュースを<ruby>放送<rt>ほうそう</rt></ruby>する",
             "meaning": "menyiarkan berita"
           },
           {
-            "phrase": "人気の番組",
+            "phrase": "<ruby>人気<rt>にんき</rt></ruby>の<ruby>番組<rt>ばんぐみ</rt></ruby>",
             "meaning": "program populer"
           },
           {
-            "phrase": "視聴者の意見",
+            "phrase": "<ruby>視聴者<rt>しちょうしゃ</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>",
             "meaning": "pendapat pemirsa"
           },
           {
-            "phrase": "動画を配信する",
+            "phrase": "<ruby>動画<rt>どうが</rt></ruby>を<ruby>配信<rt>はいしん</rt></ruby>する",
             "meaning": "mendistribusikan video secara digital"
           }
         ],
         "examples": [
           {
-            "kanji": "この放送局は、毎朝ニュースを放送しています。",
+            "kanji": "この<ruby>放送局<rt>ほうそうきょく</rt></ruby>は、<ruby>毎朝<rt>まいあさ</rt></ruby>ニュースを<ruby>放送<rt>ほうそう</rt></ruby>しています。",
             "translation": "Stasiun penyiaran ini menyiarkan berita setiap pagi."
           },
           {
-            "kanji": "子供向けの番組は、分かりやすい言葉で説明しています。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>番組<rt>ばんぐみ</rt></ruby>は、<ruby>分<rt>わ</rt></ruby>かりやすい<ruby>言葉<rt>ことば</rt></ruby>で<ruby>説明<rt>せつめい</rt></ruby>しています。",
             "translation": "Program untuk anak-anak menjelaskan sesuatu dengan kata-kata yang mudah dipahami."
           },
           {
-            "kanji": "番組の最後に、視聴者からの質問を紹介しました。",
+            "kanji": "<ruby>番組<rt>ばんぐみ</rt></ruby>の<ruby>最後<rt>さいご</rt></ruby>に、<ruby>視聴者<rt>しちょうしゃ</rt></ruby>からの<ruby>質問<rt>しつもん</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>しました。",
             "translation": "Di akhir acara, pertanyaan dari para pemirsa diperkenalkan."
           },
           {
-            "kanji": "この会社は、インターネットで音楽や映像を配信しています。",
+            "kanji": "この<ruby>会社<rt>かいしゃ</rt></ruby>は、インターネットで<ruby>音楽<rt>おんがく</rt></ruby>や<ruby>映像<rt>えいぞう</rt></ruby>を<ruby>配信<rt>はいしん</rt></ruby>しています。",
             "translation": "Perusahaan ini mendistribusikan musik dan video melalui internet."
           },
           {
-            "kanji": "視聴者の反応を確認して、次の番組の内容を考えます。",
+            "kanji": "<ruby>視聴者<rt>しちょうしゃ</rt></ruby>の<ruby>反応<rt>はんのう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>して、<ruby>次<rt>つぎ</rt></ruby>の<ruby>番組<rt>ばんぐみ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えます。",
             "translation": "Kami memeriksa tanggapan pemirsa lalu memikirkan isi program berikutnya."
           }
         ],
