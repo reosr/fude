@@ -29554,5 +29554,194 @@
         "meaning": "layanan pengiriman paket ke alamat penerima"
       }
     ]
+  },
+  {
+    "bab": 33,
+    "level": "N3",
+    "title": "Kosakata N3 25: Administrasi Publik, Dokumen, dan Kependudukan",
+    "tips": "Bab ini membahas urusan administrasi di kantor pemerintahan, dokumen identitas, cap pribadi, dan pencatatan kependudukan. Perhatikan perbedaan <b>住民票</b> (dokumen yang menunjukkan data kependudukan) dan <b>戸籍</b> (catatan resmi hubungan keluarga). <br><br><b>Jenis laporan pindah alamat:</b> <b>転入届</b> digunakan saat pindah masuk ke wilayah administrasi baru, <b>転出届</b> saat pindah keluar, sedangkan <b>転居届</b> untuk perubahan alamat di dalam wilayah administrasi yang sama. <br><br><b>Cap pribadi:</b> <b>実印</b> adalah cap yang telah didaftarkan secara resmi, sedangkan <b>認印</b> merupakan cap biasa yang tidak didaftarkan. <b>捺印する</b> berarti membubuhkan cap pada dokumen. <br><br><b>Urusan dokumen:</b> <b>委任状</b> adalah surat kuasa untuk orang yang bertindak sebagai <b>代理人</b>. <b>受理する</b> berarti menerima dokumen secara resmi untuk diproses, sementara <b>再発行する</b> berarti menerbitkan kembali dokumen yang diperlukan.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "行政機関",
+        "kana": "ぎょうせいきかん",
+        "romaji": "gyousei kikan",
+        "meaning": "lembaga atau instansi pemerintahan"
+      },
+      {
+        "kanji": "市役所",
+        "kana": "しやくしょ",
+        "romaji": "shiyakusho",
+        "meaning": "kantor pemerintahan kota"
+      },
+      {
+        "kanji": "区役所",
+        "kana": "くやくしょ",
+        "romaji": "kuyakusho",
+        "meaning": "kantor pemerintahan distrik atau ward"
+      },
+      {
+        "kanji": "窓口",
+        "kana": "まどぐち",
+        "romaji": "madoguchi",
+        "meaning": "loket pelayanan; bagian penerima urusan"
+      },
+      {
+        "kanji": "手続き",
+        "kana": "てつづき",
+        "romaji": "tetsuzuki",
+        "meaning": "prosedur; urusan administrasi"
+      },
+      {
+        "kanji": "証明書",
+        "kana": "しょうめいしょ",
+        "romaji": "shoumeisho",
+        "meaning": "surat keterangan; dokumen sertifikat"
+      },
+      {
+        "kanji": "住民票",
+        "kana": "じゅうみんひょう",
+        "romaji": "juuminhyou",
+        "meaning": "surat keterangan data kependudukan atau tempat tinggal"
+      },
+      {
+        "kanji": "戸籍",
+        "kana": "こせき",
+        "romaji": "koseki",
+        "meaning": "daftar resmi catatan keluarga di Jepang"
+      },
+      {
+        "kanji": "印鑑",
+        "kana": "いんかん",
+        "romaji": "inkan",
+        "meaning": "stempel atau cap pribadi"
+      },
+      {
+        "kanji": "印鑑登録",
+        "kana": "いんかんとうろく",
+        "romaji": "inkan touroku",
+        "meaning": "pendaftaran cap pribadi secara resmi"
+      },
+      {
+        "kanji": "本人確認",
+        "kana": "ほんにんかくにん",
+        "romaji": "honnin kakunin",
+        "meaning": "verifikasi identitas orang yang bersangkutan"
+      },
+      {
+        "kanji": "身分証明書",
+        "kana": "みぶんしょうめいしょ",
+        "romaji": "mibun shoumeisho",
+        "meaning": "kartu atau dokumen identitas"
+      },
+      {
+        "kanji": "必要書類",
+        "kana": "ひつようしょるい",
+        "romaji": "hitsuyou shorui",
+        "meaning": "dokumen yang diperlukan"
+      },
+      {
+        "kanji": "申込書",
+        "kana": "もうしこみしょ",
+        "romaji": "moushikomisho",
+        "meaning": "formulir pendaftaran atau permohonan"
+      },
+      {
+        "kanji": "委任状",
+        "kana": "いにんじょう",
+        "romaji": "ininjou",
+        "meaning": "surat kuasa"
+      },
+      {
+        "kanji": "代理人",
+        "kana": "だいりにん",
+        "romaji": "dairinin",
+        "meaning": "orang yang bertindak sebagai wakil atau kuasa"
+      },
+      {
+        "kanji": "捺印する",
+        "kana": "なついんする",
+        "romaji": "natsuin suru",
+        "meaning": "membubuhkan cap atau stempel pada dokumen"
+      },
+      {
+        "kanji": "実印",
+        "kana": "じついん",
+        "romaji": "jitsuin",
+        "meaning": "cap pribadi yang telah didaftarkan secara resmi"
+      },
+      {
+        "kanji": "認印",
+        "kana": "みとめいん",
+        "romaji": "mitomein",
+        "meaning": "cap pribadi biasa yang tidak didaftarkan secara resmi"
+      },
+      {
+        "kanji": "住所変更",
+        "kana": "じゅうしょへんこう",
+        "romaji": "juusho henkou",
+        "meaning": "perubahan alamat tempat tinggal"
+      },
+      {
+        "kanji": "転入届",
+        "kana": "てんにゅうとどけ",
+        "romaji": "tennyuu todoke",
+        "meaning": "laporan resmi pindah masuk ke suatu wilayah administrasi"
+      },
+      {
+        "kanji": "転出届",
+        "kana": "てんしゅつとどけ",
+        "romaji": "tenshutsu todoke",
+        "meaning": "laporan resmi pindah keluar dari suatu wilayah administrasi"
+      },
+      {
+        "kanji": "住民登録",
+        "kana": "じゅうみんとうろく",
+        "romaji": "juumin touroku",
+        "meaning": "pendaftaran kependudukan"
+      },
+      {
+        "kanji": "受理する",
+        "kana": "じゅりする",
+        "romaji": "juri suru",
+        "meaning": "menerima dan memproses dokumen atau laporan secara resmi"
+      },
+      {
+        "kanji": "有効期限",
+        "kana": "ゆうこうきげん",
+        "romaji": "yuukoukigen",
+        "meaning": "masa berlaku; batas waktu keabsahan"
+      },
+      {
+        "kanji": "再発行する",
+        "kana": "さいはっこうする",
+        "romaji": "saihakkou suru",
+        "meaning": "menerbitkan kembali dokumen pengganti"
+      },
+      {
+        "kanji": "納付する",
+        "kana": "のうふする",
+        "romaji": "noufu suru",
+        "meaning": "membayar atau menyetorkan kewajiban resmi seperti pajak dan iuran"
+      },
+      {
+        "kanji": "転居届",
+        "kana": "てんきょとどけ",
+        "romaji": "tenkyo todoke",
+        "meaning": "laporan resmi perubahan alamat dalam wilayah administrasi yang sama"
+      },
+      {
+        "kanji": "婚姻届",
+        "kana": "こんいんとどけ",
+        "romaji": "kon'in todoke",
+        "meaning": "formulir atau laporan resmi pencatatan pernikahan"
+      },
+      {
+        "kanji": "申告書",
+        "kana": "しんこくしょ",
+        "romaji": "shinkokusho",
+        "meaning": "formulir pernyataan atau pelaporan resmi"
+      }
+    ]
   }
 ]
