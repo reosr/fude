@@ -349,13 +349,29 @@ export function segmentTextByReadingIndex(value: string): JapaneseReadingSegment
  * Tambahkan furigana dari indeks bacaan terverifikasi pada bagian teks yang
  * belum memiliki ruby. Tag HTML dan ruby yang sudah ditulis di data tetap utuh.
  */
+function getExplicitGlossRanges(value: string): Array<{ start: number; end: number }> {
+  const ranges: Array<{ start: number; end: number }> = [];
+  const pattern = /[（(]([ぁ-ゖァ-ヺー]+)[／/][^）)]*[）)]/g;
+  let match: RegExpExecArray | null;
+
+  while ((match = pattern.exec(value)) !== null) {
+    const before = value.slice(0, match.index);
+    const resolved = getParentheticalWord(before, match[1]);
+    if (resolved) {
+      ranges.push({ start: resolved.start, end: match.index });
+    }
+  }
+
+  return ranges;
+}
+
 export function addRubyFromReadingIndex(value: string): string {
   const fragments = value.split(/(<[^>]+>)/g);
   let rubyDepth = 0;
 
   return fragments.map((fragment) => {
     if (fragment.startsWith("<") && fragment.endsWith(">")) {
-      const tag = /^<\s*(\/?)\s*([a-z][a-z0-9-]*)/i.exec(fragment);
+      const tag = /^<\\s*(\\/?)\\s*([a-z][a-z0-9-]*)/i.exec(fragment);
       if (tag?.[2].toLowerCase() === "ruby") {
         rubyDepth = tag[1] ? Math.max(0, rubyDepth - 1) : rubyDepth + 1;
       }
@@ -364,11 +380,21 @@ export function addRubyFromReadingIndex(value: string): string {
 
     if (rubyDepth > 0) return fragment;
 
-    return segmentTextByReadingIndex(fragment).map((segment) =>
-      segment.reading
+    const glossRanges = getExplicitGlossRanges(fragment);
+    let cursor = 0;
+
+    return segmentTextByReadingIndex(fragment).map((segment) => {
+      const start = cursor;
+      const end = start + segment.text.length;
+      cursor = end;
+      const hasExplicitGloss = glossRanges.some(
+        (range) => start < range.end && end > range.start
+      );
+
+      return segment.reading && !hasExplicitGloss
         ? `<ruby>${escapeRubyText(segment.text)}<rt>${escapeRubyText(segment.reading)}</rt></ruby>`
-        : segment.text
-    ).join("");
+        : segment.text;
+    }).join("");
   }).join("");
 }
 
