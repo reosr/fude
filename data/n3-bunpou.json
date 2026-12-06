@@ -23785,45 +23785,45 @@
         ],
         "collocations": [
           {
-            "phrase": "研究を続ける",
+            "phrase": "<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける",
             "meaning": "melanjutkan penelitian"
           },
           {
-            "phrase": "研究者として働く",
+            "phrase": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>として<ruby>働<rt>はたら</rt></ruby>く",
             "meaning": "bekerja sebagai peneliti"
           },
           {
-            "phrase": "地域を調査する",
+            "phrase": "<ruby>地域<rt>ちいき</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>する",
             "meaning": "menyelidiki suatu daerah"
           },
           {
-            "phrase": "課題を解決する",
+            "phrase": "<ruby>課題<rt>かだい</rt></ruby>を<ruby>解決<rt>かいけつ</rt></ruby>する",
             "meaning": "menyelesaikan persoalan"
           },
           {
-            "phrase": "資料を集める",
+            "phrase": "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>める",
             "meaning": "mengumpulkan bahan atau dokumen"
           }
         ],
         "examples": [
           {
-            "kanji": "大学の研究者が、この地域の水を調査しています。",
+            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>が、この<ruby>地域<rt>ちいき</rt></ruby>の<ruby>水<rt>みず</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>しています。",
             "translation": "Peneliti universitas sedang menyelidiki air di daerah ini."
           },
           {
-            "kanji": "研究を始める前に、必要な資料を集めました。",
+            "kanji": "<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>資料<rt>しりょう</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めました。",
             "translation": "Sebelum memulai penelitian, kami mengumpulkan bahan yang diperlukan."
           },
           {
-            "kanji": "今回の調査では、三つの課題が見つかりました。",
+            "kanji": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>では、<ruby>三つ<rt>みっつ</rt></ruby>の<ruby>課題<rt>かだい</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかりました。",
             "translation": "Dalam penyelidikan kali ini, ditemukan tiga persoalan."
           },
           {
-            "kanji": "研究者は資料を読んで、問題の原因を調べることにしました。",
+            "kanji": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>は<ruby>資料<rt>しりょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>問題<rt>もんだい</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べることにしました。",
             "translation": "Peneliti memutuskan untuk membaca dokumen dan mencari tahu penyebab masalah."
           },
           {
-            "kanji": "この研究は、地域の人々の協力を得て進めています。",
+            "kanji": "この<ruby>研究<rt>けんきゅう</rt></ruby>は、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>の<ruby>協力<rt>きょうりょく</rt></ruby>を<ruby>得<rt>え</rt></ruby>て<ruby>進<rt>すす</rt></ruby>めています。",
             "translation": "Penelitian ini dilaksanakan dengan memperoleh kerja sama dari masyarakat setempat."
           }
         ],
@@ -23858,45 +23858,45 @@
         ],
         "collocations": [
           {
-            "phrase": "実験を行う",
+            "phrase": "<ruby>実験<rt>じっけん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
             "meaning": "melakukan eksperimen"
           },
           {
-            "phrase": "仮説を立てる",
+            "phrase": "<ruby>仮説<rt>かせつ</rt></ruby>を<ruby>立<rt>た</rt></ruby>てる",
             "meaning": "menyusun hipotesis"
           },
           {
-            "phrase": "変化を観察する",
+            "phrase": "<ruby>変化<rt>へんか</rt></ruby>を<ruby>観察<rt>かんさつ</rt></ruby>する",
             "meaning": "mengamati perubahan"
           },
           {
-            "phrase": "温度を測定する",
+            "phrase": "<ruby>温度<rt>おんど</rt></ruby>を<ruby>測定<rt>そくてい</rt></ruby>する",
             "meaning": "mengukur suhu"
           },
           {
-            "phrase": "長さを測る",
+            "phrase": "<ruby>長<rt>なが</rt></ruby>さを<ruby>測<rt>はか</rt></ruby>る",
             "meaning": "mengukur panjang"
           }
         ],
         "examples": [
           {
-            "kanji": "実験の前に、結果について仮説を立てます。",
+            "kanji": "<ruby>実験<rt>じっけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>結果<rt>けっか</rt></ruby>について<ruby>仮説<rt>かせつ</rt></ruby>を<ruby>立<rt>た</rt></ruby>てます。",
             "translation": "Sebelum eksperimen dimulai, kami menyusun hipotesis mengenai hasilnya."
           },
           {
-            "kanji": "研究者は、植物の成長を毎日観察しています。",
+            "kanji": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>は、<ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>成長<rt>せいちょう</rt></ruby>を<ruby>毎日<rt>まいにち</rt></ruby><ruby>観察<rt>かんさつ</rt></ruby>しています。",
             "translation": "Peneliti mengamati pertumbuhan tanaman setiap hari."
           },
           {
-            "kanji": "時間を正確に測るために、新しい機械を使います。",
+            "kanji": "<ruby>時間<rt>じかん</rt></ruby>を<ruby>正確<rt>せいかく</rt></ruby>に<ruby>測<rt>はか</rt></ruby>るために、<ruby>新<rt>あたら</rt></ruby>しい<ruby>機械<rt>きかい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>います。",
             "translation": "Kami menggunakan alat baru untuk mengukur waktu dengan akurat."
           },
           {
-            "kanji": "測定の結果を、ノートに記録してください。",
+            "kanji": "<ruby>測定<rt>そくてい</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を、ノートに<ruby>記録<rt>きろく</rt></ruby>してください。",
             "translation": "Catat hasil pengukuran di buku catatan."
           },
           {
-            "kanji": "同じ方法で三回実験して、同じ結果になるか確認します。",
+            "kanji": "<ruby>同<rt>おな</rt></ruby>じ<ruby>方法<rt>ほうほう</rt></ruby>で<ruby>三回<rt>さんかい</rt></ruby><ruby>実験<rt>じっけん</rt></ruby>して、<ruby>同<rt>おな</rt></ruby>じ<ruby>結果<rt>けっか</rt></ruby>になるか<ruby>確認<rt>かくにん</rt></ruby>します。",
             "translation": "Kami melakukan eksperimen tiga kali dengan metode yang sama untuk memastikan apakah hasilnya juga sama."
           }
         ],
@@ -23931,45 +23931,45 @@
         ],
         "collocations": [
           {
-            "phrase": "データを分析する",
+            "phrase": "データを<ruby>分析<rt>ぶんせき</rt></ruby>する",
             "meaning": "menganalisis data"
           },
           {
-            "phrase": "二つの方法を比較する",
+            "phrase": "<ruby>二つ<rt>ふたつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>比較<rt>ひかく</rt></ruby>する",
             "meaning": "membandingkan dua metode"
           },
           {
-            "phrase": "結果を比べる",
+            "phrase": "<ruby>結果<rt>けっか</rt></ruby>を<ruby>比<rt>くら</rt></ruby>べる",
             "meaning": "membandingkan hasil"
           },
           {
-            "phrase": "計画を検討する",
+            "phrase": "<ruby>計画<rt>けいかく</rt></ruby>を<ruby>検討<rt>けんとう</rt></ruby>する",
             "meaning": "mempertimbangkan rencana"
           },
           {
-            "phrase": "結論を出す",
+            "phrase": "<ruby>結論<rt>けつろん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す",
             "meaning": "menarik kesimpulan"
           }
         ],
         "examples": [
           {
-            "kanji": "集めたデータを分析すると、違いがよく分かります。",
+            "kanji": "<ruby>集<rt>あつ</rt></ruby>めたデータを<ruby>分析<rt>ぶんせき</rt></ruby>すると、<ruby>違<rt>ちが</rt></ruby>いがよく<ruby>分<rt>わ</rt></ruby>かります。",
             "translation": "Dengan menganalisis data yang terkumpul, perbedaannya akan terlihat dengan jelas."
           },
           {
-            "kanji": "二つの方法を比較して、どちらがよいか考えます。",
+            "kanji": "<ruby>二つ<rt>ふたつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>比較<rt>ひかく</rt></ruby>して、どちらがよいか<ruby>考<rt>かんが</rt></ruby>えます。",
             "translation": "Kami membandingkan dua metode lalu memikirkan mana yang lebih baik."
           },
           {
-            "kanji": "二つの資料を比べると、内容の違いが分かります。",
+            "kanji": "<ruby>二つ<rt>ふたつ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>を<ruby>比<rt>くら</rt></ruby>べると、<ruby>内容<rt>ないよう</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いが<ruby>分<rt>わ</rt></ruby>かります。",
             "translation": "Jika membandingkan dua dokumen, perbedaan isinya akan terlihat."
           },
           {
-            "kanji": "新しい計画を実行する前に、十分に検討します。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>を<ruby>実行<rt>じっこう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>検討<rt>けんとう</rt></ruby>します。",
             "translation": "Sebelum menjalankan rencana baru, kami mempertimbangkannya dengan matang."
           },
           {
-            "kanji": "全ての結果を確認してから、最後に結論を出します。",
+            "kanji": "<ruby>全て<rt>すべ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから、<ruby>最後<rt>さいご</rt></ruby>に<ruby>結論<rt>けつろん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>します。",
             "translation": "Setelah memeriksa semua hasil, kami akhirnya menarik kesimpulan."
           }
         ],
@@ -24004,45 +24004,45 @@
         ],
         "collocations": [
           {
-            "phrase": "新しい事実を発見する",
+            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>事実<rt>じじつ</rt></ruby>を<ruby>発見<rt>はっけん</rt></ruby>する",
             "meaning": "menemukan fakta baru"
           },
           {
-            "phrase": "道具を発明する",
+            "phrase": "<ruby>道具<rt>どうぐ</rt></ruby>を<ruby>発明<rt>はつめい</rt></ruby>する",
             "meaning": "menciptakan alat"
           },
           {
-            "phrase": "正しさを証明する",
+            "phrase": "<ruby>正<rt>ただ</rt></ruby>しさを<ruby>証明<rt>しょうめい</rt></ruby>する",
             "meaning": "membuktikan kebenaran"
           },
           {
-            "phrase": "理論を説明する",
+            "phrase": "<ruby>理論<rt>りろん</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>する",
             "meaning": "menjelaskan teori"
           },
           {
-            "phrase": "新しい技術を使う",
+            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う",
             "meaning": "menggunakan teknologi baru"
           }
         ],
         "examples": [
           {
-            "kanji": "研究者は調査中に、新しい生物を発見しました。",
+            "kanji": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>は<ruby>調査<rt>ちょうさ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>生物<rt>せいぶつ</rt></ruby>を<ruby>発見<rt>はっけん</rt></ruby>しました。",
             "translation": "Peneliti menemukan makhluk hidup baru saat melakukan penyelidikan."
           },
           {
-            "kanji": "この発明によって、作業の時間が短くなりました。",
+            "kanji": "この<ruby>発明<rt>はつめい</rt></ruby>によって、<ruby>作業<rt>さぎょう</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>が<ruby>短<rt>みじか</rt></ruby>くなりました。",
             "translation": "Berkat penemuan ini, waktu pengerjaan menjadi lebih singkat."
           },
           {
-            "kanji": "実験を重ねて、その理論が正しいことを証明します。",
+            "kanji": "<ruby>実験<rt>じっけん</rt></ruby>を<ruby>重<rt>かさ</rt></ruby>ねて、その<ruby>理論<rt>りろん</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しいことを<ruby>証明<rt>しょうめい</rt></ruby>します。",
             "translation": "Melalui eksperimen yang dilakukan berulang kali, kami membuktikan bahwa teori tersebut benar."
           },
           {
-            "kanji": "新しい技術を使えば、作業をもっと簡単にできます。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>えば、<ruby>作業<rt>さぎょう</rt></ruby>をもっと<ruby>簡単<rt>かんたん</rt></ruby>にできます。",
             "translation": "Dengan menggunakan teknologi baru, pekerjaan dapat dibuat jauh lebih mudah."
           },
           {
-            "kanji": "その理論は、まだ十分に説明されていません。",
+            "kanji": "その<ruby>理論<rt>りろん</rt></ruby>は、まだ<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>されていません。",
             "translation": "Teori tersebut masih belum dijelaskan secara memadai."
           }
         ],
@@ -24077,45 +24077,45 @@
         ],
         "collocations": [
           {
-            "phrase": "作業の手順",
+            "phrase": "<ruby>作業<rt>さぎょう</rt></ruby>の<ruby>手順<rt>てじゅん</rt></ruby>",
             "meaning": "urutan langkah pekerjaan"
           },
           {
-            "phrase": "結果を記述する",
+            "phrase": "<ruby>結果<rt>けっか</rt></ruby>を<ruby>記述<rt>きじゅつ</rt></ruby>する",
             "meaning": "menguraikan hasil secara tertulis"
           },
           {
-            "phrase": "情報をまとめる",
+            "phrase": "<ruby>情報<rt>じょうほう</rt></ruby>をまとめる",
             "meaning": "merangkum informasi"
           },
           {
-            "phrase": "原因を調べる",
+            "phrase": "<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べる",
             "meaning": "menyelidiki penyebab"
           },
           {
-            "phrase": "大きな影響を与える",
+            "phrase": "<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>える",
             "meaning": "memberikan dampak besar"
           }
         ],
         "examples": [
           {
-            "kanji": "作業を始める前に、手順をよく確認してください。",
+            "kanji": "<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>手順<rt>てじゅん</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>してください。",
             "translation": "Sebelum mulai bekerja, periksa urutan langkahnya dengan saksama."
           },
           {
-            "kanji": "レポートには、実験の方法と結果を記述します。",
+            "kanji": "レポートには、<ruby>実験<rt>じっけん</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>と<ruby>結果<rt>けっか</rt></ruby>を<ruby>記述<rt>きじゅつ</rt></ruby>します。",
             "translation": "Dalam laporan, tuliskan metode dan hasil eksperimen."
           },
           {
-            "kanji": "集めた情報を一つの資料にまとめます。",
+            "kanji": "<ruby>集<rt>あつ</rt></ruby>めた<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>一つ<rt>ひとつ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>にまとめます。",
             "translation": "Kami merangkum informasi yang terkumpul ke dalam satu dokumen."
           },
           {
-            "kanji": "必要な言葉の意味を、辞書で調べることができます。",
+            "kanji": "<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>の<ruby>意味<rt>いみ</rt></ruby>を、<ruby>辞書<rt>じしょ</rt></ruby>で<ruby>調<rt>しら</rt></ruby>べることができます。",
             "translation": "Kita dapat mencari arti kata yang diperlukan di kamus."
           },
           {
-            "kanji": "新しい技術が、私たちの生活にどんな影響を与えるか考えます。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>が、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>生活<rt>せいかつ</rt></ruby>にどんな<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えるか<ruby>考<rt>かんが</rt></ruby>えます。",
             "translation": "Kami memikirkan dampak seperti apa yang diberikan teknologi baru terhadap kehidupan kita."
           }
         ],
@@ -24154,45 +24154,45 @@
         ],
         "collocations": [
           {
-            "phrase": "新しい技術を実用化する",
+            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>実用化<rt>じつようか</rt></ruby>する",
             "meaning": "menerapkan teknologi baru agar dapat digunakan secara praktis"
           },
           {
-            "phrase": "新しい製品を開発する",
+            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>製品<rt>せいひん</rt></ruby>を<ruby>開発<rt>かいはつ</rt></ruby>する",
             "meaning": "mengembangkan produk baru"
           },
           {
-            "phrase": "新しい制度を導入する",
+            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>制度<rt>せいど</rt></ruby>を<ruby>導入<rt>どうにゅう</rt></ruby>する",
             "meaning": "menerapkan sistem atau aturan baru"
           },
           {
-            "phrase": "理論を別の分野に応用する",
+            "phrase": "<ruby>理論<rt>りろん</rt></ruby>を<ruby>別<rt>べつ</rt></ruby>の<ruby>分野<rt>ぶんや</rt></ruby>に<ruby>応用<rt>おうよう</rt></ruby>する",
             "meaning": "menerapkan teori pada bidang lain"
           },
           {
-            "phrase": "製品を改良する",
+            "phrase": "<ruby>製品<rt>せいひん</rt></ruby>を<ruby>改良<rt>かいりょう</rt></ruby>する",
             "meaning": "menyempurnakan produk"
           }
         ],
         "examples": [
           {
-            "kanji": "大学で開発した技術を、工場で実用化する予定です。",
+            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>で<ruby>開発<rt>かいはつ</rt></ruby>した<ruby>技術<rt>ぎじゅつ</rt></ruby>を、<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>実用化<rt>じつようか</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
             "translation": "Teknologi yang dikembangkan di universitas rencananya akan diterapkan di pabrik."
           },
           {
-            "kanji": "新しいシステムを導入する前に、使い方を説明します。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しいシステムを<ruby>導入<rt>どうにゅう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>使い方<rt>つかいかた</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>します。",
             "translation": "Sebelum menerapkan sistem baru, kami akan menjelaskan cara penggunaannya."
           },
           {
-            "kanji": "この理論は、別の分野にも応用することができます。",
+            "kanji": "この<ruby>理論<rt>りろん</rt></ruby>は、<ruby>別<rt>べつ</rt></ruby>の<ruby>分野<rt>ぶんや</rt></ruby>にも<ruby>応用<rt>おうよう</rt></ruby>することができます。",
             "translation": "Teori ini juga dapat diterapkan pada bidang lain."
           },
           {
-            "kanji": "使いやすくするために、製品を改良する必要があります。",
+            "kanji": "<ruby>使<rt>つか</rt></ruby>いやすくするために、<ruby>製品<rt>せいひん</rt></ruby>を<ruby>改良<rt>かいりょう</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>があります。",
             "translation": "Produk ini perlu disempurnakan agar lebih mudah digunakan."
           },
           {
-            "kanji": "利用者の意見を聞きながら、少しずつ改良します。",
+            "kanji": "<ruby>利用者<rt>りようしゃ</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きながら、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>改良<rt>かいりょう</rt></ruby>します。",
             "translation": "Kami menyempurnakannya sedikit demi sedikit sambil mendengarkan pendapat para pengguna."
           }
         ],
