@@ -27751,10 +27751,10 @@
         "meaning": "kesaksian"
       },
       {
-        "kanji": "懲役",
-        "kana": "ちょうえき",
-        "romaji": "choueki",
-        "meaning": "hukuman penjara dengan kerja menurut sistem hukum Jepang"
+        "kanji": "拘禁刑",
+        "kana": "こうきんけい",
+        "romaji": "koukinkei",
+        "meaning": "pidana kurungan di Jepang; menggantikan 懲役 dan 禁錮 sejak 1 Juni 2025"
       },
       {
         "kanji": "釈放する",
@@ -28015,7 +28015,7 @@
           "無罪",
           "証言",
           "罰金",
-          "懲役"
+          "拘禁刑"
         ],
         "collocations": [
           {
@@ -28035,8 +28035,8 @@
             "meaning": "membayar denda"
           },
           {
-            "phrase": "懲役を受ける",
-            "meaning": "menjalani hukuman penjara"
+            "phrase": "拘禁刑が言い渡される",
+            "meaning": "pidana kurungan dijatuhkan"
           }
         ],
         "examples": [
@@ -28057,8 +28057,8 @@
             "translation": "Berdasarkan putusan, hukuman pidana dijatuhkan kepada terdakwa."
           },
           {
-            "kanji": "懲役の期間は、犯罪の内容などによって決まります。",
-            "translation": "Lamanya hukuman penjara ditentukan antara lain berdasarkan jenis tindak kejahatannya."
+            "kanji": "拘禁刑では、必要に応じて作業や指導を行うことができます。",
+            "translation": "Dalam sistem pidana kurungan Jepang, pekerjaan atau pembinaan dapat diberikan sesuai kebutuhan."
           }
         ],
         "usageNotes": [
@@ -28067,8 +28067,8 @@
             "text": "有罪（ゆうざい）berarti dinyatakan bersalah oleh pengadilan. 無罪（むざい）berarti tidak bersalah atau tidak terbukti bersalah."
           },
           {
-            "title": "罰金 dan 懲役",
-            "text": "罰金（ばっきん）adalah hukuman berupa pembayaran uang. 懲役（ちょうえき）adalah hukuman pidana berupa penjara dengan kewajiban kerja menurut sistem hukum Jepang."
+            "title": "罰金 dan 拘禁刑",
+            "text": "罰金（ばっきん）adalah hukuman berupa pembayaran uang. 拘禁刑（こうきんけい）adalah pidana berupa penempatan di lembaga pemasyarakatan. Di Jepang, 拘禁刑 menggantikan 懲役 dan 禁錮 sejak 1 Juni 2025; pekerjaan atau pembinaan dapat diberikan sesuai kebutuhan."
           }
         ]
       },
