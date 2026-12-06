@@ -6854,5 +6854,220 @@
         "explanation": "配信する（はいしんする）berarti mendistribusikan konten melalui jaringan atau layanan digital."
       }
     ]
+  },
+  {
+    "bab": 81,
+    "questions": [
+      {
+        "id": "b81-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pemeriksaan medis terhadap pasien.",
+        "sentence": "病院で医師の（ ___ ）を受けました。",
+        "answer": "診察",
+        "options": [
+          "診察",
+          "診断",
+          "治療",
+          "診療"
+        ],
+        "explanation": "診察（しんさつ）adalah pemeriksaan medis terhadap pasien."
+      },
+      {
+        "id": "b81-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti diagnosis.",
+        "sentence": "検査の結果、医師は正しい（ ___ ）を出しました。",
+        "answer": "診断",
+        "options": [
+          "診断",
+          "診療",
+          "療法",
+          "処方"
+        ],
+        "explanation": "診断（しんだん）adalah kesimpulan medis tentang penyakit."
+      },
+      {
+        "id": "b81-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti institusi layanan kesehatan.",
+        "sentence": "具合が悪いときは、近くの（ ___ ）に相談しましょう。",
+        "answer": "医療機関",
+        "options": [
+          "医療機関",
+          "薬剤師",
+          "病室",
+          "救急車"
+        ],
+        "explanation": "医療機関（いりょうきかん）adalah fasilitas yang menyediakan layanan kesehatan."
+      },
+      {
+        "id": "b81-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perawat.",
+        "sentence": "（ ___ ）が患者の様子を確認しています。",
+        "answer": "看護師",
+        "options": [
+          "看護師",
+          "医師",
+          "薬剤師",
+          "受付"
+        ],
+        "explanation": "看護師（かんごし）adalah tenaga kesehatan yang merawat pasien."
+      },
+      {
+        "id": "b81-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kamar pasien.",
+        "sentence": "家族が入院している（ ___ ）へ行きました。",
+        "answer": "病室",
+        "options": [
+          "病室",
+          "病棟",
+          "診療所",
+          "薬局"
+        ],
+        "explanation": "病室（びょうしつ）adalah kamar tempat pasien dirawat."
+      },
+      {
+        "id": "b81-v6",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menjalani rawat inap.",
+        "sentence": "検査のために、二日間（ ___ ）ことになりました。",
+        "answer": "入院する",
+        "options": [
+          "入院する",
+          "退院する",
+          "通院する",
+          "診断する"
+        ],
+        "explanation": "入院する（にゅういんする）berarti masuk rumah sakit untuk rawat inap."
+      },
+      {
+        "id": "b81-v7",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti keluar dari rumah sakit setelah rawat inap.",
+        "sentence": "体調がよくなったので、明日（ ___ ）予定です。",
+        "answer": "退院する",
+        "options": [
+          "退院する",
+          "入院する",
+          "通院する",
+          "感染する"
+        ],
+        "explanation": "退院する（たいいんする）berarti keluar dari rumah sakit setelah dirawat."
+      },
+      {
+        "id": "b81-v8",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti berobat jalan secara berkala.",
+        "sentence": "祖母は毎月病院へ（ ___ ）います。",
+        "answer": "通院して",
+        "options": [
+          "通院して",
+          "入院して",
+          "退院して",
+          "感染して"
+        ],
+        "explanation": "通院する（つういんする）berarti datang ke rumah sakit atau klinik secara berkala."
+      },
+      {
+        "id": "b81-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti resep dokter.",
+        "sentence": "医師から受け取った（ ___ ）を薬局に持って行きました。",
+        "answer": "処方箋",
+        "options": [
+          "処方箋",
+          "血圧",
+          "健康診断",
+          "応急処置"
+        ],
+        "explanation": "処方箋（しょほうせん）adalah dokumen resep dari dokter."
+      },
+      {
+        "id": "b81-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti apoteker.",
+        "sentence": "薬の説明は、（ ___ ）に聞いてください。",
+        "answer": "薬剤師",
+        "options": [
+          "薬剤師",
+          "看護師",
+          "患者",
+          "筆者"
+        ],
+        "explanation": "薬剤師（やくざいし）adalah tenaga profesional yang menangani obat."
+      },
+      {
+        "id": "b81-v11",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mengonsumsi obat.",
+        "sentence": "薬は説明書に書いてある方法で（ ___ ）ください。",
+        "answer": "服用して",
+        "options": [
+          "服用して",
+          "診断して",
+          "処方して",
+          "感染して"
+        ],
+        "explanation": "服用する（ふくようする）berarti mengonsumsi obat."
+      },
+      {
+        "id": "b81-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti demam atau peningkatan suhu tubuh.",
+        "sentence": "朝から（ ___ ）が続いているので、病院へ行きます。",
+        "answer": "発熱",
+        "options": [
+          "発熱",
+          "吐き気",
+          "血圧",
+          "感染症"
+        ],
+        "explanation": "発熱（はつねつ）berarti demam atau peningkatan suhu tubuh."
+      },
+      {
+        "id": "b81-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tekanan darah.",
+        "sentence": "健康診断で（ ___ ）を測りました。",
+        "answer": "血圧",
+        "options": [
+          "血圧",
+          "血液検査",
+          "処方箋",
+          "病棟"
+        ],
+        "explanation": "血圧（けつあつ）adalah tekanan darah."
+      },
+      {
+        "id": "b81-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti ambulans.",
+        "sentence": "急病人がいたので、（ ___ ）を呼びました。",
+        "answer": "救急車",
+        "options": [
+          "救急車",
+          "診療所",
+          "病室",
+          "薬局"
+        ],
+        "explanation": "救急車（きゅうきゅうしゃ）adalah ambulans."
+      },
+      {
+        "id": "b81-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pertolongan pertama.",
+        "sentence": "病院へ運ばれる前に、現場で（ ___ ）を受けました。",
+        "answer": "応急処置",
+        "options": [
+          "応急処置",
+          "血液検査",
+          "健康診断",
+          "診断"
+        ],
+        "explanation": "応急処置（おうきゅうしょち）adalah pertolongan pertama sebelum perawatan lebih lanjut."
+      }
+    ]
   }
 ]
