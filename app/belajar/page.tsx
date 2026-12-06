@@ -68,6 +68,12 @@ async function loadBabChunk(babNumber: number): Promise<any[]> {
 
 
 
+function formatGlossedJapaneseHtml(value: string): string {
+  return addRubyFromReadingIndex(
+    addRubyFromParentheticalReadings(formatGrammarNotation(value))
+  );
+}
+
 // --- KAMUS CONTOH KATA & ARTI (UI) ---
 const KANA_EXAMPLES: Record<string, { word: string, meaning: string }> = {
   "あ": { word: "あめ", meaning: "hujan" }, "い": { word: "いぬ", meaning: "anjing" }, "う": { word: "うみ", meaning: "laut" }, "え": { word: "えき", meaning: "stasiun" }, "お": { word: "おちゃ", meaning: "teh" },
@@ -771,26 +777,30 @@ export default function Home() {
           {babData.grammar && babData.grammar.length > 0 && (
             <div className="space-y-4">
               <h4 className="font-bold text-lg text-[#EAE6DD]">Pola Tata Bahasa</h4>
+              <div className="rounded-lg border border-[#44413D] bg-[#262523]/70 px-4 py-3 text-xs leading-6 text-[#C7C1B5]">
+                <p><span className="font-bold text-[#D6AD4F]">Cara membaca rumus:</span> bagian di dalam [kurung siku] adalah kata atau frasa yang harus diganti dengan contoh yang sesuai. Tanda + berarti disambungkan, ／ berarti pilihan bentuk, dan → menunjukkan perubahan bentuk kata sebelum pola dipakai.</p>
+                <p className="mt-1">Contoh: [Kata Benda] + の + ようだ → 学生（がくせい／pelajar） + の + ようだ → 学生のようだ. Rumus menunjukkan bagian yang langsung menempel pada pola; topik, waktu, tempat, dan objek mengikuti fungsi partikel serta konteks kalimat.</p>
+              </div>
               {babData.grammar.map((g: any, i: number) => (
                 <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-5 shadow-xl">
                   <JapaneseReading html={formatGrammarNotation(g.pattern)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="font-bold text-xl text-[#EAE6DD] font-mincho leading-[2] pt-3 mb-1 [&_rt]:text-[0.55em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
-                  {g.table?.rows && (<div className="my-3 overflow-x-auto rounded-lg border border-[#44413D] bg-[#262523]"><p className="px-3 pt-3 text-xs font-bold text-[#B8860B]">{g.table.title || "RUMUS / PERUBAHAN"}</p><table className="w-full text-left text-sm"><thead><tr>{g.table.headers?.map((h: string, hi: number) => (<th key={hi} className="border-b border-[#44413D] px-3 py-2 text-xs font-bold text-[#B8860B]">{h}</th>))}</tr></thead><tbody>{g.table.rows.map((row: string[], ri: number) => (<tr key={ri} className="border-b border-[#33312E] last:border-0">{row.map((cell: string, ci: number) => (<td key={ci} className={"px-3 py-2 font-mincho text-base leading-[2] " + (ci === 0 ? "font-bold text-[#D6AD4F]" : "text-[#EAE6DD]")}><span dangerouslySetInnerHTML={{ __html: formatGrammarNotation(cell) }} /></td>))}</tr>))}</tbody></table>{g.table.note && (<p className="px-3 pb-3 pt-1 text-xs leading-5 text-[#A3A099]">{g.table.note}</p>)}</div>)} {g.formula && !g.table?.rows && (
+                  {g.table?.rows && (<div className="my-3 overflow-x-auto rounded-lg border border-[#44413D] bg-[#262523]"><p className="px-3 pt-3 text-xs font-bold text-[#B8860B]">{g.table.title || "POLA PEMBENTUKAN KALIMAT"}</p><table className="w-full text-left text-sm"><thead><tr>{g.table.headers?.map((h: string, hi: number) => (<th key={hi} className="border-b border-[#44413D] px-3 py-2 text-xs font-bold text-[#B8860B]">{h}</th>))}</tr></thead><tbody>{g.table.rows.map((row: string[], ri: number) => (<tr key={ri} className="border-b border-[#33312E] last:border-0">{row.map((cell: string, ci: number) => (<td key={ci} className={"px-3 py-2 font-mincho text-base leading-[2] " + (ci === 0 ? "font-bold text-[#D6AD4F]" : "text-[#EAE6DD]")}><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(cell) }} /></td>))}</tr>))}</tbody></table>{g.table.note && (<p className="px-3 pb-3 pt-1 text-xs leading-5 text-[#A3A099]">{g.table.note}</p>)}</div>)} {g.formula && !g.table?.rows && (
                     <div className="bg-[#262523] border border-[#44413D] rounded-lg p-3 my-3">
-                      <p className="text-xs font-bold text-[#B8860B] mb-1">RUMUS / PERUBAHAN</p>
-                      <JapaneseReading html={formatGrammarNotation(g.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-2 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
+                      <p className="text-xs font-bold text-[#B8860B] mb-1">POLA PEMBENTUKAN KALIMAT</p>
+                      <JapaneseReading html={formatGlossedJapaneseHtml(g.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-2 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
                     </div>
                   )}
-                  {g.explanation && <div className="text-sm text-[#A3A099] leading-relaxed mb-4 border-l-2 border-[#33312E] pl-3"><JapaneseReading html={formatGrammarNotation(g.explanation)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm text-[#A3A099] leading-relaxed" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" /></div>}
+                  {g.explanation && <div className="text-sm text-[#A3A099] leading-relaxed mb-4 border-l-2 border-[#33312E] pl-3"><JapaneseReading html={formatGlossedJapaneseHtml(g.explanation)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm text-[#A3A099] leading-relaxed" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" /></div>}
                   {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
                     <div className="my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
-                      {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span>{g.nuance}</p>}
-                      {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span>{g.memo}</p>}
-                      {g.register && <p><span className="font-bold text-[#D6AD4F]">Konteks pemakaian: </span>{g.register}</p>}
+                      {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.nuance) }} /></p>}
+                      {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.memo) }} /></p>}
+                      {g.register && <p><span className="font-bold text-[#D6AD4F]">Konteks pemakaian: </span><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.register) }} /></p>}
                       {Array.isArray(g.compare) && g.compare.length > 0 && (
                         <div className="space-y-2">
                           <p className="font-bold text-[#D6AD4F]">Perbandingan dengan pola mirip</p>
                           {g.compare.map((item: any, compareIndex: number) => (
-                            <p key={compareIndex}><span className="font-semibold text-[#EAE6DD]">{item.with}: </span>{item.diff}</p>
+                            <p key={compareIndex}><span className="font-semibold text-[#EAE6DD]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(item.with) }} />: <span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(item.diff) }} /></p>
                           ))}
                         </div>
                       )}
@@ -798,7 +808,7 @@ export default function Home() {
                         <div>
                           <p className="mb-1 font-bold text-[#D6AD4F]">Kesalahan yang perlu dihindari</p>
                           <ul className="list-disc space-y-1 pl-5">
-                            {g.mistakes.map((mistake: string, mistakeIndex: number) => <li key={mistakeIndex}>{mistake}</li>)}
+                            {g.mistakes.map((mistake: string, mistakeIndex: number) => <li key={mistakeIndex}><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(mistake) }} /></li>)}
                           </ul>
                         </div>
                       )}
