@@ -20540,45 +20540,45 @@
         ],
         "collocations": [
           {
-            "phrase": "費用がかかる",
+            "phrase": "<ruby>費用<rt>ひよう</rt></ruby>がかかる",
             "meaning": "membutuhkan biaya"
           },
           {
-            "phrase": "手数料を支払う",
+            "phrase": "<ruby>手数料<rt>てすうりょう</rt></ruby>を<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>う",
             "meaning": "membayar biaya layanan"
           },
           {
-            "phrase": "領収書を受け取る",
+            "phrase": "<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る",
             "meaning": "menerima kuitansi"
           },
           {
-            "phrase": "支出を記録する",
+            "phrase": "<ruby>支出<rt>ししゅつ</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>する",
             "meaning": "mencatat pengeluaran"
           },
           {
-            "phrase": "口座を開く",
+            "phrase": "<ruby>口座<rt>こうざ</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>く",
             "meaning": "membuka rekening"
           },
           {
-            "phrase": "残高を確認する",
+            "phrase": "<ruby>残高<rt>ざんだか</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
             "meaning": "memeriksa saldo"
           }
         ],
         "examples": [
           {
-            "kanji": "この手続きには、少し<ruby>費用<rt>ひよう</rt></ruby>がかかります。",
+            "kanji": "この<ruby>手<rt>て</rt></ruby><ruby>続<rt>つづ</rt></ruby>きには、<ruby>少<rt>すこ</rt></ruby>し<ruby>費用<rt>ひよう</rt></ruby>がかかります。",
             "translation": "Prosedur ini membutuhkan sedikit biaya."
           },
           {
-            "kanji": "銀行で送金するときは、一定の<ruby>手数料<rt>てすうりょう</rt></ruby>が必要です。",
+            "kanji": "<ruby>銀行<rt>ぎんこう</rt></ruby>で<ruby>送金<rt>そうきん</rt></ruby>するときは、<ruby>一定<rt>いってい</rt></ruby>の<ruby>手数料<rt>てすうりょう</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
             "translation": "Saat mengirim uang melalui bank, diperlukan biaya layanan tertentu."
           },
           {
-            "kanji": "支払いが終わったら、<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を受け取ってください。",
+            "kanji": "<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>いが<ruby>終<rt>お</rt></ruby>わったら、<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>ってください。",
             "translation": "Setelah pembayaran selesai, silakan terima kuitansinya."
           },
           {
-            "kanji": "毎月の<ruby>支出<rt>ししゅつ</rt></ruby>を記録し、<ruby>口座<rt>こうざ</rt></ruby>の<ruby>残高<rt>ざんだか</rt></ruby>を確認します。",
+            "kanji": "<ruby>毎月<rt>まいつき</rt></ruby>の<ruby>支出<rt>ししゅつ</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>し、<ruby>口座<rt>こうざ</rt></ruby>の<ruby>残高<rt>ざんだか</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
             "translation": "Saya mencatat pengeluaran setiap bulan dan memeriksa saldo rekening."
           }
         ],
@@ -20617,49 +20617,49 @@
         ],
         "collocations": [
           {
-            "phrase": "商品を選ぶ",
+            "phrase": "<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
             "meaning": "memilih barang"
           },
           {
-            "phrase": "品質を保つ",
+            "phrase": "<ruby>品質<rt>ひんしつ</rt></ruby>を<ruby>保<rt>たも</rt></ruby>つ",
             "meaning": "menjaga kualitas"
           },
           {
-            "phrase": "在庫を確認する",
+            "phrase": "<ruby>在庫<rt>ざいこ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
             "meaning": "memeriksa stok"
           },
           {
-            "phrase": "契約を結ぶ",
+            "phrase": "<ruby>契約<rt>けいやく</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ",
             "meaning": "membuat kontrak"
           },
           {
-            "phrase": "商品を宣伝する",
+            "phrase": "<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>宣伝<rt>せんでん</rt></ruby>する",
             "meaning": "mempromosikan produk"
           },
           {
-            "phrase": "価格で競争する",
+            "phrase": "<ruby>価格<rt>かかく</rt></ruby>で<ruby>競争<rt>きょうそう</rt></ruby>する",
             "meaning": "bersaing dalam harga"
           }
         ],
         "examples": [
           {
-            "kanji": "この店では、<ruby>品質<rt>ひんしつ</rt></ruby>の高い<ruby>商品<rt>しょうひん</rt></ruby>を販売しています。",
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>品質<rt>ひんしつ</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>販売<rt>はんばい</rt></ruby>しています。",
             "translation": "Toko ini menjual produk berkualitas tinggi."
           },
           {
-            "kanji": "人気の<ruby>商品<rt>しょうひん</rt></ruby>は、すぐに<ruby>在庫<rt>ざいこ</rt></ruby>がなくなることがあります。",
+            "kanji": "<ruby>人気<rt>にんき</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby>は、すぐに<ruby>在庫<rt>ざいこ</rt></ruby>がなくなることがあります。",
             "translation": "Stok produk yang populer terkadang cepat habis."
           },
           {
-            "kanji": "新しい<ruby>契約<rt>けいやく</rt></ruby>を結ぶ前に、内容をよく確認してください。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>契約<rt>けいやく</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ<ruby>前<rt>まえ</rt></ruby>に、<ruby>内容<rt>ないよう</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>してください。",
             "translation": "Sebelum membuat kontrak baru, periksalah isinya dengan saksama."
           },
           {
-            "kanji": "会社は新商品を<ruby>宣伝<rt>せんでん</rt></ruby>するために、動画を作りました。",
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby><ruby>商品<rt>しょうひん</rt></ruby>を<ruby>宣伝<rt>せんでん</rt></ruby>するために、<ruby>動画<rt>どうが</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。",
             "translation": "Perusahaan membuat video untuk mempromosikan produk baru."
           },
           {
-            "kanji": "二つの会社が新しい<ruby>市場<rt>しじょう</rt></ruby>で<ruby>競争<rt>きょうそう</rt></ruby>しています。",
+            "kanji": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しい<ruby>市場<rt>しじょう</rt></ruby>で<ruby>競争<rt>きょうそう</rt></ruby>しています。",
             "translation": "Dua perusahaan sedang bersaing di pasar baru."
           }
         ],
@@ -20698,45 +20698,45 @@
         ],
         "collocations": [
           {
-            "phrase": "商品を購入する",
+            "phrase": "<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>購入<rt>こうにゅう</rt></ruby>する",
             "meaning": "membeli produk"
           },
           {
-            "phrase": "荷物を発送する",
+            "phrase": "<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>発送<rt>はっそう</rt></ruby>する",
             "meaning": "mengirim paket"
           },
           {
-            "phrase": "商品を返品する",
+            "phrase": "<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>返品<rt>へんぴん</rt></ruby>する",
             "meaning": "mengembalikan barang yang dibeli"
           },
           {
-            "phrase": "本を返却する",
+            "phrase": "<ruby>本<rt>ほん</rt></ruby>を<ruby>返却<rt>へんきゃく</rt></ruby>する",
             "meaning": "mengembalikan buku pinjaman"
           },
           {
-            "phrase": "代金を返金する",
+            "phrase": "<ruby>代金<rt>だいきん</rt></ruby>を<ruby>返金<rt>へんきん</rt></ruby>する",
             "meaning": "mengembalikan uang pembayaran"
           }
         ],
         "examples": [
           {
-            "kanji": "必要な部品をオンラインで<ruby>購入<rt>こうにゅう</rt></ruby>しました。",
+            "kanji": "<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>部品<rt>ぶひん</rt></ruby>をオンラインで<ruby>購入<rt>こうにゅう</rt></ruby>しました。",
             "translation": "Saya membeli komponen yang diperlukan secara daring."
           },
           {
-            "kanji": "ご注文の商品は、明日の午後に<ruby>発送<rt>はっそう</rt></ruby>します。",
+            "kanji": "ご<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby>は、<ruby>明日<rt>あした</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>に<ruby>発送<rt>はっそう</rt></ruby>します。",
             "translation": "Barang yang Anda pesan akan kami kirim besok sore."
           },
           {
-            "kanji": "サイズが合わなかったので、商品を<ruby>返品<rt>へんぴん</rt></ruby>しました。",
+            "kanji": "サイズが<ruby>合<rt>あ</rt></ruby>わなかったので、<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>返品<rt>へんぴん</rt></ruby>しました。",
             "translation": "Karena ukurannya tidak cocok, saya mengembalikan barang tersebut."
           },
           {
-            "kanji": "図書館から<ruby>借<rt>か</rt></ruby>りた本は、期限までに<ruby>返却<rt>へんきゃく</rt></ruby>してください。",
+            "kanji": "<ruby>図書館<rt>としょかん</rt></ruby>から<ruby>借<rt>か</rt></ruby>りた<ruby>本<rt>ほん</rt></ruby>は、<ruby>期限<rt>きげん</rt></ruby>までに<ruby>返却<rt>へんきゃく</rt></ruby>してください。",
             "translation": "Buku yang dipinjam dari perpustakaan harap dikembalikan sebelum batas waktunya."
           },
           {
-            "kanji": "商品に問題があったため、店は代金を<ruby>返金<rt>へんきん</rt></ruby>しました。",
+            "kanji": "<ruby>商品<rt>しょうひん</rt></ruby>に<ruby>問題<rt>もんだい</rt></ruby>があったため、<ruby>店<rt>みせ</rt></ruby>は<ruby>代金<rt>だいきん</rt></ruby>を<ruby>返金<rt>へんきん</rt></ruby>しました。",
             "translation": "Karena ada masalah pada barang, toko mengembalikan uang pembayarannya."
           }
         ],
@@ -20772,53 +20772,53 @@
         ],
         "collocations": [
           {
-            "phrase": "申請を受け付ける",
+            "phrase": "<ruby>申請<rt>しんせい</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>ける",
             "meaning": "menerima permohonan"
           },
           {
-            "phrase": "許可を申請する",
+            "phrase": "<ruby>許可<rt>きょか</rt></ruby>を<ruby>申請<rt>しんせい</rt></ruby>する",
             "meaning": "mengajukan izin"
           },
           {
-            "phrase": "住所を届け出る",
+            "phrase": "<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>届<rt>とど</rt></ruby>け<ruby>出<rt>で</rt></ruby>る",
             "meaning": "melaporkan alamat"
           },
           {
-            "phrase": "会員証を更新する",
+            "phrase": "<ruby>会員証<rt>かいいんしょう</rt></ruby>を<ruby>更新<rt>こうしん</rt></ruby>する",
             "meaning": "memperbarui kartu keanggotaan"
           },
           {
-            "phrase": "予約を取り消す",
+            "phrase": "<ruby>予約<rt>よやく</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>消<rt>け</rt></ruby>す",
             "meaning": "membatalkan reservasi"
           },
           {
-            "phrase": "契約を解約する",
+            "phrase": "<ruby>契約<rt>けいやく</rt></ruby>を<ruby>解約<rt>かいやく</rt></ruby>する",
             "meaning": "mengakhiri kontrak"
           }
         ],
         "examples": [
           {
-            "kanji": "この窓口では、平日の午前中に申請を<ruby>受け付けています<rt>うけつけています</rt></ruby>。",
+            "kanji": "この<ruby>窓口<rt>まどぐち</rt></ruby>では、<ruby>平日<rt>へいじつ</rt></ruby>の<ruby>午前中<rt>ごぜんちゅう</rt></ruby>に<ruby>申請<rt>しんせい</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けています。",
             "translation": "Loket ini menerima permohonan pada pagi hari di hari kerja."
           },
           {
-            "kanji": "新しい許可を得るため、役所に<ruby>申請<rt>しんせい</rt></ruby>しました。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>許可<rt>きょか</rt></ruby>を<ruby>得<rt>え</rt></ruby>るため、<ruby>役所<rt>やくしょ</rt></ruby>に<ruby>申請<rt>しんせい</rt></ruby>しました。",
             "translation": "Saya mengajukan permohonan ke kantor pemerintah untuk memperoleh izin baru."
           },
           {
-            "kanji": "住所が変わった場合は、市役所に<ruby>届け出て<rt>とどけでて</rt></ruby>ください。",
+            "kanji": "<ruby>住所<rt>じゅうしょ</rt></ruby>が<ruby>変<rt>か</rt></ruby>わった<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>市役所<rt>しやくしょ</rt></ruby>に<ruby>届<rt>とど</rt></ruby>け<ruby>出<rt>で</rt></ruby>てください。",
             "translation": "Jika alamat berubah, silakan laporkan ke kantor pemerintah kota."
           },
           {
-            "kanji": "会員証は一年ごとに<ruby>更新<rt>こうしん</rt></ruby>する必要があります。",
+            "kanji": "<ruby>会員証<rt>かいいんしょう</rt></ruby>は<ruby>一年<rt>いちねん</rt></ruby>ごとに<ruby>更新<rt>こうしん</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>があります。",
             "translation": "Kartu anggota perlu diperbarui setiap tahun."
           },
           {
-            "kanji": "予約の日時を間違えたので、すぐに<ruby>取り消<rt>とりけ</rt></ruby>しました。",
+            "kanji": "<ruby>予約<rt>よやく</rt></ruby>の<ruby>日時<rt>にちじ</rt></ruby>を<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>えたので、すぐに<ruby>取<rt>と</rt></ruby>り<ruby>消<rt>け</rt></ruby>しました。",
             "translation": "Karena salah memilih tanggal dan waktu reservasi, saya segera membatalkannya."
           },
           {
-            "kanji": "使わなくなったサービスを<ruby>解約<rt>かいやく</rt></ruby>しました。",
+            "kanji": "<ruby>使<rt>つか</rt></ruby>わなくなったサービスを<ruby>解約<rt>かいやく</rt></ruby>しました。",
             "translation": "Saya mengakhiri layanan yang sudah tidak digunakan."
           }
         ],
@@ -20855,29 +20855,29 @@
         ],
         "collocations": [
           {
-            "phrase": "指定口座に振り込む",
+            "phrase": "<ruby>指定<rt>してい</rt></ruby><ruby>口座<rt>こうざ</rt></ruby>に<ruby>振<rt>ふ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>む",
             "meaning": "mentransfer ke rekening yang ditentukan"
           },
           {
-            "phrase": "口座から引き落とす",
+            "phrase": "<ruby>口座<rt>こうざ</rt></ruby>から<ruby>引<rt>ひ</rt></ruby>き<ruby>落<rt>お</rt></ruby>とす",
             "meaning": "mendebit dari rekening"
           },
           {
-            "phrase": "海外企業と取引する",
+            "phrase": "<ruby>海外<rt>かいがい</rt></ruby><ruby>企業<rt>きぎょう</rt></ruby>と<ruby>取引<rt>とりひき</rt></ruby>する",
             "meaning": "bertransaksi dengan perusahaan luar negeri"
           }
         ],
         "examples": [
           {
-            "kanji": "参加費は、指定された口座に<ruby>振り込んで<rt>ふりこんで</rt></ruby>ください。",
+            "kanji": "<ruby>参加費<rt>さんかひ</rt></ruby>は、<ruby>指定<rt>してい</rt></ruby>された<ruby>口座<rt>こうざ</rt></ruby>に<ruby>振<rt>ふ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>んでください。",
             "translation": "Silakan transfer biaya partisipasi ke rekening yang telah ditentukan."
           },
           {
-            "kanji": "家賃は毎月、銀行口座から自動的に<ruby>引き落とされます<rt>ひきおとされます</rt></ruby>。",
+            "kanji": "<ruby>家賃<rt>やちん</rt></ruby>は<ruby>毎月<rt>まいつき</rt></ruby>、<ruby>銀行口座<rt>ぎんこうこうざ</rt></ruby>から<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>き<ruby>落<rt>お</rt></ruby>とされます。",
             "translation": "Uang sewa rumah secara otomatis didebit dari rekening bank setiap bulan."
           },
           {
-            "kanji": "この会社は海外の企業とも<ruby>取引<rt>とりひき</rt></ruby>しています。",
+            "kanji": "この<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>海外<rt>かいがい</rt></ruby>の<ruby>企業<rt>きぎょう</rt></ruby>とも<ruby>取引<rt>とりひき</rt></ruby>しています。",
             "translation": "Perusahaan ini juga melakukan transaksi dengan perusahaan luar negeri."
           }
         ],
@@ -20911,37 +20911,37 @@
         ],
         "collocations": [
           {
-            "phrase": "イベントを中止する",
+            "phrase": "イベントを<ruby>中止<rt>ちゅうし</rt></ruby>する",
             "meaning": "membatalkan acara"
           },
           {
-            "phrase": "営業を再開する",
+            "phrase": "<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>再開<rt>さいかい</rt></ruby>する",
             "meaning": "membuka usaha kembali"
           },
           {
-            "phrase": "必要な物資を確保する",
+            "phrase": "<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>物資<rt>ぶっし</rt></ruby>を<ruby>確保<rt>かくほ</rt></ruby>する",
             "meaning": "memastikan persediaan kebutuhan"
           },
           {
-            "phrase": "お金を浪費する",
+            "phrase": "お<ruby>金<rt>かね</rt></ruby>を<ruby>浪費<rt>ろうひ</rt></ruby>する",
             "meaning": "menghambur-hamburkan uang"
           }
         ],
         "examples": [
           {
-            "kanji": "台風のため、屋外で行うイベントを<ruby>中止<rt>ちゅうし</rt></ruby>しました。",
+            "kanji": "<ruby>台風<rt>たいふう</rt></ruby>のため、<ruby>屋外<rt>おくがい</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>うイベントを<ruby>中止<rt>ちゅうし</rt></ruby>しました。",
             "translation": "Karena topan, acara yang diadakan di luar ruangan dibatalkan."
           },
           {
-            "kanji": "点検が終わったので、<ruby>工場<rt>こうじょう</rt></ruby>の運転を<ruby>再開<rt>さいかい</rt></ruby>しました。",
+            "kanji": "<ruby>点検<rt>てんけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったので、<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>運転<rt>うんてん</rt></ruby>を<ruby>再開<rt>さいかい</rt></ruby>しました。",
             "translation": "Karena pemeriksaan sudah selesai, pabrik kembali beroperasi."
           },
           {
-            "kanji": "災害に備えて、必要な水と食料を<ruby>確保<rt>かくほ</rt></ruby>しておきます。",
+            "kanji": "<ruby>災害<rt>さいがい</rt></ruby>に<ruby>備<rt>そな</rt></ruby>えて、<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>水<rt>みず</rt></ruby>と<ruby>食料<rt>しょくりょう</rt></ruby>を<ruby>確保<rt>かくほ</rt></ruby>しておきます。",
             "translation": "Untuk menghadapi bencana, kami memastikan persediaan air dan makanan yang diperlukan."
           },
           {
-            "kanji": "使わない物にお金を<ruby>浪費<rt>ろうひ</rt></ruby>しないようにしています。",
+            "kanji": "<ruby>使<rt>つか</rt></ruby>わない<ruby>物<rt>もの</rt></ruby>にお<ruby>金<rt>かね</rt></ruby>を<ruby>浪費<rt>ろうひ</rt></ruby>しないようにしています。",
             "translation": "Saya berusaha agar tidak menghamburkan uang untuk barang yang tidak digunakan."
           }
         ],
