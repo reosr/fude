@@ -8716,6 +8716,690 @@
       "formula": "[Kata Benda] + に<ruby>先立<rt>さきだ</rt></ruby>って。<br>[Kata Kerja bentuk kamus] + に<ruby>先立<rt>さきだ</rt></ruby>って。<br>Bentuk sebelum kata benda: に先立つ + [Kata Benda].",
       "register": "Formal; sering dipakai dalam berita, pengumuman, dan tulisan.",
       "registerNote": "Formal; sering dipakai dalam berita, pengumuman, dan tulisan."
+    },
+    {
+      "id": "n5-b11-extra-01",
+      "level": "N5",
+      "bab": 11,
+      "pattern": "〈数量詞・durasi〉 + ぐらい — Kira-kira/sekitar ...",
+      "meaning": "Kira-kira; sekitar jumlah atau durasi tertentu",
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n5-b11-extra-02",
+      "level": "N5",
+      "bab": 11,
+      "pattern": "N／数量詞 + だけ — Hanya ...",
+      "meaning": "Hanya; sebatas jumlah atau hal yang disebutkan",
+      "register": "Netral / bergantung konteks",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b1-extra-01",
+      "level": "N3",
+      "bab": 1,
+      "pattern": "Kata Kerja bentuk-ば + いい — sebaiknya ...; bagaimana kalau ...",
+      "meaning": "sebaiknya ...; cukup ...; bagaimana kalau ...",
+      "register": "Netral; どうすればいいですか umum dalam percakapan sopan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b1-extra-02",
+      "level": "N3",
+      "bab": 1,
+      "pattern": "Kata Kerja bentuk-ば + よかった — seharusnya ...; menyesal karena tidak ...",
+      "meaning": "seharusnya ...; andai saja ...; menyesal karena tidak ...",
+      "register": "Netral; sering dipakai dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b1-extra-03",
+      "level": "N3",
+      "bab": 1,
+      "pattern": "Kalimat bentuk-ば + のに — padahal kalau ..., hasilnya ...",
+      "meaning": "padahal kalau ...; andai saja ...; seharusnya ...",
+      "register": "Netral hingga bernuansa emosional; banyak digunakan dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b2-extra-01",
+      "level": "N3",
+      "bab": 2,
+      "pattern": "どんなに + Kalimat bentuk-て + も — seberapa pun ...; bagaimanapun ...",
+      "meaning": "seberapa pun ...; betapapun ...; bagaimanapun ...",
+      "register": "Netral; umum dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b3-extra-01",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "Kata Benda + ほど + Kalimat negatif — tidak ... sampai tingkat ...",
+      "meaning": "tidak ... sebesar/sebaik/sepenting ...; tidak se ...",
+      "register": "Netral; umum dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b3-extra-02",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "めったに + Kalimat negatif — jarang ...",
+      "meaning": "jarang ...; hampir tidak pernah ...",
+      "register": "Netral; umum dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b3-extra-03",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "Kata Benda + もあれば + Kata Benda + もある／Kata Kerja bentuk-ば + も — ada yang ... dan ada pula yang ...",
+      "meaning": "ada yang ... dan ada pula yang ...; baik ... maupun ...",
+      "register": "Netral; umum dalam penjelasan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b4-extra-01",
+      "level": "N3",
+      "bab": 4,
+      "pattern": "Kata Kerja bentuk-た／bentuk kamus + 上で — setelah ...; dalam melakukan ...",
+      "meaning": "setelah ...; setelah mempertimbangkan ...; dalam melakukan ...",
+      "register": "Netral hingga formal; sering digunakan dalam petunjuk, prosedur, dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b5-extra-01",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + を込めて — dengan penuh ...; disertai ...",
+      "meaning": "dengan sepenuh hati; dengan menyertakan perasaan, harapan, atau niat",
+      "register": "Netral; sering dipakai dalam ucapan, surat, karya, dan kegiatan yang melibatkan perasaan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b5-extra-02",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda の／Kata Kerja bentuk kamus + 代わりに — sebagai pengganti ...; sebagai imbalan ...",
+      "meaning": "sebagai pengganti ...; alih-alih ...; sebagai imbalan ...",
+      "register": "Netral; umum dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-01",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun ...",
+      "meaning": "meskipun ...; walaupun ...; kendati ...",
+      "register": "Netral hingga agak formal; umum dalam tulisan dan percakapan yang tertata.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-02",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk kehendak + としない — tidak mau / enggan ...",
+      "meaning": "tidak mau mencoba ...; enggan melakukan ...",
+      "register": "Netral; kadang terdengar kritis bergantung konteks.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-03",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk kamus／bentuk-た + つもりで／つもりだった — dengan niat ...; mengira sudah ...",
+      "meaning": "dengan niat ...; seolah-olah ...; tadinya berniat ...; mengira sudah ...",
+      "register": "Netral; umum dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-04",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-て + ほしい — ingin orang lain melakukan ...",
+      "meaning": "ingin seseorang melakukan sesuatu",
+      "register": "Netral; gunakan bentuk yang lebih halus saat berbicara kepada orang yang perlu dihormati.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-05",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + たがる — terlihat ingin ...",
+      "meaning": "terlihat ingin ...; menunjukkan keinginan untuk ...",
+      "register": "Netral; umum untuk membicarakan anak, teman, atau orang ketiga.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-06",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-たら + どうですか — bagaimana kalau ...?",
+      "meaning": "bagaimana kalau ...?; mengapa tidak ...?",
+      "register": "Netral dan cukup umum dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-07",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-て + ごらん — cobalah ...",
+      "meaning": "cobalah ...; coba lakukan ...",
+      "register": "Akrab dan cenderung informal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-08",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-ば + よかった — seharusnya ...; menyesal tidak ...",
+      "meaning": "seharusnya ...; menyesal karena tidak melakukan ...",
+      "register": "Netral; umum dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-09",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-て + もかまわない — tidak masalah kalau ...",
+      "meaning": "boleh ...; tidak masalah jika ...",
+      "register": "Netral sampai formal, bergantung pada bentuk akhirnya.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-10",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-ない + なくてもかまわない — tidak perlu ...",
+      "meaning": "tidak perlu ...; boleh tidak ...",
+      "register": "Netral sampai formal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-11",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Bentuk biasa／Kata Benda + の + 場合（は）— jika / dalam hal ...",
+      "meaning": "jika ...; dalam hal ...; apabila terjadi ...",
+      "register": "Netral sampai formal; sering muncul dalam tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-12",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak ...",
+      "meaning": "kalau tidak ... terlebih dahulu, ... tidak bisa / tidak akan ...",
+      "register": "Netral; cukup sering dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-13",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Benda／Kalimat bentuk biasa + にしても — sekalipun ...; bahkan jika ...",
+      "meaning": "sekalipun ...; bahkan jika ...; meskipun mempertimbangkan ...",
+      "register": "Netral sampai formal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-14",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kalimat bentuk biasa + とはいえ — meskipun ...; walaupun ...",
+      "meaning": "meskipun ...; walaupun demikian ...",
+      "register": "Netral sampai formal; lebih sering dalam tulisan daripada percakapan santai.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-15",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + かねる — sulit / tidak dapat ...",
+      "meaning": "tidak dapat ...; merasa sulit untuk ... (penolakan halus)",
+      "register": "Formal; lazim dalam layanan, bisnis, dan pengumuman.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-16",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + かねない — bisa saja berisiko ...",
+      "meaning": "bisa saja ...; berpotensi menimbulkan ... (biasanya hasil buruk)",
+      "register": "Netral sampai formal, terutama dalam tulisan dan penjelasan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-17",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja／Kata Benda の + おそれがある — ada risiko / dikhawatirkan ...",
+      "meaning": "ada risiko ...; dikhawatirkan ...; ada kemungkinan buruk ...",
+      "register": "Formal; sering muncul dalam pengumuman dan tulisan informatif.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b6-extra-18",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-て + ばかりいる — terus-menerus hanya ...",
+      "meaning": "terus-menerus ...; hanya melakukan ... saja",
+      "register": "Netral; sering dipakai dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-01",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 合う — saling melakukan ...",
+      "meaning": "saling melakukan suatu tindakan; melakukan bersama secara timbal balik",
+      "register": "Netral; sering digunakan dalam percakapan maupun tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-02",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 上げる — menyelesaikan sampai tuntas",
+      "meaning": "menyelesaikan sesuatu sampai tuntas; menghasilkan sesuatu melalui proses",
+      "register": "Netral sampai tulisan; lazim untuk pekerjaan dan karya.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-03",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 切る — melakukan sampai habis/tuntas",
+      "meaning": "menghabiskan seluruhnya; menuntaskan suatu tindakan",
+      "register": "Netral; sering muncul dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-04",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 切れない — tidak sanggup menyelesaikan semuanya",
+      "meaning": "tidak mampu menghabiskan atau menyelesaikan semuanya",
+      "register": "Netral; umum dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-05",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 込む — masuk ke dalam atau melakukan secara mendalam",
+      "meaning": "masuk ke dalam; melakukan sesuatu secara mendalam atau intens",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-06",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 直す — melakukan kembali untuk memperbaiki",
+      "meaning": "mengulang atau melakukan kembali dengan tujuan memperbaiki",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-07",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 抜く — bertahan sampai akhir",
+      "meaning": "terus berusaha sampai tuntas; menyelesaikan dengan ketekunan",
+      "register": "Netral sampai tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-08",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 通す — melakukan sampai selesai atau mempertahankan sikap",
+      "meaning": "melakukan sesuatu dari awal sampai akhir; tetap mempertahankan suatu tindakan atau pendirian",
+      "register": "Netral sampai tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-09",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + ようがない — tidak ada cara untuk ...",
+      "meaning": "tidak ada cara atau kemungkinan untuk melakukan sesuatu",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-10",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ない (ない diganti ず) + ずにはいられない — tidak bisa menahan diri untuk ...",
+      "meaning": "tidak bisa menahan diri untuk melakukan sesuatu; mau tidak mau ...",
+      "register": "Netral sampai tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-11",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な bentuk-で + しょうがない／しかたがない",
+      "meaning": "sangat ...; tidak tahan merasakan ...; terasa begitu ...",
+      "register": "Netral; しょうがない lebih sering dalam percakapan, しかたがない sedikit lebih formal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-12",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-て + はじめて — baru setelah ... untuk pertama kalinya",
+      "meaning": "baru setelah mengalami atau melakukan sesuatu, ...; untuk pertama kalinya setelah ...",
+      "register": "Netral; umum dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-13",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-て／bentuk-ないで + 済む — selesai atau cukup dengan ...",
+      "meaning": "cukup dengan ...; selesai tanpa perlu ...; dapat diatasi dengan ...",
+      "register": "Netral; sering dipakai dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-14",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ている + 場合じゃない／場合ではない — bukan waktunya untuk ...",
+      "meaning": "bukan waktunya untuk ...; sekarang bukan saatnya ...",
+      "register": "Percakapan; bentuk ではない dapat dipakai dalam tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-15",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-て + も始まらない — tidak ada gunanya ...",
+      "meaning": "tidak ada gunanya ...; melakukan ... tidak akan mengubah keadaan",
+      "register": "Netral; sering muncul dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-16",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + たて — baru selesai dibuat atau dilakukan",
+      "meaning": "baru selesai dibuat; masih baru dan segar",
+      "register": "Netral; sering digunakan dalam percakapan dan iklan makanan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-17",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-た + ものだ — dahulu sering ...",
+      "meaning": "dahulu sering melakukan sesuatu; mengenang kebiasaan masa lalu",
+      "register": "Netral sampai tulisan; dapat bernuansa nostalgia.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-18",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Jangka waktu + ぶりに — untuk pertama kalinya setelah ...",
+      "meaning": "melakukan sesuatu lagi setelah jeda waktu tertentu",
+      "register": "Netral; sering digunakan dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-19",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk biasa／Kata Benda + の + ふりをする — berpura-pura ...",
+      "meaning": "berpura-pura; menunjukkan seolah-olah suatu keadaan benar",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b7-extra-20",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-て + もしょうがない／もしかたがない — tidak ada gunanya ...",
+      "meaning": "tidak ada gunanya ...; tidak bisa berbuat apa-apa meskipun ...",
+      "register": "Netral; しょうがない lebih percakapan, しかたがない lebih tertata.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-01",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことにしている — membiasakan diri / menetapkan aturan pribadi",
+      "meaning": "menetapkan sesuatu sebagai kebiasaan atau aturan pribadi dan terus menjalaninya",
+      "register": "Netral; umum dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-02",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah menjadi aturan atau ketentuan",
+      "meaning": "sudah ditetapkan sebagai aturan, jadwal, atau ketentuan",
+      "register": "Netral sampai formal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-03",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin ...",
+      "meaning": "bukan berarti tidak ...; bukannya sama sekali tidak ...",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-04",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "いくら + Kalimat bentuk-て + も — sebanyak atau sekeras apa pun ..., tetap ...",
+      "meaning": "betapapun; seberapa banyak/sekeras apa pun ...",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-05",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "たとえ + Kalimat bentuk-て + も — sekalipun ...; walaupun seandainya ...",
+      "meaning": "sekalipun; walaupun seandainya",
+      "register": "Netral sampai tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-06",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + さえ + ～ば — asalkan ...; jika hanya ...",
+      "meaning": "asalkan ...; jika hanya ... saja sudah cukup",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-07",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Kerja bentuk-て + こそ — justru setelah/dengan melakukan ..., barulah ...",
+      "meaning": "justru dengan/setelah ...; hanya setelah ... barulah ...",
+      "register": "Netral sampai tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-08",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な bentuk-で + たまらない — sangat ...; tak tertahankan",
+      "meaning": "sangat ...; terasa begitu kuat sampai sulit ditahan",
+      "register": "Netral; sering digunakan dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-09",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + ごとに — setiap ...; tiap-tiap ...",
+      "meaning": "setiap; tiap kali; pada setiap interval",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-10",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + 気味 — agak ...; cenderung menunjukkan gejala ...",
+      "meaning": "agak; sedikit menunjukkan kecenderungan atau gejala",
+      "register": "Netral; sering digunakan dalam laporan dan percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-11",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + だらけ — penuh dengan ...; dipenuhi ...",
+      "meaning": "penuh dengan; dipenuhi oleh banyak ...",
+      "register": "Netral; lazim dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-12",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + 向き — cocok untuk ...; sesuai bagi ...",
+      "meaning": "cocok untuk; sesuai bagi karakteristik atau kebutuhan ...",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-13",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + 向け — ditujukan untuk ...; dibuat bagi ...",
+      "meaning": "ditujukan untuk; dirancang atau disiapkan bagi ...",
+      "register": "Netral sampai formal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-14",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Kerja bentuk kamus／Kata Benda の + あまり（に） — terlalu ... sehingga ...",
+      "meaning": "karena terlalu ...; akibat ... yang berlebihan",
+      "register": "Netral sampai tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-15",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + に代わって／に代わり — menggantikan ...; mewakili ...",
+      "meaning": "sebagai pengganti; mewakili; menggantikan peran ...",
+      "register": "Netral sampai formal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-16",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + から + Kata Benda + にかけて — dari ... sampai sekitar ...",
+      "meaning": "dari ... sampai ...; sepanjang rentang waktu atau wilayah",
+      "register": "Netral sampai tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-17",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama",
+      "meaning": "dimulai dari; dengan ... sebagai contoh utama; termasuk ...",
+      "register": "Netral sampai formal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-18",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + に反して／に反する — bertentangan dengan ...",
+      "meaning": "bertentangan dengan ...; berlawanan dengan ...; tidak sesuai dengan ...",
+      "register": "Netral hingga formal; sering digunakan dalam berita dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-19",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kalimat／Kata Benda + というのは — yang dimaksud ... adalah ...",
+      "meaning": "yang dimaksud ... adalah ...; ... itu berarti ...; mengenai fakta bahwa ...",
+      "register": "Netral; umum dalam percakapan penjelasan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-20",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + は別として — terlepas dari ...; selain ...",
+      "meaning": "terlepas dari ...; selain ...; dengan mengesampingkan ...",
+      "register": "Netral; sering dipakai dalam percakapan dan tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-21",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "ところが — tetapi ternyata ...; namun kenyataannya ...",
+      "meaning": "tetapi ternyata; namun kenyataannya; di luar dugaan",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-22",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "なぜなら + Alasan + からだ — alasannya adalah karena ...",
+      "meaning": "alasannya karena; sebabnya adalah ...",
+      "register": "Netral sampai tulisan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-23",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda／Kata Kerja bentuk kamus + 途中で — di tengah ...; sebelum selesai ...",
+      "meaning": "di tengah perjalanan/proses; ketika ... belum selesai",
+      "register": "Netral.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-24",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "決して + Kalimat negatif — sama sekali tidak; tidak akan pernah",
+      "meaning": "sama sekali tidak; tidak akan pernah",
+      "register": "Netral sampai formal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-25",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "別に + Kalimat negatif — tidak terlalu ...; tidak secara khusus ...",
+      "meaning": "tidak terlalu; tidak secara khusus; tidak ada hal tertentu yang ...",
+      "register": "Percakapan; kurang cocok untuk tulisan formal.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+    },
+    {
+      "id": "n3-b8-extra-26",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "とても + Kalimat negatif — sama sekali tidak mungkin ...; tidak sanggup ...",
+      "meaning": "sama sekali tidak mungkin ...; tidak sanggup ...; benar-benar tidak bisa ...",
+      "register": "Netral; umum dalam percakapan.",
+      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     }
   ]
 }
