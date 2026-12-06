@@ -24422,45 +24422,45 @@
         ],
         "collocations": [
           {
-            "phrase": "環境汚染を防ぐ",
+            "phrase": "<ruby>環境汚染<rt>かんきょうおせん</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐ",
             "meaning": "mencegah pencemaran lingkungan"
           },
           {
-            "phrase": "大気汚染が進む",
+            "phrase": "<ruby>大気汚染<rt>たいきおせん</rt></ruby>が<ruby>進<rt>すす</rt></ruby>む",
             "meaning": "pencemaran udara semakin parah"
           },
           {
-            "phrase": "水質汚染の原因",
+            "phrase": "<ruby>水質汚染<rt>すいしつおせん</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>",
             "meaning": "penyebab pencemaran kualitas air"
           },
           {
-            "phrase": "廃棄物を処理する",
+            "phrase": "<ruby>廃棄物<rt>はいきぶつ</rt></ruby>を<ruby>処理<rt>しょり</rt></ruby>する",
             "meaning": "mengolah limbah"
           },
           {
-            "phrase": "ごみを捨てる",
+            "phrase": "ごみを<ruby>捨<rt>す</rt></ruby>てる",
             "meaning": "membuang sampah"
           }
         ],
         "examples": [
           {
-            "kanji": "工場から出る廃棄物を、安全に処理する必要があります。",
+            "kanji": "<ruby>工場<rt>こうじょう</rt></ruby>から<ruby>出<rt>だ</rt></ruby>る<ruby>廃棄物<rt>はいきぶつ</rt></ruby>を、<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>処理<rt>しょり</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>があります。",
             "translation": "Limbah yang dihasilkan pabrik perlu diolah dengan aman."
           },
           {
-            "kanji": "大気汚染を防ぐために、車の利用を減らしています。",
+            "kanji": "<ruby>大気汚染<rt>たいきおせん</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐために、<ruby>車<rt>くるま</rt></ruby>の<ruby>利用<rt>りよう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らしています。",
             "translation": "Untuk mencegah pencemaran udara, penggunaan mobil sedang dikurangi."
           },
           {
-            "kanji": "汚染された水が、近くの川に流れ込んでいます。",
+            "kanji": "<ruby>汚染<rt>おせん</rt></ruby>された<ruby>水<rt>みず</rt></ruby>が、<ruby>近<rt>ちか</rt></ruby>くの<ruby>川<rt>かわ</rt></ruby>に<ruby>流<rt>なが</rt></ruby>れ<ruby>込<rt>こ</rt></ruby>んでいます。",
             "translation": "Air yang tercemar sedang mengalir ke sungai di dekat sini."
           },
           {
-            "kanji": "水質汚染の原因を調べるために、川の水を確認しました。",
+            "kanji": "<ruby>水質汚染<rt>すいしつおせん</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べるために、<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
             "translation": "Kami memeriksa air sungai untuk mencari penyebab pencemaran kualitas air."
           },
           {
-            "kanji": "ごみを決められた場所に出すことが大切です。",
+            "kanji": "ごみを<ruby>決<rt>き</rt></ruby>められた<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>出<rt>だ</rt></ruby>すことが<ruby>大切<rt>たいせつ</rt></ruby>です。",
             "translation": "Penting untuk membuang sampah di tempat yang telah ditentukan."
           }
         ],
@@ -24496,45 +24496,45 @@
         ],
         "collocations": [
           {
-            "phrase": "資源を再利用する",
+            "phrase": "<ruby>資源<rt>しげん</rt></ruby>を<ruby>再利用<rt>さいりよう</rt></ruby>する",
             "meaning": "menggunakan kembali sumber daya"
           },
           {
-            "phrase": "電気を節約する",
+            "phrase": "<ruby>電気<rt>でんき</rt></ruby>を<ruby>節約<rt>せつやく</rt></ruby>する",
             "meaning": "menghemat listrik"
           },
           {
-            "phrase": "二酸化炭素を減らす",
+            "phrase": "<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らす",
             "meaning": "mengurangi karbon dioksida"
           },
           {
-            "phrase": "排出量を調べる",
+            "phrase": "<ruby>排出量<rt>はいしゅつりょう</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べる",
             "meaning": "memeriksa jumlah emisi"
           },
           {
-            "phrase": "地球温暖化を防ぐ",
+            "phrase": "<ruby>地球温暖化<rt>ちきゅうおんだんか</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐ",
             "meaning": "mencegah pemanasan global"
           }
         ],
         "examples": [
           {
-            "kanji": "使わなくなった物を再利用すれば、ごみを減らせます。",
+            "kanji": "<ruby>使<rt>つか</rt></ruby>わなくなった<ruby>物<rt>もの</rt></ruby>を<ruby>再利用<rt>さいりよう</rt></ruby>すれば、ごみを<ruby>減<rt>へ</rt></ruby>らせます。",
             "translation": "Jika barang yang sudah tidak digunakan dipakai kembali, jumlah sampah dapat dikurangi."
           },
           {
-            "kanji": "電気や水を節約することは、大切な取り組みの一つです。",
+            "kanji": "<ruby>電気<rt>でんき</rt></ruby>や<ruby>水<rt>みず</rt></ruby>を<ruby>節約<rt>せつやく</rt></ruby>することは、<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>取り組み<rt>とりくみ</rt></ruby>の<ruby>一つ<rt>ひとつ</rt></ruby>です。",
             "translation": "Menghemat listrik dan air merupakan salah satu upaya yang penting."
           },
           {
-            "kanji": "二酸化炭素の排出量を減らすために、車の利用を見直しています。",
+            "kanji": "<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>の<ruby>排出量<rt>はいしゅつりょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らすために、<ruby>車<rt>くるま</rt></ruby>の<ruby>利用<rt>りよう</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>しています。",
             "translation": "Penggunaan mobil sedang ditinjau kembali untuk mengurangi jumlah emisi karbon dioksida."
           },
           {
-            "kanji": "地球温暖化が進むと、気温が高くなると言われています。",
+            "kanji": "<ruby>地球温暖化<rt>ちきゅうおんだんか</rt></ruby>が<ruby>進<rt>すす</rt></ruby>むと、<ruby>気温<rt>きおん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなると<ruby>言<rt>い</rt></ruby>われています。",
             "translation": "Dikatakan bahwa suhu udara akan meningkat seiring berlanjutnya pemanasan global."
           },
           {
-            "kanji": "温暖化の影響で、冬の気温も変わってきました。",
+            "kanji": "<ruby>温暖化<rt>おんだんか</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>も<ruby>変<rt>か</rt></ruby>わってきました。",
             "translation": "Akibat pemanasan, suhu pada musim dingin juga mulai berubah."
           }
         ],
@@ -24569,45 +24569,45 @@
         ],
         "collocations": [
           {
-            "phrase": "異常気象が続く",
+            "phrase": "<ruby>異常気象<rt>いじょうきしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く",
             "meaning": "cuaca ekstrem terus berlangsung"
           },
           {
-            "phrase": "洪水が発生する",
+            "phrase": "<ruby>洪水<rt>こうずい</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>する",
             "meaning": "banjir terjadi"
           },
           {
-            "phrase": "津波に備える",
+            "phrase": "<ruby>津波<rt>つなみ</rt></ruby>に<ruby>備<rt>そな</rt></ruby>える",
             "meaning": "bersiap menghadapi tsunami"
           },
           {
-            "phrase": "火山の近く",
+            "phrase": "<ruby>火山<rt>かざん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>く",
             "meaning": "dekat gunung berapi"
           },
           {
-            "phrase": "火山が噴火する",
+            "phrase": "<ruby>火山<rt>かざん</rt></ruby>が<ruby>噴火<rt>ふんか</rt></ruby>する",
             "meaning": "gunung berapi meletus"
           }
         ],
         "examples": [
           {
-            "kanji": "異常気象が続き、農作物に大きな影響が出ています。",
+            "kanji": "<ruby>異常気象<rt>いじょうきしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>き、<ruby>農作物<rt>のうさくぶつ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>だ</rt></ruby>ています。",
             "translation": "Cuaca ekstrem terus berlangsung dan memberikan dampak besar terhadap hasil pertanian."
           },
           {
-            "kanji": "大雨のため、町の一部で洪水が発生しました。",
+            "kanji": "<ruby>大雨<rt>おおあめ</rt></ruby>のため、<ruby>町<rt>まち</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>で<ruby>洪水<rt>こうずい</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>しました。",
             "translation": "Akibat hujan deras, banjir terjadi di sebagian wilayah kota."
           },
           {
-            "kanji": "海の近くでは、津波に備えて避難の方法を確認します。",
+            "kanji": "<ruby>海<rt>うみ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くでは、<ruby>津波<rt>つなみ</rt></ruby>に<ruby>備<rt>そな</rt></ruby>えて<ruby>避難<rt>ひなん</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
             "translation": "Di dekat laut, cara evakuasi diperiksa sebagai persiapan menghadapi tsunami."
           },
           {
-            "kanji": "この地域には火山があり、ときどき噴火します。",
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>には<ruby>火山<rt>かざん</rt></ruby>があり、ときどき<ruby>噴火<rt>ふんか</rt></ruby>します。",
             "translation": "Di daerah ini terdapat gunung berapi yang sesekali meletus."
           },
           {
-            "kanji": "火山が噴火した場合は、安全な場所へ移動してください。",
+            "kanji": "<ruby>火山<rt>かざん</rt></ruby>が<ruby>噴火<rt>ふんか</rt></ruby>した<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>へ<ruby>移動<rt>いどう</rt></ruby>してください。",
             "translation": "Jika gunung berapi meletus, silakan berpindah ke tempat yang aman."
           }
         ],
@@ -24642,45 +24642,45 @@
         ],
         "collocations": [
           {
-            "phrase": "安全な場所へ避難する",
+            "phrase": "<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>へ<ruby>避難<rt>ひなん</rt></ruby>する",
             "meaning": "mengungsi ke tempat aman"
           },
           {
-            "phrase": "避難所を開設する",
+            "phrase": "<ruby>避難所<rt>ひなんじょ</rt></ruby>を<ruby>開設<rt>かいせつ</rt></ruby>する",
             "meaning": "membuka tempat pengungsian"
           },
           {
-            "phrase": "救援物資を送る",
+            "phrase": "<ruby>救援物資<rt>きゅうえんぶっし</rt></ruby>を<ruby>送<rt>おく</rt></ruby>る",
             "meaning": "mengirim bantuan darurat"
           },
           {
-            "phrase": "道路を復旧する",
+            "phrase": "<ruby>道路<rt>どうろ</rt></ruby>を<ruby>復旧<rt>ふっきゅう</rt></ruby>する",
             "meaning": "memulihkan jalan"
           },
           {
-            "phrase": "地域の復興を進める",
+            "phrase": "<ruby>地域<rt>ちいき</rt></ruby>の<ruby>復興<rt>ふっこう</rt></ruby>を<ruby>進<rt>すす</rt></ruby>める",
             "meaning": "melanjutkan pemulihan wilayah"
           }
         ],
         "examples": [
           {
-            "kanji": "危険を感じたら、すぐに避難してください。",
+            "kanji": "<ruby>危険<rt>きけん</rt></ruby>を<ruby>感じ<rt>かん</rt></ruby>たら、すぐに<ruby>避難<rt>ひなん</rt></ruby>してください。",
             "translation": "Jika merasa berada dalam bahaya, segera mengungsi."
           },
           {
-            "kanji": "避難所では、水や食料が用意されています。",
+            "kanji": "<ruby>避難所<rt>ひなんじょ</rt></ruby>では、<ruby>水<rt>みず</rt></ruby>や<ruby>食料<rt>しょくりょう</rt></ruby>が<ruby>用意<rt>ようい</rt></ruby>されています。",
             "translation": "Di tempat pengungsian, air dan bahan makanan telah disediakan."
           },
           {
-            "kanji": "災害の後、各地から救援物資が届きました。",
+            "kanji": "<ruby>災害<rt>さいがい</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、<ruby>各地<rt>かくち</rt></ruby>から<ruby>救援物資<rt>きゅうえんぶっし</rt></ruby>が<ruby>届<rt>とど</rt></ruby>きました。",
             "translation": "Setelah bencana, bantuan darurat tiba dari berbagai daerah."
           },
           {
-            "kanji": "壊れた道路を復旧するために、多くの人が働いています。",
+            "kanji": "<ruby>壊<rt>こわ</rt></ruby>れた<ruby>道路<rt>どうろ</rt></ruby>を<ruby>復旧<rt>ふっきゅう</rt></ruby>するために、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>働<rt>はたら</rt></ruby>いています。",
             "translation": "Banyak orang bekerja untuk memulihkan jalan yang rusak."
           },
           {
-            "kanji": "町の人々が協力して、被災地の復興を進めています。",
+            "kanji": "<ruby>町<rt>まち</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>が<ruby>協力<rt>きょうりょく</rt></ruby>して、<ruby>被災地<rt>ひさいち</rt></ruby>の<ruby>復興<rt>ふっこう</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めています。",
             "translation": "Warga kota bekerja sama untuk melanjutkan pemulihan daerah yang terdampak bencana."
           }
         ],
@@ -24716,45 +24716,45 @@
         ],
         "collocations": [
           {
-            "phrase": "発電を行う",
+            "phrase": "<ruby>発電<rt>はつでん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
             "meaning": "melakukan pembangkitan listrik"
           },
           {
-            "phrase": "太陽光を利用する",
+            "phrase": "<ruby>太陽光<rt>たいようこう</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>する",
             "meaning": "memanfaatkan tenaga surya"
           },
           {
-            "phrase": "風力発電",
+            "phrase": "<ruby>風力<rt>ふうりょく</rt></ruby><ruby>発電<rt>はつでん</rt></ruby>",
             "meaning": "pembangkit listrik tenaga angin"
           },
           {
-            "phrase": "発電所を建設する",
+            "phrase": "<ruby>発電所<rt>はつでんしょ</rt></ruby>を<ruby>建設<rt>けんせつ</rt></ruby>する",
             "meaning": "membangun pembangkit listrik"
           },
           {
-            "phrase": "原子力を利用する",
+            "phrase": "<ruby>原子力<rt>げんしりょく</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>する",
             "meaning": "memanfaatkan tenaga nuklir"
           }
         ],
         "examples": [
           {
-            "kanji": "この発電所では、太陽光を使って電力を作っています。",
+            "kanji": "この<ruby>発電所<rt>はつでんしょ</rt></ruby>では、<ruby>太陽光<rt>たいようこう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>電力<rt>でんりょく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っています。",
             "translation": "Pembangkit listrik ini menghasilkan tenaga listrik dengan memanfaatkan sinar matahari."
           },
           {
-            "kanji": "風力を利用した発電は、天気によって量が変わります。",
+            "kanji": "<ruby>風力<rt>ふうりょく</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>した<ruby>発電<rt>はつでん</rt></ruby>は、<ruby>天気<rt>てんき</rt></ruby>によって<ruby>量<rt>りょう</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
             "translation": "Produksi listrik yang memanfaatkan tenaga angin berubah sesuai cuaca."
           },
           {
-            "kanji": "電力が足りないときは、別の発電所から電気を送ります。",
+            "kanji": "<ruby>電力<rt>でんりょく</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないときは、<ruby>別<rt>べつ</rt></ruby>の<ruby>発電所<rt>はつでんしょ</rt></ruby>から<ruby>電気<rt>でんき</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ります。",
             "translation": "Saat tenaga listrik tidak mencukupi, listrik dikirim dari pembangkit lain."
           },
           {
-            "kanji": "原子力による発電について、町で話し合いが行われました。",
+            "kanji": "<ruby>原子力<rt>げんしりょく</rt></ruby>による<ruby>発電<rt>はつでん</rt></ruby>について、<ruby>町<rt>まち</rt></ruby>で<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いが<ruby>行<rt>おこな</rt></ruby>われました。",
             "translation": "Pembahasan mengenai pembangkitan listrik dengan tenaga nuklir telah diadakan di kota."
           },
           {
-            "kanji": "発電の方法を選ぶときは、安全性も考える必要があります。",
+            "kanji": "<ruby>発電<rt>はつでん</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶときは、<ruby>安全性<rt>あんぜんせい</rt></ruby>も<ruby>考<rt>かんが</rt></ruby>える<ruby>必要<rt>ひつよう</rt></ruby>があります。",
             "translation": "Saat memilih metode pembangkitan listrik, aspek keselamatan juga perlu dipertimbangkan."
           }
         ],
@@ -24787,45 +24787,45 @@
         ],
         "collocations": [
           {
-            "phrase": "節電する",
+            "phrase": "<ruby>節電<rt>せつでん</rt></ruby>する",
             "meaning": "menghemat listrik"
           },
           {
-            "phrase": "ごみを分別する",
+            "phrase": "ごみを<ruby>分別<rt>ぶんべつ</rt></ruby>する",
             "meaning": "memilah sampah"
           },
           {
-            "phrase": "古い製品を回収する",
+            "phrase": "<ruby>古<rt>ふる</rt></ruby>い<ruby>製品<rt>せいひん</rt></ruby>を<ruby>回収<rt>かいしゅう</rt></ruby>する",
             "meaning": "mengumpulkan kembali produk lama"
           },
           {
-            "phrase": "資源を再利用する",
+            "phrase": "<ruby>資源<rt>しげん</rt></ruby>を<ruby>再利用<rt>さいりよう</rt></ruby>する",
             "meaning": "memanfaatkan kembali sumber daya"
           },
           {
-            "phrase": "ごみの量を減らす",
+            "phrase": "ごみの<ruby>量<rt>りょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らす",
             "meaning": "mengurangi jumlah sampah"
           }
         ],
         "examples": [
           {
-            "kanji": "使わない部屋の電気を消して、節電するようにしています。",
+            "kanji": "<ruby>使<rt>つか</rt></ruby>わない<ruby>部屋<rt>へや</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>を<ruby>消<rt>け</rt></ruby>して、<ruby>節電<rt>せつでん</rt></ruby>するようにしています。",
             "translation": "Saya membiasakan diri menghemat listrik dengan mematikan lampu di kamar yang tidak digunakan."
           },
           {
-            "kanji": "ごみを分別して、決められた日に出してください。",
+            "kanji": "ごみを<ruby>分別<rt>ぶんべつ</rt></ruby>して、<ruby>決<rt>き</rt></ruby>められた<ruby>日<rt>ひ</rt></ruby>に<ruby>出<rt>だ</rt></ruby>してください。",
             "translation": "Silakan pilah sampah dan buang pada hari yang telah ditentukan."
           },
           {
-            "kanji": "市は古い家電製品を回収しています。",
+            "kanji": "<ruby>市<rt>し</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い<ruby>家電製品<rt>かでんせいひん</rt></ruby>を<ruby>回収<rt>かいしゅう</rt></ruby>しています。",
             "translation": "Pemerintah kota sedang mengumpulkan kembali peralatan elektronik rumah tangga yang lama."
           },
           {
-            "kanji": "回収したびんや紙は、再利用されます。",
+            "kanji": "<ruby>回収<rt>かいしゅう</rt></ruby>したびんや<ruby>紙<rt>かみ</rt></ruby>は、<ruby>再利用<rt>さいりよう</rt></ruby>されます。",
             "translation": "Botol dan kertas yang telah dikumpulkan akan digunakan kembali."
           },
           {
-            "kanji": "資源を無駄にしないために、ごみの量を減らしましょう。",
+            "kanji": "<ruby>資源<rt>しげん</rt></ruby>を<ruby>無駄<rt>むだ</rt></ruby>にしないために、ごみの<ruby>量<rt>りょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らしましょう。",
             "translation": "Mari kurangi jumlah sampah agar sumber daya tidak terbuang sia-sia."
           }
         ],
