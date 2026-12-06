@@ -6639,5 +6639,220 @@
         "explanation": "選挙（せんきょ）adalah proses pemilihan umum."
       }
     ]
+  },
+  {
+    "bab": 80,
+    "questions": [
+      {
+        "id": "b80-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pemberitaan atau pelaporan berita.",
+        "sentence": "報道機関は、正しい情報を（ ___ ）する必要があります。",
+        "answer": "報道",
+        "options": [
+          "報道",
+          "編集",
+          "投稿",
+          "配信"
+        ],
+        "explanation": "報道（ほうどう）berarti pemberitaan atau pelaporan berita."
+      },
+      {
+        "id": "b80-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perusahaan surat kabar.",
+        "sentence": "父は地元の（ ___ ）で働いています。",
+        "answer": "新聞社",
+        "options": [
+          "新聞社",
+          "出版社",
+          "放送局",
+          "図書館"
+        ],
+        "explanation": "新聞社（しんぶんしゃ）adalah perusahaan yang menerbitkan surat kabar."
+      },
+      {
+        "id": "b80-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti berita kilat.",
+        "sentence": "事故についての（ ___ ）が、すぐに発表されました。",
+        "answer": "速報",
+        "options": [
+          "速報",
+          "連載",
+          "特集",
+          "見出し"
+        ],
+        "explanation": "速報（そくほう）adalah berita yang disampaikan dengan cepat."
+      },
+      {
+        "id": "b80-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti peliputan.",
+        "sentence": "記者は現場で（ ___ ）を行いました。",
+        "answer": "取材",
+        "options": [
+          "取材",
+          "編集",
+          "放送",
+          "配信"
+        ],
+        "explanation": "取材（しゅざい）adalah kegiatan mengumpulkan informasi untuk berita."
+      },
+      {
+        "id": "b80-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti sumber informasi.",
+        "sentence": "記事を書く前に、（ ___ ）を確認します。",
+        "answer": "情報源",
+        "options": [
+          "情報源",
+          "読者",
+          "筆者",
+          "出版社"
+        ],
+        "explanation": "情報源（じょうほうげん）adalah sumber asal informasi."
+      },
+      {
+        "id": "b80-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti naskah.",
+        "sentence": "完成した（ ___ ）を出版社に送りました。",
+        "answer": "原稿",
+        "options": [
+          "原稿",
+          "見出し",
+          "書籍",
+          "番組"
+        ],
+        "explanation": "原稿（げんこう）adalah naskah sebelum diterbitkan."
+      },
+      {
+        "id": "b80-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti editor.",
+        "sentence": "（ ___ ）が文章の内容を確認しています。",
+        "answer": "編集者",
+        "options": [
+          "編集者",
+          "読者",
+          "視聴者",
+          "筆者"
+        ],
+        "explanation": "編集者（へんしゅうしゃ）adalah orang yang menyunting naskah."
+      },
+      {
+        "id": "b80-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti buku atau bahan pustaka.",
+        "sentence": "図書館で日本の歴史に関する（ ___ ）を借りました。",
+        "answer": "書籍",
+        "options": [
+          "書籍",
+          "速報",
+          "週刊誌",
+          "原稿"
+        ],
+        "explanation": "書籍（しょせき）berarti buku atau bahan pustaka."
+      },
+      {
+        "id": "b80-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti majalah mingguan.",
+        "sentence": "駅で新しい（ ___ ）を買いました。",
+        "answer": "週刊誌",
+        "options": [
+          "週刊誌",
+          "新聞社",
+          "書籍",
+          "報道機関"
+        ],
+        "explanation": "週刊誌（しゅうかんし）adalah majalah yang diterbitkan setiap minggu."
+      },
+      {
+        "id": "b80-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti judul atau kepala tulisan.",
+        "sentence": "記事の（ ___ ）を読んで、内容に興味を持ちました。",
+        "answer": "見出し",
+        "options": [
+          "見出し",
+          "原稿",
+          "情報源",
+          "連載"
+        ],
+        "explanation": "見出し（みだし）adalah judul atau kepala tulisan."
+      },
+      {
+        "id": "b80-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti rubrik khusus.",
+        "sentence": "今月の雑誌では、環境問題を（ ___ ）しています。",
+        "answer": "特集",
+        "options": [
+          "特集",
+          "投稿",
+          "伝達",
+          "視聴"
+        ],
+        "explanation": "特集（とくしゅう）adalah rubrik khusus yang membahas suatu tema."
+      },
+      {
+        "id": "b80-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti memuat tulisan di media.",
+        "sentence": "新聞に読者の意見を（ ___ ）しました。",
+        "answer": "掲載",
+        "options": [
+          "掲載",
+          "編集",
+          "取材",
+          "放送"
+        ],
+        "explanation": "掲載する（けいさいする）berarti memuat tulisan atau gambar di media."
+      },
+      {
+        "id": "b80-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pembaca.",
+        "sentence": "この本は、多くの（ ___ ）に読まれています。",
+        "answer": "読者",
+        "options": [
+          "読者",
+          "筆者",
+          "記者",
+          "視聴者"
+        ],
+        "explanation": "読者（どくしゃ）adalah orang yang membaca."
+      },
+      {
+        "id": "b80-v14",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mengirim tulisan atau kontribusi.",
+        "sentence": "読者が新聞社に意見を（ ___ ）しました。",
+        "answer": "投稿",
+        "options": [
+          "投稿",
+          "掲載",
+          "報道",
+          "配信"
+        ],
+        "explanation": "投稿する（とうこうする）berarti mengirim tulisan, foto, atau pendapat."
+      },
+      {
+        "id": "b80-v15",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mendistribusikan konten digital.",
+        "sentence": "会社はインターネットで動画を（ ___ ）しています。",
+        "answer": "配信",
+        "options": [
+          "配信",
+          "放送",
+          "取材",
+          "編集"
+        ],
+        "explanation": "配信する（はいしんする）berarti mendistribusikan konten melalui jaringan atau layanan digital."
+      }
+    ]
   }
 ]
