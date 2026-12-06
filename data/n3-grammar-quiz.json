@@ -5,30 +5,30 @@
       {
         "id": "b51-g1",
         "type": "grammar",
-        "question": "Pola ようになる menunjukkan perubahan kemampuan atau kebiasaan. Lengkapi kalimat berikut.",
-        "sentence": "毎日練習したので、漢字が読める（ ___ ）なった。",
-        "answer": "ように",
+        "question": "～っけ digunakan ketika pembicara mencoba mengingat atau memastikan informasi yang pernah diketahui. Lengkapi kalimat berikut.",
+        "sentence": "あの店の名前、何（ ___ ）？",
+        "answer": "だっけ",
         "options": [
-          "ように",
-          "ことに",
-          "ために",
-          "ばかりに"
+          "だっけ",
+          "ものか",
+          "つつ",
+          "ものではない"
         ],
-        "explanation": "Bentuk potensial 読める diikuti ようになる menyatakan perubahan kemampuan: sekarang menjadi bisa membaca kanji."
+        "explanation": "Kata benda 何 + だっけ dipakai untuk mengingat kembali nama toko yang pernah diketahui: 'nama toko itu apa tadi, ya?'"
       },
       {
         "id": "b51-g2",
         "type": "grammar",
-        "question": "Pilih bentuk yang menyatakan usaha atau kebiasaan yang sengaja dijaga.",
-        "sentence": "健康のために、毎朝三十分歩くように（ ___ ）。",
-        "answer": "しています",
+        "question": "Pilih pola yang menyatakan penolakan sangat tegas: 'Mana mungkin aku percaya penjelasan seperti itu!'",
+        "sentence": "あんな無責任な説明を信じる（ ___ ）。",
+        "answer": "ものか",
         "options": [
-          "しています",
-          "なっています",
-          "決まっています",
-          "ばかりです"
+          "ものか",
+          "はずだ",
+          "ことにする",
+          "つつある"
         ],
-        "explanation": "～ようにしています menyatakan usaha yang dilakukan secara sadar dan berulang untuk menjaga suatu kebiasaan."
+        "explanation": "Kata kerja bentuk kamus + ものか menyatakan penolakan atau bantahan yang kuat. Ini bukan pertanyaan sungguhan."
       },
       {
         "id": "b51-g3",
@@ -47,30 +47,30 @@
       {
         "id": "b51-g4",
         "type": "grammar",
-        "question": "Lengkapi kalimat dengan ungkapan dugaan kuat berdasarkan informasi yang diketahui.",
-        "sentence": "田中さんはもう家に帰っている（ ___ ）だから、電話してみよう。",
-        "answer": "はず",
+        "question": "～たところ memperkenalkan hasil atau temuan setelah suatu tindakan dilakukan. Lengkapi kalimat berikut.",
+        "sentence": "詳しく調べた（ ___ ）、数字に誤りが見つかった。",
+        "answer": "ところ",
         "options": [
-          "はず",
-          "つもり",
           "ところ",
-          "まま"
+          "ばかり",
+          "つつ",
+          "ものか"
         ],
-        "explanation": "～はずだ menyatakan bahwa sesuatu seharusnya benar berdasarkan alasan atau informasi yang dimiliki."
+        "explanation": "調べたところ、... berarti 'setelah diperiksa, ternyata ...'. Pola ini melaporkan temuan, bukan tindakan yang baru saja selesai."
       },
       {
         "id": "b51-g5",
         "type": "grammar",
-        "question": "Pola ～たばかり menyatakan bahwa suatu kejadian baru saja berlangsung.",
-        "sentence": "この店は先月開店した（ ___ ）なので、まだ新しい。",
-        "answer": "ばかり",
+        "question": "Pilih pola formal yang berarti 'meskipun mengetahui bahwa ...'.",
+        "sentence": "悪いと知り（ ___ ）、同じことを繰り返してしまった。",
+        "answer": "つつ",
         "options": [
+          "つつ",
+          "ように",
           "ばかり",
-          "ところ",
-          "まま",
-          "うち"
+          "としたら"
         ],
-        "explanation": "Kata kerja bentuk-た + ばかり menunjukkan bahwa kejadian baru saja terjadi menurut sudut pandang pembicara."
+        "explanation": "Batang bentuk-ます + つつ dapat menyatakan bahwa seseorang tetap melakukan sesuatu meskipun menyadari keadaan yang berlawanan. 知ります → 知りつつ."
       },
       {
         "id": "b51-v1",
@@ -103,30 +103,30 @@
       {
         "id": "b51-g8",
         "type": "grammar",
-        "question": "ようになる menyatakan perubahan kemampuan atau keadaan yang terjadi seiring waktu.",
-        "sentence": "日本に来てから、自分で料理をする（ ___ ）なった。",
-        "answer": "ように",
+        "question": "とされている menyampaikan pandangan atau penilaian yang dianggap berlaku secara luas. Lengkapi kalimat berikut.",
+        "sentence": "この建物は、百年以上前に建てられたと（ ___ ）。",
+        "answer": "されている",
         "options": [
-          "ように",
-          "ことに",
-          "ために",
-          "ところに"
+          "されている",
+          "している",
+          "なっている",
+          "決まっている"
         ],
-        "explanation": "Kata kerja bentuk kamus + ようになる menunjukkan perubahan kebiasaan atau kemampuan. 料理をするようになった berarti 'menjadi terbiasa memasak sendiri'."
+        "explanation": "～とされている menyatakan bahwa suatu hal dianggap atau dipandang demikian secara umum, bukan sekadar kabar pribadi."
       },
       {
         "id": "b51-g9",
         "type": "grammar",
-        "question": "ようにしている menyatakan usaha sadar yang dilakukan secara berulang.",
-        "sentence": "忘れ物をしないように、前の晩にかばんを準備するように（ ___ ）。",
-        "answer": "している",
+        "question": "～ことは～が mengakui bahwa suatu hal memang benar, lalu memberikan catatan atau batasan. Lengkapi kalimat berikut.",
+        "sentence": "この店の料理はおいしいことはおいしい（ ___ ）、値段が少し高い。",
+        "answer": "が",
         "options": [
-          "している",
-          "なっている",
-          "決まっている",
-          "してしまう"
+          "が",
+          "ので",
+          "ため",
+          "さえ"
         ],
-        "explanation": "～ようにしている menunjukkan kebiasaan yang sengaja dijaga agar tujuan tertentu tercapai."
+        "explanation": "Predikat おいしい diulang untuk mengakui bahwa masakannya memang enak, lalu が memperkenalkan catatan bahwa harganya agak mahal."
       },
       {
         "id": "b51-g10",
@@ -145,72 +145,72 @@
       {
         "id": "b51-g11",
         "type": "grammar",
-        "question": "Pilih pola untuk menyatakan keputusan atau pengaturan yang sudah ditetapkan.",
-        "sentence": "来週の会議はオンラインで行う（ ___ ）なりました。",
-        "answer": "ことに",
+        "question": "Pilih pola yang menegaskan keyakinan kuat bahwa seseorang pasti akan menyelesaikan tugasnya.",
+        "sentence": "彼なら、この仕事を最後までやり遂げるに（ ___ ）。",
+        "answer": "決まっている",
         "options": [
-          "ことに",
-          "ように",
-          "はずに",
-          "ばかりに"
+          "決まっている",
+          "関している",
+          "よっている",
+          "比べている"
         ],
-        "explanation": "～ことになりました menyatakan bahwa suatu keputusan atau pengaturan telah ditetapkan, bukan semata-mata keputusan pribadi pembicara."
+        "explanation": "～に決まっている menyatakan keyakinan kuat pembicara bahwa sesuatu sudah pasti demikian."
       },
       {
         "id": "b51-g12",
         "type": "grammar",
-        "question": "はずだ dipakai untuk menyimpulkan sesuatu berdasarkan informasi atau alasan yang masuk akal.",
-        "sentence": "彼はもう家を出たのだから、そろそろ駅に着く（ ___ ）です。",
-        "answer": "はず",
+        "question": "～というものではない digunakan untuk membantah anggapan umum yang terlalu sederhana. Lengkapi kalimat berikut.",
+        "sentence": "努力すれば必ず成功するという（ ___ ）。",
+        "answer": "ものではない",
         "options": [
-          "はず",
-          "つもり",
-          "わけ",
-          "まま"
+          "ものではない",
+          "わけにはいかない",
+          "ことにする",
+          "ばかりだ"
         ],
-        "explanation": "～はずだ menyatakan perkiraan kuat berdasarkan informasi yang diketahui: seharusnya dia segera tiba di stasiun."
+        "explanation": "～というものではない berarti 'bukan berarti selalu ...'. Pola ini menolak generalisasi bahwa usaha pasti selalu menghasilkan keberhasilan."
       },
       {
         "id": "b51-g13",
         "type": "grammar",
-        "question": "Pilih ところ yang menunjukkan kegiatan akan segera dimulai.",
-        "sentence": "これから昼ご飯を食べる（ ___ ）です。",
-        "answer": "ところ",
+        "question": "～ばかりだ menyatakan perubahan yang terus bergerak ke satu arah. Lengkapi kalimat berikut.",
+        "sentence": "物価は上がる（ ___ ）で、生活が苦しくなっている。",
+        "answer": "ばかり",
         "options": [
-          "ところ",
           "ばかり",
-          "まま",
-          "わけ"
+          "ところ",
+          "つつ",
+          "ものか"
         ],
-        "explanation": "Kata kerja bentuk kamus + ところだ menyatakan tindakan yang tepat akan dilakukan. 食べるところです berarti 'baru akan makan'."
+        "explanation": "Kata kerja bentuk kamus + ばかりだ menunjukkan perubahan yang terus berlangsung ke satu arah. Di sini harga terus naik."
       },
       {
         "id": "b51-g14",
         "type": "grammar",
-        "question": "わけではない menyangkal kesimpulan secara keseluruhan, bukan menolak semua hal.",
-        "sentence": "日本語が嫌いな（ ___ ）ではないが、漢字は難しいと思う。",
-        "answer": "わけ",
+        "question": "Bedakan ～つつある dari ～つつ. Pilih bentuk yang menyatakan perubahan yang sedang berlangsung secara bertahap.",
+        "sentence": "世界の人口は増え（ ___ ）。",
+        "answer": "つつある",
         "options": [
-          "わけ",
-          "はず",
-          "ところ",
-          "つもり"
+          "つつある",
+          "つつ",
+          "ばかりだ",
+          "ことになる"
         ],
-        "explanation": "～わけではない berarti 'bukan berarti ...'. Pembicara tidak membenci bahasa Jepang, tetapi merasa kanji sulit."
+        "explanation": "Batang bentuk-ます + つつある menunjukkan proses perubahan yang terus berlangsung: 増えつつある = sedang terus bertambah."
       },
       {
         "id": "b51-g15",
         "type": "grammar",
-        "question": "Pilih pola untuk menyatakan tujuan suatu tindakan.",
-        "sentence": "日本の大学に入る（ ___ ）、毎日日本語を勉強している。",
-        "answer": "ために",
+        "question": "Dalam bab ini, ～ために dipakai untuk menyatakan sebab dalam gaya yang lebih formal. Lengkapi kalimat berikut.",
+        "sentence": "大雪の（ ___ ）、電車が一時運休した。",
+        "answer": "ため",
         "options": [
-          "ために",
-          "ばかりに",
-          "ところに",
-          "わけに"
+          "ため",
+          "おかげ",
+          "ついで",
+          "ものがある"
         ],
-        "explanation": "Kata kerja bentuk kamus + ために menyatakan tujuan: belajar bahasa Jepang setiap hari agar dapat masuk universitas di Jepang."
+        "explanation": "Kata benda + の + ため（に） menyatakan sebab. 大雪のため berarti 'karena salju lebat', bukan tujuan."
       },
       {
         "id": "b51-g16",
@@ -276,16 +276,16 @@
       {
         "id": "b52-g2",
         "type": "grammar",
-        "question": "Lengkapi kalimat dengan pola yang berarti 'sesuai dengan'.",
-        "sentence": "説明書に書いてある（ ___ ）に、機械を操作してください。",
-        "answer": "とおり",
+        "question": "～限りでは membatasi pernyataan pada informasi yang diketahui atau diperiksa. Lengkapi kalimat berikut.",
+        "sentence": "私が知っている（ ___ ）では、この店は日曜日も営業している。",
+        "answer": "限り",
         "options": [
-          "とおり",
+          "限り",
           "ついで",
-          "あまり",
-          "わり"
+          "せい",
+          "とおり"
         ],
-        "explanation": "～とおりに berarti melakukan sesuatu sesuai dengan contoh, instruksi, atau keadaan yang disebutkan."
+        "explanation": "私が知っている限りでは berarti 'sejauh yang saya tahu'. Pembicara membatasi pernyataannya pada informasi yang dimiliki."
       },
       {
         "id": "b52-g3",
@@ -430,16 +430,16 @@
       {
         "id": "b52-g13",
         "type": "grammar",
-        "question": "そうだ bentuk penampilan digunakan untuk menyampaikan kesan berdasarkan apa yang terlihat.",
-        "sentence": "このケーキはとてもおいし（ ___ ）ですね。",
-        "answer": "そう",
+        "question": "～ものがある menyatakan bahwa sesuatu memiliki kualitas atau daya yang menimbulkan kesan kuat. Lengkapi kalimat berikut.",
+        "sentence": "この作品には、人の心を動かす（ ___ ）がある。",
+        "answer": "もの",
         "options": [
-          "そう",
-          "らしい",
+          "もの",
           "よう",
-          "みたい"
+          "そう",
+          "ため"
         ],
-        "explanation": "Kata sifat-い tanpa い + そうだ menyatakan kesan dari penampilan. おいしそう berarti 'kelihatannya enak'."
+        "explanation": "心を動かすものがある berarti karya tersebut memiliki sesuatu yang mampu menggerakkan hati. もの di sini bukan benda konkret, melainkan daya atau kualitas."
       },
       {
         "id": "b52-g14",
@@ -739,6 +739,20 @@
           "にもかかわらず"
         ],
         "explanation": "古い建物もあれば、新しい建物もある berarti ada bangunan lama dan ada pula bangunan baru."
+      },
+      {
+        "id": "b53-g19",
+        "type": "grammar",
+        "question": "～にほかならない menegaskan bahwa sesuatu tidak lain adalah hal yang disebutkan. Lengkapi kalimat berikut.",
+        "sentence": "この成功は、長年の努力の結果（ ___ ）。",
+        "answer": "にほかならない",
+        "options": [
+          "にほかならない",
+          "によって",
+          "に関して",
+          "に応じて"
+        ],
+        "explanation": "名詞 + にほかならない menegaskan bahwa keberhasilan tersebut tepat merupakan hasil dari usaha bertahun-tahun. Pola ini menyatakan penegasan, bukan dugaan."
       }
     ]
   },
@@ -804,16 +818,16 @@
       {
         "id": "b54-g5",
         "type": "grammar",
-        "question": "Lengkapi pola perbandingan yang menyatakan bahwa semakin sering berlatih, semakin mahir seseorang.",
-        "sentence": "練習すればする（ ___ ）、上手になります。",
-        "answer": "ほど",
+        "question": "にわたって digunakan untuk menyatakan rentang wilayah atau waktu yang mencakup keseluruhan cakupan tersebut. Lengkapi kalimat berikut.",
+        "sentence": "この調査は、全国の二十の地域（ ___ ）行われた。",
+        "answer": "にわたって",
         "options": [
-          "ほど",
-          "だけ",
-          "しか",
-          "まで"
+          "にわたって",
+          "に比べて",
+          "最中に",
+          "以来"
         ],
-        "explanation": "～ば～ほど berarti 'semakin ..., semakin ...'. Bentuk pertama memakai bentuk-ば dan bagian kedua memakai ほど."
+        "explanation": "地域 + にわたって menunjukkan bahwa penelitian dilakukan di sepanjang／mencakup dua puluh wilayah di seluruh negeri."
       },
       {
         "id": "b54-v1",
