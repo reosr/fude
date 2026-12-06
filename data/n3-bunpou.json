@@ -23441,5 +23441,586 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 22,
+    "level": "N3",
+    "title": "Kosakata N3 14: Perdagangan, Pembayaran, dan Layanan",
+    "tips": "Bab ini membahas biaya, rekening, transaksi, pembelian, pengiriman, serta layanan administrasi. Perhatikan perbedaan <b>返品する</b> (mengembalikan barang yang sudah dibeli) dan <b>返却する</b> (mengembalikan barang yang dipinjam). <b>振り込む</b> berarti mengirim uang ke rekening, sedangkan <b>引き落とす</b> berarti menarik uang dari rekening secara otomatis. <b>取り消す</b> membatalkan pesanan atau reservasi tertentu, sedangkan <b>解約する</b> mengakhiri kontrak atau layanan.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "費用",
+        "kana": "ひよう",
+        "romaji": "hiyou",
+        "meaning": "biaya; pengeluaran yang diperlukan"
+      },
+      {
+        "kanji": "手数料",
+        "kana": "てすうりょう",
+        "romaji": "tesuuryou",
+        "meaning": "biaya layanan atau administrasi"
+      },
+      {
+        "kanji": "領収書",
+        "kana": "りょうしゅうしょ",
+        "romaji": "ryoushuusho",
+        "meaning": "kuitansi; bukti pembayaran"
+      },
+      {
+        "kanji": "支出",
+        "kana": "ししゅつ",
+        "romaji": "shishutsu",
+        "meaning": "pengeluaran uang"
+      },
+      {
+        "kanji": "口座",
+        "kana": "こうざ",
+        "romaji": "kouza",
+        "meaning": "rekening bank"
+      },
+      {
+        "kanji": "残高",
+        "kana": "ざんだか",
+        "romaji": "zandaka",
+        "meaning": "saldo; jumlah uang yang tersisa"
+      },
+      {
+        "kanji": "在庫",
+        "kana": "ざいこ",
+        "romaji": "zaiko",
+        "meaning": "persediaan; stok barang"
+      },
+      {
+        "kanji": "契約",
+        "kana": "けいやく",
+        "romaji": "keiyaku",
+        "meaning": "kontrak; perjanjian"
+      },
+      {
+        "kanji": "商品",
+        "kana": "しょうひん",
+        "romaji": "shouhin",
+        "meaning": "barang dagangan; produk"
+      },
+      {
+        "kanji": "品質",
+        "kana": "ひんしつ",
+        "romaji": "hinshitsu",
+        "meaning": "kualitas; mutu"
+      },
+      {
+        "kanji": "購入する",
+        "kana": "こうにゅうする",
+        "romaji": "kounyuu suru",
+        "meaning": "membeli; melakukan pembelian"
+      },
+      {
+        "kanji": "受け付ける",
+        "kana": "うけつける",
+        "romaji": "uketsukeru",
+        "meaning": "menerima permohonan atau pendaftaran"
+      },
+      {
+        "kanji": "届け出る",
+        "kana": "とどけでる",
+        "romaji": "todokederu",
+        "meaning": "melaporkan atau memberitahukan secara resmi"
+      },
+      {
+        "kanji": "取り消す",
+        "kana": "とりけす",
+        "romaji": "torikesu",
+        "meaning": "membatalkan; mencabut"
+      },
+      {
+        "kanji": "返却する",
+        "kana": "へんきゃくする",
+        "romaji": "henkyaku suru",
+        "meaning": "mengembalikan barang yang dipinjam"
+      },
+      {
+        "kanji": "返金する",
+        "kana": "へんきんする",
+        "romaji": "henkin suru",
+        "meaning": "mengembalikan uang; memberi pengembalian dana"
+      },
+      {
+        "kanji": "中止する",
+        "kana": "ちゅうしする",
+        "romaji": "chuushi suru",
+        "meaning": "menghentikan; membatalkan kegiatan"
+      },
+      {
+        "kanji": "再開する",
+        "kana": "さいかいする",
+        "romaji": "saikai suru",
+        "meaning": "memulai kembali; membuka kembali"
+      },
+      {
+        "kanji": "申請する",
+        "kana": "しんせいする",
+        "romaji": "shinsei suru",
+        "meaning": "mengajukan permohonan resmi"
+      },
+      {
+        "kanji": "更新する",
+        "kana": "こうしんする",
+        "romaji": "koushin suru",
+        "meaning": "memperbarui; memperpanjang masa berlaku"
+      },
+      {
+        "kanji": "確保する",
+        "kana": "かくほする",
+        "romaji": "kakuho suru",
+        "meaning": "memastikan ketersediaan; mengamankan"
+      },
+      {
+        "kanji": "浪費する",
+        "kana": "ろうひする",
+        "romaji": "rouhi suru",
+        "meaning": "menghambur-hamburkan; memboroskan"
+      },
+      {
+        "kanji": "宣伝する",
+        "kana": "せんでんする",
+        "romaji": "senden suru",
+        "meaning": "mengiklankan; mempromosikan"
+      },
+      {
+        "kanji": "競争する",
+        "kana": "きょうそうする",
+        "romaji": "kyousou suru",
+        "meaning": "bersaing; berkompetisi"
+      },
+      {
+        "kanji": "返品する",
+        "kana": "へんぴんする",
+        "romaji": "henpin suru",
+        "meaning": "mengembalikan barang yang sudah dibeli"
+      },
+      {
+        "kanji": "発送する",
+        "kana": "はっそうする",
+        "romaji": "hassou suru",
+        "meaning": "mengirim barang; memproses pengiriman"
+      },
+      {
+        "kanji": "振り込む",
+        "kana": "ふりこむ",
+        "romaji": "furikomu",
+        "meaning": "mentransfer uang ke rekening"
+      },
+      {
+        "kanji": "引き落とす",
+        "kana": "ひきおとす",
+        "romaji": "hikiotosu",
+        "meaning": "mendebit atau menarik uang secara otomatis dari rekening"
+      },
+      {
+        "kanji": "取引",
+        "kana": "とりひき",
+        "romaji": "torihiki",
+        "meaning": "transaksi; kegiatan perdagangan"
+      },
+      {
+        "kanji": "解約する",
+        "kana": "かいやくする",
+        "romaji": "kaiyaku suru",
+        "meaning": "mengakhiri kontrak atau berlangganan"
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Biaya, rekening, dan bukti pembayaran",
+        "explanation": "Kelompok ini digunakan ketika membicarakan biaya suatu urusan, pengeluaran, rekening bank, dan bukti pembayaran. 手数料 adalah biaya tambahan untuk layanan atau proses tertentu, sedangkan 費用 lebih umum untuk biaya yang diperlukan.",
+        "focusWords": [
+          "費用",
+          "手数料",
+          "領収書",
+          "支出",
+          "口座",
+          "残高"
+        ],
+        "collocations": [
+          {
+            "phrase": "費用がかかる",
+            "meaning": "membutuhkan biaya"
+          },
+          {
+            "phrase": "手数料を支払う",
+            "meaning": "membayar biaya layanan"
+          },
+          {
+            "phrase": "領収書を受け取る",
+            "meaning": "menerima kuitansi"
+          },
+          {
+            "phrase": "支出を記録する",
+            "meaning": "mencatat pengeluaran"
+          },
+          {
+            "phrase": "口座を開く",
+            "meaning": "membuka rekening"
+          },
+          {
+            "phrase": "残高を確認する",
+            "meaning": "memeriksa saldo"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この手続きには、少し<ruby>費用<rt>ひよう</rt></ruby>がかかります。",
+            "translation": "Prosedur ini membutuhkan sedikit biaya."
+          },
+          {
+            "kanji": "銀行で送金するときは、一定の<ruby>手数料<rt>てすうりょう</rt></ruby>が必要です。",
+            "translation": "Saat mengirim uang melalui bank, diperlukan biaya layanan tertentu."
+          },
+          {
+            "kanji": "支払いが終わったら、<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を受け取ってください。",
+            "translation": "Setelah pembayaran selesai, silakan terima kuitansinya."
+          },
+          {
+            "kanji": "毎月の<ruby>支出<rt>ししゅつ</rt></ruby>を記録し、<ruby>口座<rt>こうざ</rt></ruby>の<ruby>残高<rt>ざんだか</rt></ruby>を確認します。",
+            "translation": "Saya mencatat pengeluaran setiap bulan dan memeriksa saldo rekening."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "費用 dan 手数料",
+            "text": "費用（ひよう）adalah biaya secara umum untuk melakukan sesuatu. 手数料（てすうりょう）adalah biaya yang dibayarkan untuk layanan atau proses, misalnya transfer bank atau administrasi."
+          },
+          {
+            "title": "支出",
+            "text": "支出（ししゅつ）menyoroti uang yang dikeluarkan. Kata ini sering digunakan dalam pencatatan keuangan, anggaran, atau laporan."
+          },
+          {
+            "title": "口座 dan 残高",
+            "text": "口座（こうざ）adalah rekening, sedangkan 残高（ざんだか）adalah jumlah uang yang masih tercatat di rekening tersebut."
+          }
+        ]
+      },
+      {
+        "title": "Barang, kontrak, dan kualitas",
+        "explanation": "Kosakata ini digunakan untuk membicarakan produk yang dijual, mutu barang, ketersediaan stok, perjanjian, dan persaingan usaha. 在庫 menunjukkan jumlah barang yang masih tersedia.",
+        "focusWords": [
+          "商品",
+          "品質",
+          "在庫",
+          "契約",
+          "宣伝する",
+          "競争する"
+        ],
+        "collocations": [
+          {
+            "phrase": "商品を選ぶ",
+            "meaning": "memilih barang"
+          },
+          {
+            "phrase": "品質を保つ",
+            "meaning": "menjaga kualitas"
+          },
+          {
+            "phrase": "在庫を確認する",
+            "meaning": "memeriksa stok"
+          },
+          {
+            "phrase": "契約を結ぶ",
+            "meaning": "membuat kontrak"
+          },
+          {
+            "phrase": "商品を宣伝する",
+            "meaning": "mempromosikan produk"
+          },
+          {
+            "phrase": "価格で競争する",
+            "meaning": "bersaing dalam harga"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この店では、<ruby>品質<rt>ひんしつ</rt></ruby>の高い<ruby>商品<rt>しょうひん</rt></ruby>を販売しています。",
+            "translation": "Toko ini menjual produk berkualitas tinggi."
+          },
+          {
+            "kanji": "人気の<ruby>商品<rt>しょうひん</rt></ruby>は、すぐに<ruby>在庫<rt>ざいこ</rt></ruby>がなくなることがあります。",
+            "translation": "Stok produk yang populer terkadang cepat habis."
+          },
+          {
+            "kanji": "新しい<ruby>契約<rt>けいやく</rt></ruby>を結ぶ前に、内容をよく確認してください。",
+            "translation": "Sebelum membuat kontrak baru, periksalah isinya dengan saksama."
+          },
+          {
+            "kanji": "会社は新商品を<ruby>宣伝<rt>せんでん</rt></ruby>するために、動画を作りました。",
+            "translation": "Perusahaan membuat video untuk mempromosikan produk baru."
+          },
+          {
+            "kanji": "二つの会社が新しい<ruby>市場<rt>しじょう</rt></ruby>で<ruby>競争<rt>きょうそう</rt></ruby>しています。",
+            "translation": "Dua perusahaan sedang bersaing di pasar baru."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "商品",
+            "text": "商品（しょうひん）adalah barang atau produk yang ditawarkan untuk dijual. 製品（せいひん）lebih sering menekankan hasil produksi atau barang yang dibuat."
+          },
+          {
+            "title": "在庫",
+            "text": "在庫（ざいこ）menunjukkan persediaan yang masih tersedia. 在庫がある berarti stok tersedia, sedangkan 在庫がない berarti stok habis."
+          },
+          {
+            "title": "契約",
+            "text": "契約（けいやく）adalah perjanjian yang disepakati oleh pihak-pihak terkait. Ungkapan umum: 契約を結ぶ dan 契約を解約する."
+          }
+        ]
+      },
+      {
+        "title": "Pembelian, pengiriman, dan pengembalian",
+        "explanation": "Kelompok ini berhubungan dengan proses membeli barang, mengirim pesanan, dan menangani barang yang dikembalikan. Bedakan pengembalian barang yang dibeli dengan pengembalian barang pinjaman.",
+        "focusWords": [
+          "購入する",
+          "発送する",
+          "返品する",
+          "返却する",
+          "返金する"
+        ],
+        "collocations": [
+          {
+            "phrase": "商品を購入する",
+            "meaning": "membeli produk"
+          },
+          {
+            "phrase": "荷物を発送する",
+            "meaning": "mengirim paket"
+          },
+          {
+            "phrase": "商品を返品する",
+            "meaning": "mengembalikan barang yang dibeli"
+          },
+          {
+            "phrase": "本を返却する",
+            "meaning": "mengembalikan buku pinjaman"
+          },
+          {
+            "phrase": "代金を返金する",
+            "meaning": "mengembalikan uang pembayaran"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "必要な部品をオンラインで<ruby>購入<rt>こうにゅう</rt></ruby>しました。",
+            "translation": "Saya membeli komponen yang diperlukan secara daring."
+          },
+          {
+            "kanji": "ご注文の商品は、明日の午後に<ruby>発送<rt>はっそう</rt></ruby>します。",
+            "translation": "Barang yang Anda pesan akan kami kirim besok sore."
+          },
+          {
+            "kanji": "サイズが合わなかったので、商品を<ruby>返品<rt>へんぴん</rt></ruby>しました。",
+            "translation": "Karena ukurannya tidak cocok, saya mengembalikan barang tersebut."
+          },
+          {
+            "kanji": "図書館から<ruby>借<rt>か</rt></ruby>りた本は、期限までに<ruby>返却<rt>へんきゃく</rt></ruby>してください。",
+            "translation": "Buku yang dipinjam dari perpustakaan harap dikembalikan sebelum batas waktunya."
+          },
+          {
+            "kanji": "商品に問題があったため、店は代金を<ruby>返金<rt>へんきん</rt></ruby>しました。",
+            "translation": "Karena ada masalah pada barang, toko mengembalikan uang pembayarannya."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "返品する dan 返却する",
+            "text": "返品する（へんぴんする）digunakan ketika barang yang sudah dibeli dikembalikan ke penjual. 返却する（へんきゃくする）digunakan untuk mengembalikan barang yang dipinjam, misalnya buku perpustakaan."
+          },
+          {
+            "title": "返金する",
+            "text": "返金する（へんきんする）berfokus pada uang yang dikembalikan kepada pembeli atau pelanggan. Kata ini sering muncul bersama 代金（だいきん）."
+          }
+        ]
+      },
+      {
+        "title": "Permohonan dan administrasi",
+        "explanation": "Kata-kata ini sering digunakan di kantor, loket layanan, atau saat mengurus akun dan dokumen. Seseorang mengajukan permohonan, pihak layanan menerimanya, lalu data atau layanan dapat diperbarui maupun dibatalkan.",
+        "focusWords": [
+          "受け付ける",
+          "申請する",
+          "届け出る",
+          "更新する",
+          "取り消す",
+          "解約する"
+        ],
+        "collocations": [
+          {
+            "phrase": "申請を受け付ける",
+            "meaning": "menerima permohonan"
+          },
+          {
+            "phrase": "許可を申請する",
+            "meaning": "mengajukan izin"
+          },
+          {
+            "phrase": "住所を届け出る",
+            "meaning": "melaporkan alamat"
+          },
+          {
+            "phrase": "会員証を更新する",
+            "meaning": "memperbarui kartu keanggotaan"
+          },
+          {
+            "phrase": "予約を取り消す",
+            "meaning": "membatalkan reservasi"
+          },
+          {
+            "phrase": "契約を解約する",
+            "meaning": "mengakhiri kontrak"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この窓口では、平日の午前中に申請を<ruby>受け付けています<rt>うけつけています</rt></ruby>。",
+            "translation": "Loket ini menerima permohonan pada pagi hari di hari kerja."
+          },
+          {
+            "kanji": "新しい許可を得るため、役所に<ruby>申請<rt>しんせい</rt></ruby>しました。",
+            "translation": "Saya mengajukan permohonan ke kantor pemerintah untuk memperoleh izin baru."
+          },
+          {
+            "kanji": "住所が変わった場合は、市役所に<ruby>届け出て<rt>とどけでて</rt></ruby>ください。",
+            "translation": "Jika alamat berubah, silakan laporkan ke kantor pemerintah kota."
+          },
+          {
+            "kanji": "会員証は一年ごとに<ruby>更新<rt>こうしん</rt></ruby>する必要があります。",
+            "translation": "Kartu anggota perlu diperbarui setiap tahun."
+          },
+          {
+            "kanji": "予約の日時を間違えたので、すぐに<ruby>取り消<rt>とりけ</rt></ruby>しました。",
+            "translation": "Karena salah memilih tanggal dan waktu reservasi, saya segera membatalkannya."
+          },
+          {
+            "kanji": "使わなくなったサービスを<ruby>解約<rt>かいやく</rt></ruby>しました。",
+            "translation": "Saya mengakhiri layanan yang sudah tidak digunakan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "申請する dan 届け出る",
+            "text": "申請する（しんせいする）berarti mengajukan permohonan agar mendapat izin atau persetujuan. 届け出る（とどけでる）berarti melaporkan informasi resmi, misalnya perubahan alamat."
+          },
+          {
+            "title": "受け付ける",
+            "text": "受け付ける（うけつける）digunakan dari sudut pandang pihak yang menerima permohonan, pendaftaran, pesanan, atau keluhan."
+          },
+          {
+            "title": "取り消す dan 解約する",
+            "text": "取り消す（とりけす）membatalkan pesanan atau reservasi tertentu. 解約する（かいやくする）mengakhiri hubungan kontrak atau langganan yang sedang berlaku."
+          }
+        ]
+      },
+      {
+        "title": "Transfer dan transaksi",
+        "explanation": "Kosakata ini menjelaskan perpindahan uang melalui rekening dan kegiatan transaksi antarpihak. 振り込む dilihat dari pihak yang mengirim uang, sedangkan 引き落とす digunakan ketika uang ditarik dari rekening secara otomatis.",
+        "focusWords": [
+          "振り込む",
+          "引き落とす",
+          "取引"
+        ],
+        "collocations": [
+          {
+            "phrase": "指定口座に振り込む",
+            "meaning": "mentransfer ke rekening yang ditentukan"
+          },
+          {
+            "phrase": "口座から引き落とす",
+            "meaning": "mendebit dari rekening"
+          },
+          {
+            "phrase": "海外企業と取引する",
+            "meaning": "bertransaksi dengan perusahaan luar negeri"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "参加費は、指定された口座に<ruby>振り込んで<rt>ふりこんで</rt></ruby>ください。",
+            "translation": "Silakan transfer biaya partisipasi ke rekening yang telah ditentukan."
+          },
+          {
+            "kanji": "家賃は毎月、銀行口座から自動的に<ruby>引き落とされます<rt>ひきおとされます</rt></ruby>。",
+            "translation": "Uang sewa rumah secara otomatis didebit dari rekening bank setiap bulan."
+          },
+          {
+            "kanji": "この会社は海外の企業とも<ruby>取引<rt>とりひき</rt></ruby>しています。",
+            "translation": "Perusahaan ini juga melakukan transaksi dengan perusahaan luar negeri."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "振り込む",
+            "text": "振り込む（ふりこむ）berarti mengirim uang ke rekening tujuan. Contoh: 指定された口座に振り込む."
+          },
+          {
+            "title": "引き落とす",
+            "text": "引き落とす（ひきおとす）berarti menarik atau mendebit uang dari rekening. Bentuk pasif 引き落とされる sering digunakan untuk tagihan otomatis."
+          }
+        ]
+      },
+      {
+        "title": "Penghentian dan pengelolaan kegiatan",
+        "explanation": "Kosakata ini digunakan untuk menjelaskan kegiatan yang dihentikan atau dimulai kembali, persiapan persediaan, dan penggunaan uang atau sumber daya.",
+        "focusWords": [
+          "中止する",
+          "再開する",
+          "確保する",
+          "浪費する"
+        ],
+        "collocations": [
+          {
+            "phrase": "イベントを中止する",
+            "meaning": "membatalkan acara"
+          },
+          {
+            "phrase": "営業を再開する",
+            "meaning": "membuka usaha kembali"
+          },
+          {
+            "phrase": "必要な物資を確保する",
+            "meaning": "memastikan persediaan kebutuhan"
+          },
+          {
+            "phrase": "お金を浪費する",
+            "meaning": "menghambur-hamburkan uang"
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "台風のため、屋外で行うイベントを<ruby>中止<rt>ちゅうし</rt></ruby>しました。",
+            "translation": "Karena topan, acara yang diadakan di luar ruangan dibatalkan."
+          },
+          {
+            "kanji": "点検が終わったので、<ruby>工場<rt>こうじょう</rt></ruby>の運転を<ruby>再開<rt>さいかい</rt></ruby>しました。",
+            "translation": "Karena pemeriksaan sudah selesai, pabrik kembali beroperasi."
+          },
+          {
+            "kanji": "災害に備えて、必要な水と食料を<ruby>確保<rt>かくほ</rt></ruby>しておきます。",
+            "translation": "Untuk menghadapi bencana, kami memastikan persediaan air dan makanan yang diperlukan."
+          },
+          {
+            "kanji": "使わない物にお金を<ruby>浪費<rt>ろうひ</rt></ruby>しないようにしています。",
+            "translation": "Saya berusaha agar tidak menghamburkan uang untuk barang yang tidak digunakan."
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "中止する dan 再開する",
+            "text": "中止する（ちゅうしする）berarti menghentikan atau membatalkan kegiatan. 再開する（さいかいする）berarti memulai kembali kegiatan yang sempat berhenti."
+          },
+          {
+            "title": "確保する dan 浪費する",
+            "text": "確保する（かくほする）berarti memastikan sesuatu tersedia atau aman digunakan. 浪費する（ろうひする）berarti memakai uang, waktu, atau tenaga secara berlebihan."
+          }
+        ]
+      }
+    ]
   }
 ]
