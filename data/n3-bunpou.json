@@ -26309,45 +26309,45 @@
         ],
         "collocations": [
           {
-            "phrase": "診療を受ける",
+            "phrase": "<ruby>診療<rt>しんりょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "mendapatkan pelayanan medis"
           },
           {
-            "phrase": "医師の診察",
+            "phrase": "<ruby>医師<rt>いし</rt></ruby>の<ruby>診察<rt>しんさつ</rt></ruby>",
             "meaning": "pemeriksaan oleh dokter"
           },
           {
-            "phrase": "病気を診断する",
+            "phrase": "<ruby>病気<rt>びょうき</rt></ruby>を<ruby>診断<rt>しんだん</rt></ruby>する",
             "meaning": "mendiagnosis penyakit"
           },
           {
-            "phrase": "正確な診断",
+            "phrase": "<ruby>正確<rt>せいかく</rt></ruby>な<ruby>診断<rt>しんだん</rt></ruby>",
             "meaning": "diagnosis yang akurat"
           },
           {
-            "phrase": "医療機関を受診する",
+            "phrase": "<ruby>医療機関<rt>いりょうきかん</rt></ruby>を<ruby>受診<rt>じゅしん</rt></ruby>する",
             "meaning": "memeriksakan diri ke fasilitas kesehatan"
           }
         ],
         "examples": [
           {
-            "kanji": "診察を受ける前に、受付で診察券を出してください。",
+            "kanji": "<ruby>診察<rt>しんさつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける<ruby>前<rt>まえ</rt></ruby>に、<ruby>受付<rt>うけつけ</rt></ruby>で<ruby>診察券<rt>しんさつけん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>してください。",
             "translation": "Sebelum diperiksa, silakan tunjukkan kartu pasien di bagian pendaftaran."
           },
           {
-            "kanji": "医師は検査の結果を見て、病名を診断しました。",
+            "kanji": "<ruby>医師<rt>いし</rt></ruby>は<ruby>検査<rt>けんさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>病名<rt>びょうめい</rt></ruby>を<ruby>診断<rt>しんだん</rt></ruby>しました。",
             "translation": "Dokter melihat hasil pemeriksaan lalu mendiagnosis penyakitnya."
           },
           {
-            "kanji": "この医療機関では、さまざまな病気の診療を行っています。",
+            "kanji": "この<ruby>医療機関<rt>いりょうきかん</rt></ruby>では、さまざまな<ruby>病気<rt>びょうき</rt></ruby>の<ruby>診療<rt>しんりょう</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>っています。",
             "translation": "Fasilitas kesehatan ini memberikan pelayanan untuk berbagai penyakit."
           },
           {
-            "kanji": "正確に診断するためには、症状を詳しく伝えることが大切です。",
+            "kanji": "<ruby>正確<rt>せいかく</rt></ruby>に<ruby>診断<rt>しんだん</rt></ruby>するためには、<ruby>症状<rt>しょうじょう</rt></ruby>を<ruby>詳<rt>くわ</rt></ruby>しく<ruby>伝<rt>つた</rt></ruby>えることが<ruby>大切<rt>たいせつ</rt></ruby>です。",
             "translation": "Agar diagnosis akurat, penting untuk menjelaskan gejala secara terperinci."
           },
           {
-            "kanji": "具合が悪いときは、早めに医療機関で診察を受けましょう。",
+            "kanji": "<ruby>具合<rt>ぐあい</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いときは、<ruby>早<rt>はや</rt></ruby>めに<ruby>医療機関<rt>いりょうきかん</rt></ruby>で<ruby>診察<rt>しんさつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けましょう。",
             "translation": "Saat merasa tidak sehat, sebaiknya segera periksakan diri ke fasilitas kesehatan."
           }
         ],
@@ -26388,45 +26388,45 @@
         ],
         "collocations": [
           {
-            "phrase": "看護師に相談する",
+            "phrase": "<ruby>看護師<rt>かんごし</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>する",
             "meaning": "berkonsultasi dengan perawat"
           },
           {
-            "phrase": "近くの診療所",
+            "phrase": "<ruby>近<rt>ちか</rt></ruby>くの<ruby>診療所<rt>しんりょうじょ</rt></ruby>",
             "meaning": "klinik di dekat sini"
           },
           {
-            "phrase": "病院で働く",
+            "phrase": "<ruby>病院<rt>びょういん</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
             "meaning": "bekerja di rumah sakit"
           },
           {
-            "phrase": "病室に入る",
+            "phrase": "<ruby>病室<rt>びょうしつ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る",
             "meaning": "masuk ke kamar pasien"
           },
           {
-            "phrase": "病棟を案内する",
+            "phrase": "<ruby>病棟<rt>びょうとう</rt></ruby>を<ruby>案内<rt>あんない</rt></ruby>する",
             "meaning": "menunjukkan lokasi bangsal rumah sakit"
           }
         ],
         "examples": [
           {
-            "kanji": "看護師が病室で患者の体温を測っています。",
+            "kanji": "<ruby>看護師<rt>かんごし</rt></ruby>が<ruby>病室<rt>びょうしつ</rt></ruby>で<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>体温<rt>たいおん</rt></ruby>を<ruby>測<rt>はか</rt></ruby>っています。",
             "translation": "Perawat sedang mengukur suhu tubuh pasien di kamar rawat."
           },
           {
-            "kanji": "近くの診療所で、健康について相談しました。",
+            "kanji": "<ruby>近<rt>ちか</rt></ruby>くの<ruby>診療所<rt>しんりょうじょ</rt></ruby>で、<ruby>健康<rt>けんこう</rt></ruby>について<ruby>相談<rt>そうだん</rt></ruby>しました。",
             "translation": "Saya berkonsultasi mengenai kesehatan di klinik dekat rumah."
           },
           {
-            "kanji": "病院の入口で、入院している家族の病棟を確認しました。",
+            "kanji": "<ruby>病院<rt>びょういん</rt></ruby>の<ruby>入口<rt>いりぐち</rt></ruby>で、<ruby>入院<rt>にゅういん</rt></ruby>している<ruby>家族<rt>かぞく</rt></ruby>の<ruby>病棟<rt>びょうとう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
             "translation": "Di pintu masuk rumah sakit, saya memastikan bangsal tempat anggota keluarga dirawat."
           },
           {
-            "kanji": "病室に入る前に、手をきれいに洗ってください。",
+            "kanji": "<ruby>病室<rt>びょうしつ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>手<rt>て</rt></ruby>をきれいに<ruby>洗<rt>あら</rt></ruby>ってください。",
             "translation": "Sebelum masuk ke kamar pasien, harap cuci tangan dengan bersih."
           },
           {
-            "kanji": "この病院には、看護師が二十四時間勤務している病棟があります。",
+            "kanji": "この<ruby>病院<rt>びょういん</rt></ruby>には、<ruby>看護師<rt>かんごし</rt></ruby>が<ruby>二十四時間<rt>にじゅうよじかん</rt></ruby><ruby>勤務<rt>きんむ</rt></ruby>している<ruby>病棟<rt>びょうとう</rt></ruby>があります。",
             "translation": "Rumah sakit ini memiliki bangsal yang dijaga perawat selama 24 jam."
           }
         ],
@@ -26461,45 +26461,45 @@
         ],
         "collocations": [
           {
-            "phrase": "治療を続ける",
+            "phrase": "<ruby>治療<rt>ちりょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける",
             "meaning": "melanjutkan pengobatan"
           },
           {
-            "phrase": "治療方法を選ぶ",
+            "phrase": "<ruby>治療<rt>ちりょう</rt></ruby><ruby>方法<rt>ほうほう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
             "meaning": "memilih metode pengobatan"
           },
           {
-            "phrase": "三日間入院する",
+            "phrase": "<ruby>三日間<rt>みっかかん</rt></ruby><ruby>入院<rt>にゅういん</rt></ruby>する",
             "meaning": "dirawat inap selama tiga hari"
           },
           {
-            "phrase": "無事に退院する",
+            "phrase": "<ruby>無事<rt>ぶじ</rt></ruby>に<ruby>退院<rt>たいいん</rt></ruby>する",
             "meaning": "keluar dari rumah sakit dengan selamat"
           },
           {
-            "phrase": "定期的に通院する",
+            "phrase": "<ruby>定期的<rt>ていきてき</rt></ruby>に<ruby>通院<rt>つういん</rt></ruby>する",
             "meaning": "rutin berobat jalan"
           }
         ],
         "examples": [
           {
-            "kanji": "医師の説明を受けて、三日間入院することになりました。",
+            "kanji": "<ruby>医師<rt>いし</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>を<ruby>受<rt>う</rt></ruby>けて、<ruby>三日間<rt>みっかかん</rt></ruby><ruby>入院<rt>にゅういん</rt></ruby>することになりました。",
             "translation": "Setelah mendapat penjelasan dokter, saya harus menjalani rawat inap selama tiga hari."
           },
           {
-            "kanji": "体調がよくなったので、来週退院する予定です。",
+            "kanji": "<ruby>体調<rt>たいちょう</rt></ruby>がよくなったので、<ruby>来週<rt>らいしゅう</rt></ruby><ruby>退院<rt>たいいん</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
             "translation": "Karena kondisi saya membaik, saya berencana keluar dari rumah sakit minggu depan."
           },
           {
-            "kanji": "祖父は薬を受け取りに、毎月病院へ通院しています。",
+            "kanji": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>薬<rt>くすり</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りに、<ruby>毎月<rt>まいつき</rt></ruby><ruby>病院<rt>びょういん</rt></ruby>へ<ruby>通院<rt>つういん</rt></ruby>しています。",
             "translation": "Kakek pergi ke rumah sakit setiap bulan untuk mendapatkan obat."
           },
           {
-            "kanji": "この病気の治療には、時間がかかる場合があります。",
+            "kanji": "この<ruby>病気<rt>びょうき</rt></ruby>の<ruby>治療<rt>ちりょう</rt></ruby>には、<ruby>時間<rt>じかん</rt></ruby>がかかる<ruby>場合<rt>ばあい</rt></ruby>があります。",
             "translation": "Pengobatan penyakit ini terkadang membutuhkan waktu."
           },
           {
-            "kanji": "症状に合わせて、適切な方法で治療します。",
+            "kanji": "<ruby>症状<rt>しょうじょう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて、<ruby>適切<rt>てきせつ</rt></ruby>な<ruby>方法<rt>ほうほう</rt></ruby>で<ruby>治療<rt>ちりょう</rt></ruby>します。",
             "translation": "Pasien dirawat dengan metode yang sesuai dengan gejalanya."
           }
         ],
@@ -26534,45 +26534,45 @@
         ],
         "collocations": [
           {
-            "phrase": "薬を処方する",
+            "phrase": "<ruby>薬<rt>くすり</rt></ruby>を<ruby>処方<rt>しょほう</rt></ruby>する",
             "meaning": "meresepkan obat"
           },
           {
-            "phrase": "処方箋を出す",
+            "phrase": "<ruby>処方箋<rt>しょほうせん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す",
             "meaning": "menyerahkan resep"
           },
           {
-            "phrase": "薬局で薬を受け取る",
+            "phrase": "<ruby>薬局<rt>やっきょく</rt></ruby>で<ruby>薬<rt>くすり</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る",
             "meaning": "menerima obat di apotek"
           },
           {
-            "phrase": "薬剤師に相談する",
+            "phrase": "<ruby>薬剤師<rt>やくざいし</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>する",
             "meaning": "berkonsultasi dengan apoteker"
           },
           {
-            "phrase": "薬を正しく服用する",
+            "phrase": "<ruby>薬<rt>くすり</rt></ruby>を<ruby>正<rt>ただ</rt></ruby>しく<ruby>服用<rt>ふくよう</rt></ruby>する",
             "meaning": "mengonsumsi obat dengan benar"
           }
         ],
         "examples": [
           {
-            "kanji": "医師が症状に合わせて薬を処方しました。",
+            "kanji": "<ruby>医師<rt>いし</rt></ruby>が<ruby>症状<rt>しょうじょう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>薬<rt>くすり</rt></ruby>を<ruby>処方<rt>しょほう</rt></ruby>しました。",
             "translation": "Dokter meresepkan obat sesuai dengan gejalanya."
           },
           {
-            "kanji": "処方箋を持って、病院の近くにある薬局へ行きました。",
+            "kanji": "<ruby>処方箋<rt>しょほうせん</rt></ruby>を<ruby>持<rt>も</rt></ruby>って、<ruby>病院<rt>びょういん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにある<ruby>薬局<rt>やっきょく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
             "translation": "Saya membawa resep ke apotek yang berada dekat rumah sakit."
           },
           {
-            "kanji": "薬剤師が薬の使い方と注意点を説明してくれました。",
+            "kanji": "<ruby>薬剤師<rt>やくざいし</rt></ruby>が<ruby>薬<rt>くすり</rt></ruby>の<ruby>使い方<rt>つかいかた</rt></ruby>と<ruby>注意点<rt>ちゅういてん</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>してくれました。",
             "translation": "Apoteker menjelaskan cara menggunakan obat dan hal-hal yang perlu diperhatikan."
           },
           {
-            "kanji": "薬を服用する前に、説明書をよく読んでください。",
+            "kanji": "<ruby>薬<rt>くすり</rt></ruby>を<ruby>服用<rt>ふくよう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>説明書<rt>せつめいしょ</rt></ruby>をよく<ruby>読<rt>よ</rt></ruby>んでください。",
             "translation": "Sebelum mengonsumsi obat, bacalah petunjuknya dengan saksama."
           },
           {
-            "kanji": "分からないことがあれば、薬剤師に質問しましょう。",
+            "kanji": "<ruby>分<rt>わ</rt></ruby>からないことがあれば、<ruby>薬剤師<rt>やくざいし</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>しましょう。",
             "translation": "Jika ada hal yang tidak dipahami, tanyakan kepada apoteker."
           }
         ],
@@ -26607,45 +26607,45 @@
         ],
         "collocations": [
           {
-            "phrase": "感染症を予防する",
+            "phrase": "<ruby>感染症<rt>かんせんしょう</rt></ruby>を<ruby>予防<rt>よぼう</rt></ruby>する",
             "meaning": "mencegah penyakit infeksi"
           },
           {
-            "phrase": "ウイルスに感染する",
+            "phrase": "ウイルスに<ruby>感染<rt>かんせん</rt></ruby>する",
             "meaning": "terinfeksi virus"
           },
           {
-            "phrase": "発熱が続く",
+            "phrase": "<ruby>発熱<rt>はつねつ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く",
             "meaning": "demam terus berlanjut"
           },
           {
-            "phrase": "吐き気がする",
+            "phrase": "<ruby>吐き気<rt>はきけ</rt></ruby>がする",
             "meaning": "merasa mual"
           },
           {
-            "phrase": "血圧を測る",
+            "phrase": "<ruby>血圧<rt>けつあつ</rt></ruby>を<ruby>測<rt>はか</rt></ruby>る",
             "meaning": "mengukur tekanan darah"
           }
         ],
         "examples": [
           {
-            "kanji": "感染症を予防するために、外から帰ったら手を洗います。",
+            "kanji": "<ruby>感染症<rt>かんせんしょう</rt></ruby>を<ruby>予防<rt>よぼう</rt></ruby>するために、<ruby>外<rt>そと</rt></ruby>から<ruby>帰<rt>かえ</rt></ruby>ったら<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います。",
             "translation": "Untuk mencegah penyakit infeksi, saya mencuci tangan setelah pulang dari luar."
           },
           {
-            "kanji": "ウイルスに感染した可能性があるため、医療機関に相談しました。",
+            "kanji": "ウイルスに<ruby>感染<rt>かんせん</rt></ruby>した<ruby>可能性<rt>かのうせい</rt></ruby>があるため、<ruby>医療機関<rt>いりょうきかん</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>しました。",
             "translation": "Karena ada kemungkinan terinfeksi virus, saya berkonsultasi dengan fasilitas kesehatan."
           },
           {
-            "kanji": "発熱が続いているので、今日は学校を休みます。",
+            "kanji": "<ruby>発熱<rt>はつねつ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いているので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>みます。",
             "translation": "Karena demam terus berlanjut, hari ini saya tidak masuk sekolah."
           },
           {
-            "kanji": "吐き気があるときは、無理をせずに医師に相談してください。",
+            "kanji": "<ruby>吐き気<rt>はきけ</rt></ruby>があるときは、<ruby>無理<rt>むり</rt></ruby>をせずに<ruby>医師<rt>いし</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>してください。",
             "translation": "Saat merasa mual, jangan memaksakan diri dan berkonsultasilah dengan dokter."
           },
           {
-            "kanji": "健康管理のために、毎朝血圧を測っています。",
+            "kanji": "<ruby>健康管理<rt>けんこうかんり</rt></ruby>のために、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>血圧<rt>けつあつ</rt></ruby>を<ruby>測<rt>はか</rt></ruby>っています。",
             "translation": "Untuk menjaga kesehatan, saya mengukur tekanan darah setiap pagi."
           }
         ],
@@ -26680,45 +26680,45 @@
         ],
         "collocations": [
           {
-            "phrase": "年に一度健康診断を受ける",
+            "phrase": "<ruby>年<rt>ねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby><ruby>健康診断<rt>けんこうしんだん</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "menjalani pemeriksaan kesehatan setahun sekali"
           },
           {
-            "phrase": "救急車を呼ぶ",
+            "phrase": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>ぶ",
             "meaning": "memanggil ambulans"
           },
           {
-            "phrase": "応急処置を受ける",
+            "phrase": "<ruby>応急処置<rt>おうきゅうしょち</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "mendapatkan pertolongan pertama"
           },
           {
-            "phrase": "血液検査の結果",
+            "phrase": "<ruby>血液検査<rt>けつえきけんさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>",
             "meaning": "hasil tes darah"
           },
           {
-            "phrase": "運動療法を取り入れる",
+            "phrase": "<ruby>運動療法<rt>うんどうりょうほう</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>入<rt>はい</rt></ruby>れる",
             "meaning": "memasukkan terapi olahraga ke dalam perawatan"
           }
         ],
         "examples": [
           {
-            "kanji": "会社では、年に一度健康診断を受けることになっています。",
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>では、<ruby>年<rt>ねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby><ruby>健康診断<rt>けんこうしんだん</rt></ruby>を<ruby>受<rt>う</rt></ruby>けることになっています。",
             "translation": "Di perusahaan, kami diwajibkan menjalani pemeriksaan kesehatan setahun sekali."
           },
           {
-            "kanji": "急に具合が悪くなった人がいたので、救急車を呼びました。",
+            "kanji": "<ruby>急<rt>きゅう</rt></ruby>に<ruby>具合<rt>ぐあい</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなった<ruby>人<rt>ひと</rt></ruby>がいたので、<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>びました。",
             "translation": "Karena ada orang yang tiba-tiba merasa tidak enak badan, kami memanggil ambulans."
           },
           {
-            "kanji": "けがをした人は、病院へ行く前に応急処置を受けました。",
+            "kanji": "けがをした<ruby>人<rt>ひと</rt></ruby>は、<ruby>病院<rt>びょういん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に<ruby>応急処置<rt>おうきゅうしょち</rt></ruby>を<ruby>受<rt>う</rt></ruby>けました。",
             "translation": "Orang yang terluka mendapatkan pertolongan pertama sebelum pergi ke rumah sakit."
           },
           {
-            "kanji": "血液検査の結果は、来週説明してもらう予定です。",
+            "kanji": "<ruby>血液検査<rt>けつえきけんさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>は、<ruby>来週<rt>らいしゅう</rt></ruby><ruby>説明<rt>せつめい</rt></ruby>してもらう<ruby>予定<rt>よてい</rt></ruby>です。",
             "translation": "Hasil tes darah rencananya akan dijelaskan kepada saya minggu depan."
           },
           {
-            "kanji": "医師は、患者の状態に合わせて運動療法を勧めました。",
+            "kanji": "<ruby>医師<rt>いし</rt></ruby>は、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>運動療法<rt>うんどうりょうほう</rt></ruby>を<ruby>勧<rt>すす</rt></ruby>めました。",
             "translation": "Dokter menyarankan terapi olahraga sesuai dengan kondisi pasien."
           }
         ],
