@@ -4183,134 +4183,92 @@
       {
         "id": "b69-v1",
         "type": "vocab",
-        "question": "Pilih kata yang berarti penyanyi.",
-        "sentence": "彼女は有名な（ ___ ）で、毎年コンサートを開いている。",
-        "answer": "歌手",
+        "question": "Pilih kata yang berarti gaji atau upah yang diterima dari pekerjaan.",
+        "sentence": "会社では毎月、働いた分の（ ___ ）が支払われる。",
+        "answer": "給料",
         "options": [
-          "歌手",
-          "主婦",
-          "首相",
-          "刑事"
+          "給料",
+          "収入",
+          "金額",
+          "物価"
         ],
-        "explanation": "歌手（かしゅ）berarti penyanyi."
+        "explanation": "給料（きゅうりょう）berarti gaji atau upah yang dibayarkan kepada seseorang sebagai imbalan pekerjaan."
       },
       {
         "id": "b69-v2",
         "type": "vocab",
-        "question": "Pilih ungkapan yang berarti melakukan sesuatu dengan benar dan rapi.",
-        "sentence": "提出する前に、書類の内容を（ ___ ）確認してください。",
-        "answer": "きちんと",
+        "question": "Pilih kata yang berarti uang tunai.",
+        "sentence": "この店ではカードが使えないので、（ ___ ）で支払った。",
+        "answer": "現金",
         "options": [
-          "きちんと",
-          "急に",
-          "実は",
-          "とんでもない"
+          "現金",
+          "収入",
+          "金額",
+          "給料"
         ],
-        "explanation": "きちんと berarti dengan rapi, tertib, atau sebagaimana mestinya."
+        "explanation": "現金（げんきん）berarti uang tunai, yaitu uang yang digunakan secara langsung untuk pembayaran."
       },
       {
         "id": "b69-v3",
         "type": "vocab",
-        "question": "Pilih kata yang berarti gaji atau upah.",
-        "sentence": "今月の（ ___ ）は、先月より少し高かった。",
-        "answer": "給料",
+        "question": "Pilih kata yang berarti guntur atau petir.",
+        "sentence": "遠くで（ ___ ）が鳴り、雨が降り始めた。",
+        "answer": "雷",
         "options": [
-          "給料",
-          "金額",
-          "収入",
-          "物価"
+          "雷",
+          "太陽",
+          "川",
+          "谷"
         ],
-        "explanation": "給料（きゅうりょう）berarti gaji atau upah yang diterima dari pekerjaan."
+        "explanation": "雷（かみなり）berarti guntur atau petir. Ungkapan yang umum adalah 雷が鳴る（かみなりがなる／guntur menggelegar）."
       },
       {
         "id": "b69-v4",
         "type": "vocab",
-        "question": "Pilih kata yang berarti jumlah uang atau nilai nominal.",
-        "sentence": "この商品の（ ___ ）をよく見てから、買うかどうか決めます。",
-        "answer": "金額",
+        "question": "Pilih kata yang berarti sungai.",
+        "sentence": "この（ ___ ）は山から海まで流れている。",
+        "answer": "川",
         "options": [
-          "金額",
-          "数",
-          "型",
-          "度"
+          "川",
+          "谷",
+          "地平線",
+          "熱帯"
         ],
-        "explanation": "金額（きんがく）berarti jumlah uang atau nilai nominal."
+        "explanation": "川（かわ）berarti sungai, yaitu aliran air alami."
       },
       {
         "id": "b69-v5",
         "type": "vocab",
-        "question": "Pilih kata yang berarti alam atau sifat alami.",
-        "sentence": "休日には町を離れて、（ ___ ）の中でゆっくり過ごしたい。",
-        "answer": "自然",
+        "question": "Pilih kata kerja yang dapat berarti memberikan bonus atau sesuatu secara gratis kepada pelanggan.",
+        "sentence": "この店では、誕生日の客にデザートを（ ___ ）。",
+        "answer": "サービスする",
         "options": [
-          "自然",
-          "設備",
-          "騒音",
-          "材料"
+          "サービスする",
+          "苦しむ",
+          "急に",
+          "実は"
         ],
-        "explanation": "自然（しぜん）berarti alam atau sesuatu yang bersifat alami."
+        "explanation": "サービスする dapat berarti memberikan layanan atau memberikan sesuatu sebagai bonus/gratis kepada pelanggan, sesuai konteks."
       },
       {
         "id": "b69-v6",
         "type": "vocab",
-        "question": "Pilih ungkapan yang berarti sebenarnya atau terus terang.",
-        "sentence": "（ ___ ）、私はその話をまだ聞いていませんでした。",
-        "answer": "実は",
+        "question": "Pilih kata yang berarti tingkat harga barang secara umum.",
+        "sentence": "最近、（ ___ ）が上がり、生活費の負担が大きくなった。",
+        "answer": "物価",
         "options": [
-          "実は",
-          "急に",
-          "きちんと",
-          "たまらない"
+          "物価",
+          "金額",
+          "現金",
+          "材料"
         ],
-        "explanation": "実は（じつは）digunakan untuk menyampaikan hal yang sebenarnya atau informasi yang belum diketahui."
+        "explanation": "物価（ぶっか）berarti tingkat harga barang secara umum, bukan harga satu barang saja."
       },
       {
         "id": "b69-v7",
         "type": "vocab",
-        "question": "Pilih kata yang berarti pendapatan atau pemasukan.",
-        "sentence": "毎月の（ ___ ）の一部を、将来のために貯金している。",
-        "answer": "収入",
-        "options": [
-          "収入",
-          "支店",
-          "札",
-          "サービス"
-        ],
-        "explanation": "収入（しゅうにゅう）berarti pendapatan atau pemasukan."
-      },
-      {
-        "id": "b69-v8",
-        "type": "vocab",
-        "question": "Pilih kata yang berarti kebisingan atau suara gaduh.",
-        "sentence": "工事の（ ___ ）が大きくて、会話がよく聞こえない。",
-        "answer": "騒音",
-        "options": [
-          "騒音",
-          "衝突",
-          "眺め",
-          "スピーチ"
-        ],
-        "explanation": "騒音（そうおん）berarti kebisingan atau suara yang mengganggu."
-      },
-      {
-        "id": "b69-v9",
-        "type": "vocab",
-        "question": "Pilih kata yang berarti fasilitas atau perlengkapan.",
-        "sentence": "このホテルは新しく、必要な（ ___ ）もそろっている。",
-        "answer": "設備",
-        "options": [
-          "設備",
-          "材料",
-          "数",
-          "種"
-        ],
-        "explanation": "設備（せつび）berarti fasilitas atau perlengkapan yang tersedia di suatu tempat."
-      },
-      {
-        "id": "b69-v10",
-        "type": "vocab",
         "question": "Pilih kata yang berarti matahari.",
-        "sentence": "雲がなくなり、（ ___ ）が明るく見えてきた。",
+        "sentence": "朝、山の向こうから（ ___ ）が昇った。",
         "answer": "太陽",
         "options": [
           "太陽",
@@ -4318,77 +4276,119 @@
           "地平線",
           "谷"
         ],
-        "explanation": "太陽（たいよう）berarti matahari."
+        "explanation": "太陽（たいよう）berarti matahari. Ungkapan yang umum adalah 太陽が昇る（たいようがのぼる／matahari terbit）."
+      },
+      {
+        "id": "b69-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti lembah.",
+        "sentence": "山と山の間にある低い土地は（ ___ ）と呼ばれる。",
+        "answer": "谷",
+        "options": [
+          "谷",
+          "川",
+          "地平線",
+          "熱帯"
+        ],
+        "explanation": "谷（たに）berarti lembah, yaitu daerah rendah di antara bukit atau gunung."
+      },
+      {
+        "id": "b69-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti luka atau bekas luka.",
+        "sentence": "転んだときに、ひざに小さな（ ___ ）ができた。",
+        "answer": "傷",
+        "options": [
+          "傷",
+          "咳",
+          "材料",
+          "金額"
+        ],
+        "explanation": "傷（きず）berarti luka, goresan, atau bekas luka."
+      },
+      {
+        "id": "b69-v10",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menderita atau mengalami kesulitan.",
+        "sentence": "病気に（ ___ ）人を支える活動が行われている。",
+        "answer": "苦しむ",
+        "options": [
+          "苦しむ",
+          "サービスする",
+          "急に",
+          "たまらない"
+        ],
+        "explanation": "苦しむ（くるしむ）berarti menderita atau mengalami kesulitan, misalnya 病気に苦しむ（menderita karena penyakit）."
       },
       {
         "id": "b69-v11",
         "type": "vocab",
-        "question": "Pilih kata yang berarti perjalanan atau wisata.",
-        "sentence": "夏休みに家族と一緒に長い（ ___ ）をした。",
-        "answer": "旅",
+        "question": "Pilih kata yang berarti bahan untuk membuat atau memasak sesuatu.",
+        "sentence": "料理を始める前に、必要な（ ___ ）を全部そろえた。",
+        "answer": "材料",
         "options": [
-          "旅",
-          "度",
-          "世紀",
-          "セット"
+          "材料",
+          "鍋",
+          "チーズ",
+          "現金"
         ],
-        "explanation": "旅（たび）berarti perjalanan atau wisata."
+        "explanation": "材料（ざいりょう）berarti bahan yang digunakan untuk membuat sesuatu, termasuk bahan makanan."
       },
       {
         "id": "b69-v12",
         "type": "vocab",
-        "question": "Pilih kata yang berarti popularitas atau kepopuleran.",
-        "sentence": "この店は値段が手ごろで、若い人に（ ___ ）がある。",
-        "answer": "人気",
+        "question": "Pilih kata yang berarti panci atau periuk.",
+        "sentence": "野菜や肉を入れて煮るための調理器具を（ ___ ）という。",
+        "answer": "鍋",
         "options": [
-          "人気",
-          "望み",
-          "勘",
-          "数"
+          "鍋",
+          "材料",
+          "チーズ",
+          "川"
         ],
-        "explanation": "人気（にんき）berarti popularitas atau disukai banyak orang."
+        "explanation": "鍋（なべ）berarti panci atau periuk. Dalam konteks makanan, 鍋料理 juga berarti hidangan hot pot."
       },
       {
         "id": "b69-v13",
         "type": "vocab",
-        "question": "Pilih kata yang berarti pemandangan atau panorama.",
-        "sentence": "窓から見える山の（ ___ ）がとても美しかった。",
-        "answer": "眺め",
+        "question": "Pilih kata yang berarti polisi yang menangani penyelidikan perkara pidana.",
+        "sentence": "事件の捜査を担当する警察官を（ ___ ）という。",
+        "answer": "刑事",
         "options": [
-          "眺め",
-          "図",
-          "型",
-          "皮"
+          "刑事",
+          "首相",
+          "大統領",
+          "恋人"
         ],
-        "explanation": "眺め（ながめ）berarti pemandangan atau panorama yang terlihat."
+        "explanation": "刑事（けいじ）adalah polisi yang bertugas menangani penyelidikan perkara pidana; dalam konteks tertentu dapat diterjemahkan sebagai detektif kepolisian."
       },
       {
         "id": "b69-v14",
         "type": "vocab",
-        "question": "Pilih kata yang berarti sisa atau bagian yang masih tersisa.",
-        "sentence": "料理を全部食べたので、テーブルの上には何も（ ___ ）っていない。",
-        "answer": "残り",
+        "question": "Pilih kata yang berarti demonstrasi atau aksi unjuk rasa.",
+        "sentence": "駅前で新しい制度に反対する（ ___ ）が行われた。",
+        "answer": "デモ",
         "options": [
-          "残り",
-          "材料",
-          "収入",
-          "傷"
+          "デモ",
+          "支店",
+          "刑事",
+          "恋人"
         ],
-        "explanation": "残り（のこり）berarti sisa atau bagian yang masih tersisa."
+        "explanation": "デモ merupakan bentuk singkat dari デモンストレーション dan dalam konteks sosial-politik berarti demonstrasi atau aksi unjuk rasa."
       },
       {
         "id": "b69-v15",
         "type": "vocab",
-        "question": "Pilih kata yang berarti harga barang atau tingkat harga.",
-        "sentence": "最近、食料品などの（ ___ ）が上がっている。",
-        "answer": "物価",
+        "question": "Pilih ungkapan yang berarti tidak masuk akal atau keterlaluan.",
+        "sentence": "そんな失礼なことを言うなんて、（ ___ ）話だ。",
+        "answer": "とんでもない",
         "options": [
-          "物価",
-          "給料",
-          "金額",
-          "現金"
+          "とんでもない",
+          "たまらない",
+          "急に",
+          "実は"
         ],
-        "explanation": "物価（ぶっか）berarti harga barang secara umum atau tingkat harga."
+        "explanation": "とんでもない dapat berarti tidak masuk akal, keterlaluan, atau sama sekali tidak pantas, bergantung pada konteks."
       }
     ]
   },
