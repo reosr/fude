@@ -4080,8 +4080,8 @@
       {
         "id": "b68-v9",
         "type": "vocab",
-        "question": "Pilih kata penghubung yang memperkenalkan alasan atas pernyataan sebelumnya.",
-        "sentence": "彼はこの仕事を選んだ。ほんとうに人の役に立ちたいからだ。",
+        "question": "Pilih kata penghubung yang berarti 'alasannya adalah' dan memperkenalkan alasan.",
+        "sentence": "彼はこの仕事を選んだ。（ ___ ）、人の役に立ちたいからだ。",
         "answer": "なぜなら",
         "options": [
           "なぜなら",
