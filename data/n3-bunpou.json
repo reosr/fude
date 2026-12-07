@@ -13705,34 +13705,34 @@
         ],
         "collocations": [
           {
-            "phrase": "住民の意見",
-            "meaning": "pendapat warga"
-          },
-          {
-            "phrase": "住宅を建てる",
-            "meaning": "membangun rumah"
+            "phrase": "首都の周囲",
+            "meaning": "daerah sekitar ibu kota"
           },
           {
             "phrase": "ホテルに宿泊する",
             "meaning": "menginap di hotel"
+          },
+          {
+            "phrase": "宿泊施設への需要が高まる",
+            "meaning": "permintaan terhadap fasilitas penginapan meningkat"
           }
         ],
         "examples": [
           {
-            "kanji": "住民の意見を聞いてから、新しい公園を設計した。",
-            "translation": "Setelah mendengarkan pendapat warga, taman baru dirancang."
-          },
-          {
-            "kanji": "駅の周囲には新しい住宅が増えている。",
-            "translation": "Di sekitar stasiun, rumah-rumah baru semakin banyak."
-          },
-          {
-            "kanji": "東京は日本の首都です。",
+            "kanji": "<ruby>東京<rt>とうきょう</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>の<ruby>首都<rt>しゅと</rt></ruby>です。",
             "translation": "Tokyo adalah ibu kota Jepang."
           },
           {
-            "kanji": "出張のときは、駅に近いホテルに宿泊することが多い。",
-            "translation": "Saat perjalanan dinas, saya sering menginap di hotel dekat stasiun."
+            "kanji": "<ruby>首都<rt>しゅと</rt></ruby>の<ruby>周囲<rt>しゅうい</rt></ruby>には、<ruby>住宅地<rt>じゅうたくち</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がっている。",
+            "translation": "Di sekitar ibu kota, kawasan perumahan terbentang luas."
+          },
+          {
+            "kanji": "<ruby>出張<rt>しゅっちょう</rt></ruby>のときは、<ruby>駅<rt>えき</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>いホテルに<ruby>宿泊<rt>しゅくはく</rt></ruby>することが<ruby>多<rt>おお</rt></ruby>い。",
+            "translation": "Saat melakukan perjalanan dinas, saya sering menginap di hotel dekat stasiun."
+          },
+          {
+            "kanji": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>え、<ruby>周辺<rt>しゅうへん</rt></ruby>の<ruby>宿泊施設<rt>しゅくはくしせつ</rt></ruby>への<ruby>需要<rt>じゅよう</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっている。",
+            "translation": "Wisatawan bertambah dan permintaan terhadap fasilitas penginapan di sekitarnya meningkat."
           }
         ],
         "usageNotes": [
@@ -13747,10 +13747,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Mendengarkan pendapat warga",
-            "formula": "[Kata Benda (pelaku)] は + 住民（じゅうみん／warga）の + 意見（いけん／pendapat）を + 聞く（きく／mendengarkan）。",
-            "explanation": "の menghubungkan warga dengan pendapat mereka. を menandai pendapat yang didengarkan. 聞く（きく／mendengarkan） menjadi kata kerja utama; pola ini berbeda dari frasa 住民（じゅうみん／warga）の意見（いけん／pendapat） yang hanya menghubungkan dua kata benda.",
-            "sourcePhrase": "住民の意見を聞く"
+            "title": "Menyatakan peningkatan permintaan penginapan",
+            "formula": "[Wilayah] では + [宿泊施設（しゅくはくしせつ／fasilitas penginapan）] への + 需要（じゅよう／permintaan） が + 高まる（たかまる／meningkat）。",
+            "explanation": "では menandai wilayah yang sedang dibicarakan. への menghubungkan fasilitas dengan permintaan yang ditujukan kepadanya. 需要が高まる berarti permintaan meningkat; ungkapan ini sering dipakai saat membicarakan hotel, perumahan, atau layanan.",
+            "sourcePhrase": "宿泊施設への需要が高まる"
           }
         ]
       },
@@ -13896,7 +13896,7 @@
           {
             "title": "Menambahkan informasi dengan penekanan",
             "formula": "[Informasi pertama]。しかも + [Informasi tambahan]。",
-            "explanation": "は memperkenalkan orang yang kehilangan sesuatu. を menandai hal yang hilang. 信用（しんよう／kepercayaan）を失う（うしなう／kehilangan） berarti kehilangan kepercayaan dari orang lain.",
+            "explanation": "しかも digunakan untuk menambahkan informasi lain yang memperkuat atau melengkapi pernyataan sebelumnya. Pola ini menghubungkan dua informasi yang searah; bagian setelah しかも memberi nilai tambah atau alasan tambahan.",
             "sourcePhrase": "しかも〜"
           }
         ]
@@ -16984,50 +16984,38 @@
         ],
         "collocations": [
           {
-            "phrase": "議会で決める",
-            "meaning": "memutuskan di dewan"
+            "phrase": "地域を支配する",
+            "meaning": "menguasai suatu wilayah"
           },
           {
-            "phrase": "差別をなくす",
-            "meaning": "menghapus diskriminasi"
+            "phrase": "宗教を信じる",
+            "meaning": "menganut atau memercayai suatu agama"
           },
           {
-            "phrase": "支配を受ける",
-            "meaning": "berada di bawah kendali"
+            "phrase": "州の議会",
+            "meaning": "parlemen negara bagian"
+          },
+          {
+            "phrase": "民主主義のもとで",
+            "meaning": "di bawah sistem demokrasi"
           }
         ],
         "examples": [
           {
-            "kanji": "新しい条例について、議会で話し合いが行われた。",
-            "translation": "Pembahasan mengenai peraturan daerah yang baru dilakukan di dewan."
+            "kanji": "その<ruby>国<rt>くに</rt></ruby>は<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>周辺<rt>しゅうへん</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>を<ruby>支配<rt>しはい</rt></ruby>していた。",
+            "translation": "Negara itu menguasai wilayah-wilayah sekitarnya untuk waktu yang lama."
           },
           {
-            "kanji": "学校では差別をなくすための教育を行っている。",
-            "translation": "Sekolah mengadakan pendidikan untuk menghapus diskriminasi."
-          },
-          {
-            "kanji": "長い間、その地域は外国の支配を受けていた。",
-            "translation": "Untuk waktu yang lama, wilayah itu berada di bawah kekuasaan negara asing."
-          },
-          {
-            "kanji": "宗教や文化の違いを尊重することが大切だ。",
+            "kanji": "<ruby>宗教<rt>しゅうきょう</rt></ruby>や<ruby>文化<rt>ぶんか</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いを<ruby>尊重<rt>そんちょう</rt></ruby>することが<ruby>大切<rt>たいせつ</rt></ruby>だ。",
             "translation": "Penting untuk menghormati perbedaan agama dan budaya."
           },
           {
-            "kanji": "この地域では、宗教や文化の違いを互いに尊重している。",
-            "translation": "Di wilayah ini, perbedaan agama dan budaya saling dihormati."
+            "kanji": "この<ruby>州<rt>しゅう</rt></ruby>では、<ruby>住民<rt>じゅうみん</rt></ruby>が<ruby>選<rt>えら</rt></ruby>んだ<ruby>代表者<rt>だいひょうしゃ</rt></ruby>によって<ruby>議会<rt>ぎかい</rt></ruby>が<ruby>運営<rt>うんえい</rt></ruby>されている。",
+            "translation": "Di negara bagian ini, parlemen dijalankan oleh perwakilan yang dipilih warga."
           },
           {
-            "kanji": "この州では、住民が選んだ代表者によって議会が<ruby>運営<rt>うんえい</rt></ruby>されている。",
-            "translation": "Di negara bagian ini, parlemen dijalankan oleh wakil-wakil yang dipilih warga."
-          },
-          {
-            "kanji": "<ruby>民主主義<rt>みんしゅしゅぎ</rt></ruby>のもとで、国民が政治に参加する。",
-            "translation": "Di bawah prinsip demokrasi, warga negara ikut berpartisipasi dalam politik."
-          },
-          {
-            "kanji": "その王は長い間、広い地域を支配していた。",
-            "translation": "Raja itu menguasai wilayah yang luas selama waktu yang lama."
+            "kanji": "<ruby>民主主義<rt>みんしゅしゅぎ</rt></ruby>のもとで、<ruby>国民<rt>こくみん</rt></ruby>が<ruby>政治<rt>せいじ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>する。",
+            "translation": "Di bawah sistem demokrasi, warga negara ikut serta dalam politik."
           }
         ],
         "usageNotes": [
@@ -17042,10 +17030,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menghapus diskriminasi",
-            "formula": "[Lembaga/pihak] は + 差別（さべつ／diskriminasi）を + なくす（menghapus）。",
-            "explanation": "は memperkenalkan pihak yang mengambil tindakan. を menandai hal yang ingin dihilangkan. なくす berarti menghilangkan atau menghapus sesuatu; ungkapan 差別（さべつ／diskriminasi）をなくす berarti menghapus diskriminasi.",
-            "sourcePhrase": "差別をなくす"
+            "title": "Menyatakan suatu pihak menguasai wilayah",
+            "formula": "[Negara/pihak] は + [Wilayah] を + 支配する（しはいする／menguasai atau memerintah）。",
+            "explanation": "は memperkenalkan negara atau pihak yang memegang kekuasaan. を menandai wilayah yang dikuasai. 支配する digunakan untuk menjelaskan penguasaan wilayah, kelompok, atau sistem oleh pihak yang memiliki kekuatan.",
+            "sourcePhrase": "地域を支配する"
           }
         ]
       },
@@ -17271,12 +17259,16 @@
         ],
         "collocations": [
           {
-            "phrase": "作法を守る",
-            "meaning": "mematuhi tata krama"
+            "phrase": "地方から上京する",
+            "meaning": "pergi ke Tokyo dari daerah lain"
           },
           {
-            "phrase": "食卓を囲む",
-            "meaning": "berkumpul di meja makan"
+            "phrase": "食糧を備蓄する",
+            "meaning": "menyimpan persediaan bahan pangan"
+          },
+          {
+            "phrase": "食物を大切にする",
+            "meaning": "menghargai makanan"
           },
           {
             "phrase": "恩を返す",
@@ -17285,32 +17277,20 @@
         ],
         "examples": [
           {
-            "kanji": "日本の伝統的な作法を学ぶために、茶道の教室に通っている。",
-            "translation": "Saya mengikuti kelas upacara minum teh untuk mempelajari tata krama tradisional Jepang."
+            "kanji": "<ruby>地方<rt>ちほう</rt></ruby>から<ruby>上京<rt>じょうきょう</rt></ruby>して、<ruby>大学<rt>だいがく</rt></ruby>に<ruby>通<rt>かよ</rt></ruby>っている。",
+            "translation": "Saya datang ke Tokyo dari daerah lain dan berkuliah di sini."
           },
           {
-            "kanji": "家族全員で食卓を囲んだ。",
-            "translation": "Seluruh keluarga berkumpul di meja makan."
+            "kanji": "<ruby>災害<rt>さいがい</rt></ruby>に<ruby>備<rt>そな</rt></ruby>えて、<ruby>食糧<rt>しょくりょう</rt></ruby>を<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>備蓄<rt>びちく</rt></ruby>している。",
+            "translation": "Untuk bersiap menghadapi bencana, persediaan bahan pangan disimpan dalam jumlah cukup."
           },
           {
-            "kanji": "食物を大切にし、残さないようにしている。",
-            "translation": "Saya menghargai makanan dan berusaha tidak menyisakannya."
+            "kanji": "<ruby>食物<rt>しょくもつ</rt></ruby>を<ruby>無駄<rt>むだ</rt></ruby>にしないように、<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>分<rt>ぶん</rt></ruby>だけ<ruby>用意<rt>ようい</rt></ruby>している。",
+            "translation": "Agar makanan tidak terbuang, saya menyiapkan hanya sebanyak yang diperlukan."
           },
           {
-            "kanji": "助けてもらった人に、いつか恩を返したい。",
+            "kanji": "<ruby>助<rt>たす</rt></ruby>けてもらった<ruby>人<rt>ひと</rt></ruby>に、いつか<ruby>恩<rt>おん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>したい。",
             "translation": "Suatu hari saya ingin membalas budi orang yang telah membantu saya."
-          },
-          {
-            "kanji": "宗教によって、食べてはいけない物や習慣が異なることがある。",
-            "translation": "Bergantung pada agama, makanan yang tidak boleh dikonsumsi dan kebiasaannya dapat berbeda."
-          },
-          {
-            "kanji": "有名な女優が出演する映画を、家族と一緒に見に行った。",
-            "translation": "Saya pergi menonton film yang dibintangi aktris terkenal bersama keluarga."
-          },
-          {
-            "kanji": "兄は大学を卒業してから上京し、会社で働き始めた。",
-            "translation": "Kakak laki-laki saya pergi ke Tokyo setelah lulus dari universitas, lalu mulai bekerja di sebuah perusahaan."
           }
         ],
         "usageNotes": [
@@ -17325,10 +17305,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Mematuhi tata krama",
-            "formula": "[Pelaku] は + 作法（さほう／tata krama atau cara yang benar）を + 守る（まもる／mematuhi）。",
-            "explanation": "は memperkenalkan orang yang bertindak. を menandai tata krama atau aturan yang dijaga. 守る（まもる／mematuhi atau menaati） dapat digunakan untuk tata krama, peraturan, janji, dan batas waktu.",
-            "sourcePhrase": "作法を守る"
+            "title": "Menyatakan perpindahan dari daerah ke Tokyo",
+            "formula": "[地方（ちほう／daerah）] から + 上京する（じょうきょうする／pergi ke Tokyo dari daerah）。",
+            "explanation": "から menandai tempat asal. 上京する digunakan ketika seseorang pergi atau pindah ke Tokyo, terutama dari daerah lain di Jepang. Ungkapan ini tidak perlu diikuti 東京へ karena makna tujuan Tokyo sudah terkandung dalam kata 上京する.",
+            "sourcePhrase": "地方から上京する"
           }
         ]
       },
@@ -17772,30 +17752,30 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>父親<rt>ちちおや</rt></ruby>になる",
-            "meaning": "menjadi seorang ayah"
+            "phrase": "父親として子育てに参加する",
+            "meaning": "ikut mengasuh anak sebagai seorang ayah"
           },
           {
-            "phrase": "<ruby>仲間<rt>なかま</rt></ruby>と<ruby>協力<rt>きょうりょく</rt></ruby>する",
-            "meaning": "bekerja sama dengan rekan"
-          },
-          {
-            "phrase": "<ruby>独身<rt>どくしん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>",
+            "phrase": "独身の人",
             "meaning": "orang yang belum menikah"
+          },
+          {
+            "phrase": "知事が説明する",
+            "meaning": "gubernur menjelaskan"
+          },
+          {
+            "phrase": "誰かが訪ねてくる",
+            "meaning": "seseorang datang berkunjung"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>父親<rt>ちちおや</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>子供<rt>こども</rt></ruby>を<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>送<rt>おく</rt></ruby>っている。",
-            "translation": "Ayah mengantar anaknya ke sekolah setiap pagi."
-          },
-          {
-            "kanji": "<ruby>困<rt>こま</rt></ruby>ったときは、<ruby>仲間<rt>なかま</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>するといい。",
-            "translation": "Saat mengalami kesulitan, sebaiknya berkonsultasi dengan rekan."
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>子供<rt>こども</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれて、<ruby>父親<rt>ちちおや</rt></ruby>になった。",
+            "translation": "Dia menjadi seorang ayah setelah anaknya lahir."
           },
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>はまだ<ruby>独身<rt>どくしん</rt></ruby>で、<ruby>一人<rt>ひとり</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らしている。",
-            "translation": "Dia masih belum menikah dan tinggal sendirian."
+            "translation": "Dia masih belum menikah dan tinggal seorang diri."
           },
           {
             "kanji": "<ruby>誰<rt>だれ</rt></ruby>かが<ruby>玄関<rt>げんかん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>立<rt>た</rt></ruby>っている。",
@@ -17803,7 +17783,7 @@
           },
           {
             "kanji": "<ruby>知事<rt>ちじ</rt></ruby>は<ruby>地域<rt>ちいき</rt></ruby>の<ruby>防災計画<rt>ぼうさいけいかく</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>した。",
-            "translation": "Gubernur prefektur menjelaskan rencana penanggulangan bencana di wilayah tersebut."
+            "translation": "Gubernur menjelaskan rencana penanggulangan bencana di wilayah tersebut."
           }
         ],
         "usageNotes": [
@@ -17835,46 +17815,34 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>内容<rt>ないよう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
-            "meaning": "memeriksa isi"
-          },
-          {
             "phrase": "なぜなら〜からだ",
-            "meaning": "alasannya karena ..."
+            "meaning": "alasannya adalah karena ..."
           },
           {
-            "phrase": "<ruby>何<rt>なん</rt></ruby>とか<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う",
+            "phrase": "なお、〜",
+            "meaning": "sebagai tambahan informasi; perlu diketahui bahwa ..."
+          },
+          {
+            "phrase": "何とか間に合う",
             "meaning": "bagaimanapun berhasil tepat waktu"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>説明<rt>せつめい</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>してください。",
-            "translation": "Tolong periksa isi penjelasan sekali lagi."
-          },
-          {
             "kanji": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>人気<rt>にんき</rt></ruby>がある。なぜなら、<ruby>料理<rt>りょうり</rt></ruby>がおいしいからだ。",
-            "translation": "Toko ini populer. Alasannya, makanannya lezat."
+            "translation": "Toko ini populer. Alasannya, masakannya lezat."
           },
           {
             "kanji": "<ruby>何<rt>なん</rt></ruby>とか<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りに<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>った。",
-            "translation": "Bagaimanapun juga saya berhasil tepat waktu sebelum tenggat."
-          },
-          {
-            "kanji": "ところで、<ruby>明日<rt>あした</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>はどうなりましたか。",
-            "translation": "Ngomong-ngomong, bagaimana jadwal besok?"
+            "translation": "Bagaimanapun, saya berhasil tepat waktu sebelum tenggat."
           },
           {
             "kanji": "なお、<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みの<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りは<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>金曜日<rt>きんようび</rt></ruby>です。",
-            "translation": "Sebagai tambahan, batas pendaftarannya adalah Jumat minggu ini."
+            "translation": "Sebagai tambahan informasi, batas akhir pendaftaran adalah Jumat minggu ini."
           },
           {
-            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では<ruby>何<rt>なん</rt></ruby>でも<ruby>注文<rt>ちゅうもん</rt></ruby>できますが、<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>料理<rt>りょうり</rt></ruby>は<ruby>予約<rt>よやく</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
-            "translation": "Di restoran ini kita bisa memesan apa saja, tetapi hidangan khusus memerlukan reservasi."
-          },
-          {
-            "kanji": "<ruby>何<rt>なん</rt></ruby>でそんなに<ruby>急<rt>いそ</rt></ruby>いでいるのですか。まだ<ruby>時間<rt>じかん</rt></ruby>がありますよ。",
-            "translation": "Mengapa kamu terburu-buru? Masih ada waktu."
+            "kanji": "<ruby>何<rt>なん</rt></ruby>とかして<ruby>問題<rt>もんだい</rt></ruby>を<ruby>解決<rt>かいけつ</rt></ruby>したい。",
+            "translation": "Saya ingin mencari cara untuk menyelesaikan masalah itu."
           }
         ],
         "usageNotes": [
@@ -17889,10 +17857,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Memeriksa isi atau rincian",
-            "formula": "[Pelaku] は + 内容（ないよう／isi atau rincian）を + 確認する（かくにんする／memeriksa atau memastikan）。",
-            "explanation": "は memperkenalkan orang yang melakukan pemeriksaan. を menandai isi atau rincian yang diperiksa. 確認する（かくにんする／memeriksa atau memastikan） digunakan untuk memastikan bahwa informasi sudah benar atau lengkap.",
-            "sourcePhrase": "内容を確認する"
+            "title": "Menjelaskan alasan dengan なぜなら",
+            "formula": "[Pernyataan/hasil]。なぜなら + [Alasan] + からだ。",
+            "explanation": "なぜなら memperkenalkan alasan atas pernyataan sebelumnya. Klausa alasan biasanya diakhiri dengan からだ／からです. Ungkapan ini lazim dalam penjelasan yang tersusun, tulisan, atau penyampaian pendapat.",
+            "sourcePhrase": "なぜなら〜からだ"
           }
         ]
       },
@@ -17915,8 +17883,8 @@
             "meaning": "menggenggam tangan"
           },
           {
-            "phrase": "<ruby>水<rt>みず</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れる",
-            "meaning": "air mengalir"
+            "phrase": "<ruby>不公平<rt>ふこうへい</rt></ruby>な<ruby>決定<rt>けってい</rt></ruby>に<ruby>抵抗<rt>ていこう</rt></ruby>する",
+            "meaning": "menentang keputusan yang tidak adil"
           }
         ],
         "examples": [
@@ -17982,8 +17950,12 @@
             "meaning": "mencari tempat parkir"
           },
           {
-            "phrase": "<ruby>入場券<rt>にゅうじょうけん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
-            "meaning": "membeli tiket masuk"
+            "phrase": "<ruby>トンネル</ruby>を<ruby>通<rt>とお</rt></ruby>る",
+            "meaning": "melewati terowongan"
+          },
+          {
+            "phrase": "<ruby>大<rt>おお</rt></ruby>きなトラックが<ruby>通<rt>とお</rt></ruby>る",
+            "meaning": "truk besar melintas"
           }
         ],
         "examples": [
@@ -17994,10 +17966,6 @@
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くで<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>を<ruby>探<rt>さが</rt></ruby>した。",
             "translation": "Saya mencari tempat parkir di dekat stasiun."
-          },
-          {
-            "kanji": "<ruby>会場<rt>かいじょう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>入場券<rt>にゅうじょうけん</rt></ruby>を<ruby>見<rt>み</rt></ruby>せてください。",
-            "translation": "Tolong tunjukkan tiket masuk sebelum memasuki tempat acara."
           },
           {
             "kanji": "<ruby>長<rt>なが</rt></ruby>いトンネルを<ruby>抜<rt>ぬ</rt></ruby>けると、<ruby>海<rt>うみ</rt></ruby>が<ruby>見<rt>み</rt></ruby>えた。",
@@ -18404,42 +18372,34 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>給料<rt>きゅうりょう</rt></ruby>をもらう",
-            "meaning": "menerima gaji"
+            "phrase": "銀行の支店",
+            "meaning": "kantor cabang bank"
           },
           {
-            "phrase": "<ruby>収入<rt>しゅうにゅう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える",
-            "meaning": "pendapatan bertambah"
+            "phrase": "客にデザートをサービスする",
+            "meaning": "memberikan hidangan penutup gratis kepada pelanggan"
           },
           {
-            "phrase": "<ruby>現金<rt>げんきん</rt></ruby>で<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>う",
-            "meaning": "membayar dengan uang tunai"
+            "phrase": "物価が上がる",
+            "meaning": "harga barang meningkat"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>今月<rt>こんげつ</rt></ruby>は<ruby>残業<rt>ざんぎょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったので、いつもより<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>高<rt>たか</rt></ruby>かった。",
-            "translation": "Bulan ini saya menerima gaji lebih besar daripada biasanya karena lembur cukup banyak."
-          },
-          {
-            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>の<ruby>収入<rt>しゅうにゅう</rt></ruby>と<ruby>支出<rt>ししゅつ</rt></ruby>を<ruby>毎月<rt>まいつき</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>している。",
-            "translation": "Saya memeriksa pemasukan dan pengeluaran keluarga setiap bulan."
-          },
-          {
-            "kanji": "<ruby>注文<rt>ちゅうもん</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>合計<rt>ごうけい</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめてください。",
-            "translation": "Sebelum memesan, pastikan jumlah total uangnya."
-          },
-          {
-            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、カードだけでなく<ruby>現金<rt>げんきん</rt></ruby>でも<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>うことができる。",
-            "translation": "Di toko ini, pembayaran dapat dilakukan dengan uang tunai maupun kartu."
-          },
-          {
             "kanji": "この<ruby>町<rt>まち</rt></ruby>の<ruby>駅前<rt>えきまえ</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>支店<rt>してん</rt></ruby>ができた。",
-            "translation": "Sebuah cabang bank baru dibuka di depan stasiun kota ini."
+            "translation": "Sebuah kantor cabang bank baru dibuka di depan stasiun kota ini."
           },
           {
             "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>誕生日<rt>たんじょうび</rt></ruby>の<ruby>客<rt>きゃく</rt></ruby>にデザートをサービスしている。",
             "translation": "Di toko ini, pelanggan yang berulang tahun mendapat hidangan penutup gratis."
+          },
+          {
+            "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がって、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>も<ruby>高<rt>たか</rt></ruby>くなった。",
+            "translation": "Belakangan ini harga barang meningkat dan harga bahan makanan juga menjadi lebih mahal."
+          },
+          {
+            "kanji": "<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>える。",
+            "translation": "Perubahan harga barang memberikan pengaruh besar pada kehidupan sehari-hari."
           }
         ],
         "usageNotes": [
@@ -18454,10 +18414,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan penghasilan bertambah",
-            "formula": "[Kata Benda (pemasukan/penghasilan)] が + 増える（ふえる／bertambah）。",
-            "explanation": "が menandai hal yang jumlahnya meningkat. 増える（ふえる／bertambah） adalah kata kerja intransitif; misalnya 収入（しゅうにゅう／penghasilan）が増える（ふえる／bertambah） berarti penghasilan bertambah.",
-            "sourcePhrase": "収入が増える"
+            "title": "Menyatakan kenaikan harga barang",
+            "formula": "[Wilayah/waktu] は + 物価（ぶっか／tingkat harga barang）が + 上がる（あがる／naik）。",
+            "explanation": "は memperkenalkan wilayah atau periode yang dibicarakan. が menandai tingkat harga barang yang berubah. 物価が上がる berarti harga barang secara umum meningkat, bukan hanya harga satu produk.",
+            "sourcePhrase": "物価が上がる"
           }
         ]
       },
@@ -18472,38 +18432,38 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>雷<rt>かみなり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>る",
-            "meaning": "guntur menggelegar"
+            "phrase": "<ruby>太陽<rt>たいよう</rt></ruby>が<ruby>昇<rt>のぼ</rt></ruby>る",
+            "meaning": "matahari terbit"
           },
           {
-            "phrase": "<ruby>川<rt>かわ</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れる",
-            "meaning": "sungai mengalir"
+            "phrase": "<ruby>地平線<rt>ちへいせん</rt></ruby>の<ruby>向<rt>む</rt></ruby>こうに<ruby>沈<rt>しず</rt></ruby>む",
+            "meaning": "terbenam di balik garis cakrawala"
           },
           {
-            "phrase": "<ruby>自然<rt>しぜん</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
-            "meaning": "melindungi alam"
+            "phrase": "<ruby>深<rt>ふか</rt></ruby>い<ruby>谷<rt>たに</rt></ruby>に<ruby>村<rt>むら</rt></ruby>がある",
+            "meaning": "ada desa di lembah yang dalam"
+          },
+          {
+            "phrase": "<ruby>熱帯<rt>ねったい</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>",
+            "meaning": "wilayah tropis"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>夜中<rt>よなか</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>雷<rt>かみなり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>って、<ruby>目<rt>め</rt></ruby>が<ruby>覚<rt>さ</rt></ruby>めた。",
-            "translation": "Guntur yang keras terdengar tengah malam dan membangunkan saya."
-          },
-          {
-            "kanji": "この<ruby>町<rt>まち</rt></ruby>には<ruby>美<rt>うつく</rt></ruby>しい<ruby>川<rt>かわ</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れていて、<ruby>夏<rt>なつ</rt></ruby>になると<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れる。",
-            "translation": "Sungai yang indah mengalir di kota ini dan banyak orang berkunjung saat musim panas."
-          },
-          {
             "kanji": "<ruby>太陽<rt>たいよう</rt></ruby>が<ruby>地平線<rt>ちへいせん</rt></ruby>の<ruby>向<rt>む</rt></ruby>こうに<ruby>沈<rt>しず</rt></ruby>んでいった。",
             "translation": "Matahari terbenam di balik garis cakrawala."
+          },
+          {
+            "kanji": "<ruby>山<rt>やま</rt></ruby>に<ruby>囲<rt>かこ</rt></ruby>まれた<ruby>深<rt>ふか</rt></ruby>い<ruby>谷<rt>たに</rt></ruby>に、<ruby>小<rt>ちい</rt></ruby>さな<ruby>村<rt>むら</rt></ruby>がある。",
+            "translation": "Ada desa kecil di lembah dalam yang dikelilingi pegunungan."
           },
           {
             "kanji": "<ruby>熱帯<rt>ねったい</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>一年<rt>いちねん</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して<ruby>気温<rt>きおん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い。",
             "translation": "Di wilayah tropis, suhu udara tinggi sepanjang tahun."
           },
           {
-            "kanji": "<ruby>山<rt>やま</rt></ruby>に<ruby>囲<rt>かこ</rt></ruby>まれた<ruby>深<rt>ふか</rt></ruby>い<ruby>谷<rt>たに</rt></ruby>に、<ruby>小<rt>ちい</rt></ruby>さな<ruby>村<rt>むら</rt></ruby>がある。",
-            "translation": "Ada sebuah desa kecil di lembah dalam yang dikelilingi pegunungan."
+            "kanji": "<ruby>熱帯<rt>ねったい</rt></ruby>では<ruby>雨季<rt>うき</rt></ruby>と<ruby>乾季<rt>かんき</rt></ruby>があり、<ruby>季節<rt>きせつ</rt></ruby>によって<ruby>雨<rt>あめ</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>が<ruby>変<rt>か</rt></ruby>わる。",
+            "translation": "Di daerah tropis terdapat musim hujan dan musim kemarau; jumlah hujan berubah sesuai musim."
           }
         ],
         "usageNotes": [
@@ -18518,10 +18478,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan sungai mengalir",
-            "formula": "川（かわ／sungai）が + 流れる（ながれる／mengalir）。",
-            "explanation": "川（かわ／sungai）が menjadi subjek, sedangkan 流れる（ながれる／mengalir） menyatakan gerakan air dari satu tempat ke tempat lain. Kata kerja ini tidak memerlukan objek langsung.",
-            "sourcePhrase": "川が流れる"
+            "title": "Menyatakan matahari terbenam di cakrawala",
+            "formula": "太陽（たいよう／matahari）が + 地平線（ちへいせん／garis cakrawala）の向こうに + 沈む（しずむ／terbenam）。",
+            "explanation": "が menandai matahari sebagai subjek. の向こうに menunjukkan lokasi di balik garis cakrawala. 沈む（しずむ／terbenam） digunakan untuk matahari, bulan, atau benda yang bergerak turun di bawah garis pandang.",
+            "sourcePhrase": "太陽が地平線の向こうに沈む"
           }
         ]
       },
@@ -25339,10 +25299,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menangkap tersangka",
-            "formula": "[Polisi/petugas] は + 容疑者（ようぎしゃ／tersangka）を + 逮捕する（たいほする／menangkap）。",
-            "explanation": "は memperkenalkan pihak yang melakukan penangkapan. を menandai orang yang ditangkap. 逮捕する（たいほする／menangkap） digunakan dalam konteks penegakan hukum。",
-            "sourcePhrase": "容疑者を逮捕する"
+            "title": "Menyatakan jaksa mengajukan tuntutan pidana",
+            "formula": "[Jaksa/kejaksaan] は + 容疑者（ようぎしゃ／tersangka）を + 起訴する（きそする／mengajukan tuntutan pidana）。",
+            "explanation": "は memperkenalkan pihak kejaksaan sebagai pihak yang mengajukan tuntutan. を menandai orang yang dikenai proses penuntutan. 起訴する berarti mengajukan perkara pidana ke pengadilan; kata ini berbeda dari 逮捕する yang berarti menangkap.",
+            "sourcePhrase": "容疑者を起訴する"
           }
         ]
       },
