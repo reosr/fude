@@ -3637,7 +3637,7 @@
         "id": "b66-v8",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti cocok untuk seseorang atau menghadap ke suatu arah.",
-        "sentence": "この仕事は細かい作業が好きな人に（ ___ ）いる。",
+        "sentence": "この仕事は細かい作業が好きな人に（ ___ ）。",
         "answer": "向く",
         "options": [
           "向く",
@@ -3650,8 +3650,8 @@
       {
         "id": "b66-v9",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti mengarahkan sesuatu ke arah tertentu.",
-        "sentence": "椅子を窓のほうに（ ___ ）てください。",
+        "question": "Pilih kata kerja yang berarti mengarahkan wajah atau sesuatu ke arah tertentu.",
+        "sentence": "先生は学生のほうへ顔を（ ___ ）。",
         "answer": "向ける",
         "options": [
           "向ける",
