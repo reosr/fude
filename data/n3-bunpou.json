@@ -27443,15 +27443,15 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>交通機関<rt>こうつうきかん</rt></ruby>を利用する",
+            "phrase": "<ruby>交通機関<rt>こうつうきかん</rt></ruby>を<ruby>利<rt>り</rt></ruby><ruby>用<rt>よう</rt></ruby>する",
             "meaning": "menggunakan sarana transportasi"
           },
           {
-            "phrase": "<ruby>交通手段<rt>こうつうしゅだん</rt></ruby>を選ぶ",
+            "phrase": "<ruby>交通手段<rt>こうつうしゅだん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
             "meaning": "memilih cara bepergian"
           },
           {
-            "phrase": "<ruby>交通規則<rt>こうつうきそく</rt></ruby>を守る",
+            "phrase": "<ruby>交通規則<rt>こうつうきそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
             "meaning": "mematuhi peraturan lalu lintas"
           },
           {
@@ -27511,7 +27511,7 @@
             "meaning": "mengatur lalu lintas"
           },
           {
-            "phrase": "<ruby>運転免許<rt>うんてんめんきょ</rt></ruby>を取る",
+            "phrase": "<ruby>運転免許<rt>うんてんめんきょ</rt></ruby>を<ruby>取<rt>と</rt></ruby>る",
             "meaning": "mendapatkan surat izin mengemudi"
           },
           {
@@ -27567,11 +27567,11 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>回数券<rt>かいすうけん</rt></ruby>を使う",
+            "phrase": "<ruby>回数券<rt>かいすうけん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う",
             "meaning": "menggunakan tiket beberapa kali perjalanan"
           },
           {
-            "phrase": "<ruby>片道<rt>かたみち</rt></ruby>の乗車券",
+            "phrase": "<ruby>片道<rt>かたみち</rt></ruby>の<ruby>乗<rt>じょう</rt></ruby><ruby>車<rt>しゃ</rt></ruby><ruby>券<rt>けん</rt></ruby>",
             "meaning": "tiket perjalanan satu arah"
           },
           {
@@ -27631,11 +27631,11 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>始発<rt>しはつ</rt></ruby>に乗る",
+            "phrase": "<ruby>始発<rt>しはつ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る",
             "meaning": "naik kendaraan pertama hari itu"
           },
           {
-            "phrase": "<ruby>終電<rt>しゅうでん</rt></ruby>に間に合う",
+            "phrase": "<ruby>終電<rt>しゅうでん</rt></ruby>に<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う",
             "meaning": "sempat mengejar kereta terakhir"
           },
           {
@@ -27699,11 +27699,11 @@
             "meaning": "kereta mengalami keterlambatan"
           },
           {
-            "phrase": "<ruby>改札口<rt>かいさつぐち</rt></ruby>を通る",
+            "phrase": "<ruby>改札口<rt>かいさつぐち</rt></ruby>を<ruby>通<rt>とお</rt></ruby>る",
             "meaning": "melewati gerbang tiket"
           },
           {
-            "phrase": "<ruby>特急<rt>とっきゅう</rt></ruby>に乗る",
+            "phrase": "<ruby>特急<rt>とっきゅう</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る",
             "meaning": "naik kereta ekspres terbatas"
           },
           {
@@ -29457,7 +29457,7 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>通勤<rt>つうきん</rt></ruby>手当を<ruby>受<rt>う</rt></ruby>ける",
+            "phrase": "<ruby>通勤<rt>つうきん</rt></ruby><ruby>手当<rt>てあて</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "menerima tunjangan transportasi"
           },
           {
@@ -30140,7 +30140,7 @@
             "meaning": "membandingkan tarif penginapan"
           },
           {
-            "phrase": "<ruby>午後<rt>ごご</rt></ruby>三<ruby>時<rt>じ</rt></ruby>にホテルでチェックインする",
+            "phrase": "<ruby>午後<rt>ごご</rt></ruby><ruby>三<rt>さん</rt></ruby><ruby>時<rt>じ</rt></ruby>にホテルでチェックインする",
             "meaning": "melakukan check-in di hotel pukul tiga sore"
           },
           {
