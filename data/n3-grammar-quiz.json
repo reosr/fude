@@ -3968,212 +3968,212 @@
       {
         "id": "b68-v1",
         "type": "vocab",
-        "question": "Pilih kata yang berarti kabar atau surat dari seseorang.",
-        "sentence": "遠くに住んでいる友達から、久しぶりに（ ___ ）が届いた。",
-        "answer": "便り",
+        "question": "Pilih kata kerja yang berarti menangani atau bertanggung jawab atas suatu tugas.",
+        "sentence": "来月の会議では、私が司会を（ ___ ）ことになった。",
+        "answer": "担当する",
         "options": [
-          "便り",
-          "内容",
-          "単語",
-          "段"
+          "担当する",
+          "頼る",
+          "抵抗する",
+          "熱中する"
         ],
-        "explanation": "便り（たより）berarti kabar atau surat/pesan dari seseorang."
+        "explanation": "担当する（たんとうする） berarti menangani atau menerima tanggung jawab atas tugas tertentu."
       },
       {
         "id": "b68-v2",
         "type": "vocab",
-        "question": "Pilih kata yang berarti mengandalkan atau bergantung pada seseorang.",
-        "sentence": "困ったときは、一人で悩まずに友達を（ ___ ）といい。",
-        "answer": "頼る",
+        "question": "Pilih kata yang berarti hubungan atau keakraban antarorang.",
+        "sentence": "二人は子供のころから（ ___ ）がよく、今でもよく会っている。",
+        "answer": "仲",
         "options": [
-          "頼る",
-          "黙る",
-          "掴む",
-          "抜く"
+          "仲",
+          "地区",
+          "内容",
+          "願い"
         ],
-        "explanation": "頼る（たよる）berarti mengandalkan atau bergantung pada seseorang."
+        "explanation": "仲（なか） berarti hubungan atau keakraban, sering dipakai dalam ungkapan 仲がいい."
       },
       {
         "id": "b68-v3",
         "type": "vocab",
-        "question": "Pilih kata yang berarti satuan atau kredit mata kuliah.",
-        "sentence": "大学を卒業するためには、必要な（ ___ ）を取らなければならない。",
-        "answer": "単位",
+        "question": "Pilih kata yang berarti secara langsung atau tanpa perantara.",
+        "sentence": "詳しい説明を聞くために、担当者に（ ___ ）連絡した。",
+        "answer": "直接",
         "options": [
-          "単位",
-          "単語",
-          "担当",
-          "年代"
+          "直接",
+          "地下",
+          "なお",
+          "どんなに"
         ],
-        "explanation": "単位（たんい）berarti satuan; dalam konteks pendidikan, kredit mata pelajaran/kuliah."
+        "explanation": "直接（ちょくせつ） berarti secara langsung atau tanpa perantara."
       },
       {
         "id": "b68-v4",
         "type": "vocab",
-        "question": "Pilih kata yang berarti penanggung jawab atau bagian yang ditangani.",
-        "sentence": "この仕事は、田中さんが（ ___ ）しています。",
-        "answer": "担当",
+        "question": "Pilih kata yang berarti isi atau rincian dari suatu dokumen, pesan, atau hal.",
+        "sentence": "この資料の（ ___ ）をよく読んでから、申し込んでください。",
+        "answer": "内容",
         "options": [
-          "担当",
-          "抵抗",
-          "入場",
-          "駐車"
+          "内容",
+          "願い",
+          "地区",
+          "父親"
         ],
-        "explanation": "担当（たんとう）berarti tanggung jawab atau bagian yang ditangani seseorang."
+        "explanation": "内容（ないよう） berarti isi, kandungan, atau rincian dari sesuatu."
       },
       {
         "id": "b68-v5",
         "type": "vocab",
-        "question": "Pilih kata yang berarti wilayah atau kawasan.",
-        "sentence": "この（ ___ ）では、毎年夏に大きな祭りが開かれる。",
-        "answer": "地域",
+        "question": "Pilih kata yang berarti distrik atau kawasan tertentu.",
+        "sentence": "この（ ___ ）では、毎年秋に祭りが開かれる。",
+        "answer": "地区",
         "options": [
-          "地域",
-          "地位",
           "地区",
-          "地方"
+          "地方",
+          "地下",
+          "地球"
         ],
-        "explanation": "地域（ちいき）berarti wilayah atau kawasan."
+        "explanation": "地区（ちく） berarti distrik atau kawasan yang dibatasi untuk tujuan tertentu."
       },
       {
         "id": "b68-v6",
         "type": "vocab",
-        "question": "Pilih kata yang berarti kebijaksanaan atau akal.",
-        "sentence": "昔の人々の（ ___ ）から、多くのことを学ぶことができる。",
-        "answer": "知恵",
+        "question": "Pilih kata yang berarti planet tempat manusia hidup.",
+        "sentence": "私たちが住んでいる星は（ ___ ）です。",
+        "answer": "地球",
         "options": [
-          "知恵",
-          "知能",
-          "知事",
-          "単語"
+          "地球",
+          "地下",
+          "地区",
+          "地方"
         ],
-        "explanation": "知恵（ちえ）berarti kebijaksanaan atau akal."
+        "explanation": "地球（ちきゅう） adalah Bumi, planet tempat manusia hidup."
       },
       {
         "id": "b68-v7",
         "type": "vocab",
-        "question": "Pilih kata yang berarti perbedaan.",
-        "sentence": "二つの商品の（ ___ ）をよく比べてから選んでください。",
-        "answer": "違い",
+        "question": "Pilih kata yang berarti seseorang yang identitasnya tidak disebutkan.",
+        "sentence": "玄関の前に（ ___ ）が立っています。",
+        "answer": "誰か",
         "options": [
-          "違い",
-          "内容",
-          "仲",
-          "段"
+          "誰か",
+          "知事",
+          "父親",
+          "独身"
         ],
-        "explanation": "違い（ちがい）berarti perbedaan."
+        "explanation": "誰か（だれか） berarti seseorang yang tidak disebutkan atau belum diketahui identitasnya."
       },
       {
         "id": "b68-v8",
         "type": "vocab",
-        "question": "Pilih kata yang berarti keterlambatan atau datang terlambat.",
-        "sentence": "電車が遅れたため、授業に（ ___ ）してしまった。",
-        "answer": "遅刻",
+        "question": "Pilih kata yang berarti gubernur prefektur di Jepang.",
+        "sentence": "県の新しい計画について、（ ___ ）が会見を開いた。",
+        "answer": "知事",
         "options": [
-          "遅刻",
-          "入場",
-          "誕生",
-          "担当"
+          "知事",
+          "父親",
+          "誰か",
+          "仲"
         ],
-        "explanation": "遅刻（ちこく）berarti keterlambatan atau datang terlambat."
+        "explanation": "知事（ちじ） adalah gubernur yang memimpin pemerintahan prefektur di Jepang."
       },
       {
         "id": "b68-v9",
         "type": "vocab",
-        "question": "Pilih kata yang berarti barang bekas atau barang second.",
-        "sentence": "新車ではなく、状態のよい（ ___ ）の車を買った。",
-        "answer": "中古",
+        "question": "Pilih kata penghubung yang memperkenalkan alasan atas pernyataan sebelumnya.",
+        "sentence": "彼はこの仕事を選んだ。ほんとうに人の役に立ちたいからだ。",
+        "answer": "なぜなら",
         "options": [
-          "中古",
-          "中央",
-          "地下",
-          "土地"
+          "なぜなら",
+          "なお",
+          "どんなに",
+          "直接"
         ],
-        "explanation": "中古（ちゅうこ）berarti bekas atau pernah dipakai."
+        "explanation": "なぜなら digunakan untuk memperkenalkan alasan, biasanya diikuti penjelasan yang diakhiri からだ atau ためだ."
       },
       {
         "id": "b68-v10",
         "type": "vocab",
-        "question": "Pilih kata yang berarti parkir.",
-        "sentence": "この場所は（ ___ ）禁止なので、車を止めないでください。",
-        "answer": "駐車",
+        "question": "Pilih ungkapan yang berarti mengusahakan suatu cara untuk mengatasi masalah.",
+        "sentence": "この問題は難しいが、みんなで（ ___ ）しかない。",
+        "answer": "何とかする",
         "options": [
-          "駐車",
-          "抵抗",
-          "入場",
-          "担当"
+          "何とかする",
+          "担当する",
+          "抵抗する",
+          "駐車する"
         ],
-        "explanation": "駐車（ちゅうしゃ）berarti memarkir kendaraan atau parkir."
+        "explanation": "何とかする（なんとかする） berarti berusaha menemukan cara untuk menangani atau menyelesaikan sesuatu."
       },
       {
         "id": "b68-v11",
         "type": "vocab",
-        "question": "Pilih kata yang berarti makan siang.",
-        "sentence": "会議は午後一時からなので、その前に（ ___ ）を食べます。",
-        "answer": "昼食",
+        "question": "Pilih kata kerja yang berarti diam atau tidak berbicara.",
+        "sentence": "彼は質問されても、何も答えずに（ ___ ）ことにした。",
+        "answer": "黙る",
         "options": [
-          "昼食",
-          "内容",
-          "誕生",
-          "地域"
+          "黙る",
+          "掴む",
+          "怠ける",
+          "頼る"
         ],
-        "explanation": "昼食（ちゅうしょく）berarti makan siang."
+        "explanation": "黙る（だまる） berarti diam atau tidak berbicara."
       },
       {
         "id": "b68-v12",
         "type": "vocab",
-        "question": "Pilih kata yang berarti secara langsung.",
-        "sentence": "詳しい説明は、担当者に（ ___ ）聞いてください。",
-        "answer": "直接",
+        "question": "Pilih kata kerja yang berarti menggenggam atau memegang sesuatu dengan erat.",
+        "sentence": "転ばないように、手すりをしっかり（ ___ ）ようにしてください。",
+        "answer": "掴む",
         "options": [
-          "直接",
-          "単に",
-          "なお",
-          "ちゃんと"
+          "掴む",
+          "飛び出す",
+          "黙る",
+          "担当する"
         ],
-        "explanation": "直接（ちょくせつ）berarti secara langsung, tanpa perantara."
+        "explanation": "掴む（つかむ） berarti menggenggam, memegang erat, atau menangkap sesuatu."
       },
       {
         "id": "b68-v13",
         "type": "vocab",
-        "question": "Pilih kata yang berarti rekan atau kawan satu kelompok.",
-        "sentence": "同じ目標に向かって努力する（ ___ ）がいると心強い。",
-        "answer": "仲間",
+        "question": "Pilih kata yang berarti terowongan.",
+        "sentence": "この長い（ ___ ）を抜けると、海が見えます。",
+        "answer": "トンネル",
         "options": [
-          "仲間",
-          "便り",
-          "地区",
-          "段"
+          "トンネル",
+          "トラック",
+          "チーム",
+          "中古"
         ],
-        "explanation": "仲間（なかま）berarti rekan atau kawan yang berada dalam kelompok yang sama."
+        "explanation": "トンネル berarti terowongan, yaitu jalur yang menembus bukit, gunung, atau bawah tanah."
       },
       {
         "id": "b68-v14",
         "type": "vocab",
-        "question": "Pilih ungkapan yang berarti berhasil melakukan sesuatu dengan suatu cara.",
-        "sentence": "難しい問題だったが、友達に手伝ってもらって（ ___ ）解決できた。",
-        "answer": "何とか",
+        "question": "Pilih kata yang berarti bekas atau pernah digunakan sebelumnya.",
+        "sentence": "新しいものではなく、状態のよい（ ___ ）の車を買った。",
+        "answer": "中古",
         "options": [
-          "何とか",
-          "なぜなら",
-          "どこか",
-          "なにも"
+          "中古",
+          "地下",
+          "地区",
+          "トラック"
         ],
-        "explanation": "何とか（なんとか）berarti dengan suatu cara atau bagaimanapun juga."
+        "explanation": "中古（ちゅうこ） digunakan untuk barang yang pernah dimiliki atau dipakai sebelumnya."
       },
       {
         "id": "b68-v15",
         "type": "vocab",
-        "question": "Pilih kata yang berarti dekade atau kurun waktu sepuluh tahun.",
-        "sentence": "この建物は1980（ ___ ）に建てられたものです。",
-        "answer": "年代",
+        "question": "Pilih kata kerja yang berarti sangat asyik dengan atau menekuni sesuatu secara antusias.",
+        "sentence": "趣味に（ ___ ）人は、時間が過ぎるのを忘れることがある。",
+        "answer": "熱中する",
         "options": [
-          "年代",
-          "年間",
-          "日中",
-          "昼食"
+          "熱中する",
+          "怠ける",
+          "抵抗する",
+          "何とかする"
         ],
-        "explanation": "年代（ねんだい）berarti era atau kurun waktu, misalnya 1980年代 (dekade 1980-an)."
+        "explanation": "熱中する（ねっちゅうする） berarti mencurahkan perhatian dan antusiasme besar pada suatu kegiatan."
       }
     ]
   },
