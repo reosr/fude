@@ -15071,19 +15071,19 @@
         ],
         "examples": [
           {
-            "kanji": "弟は毎朝バスで<ruby>通学<rt>つうがく</rt></ruby>している。",
+            "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby>バスで<ruby>通学<rt>つうがく</rt></ruby>している。",
             "translation": "Adik laki-laki saya pergi ke sekolah dengan bus setiap pagi."
           },
           {
-            "kanji": "工事のため、この道路は夜間に多くの車が<ruby>通行<rt>つうこう</rt></ruby>する。<ruby>歩行者<rt>ほこうしゃ</rt></ruby>は歩道を歩いてください。",
+            "kanji": "<ruby>工事<rt>こうじ</rt></ruby>のため、この<ruby>道路<rt>どうろ</rt></ruby>は<ruby>夜間<rt>やかん</rt></ruby>に<ruby>多<rt>おお</rt></ruby>くの<ruby>車<rt>くるま</rt></ruby>が<ruby>通行<rt>つうこう</rt></ruby>する。<ruby>歩行者<rt>ほこうしゃ</rt></ruby>は<ruby>歩道<rt>ほどう</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いてください。",
             "translation": "Karena ada pekerjaan konstruksi, banyak kendaraan melintas di jalan ini pada malam hari. Pejalan kaki diminta menggunakan trotoar."
           },
           {
-            "kanji": "この電車は次の駅を<ruby>通過<rt>つうか</rt></ruby>します。",
+            "kanji": "この<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>を<ruby>通過<rt>つうか</rt></ruby>します。",
             "translation": "Kereta ini akan melewati stasiun berikutnya tanpa berhenti."
           },
           {
-            "kanji": "山の中では<ruby>通信<rt>つうしん</rt></ruby>が不安定になることがある。",
+            "kanji": "<ruby>山<rt>やま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では<ruby>通信<rt>つうしん</rt></ruby>が<ruby>不安定<rt>ふあんてい</rt></ruby>になることがある。",
             "translation": "Di daerah pegunungan, komunikasi terkadang menjadi tidak stabil."
           }
         ],
@@ -15125,19 +15125,19 @@
         ],
         "examples": [
           {
-            "kanji": "姉は東京の出版社に<ruby>勤<rt>つと</rt></ruby>めている。",
+            "kanji": "<ruby>姉<rt>あね</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>出版社<rt>しゅっぱんしゃ</rt></ruby>に<ruby>勤<rt>つと</rt></ruby>めている。",
             "translation": "Kakak perempuan saya bekerja di sebuah penerbit di Tokyo."
           },
           {
-            "kanji": "私は今回のイベントで司会を<ruby>務<rt>つと</rt></ruby>める。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は<ruby>今回<rt>こんかい</rt></ruby>のイベントで<ruby>司会<rt>しかい</rt></ruby>を<ruby>務<rt>つと</rt></ruby>める。",
             "translation": "Saya bertugas menjadi pembawa acara dalam kegiatan kali ini."
           },
           {
-            "kanji": "大学を卒業してから、銀行員の職に<ruby>就<rt>つ</rt></ruby>いた。",
+            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>してから、<ruby>銀行員<rt>ぎんこういん</rt></ruby>の<ruby>職<rt>しょく</rt></ruby>に<ruby>就<rt>つ</rt></ruby>いた。",
             "translation": "Setelah lulus universitas, saya mulai bekerja sebagai pegawai bank."
           },
           {
-            "kanji": "地域の人々との<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>いを通じて、昔からの<ruby>伝統<rt>でんとう</rt></ruby>を学んだ。",
+            "kanji": "<ruby>地域<rt>ちいき</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>との<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>いを<ruby>通<rt>つう</rt></ruby>じて、<ruby>昔<rt>むかし</rt></ruby>からの<ruby>伝統<rt>でんとう</rt></ruby>を<ruby>学<rt>まな</rt></ruby>んだ。",
             "translation": "Melalui hubungan dengan warga setempat, saya mempelajari tradisi yang sudah ada sejak dahulu."
           }
         ],
@@ -15182,35 +15182,35 @@
         ],
         "examples": [
           {
-            "kanji": "朝早く山の頂上に着いた。",
+            "kanji": "<ruby>朝<rt>あさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>山<rt>やま</rt></ruby>の<ruby>頂上<rt>ちょうじょう</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いた。",
             "translation": "Saya tiba di puncak gunung pagi-pagi."
           },
           {
-            "kanji": "子供は公園で土を使って遊んでいた。",
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>は<ruby>公園<rt>こうえん</rt></ruby>で<ruby>土<rt>つち</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>遊<rt>あそ</rt></ruby>んでいた。",
             "translation": "Anak itu bermain menggunakan tanah di taman."
           },
           {
-            "kanji": "プレゼントをきれいな紙で包んだ。",
+            "kanji": "プレゼントをきれいな<ruby>紙<rt>かみ</rt></ruby>で<ruby>包<rt>つつ</rt></ruby>んだ。",
             "translation": "Saya membungkus hadiah dengan kertas yang bagus."
           },
           {
-            "kanji": "キャンプ場でテントを張って一晩過ごした。",
+            "kanji": "キャンプ<ruby>場<rt>じょう</rt></ruby>でテントを<ruby>張<rt>は</rt></ruby>って<ruby>一晩<rt>ひとばん</rt></ruby><ruby>過<rt>す</rt></ruby>ごした。",
             "translation": "Saya mendirikan tenda di area perkemahan dan menghabiskan satu malam di sana."
           },
           {
-            "kanji": "鹿の<ruby>角<rt>つの</rt></ruby>は、毎年少しずつ生え変わる。",
+            "kanji": "<ruby>鹿<rt>しか</rt></ruby>の<ruby>角<rt>つの</rt></ruby>は、<ruby>毎年<rt>まいとし</rt></ruby><ruby>少<rt>すこ</rt></ruby>しずつ<ruby>生<rt>は</rt></ruby>え<ruby>変<rt>か</rt></ruby>わる。",
             "translation": "Tanduk rusa berganti sedikit demi sedikit setiap tahun."
           },
           {
-            "kanji": "鳥は大きな<ruby>翼<rt>つばさ</rt></ruby>を<ruby>広<rt>ひろ</rt></ruby>げて空を<ruby>飛<rt>と</rt></ruby>んだ。",
+            "kanji": "<ruby>鳥<rt>とり</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>翼<rt>つばさ</rt></ruby>を<ruby>広<rt>ひろ</rt></ruby>げて<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>んだ。",
             "translation": "Burung itu membentangkan sayapnya yang besar lalu terbang di langit."
           },
           {
-            "kanji": "彼女はパーティーに青いドレスを着て<ruby>出席<rt>しゅっせき</rt></ruby>した。",
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>はパーティーに<ruby>青<rt>あお</rt></ruby>いドレスを<ruby>着<rt>き</rt></ruby>て<ruby>出席<rt>しゅっせき</rt></ruby>した。",
             "translation": "Dia menghadiri pesta dengan mengenakan gaun biru."
           },
           {
-            "kanji": "机の上に、小さな包みが置いてあった。",
+            "kanji": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に、<ruby>小<rt>ちい</rt></ruby>さな<ruby>包<rt>つつ</rt></ruby>みが<ruby>置<rt>お</rt></ruby>いてあった。",
             "translation": "Ada sebuah bungkusan kecil di atas meja."
           }
         ],
@@ -15266,19 +15266,19 @@
         ],
         "examples": [
           {
-            "kanji": "長い準備の後、遂に新しい店が開店した。",
+            "kanji": "<ruby>長<rt>なが</rt></ruby>い<ruby>準備<rt>じゅんび</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、<ruby>遂<rt>つい</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>店<rt>みせ</rt></ruby>が<ruby>開店<rt>かいてん</rt></ruby>した。",
             "translation": "Setelah persiapan panjang, akhirnya toko baru dibuka."
           },
           {
-            "kanji": "物語の続きが気になって、最後まで読んだ。",
+            "kanji": "<ruby>物語<rt>ものがたり</rt></ruby>の<ruby>続<rt>つづ</rt></ruby>きが<ruby>気<rt>き</rt></ruby>になって、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>読<rt>よ</rt></ruby>んだ。",
             "translation": "Saya penasaran dengan kelanjutan cerita sehingga membacanya sampai akhir."
           },
           {
-            "kanji": "先生の説明を聞いて、難しい問題が解けた。",
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>難<rt>むずか</rt></ruby>しい<ruby>問題<rt>もんだい</rt></ruby>が<ruby>解<rt>と</rt></ruby>けた。",
             "translation": "Setelah mendengarkan penjelasan guru, saya berhasil menyelesaikan soal yang sulit."
           },
           {
-            "kanji": "駅を通り過ぎてしまったので、次の駅で降りた。",
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>を<ruby>通<rt>とお</rt></ruby>り<ruby>過<rt>す</rt></ruby>ぎてしまったので、<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>降<rt>お</rt></ruby>りた。",
             "translation": "Saya melewati stasiun tujuan, jadi turun di stasiun berikutnya."
           }
         ],
@@ -15330,23 +15330,23 @@
         ],
         "examples": [
           {
-            "kanji": "近所の人との付き合いを大切にしている。",
+            "kanji": "<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>との<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>いを<ruby>大切<rt>たいせつ</rt></ruby>にしている。",
             "translation": "Saya menghargai hubungan dengan orang-orang di lingkungan sekitar."
           },
           {
-            "kanji": "旅行先で新しい出会いがあった。",
+            "kanji": "<ruby>旅行先<rt>りょこうさき</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>出会<rt>であ</rt></ruby>いがあった。",
             "translation": "Saya mendapat pertemuan baru saat bepergian."
           },
           {
-            "kanji": "同僚と相談して、仕事の順番を決めた。",
+            "kanji": "<ruby>同僚<rt>どうりょう</rt></ruby>と<ruby>相談<rt>そうだん</rt></ruby>して、<ruby>仕事<rt>しごと</rt></ruby>の<ruby>順番<rt>じゅんばん</rt></ruby>を<ruby>決<rt>き</rt></ruby>めた。",
             "translation": "Saya berdiskusi dengan rekan kerja dan menentukan urutan pekerjaan."
           },
           {
-            "kanji": "この地域には古い伝統が今も残っている。",
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>には<ruby>古<rt>ふる</rt></ruby>い<ruby>伝統<rt>でんとう</rt></ruby>が<ruby>今<rt>いま</rt></ruby>も<ruby>残<rt>のこ</rt></ruby>っている。",
             "translation": "Tradisi lama masih bertahan di wilayah ini."
           },
           {
-            "kanji": "旅行には友人を連れ、いくつかの町を<ruby>訪<rt>おとず</rt></ruby>れた。",
+            "kanji": "<ruby>旅行<rt>りょこう</rt></ruby>には<ruby>友人<rt>ゆうじん</rt></ruby>を<ruby>連<rt>つ</rt></ruby>れ、いくつかの<ruby>町<rt>まち</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れた。",
             "translation": "Saya membawa seorang teman dalam perjalanan dan mengunjungi beberapa kota."
           }
         ],
@@ -15402,23 +15402,23 @@
         ],
         "examples": [
           {
-            "kanji": "毎日電車で通うので、定期券を買った。",
+            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>通<rt>かよ</rt></ruby>うので、<ruby>定期券<rt>ていきけん</rt></ruby>を<ruby>買<rt>か</rt></ruby>った。",
             "translation": "Karena setiap hari bepergian dengan kereta, saya membeli tiket berlangganan."
           },
           {
-            "kanji": "次の停留所で降ります。",
+            "kanji": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>停留所<rt>ていりゅうじょ</rt></ruby>で<ruby>降<rt>お</rt></ruby>ります。",
             "translation": "Saya akan turun di halte berikutnya."
           },
           {
-            "kanji": "徹夜で勉強したので、朝はとても眠かった。",
+            "kanji": "<ruby>徹夜<rt>てつや</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>したので、<ruby>朝<rt>あさ</rt></ruby>はとても<ruby>眠<rt>ねむ</rt></ruby>かった。",
             "translation": "Karena belajar semalaman, saya sangat mengantuk pada pagi hari."
           },
           {
-            "kanji": "この地域の天候は季節によって大きく変わる。",
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>の<ruby>天候<rt>てんこう</rt></ruby>は<ruby>季節<rt>きせつ</rt></ruby>によって<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>わる。",
             "translation": "Cuaca di wilayah ini banyak berubah bergantung pada musim."
           },
           {
-            "kanji": "この鉄道は、地方を走る列車の典型<ruby>的<rt>てき</rt></ruby>な例だ。旅行する時に利用する人も多い。",
+            "kanji": "この<ruby>鉄道<rt>てつどう</rt></ruby>は、<ruby>地方<rt>ちほう</rt></ruby>を<ruby>走<rt>はし</rt></ruby>る<ruby>列車<rt>れっしゃ</rt></ruby>の<ruby>典型<rt>てんけい</rt></ruby><ruby>的<rt>てき</rt></ruby>な<ruby>例<rt>れい</rt></ruby>だ。<ruby>旅行<rt>りょこう</rt></ruby>する<ruby>時<rt>とき</rt></ruby>に<ruby>利用<rt>りよう</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>い。",
             "translation": "Jalur kereta ini merupakan contoh khas kereta yang melayani daerah setempat. Banyak orang juga menggunakannya saat bepergian."
           }
         ],
@@ -15469,27 +15469,27 @@
         ],
         "examples": [
           {
-            "kanji": "電子メールで資料を送ってください。",
+            "kanji": "<ruby>電子<rt>でんし</rt></ruby>メールで<ruby>資料<rt>しりょう</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ってください。",
             "translation": "Tolong kirim dokumen melalui email."
           },
           {
-            "kanji": "試験が終わったら、答案を前に出してください。",
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったら、<ruby>答案<rt>とうあん</rt></ruby>を<ruby>前<rt>まえ</rt></ruby>に<ruby>出<rt>だ</rt></ruby>してください。",
             "translation": "Setelah ujian selesai, serahkan lembar jawaban ke depan."
           },
           {
-            "kanji": "選挙では、自分の考えに近い候補者に投票した。",
+            "kanji": "<ruby>選挙<rt>せんきょ</rt></ruby>では、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>考<rt>かんが</rt></ruby>えに<ruby>近<rt>ちか</rt></ruby>い<ruby>候補者<rt>こうほしゃ</rt></ruby>に<ruby>投票<rt>とうひょう</rt></ruby>した。",
             "translation": "Dalam pemilihan, saya memberikan suara kepada kandidat yang gagasannya paling dekat dengan saya."
           },
           {
-            "kanji": "この道路は工事のため、しばらく通れません。",
+            "kanji": "この<ruby>道路<rt>どうろ</rt></ruby>は<ruby>工事<rt>こうじ</rt></ruby>のため、しばらく<ruby>通<rt>とお</rt></ruby>れません。",
             "translation": "Jalan ini tidak dapat dilewati untuk sementara karena ada pekerjaan konstruksi."
           },
           {
-            "kanji": "この図書館では、地域の伝統に関する資料も読める。",
+            "kanji": "この<ruby>図書館<rt>としょかん</rt></ruby>では、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>伝統<rt>でんとう</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>資料<rt>しりょう</rt></ruby>も<ruby>読<rt>よ</rt></ruby>める。",
             "translation": "Di perpustakaan ini, kita juga dapat membaca bahan bacaan tentang tradisi setempat."
           },
           {
-            "kanji": "今月の<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げトップは、この新しい商品だ。",
+            "kanji": "<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げトップは、この<ruby>新<rt>あたら</rt></ruby>しい<ruby>商品<rt>しょうひん</rt></ruby>だ。",
             "translation": "Produk baru inilah yang menempati posisi penjualan teratas bulan ini."
           }
         ],
@@ -15540,23 +15540,23 @@
         ],
         "examples": [
           {
-            "kanji": "この方法は初心者に適している。",
+            "kanji": "この<ruby>方法<rt>ほうほう</rt></ruby>は<ruby>初心者<rt>しょしんしゃ</rt></ruby>に<ruby>適<rt>てき</rt></ruby>している。",
             "translation": "Metode ini cocok untuk pemula."
           },
           {
-            "kanji": "健康のために、適度な運動を続けている。",
+            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>適度<rt>てきど</rt></ruby>な<ruby>運動<rt>うんどう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けている。",
             "translation": "Demi kesehatan, saya terus melakukan olahraga secukupnya."
           },
           {
-            "kanji": "できれば、明日までに返事をください。",
+            "kanji": "できれば、<ruby>明日<rt>あした</rt></ruby>までに<ruby>返事<rt>へんじ</rt></ruby>をください。",
             "translation": "Kalau memungkinkan, tolong beri jawaban paling lambat besok."
           },
           {
-            "kanji": "この地方には独特な文化が残っている。",
+            "kanji": "この<ruby>地方<rt>ちほう</rt></ruby>には<ruby>独特<rt>どくとく</rt></ruby>な<ruby>文化<rt>ぶんか</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>っている。",
             "translation": "Budaya yang khas masih bertahan di daerah ini."
           },
           {
-            "kanji": "重要なページを<ruby>飛<rt>と</rt></ruby>ばさずに読み、書類をクリップで<ruby>留<rt>と</rt></ruby>めた。",
+            "kanji": "<ruby>重要<rt>じゅうよう</rt></ruby>なページを<ruby>飛<rt>と</rt></ruby>ばさずに<ruby>読<rt>よ</rt></ruby>み、<ruby>書類<rt>しょるい</rt></ruby>をクリップで<ruby>留<rt>と</rt></ruby>めた。",
             "translation": "Saya membaca tanpa melewatkan halaman penting, lalu menjepit dokumen itu dengan klip."
           }
         ],
