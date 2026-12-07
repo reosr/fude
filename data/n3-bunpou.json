@@ -19978,6 +19978,10 @@
           {
             "phrase": "<ruby>医師<rt>いし</rt></ruby>が<ruby>患者<rt>かんじゃ</rt></ruby>に<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
             "meaning": "dokter melakukan operasi terhadap pasien"
+          },
+          {
+            "phrase": "<ruby>外科医<rt>げかい</rt></ruby>が<ruby>患者<rt>かんじゃ</rt></ruby>を<ruby>手術<rt>しゅじゅつ</rt></ruby>する",
+            "meaning": "dokter bedah mengoperasi pasien"
           }
         ],
         "examples": [
