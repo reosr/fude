@@ -17832,6 +17832,10 @@
           {
             "phrase": "<ruby>仲間<rt>なかま</rt></ruby>と<ruby>協力<rt>きょうりょく</rt></ruby>する",
             "meaning": "bekerja sama dengan rekan"
+          },
+          {
+            "phrase": "チームを<ruby>組<rt>く</rt></ruby>む",
+            "meaning": "membentuk atau bergabung dalam sebuah tim"
           }
         ],
         "examples": [
@@ -17884,11 +17888,11 @@
             "meaning": "tidak datang terlambat"
           },
           {
-            "phrase": "会議に遅刻する",
+            "phrase": "<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>する",
             "meaning": "terlambat menghadiri rapat"
           },
           {
-            "phrase": "指定の場所に駐車する",
+            "phrase": "<ruby>指定<rt>してい</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>駐車<rt>ちゅうしゃ</rt></ruby>する",
             "meaning": "memarkir kendaraan di tempat yang ditentukan"
           }
         ],
@@ -17939,6 +17943,14 @@
           {
             "phrase": "<ruby>土地<rt>とち</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
             "meaning": "membeli tanah"
+          },
+          {
+            "phrase": "<ruby>地方<rt>ちほう</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らす",
+            "meaning": "tinggal di daerah luar kota besar"
+          },
+          {
+            "phrase": "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
+            "meaning": "menjaga lingkungan bumi"
           }
         ],
         "examples": [
@@ -17996,19 +18008,19 @@
         ],
         "collocations": [
           {
-            "phrase": "父親として子育てに参加する",
+            "phrase": "<ruby>父親<rt>ちちおや</rt></ruby>として<ruby>子育<rt>こそだ</rt></ruby>てに<ruby>参加<rt>さんか</rt></ruby>する",
             "meaning": "ikut mengasuh anak sebagai seorang ayah"
           },
           {
-            "phrase": "独身の人",
+            "phrase": "<ruby>独身<rt>どくしん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>",
             "meaning": "orang yang belum menikah"
           },
           {
-            "phrase": "知事が説明する",
+            "phrase": "<ruby>知事<rt>ちじ</rt></ruby>が<ruby>説明<rt>せつめい</rt></ruby>する",
             "meaning": "gubernur menjelaskan"
           },
           {
-            "phrase": "誰かが訪ねてくる",
+            "phrase": "<ruby>誰<rt>だれ</rt></ruby>かが<ruby>訪<rt>たず</rt></ruby>ねてくる",
             "meaning": "seseorang datang berkunjung"
           }
         ],
@@ -18067,11 +18079,11 @@
             "meaning": "sebagai tambahan informasi; perlu diketahui bahwa ..."
           },
           {
-            "phrase": "何とか間に合う",
+            "phrase": "<ruby>何<rt>なん</rt></ruby>とか<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う",
             "meaning": "bagaimanapun berhasil tepat waktu"
           },
           {
-            "phrase": "この問題を何とかする",
+            "phrase": "この<ruby>問題<rt>もんだい</rt></ruby>を<ruby>何<rt>なん</rt></ruby>とかする",
             "meaning": "mengusahakan cara untuk menangani masalah ini"
           }
         ],
@@ -18135,8 +18147,12 @@
             "meaning": "menentang keputusan yang tidak adil"
           },
           {
-            "phrase": "突然黙る",
+            "phrase": "<ruby>突然<rt>とつぜん</rt></ruby><ruby>黙<rt>だま</rt></ruby>る",
             "meaning": "tiba-tiba terdiam"
+          },
+          {
+            "phrase": "<ruby>子<rt>こ</rt></ruby>どもが<ruby>道路<rt>どうろ</rt></ruby>に<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>す",
+            "meaning": "anak tiba-tiba berlari keluar ke jalan"
           }
         ],
         "examples": [
@@ -18274,7 +18290,7 @@
             "meaning": "keinginan terkabul"
           },
           {
-            "phrase": "趣味に熱中する",
+            "phrase": "<ruby>趣味<rt>しゅみ</rt></ruby>に<ruby>熱中<rt>ねっちゅう</rt></ruby>する",
             "meaning": "menekuni hobi dengan antusias"
           }
         ],
@@ -18539,6 +18555,10 @@
           {
             "phrase": "<ruby>現金<rt>げんきん</rt></ruby>で<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>う",
             "meaning": "membayar dengan uang tunai"
+          },
+          {
+            "phrase": "<ruby>金額<rt>きんがく</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memastikan jumlah uang"
           }
         ],
         "examples": [
@@ -18589,6 +18609,10 @@
           {
             "phrase": "<ruby>咳<rt>せき</rt></ruby>が<ruby>出<rt>で</rt></ruby>る",
             "meaning": "batuk"
+          },
+          {
+            "phrase": "<ruby>川<rt>かわ</rt></ruby>が<ruby>氾濫<rt>はんらん</rt></ruby>する",
+            "meaning": "sungai meluap"
           }
         ],
         "examples": [
@@ -18628,15 +18652,15 @@
         ],
         "collocations": [
           {
-            "phrase": "銀行の支店",
+            "phrase": "<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>支店<rt>してん</rt></ruby>",
             "meaning": "kantor cabang bank"
           },
           {
-            "phrase": "客にデザートをサービスする",
+            "phrase": "<ruby>客<rt>きゃく</rt></ruby>にデザートをサービスする",
             "meaning": "memberikan hidangan penutup gratis kepada pelanggan"
           },
           {
-            "phrase": "物価が上がる",
+            "phrase": "<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる",
             "meaning": "harga barang meningkat"
           }
         ],
@@ -18764,7 +18788,7 @@
             "meaning": "tidak nafsu makan"
           },
           {
-            "phrase": "病気に苦しむ",
+            "phrase": "<ruby>病気<rt>びょうき</rt></ruby>に<ruby>苦<rt>くる</rt></ruby>しむ",
             "meaning": "menderita karena penyakit"
           }
         ],
@@ -18841,6 +18865,10 @@
           {
             "phrase": "<ruby>生<rt>なま</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>",
             "meaning": "sayuran mentah"
+          },
+          {
+            "phrase": "チーズを<ruby>切<rt>き</rt></ruby>る",
+            "meaning": "memotong keju"
           }
         ],
         "examples": [
@@ -18909,6 +18937,18 @@
           {
             "phrase": "<ruby>農業<rt>のうぎょう</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む",
             "meaning": "menjalankan usaha pertanian"
+          },
+          {
+            "phrase": "<ruby>刑事<rt>けいじ</rt></ruby>が<ruby>事件<rt>じけん</rt></ruby>を<ruby>捜査<rt>そうさ</rt></ruby>する",
+            "meaning": "petugas penyidik menyelidiki suatu perkara"
+          },
+          {
+            "phrase": "<ruby>大統領<rt>だいとうりょう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
+            "meaning": "memilih presiden"
+          },
+          {
+            "phrase": "デモを<ruby>行<rt>おこな</rt></ruby>う",
+            "meaning": "mengadakan demonstrasi"
           }
         ],
         "examples": [
@@ -18989,6 +19029,14 @@
           {
             "phrase": "<ruby>人気<rt>にんき</rt></ruby>がある",
             "meaning": "populer"
+          },
+          {
+            "phrase": "<ruby>忙<rt>いそが</rt></ruby>しくてたまらない",
+            "meaning": "sangat sibuk sampai terasa tidak tertahankan"
+          },
+          {
+            "phrase": "とんでもない<ruby>間違<rt>まちが</rt></ruby>いをする",
+            "meaning": "melakukan kesalahan yang keterlaluan"
           }
         ],
         "examples": [
@@ -19537,7 +19585,7 @@
             "meaning": "memberikan tempat duduk kepada orang lain"
           },
           {
-            "phrase": "工場で労働する",
+            "phrase": "<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>労働<rt>ろうどう</rt></ruby>する",
             "meaning": "bekerja di pabrik"
           }
         ],
@@ -19718,6 +19766,10 @@
           {
             "phrase": "<ruby>足首<rt>あしくび</rt></ruby>を<ruby>痛<rt>いた</rt></ruby>める",
             "meaning": "mencederai pergelangan kaki"
+          },
+          {
+            "phrase": "<ruby>背中<rt>せなか</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>む",
+            "meaning": "punggung terasa sakit"
           }
         ],
         "examples": [
@@ -19794,6 +19846,10 @@
           {
             "phrase": "<ruby>日用品<rt>にちようひん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
             "meaning": "membeli barang kebutuhan sehari-hari"
+          },
+          {
+            "phrase": "<ruby>寝室<rt>しんしつ</rt></ruby>の<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>ける",
+            "meaning": "membuka jendela kamar tidur"
           }
         ],
         "examples": [
