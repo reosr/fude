@@ -15815,7 +15815,7 @@
         "kanji": "サービスする",
         "kana": "サービスする",
         "romaji": "saabisu suru",
-        "meaning": "melayani; memberikan layanan"
+        "meaning": "melayani; memberikan layanan atau bonus gratis (tergantung konteks)"
       },
       {
         "kanji": "急に",
@@ -16025,7 +16025,7 @@
       },
       {
         "title": "Alam, cuaca, dan keadaan tubuh",
-        "explanation": "雷（かみなり／petir; guntur） adalah guntur atau petir, sedangkan 川（かわ／sungai） berarti sungai. 自然（しぜん／alam; sifat alami） merujuk pada alam atau keadaan yang alami. 咳（せき／batuk） adalah batuk. 熱帯（ねったい／daerah tropis） menunjuk pada wilayah tropis, dan 地平線（ちへいせん／garis cakrawala） adalah garis cakrawala.",
+        "explanation": "雷（かみなり／guntur; petir） digunakan untuk menyebut guntur atau petir, sedangkan 川（かわ／sungai） berarti aliran air alami. 自然（しぜん／alam; sifat alami） merujuk pada lingkungan alam atau keadaan yang tidak dibuat manusia. 咳（せき／batuk） adalah gejala berupa batuk. Kosakata ini berguna saat membicarakan alam, cuaca, dan kondisi tubuh.",
         "focusWords": [
           "雷",
           "川",
@@ -16079,7 +16079,7 @@
       },
       {
         "title": "Kegiatan ekonomi, pekerjaan, dan transaksi",
-        "explanation": "Kata-kata ini digunakan untuk membahas uang, pekerjaan, serta transaksi. 給料（きゅうりょう／gaji; upah） adalah gaji dari pekerjaan, 収入（しゅうにゅう／pendapatan; pemasukan） berarti pemasukan secara umum, dan 金額（きんがく／jumlah uang; nilai nominal） adalah jumlah uang.",
+        "explanation": "支店（してん／kantor cabang） adalah kantor atau tempat usaha yang menjadi bagian dari organisasi induk. サービスする（memberikan layanan atau bonus gratis） sering digunakan ketika toko atau restoran memberikan sesuatu sebagai tambahan tanpa biaya. 物価（ぶっか／tingkat harga barang） menggambarkan tingkat harga barang dan kebutuhan secara umum.",
         "focusWords": [
           "支店",
           "サービスする",
@@ -16091,40 +16091,44 @@
             "meaning": "kantor cabang bank"
           },
           {
+            "phrase": "<ruby>支店<rt>してん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>く",
+            "meaning": "membuka kantor cabang"
+          },
+          {
             "phrase": "<ruby>客<rt>きゃく</rt></ruby>にデザートをサービスする",
             "meaning": "memberikan hidangan penutup gratis kepada pelanggan"
           },
           {
             "phrase": "<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる",
-            "meaning": "harga barang meningkat"
+            "meaning": "tingkat harga barang meningkat"
           }
         ],
         "examples": [
           {
-            "kanji": "この<ruby>町<rt>まち</rt></ruby>の<ruby>駅前<rt>えきまえ</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>支店<rt>してん</rt></ruby>ができた。",
-            "translation": "Sebuah kantor cabang bank baru dibuka di depan stasiun kota ini."
+            "kanji": "この<ruby>銀行<rt>ぎんこう</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>新<rt>あたら</rt></ruby>しい<ruby>支店<rt>してん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>いた。",
+            "translation": "Bank ini membuka kantor cabang baru di dekat stasiun."
           },
           {
             "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>誕生日<rt>たんじょうび</rt></ruby>の<ruby>客<rt>きゃく</rt></ruby>にデザートをサービスしている。",
-            "translation": "Di toko ini, pelanggan yang berulang tahun mendapat hidangan penutup gratis."
+            "translation": "Di toko ini, pelanggan yang berulang tahun diberi hidangan penutup gratis."
           },
           {
             "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がって、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>も<ruby>高<rt>たか</rt></ruby>くなった。",
-            "translation": "Belakangan ini harga barang meningkat dan harga bahan makanan juga menjadi lebih mahal."
+            "translation": "Belakangan ini tingkat harga barang meningkat dan harga bahan makanan juga menjadi lebih mahal."
           },
           {
-            "kanji": "<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>える。",
-            "translation": "Perubahan harga barang memberikan pengaruh besar pada kehidupan sehari-hari."
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>に<ruby>支店<rt>してん</rt></ruby>ができて、<ruby>近<rt>ちか</rt></ruby>くに<ruby>住<rt>す</rt></ruby>む<ruby>人<rt>ひと</rt></ruby>も<ruby>利用<rt>りよう</rt></ruby>しやすくなった。",
+            "translation": "Setelah kantor cabang dibuka di kota ini, warga yang tinggal di dekatnya juga menjadi lebih mudah menggunakannya."
           }
         ],
         "usageNotes": [
           {
-            "title": "給料 dan 収入",
-            "text": "給料（きゅうりょう／gaji; upah） adalah gaji yang diterima dari pekerjaan. 収入（しゅうにゅう／pendapatan; pemasukan） lebih luas, mencakup semua pemasukan."
+            "title": "サービスする",
+            "text": "サービスする sering berarti memberikan sesuatu sebagai bonus atau gratis kepada pelanggan, misalnya hidangan penutup atau tambahan barang. Maknanya bergantung pada situasi; jangan selalu menerjemahkannya hanya sebagai “melayani”."
           },
           {
-            "title": "金額",
-            "text": "金額（きんがく／jumlah uang; nilai nominal） berarti jumlah uang tertentu, biasanya dipakai ketika membicarakan harga atau biaya."
+            "title": "物価 dan 値段",
+            "text": "物価（ぶっか／tingkat harga barang） mengacu pada tingkat harga barang secara umum, sedangkan 値段（ねだん／harga） biasanya menunjuk harga satu barang atau produk tertentu."
           }
         ],
         "sentencePatterns": [
@@ -16249,16 +16253,16 @@
             "translation": "Dia telah lama menderita sakit, tetapi terus menjalani perawatan dan perlahan-lahan pulih."
           },
           {
-            "kanji": "<ruby>風邪<rt>かぜ</rt></ruby>をひいて<ruby>咳<rt>せき</rt></ruby>が<ruby>出<rt>で</rt></ruby>るので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ることにした。",
-            "translation": "Karena pilek dan batuk, hari ini saya memutuskan untuk tidur lebih awal."
+            "kanji": "<ruby>怪我<rt>けが</rt></ruby>をして<ruby>腕<rt>うで</rt></ruby>に<ruby>傷<rt>きず</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>った。",
+            "translation": "Setelah mengalami cedera, bekas luka tertinggal di lengannya."
           },
           {
-            "kanji": "<ruby>友人<rt>ゆうじん</rt></ruby>と<ruby>意見<rt>いけん</rt></ruby>が<ruby>合<rt>あ</rt></ruby>わず、<ruby>少<rt>すこ</rt></ruby>し<ruby>喧嘩<rt>けんか</rt></ruby>してしまった。",
-            "translation": "Saya berbeda pendapat dengan teman dan akhirnya sedikit bertengkar."
+            "kanji": "<ruby>恋人<rt>こいびと</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>海辺<rt>うみべ</rt></ruby>を<ruby>散歩<rt>さんぽ</rt></ruby>した。",
+            "translation": "Saya berjalan-jalan di tepi laut bersama kekasih."
           },
           {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>危険<rt>きけん</rt></ruby>なことをした<ruby>生徒<rt>せいと</rt></ruby>を<ruby>静<rt>しず</rt></ruby>かに<ruby>叱<rt>しか</rt></ruby>った。",
-            "translation": "Guru menegur dengan tenang murid yang melakukan hal berbahaya."
+            "kanji": "<ruby>食欲<rt>しょくよく</rt></ruby>がないときは、<ruby>無理<rt>むり</rt></ruby>をせずに<ruby>休<rt>やす</rt></ruby>むことも<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+            "translation": "Ketika tidak nafsu makan, penting juga untuk beristirahat tanpa memaksakan diri."
           }
         ],
         "usageNotes": [
@@ -16298,12 +16302,12 @@
             "meaning": "merebus dalam panci"
           },
           {
-            "phrase": "<ruby>生<rt>なま</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>",
-            "meaning": "sayuran mentah"
+            "phrase": "<ruby>鍋<rt>なべ</rt></ruby>に<ruby>材料<rt>ざいりょう</rt></ruby>を<ruby>入<rt>い</rt></ruby>れる",
+            "meaning": "memasukkan bahan ke dalam panci"
           },
           {
-            "phrase": "チーズを<ruby>切<rt>き</rt></ruby>る",
-            "meaning": "memotong keju"
+            "phrase": "チーズをパンにのせる",
+            "meaning": "meletakkan keju di atas roti"
           }
         ],
         "examples": [
@@ -16316,30 +16320,30 @@
             "translation": "Pada hari yang dingin, kami sering makan hidangan hot pot."
           },
           {
-            "kanji": "<ruby>生<rt>なま</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>はよく<ruby>洗<rt>あら</rt></ruby>ってから<ruby>食<rt>た</rt></ruby>べてください。",
-            "translation": "Cucilah sayuran mentah dengan baik sebelum dimakan."
+            "kanji": "<ruby>鍋<rt>なべ</rt></ruby>に<ruby>材料<rt>ざいりょう</rt></ruby>を<ruby>入<rt>い</rt></ruby>れて、<ruby>弱火<rt>よわび</rt></ruby>でゆっくり<ruby>煮<rt>に</rt></ruby>た。",
+            "translation": "Saya memasukkan bahan-bahan ke dalam panci lalu merebusnya perlahan dengan api kecil."
           },
           {
-            "kanji": "<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しいタオルをセットで<ruby>買<rt>か</rt></ruby>った。",
-            "translation": "Sebelum bepergian, saya membeli satu set handuk baru."
+            "kanji": "この<ruby>鍋<rt>なべ</rt></ruby>は<ruby>軽<rt>かる</rt></ruby>くて、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>に<ruby>使<rt>つか</rt></ruby>いやすい。",
+            "translation": "Panci ini ringan dan mudah digunakan untuk memasak sehari-hari."
           },
           {
             "kanji": "パンにチーズをのせて、オーブンで<ruby>焼<rt>や</rt></ruby>いた。",
             "translation": "Saya meletakkan keju di atas roti lalu memanggangnya di oven."
           },
           {
-            "kanji": "<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>後<rt>あと</rt></ruby>に<ruby>温<rt>あたた</rt></ruby>かいお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>むと、<ruby>気持<rt>きも</rt></ruby>ちが<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>く。",
-            "translation": "Minum teh hangat setelah makan membuat perasaan menjadi tenang."
+            "kanji": "この<ruby>料理<rt>りょうり</rt></ruby>には、<ruby>二種類<rt>にしゅるい</rt></ruby>のチーズを<ruby>使<rt>つか</rt></ruby>っている。",
+            "translation": "Hidangan ini menggunakan dua jenis keju."
           }
         ],
         "usageNotes": [
           {
-            "title": "生",
-            "text": "生（なま／mentah; belum dimasak） dapat berarti mentah atau belum dimasak, misalnya 生（なま／mentah; belum dimasak）の魚（さかな／ikan）. Kanji ini memiliki bacaan dan makna berbeda dalam kata lain."
+            "title": "鍋",
+            "text": "鍋（なべ） berarti panci atau periuk sebagai alat memasak. Dalam konteks makanan, 鍋料理（なべりょうり） juga merujuk pada hidangan hot pot yang dimasak dan biasanya disantap bersama dari panci."
           },
           {
             "title": "材料",
-            "text": "材料（ざいりょう／bahan; bahan masakan） adalah bahan yang digunakan untuk membuat sesuatu, baik bahan makanan maupun bahan pekerjaan."
+            "text": "材料（ざいりょう／bahan） adalah bahan yang digunakan untuk membuat sesuatu, termasuk bahan makanan dalam kegiatan memasak."
           }
         ],
         "sentencePatterns": [
@@ -16362,24 +16366,20 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>裁判<rt>さいばん</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
-            "meaning": "menjalani persidangan"
-          },
-          {
-            "phrase": "<ruby>首相<rt>しゅしょう</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>する",
-            "meaning": "perdana menteri mengumumkan"
-          },
-          {
-            "phrase": "<ruby>農業<rt>のうぎょう</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む",
-            "meaning": "menjalankan usaha pertanian"
-          },
-          {
             "phrase": "<ruby>刑事<rt>けいじ</rt></ruby>が<ruby>事件<rt>じけん</rt></ruby>を<ruby>捜査<rt>そうさ</rt></ruby>する",
-            "meaning": "petugas penyidik menyelidiki suatu perkara"
+            "meaning": "detektif menyelidiki suatu perkara"
           },
           {
-            "phrase": "<ruby>大統領<rt>だいとうりょう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
-            "meaning": "memilih presiden"
+            "phrase": "<ruby>首相<rt>しゅしょう</rt></ruby>が<ruby>政策<rt>せいさく</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>する",
+            "meaning": "perdana menteri mengumumkan kebijakan"
+          },
+          {
+            "phrase": "<ruby>大統領<rt>だいとうりょう</rt></ruby>が<ruby>演説<rt>えんぜつ</rt></ruby>する",
+            "meaning": "presiden menyampaikan pidato"
+          },
+          {
+            "phrase": "デモに<ruby>参加<rt>さんか</rt></ruby>する",
+            "meaning": "ikut serta dalam demonstrasi"
           },
           {
             "phrase": "デモを<ruby>行<rt>おこな</rt></ruby>う",
@@ -16392,46 +16392,46 @@
             "translation": "Detektif sedang menyelidiki perkara itu secara terperinci."
           },
           {
-            "kanji": "<ruby>裁判<rt>さいばん</rt></ruby>では<ruby>証拠<rt>しょうこ</rt></ruby>が<ruby>重要<rt>じゅうよう</rt></ruby>になる。",
-            "translation": "Dalam persidangan, bukti menjadi hal penting."
+            "kanji": "<ruby>刑事<rt>けいじ</rt></ruby>は<ruby>事件<rt>じけん</rt></ruby>の<ruby>目撃者<rt>もくげきしゃ</rt></ruby>から<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いた。",
+            "translation": "Detektif mendengarkan keterangan dari saksi mata dalam perkara tersebut."
           },
           {
-            "kanji": "<ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>政策<rt>せいさく</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>した。",
-            "translation": "Perdana menteri menjelaskan kebijakan baru."
+            "kanji": "<ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>記者会見<rt>きしゃかいけん</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>政策<rt>せいさく</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>した。",
+            "translation": "Perdana menteri mengumumkan kebijakan baru dalam konferensi pers."
           },
           {
-            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>農業<rt>のうぎょう</rt></ruby>に<ruby>従事<rt>じゅうじ</rt></ruby>している。",
-            "translation": "Di wilayah ini, banyak orang bekerja di bidang pertanian."
-          },
-          {
-            "kanji": "この<ruby>事件<rt>じけん</rt></ruby>を<ruby>裁判<rt>さいばん</rt></ruby>するには、さらに<ruby>証拠<rt>しょうこ</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>だ。",
-            "translation": "Untuk mengadili perkara ini, masih diperlukan bukti tambahan."
+            "kanji": "<ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>国会<rt>こっかい</rt></ruby>で<ruby>経済<rt>けいざい</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>した。",
+            "translation": "Perdana menteri menjelaskan masalah ekonomi di parlemen."
           },
           {
             "kanji": "<ruby>大統領<rt>だいとうりょう</rt></ruby>は<ruby>国民<rt>こくみん</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて、<ruby>新<rt>あたら</rt></ruby>しい<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>した。",
             "translation": "Presiden mengumumkan kebijakan baru kepada rakyat."
           },
           {
-            "kanji": "<ruby>駅前<rt>えきまえ</rt></ruby>では、<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るためのデモが<ruby>行<rt>おこな</rt></ruby>われていた。",
-            "translation": "Di depan stasiun sedang berlangsung demonstrasi untuk melindungi lingkungan."
+            "kanji": "その<ruby>国<rt>くに</rt></ruby>では、<ruby>国民<rt>こくみん</rt></ruby>が<ruby>選挙<rt>せんきょ</rt></ruby>で<ruby>大統領<rt>だいとうりょう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ。",
+            "translation": "Di negara itu, rakyat memilih presiden melalui pemilihan umum."
           },
           {
-            "kanji": "<ruby>二十世紀<rt>にじゅっせいき</rt></ruby>には、<ruby>科学<rt>かがく</rt></ruby>や<ruby>技術<rt>ぎじゅつ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>発展<rt>はってん</rt></ruby>した。",
-            "translation": "Pada abad ke-20, ilmu pengetahuan dan teknologi berkembang pesat."
+            "kanji": "<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るためのデモに<ruby>参加<rt>さんか</rt></ruby>した。",
+            "translation": "Banyak orang ikut serta dalam demonstrasi untuk melindungi lingkungan."
           },
           {
-            "kanji": "この<ruby>公園<rt>こうえん</rt></ruby>には、<ruby>年<rt>とし</rt></ruby><ruby>寄<rt>よ</rt></ruby>りから<ruby>子供<rt>こども</rt></ruby>まで<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まる。",
-            "translation": "Banyak orang berkumpul di taman ini, mulai dari orang lanjut usia hingga anak-anak."
+            "kanji": "<ruby>駅前<rt>えきまえ</rt></ruby>で、<ruby>教育制度<rt>きょういくせいど</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>に<ruby>反対<rt>はんたい</rt></ruby>するデモが<ruby>行<rt>おこな</rt></ruby>われた。",
+            "translation": "Demonstrasi menentang perubahan sistem pendidikan diadakan di depan stasiun."
           }
         ],
         "usageNotes": [
           {
             "title": "刑事",
-            "text": "刑事（けいじ／detektif kepolisian） dapat berarti polisi yang menangani perkara pidana atau hal yang berkaitan dengan pidana."
+            "text": "刑事（けいじ） adalah polisi yang bertugas menangani penyelidikan perkara pidana; dalam konteks tertentu dapat diterjemahkan sebagai detektif kepolisian."
           },
           {
-            "title": "年寄り",
-            "text": "年寄り（としより／orang lanjut usia） adalah orang lanjut usia. Bentuk yang lebih sopan dan umum adalah 年配の人（ねんぱいのひと／orang yang lebih tua） atau 高齢者（こうれいしゃ／orang lanjut usia; lansia）."
+            "title": "首相 dan 大統領",
+            "text": "首相（しゅしょう／perdana menteri） biasanya memimpin pemerintahan dalam sistem parlementer. 大統領（だいとうりょう／presiden） adalah kepala negara dan, bergantung pada sistem politiknya, dapat juga memimpin pemerintahan."
+          },
+          {
+            "title": "デモ",
+            "text": "デモ merupakan bentuk singkat dari デモンストレーション dan dalam konteks sosial-politik biasanya berarti demonstrasi atau aksi unjuk rasa."
           }
         ],
         "sentencePatterns": [
@@ -16462,16 +16462,16 @@
             "meaning": "berubah tiba-tiba"
           },
           {
-            "phrase": "<ruby>人気<rt>にんき</rt></ruby>がある",
-            "meaning": "populer"
+            "phrase": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>す",
+            "meaning": "hujan tiba-tiba mulai turun"
           },
           {
-            "phrase": "<ruby>忙<rt>いそが</rt></ruby>しくてたまらない",
-            "meaning": "sangat sibuk sampai terasa tidak tertahankan"
+            "phrase": "うれしくてたまらない",
+            "meaning": "sangat senang sampai rasanya tidak tertahankan"
           },
           {
-            "phrase": "とんでもない<ruby>間違<rt>まちが</rt></ruby>いをする",
-            "meaning": "melakukan kesalahan yang keterlaluan"
+            "phrase": "とんでもない<ruby>話<rt>はなし</rt></ruby>",
+            "meaning": "hal yang sama sekali tidak masuk akal"
           }
         ],
         "examples": [
@@ -16485,19 +16485,19 @@
           },
           {
             "kanji": "この<ruby>店<rt>みせ</rt></ruby>のケーキはおいしくてたまらない。",
-            "translation": "Kue di toko ini sangat lezat sampai sulit ditahan."
+            "translation": "Kue di toko ini sangat lezat sampai rasanya tidak tertahankan."
           },
           {
             "kanji": "そんな<ruby>値段<rt>ねだん</rt></ruby>で<ruby>売<rt>う</rt></ruby>るなんて、とんでもない<ruby>話<rt>はなし</rt></ruby>だ。",
             "translation": "Menjualnya dengan harga seperti itu sungguh tidak masuk akal."
           },
           {
-            "kanji": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>度<rt>たび</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>発見<rt>はっけん</rt></ruby>がある。",
-            "translation": "Setiap kali pergi ke Jepang, selalu ada penemuan baru."
+            "kanji": "<ruby>実<rt>じつ</rt></ruby>は、その<ruby>説明<rt>せつめい</rt></ruby>には<ruby>大<rt>おお</rt></ruby>きな<ruby>間違<rt>まちが</rt></ruby>いがあった。",
+            "translation": "Sebenarnya, ada kesalahan besar dalam penjelasan itu."
           },
           {
-            "kanji": "まだ<ruby>成功<rt>せいこう</rt></ruby>する<ruby>望<rt>のぞ</rt></ruby>みは<ruby>残<rt>のこ</rt></ruby>っているので、あきらめないでください。",
-            "translation": "Harapan untuk berhasil masih ada, jadi jangan menyerah."
+            "kanji": "<ruby>急<rt>きゅう</rt></ruby>に<ruby>予定<rt>よてい</rt></ruby>が<ruby>変<rt>か</rt></ruby>わったので、<ruby>友人<rt>ゆうじん</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>した。",
+            "translation": "Karena rencana tiba-tiba berubah, saya menghubungi teman."
           }
         ],
         "usageNotes": [
