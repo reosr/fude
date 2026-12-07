@@ -14447,7 +14447,7 @@
         "kanji": "州",
         "kana": "しゅう",
         "romaji": "shuu",
-        "meaning": "negara bagian; provinsi administratif"
+        "meaning": "negara bagian; wilayah administratif bernama 州 (bergantung negara)"
       },
       {
         "kanji": "宗教",
@@ -14471,13 +14471,13 @@
         "kanji": "食物",
         "kana": "しょくもつ",
         "romaji": "shokumotsu",
-        "meaning": "makanan; bahan pangan"
+        "meaning": "makanan; bahan pangan secara umum"
       },
       {
         "kanji": "食糧",
         "kana": "しょくりょう",
         "romaji": "shokuryou",
-        "meaning": "persediaan pangan; bahan makanan"
+        "meaning": "persediaan pangan; bahan makanan untuk bekal atau stok"
       },
       {
         "kanji": "書物",
@@ -14513,13 +14513,13 @@
         "kanji": "経つ",
         "kana": "たつ",
         "romaji": "tatsu",
-        "meaning": "berlalu; melewati (waktu)"
+        "meaning": "berlalu (khususnya untuk waktu)"
       },
       {
         "kanji": "達する",
         "kana": "たっする",
         "romaji": "tassuru",
-        "meaning": "mencapai; sampai pada"
+        "meaning": "mencapai; sampai pada tingkat atau batas tertentu"
       },
       {
         "kanji": "たっぷり",
@@ -14531,13 +14531,13 @@
         "kanji": "たとえ",
         "kana": "たとえ",
         "romaji": "tatoe",
-        "meaning": "perumpamaan; kiasan"
+        "meaning": "sekalipun; meskipun; andaikan (sering dalam pola たとえ〜ても)"
       }
     ],
     "vocabLessons": [
       {
         "title": "Masyarakat dan pekerjaan",
-        "explanation": "議会（ぎかい／parlemen; dewan perwakilan） adalah lembaga perwakilan atau parlemen. 作業（さぎょう／melakukan pekerjaan; mengerjakan tugas） adalah pekerjaan atau proses untuk menyelesaikan sesuatu. 作物（さくもつ／hasil pertanian; tanaman pangan） berarti tanaman hasil pertanian. 差別（さべつ／mendiskriminasi; memperlakukan secara tidak adil） berarti perlakuan tidak adil terhadap orang atau kelompok.",
+        "explanation": "議会（ぎかい／parlemen; dewan perwakilan） adalah lembaga tempat wakil rakyat membahas dan memutuskan kebijakan. 作業する（さぎょうする／melakukan pekerjaan） berarti melakukan rangkaian tugas atau pekerjaan tertentu. 作物（さくもつ／hasil pertanian; tanaman pangan） adalah tanaman yang dibudidayakan untuk dipanen. 差別する（さべつする／mendiskriminasi） berarti memperlakukan seseorang atau kelompok secara tidak adil.",
         "focusWords": [
           "議会",
           "作業する",
@@ -14547,27 +14547,23 @@
         "collocations": [
           {
             "phrase": "<ruby>議会<rt>ぎかい</rt></ruby>で<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>う",
-            "meaning": "membahas dalam sidang dewan"
+            "meaning": "membahas suatu hal dalam sidang dewan"
           },
           {
-            "phrase": "<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>進<rt>すす</rt></ruby>める",
-            "meaning": "melanjutkan pekerjaan"
-          },
-          {
-            "phrase": "<ruby>差別<rt>さべつ</rt></ruby>をなくす",
-            "meaning": "menghapus diskriminasi"
-          },
-          {
-            "phrase": "<ruby>担当者<rt>たんとうしゃ</rt></ruby>が<ruby>現場<rt>げんば</rt></ruby>で<ruby>作業<rt>さぎょう</rt></ruby>する",
-            "meaning": "petugas yang bertanggung jawab bekerja di lapangan"
-          },
-          {
-            "phrase": "<ruby>出身<rt>しゅっしん</rt></ruby>で<ruby>人<rt>ひと</rt></ruby>を<ruby>差別<rt>さべつ</rt></ruby>する",
-            "meaning": "mendiskriminasi seseorang berdasarkan asal daerah"
+            "phrase": "<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>作業<rt>さぎょう</rt></ruby>する",
+            "meaning": "melakukan pekerjaan di pabrik"
           },
           {
             "phrase": "<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>収穫<rt>しゅうかく</rt></ruby>する",
             "meaning": "memanen hasil pertanian"
+          },
+          {
+            "phrase": "<ruby>出身<rt>しゅっしん</rt></ruby>を<ruby>理由<rt>りゆう</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>を<ruby>差別<rt>さべつ</rt></ruby>する",
+            "meaning": "mendiskriminasi seseorang karena asal daerahnya"
+          },
+          {
+            "phrase": "<ruby>差別<rt>さべつ</rt></ruby>をなくす",
+            "meaning": "menghapus diskriminasi"
           }
         ],
         "examples": [
@@ -14576,38 +14572,40 @@
             "translation": "Pembahasan mengenai peraturan daerah yang baru dilakukan di dewan."
           },
           {
-            "kanji": "<ruby>工場<rt>こうじょう</rt></ruby>では<ruby>安全<rt>あんぜん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから、<ruby>次<rt>つぎ</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める。",
-            "translation": "Di pabrik, pekerjaan berikutnya dimulai setelah keselamatan diperiksa."
+            "kanji": "<ruby>担当者<rt>たんとうしゃ</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>から<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>作業<rt>さぎょう</rt></ruby>している。",
+            "translation": "Petugas yang bertanggung jawab sedang bekerja di pabrik sejak pagi."
           },
           {
             "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>米<rt>こめ</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>などの<ruby>作物<rt>さくもつ</rt></ruby>が<ruby>育<rt>そだ</rt></ruby>てられている。",
             "translation": "Di wilayah ini, tanaman pangan seperti padi dan sayuran dibudidayakan."
           },
           {
-            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>では、<ruby>国籍<rt>こくせき</rt></ruby>や<ruby>文化<rt>ぶんか</rt></ruby>による<ruby>差別<rt>さべつ</rt></ruby>をなくすための<ruby>教育<rt>きょういく</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>っている。",
-            "translation": "Sekolah mengadakan pendidikan untuk menghapus diskriminasi berdasarkan kewarganegaraan dan budaya."
-          },
-          {
-            "kanji": "<ruby>担当者<rt>たんとうしゃ</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>機械<rt>きかい</rt></ruby>の<ruby>設置<rt>せっち</rt></ruby><ruby>作業<rt>さぎょう</rt></ruby>をしている。",
-            "translation": "Petugas yang bertanggung jawab sedang melakukan pekerjaan pemasangan mesin baru sejak pagi."
-          },
-          {
-            "kanji": "<ruby>出身<rt>しゅっしん</rt></ruby>や<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いを<ruby>理由<rt>りゆう</rt></ruby>に、<ruby>人<rt>ひと</rt></ruby>を<ruby>差別<rt>さべつ</rt></ruby>してはいけない。",
-            "translation": "Kita tidak boleh mendiskriminasi orang karena perbedaan asal daerah atau cara berpikir."
+            "kanji": "<ruby>出身<rt>しゅっしん</rt></ruby>や<ruby>文化<rt>ぶんか</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いを<ruby>理由<rt>りゆう</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>を<ruby>差別<rt>さべつ</rt></ruby>してはいけない。",
+            "translation": "Kita tidak boleh mendiskriminasi orang karena perbedaan asal daerah atau budaya."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Membahas suatu hal dalam sidang dewan",
             "formula": "[Pihak/anggota dewan] は + [Topik] について + 議会（ぎかい／dewan atau parlemen）で + 話し合う（はなしあう／membahas bersama）。",
-            "explanation": "は memperkenalkan pihak yang berdiskusi. について menandai topik pembahasan, sedangkan で menunjukkan tempat diskusi berlangsung. 話し合う（はなしあう／membahas bersama） berarti bertukar pendapat untuk membicarakan suatu hal.",
+            "explanation": "は memperkenalkan pihak yang berdiskusi. について menandai topik pembahasan, sedangkan で menunjukkan tempat diskusi berlangsung. 話し合う berarti bertukar pendapat untuk membicarakan suatu hal.",
             "sourcePhrase": "議会で話し合う"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "作業と作業する",
+            "text": "作業（さぎょう） adalah nomina yang berarti pekerjaan atau proses kerja. 作業する（さぎょうする） adalah kata kerja yang berarti melakukan pekerjaan tersebut."
+          },
+          {
+            "title": "差別する",
+            "text": "差別する（さべつする） biasanya bernuansa negatif ketika merujuk pada perlakuan tidak adil berdasarkan asal daerah, jenis kelamin, budaya, atau ciri kelompok lainnya."
           }
         ]
       },
       {
         "title": "Budaya dan kebiasaan",
-        "explanation": "作曲（さっきょく／menggubah musik） berarti menggubah musik. 食卓（しょくたく／meja makan） adalah meja makan, sedangkan 食物（しょくもつ／makanan; bahan pangan） berarti makanan atau bahan pangan secara umum. 作法（さほう／tata krama; sopan santun） menunjuk pada tata krama atau cara melakukan sesuatu dengan sopan.",
+        "explanation": "作曲する（さっきょくする／menggubah musik） berarti menciptakan melodi atau musik. 食卓（しょくたく／meja makan） adalah meja tempat makanan disajikan dan keluarga atau tamu makan bersama. 作法（さほう／tata krama; sopan santun） menunjuk aturan kesopanan atau cara melakukan sesuatu dengan pantas.",
         "focusWords": [
           "作曲する",
           "食卓",
@@ -14623,8 +14621,8 @@
             "meaning": "berkumpul mengelilingi meja makan"
           },
           {
-            "phrase": "<ruby>作法<rt>さほう</rt></ruby>を<ruby>学<rt>まな</rt></ruby>ぶ",
-            "meaning": "mempelajari tata krama"
+            "phrase": "<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>作法<rt>さほう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
+            "meaning": "menaati tata krama saat makan"
           }
         ],
         "examples": [
@@ -14641,22 +14639,32 @@
             "translation": "Saya mengikuti kelas upacara minum teh untuk mempelajari tata krama tradisional Jepang."
           },
           {
-            "kanji": "<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>上京<rt>じょうきょう</rt></ruby>したとき、<ruby>初<rt>はじ</rt></ruby>めて<ruby>一人<rt>ひとり</rt></ruby>で<ruby>生活<rt>せいかつ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。",
-            "translation": "Ketika pergi ke Tokyo, saya mulai hidup mandiri untuk pertama kalinya."
+            "kanji": "<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>作法<rt>さほう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることは、<ruby>相手<rt>あいて</rt></ruby>への<ruby>礼儀<rt>れいぎ</rt></ruby>でもある。",
+            "translation": "Mematuhi tata krama saat makan juga merupakan bentuk kesopanan terhadap orang lain."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Menggubah musik untuk film",
             "formula": "[Pelaku] は + 映画（えいが／film）のために + 音楽（おんがく／musik）を + 作曲する（さっきょくする／menggubah musik）。",
-            "explanation": "は memperkenalkan orang yang menggubah musik. のために menyatakan tujuan atau karya yang dibuatkan musik. を menandai musik yang digubah, sedangkan 作曲する（さっきょくする／menggubah musik） menjadi kata kerja utama.",
+            "explanation": "は memperkenalkan orang yang menggubah musik. のために menyatakan tujuan atau karya yang dibuatkan musik. を menandai musik yang digubah, sedangkan 作曲する menjadi kata kerja utama.",
             "sourcePhrase": "映画音楽を作曲する"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "作曲する",
+            "text": "作曲する（さっきょくする） berarti menciptakan atau menggubah musik. Orang yang berprofesi menggubah musik disebut 作曲家（さっきょくか／komposer）."
+          },
+          {
+            "title": "食卓 dan 作法",
+            "text": "食卓（しょくたく） adalah meja makan, sedangkan 作法（さほう） adalah aturan atau tata krama dalam melakukan sesuatu, termasuk saat makan."
           }
         ]
       },
       {
-        "title": "Masyarakat, aturan, dan hubungan sosial",
-        "explanation": "Kosakata ini digunakan dalam bacaan mengenai masyarakat, kekuasaan, dan perilaku sosial.",
+        "title": "Masyarakat, kekuasaan, dan ideologi",
+        "explanation": "支配する（しはいする／menguasai; mengendalikan） berarti memegang kendali atas wilayah, kelompok, atau sistem. 宗教（しゅうきょう／agama） adalah sistem kepercayaan dan praktik keagamaan. 州（しゅう／negara bagian atau wilayah administratif bernama 州） adalah satuan wilayah yang digunakan di sejumlah negara. 主義（しゅぎ／prinsip; paham; ideologi） menjelaskan prinsip atau gagasan yang menjadi dasar pandangan seseorang maupun sistem sosial.",
         "focusWords": [
           "支配する",
           "宗教",
@@ -14701,26 +14709,26 @@
         ],
         "usageNotes": [
           {
-            "title": "差別",
-            "text": "差別（さべつ／mendiskriminasi; memperlakukan secara tidak adil） berarti membedakan atau memperlakukan secara tidak adil. Dalam konteks sosial, kata ini biasanya memiliki konotasi negatif."
+            "title": "宗教 dan 主義",
+            "text": "宗教（しゅうきょう） adalah agama atau sistem kepercayaan keagamaan. 主義（しゅぎ） berarti prinsip atau paham; misalnya 民主主義（みんしゅしゅぎ／demokrasi）."
           },
           {
-            "title": "支配",
-            "text": "支配（しはい／menguasai; mengendalikan） berarti menguasai atau mengendalikan."
+            "title": "州",
+            "text": "州（しゅう） adalah nama satuan wilayah administratif di negara tertentu. Terjemahan tepatnya bergantung pada sistem pemerintahan negara yang dibicarakan."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Menyatakan suatu pihak menguasai wilayah",
             "formula": "[Negara/pihak] は + [Wilayah] を + 支配する（しはいする／menguasai atau memerintah）。",
-            "explanation": "は memperkenalkan negara atau pihak yang memegang kekuasaan. を menandai wilayah yang dikuasai. 支配する（しはいする／menguasai） digunakan untuk menjelaskan penguasaan wilayah, kelompok, atau sistem oleh pihak yang memiliki kekuatan.",
+            "explanation": "は memperkenalkan negara atau pihak yang memegang kekuasaan. を menandai wilayah yang dikuasai. 支配する digunakan untuk menjelaskan penguasaan wilayah, kelompok, atau sistem oleh pihak yang memiliki kekuatan.",
             "sourcePhrase": "地域を支配する"
           }
         ]
       },
       {
-        "title": "Pertanian, alam, dan bahan",
-        "explanation": "Kata-kata ini berguna untuk membicarakan lingkungan alam, hasil pertanian, dan sumber bahan.",
+        "title": "Alam, lingkungan, dan sumber daya",
+        "explanation": "砂漠（さばく／gurun） adalah wilayah yang sangat kering dan memiliki sedikit curah hujan. 霜（しも／embun beku; bunga es） terbentuk di permukaan benda saat suhu sangat rendah. 石炭（せきたん／batu bara） adalah bahan bakar fosil. 芝生（しばふ／rumput halaman; lapangan rumput） adalah area tanah yang ditumbuhi rumput pendek dan terawat.",
         "focusWords": [
           "砂漠",
           "霜",
@@ -14729,78 +14737,62 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てる",
-            "meaning": "menanam tanaman pangan"
-          },
-          {
-            "phrase": "<ruby>砂漠<rt>さばく</rt></ruby>を<ruby>旅<rt>たび</rt></ruby>する",
-            "meaning": "melakukan perjalanan di gurun"
-          },
-          {
-            "phrase": "<ruby>石炭<rt>せきたん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う",
-            "meaning": "menggunakan batu bara"
+            "phrase": "<ruby>砂漠<rt>さばく</rt></ruby>の<ruby>気候<rt>きこう</rt></ruby>",
+            "meaning": "iklim gurun"
           },
           {
             "phrase": "<ruby>霜<rt>しも</rt></ruby>が<ruby>降<rt>お</rt></ruby>りる",
-            "meaning": "embun beku turun"
+            "meaning": "embun beku terbentuk atau turun"
           },
           {
-            "phrase": "<ruby>芝生<rt>しばふ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らない",
-            "meaning": "tidak memasuki area rumput"
+            "phrase": "<ruby>石炭<rt>せきたん</rt></ruby>を<ruby>燃料<rt>ねんりょう</rt></ruby>として<ruby>使<rt>つか</rt></ruby>う",
+            "meaning": "menggunakan batu bara sebagai bahan bakar"
+          },
+          {
+            "phrase": "<ruby>芝生<rt>しばふ</rt></ruby>に<ruby>水<rt>みず</rt></ruby>をやる",
+            "meaning": "menyiram rumput halaman"
           }
         ],
         "examples": [
-          {
-            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では<ruby>米<rt>こめ</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>などの<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てている。",
-            "translation": "Di wilayah ini, tanaman pangan seperti padi dan sayuran dibudidayakan."
-          },
           {
             "kanji": "<ruby>砂漠<rt>さばく</rt></ruby>では<ruby>昼<rt>ひる</rt></ruby>と<ruby>夜<rt>よる</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>の<ruby>差<rt>さ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きい。",
             "translation": "Di gurun, perbedaan suhu siang dan malam sangat besar."
           },
           {
-            "kanji": "<ruby>朝<rt>あさ</rt></ruby>、<ruby>庭<rt>にわ</rt></ruby>の<ruby>草<rt>くさ</rt></ruby>に<ruby>霜<rt>しも</rt></ruby>がついていた。",
-            "translation": "Pada pagi hari, embun beku menempel pada rumput di taman."
+            "kanji": "<ruby>寒<rt>さむ</rt></ruby>い<ruby>朝<rt>あさ</rt></ruby>、<ruby>畑<rt>はたけ</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>に<ruby>霜<rt>しも</rt></ruby>がついていた。",
+            "translation": "Pada pagi yang dingin, embun beku menempel pada sayuran di ladang."
           },
           {
             "kanji": "<ruby>昔<rt>むかし</rt></ruby>は<ruby>石炭<rt>せきたん</rt></ruby>を<ruby>燃料<rt>ねんりょう</rt></ruby>として<ruby>使<rt>つか</rt></ruby>うことが<ruby>多<rt>おお</rt></ruby>かった。",
             "translation": "Dahulu batu bara sering digunakan sebagai bahan bakar."
           },
           {
-            "kanji": "<ruby>木<rt>き</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>鳥<rt>とり</rt></ruby>の<ruby>巣<rt>す</rt></ruby>があり、<ruby>親鳥<rt>おやどり</rt></ruby>がひなを<ruby>育<rt>そだ</rt></ruby>てている。",
-            "translation": "Ada sarang burung di atas pohon dan induknya sedang membesarkan anak-anaknya."
-          },
-          {
             "kanji": "<ruby>子供<rt>こども</rt></ruby>たちは<ruby>公園<rt>こうえん</rt></ruby>の<ruby>芝生<rt>しばふ</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>んでいた。",
             "translation": "Anak-anak sedang bermain di rumput taman."
-          },
-          {
-            "kanji": "<ruby>春<rt>はる</rt></ruby>になると、この<ruby>公園<rt>こうえん</rt></ruby>では<ruby>桜<rt>さくら</rt></ruby>がきれいに<ruby>咲<rt>さ</rt></ruby>く。",
-            "translation": "Saat musim semi tiba, bunga sakura bermekaran dengan indah di taman ini."
           }
         ],
         "usageNotes": [
           {
-            "title": "作物",
-            "text": "作物（さくもつ／hasil pertanian; tanaman pangan） berarti tanaman yang dibudidayakan untuk dipanen, bukan tanaman liar secara umum."
+            "title": "霜",
+            "text": "霜（しも） adalah lapisan kristal es yang terbentuk di permukaan benda ketika suhu permukaan turun hingga titik beku atau lebih rendah."
           },
           {
-            "title": "霜",
-            "text": "霜（しも／embun beku; bunga es） adalah embun beku yang terbentuk di permukaan benda saat suhu sangat rendah."
+            "title": "芝生",
+            "text": "芝生（しばふ） merujuk pada halaman atau bidang tanah yang ditutupi rumput pendek yang dipelihara, misalnya di taman."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Membudidayakan tanaman pangan",
-            "formula": "[Pelaku/petani] は + 作物（さくもつ／tanaman pangan atau hasil pertanian）を + 育てる（そだてる／menanam atau membudidayakan）。",
-            "explanation": "は memperkenalkan orang yang melakukan kegiatan pertanian. を menandai tanaman yang dibudidayakan. 育てる（そだてる／menanam atau membesarkan） adalah kata kerja transitif yang memerlukan objek.",
-            "sourcePhrase": "作物を育てる"
+            "title": "Menyatakan embun beku terbentuk",
+            "formula": "[Tempat/benda] に + 霜（しも／embun beku）が + 降りる（おりる／turun atau terbentuk）。",
+            "explanation": "に menunjukkan tempat atau permukaan tempat embun beku muncul. が menandai 霜 sebagai hal yang muncul. Ungkapan 霜が降りる lazim dipakai untuk menyatakan terbentuknya embun beku.",
+            "sourcePhrase": "霜が降りる"
           }
         ]
       },
       {
-        "title": "Seni, bahasa, dan hasil karya",
-        "explanation": "Kata-kata ini digunakan untuk membicarakan karya seni, tulisan, dan pertunjukan.",
+        "title": "Seni, pemikiran, dan karya tulis",
+        "explanation": "詩人（しじん／penyair） adalah orang yang menulis puisi. 思想（しそう／pemikiran; gagasan; ideologi） adalah kumpulan gagasan atau pandangan tentang suatu hal. 書物（しょもつ／buku; karya tulis） adalah buku atau karya tertulis, sering bernuansa lebih formal. 女優（じょゆう／aktris） adalah perempuan yang berprofesi memainkan peran dalam film, drama, atau pertunjukan.",
         "focusWords": [
           "詩人",
           "思想",
@@ -14809,24 +14801,16 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>曲<rt>きょく</rt></ruby>を<ruby>作曲<rt>さっきょく</rt></ruby>する",
-            "meaning": "menggubah lagu"
-          },
-          {
-            "phrase": "<ruby>詩人<rt>しじん</rt></ruby>の<ruby>作品<rt>さくひん</rt></ruby>",
-            "meaning": "karya penyair"
-          },
-          {
-            "phrase": "<ruby>本<rt>ほん</rt></ruby>の<ruby>一章<rt>いっしょう</rt></ruby>",
-            "meaning": "satu bab dalam buku"
+            "phrase": "<ruby>詩人<rt>しじん</rt></ruby>が<ruby>詩<rt>し</rt></ruby>を<ruby>書<rt>か</rt></ruby>く",
+            "meaning": "penyair menulis puisi"
           },
           {
             "phrase": "<ruby>思想<rt>しそう</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>す",
-            "meaning": "mengungkapkan pemikiran atau ideologi"
+            "meaning": "mengungkapkan pemikiran"
           },
           {
-            "phrase": "<ruby>書物<rt>しょもつ</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む",
-            "meaning": "membaca buku atau karya tertulis"
+            "phrase": "<ruby>古<rt>ふる</rt></ruby>い<ruby>書物<rt>しょもつ</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む",
+            "meaning": "membaca buku lama"
           },
           {
             "phrase": "<ruby>女優<rt>じょゆう</rt></ruby>として<ruby>活躍<rt>かつやく</rt></ruby>する",
@@ -14835,20 +14819,8 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>映画<rt>えいが</rt></ruby>のために<ruby>新<rt>あたら</rt></ruby>しい<ruby>曲<rt>きょく</rt></ruby>を<ruby>作曲<rt>さっきょく</rt></ruby>した。",
-            "translation": "Dia menggubah lagu baru untuk film."
-          },
-          {
-            "kanji": "その<ruby>詩人<rt>しじん</rt></ruby>は<ruby>自然<rt>しぜん</rt></ruby>をテーマにした<ruby>作品<rt>さくひん</rt></ruby>を<ruby>多<rt>おお</rt></ruby>く<ruby>書<rt>か</rt></ruby>いている。",
-            "translation": "Penyair itu banyak menulis karya bertema alam."
-          },
-          {
-            "kanji": "この<ruby>本<rt>ほん</rt></ruby>の<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>章<rt>しょう</rt></ruby>には、<ruby>基本的<rt>きほんてき</rt></ruby>な<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>が<ruby>説明<rt>せつめい</rt></ruby>されている。",
-            "translation": "Bab pertama buku ini menjelaskan pemikiran dasar."
-          },
-          {
-            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>女優<rt>じょゆう</rt></ruby>として<ruby>知<rt>し</rt></ruby>られている。",
-            "translation": "Dia dikenal sebagai aktris terkenal."
+            "kanji": "その<ruby>詩人<rt>しじん</rt></ruby>は<ruby>自然<rt>しぜん</rt></ruby>をテーマにした<ruby>詩<rt>し</rt></ruby>を<ruby>多<rt>おお</rt></ruby>く<ruby>書<rt>か</rt></ruby>いている。",
+            "translation": "Penyair itu banyak menulis puisi bertema alam."
           },
           {
             "kanji": "その<ruby>思想<rt>しそう</rt></ruby>は、<ruby>後<rt>あと</rt></ruby>の<ruby>時代<rt>じだい</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>作家<rt>さっか</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えた。",
@@ -14859,32 +14831,32 @@
             "translation": "Saya membaca buku-buku lama untuk mempelajari kehidupan orang-orang pada masa itu."
           },
           {
-            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>上等<rt>じょうとう</rt></ruby>な<ruby>材料<rt>ざいりょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っている。",
-            "translation": "Restoran ini membuat hidangan menggunakan bahan-bahan berkualitas tinggi."
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>映画<rt>えいが</rt></ruby>やドラマで<ruby>活躍<rt>かつやく</rt></ruby>する<ruby>女優<rt>じょゆう</rt></ruby>だ。",
+            "translation": "Dia adalah seorang aktris yang aktif bermain dalam film dan drama."
           }
         ],
         "usageNotes": [
           {
-            "title": "作曲",
-            "text": "作曲（さっきょく／menggubah musik） berarti menciptakan atau menggubah musik. Orang yang melakukan kegiatan ini disebut 作曲家（さっきょくか／komposer）."
+            "title": "思想",
+            "text": "思想（しそう） berarti gagasan atau pandangan yang mendasari cara seseorang memahami masyarakat, kehidupan, atau suatu persoalan."
           },
           {
-            "title": "章 dan 書物",
-            "text": "章（しょう／bab; bagian buku） adalah bab dalam buku. 書物（しょもつ／buku; karya tulis） berarti buku atau karya tulis secara umum."
+            "title": "書物",
+            "text": "書物（しょもつ） berarti buku atau karya tertulis. Kata ini bernuansa lebih formal daripada 本（ほん／buku）."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menggubah lagu",
-            "formula": "[Pelaku] は + [Film/karya] のために + 曲（きょく／lagu atau musik）を + 作曲する（さっきょくする／menggubah musik）。",
-            "explanation": "のために menyatakan karya yang menjadi tujuan pembuatan musik. を menandai lagu yang digubah. 作曲する（さっきょくする／menggubah musik） digunakan untuk menciptakan musik atau melodi.",
-            "sourcePhrase": "曲を作曲する"
+            "title": "Mengungkapkan suatu pemikiran",
+            "formula": "[Orang/penulis] は + [考え・思想] を + 表す（あらわす／mengungkapkan）。",
+            "explanation": "は memperkenalkan orang yang menyampaikan gagasan. を menandai pemikiran yang diungkapkan. 表す berarti menampilkan atau mengungkapkan sesuatu melalui kata-kata, tulisan, atau tindakan.",
+            "sourcePhrase": "思想を表す"
           }
         ]
       },
       {
         "title": "Tindakan, proses, dan waktu",
-        "explanation": "Kata-kata ini membantu menjelaskan proses, waktu yang berlalu, serta tindakan menyelesaikan atau meninggalkan sesuatu.",
+        "explanation": "去る（さる／meninggalkan; pergi dari） digunakan ketika seseorang atau sesuatu meninggalkan tempat atau masa tertentu. 経つ（たつ／berlalu） terutama digunakan untuk menyatakan waktu yang berjalan. 達する（たっする／mencapai） berarti sampai pada tujuan, jumlah, tingkat, atau batas. 責める（せめる／menyalahkan; menegur） berarti menganggap seseorang bersalah atau mengkritiknya.",
         "focusWords": [
           "去る",
           "経つ",
@@ -14911,52 +14883,44 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>時間<rt>じかん</rt></ruby>が<ruby>経<rt>た</rt></ruby>つにつれて、<ruby>町<rt>まち</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>が<ruby>変<rt>か</rt></ruby>わってきた。",
-            "translation": "Seiring berjalannya waktu, keadaan kota mulai berubah."
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>終<rt>お</rt></ruby>わると、<ruby>彼<rt>かれ</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かに<ruby>部屋<rt>へや</rt></ruby>を<ruby>去<rt>さ</rt></ruby>った。",
+            "translation": "Setelah rapat selesai, dia meninggalkan ruangan dengan tenang."
           },
           {
-            "kanji": "<ruby>長<rt>なが</rt></ruby>い<ruby>努力<rt>どりょく</rt></ruby>の<ruby>末<rt>すえ</rt></ruby>、ようやく<ruby>目標<rt>もくひょう</rt></ruby>に<ruby>達<rt>たっ</rt></ruby>した。",
-            "translation": "Setelah usaha yang panjang, akhirnya tujuan tercapai."
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>してから、もう<ruby>十年<rt>じゅうねん</rt></ruby>が<ruby>経<rt>た</rt></ruby>った。",
+            "translation": "Sudah sepuluh tahun berlalu sejak saya pindah ke kota ini."
           },
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わずに<ruby>場<rt>ば</rt></ruby>を<ruby>去<rt>さ</rt></ruby>った。",
-            "translation": "Dia meninggalkan tempat itu tanpa mengatakan apa pun."
+            "kanji": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げは、ついに<ruby>目標<rt>もくひょう</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>に<ruby>達<rt>たっ</rt></ruby>した。",
+            "translation": "Penjualan tahun ini akhirnya mencapai jumlah yang ditargetkan."
           },
           {
-            "kanji": "<ruby>小<rt>ちい</rt></ruby>さなことで<ruby>人<rt>ひと</rt></ruby>を<ruby>責<rt>せ</rt></ruby>めるべきではない。",
-            "translation": "Kita tidak seharusnya menyalahkan orang lain karena hal kecil."
-          },
-          {
-            "kanji": "<ruby>祭<rt>まつ</rt></ruby>りの<ruby>後<rt>あと</rt></ruby>、<ruby>町<rt>まち</rt></ruby>では<ruby>小<rt>ちい</rt></ruby>さな<ruby>騒<rt>さわ</rt></ruby>ぎが<ruby>起<rt>お</rt></ruby>きた。",
-            "translation": "Setelah festival, keributan kecil terjadi di kota."
-          },
-          {
-            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>機械<rt>きかい</rt></ruby>を<ruby>点検<rt>てんけん</rt></ruby>しながら、<ruby>予定<rt>よてい</rt></ruby>どおり<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めた。",
-            "translation": "Hari ini kami melanjutkan pekerjaan sesuai jadwal sambil memeriksa mesin."
+            "kanji": "<ruby>結果<rt>けっか</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くても、<ruby>一人<rt>ひとり</rt></ruby>だけを<ruby>責<rt>せ</rt></ruby>めるべきではない。",
+            "translation": "Meskipun hasilnya buruk, kita tidak seharusnya menyalahkan satu orang saja."
           }
         ],
         "usageNotes": [
           {
-            "title": "経つ",
-            "text": "経つ（たつ／berlalu; melewati (waktu)） digunakan untuk menyatakan waktu berlalu, misalnya 三年が経つ（たつ／berlalu; melewati (waktu)）."
+            "title": "経つ dan 達する",
+            "text": "経つ（たつ） digunakan terutama untuk waktu yang berlalu, misalnya 三年が経つ（さんねんがたつ／tiga tahun berlalu）. 達する（たっする） menyatakan tercapainya tujuan, jumlah, tingkat, atau batas dan umumnya diikuti に."
           },
           {
-            "title": "達する",
-            "text": "達する（たっする／mencapai; sampai pada） berarti mencapai batas, tingkat, atau tujuan tertentu."
+            "title": "去る dan 責める",
+            "text": "去る（さる） berfokus pada tindakan meninggalkan tempat atau keadaan. 責める（せめる） berfokus pada menyalahkan atau menegur seseorang karena sesuatu."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Menyatakan waktu berlalu",
             "formula": "[Waktu/masa] が + 経つ（たつ／berlalu）。",
-            "explanation": "が menandai waktu yang berlalu. 経つ（たつ／berlalu） digunakan untuk menyatakan berjalannya waktu, misalnya 時間（じかん／waktu）が経つ（たつ／berlalu）。",
+            "explanation": "が menandai waktu yang berlalu. 経つ digunakan untuk menyatakan berjalannya waktu, misalnya 三年（さんねん／tiga tahun）が経つ（たつ／berlalu）。",
             "sourcePhrase": "時間が経つ"
           }
         ]
       },
       {
-        "title": "Kebiasaan, tata krama, dan kegiatan bersama",
-        "explanation": "Kata-kata ini berguna untuk membahas tata krama, makanan, kehidupan keluarga, dan kebiasaan sosial.",
+        "title": "Makanan, persediaan, dan perpindahan",
+        "explanation": "食物（しょくもつ／makanan; bahan pangan） merujuk pada makanan secara umum, terutama sebagai sesuatu yang dikonsumsi. 食糧（しょくりょう／persediaan pangan） menekankan bahan makanan yang disiapkan atau disimpan sebagai bekal dan stok. 上京する（じょうきょうする／pergi atau pindah ke Tokyo） digunakan ketika seseorang dari daerah lain pergi ke Tokyo, misalnya untuk kuliah atau bekerja.",
         "focusWords": [
           "食物",
           "食糧",
@@ -14972,12 +14936,12 @@
             "meaning": "menyimpan persediaan bahan pangan"
           },
           {
-            "phrase": "<ruby>食物<rt>しょくもつ</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にする",
-            "meaning": "menghargai makanan"
+            "phrase": "<ruby>食物<rt>しょくもつ</rt></ruby>を<ruby>無駄<rt>むだ</rt></ruby>にしない",
+            "meaning": "tidak menyia-nyiakan makanan"
           },
           {
-            "phrase": "<ruby>恩<rt>おん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>す",
-            "meaning": "membalas budi"
+            "phrase": "<ruby>食糧<rt>しょくりょう</rt></ruby>が<ruby>不足<rt>ふそく</rt></ruby>する",
+            "meaning": "persediaan pangan tidak mencukupi"
           }
         ],
         "examples": [
@@ -14994,32 +14958,32 @@
             "translation": "Agar makanan tidak terbuang, saya menyiapkan hanya sebanyak yang diperlukan."
           },
           {
-            "kanji": "<ruby>助<rt>たす</rt></ruby>けてもらった<ruby>人<rt>ひと</rt></ruby>に、いつか<ruby>恩<rt>おん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>したい。",
-            "translation": "Suatu hari saya ingin membalas budi orang yang telah membantu saya."
+            "kanji": "<ruby>人口<rt>じんこう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたため、この<ruby>地域<rt>ちいき</rt></ruby>では<ruby>食糧<rt>しょくりょう</rt></ruby>が<ruby>不足<rt>ふそく</rt></ruby>している。",
+            "translation": "Karena jumlah penduduk meningkat, persediaan pangan di wilayah ini tidak mencukupi."
           }
         ],
         "usageNotes": [
           {
-            "title": "作法",
-            "text": "作法（さほう／tata krama; sopan santun） adalah tata krama atau cara melakukan sesuatu sesuai aturan kesopanan."
+            "title": "食物 dan 食糧",
+            "text": "食物（しょくもつ） berarti makanan secara umum. 食糧（しょくりょう） lebih menekankan persediaan atau stok bahan pangan, misalnya 食糧を備蓄する（しょくりょうをびちくする／menyimpan persediaan pangan）."
           },
           {
-            "title": "恩",
-            "text": "恩（おん／kebaikan; bantuan yang diterima） berarti kebaikan atau bantuan yang diterima dari orang lain."
+            "title": "上京する",
+            "text": "上京する（じょうきょうする） berarti pergi atau pindah ke Tokyo, biasanya dari daerah lain di Jepang. Kata ini sudah mengandung makna tujuan Tokyo, sehingga tidak perlu menambahkan 東京へ setelahnya."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Menyatakan perpindahan dari daerah ke Tokyo",
             "formula": "[地方（ちほう／daerah）] から + 上京する（じょうきょうする／pergi ke Tokyo dari daerah）。",
-            "explanation": "から menandai tempat asal. 上京する（じょうきょうする／pergi atau pindah ke Tokyo） digunakan ketika seseorang pergi atau pindah ke Tokyo, terutama dari daerah lain di Jepang. Ungkapan ini tidak perlu diikuti 東京（とうきょう／Tokyo）へ karena makna tujuan Tokyo sudah terkandung dalam kata 上京する（じょうきょうする／pergi atau pindah ke Tokyo）.",
+            "explanation": "から menandai tempat asal. 上京する digunakan ketika seseorang pergi atau pindah ke Tokyo, terutama dari daerah lain di Jepang. Tujuan Tokyo sudah terkandung dalam kata 上京する.",
             "sourcePhrase": "地方から上京する"
           }
         ]
       },
       {
-        "title": "Kata keterangan dan penghubung percakapan",
-        "explanation": "Kata-kata ini menambah nuansa dalam percakapan. さて digunakan untuk berpindah ke hal berikutnya, だが menunjukkan pertentangan, dan たっぷり menyatakan jumlah yang banyak atau cukup.",
+        "title": "Kata keterangan dan penghubung",
+        "explanation": "さて digunakan untuk mengalihkan pembicaraan atau memulai tahap berikutnya, seperti 'baiklah'. だが berarti 'tetapi/namun' dan lebih sering dijumpai dalam tulisan atau narasi. たっぷり menyatakan jumlah yang banyak atau lebih dari cukup. たとえ memperkenalkan kondisi andaian yang tetap berlaku meskipun ada hambatan, dan sering dipakai dalam pola たとえ〜ても.",
         "focusWords": [
           "だが",
           "さて",
@@ -15036,16 +15000,12 @@
             "meaning": "memiliki banyak waktu"
           },
           {
-            "phrase": "ざっと<ruby>目<rt>め</rt></ruby>を<ruby>通<rt>とお</rt></ruby>す",
-            "meaning": "membaca sekilas"
-          },
-          {
             "phrase": "だが、<ruby>問題<rt>もんだい</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>っている",
             "meaning": "tetapi, masih ada masalah yang tersisa"
           },
           {
-            "phrase": "たとえ<ruby>失敗<rt>しっぱい</rt></ruby>しても<ruby>挑戦<rt>ちょうせん</rt></ruby>する",
-            "meaning": "tetap mencoba meskipun gagal"
+            "phrase": "たとえ<ruby>難<rt>むずか</rt></ruby>しくても",
+            "meaning": "sekalipun sulit"
           }
         ],
         "examples": [
@@ -15062,30 +15022,22 @@
             "translation": "Masih ada banyak waktu sebelum keberangkatan."
           },
           {
-            "kanji": "<ruby>提出<rt>ていしゅつ</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>書類<rt>しょるい</rt></ruby>にざっと<ruby>目<rt>め</rt></ruby>を<ruby>通<rt>とお</rt></ruby>した。",
-            "translation": "Sebelum menyerahkan, saya membaca dokumen itu sekilas."
-          },
-          {
-            "kanji": "だって、<ruby>今日<rt>きょう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>試験<rt>しけん</rt></ruby>があるので、<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>りたいんです。",
-            "translation": "Soalnya, hari ini ada ujian penting, jadi saya ingin pulang lebih awal."
-          },
-          {
-            "kanji": "<ruby>運動<rt>うんどう</rt></ruby>した<ruby>後<rt>あと</rt></ruby>は、<ruby>気分<rt>きぶん</rt></ruby>がさっぱりした。",
-            "translation": "Setelah berolahraga, perasaan saya menjadi segar."
-          },
-          {
             "kanji": "たとえ<ruby>難<rt>むずか</rt></ruby>しくても、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>自分<rt>じぶん</rt></ruby>でやってみたい。",
-            "translation": "Meskipun sulit, saya ingin mencoba mengerjakannya sendiri sampai akhir."
+            "translation": "Sekalipun sulit, saya ingin mencoba mengerjakannya sendiri sampai akhir."
           }
         ],
         "usageNotes": [
           {
             "title": "だが",
-            "text": "だが berarti 'tetapi/namun' dan lebih banyak ditemukan dalam tulisan atau narasi."
+            "text": "だが berarti 'tetapi/namun' dan bernuansa lebih tegas atau tertulis dibandingkan でも dalam percakapan sehari-hari."
+          },
+          {
+            "title": "たとえ〜ても",
+            "text": "たとえ memperkenalkan kondisi pengandaian, sedangkan ても menunjukkan bahwa hasil utama tetap berlaku meskipun kondisi itu terjadi. Pola ini dapat diterjemahkan 'sekalipun ...' atau 'meskipun ...'."
           },
           {
             "title": "たっぷり",
-            "text": "たっぷり menyatakan jumlah yang melimpah atau lebih dari cukup."
+            "text": "たっぷり menyatakan jumlah yang banyak atau lebih dari cukup, misalnya たっぷり時間がある（たっぷりじかんがある／memiliki banyak waktu）."
           }
         ],
         "sentencePatterns": [
@@ -15094,6 +15046,12 @@
             "formula": "さて、+ [Topik/kegiatan berikutnya] + を + 始めましょう（はじめましょう／mari mulai）。",
             "explanation": "さて digunakan untuk mengalihkan pembicaraan atau memulai tahap berikutnya. Setelah さて, sebutkan topik atau kegiatan yang akan dibahas.",
             "sourcePhrase": "さて、始めましょう"
+          },
+          {
+            "title": "Menyatakan 'sekalipun ...', dengan pola たとえ〜ても",
+            "formula": "たとえ + [Kata kerja bentuk-て] も / [Kata sifat-い tanpa い] くても / [Kata sifat-な + でも]、+ [Hasil yang tetap berlaku]。",
+            "explanation": "たとえ memperkenalkan kondisi andaian. Bentuk ても menunjukkan bahwa hasil pada bagian utama tetap berlaku meskipun kondisi tersebut terjadi. Contoh: たとえ難しくても、続けます（たとえむずかしくても、つづけます／sekalipun sulit, saya akan terus melanjutkan）.",
+            "sourcePhrase": "たとえ難しくても"
           }
         ]
       }
