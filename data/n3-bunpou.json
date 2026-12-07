@@ -11285,7 +11285,7 @@
     "vocabLessons": [
       {
         "title": "Perasaan dan hubungan",
-        "explanation": "愛情 adalah kasih sayang yang dirasakan atau diberikan; 笑顔 adalah ekspresi senyum; 握手 adalah tindakan berjabat tangan. Kata-kata ini membantu menjelaskan interaksi dan perasaan dalam kehidupan sehari-hari.",
+        "explanation": "愛情（あいじょう／kasih sayang; afeksi） adalah kasih sayang yang dirasakan atau diberikan; 笑顔（えがお／senyuman; wajah tersenyum） adalah ekspresi senyum; 握手（あくしゅ／berjabat tangan） adalah tindakan berjabat tangan. Kata-kata ini membantu menjelaskan interaksi dan perasaan dalam kehidupan sehari-hari.",
         "focusWords": [
           "愛情",
           "握手する",
@@ -11343,7 +11343,7 @@
       },
       {
         "title": "Mengenali masalah",
-        "explanation": "誤り adalah kesalahan pada informasi atau tindakan; 異常 berarti keadaan tidak normal; 違反 berarti pelanggaran aturan. Kata-kata ini sering dipakai dalam petunjuk, laporan, atau situasi yang membutuhkan tindakan.",
+        "explanation": "誤り（あやまり／kesalahan; kekeliruan） adalah kesalahan pada informasi atau tindakan; 異常（いじょう／keadaan tidak normal; kelainan） berarti keadaan tidak normal; 違反（いはん／melanggar (aturan atau hukum)） berarti pelanggaran aturan. Kata-kata ini sering dipakai dalam petunjuk, laporan, atau situasi yang membutuhkan tindakan.",
         "focusWords": [
           "誤り",
           "異常",
@@ -11447,11 +11447,11 @@
         "usageNotes": [
           {
             "title": "穴",
-            "text": "穴 berarti lubang atau rongga. Untuk menyebut tindakan membuat lubang, gunakan 穴を開ける."
+            "text": "穴（あな／lubang） berarti lubang atau rongga. Untuk menyebut tindakan membuat lubang, gunakan 穴（あな／lubang）を開ける（あける／membuka; membuat lubang）."
           },
           {
             "title": "油",
-            "text": "油 dapat berarti minyak masak atau minyak secara umum. Maknanya ditentukan oleh konteks."
+            "text": "油（あぶら／minyak） dapat berarti minyak masak atau minyak secara umum. Maknanya ditentukan oleh konteks."
           }
         ],
         "sentencePatterns": [
@@ -11523,11 +11523,11 @@
         "usageNotes": [
           {
             "title": "沖",
-            "text": "沖 berarti perairan lepas pantai, bukan pantai itu sendiri."
+            "text": "沖（おき／perairan lepas pantai） berarti perairan lepas pantai, bukan pantai itu sendiri."
           },
           {
             "title": "稲",
-            "text": "稲 adalah tanaman padi yang masih tumbuh di sawah. Setelah dipanen dan menjadi beras, istilahnya berbeda."
+            "text": "稲（いね／tanaman padi） adalah tanaman padi yang masih tumbuh di sawah. Setelah dipanen dan menjadi beras, istilahnya berbeda."
           }
         ],
         "sentencePatterns": [
@@ -11591,11 +11591,11 @@
         "usageNotes": [
           {
             "title": "従兄弟",
-            "text": "従兄弟 berarti sepupu laki-laki dalam penulisan yang dicantumkan pada daftar ini. Dalam percakapan, bentuk いとこ juga umum."
+            "text": "従兄弟（いとこ／sepupu laki-laki） berarti sepupu laki-laki dalam penulisan yang dicantumkan pada daftar ini. Dalam percakapan, bentuk いとこ juga umum."
           },
           {
             "title": "鬼",
-            "text": "鬼 merujuk pada makhluk dalam cerita rakyat Jepang, bukan selalu hantu."
+            "text": "鬼（おに／oni; makhluk dalam cerita rakyat Jepang） merujuk pada makhluk dalam cerita rakyat Jepang, bukan selalu hantu."
           }
         ],
         "sentencePatterns": [
@@ -11663,15 +11663,15 @@
         "usageNotes": [
           {
             "title": "行き",
-            "text": "行き dapat berarti arah atau perjalanan pergi, misalnya 東京行きの電車 (kereta tujuan Tokyo)."
+            "text": "行き（いき／perjalanan pergi; arah tujuan） dapat berarti arah atau perjalanan pergi, misalnya 東京行き（とうきょうゆき／menuju Tokyo; tujuan Tokyo）の電車（でんしゃ／kereta listrik） (kereta tujuan Tokyo)."
           },
           {
             "title": "引用",
-            "text": "引用 adalah tindakan mengutip sumber. Dalam tulisan akademis, sumber kutipan perlu disebutkan."
+            "text": "引用（いんよう／mengutip） adalah tindakan mengutip sumber. Dalam tulisan akademis, sumber kutipan perlu disebutkan."
           },
           {
             "title": "演奏する",
-            "text": "演奏する berarti memainkan alat musik atau membawakan karya musik. Untuk menyebut alat musik yang dimainkan, gunakan ～を演奏する。"
+            "text": "演奏する（えんそうする／memainkan alat musik; membawakan karya musik） berarti memainkan alat musik atau membawakan karya musik. Untuk menyebut alat musik yang dimainkan, gunakan ～を演奏する（えんそうする／memainkan alat musik; membawakan karya musik）。"
           }
         ],
         "sentencePatterns": [
@@ -11742,7 +11742,7 @@
           },
           {
             "title": "依頼",
-            "text": "依頼 adalah permintaan yang biasanya cukup formal, misalnya bantuan atau pekerjaan yang diminta kepada orang lain."
+            "text": "依頼（いらい／permintaan; permohonan formal） adalah permintaan yang biasanya cukup formal, misalnya bantuan atau pekerjaan yang diminta kepada orang lain."
           }
         ],
         "sentencePatterns": [
@@ -11821,7 +11821,7 @@
           },
           {
             "title": "現れ",
-            "text": "現れ adalah nomina yang berarti perwujudan atau tanda yang tampak. Kata kerja dasarnya adalah 現れる."
+            "text": "現れ（あらわれ／perwujudan; tanda yang tampak） adalah nomina yang berarti perwujudan atau tanda yang tampak. Kata kerja dasarnya adalah 現れる（あらわれる／muncul; tampak）."
           }
         ],
         "sentencePatterns": [
@@ -12027,7 +12027,7 @@
     "vocabLessons": [
       {
         "title": "Belajar dan pendidikan",
-        "explanation": "学習 menekankan proses belajar, sedangkan 学問 lebih dekat dengan bidang ilmu atau kajian akademis. 科目 adalah mata pelajaran atau mata kuliah, dan 学期 adalah periode semester.",
+        "explanation": "学習（がくしゅう／belajar; mempelajari） menekankan proses belajar, sedangkan 学問（がくもん／bidang ilmu; kajian akademis） lebih dekat dengan bidang ilmu atau kajian akademis. 科目（かもく／mata pelajaran; mata kuliah） adalah mata pelajaran atau mata kuliah, dan 学期（がっき／semester; masa belajar） adalah periode semester.",
         "focusWords": [
           "学習する",
           "科目",
@@ -12085,7 +12085,7 @@
       },
       {
         "title": "Perusahaan dan keuangan",
-        "explanation": "価格 adalah harga atau nilai jual barang. 会計 dapat menunjuk pada pembayaran maupun bidang akuntansi. 供給 berarti pasokan, sedangkan 金融 berhubungan dengan kegiatan keuangan.",
+        "explanation": "価格（かかく／harga; nilai jual） adalah harga atau nilai jual barang. 会計（かいけい／pembayaran; akuntansi） dapat menunjuk pada pembayaran maupun bidang akuntansi. 供給（きょうきゅう／pasokan; penyediaan） berarti pasokan, sedangkan 金融（きんゆう／keuangan; bidang finansial） berhubungan dengan kegiatan keuangan.",
         "focusWords": [
           "価格",
           "企業",
@@ -12141,7 +12141,7 @@
       },
       {
         "title": "Perusahaan, lembaga, dan hubungan antarnegara",
-        "explanation": "Kata-kata ini digunakan dalam konteks organisasi dan hubungan masyarakat. 企業 adalah perusahaan, 外交 berhubungan dengan hubungan luar negeri, dan 機関 dapat berarti lembaga atau institusi.",
+        "explanation": "Kata-kata ini digunakan dalam konteks organisasi dan hubungan masyarakat. 企業（きぎょう／perusahaan; badan usaha） adalah perusahaan, 外交（がいこう／diplomasi; hubungan luar negeri） berhubungan dengan hubungan luar negeri, dan 機関（きかん／lembaga; institusi; mekanisme） dapat berarti lembaga atau institusi.",
         "focusWords": [
           "外交",
           "機関",
@@ -12194,15 +12194,15 @@
         "usageNotes": [
           {
             "title": "機関",
-            "text": "機関 dapat berarti organisasi resmi atau mekanisme suatu alat. Maknanya ditentukan oleh konteks."
+            "text": "機関（きかん／lembaga; institusi; mekanisme） dapat berarti organisasi resmi atau mekanisme suatu alat. Maknanya ditentukan oleh konteks."
           },
           {
             "title": "関連",
-            "text": "関連する berarti memiliki hubungan atau keterkaitan dengan sesuatu."
+            "text": "関連する（かんれんする／berhubungan; berkaitan） berarti memiliki hubungan atau keterkaitan dengan sesuatu."
           },
           {
             "title": "局",
-            "text": "局 sering muncul sebagai bagian dari kata seperti 放送局 (stasiun penyiaran), 郵便局 (kantor pos), dan 薬局 (apotek)."
+            "text": "局（きょく／kantor; biro; lembaga） sering muncul sebagai bagian dari kata seperti 放送局（ほうそうきょく／stasiun penyiaran） (stasiun penyiaran), 郵便局（ゆうびんきょく／kantor pos） (kantor pos), dan 薬局（やっきょく／apotek） (apotek)."
           }
         ],
         "sentencePatterns": [
@@ -12278,11 +12278,11 @@
         "usageNotes": [
           {
             "title": "我慢",
-            "text": "我慢 berarti menahan rasa tidak nyaman atau keinginan. Bentuk 我慢する lazim digunakan."
+            "text": "我慢（がまん／menahan diri; menahan rasa sakit, keinginan, atau keadaan yang tidak nyaman） berarti menahan rasa tidak nyaman atau keinginan. Bentuk 我慢する（がまんする／menahan diri; menahan rasa sakit, keinginan, atau keadaan yang tidak nyaman） lazim digunakan."
           },
           {
             "title": "気の毒",
-            "text": "気の毒 menyatakan rasa kasihan atau simpati kepada orang lain."
+            "text": "気の毒（きのどく／kasihan; menyedihkan） menyatakan rasa kasihan atau simpati kepada orang lain."
           }
         ],
         "sentencePatterns": [
@@ -12358,11 +12358,11 @@
         "usageNotes": [
           {
             "title": "観客 dan 観光客",
-            "text": "観客 adalah penonton suatu acara; 観光客 adalah wisatawan yang mengunjungi suatu tempat."
+            "text": "観客（かんきゃく／penonton; hadirin） adalah penonton suatu acara; 観光客（かんこうきゃく／wisatawan） adalah wisatawan yang mengunjungi suatu tempat."
           },
           {
             "title": "帰宅",
-            "text": "帰宅 berarti pulang ke rumah. Kata ini lebih formal daripada 帰る."
+            "text": "帰宅（きたく／pulang ke rumah） berarti pulang ke rumah. Kata ini lebih formal daripada 帰る（かえる／pulang）."
           }
         ],
         "sentencePatterns": [
@@ -12430,11 +12430,11 @@
         "usageNotes": [
           {
             "title": "金と金銭",
-            "text": "金 dapat berarti uang secara umum. 金銭 adalah istilah yang lebih formal untuk uang atau urusan keuangan."
+            "text": "金（かね／uang） dapat berarti uang secara umum. 金銭（きんせん／uang; urusan keuangan） adalah istilah yang lebih formal untuk uang atau urusan keuangan."
           },
           {
             "title": "株",
-            "text": "株 dalam konteks ekonomi berarti saham. Dalam konteks lain, kanji ini dapat memiliki makna berbeda."
+            "text": "株（かぶ／saham） dalam konteks ekonomi berarti saham. Dalam konteks lain, kanji ini dapat memiliki makna berbeda."
           }
         ],
         "sentencePatterns": [
@@ -12510,7 +12510,7 @@
           },
           {
             "title": "器用",
-            "text": "器用 berarti terampil atau cekatan, terutama untuk pekerjaan yang membutuhkan ketelitian."
+            "text": "器用（きよう／terampil; cekatan） berarti terampil atau cekatan, terutama untuk pekerjaan yang membutuhkan ketelitian."
           }
         ],
         "sentencePatterns": [
@@ -12590,11 +12590,11 @@
         "usageNotes": [
           {
             "title": "関する dan 関連する",
-            "text": "関する berarti berkenaan dengan atau mengenai. 関連する menekankan adanya hubungan antara dua hal."
+            "text": "関する（かんする／berkaitan dengan; mengenai） berarti berkenaan dengan atau mengenai. 関連する（かんれんする／berhubungan; berkaitan） menekankan adanya hubungan antara dua hal."
           },
           {
             "title": "行儀",
-            "text": "行儀 berkaitan dengan tata krama dan perilaku yang dianggap sopan dalam situasi sosial."
+            "text": "行儀（ぎょうぎ／sopan santun; tata krama） berkaitan dengan tata krama dan perilaku yang dianggap sopan dalam situasi sosial."
           }
         ],
         "sentencePatterns": [
@@ -12800,7 +12800,7 @@
     "vocabLessons": [
       {
         "title": "Menjelaskan gagasan",
-        "explanation": "具体 berarti konkret atau spesifik. 区別 dipakai untuk membedakan dua hal, sedangkan 見当 berarti perkiraan atau arah yang masuk akal. Gunakan kata-kata ini saat menyampaikan analisis dan kesimpulan.",
+        "explanation": "具体（ぐたい／konkret; spesifik） berarti konkret atau spesifik. 区別（くべつ／membedakan） dipakai untuk membedakan dua hal, sedangkan 見当（けんとう／perkiraan; petunjuk; arah yang kira-kira benar） berarti perkiraan atau arah yang masuk akal. Gunakan kata-kata ini saat menyampaikan analisis dan kesimpulan.",
         "focusWords": [
           "具体",
           "区別する",
@@ -12854,7 +12854,7 @@
       },
       {
         "title": "Budaya dan seni",
-        "explanation": "芸術 mencakup seni secara luas, sedangkan 劇 dan 劇場 berhubungan dengan drama serta tempat pertunjukan. 講演 adalah ceramah atau kuliah umum, sedangkan 交際 menunjuk pada hubungan sosial atau pergaulan.",
+        "explanation": "芸術（げいじゅつ／seni; kesenian） mencakup seni secara luas, sedangkan 劇（げき／drama; pertunjukan） dan 劇場（げきじょう／gedung pertunjukan; teater） berhubungan dengan drama serta tempat pertunjukan. 講演（こうえん／memberikan ceramah） adalah ceramah atau kuliah umum, sedangkan 交際（こうさい／pergaulan; hubungan sosial） menunjuk pada hubungan sosial atau pergaulan.",
         "focusWords": [
           "芸術",
           "劇",
@@ -12916,7 +12916,7 @@
       },
       {
         "title": "Bahasa, gagasan, dan penjelasan",
-        "explanation": "言語 dan 語学 berkaitan dengan bahasa atau pembelajaran bahasa, sedangkan 語 berarti kata atau bahasa tertentu. 前者 dan 後者 membantu merujuk pada dua hal yang sudah disebut.",
+        "explanation": "言語（げんご／bahasa） dan 語学（ごがく／pembelajaran bahasa; studi bahasa） berkaitan dengan bahasa atau pembelajaran bahasa, sedangkan 語（ご／kata; bahasa） berarti kata atau bahasa tertentu. 前者（ぜんしゃ／hal yang disebut pertama） dan 後者（こうしゃ／hal yang disebut belakangan） membantu merujuk pada dua hal yang sudah disebut.",
         "focusWords": [
           "言語",
           "語学",
@@ -12962,11 +12962,11 @@
         "usageNotes": [
           {
             "title": "前者 dan 後者",
-            "text": "前者 menunjuk hal yang disebut pertama, sedangkan 後者 menunjuk hal yang disebut belakangan."
+            "text": "前者（ぜんしゃ／hal yang disebut pertama） menunjuk hal yang disebut pertama, sedangkan 後者（こうしゃ／hal yang disebut belakangan） menunjuk hal yang disebut belakangan."
           },
           {
             "title": "言語 dan 語学",
-            "text": "言語 berarti bahasa sebagai sistem komunikasi. 語学 berarti studi atau pembelajaran bahasa."
+            "text": "言語（げんご／bahasa） berarti bahasa sebagai sistem komunikasi. 語学（ごがく／pembelajaran bahasa; studi bahasa） berarti studi atau pembelajaran bahasa."
           }
         ],
         "sentencePatterns": [
@@ -12980,7 +12980,7 @@
       },
       {
         "title": "Pembangunan, arsitektur, dan teknologi",
-        "explanation": "建設 berfokus pada proses pembangunan, sementara 建築 lebih dekat dengan bidang atau hasil arsitektur. 設計 berarti rancangan atau proses merancang.",
+        "explanation": "建設（けんせつ／membangun; mendirikan） berfokus pada proses pembangunan, sementara 建築（けんちく／membangun gedung; merancang bangunan） lebih dekat dengan bidang atau hasil arsitektur. 設計（せっけい／rancangan; perancangan） berarti rancangan atau proses merancang.",
         "focusWords": [
           "建設する",
           "建築する",
@@ -13033,11 +13033,11 @@
         "usageNotes": [
           {
             "title": "建設 dan 建築",
-            "text": "建設 lebih umum untuk proses membangun fasilitas atau infrastruktur. 建築 berkaitan dengan arsitektur dan pembangunan gedung."
+            "text": "建設（けんせつ／membangun; mendirikan） lebih umum untuk proses membangun fasilitas atau infrastruktur. 建築（けんちく／membangun gedung; merancang bangunan） berkaitan dengan arsitektur dan pembangunan gedung."
           },
           {
             "title": "装置",
-            "text": "装置 adalah perangkat atau alat yang memiliki fungsi tertentu, sering dipakai dalam konteks teknis."
+            "text": "装置（そうち／alat; perangkat） adalah perangkat atau alat yang memiliki fungsi tertentu, sering dipakai dalam konteks teknis."
           }
         ],
         "sentencePatterns": [
@@ -13051,7 +13051,7 @@
       },
       {
         "title": "Negara, pemerintahan, dan kehidupan publik",
-        "explanation": "憲法 adalah konstitusi, 国会 adalah parlemen, dan 候補 berarti calon atau kandidat. Kata-kata ini sering muncul dalam berita atau bacaan formal.",
+        "explanation": "憲法（けんぽう／konstitusi; undang-undang dasar） adalah konstitusi, 国会（こっかい／parlemen Jepang） adalah parlemen, dan 候補（こうほ／calon; kandidat） berarti calon atau kandidat. Kata-kata ini sering muncul dalam berita atau bacaan formal.",
         "focusWords": [
           "憲法",
           "国民",
@@ -13113,11 +13113,11 @@
         "usageNotes": [
           {
             "title": "国家 dan 国民",
-            "text": "国家 berarti negara sebagai entitas atau sistem politik. 国民 berarti rakyat atau warga negara."
+            "text": "国家（こっか／negara; bangsa） berarti negara sebagai entitas atau sistem politik. 国民（こくみん／rakyat; warga negara） berarti rakyat atau warga negara."
           },
           {
             "title": "候補",
-            "text": "候補 berarti calon atau kandidat. 候補者 umum digunakan untuk menyebut orang yang mencalonkan diri."
+            "text": "候補（こうほ／calon; kandidat） berarti calon atau kandidat. 候補者（こうほしゃ／orang yang menjadi calon; kandidat） umum digunakan untuk menyebut orang yang mencalonkan diri."
           }
         ],
         "sentencePatterns": [
@@ -13131,7 +13131,7 @@
       },
       {
         "title": "Kelompok, organisasi, dan interaksi sosial",
-        "explanation": "組 dan 組む dapat berhubungan dengan kelompok atau tindakan menyusun sesuatu. 個人 menekankan satu orang, sedangkan 経営 berarti mengelola usaha atau organisasi.",
+        "explanation": "組（くみ／kelompok; regu; set） dan 組む（くむ／menyusun; membentuk kelompok atau tim） dapat berhubungan dengan kelompok atau tindakan menyusun sesuatu. 個人（こじん／individu; pribadi） menekankan satu orang, sedangkan 経営（けいえい／mengelola usaha; menjalankan perusahaan） berarti mengelola usaha atau organisasi.",
         "focusWords": [
           "組",
           "組む",
@@ -13184,11 +13184,11 @@
         "usageNotes": [
           {
             "title": "組 dan 組む",
-            "text": "組 dapat berarti kelompok atau pasangan, sedangkan 組む adalah kata kerja seperti membentuk kelompok, menyusun, atau bekerja sama."
+            "text": "組（くみ／kelompok; regu; set） dapat berarti kelompok atau pasangan, sedangkan 組む（くむ／menyusun; membentuk kelompok atau tim） adalah kata kerja seperti membentuk kelompok, menyusun, atau bekerja sama."
           },
           {
             "title": "個人",
-            "text": "個人 menekankan satu orang atau kepentingan pribadi."
+            "text": "個人（こじん／individu; pribadi） menekankan satu orang atau kepentingan pribadi."
           }
         ],
         "sentencePatterns": [
@@ -13202,7 +13202,7 @@
       },
       {
         "title": "Alam, bahan, dan keadaan fisik",
-        "explanation": "Kelompok ini menggambarkan bahan alam, cuaca, dan kondisi fisik. 凍る adalah kata kerja yang berarti membeku, sedangkan 氷 adalah es sebagai benda.",
+        "explanation": "Kelompok ini menggambarkan bahan alam, cuaca, dan kondisi fisik. 凍る（こおる／membeku） adalah kata kerja yang berarti membeku, sedangkan 氷（こおり／es） adalah es sebagai benda.",
         "focusWords": [
           "煙",
           "氷",
@@ -13256,11 +13256,11 @@
         "usageNotes": [
           {
             "title": "氷 dan 凍る",
-            "text": "氷 adalah es sebagai benda atau zat. 凍る adalah kata kerja yang berarti membeku."
+            "text": "氷（こおり／es） adalah es sebagai benda atau zat. 凍る（こおる／membeku） adalah kata kerja yang berarti membeku."
           },
           {
             "title": "小麦 dan 粉",
-            "text": "小麦 berarti gandum, sedangkan 粉 berarti bubuk atau tepung. 小麦粉 berarti tepung terigu."
+            "text": "小麦（こむぎ／gandum） berarti gandum, sedangkan 粉（こな／bubuk; tepung） berarti bubuk atau tepung. 小麦粉（こむぎこ／tepung terigu） berarti tepung terigu."
           }
         ],
         "sentencePatterns": [
@@ -13331,11 +13331,11 @@
         "usageNotes": [
           {
             "title": "幸運 dan 幸福",
-            "text": "幸運 berarti keberuntungan atau nasib baik, sedangkan 幸福 berarti kebahagiaan."
+            "text": "幸運（こううん／keberuntungan; nasib baik） berarti keberuntungan atau nasib baik, sedangkan 幸福（こうふく／kebahagiaan） berarti kebahagiaan."
           },
           {
             "title": "困難",
-            "text": "困難 menunjukkan kesulitan yang cukup besar untuk diatasi."
+            "text": "困難（こんなん／kesulitan; keadaan sulit） menunjukkan kesulitan yang cukup besar untuk diatasi."
           }
         ],
         "sentencePatterns": [
@@ -13541,7 +13541,7 @@
     "vocabLessons": [
       {
         "title": "Pekerjaan dan pembayaran",
-        "explanation": "支給 berarti pemberian seperti tunjangan, sedangkan 支出 adalah uang yang dikeluarkan. 支払 berarti pembayaran. 失業 berarti kehilangan pekerjaan atau keadaan menganggur.",
+        "explanation": "支給（しきゅう／memberikan; menyalurkan (tunjangan)） berarti pemberian seperti tunjangan, sedangkan 支出（ししゅつ／mengeluarkan uang; membelanjakan） adalah uang yang dikeluarkan. 支払（しはらい／pembayaran） berarti pembayaran. 失業（しつぎょう／kehilangan pekerjaan; pengangguran） berarti kehilangan pekerjaan atau keadaan menganggur.",
         "focusWords": [
           "支給する",
           "支出する",
@@ -13599,7 +13599,7 @@
       },
       {
         "title": "Warga, kesehatan, dan kualitas hidup",
-        "explanation": "住民 adalah orang yang tinggal di suatu wilayah. 住宅 menunjuk pada rumah atau bangunan tempat tinggal. 収穫 biasanya dipakai untuk hasil panen. 新鮮 berarti segar, sedangkan 睡眠 adalah tidur sebagai kebutuhan tubuh.",
+        "explanation": "住民（じゅうみん／penduduk; warga setempat） adalah orang yang tinggal di suatu wilayah. 住宅（じゅうたく／rumah tinggal; perumahan） menunjuk pada rumah atau bangunan tempat tinggal. 収穫（しゅうかく／panen; hasil panen） biasanya dipakai untuk hasil panen. 新鮮（しんせん／segar） berarti segar, sedangkan 睡眠（すいみん／tidur; waktu tidur） adalah tidur sebagai kebutuhan tubuh.",
         "focusWords": [
           "住民",
           "住宅",
@@ -13719,11 +13719,11 @@
         "usageNotes": [
           {
             "title": "診察",
-            "text": "診察 adalah pemeriksaan yang dilakukan tenaga medis. 診断 lebih menekankan penentuan penyakit atau kondisi."
+            "text": "診察（しんさつ／memeriksa pasien） adalah pemeriksaan yang dilakukan tenaga medis. 診断（しんだん／diagnosis; penentuan kondisi medis） lebih menekankan penentuan penyakit atau kondisi."
           },
           {
             "title": "神経",
-            "text": "神経 berarti saraf dan juga dapat dipakai dalam ungkapan yang berkaitan dengan kepekaan."
+            "text": "神経（しんけい／saraf; kepekaan） berarti saraf dan juga dapat dipakai dalam ungkapan yang berkaitan dengan kepekaan."
           }
         ],
         "sentencePatterns": [
@@ -13737,7 +13737,7 @@
       },
       {
         "title": "Pendidikan, bimbingan, dan masa depan",
-        "explanation": "Kosakata ini sering muncul dalam pembahasan sekolah, universitas, dan rencana masa depan. 進学 berarti melanjutkan pendidikan ke jenjang yang lebih tinggi.",
+        "explanation": "Kosakata ini sering muncul dalam pembahasan sekolah, universitas, dan rencana masa depan. 進学（しんがく／melanjutkan pendidikan ke jenjang lebih tinggi） berarti melanjutkan pendidikan ke jenjang yang lebih tinggi.",
         "focusWords": [
           "進学する",
           "奨学金",
@@ -13799,11 +13799,11 @@
         "usageNotes": [
           {
             "title": "進学",
-            "text": "進学 adalah melanjutkan ke jenjang pendidikan berikutnya, bukan sekadar pindah sekolah."
+            "text": "進学（しんがく／melanjutkan pendidikan ke jenjang lebih tinggi） adalah melanjutkan ke jenjang pendidikan berikutnya, bukan sekadar pindah sekolah."
           },
           {
             "title": "推薦",
-            "text": "推薦 berarti rekomendasi. 推薦する digunakan ketika merekomendasikan seseorang atau sesuatu."
+            "text": "推薦（すいせん／merekomendasikan） berarti rekomendasi. 推薦する（すいせんする／merekomendasikan） digunakan ketika merekomendasikan seseorang atau sesuatu."
           }
         ],
         "sentencePatterns": [
@@ -13862,11 +13862,11 @@
         "usageNotes": [
           {
             "title": "食品 dan 食料",
-            "text": "食品 adalah produk atau bahan pangan sebagai barang konsumsi. 食料 lebih menekankan makanan sebagai persediaan atau kebutuhan pangan."
+            "text": "食品（しょくひん／bahan makanan; produk pangan） adalah produk atau bahan pangan sebagai barang konsumsi. 食料（しょくりょう／bahan pangan; persediaan makanan） lebih menekankan makanan sebagai persediaan atau kebutuhan pangan."
           },
           {
             "title": "食物",
-            "text": "食物 berarti makanan atau zat yang dimakan secara umum."
+            "text": "食物（しょくもつ／makanan; bahan pangan） berarti makanan atau zat yang dimakan secara umum."
           }
         ],
         "sentencePatterns": [
@@ -13922,11 +13922,11 @@
         "usageNotes": [
           {
             "title": "住民 dan 住宅",
-            "text": "住民 menunjuk orang yang tinggal di suatu wilayah. 住宅 menunjuk bangunan atau hunian tempat mereka tinggal."
+            "text": "住民（じゅうみん／penduduk; warga setempat） menunjuk orang yang tinggal di suatu wilayah. 住宅（じゅうたく／rumah tinggal; perumahan） menunjuk bangunan atau hunian tempat mereka tinggal."
           },
           {
             "title": "宿泊",
-            "text": "宿泊 berarti menginap atau tinggal sementara di tempat penginapan."
+            "text": "宿泊（しゅくはく／menginap） berarti menginap atau tinggal sementara di tempat penginapan."
           }
         ],
         "sentencePatterns": [
@@ -13998,11 +13998,11 @@
         "usageNotes": [
           {
             "title": "信用 dan 信頼",
-            "text": "信用 sering berhubungan dengan kredibilitas atau keandalan. 信頼 lebih menekankan rasa percaya yang diberikan kepada seseorang atau organisasi."
+            "text": "信用（しんよう／memercayai） sering berhubungan dengan kredibilitas atau keandalan. 信頼（しんらい／memercayai; menaruh kepercayaan） lebih menekankan rasa percaya yang diberikan kepada seseorang atau organisasi."
           },
           {
             "title": "親友",
-            "text": "親友 adalah teman yang sangat dekat atau sahabat karib."
+            "text": "親友（しんゆう／teman dekat; sahabat karib） adalah teman yang sangat dekat atau sahabat karib."
           }
         ],
         "sentencePatterns": [
@@ -14085,7 +14085,7 @@
           },
           {
             "title": "次第",
-            "text": "次第 dapat berarti urutan atau keadaan; N次第で berarti bergantung pada N, sedangkan batang bentuk-ます + 次第 berarti segera setelah tindakan selesai."
+            "text": "次第（しだい／urutan; perkembangan/keadaan atau alasan suatu hal; bergantung pada... (N次第); segera setelah... (bentuk-ます tanpa ます + 次第)） dapat berarti urutan atau keadaan; N次第（しだい／urutan; perkembangan/keadaan atau alasan suatu hal; bergantung pada... (N次第); segera setelah... (bentuk-ます tanpa ます + 次第)）で berarti bergantung pada N, sedangkan batang bentuk-ます + 次第（しだい／urutan; perkembangan/keadaan atau alasan suatu hal; bergantung pada... (N次第); segera setelah... (bentuk-ます tanpa ます + 次第)） berarti segera setelah tindakan selesai."
           }
         ],
         "sentencePatterns": [
@@ -14349,7 +14349,7 @@
       },
       {
         "title": "Lingkungan dan kehidupan",
-        "explanation": "生物 berarti makhluk hidup, sedangkan 生命 menekankan kehidupan atau nyawa. 絶滅 berarti kepunahan suatu jenis makhluk hidup. 節約 adalah tindakan menghemat, sementara 清潔 menggambarkan keadaan bersih dan higienis.",
+        "explanation": "生物（せいぶつ／makhluk hidup; organisme） berarti makhluk hidup, sedangkan 生命（せいめい／kehidupan; nyawa） menekankan kehidupan atau nyawa. 絶滅（ぜつめつ／menjadi punah; memusnahkan） berarti kepunahan suatu jenis makhluk hidup. 節約（せつやく／menghemat） adalah tindakan menghemat, sementara 清潔（せいけつ／bersih; higienis） menggambarkan keadaan bersih dan higienis.",
         "focusWords": [
           "生物",
           "絶滅する",
@@ -14461,11 +14461,11 @@
         "usageNotes": [
           {
             "title": "鋭い",
-            "text": "鋭い dapat menggambarkan benda tajam, tetapi juga pendapat, pengamatan, atau pertanyaan yang tepat."
+            "text": "鋭い（するどい／tajam; peka） dapat menggambarkan benda tajam, tetapi juga pendapat, pengamatan, atau pertanyaan yang tepat."
           },
           {
             "title": "精神",
-            "text": "精神 berkaitan dengan pikiran atau kondisi mental, berbeda dari 体 yang menunjuk tubuh."
+            "text": "精神（せいしん／pikiran; semangat; jiwa） berkaitan dengan pikiran atau kondisi mental, berbeda dari 体（からだ／tubuh） yang menunjuk tubuh."
           }
         ],
         "sentencePatterns": [
@@ -14479,7 +14479,7 @@
       },
       {
         "title": "Pemerintahan, masyarakat, dan aturan",
-        "explanation": "Kosakata ini muncul dalam bacaan sosial dan berita. 政府 berarti pemerintah, 世間 berarti masyarakat umum atau pandangan publik, sedangkan 全国 berarti seluruh negeri.",
+        "explanation": "Kosakata ini muncul dalam bacaan sosial dan berita. 政府（せいふ／pemerintah） berarti pemerintah, 世間（せけん／masyarakat; dunia umum） berarti masyarakat umum atau pandangan publik, sedangkan 全国（ぜんこく／seluruh negeri; nasional） berarti seluruh negeri.",
         "focusWords": [
           "政府",
           "世間",
@@ -14533,11 +14533,11 @@
         "usageNotes": [
           {
             "title": "全国",
-            "text": "全国 berarti seluruh wilayah negara."
+            "text": "全国（ぜんこく／seluruh negeri; nasional） berarti seluruh wilayah negara."
           },
           {
             "title": "世間",
-            "text": "世間 dapat berarti masyarakat secara umum atau pandangan publik."
+            "text": "世間（せけん／masyarakat; dunia umum） dapat berarti masyarakat secara umum atau pandangan publik."
           }
         ],
         "sentencePatterns": [
@@ -14684,11 +14684,11 @@
         "usageNotes": [
           {
             "title": "備える",
-            "text": "備える dapat berarti mempersiapkan sesuatu atau memiliki suatu fasilitas."
+            "text": "備える（そなえる／menyiapkan; melengkapi; memiliki） dapat berarti mempersiapkan sesuatu atau memiliki suatu fasilitas."
           },
           {
             "title": "底",
-            "text": "底 adalah bagian paling bawah atau dasar, misalnya 箱の底."
+            "text": "底（そこ／dasar; bagian bawah） adalah bagian paling bawah atau dasar, misalnya 箱（はこ／kotak）の底（そこ／dasar; bagian bawah）."
           }
         ],
         "sentencePatterns": [
@@ -14756,7 +14756,7 @@
         "usageNotes": [
           {
             "title": "注ぐ",
-            "text": "注ぐ berarti menuangkan cairan, tetapi juga mencurahkan perhatian atau usaha, misalnya 努力を注ぐ."
+            "text": "注ぐ（そそぐ／menuangkan; mencurahkan） berarti menuangkan cairan, tetapi juga mencurahkan perhatian atau usaha, misalnya 努力を注ぐ（そそぐ／menuangkan; mencurahkan）."
           },
           {
             "title": "そっと",
@@ -14822,11 +14822,11 @@
         "usageNotes": [
           {
             "title": "大半 dan 大部分",
-            "text": "Keduanya berarti sebagian besar. 大半 sering merujuk pada mayoritas atau lebih dari setengah."
+            "text": "Keduanya berarti sebagian besar. 大半（たいはん／sebagian besar; mayoritas） sering merujuk pada mayoritas atau lebih dari setengah."
           },
           {
             "title": "相当",
-            "text": "相当 dapat berarti cukup besar dalam tingkat atau kuantitas, atau sepadan dalam perbandingan."
+            "text": "相当（そうとう／cukup besar; sepadan; sesuai） dapat berarti cukup besar dalam tingkat atau kuantitas, atau sepadan dalam perbandingan."
           }
         ],
         "sentencePatterns": [
@@ -15032,7 +15032,7 @@
     "vocabLessons": [
       {
         "title": "Transportasi dan komunikasi",
-        "explanation": "通学 berarti perjalanan rutin ke sekolah, sedangkan 通行 menunjuk pada lalu lintas atau kegiatan melintas. 通過 berarti melewati suatu tempat atau tahap. 通信 digunakan untuk komunikasi atau pengiriman informasi.",
+        "explanation": "通学（つうがく／pergi-pulang ke sekolah） berarti perjalanan rutin ke sekolah, sedangkan 通行（つうこう／melintas; berjalan melalui） menunjuk pada lalu lintas atau kegiatan melintas. 通過（つうか／melewati; melintasi） berarti melewati suatu tempat atau tahap. 通信（つうしん／berkomunikasi; mengirim informasi） digunakan untuk komunikasi atau pengiriman informasi.",
         "focusWords": [
           "通学する",
           "通行する",
@@ -15098,7 +15098,7 @@
       },
       {
         "title": "Pekerjaan, peran, dan hubungan",
-        "explanation": "勤め dan 務め sama-sama dibaca つとめ, tetapi pemakaiannya berbeda. 勤め biasanya berarti pekerjaan atau tempat seseorang bekerja. 務め berarti tugas, kewajiban, atau peran yang harus dijalankan. 就く berarti mulai menempati jabatan atau pekerjaan.",
+        "explanation": "勤め（つとめ／pekerjaan; tugas; pengabdian） dan 務め（つとめ／tugas; kewajiban; peran yang dijalankan） sama-sama dibaca つとめ, tetapi pemakaiannya berbeda. 勤め（つとめ／pekerjaan; tugas; pengabdian） biasanya berarti pekerjaan atau tempat seseorang bekerja. 務め（つとめ／tugas; kewajiban; peran yang dijalankan） berarti tugas, kewajiban, atau peran yang harus dijalankan. 就く（つく／menempati posisi; mulai bekerja; belajar di bawah bimbingan） berarti mulai menempati jabatan atau pekerjaan.",
         "focusWords": [
           "勤め",
           "務め",
@@ -15217,11 +15217,11 @@
         "usageNotes": [
           {
             "title": "角",
-            "text": "Dalam daftar ini, 角 dibaca つの dan berarti tanduk. Untuk sudut atau pojok, 角 biasanya dibaca かど; bacaannya bergantung pada konteks."
+            "text": "Dalam daftar ini, 角（つの／tanduk） dibaca つの dan berarti tanduk. Untuk sudut atau pojok, 角（かど／sudut; pojok） biasanya dibaca かど; bacaannya bergantung pada konteks."
           },
           {
             "title": "翼",
-            "text": "翼 adalah sayap, terutama sayap burung atau pesawat."
+            "text": "翼（つばさ／sayap） adalah sayap, terutama sayap burung atau pesawat."
           }
         ],
         "sentencePatterns": [
@@ -15285,11 +15285,11 @@
         "usageNotes": [
           {
             "title": "解く dan 解ける",
-            "text": "解く adalah bentuk transitif: seseorang memecahkan atau melepaskan sesuatu. 解ける menunjukkan sesuatu dapat terpecahkan atau terlepas."
+            "text": "解く（とく／memecahkan; melepaskan） adalah bentuk transitif: seseorang memecahkan atau melepaskan sesuatu. 解ける（とける／terpecahkan; terlepas） menunjukkan sesuatu dapat terpecahkan atau terlepas."
           },
           {
             "title": "通り",
-            "text": "通り dapat berarti jalan, atau 'sesuai dengan' pada pola 説明書の通りに."
+            "text": "通り（とおり／jalan; sesuai dengan） dapat berarti jalan, atau 'sesuai dengan' pada pola 説明書（せつめいしょ／buku petunjuk; instruksi）の通り（とおり／jalan; sesuai dengan）に."
           }
         ],
         "sentencePatterns": [
@@ -15353,11 +15353,11 @@
         "usageNotes": [
           {
             "title": "付き合い",
-            "text": "付き合い mencakup hubungan sosial, pergaulan, atau menemani seseorang."
+            "text": "付き合い（つきあい／pergaulan; hubungan sosial） mencakup hubungan sosial, pergaulan, atau menemani seseorang."
           },
           {
             "title": "出会い",
-            "text": "出会い menekankan peristiwa atau kesempatan pertemuan."
+            "text": "出会い（であい／pertemuan; perjumpaan） menekankan peristiwa atau kesempatan pertemuan."
           }
         ],
         "sentencePatterns": [
@@ -15425,11 +15425,11 @@
         "usageNotes": [
           {
             "title": "定期",
-            "text": "定期 berarti jangka waktu tetap atau berkala. 定期券 adalah tiket transportasi berlangganan."
+            "text": "定期（ていき／jangka waktu tetap; berkala） berarti jangka waktu tetap atau berkala. 定期券（ていきけん／tiket transportasi berlangganan） adalah tiket transportasi berlangganan."
           },
           {
             "title": "停留所",
-            "text": "停留所 adalah tempat kendaraan umum berhenti, seperti halte bus atau trem."
+            "text": "停留所（ていりゅうじょ／halte; tempat pemberhentian bus/tram） adalah tempat kendaraan umum berhenti, seperti halte bus atau trem."
           }
         ],
         "sentencePatterns": [
@@ -15496,11 +15496,11 @@
         "usageNotes": [
           {
             "title": "答案",
-            "text": "答案 adalah lembar jawaban atau jawaban tertulis dalam ujian."
+            "text": "答案（とうあん／jawaban ujian; lembar jawaban） adalah lembar jawaban atau jawaban tertulis dalam ujian."
           },
           {
             "title": "投票",
-            "text": "投票 adalah tindakan memberikan suara. 投票する digunakan untuk menyatakan berpartisipasi dalam pemungutan suara."
+            "text": "投票（とうひょう／memberikan suara; memilih dalam pemungutan suara） adalah tindakan memberikan suara. 投票する（とうひょうする／memberikan suara; memilih dalam pemungutan suara） digunakan untuk menyatakan berpartisipasi dalam pemungutan suara."
           }
         ],
         "sentencePatterns": [
@@ -15563,7 +15563,7 @@
         "usageNotes": [
           {
             "title": "適する dan 適度",
-            "text": "適する berarti cocok atau sesuai untuk sesuatu. 適度 berarti kadar yang tepat atau secukupnya."
+            "text": "適する（てきする／cocok; sesuai） berarti cocok atau sesuai untuk sesuatu. 適度（てきど／secukupnya; tingkat yang sesuai） berarti kadar yang tepat atau secukupnya."
           },
           {
             "title": "できれば",
@@ -15773,7 +15773,7 @@
     "vocabLessons": [
       {
         "title": "Aktivitas dan proses kerja",
-        "explanation": "望む berarti menginginkan atau berharap. 伸ばす dapat berarti memanjangkan secara fisik maupun mengembangkan kemampuan. 計る dipakai untuk mengukur atau menakar. 話し合う berarti berdiskusi bersama, sementara 分析 adalah proses menelaah sesuatu secara sistematis.",
+        "explanation": "望む（のぞむ／menginginkan; berharap） berarti menginginkan atau berharap. 伸ばす（のばす／memanjangkan; mengembangkan; meregangkan） dapat berarti memanjangkan secara fisik maupun mengembangkan kemampuan. 計る（はかる／mengukur; menakar） dipakai untuk mengukur atau menakar. 話し合う（はなしあう／berdiskusi; membicarakan bersama） berarti berdiskusi bersama, sementara 分析（ぶんせき／analisis） adalah proses menelaah sesuatu secara sistematis.",
         "focusWords": [
           "望む",
           "伸ばす",
@@ -15831,7 +15831,7 @@
       },
       {
         "title": "Penilaian dan suasana",
-        "explanation": "否定 berarti menyangkal atau menyatakan bahwa sesuatu tidak benar. 微妙 menggambarkan perbedaan yang halus atau situasi yang sulit dinilai dengan tegas. 平等 berarti setara atau adil. 雰囲気 adalah suasana yang terasa di suatu tempat atau kelompok.",
+        "explanation": "否定（ひてい／menyangkal; menolak） berarti menyangkal atau menyatakan bahwa sesuatu tidak benar. 微妙（びみょう／halus; samar; sulit dibedakan） menggambarkan perbedaan yang halus atau situasi yang sulit dinilai dengan tegas. 平等（びょうどう／kesetaraan; keadilan） berarti setara atau adil. 雰囲気（ふんいき／suasana; atmosfer） adalah suasana yang terasa di suatu tempat atau kelompok.",
         "focusWords": [
           "否定する",
           "微妙",
@@ -15943,11 +15943,11 @@
         "usageNotes": [
           {
             "title": "放す dan 離す",
-            "text": "放す berarti melepaskan sesuatu yang sedang dipegang atau ditahan. 離す berarti menjauhkan atau memisahkan dua hal."
+            "text": "放す（はなす／melepaskan; membebaskan） berarti melepaskan sesuatu yang sedang dipegang atau ditahan. 離す（はなす／memisahkan; menjauhkan） berarti menjauhkan atau memisahkan dua hal."
           },
           {
             "title": "離れる",
-            "text": "離れる adalah bentuk intransitif: sesuatu atau seseorang menjauh atau terpisah."
+            "text": "離れる（はなれる／terpisah; menjauh; meninggalkan） adalah bentuk intransitif: sesuatu atau seseorang menjauh atau terpisah."
           }
         ],
         "sentencePatterns": [
@@ -16019,11 +16019,11 @@
         "usageNotes": [
           {
             "title": "省く",
-            "text": "省く berarti menghilangkan atau tidak menyertakan bagian tertentu untuk mempersingkat."
+            "text": "省く（はぶく／menghilangkan; meniadakan; menyingkat） berarti menghilangkan atau tidak menyertakan bagian tertentu untuk mempersingkat."
           },
           {
             "title": "含む",
-            "text": "含む berarti mencakup atau mengandung. Bentuk 含まれる digunakan ketika sesuatu termasuk di dalamnya."
+            "text": "含む（ふくむ／mencakup; mengandung） berarti mencakup atau mengandung. Bentuk 含まれる（ふくまれる／termasuk; terkandung） digunakan ketika sesuatu termasuk di dalamnya."
           }
         ],
         "sentencePatterns": [
@@ -16094,11 +16094,11 @@
         "usageNotes": [
           {
             "title": "等しい",
-            "text": "等しい berarti sama atau setara, dan sering dipakai dalam perbandingan ukuran atau nilai."
+            "text": "等しい（ひとしい／sama; setara） berarti sama atau setara, dan sering dipakai dalam perbandingan ukuran atau nilai."
           },
           {
             "title": "不利",
-            "text": "不利 berarti berada pada posisi yang kurang menguntungkan. Lawan katanya adalah 有利."
+            "text": "不利（ふり／tidak menguntungkan; kurang menguntungkan） berarti berada pada posisi yang kurang menguntungkan. Lawan katanya adalah 有利（ゆうり／menguntungkan; memiliki keuntungan）."
           }
         ],
         "sentencePatterns": [
@@ -16166,11 +16166,11 @@
         "usageNotes": [
           {
             "title": "場面 dan 場",
-            "text": "場面 adalah adegan atau situasi tertentu. 場 berarti tempat, lokasi, atau kesempatan secara umum."
+            "text": "場面（ばめん／adegan; situasi） adalah adegan atau situasi tertentu. 場（ば／tempat; lokasi; kesempatan） berarti tempat, lokasi, atau kesempatan secara umum."
           },
           {
             "title": "風景 dan 雰囲気",
-            "text": "風景 adalah pemandangan yang terlihat. 雰囲気 adalah suasana atau kesan yang dirasakan."
+            "text": "風景（ふうけい／pemandangan; lanskap） adalah pemandangan yang terlihat. 雰囲気（ふんいき／suasana; atmosfer） adalah suasana atau kesan yang dirasakan."
           }
         ],
         "sentencePatterns": [
@@ -16238,11 +16238,11 @@
         "usageNotes": [
           {
             "title": "働き",
-            "text": "働き adalah nomina yang berarti fungsi atau kinerja, selain makna pekerjaan."
+            "text": "働き（はたらき／pekerjaan; fungsi; kinerja） adalah nomina yang berarti fungsi atau kinerja, selain makna pekerjaan."
           },
           {
             "title": "不正",
-            "text": "不正 berarti tindakan yang tidak sah atau curang."
+            "text": "不正（ふせい／ketidakadilan; kecurangan） berarti tindakan yang tidak sah atau curang."
           }
         ],
         "sentencePatterns": [
@@ -16305,7 +16305,7 @@
           },
           {
             "title": "びっくり",
-            "text": "びっくり digunakan untuk reaksi terkejut. Bentuk umum: びっくりする."
+            "text": "びっくり（びっくり／terkejut） digunakan untuk reaksi terkejut. Bentuk umum: びっくり（びっくり／terkejut）する."
           }
         ],
         "sentencePatterns": [
@@ -16511,7 +16511,7 @@
     "vocabLessons": [
       {
         "title": "Hubungan, tanggung jawab, dan peran",
-        "explanation": "任せる berarti mempercayakan pekerjaan atau keputusan kepada orang lain. 味方 adalah pihak yang mendukung. 守る dapat berarti melindungi maupun mematuhi aturan. 雇う berarti mempekerjakan seseorang.",
+        "explanation": "任せる（まかせる／mempercayakan; menyerahkan kepada） berarti mempercayakan pekerjaan atau keputusan kepada orang lain. 味方（みかた／pihak yang mendukung; sekutu） adalah pihak yang mendukung. 守る（まもる／melindungi; mematuhi; menjaga） dapat berarti melindungi maupun mematuhi aturan. 雇う（やとう／mempekerjakan; mengangkat sebagai pegawai） berarti mempekerjakan seseorang.",
         "focusWords": [
           "任せる",
           "味方",
@@ -16565,7 +16565,7 @@
       },
       {
         "title": "Nuansa dan penekanan",
-        "explanation": "まさか menunjukkan keterkejutan atau ketidakpercayaan terhadap sesuatu yang tidak disangka. ますます berarti semakin meningkat. 滅多に biasanya dipakai bersama bentuk negatif untuk menyatakan sesuatu yang jarang terjadi. 要するに merangkum inti penjelasan.",
+        "explanation": "まさか menunjukkan keterkejutan atau ketidakpercayaan terhadap sesuatu yang tidak disangka. ますます berarti semakin meningkat. 滅多に（めったに／jarang (biasanya dengan bentuk negatif)） biasanya dipakai bersama bentuk negatif untuk menyatakan sesuatu yang jarang terjadi. 要するに（ようするに／singkatnya; dengan kata lain） merangkum inti penjelasan.",
         "focusWords": [
           "まさか",
           "ますます",
@@ -16684,11 +16684,11 @@
         "usageNotes": [
           {
             "title": "向く dan 向ける",
-            "text": "向く adalah intransitif: sesuatu menghadap atau cocok. 向ける adalah transitif: seseorang mengarahkan sesuatu."
+            "text": "向く（むく／menghadap; cocok untuk） adalah intransitif: sesuatu menghadap atau cocok. 向ける（むける／mengarah ke; mengarahkan） adalah transitif: seseorang mengarahkan sesuatu."
           },
           {
             "title": "向かい",
-            "text": "向かい menunjuk tempat yang berada tepat di seberang."
+            "text": "向かい（むかい／seberang; sisi yang berhadapan） menunjuk tempat yang berada tepat di seberang."
           }
         ],
         "sentencePatterns": [
@@ -16755,11 +16755,11 @@
         "usageNotes": [
           {
             "title": "優秀 dan 有能",
-            "text": "優秀 menekankan kualitas atau prestasi yang sangat baik. 有能 menekankan kemampuan untuk melakukan tugas dengan cakap."
+            "text": "優秀（ゆうしゅう／unggul; sangat baik; berprestasi） menekankan kualitas atau prestasi yang sangat baik. 有能（ゆうのう／cakap; kompeten; mampu） menekankan kemampuan untuk melakukan tugas dengan cakap."
           },
           {
             "title": "優勝",
-            "text": "優勝 berarti menjadi juara atau memenangkan kejuaraan."
+            "text": "優勝（ゆうしょう／menjadi juara; memenangkan kejuaraan） berarti menjadi juara atau memenangkan kejuaraan."
           }
         ],
         "sentencePatterns": [
@@ -16827,7 +16827,7 @@
         "usageNotes": [
           {
             "title": "万一 dan もしも",
-            "text": "Keduanya dapat menyatakan pengandaian, tetapi 万一 lebih menekankan kemungkinan yang jarang atau keadaan darurat."
+            "text": "Keduanya dapat menyatakan pengandaian, tetapi 万一（まんいち／kalau-kalau; seandainya terjadi sesuatu） lebih menekankan kemungkinan yang jarang atau keadaan darurat."
           },
           {
             "title": "やがて",
@@ -16899,11 +16899,11 @@
         "usageNotes": [
           {
             "title": "命じる dan 命令",
-            "text": "命じる adalah kata kerja 'memerintahkan'. 命令 adalah nomina 'perintah'."
+            "text": "命じる（めいじる／memerintahkan; menugaskan） adalah kata kerja 'memerintahkan'. 命令（めいれい／memerintah; memberikan instruksi） adalah nomina 'perintah'."
           },
           {
             "title": "用いる dan 使う",
-            "text": "用いる berarti menggunakan dan bernuansa lebih formal daripada 使う."
+            "text": "用いる（もちいる／menggunakan; memanfaatkan） berarti menggunakan dan bernuansa lebih formal daripada 使う（つかう／menggunakan）."
           }
         ],
         "sentencePatterns": [
@@ -16975,11 +16975,11 @@
         "usageNotes": [
           {
             "title": "要素 dan 要点",
-            "text": "要素 adalah unsur pembentuk sesuatu. 要点 adalah inti atau poin penting yang perlu diperhatikan."
+            "text": "要素（ようそ／unsur; elemen） adalah unsur pembentuk sesuatu. 要点（ようてん／inti; poin penting） adalah inti atau poin penting yang perlu diperhatikan."
           },
           {
             "title": "物音",
-            "text": "物音 adalah bunyi yang terdengar dari benda atau aktivitas, sering digunakan ketika sumber suaranya belum jelas."
+            "text": "物音（ものおと／suara; bunyi yang terdengar） adalah bunyi yang terdengar dari benda atau aktivitas, sering digunakan ketika sumber suaranya belum jelas."
           }
         ],
         "sentencePatterns": [
@@ -17046,11 +17046,11 @@
         "usageNotes": [
           {
             "title": "容易",
-            "text": "容易 berarti mudah atau tidak sulit. Dalam tulisan, sering digunakan bersama に: 容易にできる."
+            "text": "容易（ようい／mudah; sederhana） berarti mudah atau tidak sulit. Dalam tulisan, sering digunakan bersama に: 容易（ようい／mudah; sederhana）にできる."
           },
           {
             "title": "有利",
-            "text": "有利 berarti memiliki keuntungan atau berada di posisi yang menguntungkan, lawan dari 不利."
+            "text": "有利（ゆうり／menguntungkan; memiliki keuntungan） berarti memiliki keuntungan atau berada di posisi yang menguntungkan, lawan dari 不利（ふり／tidak menguntungkan; kurang menguntungkan）."
           }
         ],
         "sentencePatterns": [
@@ -17256,7 +17256,7 @@
     "vocabLessons": [
       {
         "title": "Masyarakat dan pekerjaan",
-        "explanation": "議会 adalah lembaga perwakilan atau parlemen. 作業 adalah pekerjaan atau proses untuk menyelesaikan sesuatu. 作物 berarti tanaman hasil pertanian. 差別 berarti perlakuan tidak adil terhadap orang atau kelompok.",
+        "explanation": "議会（ぎかい／parlemen; dewan perwakilan） adalah lembaga perwakilan atau parlemen. 作業（さぎょう／melakukan pekerjaan; mengerjakan tugas） adalah pekerjaan atau proses untuk menyelesaikan sesuatu. 作物（さくもつ／hasil pertanian; tanaman pangan） berarti tanaman hasil pertanian. 差別（さべつ／mendiskriminasi; memperlakukan secara tidak adil） berarti perlakuan tidak adil terhadap orang atau kelompok.",
         "focusWords": [
           "議会",
           "作業する",
@@ -17326,7 +17326,7 @@
       },
       {
         "title": "Budaya dan kebiasaan",
-        "explanation": "作曲 berarti menggubah musik. 食卓 adalah meja makan, sedangkan 食物 berarti makanan atau bahan pangan secara umum. 作法 menunjuk pada tata krama atau cara melakukan sesuatu dengan sopan.",
+        "explanation": "作曲（さっきょく／menggubah musik） berarti menggubah musik. 食卓（しょくたく／meja makan） adalah meja makan, sedangkan 食物（しょくもつ／makanan; bahan pangan） berarti makanan atau bahan pangan secara umum. 作法（さほう／tata krama; sopan santun） menunjuk pada tata krama atau cara melakukan sesuatu dengan sopan.",
         "focusWords": [
           "作曲する",
           "食卓",
@@ -17421,11 +17421,11 @@
         "usageNotes": [
           {
             "title": "差別",
-            "text": "差別 berarti membedakan atau memperlakukan secara tidak adil. Dalam konteks sosial, kata ini biasanya memiliki konotasi negatif."
+            "text": "差別（さべつ／mendiskriminasi; memperlakukan secara tidak adil） berarti membedakan atau memperlakukan secara tidak adil. Dalam konteks sosial, kata ini biasanya memiliki konotasi negatif."
           },
           {
             "title": "支配",
-            "text": "支配 berarti menguasai atau mengendalikan."
+            "text": "支配（しはい／menguasai; mengendalikan） berarti menguasai atau mengendalikan."
           }
         ],
         "sentencePatterns": [
@@ -17501,11 +17501,11 @@
         "usageNotes": [
           {
             "title": "作物",
-            "text": "作物 berarti tanaman yang dibudidayakan untuk dipanen, bukan tanaman liar secara umum."
+            "text": "作物（さくもつ／hasil pertanian; tanaman pangan） berarti tanaman yang dibudidayakan untuk dipanen, bukan tanaman liar secara umum."
           },
           {
             "title": "霜",
-            "text": "霜 adalah embun beku yang terbentuk di permukaan benda saat suhu sangat rendah."
+            "text": "霜（しも／embun beku; bunga es） adalah embun beku yang terbentuk di permukaan benda saat suhu sangat rendah."
           }
         ],
         "sentencePatterns": [
@@ -17585,11 +17585,11 @@
         "usageNotes": [
           {
             "title": "作曲",
-            "text": "作曲 berarti menciptakan atau menggubah musik. Orang yang melakukan kegiatan ini disebut 作曲家."
+            "text": "作曲（さっきょく／menggubah musik） berarti menciptakan atau menggubah musik. Orang yang melakukan kegiatan ini disebut 作曲家（さっきょくか／komposer）."
           },
           {
             "title": "章 dan 書物",
-            "text": "章 adalah bab dalam buku. 書物 berarti buku atau karya tulis secara umum."
+            "text": "章（しょう／bab; bagian buku） adalah bab dalam buku. 書物（しょもつ／buku; karya tulis） berarti buku atau karya tulis secara umum."
           }
         ],
         "sentencePatterns": [
@@ -17657,11 +17657,11 @@
         "usageNotes": [
           {
             "title": "経つ",
-            "text": "経つ digunakan untuk menyatakan waktu berlalu, misalnya 三年が経つ."
+            "text": "経つ（たつ／berlalu; melewati (waktu)） digunakan untuk menyatakan waktu berlalu, misalnya 三年が経つ（たつ／berlalu; melewati (waktu)）."
           },
           {
             "title": "達する",
-            "text": "達する berarti mencapai batas, tingkat, atau tujuan tertentu."
+            "text": "達する（たっする／mencapai; sampai pada） berarti mencapai batas, tingkat, atau tujuan tertentu."
           }
         ],
         "sentencePatterns": [
@@ -17720,11 +17720,11 @@
         "usageNotes": [
           {
             "title": "作法",
-            "text": "作法 adalah tata krama atau cara melakukan sesuatu sesuai aturan kesopanan."
+            "text": "作法（さほう／tata krama; sopan santun） adalah tata krama atau cara melakukan sesuatu sesuai aturan kesopanan."
           },
           {
             "title": "恩",
-            "text": "恩 berarti kebaikan atau bantuan yang diterima dari orang lain."
+            "text": "恩（おん／kebaikan; bantuan yang diterima） berarti kebaikan atau bantuan yang diterima dari orang lain."
           }
         ],
         "sentencePatterns": [
