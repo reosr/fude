@@ -430,7 +430,7 @@ export default function Home() {
               <h2 className="text-2xl md:text-3xl font-bold text-[#EAE6DD]">{currentGroup?.title}</h2>
               <p className="text-[#A3A099] text-sm mt-1">
                 {selectedGroupId === "n3"
-                  ? "Bab N3 dimulai dari 1. Semua bab dibuka sementara untuk pengecekan materi; progresnya terpisah."
+                  ? `${babsToShow.length} bab tersedia. Nomor bab N3 dimulai dari 1. Semua bab dibuka sementara untuk pengecekan materi; progresnya terpisah.`
                   : currentGroup?.subtitle}
               </p>
             </div>
@@ -848,6 +848,7 @@ export default function Home() {
           {babData.grammar && babData.grammar.length > 0 && (
             <div className="space-y-4">
               <h4 className="font-bold text-lg text-[#EAE6DD]">Pola Tata Bahasa</h4>
+              {babData.level === "N3" && (<div className="rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-4 py-3 text-xs leading-6 text-[#EAE6DD]"><p className="font-bold text-[#D6AD4F]">Kenapa rumus ini termasuk N3?</p><p className="mt-1">Bentuk kamus, bentuk-て／-た／-ない, dan partikel dasar memang berasal dari fondasi N5–N4. Pada level N3, fokus belajarnya adalah fungsi pola yang menempel pada bentuk tersebut: nuansa, hubungan antarklausa, batasan, konsesi, dugaan, serta konteks formal. Jadi penggunaan bentuk dasar bukan berarti pola N3 ini mengulang pelajaran pemula.</p></div>)}
               <div className="rounded-lg border border-[#44413D] bg-[#262523]/70 px-4 py-3 text-xs leading-6 text-[#C7C1B5]">
                 <p><span className="font-bold text-[#D6AD4F]">Cara membaca rumus:</span> bagian di dalam [kurung siku] adalah tempat untuk memasukkan kata atau frasa yang sesuai. Tanda + berarti disambungkan, ／ berarti pilihan bentuk, dan → menunjukkan perubahan bentuk kata sebelum pola dipakai. Istilah seperti bentuk kamus, bentuk-ない, bentuk-た, dan batang bentuk-ます menunjukkan bentuk kata kerja yang harus disiapkan terlebih dahulu.</p>
                 <p className="mt-1"><span className="font-bold text-[#D6AD4F]">Cara menyusun kalimat lengkap:</span> rumus menunjukkan bagian yang langsung menempel pada pola bunpou. Setelah itu, tambahkan topik/subjek, partikel, waktu, tempat, atau objek sesuai fungsi kalimat; urutannya dapat berbeda menurut pola.</p>

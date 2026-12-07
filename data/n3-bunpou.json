@@ -213,7 +213,8 @@
             "kanji": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみたところ、<ruby>思<rt>おも</rt></ruby>ったより<ruby>操作<rt>そうさ</rt></ruby>が<ruby>簡単<rt>かんたん</rt></ruby>だった。",
             "id": "Setelah mencobanya langsung, ternyata pengoperasiannya lebih mudah daripada yang saya kira."
           }
-        ]
+        ],
+        "n3Focus": "Fokus N3: Vたところ、... melaporkan hasil atau temuan yang langsung diketahui setelah suatu tindakan. Ini berbeda dari bentuk N4 Vたところです yang menandai bahwa tindakan baru saja selesai."
       },
       {
         "level": "N3",
@@ -431,7 +432,8 @@
             "kanji": "<ruby>交通事故<rt>こうつうじこ</rt></ruby>があったため、バスの<ruby>到着<rt>とうちゃく</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れた。",
             "id": "Karena terjadi kecelakaan lalu lintas, kedatangan bus terlambat."
           }
-        ]
+        ],
+        "n3Focus": "Fokus N3: pola ini menyatakan sebab atau alasan ('karena/akibat ...'). Bentuk N4 V辞書形／Nのために yang sudah dipelajari menyatakan tujuan ('untuk/demi ...'); perhatikan bentuk dan hubungan maknanya."
       },
       {
         "level": "N3",
@@ -599,7 +601,8 @@
             "kanji": "これからも<ruby>外国人観光客<rt>がいこくじんかんこうきゃく</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>えていくでしょう。",
             "id": "Jumlah wisatawan asing mungkin akan terus bertambah mulai sekarang."
           }
-        ]
+        ],
+        "n3Focus": "Fokus N3: てくる／ていく di sini menggambarkan perubahan yang berkembang menuju masa kini atau berlanjut ke masa depan. Jangan tertukar dengan pola N4 Vて来ます, yaitu pergi melakukan sesuatu lalu kembali."
       },
       {
         "level": "N3",
@@ -725,7 +728,8 @@
             "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>家賃<rt>やちん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなるばかりだ。",
             "id": "Di wilayah ini, harga sewa rumah terus meningkat saja."
           }
-        ]
+        ],
+        "n3Focus": "Fokus N3: V辞書形 + ばかりだ menyatakan perubahan yang terus bergerak ke satu arah, sering kali memburuk atau meningkat. Ini bukan Vた + ばかりです (N4), yang berarti baru saja melakukan sesuatu."
       },
       {
         "level": "N3",
@@ -1645,7 +1649,8 @@
             "kanji": "<ruby>忘<rt>わす</rt></ruby>れようとしても、<ruby>忘<rt>わす</rt></ruby>れられない。",
             "id": "Sekalipun berusaha melupakan, tetap tidak bisa dilupakan."
           }
-        ]
+        ],
+        "n3Focus": "Fokus N3: bentuk volisional N4 dipakai sebagai fondasi, tetapi ～ようとする di sini menyatakan usaha atau tindakan yang hendak dimulai ('mencoba/berusaha ...'), bukan ajakan atau keputusan spontan."
       },
       {
         "level": "N3",
@@ -2959,7 +2964,8 @@
             "kanji": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>たずに<ruby>出<rt>で</rt></ruby>かけて、<ruby>雨<rt>あめ</rt></ruby>に<ruby>濡<rt>ぬ</rt></ruby>れてしまった。",
             "id": "Saya pergi tanpa membawa payung, lalu kehujanan."
           }
-        ]
+        ],
+        "n3Focus": "Fokus N3: ずに adalah bentuk yang lebih formal atau tertulis untuk menyatakan 'tanpa melakukan ...'. Dasar negasinya sudah dikenal dari N4, tetapi bentuk sambung dan konteks pemakaiannya perlu dikenali pada bacaan yang lebih kompleks."
       },
       {
         "level": "N3",
@@ -4991,7 +4997,8 @@
             "kanji": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>たずに<ruby>出<rt>で</rt></ruby>かけて、<ruby>雨<rt>あめ</rt></ruby>にぬれるところだった。",
             "id": "Saya hampir kehujanan karena pergi tanpa membawa payung."
           }
-        ]
+        ],
+        "n3Focus": "Fokus N3: ところだった menyatakan sesuatu yang hampir terjadi tetapi akhirnya tidak terjadi. Ini berbeda dari pola N4 V辞書形／Vている／Vた + ところです yang menunjukkan tahap waktu suatu tindakan."
       },
       {
         "level": "N3",
@@ -7438,7 +7445,8 @@
             "kanji": "<ruby>子供<rt>こども</rt></ruby>でありながらも、<ruby>彼<rt>かれ</rt></ruby>は<ruby>大人<rt>おとな</rt></ruby>のように<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いている。",
             "id": "Walaupun masih anak-anak, dia bersikap tenang seperti orang dewasa."
           }
-        ]
+        ],
+        "n3Focus": "Fokus N3: ながらも menyatakan pertentangan atau konsesi ('meskipun ... tetap ...'). Pola N4 ながら yang berarti 'sambil melakukan dua kegiatan' bukan makna yang sedang dipelajari di sini."
       },
       {
         "level": "N3",
@@ -7517,7 +7525,8 @@
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>メールを<ruby>送<rt>おく</rt></ruby>ったつもりだったが、<ruby>送信<rt>そうしん</rt></ruby>できていなかった。",
             "id": "Saya mengira sudah mengirim email kemarin, tetapi ternyata email itu belum terkirim."
           }
-        ]
+        ],
+        "n3Focus": "Fokus N3: bukan mengulang V kamus／Vない + つもりです (niat N4). Materi ini menekankan anggapan bahwa tindakan sudah dilakukan (Vたつもりだった) dan maksud atau sikap saat melakukan sesuatu (Nのつもりで)."
       },
       {
         "level": "N3",
