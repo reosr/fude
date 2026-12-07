@@ -1239,6 +1239,104 @@
           "につれて"
         ],
         "explanation": "母の代わりに berarti 'menggantikan ibu'. Untuk kata benda, pola ini menggunakan の代わりに."
+      },
+      {
+        "id": "b55-g18",
+        "type": "grammar",
+        "question": "はもちろん menyatakan bahwa hal pertama sudah dianggap wajar, lalu menambahkan hal lain. Lengkapi kalimat berikut.",
+        "sentence": "彼女は英語（ ___ ）、中国語も話せる。",
+        "answer": "はもちろん",
+        "options": [
+          "はもちろん",
+          "に限って",
+          "を問わず",
+          "に先立って"
+        ],
+        "explanation": "Kata benda + はもちろん、...も digunakan ketika hal pertama sudah dianggap pasti, lalu pembicara menambahkan hal lain yang juga berlaku."
+      },
+      {
+        "id": "b55-g19",
+        "type": "grammar",
+        "question": "どころか membantah perkiraan dan menunjukkan kenyataan yang justru berlawanan atau lebih kuat. Lengkapi kalimat berikut.",
+        "sentence": "彼は謝る（ ___ ）、私のほうを責め始めた。",
+        "answer": "どころか",
+        "options": [
+          "どころか",
+          "どころではない",
+          "というより",
+          "ばかりでなく"
+        ],
+        "explanation": "謝るどころか berarti 'bukannya meminta maaf, malah ...'. Pola ini menegaskan kenyataan yang jauh berbeda dari yang diperkirakan."
+      },
+      {
+        "id": "b55-g20",
+        "type": "grammar",
+        "question": "というより dipakai untuk mengoreksi atau memilih ungkapan yang lebih tepat. Lengkapi kalimat berikut.",
+        "sentence": "彼は怒っている（ ___ ）、困っているようだ。",
+        "answer": "というより",
+        "options": [
+          "というより",
+          "からこそ",
+          "どころか",
+          "代わりに"
+        ],
+        "explanation": "～というより berarti 'daripada mengatakan ..., lebih tepat ...'. Pembicara mengoreksi kesan pertama: bukan marah, melainkan tampak kebingungan."
+      },
+      {
+        "id": "b55-g21",
+        "type": "grammar",
+        "question": "くらいなら menyatakan bahwa daripada melakukan sesuatu yang sangat tidak diinginkan, lebih baik memilih tindakan lain. Lengkapi kalimat berikut.",
+        "sentence": "そんな仕事を引き受ける（ ___ ）、断ったほうがいい。",
+        "answer": "くらいなら",
+        "options": [
+          "くらいなら",
+          "に限る",
+          "に限って",
+          "に際して"
+        ],
+        "explanation": "Kata kerja bentuk kamus + くらいなら membandingkan dua pilihan dan menyatakan bahwa pilihan kedua lebih baik daripada melakukan hal pertama yang tidak diinginkan."
+      },
+      {
+        "id": "b55-g22",
+        "type": "grammar",
+        "question": "に限って dapat menyatakan bahwa sesuatu justru terjadi pada waktu／orang tertentu, sering kali di luar dugaan. Lengkapi kalimat berikut.",
+        "sentence": "普段は遅れない彼が、今日（ ___ ）遅刻した。",
+        "answer": "に限って",
+        "options": [
+          "に限って",
+          "に限る",
+          "を問わず",
+          "にあたって"
+        ],
+        "explanation": "今日に限って berarti 'justru hari ini'. Pola ini sering dipakai untuk menyoroti kejadian khusus yang terasa ironis atau tidak biasa."
+      },
+      {
+        "id": "b55-g23",
+        "type": "grammar",
+        "question": "にかけては dipakai untuk menonjolkan kemampuan atau keunggulan seseorang dalam bidang tertentu. Lengkapi kalimat berikut.",
+        "sentence": "料理の腕（ ___ ）、彼にかなう人はいない。",
+        "answer": "にかけては",
+        "options": [
+          "にかけては",
+          "に対して",
+          "に関して",
+          "を中心に"
+        ],
+        "explanation": "Kata benda yang menyatakan bidang／kemampuan + にかけては berarti 'kalau menyangkut ...'. Pola ini sering dipakai untuk menyatakan keunggulan seseorang."
+      },
+      {
+        "id": "b55-g24",
+        "type": "grammar",
+        "question": "にあたって menekankan saat memulai／menghadapi kegiatan penting, sering dengan persiapan. Lengkapi kalimat berikut.",
+        "sentence": "新しい事業を始める（ ___ ）、計画を十分に見直した。",
+        "answer": "にあたって",
+        "options": [
+          "にあたって",
+          "にかかわらず",
+          "を問わず",
+          "どころか"
+        ],
+        "explanation": "Kata kerja bentuk kamus + にあたって dipakai ketika akan memulai atau menghadapi kegiatan penting. Kalimat ini menekankan persiapan yang dilakukan sebelum memulai usaha baru."
       }
     ]
   },
@@ -1790,30 +1888,30 @@
       {
         "id": "b58-g1",
         "type": "grammar",
-        "question": "Pilih pola untuk menyatakan kebiasaan yang sengaja ditetapkan sendiri.",
-        "sentence": "毎日、日本語のニュースを聞くことに（ ___ ）。",
-        "answer": "しています",
+        "question": "にかかわる menyatakan hubungan langsung dengan perkara yang penting atau memiliki konsekuensi besar. Lengkapi kalimat berikut.",
+        "sentence": "これは会社の信用に（ ___ ）重要な問題だ。",
+        "answer": "かかわる",
         "options": [
-          "しています",
-          "なっています",
-          "決まっています",
-          "あります"
+          "かかわる",
+          "かかわらず",
+          "関して",
+          "応じて"
         ],
-        "explanation": "ことにしている menyatakan keputusan pribadi yang terus dijalankan sebagai kebiasaan."
+        "explanation": "Kata benda + にかかわる + kata benda berarti 'yang menyangkut／berdampak pada ...'. Di sini, masalah tersebut menyangkut reputasi perusahaan."
       },
       {
         "id": "b58-g2",
         "type": "grammar",
-        "question": "Pilih pola untuk menyatakan aturan resmi yang berlaku.",
-        "sentence": "この学校では、教室で食べ物を食べないことに（ ___ ）。",
-        "answer": "なっています",
+        "question": "にこたえて menunjukkan usaha aktif untuk memenuhi harapan atau permintaan. Lengkapi kalimat berikut.",
+        "sentence": "市民の要望に（ ___ ）、市は新しい図書館を建てることにした。",
+        "answer": "こたえて",
         "options": [
-          "なっています",
-          "しています",
-          "しました",
-          "あります"
+          "こたえて",
+          "応じて",
+          "反して",
+          "代わって"
         ],
-        "explanation": "ことになっている menyatakan ketentuan atau aturan yang berlaku, bukan kebiasaan pribadi."
+        "explanation": "名詞 + にこたえて berarti 'sebagai tanggapan atas／untuk memenuhi ...'. Kalimat ini menyatakan bahwa pemerintah kota merespons permintaan warga."
       },
       {
         "id": "b58-g3",
@@ -1972,16 +2070,16 @@
       {
         "id": "b58-g14",
         "type": "grammar",
-        "question": "Pilih pola penyebab karena suatu perasaan terlalu kuat.",
-        "sentence": "うれしさの（ ___ ）、涙が出ました。",
-        "answer": "あまり",
+        "question": "～によっては menyoroti bahwa hasil dapat berbeda pada sebagian orang／situasi. Lengkapi kalimat berikut.",
+        "sentence": "人に（ ___ ）、この説明を難しいと感じるかもしれない。",
+        "answer": "よっては",
         "options": [
-          "あまり",
-          "ごと",
-          "向け",
-          "途中"
+          "よっては",
+          "よって",
+          "応じて",
+          "対して"
         ],
-        "explanation": "うれしさのあまり berarti karena terlalu bahagia sampai menangis."
+        "explanation": "人によっては berarti 'bagi sebagian orang'. Bentuk によっては menekankan adanya variasi pada kasus tertentu."
       },
       {
         "id": "b58-g15",
@@ -2150,6 +2248,34 @@
           "そろそろ"
         ],
         "explanation": "とても～ない berarti 'sama sekali tidak sanggup/tidak mungkin'. Di sini, とても memperkuat bentuk negatif 食べられない."
+      },
+      {
+        "id": "b58-g27",
+        "type": "grammar",
+        "question": "甲斐がある menyatakan bahwa usaha yang dilakukan membuahkan hasil atau terasa sepadan. Lengkapi kalimat berikut.",
+        "sentence": "毎日練習した（ ___ ）、試合で優勝できた。",
+        "answer": "かいがあって",
+        "options": [
+          "かいがあって",
+          "おそれがあって",
+          "ばかりでなく",
+          "に反して"
+        ],
+        "explanation": "V bentuk-た + 甲斐があって menyatakan bahwa usaha yang dilakukan ternyata membuahkan hasil: berkat latihan setiap hari, pembicara berhasil menjadi juara."
+      },
+      {
+        "id": "b58-g28",
+        "type": "grammar",
+        "question": "甲斐がない menyatakan bahwa usaha yang sudah dilakukan tidak membuahkan hasil dan terasa sia-sia. Lengkapi kalimat berikut.",
+        "sentence": "何度も説明したのに、理解してもらえず、説明した（ ___ ）。",
+        "answer": "かいがなかった",
+        "options": [
+          "かいがなかった",
+          "かいがあった",
+          "ことになった",
+          "ところだった"
+        ],
+        "explanation": "V bentuk-た + 甲斐がなかった menilai bahwa usaha yang sudah dilakukan tidak menghasilkan sesuatu yang diharapkan."
       }
     ]
   },
