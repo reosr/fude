@@ -893,7 +893,8 @@
             "kanji": "<ruby>疲<rt>つか</rt></ruby>れているなら、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ればいい。",
             "id": "Kalau sedang lelah, sebaiknya tidur lebih awal hari ini."
           }
-        ]
+        ],
+        "n3Focus": "Di N4, bentuk tanya どうすればいいですか digunakan untuk meminta saran. Fokus di N3 pada kartu ini adalah bentuk pernyataan Vばいい／Vなければいい untuk memberi solusi atau saran praktis kepada orang lain."
       },
       {
         "level": "N3",
@@ -2915,7 +2916,7 @@
     "bab": 3,
     "level": "N3",
     "title": "N3 Bunpou 3: Nasihat, Penilaian, dan Sudut Pandang",
-    "tips": "Bab ini membahas <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって), serta <b>pembatasan dan penegasan</b> (に限らず, に加えて, のみならず, ものの, 反面, からといって, を得ない, にすぎない, にほかならない).<br><br><b>Perhatikan perbedaan empat pola sudut pandang:</b><br>• <b>として</b> = sebagai (peran).<br>• <b>にとって</b> = bagi (penilaian dari sudut pandang seseorang).<br>• <b>に対して</b> = terhadap (arah sikap／tindakan) atau sedangkan (kontras).<br>• <b>によって</b> = tergantung, oleh, atau melalui.<br><br>～にほかならない menegaskan identitas atau alasan yang dianggap tepat; jangan tertukar dengan ～に違いない yang menyatakan dugaan kuat, atau ～にすぎない yang membatasi sesuatu sebagai “hanya”.",
+    "tips": "Bab ini membahas <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって), serta <b>pembatasan dan penegasan</b> (に限らず, に加えて, のみならず, ものの, 反面, からといって, を得ない, にすぎない, にほかならない).<br><br><b>Perhatikan perbedaan empat pola sudut pandang:</b><br>• <b>として</b> = sebagai (peran).<br>• <b>にとって</b> = bagi (penilaian dari sudut pandang seseorang).<br>• <b>に対して</b> = terhadap (arah sikap／tindakan) atau sedangkan (kontras).<br>• <b>によって</b> = tergantung, oleh, atau melalui.<br><br>～にほかならない menegaskan identitas atau alasan yang dianggap tepat; jangan tertukar dengan ～に違いない yang menyatakan dugaan kuat, atau ～にすぎない yang membatasi sesuatu sebagai “hanya”.<br><br><b>Penguatan dari N5:</b> ～について sudah diperkenalkan sebagai penanda topik pembicaraan. Di bab ini, pola tersebut ditampilkan terpisah sebagai pengingat dan pembanding dengan ～に関して yang lebih formal, bukan sebagai pola tata bahasa baru N3.",
     "grammar": [
       {
         "level": "N3",
@@ -3280,7 +3281,8 @@
             "kanji": "<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>によって、<ruby>彼<rt>かれ</rt></ruby>は<ruby>夢<rt>ゆめ</rt></ruby>を<ruby>実現<rt>じつげん</rt></ruby>した。",
             "id": "Melalui usaha setiap hari, dia mewujudkan mimpinya."
           }
-        ]
+        ],
+        "n3Focus": "Bentuk pasif dan penanda pelaku sudah dipelajari di N4. Pendalaman N3 di sini adalah makna 'tergantung pada faktor' dan 'melalui suatu cara'; penggunaan untuk pelaku pasif hanya menjadi pembanding dan dibatasi pada karya atau kejadian tertentu."
       },
       {
         "level": "N3",
@@ -3317,48 +3319,6 @@
           {
             "kanji": "<ruby>服<rt>ふく</rt></ruby>を<ruby>脱<rt>ぬ</rt></ruby>ぎっぱなしにしないで、<ruby>洗濯<rt>せんたく</rt></ruby>かごに<ruby>入<rt>い</rt></ruby>れなさい。",
             "id": "Jangan biarkan baju begitu saja setelah dilepas, masukkan ke keranjang cucian."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Benda + について — tentang ...; mengenai ...",
-        "formula": "[Kata Benda] + について + [kalimat]。<br>[Kata Benda] + についての + [Kata Benda]。",
-        "meaning": "tentang ...; mengenai ...",
-        "explanation": "Menandai topik atau hal yang sedang dibicarakan, diteliti, ditanyakan, atau dijelaskan. Dapat diikuti verba seperti 話す（はなす／berbicara）, 調べる（しらべる／memeriksa）, 考える（かんがえる／memikirkan）, 説明する（せつめいする／menjelaskan）, atau 質問する（しつもんする／bertanya; mengajukan pertanyaan）. Bentuk についての menerangkan kata benda berikutnya.",
-        "nuance": "Menentukan topik pembahasan secara langsung; lebih umum dan lebih luwes daripada に関して.",
-        "memo": "つく = melekat/berhubungan; について = berkaitan dengan suatu topik.",
-        "register": "Netral; sangat umum dalam percakapan dan tulisan.",
-        "compare": [
-          {
-            "with": "～に関して",
-            "diff": "について lebih umum dan lazim dalam percakapan; に関して lebih formal dan terasa seperti merujuk ruang lingkup/topik tertentu."
-          },
-          {
-            "with": "～に対して",
-            "diff": "について memperkenalkan topik; に対して menunjukkan arah sikap/tindakan atau perbandingan."
-          }
-        ],
-        "mistakes": [
-          "Gunakan についての sebelum kata benda: 日本（にほん／jepang）についての本.",
-          "Jangan gunakan に対して jika maksudnya hanya “mengenai topik”."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>文化<rt>ぶんか</rt></ruby>について、レポートを<ruby>書<rt>か</rt></ruby>きました。",
-            "id": "Saya menulis laporan tentang budaya Jepang."
-          },
-          {
-            "kanji": "<ruby>将来<rt>しょうらい</rt></ruby>について、<ruby>家族<rt>かぞく</rt></ruby>と<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>った。",
-            "id": "Saya berdiskusi dengan keluarga mengenai masa depan."
-          },
-          {
-            "kanji": "<ruby>環境問題<rt>かんきょうもんだい</rt></ruby>についての<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでいる。",
-            "id": "Saya sedang membaca buku tentang masalah lingkungan."
-          },
-          {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>制度<rt>せいど</rt></ruby>について、<ruby>担当者<rt>たんとうしゃ</rt></ruby>から<ruby>説明<rt>せつめい</rt></ruby>がありました。",
-            "id": "Ada penjelasan dari penanggung jawab mengenai sistem yang baru."
           }
         ]
       },
@@ -4583,7 +4543,53 @@
         "meaning": "judul; pokok bahasan; tema"
       }
     ],
-    "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
+    "vocabAttribution": "Sumber kosakata: OpenJLPT (https://github.com/evanclan/OpenJLPT), berdasarkan daftar Jonathan Waller dan JMdict (EDRDG), lisensi CC BY-SA 4.0. Penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT.",
+    "reviewGrammar": [
+      {
+        "level": "N3",
+        "pattern": "Penguatan N5 — Kata Benda + について／についての: memperkenalkan topik pembicaraan",
+        "formula": "[Kata Benda] + について + [kalimat]。<br>[Kata Benda] + についての + [Kata Benda]。",
+        "meaning": "tentang ...; mengenai ...",
+        "explanation": "Menandai topik atau hal yang sedang dibicarakan, diteliti, ditanyakan, atau dijelaskan. Dapat diikuti verba seperti 話す（はなす／berbicara）, 調べる（しらべる／memeriksa）, 考える（かんがえる／memikirkan）, 説明する（せつめいする／menjelaskan）, atau 質問する（しつもんする／bertanya; mengajukan pertanyaan）. Bentuk についての menerangkan kata benda berikutnya.",
+        "nuance": "Menentukan topik pembahasan secara langsung; lebih umum dan lebih luwes daripada に関して.",
+        "memo": "つく = melekat/berhubungan; について = berkaitan dengan suatu topik.",
+        "register": "Netral; sangat umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "～に関して",
+            "diff": "について lebih umum dan lazim dalam percakapan; に関して lebih formal dan terasa seperti merujuk ruang lingkup/topik tertentu."
+          },
+          {
+            "with": "～に対して",
+            "diff": "について memperkenalkan topik; に対して menunjukkan arah sikap/tindakan atau perbandingan."
+          }
+        ],
+        "mistakes": [
+          "Gunakan についての sebelum kata benda: 日本（にほん／jepang）についての本.",
+          "Jangan gunakan に対して jika maksudnya hanya “mengenai topik”."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>文化<rt>ぶんか</rt></ruby>について、レポートを<ruby>書<rt>か</rt></ruby>きました。",
+            "id": "Saya menulis laporan tentang budaya Jepang."
+          },
+          {
+            "kanji": "<ruby>将来<rt>しょうらい</rt></ruby>について、<ruby>家族<rt>かぞく</rt></ruby>と<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>った。",
+            "id": "Saya berdiskusi dengan keluarga mengenai masa depan."
+          },
+          {
+            "kanji": "<ruby>環境問題<rt>かんきょうもんだい</rt></ruby>についての<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでいる。",
+            "id": "Saya sedang membaca buku tentang masalah lingkungan."
+          },
+          {
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>制度<rt>せいど</rt></ruby>について、<ruby>担当者<rt>たんとうしゃ</rt></ruby>から<ruby>説明<rt>せつめい</rt></ruby>がありました。",
+            "id": "Ada penjelasan dari penanggung jawab mengenai sistem yang baru."
+          }
+        ],
+        "sourceLevel": "N5",
+        "reviewReason": "Pola dasar について sudah diperkenalkan di N5. Di N3, pola ini hanya dipakai sebagai pengingat dan pembanding dengan に関して yang lebih formal; bukan pola tata bahasa baru."
+      }
+    ]
   },
   {
     "bab": 4,
