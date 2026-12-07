@@ -11294,23 +11294,23 @@
         ],
         "collocations": [
           {
-            "phrase": "愛情を注ぐ",
+            "phrase": "<ruby>愛情<rt>あいじょう</rt></ruby>を<ruby>注<rt>そそ</rt></ruby>ぐ",
             "meaning": "mencurahkan kasih sayang"
           },
           {
-            "phrase": "握手を交わす",
+            "phrase": "<ruby>握手<rt>あくしゅ</rt></ruby>を<ruby>交<rt>か</rt></ruby>わす",
             "meaning": "saling berjabat tangan"
           },
           {
-            "phrase": "笑顔を見せる",
+            "phrase": "<ruby>笑顔<rt>えがお</rt></ruby>を<ruby>見<rt>み</rt></ruby>せる",
             "meaning": "menunjukkan senyuman"
           },
           {
-            "phrase": "初対面の人と握手する",
+            "phrase": "<ruby>初対面<rt>しょたいめん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>握手<rt>あくしゅ</rt></ruby>する",
             "meaning": "berjabat tangan dengan orang yang baru pertama kali ditemui"
           },
           {
-            "phrase": "友人とおしゃべりする",
+            "phrase": "<ruby>友人<rt>ゆうじん</rt></ruby>とおしゃべりする",
             "meaning": "mengobrol dengan teman"
           }
         ],
@@ -11352,19 +11352,19 @@
         ],
         "collocations": [
           {
-            "phrase": "誤りを訂正する",
+            "phrase": "<ruby>誤<rt>あやま</rt></ruby>りを<ruby>訂正<rt>ていせい</rt></ruby>する",
             "meaning": "memperbaiki kesalahan"
           },
           {
-            "phrase": "異常が見つかる",
+            "phrase": "<ruby>異常<rt>いじょう</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかる",
             "meaning": "ditemukan ketidaknormalan"
           },
           {
-            "phrase": "規則に違反する",
+            "phrase": "<ruby>規則<rt>きそく</rt></ruby>に<ruby>違反<rt>いはん</rt></ruby>する",
             "meaning": "melanggar peraturan"
           },
           {
-            "phrase": "工場の排水が川を汚染する",
+            "phrase": "<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>排水<rt>はいすい</rt></ruby>が<ruby>川<rt>かわ</rt></ruby>を<ruby>汚染<rt>おせん</rt></ruby>する",
             "meaning": "air limbah pabrik mencemari sungai"
           }
         ],
@@ -11410,12 +11410,16 @@
             "meaning": "menyetrika pakaian"
           },
           {
-            "phrase": "穴を開ける",
+            "phrase": "<ruby>穴<rt>あな</rt></ruby>を<ruby>開<rt>あ</rt></ruby>ける",
             "meaning": "membuat lubang"
           },
           {
-            "phrase": "油を使う",
+            "phrase": "<ruby>油<rt>あぶら</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う",
             "meaning": "menggunakan minyak"
+          },
+          {
+            "phrase": "<ruby>板<rt>いた</rt></ruby>を<ruby>切<rt>き</rt></ruby>る",
+            "meaning": "memotong papan"
           }
         ],
         "examples": [
@@ -11470,16 +11474,24 @@
         ],
         "collocations": [
           {
-            "phrase": "嵐が来る",
+            "phrase": "<ruby>嵐<rt>あらし</rt></ruby>が<ruby>来<rt>く</rt></ruby>る",
             "meaning": "badai datang"
           },
           {
-            "phrase": "泡が立つ",
+            "phrase": "<ruby>泡<rt>あわ</rt></ruby>が<ruby>立<rt>た</rt></ruby>つ",
             "meaning": "buih terbentuk"
           },
           {
-            "phrase": "エネルギーを使う",
+            "phrase": "エネルギーを<ruby>使<rt>つか</rt></ruby>う",
             "meaning": "menggunakan energi"
+          },
+          {
+            "phrase": "<ruby>泉<rt>いずみ</rt></ruby>から<ruby>水<rt>みず</rt></ruby>がわく",
+            "meaning": "air memancar dari mata air"
+          },
+          {
+            "phrase": "<ruby>稲<rt>いね</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てる",
+            "meaning": "menanam dan merawat padi"
           }
         ],
         "examples": [
@@ -11538,16 +11550,20 @@
         ],
         "collocations": [
           {
-            "phrase": "一家で出かける",
+            "phrase": "<ruby>一家<rt>いっか</rt></ruby>で<ruby>出<rt>で</rt></ruby>かける",
             "meaning": "pergi bersama seluruh keluarga"
           },
           {
-            "phrase": "従兄弟に会う",
+            "phrase": "<ruby>従兄弟<rt>いとこ</rt></ruby>に<ruby>会<rt>あ</rt></ruby>う",
             "meaning": "bertemu sepupu"
           },
           {
-            "phrase": "牛を飼う",
+            "phrase": "<ruby>牛<rt>うし</rt></ruby>を<ruby>飼<rt>か</rt></ruby>う",
             "meaning": "memelihara sapi"
+          },
+          {
+            "phrase": "<ruby>兎<rt>うさぎ</rt></ruby>を<ruby>飼<rt>か</rt></ruby>う",
+            "meaning": "memelihara kelinci"
           }
         ],
         "examples": [
@@ -11602,19 +11618,19 @@
         ],
         "collocations": [
           {
-            "phrase": "場所を移動する",
+            "phrase": "<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>移動<rt>いどう</rt></ruby>する",
             "meaning": "berpindah tempat"
           },
           {
-            "phrase": "道路を横断する",
+            "phrase": "<ruby>道路<rt>どうろ</rt></ruby>を<ruby>横断<rt>おうだん</rt></ruby>する",
             "meaning": "menyeberangi jalan"
           },
           {
-            "phrase": "文章を引用する",
+            "phrase": "<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>引用<rt>いんよう</rt></ruby>する",
             "meaning": "mengutip tulisan"
           },
           {
-            "phrase": "会議の資料を印刷する",
+            "phrase": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>を<ruby>印刷<rt>いんさつ</rt></ruby>する",
             "meaning": "mencetak bahan rapat"
           }
         ],
@@ -11677,16 +11693,20 @@
         ],
         "collocations": [
           {
-            "phrase": "痛みがある",
+            "phrase": "<ruby>痛<rt>いた</rt></ruby>みがある",
             "meaning": "merasakan sakit"
           },
           {
-            "phrase": "医療を受ける",
+            "phrase": "<ruby>医療<rt>いりょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "mendapatkan layanan medis"
           },
           {
             "phrase": "うがいをする",
             "meaning": "berkumur"
+          },
+          {
+            "phrase": "<ruby>栄養<rt>えいよう</rt></ruby>を<ruby>取<rt>と</rt></ruby>る",
+            "meaning": "mendapatkan asupan gizi"
           }
         ],
         "examples": [
@@ -11744,20 +11764,24 @@
         ],
         "collocations": [
           {
-            "phrase": "気持ちを表す",
+            "phrase": "<ruby>気持<rt>きも</rt></ruby>ちを<ruby>表<rt>あらわ</rt></ruby>す",
             "meaning": "mengungkapkan perasaan"
           },
           {
-            "phrase": "意見が一致する",
+            "phrase": "<ruby>意見<rt>いけん</rt></ruby>が<ruby>一致<rt>いっち</rt></ruby>する",
             "meaning": "pendapat sejalan"
           },
           {
-            "phrase": "案を出す",
+            "phrase": "<ruby>案<rt>あん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す",
             "meaning": "mengajukan usulan"
           },
           {
-            "phrase": "重要な語句を暗記する",
+            "phrase": "<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>語句<rt>ごく</rt></ruby>を<ruby>暗記<rt>あんき</rt></ruby>する",
             "meaning": "menghafal istilah penting"
+          },
+          {
+            "phrase": "あらゆる<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>試<rt>ため</rt></ruby>す",
+            "meaning": "mencoba segala macam cara"
           }
         ],
         "examples": [
@@ -12012,20 +12036,24 @@
         ],
         "collocations": [
           {
-            "phrase": "学習を続ける",
+            "phrase": "<ruby>学習<rt>がくしゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける",
             "meaning": "melanjutkan proses belajar"
           },
           {
-            "phrase": "科目を選ぶ",
+            "phrase": "<ruby>科目<rt>かもく</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
             "meaning": "memilih mata pelajaran"
           },
           {
-            "phrase": "学期が始まる",
+            "phrase": "<ruby>学期<rt>がっき</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まる",
             "meaning": "semester dimulai"
           },
           {
-            "phrase": "毎日日本語を学習する",
+            "phrase": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>学習<rt>がくしゅう</rt></ruby>する",
             "meaning": "mempelajari bahasa Jepang setiap hari"
+          },
+          {
+            "phrase": "<ruby>学者<rt>がくしゃ</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む",
+            "meaning": "membaca penelitian seorang ilmuwan atau akademisi"
           }
         ],
         "examples": [
@@ -12065,16 +12093,24 @@
         ],
         "collocations": [
           {
-            "phrase": "価格が上がる",
+            "phrase": "<ruby>価格<rt>かかく</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる",
             "meaning": "harga naik"
           },
           {
-            "phrase": "会計を済ませる",
+            "phrase": "<ruby>会計<rt>かいけい</rt></ruby>を<ruby>済<rt>す</rt></ruby>ませる",
             "meaning": "menyelesaikan pembayaran"
           },
           {
-            "phrase": "商品の供給",
+            "phrase": "<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>供給<rt>きょうきゅう</rt></ruby>",
             "meaning": "pasokan barang"
+          },
+          {
+            "phrase": "<ruby>企業<rt>きぎょう</rt></ruby>の<ruby>利益<rt>りえき</rt></ruby>を<ruby>計算<rt>けいさん</rt></ruby>する",
+            "meaning": "menghitung keuntungan perusahaan"
+          },
+          {
+            "phrase": "<ruby>金融<rt>きんゆう</rt></ruby><ruby>機関<rt>きかん</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>する",
+            "meaning": "berkonsultasi dengan lembaga keuangan"
           }
         ],
         "examples": [
@@ -12113,16 +12149,20 @@
         ],
         "collocations": [
           {
-            "phrase": "企業で働く",
+            "phrase": "<ruby>企業<rt>きぎょう</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
             "meaning": "bekerja di perusahaan"
           },
           {
-            "phrase": "外交関係",
+            "phrase": "<ruby>外交関係<rt>がいこうかんけい</rt></ruby>",
             "meaning": "hubungan diplomatik"
           },
           {
-            "phrase": "情報を管理する",
+            "phrase": "<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>管理<rt>かんり</rt></ruby>する",
             "meaning": "mengelola informasi"
+          },
+          {
+            "phrase": "<ruby>公的<rt>こうてき</rt></ruby>な<ruby>機関<rt>きかん</rt></ruby>に<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む",
+            "meaning": "mengajukan permohonan ke lembaga resmi"
           }
         ],
         "examples": [
@@ -12185,23 +12225,23 @@
         ],
         "collocations": [
           {
-            "phrase": "覚悟を決める",
+            "phrase": "<ruby>覚悟<rt>かくご</rt></ruby>を<ruby>決<rt>き</rt></ruby>める",
             "meaning": "memantapkan tekad"
           },
           {
-            "phrase": "我慢する",
+            "phrase": "<ruby>我慢<rt>がまん</rt></ruby>する",
             "meaning": "menahan diri"
           },
           {
-            "phrase": "機嫌がいい",
+            "phrase": "<ruby>機嫌<rt>きげん</rt></ruby>がいい",
             "meaning": "suasana hati sedang baik"
           },
           {
-            "phrase": "予想外の結果を覚悟する",
+            "phrase": "<ruby>予想外<rt>よそうがい</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>覚悟<rt>かくご</rt></ruby>する",
             "meaning": "bersiap menerima hasil yang tidak terduga"
           },
           {
-            "phrase": "結果にがっかりする",
+            "phrase": "<ruby>結果<rt>けっか</rt></ruby>にがっかりする",
             "meaning": "merasa kecewa terhadap hasil"
           }
         ],
@@ -12265,24 +12305,28 @@
         ],
         "collocations": [
           {
-            "phrase": "外出する",
+            "phrase": "<ruby>外出<rt>がいしゅつ</rt></ruby>する",
             "meaning": "pergi keluar"
           },
           {
-            "phrase": "観光客が増える",
+            "phrase": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える",
             "meaning": "jumlah wisatawan bertambah"
           },
           {
-            "phrase": "患者を救助する",
+            "phrase": "<ruby>患者<rt>かんじゃ</rt></ruby>を<ruby>救助<rt>きゅうじょ</rt></ruby>する",
             "meaning": "menyelamatkan pasien"
           },
           {
-            "phrase": "京都を観光する",
+            "phrase": "<ruby>京都<rt>きょうと</rt></ruby>を<ruby>観光<rt>かんこう</rt></ruby>する",
             "meaning": "berwisata di Kyoto"
           },
           {
-            "phrase": "野鳥の行動を観察する",
+            "phrase": "<ruby>野鳥<rt>やちょう</rt></ruby>の<ruby>行動<rt>こうどう</rt></ruby>を<ruby>観察<rt>かんさつ</rt></ruby>する",
             "meaning": "mengamati perilaku burung liar"
+          },
+          {
+            "phrase": "<ruby>観客<rt>かんきゃく</rt></ruby>から<ruby>拍手<rt>はくしゅ</rt></ruby>が<ruby>起<rt>お</rt></ruby>こる",
+            "meaning": "penonton memberikan tepuk tangan"
           }
         ],
         "examples": [
@@ -12341,16 +12385,20 @@
         ],
         "collocations": [
           {
-            "phrase": "株を買う",
+            "phrase": "<ruby>株<rt>かぶ</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
             "meaning": "membeli saham"
           },
           {
-            "phrase": "金庫に保管する",
+            "phrase": "<ruby>金庫<rt>きんこ</rt></ruby>に<ruby>保管<rt>ほかん</rt></ruby>する",
             "meaning": "menyimpan di brankas"
           },
           {
-            "phrase": "金属で作る",
+            "phrase": "<ruby>金属<rt>きんぞく</rt></ruby>で<ruby>作<rt>つく</rt></ruby>る",
             "meaning": "membuat dari logam"
+          },
+          {
+            "phrase": "<ruby>金銭<rt>きんせん</rt></ruby>の<ruby>貸<rt>か</rt></ruby>し<ruby>借<rt>か</rt></ruby>りをする",
+            "meaning": "melakukan pinjam-meminjam uang"
           }
         ],
         "examples": [
@@ -12409,16 +12457,20 @@
         ],
         "collocations": [
           {
-            "phrase": "仕事がきつい",
+            "phrase": "<ruby>仕事<rt>しごと</rt></ruby>がきつい",
             "meaning": "pekerjaannya berat"
           },
           {
-            "phrase": "奇妙な音",
+            "phrase": "<ruby>奇妙<rt>きみょう</rt></ruby>な<ruby>音<rt>おと</rt></ruby>",
             "meaning": "suara yang aneh"
           },
           {
-            "phrase": "器用に作る",
+            "phrase": "<ruby>器用<rt>きよう</rt></ruby>に<ruby>作<rt>つく</rt></ruby>る",
             "meaning": "membuat dengan terampil"
+          },
+          {
+            "phrase": "<ruby>強力<rt>きょうりょく</rt></ruby>な<ruby>薬<rt>くすり</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う",
+            "meaning": "menggunakan obat yang kuat"
           }
         ],
         "examples": [
@@ -12481,20 +12533,28 @@
         ],
         "collocations": [
           {
-            "phrase": "疑問を持つ",
+            "phrase": "<ruby>疑問<rt>ぎもん</rt></ruby>を<ruby>持<rt>も</rt></ruby>つ",
             "meaning": "memiliki pertanyaan atau keraguan"
           },
           {
-            "phrase": "寄付をする",
+            "phrase": "<ruby>寄付<rt>きふ</rt></ruby>をする",
             "meaning": "memberikan donasi"
           },
           {
-            "phrase": "重要性を強調する",
+            "phrase": "<ruby>重要性<rt>じゅうようせい</rt></ruby>を<ruby>強調<rt>きょうちょう</rt></ruby>する",
             "meaning": "menekankan pentingnya"
           },
           {
-            "phrase": "団体に寄付する",
+            "phrase": "<ruby>団体<rt>だんたい</rt></ruby>に<ruby>寄付<rt>きふ</rt></ruby>する",
             "meaning": "memberikan sumbangan kepada organisasi"
+          },
+          {
+            "phrase": "この<ruby>問題<rt>もんだい</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>資料<rt>しりょう</rt></ruby>",
+            "meaning": "materi yang berkaitan dengan masalah ini"
+          },
+          {
+            "phrase": "<ruby>行儀<rt>ぎょうぎ</rt></ruby>よく<ruby>食事<rt>しょくじ</rt></ruby>する",
+            "meaning": "makan dengan sopan"
           }
         ],
         "examples": [
@@ -12749,19 +12809,19 @@
         ],
         "collocations": [
           {
-            "phrase": "具体的に説明する",
+            "phrase": "<ruby>具体的<rt>ぐたいてき</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>する",
             "meaning": "menjelaskan secara konkret"
           },
           {
-            "phrase": "違いを区別する",
+            "phrase": "<ruby>違<rt>ちが</rt></ruby>いを<ruby>区別<rt>くべつ</rt></ruby>する",
             "meaning": "membedakan perbedaannya"
           },
           {
-            "phrase": "見当をつける",
+            "phrase": "<ruby>見当<rt>けんとう</rt></ruby>をつける",
             "meaning": "membuat perkiraan"
           },
           {
-            "phrase": "費用を計算する",
+            "phrase": "<ruby>費用<rt>ひよう</rt></ruby>を<ruby>計算<rt>けいさん</rt></ruby>する",
             "meaning": "menghitung biaya"
           }
         ],
@@ -12803,20 +12863,28 @@
         ],
         "collocations": [
           {
-            "phrase": "芸術を楽しむ",
+            "phrase": "<ruby>芸術<rt>げいじゅつ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しむ",
             "meaning": "menikmati seni"
           },
           {
-            "phrase": "講演を聞く",
+            "phrase": "<ruby>講演<rt>こうえん</rt></ruby>を<ruby>聞<rt>き</rt></ruby>く",
             "meaning": "mendengarkan ceramah"
           },
           {
-            "phrase": "交際が広い",
+            "phrase": "<ruby>交際<rt>こうさい</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>い",
             "meaning": "memiliki pergaulan yang luas"
           },
           {
-            "phrase": "大学で講演する",
+            "phrase": "<ruby>大学<rt>だいがく</rt></ruby>で<ruby>講演<rt>こうえん</rt></ruby>する",
             "meaning": "memberikan ceramah di universitas"
+          },
+          {
+            "phrase": "<ruby>劇<rt>げき</rt></ruby>に<ruby>出演<rt>しゅつえん</rt></ruby>する",
+            "meaning": "tampil dalam sebuah drama"
+          },
+          {
+            "phrase": "<ruby>劇場<rt>げきじょう</rt></ruby>で<ruby>公演<rt>こうえん</rt></ruby>を<ruby>見<rt>み</rt></ruby>る",
+            "meaning": "menonton pertunjukan di gedung teater"
           }
         ],
         "examples": [
@@ -12857,16 +12925,20 @@
         ],
         "collocations": [
           {
-            "phrase": "言語を学ぶ",
+            "phrase": "<ruby>言語<rt>げんご</rt></ruby>を<ruby>学<rt>まな</rt></ruby>ぶ",
             "meaning": "mempelajari bahasa"
           },
           {
-            "phrase": "語学を勉強する",
+            "phrase": "<ruby>語学<rt>ごがく</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>する",
             "meaning": "belajar ilmu bahasa"
           },
           {
-            "phrase": "諺を覚える",
+            "phrase": "<ruby>諺<rt>ことわざ</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>える",
             "meaning": "menghafal peribahasa"
+          },
+          {
+            "phrase": "<ruby>前者<rt>ぜんしゃ</rt></ruby>と<ruby>後者<rt>こうしゃ</rt></ruby>を<ruby>比<rt>くら</rt></ruby>べる",
+            "meaning": "membandingkan hal yang disebut pertama dan terakhir"
           }
         ],
         "examples": [
@@ -12916,20 +12988,24 @@
         ],
         "collocations": [
           {
-            "phrase": "道路を建設する",
+            "phrase": "<ruby>道路<rt>どうろ</rt></ruby>を<ruby>建設<rt>けんせつ</rt></ruby>する",
             "meaning": "membangun jalan"
           },
           {
-            "phrase": "建築を学ぶ",
+            "phrase": "<ruby>建築<rt>けんちく</rt></ruby>を<ruby>学<rt>まな</rt></ruby>ぶ",
             "meaning": "mempelajari arsitektur"
           },
           {
-            "phrase": "装置を設計する",
+            "phrase": "<ruby>装置<rt>そうち</rt></ruby>を<ruby>設計<rt>せっけい</rt></ruby>する",
             "meaning": "merancang perangkat"
           },
           {
-            "phrase": "新しい校舎を建築する",
+            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>校舎<rt>こうしゃ</rt></ruby>を<ruby>建築<rt>けんちく</rt></ruby>する",
             "meaning": "membangun gedung sekolah baru"
+          },
+          {
+            "phrase": "<ruby>高速<rt>こうそく</rt></ruby>で<ruby>移動<rt>いどう</rt></ruby>する",
+            "meaning": "berpindah dengan kecepatan tinggi"
           }
         ],
         "examples": [
@@ -12984,16 +13060,24 @@
         ],
         "collocations": [
           {
-            "phrase": "憲法を守る",
+            "phrase": "<ruby>憲法<rt>けんぽう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
             "meaning": "mematuhi konstitusi"
           },
           {
-            "phrase": "国会で話し合う",
+            "phrase": "<ruby>国会<rt>こっかい</rt></ruby>で<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>う",
             "meaning": "membahas di parlemen"
           },
           {
-            "phrase": "候補を選ぶ",
+            "phrase": "<ruby>候補<rt>こうほ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
             "meaning": "memilih kandidat"
+          },
+          {
+            "phrase": "<ruby>国民<rt>こくみん</rt></ruby>の<ruby>権利<rt>けんり</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
+            "meaning": "melindungi hak-hak warga negara"
+          },
+          {
+            "phrase": "<ruby>国家<rt>こっか</rt></ruby>の<ruby>制度<rt>せいど</rt></ruby>を<ruby>変<rt>か</rt></ruby>える",
+            "meaning": "mengubah sistem negara"
           }
         ],
         "examples": [
@@ -13055,15 +13139,15 @@
         ],
         "collocations": [
           {
-            "phrase": "グループを組む",
+            "phrase": "グループを<ruby>組<rt>く</rt></ruby>む",
             "meaning": "membentuk kelompok"
           },
           {
-            "phrase": "会社を経営する",
+            "phrase": "<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>経営<rt>けいえい</rt></ruby>する",
             "meaning": "mengelola perusahaan"
           },
           {
-            "phrase": "個人の意見",
+            "phrase": "<ruby>個人<rt>こじん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>",
             "meaning": "pendapat pribadi"
           }
         ],
@@ -13127,16 +13211,20 @@
         ],
         "collocations": [
           {
-            "phrase": "煙が出る",
+            "phrase": "<ruby>煙<rt>けむり</rt></ruby>が<ruby>出<rt>で</rt></ruby>る",
             "meaning": "asap keluar"
           },
           {
-            "phrase": "水が凍る",
+            "phrase": "<ruby>水<rt>みず</rt></ruby>が<ruby>凍<rt>こお</rt></ruby>る",
             "meaning": "air membeku"
           },
           {
-            "phrase": "小麦粉を使う",
+            "phrase": "<ruby>小麦粉<rt>こむぎこ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う",
             "meaning": "menggunakan tepung terigu"
+          },
+          {
+            "phrase": "<ruby>氷<rt>こおり</rt></ruby>を<ruby>水<rt>みず</rt></ruby>にする",
+            "meaning": "mengubah es menjadi air"
           }
         ],
         "examples": [
@@ -13194,16 +13282,20 @@
         ],
         "collocations": [
           {
-            "phrase": "苦痛を感じる",
+            "phrase": "<ruby>苦痛<rt>くつう</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じる",
             "meaning": "merasakan penderitaan"
           },
           {
-            "phrase": "幸運に恵まれる",
+            "phrase": "<ruby>幸運<rt>こううん</rt></ruby>に<ruby>恵<rt>めぐ</rt></ruby>まれる",
             "meaning": "dikaruniai keberuntungan"
           },
           {
-            "phrase": "困難を乗り越える",
+            "phrase": "<ruby>困難<rt>こんなん</rt></ruby>を<ruby>乗<rt>の</rt></ruby>り<ruby>越<rt>こ</rt></ruby>える",
             "meaning": "mengatasi kesulitan"
+          },
+          {
+            "phrase": "<ruby>幸福<rt>こうふく</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じる",
+            "meaning": "merasakan kebahagiaan"
           }
         ],
         "examples": [
