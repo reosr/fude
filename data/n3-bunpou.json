@@ -24742,6 +24742,10 @@
           {
             "phrase": "<ruby>地域<rt>ちいき</rt></ruby>の<ruby>復興<rt>ふっこう</rt></ruby>を<ruby>進<rt>すす</rt></ruby>める",
             "meaning": "melanjutkan pemulihan wilayah"
+          },
+          {
+            "phrase": "<ruby>被災地<rt>ひさいち</rt></ruby>が<ruby>復興<rt>ふっこう</rt></ruby>する",
+            "meaning": "daerah yang terdampak bencana mulai pulih dan dibangun kembali"
           }
         ],
         "examples": [
@@ -24816,6 +24820,10 @@
           {
             "phrase": "<ruby>原子力<rt>げんしりょく</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>する",
             "meaning": "memanfaatkan tenaga nuklir"
+          },
+          {
+            "phrase": "<ruby>電力<rt>でんりょく</rt></ruby>を<ruby>供給<rt>きょうきゅう</rt></ruby>する",
+            "meaning": "memasok tenaga listrik"
           }
         ],
         "examples": [
@@ -25371,6 +25379,10 @@
           {
             "phrase": "<ruby>拘禁刑<rt>こうきんけい</rt></ruby>が<ruby>言<rt>い</rt></ruby>い<ruby>渡<rt>わた</rt></ruby>される",
             "meaning": "pidana kurungan dijatuhkan"
+          },
+          {
+            "phrase": "<ruby>刑罰<rt>けいばつ</rt></ruby>を<ruby>科<rt>か</rt></ruby>す",
+            "meaning": "menjatuhkan hukuman pidana"
           }
         ],
         "examples": [
@@ -26563,7 +26575,7 @@
             "meaning": "rutin berobat jalan"
           },
           {
-            "phrase": "医師が患者を治療する",
+            "phrase": "<ruby>医師<rt>いし</rt></ruby>が<ruby>患者<rt>かんじゃ</rt></ruby>を<ruby>治療<rt>ちりょう</rt></ruby>する",
             "meaning": "dokter merawat pasien"
           }
         ],
