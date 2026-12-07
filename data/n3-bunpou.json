@@ -7531,7 +7531,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-て + ほしい — ingin orang lain melakukan ...",
-        "formula": "[Orang yang diharapkan bertindak] + に + [Kata Kerja bentuk-て] + ほしい。<br>Contoh: 友達（ともだち／teman）に手伝ってほしい。",
+        "formula": "[Orang yang diharapkan bertindak] + に + [Kata Kerja bentuk-て] + ほしい。<br>Contoh: 友達（ともだち／teman）に<ruby>手伝<rt>てつだ</rt></ruby>って（てつだって／membantu）ほしい。",
         "meaning": "ingin seseorang melakukan sesuatu",
         "explanation": "Dipakai untuk menyatakan keinginan pembicara agar orang lain melakukan suatu tindakan. Orang yang diharapkan melakukan tindakan biasanya ditandai に. Pola ini mengungkapkan keinginan pembicara, bukan perintah langsung.",
         "nuance": "Kekuatan permintaan bergantung pada konteks dan hubungan antarorang. Untuk permintaan langsung, tambahkan ungkapan yang lebih sopan.",
@@ -7605,7 +7605,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-たら + どうですか — bagaimana kalau ...?",
-        "formula": "[Kata Kerja bentuk-たら] + どうですか。<br>Contoh: 休む（やすむ／beristirahat） → 休んだらどうですか。",
+        "formula": "[Kata Kerja bentuk-たら] + どうですか。<br>Contoh: 休む（やすむ／beristirahat） → <ruby>休<rt>やす</rt></ruby>んだら（やすんだら／sebaiknya beristirahat）どうですか。",
         "meaning": "bagaimana kalau ...?; mengapa tidak ...?",
         "explanation": "Pola ini dipakai untuk memberi saran atau menyarankan pilihan. Bentuk ～たら membuat saran terdengar sebagai salah satu kemungkinan, bukan perintah. Pilih kata dan intonasi yang sesuai agar saran tidak terdengar memaksa.",
         "nuance": "Lebih berupa usulan daripada kewajiban.",
@@ -7850,7 +7850,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak ...",
-        "formula": "[Kata Kerja bentuk-ない] + ことには + [hasil negatif].<br>Contoh: 見てみないことには、分からない。",
+        "formula": "[Kata Kerja bentuk-ない] + ことには + [hasil negatif].<br>Contoh: <ruby>見<rt>み</rt></ruby>てみない（みてみない／sebelum mencoba melihat atau memeriksa）ことには、<ruby>分<rt>わ</rt></ruby>からない（わからない／tidak akan tahu atau bisa memastikan）。",
         "meaning": "kalau tidak ... terlebih dahulu, ... tidak bisa / tidak akan ...",
         "explanation": "Pola ini menyatakan bahwa suatu hal tidak mungkin dipastikan atau dilakukan sebelum tindakan atau syarat tertentu terpenuhi. Bagian setelah ことには umumnya berbentuk negatif, sehingga kedua bagian membentuk hubungan prasyarat.",
         "nuance": "Menekankan bahwa tindakan pertama adalah syarat yang tidak bisa dilewati.",
