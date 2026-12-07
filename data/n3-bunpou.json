@@ -19976,7 +19976,7 @@
             "meaning": "merasa sangat terharu"
           },
           {
-            "phrase": "医師が患者を手術する",
+            "phrase": "<ruby>医師<rt>いし</rt></ruby>が<ruby>患者<rt>かんじゃ</rt></ruby>に<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
             "meaning": "dokter melakukan operasi terhadap pasien"
           }
         ],
@@ -20373,11 +20373,11 @@
             "meaning": "tertinggal dari tren"
           },
           {
-            "phrase": "学者がその問題について論争する",
+            "phrase": "<ruby>学者<rt>がくしゃ</rt></ruby>がその<ruby>問題<rt>もんだい</rt></ruby>について<ruby>論争<rt>ろんそう</rt></ruby>する",
             "meaning": "para akademisi berdebat mengenai masalah tersebut"
           },
           {
-            "phrase": "この言葉は若者の間で流行する",
+            "phrase": "この<ruby>言葉<rt>ことば</rt></ruby>は<ruby>若者<rt>わかもの</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で<ruby>流行<rt>りゅうこう</rt></ruby>する",
             "meaning": "kata ini menjadi populer di kalangan anak muda"
           }
         ],
@@ -21997,6 +21997,10 @@
           {
             "phrase": "イベントの<ruby>司会<rt>しかい</rt></ruby>をする",
             "meaning": "memandu sebuah acara"
+          },
+          {
+            "phrase": "<ruby>式典<rt>しきてん</rt></ruby>で<ruby>司会<rt>しかい</rt></ruby>する",
+            "meaning": "menjadi pembawa acara dalam upacara atau acara resmi"
           }
         ],
         "examples": [
@@ -22961,6 +22965,14 @@
           {
             "phrase": "<ruby>漁船<rt>ぎょせん</rt></ruby>で<ruby>沖<rt>おき</rt></ruby>へ<ruby>出<rt>で</rt></ruby>る",
             "meaning": "melaut dengan kapal penangkap ikan"
+          },
+          {
+            "phrase": "<ruby>漁師<rt>りょうし</rt></ruby>が<ruby>魚<rt>さかな</rt></ruby>を<ruby>捕<rt>と</rt></ruby>る",
+            "meaning": "nelayan menangkap ikan"
+          },
+          {
+            "phrase": "<ruby>漁獲量<rt>ぎょかくりょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える",
+            "meaning": "jumlah hasil tangkapan ikan meningkat"
           }
         ],
         "examples": [
