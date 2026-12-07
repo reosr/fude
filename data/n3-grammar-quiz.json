@@ -3753,212 +3753,212 @@
       {
         "id": "b67-v1",
         "type": "vocab",
-        "question": "Pilih kata yang berarti dewan perwakilan atau parlemen.",
-        "sentence": "新しい法律について、（ ___ ）で話し合われました。",
+        "question": "Pilih kata yang berarti parlemen atau dewan perwakilan.",
+        "sentence": "新しい法律案について、（ ___ ）で話し合いが行われた。",
         "answer": "議会",
         "options": [
           "議会",
+          "州",
           "宗教",
-          "主義",
-          "章"
+          "主義"
         ],
-        "explanation": "議会（ぎかい）berarti parlemen atau dewan perwakilan."
+        "explanation": "議会（ぎかい） adalah lembaga tempat wakil rakyat membahas dan memutuskan kebijakan."
       },
       {
         "id": "b67-v2",
         "type": "vocab",
-        "question": "Pilih kata yang berarti batas atau perbatasan.",
-        "sentence": "この川が二つの町の（ ___ ）になっています。",
-        "answer": "境",
+        "question": "Pilih kata kerja yang berarti melakukan pekerjaan atau tugas tertentu.",
+        "sentence": "工場で（ ___ ）人には、安全靴が必要です。",
+        "answer": "作業する",
         "options": [
-          "境",
-          "岸",
-          "末",
-          "筋"
+          "作業する",
+          "作曲する",
+          "上京する",
+          "支配する"
         ],
-        "explanation": "境（さかい）berarti batas atau perbatasan."
+        "explanation": "作業する（さぎょうする） berarti melakukan rangkaian pekerjaan atau tugas."
       },
       {
         "id": "b67-v3",
         "type": "vocab",
-        "question": "Pilih kata yang berarti pekerjaan atau proses kerja.",
-        "sentence": "工場では毎日さまざまな（ ___ ）が行われています。",
-        "answer": "作業",
+        "question": "Pilih kata kerja yang berarti menggubah atau menciptakan musik.",
+        "sentence": "彼は映画のために音楽を（ ___ ）ことになった。",
+        "answer": "作曲する",
         "options": [
-          "作業",
-          "作家",
-          "作法",
-          "作曲"
+          "作曲する",
+          "作業する",
+          "差別する",
+          "責める"
         ],
-        "explanation": "作業（さぎょう）berarti pekerjaan atau proses kerja."
+        "explanation": "作曲する（さっきょくする） berarti menciptakan atau menggubah musik."
       },
       {
         "id": "b67-v4",
         "type": "vocab",
-        "question": "Pilih kata yang berarti hasil pertanian atau tanaman pangan.",
-        "sentence": "この地域では米や野菜などの（ ___ ）を作っています。",
+        "question": "Pilih kata yang berarti hasil pertanian atau tanaman yang dibudidayakan untuk dipanen.",
+        "sentence": "この地域では、米や野菜などの（ ___ ）が育てられている。",
         "answer": "作物",
         "options": [
           "作物",
-          "芝生",
-          "石炭",
-          "食卓"
+          "食物",
+          "食糧",
+          "石炭"
         ],
-        "explanation": "作物（さくもつ）berarti hasil pertanian atau tanaman pangan."
+        "explanation": "作物（さくもつ） adalah tanaman hasil budidaya pertanian yang biasanya dipanen."
       },
       {
         "id": "b67-v5",
         "type": "vocab",
-        "question": "Pilih kata yang berarti tempat duduk.",
-        "sentence": "こちらの（ ___ ）にお座りください。",
-        "answer": "座席",
+        "question": "Pilih kata kerja yang berarti memperlakukan seseorang secara tidak adil.",
+        "sentence": "出身や文化の違いを理由に人を（ ___ ）ことは許されない。",
+        "answer": "差別する",
         "options": [
-          "座席",
-          "境",
-          "管",
-          "章"
+          "差別する",
+          "責める",
+          "支配する",
+          "去る"
         ],
-        "explanation": "座席（ざせき）berarti tempat duduk."
+        "explanation": "差別する（さべつする） berarti mendiskriminasi atau memperlakukan orang secara tidak adil."
       },
       {
         "id": "b67-v6",
         "type": "vocab",
-        "question": "Pilih kata yang berarti penulis atau pengarang.",
-        "sentence": "彼は有名な小説家で、多くの本を書いた（ ___ ）です。",
-        "answer": "作家",
+        "question": "Pilih kata kerja yang berarti meninggalkan suatu tempat.",
+        "sentence": "彼は何も言わずにその場を（ ___ ）ことにした。",
+        "answer": "去る",
         "options": [
-          "作家",
-          "詩人",
-          "女優",
-          "審判"
+          "去る",
+          "経つ",
+          "達する",
+          "作業する"
         ],
-        "explanation": "作家（さっか）berarti penulis atau pengarang."
+        "explanation": "去る（さる） berarti pergi dari atau meninggalkan suatu tempat."
       },
       {
         "id": "b67-v7",
         "type": "vocab",
-        "question": "Pilih kata yang berarti bermacam-macam atau beraneka ragam.",
-        "sentence": "この店には（ ___ ）な商品があります。",
-        "answer": "様々",
+        "question": "Pilih kata kerja yang berarti menguasai atau mengendalikan suatu wilayah.",
+        "sentence": "その国は周辺地域を（ ___ ）力を持っていた。",
+        "answer": "支配する",
         "options": [
-          "様々",
-          "幸い",
-          "上等",
-          "たっぷり"
+          "支配する",
+          "達する",
+          "差別する",
+          "去る"
         ],
-        "explanation": "様々（さまざま）berarti bermacam-macam atau beraneka ragam."
+        "explanation": "支配する（しはいする） berarti menguasai atau mengendalikan wilayah, kelompok, atau sistem."
       },
       {
         "id": "b67-v8",
         "type": "vocab",
-        "question": "Pilih kata yang berarti terlebih lagi atau selanjutnya.",
-        "sentence": "この方法は簡単です。（ ___ ）、時間も節約できます。",
-        "answer": "更に",
+        "question": "Pilih kata yang berarti tata krama atau aturan kesopanan.",
+        "sentence": "食事の（ ___ ）を守ることは、相手への礼儀でもある。",
+        "answer": "作法",
         "options": [
-          "更に",
-          "さて",
-          "だが",
-          "いずれ"
+          "作法",
+          "思想",
+          "宗教",
+          "主義"
         ],
-        "explanation": "更に（さらに）berarti terlebih lagi atau selanjutnya."
+        "explanation": "作法（さほう） berarti tata krama atau cara melakukan sesuatu dengan sopan."
       },
       {
         "id": "b67-v9",
         "type": "vocab",
-        "question": "Pilih kata yang berarti keributan atau kegaduhan.",
-        "sentence": "駅の前で大きな（ ___ ）がありました。",
-        "answer": "騒ぎ",
+        "question": "Pilih kata yang berarti lapisan embun beku yang muncul pada permukaan saat cuaca sangat dingin.",
+        "sentence": "寒い朝、畑の野菜に（ ___ ）がついていた。",
+        "answer": "霜",
         "options": [
-          "騒ぎ",
-          "作業",
-          "信仰",
-          "善"
+          "霜",
+          "石炭",
+          "芝生",
+          "砂漠"
         ],
-        "explanation": "騒ぎ（さわぎ）berarti keributan atau kegaduhan."
+        "explanation": "霜（しも） adalah embun beku atau kristal es yang terbentuk di permukaan benda."
       },
       {
         "id": "b67-v10",
         "type": "vocab",
-        "question": "Pilih kata yang berarti diskriminasi.",
-        "sentence": "誰に対しても公平であるべきで、（ ___ ）はいけません。",
-        "answer": "差別",
+        "question": "Pilih kata yang berarti gurun, yaitu wilayah yang sangat kering.",
+        "sentence": "雨がほとんど降らない広大な（ ___ ）が広がっている。",
+        "answer": "砂漠",
         "options": [
-          "差別",
-          "主義",
-          "思想",
-          "信仰"
+          "砂漠",
+          "州",
+          "芝生",
+          "食卓"
         ],
-        "explanation": "差別（さべつ）berarti diskriminasi atau pembedaan yang tidak adil."
+        "explanation": "砂漠（さばく） berarti gurun, wilayah yang sangat kering dengan curah hujan rendah."
       },
       {
         "id": "b67-v11",
         "type": "vocab",
-        "question": "Pilih kata yang berarti tata krama atau sopan santun.",
-        "sentence": "食事の（ ___ ）を守ることは大切です。",
-        "answer": "作法",
+        "question": "Pilih kata yang berarti negara bagian atau satuan wilayah administratif bernama 州.",
+        "sentence": "この国には、独自の議会を持つ（ ___ ）がいくつもある。",
+        "answer": "州",
         "options": [
-          "作法",
-          "作曲",
-          "支配",
-          "資本"
+          "州",
+          "議会",
+          "主義",
+          "宗教"
         ],
-        "explanation": "作法（さほう）berarti tata krama atau sopan santun."
+        "explanation": "州（しゅう） adalah satuan wilayah administratif yang digunakan di sejumlah negara."
       },
       {
         "id": "b67-v12",
         "type": "vocab",
-        "question": "Pilih kata yang berarti modal atau kapital.",
-        "sentence": "新しい会社を始めるには十分な（ ___ ）が必要です。",
-        "answer": "資本",
+        "question": "Pilih kata yang berarti persediaan bahan makanan untuk bekal atau stok.",
+        "sentence": "災害に備えて、十分な（ ___ ）を倉庫に備蓄している。",
+        "answer": "食糧",
         "options": [
-          "資本",
-          "借金",
-          "銀",
-          "州"
+          "食糧",
+          "食物",
+          "食卓",
+          "作物"
         ],
-        "explanation": "資本（しほん）berarti modal atau kapital."
+        "explanation": "食糧（しょくりょう） menekankan persediaan atau stok bahan pangan."
       },
       {
         "id": "b67-v13",
         "type": "vocab",
-        "question": "Pilih kata yang berarti bab atau bagian dalam buku.",
-        "sentence": "この本は全部で十（ ___ ）あります。",
-        "answer": "章",
+        "question": "Pilih kata yang berarti aktris atau perempuan yang berprofesi memainkan peran.",
+        "sentence": "彼女は映画やドラマで活躍する（ ___ ）だ。",
+        "answer": "女優",
         "options": [
-          "章",
-          "末",
-          "筋",
-          "印"
+          "女優",
+          "詩人",
+          "書物",
+          "作曲する"
         ],
-        "explanation": "章（しょう）berarti bab atau bagian dalam buku."
+        "explanation": "女優（じょゆう） berarti aktris, yaitu perempuan yang berprofesi memainkan peran dalam film, drama, atau pertunjukan."
       },
       {
         "id": "b67-v14",
         "type": "vocab",
-        "question": "Pilih kata yang berarti sudah berlalu (waktu).",
-        "sentence": "日本に来てから、もう三年が（ ___ ）。",
-        "answer": "経ちました",
+        "question": "Pilih kata kerja yang digunakan untuk menyatakan waktu berlalu.",
+        "sentence": "この町に引っ越してから、もう十年が（ ___ ）。",
+        "answer": "経つ",
         "options": [
-          "経ちました",
-          "達しました",
-          "去りました",
-          "指しました"
+          "経つ",
+          "達する",
+          "去る",
+          "責める"
         ],
-        "explanation": "経つ（たつ）digunakan untuk menyatakan waktu yang telah berlalu."
+        "explanation": "経つ（たつ） digunakan terutama untuk menyatakan berlalunya waktu."
       },
       {
         "id": "b67-v15",
         "type": "vocab",
-        "question": "Pilih kata yang berarti berlimpah atau banyak.",
-        "sentence": "この地域には自然が（ ___ ）あります。",
-        "answer": "たっぷり",
+        "question": "Pilih ungkapan yang berarti sekalipun atau meskipun, biasanya untuk menyatakan kondisi yang tidak mengubah hasil utama.",
+        "sentence": "（ ___ ）難しくても、最後まで自分でやってみたい。",
+        "answer": "たとえ",
         "options": [
-          "たっぷり",
-          "さっぱり",
-          "ざっと",
-          "まさか"
+          "たとえ",
+          "だが",
+          "さて",
+          "たっぷり"
         ],
-        "explanation": "たっぷり berarti banyak, berlimpah, atau dalam jumlah yang cukup besar."
+        "explanation": "たとえ sering dipakai dalam pola たとえ〜ても untuk menyatakan 'sekalipun ...' atau 'meskipun ...'."
       }
     ]
   },
