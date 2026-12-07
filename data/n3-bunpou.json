@@ -11316,19 +11316,19 @@
         ],
         "examples": [
           {
-            "kanji": "祖母は孫に深い<ruby>愛情<rt>あいじょう</rt></ruby>を<ruby>注<rt>そそ</rt></ruby>いでいる。",
+            "kanji": "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>孫<rt>まご</rt></ruby>に<ruby>深<rt>ふか</rt></ruby>い<ruby>愛情<rt>あいじょう</rt></ruby>を<ruby>注<rt>そそ</rt></ruby>いでいる。",
             "translation": "Nenek mencurahkan kasih sayang yang besar kepada cucunya."
           },
           {
-            "kanji": "会議の前に、担当者と<ruby>握手<rt>あくしゅ</rt></ruby>を<ruby>交<rt>か</rt></ruby>わした。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>担当者<rt>たんとうしゃ</rt></ruby>と<ruby>握手<rt>あくしゅ</rt></ruby>を<ruby>交<rt>か</rt></ruby>わした。",
             "translation": "Sebelum rapat, saya berjabat tangan dengan penanggung jawab."
           },
           {
-            "kanji": "彼女は私を見ると、ほっとしたような<ruby>笑顔<rt>えがお</rt></ruby>を見せた。",
+            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、ほっとしたような<ruby>笑顔<rt>えがお</rt></ruby>を<ruby>見<rt>み</rt></ruby>せた。",
             "translation": "Saat melihat saya, dia menunjukkan senyuman lega."
           },
           {
-            "kanji": "久しぶりに会った友人と、近況についてゆっくりおしゃべりした。",
+            "kanji": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>会<rt>あ</rt></ruby>った<ruby>友人<rt>ゆうじん</rt></ruby>と、<ruby>近況<rt>きんきょう</rt></ruby>についてゆっくりおしゃべりした。",
             "translation": "Saya mengobrol santai tentang kabar terbaru dengan teman yang sudah lama tidak ditemui."
           }
         ],
@@ -11370,15 +11370,15 @@
         ],
         "examples": [
           {
-            "kanji": "説明書に<ruby>誤<rt>あやま</rt></ruby>りを見つけたので、担当者に知らせた。",
+            "kanji": "<ruby>説明書<rt>せつめいしょ</rt></ruby>に<ruby>誤<rt>あやま</rt></ruby>りを<ruby>見<rt>み</rt></ruby>つけたので、<ruby>担当者<rt>たんとうしゃ</rt></ruby>に<ruby>知<rt>し</rt></ruby>らせた。",
             "translation": "Karena menemukan kesalahan pada buku petunjuk, saya memberi tahu penanggung jawab."
           },
           {
-            "kanji": "機械に<ruby>異常<rt>いじょう</rt></ruby>が見つかったため、すぐに使用を中止した。",
+            "kanji": "<ruby>機械<rt>きかい</rt></ruby>に<ruby>異常<rt>いじょう</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかったため、すぐに<ruby>使用<rt>しよう</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>した。",
             "translation": "Karena ditemukan ketidaknormalan pada mesin, penggunaannya segera dihentikan."
           },
           {
-            "kanji": "交通規則に<ruby>違反<rt>いはん</rt></ruby>すると、事故につながることがある。",
+            "kanji": "<ruby>交通規則<rt>こうつうきそく</rt></ruby>に<ruby>違反<rt>いはん</rt></ruby>すると、<ruby>事故<rt>じこ</rt></ruby>につながることがある。",
             "translation": "Melanggar peraturan lalu lintas terkadang dapat menyebabkan kecelakaan."
           },
           {
@@ -11424,23 +11424,23 @@
         ],
         "examples": [
           {
-            "kanji": "シャツにアイロンをかけてから、出かけた。",
+            "kanji": "シャツにアイロンをかけてから、<ruby>出<rt>で</rt></ruby>かけた。",
             "translation": "Saya menyetrika kemeja sebelum pergi."
           },
           {
-            "kanji": "壁に小さな穴が開いている。",
+            "kanji": "<ruby>壁<rt>かべ</rt></ruby>に<ruby>小<rt>ちい</rt></ruby>さな<ruby>穴<rt>あな</rt></ruby>が<ruby>開<rt>あ</rt></ruby>いている。",
             "translation": "Ada lubang kecil di dinding."
           },
           {
-            "kanji": "この料理には少し油を使います。",
+            "kanji": "この<ruby>料理<rt>りょうり</rt></ruby>には<ruby>少<rt>すこ</rt></ruby>し<ruby>油<rt>あぶら</rt></ruby>を<ruby>使<rt>つか</rt></ruby>います。",
             "translation": "Masakan ini menggunakan sedikit minyak."
           },
           {
-            "kanji": "オフィスの机に新しいインクと紙を用意した。",
+            "kanji": "オフィスの<ruby>机<rt>つくえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しいインクと<ruby>紙<rt>かみ</rt></ruby>を<ruby>用意<rt>ようい</rt></ruby>した。",
             "translation": "Saya menyiapkan tinta dan kertas di meja kantor."
           },
           {
-            "kanji": "<ruby>木<rt>き</rt></ruby>の<ruby>板<rt>いた</rt></ruby>に、道具の<ruby>柄<rt>え</rt></ruby>をしっかり取り付けた。",
+            "kanji": "<ruby>木<rt>き</rt></ruby>の<ruby>板<rt>いた</rt></ruby>に、<ruby>道具<rt>どうぐ</rt></ruby>の<ruby>柄<rt>え</rt></ruby>をしっかり<ruby>取<rt>と</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けた。",
             "translation": "Saya memasang gagang alat itu dengan kuat pada papan kayu."
           }
         ],
@@ -11496,27 +11496,27 @@
         ],
         "examples": [
           {
-            "kanji": "夜の間に嵐が通り過ぎ、朝には空が晴れていた。",
+            "kanji": "<ruby>夜<rt>よる</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>嵐<rt>あらし</rt></ruby>が<ruby>通<rt>とお</rt></ruby>り<ruby>過<rt>す</rt></ruby>ぎ、<ruby>朝<rt>あさ</rt></ruby>には<ruby>空<rt>そら</rt></ruby>が<ruby>晴<rt>は</rt></ruby>れていた。",
             "translation": "Badai berlalu pada malam hari dan langit cerah pada pagi harinya."
           },
           {
-            "kanji": "せっけんを使うと、水に細かい泡が立つ。",
+            "kanji": "せっけんを<ruby>使<rt>つか</rt></ruby>うと、<ruby>水<rt>みず</rt></ruby>に<ruby>細<rt>こま</rt></ruby>かい<ruby>泡<rt>あわ</rt></ruby>が<ruby>立<rt>た</rt></ruby>つ。",
             "translation": "Saat menggunakan sabun, buih-buih kecil terbentuk di air."
           },
           {
-            "kanji": "山の近くにきれいな泉がある。",
+            "kanji": "<ruby>山<rt>やま</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにきれいな<ruby>泉<rt>いずみ</rt></ruby>がある。",
             "translation": "Ada mata air yang jernih di dekat gunung."
           },
           {
-            "kanji": "この地域では、太陽の光を利用してエネルギーを作っている。",
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>太陽<rt>たいよう</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>してエネルギーを<ruby>作<rt>つく</rt></ruby>っている。",
             "translation": "Di wilayah ini, energi dihasilkan dengan memanfaatkan cahaya matahari."
           },
           {
-            "kanji": "<ruby>田<rt>た</rt></ruby>んぼでは、秋になると<ruby>稲<rt>いね</rt></ruby>が実る。",
+            "kanji": "<ruby>田<rt>た</rt></ruby>んぼでは、<ruby>秋<rt>あき</rt></ruby>になると<ruby>稲<rt>いね</rt></ruby>が<ruby>実<rt>みの</rt></ruby>る。",
             "translation": "Di sawah, tanaman padi mulai berisi saat musim gugur."
           },
           {
-            "kanji": "<ruby>丘<rt>おか</rt></ruby>の上から、<ruby>沖<rt>おき</rt></ruby>に見える大きな<ruby>岩<rt>いわ</rt></ruby>を眺めた。",
+            "kanji": "<ruby>丘<rt>おか</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>から、<ruby>沖<rt>おき</rt></ruby>に<ruby>見<rt>み</rt></ruby>える<ruby>大<rt>おお</rt></ruby>きな<ruby>岩<rt>いわ</rt></ruby>を<ruby>眺<rt>なが</rt></ruby>めた。",
             "translation": "Dari atas bukit, saya memandang batu besar yang tampak di perairan lepas pantai."
           }
         ],
@@ -11568,23 +11568,23 @@
         ],
         "examples": [
           {
-            "kanji": "夏休みに一家で海へ出かけた。",
+            "kanji": "<ruby>夏休<rt>なつやす</rt></ruby>みみに<ruby>一家<rt>いっか</rt></ruby>で<ruby>海<rt>うみ</rt></ruby>へ<ruby>出<rt>で</rt></ruby>かけた。",
             "translation": "Saat liburan musim panas, seluruh keluarga pergi ke laut."
           },
           {
-            "kanji": "久しぶりに従兄弟に会って、子供のころの話をした。",
+            "kanji": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>従兄弟<rt>いとこ</rt></ruby>に<ruby>会<rt>あ</rt></ruby>って、<ruby>子供<rt>こども</rt></ruby>のころの<ruby>話<rt>はなし</rt></ruby>をした。",
             "translation": "Saya bertemu sepupu setelah lama tidak berjumpa dan membicarakan masa kecil."
           },
           {
-            "kanji": "祖父は若いころ、牛を飼っていたそうです。",
+            "kanji": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>若<rt>わか</rt></ruby>いころ、<ruby>牛<rt>うし</rt></ruby>を<ruby>飼<rt>か</rt></ruby>っていたそうです。",
             "translation": "Konon, kakek memelihara sapi ketika masih muda."
           },
           {
-            "kanji": "その物語には、王様と王子、そして鬼が登場する。",
+            "kanji": "その<ruby>物語<rt>ものがたり</rt></ruby>には、<ruby>王様<rt>おうさま</rt></ruby>と<ruby>王子<rt>おうじ</rt></ruby>、そして<ruby>鬼<rt>おに</rt></ruby>が<ruby>登場<rt>とうじょう</rt></ruby>する。",
             "translation": "Dalam cerita itu muncul seorang raja, pangeran, dan oni."
           },
           {
-            "kanji": "庭を<ruby>走<rt>はし</rt></ruby>っていた<ruby>兎<rt>うさぎ</rt></ruby>が、小さな穴に<ruby>隠<rt>かく</rt></ruby>れた。",
+            "kanji": "<ruby>庭<rt>にわ</rt></ruby>を<ruby>走<rt>はし</rt></ruby>っていた<ruby>兎<rt>うさぎ</rt></ruby>が、<ruby>小<rt>ちい</rt></ruby>さな<ruby>穴<rt>あな</rt></ruby>に<ruby>隠<rt>かく</rt></ruby>れた。",
             "translation": "Kelinci yang berlari di taman bersembunyi di lubang kecil."
           }
         ],
@@ -11636,27 +11636,27 @@
         ],
         "examples": [
           {
-            "kanji": "会場内を移動するときは、案内表示に従ってください。",
+            "kanji": "<ruby>会場内<rt>かいじょうない</rt></ruby>を<ruby>移動<rt>いどう</rt></ruby>するときは、<ruby>案内表示<rt>あんないひょうじ</rt></ruby>に<ruby>従<rt>したが</rt></ruby>ってください。",
             "translation": "Saat berpindah di dalam lokasi acara, ikuti petunjuk arah."
           },
           {
-            "kanji": "道路を横断するときは、左右をよく確認しましょう。",
+            "kanji": "<ruby>道路<rt>どうろ</rt></ruby>を<ruby>横断<rt>おうだん</rt></ruby>するときは、<ruby>左右<rt>さゆう</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>しましょう。",
             "translation": "Saat menyeberangi jalan, periksalah kanan dan kiri dengan saksama."
           },
           {
-            "kanji": "レポートには、参考文献から文章を引用した。",
+            "kanji": "レポートには、<ruby>参考文献<rt>さんこうぶんけん</rt></ruby>から<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>引用<rt>いんよう</rt></ruby>した。",
             "translation": "Dalam laporan, saya mengutip tulisan dari referensi."
           },
           {
-            "kanji": "彼は長い間舞台で演奏を続け、去年引退した。",
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby><ruby>舞台<rt>ぶたい</rt></ruby>で<ruby>演奏<rt>えんそう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>け、<ruby>去年<rt>きょねん</rt></ruby><ruby>引退<rt>いんたい</rt></ruby>した。",
             "translation": "Dia terus tampil bermain musik di panggung selama bertahun-tahun dan pensiun tahun lalu."
           },
           {
-            "kanji": "印刷した資料を<ruby>配<rt>くば</rt></ruby>ってから、会議を始めた。",
+            "kanji": "<ruby>印刷<rt>いんさつ</rt></ruby>した<ruby>資料<rt>しりょう</rt></ruby>を<ruby>配<rt>くば</rt></ruby>ってから、<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。",
             "translation": "Setelah membagikan materi yang sudah dicetak, rapat dimulai."
           },
           {
-            "kanji": "俳優は舞台で<ruby>演技<rt>えんぎ</rt></ruby>する前に、台本を何度も確認した。",
+            "kanji": "<ruby>俳優<rt>はいゆう</rt></ruby>は<ruby>舞台<rt>ぶたい</rt></ruby>で<ruby>演技<rt>えんぎ</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>台本<rt>だいほん</rt></ruby>を<ruby>何度<rt>なんど</rt></ruby>も<ruby>確認<rt>かくにん</rt></ruby>した。",
             "translation": "Sebelum berakting di panggung, aktor itu memeriksa naskah berkali-kali."
           }
         ],
@@ -11711,27 +11711,27 @@
         ],
         "examples": [
           {
-            "kanji": "階段から落ちて、足に痛みが残った。",
+            "kanji": "<ruby>階段<rt>かいだん</rt></ruby>から<ruby>落<rt>お</rt></ruby>ちて、<ruby>足<rt>あし</rt></ruby>に<ruby>痛<rt>いた</rt></ruby>みが<ruby>残<rt>のこ</rt></ruby>った。",
             "translation": "Setelah jatuh dari tangga, rasa sakit masih terasa di kaki."
           },
           {
-            "kanji": "この地域では、子供も安心して医療を受けられる。",
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>子供<rt>こども</rt></ruby>も<ruby>安心<rt>あんしん</rt></ruby>して<ruby>医療<rt>いりょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けられる。",
             "translation": "Di wilayah ini, anak-anak juga dapat memperoleh layanan medis dengan aman."
           },
           {
-            "kanji": "外から帰ったら、手を洗ってうがいをしてください。",
+            "kanji": "<ruby>外<rt>そと</rt></ruby>から<ruby>帰<rt>かえ</rt></ruby>ったら、<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>ってうがいをしてください。",
             "translation": "Setelah pulang dari luar, cucilah tangan dan berkumurlah."
           },
           {
-            "kanji": "健康を保つには、十分な栄養を取ることが大切です。",
+            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>を<ruby>保<rt>たも</rt></ruby>つには、<ruby>十分<rt>じゅうぶん</rt></ruby>な<ruby>栄養<rt>えいよう</rt></ruby>を<ruby>取<rt>と</rt></ruby>ることが<ruby>大切<rt>たいせつ</rt></ruby>です。",
             "translation": "Untuk menjaga kesehatan, penting untuk mendapatkan nutrisi yang cukup."
           },
           {
-            "kanji": "必要なことがあれば、専門家に<ruby>依頼<rt>いらい</rt></ruby>してください。",
+            "kanji": "<ruby>必要<rt>ひつよう</rt></ruby>なことがあれば、<ruby>専門家<rt>せんもんか</rt></ruby>に<ruby>依頼<rt>いらい</rt></ruby>してください。",
             "translation": "Jika ada keperluan, silakan meminta bantuan kepada tenaga ahli."
           },
           {
-            "kanji": "季節や天候に合った<ruby>衣服<rt>いふく</rt></ruby>を選ぶことが大切です。",
+            "kanji": "<ruby>季節<rt>きせつ</rt></ruby>や<ruby>天候<rt>てんこう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>った<ruby>衣服<rt>いふく</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶことが<ruby>大切<rt>たいせつ</rt></ruby>です。",
             "translation": "Penting untuk memilih pakaian yang sesuai dengan musim dan cuaca."
           }
         ],
@@ -11786,31 +11786,31 @@
         ],
         "examples": [
           {
-            "kanji": "この記号は危険を表している。",
+            "kanji": "この<ruby>記号<rt>きごう</rt></ruby>は<ruby>危険<rt>きけん</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>している。",
             "translation": "Simbol ini menunjukkan bahaya."
           },
           {
-            "kanji": "二人の意見が一致したので、計画を進めることにした。",
+            "kanji": "<ruby>二人<rt>ふたり</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>が<ruby>一致<rt>いっち</rt></ruby>したので、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めることにした。",
             "translation": "Karena pendapat keduanya sejalan, kami memutuskan melanjutkan rencana."
           },
           {
-            "kanji": "会議では、問題を解決するための案がいくつも出された。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>では、<ruby>問題<rt>もんだい</rt></ruby>を<ruby>解決<rt>かいけつ</rt></ruby>するための<ruby>案<rt>あん</rt></ruby>がいくつも<ruby>出<rt>だ</rt></ruby>された。",
             "translation": "Dalam rapat, beberapa usulan untuk menyelesaikan masalah diajukan."
           },
           {
-            "kanji": "試験の前に、重要な言葉を暗記した。",
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>を<ruby>暗記<rt>あんき</rt></ruby>した。",
             "translation": "Sebelum ujian, saya menghafal kata-kata penting."
           },
           {
-            "kanji": "<ruby>あらゆる</ruby>年代の人が参加できるように、会場を準備した。",
+            "kanji": "あらゆる<ruby>年代<rt>ねんだい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>できるように、<ruby>会場<rt>かいじょう</rt></ruby>を<ruby>準備<rt>じゅんび</rt></ruby>した。",
             "translation": "Tempat acara disiapkan agar orang dari segala usia dapat berpartisipasi."
           },
           {
-            "kanji": "会議には電車、あるいはバスで来てください。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>には<ruby>電車<rt>でんしゃ</rt></ruby>、あるいはバスで<ruby>来<rt>き</rt></ruby>てください。",
             "translation": "Silakan datang ke rapat dengan kereta atau bus."
           },
           {
-            "kanji": "この変化は、社会の新しい傾向の<ruby>現<rt>あらわ</rt></ruby>れかもしれない。",
+            "kanji": "この<ruby>変化<rt>へんか</rt></ruby>は、<ruby>社会<rt>しゃかい</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>傾向<rt>けいこう</rt></ruby>の<ruby>現<rt>あらわ</rt></ruby>れかもしれない。",
             "translation": "Perubahan ini mungkin merupakan tanda dari kecenderungan baru di masyarakat."
           }
         ],
