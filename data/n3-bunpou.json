@@ -11568,7 +11568,7 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>夏休<rt>なつやす</rt></ruby>みみに<ruby>一家<rt>いっか</rt></ruby>で<ruby>海<rt>うみ</rt></ruby>へ<ruby>出<rt>で</rt></ruby>かけた。",
+            "kanji": "<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>一家<rt>いっか</rt></ruby>で<ruby>海<rt>うみ</rt></ruby>へ<ruby>出<rt>で</rt></ruby>かけた。",
             "translation": "Saat liburan musim panas, seluruh keluarga pergi ke laut."
           },
           {
@@ -27396,37 +27396,37 @@
     "sentencePatterns": [
       {
         "title": "Menggunakan sarana transportasi",
-        "formula": "[Pelaku/topik] は + [Sarana transportasi] を + 利用する。",
+        "formula": "[Pelaku/topik] は + [Sarana transportasi] を + <ruby>利用<rt>りよう</rt></ruby>する（りようする／menggunakan）。",
         "explanation": "を menandai sarana atau layanan transportasi yang digunakan.",
-        "example": "通勤には、電車などの交通機関を利用しています。",
+        "example": "<ruby>通勤<rt>つうきん</rt></ruby>には、<ruby>電車<rt>でんしゃ</rt></ruby>などの<ruby>交通機関<rt>こうつうきかん</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>しています。",
         "translation": "Untuk pergi bekerja, saya menggunakan sarana transportasi seperti kereta."
       },
       {
         "title": "Menyatakan perpindahan dari asal ke tujuan",
-        "formula": "[Tempat asal] から + [Tempat tujuan] まで + [Kendaraan] で + 移動する。",
+        "formula": "[Tempat asal] から + [Tempat tujuan] まで + [Kendaraan] で + <ruby>移動<rt>いどう</rt></ruby>する（いどうする／berpindah atau bergerak）。",
         "explanation": "から menandai titik awal, まで menandai batas tujuan, dan で menandai sarana transportasi.",
-        "example": "駅から会社までバスで通勤しています。",
+        "example": "<ruby>駅<rt>えき</rt></ruby>から<ruby>会社<rt>かいしゃ</rt></ruby>までバスで<ruby>通勤<rt>つうきん</rt></ruby>しています。",
         "translation": "Saya pergi bekerja dengan bus dari stasiun sampai kantor."
       },
       {
         "title": "Menyatakan perpindahan jalur atau kendaraan",
-        "formula": "[Jalur/kendaraan asal] から + [Jalur/kendaraan tujuan] に + 乗り換える。",
+        "formula": "[Jalur/kendaraan asal] から + [Jalur/kendaraan tujuan] に + <ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>える（のりかえる／berpindah kendaraan atau jalur）。",
         "explanation": "から menandai jalur atau kendaraan yang ditinggalkan, sedangkan に menandai jalur atau kendaraan setelah berpindah.",
-        "example": "次の駅で地下鉄からJRに乗り換えてください。",
+        "example": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>地下鉄<rt>ちかてつ</rt></ruby>からJRに<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えてください。",
         "translation": "Silakan berpindah dari kereta bawah tanah ke JR di stasiun berikutnya."
       },
       {
         "title": "Menyatakan keterlambatan layanan transportasi",
-        "formula": "[Kendaraan/layanan] が + 遅延する。",
+        "formula": "[Kendaraan/layanan] が + <ruby>遅延<rt>ちえん</rt></ruby>する（ちえんする／mengalami keterlambatan）。",
         "explanation": "が menandai layanan yang mengalami keterlambatan.",
-        "example": "大雨のため、電車が遅延しています。",
+        "example": "<ruby>大雨<rt>おおあめ</rt></ruby>のため、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅延<rt>ちえん</rt></ruby>しています。",
         "translation": "Karena hujan lebat, kereta sedang mengalami keterlambatan."
       },
       {
         "title": "Menyatakan pengiriman barang dengan layanan tertentu",
-        "formula": "[Barang] を + [Layanan pengiriman] で + 送る。",
+        "formula": "[Barang] を + [Layanan pengiriman] で + <ruby>送<rt>おく</rt></ruby>る（おくる／mengirim）。",
         "explanation": "を menandai barang yang dikirim, sedangkan で menunjukkan sarana atau layanan yang digunakan.",
-        "example": "荷物を宅配便で送りました。",
+        "example": "<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>宅配便<rt>たくはいびん</rt></ruby>で<ruby>送<rt>おく</rt></ruby>りました。",
         "translation": "Saya mengirim paket menggunakan layanan pengiriman."
       }
     ],
@@ -28004,37 +28004,37 @@
     "sentencePatterns": [
       {
         "title": "Mengurus prosedur di kantor pemerintahan",
-        "formula": "[Tempat/loket] で + [Prosedur] を + する。",
+        "formula": "[Tempat/loket] で + [Prosedur] の + <ruby>手続<rt>てつづ</rt></ruby>きをする（てつづきをする／mengurus prosedur）。",
         "explanation": "で menandai tempat mengurus administrasi dan を menandai prosedur yang dilakukan.",
-        "example": "市役所の窓口で住所変更の手続きをしました。",
+        "example": "<ruby>市役所<rt>しやくしょ</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>で<ruby>住所変更<rt>じゅうしょへんこう</rt></ruby>の<ruby>手続<rt>てつづ</rt></ruby>きをしました。",
         "translation": "Saya mengurus prosedur perubahan alamat di loket kantor pemerintahan kota."
       },
       {
         "title": "Menyerahkan dokumen kepada loket",
-        "formula": "[Dokumen] を + [Loket/pihak penerima] に + 提出する。",
+        "formula": "[Dokumen] を + [Loket/pihak penerima] に + <ruby>提出<rt>ていしゅつ</rt></ruby>する（ていしゅつする／menyerahkan dokumen）。",
         "explanation": "を menandai dokumen yang diserahkan; に menandai pihak atau tempat tujuan penyerahan.",
-        "example": "必要書類を市役所の窓口に提出してください。",
+        "example": "<ruby>必要書類<rt>ひつようしょるい</rt></ruby>を<ruby>市役所<rt>しやくしょ</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>に<ruby>提出<rt>ていしゅつ</rt></ruby>してください。",
         "translation": "Silakan serahkan dokumen yang diperlukan ke loket kantor pemerintahan kota."
       },
       {
         "title": "Memverifikasi identitas",
-        "formula": "[Petugas/lembaga] は + [Identitas] を + 確認する。",
+        "formula": "[Petugas/lembaga] は + [Identitas] を + <ruby>確認<rt>かくにん</rt></ruby>する（かくにんする／memeriksa atau memastikan identitas）。",
         "explanation": "を menandai identitas atau informasi yang diperiksa.",
-        "example": "手続きをする前に、身分証明書で本人確認をします。",
+        "example": "<ruby>手続<rt>てつづ</rt></ruby>きをする<ruby>前<rt>まえ</rt></ruby>に、<ruby>身分証明書<rt>みぶんしょうめいしょ</rt></ruby>で<ruby>本人確認<rt>ほんにんかくにん</rt></ruby>をします。",
         "translation": "Sebelum mengurus prosedur, identitas akan diverifikasi menggunakan dokumen identitas."
       },
       {
         "title": "Menyatakan dokumen diterima secara resmi",
-        "formula": "[Dokumen/permohonan] が + 受理される。",
-        "explanation": "が menandai dokumen yang diterima; 受理される adalah bentuk pasif dari 受理する.",
-        "example": "提出した申込書は、正式に受理されました。",
+        "formula": "[Dokumen/permohonan] が + <ruby>受理<rt>じゅり</rt></ruby>される（じゅりされる／diterima secara resmi）。",
+        "explanation": "が menandai dokumen yang diterima; <ruby>受理<rt>じゅり</rt></ruby>される（じゅりされる／diterima secara resmi） adalah bentuk pasif dari <ruby>受理<rt>じゅり</rt></ruby>する（じゅりする／menerima secara resmi）。",
+        "example": "<ruby>提出<rt>ていしゅつ</rt></ruby>した<ruby>申込書<rt>もうしこみしょ</rt></ruby>は、<ruby>正式<rt>せいしき</rt></ruby>に<ruby>受理<rt>じゅり</rt></ruby>されました。",
         "translation": "Formulir permohonan yang diserahkan telah diterima secara resmi."
       },
       {
         "title": "Membubuhkan cap pada dokumen",
-        "formula": "[Dokumen] に + [Cap pribadi] を + 押す／捺印する。",
+        "formula": "[Dokumen] に + [Cap pribadi] を + <ruby>押<rt>お</rt></ruby>す（おす／membubuhkan cap）／<ruby>捺印<rt>なついん</rt></ruby>する（なついんする／membubuhkan cap resmi）。",
         "explanation": "に menandai dokumen yang diberi cap; を menandai cap yang dibubuhkan.",
-        "example": "必要書類に実印を捺印してください。",
+        "example": "<ruby>必要書類<rt>ひつようしょるい</rt></ruby>に<ruby>実印<rt>じついん</rt></ruby>を<ruby>捺印<rt>なついん</rt></ruby>してください。",
         "translation": "Silakan bubuhkan cap resmi pada dokumen yang diperlukan."
       }
     ],
@@ -28609,37 +28609,37 @@
     "sentencePatterns": [
       {
         "title": "Mengolah bahan menjadi produk atau komponen",
-        "formula": "[Bahan baku] を + 加工する。",
-        "explanation": "を menandai bahan yang diolah; 加工する berarti memproses bahan menjadi bentuk atau sifat lain.",
-        "example": "工場では原材料を加工して部品を作ります。",
+        "formula": "[Bahan baku] を + <ruby>加工<rt>かこう</rt></ruby>する（かこうする／mengolah bahan）。",
+        "explanation": "を menandai bahan yang diolah; <ruby>加工<rt>かこう</rt></ruby>する（かこうする／mengolah） berarti memproses bahan menjadi bentuk atau sifat lain.",
+        "example": "<ruby>工場<rt>こうじょう</rt></ruby>では<ruby>原材料<rt>げんざいりょう</rt></ruby>を<ruby>加工<rt>かこう</rt></ruby>して<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。",
         "translation": "Di pabrik, bahan baku diolah untuk membuat komponen."
       },
       {
         "title": "Merakit bagian-bagian menjadi satu",
-        "formula": "[Komponen] を + 組み立てる。",
+        "formula": "[Komponen] を + <ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てる（くみたてる／merakit）。",
         "explanation": "を menandai bagian-bagian yang dirakit menjadi satu produk.",
-        "example": "作業員が部品を組み立てています。",
+        "example": "<ruby>作業員<rt>さぎょういん</rt></ruby>が<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てています。",
         "translation": "Pekerja sedang merakit komponen."
       },
       {
         "title": "Memeriksa barang sebelum dikirim",
-        "formula": "[Barang/produk] を + 検品する。",
-        "explanation": "を menandai produk yang diperiksa untuk memastikan kondisi dan jumlahnya.",
-        "example": "出荷する前に、製品を一つずつ検品します。",
+        "formula": "[Barang/produk] を + <ruby>検品<rt>けんぴん</rt></ruby>する（けんぴんする／memeriksa barang sebelum dikirim）。",
+        "explanation": "を menandai produk yang diperiksa untuk memastikan kondisi dan jumlahnya; <ruby>検品<rt>けんぴん</rt></ruby>する（けんぴんする／memeriksa barang sebelum dikirim） digunakan sebelum produk dikirim.",
+        "example": "<ruby>出荷<rt>しゅっか</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>製品<rt>せいひん</rt></ruby>を一つずつ<ruby>検品<rt>けんぴん</rt></ruby>します。",
         "translation": "Sebelum dikirim, setiap produk diperiksa satu per satu."
       },
       {
         "title": "Memastikan produk sesuai standar",
-        "formula": "[Produk] が + [Standar] に + 合っているか + 確認する。",
-        "explanation": "に合っている berarti sesuai dengan standar atau ketentuan. か menjadikan bagian tersebut hal yang diperiksa.",
-        "example": "製品が規格に合っているか確認します。",
+        "formula": "[Produk] が + [Standar] に + <ruby>合<rt>あ</rt></ruby>っているか + <ruby>確認<rt>かくにん</rt></ruby>する（かくにんする／memastikan kesesuaian）。",
+        "explanation": "に<ruby>合<rt>あ</rt></ruby>っている berarti sesuai dengan standar atau ketentuan. か menjadikan bagian tersebut hal yang diperiksa.",
+        "example": "<ruby>製品<rt>せいひん</rt></ruby>が<ruby>規格<rt>きかく</rt></ruby>に<ruby>合<rt>あ</rt></ruby>っているか<ruby>確認<rt>かくにん</rt></ruby>します。",
         "translation": "Kami memeriksa apakah produk sesuai dengan spesifikasi."
       },
       {
         "title": "Mengelola jumlah produksi dan persediaan",
-        "formula": "[Pihak/pabrik] は + [Jumlah produksi/persediaan] を + 管理する。",
-        "explanation": "を menandai hal yang dikelola; 管理する berarti mengatur atau mengelola.",
-        "example": "工場では生産量と在庫を管理しています。",
+        "formula": "[Pihak/pabrik] は + [Jumlah produksi/persediaan] を + <ruby>管理<rt>かんり</rt></ruby>する（かんりする／mengelola produksi dan persediaan）。",
+        "explanation": "を menandai hal yang dikelola; <ruby>管理<rt>かんり</rt></ruby>する（かんりする／mengelola atau mengendalikan produksi dan persediaan） berarti mengatur agar proses dan stok tetap terpantau.",
+        "example": "<ruby>工場<rt>こうじょう</rt></ruby>では<ruby>生産量<rt>せいさんりょう</rt></ruby>と<ruby>在庫<rt>ざいこ</rt></ruby>を<ruby>管理<rt>かんり</rt></ruby>しています。",
         "translation": "Di pabrik, jumlah produksi dan persediaan dikelola."
       }
     ],
@@ -29219,37 +29219,37 @@
     "sentencePatterns": [
       {
         "title": "Menyatakan tempat mulai bekerja",
-        "formula": "[Orang] は + [Perusahaan/lembaga] に + 就職する。",
+        "formula": "[Orang] は + [Perusahaan/lembaga] に + <ruby>就職<rt>しゅうしょく</rt></ruby>する（しゅうしょくする／mulai bekerja di perusahaan atau lembaga）。",
         "explanation": "に menandai perusahaan atau lembaga tempat seseorang mulai bekerja.",
-        "example": "大学を卒業してから、製造会社に就職しました。",
+        "example": "<ruby>大学<rt>だいがく</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>してから、<ruby>製造会社<rt>せいぞうがいしゃ</rt></ruby>に<ruby>就職<rt>しゅうしょく</rt></ruby>しました。",
         "translation": "Setelah lulus universitas, saya mulai bekerja di perusahaan manufaktur."
       },
       {
         "title": "Menyatakan perekrutan pekerja",
-        "formula": "[Perusahaan] は + [Posisi/pekerja] を + 募集する。",
+        "formula": "[Perusahaan] は + [Posisi/pekerja] を + <ruby>募集<rt>ぼしゅう</rt></ruby>する（ぼしゅうする／merekrut atau membuka lowongan）。",
         "explanation": "を menandai posisi atau orang yang sedang dicari oleh perusahaan.",
-        "example": "その会社は新しい作業員を募集しています。",
+        "example": "その<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>作業員<rt>さぎょういん</rt></ruby>を<ruby>募集<rt>ぼしゅう</rt></ruby>しています。",
         "translation": "Perusahaan itu sedang merekrut pekerja baru."
       },
       {
         "title": "Menyatakan berhenti dari pekerjaan",
-        "formula": "[Orang] は + [Perusahaan/tempat kerja] を + 退職する。",
+        "formula": "[Orang] は + [Perusahaan/tempat kerja] を + <ruby>退職<rt>たいしょく</rt></ruby>する（たいしょくする／berhenti bekerja）。",
         "explanation": "を menandai tempat kerja atau perusahaan yang ditinggalkan saat seseorang berhenti bekerja.",
-        "example": "父は今年の三月に会社を退職しました。",
+        "example": "<ruby>父<rt>ちち</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby>の<ruby>三月<rt>さんがつ</rt></ruby>に<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>退職<rt>たいしょく</rt></ruby>しました。",
         "translation": "Ayah berhenti bekerja dari perusahaan pada bulan Maret tahun ini."
       },
       {
         "title": "Membuat perjanjian kerja",
-        "formula": "[Pekerja/perusahaan] は + [Pihak lain] と + [Kontrak] を + 結ぶ。",
+        "formula": "[Pekerja/perusahaan] は + [Pihak lain] と + [Kontrak] を + <ruby>結<rt>むす</rt></ruby>ぶ（むすぶ／mengadakan perjanjian）。",
         "explanation": "と menandai pihak yang membuat perjanjian bersama; を menandai kontrak yang dibuat.",
-        "example": "入社するとき、会社と雇用契約を結びました。",
+        "example": "<ruby>入社<rt>にゅうしゃ</rt></ruby>するとき、<ruby>会社<rt>かいしゃ</rt></ruby>と<ruby>雇用契約<rt>こようけいやく</rt></ruby>を<ruby>結<rt>むす</rt></ruby>びました。",
         "translation": "Saat mulai bekerja, saya membuat kontrak kerja dengan perusahaan."
       },
       {
         "title": "Mengambil cuti berbayar",
-        "formula": "[Karyawan] は + [Jenis cuti] を + 取得する。",
+        "formula": "[Karyawan] は + [Jenis cuti] を + <ruby>取得<rt>しゅとく</rt></ruby>する（しゅとくする／memperoleh atau mengambil secara resmi）。",
         "explanation": "を menandai hak atau jenis cuti yang diambil; 取得する berarti memperoleh atau mengambil secara resmi.",
-        "example": "正社員は条件を満たすと、有給休暇を取得できます。",
+        "example": "<ruby>正社員<rt>せいしゃいん</rt></ruby>は<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>満<rt>み</rt></ruby>たすと、<ruby>有給休暇<rt>ゆうきゅうきゅうか</rt></ruby>を<ruby>取得<rt>しゅとく</rt></ruby>できます。",
         "translation": "Karyawan tetap dapat mengambil cuti berbayar jika memenuhi persyaratan."
       }
     ],
@@ -29833,37 +29833,37 @@
     "sentencePatterns": [
       {
         "title": "Menyatakan tempat menginap",
-        "formula": "[Orang/wisatawan] は + [Penginapan] に + 泊まる／宿泊する。",
+        "formula": "[Orang/wisatawan] は + [Penginapan] に + <ruby>泊<rt>と</rt></ruby>まる（とまる／menginap）／<ruby>宿泊<rt>しゅくはく</rt></ruby>する（しゅくはくする／menginap）。",
         "explanation": "に menandai tempat seseorang menginap.",
-        "example": "京都では、伝統的な旅館に泊まりました。",
+        "example": "<ruby>京都<rt>きょうと</rt></ruby>では、<ruby>伝統的<rt>でんとうてき</rt></ruby>な<ruby>旅館<rt>りょかん</rt></ruby>に<ruby>泊<rt>と</rt></ruby>まりました。",
         "translation": "Di Kyoto, saya menginap di ryokan tradisional."
       },
       {
         "title": "Mengunjungi tempat wisata",
-        "formula": "[Wisatawan] は + [Tempat wisata] を + 訪れる。",
+        "formula": "[Wisatawan] は + [Tempat wisata] を + <ruby>訪<rt>おとず</rt></ruby>れる（おとずれる／mengunjungi）。",
         "explanation": "を menandai tempat yang dikunjungi.",
-        "example": "多くの観光客が京都の名所を訪れます。",
+        "example": "<ruby>多<rt>おお</rt></ruby>くの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>京都<rt>きょうと</rt></ruby>の<ruby>名所<rt>めいしょ</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れます。",
         "translation": "Banyak wisatawan mengunjungi tempat-tempat terkenal di Kyoto."
       },
       {
         "title": "Memesan kamar penginapan",
-        "formula": "[Orang] は + [Kamar] を + 予約する。",
+        "formula": "[Orang] は + [Kamar] を + <ruby>予約<rt>よやく</rt></ruby>する（よやくする／memesan）。",
         "explanation": "を menandai kamar atau layanan yang dipesan.",
-        "example": "旅行会社を通してホテルの客室を予約しました。",
+        "example": "<ruby>旅行会社<rt>りょこうがいしゃ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>してホテルの<ruby>客室<rt>きゃくしつ</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>しました。",
         "translation": "Saya memesan kamar hotel melalui agen perjalanan."
       },
       {
         "title": "Melakukan check-in",
         "formula": "[Tamu] は + [Penginapan] に + チェックインする。",
         "explanation": "に menandai tempat tujuan untuk melakukan check-in.",
-        "example": "午後三時にホテルにチェックインしました。",
+        "example": "<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>にホテルにチェックインしました。",
         "translation": "Saya melakukan check-in di hotel pukul tiga sore."
       },
       {
         "title": "Menyatakan bentuk perjalanan",
-        "formula": "[Orang/keluarga] は + [Kelompok/cara perjalanan] で + 旅行する。",
+        "formula": "[Orang/keluarga] は + [Kelompok/cara perjalanan] で + <ruby>旅行<rt>りょこう</rt></ruby>する（りょこうする／melakukan perjalanan）。",
         "explanation": "で menandai bentuk atau cara perjalanan, misalnya perjalanan kelompok atau perjalanan pribadi.",
-        "example": "今回は家族で個人旅行を楽しみました。",
+        "example": "<ruby>今回<rt>こんかい</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>で<ruby>個人旅行<rt>こじんりょこう</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみました。",
         "translation": "Kali ini kami menikmati perjalanan pribadi bersama keluarga."
       }
     ],
