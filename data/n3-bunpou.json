@@ -28625,7 +28625,7 @@
         "title": "Memeriksa barang sebelum dikirim",
         "formula": "[Barang/produk] を + <ruby>検品<rt>けんぴん</rt></ruby>する（けんぴんする／memeriksa barang sebelum dikirim）。",
         "explanation": "を menandai produk yang diperiksa untuk memastikan kondisi dan jumlahnya; <ruby>検品<rt>けんぴん</rt></ruby>する（けんぴんする／memeriksa barang sebelum dikirim） digunakan sebelum produk dikirim.",
-        "example": "<ruby>出荷<rt>しゅっか</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>製品<rt>せいひん</rt></ruby>を一つずつ<ruby>検品<rt>けんぴん</rt></ruby>します。",
+        "example": "<ruby>出荷<rt>しゅっか</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>製品<rt>せいひん</rt></ruby>を<ruby>一<rt>ひと</rt></ruby>つずつ<ruby>検品<rt>けんぴん</rt></ruby>します。",
         "translation": "Sebelum dikirim, setiap produk diperiksa satu per satu."
       },
       {
@@ -29248,7 +29248,7 @@
       {
         "title": "Mengambil cuti berbayar",
         "formula": "[Karyawan] は + [Jenis cuti] を + <ruby>取得<rt>しゅとく</rt></ruby>する（しゅとくする／memperoleh atau mengambil secara resmi）。",
-        "explanation": "を menandai hak atau jenis cuti yang diambil; 取得する berarti memperoleh atau mengambil secara resmi.",
+        "explanation": "を menandai hak atau jenis cuti yang diambil; <ruby>取得<rt>しゅとく</rt></ruby>する（しゅとくする／memperoleh atau mengambil secara resmi） berarti memperoleh atau mengambilnya secara resmi.",
         "example": "<ruby>正社員<rt>せいしゃいん</rt></ruby>は<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>満<rt>み</rt></ruby>たすと、<ruby>有給休暇<rt>ゆうきゅうきゅうか</rt></ruby>を<ruby>取得<rt>しゅとく</rt></ruby>できます。",
         "translation": "Karyawan tetap dapat mengambil cuti berbayar jika memenuhi persyaratan."
       }
