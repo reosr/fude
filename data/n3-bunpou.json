@@ -13342,7 +13342,7 @@
           {
             "title": "Merasakan penderitaan",
             "formula": "[Kata Benda (orang)] は + 苦痛（くつう／penderitaan atau rasa sakit）を + 感じる（かんじる／merasakan）。",
-            "explanation": "は memperkenalkan orang yang mengalami perasaan tersebut. を menandai hal yang dirasakan. 苦痛を感じる berarti merasakan penderitaan atau rasa sakit, baik secara fisik maupun emosional.",
+            "explanation": "は memperkenalkan orang yang mengalami perasaan tersebut. を menandai hal yang dirasakan. 苦痛（くつう／penderitaan）を感じる（かんじる／merasakan） berarti merasakan penderitaan atau rasa sakit, baik secara fisik maupun emosional.",
             "sourcePhrase": "苦痛を感じる"
           }
         ]
@@ -13933,7 +13933,7 @@
           {
             "title": "Menyatakan peningkatan permintaan penginapan",
             "formula": "[Wilayah] では + [宿泊施設（しゅくはくしせつ／fasilitas penginapan）] への + 需要（じゅよう／permintaan） が + 高まる（たかまる／meningkat）。",
-            "explanation": "では menandai wilayah yang sedang dibicarakan. への menghubungkan fasilitas dengan permintaan yang ditujukan kepadanya. 需要が高まる berarti permintaan meningkat; ungkapan ini sering dipakai saat membicarakan hotel, perumahan, atau layanan.",
+            "explanation": "では menandai wilayah yang sedang dibicarakan. への menghubungkan fasilitas dengan permintaan yang ditujukan kepadanya. 需要（じゅよう／permintaan）が高まる（たかまる／meningkat） berarti permintaan meningkat; ungkapan ini sering dipakai saat membicarakan hotel, perumahan, atau layanan.",
             "sourcePhrase": "宿泊施設への需要が高まる"
           }
         ]
@@ -14009,7 +14009,7 @@
           {
             "title": "Kehilangan kepercayaan",
             "formula": "[Kata Benda (orang)] は + 信用（しんよう／kepercayaan）を + 失う（うしなう／kehilangan）。",
-            "explanation": "は memperkenalkan orang yang kehilangan sesuatu. を menandai hal yang hilang. 信用を失う berarti kehilangan kepercayaan dari orang lain.",
+            "explanation": "は memperkenalkan orang yang kehilangan sesuatu. を menandai hal yang hilang. 信用（しんよう／kepercayaan）を失う（うしなう／kehilangan） berarti kehilangan kepercayaan dari orang lain.",
             "sourcePhrase": "信用を失う"
           }
         ]
@@ -17432,7 +17432,7 @@
           {
             "title": "Menyatakan suatu pihak menguasai wilayah",
             "formula": "[Negara/pihak] は + [Wilayah] を + 支配する（しはいする／menguasai atau memerintah）。",
-            "explanation": "は memperkenalkan negara atau pihak yang memegang kekuasaan. を menandai wilayah yang dikuasai. 支配する digunakan untuk menjelaskan penguasaan wilayah, kelompok, atau sistem oleh pihak yang memiliki kekuatan.",
+            "explanation": "は memperkenalkan negara atau pihak yang memegang kekuasaan. を menandai wilayah yang dikuasai. 支配する（しはいする／menguasai） digunakan untuk menjelaskan penguasaan wilayah, kelompok, atau sistem oleh pihak yang memiliki kekuatan.",
             "sourcePhrase": "地域を支配する"
           }
         ]
@@ -17731,7 +17731,7 @@
           {
             "title": "Menyatakan perpindahan dari daerah ke Tokyo",
             "formula": "[地方（ちほう／daerah）] から + 上京する（じょうきょうする／pergi ke Tokyo dari daerah）。",
-            "explanation": "から menandai tempat asal. 上京する digunakan ketika seseorang pergi atau pindah ke Tokyo, terutama dari daerah lain di Jepang. Ungkapan ini tidak perlu diikuti 東京へ karena makna tujuan Tokyo sudah terkandung dalam kata 上京する.",
+            "explanation": "から menandai tempat asal. 上京する（じょうきょうする／pergi atau pindah ke Tokyo） digunakan ketika seseorang pergi atau pindah ke Tokyo, terutama dari daerah lain di Jepang. Ungkapan ini tidak perlu diikuti 東京（とうきょう／Tokyo）へ karena makna tujuan Tokyo sudah terkandung dalam kata 上京する（じょうきょうする／pergi atau pindah ke Tokyo）.",
             "sourcePhrase": "地方から上京する"
           }
         ]
@@ -18892,7 +18892,7 @@
           {
             "title": "Menyatakan kenaikan harga barang",
             "formula": "[Wilayah/waktu] は + 物価（ぶっか／tingkat harga barang）が + 上がる（あがる／naik）。",
-            "explanation": "は memperkenalkan wilayah atau periode yang dibicarakan. が menandai tingkat harga barang yang berubah. 物価が上がる berarti harga barang secara umum meningkat, bukan hanya harga satu produk.",
+            "explanation": "は memperkenalkan wilayah atau periode yang dibicarakan. が menandai tingkat harga barang yang berubah. 物価（ぶっか／tingkat harga barang）が上がる（あがる／naik） berarti harga barang secara umum meningkat, bukan hanya harga satu produk.",
             "sourcePhrase": "物価が上がる"
           }
         ]
@@ -18955,8 +18955,8 @@
         "sentencePatterns": [
           {
             "title": "Menyatakan matahari terbenam di cakrawala",
-            "formula": "太陽（たいよう／matahari）が + 地平線（ちへいせん／garis cakrawala）の向こうに + 沈む（しずむ／terbenam）。",
-            "explanation": "が menandai matahari sebagai subjek. の向こうに menunjukkan lokasi di balik garis cakrawala. 沈む（しずむ／terbenam） digunakan untuk matahari, bulan, atau benda yang bergerak turun di bawah garis pandang.",
+            "formula": "太陽（たいよう／matahari）が + 地平線（ちへいせん／garis cakrawala）の向こう（むこう／bagian di balik）に + 沈む（しずむ／terbenam）。",
+            "explanation": "が menandai matahari sebagai subjek. の向こう（むこう／bagian di balik）に menunjukkan lokasi di balik garis cakrawala. 沈む（しずむ／terbenam） digunakan untuk matahari, bulan, atau benda yang bergerak turun di bawah garis pandang.",
             "sourcePhrase": "太陽が地平線の向こうに沈む"
           }
         ]
@@ -25857,7 +25857,7 @@
           {
             "title": "Menyatakan jaksa mengajukan tuntutan pidana",
             "formula": "[Jaksa/kejaksaan] は + 容疑者（ようぎしゃ／tersangka）を + 起訴する（きそする／mengajukan tuntutan pidana）。",
-            "explanation": "は memperkenalkan pihak kejaksaan sebagai pihak yang mengajukan tuntutan. を menandai orang yang dikenai proses penuntutan. 起訴する berarti mengajukan perkara pidana ke pengadilan; kata ini berbeda dari 逮捕する yang berarti menangkap.",
+            "explanation": "は memperkenalkan pihak kejaksaan sebagai pihak yang mengajukan tuntutan. を menandai orang yang dikenai proses penuntutan. 起訴する（きそする／mengajukan perkara pidana ke pengadilan） berarti mengajukan perkara pidana ke pengadilan; kata ini berbeda dari 逮捕する（たいほする／menangkap） yang berarti menangkap.",
             "sourcePhrase": "容疑者を起訴する"
           }
         ]
