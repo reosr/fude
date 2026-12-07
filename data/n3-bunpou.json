@@ -8656,7 +8656,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 切れない — tidak sanggup menyelesaikan semuanya",
-        "formula": "[Batang bentuk-ます] + 切れない（tidak sanggup menuntaskan atau menghabiskan）。<br>食べます（たべます／makan） → 食べ切れない（たべきれない／tidak sanggup menghabiskan semuanya）。<br>使います（つかいます／menggunakan） → 使い切れない（つかいきれない／tidak dapat menggunakan semuanya sampai habis）。",
+        "formula": "[Batang bentuk-ます] + <ruby>切<rt>き</rt></ruby>れない（きれない／tidak sanggup menuntaskan atau menghabiskan）(tidak sanggup menuntaskan atau menghabiskan）。<br>食べます（たべます／makan） → 食べ切れない（たべきれない／tidak sanggup menghabiskan semuanya）。<br>使います（つかいます／menggunakan） → 使い切れない（つかいきれない／tidak dapat menggunakan semuanya sampai habis）。",
         "meaning": "tidak mampu menghabiskan atau menyelesaikan semuanya",
         "explanation": "Ini adalah bentuk negatif dari kata kerja gabungan ～切る（きる／menuntaskan; menghabiskan）. Gunakan ketika jumlah, durasi, atau tingkat kesulitan membuat suatu hal tidak mungkin diselesaikan seluruhnya.",
         "nuance": "Sering menunjukkan bahwa jumlah atau bebannya terlalu besar bagi kemampuan atau waktu yang tersedia.",
@@ -8841,7 +8841,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + ようがない — tidak ada cara untuk ...",
-        "formula": "[Batang bentuk-ます] + ようがない。<br>調べます（しらべます／menyelidiki/memeriksa） → 調べようがない。<br>知ります（しります／mengetahui） → 知りようがない。",
+        "formula": "[Batang bentuk-ます] + ようがない。<br>調べます（しらべます／menyelidiki/memeriksa） → <ruby>調<rt>しら</rt></ruby>べようがない（しらべようがない／tidak ada cara untuk memeriksa）。<br>知ります（しります／mengetahui） → <ruby>知<rt>し</rt></ruby>りようがない（しりようがない／tidak ada cara untuk mengetahui）。",
         "meaning": "tidak ada cara atau kemungkinan untuk melakukan sesuatu",
         "explanation": "Pola ini digunakan ketika suatu tindakan tidak mungkin dilakukan karena tidak tersedia cara, informasi, atau sarana yang diperlukan. Bentuk ini lebih menekankan ketiadaan jalan untuk melakukan sesuatu daripada sekadar tidak mampu.",
         "nuance": "Sering digunakan bersama verba seperti 確かめる（たしかめる／memastikan; memeriksa）, 調べる（しらべる／memeriksa）, 知る（しる／mengetahui）, dan 説明する（せつめいする／menjelaskan）.",
@@ -8878,7 +8878,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない (ない diganti ず) + ずにはいられない — tidak bisa menahan diri untuk ...",
-        "formula": "[Kata Kerja bentuk-ない, ない diganti ず] + ずにはいられない。<br>Contoh: 笑わない（わらわない／tidak tertawa） → 笑わずにはいられない（わらわずにはいられない／tidak bisa menahan tawa）。<br>する → せずにはいられない。",
+        "formula": "[Kata Kerja bentuk-ない, ない diganti ず] + ずにはいられない。<br>Contoh: 笑わない（わらわない／tidak tertawa） → 笑わずにはいられない（わらわずにはいられない／tidak bisa menahan tawa）。<br>する → せずにはいられない（せずにはいられない／tidak bisa menahan diri untuk melakukannya）。",
         "meaning": "tidak bisa menahan diri untuk melakukan sesuatu; mau tidak mau ...",
         "explanation": "Pola ini menyatakan dorongan perasaan atau reaksi yang begitu kuat sehingga pembicara tidak mampu menahan diri untuk melakukan tindakan tersebut. Biasanya berkaitan dengan emosi, reaksi spontan, atau sesuatu yang sulit diabaikan.",
         "nuance": "Bukan kewajiban dari luar; dorongannya terasa berasal dari perasaan atau reaksi diri sendiri.",
@@ -8915,7 +8915,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な bentuk-で + しょうがない／しかたがない",
-        "formula": "Kata Kerja bentuk-て + しょうがない／しかたがない。<br>Kata Sifat-い: 眠い（ねむい／mengantuk） → 眠くてしょうがない。<br>Kata Sifat-な: 心配（しんぱい／khawatir）だ → 心配でしょうがない。",
+        "formula": "Kata Kerja bentuk-て + しょうがない／しかたがない。<br>Kata Sifat-い: 眠い（ねむい／mengantuk） → <ruby>眠<rt>ねむ</rt></ruby>くてしょうがない（ねむくてしょうがない／sangat mengantuk）。<br>Kata Sifat-な: 心配（しんぱい／khawatir）だ → <ruby>心配<rt>しんぱい</rt></ruby>でしょうがない（しんぱいでしょうがない／sangat khawatir）。",
         "meaning": "sangat ...; tidak tahan merasakan ...; terasa begitu ...",
         "explanation": "Pola ini menyatakan bahwa suatu perasaan, keadaan, atau sensasi terasa sangat kuat hingga sulit diabaikan. Sering dipakai dengan rasa kantuk, kekhawatiran, rasa ingin tahu, atau emosi lain.",
         "nuance": "Menekankan kuatnya perasaan atau keadaan yang sedang dialami pembicara.",
@@ -9077,7 +9077,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-て + も始まらない — tidak ada gunanya ...",
-        "formula": "[Kata Kerja bentuk-て] + も始まらない。",
+        "formula": "[Kata Kerja bentuk-て] + も<ruby>始<rt>はじ</rt></ruby>まらない（もはじまらない／tidak ada gunanya memulai）。",
         "meaning": "tidak ada gunanya ...; melakukan ... tidak akan mengubah keadaan",
         "explanation": "Pola ini menyatakan bahwa melakukan tindakan tertentu tidak akan membantu menyelesaikan keadaan atau membawa kemajuan. Sering dipakai untuk mengingatkan agar tidak terus mengeluh, menyesal, atau khawatir, lalu mengajak mencari tindakan yang lebih berguna.",
         "nuance": "Menilai suatu tindakan tidak akan membawa penyelesaian, kemudian mengarahkan perhatian ke langkah berikutnya.",
