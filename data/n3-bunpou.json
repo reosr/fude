@@ -11304,6 +11304,14 @@
           {
             "phrase": "笑顔を見せる",
             "meaning": "menunjukkan senyuman"
+          },
+          {
+            "phrase": "初対面の人と握手する",
+            "meaning": "berjabat tangan dengan orang yang baru pertama kali ditemui"
+          },
+          {
+            "phrase": "友人とおしゃべりする",
+            "meaning": "mengobrol dengan teman"
           }
         ],
         "examples": [
@@ -11354,6 +11362,10 @@
           {
             "phrase": "規則に違反する",
             "meaning": "melanggar peraturan"
+          },
+          {
+            "phrase": "工場の排水が川を汚染する",
+            "meaning": "air limbah pabrik mencemari sungai"
           }
         ],
         "examples": [
@@ -11600,6 +11612,10 @@
           {
             "phrase": "文章を引用する",
             "meaning": "mengutip tulisan"
+          },
+          {
+            "phrase": "会議の資料を印刷する",
+            "meaning": "mencetak bahan rapat"
           }
         ],
         "examples": [
@@ -11738,6 +11754,10 @@
           {
             "phrase": "案を出す",
             "meaning": "mengajukan usulan"
+          },
+          {
+            "phrase": "重要な語句を暗記する",
+            "meaning": "menghafal istilah penting"
           }
         ],
         "examples": [
@@ -12002,6 +12022,10 @@
           {
             "phrase": "学期が始まる",
             "meaning": "semester dimulai"
+          },
+          {
+            "phrase": "毎日日本語を学習する",
+            "meaning": "mempelajari bahasa Jepang setiap hari"
           }
         ],
         "examples": [
@@ -12171,6 +12195,14 @@
           {
             "phrase": "機嫌がいい",
             "meaning": "suasana hati sedang baik"
+          },
+          {
+            "phrase": "予想外の結果を覚悟する",
+            "meaning": "bersiap menerima hasil yang tidak terduga"
+          },
+          {
+            "phrase": "結果にがっかりする",
+            "meaning": "merasa kecewa terhadap hasil"
           }
         ],
         "examples": [
@@ -12243,6 +12275,14 @@
           {
             "phrase": "患者を救助する",
             "meaning": "menyelamatkan pasien"
+          },
+          {
+            "phrase": "京都を観光する",
+            "meaning": "berwisata di Kyoto"
+          },
+          {
+            "phrase": "野鳥の行動を観察する",
+            "meaning": "mengamati perilaku burung liar"
           }
         ],
         "examples": [
@@ -12451,6 +12491,10 @@
           {
             "phrase": "重要性を強調する",
             "meaning": "menekankan pentingnya"
+          },
+          {
+            "phrase": "団体に寄付する",
+            "meaning": "memberikan sumbangan kepada organisasi"
           }
         ],
         "examples": [
@@ -12715,6 +12759,10 @@
           {
             "phrase": "見当をつける",
             "meaning": "membuat perkiraan"
+          },
+          {
+            "phrase": "費用を計算する",
+            "meaning": "menghitung biaya"
           }
         ],
         "examples": [
@@ -12765,6 +12813,10 @@
           {
             "phrase": "交際が広い",
             "meaning": "memiliki pergaulan yang luas"
+          },
+          {
+            "phrase": "大学で講演する",
+            "meaning": "memberikan ceramah di universitas"
           }
         ],
         "examples": [
@@ -12874,6 +12926,10 @@
           {
             "phrase": "装置を設計する",
             "meaning": "merancang perangkat"
+          },
+          {
+            "phrase": "新しい校舎を建築する",
+            "meaning": "membangun gedung sekolah baru"
           }
         ],
         "examples": [
@@ -13412,6 +13468,10 @@
           {
             "phrase": "料金を支払う",
             "meaning": "membayar biaya"
+          },
+          {
+            "phrase": "予算から費用を支出する",
+            "meaning": "mengeluarkan biaya dari anggaran"
           }
         ],
         "examples": [
@@ -13512,6 +13572,14 @@
           {
             "phrase": "体温を測る",
             "meaning": "mengukur suhu tubuh"
+          },
+          {
+            "phrase": "医師が患者を診察する",
+            "meaning": "dokter memeriksa pasien"
+          },
+          {
+            "phrase": "友人の言葉を信じる",
+            "meaning": "memercayai perkataan teman"
           }
         ],
         "examples": [
@@ -13584,6 +13652,10 @@
           {
             "phrase": "先生の指導を受ける",
             "meaning": "mendapat bimbingan guru"
+          },
+          {
+            "phrase": "教師が学生を指導する",
+            "meaning": "guru membimbing siswa"
           }
         ],
         "examples": [
@@ -13655,6 +13727,10 @@
           {
             "phrase": "消費を減らす",
             "meaning": "mengurangi konsumsi"
+          },
+          {
+            "phrase": "電力を消費する",
+            "meaning": "mengonsumsi atau menggunakan energi listrik"
           }
         ],
         "examples": [
@@ -13775,6 +13851,14 @@
           {
             "phrase": "正直に話す",
             "meaning": "berbicara dengan jujur"
+          },
+          {
+            "phrase": "相手を信用する",
+            "meaning": "memercayai pihak lain"
+          },
+          {
+            "phrase": "専門家を信頼する",
+            "meaning": "memercayai seorang ahli"
           }
         ],
         "examples": [
@@ -14164,6 +14248,10 @@
           {
             "phrase": "水を節約する",
             "meaning": "menghemat air"
+          },
+          {
+            "phrase": "多くの生物が絶滅する",
+            "meaning": "banyak makhluk hidup mengalami kepunahan"
           }
         ],
         "examples": [
@@ -14278,6 +14366,10 @@
           {
             "phrase": "税を払う",
             "meaning": "membayar pajak"
+          },
+          {
+            "phrase": "利用時間を制限する",
+            "meaning": "membatasi waktu penggunaan"
           }
         ],
         "examples": [
@@ -14803,6 +14895,18 @@
           {
             "phrase": "通信が途切れる",
             "meaning": "komunikasi terputus"
+          },
+          {
+            "phrase": "自転車で通学する",
+            "meaning": "berangkat ke sekolah dengan sepeda"
+          },
+          {
+            "phrase": "列車が駅を通過する",
+            "meaning": "kereta melintasi stasiun tanpa berhenti"
+          },
+          {
+            "phrase": "遠くの相手と通信する",
+            "meaning": "berkomunikasi dengan orang yang berada jauh"
           }
         ],
         "examples": [
@@ -14978,6 +15082,10 @@
           {
             "phrase": "問題を解く",
             "meaning": "memecahkan soal"
+          },
+          {
+            "phrase": "目的地を通り過ぎる",
+            "meaning": "melewati tempat tujuan"
           }
         ],
         "examples": [
@@ -15102,6 +15210,10 @@
           {
             "phrase": "徹夜で働く",
             "meaning": "bekerja semalaman"
+          },
+          {
+            "phrase": "締め切り前に徹夜する",
+            "meaning": "begadang semalaman sebelum tenggat"
           }
         ],
         "examples": [
@@ -15488,6 +15600,14 @@
           {
             "phrase": "問題点を分析する",
             "meaning": "menganalisis masalah"
+          },
+          {
+            "phrase": "安定した暮らしを望む",
+            "meaning": "mengharapkan kehidupan yang stabil"
+          },
+          {
+            "phrase": "計画について話し合う",
+            "meaning": "membahas rencana bersama"
           }
         ],
         "examples": [
@@ -15723,6 +15843,10 @@
           {
             "phrase": "平均を出す",
             "meaning": "menghitung rata-rata"
+          },
+          {
+            "phrase": "平均すると三十分ほどかかる",
+            "meaning": "rata-rata membutuhkan sekitar tiga puluh menit"
           }
         ],
         "examples": [
@@ -16356,6 +16480,10 @@
           {
             "phrase": "勇気を出す",
             "meaning": "memberanikan diri"
+          },
+          {
+            "phrase": "大会で優勝する",
+            "meaning": "menjadi juara dalam turnamen"
           }
         ],
         "examples": [
@@ -16488,6 +16616,10 @@
           {
             "phrase": "道具を用いる",
             "meaning": "menggunakan alat"
+          },
+          {
+            "phrase": "上司が部下に命令する",
+            "meaning": "atasan memberi perintah kepada bawahan"
           }
         ],
         "examples": [
@@ -16887,6 +17019,14 @@
           {
             "phrase": "差別をなくす",
             "meaning": "menghapus diskriminasi"
+          },
+          {
+            "phrase": "担当者が現場で作業する",
+            "meaning": "petugas yang bertanggung jawab bekerja di lapangan"
+          },
+          {
+            "phrase": "出身で人を差別する",
+            "meaning": "mendiskriminasi seseorang berdasarkan asal daerah"
           }
         ],
         "examples": [
@@ -17646,6 +17786,14 @@
           {
             "phrase": "<ruby>遅刻<rt>ちこく</rt></ruby>しない",
             "meaning": "tidak datang terlambat"
+          },
+          {
+            "phrase": "会議に遅刻する",
+            "meaning": "terlambat menghadiri rapat"
+          },
+          {
+            "phrase": "指定の場所に駐車する",
+            "meaning": "memarkir kendaraan di tempat yang ditentukan"
           }
         ],
         "examples": [
@@ -17825,6 +17973,10 @@
           {
             "phrase": "何とか間に合う",
             "meaning": "bagaimanapun berhasil tepat waktu"
+          },
+          {
+            "phrase": "この問題を何とかする",
+            "meaning": "mengusahakan cara untuk menangani masalah ini"
           }
         ],
         "examples": [
@@ -17885,6 +18037,10 @@
           {
             "phrase": "<ruby>不公平<rt>ふこうへい</rt></ruby>な<ruby>決定<rt>けってい</rt></ruby>に<ruby>抵抗<rt>ていこう</rt></ruby>する",
             "meaning": "menentang keputusan yang tidak adil"
+          },
+          {
+            "phrase": "突然黙る",
+            "meaning": "tiba-tiba terdiam"
           }
         ],
         "examples": [
@@ -18020,6 +18176,10 @@
           {
             "phrase": "<ruby>願<rt>ねが</rt></ruby>いがかなう",
             "meaning": "keinginan terkabul"
+          },
+          {
+            "phrase": "趣味に熱中する",
+            "meaning": "menekuni hobi dengan antusias"
           }
         ],
         "examples": [
@@ -18506,6 +18666,10 @@
           {
             "phrase": "<ruby>食欲<rt>しょくよく</rt></ruby>がない",
             "meaning": "tidak nafsu makan"
+          },
+          {
+            "phrase": "病気に苦しむ",
+            "meaning": "menderita karena penyakit"
           }
         ],
         "examples": [
@@ -19275,6 +19439,10 @@
           {
             "phrase": "<ruby>席<rt>せき</rt></ruby>を<ruby>譲<rt>ゆず</rt></ruby>る",
             "meaning": "memberikan tempat duduk kepada orang lain"
+          },
+          {
+            "phrase": "工場で労働する",
+            "meaning": "bekerja di pabrik"
           }
         ],
         "examples": [
@@ -19806,6 +19974,10 @@
           {
             "phrase": "<ruby>胸<rt>むね</rt></ruby>がいっぱいになる",
             "meaning": "merasa sangat terharu"
+          },
+          {
+            "phrase": "医師が患者を手術する",
+            "meaning": "dokter melakukan operasi terhadap pasien"
           }
         ],
         "examples": [
@@ -20199,6 +20371,14 @@
           {
             "phrase": "<ruby>流行<rt>りゅうこう</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れる",
             "meaning": "tertinggal dari tren"
+          },
+          {
+            "phrase": "学者がその問題について論争する",
+            "meaning": "para akademisi berdebat mengenai masalah tersebut"
+          },
+          {
+            "phrase": "この言葉は若者の間で流行する",
+            "meaning": "kata ini menjadi populer di kalangan anak muda"
           }
         ],
         "examples": [
@@ -26381,6 +26561,10 @@
           {
             "phrase": "<ruby>定期的<rt>ていきてき</rt></ruby>に<ruby>通院<rt>つういん</rt></ruby>する",
             "meaning": "rutin berobat jalan"
+          },
+          {
+            "phrase": "医師が患者を治療する",
+            "meaning": "dokter merawat pasien"
           }
         ],
         "examples": [
@@ -26893,6 +27077,10 @@
           {
             "phrase": "<ruby>交通規則<rt>こうつうきそく</rt></ruby>を守る",
             "meaning": "mematuhi peraturan lalu lintas"
+          },
+          {
+            "phrase": "交通費を会社に請求する",
+            "meaning": "mengajukan penggantian biaya transportasi kepada perusahaan"
           }
         ],
         "usageNotes": [
@@ -27117,6 +27305,10 @@
           {
             "phrase": "<ruby>特急<rt>とっきゅう</rt></ruby>に乗る",
             "meaning": "naik kereta ekspres terbatas"
+          },
+          {
+            "phrase": "車掌に乗り換えを尋ねる",
+            "meaning": "bertanya kepada kondektur mengenai perpindahan kereta"
           }
         ],
         "usageNotes": [
@@ -27173,6 +27365,10 @@
           {
             "phrase": "<ruby>宅配便<rt>たくはいびん</rt></ruby>で<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>送<rt>おく</rt></ruby>る",
             "meaning": "mengirim paket menggunakan layanan kurir"
+          },
+          {
+            "phrase": "各駅停車に乗る",
+            "meaning": "naik kereta yang berhenti di setiap stasiun"
           }
         ],
         "usageNotes": [
@@ -27685,6 +27881,14 @@
           {
             "phrase": "書類が受理される",
             "meaning": "dokumen diterima secara resmi"
+          },
+          {
+            "phrase": "市役所で住民登録をする",
+            "meaning": "mendaftarkan kependudukan di kantor pemerintahan kota"
+          },
+          {
+            "phrase": "申請書を受理する",
+            "meaning": "menerima formulir permohonan secara resmi"
           }
         ],
         "usageNotes": [
@@ -28311,6 +28515,10 @@
           {
             "phrase": "<ruby>納期<rt>のうき</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
             "meaning": "memenuhi tenggat penyerahan"
+          },
+          {
+            "phrase": "自動車産業が発展する",
+            "meaning": "industri otomotif berkembang"
           }
         ],
         "usageNotes": [
@@ -28596,6 +28804,10 @@
           {
             "phrase": "<ruby>社員<rt>しゃいん</rt></ruby>を<ruby>採用<rt>さいよう</rt></ruby>する",
             "meaning": "merekrut karyawan"
+          },
+          {
+            "phrase": "雇用を増やす",
+            "meaning": "meningkatkan jumlah kesempatan kerja"
           }
         ],
         "usageNotes": [
@@ -28710,6 +28922,10 @@
           {
             "phrase": "<ruby>賞与<rt>しょうよ</rt></ruby>が<ruby>支給<rt>しきゅう</rt></ruby>される",
             "meaning": "bonus dibayarkan"
+          },
+          {
+            "phrase": "従業員に賃金を支払う",
+            "meaning": "membayar upah kepada karyawan"
           }
         ],
         "usageNotes": [
@@ -29166,6 +29382,10 @@
           {
             "phrase": "<ruby>和室<rt>わしつ</rt></ruby>の<ruby>客室<rt>きゃくしつ</rt></ruby>",
             "meaning": "kamar bergaya Jepang"
+          },
+          {
+            "phrase": "宿泊施設を予約する",
+            "meaning": "memesan fasilitas penginapan"
           }
         ],
         "usageNotes": [
@@ -29223,6 +29443,10 @@
           {
             "phrase": "<ruby>観光案内所<rt>かんこうあんないじょ</rt></ruby>で<ruby>地図<rt>ちず</rt></ruby>をもらう",
             "meaning": "mendapatkan peta di pusat informasi wisata"
+          },
+          {
+            "phrase": "洋室に泊まる",
+            "meaning": "menginap di kamar bergaya Barat"
           }
         ],
         "usageNotes": [
