@@ -3,7 +3,7 @@
     "bab": 1,
     "level": "N3",
     "title": "N3 Bunpou 1: Perubahan, Keputusan, Dugaan, dan Waktu",
-    "tips": "Bab ini memusatkan perhatian pada <b>keputusan dan hasilnya</b> (ことにする, ことになる), <b>perubahan dan proses</b> (一方だ, つつある, かける, てくる／ていく), serta <b>cara menyatakan sikap dan penilaian</b> (に決まっている, ものか, ことは～が, というものではない). Bab ini juga memperkenalkan cara mengingat kembali informasi (っけ), melaporkan temuan setelah mencoba atau memeriksa sesuatu (たところ), serta menyampaikan pandangan umum yang diterima (とされている).<br><br><b>Pemisahan dari N4:</b> pola ようになる, ようにする, はず, ところだ (tahap waktu), たばかり, らしい (dugaan/kabar), dan そうだ (伝聞) tidak diajarkan ulang sebagai pola baru di bab ini. Penggunaan ために di bab ini difokuskan pada makna <b>sebab</b>, bukan tujuan yang telah dipelajari di N4. Perhatikan juga bahwa ～ばかりだ di bab ini berarti perubahan yang terus meningkat／memburuk, bukan ～たばかり yang berarti baru saja.",
+    "tips": "Bab ini memusatkan perhatian pada <b>keputusan dan hasilnya</b> (ことにする, ことになる), <b>perubahan dan proses</b> (一方だ, つつある, かける, てくる／ていく), serta <b>cara menyatakan sikap dan penilaian</b> (に決まっている, ものか, ことは～が, というものではない). Bab ini juga memperkenalkan cara mengingat kembali informasi (っけ), melaporkan temuan setelah mencoba atau memeriksa sesuatu (たところ), serta menyampaikan pandangan umum yang diterima (とされている).<br><br><b>Pemisahan dari N4:</b> pola ようになる, ようにする, はず, ところだ (tahap waktu), たばかり, らしい (dugaan/kabar), dan そうだ (伝聞) tidak diajarkan ulang sebagai pola baru di bab ini. Penggunaan ために di bab ini difokuskan pada makna <b>sebab</b>, bukan tujuan yang telah dipelajari di N4. Perhatikan juga bahwa ～ばかりだ di bab ini berarti perubahan yang terus meningkat／memburuk, bukan ～たばかり yang berarti baru saja.<br><br><b>Catatan bentuk lanjutan:</b> ～ことにしている dan ～ことになっている dibahas dalam pelajaran keputusan yang sama. Yang pertama adalah aturan pribadi yang terus dijalankan; yang kedua adalah aturan／ketentuan yang berlaku dari luar.",
     "grammar": [
       {
         "level": "N3",
@@ -91,21 +91,26 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことにする — memutuskan untuk ...",
-        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことにする。<br>Aturan pribadi yang sudah ditetapkan: ～ことにしている。",
-        "meaning": "memutuskan untuk ...; memutuskan untuk tidak ...",
-        "explanation": "Dipakai untuk menyatakan <b>keputusan sendiri</b>: pembicara sendirilah yang memilih. ことにした dipakai untuk melaporkan keputusan yang baru diambil. ことにしている berarti keputusan itu sudah menjadi <b>aturan atau kebiasaan pribadi</b> yang terus dijalankan.",
-        "nuance": "Pilihan datang dari diri sendiri.",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことにする／ことにしている — memutuskan; menetapkan sebagai kebiasaan pribadi",
+        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことにする／ことにした。<br>[Kata Kerja bentuk kamus／bentuk-ない] + ことにしている = keputusan yang sudah dijadikan kebiasaan atau aturan pribadi yang terus dijalankan。",
+        "meaning": "memutuskan untuk ...; memutuskan untuk tidak ...; jika ことにしている: menjadikan keputusan itu aturan atau kebiasaan pribadi",
+        "explanation": "Pola ini menyatakan <b>keputusan yang dibuat oleh diri sendiri</b>. Bentuk ことにする／ことにした menyoroti keputusan yang sedang dibuat atau sudah diambil. Bentuk ことにしている menunjukkan bahwa keputusan itu tidak berhenti sebagai pilihan sekali saja, tetapi sudah dijadikan <b>kebiasaan atau aturan pribadi</b> yang terus dijalankan. Karena dua bentuk ini memiliki hubungan langsung, keduanya dipelajari dalam satu pelajaran agar tidak muncul sebagai materi baru lagi di bab lain.",
+        "nuance": "ことにする = keputusan pribadi; ことにしている = keputusan pribadi yang dipertahankan sebagai kebiasaan.",
         "memo": "こと (hal) + に + する (menetapkan) = ‘menetapkan hal itu’.",
         "register": "Netral, dipakai di lisan maupun tulisan.",
         "compare": [
           {
-            "with": "～ことになる",
-            "diff": "ことにする = kamu yang memutuskan. ことになる = sudah diputuskan (oleh orang lain atau keadaan)."
+            "with": "～ことになる／ことになっている (Bab 1 N3)",
+            "diff": "ことにする／している = keputusan atau aturan yang ditetapkan sendiri. ことになる／なっている = hasil keputusan atau ketentuan yang datang dari pihak lain, organisasi, atau keadaan."
+          },
+          {
+            "with": "～ようにする",
+            "diff": "ことにしている menekankan keputusan atau aturan yang sudah ditetapkan. ようにしている menekankan usaha untuk menjaga agar suatu tindakan dilakukan."
           }
         ],
         "mistakes": [
-          "Kalau keputusannya datang dari pihak lain (perusahaan, rapat, aturan), jangan pakai ことにする; pakai ことになる."
+          "Jangan memakai ことにしている untuk aturan resmi yang ditetapkan sekolah atau perusahaan; untuk ketentuan eksternal gunakan ことになっている.",
+          "Bedakan keputusan yang baru dibuat (ことにした) dengan kebiasaan yang terus dijalankan (ことにしている)."
         ],
         "examples": [
           {
@@ -114,52 +119,57 @@
           },
           {
             "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、お<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>まないことにした。",
-            "id": "Demi kesehatan, saya memutuskan tidak minum alkohol."
+            "id": "Demi kesehatan, saya memutuskan untuk tidak minum alkohol."
           },
           {
-            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>することにします。",
-            "id": "Hari ini saya putuskan belajar di rumah."
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>三十分<rt>さんじゅっぷん</rt></ruby><ruby>歩<rt>ある</rt></ruby>くことにしている。",
+            "id": "Saya menetapkan kebiasaan berjalan kaki selama tiga puluh menit setiap pagi."
           },
           {
-            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby>ジョギングすることにしている。",
-            "id": "Saya sudah menetapkan aturan untuk jogging setiap pagi."
+            "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>食事<rt>しょくじ</rt></ruby>をすることにしています。",
+            "id": "Saya membiasakan diri untuk makan bersama keluarga pada akhir pekan."
           }
         ]
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになる — diputuskan bahwa ...",
-        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことになる。<br>Aturan atau jadwal yang berlaku: ～ことになっている。",
-        "meaning": "sudah diputuskan bahwa ...; jadinya ...; (aturan) memang ditetapkan ...",
-        "explanation": "Dipakai untuk menyampaikan <b>hasil keputusan</b> yang bukan murni kemauan pembicara, misalnya keputusan perusahaan, hasil rapat, aturan, atau keadaan yang berkembang begitu saja. ことになった cocok untuk kabar seperti pindah tugas atau pernikahan. ことになっている menyatakan <b>peraturan atau ketentuan</b> yang berlaku. Orang Jepang juga sering memakainya untuk urusan pribadi supaya terdengar rendah hati dan tidak menonjolkan diri.",
-        "nuance": "Terdengar ‘sudah ditetapkan’, tanpa menyebut siapa yang memutuskan.",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになる／ことになっている — diputuskan; sudah menjadi aturan atau ketentuan",
+        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことになる／ことになった。<br>[Kata Kerja bentuk kamus／bentuk-ない] + ことになっている = aturan atau ketentuan yang berlaku saat ini。",
+        "meaning": "sudah diputuskan bahwa ...; jadinya ...; jika ことになっている: sudah menjadi aturan, jadwal, atau ketentuan yang berlaku",
+        "explanation": "Pola ini menyampaikan <b>hasil keputusan yang tidak murni berasal dari kemauan pembicara</b>, misalnya keputusan perusahaan, hasil rapat, aturan, atau keadaan yang berkembang. Bentuk ことになった melaporkan keputusan atau pengaturan yang sudah ditetapkan. Bentuk ことになっている menjelaskan bahwa keputusan itu sekarang berlaku sebagai <b>aturan, jadwal, atau ketentuan</b>. Kedua bentuk saling berkaitan dan dipelajari bersama di sini.",
+        "nuance": "ことになる／なった = hasil keputusan eksternal; ことになっている = ketentuan yang sudah berlaku.",
         "memo": "なる = menjadi. ことになる = ‘ternyata jadinya begitu’.",
         "register": "Netral; sangat umum untuk pengumuman dan kabar resmi.",
         "compare": [
           {
-            "with": "～ことにする",
-            "diff": "結婚する（けっこんする／menikah）ことにした = saya memutuskan menikah. 結婚（けっこん／pernikahan）することになった = pernikahan sudah ditetapkan/diatur."
+            "with": "～ことにする／ことにしている (Bab 1 N3)",
+            "diff": "ことになる／なっている = keputusan atau aturan dari pihak lain／keadaan. ことにする／している = keputusan atau aturan yang ditetapkan diri sendiri."
+          },
+          {
+            "with": "～ことになった",
+            "diff": "ことになった melaporkan keputusan yang sudah dibuat; ことになっている menyoroti bahwa aturan atau jadwalnya masih berlaku sekarang."
           }
         ],
         "mistakes": [
-          "～ことになっている bukan ‘sedang menjadi’; artinya ‘menurut aturan atau jadwal, memang begitu’."
+          "～ことになっている bukan berarti 'sedang menjadi'; artinya 'menurut aturan atau jadwal, memang begitu'.",
+          "Jangan gunakan ことにしている untuk aturan resmi yang ditetapkan organisasi; gunakan ことになっている."
         ],
         "examples": [
           {
             "kanji": "<ruby>来年<rt>らいねん</rt></ruby>、<ruby>大阪<rt>おおさか</rt></ruby>に<ruby>転勤<rt>てんきん</rt></ruby>することになりました。",
-            "id": "Tahun depan saya akan dipindahtugaskan ke Osaka (sudah diputuskan)."
+            "id": "Tahun depan saya akan dipindahtugaskan ke Osaka (keputusan sudah ditetapkan)."
           },
           {
             "kanji": "<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>結婚<rt>けっこん</rt></ruby>することになりました。",
             "id": "Bulan depan saya akan menikah (sudah ditetapkan)."
           },
           {
-            "kanji": "この<ruby>部屋<rt>へや</rt></ruby>では、<ruby>食事<rt>しょくじ</rt></ruby>をしないことになっています。",
-            "id": "Di ruangan ini ada aturan tidak boleh makan."
+            "kanji": "この<ruby>図書館<rt>としょかん</rt></ruby>では、<ruby>本<rt>ほん</rt></ruby>を<ruby>二週間<rt>にしゅうかん</rt></ruby><ruby>借<rt>か</rt></ruby>りられることになっています。",
+            "id": "Di perpustakaan ini, buku boleh dipinjam selama dua minggu."
           },
           {
-            "kanji": "<ruby>来月<rt>らいげつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>担当者<rt>たんとうしゃ</rt></ruby>が<ruby>説明<rt>せつめい</rt></ruby>することになりました。",
-            "id": "Mulai bulan depan, orang yang bertanggung jawab sudah ditetapkan untuk memberikan penjelasan."
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>月曜日<rt>げつようび</rt></ruby>に<ruby>開<rt>ひら</rt></ruby>かれることになっています。",
+            "id": "Rapat sudah ditetapkan berlangsung setiap hari Senin."
           }
         ]
       },
@@ -6078,7 +6088,7 @@
     "bab": 5,
     "level": "N3",
     "title": "N3 Bunpou 5: Penegasan, Pengecualian, dan Persiapan",
-    "tips": "Bab ini memperluas cara menegaskan, membatasi, memberi contoh, dan menjelaskan persiapan untuk suatu kegiatan. Pola ～を込めて menambahkan nuansa perasaan atau harapan yang dicurahkan dalam suatu tindakan. Perhatikan perbedaan pola yang terlihat mirip: どころか membantah perkiraan, sedangkan どころではない menyatakan keadaan tidak memungkinkan; に際して menyoroti kesempatan penting, sedangkan にあたって menekankan persiapan sebelum memulai. <br><br><b>Catatan cakupan:</b> Daftar tata bahasa JLPT N3 berbeda antar-sumber karena JLPT tidak menerbitkan satu daftar grammar resmi tetap. Pengelompokan ini merupakan kurikulum belajar Fude, bukan daftar resmi tunggal.",
+    "tips": "Bab ini memperluas cara <b>menegaskan dan membatasi makna</b> (こそ, からこそ, どころか, というより, くらいなら), <b>menambahkan atau memberi contoh</b> (ばかりでなく, はもちろん, 上に, といった), serta <b>menjelaskan cakupan dan kesempatan formal</b> (を問わず, にかかわらず, に際して, にあたって, に先立って).<br><br><b>Perhatikan pasangan yang sekilas mirip:</b><br>• <b>どころか</b> membantah perkiraan; <b>どころではない</b> menyatakan keadaan tidak memungkinkan untuk melakukan sesuatu.<br>• <b>に際して</b> menyoroti kesempatan penting secara formal; <b>にあたって</b> menekankan saat memulai／menghadapi kegiatan, sering dengan persiapan.<br>• <b>を問わず</b> menekankan kategori yang tidak dibedakan; <b>にかかわらず</b> juga dapat menyatakan bahwa hasil tidak berubah terlepas dari pilihan atau keadaan.",
     "grammar": [
       {
         "level": "N3",
@@ -6439,6 +6449,10 @@
           {
             "with": "～ばかりか",
             "diff": "ばかりか menambahkan informasi kedua yang lebih kuat. どころか membantah atau membalikkan perkiraan pada bagian pertama."
+          },
+          {
+            "with": "～どころではない",
+            "diff": "どころか membantah perkiraan atau menunjukkan kenyataan yang jauh berbeda: 'bukan hanya tidak ..., malah ...'. どころではない menyatakan bahwa keadaan tidak memungkinkan seseorang melakukan sesuatu: 'bukan waktunya／bukan keadaan untuk ...'."
           }
         ],
         "mistakes": [
@@ -6477,6 +6491,10 @@
           {
             "with": "～どころか",
             "diff": "どころではない menyatakan tidak ada waktu atau kondisi untuk melakukan sesuatu. どころか membantah perkiraan dan menunjukkan keadaan yang berbeda."
+          },
+          {
+            "with": "～どころか",
+            "diff": "どころではない menekankan bahwa kegiatan tidak mungkin dilakukan karena situasi. どころか menegaskan bahwa kenyataan justru jauh berbeda dari dugaan."
           }
         ],
         "mistakes": [
@@ -6705,6 +6723,10 @@
           {
             "with": "～にかかわらず",
             "diff": "Keduanya mirip. を問わず lebih sering melekat pada kategori atau perbedaan seperti usia, jenis kelamin, atau pengalaman."
+          },
+          {
+            "with": "～にかかわらず",
+            "diff": "を問わず lazim dipasangkan dengan kategori seperti usia, jenis kelamin, pengalaman, atau status, dengan arti 'tanpa membedakan'. にかかわらず juga dapat dipakai untuk pilihan／keadaan, termasuk bentuk ～かどうかにかかわらず."
           }
         ],
         "mistakes": [
@@ -6743,6 +6765,10 @@
           {
             "with": "～にもかかわらず",
             "diff": "にかかわらず = tanpa memandang/terlepas dari kondisi. にもかかわらず = meskipun ada kondisi yang seharusnya menghalangi."
+          },
+          {
+            "with": "～を問わず",
+            "diff": "にかかわらず dapat melekat pada bentuk ～かどうか dan menyatakan hasil tidak berubah terlepas dari pilihan／keadaan. を問わず lebih sering menyoroti kategori yang tidak dibedakan, seperti usia atau pengalaman."
           }
         ],
         "mistakes": [
@@ -6781,6 +6807,10 @@
           {
             "with": "～にあたって",
             "diff": "に際して menekankan kesempatan atau momen penting. にあたって lebih sering menekankan persiapan atau langkah yang dilakukan sebelum memulai sesuatu."
+          },
+          {
+            "with": "～にあたって",
+            "diff": "に際して menyoroti suatu kesempatan atau peristiwa penting dan terdengar formal. にあたって lebih menekankan saat memulai／menghadapi suatu kegiatan penting, sering disertai persiapan atau langkah yang diperlukan."
           }
         ],
         "mistakes": [
@@ -6819,6 +6849,10 @@
           {
             "with": "～に際して",
             "diff": "にあたって cenderung menyoroti persiapan atau tindakan awal. に際して menandai kesempatan penting ketika suatu tindakan dilakukan."
+          },
+          {
+            "with": "～に際して",
+            "diff": "にあたって menonjolkan langkah atau sikap saat memulai／menghadapi sesuatu; に際して menyoroti kesempatan atau peristiwa penting secara formal. Dalam beberapa konteks keduanya dapat saling menggantikan, tetapi fokus kalimat membantu memilih."
           }
         ],
         "mistakes": [
@@ -9686,86 +9720,8 @@
     "bab": 8,
     "level": "N3",
     "title": "N3 Bunpou 8: Syarat, Kecenderungan, dan Penghubung",
-    "tips": "Bab ini melengkapi pola N3 yang belum tercakup pada tujuh bab sebelumnya. Materi dibagi menjadi <b>aturan dan penyangkalan</b> (ことにしている, ことになっている, ないことはない), <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味（きみ／rasa; kecenderungan sedikit）, だらけ, 向き（むき／arah; posisi menghadap）, 向け), serta <b>penghubung dan sudut pandang</b> (ところが, なぜなら, 途中で（とちゅうで／di tengah jalan）, から～にかけて, をはじめ, に反して, というのは, は別として).<br><br><b>Catatan:</b> ～あまり（に） sudah digabung dalam satu pelajaran lengkap di Bab 2 agar semua bentuk sambungannya dipelajari bersama, bukan diulang di dua bab.",
+    "tips": "Bab ini melengkapi tata bahasa N3 yang belum tercakup pada tujuh bab sebelumnya. Materi dibagi menjadi <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味, だらけ, 向き, 向け), serta <b>penghubung, cakupan, dan respons</b> (に代わって, から～にかけて, をはじめ, に反して, というのは, は別として, にこたえて, にかかわる, によっては).<br><br><b>Materi yang digabung:</b> ～ことにしている dan ～ことになっている sudah dipelajari bersama pola ～ことにする／～ことになる di Bab 1, sehingga tidak diulang sebagai pelajaran baru. ～あまり（に） sudah menjadi satu pelajaran lengkap di Bab 2. Ungkapan adverbia seperti 決して～ない, 別に～ない, dan とても～ない tidak lagi dijadikan pelajaran grammar inti tersendiri di Bab ini.",
     "grammar": [
-      {
-        "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことにしている — membiasakan diri / menetapkan aturan pribadi",
-        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことにしている（menetapkan sebagai kebiasaan pribadi）。<br>毎朝（まいあさ／setiap pagi）歩く（あるく／berjalan）ことにしている。<br>夜遅く（よるおそく／larut malam）食べない（たべない／tidak makan）ことにしている。",
-        "meaning": "menetapkan sesuatu sebagai kebiasaan atau aturan pribadi dan terus menjalaninya",
-        "explanation": "Pola ini menyatakan keputusan pribadi yang sudah dijadikan kebiasaan atau aturan tetap. Berbeda dari ～ことにする yang menekankan keputusan saat ini, ～ことにしている menekankan bahwa keputusan itu sudah dijalankan secara berulang.",
-        "nuance": "Sering dipakai saat menjelaskan aturan hidup, kebiasaan belajar, atau hal yang sengaja dihindari.",
-        "memo": "ことにする = memutuskan; ことにしている = sudah menetapkan dan terus menjalankan keputusan itu.",
-        "register": "Netral; umum dalam percakapan dan tulisan.",
-        "compare": [
-          {
-            "with": "～ようにしている",
-            "diff": "ことにしている menekankan keputusan atau aturan pribadi. ようにしている menekankan usaha untuk menjaga perilaku agar terjadi."
-          },
-          {
-            "with": "～ことにする (Bab 1 N3)",
-            "diff": "ことにする menyatakan keputusan pribadi yang dibuat. ことにしている menekankan bahwa keputusan tersebut sudah dijadikan kebiasaan／aturan yang terus dijalankan."
-          }
-        ],
-        "mistakes": [
-          "Jangan memakai bentuk lampau ことにした jika yang ingin ditekankan adalah kebiasaan yang masih dijalankan sekarang."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>三十分<rt>さんじゅっぷん</rt></ruby><ruby>歩<rt>ある</rt></ruby>くことにしています。",
-            "id": "Saya menetapkan kebiasaan berjalan kaki selama tiga puluh menit setiap pagi."
-          },
-          {
-            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>甘<rt>あま</rt></ruby>い<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>をあまり<ruby>飲<rt>の</rt></ruby>まないことにしています。",
-            "id": "Demi kesehatan, saya membiasakan diri untuk tidak terlalu sering minum minuman manis."
-          },
-          {
-            "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>食事<rt>しょくじ</rt></ruby>をすることにしている。",
-            "id": "Saya menetapkan kebiasaan makan bersama keluarga pada akhir pekan."
-          },
-          {
-            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のため、<ruby>夜遅<rt>よるおそ</rt></ruby>くに<ruby>食<rt>た</rt></ruby>べないことにしています。",
-            "id": "Demi kesehatan, saya membiasakan diri untuk tidak makan larut malam."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah menjadi aturan atau ketentuan",
-        "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことになっている（sudah menjadi aturan atau ketentuan）。<br>授業中（じゅぎょうちゅう／selama pelajaran）は、携帯電話（けいたいでんわ／ponsel）を使わない（つかわない／tidak menggunakan）ことになっている。",
-        "meaning": "sudah ditetapkan sebagai aturan, jadwal, atau ketentuan",
-        "explanation": "Pola ini digunakan untuk menyatakan aturan, kebijakan, atau jadwal yang berlaku. Biasanya bukan keputusan pribadi pembicara, melainkan ketentuan dari sekolah, perusahaan, organisasi, atau kesepakatan bersama.",
-        "nuance": "Menekankan ketentuan yang sudah berlaku, bukan keputusan yang baru dibuat.",
-        "memo": "ことになる = diputuskan/ditetapkan; ことになっている = ketentuan itu sekarang berlaku.",
-        "register": "Netral sampai formal.",
-        "compare": [
-          {
-            "with": "～ことにしている",
-            "diff": "ことになっている menyatakan aturan atau keputusan yang berlaku secara eksternal; ことにしている menyatakan aturan yang ditetapkan diri sendiri."
-          }
-        ],
-        "mistakes": [
-          "Jangan menyamakan pola ini dengan ことになった yang hanya melaporkan keputusan atau pengaturan yang terjadi."
-        ],
-        "examples": [
-          {
-            "kanji": "この<ruby>図書館<rt>としょかん</rt></ruby>では、<ruby>本<rt>ほん</rt></ruby>を<ruby>二週間<rt>にしゅうかん</rt></ruby><ruby>借<rt>か</rt></ruby>りられることになっています。",
-            "id": "Di perpustakaan ini, buku boleh dipinjam selama dua minggu."
-          },
-          {
-            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでおくことになっています。",
-            "id": "Sudah menjadi ketentuan bahwa bahan rapat harus dibaca terlebih dahulu sebelum rapat."
-          },
-          {
-            "kanji": "この<ruby>建物<rt>たてもの</rt></ruby>では、<ruby>入口<rt>いりぐち</rt></ruby>で<ruby>靴<rt>くつ</rt></ruby>を<ruby>脱<rt>ぬ</rt></ruby>ぐことになっている。",
-            "id": "Di gedung ini, sudah menjadi peraturan untuk melepas sepatu di pintu masuk."
-          },
-          {
-            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>月曜日<rt>げつようび</rt></ruby>に<ruby>開<rt>ひら</rt></ruby>かれることになっています。",
-            "id": "Rapat sudah ditetapkan berlangsung setiap hari Senin."
-          }
-        ]
-      },
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin ...",
@@ -9964,6 +9920,10 @@
           {
             "with": "～てしょうがない",
             "diff": "Keduanya mirip. たまらない sering memberi kesan lebih kuat atau lebih emosional; しょうがない lebih umum untuk keadaan yang terasa sangat kuat."
+          },
+          {
+            "with": "～てしょうがない／～てしかたがない (Bab 7 N3)",
+            "diff": "Keduanya dapat menyatakan perasaan／keadaan yang sangat kuat. たまらない sering menekankan perasaan atau keinginan yang begitu kuat sampai tidak tertahankan; しょうがない／しかたがない juga dapat menyatakan keadaan yang tidak bisa dikendalikan dan memiliki pemakaian lain yang berarti 'tidak ada gunanya'."
           }
         ],
         "mistakes": [
@@ -10523,117 +10483,174 @@
       },
       {
         "level": "N3",
-        "pattern": "決して + Kalimat negatif — sama sekali tidak; tidak akan pernah",
-        "formula": "決して（けっして／sama sekali tidak; tidak pernah） + [Kalimat bentuk negatif]。<br>決して（けっして／sama sekali tidak）忘れません（わすれません／tidak akan melupakan）。",
-        "meaning": "sama sekali tidak; tidak akan pernah",
-        "explanation": "決して（けっして／sama sekali tidak; tidak pernah） digunakan bersama bentuk negatif untuk menegaskan bahwa sesuatu tidak terjadi atau tidak akan dilakukan dalam keadaan apa pun. Memberi penekanan kuat pada penyangkalan atau janji.",
-        "nuance": "Lebih tegas daripada sekadar ～ない; dapat digunakan dalam larangan, penegasan, atau janji.",
-        "memo": "Umum: 決して（けっして／sama sekali tidak; tidak pernah）～ない／決して～ません.",
-        "register": "Netral sampai formal.",
+        "pattern": "Kata Benda + にこたえて／にこたえた — menanggapi dan memenuhi ...",
+        "formula": "[Kata Benda yang menyatakan harapan／permintaan／dukungan／kebutuhan] + にこたえて + [tindakan atau respons]。<br>Menerangkan kata benda: [Kata Benda] + にこたえた + [Kata Benda]。",
+        "meaning": "sebagai tanggapan terhadap ...; untuk memenuhi harapan／permintaan／kebutuhan ...",
+        "explanation": "～にこたえて dipakai ketika seseorang atau suatu organisasi <b>secara aktif berusaha memenuhi harapan, permintaan, dukungan, atau kebutuhan</b> pihak lain. Pola ini sering digunakan bersama kata seperti 期待（きたい／harapan）, 要望（ようぼう／permintaan）, 声援（せいえん／dukungan; sorakan penyemangat）, dan ニーズ（kebutuhan）. Pola ini lebih dari sekadar bereaksi: ada usaha untuk menjawab atau memenuhi sesuatu yang diharapkan.",
+        "nuance": "Menekankan tindakan aktif untuk memenuhi harapan／permintaan pihak lain, bukan sekadar menyesuaikan diri dengan keadaan.",
+        "memo": "Contoh: 市民の要望にこたえて、新しい図書館を建てる = sebagai tanggapan atas permintaan warga, dibangun perpustakaan baru.",
+        "register": "Netral hingga formal; sering muncul dalam berita, pengumuman, layanan, dan tulisan.",
         "compare": [
           {
-            "with": "全然（ぜんぜん／sama sekali）～ない",
-            "diff": "全然（ぜんぜん／sama sekali） menyatakan tidak sama sekali dan lazim dalam percakapan. 決して（けっして／sama sekali tidak; tidak pernah） memberi penegasan atau tekad yang lebih kuat."
+            "with": "～に応じて (Bab 2 N3)",
+            "diff": "に応じて berarti menyesuaikan tindakan／jumlah berdasarkan kondisi atau kebutuhan. にこたえて menekankan usaha aktif memenuhi harapan, permintaan, atau dukungan dari pihak lain."
+          },
+          {
+            "with": "～に対して (Bab 3 N3)",
+            "diff": "に対して menandai sasaran tindakan／sikap atau kontras. にこたえて menunjukkan respons yang berusaha memenuhi harapan atau permintaan."
           }
         ],
         "mistakes": [
-          "決して（けっして／sama sekali tidak; tidak pernah） biasanya perlu diikuti bentuk negatif; jangan gunakan sebagai penguat positif biasa."
+          "Gunakan kata benda sebagai dasar, misalnya 期待にこたえて／要望にこたえて; jangan memakai bentuk kata kerja secara langsung sebelum にこたえて.",
+          "Jangan samakan dengan に応じて: にこたえて menyoroti harapan／permintaan yang dipenuhi, sedangkan に応じて menekankan penyesuaian terhadap kondisi."
         ],
         "examples": [
           {
-            "kanji": "この<ruby>約束<rt>やくそく</rt></ruby>を<ruby>決<rt>けっ</rt></ruby>して<ruby>忘<rt>わす</rt></ruby>れません。",
-            "id": "Saya tidak akan pernah melupakan janji ini."
+            "kanji": "<ruby>市民<rt>しみん</rt></ruby>の<ruby>要望<rt>ようぼう</rt></ruby>にこたえて、<ruby>市<rt>し</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>図書館<rt>としょかん</rt></ruby>を<ruby>建<rt>た</rt></ruby>てることにした。",
+            "id": "Sebagai tanggapan atas permintaan warga, pemerintah kota memutuskan untuk membangun perpustakaan baru."
           },
           {
-            "kanji": "<ruby>人<rt>ひと</rt></ruby>の<ruby>秘密<rt>ひみつ</rt></ruby>を<ruby>決<rt>けっ</rt></ruby>して<ruby>話<rt>はな</rt></ruby>してはいけません。",
-            "id": "Kita sama sekali tidak boleh membicarakan rahasia orang lain."
+            "kanji": "ファンの<ruby>期待<rt>きたい</rt></ruby>にこたえて、<ruby>歌手<rt>かしゅ</rt></ruby>はアンコール<ruby>曲<rt>きょく</rt></ruby>を<ruby>歌<rt>うた</rt></ruby>った。",
+            "id": "Untuk memenuhi harapan para penggemar, penyanyi itu membawakan lagu tambahan."
           },
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>決<rt>けっ</rt></ruby>して<ruby>約束<rt>やくそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>らない。",
-            "id": "Dia sama sekali tidak pernah mengingkari janji."
+            "kanji": "<ruby>利用者<rt>りようしゃ</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>にこたえたサービスを<ruby>始<rt>はじ</rt></ruby>めました。",
+            "id": "Kami memulai layanan yang menjawab kebutuhan dan masukan para pengguna."
           },
           {
-            "kanji": "この<ruby>秘密<rt>ひみつ</rt></ruby>を<ruby>決<rt>けっ</rt></ruby>して<ruby>他<rt>ほか</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に<ruby>話<rt>はな</rt></ruby>さないでください。",
-            "id": "Tolong jangan pernah menceritakan rahasia ini kepada orang lain."
+            "kanji": "<ruby>社会<rt>しゃかい</rt></ruby>のニーズにこたえる<ruby>製品<rt>せいひん</rt></ruby>を<ruby>開発<rt>かいはつ</rt></ruby>している。",
+            "id": "Kami sedang mengembangkan produk yang memenuhi kebutuhan masyarakat."
           }
         ]
       },
       {
         "level": "N3",
-        "pattern": "別に + Kalimat negatif — tidak terlalu ...; tidak secara khusus ...",
-        "formula": "別に（べつに／tidak secara khusus; tidak terlalu） + [Kalimat negatif]。<br>別に（べつに／tidak secara khusus）困っていません（こまっていません／tidak sedang kesulitan）。",
-        "meaning": "tidak terlalu; tidak secara khusus; tidak ada hal tertentu yang ...",
-        "explanation": "別に（べつに／tidak secara khusus; tidak terlalu） digunakan bersama bentuk negatif untuk menyatakan bahwa sesuatu tidak terlalu menjadi masalah, tidak ada hal khusus, atau pembicara tidak memiliki preferensi/keadaan tertentu.",
-        "nuance": "Dalam percakapan, nada suara dapat membuatnya terdengar santai atau agak dingin; konteks sangat penting.",
-        "memo": "別に（べつに／tidak secara khusus; tidak terlalu）いいです = tidak masalah/tidak apa-apa dalam konteks tertentu; arti pastinya bergantung pada situasi.",
-        "register": "Percakapan; kurang cocok untuk tulisan formal.",
+        "pattern": "Kata Kerja bentuk-た／Kata Benda の + 甲斐がある／甲斐がない — usaha yang membuahkan hasil／sia-sia",
+        "formula": "<b>Kata Kerja:</b> [bentuk-た] + 甲斐（かい）がある／ない。<br><b>Kata Benda:</b> [Kata Benda] + の + 甲斐（かい）がある／ない。<br>Bentuk hasil lampau: ～甲斐があった／甲斐がなかった。<br>Ungkapan yang sering dipakai: ～甲斐があって (berkat usaha itu, hasilnya ...).",
+        "meaning": "bernilai／sepadan dengan usaha; membuahkan hasil; atau sebaliknya, usaha yang dilakukan terasa sia-sia",
+        "explanation": "～甲斐がある menyatakan bahwa suatu usaha, tindakan, atau pengalaman <b>memberikan hasil yang berarti sehingga terasa sepadan</b>. Bentuk ～甲斐がなかった menyatakan bahwa usaha yang dilakukan tidak menghasilkan sesuatu yang diharapkan atau terasa sia-sia. Pola ini sering dipakai setelah menceritakan perjuangan, latihan, atau pengalaman yang membutuhkan usaha.",
+        "nuance": "Menilai hasil dari usaha yang sudah dilakukan: apakah usaha itu terbayar atau tidak. Ini berbeda dari sekadar menyatakan sebab-akibat.",
+        "memo": "練習した甲斐があった = latihan yang dilakukan ternyata membuahkan hasil. Jangan tertukar dengan bentuk kata benda majemuk ～がい, seperti 生きがい atau 働きがい.",
+        "register": "Netral; lazim dalam percakapan maupun tulisan naratif.",
         "compare": [
           {
-            "with": "特に（とくに／terutama）～ない",
-            "diff": "特に（とくに／terutama）～ない lebih netral dan berarti 'tidak secara khusus'. 別に（べつに／tidak secara khusus; tidak terlalu）～ない lebih percakapan dan dapat mengandung sikap acuh/tidak terlalu peduli."
+            "with": "～おかげで (Bab 2 N3)",
+            "diff": "おかげで menyebut sebab yang membawa hasil baik. 甲斐がある menilai bahwa usaha／pengalaman yang dilakukan terasa sepadan karena hasilnya."
+          },
+          {
+            "with": "～てもしょうがない (Bab 7 N3)",
+            "diff": "てもしょうがない menyatakan tidak ada gunanya melakukan sesuatu. 甲斐がない menilai bahwa usaha yang sudah dilakukan tidak membuahkan hasil atau terasa sia-sia."
+          },
+          {
+            "with": "～がい (bentuk kata benda majemuk)",
+            "diff": "働きがい／生きがい adalah kata benda majemuk yang berarti nilai atau kepuasan dalam bekerja／hidup. 甲斐がある adalah pola yang menilai apakah usaha atau pengalaman sepadan."
           }
         ],
         "mistakes": [
-          "Jangan selalu menerjemahkan 別に（べつに／tidak secara khusus; tidak terlalu） sebagai 'berbeda'. Dalam pola ini, maknanya 'tidak terlalu/tidak khusus'."
+          "Untuk menceritakan usaha yang sudah dilakukan, bentuk yang sangat umum adalah V bentuk-た + 甲斐がある／あった.",
+          "Jangan menyamakan 甲斐がない dengan てもしょうがない. Yang pertama menilai hasil usaha; yang kedua menyatakan tindakan tertentu tidak akan berguna.",
+          "Perhatikan perbedaan 甲斐がある dan kata majemuk berakhiran ～がい."
         ],
         "examples": [
           {
-            "kanji": "<ruby>別<rt>べつ</rt></ruby>に<ruby>急<rt>いそ</rt></ruby>いでいませんから、ゆっくり<ruby>来<rt>き</rt></ruby>てください。",
-            "id": "Saya tidak sedang terburu-buru, jadi silakan datang dengan santai."
+            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>した<ruby>甲斐<rt>かい</rt></ruby>があって、<ruby>試合<rt>しあい</rt></ruby>で<ruby>優勝<rt>ゆうしょう</rt></ruby>できた。",
+            "id": "Berkat latihan setiap hari, usaha itu membuahkan hasil dan saya berhasil menjadi juara."
           },
           {
-            "kanji": "<ruby>別<rt>べつ</rt></ruby>に<ruby>嫌<rt>きら</rt></ruby>いではありませんが、あまり<ruby>食<rt>た</rt></ruby>べません。",
-            "id": "Bukan berarti saya tidak suka, tetapi saya memang tidak terlalu sering memakannya."
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>のラーメンは、<ruby>遠<rt>とお</rt></ruby>くから<ruby>来<rt>き</rt></ruby>た<ruby>甲斐<rt>かい</rt></ruby>があるほどおいしい。",
+            "id": "Ramen di restoran ini begitu enak sampai-sampai perjalanan jauh ke sini terasa sepadan."
           },
           {
-            "kanji": "その<ruby>映画<rt>えいが</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>に<ruby>面白<rt>おもしろ</rt></ruby>くなかった。",
-            "id": "Film itu tidak terlalu menarik."
+            "kanji": "<ruby>何度<rt>なんど</rt></ruby>も<ruby>説明<rt>せつめい</rt></ruby>したのに、<ruby>全<rt>まった</rt></ruby>く<ruby>理解<rt>りかい</rt></ruby>してもらえず、<ruby>説明<rt>せつめい</rt></ruby>した<ruby>甲斐<rt>かい</rt></ruby>がなかった。",
+            "id": "Meskipun sudah berkali-kali menjelaskan, tidak ada yang benar-benar memahami; usaha menjelaskan itu terasa sia-sia."
           },
           {
-            "kanji": "<ruby>別<rt>べつ</rt></ruby>に<ruby>怒<rt>おこ</rt></ruby>っているわけではありません。",
-            "id": "Bukan berarti saya sedang marah."
+            "kanji": "<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>働<rt>はたら</rt></ruby>いた<ruby>甲斐<rt>かい</rt></ruby>があって、<ruby>目標<rt>もくひょう</rt></ruby>を<ruby>達成<rt>たっせい</rt></ruby>できた。",
+            "id": "Berkat bekerja keras, usaha itu terbayar dan saya berhasil mencapai tujuan."
           }
         ]
       },
       {
         "level": "N3",
-        "pattern": "とても + Kalimat negatif — sama sekali tidak mungkin ...; tidak sanggup ...",
-        "formula": "とても（sama sekali tidak mungkin／tidak sanggup） + [Kata Kerja bentuk potensial negatif／kalimat negatif]。<br>Contoh: とてもできない（できない／sama sekali tidak sanggup）／とても食べられない（たべられない／sama sekali tidak bisa makan）。",
-        "meaning": "sama sekali tidak mungkin ...; tidak sanggup ...; benar-benar tidak bisa ...",
-        "explanation": "Dalam pola ini, とても dipakai bersama bentuk negatif untuk menyatakan bahwa sesuatu berada di luar kemampuan atau hampir mustahil dilakukan dalam keadaan tersebut. Sering dipakai dengan bentuk potensial negatif, misalnya とてもできない atau とても食べられない. Maknanya lebih kuat daripada 'tidak terlalu'.",
-        "nuance": "Menekankan ketidakmungkinan atau ketidakmampuan yang sangat kuat.",
-        "memo": "Perhatikan bahwa とても juga dapat berarti 'sangat' dalam kalimat positif; arti 'sama sekali tidak mungkin' muncul bersama bentuk negatif.",
-        "register": "Netral; umum dalam percakapan.",
+        "pattern": "Kata Benda + にかかわる + Kata Benda — menyangkut／berdampak langsung pada hal penting",
+        "formula": "[Kata Benda yang menyatakan hal penting／serius] + にかかわる + [Kata Benda]。<br>Contoh: 命（いのち／nyawa）, 信用（しんよう／kepercayaan; reputasi）, 権利（けんり／hak）, 安全（あんぜん／keselamatan） + にかかわる + 問題（もんだい／masalah）／決定（けってい／keputusan）。",
+        "meaning": "menyangkut ...; berhubungan langsung dengan ...; berdampak pada hal penting",
+        "explanation": "～にかかわる digunakan ketika suatu hal memiliki hubungan langsung dengan perkara yang <b>penting atau membawa konsekuensi besar</b>, seperti keselamatan, hak, reputasi, atau masa depan. Pola ini sering diletakkan sebelum kata benda, misalnya 信用にかかわる問題 (masalah yang menyangkut reputasi).",
+        "nuance": "Lebih kuat daripada sekadar menyebut topik; ada kesan bahwa hal tersebut menyentuh atau memengaruhi perkara yang penting.",
+        "memo": "命にかかわる = menyangkut nyawa. 信用にかかわる = menyangkut reputasi／kepercayaan.",
+        "register": "Netral hingga formal; umum dalam pemberitahuan, berita, dan penjelasan serius.",
         "compare": [
           {
-            "with": "～あまり～ない",
-            "diff": "あまり～ない berarti 'tidak terlalu'. とても～ない berarti 'sama sekali tidak mungkin/tidak sanggup' dan lebih kuat."
+            "with": "～について／に関して (Bab 3 N3)",
+            "diff": "について／に関して hanya memperkenalkan topik atau hal yang dibahas. にかかわる menekankan keterlibatan atau dampak langsung pada perkara penting, dan sering menerangkan kata benda."
           },
           {
-            "with": "～どうしても～ない",
-            "diff": "どうしても～ない menyatakan sesuatu tidak dapat dilakukan meskipun sudah berusaha atau mencoba berbagai cara; とても～ない menekankan bahwa hal itu melampaui kemampuan atau batas yang ada."
+            "with": "～にかかわらず (Bab 5 N3)",
+            "diff": "にかかわる berarti 'menyangkut／berdampak pada'. にかかわらず berarti 'terlepas dari／tanpa dipengaruhi oleh'. Bentuknya mirip, tetapi maknanya berbeda."
           }
         ],
         "mistakes": [
-          "Untuk makna 'tidak sanggup', gunakan bentuk potensial negatif bila sesuai: 食べられない（たべられない／tidak bisa makan）, 解けない.",
-          "Jangan menerjemahkan とても～ない sebagai 'tidak terlalu' karena intensitasnya jauh lebih kuat."
+          "Jangan menerjemahkan にかかわる hanya sebagai 'tentang'. Ada nuansa bahwa hal tersebut berkaitan langsung dengan sesuatu yang penting.",
+          "Jangan tertukar dengan にかかわらず yang bermakna 'terlepas dari'."
         ],
         "examples": [
           {
-            "kanji": "この<ruby>量<rt>りょう</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>ではとても<ruby>食<rt>た</rt></ruby>べられない。",
-            "id": "Jumlah sebanyak ini sama sekali tidak sanggup saya habiskan sendirian."
+            "kanji": "これは<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>信用<rt>しんよう</rt></ruby>にかかわる<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>問題<rt>もんだい</rt></ruby>だ。",
+            "id": "Ini masalah penting yang menyangkut reputasi perusahaan."
           },
           {
-            "kanji": "<ruby>今<rt>いま</rt></ruby>から<ruby>出発<rt>しゅっぱつ</rt></ruby>しても、<ruby>約束<rt>やくそく</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>にはとても<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
-            "id": "Sekalipun berangkat sekarang, saya sama sekali tidak akan sempat tiba pada waktu yang dijanjikan."
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby>にかかわる<ruby>決定<rt>けってい</rt></ruby>は、<ruby>慎重<rt>しんちょう</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>える<ruby>必要<rt>ひつよう</rt></ruby>がある。",
+            "id": "Keputusan yang menyangkut keselamatan anak-anak perlu dipertimbangkan dengan hati-hati."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>には、その<ruby>仕事<rt>しごと</rt></ruby>を<ruby>一日<rt>いちにち</rt></ruby>で<ruby>終<rt>お</rt></ruby>えることはとてもできない。",
-            "id": "Saya benar-benar tidak sanggup menyelesaikan pekerjaan itu dalam satu hari."
+            "kanji": "この<ruby>契約<rt>けいやく</rt></ruby>は、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>将来<rt>しょうらい</rt></ruby>にかかわる。",
+            "id": "Kontrak ini menyangkut masa depan perusahaan."
           },
           {
-            "kanji": "こんなに<ruby>難<rt>むずか</rt></ruby>しい<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>の<ruby>私<rt>わたし</rt></ruby>にはとても<ruby>解<rt>と</rt></ruby>けない。",
-            "id": "Soal sesulit ini sama sekali tidak bisa saya selesaikan dengan kemampuan saya saat ini."
+            "kanji": "<ruby>個人<rt>こじん</rt></ruby>の<ruby>権利<rt>けんり</rt></ruby>にかかわる<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>慎重<rt>しんちょう</rt></ruby>に<ruby>扱<rt>あつか</rt></ruby>わなければならない。",
+            "id": "Informasi yang menyangkut hak pribadi harus ditangani dengan hati-hati."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + によっては + Kalimat — bergantung pada ..., dalam beberapa kasus ...",
+        "formula": "[Kata Benda yang menyatakan orang／tempat／waktu／keadaan] + によっては、[hasil atau keadaan yang hanya berlaku pada sebagian kasus]。<br>Sering diikuti ～こともある／場合もある untuk menyatakan variasi pada kasus tertentu.",
+        "meaning": "tergantung pada ...; dalam beberapa kasus／untuk sebagian ...",
+        "explanation": "～によっては menunjukkan bahwa hasil atau keadaan <b>dapat berbeda pada kasus tertentu</b> bergantung pada orang, tempat, waktu, atau situasi yang disebutkan. Pola ini tidak menyatakan bahwa semua kasus pasti berubah; pembicara menyoroti adanya beberapa pengecualian atau variasi.",
+        "nuance": "Menunjukkan variasi pada sebagian kasus: 'tergantung ... ada kalanya ...'.",
+        "memo": "人によっては = bagi sebagian orang; 季節によっては = pada musim tertentu; 場合によっては = bergantung pada situasi tertentu.",
+        "register": "Netral hingga formal; sering dipakai dalam penjelasan, informasi layanan, dan tulisan.",
+        "compare": [
+          {
+            "with": "～によって (Bab 3 N3)",
+            "diff": "によって dapat berarti tergantung pada atau menunjukkan pelaku／sarana. によっては menambahkan は untuk menyoroti kasus tertentu: 'tergantung pada ..., ada kasus yang ...'."
+          },
+          {
+            "with": "～に応じて (Bab 2 N3)",
+            "diff": "に応じて berarti tindakan／jumlah disesuaikan dengan kondisi. によっては menyatakan bahwa hasil dapat berbeda pada sebagian kasus, bukan selalu berupa penyesuaian."
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap semua orang／situasi pasti memiliki hasil yang sama; によっては menandai adanya variasi pada sebagian kasus.",
+          "Perhatikan perbedaan によって dan によっては. Partikel は mengarahkan perhatian pada kasus tertentu."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>人<rt>ひと</rt></ruby>によっては、この<ruby>説明<rt>せつめい</rt></ruby>を<ruby>難<rt>むずか</rt></ruby>しいと<ruby>感<rt>かん</rt></ruby>じるかもしれない。",
+            "id": "Bagi sebagian orang, penjelasan ini mungkin terasa sulit."
+          },
+          {
+            "kanji": "<ruby>季節<rt>きせつ</rt></ruby>によっては、この<ruby>道<rt>みち</rt></ruby>を<ruby>通<rt>とお</rt></ruby>れないこともある。",
+            "id": "Pada musim tertentu, terkadang jalan ini tidak bisa dilewati."
+          },
+          {
+            "kanji": "<ruby>場合<rt>ばあい</rt></ruby>によっては、<ruby>予定<rt>よてい</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>がある。",
+            "id": "Bergantung pada situasinya, ada kalanya rencana perlu diubah."
+          },
+          {
+            "kanji": "<ruby>地域<rt>ちいき</rt></ruby>によっては、<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>がほとんど<ruby>降<rt>ふ</rt></ruby>らない。",
+            "id": "Di beberapa wilayah, hampir tidak pernah turun salju pada musim dingin."
           }
         ]
       }
