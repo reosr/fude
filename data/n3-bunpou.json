@@ -15122,7 +15122,7 @@
         "kanji": "抵抗する",
         "kana": "ていこうする",
         "romaji": "teikou suru",
-        "meaning": "melawan; menentang"
+        "meaning": "melawan; menentang; melakukan perlawanan"
       },
       {
         "kanji": "地球",
@@ -15140,7 +15140,7 @@
         "kanji": "飛び出す",
         "kana": "とびだす",
         "romaji": "tobidasu",
-        "meaning": "meloncat keluar; bergegas keluar"
+        "meaning": "tiba-tiba keluar; bergegas atau meloncat keluar"
       },
       {
         "kanji": "知事",
@@ -15158,7 +15158,7 @@
         "kanji": "地方",
         "kana": "ちほう",
         "romaji": "chihou",
-        "meaning": "daerah; wilayah lokal"
+        "meaning": "daerah; wilayah lokal (sering dibedakan dari pusat kota)"
       },
       {
         "kanji": "中古",
@@ -15170,7 +15170,7 @@
         "kanji": "直接",
         "kana": "ちょくせつ",
         "romaji": "chokusetsu",
-        "meaning": "secara langsung"
+        "meaning": "secara langsung; tanpa perantara"
       },
       {
         "kanji": "独身",
@@ -15188,7 +15188,7 @@
         "kanji": "どんなに",
         "kana": "どんなに",
         "romaji": "donnani",
-        "meaning": "betapa; seberapa; bagaimanapun"
+        "meaning": "seberapa pun; betapa pun (sering digunakan dalam pola どんなに〜ても)"
       },
       {
         "kanji": "トンネル",
@@ -15206,19 +15206,19 @@
         "kanji": "なお",
         "kana": "なお",
         "romaji": "nao",
-        "meaning": "masih; selain itu; lebih lanjut"
+        "meaning": "selain itu; lebih lanjut (untuk menambahkan informasi); masih (bergantung konteks)"
       },
       {
         "kanji": "仲",
         "kana": "なか",
         "romaji": "naka",
-        "meaning": "hubungan; keakraban"
+        "meaning": "hubungan; keakraban (antarorang)"
       },
       {
         "kanji": "なぜなら",
         "kana": "なぜなら",
         "romaji": "nazenara",
-        "meaning": "karena; sebab"
+        "meaning": "alasannya adalah; sebab (memperkenalkan penjelasan alasan)"
       },
       {
         "kanji": "怠ける",
@@ -15230,25 +15230,25 @@
         "kanji": "何とかする",
         "kana": "なんとかする",
         "romaji": "nantoka suru",
-        "meaning": "mengusahakan agar berhasil; mengatasi dengan suatu cara"
+        "meaning": "mengusahakan suatu cara; berusaha mengatasi sesuatu"
       },
       {
         "kanji": "願い",
         "kana": "ねがい",
         "romaji": "negai",
-        "meaning": "keinginan; permohonan"
+        "meaning": "keinginan; harapan; permohonan"
       },
       {
         "kanji": "熱中する",
         "kana": "ねっちゅうする",
         "romaji": "netchuu suru",
-        "meaning": "menekuni; sangat asyik dengan"
+        "meaning": "sangat asyik dengan; menekuni dengan antusias"
       }
     ],
     "vocabLessons": [
       {
         "title": "Hubungan sosial dan kerja sama",
-        "explanation": "担当（たんとう／bertanggung jawab atas; menangani） berarti bagian atau tugas yang menjadi tanggung jawab seseorang. 頼る（たよる／mengandalkan; bergantung pada） berarti mengandalkan seseorang atau sesuatu. 仲（なか／hubungan; keakraban） menunjukkan hubungan atau keakraban, sedangkan チーム dan 仲間（なかま／rekan; anggota kelompok） dipakai untuk membicarakan kelompok dan rekan.",
+        "explanation": "担当する（たんとうする／menangani; bertanggung jawab atas） berarti menerima tanggung jawab untuk tugas tertentu. 頼る（たよる／mengandalkan） berarti meminta atau mengandalkan bantuan seseorang. 仲（なか／hubungan; keakraban） menggambarkan hubungan antarorang, misalnya 仲がいい（なかがいい／akrab）. チーム berarti tim atau kelompok yang bekerja untuk tujuan bersama.",
         "focusWords": [
           "担当する",
           "頼る",
@@ -15265,8 +15265,8 @@
             "meaning": "mengandalkan seseorang"
           },
           {
-            "phrase": "<ruby>仲間<rt>なかま</rt></ruby>と<ruby>協力<rt>きょうりょく</rt></ruby>する",
-            "meaning": "bekerja sama dengan rekan"
+            "phrase": "<ruby>仲<rt>なか</rt></ruby>がいい",
+            "meaning": "memiliki hubungan yang akrab"
           },
           {
             "phrase": "チームを<ruby>組<rt>く</rt></ruby>む",
@@ -15275,34 +15275,44 @@
         ],
         "examples": [
           {
-            "kanji": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>が<ruby>担当<rt>たんとう</rt></ruby>しますので、<ruby>何<rt>なん</rt></ruby>かあれば<ruby>知<rt>し</rt></ruby>らせてください。",
-            "translation": "Masalah ini akan saya tangani, jadi beri tahu saya jika ada sesuatu."
+            "kanji": "このイベントの<ruby>準備<rt>じゅんび</rt></ruby>は、<ruby>私<rt>わたし</rt></ruby>が<ruby>担当<rt>たんとう</rt></ruby>します。",
+            "translation": "Saya yang akan menangani persiapan acara ini."
           },
           {
-            "kanji": "<ruby>困<rt>こま</rt></ruby>ったときは、<ruby>一人<rt>ひとり</rt></ruby>で<ruby>悩<rt>なや</rt></ruby>まずに<ruby>信頼<rt>しんらい</rt></ruby>できる<ruby>人<rt>ひと</rt></ruby>を<ruby>頼<rt>たよ</rt></ruby>ってください。",
-            "translation": "Saat mengalami kesulitan, jangan memikirkannya sendirian; andalkanlah orang yang dapat dipercaya."
+            "kanji": "<ruby>困<rt>こま</rt></ruby>ったときは、<ruby>信頼<rt>しんらい</rt></ruby>できる<ruby>人<rt>ひと</rt></ruby>を<ruby>頼<rt>たよ</rt></ruby>ってください。",
+            "translation": "Saat mengalami kesulitan, andalkanlah orang yang dapat dipercaya."
           },
           {
-            "kanji": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>のころから<ruby>仲<rt>なか</rt></ruby>がよく、<ruby>今<rt>いま</rt></ruby>でもよく<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>出<rt>で</rt></ruby>かける。",
-            "translation": "Keduanya sudah akrab sejak masa sekolah dan masih sering pergi bersama sampai sekarang."
+            "kanji": "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>子供<rt>こども</rt></ruby>のころから<ruby>仲<rt>なか</rt></ruby>がよく、<ruby>今<rt>いま</rt></ruby>でもよく<ruby>会<rt>あ</rt></ruby>っている。",
+            "translation": "Mereka sudah akrab sejak kecil dan masih sering bertemu sampai sekarang."
           },
           {
-            "kanji": "チームの<ruby>仲間<rt>なかま</rt></ruby>と<ruby>知恵<rt>ちえ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>し<ruby>合<rt>あ</rt></ruby>って、<ruby>問題<rt>もんだい</rt></ruby>を<ruby>解決<rt>かいけつ</rt></ruby>した。",
-            "translation": "Kami saling menyumbangkan ide bersama rekan satu tim untuk menyelesaikan masalah."
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しいプロジェクトのために、<ruby>四人<rt>よにん</rt></ruby>でチームを<ruby>作<rt>つく</rt></ruby>った。",
+            "translation": "Kami membentuk tim beranggotakan empat orang untuk proyek baru."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Bertanggung jawab atas suatu pekerjaan",
-            "formula": "[Pelaku/orang yang bertanggung jawab] は + 仕事（しごと／pekerjaan）を + 担当する（たんとうする／menangani atau bertanggung jawab atas）。",
-            "explanation": "は memperkenalkan orang yang bertanggung jawab. を menandai pekerjaan atau tugas yang ditangani. 担当する（たんとうする／menangani） digunakan untuk menyatakan tanggung jawab atas tugas tertentu.",
+            "formula": "[Pelaku] は + [Tugas] を + 担当する（たんとうする／menangani atau bertanggung jawab atas）。",
+            "explanation": "は memperkenalkan orang yang bertanggung jawab. を menandai tugas yang ditangani. 担当する digunakan untuk menyatakan bahwa seseorang menerima tanggung jawab atas bagian atau pekerjaan tertentu.",
             "sourcePhrase": "仕事を担当する"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "仲 dan 仲間",
+            "text": "仲（なか） berarti hubungan atau keakraban, dan sering muncul dalam ungkapan 仲がいい（なかがいい／akrab）. 仲間（なかま／rekan; anggota kelompok） berarti orang-orang yang berada dalam kelompok yang sama."
+          },
+          {
+            "title": "担当する dan 頼る",
+            "text": "担当する（たんとうする） menekankan tanggung jawab atas suatu tugas. 頼る（たよる） menekankan tindakan meminta bantuan atau mengandalkan seseorang/sesuatu."
           }
         ]
       },
       {
-        "title": "Tempat dan penyampaian informasi",
-        "explanation": "直接（ちょくせつ／secara langsung） berarti secara langsung, tanpa perantara. 内容（ないよう／isi; kandungan; rincian） adalah isi atau rincian sesuatu. 遅刻（ちこく／datang terlambat） berarti datang terlambat, sedangkan 駐車（ちゅうしゃ／memarkir kendaraan） berarti memarkir kendaraan. ところで dapat dipakai untuk berpindah topik dalam percakapan.",
+        "title": "Informasi, ketepatan waktu, dan parkir",
+        "explanation": "直接（ちょくせつ／secara langsung） berarti melakukan sesuatu tanpa perantara. 内容（ないよう／isi; kandungan; rincian） menunjuk informasi yang terdapat di dalam sesuatu. 遅刻する（ちこくする／datang terlambat） berarti tidak tiba pada waktu yang ditentukan. 駐車する（ちゅうしゃする／memarkir kendaraan） berarti menghentikan dan menempatkan kendaraan di area parkir.",
         "focusWords": [
           "直接",
           "内容",
@@ -15316,11 +15326,7 @@
           },
           {
             "phrase": "<ruby>内容<rt>ないよう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
-            "meaning": "memeriksa isi"
-          },
-          {
-            "phrase": "<ruby>遅刻<rt>ちこく</rt></ruby>しない",
-            "meaning": "tidak datang terlambat"
+            "meaning": "memeriksa isi atau rincian"
           },
           {
             "phrase": "<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>する",
@@ -15334,32 +15340,43 @@
         "examples": [
           {
             "kanji": "<ruby>詳<rt>くわ</rt></ruby>しい<ruby>内容<rt>ないよう</rt></ruby>を<ruby>知<rt>し</rt></ruby>りたいので、<ruby>担当者<rt>たんとうしゃ</rt></ruby>に<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>聞<rt>き</rt></ruby>いてみた。",
-            "translation": "Karena ingin mengetahui rinciannya, saya bertanya langsung kepada penanggung jawab."
+            "translation": "Karena ingin mengetahui rinciannya, saya mencoba bertanya langsung kepada penanggung jawab."
           },
           {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れたため、<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>してしまった。",
             "translation": "Karena kereta terlambat, saya akhirnya terlambat menghadiri rapat."
           },
           {
-            "kanji": "この<ruby>建物<rt>たてもの</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>には<ruby>車<rt>くるま</rt></ruby>を<ruby>駐車<rt>ちゅうしゃ</rt></ruby>しないでください。",
-            "translation": "Tolong jangan memarkir mobil di depan gedung ini."
+            "kanji": "この<ruby>資料<rt>しりょう</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>について、<ruby>後<rt>あと</rt></ruby>で<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>説明<rt>せつめい</rt></ruby>します。",
+            "translation": "Nanti saya akan menjelaskan isi dokumen ini secara langsung."
           },
           {
-            "kanji": "ところで、<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>はもう<ruby>決<rt>き</rt></ruby>まりましたか。",
-            "translation": "Ngomong-ngomong, apakah jadwal minggu depan sudah ditentukan?"
+            "kanji": "ここは<ruby>駐車禁止<rt>ちゅうしゃきんし</rt></ruby>ですから、<ruby>車<rt>くるま</rt></ruby>を<ruby>駐車<rt>ちゅうしゃ</rt></ruby>しないでください。",
+            "translation": "Tempat ini dilarang untuk parkir, jadi jangan parkirkan mobil di sini."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Bertanya langsung kepada seseorang",
-            "formula": "[Pelaku] は + [Pihak yang ditanya] に + [Isi/hal yang ditanyakan] を + 直接（ちょくせつ／secara langsung）聞く（きく／bertanya atau mendengarkan）。",
-            "explanation": "は memperkenalkan orang yang bertanya. に menandai pihak yang dituju, sedangkan を menandai isi yang ditanyakan. 直接（ちょくせつ／secara langsung） menerangkan bahwa komunikasi dilakukan tanpa perantara."
+            "formula": "[Pelaku] は + [Pihak yang ditanya] に + [Isi yang ditanyakan] を + 直接（ちょくせつ／secara langsung）聞く（きく／bertanya atau mendengarkan）。",
+            "explanation": "は memperkenalkan orang yang bertanya. に menandai pihak yang dituju, sedangkan を menandai isi yang ditanyakan. 直接 menerangkan bahwa komunikasi dilakukan tanpa perantara.",
+            "sourcePhrase": "担当者に直接聞く"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "直接",
+            "text": "直接（ちょくせつ） berarti tanpa perantara. Lawan ungkapannya dapat berupa 間接的に（かんせつてきに／secara tidak langsung）."
+          },
+          {
+            "title": "遅刻する dan 駐車する",
+            "text": "遅刻する（ちこくする） digunakan untuk keterlambatan menghadiri kelas, rapat, atau janji. 駐車する（ちゅうしゃする） berarti memarkir kendaraan; tempat parkir disebut 駐車場（ちゅうしゃじょう／tempat parkir）."
           }
         ]
       },
       {
-        "title": "Tempat, wilayah, dan geografi",
-        "explanation": "Kata-kata ini dipakai untuk menggambarkan lokasi, wilayah, dan lingkungan tempat tinggal.",
+        "title": "Tempat, kawasan, dan bumi",
+        "explanation": "地下（ちか／bawah tanah） menunjuk bagian yang berada di bawah permukaan tanah. 地区（ちく／distrik; kawasan） adalah wilayah yang dibatasi untuk tujuan tertentu. 地方（ちほう／daerah; wilayah lokal） merujuk pada daerah atau kawasan yang lebih luas. 地球（ちきゅう／Bumi） adalah planet tempat manusia hidup.",
         "focusWords": [
           "地下",
           "地区",
@@ -15368,34 +15385,30 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>地下<rt>ちか</rt></ruby>にある<ruby>店<rt>みせ</rt></ruby>",
-            "meaning": "toko yang berada di bawah tanah"
+            "phrase": "<ruby>駅<rt>えき</rt></ruby>の<ruby>地下<rt>ちか</rt></ruby>",
+            "meaning": "bagian bawah tanah stasiun"
           },
           {
             "phrase": "<ruby>地区<rt>ちく</rt></ruby>の<ruby>代表<rt>だいひょう</rt></ruby>",
             "meaning": "perwakilan distrik"
           },
           {
-            "phrase": "<ruby>土地<rt>とち</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
-            "meaning": "membeli tanah"
-          },
-          {
             "phrase": "<ruby>地方<rt>ちほう</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らす",
-            "meaning": "tinggal di daerah luar kota besar"
+            "meaning": "tinggal di daerah"
           },
           {
-            "phrase": "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
-            "meaning": "menjaga lingkungan bumi"
+            "phrase": "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby>",
+            "meaning": "lingkungan bumi"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>地下<rt>ちか</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きなスーパーがある。",
-            "translation": "Ada supermarket besar di bawah tanah stasiun."
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>地下<rt>ちか</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>店<rt>みせ</rt></ruby>ができた。",
+            "translation": "Sebuah toko baru dibuka di bawah tanah stasiun."
           },
           {
-            "kanji": "この<ruby>地区<rt>ちく</rt></ruby>では、<ruby>毎年<rt>まいとし</rt></ruby><ruby>祭<rt>まつ</rt></ruby>りが<ruby>開<rt>ひら</rt></ruby>かれる。",
-            "translation": "Di distrik ini, festival diadakan setiap tahun."
+            "kanji": "この<ruby>地区<rt>ちく</rt></ruby>では、<ruby>毎年<rt>まいとし</rt></ruby><ruby>秋<rt>あき</rt></ruby>に<ruby>祭<rt>まつ</rt></ruby>りが<ruby>開<rt>ひら</rt></ruby>かれる。",
+            "translation": "Di distrik ini, festival diadakan setiap musim gugur."
           },
           {
             "kanji": "<ruby>地方<rt>ちほう</rt></ruby>によって、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や<ruby>方言<rt>ほうげん</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>う。",
@@ -15404,37 +15417,30 @@
           {
             "kanji": "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るために、できることから<ruby>始<rt>はじ</rt></ruby>めよう。",
             "translation": "Mari mulai dari hal yang bisa kita lakukan untuk melindungi lingkungan bumi."
-          },
-          {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>中央<rt>ちゅうおう</rt></ruby>に、<ruby>大<rt>おお</rt></ruby>きな<ruby>時計<rt>とけい</rt></ruby>が<ruby>設置<rt>せっち</rt></ruby>されている。",
-            "translation": "Sebuah jam besar dipasang di bagian tengah stasiun."
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>地位<rt>ちい</rt></ruby>に<ruby>就<rt>つ</rt></ruby>いている。",
-            "translation": "Dia menduduki posisi penting di perusahaan."
           }
         ],
         "usageNotes": [
           {
             "title": "地区 dan 地方",
-            "text": "地区（ちく／distrik; kawasan） adalah kawasan atau distrik yang lebih spesifik. 地方（ちほう／daerah; wilayah lokal） lebih luas dan dapat menunjuk suatu daerah."
+            "text": "地区（ちく） biasanya menunjuk kawasan yang lebih spesifik atau memiliki batas tertentu. 地方（ちほう） lebih luas dan dapat merujuk pada daerah di luar pusat perkotaan atau suatu wilayah regional."
           },
           {
-            "title": "土地",
-            "text": "土地（とち／tanah; lahan） berarti tanah atau lahan, sering dipakai dalam konteks lokasi dan kepemilikan."
+            "title": "地下 dan 地球",
+            "text": "地下（ちか） berarti bagian bawah permukaan tanah, sedangkan 地球（ちきゅう） adalah nama planet Bumi."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan keberadaan sesuatu di suatu tempat",
+            "title": "Menyatakan keberadaan sesuatu di bawah tanah",
             "formula": "[Tempat] の + 地下（ちか／bagian bawah tanah）に + [Benda/tempat] が + ある（ada）。",
-            "explanation": "の menghubungkan tempat dengan bagian bawah tanahnya. に menandai lokasi keberadaan, が menandai benda atau tempat yang ada, dan ある menyatakan keberadaan benda atau tempat."
+            "explanation": "の menghubungkan tempat dengan bagian bawah tanahnya. に menandai lokasi, が menandai benda atau tempat yang ada, dan ある menyatakan keberadaan benda atau tempat.",
+            "sourcePhrase": "駅の地下に店がある"
           }
         ]
       },
       {
-        "title": "Orang, keluarga, dan hubungan",
-        "explanation": "Kata-kata ini menamai orang atau hubungan antarorang.",
+        "title": "Orang, keluarga, dan peran masyarakat",
+        "explanation": "父親（ちちおや／ayah） berarti orang tua laki-laki atau ayah. 独身（どくしん／lajang; belum menikah） menjelaskan status seseorang yang belum menikah. 知事（ちじ／gubernur prefektur） adalah kepala pemerintahan suatu prefektur di Jepang. 誰か（だれか／seseorang） digunakan ketika orang yang dimaksud tidak diketahui atau tidak disebutkan.",
         "focusWords": [
           "父親",
           "独身",
@@ -15452,7 +15458,7 @@
           },
           {
             "phrase": "<ruby>知事<rt>ちじ</rt></ruby>が<ruby>説明<rt>せつめい</rt></ruby>する",
-            "meaning": "gubernur menjelaskan"
+            "meaning": "gubernur memberikan penjelasan"
           },
           {
             "phrase": "<ruby>誰<rt>だれ</rt></ruby>かが<ruby>訪<rt>たず</rt></ruby>ねてくる",
@@ -15473,32 +15479,36 @@
             "translation": "Seseorang sedang berdiri di depan pintu masuk."
           },
           {
-            "kanji": "<ruby>知事<rt>ちじ</rt></ruby>は<ruby>地域<rt>ちいき</rt></ruby>の<ruby>防災計画<rt>ぼうさいけいかく</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>した。",
-            "translation": "Gubernur menjelaskan rencana penanggulangan bencana di wilayah tersebut."
+            "kanji": "<ruby>知事<rt>ちじ</rt></ruby>は<ruby>地域<rt>ちいき</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>した。",
+            "translation": "Gubernur menjelaskan rencana baru untuk wilayah tersebut."
           }
         ],
         "usageNotes": [
           {
-            "title": "父親",
-            "text": "父親（ちちおや／ayah; orang tua laki-laki） berarti ayah atau orang tua laki-laki. 父（ちち／ayah） lebih sering digunakan saat menyebut ayah sendiri."
+            "title": "父親 dan 父",
+            "text": "父親（ちちおや） berarti ayah atau orang tua laki-laki. 父（ちち） lebih lazim digunakan saat menyebut ayah sendiri kepada orang lain."
           },
           {
             "title": "独身",
-            "text": "独身（どくしん／lajang; belum menikah） berarti belum menikah atau lajang, bukan berarti hidup sendirian."
+            "text": "独身（どくしん） berarti belum menikah atau lajang. Kata ini tidak otomatis berarti orang tersebut tinggal sendirian."
+          },
+          {
+            "title": "誰か",
+            "text": "誰か（だれか） berarti seseorang yang identitasnya tidak disebutkan. Dalam kalimat positif, biasanya diikuti partikel seperti が atau を sesuai fungsi kata dalam kalimat."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Menyatakan perubahan status menjadi ayah",
             "formula": "[Orang] は + 父親（ちちおや／ayah）に + なる（menjadi）。",
-            "explanation": "は memperkenalkan orang yang mengalami perubahan status. 父親（ちちおや／ayah）に menunjukkan status baru, sedangkan なる berarti menjadi. Pola [Kata Benda] に + なる digunakan untuk menyatakan perubahan menjadi suatu status atau keadaan.",
+            "explanation": "は memperkenalkan orang yang mengalami perubahan status. 父親に menunjukkan status baru, sedangkan なる berarti menjadi. Pola [Kata Benda] に + なる digunakan untuk menyatakan perubahan status atau keadaan.",
             "sourcePhrase": "父親になる"
           }
         ]
       },
       {
-        "title": "Komunikasi, isi pesan, dan alasan",
-        "explanation": "Kata-kata ini sering digunakan dalam percakapan dan penjelasan. 内容（ないよう／isi; kandungan; rincian） berarti isi atau rincian, なお dapat menambahkan informasi, dan なぜなら memperkenalkan alasan.",
+        "title": "Informasi tambahan dan alasan",
+        "explanation": "なお digunakan untuk menambahkan keterangan atau informasi penting, terutama dalam pengumuman dan tulisan formal. なぜなら（alasannya adalah） memperkenalkan alasan yang menjelaskan pernyataan sebelumnya, biasanya diikuti からだ atau ためだ. 何とかする（なんとかする／mengusahakan suatu cara; mengatasi） berarti berusaha menemukan cara untuk menangani masalah atau mencapai hasil.",
         "focusWords": [
           "なお",
           "なぜなら",
@@ -15506,48 +15516,52 @@
         ],
         "collocations": [
           {
-            "phrase": "なぜなら〜からだ",
-            "meaning": "alasannya adalah karena ..."
-          },
-          {
             "phrase": "なお、〜",
             "meaning": "sebagai tambahan informasi; perlu diketahui bahwa ..."
           },
           {
-            "phrase": "<ruby>何<rt>なん</rt></ruby>とか<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う",
-            "meaning": "bagaimanapun berhasil tepat waktu"
+            "phrase": "なぜなら〜からだ",
+            "meaning": "alasannya adalah karena ..."
           },
           {
             "phrase": "この<ruby>問題<rt>もんだい</rt></ruby>を<ruby>何<rt>なん</rt></ruby>とかする",
             "meaning": "mengusahakan cara untuk menangani masalah ini"
+          },
+          {
+            "phrase": "みんなで<ruby>何<rt>なん</rt></ruby>とかする",
+            "meaning": "mengatasinya bersama-sama dengan suatu cara"
           }
         ],
         "examples": [
-          {
-            "kanji": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>人気<rt>にんき</rt></ruby>がある。なぜなら、<ruby>料理<rt>りょうり</rt></ruby>がおいしいからだ。",
-            "translation": "Toko ini populer. Alasannya, masakannya lezat."
-          },
-          {
-            "kanji": "<ruby>何<rt>なん</rt></ruby>とか<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りに<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>った。",
-            "translation": "Bagaimanapun, saya berhasil tepat waktu sebelum tenggat."
-          },
           {
             "kanji": "なお、<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みの<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りは<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>金曜日<rt>きんようび</rt></ruby>です。",
             "translation": "Sebagai tambahan informasi, batas akhir pendaftaran adalah Jumat minggu ini."
           },
           {
-            "kanji": "<ruby>何<rt>なん</rt></ruby>とかして<ruby>問題<rt>もんだい</rt></ruby>を<ruby>解決<rt>かいけつ</rt></ruby>したい。",
-            "translation": "Saya ingin mencari cara untuk menyelesaikan masalah itu."
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>はこの<ruby>仕事<rt>しごと</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んだ。なぜなら、<ruby>人<rt>ひと</rt></ruby>の<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>ちたいからだ。",
+            "translation": "Dia memilih pekerjaan ini. Alasannya, dia ingin bermanfaat bagi orang lain."
+          },
+          {
+            "kanji": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しいが、みんなで<ruby>何<rt>なん</rt></ruby>とかするしかない。",
+            "translation": "Masalah ini sulit, tetapi kita harus berusaha mengatasinya bersama-sama."
+          },
+          {
+            "kanji": "なお、<ruby>詳<rt>くわ</rt></ruby>しい<ruby>説明<rt>せつめい</rt></ruby>は<ruby>次<rt>つぎ</rt></ruby>のページにあります。",
+            "translation": "Selain itu, penjelasan lebih rinci terdapat di halaman berikutnya."
           }
         ],
         "usageNotes": [
           {
-            "title": "なぜなら",
-            "text": "なぜなら memperkenalkan alasan dan biasanya diikuti penjelasan, sering diakhiri からだ atau ためだ."
+            "title": "なお",
+            "text": "なお sering digunakan dalam pengumuman atau tulisan formal untuk menambahkan keterangan. Fungsinya mirip 'sebagai tambahan' atau 'perlu diketahui bahwa', bukan sekadar pengalihan topik seperti ところで."
           },
           {
-            "title": "何とか",
-            "text": "何とか（なんとか／mengusahakan agar berhasil; mengatasi dengan suatu cara） berarti berhasil dengan suatu cara atau upaya, meskipun situasinya sulit."
+            "title": "なぜなら",
+            "text": "なぜなら memperkenalkan alasan atas pernyataan sebelumnya dan biasanya diikuti penjelasan yang diakhiri からだ／からです atau ためだ／ためです."
+          },
+          {
+            "title": "何とかする",
+            "text": "何とかする berarti mengusahakan cara untuk menangani atau menyelesaikan sesuatu. Bentuk ini menyatakan upaya mencari jalan keluar, bukan jaminan bahwa masalah pasti berhasil diselesaikan."
           }
         ],
         "sentencePatterns": [
@@ -15556,12 +15570,18 @@
             "formula": "[Pernyataan/hasil]。なぜなら + [Alasan] + からだ。",
             "explanation": "なぜなら memperkenalkan alasan atas pernyataan sebelumnya. Klausa alasan biasanya diakhiri dengan からだ／からです. Ungkapan ini lazim dalam penjelasan yang tersusun, tulisan, atau penyampaian pendapat.",
             "sourcePhrase": "なぜなら〜からだ"
+          },
+          {
+            "title": "Menyatakan akan mengusahakan penyelesaian",
+            "formula": "[Masalah] は + [Pelaku] が + 何とかする（なんとかする／mengusahakan cara untuk mengatasinya）。",
+            "explanation": "は menandai masalah sebagai topik, が menandai pihak yang akan berusaha, dan 何とかする berarti mencari jalan untuk menangani masalah itu.",
+            "sourcePhrase": "問題を何とかする"
           }
         ]
       },
       {
         "title": "Tindakan, gerakan, dan reaksi",
-        "explanation": "Kelompok ini berisi kata kerja yang menggambarkan gerakan, reaksi, dan perubahan tindakan.",
+        "explanation": "黙る（だまる／diam; tidak berbicara） berarti berhenti berbicara atau tidak memberikan tanggapan. 掴む（つかむ／menggenggam; menangkap） berarti memegang sesuatu dengan erat atau berhasil menangkapnya. 抵抗する（ていこうする／melawan; menentang） berarti tidak menerima atau menentang suatu tindakan atau keadaan. 飛び出す（とびだす／tiba-tiba keluar; bergegas keluar） menggambarkan gerakan keluar secara tiba-tiba.",
         "focusWords": [
           "黙る",
           "掴む",
@@ -15570,74 +15590,66 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>黙<rt>だま</rt></ruby>って<ruby>聞<rt>き</rt></ruby>く",
-            "meaning": "mendengarkan tanpa berbicara"
+            "phrase": "<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わずに<ruby>黙<rt>だま</rt></ruby>る",
+            "meaning": "diam tanpa mengatakan apa pun"
           },
           {
-            "phrase": "<ruby>手<rt>て</rt></ruby>を<ruby>掴<rt>つか</rt></ruby>む",
-            "meaning": "menggenggam tangan"
+            "phrase": "<ruby>手<rt>て</rt></ruby>すりをしっかり<ruby>掴<rt>つか</rt></ruby>む",
+            "meaning": "menggenggam pegangan dengan erat"
           },
           {
-            "phrase": "<ruby>不公平<rt>ふこうへい</rt></ruby>な<ruby>決定<rt>けってい</rt></ruby>に<ruby>抵抗<rt>ていこう</rt></ruby>する",
-            "meaning": "menentang keputusan yang tidak adil"
+            "phrase": "<ruby>計画<rt>けいかく</rt></ruby>に<ruby>抵抗<rt>ていこう</rt></ruby>する",
+            "meaning": "menentang rencana"
           },
           {
-            "phrase": "<ruby>突然<rt>とつぜん</rt></ruby><ruby>黙<rt>だま</rt></ruby>る",
-            "meaning": "tiba-tiba terdiam"
-          },
-          {
-            "phrase": "<ruby>子<rt>こ</rt></ruby>どもが<ruby>道路<rt>どうろ</rt></ruby>に<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>す",
-            "meaning": "anak tiba-tiba berlari keluar ke jalan"
+            "phrase": "<ruby>外<rt>そと</rt></ruby>へ<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>す",
+            "meaning": "bergegas keluar"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が<ruby>話<rt>はな</rt></ruby>している<ruby>間<rt>ま</rt></ruby>は、<ruby>静<rt>しず</rt></ruby>かに<ruby>黙<rt>だま</rt></ruby>って<ruby>聞<rt>き</rt></ruby>いてください。",
-            "translation": "Saat guru berbicara, dengarkanlah dengan tenang tanpa berbicara."
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>質問<rt>しつもん</rt></ruby>されても、<ruby>何<rt>なに</rt></ruby>も<ruby>答<rt>こた</rt></ruby>えずに<ruby>黙<rt>だま</rt></ruby>っていた。",
+            "translation": "Meskipun ditanya, dia tetap diam tanpa menjawab apa pun."
           },
           {
-            "kanji": "<ruby>子供<rt>こども</rt></ruby>が<ruby>母親<rt>ははおや</rt></ruby>の<ruby>手<rt>て</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>く<ruby>掴<rt>つか</rt></ruby>んだ。",
-            "translation": "Anak itu menggenggam tangan ibunya dengan erat."
+            "kanji": "<ruby>転<rt>ころ</rt></ruby>ばないように、<ruby>手<rt>て</rt></ruby>すりをしっかり<ruby>掴<rt>つか</rt></ruby>んでください。",
+            "translation": "Agar tidak terjatuh, peganglah pegangan dengan erat."
           },
           {
-            "kanji": "<ruby>危険<rt>きけん</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じて、<ruby>建物<rt>たてもの</rt></ruby>の<ruby>外<rt>そと</rt></ruby>へ<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。",
-            "translation": "Karena merasakan bahaya, dia bergegas keluar dari gedung."
+            "kanji": "<ruby>住民<rt>じゅうみん</rt></ruby>たちはその<ruby>計画<rt>けいかく</rt></ruby>に<ruby>抵抗<rt>ていこう</rt></ruby>している。",
+            "translation": "Para warga sedang menentang rencana tersebut."
           },
           {
-            "kanji": "この<ruby>汚<rt>よご</rt></ruby>れは<ruby>水<rt>みず</rt></ruby>で<ruby>簡単<rt>かんたん</rt></ruby>に<ruby>取<rt>と</rt></ruby>れる。",
-            "translation": "Noda ini dapat dihilangkan dengan mudah menggunakan air."
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>不公平<rt>ふこうへい</rt></ruby>な<ruby>決定<rt>けってい</rt></ruby>に<ruby>抵抗<rt>ていこう</rt></ruby>し、<ruby>理由<rt>りゆう</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>するよう<ruby>求<rt>もと</rt></ruby>めた。",
-            "translation": "Dia menentang keputusan yang tidak adil dan meminta agar alasannya dijelaskan."
-          },
-          {
-            "kanji": "<ruby>川<rt>かわ</rt></ruby>にごみを<ruby>流<rt>なが</rt></ruby>してはいけません。",
-            "translation": "Kita tidak boleh membuang sampah ke sungai."
+            "kanji": "ドアが<ruby>開<rt>あ</rt></ruby>いた<ruby>瞬間<rt>しゅんかん</rt></ruby>、<ruby>猫<rt>ねこ</rt></ruby>が<ruby>外<rt>そと</rt></ruby>へ<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。",
+            "translation": "Begitu pintu terbuka, kucing itu berlari keluar."
           }
         ],
         "usageNotes": [
           {
-            "title": "飛び出す",
-            "text": "飛び出す（とびだす／meloncat keluar; bergegas keluar） berarti meloncat atau bergegas keluar secara tiba-tiba."
+            "title": "黙る",
+            "text": "黙る（だまる） berarti diam atau tidak berbicara. Bentuk 黙って（だまって） sering menerangkan cara melakukan tindakan lain, seperti 黙って聞く（だまってきく／mendengarkan tanpa berbicara）."
           },
           {
-            "title": "取れる",
-            "text": "取れる（とれる／terlepas; terambil; dapat diperoleh） dapat berarti terlepas, terambil, atau dapat diperoleh."
+            "title": "掴む",
+            "text": "掴む（つかむ） berarti menggenggam atau menangkap dengan tangan; secara kiasan juga dapat berarti memahami inti atau memperoleh kesempatan."
+          },
+          {
+            "title": "抵抗する dan 飛び出す",
+            "text": "抵抗する（ていこうする） berarti melawan atau menentang. 飛び出す（とびだす） berarti tiba-tiba keluar atau meloncat keluar dari suatu tempat."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Mendengarkan tanpa berbicara",
             "formula": "[Pelaku] は + [Pembicaraan/penjelasan] を + 黙って（だまって／tanpa berbicara）+ 聞く（きく／mendengarkan）。",
-            "explanation": "を menandai pembicaraan yang didengarkan. 黙って（だまって／tanpa berbicara） menerangkan cara mendengarkan, sedangkan 聞く（きく／mendengarkan） menjadi kata kerja utama.",
+            "explanation": "を menandai pembicaraan yang didengarkan. 黙って menerangkan cara mendengarkan, sedangkan 聞く menjadi kata kerja utama.",
             "sourcePhrase": "黙って聞く"
           }
         ]
       },
       {
-        "title": "Perjalanan, kendaraan, dan fasilitas umum",
-        "explanation": "Kata-kata ini berkaitan dengan perjalanan, parkir, dan fasilitas.",
+        "title": "Perjalanan, kendaraan, dan barang bekas",
+        "explanation": "中古（ちゅうこ／barang bekas; barang second） digunakan untuk barang yang pernah dimiliki atau dipakai sebelumnya. トンネル berarti terowongan, yaitu jalur yang menembus bukit, gunung, atau bawah tanah. トラック berarti truk, kendaraan besar yang digunakan untuk mengangkut barang.",
         "focusWords": [
           "中古",
           "トンネル",
@@ -15649,16 +15661,16 @@
             "meaning": "mobil bekas"
           },
           {
-            "phrase": "<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>を<ruby>探<rt>さが</rt></ruby>す",
-            "meaning": "mencari tempat parkir"
+            "phrase": "<ruby>長<rt>なが</rt></ruby>いトンネルを<ruby>通<rt>とお</rt></ruby>る",
+            "meaning": "melewati terowongan panjang"
           },
           {
-            "phrase": "<ruby>トンネル</ruby>を<ruby>通<rt>とお</rt></ruby>る",
-            "meaning": "melewati terowongan"
+            "phrase": "トラックで<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>ぶ",
+            "meaning": "mengangkut barang dengan truk"
           },
           {
-            "phrase": "<ruby>大<rt>おお</rt></ruby>きなトラックが<ruby>通<rt>とお</rt></ruby>る",
-            "meaning": "truk besar melintas"
+            "phrase": "<ruby>中古<rt>ちゅうこ</rt></ruby>の<ruby>自転車<rt>じてんしゃ</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
+            "meaning": "membeli sepeda bekas"
           }
         ],
         "examples": [
@@ -15667,44 +15679,40 @@
             "translation": "Saya membeli sepeda bekas dan menggunakannya untuk pergi ke sekolah."
           },
           {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くで<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>を<ruby>探<rt>さが</rt></ruby>した。",
-            "translation": "Saya mencari tempat parkir di dekat stasiun."
+            "kanji": "<ruby>長<rt>なが</rt></ruby>いトンネルを<ruby>通<rt>とお</rt></ruby>ると、<ruby>向<rt>む</rt></ruby>こう<ruby>側<rt>がわ</rt></ruby>に<ruby>町<rt>まち</rt></ruby>が<ruby>見<rt>み</rt></ruby>えた。",
+            "translation": "Setelah melewati terowongan panjang, terlihat sebuah kota di sisi seberangnya."
           },
           {
-            "kanji": "<ruby>長<rt>なが</rt></ruby>いトンネルを<ruby>抜<rt>ぬ</rt></ruby>けると、<ruby>海<rt>うみ</rt></ruby>が<ruby>見<rt>み</rt></ruby>えた。",
-            "translation": "Setelah melewati terowongan panjang, laut terlihat."
+            "kanji": "<ruby>大<rt>おお</rt></ruby>きなトラックがたくさんの<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>んでいる。",
+            "translation": "Sebuah truk besar sedang mengangkut banyak barang."
           },
           {
-            "kanji": "<ruby>大<rt>おお</rt></ruby>きなトラックがトンネルをゆっくり<ruby>通<rt>とお</rt></ruby>っていった。",
-            "translation": "Sebuah truk besar melaju perlahan melewati terowongan."
-          },
-          {
-            "kanji": "<ruby>開演<rt>かいえん</rt></ruby><ruby>時間<rt>じかん</rt></ruby>になったので、<ruby>観客<rt>かんきゃく</rt></ruby>が<ruby>次<rt>つぎ</rt></ruby>々と<ruby>会場<rt>かいじょう</rt></ruby>に<ruby>入場<rt>にゅうじょう</rt></ruby>した。",
-            "translation": "Karena waktu pertunjukan telah tiba, para penonton masuk ke tempat acara satu demi satu."
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>状態<rt>じょうたい</rt></ruby>のよい<ruby>中古<rt>ちゅうこ</rt></ruby>の<ruby>家具<rt>かぐ</rt></ruby>を<ruby>売<rt>う</rt></ruby>っている。",
+            "translation": "Toko ini menjual furnitur bekas yang kondisinya masih bagus."
           }
         ],
         "usageNotes": [
           {
             "title": "中古",
-            "text": "中古（ちゅうこ／barang bekas; barang second） digunakan untuk barang bekas yang pernah dipakai, misalnya 中古車（ちゅうこしゃ／mobil bekas）."
+            "text": "中古（ちゅうこ） digunakan untuk barang bekas yang pernah dipakai, misalnya 中古車（ちゅうこしゃ／mobil bekas） atau 中古の家具（ちゅうこのかぐ／furnitur bekas）."
           },
           {
-            "title": "入場",
-            "text": "入場（にゅうじょう／masuk ke tempat acara atau fasilitas） berarti masuk ke tempat acara atau fasilitas. 入場券（にゅうじょうけん／tiket masuk） adalah tiket masuk."
+            "title": "トンネル dan トラック",
+            "text": "トンネル adalah terowongan atau jalur tembus. トラック adalah kendaraan angkut barang; jangan tertukar dengan トラクター（traktor）."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan mobil bekas",
-            "formula": "中古（ちゅうこ／bekas） の + 車（くるま／mobil）。",
-            "explanation": "中古（ちゅうこ／bekas） menerangkan kondisi barang yang pernah digunakan. の menghubungkan kata penerang dengan kata benda 車（くるま／mobil）, sehingga 中古の車（ちゅうこのくるま／mobil bekas） berarti mobil bekas.",
+            "title": "Menyatakan barang bekas",
+            "formula": "中古（ちゅうこ／bekas） の + [Nama barang]。",
+            "explanation": "中古 menerangkan kondisi barang yang pernah digunakan. の menghubungkan kata penerang dengan kata benda, misalnya 中古の車（ちゅうこのくるま／mobil bekas）.",
             "sourcePhrase": "中古の車"
           }
         ]
       },
       {
-        "title": "Kondisi, kebiasaan, dan ungkapan",
-        "explanation": "Kata-kata ini membantu menyatakan intensitas, keadaan, dan ungkapan sehari-hari.",
+        "title": "Intensitas, kebiasaan, dan keinginan",
+        "explanation": "どんなに（seberapa pun; betapa pun） digunakan untuk menekankan tingkat suatu keadaan dan sering muncul dalam pola どんなに〜ても. 怠ける（なまける／bermalas-malasan; melalaikan kewajiban） berarti tidak melakukan tugas dengan sungguh-sungguh. 熱中する（ねっちゅうする／sangat asyik dengan; menekuni dengan antusias） berarti mencurahkan perhatian pada kegiatan tertentu. 願い（ねがい／keinginan; harapan; permohonan） adalah sesuatu yang diharapkan atau dimohonkan.",
         "focusWords": [
           "どんなに",
           "怠ける",
@@ -15721,59 +15729,51 @@
             "meaning": "bermalas-malasan dalam pekerjaan"
           },
           {
-            "phrase": "<ruby>願<rt>ねが</rt></ruby>いがかなう",
-            "meaning": "keinginan terkabul"
-          },
-          {
             "phrase": "<ruby>趣味<rt>しゅみ</rt></ruby>に<ruby>熱中<rt>ねっちゅう</rt></ruby>する",
             "meaning": "menekuni hobi dengan antusias"
+          },
+          {
+            "phrase": "<ruby>願<rt>ねが</rt></ruby>いがかなう",
+            "meaning": "keinginan terkabul"
           }
         ],
         "examples": [
           {
-            "kanji": "どんなに<ruby>忙<rt>いそが</rt></ruby>しくても、<ruby>家族<rt>かぞく</rt></ruby>と<ruby>話<rt>はな</rt></ruby>す<ruby>時間<rt>じかん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っている。",
-            "translation": "Sesibuk apa pun, saya selalu menyediakan waktu untuk berbicara dengan keluarga."
+            "kanji": "どんなに<ruby>忙<rt>いそが</rt></ruby>しくても、<ruby>毎日<rt>まいにち</rt></ruby><ruby>少<rt>すこ</rt></ruby>しずつ<ruby>勉強<rt>べんきょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けている。",
+            "translation": "Sesibuk apa pun, saya tetap melanjutkan belajar sedikit demi sedikit setiap hari."
           },
           {
             "kanji": "<ruby>仕事<rt>しごと</rt></ruby>を<ruby>怠<rt>なま</rt></ruby>けると、<ruby>周<rt>まわ</rt></ruby>りの<ruby>人<rt>ひと</rt></ruby>に<ruby>迷惑<rt>めいわく</rt></ruby>がかかる。",
-            "translation": "Jika bermalas-malasan dalam pekerjaan, orang-orang di sekitar akan terganggu."
+            "translation": "Jika melalaikan pekerjaan, orang-orang di sekitar akan terganggu."
           },
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>研究<rt>けんきゅう</rt></ruby>に<ruby>熱中<rt>ねっちゅう</rt></ruby>して、<ruby>時間<rt>じかん</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れてしまった。",
-            "translation": "Dia terlalu asyik meneliti sampai lupa waktu."
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>に<ruby>熱中<rt>ねっちゅう</rt></ruby>して、<ruby>時間<rt>じかん</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れてしまった。",
+            "translation": "Dia sangat asyik belajar bahasa Jepang sampai lupa waktu."
           },
           {
-            "kanji": "<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby><ruby>努力<rt>どりょく</rt></ruby>して、ようやく<ruby>願<rt>ねが</rt></ruby>いがかなった。",
-            "translation": "Setelah berusaha lama, akhirnya keinginannya terkabul."
-          },
-          {
-            "kanji": "<ruby>感動<rt>かんどう</rt></ruby>して、<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>目<rt>め</rt></ruby>から<ruby>涙<rt>なみだ</rt></ruby>がこぼれた。",
-            "translation": "Karena terharu, air mata mengalir dari matanya."
-          },
-          {
-            "kanji": "<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>で<ruby>波<rt>なみ</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなり、<ruby>船<rt>ふね</rt></ruby>は<ruby>港<rt>みなと</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>った。",
-            "translation": "Ombak menjadi tinggi karena angin kencang, sehingga kapal kembali ke pelabuhan."
-          },
-          {
-            "kanji": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>できるように、<ruby>毎日<rt>まいにち</rt></ruby><ruby>努力<rt>どりょく</rt></ruby>することを<ruby>願<rt>ねが</rt></ruby>っている。",
-            "translation": "Saya berharap bisa lulus ujian dengan terus berusaha setiap hari."
+            "kanji": "<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby><ruby>努力<rt>どりょく</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けて、ようやく<ruby>願<rt>ねが</rt></ruby>いがかなった。",
+            "translation": "Setelah terus berusaha dalam waktu lama, akhirnya keinginannya terkabul."
           }
         ],
         "usageNotes": [
           {
-            "title": "どんなに",
-            "text": "どんなに sering digunakan bersama ～ても untuk berarti 'seberapa pun' atau 'bagaimanapun'."
+            "title": "どんなに〜ても",
+            "text": "どんなに digunakan bersama ても untuk menyatakan 'seberapa pun ...' atau 'betapa pun ...'. Bentuk ini menekankan bahwa hasil pada kalimat utama tetap berlaku meskipun tingkat atau keadaan yang disebutkan sangat tinggi."
+          },
+          {
+            "title": "怠ける dan 熱中する",
+            "text": "怠ける（なまける） berarti bermalas-malasan atau mengabaikan tugas. 熱中する（ねっちゅうする） sebaliknya menggambarkan keterlibatan dan antusiasme yang sangat besar terhadap suatu kegiatan."
           },
           {
             "title": "願い dan 願う",
-            "text": "願い（ねがい／keinginan; permohonan） adalah nomina 'keinginan/permohonan', sedangkan 願う（ねがう／berharap; memohon） adalah kata kerja 'berharap/memohon'."
+            "text": "願い（ねがい） adalah nomina yang berarti keinginan atau permohonan. 願う（ねがう） adalah kata kerja yang berarti berharap atau memohon."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Menyatakan keadaan sekalipun sangat ...",
-            "formula": "どんなに + [Kata Sifat-い bentuk-く] + ても、[Kalimat utama]。 Contoh perubahan: 忙しい（いそがしい／sibuk） → 忙しくても（いそがしくても／sekalipun sibuk）。",
-            "explanation": "どんなに ... ても berarti “seberapa pun ...” atau “sekalipun ...”. Kata sifat-い diubah menjadi bentuk-く, lalu ditambah ても. Kalimat utama menjelaskan hal yang tetap berlaku meskipun keadaannya demikian.",
+            "formula": "どんなに + [Kata sifat-い bentuk-く] + ても、[Kalimat utama]。 Contoh: 忙しい（いそがしい／sibuk）→ 忙しくても（いそがしくても／sekalipun sibuk）。",
+            "explanation": "どんなに ... ても berarti 'seberapa pun ...' atau 'sekalipun ...'. Kata sifat-い diubah menjadi bentuk-く, lalu ditambah ても. Kalimat utama menjelaskan hal yang tetap berlaku meskipun keadaannya demikian.",
             "sourcePhrase": "どんなに忙しくても"
           }
         ]
