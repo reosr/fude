@@ -24701,8 +24701,8 @@
             "meaning": "mengumpulkan kembali produk lama"
           },
           {
-            "phrase": "<ruby>資源<rt>しげん</rt></ruby>を<ruby>再利用<rt>さいりよう</rt></ruby>する",
-            "meaning": "memanfaatkan kembali sumber daya"
+            "phrase": "<ruby>ごみの<rt>ごみの</rt></ruby><ruby>量<rt>りょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らす",
+            "meaning": "mengurangi jumlah sampah"
           },
           {
             "phrase": "ごみの<ruby>量<rt>りょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らす",
@@ -24957,8 +24957,8 @@
             "meaning": "mematuhi hukum"
           },
           {
-            "phrase": "<ruby>裁判<rt>さいばん</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
-            "meaning": "menjalani persidangan"
+            "phrase": "<ruby>裁判<rt>さいばん</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われる",
+            "meaning": "persidangan dilaksanakan"
           },
           {
             "phrase": "<ruby>裁判所<rt>さいばんしょ</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>く",
@@ -25245,8 +25245,8 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>逮捕<rt>たいほ</rt></ruby>する",
-            "meaning": "menangkap tersangka"
+            "phrase": "<ruby>証拠<rt>しょうこ</rt></ruby>をもとに<ruby>起訴<rt>きそ</rt></ruby>する",
+            "meaning": "mengajukan tuntutan berdasarkan bukti"
           },
           {
             "phrase": "<ruby>容疑者<rt>ようぎしゃ</rt></ruby>を<ruby>起訴<rt>きそ</rt></ruby>する",
@@ -26947,8 +26947,8 @@
             "meaning": "mendapatkan surat izin mengemudi"
           },
           {
-            "phrase": "<ruby>定期券<rt>ていきけん</rt></ruby>を買う",
-            "meaning": "membeli tiket berlangganan"
+            "phrase": "<ruby>定期券<rt>ていきけん</rt></ruby>で<ruby>通勤<rt>つうきん</rt></ruby>する",
+            "meaning": "pergi-pulang kerja dengan tiket berlangganan"
           }
         ],
         "usageNotes": [
