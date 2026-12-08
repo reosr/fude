@@ -20079,14 +20079,15 @@
     ],
     "vocabLessons": [
       {
-        "title": "Tanah, pupuk, dan perlindungan tanaman",
-        "explanation": "Kelompok ini membahas kondisi tanah dan bahan yang digunakan untuk mendukung pertumbuhan tanaman. 土壌（どじょう／tanah; lapisan tanah tempat tanaman tumbuh） adalah lapisan tanah tempat tanaman tumbuh, 肥料（ひりょう／pupuk） menambah unsur hara, sedangkan 農薬（のうやく／pestisida; bahan untuk melindungi tanaman dari hama） digunakan untuk mengendalikan hama atau penyakit tanaman.",
+        "title": "Kondisi tanah, lahan, dan sarana pertanian",
+        "explanation": "Kelompok ini membahas kondisi lahan serta bahan dan fasilitas yang membantu tanaman tumbuh. 土壌（どじょう／tanah atau lapisan tanah tempat tanaman tumbuh） adalah media tempat akar berkembang. 肥料（ひりょう／pupuk） menambah unsur hara, sedangkan 農薬（のうやく／pestisida） digunakan untuk mengendalikan hama atau penyakit. 品種（ひんしゅ／varietas） menunjukkan jenis tanaman, 温室（おんしつ／rumah kaca） membantu mengatur kondisi tumbuh, dan 農地（のうち／lahan pertanian） adalah lahan yang digunakan untuk bercocok tanam.",
         "focusWords": [
           "土壌",
           "肥料",
           "農薬",
           "品種",
-          "温室"
+          "温室",
+          "農地"
         ],
         "collocations": [
           {
@@ -20108,6 +20109,10 @@
           {
             "phrase": "<ruby>温室<rt>おんしつ</rt></ruby>で<ruby>育<rt>そだ</rt></ruby>てる",
             "meaning": "menanam di rumah kaca"
+          },
+          {
+            "phrase": "<ruby>農地<rt>のうち</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
+            "meaning": "melindungi lahan pertanian"
           }
         ],
         "examples": [
@@ -20121,7 +20126,7 @@
           },
           {
             "kanji": "<ruby>農薬<rt>のうやく</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うときは、<ruby>使用量<rt>しようりょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る<ruby>必要<rt>ひつよう</rt></ruby>があります。",
-            "translation": "Saat menggunakan pestisida, jumlah pemakaiannya harus sesuai aturan."
+            "translation": "Saat menggunakan pestisida, jumlah pemakaiannya harus sesuai petunjuk."
           },
           {
             "kanji": "<ruby>同<rt>おな</rt></ruby>じ<ruby>野菜<rt>やさい</rt></ruby>でも、<ruby>品種<rt>ひんしゅ</rt></ruby>によって<ruby>味<rt>あじ</rt></ruby>や<ruby>形<rt>かたち</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>います。",
@@ -20130,39 +20135,55 @@
           {
             "kanji": "<ruby>冬<rt>ふゆ</rt></ruby>でも<ruby>野菜<rt>やさい</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てられるように、<ruby>温室<rt>おんしつ</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>しています。",
             "translation": "Kami menggunakan rumah kaca agar sayuran tetap dapat ditanam meskipun pada musim dingin."
+          },
+          {
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>農地<rt>のうち</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るための<ruby>活動<rt>かつどう</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われています。",
+            "translation": "Di wilayah ini, kegiatan untuk melindungi lahan pertanian sedang dilakukan."
           }
         ],
         "usageNotes": [
           {
             "title": "土壌 dan 肥料",
-            "text": "土壌（どじょう）adalah kondisi atau lapisan tanah. 肥料（ひりょう）adalah bahan yang ditambahkan ke tanah untuk membantu pertumbuhan tanaman."
+            "text": "土壌（どじょう）adalah lapisan atau kondisi tanah tempat tanaman tumbuh. 肥料（ひりょう）adalah bahan yang ditambahkan ke tanah untuk membantu pertumbuhan tanaman."
           },
           {
             "title": "農薬",
-            "text": "農薬（のうやく）digunakan untuk mengendalikan hama atau penyakit tanaman. Pemakaiannya perlu mengikuti petunjuk dan takaran."
+            "text": "農薬（のうやく）digunakan untuk mengendalikan hama atau penyakit tanaman. Penggunaannya harus mengikuti petunjuk dan takaran yang berlaku."
           },
           {
             "title": "品種 dan 温室",
             "text": "品種（ひんしゅ）adalah varietas tanaman. 温室（おんしつ）adalah bangunan yang membantu mengatur kondisi seperti suhu dan kelembapan."
+          },
+          {
+            "title": "農地",
+            "text": "農地（のうち）adalah lahan yang digunakan untuk kegiatan pertanian, seperti sawah, ladang, atau kebun."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Menaburkan pupuk",
             "formula": "[Petani/pelaku] は + 肥料（ひりょう／pupuk）を + まく（menaburkan）。",
-            "explanation": "は memperkenalkan petani atau pelaku. を menandai pupuk yang ditaburkan. まく digunakan untuk menyebarkan benih, pupuk, atau bahan lain ke permukaan tanah.",
+            "explanation": "は memperkenalkan petani atau pelaku. を menandai pupuk yang ditaburkan. まく digunakan untuk menyebarkan benih atau pupuk ke permukaan tanah.",
             "sourcePhrase": "肥料をまく"
+          },
+          {
+            "title": "Melindungi lahan pertanian",
+            "formula": "[Petani/lembaga] は + 農地（のうち／lahan pertanian）を + 守る（まもる／melindungi）。",
+            "explanation": "は memperkenalkan pihak yang menjaga lahan. を menandai lahan pertanian yang dilindungi. 守る juga digunakan untuk aturan, alam, dan keselamatan.",
+            "sourcePhrase": "農地を守る"
           }
         ]
       },
       {
-        "title": "Menyiapkan sawah dan menanam",
-        "explanation": "Kosakata ini digunakan untuk menjelaskan tahap awal budidaya tanaman, khususnya padi. 種まき（たねまき／penaburan benih; kegiatan menanam benih） adalah kegiatan menaburkan benih, 田植え（たうえ／penanaman bibit padi di sawah） adalah penanaman bibit padi ke sawah, dan 栽培する（さいばいする／membudidayakan; menanam dan merawat tanaman） berarti membudidayakan tanaman secara keseluruhan.",
+        "title": "Persiapan sawah dan budidaya padi",
+        "explanation": "Kelompok ini membahas tahapan budidaya padi, mulai dari penyiapan lahan sampai penanaman. 田んぼ（たんぼ／sawah） adalah lahan untuk menanam padi. 種まき（たねまき／penaburan benih） merupakan kegiatan menaburkan benih, sedangkan 田植え（たうえ／penanaman bibit padi di sawah） secara khusus berarti memindahkan bibit padi ke sawah. 稲作（いなさく／budidaya padi） adalah kegiatan membudidayakan tanaman padi, 栽培する（さいばいする／membudidayakan tanaman） berarti menanam dan merawat tanaman, dan 耕す（たがやす／mengolah tanah） berarti menyiapkan tanah sebelum ditanami.",
         "focusWords": [
           "田んぼ",
           "種まき",
           "田植え",
-          "栽培する"
+          "栽培する",
+          "稲作",
+          "耕す"
         ],
         "collocations": [
           {
@@ -20178,12 +20199,16 @@
             "meaning": "menanam bibit padi"
           },
           {
-            "phrase": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>栽培<rt>さいばい</rt></ruby>する",
-            "meaning": "membudidayakan sayuran"
+            "phrase": "<ruby>米<rt>こめ</rt></ruby>を<ruby>栽培<rt>さいばい</rt></ruby>する",
+            "meaning": "membudidayakan padi"
           },
           {
-            "phrase": "<ruby>米<rt>こめ</rt></ruby>を<ruby>栽培<rt>さいばい</rt></ruby>する",
-            "meaning": "menanam padi"
+            "phrase": "<ruby>稲作<rt>いなさく</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んだ",
+            "meaning": "budidaya padi berkembang pesat"
+          },
+          {
+            "phrase": "<ruby>田<rt>た</rt></ruby>んぼを<ruby>耕<rt>たがや</rt></ruby>す",
+            "meaning": "mengolah tanah sawah"
           }
         ],
         "examples": [
@@ -20204,8 +20229,12 @@
             "translation": "Setelah mengairi sawah, penanaman bibit padi dimulai."
           },
           {
-            "kanji": "<ruby>種<rt>たね</rt></ruby>まきの<ruby>時期<rt>じき</rt></ruby>は、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>気候<rt>きこう</rt></ruby>によって<ruby>変<rt>か</rt></ruby>わります。",
-            "translation": "Waktu penaburan benih berubah bergantung pada iklim wilayah."
+            "kanji": "この<ruby>地方<rt>ちほう</rt></ruby>では、<ruby>昔<rt>むかし</rt></ruby>から<ruby>稲作<rt>いなさく</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んです。",
+            "translation": "Di daerah ini, budidaya padi telah berkembang sejak dahulu."
+          },
+          {
+            "kanji": "<ruby>農家<rt>のうか</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>春<rt>はる</rt></ruby>になる<ruby>前<rt>まえ</rt></ruby>に<ruby>田<rt>た</rt></ruby>んぼを<ruby>耕<rt>たがや</rt></ruby>します。",
+            "translation": "Para petani mengolah sawah sebelum musim semi tiba."
           }
         ],
         "usageNotes": [
@@ -20215,109 +20244,56 @@
           },
           {
             "title": "種まき",
-            "text": "種まき（たねまき）adalah kegiatan menaburkan atau menanam benih. Kata ini juga digunakan untuk tanaman selain padi."
+            "text": "種まき（たねまき）adalah kegiatan menaburkan atau menanam benih. Kata ini dapat digunakan untuk tanaman selain padi."
           },
           {
-            "title": "栽培する",
-            "text": "栽培（さいばい／membudidayakan; menanam dan merawat tanaman）する（さいばいする）mencakup proses membudidayakan tanaman, mulai dari penanaman sampai perawatan."
+            "title": "稲作 dan 栽培する",
+            "text": "稲作（いなさく）khusus berarti budidaya padi. 栽培する（さいばいする）lebih umum dan dapat digunakan untuk berbagai tanaman."
+          },
+          {
+            "title": "耕す",
+            "text": "耕す（たがやす）berarti membalik atau mengolah tanah agar siap ditanami. Objeknya biasanya tanah, sawah, atau ladang."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Mengairi sawah",
             "formula": "[Petani/pelaku] は + 田んぼ（たんぼ／sawah）に + 水（みず／air）を + 入れる（いれる／memasukkan atau mengalirkan）。",
-            "explanation": "は memperkenalkan pelaku. に menandai sawah sebagai tempat tujuan air, sedangkan を menandai air yang dimasukkan. 入れる（いれる／memasukkan） digunakan untuk memasukkan atau mengalirkan air ke sawah.",
+            "explanation": "は memperkenalkan pelaku. に menandai sawah sebagai tempat tujuan air, sedangkan を menandai air yang dialirkan. 入れる digunakan untuk memasukkan air ke sawah.",
             "sourcePhrase": "田んぼに水を入れる"
+          },
+          {
+            "title": "Menjelaskan tujuan budidaya",
+            "formula": "[Tanaman] を + 栽培する（さいばいする／membudidayakan）には、[Hal yang diperlukan] が + 大切（たいせつ）です。",
+            "explanation": "を menandai tanaman yang dibudidayakan. Bentuk kata kerja kamus + には menyatakan 'untuk melakukan ...'. が menandai hal yang penting.",
+            "sourcePhrase": "米を栽培するには水の管理が大切です"
           }
         ]
       },
       {
-        "title": "Lahan pertanian dan pengolahan tanah",
-        "explanation": "Kelompok ini menjelaskan lahan dan jenis kegiatan pertanian. 農地（のうち／lahan pertanian） menunjukkan lahan yang digunakan untuk pertanian, 稲作（いなさく／budidaya padi） khusus berkaitan dengan budidaya padi, sedangkan 果樹（かじゅ／pohon buah; tanaman penghasil buah） adalah pohon yang menghasilkan buah.",
+        "title": "Lahan, pohon buah, dan perawatan tanaman",
+        "explanation": "Kelompok ini membahas pemanfaatan lahan serta penanaman dan pembinaan tanaman. 果樹（かじゅ／pohon buah atau tanaman penghasil buah） adalah tanaman yang menghasilkan buah. 植え付ける（うえつける／menanam bibit pada tanah） berarti menempatkan bibit ke lahan, sedangkan 育成する（いくせいする／membesarkan atau membina pertumbuhan） menekankan proses merawat hingga tanaman tumbuh. Petani juga dapat berkonsultasi dengan 農協（のうきょう／koperasi pertanian） dan menjual 農産物（のうさんぶつ／hasil pertanian） melalui jalur distribusi.",
         "focusWords": [
-          "農地",
-          "稲作",
           "果樹",
-          "耕す"
-        ],
-        "collocations": [
-          {
-            "phrase": "<ruby>農地<rt>のうち</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
-            "meaning": "melindungi lahan pertanian"
-          },
-          {
-            "phrase": "<ruby>稲作<rt>いなさく</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んだ",
-            "meaning": "budidaya padi berkembang pesat"
-          },
-          {
-            "phrase": "<ruby>果樹<rt>かじゅ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てる",
-            "meaning": "menanam pohon buah"
-          },
-          {
-            "phrase": "<ruby>畑<rt>はたけ</rt></ruby>を<ruby>耕<rt>たがや</rt></ruby>す",
-            "meaning": "mengolah ladang"
-          },
-          {
-            "phrase": "<ruby>土<rt>つち</rt></ruby>を<ruby>耕<rt>たがや</rt></ruby>す",
-            "meaning": "mengolah tanah"
-          }
-        ],
-        "examples": [
-          {
-            "kanji": "この<ruby>町<rt>まち</rt></ruby>では、<ruby>広<rt>ひろ</rt></ruby>い<ruby>農地<rt>のうち</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>して<ruby>野菜<rt>やさい</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っています。",
-            "translation": "Di kota ini, lahan pertanian yang luas digunakan untuk menanam sayuran."
-          },
-          {
-            "kanji": "この<ruby>地方<rt>ちほう</rt></ruby>では、<ruby>昔<rt>むかし</rt></ruby>から<ruby>稲作<rt>いなさく</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んです。",
-            "translation": "Di daerah ini, budidaya padi telah berkembang sejak dahulu."
-          },
-          {
-            "kanji": "<ruby>果樹<rt>かじゅ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てるには、<ruby>土<rt>つち</rt></ruby>と<ruby>気候<rt>きこう</rt></ruby>の<ruby>両方<rt>りょうほう</rt></ruby>が<ruby>重要<rt>じゅうよう</rt></ruby>です。",
-            "translation": "Untuk menanam pohon buah, kondisi tanah dan iklim sama-sama penting."
-          },
-          {
-            "kanji": "<ruby>農家<rt>のうか</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>春<rt>はる</rt></ruby>になる<ruby>前<rt>まえ</rt></ruby>に<ruby>畑<rt>はたけ</rt></ruby>を<ruby>耕<rt>たがや</rt></ruby>します。",
-            "translation": "Para petani mengolah ladang sebelum musim semi tiba."
-          },
-          {
-            "kanji": "<ruby>農地<rt>のうち</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>うことは、<ruby>将来<rt>しょうらい</rt></ruby>の<ruby>食料生産<rt>しょくりょうせいさん</rt></ruby>にもつながります。",
-            "translation": "Memanfaatkan lahan pertanian dengan baik juga berhubungan dengan produksi pangan di masa depan."
-          }
-        ],
-        "usageNotes": [
-          {
-            "title": "農地",
-            "text": "農地（のうち）adalah lahan yang digunakan untuk kegiatan pertanian, seperti sawah, ladang, atau kebun."
-          },
-          {
-            "title": "稲作 dan 果樹",
-            "text": "稲作（いなさく）khusus berarti budidaya padi. 果樹（かじゅ）adalah pohon atau tanaman yang menghasilkan buah."
-          },
-          {
-            "title": "耕す",
-            "text": "耕す（たがやす）berarti membalik atau mengolah tanah agar siap ditanami. Objeknya biasanya tanah atau ladang."
-          }
-        ],
-        "sentencePatterns": [
-          {
-            "title": "Melindungi lahan pertanian",
-            "formula": "[Petani/lembaga] は + 農地（のうち／lahan pertanian）を + 守る（まもる／melindungi）。",
-            "explanation": "は memperkenalkan pihak yang menjaga lahan. を menandai lahan pertanian yang dilindungi. 守る（まもる／melindungi atau menjaga） juga digunakan untuk aturan, alam, dan keselamatan.",
-            "sourcePhrase": "農地を守る"
-          }
-        ]
-      },
-      {
-        "title": "Pembinaan tanaman dan distribusi hasil pertanian",
-        "explanation": "Kosakata ini digunakan ketika petani bekerja sama, merawat tanaman, dan mengirim hasil produksi. 農協（のうきょう／koperasi pertanian） adalah koperasi pertanian, 農産物（のうさんぶつ／hasil pertanian; produk pertanian） adalah produk pertanian, dan 出荷する（しゅっかする／mengirim hasil produksi untuk dijual atau didistribusikan） berarti mengirim barang hasil produksi ke pasar atau pihak pembeli.",
-        "focusWords": [
-          "農協",
-          "農産物",
           "植え付ける",
           "育成する",
+          "農協",
+          "農産物",
           "出荷する"
         ],
         "collocations": [
+          {
+            "phrase": "<ruby>果樹<rt>かじゅ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てる",
+            "meaning": "menanam dan merawat pohon buah"
+          },
+          {
+            "phrase": "<ruby>苗木<rt>なえぎ</rt></ruby>を<ruby>植<rt>う</rt></ruby>え<ruby>付<rt>つ</rt></ruby>ける",
+            "meaning": "menanam bibit pohon"
+          },
+          {
+            "phrase": "<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>育成<rt>いくせい</rt></ruby>する",
+            "meaning": "membina pertumbuhan tanaman"
+          },
           {
             "phrase": "<ruby>農協<rt>のうきょう</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>する",
             "meaning": "berkonsultasi dengan koperasi pertanian"
@@ -20327,19 +20303,23 @@
             "meaning": "hasil pertanian setempat"
           },
           {
-            "phrase": "<ruby>苗木<rt>なえぎ</rt></ruby>を<ruby>植<rt>う</rt></ruby>え<ruby>付<rt>つ</rt></ruby>ける",
-            "meaning": "menanam bibit pohon"
-          },
-          {
-            "phrase": "<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>育成<rt>いくせい</rt></ruby>する",
-            "meaning": "membesarkan tanaman"
-          },
-          {
             "phrase": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>出荷<rt>しゅっか</rt></ruby>する",
             "meaning": "mengirim sayuran untuk dijual"
           }
         ],
         "examples": [
+          {
+            "kanji": "<ruby>果樹<rt>かじゅ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てるには、<ruby>土<rt>つち</rt></ruby>と<ruby>気候<rt>きこう</rt></ruby>の<ruby>両方<rt>りょうほう</rt></ruby>が<ruby>重要<rt>じゅうよう</rt></ruby>です。",
+            "translation": "Untuk menanam pohon buah, kondisi tanah dan iklim sama-sama penting."
+          },
+          {
+            "kanji": "<ruby>春<rt>はる</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>果樹<rt>かじゅ</rt></ruby>の<ruby>苗木<rt>なえぎ</rt></ruby>を<ruby>植<rt>う</rt></ruby>え<ruby>付<rt>つ</rt></ruby>けました。",
+            "translation": "Pada musim semi, kami menanam bibit pohon buah yang baru."
+          },
+          {
+            "kanji": "<ruby>農家<rt>のうか</rt></ruby>は、<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>育成<rt>いくせい</rt></ruby>しています。",
+            "translation": "Para petani merawat dan membesarkan tanaman dengan cermat."
+          },
           {
             "kanji": "<ruby>農協<rt>のうきょう</rt></ruby>では、<ruby>農家<rt>のうか</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>提供<rt>ていきょう</rt></ruby>しています。",
             "translation": "Koperasi pertanian menyediakan informasi yang dibutuhkan para petani."
@@ -20349,63 +20329,62 @@
             "translation": "Pasar ini menjual hasil pertanian setempat."
           },
           {
-            "kanji": "<ruby>春<rt>はる</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>果樹<rt>かじゅ</rt></ruby>の<ruby>苗木<rt>なえぎ</rt></ruby>を<ruby>植<rt>う</rt></ruby>え<ruby>付<rt>つ</rt></ruby>けました。",
-            "translation": "Pada musim semi, kami menanam bibit pohon buah yang baru."
-          },
-          {
-            "kanji": "<ruby>農家<rt>のうか</rt></ruby>は、<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>育成<rt>いくせい</rt></ruby>しています。",
-            "translation": "Para petani membudidayakan tanaman dengan cermat."
-          },
-          {
             "kanji": "<ruby>収穫<rt>しゅうかく</rt></ruby>した<ruby>野菜<rt>やさい</rt></ruby>は、<ruby>選別<rt>せんべつ</rt></ruby>してから<ruby>市場<rt>いちば</rt></ruby>へ<ruby>出荷<rt>しゅっか</rt></ruby>します。",
             "translation": "Sayuran yang sudah dipanen disortir sebelum dikirim ke pasar."
           }
         ],
         "usageNotes": [
           {
-            "title": "農協",
-            "text": "農協（のうきょう）は singkatan dari 農業協同組合（のうぎょうきょうどうくみあい／koperasi pertanian）, yaitu koperasi yang membantu petani melalui layanan, informasi, atau distribusi."
-          },
-          {
-            "title": "農産物",
-            "text": "農産物（のうさんぶつ）mencakup hasil pertanian seperti beras, sayuran, dan buah-buahan."
+            "title": "果樹",
+            "text": "果樹（かじゅ）adalah pohon atau tanaman yang menghasilkan buah, misalnya pohon apel dan mangga."
           },
           {
             "title": "植え付ける dan 育成する",
-            "text": "植え付ける（うえつける）berarti menanam bibit pada tanah. 育成（いくせい／membesarkan; membina pertumbuhan tanaman atau hewan）する（いくせいする）menekankan proses membesarkan atau mengembangkan tanaman."
+            "text": "植え付ける（うえつける）berarti menanam bibit pada tanah. 育成する（いくせいする）menekankan proses membesarkan atau mengembangkan tanaman."
           },
           {
-            "title": "出荷する",
-            "text": "出荷（しゅっか／mengirim hasil produksi untuk dijual atau didistribusikan）する（しゅっかする）digunakan ketika hasil produksi dikirim dari tempat produksi menuju pasar, toko, atau pembeli."
+            "title": "農協",
+            "text": "農協（のうきょう）adalah singkatan dari 農業協同組合（のうぎょうきょうどうくみあい／koperasi pertanian）, yang membantu petani melalui layanan, informasi, atau distribusi."
+          },
+          {
+            "title": "農産物 dan 出荷する",
+            "text": "農産物（のうさんぶつ）mencakup hasil pertanian seperti beras, sayuran, dan buah. 出荷する（しゅっかする）berarti mengirim hasil produksi ke pasar, toko, atau pembeli."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Berkonsultasi dengan koperasi pertanian",
-            "formula": "[Petani/pelaku] は + 農協（のうきょう／koperasi pertanian）に + [Masalah/hal yang ingin ditanyakan] を + 相談する（そうだんする／berkonsultasi）。",
-            "explanation": "は memperkenalkan petani yang meminta saran. に menandai pihak yang diajak berkonsultasi, sedangkan を menandai masalah atau topik pembicaraan. 相談する（そうだんする／berkonsultasi） digunakan untuk meminta pendapat atau bantuan.",
-            "sourcePhrase": "農協に相談する"
+            "title": "Menanam bibit pohon",
+            "formula": "[Petani] は + 苗木（なえぎ／bibit pohon）を + 植え付ける（うえつける／menanam）。",
+            "explanation": "は memperkenalkan petani. を menandai bibit yang ditanam. 植え付ける digunakan untuk menempatkan bibit atau tanaman muda pada tanah.",
+            "sourcePhrase": "苗木を植え付ける"
+          },
+          {
+            "title": "Mengirim hasil pertanian",
+            "formula": "[Petani] は + 農産物（のうさんぶつ／hasil pertanian）を + 市場（いちば／pasar）へ + 出荷する（しゅっかする／mengirim untuk dijual）。",
+            "explanation": "は memperkenalkan pelaku. を menandai hasil pertanian yang dikirim. へ menunjukkan arah atau tujuan pengiriman. 出荷する digunakan untuk distribusi hasil produksi.",
+            "sourcePhrase": "農産物を市場へ出荷する"
           }
         ]
       },
       {
-        "title": "Keadaan panen dan jumlah hasil",
-        "explanation": "Kelompok ini membantu menjelaskan hasil pertanian yang dipengaruhi cuaca dan kondisi tanaman. 実る（みのる／berbuah; menghasilkan panen） berarti tanaman menghasilkan buah atau bulir, sedangkan 不作（ふさく／gagal panen; hasil panen buruk）, 豊作（ほうさく／panen melimpah）, dan 凶作（きょうさく／gagal panen berat; hasil panen sangat buruk） menggambarkan keadaan hasil panen.",
+        "title": "Hasil panen dan jumlah tangkapan",
+        "explanation": "Kelompok ini digunakan untuk menjelaskan hasil produksi pertanian maupun jumlah hasil tangkapan ikan. 実る（みのる／berbuah atau menghasilkan panen） menyatakan tanaman menghasilkan buah atau bulir. 不作（ふさく／hasil panen buruk）, 豊作（ほうさく／panen melimpah）, dan 凶作（きょうさく／gagal panen berat） menggambarkan kondisi hasil panen. 収穫量（しゅうかくりょう／jumlah hasil panen） digunakan untuk hasil pertanian, sedangkan 漁獲量（ぎょかくりょう／jumlah tangkapan ikan） digunakan untuk hasil tangkapan dari kegiatan perikanan.",
         "focusWords": [
           "実る",
           "不作",
           "豊作",
           "凶作",
-          "収穫量"
+          "収穫量",
+          "漁獲量"
         ],
         "collocations": [
           {
             "phrase": "<ruby>果物<rt>くだもの</rt></ruby>が<ruby>実<rt>みの</rt></ruby>る",
-            "meaning": "buah menjadi matang"
+            "meaning": "pohon menghasilkan buah"
           },
           {
             "phrase": "<ruby>不作<rt>ふさく</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く",
-            "meaning": "gagal panen terus berlanjut"
+            "meaning": "hasil panen buruk terus berlanjut"
           },
           {
             "phrase": "<ruby>豊作<rt>ほうさく</rt></ruby>に<ruby>恵<rt>めぐ</rt></ruby>まれる",
@@ -20418,6 +20397,10 @@
           {
             "phrase": "<ruby>収穫量<rt>しゅうかくりょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える",
             "meaning": "jumlah hasil panen meningkat"
+          },
+          {
+            "phrase": "<ruby>漁獲量<rt>ぎょかくりょう</rt></ruby>が<ruby>減<rt>へ</rt></ruby>る",
+            "meaning": "jumlah tangkapan ikan menurun"
           }
         ],
         "examples": [
@@ -20434,47 +20417,56 @@
             "translation": "Karena cuacanya mendukung, tahun ini menjadi tahun panen melimpah."
           },
           {
-            "kanji": "<ruby>長<rt>なが</rt></ruby>い<ruby>日<rt>ひ</rt></ruby><ruby>照<rt>で</rt></ruby>りが<ruby>続<rt>つづ</rt></ruby>き、<ruby>地域<rt>ちいき</rt></ruby>では<ruby>凶作<rt>きょうさく</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>されています。",
+            "kanji": "<ruby>長<rt>なが</rt></ruby>い<ruby>日照<rt>ひで</rt></ruby>りが<ruby>続<rt>つづ</rt></ruby>き、<ruby>地域<rt>ちいき</rt></ruby>では<ruby>凶作<rt>きょうさく</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>されています。",
             "translation": "Kekeringan yang berkepanjangan membuat warga khawatir akan gagal panen berat."
           },
           {
             "kanji": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>米<rt>こめ</rt></ruby>の<ruby>収穫量<rt>しゅうかくりょう</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>より<ruby>多<rt>おお</rt></ruby>いです。",
             "translation": "Jumlah panen beras tahun ini lebih banyak daripada tahun lalu."
+          },
+          {
+            "kanji": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>が<ruby>安定<rt>あんてい</rt></ruby>し、<ruby>漁獲量<rt>ぎょかくりょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えました。",
+            "translation": "Tahun ini kondisi laut stabil dan jumlah tangkapan ikan meningkat."
           }
         ],
         "usageNotes": [
           {
             "title": "実る",
-            "text": "実る（みのる） digunakan ketika tanaman menghasilkan buah atau bulir yang berkembang hingga siap dipanen."
+            "text": "実る（みのる）digunakan ketika tanaman menghasilkan buah atau bulir yang berkembang hingga siap dipanen."
           },
           {
             "title": "不作・豊作・凶作",
             "text": "不作（ふさく）berarti hasil panen buruk. 豊作（ほうさく）berarti panen melimpah. 凶作（きょうさく）menunjukkan kegagalan panen yang berat."
           },
           {
-            "title": "収穫量",
-            "text": "収穫量（しゅうかくりょう）adalah jumlah hasil yang dipanen, misalnya jumlah beras dalam satu musim."
+            "title": "収穫量 dan 漁獲量",
+            "text": "収穫量（しゅうかくりょう）adalah jumlah hasil pertanian yang dipanen. 漁獲量（ぎょかくりょう）adalah jumlah ikan atau hasil laut yang berhasil ditangkap."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan buah mulai berbuah atau matang",
-            "formula": "果物（くだもの／buah-buahan）が + 実る（みのる／berbuah atau menghasilkan buah）。",
-            "explanation": "が menandai buah atau tanaman yang menghasilkan buah. 実る（みのる／berbuah atau menghasilkan buah） digunakan untuk menyatakan tanaman mulai menghasilkan buah atau hasil panen.",
-            "sourcePhrase": "果物が実る"
+            "title": "Menyatakan kondisi hasil panen",
+            "formula": "[Tahun/daerah] は + 豊作（ほうさく／panen melimpah）／不作（ふさく／hasil panen buruk）だ。",
+            "explanation": "は menandai tahun atau daerah yang dibicarakan. 豊作 dan 不作 adalah kata benda yang dapat digunakan untuk menjelaskan keadaan hasil panen.",
+            "sourcePhrase": "今年は豊作だ"
+          },
+          {
+            "title": "Membandingkan jumlah hasil",
+            "formula": "[Tahun ini] の + 収穫量（しゅうかくりょう／jumlah hasil panen） は + [Tahun lalu] より + 多い（おおい／lebih banyak）。",
+            "explanation": "の menghubungkan tahun dengan hasil panennya. は memperkenalkan jumlah yang dibandingkan. より menandai pembanding, sedangkan 多い menyatakan jumlah yang lebih banyak.",
+            "sourcePhrase": "今年の米の収穫量は去年より多い"
           }
         ]
       },
       {
-        "title": "Perikanan, budidaya laut, dan pelabuhan",
-        "explanation": "Kosakata ini digunakan untuk membicarakan kegiatan menangkap dan membudidayakan hasil laut. 漁業（ぎょぎょう／perikanan; kegiatan menangkap ikan sebagai mata pencaharian） dan 水産業（すいさんぎょう／industri perikanan dan hasil laut） berkaitan dengan industri perikanan, sedangkan 漁師（りょうし／nelayan） bekerja menangkap ikan menggunakan 漁船（ぎょせん／kapal penangkap ikan）.",
+        "title": "Industri perikanan dan kegiatan nelayan",
+        "explanation": "Kelompok ini membahas kegiatan mencari hasil laut, budidaya ikan, dan orang serta sarana yang mendukungnya. 漁業（ぎょぎょう／perikanan atau kegiatan menangkap ikan sebagai mata pencaharian） berkaitan dengan penangkapan hasil laut. 養殖する（ようしょくする／membudidayakan ikan atau hasil laut） berarti membesarkan organisme laut dalam kondisi yang dikelola. 水産業（すいさんぎょう／industri perikanan dan hasil laut） memiliki cakupan lebih luas, termasuk pengolahan dan distribusi. 漁港（ぎょこう／pelabuhan perikanan） menjadi tempat kapal berlabuh, 漁師（りょうし／nelayan） menangkap ikan, dan 漁船（ぎょせん／kapal penangkap ikan） digunakan untuk melaut.",
         "focusWords": [
           "漁業",
           "養殖する",
           "水産業",
           "漁港",
           "漁師",
-          "漁獲量",
           "漁船"
         ],
         "collocations": [
@@ -20495,16 +20487,12 @@
             "meaning": "kembali ke pelabuhan perikanan"
           },
           {
-            "phrase": "<ruby>漁船<rt>ぎょせん</rt></ruby>で<ruby>沖<rt>おき</rt></ruby>へ<ruby>出<rt>で</rt></ruby>る",
-            "meaning": "melaut dengan kapal penangkap ikan"
-          },
-          {
             "phrase": "<ruby>漁師<rt>りょうし</rt></ruby>が<ruby>魚<rt>さかな</rt></ruby>を<ruby>捕<rt>と</rt></ruby>る",
             "meaning": "nelayan menangkap ikan"
           },
           {
-            "phrase": "<ruby>漁獲量<rt>ぎょかくりょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える",
-            "meaning": "jumlah hasil tangkapan ikan meningkat"
+            "phrase": "<ruby>漁船<rt>ぎょせん</rt></ruby>で<ruby>沖<rt>おき</rt></ruby>へ<ruby>出<rt>で</rt></ruby>る",
+            "meaning": "melaut dengan kapal penangkap ikan"
           }
         ],
         "examples": [
@@ -20525,34 +20513,40 @@
             "translation": "Para nelayan berangkat menuju laut lepas dengan kapal penangkap ikan pada pagi-pagi sekali."
           },
           {
-            "kanji": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>が<ruby>安定<rt>あんてい</rt></ruby>し、<ruby>漁獲量<rt>ぎょかくりょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えました。",
-            "translation": "Tahun ini kondisi laut stabil dan jumlah tangkapan ikan meningkat."
+            "kanji": "<ruby>漁船<rt>ぎょせん</rt></ruby>は<ruby>夕方<rt>ゆうがた</rt></ruby>までに<ruby>漁港<rt>ぎょこう</rt></ruby>へ<ruby>戻<rt>もど</rt></ruby>ります。",
+            "translation": "Kapal penangkap ikan kembali ke pelabuhan perikanan sebelum petang."
+          },
+          {
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>漁業<rt>ぎょぎょう</rt></ruby>と<ruby>養殖<rt>ようしょく</rt></ruby>の<ruby>両方<rt>りょうほう</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われています。",
+            "translation": "Di wilayah ini, kegiatan penangkapan ikan dan budidaya hasil laut sama-sama dilakukan."
           }
         ],
         "usageNotes": [
           {
             "title": "漁業 dan 水産業",
-            "text": "漁業（ぎょぎょう）merujuk pada kegiatan menangkap ikan dan hasil laut. 水産業（すいさんぎょう）cakupannya lebih luas, termasuk pengolahan dan distribusi produk perikanan."
+            "text": "漁業（ぎょぎょう）merujuk pada kegiatan menangkap ikan dan hasil laut. 水産業（すいさんぎょう）cakupannya lebih luas, termasuk budidaya, pengolahan, dan distribusi produk perikanan."
           },
           {
             "title": "養殖する",
-            "text": "養殖（ようしょく／membudidayakan ikan atau hasil laut）する（ようしょくする）berarti membesarkan ikan atau organisme laut dalam kondisi yang dikelola, bukan menangkapnya langsung dari laut."
+            "text": "養殖する（ようしょくする）berarti membesarkan ikan atau organisme laut dalam lingkungan yang dikelola, bukan menangkapnya langsung dari laut."
           },
           {
             "title": "漁港・漁師・漁船",
-            "text": "漁港（ぎょこう）adalah pelabuhan tempat kapal perikanan berlabuh. 漁師（りょうし）adalah nelayan, dan 漁船（ぎょせん）adalah kapal yang digunakan untuk menangkap ikan."
-          },
-          {
-            "title": "漁獲量",
-            "text": "漁獲量（ぎょかくりょう）menyatakan jumlah ikan atau hasil laut yang berhasil ditangkap."
+            "text": "漁港（ぎょこう）adalah pelabuhan tempat kapal perikanan berlabuh. 漁師（りょうし）adalah nelayan, sedangkan 漁船（ぎょせん）adalah kapal yang digunakan untuk menangkap ikan."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Menyatakan perikanan berkembang pesat",
             "formula": "漁業（ぎょぎょう／perikanan）が + 盛ん（さかん／aktif atau berkembang pesat）だ。",
-            "explanation": "が menandai bidang yang memiliki keadaan tersebut. 盛ん（さかん／aktif atau berkembang pesat） adalah kata sifat-な; dalam pola ini digunakan sebagai predikat dengan だ.",
+            "explanation": "が menandai bidang yang memiliki keadaan tersebut. 盛ん adalah kata sifat-な; dalam pola ini digunakan sebagai predikat dengan だ.",
             "sourcePhrase": "漁業が盛んだ"
+          },
+          {
+            "title": "Menyatakan kegiatan budidaya ikan",
+            "formula": "[Petani/pelaku] は + 魚（さかな／ikan）を + 養殖する（ようしょくする／membudidayakan）。",
+            "explanation": "は memperkenalkan pelaku. を menandai ikan yang dibudidayakan. 養殖する digunakan untuk ikan atau organisme laut yang dibesarkan dalam kondisi terkontrol.",
+            "sourcePhrase": "魚を養殖する"
           }
         ]
       }
