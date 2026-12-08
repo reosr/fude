@@ -4627,33 +4627,47 @@
       {
         "id": "b71-v2",
         "type": "vocab",
-        "question": "Pilih kata yang berarti operasi atau pembedahan.",
-        "sentence": "医師は来週、患者の（ ___ ）を行う予定です。",
-        "answer": "手術",
+        "question": "Pilih kata kerja yang berarti melakukan operasi atau pembedahan.",
+        "sentence": "医師は来週、その患者を（ ___ ）予定です。",
+        "answer": "手術する",
         "options": [
-          "手術",
-          "農業",
-          "論争",
-          "別れ"
+          "手術する",
+          "支える",
+          "論争する",
+          "流行する"
         ],
-        "explanation": "手術（しゅじゅつ）berarti operasi atau tindakan pembedahan."
+        "explanation": "手術する（しゅじゅつする）berarti melakukan operasi. Dokter atau tenaga medis menjadi pihak yang melakukan tindakan."
       },
       {
         "id": "b71-v3",
         "type": "vocab",
-        "question": "Pilih kata yang berarti keluarga atau rumah tangga petani.",
-        "sentence": "この地域では、代々（ ___ ）を営んでいる家が多い。",
+        "question": "Pilih kata yang berarti keluarga atau usaha pertanian.",
+        "sentence": "祖父母は小さな（ ___ ）で米や野菜を育てている。",
         "answer": "農家",
         "options": [
           "農家",
           "農民",
-          "農地",
-          "農作"
+          "原",
+          "湾"
         ],
         "explanation": "農家（のうか）dapat menunjuk keluarga atau rumah tangga yang menjalankan usaha pertanian."
       },
       {
         "id": "b71-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti petani atau kaum tani.",
+        "sentence": "この村では、多くの（ ___ ）が米や野菜を育てている。",
+        "answer": "農民",
+        "options": [
+          "農民",
+          "農家",
+          "農地",
+          "原"
+        ],
+        "explanation": "農民（のうみん）menunjuk orang-orang yang bekerja sebagai petani."
+      },
+      {
+        "id": "b71-v5",
         "type": "vocab",
         "question": "Pilih kata yang berarti teluk.",
         "sentence": "船は静かな（ ___ ）に入っていった。",
@@ -4667,7 +4681,7 @@
         "explanation": "湾（わん）berarti teluk, yaitu bagian laut yang menjorok ke daratan."
       },
       {
-        "id": "b71-v5",
+        "id": "b71-v6",
         "type": "vocab",
         "question": "Pilih kata yang berarti abu, sisa dari sesuatu yang terbakar.",
         "sentence": "火が消えた後、地面に白い（ ___ ）が残っていた。",
@@ -4681,10 +4695,10 @@
         "explanation": "灰（はい）berarti abu. Jangan tertukar dengan 埃（ほこり）yang berarti debu."
       },
       {
-        "id": "b71-v6",
+        "id": "b71-v7",
         "type": "vocab",
         "question": "Pilih kata yang berarti nyala api.",
-        "sentence": "暖炉の（ ___ ）を見ながら、家族で話をした。",
+        "sentence": "暖炉の（ ___ ）が部屋を暖かくしている。",
         "answer": "炎",
         "options": [
           "炎",
@@ -4695,7 +4709,7 @@
         "explanation": "炎（ほのお）berarti nyala api yang terlihat."
       },
       {
-        "id": "b71-v7",
+        "id": "b71-v8",
         "type": "vocab",
         "question": "Pilih kata yang berarti debu.",
         "sentence": "棚にたまった（ ___ ）をきれいに拭いた。",
@@ -4706,10 +4720,10 @@
           "羽",
           "原"
         ],
-        "explanation": "埃（ほこり）berarti debu yang menempel atau berkumpul pada permukaan."
+        "explanation": "埃（ほこり）berarti debu yang menempel atau berkumpul pada permukaan benda."
       },
       {
-        "id": "b71-v8",
+        "id": "b71-v9",
         "type": "vocab",
         "question": "Pilih kata kerja intransitif yang berarti terbakar atau menyala.",
         "sentence": "乾いた木はよく（ ___ ）。",
@@ -4723,9 +4737,9 @@
         "explanation": "燃える（もえる）adalah kata kerja intransitif yang berarti terbakar atau menyala."
       },
       {
-        "id": "b71-v9",
+        "id": "b71-v10",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti menyisakan sesuatu.",
+        "question": "Pilih kata kerja yang berarti meninggalkan atau menyisakan sesuatu.",
         "sentence": "食べられない分は、無理をせずに（ ___ ）ことにした。",
         "answer": "残す",
         "options": [
@@ -4734,91 +4748,77 @@
           "支える",
           "張る"
         ],
-        "explanation": "残す（のこす）berarti meninggalkan atau menyisakan sesuatu."
-      },
-      {
-        "id": "b71-v10",
-        "type": "vocab",
-        "question": "Pilih kata kerja transitif yang berarti menaikkan seseorang atau sesuatu ke kendaraan.",
-        "sentence": "駅で友人を車に（ ___ ）、家まで送った。",
-        "answer": "乗せて",
-        "options": [
-          "乗せて",
-          "乗って",
-          "燃えて",
-          "分けて"
-        ],
-        "explanation": "乗せる（のせる）berarti menaikkan atau membawa penumpang/barang. 乗る（のる）berarti naik atau menumpang dari sudut pandang orang yang naik."
+        "explanation": "残す（のこす）berarti meninggalkan atau menyisakan sesuatu. Bentuk ini adalah kata kerja transitif."
       },
       {
         "id": "b71-v11",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti menopang atau mendukung.",
-        "sentence": "家族みんなで協力して、生活を（ ___ ）いる。",
-        "answer": "支えて",
+        "question": "Pilih kata kerja transitif yang berarti menaikkan seseorang atau sesuatu ke kendaraan.",
+        "sentence": "駅で友人を車に（ ___ ）ことにした。",
+        "answer": "乗せる",
         "options": [
-          "支えて",
-          "破って",
-          "割って",
-          "残して"
+          "乗せる",
+          "乗る",
+          "燃える",
+          "分ける"
         ],
-        "explanation": "支える（ささえる）berarti menopang atau mendukung."
+        "explanation": "乗せる（のせる）berarti menaikkan atau membawa penumpang/barang ke kendaraan. 乗る（のる）berarti naik atau menumpang dari sudut pandang orang yang naik."
       },
       {
         "id": "b71-v12",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti menempelkan atau memasang poster.",
-        "sentence": "壁に新しいポスターを（ ___ ）。",
-        "answer": "張った",
+        "question": "Pilih kata kerja yang berarti menopang atau mendukung.",
+        "sentence": "地域の人々が協力して、町の暮らしを（ ___ ）ことが大切だ。",
+        "answer": "支える",
         "options": [
-          "張った",
-          "割った",
-          "残した",
-          "乗せた"
+          "支える",
+          "破る",
+          "割る",
+          "残す"
         ],
-        "explanation": "張る（はる）dapat berarti menempelkan atau memasang sesuatu, seperti poster."
+        "explanation": "支える（ささえる）berarti menopang atau mendukung, baik secara fisik maupun secara abstrak."
       },
       {
         "id": "b71-v13",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti melanggar aturan.",
-        "sentence": "規則を（ ___ ）と、ほかの人にも迷惑がかかる。",
-        "answer": "破る",
+        "question": "Pilih kata kerja yang berarti merentangkan atau mendirikan tenda.",
+        "sentence": "キャンプ場でテントを（ ___ ）ことにした。",
+        "answer": "張る",
         "options": [
-          "破る",
-          "分ける",
-          "支える",
-          "微笑む"
+          "張る",
+          "割る",
+          "残す",
+          "乗せる"
         ],
-        "explanation": "破る（やぶる）dapat berarti merobek atau melanggar aturan maupun janji."
+        "explanation": "張る（はる）dapat berarti merentangkan atau memasang sesuatu. テントを張る berarti mendirikan tenda."
       },
       {
         "id": "b71-v14",
         "type": "vocab",
-        "question": "Pilih kosakata yang berarti perdebatan sengit atau kontroversi.",
-        "sentence": "その問題について、専門家の間で長い（ ___ ）が続いている。",
-        "answer": "論争",
+        "question": "Pilih kata kerja yang berarti berdebat atau bersengketa karena perbedaan pendapat.",
+        "sentence": "専門家たちは、その問題について公開の場で（ ___ ）。",
+        "answer": "論争する",
         "options": [
-          "論争",
-          "流行",
-          "喜び",
-          "別れ"
+          "論争する",
+          "流行する",
+          "手術する",
+          "微笑む"
         ],
-        "explanation": "論争（ろんそう）berarti perdebatan sengit atau kontroversi karena perbedaan pendapat."
+        "explanation": "論争する（ろんそうする）berarti terlibat dalam perdebatan atau sengketa pendapat."
       },
       {
         "id": "b71-v15",
         "type": "vocab",
-        "question": "Pilih kata yang berarti tren atau sesuatu yang sedang populer.",
-        "sentence": "最近、若者の間でこの音楽が（ ___ ）している。",
-        "answer": "流行",
+        "question": "Pilih kata kerja yang berarti menjadi populer atau menjadi tren.",
+        "sentence": "この言葉は、若者の間で急速に（ ___ ）。",
+        "answer": "流行する",
         "options": [
-          "流行",
-          "誇り",
-          "微笑み",
-          "農民"
+          "流行する",
+          "論争する",
+          "支える",
+          "乗せる"
         ],
-        "explanation": "流行（りゅうこう）berarti tren atau sesuatu yang sedang populer."
+        "explanation": "流行する（りゅうこうする）berarti menjadi populer atau menjadi tren di masyarakat."
       }
     ]
   },
