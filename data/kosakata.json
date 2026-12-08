@@ -9101,7 +9101,7 @@
         "kanji": "売れます",
         "kana": "うれます",
         "romaji": "uremasu",
-        "meaning": "terjual laris",
+        "meaning": "terjual; laris",
         "imageQuery": "sell well",
         "imageUrl": "https://loremflickr.com/400/300/sell"
       },
@@ -9125,7 +9125,7 @@
         "kanji": "見つかります",
         "kana": "みつかります",
         "romaji": "mitsukarimasu",
-        "meaning": "ditemukan",
+        "meaning": "ditemukan; ketemu",
         "imageQuery": "found",
         "imageUrl": "https://loremflickr.com/400/300/found"
       },
@@ -9138,52 +9138,20 @@
         "imageUrl": "https://loremflickr.com/400/300/drop"
       },
       {
-        "kanji": "引っ越します",
-        "kana": "ひっこします",
-        "romaji": "hikkoshimasu",
-        "meaning": "pindah rumah",
-        "imageQuery": "move",
-        "imageUrl": "https://loremflickr.com/400/300/move"
-      },
-      {
         "kanji": "慣れます",
         "kana": "なれます",
         "romaji": "naremasu",
-        "meaning": "terbiasa",
+        "meaning": "terbiasa; menjadi terbiasa dengan sesuatu",
         "imageQuery": "get used to",
         "imageUrl": "https://loremflickr.com/400/300/used"
-      },
-      {
-        "kanji": "田舎",
-        "kana": "いなか",
-        "romaji": "inaka",
-        "meaning": "pedesaan; desa",
-        "imageQuery": "countryside",
-        "imageUrl": "https://loremflickr.com/400/300/countryside"
       },
       {
         "kanji": "都会",
         "kana": "とかい",
         "romaji": "tokai",
-        "meaning": "perkotaan",
+        "meaning": "kota besar; kawasan perkotaan",
         "imageQuery": "city",
         "imageUrl": "https://loremflickr.com/400/300/city"
-      },
-      {
-        "kanji": "交通",
-        "kana": "こうつう",
-        "romaji": "koutsuu",
-        "meaning": "transportasi/lalu lintas",
-        "imageQuery": "traffic",
-        "imageUrl": "https://loremflickr.com/400/300/traffic"
-      },
-      {
-        "kanji": "祭り",
-        "kana": "まつり",
-        "romaji": "matsuri",
-        "meaning": "festival",
-        "imageQuery": "festival",
-        "imageUrl": "https://loremflickr.com/400/300/festival"
       },
       {
         "kanji": "小説",
@@ -9192,14 +9160,6 @@
         "meaning": "novel",
         "imageQuery": "novel",
         "imageUrl": "https://loremflickr.com/400/300/novel"
-      },
-      {
-        "kanji": "漫画",
-        "kana": "まんが",
-        "romaji": "manga",
-        "meaning": "komik",
-        "imageQuery": "manga",
-        "imageUrl": "https://loremflickr.com/400/300/manga"
       },
       {
         "kanji": "習慣",
@@ -9213,25 +9173,9 @@
         "kanji": "努力",
         "kana": "どりょく",
         "romaji": "doryoku",
-        "meaning": "usaha",
+        "meaning": "usaha; upaya",
         "imageQuery": "effort",
         "imageUrl": "https://loremflickr.com/400/300/effort"
-      },
-      {
-        "kanji": "それに",
-        "kana": "それに",
-        "romaji": "soreni",
-        "meaning": "selain itu",
-        "imageQuery": "besides",
-        "imageUrl": "https://loremflickr.com/400/300/besides"
-      },
-      {
-        "kanji": "景色",
-        "kana": "けしき",
-        "romaji": "keshiki",
-        "meaning": "pemandangan",
-        "imageQuery": "scenery, view",
-        "imageUrl": "https://loremflickr.com/400/300/scenery-view"
       },
       {
         "kanji": "台所",
@@ -9258,18 +9202,10 @@
         "imageUrl": "https://loremflickr.com/400/300/chew"
       },
       {
-        "kanji": "選びます",
-        "kana": "えらびます",
-        "romaji": "erabimasu",
-        "meaning": "memilih",
-        "imageQuery": "choose",
-        "imageUrl": "https://loremflickr.com/400/300/choose"
-      },
-      {
         "kanji": "通います",
         "kana": "かよいます",
         "romaji": "kayoimasu",
-        "meaning": "pergi secara rutin; bolak-balik",
+        "meaning": "pergi secara rutin; bolak-balik ke suatu tempat",
         "imageQuery": "go to and from [company]",
         "imageUrl": "https://loremflickr.com/400/300/go-to-and-from-company"
       },
@@ -9285,7 +9221,7 @@
         "kanji": "熱心な",
         "kana": "ねっしんな",
         "romaji": "nesshinna",
-        "meaning": "tekun; bersemangat",
+        "meaning": "tekun; antusias",
         "imageQuery": "earnest",
         "imageUrl": "https://loremflickr.com/400/300/earnest"
       },
@@ -9293,17 +9229,9 @@
         "kanji": "偉い",
         "kana": "えらい",
         "romaji": "erai",
-        "meaning": "hebat; mengagumkan",
+        "meaning": "hebat; terhormat; patut dihargai",
         "imageQuery": "great",
         "imageUrl": "https://loremflickr.com/400/300/great"
-      },
-      {
-        "kanji": "経験",
-        "kana": "けいけん",
-        "romaji": "keiken",
-        "meaning": "pengalaman",
-        "imageQuery": "experience",
-        "imageUrl": "https://loremflickr.com/400/300/experience"
       },
       {
         "kanji": "力",
@@ -9317,7 +9245,7 @@
         "kanji": "人気",
         "kana": "にんき",
         "romaji": "ninki",
-        "meaning": "popularitas",
+        "meaning": "popularitas; kepopuleran",
         "imageQuery": "popularity",
         "imageUrl": "https://loremflickr.com/400/300/popularity"
       },
@@ -9349,7 +9277,7 @@
         "kanji": "まじめな",
         "kana": "まじめな",
         "romaji": "majimena",
-        "meaning": "serius; sungguh-sungguh",
+        "meaning": "serius; sungguh-sungguh; rajin",
         "imageQuery": "serious",
         "imageUrl": "https://loremflickr.com/400/300/serious"
       },
@@ -9365,7 +9293,7 @@
         "kanji": "品物",
         "kana": "しなもの",
         "romaji": "shinamono",
-        "meaning": "barang; benda dagangan",
+        "meaning": "barang; barang dagangan",
         "imageQuery": "goods",
         "imageUrl": "https://loremflickr.com/400/300/goods"
       },
@@ -9389,185 +9317,25 @@
         "kanji": "番組",
         "kana": "ばんぐみ",
         "romaji": "bangumi",
-        "meaning": "acara televisi",
+        "meaning": "acara atau program televisi/radio",
         "imageQuery": "program",
         "imageUrl": "https://loremflickr.com/400/300/program"
-      },
-      {
-        "kanji": "ドラマ",
-        "kana": "ドラマ",
-        "romaji": "dorama",
-        "meaning": "drama",
-        "imageQuery": "drama",
-        "imageUrl": "https://loremflickr.com/400/300/drama"
-      },
-      {
-        "kanji": "歌手",
-        "kana": "かしゅ",
-        "romaji": "kashu",
-        "meaning": "penyanyi",
-        "imageQuery": "singer",
-        "imageUrl": "https://loremflickr.com/400/300/singer"
-      },
-      {
-        "kanji": "ガム",
-        "kana": "ガム",
-        "romaji": "gamu",
-        "meaning": "permen karet",
-        "imageQuery": "chewing gum",
-        "imageUrl": "https://loremflickr.com/400/300/chewing-gum"
-      },
-      {
-        "kanji": "ボーナス",
-        "kana": "ボーナス",
-        "romaji": "boonasu",
-        "meaning": "bonus; tunjangan",
-        "imageQuery": "bonus",
-        "imageUrl": "https://loremflickr.com/400/300/bonus"
-      },
-      {
-        "kanji": "小説家",
-        "kana": "しょうせつか",
-        "romaji": "shousetsuka",
-        "meaning": "novelis",
-        "imageQuery": "novelist",
-        "imageUrl": "https://loremflickr.com/400/300/novelist"
-      },
-      {
-        "kanji": "息子",
-        "kana": "むすこ",
-        "romaji": "musuko",
-        "meaning": "anak laki-laki saya",
-        "imageQuery": "my son",
-        "imageUrl": "https://loremflickr.com/400/300/my-son"
-      },
-      {
-        "kanji": "息子さん",
-        "kana": "むすこさん",
-        "romaji": "musukosan",
-        "meaning": "putra orang lain",
-        "imageQuery": "someone else's son",
-        "imageUrl": "https://loremflickr.com/400/300/someone-else-s-son"
-      },
-      {
-        "kanji": "娘",
-        "kana": "むすめ",
-        "romaji": "musume",
-        "meaning": "anak perempuan saya",
-        "imageQuery": "my daughter",
-        "imageUrl": "https://loremflickr.com/400/300/my-daughter"
-      },
-      {
-        "kanji": "娘さん",
-        "kana": "むすめさん",
-        "romaji": "musumesan",
-        "meaning": "putri orang lain",
-        "imageQuery": "someone else's daughter",
-        "imageUrl": "https://loremflickr.com/400/300/someone-else-s-daughter"
-      },
-      {
-        "kanji": "自分",
-        "kana": "じぶん",
-        "romaji": "jibun",
-        "meaning": "diri sendiri",
-        "imageQuery": "oneself",
-        "imageUrl": "https://loremflickr.com/400/300/oneself"
-      },
-      {
-        "kanji": "将来",
-        "kana": "しょうらい",
-        "romaji": "shourai",
-        "meaning": "masa depan",
-        "imageQuery": "future",
-        "imageUrl": "https://loremflickr.com/400/300/future"
-      },
-      {
-        "kanji": "しばらく",
-        "kana": "しばらく",
-        "romaji": "shibaraku",
-        "meaning": "sebentar; untuk sementara waktu",
-        "imageQuery": "a little while",
-        "imageUrl": "https://loremflickr.com/400/300/a-little-while"
-      },
-      {
-        "kanji": "大抵",
-        "kana": "たいてい",
-        "romaji": "taitei",
-        "meaning": "biasanya; pada umumnya",
-        "imageQuery": "usually",
-        "imageUrl": "https://loremflickr.com/400/300/usually"
-      },
-      {
-        "kanji": "それで",
-        "kana": "それで",
-        "romaji": "sorede",
-        "meaning": "karena itu; lalu",
-        "imageQuery": "That's why",
-        "imageUrl": "https://loremflickr.com/400/300/that-s-why"
       },
       {
         "kanji": "ちょっとお願いがあるんですが。",
         "kana": "ちょっとおねがいがあるんですが。",
         "romaji": "chotto onegai ga arun desu ga.",
-        "meaning": "sebenarnya saya ada permintaan kecil",
+        "meaning": "sebenarnya saya punya sedikit permintaan.",
         "imageQuery": "I have a favor to ask.",
         "imageUrl": "https://loremflickr.com/400/300/i-have-a-favor-to-ask"
-      },
-      {
-        "kanji": "会話",
-        "kana": "かいわ",
-        "romaji": "kaiwa",
-        "meaning": "percakapan",
-        "imageQuery": "conversation",
-        "imageUrl": "https://loremflickr.com/400/300/conversation"
       },
       {
         "kanji": "おしゃべりします",
         "kana": "おしゃべりします",
         "romaji": "oshaberishimasu",
-        "meaning": "mengobrol",
+        "meaning": "mengobrol; bercakap-cakap",
         "imageQuery": "chat",
         "imageUrl": "https://loremflickr.com/400/300/chat"
-      },
-      {
-        "kanji": "～機",
-        "kana": "～き",
-        "romaji": "～ki",
-        "meaning": "mesin ~",
-        "imageQuery": "~ machine",
-        "imageUrl": "https://loremflickr.com/400/300/machine"
-      },
-      {
-        "kanji": "ゲーム",
-        "kana": "ゲーム",
-        "romaji": "geemu",
-        "meaning": "permainan; game",
-        "imageQuery": "game",
-        "imageUrl": "https://loremflickr.com/400/300/game"
-      },
-      {
-        "kanji": "美容院",
-        "kana": "びよういん",
-        "romaji": "biyouin",
-        "meaning": "salon kecantikan",
-        "imageQuery": "beauty parlor",
-        "imageUrl": "https://loremflickr.com/400/300/beauty-parlor"
-      },
-      {
-        "kanji": "実は",
-        "kana": "じつは",
-        "romaji": "jitsu wa",
-        "meaning": "sebenarnya",
-        "imageQuery": "actually",
-        "imageUrl": "https://loremflickr.com/400/300/actually"
-      },
-      {
-        "kanji": "うーん。",
-        "kana": "うーん。",
-        "romaji": "uun.",
-        "meaning": "hmm; biar saya pikir",
-        "imageQuery": "Let me see.",
-        "imageUrl": "https://loremflickr.com/400/300/let-me-see"
       }
     ]
   },
