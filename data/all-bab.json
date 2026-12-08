@@ -4146,7 +4146,7 @@
     "grammar": [
       {
         "pattern": "【1】N に N が Vてあります — Benda sudah sengaja di-V-kan dan hasilnya masih ada",
-        "formula": "<b>Tempat + に + benda + が + kata kerja transitif bentuk て + あります。</b><br><br>Rumus perubahan:<br>• 貼ります → 貼ってあります<br>• 置きます → 置いてあります<br>• 書きます → 書いてあります<br><br>Tempat menunjukkan lokasi, sedangkan benda yang sudah disiapkan ditandai が.",
+        "formula": "<b>Tempat + に + benda + が + kata kerja transitif bentuk て + あります。</b><br><br>Rumus perubahan:<br>• <ruby>貼<rt>は</rt></ruby>ります → <ruby>貼<rt>は</rt></ruby>ってあります<br>• <ruby>置<rt>お</rt></ruby>きます → <ruby>置<rt>お</rt></ruby>いてあります<br>• <ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>いてあります<br><br>Tempat menunjukkan lokasi, sedangkan benda yang sudah disiapkan ditandai が.",
         "meaning": "Sesuatu sudah disiapkan atau dilakukan dengan sengaja, dan hasil tindakannya masih terlihat sekarang.",
         "explanation": "Pola ini memakai kata kerja transitif（<ruby>他動詞<rt>たどうし</rt></ruby>）dalam bentuk て + あります. Pembicara menyoroti keadaan hasil dari tindakan yang sengaja dilakukan sebelumnya, bukan siapa pelakunya. Karena itu, pola ini sering dipakai untuk menjelaskan benda yang telah disiapkan.<br><br>Bedakan dengan Bab 29: <ruby>窓<rt>まど</rt></ruby>が <ruby>開<rt>あ</rt></ruby>いています menjelaskan jendela berada dalam keadaan terbuka setelah perubahan; <ruby>窓<rt>まど</rt></ruby>が <ruby>開<rt>あ</rt></ruby>けてあります menekankan bahwa seseorang sengaja membukanya dan membiarkannya demikian untuk suatu tujuan.",
         "examples": [
