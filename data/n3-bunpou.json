@@ -17469,7 +17469,7 @@
     "vocabLessons": [
       {
         "title": "Tubuh dan kesehatan",
-        "explanation": "Kosakata ini dipakai untuk membicarakan bagian tubuh dan tindakan medis secara umum. 心臓（しんぞう／jantung） adalah organ yang memompa darah, sedangkan 胸（むね／dada; bagian dada） menunjuk bagian dada. 手術（しゅじゅつ／melakukan operasi） digunakan untuk tindakan pembedahan.",
+        "explanation": "Kosakata ini digunakan untuk membicarakan bagian tubuh dan tindakan medis. 心臓（しんぞう／jantung） adalah organ yang memompa darah, 骨（ほね／tulang） adalah bagian penyusun rangka, 腹（はら／perut） berarti bagian abdomen, dan 胸（むね／dada） menunjuk bagian dada. 手術する（しゅじゅつする／melakukan operasi） adalah kata kerja untuk tindakan pembedahan; bentuk kata bendanya adalah 手術（しゅじゅつ／operasi）.",
         "focusWords": [
           "心臓",
           "手術する",
@@ -17479,16 +17479,20 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>心臓<rt>しんぞう</rt></ruby>が<ruby>動<rt>うご</rt></ruby>く",
+            "phrase": "<ruby>心臓<rt>しんぞう</rt></ruby>が<ruby>鼓動<rt>こどう</rt></ruby>する",
             "meaning": "jantung berdetak"
+          },
+          {
+            "phrase": "<ruby>患者<rt>かんじゃ</rt></ruby>を<ruby>手術<rt>しゅじゅつ</rt></ruby>する",
+            "meaning": "mengoperasi pasien"
           },
           {
             "phrase": "<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "menjalani operasi"
           },
           {
-            "phrase": "<ruby>骨<rt>ほね</rt></ruby>を<ruby>丈夫<rt>じょうぶ</rt></ruby>にする",
-            "meaning": "memperkuat tulang"
+            "phrase": "<ruby>骨<rt>ほね</rt></ruby>を<ruby>丈夫<rt>じょうぶ</rt></ruby>に<ruby>保<rt>たも</rt></ruby>つ",
+            "meaning": "menjaga tulang tetap kuat"
           },
           {
             "phrase": "<ruby>腹<rt>はら</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>む",
@@ -17497,14 +17501,6 @@
           {
             "phrase": "<ruby>胸<rt>むね</rt></ruby>がいっぱいになる",
             "meaning": "merasa sangat terharu"
-          },
-          {
-            "phrase": "<ruby>医師<rt>いし</rt></ruby>が<ruby>患者<rt>かんじゃ</rt></ruby>に<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
-            "meaning": "dokter melakukan operasi terhadap pasien"
-          },
-          {
-            "phrase": "<ruby>外科医<rt>げかい</rt></ruby>が<ruby>患者<rt>かんじゃ</rt></ruby>を<ruby>手術<rt>しゅじゅつ</rt></ruby>する",
-            "meaning": "dokter bedah mengoperasi pasien"
           }
         ],
         "examples": [
@@ -17513,8 +17509,8 @@
             "translation": "Jantung terus mengirimkan darah ke seluruh tubuh tanpa berhenti."
           },
           {
-            "kanji": "<ruby>手術<rt>しゅじゅつ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>医師<rt>いし</rt></ruby>から<ruby>説明<rt>せつめい</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた。",
-            "translation": "Sebelum operasi, saya menerima penjelasan dari dokter."
+            "kanji": "<ruby>医師<rt>いし</rt></ruby>は<ruby>患者<rt>かんじゃ</rt></ruby>を<ruby>手術<rt>しゅじゅつ</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>手順<rt>てじゅん</rt></ruby>を<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>した。",
+            "translation": "Sebelum mengoperasi pasien, dokter menjelaskan prosedurnya dengan teliti."
           },
           {
             "kanji": "<ruby>骨<rt>ほね</rt></ruby>を<ruby>丈夫<rt>じょうぶ</rt></ruby>に<ruby>保<rt>たも</rt></ruby>つために、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>食事<rt>しょくじ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけている。",
@@ -17532,23 +17528,23 @@
         "usageNotes": [
           {
             "title": "心臓 dan 胸",
-            "text": "心臓（しんぞう）adalah organ jantung di dalam tubuh. 胸（むね）adalah bagian dada; kata ini juga digunakan untuk menggambarkan perasaan, misalnya 胸（むね／dada; bagian dada）がいっぱいになる."
+            "text": "心臓（しんぞう） adalah organ jantung di dalam tubuh. 胸（むね） adalah bagian dada; kata ini juga dapat menggambarkan perasaan, misalnya 胸がいっぱいになる（むねがいっぱいになる／merasa sangat terharu）."
           },
           {
             "title": "腹",
-            "text": "腹（はら）berarti perut atau bagian abdomen. Dalam percakapan, お腹（おなか）lebih umum dan terdengar lebih halus."
+            "text": "腹（はら） berarti perut atau bagian abdomen. Dalam percakapan sehari-hari, お腹（おなか） lebih umum dan terdengar lebih halus."
           },
           {
-            "title": "手術",
-            "text": "手術（しゅじゅつ／melakukan operasi） berarti tindakan operasi atau pembedahan. Ungkapan yang umum adalah 手術（しゅじゅつ／melakukan operasi）を受ける（うける／menerima; menjalani） (menjalani operasi) dan 手術（しゅじゅつ／melakukan operasi）をする (melakukan operasi)."
+            "title": "手術する dan 手術を受ける",
+            "text": "手術する（しゅじゅつする） berarti melakukan operasi, biasanya dengan dokter atau tenaga medis sebagai pelaku. 手術を受ける（しゅじゅつをうける） berarti menjalani operasi, dengan pasien sebagai pihak yang menerima tindakan."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menjalani operasi",
-            "formula": "[Pasien] は + 手術（しゅじゅつ／operasi）を + 受ける（うける／menjalani）。",
-            "explanation": "は memperkenalkan pasien. を menandai tindakan medis yang dijalani. 手術（しゅじゅつ／operasi）を受ける（うける／menjalani） berarti menjalani operasi; ungkapan ini tidak memerlukan partikel から untuk menyebut dokter atau rumah sakit.",
-            "sourcePhrase": "手術を受ける"
+            "title": "Dokter melakukan operasi terhadap pasien",
+            "formula": "[Pelaku/tenaga medis] は + [Pasien] を + 手術する（しゅじゅつする／melakukan operasi）。",
+            "explanation": "は memperkenalkan pihak yang melakukan tindakan. を menandai pasien yang dioperasi. 手術する（しゅじゅつする） digunakan dari sudut pandang dokter atau pihak yang melakukan pembedahan. Dari sudut pandang pasien, gunakan 手術を受ける（しゅじゅつをうける／menjalani operasi）.",
+            "sourcePhrase": "患者を手術する"
           }
         ]
       },
@@ -17562,8 +17558,12 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>農家<rt>のうか</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む",
-            "meaning": "menjalankan usaha pertanian"
+            "phrase": "<ruby>農家<rt>のうか</rt></ruby>で<ruby>野菜<rt>やさい</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てる",
+            "meaning": "menanam sayuran di usaha pertanian keluarga"
+          },
+          {
+            "phrase": "<ruby>農家<rt>のうか</rt></ruby>を<ruby>継<rt>つ</rt></ruby>ぐ",
+            "meaning": "meneruskan usaha keluarga petani"
           },
           {
             "phrase": "<ruby>農民<rt>のうみん</rt></ruby>が<ruby>働<rt>はたら</rt></ruby>く",
@@ -17576,8 +17576,8 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>祖父母<rt>そふぼ</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さな<ruby>農家<rt>のうか</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>んでいる。",
-            "translation": "Kakek dan nenek menjalankan usaha pertanian kecil."
+            "kanji": "<ruby>祖父母<rt>そふぼ</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さな<ruby>農家<rt>のうか</rt></ruby>で<ruby>米<rt>こめ</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てている。",
+            "translation": "Kakek dan nenek menanam padi serta sayuran di usaha pertanian kecil mereka."
           },
           {
             "kanji": "この<ruby>村<rt>むら</rt></ruby>では、<ruby>多<rt>おお</rt></ruby>くの<ruby>農民<rt>のうみん</rt></ruby>が<ruby>米<rt>こめ</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てている。",
@@ -17586,6 +17586,10 @@
           {
             "kanji": "<ruby>春<rt>はる</rt></ruby>になると、<ruby>広<rt>ひろ</rt></ruby>い<ruby>原<rt>はら</rt></ruby>に<ruby>草花<rt>くさばな</rt></ruby>が<ruby>見<rt>み</rt></ruby>られる。",
             "translation": "Saat musim semi tiba, bunga-bunga liar dapat terlihat di padang yang luas."
+          },
+          {
+            "kanji": "<ruby>父<rt>ちち</rt></ruby>は<ruby>将来<rt>しょうらい</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>に<ruby>農家<rt>のうか</rt></ruby>を<ruby>継<rt>つ</rt></ruby>いでほしいと<ruby>考<rt>かんが</rt></ruby>えている。",
+            "translation": "Ayah berharap saya kelak meneruskan usaha pertanian keluarga."
           }
         ],
         "usageNotes": [
@@ -17600,10 +17604,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menjalankan usaha pertanian",
-            "formula": "[Pelaku/petani] は + 農業（のうぎょう／pertanian）を + 営む（いとなむ／menjalankan usaha）。",
-            "explanation": "は memperkenalkan orang yang menjalankan usaha. を menandai bidang usaha yang dikelola. 営む（いとなむ／menjalankan atau mengelola usaha） digunakan untuk kegiatan usaha seperti pertanian atau bisnis. Ungkapan yang tepat untuk menjalankan usaha pertanian adalah 農業（のうぎょう／pertanian）を営む（いとなむ／menjalankan usaha）。",
-            "sourcePhrase": "農業を営む"
+            "title": "Meneruskan usaha keluarga petani",
+            "formula": "[Orang] は + 農家（のうか／keluarga atau usaha pertanian）を + 継ぐ（つぐ／meneruskan atau mewarisi）。",
+            "explanation": "は memperkenalkan orang yang akan meneruskan usaha. を menandai usaha pertanian keluarga yang diwarisi. 農家を継ぐ（のうかをつぐ） berarti meneruskan usaha pertanian keluarga.",
+            "sourcePhrase": "農家を継ぐ"
           }
         ]
       },
@@ -17658,7 +17662,7 @@
             "translation": "Nyala api perapian menerangi ruangan."
           },
           {
-            "kanji": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>あ</rt></ruby>の<ruby>埃<rt>ほこり</rt></ruby>を<ruby>布<rt>ぬの</rt></ruby>で<ruby>拭<rt>ふ</rt></ruby>いた。",
+            "kanji": "机の<ruby>上<rt>うえ</rt></ruby>の<ruby>埃<rt>ほこり</rt></ruby>を<ruby>布<rt>ぬの</rt></ruby>で<ruby>拭<rt>ふ</rt></ruby>いた。",
             "translation": "Saya mengelap debu di atas meja dengan kain."
           },
           {
@@ -17673,15 +17677,15 @@
         "usageNotes": [
           {
             "title": "灰 dan 埃",
-            "text": "灰（はい）adalah abu yang tersisa setelah sesuatu terbakar. 埃（ほこり）adalah debu yang menempel atau berkumpul di permukaan benda."
+            "text": "灰（はい） adalah abu yang tersisa setelah sesuatu terbakar. 埃（ほこり） adalah debu yang menempel atau berkumpul di permukaan benda."
           },
           {
             "title": "炎 dan 燃える",
-            "text": "炎（ほのお）adalah nyala api yang terlihat. 燃える（もえる）adalah kata kerja yang berarti terbakar atau menyala."
+            "text": "炎（ほのお） adalah nyala api yang terlihat. 燃える（もえる） adalah kata kerja yang berarti terbakar atau menyala."
           },
           {
             "title": "羽",
-            "text": "羽（はね）dapat berarti bulu atau sayap burung. Dalam konteks penghitung, kanji 羽（はね／bulu; sayap burung） juga memiliki penggunaan khusus sebagai penghitung hewan tertentu."
+            "text": "羽（はね） dapat berarti bulu atau sayap burung. Dalam penggunaan sebagai penghitung, 羽（わ） dipakai untuk beberapa jenis hewan, terutama burung dan kelinci; fungsi penghitung ini berbeda dari arti kata 羽（はね） sebagai bagian tubuh burung."
           }
         ],
         "sentencePatterns": [
@@ -17720,8 +17724,8 @@
             "meaning": "menopang kehidupan"
           },
           {
-            "phrase": "<ruby>壁<rt>かべ</rt></ruby>にポスターを<ruby>張<rt>は</rt></ruby>る",
-            "meaning": "menempelkan poster di dinding"
+            "phrase": "キャンプ<ruby>場<rt>じょう</rt></ruby>でテントを<ruby>張<rt>は</rt></ruby>る",
+            "meaning": "mendirikan tenda di tempat berkemah"
           },
           {
             "phrase": "<ruby>針<rt>はり</rt></ruby>に<ruby>糸<rt>いと</rt></ruby>を<ruby>通<rt>とお</rt></ruby>す",
@@ -17754,8 +17758,8 @@
             "translation": "Jembatan tua itu ditopang oleh tiang-tiang yang tebal."
           },
           {
-            "kanji": "<ruby>壁<rt>かべ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しいポスターを<ruby>張<rt>は</rt></ruby>った。",
-            "translation": "Saya menempelkan poster baru di dinding."
+            "kanji": "キャンプ<ruby>場<rt>じょう</rt></ruby>でテントを<ruby>張<rt>は</rt></ruby>って、<ruby>一晩<rt>ひとばん</rt></ruby><ruby>過<rt>す</rt></ruby>ごした。",
+            "translation": "Saya mendirikan tenda di tempat berkemah dan menghabiskan satu malam di sana."
           },
           {
             "kanji": "<ruby>母<rt>はは</rt></ruby>は<ruby>針<rt>はり</rt></ruby>に<ruby>糸<rt>いと</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して、ボタンを<ruby>直<rt>なお</rt></ruby>した。",
@@ -17777,19 +17781,19 @@
         "usageNotes": [
           {
             "title": "乗せる dan 乗る",
-            "text": "乗せる（のせる）adalah kata kerja transitif: seseorang menaikkan penumpang atau barang. 乗る（のる）berarti naik atau menumpang, dari sudut pandang orang yang naik."
+            "text": "乗せる（のせる） adalah kata kerja transitif: seseorang menaikkan penumpang atau barang ke kendaraan. 乗る（のる） berarti naik atau menumpang, dari sudut pandang orang yang naik."
           },
           {
             "title": "張る",
-            "text": "張る（はる）dapat berarti menempelkan atau memasang sesuatu, misalnya ポスターを張る（はる／menempelkan; memasang; merentangkan）. Kata ini juga digunakan untuk sesuatu yang direntangkan atau dibentangkan."
+            "text": "張る（はる） dapat berarti merentangkan atau memasang sesuatu, misalnya テントを張る（はる／mendirikan tenda） atau 網を張る（あみをはる／memasang jaring). Untuk menempelkan kertas atau label dengan perekat, 貼る（はる） juga sering digunakan."
           },
           {
             "title": "破る dan 割る",
-            "text": "破る（やぶる）digunakan untuk merobek kertas atau melanggar aturan/janji. 割る（わる）digunakan untuk memecahkan benda atau membagi sesuatu."
+            "text": "破る（やぶる） digunakan untuk merobek kertas atau melanggar aturan/janji. 割る（わる） digunakan untuk memecahkan benda atau membagi sesuatu."
           },
           {
             "title": "針",
-            "text": "針（はり）berarti jarum jahit atau jarum jam. Ungkapan 針（はり／jarum; jarum jam）に糸（いと／benang）を通す（とおす／memasukkan; melewatkan） berarti memasukkan benang ke jarum."
+            "text": "針（はり） berarti jarum jahit atau jarum jam. Ungkapan 針に糸を通す（はりにいとをとおす） berarti memasukkan benang ke jarum."
           }
         ],
         "sentencePatterns": [
@@ -17880,7 +17884,7 @@
       },
       {
         "title": "Komunikasi, perdebatan, dan tren",
-        "explanation": "Kosakata ini membantu membicarakan ucapan yang menyakiti orang lain, perdebatan antara pendapat, dan hal-hal yang sedang populer di masyarakat.",
+        "explanation": "悪口（わるくち／ucapan buruk; hinaan） adalah perkataan yang merendahkan atau membicarakan keburukan orang lain. 論争する（ろんそうする／berdebat; bersengketa） berarti terlibat dalam perdebatan karena perbedaan pendapat. 流行する（りゅうこうする／menjadi populer; menjadi tren） digunakan untuk menyatakan bahwa sesuatu menjadi populer atau sedang menjadi tren di masyarakat.",
         "focusWords": [
           "悪口",
           "論争する",
@@ -17892,19 +17896,15 @@
             "meaning": "mengucapkan hinaan; membicarakan keburukan seseorang"
           },
           {
-            "phrase": "<ruby>論争<rt>ろんそう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く",
-            "meaning": "perdebatan terus berlangsung"
+            "phrase": "<ruby>専門家<rt>せんもんか</rt></ruby>が<ruby>論争<rt>ろんそう</rt></ruby>する",
+            "meaning": "para ahli berdebat"
           },
           {
-            "phrase": "<ruby>流行<rt>りゅうこう</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れる",
-            "meaning": "tertinggal dari tren"
+            "phrase": "<ruby>論争<rt>ろんそう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける",
+            "meaning": "melanjutkan perdebatan"
           },
           {
-            "phrase": "<ruby>学者<rt>がくしゃ</rt></ruby>がその<ruby>問題<rt>もんだい</rt></ruby>について<ruby>論争<rt>ろんそう</rt></ruby>する",
-            "meaning": "para akademisi berdebat mengenai masalah tersebut"
-          },
-          {
-            "phrase": "この<ruby>言葉<rt>ことば</rt></ruby>は<ruby>若者<rt>わかもの</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で<ruby>流行<rt>りゅうこう</rt></ruby>する",
+            "phrase": "この<ruby>言葉<rt>ことば</rt></ruby>が<ruby>若者<rt>わかもの</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で<ruby>流行<rt>りゅうこう</rt></ruby>する",
             "meaning": "kata ini menjadi populer di kalangan anak muda"
           }
         ],
@@ -17914,34 +17914,48 @@
             "translation": "Tidak baik mengucapkan hinaan tentang orang lain."
           },
           {
-            "kanji": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>意見<rt>いけん</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いから、<ruby>長<rt>なが</rt></ruby>い<ruby>論争<rt>ろんそう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いた。",
-            "translation": "Karena perbedaan dua pendapat, perdebatan panjang terus berlangsung."
+            "kanji": "<ruby>専門家<rt>せんもんか</rt></ruby>たちは、その<ruby>問題<rt>もんだい</rt></ruby>について<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby><ruby>論争<rt>ろんそう</rt></ruby>した。",
+            "translation": "Para ahli berdebat mengenai masalah itu dalam waktu yang lama."
           },
           {
             "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、この<ruby>形<rt>かたち</rt></ruby>のかばんが<ruby>若者<rt>わかもの</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で<ruby>流行<rt>りゅうこう</rt></ruby>している。",
             "translation": "Akhir-akhir ini, tas dengan model ini sedang populer di kalangan anak muda."
+          },
+          {
+            "kanji": "その<ruby>問題<rt>もんだい</rt></ruby>について、<ruby>二人<rt>ふたり</rt></ruby>の<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>が<ruby>公<rt>おおやけ</rt></ruby>の<ruby>場<rt>ば</rt></ruby>で<ruby>論争<rt>ろんそう</rt></ruby>した。",
+            "translation": "Dua peneliti berdebat secara terbuka mengenai masalah itu."
+          },
+          {
+            "kanji": "この<ruby>言葉<rt>ことば</rt></ruby>は、<ruby>若者<rt>わかもの</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で<ruby>急速<rt>きゅうそく</rt></ruby>に<ruby>流行<rt>りゅうこう</rt></ruby>した。",
+            "translation": "Kata ini dengan cepat menjadi populer di kalangan anak muda."
           }
         ],
         "usageNotes": [
           {
             "title": "悪口",
-            "text": "悪口（わるくち）adalah ucapan buruk atau hinaan tentang seseorang. Ungkapan 悪口（わるくち／ucapan buruk; hinaan）を言う（いう／mengatakan; mengucapkan） berarti mengucapkan hal buruk tentang orang lain."
+            "text": "悪口（わるくち） adalah ucapan buruk atau hinaan tentang seseorang. Ungkapan 悪口を言う（わるくちをいう） berarti mengucapkan hal buruk tentang orang lain."
           },
           {
-            "title": "論争",
-            "text": "論争（ろんそう）adalah perdebatan yang cukup sengit atau berkepanjangan karena perbedaan pendapat."
+            "title": "論争する",
+            "text": "論争する（ろんそうする） adalah kata kerja untuk terlibat dalam perdebatan yang cukup sengit atau berkepanjangan. Bentuk bendanya adalah 論争（ろんそう／perdebatan; sengketa pendapat）."
           },
           {
-            "title": "流行",
-            "text": "流行（りゅうこう）berarti tren atau sesuatu yang sedang populer. Ungkapan 流行（りゅうこう／menjadi populer; menjadi tren）している berarti sedang menjadi tren."
+            "title": "流行する",
+            "text": "流行する（りゅうこうする） berarti menjadi populer atau menjadi tren. Bentuk 流行している（りゅうこうしている） menyatakan sesuatu yang sedang populer."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Mengucapkan hinaan atau membicarakan keburukan orang",
-            "formula": "[Pelaku] は + [Orang yang dibicarakan] の + 悪口（わるぐち／hinaan atau keburukan seseorang）を + 言う（いう／mengatakan）。",
-            "explanation": "の menghubungkan orang yang dibicarakan dengan hinaan tentang dirinya. を menandai hal yang diucapkan. 言う（いう／mengatakan） menjadi kata kerja utama. Ungkapan 悪口（わるぐち／hinaan atau keburukan seseorang）を言う（いう／mengatakan） berarti mengatakan hal buruk tentang seseorang.",
+            "formula": "[Pelaku] は + [Orang yang dibicarakan] の + 悪口（わるくち／hinaan atau keburukan seseorang）を + 言う（いう／mengatakan）。",
+            "explanation": "の menghubungkan orang yang dibicarakan dengan hinaan tentang dirinya. を menandai hal yang diucapkan. 言う（いう／mengatakan） menjadi kata kerja utama. Ungkapan 悪口を言う berarti mengatakan hal buruk tentang seseorang.",
             "sourcePhrase": "悪口を言う"
+          },
+          {
+            "title": "Menyatakan seseorang terlibat dalam perdebatan",
+            "formula": "[Pihak yang berdebat] は + [Topik] について + 論争する（ろんそうする／berdebat）。",
+            "explanation": "は memperkenalkan pihak yang berdebat. について menandai topik perdebatan. 論争する（ろんそうする） adalah kata kerja yang menyatakan tindakan berdebat atau bersengketa karena perbedaan pendapat.",
+            "sourcePhrase": "専門家が論争する"
           }
         ]
       }
