@@ -8608,148 +8608,12 @@
     "bab": 26,
     "vocab": [
       {
-        "kanji": "見ます",
+        "kanji": "診ます",
         "kana": "みます",
         "romaji": "mimasu",
-        "meaning": "melihat",
-        "imageQuery": "look",
-        "imageUrl": "https://loremflickr.com/400/300/look"
-      },
-      {
-        "kanji": "聞きます",
-        "kana": "ききます",
-        "romaji": "kikimasu",
-        "meaning": "mendengar/bertanya",
-        "imageQuery": "listen",
-        "imageUrl": "https://loremflickr.com/400/300/listen"
-      },
-      {
-        "kanji": "話します",
-        "kana": "はなします",
-        "romaji": "hanashimasu",
-        "meaning": "berbicara",
-        "imageQuery": "speak",
-        "imageUrl": "https://loremflickr.com/400/300/speak"
-      },
-      {
-        "kanji": "調べます",
-        "kana": "しらべます",
-        "romaji": "shirabemasu",
-        "meaning": "memeriksa/menyelidiki",
-        "imageQuery": "investigate",
-        "imageUrl": "https://loremflickr.com/400/300/investigate"
-      },
-      {
-        "kanji": "直します",
-        "kana": "なおします",
-        "romaji": "naoshimasu",
-        "meaning": "memperbaiki",
-        "imageQuery": "fix",
-        "imageUrl": "https://loremflickr.com/400/300/fix"
-      },
-      {
-        "kanji": "熱",
-        "kana": "ねつ",
-        "romaji": "netsu",
-        "meaning": "demam",
-        "imageQuery": "fever",
-        "imageUrl": "https://loremflickr.com/400/300/fever"
-      },
-      {
-        "kanji": "病気",
-        "kana": "びょうき",
-        "romaji": "byouki",
-        "meaning": "penyakit",
-        "imageQuery": "illness",
-        "imageUrl": "https://loremflickr.com/400/300/illness"
-      },
-      {
-        "kanji": "薬",
-        "kana": "くすり",
-        "romaji": "kusuri",
-        "meaning": "obat",
-        "imageQuery": "medicine",
-        "imageUrl": "https://loremflickr.com/400/300/medicine"
-      },
-      {
-        "kanji": "入院します",
-        "kana": "にゅういんします",
-        "romaji": "nyuuinshimasu",
-        "meaning": "masuk rumah sakit",
-        "imageQuery": "hospitalized",
-        "imageUrl": "https://loremflickr.com/400/300/hospital"
-      },
-      {
-        "kanji": "退院します",
-        "kana": "たいいんします",
-        "romaji": "taiinshimasu",
-        "meaning": "keluar rumah sakit",
-        "imageQuery": "discharged",
-        "imageUrl": "https://loremflickr.com/400/300/hospital"
-      },
-      {
-        "kanji": "忘れ物",
-        "kana": "わすれもの",
-        "romaji": "wasuremono",
-        "meaning": "barang tertinggal",
-        "imageQuery": "lost item",
-        "imageUrl": "https://loremflickr.com/400/300/lost"
-      },
-      {
-        "kanji": "届きます",
-        "kana": "とどきます",
-        "romaji": "todokimasu",
-        "meaning": "sampai/terkirim",
-        "imageQuery": "deliver",
-        "imageUrl": "https://loremflickr.com/400/300/deliver"
-      },
-      {
-        "kanji": "警察",
-        "kana": "けいさつ",
-        "romaji": "keisatsu",
-        "meaning": "polisi",
-        "imageQuery": "police",
-        "imageUrl": "https://loremflickr.com/400/300/police"
-      },
-      {
-        "kanji": "交番",
-        "kana": "こうばん",
-        "romaji": "kouban",
-        "meaning": "pos polisi",
-        "imageQuery": "police box",
-        "imageUrl": "https://loremflickr.com/400/300/police"
-      },
-      {
-        "kanji": "事故",
-        "kana": "じこ",
-        "romaji": "jiko",
-        "meaning": "kecelakaan",
-        "imageQuery": "accident",
-        "imageUrl": "https://loremflickr.com/400/300/accident"
-      },
-      {
-        "kanji": "怪我",
-        "kana": "けが",
-        "romaji": "kega",
-        "meaning": "luka/cedera",
-        "imageQuery": "injury",
-        "imageUrl": "https://loremflickr.com/400/300/injury"
-      },
-      {
-        "kanji": "どうしたんですか",
-        "kana": "どうしたんですか",
-        "romaji": "doushitandesuka",
-        "meaning": "ada apa?/kenapa?",
-        "imageQuery": "what happened",
-        "imageUrl": "https://loremflickr.com/400/300/what"
-      },
-      {
-        "kanji": "説明",
-        "kana": "せつめい",
-        "romaji": "setsumei",
-        "meaning": "penjelasan",
-        "imageQuery": "explanation",
-        "imageUrl": "https://loremflickr.com/400/300/explanation"
+        "meaning": "memeriksa kondisi pasien (oleh dokter)",
+        "imageQuery": "doctor examination",
+        "imageUrl": "https://loremflickr.com/400/300/doctor"
       },
       {
         "kanji": "探します",
@@ -8766,22 +8630,6 @@
         "meaning": "mencari atau menelusuri",
         "imageQuery": "search",
         "imageUrl": "https://loremflickr.com/400/300/search"
-      },
-      {
-        "kanji": "遅れます",
-        "kana": "おくれます",
-        "romaji": "okuremasu",
-        "meaning": "terlambat",
-        "imageQuery": "be late",
-        "imageUrl": "https://loremflickr.com/400/300/be-late"
-      },
-      {
-        "kanji": "間に合います",
-        "kana": "まにあいます",
-        "romaji": "maniaimasu",
-        "meaning": "sempat; tiba tepat waktu",
-        "imageQuery": "be in time",
-        "imageUrl": "https://loremflickr.com/400/300/be-in-time"
       },
       {
         "kanji": "やります",
@@ -8816,36 +8664,12 @@
         "imageUrl": "https://loremflickr.com/400/300/feel-well"
       },
       {
-        "kanji": "新聞社",
-        "kana": "しんぶんしゃ",
-        "romaji": "shinbunsha",
-        "meaning": "perusahaan surat kabar",
-        "imageQuery": "newspaper publishing company",
-        "imageUrl": "https://loremflickr.com/400/300/newspaper-publishing-company"
-      },
-      {
-        "kanji": "運動会",
-        "kana": "うんどうかい",
-        "romaji": "undoukai",
-        "meaning": "hari olahraga; acara olahraga sekolah",
-        "imageQuery": "sports day",
-        "imageUrl": "https://loremflickr.com/400/300/sports-day"
-      },
-      {
-        "kanji": "場所",
-        "kana": "ばしょ",
-        "romaji": "basho",
-        "meaning": "tempat; lokasi",
-        "imageQuery": "place",
-        "imageUrl": "https://loremflickr.com/400/300/place"
-      },
-      {
-        "kanji": "ボランティア",
-        "kana": "ボランティア",
-        "romaji": "borantia",
-        "meaning": "relawan; sukarelawan",
-        "imageQuery": "volunteer",
-        "imageUrl": "https://loremflickr.com/400/300/volunteer"
+        "kanji": "気分が悪い",
+        "kana": "きぶんがわるい",
+        "romaji": "kibungawarui",
+        "meaning": "merasa tidak enak badan",
+        "imageQuery": "feel ill",
+        "imageUrl": "https://loremflickr.com/400/300/feel-ill"
       },
       {
         "kanji": "今度",
@@ -8870,30 +8694,6 @@
         "meaning": "secara langsung",
         "imageQuery": "directly",
         "imageUrl": "https://loremflickr.com/400/300/directly"
-      },
-      {
-        "kanji": "財布",
-        "kana": "さいふ",
-        "romaji": "saifu",
-        "meaning": "dompet",
-        "imageQuery": "wallet",
-        "imageUrl": "https://loremflickr.com/400/300/wallet"
-      },
-      {
-        "kanji": "気分が悪い",
-        "kana": "きぶんがわるい",
-        "romaji": "kibungawarui",
-        "meaning": "merasa tidak enak badan",
-        "imageQuery": "feel ill",
-        "imageUrl": "https://loremflickr.com/400/300/feel-ill"
-      },
-      {
-        "kanji": "～弁",
-        "kana": "～べん",
-        "romaji": "～ben",
-        "meaning": "dialek ~",
-        "imageQuery": "~ dialect",
-        "imageUrl": "https://loremflickr.com/400/300/dialect"
       },
       {
         "kanji": "いつでも",
@@ -8936,14 +8736,6 @@
         "imageUrl": "https://loremflickr.com/400/300/like-this"
       },
       {
-        "kanji": "片づきます",
-        "kana": "かたづきます",
-        "romaji": "katazukimasu",
-        "meaning": "menjadi rapi; beres",
-        "imageQuery": "clean up [one's room]",
-        "imageUrl": "https://loremflickr.com/400/300/clean-up-one-s-room"
-      },
-      {
         "kanji": "そんな～",
         "kana": "そんな～",
         "romaji": "sonna～",
@@ -8958,6 +8750,14 @@
         "meaning": "~ seperti itu (jauh dari pembicara dan lawan bicara)",
         "imageQuery": "~ like that",
         "imageUrl": "https://loremflickr.com/400/300/like-that"
+      },
+      {
+        "kanji": "片づきます",
+        "kana": "かたづきます",
+        "romaji": "katazukimasu",
+        "meaning": "menjadi rapi; beres",
+        "imageQuery": "clean up [one's room]",
+        "imageUrl": "https://loremflickr.com/400/300/clean-up-one-s-room"
       },
       {
         "kanji": "ごみ",
@@ -9032,60 +8832,12 @@
         "imageUrl": "https://loremflickr.com/400/300/company"
       },
       {
-        "kanji": "連絡します",
-        "kana": "れんらくします",
-        "romaji": "renrakushimasu",
-        "meaning": "menghubungi; memberi kabar",
-        "imageQuery": "contact",
-        "imageUrl": "https://loremflickr.com/400/300/contact"
-      },
-      {
-        "kanji": "困ったなあ。",
-        "kana": "こまったなあ。",
-        "romaji": "komatta naa.",
-        "meaning": "aduh, bagaimana ini?",
-        "imageQuery": "What shall I do?",
-        "imageUrl": "https://loremflickr.com/400/300/what-shall-i-do"
-      },
-      {
-        "kanji": "盆踊り",
-        "kana": "ぼんおどり",
-        "romaji": "bon'odori",
-        "meaning": "tarian Bon; tarian festival musim panas",
-        "imageQuery": "Bon festival dance",
-        "imageUrl": "https://loremflickr.com/400/300/bon-festival-dance"
-      },
-      {
         "kanji": "拾います",
         "kana": "ひろいます",
         "romaji": "hiroimasu",
         "meaning": "memungut; mengambil",
         "imageQuery": "pick up",
         "imageUrl": "https://loremflickr.com/400/300/pick-up"
-      },
-      {
-        "kanji": "平日",
-        "kana": "へいじつ",
-        "romaji": "heijitsu",
-        "meaning": "hari kerja",
-        "imageQuery": "weekday",
-        "imageUrl": "https://loremflickr.com/400/300/weekday"
-      },
-      {
-        "kanji": "フリーマーケット",
-        "kana": "フリーマーケット",
-        "romaji": "furiimaaketto",
-        "meaning": "pasar loak",
-        "imageQuery": "flea market",
-        "imageUrl": "https://loremflickr.com/400/300/flea-market"
-      },
-      {
-        "kanji": "国会議事堂",
-        "kana": "こっかいぎじどう",
-        "romaji": "kokkaigijidou",
-        "meaning": "gedung parlemen Jepang",
-        "imageQuery": "the Diet Building",
-        "imageUrl": "https://loremflickr.com/400/300/the-diet-building"
       },
       {
         "kanji": "燃えるごみ",
