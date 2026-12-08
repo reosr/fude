@@ -804,7 +804,7 @@
     "bab": 2,
     "level": "N3",
     "title": "N3 Bunpou 2: Kesan, Sebab-Akibat, dan Urutan Kejadian",
-    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. Pola ～おきに menyatakan interval berulang dan perlu dibedakan dari ～ごとに serta ～たびに. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br>Perhatikan bahwa につれて menekankan perubahan bertahap yang saling berkaitan, sedangkan とともに juga dapat berarti “bersama dengan” atau “pada saat yang sama”.",
+    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. ～一方だ menyatakan perubahan yang terus bergerak ke satu arah; bedakan dari ～一方で di Bab 3 yang menunjukkan sisi atau keadaan lain. Pola ～おきに menyatakan interval berulang dan perlu dibedakan dari ～ごとに serta ～たびに. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br>Perhatikan bahwa につれて menekankan perubahan bertahap yang saling berkaitan, sedangkan とともに juga dapat berarti “bersama dengan” atau “pada saat yang sama”.",
     "grammar": [
       {
         "level": "N3",
@@ -1158,6 +1158,45 @@
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>するにつれて、<ruby>漢字<rt>かんじ</rt></ruby>の<ruby>面白<rt>おもしろ</rt></ruby>さが<ruby>分<rt>わ</rt></ruby>かってきた。",
             "id": "Seiring belajar bahasa Jepang, saya mulai memahami menariknya kanji."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus (verba perubahan) + 一方だ — terus semakin ...; makin lama makin ...",
+        "formula": "<b>Verba perubahan:</b> [Kata Kerja bentuk kamus] + 一方だ。<br><b>Adjektiva-い:</b> [bentuk くなる] + 一方だ。<br><b>Adjektiva-な／Kata Benda:</b> [になる] + 一方だ。<br>Contoh: 増える一方だ／高くなる一方だ／不便になる一方だ。",
+        "meaning": "terus semakin ...; makin lama makin ...; terus bergerak ke satu arah",
+        "explanation": "～一方だ menyatakan bahwa suatu perubahan terus berlangsung ke satu arah dan semakin berkembang tanpa tanda akan berhenti atau berbalik. Biasanya digunakan dengan verba yang menunjukkan perubahan, seperti 増える、減る、上がる、下がる、悪くなる, atau dengan bentuk くなる／になる.",
+        "nuance": "Menyoroti tren yang berlanjut dan semakin kuat. Sering digunakan saat menjelaskan perubahan jumlah, harga, keadaan, atau kondisi sosial.",
+        "memo": "人口が減る一方だ = jumlah penduduk terus menurun; 物価が上がる一方だ = harga barang terus naik. Pola ini tidak dipakai untuk tindakan biasa tanpa makna perubahan, seperti *食べる一方だ dalam arti 'terus makan'.",
+        "register": "Netral hingga formal; umum dalam laporan, berita, dan penjelasan tren.",
+        "compare": [
+          {
+            "with": "～一方で",
+            "diff": "～一方だ menyatakan perubahan yang terus meningkat/menurun dalam satu arah. ～一方で menghubungkan dua sisi, keadaan, atau tindakan yang berdampingan/berlawanan."
+          },
+          {
+            "with": "～につれて",
+            "diff": "～につれて menekankan bahwa perubahan A berjalan seiring dengan perubahan B. ～一方だ menekankan satu tren yang terus bergerak ke satu arah."
+          }
+        ],
+        "mistakes": [
+          "Gunakan terutama dengan verba yang menunjukkan perubahan seperti 増える、減る、上がる、下がる, atau bentuk くなる／になる.",
+          "Jangan tertukar dengan ～一方で yang menyatakan sisi lain atau kontras.",
+          "Jangan gunakan verba tindakan biasa tanpa makna perubahan untuk menyatakan tren satu arah."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>に<ruby>来<rt>く</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は<ruby>年々<rt>ねんねん</rt></ruby><ruby>増<rt>ふ</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>です。",
+            "id": "Orang yang datang ke kota ini terus bertambah dari tahun ke tahun."
+          },
+          {
+            "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>物価<rt>ぶっか</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がる<ruby>一方<rt>いっぽう</rt></ruby>だ。",
+            "id": "Belakangan ini, harga barang terus naik."
+          },
+          {
+            "kanji": "<ruby>交通<rt>こうつう</rt></ruby>の<ruby>便<rt>べん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなり、<ruby>生活<rt>せいかつ</rt></ruby>は<ruby>不便<rt>ふべん</rt></ruby>になる<ruby>一方<rt>いっぽう</rt></ruby>です。",
+            "id": "Akses transportasi semakin memburuk dan kehidupan semakin tidak praktis."
           }
         ]
       },
@@ -3846,7 +3885,7 @@
     "bab": 4,
     "level": "N3",
     "title": "N3 Bunpou 4: Kesimpulan, Batasan, dan Hubungan Waktu",
-    "tips": "Bab ini memperdalam <b>kesimpulan dan penyangkalan</b> (わけだ, わけがない, とは限らない, わけではない), <b>tanggung jawab dan batasan tindakan</b> (わけにはいかない, ことはない, ない限り, からでないと), serta <b>hubungan waktu dan kejadian</b> (たとたん, 最中に, 際に, 次第). ～際に merupakan ungkapan formal untuk menyebut waktu atau kesempatan tertentu. Bab ini juga membahas perbandingan dan standar (に比べて, にしては), batas sejak suatu tindakan (きり), dan penanda bidang/tempat formal (において).<br><br><b>Pemisahan dari N4:</b> ～間／間に sudah diperkenalkan pada N4 Bab 28 sebagai pola dasar rentang waktu. ～次第 di bab ini memakai batang bentuk-ます untuk arti “segera setelah”; bedakan dari kata benda + 次第で／次第だ yang berarti “bergantung pada”.",
+    "tips": "Bab ini memperdalam <b>kesimpulan dan penyangkalan</b> (わけだ, わけがない, とは限らない, わけではない), <b>tanggung jawab dan batasan tindakan</b> (わけにはいかない, ことはない, ない限り, からでないと), serta <b>hubungan waktu dan kejadian serta perkiraan yang didasarkan pada keadaan</b> (たとたん, 最中に, 際に, 次第). ～際に merupakan ungkapan formal untuk menyebut waktu atau kesempatan tertentu. Bab ini juga membahas perbandingan dan standar (に比べて, にしては), batas sejak suatu tindakan (きり), dan penanda bidang/tempat formal (において).<br><br><b>Pemisahan dari N4:</b> ～間／間に sudah diperkenalkan pada N4 Bab 28 sebagai pola dasar rentang waktu. ～次第 di bab ini memakai batang bentuk-ます untuk arti “segera setelah”; bedakan dari kata benda + 次第で／次第だ yang berarti “bergantung pada”.",
     "grammar": [
       {
         "level": "N3",
@@ -3929,6 +3968,49 @@
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>がそんな<ruby>簡単<rt>かんたん</rt></ruby>な<ruby>約束<rt>やくそく</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れるわけがない。",
             "id": "Tidak mungkin dia melupakan janji yang sesederhana itu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + そうにない／そうもない — sepertinya tidak akan ...; tampaknya sulit terjadi",
+        "formula": "[Batang bentuk-ます] + そうにない／そうもない。<br>終わります → 終わりそうにない。<br>直ります → 直りそうもない。<br>Bentuk sopan: ～そうにありません／～そうもありません。",
+        "meaning": "sepertinya tidak akan ...; tampaknya kecil kemungkinan ...; kelihatannya sulit untuk ...",
+        "explanation": "～そうにない／～そうもない digunakan ketika pembicara menilai bahwa suatu tindakan atau perubahan kemungkinan besar tidak akan terjadi, berdasarkan keadaan yang sedang terlihat. Pola ini dibentuk dari batang bentuk-ます, bukan dari bentuk negatif kata kerja. ～そうもない sering terasa sedikit lebih kuat daripada ～そうにない.",
+        "nuance": "Ini adalah perkiraan pembicara berdasarkan situasi yang diamati, bukan informasi yang didengar dari orang lain. Pola ini tidak menyatakan bahwa sesuatu mustahil secara mutlak.",
+        "memo": "雨はやみそうにない = sepertinya hujan tidak akan reda; 今日中には終わりそうもない = tampaknya tidak akan selesai hari ini.",
+        "register": "Netral; digunakan dalam percakapan maupun tulisan.",
+        "compare": [
+          {
+            "with": "～そうだ（様態）",
+            "diff": "～そうだ menyatakan bahwa sesuatu tampak akan terjadi. ～そうにない／～そうもない menyatakan bahwa kejadian itu tampaknya tidak akan terjadi."
+          },
+          {
+            "with": "～そうになる",
+            "diff": "～そうになる berarti suatu kejadian hampir terjadi. ～そうにない berarti kejadian itu tampaknya tidak akan terjadi."
+          },
+          {
+            "with": "～そうだ（伝聞）",
+            "diff": "～そうだ（伝聞） menyampaikan informasi yang didengar. ～そうにない menyatakan penilaian pembicara berdasarkan keadaan yang diamati."
+          }
+        ],
+        "mistakes": [
+          "Gunakan batang bentuk-ます: 終わります → 終わりそうにない, bukan 終わるそうにない.",
+          "Jangan gunakan bentuk negatif biasa sebelum そうにない: 終わらないそうにない bukan bentuk yang dimaksud.",
+          "Jangan samakan ～そうにない dengan ～そうになる; maknanya berbeda."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>雨<rt>あめ</rt></ruby>は、しばらくやみそうにありません。",
+            "id": "Sepertinya hujan ini tidak akan reda dalam waktu dekat."
+          },
+          {
+            "kanji": "<ruby>仕事<rt>しごと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて、<ruby>今日中<rt>きょうじゅう</rt></ruby>には<ruby>終<rt>お</rt></ruby>わりそうもない。",
+            "id": "Pekerjaannya banyak sekali, sepertinya tidak akan selesai hari ini."
+          },
+          {
+            "kanji": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しくて、すぐには<ruby>解<rt>と</rt></ruby>けそうにありません。",
+            "id": "Soal ini sulit, sepertinya tidak akan bisa diselesaikan dengan cepat."
           }
         ]
       },
@@ -6575,6 +6657,46 @@
           {
             "kanji": "<ruby>証拠<rt>しょうこ</rt></ruby>がない<ruby>以上<rt>いじょう</rt></ruby>、それが<ruby>事実<rt>じじつ</rt></ruby>かどうか<ruby>確<rt>たし</rt></ruby>かめようがない。",
             "id": "Karena tidak ada bukti, tidak ada cara untuk memastikan apakah hal itu benar."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ない (ない diganti ず) + に — tanpa melakukan ...; dengan tidak ...",
+        "formula": "[Kata Kerja bentuk-ない, ganti ない menjadi ず] + に。<br>食べない → 食べずに。<br>行かない → 行かずに。<br><b>Pengecualian:</b> する → せずに；来る（くる）→ 来ずに（こずに）。",
+        "meaning": "tanpa melakukan ...; dengan tidak ...",
+        "explanation": "～ずに menyatakan bahwa suatu tindakan tidak dilakukan sebelum atau ketika tindakan lain terjadi. Pola ini merupakan bentuk yang lebih ringkas dan cenderung lebih formal/tertulis daripada ～ないで, tetapi maknanya sering sama. Biasanya dua tindakan dilakukan oleh subjek yang sama.",
+        "nuance": "Memberi kesan lebih tertulis atau formal dibandingkan ～ないで. Dapat digunakan dalam penjelasan, narasi, instruksi, dan percakapan yang netral.",
+        "memo": "朝ご飯を食べずに出かけた = pergi tanpa sarapan. Ingat bentuk khusus する → せずに dan 来る → 来ずに（こずに）.",
+        "register": "Netral hingga formal; lebih sering terlihat dalam tulisan daripada ないで.",
+        "compare": [
+          {
+            "with": "～ないで",
+            "diff": "Keduanya sering berarti 'tanpa melakukan'. ～ないで lebih umum dalam percakapan; ～ずに lebih ringkas dan cenderung formal/tertulis."
+          },
+          {
+            "with": "～ずにはいられない",
+            "diff": "～ずに hanya menyatakan bahwa suatu tindakan tidak dilakukan. ～ずにはいられない adalah pola tetap yang berarti 'tidak bisa menahan diri untuk melakukan sesuatu'."
+          }
+        ],
+        "mistakes": [
+          "Jangan lupa menghapus ない dan menggantinya dengan ず: 食べない → 食べずに.",
+          "する menjadi せずに, bukan しずに.",
+          "来る menjadi 来ずに（こずに）.",
+          "Jangan samakan ～ずに dengan ～ずにはいられない; fungsi dan maknanya berbeda."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べずに、<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+            "id": "Saya pergi ke sekolah tanpa sarapan."
+          },
+          {
+            "kanji": "<ruby>辞書<rt>じしょ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>わずに、この<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みました。",
+            "id": "Saya membaca teks ini tanpa menggunakan kamus."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わずに<ruby>帰<rt>かえ</rt></ruby>ってしまった。",
+            "id": "Dia pulang tanpa mengatakan apa pun."
           }
         ]
       },
