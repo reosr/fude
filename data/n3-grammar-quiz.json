@@ -6894,6 +6894,221 @@
       {
         "id": "b82-v1",
         "type": "vocab",
+        "question": "Pilih kata yang berarti sarana atau jaringan transportasi umum.",
+        "sentence": "電車やバスなどの（ ___ ）が発達している町は、移動しやすいです。",
+        "answer": "交通機関",
+        "options": [
+          "交通機関",
+          "交通手段",
+          "交通費",
+          "交通整理"
+        ],
+        "explanation": "交通機関（こうつうきかん）berarti sarana atau jaringan transportasi, seperti kereta, bus, dan pesawat."
+      },
+      {
+        "id": "b82-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti cara atau sarana untuk bepergian.",
+        "sentence": "駅まで行く（ ___ ）として、自転車を使っています。",
+        "answer": "交通手段",
+        "options": [
+          "交通手段",
+          "交通事故",
+          "交通規則",
+          "交通機関"
+        ],
+        "explanation": "交通手段（こうつうしゅだん）berarti cara atau sarana yang digunakan untuk bepergian."
+      },
+      {
+        "id": "b82-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti biaya transportasi.",
+        "sentence": "会社に通うための（ ___ ）は、毎月自分で払っています。",
+        "answer": "交通費",
+        "options": [
+          "交通費",
+          "交通整理",
+          "交通規則",
+          "定期券"
+        ],
+        "explanation": "交通費（こうつうひ）berarti biaya yang diperlukan untuk perjalanan atau transportasi."
+      },
+      {
+        "id": "b82-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kecelakaan lalu lintas.",
+        "sentence": "大きな（ ___ ）があったため、道路がしばらく通れませんでした。",
+        "answer": "交通事故",
+        "options": [
+          "交通事故",
+          "渋滞",
+          "通行止め",
+          "乗り換え"
+        ],
+        "explanation": "交通事故（こうつうじこ）berarti kecelakaan yang terjadi dalam lalu lintas."
+      },
+      {
+        "id": "b82-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti peraturan lalu lintas.",
+        "sentence": "安全のために、みんなが（ ___ ）を守らなければなりません。",
+        "answer": "交通規則",
+        "options": [
+          "交通規則",
+          "交通整理",
+          "交通手段",
+          "交通費"
+        ],
+        "explanation": "交通規則（こうつうきそく）berarti aturan yang mengatur keselamatan dan ketertiban lalu lintas."
+      },
+      {
+        "id": "b82-v6",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti melakukan perjalanan rutin ke tempat kerja.",
+        "sentence": "毎朝、電車で会社に（ ___ ）います。",
+        "answer": "通勤して",
+        "options": [
+          "通勤して",
+          "運行して",
+          "運休して",
+          "遅延して"
+        ],
+        "explanation": "通勤する（つうきんする）berarti melakukan perjalanan rutin dari rumah ke tempat kerja dan sebaliknya."
+      },
+      {
+        "id": "b82-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pengemudi atau sopir.",
+        "sentence": "このバスの（ ___ ）は、安全運転を心がけています。",
+        "answer": "運転手",
+        "options": [
+          "運転手",
+          "車掌",
+          "乗客",
+          "添乗員"
+        ],
+        "explanation": "運転手（うんてんしゅ）adalah orang yang mengemudikan kendaraan."
+      },
+      {
+        "id": "b82-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti surat izin mengemudi.",
+        "sentence": "車を運転する前に、（ ___ ）を取る必要があります。",
+        "answer": "運転免許",
+        "options": [
+          "運転免許",
+          "乗車券",
+          "定期券",
+          "回数券"
+        ],
+        "explanation": "運転免許（うんてんめんきょ）berarti izin resmi untuk mengemudikan kendaraan."
+      },
+      {
+        "id": "b82-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tiket perjalanan berlangganan untuk jangka waktu tertentu.",
+        "sentence": "毎日同じ区間を利用するので、（ ___ ）を買いました。",
+        "answer": "定期券",
+        "options": [
+          "定期券",
+          "回数券",
+          "乗車券",
+          "運転免許"
+        ],
+        "explanation": "定期券（ていきけん）adalah tiket atau kartu perjalanan yang berlaku untuk periode tertentu."
+      },
+      {
+        "id": "b82-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tiket untuk beberapa kali perjalanan.",
+        "sentence": "このバスでは、十回分の（ ___ ）を買うと少し安くなります。",
+        "answer": "回数券",
+        "options": [
+          "回数券",
+          "定期券",
+          "片道",
+          "往復"
+        ],
+        "explanation": "回数券（かいすうけん）adalah kumpulan tiket yang dapat digunakan untuk beberapa kali perjalanan."
+      },
+      {
+        "id": "b82-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perjalanan satu arah.",
+        "sentence": "帰りの切符は必要ないので、（ ___ ）だけ買いました。",
+        "answer": "片道",
+        "options": [
+          "片道",
+          "往復",
+          "乗り換え",
+          "始発"
+        ],
+        "explanation": "片道（かたみち）berarti perjalanan satu arah, bukan pulang-pergi."
+      },
+      {
+        "id": "b82-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perjalanan pulang-pergi.",
+        "sentence": "東京から大阪までの（ ___ ）切符を予約しました。",
+        "answer": "往復",
+        "options": [
+          "往復",
+          "片道",
+          "終電",
+          "始発"
+        ],
+        "explanation": "往復（おうふく）berarti perjalanan pergi dan kembali atau pulang-pergi."
+      },
+      {
+        "id": "b82-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti perpindahan kendaraan atau jalur saat melanjutkan perjalanan.",
+        "sentence": "目的地へ行くには、途中で一度（ ___ ）が必要です。",
+        "answer": "乗り換え",
+        "options": [
+          "乗り換え",
+          "乗り過ごし",
+          "乗り遅れ",
+          "通勤"
+        ],
+        "explanation": "乗り換え（のりかえ）berarti berpindah dari satu kendaraan atau jalur ke kendaraan atau jalur lain."
+      },
+      {
+        "id": "b82-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti melewati stasiun atau halte tujuan karena tidak turun.",
+        "sentence": "本を読んでいて、降りる駅を（ ___ ）しまいました。",
+        "answer": "乗り過ごして",
+        "options": [
+          "乗り過ごして",
+          "乗り遅れて",
+          "乗り換えて",
+          "通勤して"
+        ],
+        "explanation": "乗り過ごす（のりすごす）berarti tidak turun di tujuan dan akhirnya melewati stasiun atau halte yang seharusnya."
+      },
+      {
+        "id": "b82-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kemacetan lalu lintas.",
+        "sentence": "事故の影響で道路に長い（ ___ ）が発生しました。",
+        "answer": "渋滞",
+        "options": [
+          "渋滞",
+          "遅延",
+          "運休",
+          "通行止め"
+        ],
+        "explanation": "渋滞（じゅうたい）berarti kemacetan, yaitu kondisi ketika kendaraan bergerak sangat lambat atau berhenti karena kepadatan."
+      }
+    ]
+  },
+  {
+    "bab": 87,
+    "questions": [
+      {
+        "id": "b87-v1",
+        "type": "vocab",
         "question": "Pilih kata yang berarti bahan pangan atau bahan untuk memasak.",
         "sentence": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>必要<rt>ひつよう</rt></ruby>な（ ___ ）を<ruby>準備<rt>じゅんび</rt></ruby>します。",
         "answer": "食材",
@@ -6906,7 +7121,7 @@
         "explanation": "<ruby>食材<rt>しょくざい</rt></ruby> berarti bahan pangan atau bahan yang digunakan untuk membuat masakan."
       },
       {
-        "id": "b82-v2",
+        "id": "b87-v2",
         "type": "vocab",
         "question": "Pilih kata yang berarti bumbu atau bahan penyedap.",
         "sentence": "しょうゆやみそなどの（ ___ ）を<ruby>使<rt>つか</rt></ruby>って、<ruby>料理<rt>りょうり</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>えます。",
@@ -6920,7 +7135,7 @@
         "explanation": "<ruby>調味料<rt>ちょうみりょう</rt></ruby> berarti bahan penyedap atau bumbu untuk memberi rasa."
       },
       {
-        "id": "b82-v3",
+        "id": "b87-v3",
         "type": "vocab",
         "question": "Pilih kata yang berarti rempah atau bumbu beraroma kuat.",
         "sentence": "カレーに<ruby>独特<rt>どくとく</rt></ruby>の<ruby>香<rt>かお</rt></ruby>りを<ruby>加<rt>くわ</rt></ruby>えるため、さまざまな（ ___ ）を<ruby>入<rt>い</rt></ruby>れます。",
@@ -6934,7 +7149,7 @@
         "explanation": "<ruby>香辛料<rt>こうしんりょう</rt></ruby> berarti rempah atau bumbu yang memberi aroma dan rasa khas."
       },
       {
-        "id": "b82-v4",
+        "id": "b87-v4",
         "type": "vocab",
         "question": "Pilih kata yang berarti produk yang dihasilkan di dalam negeri.",
         "sentence": "この<ruby>店<rt>みせ</rt></ruby>では（ ___ ）の<ruby>野菜<rt>やさい</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>販売<rt>はんばい</rt></ruby>しています。",
@@ -6948,7 +7163,7 @@
         "explanation": "<ruby>国産<rt>こくさん</rt></ruby> berarti produk yang dihasilkan di dalam negeri."
       },
       {
-        "id": "b82-v5",
+        "id": "b87-v5",
         "type": "vocab",
         "question": "Pilih kata yang berarti makanan yang telah melalui proses pengolahan.",
         "sentence": "<ruby>長<rt>なが</rt></ruby>く<ruby>保存<rt>ほぞん</rt></ruby>できるように<ruby>作<rt>つく</rt></ruby>られた（ ___ ）を<ruby>買<rt>か</rt></ruby>いました。",
@@ -6962,7 +7177,7 @@
         "explanation": "<ruby>加工食品<rt>かこうしょくひん</rt></ruby> berarti makanan yang telah melalui proses pengolahan."
       },
       {
-        "id": "b82-v6",
+        "id": "b87-v6",
         "type": "vocab",
         "question": "Pilih kata yang berarti makanan beku.",
         "sentence": "<ruby>簡単<rt>かんたん</rt></ruby>に<ruby>調理<rt>ちょうり</rt></ruby>できる（ ___ ）を<ruby>冷凍庫<rt>れいとうこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れておきます。",
@@ -6976,7 +7191,7 @@
         "explanation": "<ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby> berarti makanan yang disimpan dalam keadaan beku."
       },
       {
-        "id": "b82-v7",
+        "id": "b87-v7",
         "type": "vocab",
         "question": "Pilih istilah untuk tanggal ketika kualitas makanan diperkirakan tetap baik.",
         "sentence": "お<ruby>菓子<rt>かし</rt></ruby>の（ ___ ）は、<ruby>袋<rt>ふくろ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>に<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
@@ -6990,7 +7205,7 @@
         "explanation": "<ruby>賞味期限<rt>しょうみきげん</rt></ruby> adalah tanggal baik dikonsumsi atau batas kualitas terbaik yang diharapkan."
       },
       {
-        "id": "b82-v8",
+        "id": "b87-v8",
         "type": "vocab",
         "question": "Pilih istilah untuk batas waktu konsumsi makanan yang cepat mengalami penurunan kualitas.",
         "sentence": "お<ruby>弁当<rt>べんとう</rt></ruby>などの<ruby>食品<rt>しょくひん</rt></ruby>には、（ ___ ）が<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
@@ -7004,7 +7219,7 @@
         "explanation": "<ruby>消費期限<rt>しょうひきげん</rt></ruby> menunjukkan batas waktu konsumsi untuk makanan yang mudah mengalami penurunan kualitas."
       },
       {
-        "id": "b82-v9",
+        "id": "b87-v9",
         "type": "vocab",
         "question": "Pilih istilah yang berarti bahan tambahan pangan.",
         "sentence": "<ruby>食品<rt>しょくひん</rt></ruby>の（ ___ ）は、<ruby>原材料<rt>げんざいりょう</rt></ruby>などと<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>表示<rt>ひょうじ</rt></ruby>されます。",
@@ -7018,7 +7233,7 @@
         "explanation": "<ruby>食品添加物<rt>しょくひんてんかぶつ</rt></ruby> adalah bahan yang ditambahkan untuk tujuan tertentu dalam pengolahan makanan."
       },
       {
-        "id": "b82-v10",
+        "id": "b87-v10",
         "type": "vocab",
         "question": "Pilih kata yang berarti zat gizi atau unsur nutrisi.",
         "sentence": "<ruby>体<rt>からだ</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>な（ ___ ）について、<ruby>食品<rt>しょくひん</rt></ruby>の<ruby>表示<rt>ひょうじ</rt></ruby>で<ruby>調<rt>しら</rt></ruby>べました。",
@@ -7032,7 +7247,7 @@
         "explanation": "<ruby>栄養素<rt>えいようそ</rt></ruby> berarti zat gizi atau unsur nutrisi yang terkandung dalam makanan."
       },
       {
-        "id": "b82-v11",
+        "id": "b87-v11",
         "type": "vocab",
         "question": "Pilih kata yang berarti karbohidrat.",
         "sentence": "ご<ruby>飯<rt>はん</rt></ruby>やパンには、（ ___ ）が<ruby>多<rt>おお</rt></ruby>く<ruby>含<rt>ふく</rt></ruby>まれています。",
@@ -7046,7 +7261,7 @@
         "explanation": "<ruby>炭水化物<rt>たんすいかぶつ</rt></ruby> berarti karbohidrat."
       },
       {
-        "id": "b82-v12",
+        "id": "b87-v12",
         "type": "vocab",
         "question": "Pilih kata yang berarti protein.",
         "sentence": "<ruby>肉<rt>にく</rt></ruby>や<ruby>魚<rt>さかな</rt></ruby>、<ruby>豆類<rt>まめるい</rt></ruby>には、（ ___ ）が<ruby>含<rt>ふく</rt></ruby>まれています。",
@@ -7060,7 +7275,7 @@
         "explanation": "<ruby>たんぱく質<rt>たんぱくしつ</rt></ruby> berarti protein."
       },
       {
-        "id": "b82-v13",
+        "id": "b87-v13",
         "type": "vocab",
         "question": "Pilih kata yang berarti persiapan awal bahan makanan sebelum dimasak.",
         "sentence": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>野菜<rt>やさい</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>ったり<ruby>切<rt>き</rt></ruby>ったりする（ ___ ）をします。",
@@ -7074,7 +7289,7 @@
         "explanation": "<ruby>下ごしらえ<rt>したごしらえ</rt></ruby> berarti persiapan awal, seperti mencuci atau memotong bahan sebelum dimasak."
       },
       {
-        "id": "b82-v14",
+        "id": "b87-v14",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti memasak perlahan dalam cairan untuk waktu cukup lama.",
         "sentence": "<ruby>肉<rt>にく</rt></ruby>を<ruby>柔<rt>やわ</rt></ruby>らかくするために、<ruby>弱火<rt>よわび</rt></ruby>で<ruby>長<rt>なが</rt></ruby>く（ ___ ）。",
@@ -7088,7 +7303,7 @@
         "explanation": "<ruby>煮込む<rt>にこむ</rt></ruby> berarti memasak perlahan dalam cairan selama waktu cukup lama."
       },
       {
-        "id": "b82-v15",
+        "id": "b87-v15",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti menata atau menyajikan makanan di piring.",
         "sentence": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>皿<rt>さら</rt></ruby>に<ruby>美<rt>うつく</rt></ruby>しく（ ___ ）と、<ruby>見<rt>み</rt></ruby>た<ruby>目<rt>め</rt></ruby>もよくなります。",
