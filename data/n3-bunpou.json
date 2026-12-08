@@ -373,12 +373,6 @@
         "meaning": "meningkat; bertambah"
       },
       {
-        "kanji": "機会",
-        "kana": "きかい",
-        "romaji": "kikai",
-        "meaning": "kesempatan; peluang"
-      },
-      {
         "kanji": "変化する",
         "kana": "へんかする",
         "romaji": "henka suru",
@@ -469,16 +463,10 @@
         "meaning": "berkembang; menjadi lebih maju"
       },
       {
-        "kanji": "成績",
-        "kana": "せいせき",
-        "romaji": "seiseki",
-        "meaning": "hasil; nilai; prestasi"
-      },
-      {
         "kanji": "工場",
         "kana": "こうば",
         "romaji": "kouba",
-        "meaning": "pabrik"
+        "meaning": "pabrik kecil; bengkel produksi (bacaan こうば; berbeda dari こうじょう)"
       },
       {
         "kanji": "期待する",
@@ -521,12 +509,6 @@
         "kana": "つぎつぎ",
         "romaji": "tsugitsugi",
         "meaning": "berturut-turut; satu demi satu"
-      },
-      {
-        "kanji": "製品",
-        "kana": "せいひん",
-        "romaji": "seihin",
-        "meaning": "produk; barang hasil produksi"
       },
       {
         "kanji": "達成する",
@@ -1661,12 +1643,6 @@
         "meaning": "menyelesaikan; memecahkan (masalah)"
       },
       {
-        "kanji": "原因",
-        "kana": "げんいん",
-        "romaji": "gen'in",
-        "meaning": "penyebab; sebab"
-      },
-      {
         "kanji": "状態",
         "kana": "じょうたい",
         "romaji": "joutai",
@@ -1871,12 +1847,6 @@
         "meaning": "kekurangan; tidak mencukupi"
       },
       {
-        "kanji": "調子",
-        "kana": "ちょうし",
-        "romaji": "choushi",
-        "meaning": "kondisi; keadaan"
-      },
-      {
         "kanji": "扱う",
         "kana": "あつかう",
         "romaji": "atsukau",
@@ -2001,12 +1971,6 @@
         "kana": "のべる",
         "romaji": "noberu",
         "meaning": "menyatakan; mengutarakan"
-      },
-      {
-        "kanji": "平和",
-        "kana": "へいわ",
-        "romaji": "heiwa",
-        "meaning": "kedamaian; perdamaian"
       },
       {
         "kanji": "迷惑",
@@ -3611,12 +3575,6 @@
         "meaning": "menanggapi; memenuhi; menerima"
       },
       {
-        "kanji": "かなり",
-        "kana": "かなり",
-        "romaji": "kanari",
-        "meaning": "cukup; lumayan; sangat"
-      },
-      {
         "kanji": "記事",
         "kana": "きじ",
         "romaji": "kiji",
@@ -4426,12 +4384,6 @@
         "meaning": "melanjutkan; meneruskan"
       },
       {
-        "kanji": "締め切り",
-        "kana": "しめきり",
-        "romaji": "shimekiri",
-        "meaning": "batas akhir; tenggat"
-      },
-      {
         "kanji": "最初",
         "kana": "さいしょ",
         "romaji": "saisho",
@@ -4588,12 +4540,6 @@
         "meaning": "saat ini; sekarang"
       },
       {
-        "kanji": "先日",
-        "kana": "せんじつ",
-        "romaji": "senjitsu",
-        "meaning": "beberapa hari yang lalu"
-      },
-      {
         "kanji": "永久",
         "kana": "えいきゅう",
         "romaji": "eikyuu",
@@ -4624,12 +4570,6 @@
         "meaning": "waktu luang; ruang kosong"
       },
       {
-        "kanji": "いつか",
-        "kana": "いつか",
-        "romaji": "itsuka",
-        "meaning": "suatu saat; kelak"
-      },
-      {
         "kanji": "一方",
         "kana": "いっぽう",
         "romaji": "ippou",
@@ -4640,12 +4580,6 @@
         "kana": "いまに",
         "romaji": "imani",
         "meaning": "sebentar lagi; pada waktunya"
-      },
-      {
-        "kanji": "今にも",
-        "kana": "いまにも",
-        "romaji": "imanimo",
-        "meaning": "kapan saja; sebentar lagi"
       },
       {
         "kanji": "過去",
@@ -4694,12 +4628,6 @@
         "kana": "そのうち",
         "romaji": "sonouchi",
         "meaning": "nanti; pada waktunya"
-      },
-      {
-        "kanji": "いつでも",
-        "kana": "いつでも",
-        "romaji": "itsudemo",
-        "meaning": "kapan saja; setiap saat"
       },
       {
         "kanji": "頃",
@@ -5214,12 +5142,6 @@
         "meaning": "sasaran; objek"
       },
       {
-        "kanji": "年齢",
-        "kana": "ねんれい",
-        "romaji": "nenrei",
-        "meaning": "usia; umur"
-      },
-      {
         "kanji": "調査する",
         "kana": "ちょうさする",
         "romaji": "chousa suru",
@@ -5242,12 +5164,6 @@
         "kana": "ほうこくする",
         "romaji": "houkoku suru",
         "meaning": "melaporkan"
-      },
-      {
-        "kanji": "式",
-        "kana": "しき",
-        "romaji": "shiki",
-        "meaning": "upacara; seremoni"
       },
       {
         "kanji": "到着する",
@@ -5376,12 +5292,6 @@
         "meaning": "kewajiban"
       },
       {
-        "kanji": "研究する",
-        "kana": "けんきゅうする",
-        "romaji": "kenkyuu suru",
-        "meaning": "meneliti; melakukan penelitian"
-      },
-      {
         "kanji": "出発する",
         "kana": "しゅっぱつする",
         "romaji": "shuppatsu suru",
@@ -5472,12 +5382,6 @@
         "meaning": "anggota komite"
       },
       {
-        "kanji": "会員",
-        "kana": "かいいん",
-        "romaji": "kaiin",
-        "meaning": "anggota; keanggotaan"
-      },
-      {
         "kanji": "会合する",
         "kana": "かいごうする",
         "romaji": "kaigou suru",
@@ -5548,12 +5452,6 @@
         "kana": "ぜんいん",
         "romaji": "zen'in",
         "meaning": "semua anggota; seluruh orang"
-      },
-      {
-        "kanji": "大会",
-        "kana": "たいかい",
-        "romaji": "taikai",
-        "meaning": "pertemuan besar; turnamen"
       },
       {
         "kanji": "活動する",
@@ -6830,12 +6728,6 @@
     ],
     "vocab": [
       {
-        "kanji": "相手",
-        "kana": "あいて",
-        "romaji": "aite",
-        "meaning": "lawan bicara; pasangan; pihak yang terlibat"
-      },
-      {
         "kanji": "合図する",
         "kana": "あいずする",
         "romaji": "aizu suru",
@@ -6938,18 +6830,6 @@
         "meaning": "membereskan; merapikan"
       },
       {
-        "kanji": "興味",
-        "kana": "きょうみ",
-        "romaji": "kyoumi",
-        "meaning": "minat; ketertarikan"
-      },
-      {
-        "kanji": "思い出す",
-        "kana": "おもいだす",
-        "romaji": "omoidasu",
-        "meaning": "mengingat kembali; teringat"
-      },
-      {
         "kanji": "幼い",
         "kana": "おさない",
         "romaji": "osanai",
@@ -6974,12 +6854,6 @@
         "meaning": "teguh; kokoh (misalnya janji atau sikap)"
       },
       {
-        "kanji": "硬い",
-        "kana": "かたい",
-        "romaji": "katai",
-        "meaning": "keras (misalnya benda atau permukaan)"
-      },
-      {
         "kanji": "悔しい",
         "kana": "くやしい",
         "romaji": "kuyashii",
@@ -6990,12 +6864,6 @@
         "kana": "くるしい",
         "romaji": "kurushii",
         "meaning": "sulit; menyakitkan; sesak"
-      },
-      {
-        "kanji": "詳しい",
-        "kana": "くわしい",
-        "romaji": "kuwashii",
-        "meaning": "paham mendalam; terperinci"
       },
       {
         "kanji": "親しい",
@@ -7819,46 +7687,16 @@
     ],
     "vocab": [
       {
-        "kanji": "目的",
-        "kana": "もくてき",
-        "romaji": "mokuteki",
-        "meaning": "tujuan"
-      },
-      {
         "kanji": "確認する",
         "kana": "かくにんする",
         "romaji": "kakunin suru",
         "meaning": "memastikan; mengonfirmasi"
       },
       {
-        "kanji": "方法",
-        "kana": "ほうほう",
-        "romaji": "houhou",
-        "meaning": "metode; cara"
-      },
-      {
-        "kanji": "条件",
-        "kana": "じょうけん",
-        "romaji": "jouken",
-        "meaning": "syarat; kondisi"
-      },
-      {
         "kanji": "証明する",
         "kana": "しょうめいする",
         "romaji": "shoumei suru",
         "meaning": "membuktikan"
-      },
-      {
-        "kanji": "習慣",
-        "kana": "しゅうかん",
-        "romaji": "shuukan",
-        "meaning": "kebiasaan"
-      },
-      {
-        "kanji": "責任",
-        "kana": "せきにん",
-        "romaji": "sekinin",
-        "meaning": "tanggung jawab"
       },
       {
         "kanji": "努力する",
@@ -7903,28 +7741,10 @@
         "meaning": "sebagian; satu bagian"
       },
       {
-        "kanji": "意見",
-        "kana": "いけん",
-        "romaji": "iken",
-        "meaning": "pendapat"
-      },
-      {
         "kanji": "行動する",
         "kana": "こうどうする",
         "romaji": "koudou suru",
         "meaning": "bertindak; berperilaku"
-      },
-      {
-        "kanji": "情報",
-        "kana": "じょうほう",
-        "romaji": "jouhou",
-        "meaning": "informasi"
-      },
-      {
-        "kanji": "予定",
-        "kana": "よてい",
-        "romaji": "yotei",
-        "meaning": "rencana; jadwal"
       },
       {
         "kanji": "適用する",
@@ -7955,24 +7775,6 @@
         "kana": "ひつよう",
         "romaji": "hitsuyou",
         "meaning": "perlu; kebutuhan"
-      },
-      {
-        "kanji": "説明する",
-        "kana": "せつめいする",
-        "romaji": "setsumei suru",
-        "meaning": "menjelaskan"
-      },
-      {
-        "kanji": "無理",
-        "kana": "むり",
-        "romaji": "muri",
-        "meaning": "tidak mungkin; memaksakan diri"
-      },
-      {
-        "kanji": "複雑",
-        "kana": "ふくざつ",
-        "romaji": "fukuzatsu",
-        "meaning": "rumit; kompleks"
       },
       {
         "kanji": "経験する",
