@@ -1828,6 +1828,48 @@
           "としたら"
         ],
         "explanation": "敬語というのは memperkenalkan istilah 敬語 untuk kemudian diberi definisi atau penjelasan."
+      },
+      {
+        "id": "b58-g25",
+        "type": "grammar",
+        "question": "～ことにしている menyatakan aturan atau kebiasaan yang ditetapkan sendiri. Lengkapi kalimat berikut.",
+        "sentence": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>歩<rt>ある</rt></ruby>くことに（ ___ ）。",
+        "answer": "している",
+        "options": [
+          "している",
+          "なっている",
+          "する",
+          "した"
+        ],
+        "explanation": "Kata kerja bentuk kamus + ことにしている menyatakan keputusan pribadi yang terus dijalankan sebagai aturan atau kebiasaan. Karena ini keputusan pembicara sendiri, bentuk yang tepat adalah している."
+      },
+      {
+        "id": "b58-g26",
+        "type": "grammar",
+        "question": "～ことになっている menyatakan aturan atau jadwal yang telah ditetapkan oleh pihak lain. Lengkapi kalimat berikut.",
+        "sentence": "この<ruby>会社<rt>かいしゃ</rt></ruby>では、<ruby>会議中<rt>かいぎちゅう</rt></ruby>は<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>わないことに（ ___ ）。",
+        "answer": "なっている",
+        "options": [
+          "なっている",
+          "している",
+          "しておく",
+          "なっていた"
+        ],
+        "explanation": "～ことになっている menjelaskan ketentuan yang berlaku di suatu organisasi atau kelompok. Aturan ini bukan keputusan pribadi pembicara."
+      },
+      {
+        "id": "b58-g27",
+        "type": "grammar",
+        "question": "～ようになっている menjelaskan fungsi atau mekanisme yang sudah dirancang. Lengkapi kalimat berikut.",
+        "sentence": "この<ruby>機械<rt>きかい</rt></ruby>は、ボタンを<ruby>押<rt>お</rt></ruby>すと<ruby>自動<rt>じどう</rt></ruby>で<ruby>止<rt>と</rt></ruby>まる（ ___ ）。",
+        "answer": "ようになっている",
+        "options": [
+          "ようになっている",
+          "ことにしている",
+          "ことになっている",
+          "ようにしている"
+        ],
+        "explanation": "～ようになっている menyatakan bahwa mesin atau sistem dirancang agar suatu hal terjadi secara otomatis. Kalimat ini menjelaskan mekanisme mesin, bukan kebiasaan seseorang."
       }
     ]
   },
