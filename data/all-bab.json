@@ -4340,113 +4340,53 @@
     "bab": 32,
     "level": "N4",
     "title": "Saran, Perkiraan, dan Penyesalan",
-    "tips": "<b>Urutan pola inti:</b> Vた／Vない + ほうがいいです (saran), 普通形 + でしょう (perkiraan), dan 普通形 + かもしれません (kemungkinan).<br><br><b>Perbandingan:</b> でしょう biasanya menyampaikan perkiraan dengan keyakinan relatif lebih tinggi; かもしれません menyatakan kemungkinan tanpa memastikan. Angka persentase bukan aturan tata bahasa yang mutlak.<br>Pola 数量／期間 + で dari data awal tetap disimpan sebagai materi pendukung, bukan bagian dari tiga pola utama pada daftar isi resmi.",
+    "tips": "Urutan pola inti Bab 32 mengikuti Minna no Nihongo: <b>1) V bentuk た／V bentuk ない + ほうがいいです</b> untuk memberi saran; <b>2) bentuk biasa + でしょう</b> untuk menyampaikan perkiraan; dan <b>3) bentuk biasa + かもしれません</b> untuk menyatakan kemungkinan.<br><br><b>Perbandingan:</b> でしょう biasanya menyatakan perkiraan dengan keyakinan lebih tinggi daripada かもしれません, tetapi perbedaan ini bergantung pada konteks—jangan menghafal persentase sebagai aturan mutlak. <b>Materi pendukung:</b> jumlah + で menunjukkan total, kelompok, atau waktu yang diperlukan.",
     "grammar": [
       {
-        "pattern": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V",
-        "formula": "Saran melakukan: kata kerja bentuk た + ほうがいいです。<br>Saran tidak melakukan: kata kerja bentuk ない + ほうがいいです。<br><br>Contoh perubahan: 飲みます → 飲んだほうがいいです／飲まないほうがいいです。<br>Bentuk lebih halus: Vた／Vない + ほうがいいと思います。",
-        "meaning": "Sebaiknya V / sebaiknya jangan V",
-        "explanation": "<b>Fungsi:</b> memberi nasihat berdasarkan penilaian pembicara tentang tindakan yang dianggap lebih baik.<br><br><b>Positif:</b> gunakan bentuk た sebelum ほうがいいです. Walaupun bentuknya mirip lampau, pola ini tidak bermakna “lebih baik sudah melakukan”; pola ini menyarankan agar tindakan dilakukan.<br><b>Negatif:</b> gunakan bentuk ない untuk menyarankan agar tindakan tidak dilakukan.<br><br><b>Nuansa:</b> nasihat langsung bisa terdengar cukup kuat, terutama kepada orang yang tidak akrab atau lebih tua. ほうがいいと思います melembutkan saran. Untuk nasihat medis, jelaskan bahwa ini ungkapan bahasa, bukan pengganti konsultasi profesional.",
+        "pattern": "【Pola 1】V bentuk た／V bentuk ない + ほうがいいです — Sebaiknya melakukan V / sebaiknya jangan V",
+        "formula": "<b>Saran untuk melakukan:</b> kata kerja bentuk た + ほうがいいです。<br><b>Saran untuk tidak melakukan:</b> kata kerja bentuk ない + ほうがいいです。<br><br>Contoh perubahan:<br>• <ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>んだほうがいいです。<br>• <ruby>休<rt>やす</rt></ruby>みます → <ruby>休<rt>やす</rt></ruby>んだほうがいいです。<br>• <ruby>無理<rt>むり</rt></ruby>をします → <ruby>無理<rt>むり</rt></ruby>をしないほうがいいです。<br><br>Bentuk yang lebih halus: Vた／Vない + ほうがいいと <ruby>思<rt>おも</rt></ruby>います。",
+        "meaning": "Memberikan saran tentang tindakan yang sebaiknya dilakukan atau dihindari.",
+        "explanation": "Gunakan bentuk た sebelum ほうがいいです untuk menyarankan agar suatu tindakan dilakukan. Gunakan bentuk ない untuk menyarankan agar tindakan itu tidak dilakukan. Walaupun bentuk positif memakai bentuk た, pola ini bukan kalimat lampau; ini adalah saran untuk sekarang atau masa mendatang.<br><br><b>Langkah menyusun:</b> tentukan tindakan yang ingin disarankan → ubah kata kerja ke bentuk た atau ない → tambahkan ほうがいいです.<br><br><b>Nuansa:</b> ほうがいいです dapat terdengar cukup tegas karena pembicara menyampaikan apa yang dianggap lebih baik. Kepada orang yang lebih tua atau dalam situasi formal, gunakan ungkapan yang lebih lembut seperti Vたほうがいいと <ruby>思<rt>おも</rt></ruby>います. Ini adalah pola bahasa untuk memberi saran, bukan diagnosis atau pengganti nasihat tenaga kesehatan.",
         "examples": [
           {
             "kanji": "<ruby>熱<rt>ねつ</rt></ruby>が ありますから、<ruby>病院<rt>びょういん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>ったほうが いいです。",
-            "id": "Karena demam, sebaiknya pergi ke rumah sakit. (saran positif)"
+            "id": "Karena demam, sebaiknya pergi ke rumah sakit."
           },
           {
             "kanji": "<ruby>疲<rt>つか</rt></ruby>れているなら、<ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>たほうが いいです。",
-            "id": "Kalau lelah, sebaiknya tidur lebih awal. (saran positif)"
+            "id": "Kalau lelah, sebaiknya tidur lebih awal."
           },
           {
-            "kanji": "<ruby>体<rt>からだ</rt></ruby>に <ruby>悪<rt>わる</rt></ruby>いですから、たばこを <ruby>吸<rt>す</rt></ruby>わないほうが いいです。",
-            "id": "Karena buruk bagi tubuh, sebaiknya jangan merokok. (saran negatif)"
-          },
-          {
-            "kanji": "<ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>りそうですから、<ruby>出<rt>で</rt></ruby>かけないほうが いいですよ。",
-            "id": "Sepertinya akan hujan, jadi sebaiknya jangan pergi keluar. (saran negatif)"
-          },
-          {
-            "kanji": "そんなに <ruby>急<rt>いそ</rt></ruby>がないほうが いいと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Menurut saya, sebaiknya jangan terburu-buru seperti itu. (saran yang dilembutkan)"
-          },
-          {
-            "kanji": "<ruby>薬<rt>くすり</rt></ruby>は <ruby>説明書<rt>せつめいしょ</rt></ruby>を <ruby>読<rt>よ</rt></ruby>んでから <ruby>飲<rt>の</rt></ruby>んだほうが いいです。",
-            "id": "Sebaiknya minum obat setelah membaca petunjuknya."
+            "kanji": "<ruby>無理<rt>むり</rt></ruby>を しないほうが いいですよ。",
+            "id": "Sebaiknya jangan memaksakan diri."
           }
         ]
       },
       {
-        "pattern": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan ...",
-        "formula": "Kata kerja bentuk biasa + でしょう。<br>い-adjektiva bentuk biasa + でしょう。<br>な-adjektiva + でしょう（tanpa だ pada bentuk nonlampau positif）。<br>Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。<br><br>Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。",
-        "meaning": "Mungkin/sepertinya akan ...; diperkirakan ...",
-        "explanation": "<b>Fungsi:</b> menyatakan perkiraan pembicara mengenai keadaan atau peristiwa. Umumnya digunakan saat pembicara memperkirakan sesuatu berdasarkan informasi, tanda, atau keadaan yang diketahui.<br><br><b>Cara membuat:</b> ubah isi perkiraan ke bentuk biasa, lalu tambahkan でしょう. Untuk na-adjektiva dan kata benda pada bentuk nonlampau positif, jangan menyisipkan だ: 元気でしょう／雨でしょう.<br><br><b>Jangan hafalkan persentase mutlak.</b> でしょう biasanya terdengar lebih yakin daripada かもしれません, tetapi kekuatan dugaan dipengaruhi konteks dan intonasi. でしょう？ dengan intonasi naik dapat meminta persetujuan; di sini fokusnya perkiraan.",
+        "pattern": "【Pola 2】Bentuk biasa + でしょう — Mungkin / sepertinya ...; diperkirakan ...",
+        "formula": "Tambahkan でしょう pada bentuk biasa.<br><br><b>Kata kerja:</b> <ruby>降<rt>ふ</rt></ruby>るでしょう／<ruby>来<rt>こ</rt></ruby>ないでしょう。<br><b>い-adjektiva:</b> <ruby>寒<rt>さむ</rt></ruby>いでしょう。<br><b>な-adjektiva:</b> <ruby>静<rt>しず</rt></ruby>かでしょう（hilangkan だ）。<br><b>Kata benda:</b> <ruby>雨<rt>あめ</rt></ruby>でしょう（hilangkan だ）。<br><br>Jangan gunakan bentuk sopan ます／です tepat sebelum でしょう dalam pola ini.",
+        "meaning": "Menyatakan dugaan atau perkiraan pembicara berdasarkan informasi atau keadaan yang diketahui.",
+        "explanation": "Pola ini dipakai untuk memperkirakan keadaan atau peristiwa yang belum dipastikan, misalnya ramalan cuaca, keadaan perjalanan, atau hasil kegiatan. Gunakan bentuk biasa sebelum でしょう. Untuk na-adjektiva dan kata benda dalam bentuk positif nonlampau, hilangkan だ: <ruby>元気<rt>げんき</rt></ruby>でしょう／<ruby>雨<rt>あめ</rt></ruby>でしょう.<br><br>Kata keterangan seperti きっと dan たぶん dapat memperjelas tingkat keyakinan. でしょう sering terdengar lebih yakin daripada かもしれません, tetapi jangan menetapkan persentase yang mutlak karena nuansanya dipengaruhi konteks dan intonasi.<br><br><b>Ungkapan tanya:</b> でしょうか dapat digunakan untuk menanyakan perkiraan secara lebih halus, misalnya <ruby>明日<rt>あした</rt></ruby>は <ruby>晴<rt>は</rt></ruby>れるでしょうか (Apakah besok sepertinya akan cerah?).",
         "examples": [
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>雪<rt>ゆき</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るでしょう。",
-            "id": "Besok sepertinya akan turun salju. (kata kerja positif)"
+            "id": "Besok sepertinya akan turun salju."
           },
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>今日<rt>きょう</rt></ruby> <ruby>来<rt>こ</rt></ruby>ないでしょう。",
-            "id": "Tanaka sepertinya tidak akan datang hari ini. (kata kerja negatif)"
+            "id": "Tanaka sepertinya tidak akan datang hari ini."
           },
           {
             "kanji": "この <ruby>問題<rt>もんだい</rt></ruby>は <ruby>難<rt>むずか</rt></ruby>しいでしょう。",
-            "id": "Soal ini sepertinya sulit. (い-adjektiva)"
-          },
-          {
-            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>暑<rt>あつ</rt></ruby>くないでしょう。",
-            "id": "Besok sepertinya tidak panas. (い-adjektiva negatif)"
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>元気<rt>げんき</rt></ruby>でしょう。",
-            "id": "Dia sepertinya sehat/bersemangat. (な-adjektiva; tanpa だ)"
-          },
-          {
-            "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かではないでしょう。",
-            "id": "Kota ini sepertinya tidak tenang. (な-adjektiva negatif)"
-          },
-          {
-            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みでしょう。",
-            "id": "Besok sepertinya hari libur. (kata benda; tanpa だ)"
-          },
-          {
-            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>の <ruby>試験<rt>しけん</rt></ruby>は <ruby>簡単<rt>かんたん</rt></ruby>だったでしょう。",
-            "id": "Ujian kemarin sepertinya mudah. (な-adjektiva lampau)"
-          },
-          {
-            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>雪<rt>ゆき</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>ったでしょう。",
-            "id": "Kemarin sepertinya turun salju. (kata kerja lampau positif)"
-          },
-          {
-            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>昨日<rt>きのう</rt></ruby> <ruby>来<rt>こ</rt></ruby>なかったでしょう。",
-            "id": "Tanaka sepertinya tidak datang kemarin. (kata kerja lampau negatif)"
-          },
-          {
-            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>寒<rt>さむ</rt></ruby>かったでしょう。",
-            "id": "Kemarin sepertinya dingin. (い-adjektiva lampau positif)"
-          },
-          {
-            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は あまり <ruby>寒<rt>さむ</rt></ruby>くなかったでしょう。",
-            "id": "Kemarin sepertinya tidak terlalu dingin. (い-adjektiva lampau negatif)"
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>昨日<rt>きのう</rt></ruby> <ruby>元気<rt>げんき</rt></ruby>だったでしょう。",
-            "id": "Dia sepertinya sehat/bersemangat kemarin. (な-adjektiva lampau positif)"
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>昨日<rt>きのう</rt></ruby> <ruby>元気<rt>げんき</rt></ruby>ではなかったでしょう。",
-            "id": "Dia sepertinya tidak sehat kemarin. (な-adjektiva lampau negatif)"
-          },
-          {
-            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みではなかったでしょう。",
-            "id": "Kemarin sepertinya bukan hari libur. (kata benda lampau negatif)"
+            "id": "Soal ini sepertinya sulit."
           }
         ]
       },
       {
-        "pattern": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan ...",
-        "formula": "Kata kerja bentuk biasa + かもしれません。<br>い-adjektiva bentuk biasa + かもしれません。<br>な-adjektiva + かもしれません（bentuk positif nonlampau: tanpa だ）。<br>Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。<br><br>Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。",
-        "meaning": "Mungkin ... / ada kemungkinan ...",
-        "explanation": "<b>Fungsi:</b> menyatakan kemungkinan bahwa sesuatu benar atau akan terjadi, tanpa memastikan bahwa perkiraan itu akan terwujud.<br><br><b>Langkah:</b> gunakan bentuk biasa sebelum かもしれません. Untuk na-adjektiva dan kata benda positif nonlampau, だ tidak digunakan: 便利かもしれません／学生かもしれません.<br><br><b>Perbedaan dengan でしょう:</b> かもしれません menandai bahwa alternatif itu mungkin terjadi; pembicara tidak menyatakan keyakinan kuat. Tidak ada angka peluang yang wajib dihafalkan. Bentuk ini dapat digunakan untuk masa kini, lampau, maupun masa depan.",
+        "pattern": "【Pola 3】Bentuk biasa + かもしれません — Mungkin ... / ada kemungkinan ...",
+        "formula": "Tambahkan かもしれません pada bentuk biasa.<br><br><b>Kata kerja:</b> <ruby>来<rt>く</rt></ruby>るかもしれません／<ruby>来<rt>こ</rt></ruby>ないかもしれません。<br><b>い-adjektiva:</b> <ruby>高<rt>たか</rt></ruby>いかもしれません。<br><b>な-adjektiva:</b> <ruby>便利<rt>べんり</rt></ruby>かもしれません（hilangkan だ）。<br><b>Kata benda:</b> <ruby>休<rt>やす</rt></ruby>みかもしれません（hilangkan だ）。<br><br>Bentuk lampau juga bisa digunakan: <ruby>帰<rt>かえ</rt></ruby>ったかもしれません.",
+        "meaning": "Menyatakan suatu kemungkinan tanpa memastikan bahwa hal itu benar atau akan terjadi.",
+        "explanation": "Gunakan bentuk biasa sebelum かもしれません. Untuk na-adjektiva dan kata benda positif nonlampau, jangan sisipkan だ: <ruby>便利<rt>べんり</rt></ruby>かもしれません／<ruby>休<rt>やす</rt></ruby>みかもしれません. Bentuk negatif dan lampau juga dapat digunakan.<br><br><b>Perbedaan dengan でしょう:</b> かもしれません menunjukkan bahwa sesuatu mungkin terjadi, tetapi pembicara tidak menyatakannya sebagai perkiraan yang kuat. Kata もしかしたら sering digunakan di awal kalimat untuk menandai kemungkinan. Tidak ada angka peluang yang wajib dihafalkan.",
         "examples": [
           {
             "kanji": "<ruby>午後<rt>ごご</rt></ruby>から <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るかもしれません。",
@@ -4454,115 +4394,31 @@
           },
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは もう <ruby>帰<rt>かえ</rt></ruby>ったかもしれません。",
-            "id": "Tanaka mungkin sudah pulang. (lampau)"
+            "id": "Tanaka mungkin sudah pulang."
           },
           {
-            "kanji": "この <ruby>薬<rt>くすり</rt></ruby>は <ruby>高<rt>たか</rt></ruby>いかもしれません。",
-            "id": "Obat ini mungkin mahal. (い-adjektiva)"
-          },
-          {
-            "kanji": "<ruby>明日<rt>あした</rt></ruby>は あまり <ruby>寒<rt>さむ</rt></ruby>くないかもしれません。",
-            "id": "Besok mungkin tidak terlalu dingin. (い-adjektiva negatif)"
-          },
-          {
-            "kanji": "あの <ruby>人<rt>ひと</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>かもしれません。",
-            "id": "Orang itu mungkin seorang guru. (kata benda)"
-          },
-          {
-            "kanji": "この <ruby>道<rt>みち</rt></ruby>は <ruby>安全<rt>あんぜん</rt></ruby>ではないかもしれません。",
-            "id": "Jalan ini mungkin tidak aman. (な-adjektiva negatif)"
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>昨日<rt>きのう</rt></ruby> <ruby>病気<rt>びょうき</rt></ruby>だったかもしれません。",
-            "id": "Dia mungkin sakit kemarin. (kata benda/keadaan lampau)"
-          },
-          {
-            "kanji": "バスが <ruby>遅<rt>おく</rt></ruby>れているので、<ruby>会議<rt>かいぎ</rt></ruby>に <ruby>間<rt>ま</rt></ruby>に <ruby>合<rt>あ</rt></ruby>わないかもしれません。",
-            "id": "Karena bus terlambat, mungkin saya tidak akan sempat tiba untuk rapat."
-          },
-          {
-            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>かもしれません。",
-            "id": "Toko ini mungkin praktis/mudah dijangkau. (な-adjektiva positif; tanpa だ)"
-          },
-          {
-            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みではなかったかもしれません。",
-            "id": "Kemarin mungkin bukan hari libur. (kata benda lampau negatif)"
+            "kanji": "もしかしたら、<ruby>明日<rt>あした</rt></ruby>は <ruby>雪<rt>ゆき</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るかもしれません。",
+            "id": "Barangkali besok akan turun salju."
           }
         ]
       },
       {
-        "pattern": "【Materi pendukung dari data awal】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang",
-        "formula": "Jumlah orang/benda/uang/waktu yang menjadi batas atau total + で + hasil/kegiatan。<br>Contoh: 3時間で終わります (selesai dalam 3 jam); 5人で行きます (pergi berlima); 1万円で買いました (membeli dengan total 10.000 yen).",
-        "meaning": "Dengan total ... / dalam waktu ... / bersama ... orang",
-        "explanation": "<b>Status materi:</b> pola ini dipertahankan karena ada pada JSON sumber, tetapi diperlakukan sebagai materi pendukung, bukan salah satu dari tiga pola utama yang ditampilkan pada daftar isi penerbit untuk Bab 32.<br><br>Partikel で di sini menandai batas/total atau kelompok yang melakukan kegiatan bersama. Makna tepatnya bergantung pada jenis kuantitas: durasi yang dibutuhkan, jumlah anggota, atau total harga. Jangan menyamakan 3時間で (“dalam waktu tiga jam hingga selesai”) dengan 3時間 (“selama tiga jam”).",
+        "pattern": "【Materi pendukung】Jumlah + で — Dengan total ... / dalam waktu ... / bersama ... orang",
+        "formula": "<b>Jumlah benda + で:</b> total harga atau jumlah keseluruhan。<br><b>Jumlah orang + で:</b> kelompok orang yang melakukan kegiatan bersama。<br><b>Durasi + で:</b> waktu yang dibutuhkan sampai sesuatu selesai。<br><br>Contoh: りんごは <ruby>三<rt>みっ</rt></ruby>つで 300<ruby>円<rt>えん</rt></ruby>です／<ruby>五人<rt>ごにん</rt></ruby>で <ruby>行<rt>い</rt></ruby>きます／<ruby>三時間<rt>さんじかん</rt></ruby>で <ruby>終<rt>お</rt></ruby>わります。",
+        "meaning": "Menunjukkan jumlah total, kelompok yang melakukan kegiatan bersama, atau waktu yang diperlukan untuk menyelesaikan sesuatu.",
+        "explanation": "Materi ini adalah penggunaan pendukung partikel で yang muncul bersama pelajaran Bab 32. Maknanya menyesuaikan jenis jumlah yang digunakan: harga total, jumlah anggota kelompok, atau batas waktu untuk menyelesaikan pekerjaan.<br><br><b>Bedakan durasi:</b> <ruby>三時間<rt>さんじかん</rt></ruby>で <ruby>終<rt>お</rt></ruby>わります berarti “selesai dalam tiga jam” (waktu yang diperlukan sampai selesai). <ruby>三時間<rt>さんじかん</rt></ruby> <ruby>勉強<rt>べんきょう</rt></ruby>します berarti “belajar selama tiga jam” (lamanya kegiatan berlangsung).",
         "examples": [
           {
             "kanji": "この <ruby>仕事<rt>しごと</rt></ruby>は <ruby>三時間<rt>さんじかん</rt></ruby>で <ruby>終<rt>お</rt></ruby>わります。",
             "id": "Pekerjaan ini selesai dalam waktu tiga jam."
           },
           {
-            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>は <ruby>全員<rt>ぜんいん</rt></ruby>で <ruby>五人<rt>ごにん</rt></ruby>です。",
-            "id": "Jumlah anggota keluarga kami semuanya lima orang."
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>と <ruby>五人<rt>ごにん</rt></ruby>で <ruby>旅行<rt>りょこう</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya pergi berwisata bersama empat teman, jadi kami berlima."
           },
           {
-            "kanji": "この <ruby>自転車<rt>じてんしゃ</rt></ruby>を <ruby>一万円<rt>いちまんえん</rt></ruby>で <ruby>買<rt>か</rt></ruby>いました。",
-            "id": "Saya membeli sepeda ini seharga 10.000 yen."
-          },
-          {
-            "kanji": "<ruby>三人<rt>さんにん</rt></ruby>で <ruby>旅行<rt>りょこう</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます。",
-            "id": "Kami bertiga pergi berwisata."
-          },
-          {
-            "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>一日<rt>いちにち</rt></ruby>で <ruby>読<rt>よ</rt></ruby>めます。",
-            "id": "Buku ini bisa dibaca dalam satu hari."
-          }
-        ]
-      },
-      {
-        "pattern": "Vたら + どうですか — bagaimana kalau ...? (memberi saran)",
-        "formula": "[Kata Kerja bentuk-たら] + どうですか。<br>Contoh perubahan: <ruby>聞<rt>き</rt></ruby>きます → <ruby>聞<rt>き</rt></ruby>いたらどうですか。",
-        "meaning": "bagaimana kalau ...?; mengapa tidak mencoba ...?",
-        "explanation": "<b>Fungsi:</b> memberi saran dengan menanyakan apakah lawan bicara bersedia mencoba suatu tindakan. Bentuk ini lebih berupa usulan daripada perintah.<br><br><b>Nuansa:</b> cocok untuk memberi saran dalam percakapan. Intonasi dan hubungan dengan lawan bicara menentukan apakah terdengar ramah atau terlalu langsung.",
-        "examples": [
-          {
-            "kanji": "<ruby>分<rt>わ</rt></ruby>からなければ、<ruby>先生<rt>せんせい</rt></ruby>に <ruby>聞<rt>き</rt></ruby>いたらどうですか。",
-            "id": "Kalau tidak mengerti, bagaimana kalau bertanya kepada guru?"
-          },
-          {
-            "kanji": "<ruby>少<rt>すこ</rt></ruby>し <ruby>休<rt>やす</rt></ruby>んだらどうですか。",
-            "id": "Bagaimana kalau beristirahat sebentar?"
-          },
-          {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>まで <ruby>歩<rt>ある</rt></ruby>いたらどうですか。",
-            "id": "Bagaimana kalau berjalan kaki sampai stasiun?"
-          },
-          {
-            "kanji": "<ruby>別<rt>べつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を <ruby>試<rt>ため</rt></ruby>したらどうですか。",
-            "id": "Bagaimana kalau mencoba cara yang lain?"
-          }
-        ]
-      },
-      {
-        "pattern": "Vば + よかった — seharusnya ...; penyesalan atas pilihan yang tidak dilakukan",
-        "formula": "Penyesalan karena tidak melakukan sesuatu: [Kata Kerja bentuk-ば] + よかった。<br>Penyesalan karena melakukan sesuatu: [Kata Kerja bentuk-ない tanpa い] + ければよかった。<br>Contoh: <ruby>行<rt>い</rt></ruby>く → <ruby>行<rt>い</rt></ruby>けばよかった／<ruby>行<rt>い</rt></ruby>かなければよかった。",
-        "meaning": "seharusnya ...; andai saja ...; menyesal karena melakukan atau tidak melakukan sesuatu",
-        "explanation": "<b>Fungsi:</b> menyatakan penyesalan tentang tindakan atau pilihan di masa lalu. 行けばよかった berarti menyesal karena tidak pergi; 行かなければよかった berarti menyesal karena sudah pergi.<br><br><b>Perhatikan:</b> bentuk ば di sini bukan saran untuk masa depan, melainkan penyesalan setelah suatu kesempatan berlalu.",
-        "examples": [
-          {
-            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>、もっと <ruby>勉強<rt>べんきょう</rt></ruby>すればよかったです。",
-            "id": "Seharusnya kemarin saya belajar lebih banyak."
-          },
-          {
-            "kanji": "<ruby>傘<rt>かさ</rt></ruby>を <ruby>持<rt>も</rt></ruby>って<ruby>来<rt>こ</rt></ruby>ればよかったです。",
-            "id": "Seharusnya saya membawa payung."
-          },
-          {
-            "kanji": "あんなことを <ruby>言<rt>い</rt></ruby>わなければよかったです。",
-            "id": "Seharusnya saya tidak mengatakan hal seperti itu."
-          },
-          {
-            "kanji": "<ruby>急<rt>いそ</rt></ruby>いで <ruby>決<rt>き</rt></ruby>めなければよかったです。",
-            "id": "Seharusnya saya tidak memutuskan dengan terburu-buru."
+            "kanji": "りんごは <ruby>三<rt>みっ</rt></ruby>つで 300<ruby>円<rt>えん</rt></ruby>です。",
+            "id": "Tiga buah apel harganya 300 yen."
           }
         ]
       }
