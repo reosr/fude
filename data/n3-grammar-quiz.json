@@ -4910,7 +4910,7 @@
           "機能",
           "機種",
           "画質",
-          "電源"
+          "保存"
         ],
         "explanation": "機能（きのう）berarti fungsi atau fitur yang dapat digunakan."
       },
@@ -4945,16 +4945,16 @@
       {
         "id": "b73-v5",
         "type": "vocab",
-        "question": "Perangkat tidak berfungsi sebagaimana mestinya. Pilih kata yang tepat.",
-        "sentence": "プリンターが（ ___ ）したので、修理に出しました。",
-        "answer": "故障",
+        "question": "Pilih kata yang berarti penyimpanan data agar dapat digunakan kembali.",
+        "sentence": "入力したデータを消さないように、ファイルに（ ___ ）してください。",
+        "answer": "保存",
         "options": [
-          "故障",
-          "設定",
-          "通信",
-          "再生"
+          "保存",
+          "削除",
+          "検索",
+          "通信"
         ],
-        "explanation": "故障（こしょう）berarti kerusakan atau kondisi ketika perangkat tidak berfungsi."
+        "explanation": "保存（ほぞん）berarti menyimpan data atau file agar tetap tersedia dan dapat digunakan kembali."
       },
       {
         "id": "b73-v6",
@@ -5020,7 +5020,7 @@
         "answer": "共有する",
         "options": [
           "共有する",
-          "故障する",
+          "記録する",
           "録画する",
           "設定する"
         ],
