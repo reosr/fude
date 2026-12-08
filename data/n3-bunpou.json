@@ -17701,10 +17701,10 @@
         "meaning": "peralatan; perangkat"
       },
       {
-        "kanji": "故障",
-        "kana": "こしょう",
-        "romaji": "koshou",
-        "meaning": "kerusakan; malafungsi"
+        "kanji": "記録",
+        "kana": "きろく",
+        "romaji": "kiroku",
+        "meaning": "catatan; rekaman; pencatatan"
       },
       {
         "kanji": "修理",
@@ -17731,10 +17731,10 @@
         "meaning": "kualitas gambar"
       },
       {
-        "kanji": "電源",
-        "kana": "でんげん",
-        "romaji": "dengen",
-        "meaning": "sumber daya listrik; daya perangkat"
+        "kanji": "保存",
+        "kana": "ほぞん",
+        "romaji": "hozon",
+        "meaning": "penyimpanan; tindakan menyimpan data"
       },
       {
         "kanji": "機種",
@@ -17835,14 +17835,14 @@
     ],
     "vocabLessons": [
       {
-        "title": "Layar, baterai, dan pengaturan perangkat",
-        "explanation": "Kelompok ini digunakan untuk menjelaskan tampilan dan fungsi perangkat elektronik, kondisi baterai, serta pengaturan yang dapat diubah pengguna. 機種（きしゅ／jenis atau model perangkat） merujuk pada model perangkat, sedangkan 機能（きのう／fungsi; fitur） menjelaskan hal yang dapat dilakukan perangkat tersebut.",
+        "title": "Layar, baterai, pengaturan, dan penyimpanan data",
+        "explanation": "画面（がめん／layar; tampilan layar） menunjukkan bagian tampilan perangkat. 電池（でんち／baterai） menyimpan energi untuk menjalankan perangkat. 機能（きのう／fungsi; fitur） adalah kemampuan yang tersedia, sedangkan 設定（せってい／pengaturan） menentukan cara kerja perangkat. 保存（ほぞん／penyimpanan） digunakan ketika menyimpan data agar dapat dibuka kembali. 機種（きしゅ／jenis atau model perangkat） menunjukkan tipe perangkat tertentu.",
         "focusWords": [
           "画面",
           "電池",
           "機能",
           "設定",
-          "電源",
+          "保存",
           "機種"
         ],
         "collocations": [
@@ -17863,8 +17863,8 @@
             "meaning": "mengubah pengaturan"
           },
           {
-            "phrase": "<ruby>電源<rt>でんげん</rt></ruby>を<ruby>入<rt>い</rt></ruby>れる／<ruby>切<rt>き</rt></ruby>る",
-            "meaning": "menyalakan atau mematikan daya"
+            "phrase": "データを<ruby>保存<rt>ほぞん</rt></ruby>する",
+            "meaning": "menyimpan data"
           },
           {
             "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>機種<rt>きしゅ</rt></ruby>",
@@ -17874,19 +17874,19 @@
         "examples": [
           {
             "kanji": "この<ruby>機種<rt>きしゅ</rt></ruby>には、<ruby>便利<rt>べんり</rt></ruby>な<ruby>機能<rt>きのう</rt></ruby>がいくつもあります。",
-            "translation": "Model ini memiliki beberapa fitur yang praktis."
+            "translation": "Model perangkat ini memiliki beberapa fitur yang praktis."
           },
           {
             "kanji": "スマートフォンの<ruby>画面<rt>がめん</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>いときは、<ruby>設定<rt>せってい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
-            "translation": "Saat layar ponsel pintar terlihat gelap, periksalah pengaturannya."
+            "translation": "Jika layar ponsel gelap, periksalah pengaturannya."
           },
           {
             "kanji": "<ruby>外出中<rt>がいしゅつちゅう</rt></ruby>に<ruby>電池<rt>でんち</rt></ruby>が<ruby>切<rt>き</rt></ruby>れて、<ruby>連絡<rt>れんらく</rt></ruby>できなくなりました。",
-            "translation": "Baterai habis saat saya berada di luar sehingga saya tidak bisa menghubungi siapa pun."
+            "translation": "Saat sedang di luar, baterainya habis sehingga saya tidak bisa menghubungi siapa pun."
           },
           {
-            "kanji": "<ruby>使<rt>つか</rt></ruby>わないときは、<ruby>電源<rt>でんげん</rt></ruby>を<ruby>切<rt>き</rt></ruby>っておきましょう。",
-            "translation": "Saat tidak digunakan, sebaiknya matikan dayanya."
+            "kanji": "<ruby>入力<rt>にゅうりょく</rt></ruby>した<ruby>内容<rt>ないよう</rt></ruby>は、<ruby>送信<rt>そうしん</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に<ruby>保存<rt>ほぞん</rt></ruby>してください。",
+            "translation": "Simpanlah isi yang sudah dimasukkan sebelum mengirimkannya."
           },
           {
             "kanji": "<ruby>画面<rt>がめん</rt></ruby>の<ruby>明<rt>あか</rt></ruby>るさは、<ruby>設定<rt>せってい</rt></ruby>から<ruby>変<rt>か</rt></ruby>えられます。",
@@ -17896,15 +17896,15 @@
         "usageNotes": [
           {
             "title": "機種 dan 機能",
-            "text": "機種（きしゅ）adalah jenis atau model perangkat tertentu. 機能（きのう）adalah fungsi atau fitur yang tersedia pada perangkat itu."
+            "text": "機種（きしゅ）menunjukkan jenis atau model perangkat. 機能（きのう）menunjukkan kemampuan atau fitur yang dimiliki perangkat tersebut."
           },
           {
-            "title": "電池 dan 電源",
-            "text": "電池（でんち）adalah baterai yang menyimpan energi. 電源（でんげん）merujuk pada sumber daya atau daya yang mengoperasikan perangkat."
+            "title": "電池 dan 保存",
+            "text": "電池（でんち）adalah baterai yang menyimpan energi. 保存（ほぞん）adalah tindakan menyimpan data atau informasi agar tetap tersedia dan dapat digunakan kembali."
           },
           {
             "title": "設定",
-            "text": "設定（せってい）adalah pengaturan yang dapat diubah, misalnya kecerahan layar, bahasa, atau jaringan."
+            "text": "設定（せってい）berarti pengaturan yang menentukan cara kerja atau tampilan suatu perangkat atau aplikasi."
           }
         ],
         "sentencePatterns": [
@@ -17999,10 +17999,9 @@
         ]
       },
       {
-        "title": "Kerusakan, perbaikan, dan pengoperasian perangkat",
-        "explanation": "Kelompok ini membahas kondisi perangkat yang bermasalah, cara memperbaiki atau memasang komponen, serta tindakan menjalankan dan menghentikan perangkat. 故障（こしょう／kerusakan; malafungsi） menunjukkan keadaan ketika perangkat tidak bekerja sebagaimana mestinya, sedangkan 修理（しゅうり／perbaikan） adalah tindakan memperbaikinya. 取り付ける（とりつける／memasang） dan 取り外す（とりはずす／melepas） menjelaskan pemasangan atau pelepasan komponen. 起動する（きどうする／menjalankan perangkat atau aplikasi） memulai operasi perangkat, sedangkan 停止する（ていしする／menghentikan operasi） menghentikan jalannya mesin atau sistem.",
+        "title": "Perbaikan dan pengoperasian perangkat",
+        "explanation": "修理（しゅうり／perbaikan） adalah tindakan memperbaiki perangkat yang tidak berfungsi atau mengalami masalah. 起動する（きどうする／menyalakan atau menjalankan perangkat/aplikasi） digunakan ketika mulai mengoperasikan komputer atau aplikasi. 停止する（ていしする／menghentikan） menyatakan bahwa mesin atau proses dihentikan. 取り付ける（とりつける／memasang） dan 取り外す（とりはずす／melepas） digunakan untuk memasang atau mencopot bagian perangkat.",
         "focusWords": [
-          "故障",
           "修理",
           "起動する",
           "停止する",
@@ -18011,16 +18010,12 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>機器<rt>きき</rt></ruby>が<ruby>故障<rt>こしょう</rt></ruby>する",
-            "meaning": "perangkat mengalami kerusakan"
-          },
-          {
             "phrase": "<ruby>修理<rt>しゅうり</rt></ruby>に<ruby>出<rt>だ</rt></ruby>す",
-            "meaning": "membawa barang untuk diperbaiki"
+            "meaning": "membawa perangkat untuk diperbaiki"
           },
           {
             "phrase": "パソコンを<ruby>起動<rt>きどう</rt></ruby>する",
-            "meaning": "menyalakan atau menjalankan komputer"
+            "meaning": "menyalakan komputer"
           },
           {
             "phrase": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>停止<rt>ていし</rt></ruby>する",
@@ -18037,16 +18032,16 @@
         ],
         "examples": [
           {
-            "kanji": "プリンターが<ruby>故障<rt>こしょう</rt></ruby>したので、<ruby>修理<rt>しゅうり</rt></ruby>に<ruby>出<rt>だ</rt></ruby>しました。",
-            "translation": "Karena printer rusak, saya membawanya untuk diperbaiki."
+            "kanji": "プリンターの<ruby>調子<rt>ちょうし</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かったので、<ruby>修理<rt>しゅうり</rt></ruby>に<ruby>出<rt>だ</rt></ruby>しました。",
+            "translation": "Karena kondisi printer bermasalah, saya membawanya untuk diperbaiki."
           },
           {
             "kanji": "<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、パソコンを<ruby>起動<rt>きどう</rt></ruby>してください。",
-            "translation": "Sebelum mulai bekerja, silakan nyalakan komputer."
+            "translation": "Sebelum mulai bekerja, nyalakan komputer terlebih dahulu."
           },
           {
             "kanji": "<ruby>点検中<rt>てんけんちゅう</rt></ruby>は、<ruby>安全<rt>あんぜん</rt></ruby>のために<ruby>機械<rt>きかい</rt></ruby>を<ruby>停止<rt>ていし</rt></ruby>します。",
-            "translation": "Selama pemeriksaan, mesin dihentikan demi keselamatan."
+            "translation": "Saat pemeriksaan berlangsung, mesin dihentikan demi keselamatan."
           },
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しいカメラを<ruby>壁<rt>かべ</rt></ruby>に<ruby>取<rt>と</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けました。",
@@ -18054,7 +18049,7 @@
           },
           {
             "kanji": "<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったら、ケーブルを<ruby>取<rt>と</rt></ruby>り<ruby>外<rt>はず</rt></ruby>してください。",
-            "translation": "Setelah pekerjaan selesai, silakan lepaskan kabelnya."
+            "translation": "Setelah pekerjaan selesai, lepaskan kabelnya."
           },
           {
             "kanji": "アプリが<ruby>起動<rt>きどう</rt></ruby>しないときは、<ruby>端末<rt>たんまつ</rt></ruby>を<ruby>再起動<rt>さいきどう</rt></ruby>してみてください。",
@@ -18063,47 +18058,39 @@
         ],
         "usageNotes": [
           {
-            "title": "故障 dan 修理",
-            "text": "故障（こしょう）menunjukkan kondisi perangkat yang rusak atau tidak berfungsi. 修理（しゅうり）adalah tindakan memperbaiki perangkat tersebut."
+            "title": "修理",
+            "text": "修理（しゅうり）adalah tindakan memperbaiki perangkat atau benda yang tidak berfungsi sebagaimana mestinya."
           },
           {
             "title": "起動する dan 停止する",
-            "text": "起動する（きどうする）digunakan untuk memulai operasi komputer, ponsel, aplikasi, atau sistem. 停止する（ていしする）berarti menghentikan operasi atau gerakan mesin dan sistem."
+            "text": "起動する（きどうする）berarti mulai menjalankan perangkat atau aplikasi. 停止する（ていしする）berarti menghentikan mesin, proses, atau operasi."
           },
           {
             "title": "取り付ける dan 取り外す",
-            "text": "取り付ける（とりつける）berarti memasang sesuatu pada tempatnya. 取り外す（とりはずす）berarti melepas sesuatu yang sebelumnya terpasang."
-          },
-          {
-            "title": "再起動する",
-            "text": "再起動する（さいきどうする）berarti memulai ulang perangkat atau sistem yang sebelumnya sudah berjalan."
+            "text": "取り付ける（とりつける）berarti memasang bagian atau perangkat. 取り外す（とりはずす）berarti melepaskan atau mencopotnya."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan perangkat mengalami kerusakan",
-            "formula": "[Perangkat] は + 故障する（こしょうする／mengalami kerusakan）。",
-            "explanation": "は memperkenalkan perangkat yang dibicarakan. 故障する（こしょうする／mengalami kerusakan） digunakan untuk mesin, alat elektronik, dan peralatan yang tidak berfungsi sebagaimana mestinya.",
-            "sourcePhrase": "プリンターが故障する"
-          },
-          {
             "title": "Menjalankan komputer atau aplikasi",
-            "formula": "[Pengguna] は + [Perangkat/aplikasi] を + 起動する（きどうする／menjalankan）。",
-            "explanation": "は memperkenalkan pengguna. を menandai perangkat atau aplikasi yang dijalankan. 起動する（きどうする／menyalakan atau menjalankan） dipakai untuk komputer, aplikasi, dan mesin.",
+            "formula": "[Pelaku] は + パソコン／アプリを + 起動する（きどうする／menyalakan atau menjalankan）。",
+            "explanation": "は memperkenalkan orang yang melakukan tindakan. を menandai perangkat atau aplikasi yang dijalankan. 起動する digunakan untuk memulai operasi komputer, perangkat, atau aplikasi.",
             "sourcePhrase": "パソコンを起動する"
           }
         ]
       },
       {
         "title": "Pencarian, input, dan pertukaran data",
-        "explanation": "Kosakata ini digunakan ketika mencari, memasukkan, menghapus, dan membagikan informasi secara digital. 送信する（そうしんする／mengirimkan data atau pesan） dan 受信する（じゅしんする／menerima data atau pesan） menjelaskan dua arah pertukaran data: pihak pengirim dan pihak penerima.",
+        "explanation": "Kosakata ini digunakan ketika mencari, memasukkan, menghapus, dan membagikan informasi secara digital. 送信する（そうしんする／mengirimkan data atau pesan） dan 受信する（じゅしんする／menerima data atau pesan） menjelaskan dua arah pertukaran data: pihak pengirim dan pihak penerima. 保存（ほぞん／penyimpanan） berarti menyimpan data agar dapat digunakan kembali. 記録（きろく／catatan; rekaman） adalah informasi yang dicatat agar aktivitas atau hasil tertentu dapat diperiksa kemudian.",
         "focusWords": [
           "共有する",
           "送信する",
           "受信する",
           "削除する",
           "検索する",
-          "入力する"
+          "入力する",
+          "保存",
+          "記録"
         ],
         "collocations": [
           {
@@ -18129,6 +18116,14 @@
           {
             "phrase": "データを<ruby>削除<rt>さくじょ</rt></ruby>する",
             "meaning": "menghapus data"
+          },
+          {
+            "phrase": "データを<ruby>保存<rt>ほぞん</rt></ruby>する",
+            "meaning": "menyimpan data"
+          },
+          {
+            "phrase": "<ruby>操作<rt>そうさ</rt></ruby>の<ruby>履歴<rt>りれき</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>する",
+            "meaning": "mencatat riwayat pengoperasian"
           }
         ],
         "examples": [
@@ -18155,6 +18150,14 @@
           {
             "kanji": "<ruby>不要<rt>ふよう</rt></ruby>なデータを<ruby>削除<rt>さくじょ</rt></ruby>すると、<ruby>空<rt>あ</rt></ruby>き<ruby>容量<rt>ようりょう</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やせます。",
             "translation": "Dengan menghapus data yang tidak diperlukan, ruang penyimpanan kosong dapat bertambah."
+          },
+          {
+            "kanji": "<ruby>作成<rt>さくせい</rt></ruby>したファイルを<ruby>保存<rt>ほぞん</rt></ruby>してから、<ruby>担当者<rt>たんとうしゃ</rt></ruby>に<ruby>送信<rt>そうしん</rt></ruby>してください。",
+            "translation": "Simpan file yang sudah dibuat sebelum mengirimkannya kepada penanggung jawab."
+          },
+          {
+            "kanji": "このシステムは、<ruby>操作<rt>そうさ</rt></ruby>の<ruby>履歴<rt>りれき</rt></ruby>を<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>記録<rt>きろく</rt></ruby>します。",
+            "translation": "Sistem ini mencatat riwayat pengoperasian secara otomatis."
           }
         ],
         "usageNotes": [
@@ -18169,6 +18172,10 @@
           {
             "title": "共有する dan 削除する",
             "text": "共有（きょうゆう／berbagi; menggunakan bersama）する（きょうゆうする）berarti membagikan atau menggunakan sesuatu secara bersama. 削除（さくじょ／menghapus data atau berkas）する（さくじょする）berarti menghapus data atau berkas."
+          },
+          {
+            "title": "保存 dan 記録",
+            "text": "保存（ほぞん）menekankan tindakan menyimpan data agar tetap tersedia. 記録（きろく）menekankan catatan atau rekaman informasi tentang sesuatu yang terjadi atau dilakukan."
           }
         ],
         "sentencePatterns": [
@@ -18177,6 +18184,12 @@
             "formula": "[Pengguna] は + 情報（じょうほう／informasi）を + 検索する（けんさくする／mencari）。",
             "explanation": "は memperkenalkan orang yang mencari. を menandai informasi yang dicari. 検索する（けんさくする／mencari melalui pencarian） lazim digunakan untuk mencari informasi atau data dengan perangkat digital.",
             "sourcePhrase": "情報を検索する"
+          },
+          {
+            "title": "Menyimpan data yang sudah dibuat",
+            "formula": "[Pelaku] は + [Data/file] を + 保存する（ほぞんする／menyimpan）。",
+            "explanation": "を menandai data atau file yang disimpan. 保存する digunakan untuk menyimpan berkas, gambar, dokumen, atau informasi agar dapat dibuka kembali.",
+            "sourcePhrase": "ファイルを保存する"
           }
         ]
       },
@@ -18254,7 +18267,8 @@
           }
         ]
       }
-    ]
+    ],
+    "vocabAttribution": "Kosakata 保存 dan 記録 di bab ini diadaptasi dari OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG, lisensi CC BY-SA 4.0. Glos Bahasa Indonesia disunting untuk Fude; penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 24,
