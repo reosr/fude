@@ -5901,6 +5901,45 @@
       },
       {
         "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + みせる — memperlihatkan dengan melakukan ...; akan ... (tekad kuat)",
+        "formula": "[Kata Kerja bentuk-て] + みせる。<br><b>Makna demonstrasi:</b> 書く → 書いてみせる (memperlihatkan dengan menulis).<br><b>Makna tekad:</b> 合格する → 合格してみせる (pasti akan lulus; akan kubuktikan).<br>Bentuk lampau: ～てみせた／～てみせました。",
+        "meaning": "memperlihatkan cara melakukan sesuatu; akan melakukan sesuatu dengan tekad kuat; akan membuktikan ...",
+        "explanation": "～てみせる memiliki dua penggunaan yang saling berkaitan. Pertama, seseorang benar-benar melakukan suatu tindakan untuk memperlihatkan caranya kepada orang lain. Kedua, pembicara menyatakan tekad kuat untuk menyelesaikan atau mencapai sesuatu, seolah-olah berkata 'akan kubuktikan'. Makna tekad ini sering digunakan bersama kata seperti 絶対に atau 必ず.",
+        "nuance": "Lebih kuat daripada sekadar rencana. Dalam makna tekad, pembicara menonjolkan keyakinan bahwa ia akan membuktikan hasilnya melalui tindakan.",
+        "memo": "Pola ini memakai bentuk-て + みせる. Meskipun ditulis dengan bunyi みせる, makna bantu 'memperlihatkan/bertekad' lazimnya ditulis dengan hiragana.",
+        "register": "Netral hingga ekspresif; makna tekad terdengar tegas dan penuh keyakinan.",
+        "compare": [
+          {
+            "with": "～てみる",
+            "diff": "～てみる berarti mencoba melakukan sesuatu untuk melihat hasilnya. ～てみせる berarti memperlihatkan sesuatu dengan benar-benar melakukannya atau bertekad kuat untuk membuktikan hasilnya."
+          },
+          {
+            "with": "～つもりだ",
+            "diff": "～つもりだ menyatakan niat atau rencana. ～てみせる lebih tegas dan menekankan tekad untuk mewujudkan atau membuktikan sesuatu."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk-て sebelum みせる: 合格してみせる, bukan 合格するみせる.",
+          "Jangan menyamakan ～てみせる dengan ～てみる; yang satu menunjukkan demonstrasi/tekad, sedangkan yang lain berarti mencoba.",
+          "Makna tekad biasanya menggambarkan tekad pembicara sendiri, bukan janji bahwa orang lain pasti akan melakukan sesuatu."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>を<ruby>実際<rt>じっさい</rt></ruby>に<ruby>書<rt>か</rt></ruby>いてみせました。",
+            "id": "Guru memperlihatkan cara menulis yang benar dengan mempraktikkannya langsung."
+          },
+          {
+            "kanji": "<ruby>今度<rt>こんど</rt></ruby>こそ<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>してみせる。",
+            "id": "Kali ini saya pasti akan lulus ujian; akan saya buktikan."
+          },
+          {
+            "kanji": "どんなに<ruby>難<rt>むずか</rt></ruby>しくても、<ruby>最後<rt>さいご</rt></ruby>までやり<ruby>遂<rt>と</rt></ruby>げてみせます。",
+            "id": "Sesulit apa pun, saya akan menyelesaikannya sampai akhir."
+          }
+        ]
+      },
+      {
+        "level": "N3",
         "pattern": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak ...",
         "formula": "[Kata Kerja bentuk-ない] + ことには + [hasil negatif].<br>Contoh: <ruby>見<rt>み</rt></ruby>てみない（みてみない／sebelum mencoba melihat atau memeriksa）ことには、<ruby>分<rt>わ</rt></ruby>からない（わからない／tidak akan tahu atau bisa memastikan）。",
         "meaning": "kalau tidak ... terlebih dahulu, ... tidak bisa / tidak akan ...",
@@ -7807,6 +7846,54 @@
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>へ<ruby>向<rt>む</rt></ruby>かう<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>昔<rt>むかし</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>った。",
             "id": "Di tengah perjalanan menuju stasiun, saya bertemu teman lama."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-た／bentuk-ない・Kata Sifat・Kata Benda + まま — tetap dalam keadaan ...; tanpa mengubah ...",
+        "formula": "<b>Kata Kerja:</b> [bentuk-た／bentuk-ない] + まま。<br><b>Kata Sifat-い:</b> [bentuk biasa] + まま。<br><b>Kata Sifat-な:</b> [bentuk な] + まま。<br><b>Kata Benda:</b> [Kata Benda] + の + まま。<br><b>Kata tunjuk:</b> この／その／あの + まま。",
+        "meaning": "tetap seperti ...; dalam keadaan ...; tanpa mengubah keadaan ...",
+        "explanation": "～まま menyatakan bahwa suatu keadaan tetap berlangsung tanpa perubahan ketika tindakan lain terjadi atau dilakukan. Dengan kata kerja bentuk-た, pola ini menunjukkan keadaan yang merupakan hasil dari tindakan sebelumnya dan masih dipertahankan. Dengan kata kerja bentuk-ない, pola ini menunjukkan bahwa suatu tindakan tidak dilakukan dan keadaan tersebut tetap berlangsung. Pola ini juga dapat digunakan dengan kata sifat dan kata benda.",
+        "nuance": "Fokusnya adalah keadaan yang tetap sama, bukan dua tindakan yang berlangsung bersamaan. Apakah keadaan itu disengaja, terlupa, atau dianggap tidak biasa ditentukan oleh konteks.",
+        "memo": "Contoh: 電気をつけたまま寝る = tidur dengan lampu tetap menyala; 何も言わないまま帰る = pulang tanpa mengatakan apa pun; 昔のまま = tetap seperti dahulu.",
+        "register": "Netral; digunakan dalam percakapan maupun tulisan.",
+        "compare": [
+          {
+            "with": "～っぱなし",
+            "diff": "～まま menjelaskan keadaan yang dipertahankan tanpa perubahan. ～っぱなし sering memberi kesan tindakan dibiarkan begitu saja atau tidak dibereskan, terutama jika keadaan itu seharusnya diubah."
+          },
+          {
+            "with": "～ながら",
+            "diff": "～ながら menghubungkan dua tindakan yang dilakukan bersamaan oleh subjek yang sama. ～まま menunjukkan keadaan yang tetap berlangsung selama tindakan lain terjadi."
+          },
+          {
+            "with": "～てある",
+            "diff": "～てある menekankan keadaan hasil dari tindakan yang dilakukan dengan sengaja. ～まま hanya menyatakan bahwa keadaan tidak berubah, tanpa harus menjelaskan siapa yang sengaja mempertahankannya."
+          }
+        ],
+        "mistakes": [
+          "Untuk kata kerja yang menghasilkan keadaan, gunakan bentuk-た + まま: 電気をつけたまま, bukan 電気をつけるまま.",
+          "Untuk kata benda, gunakan の: 制服のまま.",
+          "Untuk kata sifat-な, gunakan な: 元気なまま.",
+          "Jangan menganggap ～まま selalu bermakna ceroboh; maknanya dapat netral atau positif sesuai konteks."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>電気<rt>でんき</rt></ruby>をつけたまま、<ruby>寝<rt>ね</rt></ruby>てしまいました。",
+            "id": "Saya tertidur dengan lampu tetap menyala."
+          },
+          {
+            "kanji": "<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わないまま、<ruby>部屋<rt>へや</rt></ruby>を<ruby>出<rt>で</rt></ruby>て<ruby>行<rt>い</rt></ruby>きました。",
+            "id": "Dia meninggalkan ruangan tanpa mengatakan apa pun."
+          },
+          {
+            "kanji": "<ruby>靴<rt>くつ</rt></ruby>を<ruby>履<rt>は</rt></ruby>いたまま、<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。",
+            "id": "Tolong jangan masuk ke ruangan dengan sepatu tetap dipakai."
+          },
+          {
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>は<ruby>十年前<rt>じゅうねんまえ</rt></ruby>のまま、あまり<ruby>変<rt>か</rt></ruby>わっていません。",
+            "id": "Kota ini tetap seperti sepuluh tahun yang lalu dan tidak banyak berubah."
           }
         ]
       },
