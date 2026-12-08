@@ -14351,12 +14351,6 @@
         "meaning": "diam; tetap tidak berbicara"
       },
       {
-        "kanji": "誰か",
-        "kana": "だれか",
-        "romaji": "dareka",
-        "meaning": "seseorang"
-      },
-      {
         "kanji": "頼る",
         "kana": "たよる",
         "romaji": "tayoru",
@@ -14405,12 +14399,6 @@
         "meaning": "melawan; menentang; melakukan perlawanan"
       },
       {
-        "kanji": "地球",
-        "kana": "ちきゅう",
-        "romaji": "chikyuu",
-        "meaning": "Bumi"
-      },
-      {
         "kanji": "地区",
         "kana": "ちく",
         "romaji": "chiku",
@@ -14445,18 +14433,6 @@
         "kana": "ちゅうこ",
         "romaji": "chuuko",
         "meaning": "barang bekas; barang second"
-      },
-      {
-        "kanji": "直接",
-        "kana": "ちょくせつ",
-        "romaji": "chokusetsu",
-        "meaning": "secara langsung; tanpa perantara"
-      },
-      {
-        "kanji": "独身",
-        "kana": "どくしん",
-        "romaji": "dokushin",
-        "meaning": "lajang; belum menikah"
       },
       {
         "kanji": "トラック",
@@ -14592,18 +14568,13 @@
       },
       {
         "title": "Informasi, ketepatan waktu, dan parkir",
-        "explanation": "直接（ちょくせつ／secara langsung） berarti melakukan sesuatu tanpa perantara. 内容（ないよう／isi; kandungan; rincian） menunjuk informasi yang terdapat di dalam sesuatu. 遅刻する（ちこくする／datang terlambat） berarti tidak tiba pada waktu yang ditentukan. 駐車する（ちゅうしゃする／memarkir kendaraan） berarti menghentikan dan menempatkan kendaraan di area parkir.",
+        "explanation": "内容（ないよう／isi; kandungan; rincian） menunjuk informasi yang terdapat di dalam dokumen, pesan, atau suatu hal. 遅刻する（ちこくする／datang terlambat） berarti tidak tiba pada waktu yang ditentukan. 駐車する（ちゅうしゃする／memarkir kendaraan） berarti menghentikan dan menempatkan kendaraan di area parkir.",
         "focusWords": [
-          "直接",
           "内容",
           "遅刻する",
           "駐車する"
         ],
         "collocations": [
-          {
-            "phrase": "<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>話<rt>はな</rt></ruby>す",
-            "meaning": "berbicara secara langsung"
-          },
           {
             "phrase": "<ruby>内容<rt>ないよう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
             "meaning": "memeriksa isi atau rincian"
@@ -14619,16 +14590,16 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>詳<rt>くわ</rt></ruby>しい<ruby>内容<rt>ないよう</rt></ruby>を<ruby>知<rt>し</rt></ruby>りたいので、<ruby>担当者<rt>たんとうしゃ</rt></ruby>に<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>聞<rt>き</rt></ruby>いてみた。",
-            "translation": "Karena ingin mengetahui rinciannya, saya mencoba bertanya langsung kepada penanggung jawab."
+            "kanji": "<ruby>詳<rt>くわ</rt></ruby>しい<ruby>内容<rt>ないよう</rt></ruby>を<ruby>知<rt>し</rt></ruby>りたいので、<ruby>担当者<rt>たんとうしゃ</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>してみた。",
+            "translation": "Karena ingin mengetahui rinciannya, saya mencoba bertanya kepada penanggung jawab."
           },
           {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れたため、<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>してしまった。",
             "translation": "Karena kereta terlambat, saya akhirnya terlambat menghadiri rapat."
           },
           {
-            "kanji": "この<ruby>資料<rt>しりょう</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>について、<ruby>後<rt>あと</rt></ruby>で<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>説明<rt>せつめい</rt></ruby>します。",
-            "translation": "Nanti saya akan menjelaskan isi dokumen ini secara langsung."
+            "kanji": "この<ruby>資料<rt>しりょう</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>について、<ruby>後<rt>あと</rt></ruby>で<ruby>詳<rt>くわ</rt></ruby>しく<ruby>説明<rt>せつめい</rt></ruby>します。",
+            "translation": "Nanti saya akan menjelaskan isi dokumen ini secara rinci."
           },
           {
             "kanji": "ここは<ruby>駐車禁止<rt>ちゅうしゃきんし</rt></ruby>ですから、<ruby>車<rt>くるま</rt></ruby>を<ruby>駐車<rt>ちゅうしゃ</rt></ruby>しないでください。",
@@ -14637,16 +14608,16 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Bertanya langsung kepada seseorang",
-            "formula": "[Pelaku] は + [Pihak yang ditanya] に + [Isi yang ditanyakan] を + 直接（ちょくせつ／secara langsung）聞く（きく／bertanya atau mendengarkan）。",
-            "explanation": "は memperkenalkan orang yang bertanya. に menandai pihak yang dituju, sedangkan を menandai isi yang ditanyakan. 直接 menerangkan bahwa komunikasi dilakukan tanpa perantara.",
-            "sourcePhrase": "担当者に直接聞く"
+            "title": "Mengonfirmasi isi suatu dokumen",
+            "formula": "[Pelaku] は + [Dokumen] の + 内容（ないよう／isi; rincian）を + 確認する（かくにんする／memeriksa; mengonfirmasi）。",
+            "explanation": "は memperkenalkan orang yang memeriksa. の menghubungkan dokumen dengan isinya, sedangkan を menandai isi yang diperiksa. 確認する digunakan untuk memastikan atau memeriksa informasi.",
+            "sourcePhrase": "資料の内容を確認する"
           }
         ],
         "usageNotes": [
           {
-            "title": "直接",
-            "text": "直接（ちょくせつ） berarti tanpa perantara. Lawan ungkapannya dapat berupa 間接的に（かんせつてきに／secara tidak langsung）."
+            "title": "内容",
+            "text": "内容（ないよう） menunjuk isi, kandungan, atau rincian yang terdapat dalam dokumen, penjelasan, pesan, atau kegiatan. Ungkapan umum: 内容を確認する（ないようをかくにんする／memeriksa isi atau rincian）。"
           },
           {
             "title": "遅刻する dan 駐車する",
@@ -14656,12 +14627,11 @@
       },
       {
         "title": "Tempat, kawasan, dan bumi",
-        "explanation": "地下（ちか／bawah tanah） menunjuk bagian yang berada di bawah permukaan tanah. 地区（ちく／distrik; kawasan） adalah wilayah yang dibatasi untuk tujuan tertentu. 地方（ちほう／daerah; wilayah lokal） merujuk pada daerah atau kawasan yang lebih luas. 地球（ちきゅう／Bumi） adalah planet tempat manusia hidup.",
+        "explanation": "地下（ちか／bawah tanah） menunjuk bagian yang berada di bawah permukaan tanah. 地区（ちく／distrik; kawasan） adalah wilayah yang dibatasi untuk tujuan tertentu. 地方（ちほう／daerah; wilayah lokal） merujuk pada daerah atau kawasan yang lebih luas.",
         "focusWords": [
           "地下",
           "地区",
-          "地方",
-          "地球"
+          "地方"
         ],
         "collocations": [
           {
@@ -14675,10 +14645,6 @@
           {
             "phrase": "<ruby>地方<rt>ちほう</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らす",
             "meaning": "tinggal di daerah"
-          },
-          {
-            "phrase": "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby>",
-            "meaning": "lingkungan bumi"
           }
         ],
         "examples": [
@@ -14693,20 +14659,12 @@
           {
             "kanji": "<ruby>地方<rt>ちほう</rt></ruby>によって、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や<ruby>方言<rt>ほうげん</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>う。",
             "translation": "Makanan dan dialek berbeda-beda menurut daerah."
-          },
-          {
-            "kanji": "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るために、できることから<ruby>始<rt>はじ</rt></ruby>めよう。",
-            "translation": "Mari mulai dari hal yang bisa kita lakukan untuk melindungi lingkungan bumi."
           }
         ],
         "usageNotes": [
           {
             "title": "地区 dan 地方",
             "text": "地区（ちく） biasanya menunjuk kawasan yang lebih spesifik atau memiliki batas tertentu. 地方（ちほう） lebih luas dan dapat merujuk pada daerah di luar pusat perkotaan atau suatu wilayah regional."
-          },
-          {
-            "title": "地下 dan 地球",
-            "text": "地下（ちか） berarti bagian bawah permukaan tanah, sedangkan 地球（ちきゅう） adalah nama planet Bumi."
           }
         ],
         "sentencePatterns": [
@@ -14720,12 +14678,10 @@
       },
       {
         "title": "Orang, keluarga, dan peran masyarakat",
-        "explanation": "父親（ちちおや／ayah） berarti orang tua laki-laki atau ayah. 独身（どくしん／lajang; belum menikah） menjelaskan status seseorang yang belum menikah. 知事（ちじ／gubernur prefektur） adalah kepala pemerintahan suatu prefektur di Jepang. 誰か（だれか／seseorang） digunakan ketika orang yang dimaksud tidak diketahui atau tidak disebutkan.",
+        "explanation": "父親（ちちおや／ayah） berarti orang tua laki-laki atau ayah. 知事（ちじ／gubernur prefektur） adalah kepala pemerintahan suatu prefektur di Jepang.",
         "focusWords": [
           "父親",
-          "独身",
-          "知事",
-          "誰か"
+          "知事"
         ],
         "collocations": [
           {
@@ -14733,30 +14689,14 @@
             "meaning": "ikut mengasuh anak sebagai seorang ayah"
           },
           {
-            "phrase": "<ruby>独身<rt>どくしん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>",
-            "meaning": "orang yang belum menikah"
-          },
-          {
             "phrase": "<ruby>知事<rt>ちじ</rt></ruby>が<ruby>説明<rt>せつめい</rt></ruby>する",
             "meaning": "gubernur memberikan penjelasan"
-          },
-          {
-            "phrase": "<ruby>誰<rt>だれ</rt></ruby>かが<ruby>訪<rt>たず</rt></ruby>ねてくる",
-            "meaning": "seseorang datang berkunjung"
           }
         ],
         "examples": [
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>子供<rt>こども</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれて、<ruby>父親<rt>ちちおや</rt></ruby>になった。",
             "translation": "Dia menjadi seorang ayah setelah anaknya lahir."
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>はまだ<ruby>独身<rt>どくしん</rt></ruby>で、<ruby>一人<rt>ひとり</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らしている。",
-            "translation": "Dia masih belum menikah dan tinggal seorang diri."
-          },
-          {
-            "kanji": "<ruby>誰<rt>だれ</rt></ruby>かが<ruby>玄関<rt>げんかん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>立<rt>た</rt></ruby>っている。",
-            "translation": "Seseorang sedang berdiri di depan pintu masuk."
           },
           {
             "kanji": "<ruby>知事<rt>ちじ</rt></ruby>は<ruby>地域<rt>ちいき</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>した。",
@@ -14767,14 +14707,6 @@
           {
             "title": "父親 dan 父",
             "text": "父親（ちちおや） berarti ayah atau orang tua laki-laki. 父（ちち） lebih lazim digunakan saat menyebut ayah sendiri kepada orang lain."
-          },
-          {
-            "title": "独身",
-            "text": "独身（どくしん） berarti belum menikah atau lajang. Kata ini tidak otomatis berarti orang tersebut tinggal sendirian."
-          },
-          {
-            "title": "誰か",
-            "text": "誰か（だれか） berarti seseorang yang identitasnya tidak disebutkan. Dalam kalimat positif, biasanya diikuti partikel seperti が atau を sesuai fungsi kata dalam kalimat."
           }
         ],
         "sentencePatterns": [
