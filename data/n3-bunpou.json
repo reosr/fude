@@ -22208,10 +22208,10 @@
         "meaning": "melaporkan berita; memberitakan"
       },
       {
-        "kanji": "新聞",
-        "kana": "しんぶん",
-        "romaji": "shinbun",
-        "meaning": "surat kabar; koran"
+        "kanji": "報告",
+        "kana": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "laporan; penyampaian informasi atau hasil kegiatan"
       },
       {
         "kanji": "新聞社",
@@ -22286,10 +22286,10 @@
         "meaning": "buku; bahan pustaka"
       },
       {
-        "kanji": "雑誌",
-        "kana": "ざっし",
-        "romaji": "zasshi",
-        "meaning": "majalah"
+        "kanji": "出版",
+        "kana": "しゅっぱん",
+        "romaji": "shuppan",
+        "meaning": "penerbitan; publikasi"
       },
       {
         "kanji": "週刊誌",
@@ -22358,10 +22358,10 @@
         "meaning": "menyiarkan"
       },
       {
-        "kanji": "番組",
-        "kana": "ばんぐみ",
-        "romaji": "bangumi",
-        "meaning": "acara; program siaran"
+        "kanji": "掲示",
+        "kana": "けいじ",
+        "romaji": "keiji",
+        "meaning": "pengumuman atau pemberitahuan yang dipasang; papan pengumuman"
       },
       {
         "kanji": "視聴者",
@@ -22378,12 +22378,12 @@
     ],
     "vocabLessons": [
       {
-        "title": "Pemberitaan dan media massa",
-        "explanation": "報道（ほうどう／pelaporan berita; pemberitaan） berarti pemberitaan atau pelaporan berita, sedangkan 報道する（ほうどうする／melaporkan berita; memberitakan） adalah kata kerjanya. 新聞（しんぶん／surat kabar; koran） adalah surat kabar dan 新聞社（しんぶんしゃ／perusahaan surat kabar） adalah perusahaan yang menerbitkannya. 報道機関（ほうどうきかん／lembaga media massa） merupakan istilah luas untuk lembaga yang menyampaikan berita kepada masyarakat.",
+        "title": "Pemberitaan, laporan, dan media massa",
+        "explanation": "報道（ほうどう／pemberitaan; pelaporan berita） adalah penyampaian informasi mengenai peristiwa kepada masyarakat. 報道する（ほうどうする／memberitakan） berarti melaporkan suatu peristiwa melalui media. 報告（ほうこく／laporan; penyampaian informasi） digunakan untuk menyampaikan hasil kegiatan atau informasi kepada pihak yang berkepentingan. 新聞社（しんぶんしゃ／perusahaan surat kabar） dan 報道機関（ほうどうきかん／lembaga media massa） merupakan organisasi yang menyampaikan informasi kepada publik.",
         "focusWords": [
           "報道",
           "報道する",
-          "新聞",
+          "報告",
           "新聞社",
           "報道機関"
         ],
@@ -22393,8 +22393,8 @@
             "meaning": "memberitakan secara akurat"
           },
           {
-            "phrase": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む",
-            "meaning": "membaca surat kabar"
+            "phrase": "<ruby>報告<rt>ほうこく</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>する",
+            "meaning": "menyerahkan laporan"
           },
           {
             "phrase": "<ruby>新聞社<rt>しんぶんしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
@@ -22402,51 +22402,51 @@
           },
           {
             "phrase": "<ruby>報道機関<rt>ほうどうきかん</rt></ruby>の<ruby>役割<rt>やくわり</rt></ruby>",
-            "meaning": "peran lembaga media"
+            "meaning": "peran lembaga media massa"
           },
           {
             "phrase": "<ruby>海外<rt>かいがい</rt></ruby>の<ruby>出来事<rt>できごと</rt></ruby>を<ruby>報道<rt>ほうどう</rt></ruby>する",
-            "meaning": "memberitakan peristiwa luar negeri"
+            "meaning": "memberitakan peristiwa di luar negeri"
           }
         ],
         "examples": [
           {
             "kanji": "<ruby>報道機関<rt>ほうどうきかん</rt></ruby>には、<ruby>社会<rt>しゃかい</rt></ruby>で<ruby>起<rt>お</rt></ruby>きている<ruby>出来事<rt>できごと</rt></ruby>を<ruby>正確<rt>せいかく</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>える<ruby>役割<rt>やくわり</rt></ruby>があります。",
-            "translation": "Lembaga media memiliki peran menyampaikan secara akurat peristiwa yang terjadi di masyarakat."
+            "translation": "Lembaga media massa memiliki peran menyampaikan peristiwa yang terjadi di masyarakat secara akurat."
           },
           {
             "kanji": "この<ruby>新聞社<rt>しんぶんしゃ</rt></ruby>は、<ruby>国内<rt>こくない</rt></ruby>だけでなく<ruby>海外<rt>かいがい</rt></ruby>のニュースも<ruby>報道<rt>ほうどう</rt></ruby>しています。",
-            "translation": "Perusahaan surat kabar ini memberitakan berita dari luar negeri, bukan hanya dari dalam negeri."
+            "translation": "Perusahaan surat kabar ini memberitakan berita dari luar negeri selain berita dalam negeri."
           },
           {
-            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで<ruby>社会<rt>しゃかい</rt></ruby>の<ruby>動<rt>うご</rt></ruby>きを<ruby>確認<rt>かくにん</rt></ruby>しています。",
-            "translation": "Setiap pagi, saya membaca koran untuk mengetahui perkembangan masyarakat."
+            "kanji": "<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>報告<rt>ほうこく</rt></ruby><ruby>書<rt>しょ</rt></ruby>にまとめました。",
+            "translation": "Saya merangkum hasil penyelidikan dalam sebuah laporan."
           },
           {
             "kanji": "<ruby>大<rt>おお</rt></ruby>きな<ruby>事件<rt>じけん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きると、<ruby>多<rt>おお</rt></ruby>くの<ruby>報道機関<rt>ほうどうきかん</rt></ruby>が<ruby>現場<rt>げんば</rt></ruby>に<ruby>集<rt>あつ</rt></ruby>まります。",
-            "translation": "Ketika terjadi peristiwa besar, banyak lembaga media berkumpul di lokasi kejadian."
+            "translation": "Ketika terjadi peristiwa besar, banyak lembaga media massa berkumpul di lokasi."
           },
           {
             "kanji": "<ruby>正<rt>ただ</rt></ruby>しい<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>報道<rt>ほうどう</rt></ruby>することは、メディアにとって<ruby>重要<rt>じゅうよう</rt></ruby>です。",
-            "translation": "Menyampaikan informasi yang benar merupakan hal penting bagi media."
+            "translation": "Memberitakan informasi yang benar merupakan hal penting bagi media."
           }
         ],
         "usageNotes": [
           {
-            "title": "報道 dan 報道する",
-            "text": "報道（ほうどう）adalah kata benda yang berarti pemberitaan. 報道する（ほうどうする／melaporkan berita; memberitakan） adalah kata kerja yang berarti memberitakan suatu peristiwa."
+            "title": "報道 dan 報告",
+            "text": "報道（ほうどう）berarti pelaporan berita kepada masyarakat. 報告（ほうこく）lebih luas dan berarti menyampaikan hasil, perkembangan, atau informasi kepada pihak tertentu."
           },
           {
             "title": "新聞社 dan 報道機関",
-            "text": "新聞社（しんぶんしゃ）secara khusus adalah perusahaan surat kabar. 報道機関（ほうどうきかん）mencakup berbagai lembaga pemberitaan."
+            "text": "新聞社（しんぶんしゃ）adalah perusahaan surat kabar. 報道機関（ほうどうきかん）adalah istilah lebih luas untuk lembaga yang mengumpulkan dan menyampaikan berita."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Memberitakan informasi secara akurat",
-            "formula": "[Media/jurnalis] は + [Informasi/peristiwa] を + 正確（せいかく／akurat）に + 報道する（ほうどうする／memberitakan）。",
-            "explanation": "は memperkenalkan media atau jurnalis. を menandai informasi yang diberitakan. 正確に（せいかくに／secara akurat） menerangkan cara penyampaian, sedangkan 報道する（ほうどうする／memberitakan） digunakan untuk menyampaikan berita kepada publik。",
-            "sourcePhrase": "正確に報道する"
+            "title": "Menyampaikan hasil penyelidikan",
+            "formula": "[Pelaku] は + [Hasil/kegiatan] を + 報告する（ほうこくする／melaporkan）。",
+            "explanation": "は memperkenalkan orang atau pihak yang menyampaikan informasi. を menandai hal yang dilaporkan. 報告する digunakan untuk menyampaikan hasil kegiatan atau perkembangan kepada pihak lain.",
+            "sourcePhrase": "調査の結果を報告する"
           }
         ]
       },
@@ -22525,13 +22525,14 @@
       },
       {
         "title": "Penerbitan dan penyuntingan",
-        "explanation": "出版社（しゅっぱんしゃ／penerbit） adalah perusahaan penerbitan. 編集する（へんしゅうする／menyunting; mengedit） berarti menyunting naskah, dan 編集者（へんしゅうしゃ／editor; penyunting） adalah orang yang bertanggung jawab atas penyuntingan. 原稿（げんこう／naskah; manuskrip） merupakan naskah sebelum diterbitkan, sedangkan 書籍（しょせき／buku; bahan pustaka） berarti buku atau bahan pustaka.",
+        "explanation": "原稿（げんこう／naskah; manuskrip） adalah tulisan yang disiapkan untuk diterbitkan. 出版社（しゅっぱんしゃ／penerbit） adalah perusahaan yang menerbitkan karya tulis. 編集する（へんしゅうする／menyunting; mengedit） berarti memeriksa dan memperbaiki susunan tulisan, sedangkan 編集者（へんしゅうしゃ／editor; penyunting） adalah orang yang melakukannya. 書籍（しょせき／buku; bahan pustaka） adalah terbitan dalam bentuk buku, dan 出版（しゅっぱん／penerbitan; publikasi） adalah proses menerbitkan karya.",
         "focusWords": [
           "原稿",
           "出版社",
           "編集する",
           "編集者",
-          "書籍"
+          "書籍",
+          "出版"
         ],
         "collocations": [
           {
@@ -22553,6 +22554,10 @@
           {
             "phrase": "<ruby>書籍<rt>しょせき</rt></ruby>を<ruby>出版<rt>しゅっぱん</rt></ruby>する",
             "meaning": "menerbitkan buku"
+          },
+          {
+            "phrase": "<ruby>出版<rt>しゅっぱん</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>",
+            "meaning": "rencana penerbitan"
           }
         ],
         "examples": [
@@ -22573,8 +22578,8 @@
             "translation": "Sebelum menyunting naskah, saya memikirkan susunan keseluruhannya."
           },
           {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>書籍<rt>しょせき</rt></ruby>を<ruby>出版<rt>しゅっぱん</rt></ruby>するまでには、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>関<rt>かか</rt></ruby>わっています。",
-            "translation": "Banyak orang terlibat sampai sebuah buku baru diterbitkan."
+            "kanji": "この<ruby>書籍<rt>しょせき</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby><ruby>出版<rt>しゅっぱん</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>です。",
+            "translation": "Buku ini dijadwalkan terbit tahun depan."
           }
         ],
         "usageNotes": [
@@ -22585,22 +22590,26 @@
           {
             "title": "出版社 dan 編集者",
             "text": "出版社（しゅっぱんしゃ）adalah perusahaan penerbit. 編集者（へんしゅうしゃ）adalah orang yang memeriksa dan menyunting naskah."
+          },
+          {
+            "title": "出版",
+            "text": "出版（しゅっぱん）adalah proses atau kegiatan menerbitkan karya dalam bentuk buku atau terbitan lainnya."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menulis naskah",
-            "formula": "[Penulis/jurnalis] は + 原稿（げんこう／naskah atau manuskrip）を + 書く（かく／menulis）。",
-            "explanation": "は memperkenalkan orang yang menulis. を menandai naskah yang ditulis. 原稿（げんこう／naskah） dapat berupa tulisan untuk buku, artikel, pidato, atau siaran。",
-            "sourcePhrase": "原稿を書く"
+            "title": "Mengirim naskah ke penerbit",
+            "formula": "[Penulis] は + 原稿（げんこう／naskah）を + 出版社（しゅっぱんしゃ／penerbit）に + 送る（おくる／mengirim）。",
+            "explanation": "を menandai naskah yang dikirim, sedangkan に menandai penerima. 送る berarti mengirim sesuatu kepada pihak lain.",
+            "sourcePhrase": "原稿を出版社に送る"
           }
         ]
       },
       {
-        "title": "Majalah dan susunan tulisan",
-        "explanation": "雑誌（ざっし／majalah） adalah majalah secara umum, sedangkan 週刊誌（しゅうかんし／majalah mingguan） adalah majalah yang terbit setiap minggu. 見出し（みだし／judul berita; tajuk） merupakan judul singkat yang menarik perhatian pembaca. 特集（とくしゅう／liputan atau rubrik khusus） adalah bagian khusus yang membahas satu tema, sedangkan 連載（れんさい／seri tulisan; penerbitan bersambung） adalah tulisan yang diterbitkan bersambung.",
+        "title": "Terbitan berkala dan susunan tulisan",
+        "explanation": "発行（はっこう／penerbitan; pengeluaran terbitan） digunakan ketika suatu terbitan resmi dikeluarkan atau diterbitkan. 週刊誌（しゅうかんし／majalah mingguan） adalah terbitan yang keluar setiap minggu. 見出し（みだし／judul berita; tajuk） merupakan judul singkat yang menarik perhatian pembaca. 特集（とくしゅう／liputan atau rubrik khusus） adalah bagian yang membahas satu tema, sedangkan 連載（れんさい／seri tulisan; penerbitan bersambung） adalah tulisan yang diterbitkan secara berkelanjutan.",
         "focusWords": [
-          "雑誌",
+          "発行",
           "週刊誌",
           "見出し",
           "特集",
@@ -22608,12 +22617,12 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む",
-            "meaning": "membaca majalah"
+            "phrase": "<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>発行<rt>はっこう</rt></ruby>する",
+            "meaning": "menerbitkan majalah"
           },
           {
             "phrase": "<ruby>週刊誌<rt>しゅうかんし</rt></ruby>の<ruby>見出し<rt>みだし</rt></ruby>",
-            "meaning": "judul pada majalah mingguan"
+            "meaning": "judul pada terbitan mingguan"
           },
           {
             "phrase": "<ruby>特集<rt>とくしゅう</rt></ruby>を<ruby>組<rt>く</rt></ruby>む",
@@ -22630,30 +22639,30 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>売店<rt>ばいてん</rt></ruby>で、<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>関<rt>かか</rt></ruby>する<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
-            "translation": "Saya membeli majalah tentang perjalanan di kios stasiun."
+            "kanji": "この<ruby>出版社<rt>しゅっぱんしゃ</rt></ruby>は、<ruby>毎月<rt>まいつき</rt></ruby>一つの<ruby>週刊誌<rt>しゅうかんし</rt></ruby>を<ruby>発行<rt>はっこう</rt></ruby>しています。",
+            "translation": "Penerbit ini menerbitkan satu terbitan mingguan setiap bulan."
           },
           {
             "kanji": "<ruby>週刊誌<rt>しゅうかんし</rt></ruby>の<ruby>見出し<rt>みだし</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>に<ruby>興味<rt>きょうみ</rt></ruby>を<ruby>持<rt>も</rt></ruby>ちました。",
-            "translation": "Setelah melihat judul majalah mingguan, saya tertarik pada isi artikelnya."
+            "translation": "Setelah melihat judul terbitan mingguan, saya tertarik pada isi artikelnya."
           },
           {
-            "kanji": "<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>雑誌<rt>ざっし</rt></ruby>では、<ruby>日本<rt>にほん</rt></ruby>の<ruby>伝統文化<rt>でんとうぶんか</rt></ruby>を<ruby>特集<rt>とくしゅう</rt></ruby>しています。",
-            "translation": "Majalah bulan ini memuat rubrik khusus tentang budaya tradisional Jepang."
+            "kanji": "この<ruby>出版物<rt>しゅっぱんぶつ</rt></ruby>では、<ruby>日本<rt>にほん</rt></ruby>の<ruby>伝統文化<rt>でんとうぶんか</rt></ruby>を<ruby>特集<rt>とくしゅう</rt></ruby>しています。",
+            "translation": "Terbitan ini memuat rubrik khusus tentang budaya tradisional Jepang."
           },
           {
             "kanji": "この<ruby>連載<rt>れんさい</rt></ruby>は<ruby>人気<rt>にんき</rt></ruby>があり、<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>多<rt>おお</rt></ruby>くの<ruby>読者<rt>どくしゃ</rt></ruby>が<ruby>読<rt>よ</rt></ruby>んでいます。",
             "translation": "Tulisan bersambung ini populer dan setiap minggu dibaca oleh banyak pembaca."
           },
           {
-            "kanji": "<ruby>見出し<rt>みだし</rt></ruby>だけで<ruby>判断<rt>はんだん</rt></ruby>せず、<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>も<ruby>読<rt>よ</rt></ruby>むようにしましょう。",
+            "kanji": "<ruby>見出<rt>みだ</rt></ruby>しだけで<ruby>判断<rt>はんだん</rt></ruby>せず、<ruby>記事<rt>きじ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>も<ruby>読<rt>よ</rt></ruby>むようにしましょう。",
             "translation": "Jangan menilai hanya dari judul; biasakan juga membaca isi artikelnya."
           }
         ],
         "usageNotes": [
           {
-            "title": "雑誌 dan 週刊誌",
-            "text": "雑誌（ざっし）adalah majalah secara umum. 週刊誌（しゅうかんし）adalah majalah yang diterbitkan setiap minggu."
+            "title": "発行 dan 出版",
+            "text": "発行（はっこう）menekankan tindakan mengeluarkan terbitan atau dokumen secara resmi. 出版（しゅっぱん）lebih menekankan penerbitan karya untuk dibaca masyarakat."
           },
           {
             "title": "見出し dan 特集",
@@ -22662,10 +22671,10 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Membaca majalah",
-            "formula": "[Pembaca] は + 雑誌（ざっし／majalah）を + 読む（よむ／membaca）。",
-            "explanation": "は memperkenalkan orang yang membaca. を menandai majalah yang dibaca. 読む（よむ／membaca） menjadi kata kerja utama。",
-            "sourcePhrase": "雑誌を読む"
+            "title": "Menerbitkan terbitan berkala",
+            "formula": "[Penerbit] は + [Terbitan] を + 発行する（はっこうする／menerbitkan; mengeluarkan）。",
+            "explanation": "を menandai terbitan yang dikeluarkan. 発行する digunakan untuk menerbitkan majalah, buletin, dokumen, atau materi resmi.",
+            "sourcePhrase": "週刊誌を発行する"
           }
         ]
       },
@@ -22743,12 +22752,12 @@
         ]
       },
       {
-        "title": "Penyiaran dan distribusi konten",
-        "explanation": "放送局（ほうそうきょく／stasiun penyiaran） adalah stasiun yang menyiarkan program. 放送する（ほうそうする／menyiarkan） berarti menyiarkan melalui radio atau televisi, sedangkan 番組（ばんぐみ／acara; program siaran） adalah acara siaran. 視聴者（しちょうしゃ／pemirsa） merupakan orang yang menonton program. 配信する（はいしんする／mendistribusikan konten secara digital） berarti mendistribusikan konten melalui layanan digital atau jaringan.",
+        "title": "Penyiaran, pengumuman, dan distribusi konten",
+        "explanation": "放送局（ほうそうきょく／stasiun penyiaran） adalah stasiun yang menyiarkan program. 放送する（ほうそうする／menyiarkan） berarti menyiarkan melalui radio atau televisi. 掲示（けいじ／pengumuman atau pemberitahuan yang dipasang） adalah informasi yang ditempel atau ditampilkan di tempat umum. 視聴者（しちょうしゃ／pemirsa） merupakan orang yang menonton program. 配信する（はいしんする／mendistribusikan konten secara digital） berarti menyebarkan konten melalui layanan digital atau jaringan.",
         "focusWords": [
           "放送局",
           "放送する",
-          "番組",
+          "掲示",
           "視聴者",
           "配信する"
         ],
@@ -22762,8 +22771,8 @@
             "meaning": "menyiarkan berita"
           },
           {
-            "phrase": "<ruby>人気<rt>にんき</rt></ruby>の<ruby>番組<rt>ばんぐみ</rt></ruby>",
-            "meaning": "program populer"
+            "phrase": "お<ruby>知<rt>し</rt></ruby>らせを<ruby>掲示<rt>けいじ</rt></ruby>する",
+            "meaning": "memasang pengumuman"
           },
           {
             "phrase": "<ruby>視聴者<rt>しちょうしゃ</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>",
@@ -22780,42 +22789,53 @@
             "translation": "Stasiun penyiaran ini menyiarkan berita setiap pagi."
           },
           {
-            "kanji": "<ruby>子供<rt>こども</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>番組<rt>ばんぐみ</rt></ruby>は、<ruby>分<rt>わ</rt></ruby>かりやすい<ruby>言葉<rt>ことば</rt></ruby>で<ruby>説明<rt>せつめい</rt></ruby>しています。",
-            "translation": "Program untuk anak-anak menjelaskan sesuatu dengan kata-kata yang mudah dipahami."
+            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>入口<rt>いりぐち</rt></ruby>に、<ruby>行事<rt>ぎょうじ</rt></ruby>についてのお<ruby>知<rt>し</rt></ruby>らせが<ruby>掲示<rt>けいじ</rt></ruby>されています。",
+            "translation": "Pengumuman mengenai kegiatan dipasang di pintu masuk sekolah."
           },
           {
             "kanji": "<ruby>番組<rt>ばんぐみ</rt></ruby>の<ruby>最後<rt>さいご</rt></ruby>に、<ruby>視聴者<rt>しちょうしゃ</rt></ruby>からの<ruby>質問<rt>しつもん</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>しました。",
-            "translation": "Di akhir acara, pertanyaan dari para pemirsa diperkenalkan."
+            "translation": "Di akhir program, pertanyaan dari para pemirsa diperkenalkan."
           },
           {
             "kanji": "この<ruby>会社<rt>かいしゃ</rt></ruby>は、インターネットで<ruby>音楽<rt>おんがく</rt></ruby>や<ruby>映像<rt>えいぞう</rt></ruby>を<ruby>配信<rt>はいしん</rt></ruby>しています。",
             "translation": "Perusahaan ini mendistribusikan musik dan video melalui internet."
           },
           {
-            "kanji": "<ruby>視聴者<rt>しちょうしゃ</rt></ruby>の<ruby>反応<rt>はんのう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>して、<ruby>次<rt>つぎ</rt></ruby>の<ruby>番組<rt>ばんぐみ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えます。",
-            "translation": "Kami memeriksa tanggapan pemirsa lalu memikirkan isi program berikutnya."
+            "kanji": "<ruby>視聴者<rt>しちょうしゃ</rt></ruby>の<ruby>反応<rt>はんのう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>して、<ruby>次<rt>つぎ</rt></ruby>の<ruby>放送<rt>ほうそう</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えます。",
+            "translation": "Kami memeriksa tanggapan pemirsa lalu memikirkan isi siaran berikutnya."
           }
         ],
         "usageNotes": [
           {
             "title": "放送する dan 配信する",
-            "text": "放送（ほうそう／menyiarkan）する（ほうそうする）umumnya untuk siaran radio atau televisi. 配信（はいしん／mendistribusikan konten secara digital）する（はいしんする）sering digunakan untuk distribusi konten melalui internet."
+            "text": "放送（ほうそう）する umumnya digunakan untuk siaran radio atau televisi. 配信（はいしん）する sering digunakan untuk distribusi konten melalui internet."
           },
           {
-            "title": "番組 dan 視聴者",
-            "text": "番組（ばんぐみ）adalah acara siaran. 視聴者（しちょうしゃ）adalah orang yang menonton atau menyimak program."
+            "title": "掲示",
+            "text": "掲示（けいじ）adalah pengumuman atau informasi yang dipasang agar dapat dibaca banyak orang, misalnya di papan pengumuman."
+          },
+          {
+            "title": "視聴者",
+            "text": "視聴者（しちょうしゃ）adalah orang yang menonton atau menyimak siaran atau konten video."
           }
         ],
         "sentencePatterns": [
           {
+            "title": "Memasang pengumuman",
+            "formula": "[Pihak] は + お知らせ（pengumuman）を + 掲示する（けいじする／memasang atau menampilkan pengumuman）。",
+            "explanation": "を menandai informasi yang dipasang. 掲示する berarti memasang pengumuman atau pemberitahuan di tempat yang dapat dilihat orang.",
+            "sourcePhrase": "お知らせを掲示する"
+          },
+          {
             "title": "Menyiarkan berita",
             "formula": "[Stasiun penyiaran/media] は + ニュース（berita）を + 放送する（ほうそうする／menyiarkan）。",
-            "explanation": "は memperkenalkan stasiun atau media penyiaran. を menandai berita yang disiarkan. 放送する（ほうそうする／menyiarkan） digunakan untuk menayangkan berita, acara, atau program melalui media penyiaran。",
+            "explanation": "は memperkenalkan stasiun atau media penyiaran. を menandai berita yang disiarkan. 放送する digunakan untuk menayangkan berita, acara, atau program melalui media penyiaran.",
             "sourcePhrase": "ニュースを放送する"
           }
         ]
       }
-    ]
+    ],
+    "vocabAttribution": "Sebanyak tiga kosakata tambahan di bab ini diadaptasi dari OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG, lisensi CC BY-SA 4.0. Glos Bahasa Indonesia disunting untuk Fude; penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 31,
