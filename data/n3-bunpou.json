@@ -6325,7 +6325,7 @@
     "bab": 7,
     "level": "N3",
     "title": "N3 Bunpou 7: Kata Kerja Gabungan, Pengalaman, dan Urgensi",
-    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, ～てはいられない, ～そうになる, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
+    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, ～てはいられない, ～そうになる, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu, sedangkan ～てしょうがない／～てしかたがない menyatakan perasaan atau sensasi yang sangat kuat; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
     "grammar": [
       {
         "level": "N3",
@@ -7173,6 +7173,50 @@
           {
             "kanji": "<ruby>分<rt>わ</rt></ruby>からないまま<ruby>一人<rt>ひとり</rt></ruby>で<ruby>悩<rt>なや</rt></ruby>んでいてもしかたがない。",
             "id": "Tidak ada gunanya terus memikirkan masalah sendirian tanpa memahaminya."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な atau Kata Benda + で + しょうがない／しかたがない／たまらない — sangat ...; tidak tertahankan",
+        "formula": "<b>Kata Kerja bentuk-て:</b> [Vて] + しょうがない／しかたがない／たまらない。<br><b>Kata Sifat-い:</b> [Aくて] + ...。<br><b>Kata Sifat-な／Kata Benda:</b> [Aで／Nで] + ...。<br>Contoh: 会いたい → 会いたくてしょうがない; 痛い → 痛くてたまらない; 心配だ → 心配でしかたがない。",
+        "meaning": "sangat ...; ... sekali sampai tidak tertahankan; tidak bisa menahan perasaan ...",
+        "explanation": "～てしょうがない／～てしかたがない／～てたまらない menyatakan perasaan, keinginan, atau sensasi fisik yang begitu kuat sehingga sulit dikendalikan atau ditahan. Pola ini lazim dipakai dengan kata yang menunjukkan perasaan atau keadaan tubuh, seperti 会いたい、心配だ、眠い、痛い、気になる, dan 楽しみだ. ～しょうがない lebih sering terdengar dalam percakapan, sedangkan ～しかたがない terasa sedikit lebih lengkap/formal; ～たまらない menekankan intensitas yang sangat kuat.",
+        "nuance": "Menunjukkan perasaan atau sensasi yang meluap dari dalam diri pembicara. Pola ini tidak menyatakan bahwa suatu tindakan sia-sia; fungsi tersebut dimiliki ～てもしょうがない.",
+        "memo": "Bandingkan 痛くてしょうがない (sakit sekali) dengan 心配してもしょうがない (percuma khawatir). Kehadiran も mengubah fungsi dan makna pola.",
+        "register": "Netral; ～しょうがない umum dalam percakapan, sedangkan ～しかたがない dan ～たまらない juga sering digunakan dalam tulisan atau narasi.",
+        "compare": [
+          {
+            "with": "～てもしょうがない／～てもしかたがない",
+            "diff": "～てしょうがない (tanpa も) menyatakan perasaan atau sensasi yang sangat kuat, misalnya 眠くてしょうがない (mengantuk sekali). ～てもしょうがない (dengan も) menyatakan bahwa melakukan sesuatu tidak ada gunanya, misalnya 心配してもしょうがない (percuma khawatir)."
+          },
+          {
+            "with": "～てならない",
+            "diff": "Keduanya dapat menyatakan perasaan yang sulit dikendalikan. ～てならない cenderung lebih formal/tertulis dan sering dipakai untuk perasaan atau pikiran batin; ～てしょうがない lebih umum dalam percakapan dan juga dapat digunakan untuk sensasi fisik."
+          }
+        ],
+        "mistakes": [
+          "Perhatikan ada atau tidaknya も: 痛くてしょうがない berarti sangat sakit, sedangkan 痛くてもしょうがない berarti tidak ada gunanya meskipun sakit (makna bergantung konteks).",
+          "Untuk kata sifat-い, gunakan bentuk くて: 眠い → 眠くてしょうがない.",
+          "Untuk kata sifat-な atau kata benda, gunakan で: 心配だ → 心配でしかたがない.",
+          "Pola ini biasanya menyatakan perasaan pembicara sendiri; untuk melaporkan perasaan orang lain, konteks atau bentuk seperti ～ようだ／～らしい dapat diperlukan."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>あまり<ruby>寝<rt>ね</rt></ruby>られなかったので、<ruby>眠<rt>ねむ</rt></ruby>くてしょうがない。",
+            "id": "Karena kemarin tidak bisa tidur cukup, saya mengantuk sekali."
+          },
+          {
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>が<ruby>気<rt>き</rt></ruby>になってしかたがない。",
+            "id": "Saya terus memikirkan hasil ujian dan tidak bisa berhenti merasa penasaran."
+          },
+          {
+            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>旅行<rt>りょこう</rt></ruby>が<ruby>楽<rt>たの</rt></ruby>しみでたまらない。",
+            "id": "Saya sangat tidak sabar menantikan perjalanan minggu depan."
+          },
+          {
+            "kanji": "<ruby>足<rt>あし</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>くてしょうがないので、少し<ruby>休<rt>やす</rt></ruby>みます。",
+            "id": "Kaki saya sakit sekali, jadi saya akan beristirahat sebentar."
           }
         ]
       }
