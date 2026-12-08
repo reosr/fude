@@ -4621,10 +4621,10 @@
         ]
       },
       {
-        "pattern": "【Pola 4】V bentuk ない + で + V2 — Melakukan V2 tanpa melakukan V1",
-        "formula": "<b>Kata kerja bentuk ない (hapus い) + で + tindakan utama。</b><br><br>• <ruby>食<rt>た</rt></ruby>べない → <ruby>食<rt>た</rt></ruby>べないで。<br>• <ruby>行<rt>い</rt></ruby>かない → <ruby>行<rt>い</rt></ruby>かないで。<br>• しない → しないで。<br>• <ruby>来<rt>こ</rt></ruby>ない → <ruby>来<rt>こ</rt></ruby>ないで。<br><br>Subjek V1 dan V2 biasanya sama. V2 adalah tindakan yang benar-benar dilakukan.",
+        "pattern": "【Pola 4】V bentuk ない + で／V bentuk ない (ない → ず) + に + V2 — melakukan V2 tanpa melakukan V1",
+        "formula": "<b>Bentuk umum:</b> Kata kerja bentuk ない + で + tindakan utama。<br><b>Variasi lebih formal/tertulis:</b> hilangkan ない, ganti dengan ず, lalu tambahkan に。<br><br>• 食べない → 食べないで／食べずに。<br>• 行かない → 行かないで／行かずに。<br>• しない → しないで／せずに。<br>• 来ない → 来ないで／来ずに（こずに）。<br><br>Subjek V1 dan V2 biasanya sama. V2 adalah tindakan yang benar-benar dilakukan.",
         "meaning": "Melakukan tindakan utama tanpa melakukan tindakan lain yang disebutkan sebelumnya; kadang berarti memilih V2 alih-alih V1.",
-        "explanation": "Pola ini menyatakan bahwa seseorang melakukan tindakan utama tanpa melakukan tindakan yang disebutkan pada bagian Vないで. Dalam konteks tertentu, pola ini juga berarti memilih melakukan V2 sebagai pengganti V1 ketika keduanya merupakan pilihan yang berbeda.<br><br><b>Langkah membuat:</b><br>1. Ubah V1 ke bentuk ない.<br>2. Hilangkan い di akhir bentuk ない.<br>3. Tambahkan で, lalu lanjutkan dengan tindakan utama V2.<br><br><b>Jangan tertukar:</b><br>• Vないで + V2: melakukan V2 tanpa melakukan V1 (cara/keadaan).<br>• Vなくて: dapat menyatakan sebab/alasan, misalnya <ruby>時間<rt>じかん</rt></ruby>がなくて <ruby>困<rt>こま</rt></ruby>りました (karena tidak ada waktu, saya kesulitan).<br>• Vないでください: permintaan agar seseorang tidak melakukan V1.<br><br>Ungkapan Vないで dapat pula menyatakan pilihan: <ruby>日曜日<rt>にちようび</rt></ruby>は どこも <ruby>行<rt>い</rt></ruby>かないで、うちで <ruby>休<rt>やす</rt></ruby>みます (hari Minggu saya memilih beristirahat di rumah tanpa pergi ke mana-mana).",
+        "explanation": "Pola ini menyatakan bahwa seseorang melakukan tindakan utama tanpa melakukan tindakan yang disebutkan pada bagian Vないで. Dalam konteks tertentu, pola ini juga berarti memilih melakukan V2 sebagai pengganti V1 ketika keduanya merupakan pilihan yang berbeda.<br><br><b>Langkah membuat:</b><br>1. Ubah V1 ke bentuk ない.<br>2. Hilangkan い di akhir bentuk ない.<br>3. Tambahkan で, lalu lanjutkan dengan tindakan utama V2.<br><br><b>Jangan tertukar:</b><br>• Vないで + V2: melakukan V2 tanpa melakukan V1 (cara/keadaan).<br>• Vなくて: dapat menyatakan sebab/alasan, misalnya <ruby>時間<rt>じかん</rt></ruby>がなくて <ruby>困<rt>こま</rt></ruby>りました (karena tidak ada waktu, saya kesulitan).<br>• Vないでください: permintaan agar seseorang tidak melakukan V1.<br><br>Bentuk yang lebih tertulis/formal ～ずに mempunyai makna dasar yang sama dengan ～ないで. Buang ない dari bentuk negatif dan tambahkan ずに; bentuk khususnya adalah する → せずに dan 来る → 来ずに（こずに）. Jangan gunakan ～ずにください untuk permintaan; gunakan ～ないでください.<br><br>Ungkapan Vないで dapat pula menyatakan pilihan: <ruby>日曜日<rt>にちようび</rt></ruby>は どこも <ruby>行<rt>い</rt></ruby>かないで、うちで <ruby>休<rt>やす</rt></ruby>みます (hari Minggu saya memilih beristirahat di rumah tanpa pergi ke mana-mana).",
         "examples": [
           {
             "kanji": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べないで、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。",
@@ -4637,7 +4637,25 @@
           {
             "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>は どこも <ruby>行<rt>い</rt></ruby>かないで、うちで ゆっくり <ruby>休<rt>やす</rt></ruby>みます。",
             "id": "Hari Minggu saya tidak pergi ke mana-mana dan bersantai di rumah."
+          },
+          {
+            "kanji": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べずに、<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+            "id": "Saya pergi ke sekolah tanpa sarapan. (variasi tertulis dari 食べないで)"
+          },
+          {
+            "kanji": "<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わずに<ruby>帰<rt>かえ</rt></ruby>りました。",
+            "id": "Saya pulang tanpa mengatakan apa pun. (variasi tertulis dari 言わないで)"
           }
+        ],
+        "compare": [
+          {
+            "with": "～ずに",
+            "diff": "～ずに adalah variasi lebih formal/tertulis dari ～ないで dan menyatakan tindakan yang dilakukan tanpa melakukan tindakan sebelumnya. Ini bukan pola yang bermakna berbeda; perbedaannya terutama pada register dan bentuk konjugasi."
+          }
+        ],
+        "mistakes": [
+          "Untuk bentuk formal ～ずに, する menjadi せずに (bukan しずに) dan 来る menjadi 来ずに（こずに）.",
+          "Jangan gunakan ～ずにください untuk larangan atau permintaan; gunakan ～ないでください."
         ]
       },
       {
