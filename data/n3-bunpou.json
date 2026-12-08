@@ -6909,7 +6909,7 @@
     "bab": 7,
     "level": "N3",
     "title": "N3 Bunpou 7: Kata Kerja Gabungan, Pengalaman, dan Urgensi",
-    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てみると (hasil yang ditemukan setelah mencoba), ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan penemuan, kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, ～てはいられない, ～そうになる, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Catatan bentuk:</b> ～ずに adalah variasi yang lebih formal/tertulis dari ～ないで yang sudah dipelajari di N4; pada tingkat ini perhatikan nuansa register dan bentuk khusus する → せずに. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu, sedangkan ～てしょうがない／～てしかたがない menyatakan perasaan atau sensasi yang sangat kuat; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
+    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てみると (hasil yang ditemukan setelah mencoba), ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan penemuan, kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, ～てはいられない, ～そうになる, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Catatan bentuk:</b> bentuk dasar ～ずに sudah ditempatkan di N4 sebagai variasi tertulis dari ～ないで. Bab ini mempertahankan pola majemuk ～ずにはいられない karena maknanya 'tidak bisa menahan diri untuk melakukan sesuatu', bukan 'tanpa melakukan'. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu, sedangkan ～てしょうがない／～てしかたがない menyatakan perasaan atau sensasi yang sangat kuat; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
     "grammar": [
       {
         "level": "N3",
@@ -7288,46 +7288,6 @@
           {
             "kanji": "<ruby>証拠<rt>しょうこ</rt></ruby>がない<ruby>以上<rt>いじょう</rt></ruby>、それが<ruby>事実<rt>じじつ</rt></ruby>かどうか<ruby>確<rt>たし</rt></ruby>かめようがない。",
             "id": "Karena tidak ada bukti, tidak ada cara untuk memastikan apakah hal itu benar."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Kerja bentuk-ない (ない diganti ず) + に — tanpa melakukan ...; dengan tidak ...",
-        "formula": "[Kata Kerja bentuk-ない, ganti ない menjadi ず] + に。<br>食べない → 食べずに。<br>行かない → 行かずに。<br><b>Pengecualian:</b> する → せずに；来る（くる）→ 来ずに（こずに）。",
-        "meaning": "tanpa melakukan ...; dengan tidak ...",
-        "explanation": "～ずに menyatakan bahwa suatu tindakan tidak dilakukan sebelum atau ketika tindakan lain terjadi. Pola ini merupakan bentuk yang lebih ringkas dan cenderung lebih formal/tertulis daripada ～ないで, tetapi maknanya sering sama. Biasanya dua tindakan dilakukan oleh subjek yang sama.",
-        "nuance": "Memberi kesan lebih tertulis atau formal dibandingkan ～ないで. Dapat digunakan dalam penjelasan, narasi, instruksi, dan percakapan yang netral.",
-        "memo": "朝ご飯を食べずに出かけた = pergi tanpa sarapan. Ingat bentuk khusus する → せずに dan 来る → 来ずに（こずに）.",
-        "register": "Netral hingga formal; lebih sering terlihat dalam tulisan daripada ないで.",
-        "compare": [
-          {
-            "with": "～ないで",
-            "diff": "Keduanya sering berarti 'tanpa melakukan'. ～ないで lebih umum dalam percakapan; ～ずに lebih ringkas dan cenderung formal/tertulis."
-          },
-          {
-            "with": "～ずにはいられない",
-            "diff": "～ずに hanya menyatakan bahwa suatu tindakan tidak dilakukan. ～ずにはいられない adalah pola tetap yang berarti 'tidak bisa menahan diri untuk melakukan sesuatu'."
-          }
-        ],
-        "mistakes": [
-          "Jangan lupa menghapus ない dan menggantinya dengan ず: 食べない → 食べずに.",
-          "する menjadi せずに, bukan しずに.",
-          "来る menjadi 来ずに（こずに）.",
-          "Jangan samakan ～ずに dengan ～ずにはいられない; fungsi dan maknanya berbeda."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べずに、<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
-            "id": "Saya pergi ke sekolah tanpa sarapan."
-          },
-          {
-            "kanji": "<ruby>辞書<rt>じしょ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>わずに、この<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みました。",
-            "id": "Saya membaca teks ini tanpa menggunakan kamus."
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わずに<ruby>帰<rt>かえ</rt></ruby>ってしまった。",
-            "id": "Dia pulang tanpa mengatakan apa pun."
           }
         ]
       },
