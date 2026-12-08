@@ -9604,14 +9604,6 @@
         "imageUrl": "https://loremflickr.com/400/300/hang"
       },
       {
-        "kanji": "飾ります",
-        "kana": "かざります",
-        "romaji": "kazarimasu",
-        "meaning": "menghias",
-        "imageQuery": "decorate",
-        "imageUrl": "https://loremflickr.com/400/300/decorate"
-      },
-      {
         "kanji": "並べます",
         "kana": "ならべます",
         "romaji": "narabemasu",
@@ -9636,36 +9628,20 @@
         "imageUrl": "https://loremflickr.com/400/300/prepare"
       },
       {
-        "kanji": "掃除します",
-        "kana": "そうじします",
-        "romaji": "soujishimasu",
-        "meaning": "membersihkan",
-        "imageQuery": "clean",
-        "imageUrl": "https://loremflickr.com/400/300/clean"
+        "kanji": "知らせます",
+        "kana": "しらせます",
+        "romaji": "shirasemasu",
+        "meaning": "memberi tahu; mengabarkan",
+        "imageQuery": "inform notify",
+        "imageUrl": "https://loremflickr.com/400/300/notice"
       },
       {
-        "kanji": "片づけます",
-        "kana": "かたづけます",
-        "romaji": "katazukemasu",
-        "meaning": "merapikan",
-        "imageQuery": "tidy up",
-        "imageUrl": "https://loremflickr.com/400/300/tidy"
-      },
-      {
-        "kanji": "準備",
-        "kana": "じゅんび",
-        "romaji": "junbi",
-        "meaning": "persiapan",
-        "imageQuery": "preparation",
-        "imageUrl": "https://loremflickr.com/400/300/preparation"
-      },
-      {
-        "kanji": "用事",
-        "kana": "ようじ",
-        "romaji": "youji",
-        "meaning": "urusan",
-        "imageQuery": "errand",
-        "imageUrl": "https://loremflickr.com/400/300/errand"
+        "kanji": "相談します",
+        "kana": "そうだんします",
+        "romaji": "soudanshimasu",
+        "meaning": "berkonsultasi; berdiskusi",
+        "imageQuery": "consultation discussion",
+        "imageUrl": "https://loremflickr.com/400/300/discussion"
       },
       {
         "kanji": "予約",
@@ -9674,30 +9650,6 @@
         "meaning": "reservasi",
         "imageQuery": "reservation",
         "imageUrl": "https://loremflickr.com/400/300/reservation"
-      },
-      {
-        "kanji": "忘れ物",
-        "kana": "わすれもの",
-        "romaji": "wasuremono",
-        "meaning": "barang tertinggal",
-        "imageQuery": "lost item",
-        "imageUrl": "https://loremflickr.com/400/300/lost"
-      },
-      {
-        "kanji": "財布",
-        "kana": "さいふ",
-        "romaji": "saifu",
-        "meaning": "dompet",
-        "imageQuery": "wallet",
-        "imageUrl": "https://loremflickr.com/400/300/wallet"
-      },
-      {
-        "kanji": "書類",
-        "kana": "しょるい",
-        "romaji": "shorui",
-        "meaning": "dokumen",
-        "imageQuery": "documents",
-        "imageUrl": "https://loremflickr.com/400/300/documents"
       },
       {
         "kanji": "荷造り",
@@ -9716,52 +9668,12 @@
         "imageUrl": "https://loremflickr.com/400/300/business"
       },
       {
-        "kanji": "旅行",
-        "kana": "りょこう",
-        "romaji": "ryokou",
-        "meaning": "perjalanan",
-        "imageQuery": "travel",
-        "imageUrl": "https://loremflickr.com/400/300/travel"
-      },
-      {
-        "kanji": "全部",
-        "kana": "ぜんぶ",
-        "romaji": "zenbu",
-        "meaning": "semua",
-        "imageQuery": "all",
-        "imageUrl": "https://loremflickr.com/400/300/all"
-      },
-      {
-        "kanji": "うっかり",
-        "kana": "うっかり",
-        "romaji": "ukkari",
-        "meaning": "tanpa sengaja/lalai",
-        "imageQuery": "careless",
-        "imageUrl": "https://loremflickr.com/400/300/careless"
-      },
-      {
         "kanji": "残します",
         "kana": "のこします",
         "romaji": "nokoshimasu",
         "meaning": "menyisakan",
         "imageQuery": "leave over",
         "imageUrl": "https://loremflickr.com/400/300/leftover"
-      },
-      {
-        "kanji": "間に合わせます",
-        "kana": "まにあわせます",
-        "romaji": "maniawasemasu",
-        "meaning": "menyelesaikan tepat waktu",
-        "imageQuery": "on time",
-        "imageUrl": "https://loremflickr.com/400/300/time"
-      },
-      {
-        "kanji": "ホテル",
-        "kana": "ホテル",
-        "romaji": "hoteru",
-        "meaning": "hotel",
-        "imageQuery": "hotel",
-        "imageUrl": "https://loremflickr.com/400/300/hotel"
       },
       {
         "kanji": "植えます",
@@ -9796,14 +9708,6 @@
         "imageUrl": "https://loremflickr.com/400/300/put-away"
       },
       {
-        "kanji": "決めます",
-        "kana": "きめます",
-        "romaji": "kimemasu",
-        "meaning": "memutuskan",
-        "imageQuery": "decide",
-        "imageUrl": "https://loremflickr.com/400/300/decide"
-      },
-      {
         "kanji": "予習します",
         "kana": "よしゅうします",
         "romaji": "yoshuushimasu",
@@ -9818,6 +9722,14 @@
         "meaning": "mengulang pelajaran",
         "imageQuery": "review one's lesson",
         "imageUrl": "https://loremflickr.com/400/300/review-one-s-lesson"
+      },
+      {
+        "kanji": "お子さん",
+        "kana": "おこさん",
+        "romaji": "okosan",
+        "meaning": "anak orang lain (ungkapan sopan)",
+        "imageQuery": "child",
+        "imageUrl": "https://loremflickr.com/400/300/child"
       },
       {
         "kanji": "授業",
@@ -9884,14 +9796,6 @@
         "imageUrl": "https://loremflickr.com/400/300/meeting"
       },
       {
-        "kanji": "予定",
-        "kana": "よてい",
-        "romaji": "yotei",
-        "meaning": "rencana; jadwal",
-        "imageQuery": "plan, schedule",
-        "imageUrl": "https://loremflickr.com/400/300/plan-schedule"
-      },
-      {
         "kanji": "お知らせ",
         "kana": "おしらせ",
         "romaji": "oshirase",
@@ -9908,14 +9812,6 @@
         "imageUrl": "https://loremflickr.com/400/300/trash-box"
       },
       {
-        "kanji": "人形",
-        "kana": "にんぎょう",
-        "romaji": "ningyou",
-        "meaning": "boneka",
-        "imageQuery": "doll",
-        "imageUrl": "https://loremflickr.com/400/300/doll"
-      },
-      {
         "kanji": "鏡",
         "kana": "かがみ",
         "romaji": "kagami",
@@ -9924,172 +9820,12 @@
         "imageUrl": "https://loremflickr.com/400/300/mirror"
       },
       {
-        "kanji": "案内書",
-        "kana": "あんないしょ",
-        "romaji": "annaisho",
-        "meaning": "buku panduan",
-        "imageQuery": "guidebook",
-        "imageUrl": "https://loremflickr.com/400/300/guidebook"
-      },
-      {
-        "kanji": "カレンダー",
-        "kana": "カレンダー",
-        "romaji": "karendaa",
-        "meaning": "kalender",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
-      },
-      {
-        "kanji": "ポスター",
-        "kana": "ポスター",
-        "romaji": "posutaa",
-        "meaning": "poster",
-        "imageQuery": "poster",
-        "imageUrl": "https://loremflickr.com/400/300/poster"
-      },
-      {
-        "kanji": "花瓶",
-        "kana": "かびん",
-        "romaji": "kabin",
-        "meaning": "vas bunga",
-        "imageQuery": "vase",
-        "imageUrl": "https://loremflickr.com/400/300/vase"
-      },
-      {
-        "kanji": "池",
-        "kana": "いけ",
-        "romaji": "ike",
-        "meaning": "kolam",
-        "imageQuery": "pond",
-        "imageUrl": "https://loremflickr.com/400/300/pond"
-      },
-      {
-        "kanji": "元の所",
-        "kana": "もとのところ",
-        "romaji": "motonotokoro",
-        "meaning": "tempat semula",
-        "imageQuery": "original place",
-        "imageUrl": "https://loremflickr.com/400/300/original-place"
-      },
-      {
-        "kanji": "周り",
-        "kana": "まわり",
-        "romaji": "mawari",
-        "meaning": "sekeliling",
-        "imageQuery": "round, around",
-        "imageUrl": "https://loremflickr.com/400/300/round-around"
-      },
-      {
-        "kanji": "真ん中",
-        "kana": "まんなか",
-        "romaji": "mannaka",
-        "meaning": "bagian tengah",
-        "imageQuery": "center",
-        "imageUrl": "https://loremflickr.com/400/300/center"
-      },
-      {
-        "kanji": "隅",
-        "kana": "すみ",
-        "romaji": "sumi",
-        "meaning": "sudut",
-        "imageQuery": "corner",
-        "imageUrl": "https://loremflickr.com/400/300/corner"
-      },
-      {
-        "kanji": "まだ",
-        "kana": "まだ",
-        "romaji": "mada",
-        "meaning": "masih; belum",
-        "imageQuery": "still",
-        "imageUrl": "https://loremflickr.com/400/300/still"
-      },
-      {
-        "kanji": "予定表",
-        "kana": "よていひょう",
-        "romaji": "yoteihyou",
-        "meaning": "jadwal",
-        "imageQuery": "schedule",
-        "imageUrl": "https://loremflickr.com/400/300/schedule"
-      },
-      {
-        "kanji": "ご苦労さま。",
-        "kana": "ごくろうさま。",
-        "romaji": "gokurousama.",
-        "meaning": "terima kasih atas kerja kerasnya (kepada bawahan)",
-        "imageQuery": "Thank you for your hard work. (to a subordinate)",
-        "imageUrl": "https://loremflickr.com/400/300/thank-you-for-your-hard-work-to-a-subordinate"
-      },
-      {
-        "kanji": "希望",
-        "kana": "きぼう",
-        "romaji": "kibou",
-        "meaning": "harapan; permintaan",
-        "imageQuery": "hope, request",
-        "imageUrl": "https://loremflickr.com/400/300/hope-request"
-      },
-      {
-        "kanji": "何かご希望がありますか。",
-        "kana": "なにかごきぼうがありますか。",
-        "romaji": "nanika gokibou ga arimasu ka.",
-        "meaning": "apakah ada permintaan khusus?",
-        "imageQuery": "Do you have any requests?",
-        "imageUrl": "https://loremflickr.com/400/300/do-you-have-any-requests"
-      },
-      {
-        "kanji": "ミュージカル",
-        "kana": "ミュージカル",
-        "romaji": "myuujikaru",
-        "meaning": "pertunjukan musikal",
-        "imageQuery": "musical",
-        "imageUrl": "https://loremflickr.com/400/300/musical"
-      },
-      {
-        "kanji": "それはいいですね。",
-        "kana": "それはいいですね。",
-        "romaji": "sore wa ii desu ne.",
-        "meaning": "itu ide yang bagus",
-        "imageQuery": "That's a good idea.",
-        "imageUrl": "https://loremflickr.com/400/300/that-s-a-good-idea"
-      },
-      {
         "kanji": "～とか、～とか",
         "kana": "～とか、～とか",
         "romaji": "~ toka, ~ toka.",
         "meaning": "~ dan ~, misalnya",
         "imageQuery": "~, ~, and so on",
         "imageUrl": "https://loremflickr.com/400/300/and-so-on"
-      },
-      {
-        "kanji": "ガイドブック",
-        "kana": "ガイドブック",
-        "romaji": "gaidobukku",
-        "meaning": "buku panduan",
-        "imageQuery": "guidebook",
-        "imageUrl": "https://loremflickr.com/400/300/guidebook"
-      },
-      {
-        "kanji": "非常時",
-        "kana": "ひじょうじ",
-        "romaji": "hijouji",
-        "meaning": "keadaan darurat",
-        "imageQuery": "emergency",
-        "imageUrl": "https://loremflickr.com/400/300/emergency"
-      },
-      {
-        "kanji": "リュック",
-        "kana": "リュック",
-        "romaji": "ryukku",
-        "meaning": "ransel",
-        "imageQuery": "backpack",
-        "imageUrl": "https://loremflickr.com/400/300/backpack"
-      },
-      {
-        "kanji": "懐中電灯",
-        "kana": "かいちゅうでんとう",
-        "romaji": "kaichuudentou",
-        "meaning": "senter",
-        "imageQuery": "torch, flashlight",
-        "imageUrl": "https://loremflickr.com/400/300/torch-flashlight"
       }
     ]
   },
