@@ -4952,142 +4952,126 @@
   {
     "bab": 37,
     "level": "N4",
-    "title": "Kalimat Pasif (Ukemi)",
-    "tips": "<b>Pasif (受身形) mengubah sudut pandang:</b> pihak yang menerima tindakan menjadi topik/subjek kalimat. Pelaku biasanya ditandai に; pada kalimat pasif benda/fakta, pelaku dapat dihilangkan atau ditandai によって.<br><br><b>Waspadai bentuk yang sama:</b> 食べられる dapat berarti “bisa makan” (potensial) atau “dimakan” (pasif). Tentukan makna dari subjek dan konteks kalimat.",
+    "title": "Bentuk Pasif dan Sudut Pandang Kalimat",
+    "tips": "<b>Urutan materi inti:</b> (1) bentuk pasif kata kerja dan kalimat pasif dengan orang sebagai pihak yang dikenai tindakan; (2) pasif ketika benda atau bagian tubuh milik seseorang terkena tindakan; (3) benda/peristiwa sebagai informasi baru dengan が; (4) benda/peristiwa sebagai topik dengan は; dan (5) bentuk ～られています untuk fakta atau keadaan yang masih berlaku.<br><br><b>Partikel pelaku:</b> に lazim dipakai untuk menyebut orang yang melakukan tindakan pada kalimat pasif dengan manusia sebagai pihak yang dikenai. によって lazim dipakai untuk menyebut pencipta, penemu, atau pihak pembuat pada kalimat yang subjeknya benda/karya.<br><br><b>Jangan tertukar dengan bentuk potensial:</b> 食べられる dapat berarti “bisa makan” atau “dimakan”. Perhatikan subjek, partikel, dan konteks kalimatnya. Bentuk pasif dari kata kerja Kelompok II dan 来る memang serupa dengan bentuk potensialnya.",
     "grammar": [
       {
-        "pattern": "【文型1】N1は N2に V受身（pasif langsung） — N1 dikenai tindakan oleh N2 / N1 di-V oleh N2",
-        "formula": "<b>Kelompok I:</b> bunyi akhir bentuk kamus berubah ke baris あ + れる. Khusus う berubah menjadi われる: 書く→書かれる、飲む→飲まれる、買う→買われる。<br><b>Kelompok II:</b> hilangkan る + られる: 食べる→食べられる、見る→見られる。<br><b>Kelompok III:</b> する→される、来る（くる）→来られる（こられる）。<br><br>Susunan kalimat: pihak yang dikenai tindakan + は + pelaku + に + kata kerja pasif。<br>Contoh perubahan dari bentuk ます: 書きます→書く→書かれる; 食べます→食べる→食べられる.",
-        "meaning": "N1 dikenai tindakan oleh N2 / N1 di-V oleh N2",
-        "explanation": "<b>Fungsi:</b> memusatkan perhatian pada pihak yang menerima tindakan. Dalam kalimat aktif, pelaku menjadi topik; dalam kalimat pasif, pihak yang dikenai tindakan menjadi topik.<br><br><b>Langkah mengubah aktif ke pasif:</b><br>1. Tentukan objek yang menerima tindakan pada kalimat aktif.<br>2. Jadikan objek tersebut sebagai topik dengan は.<br>3. Tandai pelaku dengan に.<br>4. Ubah kata kerja ke bentuk pasif sesuai kelompoknya.<br><br><b>Rumus kelompok I:</b> う→われる、く→かれる、ぐ→がれる、す→される、つ→たれる、ぬ→なれる、ぶ→ばれる、む→まれる、る→られる. Kelompok II dan III mengikuti aturan pada rumus.<br><br><b>Partikel に:</b> menandai orang/pihak yang melakukan tindakan. Dalam bahasa Indonesia sering diterjemahkan dengan “oleh”.",
+        "pattern": "【Pola 1】N1 は N2 に + kata kerja bentuk pasif — N1 dikenai tindakan oleh N2",
+        "formula": "<b>Rumus kalimat:</b> pihak yang dikenai tindakan + は + pelaku + に + kata kerja bentuk pasif。<br><br><b>Cara mengubah kata kerja ke bentuk pasif:</b><br><b>Kelompok I:</b> ubah bunyi akhir dari baris う ke baris あ, lalu tambahkan れる. Khusus う berubah menjadi われる.<br>• <ruby>書<rt>か</rt></ruby>く → <ruby>書<rt>か</rt></ruby>かれる。<br>• <ruby>飲<rt>の</rt></ruby>む → <ruby>飲<rt>の</rt></ruby>まれる。<br>• <ruby>話<rt>はな</rt></ruby>す → <ruby>話<rt>はな</rt></ruby>される。<br>• <ruby>待<rt>ま</rt></ruby>つ → <ruby>待<rt>ま</rt></ruby>たれる。<br>• <ruby>買<rt>か</rt></ruby>う → <ruby>買<rt>か</rt></ruby>われる。<br><b>Kelompok II:</b> hilangkan る, lalu tambahkan られる。<br>• <ruby>食<rt>た</rt></ruby>べる → <ruby>食<rt>た</rt></ruby>べられる。<br>• <ruby>見<rt>み</rt></ruby>る → <ruby>見<rt>み</rt></ruby>られる。<br><b>Kelompok III:</b><br>• する → される。<br>• <ruby>来<rt>く</rt></ruby>る → <ruby>来<rt>こ</rt></ruby>られる。<br><br><b>Contoh dari bentuk ます:</b><br><ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>く → <ruby>書<rt>か</rt></ruby>かれる。<br><ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べる → <ruby>食<rt>た</rt></ruby>べられる。<br><ruby>招待<rt>しょうたい</rt></ruby>します → <ruby>招待<rt>しょうたい</rt></ruby>する → <ruby>招待<rt>しょうたい</rt></ruby>される。",
+        "meaning": "N1 dikenai tindakan oleh N2; N1 di-V oleh N2.",
+        "explanation": "<b>Fungsi:</b> kalimat pasif dipakai ketika pembicara ingin menyoroti pihak yang menerima tindakan, bukan orang yang melakukan tindakan tersebut.<br><br><b>Langkah mengubah kalimat aktif menjadi pasif:</b><br>1. Ambil orang/benda yang menjadi objek dengan partikel を pada kalimat aktif, lalu jadikan topik dengan は.<br>2. Pihak yang semula menjadi pelaku dengan が ditandai に.<br>3. Ubah kata kerja ke bentuk pasif sesuai kelompoknya.<br><br><b>Contoh perubahan:</b><br>Aktif: <ruby>先生<rt>せんせい</rt></ruby>が <ruby>私<rt>わたし</rt></ruby>を <ruby>褒<rt>ほ</rt></ruby>めました。<br>Pasif: <ruby>私<rt>わたし</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>に <ruby>褒<rt>ほ</rt></ruby>められました。<br><br>Di kalimat pasif, <ruby>私<rt>わたし</rt></ruby> menjadi pihak yang dibicarakan, sedangkan <ruby>先生<rt>せんせい</rt></ruby> menjadi pelaku yang ditandai に. Pasif dapat menyatakan pengalaman menyenangkan maupun tidak menyenangkan, tergantung kata kerja dan situasinya.<br><br><b>Catatan penting:</b> setelah dibentuk, kata kerja pasif mengikuti perubahan kata kerja Kelompok II. Contoh: <ruby>褒<rt>ほ</rt></ruby>められる → <ruby>褒<rt>ほ</rt></ruby>められます → <ruby>褒<rt>ほ</rt></ruby>められました.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>に <ruby>褒<rt>ほ</rt></ruby>められました。",
-            "id": "Saya dipuji oleh guru. (褒める, kelompok II → 褒められる)"
+            "id": "Saya dipuji oleh guru."
           },
           {
             "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は <ruby>母<rt>はは</rt></ruby>に <ruby>叱<rt>しか</rt></ruby>られました。",
-            "id": "Adik laki-laki dimarahi oleh ibu. (叱る, kelompok I → 叱られる)"
+            "id": "Adik laki-laki dimarahi oleh ibu."
           },
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>招待<rt>しょうたい</rt></ruby>されました。",
-            "id": "Saya diundang oleh teman. (招待する → 招待される)"
+            "id": "Saya diundang oleh teman."
           },
           {
-            "kanji": "この <ruby>歌<rt>うた</rt></ruby>は <ruby>多<rt>おお</rt></ruby>くの <ruby>人<rt>ひと</rt></ruby>に <ruby>愛<rt>あい</rt></ruby>されています。",
-            "id": "Lagu ini dicintai oleh banyak orang. (愛する → 愛される)"
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>に <ruby>注意<rt>ちゅうい</rt></ruby>されました。",
+            "id": "Dia ditegur oleh guru."
           },
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>社長<rt>しゃちょう</rt></ruby>に <ruby>呼<rt>よ</rt></ruby>ばれました。",
-            "id": "Saya dipanggil oleh direktur. (呼ぶ → 呼ばれる)"
+            "id": "Saya dipanggil oleh direktur."
           },
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>医者<rt>いしゃ</rt></ruby>に <ruby>診<rt>み</rt></ruby>られました。",
-            "id": "Dia diperiksa oleh dokter. (診る → 診られる)"
-          },
-          {
-            "kanji": "この <ruby>手紙<rt>てがみ</rt></ruby>は <ruby>母<rt>はは</rt></ruby>に <ruby>書<rt>か</rt></ruby>かれました。",
-            "id": "Surat ini ditulis oleh ibu. (書く → 書かれる)"
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>に <ruby>誘<rt>さそ</rt></ruby>われました。",
+            "id": "Teman saya diajak oleh guru."
           }
         ]
       },
       {
-        "pattern": "【文型2】N1は N2に N3を V受身（pasif kepemilikan／terdampak） — N1 mengalami tindakan terhadap N3 oleh N2 (sering merugikan N1)",
-        "formula": "Orang yang terdampak + は + pelaku + に + benda/bagian miliknya + を + kata kerja pasif。<br><br>Contoh: 私は弟にケーキを食べられました。<br>N3 adalah benda yang dimiliki/berkaitan dengan N1 dan menjadi objek tindakan pelaku.",
-        "meaning": "N1 mengalami tindakan terhadap N3 oleh N2 (sering merugikan N1)",
-        "explanation": "<b>Fungsi:</b> disebut juga pasif tidak langsung/kepemilikan. Pembicara bukan objek langsung tindakan, tetapi terkena dampak karena orang lain melakukan tindakan terhadap sesuatu yang berkaitan dengannya.<br><br><b>Susunan:</b> orang yang terdampak memakai は; pelaku memakai に; benda/bagian yang terkena tindakan memakai を; kata kerja berbentuk pasif.<br><br><b>Nuansa:</b> bentuk ini sering menyampaikan gangguan, kerugian, atau ketidaknyamanan, tetapi dampak negatifnya ditentukan konteks. Terjemahan bahasa Indonesia kadang lebih alami jika memakai “saya kehilangan ... karena ...” atau “... saya ...”.",
+        "pattern": "【Pola 2】N1 は N2 に N3 を + kata kerja bentuk pasif — N1 terdampak karena N3 dikenai tindakan",
+        "formula": "<b>Rumus:</b> orang yang terdampak + は + pelaku + に + benda/bagian tubuh + を + kata kerja bentuk pasif。<br><br>N1 adalah orang yang terkena dampak; N2 melakukan tindakan; N3 adalah benda atau bagian tubuh yang menjadi sasaran tindakan.<br><br><b>Contoh susunan:</b><br><ruby>私<rt>わたし</rt></ruby>は + <ruby>弟<rt>おとうと</rt></ruby>に + ケーキを + <ruby>食<rt>た</rt></ruby>べられました。",
+        "meaning": "N1 mengalami dampak karena N2 melakukan tindakan terhadap N3.",
+        "explanation": "<b>Fungsi:</b> pola ini digunakan ketika seseorang terkena dampak dari tindakan orang lain terhadap benda miliknya atau bagian tubuhnya. Dalam buku pelajaran, bentuk ini sering dipakai untuk menceritakan kejadian yang merugikan atau membuat orang terdampak.<br><br><b>Perhatikan susunan partikelnya:</b><br>• Orang yang terdampak memakai は.<br>• Pelaku memakai に.<br>• Benda atau bagian tubuh yang dikenai tindakan tetap memakai を.<br>• Kata kerja diubah menjadi bentuk pasif.<br><br><b>Jangan mengubah を menjadi が pada pola ini.</b> Misalnya, <ruby>私<rt>わたし</rt></ruby>は <ruby>弟<rt>おとうと</rt></ruby>に パソコンを <ruby>壊<rt>こわ</rt></ruby>されました. Yang menjadi topik adalah orang yang terdampak, bukan パソコン. Maknanya tidak selalu harus negatif dalam setiap konteks, tetapi sering menunjukkan gangguan atau kerugian yang dirasakan oleh N1.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>弟<rt>おとうと</rt></ruby>に ケーキを <ruby>食<rt>た</rt></ruby>べられました。",
-            "id": "Kue saya dimakan adik laki-laki. (saya terdampak oleh tindakan adik)"
+            "id": "Kue saya dimakan adik laki-laki."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は だれかに <ruby>財布<rt>さいふ</rt></ruby>を <ruby>盗<rt>ぬす</rt></ruby>まれました。",
-            "id": "Dompet saya dicuri seseorang."
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は だれかに <ruby>自転車<rt>じてんしゃ</rt></ruby>を <ruby>盗<rt>ぬす</rt></ruby>られました。",
+            "id": "Sepeda saya dicuri seseorang."
           },
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>子<rt>こ</rt></ruby>どもに <ruby>眼鏡<rt>めがね</rt></ruby>を <ruby>壊<rt>こわ</rt></ruby>されました。",
             "id": "Kacamata Tanaka dirusak oleh anaknya."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>秘密<rt>ひみつ</rt></ruby>を <ruby>話<rt>はな</rt></ruby>されました。",
-            "id": "Rahasia saya dibocorkan oleh teman."
-          },
-          {
             "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>犬<rt>いぬ</rt></ruby>に <ruby>手<rt>て</rt></ruby>を <ruby>噛<rt>か</rt></ruby>まれました。",
-            "id": "Ibu digigit tangannya oleh anjing."
+            "id": "Ibu digigit anjing di tangannya."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>隣<rt>となり</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>に <ruby>車<rt>くるま</rt></ruby>を <ruby>傷<rt>きず</rt></ruby>つけられました。",
-            "id": "Mobil saya dirusak oleh tetangga."
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>秘密<rt>ひみつ</rt></ruby>を <ruby>話<rt>はな</rt></ruby>されました。",
+            "id": "Rahasia saya diceritakan oleh teman tanpa seizin saya."
           }
         ]
       },
       {
-        "pattern": "【Pengayaan】Pasif tidak langsung dari kata kerja intransitif — Terkena dampak karena ... (pasif tidak langsung)",
-        "formula": "Pihak yang terdampak + は + pelaku/peristiwa + に + kata kerja intransitif bentuk pasif。<br><br>Contoh: 私は雨に降られました。／赤ちゃんに泣かれました。",
-        "meaning": "Terkena dampak karena ... (pasif tidak langsung)",
-        "explanation": "<b>Status materi:</b> ini merupakan perluasan yang membantu memahami pasif bahasa Jepang; tidak dipisahkan sebagai pola pokok tersendiri dalam daftar 文型 inti pelajaran yang digunakan untuk audit.<br><br>Kata kerja intransitif tidak memiliki objek langsung, tetapi peristiwanya dapat memengaruhi seseorang. Orang yang terdampak menjadi topik dengan は; peristiwa/pelaku ditandai に. Maknanya sering menunjukkan gangguan atau situasi yang tidak diharapkan.",
+        "pattern": "【Pola 3】N (benda/peristiwa) が + kata kerja bentuk pasif — N menjadi informasi baru",
+        "formula": "<b>Rumus:</b> tempat/keterangan + N (benda atau peristiwa) + が + kata kerja bentuk pasif。<br><br>Pelaku biasanya tidak disebut karena tidak diketahui atau tidak menjadi fokus kalimat.",
+        "meaning": "N (benda/peristiwa) mengalami tindakan; ada ... yang di-V.",
+        "explanation": "<b>Fungsi:</b> dipakai untuk memperkenalkan informasi baru tentang benda atau peristiwa yang mengalami suatu tindakan. Fokusnya adalah apa yang terjadi, bukan siapa pelakunya.<br><br><b>Partikel が:</b> menandai benda/peristiwa sebagai informasi baru yang diperkenalkan dalam kalimat. Pelaku boleh tidak disebut jika tidak diketahui atau tidak penting bagi pembicaraan.<br><br><b>Perhatikan:</b> untuk menyatakan suatu benda dibangun, dibuat, dibuka, atau diadakan oleh seseorang, gunakan kata kerja transitif yang sesuai lalu ubah ke bentuk pasif. Contoh: <ruby>建<rt>た</rt></ruby>てる → <ruby>建<rt>た</rt></ruby>てられる; <ruby>行<rt>おこな</rt></ruby>う → <ruby>行<rt>おこな</rt></ruby>われる.",
         "examples": [
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>に <ruby>降<rt>ふ</rt></ruby>られました。",
-            "id": "Saya kehujanan (secara harfiah: terkena hujan)."
+            "kanji": "<ruby>大阪<rt>おおさか</rt></ruby>で <ruby>展覧会<rt>てんらんかい</rt></ruby>が <ruby>開<rt>ひら</rt></ruby>かれます。",
+            "id": "Sebuah pameran akan diadakan di Osaka."
           },
           {
-            "kanji": "<ruby>赤<rt>あか</rt></ruby>ちゃんに <ruby>泣<rt>な</rt></ruby>かれて、よく <ruby>眠<rt>ねむ</rt></ruby>れませんでした。",
-            "id": "Saya terganggu karena bayi menangis, sehingga tidak bisa tidur nyenyak."
+            "kanji": "この <ruby>町<rt>まち</rt></ruby>に <ruby>新<rt>あたら</rt></ruby>しい <ruby>図書館<rt>としょかん</rt></ruby>が <ruby>建<rt>た</rt></ruby>てられました。",
+            "id": "Sebuah perpustakaan baru dibangun di kota ini."
           },
           {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>られて、ひとりに なりました。",
-            "id": "Teman saya pulang, sehingga saya ditinggal sendirian."
+            "kanji": "<ruby>来年<rt>らいねん</rt></ruby>、この <ruby>公園<rt>こうえん</rt></ruby>で <ruby>祭<rt>まつ</rt></ruby>りが <ruby>行<rt>おこな</rt></ruby>われます。",
+            "id": "Tahun depan, sebuah festival akan diadakan di taman ini."
           },
           {
-            "kanji": "<ruby>隣<rt>となり</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>に <ruby>夜遅<rt>よるおそ</rt></ruby>くまで <ruby>騒<rt>さわ</rt></ruby>がれて、<ruby>眠<rt>ねむ</rt></ruby>れませんでした。",
-            "id": "Saya tidak bisa tidur karena tetangga berisik sampai larut malam."
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>、この <ruby>美術館<rt>びじゅつかん</rt></ruby>で <ruby>特別<rt>とくべつ</rt></ruby>な <ruby>催<rt>もよお</rt></ruby>しが <ruby>開<rt>ひら</rt></ruby>かれました。",
+            "id": "Kemarin, sebuah acara khusus diadakan di museum seni ini."
           }
         ]
       },
       {
-        "pattern": "【文型3】Nが／Nは V受身（pasif benda/fakta） — N dibuat/dilakukan/dikenai tindakan",
-        "formula": "Benda/peristiwa + が + kata kerja pasif。<br>Benda/topik + は + kata kerja pasif。<br><br>Jika pelaku tidak diketahui/tidak penting, pelaku dan に dapat dihilangkan. Jika pelaku pencipta disebut secara formal, dapat digunakan によって.",
-        "meaning": "N dibuat/dilakukan/dikenai tindakan",
-        "explanation": "<b>Fungsi:</b> menonjolkan benda, karya, peristiwa, atau fakta yang mengalami tindakan. Bentuk ini banyak digunakan dalam informasi, berita, sejarah, dan penjelasan umum.<br><br><b>が:</b> sering memperkenalkan benda/peristiwa sebagai subjek baru. <b>は:</b> menjadikan benda/peristiwa sebagai topik yang sedang dibicarakan.<br><br><b>Pelaku:</b> boleh tidak disebut bila tidak penting. によって dapat dipakai untuk menyebut pembuat/penemu dalam konteks formal, terutama karya atau penemuan.",
+        "pattern": "【Pola 4】N (benda/peristiwa) は + kata kerja bentuk pasif — N menjadi topik pembicaraan",
+        "formula": "<b>Rumus:</b> N (benda atau peristiwa yang sudah diketahui) + は + keterangan + kata kerja bentuk pasif。<br><br><b>Jika menyebut pencipta/pembuat:</b> N + は + pelaku/pencipta + によって + kata kerja bentuk pasif。<br><br>に biasanya menandai pelaku pada pasif yang subjeknya manusia; によって sering menandai pencipta atau penemu dalam kalimat yang subjeknya benda/karya.",
+        "meaning": "N (benda/peristiwa) di-V; membicarakan N yang dikenai tindakan.",
+        "explanation": "<b>Fungsi:</b> digunakan ketika benda atau peristiwa sudah menjadi topik pembicaraan. Kalimat menjelaskan apa yang terjadi pada benda/topik tersebut, misalnya kapan bangunan dibangun, di mana barang dibuat, atau siapa pencipta sebuah karya.<br><br><b>Partikel は:</b> menjadikan benda/peristiwa sebagai topik yang sudah diketahui atau sedang dibahas.<br><br><b>に dan によって:</b><br>• に lazim dipakai untuk menyebut orang yang melakukan tindakan pada kalimat pasif dengan manusia sebagai pihak yang dikenai.<br>• によって lazim dipakai untuk menyebut pencipta, penulis, atau penemu dalam kalimat pasif yang membicarakan karya atau hasil ciptaan. Contoh: <ruby>絵<rt>え</rt></ruby>は <ruby>画家<rt>がか</rt></ruby>によって <ruby>描<rt>えが</rt></ruby>かれました.<br><br><b>Catatan bahan pembuat:</b> saat menjelaskan bahan, <ruby>木<rt>き</rt></ruby>から <ruby>作<rt>つく</rt></ruby>られます menekankan bahan asal yang berubah melalui proses, sedangkan <ruby>木<rt>き</rt></ruby>で <ruby>作<rt>つく</rt></ruby>られます menekankan bahan yang masih dapat dikenali pada hasilnya. Ini catatan penggunaan pendukung, bukan pola pasif utama yang baru.",
         "examples": [
           {
             "kanji": "<ruby>金閣寺<rt>きんかくじ</rt></ruby>は <ruby>十四世紀<rt>じゅうよんせいき</rt></ruby>に <ruby>建<rt>た</rt></ruby>てられました。",
             "id": "Kinkakuji dibangun pada abad ke-14."
           },
           {
-            "kanji": "この <ruby>美術館<rt>びじゅつかん</rt></ruby>は <ruby>来月<rt>らいげつ</rt></ruby> <ruby>改装<rt>かいそう</rt></ruby>されます。",
-            "id": "Museum ini akan direnovasi bulan depan."
+            "kanji": "この <ruby>橋<rt>はし</rt></ruby>は <ruby>百年前<rt>ひゃくねんまえ</rt></ruby>に <ruby>造<rt>つく</rt></ruby>られました。",
+            "id": "Jembatan ini dibangun seratus tahun yang lalu."
           },
           {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい <ruby>駅<rt>えき</rt></ruby>が <ruby>建<rt>た</rt></ruby>てられました。",
-            "id": "Stasiun baru telah dibangun."
-          },
-          {
-            "kanji": "この <ruby>絵<rt>え</rt></ruby>は ピカソによって <ruby>描<rt>えが</rt></ruby>かれました。",
-            "id": "Lukisan ini dilukis oleh Picasso. (によって menyebut pencipta)"
+            "kanji": "この <ruby>絵<rt>え</rt></ruby>は <ruby>有名<rt>ゆうめい</rt></ruby>な <ruby>画家<rt>がか</rt></ruby>によって <ruby>描<rt>えが</rt></ruby>かれました。",
+            "id": "Lukisan ini dilukis oleh pelukis terkenal."
           },
           {
             "kanji": "この <ruby>機械<rt>きかい</rt></ruby>は <ruby>日本<rt>にほん</rt></ruby>で <ruby>作<rt>つく</rt></ruby>られました。",
             "id": "Mesin ini dibuat di Jepang."
           },
           {
-            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>は <ruby>来週<rt>らいしゅう</rt></ruby> <ruby>行<rt>おこな</rt></ruby>われます。",
-            "id": "Rapat akan dilaksanakan minggu depan."
-          },
-          {
-            "kanji": "この <ruby>発明<rt>はつめい</rt></ruby>は <ruby>世界中<rt>せかいじゅう</rt></ruby>で <ruby>知<rt>し</rt></ruby>られています。",
-            "id": "Penemuan ini dikenal di seluruh dunia."
+            "kanji": "この <ruby>小説<rt>しょうせつ</rt></ruby>は <ruby>有名<rt>ゆうめい</rt></ruby>な <ruby>作家<rt>さっか</rt></ruby>によって <ruby>書<rt>か</rt></ruby>かれました。",
+            "id": "Novel ini ditulis oleh penulis terkenal."
           }
         ]
       },
       {
-        "pattern": "【文型4】Nが／Nは V受身ています（keadaan/fakta yang berlangsung） — N sedang/masih dalam keadaan di-V; N telah di-V dan keadaan itu berlaku",
-        "formula": "Benda/topik + が／は + kata kerja pasif bentuk て + います。<br><br>Contoh: 輸出されています／使われています／知られています。",
-        "meaning": "N sedang/masih dalam keadaan di-V; N telah di-V dan keadaan itu berlaku",
-        "explanation": "<b>Fungsi:</b> menjelaskan tindakan pasif yang sedang berlangsung atau keadaan/fakta yang berlaku sebagai hasil suatu tindakan. Makna tepatnya bergantung pada jenis kata kerja dan konteks.<br><br><b>Rumus:</b> bentuk pasif → bentuk て → います. Misalnya 作られる → 作られて → 作られています.<br><br><b>Bandingkan:</b> 車が作られました menyoroti peristiwa “mobil dibuat”; 車が作られています dapat menjelaskan bahwa mobil diproduksi/dibuat (sebagai keadaan/proses yang berlangsung atau fakta umum).",
+        "pattern": "【Pola 5】N が／は + kata kerja pasif bentuk て + います — N sedang/umum di-V",
+        "formula": "<b>Rumus:</b> N が／は + kata kerja bentuk pasif (て形) + います。<br><br><b>Cara membuat:</b> ubah kata kerja ke bentuk pasif, ubah lagi ke bentuk て, lalu tambahkan います.<br>• <ruby>作<rt>つく</rt></ruby>られる → <ruby>作<rt>つく</rt></ruby>られて → <ruby>作<rt>つく</rt></ruby>られています。<br>• <ruby>使<rt>つか</rt></ruby>われる → <ruby>使<rt>つか</rt></ruby>われて → <ruby>使<rt>つか</rt></ruby>われています。<br>• <ruby>輸出<rt>ゆしゅつ</rt></ruby>される → <ruby>輸出<rt>ゆしゅつ</rt></ruby>されて → <ruby>輸出<rt>ゆしゅつ</rt></ruby>されています。",
+        "meaning": "Sedang di-V; digunakan/dilakukan secara umum; berada dalam keadaan hasil tindakan yang masih berlaku.",
+        "explanation": "<b>Fungsi:</b> menjelaskan tindakan pasif yang sedang berlangsung, kebiasaan yang dilakukan secara umum, atau fakta yang masih berlaku. Makna yang tepat bergantung pada kata kerja dan konteks kalimatnya.<br><br><b>Langkah membuat:</b><br>1. Ubah kata kerja ke bentuk pasif.<br>2. Ubah bentuk pasif tersebut ke bentuk て.<br>3. Tambahkan います.<br><br><b>Bandingkan:</b><br>• <ruby>作<rt>つく</rt></ruby>られました: menyoroti peristiwa bahwa sesuatu telah dibuat.<br>• <ruby>作<rt>つく</rt></ruby>られています: dapat menjelaskan proses yang sedang berlangsung atau fakta bahwa sesuatu dibuat/diproduksi dan keadaan itu masih berlaku.<br><br>Pola ini sering dipakai saat menjelaskan kebiasaan, penggunaan, atau fakta tentang suatu negara, produk, karya, dan kegiatan.",
         "examples": [
           {
             "kanji": "<ruby>日本<rt>にほん</rt></ruby>の <ruby>車<rt>くるま</rt></ruby>は <ruby>世界中<rt>せかいじゅう</rt></ruby>へ <ruby>輸出<rt>ゆしゅつ</rt></ruby>されています。",
@@ -5098,12 +5082,8 @@
             "id": "Gedung ini digunakan oleh banyak orang."
           },
           {
-            "kanji": "この <ruby>歌<rt>うた</rt></ruby>は <ruby>世界中<rt>せかいじゅう</rt></ruby>で <ruby>歌<rt>うた</rt></ruby>われています。",
-            "id": "Lagu ini dinyanyikan di seluruh dunia."
-          },
-          {
-            "kanji": "この <ruby>祭<rt>まつ</rt></ruby>りは <ruby>毎年<rt>まいとし</rt></ruby> <ruby>多<rt>おお</rt></ruby>くの <ruby>人<rt>ひと</rt></ruby>に <ruby>楽<rt>たの</rt></ruby>しまれています。",
-            "id": "Festival ini dinikmati banyak orang setiap tahun."
+            "kanji": "この <ruby>祭<rt>まつ</rt></ruby>りは <ruby>毎年<rt>まいとし</rt></ruby> <ruby>行<rt>おこな</rt></ruby>われています。",
+            "id": "Festival ini diadakan setiap tahun."
           },
           {
             "kanji": "この <ruby>言葉<rt>ことば</rt></ruby>は <ruby>日本<rt>にほん</rt></ruby>で よく <ruby>使<rt>つか</rt></ruby>われています。",
