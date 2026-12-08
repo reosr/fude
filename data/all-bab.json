@@ -4558,181 +4558,85 @@
     "bab": 34,
     "level": "N4",
     "title": "Cara, Urutan, dan Kondisi Tanpa Melakukan",
-    "tips": "<b>Urutan pola inti:</b> とおりに (mengikuti contoh/cara), あとで (setelah), Vて (cara/keadaan), dan Vないで (tanpa melakukan tindakan).<br><br>Pada とおりに dan あとで, materi inti memakai Vた形 atau Nの. Variasi V辞書形／Vてある + とおりに dari JSON awal tetap dibahas sebagai pengayaan. Bentuk Vないで tidak sama dengan Vなくて: Vないで berarti melakukan B tanpa melakukan A, sedangkan Vなくて sering menyatakan sebab/alasan (dibahas di Bab 39).",
+    "tips": "Urutan pola inti Bab 34: <b>1) V bentuk kamus／V bentuk た + とおりに dan Nの + とおりに</b> untuk mengikuti contoh atau petunjuk; <b>2) V bentuk た／Nの + あとで</b> untuk mengurutkan kegiatan; <b>3) Vて + V2</b> untuk menyatakan cara atau keadaan yang menyertai tindakan utama; dan <b>4) Vないで + V2</b> untuk melakukan tindakan tanpa melakukan tindakan lain atau memilih tindakan alternatif.<br><br><b>Catatan:</b> dalam pola Vて／Vないで, subjek kedua tindakan biasanya sama. Vないで berbeda dari Vなくて yang dapat menyatakan sebab atau alasan. Vてある + とおりに merupakan variasi ketika mengikuti sesuatu yang sudah tertulis.",
     "grammar": [
       {
-        "pattern": "【文型1】Vた形／Nの + とおりに — Sesuai dengan ... / persis seperti ...",
-        "formula": "Kata kerja bentuk た + とおりに + tindakan utama。<br>Kata benda + の + とおりに + tindakan utama。<br><br>Contoh: 先生が言ったとおりに; 説明書のとおりに。",
-        "meaning": "Sesuai dengan ... / persis seperti ...",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa suatu tindakan mengikuti contoh, petunjuk, instruksi, atau urutan yang sudah ditunjukkan/dijelaskan.<br><br><b>Bentuk kata kerja:</b> materi inti menggunakan Vた + とおりに. Untuk kata benda, hubungkan dengan の: 説明書のとおりに. Bagian setelah とおりに menyebut tindakan yang dilakukan mengikuti acuan tersebut.<br><br><b>Catatan makna:</b> “sesuai” tidak selalu berarti menyalin kata demi kata; bisa juga mengikuti prosedur atau cara. Jangan memasukkan V辞書形／Vてある sebagai pengganti bentuk inti Vた tanpa menjelaskan bahwa itu bentuk lain di luar rumus utama pelajaran.",
+        "pattern": "【Pola 1】V bentuk kamus／V bentuk た + とおりに; Nの + とおりに — Sesuai dengan ... / persis seperti ...",
+        "formula": "<b>Kata kerja bentuk kamus atau bentuk た + とおりに + tindakan utama。</b><br><b>Kata benda + の + とおりに + tindakan utama。</b><br><br>• V kamus: <ruby>先生<rt>せんせい</rt></ruby>が する とおりに。<br>• V bentuk た: <ruby>先生<rt>せんせい</rt></ruby>が <ruby>言<rt>い</rt></ruby>った とおりに。<br>• Nの: <ruby>説明書<rt>せつめいしょ</rt></ruby>の とおりに。<br><br>V kamus dapat dipakai untuk mengikuti cara yang biasa/akan dilakukan; Vた untuk mengikuti contoh yang sudah dilakukan; Nの untuk mengikuti petunjuk atau acuan berupa benda/dokumen.",
+        "meaning": "Melakukan sesuatu sesuai contoh, cara, instruksi, atau acuan yang ditunjukkan.",
+        "explanation": "Pola ini digunakan ketika tindakan utama dilakukan dengan mengikuti suatu contoh, petunjuk, atau cara tertentu.<br><br><b>V bentuk kamus + とおりに:</b> mengikuti cara yang biasa dilakukan atau cara yang dijelaskan seseorang. Contoh: <ruby>先生<rt>せんせい</rt></ruby>が する とおりに (sesuai cara guru melakukannya).<br><b>V bentuk た + とおりに:</b> mengikuti tindakan/contoh yang sudah dilakukan atau ditunjukkan. Contoh: <ruby>先生<rt>せんせい</rt></ruby>が <ruby>言<rt>い</rt></ruby>った とおりに (sesuai yang dikatakan guru).<br><b>Nの + とおりに:</b> mengikuti acuan berupa kata benda, misalnya <ruby>説明書<rt>せつめいしょ</rt></ruby>の とおりに (sesuai buku petunjuk).<br><br><b>Variasi yang berhubungan:</b> jika acuan adalah instruksi yang sudah tertulis, Vてある + とおりに dapat digunakan, misalnya <ruby>説明書<rt>せつめいしょ</rt></ruby>に <ruby>書<rt>か</rt></ruby>いてある とおりに (sesuai yang tertulis di buku petunjuk). Ini merupakan variasi, bukan rumus utama yang menggantikan V kamus/Vた/Nの.<br><br>Bagian setelah とおりに menjelaskan tindakan yang dilakukan dengan mengikuti acuan tersebut.",
         "examples": [
           {
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が <ruby>言<rt>い</rt></ruby>った とおりに、<ruby>書<rt>か</rt></ruby>いてください。",
             "id": "Tolong tulis sesuai dengan yang dikatakan guru."
           },
           {
-            "kanji": "<ruby>説明書<rt>せつめいしょ</rt></ruby>の とおりに、<ruby>機械<rt>きかい</rt></ruby>を <ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てます。",
-            "id": "Saya merakit mesin sesuai petunjuk."
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が する とおりに、お<ruby>茶<rt>ちゃ</rt></ruby>を たてます。",
+            "id": "Saya menyiapkan teh sesuai dengan cara yang dilakukan guru."
           },
           {
-            "kanji": "わたしが した とおりに、やってください。",
-            "id": "Tolong lakukan persis seperti yang saya lakukan."
-          },
-          {
-            "kanji": "<ruby>地図<rt>ちず</rt></ruby>に <ruby>書<rt>か</rt></ruby>かれた とおりに、<ruby>歩<rt>ある</rt></ruby>きました。",
-            "id": "Saya berjalan sesuai dengan yang tertulis di peta."
-          },
-          {
-            "kanji": "<ruby>見本<rt>みほん</rt></ruby>の とおりに、<ruby>名前<rt>なまえ</rt></ruby>を <ruby>書<rt>か</rt></ruby>いてください。",
-            "id": "Tolong tulis nama sesuai contoh."
-          },
-          {
-            "kanji": "<ruby>約束<rt>やくそく</rt></ruby>した とおりに、<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。",
-            "id": "Saya datang pukul sembilan pagi sesuai dengan janji."
+            "kanji": "<ruby>説明書<rt>せつめいしょ</rt></ruby>の とおりに、<ruby>家具<rt>かぐ</rt></ruby>を <ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てました。",
+            "id": "Saya merakit furnitur sesuai petunjuk."
           }
         ]
       },
       {
-        "pattern": "【文型2】Vた形／Nの + あとで — Setelah V / setelah N",
-        "formula": "Kata kerja bentuk た + あとで + tindakan berikutnya。<br>Kata benda + の + あとで + tindakan berikutnya。<br><br>Contoh: ご飯を食べたあとで; 仕事のあとで。",
-        "meaning": "Setelah V / setelah N",
-        "explanation": "<b>Fungsi:</b> mengurutkan dua kegiatan. Kegiatan setelah あとで dilakukan setelah kegiatan pertama selesai.<br><br><b>Rumus:</b> jika didahului kata kerja, gunakan bentuk た; jika didahului kata benda, gunakan の. Tindakan kedua ditempatkan setelah あとで.<br><br><b>Perbandingan dengan てから:</b> keduanya dapat menunjukkan urutan. てから sering memberi penekanan bahwa tindakan pertama dilakukan lebih dahulu sebelum tindakan kedua; あとで menyoroti bahwa tindakan kedua berlangsung setelahnya. Pilihan tidak selalu berarti jeda waktu tertentu.",
+        "pattern": "【Pola 2】V bentuk た／Nの + あとで — Setelah V / setelah N",
+        "formula": "<b>Kata kerja bentuk た + あとで + tindakan berikutnya。</b><br><b>Kata benda + の + あとで + tindakan berikutnya。</b><br><br>• <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べたあとで。<br>• <ruby>仕事<rt>しごと</rt></ruby> → <ruby>仕事<rt>しごと</rt></ruby>のあとで。<br><br>Bentuk た di sini menandai bahwa kegiatan pertama selesai lebih dahulu; kalimat utama bisa berbentuk sekarang, lampau, atau masa depan sesuai konteks.",
+        "meaning": "Menunjukkan bahwa suatu tindakan dilakukan setelah tindakan atau peristiwa lain selesai.",
+        "explanation": "Pola ini mengurutkan dua kegiatan. Kegiatan pertama harus selesai lebih dahulu, lalu kegiatan berikutnya dilakukan setelah itu.<br><br><b>Jika bagian pertama adalah kata kerja:</b> gunakan bentuk た + あとで. Meskipun kalimat utama berbicara tentang masa depan, bentuk た tetap digunakan untuk menandai kegiatan yang harus selesai lebih dahulu.<br><b>Jika bagian pertama adalah kata benda:</b> tambahkan の sebelum あとで, misalnya <ruby>仕事<rt>しごと</rt></ruby>のあとで (setelah bekerja).<br><br><b>Bandingkan dengan Vてから:</b> keduanya menunjukkan urutan. Vてから lebih kuat menandai bahwa tindakan pertama dilakukan terlebih dahulu sebelum tindakan kedua; あとで menekankan urutan waktu dan tindakan kedua dapat terjadi beberapa saat kemudian.",
         "examples": [
           {
             "kanji": "<ruby>仕事<rt>しごと</rt></ruby>が <ruby>終<rt>お</rt></ruby>わった あとで、<ruby>友達<rt>ともだち</rt></ruby>に <ruby>会<rt>あ</rt></ruby>います。",
             "id": "Setelah pekerjaan selesai, saya bertemu teman."
           },
           {
-            "kanji": "<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べた あとで、<ruby>宿題<rt>しゅくだい</rt></ruby>を します。",
-            "id": "Setelah makan malam, saya mengerjakan PR."
+            "kanji": "<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べた あとで、<ruby>歯<rt>は</rt></ruby>を <ruby>磨<rt>みが</rt></ruby>きます。",
+            "id": "Setelah makan malam, saya menyikat gigi."
           },
           {
-            "kanji": "<ruby>授業<rt>じゅぎょう</rt></ruby>の あとで、<ruby>図書館<rt>としょかん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
-            "id": "Setelah kelas, saya pergi ke perpustakaan."
-          },
-          {
-            "kanji": "<ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>た あとで、<ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>し<ruby>始<rt>はじ</rt></ruby>めました。",
-            "id": "Setelah datang ke Jepang, saya mulai belajar bahasa Jepang."
-          },
-          {
-            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の あとで、<ruby>報告書<rt>ほうこくしょ</rt></ruby>を <ruby>作<rt>つく</rt></ruby>ります。",
-            "id": "Setelah rapat, saya membuat laporan."
-          },
-          {
-            "kanji": "シャワーを <ruby>浴<rt>あ</rt></ruby>びた あとで、<ruby>寝<rt>ね</rt></ruby>ます。",
-            "id": "Setelah mandi, saya tidur."
+            "kanji": "<ruby>授業<rt>じゅぎょう</rt></ruby>の あとで、<ruby>質問<rt>しつもん</rt></ruby>します。",
+            "id": "Setelah kelas, saya akan bertanya."
           }
         ]
       },
       {
-        "pattern": "【文型3】Vて、V2（cara／keadaan saat melakukan tindakan） — Melakukan V2 dengan cara/dalam keadaan V1",
-        "formula": "Kata kerja pertama bentuk て + kata kerja kedua。<br>V1て + V2: V1 menerangkan cara, alat, atau keadaan yang menyertai V2.<br><br>Contoh: はしを使って食べます／めがねをかけて本を読みます。",
-        "meaning": "Melakukan V2 dengan cara/dalam keadaan V1",
-        "explanation": "<b>Fungsi:</b> bentuk て menghubungkan tindakan/keadaan pertama dengan tindakan utama. Dalam pola ini V1 memberi keterangan cara atau keadaan ketika V2 dilakukan.<br><br><b>Langkah:</b><br>1. Tentukan tindakan utama (V2).<br>2. Tentukan cara/keadaan yang menyertainya (V1).<br>3. Ubah V1 menjadi bentuk て, lalu letakkan sebelum V2.<br><br>Perhatikan konteks: urutan V1 lalu V2 dapat terasa berurutan atau saling berhubungan. Dalam pelajaran ini contoh utamanya menunjukkan cara/keadaan melakukan kegiatan.",
+        "pattern": "【Pola 3】Vて + V2 — Melakukan V2 dengan cara atau dalam keadaan V1",
+        "formula": "<b>Kata kerja pertama bentuk て + kata kerja utama (V2)。</b><br><br>V1て + V2: V1 menerangkan cara, alat, atau keadaan yang menyertai V2. Subjek kedua tindakan biasanya sama.<br><br>• <ruby>使<rt>つか</rt></ruby>います → <ruby>使<rt>つか</rt></ruby>って。<br>• <ruby>入<rt>い</rt></ruby>れます → <ruby>入<rt>い</rt></ruby>れて。<br>• します → して。",
+        "meaning": "Menjelaskan cara, alat, atau keadaan yang menyertai tindakan utama.",
+        "explanation": "Pada pola ini, kata kerja pertama dalam bentuk て menerangkan bagaimana atau dalam keadaan apa tindakan utama dilakukan. Subjek V1 dan V2 biasanya orang yang sama.<br><br><b>Langkah menyusun:</b><br>1. Tentukan tindakan utama (V2).<br>2. Tentukan cara atau keadaan yang menyertai tindakan tersebut (V1).<br>3. Ubah V1 menjadi bentuk て dan letakkan sebelum V2.<br><br><b>Perhatikan:</b> pola Bab 34 ini bukan sekadar mengurutkan dua tindakan yang selesai satu per satu. V1 menerangkan cara/keadaan saat V2 dilakukan. Contohnya makan dengan mencelupkan makanan ke dalam kecap atau mengemudi sambil mengenakan sabuk pengaman.",
         "examples": [
           {
-            "kanji": "はしを <ruby>使<rt>つか</rt></ruby>って、ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べます。",
-            "id": "Saya makan nasi dengan menggunakan sumpit."
+            "kanji": "しょうゆを つけて <ruby>食<rt>た</rt></ruby>べます。",
+            "id": "Saya makan dengan mencelupkannya ke dalam kecap asin."
           },
           {
-            "kanji": "めがねを かけて、<ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
-            "id": "Saya membaca buku dengan memakai kacamata."
+            "kanji": "<ruby>砂糖<rt>さとう</rt></ruby>を <ruby>入<rt>い</rt></ruby>れて <ruby>飲<rt>の</rt></ruby>みます。",
+            "id": "Saya minum dengan menambahkan gula."
           },
           {
-            "kanji": "<ruby>砂糖<rt>さとう</rt></ruby>を <ruby>入<rt>い</rt></ruby>れて、コーヒーを <ruby>飲<rt>の</rt></ruby>みます。",
-            "id": "Saya minum kopi dengan menambahkan gula."
-          },
-          {
-            "kanji": "<ruby>音楽<rt>おんがく</rt></ruby>を <ruby>聞<rt>き</rt></ruby>いて、<ruby>勉強<rt>べんきょう</rt></ruby>します。",
-            "id": "Saya belajar sambil mendengarkan musik."
-          },
-          {
-            "kanji": "<ruby>傘<rt>かさ</rt></ruby>を さして、<ruby>歩<rt>ある</rt></ruby>きます。",
-            "id": "Saya berjalan sambil menggunakan payung."
-          },
-          {
-            "kanji": "<ruby>電気<rt>でんき</rt></ruby>を つけて、<ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みました。",
-            "id": "Saya membaca buku dengan menyalakan lampu."
+            "kanji": "シートベルトを して <ruby>運転<rt>うんてん</rt></ruby>します。",
+            "id": "Saya mengemudi dengan mengenakan sabuk pengaman."
           }
         ]
       },
       {
-        "pattern": "【文型4】Vないで、V2 — Melakukan V2 tanpa melakukan V1",
-        "formula": "Kata kerja bentuk ない (hapus い) + で + tindakan utama。<br><br>Contoh: 食べない → 食べないで; 行かない → 行かないで; しない → しないで; 来ない → 来ないで。<br>Subjek yang sama biasanya melakukan V2 tanpa melakukan V1.",
-        "meaning": "Melakukan V2 tanpa melakukan V1",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa tindakan utama dilakukan tanpa lebih dahulu atau tanpa sekaligus melakukan tindakan yang disebutkan pada bagian Vないで.<br><br><b>Cara membuat:</b> ubah V ke bentuk ない, hilangkan い, lalu tambahkan で. Bagian setelah koma adalah tindakan yang benar-benar dilakukan.<br><br><b>Bedakan:</b><br>• 食べないで出かけました = pergi tanpa makan (cara/keadaan).<br>• 食べなくて困りました = karena tidak makan, saya mengalami kesulitan (sebab; Bab 39).<br>• 食べないでください = tolong jangan makan (permintaan larangan).",
+        "pattern": "【Pola 4】V bentuk ない + で + V2 — Melakukan V2 tanpa melakukan V1",
+        "formula": "<b>Kata kerja bentuk ない (hapus い) + で + tindakan utama。</b><br><br>• <ruby>食<rt>た</rt></ruby>べない → <ruby>食<rt>た</rt></ruby>べないで。<br>• <ruby>行<rt>い</rt></ruby>かない → <ruby>行<rt>い</rt></ruby>かないで。<br>• しない → しないで。<br>• <ruby>来<rt>こ</rt></ruby>ない → <ruby>来<rt>こ</rt></ruby>ないで。<br><br>Subjek V1 dan V2 biasanya sama. V2 adalah tindakan yang benar-benar dilakukan.",
+        "meaning": "Melakukan tindakan utama tanpa melakukan tindakan lain yang disebutkan sebelumnya; kadang berarti memilih V2 alih-alih V1.",
+        "explanation": "Pola ini menyatakan bahwa seseorang melakukan tindakan utama tanpa melakukan tindakan yang disebutkan pada bagian Vないで. Dalam konteks tertentu, pola ini juga berarti memilih melakukan V2 sebagai pengganti V1 ketika keduanya merupakan pilihan yang berbeda.<br><br><b>Langkah membuat:</b><br>1. Ubah V1 ke bentuk ない.<br>2. Hilangkan い di akhir bentuk ない.<br>3. Tambahkan で, lalu lanjutkan dengan tindakan utama V2.<br><br><b>Jangan tertukar:</b><br>• Vないで + V2: melakukan V2 tanpa melakukan V1 (cara/keadaan).<br>• Vなくて: dapat menyatakan sebab/alasan, misalnya <ruby>時間<rt>じかん</rt></ruby>がなくて <ruby>困<rt>こま</rt></ruby>りました (karena tidak ada waktu, saya kesulitan).<br>• Vないでください: permintaan agar seseorang tidak melakukan V1.<br><br>Ungkapan Vないで dapat pula menyatakan pilihan: <ruby>日曜日<rt>にちようび</rt></ruby>は どこも <ruby>行<rt>い</rt></ruby>かないで、うちで <ruby>休<rt>やす</rt></ruby>みます (hari Minggu saya memilih beristirahat di rumah tanpa pergi ke mana-mana).",
         "examples": [
           {
             "kanji": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べないで、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。",
             "id": "Saya pergi ke sekolah tanpa sarapan."
           },
           {
-            "kanji": "<ruby>辞書<rt>じしょ</rt></ruby>を <ruby>使<rt>つか</rt></ruby>わないで、<ruby>漢字<rt>かんじ</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みました。",
-            "id": "Saya membaca kanji tanpa menggunakan kamus."
+            "kanji": "しょうゆを つけないで <ruby>食<rt>た</rt></ruby>べます。",
+            "id": "Saya makan tanpa mencelupkannya ke dalam kecap asin."
           },
           {
-            "kanji": "<ruby>電気<rt>でんき</rt></ruby>を <ruby>消<rt>け</rt></ruby>さないで、<ruby>寝<rt>ね</rt></ruby>てしまいました。",
-            "id": "Saya tertidur tanpa mematikan lampu."
-          },
-          {
-            "kanji": "<ruby>傘<rt>かさ</rt></ruby>を <ruby>持<rt>も</rt></ruby>たないで、<ruby>出<rt>で</rt></ruby>かけました。",
-            "id": "Saya pergi keluar tanpa membawa payung."
-          },
-          {
-            "kanji": "<ruby>何<rt>なに</rt></ruby>も <ruby>言<rt>い</rt></ruby>わないで、<ruby>部屋<rt>へや</rt></ruby>を <ruby>出<rt>で</rt></ruby>ました。",
-            "id": "Saya keluar dari kamar tanpa mengatakan apa pun."
-          },
-          {
-            "kanji": "<ruby>休<rt>やす</rt></ruby>まないで <ruby>働<rt>はたら</rt></ruby>くと、<ruby>体<rt>からだ</rt></ruby>に よくないです。",
-            "id": "Kalau bekerja tanpa beristirahat, itu tidak baik bagi tubuh."
-          }
-        ]
-      },
-      {
-        "pattern": "【Pengayaan dari data awal】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis",
-        "formula": "Kata kerja bentuk kamus + とおりに。<br>Kata kerja bentuk てある + とおりに。<br><br>Contoh: 先生が言うとおりに; 説明書に書いてあるとおりに。",
-        "meaning": "Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis",
-        "explanation": "<b>Status:</b> JSON awal juga memuat V辞書形 dan Vてある sebelum とおりに. Keduanya dipertahankan sebagai variasi pengayaan; pola inti pelajaran pada daftar silabus dirumuskan terutama dengan Vた形／Nの + とおりに.<br><br><b>V辞書形:</b> dipakai ketika mengacu pada apa yang seseorang katakan/lakukan secara umum atau yang akan dilakukan. Contoh: 先生が言うとおりに (sesuai apa yang guru katakan).<br><b>Vてある:</b> menekankan bahwa informasi/instruksi sudah dituliskan atau disiapkan dan hasilnya masih tersedia. Contoh: 説明書に書いてあるとおりに (sesuai yang tertulis di buku petunjuk).<br><br>Jangan menganggap tiga bentuk ini dapat saling menggantikan begitu saja: pilih bentuk sesuai waktu dan keadaan yang menjadi acuan.",
-        "examples": [
-          {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が <ruby>言<rt>い</rt></ruby>う とおりに、<ruby>答<rt>こた</rt></ruby>えてください。",
-            "id": "Tolong jawab sesuai dengan yang dikatakan guru."
-          },
-          {
-            "kanji": "<ruby>説明書<rt>せつめいしょ</rt></ruby>に <ruby>書<rt>か</rt></ruby>いてある とおりに、ボタンを <ruby>押<rt>お</rt></ruby>してください。",
-            "id": "Tolong tekan tombol sesuai dengan yang tertulis di buku petunjuk."
-          },
-          {
-            "kanji": "<ruby>母<rt>はは</rt></ruby>が いつも <ruby>言<rt>い</rt></ruby>う とおりに、<ruby>野菜<rt>やさい</rt></ruby>を たくさん <ruby>食<rt>た</rt></ruby>べます。",
-            "id": "Saya makan banyak sayur sesuai dengan yang selalu dikatakan ibu."
-          },
-          {
-            "kanji": "<ruby>壁<rt>かべ</rt></ruby>に <ruby>書<rt>か</rt></ruby>いてある とおりに、ここに <ruby>名前<rt>なまえ</rt></ruby>を <ruby>書<rt>か</rt></ruby>いてください。",
-            "id": "Tolong tulis nama di sini sesuai dengan yang tertulis di dinding."
-          }
-        ]
-      },
-      {
-        "pattern": "Vない-stem + ずに — tanpa melakukan ... (variasi yang lebih tertulis)",
-        "formula": "[Kata Kerja bentuk-ない] − ない + ずに。<br>Kelompok I: <ruby>書<rt>か</rt></ruby>かない → <ruby>書<rt>か</rt></ruby>かずに。<br>Kelompok II: <ruby>食<rt>た</rt></ruby>べない → <ruby>食<rt>た</rt></ruby>べずに。<br>する → せずに（bentuk khusus）。来る（くる）→ 来ずに（こずに）。",
-        "meaning": "tanpa melakukan ...; tidak melakukan ... lalu melakukan hal lain",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa tindakan berikutnya dilakukan tanpa melakukan tindakan pertama. Maknanya dekat dengan Vないで, tetapi ずに lebih sering ditemukan dalam tulisan, penjelasan, dan ungkapan yang agak formal.<br><br><b>Bentuk khusus:</b> する berubah menjadi せずに, bukan しずに. 来る berubah menjadi 来ずに（こずに）。",
-        "examples": [
-          {
-            "kanji": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べずに <ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。",
-            "id": "Saya pergi ke sekolah tanpa sarapan."
-          },
-          {
-            "kanji": "<ruby>辞書<rt>じしょ</rt></ruby>を <ruby>使<rt>つか</rt></ruby>わずに、この<ruby>文章<rt>ぶんしょう</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みました。",
-            "id": "Saya membaca teks ini tanpa menggunakan kamus."
-          },
-          {
-            "kanji": "<ruby>何<rt>なに</rt></ruby>も <ruby>言<rt>い</rt></ruby>わずに、<ruby>部屋<rt>へや</rt></ruby>を <ruby>出<rt>で</rt></ruby>ました。",
-            "id": "Saya keluar dari kamar tanpa mengatakan apa pun."
-          },
-          {
-            "kanji": "<ruby>確認<rt>かくにん</rt></ruby>せずに <ruby>返事<rt>へんじ</rt></ruby>をしてはいけません。",
-            "id": "Jangan menjawab tanpa melakukan pemeriksaan."
+            "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>は どこも <ruby>行<rt>い</rt></ruby>かないで、うちで ゆっくり <ruby>休<rt>やす</rt></ruby>みます。",
+            "id": "Hari Minggu saya tidak pergi ke mana-mana dan bersantai di rumah."
           }
         ]
       }
