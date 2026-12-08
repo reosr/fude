@@ -3,7 +3,7 @@
     "bab": 1,
     "level": "N3",
     "title": "N3 Bunpou 1: Ingatan, Penilaian, dan Harapan",
-    "tips": "Bab ini membahas cara mengingat kembali informasi yang pernah diketahui (っけ), mengakui suatu hal sambil menambahkan batasan atau catatan (ことは～が), menjelaskan sebab dengan gaya yang lebih formal (ため), menunjukkan tindakan yang baru dimulai tetapi belum selesai (かける), menyampaikan kesan pribadi (ような気がする), serta meneruskan penjelasan atau kabar (ということだ). Bab ini juga membahas harapan dan penyesalan melalui ～ば～のに dan ～ばいいのに.<br><br><b>Pemisahan dari N4:</b> ようになる／ようにする, はず, ところだ untuk tahap waktu, たばかり, らしい, serta そうだ（伝聞） tidak diajarkan ulang sebagai pola baru. Penggunaan ため（に）di bab ini berfokus pada makna sebab, bukan tujuan yang telah dipelajari di N4.",
+    "tips": "Bab ini membahas cara mengingat kembali informasi yang pernah diketahui (っけ), mengakui suatu hal sambil menambahkan batasan atau catatan (ことは～が), menjelaskan sebab dengan gaya yang lebih formal (ため), menunjukkan tindakan yang baru dimulai tetapi belum selesai (かける), menyampaikan kesan pribadi (ような気がする), serta meneruskan penjelasan atau kabar (ということだ). Bab ini juga membahas harapan dan penyesalan melalui ～ば～のに, ～ばいいのに, dan ～ばよかった.<br><br><b>Pemisahan dari N4:</b> ようになる／ようにする, はず, ところだ untuk tahap waktu, たばかり, らしい, serta そうだ（伝聞） tidak diajarkan ulang sebagai pola baru. Penggunaan ため（に）di bab ini berfokus pada makna sebab, bukan tujuan yang telah dipelajari di N4.",
     "grammar": [
       {
         "level": "N3",
@@ -343,6 +343,53 @@
           {
             "kanji": "<ruby>今日<rt>きょう</rt></ruby>が <ruby>休<rt>やす</rt></ruby>みならいいのに。",
             "id": "Seandainya hari ini libur."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ば + よかった／bentuk-ない (ない → なければ) + よかった — seharusnya ...; seandainya ... (penyesalan masa lalu)",
+        "formula": "<b>Penyesalan karena tidak melakukan sesuatu:</b> [Kata Kerja bentuk-ば] + よかった。<br>行く → 行けばよかった。<br><b>Penyesalan karena sudah melakukan sesuatu:</b> [Kata Kerja bentuk-ない, ない diganti なければ] + よかった。<br>言う → 言わなければよかった。<br><b>Bentuk sopan:</b> ～ばよかったです／～なければよかったです。",
+        "meaning": "seharusnya ...; andai saja ...; seandainya dulu ...",
+        "explanation": "～ばよかった digunakan untuk menyatakan penyesalan setelah suatu kejadian berlalu. Bentuk positif menunjukkan bahwa pembicara berharap dahulu melakukan sesuatu yang ternyata tidak dilakukan. Bentuk negatif ～なければよかった menunjukkan bahwa pembicara menyesali sesuatu yang telanjur dilakukan dan berharap dahulu tidak melakukannya. Karena membicarakan keputusan atau keadaan masa lalu, pola ini bukan saran untuk tindakan yang masih akan dilakukan.",
+        "nuance": "Pola ini melihat kembali masa lalu dengan rasa menyesal atau berharap hasilnya berbeda. Perhatikan arah maknanya: ～ばよかった = berharap sudah melakukan; ～なければよかった = berharap tidak melakukan.",
+        "memo": "Jangan tertukar: 行けばよかった = seharusnya saya pergi (tetapi tidak pergi); 行かなければよかった = seharusnya saya tidak pergi (tetapi saya pergi). Untuk menyatakan rasa lega karena suatu hal ternyata dilakukan, gunakan ～てよかった, bukan ～ばよかった.",
+        "register": "Netral. Dalam situasi sopan, gunakan ～ばよかったです／～なければよかったです.",
+        "compare": [
+          {
+            "with": "～ばいいのに",
+            "diff": "～ばいいのに menyatakan harapan atau keluhan tentang keadaan sekarang/masa depan; ～ばよかった melihat kembali masa lalu dan menyesali pilihan yang sudah berlalu."
+          },
+          {
+            "with": "～てよかった",
+            "diff": "～てよかった menyatakan rasa lega atau senang karena sesuatu benar-benar dilakukan/terjadi; ～ばよかった menyatakan penyesalan karena menginginkan pilihan masa lalu yang berbeda."
+          },
+          {
+            "with": "～べきだった",
+            "diff": "～べきだった menekankan kewajiban atau penilaian bahwa tindakan itu seharusnya dilakukan; ～ばよかった lebih berfokus pada penyesalan atau keinginan pribadi."
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai ～ばよかった untuk memberi saran tentang masa depan; gunakan ～ばいい atau ～たほうがいい.",
+          "Jangan membalik makna bentuk negatif: ～なければよかった berarti menyesali tindakan yang sudah dilakukan, bukan menyesali tindakan yang tidak dilakukan.",
+          "Jangan menulis ～ばいいでした; bentuk sopannya adalah ～ばよかったです."
+        ],
+        "examples": [
+          {
+            "kanji": "もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ればよかった。",
+            "id": "Seharusnya saya berangkat dari rumah lebih awal."
+          },
+          {
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>先生<rt>せんせい</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>すればよかったです。",
+            "id": "Seharusnya kemarin saya berkonsultasi dengan guru."
+          },
+          {
+            "kanji": "あんなことを<ruby>言<rt>い</rt></ruby>わなければよかった。",
+            "id": "Seharusnya saya tidak mengatakan hal seperti itu."
+          },
+          {
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、もっと<ruby>復習<rt>ふくしゅう</rt></ruby>しておけばよかった。",
+            "id": "Seharusnya saya mengulang pelajaran lebih banyak sebelum ujian."
           }
         ]
       }
