@@ -851,7 +851,7 @@
     "bab": 2,
     "level": "N3",
     "title": "N3 Bunpou 2: Kesan, Sebab-Akibat, dan Urutan Kejadian",
-    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. ～一方だ menyatakan perubahan yang terus bergerak ke satu arah; bedakan dari ～一方で di Bab 3 yang menunjukkan sisi atau keadaan lain. Pola ～おきに menyatakan interval berulang dan perlu dibedakan dari ～ごとに serta ～たびに. V辞書形／Vない形 + ことがある menyatakan kejadian yang sesekali terjadi, berbeda dari Vたことがある di N4 yang menyatakan pengalaman masa lalu. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br>Perhatikan bahwa につれて menekankan perubahan bertahap yang saling berkaitan, sedangkan とともに juga dapat berarti “bersama dengan” atau “pada saat yang sama”.",
+    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. ～一方だ menyatakan perubahan yang terus bergerak ke satu arah; bedakan dari ～一方で di Bab 3 yang menunjukkan sisi atau keadaan lain. Pola ～おきに menyatakan interval berulang dan perlu dibedakan dari ～ごとに serta ～たびに. V辞書形／Vない形 + ことがある menyatakan kejadian yang sesekali terjadi, berbeda dari Vたことがある di N4 yang menyatakan pengalaman masa lalu. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring. Struktur ～のは～からだ mengangkat suatu tindakan/keadaan sebagai topik, lalu menegaskan alasan spesifiknya.<br><br>Perhatikan bahwa につれて menekankan perubahan bertahap yang saling berkaitan, sedangkan とともに juga dapat berarti “bersama dengan” atau “pada saat yang sama”.",
     "grammar": [
       {
         "level": "N3",
@@ -1367,6 +1367,53 @@
           {
             "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>は<ruby>水<rt>みず</rt></ruby>がきれいなことから、<ruby>酒造<rt>しゅぞう</rt></ruby>りが<ruby>盛<rt>さか</rt></ruby>んだ。",
             "id": "Karena air di daerah ini bersih, pembuatan sake berkembang pesat."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kalimat bentuk biasa + のは + alasan + からだ／からです — alasan ... adalah karena ...",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + のは、[alasan] + からだ／からです。<br>[Kata Sifat-な／Kata Benda] + なのは、[alasan] + からだ／からです。<br>Contoh: 毎日勉強するのは、日本語が好きだからです。",
+        "meaning": "alasan ... adalah karena ...; yang menyebabkan ... adalah ...",
+        "explanation": "Pola ～のは～からだ menempatkan tindakan atau keadaan sebagai topik, lalu menjelaskan alasan utamanya pada bagian setelah のは. Pembicara menekankan 'mengapa hal itu dilakukan/terjadi' dengan menyebutkan penyebab secara langsung di akhir kalimat. Bentuk sopan biasanya menggunakan ～からです.",
+        "nuance": "Fokus kalimat ada pada tindakan atau keadaan yang sedang dijelaskan, sedangkan alasan ditempatkan sebagai jawaban yang ditekankan. Susunannya dapat diterjemahkan sebagai 'Alasan saya melakukan A adalah karena B.'",
+        "memo": "日本語を勉強しているのは、日本で働きたいからです = alasan saya belajar bahasa Jepang adalah karena ingin bekerja di Jepang. Untuk kata sifat-な dan kata benda, bentuk sebelum のは adalah なのは: この町が好きなのは、静かだからです.",
+        "register": "Netral; ～からだ cocok untuk tulisan atau penjelasan, sedangkan ～からです lebih sopan.",
+        "compare": [
+          {
+            "with": "N4 ～V普通形 + のは + kata sifat／kata benda",
+            "diff": "Pola N4 tersebut memakai の untuk menjadikan tindakan sebagai topik lalu menilainya, misalnya 日本語を勉強するのは楽しい. ～のは～からだ melanjutkannya dengan alasan yang menjelaskan mengapa tindakan atau keadaan itu terjadi."
+          },
+          {
+            "with": "N3 なぜなら～からだ",
+            "diff": "なぜなら biasanya menyatakan fakta atau kesimpulan terlebih dahulu lalu menjelaskan alasannya pada kalimat berikutnya. ～のは～からだ menyatukan hal yang dijelaskan dan alasannya dalam satu struktur kalimat."
+          },
+          {
+            "with": "～ことから",
+            "diff": "～ことから menyatakan fakta yang menjadi dasar kesimpulan atau penamaan. ～のは～からだ menyoroti alasan spesifik di balik tindakan atau keadaan yang disebutkan."
+          }
+        ],
+        "mistakes": [
+          "Gunakan のは setelah klausa yang sedang dijelaskan; alasan ditempatkan sesudahnya dan diakhiri からだ／からです.",
+          "Untuk kata sifat-な dan kata benda, gunakan なのは: 静かなのは／学生なのは.",
+          "Jangan menukar urutannya menjadi alasan + のは; hal yang dijelaskan diletakkan terlebih dahulu."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きるのは、<ruby>朝<rt>あさ</rt></ruby>に<ruby>勉強<rt>べんきょう</rt></ruby>したいからです。",
+            "id": "Alasan saya bangun pagi setiap hari adalah karena ingin belajar pada pagi hari."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>が<ruby>日本<rt>にほん</rt></ruby>へ<ruby>留学<rt>りゅうがく</rt></ruby>したのは、<ruby>日本<rt>にほん</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>を<ruby>研究<rt>けんきゅう</rt></ruby>したいからだ。",
+            "id": "Alasan dia belajar di Jepang adalah karena ingin meneliti sejarah Jepang."
+          },
+          {
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>が<ruby>人気<rt>にんき</rt></ruby>なのは、<ruby>交通<rt>こうつう</rt></ruby>が<ruby>便利<rt>べんり</rt></ruby>だからです。",
+            "id": "Alasan kota ini populer adalah karena transportasinya praktis."
+          },
+          {
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>延期<rt>えんき</rt></ruby>したのは、<ruby>資料<rt>しりょう</rt></ruby>がまだ<ruby>完成<rt>かんせい</rt></ruby>していなかったからです。",
+            "id": "Alasan rapat ditunda adalah karena dokumennya belum selesai."
           }
         ]
       },
@@ -2205,7 +2252,7 @@
     "bab": 3,
     "level": "N3",
     "title": "N3 Bunpou 3: Nasihat, Penilaian, dan Sudut Pandang",
-    "tips": "Bab ini membahas <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって, から見ると), serta <b>penambahan dan pembatasan</b> (に加えて, からといって, さえ, を得ない, 反面, 一方で).<br><br>～に加えて menambahkan unsur lain pada hal yang sudah disebutkan. ～ばかりでなく dapat mengikuti berbagai bentuk dan menekankan bahwa sesuatu bukan hanya A, tetapi juga B.<br><br>～について sudah diperkenalkan sebagai penanda topik pembicaraan. Di bab ini, に関して menjadi bentuk yang lebih formal untuk menyebut topik atau bidang pembahasan.",
+    "tips": "Bab ini membahas <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって, から見ると), serta <b>penambahan dan pembatasan</b> (に加えて, からといって, さえ, を得ない, 反面, 一方で).<br><br>～に加えて menambahkan unsur lain pada hal yang sudah disebutkan. ～ばかりでなく dapat mengikuti berbagai bentuk dan menekankan bahwa sesuatu bukan hanya A, tetapi juga B.<br><br>～など／～なんか／～なんて pada bab ini menekankan sikap pembicara (kerendahan hati, penyepelean, atau keterkejutan), bukan sekadar daftar contoh dasar N5. ～について sudah diperkenalkan sebagai penanda topik pembicaraan. Di bab ini, に関して menjadi bentuk yang lebih formal untuk menyebut topik atau bidang pembahasan.",
     "grammar": [
       {
         "level": "N3",
@@ -3260,6 +3307,53 @@
           {
             "kanji": "<ruby>約束<rt>やくそく</rt></ruby>があるので、<ruby>今日<rt>きょう</rt></ruby>はどうしても<ruby>行<rt>い</rt></ruby>かなければなりません。",
             "id": "Karena sudah ada janji, hari ini saya benar-benar harus pergi."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda + など／なんか／なんて・Kalimat bentuk biasa + なんて — seperti ...; orang/barang seperti ...; sampai ... (merendahkan diri, mengecilkan, atau terkejut)",
+        "formula": "<b>Memberi contoh／merendahkan diri:</b> [Kata Benda] + など／なんか／なんて。<br><b>Menyepelekan atau menunjukkan penolakan:</b> [Kata Benda] + なんか／なんて + [predikat]。<br><b>Menunjukkan keterkejutan:</b> [Kalimat bentuk biasa] + なんて + [reaksi]。<br>Contoh: 私など／私なんか, お茶など, 彼が来るなんて。",
+        "meaning": "seperti ...; orang/barang seperti ...; hal seperti itu ...; masa ...! (tergantung konteks)",
+        "explanation": "Pada penggunaan N3 ini, など／なんか／なんて tidak hanya dipakai untuk membuat daftar contoh. Ketiganya dapat menunjukkan sikap pembicara terhadap hal yang disebutkan. など terasa lebih netral atau sopan dan dapat merendahkan diri; なんか lebih santai dan dapat mengecilkan sesuatu atau merendahkan diri sendiri; なんて juga dapat mengikuti seluruh klausa untuk menunjukkan keterkejutan, ketidakpercayaan, atau penilaian kuat.",
+        "nuance": "Makna ditentukan oleh konteks dan intonasi. Saat digunakan untuk diri sendiri, bentuk ini sering menunjukkan kerendahan hati. Saat digunakan terhadap hal lain, dapat terdengar meremehkan atau menolak. なんて setelah klausa biasanya menonjolkan rasa terkejut atau tidak percaya.",
+        "memo": "私などまだまだです = orang seperti saya masih jauh dari mahir (merendahkan diri). 宿題なんか簡単だ = pekerjaan rumah seperti itu mudah (mengecilkan). 彼が優勝するなんて信じられない = saya tidak percaya dia bisa menjadi juara (terkejut).",
+        "register": "など netral hingga sopan; なんか／なんて kasual dan lebih ekspresif.",
+        "compare": [
+          {
+            "with": "N5 ～や～など",
+            "diff": "N5 memakai や～など untuk menyebut beberapa contoh secara netral. Di N3, fokusnya adalah sikap pembicara—merendahkan diri, mengecilkan sesuatu, atau menunjukkan keterkejutan—bukan sekadar membuat daftar."
+          },
+          {
+            "with": "～とか～とか",
+            "diff": "とか～とか menyebut beberapa contoh secara santai tanpa harus memberi penilaian emosional. なんか／なんて dapat membawa nuansa meremehkan, rendah hati, atau terkejut."
+          },
+          {
+            "with": "～なんて setelah klausa",
+            "diff": "Setelah klausa bentuk biasa, なんて dapat menyampaikan keterkejutan atau ketidakpercayaan. なんか umumnya digunakan setelah kata benda atau sebagai ungkapan percakapan, bukan untuk menggantikan fungsi ini secara langsung."
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap など／なんか／なんて selalu berarti 'dan sebagainya'; perhatikan sikap pembicara dan konteksnya.",
+          "なんか／なんて terdengar kasual; gunakan など bila ingin terdengar lebih netral atau sopan.",
+          "Untuk menunjukkan keterkejutan setelah klausa, gunakan なんて: 彼が来るなんて信じられない."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>など、まだまだ<ruby>勉強不足<rt>べんきょうぶそく</rt></ruby>です。",
+            "id": "Orang seperti saya masih jauh dari cukup belajar. (merendahkan diri)"
+          },
+          {
+            "kanji": "お<ruby>茶<rt>ちゃ</rt></ruby>などいかがですか。",
+            "id": "Bagaimana kalau minum teh atau semacamnya? (tawaran halus)"
+          },
+          {
+            "kanji": "そんな<ruby>仕事<rt>しごと</rt></ruby>なんかやりたくありません。",
+            "id": "Saya tidak mau melakukan pekerjaan seperti itu. (mengecilkan/menolak)"
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>が<ruby>優勝<rt>ゆうしょう</rt></ruby>するなんて、<ruby>信<rt>しん</rt></ruby>じられません。",
+            "id": "Saya tidak percaya dia bisa menjadi juara. (terkejut)"
           }
         ]
       },
@@ -5294,7 +5388,7 @@
     "bab": 5,
     "level": "N3",
     "title": "N3 Bunpou 5: Penegasan, Pengecualian, dan Persiapan",
-    "tips": "Bab ini memperluas cara <b>menegaskan dan membatasi makna</b> (こそ, からこそ, どころか, というより, くらいなら), <b>menambahkan informasi</b> (ばかりでなく, はもちろん), serta <b>menunjukkan fokus, pemicu, dan penggantian</b> (を中心に, をきっかけに, に限る, 代わりに).<br><br><b>Pemisahan materi N2:</b> 上（うえ）に, といった, を込めて, どころではない, に限って, dan を問わず dipindahkan ke bank draft N2. Pola persiapan formal に際して, にあたって, dan に先立って juga sudah ditempatkan pada bank draft N2 dalam audit sebelumnya.<br><br><b>Perhatikan pola yang mirip:</b><br>• <b>どころか</b> membantah perkiraan dan menunjukkan keadaan yang jauh berbeda; <b>どころではない</b> adalah pola N2 untuk menyatakan bahwa keadaan tidak memungkinkan melakukan sesuatu.<br>• <b>に限る</b> menyatakan pilihan yang dianggap paling baik; pemakaian khusus lainnya dipelajari pada N2.<br>• <b>からこそ</b> dan <b>くらいなら</b> dipertahankan di N3 karena juga tercantum pada rujukan N3, meskipun sebagian daftar menempatkannya secara berbeda.",
+    "tips": "Bab ini memperluas cara <b>menegaskan dan membatasi makna</b> (こそ, からこそ, どころか, というより, くらいなら), <b>menambahkan informasi</b> (ばかりでなく, はもちろん), serta <b>menyebut contoh samar melalui ～か何か, dan menunjukkan fokus, pemicu, dan penggantian</b> (を中心に, をきっかけに, に限る, 代わりに).<br><br><b>Pemisahan materi N2:</b> 上（うえ）に, といった, を込めて, どころではない, に限って, dan を問わず dipindahkan ke bank draft N2. Pola persiapan formal に際して, にあたって, dan に先立って juga sudah ditempatkan pada bank draft N2 dalam audit sebelumnya.<br><br><b>Perhatikan pola yang mirip:</b><br>• <b>どころか</b> membantah perkiraan dan menunjukkan keadaan yang jauh berbeda; <b>どころではない</b> adalah pola N2 untuk menyatakan bahwa keadaan tidak memungkinkan melakukan sesuatu.<br>• <b>に限る</b> menyatakan pilihan yang dianggap paling baik; pemakaian khusus lainnya dipelajari pada N2.<br>• <b>からこそ</b> dan <b>くらいなら</b> dipertahankan di N3 karena juga tercantum pada rujukan N3, meskipun sebagian daftar menempatkannya secara berbeda.",
     "grammar": [
       {
         "level": "N3",
@@ -5452,6 +5546,53 @@
           {
             "kanji": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>では、すしとかてんぷらとかが<ruby>好<rt>す</rt></ruby>きです。",
             "id": "Untuk masakan Jepang, saya menyukai hidangan seperti sushi dan tempura."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda／Kata Kerja bentuk biasa + か何か（か なにか） — ... atau sesuatu; ... atau semacamnya",
+        "formula": "<b>Kata Benda:</b> [N] + か何か。<br><b>Kata Kerja／klausa:</b> [bentuk biasa] + か何か。<br>Contoh: お茶か何か／ペンか何か／風邪をひいたか何か。",
+        "meaning": "... atau sesuatu; ... atau semacamnya; mungkin ... atau hal lain yang serupa",
+        "explanation": "～か何か dipakai ketika pembicara menyebut satu contoh, tetapi tidak menentukan secara pasti apakah itulah benda, tindakan, atau keadaan yang dimaksud. Pola ini membuat tawaran atau dugaan terdengar lebih samar dan tidak terlalu langsung. Bentuk ini juga dapat digunakan untuk mengajukan pilihan secara halus.",
+        "nuance": "Biasanya satu contoh sudah cukup; pembicara tidak sedang membuat daftar beberapa contoh seperti ～とか～とか. Pola ini sering memberi kesan 'A atau sesuatu yang sejenis'.",
+        "memo": "お茶か何か飲みませんか = mau minum teh atau sesuatu?; 風邪をひいたか何かで休んだ = dia tidak masuk karena mungkin terkena flu atau sesuatu semacam itu.",
+        "register": "Netral; sering digunakan untuk tawaran, permintaan, atau dugaan yang dibuat secara samar.",
+        "compare": [
+          {
+            "with": "～とか～とか",
+            "diff": "～とか～とか menyebut dua atau lebih contoh secara santai. ～か何か menyebut satu contoh secara samar, seolah-olah 'A atau sesuatu yang mirip A'."
+          },
+          {
+            "with": "～など",
+            "diff": "～など memberikan contoh secara netral atau agak formal. ～か何か menunjukkan ketidakpastian tentang benda atau keadaan yang sebenarnya."
+          },
+          {
+            "with": "何か",
+            "diff": "何か sendiri berarti 'sesuatu'. ～か何か menyebut contoh tertentu terlebih dahulu lalu melonggarkan kepastian dengan か何か."
+          }
+        ],
+        "mistakes": [
+          "Jangan menghilangkan か: お茶か何か benar, sedangkan お茶何か bukan pola ini.",
+          "Satu contoh sudah cukup sebelum か何か; tidak wajib menyebut dua pilihan.",
+          "Jangan menyamakan ～か何か dengan ～とか～とか yang biasa menyebut beberapa contoh."
+        ],
+        "examples": [
+          {
+            "kanji": "お<ruby>茶<rt>ちゃ</rt></ruby>か<ruby>何<rt>なに</rt></ruby>か<ruby>飲<rt>の</rt></ruby>みませんか。",
+            "id": "Mau minum teh atau sesuatu?"
+          },
+          {
+            "kanji": "すみません、ペンか<ruby>何<rt>なに</rt></ruby>か<ruby>貸<rt>か</rt></ruby>していただけませんか。",
+            "id": "Permisi, bisakah Anda meminjamkan pena atau sesuatu untuk menulis?"
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>風邪<rt>かぜ</rt></ruby>をひいたか<ruby>何<rt>なに</rt></ruby>かで、<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>みました。",
+            "id": "Dia tidak masuk sekolah karena mungkin terkena flu atau sesuatu semacam itu."
+          },
+          {
+            "kanji": "<ruby>困<rt>こま</rt></ruby>ったことがあったら、<ruby>先生<rt>せんせい</rt></ruby>か<ruby>何<rt>なに</rt></ruby>かに<ruby>相談<rt>そうだん</rt></ruby>してみてください。",
+            "id": "Kalau ada masalah, cobalah berkonsultasi dengan guru atau seseorang yang bisa membantu."
           }
         ]
       },
