@@ -4674,16 +4674,16 @@
       {
         "id": "b72-v1",
         "type": "vocab",
-        "question": "Pilih kata yang berarti biaya atau pengeluaran yang diperlukan untuk suatu urusan.",
-        "sentence": "この手続きには、少し（ ___ ）がかかります。",
-        "answer": "費用",
+        "question": "Pilih kata yang berarti tarif atau biaya untuk menggunakan layanan atau fasilitas.",
+        "sentence": "この施設を利用するには、少し（ ___ ）がかかります。",
+        "answer": "料金",
         "options": [
-          "費用",
+          "料金",
           "手数料",
           "支出",
           "残高"
         ],
-        "explanation": "費用（ひよう）berarti biaya yang diperlukan untuk melakukan sesuatu. Ungkapan 費用がかかる berarti membutuhkan biaya."
+        "explanation": "料金（りょうきん）berarti tarif atau biaya yang dibayar untuk menggunakan layanan atau fasilitas."
       },
       {
         "id": "b72-v2",
@@ -4693,7 +4693,7 @@
         "answer": "手数料",
         "options": [
           "手数料",
-          "領収書",
+          "代金",
           "残高",
           "在庫"
         ],
@@ -4702,16 +4702,16 @@
       {
         "id": "b72-v3",
         "type": "vocab",
-        "question": "Pilih dokumen yang menjadi bukti bahwa pembayaran sudah dilakukan.",
-        "sentence": "支払いが終わったら、（ ___ ）を受け取ってください。",
-        "answer": "領収書",
+        "question": "Pilih kata yang berarti harga barang atau uang yang dibayarkan untuk suatu pembelian.",
+        "sentence": "注文した品物の（ ___ ）を、銀行振込で支払いました。",
+        "answer": "代金",
         "options": [
-          "領収書",
+          "代金",
           "契約",
-          "商品",
-          "品質"
+          "品質",
+          "残高"
         ],
-        "explanation": "領収書（りょうしゅうしょ）adalah kuitansi atau bukti pembayaran."
+        "explanation": "代金（だいきん）berarti harga barang atau uang pembayaran untuk barang atau jasa."
       },
       {
         "id": "b72-v4",
@@ -4723,7 +4723,7 @@
           "支出",
           "残高",
           "在庫",
-          "費用"
+          "料金"
         ],
         "explanation": "支出（ししゅつ）menunjukkan uang yang dikeluarkan. Kata ini sering digunakan dalam pencatatan keuangan atau anggaran."
       },
@@ -4750,7 +4750,7 @@
         "options": [
           "残高",
           "支出",
-          "費用",
+          "料金",
           "在庫"
         ],
         "explanation": "残高（ざんだか）adalah saldo atau jumlah uang yang masih tercatat di rekening."
@@ -4759,12 +4759,12 @@
         "id": "b72-v7",
         "type": "vocab",
         "question": "Pilih kata yang berarti persediaan atau stok barang.",
-        "sentence": "人気の商品は、すぐに（ ___ ）がなくなることがあります。",
+        "sentence": "人気の品物は、すぐに（ ___ ）がなくなることがあります。",
         "answer": "在庫",
         "options": [
           "在庫",
           "契約",
-          "領収書",
+          "代金",
           "手数料"
         ],
         "explanation": "在庫（ざいこ）adalah persediaan barang yang masih tersedia. 在庫がなくなる berarti stok habis."
@@ -4801,7 +4801,7 @@
         "id": "b72-v10",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti mengirim barang kepada pemesan.",
-        "sentence": "ご注文の商品は、明日の午後に（ ___ ）予定です。",
+        "sentence": "ご注文の品物は、明日の午後に（ ___ ）予定です。",
         "answer": "発送する",
         "options": [
           "発送する",
@@ -4815,7 +4815,7 @@
         "id": "b72-v11",
         "type": "vocab",
         "question": "Pilih kata kerja yang tepat untuk mengembalikan barang yang sudah dibeli ke toko.",
-        "sentence": "サイズが合わなかったので、この商品を（ ___ ）ことにしました。",
+        "sentence": "サイズが合わなかったので、この品物を（ ___ ）ことにしました。",
         "answer": "返品する",
         "options": [
           "返品する",
@@ -4843,7 +4843,7 @@
         "id": "b72-v13",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti mengembalikan uang pembayaran kepada pembeli.",
-        "sentence": "商品に問題があったため、店は代金を（ ___ ）ことにしました。",
+        "sentence": "品物に問題があったため、店は代金を（ ___ ）ことにしました。",
         "answer": "返金する",
         "options": [
           "返金する",
