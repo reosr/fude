@@ -5109,39 +5109,39 @@
         "answer": "文化祭",
         "options": [
           "文化祭",
-          "発表会",
-          "展覧会",
-          "試合"
+          "演奏",
+          "演技",
+          "賞"
         ],
         "explanation": "文化祭（ぶんかさい）adalah festival budaya yang biasanya diselenggarakan oleh sekolah."
       },
       {
         "id": "b74-v2",
         "type": "vocab",
-        "question": "Pilih kata yang berarti acara presentasi atau pertunjukan hasil latihan.",
-        "sentence": "来月、音楽教室の（ ___ ）が開かれます。",
-        "answer": "発表会",
+        "question": "Pilih kata yang berarti pertunjukan musik atau tindakan memainkan alat musik.",
+        "sentence": "音楽家は舞台で美しい（ ___ ）を披露した。",
+        "answer": "演奏",
         "options": [
-          "発表会",
-          "展覧会",
-          "競技場",
-          "文化祭"
+          "演奏",
+          "演技",
+          "賞",
+          "優勝"
         ],
-        "explanation": "発表会（はっぴょうかい）adalah acara untuk menampilkan hasil latihan, karya, atau kemampuan."
+        "explanation": "演奏（えんそう）berarti pertunjukan musik atau tindakan memainkan alat musik."
       },
       {
         "id": "b74-v3",
         "type": "vocab",
-        "question": "Pilih kata yang berarti pameran karya seni atau benda.",
-        "sentence": "市内の美術館で、写真の（ ___ ）が開かれています。",
-        "answer": "展覧会",
+        "question": "Pilih kata yang berarti akting atau seni peran.",
+        "sentence": "あの役者の（ ___ ）はとても自然だった。",
+        "answer": "演技",
         "options": [
-          "展覧会",
-          "文化祭",
-          "試合",
-          "発表会"
+          "演技",
+          "演奏",
+          "賞",
+          "優勝"
         ],
-        "explanation": "展覧会（てんらんかい）adalah pameran karya seni, foto, atau benda."
+        "explanation": "演技（えんぎ）berarti akting atau cara pemain membawakan peran."
       },
       {
         "id": "b74-v4",
@@ -5152,8 +5152,8 @@
         "options": [
           "入場券",
           "記念品",
-          "道具",
-          "得点"
+          "会場",
+          "監督"
         ],
         "explanation": "入場券（にゅうじょうけん）adalah tiket yang diperlukan untuk memasuki tempat atau acara."
       },
@@ -5202,16 +5202,16 @@
       {
         "id": "b74-v8",
         "type": "vocab",
-        "question": "Pilih kata yang berarti museum seni rupa.",
-        "sentence": "この（ ___ ）では、地元の画家の作品を展示しています。",
-        "answer": "美術館",
+        "question": "Pilih kata yang berarti hadiah atau penghargaan yang diberikan kepada karya atau peserta unggul.",
+        "sentence": "優れた作品に（ ___ ）が贈られました。",
+        "answer": "賞",
         "options": [
-          "美術館",
-          "競技場",
-          "会場",
-          "展覧会"
+          "賞",
+          "演技",
+          "演奏",
+          "優勝"
         ],
-        "explanation": "美術館（びじゅつかん）adalah museum yang terutama menampilkan karya seni rupa."
+        "explanation": "賞（しょう）berarti hadiah atau penghargaan yang diberikan berdasarkan penilaian."
       },
       {
         "id": "b74-v9",
@@ -5231,7 +5231,7 @@
         "id": "b74-v10",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti menikmati dan mengapresiasi karya seni.",
-        "sentence": "休日に友達と美術館で絵画を（ ___ ）ことにしました。",
+        "sentence": "休日に友達と会場で絵画を（ ___ ）ことにしました。",
         "answer": "鑑賞する",
         "options": [
           "鑑賞する",
@@ -5245,7 +5245,7 @@
         "id": "b74-v11",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti melihat atau menonton pameran maupun acara.",
-        "sentence": "週末に写真の展覧会を（ ___ ）予定です。",
+        "sentence": "週末に劇場で舞台公演を（ ___ ）予定です。",
         "answer": "観覧する",
         "options": [
           "観覧する",
@@ -5253,27 +5253,27 @@
           "出演する",
           "出場する"
         ],
-        "explanation": "観覧する（かんらんする）berarti melihat atau menonton pameran atau acara. Untuk pertandingan olahraga, gunakan 観戦する."
+        "explanation": "観覧する（かんらんする）berarti melihat atau menonton suatu pameran atau penampilan. Untuk pertandingan olahraga, gunakan 観戦する."
       },
       {
         "id": "b74-v12",
         "type": "vocab",
-        "question": "Pilih kata yang berarti cabang atau kegiatan olahraga yang diperlombakan.",
-        "sentence": "この大会では、三つの（ ___ ）が行われます。",
-        "answer": "競技",
+        "question": "Pilih kata yang berarti atlet atau pemain yang mengikuti kompetisi.",
+        "sentence": "この（ ___ ）は、毎日厳しい練習を続けています。",
+        "answer": "選手",
         "options": [
+          "選手",
           "競技",
-          "趣味",
-          "芸能",
-          "得点"
+          "種目",
+          "監督"
         ],
-        "explanation": "競技（きょうぎ）adalah kegiatan atau cabang olahraga yang dipertandingkan."
+        "explanation": "選手（せんしゅ）berarti pemain atau atlet yang mengikuti pertandingan atau kompetisi."
       },
       {
         "id": "b74-v13",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti menonton pertandingan olahraga.",
-        "sentence": "家族と一緒に競技場でサッカーの試合を（ ___ ）予定です。",
+        "sentence": "家族と一緒に競技場で陸上競技を（ ___ ）予定です。",
         "answer": "観戦する",
         "options": [
           "観戦する",
@@ -5286,16 +5286,16 @@
       {
         "id": "b74-v14",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti ikut serta sebagai peserta dalam kompetisi.",
-        "sentence": "姉は来月、県の大会に（ ___ ）予定です。",
-        "answer": "出場する",
+        "question": "Pilih kata yang berarti menjadi juara atau meraih kemenangan tertinggi dalam kompetisi.",
+        "sentence": "このチームは、今年の全国大会で（ ___ ）しました。",
+        "answer": "優勝",
         "options": [
-          "出場する",
-          "出演する",
-          "対戦する",
-          "表彰する"
+          "優勝",
+          "勝ち",
+          "出場",
+          "対戦"
         ],
-        "explanation": "出場する（しゅつじょうする）berarti mengikuti pertandingan atau kompetisi sebagai peserta."
+        "explanation": "優勝（ゆうしょう）berarti menjadi juara atau meraih posisi tertinggi dalam suatu kejuaraan."
       },
       {
         "id": "b74-v15",
@@ -5310,6 +5310,20 @@
           "展示する"
         ],
         "explanation": "審査する（しんさする）berarti memeriksa dan menilai berdasarkan kriteria, misalnya dalam lomba atau seleksi."
+      },
+      {
+        "id": "b74-v16",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kemenangan dalam suatu pertandingan atau perlombaan.",
+        "sentence": "最後まで努力して、見事な（ ___ ）を収めた。",
+        "answer": "勝ち",
+        "options": [
+          "勝ち",
+          "優勝",
+          "賞",
+          "得点"
+        ],
+        "explanation": "勝ち（かち）berarti kemenangan. Ungkapan 勝ちを収める berarti meraih kemenangan."
       }
     ]
   },
