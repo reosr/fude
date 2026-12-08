@@ -3842,16 +3842,16 @@
       {
         "id": "b68-v3",
         "type": "vocab",
-        "question": "Pilih kata yang berarti secara langsung atau tanpa perantara.",
-        "sentence": "詳しい説明を聞くために、担当者に（ ___ ）連絡した。",
-        "answer": "直接",
+        "question": "Pilih kata kerja yang berarti memarkir kendaraan di tempat tertentu.",
+        "sentence": "この場所に車を（ ___ ）ことはできません。",
+        "answer": "駐車する",
         "options": [
-          "直接",
-          "地下",
-          "なお",
-          "どんなに"
+          "駐車する",
+          "担当する",
+          "抵抗する",
+          "熱中する"
         ],
-        "explanation": "直接（ちょくせつ） berarti secara langsung atau tanpa perantara."
+        "explanation": "駐車する（ちゅうしゃする） berarti memarkir kendaraan atau menempatkannya di area parkir."
       },
       {
         "id": "b68-v4",
@@ -3877,37 +3877,37 @@
           "地区",
           "地方",
           "地下",
-          "地球"
+          "トンネル"
         ],
         "explanation": "地区（ちく） berarti distrik atau kawasan yang dibatasi untuk tujuan tertentu."
       },
       {
         "id": "b68-v6",
         "type": "vocab",
-        "question": "Pilih kata yang berarti planet tempat manusia hidup.",
-        "sentence": "私たちが住んでいる星は（ ___ ）です。",
-        "answer": "地球",
+        "question": "Pilih kata yang berarti daerah atau wilayah lokal, biasanya dibedakan dari pusat kota.",
+        "sentence": "東京だけでなく、（ ___ ）でも人口が減っている。",
+        "answer": "地方",
         "options": [
-          "地球",
+          "地方",
           "地下",
           "地区",
-          "地方"
+          "トンネル"
         ],
-        "explanation": "地球（ちきゅう） adalah Bumi, planet tempat manusia hidup."
+        "explanation": "地方（ちほう） berarti daerah atau wilayah lokal yang lebih luas, sering dibedakan dari pusat kota."
       },
       {
         "id": "b68-v7",
         "type": "vocab",
-        "question": "Pilih kata yang berarti seseorang yang identitasnya tidak disebutkan.",
-        "sentence": "玄関の前に（ ___ ）が立っています。",
-        "answer": "誰か",
+        "question": "Pilih kata yang berarti ayah atau orang tua laki-laki.",
+        "sentence": "子どもが生まれて、彼は（ ___ ）になった。",
+        "answer": "父親",
         "options": [
-          "誰か",
-          "知事",
           "父親",
-          "独身"
+          "知事",
+          "仲",
+          "チーム"
         ],
-        "explanation": "誰か（だれか） berarti seseorang yang tidak disebutkan atau belum diketahui identitasnya."
+        "explanation": "父親（ちちおや） berarti ayah atau orang tua laki-laki."
       },
       {
         "id": "b68-v8",
@@ -3918,7 +3918,7 @@
         "options": [
           "知事",
           "父親",
-          "誰か",
+          "内容",
           "仲"
         ],
         "explanation": "知事（ちじ） adalah gubernur yang memimpin pemerintahan prefektur di Jepang."
@@ -3933,7 +3933,7 @@
           "なぜなら",
           "なお",
           "どんなに",
-          "直接"
+          "中古"
         ],
         "explanation": "なぜなら digunakan untuk memperkenalkan alasan, biasanya diikuti penjelasan yang diakhiri からだ atau ためだ."
       },
