@@ -5709,7 +5709,8 @@
             "kanji": "<ruby>祭<rt>まつ</rt></ruby>りの<ruby>準備<rt>じゅんび</rt></ruby>は<ruby>町内会<rt>ちょうないかい</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われた。",
             "id": "Persiapan festival dilakukan terutama oleh asosiasi warga setempat."
           }
-        ]
+        ],
+        "n3Focus": "Dipertahankan sebagai materi N3 karena beberapa referensi pengajaran N3, termasuk 日本語教員プラネット dan 日本語NET, mengelompokkannya di N3. Sebagian daftar lain menempatkannya di N2, sehingga label levelnya memang tidak seragam. Fokus materi Fude adalah pola untuk menyebut pusat kegiatan, kelompok, atau cakupan yang berpusat pada suatu unsur."
       },
       {
         "level": "N3",
