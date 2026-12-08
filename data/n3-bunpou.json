@@ -19440,7 +19440,7 @@
           },
           {
             "kanji": "<ruby>参加者<rt>さんかしゃ</rt></ruby>には、<ruby>小<rt>ちい</rt></ruby>さな<ruby>記念品<rt>きねんひん</rt></ruby>が<ruby>配<rt>くば</rt></ruby>られました。",
-            "translation": "Para peserta dibagikan suvenir kecil."
+            "translation": "Suvenir kecil dibagikan kepada para peserta."
           }
         ],
         "usageNotes": [
@@ -19522,7 +19522,7 @@
             "translation": "Kakak laki-laki saya menjadi pembawa acara dalam kegiatan sekolah."
           },
           {
-            "kanji": "この<ruby>役者<rt>やくしゃ</rt></ruby>は、<ruby>子供向<rt>こどもむ</rt></ruby>けの<ruby>番組<rt>ばんぐみ</rt></ruby>にも<ruby>出演<rt>しゅつえん</rt></ruby>しています。",
+            "kanji": "この<ruby>役者<rt>やくしゃ</rt></ruby>は、<ruby>子供<rt>こども</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>番組<rt>ばんぐみ</rt></ruby>にも<ruby>出演<rt>しゅつえん</rt></ruby>しています。",
             "translation": "Aktor ini juga tampil dalam acara yang ditujukan untuk anak-anak."
           }
         ],
@@ -19824,7 +19824,7 @@
             "meaning": "bertugas sebagai juri"
           },
           {
-            "phrase": "<ruby>得点<rt>とくてん</rt></ruby>を<ruby>取<rt>と</rt></ruby>る",
+            "phrase": "<ruby>得点<rt>とくてん</rt></ruby>を<ruby>挙<rt>あ</rt></ruby>げる",
             "meaning": "mendapatkan poin"
           },
           {
