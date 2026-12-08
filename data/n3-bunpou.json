@@ -22617,7 +22617,7 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>発行<rt>はっこう</rt></ruby>する",
+            "phrase": "<ruby>週刊誌<rt>しゅうかんし</rt></ruby>を<ruby>発行<rt>はっこう</rt></ruby>する",
             "meaning": "menerbitkan majalah"
           },
           {
@@ -22712,7 +22712,7 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>新聞<rt>しんぶん</rt></ruby>に<ruby>読者<rt>どくしゃ</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>掲載<rt>けいさい</rt></ruby>することがあります。",
+            "kanji": "メディアに<ruby>読者<rt>どくしゃ</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>掲載<rt>けいさい</rt></ruby>することがあります。",
             "translation": "Ada kalanya pendapat pembaca dimuat di surat kabar."
           },
           {
@@ -22720,7 +22720,7 @@
             "translation": "Editor menjawab pertanyaan yang diterima dari para pembaca."
           },
           {
-            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>新聞<rt>しんぶん</rt></ruby>に、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>投稿<rt>とうこう</rt></ruby>しました。",
+            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>掲示板<rt>けいじばん</rt></ruby>に、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>投稿<rt>とうこう</rt></ruby>しました。",
             "translation": "Saya mengirimkan pendapat untuk dimuat di surat kabar sekolah."
           },
           {
@@ -22793,7 +22793,7 @@
             "translation": "Pengumuman mengenai kegiatan dipasang di pintu masuk sekolah."
           },
           {
-            "kanji": "<ruby>番組<rt>ばんぐみ</rt></ruby>の<ruby>最後<rt>さいご</rt></ruby>に、<ruby>視聴者<rt>しちょうしゃ</rt></ruby>からの<ruby>質問<rt>しつもん</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>しました。",
+            "kanji": "<ruby>放送<rt>ほうそう</rt></ruby>の<ruby>最後<rt>さいご</rt></ruby>に、<ruby>視聴者<rt>しちょうしゃ</rt></ruby>からの<ruby>質問<rt>しつもん</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>しました。",
             "translation": "Di akhir program, pertanyaan dari para pemirsa diperkenalkan."
           },
           {
