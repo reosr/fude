@@ -5,7 +5,7 @@
     "title": "Fude N2 Bunpou — Draft Migrasi dari Materi N3",
     "status": "draft-not-app-ready",
     "reviewedAt": "2026-12-09",
-    "note": "Pola di file ini adalah kandidat N2 yang dipisahkan dari bank N3 setelah dibandingkan dengan beberapa daftar pembelajaran. JLPT tidak menerbitkan daftar tata bahasa resmi, sehingga klasifikasi tetap dapat berbeda antar-rujukan. File ini adalah arsip staging dan belum diaktifkan sebagai materi aplikasi.",
+    "note": "Pola di file ini adalah kandidat N2 yang dipisahkan dari bank N3 setelah dibandingkan dengan beberapa daftar pembelajaran. JLPT tidak menerbitkan daftar tata bahasa resmi, sehingga klasifikasi tetap dapat berbeda antar-rujukan. File ini adalah arsip staging dan belum diaktifkan sebagai materi aplikasi. Revisi audit 2026-12-09: ～一方だ dan ～そうにない／～そうもない dipindahkan dari kandidat N2 ke bank N3 karena lebih konsisten diklasifikasikan sebagai materi N3 pada beberapa daftar pembelajaran; ～ずに (bentuk dasar) juga diajarkan di N3, tetapi kandidat majemuk ～ずに済む tetap dipertahankan sebagai item draft.",
     "references": [
       "https://j-nihongo.com/en/grammar/n2/",
       "https://www.yattajlpt.com/grammar-mechanics/level/n3",
@@ -309,53 +309,6 @@
     },
     {
       "level": "N2",
-      "pattern": "Kata Kerja bentuk kamus + 一方（いっぽう）だ — terus semakin ...",
-      "formula": "[Kata Kerja bentuk kamus] + 一方（いっぽう／satu arah; satu sisi）だ。<br>Biasanya dipakai dengan perubahan yang terus bergerak ke satu arah: 増える（ふえる／bertambah; meningkat）一方（いっぽう／satu arah; satu sisi）だ、悪くなる（わるくなる／menjadi buruk）一方（いっぽう／arah perubahan yang sama）だ。",
-      "meaning": "terus semakin ...; makin lama makin ... (perubahan satu arah)",
-      "explanation": "Pola ini menunjukkan bahwa suatu keadaan <b>terus berubah ke satu arah</b> dan belum terlihat tanda akan berhenti. Sangat sering dipakai untuk perubahan jumlah, harga, masalah, atau keadaan sosial. Subjek kalimat biasanya sesuatu yang mengalami perubahan, bukan tindakan yang sengaja diulang.",
-      "nuance": "Menyoroti kecenderungan yang terus berlanjut; sering bernada mengkhawatirkan, tetapi tidak selalu negatif.",
-      "memo": "一方（いっぽう／satu arah; satu sisi） = satu arah. 一方だ = perubahannya terus berjalan ke arah yang sama.",
-      "register": "Netral hingga formal; sering muncul dalam tulisan, berita, dan penjelasan.",
-      "compare": [
-        {
-          "with": "～つつある",
-          "diff": "一方（いっぽう／satu arah; satu sisi）だ menekankan perubahan yang terus bergerak ke satu arah; つつある menekankan proses yang sedang berlangsung."
-        },
-        {
-          "with": "～ばかりだ",
-          "diff": "一方（いっぽう／satu arah; satu sisi）だ menyatakan tren berkelanjutan; ばかりだ juga dapat berarti semakin saja, tetapi punya penggunaan lain seperti “hanya”."
-        }
-      ],
-      "mistakes": [
-        "Pola ini bukan untuk kebiasaan yang dilakukan berulang tanpa perubahan keadaan.",
-        "Biasanya cocok dengan verba perubahan seperti 増える（ふえる／bertambah; meningkat）、減る（へる／berkurang; menurun）、上がる（あがる／naik; meningkat）、悪くなる（わるくなる／menjadi buruk）."
-      ],
-      "examples": [
-        {
-          "kanji": "<ruby>物価<rt>ぶっか</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がる<ruby>一方<rt>いっぽう</rt></ruby>です。",
-          "id": "Harga terus semakin naik."
-        },
-        {
-          "kanji": "<ruby>町<rt>まち</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>減<rt>へ</rt></ruby>る<ruby>一方<rt>いっぽう</rt></ruby>だ。",
-          "id": "Populasi kota terus semakin berkurang."
-        },
-        {
-          "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>空<rt>あ</rt></ruby>き<ruby>家<rt>や</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>だ。",
-          "id": "Di wilayah ini, jumlah rumah kosong terus bertambah."
-        },
-        {
-          "kanji": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>複雑<rt>ふくざつ</rt></ruby>になる<ruby>一方<rt>いっぽう</rt></ruby>だ。",
-          "id": "Masalah ini terus menjadi semakin rumit."
-        }
-      ],
-      "migration": {
-        "from": "data/n3-bunpou.json",
-        "sourceBab": 1,
-        "reason": "Pola perubahan satu arah yang terus berlanjut; ditempatkan di N2 pada daftar J-nihongo."
-      }
-    },
-    {
-      "level": "N2",
       "pattern": "Kata Kerja bentuk-ます (tanpa ます) + つつある — sedang dalam proses ...",
       "formula": "[Kata Kerja bentuk-ます, tanpa ます] + つつある。<br>Contoh: 変わります（かわります／berubah） → 変わり（かわり／batang kata kerja） + つつある。Bentuk kamus: 変わる（かわる／berubah）。",
       "meaning": "sedang berangsur ...; sedang dalam proses ...",
@@ -399,53 +352,6 @@
         "from": "data/n3-bunpou.json",
         "sourceBab": 1,
         "reason": "Pola perubahan progresif bernuansa tertulis; ditempatkan di N2 pada daftar J-nihongo."
-      }
-    },
-    {
-      "level": "N2",
-      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + そうにない／そうもない — sepertinya tidak akan ...",
-      "formula": "[Kata Kerja bentuk-ます, tanpa ます] + そうにない／そうもない。<br>Contoh: 止まります（とまります／berhenti） → 止まりそうにない（とまりそうにない／sepertinya tidak akan berhenti）。",
-      "meaning": "sepertinya tidak akan ...; tampaknya kecil kemungkinan ...",
-      "explanation": "Menyatakan bahwa berdasarkan tanda atau situasi saat ini, suatu tindakan atau kejadian tampaknya tidak akan terjadi. Sering dipakai untuk cuaca, keadaan, atau sesuatu yang ditunggu. Bentuk ～そうもない terasa sedikit lebih kuat, seolah peluang terjadinya sangat kecil.",
-      "nuance": "Dugaan negatif berdasarkan keadaan yang terlihat sekarang, bukan kabar dari orang lain.",
-      "memo": "Bentuk ～そうだ（様態（ようたい／keadaan atau penampakan）） yang dinegasikan: “tidak tampak akan terjadi”.",
-      "register": "Netral; umum dalam percakapan.",
-      "compare": [
-        {
-          "with": "～そうだ（様態（ようたい／keadaan atau penampakan））",
-          "diff": "そうだ（様態（ようたい／keadaan atau penampakan）） menyatakan tampaknya akan terjadi; そうにない／そうもない menyatakan tampaknya tidak akan terjadi."
-        },
-        {
-          "with": "～はずがない",
-          "diff": "そうにない adalah perkiraan dari tanda yang terlihat; はずがない adalah penolakan yang lebih kuat berdasarkan alasan atau logika."
-        }
-      ],
-      "mistakes": [
-        "Gunakan bentuk-ます tanpa ます: 止まります（とまります／berhenti） → 止まりそうにない（とまりそうにない／sepertinya tidak akan berhenti）.",
-        "Jangan tertukar dengan ない + そうだ（伝聞（でんぶん／kabar yang didengar dari orang lain））, yang dapat berarti “katanya tidak ...”."
-      ],
-      "examples": [
-        {
-          "kanji": "<ruby>雨<rt>あめ</rt></ruby>はまだ<ruby>止<rt>や</rt></ruby>みそうにない。",
-          "id": "Hujannya tampaknya belum akan berhenti."
-        },
-        {
-          "kanji": "<ruby>今日中<rt>きょうじゅう</rt></ruby>には<ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>お</rt></ruby>わりそうもない。",
-          "id": "Pekerjaan ini sepertinya tidak akan selesai hari ini."
-        },
-        {
-          "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>今夜<rt>こんや</rt></ruby>は<ruby>帰<rt>かえ</rt></ruby>ってきそうにない。",
-          "id": "Dia tampaknya tidak akan pulang malam ini."
-        },
-        {
-          "kanji": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>複雑<rt>ふくざつ</rt></ruby>で、すぐには<ruby>解決<rt>かいけつ</rt></ruby>しそうにない。",
-          "id": "Masalah ini rumit dan sepertinya tidak akan segera terselesaikan."
-        }
-      ],
-      "migration": {
-        "from": "data/n3-bunpou.json",
-        "sourceBab": 1,
-        "reason": "Pola probabilitas negatif; tercantum dalam daftar tata bahasa N2 J-nihongo."
       }
     },
     {
