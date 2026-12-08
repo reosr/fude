@@ -4404,8 +4404,8 @@
         "options": [
           "身体",
           "方向",
-          "様子",
-          "床"
+          "床",
+          "礼儀"
         ],
         "explanation": "身体（しんたい）berarti tubuh atau badan secara keseluruhan. Kata ini bernuansa lebih formal daripada 体（からだ）."
       },
@@ -4417,14 +4417,28 @@
         "answer": "身長",
         "options": [
           "身長",
-          "身内",
           "身体",
-          "方向"
+          "背中",
+          "膝"
         ],
-        "explanation": "身長（しんちょう）berarti tinggi badan seseorang."
+        "explanation": "身長（しんちょう）berarti tinggi badan seseorang, bukan tinggi suatu benda."
       },
       {
         "id": "b70-v3",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menyeberangi atau melintasi suatu area.",
+        "sentence": "道路を（ ___ ）ときは、左右をよく確認してください。",
+        "answer": "横切る",
+        "options": [
+          "横切る",
+          "譲る",
+          "訪問する",
+          "労働する"
+        ],
+        "explanation": "横切る（よこぎる）berarti bergerak melintasi suatu area dari satu sisi ke sisi lain, misalnya menyeberangi jalan."
+      },
+      {
+        "id": "b70-v4",
         "type": "vocab",
         "question": "Pilih kata yang berarti lutut.",
         "sentence": "長い時間歩いたので、（ ___ ）が少し痛くなった。",
@@ -4432,27 +4446,55 @@
         "options": [
           "膝",
           "肌",
-          "紐",
-          "床"
+          "首",
+          "歯"
         ],
         "explanation": "膝（ひざ）berarti lutut."
       },
       {
-        "id": "b70-v4",
+        "id": "b70-v5",
         "type": "vocab",
-        "question": "Pilih kosakata yang berarti pasangan suami istri.",
-        "sentence": "あの（ ___ ）は、いつも一緒に買い物をしている。",
+        "question": "Pilih kata yang berarti kulit.",
+        "sentence": "冬は空気が乾燥するので、（ ___ ）の手入れに気をつけている。",
+        "answer": "肌",
+        "options": [
+          "肌",
+          "髪",
+          "背中",
+          "身体"
+        ],
+        "explanation": "肌（はだ）berarti kulit, terutama kulit tubuh dalam konteks perawatan atau kondisi kulit."
+      },
+      {
+        "id": "b70-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti ibu atau seorang ibu dalam konteks keluarga.",
+        "sentence": "子供のころ、（ ___ ）がよく絵本を読んでくれた。",
+        "answer": "母親",
+        "options": [
+          "母親",
+          "夫婦",
+          "本人",
+          "訪問"
+        ],
+        "explanation": "母親（ははおや）berarti ibu atau seorang ibu. Saat menyebut ibu sendiri kepada orang lain, 母（はは）sering lebih sesuai."
+      },
+      {
+        "id": "b70-v7",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pasangan suami istri.",
+        "sentence": "あの（ ___ ）は、毎週一緒に買い物をしている。",
         "answer": "夫婦",
         "options": [
           "夫婦",
-          "婦人",
           "母親",
-          "本人"
+          "本人",
+          "見送り"
         ],
-        "explanation": "夫婦（ふうふ）berarti pasangan suami istri."
+        "explanation": "夫婦（ふうふ）berarti pasangan suami istri atau dua orang yang terikat pernikahan."
       },
       {
-        "id": "b70-v5",
+        "id": "b70-v8",
         "type": "vocab",
         "question": "Pilih kata yang menekankan orang yang bersangkutan itu sendiri.",
         "sentence": "申込書の内容は、必ず（ ___ ）に確認してください。",
@@ -4461,12 +4503,12 @@
           "本人",
           "母親",
           "夫婦",
-          "訪問"
+          "列車"
         ],
-        "explanation": "本人（ほんにん）berarti orang yang bersangkutan atau orang itu sendiri."
+        "explanation": "本人（ほんにん）berarti orang yang bersangkutan atau orang itu sendiri, bukan wakilnya."
       },
       {
-        "id": "b70-v6",
+        "id": "b70-v9",
         "type": "vocab",
         "question": "Pilih kata yang berarti kereta api.",
         "sentence": "駅で次の（ ___ ）が来るのを待っている。",
@@ -4474,136 +4516,94 @@
         "options": [
           "列車",
           "歩道",
-          "方向",
-          "塀"
+          "ベンチ",
+          "方向"
         ],
-        "explanation": "列車（れっしゃ）berarti kereta api secara umum."
+        "explanation": "列車（れっしゃ）berarti kereta api secara umum. 電車（でんしゃ） secara khusus berarti kereta listrik."
       },
       {
-        "id": "b70-v7",
+        "id": "b70-v10",
         "type": "vocab",
         "question": "Pilih kata untuk jalur khusus pejalan kaki di tepi jalan.",
-        "sentence": "（ ___ ）を歩くときは、自転車に気をつけてください。",
+        "sentence": "（ ___ ）を歩くときは、自転車などに気をつけてください。",
         "answer": "歩道",
         "options": [
           "歩道",
-          "線路",
+          "塀",
           "床",
-          "塀"
+          "方向"
         ],
-        "explanation": "歩道（ほどう）berarti trotoar atau jalur pejalan kaki."
+        "explanation": "歩道（ほどう）berarti trotoar atau jalur yang disediakan untuk pejalan kaki."
       },
       {
-        "id": "b70-v8",
+        "id": "b70-v11",
         "type": "vocab",
         "question": "Pilih kata yang berarti arah atau haluan.",
         "sentence": "地図を見て、駅へ行く（ ___ ）を確かめた。",
         "answer": "方向",
         "options": [
           "方向",
-          "様子",
-          "保証",
-          "保存"
+          "見送り",
+          "礼儀",
+          "豊富"
         ],
         "explanation": "方向（ほうこう）berarti arah atau haluan."
       },
       {
-        "id": "b70-v9",
-        "type": "vocab",
-        "question": "Pilih kata kerja yang berarti menyeberangi atau melintasi.",
-        "sentence": "道路を（ ___ ）ときは、左右をよく確認してください。",
-        "answer": "横切る",
-        "options": [
-          "横切る",
-          "譲る",
-          "保存する",
-          "見送る"
-        ],
-        "explanation": "横切る（よこぎる）berarti menyeberangi atau melintasi sesuatu."
-      },
-      {
-        "id": "b70-v10",
-        "type": "vocab",
-        "question": "Pilih kata yang berarti selimut.",
-        "sentence": "寒かったので、もう一枚（ ___ ）をかけて寝た。",
-        "answer": "毛布",
-        "options": [
-          "毛布",
-          "紐",
-          "ベンチ",
-          "床"
-        ],
-        "explanation": "毛布（もうふ）berarti selimut."
-      },
-      {
-        "id": "b70-v11",
-        "type": "vocab",
-        "question": "Pilih kata yang berarti tali atau pita pengikat.",
-        "sentence": "箱が開かないように、（ ___ ）でしっかり結んだ。",
-        "answer": "紐",
-        "options": [
-          "紐",
-          "肌",
-          "膝",
-          "塀"
-        ],
-        "explanation": "紐（ひも）berarti tali atau pita pengikat."
-      },
-      {
         "id": "b70-v12",
         "type": "vocab",
-        "question": "Pilih kosakata yang berarti keadaan atau kondisi yang tampak.",
-        "sentence": "彼の（ ___ ）がいつもと違うので、少し心配になった。",
-        "answer": "様子",
+        "question": "Pilih kata yang berarti pagar tembok atau tembok pembatas di luar rumah.",
+        "sentence": "隣の家との間に、高い（ ___ ）が作られている。",
+        "answer": "塀",
         "options": [
-          "様子",
-          "身長",
-          "労働",
-          "論文"
+          "塀",
+          "床",
+          "ベンチ",
+          "歩道"
         ],
-        "explanation": "様子（ようす）berarti keadaan, kondisi, atau penampilan yang dapat diamati."
+        "explanation": "塀（へい）berarti pagar tembok atau tembok pembatas, biasanya di luar rumah atau di sekeliling lahan."
       },
       {
         "id": "b70-v13",
         "type": "vocab",
-        "question": "Pilih kata yang berarti tenang dan tidak mudah terbawa emosi.",
-        "sentence": "急な変更があっても、（ ___ ）に対応することが大切だ。",
-        "answer": "冷静",
+        "question": "Pilih kata yang berarti bangku panjang untuk duduk.",
+        "sentence": "公園の（ ___ ）に座って、友人を待った。",
+        "answer": "ベンチ",
         "options": [
-          "冷静",
-          "豊富",
-          "無駄",
-          "僅か"
+          "ベンチ",
+          "寝室",
+          "玄関",
+          "塀"
         ],
-        "explanation": "冷静（れいせい）berarti tenang atau berkepala dingin."
+        "explanation": "ベンチ berarti bangku panjang yang biasa ditemukan di tempat umum seperti taman atau stasiun."
       },
       {
         "id": "b70-v14",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti menyimpan atau mengarsipkan data.",
-        "sentence": "大切なファイルは、別の場所にも（ ___ ）しておいてください。",
-        "answer": "保存",
+        "question": "Pilih kata kerja yang berarti bekerja atau melakukan pekerjaan, dengan nuansa lebih formal.",
+        "sentence": "この地域では、多くの人が工場で（ ___ ）している。",
+        "answer": "労働",
         "options": [
-          "保存",
-          "保証",
+          "労働",
           "訪問",
-          "見送り"
+          "見送り",
+          "譲り"
         ],
-        "explanation": "保存（ほぞん）berarti penyimpanan atau tindakan menyimpan sesuatu agar tetap terjaga."
+        "explanation": "労働する（ろうどうする） berarti bekerja atau melakukan pekerjaan. Bentuk dalam kalimat ini adalah 労働している."
       },
       {
         "id": "b70-v15",
         "type": "vocab",
-        "question": "Pilih kata yang berarti jaminan atau garansi produk.",
-        "sentence": "この商品には一年間の（ ___ ）が付いている。",
-        "answer": "保証",
+        "question": "Pilih kata yang berarti lantai di dalam ruangan.",
+        "sentence": "食事の前に、（ ___ ）をきれいに拭いておいた。",
+        "answer": "床",
         "options": [
-          "保証",
-          "保存",
-          "労働",
-          "論文"
+          "床",
+          "塀",
+          "肌",
+          "ベンチ"
         ],
-        "explanation": "保証（ほしょう）berarti jaminan atau garansi. Jangan tertukar dengan 保障 yang berarti perlindungan atau jaminan keamanan."
+        "explanation": "床（ゆか）berarti lantai ruangan. Perhatikan bahwa kanji 床 dapat memiliki bacaan lain dalam kosakata berbeda."
       }
     ]
   },
