@@ -9343,22 +9343,6 @@
     "bab": 29,
     "vocab": [
       {
-        "kanji": "開きます",
-        "kana": "あきます",
-        "romaji": "akimasu",
-        "meaning": "terbuka",
-        "imageQuery": "open",
-        "imageUrl": "https://loremflickr.com/400/300/open"
-      },
-      {
-        "kanji": "閉まります",
-        "kana": "しまります",
-        "romaji": "shimarimasu",
-        "meaning": "tertutup",
-        "imageQuery": "closed",
-        "imageUrl": "https://loremflickr.com/400/300/closed"
-      },
-      {
         "kanji": "止まります",
         "kana": "とまります",
         "romaji": "tomarimasu",
@@ -9415,78 +9399,6 @@
         "imageUrl": "https://loremflickr.com/400/300/shatter"
       },
       {
-        "kanji": "しまいます",
-        "kana": "しまいます",
-        "romaji": "shimaimasu",
-        "meaning": "menyimpan/menyelesaikan",
-        "imageQuery": "put away",
-        "imageUrl": "https://loremflickr.com/400/300/away"
-      },
-      {
-        "kanji": "壁",
-        "kana": "かべ",
-        "romaji": "kabe",
-        "meaning": "dinding",
-        "imageQuery": "wall",
-        "imageUrl": "https://loremflickr.com/400/300/wall"
-      },
-      {
-        "kanji": "絵",
-        "kana": "え",
-        "romaji": "e",
-        "meaning": "lukisan/gambar",
-        "imageQuery": "painting",
-        "imageUrl": "https://loremflickr.com/400/300/painting"
-      },
-      {
-        "kanji": "飾ります",
-        "kana": "かざります",
-        "romaji": "kazarimasu",
-        "meaning": "menghias",
-        "imageQuery": "decorate",
-        "imageUrl": "https://loremflickr.com/400/300/decorate"
-      },
-      {
-        "kanji": "並べます",
-        "kana": "ならべます",
-        "romaji": "narabemasu",
-        "meaning": "menyusun",
-        "imageQuery": "arrange",
-        "imageUrl": "https://loremflickr.com/400/300/arrange"
-      },
-      {
-        "kanji": "置きます",
-        "kana": "おきます",
-        "romaji": "okimasu",
-        "meaning": "meletakkan",
-        "imageQuery": "put",
-        "imageUrl": "https://loremflickr.com/400/300/put"
-      },
-      {
-        "kanji": "かけます",
-        "kana": "かけます",
-        "romaji": "kakemasu",
-        "meaning": "menggantung",
-        "imageQuery": "hang",
-        "imageUrl": "https://loremflickr.com/400/300/hang"
-      },
-      {
-        "kanji": "戻します",
-        "kana": "もどします",
-        "romaji": "modoshimasu",
-        "meaning": "mengembalikan",
-        "imageQuery": "return",
-        "imageUrl": "https://loremflickr.com/400/300/return"
-      },
-      {
-        "kanji": "なくします",
-        "kana": "なくします",
-        "romaji": "nakushimasu",
-        "meaning": "menghilangkan",
-        "imageQuery": "lose",
-        "imageUrl": "https://loremflickr.com/400/300/lose"
-      },
-      {
         "kanji": "折れます",
         "kana": "おれます",
         "romaji": "oremasu",
@@ -9501,6 +9413,14 @@
         "meaning": "robek; sobek",
         "imageQuery": "[the paper] tear",
         "imageUrl": "https://loremflickr.com/400/300/the-paper-tear"
+      },
+      {
+        "kanji": "付きます",
+        "kana": "つきます",
+        "romaji": "tsukimasu",
+        "meaning": "terpasang; terdapat (misalnya kantong pada pakaian)",
+        "imageQuery": "pocket attached to a shirt",
+        "imageUrl": "https://loremflickr.com/400/300/pocket"
       },
       {
         "kanji": "外れます",
@@ -9519,20 +9439,36 @@
         "imageUrl": "https://loremflickr.com/400/300/make-a-mistake"
       },
       {
-        "kanji": "落とします",
-        "kana": "おとします",
-        "romaji": "otoshimasu",
-        "meaning": "menjatuhkan",
-        "imageQuery": "drop, lose",
-        "imageUrl": "https://loremflickr.com/400/300/drop-lose"
-      },
-      {
         "kanji": "掛かります",
         "kana": "かかります",
         "romaji": "kakarimasu",
         "meaning": "terkunci",
         "imageQuery": "be locked",
         "imageUrl": "https://loremflickr.com/400/300/be-locked"
+      },
+      {
+        "kanji": "片づけます",
+        "kana": "かたづけます",
+        "romaji": "katazukemasu",
+        "meaning": "membereskan; merapikan",
+        "imageQuery": "put things in order, tidy up",
+        "imageUrl": "https://loremflickr.com/400/300/put-things-in-order-tidy-up"
+      },
+      {
+        "kanji": "取り替えます",
+        "kana": "とりかえます",
+        "romaji": "torikaemasu",
+        "meaning": "menukar; mengganti",
+        "imageQuery": "exchange, replace",
+        "imageUrl": "https://loremflickr.com/400/300/exchange-replace"
+      },
+      {
+        "kanji": "拭きます",
+        "kana": "ふきます",
+        "romaji": "fukimasu",
+        "meaning": "mengelap",
+        "imageQuery": "wipe",
+        "imageUrl": "https://loremflickr.com/400/300/wipe"
       },
       {
         "kanji": "お皿",
@@ -9557,6 +9493,14 @@
         "meaning": "gelas",
         "imageQuery": "glass",
         "imageUrl": "https://loremflickr.com/400/300/glass"
+      },
+      {
+        "kanji": "ガラス",
+        "kana": "ガラス",
+        "romaji": "garasu",
+        "meaning": "kaca",
+        "imageQuery": "glass (material)",
+        "imageUrl": "https://loremflickr.com/400/300/glass-material"
       },
       {
         "kanji": "袋",
@@ -9591,44 +9535,28 @@
         "imageUrl": "https://loremflickr.com/400/300/police-box"
       },
       {
-        "kanji": "ガラス",
-        "kana": "ガラス",
-        "romaji": "garasu",
-        "meaning": "kaca",
-        "imageQuery": "glass (material)",
-        "imageUrl": "https://loremflickr.com/400/300/glass-material"
+        "kanji": "スピーチ",
+        "kana": "スピーチ",
+        "romaji": "supiichi",
+        "meaning": "pidato",
+        "imageQuery": "speech",
+        "imageUrl": "https://loremflickr.com/400/300/speech"
       },
       {
-        "kanji": "枝",
-        "kana": "えだ",
-        "romaji": "eda",
-        "meaning": "ranting; cabang pohon",
-        "imageQuery": "branch",
-        "imageUrl": "https://loremflickr.com/400/300/branch"
+        "kanji": "返事",
+        "kana": "へんじ",
+        "romaji": "henji",
+        "meaning": "jawaban; balasan",
+        "imageQuery": "reply",
+        "imageUrl": "https://loremflickr.com/400/300/reply"
       },
       {
-        "kanji": "この辺",
-        "kana": "このへん",
-        "romaji": "konohen",
-        "meaning": "sekitar sini",
-        "imageQuery": "around here",
-        "imageUrl": "https://loremflickr.com/400/300/around-here"
-      },
-      {
-        "kanji": "このくらい",
-        "kana": "このくらい",
-        "romaji": "konokurai",
-        "meaning": "kira-kira sebesar ini",
-        "imageQuery": "about this much, about this size",
-        "imageUrl": "https://loremflickr.com/400/300/about-this-much-about-this-size"
-      },
-      {
-        "kanji": "今の電車",
-        "kana": "いまのでんしゃ",
-        "romaji": "imanodensha",
-        "meaning": "kereta yang baru saja berangkat",
-        "imageQuery": "the train which has just left",
-        "imageUrl": "https://loremflickr.com/400/300/the-train-which-has-just-left"
+        "kanji": "お先にどうぞ。",
+        "kana": "おさきにどうぞ。",
+        "romaji": "osaki ni douzo.",
+        "meaning": "silakan duluan",
+        "imageQuery": "Go ahead, please.",
+        "imageUrl": "https://loremflickr.com/400/300/go-ahead-please"
       },
       {
         "kanji": "ポケット",
@@ -9647,100 +9575,12 @@
         "imageUrl": "https://loremflickr.com/400/300/baggage-rack"
       },
       {
-        "kanji": "書類",
-        "kana": "しょるい",
-        "romaji": "shorui",
-        "meaning": "dokumen",
-        "imageQuery": "document",
-        "imageUrl": "https://loremflickr.com/400/300/document"
-      },
-      {
-        "kanji": "～辺",
-        "kana": "～へん",
-        "romaji": "～hen",
-        "meaning": "sekitar ~; daerah sekitar ~",
-        "imageQuery": "the place around ~",
-        "imageUrl": "https://loremflickr.com/400/300/the-place-around"
-      },
-      {
-        "kanji": "お先にどうぞ。",
-        "kana": "おさきにどうぞ。",
-        "romaji": "osaki ni douzo.",
-        "meaning": "silakan duluan",
-        "imageQuery": "Go ahead, please.",
-        "imageUrl": "https://loremflickr.com/400/300/go-ahead-please"
-      },
-      {
-        "kanji": "ああ、よかった。",
-        "kana": "ああ、よかった。",
-        "romaji": "aa, yokatta.",
-        "meaning": "ah, syukurlah",
-        "imageQuery": "Thank goodness!",
-        "imageUrl": "https://loremflickr.com/400/300/thank-goodness"
-      },
-      {
-        "kanji": "～側",
-        "kana": "がわ",
-        "romaji": "gawa",
-        "meaning": "sisi ~",
-        "imageQuery": "side",
-        "imageUrl": "https://loremflickr.com/400/300/side"
-      },
-      {
-        "kanji": "覚えていません。",
-        "kana": "おぼえていません。",
-        "romaji": "oboete imasen.",
-        "meaning": "saya tidak ingat",
-        "imageQuery": "I don't remember.",
-        "imageUrl": "https://loremflickr.com/400/300/i-don-t-remember"
-      },
-      {
-        "kanji": "確か",
-        "kana": "たしか",
-        "romaji": "tashika",
-        "meaning": "kalau tidak salah; seingat saya",
-        "imageQuery": "If I am correct",
-        "imageUrl": "https://loremflickr.com/400/300/if-i-am-correct"
-      },
-      {
-        "kanji": "片づけます",
-        "kana": "かたづけます",
-        "romaji": "katazukemasu",
-        "meaning": "membereskan; merapikan",
-        "imageQuery": "put things in order, tidy up",
-        "imageUrl": "https://loremflickr.com/400/300/put-things-in-order-tidy-up"
-      },
-      {
-        "kanji": "返事",
-        "kana": "へんじ",
-        "romaji": "henji",
-        "meaning": "jawaban; balasan",
-        "imageQuery": "reply",
-        "imageUrl": "https://loremflickr.com/400/300/reply"
-      },
-      {
-        "kanji": "取り替えます",
-        "kana": "とりかえます",
-        "romaji": "torikaemasu",
-        "meaning": "menukar; mengganti",
-        "imageQuery": "exchange, replace",
-        "imageUrl": "https://loremflickr.com/400/300/exchange-replace"
-      },
-      {
-        "kanji": "拭きます",
-        "kana": "ふきます",
-        "romaji": "fukimasu",
-        "meaning": "mengelap",
-        "imageQuery": "wipe",
-        "imageUrl": "https://loremflickr.com/400/300/wipe"
-      },
-      {
-        "kanji": "スピーチ",
-        "kana": "スピーチ",
-        "romaji": "supiichi",
-        "meaning": "pidato",
-        "imageQuery": "speech",
-        "imageUrl": "https://loremflickr.com/400/300/speech"
+        "kanji": "枝",
+        "kana": "えだ",
+        "romaji": "eda",
+        "meaning": "ranting; cabang pohon",
+        "imageQuery": "branch",
+        "imageUrl": "https://loremflickr.com/400/300/branch"
       }
     ]
   },
