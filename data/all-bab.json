@@ -4429,10 +4429,10 @@
     "bab": 33,
     "level": "N4",
     "title": "Perintah, Larangan, Izin, dan Makna Ungkapan",
-    "tips": "Bab 33 berfokus pada: <b>1) bentuk perintah（<ruby>命令形<rt>めいれいけい</rt></ruby>）dan larangan（<ruby>禁止形<rt>きんしけい</rt></ruby></b>; <b>2) 「～」と <ruby>書<rt>か</rt></ruby>いてあります／何と <ruby>読<rt>よ</rt></ruby>みますか</b> untuk membaca tulisan; <b>3) ～という <ruby>意味<rt>いみ</rt></ruby>です</b> untuk menjelaskan makna; <b>4) bentuk biasa + と <ruby>言<rt>い</rt></ruby>っていました</b> untuk melaporkan ucapan; dan <b>5) bentuk biasa + と <ruby>伝<rt>つた</rt></ruby>えていただけませんか</b> untuk meminta seseorang menyampaikan pesan.<br><br><b>Perhatian:</b> bentuk perintah/larangan langsung sangat tegas. Gunakan sesuai konteks seperti instruksi, tanda, atau situasi yang memerlukan arahan singkat; untuk permintaan sehari-hari gunakan bentuk yang lebih sopan.",
+    "tips": "Bab 33 berfokus pada: <b>1) bentuk perintah（<ruby>命令形<rt>めいれいけい</rt></ruby>）dan larangan（<ruby>禁止形<rt>きんしけい</rt></ruby></b>; <b>2) 「～」と <ruby>書<rt>か</rt></ruby>いてあります／<ruby>何<rt>なん</rt></ruby>と <ruby>読<rt>よ</rt></ruby>みますか</b> untuk membaca tulisan; <b>3) ～という <ruby>意味<rt>いみ</rt></ruby>です</b> untuk menjelaskan makna; <b>4) bentuk biasa + と <ruby>言<rt>い</rt></ruby>っていました</b> untuk melaporkan ucapan; dan <b>5) bentuk biasa + と <ruby>伝<rt>つた</rt></ruby>えていただけませんか</b> untuk meminta seseorang menyampaikan pesan.<br><br><b>Perhatian:</b> bentuk perintah/larangan langsung sangat tegas. Gunakan sesuai konteks seperti instruksi, tanda, atau situasi yang memerlukan arahan singkat; untuk permintaan sehari-hari gunakan bentuk yang lebih sopan.",
     "grammar": [
       {
-        "pattern": "【Pola 1】V bentuk 命令形（<ruby>めいれいけい</ruby>） — Lakukan ...! / ...-lah! (perintah tegas)",
+        "pattern": "【Pola 1】V bentuk <ruby>命令形<rt>めいれいけい</rt></ruby>（<ruby>めいれいけい</ruby>） — Lakukan ...! / ...-lah! (perintah tegas)",
         "formula": "<b>Kelompok I:</b> ambil bentuk kamus, lalu ubah bunyi akhir dari baris う ke baris え。<br>• <ruby>書<rt>か</rt></ruby>く → <ruby>書<rt>か</rt></ruby>け。<br>• <ruby>飲<rt>の</rt></ruby>む → <ruby>飲<rt>の</rt></ruby>め。<br>• <ruby>話<rt>はな</rt></ruby>す → <ruby>話<rt>はな</rt></ruby>せ。<br><br><b>Kelompok II:</b> ganti る menjadi ろ。<br>• <ruby>食<rt>た</rt></ruby>べる → <ruby>食<rt>た</rt></ruby>べろ。<br>• <ruby>見<rt>み</rt></ruby>る → <ruby>見<rt>み</rt></ruby>ろ。<br><br><b>Kelompok III:</b><br>• する → しろ。<br>• <ruby>来<rt>く</rt></ruby>る → <ruby>来<rt>こ</rt></ruby>い。<br><br>Bentuk ini dibuat dari bentuk kamus, bukan bentuk ます.",
         "meaning": "Perintah langsung yang tegas: lakukan suatu tindakan.",
         "explanation": "<b>Fungsi:</b> menyampaikan perintah secara langsung. Bentuk ini umum ditemukan dalam instruksi darurat, komando latihan/olahraga, slogan, atau situasi tertentu yang membutuhkan arahan singkat.<br><br><b>Langkah membentuk:</b><br>1. Ubah kata kerja ke bentuk kamus.<br>2. Tentukan kelompok kata kerjanya.<br>3. Kelompok I: ubah bunyi akhir ke baris え.<br>4. Kelompok II: ganti る menjadi ろ.<br>5. Kelompok III: gunakan bentuk khusus しろ dan <ruby>来<rt>こ</rt></ruby>い.<br><br><b>Nuansa:</b> bentuk perintah ini sangat tegas dan dapat terdengar kasar dalam percakapan biasa. Untuk permintaan sehari-hari, bentuk seperti Vてください jauh lebih sesuai. Jangan menggunakannya kepada lawan bicara tanpa mempertimbangkan hubungan dan situasi.",
@@ -4472,10 +4472,10 @@
         ]
       },
       {
-        "pattern": "【Pola 3】「～」と書いてあります／何と読みますか — Tertulis “...” / dibaca “...”",
+        "pattern": "【Pola 3】「～」と<ruby>書<rt>か</rt></ruby>いてあります／<ruby>何<rt>なん</rt></ruby>と <ruby>読<rt>よ</rt></ruby>みますか — Tertulis “...” / dibaca “...”",
         "formula": "<b>Menanyakan atau menjelaskan isi tulisan:</b><br>「isi tulisan」 + と + <ruby>書<rt>か</rt></ruby>いてあります。<br><br><b>Menanyakan bacaan:</b><br>[Kanji/kata] + は + <ruby>何<rt>なん</rt></ruby>と <ruby>読<rt>よ</rt></ruby>みますか。<br><b>Menjawab:</b> 「[bacaan]」と <ruby>読<rt>よ</rt></ruby>みます。<br><br>と menandai isi yang tertulis atau bacaan yang disebutkan.",
         "meaning": "Menanyakan apa yang tertulis atau bagaimana cara membaca suatu tulisan.",
-        "explanation": "<b>～と書いてあります:</b> digunakan untuk menyebutkan isi tulisan yang terlihat pada papan petunjuk, label, dokumen, atau tanda. Bentuk てあります menunjukkan bahwa tulisan sudah ditulis dan masih dapat dibaca sekarang.<br><br><b>何と読みますか:</b> digunakan untuk bertanya bagaimana cara membaca kanji atau kata tertulis. Jawaban menyebutkan bacaannya, lalu diikuti と読みます.<br><br><b>Perbedaan:</b> 書いてあります menjawab “apa yang tertulis?”, sedangkan 何と読みますか menanyakan “bagaimana cara membacanya?”.",
+        "explanation": "<b>～と<ruby>書<rt>か</rt></ruby>いてあります:</b> digunakan untuk menyebutkan isi tulisan yang terlihat pada papan petunjuk, label, dokumen, atau tanda. Bentuk てあります menunjukkan bahwa tulisan sudah ditulis dan masih dapat dibaca sekarang.<br><br><b><ruby>何<rt>なん</rt></ruby>と <ruby>読<rt>よ</rt></ruby>みますか:</b> digunakan untuk bertanya bagaimana cara membaca kanji atau kata tertulis. Jawaban menyebutkan bacaannya, lalu diikuti と<ruby>読<rt>よ</rt></ruby>みます.<br><br><b>Perbedaan:</b> <ruby>書<rt>か</rt></ruby>いてあります menjawab “apa yang tertulis?”, sedangkan <ruby>何<rt>なん</rt></ruby>と <ruby>読<rt>よ</rt></ruby>みますか menanyakan “bagaimana cara membacanya?”.",
         "examples": [
           {
             "kanji": "ここに「<ruby>非常口<rt>ひじょうぐち</rt></ruby>」と <ruby>書<rt>か</rt></ruby>いてあります。",
@@ -4492,10 +4492,10 @@
         ]
       },
       {
-        "pattern": "【Pola 4】N／ungkapan + という意味です — Artinya ... / berarti ...",
-        "formula": "<b>Menjelaskan arti:</b><br>[Kata/tanda/ungkapan] + は + [penjelasan] + という <ruby>意味<rt>いみ</rt></ruby>です。<br><br><b>Menanyakan arti:</b><br>これは／この <ruby>言葉<rt>ことば</rt></ruby>は + どういう <ruby>意味<rt>いみ</rt></ruby>ですか。<br><br>Untuk menjelaskan larangan, pola 「～な」という意味です dapat digunakan.",
+        "pattern": "【Pola 4】N／ungkapan + という <ruby>意味<rt>いみ</rt></ruby>です — Artinya ... / berarti ...",
+        "formula": "<b>Menjelaskan arti:</b><br>[Kata/tanda/ungkapan] + は + [penjelasan] + という <ruby>意味<rt>いみ</rt></ruby>です。<br><br><b>Menanyakan arti:</b><br>これは／この <ruby>言葉<rt>ことば</rt></ruby>は + どういう <ruby>意味<rt>いみ</rt></ruby>ですか。<br><br>Untuk menjelaskan larangan, pola 「～な」という <ruby>意味<rt>いみ</rt></ruby>です dapat digunakan.",
         "meaning": "Menanyakan atau menjelaskan makna suatu kata, tanda, atau ungkapan.",
-        "explanation": "<b>Fungsi:</b> menjelaskan arti suatu kata, simbol, rambu, atau kalimat. という menghubungkan hal yang sedang dijelaskan dengan penjelasan maknanya; 意味 berarti “arti” atau “makna”.<br><br><b>どういう意味ですか:</b> pertanyaan umum untuk menanyakan apa arti atau maksud suatu kata/tanda. Jawaban dapat menyebutkan penjelasan dalam kalimat biasa.<br><br><b>Bedakan dengan pola sebelumnya:</b> と書いてあります menjelaskan teks yang terlihat, sedangkan という意味です menjelaskan arti dari teks tersebut.",
+        "explanation": "<b>Fungsi:</b> menjelaskan arti suatu kata, simbol, rambu, atau kalimat. という menghubungkan hal yang sedang dijelaskan dengan penjelasan maknanya; 意味 berarti “arti” atau “makna”.<br><br><b>どういう <ruby>意味<rt>いみ</rt></ruby>ですか:</b> pertanyaan umum untuk menanyakan apa arti atau maksud suatu kata/tanda. Jawaban dapat menyebutkan penjelasan dalam kalimat biasa.<br><br><b>Bedakan dengan pola sebelumnya:</b> と <ruby>書<rt>か</rt></ruby>いてあります menjelaskan teks yang terlihat, sedangkan という <ruby>意味<rt>いみ</rt></ruby>です menjelaskan arti dari teks tersebut.",
         "examples": [
           {
             "kanji": "この <ruby>標識<rt>ひょうしき</rt></ruby>は「<ruby>駐車禁止<rt>ちゅうしゃきんし</rt></ruby>」という <ruby>意味<rt>いみ</rt></ruby>です。",
@@ -4512,10 +4512,10 @@
         ]
       },
       {
-        "pattern": "【Pola 5】Bentuk biasa + と言っていました — Mengatakan bahwa ...",
+        "pattern": "【Pola 5】Bentuk biasa + と <ruby>言<rt>い</rt></ruby>っていました — Mengatakan bahwa ...",
         "formula": "[Orang] + は + [isi ucapan dalam bentuk biasa] + と + <ruby>言<rt>い</rt></ruby>っていました。<br><br>• Kata kerja: <ruby>休<rt>やす</rt></ruby>むと <ruby>言<rt>い</rt></ruby>っていました。<br>• い-adjektiva: <ruby>難<rt>むずか</rt></ruby>しいと <ruby>言<rt>い</rt></ruby>っていました。<br>• な-adjektiva/kata benda positif nonlampau: <ruby>元気<rt>げんき</rt></ruby>だと／<ruby>休<rt>やす</rt></ruby>みだと <ruby>言<rt>い</rt></ruby>っていました。",
         "meaning": "Melaporkan ucapan atau informasi yang pernah disampaikan orang lain.",
-        "explanation": "Pola ini digunakan untuk melaporkan apa yang pernah dikatakan seseorang. Isi ucapan diletakkan sebelum と dalam bentuk biasa, lalu diikuti と言っていました.<br><br><b>Langkah menyusun:</b><br>1. Tentukan siapa yang mengucapkan informasi.<br>2. Susun isi ucapannya sebagai kalimat biasa.<br>3. Tambahkan と言っていました setelah isi ucapan.<br><br><b>Perhatikan:</b> bentuk kata kerja, adjektiva, atau kata benda dalam kutipan harus mengikuti bentuk biasa. Untuk na-adjektiva dan kata benda positif nonlampau, gunakan だ sebelum と, misalnya 元気だと言っていました／休みだと言っていました.",
+        "explanation": "Pola ini digunakan untuk melaporkan apa yang pernah dikatakan seseorang. Isi ucapan diletakkan sebelum と dalam bentuk biasa, lalu diikuti と <ruby>言<rt>い</rt></ruby>っていました.<br><br><b>Langkah menyusun:</b><br>1. Tentukan siapa yang mengucapkan informasi.<br>2. Susun isi ucapannya sebagai kalimat biasa.<br>3. Tambahkan と言っていました setelah isi ucapan.<br><br><b>Perhatikan:</b> bentuk kata kerja, adjektiva, atau kata benda dalam kutipan harus mengikuti bentuk biasa. Untuk na-adjektiva dan kata benda positif nonlampau, gunakan だ sebelum と, misalnya <ruby>元気<rt>げんき</rt></ruby>だと <ruby>言<rt>い</rt></ruby>っていました／<ruby>休<rt>やす</rt></ruby>みだと <ruby>言<rt>い</rt></ruby>っていました.",
         "examples": [
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>明日<rt>あした</rt></ruby> <ruby>休<rt>やす</rt></ruby>むと <ruby>言<rt>い</rt></ruby>っていました。",
@@ -4532,10 +4532,10 @@
         ]
       },
       {
-        "pattern": "【Pola 6】Bentuk biasa + と伝えていただけませんか — Bisakah Anda menyampaikan bahwa ...?",
+        "pattern": "【Pola 6】Bentuk biasa + と <ruby>伝<rt>つた</rt></ruby>えていただけませんか — Bisakah Anda menyampaikan bahwa ...?",
         "formula": "[Penerima pesan] + に + [isi pesan dalam bentuk biasa] + と + <ruby>伝<rt>つた</rt></ruby>えていただけませんか。<br><br>Contoh bentuk biasa:<br>• <ruby>休<rt>やす</rt></ruby>みます → <ruby>休<rt>やす</rt></ruby>むと <ruby>伝<rt>つた</rt></ruby>えていただけませんか。<br>• <ruby>遅<rt>おく</rt></ruby>れます → <ruby>遅<rt>おく</rt></ruby>れると <ruby>伝<rt>つた</rt></ruby>えていただけませんか。",
         "meaning": "Meminta bantuan secara sopan agar seseorang menyampaikan pesan kepada orang lain.",
-        "explanation": "Pola ini digunakan ketika pembicara ingin meminta lawan bicara menyampaikan suatu pesan kepada orang ketiga. Orang yang menjadi penerima pesan ditandai dengan に, sedangkan isi pesan disusun dalam bentuk biasa dan ditandai dengan と.<br><br><b>Langkah menyusun:</b><br>1. Tentukan kepada siapa pesan harus disampaikan.<br>2. Susun isi pesan dalam bentuk biasa.<br>3. Tambahkan と伝えていただけませんか sebagai permintaan yang sopan.<br><br><b>Perbedaan dengan pola 5:</b> と言っていました melaporkan ucapan yang sudah disampaikan seseorang; と伝えていただけませんか meminta lawan bicara meneruskan pesan.",
+        "explanation": "Pola ini digunakan ketika pembicara ingin meminta lawan bicara menyampaikan suatu pesan kepada orang ketiga. Orang yang menjadi penerima pesan ditandai dengan に, sedangkan isi pesan disusun dalam bentuk biasa dan ditandai dengan と.<br><br><b>Langkah menyusun:</b><br>1. Tentukan kepada siapa pesan harus disampaikan.<br>2. Susun isi pesan dalam bentuk biasa.<br>3. Tambahkan と <ruby>伝<rt>つた</rt></ruby>えていただけませんか sebagai permintaan yang sopan.<br><br><b>Perbedaan dengan pola 5:</b> と言っていました melaporkan ucapan yang sudah disampaikan seseorang; と伝えていただけませんか meminta lawan bicara meneruskan pesan.",
         "examples": [
           {
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に <ruby>明日<rt>あした</rt></ruby> <ruby>休<rt>やす</rt></ruby>むと <ruby>伝<rt>つた</rt></ruby>えていただけませんか。",
