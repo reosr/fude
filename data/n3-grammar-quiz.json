@@ -40,23 +40,9 @@
           "ということだ",
           "ような気がする",
           "ことは～が",
-          "というものではない"
+          "に違いない"
         ],
         "explanation": "Kalimat biasa + ということだ dapat digunakan untuk menyampaikan kabar atau informasi yang diperoleh dari orang lain."
-      },
-      {
-        "id": "b51-g4",
-        "type": "grammar",
-        "question": "～たところ memperkenalkan hasil atau temuan setelah suatu tindakan dilakukan. Lengkapi kalimat berikut.",
-        "sentence": "詳しく調べた（ ___ ）、数字に誤りが見つかった。",
-        "answer": "ところ",
-        "options": [
-          "ところ",
-          "かけ",
-          "ため",
-          "ということだ"
-        ],
-        "explanation": "調べたところ、... berarti 'setelah diperiksa, ternyata ...'. Pola ini melaporkan temuan, bukan tindakan yang baru saja selesai."
       },
       {
         "id": "b51-g5",
@@ -67,8 +53,8 @@
         "options": [
           "ような気がする",
           "ということだ",
-          "とされている",
-          "というものではない"
+          "に違いない",
+          "とは限らない"
         ],
         "explanation": "～ような気がする berarti 'rasanya seperti ...' atau 'saya merasa ...'; pembicara menyampaikan kesan, bukan fakta yang sudah dipastikan."
       },
@@ -101,20 +87,6 @@
         "explanation": "改善（かいぜん）berarti perbaikan atau pembenahan terhadap keadaan atau cara yang sudah ada."
       },
       {
-        "id": "b51-g8",
-        "type": "grammar",
-        "question": "とされている menyampaikan pandangan atau penilaian yang dianggap berlaku secara luas. Lengkapi kalimat berikut.",
-        "sentence": "この建物は、百年以上前に建てられたと（ ___ ）。",
-        "answer": "されている",
-        "options": [
-          "されている",
-          "されそうだ",
-          "されるようだ",
-          "されてしまう"
-        ],
-        "explanation": "～とされている menyatakan bahwa suatu hal dianggap atau dipandang demikian secara umum, bukan sekadar kabar pribadi."
-      },
-      {
         "id": "b51-g9",
         "type": "grammar",
         "question": "～ことは～が mengakui bahwa suatu hal memang benar, lalu memberikan catatan atau batasan. Lengkapi kalimat berikut.",
@@ -143,34 +115,6 @@
         "explanation": "おいしいことはおいしいが berarti 'memang enak, tetapi ...'. Bentuk ことは～が mengakui suatu hal terlebih dahulu, lalu menambahkan batasan atau catatan."
       },
       {
-        "id": "b51-g11",
-        "type": "grammar",
-        "question": "Lengkapi bentuk pasif yang menyampaikan bahwa suatu pandangan dianggap berlaku secara luas.",
-        "sentence": "この山は、昔から神聖な場所だと（ ___ ）。",
-        "answer": "されている",
-        "options": [
-          "されている",
-          "されそうだ",
-          "されてしまう",
-          "されるところだ"
-        ],
-        "explanation": "～とされている berarti 'dianggap／dipandang bahwa ...' dan menyampaikan penilaian yang berlaku secara umum."
-      },
-      {
-        "id": "b51-g12",
-        "type": "grammar",
-        "question": "～というものではない digunakan untuk membantah anggapan umum yang terlalu sederhana. Lengkapi kalimat berikut.",
-        "sentence": "努力すれば必ず成功するという（ ___ ）。",
-        "answer": "ものではない",
-        "options": [
-          "ものではない",
-          "ものだ",
-          "ことだ",
-          "はずだ"
-        ],
-        "explanation": "～というものではない berarti 'bukan berarti selalu ...'. Pola ini menolak generalisasi bahwa usaha pasti selalu menghasilkan keberhasilan."
-      },
-      {
         "id": "b51-g15",
         "type": "grammar",
         "question": "Dalam bab ini, ～ために dipakai untuk menyatakan sebab dalam gaya yang lebih formal. Lengkapi kalimat berikut.",
@@ -192,25 +136,11 @@
         "answer": "来ればいいのに",
         "options": [
           "来ればいいのに",
-          "来たところ",
+          "来るべきだ",
           "来るということだ",
           "来かけている"
         ],
         "explanation": "来ればいいのに berarti 'seandainya dia juga datang' atau 'dia seharusnya datang saja', dengan nuansa harapan."
-      },
-      {
-        "id": "b51-g17",
-        "type": "grammar",
-        "question": "～たところ dapat digunakan untuk melaporkan hasil yang ditemukan setelah melakukan pemeriksaan. Lengkapi kalimat berikut.",
-        "sentence": "駅に着いた（ ___ ）、友達から電話がかかってきた。",
-        "answer": "ところ",
-        "options": [
-          "ところ",
-          "ため",
-          "ことは",
-          "ような気がする"
-        ],
-        "explanation": "着いたところ、... berarti 'ketika/saat sampai, ternyata ...'; pola ini memperkenalkan temuan atau kejadian setelah suatu tindakan."
       },
       {
         "id": "b51-g18",
@@ -1330,34 +1260,6 @@
         "explanation": "忙しいながらも menyatakan 'meskipun sibuk'. Pola ini menekankan bahwa tindakan kedua tetap dilakukan walaupun ada keadaan yang bertentangan."
       },
       {
-        "id": "b56-g2",
-        "type": "grammar",
-        "question": "おそれがある digunakan untuk menyampaikan risiko terjadinya akibat buruk. Lengkapi kalimat peringatan berikut.",
-        "sentence": "このまま雨が降り続くと、川が氾濫する（ ___ ）。",
-        "answer": "おそれがある",
-        "options": [
-          "おそれがある",
-          "つもりだった",
-          "てごらん",
-          "ようとしない"
-        ],
-        "explanation": "Kata kerja bentuk kamus + おそれがある menyatakan risiko akibat buruk. 氾濫するおそれがある berarti 'ada risiko sungai meluap'."
-      },
-      {
-        "id": "b56-g3",
-        "type": "grammar",
-        "question": "Pilih bentuk yang tepat ketika おそれがある menerangkan kata benda.",
-        "sentence": "この山道には、土砂が崩れる（ ___ ）場所があります。",
-        "answer": "おそれのある",
-        "options": [
-          "おそれのある",
-          "おそれがある",
-          "おそれにする",
-          "おそれだった"
-        ],
-        "explanation": "Jika menerangkan kata benda, gunakan pola bentuk biasa + おそれのある + kata benda. 土砂が崩れるおそれのある場所 berarti 'tempat yang berisiko mengalami longsoran'."
-      },
-      {
         "id": "b56-g4",
         "type": "grammar",
         "question": "～としない menyatakan bahwa seseorang tidak mau atau enggan melakukan sesuatu. Lengkapi kalimat berikut.",
@@ -1384,20 +1286,6 @@
           "ながらも"
         ],
         "explanation": "冗談のつもりで言った berarti 'mengatakannya dengan maksud bercanda'."
-      },
-      {
-        "id": "b56-g6",
-        "type": "grammar",
-        "question": "～たところで menyatakan bahwa sekalipun suatu tindakan dilakukan, hasilnya tetap tidak berubah. Lengkapi kalimat berikut.",
-        "sentence": "今さら謝った（ ___ ）、相手の気持ちは変わらない。",
-        "answer": "ところで",
-        "options": [
-          "ところで",
-          "場合は",
-          "ついでに",
-          "うちに"
-        ],
-        "explanation": "Kata kerja bentuk-た + ところで berarti 'sekalipun ... tetap ...'. Di sini, meminta maaf sekarang tidak akan mengubah perasaan orang tersebut."
       },
       {
         "id": "b56-g7",
@@ -1450,7 +1338,7 @@
         "options": [
           "ながらも",
           "場合は",
-          "たところで",
+          "にしても",
           "とはいえ"
         ],
         "explanation": "Batang bentuk-ます + ながらも menyatakan konsesi: meskipun merasa cemas, dia tetap mencoba pekerjaan baru."
@@ -2936,7 +2824,7 @@
         "id": "b63-v4",
         "type": "vocab",
         "question": "Pilih kata yang berarti mengalami kepunahan.",
-        "sentence": "環境の変化によって、その動物は（ ___ ）するおそれがある。",
+        "sentence": "この動物は、もう（ ___ ）してしまった。",
         "answer": "絶滅",
         "options": [
           "絶滅",
