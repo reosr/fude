@@ -3209,6 +3209,92 @@
       },
       {
         "level": "N3",
+        "pattern": "Kata Sifat／Kata Kerja yang menyatakan reaksi + ことに — yang ..., ...; untungnya ...; sayangnya ...; mengejutkannya ...",
+        "formula": "<b>Kata Kerja reaksi bentuk-た:</b> [Vた] + ことに、[fakta]。<br><b>Kata Sifat-い:</b> [Aい] + ことに、[fakta]。<br><b>Kata Sifat-な:</b> [Aな] + ことに、[fakta]。<br>Contoh: 驚いたことに、嬉しいことに、残念なことに。",
+        "meaning": "yang mengejutkan ..., yang menggembirakan ..., sayangnya ..., untungnya ...",
+        "explanation": "～ことに digunakan di awal kalimat untuk menyampaikan reaksi atau penilaian emosional pembicara terhadap fakta yang akan dijelaskan. Bagian sebelum ことに menyatakan perasaan atau reaksi, sedangkan bagian setelah koma menjelaskan kejadian sebenarnya. Pola ini sering muncul bersama ungkapan seperti 驚いた、困った、嬉しい、ありがたい、残念な, dan 不思議な.",
+        "nuance": "Pembicara memberi tahu terlebih dahulu bagaimana sebuah fakta dirasakan: mengejutkan, menyenangkan, disayangkan, atau patut disyukuri. Pola ini bukan sekadar penghubung sebab-akibat.",
+        "memo": "Bandingkan 驚いたことに、彼はもう帰っていた (Yang mengejutkan, dia ternyata sudah pulang) dengan 彼が帰ったことから、会議を始めた (Karena dia sudah pulang, rapat dimulai). ～ことに menandai reaksi; ～ことから memberikan alasan atau dasar.",
+        "register": "Netral hingga tulisan; sering digunakan dalam narasi dan penjelasan.",
+        "compare": [
+          {
+            "with": "～ことから",
+            "diff": "～ことから menyatakan alasan atau dasar kesimpulan. ～ことに menyatakan reaksi emosional pembicara terhadap fakta yang mengikutinya."
+          },
+          {
+            "with": "～ような気がする",
+            "diff": "～ような気がする menyampaikan perasaan atau kesan yang belum pasti; ～ことに memperkenalkan fakta sambil menambahkan reaksi yang jelas terhadapnya."
+          }
+        ],
+        "mistakes": [
+          "Jangan menukar fungsi ～ことに dengan ～ことから; yang pertama menyatakan reaksi, sedangkan yang kedua menjelaskan alasan atau dasar.",
+          "Untuk kata sifat-な, gunakan な sebelum ことに: 残念なことに.",
+          "Sesudah ～ことに biasanya diikuti koma dan fakta yang menjadi objek reaksi."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>驚<rt>おどろ</rt></ruby>いたことに、<ruby>彼<rt>かれ</rt></ruby>はもう<ruby>帰<rt>かえ</rt></ruby>っていました。",
+            "id": "Yang mengejutkan, dia ternyata sudah pulang."
+          },
+          {
+            "kanji": "<ruby>嬉<rt>うれ</rt></ruby>しいことに、<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>しました。",
+            "id": "Yang menggembirakan, saya lulus ujian."
+          },
+          {
+            "kanji": "<ruby>残念<rt>ざんねん</rt></ruby>なことに、<ruby>予定<rt>よてい</rt></ruby>していたイベントは<ruby>中止<rt>ちゅうし</rt></ruby>になりました。",
+            "id": "Sayangnya, acara yang sudah direncanakan dibatalkan."
+          },
+          {
+            "kanji": "ありがたいことに、<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>手伝<rt>てつだ</rt></ruby>ってくれました。",
+            "id": "Untungnya, tetangga membantu saya."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Tanya derajat／frekuensi + kalimat bentuk biasa + ことか — betapa ...!; entah sudah berapa kali ...!",
+        "formula": "<b>Derajat:</b> どんなに／どれほど／どれだけ + [kalimat bentuk biasa] + ことか。<br><b>Frekuensi:</b> 何度／何回 + [kalimat bentuk biasa] + ことか。<br><b>Kata Sifat-な:</b> gunakan bentuk な sebelum ことか, misalnya どんなに静かなことか。",
+        "meaning": "betapa ...!; alangkah ...!; entah sudah berapa kali ...!",
+        "explanation": "～ことか digunakan di akhir kalimat untuk menegaskan betapa besar suatu perasaan, tingkat keadaan, atau frekuensi kejadian. Pola ini hampir selalu didahului kata tanya yang menunjukkan derajat atau jumlah, seperti どんなに、どれほど、どれだけ、何度, atau 何回. Walaupun bentuknya tampak seperti pertanyaan karena memiliki か, kalimat ini sebenarnya merupakan seruan emosional dan tidak meminta jawaban.",
+        "nuance": "Bernada ekspresif dan sering terasa agak tertulis atau sastra. Pembicara sedang menekankan perasaan yang sangat kuat atau pengalaman yang berulang, bukan menanyakan angka atau informasi secara literal.",
+        "memo": "どんなにうれしかったことか = betapa senangnya (saat itu)!; 何度この日を待ったことか = entah berapa kali saya menunggu hari ini! Bentuk ～ことだろう dapat menyampaikan seruan serupa dengan nuansa yang sedikit lebih lembut.",
+        "register": "Cenderung tulisan, narasi, atau ungkapan perasaan yang kuat; tidak umum untuk pertanyaan percakapan sehari-hari.",
+        "compare": [
+          {
+            "with": "～ことに",
+            "diff": "～ことに diletakkan sebelum fakta untuk menyatakan reaksi pembicara (驚いたことに、...). ～ことか diletakkan di akhir kalimat untuk menegaskan betapa kuatnya perasaan atau frekuensi (どんなに驚いたことか)."
+          },
+          {
+            "with": "～何度～ても",
+            "diff": "何度～ても menyatakan bahwa sesuatu tetap terjadi meskipun dilakukan berulang kali. 何度～ことか adalah seruan yang menekankan banyaknya pengalaman atau tindakan."
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap ～ことか sebagai pertanyaan biasa yang membutuhkan jawaban; fungsinya adalah seruan.",
+          "Biasanya sertakan kata penunjuk derajat atau frekuensi seperti どんなに、どれほど、何度, atau 何回.",
+          "Untuk kata sifat-な, gunakan な sebelum ことか: どんなに静かなことか."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>日<rt>ひ</rt></ruby>をどんなに<ruby>待<rt>ま</rt></ruby>ったことか。",
+            "id": "Betapa lamanya saya menantikan hari ini!"
+          },
+          {
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>したとき、どんなに<ruby>嬉<rt>うれ</rt></ruby>しかったことか。",
+            "id": "Betapa senangnya saya ketika lulus ujian!"
+          },
+          {
+            "kanji": "あなたのことを<ruby>何度<rt>なんど</rt></ruby><ruby>心配<rt>しんぱい</rt></ruby>したことか。",
+            "id": "Entah sudah berapa kali saya mencemaskanmu."
+          },
+          {
+            "kanji": "<ruby>子供<rt>こども</rt></ruby>のころ、<ruby>母<rt>はは</rt></ruby>に<ruby>何度<rt>なんど</rt></ruby><ruby>注意<rt>ちゅうい</rt></ruby>されたことか。",
+            "id": "Waktu kecil, entah sudah berapa kali saya dinasihati ibu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
         "pattern": "必ずしも（かならずしも）+ kalimat negatif — tidak selalu; belum tentu",
         "formula": "必ずしも + [Kalimat bentuk negatif]。<br>Dapat digunakan dengan kata kerja, kata sifat, atau kata benda + ではない／とは限らない。<br>Contoh: 必ずしも正しいとは限らない。",
         "meaning": "tidak selalu ...; belum tentu ...; tidak harus selalu ...",
