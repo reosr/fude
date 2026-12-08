@@ -804,7 +804,7 @@
     "bab": 2,
     "level": "N3",
     "title": "N3 Bunpou 2: Kesan, Sebab-Akibat, dan Urutan Kejadian",
-    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br>Perhatikan bahwa につれて menekankan perubahan bertahap yang saling berkaitan, sedangkan とともに juga dapat berarti “bersama dengan” atau “pada saat yang sama”.",
+    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. Pola ～おきに menyatakan interval berulang dan perlu dibedakan dari ～ごとに serta ～たびに. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br>Perhatikan bahwa につれて menekankan perubahan bertahap yang saling berkaitan, sedangkan とともに juga dapat berarti “bersama dengan” atau “pada saat yang sama”.",
     "grammar": [
       {
         "level": "N3",
@@ -1001,6 +1001,44 @@
           {
             "kanji": "この<ruby>歌<rt>うた</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くたびに、<ruby>学生時代<rt>がくせいじだい</rt></ruby>を<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>す。",
             "id": "Setiap kali mendengar lagu ini, saya teringat masa-masa sekolah."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Jumlah + kata bantu bilangan (waktu／jarak／benda) + おきに — setiap ...; dengan interval ...; berselang ...",
+        "formula": "[Bilangan + kata bantu bilangan] + おきに。<br>Contoh: <ruby>十分<rt>じゅっぷん</rt></ruby> + おきに = setiap sepuluh menit; <ruby>一日<rt>いちにち</rt></ruby> + おきに = berselang sehari (setiap dua hari sekali).",
+        "meaning": "setiap ...; dengan jarak/interval ...; berselang ...",
+        "explanation": "～おきに digunakan setelah jumlah dan kata bantu bilangan untuk menyatakan bahwa suatu kejadian berulang dengan interval tertentu. Pola ini dapat dipakai untuk waktu, jarak, atau benda yang tersusun berurutan. Perhatikan bahwa pada satuan hari, ～おきに menyatakan adanya jeda: 一日おきに berarti berselang satu hari atau setiap dua hari sekali.",
+        "nuance": "Menekankan jarak atau jeda yang tetap di antara kejadian. Dengan menit atau jam, ～おきに sering bermakna setiap interval tersebut; dengan hitungan hari, minggu, atau benda satu per satu, perhatikan bahwa jumlah tersebut dapat menjadi jarak yang dilewati.",
+        "memo": "Bandingkan 一日おきに (berselang sehari / setiap dua hari sekali) dengan 一日ごとに (setiap hari). ～たびに dipakai ketika suatu tindakan atau peristiwa menjadi pemicu berulang, misalnya 見るたびに.",
+        "register": "Netral; umum dalam jadwal, petunjuk, dan penjelasan frekuensi.",
+        "compare": [
+          {
+            "with": "～ごとに",
+            "diff": "～ごとに menandai setiap unit atau setiap interval. Untuk hitungan hari, 一日ごとに berarti setiap hari, sedangkan 一日おきに berarti berselang sehari (setiap dua hari sekali)."
+          },
+          {
+            "with": "～たびに",
+            "diff": "～たびに berarti setiap kali suatu tindakan atau peristiwa terjadi; ～おきに menandai jarak waktu atau jarak terukur yang tetap."
+          }
+        ],
+        "mistakes": [
+          "Jangan menyamakan 一日おきに dengan 一日ごとに; yang pertama berarti berselang sehari, sedangkan yang kedua berarti setiap hari.",
+          "Gunakan pola ini setelah jumlah dan kata bantu bilangan, bukan langsung setelah kata kerja."
+        ],
+        "examples": [
+          {
+            "kanji": "このバスは<ruby>十五分<rt>じゅうごふん</rt></ruby>おきに<ruby>出発<rt>しゅっぱつ</rt></ruby>します。",
+            "id": "Bus ini berangkat setiap lima belas menit."
+          },
+          {
+            "kanji": "<ruby>一日<rt>いちにち</rt></ruby>おきに<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya pergi ke perpustakaan setiap dua hari sekali."
+          },
+          {
+            "kanji": "<ruby>五<rt>ご</rt></ruby>メートルおきに<ruby>木<rt>き</rt></ruby>を<ruby>植<rt>う</rt></ruby>えました。",
+            "id": "Pohon ditanam dengan jarak setiap lima meter."
           }
         ]
       },
@@ -3722,7 +3760,7 @@
     "bab": 4,
     "level": "N3",
     "title": "N3 Bunpou 4: Kesimpulan, Batasan, dan Hubungan Waktu",
-    "tips": "Bab ini memperdalam <b>kesimpulan dan penyangkalan</b> (わけだ, わけがない, とは限らない, わけではない), <b>tanggung jawab dan batasan tindakan</b> (わけにはいかない, ことはない, ない限り, からでないと), serta <b>hubungan waktu dan kejadian</b> (たとたん, 最中に, 次第). Bab ini juga membahas perbandingan dan standar (に比べて, にしては), batas sejak suatu tindakan (きり), dan penanda bidang/tempat formal (において).<br><br><b>Pemisahan dari N4:</b> ～間／間に sudah diperkenalkan pada N4 Bab 28 sebagai pola dasar rentang waktu. ～次第 di bab ini memakai batang bentuk-ます untuk arti “segera setelah”; bedakan dari kata benda + 次第で／次第だ yang berarti “bergantung pada”.",
+    "tips": "Bab ini memperdalam <b>kesimpulan dan penyangkalan</b> (わけだ, わけがない, とは限らない, わけではない), <b>tanggung jawab dan batasan tindakan</b> (わけにはいかない, ことはない, ない限り, からでないと), serta <b>hubungan waktu dan kejadian</b> (たとたん, 最中に, 際に, 次第). ～際に merupakan ungkapan formal untuk menyebut waktu atau kesempatan tertentu. Bab ini juga membahas perbandingan dan standar (に比べて, にしては), batas sejak suatu tindakan (きり), dan penanda bidang/tempat formal (において).<br><br><b>Pemisahan dari N4:</b> ～間／間に sudah diperkenalkan pada N4 Bab 28 sebagai pola dasar rentang waktu. ～次第 di bab ini memakai batang bentuk-ます untuk arti “segera setelah”; bedakan dari kata benda + 次第で／次第だ yang berarti “bergantung pada”.",
     "grammar": [
       {
         "level": "N3",
@@ -4002,6 +4040,44 @@
           }
         ],
         "n3Focus": "Pola ini dipertahankan di N3 sebagai penekanan bahwa kejadian lain muncul tepat di tengah kegiatan; di N4, pola waktu dasar 間／間に sudah diperkenalkan."
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-た + 際に（さいに）／Kata Benda の + 際に — pada saat ...; ketika ... (formal)",
+        "formula": "<b>Kata Kerja:</b> [bentuk kamus／bentuk-た] + 際に。<br><b>Kata Benda:</b> [Kata Benda] + の + 際に。<br><b>Instruksi atau pemberitahuan:</b> ～際は juga sering digunakan.",
+        "meaning": "pada saat ...; ketika ...; pada kesempatan ... (formal)",
+        "explanation": "～際に menunjukkan waktu atau kesempatan tertentu ketika suatu tindakan dilakukan. Pola ini lebih formal daripada ～ときに dan sering digunakan dalam pengumuman, petunjuk, prosedur, laporan, serta komunikasi bisnis. Kata kerja dapat memakai bentuk kamus untuk kejadian yang akan dilakukan atau bentuk-た untuk kejadian yang sudah berlangsung. Kata benda harus disambungkan dengan の.",
+        "nuance": "Memberi kesan resmi dan terencana, biasanya untuk satu kesempatan atau peristiwa tertentu. Untuk percakapan sehari-hari yang santai, ～ときに lebih alami.",
+        "memo": "Contoh perubahan: 申請する際に = pada saat mengajukan permohonan; 到着した際に = pada saat telah tiba; 入学の際に = pada waktu pendaftaran/masuk sekolah.",
+        "register": "Formal; umum dalam instruksi, pengumuman, prosedur, dan tulisan.",
+        "compare": [
+          {
+            "with": "～ときに",
+            "diff": "～ときに bersifat umum dan dapat dipakai dalam percakapan sehari-hari. ～際に lebih resmi dan biasanya mengacu pada kesempatan atau prosedur tertentu."
+          },
+          {
+            "with": "～最中に",
+            "diff": "～最中に menekankan bahwa suatu kegiatan sedang berlangsung tepat ketika hal lain terjadi; ～際に hanya menandai kesempatan atau waktu terjadinya sesuatu."
+          }
+        ],
+        "mistakes": [
+          "Untuk kata benda, gunakan の sebelum 際に: 入学の際に, bukan 入学際に.",
+          "Jangan gunakan ～際に untuk setiap kebiasaan harian yang berulang; pola ini lebih cocok untuk kesempatan atau prosedur tertentu."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>申請<rt>しんせい</rt></ruby>する<ruby>際<rt>さい</rt></ruby>に、<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>書類<rt>しょるい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "id": "Pada saat mengajukan permohonan, silakan periksa dokumen yang diperlukan."
+          },
+          {
+            "kanji": "<ruby>入学<rt>にゅうがく</rt></ruby>の<ruby>際<rt>さい</rt></ruby>に、<ruby>学生証<rt>がくせいしょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>ります。",
+            "id": "Pada saat masuk sekolah, saya akan menerima kartu pelajar."
+          },
+          {
+            "kanji": "<ruby>前回<rt>ぜんかい</rt></ruby>お<ruby>会<rt>あ</rt></ruby>いした<ruby>際<rt>さい</rt></ruby>に、<ruby>資料<rt>しりょう</rt></ruby>をいただきました。",
+            "id": "Pada kesempatan kita bertemu sebelumnya, saya menerima dokumen."
+          }
+        ]
       },
       {
         "level": "N3",
@@ -6042,7 +6118,7 @@
     "bab": 7,
     "level": "N3",
     "title": "N3 Bunpou 7: Kata Kerja Gabungan, Pengalaman, dan Urgensi",
-    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
+    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, ～てはいられない, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
     "grammar": [
       {
         "level": "N3",
@@ -6537,6 +6613,44 @@
           {
             "kanji": "<ruby>困<rt>こま</rt></ruby>っている<ruby>場合<rt>ばあい</rt></ruby>ではない。まず<ruby>先生<rt>せんせい</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>しよう。",
             "id": "Ini bukan saatnya hanya kebingungan. Pertama-tama, mari berkonsultasi dengan guru."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + はいられない — tidak bisa terus ...; tidak bisa berdiam diri ...",
+        "formula": "[Kata Kerja bentuk-て] + はいられない。<br>休む → 休んではいられない。<br>待つ → 待ってはいられない。",
+        "meaning": "tidak bisa terus ...; tidak bisa berdiam diri ...; tidak bisa membiarkan keadaan terus berlangsung",
+        "explanation": "～てはいられない menyatakan bahwa pembicara tidak dapat terus berada dalam keadaan atau melakukan tindakan yang sedang berlangsung karena keadaan menuntut perubahan atau tindakan lain. Sering digunakan ketika waktu terbatas, ada tanggung jawab, atau situasi mendesak sehingga pembicara merasa harus segera bertindak.",
+        "nuance": "Tekanannya bukan pada larangan dari luar, melainkan pada keadaan yang membuat pembicara tidak bisa terus melakukan hal tersebut.",
+        "memo": "泣いてはいられない = tidak bisa terus menangis; 迷ってはいられない = tidak bisa terus ragu-ragu.",
+        "register": "Netral; dapat digunakan dalam percakapan maupun tulisan.",
+        "compare": [
+          {
+            "with": "～てはいけない",
+            "diff": "～てはいけない menyatakan larangan atau hal yang tidak boleh dilakukan. ～てはいられない menyatakan bahwa keadaan tidak memungkinkan pembicara terus melakukan sesuatu."
+          },
+          {
+            "with": "～場合ではない",
+            "diff": "～場合ではない menyatakan bahwa sesuatu bukan hal yang tepat untuk dilakukan pada situasi itu. ～てはいられない menyoroti bahwa pembicara tidak dapat terus berada dalam tindakan atau keadaan tersebut."
+          }
+        ],
+        "mistakes": [
+          "Jangan mengartikan ～てはいられない sebagai larangan. Pola ini menyatakan tekanan keadaan atau kebutuhan untuk beralih ke tindakan lain.",
+          "Gunakan bentuk-て sebelum はいられない."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いので、<ruby>遊<rt>あそ</rt></ruby>んではいられない。",
+            "id": "Karena ujian sudah dekat, saya tidak bisa terus bermain-main."
+          },
+          {
+            "kanji": "こんなに<ruby>時間<rt>じかん</rt></ruby>がないのだから、のんびりしてはいられない。",
+            "id": "Karena waktu sudah sesingkat ini, kita tidak bisa terus bersantai."
+          },
+          {
+            "kanji": "<ruby>困<rt>こま</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>黙<rt>だま</rt></ruby>ってはいられなかった。",
+            "id": "Melihat orang yang sedang kesulitan, saya tidak bisa tinggal diam."
           }
         ]
       },
