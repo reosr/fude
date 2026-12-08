@@ -6971,5 +6971,220 @@
         "explanation": "応急処置（おうきゅうしょち）adalah pertolongan pertama sebelum perawatan lebih lanjut."
       }
     ]
+  },
+  {
+    "bab": 82,
+    "questions": [
+      {
+        "id": "b82-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti bahan pangan atau bahan untuk memasak.",
+        "sentence": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>必要<rt>ひつよう</rt></ruby>な（ ___ ）を<ruby>準備<rt>じゅんび</rt></ruby>します。",
+        "answer": "食材",
+        "options": [
+          "食材",
+          "調味料",
+          "香辛料",
+          "薬味"
+        ],
+        "explanation": "<ruby>食材<rt>しょくざい</rt></ruby> berarti bahan pangan atau bahan yang digunakan untuk membuat masakan."
+      },
+      {
+        "id": "b82-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti bumbu atau bahan penyedap.",
+        "sentence": "しょうゆやみそなどの（ ___ ）を<ruby>使<rt>つか</rt></ruby>って、<ruby>料理<rt>りょうり</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>えます。",
+        "answer": "調味料",
+        "options": [
+          "調味料",
+          "食材",
+          "産地",
+          "薬味"
+        ],
+        "explanation": "<ruby>調味料<rt>ちょうみりょう</rt></ruby> berarti bahan penyedap atau bumbu untuk memberi rasa."
+      },
+      {
+        "id": "b82-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti rempah atau bumbu beraroma kuat.",
+        "sentence": "カレーに<ruby>独特<rt>どくとく</rt></ruby>の<ruby>香<rt>かお</rt></ruby>りを<ruby>加<rt>くわ</rt></ruby>えるため、さまざまな（ ___ ）を<ruby>入<rt>い</rt></ruby>れます。",
+        "answer": "香辛料",
+        "options": [
+          "香辛料",
+          "薬味",
+          "調味料",
+          "保存料"
+        ],
+        "explanation": "<ruby>香辛料<rt>こうしんりょう</rt></ruby> berarti rempah atau bumbu yang memberi aroma dan rasa khas."
+      },
+      {
+        "id": "b82-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti produk yang dihasilkan di dalam negeri.",
+        "sentence": "この<ruby>店<rt>みせ</rt></ruby>では（ ___ ）の<ruby>野菜<rt>やさい</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>販売<rt>はんばい</rt></ruby>しています。",
+        "answer": "国産",
+        "options": [
+          "国産",
+          "輸入品",
+          "加工食品",
+          "生鮮食品"
+        ],
+        "explanation": "<ruby>国産<rt>こくさん</rt></ruby> berarti produk yang dihasilkan di dalam negeri."
+      },
+      {
+        "id": "b82-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti makanan yang telah melalui proses pengolahan.",
+        "sentence": "<ruby>長<rt>なが</rt></ruby>く<ruby>保存<rt>ほぞん</rt></ruby>できるように<ruby>作<rt>つく</rt></ruby>られた（ ___ ）を<ruby>買<rt>か</rt></ruby>いました。",
+        "answer": "加工食品",
+        "options": [
+          "加工食品",
+          "冷凍食品",
+          "生鮮食品",
+          "輸入品"
+        ],
+        "explanation": "<ruby>加工食品<rt>かこうしょくひん</rt></ruby> berarti makanan yang telah melalui proses pengolahan."
+      },
+      {
+        "id": "b82-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti makanan beku.",
+        "sentence": "<ruby>簡単<rt>かんたん</rt></ruby>に<ruby>調理<rt>ちょうり</rt></ruby>できる（ ___ ）を<ruby>冷凍庫<rt>れいとうこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れておきます。",
+        "answer": "冷凍食品",
+        "options": [
+          "冷凍食品",
+          "生鮮食品",
+          "加工食品",
+          "国産"
+        ],
+        "explanation": "<ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby> berarti makanan yang disimpan dalam keadaan beku."
+      },
+      {
+        "id": "b82-v7",
+        "type": "vocab",
+        "question": "Pilih istilah untuk tanggal ketika kualitas makanan diperkirakan tetap baik.",
+        "sentence": "お<ruby>菓子<rt>かし</rt></ruby>の（ ___ ）は、<ruby>袋<rt>ふくろ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>に<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
+        "answer": "賞味期限",
+        "options": [
+          "賞味期限",
+          "消費期限",
+          "食品表示",
+          "保存料"
+        ],
+        "explanation": "<ruby>賞味期限<rt>しょうみきげん</rt></ruby> adalah tanggal baik dikonsumsi atau batas kualitas terbaik yang diharapkan."
+      },
+      {
+        "id": "b82-v8",
+        "type": "vocab",
+        "question": "Pilih istilah untuk batas waktu konsumsi makanan yang cepat mengalami penurunan kualitas.",
+        "sentence": "お<ruby>弁当<rt>べんとう</rt></ruby>などの<ruby>食品<rt>しょくひん</rt></ruby>には、（ ___ ）が<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
+        "answer": "消費期限",
+        "options": [
+          "消費期限",
+          "賞味期限",
+          "保存料",
+          "食品添加物"
+        ],
+        "explanation": "<ruby>消費期限<rt>しょうひきげん</rt></ruby> menunjukkan batas waktu konsumsi untuk makanan yang mudah mengalami penurunan kualitas."
+      },
+      {
+        "id": "b82-v9",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti bahan tambahan pangan.",
+        "sentence": "<ruby>食品<rt>しょくひん</rt></ruby>の（ ___ ）は、<ruby>原材料<rt>げんざいりょう</rt></ruby>などと<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>表示<rt>ひょうじ</rt></ruby>されます。",
+        "answer": "食品添加物",
+        "options": [
+          "食品添加物",
+          "保存料",
+          "食品表示",
+          "調味料"
+        ],
+        "explanation": "<ruby>食品添加物<rt>しょくひんてんかぶつ</rt></ruby> adalah bahan yang ditambahkan untuk tujuan tertentu dalam pengolahan makanan."
+      },
+      {
+        "id": "b82-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti zat gizi atau unsur nutrisi.",
+        "sentence": "<ruby>体<rt>からだ</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>な（ ___ ）について、<ruby>食品<rt>しょくひん</rt></ruby>の<ruby>表示<rt>ひょうじ</rt></ruby>で<ruby>調<rt>しら</rt></ruby>べました。",
+        "answer": "栄養素",
+        "options": [
+          "栄養素",
+          "炭水化物",
+          "たんぱく質",
+          "食物繊維"
+        ],
+        "explanation": "<ruby>栄養素<rt>えいようそ</rt></ruby> berarti zat gizi atau unsur nutrisi yang terkandung dalam makanan."
+      },
+      {
+        "id": "b82-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti karbohidrat.",
+        "sentence": "ご<ruby>飯<rt>はん</rt></ruby>やパンには、（ ___ ）が<ruby>多<rt>おお</rt></ruby>く<ruby>含<rt>ふく</rt></ruby>まれています。",
+        "answer": "炭水化物",
+        "options": [
+          "炭水化物",
+          "脂質",
+          "たんぱく質",
+          "食物繊維"
+        ],
+        "explanation": "<ruby>炭水化物<rt>たんすいかぶつ</rt></ruby> berarti karbohidrat."
+      },
+      {
+        "id": "b82-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti protein.",
+        "sentence": "<ruby>肉<rt>にく</rt></ruby>や<ruby>魚<rt>さかな</rt></ruby>、<ruby>豆類<rt>まめるい</rt></ruby>には、（ ___ ）が<ruby>含<rt>ふく</rt></ruby>まれています。",
+        "answer": "たんぱく質",
+        "options": [
+          "たんぱく質",
+          "脂質",
+          "炭水化物",
+          "栄養素"
+        ],
+        "explanation": "<ruby>たんぱく質<rt>たんぱくしつ</rt></ruby> berarti protein."
+      },
+      {
+        "id": "b82-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti persiapan awal bahan makanan sebelum dimasak.",
+        "sentence": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>野菜<rt>やさい</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>ったり<ruby>切<rt>き</rt></ruby>ったりする（ ___ ）をします。",
+        "answer": "下ごしらえ",
+        "options": [
+          "下ごしらえ",
+          "味付けする",
+          "調理する",
+          "盛り付ける"
+        ],
+        "explanation": "<ruby>下ごしらえ<rt>したごしらえ</rt></ruby> berarti persiapan awal, seperti mencuci atau memotong bahan sebelum dimasak."
+      },
+      {
+        "id": "b82-v14",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memasak perlahan dalam cairan untuk waktu cukup lama.",
+        "sentence": "<ruby>肉<rt>にく</rt></ruby>を<ruby>柔<rt>やわ</rt></ruby>らかくするために、<ruby>弱火<rt>よわび</rt></ruby>で<ruby>長<rt>なが</rt></ruby>く（ ___ ）。",
+        "answer": "煮込む",
+        "options": [
+          "煮込む",
+          "炒める",
+          "蒸す",
+          "揚げる"
+        ],
+        "explanation": "<ruby>煮込む<rt>にこむ</rt></ruby> berarti memasak perlahan dalam cairan selama waktu cukup lama."
+      },
+      {
+        "id": "b82-v15",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti menata atau menyajikan makanan di piring.",
+        "sentence": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>皿<rt>さら</rt></ruby>に<ruby>美<rt>うつく</rt></ruby>しく（ ___ ）と、<ruby>見<rt>み</rt></ruby>た<ruby>目<rt>め</rt></ruby>もよくなります。",
+        "answer": "盛り付ける",
+        "options": [
+          "盛り付ける",
+          "揚げる",
+          "炒める",
+          "煮込む"
+        ],
+        "explanation": "<ruby>盛り付ける<rt>もりつける</rt></ruby> berarti menata atau menyajikan makanan dengan rapi di piring."
+      }
+    ]
   }
 ]
