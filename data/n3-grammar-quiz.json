@@ -5114,13 +5114,13 @@
         "id": "b73-v6",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti memasang kamera atau perangkat di suatu tempat.",
-        "sentence": "入口が見えるように、壁にカメラを（ ___ ）ました。",
-        "answer": "取り付け",
+        "sentence": "入口が見えるように、壁にカメラを（ ___ ）予定です。",
+        "answer": "取り付ける",
         "options": [
-          "取り付け",
-          "取り外し",
-          "停止し",
-          "受信し"
+          "取り付ける",
+          "取り外す",
+          "停止する",
+          "受信する"
         ],
         "explanation": "取り付ける（とりつける）berarti memasang sesuatu pada tempatnya."
       },
@@ -5128,13 +5128,13 @@
         "id": "b73-v7",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti menghubungkan perangkat.",
-        "sentence": "スマートフォンをパソコンに（ ___ ）すると、写真を移せます。",
-        "answer": "接続",
+        "sentence": "スマートフォンをパソコンに（ ___ ）予定です。",
+        "answer": "接続する",
         "options": [
-          "接続",
-          "検索",
-          "削除",
-          "録音"
+          "接続する",
+          "検索する",
+          "削除する",
+          "録音する"
         ],
         "explanation": "接続する（せつぞくする）berarti menghubungkan dua perangkat atau sistem."
       },
@@ -5142,13 +5142,13 @@
         "id": "b73-v8",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti mencari informasi atau data.",
-        "sentence": "必要な情報をインターネットで（ ___ ）しました。",
-        "answer": "検索",
+        "sentence": "必要な情報をインターネットで（ ___ ）つもりです。",
+        "answer": "検索する",
         "options": [
-          "検索",
-          "送信",
-          "停止",
-          "充電"
+          "検索する",
+          "送信する",
+          "停止する",
+          "充電する"
         ],
         "explanation": "検索する（けんさくする）berarti mencari informasi atau data."
       },
@@ -5156,13 +5156,13 @@
         "id": "b73-v9",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti memasukkan teks atau data ke dalam formulir.",
-        "sentence": "申込フォームに名前と住所を（ ___ ）してください。",
-        "answer": "入力",
+        "sentence": "申込フォームに名前と住所を（ ___ ）必要があります。",
+        "answer": "入力する",
         "options": [
-          "入力",
-          "受信",
-          "再生",
-          "修理"
+          "入力する",
+          "受信する",
+          "再生する",
+          "修理する"
         ],
         "explanation": "入力する（にゅうりょくする）berarti memasukkan data ke dalam sistem."
       },
@@ -5170,13 +5170,13 @@
         "id": "b73-v10",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti membagikan dokumen atau informasi dengan orang lain.",
-        "sentence": "会議の資料をチーム全員と（ ___ ）しました。",
-        "answer": "共有",
+        "sentence": "会議の資料をチーム全員と（ ___ ）予定です。",
+        "answer": "共有する",
         "options": [
-          "共有",
-          "故障",
-          "録画",
-          "設定"
+          "共有する",
+          "故障する",
+          "録画する",
+          "設定する"
         ],
         "explanation": "共有する（きょうゆうする）berarti berbagi atau menggunakan sesuatu secara bersama."
       },
@@ -5184,13 +5184,13 @@
         "id": "b73-v11",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti mengirimkan berkas kepada orang lain.",
-        "sentence": "完成したファイルを担当者に（ ___ ）しました。",
-        "answer": "送信",
+        "sentence": "完成したファイルを担当者に（ ___ ）予定です。",
+        "answer": "送信する",
         "options": [
-          "送信",
-          "受信",
-          "停止",
-          "削除"
+          "送信する",
+          "受信する",
+          "停止する",
+          "削除する"
         ],
         "explanation": "送信する（そうしんする）berarti mengirimkan pesan atau data."
       },
@@ -5198,13 +5198,13 @@
         "id": "b73-v12",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti menerima data atau pesan.",
-        "sentence": "サーバーから新しいデータを（ ___ ）しました。",
-        "answer": "受信",
+        "sentence": "サーバーから新しいデータを（ ___ ）ことができました。",
+        "answer": "受信する",
         "options": [
-          "受信",
-          "送信",
-          "録音",
-          "起動"
+          "受信する",
+          "送信する",
+          "録音する",
+          "起動する"
         ],
         "explanation": "受信する（じゅしんする）berarti menerima informasi atau data."
       },
@@ -5212,13 +5212,13 @@
         "id": "b73-v13",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti menghapus data atau berkas.",
-        "sentence": "不要なファイルを（ ___ ）しました。",
-        "answer": "削除",
+        "sentence": "不要なファイルを（ ___ ）ことにしました。",
+        "answer": "削除する",
         "options": [
-          "削除",
-          "共有",
-          "充電",
-          "録画"
+          "削除する",
+          "共有する",
+          "充電する",
+          "録画する"
         ],
         "explanation": "削除する（さくじょする）berarti menghapus data atau berkas."
       },
@@ -5226,27 +5226,27 @@
         "id": "b73-v14",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti memutar kembali rekaman audio atau video.",
-        "sentence": "録音した音声を（ ___ ）して、内容を確認しました。",
-        "answer": "再生",
+        "sentence": "録音した音声を（ ___ ）、内容を確認しました。",
+        "answer": "再生して",
         "options": [
-          "再生",
-          "録画",
-          "停止",
-          "入力"
+          "再生して",
+          "録画して",
+          "停止して",
+          "入力して"
         ],
-        "explanation": "再生する（さいせいする）berarti memutar kembali rekaman."
+        "explanation": "再生する（さいせいする）berarti memutar kembali rekaman. Dalam kalimat ini, bentuk て adalah 再生して."
       },
       {
         "id": "b73-v15",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti merekam gambar bergerak atau video.",
-        "sentence": "旅行中の様子を（ ___ ）して、家族に送りました。",
-        "answer": "録画",
+        "sentence": "旅行中の様子を（ ___ ）予定です。",
+        "answer": "録画する",
         "options": [
-          "録画",
-          "録音",
-          "受信",
-          "検索"
+          "録画する",
+          "録音する",
+          "受信する",
+          "検索する"
         ],
         "explanation": "録画する（ろくがする）berarti merekam video, berbeda dari 録音する yang merekam suara."
       }
