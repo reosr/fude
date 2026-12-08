@@ -7104,6 +7104,866 @@
     ]
   },
   {
+    "bab": 83,
+    "questions": [
+      {
+        "id": "b83-v1",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti instansi atau lembaga pemerintahan.",
+        "sentence": "国の仕事を行う（ ___ ）には、さまざまな種類があります。",
+        "answer": "行政機関",
+        "options": [
+          "行政機関",
+          "区役所",
+          "窓口",
+          "戸籍"
+        ],
+        "explanation": "行政機関（ぎょうせいきかん）adalah lembaga yang menjalankan urusan pemerintahan."
+      },
+      {
+        "id": "b83-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti urusan administrasi atau pekerjaan tata usaha.",
+        "sentence": "彼女は会社で（ ___ ）を担当しています。",
+        "answer": "事務",
+        "options": [
+          "事務",
+          "手続き",
+          "本人確認",
+          "委任状"
+        ],
+        "explanation": "事務（じむ）berarti pekerjaan administrasi atau tata usaha."
+      },
+      {
+        "id": "b83-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kantor pemerintahan distrik atau ward.",
+        "sentence": "住所を変更するために、（ ___ ）へ行きました。",
+        "answer": "区役所",
+        "options": [
+          "区役所",
+          "行政機関",
+          "警察署",
+          "観光案内所"
+        ],
+        "explanation": "区役所（くやくしょ）adalah kantor pemerintahan yang melayani warga suatu distrik."
+      },
+      {
+        "id": "b83-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti loket pelayanan.",
+        "sentence": "申込書は、受付の（ ___ ）に提出してください。",
+        "answer": "窓口",
+        "options": [
+          "窓口",
+          "戸籍",
+          "住民票",
+          "事務"
+        ],
+        "explanation": "窓口（まどぐち）adalah loket atau bagian pelayanan untuk mengajukan permohonan dan bertanya."
+      },
+      {
+        "id": "b83-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti prosedur atau urusan administrasi.",
+        "sentence": "この手続きをするには、身分証明書が必要です。 「手続き」の意味はどれですか。",
+        "answer": "prosedur",
+        "options": [
+          "prosedur",
+          "pengumuman",
+          "surat kuasa",
+          "cap pribadi"
+        ],
+        "explanation": "手続き（てつづき）berarti prosedur atau langkah-langkah untuk menyelesaikan urusan resmi."
+      },
+      {
+        "id": "b83-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti surat keterangan atau dokumen sertifikat.",
+        "sentence": "申請のために、学校から（ ___ ）を受け取りました。",
+        "answer": "証明書",
+        "options": [
+          "証明書",
+          "申込書",
+          "委任状",
+          "住民票"
+        ],
+        "explanation": "証明書（しょうめいしょ）adalah dokumen yang membuktikan atau menerangkan suatu keterangan."
+      },
+      {
+        "id": "b83-v7",
+        "type": "vocab",
+        "question": "Pilih istilah untuk dokumen yang mencatat data kependudukan atau tempat tinggal.",
+        "sentence": "住所や世帯の情報を確認するために、（ ___ ）を取りました。",
+        "answer": "住民票",
+        "options": [
+          "住民票",
+          "戸籍",
+          "履歴書",
+          "必要書類"
+        ],
+        "explanation": "住民票（じゅうみんひょう）adalah catatan resmi data penduduk dan tempat tinggal di Jepang."
+      },
+      {
+        "id": "b83-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti catatan resmi hubungan keluarga dalam sistem Jepang.",
+        "sentence": "家族関係を確認するために、役所で（ ___ ）を調べました。",
+        "answer": "戸籍",
+        "options": [
+          "戸籍",
+          "住民票",
+          "申込書",
+          "身分証明書"
+        ],
+        "explanation": "戸籍（こせき）adalah daftar resmi yang mencatat hubungan keluarga dalam sistem administrasi Jepang."
+      },
+      {
+        "id": "b83-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti stempel atau cap pribadi.",
+        "sentence": "書類に自分の（ ___ ）を押してください。",
+        "answer": "印鑑",
+        "options": [
+          "印鑑",
+          "証明書",
+          "窓口",
+          "手続き"
+        ],
+        "explanation": "印鑑（いんかん）adalah stempel atau cap pribadi yang digunakan pada dokumen."
+      },
+      {
+        "id": "b83-v10",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti pendaftaran cap pribadi secara resmi.",
+        "sentence": "この地域では、（ ___ ）をすると登録証明書を受け取れます。",
+        "answer": "印鑑登録",
+        "options": [
+          "印鑑登録",
+          "本人確認",
+          "住所変更",
+          "事務"
+        ],
+        "explanation": "印鑑登録（いんかんとうろく）adalah proses mendaftarkan cap pribadi secara resmi."
+      },
+      {
+        "id": "b83-v11",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti verifikasi identitas orang yang bersangkutan.",
+        "sentence": "書類を受け付ける前に、窓口で（ ___ ）を行います。",
+        "answer": "本人確認",
+        "options": [
+          "本人確認",
+          "住民登録",
+          "印鑑登録",
+          "再発行"
+        ],
+        "explanation": "本人確認（ほんにんかくにん）adalah proses memastikan identitas orang yang mengajukan urusan."
+      },
+      {
+        "id": "b83-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti dokumen identitas.",
+        "sentence": "試験会場に入るとき、（ ___ ）を見せてください。",
+        "answer": "身分証明書",
+        "options": [
+          "身分証明書",
+          "委任状",
+          "住民票",
+          "申込書"
+        ],
+        "explanation": "身分証明書（みぶんしょうめいしょ）adalah dokumen yang digunakan untuk membuktikan identitas seseorang."
+      },
+      {
+        "id": "b83-v13",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti dokumen-dokumen yang diperlukan.",
+        "sentence": "申請を始める前に、必要な（ ___ ）をそろえてください。",
+        "answer": "必要書類",
+        "options": [
+          "必要書類",
+          "申込書",
+          "証明書",
+          "戸籍"
+        ],
+        "explanation": "必要書類（ひつようしょるい）berarti dokumen yang perlu disiapkan untuk suatu permohonan."
+      },
+      {
+        "id": "b83-v14",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti formulir pendaftaran atau permohonan.",
+        "sentence": "イベントに参加したい人は、この（ ___ ）に名前を書いてください。",
+        "answer": "申込書",
+        "options": [
+          "申込書",
+          "委任状",
+          "身分証明書",
+          "住民票"
+        ],
+        "explanation": "申込書（もうしこみしょ）adalah formulir yang digunakan untuk mendaftar atau mengajukan permohonan."
+      },
+      {
+        "id": "b83-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti surat kuasa.",
+        "sentence": "本人が来られないため、代理人が（ ___ ）を提出しました。",
+        "answer": "委任状",
+        "options": [
+          "委任状",
+          "申込書",
+          "証明書",
+          "戸籍"
+        ],
+        "explanation": "委任状（いにんじょう）adalah surat yang memberi kuasa kepada orang lain untuk mewakili seseorang."
+      }
+    ]
+  },
+  {
+    "bab": 84,
+    "questions": [
+      {
+        "id": "b84-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti industri manufaktur.",
+        "sentence": "自動車や機械を作る（ ___ ）では、多くの部品が使われます。",
+        "answer": "製造業",
+        "options": [
+          "製造業",
+          "農業",
+          "観光業",
+          "出版"
+        ],
+        "explanation": "製造業（せいぞうぎょう）adalah industri yang menghasilkan barang melalui proses manufaktur."
+      },
+      {
+        "id": "b84-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti produksi atau kegiatan menghasilkan barang.",
+        "sentence": "この工場では、毎月多くの製品を（ ___ ）しています。",
+        "answer": "生産",
+        "options": [
+          "生産",
+          "加工",
+          "検品",
+          "管理"
+        ],
+        "explanation": "生産（せいさん）berarti produksi atau kegiatan menghasilkan barang."
+      },
+      {
+        "id": "b84-v3",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti jumlah barang yang diproduksi.",
+        "sentence": "新しい機械を導入した結果、工場の（ ___ ）が増えました。",
+        "answer": "生産量",
+        "options": [
+          "生産量",
+          "生産性",
+          "原材料",
+          "部品"
+        ],
+        "explanation": "生産量（せいさんりょう）adalah jumlah barang yang dihasilkan dalam proses produksi."
+      },
+      {
+        "id": "b84-v4",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti produktivitas.",
+        "sentence": "作業方法を改善して、工場の（ ___ ）を高めました。",
+        "answer": "生産性",
+        "options": [
+          "生産性",
+          "生産量",
+          "製造元",
+          "原価"
+        ],
+        "explanation": "生産性（せいさんせい）berarti produktivitas, yaitu tingkat hasil dibandingkan sumber daya atau waktu yang digunakan."
+      },
+      {
+        "id": "b84-v5",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti bahan baku atau bahan mentah untuk produksi.",
+        "sentence": "製品を作る前に、必要な（ ___ ）を準備します。",
+        "answer": "原材料",
+        "options": [
+          "原材料",
+          "部品",
+          "不良品",
+          "規格"
+        ],
+        "explanation": "原材料（げんざいりょう）adalah bahan mentah yang digunakan untuk membuat produk."
+      },
+      {
+        "id": "b84-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti komponen atau suku cadang.",
+        "sentence": "機械を直すために、新しい（ ___ ）を取り寄せました。",
+        "answer": "部品",
+        "options": [
+          "部品",
+          "原価",
+          "工程",
+          "規格品"
+        ],
+        "explanation": "部品（ぶひん）adalah bagian atau komponen yang digunakan untuk membentuk atau memperbaiki suatu mesin atau produk."
+      },
+      {
+        "id": "b84-v7",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti mengolah bahan menjadi bentuk lain.",
+        "sentence": "工場では、金属を必要な形に（ ___ ）います。",
+        "answer": "加工して",
+        "options": [
+          "加工して",
+          "組み立てて",
+          "検品して",
+          "生産して"
+        ],
+        "explanation": "加工する（かこうする）berarti mengolah atau memproses bahan menjadi bentuk atau kondisi tertentu."
+      },
+      {
+        "id": "b84-v8",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti merakit bagian-bagian menjadi satu.",
+        "sentence": "作業員は、小さな部品を一つずつ（ ___ ）います。",
+        "answer": "組み立てて",
+        "options": [
+          "組み立てて",
+          "加工して",
+          "試作して",
+          "検品して"
+        ],
+        "explanation": "組み立てる（くみたてる）berarti merakit atau menyusun beberapa komponen menjadi satu."
+      },
+      {
+        "id": "b84-v9",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti jalur perakitan di pabrik.",
+        "sentence": "製品は（ ___ ）を通って、少しずつ完成していきます。",
+        "answer": "組立ライン",
+        "options": [
+          "組立ライン",
+          "生産量",
+          "製造元",
+          "品質保証"
+        ],
+        "explanation": "組立ライン（くみたてライン）adalah jalur tempat komponen dirakit menjadi produk."
+      },
+      {
+        "id": "b84-v10",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tahapan atau proses kerja dalam produksi.",
+        "sentence": "この作業は、製造の重要な（ ___ ）の一つです。",
+        "answer": "工程",
+        "options": [
+          "工程",
+          "部品",
+          "原材料",
+          "在庫管理"
+        ],
+        "explanation": "工程（こうてい）berarti tahapan atau proses dalam suatu pekerjaan atau produksi."
+      },
+      {
+        "id": "b84-v11",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti tahapan proses manufaktur.",
+        "sentence": "製品の品質を保つために、（ ___ ）を細かく確認します。",
+        "answer": "製造工程",
+        "options": [
+          "製造工程",
+          "生産量",
+          "組立ライン",
+          "製造元"
+        ],
+        "explanation": "製造工程（せいぞうこうてい）adalah rangkaian tahapan dalam proses pembuatan produk."
+      },
+      {
+        "id": "b84-v12",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti jalur produksi.",
+        "sentence": "工場の（ ___ ）では、多くの機械が動いています。",
+        "answer": "生産ライン",
+        "options": [
+          "生産ライン",
+          "組立ライン",
+          "品質保証",
+          "標準化"
+        ],
+        "explanation": "生産ライン（せいさんライン）adalah rangkaian area atau mesin yang digunakan untuk menghasilkan produk."
+      },
+      {
+        "id": "b84-v13",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti produksi massal.",
+        "sentence": "注文が増えたため、この商品は（ ___ ）されることになりました。",
+        "answer": "大量生産",
+        "options": [
+          "大量生産",
+          "試作",
+          "検品",
+          "標準化"
+        ],
+        "explanation": "大量生産（たいりょうせいさん）berarti produksi dalam jumlah besar atau massal."
+      },
+      {
+        "id": "b84-v14",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti memproduksi barang dalam jumlah besar.",
+        "sentence": "人気が出た商品を、来月からさらに（ ___ ）予定です。",
+        "answer": "量産する",
+        "options": [
+          "量産する",
+          "試作する",
+          "加工する",
+          "検品する"
+        ],
+        "explanation": "量産する（りょうさんする）berarti memproduksi barang dalam jumlah besar."
+      },
+      {
+        "id": "b84-v15",
+        "type": "vocab",
+        "question": "Pilih kata kerja yang berarti membuat produk percobaan atau prototipe.",
+        "sentence": "新しい機械を完成させる前に、まず小さなモデルを（ ___ ）。",
+        "answer": "試作する",
+        "options": [
+          "試作する",
+          "量産する",
+          "組み立てる",
+          "販売する"
+        ],
+        "explanation": "試作する（しさくする）berarti membuat versi percobaan atau prototipe sebelum produksi penuh."
+      }
+    ]
+  },
+  {
+    "bab": 85,
+    "questions": [
+      {
+        "id": "b85-v1",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti hubungan kerja atau kegiatan mempekerjakan seseorang.",
+        "sentence": "会社は新しい人材を（ ___ ）するために、条件を見直しました。",
+        "answer": "雇用",
+        "options": [
+          "雇用",
+          "採用",
+          "退職",
+          "転職"
+        ],
+        "explanation": "雇用（こよう）berarti mempekerjakan seseorang atau hubungan kerja antara pemberi kerja dan pekerja."
+      },
+      {
+        "id": "b85-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penerimaan atau perekrutan calon pekerja.",
+        "sentence": "会社は来月、新しい社員を（ ___ ）する予定です。",
+        "answer": "採用",
+        "options": [
+          "採用",
+          "雇用",
+          "就職",
+          "退職"
+        ],
+        "explanation": "採用（さいよう）berarti menerima atau merekrut seseorang untuk suatu posisi."
+      },
+      {
+        "id": "b85-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti mendapatkan pekerjaan atau mulai bekerja di perusahaan.",
+        "sentence": "大学を卒業した後、東京の会社に（ ___ ）しました。",
+        "answer": "就職",
+        "options": [
+          "就職",
+          "転職",
+          "退職",
+          "勤務"
+        ],
+        "explanation": "就職（しゅうしょく）berarti mendapatkan pekerjaan atau mulai bekerja di suatu perusahaan atau organisasi."
+      },
+      {
+        "id": "b85-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti berganti pekerjaan atau pindah perusahaan.",
+        "sentence": "別の分野で働くために、来年（ ___ ）するつもりです。",
+        "answer": "転職",
+        "options": [
+          "転職",
+          "退職",
+          "採用",
+          "雇用"
+        ],
+        "explanation": "転職（てんしょく）berarti berganti pekerjaan atau berpindah perusahaan."
+      },
+      {
+        "id": "b85-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti berhenti atau mengundurkan diri dari pekerjaan.",
+        "sentence": "長く勤めた会社を、今月末で（ ___ ）することにしました。",
+        "answer": "退職",
+        "options": [
+          "退職",
+          "就職",
+          "採用",
+          "残業"
+        ],
+        "explanation": "退職（たいしょく）berarti berhenti bekerja atau mengundurkan diri dari pekerjaan."
+      },
+      {
+        "id": "b85-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti dinas atau bekerja di suatu posisi/tempat kerja.",
+        "sentence": "父は銀行に（ ___ ）しています。",
+        "answer": "勤務",
+        "options": [
+          "勤務",
+          "雇用",
+          "応募",
+          "採用"
+        ],
+        "explanation": "勤務（きんむ）berarti bekerja atau menjalankan tugas di suatu tempat kerja."
+      },
+      {
+        "id": "b85-v7",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti tempat seseorang bekerja.",
+        "sentence": "書類には、名前と（ ___ ）を書く必要があります。",
+        "answer": "勤務先",
+        "options": [
+          "勤務先",
+          "勤務時間",
+          "労働条件",
+          "履歴書"
+        ],
+        "explanation": "勤務先（きんむさき）adalah kantor atau perusahaan tempat seseorang bekerja."
+      },
+      {
+        "id": "b85-v8",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti jam kerja.",
+        "sentence": "この会社の（ ___ ）は、午前九時から午後五時までです。",
+        "answer": "勤務時間",
+        "options": [
+          "勤務時間",
+          "休日出勤",
+          "残業",
+          "有給休暇"
+        ],
+        "explanation": "勤務時間（きんむじかん）berarti waktu atau jam kerja."
+      },
+      {
+        "id": "b85-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kerja lembur.",
+        "sentence": "仕事が終わらなかったので、今日は二時間（ ___ ）しました。",
+        "answer": "残業",
+        "options": [
+          "残業",
+          "休日出勤",
+          "退職",
+          "勤務"
+        ],
+        "explanation": "残業（ざんぎょう）berarti bekerja melebihi jam kerja biasa atau lembur."
+      },
+      {
+        "id": "b85-v10",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti masuk kerja pada hari libur.",
+        "sentence": "忙しい時期なので、今週は（ ___ ）があります。",
+        "answer": "休日出勤",
+        "options": [
+          "休日出勤",
+          "有給休暇",
+          "残業",
+          "育児休暇"
+        ],
+        "explanation": "休日出勤（きゅうじつしゅっきん）berarti masuk atau bekerja pada hari libur."
+      },
+      {
+        "id": "b85-v11",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti gaji atau imbalan yang diterima pekerja.",
+        "sentence": "毎月の（ ___ ）は、銀行口座に振り込まれます。",
+        "answer": "給与",
+        "options": [
+          "給与",
+          "賃金",
+          "賞与",
+          "手当"
+        ],
+        "explanation": "給与（きゅうよ）berarti gaji atau imbalan yang diterima pekerja dari tempat kerja."
+      },
+      {
+        "id": "b85-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti upah atau imbalan atas pekerjaan.",
+        "sentence": "この地域では、最低（ ___ ）が毎年見直されています。",
+        "answer": "賃金",
+        "options": [
+          "賃金",
+          "月給",
+          "賞与",
+          "福利厚生"
+        ],
+        "explanation": "賃金（ちんぎん）berarti upah atau imbalan yang dibayarkan atas pekerjaan."
+      },
+      {
+        "id": "b85-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti gaji bulanan.",
+        "sentence": "この仕事は（ ___ ）制で、毎月決まった額が支払われます。",
+        "answer": "月給",
+        "options": [
+          "月給",
+          "時給",
+          "賞与",
+          "手当"
+        ],
+        "explanation": "月給（げっきゅう）adalah gaji yang dihitung dan dibayarkan per bulan."
+      },
+      {
+        "id": "b85-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti upah per jam.",
+        "sentence": "アルバイトの（ ___ ）は、地域や仕事によって違います。",
+        "answer": "時給",
+        "options": [
+          "時給",
+          "月給",
+          "賞与",
+          "給与"
+        ],
+        "explanation": "時給（じきゅう）adalah upah yang dihitung berdasarkan jumlah jam kerja."
+      },
+      {
+        "id": "b85-v15",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti bonus atau tunjangan tambahan yang dibayar secara berkala.",
+        "sentence": "会社の業績がよかったので、冬に（ ___ ）が支給されました。",
+        "answer": "賞与",
+        "options": [
+          "賞与",
+          "給与",
+          "賃金",
+          "勤務時間"
+        ],
+        "explanation": "賞与（しょうよ）berarti bonus atau pembayaran tambahan, misalnya bonus musim panas atau musim dingin."
+      }
+    ]
+  },
+  {
+    "bab": 86,
+    "questions": [
+      {
+        "id": "b86-v1",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti fasilitas atau tempat untuk menginap.",
+        "sentence": "旅行の前に、駅に近い（ ___ ）を予約しました。",
+        "answer": "宿泊施設",
+        "options": [
+          "宿泊施設",
+          "観光地",
+          "観光案内所",
+          "旅行代理店"
+        ],
+        "explanation": "宿泊施設（しゅくはくしせつ）adalah tempat yang menyediakan layanan menginap, misalnya hotel atau penginapan."
+      },
+      {
+        "id": "b86-v2",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti wisata atau kegiatan berwisata.",
+        "sentence": "休みの日には、友達と京都で（ ___ ）を楽しみます。",
+        "answer": "観光",
+        "options": [
+          "観光",
+          "宿泊",
+          "滞在",
+          "予約"
+        ],
+        "explanation": "観光（かんこう）berarti kegiatan mengunjungi tempat menarik sebagai wisata."
+      },
+      {
+        "id": "b86-v3",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti penginapan sederhana yang dikelola keluarga atau penduduk setempat.",
+        "sentence": "旅行中は、地元の人が経営する（ ___ ）に泊まりました。",
+        "answer": "民宿",
+        "options": [
+          "民宿",
+          "客室",
+          "洋室",
+          "宿泊施設"
+        ],
+        "explanation": "民宿（みんしゅく）adalah penginapan sederhana yang biasanya dikelola keluarga atau penduduk setempat."
+      },
+      {
+        "id": "b86-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kamar tamu atau kamar penginapan.",
+        "sentence": "チェックインした後、荷物を（ ___ ）に置きました。",
+        "answer": "客室",
+        "options": [
+          "客室",
+          "観光地",
+          "名所",
+          "土産店"
+        ],
+        "explanation": "客室（きゃくしつ）adalah kamar yang disediakan untuk tamu atau pengunjung penginapan."
+      },
+      {
+        "id": "b86-v5",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kegiatan menginap atau bermalam.",
+        "sentence": "このホテルでは、二泊（ ___ ）する予定です。",
+        "answer": "宿泊",
+        "options": [
+          "宿泊",
+          "観光",
+          "滞在",
+          "見学"
+        ],
+        "explanation": "宿泊（しゅくはく）berarti kegiatan menginap atau bermalam di suatu fasilitas."
+      },
+      {
+        "id": "b86-v6",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti kamar bergaya Barat.",
+        "sentence": "ベッドがある部屋を希望したので、（ ___ ）を選びました。",
+        "answer": "洋室",
+        "options": [
+          "洋室",
+          "客室",
+          "民宿",
+          "名所"
+        ],
+        "explanation": "洋室（ようしつ）adalah kamar yang ditata dengan gaya Barat, biasanya menggunakan tempat tidur."
+      },
+      {
+        "id": "b86-v7",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti tamu yang menginap.",
+        "sentence": "ホテルの（ ___ ）には、朝食の時間を案内します。",
+        "answer": "宿泊客",
+        "options": [
+          "宿泊客",
+          "観光客",
+          "添乗員",
+          "旅行代理店"
+        ],
+        "explanation": "宿泊客（しゅくはくきゃく）adalah orang yang sedang menginap di hotel atau fasilitas penginapan."
+      },
+      {
+        "id": "b86-v8",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti daerah atau tempat tujuan wisata.",
+        "sentence": "この島は、美しい海で知られる人気の（ ___ ）です。",
+        "answer": "観光地",
+        "options": [
+          "観光地",
+          "宿泊施設",
+          "土産店",
+          "客室"
+        ],
+        "explanation": "観光地（かんこうち）adalah daerah atau tempat yang dikunjungi wisatawan."
+      },
+      {
+        "id": "b86-v9",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti wisatawan atau pengunjung tempat wisata.",
+        "sentence": "夏になると、この町を訪れる（ ___ ）が増えます。",
+        "answer": "観光客",
+        "options": [
+          "観光客",
+          "宿泊客",
+          "添乗員",
+          "住民"
+        ],
+        "explanation": "観光客（かんこうきゃく）adalah orang yang mengunjungi suatu tempat untuk berwisata."
+      },
+      {
+        "id": "b86-v10",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti pusat informasi pariwisata.",
+        "sentence": "道が分からなかったので、駅前の（ ___ ）で地図をもらいました。",
+        "answer": "観光案内所",
+        "options": [
+          "観光案内所",
+          "旅行代理店",
+          "土産店",
+          "宿泊施設"
+        ],
+        "explanation": "観光案内所（かんこうあんないじょ）adalah tempat wisatawan memperoleh informasi, peta, dan petunjuk perjalanan."
+      },
+      {
+        "id": "b86-v11",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti objek wisata terkenal atau tempat wisata utama.",
+        "sentence": "この町の一番有名な（ ___ ）は、古いお寺です。",
+        "answer": "観光名所",
+        "options": [
+          "観光名所",
+          "客室",
+          "滞在",
+          "宿泊"
+        ],
+        "explanation": "観光名所（かんこうめいしょ）adalah tempat terkenal yang menjadi tujuan kunjungan wisatawan."
+      },
+      {
+        "id": "b86-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti tempat terkenal atau lokasi yang memiliki nilai khusus untuk dikunjungi.",
+        "sentence": "この地域には、歴史的な（ ___ ）がいくつもあります。",
+        "answer": "名所",
+        "options": [
+          "名所",
+          "名物",
+          "民宿",
+          "添乗員"
+        ],
+        "explanation": "名所（めいしょ）adalah tempat terkenal atau tempat yang memiliki nilai khusus untuk dikunjungi."
+      },
+      {
+        "id": "b86-v13",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti produk, makanan, atau hal khas dari suatu daerah.",
+        "sentence": "旅行に行くと、いつもその土地の（ ___ ）を買います。",
+        "answer": "名物",
+        "options": [
+          "名物",
+          "名所",
+          "観光客",
+          "客室"
+        ],
+        "explanation": "名物（めいぶつ）adalah produk, makanan, atau hal yang menjadi ciri khas suatu daerah."
+      },
+      {
+        "id": "b86-v14",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti toko suvenir atau toko oleh-oleh.",
+        "sentence": "駅の近くにある（ ___ ）で、家族へのお土産を買いました。",
+        "answer": "土産店",
+        "options": [
+          "土産店",
+          "観光案内所",
+          "旅行代理店",
+          "宿泊施設"
+        ],
+        "explanation": "土産店（みやげてん）adalah toko yang menjual suvenir atau oleh-oleh."
+      },
+      {
+        "id": "b86-v15",
+        "type": "vocab",
+        "question": "Pilih istilah yang berarti agen perjalanan yang menjual atau mengatur layanan wisata.",
+        "sentence": "海外旅行の航空券とホテルを、（ ___ ）でまとめて予約しました。",
+        "answer": "旅行代理店",
+        "options": [
+          "旅行代理店",
+          "観光案内所",
+          "宿泊施設",
+          "土産店"
+        ],
+        "explanation": "旅行代理店（りょこうだいりてん）adalah agen yang membantu mengatur atau menjual layanan perjalanan."
+      }
+    ]
+  },
+  {
     "bab": 87,
     "questions": [
       {
