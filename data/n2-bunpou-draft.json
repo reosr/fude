@@ -5,7 +5,7 @@
     "title": "Fude N2 Bunpou — Draft Migrasi dari Materi N3",
     "status": "draft-not-app-ready",
     "reviewedAt": "2026-12-09",
-    "note": "Pola di file ini adalah kandidat N2 yang dipisahkan dari bank N3 setelah dibandingkan dengan beberapa daftar pembelajaran. JLPT tidak menerbitkan daftar tata bahasa resmi, sehingga klasifikasi tetap dapat berbeda antar-rujukan. File ini adalah arsip staging dan belum diaktifkan sebagai materi aplikasi. Revisi audit 2026-12-09: ～一方だ dan ～そうにない／～そうもない dipindahkan dari kandidat N2 ke bank N3 karena lebih konsisten diklasifikasikan sebagai materi N3 pada beberapa daftar pembelajaran; ～ずに (bentuk dasar) juga diajarkan di N3, tetapi kandidat majemuk ～ずに済む tetap dipertahankan sebagai item draft.",
+    "note": "Pola di file ini adalah kandidat N2 yang dipisahkan dari bank N3 setelah dibandingkan dengan beberapa daftar pembelajaran. JLPT tidak menerbitkan daftar tata bahasa resmi, sehingga klasifikasi tetap dapat berbeda antar-rujukan. File ini adalah arsip staging dan belum diaktifkan sebagai materi aplikasi. Revisi audit 2026-12-09: ～一方だ dan ～そうにない／～そうもない dipindahkan dari kandidat N2 ke bank N3 karena lebih konsisten diklasifikasikan sebagai materi N3 pada beberapa daftar pembelajaran; ～ずに (bentuk dasar) juga diajarkan di N3, tetapi kandidat majemuk ～ずに済む tetap dipertahankan sebagai item draft. Revisi audit 2026-12-09: ～ところだった dipindahkan kembali ke bank N3 dengan pembedaan eksplisit dari ～ところです (N4), setelah pemeriksaan daftar N3 yang juga menggolongkannya sebagai N3.",
     "references": [
       "https://j-nihongo.com/en/grammar/n2/",
       "https://www.yattajlpt.com/grammar-mechanics/level/n3",
@@ -2119,54 +2119,6 @@
         "from": "data/n3-bunpou.json",
         "sourceBab": 6,
         "reason": "Dipindahkan ke daftar staging N2 karena penggunaan konsesif Vた + ところで (sekalipun melakukan ..., hasil tetap tidak berubah) diklasifikasikan sebagai N2 oleh JLPT Open Catalogue."
-      }
-    },
-    {
-      "level": "N2",
-      "pattern": "Kata Kerja bentuk kamus + ところだった — hampir saja ...",
-      "formula": "[Kata Kerja bentuk kamus] + ところだった。<br>Sering diperkuat dengan もう少し（もうすこし／sedikit lagi）で／<ruby>危<rt>あや</rt></ruby>うく（あやうく／nyaris; hampir saja）。",
-      "meaning": "hampir saja ...; nyaris ... (kejadian hampir terjadi tetapi tidak terjadi)",
-      "explanation": "Dipakai untuk menceritakan kejadian yang hampir terjadi, tetapi akhirnya tidak terjadi atau berhasil dihindari. Sering dipakai dengan もう少し（もうすこし／sedikit lagi）で atau <ruby>危<rt>あや</rt></ruby>うく（あやうく／nyaris; hampir saja） untuk memperkuat nuansa “nyaris”.",
-      "nuance": "Menunjukkan kemungkinan yang sangat dekat dengan kenyataan, tetapi akhirnya tidak terjadi.",
-      "memo": "ところ = titik/tahap. ところだった = sudah hampir mencapai titik terjadinya tindakan.",
-      "register": "Netral; umum dalam percakapan dan narasi.",
-      "compare": [
-        {
-          "with": "～そうになった",
-          "diff": "そうになった juga berarti hampir terjadi; ところだった sering memberi kesan kejadian nyaris terjadi dalam situasi tertentu."
-        },
-        {
-          "with": "～たところだ",
-          "diff": "たところだ berarti baru saja selesai; ところだった berarti hampir melakukan/ mengalami sesuatu."
-        }
-      ],
-      "mistakes": [
-        "Gunakan bentuk kamus sebelum ところだった untuk makna “hampir”.",
-        "Perhatikan konteks: tindakan setelah ところだった biasanya tidak benar-benar terjadi."
-      ],
-      "examples": [
-        {
-          "kanji": "<ruby>寝坊<rt>ねぼう</rt></ruby>したので、<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れるところだった。",
-          "id": "Karena bangun kesiangan, saya hampir ketinggalan kereta."
-        },
-        {
-          "kanji": "<ruby>危<rt>あや</rt></ruby>うく<ruby>財布<rt>さいふ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れるところでした。",
-          "id": "Saya hampir saja lupa membawa dompet."
-        },
-        {
-          "kanji": "<ruby>道<rt>みち</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えて、<ruby>反対<rt>はんたい</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>るところだった。",
-          "id": "Karena salah jalan, saya hampir naik kereta ke arah sebaliknya."
-        },
-        {
-          "kanji": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>たずに<ruby>出<rt>で</rt></ruby>かけて、<ruby>雨<rt>あめ</rt></ruby>にぬれるところだった。",
-          "id": "Saya hampir kehujanan karena pergi tanpa membawa payung."
-        }
-      ],
-      "n3Focus": "Pola ini dipertahankan di N3: ～ところだった menyatakan kejadian yang hampir terjadi tetapi tidak terjadi. Berbeda dari ～ところです di N4 yang menjelaskan tahap suatu tindakan.",
-      "migration": {
-        "from": "data/n3-bunpou.json",
-        "sourceBab": 4,
-        "reason": "Dikeluarkan dari materi inti N3 dan disimpan sebagai kandidat N2. JLPT Sensei dan GyanMirai menempatkannya pada N2, sedangkan beberapa sumber pengajaran menempatkannya pada N3. Karena klasifikasi berbeda, perlu ditinjau lagi saat kurikulum N2 disusun."
       }
     },
     {
