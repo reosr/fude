@@ -804,7 +804,7 @@
     "bab": 2,
     "level": "N3",
     "title": "N3 Bunpou 2: Kesan, Sebab-Akibat, dan Urutan Kejadian",
-    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. ～一方だ menyatakan perubahan yang terus bergerak ke satu arah; bedakan dari ～一方で di Bab 3 yang menunjukkan sisi atau keadaan lain. Pola ～おきに menyatakan interval berulang dan perlu dibedakan dari ～ごとに serta ～たびに. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br>Perhatikan bahwa につれて menekankan perubahan bertahap yang saling berkaitan, sedangkan とともに juga dapat berarti “bersama dengan” atau “pada saat yang sama”.",
+    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. ～一方だ menyatakan perubahan yang terus bergerak ke satu arah; bedakan dari ～一方で di Bab 3 yang menunjukkan sisi atau keadaan lain. Pola ～おきに menyatakan interval berulang dan perlu dibedakan dari ～ごとに serta ～たびに. V辞書形／Vない形 + ことがある menyatakan kejadian yang sesekali terjadi, berbeda dari Vたことがある di N4 yang menyatakan pengalaman masa lalu. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br>Perhatikan bahwa につれて menekankan perubahan bertahap yang saling berkaitan, sedangkan とともに juga dapat berarti “bersama dengan” atau “pada saat yang sama”.",
     "grammar": [
       {
         "level": "N3",
@@ -1001,6 +1001,49 @@
           {
             "kanji": "この<ruby>歌<rt>うた</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くたびに、<ruby>学生時代<rt>がくせいじだい</rt></ruby>を<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>す。",
             "id": "Setiap kali mendengar lagu ini, saya teringat masa-masa sekolah."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことがある／こともある — kadang-kadang ...; ada kalanya ...",
+        "formula": "<b>Kata Kerja bentuk kamus:</b> [V辞書形] + ことがある。<br><b>Kata Kerja bentuk-ない:</b> [Vない] + ことがある。<br><b>Variasi penekanan:</b> ～こともある。<br>Sering disertai kata keterangan seperti 時々（ときどき／kadang-kadang） atau たまに（sesekali）.",
+        "meaning": "kadang-kadang ...; ada kalanya ...; sesekali terjadi ...",
+        "explanation": "～ことがある menyatakan bahwa suatu tindakan atau keadaan terjadi sesekali, tetapi bukan kebiasaan yang selalu berlangsung. Bentuk kamus digunakan untuk hal yang kadang dilakukan atau terjadi; bentuk-ない digunakan untuk hal yang kadang tidak dilakukan atau tidak terjadi. Partikel が dapat diganti dengan も untuk memberi nuansa 'ada kalanya juga'.",
+        "nuance": "Menunjukkan frekuensi yang tidak teratur atau pengecualian terhadap kebiasaan. Ini bukan pengalaman satu kali dalam hidup, melainkan kejadian yang sesekali berulang.",
+        "memo": "Bedakan bentuk kata kerja: 行くことがある = kadang-kadang pergi; 行かないことがある = kadang-kadang tidak pergi; 行ったことがある = pernah pergi (pengalaman masa lalu).",
+        "register": "Netral; digunakan dalam percakapan maupun tulisan.",
+        "compare": [
+          {
+            "with": "N4 ～たことがある",
+            "diff": "Vた + ことがある berarti pernah melakukan sesuatu setidaknya sekali dalam pengalaman masa lalu. V辞書形／Vない形 + ことがある berarti kadang-kadang melakukan atau tidak melakukan sesuatu."
+          },
+          {
+            "with": "～たびに",
+            "diff": "～たびに berarti setiap kali pemicu atau peristiwa tertentu terjadi. ～ことがある hanya menyatakan bahwa sesuatu kadang-kadang terjadi, tanpa harus menyebut pemicu setiap kejadian."
+          },
+          {
+            "with": "～ことはない",
+            "diff": "～ことはない dapat berarti tidak pernah terjadi atau tidak perlu dilakukan. ～ことがある berarti ada kalanya hal itu terjadi."
+          }
+        ],
+        "mistakes": [
+          "Jangan tertukar antara Vた + ことがある (pernah mengalami) dan V辞書形／Vない形 + ことがある (kadang-kadang terjadi).",
+          "Untuk makna sesekali, gunakan bentuk kamus atau bentuk-ない, bukan bentuk-た.",
+          "Jangan menyamakan ～ことがある dengan ～たびに; ～たびに menekankan setiap kali suatu pemicu terjadi."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>道<rt>みち</rt></ruby>は、<ruby>冬<rt>ふゆ</rt></ruby>になると<ruby>雪<rt>ゆき</rt></ruby>で<ruby>通<rt>とお</rt></ruby>れないことがあります。",
+            "id": "Pada musim dingin, ada kalanya jalan ini tidak bisa dilewati karena salju."
+          },
+          {
+            "kanji": "<ruby>朝<rt>あさ</rt></ruby>、たまに<ruby>寝過<rt>ねす</rt></ruby>ごすことがあります。",
+            "id": "Kadang-kadang saya bangun kesiangan pada pagi hari."
+          },
+          {
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>珍<rt>めずら</rt></ruby>しい<ruby>魚<rt>さかな</rt></ruby>が<ruby>売<rt>う</rt></ruby>られていることもあります。",
+            "id": "Di toko ini, ada kalanya ikan yang tidak biasa juga dijual."
           }
         ]
       },
@@ -4244,6 +4287,49 @@
           {
             "kanji": "<ruby>前回<rt>ぜんかい</rt></ruby>お<ruby>会<rt>あ</rt></ruby>いした<ruby>際<rt>さい</rt></ruby>に、<ruby>資料<rt>しりょう</rt></ruby>をいただきました。",
             "id": "Pada kesempatan kita bertemu sebelumnya, saya menerima dokumen."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus + ところだった — hampir saja ...; nyaris ... (tetapi tidak terjadi)",
+        "formula": "[Kata Kerja bentuk kamus] + ところだった。<br>Sering diperkuat dengan もう少しで（もうすこしで／sedikit lagi） atau 危うく（あやうく／nyaris; hampir saja）。<br><b>Bentuk sopan:</b> ～ところでした。",
+        "meaning": "hampir saja ...; nyaris ... (kejadian yang hampir terjadi tetapi akhirnya tidak terjadi)",
+        "explanation": "～ところだった digunakan untuk menceritakan kejadian yang nyaris terjadi, tetapi pada akhirnya tidak terjadi atau berhasil dihindari. Pola ini sering digunakan bersama もう少しで atau 危うく. Bentuknya memakai kata kerja bentuk kamus untuk menyebut kejadian yang hampir terjadi; konteks kalimat biasanya menunjukkan mengapa kejadian itu tidak sampai terjadi.",
+        "nuance": "Menekankan hasil alternatif yang hampir menjadi kenyataan, tetapi berhasil dihindari. Sering digunakan untuk menceritakan kejadian nyaris terlambat, salah memilih, lupa membawa sesuatu, atau mengalami kecelakaan.",
+        "memo": "もう少しで電車に乗り遅れるところだった = saya hampir ketinggalan kereta. Peristiwa 'ketinggalan kereta' tidak benar-benar terjadi. Bedakan dari N4 ～ところです yang menunjukkan tahap tindakan saat ini.",
+        "register": "Netral; umum dalam percakapan dan narasi.",
+        "compare": [
+          {
+            "with": "N4 ～ところです",
+            "diff": "V辞書形 + ところです berarti tepat akan mulai melakukan tindakan sekarang. V辞書形 + ところだった menceritakan kejadian lampau yang hampir terjadi tetapi tidak sampai terjadi."
+          },
+          {
+            "with": "N3 ～そうになる",
+            "diff": "Keduanya dapat berarti hampir terjadi. ～ところだった sering menekankan kejadian nyaris yang berhasil dihindari, biasanya dengan もう少しで／危うく; ～そうになる menyoroti keadaan yang sudah mendekati terjadinya suatu peristiwa."
+          }
+        ],
+        "mistakes": [
+          "Untuk makna 'hampir terjadi' ini, gunakan kata kerja bentuk kamus sebelum ところだった.",
+          "Jangan menyamakan ～ところだった dengan ～ところです; yang satu menceritakan kejadian nyaris di masa lalu, sedangkan yang lain menunjukkan tahap tindakan.",
+          "Pastikan konteksnya menunjukkan bahwa kejadian itu tidak benar-benar berlangsung."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>寝坊<rt>ねぼう</rt></ruby>したので、<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れるところだった。",
+            "id": "Karena bangun kesiangan, saya hampir ketinggalan kereta."
+          },
+          {
+            "kanji": "<ruby>危<rt>あや</rt></ruby>うく<ruby>財布<rt>さいふ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れるところでした。",
+            "id": "Saya hampir saja lupa membawa dompet."
+          },
+          {
+            "kanji": "<ruby>信号<rt>しんごう</rt></ruby>に<ruby>気<rt>き</rt></ruby>づかなかったら、<ruby>事故<rt>じこ</rt></ruby>に<ruby>遭<rt>あ</rt></ruby>うところだった。",
+            "id": "Kalau tidak menyadari lampu lalu lintas, saya hampir saja mengalami kecelakaan."
+          },
+          {
+            "kanji": "もう<ruby>少<rt>すこ</rt></ruby>しで<ruby>反対<rt>はんたい</rt></ruby><ruby>方向<rt>ほうこう</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>るところだった。",
+            "id": "Saya hampir naik kereta yang menuju arah berlawanan."
           }
         ]
       },
