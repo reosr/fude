@@ -9833,150 +9833,6 @@
     "bab": 31,
     "vocab": [
       {
-        "kanji": "考えます",
-        "kana": "かんがえます",
-        "romaji": "kangaemasu",
-        "meaning": "memikirkan",
-        "imageQuery": "think",
-        "imageUrl": "https://loremflickr.com/400/300/think"
-      },
-      {
-        "kanji": "決めます",
-        "kana": "きめます",
-        "romaji": "kimemasu",
-        "meaning": "memutuskan",
-        "imageQuery": "decide",
-        "imageUrl": "https://loremflickr.com/400/300/decide"
-      },
-      {
-        "kanji": "続けます",
-        "kana": "つづけます",
-        "romaji": "tsuzukemasu",
-        "meaning": "melanjutkan",
-        "imageQuery": "continue",
-        "imageUrl": "https://loremflickr.com/400/300/continue"
-      },
-      {
-        "kanji": "予定",
-        "kana": "よてい",
-        "romaji": "yotei",
-        "meaning": "rencana",
-        "imageQuery": "plan",
-        "imageUrl": "https://loremflickr.com/400/300/plan"
-      },
-      {
-        "kanji": "夢",
-        "kana": "ゆめ",
-        "romaji": "yume",
-        "meaning": "mimpi",
-        "imageQuery": "dream",
-        "imageUrl": "https://loremflickr.com/400/300/dream"
-      },
-      {
-        "kanji": "目標",
-        "kana": "もくひょう",
-        "romaji": "mokuhyou",
-        "meaning": "target",
-        "imageQuery": "goal",
-        "imageUrl": "https://loremflickr.com/400/300/goal"
-      },
-      {
-        "kanji": "将来",
-        "kana": "しょうらい",
-        "romaji": "shourai",
-        "meaning": "masa depan",
-        "imageQuery": "future",
-        "imageUrl": "https://loremflickr.com/400/300/future"
-      },
-      {
-        "kanji": "留学",
-        "kana": "りゅうがく",
-        "romaji": "ryuugaku",
-        "meaning": "belajar di luar negeri",
-        "imageQuery": "study abroad",
-        "imageUrl": "https://loremflickr.com/400/300/abroad"
-      },
-      {
-        "kanji": "引っ越し",
-        "kana": "ひっこし",
-        "romaji": "hikkoshi",
-        "meaning": "pindah rumah",
-        "imageQuery": "moving",
-        "imageUrl": "https://loremflickr.com/400/300/moving"
-      },
-      {
-        "kanji": "結婚",
-        "kana": "けっこん",
-        "romaji": "kekkon",
-        "meaning": "pernikahan",
-        "imageQuery": "marriage",
-        "imageUrl": "https://loremflickr.com/400/300/marriage"
-      },
-      {
-        "kanji": "就職",
-        "kana": "しゅうしょく",
-        "romaji": "shuushoku",
-        "meaning": "mendapat pekerjaan",
-        "imageQuery": "employment",
-        "imageUrl": "https://loremflickr.com/400/300/employment"
-      },
-      {
-        "kanji": "頑張ります",
-        "kana": "がんばります",
-        "romaji": "ganbarimasu",
-        "meaning": "berusaha keras",
-        "imageQuery": "do best",
-        "imageUrl": "https://loremflickr.com/400/300/effort"
-      },
-      {
-        "kanji": "〜つもりです",
-        "kana": "〜つもりです",
-        "romaji": "~tsumori desu",
-        "meaning": "berniat untuk",
-        "imageQuery": "intend",
-        "imageUrl": "https://loremflickr.com/400/300/intend"
-      },
-      {
-        "kanji": "〜予定です",
-        "kana": "〜よていです",
-        "romaji": "~yotei desu",
-        "meaning": "dijadwalkan",
-        "imageQuery": "schedule",
-        "imageUrl": "https://loremflickr.com/400/300/schedule"
-      },
-      {
-        "kanji": "〜かもしれません",
-        "kana": "〜かもしれません",
-        "romaji": "~kamoshiremasen",
-        "meaning": "mungkin",
-        "imageQuery": "maybe",
-        "imageUrl": "https://loremflickr.com/400/300/maybe"
-      },
-      {
-        "kanji": "申し込みます",
-        "kana": "もうしこみます",
-        "romaji": "moushikomimasu",
-        "meaning": "mendaftar; mengajukan permohonan",
-        "imageQuery": "apply for, enter for",
-        "imageUrl": "https://loremflickr.com/400/300/apply-for-enter-for"
-      },
-      {
-        "kanji": "取ります",
-        "kana": "とります",
-        "romaji": "torimasu",
-        "meaning": "mengambil (misalnya cuti)",
-        "imageQuery": "take [a holiday]",
-        "imageUrl": "https://loremflickr.com/400/300/take-a-holiday"
-      },
-      {
-        "kanji": "お子さん",
-        "kana": "おこさん",
-        "romaji": "okosan",
-        "meaning": "anak orang lain (sebutan sopan)",
-        "imageQuery": "someone else's child",
-        "imageUrl": "https://loremflickr.com/400/300/someone-else-s-child"
-      },
-      {
         "kanji": "見つけます",
         "kana": "みつけます",
         "romaji": "mitsukemasu",
@@ -9991,6 +9847,14 @@
         "meaning": "mengikuti (misalnya ujian)",
         "imageQuery": "take [an examination]",
         "imageUrl": "https://loremflickr.com/400/300/take-an-examination"
+      },
+      {
+        "kanji": "申し込みます",
+        "kana": "もうしこみます",
+        "romaji": "moushikomimasu",
+        "meaning": "mendaftar; mengajukan permohonan",
+        "imageQuery": "apply for, enter for",
+        "imageUrl": "https://loremflickr.com/400/300/apply-for-enter-for"
       },
       {
         "kanji": "休憩します",
@@ -10017,6 +9881,14 @@
         "imageUrl": "https://loremflickr.com/400/300/essay"
       },
       {
+        "kanji": "発表",
+        "kana": "はっぴょう",
+        "romaji": "happyou",
+        "meaning": "presentasi; pengumuman",
+        "imageQuery": "presentation",
+        "imageUrl": "https://loremflickr.com/400/300/presentation"
+      },
+      {
         "kanji": "展覧会",
         "kana": "てんらんかい",
         "romaji": "tenrankai",
@@ -10039,6 +9911,14 @@
         "meaning": "upacara pemakaman",
         "imageQuery": "funeral",
         "imageUrl": "https://loremflickr.com/400/300/funeral"
+      },
+      {
+        "kanji": "式",
+        "kana": "しき",
+        "romaji": "shiki",
+        "meaning": "upacara",
+        "imageQuery": "ceremony",
+        "imageUrl": "https://loremflickr.com/400/300/ceremony"
       },
       {
         "kanji": "本社",
@@ -10073,52 +9953,12 @@
         "imageUrl": "https://loremflickr.com/400/300/graduate-school"
       },
       {
-        "kanji": "動物園",
-        "kana": "どうぶつえん",
-        "romaji": "doubutsuen",
-        "meaning": "kebun binatang",
-        "imageQuery": "zoo",
-        "imageUrl": "https://loremflickr.com/400/300/zoo"
-      },
-      {
-        "kanji": "式",
-        "kana": "しき",
-        "romaji": "shiki",
-        "meaning": "upacara",
-        "imageQuery": "ceremony",
-        "imageUrl": "https://loremflickr.com/400/300/ceremony"
-      },
-      {
-        "kanji": "温泉",
-        "kana": "おんせん",
-        "romaji": "onsen",
-        "meaning": "pemandian air panas",
-        "imageQuery": "hot spring, spa",
-        "imageUrl": "https://loremflickr.com/400/300/hot-spring-spa"
-      },
-      {
-        "kanji": "ずっと",
-        "kana": "ずっと",
-        "romaji": "zutto",
-        "meaning": "terus-menerus; sepanjang waktu",
-        "imageQuery": "all the time",
-        "imageUrl": "https://loremflickr.com/400/300/all-the-time"
-      },
-      {
-        "kanji": "残ります",
-        "kana": "のこります",
-        "romaji": "nokorimasu",
-        "meaning": "tersisa; tetap tinggal",
-        "imageQuery": "remain, be left",
-        "imageUrl": "https://loremflickr.com/400/300/remain-be-left"
-      },
-      {
-        "kanji": "普通の",
-        "kana": "ふつうの",
-        "romaji": "futsuuno",
-        "meaning": "biasa; umum",
-        "imageQuery": "ordinary, common, usual",
-        "imageUrl": "https://loremflickr.com/400/300/ordinary-common-usual"
+        "kanji": "帰り",
+        "kana": "かえり",
+        "romaji": "kaeri",
+        "meaning": "perjalanan pulang; dalam perjalanan kembali",
+        "imageQuery": "way back",
+        "imageUrl": "https://loremflickr.com/400/300/way-back"
       },
       {
         "kanji": "～号",
@@ -10129,12 +9969,44 @@
         "imageUrl": "https://loremflickr.com/400/300/train-number-typhoon-number"
       },
       {
-        "kanji": "発表",
-        "kana": "はっぴょう",
-        "romaji": "happyou",
-        "meaning": "presentasi; pengumuman",
-        "imageQuery": "presentation",
-        "imageUrl": "https://loremflickr.com/400/300/presentation"
+        "kanji": "～の方",
+        "kana": "～のほう",
+        "romaji": "～nohou",
+        "meaning": "arah ~; pihak ~",
+        "imageQuery": "direction of ~",
+        "imageUrl": "https://loremflickr.com/400/300/direction-of"
+      },
+      {
+        "kanji": "目標",
+        "kana": "もくひょう",
+        "romaji": "mokuhyou",
+        "meaning": "target",
+        "imageQuery": "goal",
+        "imageUrl": "https://loremflickr.com/400/300/goal"
+      },
+      {
+        "kanji": "将来",
+        "kana": "しょうらい",
+        "romaji": "shourai",
+        "meaning": "masa depan",
+        "imageQuery": "future",
+        "imageUrl": "https://loremflickr.com/400/300/future"
+      },
+      {
+        "kanji": "留学",
+        "kana": "りゅうがく",
+        "romaji": "ryuugaku",
+        "meaning": "belajar di luar negeri",
+        "imageQuery": "study abroad",
+        "imageUrl": "https://loremflickr.com/400/300/abroad"
+      },
+      {
+        "kanji": "残ります",
+        "kana": "のこります",
+        "romaji": "nokorimasu",
+        "meaning": "tersisa; tetap tinggal",
+        "imageQuery": "remain, be left",
+        "imageUrl": "https://loremflickr.com/400/300/remain-be-left"
       },
       {
         "kanji": "入学試験",
@@ -10145,14 +10017,6 @@
         "imageUrl": "https://loremflickr.com/400/300/entrance-examination"
       },
       {
-        "kanji": "～の方",
-        "kana": "～のほう",
-        "romaji": "～nohou",
-        "meaning": "arah ~; pihak ~",
-        "imageQuery": "direction of ~",
-        "imageUrl": "https://loremflickr.com/400/300/direction-of"
-      },
-      {
         "kanji": "月に",
         "kana": "つきに",
         "romaji": "tsukini",
@@ -10161,12 +10025,52 @@
         "imageUrl": "https://loremflickr.com/400/300/per-month"
       },
       {
-        "kanji": "帰り",
-        "kana": "かえり",
-        "romaji": "kaeri",
-        "meaning": "perjalanan pulang",
-        "imageQuery": "on the way back",
-        "imageUrl": "https://loremflickr.com/400/300/on-the-way-back"
+        "kanji": "卒業します",
+        "kana": "そつぎょうします",
+        "romaji": "sotsugyoushimasu",
+        "meaning": "lulus dari sekolah atau universitas",
+        "imageQuery": "graduate",
+        "imageUrl": "https://loremflickr.com/400/300/graduation"
+      },
+      {
+        "kanji": "映画館",
+        "kana": "えいがかん",
+        "romaji": "eigakan",
+        "meaning": "bioskop; gedung tempat menonton film",
+        "imageQuery": "movie theater",
+        "imageUrl": "https://loremflickr.com/400/300/cinema"
+      },
+      {
+        "kanji": "嫌いな",
+        "kana": "きらいな",
+        "romaji": "kiraina",
+        "meaning": "tidak disukai; tidak menyenangkan",
+        "imageQuery": "dislike",
+        "imageUrl": "https://loremflickr.com/400/300/dislike"
+      },
+      {
+        "kanji": "空",
+        "kana": "そら",
+        "romaji": "sora",
+        "meaning": "langit",
+        "imageQuery": "sky",
+        "imageUrl": "https://loremflickr.com/400/300/sky"
+      },
+      {
+        "kanji": "閉じます",
+        "kana": "とじます",
+        "romaji": "tojimasu",
+        "meaning": "menutup (mata, buku, atau benda yang dapat ditutup)",
+        "imageQuery": "close book",
+        "imageUrl": "https://loremflickr.com/400/300/close-book"
+      },
+      {
+        "kanji": "子供たち",
+        "kana": "こどもたち",
+        "romaji": "kodomotachi",
+        "meaning": "anak-anak",
+        "imageQuery": "children",
+        "imageUrl": "https://loremflickr.com/400/300/children"
       }
     ]
   },
