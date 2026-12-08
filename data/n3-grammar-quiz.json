@@ -5586,13 +5586,13 @@
         "id": "b75-v9",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti membudidayakan tanaman.",
-        "sentence": "米を安定して（ ___ ）するには、水の管理が大切です。",
-        "answer": "栽培",
+        "sentence": "米を安定して（ ___ ）には、水の管理が大切です。",
+        "answer": "栽培する",
         "options": [
-          "栽培",
-          "耕作",
-          "出荷",
-          "養殖"
+          "栽培する",
+          "耕す",
+          "出荷する",
+          "養殖する"
         ],
         "explanation": "栽培する（さいばいする）berarti membudidayakan atau menanam dan merawat tanaman."
       },
@@ -5642,15 +5642,15 @@
         "id": "b75-v13",
         "type": "vocab",
         "question": "Pilih kata yang berarti mengirim hasil produksi untuk dijual.",
-        "sentence": "収穫した野菜は、選別してから市場へ（ ___ ）します。",
-        "answer": "出荷",
+        "sentence": "収穫した野菜は、選別してから市場へ（ ___ ）予定です。",
+        "answer": "出荷する",
         "options": [
-          "出荷",
-          "栽培",
-          "育成",
-          "養殖"
+          "出荷する",
+          "栽培する",
+          "育成する",
+          "養殖する"
         ],
-        "explanation": "出荷する（しゅっかする）berarti mengirim barang hasil produksi ke pasar atau pembeli."
+        "explanation": "出荷する（しゅっかする）berarti mengirim hasil produksi ke pasar atau pembeli untuk dijual atau didistribusikan."
       },
       {
         "id": "b75-v14",
