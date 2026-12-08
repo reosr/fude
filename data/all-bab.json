@@ -4429,53 +4429,33 @@
     "bab": 33,
     "level": "N4",
     "title": "Perintah, Larangan, Izin, dan Makna Ungkapan",
-    "tips": "<b>Perhatian:</b> bentuk perintah dan larangan langsung sangat tegas. Biasanya muncul dalam keadaan darurat, instruksi tertentu, atau tulisan larangan; jangan dipakai sembarangan kepada orang yang perlu dihormati.<br><br>Urutan bahasan mengikuti pelajaran: bentuk perintah/larangan → membaca tulisan → menjelaskan makna → menyampaikan ucapan dan pesan orang lain.",
+    "tips": "Bab 33 berfokus pada: <b>1) bentuk perintah（<ruby>命令形<rt>めいれいけい</rt></ruby>）dan larangan（<ruby>禁止形<rt>きんしけい</rt></ruby></b>; <b>2) 「～」と <ruby>書<rt>か</rt></ruby>いてあります／何と <ruby>読<rt>よ</rt></ruby>みますか</b> untuk membaca tulisan; <b>3) ～という <ruby>意味<rt>いみ</rt></ruby>です</b> untuk menjelaskan makna; <b>4) bentuk biasa + と <ruby>言<rt>い</rt></ruby>っていました</b> untuk melaporkan ucapan; dan <b>5) bentuk biasa + と <ruby>伝<rt>つた</rt></ruby>えていただけませんか</b> untuk meminta seseorang menyampaikan pesan.<br><br><b>Perhatian:</b> bentuk perintah/larangan langsung sangat tegas. Gunakan sesuai konteks seperti instruksi, tanda, atau situasi yang memerlukan arahan singkat; untuk permintaan sehari-hari gunakan bentuk yang lebih sopan.",
     "grammar": [
       {
-        "pattern": "【文型1】V命令形（めいれいけい／bentuk perintah） — Lakukan ...! / ...-lah! (perintah tegas)",
-        "formula": "<b>Kelompok I:</b> ubah bunyi akhir bentuk kamus dari baris う ke baris え: 書く→書け、飲む→飲め、話す→話せ、買う→買え。<br><b>Kelompok II:</b> ganti る menjadi ろ: 食べる→食べろ、見る→見ろ。<br><b>Kelompok III:</b> する→しろ、来る（くる）→来い（こい）。<br><br>Bentuk ini merupakan perubahan dari bentuk kamus, bukan dari bentuk ます. Contoh lain: 行きます→行く→行け。",
-        "meaning": "Lakukan ...! / ...-lah! (perintah tegas)",
-        "explanation": "<b>Fungsi:</b> memberi perintah langsung. Biasanya digunakan dalam keadaan mendesak, instruksi latihan/olahraga, komando, atau hubungan yang sangat akrab/atasan ke bawahan dalam konteks tertentu.<br><br><b>Rumus perubahan:</b><br>1. Pastikan bentuk kamus dan kelompok kata kerja.<br>2. Kelompok I mengubah vokal akhir menjadi bunyi e.<br>3. Kelompok II mengganti る menjadi ろ.<br>4. Kelompok III memiliki bentuk khusus しろ dan 来い.<br><br><b>Kesopanan:</b> bentuk ini terdengar keras. Dalam percakapan biasa, perintah yang lebih aman adalah ～てください atau ungkapan permintaan lain. Jangan menyebut bentuk perintah ini “bentuk sopan”.",
+        "pattern": "【Pola 1】V bentuk 命令形（<ruby>めいれいけい</ruby>） — Lakukan ...! / ...-lah! (perintah tegas)",
+        "formula": "<b>Kelompok I:</b> ambil bentuk kamus, lalu ubah bunyi akhir dari baris う ke baris え。<br>• <ruby>書<rt>か</rt></ruby>く → <ruby>書<rt>か</rt></ruby>け。<br>• <ruby>飲<rt>の</rt></ruby>む → <ruby>飲<rt>の</rt></ruby>め。<br>• <ruby>話<rt>はな</rt></ruby>す → <ruby>話<rt>はな</rt></ruby>せ。<br><br><b>Kelompok II:</b> ganti る menjadi ろ。<br>• <ruby>食<rt>た</rt></ruby>べる → <ruby>食<rt>た</rt></ruby>べろ。<br>• <ruby>見<rt>み</rt></ruby>る → <ruby>見<rt>み</rt></ruby>ろ。<br><br><b>Kelompok III:</b><br>• する → しろ。<br>• <ruby>来<rt>く</rt></ruby>る → <ruby>来<rt>こ</rt></ruby>い。<br><br>Bentuk ini dibuat dari bentuk kamus, bukan bentuk ます.",
+        "meaning": "Perintah langsung yang tegas: lakukan suatu tindakan.",
+        "explanation": "<b>Fungsi:</b> menyampaikan perintah secara langsung. Bentuk ini umum ditemukan dalam instruksi darurat, komando latihan/olahraga, slogan, atau situasi tertentu yang membutuhkan arahan singkat.<br><br><b>Langkah membentuk:</b><br>1. Ubah kata kerja ke bentuk kamus.<br>2. Tentukan kelompok kata kerjanya.<br>3. Kelompok I: ubah bunyi akhir ke baris え.<br>4. Kelompok II: ganti る menjadi ろ.<br>5. Kelompok III: gunakan bentuk khusus しろ dan <ruby>来<rt>こ</rt></ruby>い.<br><br><b>Nuansa:</b> bentuk perintah ini sangat tegas dan dapat terdengar kasar dalam percakapan biasa. Untuk permintaan sehari-hari, bentuk seperti Vてください jauh lebih sesuai. Jangan menggunakannya kepada lawan bicara tanpa mempertimbangkan hubungan dan situasi.",
         "examples": [
           {
             "kanji": "<ruby>危<rt>あぶ</rt></ruby>ない！<ruby>逃<rt>に</rt></ruby>げろ！",
-            "id": "Bahaya! Lari! (Kelompok II: 逃げる → 逃げろ)"
+            "id": "Bahaya! Lari! (逃げる → 逃げろ)"
           },
           {
             "kanji": "<ruby>早<rt>はや</rt></ruby>く <ruby>走<rt>はし</rt></ruby>れ！",
-            "id": "Cepat lari! (Kelompok I: 走る → 走れ)"
+            "id": "Cepat lari! (走る → 走れ)"
           },
           {
             "kanji": "<ruby>前<rt>まえ</rt></ruby>を <ruby>見<rt>み</rt></ruby>ろ！",
-            "id": "Lihat ke depan! (Kelompok II: 見る → 見ろ)"
-          },
-          {
-            "kanji": "<ruby>大<rt>おお</rt></ruby>きな <ruby>声<rt>こえ</rt></ruby>で <ruby>話<rt>はな</rt></ruby>せ！",
-            "id": "Bicaralah dengan suara keras! (Kelompok I: 話す → 話せ)"
-          },
-          {
-            "kanji": "<ruby>今<rt>いま</rt></ruby>すぐ <ruby>来<rt>こ</rt></ruby>い！",
-            "id": "Datanglah sekarang juga! (Kelompok III: 来る → 来い)"
-          },
-          {
-            "kanji": "<ruby>宿題<rt>しゅくだい</rt></ruby>を <ruby>出<rt>だ</rt></ruby>せ！",
-            "id": "Serahkan PR! (Kelompok I: 出す → 出せ)"
-          },
-          {
-            "kanji": "もっと <ruby>勉強<rt>べんきょう</rt></ruby>しろ！",
-            "id": "Belajarlah lebih giat! (Kelompok III: する → しろ)"
-          },
-          {
-            "kanji": "<ruby>急<rt>いそ</rt></ruby>げ！バスが <ruby>出<rt>で</rt></ruby>るぞ。",
-            "id": "Cepatlah! Bus akan berangkat. (Kelompok I: 急ぐ → 急げ)"
+            "id": "Lihat ke depan! (見る → 見ろ)"
           }
         ]
       },
       {
-        "pattern": "【文型2】V辞書形 + な（bentuk larangan） — Jangan ...! (larangan tegas)",
-        "formula": "Kata kerja bentuk kamus + な。<br><br>Contoh perubahan: 入ります → 入る + な → 入るな; 食べます → 食べる + な → 食べるな; します → する + な → するな。<br>Jangan mengubahnya menjadi bentuk ない + な. Pola larangan langsung ini memakai bentuk kamus.",
-        "meaning": "Jangan ...! (larangan tegas)",
-        "explanation": "<b>Fungsi:</b> melarang seseorang melakukan tindakan secara langsung dan tegas. Sering ditemukan pada papan larangan, peringatan keselamatan, komando, atau percakapan emosional.<br><br><b>Cara membentuk:</b> ambil bentuk kamus kata kerja apa pun, lalu tambahkan な. Aturan ini tidak dibedakan menurut kelompok kata kerja.<br><br><b>Jangan tertukar:</b> 入るな = jangan masuk (larangan tegas); 入らないでください = mohon jangan masuk (permintaan lebih sopan).",
+        "pattern": "【Pola 2】V bentuk kamus + な — Jangan ...! (larangan tegas)",
+        "formula": "<b>Kata kerja bentuk kamus + な。</b><br><br>• <ruby>入<rt>はい</rt></ruby>ります → <ruby>入<rt>はい</rt></ruby>る + な → <ruby>入<rt>はい</rt></ruby>るな。<br>• <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べる + な → <ruby>食<rt>た</rt></ruby>べるな。<br>• します → する + な → するな。<br><br>Aturan ini berlaku untuk semua kelompok kata kerja. Jangan menggunakan bentuk ない sebelum な.",
+        "meaning": "Larangan langsung dan tegas agar seseorang tidak melakukan suatu tindakan.",
+        "explanation": "<b>Fungsi:</b> melarang seseorang melakukan tindakan secara langsung. Bentuk ini sering terlihat pada papan larangan, peringatan, komando, dan ungkapan tegas.<br><br><b>Cara membentuk:</b> gunakan bentuk kamus kata kerja, kemudian tambahkan な. Tidak perlu mengubah bentuk kata kerja menurut kelompoknya setelah menjadi bentuk kamus.<br><br><b>Bedakan tingkat kesopanan:</b> <ruby>入<rt>はい</rt></ruby>るな berarti “jangan masuk” dengan nada tegas. <ruby>入<rt>はい</rt></ruby>らないでください berarti “mohon jangan masuk” dan jauh lebih sopan untuk permintaan biasa.",
         "examples": [
           {
             "kanji": "ここに <ruby>入<rt>はい</rt></ruby>るな。",
@@ -4488,34 +4468,18 @@
           {
             "kanji": "<ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>るな。",
             "id": "Jangan mengambil foto."
-          },
-          {
-            "kanji": "ここで <ruby>泳<rt>およ</rt></ruby>ぐな。",
-            "id": "Jangan berenang di sini."
-          },
-          {
-            "kanji": "<ruby>心配<rt>しんぱい</rt></ruby>するな。",
-            "id": "Jangan khawatir. (nada akrab/tegas)"
-          },
-          {
-            "kanji": "<ruby>諦<rt>あきら</rt></ruby>めるな。",
-            "id": "Jangan menyerah."
-          },
-          {
-            "kanji": "この <ruby>機械<rt>きかい</rt></ruby>を <ruby>使<rt>つか</rt></ruby>うな。",
-            "id": "Jangan gunakan mesin ini."
           }
         ]
       },
       {
-        "pattern": "【文型3】「～」と 書いてあります／何と 読みますか — Tertulis “...” / dibaca “...”",
-        "formula": "Isi tulisan + と + 書いてあります。<br>Kata/kanji + は + 何と + 読みますか。<br>Jawaban: [bacaan] + と + 読みます。<br><br>と menandai isi yang tertulis atau bacaan yang disebutkan.",
-        "meaning": "Tertulis “...” / dibaca “...”",
-        "explanation": "<b>と書いてあります:</b> dipakai untuk memberitahukan isi tulisan yang terlihat pada papan, label, dokumen, dan sebagainya. Bentuk ～てあります menyoroti keadaan tulisan yang sudah dituliskan dan masih ada.<br><br><b>何と読みますか／～と読みます:</b> menanyakan atau menyebut cara membaca kanji, nama, maupun kata tertulis. 何と dibaca なんと pada pertanyaan ini.<br><br>Perbedaan: 書いてあります menjawab “apa yang tertulis”; 読みます menjawab “bagaimana cara membacanya”.",
+        "pattern": "【Pola 3】「～」と書いてあります／何と読みますか — Tertulis “...” / dibaca “...”",
+        "formula": "<b>Menanyakan atau menjelaskan isi tulisan:</b><br>「isi tulisan」 + と + <ruby>書<rt>か</rt></ruby>いてあります。<br><br><b>Menanyakan bacaan:</b><br>[Kanji/kata] + は + <ruby>何<rt>なん</rt></ruby>と <ruby>読<rt>よ</rt></ruby>みますか。<br><b>Menjawab:</b> 「[bacaan]」と <ruby>読<rt>よ</rt></ruby>みます。<br><br>と menandai isi yang tertulis atau bacaan yang disebutkan.",
+        "meaning": "Menanyakan apa yang tertulis atau bagaimana cara membaca suatu tulisan.",
+        "explanation": "<b>～と書いてあります:</b> digunakan untuk menyebutkan isi tulisan yang terlihat pada papan petunjuk, label, dokumen, atau tanda. Bentuk てあります menunjukkan bahwa tulisan sudah ditulis dan masih dapat dibaca sekarang.<br><br><b>何と読みますか:</b> digunakan untuk bertanya bagaimana cara membaca kanji atau kata tertulis. Jawaban menyebutkan bacaannya, lalu diikuti と読みます.<br><br><b>Perbedaan:</b> 書いてあります menjawab “apa yang tertulis?”, sedangkan 何と読みますか menanyakan “bagaimana cara membacanya?”.",
         "examples": [
           {
-            "kanji": "ここに「<ruby>禁煙<rt>きんえん</rt></ruby>」と <ruby>書<rt>か</rt></ruby>いて あります。",
-            "id": "Di sini tertulis “dilarang merokok”."
+            "kanji": "ここに「<ruby>非常口<rt>ひじょうぐち</rt></ruby>」と <ruby>書<rt>か</rt></ruby>いてあります。",
+            "id": "Di sini tertulis “pintu darurat”."
           },
           {
             "kanji": "この <ruby>漢字<rt>かんじ</rt></ruby>は <ruby>何<rt>なん</rt></ruby>と <ruby>読<rt>よ</rt></ruby>みますか。",
@@ -4524,26 +4488,14 @@
           {
             "kanji": "「<ruby>入口<rt>いりぐち</rt></ruby>」と <ruby>読<rt>よ</rt></ruby>みます。",
             "id": "Dibaca “iriguchi” (pintu masuk)."
-          },
-          {
-            "kanji": "ドアに「<ruby>押<rt>お</rt></ruby>す」と <ruby>書<rt>か</rt></ruby>いて あります。",
-            "id": "Di pintu tertulis “dorong”."
-          },
-          {
-            "kanji": "この <ruby>名前<rt>なまえ</rt></ruby>は「さとう」と <ruby>読<rt>よ</rt></ruby>みます。",
-            "id": "Nama ini dibaca “Satō”."
-          },
-          {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>に「<ruby>駐車禁止<rt>ちゅうしゃきんし</rt></ruby>」と <ruby>書<rt>か</rt></ruby>いて あります。",
-            "id": "Di depan stasiun tertulis “dilarang parkir”."
           }
         ]
       },
       {
-        "pattern": "【文型4】N／kalimat + という意味です — Artinya ... / berarti ...",
-        "formula": "Kata/ungkapan/tanda + は + [penjelasan] + という意味です。<br>Untuk bertanya: これは／この言葉は + どういう意味ですか。<br>Untuk menyebut arti larangan: 「～な」+ という意味です。",
-        "meaning": "Artinya ... / berarti ...",
-        "explanation": "<b>Fungsi:</b> menjelaskan makna suatu kata, tanda, kalimat, atau ungkapan. Bagian sebelum という menyebut isi yang dijelaskan; 意味 berarti “arti/makna”.<br><br><b>どういう意味ですか:</b> pertanyaan yang umum untuk menanyakan maksud suatu kata atau tanda. Jawab dengan penjelasan maknanya; bila kalimat yang menjelaskan dikutip, tandai dengan と／という.<br><br>Jangan tertukar dengan と書いてあります: yang satu menjelaskan makna, yang lain menyebutkan teks yang terlihat.",
+        "pattern": "【Pola 4】N／ungkapan + という意味です — Artinya ... / berarti ...",
+        "formula": "<b>Menjelaskan arti:</b><br>[Kata/tanda/ungkapan] + は + [penjelasan] + という <ruby>意味<rt>いみ</rt></ruby>です。<br><br><b>Menanyakan arti:</b><br>これは／この <ruby>言葉<rt>ことば</rt></ruby>は + どういう <ruby>意味<rt>いみ</rt></ruby>ですか。<br><br>Untuk menjelaskan larangan, pola 「～な」という意味です dapat digunakan.",
+        "meaning": "Menanyakan atau menjelaskan makna suatu kata, tanda, atau ungkapan.",
+        "explanation": "<b>Fungsi:</b> menjelaskan arti suatu kata, simbol, rambu, atau kalimat. という menghubungkan hal yang sedang dijelaskan dengan penjelasan maknanya; 意味 berarti “arti” atau “makna”.<br><br><b>どういう意味ですか:</b> pertanyaan umum untuk menanyakan apa arti atau maksud suatu kata/tanda. Jawaban dapat menyebutkan penjelasan dalam kalimat biasa.<br><br><b>Bedakan dengan pola sebelumnya:</b> と書いてあります menjelaskan teks yang terlihat, sedangkan という意味です menjelaskan arti dari teks tersebut.",
         "examples": [
           {
             "kanji": "この <ruby>標識<rt>ひょうしき</rt></ruby>は「<ruby>駐車禁止<rt>ちゅうしゃきんし</rt></ruby>」という <ruby>意味<rt>いみ</rt></ruby>です。",
@@ -4556,26 +4508,14 @@
           {
             "kanji": "この <ruby>言葉<rt>ことば</rt></ruby>は どういう <ruby>意味<rt>いみ</rt></ruby>ですか。",
             "id": "Apa arti kata ini?"
-          },
-          {
-            "kanji": "「<ruby>禁煙<rt>きんえん</rt></ruby>」は たばこを <ruby>吸<rt>す</rt></ruby>ってはいけないという <ruby>意味<rt>いみ</rt></ruby>です。",
-            "id": "“Kin’en” berarti tidak boleh merokok."
-          },
-          {
-            "kanji": "「<ruby>非常口<rt>ひじょうぐち</rt></ruby>」は <ruby>緊急<rt>きんきゅう</rt></ruby>の ときに <ruby>使<rt>つか</rt></ruby>う <ruby>出口<rt>でぐち</rt></ruby>という <ruby>意味<rt>いみ</rt></ruby>です。",
-            "id": "“Hijōguchi” berarti pintu keluar yang digunakan saat keadaan darurat."
-          },
-          {
-            "kanji": "「<ruby>休業<rt>きゅうぎょう</rt></ruby>」は <ruby>店<rt>みせ</rt></ruby>が <ruby>休<rt>やす</rt></ruby>みだという <ruby>意味<rt>いみ</rt></ruby>です。",
-            "id": "“Kyūgyō” berarti toko sedang tutup/libur."
           }
         ]
       },
       {
-        "pattern": "【文型5】普通形 + と言っていました／と伝えていただけませんか — Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?",
-        "formula": "Melaporkan ucapan: [orang] + は + [isi ucapan bentuk biasa] + と + 言っていました。<br>Meminta tolong menyampaikan pesan: [penerima pesan] + に + [isi pesan bentuk biasa] + と + 伝えていただけませんか。<br><br>Untuk kata benda/な-adjektiva dalam kutipan tidak langsung, gunakan bentuk biasa yang sesuai, misalnya 休みだと言っていました／便利だと言っていました.",
-        "meaning": "Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?",
-        "explanation": "<b>と言っていました:</b> melaporkan ucapan orang lain yang pernah didengar. Isi yang dilaporkan diletakkan sebelum と dalam bentuk biasa. Kata いました menunjukkan bahwa pembicara sedang melaporkan ucapan tersebut.<br><br><b>と伝えていただけませんか:</b> permintaan sopan agar lawan bicara menyampaikan pesan kepada orang ketiga. Penerima pesan ditandai に; isi pesan ditandai と.<br><br><b>Langkah:</b><br>1. Tentukan siapa yang berbicara atau siapa penerima pesan.<br>2. Bentuk isi ucapan/pesan sebagai kalimat biasa.<br>3. Tambahkan と言っていました atau と伝えていただけませんか sesuai tujuan.",
+        "pattern": "【Pola 5】Bentuk biasa + と言っていました — Mengatakan bahwa ...",
+        "formula": "[Orang] + は + [isi ucapan dalam bentuk biasa] + と + <ruby>言<rt>い</rt></ruby>っていました。<br><br>• Kata kerja: <ruby>休<rt>やす</rt></ruby>むと <ruby>言<rt>い</rt></ruby>っていました。<br>• い-adjektiva: <ruby>難<rt>むずか</rt></ruby>しいと <ruby>言<rt>い</rt></ruby>っていました。<br>• な-adjektiva/kata benda positif nonlampau: <ruby>元気<rt>げんき</rt></ruby>だと／<ruby>休<rt>やす</rt></ruby>みだと <ruby>言<rt>い</rt></ruby>っていました。",
+        "meaning": "Melaporkan ucapan atau informasi yang pernah disampaikan orang lain.",
+        "explanation": "Pola ini digunakan untuk melaporkan apa yang pernah dikatakan seseorang. Isi ucapan diletakkan sebelum と dalam bentuk biasa, lalu diikuti と言っていました.<br><br><b>Langkah menyusun:</b><br>1. Tentukan siapa yang mengucapkan informasi.<br>2. Susun isi ucapannya sebagai kalimat biasa.<br>3. Tambahkan と言っていました setelah isi ucapan.<br><br><b>Perhatikan:</b> bentuk kata kerja, adjektiva, atau kata benda dalam kutipan harus mengikuti bentuk biasa. Untuk na-adjektiva dan kata benda positif nonlampau, gunakan だ sebelum と, misalnya 元気だと言っていました／休みだと言っていました.",
         "examples": [
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>明日<rt>あした</rt></ruby> <ruby>休<rt>やす</rt></ruby>むと <ruby>言<rt>い</rt></ruby>っていました。",
@@ -4583,51 +4523,31 @@
           },
           {
             "kanji": "<ruby>山田<rt>やまだ</rt></ruby>さんは <ruby>来週<rt>らいしゅう</rt></ruby> <ruby>大阪<rt>おおさか</rt></ruby>へ <ruby>出張<rt>しゅっちょう</rt></ruby>すると <ruby>言<rt>い</rt></ruby>っていました。",
-            "id": "Yamada mengatakan bahwa minggu depan dia akan dinas ke Osaka."
+            "id": "Yamada mengatakan bahwa minggu depan dia akan melakukan perjalanan dinas ke Osaka."
           },
           {
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は <ruby>試験<rt>しけん</rt></ruby>は <ruby>難<rt>むずか</rt></ruby>しいと <ruby>言<rt>い</rt></ruby>っていました。",
             "id": "Guru mengatakan bahwa ujiannya sulit."
-          },
-          {
-            "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>今日<rt>きょう</rt></ruby>は <ruby>忙<rt>いそが</rt></ruby>しいと <ruby>言<rt>い</rt></ruby>っていました。",
-            "id": "Ibu mengatakan bahwa hari ini beliau sibuk."
-          },
-          {
-            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんに、<ruby>十分<rt>じゅっぷん</rt></ruby>ほど <ruby>遅<rt>おく</rt></ruby>れると <ruby>伝<rt>つた</rt></ruby>えて いただけませんか。",
-            "id": "Bisakah Anda menyampaikan kepada Tanaka bahwa saya akan terlambat sekitar sepuluh menit?"
-          },
-          {
-            "kanji": "<ruby>部長<rt>ぶちょう</rt></ruby>に、<ruby>会議<rt>かいぎ</rt></ruby>に <ruby>出席<rt>しゅっせき</rt></ruby>できないと <ruby>伝<rt>つた</rt></ruby>えて いただけませんか。",
-            "id": "Bisakah Anda menyampaikan kepada kepala bagian bahwa saya tidak bisa menghadiri rapat?"
-          },
-          {
-            "kanji": "<ruby>鈴木<rt>すずき</rt></ruby>さんは <ruby>来月<rt>らいげつ</rt></ruby> <ruby>結婚<rt>けっこん</rt></ruby>すると <ruby>言<rt>い</rt></ruby>っていました。",
-            "id": "Suzuki mengatakan bahwa bulan depan dia akan menikah."
           }
         ]
       },
       {
-        "pattern": "Vても／Nでも + かまわない — tidak masalah kalau ...; Vなくても + かまわない — tidak perlu ...",
-        "formula": "Melakukan sesuatu diperbolehkan: [Kata Kerja bentuk-て] + もかまわない。<br>Kata benda diperbolehkan: [Kata Benda] + でもかまわない。<br>Tidak melakukan sesuatu juga diperbolehkan: [Kata Kerja bentuk-ない] + なくてもかまわない。",
-        "meaning": "tidak masalah kalau ...; boleh ...; tidak perlu ...",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa suatu tindakan atau pilihan dapat diterima dan tidak menimbulkan masalah. Bentuk なくてもかまわない berarti tindakan tersebut tidak wajib dilakukan.<br><br><b>Nuansa:</b> terdengar sedikit lebih formal daripada てもいい. Pola ini menyatakan izin atau kelonggaran, bukan kewajiban.",
+        "pattern": "【Pola 6】Bentuk biasa + と伝えていただけませんか — Bisakah Anda menyampaikan bahwa ...?",
+        "formula": "[Penerima pesan] + に + [isi pesan dalam bentuk biasa] + と + <ruby>伝<rt>つた</rt></ruby>えていただけませんか。<br><br>Contoh bentuk biasa:<br>• <ruby>休<rt>やす</rt></ruby>みます → <ruby>休<rt>やす</rt></ruby>むと <ruby>伝<rt>つた</rt></ruby>えていただけませんか。<br>• <ruby>遅<rt>おく</rt></ruby>れます → <ruby>遅<rt>おく</rt></ruby>れると <ruby>伝<rt>つた</rt></ruby>えていただけませんか。",
+        "meaning": "Meminta bantuan secara sopan agar seseorang menyampaikan pesan kepada orang lain.",
+        "explanation": "Pola ini digunakan ketika pembicara ingin meminta lawan bicara menyampaikan suatu pesan kepada orang ketiga. Orang yang menjadi penerima pesan ditandai dengan に, sedangkan isi pesan disusun dalam bentuk biasa dan ditandai dengan と.<br><br><b>Langkah menyusun:</b><br>1. Tentukan kepada siapa pesan harus disampaikan.<br>2. Susun isi pesan dalam bentuk biasa.<br>3. Tambahkan と伝えていただけませんか sebagai permintaan yang sopan.<br><br><b>Perbedaan dengan pola 5:</b> と言っていました melaporkan ucapan yang sudah disampaikan seseorang; と伝えていただけませんか meminta lawan bicara meneruskan pesan.",
         "examples": [
           {
-            "kanji": "ここに <ruby>座<rt>すわ</rt></ruby>ってもかまいません。",
-            "id": "Tidak masalah kalau duduk di sini."
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に <ruby>明日<rt>あした</rt></ruby> <ruby>休<rt>やす</rt></ruby>むと <ruby>伝<rt>つた</rt></ruby>えていただけませんか。",
+            "id": "Bisakah Anda menyampaikan kepada guru bahwa besok saya libur?"
           },
           {
-            "kanji": "<ruby>明日<rt>あした</rt></ruby> <ruby>来<rt>こ</rt></ruby>てもかまいません。",
-            "id": "Tidak masalah kalau datang besok."
+            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんに <ruby>会議<rt>かいぎ</rt></ruby>は <ruby>三時<rt>さんじ</rt></ruby>に <ruby>始<rt>はじ</rt></ruby>まると <ruby>伝<rt>つた</rt></ruby>えていただけませんか。",
+            "id": "Bisakah Anda menyampaikan kepada Tanaka bahwa rapat dimulai pukul tiga?"
           },
           {
-            "kanji": "<ruby>全部<rt>ぜんぶ</rt></ruby> <ruby>食<rt>た</rt></ruby>べなくてもかまいません。",
-            "id": "Tidak perlu menghabiskan semuanya."
-          },
-          {
-            "kanji": "お<ruby>金<rt>かね</rt></ruby>は <ruby>現金<rt>げんきん</rt></ruby>でもカードでもかまいません。",
-            "id": "Pembayarannya boleh dengan uang tunai ataupun kartu."
+            "kanji": "<ruby>母<rt>はは</rt></ruby>に <ruby>少<rt>すこ</rt></ruby>し <ruby>遅<rt>おく</rt></ruby>れると <ruby>伝<rt>つた</rt></ruby>えていただけませんか。",
+            "id": "Bisakah Anda memberi tahu ibu bahwa saya akan sedikit terlambat?"
           }
         ]
       }
