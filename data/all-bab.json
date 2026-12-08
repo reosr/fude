@@ -4231,85 +4231,53 @@
     "bab": 31,
     "level": "N4",
     "title": "Niat, Keputusan, Rencana, dan Ajakan",
-    "tips": "<b>Urutan materi inti pelajaran:</b><br>1) Bentuk volisional (～よう／～おう) untuk ajakan atau keputusan spontan; 2) bentuk volisional + と思っています untuk niat yang sudah dipikirkan; 3) まだ + Vていません untuk sesuatu yang belum dilakukan; 4) V kamus／Vない + つもりです untuk niat pribadi; 5) V kamus／Nの + 予定です untuk jadwal atau rencana yang telah ditetapkan.<br>Ungkapan V意向形 + か dari JSON awal dipertahankan sebagai ungkapan pendukung untuk mengajukan usul atau tawaran secara akrab.<br><br><b>Jangan tertukar:</b> つもりです lebih menonjolkan niat orang, sedangkan 予定です dapat merujuk jadwal yang sudah ditentukan oleh orang lain, organisasi, atau agenda.",
+    "tips": "Urutan materi inti Bab 31 mengikuti pelajaran Minna no Nihongo: <b>1) bentuk volisional（意向形・いこうけい）</b> untuk ajakan akrab atau keputusan spontan; <b>2) bentuk volisional + と思っています</b> untuk niat yang sudah dipikirkan; <b>3) まだ + Vていません</b> untuk tindakan yang belum dilakukan; <b>4) V bentuk kamus／Vない + つもりです</b> untuk maksud pribadi; dan <b>5) V bentuk kamus／Nの + 予定です</b> untuk jadwal atau rencana yang telah ditetapkan.<br><br><b>Perbedaan penting:</b> つもりです menekankan niat pribadi, sedangkan 予定です menekankan rencana atau jadwal yang telah diatur. Ungkapan bentuk volisional + か dapat dipahami sebagai variasi percakapan untuk mengajukan usul atau tawaran, bukan pola inti tambahan.",
     "grammar": [
       {
-        "pattern": "【文型1】V意向形（いこうけい／bentuk volisional） — Ayo ...! / Mari ...! / Saya akan ... (keputusan spontan)",
-        "formula": "<b>Kelompok I:</b> dari bentuk ます, ubah bunyi sebelum ます dari baris い ke baris お, lalu tambahkan う。<br>例: 書きます → 書こう、飲みます → 飲もう、買います → 買おう、話します → 話そう。<br><br><b>Kelompok II:</b> hilangkan ます, lalu tambahkan よう。<br>食べます → 食べよう、見ます → 見よう。<br><br><b>Kelompok III:</b> します → しよう、来ます（きます）→ 来よう（こよう）。<br><br><b>Pemakaian:</b> dapat berdiri sendiri untuk mengajak teman/kelompok secara akrab (“Ayo ...”) atau menyatakan keputusan spontan (“Saya akan ...”). Bentuk ini bukan bentuk sopan; bentuk sopan yang sepadan antara lain ～ましょう。",
-        "meaning": "Ayo ...! / Mari ...! / Saya akan ... (keputusan spontan)",
-        "explanation": "<b>Fungsi 1 — ajakan akrab:</b> pembicara mengajak lawan bicara melakukan sesuatu bersama. Biasanya digunakan kepada teman, keluarga, atau orang yang sudah akrab.<br><br><b>Fungsi 2 — keputusan saat berbicara:</b> pembicara memutuskan tindakan pada saat itu, misalnya “Saya akan pulang sekarang.” Dalam fungsi ini subjek sering dihilangkan karena sudah jelas dari konteks.<br><br><b>Cara membentuknya:</b><br>1. Kenali kelompok kata kerja (I, II, atau III).<br>2. Ubah pangkal ます sesuai kelompoknya menggunakan rumus di atas.<br>3. Gunakan sebagai predikat akhir kalimat. Jangan menambahkan ます setelah bentuk volisional.<br><br><b>Nuansa:</b> ～よう／～おう lebih akrab dan langsung daripada ～ましょう. Untuk menyarankan sesuatu dengan sopan, gunakan bentuk sopan yang sudah dipelajari.",
+        "pattern": "【文型1】V意向形（いこうけい／bentuk volisional） — Ayo ...! / Mari ...! / Saya akan ...",
+        "formula": "<b>Kelompok I:</b> ubah bunyi akhir bentuk ます dari baris い ke baris お, lalu tambahkan う。<br>• <ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>こう<br>• <ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>もう<br>• <ruby>買<rt>か</rt></ruby>います → <ruby>買<rt>か</rt></ruby>おう<br><br><b>Kelompok II:</b> hilangkan ます, lalu tambahkan よう。<br>• <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べよう<br>• <ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby>よう<br><br><b>Kelompok III:</b><br>• します → しよう<br>• <ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>こ</rt></ruby>よう<br><br>Bentuk volisional dapat berdiri sendiri untuk mengajak secara akrab atau menyampaikan keputusan spontan. Jangan tambahkan ます setelah bentuk ini.",
+        "meaning": "Ayo ...! / Mari ...! / Saya akan ... (keputusan yang dibuat saat berbicara)",
+        "explanation": "<b>Fungsi 1 — ajakan akrab:</b> digunakan untuk mengajak teman, keluarga, atau orang yang sudah akrab melakukan sesuatu bersama. Nuansanya lebih santai daripada ～ましょう.<br><br><b>Fungsi 2 — keputusan spontan:</b> pembicara memutuskan suatu tindakan pada saat berbicara. Misalnya, 行こう dapat berarti “Ayo pergi” atau “Saya akan pergi”, bergantung konteks.<br><br><b>Cara membentuk:</b> tentukan kelompok kata kerja, ubah bentuk ます sesuai rumus, lalu gunakan bentuk volisional sebagai predikat akhir kalimat.<br><br><b>Ungkapan tambahan:</b> bentuk volisional + か dapat dipakai dalam percakapan akrab untuk mengajukan usul atau tawaran, misalnya 帰ろうか (bagaimana kalau kita pulang?) atau 手伝おうか (perlukah saya membantu?). Ini merupakan variasi percakapan, bukan pola inti terpisah.",
         "examples": [
           {
             "kanji": "いっしょに <ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べよう。",
-            "id": "Ayo kita makan siang bersama. (Kelompok II: 食べます → 食べよう)"
+            "id": "Ayo kita makan siang bersama."
           },
           {
             "kanji": "<ruby>少<rt>すこ</rt></ruby>し <ruby>休<rt>やす</rt></ruby>もう。",
-            "id": "Ayo kita istirahat sebentar. (Kelompok I: 休みます → 休もう)"
+            "id": "Ayo kita istirahat sebentar."
           },
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>まで <ruby>歩<rt>ある</rt></ruby>こう。",
-            "id": "Ayo kita berjalan sampai stasiun. (Kelompok I: 歩きます → 歩こう)"
-          },
-          {
-            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は わたしが <ruby>料理<rt>りょうり</rt></ruby>しよう。",
-            "id": "Hari ini biar saya yang memasak. (Kelompok III: します → しよう)"
-          },
-          {
-            "kanji": "もう <ruby>遅<rt>おそ</rt></ruby>いですから、<ruby>帰<rt>かえ</rt></ruby>ろう。",
-            "id": "Karena sudah larut, ayo kita pulang. (Kelompok I: 帰ります → 帰ろう)"
-          },
-          {
-            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>、また ここへ <ruby>来<rt>こ</rt></ruby>よう。",
-            "id": "Minggu depan, ayo datang lagi ke sini. (Kelompok III: 来ます → 来よう)"
-          },
-          {
-            "kanji": "<ruby>窓<rt>まど</rt></ruby>を <ruby>開<rt>あ</rt></ruby>けよう。",
-            "id": "Ayo kita buka jendelanya. (Kelompok II: 開けます → 開けよう)"
-          },
-          {
-            "kanji": "わたしは <ruby>先<rt>さき</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>ろう。",
-            "id": "Saya akan pulang lebih dahulu. (keputusan pembicara)"
+            "id": "Ayo kita berjalan sampai stasiun."
           }
         ]
       },
       {
-        "pattern": "【文型2】V意向形 + と 思っています — Sedang berniat/berencana untuk V",
-        "formula": "Kata kerja bentuk volisional（～よう／～おう）+ と + 思っています。<br>Contoh perubahan: 日本へ行きます → 日本へ行こうと思っています; 留学します → 留学しようと思っています。<br>Jika rencana sudah berupa niat untuk tidak melakukan sesuatu, ungkapkan dengan Vない + つもりです, bukan menambahkan と思っています secara sembarang.",
-        "meaning": "Sedang berniat/berencana untuk V",
-        "explanation": "<b>Fungsi:</b> menyampaikan niat atau rencana yang sudah ada dalam pikiran pembicara. Bentuk 思っています menunjukkan bahwa pemikiran atau niat tersebut telah berlangsung sebelum saat berbicara.<br><br><b>Cara menyusun:</b><br>1. Ambil kata kerja bentuk ます.<br>2. Ubah menjadi bentuk volisional sesuai kelompok kata kerja.<br>3. Tambahkan と 思っています.<br><br><b>Perbedaan dengan つもりです:</b> kedua pola dapat menyatakan niat. と思っています menyoroti niat yang sedang dipikirkan/direncanakan, sedangkan つもりです menyatakan keputusan atau maksud pribadi dengan lebih langsung. Jangan menganggap satu selalu “pasti” dan yang lain selalu “belum pasti”; kekuatan niat tetap bergantung konteks.",
+        "pattern": "【文型2】V意向形 + と 思っています — Sudah berniat / sedang merencanakan untuk V",
+        "formula": "<b>Kata kerja bentuk volisional + と + 思っています。</b><br><br>• <ruby>日本<rt>にほん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます → <ruby>日本<rt>にほん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>こうと <ruby>思<rt>おも</rt></ruby>っています。<br>• <ruby>留学<rt>りゅうがく</rt></ruby>します → <ruby>留学<rt>りゅうがく</rt></ruby>しようと <ruby>思<rt>おも</rt></ruby>っています。",
+        "meaning": "Sudah berniat atau sedang merencanakan untuk melakukan sesuatu",
+        "explanation": "Pola ini menyatakan niat yang sudah dipikirkan sebelum saat berbicara dan masih menjadi rencana pembicara. Bentuk volisional menyatakan tindakan yang ingin dilakukan, sedangkan と思っています menunjukkan bahwa niat tersebut sudah ada dan masih dipertahankan.<br><br><b>Perbedaan:</b> と思います dapat menyampaikan pikiran atau keputusan yang muncul saat berbicara; と思っています lebih menonjolkan pikiran atau niat yang sudah berlangsung sebelumnya. Bandingkan juga dengan つもりです, yang menyatakan maksud pribadi dengan lebih langsung.",
         "examples": [
           {
             "kanji": "<ruby>来年<rt>らいねん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>へ <ruby>留学<rt>りゅうがく</rt></ruby>しようと <ruby>思<rt>おも</rt></ruby>っています。",
-            "id": "Saya sedang berencana belajar di Jepang tahun depan. (する → しよう)"
+            "id": "Saya sedang berencana belajar di Jepang tahun depan."
           },
           {
             "kanji": "<ruby>将来<rt>しょうらい</rt></ruby>、<ruby>自分<rt>じぶん</rt></ruby>の <ruby>会社<rt>かいしゃ</rt></ruby>を <ruby>作<rt>つく</rt></ruby>ろうと <ruby>思<rt>おも</rt></ruby>っています。",
-            "id": "Saya berniat mendirikan perusahaan sendiri pada masa depan. (作ります → 作ろう)"
+            "id": "Saya berniat mendirikan perusahaan sendiri pada masa depan."
           },
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>を もっと <ruby>勉強<rt>べんきょう</rt></ruby>しようと <ruby>思<rt>おも</rt></ruby>っています。",
             "id": "Saya sedang berencana belajar bahasa Jepang lebih giat."
-          },
-          {
-            "kanji": "<ruby>来月<rt>らいげつ</rt></ruby>から <ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>走<rt>はし</rt></ruby>ろうと <ruby>思<rt>おも</rt></ruby>っています。",
-            "id": "Saya berniat mulai berlari setiap pagi bulan depan."
-          },
-          {
-            "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>は <ruby>部屋<rt>へや</rt></ruby>を <ruby>片<rt>かた</rt></ruby>づけようと <ruby>思<rt>おも</rt></ruby>っています。",
-            "id": "Saya berencana membereskan kamar pada akhir pekan."
-          },
-          {
-            "kanji": "<ruby>来年<rt>らいねん</rt></ruby>、<ruby>家族<rt>かぞく</rt></ruby>と <ruby>旅行<rt>りょこう</rt></ruby>しようと <ruby>思<rt>おも</rt></ruby>っています。",
-            "id": "Saya berencana berwisata bersama keluarga tahun depan."
           }
         ]
       },
       {
         "pattern": "【文型3】まだ Vていません — Belum melakukan V",
-        "formula": "まだ + kata kerja bentuk て + いません。<br><br>• Kelompok I: buat bentuk て sesuai perubahan bunyi (読みます → 読んで → 読んでいません).<br>• Kelompok II: hilangkan ます + て (食べます → 食べて → 食べていません).<br>• Kelompok III: します → して、来ます → 来て。<br>Jawaban singkat yang umum: いいえ、まだです。／まだ Vていません。",
-        "meaning": "Belum melakukan V",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa suatu tindakan yang diharapkan atau direncanakan belum terjadi sampai saat berbicara. まだ berarti “masih/belum”, sedangkan Vていません menyatakan tindakan belum terlaksana.<br><br><b>Urutan percakapan:</b><br>• Sudah ...? → もう Vましたか。<br>• Belum. → いいえ、まだです。<br>• Belum melakukan ... → まだ Vていません。<br><br><b>Perhatikan:</b> bentuk ini berbeda dari Vません. まだ読んでいません berarti “belum membaca (sampai sekarang)”; 読みません dapat berarti “tidak membaca/tidak akan membaca”.",
+        "formula": "<b>まだ + kata kerja bentuk て + いません。</b><br><br>• Kelompok I: <ruby>読<rt>よ</rt></ruby>みます → <ruby>読<rt>よ</rt></ruby>んで → <ruby>読<rt>よ</rt></ruby>んでいません。<br>• Kelompok II: <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べて → <ruby>食<rt>た</rt></ruby>べていません。<br>• Kelompok III: します → して; <ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby>て。<br><br>Jawaban singkat: いいえ、まだです。／まだ Vていません。",
+        "meaning": "Belum melakukan suatu tindakan sampai saat berbicara",
+        "explanation": "Pola ini menyatakan bahwa tindakan yang ditanyakan atau diharapkan belum terlaksana sampai sekarang. まだ berarti “belum”, sedangkan Vていません menunjukkan tindakan tersebut belum dilakukan.<br><br><b>Pola percakapan:</b> もう Vましたか (Apakah sudah V?) → いいえ、まだです (Belum) atau まだ Vていません (Belum melakukan V).<br><br><b>Bedakan:</b> まだ読んでいません berarti “belum membaca sampai sekarang”. 読みません berarti “tidak membaca/tidak akan membaca”, bukan “belum membaca”.",
         "examples": [
           {
             "kanji": "レポートは もう <ruby>出<rt>だ</rt></ruby>しましたか。— いいえ、まだ <ruby>出<rt>だ</rt></ruby>していません。",
@@ -4321,59 +4289,35 @@
           },
           {
             "kanji": "<ruby>宿題<rt>しゅくだい</rt></ruby>は まだ <ruby>終<rt>お</rt></ruby>わっていません。",
-            "id": "PR-nya belum selesai."
-          },
-          {
-            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは まだ <ruby>来<rt>き</rt></ruby>ていません。",
-            "id": "Tanaka belum datang."
-          },
-          {
-            "kanji": "その <ruby>映画<rt>えいが</rt></ruby>は まだ <ruby>見<rt>み</rt></ruby>ていません。",
-            "id": "Saya belum menonton film itu."
-          },
-          {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい <ruby>車<rt>くるま</rt></ruby>は まだ <ruby>買<rt>か</rt></ruby>っていません。",
-            "id": "Saya belum membeli mobil baru."
+            "id": "Pekerjaan rumahnya belum selesai."
           }
         ]
       },
       {
         "pattern": "【文型4】V辞書形／Vない形 + つもりです — Berniat untuk V / berniat untuk tidak V",
-        "formula": "Niat melakukan: kata kerja bentuk kamus + つもりです。<br>Niat tidak melakukan: kata kerja bentuk ない + つもりです。<br><br>• 行きます → 行くつもりです／行かないつもりです。<br>• 食べます → 食べるつもりです／食べないつもりです。<br>• します → するつもりです／しないつもりです。<br>Bentuk lampau: V辞書形／Vない形 + つもりでした。",
-        "meaning": "Berniat untuk V / berniat untuk tidak V",
-        "explanation": "<b>Fungsi:</b> menyatakan maksud atau keputusan pribadi pembicara. Pola positif menggunakan bentuk kamus, sedangkan pola negatif menggunakan bentuk ない.<br><br><b>Langkah pembentukan:</b><br>1. Untuk niat melakukan, ubah kata kerja ke bentuk kamus.<br>2. Untuk niat menghindari tindakan, ubah kata kerja ke bentuk ない.<br>3. Tambahkan つもりです.<br><br><b>Nuansa:</b> ないつもりです berarti “berniat untuk tidak melakukan”. Ini berbeda dari つもりはありません yang menolak/menyangkal adanya niat. Pertanyaan ～つもりですか dapat terdengar langsung; untuk lawan bicara yang dihormati, pilih bentuk tanya yang lebih halus.",
+        "formula": "<b>Niat melakukan:</b> kata kerja bentuk kamus + つもりです。<br><b>Niat tidak melakukan:</b> kata kerja bentuk ない + つもりです。<br><br>• <ruby>行<rt>い</rt></ruby>きます → <ruby>行<rt>い</rt></ruby>くつもりです／<ruby>行<rt>い</rt></ruby>かないつもりです。<br>• <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べるつもりです／<ruby>食<rt>た</rt></ruby>べないつもりです。<br>• します → するつもりです／しないつもりです。<br><br>Bentuk lampau: V辞書形／Vない形 + つもりでした。",
+        "meaning": "Berniat melakukan atau tidak melakukan suatu tindakan",
+        "explanation": "Pola ini menyatakan maksud atau keputusan pribadi pembicara. Untuk niat melakukan sesuatu, gunakan bentuk kamus; untuk niat tidak melakukan, gunakan bentuk ない.<br><br><b>Perbedaan dengan pola sebelumnya:</b> V意向形 + と 思っています menyoroti niat yang sudah dipikirkan, sedangkan V辞書形／Vない形 + つもりです menyatakan maksud pribadi dengan lebih langsung. Perbedaan nuansanya bergantung konteks dan tidak selalu berarti salah satunya pasti lebih kuat.",
         "examples": [
           {
             "kanji": "<ruby>来年<rt>らいねん</rt></ruby>、<ruby>大学<rt>だいがく</rt></ruby>に <ruby>入<rt>はい</rt></ruby>る つもりです。",
-            "id": "Saya berniat masuk universitas tahun depan. (bentuk kamus)"
+            "id": "Saya berniat masuk universitas tahun depan."
           },
           {
             "kanji": "<ruby>今年<rt>ことし</rt></ruby>は <ruby>車<rt>くるま</rt></ruby>を <ruby>買<rt>か</rt></ruby>わない つもりです。",
-            "id": "Tahun ini saya berniat tidak membeli mobil. (bentuk negatif)"
+            "id": "Tahun ini saya berniat tidak membeli mobil."
           },
           {
             "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>は <ruby>家<rt>いえ</rt></ruby>で ゆっくり <ruby>休<rt>やす</rt></ruby>む つもりです。",
             "id": "Akhir pekan ini saya berniat beristirahat santai di rumah."
-          },
-          {
-            "kanji": "もう お<ruby>酒<rt>さけ</rt></ruby>は <ruby>飲<rt>の</rt></ruby>まない つもりです。",
-            "id": "Saya berniat tidak minum alkohol lagi."
-          },
-          {
-            "kanji": "<ruby>卒業<rt>そつぎょう</rt></ruby>したら、<ruby>日本<rt>にほん</rt></ruby>で <ruby>働<rt>はたら</rt></ruby>く つもりです。",
-            "id": "Setelah lulus, saya berniat bekerja di Jepang."
-          },
-          {
-            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>残業<rt>ざんぎょう</rt></ruby>しない つもりです。",
-            "id": "Hari ini saya berniat tidak lembur."
           }
         ]
       },
       {
         "pattern": "【文型5】V辞書形／Nの + 予定です — Dijadwalkan / direncanakan akan ...",
-        "formula": "Kata kerja bentuk kamus + 予定です。<br>Kata benda + の + 予定です。<br><br>Contoh: 出張する予定です／会議の予定です。<br>Untuk jadwal yang sudah terjadi/direncanakan pada masa lampau: V辞書形／Nの + 予定でした。",
-        "meaning": "Dijadwalkan / direncanakan akan ...",
-        "explanation": "<b>Fungsi:</b> menyampaikan rencana atau jadwal yang telah ditentukan. Subjeknya tidak harus manusia; rapat, kereta, acara, dan penerbangan dapat menjadi hal yang dijadwalkan.<br><br><b>Perbedaan dengan つもりです:</b> つもり lebih berpusat pada niat pribadi. 予定 lebih berpusat pada agenda/rencana yang telah ditetapkan dan bisa berasal dari jadwal organisasi atau kesepakatan.<br><br><b>Rumus penting:</b> kata benda harus dihubungkan dengan の: 会議の予定です. Jangan menulis *会議予定です dalam pola ini. Kata kerja memakai bentuk kamus, bukan bentuk ます.",
+        "formula": "<b>Kata kerja bentuk kamus + 予定です。</b><br><b>Kata benda + の + 予定です。</b><br><br>• <ruby>出張<rt>しゅっちょう</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。<br>• <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>予定<rt>よてい</rt></ruby>です。<br><br>Bentuk lampau: V辞書形／Nの + 予定でした。",
+        "meaning": "Dijadwalkan atau direncanakan akan melakukan sesuatu",
+        "explanation": "Pola ini digunakan untuk menyampaikan rencana atau jadwal yang sudah ditetapkan. Rencananya dapat berasal dari pembicara sendiri, kesepakatan, organisasi, atau agenda resmi.<br><br><b>Perbedaan dengan つもりです:</b> つもりです lebih menekankan niat pribadi; 予定です lebih menekankan jadwal atau rencana yang telah ditentukan. Kata benda harus dihubungkan dengan の, misalnya 会議の予定です. Kata kerja menggunakan bentuk kamus, bukan bentuk ます.",
         "examples": [
           {
             "kanji": "<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>大阪<rt>おおさか</rt></ruby>へ <ruby>出張<rt>しゅっちょう</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。",
@@ -4386,114 +4330,6 @@
           {
             "kanji": "<ruby>飛行機<rt>ひこうき</rt></ruby>は <ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に <ruby>到着<rt>とうちゃく</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。",
             "id": "Pesawat dijadwalkan tiba pukul enam sore."
-          },
-          {
-            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>は <ruby>健康診断<rt>けんこうしんだん</rt></ruby>の <ruby>予定<rt>よてい</rt></ruby>です。",
-            "id": "Minggu depan dijadwalkan ada pemeriksaan kesehatan."
-          },
-          {
-            "kanji": "<ruby>卒業式<rt>そつぎょうしき</rt></ruby>は <ruby>三月<rt>さんがつ</rt></ruby>の <ruby>予定<rt>よてい</rt></ruby>です。",
-            "id": "Upacara kelulusan dijadwalkan pada bulan Maret."
-          },
-          {
-            "kanji": "<ruby>新幹線<rt>しんかんせん</rt></ruby>は <ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>に <ruby>出発<rt>しゅっぱつ</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>です。",
-            "id": "Shinkansen dijadwalkan berangkat pukul sembilan pagi."
-          }
-        ]
-      },
-      {
-        "pattern": "【Ungkapan pendukung dari data awal】V意向形 + か — Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?",
-        "formula": "Kata kerja bentuk volisional + か。<br><br>Contoh perubahan: 帰ります → 帰ろう → 帰ろうか; 休みます → 休もう → 休もうか; 手伝います → 手伝おう → 手伝おうか。<br>Pola ini merupakan bentuk percakapan akrab untuk mengajukan usul atau menawarkan tindakan.",
-        "meaning": "Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?",
-        "explanation": "<b>Status:</b> ungkapan ini dipertahankan dari materi JSON awal sebagai pendukung penggunaan bentuk volisional. Daftar pola inti pelajaran menampilkan bentuk volisional untuk ajakan, sedangkan tambahan か memberi nuansa pertanyaan/usul yang lebih lembut atau membuka pilihan lawan bicara.<br><br><b>Cara pakai:</b> ubah kata kerja ke bentuk volisional, lalu tambahkan か. Dalam percakapan akrab, subjek sering dihilangkan. Konteks menentukan apakah maknanya “bagaimana kalau kita ...?” atau tawaran “perlukah saya ...?”.<br><br><b>Bandingkan:</b> 帰ろう menyampaikan ajakan/keputusan “ayo pulang”; 帰ろうか mengajak sambil meminta persetujuan atau menawarkan “bagaimana kalau kita pulang?”. Bentuk sopannya dapat memakai ～ましょうか.",
-        "examples": [
-          {
-            "kanji": "そろそろ <ruby>帰<rt>かえ</rt></ruby>ろうか。",
-            "id": "Bagaimana kalau kita pulang sebentar lagi?"
-          },
-          {
-            "kanji": "<ruby>少<rt>すこ</rt></ruby>し <ruby>休<rt>やす</rt></ruby>もうか。",
-            "id": "Bagaimana kalau kita istirahat sebentar?"
-          },
-          {
-            "kanji": "<ruby>荷物<rt>にもつ</rt></ruby>を <ruby>持<rt>も</rt></ruby>とうか。",
-            "id": "Perlukah saya bawakan barangnya?"
-          },
-          {
-            "kanji": "<ruby>窓<rt>まど</rt></ruby>を <ruby>開<rt>あ</rt></ruby>けようか。",
-            "id": "Bagaimana kalau saya buka jendelanya?"
-          }
-        ]
-      },
-      {
-        "pattern": "V辞書形／Vない形 + ことにする／ことにしている — memutuskan; menjadikan aturan pribadi",
-        "formula": "Keputusan untuk melakukan: [Kata Kerja bentuk kamus] + ことにする／ことにした。<br>Keputusan untuk tidak melakukan: [Kata Kerja bentuk-ない] + ことにする／ことにした。<br>Kebiasaan atau aturan pribadi: [Kata Kerja bentuk kamus／bentuk-ない] + ことにしている。",
-        "meaning": "memutuskan untuk ...; memutuskan untuk tidak ...; menjadikan sesuatu sebagai aturan atau kebiasaan pribadi",
-        "explanation": "<b>Fungsi:</b> menyatakan keputusan yang dibuat oleh diri sendiri. ことにする／ことにした menyoroti keputusan yang diambil, sedangkan ことにしている menunjukkan bahwa keputusan itu dijadikan aturan atau kebiasaan yang terus dijalankan.<br><br><b>Perhatikan pelakunya:</b> pola ini menekankan keputusan pribadi. Untuk keputusan atau ketentuan yang ditetapkan pihak lain, gunakan ことになる／ことになっている yang dipelajari pada pola berikutnya.",
-        "examples": [
-          {
-            "kanji": "<ruby>来月<rt>らいげつ</rt></ruby>から <ruby>毎朝<rt>まいあさ</rt></ruby><ruby>歩<rt>ある</rt></ruby>くことにしました。",
-            "id": "Saya memutuskan untuk berjalan kaki setiap pagi mulai bulan depan."
-          },
-          {
-            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>外食<rt>がいしょく</rt></ruby>しないことにしました。",
-            "id": "Saya memutuskan untuk tidak makan di luar hari ini."
-          },
-          {
-            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>甘<rt>あま</rt></ruby>い<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を <ruby>飲<rt>の</rt></ruby>まないことにしています。",
-            "id": "Demi kesehatan, saya menjadikan tidak minum minuman manis sebagai kebiasaan."
-          },
-          {
-            "kanji": "<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>を <ruby>確認<rt>かくにん</rt></ruby>することにしています。",
-            "id": "Saya membiasakan diri memeriksa rencana untuk hari berikutnya sebelum tidur."
-          }
-        ]
-      },
-      {
-        "pattern": "V辞書形／Vない形 + ことになる／ことになっている — diputuskan; menjadi aturan atau ketentuan",
-        "formula": "Keputusan atau pengaturan: [Kata Kerja bentuk kamus／bentuk-ない] + ことになる／ことになった。<br>Aturan atau ketentuan yang berlaku: [Kata Kerja bentuk kamus／bentuk-ない] + ことになっている。",
-        "meaning": "diputuskan bahwa ...; ditetapkan untuk ...; sudah menjadi aturan atau ketentuan",
-        "explanation": "<b>Fungsi:</b> menyatakan keputusan yang ditetapkan melalui pihak lain, organisasi, kesepakatan, atau keadaan; bukan semata-mata pilihan pribadi pembicara. ことになった melaporkan keputusan yang sudah dibuat. ことになっている menjelaskan aturan, jadwal, atau ketentuan yang berlaku.<br><br><b>Bandingkan:</b> ことにする = saya memutuskan sendiri; ことになる = keputusan atau pengaturan ditetapkan dari luar.",
-        "examples": [
-          {
-            "kanji": "<ruby>来年<rt>らいねん</rt></ruby>、<ruby>大阪<rt>おおさか</rt></ruby>へ <ruby>転勤<rt>てんきん</rt></ruby>することになりました。",
-            "id": "Sudah diputuskan bahwa saya akan dipindahtugaskan ke Osaka tahun depan."
-          },
-          {
-            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>は <ruby>来週<rt>らいしゅう</rt></ruby>に <ruby>延期<rt>えんき</rt></ruby>することになりました。",
-            "id": "Rapat diputuskan untuk ditunda sampai minggu depan."
-          },
-          {
-            "kanji": "この<ruby>図書館<rt>としょかん</rt></ruby>では、<ruby>本<rt>ほん</rt></ruby>を <ruby>二週間<rt>にしゅうかん</rt></ruby><ruby>借<rt>か</rt></ruby>りられることになっています。",
-            "id": "Di perpustakaan ini, buku boleh dipinjam selama dua minggu."
-          },
-          {
-            "kanji": "<ruby>授業中<rt>じゅぎょうちゅう</rt></ruby>は、<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>を <ruby>使<rt>つか</rt></ruby>わないことになっています。",
-            "id": "Selama pelajaran, sudah menjadi aturan bahwa ponsel tidak boleh digunakan."
-          }
-        ]
-      },
-      {
-        "pattern": "Vて + ほしい — ingin orang lain melakukan sesuatu",
-        "formula": "Orang yang diharapkan melakukan tindakan + に + [Kata Kerja bentuk-て] + ほしい。<br>Untuk menyatakan keinginan agar seseorang tidak melakukan sesuatu: [Kata Kerja bentuk-ない] + で + ほしい。",
-        "meaning": "ingin seseorang melakukan ...; ingin seseorang tidak melakukan ...",
-        "explanation": "<b>Fungsi:</b> menyatakan keinginan pembicara agar orang lain melakukan sesuatu. Orang yang diharapkan bertindak biasanya ditandai dengan に. Bentuk Vてほしくない／Vないでほしい menyatakan keinginan agar tindakan itu tidak dilakukan.<br><br><b>Nuansa:</b> ungkapan ini menyampaikan keinginan pembicara, bukan perintah langsung. Perhatikan hubungan dengan lawan bicara karena kalimatnya dapat terdengar cukup tegas.",
-        "examples": [
-          {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>に <ruby>手伝<rt>てつだ</rt></ruby>ってほしいです。",
-            "id": "Saya ingin teman saya membantu."
-          },
-          {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に <ruby>説明<rt>せつめい</rt></ruby>してほしいです。",
-            "id": "Saya ingin guru menjelaskan."
-          },
-          {
-            "kanji": "<ruby>弟<rt>おとうと</rt></ruby>に <ruby>部屋<rt>へや</rt></ruby>を <ruby>片付<rt>かたづ</rt></ruby>けてほしいです。",
-            "id": "Saya ingin adik laki-laki saya merapikan kamar."
-          },
-          {
-            "kanji": "<ruby>夜遅<rt>よるおそ</rt></ruby>くに <ruby>電話<rt>でんわ</rt></ruby>しないでほしいです。",
-            "id": "Saya ingin agar tidak menelepon larut malam."
           }
         ]
       }
