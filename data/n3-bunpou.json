@@ -6118,7 +6118,7 @@
     "bab": 7,
     "level": "N3",
     "title": "N3 Bunpou 7: Kata Kerja Gabungan, Pengalaman, dan Urgensi",
-    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, ～てはいられない, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
+    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, ～てはいられない, ～そうになる, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
     "grammar": [
       {
         "level": "N3",
@@ -6651,6 +6651,49 @@
           {
             "kanji": "<ruby>困<rt>こま</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>黙<rt>だま</rt></ruby>ってはいられなかった。",
             "id": "Melihat orang yang sedang kesulitan, saya tidak bisa tinggal diam."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-ます (tanpa ます) + そうになる — hampir saja ...; nyaris ... (tetapi tidak terjadi)",
+        "formula": "[Batang bentuk-ます] + そうになる。<br>転びます → 転びそうになる。<br>泣きます → 泣きそうになる。<br>Bentuk lampau yang sering dipakai: ～そうになった／～そうになりました。",
+        "meaning": "hampir saja ...; nyaris ... (peristiwa tersebut akhirnya tidak terjadi)",
+        "explanation": "～そうになる menyatakan bahwa suatu peristiwa hampir terjadi atau situasi sudah sangat dekat dengan terjadinya peristiwa tersebut, tetapi pada akhirnya peristiwa itu tidak terjadi. Pola ini sering digunakan untuk kejadian yang tidak diinginkan atau sulit dikendalikan, seperti hampir jatuh, hampir menangis, hampir terlambat, atau hampir lupa. Bentuk lampau ～そうになった sangat umum digunakan untuk menceritakan kejadian yang nyaris terjadi.",
+        "nuance": "Menyoroti momen tepat sebelum suatu peristiwa terjadi. Dalam banyak konteks, ada kesan bahwa pembicara berhasil menghindari hasil tersebut.",
+        "memo": "転びそうになった = hampir jatuh (tetapi tidak sampai jatuh). 泣きそうになった = hampir menangis. Perhatikan bahwa pola ini memakai batang bentuk-ます, bukan bentuk kamus.",
+        "register": "Netral; umum dalam percakapan dan narasi.",
+        "compare": [
+          {
+            "with": "～そうだ（様態）",
+            "diff": "Vます-stem + そうだ menggambarkan sesuatu yang tampak akan terjadi, misalnya 雨が降りそうだ. ～そうになる menceritakan bahwa suatu kejadian hampir terjadi tetapi akhirnya tidak terjadi, misalnya 転びそうになった."
+          },
+          {
+            "with": "～ところだ（N4）",
+            "diff": "～ところだ menunjukkan tahap waktu suatu tindakan (akan, sedang, atau baru saja dilakukan). ～そうになる menyatakan kejadian nyaris terjadi, bukan tahap waktu tindakan."
+          }
+        ],
+        "mistakes": [
+          "Gunakan batang bentuk-ます: 転びます → 転びそうになる, bukan 転ぶそうになる.",
+          "Jangan mengartikannya sebagai kejadian yang benar-benar terjadi; ～そうになった berarti hampir terjadi, tetapi tidak jadi terjadi.",
+          "Jangan tertukar dengan ～そうだ yang hanya menggambarkan kesan bahwa sesuatu tampak akan terjadi."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>階段<rt>かいだん</rt></ruby>で<ruby>転<rt>ころ</rt></ruby>びそうになった。",
+            "id": "Saya hampir jatuh di tangga."
+          },
+          {
+            "kanji": "もう<ruby>少<rt>すこ</rt></ruby>しで<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れそうになりました。",
+            "id": "Saya hampir ketinggalan kereta."
+          },
+          {
+            "kanji": "その<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>泣<rt>な</rt></ruby>きそうになった。",
+            "id": "Setelah menonton film itu, saya hampir menangis."
+          },
+          {
+            "kanji": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>約束<rt>やくそく</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れそうになった。",
+            "id": "Saya hampir melupakan janji penting."
           }
         ]
       },
