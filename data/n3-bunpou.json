@@ -17023,10 +17023,10 @@
     "grammar": [],
     "vocab": [
       {
-        "kanji": "費用",
-        "kana": "ひよう",
-        "romaji": "hiyou",
-        "meaning": "biaya; pengeluaran yang diperlukan"
+        "kanji": "料金",
+        "kana": "りょうきん",
+        "romaji": "ryoukin",
+        "meaning": "tarif; biaya layanan; ongkos"
       },
       {
         "kanji": "手数料",
@@ -17035,10 +17035,10 @@
         "meaning": "biaya layanan atau administrasi"
       },
       {
-        "kanji": "領収書",
-        "kana": "りょうしゅうしょ",
-        "romaji": "ryoushuusho",
-        "meaning": "kuitansi; bukti pembayaran"
+        "kanji": "代金",
+        "kana": "だいきん",
+        "romaji": "daikin",
+        "meaning": "harga barang; uang pembayaran"
       },
       {
         "kanji": "支出",
@@ -17071,10 +17071,10 @@
         "meaning": "kontrak; perjanjian"
       },
       {
-        "kanji": "商品",
-        "kana": "しょうひん",
-        "romaji": "shouhin",
-        "meaning": "barang dagangan; produk"
+        "kanji": "請求",
+        "kana": "せいきゅう",
+        "romaji": "seikyuu",
+        "meaning": "tagihan; penagihan atau permintaan pembayaran"
       },
       {
         "kanji": "品質",
@@ -17205,28 +17205,28 @@
     ],
     "vocabLessons": [
       {
-        "title": "Biaya, rekening, dan bukti pembayaran",
-        "explanation": "Kelompok ini digunakan ketika membicarakan biaya suatu urusan, pengeluaran, rekening bank, dan bukti pembayaran. 手数料（てすうりょう／biaya layanan atau administrasi） adalah biaya tambahan untuk layanan atau proses tertentu, sedangkan 費用（ひよう／biaya; pengeluaran yang diperlukan） lebih umum untuk biaya yang diperlukan.",
+        "title": "Tarif, biaya layanan, dan transaksi",
+        "explanation": "料金（りょうきん／tarif; biaya layanan） adalah jumlah yang harus dibayar untuk menggunakan layanan, fasilitas, atau transportasi. 手数料（てすうりょう／biaya layanan atau administrasi） merupakan biaya tambahan untuk proses tertentu. 代金（だいきん／harga barang; uang pembayaran） adalah uang yang dibayarkan sebagai harga suatu barang atau jasa. 支出（ししゅつ／pengeluaran uang） mencatat uang yang keluar, sedangkan 口座（こうざ／rekening bank） dan 残高（ざんだか／saldo） digunakan dalam urusan rekening.",
         "focusWords": [
-          "費用",
+          "料金",
           "手数料",
-          "領収書",
+          "代金",
           "支出",
           "口座",
           "残高"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>費用<rt>ひよう</rt></ruby>がかかる",
-            "meaning": "membutuhkan biaya"
+            "phrase": "<ruby>料金<rt>りょうきん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う",
+            "meaning": "membayar tarif atau biaya layanan"
           },
           {
             "phrase": "<ruby>手数料<rt>てすうりょう</rt></ruby>を<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>う",
             "meaning": "membayar biaya layanan"
           },
           {
-            "phrase": "<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る",
-            "meaning": "menerima kuitansi"
+            "phrase": "<ruby>代金<rt>だいきん</rt></ruby>を<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>う",
+            "meaning": "membayar harga barang"
           },
           {
             "phrase": "<ruby>支出<rt>ししゅつ</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>する",
@@ -17243,16 +17243,16 @@
         ],
         "examples": [
           {
-            "kanji": "この<ruby>手<rt>て</rt></ruby><ruby>続<rt>つづ</rt></ruby>きには、<ruby>少<rt>すこ</rt></ruby>し<ruby>費用<rt>ひよう</rt></ruby>がかかります。",
-            "translation": "Prosedur ini membutuhkan sedikit biaya."
+            "kanji": "この<ruby>施設<rt>しせつ</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>するには、<ruby>料金<rt>りょうきん</rt></ruby>がかかります。",
+            "translation": "Untuk menggunakan fasilitas ini, ada tarif yang harus dibayar."
           },
           {
             "kanji": "<ruby>銀行<rt>ぎんこう</rt></ruby>で<ruby>送金<rt>そうきん</rt></ruby>するときは、<ruby>一定<rt>いってい</rt></ruby>の<ruby>手数料<rt>てすうりょう</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
             "translation": "Saat mengirim uang melalui bank, diperlukan biaya layanan tertentu."
           },
           {
-            "kanji": "<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>いが<ruby>終<rt>お</rt></ruby>わったら、<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>ってください。",
-            "translation": "Setelah pembayaran selesai, silakan terima kuitansinya."
+            "kanji": "<ruby>注文<rt>ちゅうもん</rt></ruby>した<ruby>品物<rt>しなもの</rt></ruby>の<ruby>代金<rt>だいきん</rt></ruby>を、<ruby>口座<rt>こうざ</rt></ruby>から<ruby>支<rt>し</rt></ruby><ruby>払<rt>はら</rt></ruby>いました。",
+            "translation": "Saya membayar harga barang yang dipesan melalui rekening."
           },
           {
             "kanji": "<ruby>毎月<rt>まいつき</rt></ruby>の<ruby>支出<rt>ししゅつ</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>し、<ruby>口座<rt>こうざ</rt></ruby>の<ruby>残高<rt>ざんだか</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
@@ -17261,12 +17261,12 @@
         ],
         "usageNotes": [
           {
-            "title": "費用 dan 手数料",
-            "text": "費用（ひよう）adalah biaya secara umum untuk melakukan sesuatu. 手数料（てすうりょう）adalah biaya yang dibayarkan untuk layanan atau proses, misalnya transfer bank atau administrasi."
+            "title": "料金 dan 手数料",
+            "text": "料金（りょうきん）adalah tarif atau biaya yang dibayar untuk menggunakan layanan. 手数料（てすうりょう）adalah biaya tambahan untuk suatu proses, misalnya transfer bank atau administrasi."
           },
           {
-            "title": "支出",
-            "text": "支出（ししゅつ）menyoroti uang yang dikeluarkan. Kata ini sering digunakan dalam pencatatan keuangan, anggaran, atau laporan."
+            "title": "代金",
+            "text": "代金（だいきん）menunjuk uang yang dibayarkan sebagai harga suatu barang atau jasa. Ungkapan umum: 代金を支払う（だいきんをしはらう／membayar harga barang）."
           },
           {
             "title": "口座 dan 残高",
@@ -17275,17 +17275,18 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan biaya yang diperlukan untuk suatu kegiatan",
-            "formula": "[Prosedur/kegiatan] に + 費用（ひよう／biaya） が + かかる（memerlukan atau memakan biaya）。",
-            "explanation": "に menandai kegiatan atau prosedur yang membutuhkan biaya. が menandai biaya yang diperlukan. 費用（ひよう／biaya）がかかる berarti kegiatan tersebut memerlukan biaya."
+            "title": "Menyatakan tarif untuk menggunakan layanan",
+            "formula": "[Layanan/fasilitas] の + 料金（りょうきん／tarif） が + かかる（memerlukan biaya）。",
+            "explanation": "料金（りょうきん）menunjukkan tarif yang perlu dibayar untuk menggunakan layanan atau fasilitas. が menandai biaya tersebut, sedangkan かかる berarti memerlukan atau memakan biaya.",
+            "sourcePhrase": "利用料金がかかる"
           }
         ]
       },
       {
-        "title": "Barang, kontrak, dan kualitas",
-        "explanation": "Kosakata ini digunakan untuk membicarakan produk yang dijual, mutu barang, ketersediaan stok, perjanjian, dan persaingan usaha. 在庫（ざいこ／persediaan; stok barang） menunjukkan jumlah barang yang masih tersedia.",
+        "title": "Tagihan, kontrak, dan kualitas layanan",
+        "explanation": "請求（せいきゅう／tagihan; penagihan） berkaitan dengan permintaan pembayaran atas barang atau layanan. 品質（ひんしつ／kualitas; mutu） menunjukkan tingkat mutu suatu layanan atau hasil produksi. 在庫（ざいこ／persediaan; stok） menunjukkan jumlah barang yang masih tersedia. 契約（けいやく／kontrak; perjanjian） menetapkan kesepakatan, sedangkan 宣伝する dan 競争する digunakan ketika membahas promosi dan persaingan usaha.",
         "focusWords": [
-          "商品",
+          "請求",
           "品質",
           "在庫",
           "契約",
@@ -17294,8 +17295,8 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
-            "meaning": "memilih barang"
+            "phrase": "<ruby>料金<rt>りょうきん</rt></ruby>を<ruby>請求<rt>せいきゅう</rt></ruby>する",
+            "meaning": "menagih biaya layanan"
           },
           {
             "phrase": "<ruby>品質<rt>ひんしつ</rt></ruby>を<ruby>保<rt>たも</rt></ruby>つ",
@@ -17310,8 +17311,8 @@
             "meaning": "membuat kontrak"
           },
           {
-            "phrase": "<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>宣伝<rt>せんでん</rt></ruby>する",
-            "meaning": "mempromosikan produk"
+            "phrase": "サービスを<ruby>宣伝<rt>せんでん</rt></ruby>する",
+            "meaning": "mempromosikan layanan"
           },
           {
             "phrase": "<ruby>価格<rt>かかく</rt></ruby>で<ruby>競争<rt>きょうそう</rt></ruby>する",
@@ -17320,52 +17321,52 @@
         ],
         "examples": [
           {
-            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>品質<rt>ひんしつ</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>販売<rt>はんばい</rt></ruby>しています。",
-            "translation": "Toko ini menjual produk berkualitas tinggi."
+            "kanji": "<ruby>利用<rt>りよう</rt></ruby>したサービスの<ruby>料金<rt>りょうきん</rt></ruby>が、<ruby>後<rt>あと</rt></ruby>から<ruby>請求<rt>せいきゅう</rt></ruby>されました。",
+            "translation": "Biaya layanan yang digunakan ditagihkan belakangan."
           },
           {
-            "kanji": "<ruby>人気<rt>にんき</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby>は、すぐに<ruby>在庫<rt>ざいこ</rt></ruby>がなくなることがあります。",
-            "translation": "Stok produk yang populer terkadang cepat habis."
+            "kanji": "この<ruby>会社<rt>かいしゃ</rt></ruby>は、サービスの<ruby>品質<rt>ひんしつ</rt></ruby>を<ruby>高<rt>たか</rt></ruby>く<ruby>保<rt>たも</rt></ruby>っています。",
+            "translation": "Perusahaan ini menjaga kualitas layanannya tetap tinggi."
           },
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>契約<rt>けいやく</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ<ruby>前<rt>まえ</rt></ruby>に、<ruby>内容<rt>ないよう</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>してください。",
             "translation": "Sebelum membuat kontrak baru, periksalah isinya dengan saksama."
           },
           {
-            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby><ruby>商品<rt>しょうひん</rt></ruby>を<ruby>宣伝<rt>せんでん</rt></ruby>するために、<ruby>動画<rt>どうが</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。",
-            "translation": "Perusahaan membuat video untuk mempromosikan produk baru."
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>はサービスを<ruby>宣伝<rt>せんでん</rt></ruby>するために、<ruby>動画<rt>どうが</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。",
+            "translation": "Perusahaan membuat video untuk mempromosikan layanannya."
           },
           {
-            "kanji": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しい<ruby>市場<rt>しじょう</rt></ruby>で<ruby>競争<rt>きょうそう</rt></ruby>しています。",
+            "kanji": "二つの会社が新しい市場で競争しています。",
             "translation": "Dua perusahaan sedang bersaing di pasar baru."
           }
         ],
         "usageNotes": [
           {
-            "title": "商品",
-            "text": "商品（しょうひん）adalah barang atau produk yang ditawarkan untuk dijual. 製品（せいひん）lebih sering menekankan hasil produksi atau barang yang dibuat."
+            "title": "請求",
+            "text": "請求（せいきゅう）berarti meminta pembayaran atau menagih biaya berdasarkan layanan atau transaksi. Contoh: 料金を請求する（りょうきんをせいきゅうする／menagih biaya layanan）."
           },
           {
             "title": "在庫",
-            "text": "在庫（ざいこ）menunjukkan persediaan yang masih tersedia. 在庫（ざいこ／persediaan; stok barang）がある berarti stok tersedia, sedangkan 在庫（ざいこ／persediaan; stok barang）がない berarti stok habis."
+            "text": "在庫（ざいこ）menunjukkan persediaan yang masih tersedia. 在庫がある berarti stok tersedia, sedangkan 在庫がない berarti stok habis."
           },
           {
             "title": "契約",
-            "text": "契約（けいやく）adalah perjanjian yang disepakati oleh pihak-pihak terkait. Ungkapan umum: 契約（けいやく／kontrak; perjanjian）を結ぶ（むすぶ／mengikat; menjalin） dan 契約（けいやく／kontrak; perjanjian）を解約する（かいやくする／mengakhiri kontrak atau berlangganan）."
+            "text": "契約（けいやく）adalah perjanjian yang disepakati oleh pihak-pihak terkait. Ungkapan umum: 契約を結ぶ dan 契約を解約する."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Memeriksa stok barang",
-            "formula": "[Pelaku/petugas] は + 在庫（ざいこ／stok atau persediaan）を + 確認する（かくにんする／memeriksa atau memastikan）。",
-            "explanation": "は memperkenalkan orang yang melakukan pemeriksaan. を menandai stok yang diperiksa. 確認する（かくにんする／memeriksa atau memastikan） digunakan untuk memastikan jumlah atau kondisi persediaan.",
-            "sourcePhrase": "在庫を確認する"
+            "title": "Menagih biaya layanan",
+            "formula": "[Penyedia layanan] は + [Pengguna] に + 料金（りょうきん／tarif）を + 請求する（せいきゅうする／menagih）。",
+            "explanation": "は memperkenalkan penyedia layanan. に menandai pihak yang ditagih, sedangkan 料金を menunjukkan biaya yang diminta untuk dibayar. 請求する berarti meminta atau menagih pembayaran.",
+            "sourcePhrase": "利用者に料金を請求する"
           }
         ]
       },
       {
         "title": "Pembelian, pengiriman, dan pengembalian",
-        "explanation": "Kelompok ini berhubungan dengan proses membeli barang, mengirim pesanan, dan menangani barang yang dikembalikan. Bedakan pengembalian barang yang dibeli dengan pengembalian barang pinjaman.",
+        "explanation": "Kelompok ini berhubungan dengan proses membeli barang, mengirim pesanan, dan menangani barang yang dikembalikan. Bedakan pengembalian barang yang dipesan dengan pengembalian barang pinjaman.",
         "focusWords": [
           "購入する",
           "発送する",
@@ -17375,7 +17376,7 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>購入<rt>こうにゅう</rt></ruby>する",
+            "phrase": "<ruby>品物<rt>しょうひん</rt></ruby>を<ruby>購入<rt>こうにゅう</rt></ruby>する",
             "meaning": "membeli produk"
           },
           {
@@ -17383,7 +17384,7 @@
             "meaning": "mengirim paket"
           },
           {
-            "phrase": "<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>返品<rt>へんぴん</rt></ruby>する",
+            "phrase": "<ruby>品物<rt>しょうひん</rt></ruby>を<ruby>返品<rt>へんぴん</rt></ruby>する",
             "meaning": "mengembalikan barang yang dibeli"
           },
           {
@@ -17401,11 +17402,11 @@
             "translation": "Saya membeli komponen yang diperlukan secara daring."
           },
           {
-            "kanji": "ご<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby>は、<ruby>明日<rt>あした</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>に<ruby>発送<rt>はっそう</rt></ruby>します。",
+            "kanji": "ご<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>品物<rt>しょうひん</rt></ruby>は、<ruby>明日<rt>あした</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>に<ruby>発送<rt>はっそう</rt></ruby>します。",
             "translation": "Barang yang Anda pesan akan kami kirim besok sore."
           },
           {
-            "kanji": "サイズが<ruby>合<rt>あ</rt></ruby>わなかったので、<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>返品<rt>へんぴん</rt></ruby>しました。",
+            "kanji": "サイズが<ruby>合<rt>あ</rt></ruby>わなかったので、<ruby>品物<rt>しょうひん</rt></ruby>を<ruby>返品<rt>へんぴん</rt></ruby>しました。",
             "translation": "Karena ukurannya tidak cocok, saya mengembalikan barang tersebut."
           },
           {
@@ -17413,7 +17414,7 @@
             "translation": "Buku yang dipinjam dari perpustakaan harap dikembalikan sebelum batas waktunya."
           },
           {
-            "kanji": "<ruby>商品<rt>しょうひん</rt></ruby>に<ruby>問題<rt>もんだい</rt></ruby>があったため、<ruby>店<rt>みせ</rt></ruby>は<ruby>代金<rt>だいきん</rt></ruby>を<ruby>返金<rt>へんきん</rt></ruby>しました。",
+            "kanji": "<ruby>品物<rt>しょうひん</rt></ruby>に<ruby>問題<rt>もんだい</rt></ruby>があったため、<ruby>店<rt>みせ</rt></ruby>は<ruby>代金<rt>だいきん</rt></ruby>を<ruby>返金<rt>へんきん</rt></ruby>しました。",
             "translation": "Karena ada masalah pada barang, toko mengembalikan uang pembayarannya."
           }
         ],
@@ -17430,8 +17431,8 @@
         "sentencePatterns": [
           {
             "title": "Membeli produk",
-            "formula": "[Pembeli] は + 商品（しょうひん／produk atau barang dagangan）を + 購入する（こうにゅうする／membeli）。",
-            "explanation": "は memperkenalkan pembeli. を menandai produk yang dibeli. 購入する（こうにゅうする／membeli） lebih formal daripada 買う（かう／membeli） dan sering muncul dalam transaksi atau tulisan bisnis.",
+            "formula": "[Pembeli] は + 品物（しょうひん／produk atau barang dagangan）を + 購入する（こうにゅうする／membeli）。",
+            "explanation": "は memperkenalkan pembeli. を menandai barang yang dibeli. 購入する（こうにゅうする／membeli） lebih formal daripada 買う（かう／membeli） dan sering muncul dalam transaksi atau tulisan bisnis.",
             "sourcePhrase": "商品を購入する"
           }
         ]
@@ -17641,7 +17642,8 @@
           }
         ]
       }
-    ]
+    ],
+    "vocabAttribution": "Kosakata 料金、代金、dan 請求 di bab ini diadaptasi dari OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG, lisensi CC BY-SA 4.0. Glos Bahasa Indonesia disunting untuk Fude; penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 23,
