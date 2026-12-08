@@ -8648,54 +8648,6 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk-た／bentuk-ない・Kata Sifat・Kata Benda + まま — tetap dalam keadaan ...; tanpa mengubah ...",
-        "formula": "<b>Kata Kerja:</b> [bentuk-た／bentuk-ない] + まま。<br><b>Kata Sifat-い:</b> [bentuk biasa] + まま。<br><b>Kata Sifat-な:</b> [bentuk な] + まま。<br><b>Kata Benda:</b> [Kata Benda] + の + まま。<br><b>Kata tunjuk:</b> この／その／あの + まま。",
-        "meaning": "tetap seperti ...; dalam keadaan ...; tanpa mengubah keadaan ...",
-        "explanation": "～まま menyatakan bahwa suatu keadaan tetap berlangsung tanpa perubahan ketika tindakan lain terjadi atau dilakukan. Dengan kata kerja bentuk-た, pola ini menunjukkan keadaan yang merupakan hasil dari tindakan sebelumnya dan masih dipertahankan. Dengan kata kerja bentuk-ない, pola ini menunjukkan bahwa suatu tindakan tidak dilakukan dan keadaan tersebut tetap berlangsung. Pola ini juga dapat digunakan dengan kata sifat dan kata benda.",
-        "nuance": "Fokusnya adalah keadaan yang tetap sama, bukan dua tindakan yang berlangsung bersamaan. Apakah keadaan itu disengaja, terlupa, atau dianggap tidak biasa ditentukan oleh konteks.",
-        "memo": "Contoh: 電気をつけたまま寝る = tidur dengan lampu tetap menyala; 何も言わないまま帰る = pulang tanpa mengatakan apa pun; 昔のまま = tetap seperti dahulu.",
-        "register": "Netral; digunakan dalam percakapan maupun tulisan.",
-        "compare": [
-          {
-            "with": "～っぱなし",
-            "diff": "～まま menjelaskan keadaan yang dipertahankan tanpa perubahan. ～っぱなし sering memberi kesan tindakan dibiarkan begitu saja atau tidak dibereskan, terutama jika keadaan itu seharusnya diubah."
-          },
-          {
-            "with": "～ながら",
-            "diff": "～ながら menghubungkan dua tindakan yang dilakukan bersamaan oleh subjek yang sama. ～まま menunjukkan keadaan yang tetap berlangsung selama tindakan lain terjadi."
-          },
-          {
-            "with": "～てある",
-            "diff": "～てある menekankan keadaan hasil dari tindakan yang dilakukan dengan sengaja. ～まま hanya menyatakan bahwa keadaan tidak berubah, tanpa harus menjelaskan siapa yang sengaja mempertahankannya."
-          }
-        ],
-        "mistakes": [
-          "Untuk kata kerja yang menghasilkan keadaan, gunakan bentuk-た + まま: 電気をつけたまま, bukan 電気をつけるまま.",
-          "Untuk kata benda, gunakan の: 制服のまま.",
-          "Untuk kata sifat-な, gunakan な: 元気なまま.",
-          "Jangan menganggap ～まま selalu bermakna ceroboh; maknanya dapat netral atau positif sesuai konteks."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>電気<rt>でんき</rt></ruby>をつけたまま、<ruby>寝<rt>ね</rt></ruby>てしまいました。",
-            "id": "Saya tertidur dengan lampu tetap menyala."
-          },
-          {
-            "kanji": "<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わないまま、<ruby>部屋<rt>へや</rt></ruby>を<ruby>出<rt>で</rt></ruby>て<ruby>行<rt>い</rt></ruby>きました。",
-            "id": "Dia meninggalkan ruangan tanpa mengatakan apa pun."
-          },
-          {
-            "kanji": "<ruby>靴<rt>くつ</rt></ruby>を<ruby>履<rt>は</rt></ruby>いたまま、<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。",
-            "id": "Tolong jangan masuk ke ruangan dengan sepatu tetap dipakai."
-          },
-          {
-            "kanji": "この<ruby>町<rt>まち</rt></ruby>は<ruby>十年前<rt>じゅうねんまえ</rt></ruby>のまま、あまり<ruby>変<rt>か</rt></ruby>わっていません。",
-            "id": "Kota ini tetap seperti sepuluh tahun yang lalu dan tidak banyak berubah."
-          }
-        ]
-      },
-      {
-        "level": "N3",
         "pattern": "Kata Benda + によっては + Kalimat — bergantung pada ..., dalam beberapa kasus ...",
         "formula": "[Kata Benda yang menyatakan orang／tempat／waktu／keadaan] + によっては、[hasil atau keadaan yang hanya berlaku pada sebagian kasus]。<br>Sering diikuti ～こともある／場合もある untuk menyatakan variasi pada kasus tertentu.",
         "meaning": "tergantung pada ...; dalam beberapa kasus／untuk sebagian ...",
