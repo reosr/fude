@@ -775,7 +775,7 @@
     "bab": 2,
     "level": "N3",
     "title": "N3 Bunpou 2: Kesan, Sebab-Akibat, dan Urutan Kejadian",
-    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br><b>Pemisahan level:</b> ～にしたがって, ～に伴って, dan ～に応じて disimpan untuk daftar N2, bukan materi inti N3. Pola ～ものがある juga dipindahkan ke daftar N2.",
+    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br>Perhatikan bahwa につれて menekankan perubahan bertahap yang saling berkaitan, sedangkan とともに juga dapat berarti “bersama dengan” atau “pada saat yang sama”.",
     "grammar": [
       {
         "level": "N3",
@@ -1067,10 +1067,6 @@
         "register": "Netral hingga tulisan; umum pada penjelasan perubahan.",
         "compare": [
           {
-            "with": "～にしたがって",
-            "diff": "につれて lebih khusus untuk dua perubahan bertahap yang berjalan bersama; にしたがって juga dapat berarti mengikuti aturan atau instruksi."
-          },
-          {
             "with": "～とともに",
             "diff": "とともに punya makna “bersama dengan” dan “seiring”; につれて secara jelas menyoroti perubahan bertahap."
           }
@@ -1111,10 +1107,6 @@
           {
             "with": "～につれて",
             "diff": "につれて menekankan dua perubahan bertahap; とともに juga dapat berarti “bersama dengan” dan “pada saat yang sama”."
-          },
-          {
-            "with": "～に伴って",
-            "diff": "に伴って cenderung menekankan perubahan/akibat yang menyertai; とともに lebih luas dan dapat menandai kebersamaan."
           }
         ],
         "mistakes": [
@@ -2035,7 +2027,7 @@
     "bab": 3,
     "level": "N3",
     "title": "N3 Bunpou 3: Nasihat, Penilaian, dan Sudut Pandang",
-    "tips": "Bab ini membahas <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって, から見ると), serta <b>pembatasan, penegasan, dan hubungan antargagasan</b> (に加えて, からといって, さえ, を得ない, 反面, 一方で).<br><br><b>Pemisahan level:</b> ～に限らず, ～のみならず, dan ～にすぎない disimpan untuk daftar N2. ～について／～に関して tetap menjadi pengingat atau pembanding, bukan pola baru yang perlu dipelajari ulang.",
+    "tips": "Bab ini membahas <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって, から見ると), serta <b>penambahan dan pembatasan</b> (に加えて, からといって, さえ, を得ない, 反面, 一方で).<br><br>～に加えて menambahkan unsur lain pada hal yang sudah disebutkan. ～ばかりでなく dapat mengikuti berbagai bentuk dan menekankan bahwa sesuatu bukan hanya A, tetapi juga B. ～にすぎない dan bentuk formal sejenis tidak dibahas sebagai pola inti dalam bab ini.<br><br>～について sudah diperkenalkan sebagai penanda topik pembicaraan. Di bab ini, に関して menjadi bentuk yang lebih formal untuk menyebut topik atau bidang pembahasan.",
     "grammar": [
       {
         "level": "N3",
@@ -2508,10 +2500,6 @@
           {
             "with": "～ばかりでなく",
             "diff": "に加えて biasanya diikuti kata benda; ばかりでなく dapat mengikuti berbagai jenis bentuk dan memberi penekanan “bukan hanya”."
-          },
-          {
-            "with": "～のみならず",
-            "diff": "のみならず lebih formal dan menekankan perluasan “tidak hanya, bahkan juga”."
           }
         ],
         "mistakes": [
@@ -2536,7 +2524,7 @@
             "id": "Dalam penyelidikan kali ini, selain waktu, biaya juga diperiksa."
           }
         ],
-        "n3Focus": "Pola ini dipertahankan di N3 karena digunakan dalam beberapa kurikulum N3. Fokus N3: menambahkan satu unsur pada unsur pertama; bedakan dari のみならず yang lebih formal."
+        "n3Focus": "Pola ini dipertahankan di N3 karena digunakan dalam beberapa kurikulum N3. Fokusnya adalah menambahkan satu unsur pada unsur pertama; bandingkan dengan ～ばかりでなく yang dapat menghubungkan berbagai jenis bentuk."
       },
       {
         "level": "N3",
@@ -5633,7 +5621,7 @@
     "bab": 6,
     "level": "N3",
     "title": "N3 Bunpou 6: Sikap, Konsesi, dan Prasyarat",
-    "tips": "Bab ini membahas sikap enggan melakukan sesuatu (ようとしない), maksud atau anggapan pembicara (Vたつもりだった／Nのつもりで), ajakan akrab untuk mencoba (てごらん), hubungan konsesi atau pertentangan (ながらも、にしても), prasyarat yang harus dipenuhi terlebih dahulu (ないことには～ない), serta tindakan yang dilakukan berulang kali (てばかりいる).<br><br><b>Pemisahan level:</b> ～とはいえ dipindahkan ke staging N1, bukan materi inti N3. ～ながらも berbeda dari ～ながら N4 yang menyatakan dua kegiatan berlangsung bersamaan.",
+    "tips": "Bab ini membahas sikap enggan melakukan sesuatu (ようとしない), maksud atau anggapan pembicara (Vたつもりだった／Nのつもりで), ajakan akrab untuk mencoba (てごらん), hubungan konsesi atau pertentangan (ながらも、にしても), prasyarat yang harus dipenuhi terlebih dahulu (ないことには～ない), serta tindakan yang dilakukan berulang kali (てばかりいる).<br><br>～ながらも menyatakan bahwa suatu tindakan atau keadaan tetap terjadi meskipun ada keadaan lain yang berlawanan. Bedakan dari ～ながら yang menyatakan dua kegiatan berlangsung bersamaan. Pada ～つもり, fokus bab ini adalah Vたつもりだった dan Nのつもりで, bukan pola niat dasar.",
     "grammar": [
       {
         "level": "N3",
@@ -7028,7 +7016,7 @@
     "bab": 8,
     "level": "N3",
     "title": "N3 Bunpou 8: Syarat, Kecenderungan, dan Penghubung",
-    "tips": "Bab ini mengembangkan pola <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味, だらけ, 向き, 向け), serta <b>penghubung dan cakupan</b> (に代わって, から～にかけて, をはじめ, というのは, ところが, なぜなら, 途中で, によっては). <br><br><b>Pemisahan materi:</b> いくら～ても dan たとえ～ても mengembangkan penggunaan ～ても yang sudah dikenal di N4 dengan penekanan pada kadar atau kondisi hipotetis. Pola yang sudah diajarkan di bab sebelumnya, seperti ～たびに, tidak diulang sebagai materi baru. Beberapa ungkapan N2 yang semula tercampur dalam bank lama dipisahkan ke draf N2. Ungkapan adverbia seperti 決して～ない, 別に～ない, dan とても～ない tidak dijadikan pelajaran grammar inti tersendiri di bab ini.",
+    "tips": "Bab ini mengembangkan pola <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味, だらけ, 向き, 向け), serta <b>penghubung dan cakupan</b> (に代わって, から～にかけて, をはじめ, というのは, ところが, なぜなら, 途中で, によっては).<br><br>いくら～ても dan たとえ～ても mengembangkan penggunaan ～ても yang sudah dikenal di N4 dengan penekanan pada kadar atau kondisi hipotetis. Pola yang sudah dipelajari di bab sebelumnya, seperti ～たびに, tidak diulang sebagai materi baru. Bab ini memusatkan perhatian pada pola tata bahasa yang digunakan untuk menghubungkan syarat, keadaan, dan informasi.",
     "grammar": [
       {
         "level": "N3",
@@ -7677,10 +7665,6 @@
           {
             "with": "～によって (Bab 3 N3)",
             "diff": "によって dapat berarti tergantung pada atau menunjukkan pelaku／sarana. によっては menambahkan は untuk menyoroti kasus tertentu: 'tergantung pada ..., ada kasus yang ...'."
-          },
-          {
-            "with": "～に応じて (Bab 2 N3)",
-            "diff": "に応じて berarti tindakan／jumlah disesuaikan dengan kondisi. によっては menyatakan bahwa hasil dapat berbeda pada sebagian kasus, bukan selalu berupa penyesuaian."
           }
         ],
         "mistakes": [
