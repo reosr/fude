@@ -4953,7 +4953,7 @@
     "bab": 37,
     "level": "N4",
     "title": "Bentuk Pasif dan Sudut Pandang Kalimat",
-    "tips": "<b>Urutan materi inti:</b> (1) bentuk pasif kata kerja dan kalimat pasif dengan orang sebagai pihak yang dikenai tindakan; (2) pasif ketika benda atau bagian tubuh milik seseorang terkena tindakan; (3) benda/peristiwa sebagai informasi baru dengan が; (4) benda/peristiwa sebagai topik dengan は; dan (5) bentuk ～られています untuk fakta atau keadaan yang masih berlaku.<br><br><b>Partikel pelaku:</b> に lazim dipakai untuk menyebut orang yang melakukan tindakan pada kalimat pasif dengan manusia sebagai pihak yang dikenai. によって lazim dipakai untuk menyebut pencipta, penemu, atau pihak pembuat pada kalimat yang subjeknya benda/karya.<br><br><b>Jangan tertukar dengan bentuk potensial:</b> <ruby>食<rt>た</rt></ruby>べられる dapat berarti “bisa makan” atau “dimakan”. Perhatikan subjek, partikel, dan konteks kalimatnya. Bentuk pasif dari kata kerja Kelompok II dan <ruby>来<rt>く</rt></ruby>る memang serupa dengan bentuk potensialnya.",
+    "tips": "<b>Urutan materi inti:</b> (1) bentuk pasif kata kerja dan kalimat pasif dengan orang sebagai pihak yang dikenai tindakan; (2) pasif ketika benda atau bagian tubuh milik seseorang terkena tindakan; (3) benda/peristiwa sebagai informasi baru dengan が; (4) benda/peristiwa sebagai topik dengan は; dan (5) bentuk ～られています untuk fakta atau keadaan yang masih berlaku.<br><br><b>Partikel pelaku:</b> に lazim dipakai untuk menyebut orang yang melakukan tindakan pada kalimat pasif dengan manusia sebagai pihak yang dikenai. によって lazim dipakai untuk menyebut pencipta, penemu, atau pihak pembuat pada kalimat yang subjeknya benda/karya.<br><br><b>Jangan tertukar dengan bentuk potensial:</b> <ruby>食<rt>た</rt></ruby>べられる dapat berarti “bisa makan” atau “dimakan”. Perhatikan subjek, partikel, dan konteks kalimatnya. Bentuk pasif dari kata kerja Kelompok II dan <ruby>来<rt>く</rt></ruby>る memang serupa dengan bentuk potensialnya.<br><br><b>Ungkapan penilaian umum:</b> ～とされている menyampaikan bahwa sesuatu dianggap atau dipandang secara umum. Pola ini menggunakan bentuk pasif されている dan melaporkan pandangan yang diterima, bukan pendapat pribadi pembicara.",
     "grammar": [
       {
         "pattern": "【Pola 1】N1 は N2 に + kata kerja bentuk pasif — N1 dikenai tindakan oleh N2",
@@ -5092,6 +5092,48 @@
           {
             "kanji": "この <ruby>小説<rt>しょうせつ</rt></ruby>は <ruby>多<rt>おお</rt></ruby>くの <ruby>国<rt>くに</rt></ruby>で <ruby>読<rt>よ</rt></ruby>まれています。",
             "id": "Novel ini dibaca di banyak negara."
+          }
+        ]
+      },
+      {
+        "level": "N4",
+        "pattern": "【Pola 6】Bentuk biasa + とされている — dianggap／dipandang secara umum",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + とされている。<br>[Kata Sifat-な／Kata Benda] + （だ） + とされている。<br>Untuk menerangkan kata benda: [klausa bentuk biasa] + とされる + [Kata Benda]。",
+        "meaning": "dianggap bahwa ...; secara umum dipandang／diyakini bahwa ...",
+        "explanation": "<b>Fungsi:</b> menyampaikan bahwa suatu keadaan, penilaian, atau fakta dianggap berlaku secara umum oleh masyarakat, lembaga, atau kelompok tertentu. Pembicara tidak menyampaikan pendapat pribadi, melainkan pandangan yang diterima atau digunakan secara luas.<br><br><b>Cara membentuk:</b> gunakan kalimat bentuk biasa, lalu tambahkan とされている. Untuk kata benda dan な-adjektiva, だ dapat muncul sebelum とされている. Jika dipakai untuk menerangkan kata benda, gunakan とされる + kata benda.<br><br><b>Hubungan dengan bentuk pasif:</b> されている berasal dari bentuk pasif する, sehingga pola ini cocok dipelajari setelah pembentukan kalimat pasif. Bedakan dari ～と言われている yang lebih menekankan bahwa suatu hal dikatakan atau diberitakan; ～とされている menekankan status sebagai hal yang dianggap atau diterima secara umum.",
+        "nuance": "Memberi jarak dari pendapat pribadi penulis: sesuatu disampaikan sebagai pandangan yang umum diterima atau dianggap benar oleh pihak tertentu.",
+        "memo": "Pola ini sering dipakai dalam penjelasan: ～とされている (dianggap), ～と考えられている (diperkirakan／dianggap), ～と言われている (dikatakan). Nuansanya tidak selalu sama.",
+        "register": "Formal; sering muncul dalam tulisan informatif, berita, laporan, dan teks akademis.",
+        "compare": [
+          {
+            "with": "～そうだ (kabar, N4)",
+            "diff": "～そうだ meneruskan kabar dari sumber tertentu. ～とされている menyampaikan pandangan atau penilaian yang dianggap berlaku secara luas."
+          },
+          {
+            "with": "～と考えられている",
+            "diff": "Keduanya menyampaikan pandangan umum. ～と考えられている lebih eksplisit menekankan proses berpikir atau penilaian; ～とされている menyoroti status sebagai pandangan yang diterima."
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakannya untuk kabar pribadi yang belum jelas sumber atau penerimaannya; untuk kabar biasa, ～そうだ atau ～らしい mungkin lebih sesuai.",
+          "Pastikan klausa sebelum とされている membentuk pernyataan yang lengkap."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>神社<rt>じんじゃ</rt></ruby>は、<ruby>町<rt>まち</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>古<rt>ふる</rt></ruby>いものとされています。",
+            "id": "Kuil ini dianggap sebagai yang tertua di kota."
+          },
+          {
+            "kanji": "この<ruby>方法<rt>ほうほう</rt></ruby>は、<ruby>安全<rt>あんぜん</rt></ruby>だとされています。",
+            "id": "Metode ini dianggap aman."
+          },
+          {
+            "kanji": "この<ruby>建物<rt>たてもの</rt></ruby>は、<ruby>明治時代<rt>めいじじだい</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられたとされています。",
+            "id": "Bangunan ini dianggap telah dibangun pada zaman Meiji."
+          },
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>春<rt>はる</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>生活<rt>せいかつ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まる<ruby>季節<rt>きせつ</rt></ruby>だとされています。",
+            "id": "Di Jepang, musim semi dianggap sebagai musim dimulainya kehidupan yang baru."
           }
         ]
       }
