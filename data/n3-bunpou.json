@@ -17433,7 +17433,7 @@
             "title": "Membeli produk",
             "formula": "[Pembeli] は + 品物（しょうひん／produk atau barang dagangan）を + 購入する（こうにゅうする／membeli）。",
             "explanation": "は memperkenalkan pembeli. を menandai barang yang dibeli. 購入する（こうにゅうする／membeli） lebih formal daripada 買う（かう／membeli） dan sering muncul dalam transaksi atau tulisan bisnis.",
-            "sourcePhrase": "商品を購入する"
+            "sourcePhrase": "品物を購入する"
           }
         ]
       },
