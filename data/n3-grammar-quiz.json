@@ -6193,16 +6193,16 @@
       {
         "id": "b79-v1",
         "type": "vocab",
-        "question": "Pilih kata yang berarti hukum atau undang-undang.",
-        "sentence": "この国では、（ ___ ）に従って問題を解決します。",
-        "answer": "法律",
+        "question": "Pilih kata yang berarti pelanggaran terhadap aturan atau ketentuan.",
+        "sentence": "交通規則に（ ___ ）した場合、決められた手続きに従って対応されます。",
+        "answer": "違反",
         "options": [
-          "法律",
-          "判決",
-          "証拠",
-          "犯罪"
+          "違反",
+          "証明",
+          "犯罪",
+          "判決"
         ],
-        "explanation": "法律（ほうりつ）berarti hukum atau undang-undang."
+        "explanation": "違反（いはん）berarti pelanggaran terhadap aturan, hukum, atau ketentuan."
       },
       {
         "id": "b79-v2",
@@ -6222,11 +6222,11 @@
         "id": "b79-v3",
         "type": "vocab",
         "question": "Pilih kata yang berarti hakim.",
-        "sentence": "（ ___ ）が、証拠を確認して判決を出しました。",
+        "sentence": "（ ___ ）が、事件の状況を確認して判決を出しました。",
         "answer": "裁判官",
         "options": [
           "裁判官",
-          "弁護士",
+          "審判",
           "政治家",
           "候補者"
         ],
@@ -6235,16 +6235,16 @@
       {
         "id": "b79-v4",
         "type": "vocab",
-        "question": "Pilih kata yang berarti pengacara.",
-        "sentence": "裁判の前に、（ ___ ）に相談しました。",
-        "answer": "弁護士",
+        "question": "Pilih kata yang berarti pelaku kejahatan.",
+        "sentence": "警察は、事件に関わった（ ___ ）を探しています。",
+        "answer": "犯人",
         "options": [
-          "弁護士",
+          "犯人",
           "容疑者",
-          "警察官",
-          "裁判官"
+          "原告",
+          "被告"
         ],
-        "explanation": "弁護士（べんごし）adalah ahli hukum yang memberikan bantuan atau pembelaan hukum."
+        "explanation": "犯人（はんにん）adalah orang yang benar-benar melakukan tindak kejahatan. 容疑者（ようぎしゃ）adalah orang yang masih dicurigai."
       },
       {
         "id": "b79-v5",
@@ -6256,7 +6256,7 @@
           "判決",
           "証言",
           "捜査",
-          "罰金"
+          "刑罰"
         ],
         "explanation": "判決（はんけつ）adalah keputusan resmi yang dikeluarkan pengadilan."
       },
@@ -6277,16 +6277,16 @@
       {
         "id": "b79-v7",
         "type": "vocab",
-        "question": "Pilih kata yang berarti bukti.",
-        "sentence": "警察は、事件に関係する（ ___ ）を集めています。",
-        "answer": "証拠",
+        "question": "Pilih kata yang berarti pembuktian atau verifikasi.",
+        "sentence": "本人であることを（ ___ ）するために、身分証明書を見せました。",
+        "answer": "証明",
         "options": [
-          "証拠",
-          "法律",
-          "政党",
-          "判決"
+          "証明",
+          "違反",
+          "判決",
+          "証言"
         ],
-        "explanation": "証拠（しょうこ）adalah sesuatu yang digunakan untuk mendukung atau memeriksa suatu dugaan."
+        "explanation": "証明（しょうめい）berarti membuktikan atau memverifikasi suatu hal."
       },
       {
         "id": "b79-v8",
@@ -6298,7 +6298,7 @@
           "捜査",
           "選挙",
           "裁判",
-          "政治"
+          "批判"
         ],
         "explanation": "捜査（そうさ）berarti penyelidikan terhadap suatu perkara."
       },
@@ -6319,16 +6319,16 @@
       {
         "id": "b79-v10",
         "type": "vocab",
-        "question": "Pilih kata yang berarti denda uang.",
-        "sentence": "交通規則に違反したため、（ ___ ）を払いました。",
-        "answer": "罰金",
+        "question": "Pilih kata yang berarti kejahatan atau kesalahan yang dilakukan seseorang.",
+        "sentence": "自分の（ ___ ）を認めて、相手に謝りました。",
+        "answer": "罪",
         "options": [
-          "罰金",
-          "懲役",
-          "証拠",
-          "判決"
+          "罪",
+          "刑罰",
+          "判決",
+          "犯罪"
         ],
-        "explanation": "罰金（ばっきん）adalah hukuman berupa pembayaran uang."
+        "explanation": "罪（つみ）dapat berarti tindak kejahatan atau kesalahan yang dilakukan seseorang."
       },
       {
         "id": "b79-v11",
@@ -6375,16 +6375,16 @@
       {
         "id": "b79-v14",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti membela secara hukum.",
-        "sentence": "弁護士は、裁判で被告を（ ___ ）しました。",
-        "answer": "弁護",
+        "question": "Pilih kata kerja yang berarti memberikan kritik atau penilaian kritis terhadap sesuatu.",
+        "sentence": "市民は、新しい政策を厳しく（ ___ ）しました。",
+        "answer": "批判",
         "options": [
-          "弁護",
+          "批判",
           "処罰",
           "逮捕",
           "起訴"
         ],
-        "explanation": "弁護する（べんごする）berarti memberikan pembelaan hukum."
+        "explanation": "批判する（ひはんする）berarti mengkritik atau memberikan penilaian kritis terhadap suatu gagasan, kebijakan, atau tindakan."
       },
       {
         "id": "b79-v15",
