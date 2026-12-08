@@ -5903,30 +5903,30 @@
       {
         "id": "b77-v1",
         "type": "vocab",
-        "question": "Pilih kata yang berarti peneliti.",
-        "sentence": "大学の（ ___ ）が、新しい技術について研究しています。",
-        "answer": "研究者",
+        "question": "Pilih istilah yang berarti dana atau anggaran penelitian.",
+        "sentence": "この研究を続けるには、十分な（ ___ ）が必要です。",
+        "answer": "研究費",
         "options": [
-          "研究者",
-          "研究",
-          "資料",
+          "研究費",
+          "研究機関",
+          "参考文献",
           "課題"
         ],
-        "explanation": "研究者（けんきゅうしゃ）adalah orang yang melakukan penelitian."
+        "explanation": "研究費（けんきゅうひ）adalah dana yang digunakan untuk membiayai kegiatan penelitian."
       },
       {
         "id": "b77-v2",
         "type": "vocab",
-        "question": "Pilih kata yang berarti eksperimen atau percobaan.",
-        "sentence": "この研究では、来週から新しい（ ___ ）を始めます。",
-        "answer": "実験",
+        "question": "Pilih kata yang berarti sampel atau bahan yang diambil untuk penelitian.",
+        "sentence": "水質を調べるために、川から（ ___ ）を採取しました。",
+        "answer": "試料",
         "options": [
-          "実験",
-          "調査",
-          "観察",
-          "発明"
+          "試料",
+          "仮説",
+          "理論",
+          "成果"
         ],
-        "explanation": "実験（じっけん）adalah percobaan untuk menguji sesuatu."
+        "explanation": "試料（しりょう）adalah sampel atau bahan yang diambil untuk diperiksa atau dianalisis."
       },
       {
         "id": "b77-v3",
@@ -5945,44 +5945,44 @@
       {
         "id": "b77-v4",
         "type": "vocab",
-        "question": "Pilih kata yang berarti penyelidikan atau survei.",
-        "sentence": "地域の人に質問して、生活について（ ___ ）しました。",
-        "answer": "調査",
+        "question": "Pilih kata yang berarti kuesioner atau angket.",
+        "sentence": "学生に（ ___ ）を配り、学習方法について意見を集めました。",
+        "answer": "アンケート",
         "options": [
-          "調査",
-          "分析",
-          "比較",
-          "記述"
+          "アンケート",
+          "参考文献",
+          "研究費",
+          "試料"
         ],
-        "explanation": "調査（ちょうさ）berarti penyelidikan atau survei untuk mengumpulkan informasi."
+        "explanation": "アンケート adalah daftar pertanyaan yang dibagikan untuk mengumpulkan jawaban atau pendapat responden."
       },
       {
         "id": "b77-v5",
         "type": "vocab",
         "question": "Pilih kata yang berarti analisis.",
-        "sentence": "集めたデータを（ ___ ）して、原因を調べます。",
+        "sentence": "集めたデータの（ ___ ）を行い、全体の特徴をまとめます。",
         "answer": "分析",
         "options": [
           "分析",
-          "観察",
-          "発見",
+          "観測",
+          "考察",
           "測定"
         ],
-        "explanation": "分析（ぶんせき）adalah proses menguraikan data atau informasi agar lebih mudah dipahami."
+        "explanation": "分析（ぶんせき）adalah proses menguraikan data atau informasi agar ciri dan hubungannya lebih mudah dipahami."
       },
       {
         "id": "b77-v6",
         "type": "vocab",
-        "question": "Pilih kata yang berarti mengamati.",
-        "sentence": "研究者は植物の成長を毎日（ ___ ）しています。",
-        "answer": "観察",
+        "question": "Pilih kata yang berarti pengamatan atau observasi terukur, misalnya terhadap bintang.",
+        "sentence": "天文台では、望遠鏡を使って星を（ ___ ）しています。",
+        "answer": "観測",
         "options": [
-          "観察",
-          "比較",
-          "発明",
-          "証明"
+          "観測",
+          "測定",
+          "考察",
+          "分析"
         ],
-        "explanation": "観察（かんさつ）berarti memperhatikan keadaan atau perubahan dengan saksama."
+        "explanation": "観測（かんそく）digunakan untuk mengamati dan mencatat fenomena, misalnya bintang atau cuaca."
       },
       {
         "id": "b77-v7",
@@ -6001,112 +6001,112 @@
       {
         "id": "b77-v8",
         "type": "vocab",
-        "question": "Pilih kata yang berarti perbandingan.",
-        "sentence": "二つのデータを（ ___ ）して、違いを調べます。",
-        "answer": "比較",
+        "question": "Pilih kata yang berarti perubahan atau perkembangan dari waktu ke waktu.",
+        "sentence": "このグラフは、過去十年間の売上の（ ___ ）を示しています。",
+        "answer": "推移",
         "options": [
-          "比較",
-          "分析",
-          "観察",
-          "記述"
+          "推移",
+          "成果",
+          "課題",
+          "要因"
         ],
-        "explanation": "比較（ひかく）berarti perbandingan antara dua hal atau lebih."
+        "explanation": "推移（すいい）menunjukkan bagaimana suatu keadaan atau angka berubah dari waktu ke waktu."
       },
       {
         "id": "b77-v9",
         "type": "vocab",
-        "question": "Pilih kata yang berarti kesimpulan.",
-        "sentence": "話し合いのあとで、全員で（ ___ ）を出しました。",
-        "answer": "結論",
+        "question": "Pilih kata yang berarti hasil atau pencapaian dari penelitian.",
+        "sentence": "長年の研究によって、大きな（ ___ ）が得られました。",
+        "answer": "成果",
         "options": [
-          "結論",
+          "成果",
           "仮説",
           "課題",
-          "手順"
+          "手法"
         ],
-        "explanation": "結論（けつろん）adalah hasil akhir dari pembahasan atau proses berpikir."
+        "explanation": "成果（せいか）adalah hasil atau pencapaian yang diperoleh dari suatu kegiatan atau penelitian."
       },
       {
         "id": "b77-v10",
         "type": "vocab",
-        "question": "Pilih kata yang berarti urutan langkah atau prosedur.",
-        "sentence": "実験を始める前に、作業の（ ___ ）を確認してください。",
-        "answer": "手順",
+        "question": "Pilih kata yang berarti metode atau pendekatan khusus.",
+        "sentence": "研究の（ ___ ）を選ぶ前に、目的をはっきりさせます。",
+        "answer": "手法",
         "options": [
-          "手順",
-          "資料",
-          "影響",
+          "手法",
+          "参考文献",
+          "要因",
           "理論"
         ],
-        "explanation": "手順（てじゅん）adalah urutan langkah yang dilakukan untuk menyelesaikan pekerjaan."
+        "explanation": "手法（しゅほう）adalah metode atau pendekatan khusus yang digunakan untuk mencapai tujuan."
       },
       {
         "id": "b77-v11",
         "type": "vocab",
-        "question": "Pilih kata yang berarti bahan atau dokumen referensi.",
-        "sentence": "発表のために、必要な（ ___ ）を集めます。",
-        "answer": "資料",
+        "question": "Pilih kata yang berarti referensi atau daftar pustaka.",
+        "sentence": "レポートを書く前に、関連する（ ___ ）を確認します。",
+        "answer": "参考文献",
         "options": [
-          "資料",
+          "参考文献",
           "課題",
-          "技術",
-          "結論"
+          "精度",
+          "成果"
         ],
-        "explanation": "資料（しりょう）adalah bahan, data, atau dokumen yang digunakan sebagai referensi."
+        "explanation": "参考文献（さんこうぶんけん）adalah sumber bacaan yang dirujuk dalam penelitian atau penulisan laporan."
       },
       {
         "id": "b77-v12",
         "type": "vocab",
-        "question": "Pilih kata yang berarti teknik atau teknologi.",
-        "sentence": "新しい（ ___ ）を使えば、作業が簡単になります。",
-        "answer": "技術",
+        "question": "Pilih kata yang berarti tingkat ketelitian atau akurasi.",
+        "sentence": "この測定器は（ ___ ）が高く、小さな変化も正確に測れます。",
+        "answer": "精度",
         "options": [
-          "技術",
+          "精度",
           "理論",
           "仮説",
-          "手順"
+          "影響"
         ],
-        "explanation": "技術（ぎじゅつ）berarti teknik atau teknologi yang digunakan untuk melakukan sesuatu."
+        "explanation": "精度（せいど）menunjukkan tingkat ketelitian atau akurasi hasil pengukuran."
       },
       {
         "id": "b77-v13",
         "type": "vocab",
-        "question": "Pilih kata yang berarti membuktikan.",
-        "sentence": "実験の結果、その理論が正しいことを（ ___ ）しました。",
-        "answer": "証明",
+        "question": "Pilih kata yang berarti keterulangan hasil dalam kondisi dan metode yang sama.",
+        "sentence": "同じ条件で同じ結果が得られるかどうかは、研究の（ ___ ）を確認するうえで重要です。",
+        "answer": "再現性",
         "options": [
-          "証明",
-          "発見",
-          "発明",
-          "検討"
+          "再現性",
+          "試作品",
+          "研究費",
+          "参考文献"
         ],
-        "explanation": "証明（しょうめい）berarti membuktikan bahwa sesuatu benar dengan alasan atau bukti."
+        "explanation": "再現性（さいげんせい）menunjukkan apakah hasil yang sama atau sangat mirip dapat diperoleh kembali ketika kondisi dan metode pengujian dibuat sama."
       },
       {
         "id": "b77-v14",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti menerapkan teori pada bidang lain.",
-        "sentence": "この理論は、別の分野にも（ ___ ）することができます。",
-        "answer": "応用",
+        "question": "Pilih kata kerja yang berarti menerapkan pengetahuan atau teori pada bidang lain.",
+        "sentence": "この理論は、別の分野にも（ ___ ）ことができます。",
+        "answer": "応用する",
         "options": [
-          "応用",
-          "導入",
-          "改良",
-          "開発"
+          "応用する",
+          "導入する",
+          "改良する",
+          "開発する"
         ],
-        "explanation": "応用する（おうようする）berarti menerapkan pengetahuan atau teori untuk kebutuhan lain."
+        "explanation": "応用する（おうようする）berarti menerapkan pengetahuan atau teori untuk bidang atau kebutuhan lain."
       },
       {
         "id": "b77-v15",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti menyempurnakan atau memperbaiki kualitas.",
-        "sentence": "使いやすくするために、製品を（ ___ ）する必要があります。",
-        "answer": "改良",
+        "question": "Pilih kata kerja yang berarti meningkatkan mutu atau fungsi produk.",
+        "sentence": "使いやすくするために、製品を（ ___ ）必要があります。",
+        "answer": "改良する",
         "options": [
-          "改良",
-          "開発",
-          "導入",
-          "実用化"
+          "改良する",
+          "開発する",
+          "導入する",
+          "実用化する"
         ],
         "explanation": "改良する（かいりょうする）berarti memperbaiki atau menyempurnakan agar kualitas atau fungsinya meningkat."
       }
