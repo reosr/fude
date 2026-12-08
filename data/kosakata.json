@@ -11793,204 +11793,108 @@
     "bab": 39,
     "vocab": [
       {
-        "kanji": "病気",
-        "kana": "びょうき",
-        "romaji": "byouki",
-        "meaning": "sakit/penyakit",
-        "imageQuery": "illness",
-        "imageUrl": "https://loremflickr.com/400/300/illness"
-      },
-      {
-        "kanji": "約束",
-        "kana": "やくそく",
-        "romaji": "yakusoku",
-        "meaning": "janji",
-        "imageQuery": "promise",
-        "imageUrl": "https://loremflickr.com/400/300/promise"
-      },
-      {
-        "kanji": "理由",
-        "kana": "りゆう",
-        "romaji": "riyuu",
-        "meaning": "alasan",
-        "imageQuery": "reason",
-        "imageUrl": "https://loremflickr.com/400/300/reason"
-      },
-      {
         "kanji": "目的",
         "kana": "もくてき",
         "romaji": "mokuteki",
-        "meaning": "tujuan",
-        "imageQuery": "purpose",
-        "imageUrl": "https://loremflickr.com/400/300/purpose"
-      },
-      {
-        "kanji": "健康",
-        "kana": "けんこう",
-        "romaji": "kenkou",
-        "meaning": "kesehatan",
-        "imageQuery": "health",
-        "imageUrl": "https://loremflickr.com/400/300/health"
-      },
-      {
-        "kanji": "家族",
-        "kana": "かぞく",
-        "romaji": "kazoku",
-        "meaning": "keluarga",
-        "imageQuery": "family",
-        "imageUrl": "https://loremflickr.com/400/300/family"
-      },
-      {
-        "kanji": "残念",
-        "kana": "ざんねん",
-        "romaji": "zannen",
-        "meaning": "sayang/disayangkan",
-        "imageQuery": "unfortunate",
-        "imageUrl": "https://loremflickr.com/400/300/unfortunate"
-      },
-      {
-        "kanji": "休みます",
-        "kana": "やすみます",
-        "romaji": "yasumimasu",
-        "meaning": "beristirahat/libur",
-        "imageQuery": "rest",
-        "imageUrl": "https://loremflickr.com/400/300/rest"
-      },
-      {
-        "kanji": "〜ので",
-        "kana": "〜ので",
-        "romaji": "~node",
-        "meaning": "karena",
-        "imageQuery": "because",
-        "imageUrl": "https://loremflickr.com/400/300/because"
-      },
-      {
-        "kanji": "〜のに",
-        "kana": "〜のに",
-        "romaji": "~noni",
-        "meaning": "padahal/meskipun",
-        "imageQuery": "despite",
-        "imageUrl": "https://loremflickr.com/400/300/despite"
+        "meaning": "tujuan; sasaran yang ingin dicapai",
+        "imageQuery": "goal purpose target",
+        "imageUrl": "https://loremflickr.com/400/300/goal-purpose"
       },
       {
         "kanji": "ハイキング",
         "kana": "ハイキング",
         "romaji": "haikingu",
-        "meaning": "hiking; berjalan-jalan di alam",
-        "imageQuery": "hiking",
-        "imageUrl": "https://loremflickr.com/400/300/hiking"
+        "meaning": "hiking; berjalan-jalan menikmati alam",
+        "imageQuery": "hiking in nature trail",
+        "imageUrl": "https://loremflickr.com/400/300/hiking-nature"
       },
       {
         "kanji": "操作",
         "kana": "そうさ",
         "romaji": "sousa",
-        "meaning": "pengoperasian; cara mengoperasikan",
-        "imageQuery": "operation",
-        "imageUrl": "https://loremflickr.com/400/300/operation"
-      },
-      {
-        "kanji": "太ります",
-        "kana": "ふとります",
-        "romaji": "futorimasu",
-        "meaning": "bertambah gemuk",
-        "imageQuery": "get fat",
-        "imageUrl": "https://loremflickr.com/400/300/get-fat"
-      },
-      {
-        "kanji": "痩せます",
-        "kana": "やせます",
-        "romaji": "yasemasu",
-        "meaning": "menjadi kurus",
-        "imageQuery": "lose weight",
-        "imageUrl": "https://loremflickr.com/400/300/lose-weight"
+        "meaning": "pengoperasian; tindakan mengendalikan alat atau mesin",
+        "imageQuery": "operating a machine",
+        "imageUrl": "https://loremflickr.com/400/300/machine-operation"
       },
       {
         "kanji": "硬い",
         "kana": "かたい",
         "romaji": "katai",
-        "meaning": "keras",
-        "imageQuery": "hard, tough",
-        "imageUrl": "https://loremflickr.com/400/300/hard-tough"
+        "meaning": "keras; tidak mudah ditekan atau dibengkokkan",
+        "imageQuery": "hard solid material",
+        "imageUrl": "https://loremflickr.com/400/300/hard-material"
       },
       {
         "kanji": "軟らかい",
         "kana": "やわらかい",
         "romaji": "yawarakai",
-        "meaning": "lunak; lembut",
-        "imageQuery": "soft, tender",
-        "imageUrl": "https://loremflickr.com/400/300/soft-tender"
+        "meaning": "lunak; lembut; mudah ditekan atau dikunyah",
+        "imageQuery": "soft material",
+        "imageUrl": "https://loremflickr.com/400/300/soft-material"
       },
       {
         "kanji": "答えます",
         "kana": "こたえます",
         "romaji": "kotaemasu",
-        "meaning": "menjawab",
-        "imageQuery": "answer [a question]",
-        "imageUrl": "https://loremflickr.com/400/300/answer-a-question"
+        "meaning": "menjawab pertanyaan; memberikan jawaban",
+        "imageQuery": "answering a question",
+        "imageUrl": "https://loremflickr.com/400/300/answer-question"
       },
       {
         "kanji": "倒れます",
         "kana": "たおれます",
         "romaji": "taoremasu",
-        "meaning": "roboh; tumbang",
-        "imageQuery": "[a building] fall down",
-        "imageUrl": "https://loremflickr.com/400/300/a-building-fall-down"
+        "meaning": "roboh; tumbang; jatuh ke samping atau ke tanah",
+        "imageQuery": "fallen tree after storm",
+        "imageUrl": "https://loremflickr.com/400/300/fallen-tree"
       },
       {
         "kanji": "通ります",
         "kana": "とおります",
         "romaji": "toorimasu",
-        "meaning": "melewati; melintasi",
-        "imageQuery": "pass [along a street]",
-        "imageUrl": "https://loremflickr.com/400/300/pass-along-a-street"
-      },
-      {
-        "kanji": "死にます",
-        "kana": "しにます",
-        "romaji": "shinimasu",
-        "meaning": "meninggal",
-        "imageQuery": "die",
-        "imageUrl": "https://loremflickr.com/400/300/die"
+        "meaning": "melewati; melintasi suatu jalan atau tempat",
+        "imageQuery": "walking along a street",
+        "imageUrl": "https://loremflickr.com/400/300/walking-street"
       },
       {
         "kanji": "びっくりします",
         "kana": "びっくりします",
-        "romaji": "bikkurishimasu",
-        "meaning": "terkejut",
-        "imageQuery": "be surprised",
-        "imageUrl": "https://loremflickr.com/400/300/be-surprised"
+        "romaji": "bikkuri shimasu",
+        "meaning": "terkejut; kaget karena sesuatu yang tidak diduga",
+        "imageQuery": "surprised reaction",
+        "imageUrl": "https://loremflickr.com/400/300/surprised"
       },
       {
         "kanji": "がっかりします",
         "kana": "がっかりします",
-        "romaji": "gakkarishimasu",
-        "meaning": "kecewa",
-        "imageQuery": "be disappointed",
-        "imageUrl": "https://loremflickr.com/400/300/be-disappointed"
+        "romaji": "gakkari shimasu",
+        "meaning": "kecewa; merasa kehilangan semangat karena hasil tidak sesuai harapan",
+        "imageQuery": "disappointed reaction",
+        "imageUrl": "https://loremflickr.com/400/300/disappointed"
       },
       {
         "kanji": "安心します",
         "kana": "あんしんします",
-        "romaji": "anshinshimasu",
-        "meaning": "merasa lega",
-        "imageQuery": "be relieved",
-        "imageUrl": "https://loremflickr.com/400/300/be-relieved"
+        "romaji": "anshin shimasu",
+        "meaning": "merasa lega; menjadi tenang setelah kekhawatiran berkurang",
+        "imageQuery": "relieved feeling",
+        "imageUrl": "https://loremflickr.com/400/300/relieved"
       },
       {
         "kanji": "遅刻します",
         "kana": "ちこくします",
-        "romaji": "chikokushimasu",
-        "meaning": "terlambat datang",
-        "imageQuery": "be late",
-        "imageUrl": "https://loremflickr.com/400/300/be-late"
+        "romaji": "chikoku shimasu",
+        "meaning": "terlambat datang ke sekolah, kerja, atau janji",
+        "imageQuery": "late for school clock",
+        "imageUrl": "https://loremflickr.com/400/300/late-clock"
       },
       {
         "kanji": "早退します",
         "kana": "そうたいします",
-        "romaji": "soutaishimasu",
-        "meaning": "pulang lebih awal",
-        "imageQuery": "leave (work or school) earlier than usual",
-        "imageUrl": "https://loremflickr.com/400/300/leave-work-or-school-earlier-than-usual"
+        "romaji": "soutai shimasu",
+        "meaning": "pulang lebih awal sebelum waktu selesai yang biasa",
+        "imageQuery": "leaving office early",
+        "imageUrl": "https://loremflickr.com/400/300/leaving-office"
       },
       {
         "kanji": "地震",
@@ -12001,42 +11905,34 @@
         "imageUrl": "https://loremflickr.com/400/300/earthquake"
       },
       {
-        "kanji": "台風",
-        "kana": "たいふう",
-        "romaji": "taifuu",
-        "meaning": "topan; taifun",
-        "imageQuery": "typhoon",
-        "imageUrl": "https://loremflickr.com/400/300/typhoon"
-      },
-      {
         "kanji": "火事",
         "kana": "かじ",
         "romaji": "kaji",
-        "meaning": "kebakaran",
-        "imageQuery": "fire",
-        "imageUrl": "https://loremflickr.com/400/300/fire"
+        "meaning": "kebakaran; peristiwa terjadinya api yang tidak terkendali",
+        "imageQuery": "fire engine responding to fire",
+        "imageUrl": "https://loremflickr.com/400/300/fire-truck"
       },
       {
         "kanji": "事故",
         "kana": "じこ",
         "romaji": "jiko",
-        "meaning": "kecelakaan",
-        "imageQuery": "accident",
-        "imageUrl": "https://loremflickr.com/400/300/accident"
+        "meaning": "kecelakaan; kejadian yang tidak direncanakan dan menimbulkan kerugian",
+        "imageQuery": "road accident emergency vehicles",
+        "imageUrl": "https://loremflickr.com/400/300/road-accident"
       },
       {
         "kanji": "汗",
         "kana": "あせ",
         "romaji": "ase",
         "meaning": "keringat",
-        "imageQuery": "sweat",
+        "imageQuery": "sweat after exercise",
         "imageUrl": "https://loremflickr.com/400/300/sweat"
       },
       {
         "kanji": "タオル",
         "kana": "タオル",
         "romaji": "taoru",
-        "meaning": "handuk",
+        "meaning": "handuk; kain untuk mengeringkan tubuh atau benda",
         "imageQuery": "towel",
         "imageUrl": "https://loremflickr.com/400/300/towel"
       },
@@ -12044,193 +11940,97 @@
         "kanji": "石鹸",
         "kana": "せっけん",
         "romaji": "sekken",
-        "meaning": "sabun",
-        "imageQuery": "soap",
+        "meaning": "sabun; bahan untuk membersihkan tangan atau tubuh",
+        "imageQuery": "bar soap",
         "imageUrl": "https://loremflickr.com/400/300/soap"
       },
       {
         "kanji": "大勢",
         "kana": "おおぜい",
         "romaji": "oozei",
-        "meaning": "banyak orang; orang banyak",
-        "imageQuery": "a great number of people",
-        "imageUrl": "https://loremflickr.com/400/300/a-great-number-of-people"
+        "meaning": "banyak orang; sejumlah besar orang",
+        "imageQuery": "large crowd of people",
+        "imageUrl": "https://loremflickr.com/400/300/crowd"
       },
       {
         "kanji": "途中で",
         "kana": "とちゅうで",
-        "romaji": "tochuude",
-        "meaning": "di tengah jalan",
-        "imageQuery": "on the way",
-        "imageUrl": "https://loremflickr.com/400/300/on-the-way"
+        "romaji": "tochuu de",
+        "meaning": "di tengah perjalanan; di tengah proses melakukan sesuatu",
+        "imageQuery": "midway along a journey",
+        "imageUrl": "https://loremflickr.com/400/300/journey"
       },
       {
         "kanji": "喧嘩します",
         "kana": "けんかします",
-        "romaji": "kenkashimasu",
-        "meaning": "bertengkar; berkelahi",
-        "imageQuery": "quarrel, fight",
-        "imageUrl": "https://loremflickr.com/400/300/quarrel-fight"
+        "romaji": "kenka shimasu",
+        "meaning": "bertengkar; berselisih dengan orang lain",
+        "imageQuery": "people arguing",
+        "imageUrl": "https://loremflickr.com/400/300/argument"
       },
       {
         "kanji": "離婚します",
         "kana": "りこんします",
-        "romaji": "rikonshimasu",
-        "meaning": "bercerai",
-        "imageQuery": "divorce",
+        "romaji": "rikon shimasu",
+        "meaning": "bercerai; mengakhiri hubungan pernikahan secara hukum",
+        "imageQuery": "divorce paperwork",
         "imageUrl": "https://loremflickr.com/400/300/divorce"
       },
       {
         "kanji": "複雑な",
         "kana": "ふくざつな",
-        "romaji": "fukuzatsuna",
-        "meaning": "rumit; kompleks",
-        "imageQuery": "complicated, complex",
-        "imageUrl": "https://loremflickr.com/400/300/complicated-complex"
+        "romaji": "fukuzatsu na",
+        "meaning": "rumit; kompleks; terdiri dari banyak bagian yang saling berkaitan",
+        "imageQuery": "complex maze",
+        "imageUrl": "https://loremflickr.com/400/300/maze"
       },
       {
         "kanji": "邪魔な",
         "kana": "じゃまな",
-        "romaji": "jamana",
-        "meaning": "mengganggu; menghalangi",
-        "imageQuery": "obstructive",
-        "imageUrl": "https://loremflickr.com/400/300/obstructive"
+        "romaji": "jama na",
+        "meaning": "mengganggu; menghalangi; menjadi penghambat",
+        "imageQuery": "obstacle blocking a path",
+        "imageUrl": "https://loremflickr.com/400/300/obstacle"
       },
       {
         "kanji": "汚い",
         "kana": "きたない",
         "romaji": "kitanai",
-        "meaning": "kotor",
-        "imageQuery": "dirty",
-        "imageUrl": "https://loremflickr.com/400/300/dirty"
+        "meaning": "kotor; tidak bersih",
+        "imageQuery": "dirty messy room",
+        "imageUrl": "https://loremflickr.com/400/300/dirty-room"
       },
       {
         "kanji": "嬉しい",
         "kana": "うれしい",
         "romaji": "ureshii",
-        "meaning": "senang; gembira",
-        "imageQuery": "glad, happy",
-        "imageUrl": "https://loremflickr.com/400/300/glad-happy"
+        "meaning": "senang; gembira karena sesuatu yang menyenangkan terjadi",
+        "imageQuery": "happy cheerful expression",
+        "imageUrl": "https://loremflickr.com/400/300/happy"
       },
       {
         "kanji": "悲しい",
         "kana": "かなしい",
         "romaji": "kanashii",
-        "meaning": "sedih",
-        "imageQuery": "sad",
+        "meaning": "sedih; merasa duka atau kehilangan",
+        "imageQuery": "sad thoughtful expression",
         "imageUrl": "https://loremflickr.com/400/300/sad"
       },
       {
         "kanji": "恥ずかしい",
         "kana": "はずかしい",
         "romaji": "hazukashii",
-        "meaning": "malu",
-        "imageQuery": "embarrassed, ashamed",
-        "imageUrl": "https://loremflickr.com/400/300/embarrassed-ashamed"
+        "meaning": "malu; merasa canggung atau segan karena suatu keadaan",
+        "imageQuery": "embarrassed expression",
+        "imageUrl": "https://loremflickr.com/400/300/embarrassed"
       },
       {
         "kanji": "お見合い",
         "kana": "おみあい",
         "romaji": "omiai",
-        "meaning": "pertemuan perkenalan untuk tujuan pernikahan",
-        "imageQuery": "interview with a view to marriage",
-        "imageUrl": "https://loremflickr.com/400/300/interview-with-a-view-to-marriage"
-      },
-      {
-        "kanji": "電話代",
-        "kana": "でんわだい",
-        "romaji": "denwadai",
-        "meaning": "biaya telepon",
-        "imageQuery": "telephone charge",
-        "imageUrl": "https://loremflickr.com/400/300/telephone-charge"
-      },
-      {
-        "kanji": "～代",
-        "kana": "～だい",
-        "romaji": "～dai",
-        "meaning": "biaya ~; ongkos ~",
-        "imageQuery": "charge, fare, fee",
-        "imageUrl": "https://loremflickr.com/400/300/charge-fare-fee"
-      },
-      {
-        "kanji": "フロント",
-        "kana": "フロント",
-        "romaji": "furonto",
-        "meaning": "resepsionis; meja depan",
-        "imageQuery": "front desk",
-        "imageUrl": "https://loremflickr.com/400/300/front-desk"
-      },
-      {
-        "kanji": "～号室",
-        "kana": "～ごうしつ",
-        "romaji": "～goushitsu",
-        "meaning": "kamar nomor ~",
-        "imageQuery": "room number －",
-        "imageUrl": "https://loremflickr.com/400/300/room-number"
-      },
-      {
-        "kanji": "お疲れさまでした。",
-        "kana": "おつかれさまでした。",
-        "romaji": "otsukaresama deshita.",
-        "meaning": "terima kasih atas kerja kerasnya",
-        "imageQuery": "Thank you for your hard work.",
-        "imageUrl": "https://loremflickr.com/400/300/thank-you-for-your-hard-work"
-      },
-      {
-        "kanji": "伺います",
-        "kana": "うかがいます",
-        "romaji": "ukagaimasu",
-        "meaning": "pergi; datang (bentuk rendah hati)",
-        "imageQuery": "humble way of saying いきます",
-        "imageUrl": "https://loremflickr.com/400/300/humble-way-of-saying"
-      },
-      {
-        "kanji": "トラック",
-        "kana": "トラック",
-        "romaji": "torakku",
-        "meaning": "truk",
-        "imageQuery": "truck",
-        "imageUrl": "https://loremflickr.com/400/300/truck"
-      },
-      {
-        "kanji": "ぶつかります",
-        "kana": "ぶつかります",
-        "romaji": "butsukarimasu",
-        "meaning": "menabrak; berbenturan",
-        "imageQuery": "bump",
-        "imageUrl": "https://loremflickr.com/400/300/bump"
-      },
-      {
-        "kanji": "会場",
-        "kana": "かいじょう",
-        "romaji": "kaijou",
-        "meaning": "tempat acara",
-        "imageQuery": "meeting place, venue",
-        "imageUrl": "https://loremflickr.com/400/300/meeting-place-venue"
-      },
-      {
-        "kanji": "雷",
-        "kana": "かみなり",
-        "romaji": "kaminari",
-        "meaning": "petir",
-        "imageQuery": "thunder",
-        "imageUrl": "https://loremflickr.com/400/300/thunder"
-      },
-      {
-        "kanji": "津波",
-        "kana": "つなみ",
-        "romaji": "tsunami",
-        "meaning": "tsunami",
-        "imageQuery": "tsunami",
-        "imageUrl": "https://loremflickr.com/400/300/tsunami"
-      },
-      {
-        "kanji": "首相",
-        "kana": "しゅしょう",
-        "romaji": "shushou",
-        "meaning": "perdana menteri",
-        "imageQuery": "prime minister",
-        "imageUrl": "https://loremflickr.com/400/300/prime-minister"
+        "meaning": "pertemuan perkenalan yang diatur untuk mempertimbangkan pernikahan",
+        "imageQuery": "formal introduction meeting",
+        "imageUrl": "https://loremflickr.com/400/300/formal-meeting"
       }
     ]
   },
