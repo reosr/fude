@@ -6119,13 +6119,13 @@
         "id": "b78-v1",
         "type": "vocab",
         "question": "Pilih kata yang berarti pencemaran udara.",
-        "sentence": "車が増えると、（ ___ ）が進む可能性があります。",
+        "sentence": "車の利用が増えると、（ ___ ）が進むことがあります。",
         "answer": "大気汚染",
         "options": [
           "大気汚染",
           "水質汚染",
-          "再利用",
-          "温暖化"
+          "生態系",
+          "地球温暖化"
         ],
         "explanation": "大気汚染（たいきおせん）adalah pencemaran udara."
       },
@@ -6133,7 +6133,7 @@
         "id": "b78-v2",
         "type": "vocab",
         "question": "Pilih kata yang berarti limbah atau bahan buangan.",
-        "sentence": "工場から出る（ ___ ）を安全に処理します。",
+        "sentence": "工場から出る（ ___ ）は、適切に処理する必要があります。",
         "answer": "廃棄物",
         "options": [
           "廃棄物",
@@ -6146,16 +6146,16 @@
       {
         "id": "b78-v3",
         "type": "vocab",
-        "question": "Pilih kata yang berarti penggunaan kembali.",
-        "sentence": "使わなくなった物を（ ___ ）することができます。",
-        "answer": "再利用",
+        "question": "Pilih istilah yang berarti penghematan energi.",
+        "sentence": "照明や冷暖房の使い方を工夫して、（ ___ ）に取り組んでいます。",
+        "answer": "省エネルギー",
         "options": [
+          "省エネルギー",
           "再利用",
-          "節約",
-          "噴火",
-          "発電"
+          "排出量",
+          "再生可能エネルギー"
         ],
-        "explanation": "再利用（さいりよう）berarti menggunakan kembali barang atau bahan."
+        "explanation": "省エネルギー（しょうエネルギー）berarti upaya mengurangi penggunaan energi."
       },
       {
         "id": "b78-v4",
@@ -6166,7 +6166,7 @@
         "options": [
           "二酸化炭素",
           "廃棄物",
-          "原子力",
+          "風力",
           "太陽光"
         ],
         "explanation": "二酸化炭素（にさんかたんそ）adalah karbon dioksida."
@@ -6193,64 +6193,64 @@
         "answer": "洪水",
         "options": [
           "洪水",
-          "津波",
+          "土砂崩れ",
           "噴火",
-          "温暖化"
+          "環境破壊"
         ],
         "explanation": "洪水（こうずい）berarti banjir."
       },
       {
         "id": "b78-v7",
         "type": "vocab",
-        "question": "Pilih kata yang berarti letusan gunung berapi.",
-        "sentence": "火山の（ ___ ）に注意してください。",
-        "answer": "噴火",
+        "question": "Pilih kata yang berarti tanah longsor.",
+        "sentence": "長い雨の後、山の斜面で（ ___ ）が起きました。",
+        "answer": "土砂崩れ",
         "options": [
+          "土砂崩れ",
+          "洪水",
           "噴火",
-          "発電",
-          "回収",
-          "汚染"
+          "排出量"
         ],
-        "explanation": "噴火（ふんか）adalah letusan gunung berapi."
+        "explanation": "土砂崩れ（どしゃくずれ）adalah runtuhnya tanah atau material dari lereng."
       },
       {
         "id": "b78-v8",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti mengungsi.",
-        "sentence": "危険を感じたら、すぐに（ ___ ）してください。",
-        "answer": "避難",
+        "question": "Pilih kata yang berarti orang yang terdampak bencana.",
+        "sentence": "災害で家を失った（ ___ ）に、支援が届けられました。",
+        "answer": "被災者",
         "options": [
-          "避難",
-          "復旧",
-          "節電",
-          "分別"
+          "被災者",
+          "避難所",
+          "救援",
+          "生態系"
         ],
-        "explanation": "避難する（ひなんする）berarti mengungsi ke tempat aman."
+        "explanation": "被災者（ひさいしゃ）adalah orang yang mengalami dampak bencana."
       },
       {
         "id": "b78-v9",
         "type": "vocab",
         "question": "Pilih kata yang berarti tempat pengungsian.",
-        "sentence": "近くの（ ___ ）に集まってください。",
+        "sentence": "近くの（ ___ ）では、水や食料などが用意されています。",
         "answer": "避難所",
         "options": [
           "避難所",
           "発電所",
-          "工場",
-          "火山"
+          "火山",
+          "工場"
         ],
         "explanation": "避難所（ひなんじょ）adalah tempat untuk berlindung atau mengungsi sementara."
       },
       {
         "id": "b78-v10",
         "type": "vocab",
-        "question": "Pilih kata yang berarti bantuan darurat.",
+        "question": "Pilih kata yang berarti bantuan atau pertolongan darurat.",
         "sentence": "被災地に水や食料などの（ ___ ）が届きました。",
         "answer": "救援",
         "options": [
           "救援",
           "排出量",
-          "節約",
+          "省エネルギー",
           "噴火"
         ],
         "explanation": "救援（きゅうえん）berarti bantuan atau pertolongan darurat."
@@ -6258,14 +6258,14 @@
       {
         "id": "b78-v11",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti memulihkan fasilitas atau keadaan.",
-        "sentence": "壊れた道路を（ ___ ）する作業が続いています。",
-        "answer": "復旧",
+        "question": "Pilih kata kerja yang berarti memulihkan fungsi fasilitas atau kondisi.",
+        "sentence": "災害で止まった電力供給を（ ___ ）ための作業が続いています。",
+        "answer": "復旧する",
         "options": [
-          "復旧",
-          "復興",
-          "発電",
-          "分別"
+          "復旧する",
+          "復興する",
+          "回収する",
+          "再資源化する"
         ],
         "explanation": "復旧する（ふっきゅうする）berarti memulihkan fungsi atau kondisi, misalnya jalan dan jaringan listrik."
       },
@@ -6273,55 +6273,55 @@
         "id": "b78-v12",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti menghemat penggunaan listrik.",
-        "sentence": "使わない電気を消して、（ ___ ）するようにしましょう。",
-        "answer": "節電",
+        "sentence": "使わない照明を消すなどして、（ ___ ）ようにしています。",
+        "answer": "節電する",
         "options": [
-          "節電",
-          "回収",
-          "噴火",
-          "再利用"
+          "節電する",
+          "節水する",
+          "分別する",
+          "回収する"
         ],
         "explanation": "節電する（せつでんする）berarti menghemat penggunaan listrik."
       },
       {
         "id": "b78-v13",
         "type": "vocab",
-        "question": "Pilih kata yang berarti tenaga angin.",
-        "sentence": "（ ___ ）を利用して電気を作ります。",
-        "answer": "風力",
+        "question": "Pilih istilah yang berarti energi dari sumber yang dapat diperbarui secara alami.",
+        "sentence": "太陽光や風力は、（ ___ ）の一種です。",
+        "answer": "再生可能エネルギー",
         "options": [
-          "風力",
-          "太陽光",
-          "原子力",
+          "再生可能エネルギー",
+          "省エネルギー",
+          "二酸化炭素",
           "電力"
         ],
-        "explanation": "風力（ふうりょく）adalah tenaga yang berasal dari angin."
+        "explanation": "再生可能エネルギー（さいせいかのうエネルギー）adalah energi dari sumber yang dapat diperbarui secara alami."
       },
       {
         "id": "b78-v14",
         "type": "vocab",
-        "question": "Pilih kata yang berarti tenaga nuklir.",
-        "sentence": "（ ___ ）による発電について話し合いました。",
-        "answer": "原子力",
+        "question": "Pilih kata yang berarti ekosistem.",
+        "sentence": "森林が減ると、地域の（ ___ ）に大きな影響が出ます。",
+        "answer": "生態系",
         "options": [
-          "原子力",
-          "太陽光",
-          "風力",
-          "二酸化炭素"
+          "生態系",
+          "環境破壊",
+          "再利用",
+          "被災者"
         ],
-        "explanation": "原子力（げんしりょく）berarti tenaga nuklir."
+        "explanation": "生態系（せいたいけい）adalah hubungan antara makhluk hidup dan lingkungan tempat mereka hidup."
       },
       {
         "id": "b78-v15",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti memilah berdasarkan jenis.",
-        "sentence": "ごみを（ ___ ）してから、決められた日に出します。",
-        "answer": "分別",
+        "question": "Pilih kata kerja yang berarti memilah barang berdasarkan jenis.",
+        "sentence": "家庭では、ごみを種類ごとに（ ___ ）ことが大切です。",
+        "answer": "分別する",
         "options": [
-          "分別",
-          "回収",
-          "復旧",
-          "避難"
+          "分別する",
+          "回収する",
+          "再資源化する",
+          "節水する"
         ],
         "explanation": "分別する（ぶんべつする）berarti memilah atau memisahkan barang berdasarkan jenisnya."
       }
