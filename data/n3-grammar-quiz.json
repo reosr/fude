@@ -698,7 +698,7 @@
         "options": [
           "とたんに",
           "最中に",
-          "ところに",
+          "次第",
           "次第"
         ],
         "explanation": "～たとたん（に） menunjukkan bahwa kejadian berikutnya berlangsung seketika setelah tindakan pertama terjadi."
@@ -725,7 +725,7 @@
         "answer": "からでないと",
         "options": [
           "からでないと",
-          "ところに",
+          "うちに",
           "とたんに",
           "にしては"
         ],
@@ -772,34 +772,6 @@
           "最中"
         ],
         "explanation": "現在（げんざい）berarti sekarang atau keadaan pada masa ini."
-      },
-      {
-        "id": "b54-g8",
-        "type": "grammar",
-        "question": "ところだった menyatakan bahwa sesuatu hampir terjadi, tetapi akhirnya tidak terjadi.",
-        "sentence": "急いで家を出たので、財布を忘れる（ ___ ）だった。",
-        "answer": "ところ",
-        "options": [
-          "ところ",
-          "最中",
-          "とたん",
-          "わけ"
-        ],
-        "explanation": "Kata kerja bentuk kamus + ところだった berarti 'hampir saja ...'. Kejadian yang disebut nyaris terjadi."
-      },
-      {
-        "id": "b54-g9",
-        "type": "grammar",
-        "question": "ところに／ところへ menunjukkan bahwa suatu kejadian muncul tepat pada saat kegiatan atau keadaan tertentu.",
-        "sentence": "出かけようとしていた（ ___ ）に、友達が訪ねてきた。",
-        "answer": "ところ",
-        "options": [
-          "ところ",
-          "たび",
-          "ついで",
-          "結果"
-        ],
-        "explanation": "～ところに／ところへ berarti 'tepat ketika ...'. Kedatangan teman terjadi pada saat pembicara hendak pergi."
       },
       {
         "id": "b54-g10",
