@@ -5025,7 +5025,7 @@
         "id": "b72-v15",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti mendebit atau menarik uang secara otomatis dari rekening.",
-        "sentence": "家賃は毎月、銀行口座から自動的に（ ___ ）仕組みです。",
+        "sentence": "家賃の支払いでは、銀行が利用者の口座から毎月自動的に（ ___ ）仕組みです。",
         "answer": "引き落とす",
         "options": [
           "引き落とす",
