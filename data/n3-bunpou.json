@@ -27421,5 +27421,575 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 37,
+    "level": "N3",
+    "title": "Kosakata N3 29: Makanan, Bahan Pangan, dan Pengolahan",
+    "tips": "Bab ini membahas bahan pangan, bumbu, label makanan, zat gizi, dan teknik memasak. <ruby>調味料<rt>ちょうみりょう</rt></ruby> memberi rasa, <ruby>香辛料<rt>こうしんりょう</rt></ruby> memberi aroma khas, dan <ruby>薬味<rt>やくみ</rt></ruby> menjadi pelengkap dalam jumlah kecil. <ruby>国産<rt>こくさん</rt></ruby> berarti diproduksi di dalam negeri, sedangkan <ruby>輸入品<rt>ゆにゅうひん</rt></ruby> berarti barang impor. <br><br><b>Perhatikan label tanggal:</b> <ruby>賞味期限<rt>しょうみきげん</rt></ruby> adalah batas ketika kualitas makanan diperkirakan masih terjaga jika disimpan sesuai petunjuk; melewati tanggal ini tidak otomatis berarti makanan langsung tidak aman. <ruby>消費期限<rt>しょうひきげん</rt></ruby> digunakan untuk makanan yang lebih cepat mengalami penurunan kualitas dan tidak dianjurkan dikonsumsi setelah tanggal tersebut. Kedua tanggal mengacu pada kondisi penyimpanan yang ditentukan dan kemasan yang belum dibuka. <br><br><b>Teknik memasak:</b> <ruby>煮込む<rt>にこむ</rt></ruby> berarti memasak perlahan dalam cairan, <ruby>炒める<rt>いためる</rt></ruby> berarti menumis, <ruby>蒸す<rt>むす</rt></ruby> berarti mengukus, dan <ruby>揚げる<rt>あげる</rt></ruby> berarti menggoreng dengan minyak banyak.",
+    "grammar": [],
+    "vocab": [
+      {
+        "kanji": "食材",
+        "kana": "しょくざい",
+        "romaji": "shokuzai",
+        "meaning": "bahan pangan atau bahan untuk memasak"
+      },
+      {
+        "kanji": "調味料",
+        "kana": "ちょうみりょう",
+        "romaji": "choumiryou",
+        "meaning": "bumbu atau bahan penyedap untuk memberi rasa"
+      },
+      {
+        "kanji": "香辛料",
+        "kana": "こうしんりょう",
+        "romaji": "koushinryou",
+        "meaning": "rempah atau bumbu beraroma kuat, seperti lada dan jintan"
+      },
+      {
+        "kanji": "薬味",
+        "kana": "やくみ",
+        "romaji": "yakumi",
+        "meaning": "pelengkap atau bumbu tambahan yang disajikan sedikit untuk menambah aroma dan rasa"
+      },
+      {
+        "kanji": "産地",
+        "kana": "さんち",
+        "romaji": "sanchi",
+        "meaning": "daerah asal atau tempat suatu bahan pangan diproduksi"
+      },
+      {
+        "kanji": "国産",
+        "kana": "こくさん",
+        "romaji": "kokusan",
+        "meaning": "produk yang dihasilkan di dalam negeri; produksi lokal"
+      },
+      {
+        "kanji": "輸入品",
+        "kana": "ゆにゅうひん",
+        "romaji": "yunyuu hin",
+        "meaning": "barang impor; dalam konteks ini, produk pangan dari luar negeri"
+      },
+      {
+        "kanji": "加工食品",
+        "kana": "かこうしょくひん",
+        "romaji": "kakou shokuhin",
+        "meaning": "makanan yang telah melalui proses pengolahan"
+      },
+      {
+        "kanji": "冷凍食品",
+        "kana": "れいとうしょくひん",
+        "romaji": "reitou shokuhin",
+        "meaning": "makanan beku yang disimpan dalam keadaan beku"
+      },
+      {
+        "kanji": "生鮮食品",
+        "kana": "せいせんしょくひん",
+        "romaji": "seisen shokuhin",
+        "meaning": "bahan pangan segar yang umumnya tidak banyak diolah"
+      },
+      {
+        "kanji": "食品添加物",
+        "kana": "しょくひんてんかぶつ",
+        "romaji": "shokuhin tenkabutsu",
+        "meaning": "bahan tambahan pangan yang digunakan untuk tujuan tertentu"
+      },
+      {
+        "kanji": "保存料",
+        "kana": "ほぞんりょう",
+        "romaji": "hozonryou",
+        "meaning": "bahan pengawet makanan"
+      },
+      {
+        "kanji": "賞味期限",
+        "kana": "しょうみきげん",
+        "romaji": "shoumi kigen",
+        "meaning": "tanggal baik dikonsumsi; batas waktu kualitas makanan diperkirakan tetap terjaga"
+      },
+      {
+        "kanji": "消費期限",
+        "kana": "しょうひきげん",
+        "romaji": "shouhi kigen",
+        "meaning": "batas waktu konsumsi untuk makanan yang cepat mengalami penurunan kualitas"
+      },
+      {
+        "kanji": "食品表示",
+        "kana": "しょくひんひょうじ",
+        "romaji": "shokuhin hyouji",
+        "meaning": "informasi atau keterangan yang dicantumkan pada label makanan"
+      },
+      {
+        "kanji": "栄養素",
+        "kana": "えいようそ",
+        "romaji": "eiyouso",
+        "meaning": "zat gizi atau unsur nutrisi yang terkandung dalam makanan"
+      },
+      {
+        "kanji": "炭水化物",
+        "kana": "たんすいかぶつ",
+        "romaji": "tansuikabutsu",
+        "meaning": "karbohidrat"
+      },
+      {
+        "kanji": "たんぱく質",
+        "kana": "たんぱくしつ",
+        "romaji": "tanpakushitsu",
+        "meaning": "protein"
+      },
+      {
+        "kanji": "脂質",
+        "kana": "ししつ",
+        "romaji": "shishitsu",
+        "meaning": "lemak atau zat lemak dalam makanan"
+      },
+      {
+        "kanji": "食物繊維",
+        "kana": "しょくもつせんい",
+        "romaji": "shokumotsu sen'i",
+        "meaning": "serat pangan"
+      },
+      {
+        "kanji": "調理する",
+        "kana": "ちょうりする",
+        "romaji": "chouri suru",
+        "meaning": "mengolah atau memasak bahan makanan"
+      },
+      {
+        "kanji": "下ごしらえ",
+        "kana": "したごしらえ",
+        "romaji": "shitagoshirae",
+        "meaning": "persiapan awal bahan makanan sebelum dimasak"
+      },
+      {
+        "kanji": "味付けする",
+        "kana": "あじつけする",
+        "romaji": "ajitsuke suru",
+        "meaning": "membumbui atau memberi rasa pada makanan"
+      },
+      {
+        "kanji": "煮込む",
+        "kana": "にこむ",
+        "romaji": "nikomu",
+        "meaning": "memasak perlahan dalam cairan hingga bahan matang dan bumbu meresap"
+      },
+      {
+        "kanji": "炒める",
+        "kana": "いためる",
+        "romaji": "itameru",
+        "meaning": "menumis atau menggoreng bahan dengan sedikit minyak sambil diaduk"
+      },
+      {
+        "kanji": "蒸す",
+        "kana": "むす",
+        "romaji": "musu",
+        "meaning": "mengukus"
+      },
+      {
+        "kanji": "揚げる",
+        "kana": "あげる",
+        "romaji": "ageru",
+        "meaning": "menggoreng dengan minyak banyak"
+      },
+      {
+        "kanji": "盛り付ける",
+        "kana": "もりつける",
+        "romaji": "moritsukeru",
+        "meaning": "menata atau menyajikan makanan di piring"
+      },
+      {
+        "kanji": "調理器具",
+        "kana": "ちょうりきぐ",
+        "romaji": "chouri kigu",
+        "meaning": "peralatan atau perkakas memasak"
+      },
+      {
+        "kanji": "厨房",
+        "kana": "ちゅうぼう",
+        "romaji": "chuubou",
+        "meaning": "dapur tempat makanan disiapkan, terutama di restoran"
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "title": "Menyebut bahan yang akan diolah",
+        "formula": "[Orang] は + [<ruby>食材<rt>しょくざい</rt></ruby>／bahan pangan] を + <ruby>調理<rt>ちょうり</rt></ruby>する。",
+        "explanation": "Partikel を menandai bahan yang menjadi objek kegiatan memasak. <ruby>調理する<rt>ちょうりする</rt></ruby> digunakan untuk proses mengolah bahan makanan secara umum.",
+        "example": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>食材<rt>しょくざい</rt></ruby>を<ruby>準備<rt>じゅんび</rt></ruby>します。",
+        "translation": "Saya menyiapkan bahan pangan yang diperlukan sebelum mulai memasak."
+      },
+      {
+        "title": "Menyatakan cara memberi bumbu",
+        "formula": "[Makanan／bahan] に + [<ruby>調味料<rt>ちょうみりょう</rt></ruby>／bumbu] で + <ruby>味付<rt>あじつ</rt></ruby>けする。",
+        "explanation": "に menunjukkan makanan yang diberi rasa, sedangkan で menandai bumbu yang digunakan sebagai cara.",
+        "example": "<ruby>野菜<rt>やさい</rt></ruby>に<ruby>塩<rt>しお</rt></ruby>としょうゆで<ruby>味付<rt>あじつ</rt></ruby>けしました。",
+        "translation": "Saya membumbui sayuran dengan garam dan kecap asin."
+      },
+      {
+        "title": "Menyatakan teknik memasak dengan panas",
+        "formula": "[<ruby>食材<rt>しょくざい</rt></ruby>／bahan pangan] を + [<ruby>弱火<rt>よわび</rt></ruby>／api kecil] で + <ruby>煮込<rt>にこ</rt></ruby>む／<ruby>炒<rt>いた</rt></ruby>める。",
+        "explanation": "を menandai bahan yang dimasak. で menunjukkan kondisi memasak, misalnya <ruby>弱火<rt>よわび</rt></ruby> untuk memasak perlahan.",
+        "example": "<ruby>肉<rt>にく</rt></ruby>を<ruby>弱火<rt>よわび</rt></ruby>で<ruby>長<rt>なが</rt></ruby>く<ruby>煮込<rt>にこ</rt></ruby>みます。",
+        "translation": "Daging dimasak perlahan dengan api kecil dalam waktu lama."
+      },
+      {
+        "title": "Menyatakan metode pengolahan",
+        "formula": "[<ruby>食材<rt>しょくざい</rt></ruby>／bahan pangan] を + <ruby>蒸<rt>む</rt></ruby>す／<ruby>揚<rt>あ</rt></ruby>げる。",
+        "explanation": "<ruby>蒸す<rt>むす</rt></ruby> dan <ruby>揚げる<rt>あげる</rt></ruby> mengikuti objek yang ditandai oleh を untuk menyatakan metode memasak.",
+        "example": "<ruby>魚<rt>さかな</rt></ruby>を<ruby>蒸<rt>む</rt></ruby>して、<ruby>野菜<rt>やさい</rt></ruby>を<ruby>添<rt>そ</rt></ruby>えました。",
+        "translation": "Saya mengukus ikan lalu menyajikannya dengan sayuran."
+      },
+      {
+        "title": "Menyatakan cara menata hidangan",
+        "formula": "[<ruby>料理<rt>りょうり</rt></ruby>／hidangan] を + [<ruby>皿<rt>さら</rt></ruby>／piring] に + <ruby>盛<rt>も</rt></ruby>り<ruby>付<rt>つ</rt></ruby>ける。",
+        "explanation": "を menandai hidangan yang ditata, sedangkan に menunjukkan tempat hidangan diletakkan.",
+        "example": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きな<ruby>皿<rt>さら</rt></ruby>に<ruby>盛<rt>も</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けました。",
+        "translation": "Saya menata hidangan di piring besar."
+      }
+    ],
+    "vocabLessons": [
+      {
+        "title": "Bahan pangan, bumbu, dan asal produk",
+        "explanation": "<ruby>食材<rt>しょくざい</rt></ruby>（bahan pangan） adalah bahan untuk membuat hidangan. <ruby>調味料<rt>ちょうみりょう</rt></ruby>（bumbu penyedap） digunakan untuk mengatur rasa. <ruby>香辛料<rt>こうしんりょう</rt></ruby>（rempah） memberi aroma dan rasa khas, sedangkan <ruby>薬味<rt>やくみ</rt></ruby>（pelengkap seperti jahe atau daun bawang） biasanya ditambahkan sedikit saat penyajian. <ruby>産地<rt>さんち</rt></ruby> menunjukkan daerah asal bahan pangan.",
+        "focusWords": [
+          "食材",
+          "調味料",
+          "香辛料",
+          "薬味",
+          "産地"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>新鮮<rt>しんせん</rt></ruby>な<ruby>食材<rt>しょくざい</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
+            "meaning": "memilih bahan pangan segar"
+          },
+          {
+            "phrase": "<ruby>調味料<rt>ちょうみりょう</rt></ruby>を<ruby>加<rt>くわ</rt></ruby>える",
+            "meaning": "menambahkan bumbu"
+          },
+          {
+            "phrase": "<ruby>薬味<rt>やくみ</rt></ruby>を<ruby>添<rt>そ</rt></ruby>える",
+            "meaning": "menambahkan pelengkap"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "<ruby>調味料<rt>ちょうみりょう</rt></ruby> dan <ruby>香辛料<rt>こうしんりょう</rt></ruby>",
+            "text": "<ruby>調味料<rt>ちょうみりょう</rt></ruby> adalah istilah umum untuk bahan pengatur rasa, seperti garam, kecap asin, atau cuka. <ruby>香辛料<rt>こうしんりょう</rt></ruby> lebih khusus merujuk pada rempah yang memberi aroma dan rasa kuat."
+          },
+          {
+            "title": "<ruby>薬味<rt>やくみ</rt></ruby>",
+            "text": "<ruby>薬味<rt>やくみ</rt></ruby> biasanya ditambahkan sedikit sebagai pelengkap hidangan, misalnya jahe parut atau daun bawang."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>食材<rt>しょくざい</rt></ruby>を<ruby>全部<rt>ぜんぶ</rt></ruby>そろえました。",
+            "translation": "Sebelum mulai memasak, saya menyiapkan semua bahan yang diperlukan."
+          },
+          {
+            "kanji": "この<ruby>料理<rt>りょうり</rt></ruby>には、しょうゆやみそなどの<ruby>調味料<rt>ちょうみりょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>います。",
+            "translation": "Hidangan ini menggunakan bumbu seperti kecap asin dan miso."
+          },
+          {
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>は、<ruby>産地<rt>さんち</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いので<ruby>新鮮<rt>しんせん</rt></ruby>です。",
+            "translation": "Sayuran dari daerah ini segar karena tempat asalnya dekat."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyebut bahan dan bumbu",
+            "formula": "[<ruby>料理<rt>りょうり</rt></ruby>／hidangan] に + [<ruby>食材<rt>しょくざい</rt></ruby>／bahan] や [<ruby>調味料<rt>ちょうみりょう</rt></ruby>／bumbu] を + <ruby>使<rt>つか</rt></ruby>う。",
+            "explanation": "や menghubungkan beberapa contoh bahan atau bumbu, sedangkan を menandai bahan yang digunakan.",
+            "sourcePhrase": "<ruby>食材<rt>しょくざい</rt></ruby>や<ruby>調味料<rt>ちょうみりょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う"
+          }
+        ]
+      },
+      {
+        "title": "Asal dan jenis produk pangan",
+        "explanation": "<ruby>国産<rt>こくさん</rt></ruby> berarti diproduksi di dalam negeri, sedangkan <ruby>輸入品<rt>ゆにゅうひん</rt></ruby> adalah barang yang didatangkan dari luar negeri. <ruby>加工食品<rt>かこうしょくひん</rt></ruby> telah melalui proses pengolahan. <ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby> disimpan dalam keadaan beku, sementara <ruby>生鮮食品<rt>せいせんしょくひん</rt></ruby> merujuk pada bahan pangan segar.",
+        "focusWords": [
+          "国産",
+          "輸入品",
+          "加工食品",
+          "冷凍食品",
+          "生鮮食品"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>国産<rt>こくさん</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>",
+            "meaning": "sayuran produksi dalam negeri"
+          },
+          {
+            "phrase": "<ruby>輸入品<rt>ゆにゅうひん</rt></ruby>を<ruby>扱<rt>あつか</rt></ruby>う",
+            "meaning": "menangani barang impor"
+          },
+          {
+            "phrase": "<ruby>加工食品<rt>かこうしょくひん</rt></ruby>を<ruby>製造<rt>せいぞう</rt></ruby>する",
+            "meaning": "memproduksi makanan olahan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "<ruby>国産<rt>こくさん</rt></ruby> dan <ruby>輸入品<rt>ゆにゅうひん</rt></ruby>",
+            "text": "<ruby>国産<rt>こくさん</rt></ruby> menjelaskan bahwa produk dihasilkan di dalam negeri. <ruby>輸入品<rt>ゆにゅうひん</rt></ruby> menunjukkan produk yang didatangkan dari luar negeri."
+          },
+          {
+            "title": "<ruby>加工食品<rt>かこうしょくひん</rt></ruby> dan <ruby>生鮮食品<rt>せいせんしょくひん</rt></ruby>",
+            "text": "<ruby>加工食品<rt>かこうしょくひん</rt></ruby> telah mengalami pengolahan, sedangkan <ruby>生鮮食品<rt>せいせんしょくひん</rt></ruby> umumnya dijual dalam keadaan segar dan belum banyak diolah."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>国産<rt>こくさん</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>と<ruby>輸入品<rt>ゆにゅうひん</rt></ruby>の<ruby>果物<rt>くだもの</rt></ruby>を<ruby>扱<rt>あつか</rt></ruby>っています。",
+            "translation": "Toko ini menjual sayuran produksi dalam negeri dan buah impor."
+          },
+          {
+            "kanji": "<ruby>加工食品<rt>かこうしょくひん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>前<rt>まえ</rt></ruby>に、<ruby>食品表示<rt>しょくひんひょうじ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
+            "translation": "Sebelum membeli makanan olahan, saya memeriksa label makanannya."
+          },
+          {
+            "kanji": "<ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby>と<ruby>生鮮食品<rt>せいせんしょくひん</rt></ruby>では、<ruby>保存方法<rt>ほぞんほうほう</rt></ruby>が<ruby>異<rt>こと</rt></ruby>なります。",
+            "translation": "Cara penyimpanan makanan beku dan bahan pangan segar berbeda."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menjelaskan asal produk",
+            "formula": "[<ruby>商品<rt>しょうひん</rt></ruby>／produk] は + <ruby>国産<rt>こくさん</rt></ruby>です／<ruby>輸入品<rt>ゆにゅうひん</rt></ruby>です。",
+            "explanation": "<ruby>国産<rt>こくさん</rt></ruby>です menyatakan produk dibuat di dalam negeri; <ruby>輸入品<rt>ゆにゅうひん</rt></ruby>です menyatakan produk merupakan barang impor.",
+            "sourcePhrase": "<ruby>国産<rt>こくさん</rt></ruby>の<ruby>食品<rt>しょくひん</rt></ruby>／<ruby>輸入品<rt>ゆにゅうひん</rt></ruby>の<ruby>食品<rt>しょくひん</rt></ruby>"
+          }
+        ]
+      },
+      {
+        "title": "Bahan tambahan dan label tanggal makanan",
+        "explanation": "<ruby>食品添加物<rt>しょくひんてんかぶつ</rt></ruby> adalah bahan yang ditambahkan untuk tujuan tertentu dalam pengolahan makanan. <ruby>保存料<rt>ほぞんりょう</rt></ruby> merupakan salah satu jenisnya yang membantu memperlambat penurunan kualitas. <ruby>食品表示<rt>しょくひんひょうじ</rt></ruby> memuat keterangan produk. <ruby>賞味期限<rt>しょうみきげん</rt></ruby> berfokus pada kualitas yang diharapkan, sedangkan <ruby>消費期限<rt>しょうひきげん</rt></ruby> digunakan untuk makanan yang lebih cepat mengalami penurunan kualitas.",
+        "focusWords": [
+          "食品添加物",
+          "保存料",
+          "賞味期限",
+          "消費期限",
+          "食品表示"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>食品添加物<rt>しょくひんてんかぶつ</rt></ruby>を<ruby>表示<rt>ひょうじ</rt></ruby>する",
+            "meaning": "mencantumkan bahan tambahan pangan"
+          },
+          {
+            "phrase": "<ruby>保存料<rt>ほぞんりょう</rt></ruby>を<ruby>使用<rt>しよう</rt></ruby>する",
+            "meaning": "menggunakan bahan pengawet"
+          },
+          {
+            "phrase": "<ruby>賞味期限<rt>しょうみきげん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa tanggal baik dikonsumsi"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "<ruby>食品添加物<rt>しょくひんてんかぶつ</rt></ruby> dan <ruby>保存料<rt>ほぞんりょう</rt></ruby>",
+            "text": "<ruby>食品添加物<rt>しょくひんてんかぶつ</rt></ruby> adalah kategori umum bahan tambahan pangan. <ruby>保存料<rt>ほぞんりょう</rt></ruby> adalah salah satu jenis bahan tambahan yang membantu menghambat kerusakan makanan."
+          },
+          {
+            "title": "<ruby>賞味期限<rt>しょうみきげん</rt></ruby> dan <ruby>消費期限<rt>しょうひきげん</rt></ruby>",
+            "text": "<ruby>賞味期限<rt>しょうみきげん</rt></ruby> adalah batas kualitas terbaik yang diharapkan bila makanan disimpan sesuai petunjuk; melewati tanggal ini tidak otomatis berarti makanan langsung tidak aman. <ruby>消費期限<rt>しょうひきげん</rt></ruby> dipakai untuk makanan yang cepat rusak dan tidak dianjurkan dikonsumsi setelah tanggal tersebut."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>食品表示<rt>しょくひんひょうじ</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>食品添加物<rt>しょくひんてんかぶつ</rt></ruby>の<ruby>種類<rt>しゅるい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
+            "translation": "Saya membaca label makanan dan memeriksa jenis bahan tambahan pangannya."
+          },
+          {
+            "kanji": "お<ruby>菓子<rt>かし</rt></ruby>の<ruby>賞味期限<rt>しょうみきげん</rt></ruby>は、<ruby>袋<rt>ふくろ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>に<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
+            "translation": "Tanggal baik dikonsumsi untuk camilan dicantumkan di bagian belakang kemasan."
+          },
+          {
+            "kanji": "お<ruby>弁当<rt>べんとう</rt></ruby>などの<ruby>食品<rt>しょくひん</rt></ruby>には、<ruby>消費期限<rt>しょうひきげん</rt></ruby>が<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
+            "translation": "Makanan seperti bento mencantumkan batas waktu konsumsinya."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Memeriksa informasi pada kemasan",
+            "formula": "[Orang] は + [<ruby>食品表示<rt>しょくひんひょうじ</rt></ruby>／label makanan] で + [<ruby>賞味期限<rt>しょうみきげん</rt></ruby>／best-before] を + <ruby>確認<rt>かくにん</rt></ruby>する。",
+            "explanation": "で menunjukkan media atau tempat informasi ditemukan, sedangkan を menandai informasi yang diperiksa.",
+            "sourcePhrase": "<ruby>食品表示<rt>しょくひんひょうじ</rt></ruby>で<ruby>賞味期限<rt>しょうみきげん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する"
+          }
+        ]
+      },
+      {
+        "title": "Zat gizi dan kandungan makanan",
+        "explanation": "<ruby>栄養素<rt>えいようそ</rt></ruby> berarti zat gizi yang terdapat dalam makanan. Istilah pada label nutrisi antara lain <ruby>炭水化物<rt>たんすいかぶつ</rt></ruby>（karbohidrat）, <ruby>たんぱく質<rt>たんぱくしつ</rt></ruby>（protein）, <ruby>脂質<rt>ししつ</rt></ruby>（lemak）, dan <ruby>食物繊維<rt>しょくもつせんい</rt></ruby>（serat pangan）.",
+        "focusWords": [
+          "栄養素",
+          "炭水化物",
+          "たんぱく質",
+          "脂質",
+          "食物繊維"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>栄養素<rt>えいようそ</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>む",
+            "meaning": "mengandung zat gizi"
+          },
+          {
+            "phrase": "<ruby>炭水化物<rt>たんすいかぶつ</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>む",
+            "meaning": "mengandung karbohidrat"
+          },
+          {
+            "phrase": "<ruby>食物繊維<rt>しょくもつせんい</rt></ruby>が<ruby>豊富<rt>ほうふ</rt></ruby>な<ruby>食品<rt>しょくひん</rt></ruby>",
+            "meaning": "makanan yang kaya serat pangan"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "<ruby>栄養素<rt>えいようそ</rt></ruby>",
+            "text": "<ruby>栄養素<rt>えいようそ</rt></ruby> adalah istilah umum yang mencakup berbagai zat gizi. Nama seperti <ruby>炭水化物<rt>たんすいかぶつ</rt></ruby>, <ruby>たんぱく質<rt>たんぱくしつ</rt></ruby>, dan <ruby>脂質<rt>ししつ</rt></ruby> menyebut kelompok zat gizi tertentu."
+          },
+          {
+            "title": "<ruby>食物繊維<rt>しょくもつせんい</rt></ruby>",
+            "text": "<ruby>食物繊維<rt>しょくもつせんい</rt></ruby> adalah serat pangan yang terdapat pada berbagai bahan makanan nabati."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>食品<rt>しょくひん</rt></ruby>には、さまざまな<ruby>栄養素<rt>えいようそ</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれています。",
+            "translation": "Makanan ini mengandung berbagai zat gizi."
+          },
+          {
+            "kanji": "ご<ruby>飯<rt>はん</rt></ruby>やパンには、<ruby>炭水化物<rt>たんすいかぶつ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く<ruby>含<rt>ふく</rt></ruby>まれています。",
+            "translation": "Nasi dan roti mengandung banyak karbohidrat."
+          },
+          {
+            "kanji": "<ruby>豆<rt>まめ</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>には、<ruby>食物繊維<rt>しょくもつせんい</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれています。",
+            "translation": "Kacang-kacangan dan sayuran mengandung serat pangan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyebut kandungan zat gizi",
+            "formula": "[<ruby>食品<rt>しょくひん</rt></ruby>／makanan] には + [<ruby>栄養素<rt>えいようそ</rt></ruby>／zat gizi] が + <ruby>含<rt>ふく</rt></ruby>まれている。",
+            "explanation": "には memperkenalkan makanan yang dibicarakan, sedangkan が menandai zat gizi yang terkandung di dalamnya.",
+            "sourcePhrase": "<ruby>食品<rt>しょくひん</rt></ruby>には<ruby>栄養素<rt>えいようそ</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれている"
+          }
+        ]
+      },
+      {
+        "title": "Persiapan bahan dan pemberian rasa",
+        "explanation": "<ruby>調理する<rt>ちょうりする</rt></ruby> berarti mengolah atau memasak secara umum. Sebelum memasak, bahan menjalani <ruby>下ごしらえ<rt>したごしらえ</rt></ruby>（persiapan awal）, misalnya dicuci atau dipotong. <ruby>味付けする<rt>あじつけする</rt></ruby> berarti membumbui. <ruby>煮込む<rt>にこむ</rt></ruby> berarti memasak perlahan dalam cairan, sedangkan <ruby>炒める<rt>いためる</rt></ruby> berarti menumis sambil mengaduk bahan.",
+        "focusWords": [
+          "調理する",
+          "下ごしらえ",
+          "味付けする",
+          "煮込む",
+          "炒める"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>食材<rt>しょくざい</rt></ruby>を<ruby>調理<rt>ちょうり</rt></ruby>する",
+            "meaning": "mengolah bahan makanan"
+          },
+          {
+            "phrase": "<ruby>野菜<rt>やさい</rt></ruby>の<ruby>下<rt>した</rt></ruby>ごしらえをする",
+            "meaning": "menyiapkan sayuran sebelum dimasak"
+          },
+          {
+            "phrase": "<ruby>弱火<rt>よわび</rt></ruby>で<ruby>煮込<rt>にこ</rt></ruby>む",
+            "meaning": "memasak perlahan dengan api kecil"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "<ruby>下ごしらえ<rt>したごしらえ</rt></ruby>",
+            "text": "<ruby>下ごしらえ<rt>したごしらえ</rt></ruby> dilakukan sebelum proses memasak utama, misalnya mencuci, mengupas, atau memotong bahan."
+          },
+          {
+            "title": "<ruby>煮込む<rt>にこむ</rt></ruby> dan <ruby>炒める<rt>いためる</rt></ruby>",
+            "text": "<ruby>煮込む<rt>にこむ</rt></ruby> biasanya menggunakan cairan dan waktu lebih lama. <ruby>炒める<rt>いためる</rt></ruby> dilakukan di wajan dengan sedikit minyak sambil bahan diaduk."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>野菜<rt>やさい</rt></ruby>の<ruby>下<rt>した</rt></ruby>ごしらえをします。",
+            "translation": "Sebelum mulai memasak, saya menyiapkan sayuran terlebih dahulu."
+          },
+          {
+            "kanji": "スープは<ruby>弱火<rt>よわび</rt></ruby>で<ruby>長<rt>なが</rt></ruby>く<ruby>煮込<rt>にこ</rt></ruby>み、<ruby>最後<rt>さいご</rt></ruby>に<ruby>味付<rt>あじつ</rt></ruby>けします。",
+            "translation": "Sup dimasak perlahan dengan api kecil dalam waktu lama, lalu dibumbui pada tahap akhir."
+          },
+          {
+            "kanji": "<ruby>熱<rt>あつ</rt></ruby>したフライパンで<ruby>野菜<rt>やさい</rt></ruby>を<ruby>炒<rt>いた</rt></ruby>めます。",
+            "translation": "Saya menumis sayuran di wajan yang sudah dipanaskan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menjelaskan persiapan sebelum memasak",
+            "formula": "[<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>／sebelum mulai memasak] に + [<ruby>下<rt>した</rt></ruby>ごしらえ] をする。",
+            "explanation": "～前に menyatakan bahwa tindakan pertama dilakukan sebelum tindakan berikutnya. <ruby>下ごしらえ<rt>したごしらえ</rt></ruby>をする berarti melakukan persiapan awal bahan.",
+            "sourcePhrase": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に<ruby>下<rt>した</rt></ruby>ごしらえをする"
+          }
+        ]
+      },
+      {
+        "title": "Teknik memasak dan peralatan dapur",
+        "explanation": "<ruby>蒸す<rt>むす</rt></ruby> berarti memasak menggunakan uap panas. <ruby>揚げる<rt>あげる</rt></ruby> berarti menggoreng dengan minyak banyak. Hidangan dapat <ruby>盛り付ける<rt>もりつける</rt></ruby>（ditata di piring）. <ruby>調理器具<rt>ちょうりきぐ</rt></ruby> adalah perkakas memasak, sedangkan <ruby>厨房<rt>ちゅうぼう</rt></ruby> adalah area dapur, terutama di restoran.",
+        "focusWords": [
+          "蒸す",
+          "揚げる",
+          "盛り付ける",
+          "調理器具",
+          "厨房"
+        ],
+        "collocations": [
+          {
+            "phrase": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>蒸<rt>む</rt></ruby>す",
+            "meaning": "mengukus sayuran"
+          },
+          {
+            "phrase": "<ruby>魚<rt>さかな</rt></ruby>を<ruby>油<rt>あぶら</rt></ruby>で<ruby>揚<rt>あ</rt></ruby>げる",
+            "meaning": "menggoreng ikan dengan minyak banyak"
+          },
+          {
+            "phrase": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>皿<rt>さら</rt></ruby>に<ruby>盛<rt>も</rt></ruby>り<ruby>付<rt>つ</rt></ruby>ける",
+            "meaning": "menata hidangan di piring"
+          }
+        ],
+        "usageNotes": [
+          {
+            "title": "<ruby>蒸す<rt>むす</rt></ruby> dan <ruby>揚げる<rt>あげる</rt></ruby>",
+            "text": "<ruby>蒸す<rt>むす</rt></ruby> menggunakan uap panas untuk mematangkan makanan. <ruby>揚げる<rt>あげる</rt></ruby> menggunakan minyak dalam jumlah banyak untuk menggoreng bahan makanan."
+          },
+          {
+            "title": "<ruby>調理器具<rt>ちょうりきぐ</rt></ruby> dan <ruby>厨房<rt>ちゅうぼう</rt></ruby>",
+            "text": "<ruby>調理器具<rt>ちょうりきぐ</rt></ruby> menyebut alat memasak seperti pisau, panci, dan wajan. <ruby>厨房<rt>ちゅうぼう</rt></ruby> menyebut area kerja dapur, khususnya di restoran."
+          }
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>蒸<rt>む</rt></ruby>して、<ruby>皿<rt>さら</rt></ruby>に<ruby>盛<rt>も</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けました。",
+            "translation": "Saya mengukus sayuran lalu menatanya di piring."
+          },
+          {
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>魚<rt>さかな</rt></ruby>を<ruby>油<rt>あぶら</rt></ruby>で<ruby>揚<rt>あ</rt></ruby>げています。",
+            "translation": "Restoran ini menggoreng ikan dengan minyak banyak."
+          },
+          {
+            "kanji": "<ruby>厨房<rt>ちゅうぼう</rt></ruby>では、さまざまな<ruby>調理器具<rt>ちょうりきぐ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>います。",
+            "translation": "Di dapur restoran, berbagai peralatan memasak digunakan."
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "title": "Menyatakan metode dan tempat penyajian",
+            "formula": "[<ruby>食材<rt>しょくざい</rt></ruby>／bahan] を + <ruby>蒸<rt>む</rt></ruby>す／<ruby>揚<rt>あ</rt></ruby>げる。／[<ruby>料理<rt>りょうり</rt></ruby>／hidangan] を + [<ruby>皿<rt>さら</rt></ruby>／piring] に + <ruby>盛<rt>も</rt></ruby>り<ruby>付<rt>つ</rt></ruby>ける。",
+            "explanation": "を menandai bahan atau hidangan yang dikenai tindakan. に menunjukkan tempat hidangan diletakkan ketika ditata.",
+            "sourcePhrase": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>蒸<rt>む</rt></ruby>す／<ruby>料理<rt>りょうり</rt></ruby>を<ruby>皿<rt>さら</rt></ruby>に<ruby>盛<rt>も</rt></ruby>り<ruby>付<rt>つ</rt></ruby>ける"
+          }
+        ]
+      }
+    ]
   }
 ]
