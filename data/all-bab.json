@@ -5423,18 +5423,18 @@
   {
     "bab": 40,
     "level": "N4",
-    "title": "Pertanyaan Tidak Langsung dan Mencoba",
-    "tips": "<b>Materi inti:</b> pertanyaan tidak langsung dengan kata tanya + <ruby>普通形<rt>ふつうけい</rt></ruby> + か; pertanyaan ya/tidak dengan ～かどうか; Vてみます untuk mencoba; ～さ untuk mengubah い-adjektiva menjadi kata benda ukuran/tingkat; serta ～でしょうか untuk bertanya dengan lebih halus.<br><br><b>Catatan:</b> sebelum か dan かどうか, kata benda serta な-adjektiva positif nonlampau umumnya tidak memakai だ: <ruby>学生<rt>がくせい</rt></ruby>かどうか／<ruby>元気<rt>げんき</rt></ruby>かどうか. Untuk ～さ, いい berubah menjadi よさ.",
+    "title": "Kutipan Tidak Langsung dan Mencoba",
+    "tips": "<b>Materi inti:</b> pertanyaan tidak langsung dengan kata tanya + 普通形 + か; pertanyaan ya/tidak dengan ～かどうか; dan Vてみます untuk mencoba melakukan sesuatu.<br><br>Dalam pertanyaan tidak langsung, tanda tanya tidak diletakkan di tengah kalimat. Untuk kata benda dan な-adjektiva sebelum か／かどうか, bentuk yang umum adalah tanpa だ: 学生かどうか／元気かどうか.",
     "grammar": [
       {
-        "pattern": "【<ruby>文型<rt>ぶんけい</rt></ruby>1】<ruby>疑問詞<rt>ぎもんし</rt></ruby> + <ruby>普通形<rt>ふつうけい</rt></ruby> + か（pertanyaan tidak langsung）",
-        "formula": "Kata tanya (なに／どこ／だれ／いつ／どんな／どうして) + klausa bentuk biasa + か + ungkapan utama.<br><br><b>Rumus menurut jenis kata:</b><br>• Kata kerja: <ruby>何時<rt>なんじ</rt></ruby>に <ruby>到着<rt>とうちゃく</rt></ruby>するか。<br>• い-adjektiva: どちらが <ruby>安<rt>やす</rt></ruby>いか。<br>• な-adjektiva: どちらが <ruby>便利<rt>べんり</rt></ruby>か (tanpa だ).<br>• Kata benda: <ruby>何曜日<rt>なんようび</rt></ruby>か (tanpa だ).<br><br>Klausa tanya + か dapat diikuti ungkapan seperti <ruby>分<rt>わ</rt></ruby>かりません／<ruby>教<rt>おし</rt></ruby>えてください／<ruby>調<rt>しら</rt></ruby>べます／<ruby>知<rt>し</rt></ruby>っていますか。",
-        "meaning": "Menyisipkan pertanyaan berisi kata tanya ke dalam kalimat lain: apa, siapa, di mana, kapan, dan sebagainya.",
-        "explanation": "<b>Fungsi:</b> menyisipkan pertanyaan yang memiliki kata tanya ke dalam kalimat yang lebih besar. Pertanyaan itu menjadi informasi yang ingin diketahui, dijelaskan, atau diperiksa; bukan pertanyaan langsung yang berdiri sendiri.<br><br><b>Cara menyusun:</b><br>1. Pilih kata tanya yang tepat, misalnya どこ (di mana), だれ (siapa), いつ (kapan), atau <ruby>何<rt>なに</rt></ruby> (apa).<br>2. Susun klausa pertanyaannya menggunakan bentuk biasa.<br>3. Tambahkan か di akhir klausa tanya.<br>4. Lanjutkan dengan ungkapan utama seperti わかりません, おしえてください, atau しらべます.<br><br><b>Catatan bentuk:</b> untuk kata benda dan な-adjektiva positif nonlampau, だ tidak dipakai sebelum か: <ruby>学生<rt>がくせい</rt></ruby>か／<ruby>便利<rt>べんり</rt></ruby>か. Untuk bentuk lampau, gunakan bentuk biasa lampau, misalnya <ruby>学生<rt>がくせい</rt></ruby>だったか。<br><br><b>Bedakan:</b> どこへ<ruby>行<rt>い</rt></ruby>くか berarti “ke mana pergi”; kata tanya sudah menunjukkan jenis informasi yang dicari, jadi tidak perlu menambahkan どうか.",
+        "pattern": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat",
+        "formula": "Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。<br><br>• Kata kerja: どこへ行くか。<br>• い-adjektiva: どちらが安いか。<br>• な-adjektiva: どちらが便利か（tanpa だ）。<br>• Kata benda: 何曜日か（tanpa だ）。<br><br>Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか.",
+        "meaning": "Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat",
+        "explanation": "<b>Fungsi:</b> menyisipkan pertanyaan yang mengandung kata tanya ke dalam kalimat lain. Pertanyaan tersebut bukan pertanyaan langsung yang berdiri sendiri, melainkan informasi yang ingin diketahui, dijelaskan, atau diperiksa.<br><br><b>Cara menyusun:</b><br>1. Tentukan kata tanya yang diperlukan.<br>2. Susun klausa pertanyaannya menggunakan bentuk biasa.<br>3. Letakkan か di akhir klausa tanya.<br>4. Tambahkan kata kerja/ungkapan utama, misalnya 分かりません, 教えてください, 調べます.<br><br><b>Perhatikan bentuk な-adjektiva dan kata benda:</b> sebelum か pada pertanyaan tidak langsung umumnya tidak memakai だ: どちらが便利か、何曜日か. Jangan menaruh tanda tanya Jepang di tengah klausa; kalimat utama yang menentukan bentuk akhirnya.",
         "examples": [
           {
             "kanji": "<ruby>試験<rt>しけん</rt></ruby>に どんな <ruby>問題<rt>もんだい</rt></ruby>が <ruby>出<rt>で</rt></ruby>るか、わかりません。",
-            "id": "Saya tidak tahu soal seperti apa yang akan muncul dalam ujian."
+            "id": "Saya tidak tahu soal seperti apa yang akan keluar di ujian."
           },
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>が どこに あるか、<ruby>教<rt>おし</rt></ruby>えてください。",
@@ -5458,7 +5458,7 @@
           },
           {
             "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>が <ruby>何曜日<rt>なんようび</rt></ruby>か、<ruby>確認<rt>かくにん</rt></ruby>してください。",
-            "id": "Tolong pastikan rapatnya diadakan hari apa."
+            "id": "Tolong pastikan rapatnya hari apa."
           },
           {
             "kanji": "どうして <ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅<rt>おく</rt></ruby>れているか、<ruby>駅員<rt>えきいん</rt></ruby>に <ruby>聞<rt>き</rt></ruby>きました。",
@@ -5467,10 +5467,10 @@
         ]
       },
       {
-        "pattern": "【<ruby>文型<rt>ぶんけい</rt></ruby>2】<ruby>普通形<rt>ふつうけい</rt></ruby> + かどうか（apakah ... atau tidak）",
-        "formula": "Klausa yang jawabannya “ya” atau “tidak” dalam bentuk biasa + かどうか + ungkapan utama.<br><br>• Kata kerja: <ruby>来<rt>く</rt></ruby>るかどうか。<br>• い-adjektiva: <ruby>辛<rt>から</rt></ruby>いかどうか。<br>• な-adjektiva: <ruby>静<rt>しず</rt></ruby>かかどうか (tanpa だ).<br>• Kata benda: <ruby>学生<rt>がくせい</rt></ruby>かどうか (tanpa だ).<br>• Bentuk lampau: <ruby>休<rt>やす</rt></ruby>みだったかどうか。<br><br>Ungkapan utama yang umum: <ruby>分<rt>わ</rt></ruby>かりません／<ruby>確認<rt>かくにん</rt></ruby>します／<ruby>聞<rt>き</rt></ruby>きます／<ruby>心配<rt>しんぱい</rt></ruby>です。",
-        "meaning": "Menyatakan apakah suatu hal benar atau tidak; apakah sesuatu terjadi atau berlaku atau tidak.",
-        "explanation": "<b>Fungsi:</b> digunakan ketika informasi yang dicari dapat dijawab “ya” atau “tidak”. Pola ini menggabungkan pertanyaan ya/tidak ke dalam kalimat lain.<br><br><b>Langkah:</b><br>1. Susun pernyataan yang ingin diperiksa.<br>2. Ubah predikatnya ke bentuk biasa.<br>3. Tambahkan かどうか.<br>4. Lanjutkan dengan ungkapan utama, misalnya <ruby>確認<rt>かくにん</rt></ruby>します (memastikan), <ruby>分<rt>わ</rt></ruby>かりません (tidak tahu), atau <ruby>聞<rt>き</rt></ruby>きます (bertanya).<br><br><b>Jangan gunakan だ</b> pada kata benda atau な-adjektiva positif nonlampau sebelum かどうか: <ruby>学生<rt>がくせい</rt></ruby>かどうか／<ruby>静<rt>しず</rt></ruby>かかどうか. Untuk bentuk lampau, gunakan bentuk lampau biasa seperti <ruby>休<rt>やす</rt></ruby>みだったかどうか.<br><br><b>Perbedaan dengan pola 1:</b> jika pertanyaan memiliki kata tanya seperti どこ／だれ／いつ／なに, gunakan kata tanya + klausa + か. Jika hanya menanyakan benar atau tidaknya suatu pernyataan, gunakan かどうか.",
+        "pattern": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak",
+        "formula": "Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。<br><br>Contoh: 来るかどうか分かりません／使えるかどうか確認します。<br>Untuk na-adjektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).<br>Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか.",
+        "meaning": "Apakah ... atau tidak",
+        "explanation": "<b>Fungsi:</b> menyatakan ketidakpastian atau memeriksa apakah suatu keadaan benar atau tidak. Pola ini cocok untuk pertanyaan yang jawabannya dapat berupa “ya” atau “tidak”.<br><br><b>Langkah:</b><br>1. Susun pernyataan yang akan diperiksa.<br>2. Ubah ke bentuk biasa.<br>3. Tambahkan かどうか.<br>4. Lanjutkan dengan kata kerja seperti 分かりません, 確認します, 聞きます, 心配です.<br><br><b>Perbedaan dengan 文型1:</b> jika pertanyaan memiliki kata tanya (どこ, だれ, いつ, 何), gunakan kata tanya + klausa + か. Jika hanya menanyakan benar/tidaknya suatu pernyataan, gunakan かどうか.<br><br>Jika pertanyaan langsung sudah mengandung kata tanya, jangan menggantinya dengan かどうか. Contoh: どこへ行くか (ke mana pergi), bukan どこへ行くかどうか.",
         "examples": [
           {
             "kanji": "<ruby>会議室<rt>かいぎしつ</rt></ruby>が <ruby>使<rt>つか</rt></ruby>えるかどうか、<ruby>確認<rt>かくにん</rt></ruby>してください。",
@@ -5489,8 +5489,8 @@
             "id": "Apakah kamu tahu apakah Tanaka seorang pelajar atau bukan?"
           },
           {
-            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>が <ruby>静<rt>しず</rt></ruby>かかどうか、<ruby>確<rt>たし</rt></ruby>かめに <ruby>行<rt>い</rt></ruby>きます。",
-            "id": "Saya akan pergi untuk memastikan apakah kamar ini tenang atau tidak."
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>が <ruby>静<rt>しず</rt></ruby>かかどうか、<ruby>見<rt>み</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya akan pergi melihat apakah kamar ini tenang atau tidak."
           },
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby> <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るかどうか、<ruby>天気予報<rt>てんきよほう</rt></ruby>を <ruby>見<rt>み</rt></ruby>ます。",
@@ -5507,10 +5507,10 @@
         ]
       },
       {
-        "pattern": "【<ruby>文型<rt>ぶんけい</rt></ruby>3】Vて + みます（mencoba melakukan sesuatu）",
-        "formula": "Kata kerja bentuk て + みます。<br><br><b>Variasi:</b> Vてみます = akan mencoba; Vてみました = sudah mencoba; Vてみたいです = ingin mencoba; Vてみてください = silakan coba.<br><br>Contoh perubahan: <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べて → <ruby>食<rt>た</rt></ruby>べてみます；<ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>いて → <ruby>書<rt>か</rt></ruby>いてみます；します → して → してみます。",
-        "meaning": "Mencoba melakukan suatu tindakan untuk mengetahui hasilnya atau merasakan pengalamannya.",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa seseorang mencoba melakukan sesuatu untuk mengetahui hasilnya, merasakan pengalaman, atau memeriksa apakah sesuatu cocok atau berhasil.<br><br><b>Cara membentuk:</b> ubah kata kerja ke bentuk て, lalu tambahkan みます. Dalam pola ini, みる ditulis dengan hiragana karena berfungsi sebagai unsur tata bahasa yang memberi makna “mencoba”, bukan kata kerja <ruby>見<rt>み</rt></ruby>る yang berarti “melihat”.<br><br><b>Nuansa:</b> pola ini tidak harus berarti mencoba sesuatu yang belum pernah dilakukan sama sekali. Pola ini juga dipakai saat mencoba suatu cara atau melakukan sesuatu untuk melihat hasilnya.<br><br><b>Jangan tertukar:</b> <ruby>食<rt>た</rt></ruby>べてみます = mencoba makan; <ruby>食<rt>た</rt></ruby>べて<ruby>見<rt>み</rt></ruby>ます secara harfiah berarti makan lalu melihat. Untuk makna tata bahasa “mencoba”, gunakan みる dalam hiragana.",
+        "pattern": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya",
+        "formula": "Kata kerja bentuk て + みます。<br><br>Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).<br>Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます.",
+        "meaning": "Mencoba melakukan V untuk melihat hasil/pengalamannya",
+        "explanation": "<b>Fungsi:</b> menyatakan bahwa pembicara mencoba melakukan sesuatu untuk mengetahui hasilnya, merasakan pengalaman, atau melihat apakah hal tersebut cocok/berhasil.<br><br><b>Cara membuat:</b> ubah kata kerja ke bentuk て, lalu tambahkan みます. みます di sini bukan kata kerja “melihat” secara harfiah; gabungan てみる membentuk makna “mencoba melakukan”.<br><br><b>Variasi:</b><br>• Vてみます = akan mencoba.<br>• Vてみました = sudah mencoba.<br>• Vてみたいです = ingin mencoba.<br>• Vてみてください = silakan coba.<br><br>Jangan tertukar dengan Vて見ます yang benar-benar berarti melakukan V lalu melihat sesuatu; dalam pola tata bahasa ini, みる ditulis hiragana untuk menunjukkan makna mencoba.",
         "examples": [
           {
             "kanji": "この <ruby>靴<rt>くつ</rt></ruby>を <ruby>履<rt>は</rt></ruby>いてみます。",
@@ -5543,70 +5543,6 @@
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しい <ruby>方法<rt>ほうほう</rt></ruby>で <ruby>説明<rt>せつめい</rt></ruby>してみます。",
             "id": "Saya akan mencoba menjelaskannya dengan cara baru."
-          }
-        ]
-      },
-      {
-        "pattern": "【<ruby>文型<rt>ぶんけい</rt></ruby>4】い-adjektiva: ～い → ～さ（<ruby>名詞化<rt>めいしか</rt></ruby>）",
-        "formula": "Hapus い pada akhir い-adjektiva, lalu tambahkan さ untuk membentuk kata benda yang menyatakan ukuran, tingkat, atau sifat.<br><br>• <ruby>高<rt>たか</rt></ruby>い → <ruby>高<rt>たか</rt></ruby>さ (tinggi); <ruby>長<rt>なが</rt></ruby>い → <ruby>長<rt>なが</rt></ruby>さ (panjang); <ruby>重<rt>おも</rt></ruby>い → <ruby>重<rt>おも</rt></ruby>さ (berat).<br>• <ruby>大<rt>おお</rt></ruby>きい → <ruby>大<rt>おお</rt></ruby>きさ (ukuran); <ruby>広<rt>ひろ</rt></ruby>い → <ruby>広<rt>ひろ</rt></ruby>さ (luas).<br><br><b>Pengecualian:</b> いい → よさ (bukan いさ). Pola ini tidak dibentuk dari な-adjektiva atau kata benda.",
-        "meaning": "Mengubah い-adjektiva menjadi kata benda yang menyatakan ukuran, kadar, atau sifat.",
-        "explanation": "<b>Fungsi:</b> ～さ mengubah い-adjektiva menjadi kata benda sehingga ukuran atau tingkat suatu sifat dapat dibicarakan sebagai hal yang diukur atau dibandingkan.<br><br><b>Cara membentuk:</b> hilangkan い terakhir dari い-adjektiva, kemudian tambahkan さ. Contoh: <ruby>長<rt>なが</rt></ruby>い → <ruby>長<rt>なが</rt></ruby>さ; <ruby>重<rt>おも</rt></ruby>い → <ruby>重<rt>おも</rt></ruby>さ; <ruby>大<rt>おお</rt></ruby>きい → <ruby>大<rt>おお</rt></ruby>きさ.<br><br><b>Penggunaan:</b> sering dipakai untuk bertanya atau menjelaskan ukuran, misalnya panjang, berat, tinggi, besar, atau luas. Kata benda hasil pembentukan dapat diikuti partikel の untuk menerangkan benda: <ruby>荷物<rt>にもつ</rt></ruby>の<ruby>重<rt>おも</rt></ruby>さ (berat barang bawaan).<br><br><b>Pengecualian penting:</b> いい berubah menjadi よさ. Jangan mengubah な-adjektiva seperti <ruby>便利<rt>べんり</rt></ruby> menjadi bentuk ～さ pada latihan pola dasar ini, dan jangan menambahkan ～さ langsung pada kata benda.",
-        "examples": [
-          {
-            "kanji": "この <ruby>橋<rt>はし</rt></ruby>の <ruby>長<rt>なが</rt></ruby>さは どのくらいですか。",
-            "id": "Berapa panjang jembatan ini?"
-          },
-          {
-            "kanji": "<ruby>荷物<rt>にもつ</rt></ruby>の <ruby>重<rt>おも</rt></ruby>さを <ruby>測<rt>はか</rt></ruby>ってください。",
-            "id": "Tolong ukur berat barang bawaan ini."
-          },
-          {
-            "kanji": "<ruby>富士山<rt>ふじさん</rt></ruby>の <ruby>高<rt>たか</rt></ruby>さは どのくらいですか。",
-            "id": "Berapa tinggi Gunung Fuji?"
-          },
-          {
-            "kanji": "この <ruby>箱<rt>はこ</rt></ruby>の <ruby>大<rt>おお</rt></ruby>きさを <ruby>比<rt>くら</rt></ruby>べてみます。",
-            "id": "Saya akan mencoba membandingkan ukuran kotak ini."
-          },
-          {
-            "kanji": "プールの <ruby>深<rt>ふか</rt></ruby>さを <ruby>確<rt>たし</rt></ruby>かめます。",
-            "id": "Saya akan memastikan kedalaman kolam renang."
-          },
-          {
-            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>の <ruby>広<rt>ひろ</rt></ruby>さは どのくらいですか。",
-            "id": "Seberapa luas ruangan ini?"
-          }
-        ]
-      },
-      {
-        "pattern": "【<ruby>文型<rt>ぶんけい</rt></ruby>5】～でしょうか（pertanyaan yang lebih halus dan sopan）",
-        "formula": "Bentuk biasa + でしょうか。<br><br>• Kata kerja / い-adjektiva: <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るでしょうか／<ruby>高<rt>たか</rt></ruby>いでしょうか。<br>• な-adjektiva / kata benda positif: <ruby>静<rt>しず</rt></ruby>かでしょうか／<ruby>学生<rt>がくせい</rt></ruby>でしょうか (tanpa だ).<br><br>～でしょうか membuat pertanyaan terdengar lebih halus daripada pertanyaan langsung biasa. Bentuk ini sering dipakai saat bertanya dengan sopan atau menyampaikan perkiraan.",
-        "meaning": "Mengajukan pertanyaan dengan nada lebih halus, sopan, atau bernuansa perkiraan.",
-        "explanation": "<b>Fungsi:</b> ～でしょうか digunakan untuk menyampaikan pertanyaan secara lebih halus dan sopan. Dalam konteks tertentu, bentuk ini juga memberi nuansa “kira-kira ...?” atau “apakah ...?”.<br><br><b>Cara membentuk:</b> tambahkan でしょうか setelah predikat. Kata kerja dan い-adjektiva memakai bentuk biasa: <ruby>降<rt>ふ</rt></ruby>るでしょうか／<ruby>高<rt>たか</rt></ruby>いでしょうか. Untuk kata benda dan な-adjektiva positif, jangan menambahkan だ: <ruby>学生<rt>がくせい</rt></ruby>でしょうか／<ruby>静<rt>しず</rt></ruby>かでしょうか.<br><br><b>Pemakaian:</b> cocok saat berbicara kepada orang yang belum akrab, meminta pendapat, atau bertanya dengan lebih berhati-hati. Ungkapan どうでしょうか juga sering dipakai untuk menanyakan pendapat: “Bagaimana menurut Anda?”.<br><br><b>Perbedaan:</b> いいですか adalah pertanyaan langsung “bolehkah?/apakah baik?”, sedangkan いいでしょうか terdengar lebih halus dan berhati-hati.",
-        "examples": [
-          {
-            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るでしょうか。",
-            "id": "Apakah besok akan turun hujan?"
-          },
-          {
-            "kanji": "この <ruby>説明<rt>せつめい</rt></ruby>で いいでしょうか。",
-            "id": "Apakah penjelasan ini sudah cukup baik?"
-          },
-          {
-            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かでしょうか。",
-            "id": "Kira-kira apakah ruangan ini tenang?"
-          },
-          {
-            "kanji": "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みは <ruby>今日<rt>きょう</rt></ruby>まででしょうか。",
-            "id": "Apakah pendaftaran dibuka sampai hari ini?"
-          },
-          {
-            "kanji": "こちらの サイズで <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>でしょうか。",
-            "id": "Apakah ukuran yang ini tidak masalah?"
-          },
-          {
-            "kanji": "この <ruby>方法<rt>ほうほう</rt></ruby>は どうでしょうか。",
-            "id": "Bagaimana menurut Anda tentang cara ini?"
           }
         ]
       }
