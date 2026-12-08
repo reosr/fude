@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "level": "N1",
+    "title": "Fude N1 Bunpou — Draft Kandidat dari Audit N3",
+    "status": "draft-not-app-ready",
+    "reviewedAt": "2026-12-09",
+    "note": "Arsip staging untuk pola tingkat lanjut yang ditemukan di materi N3. Bukan kurikulum aktif dan bukan daftar resmi JLPT; klasifikasi perlu ditinjau saat materi N1 disusun.",
+    "references": [
+      "https://bunpro.jp/ja/grammar_points/526",
+      "https://jlpt.jp/about/levelsummary.html"
+    ]
+  },
+  "items": [
+    {
+      "level": "N1",
+      "pattern": "Kalimat bentuk biasa + とはいえ — meskipun ...; walaupun ...",
+      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + とはいえ。<br>[Kata Benda] + とはいえ。<br>[Kata Sifat-な] + だ + とはいえ。",
+      "meaning": "meskipun ...; walaupun demikian ...",
+      "explanation": "とはいえ mengakui bahwa pernyataan sebelumnya benar, tetapi kemudian menambahkan fakta yang membatasi atau berlawanan. Pola ini sering muncul dalam tulisan dan penjelasan yang lebih formal.",
+      "nuance": "Kurang lebih berarti ‘memang benar ..., tetapi ...’.",
+      "memo": "Biasanya diikuti klausa yang menunjukkan pengecualian atau kenyataan yang berbeda dari dugaan awal.",
+      "register": "Netral sampai formal; lebih sering dalam tulisan daripada percakapan santai.",
+      "compare": [
+        {
+          "with": "～ものの",
+          "diff": "Keduanya menyatakan pertentangan. とはいえ terasa seperti mengakui suatu fakta sebelum memberi batasan; ものの menghubungkan dua fakta yang berlawanan."
+        }
+      ],
+      "mistakes": [
+        "Jangan memakai とはいえ tanpa hubungan kontras yang jelas dengan kalimat setelahnya."
+      ],
+      "examples": [
+        {
+          "kanji": "<ruby>春<rt>はる</rt></ruby>とはいえ、<ruby>朝<rt>あさ</rt></ruby>はまだ<ruby>寒<rt>さむ</rt></ruby>い。",
+          "id": "Meskipun sudah musim semi, pagi hari masih dingin."
+        },
+        {
+          "kanji": "<ruby>経験者<rt>けいけんしゃ</rt></ruby>とはいえ、<ruby>失敗<rt>しっぱい</rt></ruby>することはあります。",
+          "id": "Meskipun sudah berpengalaman, seseorang tetap bisa melakukan kesalahan."
+        },
+        {
+          "kanji": "<ruby>経験<rt>けいけん</rt></ruby>があるとはいえ、<ruby>油断<rt>ゆだん</rt></ruby>してはいけません。",
+          "id": "Meskipun sudah berpengalaman, kita tidak boleh lengah."
+        },
+        {
+          "kanji": "<ruby>便利<rt>べんり</rt></ruby>だとはいえ、<ruby>使<rt>つか</rt></ruby>いすぎると<ruby>体<rt>からだ</rt></ruby>に<ruby>負担<rt>ふたん</rt></ruby>がかかります。",
+          "id": "Walaupun praktis, jika digunakan berlebihan, tubuh akan terbebani."
+        }
+      ],
+      "migration": {
+        "from": "data/n3-bunpou.json",
+        "sourceBab": 6,
+        "reason": "Dikeluarkan dari N3 dan disimpan sebagai kandidat N1 karena Bunpro mengelompokkan とはいえ pada N1. Akan ditinjau saat materi N1 mulai disusun."
+      }
+    }
+  ]
+}
