@@ -5688,16 +5688,16 @@
       {
         "id": "b76-v1",
         "type": "vocab",
-        "question": "Pilih kata yang berarti arsitek.",
+        "question": "Pilih istilah yang berarti arsitek berlisensi di Jepang.",
         "sentence": "（ ___ ）が、家の設計図を作りました。",
-        "answer": "建築家",
+        "answer": "建築士",
         "options": [
-          "建築家",
-          "管理人",
+          "建築士",
+          "管理会社",
           "工務店",
           "建材"
         ],
-        "explanation": "建築家（けんちくか）adalah orang yang merancang bangunan."
+        "explanation": "建築士（けんちくし）adalah tenaga profesional berlisensi yang menangani perancangan bangunan sesuai lingkup kualifikasinya di Jepang."
       },
       {
         "id": "b76-v2",
@@ -5745,43 +5745,43 @@
         "id": "b76-v5",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti memperbarui tampilan atau interior.",
-        "sentence": "店の雰囲気を変えるために、内装を（ ___ ）しました。",
-        "answer": "改装",
+        "sentence": "店の雰囲気を変えるために、内装を（ ___ ）ことにしました。",
+        "answer": "改装する",
         "options": [
-          "改装",
-          "改築",
-          "修繕",
-          "施工"
+          "改装する",
+          "改築する",
+          "修繕する",
+          "施工する"
         ],
-        "explanation": "改装する（かいそうする）berarti merenovasi atau memperbarui tampilan, terutama interior."
+        "explanation": "改装する（かいそうする）berarti merenovasi atau memperbarui tampilan, terutama bagian interior."
       },
       {
         "id": "b76-v6",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti memperbaiki bagian bangunan yang rusak.",
-        "sentence": "雨漏りがするので、屋根を（ ___ ）する必要があります。",
-        "answer": "修繕",
+        "sentence": "雨漏りがするので、屋根を（ ___ ）必要があります。",
+        "answer": "修繕する",
         "options": [
-          "修繕",
-          "改装",
-          "増築",
-          "建築"
+          "修繕する",
+          "改装する",
+          "増築する",
+          "建築する"
         ],
-        "explanation": "修繕する（しゅうぜんする）berarti memperbaiki bagian yang rusak."
+        "explanation": "修繕する（しゅうぜんする）berarti memperbaiki bagian bangunan yang rusak."
       },
       {
         "id": "b76-v7",
         "type": "vocab",
-        "question": "Pilih kata yang berarti perusahaan konstruksi lokal.",
-        "sentence": "家の改装について、近くの（ ___ ）に相談しました。",
-        "answer": "工務店",
+        "question": "Pilih istilah yang berarti perusahaan pengelola properti atau gedung.",
+        "sentence": "この建物の設備については、（ ___ ）に問い合わせてください。",
+        "answer": "管理会社",
         "options": [
+          "管理会社",
           "工務店",
-          "不動産",
-          "管理人",
-          "建築家"
+          "建築士",
+          "不動産"
         ],
-        "explanation": "工務店（こうむてん）adalah perusahaan yang menangani pembangunan atau renovasi bangunan."
+        "explanation": "管理会社（かんりがいしゃ）adalah perusahaan yang mengelola bangunan atau properti atas nama pemilik."
       },
       {
         "id": "b76-v8",
@@ -5828,16 +5828,16 @@
       {
         "id": "b76-v11",
         "type": "vocab",
-        "question": "Pilih kata yang berarti jaringan atau instalasi pipa.",
-        "sentence": "古い建物なので、台所の（ ___ ）を確認しました。",
-        "answer": "配管",
+        "question": "Pilih kata yang berarti kebocoran air.",
+        "sentence": "天井の（ ___ ）を直すため、専門の会社に連絡しました。",
+        "answer": "水漏れ",
         "options": [
+          "水漏れ",
           "配管",
           "排水",
-          "水道",
           "給湯"
         ],
-        "explanation": "配管（はいかん）adalah jaringan pipa untuk menyalurkan air atau gas."
+        "explanation": "水漏れ（みずもれ）berarti kebocoran air dari pipa atau bagian instalasi bangunan."
       },
       {
         "id": "b76-v12",
@@ -5856,16 +5856,16 @@
       {
         "id": "b76-v13",
         "type": "vocab",
-        "question": "Pilih kata yang berarti ketahanan terhadap gempa.",
-        "sentence": "この学校は、（ ___ ）の基準を満たしています。",
-        "answer": "耐震",
+        "question": "Pilih kata kerja yang berarti bangunan runtuh atau roboh.",
+        "sentence": "強い地震で、古い建物が（ ___ ）危険があります。",
+        "answer": "倒壊する",
         "options": [
-          "耐震",
-          "断熱",
-          "防音",
-          "防水"
+          "倒壊する",
+          "増築する",
+          "建て替える",
+          "改装する"
         ],
-        "explanation": "耐震（たいしん）berarti kemampuan atau rancangan bangunan untuk menahan guncangan gempa."
+        "explanation": "倒壊する（とうかいする）berarti bangunan atau struktur runtuh, misalnya akibat gempa atau kerusakan struktur."
       },
       {
         "id": "b76-v14",
