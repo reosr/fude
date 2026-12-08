@@ -4581,15 +4581,15 @@
         "id": "b70-v14",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti bekerja atau melakukan pekerjaan, dengan nuansa lebih formal.",
-        "sentence": "この地域では、多くの人が工場で（ ___ ）している。",
-        "answer": "労働",
+        "sentence": "この地域では、多くの人が工場で（ ___ ）。",
+        "answer": "労働する",
         "options": [
-          "労働",
-          "訪問",
-          "見送り",
-          "譲り"
+          "労働する",
+          "訪問する",
+          "見送る",
+          "譲る"
         ],
-        "explanation": "労働する（ろうどうする） berarti bekerja atau melakukan pekerjaan. Bentuk dalam kalimat ini adalah 労働している."
+        "explanation": "労働する（ろうどうする） berarti bekerja atau melakukan pekerjaan. Kata ini bernuansa lebih formal daripada 働く（はたらく）."
       },
       {
         "id": "b70-v15",
