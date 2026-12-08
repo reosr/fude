@@ -2667,6 +2667,49 @@
       },
       {
         "level": "N3",
+        "pattern": "Kalimat bentuk biasa／Kata Benda + という点で（というてんで） — dalam hal ...; dari segi ...; dalam aspek bahwa ...",
+        "formula": "<b>Kata Kerja／Kata Sifat-い／Kata Sifat-な:</b> [kalimat bentuk biasa] + という点で。<br><b>Kata Benda:</b> [Kata Benda] + という点で。<br>Contoh: 値段が安いという点で／安全だという点で／費用という点で。",
+        "meaning": "dalam hal ...; dari segi ...; dalam aspek bahwa ...",
+        "explanation": "～という点で digunakan untuk menilai, membandingkan, atau menjelaskan sesuatu dengan menyoroti satu aspek atau kriteria tertentu. Bagian sebelum pola ini menyebutkan aspek yang diperhatikan, sedangkan bagian setelahnya memberikan penilaian, kesimpulan, atau perbandingan berdasarkan aspek tersebut.",
+        "nuance": "Membatasi penilaian pada satu sudut pandang tertentu. Pola ini tidak selalu berarti 'karena'; fokus utamanya adalah aspek atau kriteria yang sedang dipertimbangkan.",
+        "memo": "この製品は、値段が安いという点で人気があります = produk ini populer dari segi harganya yang murah. Gunakan untuk menyebut satu kriteria spesifik ketika membandingkan atau menilai.",
+        "register": "Netral hingga formal; sering digunakan dalam penjelasan, penilaian, dan tulisan.",
+        "compare": [
+          {
+            "with": "～に関して",
+            "diff": "～に関して menunjukkan topik pembahasan secara umum ('mengenai'). ～という点で menunjuk satu aspek atau kriteria khusus untuk menilai sesuatu."
+          },
+          {
+            "with": "～にとって",
+            "diff": "～にとって menunjukkan sudut pandang atau kepentingan seseorang/kelompok. ～という点で menyoroti sisi atau karakteristik tertentu dari hal yang sedang dinilai."
+          },
+          {
+            "with": "～ことから",
+            "diff": "～ことから menyampaikan alasan atau dasar kesimpulan. ～という点で menunjukkan aspek yang dipakai sebagai kriteria penilaian."
+          }
+        ],
+        "mistakes": [
+          "Letakkan ～という点で setelah klausa atau kata benda yang menyebut aspek penilaian.",
+          "Jangan gunakan ～に関して jika maksudnya menilai satu karakteristik tertentu; keduanya tidak selalu dapat saling menggantikan.",
+          "Pastikan bagian sesudah pola ini berhubungan dengan aspek yang disebutkan sebelumnya."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>製品<rt>せいひん</rt></ruby>は、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>いという<ruby>点<rt>てん</rt></ruby>で<ruby>人気<rt>にんき</rt></ruby>があります。",
+            "id": "Produk ini populer dari segi harganya yang murah."
+          },
+          {
+            "kanji": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>は、<ruby>英語<rt>えいご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せるという<ruby>点<rt>てん</rt></ruby>で、<ruby>山下<rt>やました</rt></ruby>さんが<ruby>担当<rt>たんとう</rt></ruby>することになりました。",
+            "id": "Untuk pekerjaan kali ini, Yamashita ditunjuk sebagai penanggung jawab karena ia bisa berbicara bahasa Inggris."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>と<ruby>兄<rt>あに</rt></ruby>は、<ruby>野菜<rt>やさい</rt></ruby>が<ruby>嫌<rt>きら</rt></ruby>いだという<ruby>点<rt>てん</rt></ruby>でよく<ruby>似<rt>に</rt></ruby>ています。",
+            "id": "Saya dan kakak laki-laki saya mirip dalam hal sama-sama tidak menyukai sayuran."
+          }
+        ]
+      },
+      {
+        "level": "N3",
         "pattern": "Kata Benda + に加えて — ditambah ...; selain ... juga ...",
         "formula": "[Kata Benda] + に加えて（くわえて／ditambah; selain itu）、[tambahan]。<br>[Kata Benda] + に加え（くわえ／ditambah; selain itu） + [tambahan]。",
         "meaning": "ditambah ...; selain ... juga ...; di samping ...",
@@ -5361,6 +5404,45 @@
       },
       {
         "level": "N3",
+        "pattern": "Kata Benda + のほかに — selain ...; di samping ...; tambahan selain ...",
+        "formula": "[Kata Benda 1] + のほかに、[Kata Benda 2] + も／が ...。<br>Bentuk sebelum kata benda lain: [Kata Benda 1] + のほかの + [Kata Benda 2]。",
+        "meaning": "selain ...; di samping ...; tambahan selain ...",
+        "explanation": "～のほかに digunakan untuk menyebut sesuatu yang ditambahkan di luar hal yang sudah disebutkan. Pola ini sering muncul bersama も untuk menegaskan bahwa ada hal lain selain yang pertama. Dalam konteks tertentu, ～のほかには diikuti bentuk negatif untuk menyatakan bahwa tidak ada hal lain selain yang disebutkan.",
+        "nuance": "Menambahkan unsur lain di luar satu hal yang sudah diketahui atau disebutkan. Pola ini lebih netral daripada ～ばかりでなく yang sering menekankan bahwa bukan hanya A, melainkan B juga.",
+        "memo": "日本語のほかに、韓国語も勉強しています = selain bahasa Jepang, saya juga belajar bahasa Korea. Jangan tertukar dengan ～以外: 以外 menonjolkan pengecualian atau batas, sedangkan のほかに sering menambahkan hal lain.",
+        "register": "Netral; digunakan dalam percakapan maupun tulisan.",
+        "compare": [
+          {
+            "with": "～ばかりでなく",
+            "diff": "～のほかに menambahkan hal lain secara netral. ～ばかりでなく lebih tegas menekankan 'bukan hanya A, tetapi B juga'."
+          },
+          {
+            "with": "～以外に",
+            "diff": "～以外に sering berarti 'selain/di luar' dengan penekanan pada sesuatu yang dikecualikan atau berada di luar kelompok. ～のほかに sering dipakai untuk menambah satu unsur lain."
+          }
+        ],
+        "mistakes": [
+          "Untuk menyambungkan dua kata benda, gunakan の: 日本語のほかに英語も話します.",
+          "Jangan mengartikan ～のほかに sebagai 'karena'; fungsinya menambah unsur atau menunjukkan sesuatu di luar hal yang disebutkan.",
+          "Bila ingin menekankan 'bukan hanya A, melainkan B juga', pertimbangkan ～ばかりでなく."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>のほかに、<ruby>韓国語<rt>かんこくご</rt></ruby>も<ruby>勉強<rt>べんきょう</rt></ruby>しています。",
+            "id": "Selain bahasa Jepang, saya juga belajar bahasa Korea."
+          },
+          {
+            "kanji": "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>給料<rt>きゅうりょう</rt></ruby>のほかに、<ruby>交通費<rt>こうつうひ</rt></ruby>も<ruby>出<rt>で</rt></ruby>ます。",
+            "id": "Selain gaji, pekerjaan ini juga menyediakan uang transportasi."
+          },
+          {
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>には<ruby>社員<rt>しゃいん</rt></ruby>のほかに、<ruby>取引先<rt>とりひきさき</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>も<ruby>参加<rt>さんか</rt></ruby>しました。",
+            "id": "Selain para karyawan, beberapa orang dari perusahaan mitra juga ikut menghadiri rapat."
+          }
+        ]
+      },
+      {
+        "level": "N3",
         "pattern": "Kata Benda + を中心に — berpusat pada ...; dengan ... sebagai pusat",
         "formula": "[Orang/kegiatan/tempat utama] + を中心（ちゅうしん／pusat; inti）に（して）+ [kegiatan/keadaan]。<br>Untuk menerangkan kata benda: [N] + を中心（ちゅうしん／pusat; inti）とした + [N].",
         "meaning": "berpusat pada ...; dengan ... sebagai pusat; terutama ...",
@@ -6595,8 +6677,55 @@
     "bab": 7,
     "level": "N3",
     "title": "N3 Bunpou 7: Kata Kerja Gabungan, Pengalaman, dan Urgensi",
-    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, ～てはいられない, ～そうになる, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu, sedangkan ～てしょうがない／～てしかたがない menyatakan perasaan atau sensasi yang sangat kuat; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
+    "tips": "Bab ini membahas kata kerja gabungan dan ekspresi pengalaman, serta cara menjelaskan penyelesaian dan urgensi. Kata kerja gabungan seperti ～合う（あう／saling melakukan）, ～上げる（あげる／menyelesaikan hingga tuntas）, ～切る（きる／menuntaskan atau menghabiskan）, ～込む（こむ／masuk ke dalam atau melakukan secara mendalam）, ～直す（なおす／melakukan ulang untuk memperbaiki）, ～抜く（ぬく／berusaha sampai akhir）, dan ～通す（とおす／meneruskan sampai akhir atau mempertahankan pendirian） mengubah nuansa kata kerja dasar. <b>Ekspresi pengalaman</b> seperti ～てみると (menemukan hasil setelah mencoba)  seperti ～てはじめて, ～たものだ, dan ～ぶりに membantu menceritakan kesadaran, kenangan, serta kejadian yang terulang setelah jeda waktu. <b>Ekspresi situasi</b> seperti ～て済む, ～ている場合じゃない, ～てはいられない, ～そうになる, dan ～ても始まらない membantu menyatakan penyelesaian yang cukup dengan cara tertentu atau tindakan yang lebih mendesak. <br><br><b>Perhatikan perbedaan:</b> ～切る menekankan tindakan yang selesai atau habis seluruhnya, sedangkan ～抜く menekankan ketekunan untuk terus berusaha sampai akhir. ～てもしょうがない／～てもしかたがない berarti tidak ada gunanya melakukan sesuatu, sedangkan ～てしょうがない／～てしかたがない menyatakan perasaan atau sensasi yang sangat kuat; ～ても始まらない juga sering mendorong pembicara beralih ke tindakan yang lebih berguna.",
     "grammar": [
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て + みると — ketika dicoba/dilakukan, ternyata ...; setelah mencoba, didapati bahwa ...",
+        "formula": "[Kata Kerja bentuk-て] + みると、[hasil atau temuan]。<br>調べる → 調べてみると。<br>使う → 使ってみると。<br>行く → 行ってみると。",
+        "meaning": "ketika dicoba/dilakukan, ternyata ...; setelah mencoba, didapati bahwa ...",
+        "explanation": "～てみると menyatakan bahwa setelah pembicara benar-benar mencoba suatu tindakan atau melakukan pemeriksaan, ia menemukan hasil atau fakta tertentu. Bagian setelah と biasanya memuat hasil yang baru diketahui, kadang-kadang berbeda dari perkiraan awal. Pola ini menggabungkan ～てみる (mencoba melakukan) dengan と yang mengantar hasil yang ditemukan.",
+        "nuance": "Menekankan hasil atau temuan setelah percobaan dilakukan. Bukan hanya menyatakan niat untuk mencoba, tetapi menunjukkan apa yang diketahui setelah tindakan tersebut dilakukan.",
+        "memo": "使ってみる = mencoba menggunakan. 使ってみると、便利だった = ketika dicoba digunakan, ternyata praktis. Bentuk lampau てみたところ juga dapat menyampaikan hasil yang ditemukan, tetapi ～てみると lebih langsung dan sering dipakai dalam narasi.",
+        "register": "Netral; sering digunakan dalam percakapan dan narasi.",
+        "compare": [
+          {
+            "with": "N4 ～てみる",
+            "diff": "～てみる berarti mencoba melakukan sesuatu untuk melihat hasilnya, tanpa harus menyebutkan hasil. ～てみると menghubungkan percobaan itu dengan temuan atau hasil yang muncul setelahnya."
+          },
+          {
+            "with": "～たところ",
+            "diff": "～たところ juga dapat berarti 'setelah melakukan, ternyata ...' dan cenderung menonjolkan temuan sebagai akibat langsung. ～てみると menekankan bahwa tindakan tersebut dilakukan sebagai percobaan atau pemeriksaan."
+          },
+          {
+            "with": "～と",
+            "diff": "～と dapat menyatakan akibat atau hasil otomatis dari suatu kondisi. ～てみると secara khusus menunjukkan hasil yang diketahui setelah tindakan dicoba atau diperiksa."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk-て sebelum みると: 調べる → 調べてみると.",
+          "Bagian setelah と biasanya menyampaikan hasil atau fakta yang baru ditemukan.",
+          "Jangan berhenti pada arti 'mencoba'; perhatikan hasil yang muncul setelah tindakan dilakukan."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみると、<ruby>思<rt>おも</rt></ruby>ったより<ruby>便利<rt>べんり</rt></ruby>でした。",
+            "id": "Ketika benar-benar mencobanya, ternyata lebih praktis daripada yang saya kira."
+          },
+          {
+            "kanji": "<ruby>店<rt>みせ</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってみると、もう<ruby>閉<rt>し</rt></ruby>まっていました。",
+            "id": "Ketika saya pergi ke toko itu, ternyata sudah tutup."
+          },
+          {
+            "kanji": "<ruby>調<rt>しら</rt></ruby>べてみると、<ruby>間違<rt>まちが</rt></ruby>いが<ruby>見<rt>み</rt></ruby>つかりました。",
+            "id": "Setelah diperiksa, ternyata ditemukan kesalahan."
+          },
+          {
+            "kanji": "<ruby>聞<rt>き</rt></ruby>いてみると、<ruby>彼<rt>かれ</rt></ruby>は<ruby>事情<rt>じじょう</rt></ruby>をよく<ruby>知<rt>し</rt></ruby>っていました。",
+            "id": "Ketika saya bertanya, ternyata dia mengetahui situasinya dengan baik."
+          }
+        ]
+      },
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます) + 合う — saling melakukan ...",
