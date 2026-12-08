@@ -4650,7 +4650,7 @@
     "tips": "<b>Urutan materi inti:</b> (1) bentuk syarat kata kerja ば; (2) bentuk ければ untuk い-adjektiva; (3) bentuk なら untuk kata benda dan な-adjektiva; serta (4) kata tanya + Vば + いいですか untuk meminta saran.<br><br><b>Bentuk negatif:</b> Vない → Vなければ merupakan bentuk negatif dari pola syarat ば, bukan pola tata bahasa baru yang berdiri sendiri.<br><br><b>Perbedaan:</b> ば menyatakan syarat dan akibatnya, sedangkan なら sering menanggapi topik atau pilihan yang baru disebut lawan bicara lalu memberi informasi atau saran. ～ばいい memberi saran praktis; ～ばよかった menyatakan penyesalan terhadap masa lalu. Pola ～ば～ほど dipertahankan sebagai pengayaan, bukan materi inti Bab 35.",
     "grammar": [
       {
-        "pattern": "【文型1】Vば形 — Jika V, maka ...",
+        "pattern": "【Pola 1】Kata kerja bentuk ば — Jika V, maka ...",
         "formula": "<b>Kelompok I:</b> ubah bunyi akhir dari baris う menjadi baris え, lalu tambahkan ば。<br><br><ruby>書<rt>か</rt></ruby>く → <ruby>書<rt>か</rt></ruby>けば; <ruby>飲<rt>の</rt></ruby>む → <ruby>飲<rt>の</rt></ruby>めば; <ruby>話<rt>はな</rt></ruby>す → <ruby>話<rt>はな</rt></ruby>せば; <ruby>買<rt>か</rt></ruby>う → <ruby>買<rt>か</rt></ruby>えば; <ruby>待<rt>ま</rt></ruby>つ → <ruby>待<rt>ま</rt></ruby>てば。<br><b>Kelompok II:</b> hilangkan る, lalu tambahkan れば。<br><ruby>食<rt>た</rt></ruby>べる → <ruby>食<rt>た</rt></ruby>べれば; <ruby>見<rt>み</rt></ruby>る → <ruby>見<rt>み</rt></ruby>れば。<br><b>Kelompok III:</b> する → すれば; <ruby>来<rt>く</rt></ruby>る → <ruby>来<rt>く</rt></ruby>れば。<br><br><b>Bentuk negatif:</b> ubah kata kerja ke bentuk ない, lalu ganti い terakhir menjadi ければ。<br><ruby>行<rt>い</rt></ruby>かない → <ruby>行<rt>い</rt></ruby>かなければ; <ruby>食<rt>た</rt></ruby>べない → <ruby>食<rt>た</rt></ruby>べなければ; しない → しなければ; <ruby>来<rt>こ</rt></ruby>ない → <ruby>来<rt>こ</rt></ruby>なければ。<br><br>Untuk mengubah bentuk ます, kenali kelompok kata kerjanya, kembalikan ke bentuk kamus, lalu ikuti aturan di atas.",
         "meaning": "Jika V, maka ...; jika tidak V, maka ...",
         "explanation": "<b>Fungsi:</b> menyatakan syarat yang apabila terpenuhi memungkinkan atau menyebabkan hasil pada klausa utama terjadi. Pola ini dapat digunakan untuk kebenaran umum, hasil logis, dan kondisi tertentu.<br><br><b>Langkah menyusun:</b><br>1. Kenali kelompok kata kerja.<br>2. Ubah kata kerja ke bentuk ば.<br>3. Tambahkan hasil atau akibat setelah koma.<br><br><b>Bentuk negatif:</b> Vなければ berarti “jika tidak V”. Ini masih bentuk syarat, bukan perintah atau kewajiban. Bedakan <ruby>行<rt>い</rt></ruby>かなければ、<ruby>遅<rt>おく</rt></ruby>れます (jika tidak berangkat, akan terlambat) dari <ruby>行<rt>い</rt></ruby>かなければなりません (harus berangkat).<br><br><b>Catatan:</b> klausa hasil setelah ば umumnya menyatakan akibat yang logis. Ajakan atau perintah langsung tidak selalu cocok dan perlu memperhatikan konteks.",
@@ -4698,7 +4698,7 @@
         ]
       },
       {
-        "pattern": "【文型2】い-adjektiva + ければ — Jika sifatnya ...",
+        "pattern": "【Pola 2】い-adjektiva + ければ — Jika sifatnya ...",
         "formula": "<b>Rumus:</b> hilangkan い di akhir い-adjektiva, lalu tambahkan ければ。<br><ruby>安<rt>やす</rt></ruby>い → <ruby>安<rt>やす</rt></ruby>ければ; <ruby>高<rt>たか</rt></ruby>い → <ruby>高<rt>たか</rt></ruby>ければ。<br><br><b>Pengecualian:</b> いい berubah menjadi よければ, bukan *いければ。",
         "meaning": "Jika ... (syarat yang dibentuk dari い-adjektiva)",
         "explanation": "Pola ini membentuk syarat dari い-adjektiva. Hilangkan い pada bentuk dasar, kemudian tambahkan ければ. Bentuk khusus いい berubah menjadi よければ. Setelah bentuk ini, tambahkan akibat, keputusan, atau saran yang sesuai.",
@@ -4718,7 +4718,7 @@
         ]
       },
       {
-        "pattern": "【文型3】N／な-adjektiva + なら — Jika topiknya ...",
+        "pattern": "【Pola 3】Kata benda／な-adjektiva + なら — Jika topiknya ...",
         "formula": "<b>な-adjektiva:</b> bentuk dasar + なら。<br><ruby>静<rt>しず</rt></ruby>か → <ruby>静<rt>しず</rt></ruby>かなら; <ruby>便利<rt>べんり</rt></ruby> → <ruby>便利<rt>べんり</rt></ruby>なら。<br><b>Kata benda:</b> N + なら。<br><ruby>雨<rt>あめ</rt></ruby> → <ruby>雨<rt>あめ</rt></ruby>なら; <ruby>日曜日<rt>にちようび</rt></ruby> → <ruby>日曜日<rt>にちようび</rt></ruby>なら。",
         "meaning": "Jika ...; kalau yang dibicarakan adalah ...",
         "explanation": "Pola なら digunakan setelah kata benda atau な-adjektiva untuk mengangkat suatu topik atau pilihan sebagai dasar informasi dan saran. Pola ini sering dipakai sebagai tanggapan terhadap hal yang baru disebut oleh lawan bicara. Jadi, pembicara seolah-olah mengatakan “kalau yang kamu maksud adalah ...” sebelum memberi informasi atau saran.",
@@ -4742,7 +4742,7 @@
         ]
       },
       {
-        "pattern": "【文型4】Kata tanya + Vば + いいですか — Apa／bagaimana sebaiknya ...?",
+        "pattern": "【Pola 4】Kata tanya + Vば + いいですか — Apa／bagaimana sebaiknya ...?",
         "formula": "<b>Saran langsung:</b> [kata kerja bentuk ば] + いい／いいです。<br><b>Saran negatif:</b> [kata kerja bentuk ない] + ければ + いい。Contoh: <ruby>行<rt>い</rt></ruby>かない → <ruby>行<rt>い</rt></ruby>かなければいい。<br><b>Meminta petunjuk:</b> どう／<ruby>何<rt>なに</rt></ruby>／どこ／いつ + [kata kerja bentuk ば] + いいですか。<br><br>Contoh perubahan: <ruby>聞<rt>き</rt></ruby>く → <ruby>聞<rt>き</rt></ruby>けばいい、する → すればいい、<ruby>来<rt>く</rt></ruby>る → <ruby>来<rt>く</rt></ruby>ればいい。",
         "meaning": "Sebaiknya ...; apa／bagaimana sebaiknya saya ...?",
         "explanation": "<b>Fungsi:</b> ～ばいい dapat memberi saran praktis atau menunjukkan tindakan yang cukup dilakukan sebagai solusi. Bentuk seperti <ruby>聞<rt>き</rt></ruby>けばいい berarti “sebaiknya bertanya” atau “cukup bertanya”. Bentuk negatif ～なければいい menyarankan agar suatu tindakan tidak dilakukan.<br><br><b>Meminta saran:</b> letakkan kata tanya seperti どう／<ruby>何<rt>なに</rt></ruby>／どこ／いつ sebelum kata kerja bentuk ば, lalu tambahkan いいですか. どうすればいいですか berarti “apa yang sebaiknya saya lakukan?”.<br><br><b>Nuansa:</b> ～ばいい biasanya menawarkan cara yang praktis dan tidak selalu menyatakan kewajiban. Jangan tertukar dengan ～ばよかった, yang menyatakan penyesalan terhadap hal yang sudah terjadi.",
