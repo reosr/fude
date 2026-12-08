@@ -5010,7 +5010,7 @@
             "id": "Ibu digigit anjing di tangannya."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>秘密<rt>ひみつ</rt></ruby>を <ruby>話<rt>はな</rt></ruby>されました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>私<rt>わたし</rt></ruby>の <ruby>秘密<rt>ひみつ</rt></ruby>を <ruby>話<rt>はな</rt></ruby>されました。",
             "id": "Rahasia saya diceritakan oleh teman tanpa seizin saya."
           }
         ]
@@ -5069,7 +5069,7 @@
       },
       {
         "pattern": "【Pola 5】N が／は + kata kerja pasif bentuk て + います — N sedang/umum di-V",
-        "formula": "<b>Rumus:</b> N が／は + kata kerja bentuk pasif (て形) + います。<br><br><b>Cara membuat:</b> ubah kata kerja ke bentuk pasif, ubah lagi ke bentuk て, lalu tambahkan います.<br>• <ruby>作<rt>つく</rt></ruby>られる → <ruby>作<rt>つく</rt></ruby>られて → <ruby>作<rt>つく</rt></ruby>られています。<br>• <ruby>使<rt>つか</rt></ruby>われる → <ruby>使<rt>つか</rt></ruby>われて → <ruby>使<rt>つか</rt></ruby>われています。<br>• <ruby>輸出<rt>ゆしゅつ</rt></ruby>される → <ruby>輸出<rt>ゆしゅつ</rt></ruby>されて → <ruby>輸出<rt>ゆしゅつ</rt></ruby>されています。",
+        "formula": "<b>Rumus:</b> N が／は + kata kerja bentuk pasif (bentuk て) + います。<br><br><b>Cara membuat:</b> ubah kata kerja ke bentuk pasif, ubah lagi ke bentuk て, lalu tambahkan います.<br>• <ruby>作<rt>つく</rt></ruby>られる → <ruby>作<rt>つく</rt></ruby>られて → <ruby>作<rt>つく</rt></ruby>られています。<br>• <ruby>使<rt>つか</rt></ruby>われる → <ruby>使<rt>つか</rt></ruby>われて → <ruby>使<rt>つか</rt></ruby>われています。<br>• <ruby>輸出<rt>ゆしゅつ</rt></ruby>される → <ruby>輸出<rt>ゆしゅつ</rt></ruby>されて → <ruby>輸出<rt>ゆしゅつ</rt></ruby>されています。",
         "meaning": "Sedang di-V; digunakan/dilakukan secara umum; berada dalam keadaan hasil tindakan yang masih berlaku.",
         "explanation": "<b>Fungsi:</b> menjelaskan tindakan pasif yang sedang berlangsung, kebiasaan yang dilakukan secara umum, atau fakta yang masih berlaku. Makna yang tepat bergantung pada kata kerja dan konteks kalimatnya.<br><br><b>Langkah membuat:</b><br>1. Ubah kata kerja ke bentuk pasif.<br>2. Ubah bentuk pasif tersebut ke bentuk て.<br>3. Tambahkan います.<br><br><b>Bandingkan:</b><br>• <ruby>作<rt>つく</rt></ruby>られました: menyoroti peristiwa bahwa sesuatu telah dibuat.<br>• <ruby>作<rt>つく</rt></ruby>られています: dapat menjelaskan proses yang sedang berlangsung atau fakta bahwa sesuatu dibuat/diproduksi dan keadaan itu masih berlaku.<br><br>Pola ini sering dipakai saat menjelaskan kebiasaan, penggunaan, atau fakta tentang suatu negara, produk, karya, dan kegiatan.",
         "examples": [
