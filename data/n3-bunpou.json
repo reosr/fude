@@ -3,7 +3,7 @@
     "bab": 1,
     "level": "N3",
     "title": "N3 Bunpou 1: Ingatan, Penilaian, dan Harapan",
-    "tips": "Bab ini membahas cara mengingat kembali informasi yang pernah diketahui (っけ), mengakui suatu hal sambil menambahkan batasan atau catatan (ことは～が), menjelaskan sebab dengan gaya yang lebih formal (ため), menunjukkan tindakan yang baru dimulai tetapi belum selesai (かける), menyampaikan kesan pribadi (ような気がする), serta meneruskan penjelasan atau kabar (ということだ). Bab ini juga membahas harapan dan penyesalan melalui ～ば～のに, ～ばいいのに, dan ～ばよかった.<br><br><b>Pemisahan dari N4:</b> ようになる／ようにする, はず, ところだ untuk tahap waktu, たばかり, らしい, serta そうだ（伝聞） tidak diajarkan ulang sebagai pola baru. Penggunaan ため（に）di bab ini berfokus pada makna sebab, bukan tujuan yang telah dipelajari di N4.",
+    "tips": "Bab ini membahas cara mengingat kembali informasi yang pernah diketahui (っけ), mengakui suatu hal sambil menambahkan batasan atau catatan (ことは～が), menjelaskan sebab dengan gaya yang lebih formal (ため), menunjukkan tindakan yang baru dimulai tetapi belum selesai (かける), menyampaikan kesan pribadi (ような気がする), serta meneruskan penjelasan atau kabar (ということだ). Bab ini juga membahas harapan dan penyesalan melalui ～ば～のに, ～ばいいのに, ～ばよかった, serta ～といい／～たらいい untuk mengungkapkan harapan.<br><br><b>Pemisahan dari N4:</b> ようになる／ようにする, はず, ところだ untuk tahap waktu, たばかり, らしい, serta そうだ（伝聞） tidak diajarkan ulang sebagai pola baru. Penggunaan ため（に）di bab ini berfokus pada makna sebab, bukan tujuan yang telah dipelajari di N4.",
     "grammar": [
       {
         "level": "N3",
@@ -390,6 +390,53 @@
           {
             "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、もっと<ruby>復習<rt>ふくしゅう</rt></ruby>しておけばよかった。",
             "id": "Seharusnya saya mengulang pelajaran lebih banyak sebelum ujian."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + といい／Kata Kerja bentuk-た + らいい — semoga ...; alangkah baiknya jika ...",
+        "formula": "<b>Harapan:</b> [Kata Kerja bentuk kamus／bentuk-ない] + といい。<br><b>Harapan dengan たら:</b> [Kata Kerja bentuk-た] + らいい。<br><b>Bentuk halus:</b> ～といいですね／～といいのですが／～たらいいですね。<br>Contoh: 晴れるといいですね／雨がやんだらいいですね。",
+        "meaning": "semoga ...; alangkah baiknya jika ...; berharap ...",
+        "explanation": "～といい／～たらいい digunakan untuk menyatakan harapan agar suatu keadaan atau kejadian terwujud. ～といい sering dipakai untuk sesuatu yang berada di luar kendali pembicara, misalnya cuaca atau hasil ujian. ～たらいい juga dapat menyatakan harapan terhadap hasil yang diinginkan. Bentuk ～といいですね dan ～といいのですが membuat harapan terdengar lebih halus.",
+        "nuance": "Pembicara menginginkan hasil tertentu, tetapi tidak menyatakan bahwa ia sendiri pasti dapat mewujudkannya. Bentuk ini berbeda dari ～たい／～つもりだ yang menyatakan keinginan atau niat pribadi untuk melakukan sesuatu.",
+        "memo": "Harapan: 明日晴れるといいですね = semoga besok cerah. Saran kepada orang lain: 早く寝たらいいですよ = sebaiknya tidur lebih awal. Bab ini berfokus pada makna harapan; pola N4 seperti どうしたらいいですか／Vばいいですか untuk meminta saran tidak diajarkan ulang.",
+        "register": "Netral; ～といいですね／～といいのですが umum digunakan untuk menyampaikan harapan dengan sopan.",
+        "compare": [
+          {
+            "with": "～ばよかった",
+            "diff": "～といい／～たらいい menyatakan harapan terhadap hasil yang belum terjadi. ～ばよかった melihat kembali masa lalu dan menyesali sesuatu yang tidak dilakukan."
+          },
+          {
+            "with": "～たい／～つもりだ",
+            "diff": "～たい dan ～つもりだ menyatakan keinginan atau niat pembicara sendiri. ～といい menyatakan harapan agar suatu hasil terjadi, sering kali di luar kendali pembicara."
+          },
+          {
+            "with": "N4 ～どうしたらいいですか",
+            "diff": "どうしたらいいですか meminta saran tentang tindakan yang sebaiknya dilakukan. ～といい／～たらいい di sini terutama menyatakan harapan atau hasil yang diinginkan."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk kamus atau bentuk-ない sebelum といい: 晴れるといい, 雨が降らないといい.",
+          "Untuk bentuk ～たらいい, ubah kata kerja ke bentuk-た lalu tambahkan ら: やむ → やんだらいい.",
+          "Jangan gunakan ～といい untuk menyatakan rencana pribadi yang sudah diputuskan; gunakan ～つもりだ atau ～たい sesuai maksud."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れるといいですね。",
+            "id": "Semoga besok cerah."
+          },
+          {
+            "kanji": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>できるといいのですが。",
+            "id": "Semoga saya bisa lulus ujian."
+          },
+          {
+            "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>までに<ruby>荷物<rt>にもつ</rt></ruby>が<ruby>届<rt>とど</rt></ruby>いたらいいですね。",
+            "id": "Semoga paketnya tiba sebelum akhir pekan."
+          },
+          {
+            "kanji": "<ruby>早<rt>はや</rt></ruby>く<ruby>雨<rt>あめ</rt></ruby>がやんだらいいなあ。",
+            "id": "Andai saja hujannya segera reda."
           }
         ]
       }
@@ -3081,6 +3128,53 @@
       },
       {
         "level": "N3",
+        "pattern": "どうしても + Kata Kerja bentuk-ない／bentuk-たい — bagaimanapun juga ...; benar-benar tidak bisa ...／sangat ingin ...",
+        "formula": "<b>Ketidakmampuan yang sulit diatasi:</b> どうしても + [Kata Kerja bentuk-ない]。<br><b>Keinginan atau tekad kuat:</b> どうしても + [Kata Kerja bentuk-たい]。<br><b>Kewajiban kuat:</b> どうしても + [Kata Kerja bentuk-なければならない]。",
+        "meaning": "bagaimanapun juga; apa pun yang dilakukan tetap ...; benar-benar ingin ...; tidak bisa ... meskipun sudah mencoba",
+        "explanation": "どうしても adalah kata keterangan yang memberi tekanan kuat pada kemauan, kebutuhan, atau ketidakmampuan. Bersama bentuk negatif, pola ini menyatakan bahwa pembicara tetap tidak mampu melakukan sesuatu meskipun sudah mencoba berbagai cara. Bersama ～たい atau kewajiban, pola ini menyatakan keinginan atau kebutuhan yang sangat kuat.",
+        "nuance": "Maknanya ditentukan oleh bentuk kata kerja setelahnya: bentuk negatif biasanya berarti 'sungguh tidak bisa, bagaimanapun mencoba'; bentuk ～たい berarti 'sangat ingin'; bentuk kewajiban berarti 'apa pun caranya harus'.",
+        "memo": "どうしても思い出せない = benar-benar tidak bisa mengingat meskipun sudah mencoba. Jangan tertukar dengan どうして (tanpa も) yang berarti 'mengapa'.",
+        "register": "Netral; lazim dalam percakapan maupun tulisan.",
+        "compare": [
+          {
+            "with": "どうして",
+            "diff": "どうして berarti 'mengapa' dan digunakan untuk bertanya alasan. どうしても menyatakan kemauan kuat atau ketidakmampuan yang sulit diatasi."
+          },
+          {
+            "with": "決して～ない",
+            "diff": "決して～ない menegaskan larangan atau penyangkalan mutlak ('sama sekali tidak/pernah'). どうしても～ない menekankan bahwa pembicara tidak berhasil melakukan sesuatu meskipun sudah berusaha."
+          },
+          {
+            "with": "めったに～ない",
+            "diff": "めったに～ない berarti jarang terjadi. どうしても～ない menyatakan ketidakmampuan atau kegagalan yang kuat, bukan frekuensi yang rendah."
+          }
+        ],
+        "mistakes": [
+          "Jangan mengartikan どうしても sebagai 'mengapa'; untuk bertanya alasan gunakan どうして.",
+          "Perhatikan bentuk kata kerja sesudahnya: ～たい menunjukkan keinginan kuat, sedangkan bentuk negatif menunjukkan ketidakmampuan yang sulit diatasi.",
+          "Jangan menyamakan どうしても～ない dengan めったに～ない; maknanya bukan 'jarang', tetapi 'bagaimanapun mencoba tetap tidak bisa'."
+        ],
+        "examples": [
+          {
+            "kanji": "どうしてもその<ruby>漢字<rt>かんじ</rt></ruby>が<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>せません。",
+            "id": "Bagaimanapun mencoba, saya benar-benar tidak bisa mengingat kanji itu."
+          },
+          {
+            "kanji": "<ruby>何度<rt>なんど</rt></ruby><ruby>説明<rt>せつめい</rt></ruby>しても、どうしても<ruby>理解<rt>りかい</rt></ruby>できなかった。",
+            "id": "Walaupun sudah dijelaskan berkali-kali, saya tetap benar-benar tidak bisa memahaminya."
+          },
+          {
+            "kanji": "どうしてもこの<ruby>仕事<rt>しごと</rt></ruby>をやり<ruby>遂<rt>と</rt></ruby>げたい。",
+            "id": "Saya benar-benar ingin menyelesaikan pekerjaan ini sampai tuntas."
+          },
+          {
+            "kanji": "<ruby>約束<rt>やくそく</rt></ruby>があるので、<ruby>今日<rt>きょう</rt></ruby>はどうしても<ruby>行<rt>い</rt></ruby>かなければなりません。",
+            "id": "Karena sudah ada janji, hari ini saya benar-benar harus pergi."
+          }
+        ]
+      },
+      {
+        "level": "N3",
         "pattern": "Kata Benda + もあれば + Kata Benda + もある／Kata Kerja bentuk-ば + も — ada yang ... dan ada pula yang ...",
         "formula": "[Kata Benda] + もあれば + [Kata Benda] + もある／[Kata Kerja bentuk-ば] + [Kata Kerja] + も。<br>Contoh: 良い点（よいてん／sisi baik）もあれば、悪い点（わるいてん／sisi buruk）もある。",
         "meaning": "ada yang ... dan ada pula yang ...; baik ... maupun ...",
@@ -3928,7 +4022,7 @@
     "bab": 4,
     "level": "N3",
     "title": "N3 Bunpou 4: Kesimpulan, Batasan, dan Hubungan Waktu",
-    "tips": "Bab ini memperdalam <b>kesimpulan dan penyangkalan</b> (わけだ, わけがない, とは限らない, わけではない), <b>tanggung jawab dan batasan tindakan</b> (わけにはいかない, ことはない, ない限り, からでないと), serta <b>hubungan waktu dan kejadian serta perkiraan yang didasarkan pada keadaan</b> (たとたん, 最中に, 際に, 次第). ～際に merupakan ungkapan formal untuk menyebut waktu atau kesempatan tertentu. Bab ini juga membahas perbandingan dan standar (に比べて, にしては), batas sejak suatu tindakan (きり), dan penanda bidang/tempat formal (において).<br><br><b>Pemisahan dari N4:</b> ～間／間に sudah diperkenalkan pada N4 Bab 28 sebagai pola dasar rentang waktu. ～次第 di bab ini memakai batang bentuk-ます untuk arti “segera setelah”; bedakan dari kata benda + 次第で／次第だ yang berarti “bergantung pada”.",
+    "tips": "Bab ini memperdalam <b>kesimpulan dan penyangkalan</b> (わけだ, わけがない, とは限らない, わけではない), <b>tanggung jawab dan batasan tindakan</b> (わけにはいかない, ことはない, ない限り, からでないと), serta <b>hubungan waktu dan kejadian, serta penilaian kemungkinan yang masuk akal</b> (たとたん, 最中に, 際に, 次第). ～際に merupakan ungkapan formal untuk menyebut waktu atau kesempatan tertentu. Bab ini juga membahas perbandingan dan standar (に比べて, にしては), batas sejak suatu tindakan (きり), dan penanda bidang/tempat formal (において).<br><br><b>Pemisahan dari N4:</b> ～間／間に sudah diperkenalkan pada N4 Bab 28 sebagai pola dasar rentang waktu. ～次第 di bab ini memakai batang bentuk-ます untuk arti “segera setelah”; bedakan dari kata benda + 次第で／次第だ yang berarti “bergantung pada”.",
     "grammar": [
       {
         "level": "N3",
@@ -4011,6 +4105,49 @@
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>がそんな<ruby>簡単<rt>かんたん</rt></ruby>な<ruby>約束<rt>やくそく</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れるわけがない。",
             "id": "Tidak mungkin dia melupakan janji yang sesederhana itu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk-て／Kata Sifat bentuk-くて／Kata Benda + でも + おかしくない／不思議ではない — tidak mengherankan jika ...; wajar saja bila ...",
+        "formula": "<b>Kata Kerja:</b> [Vて] + も + おかしくない／不思議ではない。<br><b>Kata Sifat-い:</b> [Aくて] + も + おかしくない。<br><b>Kata Benda／Kata Sifat-な:</b> [N／Aな] + でも + おかしくない。<br>Contoh: 怒る → 怒ってもおかしくない。",
+        "meaning": "tidak mengherankan jika ...; wajar saja bila ...; ada alasan kuat mengapa ... dapat terjadi",
+        "explanation": "～てもおかしくない／～ても不思議ではない menyatakan bahwa suatu kejadian atau reaksi sangat mungkin terjadi sehingga tidak akan mengejutkan bila hal itu benar-benar terjadi. Biasanya digunakan setelah menjelaskan keadaan atau alasan yang membuat hasil tersebut masuk akal. Bentuk 不思議ではない sedikit lebih formal daripada おかしくない.",
+        "nuance": "Lebih kuat daripada sekadar kemungkinan acak: pembicara menilai bahwa keadaan yang ada cukup masuk akal untuk membuat kejadian itu terjadi. Pola ini tidak menyatakan kepastian bahwa kejadian tersebut benar-benar terjadi.",
+        "memo": "十分な準備がなければ、失敗してもおかしくない = tanpa persiapan yang cukup, wajar saja jika gagal. Pola ini kerap menyatakan potensi hasil atau reaksi yang dapat dimengerti dari situasinya.",
+        "register": "Netral hingga formal; 不思議ではない sering terasa lebih tertulis.",
+        "compare": [
+          {
+            "with": "～かもしれない",
+            "diff": "～かもしれない hanya menyatakan kemungkinan. ～てもおかしくない menambahkan penilaian bahwa kejadian tersebut masuk akal atau tidak mengejutkan berdasarkan situasi."
+          },
+          {
+            "with": "～に違いない",
+            "diff": "～に違いない menyatakan dugaan kuat bahwa sesuatu pasti demikian. ～てもおかしくない menyatakan bahwa suatu hasil mungkin terjadi dan tidak akan mengejutkan, tetapi tidak memastikan bahwa hasil itu terjadi."
+          }
+        ],
+        "mistakes": [
+          "Jangan mengartikan pola ini sebagai kepastian. Maknanya adalah 'wajar/mungkin terjadi', bukan 'pasti terjadi'.",
+          "Untuk kata kerja gunakan bentuk-て + も: 怒る → 怒ってもおかしくない.",
+          "Untuk kata sifat-い gunakan bentuk くて + も: 高い → 高くてもおかしくない."
+        ],
+        "examples": [
+          {
+            "kanji": "これだけ<ruby>待<rt>ま</rt></ruby>たされたら、<ruby>彼<rt>かれ</rt></ruby>が<ruby>怒<rt>おこ</rt></ruby>ってもおかしくない。",
+            "id": "Kalau dibuat menunggu selama ini, wajar saja jika dia marah."
+          },
+          {
+            "kanji": "<ruby>十分<rt>じゅうぶん</rt></ruby>な<ruby>説明<rt>せつめい</rt></ruby>がなければ、<ruby>誤解<rt>ごかい</rt></ruby>が<ruby>生<rt>しょう</rt></ruby>じてもおかしくない。",
+            "id": "Tanpa penjelasan yang cukup, tidak mengherankan jika terjadi kesalahpahaman."
+          },
+          {
+            "kanji": "この<ruby>暑<rt>あつ</rt></ruby>さなら、<ruby>体調<rt>たいちょう</rt></ruby>を<ruby>崩<rt>くず</rt></ruby>しても<ruby>不思議<rt>ふしぎ</rt></ruby>ではありません。",
+            "id": "Dengan cuaca sepanas ini, tidak mengherankan jika ada yang jatuh sakit."
+          },
+          {
+            "kanji": "これほど<ruby>練習<rt>れんしゅう</rt></ruby>したのだから、<ruby>優勝<rt>ゆうしょう</rt></ruby>してもおかしくない。",
+            "id": "Karena sudah berlatih sebanyak ini, wajar saja jika mereka menjadi juara."
           }
         ]
       },
@@ -6177,6 +6314,53 @@
           {
             "kanji": "<ruby>反対<rt>はんたい</rt></ruby>するにしても、<ruby>理由<rt>りゆう</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>してください。",
             "id": "Sekalipun menolak, tolong jelaskan alasannya."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kalimat bentuk biasa／Kata Benda・Kata Sifat-な + としても — sekalipun ...; bahkan seandainya ...",
+        "formula": "<b>Kata Kerja／Kata Sifat-い:</b> [bentuk biasa] + としても。<br><b>Kata Benda／Kata Sifat-な:</b> [bentuk だ] + としても。<br><b>Penekanan:</b> たとえ／仮に + [kalimat] + としても。",
+        "meaning": "sekalipun ...; bahkan seandainya ...; andaipun ...",
+        "explanation": "～としても mengajukan suatu keadaan sebagai asumsi atau kemungkinan, lalu menyatakan bahwa kesimpulan atau tindakan pada bagian berikutnya tetap berlaku. Pola ini menekankan sifat hipotetis: pembicara belum tentu menganggap keadaan pertama benar-benar terjadi, tetapi tetap memikirkan apa yang akan berlaku andaipun hal tersebut terjadi.",
+        "nuance": "Lebih menonjolkan 'anggap saja jika...' dibanding ～にしても yang sering menerima keadaan atau alasan yang sudah disebutkan sebagai benar atau cukup mungkin.",
+        "memo": "たとえ明日雨が降るとしても、試合は行われます = sekalipun besok hujan, pertandingan akan tetap dilaksanakan.",
+        "register": "Netral hingga formal; umum dalam percakapan yang terstruktur dan tulisan.",
+        "compare": [
+          {
+            "with": "～にしても",
+            "diff": "～としても lebih bersifat asumsi hipotetis ('seandainya benar demikian'). ～にしても cenderung menerima keadaan atau alasan yang sudah ada/disebutkan, lalu memberi penilaian atau tanggapan."
+          },
+          {
+            "with": "～としたら／～とすれば",
+            "diff": "～としたら／～とすれば mengajukan syarat dan membahas hasil yang mungkin mengikuti. ～としても lebih menekankan bahwa kesimpulan berikutnya tidak berubah sekalipun asumsi tersebut benar."
+          },
+          {
+            "with": "～ても",
+            "diff": "～ても adalah bentuk konsesi yang umum. ～としても lebih jelas menandai bahwa bagian pertama hanya diajukan sebagai asumsi atau dugaan."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk biasa sebelum としても; untuk kata benda dan kata sifat-な, sertakan だ: 学生だとしても／静かだとしても.",
+          "Jangan tertukar dengan として yang berarti 'sebagai' atau 'dalam kapasitas sebagai'.",
+          "Gunakan たとえ／仮に bila ingin menegaskan bahwa kondisi pertama hanya berupa asumsi."
+        ],
+        "examples": [
+          {
+            "kanji": "たとえ<ruby>明日<rt>あした</rt></ruby><ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るとしても、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われます。",
+            "id": "Sekalipun besok hujan, pertandingan akan tetap dilaksanakan."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>が<ruby>来<rt>こ</rt></ruby>ないとしても、<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>始<rt>はじ</rt></ruby>めます。",
+            "id": "Sekalipun dia tidak datang, rapat akan tetap dimulai."
+          },
+          {
+            "kanji": "<ruby>安<rt>やす</rt></ruby>かったとしても、<ruby>必要<rt>ひつよう</rt></ruby>のないものは<ruby>買<rt>か</rt></ruby>いません。",
+            "id": "Sekalipun harganya murah, saya tidak akan membeli barang yang tidak diperlukan."
+          },
+          {
+            "kanji": "<ruby>冗談<rt>じょうだん</rt></ruby>だとしても、そんなことを<ruby>言<rt>い</rt></ruby>ってはいけません。",
+            "id": "Sekalipun itu hanya lelucon, kamu tidak boleh mengatakan hal seperti itu."
           }
         ]
       },
