@@ -4558,7 +4558,7 @@
     "bab": 34,
     "level": "N4",
     "title": "Cara, Urutan, dan Kondisi Tanpa Melakukan",
-    "tips": "Urutan pola inti Bab 34: <b>1) V bentuk kamus／V bentuk た + とおりに dan Nの + とおりに</b> untuk mengikuti contoh atau petunjuk; <b>2) V bentuk た／Nの + あとで</b> untuk mengurutkan kegiatan; <b>3) Vて + V2</b> untuk menyatakan cara atau keadaan yang menyertai tindakan utama; dan <b>4) Vないで + V2</b> untuk melakukan tindakan tanpa melakukan tindakan lain atau memilih tindakan alternatif.<br><br><b>Catatan:</b> dalam pola Vて／Vないで, subjek kedua tindakan biasanya sama. Vないで berbeda dari Vなくて yang dapat menyatakan sebab atau alasan. Vてある + とおりに merupakan variasi ketika mengikuti sesuatu yang sudah tertulis.",
+    "tips": "Urutan pola inti Bab 34: <b>1) V bentuk kamus／V bentuk た + とおりに dan Nの + とおりに</b> untuk mengikuti contoh atau petunjuk; <b>2) V bentuk た／Nの + あとで</b> untuk mengurutkan kegiatan; <b>3) Vて + V2</b> untuk menyatakan cara atau keadaan yang menyertai tindakan utama; dan <b>4) Vないで + V2</b> untuk melakukan tindakan tanpa melakukan tindakan lain atau memilih tindakan alternatif.<br><br><b>Catatan:</b> dalam pola Vて／Vないで, subjek kedua tindakan biasanya sama. Vないで berbeda dari Vなくて yang dapat menyatakan sebab atau alasan. Vてある + とおりに merupakan variasi ketika mengikuti sesuatu yang sudah tertulis.<br><br><b>Pola 5 — keadaan yang tetap sama:</b> V bentuk-た／V bentuk-ない + まま, kata sifat + まま, dan Nの + まま. Pola ini menekankan keadaan yang tidak berubah ketika tindakan lain berlangsung. Bedakan dari Vて／Vないで, yang menjelaskan cara atau tindakan yang dilakukan/tidak dilakukan.",
     "grammar": [
       {
         "pattern": "【Pola 1】V bentuk kamus／V bentuk た + とおりに; Nの + とおりに — Sesuai dengan ... / persis seperti ...",
@@ -4637,6 +4637,53 @@
           {
             "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>は どこも <ruby>行<rt>い</rt></ruby>かないで、うちで ゆっくり <ruby>休<rt>やす</rt></ruby>みます。",
             "id": "Hari Minggu saya tidak pergi ke mana-mana dan bersantai di rumah."
+          }
+        ]
+      },
+      {
+        "pattern": "【Pola 5】V bentuk-た／V bentuk-ない + まま; い-adj + まま; な-adj + な + まま; N + の + まま — tetap dalam keadaan ...; tanpa mengubah ...",
+        "formula": "<b>Kata Kerja:</b> [bentuk-た／bentuk-ない] + まま。<br><b>Kata Sifat-い:</b> [bentuk biasa] + まま。<br><b>Kata Sifat-な:</b> [bentuk な] + まま。<br><b>Kata Benda:</b> [Kata Benda] + の + まま。<br><b>Kata tunjuk:</b> この／その／あの + まま。",
+        "meaning": "tetap seperti ...; dalam keadaan ...; tanpa mengubah keadaan ...",
+        "explanation": "～まま menyatakan bahwa suatu keadaan tetap berlangsung tanpa perubahan ketika tindakan lain terjadi atau dilakukan. Dengan kata kerja bentuk-た, pola ini menunjukkan keadaan yang merupakan hasil dari tindakan sebelumnya dan masih dipertahankan. Dengan kata kerja bentuk-ない, pola ini menunjukkan bahwa suatu tindakan tidak dilakukan dan keadaan tersebut tetap berlangsung. Pola ini juga dapat digunakan dengan kata sifat dan kata benda.",
+        "nuance": "Fokusnya adalah keadaan yang tetap sama, bukan dua tindakan yang berlangsung bersamaan. Apakah keadaan itu disengaja, terlupa, atau dianggap tidak biasa ditentukan oleh konteks.",
+        "memo": "Contoh: 電気をつけたまま寝る = tidur dengan lampu tetap menyala; 何も言わないまま帰る = pulang tanpa mengatakan apa pun; 昔のまま = tetap seperti dahulu.",
+        "register": "Netral; digunakan dalam percakapan maupun tulisan.",
+        "compare": [
+          {
+            "with": "～っぱなし",
+            "diff": "～まま menjelaskan keadaan yang dipertahankan tanpa perubahan. ～っぱなし sering memberi kesan tindakan dibiarkan begitu saja atau tidak dibereskan, terutama jika keadaan itu seharusnya diubah."
+          },
+          {
+            "with": "～ながら",
+            "diff": "～ながら menghubungkan dua tindakan yang dilakukan bersamaan oleh subjek yang sama. ～まま menunjukkan keadaan yang tetap berlangsung selama tindakan lain terjadi."
+          },
+          {
+            "with": "～てある",
+            "diff": "～てある menekankan keadaan hasil dari tindakan yang dilakukan dengan sengaja. ～まま hanya menyatakan bahwa keadaan tidak berubah, tanpa harus menjelaskan siapa yang sengaja mempertahankannya."
+          }
+        ],
+        "mistakes": [
+          "Untuk kata kerja yang menghasilkan keadaan, gunakan bentuk-た + まま: 電気をつけたまま, bukan 電気をつけるまま.",
+          "Untuk kata benda, gunakan の: 制服のまま.",
+          "Untuk kata sifat-な, gunakan な: 元気なまま.",
+          "Jangan menganggap ～まま selalu bermakna ceroboh; maknanya dapat netral atau positif sesuai konteks."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>電気<rt>でんき</rt></ruby>をつけたまま、<ruby>寝<rt>ね</rt></ruby>てしまいました。",
+            "id": "Saya tertidur dengan lampu tetap menyala."
+          },
+          {
+            "kanji": "<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わないまま、<ruby>部屋<rt>へや</rt></ruby>を<ruby>出<rt>で</rt></ruby>て<ruby>行<rt>い</rt></ruby>きました。",
+            "id": "Dia meninggalkan ruangan tanpa mengatakan apa pun."
+          },
+          {
+            "kanji": "<ruby>靴<rt>くつ</rt></ruby>を<ruby>履<rt>は</rt></ruby>いたまま、<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。",
+            "id": "Tolong jangan masuk ke ruangan dengan sepatu tetap dipakai."
+          },
+          {
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>は<ruby>十年前<rt>じゅうねんまえ</rt></ruby>のまま、あまり<ruby>変<rt>か</rt></ruby>わっていません。",
+            "id": "Kota ini tetap seperti sepuluh tahun yang lalu dan tidak banyak berubah."
           }
         ]
       }
