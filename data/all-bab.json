@@ -5101,78 +5101,78 @@
   {
     "bab": 38,
     "level": "N4",
-    "title": "Nominalisasi dengan の",
-    "tips": "<b>の</b> mengubah klausa kata kerja menjadi frasa benda, sehingga seluruh tindakan dapat berfungsi sebagai subjek atau objek.<br>Urutan materi: のは + penilaian, のが + suka/mahir, のを + lupa, のを + tahu, lalu のは + N2 untuk menegaskan informasi seperti waktu atau tempat.<br><br>Jangan menganggap の selalu dapat diganti こと tanpa perubahan nuansa; ikuti pola verba dan konteks yang sedang dibicarakan.",
+    "title": "Nominalisasi Kata Kerja dengan の",
+    "tips": "<b>Fungsi inti:</b> の mengubah sebuah kegiatan atau klausa menjadi frasa benda. Setelah の, partikel ditentukan oleh fungsi frasa tersebut di kalimat utama: は untuk topik/penilaian, が untuk kegiatan yang disukai atau dinilai kemampuannya, dan を untuk kegiatan yang menjadi objek seperti sesuatu yang dilupakan atau diketahui.<br><br><b>Urutan materi:</b> (1) V bentuk biasa + のは + kata sifat; (2) V bentuk biasa + のが + 好き／嫌い／上手／下手／速い／遅い; (3) V bentuk biasa + のを + 忘れます／忘れました; (4) bentuk biasa + のを + 知っていますか; dan (5) bentuk biasa + のは + kata benda untuk menegaskan waktu, tempat, atau informasi tertentu.<br><br><b>Bentuk sebelum の:</b> kata kerja memakai bentuk biasa (kamus, lampau, atau negatif); い-adjektiva langsung diikuti の; な-adjektiva dan kata benda memakai な sebelum の, misalnya <ruby>元気<rt>げんき</rt></ruby>なの／<ruby>学生<rt>がくせい</rt></ruby>なの.<br><br><b>Partikel di dalam klausa tidak berubah:</b> pada <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>話<rt>はな</rt></ruby>すのは <ruby>難<rt>むずか</rt></ruby>しいです, を tetap menjadi penanda objek dari 話す. Jangan mengubahnya menjadi が hanya karena ada のは.<br><br><b>の dan こと:</b> keduanya dapat menominalkan klausa dalam sejumlah konteks, tetapi tidak boleh saling menggantikan secara otomatis. Ikuti pola yang sedang dipelajari; misalnya pola pengenalan hobi <ruby>趣味<rt>しゅみ</rt></ruby>は～ことです dari bab sebelumnya tetap menggunakan こと.",
     "grammar": [
       {
-        "pattern": "【文型1】V辞書形 + のは + Aです — Melakukan V itu ...",
-        "formula": "Kata kerja bentuk kamus + の + は + adjektiva + です。<br><br>Contoh: 読むのは楽しいです。<br>の menjadikan kegiatan “membaca” sebagai topik/subjek; は menandai topik tersebut.",
-        "meaning": "Melakukan V itu ...",
-        "explanation": "<b>Fungsi:</b> menominalkan tindakan agar tindakan tersebut dapat dinilai dengan kata sifat. Seluruh kegiatan sebelum の diperlakukan seperti “hal melakukan ...”.<br><br><b>Cara menyusun:</b><br>1. Tulis kata kerja bentuk kamus yang menyebut kegiatan.<br>2. Tambahkan の untuk mengubah kegiatan menjadi frasa benda.<br>3. Tambahkan は sebagai penanda topik.<br>4. Beri penilaian dengan adjektiva + です.<br><br>Pola ini digunakan untuk menyatakan bahwa suatu kegiatan mudah, sulit, menyenangkan, berbahaya, merepotkan, dan sebagainya. Bentuk lampau atau negatif di dalam klausa juga dapat menyesuaikan makna kalimat.",
+        "pattern": "【Pola 1】V bentuk biasa + のは + kata sifat — Melakukan V itu ...",
+        "formula": "<b>V bentuk biasa + の + は + kata sifat + です。</b><br><br>• Bentuk kamus: <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>むのは <ruby>楽<rt>たの</rt></ruby>しいです。<br>• Bentuk lampau: <ruby>昨日<rt>きのう</rt></ruby> <ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>たのは よかったです。<br>• Bentuk negatif: <ruby>一人<rt>ひとり</rt></ruby>で <ruby>行<rt>い</rt></ruby>かないのは <ruby>安全<rt>あんぜん</rt></ruby>です。",
+        "meaning": "Melakukan V itu ...; kegiatan V terasa ...",
+        "explanation": "<b>Fungsi:</b> menominalkan suatu kegiatan agar kegiatan tersebut dapat dinilai dengan kata sifat. Frasa V + の menjadi topik, lalu は menandai topik yang sedang dinilai.<br><br><b>Cara menyusun:</b><br>1. Tentukan kegiatan yang ingin dinilai.<br>2. Tulis kata kerja dalam bentuk biasa yang sesuai dengan waktu dan makna (kamus, lampau, atau negatif).<br>3. Tambahkan のは setelah kata kerja.<br>4. Tambahkan kata sifat yang memberikan penilaian, lalu です.<br><br>Kata sifat yang sering digunakan antara lain <ruby>楽<rt>たの</rt></ruby>しい (menyenangkan), <ruby>難<rt>むずか</rt></ruby>しい (sulit), <ruby>大変<rt>たいへん</rt></ruby> (berat/menyusahkan), <ruby>危<rt>あぶ</rt></ruby>ない (berbahaya), dan <ruby>面白<rt>おもしろ</rt></ruby>い (menarik).<br><br><b>Ingat:</b> partikel di dalam klausa tetap mengikuti kata kerja asalnya. Contoh: <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>むのは — を tetap menandai objek dari <ruby>読<rt>よ</rt></ruby>む.",
         "examples": [
-          {
-            "kanji": "<ruby>一人<rt>ひとり</rt></ruby>で <ruby>料理<rt>りょうり</rt></ruby>するのは <ruby>楽<rt>たの</rt></ruby>しいです。",
-            "id": "Memasak sendirian itu menyenangkan."
-          },
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>を <ruby>話<rt>はな</rt></ruby>すのは まだ <ruby>難<rt>むずか</rt></ruby>しいです。",
             "id": "Berbicara bahasa Jepang masih sulit."
           },
           {
-            "kanji": "<ruby>朝早<rt>あさはや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きるのは <ruby>大変<rt>たいへん</rt></ruby>です。",
-            "id": "Bangun pagi-pagi itu berat."
+            "kanji": "<ruby>一人<rt>ひとり</rt></ruby>で <ruby>料理<rt>りょうり</rt></ruby>するのは <ruby>楽<rt>たの</rt></ruby>しいです。",
+            "id": "Memasak sendirian itu menyenangkan."
           },
           {
-            "kanji": "<ruby>自転車<rt>じてんしゃ</rt></ruby>で <ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>くのは <ruby>簡単<rt>かんたん</rt></ruby>です。",
-            "id": "Pergi ke sekolah dengan sepeda itu mudah."
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きるのは <ruby>大変<rt>たいへん</rt></ruby>です。",
+            "id": "Bangun pagi-pagi setiap hari itu berat."
           },
           {
-            "kanji": "<ruby>夜<rt>よる</rt></ruby> <ruby>一人<rt>ひとり</rt></ruby>で <ruby>歩<rt>ある</rt></ruby>くのは <ruby>危険<rt>きけん</rt></ruby>です。",
-            "id": "Berjalan sendirian pada malam hari itu berbahaya."
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>と <ruby>旅行<rt>りょこう</rt></ruby>するのは <ruby>面白<rt>おもしろ</rt></ruby>いです。",
+            "id": "Bepergian bersama teman itu menyenangkan."
           },
           {
-            "kanji": "<ruby>外国語<rt>がいこくご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>するのは <ruby>面白<rt>おもしろ</rt></ruby>いです。",
-            "id": "Belajar bahasa asing itu menarik."
+            "kanji": "この <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>覚<rt>おぼ</rt></ruby>えるのは <ruby>難<rt>むずか</rt></ruby>しいです。",
+            "id": "Menghafal kanji ini sulit."
+          },
+          {
+            "kanji": "<ruby>夜<rt>よる</rt></ruby> <ruby>一人<rt>ひとり</rt></ruby>で <ruby>歩<rt>ある</rt></ruby>くのは <ruby>危<rt>あぶ</rt></ruby>ないです。",
+            "id": "Berjalan sendirian pada malam hari berbahaya."
           }
         ]
       },
       {
-        "pattern": "【文型2】V辞書形 + のが 好き／嫌い／上手／下手です — Suka/tidak suka / mahir/kurang mahir melakukan V",
-        "formula": "Kegiatan dalam bentuk kamus + の + が + 好きです／嫌いです／上手です／下手です。<br><br>Contoh: 歌うのが好きです; 料理するのが上手です。<br>が menandai kegiatan yang disukai/tidak disukai atau dinilai kemampuannya.",
-        "meaning": "Suka/tidak suka / mahir/kurang mahir melakukan V",
-        "explanation": "<b>Fungsi:</b> menyatakan kesukaan, ketidaksukaan, atau kemampuan terhadap suatu kegiatan. の mengubah kata kerja menjadi kegiatan, lalu が menandai kegiatan yang dinilai oleh 好き／嫌い／上手／下手.<br><br><b>Perbandingan:</b><br>• 音楽が好きです = suka musik (benda/topik).<br>• 音楽を聞くのが好きです = suka mendengarkan musik (kegiatan).<br><br>Bentuk dasar pada materi ini menggunakan kata kerja bentuk kamus. Untuk subjek “saya”, subjek sering dihilangkan jika sudah jelas.",
+        "pattern": "【Pola 2】V bentuk biasa + のが + 好き／嫌い／上手／下手 — Suka atau mahir melakukan V",
+        "formula": "<b>V bentuk biasa + の + が + 好きです／嫌いです／上手です／下手です。</b><br><br>• <ruby>歌<rt>うた</rt></ruby>うのが <ruby>好<rt>す</rt></ruby>きです。<br>• <ruby>絵<rt>え</rt></ruby>を <ruby>描<rt>か</rt></ruby>くのが <ruby>上手<rt>じょうず</rt></ruby>です。<br><br>が menandai kegiatan yang disukai, tidak disukai, atau dinilai kemampuannya.",
+        "meaning": "Suka/tidak suka melakukan V; mahir/kurang mahir melakukan V.",
+        "explanation": "<b>Fungsi:</b> menyatakan kesukaan atau kemampuan seseorang terhadap suatu kegiatan. の mengubah kegiatan menjadi frasa benda, sedangkan が menandai kegiatan yang dinilai oleh kata seperti <ruby>好<rt>す</rt></ruby>き, <ruby>嫌<rt>きら</rt></ruby>い, <ruby>上手<rt>じょうず</rt></ruby>, dan <ruby>下手<rt>へた</rt></ruby>.<br><br><b>Perbandingan:</b><br>• <ruby>音楽<rt>おんがく</rt></ruby>が <ruby>好<rt>す</rt></ruby>きです = suka musik (benda/topiknya).<br>• <ruby>音楽<rt>おんがく</rt></ruby>を <ruby>聞<rt>き</rt></ruby>くのが <ruby>好<rt>す</rt></ruby>きです = suka mendengarkan musik (kegiatannya).<br><br>Pola ini juga dapat digunakan dengan kata sifat seperti <ruby>速<rt>はや</rt></ruby>い (cepat) atau <ruby>遅<rt>おそ</rt></ruby>い (lambat) untuk menilai kecepatan melakukan kegiatan. Subjek sering dihilangkan jika sudah jelas dari konteks.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>むのが <ruby>好<rt>す</rt></ruby>きです。",
             "id": "Saya suka membaca buku."
           },
           {
-            "kanji": "カラオケで <ruby>歌<rt>うた</rt></ruby>うのが <ruby>嫌<rt>きら</rt></ruby>いです。",
-            "id": "Saya tidak suka bernyanyi di karaoke."
-          },
-          {
             "kanji": "<ruby>妹<rt>いもうと</rt></ruby>は <ruby>絵<rt>え</rt></ruby>を <ruby>描<rt>か</rt></ruby>くのが <ruby>上手<rt>じょうず</rt></ruby>です。",
             "id": "Adik perempuan saya pandai menggambar."
+          },
+          {
+            "kanji": "カラオケで <ruby>歌<rt>うた</rt></ruby>うのが <ruby>好<rt>す</rt></ruby>きです。",
+            "id": "Saya suka bernyanyi di karaoke."
           },
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>を <ruby>作<rt>つく</rt></ruby>るのが <ruby>下手<rt>へた</rt></ruby>です。",
             "id": "Saya kurang pandai memasak."
           },
           {
-            "kanji": "<ruby>子供<rt>こども</rt></ruby>は <ruby>外<rt>そと</rt></ruby>で <ruby>遊<rt>あそ</rt></ruby>ぶのが <ruby>好<rt>す</rt></ruby>きです。",
-            "id": "Anak-anak suka bermain di luar."
+            "kanji": "<ruby>兄<rt>あに</rt></ruby>は <ruby>歩<rt>ある</rt></ruby>くのが <ruby>速<rt>はや</rt></ruby>いです。",
+            "id": "Kakak laki-laki saya berjalan dengan cepat."
           },
           {
-            "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>人<rt>ひと</rt></ruby>に <ruby>教<rt>おし</rt></ruby>えるのが <ruby>上手<rt>じょうず</rt></ruby>です。",
-            "id": "Ibu pandai mengajar orang."
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>字<rt>じ</rt></ruby>を <ruby>書<rt>か</rt></ruby>くのが <ruby>遅<rt>おそ</rt></ruby>いです。",
+            "id": "Saya lambat dalam menulis."
           }
         ]
       },
       {
-        "pattern": "【文型3】V辞書形 + のを 忘れました — Lupa melakukan V",
-        "formula": "Kata kerja bentuk kamus + の + を + 忘れました／忘れます。<br>Permintaan agar orang tidak lupa: V辞書形 + のを + 忘れないでください。<br><br>Contoh: 電気を消すのを忘れました。<br>Seluruh tindakan “mematikan lampu” dinominalkan oleh の dan menjadi objek 忘れました.",
-        "meaning": "Lupa melakukan V",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa seseorang lupa melakukan suatu tindakan. Yang dilupakan adalah kegiatannya, bukan sekadar sebuah benda.<br><br><b>Cara menyusun:</b> kata kerja bentuk kamus + の membentuk nama tindakan; を menandai tindakan tersebut sebagai objek dari 忘れる. Jika tindakan sudah terjadi dan terlewat, gunakan 忘れました.<br><br><b>Bedakan dengan Vるのを忘れないでください:</b> “jangan lupa melakukan V” (permintaan agar tidak lupa).",
+        "pattern": "【Pola 3】V bentuk biasa + のを + 忘れます — Lupa melakukan V",
+        "formula": "<b>V bentuk biasa + の + を + <ruby>忘<rt>わす</rt></ruby>れます／<ruby>忘<rt>わす</rt></ruby>れました。</b><br><br>• <ruby>電気<rt>でんき</rt></ruby>を <ruby>消<rt>け</rt></ruby>すのを <ruby>忘<rt>わす</rt></ruby>れました。<br>• <ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>むのを <ruby>忘<rt>わす</rt></ruby>れました。<br><br>Untuk melarang dengan sopan agar tidak lupa: V bentuk kamus + のを + <ruby>忘<rt>わす</rt></ruby>れないでください。",
+        "meaning": "Lupa melakukan V; lupa bahwa suatu tindakan harus dilakukan.",
+        "explanation": "<b>Fungsi:</b> menyatakan bahwa seseorang lupa melakukan sebuah tindakan. Seluruh tindakan sebelum の dinominalkan, lalu を menandainya sebagai objek dari kata kerja <ruby>忘<rt>わす</rt></ruby>れます.<br><br><b>Cara menyusun:</b><br>1. Sebut tindakan yang terlupa dengan bentuk biasa (sering memakai bentuk kamus).<br>2. Tambahkan のを.<br>3. Akhiri dengan <ruby>忘<rt>わす</rt></ruby>れました jika tindakan itu sudah terlupa pada masa lampau.<br><br><b>Permintaan agar tidak lupa:</b> V bentuk kamus + のを + <ruby>忘<rt>わす</rt></ruby>れないでください = tolong jangan lupa melakukan V.",
         "examples": [
           {
             "kanji": "<ruby>電気<rt>でんき</rt></ruby>を <ruby>消<rt>け</rt></ruby>すのを <ruby>忘<rt>わす</rt></ruby>れました。",
@@ -5191,20 +5191,20 @@
             "id": "Saya lupa mengumpulkan PR."
           },
           {
-            "kanji": "<ruby>鍵<rt>かぎ</rt></ruby>を <ruby>閉<rt>し</rt></ruby>めるのを <ruby>忘<rt>わす</rt></ruby>れないでください。",
+            "kanji": "<ruby>鍵<rt>かぎ</rt></ruby>を <ruby>掛<rt>か</rt></ruby>けるのを <ruby>忘<rt>わす</rt></ruby>れないでください。",
             "id": "Tolong jangan lupa mengunci pintunya."
           },
           {
-            "kanji": "<ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>むのを <ruby>忘<rt>わす</rt></ruby>れて、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。",
-            "id": "Saya lupa minum obat lalu pergi ke sekolah."
+            "kanji": "<ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>むのを <ruby>忘<rt>わす</rt></ruby>ました。",
+            "id": "Saya lupa minum obat."
           }
         ]
       },
       {
-        "pattern": "【文型4】V普通形 + のを 知っていますか — Apakah tahu bahwa ...? / mengetahui bahwa ...",
-        "formula": "Kata kerja / い-adjektiva bentuk biasa + の + を + 知っていますか。<br>な-adjektiva / kata benda positif nonlampau + な + の + を: 元気なのを／休みなのを。<br>Bentuk lampau/negatif memakai bentuk biasa yang sesuai + のを: 結婚したのを／学生ではなかったのを。<br><br>Contoh: 田中さんが来るのを知っていますか。<br>Klausa informasi + のを + 知っています／知りませんでした。",
-        "meaning": "Apakah tahu bahwa ...? / mengetahui bahwa ...",
-        "explanation": "<b>Fungsi:</b> menanyakan atau menyatakan pengetahuan tentang suatu fakta, kejadian, atau informasi. の mengubah klausa menjadi hal/informasi yang diketahui; を menjadi penanda objek dari 知っています.<br><br><b>Perhatikan:</b> seluruh klausa sebelum の menggunakan bentuk biasa. Untuk kata benda dan な-adjektiva bentuk positif nonlampau, gunakan な sebelum の: 学生なのを知っています／元気なのを知っています (bukan *学生だのを／*元気だのを). Untuk bentuk negatif atau lampau, gunakan bentuk biasa yang sesuai, misalnya 学生ではなかったのを知っています.<br><br>Jika yang disisipkan adalah pertanyaan tidak langsung seperti “di mana dia tinggal”, gunakan pola Bab 40: どこに住んでいるか知っていますか.",
+        "pattern": "【Pola 4】Bentuk biasa + のを + 知っていますか — Apakah tahu bahwa ...?",
+        "formula": "<b>Klausa bentuk biasa + の + を + <ruby>知<rt>し</rt></ruby>っていますか。</b><br><br>• Kata kerja: <ruby>田中<rt>たなか</rt></ruby>さんが <ruby>来<rt>く</rt></ruby>るのを。<br>• い-adjektiva: <ruby>値段<rt>ねだん</rt></ruby>が <ruby>高<rt>たか</rt></ruby>いのを。<br>• な-adjektiva/kata benda: <ruby>元気<rt>げんき</rt></ruby>なのを／<ruby>休<rt>やす</rt></ruby>みなのを。<br><br>Seluruh klausa menjadi informasi yang diketahui. Jika menjawab bahwa baru sekarang mengetahui informasi itu, respons yang umum adalah「いいえ、<ruby>知<rt>し</rt></ruby>りませんでした。」",
+        "meaning": "Apakah kamu tahu bahwa ...?; mengetahui bahwa ...",
+        "explanation": "<b>Fungsi:</b> menanyakan atau menyatakan apakah seseorang mengetahui sebuah fakta, informasi, atau kejadian. の mengubah klausa menjadi informasi yang diketahui, sedangkan を menandai informasi tersebut sebagai objek dari <ruby>知<rt>し</rt></ruby>っています.<br><br><b>Bentuk sebelum の:</b><br>• Kata kerja memakai bentuk biasa: <ruby>来<rt>く</rt></ruby>るのを, <ruby>結婚<rt>けっこん</rt></ruby>したのを.<br>• い-adjektiva langsung diikuti の: <ruby>高<rt>たか</rt></ruby>いのを.<br>• な-adjektiva dan kata benda memakai な sebelum の untuk bentuk nonlampau positif: <ruby>元気<rt>げんき</rt></ruby>なのを, <ruby>休<rt>やす</rt></ruby>みなのを.<br><br><b>Jawaban:</b> bila baru mengetahui fakta itu sekarang, jawaban yang lazim adalah「いいえ、<ruby>知<rt>し</rt></ruby>りませんでした」(tidak, saya belum tahu). Jika yang ditanyakan adalah lokasi atau waktu yang belum diketahui, pertanyaan tidak langsung dengan か merupakan pola lain yang dipelajari kemudian.",
         "examples": [
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby> <ruby>田中<rt>たなか</rt></ruby>さんが <ruby>来<rt>く</rt></ruby>るのを <ruby>知<rt>し</rt></ruby>っていますか。",
@@ -5219,8 +5219,8 @@
             "id": "Saya tidak tahu bahwa Tanaka sudah berhenti dari perusahaan."
           },
           {
-            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby> <ruby>試験<rt>しけん</rt></ruby>が あるのを <ruby>知<rt>し</rt></ruby>っています。",
-            "id": "Saya tahu bahwa minggu depan ada ujian."
+            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby> <ruby>試験<rt>しけん</rt></ruby>が あるのを <ruby>知<rt>し</rt></ruby>っていますか。",
+            "id": "Apakah kamu tahu bahwa minggu depan ada ujian?"
           },
           {
             "kanji": "<ruby>部長<rt>ぶちょう</rt></ruby>が <ruby>今日<rt>きょう</rt></ruby> <ruby>休<rt>やす</rt></ruby>みなのを <ruby>知<rt>し</rt></ruby>っていますか。",
@@ -5233,10 +5233,10 @@
         ]
       },
       {
-        "pattern": "【文型5】普通形 + のは N2です（menegaskan informasi） — Yang ... adalah N2",
-        "formula": "Klausa bentuk biasa + の + は + kata benda/informasi yang ditegaskan + です。<br><br>Contoh: わたしが日本へ来たのは去年の3月です。<br>Bagian sebelum のは menyebut kejadian; N2 setelah は menyebut waktu/tempat/orang/alasan yang menjadi jawaban fokus.",
-        "meaning": "Yang ... adalah N2",
-        "explanation": "<b>Fungsi:</b> menegaskan bagian tertentu dari suatu kejadian, misalnya kapan, di mana, siapa, atau apa yang terkait dengan kejadian tersebut. Klausa tindakan dijadikan topik melalui のは, lalu informasi fokus diletakkan setelah は.<br><br><b>Urutan:</b><br>1. Sebut kejadian dalam bentuk biasa.<br>2. Tambahkan の untuk menominalkan kejadian.<br>3. Tambahkan は.<br>4. Letakkan informasi yang ingin ditegaskan + です.<br><br>Pola ini berbeda dari のは + adjektiva: di sini bagian setelah は adalah kata benda/informasi seperti waktu atau tempat.",
+        "pattern": "【Pola 5】Bentuk biasa + のは + kata benda — Yang ... adalah ...",
+        "formula": "<b>Klausa bentuk biasa + の + は + kata benda/informasi fokus + です。</b><br><br>Contoh:<br>• <ruby>私<rt>わたし</rt></ruby>が <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>たのは <ruby>去年<rt>きょねん</rt></ruby>の <ruby>三月<rt>さんがつ</rt></ruby>です。<br>• <ruby>会議<rt>かいぎ</rt></ruby>が <ruby>始<rt>はじ</rt></ruby>まるのは <ruby>午後<rt>ごご</rt></ruby><ruby>二時<rt>にじ</rt></ruby>です。",
+        "meaning": "Yang ... adalah ...; waktu/tempat/hal terjadinya ... adalah ...",
+        "explanation": "<b>Fungsi:</b> menegaskan bagian tertentu dari sebuah kejadian, misalnya kapan, di mana, atau benda apa yang berkaitan dengan kejadian tersebut. Klausa kejadian dijadikan topik dengan のは, lalu informasi yang menjadi fokus diletakkan setelah は.<br><br><b>Cara menyusun:</b><br>1. Buat klausa yang menjelaskan kejadian dalam bentuk biasa.<br>2. Tambahkan の untuk menjadikannya frasa benda.<br>3. Tambahkan は.<br>4. Letakkan waktu, tempat, atau informasi yang ingin ditegaskan + です.<br><br><b>Perbedaan dengan Pola 1:</b> pada Pola 1, setelah のは muncul kata sifat untuk menilai kegiatan. Pada pola ini, setelah のは muncul kata benda atau keterangan yang menjawab fokus informasi, seperti waktu dan tempat.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>たのは <ruby>去年<rt>きょねん</rt></ruby>の <ruby>三月<rt>さんがつ</rt></ruby>です。",
@@ -5247,7 +5247,7 @@
             "id": "Tempat ayah saya lahir adalah sebuah desa kecil di Hokkaido."
           },
           {
-            "kanji": "わたしが <ruby>初<rt>はじ</rt></ruby>めて <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>したのは <ruby>高校<rt>こうこう</rt></ruby>の ときです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>初<rt>はじ</rt></ruby>めて <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>したのは <ruby>高校<rt>こうこう</rt></ruby>の ときです。",
             "id": "Saya pertama kali belajar bahasa Jepang ketika SMA."
           },
           {
