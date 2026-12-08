@@ -4142,41 +4142,33 @@
     "bab": 30,
     "level": "N4",
     "title": "Persiapan dan Tindakan yang Dibiarkan",
-    "tips": "Bab 30 berfokus pada dua pola: <b>Vてあります</b> untuk keadaan hasil tindakan yang sengaja dilakukan, serta <b>Vておきます</b> untuk persiapan, tindakan pendahuluan, atau membiarkan sesuatu tetap dalam keadaan tertentu. Bedakan Vてあります (hasil yang masih terlihat) dari Vています pada Bab 29 (keadaan hasil perubahan yang dinyatakan dengan intransitif). てしまいます dipelajari pada Bab 29, bukan inti Bab 30.",
+    "tips": "Bab 30 berfokus pada <b>Vてあります</b> untuk keadaan hasil dari tindakan yang sengaja dilakukan, serta <b>Vておきます</b> untuk persiapan lebih awal atau membiarkan keadaan tetap seperti itu. Bedakan Vてあります (hasil tindakan yang disengaja) dari Vています pada Bab 29 (keadaan hasil yang dinyatakan dengan kata kerja intransitif).<br><br><b>Ungkapan tambahan:</b> まだ berarti “masih/belum” sesuai bentuk kalimat; ～とか、～とか digunakan untuk menyebut beberapa contoh. Keduanya tidak perlu diperlakukan sebagai pola utama Bab 30.",
     "grammar": [
       {
-        "pattern": "N が Vて あります（hasil tindakan yang disengaja） — N sudah di-V-kan dan hasilnya masih ada/terlihat",
-        "formula": "Tempat + に + benda + が + kata kerja TRANSITIF bentuk て + あります。<br>Contoh bentuk verba: 貼ります → 貼ってあります; 置きます → 置いてあります; 書きます → 書いてあります。<br>が menandai benda yang berada dalam keadaan hasil.",
-        "meaning": "N sudah di-V-kan dan hasilnya masih ada/terlihat",
-        "explanation": "てあります menyatakan bahwa seseorang telah melakukan tindakan dengan sengaja dan hasil tindakan itu masih berada dalam keadaan sekarang. Biasanya menggunakan kata kerja transitif (他動詞), tetapi fokus kalimat bukan pada siapa pelakunya; fokusnya adalah benda dan keadaan hasil yang disiapkan.<br><br>Tempat biasanya ditandai に; benda yang disiapkan ditandai が. Bedakan dengan Bab 29: 窓が開いています (jendela terbuka sebagai hasil perubahan) versus 窓が開けてあります (jendela sengaja dibiarkan terbuka oleh seseorang untuk suatu tujuan).",
+        "pattern": "【1】N に N が Vてあります — Benda sudah sengaja di-V-kan dan hasilnya masih ada",
+        "formula": "<b>Tempat + に + benda + が + kata kerja transitif bentuk て + あります。</b><br><br>Rumus perubahan:<br>• 貼ります → 貼ってあります<br>• 置きます → 置いてあります<br>• 書きます → 書いてあります<br><br>Tempat menunjukkan lokasi, sedangkan benda yang sudah disiapkan ditandai が.",
+        "meaning": "Sesuatu sudah disiapkan atau dilakukan dengan sengaja, dan hasil tindakannya masih terlihat sekarang.",
+        "explanation": "Pola ini memakai kata kerja transitif（<ruby>他動詞<rt>たどうし</rt></ruby>）dalam bentuk て + あります. Pembicara menyoroti keadaan hasil dari tindakan yang sengaja dilakukan sebelumnya, bukan siapa pelakunya. Karena itu, pola ini sering dipakai untuk menjelaskan benda yang telah disiapkan.<br><br>Bedakan dengan Bab 29: <ruby>窓<rt>まど</rt></ruby>が <ruby>開<rt>あ</rt></ruby>いています menjelaskan jendela berada dalam keadaan terbuka setelah perubahan; <ruby>窓<rt>まど</rt></ruby>が <ruby>開<rt>あ</rt></ruby>けてあります menekankan bahwa seseorang sengaja membukanya dan membiarkannya demikian untuk suatu tujuan.",
         "examples": [
           {
-            "kanji": "<ruby>交番<rt>こうばん</rt></ruby>に <ruby>町<rt>まち</rt></ruby>の <ruby>地図<rt>ちず</rt></ruby>が <ruby>貼<rt>は</rt></ruby>ってあります。",
-            "id": "Peta kota sudah ditempel di pos polisi."
+            "kanji": "<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>資料<rt>しりょう</rt></ruby>が <ruby>置<rt>お</rt></ruby>いてあります。",
+            "id": "Dokumen sudah diletakkan di atas meja."
           },
           {
-            "kanji": "テーブルの <ruby>上<rt>うえ</rt></ruby>に <ruby>花<rt>はな</rt></ruby>が <ruby>置<rt>お</rt></ruby>いてあります。",
-            "id": "Bunga sudah diletakkan di atas meja."
+            "kanji": "<ruby>壁<rt>かべ</rt></ruby>に ポスターが <ruby>貼<rt>は</rt></ruby>ってあります。",
+            "id": "Poster sudah ditempel di dinding."
           },
           {
-            "kanji": "<ruby>壁<rt>かべ</rt></ruby>に <ruby>予定<rt>よてい</rt></ruby>が <ruby>書<rt>か</rt></ruby>いてあります。",
-            "id": "Jadwal sudah tertulis di dinding."
-          },
-          {
-            "kanji": "<ruby>会議室<rt>かいぎしつ</rt></ruby>に <ruby>椅子<rt>いす</rt></ruby>が <ruby>並<rt>なら</rt></ruby>べてあります。",
-            "id": "Kursi-kursi sudah disusun di ruang rapat."
-          },
-          {
-            "kanji": "<ruby>玄関<rt>げんかん</rt></ruby>に <ruby>傘<rt>かさ</rt></ruby>が <ruby>用意<rt>ようい</rt></ruby>してあります。",
-            "id": "Payung sudah disiapkan di pintu masuk."
+            "kanji": "カレンダーに <ruby>今月<rt>こんげつ</rt></ruby>の <ruby>予定<rt>よてい</rt></ruby>が <ruby>書<rt>か</rt></ruby>いてあります。",
+            "id": "Jadwal bulan ini sudah tertulis di kalender."
           }
         ]
       },
       {
-        "pattern": "N は Vて あります（menjadikan benda sebagai topik） — Kalau mengenai N, N sudah di-V-kan / disiapkan",
-        "formula": "Benda + は + tempat/keterangan + kata kerja TRANSITIF bentuk て + あります。<br>Jika tempat didahulukan: tempat + に + benda + は + Vてあります。<br>は menggantikan が ketika benda yang sama sudah menjadi topik atau sedang dibedakan dari benda lain.",
-        "meaning": "Kalau mengenai N, N sudah di-V-kan / disiapkan",
-        "explanation": "Pola ini menggunakan struktur てあります yang sama, tetapi benda ditempatkan sebagai topik dengan は. は digunakan ketika pembicara sedang membicarakan benda tertentu, bukan sekadar memperkenalkan benda baru. Dalam pola dasar, objek pada verba transitif berubah menjadi fokus keadaan dan lazimnya tidak memakai を pada contoh dengan が／は sebagai subjek/topik.",
+        "pattern": "【2】N は N に Vてあります — Menjadikan benda yang sudah disiapkan sebagai topik",
+        "formula": "<b>Benda + は + tempat + に + kata kerja transitif bentuk て + あります。</b><br><br>Gunakan は ketika benda sudah diketahui, menjadi topik pembicaraan, atau sedang dibandingkan dengan benda lain. Struktur Vてあります tetap sama.",
+        "meaning": "Kalau mengenai benda tersebut, benda itu sudah di-V-kan dan hasilnya masih ada.",
+        "explanation": "Pola ini adalah variasi topik dari pola N に N が Vてあります. が biasanya memperkenalkan benda atau informasi baru, sedangkan は menandai benda yang sedang dibicarakan. Kata kerja tetap transitif dan menunjukkan tindakan yang dilakukan dengan sengaja.<br><br>Jangan mengubah kata kerja menjadi intransitif. Fokusnya tetap pada keadaan hasil dari tindakan yang disengaja.",
         "examples": [
           {
             "kanji": "<ruby>地図<rt>ちず</rt></ruby>は <ruby>壁<rt>かべ</rt></ruby>に <ruby>貼<rt>は</rt></ruby>ってあります。",
@@ -4189,62 +4181,38 @@
           {
             "kanji": "<ruby>会議室<rt>かいぎしつ</rt></ruby>の <ruby>椅子<rt>いす</rt></ruby>は もう <ruby>並<rt>なら</rt></ruby>べてあります。",
             "id": "Kursi-kursi ruang rapat sudah disusun."
-          },
-          {
-            "kanji": "<ruby>名前<rt>なまえ</rt></ruby>は ここに <ruby>書<rt>か</rt></ruby>いてあります。",
-            "id": "Namanya sudah tertulis di sini."
           }
         ]
       },
       {
-        "pattern": "Vて おきます（melakukan persiapan／tindakan sebelumnya） — Melakukan V terlebih dahulu sebagai persiapan / langkah antisipasi",
-        "formula": "Kata kerja bentuk て + おきます。<br>• Sekarang/masa depan: Vておきます。<br>• Lampau: Vておきました。<br>• Bentuk negatif: Vないでおきます (memilih untuk tidak melakukan V sebagai langkah sementara/persiapan).<br>Dalam percakapan, ～ておく sering disingkat ～とく; ～でおく menjadi ～どく.",
-        "meaning": "Melakukan V terlebih dahulu sebagai persiapan / langkah antisipasi",
-        "explanation": "ておきます digunakan ketika seseorang melakukan sesuatu lebih awal agar siap menghadapi situasi berikutnya. Biasanya ada tujuan atau kebutuhan di masa depan. Pola ini tidak harus selalu diterjemahkan “terlebih dahulu”; terjemahan alami dapat berupa “menyiapkan”, “memastikan”, atau “mengurus sebelumnya”.<br><br>Bentuk lampau ておきました menunjukkan persiapan sudah dilakukan. Bentuk negatif ないでおきます menyatakan memilih untuk tidak melakukan sesuatu untuk sementara atau demi rencana tertentu.",
+        "pattern": "【3】Vておきます — Melakukan sesuatu lebih awal sebagai persiapan",
+        "formula": "<b>Kata kerja bentuk て + おきます。</b><br>• Sekarang/masa depan: Vておきます。<br>• Lampau: Vておきました。<br>• Permintaan: Vておいてください。<br><br>Dalam percakapan santai, ～ておく sering dipendekkan menjadi ～とく; ～でおく menjadi ～どく.",
+        "meaning": "Melakukan sesuatu terlebih dahulu agar siap untuk keperluan berikutnya.",
+        "explanation": "Pola ini menyatakan tindakan yang sengaja dilakukan sebelum suatu kegiatan atau kebutuhan datang. Terjemahannya tidak selalu harus “terlebih dahulu”; sesuai konteks, maknanya bisa “menyiapkan”, “memastikan”, atau “mengurus sebelumnya”.<br><br>Perhatikan tujuan tindakannya: pembicara melakukan sesuatu sekarang karena akan berguna atau diperlukan nanti.",
         "examples": [
           {
             "kanji": "<ruby>旅行<rt>りょこう</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>に ホテルを <ruby>予約<rt>よやく</rt></ruby>しておきます。",
-            "id": "Saya akan memesan hotel terlebih dahulu sebelum perjalanan."
+            "id": "Saya akan memesan hotel sebelum perjalanan."
           },
           {
             "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の <ruby>資料<rt>しりょう</rt></ruby>を コピーしておきます。",
-            "id": "Saya akan memfotokopi dokumen rapat sebagai persiapan."
+            "id": "Saya akan menyalin dokumen rapat sebagai persiapan."
           },
           {
             "kanji": "<ruby>出張<rt>しゅっちょう</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>に <ruby>切符<rt>きっぷ</rt></ruby>を <ruby>買<rt>か</rt></ruby>っておきました。",
             "id": "Saya sudah membeli tiket sebelum perjalanan dinas."
-          },
-          {
-            "kanji": "<ruby>明日<rt>あした</rt></ruby>のために、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>を <ruby>用意<rt>ようい</rt></ruby>しておきます。",
-            "id": "Saya akan menyiapkan makanan untuk besok."
-          },
-          {
-            "kanji": "この <ruby>書類<rt>しょるい</rt></ruby>は まだ <ruby>使<rt>つか</rt></ruby>わないので、コピーしないでおきます。",
-            "id": "Dokumen ini belum akan digunakan, jadi saya memilih untuk tidak memfotokopinya dulu."
-          },
-          {
-            "kanji": "<ruby>明日<rt>あした</rt></ruby>の <ruby>会議<rt>かいぎ</rt></ruby>のために、<ruby>資料<rt>しりょう</rt></ruby>を コピーしときます。",
-            "id": "Untuk rapat besok, saya akan menyalin dokumen lebih dulu. (percakapan; コピーしておきます → コピーしときます)"
-          },
-          {
-            "kanji": "<ruby>出<rt>で</rt></ruby>かける <ruby>前<rt>まえ</rt></ruby>に <ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>んどきます。",
-            "id": "Sebelum pergi, saya akan minum obat terlebih dahulu. (percakapan; 飲んでおきます → 飲んどきます)"
-          },
-          {
-            "kanji": "そのままに しといてください。",
-            "id": "Tolong biarkan seperti itu. (percakapan; そのままにしておいてください → そのままにしといてください)"
           }
         ]
       },
       {
-        "pattern": "Vて おきます（membiarkan keadaan／menjaga tetap seperti itu） — Membiarkan N tetap dalam keadaan ...",
-        "formula": "Kata kerja bentuk て + おきます／おいてください。<br>Ungkapan: そのままにしておく (membiarkan seperti itu), 開けておく (membiarkan terbuka), 置いておく (membiarkan tetap diletakkan).",
-        "meaning": "Membiarkan N tetap dalam keadaan ...",
-        "explanation": "ておきます juga dapat menyatakan bahwa pembicara sengaja membiarkan sesuatu dalam keadaan tertentu untuk sementara, bukan mengubahnya. Umumnya konteksnya adalah menjaga pintu tetap terbuka, membiarkan barang tetap di tempatnya, atau tidak membereskan sesuatu karena masih akan digunakan.<br><br>Perbedaan dengan てあります: てあります menekankan keadaan hasil dari tindakan yang sudah disiapkan; ておきます menekankan keputusan untuk membiarkan atau mempertahankan keadaan itu.",
+        "pattern": "【4】Vておきます — Membiarkan sesuatu tetap dalam keadaan tertentu",
+        "formula": "<b>Kata kerja bentuk て + おきます／おいてください。</b><br><br>Ungkapan yang sering digunakan:<br>• そのままにしておきます — membiarkan seperti semula。<br>• <ruby>開<rt>あ</rt></ruby>けておきます — membiarkan terbuka。<br>• <ruby>置<rt>お</rt></ruby>いておきます — membiarkan tetap diletakkan di suatu tempat。",
+        "meaning": "Sengaja membiarkan atau mempertahankan suatu keadaan untuk sementara waktu atau untuk keperluan tertentu.",
+        "explanation": "Selain untuk persiapan, Vておきます juga dapat menunjukkan keputusan untuk tidak mengubah keadaan sesuatu. Pembicara sengaja menjaga keadaan tersebut karena masih dibutuhkan atau ada alasan tertentu.<br><br>Bedakan kedua fungsi Vておきます: pada pola persiapan, tindakan dilakukan lebih awal; pada pola ini, keadaan sengaja dipertahankan. Frasa そのままにしておきます berarti “membiarkan seperti semula”.",
         "examples": [
           {
-            "kanji": "<ruby>窓<rt>まど</rt></ruby>を <ruby>開<rt>あ</rt></ruby>けておいてください。",
-            "id": "Tolong biarkan jendelanya tetap terbuka."
+            "kanji": "<ruby>暑<rt>あつ</rt></ruby>いですから、<ruby>窓<rt>まど</rt></ruby>を <ruby>開<rt>あ</rt></ruby>けておきます。",
+            "id": "Karena panas, saya membiarkan jendela tetap terbuka."
           },
           {
             "kanji": "その <ruby>荷物<rt>にもつ</rt></ruby>は そこに <ruby>置<rt>お</rt></ruby>いておいてください。",
@@ -4253,62 +4221,6 @@
           {
             "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の <ruby>後<rt>あと</rt></ruby>で <ruby>使<rt>つか</rt></ruby>いますから、<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>出<rt>だ</rt></ruby>しておきます。",
             "id": "Karena akan digunakan setelah rapat, saya biarkan benda itu tetap dikeluarkan di atas meja."
-          },
-          {
-            "kanji": "まだ <ruby>使<rt>つか</rt></ruby>いますから、ドアを <ruby>閉<rt>し</rt></ruby>めないでおいてください。",
-            "id": "Karena masih akan digunakan, tolong jangan tutup pintunya."
-          },
-          {
-            "kanji": "<ruby>電気<rt>でんき</rt></ruby>は つけておいても いいですか。",
-            "id": "Bolehkah lampunya dibiarkan menyala?"
-          }
-        ]
-      },
-      {
-        "pattern": "【Ungkapan pendukung】まだ + kalimat positif／negatif — Masih ... / belum ...",
-        "formula": "まだ + predikat positif = masih ...。<br>まだ + predikat negatif = belum ...。<br>Contoh: まだ時間があります (masih ada waktu); まだ終わっていません (belum selesai).",
-        "meaning": "Masih ... / belum ...",
-        "explanation": "Ungkapan ini dipertahankan dari JSON sumber sebagai catatan kosakata/penggunaan umum, bukan pola inti Bab 30. Makna まだ bergantung pada polaritas kalimat: dengan predikat positif berarti “masih”, sedangkan dengan predikat negatif berarti “belum”. Pola まだ Vていません menjadi materi tata bahasa tersendiri pada pelajaran berikutnya; di sini cukup pahami fungsi dasar まだ.",
-        "examples": [
-          {
-            "kanji": "まだ <ruby>時間<rt>じかん</rt></ruby>が あります。",
-            "id": "Masih ada waktu."
-          },
-          {
-            "kanji": "<ruby>雨<rt>あめ</rt></ruby>は まだ <ruby>降<rt>ふ</rt></ruby>っています。",
-            "id": "Hujan masih turun."
-          },
-          {
-            "kanji": "<ruby>宿題<rt>しゅくだい</rt></ruby>は まだ <ruby>終<rt>お</rt></ruby>わっていません。",
-            "id": "PR-nya belum selesai."
-          },
-          {
-            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは まだ <ruby>来<rt>き</rt></ruby>ていません。",
-            "id": "Tanaka belum datang."
-          }
-        ]
-      },
-      {
-        "pattern": "Vた／Nの + まま — tetap dalam keadaan seperti semula",
-        "formula": "[Kata Kerja bentuk-た] + まま。<br>[Kata Benda] + の + まま。<br>Makna: suatu keadaan dibiarkan tetap sama dan tidak diubah sebelum tindakan berikutnya.",
-        "meaning": "tetap dalam keadaan ...; membiarkan sesuatu seperti semula",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa suatu keadaan tetap berlangsung tanpa perubahan, meskipun tindakan lain terjadi. Bentuk Vたまま sering menggambarkan keadaan setelah tindakan selesai tetapi hasilnya tetap dibiarkan.<br><br><b>Bedakan dengan ておく:</b> ておく menekankan tindakan persiapan atau keputusan membiarkan sesuatu; まま menekankan keadaan yang tetap tidak berubah.",
-        "examples": [
-          {
-            "kanji": "<ruby>窓<rt>まど</rt></ruby>を <ruby>開<rt>あ</rt></ruby>けたまま <ruby>出<rt>で</rt></ruby>かけました。",
-            "id": "Saya pergi keluar dengan jendela tetap terbuka."
-          },
-          {
-            "kanji": "<ruby>電気<rt>でんき</rt></ruby>を <ruby>付<rt>つ</rt></ruby>けたまま <ruby>寝<rt>ね</rt></ruby>てしまいました。",
-            "id": "Saya tertidur dengan lampu tetap menyala."
-          },
-          {
-            "kanji": "<ruby>靴<rt>くつ</rt></ruby>のまま <ruby>部屋<rt>へや</rt></ruby>に <ruby>入<rt>はい</rt></ruby>らないでください。",
-            "id": "Tolong jangan masuk ke kamar dengan tetap memakai sepatu."
-          },
-          {
-            "kanji": "<ruby>昔<rt>むかし</rt></ruby>のままの <ruby>町並<rt>まちな</rt></ruby>みが <ruby>残<rt>のこ</rt></ruby>っています。",
-            "id": "Pemandangan kota seperti dahulu masih tetap tersisa."
           }
         ]
       }
