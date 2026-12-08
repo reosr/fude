@@ -316,34 +316,6 @@
         "explanation": "Kata kerja bentuk kamus + につれて menyatakan dua perubahan yang berlangsung secara bertahap dan saling berkaitan."
       },
       {
-        "id": "b52-g12",
-        "type": "grammar",
-        "question": "に伴って menyatakan perubahan atau kejadian lain yang menyertai suatu perubahan.",
-        "sentence": "人口の増加に（ ___ ）、住宅の需要も高まっている。",
-        "answer": "伴って",
-        "options": [
-          "伴って",
-          "比べて",
-          "限って",
-          "関して"
-        ],
-        "explanation": "～に伴って berarti 'seiring dengan' atau 'disertai oleh'. Peningkatan jumlah penduduk diikuti kenaikan kebutuhan perumahan."
-      },
-      {
-        "id": "b52-g13",
-        "type": "grammar",
-        "question": "～ものがある menyatakan bahwa sesuatu memiliki kualitas atau daya yang menimbulkan kesan kuat. Lengkapi kalimat berikut.",
-        "sentence": "この作品には、人の心を動かす（ ___ ）がある。",
-        "answer": "もの",
-        "options": [
-          "もの",
-          "よう",
-          "そう",
-          "ため"
-        ],
-        "explanation": "心を動かすものがある berarti karya tersebut memiliki sesuatu yang mampu menggerakkan hati. もの di sini bukan benda konkret, melainkan daya atau kualitas."
-      },
-      {
         "id": "b52-g14",
         "type": "grammar",
         "question": "がち menyatakan kecenderungan yang sering terjadi dan umumnya bernuansa kurang baik.",
@@ -366,8 +338,8 @@
         "options": [
           "によると",
           "につれて",
-          "に応じて",
-          "にしたがって"
+          "に合わせて",
+          "につれて"
         ],
         "explanation": "Kata benda + によると／によれば berarti 'menurut ...' dan digunakan untuk menyebut sumber informasi."
       },
@@ -650,25 +622,11 @@
         "answer": "もあれば",
         "options": [
           "もあれば",
-          "にしたがって",
+          "につれて",
           "の代わりに",
           "に対して"
         ],
         "explanation": "古い建物もあれば、新しい建物もある berarti ada bangunan lama dan ada pula bangunan baru."
-      },
-      {
-        "id": "b53-g19",
-        "type": "grammar",
-        "question": "～にすぎない membatasi arti sesuatu sebagai 'hanya／sekadar ...'. Lengkapi kalimat berikut.",
-        "sentence": "それは一つの意見に（ ___ ）。",
-        "answer": "すぎない",
-        "options": [
-          "すぎない",
-          "違いない",
-          "対して",
-          "とって"
-        ],
-        "explanation": "一つの意見にすぎない berarti 'tidak lebih dari satu pendapat'. Pola ini membatasi nilai atau cakupan, bukan menegaskan kepastian."
       }
     ]
   },
@@ -1227,7 +1185,7 @@
           "ながらも",
           "どころか",
           "ついでに",
-          "に応じて"
+          "に合わせて"
         ],
         "explanation": "忙しいながらも menyatakan 'meskipun sibuk'. Pola ini menekankan bahwa tindakan kedua tetap dilakukan walaupun ada keadaan yang bertentangan."
       },
@@ -1254,7 +1212,7 @@
         "options": [
           "つもりで",
           "ところで",
-          "とはいえ",
+          "にしても",
           "ながらも"
         ],
         "explanation": "冗談のつもりで言った berarti 'mengatakannya dengan maksud bercanda'."
@@ -1269,23 +1227,9 @@
           "ないことには",
           "たばかりで",
           "ようになると",
-          "にしたがって"
+          "につれて"
         ],
         "explanation": "使ってみないことには berarti 'kalau belum mencobanya sendiri'. Klausa berikutnya memakai bentuk negatif 分かりません."
-      },
-      {
-        "id": "b56-g9",
-        "type": "grammar",
-        "question": "Lengkapi pola konsesi yang berarti 'meskipun sudah musim semi'.",
-        "sentence": "春（ ___ ）、朝はまだ寒い。",
-        "answer": "とはいえ",
-        "options": [
-          "とはいえ",
-          "に限って",
-          "に加えて",
-          "一方で"
-        ],
-        "explanation": "春とはいえ mengakui bahwa sekarang musim semi, lalu menyampaikan fakta yang berlawanan: pagi hari masih dingin."
       },
       {
         "id": "b56-g12",
@@ -1311,7 +1255,7 @@
           "ながらも",
           "場合は",
           "にしても",
-          "とはいえ"
+          "にしても"
         ],
         "explanation": "Batang bentuk-ます + ながらも menyatakan konsesi: meskipun merasa cemas, dia tetap mencoba pekerjaan baru."
       },
