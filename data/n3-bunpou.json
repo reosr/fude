@@ -3171,6 +3171,53 @@
       },
       {
         "level": "N3",
+        "pattern": "少しも／ちっとも + kalimat bentuk negatif — sama sekali tidak ...; tidak sedikit pun ...",
+        "formula": "<b>Kata Kerja:</b> 少しも／ちっとも + [V bentuk-ない]。<br><b>Kata Sifat-い:</b> 少しも／ちっとも + [A bentuk-くない]。<br><b>Kata Sifat-な／Kata Benda:</b> 少しも／ちっとも + [A／N bentuk-ではない]。<br>Contoh: 分かる → 少しも分からない／ちっとも分からない。",
+        "meaning": "sama sekali tidak ...; tidak sedikit pun ...; benar-benar tidak ...",
+        "explanation": "少しも dan ちっとも digunakan sebelum predikat negatif untuk menyangkal sesuatu secara menyeluruh, bahkan dalam jumlah atau tingkat yang paling kecil sekalipun. 少しも lebih netral dan dapat digunakan dalam percakapan maupun tulisan. ちっとも lebih santai dan sering terdengar dalam percakapan, kadang-kadang dengan nuansa keluhan atau rasa heran.",
+        "nuance": "Pola ini menegaskan bahwa sesuatu tidak terjadi atau tidak ada bahkan sedikit pun. Keduanya bukan penanda frekuensi 'jarang', tetapi penyangkalan yang kuat.",
+        "memo": "ちっとも分からない = sama sekali tidak mengerti. 少しも痛くない = sama sekali tidak sakit. Pastikan predikat sesudahnya berbentuk negatif.",
+        "register": "少しも netral; ちっとも lebih kasual dan umum dalam percakapan.",
+        "compare": [
+          {
+            "with": "決して～ない",
+            "diff": "決して～ない menegaskan bahwa sesuatu sama sekali tidak akan/pernah dilakukan atau terjadi, sering untuk larangan, prinsip, atau keputusan. 少しも／ちっとも menekankan bahwa tidak ada sedikit pun tingkat atau jumlah yang dimaksud."
+          },
+          {
+            "with": "めったに～ない",
+            "diff": "めったに～ない berarti jarang terjadi. 少しも／ちっとも～ない berarti sama sekali tidak, bukan hanya jarang."
+          },
+          {
+            "with": "どうしても～ない",
+            "diff": "どうしても～ない menekankan bahwa pembicara tidak berhasil melakukan sesuatu meskipun berusaha. 少しも／ちっとも～ない menegaskan ketiadaan atau tingkat nol."
+          }
+        ],
+        "mistakes": [
+          "Gunakan predikat negatif setelah 少しも／ちっとも.",
+          "Jangan menyamakan ちっとも～ない dengan めったに～ない; yang pertama berarti sama sekali tidak, sedangkan yang kedua berarti jarang.",
+          "ちっとも terdengar santai; untuk tulisan atau situasi formal, 少しも lebih aman."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>何度<rt>なんど</rt></ruby><ruby>説明<rt>せつめい</rt></ruby>しても、ちっとも<ruby>覚<rt>おぼ</rt></ruby>えられない。",
+            "id": "Walaupun sudah dijelaskan berkali-kali, saya sama sekali tidak bisa mengingatnya."
+          },
+          {
+            "kanji": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しくて、<ruby>少<rt>すこ</rt></ruby>しも<ruby>分<rt>わ</rt></ruby>かりません。",
+            "id": "Buku ini sulit dan saya sama sekali tidak memahaminya."
+          },
+          {
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>疲<rt>つか</rt></ruby>れていたのに、ちっとも<ruby>眠<rt>ねむ</rt></ruby>れなかった。",
+            "id": "Padahal kemarin saya lelah, tetapi sama sekali tidak bisa tidur."
+          },
+          {
+            "kanji": "この<ruby>説明<rt>せつめい</rt></ruby>では、<ruby>問題<rt>もんだい</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>しも<ruby>明<rt>あき</rt></ruby>らかにならない。",
+            "id": "Dengan penjelasan ini, penyebab masalahnya sama sekali belum menjadi jelas."
+          }
+        ]
+      },
+      {
+        "level": "N3",
         "pattern": "どうしても + Kata Kerja bentuk-ない／bentuk-たい — bagaimanapun juga ...; benar-benar tidak bisa ...／sangat ingin ...",
         "formula": "<b>Ketidakmampuan yang sulit diatasi:</b> どうしても + [Kata Kerja bentuk-ない]。<br><b>Keinginan atau tekad kuat:</b> どうしても + [Kata Kerja bentuk-たい]。<br><b>Kewajiban kuat:</b> どうしても + [Kata Kerja bentuk-なければならない]。",
         "meaning": "bagaimanapun juga; apa pun yang dilakukan tetap ...; benar-benar ingin ...; tidak bisa ... meskipun sudah mencoba",
@@ -5328,30 +5375,35 @@
       },
       {
         "level": "N3",
-        "pattern": "Kalimat bentuk biasa + ばかりでなく — bukan hanya ..., tetapi juga ...",
-        "formula": "[Kata Kerja/Kata Sifat-い bentuk biasa] + ばかりでなく。<br>[Kata Benda/Kata Sifat-な] + である + ばかりでなく。<br>Bagian kedua sering diikuti も.",
+        "pattern": "Kalimat bentuk biasa／Kata Benda + だけでなく／ばかりでなく — bukan hanya ..., tetapi juga ...",
+        "formula": "<b>Kata Kerja/Kata Sifat-い bentuk biasa:</b> [bentuk biasa] + だけでなく／ばかりでなく。<br><b>Kata Sifat-な:</b> [bentuk な] + だけでなく／ばかりでなく。<br><b>Kata Benda:</b> [Kata Benda] + だけでなく／ばかりでなく。<br>Bagian kedua sering diikuti も atau まで.",
         "meaning": "bukan hanya ... tetapi juga ...; tidak saja ..., bahkan ...",
-        "explanation": "ばかりでなく menambahkan informasi kedua setelah informasi pertama. Bagian kedua memperluas hal yang disebut sebelumnya. Pola ini dapat dipakai untuk kata benda, kata kerja, dan kata sifat; untuk kata sifat-な atau kata benda, bentuk formal である dapat digunakan.",
-        "nuance": "Penambahan informasi; bagian kedua memperluas gambaran, tetapi tidak selalu harus lebih mengejutkan.",
+        "explanation": "Kedua pola mengakui satu fakta atau sifat, lalu menambahkan fakta lain yang juga berlaku. だけでなく bersifat netral dan lebih umum digunakan dalam percakapan maupun tulisan. ばかりでなく memiliki arti yang hampir sama, tetapi sedikit lebih formal dan lebih sering muncul dalam penjelasan tertulis. Bagian kedua biasanya memakai も atau まで.",
+        "nuance": "だけでなく adalah pilihan yang paling netral. ばかりでなく memberi kesan sedikit lebih formal; keduanya menambahkan informasi dan tidak selalu menyatakan kejutan.",
         "memo": "ばかりでなく = tidak berhenti pada A; ada juga B.",
         "register": "Netral hingga formal; cukup sering muncul dalam tulisan.",
         "compare": [
           {
+            "with": "～はもちろん",
+            "diff": "はもちろん menganggap bagian pertama sebagai sesuatu yang sudah sewajarnya, lalu menambahkan hal lain. だけでなく／ばかりでなく hanya menambahkan fakta kedua tanpa harus menganggap fakta pertama sudah pasti."
+          },
+          {
             "with": "～ばかりか",
-            "diff": "ばかりでなく cenderung menjadi penambahan netral. ばかりか sering memberi penekanan lebih kuat pada informasi kedua."
+            "diff": "だけでなく／ばかりでなく dapat menjadi penambahan yang netral. ばかりか lebih sering menekankan bahwa informasi kedua lebih kuat atau lebih mengejutkan."
           }
         ],
         "mistakes": [
-          "Pastikan bagian kedua benar-benar menambahkan informasi baru.",
-          "Jangan mencampur pola ini dengan だけでなく tanpa memahami bahwa makna keduanya mirip tetapi tidak selalu identik nuansanya."
+          "Bagian kedua biasanya diikuti も atau まで untuk memperjelas unsur tambahan.",
+          "Untuk kata sifat-な, gunakan な sebelum pola: 静かなだけでなく／静かなばかりでなく.",
+          "Jangan menganggap だけでなく dan ばかりでなく selalu memiliki tingkat formalitas yang sama; ばかりでなく sedikit lebih formal."
         ],
         "examples": [
           {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>ばかりでなく、<ruby>韓国語<rt>かんこくご</rt></ruby>も<ruby>話<rt>はな</rt></ruby>せます。",
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>だけでなく、<ruby>韓国語<rt>かんこくご</rt></ruby>も<ruby>話<rt>はな</rt></ruby>せます。",
             "id": "Dia bukan hanya bisa bahasa Jepang, tetapi juga bahasa Korea."
           },
           {
-            "kanji": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>がおいしいばかりでなく、<ruby>値段<rt>ねだん</rt></ruby>も<ruby>安<rt>やす</rt></ruby>いです。",
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>がおいしいだけでなく、<ruby>値段<rt>ねだん</rt></ruby>も<ruby>安<rt>やす</rt></ruby>いです。",
             "id": "Restoran ini bukan hanya makanannya enak, tetapi harganya juga murah."
           },
           {
@@ -5361,6 +5413,45 @@
           {
             "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>歌<rt>うた</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>なばかりでなく、<ruby>踊<rt>おど</rt></ruby>りも<ruby>得意<rt>とくい</rt></ruby>だ。",
             "id": "Dia bukan hanya pandai bernyanyi, tetapi juga mahir menari."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Benda／Kata Kerja bentuk biasa + とか～とか — seperti ... dan ...; ... atau ... (memberi beberapa contoh)",
+        "formula": "<b>Kata Benda:</b> [N1] + とか、[N2] + とか（を／が ...）。<br><b>Kata Kerja:</b> [V bentuk biasa] + とか、[V bentuk biasa] + とか（する）。<br>Sering digunakan untuk menyebut beberapa contoh tanpa bermaksud membuat daftar lengkap.",
+        "meaning": "seperti ... dan ...; ... atau ...; hal-hal seperti ...",
+        "explanation": "～とか～とか digunakan untuk menyebut dua atau lebih contoh tindakan atau benda. Daftar tersebut hanya memberikan beberapa contoh dan tidak harus mencakup semua kemungkinan. Pola ini lebih santai daripada ～や～など dan dapat digunakan dengan kata benda maupun klausa kata kerja bentuk biasa.",
+        "nuance": "Menunjukkan contoh secara santai dan tidak lengkap. Pengulangan とか membuat daftar terdengar seperti beberapa pilihan atau kegiatan yang diambil sebagai contoh.",
+        "memo": "週末は映画を見るとか、買い物に行くとかして過ごします = pada akhir pekan saya menghabiskan waktu dengan kegiatan seperti menonton film atau pergi berbelanja.",
+        "register": "Kasual hingga netral; lebih umum dalam percakapan daripada tulisan formal.",
+        "compare": [
+          {
+            "with": "N1 や N2 など",
+            "diff": "や～など adalah cara yang lebih netral untuk menyebut beberapa contoh benda. とか～とか lebih santai dan dapat pula dipakai untuk menyebut beberapa contoh tindakan."
+          },
+          {
+            "with": "～たり～たりする",
+            "diff": "～たり～たりする menyebut beberapa tindakan sebagai contoh kegiatan yang dilakukan. とか～とか lebih bebas dan terasa seperti menyebut contoh secara santai; bentuknya tidak harus mengikuti pola たりする."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk biasa sebelum とか ketika menyebut tindakan: 見るとか、買うとか.",
+          "Daftar dengan とか tidak harus lengkap; jangan diterjemahkan sebagai daftar yang mencakup semua pilihan.",
+          "Dalam tulisan formal, や～など atau bentuk daftar lain sering lebih sesuai."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>は、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>るとか、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>くとかして<ruby>過<rt>す</rt></ruby>ごします。",
+            "id": "Pada hari libur, saya menghabiskan waktu dengan kegiatan seperti menonton film atau pergi berbelanja."
+          },
+          {
+            "kanji": "<ruby>旅行<rt>りょこう</rt></ruby>には、<ruby>服<rt>ふく</rt></ruby>とかタオルとかを<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Untuk bepergian, saya membawa barang seperti pakaian dan handuk."
+          },
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>では、すしとかてんぷらとかが<ruby>好<rt>す</rt></ruby>きです。",
+            "id": "Untuk masakan Jepang, saya menyukai hidangan seperti sushi dan tempura."
           }
         ]
       },
