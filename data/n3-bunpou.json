@@ -2,8 +2,8 @@
   {
     "bab": 1,
     "level": "N3",
-    "title": "N3 Bunpou 1: Ingatan, Temuan, dan Penilaian",
-    "tips": "Bab ini membahas cara mengingat kembali informasi yang pernah diketahui (っけ), melaporkan hasil setelah mencoba atau memeriksa sesuatu (たところ), serta menyampaikan pandangan yang dianggap berlaku (とされている). Pola lain di bab ini membantu menyatakan pembatasan atau penilaian (ことは～が、というものではない), sebab (ため), proses yang belum selesai (かける), kesan pribadi (ような気がする), dan penjelasan atau informasi (ということだ).<br><br><b>Pemisahan dari N4:</b> ようになる／ようにする, はず, ところだ untuk tahap waktu, たばかり, らしい, serta そうだ (伝聞) tidak diajarkan ulang sebagai pola baru. Penggunaan ために di bab ini berfokus pada makna sebab, bukan tujuan yang telah dipelajari di N4.",
+    "title": "N3 Bunpou 1: Ingatan, Penilaian, dan Harapan",
+    "tips": "Bab ini membahas cara mengingat kembali informasi yang pernah diketahui (っけ), mengakui suatu hal sambil menambahkan batasan atau catatan (ことは～が), menjelaskan sebab dengan gaya yang lebih formal (ため), menunjukkan tindakan yang baru dimulai tetapi belum selesai (かける), menyampaikan kesan pribadi (ような気がする), serta meneruskan penjelasan atau kabar (ということだ). Bab ini juga membahas harapan dan penyesalan melalui ～ば～のに dan ～ばいいのに.<br><br><b>Pemisahan dari N4:</b> ようになる／ようにする, はず, ところだ untuk tahap waktu, たばかり, らしい, serta そうだ（伝聞） tidak diajarkan ulang sebagai pola baru. Penggunaan ため（に）di bab ini berfokus pada makna sebab, bukan tujuan yang telah dipelajari di N4.",
     "grammar": [
       {
         "level": "N3",
@@ -49,91 +49,6 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk-た + ところ — setelah melakukan ..., ternyata ...",
-        "formula": "[Kata Kerja bentuk-た] + ところ、[hasil／temuan yang diketahui setelah tindakan]。<br>Sering digunakan setelah kegiatan seperti <ruby>調<rt>しら</rt></ruby>べる（しらべる／menyelidiki）, <ruby>聞<rt>き</rt></ruby>く（きく／bertanya atau mendengarkan）, <ruby>電話<rt>でんわ</rt></ruby>する（でんわする／menelepon）, atau <ruby>試<rt>ため</rt></ruby>す（ためす／mencoba）。",
-        "meaning": "setelah melakukan ... ternyata ...; ketika mencoba ..., hasilnya ...",
-        "explanation": "～たところ dipakai ketika pembicara melakukan suatu tindakan, lalu <b>menemukan hasil atau fakta setelah tindakan tersebut</b>. Bagian kedua biasanya berisi hasil pemeriksaan, jawaban, atau keadaan yang baru diketahui. Pola ini sering digunakan dalam laporan atau cerita yang menyampaikan hasil tindakan.",
-        "nuance": "Fokusnya bukan pada waktu “baru saja”, melainkan pada temuan yang muncul setelah tindakan dilakukan.",
-        "memo": "Perhatikan bentuk kalimat: ～たところ、hasil/temuan. Bagian kedua biasanya berupa fakta yang diketahui, bukan permintaan atau ajakan.",
-        "register": "Netral hingga agak formal; umum dalam penjelasan, laporan, dan cerita pengalaman.",
-        "compare": [
-          {
-            "with": "～たところだ (N4)",
-            "diff": "～たところだ yang mengakhiri kalimat berarti tindakan baru saja selesai. ～たところ、... diikuti hasil atau temuan yang diketahui setelah tindakan."
-          },
-          {
-            "with": "～たら",
-            "diff": "～たら dapat sekadar menunjukkan urutan waktu; ～たところ lebih menonjolkan hasil yang ditemukan setelah mencoba atau memeriksa sesuatu."
-          }
-        ],
-        "mistakes": [
-          "Jangan menambahkan だ／です di antara ところ dan hasil yang akan dilaporkan. Untuk makna temuan, lanjutkan dengan klausa hasil.",
-          "Bagian kedua umumnya melaporkan fakta atau temuan, bukan perintah, ajakan, atau keinginan pembicara."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>店<rt>みせ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>したところ、<ruby>今日<rt>きょう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みだと<ruby>分<rt>わ</rt></ruby>かった。",
-            "id": "Setelah menelepon toko itu, ternyata saya mengetahui bahwa hari ini mereka tutup."
-          },
-          {
-            "kanji": "<ruby>詳<rt>くわ</rt></ruby>しく<ruby>調<rt>しら</rt></ruby>べたところ、<ruby>数字<rt>すうじ</rt></ruby>に<ruby>誤<rt>あやま</rt></ruby>りが<ruby>見<rt>み</rt></ruby>つかった。",
-            "id": "Setelah memeriksanya dengan teliti, ternyata ditemukan kesalahan pada angkanya."
-          },
-          {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>したところ、<ruby>別<rt>べつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてもらった。",
-            "id": "Setelah berkonsultasi dengan guru, saya diberi tahu cara yang lain."
-          },
-          {
-            "kanji": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみたところ、<ruby>思<rt>おも</rt></ruby>ったより<ruby>操作<rt>そうさ</rt></ruby>が<ruby>簡単<rt>かんたん</rt></ruby>だった。",
-            "id": "Setelah mencobanya langsung, ternyata pengoperasiannya lebih mudah daripada yang saya kira."
-          }
-        ],
-        "n3Focus": "Fokus N3: Vたところ、... melaporkan hasil atau temuan yang langsung diketahui setelah suatu tindakan. Ini berbeda dari bentuk N4 Vたところです yang menandai bahwa tindakan baru saja selesai."
-      },
-      {
-        "level": "N3",
-        "pattern": "Kalimat bentuk biasa + とされている — dianggap／dipandang bahwa ...",
-        "formula": "[Kalimat bentuk biasa] + とされている。<br>[Kata Benda／Kata Sifat-な] + だ + とされている。<br>Bentuk yang menerangkan kata benda: [Kalimat bentuk biasa] + とされる + [Kata Benda]。",
-        "meaning": "dianggap bahwa ...; secara umum dipandang／diyakini bahwa ...",
-        "explanation": "～とされている menyampaikan pandangan, penilaian, atau anggapan yang telah diterima secara luas oleh suatu kelompok, masyarakat, atau bidang pengetahuan. Pola ini sering muncul dalam tulisan informatif, berita, laporan, dan penjelasan akademis. Pembicara tidak sekadar meneruskan kabar pribadi, tetapi menyampaikan pandangan yang dianggap berlaku secara umum.",
-        "nuance": "Memberi jarak dari pendapat pribadi penulis: sesuatu disampaikan sebagai pandangan yang umum diterima atau dianggap benar oleh pihak tertentu.",
-        "memo": "Pola ini sering dipakai dalam penjelasan: ～とされている (dianggap), ～と考えられている (diperkirakan／dianggap), ～と言われている (dikatakan). Nuansanya tidak selalu sama.",
-        "register": "Formal; sering muncul dalam tulisan informatif, berita, laporan, dan teks akademis.",
-        "compare": [
-          {
-            "with": "～そうだ (kabar, N4)",
-            "diff": "～そうだ meneruskan kabar dari sumber tertentu. ～とされている menyampaikan pandangan atau penilaian yang dianggap berlaku secara luas."
-          },
-          {
-            "with": "～と考えられている",
-            "diff": "Keduanya menyampaikan pandangan umum. ～と考えられている lebih eksplisit menekankan proses berpikir atau penilaian; ～とされている menyoroti status sebagai pandangan yang diterima."
-          }
-        ],
-        "mistakes": [
-          "Jangan menggunakannya untuk kabar pribadi yang belum jelas sumber atau penerimaannya; untuk kabar biasa, ～そうだ atau ～らしい mungkin lebih sesuai.",
-          "Pastikan klausa sebelum とされている membentuk pernyataan yang lengkap."
-        ],
-        "examples": [
-          {
-            "kanji": "この<ruby>建物<rt>たてもの</rt></ruby>は、<ruby>百年以上前<rt>ひゃくねんいじょうまえ</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられたとされている。",
-            "id": "Bangunan ini dianggap telah dibangun lebih dari seratus tahun yang lalu."
-          },
-          {
-            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>から<ruby>交通<rt>こうつう</rt></ruby>の<ruby>要所<rt>ようしょ</rt></ruby>だったとされている。",
-            "id": "Wilayah ini dianggap telah menjadi titik penting transportasi sejak dahulu."
-          },
-          {
-            "kanji": "その<ruby>発見<rt>はっけん</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>を<ruby>変<rt>か</rt></ruby>えたとされている。",
-            "id": "Penemuan itu dianggap telah mengubah sejarah Jepang."
-          },
-          {
-            "kanji": "<ruby>一般<rt>いっぱん</rt></ruby>に、<ruby>睡眠<rt>すいみん</rt></ruby>は<ruby>記憶<rt>きおく</rt></ruby>の<ruby>整理<rt>せいり</rt></ruby>に<ruby>重要<rt>じゅうよう</rt></ruby>だとされている。",
-            "id": "Secara umum, tidur dianggap penting untuk proses pengaturan ingatan."
-          }
-        ]
-      },
-      {
-        "level": "N3",
         "pattern": "Kalimat bentuk biasa + ことは～が — memang ..., tetapi ...",
         "formula": "<b>Kata Kerja:</b> [bentuk biasa] + ことは + [kata kerja yang sama] + が。<br><b>Kata Sifat-い:</b> [bentuk biasa] + ことは + [kata sifat yang sama] + が。<br><b>Kata Sifat-な:</b> [bentuk な] + ことは + [bentuk だ] + が。<br><b>Kata Benda:</b> [である] + ことは + [bentuk である] + が。",
         "meaning": "memang ... tetapi ...; ... memang benar, hanya saja ...",
@@ -171,48 +86,6 @@
           {
             "kanji": "この<ruby>製品<rt>せいひん</rt></ruby>は<ruby>高級品<rt>こうきゅうひん</rt></ruby>であることは<ruby>高級品<rt>こうきゅうひん</rt></ruby>だが、<ruby>機能<rt>きのう</rt></ruby>は<ruby>意外<rt>いがい</rt></ruby>と<ruby>少<rt>すく</rt></ruby>ない。",
             "id": "Produk ini memang tergolong barang kelas atas, tetapi fungsinya ternyata sedikit."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kalimat bentuk biasa + というものではない — bukan berarti selalu ...; tidak selalu benar bahwa ...",
-        "formula": "[Kalimat bentuk biasa] + というものではない。<br>Untuk menolak anggapan umum: [pernyataan atau generalisasi] + というものではない。",
-        "meaning": "bukan berarti ...; tidak selalu benar bahwa ...; ... bukanlah sesuatu yang otomatis terjadi hanya karena ...",
-        "explanation": "～というものではない digunakan untuk menolak anggapan yang terlalu sederhana atau generalisasi seolah-olah sesuatu selalu benar. Pola ini tidak hanya menyangkal satu kejadian tertentu, tetapi menegaskan bahwa hubungan atau aturan yang dianggap umum tidak selalu berlaku. Sering dipakai dalam penjelasan, nasihat, dan tulisan argumentatif.",
-        "nuance": "Lebih menekankan penolakan terhadap prinsip atau anggapan umum daripada penyangkalan terbatas pada satu situasi.",
-        "memo": "Bandingkan dengan ～わけではない yang sudah diperkenalkan sebagai pengayaan N4: ～というものではない lebih cocok untuk membantah generalisasi seperti “kalau X, pasti Y”.",
-        "register": "Netral hingga formal; sering muncul dalam penjelasan dan tulisan argumentatif.",
-        "compare": [
-          {
-            "with": "～わけではない (pengayaan N4)",
-            "diff": "～わけではない menyangkal atau membatasi kesimpulan tertentu. ～というものではない membantah anggapan umum atau aturan yang dianggap selalu berlaku."
-          },
-          {
-            "with": "～とは限らない",
-            "diff": "～とは限らない menyatakan bahwa sesuatu belum tentu benar. ～というものではない sering menolak cara berpikir atau generalisasi yang terlalu sederhana."
-          }
-        ],
-        "mistakes": [
-          "Jangan menganggap pola ini hanya berarti “tidak”. Biasanya ada anggapan umum yang sedang dikoreksi.",
-          "Bagian sebelum というものではない harus berupa pernyataan yang utuh."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>努力<rt>どりょく</rt></ruby>すれば<ruby>必<rt>かなら</rt></ruby>ず<ruby>成功<rt>せいこう</rt></ruby>するというものではない。",
-            "id": "Bukan berarti seseorang pasti berhasil hanya karena sudah berusaha."
-          },
-          {
-            "kanji": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>ければ、<ruby>品質<rt>ひんしつ</rt></ruby>も<ruby>良<rt>よ</rt></ruby>いというものではない。",
-            "id": "Bukan berarti kualitasnya juga bagus hanya karena harganya mahal."
-          },
-          {
-            "kanji": "<ruby>経験<rt>けいけん</rt></ruby>が<ruby>長<rt>なが</rt></ruby>ければ、<ruby>誰<rt>だれ</rt></ruby>でも<ruby>上手<rt>じょうず</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えられるというものではない。",
-            "id": "Bukan berarti siapa pun bisa mengajar dengan baik hanya karena pengalamannya panjang."
-          },
-          {
-            "kanji": "<ruby>規則<rt>きそく</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やせば、<ruby>問題<rt>もんだい</rt></ruby>が<ruby>解決<rt>かいけつ</rt></ruby>するというものではない。",
-            "id": "Bukan berarti masalah akan terselesaikan hanya dengan menambah peraturan."
           }
         ]
       },
@@ -292,8 +165,8 @@
             "id": "Saya meletakkan buku yang baru dibaca sebagian di atas meja."
           },
           {
-            "kanji": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りかけたところで、<ruby>友達<rt>ともだち</rt></ruby>が<ruby>来<rt>き</rt></ruby>た。",
-            "id": "Saat baru mulai memasak, teman saya datang."
+            "kanji": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りかけていたとき、<ruby>友達<rt>ともだち</rt></ruby>が<ruby>来<rt>き</rt></ruby>た。",
+            "id": "Ketika saya sedang mulai memasak, teman saya datang."
           },
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>か<ruby>言<rt>い</rt></ruby>いかけて、やめてしまった。",
@@ -6141,8 +6014,8 @@
   {
     "bab": 6,
     "level": "N3",
-    "title": "N3 Bunpou 6: Sikap, Konsesi, Syarat, dan Risiko",
-    "tips": "Bab ini membahas sikap dan keengganan (ようとしない), anggapan atau maksud (Vたつもりだった／Nのつもりで), ajakan akrab untuk mencoba (てごらん), hubungan konsesi atau pertentangan (ながらも、たところで、にしても、とはいえ), prasyarat (ないことには～ない), tindakan yang dilakukan berulang kali (てばかりいる), serta peringatan tentang risiko buruk (おそれがある).<br><br><b>Pemisahan dari N4:</b> ～ながら yang berarti 'sambil melakukan dua kegiatan' sudah dipelajari di N4 Bab 28. ～つもりです (V kamus／Vない + つもり), ～てほしい, ～たらどうですか, ～ばよかった, ～てもかまわない, dan ～たがる juga sudah tersedia di materi N4; pola-pola tersebut tidak diajarkan ulang sebagai materi baru di bab ini. ～ようとする sudah diperkenalkan di Bab 2 N3; di sini fokusnya adalah bentuk negatif ～ようとしない. Pada ～つもり, fokus N3 adalah Vたつもりだった dan Nのつもりで, bukan pola niat dasar N4.",
+    "title": "N3 Bunpou 6: Sikap, Konsesi, dan Prasyarat",
+    "tips": "Bab ini membahas sikap enggan melakukan sesuatu (ようとしない), maksud atau anggapan pembicara (Vたつもりだった／Nのつもりで), ajakan akrab untuk mencoba (てごらん), hubungan konsesi atau pertentangan (ながらも、にしても、とはいえ), prasyarat yang harus dipenuhi terlebih dahulu (ないことには～ない), serta tindakan yang dilakukan berulang kali (てばかりいる).<br><br><b>Pemisahan dari N4:</b> ～ながら yang berarti “sambil melakukan dua kegiatan” sudah dipelajari di N4 Bab 28. ～つもりです (V kamus／Vない + つもり), ～てほしい, ～たらどうですか, ～ばよかった, ～てもかまわない, dan ～たがる juga sudah tersedia di materi N4; pola-pola tersebut tidak diajarkan ulang sebagai materi baru. ～ようとする sudah diperkenalkan di Bab 2 N3; di sini fokusnya adalah bentuk negatif ～ようとしない. Pada ～つもり, fokus N3 adalah Vたつもりだった dan Nのつもりで, bukan pola niat dasar N4.",
     "grammar": [
       {
         "level": "N3",
@@ -6315,48 +6188,6 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk-た + ところで — sekalipun ..., hasilnya tetap ...; percuma jika ...",
-        "formula": "[Kata Kerja bentuk-た] + ところで、[hasil yang tidak berubah／tidak diharapkan]。<br>Sering didahului いくら／どんなに untuk menegaskan bahwa sebesar apa pun usaha dilakukan, hasilnya tetap sama.",
-        "meaning": "sekalipun melakukan ..., tetap ...; walaupun ..., hasilnya tidak akan berubah",
-        "explanation": "～たところで menyatakan bahwa sekalipun suatu tindakan dilakukan, <b>hasil yang diharapkan tetap tidak akan tercapai atau keadaan tidak akan berubah</b>. Pola ini sering dipakai saat pembicara menganggap suatu usaha sudah terlambat, tidak efektif, atau tidak akan menyelesaikan masalah. Klausa berikutnya sering berupa bentuk negatif atau hasil yang tidak diinginkan.",
-        "nuance": "Mengandung penilaian bahwa tindakan tersebut tidak akan banyak membantu. Maknanya lebih dekat dengan “percuma jika ...” daripada “setelah melakukan ...”.",
-        "memo": "Bandingkan dua pola yang bentuknya mirip: ～たところ、... = setelah melakukan ..., ternyata ...; ～たところで、... = sekalipun melakukan ..., hasilnya tetap ...",
-        "register": "Netral hingga tertulis; sering dipakai dalam argumen atau penilaian terhadap suatu usaha.",
-        "compare": [
-          {
-            "with": "～たところ (Bab 1)",
-            "diff": "～たところ、... melaporkan hasil atau temuan setelah tindakan dilakukan. ～たところで、... menyatakan bahwa tindakan itu tidak akan mengubah hasil."
-          },
-          {
-            "with": "～ても",
-            "diff": "ても menyatakan konsesi umum, yaitu 'meskipun'. たところで lebih kuat menyiratkan bahwa usaha tersebut percuma atau tidak akan mengubah keadaan."
-          }
-        ],
-        "mistakes": [
-          "Jangan menyamakan ～たところで dengan ～たところ. Penambahan で mengubah makna menjadi konsesi yang sering bernuansa sia-sia.",
-          "Pastikan klausa setelah ところで menunjukkan hasil yang tetap tidak berubah, tidak tercapai, atau kurang diharapkan."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>開始時間<rt>かいしじかん</rt></ruby>には<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
-            "id": "Sekalipun bergegas mulai sekarang, saya tetap tidak akan sempat tiba pada waktu mulai."
-          },
-          {
-            "kanji": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>悩<rt>なや</rt></ruby>んだところで、<ruby>答<rt>こた</rt></ruby>えは<ruby>見<rt>み</rt></ruby>つからない。",
-            "id": "Sekalipun memikirkannya sendirian, jawabannya tidak akan ditemukan."
-          },
-          {
-            "kanji": "<ruby>今<rt>いま</rt></ruby>さら<ruby>謝<rt>あやま</rt></ruby>ったところで、<ruby>相手<rt>あいて</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちは<ruby>変<rt>か</rt></ruby>わらない。",
-            "id": "Sekalipun meminta maaf sekarang, perasaan orang itu tidak akan berubah."
-          },
-          {
-            "kanji": "いくら<ruby>説明<rt>せつめい</rt></ruby>したところで、<ruby>彼<rt>かれ</rt></ruby>は<ruby>納得<rt>なっとく</rt></ruby>しないだろう。",
-            "id": "Seberapa banyak pun dijelaskan, dia mungkin tetap tidak akan menerimanya."
-          }
-        ]
-      },
-      {
-        "level": "N3",
         "pattern": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak ...",
         "formula": "[Kata Kerja bentuk-ない] + ことには + [hasil negatif].<br>Contoh: <ruby>見<rt>み</rt></ruby>てみない（みてみない／sebelum mencoba melihat atau memeriksa）ことには、<ruby>分<rt>わ</rt></ruby>からない（わからない／tidak akan tahu atau bisa memastikan）。",
         "meaning": "kalau tidak ... terlebih dahulu, ... tidak bisa / tidak akan ...",
@@ -6507,50 +6338,6 @@
             "id": "Anak ini terus-menerus hanya makan makanan manis dan tidak makan sayur."
           }
         ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／Kata Benda + の + おそれがある — ada risiko ...; dikhawatirkan ...",
-        "formula": "<b>Kata Kerja:</b> [bentuk kamus] + おそれがある。<br><b>Kata Benda:</b> [Kata Benda] + の + おそれがある。<br><b>Bentuk sopan:</b> ～おそれがあります。<br><b>Menerangkan kata benda:</b> [Klausa bentuk biasa／Kata Benda + の] + おそれのある + [Kata Benda]。",
-        "meaning": "ada risiko ...; dikhawatirkan ... (kemungkinan terjadinya akibat yang buruk)",
-        "explanation": "～おそれがある digunakan untuk menyampaikan bahwa suatu akibat yang tidak diinginkan mungkin terjadi. Pola ini banyak muncul dalam berita, ramalan cuaca, pengumuman resmi, laporan, dan peringatan keselamatan. Biasanya pembicara menyampaikan risiko secara objektif, bukan sekadar menyatakan kemungkinan biasa.",
-        "nuance": "Bernada formal dan berhati-hati. Pola ini umumnya dipakai untuk risiko buruk seperti banjir, kerusakan, pembatalan, keterlambatan, atau kebocoran informasi; bukan untuk kemungkinan yang menyenangkan.",
-        "memo": "Contoh: 大雨が続くと、川が氾濫するおそれがある = jika hujan lebat terus berlangsung, ada risiko sungai meluap. Untuk kemungkinan netral atau positif, gunakan ～かもしれない. Setelah kata benda, jangan lupa partikel の.",
-        "register": "Formal／tertulis; sering digunakan dalam berita, pemberitahuan, ramalan cuaca, laporan, dan peringatan resmi.",
-        "compare": [
-          {
-            "with": "～かもしれない",
-            "diff": "～かもしれない menyatakan kemungkinan secara umum, baik maupun buruk. ～おそれがある berfokus pada risiko atau akibat yang tidak diinginkan dan bernada lebih formal."
-          },
-          {
-            "with": "～たところで",
-            "diff": "～たところで menyatakan bahwa sekalipun suatu tindakan dilakukan, hasilnya tetap tidak berubah. ～おそれがある menyampaikan kemungkinan terjadinya akibat buruk."
-          }
-        ],
-        "mistakes": [
-          "Jangan gunakan untuk menyampaikan kemungkinan positif, seperti 合格するおそれがある. Gunakan ～かもしれない untuk kemungkinan netral atau positif.",
-          "Setelah kata benda, gunakan の: 事故のおそれがある, bukan 事故おそれがある.",
-          "Jangan samakan dengan rasa takut pribadi. Untuk mengatakan 'takut gempa', gunakan 地震が怖い."
-        ],
-        "examples": [
-          {
-            "kanji": "このまま<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>続<rt>つづ</rt></ruby>くと、<ruby>川<rt>かわ</rt></ruby>が<ruby>氾濫<rt>はんらん</rt></ruby>するおそれがある。",
-            "id": "Jika hujan terus turun seperti ini, ada risiko sungai meluap."
-          },
-          {
-            "kanji": "<ruby>台風<rt>たいふう</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>明日<rt>あした</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>が<ruby>中止<rt>ちゅうし</rt></ruby>になるおそれがあります。",
-            "id": "Karena pengaruh topan, pertandingan besok berisiko dibatalkan."
-          },
-          {
-            "kanji": "この<ruby>古<rt>ふる</rt></ruby>い<ruby>橋<rt>はし</rt></ruby>は、<ruby>強<rt>つよ</rt></ruby>い<ruby>地震<rt>じしん</rt></ruby>で<ruby>崩<rt>くず</rt></ruby>れるおそれがある。",
-            "id": "Jembatan tua ini berisiko runtuh akibat gempa kuat."
-          },
-          {
-            "kanji": "<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外部<rt>がいぶ</rt></ruby>に<ruby>漏<rt>も</rt></ruby>れるおそれがあるため、<ruby>資料<rt>しりょう</rt></ruby>の<ruby>管理<rt>かんり</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>してください。",
-            "id": "Karena ada risiko informasi penting bocor ke pihak luar, harap berhati-hati dalam mengelola dokumen."
-          }
-        ],
-        "n3Focus": "Fokus N3: おそれがある menyampaikan risiko buruk secara formal atau objektif. Bentuk utama ialah V bentuk kamus + おそれがある dan N + の + おそれがある; bentuk おそれのある + N dipakai ketika pola ini menerangkan kata benda."
       }
     ],
     "vocab": [
@@ -11815,8 +11602,8 @@
             "translation": "Di hutan ini hidup banyak organisme yang langka."
           },
           {
-            "kanji": "<ruby>環境<rt>かんきょう</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>によって、この<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>絶滅<rt>ぜつめつ</rt></ruby>するおそれがある。",
-            "translation": "Akibat perubahan lingkungan, hewan ini terancam punah."
+            "kanji": "この<ruby>動物<rt>どうぶつ</rt></ruby>は、もう<ruby>絶滅<rt>ぜつめつ</rt></ruby>してしまった。",
+            "translation": "Hewan ini sudah punah。"
           },
           {
             "kanji": "<ruby>水不足<rt>みずぶそく</rt></ruby>に<ruby>備<rt>そな</rt></ruby>えて、<ruby>家庭<rt>かてい</rt></ruby>でも<ruby>水<rt>みず</rt></ruby>を<ruby>節約<rt>せつやく</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>がある。",
