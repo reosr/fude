@@ -339,7 +339,7 @@
           "によると",
           "につれて",
           "に合わせて",
-          "につれて"
+          "について"
         ],
         "explanation": "Kata benda + によると／によれば berarti 'menurut ...' dan digunakan untuk menyebut sumber informasi."
       },
@@ -657,7 +657,7 @@
           "とたんに",
           "最中に",
           "次第",
-          "次第"
+          "に比べて"
         ],
         "explanation": "～たとたん（に） menunjukkan bahwa kejadian berikutnya berlangsung seketika setelah tindakan pertama terjadi."
       },
@@ -970,7 +970,7 @@
           "を中心に",
           "をきっかけに",
           "に基づいて",
-          "をきっかけに"
+          "に関して"
         ],
         "explanation": "Kata benda + を中心に berarti 'berpusat pada' atau 'terutama di sekitar'. Dalam kalimat ini, toko baru bertambah di sekitar depan stasiun."
       },
@@ -1095,7 +1095,7 @@
         "options": [
           "どころか",
           "というより",
-          "というより",
+          "といっても",
           "ばかりでなく"
         ],
         "explanation": "謝るどころか berarti 'bukannya meminta maaf, malah ...'. Pola ini menegaskan kenyataan yang jauh berbeda dari yang diperkirakan."
@@ -1165,7 +1165,7 @@
         "options": [
           "どころか",
           "ばかりでなく",
-          "ばかりでなく",
+          "といっても",
           "はもちろん"
         ],
         "explanation": "謝るどころか berarti 'bukannya meminta maaf, malah ...'; kenyataan justru berlawanan dengan dugaan."
@@ -1255,7 +1255,7 @@
           "ながらも",
           "場合は",
           "にしても",
-          "にしても"
+          "ても"
         ],
         "explanation": "Batang bentuk-ます + ながらも menyatakan konsesi: meskipun merasa cemas, dia tetap mencoba pekerjaan baru."
       },
