@@ -6666,7 +6666,7 @@
         "id": "b81-v1",
         "type": "vocab",
         "question": "Pilih kata yang berarti pemeriksaan medis terhadap pasien.",
-        "sentence": "病院で医師の（ ___ ）を受けました。",
+        "sentence": "医療機関で医師の（ ___ ）を受けました。",
         "answer": "診察",
         "options": [
           "診察",
@@ -6700,7 +6700,7 @@
           "医療機関",
           "薬剤師",
           "病室",
-          "救急車"
+          "回復"
         ],
         "explanation": "医療機関（いりょうきかん）adalah fasilitas yang menyediakan layanan kesehatan."
       },
@@ -6764,7 +6764,7 @@
         "id": "b81-v8",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti berobat jalan secara berkala.",
-        "sentence": "祖母は毎月病院へ（ ___ ）います。",
+        "sentence": "祖母は毎月医療機関へ（ ___ ）います。",
         "answer": "通院して",
         "options": [
           "通院して",
@@ -6820,7 +6820,7 @@
         "id": "b81-v12",
         "type": "vocab",
         "question": "Pilih kata yang berarti demam atau peningkatan suhu tubuh.",
-        "sentence": "朝から（ ___ ）が続いているので、病院へ行きます。",
+        "sentence": "朝から（ ___ ）が続いているので、医療機関へ行きます。",
         "answer": "発熱",
         "options": [
           "発熱",
@@ -6847,22 +6847,22 @@
       {
         "id": "b81-v14",
         "type": "vocab",
-        "question": "Pilih kata yang berarti ambulans.",
-        "sentence": "急病人がいたので、（ ___ ）を呼びました。",
-        "answer": "救急車",
+        "question": "Pilih kata yang berarti pemulihan atau keadaan yang kembali membaik.",
+        "sentence": "適切な治療を受けて、患者は少しずつ（ ___ ）しました。",
+        "answer": "回復",
         "options": [
-          "救急車",
-          "診療所",
-          "病室",
-          "薬局"
+          "回復",
+          "発熱",
+          "吐き気",
+          "感染症"
         ],
-        "explanation": "救急車（きゅうきゅうしゃ）adalah ambulans."
+        "explanation": "回復（かいふく）berarti pemulihan atau keadaan yang kembali membaik setelah sakit atau cedera."
       },
       {
         "id": "b81-v15",
         "type": "vocab",
         "question": "Pilih kata yang berarti pertolongan pertama.",
-        "sentence": "病院へ運ばれる前に、現場で（ ___ ）を受けました。",
+        "sentence": "医療機関へ運ばれる前に、現場で（ ___ ）を受けました。",
         "answer": "応急処置",
         "options": [
           "応急処置",
@@ -6871,6 +6871,20 @@
           "診断"
         ],
         "explanation": "応急処置（おうきゅうしょち）adalah pertolongan pertama sebelum perawatan lebih lanjut."
+      },
+      {
+        "id": "b81-v16",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti pasien atau orang yang menerima perawatan medis.",
+        "sentence": "医師は（ ___ ）の状態を確認してから、治療方法を決めました。",
+        "answer": "患者",
+        "options": [
+          "患者",
+          "看護師",
+          "薬剤師",
+          "医療機関"
+        ],
+        "explanation": "患者（かんじゃ）adalah orang yang menerima pemeriksaan atau perawatan medis."
       }
     ]
   },
