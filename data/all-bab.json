@@ -4815,14 +4815,14 @@
   {
     "bab": 36,
     "level": "N4",
-    "title": "Tujuan dan Perubahan Kebiasaan",
-    "tips": "<b>Perbedaan empat pola:</b><br>• ように、～: tujuan berupa kemampuan/keadaan yang ingin dicapai atau dihindari.<br>• ようになりました: perubahan kemampuan/kebiasaan yang terjadi.<br>• ようにしています: usaha sadar yang dibiasakan sendiri.<br>• ようにしてください: permintaan agar orang lain berusaha melakukan atau tidak melakukan sesuatu.<br><br>Jangan menyamakan ようになりました (sudah berubah) dengan ようにしています (sedang berusaha menjaga kebiasaan).",
+    "title": "Tujuan, Perubahan Kemampuan, dan Kebiasaan",
+    "tips": "<b>Urutan empat pola inti:</b> (1) V bentuk kamus—terutama bentuk potensial—atau V bentuk ない + ように untuk menyatakan tujuan/keadaan yang ingin dicapai atau dicegah; (2) V bentuk kamus + ようになりました untuk menyatakan perubahan kemampuan atau kebiasaan; (3) V bentuk kamus／V bentuk ない + ようにしています untuk usaha sadar menjaga kebiasaan; dan (4) V bentuk kamus／V bentuk ない + ようにしてください untuk meminta orang lain menjaga suatu kebiasaan atau aturan.<br><br><b>Perbedaan penting:</b> ようになりました menekankan perubahan yang sudah terjadi, sedangkan ようにしています menekankan usaha yang sengaja dilakukan. Untuk menyatakan kebiasaan atau kemampuan yang tidak lagi dilakukan/dimiliki, bentuk yang lazim adalah Vなくなりました (misalnya <ruby>読<rt>よ</rt></ruby>めなくなりました), bukan menjadikan Vない + ようになりました sebagai rumus utama. Jangan tertukar dengan Vない + ようにしています, yang berarti berusaha untuk tidak melakukan sesuatu.",
     "grammar": [
       {
-        "pattern": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak ...",
-        "formula": "V bentuk kamus atau bentuk ない + ように、+ tindakan/ikhtiar untuk mencapai tujuan。<br><br>Sering dipakai dengan kata kerja potensial atau kata kerja yang menunjukkan keadaan yang diinginkan: 話せるように、忘れないように、聞こえるように。<br>Bentuk tujuan negatif: Vない + ように。",
-        "meaning": "Agar dapat ... / agar tidak ...",
-        "explanation": "<b>Fungsi:</b> menyatakan tujuan berupa keadaan, kemampuan, atau hasil yang ingin tercapai. Klausa pertama menyebut keadaan yang diinginkan; klausa kedua menyebut usaha/tindakan untuk mencapainya.<br><br><b>Penggunaan umum:</b><br>• Kemampuan: 日本語が話せるように (agar bisa berbicara bahasa Jepang).<br>• Menghindari sesuatu: 忘れないように (agar tidak lupa).<br>• Keadaan yang bisa terjadi: みんなに聞こえるように (agar terdengar oleh semua orang).<br><br><b>Perbedaan dengan ために:</b> ように sering dipakai ketika tujuan berupa kemampuan atau keadaan yang tidak sepenuhnya bisa dikendalikan. ために sering menyoroti tindakan sengaja untuk mencapai tujuan. Ini panduan umum; ada konteks yang perlu dipelajari dari kalimatnya.",
+        "pattern": "【Pola 1】V bentuk kamus／V bentuk ない + ように — Agar ... / supaya ...",
+        "formula": "<b>V1 bentuk kamus (terutama bentuk potensial)／V1 bentuk ない + ように、V2。</b><br><br>V1 menyebut keadaan atau tujuan yang ingin terwujud/dicegah; V2 menyebut tindakan yang sengaja dilakukan untuk mencapainya.<br><br><b>Contoh bentuk V1:</b><br>• <ruby>読<rt>よ</rt></ruby>めるように (agar bisa membaca).<br>• <ruby>忘<rt>わす</rt></ruby>れないように (agar tidak lupa).<br>• <ruby>聞<rt>き</rt></ruby>こえるように (agar bisa terdengar).<br>• <ruby>届<rt>とど</rt></ruby>くように (agar sampai).<br>• <ruby>間<rt>ま</rt></ruby>に <ruby>合<rt>あ</rt></ruby>うように (agar tepat waktu).",
+        "meaning": "Agar ...; supaya ...; agar tidak ...",
+        "explanation": "<b>Fungsi:</b> menyatakan tujuan berupa kemampuan atau keadaan yang diharapkan, atau sesuatu yang ingin dicegah. Bagian sebelum ように (V1) menyebut keadaan yang diinginkan; bagian setelahnya (V2) menyebut tindakan yang dilakukan untuk mencapai keadaan itu.<br><br><b>Bentuk yang umum sebelum ように:</b><br>• Kata kerja bentuk potensial: <ruby>日本語<rt>にほんご</rt></ruby>が <ruby>話<rt>はな</rt></ruby>せるように (agar bisa berbicara bahasa Jepang).<br>• Kata kerja bentuk ない: <ruby>忘<rt>わす</rt></ruby>れないように (agar tidak lupa).<br>• Kata kerja yang menyatakan keadaan/kemungkinan, seperti <ruby>見<rt>み</rt></ruby>える, <ruby>聞<rt>き</rt></ruby>こえる, <ruby>届<rt>とど</rt></ruby>く, dan <ruby>間<rt>ま</rt></ruby>に <ruby>合<rt>あ</rt></ruby>う.<br><br><b>Cara menyusun:</b><br>1. Tentukan keadaan atau hasil yang ingin dicapai/dihindari (V1).<br>2. Ubah V1 ke bentuk potensial, bentuk ない, atau bentuk kata kerja yang sesuai.<br>3. Tambahkan ように, lalu sebutkan tindakan yang dilakukan untuk mencapainya (V2).<br><br><b>Perbedaan dengan ために:</b> ように umumnya dipakai ketika V1 berupa kemampuan, keadaan, atau hal yang tidak sepenuhnya dapat dikendalikan. ために lebih sering dipakai ketika tujuan berupa tindakan yang sengaja dilakukan. Perbedaan ini merupakan panduan umum; tetap perhatikan jenis kata kerja dan konteks kalimat.",
         "examples": [
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>が <ruby>話<rt>はな</rt></ruby>せるように、<ruby>毎日<rt>まいにち</rt></ruby> <ruby>練習<rt>れんしゅう</rt></ruby>します。",
@@ -4847,14 +4847,18 @@
           {
             "kanji": "<ruby>誰<rt>だれ</rt></ruby>でも <ruby>読<rt>よ</rt></ruby>めるように、ひらがなで <ruby>書<rt>か</rt></ruby>きます。",
             "id": "Saya menulis dengan hiragana agar siapa pun dapat membacanya."
+          },
+          {
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>に <ruby>間<rt>ま</rt></ruby>に <ruby>合<rt>あ</rt></ruby>うように、<ruby>早<rt>はや</rt></ruby>く <ruby>家<rt>いえ</rt></ruby>を <ruby>出<rt>で</rt></ruby>ます。",
+            "id": "Saya berangkat dari rumah lebih awal agar tidak terlambat naik kereta."
           }
         ]
       },
       {
-        "pattern": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa ...",
-        "formula": "Kemampuan yang baru diperoleh: V bentuk potensial + ようになりました。<br>Perubahan kebiasaan/keadaan: V bentuk kamus atau bentuk ない + ようになりました (sesuai makna).<br><br>Contoh perubahan kemampuan: 読みます → 読めます → 読めるようになりました。<br>Contoh perubahan kebiasaan: 甘い物を食べないようになりました。",
-        "meaning": "Menjadi bisa ... / mulai menjadi terbiasa ...",
-        "explanation": "<b>Fungsi:</b> menyatakan perubahan dari keadaan sebelumnya ke keadaan baru. Dapat menunjukkan kemampuan yang diperoleh atau perubahan kebiasaan yang terjadi.<br><br><b>Kemampuan:</b> gunakan bentuk potensial + ようになりました. Misalnya 泳げるようになりました = sekarang sudah bisa berenang.<br><b>Kebiasaan:</b> gunakan kata kerja bentuk kamus/negatif sesuai perubahan yang dimaksud. Misalnya 甘い物を食べないようになりました = sekarang menjadi tidak makan makanan manis lagi.<br><br><b>Jangan keliru:</b> Vようになりました menjelaskan perubahan yang terjadi, bukan semata-mata usaha. Untuk usaha yang dilakukan terus-menerus, gunakan ようにしています.",
+        "pattern": "【Pola 2】V bentuk kamus + ようになりました — Menjadi bisa ... / mulai terbiasa ...",
+        "formula": "<b>Kemampuan:</b> V bentuk potensial (bentuk kamus) + ようになりました。<br><b>Kebiasaan baru:</b> V bentuk kamus + ようになりました。<br><b>Perubahan negatif (tidak lagi):</b> V bentuk ない tanpa い + くなりました。<br><br>Contoh:<br>• <ruby>読<rt>よ</rt></ruby>みます → <ruby>読<rt>よ</rt></ruby>めます → <ruby>読<rt>よ</rt></ruby>めるようになりました。<br>• <ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>むようになりました。<br>• <ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>まなくなりました。",
+        "meaning": "Menjadi bisa ...; mulai melakukan sesuatu sebagai kebiasaan baru.",
+        "explanation": "<b>Fungsi:</b> menyatakan perubahan dari keadaan sebelumnya ke keadaan baru. Perubahan itu dapat berupa kemampuan yang baru diperoleh atau kebiasaan yang mulai dilakukan.<br><br><b>Perubahan kemampuan:</b> gunakan kata kerja bentuk potensial + ようになりました. Contoh: <ruby>漢字<rt>かんじ</rt></ruby>が <ruby>読<rt>よ</rt></ruby>めるようになりました (sekarang sudah bisa membaca kanji).<br><b>Perubahan kebiasaan:</b> gunakan kata kerja bentuk kamus + ようになりました. Contoh: <ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>むようになりました (sekarang mulai membaca koran setiap pagi).<br><br><b>Jika suatu kemampuan/kebiasaan tidak lagi dimiliki atau dilakukan:</b> bentuk yang lazim adalah Vなくなりました. Contoh: <ruby>小<rt>ちい</rt></ruby>さい <ruby>字<rt>じ</rt></ruby>が <ruby>読<rt>よ</rt></ruby>めなくなりました (sekarang tidak bisa lagi membaca tulisan kecil).<br><br><b>Jangan tertukar:</b> ようになりました menjelaskan perubahan yang terjadi, sedangkan ようにしています menjelaskan usaha sadar yang dilakukan untuk menjaga kebiasaan.",
         "examples": [
           {
             "kanji": "ひらがなが <ruby>読<rt>よ</rt></ruby>めるように なりました。",
@@ -4865,28 +4869,24 @@
             "id": "Sekarang saya sudah bisa melakukan percakapan sederhana dalam bahasa Jepang."
           },
           {
-            "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きるように なりました。",
-            "id": "Akhir-akhir ini saya mulai bangun lebih pagi."
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>てから、<ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きるように なりました。",
+            "id": "Setelah datang ke Jepang, saya mulai bangun lebih pagi setiap hari."
           },
           {
-            "kanji": "<ruby>甘<rt>あま</rt></ruby>い <ruby>物<rt>もの</rt></ruby>を あまり <ruby>食<rt>た</rt></ruby>べないように なりました。",
-            "id": "Sekarang saya jadi tidak terlalu sering makan makanan manis."
+            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>自分<rt>じぶん</rt></ruby>で <ruby>料理<rt>りょうり</rt></ruby>を <ruby>作<rt>つく</rt></ruby>るように なりました。",
+            "id": "Sekarang saya mulai memasak sendiri setiap hari."
           },
           {
-            "kanji": "<ruby>一人<rt>ひとり</rt></ruby>で <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に <ruby>行<rt>い</rt></ruby>けるように なりました。",
-            "id": "Sekarang saya sudah bisa pergi berbelanja sendiri."
-          },
-          {
-            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby> <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>むように なりました。",
-            "id": "Sekarang saya menjadi terbiasa membaca koran setiap hari."
+            "kanji": "この<ruby>頃<rt>ごろ</rt></ruby>、<ruby>小<rt>ちい</rt></ruby>さい <ruby>字<rt>じ</rt></ruby>が <ruby>読<rt>よ</rt></ruby>めなく なりました。",
+            "id": "Akhir-akhir ini saya tidak bisa lagi membaca tulisan kecil."
           }
         ]
       },
       {
-        "pattern": "【文型3】V辞書形／Vない形 + ようにしています — Berusaha membiasakan diri untuk ... / berusaha agar tidak ...",
-        "formula": "Kebiasaan yang diusahakan: V bentuk kamus + ようにしています。<br>Kebiasaan yang dihindari: V bentuk ない + ようにしています。<br><br>Contoh: 毎日歩くようにしています／夜遅く食べないようにしています。",
-        "meaning": "Berusaha membiasakan diri untuk ... / berusaha agar tidak ...",
-        "explanation": "<b>Fungsi:</b> menyatakan usaha sadar yang dilakukan berulang atau terus-menerus untuk menjaga kebiasaan baik maupun menghindari kebiasaan yang tidak diinginkan.<br><br><b>Bentuk positif:</b> V kamus + ようにしています = berusaha melakukan V secara rutin.<br><b>Bentuk negatif:</b> Vない + ようにしています = berusaha menghindari V.<br><br><b>Bandingkan:</b> 毎日歩くようになりました (sekarang menjadi terbiasa berjalan setiap hari; perubahan) vs 毎日歩くようにしています (sengaja berusaha berjalan setiap hari; usaha).",
+        "pattern": "【Pola 3】V bentuk kamus／V bentuk ない + ようにしています — Berusaha membiasakan diri ...",
+        "formula": "<b>Kebiasaan yang diusahakan:</b> V bentuk kamus + ようにしています。<br><b>Kebiasaan yang dihindari:</b> V bentuk ない + ようにしています。<br><br>Contoh:<br>• <ruby>毎日<rt>まいにち</rt></ruby> <ruby>歩<rt>ある</rt></ruby>くようにしています。<br>• <ruby>夜<rt>よる</rt></ruby> <ruby>遅<rt>おそ</rt></ruby>く <ruby>食<rt>た</rt></ruby>べないようにしています。",
+        "meaning": "Berusaha membiasakan diri untuk ...; berusaha agar tidak ...",
+        "explanation": "<b>Fungsi:</b> menyatakan usaha sadar yang dilakukan berulang atau terus-menerus untuk menjaga kebiasaan baik maupun menghindari kebiasaan yang tidak diinginkan.<br><br><b>Bentuk positif:</b> V bentuk kamus + ようにしています berarti berusaha melakukan V secara rutin.<br><b>Bentuk negatif:</b> V bentuk ない + ようにしています berarti berusaha menghindari V.<br><br><b>Perhatikan letak bentuk negatif:</b> ない diletakkan sebelum ように. Contoh: <ruby>甘<rt>あま</rt></ruby>い <ruby>物<rt>もの</rt></ruby>を <ruby>食<rt>た</rt></ruby>べないようにしています (berusaha tidak makan makanan manis).<br><br><b>Bandingkan:</b><br>• <ruby>毎日<rt>まいにち</rt></ruby> <ruby>歩<rt>ある</rt></ruby>くようになりました = sekarang mulai terbiasa berjalan setiap hari (perubahan).<br>• <ruby>毎日<rt>まいにち</rt></ruby> <ruby>歩<rt>ある</rt></ruby>くようにしています = saya berusaha berjalan setiap hari (usaha sadar).<br>• <ruby>毎日<rt>まいにち</rt></ruby> <ruby>歩<rt>ある</rt></ruby>いています = saya berjalan setiap hari (menyatakan kebiasaan sebagai fakta).",
         "examples": [
           {
             "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>毎日<rt>まいにち</rt></ruby> <ruby>歩<rt>ある</rt></ruby>くように しています。",
@@ -4910,23 +4910,23 @@
           },
           {
             "kanji": "<ruby>仕事<rt>しごと</rt></ruby>の <ruby>後<rt>あと</rt></ruby>は、<ruby>甘<rt>あま</rt></ruby>い <ruby>物<rt>もの</rt></ruby>を <ruby>食<rt>た</rt></ruby>べすぎないように しています。",
-            "id": "Setelah bekerja, saya berusaha tidak makan makanan manis berlebihan."
+            "id": "Setelah bekerja, saya berusaha tidak makan makanan manis secara berlebihan."
           }
         ]
       },
       {
-        "pattern": "【文型4】V辞書形／Vない形 + ようにしてください — Tolong usahakan untuk ... / tolong jangan sampai ...",
-        "formula": "Permintaan untuk melakukan: V bentuk kamus + ようにしてください。<br>Permintaan untuk tidak melakukan: V bentuk ない + ようにしてください。<br><br>Contoh: 毎日練習するようにしてください／忘れないようにしてください。",
-        "meaning": "Tolong usahakan untuk ... / tolong jangan sampai ...",
-        "explanation": "<b>Fungsi:</b> meminta atau mengarahkan orang lain agar berusaha melakukan sesuatu secara berkelanjutan, atau menjaga supaya sesuatu tidak terjadi.<br><br><b>Positif:</b> V kamus + ようにしてください. <b>Negatif:</b> Vない + ようにしてください. Pola ini lebih mengarah pada usaha/kebiasaan dibandingkan perintah satu kali.<br><br><b>Bandingkan:</b> 毎日勉強してください = tolong belajar setiap hari (permintaan langsung); 毎日勉強するようにしてください = tolong usahakan agar belajar setiap hari (arahan untuk menjaga kebiasaan).",
+        "pattern": "【Pola 4】V bentuk kamus／V bentuk ない + ようにしてください — Tolong usahakan ...",
+        "formula": "<b>Permintaan untuk melakukan:</b> V bentuk kamus + ようにしてください。<br><b>Permintaan untuk tidak melakukan:</b> V bentuk ない + ようにしてください。<br><br>Contoh:<br>• <ruby>毎日<rt>まいにち</rt></ruby> <ruby>練習<rt>れんしゅう</rt></ruby>するようにしてください。<br>• <ruby>授業<rt>じゅぎょう</rt></ruby>に <ruby>遅<rt>おく</rt></ruby>れないようにしてください。",
+        "meaning": "Tolong usahakan untuk ...; tolong pastikan agar tidak ...",
+        "explanation": "<b>Fungsi:</b> meminta atau mengarahkan orang lain agar berusaha melakukan sesuatu secara berkelanjutan, atau menjaga supaya sesuatu tidak terjadi. Pola ini umum dipakai untuk menyampaikan aturan, arahan, dan perhatian yang perlu dijaga ke depannya.<br><br><b>Positif:</b> V bentuk kamus + ようにしてください.<br><b>Negatif:</b> V bentuk ない + ようにしてください. Bentuk ない diletakkan sebelum ように, bukan setelahnya.<br><br><b>Perbedaan dengan ～てください:</b> ～てください biasanya meminta satu tindakan langsung pada saat itu. ～ようにしてください meminta seseorang menjaga suatu kebiasaan atau memperhatikan aturan mulai sekarang dan seterusnya. Misalnya, <ruby>窓<rt>まど</rt></ruby>を <ruby>開<rt>あ</rt></ruby>けてください (tolong buka jendela sekarang) berbeda dari <ruby>授業<rt>じゅぎょう</rt></ruby>に <ruby>遅<rt>おく</rt></ruby>れないようにしてください (tolong usahakan agar tidak terlambat mengikuti kelas).<br><br><b>Nuansa:</b> pola ini dapat terdengar seperti arahan atau teguran. Untuk meminta bantuan dari orang yang lebih tinggi kedudukannya, gunakan ungkapan permintaan yang lebih santun sesuai situasi.",
         "examples": [
           {
             "kanji": "<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>漢字<rt>かんじ</rt></ruby>を <ruby>復習<rt>ふくしゅう</rt></ruby>するように してください。",
             "id": "Tolong usahakan untuk mengulang kanji setiap hari."
           },
           {
-            "kanji": "<ruby>薬<rt>くすり</rt></ruby>は <ruby>忘<rt>わす</rt></ruby>れないように してください。",
-            "id": "Tolong jangan sampai lupa minum obat."
+            "kanji": "<ruby>薬<rt>くすり</rt></ruby>は <ruby>毎日<rt>まいにち</rt></ruby> <ruby>飲<rt>の</rt></ruby>むように してください。",
+            "id": "Tolong pastikan untuk minum obat setiap hari."
           },
           {
             "kanji": "<ruby>授業<rt>じゅぎょう</rt></ruby>には <ruby>遅<rt>おく</rt></ruby>れないように してください。",
@@ -4937,12 +4937,12 @@
             "id": "Kalau ada hal yang tidak dimengerti, tolong biasakan bertanya kepada guru."
           },
           {
-            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>夜<rt>よる</rt></ruby>は <ruby>遅<rt>おそ</rt></ruby>くまで <ruby>起<rt>お</rt></ruby>きていないように してください。",
-            "id": "Demi kesehatan, tolong usahakan untuk tidak begadang."
+            "kanji": "<ruby>寮<rt>りょう</rt></ruby>では、<ruby>夜<rt>よる</rt></ruby> <ruby>遅<rt>おそ</rt></ruby>くまで <ruby>大<rt>おお</rt></ruby>きい <ruby>声<rt>こえ</rt></ruby>で <ruby>話<rt>はな</rt></ruby>さないように してください。",
+            "id": "Di asrama, tolong usahakan untuk tidak berbicara dengan suara keras sampai larut malam."
           },
           {
-            "kanji": "<ruby>書類<rt>しょるい</rt></ruby>は <ruby>金曜日<rt>きんようび</rt></ruby>までに <ruby>出<rt>だ</rt></ruby>すように してください。",
-            "id": "Tolong pastikan dokumennya diserahkan paling lambat hari Jumat."
+            "kanji": "<ruby>宿題<rt>しゅくだい</rt></ruby>は <ruby>毎週<rt>まいしゅう</rt></ruby> <ruby>金曜日<rt>きんようび</rt></ruby>までに <ruby>出<rt>だ</rt></ruby>すように してください。",
+            "id": "Tolong pastikan untuk mengumpulkan PR paling lambat setiap hari Jumat."
           }
         ]
       }
