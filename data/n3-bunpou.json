@@ -21208,62 +21208,44 @@
     "bab": 27,
     "level": "N3",
     "title": "Kosakata N3 19: Penelitian, Eksperimen, dan Pengembangan",
-    "tips": "Bab ini membahas kosakata penelitian, eksperimen, analisis, penemuan, penulisan hasil, dan penerapan teknologi. Perhatikan perbedaan <b>研究</b> (penelitian mendalam), <b>調査</b> (penyelidikan atau survei), <b>発見</b> (menemukan hal yang sudah ada), dan <b>発明</b> (menciptakan hal baru). Kata kerja seperti <b>調べる</b>, <b>比べる</b>, <b>測る</b>, <b>開発する</b>, dan <b>改良する</b> juga dimasukkan ke daftar kosakata baru.",
+    "tips": "Bab ini membahas perencanaan penelitian, pengumpulan sampel, pengamatan dan pengukuran, analisis data, penulisan hasil, serta pengembangan produk. Perhatikan perbedaan <b>アンケート</b> (kuesioner untuk mengumpulkan jawaban), <b>試料</b> (sampel yang diperiksa), <b>観測</b> (pengamatan atau pengukuran fenomena, sering menggunakan alat), dan <b>観察</b> (memperhatikan keadaan atau perubahan secara saksama). Istilah <b>再現性</b> menunjukkan apakah hasil yang sama dapat diperoleh kembali dengan kondisi dan metode yang sama.",
     "grammar": [],
     "vocab": [
       {
-        "kanji": "研究",
-        "kana": "けんきゅう",
-        "romaji": "kenkyuu",
-        "meaning": "penelitian; riset"
+        "kanji": "研究費",
+        "kana": "けんきゅうひ",
+        "romaji": "kenkyuuhi",
+        "meaning": "dana penelitian; anggaran penelitian"
       },
       {
-        "kanji": "研究者",
-        "kana": "けんきゅうしゃ",
-        "romaji": "kenkyuusha",
-        "meaning": "peneliti"
+        "kanji": "研究機関",
+        "kana": "けんきゅうきかん",
+        "romaji": "kenkyuu kikan",
+        "meaning": "lembaga penelitian"
       },
       {
-        "kanji": "実験",
-        "kana": "じっけん",
-        "romaji": "jikken",
-        "meaning": "eksperimen; percobaan"
+        "kanji": "アンケート",
+        "kana": "アンケート",
+        "romaji": "anketo",
+        "meaning": "kuesioner; angket"
       },
       {
-        "kanji": "調査",
-        "kana": "ちょうさ",
-        "romaji": "chousa",
-        "meaning": "penyelidikan; survei"
+        "kanji": "課題",
+        "kana": "かだい",
+        "romaji": "kadai",
+        "meaning": "persoalan; hal yang perlu diselesaikan"
       },
       {
-        "kanji": "分析",
-        "kana": "ぶんせき",
-        "romaji": "bunseki",
-        "meaning": "analisis"
+        "kanji": "参考文献",
+        "kana": "さんこうぶんけん",
+        "romaji": "sankou bunken",
+        "meaning": "referensi; daftar pustaka"
       },
       {
-        "kanji": "観察",
-        "kana": "かんさつ",
-        "romaji": "kansatsu",
-        "meaning": "pengamatan; observasi"
-      },
-      {
-        "kanji": "発見",
-        "kana": "はっけん",
-        "romaji": "hakken",
-        "meaning": "penemuan; menemukan"
-      },
-      {
-        "kanji": "発明",
-        "kana": "はつめい",
-        "romaji": "hatsumei",
-        "meaning": "penemuan; invensi"
-      },
-      {
-        "kanji": "証明",
-        "kana": "しょうめい",
-        "romaji": "shoumei",
-        "meaning": "pembuktian; membuktikan"
+        "kanji": "試料",
+        "kana": "しりょう",
+        "romaji": "shiryou",
+        "meaning": "sampel penelitian; bahan uji"
       },
       {
         "kanji": "仮説",
@@ -21272,10 +21254,10 @@
         "meaning": "hipotesis; dugaan sementara"
       },
       {
-        "kanji": "資料",
-        "kana": "しりょう",
-        "romaji": "shiryou",
-        "meaning": "bahan atau dokumen referensi; data pendukung"
+        "kanji": "観測",
+        "kana": "かんそく",
+        "romaji": "kansoku",
+        "meaning": "pengamatan atau observasi terukur"
       },
       {
         "kanji": "測定",
@@ -21284,28 +21266,22 @@
         "meaning": "pengukuran"
       },
       {
-        "kanji": "比較",
-        "kana": "ひかく",
-        "romaji": "hikaku",
-        "meaning": "perbandingan"
+        "kanji": "測る",
+        "kana": "はかる",
+        "romaji": "hakaru",
+        "meaning": "mengukur"
       },
       {
-        "kanji": "検討",
-        "kana": "けんとう",
-        "romaji": "kentou",
-        "meaning": "pertimbangan; peninjauan"
+        "kanji": "分析",
+        "kana": "ぶんせき",
+        "romaji": "bunseki",
+        "meaning": "analisis"
       },
       {
-        "kanji": "まとめる",
-        "kana": "まとめる",
-        "romaji": "matomeru",
-        "meaning": "merangkum; menyusun menjadi satu"
-      },
-      {
-        "kanji": "調べる",
-        "kana": "しらべる",
-        "romaji": "shiraberu",
-        "meaning": "menyelidiki; mencari tahu"
+        "kanji": "推移",
+        "kana": "すいい",
+        "romaji": "suii",
+        "meaning": "perubahan atau perkembangan dari waktu ke waktu"
       },
       {
         "kanji": "比べる",
@@ -21314,34 +21290,22 @@
         "meaning": "membandingkan"
       },
       {
-        "kanji": "測る",
-        "kana": "はかる",
-        "romaji": "hakaru",
-        "meaning": "mengukur"
+        "kanji": "考察",
+        "kana": "こうさつ",
+        "romaji": "kousatsu",
+        "meaning": "pembahasan; penafsiran hasil"
       },
       {
-        "kanji": "結論",
-        "kana": "けつろん",
-        "romaji": "ketsuron",
-        "meaning": "kesimpulan"
+        "kanji": "成果",
+        "kana": "せいか",
+        "romaji": "seika",
+        "meaning": "hasil; pencapaian"
       },
       {
-        "kanji": "課題",
-        "kana": "かだい",
-        "romaji": "kadai",
-        "meaning": "tugas; persoalan yang perlu diselesaikan"
-      },
-      {
-        "kanji": "手順",
-        "kana": "てじゅん",
-        "romaji": "tejun",
-        "meaning": "urutan langkah; prosedur"
-      },
-      {
-        "kanji": "影響",
-        "kana": "えいきょう",
-        "romaji": "eikyou",
-        "meaning": "pengaruh; dampak"
+        "kanji": "再現性",
+        "kana": "さいげんせい",
+        "romaji": "saigensei",
+        "meaning": "keterulangan; kemampuan memperoleh hasil yang konsisten"
       },
       {
         "kanji": "理論",
@@ -21350,22 +21314,58 @@
         "meaning": "teori"
       },
       {
-        "kanji": "技術",
-        "kana": "ぎじゅつ",
-        "romaji": "gijutsu",
-        "meaning": "teknik; teknologi"
+        "kanji": "解明する",
+        "kana": "かいめいする",
+        "romaji": "kaimei suru",
+        "meaning": "mengungkap; menjelaskan sampai jelas"
+      },
+      {
+        "kanji": "試作品",
+        "kana": "しさくひん",
+        "romaji": "shisakuhin",
+        "meaning": "prototipe; produk percobaan"
+      },
+      {
+        "kanji": "精度",
+        "kana": "せいど",
+        "romaji": "seido",
+        "meaning": "tingkat ketelitian; akurasi"
+      },
+      {
+        "kanji": "手法",
+        "kana": "しゅほう",
+        "romaji": "shuhou",
+        "meaning": "metode; pendekatan atau teknik"
       },
       {
         "kanji": "記述",
         "kana": "きじゅつ",
         "romaji": "kijutsu",
-        "meaning": "deskripsi; uraian tertulis"
+        "meaning": "uraian tertulis; deskripsi"
+      },
+      {
+        "kanji": "まとめる",
+        "kana": "まとめる",
+        "romaji": "matomeru",
+        "meaning": "merangkum; menyusun menjadi satu"
+      },
+      {
+        "kanji": "検証する",
+        "kana": "けんしょうする",
+        "romaji": "kenshou suru",
+        "meaning": "memverifikasi; menguji kebenaran berdasarkan bukti"
+      },
+      {
+        "kanji": "要因",
+        "kana": "よういん",
+        "romaji": "youin",
+        "meaning": "faktor penyebab; unsur yang memengaruhi hasil"
       },
       {
         "kanji": "実用化する",
         "kana": "じつようかする",
         "romaji": "jitsuyouka suru",
-        "meaning": "menerapkan menjadi sesuatu yang dapat digunakan secara praktis"
+        "meaning": "membuat hasil pengembangan dapat digunakan secara praktis"
       },
       {
         "kanji": "開発する",
@@ -21377,7 +21377,7 @@
         "kanji": "導入する",
         "kana": "どうにゅうする",
         "romaji": "dounyuu suru",
-        "meaning": "memperkenalkan; menerapkan atau memasukkan sistem baru"
+        "meaning": "memperkenalkan; menerapkan sistem baru"
       },
       {
         "kanji": "応用する",
@@ -21394,100 +21394,100 @@
     ],
     "vocabLessons": [
       {
-        "title": "Penelitian dan sumber informasi",
-        "explanation": "Kelompok ini dipakai ketika membicarakan kegiatan riset dan bahan yang diperlukan. 研究（けんきゅう／penelitian; riset） berarti penelitian, 研究者（けんきゅうしゃ／peneliti） adalah orang yang melakukan penelitian, sedangkan 調査（ちょうさ／penyelidikan; survei） lebih menekankan kegiatan mengumpulkan informasi untuk mengetahui keadaan atau fakta. 課題（かだい／tugas; persoalan yang perlu diselesaikan） adalah hal yang perlu dikerjakan atau diselesaikan, dan 資料（しりょう／bahan atau dokumen referensi; data pendukung） merupakan dokumen atau bahan pendukung.",
+        "title": "Perencanaan penelitian dan sumber informasi",
+        "explanation": "Kelompok ini digunakan ketika merencanakan penelitian dan mengumpulkan sumber pendukung. 研究費（けんきゅうひ／dana atau anggaran penelitian） adalah biaya yang disediakan untuk melaksanakan penelitian. 研究機関（けんきゅうきかん／lembaga penelitian） adalah organisasi yang melakukan atau mendukung riset. アンケート（kuesioner atau angket） berisi pertanyaan untuk mengumpulkan jawaban dari sejumlah orang. 課題（かだい／persoalan atau hal yang perlu diselesaikan） adalah masalah yang menjadi fokus pekerjaan, sedangkan 参考文献（さんこうぶんけん／referensi atau daftar pustaka） adalah sumber bacaan yang dirujuk dalam penelitian atau laporan.",
         "focusWords": [
-          "研究",
-          "研究者",
-          "調査",
+          "研究費",
+          "研究機関",
+          "アンケート",
           "課題",
-          "資料"
+          "参考文献"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける",
-            "meaning": "melanjutkan penelitian"
+            "phrase": "<ruby>研究費<rt>けんきゅうひ</rt></ruby>を<ruby>申請<rt>しんせい</rt></ruby>する",
+            "meaning": "mengajukan dana penelitian"
           },
           {
-            "phrase": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>として<ruby>働<rt>はたら</rt></ruby>く",
-            "meaning": "bekerja sebagai peneliti"
+            "phrase": "<ruby>研究機関<rt>けんきゅうきかん</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
+            "meaning": "bekerja di lembaga penelitian"
           },
           {
-            "phrase": "<ruby>地域<rt>ちいき</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>する",
-            "meaning": "menyelidiki suatu daerah"
+            "phrase": "アンケートを<ruby>実施<rt>じっし</rt></ruby>する",
+            "meaning": "melaksanakan survei kuesioner"
           },
           {
-            "phrase": "<ruby>課題<rt>かだい</rt></ruby>を<ruby>解決<rt>かいけつ</rt></ruby>する",
-            "meaning": "menyelesaikan persoalan"
+            "phrase": "<ruby>課題<rt>かだい</rt></ruby>を<ruby>整理<rt>せいり</rt></ruby>する",
+            "meaning": "menata atau merumuskan persoalan"
           },
           {
-            "phrase": "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>める",
-            "meaning": "mengumpulkan bahan atau dokumen"
+            "phrase": "<ruby>参考文献<rt>さんこうぶんけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa daftar referensi"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>が、この<ruby>地域<rt>ちいき</rt></ruby>の<ruby>水<rt>みず</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>しています。",
-            "translation": "Peneliti universitas sedang menyelidiki air di daerah ini."
+            "kanji": "この<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けるには、<ruby>十分<rt>じゅうぶん</rt></ruby>な<ruby>研究費<rt>けんきゅうひ</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+            "translation": "Untuk melanjutkan penelitian ini, diperlukan dana penelitian yang memadai."
           },
           {
-            "kanji": "<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>資料<rt>しりょう</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めました。",
-            "translation": "Sebelum memulai penelitian, kami mengumpulkan bahan yang diperlukan."
+            "kanji": "<ruby>国内<rt>こくない</rt></ruby>の<ruby>研究機関<rt>けんきゅうきかん</rt></ruby>で、<ruby>新<rt>あたら</rt></ruby>しい<ruby>治療方法<rt>ちりょうほうほう</rt></ruby>が<ruby>研究<rt>けんきゅう</rt></ruby>されています。",
+            "translation": "Metode pengobatan baru sedang diteliti di lembaga penelitian dalam negeri."
           },
           {
-            "kanji": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>では、<ruby>三つ<rt>みっつ</rt></ruby>の<ruby>課題<rt>かだい</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかりました。",
-            "translation": "Dalam penyelidikan kali ini, ditemukan tiga persoalan."
+            "kanji": "<ruby>学生<rt>がくせい</rt></ruby>にアンケートを<ruby>行<rt>おこな</rt></ruby>い、<ruby>学習方法<rt>がくしゅうほうほう</rt></ruby>について<ruby>意見<rt>いけん</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めました。",
+            "translation": "Kami membagikan kuesioner kepada para siswa dan mengumpulkan pendapat tentang metode belajar."
           },
           {
-            "kanji": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>は<ruby>資料<rt>しりょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>問題<rt>もんだい</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べることにしました。",
-            "translation": "Peneliti memutuskan untuk membaca dokumen dan mencari tahu penyebab masalah."
+            "kanji": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>では、<ruby>三<rt>みっ</rt></ruby>つの<ruby>課題<rt>かだい</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかりました。",
+            "translation": "Dalam penelitian kali ini, ditemukan tiga persoalan."
           },
           {
-            "kanji": "この<ruby>研究<rt>けんきゅう</rt></ruby>は、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>の<ruby>協力<rt>きょうりょく</rt></ruby>を<ruby>得<rt>え</rt></ruby>て<ruby>進<rt>すす</rt></ruby>めています。",
-            "translation": "Penelitian ini dilaksanakan dengan memperoleh kerja sama dari masyarakat setempat."
+            "kanji": "レポートを<ruby>書<rt>か</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に、<ruby>参考文献<rt>さんこうぶんけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "translation": "Sebelum menulis laporan, periksalah referensi yang digunakan."
           }
         ],
         "usageNotes": [
           {
-            "title": "研究 dan 調査",
-            "text": "研究（けんきゅう）berfokus pada kegiatan mempelajari suatu bidang atau persoalan secara mendalam. 調査（ちょうさ）berfokus pada pengumpulan informasi untuk mengetahui fakta atau keadaan."
+            "title": "研究費 dan 研究機関",
+            "text": "研究費（けんきゅうひ）adalah dana yang digunakan untuk membiayai penelitian. 研究機関（けんきゅうきかん）adalah organisasi atau lembaga tempat penelitian dilakukan atau didukung."
           },
           {
-            "title": "課題 dan 資料",
-            "text": "課題（かだい）adalah tugas atau persoalan yang perlu ditangani. 資料（しりょう）adalah bahan referensi seperti dokumen, data, atau gambar yang mendukung pekerjaan."
+            "title": "アンケート dan 参考文献",
+            "text": "アンケート digunakan untuk mengumpulkan jawaban melalui pertanyaan kepada responden. 参考文献 adalah sumber bacaan atau dokumen yang dirujuk sebagai dasar penulisan."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menyelidiki suatu daerah",
-            "formula": "[Peneliti/pelaku] は + 地域（ちいき／wilayah atau daerah）を + 調査する（ちょうさする／menyelidiki atau meneliti）。",
-            "explanation": "は memperkenalkan pihak yang melakukan penyelidikan. を menandai wilayah atau objek yang diteliti. 調査する（ちょうさする／menyelidiki atau meneliti） digunakan untuk mengumpulkan dan memeriksa informasi.",
-            "sourcePhrase": "地域を調査する"
+            "title": "Mengajukan dana penelitian",
+            "formula": "[Peneliti/lembaga] は + 研究費（けんきゅうひ／dana penelitian）を + 申請する（しんせいする／mengajukan permohonan）。",
+            "explanation": "は memperkenalkan pihak yang mengajukan. を menandai dana penelitian yang dimohonkan. 申請する（しんせいする／mengajukan permohonan resmi） digunakan untuk meminta izin, fasilitas, atau dana melalui prosedur resmi.",
+            "sourcePhrase": "研究費を申請する"
           }
         ]
       },
       {
-        "title": "Eksperimen dan pengamatan",
-        "explanation": "Kosakata ini digunakan untuk menjelaskan cara menguji dugaan dan mengamati suatu hal. 実験（じっけん／eksperimen; percobaan） adalah percobaan untuk memeriksa sesuatu, 仮説（かせつ／hipotesis; dugaan sementara） merupakan dugaan sementara yang akan diuji, 観察（かんさつ／pengamatan; observasi） berarti memperhatikan perubahan atau keadaan, sedangkan 測定（そくてい／pengukuran） dan 測る（はかる／mengukur） berkaitan dengan pengukuran.",
+        "title": "Sampel, hipotesis, dan pengamatan",
+        "explanation": "Kosakata ini digunakan ketika menguji dugaan, mengambil sampel, dan mengamati fenomena. 試料（しりょう／sampel penelitian atau bahan uji） adalah bahan yang diambil atau disiapkan untuk diperiksa. 仮説（かせつ／hipotesis atau dugaan sementara） adalah dugaan yang akan diuji. 観測（かんそく／pengamatan atau observasi terukur） biasanya digunakan untuk fenomena seperti cuaca, bintang, atau perubahan alam yang diamati dan dicatat, sedangkan 測定（そくてい／pengukuran） dan 測る（はかる／mengukur） berkaitan dengan penentuan nilai seperti suhu, waktu, atau panjang.",
         "focusWords": [
-          "実験",
+          "試料",
           "仮説",
-          "観察",
+          "観測",
           "測定",
           "測る"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>実験<rt>じっけん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
-            "meaning": "melakukan eksperimen"
+            "phrase": "<ruby>試料<rt>しりょう</rt></ruby>を<ruby>採取<rt>さいしゅ</rt></ruby>する",
+            "meaning": "mengambil sampel untuk penelitian"
           },
           {
             "phrase": "<ruby>仮説<rt>かせつ</rt></ruby>を<ruby>立<rt>た</rt></ruby>てる",
             "meaning": "menyusun hipotesis"
           },
           {
-            "phrase": "<ruby>変化<rt>へんか</rt></ruby>を<ruby>観察<rt>かんさつ</rt></ruby>する",
-            "meaning": "mengamati perubahan"
+            "phrase": "<ruby>星<rt>ほし</rt></ruby>を<ruby>観測<rt>かんそく</rt></ruby>",
+            "meaning": "mengamati bintang"
           },
           {
             "phrase": "<ruby>温度<rt>おんど</rt></ruby>を<ruby>測定<rt>そくてい</rt></ruby>する",
@@ -21500,12 +21500,12 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>実験<rt>じっけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>結果<rt>けっか</rt></ruby>について<ruby>仮説<rt>かせつ</rt></ruby>を<ruby>立<rt>た</rt></ruby>てます。",
-            "translation": "Sebelum eksperimen dimulai, kami menyusun hipotesis mengenai hasilnya."
+            "kanji": "<ruby>採取<rt>さいしゅ</rt></ruby>した<ruby>試料<rt>しりょう</rt></ruby>を<ruby>分析<rt>ぶんせき</rt></ruby>して、<ruby>成分<rt>せいぶん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べます。",
+            "translation": "Kami menganalisis sampel yang diambil untuk memeriksa kandungannya."
           },
           {
-            "kanji": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>は、<ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>成長<rt>せいちょう</rt></ruby>を<ruby>毎日<rt>まいにち</rt></ruby><ruby>観察<rt>かんさつ</rt></ruby>しています。",
-            "translation": "Peneliti mengamati pertumbuhan tanaman setiap hari."
+            "kanji": "<ruby>天文台<rt>てんもんだい</rt></ruby>では、<ruby>望遠鏡<rt>ぼうえんきょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>星<rt>ほし</rt></ruby>を<ruby>観測<rt>かんそく</rt></ruby>しています。",
+            "translation": "Di observatorium, bintang diamati dengan menggunakan teleskop."
           },
           {
             "kanji": "<ruby>時間<rt>じかん</rt></ruby>を<ruby>正確<rt>せいかく</rt></ruby>に<ruby>測<rt>はか</rt></ruby>るために、<ruby>新<rt>あたら</rt></ruby>しい<ruby>機械<rt>きかい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>います。",
@@ -21516,18 +21516,18 @@
             "translation": "Catat hasil pengukuran di buku catatan."
           },
           {
-            "kanji": "<ruby>同<rt>おな</rt></ruby>じ<ruby>方法<rt>ほうほう</rt></ruby>で<ruby>三回<rt>さんかい</rt></ruby><ruby>実験<rt>じっけん</rt></ruby>して、<ruby>同<rt>おな</rt></ruby>じ<ruby>結果<rt>けっか</rt></ruby>になるか<ruby>確認<rt>かくにん</rt></ruby>します。",
-            "translation": "Kami melakukan eksperimen tiga kali dengan metode yang sama untuk memastikan apakah hasilnya juga sama."
+            "kanji": "<ruby>同<rt>おな</rt></ruby>じ<ruby>条件<rt>じょうけん</rt></ruby>で<ruby>三回<rt>さんかい</rt></ruby><ruby>測定<rt>そくてい</rt></ruby>し、<ruby>結果<rt>けっか</rt></ruby>が<ruby>同<rt>おな</rt></ruby>じになるか<ruby>確認<rt>かくにん</rt></ruby>します。",
+            "translation": "Kami melakukan pengukuran tiga kali dalam kondisi yang sama untuk memastikan apakah hasilnya sama."
           }
         ],
         "usageNotes": [
           {
-            "title": "実験 dan 観察",
-            "text": "実験（じっけん）melibatkan percobaan atau pengujian. 観察（かんさつ）berarti mengamati keadaan atau perubahan; pengamatan tidak selalu melibatkan percobaan."
+            "title": "試料 dan 仮説",
+            "text": "試料（しりょう）adalah sampel atau bahan yang diperiksa dalam penelitian. 仮説（かせつ）adalah dugaan sementara yang disusun sebelum atau selama penelitian, lalu diuji dengan data."
           },
           {
-            "title": "測定 dan 測る",
-            "text": "測定（そくてい）adalah kata benda yang berarti pengukuran. 測る（はかる）adalah kata kerja yang berarti mengukur, misalnya waktu, panjang, atau suhu."
+            "title": "観測 dan 測定",
+            "text": "観測（かんそく）digunakan untuk mengamati dan mencatat fenomena, misalnya cuaca atau bintang. 測定（そくてい）berfokus pada penentuan nilai seperti suhu, panjang, atau waktu."
           }
         ],
         "sentencePatterns": [
@@ -21540,14 +21540,14 @@
         ]
       },
       {
-        "title": "Analisis dan perbandingan",
-        "explanation": "Setelah informasi terkumpul, data dapat dianalisis dan dibandingkan. 分析（ぶんせき／analisis） berarti menguraikan informasi agar lebih mudah dipahami. 比較（ひかく／perbandingan） adalah perbandingan sebagai kegiatan atau konsep, sedangkan 比べる（くらべる／membandingkan） adalah kata kerja 'membandingkan'. 検討（けんとう／pertimbangan; peninjauan） dipakai ketika mempertimbangkan sesuatu dengan cermat, dan 結論（けつろん／kesimpulan） adalah hasil akhir dari pembahasan.",
+        "title": "Analisis data, perubahan, dan hasil penelitian",
+        "explanation": "Setelah data terkumpul, peneliti menganalisis isinya, melihat perubahan dari waktu ke waktu, lalu menafsirkan hasilnya. 分析（ぶんせき／analisis） berarti menguraikan data agar lebih mudah dipahami. 推移（すいい／perubahan atau perkembangan dari waktu ke waktu） digunakan untuk menjelaskan bagaimana angka atau keadaan berubah. 比べる（くらべる／membandingkan） berarti melihat perbedaan atau persamaan. 考察（こうさつ／pembahasan atau penafsiran hasil） adalah proses memikirkan alasan dan makna hasil, sedangkan 成果（せいか／hasil atau pencapaian） adalah hasil yang diperoleh dari suatu kegiatan atau penelitian.",
         "focusWords": [
           "分析",
-          "比較",
+          "推移",
           "比べる",
-          "検討",
-          "結論"
+          "考察",
+          "成果"
         ],
         "collocations": [
           {
@@ -21555,20 +21555,20 @@
             "meaning": "menganalisis data"
           },
           {
-            "phrase": "<ruby>二つ<rt>ふたつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>比較<rt>ひかく</rt></ruby>する",
-            "meaning": "membandingkan dua metode"
+            "phrase": "<ruby>売上<rt>うりあげ</rt></ruby>の<ruby>推移<rt>すいい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa perubahan penjualan dari waktu ke waktu"
           },
           {
             "phrase": "<ruby>結果<rt>けっか</rt></ruby>を<ruby>比<rt>くら</rt></ruby>べる",
             "meaning": "membandingkan hasil"
           },
           {
-            "phrase": "<ruby>計画<rt>けいかく</rt></ruby>を<ruby>検討<rt>けんとう</rt></ruby>する",
-            "meaning": "mempertimbangkan rencana"
+            "phrase": "<ruby>調査結果<rt>ちょうさけっか</rt></ruby>を<ruby>考察<rt>こうさつ</rt></ruby>する",
+            "meaning": "membahas dan menafsirkan hasil penyelidikan"
           },
           {
-            "phrase": "<ruby>結論<rt>けつろん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す",
-            "meaning": "menarik kesimpulan"
+            "phrase": "<ruby>研究<rt>けんきゅう</rt></ruby>の<ruby>成果<rt>せいか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>する",
+            "meaning": "mempresentasikan hasil penelitian"
           }
         ],
         "examples": [
@@ -21577,128 +21577,132 @@
             "translation": "Dengan menganalisis data yang terkumpul, perbedaannya akan terlihat dengan jelas."
           },
           {
-            "kanji": "<ruby>二つ<rt>ふたつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>比較<rt>ひかく</rt></ruby>して、どちらがよいか<ruby>考<rt>かんが</rt></ruby>えます。",
-            "translation": "Kami membandingkan dua metode lalu memikirkan mana yang lebih baik."
+            "kanji": "このグラフは、<ruby>過去<rt>かこ</rt></ruby><ruby>十年間<rt>じゅうねんかん</rt></ruby>の<ruby>売上<rt>うりあげ</rt></ruby>の<ruby>推移<rt>すいい</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>しています。",
+            "translation": "Grafik ini menunjukkan perubahan penjualan selama sepuluh tahun terakhir."
           },
           {
-            "kanji": "<ruby>二つ<rt>ふたつ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>を<ruby>比<rt>くら</rt></ruby>べると、<ruby>内容<rt>ないよう</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いが<ruby>分<rt>わ</rt></ruby>かります。",
-            "translation": "Jika membandingkan dua dokumen, perbedaan isinya akan terlihat."
+            "kanji": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>調査結果<rt>ちょうさけっか</rt></ruby>を<ruby>比<rt>くら</rt></ruby>べると、<ruby>内容<rt>ないよう</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いが<ruby>分<rt>わ</rt></ruby>かります。",
+            "translation": "Jika membandingkan dua hasil penyelidikan, perbedaan isinya akan terlihat."
           },
           {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>を<ruby>実行<rt>じっこう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>検討<rt>けんとう</rt></ruby>します。",
-            "translation": "Sebelum menjalankan rencana baru, kami mempertimbangkannya dengan matang."
+            "kanji": "<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>について、その<ruby>理由<rt>りゆう</rt></ruby>を<ruby>考察<rt>こうさつ</rt></ruby>します。",
+            "translation": "Kami membahas alasan di balik hasil penyelidikan tersebut."
           },
           {
-            "kanji": "<ruby>全て<rt>すべ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから、<ruby>最後<rt>さいご</rt></ruby>に<ruby>結論<rt>けつろん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>します。",
-            "translation": "Setelah memeriksa semua hasil, kami akhirnya menarik kesimpulan."
+            "kanji": "この<ruby>研究<rt>けんきゅう</rt></ruby>では、<ruby>予想以上<rt>よそういじょう</rt></ruby>の<ruby>成果<rt>せいか</rt></ruby>が<ruby>得<rt>え</rt></ruby>られました。",
+            "translation": "Dalam penelitian ini, diperoleh hasil yang lebih baik daripada perkiraan."
           }
         ],
         "usageNotes": [
           {
-            "title": "分析 dan 比較",
-            "text": "分析（ぶんせき）berarti menguraikan data atau informasi untuk memahami bagian dan hubungannya. 比較（ひかく）berarti melihat persamaan atau perbedaan antara dua hal atau lebih."
+            "title": "推移",
+            "text": "推移（すいい）menunjukkan perubahan atau perkembangan suatu keadaan dari waktu ke waktu. Istilah ini sering digunakan untuk menjelaskan grafik angka, penjualan, jumlah penduduk, atau kondisi."
           },
           {
-            "title": "検討 dan 結論",
-            "text": "検討（けんとう）adalah proses mempertimbangkan sebelum mengambil keputusan. 結論（けつろん）adalah keputusan atau kesimpulan yang diperoleh setelah proses berpikir atau pembahasan."
+            "title": "考察 dan 成果",
+            "text": "考察（こうさつ）adalah proses menafsirkan hasil dan memikirkan alasan di baliknya. 成果（せいか）adalah hasil atau pencapaian yang diperoleh dari kegiatan atau penelitian."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menganalisis data",
-            "formula": "[Peneliti] は + データ（data）を + 分析する（ぶんせきする／menganalisis）。",
-            "explanation": "は memperkenalkan pihak yang melakukan analisis. を menandai data yang dianalisis. 分析する（ぶんせきする／menganalisis） berarti memeriksa data atau informasi secara terperinci untuk memahami pola dan hubungan.",
-            "sourcePhrase": "データを分析する"
+            "title": "Menjelaskan perubahan dari waktu ke waktu",
+            "formula": "N の + 推移（すいい／perubahan atau perkembangan dari waktu ke waktu）。",
+            "explanation": "の menghubungkan objek yang mengalami perubahan dengan 推移（すいい／perubahan atau perkembangan dari waktu ke waktu）. Pola ini sering digunakan ketika membahas grafik atau data dalam rentang waktu tertentu.",
+            "sourcePhrase": "売上の推移"
           }
         ]
       },
       {
-        "title": "Penemuan dan pengetahuan ilmiah",
-        "explanation": "Kelompok ini membahas hasil penelitian dan perkembangan pengetahuan. 発見（はっけん／penemuan; menemukan） berarti menemukan sesuatu yang sebelumnya belum diketahui, sedangkan 発明（はつめい／penemuan; invensi） adalah menciptakan sesuatu yang baru. 証明（しょうめい／pembuktian; membuktikan） berarti membuktikan bahwa sesuatu benar. 理論（りろん／teori） merupakan penjelasan yang disusun berdasarkan pemikiran atau bukti, dan 技術（ぎじゅつ／teknik; teknologi） berkaitan dengan kemampuan atau metode praktis.",
+        "title": "Penjelasan ilmiah dan pengembangan prototipe",
+        "explanation": "Kelompok ini membahas cara menjelaskan fenomena dan menilai mutu hasil penelitian. 再現性（さいげんせい／keterulangan atau kemampuan memperoleh hasil yang konsisten） menunjukkan apakah hasil serupa dapat diperoleh kembali dengan kondisi dan metode yang sama. 理論（りろん／teori） adalah kerangka penjelasan suatu fenomena. 解明する（かいめいする／mengungkap atau menjelaskan sampai jelas） berarti menemukan penjelasan tentang penyebab atau mekanisme suatu hal. 試作品（しさくひん／prototipe atau produk percobaan） adalah contoh awal yang dibuat untuk diuji, sedangkan 精度（せいど／tingkat ketelitian atau akurasi） menunjukkan ketelitian hasil pengukuran.",
         "focusWords": [
-          "発見",
-          "発明",
-          "証明",
+          "再現性",
           "理論",
-          "技術"
+          "解明する",
+          "試作品",
+          "精度"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>事実<rt>じじつ</rt></ruby>を<ruby>発見<rt>はっけん</rt></ruby>する",
-            "meaning": "menemukan fakta baru"
-          },
-          {
-            "phrase": "<ruby>道具<rt>どうぐ</rt></ruby>を<ruby>発明<rt>はつめい</rt></ruby>する",
-            "meaning": "menciptakan alat"
-          },
-          {
-            "phrase": "<ruby>正<rt>ただ</rt></ruby>しさを<ruby>証明<rt>しょうめい</rt></ruby>する",
-            "meaning": "membuktikan kebenaran"
+            "phrase": "<ruby>結果<rt>けっか</rt></ruby>の<ruby>再現性<rt>さいげんせい</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめる",
+            "meaning": "memastikan keterulangan hasil"
           },
           {
             "phrase": "<ruby>理論<rt>りろん</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>する",
             "meaning": "menjelaskan teori"
           },
           {
-            "phrase": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う",
-            "meaning": "menggunakan teknologi baru"
+            "phrase": "<ruby>原因<rt>げんいん</rt></ruby>を<ruby>解明<rt>かいめい</rt></ruby>する",
+            "meaning": "mengungkap penyebab"
+          },
+          {
+            "phrase": "<ruby>試作品<rt>しさくひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る",
+            "meaning": "membuat prototipe"
+          },
+          {
+            "phrase": "<ruby>測定<rt>そくてい</rt></ruby>の<ruby>精度<rt>せいど</rt></ruby>を<ruby>高<rt>たか</rt></ruby>める",
+            "meaning": "meningkatkan ketelitian pengukuran"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>は<ruby>調査<rt>ちょうさ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>生物<rt>せいぶつ</rt></ruby>を<ruby>発見<rt>はっけん</rt></ruby>しました。",
-            "translation": "Peneliti menemukan makhluk hidup baru saat melakukan penyelidikan."
-          },
-          {
-            "kanji": "この<ruby>発明<rt>はつめい</rt></ruby>によって、<ruby>作業<rt>さぎょう</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>が<ruby>短<rt>みじか</rt></ruby>くなりました。",
-            "translation": "Berkat penemuan ini, waktu pengerjaan menjadi lebih singkat."
-          },
-          {
-            "kanji": "<ruby>実験<rt>じっけん</rt></ruby>を<ruby>重<rt>かさ</rt></ruby>ねて、その<ruby>理論<rt>りろん</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しいことを<ruby>証明<rt>しょうめい</rt></ruby>します。",
-            "translation": "Melalui eksperimen yang dilakukan berulang kali, kami membuktikan bahwa teori tersebut benar."
-          },
-          {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>えば、<ruby>作業<rt>さぎょう</rt></ruby>をもっと<ruby>簡単<rt>かんたん</rt></ruby>にできます。",
-            "translation": "Dengan menggunakan teknologi baru, pekerjaan dapat dibuat jauh lebih mudah."
+            "kanji": "<ruby>同<rt>おな</rt></ruby>じ<ruby>条件<rt>じょうけん</rt></ruby>で<ruby>同<rt>おな</rt></ruby>じ<ruby>結果<rt>けっか</rt></ruby>が<ruby>得<rt>え</rt></ruby>られるかどうか、<ruby>再現性<rt>さいげんせい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
+            "translation": "Kami memeriksa keterulangan hasil, yaitu apakah hasil yang sama dapat diperoleh dalam kondisi yang sama."
           },
           {
             "kanji": "その<ruby>理論<rt>りろん</rt></ruby>は、まだ<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>されていません。",
             "translation": "Teori tersebut masih belum dijelaskan secara memadai."
+          },
+          {
+            "kanji": "<ruby>研究<rt>けんきゅう</rt></ruby>チームは、<ruby>病気<rt>びょうき</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>解明<rt>かいめい</rt></ruby>するしようとしています。",
+            "translation": "Tim peneliti sedang berusaha mengungkap penyebab penyakit tersebut."
+          },
+          {
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>製品<rt>せいひん</rt></ruby>の<ruby>試作品<rt>しさくひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。",
+            "translation": "Kami membuat prototipe produk baru."
+          },
+          {
+            "kanji": "<ruby>測定<rt>そくてい</rt></ruby>の<ruby>精度<rt>せいど</rt></ruby>を<ruby>高<rt>たか</rt></ruby>めるために、<ruby>新<rt>あたら</rt></ruby>しい<ruby>機器<rt>きき</rt></ruby>を<ruby>使<rt>つか</rt></ruby>います。",
+            "translation": "Kami menggunakan peralatan baru untuk meningkatkan ketelitian pengukuran."
           }
         ],
         "usageNotes": [
           {
-            "title": "発見 dan 発明",
-            "text": "発見（はっけん）は menemukan sesuatu yang sudah ada tetapi belum diketahui. 発明（はつめい）adalah menciptakan sesuatu yang sebelumnya belum ada, seperti alat atau metode baru."
+            "title": "再現性",
+            "text": "再現性（さいげんせい）menunjukkan apakah hasil yang sama atau sangat mirip dapat diperoleh kembali ketika kondisi dan metode pengujian dibuat sama."
           },
           {
-            "title": "証明 dan 理論",
-            "text": "証明（しょうめい）berarti menunjukkan dengan bukti bahwa sesuatu benar. 理論（りろん）adalah kerangka penjelasan yang membantu menerangkan suatu fenomena."
+            "title": "理論 dan 解明する",
+            "text": "理論（りろん）adalah kerangka penjelasan yang menerangkan suatu fenomena. 解明する（かいめいする）adalah tindakan mengungkap penyebab atau mekanisme yang sebelumnya belum jelas."
+          },
+          {
+            "title": "精度 dan 再現性",
+            "text": "精度（せいど）berkaitan dengan ketelitian atau kedekatan hasil terhadap nilai acuan. 再現性（さいげんせい）berkaitan dengan konsistensi hasil ketika proses yang sama diulang."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menemukan fakta baru",
-            "formula": "[Peneliti] は + 新しい（あたらしい／baru）事実（じじつ／fakta）を + 発見する（はっけんする／menemukan）。",
-            "explanation": "を menandai fakta yang ditemukan. 新しい（あたらしい／baru） menerangkan 事実（じじつ／fakta）. 発見する（はっけんする／menemukan） digunakan ketika menemukan sesuatu yang sebelumnya belum diketahui.",
-            "sourcePhrase": "新しい事実を発見する"
+            "title": "Memastikan keterulangan hasil",
+            "formula": "[Peneliti] は + 結果（けっか／hasil）の + 再現性（さいげんせい／keterulangan）を + 確認する（かくにんする／memastikan）。",
+            "explanation": "を menandai hal yang diperiksa. 再現性（さいげんせい／keterulangan） menunjukkan kemampuan memperoleh hasil yang sama atau serupa ketika kondisi dan metode diulang.",
+            "sourcePhrase": "結果の再現性を確認する"
           }
         ]
       },
       {
-        "title": "Prosedur dan penulisan hasil",
-        "explanation": "Saat melakukan penelitian atau pekerjaan, urutan langkah perlu dipahami dan hasilnya perlu dicatat. 手順（てじゅん／urutan langkah; prosedur） berarti urutan langkah atau prosedur. 記述（きじゅつ／deskripsi; uraian tertulis） berarti menjelaskan sesuatu dalam bentuk tulisan. まとめる berarti menyatukan atau merangkum informasi, sedangkan 調べる（しらべる／menyelidiki; mencari tahu） berarti mencari tahu atau memeriksa. 影響（えいきょう／pengaruh; dampak） digunakan untuk menyebut dampak suatu hal terhadap hal lain.",
+        "title": "Metode penelitian dan penulisan hasil",
+        "explanation": "Saat melakukan penelitian, metode yang digunakan perlu dipilih dan hasilnya perlu dijelaskan dengan jelas. 手法（しゅほう／metode atau teknik untuk mencapai tujuan） berarti pendekatan khusus yang digunakan dalam penelitian atau pekerjaan. 記述（きじゅつ／uraian tertulis） berarti menjelaskan sesuatu dalam bentuk tulisan. まとめる berarti menyatukan atau merangkum informasi. 検証する（けんしょうする／memverifikasi atau menguji kebenaran） berarti memeriksa suatu dugaan atau hasil berdasarkan bukti, sedangkan 要因（よういん／faktor penyebab atau unsur yang memengaruhi hasil） adalah hal yang berperan dalam terjadinya suatu keadaan.",
         "focusWords": [
-          "手順",
+          "手法",
           "記述",
           "まとめる",
-          "調べる",
-          "影響"
+          "検証する",
+          "要因"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>作業<rt>さぎょう</rt></ruby>の<ruby>手順<rt>てじゅん</rt></ruby>",
-            "meaning": "urutan langkah pekerjaan"
+            "phrase": "<ruby>研究<rt>けんきゅう</rt></ruby>の<ruby>手法<rt>しゅほう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ",
+            "meaning": "memilih metode penelitian"
           },
           {
             "phrase": "<ruby>結果<rt>けっか</rt></ruby>を<ruby>記述<rt>きじゅつ</rt></ruby>する",
@@ -21709,62 +21713,62 @@
             "meaning": "merangkum informasi"
           },
           {
-            "phrase": "<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べる",
-            "meaning": "menyelidiki penyebab"
+            "phrase": "<ruby>仮説<rt>かせつ</rt></ruby>を<ruby>検証<rt>けんしょう</rt></ruby>する",
+            "meaning": "menguji hipotesis"
           },
           {
-            "phrase": "<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>える",
-            "meaning": "memberikan dampak besar"
+            "phrase": "<ruby>主<rt>おも</rt></ruby>な<ruby>要因<rt>よういん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べる",
+            "meaning": "memeriksa faktor utama"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>手順<rt>てじゅん</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>してください。",
-            "translation": "Sebelum mulai bekerja, periksa urutan langkahnya dengan saksama."
+            "kanji": "<ruby>研究<rt>けんきゅう</rt></ruby>の<ruby>目的<rt>もくてき</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて、<ruby>適切<rt>てきせつ</rt></ruby>な<ruby>手法<rt>しゅほう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>びます。",
+            "translation": "Kami memilih metode yang sesuai dengan tujuan penelitian."
           },
           {
-            "kanji": "レポートには、<ruby>実験<rt>じっけん</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>と<ruby>結果<rt>けっか</rt></ruby>を<ruby>記述<rt>きじゅつ</rt></ruby>します。",
-            "translation": "Dalam laporan, tuliskan metode dan hasil eksperimen."
+            "kanji": "レポートには、<ruby>研究<rt>けんきゅう</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>と<ruby>結果<rt>けっか</rt></ruby>を<ruby>記述<rt>きじゅつ</rt></ruby>します。",
+            "translation": "Dalam laporan, tuliskan metode dan hasil penelitian."
           },
           {
-            "kanji": "<ruby>集<rt>あつ</rt></ruby>めた<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>一つ<rt>ひとつ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>にまとめます。",
-            "translation": "Kami merangkum informasi yang terkumpul ke dalam satu dokumen."
+            "kanji": "<ruby>集<rt>あつ</rt></ruby>めた<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>一<rt>ひと</rt></ruby>つの<ruby>報告書<rt>ほうこくしょ</rt></ruby>にまとめます。",
+            "translation": "Kami merangkum informasi yang terkumpul ke dalam satu laporan."
           },
           {
-            "kanji": "<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>の<ruby>意味<rt>いみ</rt></ruby>を、<ruby>辞書<rt>じしょ</rt></ruby>で<ruby>調<rt>しら</rt></ruby>べることができます。",
-            "translation": "Kita dapat mencari arti kata yang diperlukan di kamus."
+            "kanji": "<ruby>仮説<rt>かせつ</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しいかどうか、<ruby>集<rt>あつ</rt></ruby>めたデータを<ruby>使<rt>つか</rt></ruby>って<ruby>検証<rt>けんしょう</rt></ruby>するします。",
+            "translation": "Kami menguji apakah hipotesis tersebut benar dengan menggunakan data yang terkumpul."
           },
           {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>が、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>生活<rt>せいかつ</rt></ruby>にどんな<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えるか<ruby>考<rt>かんが</rt></ruby>えます。",
-            "translation": "Kami memikirkan dampak seperti apa yang diberikan teknologi baru terhadap kehidupan kita."
+            "kanji": "<ruby>結果<rt>けっか</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>した<ruby>要因<rt>よういん</rt></ruby>を、<ruby>一<rt>ひと</rt></ruby>つずつ<ruby>確認<rt>かくにん</rt></ruby>します。",
+            "translation": "Kami memeriksa satu per satu faktor yang memengaruhi hasil."
           }
         ],
         "usageNotes": [
           {
-            "title": "手順 dan 方法",
-            "text": "手順（てじゅん）menekankan urutan langkah yang harus dilakukan. 方法（ほうほう）lebih umum dan berarti cara atau metode."
+            "title": "手法 dan 方法",
+            "text": "手法（しゅほう）menekankan teknik atau pendekatan khusus yang digunakan untuk mencapai tujuan. 方法（ほうほう）lebih umum dan berarti cara atau metode."
           },
           {
             "title": "記述 dan まとめる",
-            "text": "記述（きじゅつ）berfokus pada penjelasan tertulis. まとめる berfokus pada menyusun beberapa informasi menjadi ringkasan atau satu kesatuan."
+            "text": "記述（きじゅつ）berfokus pada penjelasan tertulis. まとめる berfokus pada penyusunan beberapa informasi menjadi ringkasan atau satu kesatuan."
           },
           {
-            "title": "影響",
-            "text": "影響（えいきょう）sering dipakai dengan pola 影響（えいきょう／pengaruh; dampak）を与える（あたえる／memberikan; menimbulkan） (memberikan pengaruh) atau 影響（えいきょう／pengaruh; dampak）を受ける（うける／menerima; mengalami） (menerima dampak)."
+            "title": "検証する dan 要因",
+            "text": "検証する（けんしょうする）berarti menguji atau memeriksa kebenaran suatu dugaan dengan bukti atau data. 要因（よういん）adalah faktor yang ikut menyebabkan atau memengaruhi suatu hasil."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan urutan langkah pekerjaan",
-            "formula": "作業（さぎょう／pekerjaan atau proses） の + 手順（てじゅん／urutan langkah）。",
-            "explanation": "の menghubungkan dua kata benda. 作業（さぎょう／pekerjaan atau proses） menerangkan kegiatan, sedangkan 手順（てじゅん／urutan langkah） menyebut urutan yang harus diikuti.",
-            "sourcePhrase": "作業の手順"
+            "title": "Menyatakan metode penelitian",
+            "formula": "研究（けんきゅう／penelitian）の + 手法（しゅほう／metode atau pendekatan）。",
+            "explanation": "の menghubungkan dua kata benda. 研究（けんきゅう／penelitian） menerangkan bidang kegiatannya, sedangkan 手法（しゅほう／metode atau pendekatan） menyebut cara khusus yang digunakan.",
+            "sourcePhrase": "研究の手法"
           }
         ]
       },
       {
-        "title": "Pengembangan dan penerapan teknologi",
-        "explanation": "Kosakata ini digunakan ketika hasil penelitian dikembangkan menjadi sesuatu yang dapat digunakan. 開発する（かいはつする／mengembangkan） berarti mengembangkan, 実用化する（じつようかする／menerapkan menjadi sesuatu yang dapat digunakan secara praktis） berarti membuat hasil pengembangan dapat digunakan secara praktis, 導入する（どうにゅうする／memperkenalkan; menerapkan atau memasukkan sistem baru） berarti mulai menggunakan sistem atau metode baru, 応用する（おうようする／menerapkan; mengaplikasikan） berarti menerapkan pengetahuan pada bidang lain, dan 改良する（かいりょうする／memperbaiki; menyempurnakan） berarti memperbaiki agar kualitas atau fungsinya meningkat.",
+        "title": "Pengembangan dan penerapan hasil penelitian",
+        "explanation": "Kosakata ini digunakan ketika hasil penelitian dikembangkan menjadi sesuatu yang dapat digunakan. 開発する（かいはつする／mengembangkan） berarti mengembangkan produk, sistem, atau metode. 実用化する（じつようかする／membuat hasil pengembangan dapat digunakan secara praktis） berarti membawa hasil pengembangan ke tahap penggunaan nyata. 導入する（どうにゅうする／memperkenalkan atau menerapkan sistem baru） berarti mulai menggunakan sistem atau metode baru, 応用する（おうようする／menerapkan atau mengaplikasikan） berarti menggunakan pengetahuan pada bidang lain, dan 改良する（かいりょうする／memperbaiki atau menyempurnakan） berarti meningkatkan mutu atau fungsi.",
         "focusWords": [
           "実用化する",
           "開発する",
@@ -21796,11 +21800,11 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>で<ruby>開発<rt>かいはつ</rt></ruby>した<ruby>技術<rt>ぎじゅつ</rt></ruby>を、<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>実用化<rt>じつようか</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
-            "translation": "Teknologi yang dikembangkan di universitas rencananya akan diterapkan di pabrik."
+            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>で<ruby>開発<rt>かいはつ</rt></ruby>したシステムを、<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>実用化<rt>じつようか</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+            "translation": "Sistem yang dikembangkan di universitas rencananya akan diterapkan secara praktis di pabrik."
           },
           {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しいシステムを<ruby>導入<rt>どうにゅう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>使い方<rt>つかいかた</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>します。",
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しいシステムを<ruby>導入<rt>どうにゅう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>します。",
             "translation": "Sebelum menerapkan sistem baru, kami akan menjelaskan cara penggunaannya."
           },
           {
