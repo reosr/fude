@@ -21849,14 +21849,14 @@
     "bab": 28,
     "level": "N3",
     "title": "Kosakata N3 20: Lingkungan, Energi, dan Bencana Alam",
-    "tips": "Bab ini membahas pencemaran, penghematan sumber daya, perubahan iklim, bencana alam, evakuasi, serta pembangkit listrik. Perhatikan perbedaan <b>廃棄物</b> (limbah), <b>ごみ</b> (sampah sehari-hari), <b>復旧する</b> (memulihkan fungsi/fasilitas), dan <b>復興する</b> (membangun kembali kehidupan masyarakat). Kata kerja baru seperti <b>避難する</b>, <b>節電する</b>, <b>分別する</b>, dan <b>回収する</b> juga dimasukkan.",
+    "tips": "Bab ini membahas pencemaran dan kerusakan lingkungan, penghematan sumber daya, perubahan iklim, bencana alam, pemulihan wilayah, serta energi. Perhatikan perbedaan <b>環境破壊</b> (kerusakan lingkungan), <b>大気汚染</b> (pencemaran udara), dan <b>水質汚染</b> (pencemaran air). Dalam konteks bencana, <b>復旧する</b> berarti memulihkan fungsi fasilitas, sedangkan <b>復興する</b> berarti membangun kembali kehidupan dan kegiatan masyarakat. <b>省エネルギー</b> adalah upaya mengurangi penggunaan energi, sedangkan <b>再生可能エネルギー</b> merujuk pada energi dari sumber yang dapat diperbarui.",
     "grammar": [],
     "vocab": [
       {
-        "kanji": "汚染",
-        "kana": "おせん",
-        "romaji": "osen",
-        "meaning": "pencemaran; polusi"
+        "kanji": "環境破壊",
+        "kana": "かんきょうはかい",
+        "romaji": "kankyou hakai",
+        "meaning": "kerusakan lingkungan"
       },
       {
         "kanji": "大気汚染",
@@ -21877,10 +21877,10 @@
         "meaning": "limbah; bahan buangan"
       },
       {
-        "kanji": "ごみ",
-        "kana": "ごみ",
-        "romaji": "gomi",
-        "meaning": "sampah"
+        "kanji": "生態系",
+        "kana": "せいたいけい",
+        "romaji": "seitai kei",
+        "meaning": "ekosistem"
       },
       {
         "kanji": "再利用",
@@ -21889,10 +21889,10 @@
         "meaning": "penggunaan kembali; pemanfaatan ulang"
       },
       {
-        "kanji": "節約",
-        "kana": "せつやく",
-        "romaji": "setsuyaku",
-        "meaning": "penghematan"
+        "kanji": "省エネルギー",
+        "kana": "しょうエネルギー",
+        "romaji": "shou enerugii",
+        "meaning": "penghematan energi"
       },
       {
         "kanji": "二酸化炭素",
@@ -21905,12 +21905,6 @@
         "kana": "はいしゅつりょう",
         "romaji": "haishutsuryou",
         "meaning": "jumlah emisi; volume yang dikeluarkan"
-      },
-      {
-        "kanji": "温暖化",
-        "kana": "おんだんか",
-        "romaji": "ondanka",
-        "meaning": "pemanasan; peningkatan suhu"
       },
       {
         "kanji": "地球温暖化",
@@ -21931,10 +21925,10 @@
         "meaning": "banjir"
       },
       {
-        "kanji": "津波",
-        "kana": "つなみ",
-        "romaji": "tsunami",
-        "meaning": "tsunami"
+        "kanji": "土砂崩れ",
+        "kana": "どしゃくずれ",
+        "romaji": "doshakuzure",
+        "meaning": "tanah longsor"
       },
       {
         "kanji": "火山",
@@ -21949,10 +21943,10 @@
         "meaning": "letusan gunung berapi"
       },
       {
-        "kanji": "避難する",
-        "kana": "ひなんする",
-        "romaji": "hinan suru",
-        "meaning": "mengungsi; menyelamatkan diri ke tempat aman"
+        "kanji": "被災者",
+        "kana": "ひさいしゃ",
+        "romaji": "hisaisha",
+        "meaning": "orang yang terdampak bencana; korban bencana"
       },
       {
         "kanji": "避難所",
@@ -21970,7 +21964,7 @@
         "kanji": "復旧する",
         "kana": "ふっきゅうする",
         "romaji": "fukkyuu suru",
-        "meaning": "memulihkan; mengembalikan ke keadaan semula"
+        "meaning": "memulihkan; mengembalikan fungsi atau kondisi"
       },
       {
         "kanji": "復興する",
@@ -21982,7 +21976,7 @@
         "kanji": "発電",
         "kana": "はつでん",
         "romaji": "hatsuden",
-        "meaning": "pembangkit listrik; produksi listrik"
+        "meaning": "pembangkitan listrik; produksi listrik"
       },
       {
         "kanji": "電力",
@@ -22003,16 +21997,10 @@
         "meaning": "tenaga angin"
       },
       {
-        "kanji": "発電所",
-        "kana": "はつでんしょ",
-        "romaji": "hatsudensho",
-        "meaning": "pembangkit listrik"
-      },
-      {
-        "kanji": "原子力",
-        "kana": "げんしりょく",
-        "romaji": "genshiryoku",
-        "meaning": "tenaga nuklir"
+        "kanji": "再生可能エネルギー",
+        "kana": "さいせいかのうエネルギー",
+        "romaji": "saisei kanou enerugii",
+        "meaning": "energi terbarukan"
       },
       {
         "kanji": "節電する",
@@ -22030,92 +22018,103 @@
         "kanji": "回収する",
         "kana": "かいしゅうする",
         "romaji": "kaishuu suru",
-        "meaning": "mengumpulkan kembali; mengambil untuk didaur ulang"
+        "meaning": "mengumpulkan kembali"
+      },
+      {
+        "kanji": "節水する",
+        "kana": "せっすいする",
+        "romaji": "sessui suru",
+        "meaning": "menghemat penggunaan air"
+      },
+      {
+        "kanji": "再資源化する",
+        "kana": "さいしげんかする",
+        "romaji": "saishigenka suru",
+        "meaning": "mengolah kembali menjadi sumber daya"
       }
     ],
     "vocabLessons": [
       {
-        "title": "Pencemaran dan limbah",
-        "explanation": "Kelompok ini membahas masalah pencemaran lingkungan dan bahan buangan. 汚染（おせん／pencemaran; polusi） berarti pencemaran secara umum. 大気汚染（たいきおせん／pencemaran udara） secara khusus adalah pencemaran udara, sedangkan 水質汚染（すいしつおせん／pencemaran kualitas air） berkaitan dengan penurunan kualitas air. 廃棄物（はいきぶつ／limbah; bahan buangan） berarti limbah atau bahan buangan, sementara ごみ adalah sampah dalam penggunaan sehari-hari.",
+        "title": "Pencemaran, limbah, dan ekosistem",
+        "explanation": "Kelompok ini membahas kerusakan lingkungan serta pencemaran udara dan air. 環境破壊（かんきょうはかい／kerusakan lingkungan） berarti perubahan atau kerusakan lingkungan yang mengganggu keseimbangannya. 大気汚染（たいきおせん／pencemaran udara） secara khusus berkaitan dengan kualitas udara, sedangkan 水質汚染（すいしつおせん／pencemaran kualitas air） berkaitan dengan menurunnya mutu air. 廃棄物（はいきぶつ／limbah atau bahan buangan） adalah bahan yang dibuang setelah tidak digunakan, sementara 生態系（せいたいけい／ekosistem） adalah hubungan antara makhluk hidup dan lingkungan tempat mereka hidup.",
         "focusWords": [
-          "汚染",
+          "環境破壊",
           "大気汚染",
           "水質汚染",
           "廃棄物",
-          "ごみ"
+          "生態系"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>環境汚染<rt>かんきょうおせん</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐ",
-            "meaning": "mencegah pencemaran lingkungan"
+            "phrase": "<ruby>環境破壊<rt>かんきょうはかい</rt></ruby>が<ruby>進<rt>すす</rt></ruby>む",
+            "meaning": "kerusakan lingkungan semakin meluas"
           },
           {
-            "phrase": "<ruby>大気汚染<rt>たいきおせん</rt></ruby>が<ruby>進<rt>すす</rt></ruby>む",
-            "meaning": "pencemaran udara semakin parah"
+            "phrase": "<ruby>大気汚染<rt>たいきおせん</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らす",
+            "meaning": "mengurangi pencemaran udara"
           },
           {
-            "phrase": "<ruby>水質汚染<rt>すいしつおせん</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>",
-            "meaning": "penyebab pencemaran kualitas air"
+            "phrase": "<ruby>水質汚染<rt>すいしつおせん</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐ",
+            "meaning": "mencegah pencemaran kualitas air"
           },
           {
-            "phrase": "<ruby>廃棄物<rt>はいきぶつ</rt></ruby>を<ruby>処理<rt>しょり</rt></ruby>する",
-            "meaning": "mengolah limbah"
+            "phrase": "<ruby>廃棄物<rt>はいきぶつ</rt></ruby>を<ruby>適切<rt>てきせつ</rt></ruby>に<ruby>処理<rt>しょり</rt></ruby>する",
+            "meaning": "mengolah limbah dengan tepat"
           },
           {
-            "phrase": "ごみを<ruby>捨<rt>す</rt></ruby>てる",
-            "meaning": "membuang sampah"
+            "phrase": "<ruby>生態系<rt>せいたいけい</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
+            "meaning": "melindungi ekosistem"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>工場<rt>こうじょう</rt></ruby>から<ruby>出<rt>だ</rt></ruby>る<ruby>廃棄物<rt>はいきぶつ</rt></ruby>を、<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>処理<rt>しょり</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>があります。",
-            "translation": "Limbah yang dihasilkan pabrik perlu diolah dengan aman."
+            "kanji": "<ruby>開発<rt>かいはつ</rt></ruby>が<ruby>進<rt>すす</rt></ruby>むと、<ruby>環境破壊<rt>かんきょうはかい</rt></ruby>が<ruby>問題<rt>もんだい</rt></ruby>になることがあります。",
+            "translation": "Ketika pembangunan terus berlangsung, kerusakan lingkungan dapat menjadi masalah."
           },
           {
-            "kanji": "<ruby>大気汚染<rt>たいきおせん</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐために、<ruby>車<rt>くるま</rt></ruby>の<ruby>利用<rt>りよう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らしています。",
-            "translation": "Untuk mencegah pencemaran udara, penggunaan mobil sedang dikurangi."
+            "kanji": "<ruby>大気汚染<rt>たいきおせん</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らすために、<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>排出<rt>はいしゅつ</rt></ruby>ガスを<ruby>管理<rt>かんり</rt></ruby>しています。",
+            "translation": "Untuk mengurangi pencemaran udara, gas buangan pabrik dikelola."
           },
           {
-            "kanji": "<ruby>汚染<rt>おせん</rt></ruby>された<ruby>水<rt>みず</rt></ruby>が、<ruby>近<rt>ちか</rt></ruby>くの<ruby>川<rt>かわ</rt></ruby>に<ruby>流<rt>なが</rt></ruby>れ<ruby>込<rt>こ</rt></ruby>んでいます。",
-            "translation": "Air yang tercemar sedang mengalir ke sungai di dekat sini."
+            "kanji": "<ruby>水質汚染<rt>すいしつおせん</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐため、<ruby>川<rt>かわ</rt></ruby>に<ruby>薬品<rt>やくひん</rt></ruby>を<ruby>流<rt>なが</rt></ruby>してはいけません。",
+            "translation": "Untuk mencegah pencemaran air, bahan kimia tidak boleh dialirkan ke sungai."
           },
           {
-            "kanji": "<ruby>水質汚染<rt>すいしつおせん</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べるために、<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
-            "translation": "Kami memeriksa air sungai untuk mencari penyebab pencemaran kualitas air."
+            "kanji": "<ruby>工場<rt>こうじょう</rt></ruby>から<ruby>出<rt>で</rt></ruby>る<ruby>廃棄物<rt>はいきぶつ</rt></ruby>は、<ruby>法律<rt>ほうりつ</rt></ruby>に<ruby>従<rt>したが</rt></ruby>って<ruby>処理<rt>しょり</rt></ruby>されます。",
+            "translation": "Limbah yang dihasilkan pabrik diolah sesuai dengan hukum."
           },
           {
-            "kanji": "ごみを<ruby>決<rt>き</rt></ruby>められた<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>出<rt>だ</rt></ruby>すことが<ruby>大切<rt>たいせつ</rt></ruby>です。",
-            "translation": "Penting untuk membuang sampah di tempat yang telah ditentukan."
+            "kanji": "<ruby>森林<rt>しんりん</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ると、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>生態系<rt>せいたいけい</rt></ruby>のバランスが<ruby>崩<rt>くず</rt></ruby>れることがあります。",
+            "translation": "Ketika hutan berkurang, keseimbangan ekosistem setempat dapat terganggu."
           }
         ],
         "usageNotes": [
           {
-            "title": "汚染 dan 大気汚染",
-            "text": "汚染（おせん）adalah istilah umum untuk pencemaran. 大気汚染（たいきおせん）secara khusus berarti pencemaran udara."
+            "title": "環境破壊 dan 汚染",
+            "text": "環境破壊（かんきょうはかい）berarti kerusakan lingkungan secara luas, misalnya kerusakan hutan atau habitat. 汚染（おせん） berarti pencemaran oleh zat atau bahan yang menurunkan kualitas lingkungan."
           },
           {
-            "title": "廃棄物 dan ごみ",
-            "text": "廃棄物（はいきぶつ）lebih formal dan sering dipakai dalam konteks industri atau pengelolaan limbah. ごみ lebih umum untuk sampah sehari-hari."
+            "title": "廃棄物 dan 生態系",
+            "text": "廃棄物（はいきぶつ）merujuk pada bahan buangan atau limbah. 生態系（せいたいけい）adalah keseluruhan hubungan antara makhluk hidup dan lingkungan tempat mereka hidup."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Mencegah pencemaran lingkungan",
-            "formula": "[Pemerintah/lembaga/masyarakat] は + 環境汚染（かんきょうおせん／pencemaran lingkungan）を + 防ぐ（ふせぐ／mencegah）。",
-            "explanation": "は memperkenalkan pihak yang melakukan pencegahan. を menandai pencemaran yang dicegah. 防ぐ（ふせぐ／mencegah atau menghalangi） digunakan untuk mencegah pencemaran, kecelakaan, dan masalah lainnya.",
-            "sourcePhrase": "環境汚染を防ぐ"
+            "title": "Menyatakan kerusakan lingkungan",
+            "formula": "[Penyebab] によって + 環境破壊（かんきょうはかい／kerusakan lingkungan）が + 進む（すすむ／berlangsung atau meluas）。",
+            "explanation": "によって menunjukkan penyebab. 環境破壊（かんきょうはかい／kerusakan lingkungan） menjadi subjek yang mengalami perkembangan, sedangkan 進む（すすむ／berlangsung atau meluas） menyatakan bahwa keadaan tersebut terus terjadi.",
+            "sourcePhrase": "環境破壊が進む"
           }
         ]
       },
       {
-        "title": "Penghematan sumber daya dan pemanasan global",
-        "explanation": "Kelompok ini membahas cara mengurangi penggunaan sumber daya dan dampaknya terhadap iklim. 再利用（さいりよう／penggunaan kembali; pemanfaatan ulang） berarti memakai kembali barang atau bahan. 節約（せつやく／penghematan） adalah penghematan, sedangkan 二酸化炭素（にさんかたんそ／karbon dioksida） dan 排出量（はいしゅつりょう／jumlah emisi; volume yang dikeluarkan） sering muncul saat membicarakan emisi. 温暖化（おんだんか／pemanasan; peningkatan suhu） berarti pemanasan, dan 地球温暖化（ちきゅうおんだんか／pemanasan global） secara khusus merujuk pada pemanasan global.",
+        "title": "Penghematan sumber daya dan perubahan iklim",
+        "explanation": "Kelompok ini membahas pemanfaatan ulang sumber daya dan pengurangan penggunaan energi. 再利用（さいりよう／penggunaan kembali） berarti memakai kembali barang atau bahan yang masih dapat digunakan. 省エネルギー（しょうエネルギー／penghematan energi） berarti upaya mengurangi konsumsi energi. 二酸化炭素（にさんかたんそ／karbon dioksida） adalah gas yang dihasilkan antara lain dari pembakaran bahan bakar, sedangkan 排出量（はいしゅつりょう／jumlah emisi atau volume yang dikeluarkan） menunjukkan banyaknya zat yang dilepaskan ke lingkungan. 地球温暖化（ちきゅうおんだんか／pemanasan global） merujuk pada peningkatan suhu rata-rata bumi dalam jangka panjang.",
         "focusWords": [
           "再利用",
-          "節約",
+          "省エネルギー",
           "二酸化炭素",
           "排出量",
-          "温暖化",
           "地球温暖化"
         ],
         "collocations": [
@@ -22124,16 +22123,16 @@
             "meaning": "menggunakan kembali sumber daya"
           },
           {
-            "phrase": "<ruby>電気<rt>でんき</rt></ruby>を<ruby>節約<rt>せつやく</rt></ruby>する",
-            "meaning": "menghemat listrik"
+            "phrase": "<ruby>省<rt>しょう</rt></ruby>エネルギーに<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>む",
+            "meaning": "mengupayakan penghematan energi"
           },
           {
-            "phrase": "<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らす",
-            "meaning": "mengurangi karbon dioksida"
+            "phrase": "<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>の<ruby>排出量<rt>はいしゅつりょう</rt></ruby>",
+            "meaning": "jumlah emisi karbon dioksida"
           },
           {
-            "phrase": "<ruby>排出量<rt>はいしゅつりょう</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べる",
-            "meaning": "memeriksa jumlah emisi"
+            "phrase": "<ruby>排出量<rt>はいしゅつりょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らす",
+            "meaning": "mengurangi jumlah emisi"
           },
           {
             "phrase": "<ruby>地球温暖化<rt>ちきゅうおんだんか</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐ",
@@ -22146,48 +22145,48 @@
             "translation": "Jika barang yang sudah tidak digunakan dipakai kembali, jumlah sampah dapat dikurangi."
           },
           {
-            "kanji": "<ruby>電気<rt>でんき</rt></ruby>や<ruby>水<rt>みず</rt></ruby>を<ruby>節約<rt>せつやく</rt></ruby>することは、<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>取り組み<rt>とりくみ</rt></ruby>の<ruby>一つ<rt>ひとつ</rt></ruby>です。",
-            "translation": "Menghemat listrik dan air merupakan salah satu upaya yang penting."
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>では、<ruby>照明<rt>しょうめい</rt></ruby>や<ruby>冷暖房<rt>れいだんぼう</rt></ruby>を<ruby>工夫<rt>くふう</rt></ruby>して<ruby>省<rt>しょう</rt></ruby>エネルギーに<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>んでいます。",
+            "translation": "Di perusahaan, penghematan energi diupayakan dengan mengatur penggunaan lampu serta pendingin dan pemanas ruangan."
           },
           {
             "kanji": "<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>の<ruby>排出量<rt>はいしゅつりょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らすために、<ruby>車<rt>くるま</rt></ruby>の<ruby>利用<rt>りよう</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>しています。",
-            "translation": "Penggunaan mobil sedang ditinjau kembali untuk mengurangi jumlah emisi karbon dioksida."
+            "translation": "Penggunaan mobil sedang ditinjau kembali untuk mengurangi emisi karbon dioksida."
           },
           {
-            "kanji": "<ruby>地球温暖化<rt>ちきゅうおんだんか</rt></ruby>が<ruby>進<rt>すす</rt></ruby>むと、<ruby>気温<rt>きおん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなると<ruby>言<rt>い</rt></ruby>われています。",
-            "translation": "Dikatakan bahwa suhu udara akan meningkat seiring berlanjutnya pemanasan global."
+            "kanji": "<ruby>国<rt>くに</rt></ruby>によって、<ruby>温室効果<rt>おんしつこうか</rt></ruby>ガスの<ruby>排出量<rt>はいしゅつりょう</rt></ruby>の<ruby>調<rt>しら</rt></ruby>べ<ruby>方<rt>かた</rt></ruby>が<ruby>異<rt>こと</rt></ruby>なります。",
+            "translation": "Cara mengukur jumlah emisi gas rumah kaca berbeda-beda menurut negara."
           },
           {
-            "kanji": "<ruby>温暖化<rt>おんだんか</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>も<ruby>変<rt>か</rt></ruby>わってきました。",
-            "translation": "Akibat pemanasan, suhu pada musim dingin juga mulai berubah."
+            "kanji": "<ruby>地球温暖化<rt>ちきゅうおんだんか</rt></ruby>が<ruby>進<rt>すす</rt></ruby>むと、<ruby>海面<rt>かいめん</rt></ruby>の<ruby>高<rt>たか</rt></ruby>さにも<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ると<ruby>考<rt>かんが</rt></ruby>えられています。",
+            "translation": "Diperkirakan bahwa pemanasan global juga berdampak pada ketinggian permukaan laut."
           }
         ],
         "usageNotes": [
           {
-            "title": "再利用",
-            "text": "再利用（さいりよう）berarti menggunakan kembali barang atau bahan, sehingga tidak langsung dibuang setelah satu kali digunakan."
+            "title": "再利用 dan 省エネルギー",
+            "text": "再利用（さいりよう）berarti menggunakan kembali barang atau bahan. 省エネルギー（しょうエネルギー）berfokus pada pengurangan konsumsi energi, misalnya listrik atau bahan bakar."
           },
           {
-            "title": "温暖化 dan 地球温暖化",
-            "text": "温暖化（おんだんか）berarti proses pemanasan secara umum. 地球温暖化（ちきゅうおんだんか）secara khusus berarti peningkatan suhu rata-rata bumi."
+            "title": "二酸化炭素 dan 排出量",
+            "text": "二酸化炭素（にさんかたんそ）adalah nama gasnya, sedangkan 排出量（はいしゅつりょう）menunjukkan jumlah zat yang dikeluarkan ke lingkungan."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menggunakan kembali sumber daya",
-            "formula": "[Pelaku/masyarakat] は + 資源（しげん／sumber daya）を + 再利用する（さいりようする／menggunakan kembali）。",
-            "explanation": "は memperkenalkan pihak yang melakukan tindakan. を menandai sumber daya yang digunakan kembali. 再利用する（さいりようする／menggunakan kembali） berarti memanfaatkan lagi barang atau bahan yang masih dapat digunakan.",
-            "sourcePhrase": "資源を再利用する"
+            "title": "Menyatakan jumlah emisi suatu zat",
+            "formula": "[Zat] の + 排出量（はいしゅつりょう／jumlah emisi）を + 減らす（へらす／mengurangi）。",
+            "explanation": "の menghubungkan nama zat dengan jumlah emisinya. を menandai jumlah emisi yang dikurangi. 減らす（へらす／mengurangi） adalah kata kerja transitif yang menunjukkan tindakan mengurangi sesuatu.",
+            "sourcePhrase": "二酸化炭素の排出量を減らす"
           }
         ]
       },
       {
         "title": "Cuaca ekstrem dan bencana alam",
-        "explanation": "Kosakata ini digunakan untuk menjelaskan kondisi cuaca yang tidak biasa dan bencana alam. 異常気象（いじょうきしょう／cuaca ekstrem; fenomena cuaca tidak normal） adalah fenomena cuaca yang menyimpang dari keadaan normal. 洪水（こうずい／banjir） berarti banjir, 津波（つなみ／tsunami） adalah tsunami, 火山（かざん／gunung berapi） adalah gunung berapi, dan 噴火（ふんか／letusan gunung berapi） berarti letusan gunung berapi.",
+        "explanation": "Kosakata ini digunakan untuk membicarakan kondisi cuaca yang tidak biasa dan beberapa jenis bencana alam. 異常気象（いじょうきしょう／cuaca ekstrem atau fenomena cuaca tidak normal） adalah kondisi cuaca yang menyimpang dari pola biasanya. 洪水（こうずい／banjir） adalah meluapnya air hingga menggenangi wilayah. 土砂崩れ（どしゃくずれ／tanah longsor） adalah runtuhnya tanah atau material di lereng. 火山（かざん／gunung berapi） adalah gunung yang dapat mengeluarkan material dari dalam bumi, sedangkan 噴火（ふんか／letusan gunung berapi） adalah peristiwa keluarnya material tersebut.",
         "focusWords": [
           "異常気象",
           "洪水",
-          "津波",
+          "土砂崩れ",
           "火山",
           "噴火"
         ],
@@ -22201,21 +22200,21 @@
             "meaning": "banjir terjadi"
           },
           {
-            "phrase": "<ruby>津波<rt>つなみ</rt></ruby>に<ruby>備<rt>そな</rt></ruby>える",
-            "meaning": "bersiap menghadapi tsunami"
+            "phrase": "<ruby>大雨<rt>おおあめ</rt></ruby>で<ruby>土砂崩<rt>どしゃくず</rt></ruby>れが<ruby>起<rt>お</rt></ruby>きる",
+            "meaning": "tanah longsor terjadi akibat hujan deras"
           },
           {
-            "phrase": "<ruby>火山<rt>かざん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>く",
-            "meaning": "dekat gunung berapi"
+            "phrase": "<ruby>火山<rt>かざん</rt></ruby>の<ruby>活動<rt>かつどう</rt></ruby>",
+            "meaning": "aktivitas gunung berapi"
           },
           {
-            "phrase": "<ruby>火山<rt>かざん</rt></ruby>が<ruby>噴火<rt>ふんか</rt></ruby>する",
+            "phrase": "<ruby>火山<rt>かざん</rt></ruby>が<ruby>噴火<rt>ふんか</rt></ruby>",
             "meaning": "gunung berapi meletus"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>異常気象<rt>いじょうきしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>き、<ruby>農作物<rt>のうさくぶつ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>だ</rt></ruby>ています。",
+            "kanji": "<ruby>異常気象<rt>いじょうきしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>き、<ruby>農作物<rt>のうさくぶつ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。",
             "translation": "Cuaca ekstrem terus berlangsung dan memberikan dampak besar terhadap hasil pertanian."
           },
           {
@@ -22223,16 +22222,16 @@
             "translation": "Akibat hujan deras, banjir terjadi di sebagian wilayah kota."
           },
           {
-            "kanji": "<ruby>海<rt>うみ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くでは、<ruby>津波<rt>つなみ</rt></ruby>に<ruby>備<rt>そな</rt></ruby>えて<ruby>避難<rt>ひなん</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
-            "translation": "Di dekat laut, cara evakuasi diperiksa sebagai persiapan menghadapi tsunami."
+            "kanji": "<ruby>長<rt>なが</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、<ruby>山<rt>やま</rt></ruby>の<ruby>斜面<rt>しゃめん</rt></ruby>で<ruby>土砂崩<rt>どしゃくず</rt></ruby>れが<ruby>起<rt>お</rt></ruby>きました。",
+            "translation": "Setelah hujan yang berlangsung lama, tanah longsor terjadi di lereng gunung."
           },
           {
-            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>には<ruby>火山<rt>かざん</rt></ruby>があり、ときどき<ruby>噴火<rt>ふんか</rt></ruby>します。",
-            "translation": "Di daerah ini terdapat gunung berapi yang sesekali meletus."
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>には<ruby>火山<rt>かざん</rt></ruby>があり、ときどき<ruby>活動<rt>かつどう</rt></ruby>が<ruby>活発<rt>かっぱつ</rt></ruby>になります。",
+            "translation": "Di daerah ini terdapat gunung berapi yang aktivitasnya terkadang meningkat."
           },
           {
-            "kanji": "<ruby>火山<rt>かざん</rt></ruby>が<ruby>噴火<rt>ふんか</rt></ruby>した<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>へ<ruby>移動<rt>いどう</rt></ruby>してください。",
-            "translation": "Jika gunung berapi meletus, silakan berpindah ke tempat yang aman."
+            "kanji": "<ruby>火山<rt>かざん</rt></ruby>が<ruby>噴火<rt>ふんか</rt></ruby>した<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>自治体<rt>じちたい</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "translation": "Jika gunung berapi meletus, periksalah informasi dari pemerintah daerah."
           }
         ],
         "usageNotes": [
@@ -22247,18 +22246,18 @@
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan cuaca ekstrem terus berlangsung",
-            "formula": "異常気象（いじょうきしょう／cuaca tidak normal atau ekstrem）が + 続く（つづく／berlanjut）。",
-            "explanation": "が menandai fenomena cuaca yang berlangsung terus. 続く（つづく／berlanjut） adalah kata kerja intransitif yang menyatakan keadaan atau peristiwa tidak segera berakhir.",
-            "sourcePhrase": "異常気象が続く"
+            "title": "Menyatakan bencana terjadi",
+            "formula": "[Peristiwa] が + 発生する（はっせいする／terjadi atau muncul）。",
+            "explanation": "が menandai peristiwa yang terjadi. 発生する（はっせいする／terjadi atau muncul） digunakan untuk menyatakan munculnya suatu kejadian, termasuk 洪水（こうずい／banjir） atau bencana lainnya.",
+            "sourcePhrase": "洪水が発生する"
           }
         ]
       },
       {
-        "title": "Evakuasi dan pemulihan setelah bencana",
-        "explanation": "Kelompok ini berisi kosakata yang sering digunakan dalam pemberitahuan bencana dan berita pemulihan wilayah. 避難する（ひなんする／mengungsi; menyelamatkan diri ke tempat aman） berarti mengungsi ke tempat aman, 避難所（ひなんじょ／tempat pengungsian） adalah tempat pengungsian, dan 救援（きゅうえん／bantuan; pertolongan darurat） berarti bantuan darurat. 復旧する（ふっきゅうする／memulihkan; mengembalikan ke keadaan semula） berfokus pada pemulihan fasilitas atau keadaan agar kembali berfungsi, sedangkan 復興する（ふっこうする／membangun kembali; memulihkan kehidupan masyarakat） lebih luas, yaitu membangun kembali kehidupan dan kegiatan masyarakat.",
+        "title": "Korban bencana, bantuan, dan pemulihan",
+        "explanation": "Kelompok ini berisi kosakata yang sering digunakan dalam berita dan pemberitahuan pemulihan setelah bencana. 被災者（ひさいしゃ／orang yang terdampak bencana atau korban bencana） adalah orang yang mengalami dampak bencana. 避難所（ひなんじょ／tempat pengungsian） adalah fasilitas untuk berlindung sementara. 救援（きゅうえん／bantuan atau pertolongan darurat） berarti bantuan bagi orang yang terdampak. 復旧する（ふっきゅうする／memulihkan fungsi atau kondisi） berfokus pada fasilitas agar dapat digunakan kembali, sedangkan 復興する（ふっこうする／membangun kembali kehidupan masyarakat） mencakup pemulihan wilayah dan kegiatan masyarakat dalam jangka lebih panjang.",
         "focusWords": [
-          "避難する",
+          "被災者",
           "避難所",
           "救援",
           "復旧する",
@@ -22266,15 +22265,15 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>へ<ruby>避難<rt>ひなん</rt></ruby>する",
-            "meaning": "mengungsi ke tempat aman"
+            "phrase": "<ruby>被災者<rt>ひさいしゃ</rt></ruby>を<ruby>支援<rt>しえん</rt></ruby>する",
+            "meaning": "memberikan dukungan kepada korban bencana"
           },
           {
             "phrase": "<ruby>避難所<rt>ひなんじょ</rt></ruby>を<ruby>開設<rt>かいせつ</rt></ruby>する",
             "meaning": "membuka tempat pengungsian"
           },
           {
-            "phrase": "<ruby>救援物資<rt>きゅうえんぶっし</rt></ruby>を<ruby>送<rt>おく</rt></ruby>る",
+            "phrase": "<ruby>救援<rt>きゅうえん</rt></ruby><ruby>物資<rt>ぶっし</rt></ruby>を<ruby>送<rt>おく</rt></ruby>る",
             "meaning": "mengirim bantuan darurat"
           },
           {
@@ -22282,49 +22281,45 @@
             "meaning": "memulihkan jalan"
           },
           {
-            "phrase": "<ruby>地域<rt>ちいき</rt></ruby>の<ruby>復興<rt>ふっこう</rt></ruby>を<ruby>進<rt>すす</rt></ruby>める",
+            "phrase": "<ruby>地域<rt>ちいき</rt></ruby>の<ruby>復興<rt>ふっこう</rt></ruby>するを<ruby>進<rt>すす</rt></ruby>める",
             "meaning": "melanjutkan pemulihan wilayah"
-          },
-          {
-            "phrase": "<ruby>被災地<rt>ひさいち</rt></ruby>が<ruby>復興<rt>ふっこう</rt></ruby>する",
-            "meaning": "daerah yang terdampak bencana mulai pulih dan dibangun kembali"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>危険<rt>きけん</rt></ruby>を<ruby>感じ<rt>かん</rt></ruby>たら、すぐに<ruby>避難<rt>ひなん</rt></ruby>してください。",
-            "translation": "Jika merasa berada dalam bahaya, segera mengungsi."
+            "kanji": "<ruby>災害<rt>さいがい</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>失<rt>うしな</rt></ruby>った<ruby>被災者<rt>ひさいしゃ</rt></ruby>に、<ruby>支援<rt>しえん</rt></ruby>が<ruby>届<rt>とど</rt></ruby>けられました。",
+            "translation": "Bantuan telah disalurkan kepada korban bencana yang kehilangan rumah."
           },
           {
-            "kanji": "<ruby>避難所<rt>ひなんじょ</rt></ruby>では、<ruby>水<rt>みず</rt></ruby>や<ruby>食料<rt>しょくりょう</rt></ruby>が<ruby>用意<rt>ようい</rt></ruby>されています。",
+            "kanji": "<ruby>避難所<rt>ひなんじょ</rt></ruby>では、<ruby>水<rt>みず</rt></ruby>や<ruby>食料<rt>しょくりょう</rt></ruby>などが<ruby>用意<rt>ようい</rt></ruby>されています。",
             "translation": "Di tempat pengungsian, air dan bahan makanan telah disediakan."
           },
           {
-            "kanji": "<ruby>災害<rt>さいがい</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、<ruby>各地<rt>かくち</rt></ruby>から<ruby>救援物資<rt>きゅうえんぶっし</rt></ruby>が<ruby>届<rt>とど</rt></ruby>きました。",
+            "kanji": "<ruby>災害<rt>さいがい</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、<ruby>各地<rt>かくち</rt></ruby>から<ruby>救援<rt>きゅうえん</rt></ruby><ruby>物資<rt>ぶっし</rt></ruby>が<ruby>届<rt>とど</rt></ruby>きました。",
             "translation": "Setelah bencana, bantuan darurat tiba dari berbagai daerah."
           },
           {
-            "kanji": "<ruby>壊<rt>こわ</rt></ruby>れた<ruby>道路<rt>どうろ</rt></ruby>を<ruby>復旧<rt>ふっきゅう</rt></ruby>するために、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>働<rt>はたら</rt></ruby>いています。",
-            "translation": "Banyak orang bekerja untuk memulihkan jalan yang rusak."
+            "kanji": "<ruby>壊<rt>こわ</rt></ruby>れた<ruby>道路<rt>どうろ</rt></ruby>を<ruby>復旧<rt>ふっきゅう</rt></ruby>するために、<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。",
+            "translation": "Pekerjaan terus dilakukan untuk memulihkan jalan yang rusak."
           },
           {
-            "kanji": "<ruby>町<rt>まち</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>が<ruby>協力<rt>きょうりょく</rt></ruby>して、<ruby>被災地<rt>ひさいち</rt></ruby>の<ruby>復興<rt>ふっこう</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めています。",
-            "translation": "Warga kota bekerja sama untuk melanjutkan pemulihan daerah yang terdampak bencana."
+            "kanji": "<ruby>住民<rt>じゅうみん</rt></ruby>が<ruby>協力<rt>きょうりょく</rt></ruby>して、<ruby>被災地<rt>ひさいち</rt></ruby>の<ruby>復興<rt>ふっこう</rt></ruby>するを<ruby>進<rt>すす</rt></ruby>めています。",
+            "translation": "Warga bekerja sama untuk melanjutkan pemulihan daerah yang terdampak bencana."
           }
         ],
         "usageNotes": [
           {
-            "title": "避難する dan 避難所",
-            "text": "避難（ひなん／mengungsi; menyelamatkan diri ke tempat aman）する（ひなんする）adalah tindakan berpindah ke tempat aman. 避難所（ひなんじょ）adalah tempat yang digunakan untuk berlindung sementara."
+            "title": "被災者 dan 避難所",
+            "text": "被災者（ひさいしゃ）adalah orang yang terdampak bencana. 避難所（ひなんじょ）adalah tempat untuk berlindung sementara; keduanya merujuk pada hal yang berbeda."
           },
           {
             "title": "復旧する dan 復興する",
-            "text": "復旧（ふっきゅう／memulihkan; mengembalikan ke keadaan semula）する（ふっきゅうする）berfokus pada pemulihan fungsi atau kondisi, seperti jalan dan listrik. 復興（ふっこう／membangun kembali; memulihkan kehidupan masyarakat）する（ふっこうする）mencakup pembangunan kembali wilayah dan kehidupan masyarakat setelah bencana."
+            "text": "復旧する（ふっきゅうする）berfokus pada pemulihan fungsi fasilitas, seperti jalan dan jaringan listrik. 復興する（ふっこうする）mencakup pembangunan kembali wilayah dan kehidupan masyarakat setelah bencana."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Memulihkan jalan setelah bencana",
+            "title": "Memulihkan fasilitas setelah bencana",
             "formula": "[Pemerintah/petugas] は + 道路（どうろ／jalan）を + 復旧する（ふっきゅうする／memulihkan）。",
             "explanation": "は memperkenalkan pihak yang melakukan pemulihan. を menandai jalan atau fasilitas yang diperbaiki agar kembali berfungsi. 復旧する（ふっきゅうする／memulihkan） umum dipakai untuk jalan, jaringan listrik, dan fasilitas setelah bencana.",
             "sourcePhrase": "道路を復旧する"
@@ -22332,21 +22327,16 @@
         ]
       },
       {
-        "title": "Pembangkit listrik dan sumber energi",
-        "explanation": "Kelompok ini membahas produksi dan sumber tenaga listrik. 発電（はつでん／pembangkit listrik; produksi listrik） berarti menghasilkan listrik, 電力（でんりょく／tenaga listrik; daya listrik） berarti tenaga listrik, dan 発電所（はつでんしょ／pembangkit listrik） adalah fasilitas tempat listrik dihasilkan. 太陽光（たいようこう／cahaya matahari; tenaga surya） dan 風力（ふうりょく／tenaga angin） digunakan sebagai sumber energi, sedangkan 原子力（げんしりょく／tenaga nuklir） berkaitan dengan tenaga nuklir.",
+        "title": "Pembangkit listrik dan energi terbarukan",
+        "explanation": "Kelompok ini membahas produksi listrik dan sumber energi yang dapat diperbarui. 発電（はつでん／pembangkitan atau produksi listrik） adalah proses menghasilkan listrik, sedangkan 電力（でんりょく／tenaga atau daya listrik） adalah energi listrik yang dipasok dan digunakan. 太陽光（たいようこう／cahaya matahari atau tenaga surya） dan 風力（ふうりょく／tenaga angin） dapat dimanfaatkan untuk menghasilkan listrik. 再生可能エネルギー（さいせいかのうエネルギー／energi terbarukan） adalah energi dari sumber yang dapat pulih secara alami, seperti sinar matahari dan angin.",
         "focusWords": [
           "発電",
           "電力",
           "太陽光",
           "風力",
-          "発電所",
-          "原子力"
+          "再生可能エネルギー"
         ],
         "collocations": [
-          {
-            "phrase": "<ruby>発電<rt>はつでん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
-            "meaning": "melakukan pembangkitan listrik"
-          },
           {
             "phrase": "<ruby>太陽光<rt>たいようこう</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>する",
             "meaning": "memanfaatkan tenaga surya"
@@ -22356,38 +22346,38 @@
             "meaning": "pembangkit listrik tenaga angin"
           },
           {
-            "phrase": "<ruby>発電所<rt>はつでんしょ</rt></ruby>を<ruby>建設<rt>けんせつ</rt></ruby>する",
-            "meaning": "membangun pembangkit listrik"
-          },
-          {
-            "phrase": "<ruby>原子力<rt>げんしりょく</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>する",
-            "meaning": "memanfaatkan tenaga nuklir"
-          },
-          {
             "phrase": "<ruby>電力<rt>でんりょく</rt></ruby>を<ruby>供給<rt>きょうきゅう</rt></ruby>する",
             "meaning": "memasok tenaga listrik"
+          },
+          {
+            "phrase": "<ruby>再生可能<rt>さいせいかのう</rt></ruby>エネルギーを<ruby>導入<rt>どうにゅう</rt></ruby>する",
+            "meaning": "memperkenalkan atau menggunakan energi terbarukan"
+          },
+          {
+            "phrase": "<ruby>発電<rt>はつでん</rt></ruby><ruby>量<rt>りょう</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やす",
+            "meaning": "meningkatkan jumlah produksi listrik"
           }
         ],
         "examples": [
           {
-            "kanji": "この<ruby>発電所<rt>はつでんしょ</rt></ruby>では、<ruby>太陽光<rt>たいようこう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>電力<rt>でんりょく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っています。",
-            "translation": "Pembangkit listrik ini menghasilkan tenaga listrik dengan memanfaatkan sinar matahari."
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>太陽光<rt>たいようこう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>発電<rt>はつでん</rt></ruby>しています。",
+            "translation": "Di daerah ini, listrik dihasilkan dengan memanfaatkan tenaga surya."
           },
           {
-            "kanji": "<ruby>風力<rt>ふうりょく</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>した<ruby>発電<rt>はつでん</rt></ruby>は、<ruby>天気<rt>てんき</rt></ruby>によって<ruby>量<rt>りょう</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
-            "translation": "Produksi listrik yang memanfaatkan tenaga angin berubah sesuai cuaca."
+            "kanji": "<ruby>風力<rt>ふうりょく</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>した<ruby>発電<rt>はつでん</rt></ruby>は、<ruby>天候<rt>てんこう</rt></ruby>によって<ruby>量<rt>りょう</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
+            "translation": "Produksi listrik yang memanfaatkan tenaga angin berubah sesuai kondisi cuaca."
           },
           {
-            "kanji": "<ruby>電力<rt>でんりょく</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないときは、<ruby>別<rt>べつ</rt></ruby>の<ruby>発電所<rt>はつでんしょ</rt></ruby>から<ruby>電気<rt>でんき</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ります。",
-            "translation": "Saat tenaga listrik tidak mencukupi, listrik dikirim dari pembangkit lain."
+            "kanji": "<ruby>家庭<rt>かてい</rt></ruby>や<ruby>工場<rt>こうじょう</rt></ruby>に<ruby>電力<rt>でんりょく</rt></ruby>を<ruby>安定<rt>あんてい</rt></ruby>して<ruby>供給<rt>きょうきゅう</rt></ruby>することが<ruby>重要<rt>じゅうよう</rt></ruby>です。",
+            "translation": "Penting untuk memasok tenaga listrik secara stabil ke rumah tangga dan pabrik."
           },
           {
-            "kanji": "<ruby>原子力<rt>げんしりょく</rt></ruby>による<ruby>発電<rt>はつでん</rt></ruby>について、<ruby>町<rt>まち</rt></ruby>で<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いが<ruby>行<rt>おこな</rt></ruby>われました。",
-            "translation": "Pembahasan mengenai pembangkitan listrik dengan tenaga nuklir telah diadakan di kota."
+            "kanji": "<ruby>太陽光<rt>たいようこう</rt></ruby>や<ruby>風力<rt>ふうりょく</rt></ruby>は、<ruby>再生可能<rt>さいせいかのう</rt></ruby>エネルギーの<ruby>一種<rt>いっしゅ</rt></ruby>です。",
+            "translation": "Tenaga surya dan tenaga angin merupakan jenis energi terbarukan."
           },
           {
-            "kanji": "<ruby>発電<rt>はつでん</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶときは、<ruby>安全性<rt>あんぜんせい</rt></ruby>も<ruby>考<rt>かんが</rt></ruby>える<ruby>必要<rt>ひつよう</rt></ruby>があります。",
-            "translation": "Saat memilih metode pembangkitan listrik, aspek keselamatan juga perlu dipertimbangkan."
+            "kanji": "<ruby>国<rt>くに</rt></ruby>によって、<ruby>再生可能<rt>さいせいかのう</rt></ruby>エネルギーの<ruby>利用<rt>りよう</rt></ruby><ruby>方法<rt>ほうほう</rt></ruby>は<ruby>異<rt>こと</rt></ruby>なります。",
+            "translation": "Cara pemanfaatan energi terbarukan berbeda-beda menurut negara."
           }
         ],
         "usageNotes": [
@@ -22396,86 +22386,88 @@
             "text": "発電（はつでん）adalah kegiatan menghasilkan listrik. 電力（でんりょく）adalah tenaga atau daya listrik yang dihasilkan dan digunakan."
           },
           {
-            "title": "太陽光 dan 風力",
-            "text": "太陽光（たいようこう）adalah cahaya matahari yang dapat dimanfaatkan sebagai sumber energi. 風力（ふうりょく）adalah tenaga dari angin."
+            "title": "再生可能エネルギー",
+            "text": "再生可能エネルギー（さいせいかのうエネルギー）adalah energi dari sumber yang dapat diperbarui secara alami. 太陽光（たいようこう） dan 風力（ふうりょく） merupakan contohnya."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan kegiatan pembangkitan listrik",
-            "formula": "[Pembangkit/lembaga] は + [Sumber energi] で + 発電（はつでん／pembangkitan listrik）を + 行う（おこなう／melakukan）。",
-            "explanation": "は memperkenalkan pihak yang menghasilkan listrik. で menandai sumber atau sarana energi, を menandai kegiatan pembangkitan listrik, dan 行う（おこなう／melakukan） menjadi kata kerja utama.",
-            "sourcePhrase": "発電を行う"
+            "title": "Menyatakan penggunaan sumber energi",
+            "formula": "[Pihak/instansi] は + 太陽光（たいようこう／tenaga surya）などを + 利用する（りようする／memanfaatkan）。",
+            "explanation": "は memperkenalkan pihak yang menggunakan energi. を menandai sumber energi yang dimanfaatkan. 利用する（りようする／memanfaatkan） digunakan untuk menyatakan pemakaian sumber daya atau fasilitas.",
+            "sourcePhrase": "太陽光を利用する"
           }
         ]
       },
       {
-        "title": "Pemilahan sampah dan penghematan listrik",
-        "explanation": "Kelompok terakhir berisi tindakan yang dapat dilakukan dalam kehidupan sehari-hari. 節電する（せつでんする／menghemat penggunaan listrik） berarti mengurangi pemakaian listrik. 分別する（ぶんべつする／memilah; memisahkan berdasarkan jenis） berarti memilah sampah berdasarkan jenisnya, sedangkan 回収する（かいしゅうする／mengumpulkan kembali; mengambil untuk didaur ulang） berarti mengumpulkan kembali barang atau bahan agar dapat dikelola atau dimanfaatkan ulang.",
+        "title": "Penghematan dan pengelolaan sumber daya sehari-hari",
+        "explanation": "Kelompok ini berisi tindakan untuk mengurangi pemborosan dan mengelola barang bekas. 節電する（せつでんする／menghemat penggunaan listrik） berarti mengurangi pemakaian listrik. 分別する（ぶんべつする／memilah berdasarkan jenis） berarti memisahkan sampah menurut kategorinya. 回収する（かいしゅうする／mengumpulkan kembali） berarti mengambil barang atau bahan bekas untuk dikelola. 節水する（せっすいする／menghemat penggunaan air） berfokus pada pengurangan pemakaian air, sedangkan 再資源化する（さいしげんかする／mengolah kembali menjadi sumber daya） berarti memproses bahan bekas agar dapat dimanfaatkan sebagai bahan baku lagi.",
         "focusWords": [
           "節電する",
           "分別する",
-          "回収する"
+          "回収する",
+          "節水する",
+          "再資源化する"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>節電<rt>せつでん</rt></ruby>する",
-            "meaning": "menghemat listrik"
-          },
-          {
-            "phrase": "ごみを<ruby>分別<rt>ぶんべつ</rt></ruby>する",
-            "meaning": "memilah sampah"
-          },
-          {
-            "phrase": "<ruby>古<rt>ふる</rt></ruby>い<ruby>製品<rt>せいひん</rt></ruby>を<ruby>回収<rt>かいしゅう</rt></ruby>する",
-            "meaning": "mengumpulkan kembali produk lama"
+            "phrase": "<ruby>使<rt>つか</rt></ruby>わない<ruby>照明<rt>しょうめい</rt></ruby>を<ruby>消<rt>け</rt></ruby>して<ruby>節電<rt>せつでん</rt></ruby>する",
+            "meaning": "menghemat listrik dengan mematikan lampu yang tidak digunakan"
           },
           {
             "phrase": "ごみを<ruby>種類<rt>しゅるい</rt></ruby>ごとに<ruby>分別<rt>ぶんべつ</rt></ruby>する",
             "meaning": "memilah sampah berdasarkan jenisnya"
           },
           {
-            "phrase": "ごみの<ruby>量<rt>りょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らす",
-            "meaning": "mengurangi jumlah sampah"
+            "phrase": "<ruby>古<rt>ふる</rt></ruby>い<ruby>製品<rt>せいひん</rt></ruby>を<ruby>回収<rt>かいしゅう</rt></ruby>する",
+            "meaning": "mengumpulkan kembali produk lama"
+          },
+          {
+            "phrase": "<ruby>水<rt>みず</rt></ruby>を<ruby>無駄<rt>むだ</rt></ruby>にせず<ruby>節水<rt>せっすい</rt></ruby>する",
+            "meaning": "menghemat penggunaan air"
+          },
+          {
+            "phrase": "<ruby>資源<rt>しげん</rt></ruby>を<ruby>再資源化<rt>さいしげんか</rt></ruby>する",
+            "meaning": "mengolah bahan kembali menjadi sumber daya"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>使<rt>つか</rt></ruby>わない<ruby>部屋<rt>へや</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>を<ruby>消<rt>け</rt></ruby>して、<ruby>節電<rt>せつでん</rt></ruby>するようにしています。",
+            "kanji": "<ruby>使<rt>つか</rt></ruby>わない<ruby>部屋<rt>へや</rt></ruby>の<ruby>照明<rt>しょうめい</rt></ruby>を<ruby>消<rt>け</rt></ruby>して、<ruby>節電<rt>せつでん</rt></ruby>するようにしています。",
             "translation": "Saya membiasakan diri menghemat listrik dengan mematikan lampu di kamar yang tidak digunakan."
           },
           {
-            "kanji": "ごみを<ruby>分別<rt>ぶんべつ</rt></ruby>して、<ruby>決<rt>き</rt></ruby>められた<ruby>日<rt>ひ</rt></ruby>に<ruby>出<rt>だ</rt></ruby>してください。",
-            "translation": "Silakan pilah sampah dan buang pada hari yang telah ditentukan."
+            "kanji": "<ruby>家庭<rt>かてい</rt></ruby>では、ごみを<ruby>種類<rt>しゅるい</rt></ruby>ごとに<ruby>分別<rt>ぶんべつ</rt></ruby>することが<ruby>大切<rt>たいせつ</rt></ruby>です。",
+            "translation": "Di rumah tangga, penting untuk memilah sampah berdasarkan jenisnya."
           },
           {
-            "kanji": "<ruby>市<rt>し</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い<ruby>家電製品<rt>かでんせいひん</rt></ruby>を<ruby>回収<rt>かいしゅう</rt></ruby>しています。",
-            "translation": "Pemerintah kota sedang mengumpulkan kembali peralatan elektronik rumah tangga yang lama."
+            "kanji": "<ruby>市<rt>し</rt></ruby>は<ruby>使<rt>つか</rt></ruby>い<ruby>終<rt>お</rt></ruby>わった<ruby>電池<rt>でんち</rt></ruby>を<ruby>回収<rt>かいしゅう</rt></ruby>するしています。",
+            "translation": "Pemerintah kota mengumpulkan baterai yang sudah habis digunakan."
           },
           {
-            "kanji": "<ruby>回収<rt>かいしゅう</rt></ruby>したびんや<ruby>紙<rt>かみ</rt></ruby>は、<ruby>再利用<rt>さいりよう</rt></ruby>されます。",
-            "translation": "Botol dan kertas yang telah dikumpulkan akan digunakan kembali."
+            "kanji": "<ruby>歯<rt>は</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>くときは、<ruby>水<rt>みず</rt></ruby>を<ruby>出<rt>だ</rt></ruby>し<ruby>続<rt>つづ</rt></ruby>けずに<ruby>節水<rt>せっすい</rt></ruby>するようにしましょう。",
+            "translation": "Saat menyikat gigi, mari hemat air dengan tidak membiarkan keran terus mengalir."
           },
           {
-            "kanji": "<ruby>資源<rt>しげん</rt></ruby>を<ruby>無駄<rt>むだ</rt></ruby>にしないために、ごみの<ruby>量<rt>りょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らしましょう。",
-            "translation": "Mari kurangi jumlah sampah agar sumber daya tidak terbuang sia-sia."
+            "kanji": "<ruby>回収<rt>かいしゅう</rt></ruby>したペットボトルは、<ruby>再資源化<rt>さいしげんか</rt></ruby>されることがあります。",
+            "translation": "Botol plastik yang dikumpulkan dapat diolah kembali menjadi sumber daya."
           }
         ],
         "usageNotes": [
           {
-            "title": "節電する dan 節約する",
-            "text": "節電（せつでん／menghemat penggunaan listrik）する（せつでんする）secara khusus berarti menghemat listrik. 節約（せつやく／penghematan）する（せつやくする）lebih luas, misalnya menghemat air, uang, waktu, atau bahan bakar."
+            "title": "節電する dan 節水する",
+            "text": "節電する（せつでんする）berarti menghemat listrik, sedangkan 節水する（せっすいする）berarti menghemat air. Keduanya adalah tindakan penghematan untuk sumber daya yang berbeda."
           },
           {
-            "title": "分別する dan 回収する",
-            "text": "分別（ぶんべつ／memilah; memisahkan berdasarkan jenis）する（ぶんべつする）adalah memilah berdasarkan kategori. 回収（かいしゅう／mengumpulkan kembali; mengambil untuk didaur ulang）する（かいしゅうする）adalah mengumpulkan barang atau bahan yang sudah digunakan."
+            "title": "分別する, 回収する, dan 再資源化する",
+            "text": "分別する（ぶんべつする）adalah memilah barang berdasarkan jenis. 回収する（かいしゅうする）adalah mengumpulkan barang bekas. 再資源化する（さいしげんかする）adalah mengolah bahan yang terkumpul agar dapat digunakan kembali sebagai sumber daya."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan upaya menghemat listrik",
+            "title": "Menyatakan tindakan menghemat listrik",
             "formula": "[Pelaku/rumah tangga/lembaga] は + 節電する（せつでんする／menghemat listrik）。",
-            "explanation": "節電する（せつでんする／menghemat listrik） merupakan gabungan kata benda 節電（せつでん／penghematan listrik） dan する. Karena itu, ungkapan ini cukup digunakan sebagai predikat tanpa menambahkan objek yang mengulang arti penghematan listrik.",
+            "explanation": "節電する（せつでんする／menghemat listrik） merupakan gabungan kata benda 節電（せつでん／penghematan listrik） dan する. Ungkapan ini dapat menjadi predikat untuk menjelaskan tindakan mengurangi pemakaian listrik.",
             "sourcePhrase": "節電する"
           }
         ]
