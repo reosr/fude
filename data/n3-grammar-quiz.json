@@ -5226,15 +5226,15 @@
         "id": "b73-v14",
         "type": "vocab",
         "question": "Pilih kata kerja yang berarti memutar kembali rekaman audio atau video.",
-        "sentence": "録音した音声を（ ___ ）、内容を確認しました。",
-        "answer": "再生して",
+        "sentence": "録音した音声を（ ___ ）ことにしました。",
+        "answer": "再生する",
         "options": [
-          "再生して",
-          "録画して",
-          "停止して",
-          "入力して"
+          "再生する",
+          "録画する",
+          "停止する",
+          "入力する"
         ],
-        "explanation": "再生する（さいせいする）berarti memutar kembali rekaman. Dalam kalimat ini, bentuk て adalah 再生して."
+        "explanation": "再生する（さいせいする） means memutar kembali rekaman audio atau video."
       },
       {
         "id": "b73-v15",
