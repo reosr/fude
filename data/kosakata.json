@@ -11306,401 +11306,241 @@
         "kanji": "褒めます",
         "kana": "ほめます",
         "romaji": "homemasu",
-        "meaning": "memuji",
-        "imageQuery": "praise",
-        "imageUrl": "https://loremflickr.com/400/300/praise"
+        "meaning": "memuji; memberikan pujian",
+        "imageQuery": "praise someone",
+        "imageUrl": "https://loremflickr.com/400/300/praise-someone"
       },
       {
         "kanji": "叱ります",
         "kana": "しかります",
         "romaji": "shikarimasu",
-        "meaning": "memarahi",
-        "imageQuery": "scold",
-        "imageUrl": "https://loremflickr.com/400/300/scold"
-      },
-      {
-        "kanji": "招待します",
-        "kana": "しょうたいします",
-        "romaji": "shoutaishimasu",
-        "meaning": "mengundang",
-        "imageQuery": "invite",
-        "imageUrl": "https://loremflickr.com/400/300/invite"
-      },
-      {
-        "kanji": "紹介します",
-        "kana": "しょうかいします",
-        "romaji": "shoukaishimasu",
-        "meaning": "memperkenalkan",
-        "imageQuery": "introduce",
-        "imageUrl": "https://loremflickr.com/400/300/introduce"
-      },
-      {
-        "kanji": "発明します",
-        "kana": "はつめいします",
-        "romaji": "hatsumeishimasu",
-        "meaning": "menciptakan/menemukan",
-        "imageQuery": "invent",
-        "imageUrl": "https://loremflickr.com/400/300/invent"
-      },
-      {
-        "kanji": "発見します",
-        "kana": "はっけんします",
-        "romaji": "hakkenshimasu",
-        "meaning": "menemukan",
-        "imageQuery": "discover",
-        "imageUrl": "https://loremflickr.com/400/300/discover"
-      },
-      {
-        "kanji": "設計します",
-        "kana": "せっけいします",
-        "romaji": "sekkeishimasu",
-        "meaning": "merancang/mendesain",
-        "imageQuery": "design",
-        "imageUrl": "https://loremflickr.com/400/300/design"
-      },
-      {
-        "kanji": "泥棒",
-        "kana": "どろぼう",
-        "romaji": "dorobou",
-        "meaning": "pencuri",
-        "imageQuery": "thief",
-        "imageUrl": "https://loremflickr.com/400/300/thief"
-      },
-      {
-        "kanji": "警官",
-        "kana": "けいかん",
-        "romaji": "keikan",
-        "meaning": "polisi",
-        "imageQuery": "police",
-        "imageUrl": "https://loremflickr.com/400/300/police"
-      },
-      {
-        "kanji": "泥棒に〜",
-        "kana": "どろぼうに〜",
-        "romaji": "dorobou ni ~",
-        "meaning": "di~(oleh pencuri)",
-        "imageQuery": "stolen",
-        "imageUrl": "https://loremflickr.com/400/300/stolen"
-      },
-      {
-        "kanji": "〜に〜を〜れます/られます",
-        "kana": "〜に〜を〜れます/られます",
-        "romaji": "~ni ~o ~remasu/raremasu",
-        "meaning": "dikenai tindakan oleh",
-        "imageQuery": "passive",
-        "imageUrl": "https://loremflickr.com/400/300/passive"
-      },
-      {
-        "kanji": "誰か",
-        "kana": "だれか",
-        "romaji": "dareka",
-        "meaning": "seseorang",
-        "imageQuery": "somebody",
-        "imageUrl": "https://loremflickr.com/400/300/somebody"
+        "meaning": "memarahi; menegur dengan keras",
+        "imageQuery": "scold, reprimand",
+        "imageUrl": "https://loremflickr.com/400/300/scold-reprimand"
       },
       {
         "kanji": "誘います",
         "kana": "さそいます",
         "romaji": "sasoimasu",
-        "meaning": "mengajak",
-        "imageQuery": "invite",
-        "imageUrl": "https://loremflickr.com/400/300/invite"
+        "meaning": "mengajak seseorang untuk ikut atau melakukan sesuatu",
+        "imageQuery": "invite someone to join",
+        "imageUrl": "https://loremflickr.com/400/300/invite-join"
       },
       {
-        "kanji": "起こします",
-        "kana": "おこします",
-        "romaji": "okoshimasu",
-        "meaning": "membangunkan",
-        "imageQuery": "wake (someone) up",
-        "imageUrl": "https://loremflickr.com/400/300/wake-someone-up"
+        "kanji": "招待します",
+        "kana": "しょうたいします",
+        "romaji": "shoutaishimasu",
+        "meaning": "mengundang seseorang ke acara atau tempat",
+        "imageQuery": "invite guests to an event",
+        "imageUrl": "https://loremflickr.com/400/300/invite-guests"
       },
       {
         "kanji": "頼みます",
         "kana": "たのみます",
         "romaji": "tanomimasu",
-        "meaning": "meminta; memohon",
-        "imageQuery": "ask, request",
-        "imageUrl": "https://loremflickr.com/400/300/ask-request"
+        "meaning": "meminta bantuan; memohon; mempercayakan sesuatu",
+        "imageQuery": "ask for help, make a request",
+        "imageUrl": "https://loremflickr.com/400/300/ask-help-request"
       },
       {
-        "kanji": "注意します",
-        "kana": "ちゅういします",
-        "romaji": "chuuishimasu",
-        "meaning": "memperingatkan; memberi perhatian",
-        "imageQuery": "warn, advise",
-        "imageUrl": "https://loremflickr.com/400/300/warn-advise"
-      },
-      {
-        "kanji": "とります",
+        "kanji": "盗ります",
         "kana": "とります",
         "romaji": "torimasu",
-        "meaning": "mencuri; merampas",
-        "imageQuery": "rob, steal",
-        "imageUrl": "https://loremflickr.com/400/300/rob-steal"
+        "meaning": "mencuri; mengambil milik orang lain tanpa izin",
+        "imageQuery": "stolen property, theft prevention",
+        "imageUrl": "https://loremflickr.com/400/300/stolen-property"
       },
       {
         "kanji": "踏みます",
         "kana": "ふみます",
         "romaji": "fumimasu",
-        "meaning": "menginjak",
-        "imageQuery": "step on",
-        "imageUrl": "https://loremflickr.com/400/300/step-on"
+        "meaning": "menginjak; menapakkan kaki pada sesuatu",
+        "imageQuery": "step on something",
+        "imageUrl": "https://loremflickr.com/400/300/step-on-something"
       },
       {
         "kanji": "壊します",
         "kana": "こわします",
         "romaji": "kowashimasu",
-        "meaning": "merusak",
-        "imageQuery": "break, destroy",
-        "imageUrl": "https://loremflickr.com/400/300/break-destroy"
+        "meaning": "merusak; membuat sesuatu menjadi rusak",
+        "imageQuery": "broken household object",
+        "imageUrl": "https://loremflickr.com/400/300/broken-object"
       },
       {
         "kanji": "汚します",
         "kana": "よごします",
         "romaji": "yogoshimasu",
-        "meaning": "mengotori",
-        "imageQuery": "make ~ dirty",
-        "imageUrl": "https://loremflickr.com/400/300/make-dirty"
+        "meaning": "mengotori; membuat sesuatu menjadi kotor",
+        "imageQuery": "make something dirty",
+        "imageUrl": "https://loremflickr.com/400/300/dirty-object"
       },
       {
         "kanji": "行います",
         "kana": "おこないます",
         "romaji": "okonaimasu",
-        "meaning": "melaksanakan; mengadakan",
-        "imageQuery": "hold, carry out",
-        "imageUrl": "https://loremflickr.com/400/300/hold-carry-out"
+        "meaning": "melaksanakan; mengadakan (acara atau kegiatan)",
+        "imageQuery": "conduct an event, hold a ceremony",
+        "imageUrl": "https://loremflickr.com/400/300/hold-ceremony"
       },
       {
         "kanji": "輸出します",
         "kana": "ゆしゅつします",
         "romaji": "yushutsushimasu",
-        "meaning": "mengekspor",
-        "imageQuery": "export",
-        "imageUrl": "https://loremflickr.com/400/300/export"
+        "meaning": "mengekspor; mengirim barang ke luar negeri untuk dijual",
+        "imageQuery": "export goods shipping",
+        "imageUrl": "https://loremflickr.com/400/300/export-goods"
       },
       {
         "kanji": "輸入します",
         "kana": "ゆにゅうします",
         "romaji": "yunyuushimasu",
-        "meaning": "mengimpor",
-        "imageQuery": "import",
-        "imageUrl": "https://loremflickr.com/400/300/import"
+        "meaning": "mengimpor; mendatangkan barang dari luar negeri",
+        "imageQuery": "import goods cargo",
+        "imageUrl": "https://loremflickr.com/400/300/import-goods"
       },
       {
         "kanji": "翻訳します",
         "kana": "ほんやくします",
-        "romaji": "hon'yakushimasu",
-        "meaning": "menerjemahkan",
-        "imageQuery": "translate",
-        "imageUrl": "https://loremflickr.com/400/300/translate"
+        "romaji": "honyakushimasu",
+        "meaning": "menerjemahkan tulisan atau ucapan ke bahasa lain",
+        "imageQuery": "translate a document",
+        "imageUrl": "https://loremflickr.com/400/300/translate-document"
+      },
+      {
+        "kanji": "発明します",
+        "kana": "はつめいします",
+        "romaji": "hatsumeishimasu",
+        "meaning": "menciptakan; menghasilkan sesuatu yang baru melalui penemuan",
+        "imageQuery": "invent a new device",
+        "imageUrl": "https://loremflickr.com/400/300/invention-device"
+      },
+      {
+        "kanji": "発見します",
+        "kana": "はっけんします",
+        "romaji": "hakkenshimasu",
+        "meaning": "menemukan; mendapati sesuatu yang sebelumnya belum diketahui",
+        "imageQuery": "make a discovery",
+        "imageUrl": "https://loremflickr.com/400/300/discovery"
+      },
+      {
+        "kanji": "焼けます",
+        "kana": "やけます",
+        "romaji": "yakemasu",
+        "meaning": "terbakar; hangus (misalnya rumah atau bangunan)",
+        "imageQuery": "fire damaged building",
+        "imageUrl": "https://loremflickr.com/400/300/fire-damaged-building"
       },
       {
         "kanji": "米",
         "kana": "こめ",
         "romaji": "kome",
-        "meaning": "beras",
-        "imageQuery": "rice",
-        "imageUrl": "https://loremflickr.com/400/300/rice"
+        "meaning": "beras; padi yang sudah diproses menjadi beras",
+        "imageQuery": "uncooked rice grains",
+        "imageUrl": "https://loremflickr.com/400/300/uncooked-rice"
       },
       {
         "kanji": "麦",
         "kana": "むぎ",
         "romaji": "mugi",
-        "meaning": "gandum; jelai",
-        "imageQuery": "barley",
-        "imageUrl": "https://loremflickr.com/400/300/barley"
+        "meaning": "gandum atau jelai; kelompok tanaman serealia",
+        "imageQuery": "barley wheat grains",
+        "imageUrl": "https://loremflickr.com/400/300/barley-wheat"
       },
       {
         "kanji": "石油",
         "kana": "せきゆ",
         "romaji": "sekiyu",
         "meaning": "minyak bumi",
-        "imageQuery": "oil",
-        "imageUrl": "https://loremflickr.com/400/300/oil"
+        "imageQuery": "petroleum crude oil",
+        "imageUrl": "https://loremflickr.com/400/300/crude-oil"
       },
       {
         "kanji": "原料",
         "kana": "げんりょう",
         "romaji": "genryou",
-        "meaning": "bahan baku",
-        "imageQuery": "raw material",
-        "imageUrl": "https://loremflickr.com/400/300/raw-material"
+        "meaning": "bahan mentah; bahan dasar untuk membuat suatu produk",
+        "imageQuery": "raw materials manufacturing",
+        "imageUrl": "https://loremflickr.com/400/300/raw-materials"
       },
       {
-        "kanji": "建築家",
-        "kana": "けんちくか",
-        "romaji": "kenchikuka",
-        "meaning": "arsitek",
-        "imageQuery": "architect",
-        "imageUrl": "https://loremflickr.com/400/300/architect"
+        "kanji": "インスタントラーメン",
+        "kana": "インスタントラーメン",
+        "romaji": "insutanto raamen",
+        "meaning": "mi instan",
+        "imageQuery": "instant ramen noodles",
+        "imageUrl": "https://loremflickr.com/400/300/instant-ramen"
       },
       {
-        "kanji": "科学者",
-        "kana": "かがくしゃ",
-        "romaji": "kagakusha",
-        "meaning": "ilmuwan",
-        "imageQuery": "scientist",
-        "imageUrl": "https://loremflickr.com/400/300/scientist"
+        "kanji": "泥棒",
+        "kana": "どろぼう",
+        "romaji": "dorobou",
+        "meaning": "pencuri",
+        "imageQuery": "thief, theft prevention",
+        "imageUrl": "https://loremflickr.com/400/300/thief"
+      },
+      {
+        "kanji": "警官",
+        "kana": "けいかん",
+        "romaji": "keikan",
+        "meaning": "polisi; petugas kepolisian",
+        "imageQuery": "police officer",
+        "imageUrl": "https://loremflickr.com/400/300/police-officer"
       },
       {
         "kanji": "世界中",
         "kana": "せかいじゅう",
         "romaji": "sekaijuu",
-        "meaning": "di seluruh dunia",
-        "imageQuery": "all over the world",
-        "imageUrl": "https://loremflickr.com/400/300/all-over-the-world"
+        "meaning": "di seluruh dunia; di berbagai penjuru dunia",
+        "imageQuery": "world map globe",
+        "imageUrl": "https://loremflickr.com/400/300/world-globe"
       },
       {
-        "kanji": "技術",
-        "kana": "ぎじゅつ",
-        "romaji": "gijutsu",
-        "meaning": "teknologi; teknik",
-        "imageQuery": "technology",
-        "imageUrl": "https://loremflickr.com/400/300/technology"
-      },
-      {
-        "kanji": "デート",
-        "kana": "デート",
-        "romaji": "deeto",
-        "meaning": "kencan",
-        "imageQuery": "date (romantic)",
-        "imageUrl": "https://loremflickr.com/400/300/date-romantic"
-      },
-      {
-        "kanji": "～によって",
-        "kana": "～によって",
-        "romaji": "～niyotte",
-        "meaning": "oleh ~; bergantung pada ~",
-        "imageQuery": "by ~",
-        "imageUrl": "https://loremflickr.com/400/300/by"
-      },
-      {
-        "kanji": "埋め立てます",
-        "kana": "うめたてます",
-        "romaji": "umetatemasu",
-        "meaning": "menguruk; melakukan reklamasi",
-        "imageQuery": "reclaim",
-        "imageUrl": "https://loremflickr.com/400/300/reclaim"
-      },
-      {
-        "kanji": "土地",
-        "kana": "とち",
-        "romaji": "tochi",
-        "meaning": "tanah; lahan",
-        "imageQuery": "land",
-        "imageUrl": "https://loremflickr.com/400/300/land"
-      },
-      {
-        "kanji": "騒音",
-        "kana": "そうおん",
-        "romaji": "souon",
-        "meaning": "kebisingan",
-        "imageQuery": "noise",
-        "imageUrl": "https://loremflickr.com/400/300/noise"
-      },
-      {
-        "kanji": "アクセス",
-        "kana": "アクセス",
-        "romaji": "akusesu",
-        "meaning": "akses",
-        "imageQuery": "access",
-        "imageUrl": "https://loremflickr.com/400/300/access"
-      },
-      {
-        "kanji": "金色",
-        "kana": "きんいろ",
-        "romaji": "kin'iro",
-        "meaning": "warna emas",
-        "imageQuery": "gold",
-        "imageUrl": "https://loremflickr.com/400/300/gold"
-      },
-      {
-        "kanji": "その後",
-        "kana": "そのご",
-        "romaji": "sonogo",
-        "meaning": "setelah itu",
-        "imageQuery": "after that",
-        "imageUrl": "https://loremflickr.com/400/300/after-that"
-      },
-      {
-        "kanji": "～中",
+        "kanji": "～中（じゅう）",
         "kana": "～じゅう",
-        "romaji": "～juu",
-        "meaning": "di seluruh ~",
-        "imageQuery": "all over ~",
-        "imageUrl": "https://loremflickr.com/400/300/all-over"
+        "romaji": "~juu",
+        "meaning": "di seluruh ~; sepanjang ~ (akhiran yang menunjukkan cakupan tempat atau waktu)",
+        "imageQuery": "whole area, worldwide",
+        "imageUrl": "https://loremflickr.com/400/300/worldwide"
       },
       {
-        "kanji": "よかったですね。",
-        "kana": "よかったですね。",
-        "romaji": "yokatta desu ne.",
-        "meaning": "syukurlah; bagus sekali",
-        "imageQuery": "That's lucky, isn't it?",
-        "imageUrl": "https://loremflickr.com/400/300/that-s-lucky-isn-t-it"
+        "kanji": "～世紀",
+        "kana": "～せいき",
+        "romaji": "~seiki",
+        "meaning": "abad ke-~; periode seratus tahun",
+        "imageQuery": "century timeline",
+        "imageUrl": "https://loremflickr.com/400/300/century-timeline"
       },
       {
-        "kanji": "焼けます",
-        "kana": "やけます",
-        "romaji": "yakemasu",
-        "meaning": "terbakar habis (rumah)",
-        "imageQuery": "[a house] burn down",
-        "imageUrl": "https://loremflickr.com/400/300/a-house-burn-down"
+        "kanji": "何語",
+        "kana": "なにご",
+        "romaji": "nanigo",
+        "meaning": "bahasa apa; bahasa apakah",
+        "imageQuery": "different language books",
+        "imageUrl": "https://loremflickr.com/400/300/language-books"
       },
       {
-        "kanji": "キロ",
-        "kana": "キロ",
-        "romaji": "kiro",
-        "meaning": "kilogram; kilometer",
-        "imageQuery": "kilograms, kilometers",
-        "imageUrl": "https://loremflickr.com/400/300/kilograms-kilometers"
+        "kanji": "誰か",
+        "kana": "だれか",
+        "romaji": "dareka",
+        "meaning": "seseorang; entah siapa",
+        "imageQuery": "someone silhouette",
+        "imageUrl": "https://loremflickr.com/400/300/someone"
       },
       {
-        "kanji": "インスタントラーメン",
-        "kana": "インスタントラーメン",
-        "romaji": "insutantoraamen",
-        "meaning": "mi instan",
-        "imageQuery": "instant ramen",
-        "imageUrl": "https://loremflickr.com/400/300/instant-ramen"
+        "kanji": "世界遺産",
+        "kana": "せかいいさん",
+        "romaji": "sekai isan",
+        "meaning": "warisan dunia; situs yang diakui memiliki nilai penting bagi dunia",
+        "imageQuery": "world heritage temple",
+        "imageUrl": "https://loremflickr.com/400/300/world-heritage-temple"
       },
       {
         "kanji": "美しい",
         "kana": "うつくしい",
         "romaji": "utsukushii",
-        "meaning": "indah; cantik",
-        "imageQuery": "beautiful",
-        "imageUrl": "https://loremflickr.com/400/300/beautiful"
-      },
-      {
-        "kanji": "世紀",
-        "kana": "せいき",
-        "romaji": "seiki",
-        "meaning": "abad",
-        "imageQuery": "century",
-        "imageUrl": "https://loremflickr.com/400/300/century"
-      },
-      {
-        "kanji": "世界遺産",
-        "kana": "せかいいさん",
-        "romaji": "sekaiisan",
-        "meaning": "warisan dunia",
-        "imageQuery": "World Heritage Site",
-        "imageUrl": "https://loremflickr.com/400/300/world-heritage-site"
-      },
-      {
-        "kanji": "本物",
-        "kana": "ほんもの",
-        "romaji": "honmono",
-        "meaning": "barang asli; sesuatu yang asli",
-        "imageQuery": "real, authentic",
-        "imageUrl": "https://loremflickr.com/400/300/real-authentic"
-      },
-      {
-        "kanji": "金",
-        "kana": "きん",
-        "romaji": "kin",
-        "meaning": "emas",
-        "imageQuery": "gold",
-        "imageUrl": "https://loremflickr.com/400/300/gold"
+        "meaning": "indah; elok; cantik",
+        "imageQuery": "beautiful historic architecture",
+        "imageUrl": "https://loremflickr.com/400/300/beautiful-architecture"
       }
     ]
   },
