@@ -6485,7 +6485,7 @@
           "原稿",
           "見出し",
           "書籍",
-          "番組"
+          "掲示"
         ],
         "explanation": "原稿（げんこう）adalah naskah sebelum diterbitkan."
       },
@@ -6549,7 +6549,7 @@
         "id": "b80-v11",
         "type": "vocab",
         "question": "Pilih kata yang berarti rubrik khusus.",
-        "sentence": "今月の雑誌では、環境問題を（ ___ ）しています。",
+        "sentence": "今月の出版物では、環境問題を（ ___ ）しています。",
         "answer": "特集",
         "options": [
           "特集",
@@ -6563,7 +6563,7 @@
         "id": "b80-v12",
         "type": "vocab",
         "question": "Pilih kata yang berarti memuat tulisan di media.",
-        "sentence": "新聞に読者の意見を（ ___ ）しました。",
+        "sentence": "メディアに読者の意見を（ ___ ）しました。",
         "answer": "掲載",
         "options": [
           "掲載",
@@ -6614,6 +6614,48 @@
           "編集"
         ],
         "explanation": "配信する（はいしんする）berarti mendistribusikan konten melalui jaringan atau layanan digital."
+      },
+      {
+        "id": "b80-v16",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti laporan atau penyampaian hasil kegiatan kepada pihak lain.",
+        "sentence": "調査の結果をまとめて、上司に（ ___ ）しました。",
+        "answer": "報告",
+        "options": [
+          "報告",
+          "報道",
+          "発行",
+          "掲示"
+        ],
+        "explanation": "報告（ほうこく）berarti laporan atau penyampaian hasil dan informasi kepada pihak yang berkepentingan."
+      },
+      {
+        "id": "b80-v17",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti proses menerbitkan buku atau karya tulis.",
+        "sentence": "この出版社は、来年この作家の新しい本を（ ___ ）する予定です。",
+        "answer": "出版",
+        "options": [
+          "出版",
+          "掲示",
+          "報告",
+          "配信"
+        ],
+        "explanation": "出版（しゅっぱん）berarti menerbitkan karya tulis atau buku untuk dibaca masyarakat."
+      },
+      {
+        "id": "b80-v18",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti memasang pengumuman atau pemberitahuan agar dapat dibaca orang.",
+        "sentence": "学校は、入口に試験の日程を（ ___ ）しました。",
+        "answer": "掲示",
+        "options": [
+          "掲示",
+          "発行",
+          "報告",
+          "報道"
+        ],
+        "explanation": "掲示（けいじ）berarti memasang atau menampilkan pengumuman di tempat yang dapat dilihat banyak orang."
       }
     ]
   },
