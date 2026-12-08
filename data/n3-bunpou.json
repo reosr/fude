@@ -16524,7 +16524,7 @@
   {
     "bab": 20,
     "level": "N3",
-    "title": "Kosakata N3 12: Keluarga, Fasilitas, dan Kehidupan Sehari-hari",
+    "title": "Kosakata N3 12: Tubuh, Keluarga, dan Kehidupan Sehari-hari",
     "tips": "Bab ini memuat 30 kosakata target yang dipilih untuk dipelajari secara bertahap. Pelajari kanji, kana, romaji, dan arti setiap kata; lalu gunakan contoh kalimat serta pola ungkapan sebagai konteks.",
     "grammar": [],
     "vocab": [
@@ -16776,7 +16776,7 @@
       },
       {
         "title": "Keluarga dan hubungan sosial",
-        "explanation": "Kata-kata ini membantu menjelaskan anggota keluarga, pasangan, dan orang yang menjadi pihak langsung dalam suatu urusan. Perhatikan bahwa 本人（ほんにん／orang yang bersangkutan; orang itu sendiri） menekankan orang yang bersangkutan itu sendiri.",
+        "explanation": "母親（ははおや／ibu） menyebut seorang ibu dalam konteks keluarga. 夫婦（ふうふ／pasangan suami istri） merujuk pada dua orang yang terikat pernikahan. 本人（ほんにん／orang yang bersangkutan） menegaskan bahwa yang dimaksud adalah orang itu sendiri, bukan wakil atau anggota keluarganya. 礼儀（れいぎ／tata krama; sopan santun） berkaitan dengan sikap dan perilaku yang dianggap pantas dalam hubungan sosial.",
         "focusWords": [
           "母親",
           "夫婦",
@@ -16807,20 +16807,16 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>母親<rt>ははおや</rt></ruby>は<ruby>毎週<rt>まいしゅう</rt></ruby>、<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>通<rt>かよ</rt></ruby>っている。",
-            "translation": "Ibu pergi ke perpustakaan di dekat rumah setiap minggu."
+            "kanji": "<ruby>母親<rt>ははおや</rt></ruby>は<ruby>子供<rt>こども</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>まで<ruby>聞<rt>き</rt></ruby>いた。",
+            "translation": "Ibu itu mendengarkan cerita anaknya sampai selesai."
           },
           {
-            "kanji": "<ruby>夫婦<rt>ふうふ</rt></ruby>で<ruby>家計<rt>かけい</rt></ruby>について<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>った。",
-            "translation": "Pasangan suami istri itu berdiskusi mengenai keuangan rumah tangga."
+            "kanji": "<ruby>夫婦<rt>ふうふ</rt></ruby>で<ruby>将来<rt>しょうらい</rt></ruby>の<ruby>計画<rt>けいかく</rt></ruby>について<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>った。",
+            "translation": "Pasangan suami istri itu berdiskusi tentang rencana masa depan."
           },
           {
             "kanji": "<ruby>予約<rt>よやく</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>本人<rt>ほんにん</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>してください。",
             "translation": "Sebelum mengubah reservasi, pastikan terlebih dahulu kepada orang yang bersangkutan."
-          },
-          {
-            "kanji": "この<ruby>施設<rt>しせつ</rt></ruby>では、<ruby>婦人<rt>ふじん</rt></ruby><ruby>向<rt>む</rt></ruby>けの<ruby>相談<rt>そうだん</rt></ruby>も<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けている。",
-            "translation": "Fasilitas ini juga menerima konsultasi yang ditujukan untuk perempuan."
           },
           {
             "kanji": "<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>すときは、<ruby>相手<rt>あいて</rt></ruby>への<ruby>礼儀<rt>れいぎ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れないようにしよう。",
@@ -16829,12 +16825,8 @@
         ],
         "usageNotes": [
           {
-            "title": "母親",
-            "text": "母親（ははおや）menyebut seorang ibu dalam konteks keluarga. Saat berbicara tentang ibu sendiri kepada orang lain, 母（はは）sering lebih sesuai."
-          },
-          {
-            "title": "婦人",
-            "text": "婦人（ふじん）bernuansa formal dan sering digunakan dalam nama layanan, organisasi, atau kategori. 女性（じょせい）lebih umum untuk menyebut perempuan secara netral."
+            "title": "母親 dan 母",
+            "text": "母親（ははおや） menyebut seorang ibu dalam konteks keluarga. Saat berbicara tentang ibu sendiri kepada orang lain, 母（はは） biasanya lebih sesuai; 母親 sering dipakai untuk menyebut ibu seseorang atau dalam penjelasan umum."
           },
           {
             "title": "本人",
@@ -16842,7 +16834,7 @@
           },
           {
             "title": "礼儀",
-            "text": "礼儀（れいぎ）berarti tata krama atau sopan santun yang diharapkan dalam hubungan sosial."
+            "text": "礼儀（れいぎ） berarti tata krama atau sopan santun yang diharapkan dalam hubungan sosial."
           }
         ],
         "sentencePatterns": [
@@ -16919,8 +16911,8 @@
         ]
       },
       {
-        "title": "Rumah dan perlengkapan",
-        "explanation": "Kosakata ini digunakan untuk menyebut bagian rumah dan benda yang sering dipakai dalam kegiatan sehari-hari.",
+        "title": "Bangunan dan fasilitas sehari-hari",
+        "explanation": "塀（へい／pagar tembok） adalah tembok pembatas yang biasanya mengelilingi rumah atau lahan. ベンチ（bangku panjang） merupakan tempat duduk yang dapat digunakan beberapa orang, misalnya di taman atau stasiun. 床（ゆか／lantai） adalah permukaan dasar di dalam ruangan yang digunakan untuk berpijak.",
         "focusWords": [
           "塀",
           "ベンチ",
@@ -16936,16 +16928,12 @@
             "meaning": "duduk di bangku panjang"
           },
           {
-            "phrase": "<ruby>毛布<rt>もうふ</rt></ruby>をかける",
-            "meaning": "menyelimuti dengan selimut"
-          },
-          {
-            "phrase": "<ruby>紐<rt>ひも</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ",
-            "meaning": "mengikat tali"
-          },
-          {
             "phrase": "<ruby>床<rt>ゆか</rt></ruby>を<ruby>拭<rt>ふ</rt></ruby>く",
             "meaning": "mengelap lantai"
+          },
+          {
+            "phrase": "<ruby>塀<rt>へい</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにベンチがある",
+            "meaning": "ada bangku di dekat pagar tembok"
           }
         ],
         "examples": [
@@ -16958,26 +16946,30 @@
             "translation": "Saya duduk di bangku taman sambil menunggu teman."
           },
           {
-            "kanji": "<ruby>寒<rt>さむ</rt></ruby>かったので、<ruby>毛布<rt>もうふ</rt></ruby>をもう<ruby>一枚<rt>いちまい</rt></ruby>かけた。",
-            "translation": "Karena dingin, saya menambahkan satu selimut lagi."
-          },
-          {
-            "kanji": "<ruby>荷物<rt>にもつ</rt></ruby>の<ruby>紐<rt>ひも</rt></ruby>がほどけないように、しっかり<ruby>結<rt>むす</rt></ruby>んだ。",
-            "translation": "Saya mengikat tali barang bawaan dengan kuat agar tidak terlepas."
-          },
-          {
             "kanji": "<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>床<rt>ゆか</rt></ruby>をきれいに<ruby>拭<rt>ふ</rt></ruby>いておいた。",
             "translation": "Sebelum makan, saya sudah mengelap lantai hingga bersih."
+          },
+          {
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>外<rt>そと</rt></ruby>にあるベンチで、<ruby>列車<rt>れっしゃ</rt></ruby>を<ruby>待<rt>ま</rt></ruby>つことにした。",
+            "translation": "Saya memutuskan untuk menunggu kereta di bangku yang ada di luar stasiun."
+          },
+          {
+            "kanji": "<ruby>床<rt>ゆか</rt></ruby>がぬれていたので、<ruby>滑<rt>すべ</rt></ruby>らないように<ruby>気<rt>き</rt></ruby>をつけた。",
+            "translation": "Karena lantainya basah, saya berhati-hati agar tidak terpeleset."
           }
         ],
         "usageNotes": [
           {
-            "title": "塀",
-            "text": "塀（へい）は pagar atau tembok pembatas, biasanya dibangun mengelilingi rumah atau lahan. Untuk dinding bagian dalam rumah, 壁（かべ）lebih umum."
+            "title": "塀 dan 壁",
+            "text": "塀（へい）は pagar atau tembok pembatas, biasanya dibangun di luar rumah atau mengelilingi lahan. 壁（かべ） lebih umum untuk dinding bangunan, termasuk dinding bagian dalam."
           },
           {
             "title": "床",
-            "text": "Dalam materi ini, 床（ゆか／lantai） dibaca ゆか dan berarti lantai. Kanji 床（ゆか／lantai） memiliki bacaan lain dalam kosakata tertentu, sehingga bacaannya harus mengikuti konteks."
+            "text": "Dalam materi ini, 床（ゆか／lantai） berarti lantai ruangan. Kanji 床 memiliki bacaan lain dalam kosakata tertentu, sehingga bacaannya harus mengikuti konteks."
+          },
+          {
+            "title": "ベンチ",
+            "text": "ベンチ berarti bangku panjang untuk duduk, biasanya ditempatkan di ruang publik seperti taman, stasiun, atau lapangan."
           }
         ],
         "sentencePatterns": [
@@ -16990,8 +16982,8 @@
         ]
       },
       {
-        "title": "Pekerjaan, studi, dan kegiatan sosial",
-        "explanation": "Kosakata ini digunakan saat mengunjungi tempat, melepas keberangkatan seseorang, membahas pekerjaan, atau menyerahkan hasil tulisan.",
+        "title": "Pekerjaan, kunjungan, dan interaksi sosial",
+        "explanation": "訪問する（ほうもんする／mengunjungi） lazim dipakai untuk kunjungan ke rumah, kantor, atau organisasi. 見送り（みおくり／mengantar kepergian） adalah tindakan mengantar seseorang sampai tempat keberangkatan atau melepas kepergiannya. 労働する（ろうどうする／bekerja; melakukan pekerjaan） bernuansa lebih formal daripada 働く（はたらく）. 譲る（ゆずる／memberikan; menyerahkan; mengalah） dapat berarti memberikan sesuatu kepada orang lain atau memberi kesempatan kepada orang lain.",
         "focusWords": [
           "訪問する",
           "見送り",
@@ -17008,20 +17000,12 @@
             "meaning": "pergi ke stasiun untuk mengantar keberangkatan"
           },
           {
-            "phrase": "<ruby>言葉<rt>ことば</rt></ruby>から<ruby>連想<rt>れんそう</rt></ruby>する",
-            "meaning": "mengasosiasikan sesuatu dari sebuah kata"
-          },
-          {
-            "phrase": "<ruby>労働時間<rt>ろうどうじかん</rt></ruby>を<ruby>短縮<rt>たんしゅく</rt></ruby>する",
-            "meaning": "memperpendek jam kerja"
+            "phrase": "<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>労働<rt>ろうどう</rt></ruby>する",
+            "meaning": "bekerja di pabrik"
           },
           {
             "phrase": "<ruby>席<rt>せき</rt></ruby>を<ruby>譲<rt>ゆず</rt></ruby>る",
             "meaning": "memberikan tempat duduk kepada orang lain"
-          },
-          {
-            "phrase": "<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>労働<rt>ろうどう</rt></ruby>する",
-            "meaning": "bekerja di pabrik"
           }
         ],
         "examples": [
@@ -17034,26 +17018,34 @@
             "translation": "Karena teman saya akan belajar di luar negeri, saya pergi ke stasiun untuk mengantarnya."
           },
           {
-            "kanji": "この<ruby>言葉<rt>ことば</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くと、<ruby>子供<rt>こども</rt></ruby>のころの<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>を<ruby>連想<rt>れんそう</rt></ruby>する。",
-            "translation": "Ketika mendengar kata ini, saya teringat kenangan masa kecil."
-          },
-          {
-            "kanji": "<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>労働条件<rt>ろうどうじょうけん</rt></ruby>について<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>う<ruby>必要<rt>ひつよう</rt></ruby>がある。",
-            "translation": "Kita perlu berdiskusi mengenai kondisi kerja para pekerja."
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>では、多くの<ruby>人<rt>ひと</rt></ruby>が<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>労働<rt>ろうどう</rt></ruby>している。",
+            "translation": "Di wilayah ini, banyak orang bekerja di pabrik."
           },
           {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>でお<ruby>年<rt>とし</rt></ruby><ruby>寄<rt>よ</rt></ruby>りに<ruby>席<rt>せき</rt></ruby>を<ruby>譲<rt>ゆず</rt></ruby>った。",
             "translation": "Saya memberikan tempat duduk kepada orang lanjut usia di kereta."
+          },
+          {
+            "kanji": "<ruby>空港<rt>くうこう</rt></ruby>まで<ruby>家族<rt>かぞく</rt></ruby>を<ruby>見<rt>み</rt></ruby><ruby>送<rt>おく</rt></ruby>りに<ruby>行<rt>い</rt></ruby>った。",
+            "translation": "Saya pergi ke bandara untuk mengantar keberangkatan keluarga."
           }
         ],
         "usageNotes": [
           {
-            "title": "譲る",
-            "text": "譲る（ゆずる／memberikan; menyerahkan; mengalah） dapat berarti menyerahkan sesuatu kepada orang lain atau mengalah, misalnya 譲り合う（ゆずりあう／saling mengalah; saling memberi jalan） berarti saling mengalah."
+            "title": "訪問する",
+            "text": "訪問する（ほうもんする） berarti mengunjungi seseorang atau suatu tempat. Kata ini sering digunakan untuk kunjungan resmi atau kunjungan ke rumah dan organisasi."
           },
           {
-            "title": "連想",
-            "text": "連想（れんそう）berarti menghubungkan suatu kata, gambar, atau hal dengan sesuatu yang terlintas dalam pikiran."
+            "title": "見送り",
+            "text": "見送り（みおくり） adalah kata benda yang berarti tindakan mengantar kepergian atau melepas keberangkatan. Ungkapan 見送りに行く berarti pergi untuk mengantar seseorang."
+          },
+          {
+            "title": "労働する dan 働く",
+            "text": "労働する（ろうどうする） bernuansa lebih formal dan sering muncul dalam konteks pekerjaan, tenaga kerja, atau kondisi kerja. 働く（はたらく） lebih umum dalam percakapan sehari-hari."
+          },
+          {
+            "title": "譲る",
+            "text": "譲る（ゆずる） dapat berarti memberikan atau menyerahkan sesuatu kepada orang lain, serta mengalah atau memberi kesempatan, misalnya 席を譲る（memberikan tempat duduk）."
           }
         ],
         "sentencePatterns": [
@@ -17066,8 +17058,8 @@
         ]
       },
       {
-        "title": "Keadaan, kualitas, dan pengelolaan",
-        "explanation": "Kosakata ini digunakan untuk menjelaskan situasi, cara menilai keadaan, jumlah yang sedikit atau melimpah, serta pengelolaan barang dan informasi.",
+        "title": "Sikap, jumlah, dan ketersediaan",
+        "explanation": "冷静（れいせい／tenang; berkepala dingin） menggambarkan sikap yang tidak mudah terbawa emosi ketika menghadapi keadaan. 僅か（わずか／sedikit; hanya sejumlah kecil） menyatakan jumlah atau perbedaan yang sangat kecil. 豊富（ほうふ／melimpah; kaya akan） dipakai untuk menyatakan bahwa sesuatu tersedia dalam jumlah banyak atau dimiliki dalam kadar tinggi.",
         "focusWords": [
           "冷静",
           "僅か",
@@ -17079,8 +17071,8 @@
             "meaning": "menilai dengan tenang"
           },
           {
-            "phrase": "ぼんやり<ruby>眺<rt>なが</rt></ruby>める",
-            "meaning": "memandang dengan tatapan kosong"
+            "phrase": "<ruby>冷静<rt>れいせい</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>する",
+            "meaning": "menangani sesuatu dengan tenang"
           },
           {
             "phrase": "<ruby>僅<rt>わず</rt></ruby>かな<ruby>違<rt>ちが</rt></ruby>い",
@@ -17088,27 +17080,11 @@
           },
           {
             "phrase": "<ruby>豊富<rt>ほうふ</rt></ruby>な<ruby>経験<rt>けいけん</rt></ruby>",
-            "meaning": "pengalaman yang luas"
+            "meaning": "pengalaman yang luas; kaya pengalaman"
           },
           {
-            "phrase": "データを<ruby>保存<rt>ほぞん</rt></ruby>する",
-            "meaning": "menyimpan data"
-          },
-          {
-            "phrase": "<ruby>保証<rt>ほしょう</rt></ruby><ruby>期<rt>き</rt></ruby><ruby>間<rt>かん</rt></ruby>",
-            "meaning": "masa garansi"
-          },
-          {
-            "phrase": "わがままを<ruby>言<rt>い</rt></ruby>う",
-            "meaning": "bersikap egois; memaksakan keinginan sendiri"
-          },
-          {
-            "phrase": "<ruby>設備<rt>せつび</rt></ruby>を<ruby>設置<rt>せっち</rt></ruby>する",
-            "meaning": "memasang fasilitas atau peralatan"
-          },
-          {
-            "phrase": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>点検<rt>てんけん</rt></ruby>する",
-            "meaning": "memeriksa mesin"
+            "phrase": "<ruby>豊富<rt>ほうふ</rt></ruby>な<ruby>資源<rt>しげん</rt></ruby>",
+            "meaning": "sumber daya yang melimpah"
           }
         ],
         "examples": [
@@ -17117,62 +17093,46 @@
             "translation": "Meskipun masalah terjadi, penting untuk menanganinya dengan tenang."
           },
           {
-            "kanji": "<ruby>休日<rt>きゅうじつ</rt></ruby>は<ruby>窓<rt>まど</rt></ruby>の<ruby>外<rt>そと</rt></ruby>をぼんやり<ruby>眺<rt>なが</rt></ruby>めていた。",
-            "translation": "Pada hari libur, saya memandang ke luar jendela dengan tatapan kosong."
+            "kanji": "どんな<ruby>場合<rt>ばあい</rt></ruby>でも、<ruby>冷静<rt>れいせい</rt></ruby>に<ruby>判断<rt>はんだん</rt></ruby>してください。",
+            "translation": "Dalam keadaan apa pun, silakan mengambil keputusan dengan tenang."
           },
           {
             "kanji": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>には、<ruby>僅<rt>わず</rt></ruby>かな<ruby>差<rt>さ</rt></ruby>しかなかった。",
             "translation": "Harga kedua produk itu hanya memiliki sedikit perbedaan."
           },
           {
-            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>は<ruby>自然<rt>しぜん</rt></ruby>が<ruby>豊富<rt>ほうふ</rt></ruby>で、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れる。",
-            "translation": "Daerah ini kaya akan alam sehingga banyak orang berkunjung."
+            "kanji": "<ruby>残<rt>のこ</rt></ruby>っている<ruby>時間<rt>じかん</rt></ruby>は<ruby>僅<rt>わず</rt></ruby>かなので、<ruby>急<rt>いそ</rt></ruby>ぎましょう。",
+            "translation": "Waktu yang tersisa hanya sedikit, jadi mari bergegas."
           },
           {
-            "kanji": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>写真<rt>しゃしん</rt></ruby>や<ruby>書類<rt>しょるい</rt></ruby>は、<ruby>別<rt>べつ</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>にも<ruby>保存<rt>ほぞん</rt></ruby>しておこう。",
-            "translation": "Mari simpan foto dan dokumen penting di tempat lain juga."
+            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>は<ruby>天然資源<rt>てんねんしげん</rt></ruby>が<ruby>豊富<rt>ほうふ</rt></ruby>だ。",
+            "translation": "Wilayah ini kaya akan sumber daya alam."
           },
           {
-            "kanji": "この<ruby>製品<rt>せいひん</rt></ruby>には<ruby>一年間<rt>いちねんかん</rt></ruby>の<ruby>保証<rt>ほしょう</rt></ruby>が<ruby>付<rt>つ</rt></ruby>いている。",
-            "translation": "Produk ini dilengkapi garansi selama satu tahun."
-          },
-          {
-            "kanji": "<ruby>子供<rt>こども</rt></ruby>がわがままを<ruby>言<rt>い</rt></ruby>って、なかなか<ruby>帰<rt>かえ</rt></ruby>ろうとしなかった。",
-            "translation": "Anak itu terus memaksakan keinginannya dan tidak kunjung mau pulang."
-          },
-          {
-            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>部屋<rt>へや</rt></ruby>にエアコンを<ruby>設置<rt>せっち</rt></ruby>した。",
-            "translation": "Saya memasang AC di kamar yang baru."
-          },
-          {
-            "kanji": "<ruby>使<rt>つか</rt></ruby>う<ruby>前<rt>まえ</rt></ruby>に、<ruby>機械<rt>きかい</rt></ruby>に<ruby>異常<rt>いじょう</rt></ruby>がないか<ruby>点検<rt>てんけん</rt></ruby>してください。",
-            "translation": "Sebelum digunakan, periksalah apakah mesin mengalami kelainan."
+            "kanji": "彼は<ruby>豊富<rt>ほうふ</rt></ruby>な<ruby>経験<rt>けいけん</rt></ruby>を<ruby>持<rt>も</rt></ruby>っている。",
+            "translation": "Dia memiliki pengalaman yang luas."
           }
         ],
         "usageNotes": [
           {
             "title": "冷静",
-            "text": "冷静（れいせい／tenang; berkepala dingin） menggambarkan sikap tetap tenang dan tidak terbawa emosi ketika menghadapi situasi."
+            "text": "冷静（れいせい／tenang; berkepala dingin） menggambarkan sikap yang tetap tenang dan mampu berpikir jernih ketika menghadapi situasi."
           },
           {
-            "title": "保証 dan 保障",
-            "text": "保証（ほしょう／jaminan; garansi atas kualitas atau ketentuan） berarti jaminan atau garansi atas kualitas/ketentuan. 保障（ほしょう／perlindungan; jaminan hak atau keamanan） lebih dekat dengan perlindungan atau jaminan keamanan dan hak."
+            "title": "僅か",
+            "text": "僅か（わずか） menunjukkan jumlah, selisih, atau waktu yang sangat sedikit. Kata ini dapat digunakan sebelum kata benda, misalnya 僅かな時間（わずかなじかん／waktu yang sangat singkat）."
           },
           {
-            "title": "わがまま",
-            "text": "わがまま berarti mementingkan keinginan sendiri tanpa cukup mempertimbangkan orang lain. Ungkapan わがままを言う（わがままをいう／memaksakan keinginan sendiri） berarti memaksakan keinginan."
-          },
-          {
-            "title": "設置する dan 点検する",
-            "text": "設置する（せっちする／memasang; menempatkan peralatan atau fasilitas） berarti memasang atau menempatkan peralatan/fasilitas. 点検する（てんけんする／memeriksa; melakukan inspeksi） berarti memeriksa kondisinya untuk memastikan semuanya berfungsi dengan baik."
+            "title": "豊富",
+            "text": "豊富（ほうふ） adalah kata sifat-na yang berarti melimpah atau kaya akan sesuatu. Contoh: 経験が豊富だ（けいけんがほうふだ／memiliki banyak pengalaman）."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Memandang dengan santai atau tanpa perhatian khusus",
-            "formula": "[Pelaku] は + [Pemandangan/objek] を + ぼんやり + 眺める（ながめる／memandang）。",
-            "explanation": "を menandai pemandangan atau objek yang dipandang. ぼんやり menerangkan cara memandang, yaitu tanpa fokus atau tanpa perhatian yang kuat. 眺める（ながめる／memandang atau memperhatikan pemandangan） menjadi kata kerja utama.",
-            "sourcePhrase": "ぼんやり眺める"
+            "title": "Menyatakan sumber daya yang melimpah",
+            "formula": "[Tempat/hal yang dibicarakan] は + [Sumber daya atau benda] が + 豊富（ほうふ／melimpah）だ。",
+            "explanation": "は memperkenalkan tempat atau hal yang dibicarakan. が menandai sesuatu yang tersedia dalam jumlah banyak. 豊富だ adalah bentuk predikat kata sifat-na yang menyatakan bahwa sesuatu melimpah atau tersedia dalam jumlah besar.",
+            "sourcePhrase": "資源が豊富だ"
           }
         ]
       },
@@ -17217,24 +17177,16 @@
             "translation": "Setelah mencuci rambut, keringkanlah dengan baik."
           },
           {
-            "kanji": "<ruby>指<rt>ゆび</rt></ruby>を<ruby>切<rt>き</rt></ruby>らないように、<ruby>包丁<rt>ほうちょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うときは<ruby>注意<rt>ちゅうい</rt></ruby>してください。",
-            "translation": "Berhati-hatilah saat menggunakan pisau agar jari tidak teriris."
-          },
-          {
             "kanji": "<ruby>歯<rt>は</rt></ruby>を<ruby>健康<rt>けんこう</rt></ruby>に<ruby>保<rt>たも</rt></ruby>つために、<ruby>毎日<rt>まいにち</rt></ruby><ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>磨<rt>みが</rt></ruby>いている。",
             "translation": "Saya menggosok gigi dengan teliti setiap hari agar gigi tetap sehat."
           },
           {
-            "kanji": "<ruby>転<rt>ころ</rt></ruby>んで<ruby>足首<rt>あしくび</rt></ruby>を<ruby>痛<rt>いた</rt></ruby>めたので、しばらく<ruby>走<rt>はし</rt></ruby>らないことにした。",
-            "translation": "Karena terjatuh dan mencederai pergelangan kaki, saya memutuskan untuk tidak berlari untuk sementara."
+            "kanji": "<ruby>寒<rt>さむ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>は、<ruby>首<rt>くび</rt></ruby>を<ruby>冷<rt>ひ</rt></ruby>やさないように<ruby>気<rt>き</rt></ruby>をつけている。",
+            "translation": "Pada hari yang dingin, saya berhati-hati agar leher tidak kedinginan."
           },
           {
-            "kanji": "<ruby>重<rt>おも</rt></ruby>い<ruby>物<rt>もの</rt></ruby>を<ruby>持<rt>も</rt></ruby>つときは、<ruby>背骨<rt>せぼね</rt></ruby>に<ruby>負担<rt>ふたん</rt></ruby>をかけないように<ruby>注意<rt>ちゅうい</rt></ruby>する。",
-            "translation": "Saat mengangkat benda berat, berhati-hatilah agar tidak membebani tulang belakang."
-          },
-          {
-            "kanji": "<ruby>食事<rt>しょくじ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>は<ruby>肘<rt>ひじ</rt></ruby>をテーブルにつかないようにしましょう。",
-            "translation": "Saat makan, usahakan untuk tidak meletakkan siku di atas meja."
+            "kanji": "<ruby>重<rt>おも</rt></ruby>い<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>長<rt>なが</rt></ruby>く<ruby>背負<rt>せお</rt></ruby>うと、<ruby>背中<rt>せなか</rt></ruby>が<ruby>疲<rt>つか</rt></ruby>れることがある。",
+            "translation": "Jika membawa barang berat di punggung dalam waktu lama, punggung bisa terasa lelah."
           }
         ],
         "usageNotes": [
@@ -17268,23 +17220,19 @@
         "collocations": [
           {
             "phrase": "<ruby>玄関<rt>げんかん</rt></ruby>で<ruby>靴<rt>くつ</rt></ruby>を<ruby>脱<rt>ぬ</rt></ruby>ぐ",
-            "meaning": "melepas sepatu di pintu masuk"
-          },
-          {
-            "phrase": "<ruby>家賃<rt>やちん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う",
-            "meaning": "membayar uang sewa"
-          },
-          {
-            "phrase": "<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>する",
-            "meaning": "mengubah alamat"
-          },
-          {
-            "phrase": "<ruby>日用品<rt>にちようひん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
-            "meaning": "membeli barang kebutuhan sehari-hari"
+            "meaning": "melepas sepatu di pintu masuk rumah"
           },
           {
             "phrase": "<ruby>寝室<rt>しんしつ</rt></ruby>の<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>ける",
             "meaning": "membuka jendela kamar tidur"
+          },
+          {
+            "phrase": "<ruby>家賃<rt>やちん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う",
+            "meaning": "membayar uang sewa rumah"
+          },
+          {
+            "phrase": "<ruby>日用品<rt>にちようひん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う",
+            "meaning": "membeli barang kebutuhan sehari-hari"
           }
         ],
         "examples": [
@@ -17297,28 +17245,16 @@
             "translation": "Saya membuka jendela kamar tidur untuk mengganti udara."
           },
           {
-            "kanji": "<ruby>廊下<rt>ろうか</rt></ruby>や<ruby>階段<rt>かいだん</rt></ruby>に<ruby>物<rt>もの</rt></ruby>を<ruby>置<rt>お</rt></ruby>かないでください。",
-            "translation": "Tolong jangan meletakkan barang di koridor atau tangga."
-          },
-          {
             "kanji": "<ruby>家賃<rt>やちん</rt></ruby>は<ruby>毎月<rt>まいつき</rt></ruby>の<ruby>月末<rt>げつまつ</rt></ruby>までに<ruby>払<rt>はら</rt></ruby>う<ruby>必要<rt>ひつよう</rt></ruby>がある。",
             "translation": "Uang sewa rumah harus dibayar paling lambat setiap akhir bulan."
-          },
-          {
-            "kanji": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したので、<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>住所変更<rt>じゅうしょへんこう</rt></ruby>の<ruby>手<rt>て</rt></ruby><ruby>続<rt>つづ</rt></ruby>きをした。",
-            "translation": "Karena pindah rumah, saya mengurus perubahan alamat di balai kota."
           },
           {
             "kanji": "<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>で、<ruby>毎日<rt>まいにち</rt></ruby><ruby>使<rt>つか</rt></ruby>う<ruby>日用品<rt>にちようひん</rt></ruby>を<ruby>買<rt>か</rt></ruby>った。",
             "translation": "Saya membeli barang kebutuhan sehari-hari di toko sekitar rumah."
           },
           {
-            "kanji": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>が<ruby>故障<rt>こしょう</rt></ruby>したので、<ruby>修理<rt>しゅうり</rt></ruby>を<ruby>頼<rt>たの</rt></ruby>んだ。",
-            "translation": "Karena kulkas rusak, saya meminta seseorang memperbaikinya."
-          },
-          {
-            "kanji": "<ruby>天井<rt>てんじょう</rt></ruby>の<ruby>照明<rt>しょうめい</rt></ruby>を<ruby>新<rt>あたら</rt></ruby>しいものに<ruby>取<rt>と</rt></ruby>り<ruby>替<rt>か</rt></ruby>えた。",
-            "translation": "Saya mengganti lampu langit-langit dengan yang baru."
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>寝室<rt>しんしつ</rt></ruby>には、<ruby>大<rt>おお</rt></ruby>きなベッドを<ruby>置<rt>お</rt></ruby>いた。",
+            "translation": "Saya meletakkan tempat tidur besar di kamar tidur yang baru."
           }
         ],
         "usageNotes": [
