@@ -22887,10 +22887,10 @@
         "meaning": "klinik; tempat praktik medis"
       },
       {
-        "kanji": "病院",
-        "kana": "びょういん",
-        "romaji": "byouin",
-        "meaning": "rumah sakit"
+        "kanji": "患者",
+        "kana": "かんじゃ",
+        "romaji": "kanja",
+        "meaning": "pasien; orang yang sedang menerima perawatan medis"
       },
       {
         "kanji": "病室",
@@ -23007,10 +23007,10 @@
         "meaning": "pemeriksaan kesehatan"
       },
       {
-        "kanji": "救急車",
-        "kana": "きゅうきゅうしゃ",
-        "romaji": "kyuukyuusha",
-        "meaning": "ambulans"
+        "kanji": "回復",
+        "kana": "かいふく",
+        "romaji": "kaifuku",
+        "meaning": "pemulihan; keadaan kembali sehat atau membaik"
       },
       {
         "kanji": "応急処置",
@@ -23106,12 +23106,12 @@
         ]
       },
       {
-        "title": "Petugas dan fasilitas rumah sakit",
-        "explanation": "看護師（かんごし／perawat） adalah tenaga kesehatan yang merawat pasien. 診療所（しんりょうじょ／klinik; tempat praktik medis） biasanya merupakan fasilitas medis yang lebih kecil daripada rumah sakit. 病院（びょういん／rumah sakit） adalah rumah sakit, 病室（びょうしつ／kamar pasien） merupakan kamar tempat pasien dirawat, dan 病棟（びょうとう／bangsal rumah sakit） adalah bagian atau bangunan rumah sakit yang menampung pasien.",
+        "title": "Petugas, pasien, dan fasilitas kesehatan",
+        "explanation": "看護師（かんごし／perawat） adalah tenaga kesehatan yang merawat pasien. 患者（かんじゃ／pasien） adalah orang yang menerima pemeriksaan atau perawatan medis. 診療所（しんりょうじょ／klinik; tempat praktik medis） merupakan fasilitas medis yang umumnya lebih kecil. 病室（びょうしつ／kamar pasien） merupakan kamar tempat pasien dirawat, sedangkan 病棟（びょうとう／bangsal rumah sakit） adalah bagian atau bangunan yang menampung pasien.",
         "focusWords": [
           "看護師",
+          "患者",
           "診療所",
-          "病院",
           "病室",
           "病棟"
         ],
@@ -23121,12 +23121,12 @@
             "meaning": "berkonsultasi dengan perawat"
           },
           {
-            "phrase": "<ruby>近<rt>ちか</rt></ruby>くの<ruby>診療所<rt>しんりょうじょ</rt></ruby>",
-            "meaning": "klinik di dekat sini"
+            "phrase": "<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>体調<rt>たいちょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa kondisi pasien"
           },
           {
-            "phrase": "<ruby>病院<rt>びょういん</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く",
-            "meaning": "bekerja di rumah sakit"
+            "phrase": "<ruby>近<rt>ちか</rt></ruby>くの<ruby>診療所<rt>しんりょうじょ</rt></ruby>",
+            "meaning": "klinik di dekat sini"
           },
           {
             "phrase": "<ruby>病室<rt>びょうしつ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る",
@@ -23134,7 +23134,7 @@
           },
           {
             "phrase": "<ruby>病棟<rt>びょうとう</rt></ruby>を<ruby>案内<rt>あんない</rt></ruby>する",
-            "meaning": "menunjukkan lokasi bangsal rumah sakit"
+            "meaning": "menunjukkan lokasi bangsal"
           }
         ],
         "examples": [
@@ -23147,22 +23147,22 @@
             "translation": "Saya berkonsultasi mengenai kesehatan di klinik dekat rumah."
           },
           {
-            "kanji": "<ruby>病院<rt>びょういん</rt></ruby>の<ruby>入口<rt>いりぐち</rt></ruby>で、<ruby>入院<rt>にゅういん</rt></ruby>している<ruby>家族<rt>かぞく</rt></ruby>の<ruby>病棟<rt>びょうとう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
-            "translation": "Di pintu masuk rumah sakit, saya memastikan bangsal tempat anggota keluarga dirawat."
+            "kanji": "<ruby>医療機関<rt>いりょうきかん</rt></ruby>の<ruby>入口<rt>いりぐち</rt></ruby>で、<ruby>入院<rt>にゅういん</rt></ruby>している<ruby>家族<rt>かぞく</rt></ruby>の<ruby>病棟<rt>びょうとう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
+            "translation": "Di pintu masuk fasilitas kesehatan, saya memastikan bangsal tempat anggota keluarga dirawat."
           },
           {
             "kanji": "<ruby>病室<rt>びょうしつ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>手<rt>て</rt></ruby>をきれいに<ruby>洗<rt>あら</rt></ruby>ってください。",
             "translation": "Sebelum masuk ke kamar pasien, harap cuci tangan dengan bersih."
           },
           {
-            "kanji": "この<ruby>病院<rt>びょういん</rt></ruby>には、<ruby>看護師<rt>かんごし</rt></ruby>が<ruby>二十四時間<rt>にじゅうよじかん</rt></ruby><ruby>勤務<rt>きんむ</rt></ruby>している<ruby>病棟<rt>びょうとう</rt></ruby>があります。",
-            "translation": "Rumah sakit ini memiliki bangsal yang dijaga perawat selama 24 jam."
+            "kanji": "この<ruby>医療機関<rt>いりょうきかん</rt></ruby>には、<ruby>看護師<rt>かんごし</rt></ruby>が<ruby>二十四時間<rt>にじゅうよじかん</rt></ruby><ruby>勤務<rt>きんむ</rt></ruby>している<ruby>病棟<rt>びょうとう</rt></ruby>があります。",
+            "translation": "Fasilitas kesehatan ini memiliki bangsal yang dijaga perawat selama 24 jam."
           }
         ],
         "usageNotes": [
           {
-            "title": "病院 dan 診療所",
-            "text": "病院（びょういん）は rumah sakit. 診療所（しんりょうじょ）は klinik atau tempat praktik medis yang umumnya lebih kecil."
+            "title": "患者 dan 看護師",
+            "text": "患者（かんじゃ）adalah orang yang menerima perawatan. 看護師（かんごし）adalah tenaga kesehatan yang memberikan perawatan."
           },
           {
             "title": "病室 dan 病棟",
@@ -23170,6 +23170,12 @@
           }
         ],
         "sentencePatterns": [
+          {
+            "title": "Memeriksa kondisi pasien",
+            "formula": "[Petugas kesehatan] は + 患者（かんじゃ／pasien）の + 体調（たいちょう／kondisi fisik）を + 確認する（かくにんする／memeriksa）。",
+            "explanation": "の menghubungkan pasien dengan kondisi fisiknya. を menandai hal yang diperiksa, sedangkan 確認する berarti memeriksa atau memastikan.",
+            "sourcePhrase": "患者の体調を確認する"
+          },
           {
             "title": "Berkonsultasi dengan perawat",
             "formula": "[Pasien/keluarga] は + 看護師（かんごし／perawat）に + [Masalah atau gejala] を + 相談する（そうだんする／berkonsultasi）。",
@@ -23224,7 +23230,7 @@
             "translation": "Karena kondisi saya membaik, saya berencana keluar dari rumah sakit minggu depan."
           },
           {
-            "kanji": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>薬<rt>くすり</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りに、<ruby>毎月<rt>まいつき</rt></ruby><ruby>病院<rt>びょういん</rt></ruby>へ<ruby>通院<rt>つういん</rt></ruby>しています。",
+            "kanji": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>薬<rt>くすり</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りに、<ruby>毎月<rt>まいつき</rt></ruby><ruby>医療機関<rt>びょういん</rt></ruby>へ<ruby>通院<rt>つういん</rt></ruby>しています。",
             "translation": "Kakek pergi ke rumah sakit setiap bulan untuk mendapatkan obat."
           },
           {
@@ -23293,7 +23299,7 @@
             "translation": "Dokter meresepkan obat sesuai dengan gejalanya."
           },
           {
-            "kanji": "<ruby>処方箋<rt>しょほうせん</rt></ruby>を<ruby>持<rt>も</rt></ruby>って、<ruby>病院<rt>びょういん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにある<ruby>薬局<rt>やっきょく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+            "kanji": "<ruby>処方箋<rt>しょほうせん</rt></ruby>を<ruby>持<rt>も</rt></ruby>って、<ruby>医療機関<rt>びょういん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにある<ruby>薬局<rt>やっきょく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
             "translation": "Saya membawa resep ke apotek yang berada dekat rumah sakit."
           },
           {
@@ -23402,79 +23408,84 @@
         ]
       },
       {
-        "title": "Pemeriksaan kesehatan dan keadaan darurat",
-        "explanation": "健康診断（けんこうしんだん／pemeriksaan kesehatan） adalah pemeriksaan kesehatan untuk mengetahui kondisi tubuh. 血液検査（けつえきけんさ／tes darah） merupakan tes darah. 救急車（きゅうきゅうしゃ／ambulans） adalah ambulans yang digunakan dalam keadaan darurat, sedangkan 応急処置（おうきゅうしょち／pertolongan pertama） adalah pertolongan pertama sebelum penanganan medis lebih lanjut. 療法（りょうほう／terapi; metode pengobatan） digunakan dalam istilah nama terapi atau metode pengobatan.",
+        "title": "Pemeriksaan kesehatan, pertolongan pertama, dan pemulihan",
+        "explanation": "健康診断（けんこうしんだん／pemeriksaan kesehatan） dilakukan untuk mengetahui kondisi tubuh. 血液検査（けつえきけんさ／tes darah） merupakan pemeriksaan sampel darah. 回復（かいふく／pemulihan） adalah proses ketika kondisi kesehatan kembali membaik. 応急処置（おうきゅうしょち／pertolongan pertama） adalah bantuan awal sebelum penanganan medis lebih lanjut, sedangkan 療法（りょうほう／terapi; metode pengobatan） adalah metode yang digunakan dalam perawatan.",
         "focusWords": [
           "健康診断",
-          "救急車",
+          "回復",
           "応急処置",
           "血液検査",
           "療法"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>年<rt>ねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby><ruby>健康診断<rt>けんこうしんだん</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
-            "meaning": "menjalani pemeriksaan kesehatan setahun sekali"
+            "phrase": "<ruby>健康診断<rt>けんこうしんだん</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
+            "meaning": "menjalani pemeriksaan kesehatan"
           },
           {
-            "phrase": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>ぶ",
-            "meaning": "memanggil ambulans"
+            "phrase": "<ruby>回復<rt>かいふく</rt></ruby>に<ruby>向<rt>む</rt></ruby>かう",
+            "meaning": "menuju pemulihan"
           },
           {
             "phrase": "<ruby>応急処置<rt>おうきゅうしょち</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける",
             "meaning": "mendapatkan pertolongan pertama"
           },
           {
-            "phrase": "<ruby>血液検査<rt>けつえきけんさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>",
-            "meaning": "hasil tes darah"
+            "phrase": "<ruby>血液検査<rt>けつえきけんさ</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う",
+            "meaning": "melakukan tes darah"
           },
           {
-            "phrase": "<ruby>運動療法<rt>うんどうりょうほう</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>入<rt>はい</rt></ruby>れる",
-            "meaning": "memasukkan terapi olahraga ke dalam perawatan"
+            "phrase": "<ruby>療法<rt>りょうほう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける",
+            "meaning": "melanjutkan terapi"
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>では、<ruby>年<rt>ねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby><ruby>健康診断<rt>けんこうしんだん</rt></ruby>を<ruby>受<rt>う</rt></ruby>けることになっています。",
-            "translation": "Di perusahaan, kami diwajibkan menjalani pemeriksaan kesehatan setahun sekali."
+            "kanji": "<ruby>会社<rt>かいしゃ</rt></ruby>では、<ruby>年<rt>ねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby><ruby>健康診断<rt>けんこうしんだん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>っています。",
+            "translation": "Di perusahaan, pemeriksaan kesehatan dilakukan satu kali setiap tahun."
           },
           {
-            "kanji": "<ruby>急<rt>きゅう</rt></ruby>に<ruby>具合<rt>ぐあい</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなった<ruby>人<rt>ひと</rt></ruby>がいたので、<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>びました。",
-            "translation": "Karena ada orang yang tiba-tiba merasa tidak enak badan, kami memanggil ambulans."
+            "kanji": "<ruby>適切<rt>てきせつ</rt></ruby>な<ruby>治療<rt>ちりょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けて、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>回復<rt>かいふく</rt></ruby>しています。",
+            "translation": "Setelah mendapatkan pengobatan yang tepat, kondisinya berangsur-angsur pulih."
           },
           {
-            "kanji": "けがをした<ruby>人<rt>ひと</rt></ruby>は、<ruby>病院<rt>びょういん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に<ruby>応急処置<rt>おうきゅうしょち</rt></ruby>を<ruby>受<rt>う</rt></ruby>けました。",
-            "translation": "Orang yang terluka mendapatkan pertolongan pertama sebelum pergi ke rumah sakit."
+            "kanji": "けがをした<ruby>人<rt>ひと</rt></ruby>は、<ruby>医療機関<rt>いりょうきかん</rt></ruby>で<ruby>応急処置<rt>おうきゅうしょち</rt></ruby>を<ruby>受<rt>う</rt></ruby>けました。",
+            "translation": "Orang yang terluka menerima pertolongan pertama di fasilitas kesehatan."
           },
           {
-            "kanji": "<ruby>血液検査<rt>けつえきけんさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>は、<ruby>来週<rt>らいしゅう</rt></ruby><ruby>説明<rt>せつめい</rt></ruby>してもらう<ruby>予定<rt>よてい</rt></ruby>です。",
-            "translation": "Hasil tes darah rencananya akan dijelaskan kepada saya minggu depan."
+            "kanji": "<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べるために、<ruby>血液検査<rt>けつえきけんさ</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>いました。",
+            "translation": "Tes darah dilakukan untuk menyelidiki penyebabnya."
           },
           {
-            "kanji": "<ruby>医師<rt>いし</rt></ruby>は、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>運動療法<rt>うんどうりょうほう</rt></ruby>を<ruby>勧<rt>すす</rt></ruby>めました。",
-            "translation": "Dokter menyarankan terapi olahraga sesuai dengan kondisi pasien."
+            "kanji": "この<ruby>療法<rt>りょうほう</rt></ruby>は、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>選<rt>えら</rt></ruby>ばれます。",
+            "translation": "Terapi ini dipilih sesuai dengan kondisi pasien."
           }
         ],
         "usageNotes": [
           {
             "title": "健康診断 dan 血液検査",
-            "text": "健康診断（けんこうしんだん）は pemeriksaan kesehatan secara umum. 血液検査（けつえきけんさ）は pemeriksaan sampel darah."
+            "text": "健康診断（けんこうしんだん）adalah pemeriksaan kesehatan secara umum. 血液検査（けつえきけんさ）adalah pemeriksaan yang menggunakan sampel darah."
           },
           {
-            "title": "救急車 dan 応急処置",
-            "text": "救急車（きゅうきゅうしゃ）は ambulans. 応急処置（おうきゅうしょち）は pertolongan awal sebelum penanganan medis lebih lanjut."
+            "title": "回復",
+            "text": "回復（かいふく）berarti kondisi kembali membaik setelah sakit, cedera, atau keadaan yang menurun."
+          },
+          {
+            "title": "応急処置",
+            "text": "応急処置（おうきゅうしょち）adalah pertolongan awal sebelum seseorang memperoleh penanganan medis lebih lanjut."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menjalani pemeriksaan kesehatan setahun sekali",
-            "formula": "年（ねん／tahun）に一度（いちど／sekali）+ [Orang] は + 健康診断（けんこうしんだん／pemeriksaan kesehatan）を + 受ける（うける／menjalani）。",
-            "explanation": "年（ねん／tahun）に一度（いちど／sekali） menyatakan frekuensi “setahun sekali”. は memperkenalkan orang yang menjalani pemeriksaan, sedangkan を menandai pemeriksaan kesehatan yang dilakukan. 受ける（うける／menerima atau menjalani） digunakan untuk pemeriksaan atau layanan.",
-            "sourcePhrase": "年に一度健康診断を受ける"
+            "title": "Menyatakan kondisi berangsur pulih",
+            "formula": "[Pasien/kondisi] は + 少しずつ（すこしずつ／sedikit demi sedikit）+ 回復する（かいふくする／pulih）。",
+            "explanation": "少しずつ menyatakan perubahan yang berlangsung bertahap. 回復する berarti kondisi kembali membaik.",
+            "sourcePhrase": "少しずつ回復する"
           }
         ]
       }
-    ]
+    ],
+    "vocabAttribution": "Kosakata 患者 dan 回復 di bab ini diadaptasi dari OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan dari daftar JLPT Jonathan Waller dan JMdict/EDRDG, lisensi CC BY-SA 4.0. Glos Bahasa Indonesia disunting untuk Fude; penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 32,
