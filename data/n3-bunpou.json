@@ -775,7 +775,7 @@
     "bab": 2,
     "level": "N3",
     "title": "N3 Bunpou 2: Kesan, Sebab-Akibat, dan Urutan Kejadian",
-    "tips": "Bab ini membahas cara menghubungkan sebab, kesempatan, dan perubahan. Kelompok utamanya meliputi <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> (につれて, にしたがって, に伴って, とともに). Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa, sedangkan ～ものがある dipakai untuk menilai daya atau kesan yang dimiliki sesuatu.<br><br><b>Pemisahan dari N4:</b> ～ようだ／みたいだ, ～ように (tujuan), ～とおりに, dan ～そうだ (様態／kesan dari penampilan) sudah dibahas di materi N4 Fude sehingga tidak diulang sebagai pola baru di sini.",
+    "tips": "Bab ini membahas <b>sebab serta akibat</b> (せいで, おかげで, あまり, ものだから), <b>urutan dan kesempatan</b> (ついでに, うちに, たびに), serta <b>perubahan yang berjalan beriringan</b> melalui につれて. Pola ～限りでは membatasi kesimpulan pada informasi yang diketahui atau diperiksa. Pola ～とともに dapat menyatakan tindakan bersama atau perubahan yang berlangsung seiring.<br><br><b>Pemisahan level:</b> ～にしたがって, ～に伴って, dan ～に応じて disimpan untuk daftar N2, bukan materi inti N3. Pola ～ものがある juga dipindahkan ke daftar N2.",
     "grammar": [
       {
         "level": "N3",
@@ -1100,90 +1100,6 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／Kata Benda + にしたがって — seiring ...; sesuai ...",
-        "formula": "[Kata Kerja bentuk kamus] + にしたがって、[perubahan lain]。<br>[Kata Benda] + にしたがって、[tindakan yang mengikuti]。<br>Kanji: ～に<ruby>従<rt>したが</rt></ruby>って（したがって／mengikuti; sesuai dengan）。",
-        "meaning": "(1) seiring ... (perubahan bertahap) (2) sesuai dengan ...; mengikuti ...",
-        "explanation": "Pola ini memiliki dua penggunaan yang perlu dibedakan. Pertama, menunjukkan bahwa satu perubahan berkembang seiring perubahan lain. Kedua, menunjukkan bahwa tindakan dilakukan dengan mengikuti instruksi, aturan, urutan, atau keadaan tertentu. Makna kedua sering memakai kata benda seperti 指示（しじ／instruksi; arahan）, ルール, atau 説明（せつめい／penjelasan）.",
-        "nuance": "Pada verba perubahan: dua hal berkembang sejalan. Pada kata benda aturan: tindakan mengikuti pedoman.",
-        "memo": "従う（したがう） = mengikuti atau mematuhi.",
-        "register": "Netral; bentuk tulisan cukup sering digunakan untuk makna “mengikuti”.",
-        "compare": [
-          {
-            "with": "～につれて",
-            "diff": "につれて berfokus pada dua perubahan bertahap; にしたがって juga dapat berarti mematuhi instruksi atau aturan."
-          },
-          {
-            "with": "～とおりに",
-            "diff": "とおりに menekankan melakukan persis seperti contoh/petunjuk; にしたがって menekankan mengikuti arahan atau aturan."
-          }
-        ],
-        "mistakes": [
-          "Jangan mencampur dua fungsi: “seiring berubah” dan “mengikuti aturan”.",
-          "Jika memakai kata benda, pastikan kata itu dapat menjadi pedoman atau sesuatu yang diikuti."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>気温<rt>きおん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がるにしたがって、<ruby>木<rt>き</rt></ruby>の<ruby>葉<rt>は</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなった。",
-            "id": "Seiring suhu menurun, daun-daun pohon berubah menjadi merah."
-          },
-          {
-            "kanji": "<ruby>説明書<rt>せつめいしょ</rt></ruby>にしたがって、<ruby>機械<rt>きかい</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>ててください。",
-            "id": "Silakan rakit mesin sesuai petunjuk."
-          },
-          {
-            "kanji": "<ruby>時代<rt>じだい</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>にしたがって、<ruby>生活<rt>せいかつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>も<ruby>変<rt>か</rt></ruby>わってきた。",
-            "id": "Seiring perubahan zaman, cara hidup juga ikut berubah."
-          },
-          {
-            "kanji": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づくにしたがって、<ruby>緊張<rt>きんちょう</rt></ruby>してきた。",
-            "id": "Seiring semakin dekatnya hari ujian, saya mulai merasa gugup."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Kerja bentuk kamus／Kata Benda + に伴って — seiring dengan ...; disertai ...",
-        "formula": "[Kata Kerja bentuk kamus] + に伴って（ともなって／seiring dengan）。<br>[Kata Benda] + に伴って（ともなって／seiring dengan）／に伴う（ともなう／menyertai） + [Kata Benda]。",
-        "meaning": "seiring dengan ...; bersamaan dengan ...; disertai ...",
-        "explanation": "Dipakai untuk menyatakan bahwa suatu perubahan atau kejadian <b>diikuti perubahan lain</b>. Lebih formal daripada につれて dan sering muncul pada laporan, berita, atau penjelasan sosial. Bentuk ～に<ruby>伴<rt>ともな</rt></ruby>う（ともなう／menyertai） dipakai sebelum kata benda untuk menerangkan sesuatu yang menyertai suatu perubahan.",
-        "nuance": "Hubungan dua perubahan atau akibat yang muncul bersama; terasa objektif dan formal.",
-        "memo": "伴う（ともなう） = menyertai atau mengikuti sebagai akibat.",
-        "register": "Cenderung formal, umum pada tulisan, laporan, dan berita.",
-        "compare": [
-          {
-            "with": "～につれて",
-            "diff": "につれて menekankan perubahan bertahap yang saling berkaitan; に伴って lebih formal dan dapat menyoroti perubahan/kejadian yang menyertai."
-          },
-          {
-            "with": "～に応じて",
-            "diff": "に応じて berarti sesuatu disesuaikan menurut kondisi; に伴って berarti perubahan lain menyertai suatu kejadian."
-          }
-        ],
-        "mistakes": [
-          "Sambungkan dengan verba bentuk kamus atau kata benda.",
-          "Jangan gunakan untuk dua aktivitas biasa yang tidak memiliki hubungan perubahan atau keterkaitan."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>人口<rt>じんこう</rt></ruby>の<ruby>増加<rt>ぞうか</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>って、<ruby>住宅<rt>じゅうたく</rt></ruby>が<ruby>不足<rt>ふそく</rt></ruby>している。",
-            "id": "Seiring pertambahan penduduk, perumahan menjadi tidak mencukupi."
-          },
-          {
-            "kanji": "<ruby>技術<rt>ぎじゅつ</rt></ruby>の<ruby>進歩<rt>しんぽ</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>い、<ruby>仕事<rt>しごと</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>も<ruby>変化<rt>へんか</rt></ruby>した。",
-            "id": "Seiring kemajuan teknologi, cara bekerja juga berubah."
-          },
-          {
-            "kanji": "<ruby>制度<rt>せいど</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>う<ruby>手続<rt>てつづ</rt></ruby>きを<ruby>説明<rt>せつめい</rt></ruby>します。",
-            "id": "Saya akan menjelaskan prosedur yang menyertai perubahan sistem."
-          },
-          {
-            "kanji": "<ruby>高齢化<rt>こうれいか</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>って、<ruby>医療<rt>いりょう</rt></ruby>サービスの<ruby>需要<rt>じゅよう</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっている。",
-            "id": "Seiring bertambahnya penduduk lanjut usia, kebutuhan layanan medis meningkat."
-          }
-        ]
-      },
-      {
-        "level": "N3",
         "pattern": "Kata Benda／Kata Kerja bentuk kamus + とともに — bersama ...; seiring ...",
         "formula": "[Kata Benda] + とともに + [kalimat]。<br>[Kata Kerja bentuk kamus] + とともに + [perubahan/tindakan]。",
         "meaning": "(1) bersama dengan ... (2) seiring ...; bersamaan dengan ...",
@@ -1347,48 +1263,6 @@
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>年齢<rt>ねんれい</rt></ruby>のわりに、<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>がしっかりしている。",
             "id": "Untuk ukuran usianya, cara berpikirnya cukup matang."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Benda + に応じて — sesuai dengan ...; menurut ...",
-        "formula": "[Kata Benda] + に応じて（おうじて／sesuai dengan） + [tindakan/hasil]。<br>[Kata Benda] + に応じた（おうじた／yang disesuaikan dengan） + [Kata Benda]。",
-        "meaning": "sesuai dengan ...; berdasarkan ...; menyesuaikan dengan ...",
-        "explanation": "Dipakai ketika tindakan, keputusan, atau perlakuan disesuaikan menurut kebutuhan, keadaan, tingkat, atau perubahan tertentu. Pola ini sering muncul dalam konteks layanan, aturan, pendidikan, dan penjelasan formal.",
-        "nuance": "Ada penyesuaian yang mengikuti kondisi atau kebutuhan, bukan sekadar perubahan yang terjadi bersamaan.",
-        "memo": "応じる（おうじる） = menanggapi atau menyesuaikan diri.",
-        "register": "Netral hingga formal; sering dipakai dalam pengumuman dan tulisan.",
-        "compare": [
-          {
-            "with": "～にしたがって",
-            "diff": "に応じて menekankan penyesuaian berdasarkan kondisi; にしたがって dapat berarti mengikuti instruksi atau perubahan bertahap."
-          },
-          {
-            "with": "～によって",
-            "diff": "によって dapat menunjukkan perbedaan bergantung pada faktor; に応じて menekankan tindakan/hasil yang disesuaikan."
-          }
-        ],
-        "mistakes": [
-          "Bagian sebelum に応じて biasanya berupa faktor yang menjadi dasar penyesuaian.",
-          "Jangan gunakan untuk perubahan alami yang tidak melibatkan penyesuaian tindakan atau hasil."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>年齢<rt>ねんれい</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じて、<ruby>運動<rt>うんどう</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>を<ruby>変<rt>か</rt></ruby>えます。",
-            "id": "Kami mengubah jenis olahraga sesuai usia."
-          },
-          {
-            "kanji": "<ruby>経験<rt>けいけん</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じた<ruby>仕事<rt>しごと</rt></ruby>を<ruby>任<rt>まか</rt></ruby>せます。",
-            "id": "Kami memberikan pekerjaan yang sesuai dengan pengalaman."
-          },
-          {
-            "kanji": "<ruby>必要<rt>ひつよう</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じて、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>追加<rt>ついか</rt></ruby>してください。",
-            "id": "Silakan tambahkan bahan sesuai kebutuhan."
-          },
-          {
-            "kanji": "<ruby>経験<rt>けいけん</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じて、<ruby>仕事<rt>しごと</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
-            "id": "Isi pekerjaan berubah sesuai dengan pengalaman."
           }
         ]
       },
@@ -1729,48 +1603,6 @@
           {
             "kanji": "<ruby>現在<rt>げんざい</rt></ruby><ruby>分<rt>わ</rt></ruby>かっている<ruby>限<rt>かぎ</rt></ruby>りでは、<ruby>計画<rt>けいかく</rt></ruby>に<ruby>変更<rt>へんこう</rt></ruby>はありません。",
             "id": "Sejauh yang diketahui saat ini, tidak ada perubahan pada rencana tersebut."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Klausa penjelas + ものがある — ada sesuatu yang ...; memiliki daya／kesan yang ...",
-        "formula": "[Klausa bentuk biasa yang menjelaskan kualitas／pengaruh] + ものがある。<br>[Kata Sifat-い] + ものがある。<br>[Kata Sifat-な] + な + ものがある。",
-        "meaning": "ada sesuatu yang mengesankan／menyentuh／menarik pada ...; memiliki daya atau kualitas tertentu",
-        "explanation": "～ものがある dipakai untuk menilai bahwa seseorang, karya, tindakan, atau keadaan memiliki <b>suatu kualitas atau daya yang kuat</b> sehingga menimbulkan kesan tertentu pada orang yang mengamatinya. “もの” di sini bukan benda konkret, melainkan kualitas atau unsur yang sulit dijelaskan secara singkat.",
-        "nuance": "Sering dipakai saat memberi penilaian terhadap karya, penampilan, ucapan, atau pengalaman. Ungkapan ini membuat penilaian terdengar lebih reflektif daripada sekadar mengatakan “bagus” atau “menarik”.",
-        "memo": "Contoh ungkapan: 心を動かすものがある (ada sesuatu yang menggerakkan hati), 考えさせられるものがある (ada sesuatu yang membuat orang berpikir).",
-        "register": "Netral hingga formal; lazim dalam ulasan, tulisan, dan penilaian yang agak reflektif.",
-        "compare": [
-          {
-            "with": "～ところがある",
-            "diff": "～ところがある menunjuk sisi atau bagian tertentu dari seseorang／sesuatu. ～ものがある menekankan kesan atau daya yang ditimbulkan oleh kualitas tersebut."
-          },
-          {
-            "with": "～ものだ",
-            "diff": "～ものだ dapat menyatakan kebiasaan, kewajaran, atau kenangan. ～ものがある menyatakan adanya kualitas atau kesan yang terasa kuat."
-          }
-        ],
-        "mistakes": [
-          "Jangan menerjemahkan もの sebagai benda fisik dalam pola ini; maknanya adalah kualitas, daya, atau unsur yang menimbulkan kesan.",
-          "Gunakan pola ini ketika ingin menyampaikan penilaian yang memiliki dasar atau kesan tertentu, bukan sebagai pengganti umum untuk あります."
-        ],
-        "examples": [
-          {
-            "kanji": "この<ruby>作品<rt>さくひん</rt></ruby>には、<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>の<ruby>心<rt>こころ</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かすものがある。",
-            "id": "Karya ini memiliki sesuatu yang mampu menggerakkan hati orang yang melihatnya."
-          },
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>演奏<rt>えんそう</rt></ruby>には、<ruby>人<rt>ひと</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>きつけるものがある。",
-            "id": "Permainannya memiliki daya tarik yang memikat orang."
-          },
-          {
-            "kanji": "この<ruby>町<rt>まち</rt></ruby>の<ruby>風景<rt>ふうけい</rt></ruby>には、どこか<ruby>懐<rt>なつ</rt></ruby>かしいものがある。",
-            "id": "Pemandangan kota ini memiliki sesuatu yang terasa akrab dan membangkitkan kenangan."
-          },
-          {
-            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>には、<ruby>考<rt>かんが</rt></ruby>えさせられるものがある。",
-            "id": "Kata-katanya mengandung sesuatu yang membuat orang merenung."
           }
         ]
       }
@@ -2203,7 +2035,7 @@
     "bab": 3,
     "level": "N3",
     "title": "N3 Bunpou 3: Nasihat, Penilaian, dan Sudut Pandang",
-    "tips": "Bab ini membahas <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって, から見ると), serta <b>cakupan, penambahan, dan pembatasan</b> (に限らず, に加えて, のみならず, からといって, にすぎない, さえ, を得ない).<br><br><b>Bedakan pola penambahan yang mirip:</b><br>• <b>に限らず</b> memperluas cakupan: bukan hanya kelompok A, kelompok lain juga termasuk.<br>• <b>に加えて</b> menambahkan unsur B pada unsur A yang sudah disebutkan.<br>• <b>のみならず</b> menyatakan 'tidak hanya ..., tetapi juga ...' dengan nuansa lebih formal dan tertulis.<br><br><b>Bedakan penilaian:</b> ～にすぎない membatasi sesuatu sebagai 'hanya／sekadar'; ～にほかならない (disimpan untuk N2) justru menegaskan bahwa sesuatu 'tidak lain adalah' hal tersebut. ～に違いない menyatakan keyakinan kuat atau dugaan, bukan identifikasi yang ditegaskan.<br><br><b>Penguatan dari N5:</b> ～について sudah diperkenalkan sebagai penanda topik pembicaraan. Di bab ini, pola tersebut hanya menjadi pengingat dan pembanding dengan ～に関して yang lebih formal, bukan pola tata bahasa baru N3.",
+    "tips": "Bab ini membahas <b>nasihat dan penilaian</b> (ことだ, べきだ, くせに, にちがいない), <b>sudut pandang dan hubungan</b> (として, にとって, に対して, によって, から見ると), serta <b>pembatasan, penegasan, dan hubungan antargagasan</b> (に加えて, からといって, さえ, を得ない, 反面, 一方で).<br><br><b>Pemisahan level:</b> ～に限らず, ～のみならず, dan ～にすぎない disimpan untuk daftar N2. ～について／～に関して tetap menjadi pengingat atau pembanding, bukan pola baru yang perlu dipelajari ulang.",
     "grammar": [
       {
         "level": "N3",
@@ -2665,49 +2497,6 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Benda + に限らず — tidak terbatas pada ...; bukan hanya ...",
-        "formula": "[Kata Benda] + に限らず（かぎらず／tidak terbatas pada） + [cakupan yang lebih luas]。<br>Sering dipasangkan dengan ～も／～にも。",
-        "meaning": "tidak terbatas pada ...; bukan hanya ...; baik ... maupun ...",
-        "explanation": "Dipakai untuk menyatakan bahwa sesuatu tidak hanya berlaku bagi kategori yang disebutkan, tetapi juga mencakup kategori lain. Sering digunakan untuk memperluas cakupan dari kelompok tertentu ke kelompok yang lebih umum.",
-        "nuance": "Memperluas cakupan; tidak membatasi pernyataan pada satu kelompok.",
-        "memo": "限る（かぎる） = membatasi. に限らず = tidak dibatasi hanya pada ...",
-        "register": "Netral hingga formal; sering muncul pada penjelasan umum.",
-        "compare": [
-          {
-            "with": "～だけでなく",
-            "diff": "だけでなく menambahkan unsur lain; に限らず menegaskan bahwa cakupannya tidak terbatas pada kelompok pertama."
-          },
-          {
-            "with": "～に限って",
-            "diff": "に限らず memperluas cakupan; に限って dapat berarti khusus pada saat/kelompok tertentu, sering dengan rasa “justru”."
-          }
-        ],
-        "mistakes": [
-          "Sesudah に限らず biasanya disebutkan kelompok lain atau cakupan yang lebih luas.",
-          "Jangan gunakan untuk menyatakan “hanya”; maknanya justru tidak terbatas."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>多<rt>おお</rt></ruby>くの<ruby>国<rt>くに</rt></ruby>でこの<ruby>問題<rt>もんだい</rt></ruby>がある。",
-            "id": "Masalah ini ada di banyak negara, tidak terbatas di Jepang."
-          },
-          {
-            "kanji": "<ruby>子供<rt>こども</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>大人<rt>おとな</rt></ruby>もこのゲームを<ruby>楽<rt>たの</rt></ruby>しんでいる。",
-            "id": "Bukan hanya anak-anak, orang dewasa juga menikmati permainan ini."
-          },
-          {
-            "kanji": "<ruby>平日<rt>へいじつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>週末<rt>しゅうまつ</rt></ruby>も<ruby>図書館<rt>としょかん</rt></ruby>は<ruby>開<rt>あ</rt></ruby>いている。",
-            "id": "Perpustakaan buka bukan hanya pada hari kerja, tetapi juga akhir pekan."
-          },
-          {
-            "kanji": "このサービスは<ruby>学生<rt>がくせい</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>社会人<rt>しゃかいじん</rt></ruby>も<ruby>利用<rt>りよう</rt></ruby>できる。",
-            "id": "Layanan ini tidak hanya dapat digunakan oleh pelajar, tetapi juga oleh pekerja."
-          }
-        ],
-        "n3Focus": "Pola ini dipertahankan di N3 karena tercantum juga dalam rujukan khusus N3. Fokus N3: memperluas cakupan dari kelompok yang disebutkan ke kelompok lain, bukan menyatakan 'tanpa memandang' seperti を問わず."
-      },
-      {
-        "level": "N3",
         "pattern": "Kata Benda + に加えて — ditambah ...; selain ... juga ...",
         "formula": "[Kata Benda] + に加えて（くわえて／ditambah; selain itu）、[tambahan]。<br>[Kata Benda] + に加え（くわえ／ditambah; selain itu） + [tambahan]。",
         "meaning": "ditambah ...; selain ... juga ...; di samping ...",
@@ -2748,49 +2537,6 @@
           }
         ],
         "n3Focus": "Pola ini dipertahankan di N3 karena digunakan dalam beberapa kurikulum N3. Fokus N3: menambahkan satu unsur pada unsur pertama; bedakan dari のみならず yang lebih formal."
-      },
-      {
-        "level": "N3",
-        "pattern": "Kalimat biasa／Kata Benda + のみならず — tidak hanya ... tetapi juga ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + のみならず。<br>[Kata Sifat-な] + である + のみならず。<br>[Kata Benda] + のみならず。",
-        "meaning": "tidak hanya ... tetapi juga ...; bukan saja ... bahkan ...",
-        "explanation": "Pola formal untuk menyatakan bahwa suatu hal tidak berhenti pada unsur pertama dan mencakup unsur tambahan yang lebih luas. Sering muncul dalam tulisan, pidato, laporan, atau konteks resmi. Pasangan sesudahnya dapat berupa ～も, ～まで, atau klausa yang memperluas cakupan.",
-        "nuance": "Lebih formal daripada だけでなく; sering memberi kesan argumentatif atau tertulis.",
-        "memo": "のみ = hanya; ならず = bukan. Secara harfiah “bukan hanya ...”.",
-        "register": "Formal atau tulisan; lebih jarang dalam percakapan santai.",
-        "compare": [
-          {
-            "with": "～だけでなく",
-            "diff": "だけでなく lebih umum dan mudah dipakai dalam percakapan; のみならず lebih formal."
-          },
-          {
-            "with": "～ばかりか",
-            "diff": "ばかりか sering menambahkan hal yang lebih mengejutkan atau kuat; のみならず lebih netral-formal."
-          }
-        ],
-        "mistakes": [
-          "Jangan memakai bentuk だ tepat sebelum のみならず untuk kata benda; kata benda dapat langsung diikuti のみならず.",
-          "Untuk kata sifat-な, gunakan である dalam bentuk formal."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>英語<rt>えいご</rt></ruby>のみならず、<ruby>中国語<rt>ちゅうごくご</rt></ruby>も<ruby>話<rt>はな</rt></ruby>せる。",
-            "id": "Dia tidak hanya bisa bahasa Inggris, tetapi juga bahasa Mandarin."
-          },
-          {
-            "kanji": "<ruby>環境問題<rt>かんきょうもんだい</rt></ruby>は<ruby>都市<rt>とし</rt></ruby>のみならず、<ruby>地方<rt>ちほう</rt></ruby>にも<ruby>影響<rt>えいきょう</rt></ruby>している。",
-            "id": "Masalah lingkungan memengaruhi bukan hanya kota, tetapi juga daerah."
-          },
-          {
-            "kanji": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>優秀<rt>ゆうしゅう</rt></ruby>であるのみならず、<ruby>人柄<rt>ひとがら</rt></ruby>もすばらしい。",
-            "id": "Dia bukan hanya unggul, tetapi kepribadiannya juga luar biasa."
-          },
-          {
-            "kanji": "この<ruby>地域<rt>ちいき</rt></ruby>は<ruby>観光客<rt>かんこうきゃく</rt></ruby>のみならず、<ruby>地元<rt>じもと</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にも<ruby>人気<rt>にんき</rt></ruby>がある。",
-            "id": "Daerah ini populer bukan hanya di kalangan wisatawan, tetapi juga penduduk setempat."
-          }
-        ],
-        "n3Focus": "Pola ini dipertahankan sebagai bentuk penambahan formal yang juga diajarkan dalam sebagian kurikulum N3. Fokus N3: mengenali arti 'tidak hanya ... tetapi juga ...' serta register tertulisnya."
       },
       {
         "level": "N3",
@@ -3045,49 +2791,6 @@
             "id": "Asalkan menulis nama saja, formulir ini bisa diserahkan."
           }
         ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kata Benda／Kalimat biasa + にすぎない — tidak lebih dari ...; hanya ...",
-        "formula": "[Kata Benda] + にすぎない。<br>[Kata Kerja bentuk biasa] + にすぎない。<br>Bentuk yang menegaskan batas: ただの～にすぎない。",
-        "meaning": "tidak lebih dari ...; hanya ...; sekadar ...",
-        "explanation": "Dipakai untuk mengecilkan atau membatasi arti sesuatu: hal itu hanyalah satu contoh, satu pendapat, atau bagian kecil dari keseluruhan. Sering muncul dalam penjelasan formal atau argumentasi untuk menegaskan bahwa sesuatu tidak boleh dianggap lebih besar dari kenyataannya.",
-        "nuance": "Membatasi nilai atau cakupan; dapat terdengar merendahkan atau objektif tergantung konteks.",
-        "memo": "すぎない = tidak melewati. にすぎない = tidak lebih dari itu.",
-        "register": "Cenderung formal atau tulisan; dapat dipakai dalam percakapan yang serius.",
-        "compare": [
-          {
-            "with": "～だけ",
-            "diff": "だけ netral menyatakan “hanya”; にすぎない lebih menekankan bahwa sesuatu tidak lebih dari batas tersebut."
-          },
-          {
-            "with": "～わけではない",
-            "diff": "わけではない menyangkal suatu kesimpulan; にすぎない membatasi sesuatu sebagai “sekadar ...”."
-          }
-        ],
-        "mistakes": [
-          "Jangan gunakan untuk menambahkan makna “saja” tanpa konteks pembatasan; perhatikan nada kalimat.",
-          "Pola ini lebih sering dipakai pada penilaian atau penjelasan daripada percakapan santai."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>は<ruby>一<rt>ひと</rt></ruby>つの<ruby>意見<rt>いけん</rt></ruby>にすぎない。",
-            "id": "Penjelasannya tidak lebih dari satu pendapat."
-          },
-          {
-            "kanji": "これは<ruby>始<rt>はじ</rt></ruby>まりにすぎません。",
-            "id": "Ini tidak lebih dari sebuah permulaan."
-          },
-          {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をしたにすぎない。",
-            "id": "Saya hanya melakukan pekerjaan saya sendiri."
-          },
-          {
-            "kanji": "これは<ruby>個人的<rt>こじんてき</rt></ruby>な<ruby>意見<rt>いけん</rt></ruby>にすぎません。",
-            "id": "Ini tidak lebih dari pendapat pribadi."
-          }
-        ],
-        "n3Focus": "Pola ini memiliki klasifikasi N3 dan N2 pada sumber yang berbeda. Fude mempertahankannya di N3 karena tercantum pada rujukan N3; fokusnya adalah pembatasan makna 'hanya／sekadar'."
       },
       {
         "level": "N3",
@@ -5930,7 +5633,7 @@
     "bab": 6,
     "level": "N3",
     "title": "N3 Bunpou 6: Sikap, Konsesi, dan Prasyarat",
-    "tips": "Bab ini membahas sikap enggan melakukan sesuatu (ようとしない), maksud atau anggapan pembicara (Vたつもりだった／Nのつもりで), ajakan akrab untuk mencoba (てごらん), hubungan konsesi atau pertentangan (ながらも、にしても、とはいえ), prasyarat yang harus dipenuhi terlebih dahulu (ないことには～ない), serta tindakan yang dilakukan berulang kali (てばかりいる).<br><br><b>Pemisahan dari N4:</b> ～ながら yang berarti “sambil melakukan dua kegiatan” sudah dipelajari di N4 Bab 28. ～つもりです (V kamus／Vない + つもり), ～てほしい, ～たらどうですか, ～ばよかった, ～てもかまわない, dan ～たがる juga sudah tersedia di materi N4; pola-pola tersebut tidak diajarkan ulang sebagai materi baru. ～ようとする sudah diperkenalkan di Bab 2 N3; di sini fokusnya adalah bentuk negatif ～ようとしない. Pada ～つもり, fokus N3 adalah Vたつもりだった dan Nのつもりで, bukan pola niat dasar N4.",
+    "tips": "Bab ini membahas sikap enggan melakukan sesuatu (ようとしない), maksud atau anggapan pembicara (Vたつもりだった／Nのつもりで), ajakan akrab untuk mencoba (てごらん), hubungan konsesi atau pertentangan (ながらも、にしても), prasyarat yang harus dipenuhi terlebih dahulu (ないことには～ない), serta tindakan yang dilakukan berulang kali (てばかりいる).<br><br><b>Pemisahan level:</b> ～とはいえ dipindahkan ke staging N1, bukan materi inti N3. ～ながらも berbeda dari ～ながら N4 yang menyatakan dua kegiatan berlangsung bersamaan.",
     "grammar": [
       {
         "level": "N3",
@@ -6172,43 +5875,6 @@
           {
             "kanji": "<ruby>反対<rt>はんたい</rt></ruby>するにしても、<ruby>理由<rt>りゆう</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>してください。",
             "id": "Sekalipun menolak, tolong jelaskan alasannya."
-          }
-        ]
-      },
-      {
-        "level": "N3",
-        "pattern": "Kalimat bentuk biasa + とはいえ — meskipun ...; walaupun ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + とはいえ。<br>[Kata Benda] + とはいえ。<br>[Kata Sifat-な] + だ + とはいえ。",
-        "meaning": "meskipun ...; walaupun demikian ...",
-        "explanation": "とはいえ mengakui bahwa pernyataan sebelumnya benar, tetapi kemudian menambahkan fakta yang membatasi atau berlawanan. Pola ini sering muncul dalam tulisan dan penjelasan yang lebih formal.",
-        "nuance": "Kurang lebih berarti ‘memang benar ..., tetapi ...’.",
-        "memo": "Biasanya diikuti klausa yang menunjukkan pengecualian atau kenyataan yang berbeda dari dugaan awal.",
-        "register": "Netral sampai formal; lebih sering dalam tulisan daripada percakapan santai.",
-        "compare": [
-          {
-            "with": "～ものの",
-            "diff": "Keduanya menyatakan pertentangan. とはいえ terasa seperti mengakui suatu fakta sebelum memberi batasan; ものの menghubungkan dua fakta yang berlawanan."
-          }
-        ],
-        "mistakes": [
-          "Jangan memakai とはいえ tanpa hubungan kontras yang jelas dengan kalimat setelahnya."
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>春<rt>はる</rt></ruby>とはいえ、<ruby>朝<rt>あさ</rt></ruby>はまだ<ruby>寒<rt>さむ</rt></ruby>い。",
-            "id": "Meskipun sudah musim semi, pagi hari masih dingin."
-          },
-          {
-            "kanji": "<ruby>経験者<rt>けいけんしゃ</rt></ruby>とはいえ、<ruby>失敗<rt>しっぱい</rt></ruby>することはあります。",
-            "id": "Meskipun sudah berpengalaman, seseorang tetap bisa melakukan kesalahan."
-          },
-          {
-            "kanji": "<ruby>経験<rt>けいけん</rt></ruby>があるとはいえ、<ruby>油断<rt>ゆだん</rt></ruby>してはいけません。",
-            "id": "Meskipun sudah berpengalaman, kita tidak boleh lengah."
-          },
-          {
-            "kanji": "<ruby>便利<rt>べんり</rt></ruby>だとはいえ、<ruby>使<rt>つか</rt></ruby>いすぎると<ruby>体<rt>からだ</rt></ruby>に<ruby>負担<rt>ふたん</rt></ruby>がかかります。",
-            "id": "Walaupun praktis, jika digunakan berlebihan, tubuh akan terbebani."
           }
         ]
       },
