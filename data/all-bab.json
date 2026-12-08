@@ -5270,166 +5270,150 @@
   {
     "bab": 39,
     "level": "N4",
-    "title": "Alasan dan Pertentangan",
-    "tips": "<b>Urutan materi inti:</b> bentuk て／なくて untuk sebab yang berkaitan dengan tindakan atau keadaan; い-adj くて／な-adj で／Nで untuk sebab; kemudian ので untuk menjelaskan alasan dengan halus.<br><br><b>Catatan audit:</b> pola のに dan ために yang ada pada JSON awal dipertahankan sebagai pengayaan dan bukan dipindahkan diam-diam menjadi grammar inti Bab 39.",
+    "title": "Menyatakan Sebab dan Alasan",
+    "tips": "<b>Urutan empat pola inti:</b> (1) Vて／Vなくて untuk menyatakan kejadian atau keadaan yang menimbulkan perasaan/hasil; (2) い-adjektiva くて／な-adjektiva で untuk menyatakan sebab berupa sifat atau keadaan; (3) kata benda + で untuk menyatakan peristiwa atau keadaan sebagai penyebab; dan (4) bentuk biasa + ので untuk menyampaikan alasan dengan lebih halus.<br><br><b>Perbedaan penting:</b> pada pola Vて／くて／で, klausa berikutnya umumnya menyatakan perasaan, keadaan, atau akibat yang muncul secara alami. Jangan langsung memakai ajakan, perintah, permintaan, atau kehendak pembicara setelah pola tersebut. Untuk alasan yang diikuti permintaan, izin, ajakan, atau keputusan, gunakan ので (atau から sesuai konteks).<br><br><b>Bentuk negatif:</b> Vない → Vなくて. Jangan tertukar dengan Vないで yang menyatakan melakukan tindakan lain tanpa melakukan V1 (Bab 34).<br><br><b>Perbedaan dengan materi lain:</b> ～のに yang berarti “padahal/meskipun” dipelajari pada Bab 45, sedangkan ～ために untuk tujuan dipelajari pada Bab 42. Keduanya tidak termasuk pola inti Bab 39.",
     "grammar": [
       {
-        "pattern": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, ...",
-        "formula": "Kata kerja positif: V bentuk て + hasil/reaksi。<br>Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。<br><br>Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。",
-        "meaning": "Karena V / setelah mengalami V, ...",
-        "explanation": "<b>Fungsi:</b> menghubungkan sebab/peristiwa awal dengan reaksi, perasaan, atau akibat. Bentuk て sering dipakai ketika tindakan atau kejadian pertama menimbulkan reaksi seperti terkejut, senang, sedih, lega, atau situasi tertentu.<br><br><b>Vなくて:</b> dibentuk dari bentuk ない dengan mengganti い menjadi くて. Digunakan untuk menyatakan sebab berupa tidak adanya tindakan/keadaan, misalnya お金がなくて困っています (karena tidak punya uang, saya kesulitan).<br><br><b>Bedakan dengan Vないで:</b> Vないで menyatakan melakukan tindakan utama tanpa melakukan V1 (Bab 34); Vなくて biasanya menyampaikan sebab/alasan atau keadaan yang menjadi latar akibat.",
+        "pattern": "【Pola 1】V bentuk て／V bentuk ない + なくて — Karena V / karena tidak V, ...",
+        "formula": "<b>Kata kerja positif:</b> ubah kata kerja ke bentuk て + akibat/perasaan。<br><b>Kata kerja negatif:</b> ubah ke bentuk ない, lalu ganti い terakhir menjadi くて.<br><br><b>Contoh perubahan:</b><br>• <ruby>聞<rt>き</rt></ruby>きます → <ruby>聞<rt>き</rt></ruby>いて。<br>• <ruby>会<rt>あ</rt></ruby>います → <ruby>会<rt>あ</rt></ruby>って。<br>• <ruby>来<rt>き</rt></ruby>ません → <ruby>来<rt>こ</rt></ruby>なくて。<br>• <ruby>分<rt>わ</rt></ruby>かりません → <ruby>分<rt>わ</rt></ruby>からなくて。<br><br><b>Rumus kalimat:</b> Vて／Vなくて、perasaan atau keadaan/hasil yang timbul。",
+        "meaning": "Karena melakukan/mengalami V; karena tidak V, ...",
+        "explanation": "<b>Fungsi:</b> menghubungkan kejadian atau keadaan pada klausa pertama dengan perasaan, reaksi, atau keadaan yang terjadi sebagai akibatnya. Bentuk ini sering digunakan bersama kata yang menyatakan perasaan seperti <ruby>嬉<rt>うれ</rt></ruby>しい, <ruby>悲<rt>かな</rt></ruby>しい, <ruby>安心<rt>あんしん</rt></ruby>する, <ruby>びっくりする, dan <ruby>困<rt>こま</rt></ruby>る; juga dengan keadaan seperti <ruby>分<rt>わ</rt></ruby>からない atau <ruby>眠<rt>ねむ</rt></ruby>れない.<br><br><b>Cara menyusun:</b><br>1. Tentukan kejadian atau keadaan penyebab (V1).<br>2. Ubah V1 ke bentuk て jika positif.<br>3. Jika negatif, ubah ke bentuk ない lalu ganti い menjadi くて.<br>4. Lanjutkan dengan perasaan atau keadaan yang terjadi karena V1.<br><br><b>Batas penggunaan:</b> setelah Vて／Vなくて dalam pola sebab ini, klausa berikutnya umumnya bukan kehendak atau ajakan pembicara. Jangan gunakan bentuk seperti ～ましょう, ～てください, ～たいです, atau permintaan izin sebagai akibat langsung. Untuk menyampaikan alasan sebelum meminta izin, gunakan ので.<br><br><b>Jangan tertukar dengan Vないで:</b> Vなくて menyatakan sebab/keadaan negatif, sedangkan Vないで menyatakan melakukan tindakan utama tanpa melakukan tindakan pertama.",
         "examples": [
           {
-            "kanji": "ニュースを <ruby>聞<rt>き</rt></ruby>いて、<ruby>安心<rt>あんしん</rt></ruby>しました。",
-            "id": "Karena mendengar berita itu, saya merasa lega."
+            "kanji": "ニュースを <ruby>聞<rt>き</rt></ruby>いて、びっくりしました。",
+            "id": "Saya terkejut karena mendengar berita itu."
           },
           {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>に <ruby>会<rt>あ</rt></ruby>って、とても <ruby>嬉<rt>うれ</rt></ruby>しかったです。",
-            "id": "Saya sangat senang karena bertemu teman."
+            "kanji": "<ruby>母<rt>はは</rt></ruby>から <ruby>手紙<rt>てがみ</rt></ruby>が <ruby>来<rt>き</rt></ruby>て、とても <ruby>嬉<rt>うれ</rt></ruby>しかったです。",
+            "id": "Saya sangat senang karena menerima surat dari ibu."
           },
           {
-            "kanji": "<ruby>道<rt>みち</rt></ruby>が わからなくて、<ruby>困<rt>こま</rt></ruby>りました。",
+            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>に <ruby>会<rt>あ</rt></ruby>えなくて、<ruby>寂<rt>さび</rt></ruby>しいです。",
+            "id": "Saya sedih karena tidak bisa bertemu keluarga."
+          },
+          {
+            "kanji": "<ruby>道<rt>みち</rt></ruby>が <ruby>分<rt>わ</rt></ruby>からなくて、<ruby>困<rt>こま</rt></ruby>りました。",
             "id": "Saya kesulitan karena tidak tahu jalan."
           },
           {
-            "kanji": "お<ruby>金<rt>かね</rt></ruby>が なくて、<ruby>旅行<rt>りょこう</rt></ruby>に <ruby>行<rt>い</rt></ruby>けません。",
-            "id": "Karena tidak punya uang, saya tidak bisa pergi berwisata."
-          },
-          {
-            "kanji": "<ruby>漢字<rt>かんじ</rt></ruby>が <ruby>読<rt>よ</rt></ruby>めなくて、<ruby>意味<rt>いみ</rt></ruby>が わかりませんでした。",
-            "id": "Karena tidak bisa membaca kanji, saya tidak memahami artinya."
-          },
-          {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>来<rt>こ</rt></ruby>なくて、<ruby>遅刻<rt>ちこく</rt></ruby>しました。",
-            "id": "Karena kereta tidak datang, saya terlambat."
+            "id": "Saya terlambat karena kereta tidak datang."
           },
           {
-            "kanji": "<ruby>電話<rt>でんわ</rt></ruby>を <ruby>忘<rt>わす</rt></ruby>れて、<ruby>家<rt>いえ</rt></ruby>に <ruby>戻<rt>もど</rt></ruby>りました。",
-            "id": "Karena lupa telepon, saya kembali ke rumah."
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>から <ruby>返事<rt>へんじ</rt></ruby>が なくて、<ruby>心配<rt>しんぱい</rt></ruby>しました。",
+            "id": "Saya khawatir karena tidak mendapat balasan dari teman."
+          },
+          {
+            "kanji": "<ruby>漢字<rt>かんじ</rt></ruby>が <ruby>読<rt>よ</rt></ruby>めなくて、<ruby>意味<rt>いみ</rt></ruby>が <ruby>分<rt>わ</rt></ruby>かりませんでした。",
+            "id": "Karena tidak bisa membaca kanji, saya tidak memahami artinya."
           }
         ]
       },
       {
-        "pattern": "【文型2】い-adj くて／な-adj で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), ...",
-        "formula": "い-adjektiva: hilangkan い + くて。<br>高い → 高くて; 忙しい → 忙しくて。<br><br>な-adjektiva: bentuk dasar + で。<br>静か → 静かで; 便利 → 便利で。<br><br>Kata benda: N + で。<br>病気 → 病気で; 事故 → 事故で。<br><br>Letakkan sebab terlebih dahulu, lalu akibat/reaksi.",
-        "meaning": "Karena ... (sifat/keadaan/sebuah peristiwa), ...",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa sifat, keadaan, atau peristiwa menjadi penyebab reaksi atau akibat. Bentuk sambungannya berbeda sesuai jenis kata.<br><br><b>Langkah:</b><br>1. Jika い-adjektiva, ganti い menjadi くて.<br>2. Jika な-adjektiva, tambahkan で.<br>3. Jika kata benda, tambahkan で.<br>4. Lanjutkan dengan akibat atau reaksi.<br><br><b>Perhatian:</b> bentuk くて／で juga dapat menghubungkan sifat dalam konteks lain; makna sebab/akibat dibaca dari hubungan kedua klausa. Jangan memakai *高いで atau *静かくて.",
+        "pattern": "【Pola 2】い-adjektiva + くて／な-adjektiva + で — Karena sifat/keadaannya ..., ...",
+        "formula": "<b>い-adjektiva:</b> hilangkan い, lalu tambahkan くて.<br>• <ruby>高<rt>たか</rt></ruby>い → <ruby>高<rt>たか</rt></ruby>くて。<br>• <ruby>難<rt>むずか</rt></ruby>しい → <ruby>難<rt>むずか</rt></ruby>しくて。<br>• いい → よくて (bentuk khusus).<br><br><b>な-adjektiva:</b> bentuk dasar + で.<br>• <ruby>静<rt>しず</rt></ruby>か → <ruby>静<rt>しず</rt></ruby>かで。<br>• <ruby>複雑<rt>ふくざつ</rt></ruby> → <ruby>複雑<rt>ふくざつ</rt></ruby>で。<br><br><b>Rumus kalimat:</b> sifat/keadaan + くて／で、perasaan atau akibat。",
+        "meaning": "Karena sifat atau keadaannya ..., ...",
+        "explanation": "<b>Fungsi:</b> menyatakan bahwa sifat atau keadaan menjadi penyebab perasaan atau hasil pada klausa berikutnya.<br><br><b>Langkah perubahan:</b><br>1. Untuk い-adjektiva, hilangkan い lalu tambahkan くて.<br>2. Untuk な-adjektiva, tambahkan で pada bentuk dasarnya.<br>3. Tambahkan perasaan atau keadaan yang timbul sebagai akibatnya.<br><br><b>Pengecualian:</b> いい berubah menjadi よくて, bukan *いいくて.<br><br><b>Perhatikan makna:</b> bentuk くて／で juga dapat sekadar menghubungkan dua sifat, seperti <ruby>安<rt>やす</rt></ruby>くて <ruby>美味<rt>おい</rt></ruby>しい (murah dan enak; Bab 16). Dalam Bab 39, hubungan yang dimaksud adalah sebab dan akibat. Perhatikan apakah klausa kedua menyatakan reaksi/hasil yang muncul karena sifat pada klausa pertama.",
         "examples": [
           {
             "kanji": "<ruby>道<rt>みち</rt></ruby>が <ruby>狭<rt>せま</rt></ruby>くて、<ruby>車<rt>くるま</rt></ruby>が <ruby>通<rt>とお</rt></ruby>れません。",
-            "id": "Karena jalannya sempit, mobil tidak bisa lewat. (い-adjektiva)"
+            "id": "Karena jalannya sempit, mobil tidak bisa lewat."
           },
           {
-            "kanji": "<ruby>説明<rt>せつめい</rt></ruby>が <ruby>難<rt>むずか</rt></ruby>しくて、よく わかりませんでした。",
-            "id": "Karena penjelasannya sulit, saya tidak begitu mengerti. (い-adjektiva)"
+            "kanji": "<ruby>説明<rt>せつめい</rt></ruby>が <ruby>難<rt>むずか</rt></ruby>しくて、よく <ruby>分<rt>わ</rt></ruby>かりませんでした。",
+            "id": "Karena penjelasannya sulit, saya tidak begitu mengerti."
           },
           {
-            "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かで、<ruby>住<rt>す</rt></ruby>みやすいです。",
-            "id": "Karena kota ini tenang, kota ini nyaman untuk ditinggali. (な-adjektiva)"
+            "kanji": "この <ruby>料理<rt>りょうり</rt></ruby>は <ruby>辛<rt>から</rt></ruby>くて、<ruby>食<rt>た</rt></ruby>べられませんでした。",
+            "id": "Karena masakan ini pedas, saya tidak bisa memakannya."
           },
           {
-            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>不便<rt>ふべん</rt></ruby>で、あまり <ruby>使<rt>つか</rt></ruby>っていません。",
-            "id": "Karena kamar ini kurang praktis, saya jarang menggunakannya. (な-adjektiva)"
+            "kanji": "<ruby>天気<rt>てんき</rt></ruby>が よくて、<ruby>気持<rt>きも</rt></ruby>ちが いいです。",
+            "id": "Karena cuacanya bagus, rasanya menyenangkan."
           },
+          {
+            "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かで、よく <ruby>眠<rt>ねむ</rt></ruby>れます。",
+            "id": "Karena kota ini tenang, saya bisa tidur nyenyak."
+          },
+          {
+            "kanji": "<ruby>説明<rt>せつめい</rt></ruby>が <ruby>複雑<rt>ふくざつ</rt></ruby>で、<ruby>時間<rt>じかん</rt></ruby>が かかりました。",
+            "id": "Karena penjelasannya rumit, prosesnya memakan waktu."
+          }
+        ]
+      },
+      {
+        "pattern": "【Pola 3】Kata benda + で — Karena peristiwa/keadaan N, ...",
+        "formula": "<b>Kata benda penyebab + で + akibat/hasil。</b><br><br>Contoh:<br>• <ruby>地震<rt>じしん</rt></ruby>で、ビルが <ruby>倒<rt>たお</rt></ruby>れました。<br>• <ruby>事故<rt>じこ</rt></ruby>で、<ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅<rt>おく</rt></ruby>れました。<br>• <ruby>病気<rt>びょうき</rt></ruby>で、<ruby>学校<rt>がっこう</rt></ruby>を <ruby>休<rt>やす</rt></ruby>みました。",
+        "meaning": "Karena peristiwa atau keadaan N, ...",
+        "explanation": "<b>Fungsi:</b> menyatakan bahwa kata benda berupa kejadian, kondisi, atau keadaan menjadi penyebab suatu hasil. Pola ini sering digunakan untuk kecelakaan, cuaca, bencana alam, penyakit, atau kejadian lain yang memengaruhi kegiatan.<br><br><b>Rumus:</b> N + で + akibat. Tidak ada perubahan bentuk kata benda; langsung tambahkan で.<br><br><b>Bedakan partikel で:</b><br>• <ruby>事故<rt>じこ</rt></ruby>で <ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅<rt>おく</rt></ruby>れました = karena kecelakaan, kereta terlambat (sebab).<br>• <ruby>駅<rt>えき</rt></ruby>で <ruby>電車<rt>でんしゃ</rt></ruby>に <ruby>乗<rt>の</rt></ruby>りました = naik kereta di stasiun (tempat).<br><br>Makna sebab dibaca dari hubungan kata benda dan akibat yang dijelaskan oleh kalimat.",
+        "examples": [
           {
             "kanji": "<ruby>地震<rt>じしん</rt></ruby>で ビルが <ruby>倒<rt>たお</rt></ruby>れました。",
-            "id": "Gedung roboh akibat gempa. (kata benda penyebab)"
+            "id": "Gedung roboh akibat gempa bumi."
+          },
+          {
+            "kanji": "<ruby>事故<rt>じこ</rt></ruby>で <ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅<rt>おく</rt></ruby>れました。",
+            "id": "Kereta terlambat karena kecelakaan."
           },
           {
             "kanji": "<ruby>病気<rt>びょうき</rt></ruby>で、<ruby>学校<rt>がっこう</rt></ruby>を <ruby>休<rt>やす</rt></ruby>みました。",
-            "id": "Saya tidak masuk sekolah karena sakit. (kata benda)"
+            "id": "Saya tidak masuk sekolah karena sakit."
           },
           {
-            "kanji": "<ruby>事故<rt>じこ</rt></ruby>で <ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅<rt>おく</rt></ruby>れています。",
-            "id": "Kereta mengalami keterlambatan akibat kecelakaan. (kata benda)"
+            "kanji": "<ruby>台風<rt>たいふう</rt></ruby>で、ハイキングが <ruby>中止<rt>ちゅうし</rt></ruby>に なりました。",
+            "id": "Kegiatan hiking dibatalkan karena topan."
+          },
+          {
+            "kanji": "<ruby>火事<rt>かじ</rt></ruby>で、<ruby>店<rt>みせ</rt></ruby>が <ruby>焼<rt>や</rt></ruby>けました。",
+            "id": "Toko terbakar akibat kebakaran."
+          },
+          {
+            "kanji": "<ruby>雪<rt>ゆき</rt></ruby>で、バスが <ruby>遅<rt>おく</rt></ruby>れています。",
+            "id": "Bus terlambat karena salju."
           }
         ]
       },
       {
-        "pattern": "【文型3】普通形 + ので、～ — Karena ... / oleh karena ...",
-        "formula": "Kata kerja bentuk biasa + ので。<br>い-adjektiva bentuk biasa + ので。<br>な-adjektiva + な + ので。<br>Kata benda + な + ので。<br><br>Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。<br>Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。",
-        "meaning": "Karena ... / oleh karena ...",
-        "explanation": "<b>Fungsi:</b> menjelaskan alasan atau keadaan yang menjadi dasar tindakan/keputusan. ので sering terdengar lebih halus atau lebih objektif daripada から, sehingga cocok untuk menjelaskan keadaan, meminta izin, atau menyampaikan alasan dengan sopan.<br><br><b>Aturan sambungan:</b><br>• V dan い-adjektiva: bentuk biasa + ので.<br>• な-adjektiva dan kata benda: tambahkan な sebelum ので (静かなので／病気なので).<br>• Jangan menulis 静かだので atau 病気だので dalam pola ini.<br><br><b>Perbedaan dengan から:</b> から dapat terdengar lebih langsung dan mudah dipakai bersama ajakan/kehendak pembicara. ので memberi kesan penjelasan yang lebih lembut. Perbedaan ini berupa nuansa, bukan larangan mutlak.",
+        "pattern": "【Pola 4】Bentuk biasa + ので — Karena ..., ... (menjelaskan alasan dengan halus)",
+        "formula": "<b>Kata kerja:</b> bentuk biasa + ので。<br>• <ruby>行<rt>い</rt></ruby>くので／<ruby>行<rt>い</rt></ruby>かないので／<ruby>行<rt>い</rt></ruby>ったので。<br><b>い-adjektiva:</b> bentuk biasa + ので。<br>• <ruby>忙<rt>いそが</rt></ruby>しいので／<ruby>忙<rt>いそが</rt></ruby>しくないので。<br><b>な-adjektiva:</b> bentuk dasar + な + ので。<br>• <ruby>静<rt>しず</rt></ruby>かなので／<ruby>静<rt>しず</rt></ruby>かではないので。<br><b>Kata benda:</b> N + な + ので。<br>• <ruby>日曜日<rt>にちようび</rt></ruby>なので／<ruby>休<rt>やす</rt></ruby>みではないので。<br><br><b>Bentuk lampau:</b> V／Aい + た／かった + ので; な-adjektiva／N + だったので。",
+        "meaning": "Karena ...; oleh karena ... (alasan/keadaan yang dijelaskan dengan halus).",
+        "explanation": "<b>Fungsi:</b> menjelaskan alasan atau keadaan yang menjadi dasar tindakan, keputusan, permintaan, izin, atau penolakan. ので sering memberi kesan bahwa pembicara sedang menerangkan situasi secara halus atau netral kepada lawan bicara.<br><br><b>Aturan sambungan:</b><br>• Kata kerja dan い-adjektiva: langsung gunakan bentuk biasa + ので.<br>• な-adjektiva dan kata benda bentuk positif nonlampau: gunakan な sebelum ので ( <ruby>静<rt>しず</rt></ruby>かなので／<ruby>日曜日<rt>にちようび</rt></ruby>なので).<br>• Untuk bentuk lampau atau negatif, gunakan bentuk biasa yang sesuai: <ruby>雨<rt>あめ</rt></ruby>だったので／<ruby>便利<rt>べんり</rt></ruby>ではないので.<br><br><b>Perbedaan dengan から:</b> keduanya dapat menyatakan alasan. から lebih mudah menampilkan penilaian atau alasan langsung dari pembicara; ので cenderung terdengar lebih lembut dan cocok untuk meminta izin, menolak ajakan, atau menyampaikan alasan dengan sopan. Ini perbedaan nuansa, bukan larangan mutlak.<br><br><b>Perbedaan dengan pola て／くて／で pada tiga pola sebelumnya:</b> ので dapat diikuti kehendak, ajakan, permintaan, atau permohonan izin. Contoh: <ruby>用事<rt>ようじ</rt></ruby>が あるので、<ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>っても いいですか (karena ada urusan, bolehkah saya pulang lebih awal?).",
         "examples": [
           {
             "kanji": "<ruby>体<rt>からだ</rt></ruby>の <ruby>調子<rt>ちょうし</rt></ruby>が <ruby>悪<rt>わる</rt></ruby>いので、<ruby>病院<rt>びょういん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
-            "id": "Karena kondisi badan saya kurang baik, saya pergi ke rumah sakit. (い-adjektiva)"
+            "id": "Karena kondisi tubuh saya kurang baik, saya pergi ke rumah sakit."
           },
           {
             "kanji": "<ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>っているので、タクシーで <ruby>帰<rt>かえ</rt></ruby>ります。",
-            "id": "Karena sedang hujan, saya pulang naik taksi. (kata kerja)"
+            "id": "Karena sedang hujan, saya pulang naik taksi."
           },
           {
             "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいので、あとで <ruby>電話<rt>でんわ</rt></ruby>します。",
-            "id": "Karena sedang sibuk, saya akan menelepon nanti. (い-adjektiva)"
+            "id": "Karena sedang sibuk, saya akan menelepon nanti."
           },
           {
-            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かなので、よく <ruby>勉強<rt>べんきょう</rt></ruby>できます。",
-            "id": "Karena toko/kafe ini tenang, saya bisa belajar dengan baik. (な-adjektiva)"
+            "kanji": "この <ruby>喫茶店<rt>きっさてん</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かなので、ここで <ruby>勉強<rt>べんきょう</rt></ruby>できます。",
+            "id": "Karena kafe ini tenang, saya bisa belajar di sini."
           },
           {
             "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>日曜日<rt>にちようび</rt></ruby>なので、<ruby>銀行<rt>ぎんこう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みです。",
-            "id": "Karena hari ini hari Minggu, bank tutup. (kata benda)"
+            "id": "Karena hari ini hari Minggu, bank tutup."
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>だったので、<ruby>出<rt>で</rt></ruby>かけませんでした。",
-            "id": "Karena kemarin hujan, saya tidak pergi keluar. (kata benda lampau)"
+            "id": "Karena kemarin hujan, saya tidak pergi keluar."
           },
           {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>来<rt>こ</rt></ruby>なかったので、タクシーに <ruby>乗<rt>の</rt></ruby>りました。",
-            "id": "Karena kereta tidak datang, saya naik taksi. (kata kerja negatif lampau)"
+            "id": "Karena kereta tidak datang, saya naik taksi."
           },
           {
-            "kanji": "<ruby>部屋<rt>へや</rt></ruby>が <ruby>便利<rt>べんり</rt></ruby>ではないので、<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したいです。",
-            "id": "Karena kamar ini tidak praktis, saya ingin pindah. (な-adjektiva negatif)"
-          }
-        ]
-      },
-      {
-        "pattern": "【Pengayaan】普通形 + のに（pertentangan／hasil berlawanan harapan） — Padahal ... / walaupun ..., ternyata ...",
-        "formula": "Kata kerja/い-adjektiva bentuk biasa + のに。<br>な-adjektiva + なのに。<br>Kata benda + なのに。<br><br>Contoh: 約束したのに来ませんでした／日曜日なのに働いています。",
-        "meaning": "Padahal ... / walaupun ..., ternyata ...",
-        "explanation": "<b>Status materi:</b> pola ini ada pada JSON awal, tetapi bukan pola inti Bab 39 dalam daftar 文型 penerbit yang dijadikan acuan audit. Pertahankan sebagai pengayaan agar tidak disalahartikan sebagai urutan utama Bab 39.<br><br><b>Fungsi:</b> menunjukkan bahwa kenyataan pada klausa kedua berlawanan dengan harapan yang timbul dari klausa pertama. Sering mengandung rasa heran, kecewa, atau penyesalan.<br><br>Untuk na-adjektiva dan kata benda, gunakan なのに; untuk kata kerja dan い-adjektiva, langsung tambahkan のに pada bentuk biasa.",
-        "examples": [
-          {
-            "kanji": "<ruby>約束<rt>やくそく</rt></ruby>したのに、<ruby>彼<rt>かれ</rt></ruby>は <ruby>来<rt>こ</rt></ruby>ませんでした。",
-            "id": "Padahal sudah berjanji, dia tidak datang."
+            "kanji": "<ruby>用事<rt>ようじ</rt></ruby>が あるので、<ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>っても いいですか。",
+            "id": "Karena ada urusan, bolehkah saya pulang lebih awal?"
           },
           {
-            "kanji": "たくさん <ruby>勉強<rt>べんきょう</rt></ruby>したのに、<ruby>試験<rt>しけん</rt></ruby>に <ruby>落<rt>お</rt></ruby>ちました。",
-            "id": "Padahal sudah banyak belajar, saya gagal ujian."
-          },
-          {
-            "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>なのに、<ruby>仕事<rt>しごと</rt></ruby>を しています。",
-            "id": "Padahal hari Minggu, saya sedang bekerja."
-          },
-          {
-            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>なのに、だれも <ruby>使<rt>つか</rt></ruby>いません。",
-            "id": "Padahal kamar ini praktis, tidak ada yang menggunakannya."
-          }
-        ]
-      },
-      {
-        "pattern": "【Pengayaan】Nのために／V辞書形 + ために（tujuan） — Demi N / untuk melakukan V",
-        "formula": "Kata benda + のために。<br>Kata kerja bentuk kamus + ために。<br><br>Contoh: 家族のために働きます／日本へ留学するために貯金しています。",
-        "meaning": "Demi N / untuk melakukan V",
-        "explanation": "<b>Status materi:</b> pola ini juga tercantum pada JSON awal, tetapi bukan pola inti Bab 39; materi ために dibahas pada pelajaran lain di buku. Di sini tetap ditampilkan sebagai pengayaan dengan label yang jelas.<br><br><b>Fungsi:</b> menyatakan tujuan atau kepentingan yang ingin dicapai. Nのために berarti demi/kepentingan suatu hal/orang; V辞書形 + ために menyatakan tindakan yang menjadi tujuan.<br><br>Jangan tertukar dengan ので yang menyatakan alasan/penyebab. ために menjawab “untuk tujuan apa?”, sedangkan ので menjawab “mengapa?”.",
-        "examples": [
-          {
-            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>のために、<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby> <ruby>働<rt>はたら</rt></ruby>きます。",
-            "id": "Saya bekerja keras demi keluarga."
-          },
-          {
-            "kanji": "<ruby>日本<rt>にほん</rt></ruby>へ <ruby>留学<rt>りゅうがく</rt></ruby>するために、お<ruby>金<rt>かね</rt></ruby>を <ruby>貯<rt>た</rt></ruby>めています。",
-            "id": "Saya menabung untuk belajar di Jepang."
-          },
-          {
-            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>毎日<rt>まいにち</rt></ruby> <ruby>運動<rt>うんどう</rt></ruby>します。",
-            "id": "Saya berolahraga setiap hari demi kesehatan."
-          },
-          {
-            "kanji": "<ruby>家<rt>いえ</rt></ruby>を <ruby>買<rt>か</rt></ruby>うために、<ruby>貯金<rt>ちょきん</rt></ruby>しています。",
-            "id": "Saya menabung untuk membeli rumah."
+            "kanji": "<ruby>説明<rt>せつめい</rt></ruby>が <ruby>複雑<rt>ふくざつ</rt></ruby>なので、もう <ruby>一度<rt>いちど</rt></ruby> <ruby>説明<rt>せつめい</rt></ruby>して ください。",
+            "id": "Karena penjelasannya rumit, tolong jelaskan sekali lagi."
           }
         ]
       }
