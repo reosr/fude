@@ -7015,8 +7015,8 @@
   {
     "bab": 8,
     "level": "N3",
-    "title": "N3 Bunpou 8: Syarat, Kecenderungan, dan Penghubung",
-    "tips": "Bab ini mengembangkan pola <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味, だらけ, 向き, 向け), serta <b>penghubung dan cakupan</b> (に代わって, から～にかけて, をはじめ, というのは, ところが, なぜなら, 途中で, によっては).<br><br>いくら～ても dan たとえ～ても mengembangkan penggunaan ～ても yang sudah dikenal di N4 dengan penekanan pada kadar atau kondisi hipotetis. Pola yang sudah dipelajari di bab sebelumnya, seperti ～たびに, tidak diulang sebagai materi baru. Bab ini memusatkan perhatian pada pola tata bahasa yang digunakan untuk menghubungkan syarat, keadaan, dan informasi.",
+    "title": "N3 Bunpou 8: Syarat, Ketentuan, Kecenderungan, dan Sistem",
+    "tips": "Bab ini mengembangkan pola <b>syarat dan penegasan</b> (いくら～ても, たとえ～ても, さえ～ば, てこそ), <b>kondisi dan kecenderungan</b> (ごとに, 気味, だらけ, 向き, 向け), serta <b>penghubung dan cakupan</b> (に代わって, から～にかけて, をはじめ, というのは, ところが, なぜなら, 途中で, によっては).<br><br>Bab ini juga membedakan <b>aturan pribadi</b> (ことにしている), <b>aturan atau jadwal yang ditetapkan</b> (ことになっている), dan <b>fungsi sistem yang sudah dirancang</b> (ようになっている). Ketiga pola ini memiliki subjek dan fungsi yang berbeda, jadi jangan menyamakannya dengan ～ようにする／～ようになる yang sudah dipelajari di N4.<br><br>いくら～ても dan たとえ～ても mengembangkan penggunaan ～ても yang sudah dikenal di N4 dengan penekanan pada kadar atau kondisi hipotetis. Pola yang sudah dipelajari di bab sebelumnya, seperti ～たびに, tidak diulang sebagai materi baru. Bab ini memusatkan perhatian pada pola tata bahasa yang digunakan untuk menghubungkan syarat, keadaan, ketentuan, dan informasi.",
     "grammar": [
       {
         "level": "N3",
@@ -7687,6 +7687,132 @@
           {
             "kanji": "<ruby>地域<rt>ちいき</rt></ruby>によっては、<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>がほとんど<ruby>降<rt>ふ</rt></ruby>らない。",
             "id": "Di beberapa wilayah, hampir tidak pernah turun salju pada musim dingin."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk biasa + ことにしている — menjadikan ... sebagai aturan atau kebiasaan pribadi",
+        "formula": "[Kata Kerja bentuk kamus] + ことにしている。<br>[Kata Kerja bentuk-ない] + ことにしている。<br>Contoh: 毎朝走ることにしている／夜遅くまで働かないことにしている。",
+        "meaning": "menetapkan suatu tindakan sebagai aturan atau kebiasaan pribadi yang terus dijalankan",
+        "explanation": "～ことにしている digunakan untuk menyatakan keputusan yang dibuat sendiri dan kemudian dipertahankan sebagai aturan atau kebiasaan pribadi. Pola ini menekankan bahwa pembicara telah menetapkan pilihan tersebut untuk dirinya sendiri, bukan hanya sedang berusaha melakukannya. Bentuk negatif menyatakan aturan untuk tidak melakukan sesuatu. Bedakan dari ～ようにしている yang lebih menekankan usaha sadar untuk membiasakan diri melakukan sesuatu.",
+        "nuance": "Menekankan keputusan pribadi yang sudah menjadi ketetapan atau aturan rutin.",
+        "memo": "ことにする = memutuskan untuk melakukan sesuatu. ことにしている = keputusan itu terus dijalankan sebagai aturan pribadi.",
+        "register": "Netral; umum digunakan dalam percakapan maupun tulisan.",
+        "compare": [
+          {
+            "with": "～ようにしている",
+            "diff": "ことにしている menegaskan keputusan atau aturan pribadi yang sudah ditetapkan. ようにしている lebih menonjolkan usaha sadar untuk menjaga atau membentuk kebiasaan."
+          },
+          {
+            "with": "～ことになっている",
+            "diff": "ことにしている adalah keputusan pribadi pembicara; ことになっている adalah aturan atau kesepakatan yang ditetapkan oleh pihak lain atau suatu sistem."
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk biasa kata kerja: bentuk kamus atau bentuk-ない, bukan bentuk-ます langsung.",
+          "Jangan gunakan ことにしている untuk menyatakan aturan resmi yang ditetapkan sekolah, perusahaan, atau kelompok; gunakan ことになっている."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べることにしています。",
+            "id": "Saya menetapkan kebiasaan untuk sarapan setiap pagi."
+          },
+          {
+            "kanji": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>はスマートフォンを<ruby>見<rt>み</rt></ruby>ないことにしています。",
+            "id": "Demi kesehatan, saya menetapkan aturan untuk tidak melihat ponsel sebelum tidur."
+          },
+          {
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>がある<ruby>日<rt>ひ</rt></ruby>は、<ruby>開始時間<rt>かいしじかん</rt></ruby>の<ruby>十分前<rt>じゅっぷんまえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>くことにしています。",
+            "id": "Pada hari ada rapat, saya menetapkan aturan untuk tiba sepuluh menit sebelum waktu mulai."
+          },
+          {
+            "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>二時間<rt>にじかん</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>することにしています。",
+            "id": "Saya menetapkan kebiasaan belajar selama dua jam di perpustakaan pada akhir pekan."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah ditetapkan sebagai aturan atau jadwal",
+        "formula": "[Kata Kerja bentuk kamus] + ことになっている。<br>[Kata Kerja bentuk-ない] + ことになっている。<br>Contoh: 制服を着ることになっている／食べ物を持ち込まないことになっている。",
+        "meaning": "sudah ditetapkan bahwa ...; merupakan aturan, kebiasaan, atau jadwal yang berlaku",
+        "explanation": "～ことになっている digunakan untuk menjelaskan aturan, kebiasaan, atau jadwal yang sudah ditetapkan oleh sekolah, perusahaan, kelompok, atau keadaan tertentu. Pembicara menyampaikan ketentuan yang sudah berlaku, bukan keputusan pribadi yang baru dibuatnya. Pola ini juga dapat menyatakan jadwal yang telah disepakati. Aturan yang disebutkan merupakan ketentuan, tetapi tidak berarti semua orang selalu mematuhinya.",
+        "nuance": "Menekankan keputusan atau ketentuan yang berasal dari luar kehendak pribadi pembicara.",
+        "memo": "ことになった menyampaikan bahwa suatu keputusan telah dibuat. ことになっている menjelaskan aturan atau jadwal yang sekarang berlaku.",
+        "register": "Netral hingga formal; sering digunakan untuk menjelaskan peraturan, kebiasaan, dan jadwal.",
+        "compare": [
+          {
+            "with": "～ことにしている",
+            "diff": "ことになっている menyatakan ketentuan yang ditetapkan pihak lain atau kelompok. ことにしている menyatakan aturan pribadi yang dibuat dan dijalankan oleh pembicara."
+          },
+          {
+            "with": "～ことになった",
+            "diff": "ことになった menyoroti keputusan yang telah dibuat. ことになっている menyoroti ketentuan atau jadwal yang sudah berlaku sekarang."
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakannya untuk keputusan pribadi yang dibuat sendiri; gunakan ことにしている.",
+          "Jangan menganggap aturan yang dinyatakan dengan pola ini pasti selalu dipatuhi. Pola ini menyatakan ketentuan yang berlaku."
+        ],
+        "examples": [
+          {
+            "kanji": "この<ruby>学校<rt>がっこう</rt></ruby>では、<ruby>学生<rt>がくせい</rt></ruby>は<ruby>制服<rt>せいふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>ることになっています。",
+            "id": "Di sekolah ini, para siswa diwajibkan mengenakan seragam."
+          },
+          {
+            "kanji": "この<ruby>建物<rt>たてもの</rt></ruby>では、<ruby>午後十時<rt>ごごじゅうじ</rt></ruby>に<ruby>入口<rt>いりぐち</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めることになっています。",
+            "id": "Di gedung ini, pintu masuk sudah ditetapkan untuk ditutup pukul sepuluh malam."
+          },
+          {
+            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>は、<ruby>月曜日<rt>げつようび</rt></ruby>に<ruby>開<rt>ひら</rt></ruby>くことになっています。",
+            "id": "Rapat minggu depan dijadwalkan berlangsung pada hari Senin."
+          },
+          {
+            "kanji": "この<ruby>図書館<rt>としょかん</rt></ruby>では、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>を<ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>まないことになっています。",
+            "id": "Di perpustakaan ini, sudah menjadi aturan untuk tidak membawa masuk makanan."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ようになっている — dirancang atau diatur agar ...",
+        "formula": "[Kata Kerja bentuk kamus] + ようになっている。<br>[Kata Kerja bentuk-ない] + ようになっている。<br>Contoh: 自動で開くようになっている／誤作動が起きないようになっている。",
+        "meaning": "dirancang agar ...; sudah diatur supaya ...; memiliki mekanisme yang membuat ...",
+        "explanation": "～ようになっている digunakan untuk menjelaskan cara kerja atau rancangan suatu alat, mesin, aplikasi, fasilitas, maupun sistem. Pola ini menyatakan bahwa sesuatu telah dibuat atau diatur agar tindakan atau keadaan tertentu terjadi secara otomatis, atau agar sesuatu tidak terjadi. Fokusnya adalah fungsi dan rancangan yang sudah tersedia, bukan perubahan kemampuan atau kebiasaan seseorang.",
+        "nuance": "Menjelaskan fungsi, mekanisme, atau pengaturan yang menjadi bagian dari rancangan suatu benda atau sistem.",
+        "memo": "Bedakan dari ～ようになる yang menyatakan perubahan keadaan atau kemampuan, serta ～ようにしている yang menyatakan usaha seseorang untuk membiasakan diri.",
+        "register": "Netral hingga formal; umum dalam petunjuk penggunaan dan penjelasan fungsi alat atau sistem.",
+        "compare": [
+          {
+            "with": "～ようになる",
+            "diff": "ようになっている menjelaskan rancangan atau mekanisme yang sudah diatur. ようになる menjelaskan perubahan keadaan, kemampuan, atau kebiasaan dari waktu ke waktu."
+          },
+          {
+            "with": "～ようにしている",
+            "diff": "ようになっている menjelaskan fungsi atau pengaturan suatu sistem. ようにしている menjelaskan usaha sadar seseorang untuk melakukan atau menghindari suatu tindakan."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan pola ini untuk sekadar menyatakan seseorang baru bisa melakukan sesuatu; gunakan ようになる.",
+          "Pastikan konteksnya menjelaskan fungsi, rancangan, atau mekanisme yang sudah diatur, bukan niat pribadi."
+        ],
+        "examples": [
+          {
+            "kanji": "このドアは、<ruby>人<rt>ひと</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づくと<ruby>自動<rt>じどう</rt></ruby>で<ruby>開<rt>あ</rt></ruby>くようになっています。",
+            "id": "Pintu ini dirancang agar terbuka secara otomatis ketika seseorang mendekat."
+          },
+          {
+            "kanji": "この<ruby>機械<rt>きかい</rt></ruby>は、<ruby>温度<rt>おんど</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなると<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>止<rt>と</rt></ruby>まるようになっています。",
+            "id": "Mesin ini dirancang untuk berhenti secara otomatis ketika suhunya menjadi terlalu tinggi."
+          },
+          {
+            "kanji": "このアプリでは、<ruby>入力<rt>にゅうりょく</rt></ruby>したデータが<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>保存<rt>ほぞん</rt></ruby>されるようになっています。",
+            "id": "Di aplikasi ini, data yang dimasukkan diatur agar tersimpan secara otomatis."
+          },
+          {
+            "kanji": "ボタンを<ruby>押<rt>お</rt></ruby>すと、<ruby>画面<rt>がめん</rt></ruby>が<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>るようになっています。",
+            "id": "Ketika tombol ditekan, layar dirancang agar kembali ke keadaan awal."
           }
         ]
       }
