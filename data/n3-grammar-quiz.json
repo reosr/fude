@@ -4029,30 +4029,30 @@
       {
         "id": "b69-v1",
         "type": "vocab",
-        "question": "Pilih kata yang berarti gaji atau upah yang diterima dari pekerjaan.",
-        "sentence": "会社では毎月、働いた分の（ ___ ）が支払われる。",
-        "answer": "給料",
+        "question": "Pilih kata yang berarti pengelolaan atau manajemen suatu usaha atau perusahaan.",
+        "sentence": "会社の運営や方針を決めて事業を続けることを「（ ___ ）」という。",
+        "answer": "経営",
         "options": [
-          "給料",
-          "収入",
-          "金額",
-          "物価"
+          "経営",
+          "管理",
+          "商売",
+          "財産"
         ],
-        "explanation": "給料（きゅうりょう）berarti gaji atau upah yang dibayarkan kepada seseorang sebagai imbalan pekerjaan."
+        "explanation": "経営（けいえい）berarti pengelolaan atau manajemen usaha, termasuk menjalankan perusahaan dan menentukan arah kegiatannya."
       },
       {
         "id": "b69-v2",
         "type": "vocab",
-        "question": "Pilih kata yang berarti uang tunai.",
-        "sentence": "この店ではカードが使えないので、（ ___ ）で支払った。",
-        "answer": "現金",
+        "question": "Pilih kata yang berarti keadaan kehilangan pekerjaan atau tidak memiliki pekerjaan.",
+        "sentence": "会社が閉鎖され、多くの人が（ ___ ）の状態になった。",
+        "answer": "失業",
         "options": [
-          "現金",
-          "収入",
-          "金額",
-          "給料"
+          "失業",
+          "財産",
+          "商人",
+          "管理"
         ],
-        "explanation": "現金（げんきん）berarti uang tunai, yaitu uang yang digunakan secara langsung untuk pembayaran."
+        "explanation": "失業（しつぎょう）berarti kehilangan pekerjaan atau keadaan menganggur."
       },
       {
         "id": "b69-v3",
@@ -4062,25 +4062,25 @@
         "answer": "雷",
         "options": [
           "雷",
-          "太陽",
-          "川",
-          "谷"
-        ],
-        "explanation": "雷（かみなり）berarti guntur atau petir. Ungkapan yang umum adalah 雷が鳴る（かみなりがなる／guntur menggelegar）."
-      },
-      {
-        "id": "b69-v4",
-        "type": "vocab",
-        "question": "Pilih kata yang berarti sungai.",
-        "sentence": "この（ ___ ）は山から海まで流れている。",
-        "answer": "川",
-        "options": [
-          "川",
           "谷",
           "地平線",
           "熱帯"
         ],
-        "explanation": "川（かわ）berarti sungai, yaitu aliran air alami."
+        "explanation": "雷（かみなり）berarti guntur atau petir. Ungkapan yang umum adalah 雷が鳴る（かみなりがなる／guntur menggelegar）。"
+      },
+      {
+        "id": "b69-v4",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti suhu udara.",
+        "sentence": "夏になると、この地域では（ ___ ）が高くなる。",
+        "answer": "気温",
+        "options": [
+          "気温",
+          "気候",
+          "梅雨",
+          "汚染"
+        ],
+        "explanation": "気温（きおん）berarti suhu udara pada waktu atau tempat tertentu. Berbeda dari 気候 yang berarti iklim."
       },
       {
         "id": "b69-v5",
@@ -4091,38 +4091,38 @@
         "options": [
           "サービスする",
           "苦しむ",
-          "急に",
-          "実は"
+          "供給する",
+          "消費する"
         ],
-        "explanation": "サービスする dapat berarti memberikan layanan atau memberikan sesuatu sebagai bonus/gratis kepada pelanggan, sesuai konteks."
+        "explanation": "サービスする dapat berarti memberikan layanan atau memberikan sesuatu sebagai bonus atau gratis kepada pelanggan, sesuai konteks."
       },
       {
         "id": "b69-v6",
         "type": "vocab",
-        "question": "Pilih kata yang berarti tingkat harga barang secara umum.",
-        "sentence": "最近、（ ___ ）が上がり、生活費の負担が大きくなった。",
-        "answer": "物価",
+        "question": "Pilih kata yang berarti pencemaran atau polusi.",
+        "sentence": "工場から出る煙が、周辺の空気を（ ___ ）することがある。",
+        "answer": "汚染",
         "options": [
-          "物価",
-          "金額",
-          "現金",
-          "材料"
+          "汚染",
+          "供給",
+          "消費",
+          "管理"
         ],
-        "explanation": "物価（ぶっか）berarti tingkat harga barang secara umum, bukan harga satu barang saja."
+        "explanation": "汚染（おせん）berarti pencemaran atau kontaminasi, misalnya pada udara, air, atau lingkungan."
       },
       {
         "id": "b69-v7",
         "type": "vocab",
-        "question": "Pilih kata yang berarti matahari.",
-        "sentence": "朝、山の向こうから（ ___ ）が昇った。",
-        "answer": "太陽",
+        "question": "Pilih kata yang berarti pasokan atau penyediaan barang dan layanan.",
+        "sentence": "この地域では、安全な水を安定して（ ___ ）する必要がある。",
+        "answer": "供給",
         "options": [
-          "太陽",
-          "雷",
-          "地平線",
-          "谷"
+          "供給",
+          "販売",
+          "消費",
+          "経営"
         ],
-        "explanation": "太陽（たいよう）berarti matahari. Ungkapan yang umum adalah 太陽が昇る（たいようがのぼる／matahari terbit）."
+        "explanation": "供給（きょうきゅう）berarti pasokan atau penyediaan sesuatu agar dapat digunakan atau dimanfaatkan."
       },
       {
         "id": "b69-v8",
@@ -4132,67 +4132,67 @@
         "answer": "谷",
         "options": [
           "谷",
-          "川",
+          "熱帯",
           "地平線",
-          "熱帯"
+          "雷"
         ],
         "explanation": "谷（たに）berarti lembah, yaitu daerah rendah di antara bukit atau gunung."
       },
       {
         "id": "b69-v9",
         "type": "vocab",
-        "question": "Pilih kata yang berarti luka atau bekas luka.",
-        "sentence": "転んだときに、ひざに小さな（ ___ ）ができた。",
-        "answer": "傷",
+        "question": "Pilih kata kerja yang berarti menderita atau mengalami kesulitan.",
+        "sentence": "彼は大きな問題に直面して、長い間（ ___ ）いた。",
+        "answer": "苦しんで",
         "options": [
-          "傷",
-          "咳",
-          "材料",
-          "金額"
+          "苦しんで",
+          "経営して",
+          "販売して",
+          "管理して"
         ],
-        "explanation": "傷（きず）berarti luka, goresan, atau bekas luka."
+        "explanation": "苦しむ（くるしむ）berarti menderita atau mengalami kesulitan. Bentuk 苦しんで digunakan sebelum いる untuk menyatakan keadaan yang berlangsung."
       },
       {
         "id": "b69-v10",
         "type": "vocab",
-        "question": "Pilih kata kerja yang berarti menderita atau mengalami kesulitan.",
-        "sentence": "病気に（ ___ ）人を支える活動が行われている。",
-        "answer": "苦しむ",
+        "question": "Pilih kata yang berarti pedagang atau orang yang menjalankan kegiatan jual beli.",
+        "sentence": "市場で品物を売る人を（ ___ ）という。",
+        "answer": "商人",
         "options": [
-          "苦しむ",
-          "サービスする",
-          "急に",
-          "たまらない"
+          "商人",
+          "大臣",
+          "刑事",
+          "首相"
         ],
-        "explanation": "苦しむ（くるしむ）berarti menderita atau mengalami kesulitan, misalnya 病気に苦しむ（menderita karena penyakit）."
+        "explanation": "商人（しょうにん）berarti pedagang, yaitu orang yang menjalankan kegiatan perdagangan."
       },
       {
         "id": "b69-v11",
-        "type": "vocab",
-        "question": "Pilih kata yang berarti bahan untuk membuat atau memasak sesuatu.",
-        "sentence": "料理を始める前に、必要な（ ___ ）を全部そろえた。",
-        "answer": "材料",
-        "options": [
-          "材料",
-          "鍋",
-          "チーズ",
-          "現金"
-        ],
-        "explanation": "材料（ざいりょう）berarti bahan yang digunakan untuk membuat sesuatu, termasuk bahan makanan."
-      },
-      {
-        "id": "b69-v12",
         "type": "vocab",
         "question": "Pilih kata yang berarti panci atau periuk.",
         "sentence": "野菜や肉を入れて煮るための調理器具を（ ___ ）という。",
         "answer": "鍋",
         "options": [
           "鍋",
-          "材料",
           "チーズ",
-          "川"
+          "物質",
+          "農業"
         ],
         "explanation": "鍋（なべ）berarti panci atau periuk. Dalam konteks makanan, 鍋料理 juga berarti hidangan hot pot."
+      },
+      {
+        "id": "b69-v12",
+        "type": "vocab",
+        "question": "Pilih kata yang berarti keju.",
+        "sentence": "パンに（ ___ ）をのせて、オーブンで焼いた。",
+        "answer": "チーズ",
+        "options": [
+          "チーズ",
+          "鍋",
+          "物質",
+          "販売"
+        ],
+        "explanation": "チーズ berarti keju, yaitu produk pangan yang dibuat dari susu."
       },
       {
         "id": "b69-v13",
@@ -4203,8 +4203,8 @@
         "options": [
           "刑事",
           "首相",
-          "大統領",
-          "恋人"
+          "大臣",
+          "商人"
         ],
         "explanation": "刑事（けいじ）adalah polisi yang bertugas menangani penyelidikan perkara pidana; dalam konteks tertentu dapat diterjemahkan sebagai detektif kepolisian."
       },
@@ -4216,9 +4216,9 @@
         "answer": "デモ",
         "options": [
           "デモ",
-          "支店",
+          "首相",
           "刑事",
-          "恋人"
+          "大臣"
         ],
         "explanation": "デモ merupakan bentuk singkat dari デモンストレーション dan dalam konteks sosial-politik berarti demonstrasi atau aksi unjuk rasa."
       },
@@ -4231,8 +4231,8 @@
         "options": [
           "とんでもない",
           "たまらない",
-          "急に",
-          "実は"
+          "苦しむ",
+          "梅雨"
         ],
         "explanation": "とんでもない dapat berarti tidak masuk akal, keterlaluan, atau sama sekali tidak pantas, bergantung pada konteks."
       }
