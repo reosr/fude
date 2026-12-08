@@ -5102,7 +5102,7 @@
     "bab": 38,
     "level": "N4",
     "title": "Nominalisasi Kata Kerja dengan の",
-    "tips": "<b>Fungsi inti:</b> の mengubah sebuah kegiatan atau klausa menjadi frasa benda. Setelah の, partikel ditentukan oleh fungsi frasa tersebut di kalimat utama: は untuk topik/penilaian, が untuk kegiatan yang disukai atau dinilai kemampuannya, dan を untuk kegiatan yang menjadi objek seperti sesuatu yang dilupakan atau diketahui.<br><br><b>Urutan materi:</b> (1) V bentuk biasa + のは + kata sifat; (2) V bentuk biasa + のが + 好き／嫌い／上手／下手／速い／遅い; (3) V bentuk biasa + のを + 忘れます／忘れました; (4) bentuk biasa + のを + 知っていますか; dan (5) bentuk biasa + のは + kata benda untuk menegaskan waktu, tempat, atau informasi tertentu.<br><br><b>Bentuk sebelum の:</b> kata kerja memakai bentuk biasa (kamus, lampau, atau negatif); い-adjektiva langsung diikuti の; な-adjektiva dan kata benda memakai な sebelum の, misalnya <ruby>元気<rt>げんき</rt></ruby>なの／<ruby>学生<rt>がくせい</rt></ruby>なの.<br><br><b>Partikel di dalam klausa tidak berubah:</b> pada <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>話<rt>はな</rt></ruby>すのは <ruby>難<rt>むずか</rt></ruby>しいです, を tetap menjadi penanda objek dari 話す. Jangan mengubahnya menjadi が hanya karena ada のは.<br><br><b>の dan こと:</b> keduanya dapat menominalkan klausa dalam sejumlah konteks, tetapi tidak boleh saling menggantikan secara otomatis. Ikuti pola yang sedang dipelajari; misalnya pola pengenalan hobi <ruby>趣味<rt>しゅみ</rt></ruby>は～ことです dari bab sebelumnya tetap menggunakan こと.",
+    "tips": "<b>Fungsi inti:</b> の mengubah sebuah kegiatan atau klausa menjadi frasa benda. Setelah の, partikel ditentukan oleh fungsi frasa tersebut di kalimat utama: は untuk topik/penilaian, が untuk kegiatan yang disukai atau dinilai kemampuannya, dan を untuk kegiatan yang menjadi objek seperti sesuatu yang dilupakan atau diketahui.<br><br><b>Urutan materi:</b> (1) V bentuk biasa + のは + kata sifat; (2) V bentuk biasa + のが + <ruby>好<rt>す</rt></ruby>き／<ruby>嫌<rt>きら</rt></ruby>い／<ruby>上手<rt>じょうず</rt></ruby>／<ruby>下手<rt>へた</rt></ruby>／<ruby>速<rt>はや</rt></ruby>い／<ruby>遅<rt>おそ</rt></ruby>い; (3) V bentuk biasa + のを + <ruby>忘<rt>わす</rt></ruby>れます／<ruby>忘<rt>わす</rt></ruby>れました; (4) bentuk biasa + のを + <ruby>知<rt>し</rt></ruby>っていますか; dan (5) bentuk biasa + のは + kata benda untuk menegaskan waktu, tempat, atau informasi tertentu.<br><br><b>Bentuk sebelum の:</b> kata kerja memakai bentuk biasa (kamus, lampau, atau negatif); い-adjektiva langsung diikuti の; な-adjektiva dan kata benda memakai な sebelum の, misalnya <ruby>元気<rt>げんき</rt></ruby>なの／<ruby>学生<rt>がくせい</rt></ruby>なの.<br><br><b>Partikel di dalam klausa tidak berubah:</b> pada <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>話<rt>はな</rt></ruby>すのは <ruby>難<rt>むずか</rt></ruby>しいです, を tetap menjadi penanda objek dari 話す. Jangan mengubahnya menjadi が hanya karena ada のは.<br><br><b>の dan こと:</b> keduanya dapat menominalkan klausa dalam sejumlah konteks, tetapi tidak boleh saling menggantikan secara otomatis. Ikuti pola yang sedang dipelajari; misalnya pola pengenalan hobi <ruby>趣味<rt>しゅみ</rt></ruby>は～ことです dari bab sebelumnya tetap menggunakan こと.",
     "grammar": [
       {
         "pattern": "【Pola 1】V bentuk biasa + のは + kata sifat — Melakukan V itu ...",
@@ -5137,8 +5137,8 @@
         ]
       },
       {
-        "pattern": "【Pola 2】V bentuk biasa + のが + 好き／嫌い／上手／下手 — Suka atau mahir melakukan V",
-        "formula": "<b>V bentuk biasa + の + が + 好きです／嫌いです／上手です／下手です。</b><br><br>• <ruby>歌<rt>うた</rt></ruby>うのが <ruby>好<rt>す</rt></ruby>きです。<br>• <ruby>絵<rt>え</rt></ruby>を <ruby>描<rt>か</rt></ruby>くのが <ruby>上手<rt>じょうず</rt></ruby>です。<br><br>が menandai kegiatan yang disukai, tidak disukai, atau dinilai kemampuannya.",
+        "pattern": "【Pola 2】V bentuk biasa + のが + <ruby>好<rt>す</rt></ruby>き／<ruby>嫌<rt>きら</rt></ruby>い／<ruby>上手<rt>じょうず</rt></ruby>／<ruby>下手<rt>へた</rt></ruby> — Suka atau mahir melakukan V",
+        "formula": "<b>V bentuk biasa + の + が + <ruby>好<rt>す</rt></ruby>きです／<ruby>嫌<rt>きら</rt></ruby>いです／<ruby>上手<rt>じょうず</rt></ruby>です／<ruby>下手<rt>へた</rt></ruby>です。</b><br><br>• <ruby>歌<rt>うた</rt></ruby>うのが <ruby>好<rt>す</rt></ruby>きです。<br>• <ruby>絵<rt>え</rt></ruby>を <ruby>描<rt>か</rt></ruby>くのが <ruby>上手<rt>じょうず</rt></ruby>です。<br><br>が menandai kegiatan yang disukai, tidak disukai, atau dinilai kemampuannya.",
         "meaning": "Suka/tidak suka melakukan V; mahir/kurang mahir melakukan V.",
         "explanation": "<b>Fungsi:</b> menyatakan kesukaan atau kemampuan seseorang terhadap suatu kegiatan. の mengubah kegiatan menjadi frasa benda, sedangkan が menandai kegiatan yang dinilai oleh kata seperti <ruby>好<rt>す</rt></ruby>き, <ruby>嫌<rt>きら</rt></ruby>い, <ruby>上手<rt>じょうず</rt></ruby>, dan <ruby>下手<rt>へた</rt></ruby>.<br><br><b>Perbandingan:</b><br>• <ruby>音楽<rt>おんがく</rt></ruby>が <ruby>好<rt>す</rt></ruby>きです = suka musik (benda/topiknya).<br>• <ruby>音楽<rt>おんがく</rt></ruby>を <ruby>聞<rt>き</rt></ruby>くのが <ruby>好<rt>す</rt></ruby>きです = suka mendengarkan musik (kegiatannya).<br><br>Pola ini juga dapat digunakan dengan kata sifat seperti <ruby>速<rt>はや</rt></ruby>い (cepat) atau <ruby>遅<rt>おそ</rt></ruby>い (lambat) untuk menilai kecepatan melakukan kegiatan. Subjek sering dihilangkan jika sudah jelas dari konteks.",
         "examples": [
@@ -5169,7 +5169,7 @@
         ]
       },
       {
-        "pattern": "【Pola 3】V bentuk biasa + のを + 忘れます — Lupa melakukan V",
+        "pattern": "【Pola 3】V bentuk biasa + のを + <ruby>忘<rt>わす</rt></ruby>れます — Lupa melakukan V",
         "formula": "<b>V bentuk biasa + の + を + <ruby>忘<rt>わす</rt></ruby>れます／<ruby>忘<rt>わす</rt></ruby>れました。</b><br><br>• <ruby>電気<rt>でんき</rt></ruby>を <ruby>消<rt>け</rt></ruby>すのを <ruby>忘<rt>わす</rt></ruby>れました。<br>• <ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>むのを <ruby>忘<rt>わす</rt></ruby>れました。<br><br>Untuk melarang dengan sopan agar tidak lupa: V bentuk kamus + のを + <ruby>忘<rt>わす</rt></ruby>れないでください。",
         "meaning": "Lupa melakukan V; lupa bahwa suatu tindakan harus dilakukan.",
         "explanation": "<b>Fungsi:</b> menyatakan bahwa seseorang lupa melakukan sebuah tindakan. Seluruh tindakan sebelum の dinominalkan, lalu を menandainya sebagai objek dari kata kerja <ruby>忘<rt>わす</rt></ruby>れます.<br><br><b>Cara menyusun:</b><br>1. Sebut tindakan yang terlupa dengan bentuk biasa (sering memakai bentuk kamus).<br>2. Tambahkan のを.<br>3. Akhiri dengan <ruby>忘<rt>わす</rt></ruby>れました jika tindakan itu sudah terlupa pada masa lampau.<br><br><b>Permintaan agar tidak lupa:</b> V bentuk kamus + のを + <ruby>忘<rt>わす</rt></ruby>れないでください = tolong jangan lupa melakukan V.",
@@ -5195,13 +5195,13 @@
             "id": "Tolong jangan lupa mengunci pintunya."
           },
           {
-            "kanji": "<ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>むのを <ruby>忘<rt>わす</rt></ruby>ました。",
+            "kanji": "<ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>むのを <ruby>忘<rt>わす</rt></ruby>れました。",
             "id": "Saya lupa minum obat."
           }
         ]
       },
       {
-        "pattern": "【Pola 4】Bentuk biasa + のを + 知っていますか — Apakah tahu bahwa ...?",
+        "pattern": "【Pola 4】Bentuk biasa + のを + <ruby>知<rt>し</rt></ruby>っていますか — Apakah tahu bahwa ...?",
         "formula": "<b>Klausa bentuk biasa + の + を + <ruby>知<rt>し</rt></ruby>っていますか。</b><br><br>• Kata kerja: <ruby>田中<rt>たなか</rt></ruby>さんが <ruby>来<rt>く</rt></ruby>るのを。<br>• い-adjektiva: <ruby>値段<rt>ねだん</rt></ruby>が <ruby>高<rt>たか</rt></ruby>いのを。<br>• な-adjektiva/kata benda: <ruby>元気<rt>げんき</rt></ruby>なのを／<ruby>休<rt>やす</rt></ruby>みなのを。<br><br>Seluruh klausa menjadi informasi yang diketahui. Jika menjawab bahwa baru sekarang mengetahui informasi itu, respons yang umum adalah「いいえ、<ruby>知<rt>し</rt></ruby>りませんでした。」",
         "meaning": "Apakah kamu tahu bahwa ...?; mengetahui bahwa ...",
         "explanation": "<b>Fungsi:</b> menanyakan atau menyatakan apakah seseorang mengetahui sebuah fakta, informasi, atau kejadian. の mengubah klausa menjadi informasi yang diketahui, sedangkan を menandai informasi tersebut sebagai objek dari <ruby>知<rt>し</rt></ruby>っています.<br><br><b>Bentuk sebelum の:</b><br>• Kata kerja memakai bentuk biasa: <ruby>来<rt>く</rt></ruby>るのを, <ruby>結婚<rt>けっこん</rt></ruby>したのを.<br>• い-adjektiva langsung diikuti の: <ruby>高<rt>たか</rt></ruby>いのを.<br>• な-adjektiva dan kata benda memakai な sebelum の untuk bentuk nonlampau positif: <ruby>元気<rt>げんき</rt></ruby>なのを, <ruby>休<rt>やす</rt></ruby>みなのを.<br><br><b>Jawaban:</b> bila baru mengetahui fakta itu sekarang, jawaban yang lazim adalah「いいえ、<ruby>知<rt>し</rt></ruby>りませんでした」(tidak, saya belum tahu). Jika yang ditanyakan adalah lokasi atau waktu yang belum diketahui, pertanyaan tidak langsung dengan か merupakan pola lain yang dipelajari kemudian.",
