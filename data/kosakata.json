@@ -11058,274 +11058,154 @@
     "bab": 36,
     "vocab": [
       {
-        "kanji": "習慣",
-        "kana": "しゅうかん",
-        "romaji": "shuukan",
-        "meaning": "kebiasaan",
-        "imageQuery": "habit",
-        "imageUrl": "https://loremflickr.com/400/300/habit"
-      },
-      {
         "kanji": "健康",
         "kana": "けんこう",
         "romaji": "kenkou",
-        "meaning": "kesehatan",
-        "imageQuery": "health",
-        "imageUrl": "https://loremflickr.com/400/300/health"
-      },
-      {
-        "kanji": "続けます",
-        "kana": "つづけます",
-        "romaji": "tsuzukemasu",
-        "meaning": "melanjutkan",
-        "imageQuery": "continue",
-        "imageUrl": "https://loremflickr.com/400/300/continue"
+        "meaning": "kesehatan; kondisi tubuh yang sehat",
+        "imageQuery": "health, healthy lifestyle",
+        "imageUrl": "https://loremflickr.com/400/300/health-healthy-lifestyle"
       },
       {
         "kanji": "避けます",
         "kana": "さけます",
         "romaji": "sakemasu",
-        "meaning": "menghindari",
-        "imageQuery": "avoid",
-        "imageUrl": "https://loremflickr.com/400/300/avoid"
-      },
-      {
-        "kanji": "忘れます",
-        "kana": "わすれます",
-        "romaji": "wasuremasu",
-        "meaning": "lupa",
-        "imageQuery": "forget",
-        "imageUrl": "https://loremflickr.com/400/300/forget"
-      },
-      {
-        "kanji": "覚えます",
-        "kana": "おぼえます",
-        "romaji": "oboemasu",
-        "meaning": "menghafal/mengingat",
-        "imageQuery": "memorize",
-        "imageUrl": "https://loremflickr.com/400/300/memorize"
+        "meaning": "menghindari; menjauhi",
+        "imageQuery": "avoid, keep away from",
+        "imageUrl": "https://loremflickr.com/400/300/avoid-keep-away"
       },
       {
         "kanji": "上達します",
         "kana": "じょうたつします",
         "romaji": "joutatsushimasu",
-        "meaning": "menjadi mahir",
-        "imageQuery": "improve",
-        "imageUrl": "https://loremflickr.com/400/300/improve"
-      },
-      {
-        "kanji": "目標",
-        "kana": "もくひょう",
-        "romaji": "mokuhyou",
-        "meaning": "target",
-        "imageQuery": "goal",
-        "imageUrl": "https://loremflickr.com/400/300/goal"
-      },
-      {
-        "kanji": "運動",
-        "kana": "うんどう",
-        "romaji": "undou",
-        "meaning": "olahraga",
-        "imageQuery": "exercise",
-        "imageUrl": "https://loremflickr.com/400/300/exercise"
-      },
-      {
-        "kanji": "野菜",
-        "kana": "やさい",
-        "romaji": "yasai",
-        "meaning": "sayuran",
-        "imageQuery": "vegetable",
-        "imageUrl": "https://loremflickr.com/400/300/vegetable"
+        "meaning": "meningkat kemampuannya; menjadi semakin mahir",
+        "imageQuery": "improve a skill, make progress",
+        "imageUrl": "https://loremflickr.com/400/300/improve-skill-progress"
       },
       {
         "kanji": "甘い物",
         "kana": "あまいもの",
         "romaji": "amaimono",
-        "meaning": "makanan manis",
-        "imageQuery": "sweets",
-        "imageUrl": "https://loremflickr.com/400/300/sweets"
-      },
-      {
-        "kanji": "〜ように",
-        "kana": "〜ように",
-        "romaji": "~you ni",
-        "meaning": "agar/supaya",
-        "imageQuery": "so that",
-        "imageUrl": "https://loremflickr.com/400/300/so"
-      },
-      {
-        "kanji": "〜ようになりました",
-        "kana": "〜ようになりました",
-        "romaji": "~you ni narimashita",
-        "meaning": "menjadi bisa/terbiasa",
-        "imageQuery": "became",
-        "imageUrl": "https://loremflickr.com/400/300/became"
-      },
-      {
-        "kanji": "〜ようにしています",
-        "kana": "〜ようにしています",
-        "romaji": "~you ni shiteimasu",
-        "meaning": "berusaha untuk",
-        "imageQuery": "trying to",
-        "imageUrl": "https://loremflickr.com/400/300/try"
+        "meaning": "makanan manis; kudapan manis",
+        "imageQuery": "sweets, dessert",
+        "imageUrl": "https://loremflickr.com/400/300/sweets-dessert"
       },
       {
         "kanji": "柔道",
         "kana": "じゅうどう",
         "romaji": "juudou",
-        "meaning": "judo",
-        "imageQuery": "judo",
-        "imageUrl": "https://loremflickr.com/400/300/judo"
+        "meaning": "judo; seni bela diri Jepang",
+        "imageQuery": "judo martial art",
+        "imageUrl": "https://loremflickr.com/400/300/judo-martial-art"
       },
       {
         "kanji": "ほとんど",
         "kana": "ほとんど",
         "romaji": "hotondo",
-        "meaning": "hampir seluruhnya; hampir tidak",
-        "imageQuery": "almost all, hardly, scarcely",
-        "imageUrl": "https://loremflickr.com/400/300/almost-all-hardly-scarcely"
+        "meaning": "hampir semuanya; hampir tidak (bergantung pada kalimat)",
+        "imageQuery": "almost all, hardly any",
+        "imageUrl": "https://loremflickr.com/400/300/almost-all-hardly-any"
       },
       {
         "kanji": "違います",
         "kana": "ちがいます",
         "romaji": "chigaimasu",
-        "meaning": "berbeda",
-        "imageQuery": "be different",
-        "imageUrl": "https://loremflickr.com/400/300/be-different"
+        "meaning": "berbeda; tidak sama; bukan",
+        "imageQuery": "different, not the same",
+        "imageUrl": "https://loremflickr.com/400/300/different-not-the-same"
       },
       {
         "kanji": "曲",
         "kana": "きょく",
         "romaji": "kyoku",
         "meaning": "lagu; karya musik",
-        "imageQuery": "a piece of music",
-        "imageUrl": "https://loremflickr.com/400/300/a-piece-of-music"
+        "imageQuery": "music song",
+        "imageUrl": "https://loremflickr.com/400/300/music-song"
       },
       {
         "kanji": "打ちます",
         "kana": "うちます",
         "romaji": "uchimasu",
-        "meaning": "mengetik; memukul",
-        "imageQuery": "type, hit",
-        "imageUrl": "https://loremflickr.com/400/300/type-hit"
+        "meaning": "mengetik (pada papan ketik); memukul",
+        "imageQuery": "typing on keyboard, hitting a ball",
+        "imageUrl": "https://loremflickr.com/400/300/typing-keyboard"
       },
       {
         "kanji": "貯金します",
         "kana": "ちょきんします",
         "romaji": "chokinshimasu",
-        "meaning": "menabung",
-        "imageQuery": "save money",
-        "imageUrl": "https://loremflickr.com/400/300/save-money"
+        "meaning": "menabung; menyimpan uang",
+        "imageQuery": "saving money in a bank",
+        "imageUrl": "https://loremflickr.com/400/300/saving-money"
       },
       {
         "kanji": "過ぎます",
         "kana": "すぎます",
         "romaji": "sugimasu",
-        "meaning": "melewati; berlalu",
-        "imageQuery": "pass [9 o'clock]",
-        "imageUrl": "https://loremflickr.com/400/300/pass-9-o-clock"
-      },
-      {
-        "kanji": "慣れます",
-        "kana": "なれます",
-        "romaji": "naremasu",
-        "meaning": "menjadi terbiasa",
-        "imageQuery": "get accustomed to [the customs]",
-        "imageUrl": "https://loremflickr.com/400/300/get-accustomed-to-the-customs"
+        "meaning": "melewati; berlalu; (waktu) sudah lewat",
+        "imageQuery": "time passing, go past",
+        "imageUrl": "https://loremflickr.com/400/300/time-passing"
       },
       {
         "kanji": "電子～",
         "kana": "でんし～",
-        "romaji": "denshi～",
-        "meaning": "elektronik ~",
-        "imageQuery": "electronic ~",
-        "imageUrl": "https://loremflickr.com/400/300/electronic"
+        "romaji": "denshi~",
+        "meaning": "elektronik ~; awalan untuk benda elektronik, misalnya 電子辞書",
+        "imageQuery": "electronic dictionary",
+        "imageUrl": "https://loremflickr.com/400/300/electronic-dictionary"
       },
       {
         "kanji": "携帯～",
         "kana": "けいたい～",
-        "romaji": "keitai～",
-        "meaning": "portabel ~",
-        "imageQuery": "portable ~",
-        "imageUrl": "https://loremflickr.com/400/300/portable"
+        "romaji": "keitai~",
+        "meaning": "portabel; genggam ~, misalnya 携帯電話",
+        "imageQuery": "mobile phone handheld device",
+        "imageUrl": "https://loremflickr.com/400/300/mobile-phone"
       },
       {
         "kanji": "剣道",
         "kana": "けんどう",
         "romaji": "kendou",
-        "meaning": "kendo; seni bela diri dengan pedang bambu",
-        "imageQuery": "kendo",
-        "imageUrl": "https://loremflickr.com/400/300/kendo"
-      },
-      {
-        "kanji": "毎週",
-        "kana": "まいしゅう",
-        "romaji": "maishuu",
-        "meaning": "setiap minggu",
-        "imageQuery": "every week",
-        "imageUrl": "https://loremflickr.com/400/300/every-week"
-      },
-      {
-        "kanji": "毎月",
-        "kana": "まいつき",
-        "romaji": "maitsuki",
-        "meaning": "setiap bulan",
-        "imageQuery": "every month",
-        "imageUrl": "https://loremflickr.com/400/300/every-month"
-      },
-      {
-        "kanji": "毎年",
-        "kana": "まいとし",
-        "romaji": "maitoshi",
-        "meaning": "setiap tahun",
-        "imageQuery": "every year",
-        "imageUrl": "https://loremflickr.com/400/300/every-year"
+        "meaning": "kendō; seni bela diri Jepang menggunakan pedang bambu",
+        "imageQuery": "kendo martial art",
+        "imageUrl": "https://loremflickr.com/400/300/kendo-martial-art"
       },
       {
         "kanji": "やっと",
         "kana": "やっと",
         "romaji": "yatto",
-        "meaning": "akhirnya; setelah sekian lama",
-        "imageQuery": "finally",
-        "imageUrl": "https://loremflickr.com/400/300/finally"
+        "meaning": "akhirnya; setelah membutuhkan waktu atau usaha panjang",
+        "imageQuery": "finally, at last",
+        "imageUrl": "https://loremflickr.com/400/300/finally-at-last"
       },
       {
         "kanji": "かなり",
         "kana": "かなり",
         "romaji": "kanari",
-        "meaning": "cukup; lumayan",
-        "imageQuery": "quite",
-        "imageUrl": "https://loremflickr.com/400/300/quite"
+        "meaning": "cukup; lumayan; dalam tingkat yang besar",
+        "imageQuery": "quite, considerably",
+        "imageUrl": "https://loremflickr.com/400/300/quite-considerably"
       },
       {
         "kanji": "必ず",
         "kana": "かならず",
         "romaji": "kanarazu",
-        "meaning": "pasti; tanpa gagal",
-        "imageQuery": "without fail",
+        "meaning": "pasti; selalu dilakukan tanpa terlewat",
+        "imageQuery": "without fail, certainly",
         "imageUrl": "https://loremflickr.com/400/300/without-fail"
       },
       {
         "kanji": "絶対に",
         "kana": "ぜったいに",
-        "romaji": "zettaini",
-        "meaning": "mutlak; pasti",
-        "imageQuery": "absolutely",
-        "imageUrl": "https://loremflickr.com/400/300/absolutely"
-      },
-      {
-        "kanji": "上手に",
-        "kana": "じょうずに",
-        "romaji": "jouzuni",
-        "meaning": "dengan mahir",
-        "imageQuery": "well, skillfully",
-        "imageUrl": "https://loremflickr.com/400/300/well-skillfully"
+        "romaji": "zettai ni",
+        "meaning": "pasti; mutlak; sama sekali (dalam kalimat negatif)",
+        "imageQuery": "absolutely, definitely",
+        "imageUrl": "https://loremflickr.com/400/300/absolutely-definitely"
       },
       {
         "kanji": "できるだけ",
         "kana": "できるだけ",
         "romaji": "dekirudake",
-        "meaning": "sebisa mungkin",
+        "meaning": "sebisa mungkin; semaksimal yang dapat dilakukan",
         "imageQuery": "as much as possible",
         "imageUrl": "https://loremflickr.com/400/300/as-much-as-possible"
       },
@@ -11333,105 +11213,89 @@
         "kanji": "この頃",
         "kana": "このごろ",
         "romaji": "konogoro",
-        "meaning": "akhir-akhir ini",
-        "imageQuery": "these days, lately",
-        "imageUrl": "https://loremflickr.com/400/300/these-days-lately"
+        "meaning": "akhir-akhir ini; belakangan ini",
+        "imageQuery": "lately, these days",
+        "imageUrl": "https://loremflickr.com/400/300/lately-these-days"
       },
       {
         "kanji": "お客様",
         "kana": "おきゃくさま",
         "romaji": "okyakusama",
-        "meaning": "tamu; pelanggan (hormat)",
-        "imageQuery": "guest, customer",
-        "imageUrl": "https://loremflickr.com/400/300/guest-customer"
+        "meaning": "pelanggan; tamu (sebutan sangat sopan)",
+        "imageQuery": "customer, guest service",
+        "imageUrl": "https://loremflickr.com/400/300/customer-guest"
       },
       {
         "kanji": "特別な",
         "kana": "とくべつな",
         "romaji": "tokubetsuna",
         "meaning": "khusus; istimewa",
-        "imageQuery": "special",
-        "imageUrl": "https://loremflickr.com/400/300/special"
+        "imageQuery": "special, unique",
+        "imageUrl": "https://loremflickr.com/400/300/special-unique"
       },
       {
         "kanji": "水泳",
         "kana": "すいえい",
         "romaji": "suiei",
-        "meaning": "berenang; olahraga renang",
-        "imageQuery": "swimming",
-        "imageUrl": "https://loremflickr.com/400/300/swimming"
+        "meaning": "renang; olahraga berenang",
+        "imageQuery": "swimming sport",
+        "imageUrl": "https://loremflickr.com/400/300/swimming-sport"
       },
       {
         "kanji": "そのほうが",
         "kana": "そのほうが",
-        "romaji": "sonohouga",
-        "meaning": "yang itu lebih baik",
-        "imageQuery": "That is more ~",
-        "imageUrl": "https://loremflickr.com/400/300/that-is-more"
+        "romaji": "sono hou ga",
+        "meaning": "yang itu lebih baik; pilihan itu lebih baik",
+        "imageQuery": "that option is better",
+        "imageUrl": "https://loremflickr.com/400/300/better-option"
       },
       {
         "kanji": "していらっしゃいます",
         "kana": "していらっしゃいます",
-        "romaji": "shiteirasshaimasu",
-        "meaning": "sedang melakukan (bentuk hormat)",
-        "imageQuery": "be doing",
-        "imageUrl": "https://loremflickr.com/400/300/be-doing"
+        "romaji": "shite irasshaimasu",
+        "meaning": "sedang melakukan (bentuk hormat dari しています)",
+        "imageQuery": "polite honorific doing action",
+        "imageUrl": "https://loremflickr.com/400/300/polite-doing-action"
       },
       {
         "kanji": "タンゴ",
         "kana": "タンゴ",
         "romaji": "tango",
-        "meaning": "tango",
-        "imageQuery": "tango",
-        "imageUrl": "https://loremflickr.com/400/300/tango"
-      },
-      {
-        "kanji": "チャレンジします",
-        "kana": "チャレンジします",
-        "romaji": "charenjishimasu",
-        "meaning": "menantang; mencoba tantangan",
-        "imageQuery": "challenge",
-        "imageUrl": "https://loremflickr.com/400/300/challenge"
+        "meaning": "tango; musik atau tarian tango",
+        "imageQuery": "tango dance",
+        "imageUrl": "https://loremflickr.com/400/300/tango-dance"
       },
       {
         "kanji": "気持ち",
         "kana": "きもち",
         "romaji": "kimochi",
-        "meaning": "perasaan",
-        "imageQuery": "feeling",
-        "imageUrl": "https://loremflickr.com/400/300/feeling"
-      },
-      {
-        "kanji": "宇宙",
-        "kana": "うちゅう",
-        "romaji": "uchuu",
-        "meaning": "alam semesta; ruang angkasa",
-        "imageQuery": "space",
-        "imageUrl": "https://loremflickr.com/400/300/space"
+        "meaning": "perasaan; suasana hati",
+        "imageQuery": "feeling emotion",
+        "imageUrl": "https://loremflickr.com/400/300/feeling-emotion"
       },
       {
         "kanji": "遭います",
         "kana": "あいます",
         "romaji": "aimasu",
-        "meaning": "mengalami; tertimpa (kecelakaan)",
-        "imageQuery": "encounter [an accident]",
-        "imageUrl": "https://loremflickr.com/400/300/encounter-an-accident"
+        "meaning": "mengalami atau tertimpa kejadian buruk, misalnya kecelakaan atau bencana",
+        "imageQuery": "encounter an accident, experience trouble",
+        "imageUrl": "https://loremflickr.com/400/300/accident-trouble"
       },
       {
         "kanji": "腐ります",
         "kana": "くさります",
         "romaji": "kusarimasu",
-        "meaning": "membusuk",
-        "imageQuery": "rot",
-        "imageUrl": "https://loremflickr.com/400/300/rot"
+        "meaning": "membusuk; menjadi basi atau rusak (makanan)",
+        "imageQuery": "spoiled rotten food",
+        "imageUrl": "https://loremflickr.com/400/300/spoiled-food"
       },
       {
         "kanji": "ラッシュ",
         "kana": "ラッシュ",
         "romaji": "rasshu",
-        "meaning": "jam sibuk; keramaian",
-        "imageQuery": "rush hour",
-        "imageUrl": "https://loremflickr.com/400/300/rush-hour"
+        "meaning": "jam sibuk; keadaan sangat padat, terutama saat berangkat atau pulang kerja",
+        "imageQuery": "rush hour crowded train",
+        "imageUrl": "https://loremflickr.com/400/300/rush-hour-train"
       }
     ]
   },
