@@ -10568,138 +10568,10 @@
     "bab": 34,
     "vocab": [
       {
-        "kanji": "説明書",
-        "kana": "せつめいしょ",
-        "romaji": "setsumeisho",
-        "meaning": "buku petunjuk",
-        "imageQuery": "manual",
-        "imageUrl": "https://loremflickr.com/400/300/manual"
-      },
-      {
-        "kanji": "順番",
-        "kana": "じゅんばん",
-        "romaji": "junban",
-        "meaning": "urutan",
-        "imageQuery": "order",
-        "imageUrl": "https://loremflickr.com/400/300/order"
-      },
-      {
-        "kanji": "手順",
-        "kana": "てじゅん",
-        "romaji": "tejun",
-        "meaning": "prosedur",
-        "imageQuery": "procedure",
-        "imageUrl": "https://loremflickr.com/400/300/procedure"
-      },
-      {
-        "kanji": "そのまま",
-        "kana": "そのまま",
-        "romaji": "sonomama",
-        "meaning": "apa adanya",
-        "imageQuery": "as is",
-        "imageUrl": "https://loremflickr.com/400/300/asis"
-      },
-      {
-        "kanji": "必ず",
-        "kana": "かならず",
-        "romaji": "kanarazu",
-        "meaning": "pasti",
-        "imageQuery": "certainly",
-        "imageUrl": "https://loremflickr.com/400/300/certainly"
-      },
-      {
-        "kanji": "途中",
-        "kana": "とちゅう",
-        "romaji": "tochuu",
-        "meaning": "di tengah jalan",
-        "imageQuery": "midway",
-        "imageUrl": "https://loremflickr.com/400/300/midway"
-      },
-      {
-        "kanji": "完成",
-        "kana": "かんせい",
-        "romaji": "kansei",
-        "meaning": "selesai",
-        "imageQuery": "complete",
-        "imageUrl": "https://loremflickr.com/400/300/complete"
-      },
-      {
-        "kanji": "〜とおりに",
-        "kana": "〜とおりに",
-        "romaji": "~toori ni",
-        "meaning": "sesuai dengan",
-        "imageQuery": "according to",
-        "imageUrl": "https://loremflickr.com/400/300/according"
-      },
-      {
-        "kanji": "〜あとで",
-        "kana": "〜あとで",
-        "romaji": "~ato de",
-        "meaning": "setelah",
-        "imageQuery": "after",
-        "imageUrl": "https://loremflickr.com/400/300/after"
-      },
-      {
-        "kanji": "〜ないで",
-        "kana": "〜ないで",
-        "romaji": "~naide",
-        "meaning": "tanpa melakukan",
-        "imageQuery": "without",
-        "imageUrl": "https://loremflickr.com/400/300/without"
-      },
-      {
-        "kanji": "書きます",
-        "kana": "かきます",
-        "romaji": "kakimasu",
-        "meaning": "menulis",
-        "imageQuery": "write",
-        "imageUrl": "https://loremflickr.com/400/300/write"
-      },
-      {
-        "kanji": "読みます",
-        "kana": "よみます",
-        "romaji": "yomimasu",
-        "meaning": "membaca",
-        "imageQuery": "read",
-        "imageUrl": "https://loremflickr.com/400/300/read"
-      },
-      {
-        "kanji": "切ります",
-        "kana": "きります",
-        "romaji": "kirimasu",
-        "meaning": "memotong",
-        "imageQuery": "cut",
-        "imageUrl": "https://loremflickr.com/400/300/cut"
-      },
-      {
-        "kanji": "貼ります",
-        "kana": "はります",
-        "romaji": "harimasu",
-        "meaning": "menempel",
-        "imageQuery": "paste",
-        "imageUrl": "https://loremflickr.com/400/300/paste"
-      },
-      {
-        "kanji": "お客さん",
-        "kana": "おきゃくさん",
-        "romaji": "okyakusan",
-        "meaning": "tamu; pelanggan",
-        "imageQuery": "visitor, guest, customer, client",
-        "imageUrl": "https://loremflickr.com/400/300/visitor-guest-customer-client"
-      },
-      {
-        "kanji": "磨きます",
-        "kana": "みがきます",
-        "romaji": "migakimasu",
-        "meaning": "menggosok; menyikat",
-        "imageQuery": "brush [one's teeth]",
-        "imageUrl": "https://loremflickr.com/400/300/brush-one-s-teeth"
-      },
-      {
         "kanji": "組み立てます",
         "kana": "くみたてます",
         "romaji": "kumitatemasu",
-        "meaning": "merakit",
+        "meaning": "merakit; menyusun bagian-bagian menjadi satu",
         "imageQuery": "assemble",
         "imageUrl": "https://loremflickr.com/400/300/assemble"
       },
@@ -10707,7 +10579,7 @@
         "kanji": "折ります",
         "kana": "おります",
         "romaji": "orimasu",
-        "meaning": "melipat; mematahkan",
+        "meaning": "melipat; mematahkan (benda yang panjang/tipis)",
         "imageQuery": "bend, fold",
         "imageUrl": "https://loremflickr.com/400/300/bend-fold"
       },
@@ -10715,7 +10587,7 @@
         "kanji": "気がつきます",
         "kana": "きがつきます",
         "romaji": "kigatsukimasu",
-        "meaning": "menyadari; memperhatikan",
+        "meaning": "menyadari; memperhatikan; menyadari keberadaan sesuatu",
         "imageQuery": "become aware of [things left behind]",
         "imageUrl": "https://loremflickr.com/400/300/become-aware-of-things-left-behind"
       },
@@ -10723,25 +10595,9 @@
         "kanji": "つけます",
         "kana": "つけます",
         "romaji": "tsukemasu",
-        "meaning": "mencelupkan; menambahkan",
+        "meaning": "mencelupkan; menambahkan (misalnya saus/kecap)",
         "imageQuery": "put [in soy sauce]",
         "imageUrl": "https://loremflickr.com/400/300/put-in-soy-sauce"
-      },
-      {
-        "kanji": "見つかります",
-        "kana": "みつかります",
-        "romaji": "mitsukarimasu",
-        "meaning": "ditemukan",
-        "imageQuery": "[a key] be found",
-        "imageUrl": "https://loremflickr.com/400/300/a-key-be-found"
-      },
-      {
-        "kanji": "夕べ",
-        "kana": "ゆうべ",
-        "romaji": "yuube",
-        "meaning": "tadi malam",
-        "imageQuery": "last night",
-        "imageUrl": "https://loremflickr.com/400/300/last-night"
       },
       {
         "kanji": "質問します",
@@ -10750,6 +10606,22 @@
         "meaning": "bertanya; mengajukan pertanyaan",
         "imageQuery": "ask a question",
         "imageUrl": "https://loremflickr.com/400/300/ask-a-question"
+      },
+      {
+        "kanji": "さします",
+        "kana": "さします",
+        "romaji": "sashimasu",
+        "meaning": "memakai atau membuka (payung)",
+        "imageQuery": "put up [an umbrella]",
+        "imageUrl": "https://loremflickr.com/400/300/put-up-an-umbrella"
+      },
+      {
+        "kanji": "お客さん",
+        "kana": "おきゃくさん",
+        "romaji": "okyakusan",
+        "meaning": "tamu; pelanggan (sebutan sopan)",
+        "imageQuery": "visitor, guest, customer, client",
+        "imageUrl": "https://loremflickr.com/400/300/visitor-guest-customer-client"
       },
       {
         "kanji": "図",
@@ -10800,22 +10672,6 @@
         "imageUrl": "https://loremflickr.com/400/300/red"
       },
       {
-        "kanji": "スポーツクラブ",
-        "kana": "スポーツクラブ",
-        "romaji": "supootsukurabu",
-        "meaning": "klub olahraga",
-        "imageQuery": "sports club",
-        "imageUrl": "https://loremflickr.com/400/300/sports-club"
-      },
-      {
-        "kanji": "シートベルト",
-        "kana": "シートベルト",
-        "romaji": "shiitoberuto",
-        "meaning": "sabuk pengaman",
-        "imageQuery": "seat belt",
-        "imageUrl": "https://loremflickr.com/400/300/seat-belt"
-      },
-      {
         "kanji": "青",
         "kana": "あお",
         "romaji": "ao",
@@ -10827,7 +10683,7 @@
         "kanji": "紺",
         "kana": "こん",
         "romaji": "kon",
-        "meaning": "biru tua/navy",
+        "meaning": "biru tua; navy",
         "imageQuery": "navy blue",
         "imageUrl": "https://loremflickr.com/400/300/navy-blue"
       },
@@ -10848,20 +10704,44 @@
         "imageUrl": "https://loremflickr.com/400/300/brown"
       },
       {
+        "kanji": "スポーツクラブ",
+        "kana": "スポーツクラブ",
+        "romaji": "supootsukurabu",
+        "meaning": "klub olahraga",
+        "imageQuery": "sports club",
+        "imageUrl": "https://loremflickr.com/400/300/sports-club"
+      },
+      {
+        "kanji": "キー",
+        "kana": "キー",
+        "romaji": "kii",
+        "meaning": "kunci (key)",
+        "imageQuery": "key",
+        "imageUrl": "https://loremflickr.com/400/300/key"
+      },
+      {
+        "kanji": "シートベルト",
+        "kana": "シートベルト",
+        "romaji": "shiitoberuto",
+        "meaning": "sabuk pengaman",
+        "imageQuery": "seat belt",
+        "imageUrl": "https://loremflickr.com/400/300/seat-belt"
+      },
+      {
+        "kanji": "お城",
+        "kana": "おしろ",
+        "romaji": "oshiro",
+        "meaning": "kastel; istana",
+        "imageQuery": "Japanese castle",
+        "imageUrl": "https://loremflickr.com/400/300/japanese-castle"
+      },
+      {
         "kanji": "醤油",
         "kana": "しょうゆ",
         "romaji": "shouyu",
         "meaning": "kecap asin Jepang",
         "imageQuery": "soy sauce",
         "imageUrl": "https://loremflickr.com/400/300/soy-sauce"
-      },
-      {
-        "kanji": "茶道",
-        "kana": "さどう",
-        "romaji": "sadou",
-        "meaning": "upacara minum teh Jepang",
-        "imageQuery": "tea ceremony",
-        "imageUrl": "https://loremflickr.com/400/300/tea-ceremony"
       },
       {
         "kanji": "ソース",
@@ -10872,26 +10752,18 @@
         "imageUrl": "https://loremflickr.com/400/300/sauce"
       },
       {
-        "kanji": "～か～",
-        "kana": "～か～",
-        "romaji": "～ka～",
-        "meaning": "~ atau ~",
-        "imageQuery": "~ or ~",
-        "imageUrl": "https://loremflickr.com/400/300/or"
-      },
-      {
-        "kanji": "さっき",
-        "kana": "さっき",
-        "romaji": "sakki",
-        "meaning": "baru saja; tadi",
-        "imageQuery": "a short while ago",
-        "imageUrl": "https://loremflickr.com/400/300/a-short-while-ago"
+        "kanji": "茶道",
+        "kana": "さどう",
+        "romaji": "sadou",
+        "meaning": "upacara minum teh Jepang",
+        "imageQuery": "tea ceremony",
+        "imageUrl": "https://loremflickr.com/400/300/tea-ceremony"
       },
       {
         "kanji": "お茶をたてます",
         "kana": "おちゃをたてます",
-        "romaji": "ochaotatemasu",
-        "meaning": "menyiapkan teh hijau dengan cara tradisional",
+        "romaji": "ocha o tatemasu",
+        "meaning": "menyiapkan atau membuat teh dalam upacara minum teh",
         "imageQuery": "make green tea",
         "imageUrl": "https://loremflickr.com/400/300/make-green-tea"
       },
@@ -10899,7 +10771,7 @@
         "kanji": "先に",
         "kana": "さきに",
         "romaji": "sakini",
-        "meaning": "lebih dahulu",
+        "meaning": "lebih dahulu; terlebih dahulu",
         "imageQuery": "first, before",
         "imageUrl": "https://loremflickr.com/400/300/first-before"
       },
@@ -10907,17 +10779,9 @@
         "kanji": "載せます",
         "kana": "のせます",
         "romaji": "nosemasu",
-        "meaning": "meletakkan di atas; memuat",
+        "meaning": "meletakkan di atas; menaruh; memuat",
         "imageQuery": "place on, load onto",
         "imageUrl": "https://loremflickr.com/400/300/place-on-load-onto"
-      },
-      {
-        "kanji": "これでいいですか。",
-        "kana": "これでいいですか。",
-        "romaji": "kore de ii desu ka.",
-        "meaning": "apakah begini sudah benar?",
-        "imageQuery": "Is this all right?",
-        "imageUrl": "https://loremflickr.com/400/300/is-this-all-right"
       },
       {
         "kanji": "苦い",
@@ -10928,12 +10792,20 @@
         "imageUrl": "https://loremflickr.com/400/300/bitter"
       },
       {
-        "kanji": "さします",
-        "kana": "さします",
-        "romaji": "sashimasu",
-        "meaning": "memasang; memakai (payung)",
-        "imageQuery": "put up [an umbrella]",
-        "imageUrl": "https://loremflickr.com/400/300/put-up-an-umbrella"
+        "kanji": "細い",
+        "kana": "ほそい",
+        "romaji": "hosoi",
+        "meaning": "tipis; ramping (diameter kecil)",
+        "imageQuery": "thin line",
+        "imageUrl": "https://loremflickr.com/400/300/thin-line"
+      },
+      {
+        "kanji": "太い",
+        "kana": "ふとい",
+        "romaji": "futoi",
+        "meaning": "tebal; besar (diameter)",
+        "imageQuery": "thick line",
+        "imageUrl": "https://loremflickr.com/400/300/thick-line"
       }
     ]
   },
