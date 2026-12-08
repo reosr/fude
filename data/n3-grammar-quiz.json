@@ -4293,7 +4293,7 @@
           "膝",
           "肌",
           "首",
-          "歯"
+          "身体"
         ],
         "explanation": "膝（ひざ）berarti lutut."
       },
@@ -4305,7 +4305,7 @@
         "answer": "肌",
         "options": [
           "肌",
-          "髪",
+          "床",
           "背中",
           "身体"
         ],
@@ -4418,7 +4418,7 @@
         "options": [
           "ベンチ",
           "寝室",
-          "玄関",
+          "日用品",
           "塀"
         ],
         "explanation": "ベンチ berarti bangku panjang yang biasa ditemukan di tempat umum seperti taman atau stasiun."
