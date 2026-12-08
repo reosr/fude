@@ -23639,10 +23639,10 @@
         "meaning": "tiket naik kendaraan; tiket perjalanan"
       },
       {
-        "kanji": "特急",
-        "kana": "とっきゅう",
-        "romaji": "tokkyuu",
-        "meaning": "kereta ekspres terbatas; layanan ekspres khusus"
+        "kanji": "乗客",
+        "kana": "じょうきゃく",
+        "romaji": "joukyaku",
+        "meaning": "penumpang"
       },
       {
         "kanji": "各駅停車",
@@ -23669,10 +23669,10 @@
         "meaning": "logistik; aliran dan distribusi barang"
       },
       {
-        "kanji": "宅配便",
-        "kana": "たくはいびん",
-        "romaji": "takuhaibin",
-        "meaning": "layanan pengiriman paket ke alamat penerima"
+        "kanji": "渋滞",
+        "kana": "じゅうたい",
+        "romaji": "juutai",
+        "meaning": "kemacetan lalu lintas"
       }
     ],
     "sentencePatterns": [
@@ -23966,14 +23966,14 @@
         ]
       },
       {
-        "title": "Layanan stasiun dan jenis kereta",
-        "explanation": "車掌（しゃしょう／kondektur） membantu pelayanan di dalam kereta. 改札口（かいさつぐち／gerbang tiket） merupakan tempat penumpang masuk atau keluar area peron. 特急（とっきゅう／kereta ekspres terbatas） biasanya berhenti di lebih sedikit stasiun daripada 各駅停車（かくえきていしゃ／kereta yang berhenti di setiap stasiun）.",
+        "title": "Layanan stasiun dan penumpang",
+        "explanation": "遅延する（ちえんする／mengalami keterlambatan） digunakan ketika layanan terlambat dari jadwal. 車掌（しゃしょう／kondektur） membantu pelayanan di dalam kereta. 改札口（かいさつぐち／gerbang tiket） merupakan tempat penumpang masuk atau keluar area peron. 乗客（じょうきゃく／penumpang） adalah orang yang menggunakan layanan transportasi.",
         "focusWords": [
           "遅延する",
           "車掌",
           "改札口",
           "乗車券",
-          "特急"
+          "乗客"
         ],
         "collocations": [
           {
@@ -23981,119 +23981,138 @@
             "meaning": "kereta mengalami keterlambatan"
           },
           {
+            "phrase": "<ruby>車掌<rt>しゃしょう</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>する",
+            "meaning": "bertanya kepada kondektur"
+          },
+          {
             "phrase": "<ruby>改札口<rt>かいさつぐち</rt></ruby>を<ruby>通<rt>とお</rt></ruby>る",
             "meaning": "melewati gerbang tiket"
           },
           {
-            "phrase": "<ruby>特急<rt>とっきゅう</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る",
-            "meaning": "naik kereta ekspres terbatas"
+            "phrase": "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa tiket perjalanan"
           },
           {
-            "phrase": "<ruby>車掌<rt>しゃしょう</rt></ruby>に<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えを<ruby>尋<rt>たず</rt></ruby>ねる",
-            "meaning": "bertanya kepada kondektur mengenai perpindahan kereta"
-          },
-          {
-            "phrase": "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>を<ruby>購入<rt>こうにゅう</rt></ruby>する",
-            "meaning": "membeli tiket naik kendaraan"
+            "phrase": "<ruby>乗客<rt>じょうきゃく</rt></ruby>を<ruby>案内<rt>あんない</rt></ruby>する",
+            "meaning": "mengarahkan penumpang"
           }
         ],
         "usageNotes": [
           {
-            "title": "特急 dan 各駅停車",
-            "text": "特急（とっきゅう）は kereta ekspres terbatas yang berhenti di stasiun tertentu. 各駅停車（かくえきていしゃ）は layanan lokal yang berhenti di setiap stasiun."
+            "title": "遅延する",
+            "text": "遅延する（ちえんする）digunakan untuk menyatakan layanan atau kegiatan yang terlambat dari jadwal."
           },
           {
-            "title": "遅延する",
-            "text": "遅延（ちえん／mengalami keterlambatan; tertunda）する（ちえんする）は mengalami keterlambatan. Kata ini sering dipakai pada pemberitahuan layanan transportasi."
+            "title": "乗客",
+            "text": "乗客（じょうきゃく）adalah orang yang menggunakan sarana transportasi seperti kereta, bus, kapal, atau pesawat."
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅延<rt>ちえん</rt></ruby>したため、<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れました。",
-            "translation": "Karena kereta mengalami keterlambatan, saya terlambat menghadiri rapat."
+            "kanji": "<ruby>事故<rt>じこ</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、電車が三十分<ruby>遅延<rt>ちえん</rt></ruby>しました。",
+            "translation": "Akibat kecelakaan, kereta mengalami keterlambatan selama tiga puluh menit."
           },
           {
-            "kanji": "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから、<ruby>改札口<rt>かいさつぐち</rt></ruby>を<ruby>通<rt>とお</rt></ruby>ってください。",
-            "translation": "Setelah memeriksa tiket, silakan melewati gerbang pemeriksaan tiket."
+            "kanji": "<ruby>車掌<rt>しゃしょう</rt></ruby>が<ruby>車内<rt>しゃない</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>って、<ruby>乗客<rt>じょうきゃく</rt></ruby>に<ruby>案内<rt>あんない</rt></ruby>をしています。",
+            "translation": "Kondektur berkeliling di dalam kereta untuk memberikan arahan kepada penumpang."
           },
           {
-            "kanji": "<ruby>特急<rt>とっきゅう</rt></ruby>は<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>目的地<rt>もくてきち</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きます。",
-            "translation": "Kereta ekspres terbatas sampai ke tujuan lebih cepat daripada kereta yang berhenti di setiap stasiun."
+            "kanji": "<ruby>改札口<rt>かいさつぐち</rt></ruby>で<ruby>乗車券<rt>じょうしゃけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "translation": "Silakan periksa tiket perjalanan di gerbang tiket."
+          },
+          {
+            "kanji": "駅員は、<ruby>乗客<rt>じょうきゃく</rt></ruby>が安全に<ruby>乗<rt>の</rt></ruby>り<ruby>降<rt>お</rt></ruby>りできるように案内しています。",
+            "translation": "Petugas stasiun mengarahkan penumpang agar dapat naik dan turun dengan aman."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Menyatakan naik kereta tertentu",
-            "formula": "[Penumpang] は + 特急（とっきゅう／kereta ekspres terbatas）に + 乗る（のる／naik）。",
-            "explanation": "は memperkenalkan penumpang. に menandai kendaraan yang dinaiki. 乗る（のる／naik） digunakan dengan partikel に untuk menyatakan menaiki kereta, bus, atau kendaraan lain。"
+            "title": "Mengarahkan penumpang",
+            "formula": "[Petugas] は + 乗客（じょうきゃく／penumpang）を + 案内する（あんないする／mengarahkan）。",
+            "explanation": "は memperkenalkan petugas yang melakukan tindakan. を menandai penumpang yang diarahkan. 案内する berarti menunjukkan arah atau memberi petunjuk.",
+            "sourcePhrase": "乗客を案内する"
           }
         ]
       },
       {
-        "title": "Jalan raya, kargo, dan pengiriman",
-        "explanation": "通行止め（つうこうどめ／penutupan jalan） berarti kendaraan atau orang tidak boleh melintas. 貨物（かもつ／muatan atau kargo） adalah barang yang diangkut, sedangkan 物流（ぶつりゅう／logistik） mencakup aliran dan distribusi barang. 宅配便（たくはいびん／layanan pengiriman paket） mengantarkan barang ke alamat penerima.",
+        "title": "Kemacetan jalan raya, kargo, dan logistik",
+        "explanation": "各駅停車（かくえきていしゃ／kereta yang berhenti di setiap stasiun） adalah layanan kereta lokal. 通行止め（つうこうどめ／penutupan jalan） berarti kendaraan atau orang tidak boleh melintas. 貨物（かもつ／muatan atau kargo） adalah barang yang diangkut, sedangkan 物流（ぶつりゅう／logistik） mencakup aliran dan distribusi barang. 渋滞（じゅうたい／kemacetan lalu lintas） terjadi ketika kendaraan bergerak sangat lambat atau berhenti karena kepadatan.",
         "focusWords": [
           "各駅停車",
           "通行止め",
           "貨物",
           "物流",
-          "宅配便"
+          "渋滞"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>道路<rt>どうろ</rt></ruby>が<ruby>通行止め<rt>つうこうどめ</rt></ruby>になる",
-            "meaning": "jalan ditutup untuk dilalui"
+            "phrase": "<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る",
+            "meaning": "naik kereta yang berhenti di setiap stasiun"
+          },
+          {
+            "phrase": "<ruby>道路<rt>どうろ</rt></ruby>が<ruby>通行止<rt>つうこうど</rt></ruby>めになる",
+            "meaning": "jalan ditutup untuk lalu lintas"
           },
           {
             "phrase": "<ruby>貨物<rt>かもつ</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>ぶ",
             "meaning": "mengangkut kargo"
           },
           {
-            "phrase": "<ruby>宅配便<rt>たくはいびん</rt></ruby>で<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>送<rt>おく</rt></ruby>る",
-            "meaning": "mengirim paket menggunakan layanan kurir"
+            "phrase": "<ruby>物流<rt>ぶつりゅう</rt></ruby>を<ruby>管理<rt>かんり</rt></ruby>する",
+            "meaning": "mengelola logistik"
           },
           {
-            "phrase": "<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る",
-            "meaning": "naik kereta yang berhenti di setiap stasiun"
-          },
-          {
-            "phrase": "<ruby>物流<rt>ぶつりゅう</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>える",
-            "meaning": "mendukung kelancaran distribusi barang"
+            "phrase": "<ruby>渋滞<rt>じゅうたい</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>する",
+            "meaning": "kemacetan terjadi"
           }
         ],
         "usageNotes": [
           {
-            "title": "貨物 dan 物流",
-            "text": "貨物（かもつ）は barang atau muatan yang diangkut. 物流（ぶつりゅう）は sistem yang mengatur penyimpanan, pengangkutan, dan distribusi barang."
+            "title": "各駅停車",
+            "text": "各駅停車（かくえきていしゃ）adalah layanan kereta yang berhenti di setiap stasiun pada jalurnya."
           },
           {
-            "title": "宅配便",
-            "text": "宅配便（たくはいびん）は layanan pengiriman paket ke alamat penerima. Ungkapan ini umum digunakan saat membicarakan pengiriman barang."
+            "title": "渋滞 dan 通行止め",
+            "text": "渋滞（じゅうたい）adalah kemacetan karena kepadatan lalu lintas. 通行止め（つうこうどめ）adalah penutupan jalan sehingga kendaraan atau orang tidak boleh melintas."
+          },
+          {
+            "title": "貨物 dan 物流",
+            "text": "貨物（かもつ）merujuk pada barang yang diangkut. 物流（ぶつりゅう）mencakup keseluruhan proses perpindahan dan distribusi barang."
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>事故<rt>じこ</rt></ruby>のため、この<ruby>道路<rt>どうろ</rt></ruby>は<ruby>通行止め<rt>つうこうどめ</rt></ruby>になっています。",
-            "translation": "Karena kecelakaan, jalan ini sedang ditutup untuk lalu lintas."
+            "kanji": "<ruby>各駅停車<rt>かくえきていしゃ</rt></ruby>は、すべての駅に<ruby>停車<rt>ていしゃ</rt></ruby>します。",
+            "translation": "Kereta lokal berhenti di setiap stasiun."
           },
           {
-            "kanji": "<ruby>港<rt>みなと</rt></ruby>では、<ruby>貨物<rt>かもつ</rt></ruby>を<ruby>船<rt>ふね</rt></ruby>に<ruby>積<rt>つ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>んでいます。",
-            "translation": "Di pelabuhan, kargo sedang dimuat ke kapal."
+            "kanji": "<ruby>工事<rt>こうじ</rt></ruby>のため、この道路は夜まで<ruby>通行止<rt>つうこうど</rt></ruby>めになります。",
+            "translation": "Karena pekerjaan konstruksi, jalan ini akan ditutup sampai malam."
           },
           {
-            "kanji": "<ruby>大<rt>おお</rt></ruby>きな<ruby>荷物<rt>にもつ</rt></ruby>は、<ruby>宅配便<rt>たくはいびん</rt></ruby>で<ruby>送<rt>おく</rt></ruby>ることにしました。",
-            "translation": "Saya memutuskan untuk mengirim barang besar itu menggunakan layanan kurir."
+            "kanji": "港では、海外から届いた<ruby>貨物<rt>かもつ</rt></ruby>をトラックに積んでいます。",
+            "translation": "Di pelabuhan, kargo yang tiba dari luar negeri sedang dimuat ke truk."
+          },
+          {
+            "kanji": "大雨の影響で、高速道路では長い<ruby>渋滞<rt>じゅうたい</rt></ruby>が発生しました。",
+            "translation": "Akibat hujan deras, terjadi kemacetan panjang di jalan tol."
+          },
+          {
+            "kanji": "この会社は、商品の<ruby>物流<rt>ぶつりゅう</rt></ruby>を効率よく管理しています。",
+            "translation": "Perusahaan ini mengelola logistik produknya secara efisien."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Mengirim paket melalui layanan kurir",
-            "formula": "[Pengirim] は + 荷物（にもつ／paket atau barang bawaan）を + 宅配便（たくはいびん／layanan kurir）で + 送る（おくる／mengirim）。",
-            "explanation": "は memperkenalkan pengirim. を menandai paket yang dikirim, sedangkan で menandai sarana atau layanan pengiriman. 送る（おくる／mengirim） menjadi kata kerja utama。"
+            "title": "Menyatakan kemacetan terjadi",
+            "formula": "[Tempat/jalan] で + 渋滞（じゅうたい／kemacetan）が + 発生する（はっせいする／terjadi）。",
+            "explanation": "で menandai tempat kemacetan terjadi. が menandai 渋滞 sebagai hal yang muncul atau terjadi. 発生する digunakan untuk kejadian atau masalah yang timbul.",
+            "sourcePhrase": "高速道路で渋滞が発生する"
           }
         ]
       }
-    ]
+    ],
+    "vocabAttribution": "Kosakata 乗客 dan 渋滞 di bab ini diadaptasi dari OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan daftar JLPT Jonathan Waller dan JMdict/EDRDG, lisensi CC BY-SA 4.0. Glos Bahasa Indonesia disunting untuk Fude; penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 33,
@@ -24109,10 +24128,10 @@
         "meaning": "lembaga atau instansi pemerintahan"
       },
       {
-        "kanji": "市役所",
-        "kana": "しやくしょ",
-        "romaji": "shiyakusho",
-        "meaning": "kantor pemerintahan kota"
+        "kanji": "事務",
+        "kana": "じむ",
+        "romaji": "jimu",
+        "meaning": "urusan administrasi; pekerjaan tata usaha"
       },
       {
         "kanji": "区役所",
@@ -24322,59 +24341,67 @@
     ],
     "vocabLessons": [
       {
-        "title": "Kantor pemerintahan dan loket pelayanan",
-        "explanation": "行政機関（ぎょうせいきかん／instansi pemerintahan） mencakup lembaga yang menangani urusan publik. 市役所（しやくしょ／kantor pemerintahan kota） dan 区役所（くやくしょ／kantor distrik） menyediakan pelayanan administrasi melalui 窓口（まどぐち／loket pelayanan）.",
+        "title": "Instansi pemerintahan, urusan administrasi, dan loket",
+        "explanation": "行政機関（ぎょうせいきかん／instansi pemerintahan） mencakup lembaga yang menangani urusan publik. 事務（じむ／urusan administrasi; pekerjaan tata usaha） adalah kegiatan mengelola dokumen, pendaftaran, dan pekerjaan administrasi lainnya. 区役所（くやくしょ／kantor distrik） menyediakan pelayanan administrasi untuk warga di wilayahnya. 窓口（まどぐち／loket pelayanan） adalah tempat warga mengajukan permohonan atau meminta informasi, sedangkan 手続き（てつづき／prosedur administrasi） adalah rangkaian langkah untuk menyelesaikan suatu urusan resmi.",
         "focusWords": [
           "行政機関",
-          "市役所",
+          "事務",
           "区役所",
           "窓口",
           "手続き"
         ],
         "collocations": [
           {
-            "phrase": "<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>手続き<rt>てつづき</rt></ruby>をする",
-            "meaning": "mengurus prosedur di kantor pemerintahan kota"
+            "phrase": "<ruby>事務<rt>じむ</rt></ruby>を<ruby>担当<rt>たんとう</rt></ruby>する",
+            "meaning": "bertanggung jawab atas urusan administrasi"
           },
           {
-            "phrase": "<ruby>区役所<rt>くやくしょ</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>",
-            "meaning": "loket kantor pemerintahan distrik"
+            "phrase": "<ruby>区役所<rt>くやくしょ</rt></ruby>で<ruby>手続<rt>てつづ</rt></ruby>きをする",
+            "meaning": "mengurus prosedur di kantor distrik"
           },
           {
-            "phrase": "<ruby>行政機関<rt>ぎょうせいきかん</rt></ruby>に<ruby>問い合わせる<rt>といあわせる</rt></ruby>",
-            "meaning": "menghubungi instansi pemerintahan untuk bertanya"
+            "phrase": "<ruby>窓口<rt>まどぐち</rt></ruby>で<ruby>申請<rt>しんせい</rt></ruby>する",
+            "meaning": "mengajukan permohonan di loket"
+          },
+          {
+            "phrase": "<ruby>行政機関<rt>ぎょうせいきかん</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>する",
+            "meaning": "berkonsultasi dengan instansi pemerintahan"
+          },
+          {
+            "phrase": "<ruby>事務<rt>じむ</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>",
+            "meaning": "pekerjaan administrasi"
           }
         ],
         "usageNotes": [
           {
-            "title": "市役所 dan 区役所",
-            "text": "市役所（しやくしょ）は kantor pemerintahan kota. 区役所（くやくしょ）は kantor pemerintahan distrik atau ward. Nama kantor bergantung pada pembagian administrasi wilayah."
+            "title": "事務",
+            "text": "事務（じむ）berarti pekerjaan administrasi atau tata usaha, misalnya mengelola dokumen, permohonan, dan catatan."
           },
           {
-            "title": "窓口",
-            "text": "窓口（まどぐち）は loket atau bagian yang menerima pertanyaan dan dokumen. Kata ini dapat dipakai di kantor pemerintahan, bank, dan tempat pelayanan lainnya."
+            "title": "区役所 dan 行政機関",
+            "text": "区役所（くやくしょ）adalah kantor pemerintahan distrik. 行政機関（ぎょうせいきかん）adalah istilah yang lebih luas untuk instansi yang menjalankan urusan pemerintahan."
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>するために、<ruby>市役所<rt>しやくしょ</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
-            "translation": "Saya pergi ke loket kantor pemerintahan kota untuk mengubah alamat."
+            "kanji": "<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>するために、<ruby>区役所<rt>くやくしょ</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+            "translation": "Untuk mengubah alamat, saya pergi ke loket kantor distrik."
           },
           {
-            "kanji": "<ruby>区役所<rt>くやくしょ</rt></ruby>では、<ruby>住民<rt>じゅうみん</rt></ruby>に<ruby>関<rt>かん</rt></ruby>するさまざまな<ruby>手続き<rt>てつづき</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けています。",
-            "translation": "Kantor distrik menerima berbagai urusan administrasi yang berkaitan dengan warga."
+            "kanji": "この<ruby>行政機関<rt>ぎょうせいきかん</rt></ruby>では、<ruby>住民<rt>じゅうみん</rt></ruby>のための<ruby>事務<rt>じむ</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>っています。",
+            "translation": "Instansi pemerintahan ini menangani urusan administrasi untuk warga."
           },
           {
-            "kanji": "<ruby>分<rt>わ</rt></ruby>からないことがあれば、<ruby>行政機関<rt>ぎょうせいきかん</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>で<ruby>確認<rt>かくにん</rt></ruby>してください。",
-            "translation": "Jika ada hal yang tidak dipahami, silakan memastikannya di loket instansi pemerintahan."
+            "kanji": "<ruby>区役所<rt>くやくしょ</rt></ruby>で<ruby>印鑑登録<rt>いんかんとうろく</rt></ruby>をしてから、<ruby>登録<rt>とうろく</rt></ruby>の<ruby>証明書<rt>しょうめいしょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りました。",
+            "translation": "Setelah mendaftarkan cap pribadi di kantor distrik, saya menerima sertifikat pendaftarannya."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Mengurus prosedur di kantor pemerintahan",
-            "formula": "[Warga/pemohon] は + 市役所（しやくしょ／kantor pemerintahan kota）で + 手続き（てつづき／prosedur administrasi）を + する（melakukan atau mengurus）。",
-            "explanation": "は memperkenalkan warga yang mengurus keperluan. で menandai tempat pengurusan, sedangkan を menandai prosedur yang dilakukan. 手続きをする（てつづきをする／mengurus prosedur） berarti mengurus prosedur administrasi.",
-            "sourcePhrase": "市役所で手続きをする"
+            "title": "Mengurus prosedur administrasi",
+            "formula": "[Pemohon] は + 区役所（くやくしょ／kantor distrik）で + 手続き（てつづき／prosedur administrasi）を + する（mengurus）。",
+            "explanation": "で menandai tempat urusan dilakukan. を menandai prosedur yang diurus. 区役所で手続きをする berarti mengurus prosedur administrasi di kantor distrik.",
+            "sourcePhrase": "区役所で手続きをする"
           }
         ]
       },
@@ -24426,7 +24453,7 @@
             "translation": "Saya memeriksa catatan keluarga untuk memastikan hubungan antaranggota keluarga."
           },
           {
-            "kanji": "<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>印鑑登録<rt>いんかんとうろく</rt></ruby>をしてから、<ruby>登録<rt>とうろく</rt></ruby>の<ruby>証明書<rt>しょうめいしょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りました。",
+            "kanji": "<ruby>区役所<rt>しやくしょ</rt></ruby>で<ruby>印鑑登録<rt>いんかんとうろく</rt></ruby>をしてから、<ruby>登録<rt>とうろく</rt></ruby>の<ruby>証明書<rt>しょうめいしょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りました。",
             "translation": "Setelah mendaftarkan cap pribadi di kantor kota, saya menerima surat keterangannya."
           }
         ],
@@ -24589,7 +24616,7 @@
             "meaning": "dokumen diterima secara resmi"
           },
           {
-            "phrase": "<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>住民登録<rt>じゅうみんとうろく</rt></ruby>をする",
+            "phrase": "<ruby>区役所<rt>しやくしょ</rt></ruby>で<ruby>住民登録<rt>じゅうみんとうろく</rt></ruby>をする",
             "meaning": "mendaftarkan kependudukan di kantor pemerintahan kota"
           },
           {
@@ -24628,9 +24655,9 @@
         "sentencePatterns": [
           {
             "title": "Melaporkan perpindahan tempat tinggal",
-            "formula": "[Pemohon] は + 転入届（てんにゅうとどけ／laporan pindah masuk）を + 市役所（しやくしょ／kantor pemerintahan kota）に + 提出する（ていしゅつする／menyerahkan）。",
+            "formula": "[Pemohon] は + 転入届（てんにゅうとどけ／laporan pindah masuk）を + 区役所（しやくしょ／kantor pemerintahan kota）に + 提出する（ていしゅつする／menyerahkan）。",
             "explanation": "は memperkenalkan pemohon. を menandai laporan yang diserahkan, sedangkan に menandai kantor tujuan penyerahan. 提出する（ていしゅつする／menyerahkan secara resmi） digunakan untuk dokumen administrasi.",
-            "sourcePhrase": "転入届を市役所に提出する"
+            "sourcePhrase": "転入届を区役所に提出する"
           }
         ]
       },
@@ -24678,7 +24705,7 @@
         ],
         "examples": [
           {
-            "kanji": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>証明書<rt>しょうめいしょ</rt></ruby>をなくしたので、<ruby>市役所<rt>しやくしょ</rt></ruby>で<ruby>再発行<rt>さいはっこう</rt></ruby>してもらいました。",
+            "kanji": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>証明書<rt>しょうめいしょ</rt></ruby>をなくしたので、<ruby>区役所<rt>しやくしょ</rt></ruby>で<ruby>再発行<rt>さいはっこう</rt></ruby>してもらいました。",
             "translation": "Karena kehilangan surat keterangan penting, saya meminta kantor kota menerbitkannya kembali."
           },
           {
@@ -24698,7 +24725,8 @@
           }
         ]
       }
-    ]
+    ],
+    "vocabAttribution": "Kosakata 事務 di bab ini diadaptasi dari OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan daftar JLPT Jonathan Waller dan JMdict/EDRDG, lisensi CC BY-SA 4.0. Glos Bahasa Indonesia disunting untuk Fude; penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 34,
@@ -25462,10 +25490,10 @@
         "meaning": "pekerja yang ditempatkan melalui perusahaan penyalur tenaga kerja"
       },
       {
-        "kanji": "アルバイト",
-        "kana": "アルバイト",
-        "romaji": "arubaito",
-        "meaning": "pekerjaan paruh waktu; pekerja paruh waktu"
+        "kanji": "労働",
+        "kana": "ろうどう",
+        "romaji": "roudou",
+        "meaning": "tenaga kerja; pekerjaan; kegiatan bekerja"
       },
       {
         "kanji": "パート",
@@ -25852,10 +25880,10 @@
         ]
       },
       {
-        "title": "Pekerjaan paruh waktu dan proses melamar",
-        "explanation": "アルバイト dan パート sama-sama merujuk pada pekerjaan paruh waktu, tetapi pemakaiannya dapat berbeda menurut tempat kerja. 募集（ぼしゅう／perekrutan atau lowongan） menunjukkan bahwa pekerja sedang dicari. 応募（おうぼ／melamar） adalah tindakan mengajukan diri, biasanya dengan 履歴書（りれきしょ／daftar riwayat hidup atau CV）.",
+        "title": "Kegiatan kerja dan proses melamar",
+        "explanation": "労働（ろうどう／tenaga kerja; kegiatan bekerja） mengacu pada pekerjaan atau usaha yang dilakukan untuk menghasilkan sesuatu. パート（pekerjaan paruh waktu） digunakan untuk pekerjaan dengan jam kerja lebih singkat. 募集（ぼしゅう／lowongan; perekrutan） menunjukkan bahwa pekerja sedang dicari, sedangkan 応募（おうぼ／melamar） adalah tindakan mengajukan diri. 履歴書（りれきしょ／daftar riwayat hidup atau CV） berisi informasi pengalaman dan riwayat pelamar.",
         "focusWords": [
-          "アルバイト",
+          "労働",
           "パート",
           "募集",
           "応募",
@@ -25863,60 +25891,65 @@
         ],
         "collocations": [
           {
-            "phrase": "<ruby>求人<rt>きゅうじん</rt></ruby>を<ruby>募集<rt>ぼしゅう</rt></ruby>する",
-            "meaning": "membuka lowongan pekerjaan"
+            "phrase": "<ruby>労働<rt>ろうどう</rt></ruby><ruby>条件<rt>じょうけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>する",
+            "meaning": "memeriksa ketentuan kerja"
           },
           {
-            "phrase": "<ruby>仕事<rt>しごと</rt></ruby>に<ruby>応募<rt>おうぼ</rt></ruby>する",
-            "meaning": "melamar pekerjaan"
+            "phrase": "<ruby>労働時間<rt>ろうどうじかん</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る",
+            "meaning": "mematuhi jam kerja"
+          },
+          {
+            "phrase": "パートを<ruby>募集<rt>ぼしゅう</rt></ruby>する",
+            "meaning": "membuka lowongan kerja paruh waktu"
+          },
+          {
+            "phrase": "<ruby>求人<rt>きゅうじん</rt></ruby>に<ruby>応募<rt>おうぼ</rt></ruby>する",
+            "meaning": "melamar lowongan pekerjaan"
           },
           {
             "phrase": "<ruby>履歴書<rt>りれきしょ</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>する",
             "meaning": "menyerahkan daftar riwayat hidup"
-          },
-          {
-            "phrase": "アルバイトを<ruby>募集<rt>ぼしゅう</rt></ruby>する",
-            "meaning": "merekrut pekerja paruh waktu"
-          },
-          {
-            "phrase": "パートで<ruby>働<rt>はたら</rt></ruby>く",
-            "meaning": "bekerja paruh waktu"
           }
         ],
         "usageNotes": [
           {
-            "title": "アルバイト dan パート",
-            "text": "アルバイト（arubaito） dan パート（paato） sama-sama berarti pekerjaan paruh waktu. Perbedaan nuansanya bergantung pada kebiasaan perusahaan dan jenis pekerjaan."
+            "title": "労働",
+            "text": "労働（ろうどう）berarti kegiatan bekerja atau tenaga kerja. Kata ini sering digunakan dalam konteks sosial, ketenagakerjaan, dan aturan kerja."
           },
           {
             "title": "募集 dan 応募",
-            "text": "募集（ぼしゅう）は pihak yang mencari pekerja. 応募（おうぼ）は orang yang mengajukan diri untuk mengisi lowongan."
+            "text": "募集（ぼしゅう）adalah tindakan mencari atau membuka lowongan pekerja. 応募（おうぼ）adalah tindakan seseorang mengajukan diri untuk lowongan tersebut."
           }
         ],
         "examples": [
           {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>店<rt>みせ</rt></ruby>でアルバイトを<ruby>募集<rt>ぼしゅう</rt></ruby>しています。",
-            "translation": "Sebuah toko dekat stasiun sedang membuka lowongan pekerjaan paruh waktu."
+            "kanji": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>仕事<rt>しごと</rt></ruby>に<ruby>応募<rt>おうぼ</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>労働条件<rt>ろうどうじょうけん</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>しました。",
+            "translation": "Sebelum melamar pekerjaan baru, saya memeriksa ketentuan kerjanya dengan saksama."
           },
           {
-            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>掲示板<rt>けいじばん</rt></ruby>で<ruby>見<rt>み</rt></ruby>た<ruby>仕事<rt>しごと</rt></ruby>に<ruby>応募<rt>おうぼ</rt></ruby>しました。",
-            "translation": "Saya melamar pekerjaan yang saya lihat di papan pengumuman universitas."
+            "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>働<rt>はたら</rt></ruby>けるパートを<ruby>募集<rt>ぼしゅう</rt></ruby>しています。",
+            "translation": "Toko ini sedang membuka lowongan pekerja paruh waktu yang dapat bekerja pada akhir pekan."
           },
           {
-            "kanji": "<ruby>面接<rt>めんせつ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>までに<ruby>履歴書<rt>りれきしょ</rt></ruby>を<ruby>用意<rt>ようい</rt></ruby>してください。",
-            "translation": "Silakan siapkan CV sebelum hari wawancara."
+            "kanji": "<ruby>応募<rt>おうぼ</rt></ruby>するときは、<ruby>履歴書<rt>りれきしょ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れずに<ruby>提出<rt>ていしゅつ</rt></ruby>してください。",
+            "translation": "Saat melamar, jangan lupa menyerahkan daftar riwayat hidup."
+          },
+          {
+            "kanji": "<ruby>労働時間<rt>ろうどうじかん</rt></ruby>について、<ruby>担当者<rt>たんとうしゃ</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>しました。",
+            "translation": "Saya bertanya kepada penanggung jawab mengenai jam kerja."
           }
         ],
         "sentencePatterns": [
           {
-            "title": "Melamar pekerjaan dan menyerahkan CV",
-            "formula": "[Pelamar] は + [Lowongan/pekerjaan] に + 応募する（おうぼする／melamar）。／[Pelamar] は + 履歴書（りれきしょ／daftar riwayat hidup atau CV）を + 提出する（ていしゅつする／menyerahkan）。",
-            "explanation": "に menandai pekerjaan atau lowongan yang dilamar. を menandai CV yang diserahkan. 応募する（おうぼする／melamar） digunakan untuk mengajukan diri pada pekerjaan atau seleksi.",
-            "sourcePhrase": "仕事に応募する／履歴書を提出する"
+            "title": "Melamar lowongan pekerjaan",
+            "formula": "[Pelamar] は + [Lowongan] に + 応募する（おうぼする／melamar）。",
+            "explanation": "は memperkenalkan orang yang melamar. に menandai lowongan atau posisi yang dituju. 応募する digunakan untuk mengajukan diri pada pekerjaan atau seleksi.",
+            "sourcePhrase": "求人に応募する"
           }
         ]
       }
-    ]
+    ],
+    "vocabAttribution": "Kosakata 労働 di bab ini diadaptasi dari OpenJLPT (https://github.com/evanclan/OpenJLPT), turunan daftar JLPT Jonathan Waller dan JMdict/EDRDG, lisensi CC BY-SA 4.0. Glos Bahasa Indonesia disunting untuk Fude; penetapan level N3 merupakan perkiraan komunitas, bukan daftar resmi JLPT."
   },
   {
     "bab": 36,
