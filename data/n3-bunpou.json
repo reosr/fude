@@ -18943,11 +18943,13 @@
         ]
       },
       {
-        "title": "Kerusakan, perbaikan, dan pemasangan",
-        "explanation": "Kelompok ini digunakan ketika menjelaskan kondisi perangkat yang bermasalah serta tindakan memperbaiki, memasang, atau melepas suatu komponen. 故障（こしょう／kerusakan; malafungsi） adalah keadaan ketika perangkat tidak bekerja sebagaimana mestinya, sedangkan 修理（しゅうり／perbaikan） adalah tindakan memperbaikinya.",
+        "title": "Kerusakan, perbaikan, dan pengoperasian perangkat",
+        "explanation": "Kelompok ini membahas kondisi perangkat yang bermasalah, cara memperbaiki atau memasang komponen, serta tindakan menjalankan dan menghentikan perangkat. 故障（こしょう／kerusakan; malafungsi） menunjukkan keadaan ketika perangkat tidak bekerja sebagaimana mestinya, sedangkan 修理（しゅうり／perbaikan） adalah tindakan memperbaikinya. 取り付ける（とりつける／memasang） dan 取り外す（とりはずす／melepas） menjelaskan pemasangan atau pelepasan komponen. 起動する（きどうする／menjalankan perangkat atau aplikasi） memulai operasi perangkat, sedangkan 停止する（ていしする／menghentikan operasi） menghentikan jalannya mesin atau sistem.",
         "focusWords": [
           "故障",
           "修理",
+          "起動する",
+          "停止する",
           "取り付ける",
           "取り外す"
         ],
@@ -18961,22 +18963,34 @@
             "meaning": "membawa barang untuk diperbaiki"
           },
           {
+            "phrase": "パソコンを<ruby>起動<rt>きどう</rt></ruby>する",
+            "meaning": "menyalakan atau menjalankan komputer"
+          },
+          {
+            "phrase": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>停止<rt>ていし</rt></ruby>する",
+            "meaning": "menghentikan mesin"
+          },
+          {
             "phrase": "カメラを<ruby>取<rt>と</rt></ruby>り<ruby>付<rt>つ</rt></ruby>ける",
             "meaning": "memasang kamera"
           },
           {
             "phrase": "ケーブルを<ruby>取<rt>と</rt></ruby>り<ruby>外<rt>はず</rt></ruby>す",
             "meaning": "melepas kabel"
-          },
-          {
-            "phrase": "<ruby>故障<rt>こしょう</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>",
-            "meaning": "penyebab kerusakan"
           }
         ],
         "examples": [
           {
             "kanji": "プリンターが<ruby>故障<rt>こしょう</rt></ruby>したので、<ruby>修理<rt>しゅうり</rt></ruby>に<ruby>出<rt>だ</rt></ruby>しました。",
             "translation": "Karena printer rusak, saya membawanya untuk diperbaiki."
+          },
+          {
+            "kanji": "<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、パソコンを<ruby>起動<rt>きどう</rt></ruby>してください。",
+            "translation": "Sebelum mulai bekerja, silakan nyalakan komputer."
+          },
+          {
+            "kanji": "<ruby>点検中<rt>てんけんちゅう</rt></ruby>は、<ruby>安全<rt>あんぜん</rt></ruby>のために<ruby>機械<rt>きかい</rt></ruby>を<ruby>停止<rt>ていし</rt></ruby>します。",
+            "translation": "Selama pemeriksaan, mesin dihentikan demi keselamatan."
           },
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しいカメラを<ruby>壁<rt>かべ</rt></ruby>に<ruby>取<rt>と</rt></ruby>り<ruby>付<rt>つ</rt></ruby>けました。",
@@ -18987,8 +19001,8 @@
             "translation": "Setelah pekerjaan selesai, silakan lepaskan kabelnya."
           },
           {
-            "kanji": "<ruby>故障<rt>こしょう</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べてから、<ruby>修理<rt>しゅうり</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>決<rt>き</rt></ruby>めます。",
-            "translation": "Setelah memeriksa penyebab kerusakan, kami akan menentukan cara memperbaikinya."
+            "kanji": "アプリが<ruby>起動<rt>きどう</rt></ruby>しないときは、<ruby>端末<rt>たんまつ</rt></ruby>を<ruby>再起動<rt>さいきどう</rt></ruby>してみてください。",
+            "translation": "Jika aplikasi tidak berjalan, cobalah memulai ulang perangkat."
           }
         ],
         "usageNotes": [
@@ -18997,16 +19011,30 @@
             "text": "故障（こしょう）menunjukkan kondisi perangkat yang rusak atau tidak berfungsi. 修理（しゅうり）adalah tindakan memperbaiki perangkat tersebut."
           },
           {
+            "title": "起動する dan 停止する",
+            "text": "起動する（きどうする）digunakan untuk memulai operasi komputer, ponsel, aplikasi, atau sistem. 停止する（ていしする）berarti menghentikan operasi atau gerakan mesin dan sistem."
+          },
+          {
             "title": "取り付ける dan 取り外す",
-            "text": "取り付ける（とりつける）berarti memasang sesuatu pada tempatnya. 取り外す（とりはずす）berarti melepaskan sesuatu yang sebelumnya terpasang."
+            "text": "取り付ける（とりつける）berarti memasang sesuatu pada tempatnya. 取り外す（とりはずす）berarti melepas sesuatu yang sebelumnya terpasang."
+          },
+          {
+            "title": "再起動する",
+            "text": "再起動する（さいきどうする）berarti memulai ulang perangkat atau sistem yang sebelumnya sudah berjalan."
           }
         ],
         "sentencePatterns": [
           {
             "title": "Menyatakan perangkat mengalami kerusakan",
-            "formula": "[Topik/perangkat] は + 機器（きき／perangkat atau peralatan） が + 故障する（こしょうする／mengalami kerusakan）。",
-            "explanation": "は memperkenalkan perangkat yang dibicarakan. が menandai perangkat yang mengalami kerusakan. 故障する（こしょうする／mengalami kerusakan） digunakan untuk mesin, alat elektronik, dan peralatan.",
-            "sourcePhrase": "機器が故障する"
+            "formula": "[Perangkat] は + 故障する（こしょうする／mengalami kerusakan）。",
+            "explanation": "は memperkenalkan perangkat yang dibicarakan. 故障する（こしょうする／mengalami kerusakan） digunakan untuk mesin, alat elektronik, dan peralatan yang tidak berfungsi sebagaimana mestinya.",
+            "sourcePhrase": "プリンターが故障する"
+          },
+          {
+            "title": "Menjalankan komputer atau aplikasi",
+            "formula": "[Pengguna] は + [Perangkat/aplikasi] を + 起動する（きどうする／menjalankan）。",
+            "explanation": "は memperkenalkan pengguna. を menandai perangkat atau aplikasi yang dijalankan. 起動する（きどうする／menyalakan atau menjalankan） dipakai untuk komputer, aplikasi, dan mesin.",
+            "sourcePhrase": "パソコンを起動する"
           }
         ]
       },
@@ -19135,7 +19163,7 @@
             "translation": "Video ini memiliki kualitas gambar yang baik sehingga detail kecil terlihat jelas."
           },
           {
-            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>を<ruby>録音<rt>ろくおん</rt></ruby>して、あとで<ruby>聞<rt>き</rt></ruby>き<ruby>直<rt>なお</rt></ruby>ました。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>を<ruby>録音<rt>ろくおん</rt></ruby>して、あとで<ruby>聞<rt>き</rt></ruby>き<ruby>直<rt>なお</rt></ruby>しました。",
             "translation": "Saya merekam isi rapat dan mendengarkannya kembali nanti."
           },
           {
@@ -19167,76 +19195,6 @@
             "formula": "[Penonton] は + 映像（えいぞう／video atau rekaman visual）を + 見る（みる／melihat atau menonton）。",
             "explanation": "は memperkenalkan orang yang menonton. を menandai video atau tayangan yang dilihat. 見る（みる／melihat atau menonton） menjadi kata kerja utama.",
             "sourcePhrase": "映像を見る"
-          }
-        ]
-      },
-      {
-        "title": "Menjalankan dan menghentikan perangkat",
-        "explanation": "Kedua kata kerja ini sering muncul dalam petunjuk penggunaan perangkat dan perangkat lunak. 起動する（きどうする／menyalakan; menjalankan perangkat atau aplikasi） berarti memulai operasi perangkat atau aplikasi, sedangkan 停止する（ていしする／menghentikan; menonaktifkan sementara） berarti menghentikan operasinya.",
-        "focusWords": [
-          "起動する",
-          "停止する"
-        ],
-        "collocations": [
-          {
-            "phrase": "パソコンを<ruby>起動<rt>きどう</rt></ruby>する",
-            "meaning": "menyalakan komputer"
-          },
-          {
-            "phrase": "アプリを<ruby>起動<rt>きどう</rt></ruby>する",
-            "meaning": "menjalankan aplikasi"
-          },
-          {
-            "phrase": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>停止<rt>ていし</rt></ruby>する",
-            "meaning": "menghentikan mesin"
-          },
-          {
-            "phrase": "<ruby>一時的<rt>いちじてき</rt></ruby>に<ruby>停止<rt>ていし</rt></ruby>する",
-            "meaning": "menghentikan untuk sementara"
-          },
-          {
-            "phrase": "<ruby>再起動<rt>さいきどう</rt></ruby>する",
-            "meaning": "memulai ulang perangkat"
-          }
-        ],
-        "examples": [
-          {
-            "kanji": "<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、パソコンを<ruby>起動<rt>きどう</rt></ruby>してください。",
-            "translation": "Sebelum mulai bekerja, silakan nyalakan komputer."
-          },
-          {
-            "kanji": "<ruby>点検中<rt>てんけんちゅう</rt></ruby>は、<ruby>安全<rt>あんぜん</rt></ruby>のために<ruby>機械<rt>きかい</rt></ruby>を<ruby>停止<rt>ていし</rt></ruby>します。",
-            "translation": "Selama pemeriksaan, mesin dihentikan demi keselamatan."
-          },
-          {
-            "kanji": "アプリが<ruby>起動<rt>きどう</rt></ruby>しないときは、<ruby>端末<rt>たんまつ</rt></ruby>を<ruby>再起動<rt>さいきどう</rt></ruby>してみてください。",
-            "translation": "Jika aplikasi tidak berjalan, cobalah memulai ulang perangkat."
-          },
-          {
-            "kanji": "<ruby>更新中<rt>こうしんちゅう</rt></ruby>は、<ruby>電源<rt>でんげん</rt></ruby>を<ruby>切<rt>き</rt></ruby>らないでください。",
-            "translation": "Jangan matikan daya saat pembaruan sedang berlangsung."
-          }
-        ],
-        "usageNotes": [
-          {
-            "title": "起動する",
-            "text": "起動（きどう／menyalakan; menjalankan perangkat atau aplikasi）する（きどうする）digunakan untuk memulai operasi komputer, ponsel, aplikasi, atau sistem."
-          },
-          {
-            "title": "停止する",
-            "text": "停止（ていし／menghentikan; menonaktifkan sementara）する（ていしする）berarti menghentikan operasi atau gerakan. Kata ini sering digunakan dalam instruksi teknis dan pengumuman."
-          },
-          {
-            "title": "再起動する",
-            "text": "再起動する（さいきどうする）berarti memulai ulang perangkat atau sistem setelah sebelumnya berjalan."
-          }
-        ],
-        "sentencePatterns": [
-          {
-            "title": "Menyalakan komputer atau menjalankan aplikasi",
-            "formula": "[Pengguna] は + [Perangkat/aplikasi] を + 起動する（きどうする／menyalakan atau menjalankan）。",
-            "explanation": "は memperkenalkan pengguna. を menandai perangkat atau aplikasi yang dijalankan. 起動する（きどうする／menyalakan atau menjalankan） dipakai untuk komputer, aplikasi, dan mesin.",
-            "sourcePhrase": "パソコンを起動する"
           }
         ]
       }
