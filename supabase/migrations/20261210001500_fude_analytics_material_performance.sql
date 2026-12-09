@@ -93,7 +93,7 @@ begin
       or p_event_key !~ '^[a-zA-Z0-9_-]+$'
       or (
         p_event_category = 'bab'
-        and p_event_key !~ '^bab-(?:[1-9]|[1-7][0-9]|8[0-7])$'
+        and p_event_key !~ '^bab-([1-9]|[1-7][0-9]|8[0-7])$'
       )
     then
       raise exception 'INVALID_ANALYTICS_EVENT_METADATA';
@@ -105,7 +105,7 @@ begin
   elsif p_event_name = 'material_opened' then
     if p_event_category is distinct from 'bab'
       or p_event_key is null
-      or p_event_key !~ '^bab-(?:[1-9]|[1-7][0-9]|8[0-7])$'
+      or p_event_key !~ '^bab-([1-9]|[1-7][0-9]|8[0-7])$'
     then
       raise exception 'INVALID_ANALYTICS_EVENT_METADATA';
     end if;
@@ -116,7 +116,7 @@ begin
   else
     if p_event_category is distinct from 'irodori'
       or p_event_key is null
-      or p_event_key !~ '^(?:starter|elementary1|elementary2|preintermediate)-(?:0[1-9]|1[0-8])$'
+      or p_event_key !~ '^(starter|elementary1|elementary2|preintermediate)-(0[1-9]|1[0-8])$'
     then
       raise exception 'INVALID_ANALYTICS_EVENT_METADATA';
     end if;
@@ -289,7 +289,7 @@ begin
     inner join tracked_sessions s on s.session_id = e.session_id
     where e.event_name = 'quiz_completed'
       and e.event_category = 'bab'
-      and e.event_key ~ '^bab-(?:[1-9]|[1-7][0-9]|8[0-7])$'
+      and e.event_key ~ '^bab-([1-9]|[1-7][0-9]|8[0-7])$'
       and e.occurred_at >= v_start
       and e.occurred_at <= v_now
 
