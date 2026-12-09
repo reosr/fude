@@ -6,6 +6,7 @@ import {
   BarChart3,
   Clock3,
   Eye,
+  Globe2,
   Layers,
   Monitor,
   MousePointerClick,
@@ -335,7 +336,6 @@ export default function AnalyticsDashboard() {
   const sourceRows = acquisition?.sources ?? [];
   const deviceRows = acquisition?.devices ?? [];
   const maxSourceSessions = Math.max(1, ...sourceRows.map((source) => source.sessions));
-  const maxDeviceSessions = Math.max(1, ...deviceRows.map((device) => device.sessions));
 
   return (
     <div className="mx-auto max-w-7xl space-y-5 pb-12">
