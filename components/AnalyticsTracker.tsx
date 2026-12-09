@@ -35,9 +35,15 @@ export default function AnalyticsTracker() {
   const supabaseRef = useRef<ReturnType<typeof createClient> | null>(null);
 
   useEffect(() => {
-    if (!pathname || pathname === "/admin" || pathname.startsWith("/admin/")) {
-      return;
-    }
+    if (!pathname) return;
+
+    const isExcludedPath =
+      pathname === "/admin" ||
+      pathname.startsWith("/admin/") ||
+      pathname === "/api" ||
+      pathname.startsWith("/api/") ||
+      pathname === "/auth" ||
+      pathname.startsWith("/auth/");
 
     let active = true;
     let storageSessionId = "";
@@ -99,7 +105,15 @@ export default function AnalyticsTracker() {
       void send(event, pathname);
     };
 
+    // The database excludes these routes. Sending one event on /admin lets
+    // it also remove analytics previously recorded by this admin browser ID.
     void send("pageview", pathname);
+
+    if (isExcludedPath) {
+      return () => {
+        active = false;
+      };
+    }
 
     const interval = window.setInterval(() => {
       if (document.visibilityState !== "visible") return;
