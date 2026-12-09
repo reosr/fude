@@ -130,6 +130,7 @@ begin
     from public.fude_analytics_sessions s
     where s.session_id = p_session_id
       and s.visitor_id = p_visitor_id
+      and s.tracking_environment = 'production'
   ) then
     return;
   end if;
