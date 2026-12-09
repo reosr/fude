@@ -106,7 +106,7 @@ begin
     raise exception 'INVALID_ANALYTICS_SESSION';
   end if;
 
-  if p_event not in ('pageview', 'heartbeat', 'pause') then
+  if p_event is null or p_event not in ('pageview', 'heartbeat', 'pause') then
     raise exception 'INVALID_ANALYTICS_EVENT';
   end if;
 

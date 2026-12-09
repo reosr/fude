@@ -1,0 +1,53 @@
+# Mengaktifkan Dashboard Analitik Fude
+
+Dashboard berada di `/admin`. Data analitik baru mulai dihitung setelah migration Supabase ini diterapkan.
+
+## 1. Tarik perubahan kode
+
+Di folder proyek:
+
+```powershell
+git pull origin main
+```
+
+## 2. Jalankan migration Supabase
+
+Buka Supabase Dashboard → SQL Editor. Salin seluruh isi file:
+
+`supabase/migrations/20261209000300_fude_visitor_analytics.sql`
+
+Jalankan sekali pada project Supabase yang dipakai Fude.
+
+## 3. Daftarkan akun Google sebagai admin
+
+Pastikan akun Google tersebut sudah pernah login ke Fude minimal satu kali. Di SQL Editor yang sama, jalankan query berikut setelah mengganti alamat email contoh dengan email Google milik pemilik Fude:
+
+```sql
+insert into public.fude_analytics_admins (user_id)
+select id
+from auth.users
+where lower(email) = lower('EMAIL_GOOGLE_PEMILIK_FUDE')
+on conflict (user_id) do nothing;
+```
+
+Query ini hanya menyimpan UUID akun ke tabel admin, bukan alamat emailnya. Pastikan hasil query memasukkan satu baris. Kalau tidak ada baris yang dimasukkan, periksa apakah akun tersebut sudah pernah login dengan project Supabase yang benar.
+
+## 4. Buka dashboard
+
+Jalankan aplikasi lokal dengan `npm run dev`, login memakai akun Google yang didaftarkan, lalu buka:
+
+`http://localhost:3000/admin`
+
+Untuk production, setelah perubahan kode dideploy dan migration diterapkan pada project Supabase production, buka `https://fude-jp.vercel.app/admin`.
+
+## Data yang ditampilkan
+
+- Pengunjung aktif dan sesi aktif (berdasarkan heartbeat sekitar setiap 15 detik; dianggap aktif selama 45 detik terakhir).
+- Pengunjung unik hari ini dan dalam rentang 7, 30, atau 90 hari.
+- Rata-rata durasi aktif per sesi.
+- Jumlah tampilan halaman dan halaman terpopuler.
+- Grafik aktivitas harian.
+
+Dashboard memperbarui data melalui Supabase Realtime, dengan polling 15 detik sebagai cadangan. ID pengunjung dibuat acak pada browser dan ID sesi pada tab. Tracker tidak menyimpan alamat IP, email, query string URL, atau isi aktivitas belajar. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
+
+Data sebelum migration diaktifkan tidak bisa dipulihkan secara retroaktif.

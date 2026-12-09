@@ -71,6 +71,7 @@ export default function AnalyticsTracker() {
 
     const ids = idsRef.current;
     const supabase = supabaseRef.current;
+    if (!ids || !supabase) return;
     let lastEventAt = Date.now();
 
     const send = async (event: AnalyticsEvent, path: string) => {
