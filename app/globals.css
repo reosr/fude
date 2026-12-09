@@ -10,6 +10,27 @@ body {
   transition: padding-left 300ms ease-in-out;
 }
 
+/* Mobile header layout: reserve clear space for back and audio-speed controls. */
+@media (max-width: 360px) {
+  .fude-mobile-profile {
+    width: 46px !important;
+    height: 46px;
+    justify-content: center;
+    padding: 0;
+    border-radius: 9999px;
+  }
+
+  .fude-mobile-profile-details {
+    display: none;
+  }
+}
+
+@media (min-width: 361px) and (max-width: 400px) {
+  .fude-mobile-profile-exp {
+    display: none;
+  }
+}
+
 @media (min-width: 768px) {
   .fude-sidebar-collapsed .fude-main-content {
     padding-left: 4rem !important;
