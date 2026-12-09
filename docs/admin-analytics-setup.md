@@ -16,8 +16,9 @@ Buka Supabase Dashboard → SQL Editor. Jalankan seluruh isi file berikut secara
 
 1. `supabase/migrations/20261209000300_fude_visitor_analytics.sql`
 2. `supabase/migrations/20261209000400_fude_analytics_engagement.sql`
+3. `supabase/migrations/20261209000500_fude_analytics_realtime.sql`
 
-Migration kedua menambahkan pengunjung baru/kembali, rata-rata halaman per sesi, sesi per pengunjung, dan daftar halaman yang sedang aktif.
+Migration kedua menambahkan pengunjung baru/kembali, rata-rata halaman per sesi, sesi per pengunjung, dan daftar halaman yang sedang aktif. Migration ketiga menambahkan grafik realtime per menit selama 60 menit terakhir serta jumlah pengunjung aktif saat ini.
 
 ## 3. Daftarkan akun Google sebagai admin
 
@@ -48,8 +49,8 @@ Untuk production, setelah perubahan kode dideploy dan migration diterapkan pada 
 - Pengunjung baru dan pengunjung kembali berdasarkan waktu pertama ID browser tercatat.
 - Rata-rata durasi aktif per sesi, halaman per sesi, dan sesi per pengunjung.
 - Jumlah tampilan halaman, halaman terpopuler, dan halaman yang sedang dibuka.
-- Grafik aktivitas harian.
+- Grafik aktivitas harian dan grafik realtime per menit selama 60 menit terakhir.
 
-Dashboard memperbarui data melalui Supabase Realtime, dengan polling 15 detik sebagai cadangan. ID pengunjung dibuat acak dan disimpan di localStorage per origin/domain; ID sesi disimpan di sessionStorage per tab. Karena itu, browser atau domain berbeda dapat menghasilkan ID pengunjung berbeda. Tracker tidak menyimpan alamat IP, email, query string URL, atau isi aktivitas belajar. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
+Dashboard memperbarui data melalui Supabase Realtime saat event masuk; polling 15 detik menjadi cadangan. Pengunjung aktif dihitung dari heartbeat 15 detik terakhir dan dianggap tidak aktif setelah 45 detik tanpa heartbeat. Halaman `/admin` sengaja dikecualikan dari pencatatan. ID pengunjung dibuat acak dan disimpan di localStorage per origin/domain; ID sesi disimpan di sessionStorage per tab. Karena itu, browser atau domain berbeda dapat menghasilkan ID pengunjung berbeda. Tracker tidak menyimpan alamat IP, email, query string URL, atau isi aktivitas belajar. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
 
 Data sebelum migration diaktifkan tidak bisa dipulihkan secara retroaktif.
