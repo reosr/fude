@@ -289,7 +289,41 @@ useEffect(() => {
   }, [timeLeft, isAutoPlay, isHovered, isWindowFocused, isModalOpen, isAdvancing, isFlipped, handleNext]);
 
   if (!isLoaded) return null;
+
+  const handleBackToAllCards = () => {
+    setCategoryFilter(null);
+    setSourceFilter(getActiveVocabularyTrack());
+    window.history.replaceState(null, "", "/flashcard");
+  };
+
+  const mobileBackControl = (
+    <div className="pointer-events-none fixed left-3 top-3 z-[55] md:hidden">
+      {categoryFilter ? (
+        <button
+          type="button"
+          onClick={handleBackToAllCards}
+          aria-label="Kembali"
+          className="fude-mobile-back-link pointer-events-auto inline-flex h-9 items-center gap-1.5 rounded-full border border-[#B8860B]/30 bg-[#1E1D1B]/95 px-3 text-[11px] font-semibold text-[#EAE6DD] shadow-lg shadow-black/25 backdrop-blur-md transition-colors hover:border-[#D9B66D]/60 hover:bg-[#29251E]"
+        >
+          <ArrowLeft size={14} className="text-[#D9B66D]" />
+          Kembali
+        </button>
+      ) : (
+        <Link
+          href="/"
+          aria-label="Kembali ke Beranda"
+          className="fude-mobile-back-link pointer-events-auto inline-flex h-9 items-center gap-1.5 rounded-full border border-[#B8860B]/30 bg-[#1E1D1B]/95 px-3 text-[11px] font-semibold text-[#EAE6DD] shadow-lg shadow-black/25 backdrop-blur-md transition-colors hover:border-[#D9B66D]/60 hover:bg-[#29251E]"
+        >
+          <ArrowLeft size={14} className="text-[#D9B66D]" />
+          Beranda
+        </Link>
+      )}
+    </div>
+  );
+
   if (filteredDeck.length === 0) return (
+    <>
+    {mobileBackControl}
     <div className="mx-auto mt-10 flex max-w-md flex-col items-center gap-4 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-6 text-center">
       <p className="text-sm leading-relaxed text-[#C5C0B7]">
         {deck.length === 0
@@ -317,14 +351,10 @@ useEffect(() => {
         {categoryFilter && (
           <button
             type="button"
-            onClick={() => {
-              setCategoryFilter(null);
-              setSourceFilter(getActiveVocabularyTrack());
-              window.history.replaceState(null, "", "/flashcard");
-            }}
-            className="rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
+            onClick={handleBackToAllCards}
+            className="hidden md:inline-flex rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
           >
-            Kembali ke semua kartu
+            Kembali
           </button>
         )}
         <Link
@@ -335,6 +365,7 @@ useEffect(() => {
         </Link>
       </div>
     </div>
+    </>
   );
 
   const handlePrev = () => {
@@ -387,6 +418,8 @@ useEffect(() => {
   }
 
   return (
+    <>
+    {mobileBackControl}
     <div className="space-y-2 md:space-y-6 pb-6 md:pb-10 flex flex-col items-center relative overflow-hidden">
       <div className="w-full flex flex-row justify-between items-center gap-3 relative z-20">
         <div>
@@ -399,14 +432,10 @@ useEffect(() => {
           {categoryFilter && (
             <button
               type="button"
-              onClick={() => {
-                setCategoryFilter(null);
-                setSourceFilter(getActiveVocabularyTrack());
-                window.history.replaceState(null, "", "/flashcard");
-              }}
-              className="mt-2 text-xs font-semibold text-[#D9B66D] hover:text-[#F0D38A]"
+              onClick={handleBackToAllCards}
+              className="hidden md:inline-flex mt-2 text-xs font-semibold text-[#D9B66D] hover:text-[#F0D38A]"
             >
-              Kembali ke semua kartu
+              Kembali
             </button>
           )}
         </div>
@@ -727,5 +756,6 @@ useEffect(() => {
         </div>
       )}
     </div>
+    </>
   );
 }
