@@ -562,7 +562,7 @@ export default function AnalyticsDashboard() {
             </div>
 
             <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
-              <PanelTitle eyebrow="AUDIENCE" title="Pengunjung baru & kembali" detail="Dibedakan berdasarkan sesi yang tercatat untuk setiap ID browser." />
+              <PanelTitle eyebrow="AUDIENCE" title="Pengunjung baru & kembali" detail="Dibedakan berdasarkan waktu pertama kali ID browser tercatat." />
               <div className="mt-6 space-y-5">
                 <div>
                   <div className="flex items-end justify-between gap-3">
@@ -581,7 +581,7 @@ export default function AnalyticsDashboard() {
               </div>
               <div className="mt-6 rounded-xl border border-white/[0.06] bg-white/[0.025] p-3">
                 <div className="flex items-center justify-between text-xs"><span className="text-[#94A3B8]">Total ID pengunjung periode ini</span><span className="font-bold tabular-nums text-[#F1EBDD]">{formatNumber(periodVisitors)}</span></div>
-                <p className="mt-2 text-[10px] leading-5 text-[#94A3B8]">Pengunjung baru: baru memiliki satu sesi. Pengunjung kembali: memiliki lebih dari satu sesi dan beraktivitas lagi dalam periode ini. Sesi dicatat per tab browser, sehingga membuka tab baru bisa membuat sesi baru.</p>
+                <p className="mt-2 text-[10px] leading-5 text-[#94A3B8]">Pengunjung baru: pertama kali tercatat dalam rentang ini. Pengunjung kembali: sudah tercatat sebelum awal rentang ini dan membuka halaman lagi selama periode ini. Kedua kategori tidak tumpang tindih.</p>
               </div>
             </div>
           </section>
