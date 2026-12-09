@@ -15,6 +15,18 @@ type AdminAccessContextValue = {
   isLoading: boolean;
 };
 
+type AuthState = {
+  userId: string | null;
+  ready: boolean;
+  revision: number;
+};
+
+type AdminCheck = {
+  userId: string;
+  revision: number;
+  isAdmin: boolean;
+};
+
 const AdminAccessContext = createContext<AdminAccessContextValue>({
   isAdmin: false,
   isLoading: true,
@@ -22,10 +34,12 @@ const AdminAccessContext = createContext<AdminAccessContextValue>({
 
 export function AdminAccessProvider({ children }: { children: ReactNode }) {
   const supabase = useMemo(() => createClient(), []);
-  const [userId, setUserId] = useState<string | null>(null);
-  const [authReady, setAuthReady] = useState(false);
-  const [isAdmin, setIsAdmin] = useState(false);
-  const [isLoading, setIsLoading] = useState(true);
+  const [authState, setAuthState] = useState<AuthState>({
+    userId: null,
+    ready: false,
+    revision: 0,
+  });
+  const [adminCheck, setAdminCheck] = useState<AdminCheck | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -33,18 +47,33 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
     const {
       data: { subscription },
     } = supabase.auth.onAuthStateChange((_event, session) => {
-      setUserId(session?.user?.id ?? null);
-      setAuthReady(true);
+      setAuthState((current) => ({
+        userId: session?.user?.id ?? null,
+        ready: true,
+        revision: current.revision + 1,
+      }));
     });
 
     void supabase.auth.getUser().then(({ data, error }) => {
       if (!active) return;
-      setUserId(error ? null : data.user?.id ?? null);
-      setAuthReady(true);
+
+      setAuthState((current) =>
+        current.revision > 0
+          ? current
+          : {
+              userId: error ? null : data.user?.id ?? null,
+              ready: true,
+              revision: 1,
+            }
+      );
     }).catch(() => {
       if (!active) return;
-      setUserId(null);
-      setAuthReady(true);
+
+      setAuthState((current) =>
+        current.revision > 0
+          ? current
+          : { userId: null, ready: true, revision: 1 }
+      );
     });
 
     return () => {
@@ -54,16 +83,10 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
   }, [supabase]);
 
   useEffect(() => {
-    if (!authReady) return;
-
-    if (!userId) {
-      setIsAdmin(false);
-      setIsLoading(false);
-      return;
-    }
+    const { userId, ready, revision } = authState;
+    if (!ready || !userId) return;
 
     let active = true;
-    setIsLoading(true);
 
     void supabase
       .from("fude_analytics_admins")
@@ -72,19 +95,36 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
       .maybeSingle()
       .then(({ data, error }) => {
         if (!active) return;
-        setIsAdmin(!error && Boolean(data));
-        setIsLoading(false);
+
+        setAdminCheck({
+          userId,
+          revision,
+          isAdmin: !error && Boolean(data),
+        });
       })
       .catch(() => {
         if (!active) return;
-        setIsAdmin(false);
-        setIsLoading(false);
+
+        setAdminCheck({
+          userId,
+          revision,
+          isAdmin: false,
+        });
       });
 
     return () => {
       active = false;
     };
-  }, [authReady, supabase, userId]);
+  }, [authState, supabase]);
+
+  const checkMatchesCurrentUser =
+    authState.userId !== null &&
+    adminCheck?.userId === authState.userId &&
+    adminCheck.revision === authState.revision;
+
+  const isAdmin = Boolean(checkMatchesCurrentUser && adminCheck?.isAdmin);
+  const isLoading =
+    !authState.ready || Boolean(authState.userId && !checkMatchesCurrentUser);
 
   const value = useMemo(
     () => ({ isAdmin, isLoading }),
