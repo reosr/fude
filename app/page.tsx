@@ -13,7 +13,7 @@ const JLPT_IMAGES: Record<string, string> = {
 };
 
 export default function Dashboard() {
-  const babTitles = babIndex.map((b: any) => ({
+  const babTitles = babIndex.map((b) => ({
   bab: b.bab,
   title: b.title,
 }));
