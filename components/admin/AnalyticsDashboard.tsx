@@ -453,7 +453,7 @@ export default function AnalyticsDashboard() {
                           formatNumber(item.page_views) + " tampilan"
                         }
                       >
-                        <div className="relative w-full max-w-[10px] overflow-hidden rounded-t-sm bg-[#243449] transition-[height] duration-700 ease-out"
+                        <div className="relative w-full max-w-[4px] overflow-hidden rounded-full bg-[#243449] transition-[height] duration-700 ease-out"
                           style={{ height: height + "%", opacity: value > 0 ? 1 : 0.38 }}>
                           <div className={"absolute inset-0 bg-gradient-to-t " + (
                             liveMetric === "visitors"
