@@ -4,7 +4,7 @@ export interface JLPTQuestionData {
   question: string;
   options: string[];
   answer: number;
-  explanation?: string;
+  explanation: string;
   type?: "sentence-composition";
   correctOrder?: number[];
   starPosition?: number;
@@ -25,7 +25,7 @@ export type JLPTSections = Partial<Record<JLPTSectionId, JLPTQuestionData[]>>;
 
 export interface JLPTSetData {
   id: string;
-  title?: string;
+  title: string;
   level?: string;
   sections?: JLPTSections;
 }
