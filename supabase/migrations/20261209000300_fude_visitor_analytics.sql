@@ -1,5 +1,5 @@
 -- Privacy-conscious visitor analytics for the Fude admin dashboard.
--- Visitors are represented by random browser/session IDs only; no email or IP is stored.
+-- Random browser/session IDs only. No IP address, email, or learning activity is stored.
 
 begin;
 
@@ -20,10 +20,8 @@ create table if not exists public.fude_analytics_sessions (
 
 create index if not exists fude_analytics_sessions_started_at_idx
   on public.fude_analytics_sessions (started_at desc);
-
 create index if not exists fude_analytics_sessions_last_seen_at_idx
   on public.fude_analytics_sessions (last_seen_at desc);
-
 create index if not exists fude_analytics_sessions_visitor_id_idx
   on public.fude_analytics_sessions (visitor_id);
 
@@ -36,7 +34,6 @@ create table if not exists public.fude_analytics_pageviews (
 
 create index if not exists fude_analytics_pageviews_viewed_at_idx
   on public.fude_analytics_pageviews (viewed_at desc);
-
 create index if not exists fude_analytics_pageviews_path_viewed_at_idx
   on public.fude_analytics_pageviews (path, viewed_at desc);
 
@@ -103,12 +100,13 @@ as $function$
 declare
   v_now timestamptz := pg_catalog.clock_timestamp();
   v_path text;
+  v_saved_session uuid;
 begin
   if p_session_id is null or p_visitor_id is null then
     raise exception 'INVALID_ANALYTICS_SESSION';
   end if;
 
-  if p_event not in ('pageview', 'heartbeat') then
+  if p_event not in ('pageview', 'heartbeat', 'pause') then
     raise exception 'INVALID_ANALYTICS_EVENT';
   end if;
 
@@ -120,7 +118,7 @@ begin
     raise exception 'INVALID_ANALYTICS_PATH';
   end if;
 
-  -- Keep only the pathname. Query strings and fragments may contain private data.
+  -- Store only the pathname; query strings/fragments may contain private data.
   v_path := pg_catalog.split_part(pg_catalog.split_part(p_path, '?', 1), '#', 1);
 
   if v_path = '/admin' or v_path like '/admin/%'
@@ -130,53 +128,81 @@ begin
     return;
   end if;
 
-  insert into public.fude_analytics_sessions (
-    session_id,
-    visitor_id,
-    started_at,
-    last_seen_at,
-    last_path,
-    page_views,
-    duration_seconds
-  )
-  values (
-    p_session_id,
-    p_visitor_id,
-    v_now,
-    v_now,
-    v_path,
-    case when p_event = 'pageview' then 1 else 0 end,
-    0
-  )
-  on conflict (session_id) do update
-  set
-    last_seen_at = v_now,
-    last_path = case
-      when p_event = 'pageview' then excluded.last_path
-      else public.fude_analytics_sessions.last_path
-    end,
-    page_views = public.fude_analytics_sessions.page_views
-      + case when p_event = 'pageview' then 1 else 0 end,
-    duration_seconds = public.fude_analytics_sessions.duration_seconds
-      + case
-          when v_now - public.fude_analytics_sessions.last_seen_at <= interval '45 seconds'
-          then pg_catalog.least(
-            30,
-            pg_catalog.greatest(
-              0,
-              pg_catalog.floor(
-                pg_catalog.extract(
-                  epoch from (v_now - public.fude_analytics_sessions.last_seen_at)
-                )
-              )::integer
-            )
-          )
-          else 0
-        end;
-
   if p_event = 'pageview' then
+    insert into public.fude_analytics_sessions (
+      session_id,
+      visitor_id,
+      started_at,
+      last_seen_at,
+      last_path,
+      page_views,
+      duration_seconds
+    )
+    values (
+      p_session_id,
+      p_visitor_id,
+      v_now,
+      v_now,
+      v_path,
+      1,
+      0
+    )
+    on conflict (session_id) do update
+    set
+      last_seen_at = v_now,
+      last_path = excluded.last_path,
+      page_views = public.fude_analytics_sessions.page_views + 1,
+      duration_seconds = public.fude_analytics_sessions.duration_seconds
+        + case
+            when v_now - public.fude_analytics_sessions.last_seen_at <= interval '45 seconds'
+            then least(
+              30,
+              greatest(
+                0,
+                floor(
+                  extract(
+                    epoch from (v_now - public.fude_analytics_sessions.last_seen_at)
+                  )
+                )::integer
+              )
+            )
+            else 0
+          end
+    where public.fude_analytics_sessions.visitor_id = excluded.visitor_id
+    returning session_id into v_saved_session;
+
+    -- A caller cannot update another visitor's session by guessing its UUID.
+    if v_saved_session is null then
+      return;
+    end if;
+
     insert into public.fude_analytics_pageviews (session_id, path, viewed_at)
     values (p_session_id, v_path, v_now);
+  else
+    update public.fude_analytics_sessions
+    set
+      last_seen_at = case
+        when p_event = 'pause' then v_now - interval '1 minute'
+        else v_now
+      end,
+      duration_seconds = public.fude_analytics_sessions.duration_seconds
+        + case
+            when v_now - public.fude_analytics_sessions.last_seen_at <= interval '45 seconds'
+            then least(
+              30,
+              greatest(
+                0,
+                floor(
+                  extract(
+                    epoch from (v_now - public.fude_analytics_sessions.last_seen_at)
+                  )
+                )::integer
+              )
+            )
+            else 0
+          end
+    where session_id = p_session_id
+      and visitor_id = p_visitor_id;
   end if;
 end;
 $function$;
@@ -216,12 +242,13 @@ begin
     (((v_now at time zone 'Asia/Jakarta')::date - (v_days - 1))::timestamp)
     at time zone 'Asia/Jakarta';
 
-  select pg_catalog.coalesce(
+  select coalesce(
     pg_catalog.jsonb_agg(
       pg_catalog.jsonb_build_object(
-        'date', days.day::date,
+        'date', (days.day at time zone 'Asia/Jakarta')::date::text,
         'visitors', stats.visitors,
-        'sessions', stats.sessions
+        'sessions', stats.sessions,
+        'page_views', page_stats.page_views
       )
       order by days.day
     ),
@@ -230,8 +257,7 @@ begin
   into v_daily
   from pg_catalog.generate_series(
     v_start,
-    pg_catalog.date_trunc('day', v_now at time zone 'Asia/Jakarta')
-      at time zone 'Asia/Jakarta',
+    v_today_start,
     interval '1 day'
   ) as days(day)
   cross join lateral (
@@ -241,11 +267,20 @@ begin
     from public.fude_analytics_sessions s
     where s.started_at >= days.day
       and s.started_at < days.day + interval '1 day'
-  ) as stats;
+  ) as stats
+  cross join lateral (
+    select pg_catalog.count(*)::integer as page_views
+    from public.fude_analytics_pageviews p
+    where p.viewed_at >= days.day
+      and p.viewed_at < days.day + interval '1 day'
+  ) as page_stats;
 
-  select pg_catalog.coalesce(
+  select coalesce(
     pg_catalog.jsonb_agg(
-      pg_catalog.jsonb_build_object('path', ranked.path, 'views', ranked.views)
+      pg_catalog.jsonb_build_object(
+        'path', ranked.path,
+        'views', ranked.views
+      )
       order by ranked.views desc, ranked.path
     ),
     '[]'::jsonb
@@ -281,6 +316,11 @@ begin
       from public.fude_analytics_sessions s
       where s.started_at >= v_today_start
     ),
+    'today_page_views', (
+      select pg_catalog.count(*)::integer
+      from public.fude_analytics_pageviews p
+      where p.viewed_at >= v_today_start
+    ),
     'period_visitors', (
       select pg_catalog.count(distinct s.visitor_id)::integer
       from public.fude_analytics_sessions s
@@ -291,6 +331,11 @@ begin
       from public.fude_analytics_sessions s
       where s.started_at >= v_start
     ),
+    'period_page_views', (
+      select pg_catalog.count(*)::integer
+      from public.fude_analytics_pageviews p
+      where p.viewed_at >= v_start
+    ),
     'total_visitors', (
       select pg_catalog.count(distinct s.visitor_id)::integer
       from public.fude_analytics_sessions s
@@ -300,18 +345,18 @@ begin
       from public.fude_analytics_sessions s
     ),
     'average_duration_seconds', (
-      select pg_catalog.coalesce(
+      select coalesce(
         pg_catalog.round(
           pg_catalog.avg(
             s.duration_seconds
             + case
                 when s.last_seen_at >= v_now - interval '45 seconds'
-                then pg_catalog.least(
+                then least(
                   30,
-                  pg_catalog.greatest(
+                  greatest(
                     0,
-                    pg_catalog.floor(
-                      pg_catalog.extract(epoch from (v_now - s.last_seen_at))
+                    floor(
+                      extract(epoch from (v_now - s.last_seen_at))
                     )::integer
                   )
                 )
@@ -339,7 +384,7 @@ revoke all on function public.fude_admin_analytics_summary(integer)
 grant execute on function public.fude_admin_analytics_summary(integer)
   to authenticated;
 
--- Realtime events are visible only to authenticated users passing the admin RLS policies.
+-- Realtime changes are broadcast only to authenticated sessions allowed by RLS.
 do $$
 begin
   if exists (

@@ -1,0 +1,29 @@
+import { notFound, redirect } from "next/navigation";
+import AnalyticsDashboard from "@/components/admin/AnalyticsDashboard";
+import { createClient } from "@/lib/supabase/server";
+
+export const dynamic = "force-dynamic";
+
+export default async function AdminPage() {
+  const supabase = await createClient();
+  const {
+    data: { user },
+    error: userError,
+  } = await supabase.auth.getUser();
+
+  if (userError || !user) {
+    redirect("/");
+  }
+
+  const { data: adminRecord, error: adminError } = await supabase
+    .from("fude_analytics_admins")
+    .select("user_id")
+    .eq("user_id", user.id)
+    .maybeSingle();
+
+  if (adminError || !adminRecord) {
+    notFound();
+  }
+
+  return <AnalyticsDashboard />;
+}
