@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import babsKana from "../../data/hira-kata.json";
 import babIndex from "../../data/bab-index.json"; 
@@ -35,6 +36,35 @@ const Quiz = dynamic(() => import("../../components/Quiz"), {
     </div>
   ),
 });
+
+// Tombol kembali khusus tampilan HP; posisinya disisihkan dari chip profil di tengah.
+function MobileLearningBackControl({
+  label,
+  href,
+  onClick,
+}: {
+  label: string;
+  href?: string;
+  onClick?: () => void;
+}) {
+  const className = "pointer-events-auto inline-flex h-9 items-center gap-1.5 rounded-full border border-[#B8860B]/30 bg-[#1E1D1B]/95 px-3 text-[11px] font-semibold text-[#EAE6DD] shadow-lg shadow-black/25 backdrop-blur-md transition-colors hover:border-[#D9B66D]/60 hover:bg-[#29251E] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D]/50";
+
+  return (
+    <div className="pointer-events-none fixed left-3 top-3 z-[55] md:hidden">
+      {href ? (
+        <Link href={href} aria-label={`Kembali ke ${label}`} title={`Kembali ke ${label}`} className={className}>
+          <ArrowLeft size={14} className="text-[#D9B66D]" />
+          {label}
+        </Link>
+      ) : (
+        <button type="button" onClick={onClick} aria-label={`Kembali ke ${label}`} title={`Kembali ke ${label}`} className={className}>
+          <ArrowLeft size={14} className="text-[#D9B66D]" />
+          {label}
+        </button>
+      )}
+    </div>
+  );
+}
 
 // DATA RINGKAS UNTUK PETA BELAJAR
 const allBabs: LearningBabMeta[] = [...babsKana, ...babIndex];
@@ -400,6 +430,8 @@ export default function Home() {
 
   if (viewMode === "level-select") {
     return (
+      <>
+      <MobileLearningBackControl label="Beranda" href="/" />
       <div className="space-y-8 pb-10 max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6">
           <div>
@@ -430,6 +462,7 @@ export default function Home() {
           })}
         </div>
       </div>
+      </>
     );
   }
 
@@ -437,10 +470,15 @@ export default function Home() {
     const currentGroup = levelGroups.find(g => g.id === selectedGroupId);
     const babsToShow = allBabs.filter((b) => currentGroup?.levels.includes(b.level));
     return (
+      <>
+      <MobileLearningBackControl
+        label="Level"
+        onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }}
+      />
       <div className="space-y-8 pb-10">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6">
           <div className="flex items-center gap-4">
-            <button onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }} className="p-2 rounded-full border border-[#33312E] hover:bg-[#262523] text-[#EAE6DD] transition-colors"><ArrowLeft size={20} /></button>
+            <button onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }} className="hidden md:inline-flex p-2 rounded-full border border-[#33312E] hover:bg-[#262523] text-[#EAE6DD] transition-colors"><ArrowLeft size={20} /></button>
             <div>
               <h2 className="text-2xl md:text-3xl font-bold text-[#EAE6DD]">{currentGroup?.title}</h2>
               <p className="text-[#A3A099] text-sm mt-1">
@@ -475,6 +513,7 @@ export default function Home() {
           })}
         </div>
       </div>
+      </>
     );
   }
 
@@ -504,14 +543,19 @@ export default function Home() {
       }[kanaGridFilter];
 
   return (
+    <>
+    <MobileLearningBackControl
+      label="Materi"
+      onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
+    />
     <div className="max-w-5xl mx-auto space-y-8 pb-10">
-            <div className="sticky top-0 z-50 -mx-4 mb-2 px-4 py-2 lg:mx-0 lg:px-0 lg:py-3 pointer-events-none">
+            <div className="sticky top-14 z-50 md:top-0 -mx-4 mb-2 px-4 py-2 lg:mx-0 lg:px-0 lg:py-3 pointer-events-none">
         <div className="flex w-full items-center justify-between gap-3 rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 px-3 py-2 shadow-[0_10px_28px_rgba(0,0,0,0.32)] backdrop-blur-xl lg:rounded-none lg:border-0 lg:bg-transparent lg:px-0 lg:py-0 lg:shadow-none lg:backdrop-blur-none xl:-ml-[clamp(0px,calc((100vw-77rem)/2-1rem),16rem)] xl:w-[calc(100%+clamp(0px,calc(100vw-79rem),32rem))]">
-          <button type="button" onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); } } className="group inline-flex min-h-11 items-center gap-2.5 rounded-xl px-1.5 py-1 text-left text-sm font-semibold text-[#EAE6DD] transition-all duration-200 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#121110] active:scale-[0.98] pointer-events-auto">
+          <button type="button" onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); } } className="hidden md:inline-flex group min-h-11 items-center gap-2.5 rounded-xl px-1.5 py-1 text-left text-sm font-semibold text-[#EAE6DD] transition-all duration-200 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#121110] active:scale-[0.98] pointer-events-auto">
             <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C93438]/40 bg-[#C93438]/15 text-[#F06A6E] transition-all duration-200 group-hover:border-[#E05256]/80 group-hover:bg-[#C93438] group-hover:text-white group-hover:shadow-[0_0_22px_rgba(201,52,56,0.28)]"><ArrowLeft size={17} className="transition-transform duration-200 group-hover:-translate-x-0.5" /></span>
             <span className="flex flex-col leading-tight"><span className="sm:hidden">Daftar Materi</span><span className="hidden sm:inline group-hover:text-[#F06A6E]">Kembali ke Daftar Materi</span><span className="hidden pt-0.5 text-[10px] font-medium tracking-[0.12em] text-[#817A73] sm:block">PETA BELAJAR</span></span>
           </button>
-          <div className="pointer-events-auto inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
+          <div className="pointer-events-auto ml-auto inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
             <BookOpen size={13} className="text-[#B8860B]" />
             <span>{isKanaBab ? (babData?.title ?? "Materi Dasar") : `Bab ${babData?.chapterNumber ?? selectedBab}`}<span className="px-1 text-[#625E58]">/</span>{babData?.level}</span>
           </div>
@@ -1009,5 +1053,6 @@ export default function Home() {
         </div>
       )}
     </div>
+    </>
   );
 }
