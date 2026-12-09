@@ -88,6 +88,9 @@ export interface LearningBab {
 export type LearningBabMeta = Partial<LearningBab> &
   Pick<LearningBab, "bab" | "level" | "title">;
 
+export type LearningBabData = LearningBabMeta &
+  Pick<LearningBab, "grammar" | "vocab">;
+
 export interface GrammarQuizQuestion {
   id: string;
   type: string;
