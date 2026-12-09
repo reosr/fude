@@ -12,7 +12,7 @@ import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 import { AdminAccessProvider } from "@/components/AdminAccessProvider";
 
 // Font untuk tulisan Jepang (kanji/kana)
-|
+
 
 // Font untuk teks biasa
 const inter = Inter({
