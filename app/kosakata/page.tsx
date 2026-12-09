@@ -336,7 +336,7 @@ export default function Kosakata() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-        {filteredVocab.map((v, i) => {
+        {filteredVocab.map((v) => {
           // Lebar kolom kiri dibuat tetap agar garis pemisah sejajar di semua card.
           const kanjiColWidth = "w-[38%]";
           const cardImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
