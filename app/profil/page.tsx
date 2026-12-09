@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import GoogleAuthButton from "@/components/GoogleAuthButton";
 import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
@@ -694,9 +696,12 @@ export default function Profil() {
               <X size={22} />
             </button>
 
-            <img
-              src={photoSrc}
+            <Image
+              src={photoSrc || ""}
               alt="Foto profil ukuran penuh"
+              width={1200}
+              height={1200}
+              unoptimized
               className="max-h-[82vh] max-w-[90vw] rounded-2xl border border-[#B8860B]/30 object-contain shadow-2xl"
             />
           </div>
