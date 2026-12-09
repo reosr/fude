@@ -1,3 +1,4 @@
+import Image from "next/image";
 "use client";
 
 import { getUnlockedVocab, getVocabSourceLabel, type VocabItem } from "../../lib/vocab";
@@ -350,11 +351,13 @@ export default function Kosakata() {
               aria-label={`Lihat detail kosakata ${v.kanji}, ${v.meaning}`}
               className="group relative flex h-[132px] w-full overflow-hidden rounded-2xl border border-[#3A3732] bg-[#1E1D1B] text-left shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#D6AD4F]/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#171615]"
             >
-              <img
+              <Image
                 src={cardImage}
                 alt=""
+                fill
+                sizes="(max-width: 768px) 100vw, 33vw"
+                unoptimized
                 aria-hidden="true"
-                loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover opacity-30 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
               />
 
@@ -443,10 +446,14 @@ export default function Kosakata() {
             <div className="relative p-8 pt-10 text-center min-h-[400px] flex flex-col justify-center">
               
               <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                <img 
-                  src={imageMap[`${selectedWord.kanji}-${selectedWord.kana}`] || bgImages[0]} 
-                  alt="Background" 
-                  className="w-full h-full object-cover opacity-20" 
+                <Image
+                  src={imageMap[`${selectedWord.kanji}-${selectedWord.kana}`] || bgImages[0]}
+                  alt=""
+                  fill
+                  sizes="100vw"
+                  unoptimized
+                  aria-hidden="true"
+                  className="w-full h-full object-cover opacity-20"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
               </div>
