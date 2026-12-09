@@ -9,6 +9,7 @@ import FudeSyncManager from "@/components/FudeSyncManager";
 import MobileBackButton from "@/components/MobileBackButton";
 import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
+import { AdminAccessProvider } from "@/components/AdminAccessProvider";
 
 // Font untuk tulisan Jepang (kanji/kana)
 const shipporiMincho = Shippori_Mincho({
@@ -48,6 +49,7 @@ export default function RootLayout({
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
       >
         <AudioSpeedProvider>
+          <AdminAccessProvider>
           <Suspense fallback={null}>
             <AnalyticsTracker />
           </Suspense>
@@ -80,6 +82,7 @@ export default function RootLayout({
               <BottomNav />
             </Suspense>
           </div>
+                  </AdminAccessProvider>
         </AudioSpeedProvider>
       </body>
     </html>
