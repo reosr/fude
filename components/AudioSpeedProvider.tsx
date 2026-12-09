@@ -66,7 +66,6 @@ export function AudioSpeedProvider({ children }: { children: ReactNode }) {
         : isAudioSpeed(legacySpeed)
           ? legacySpeed
           : 1;
-      // eslint-disable-next-line react-hooks/set-state-in-effect
       setSpeedState(saved);
     } catch {
       // Keep the default speed when browser storage is unavailable.
