@@ -10,7 +10,7 @@ type BackNavigation = {
   scope: string;
 };
 
-function getBackNavigation(pathname: string): BackNavigation | null {
+function getBackNavigation(pathname: string | null): BackNavigation | null {
   if (!pathname || pathname === "/" || pathname === "/belajar" || pathname === "/flashcard") return null;
 
   if (pathname === "/irodori") {
