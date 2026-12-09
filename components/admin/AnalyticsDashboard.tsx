@@ -49,6 +49,21 @@ type EngagementSummary = {
   active_pages: ActivePage[];
 };
 
+type LiveMinute = {
+  time: string;
+  visitors: number;
+  sessions: number;
+  page_views: number;
+};
+
+type RealtimeAnalytics = {
+  active_visitors: number;
+  active_sessions: number;
+  minutes: LiveMinute[];
+  last_pageview_at: string | null;
+  updated_at: string;
+};
+
 const RANGES = [7, 30, 90] as const;
 type ChartMetric = "visitors" | "sessions" | "page_views";
 const CHART_OPTIONS: { key: ChartMetric; label: string; color: string }[] = [
@@ -156,6 +171,8 @@ export default function AnalyticsDashboard() {
   const [metric, setMetric] = useState<ChartMetric>("visitors");
   const [summary, setSummary] = useState<AnalyticsSummary | null>(null);
   const [engagement, setEngagement] = useState<EngagementSummary | null>(null);
+  const [liveStats, setLiveStats] = useState<RealtimeAnalytics | null>(null);
+  const [liveMetric, setLiveMetric] = useState<"visitors" | "page_views">("visitors");
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState("");
@@ -164,27 +181,32 @@ export default function AnalyticsDashboard() {
 
   const refresh = useCallback(async () => {
     try {
-      const [summaryResult, engagementResult] = await Promise.all([
+      const [summaryResult, engagementResult, liveResult] = await Promise.all([
         supabase.rpc("fude_admin_analytics_summary", { p_days: days }),
         supabase.rpc("fude_admin_analytics_engagement", { p_days: days }),
+        supabase.rpc("fude_admin_analytics_realtime", { p_minutes: 60 }),
       ]);
-      const requestError = summaryResult.error || engagementResult.error;
+      const requestError =
+        summaryResult.error || engagementResult.error || liveResult.error;
 
       if (requestError) {
         const message = requestError.message || "";
         if (message.includes("ADMIN_REQUIRED")) {
           setError("Akun ini belum terdaftar sebagai admin Fude.");
+        } else if (message.includes("fude_admin_analytics_realtime")) {
+          setError("Grafik realtime belum aktif. Jalankan migration 20261209000500_fude_analytics_realtime.sql di Supabase.");
         } else if (
           message.includes("fude_admin_analytics_engagement") ||
           message.includes("PGRST202")
         ) {
-          setError("Analitik lanjutan belum aktif. Jalankan migration 20261209000400_fude_analytics_engagement.sql di Supabase.");
+          setError("Analitik lanjutan belum aktif. Pastikan migration 20261209000400_fude_analytics_engagement.sql sudah dijalankan di Supabase.");
         } else {
           setError("Data analitik belum bisa dimuat. Periksa koneksi dan migration Supabase.");
         }
       } else {
         setSummary(summaryResult.data as AnalyticsSummary);
         setEngagement(engagementResult.data as EngagementSummary);
+        setLiveStats(liveResult.data as RealtimeAnalytics);
         setError("");
         setLastUpdated(new Date());
       }
@@ -236,6 +258,16 @@ export default function AnalyticsDashboard() {
   const returningVisitors = engagement?.returning_visitors ?? 0;
   const returningPercent = periodVisitors > 0 ? (returningVisitors / periodVisitors) * 100 : 0;
   const newPercent = periodVisitors > 0 ? (newVisitors / periodVisitors) * 100 : 0;
+  const liveMinutes = liveStats?.minutes ?? [];
+  const liveChartMax = Math.max(
+    1,
+    ...liveMinutes.map((item) => item[liveMetric])
+  );
+  const liveTrafficTotal = liveMinutes.reduce(
+    (total, item) => total + item[liveMetric],
+    0
+  );
+  const currentLiveValue = liveStats?.active_visitors ?? summary?.active_visitors ?? 0;
 
   return (
     <div className="mx-auto max-w-7xl space-y-5 pb-12">
@@ -313,7 +345,14 @@ export default function AnalyticsDashboard() {
       ) : summary ? (
         <>
           <section className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
-            <MetricCard label="PENGUNJUNG AKTIF" value={formatNumber(summary.active_visitors)} detail={formatNumber(summary.active_sessions) + " sesi aktif dalam 45 detik terakhir"} icon={Activity} accent="green" live />
+            <MetricCard
+              label="PENGUNJUNG AKTIF"
+              value={formatNumber(currentLiveValue)}
+              detail={formatNumber(liveStats?.active_sessions ?? summary.active_sessions) + " sesi dalam 45 detik terakhir · /admin tidak dihitung"}
+              icon={Activity}
+              accent="green"
+              live
+            />
             <MetricCard label={"PENGUNJUNG UNIK · " + days + " HARI"} value={formatNumber(summary.period_visitors)} detail="ID browser/perangkat yang berbeda" icon={Users} accent="gold" />
             <MetricCard label={"TAMPILAN HALAMAN · " + days + " HARI"} value={formatNumber(summary.period_page_views)} detail="Total halaman yang dibuka" icon={Eye} accent="blue" />
             <MetricCard label="RATA-RATA DURASI" value={formatDuration(summary.average_duration_seconds)} detail="Waktu aktif per sesi pada periode ini" icon={Clock3} accent="red" />
@@ -338,6 +377,114 @@ export default function AnalyticsDashboard() {
             <div className="flex items-center justify-between gap-3 rounded-2xl border border-[#29384C] bg-[#151D2A]/80 p-4">
               <div><p className="text-[9px] font-bold tracking-[0.16em] text-[#94A3B8]">TAMPILAN HARI INI</p><p className="mt-1 text-xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(summary.today_page_views)}</p></div>
               <Eye size={19} className="text-[#A78BFA]" />
+            </div>
+          </section>
+
+          <section className="overflow-hidden rounded-2xl border border-[#29384C] bg-[#151D2A]/95 p-4 shadow-[0_18px_45px_rgba(2,8,23,0.2)] sm:p-5">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+              <div>
+                <div className="flex items-center gap-2">
+                  <span className="relative flex h-2 w-2">
+                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#2DD4BF] opacity-60" />
+                    <span className="relative h-2 w-2 rounded-full bg-[#2DD4BF]" />
+                  </span>
+                  <p className="text-[9px] font-black tracking-[0.2em] text-[#5EEAD4]">LIVE · 60 MENIT TERAKHIR</p>
+                </div>
+                <h2 className="mt-2 text-base font-bold text-[#F1F5F9]">Aktivitas pengunjung realtime</h2>
+                <p className="mt-1 text-xs leading-5 text-[#94A3B8]">
+                  Setiap batang mewakili satu menit. Grafik bergerak saat kunjungan baru tercatat.
+                </p>
+              </div>
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="text-right">
+                  <p className="text-[9px] font-bold tracking-[0.15em] text-[#94A3B8]">AKTIF SEKARANG</p>
+                  <p key={currentLiveValue} className="mt-1 text-3xl font-black tabular-nums text-[#F1F5F9] animate-pulse">
+                    {formatNumber(currentLiveValue)}
+                  </p>
+                </div>
+                <div className="flex rounded-xl border border-[#34465D] bg-[#0B1422]/55 p-1">
+                  <button
+                    type="button"
+                    onClick={() => setLiveMetric("visitors")}
+                    aria-pressed={liveMetric === "visitors"}
+                    className={"rounded-lg px-3 py-2 text-[10px] font-bold transition " + (
+                      liveMetric === "visitors"
+                        ? "bg-[#0EA5E9]/20 text-[#7DD3FC]"
+                        : "text-[#94A3B8] hover:text-[#E2E8F0]"
+                    )}
+                  >
+                    Pengunjung
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setLiveMetric("page_views")}
+                    aria-pressed={liveMetric === "page_views"}
+                    className={"rounded-lg px-3 py-2 text-[10px] font-bold transition " + (
+                      liveMetric === "page_views"
+                        ? "bg-[#0D9488]/20 text-[#5EEAD4]"
+                        : "text-[#94A3B8] hover:text-[#E2E8F0]"
+                    )}
+                  >
+                    Views
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-5 overflow-x-auto pb-2">
+              <div className="relative h-[190px] min-w-[660px]">
+                <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-2 bottom-7 flex flex-col justify-between">
+                  {[0, 1, 2, 3].map((line) => (
+                    <div key={line} className="border-t border-dashed border-[#34465D]/65" />
+                  ))}
+                </div>
+                <div className="relative z-10 flex h-full items-end gap-[3px] px-1 pb-7">
+                  {liveMinutes.map((item, index) => {
+                    const value = item[liveMetric];
+                    const height = value > 0 ? Math.max(4, (value / liveChartMax) * 100) : 0;
+                    const emphasize = index === liveMinutes.length - 1;
+                    return (
+                      <div
+                        key={item.time + "-" + index}
+                        className="group/minute relative flex h-full min-w-0 flex-1 items-end justify-center"
+                        title={
+                          item.time + " · " +
+                          formatNumber(item.visitors) + " pengunjung · " +
+                          formatNumber(item.page_views) + " tampilan"
+                        }
+                      >
+                        <div className="relative w-full max-w-[10px] overflow-hidden rounded-t-sm bg-[#243449] transition-[height] duration-700 ease-out"
+                          style={{ height: height + "%", opacity: value > 0 ? 1 : 0.38 }}>
+                          <div className={"absolute inset-0 bg-gradient-to-t " + (
+                            liveMetric === "visitors"
+                              ? "from-[#0284C7] to-[#67E8F9]"
+                              : "from-[#0F766E] to-[#5EEAD4]"
+                          )} />
+                          {emphasize && value > 0 && (
+                            <div className="absolute inset-x-0 top-0 h-px bg-white/80" />
+                          )}
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+              <div className="flex min-w-[660px] justify-between px-1 text-[9px] text-[#8193AA]">
+                <span>{liveMinutes[0]?.time ?? "—"}</span>
+                <span>{liveMinutes[Math.floor(liveMinutes.length / 4)]?.time ?? ""}</span>
+                <span>{liveMinutes[Math.floor(liveMinutes.length / 2)]?.time ?? ""}</span>
+                <span>{liveMinutes[Math.floor((liveMinutes.length * 3) / 4)]?.time ?? ""}</span>
+                <span>{liveMinutes[liveMinutes.length - 1]?.time ?? "Sekarang"}</span>
+              </div>
+            </div>
+
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-3 border-t border-[#34465D]/70 pt-3 text-[10px] text-[#94A3B8]">
+              <span>
+                {formatNumber(liveTrafficTotal)} {liveMetric === "visitors" ? "kunjungan unik per menit" : "tampilan halaman"} dalam 60 menit
+              </span>
+              <span>
+                {formatNumber(liveStats?.active_sessions ?? 0)} sesi aktif · data diperbarui otomatis
+              </span>
             </div>
           </section>
 
