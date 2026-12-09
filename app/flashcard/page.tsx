@@ -1,12 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useEffect, useRef, useLayoutEffect, type ReactNode } from "react";
+import { useState, useEffect, useRef, useLayoutEffect, useCallback, type ReactNode } from "react";
 import { getUnlockedVocab, type VocabItem } from "../../lib/vocab";
 import { getProgress } from "../../lib/progress";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
-import { ArrowLeft, ArrowRight, RotateCcw, Play, Pause, CheckCircle2, Eye, EyeOff, X, BookOpen } from "lucide-react";
+import { ArrowLeft, ArrowRight, RotateCcw, Play, Pause, CheckCircle2, X, BookOpen } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
@@ -235,33 +235,56 @@ useEffect(() => {
     ? currentIndex % filteredDeck.length
     : 0;
 
+  const handleNext = useCallback(() => {
+    if (isAdvancing || isRewinding || filteredDeck.length <= 1) return;
+    setIsFlipped(false);
+    setSwipeDir("left");
+    setIsAdvancing(true);
+
+    window.setTimeout(() => {
+      setCurrentIndex((safeCurrentIndex + 1) % filteredDeck.length);
+      setIsAdvancing(false);
+    }, 400);
+  }, [isAdvancing, isRewinding, filteredDeck.length, safeCurrentIndex]);
+
   useEffect(() => {
-    setTimeLeft((isFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
+    const resetTimeout = window.setTimeout(() => {
+      setTimeLeft((isFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
+    }, 0);
+
+    return () => window.clearTimeout(resetTimeout);
   }, [safeCurrentIndex, filteredDeck.length, isFlipped]);
 
   useEffect(() => {
     if (!isAutoPlay || isHovered || !isWindowFocused || filteredDeck.length === 0 || isModalOpen || isAdvancing) return;
-    if (timeLeft <= 0) return; 
 
-    const timer = setInterval(() => {
+    let timer = 0;
+    timer = window.setInterval(() => {
       setTimeLeft((prev) => {
-        if (prev <= 1) return 0;
+        if (prev <= 1) {
+          window.clearInterval(timer);
+          return 0;
+        }
         return prev - 1;
       });
-    }, 50); 
+    }, 50);
 
-    return () => clearInterval(timer);
-  }, [isAutoPlay, isHovered, isWindowFocused, filteredDeck.length, timeLeft === 0, isModalOpen, isAdvancing]);
+    return () => window.clearInterval(timer);
+  }, [isAutoPlay, isHovered, isWindowFocused, filteredDeck.length, isModalOpen, isAdvancing]);
 
   useEffect(() => {
-    if (timeLeft === 0 && isAutoPlay && !isHovered && isWindowFocused && !isModalOpen && !isAdvancing) {
+    if (timeLeft !== 0 || !isAutoPlay || isHovered || !isWindowFocused || isModalOpen || isAdvancing) return;
+
+    const advanceTimeout = window.setTimeout(() => {
       if (isFlipped) {
         handleNext();
       } else {
         setIsFlipped(true);
       }
-    }
-  }, [timeLeft, isAutoPlay, isHovered, isWindowFocused, isModalOpen, isAdvancing]);
+    }, 0);
+
+    return () => window.clearTimeout(advanceTimeout);
+  }, [timeLeft, isAutoPlay, isHovered, isWindowFocused, isModalOpen, isAdvancing, isFlipped, handleNext]);
 
   if (!isLoaded) return null;
   if (filteredDeck.length === 0) return (
@@ -311,18 +334,6 @@ useEffect(() => {
       </div>
     </div>
   );
-
-  const handleNext = () => {
-    if (isAdvancing || isRewinding || filteredDeck.length <= 1) return;
-    setIsFlipped(false);
-    setSwipeDir("left");
-    setIsAdvancing(true);
-
-    setTimeout(() => {
-      setCurrentIndex((safeCurrentIndex + 1) % filteredDeck.length);
-      setIsAdvancing(false);
-    }, 400);
-  };
 
   const handlePrev = () => {
     if (isAdvancing || isRewinding || filteredDeck.length <= 1) return;
@@ -682,7 +693,7 @@ useEffect(() => {
                   const key = getMemorizedVocabKey(v);
                   return memorized.includes(key) && self.findIndex((item) => getMemorizedVocabKey(item) === key) === i;
                 })
-                .map((v: any, i: number) => {
+                .map((v, i) => {
                   const modalImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
                   return (
                     <div key={i} className="relative bg-[#1E1D1B] border border-[#33312E] rounded-xl overflow-hidden p-4 flex flex-col items-center justify-center text-center shadow-lg group min-h-[120px]">
