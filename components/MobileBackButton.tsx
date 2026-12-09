@@ -83,7 +83,7 @@ export default function MobileBackButton() {
         href={navigation.href}
         aria-label={navigation.label === "Beranda" ? "Kembali ke Beranda" : "Kembali"}
         title={navigation.label === "Beranda" ? "Kembali ke Beranda" : "Kembali"}
-        className="pointer-events-auto inline-flex h-9 items-center gap-1.5 rounded-full border border-[#B8860B]/30 bg-[#1E1D1B]/95 px-3 text-[11px] font-semibold text-[#EAE6DD] shadow-lg shadow-black/25 backdrop-blur-md transition-colors hover:border-[#D9B66D]/60 hover:bg-[#29251E] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D]/50"
+        className="fude-mobile-back-link pointer-events-auto inline-flex h-9 items-center gap-1.5 rounded-full border border-[#B8860B]/30 bg-[#1E1D1B]/95 px-3 text-[11px] font-semibold text-[#EAE6DD] shadow-lg shadow-black/25 backdrop-blur-md transition-colors hover:border-[#D9B66D]/60 hover:bg-[#29251E] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D]/50"
       >
         <ArrowLeft size={14} className="text-[#D9B66D]" />
         {navigation.label}
