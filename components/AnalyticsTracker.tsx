@@ -131,6 +131,8 @@ export default function AnalyticsTracker() {
   useEffect(() => {
     if (!pathname) return;
 
+    // Never initialize IDs or contact the analytics RPC from admin/API/auth routes.
+    // The database also enforces these exclusions as a second layer.
     const isExcludedPath =
       pathname === "/admin" ||
       pathname.startsWith("/admin/") ||
@@ -138,6 +140,8 @@ export default function AnalyticsTracker() {
       pathname.startsWith("/api/") ||
       pathname === "/auth" ||
       pathname.startsWith("/auth/");
+
+    if (isExcludedPath) return;
 
     let active = true;
 
@@ -335,14 +339,6 @@ export default function AnalyticsTracker() {
         );
       }
     });
-
-    if (isExcludedPath) {
-      return () => {
-        active = false;
-        window.clearTimeout(authRefreshTimer);
-        authSubscription.unsubscribe();
-      };
-    }
 
     window.addEventListener("fude:analytics-event", handleFunnelEvent);
 
