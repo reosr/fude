@@ -5,6 +5,7 @@ import { kanaToRomaji, resolveRomaji, romanizeJapaneseSource, type RomajiSource 
 import { cloneElement, isValidElement } from "react";
 import type { ReactElement, ReactNode } from "react";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, extractKanaFromReactNode, extractKanaFromRubyHtml, segmentTextByReadingIndex } from "@/lib/japanese-text";
+import { useIrodoriReadingMode } from "@/components/IrodoriReadingProvider";
 
 interface Props {
   html?: string;
@@ -37,6 +38,55 @@ function escapeHtmlText(value: string): string {
     "'": "&#39;",
   };
   return value.replace(/[&<>"']/g, (char) => entities[char] ?? char);
+}
+
+/**
+ * Beberapa materi Irodori lama menyimpan furigana sebagai string HTML,
+ * bukan elemen JSX. Parse hanya tag ruby/rt (dan br), lalu escape seluruh
+ * tag lain agar string materi tidak bisa menyisipkan markup aktif.
+ * Mendukung juga tag ruby/rt yang tersimpan sebagai HTML entities.
+ */
+function normalizeIrodoriRubyMarkup(value: string): string | undefined {
+  const decoded = value.replace(
+    /&lt;(\\/?)\\s*(ruby|rt)\\s*[^&]*?&gt;/gi,
+    (_match, closing: string, tag: string) =>
+      closing ? `</${tag.toLowerCase()}>` : `<${tag.toLowerCase()}>`
+  );
+
+  if (!/<\\/?ruby\\b|<\\/?rt\\b/i.test(decoded)) return undefined;
+
+  const tokens = decoded.match(/<\\/?ruby\\b[^>]*>|<\\/?rt\\b[^>]*>|<br\\s*\\/?\\s*>|<[^>]*>|[^<]+|</gi) ?? [];
+  let rubyDepth = 0;
+  let rtDepth = 0;
+  let normalized = "";
+
+  for (const token of tokens) {
+    if (/^<ruby\\b/i.test(token)) {
+      rubyDepth += 1;
+      normalized += "<ruby>";
+    } else if (/^<\\/ruby\\s*>/i.test(token)) {
+      if (rubyDepth === 0 || rtDepth > 0) return undefined;
+      rubyDepth -= 1;
+      normalized += "</ruby>";
+    } else if (/^<rt\\b/i.test(token)) {
+      if (rubyDepth === 0 || rtDepth > 0) return undefined;
+      rtDepth += 1;
+      normalized += "<rt>";
+    } else if (/^<\\/rt\\s*>/i.test(token)) {
+      if (rtDepth === 0) return undefined;
+      rtDepth -= 1;
+      normalized += "</rt>";
+    } else if (/^<br\\s*\\/?\\s*>$/i.test(token)) {
+      normalized += "<br />";
+    } else if (token.startsWith("<")) {
+      normalized += escapeHtmlText(token);
+    } else {
+      normalized += token;
+    }
+  }
+
+  if (rubyDepth !== 0 || rtDepth !== 0) return undefined;
+  return normalized;
 }
 
 function getNodeText(node: ReactNode): string {
@@ -545,6 +595,7 @@ export default function JapaneseReading({
   allowIndexFallback = false,
   allowAutomaticRomaji: allowAutomaticRomajiProp,
 }: Props) {
+  const isIrodoriReading = useIrodoriReadingMode();
   const shouldAllowAutomaticRomaji = allowAutomaticRomajiProp ?? true;
   // String biasa juga dapat diberi ruby, tetapi hanya saat fallback bacaan
   // diizinkan. Soal yang menguji bacaan/penulisan kanji tetap menampilkan target
@@ -561,9 +612,14 @@ export default function JapaneseReading({
       ? `<ruby>${escapeHtmlText(children)}<rt>${escapeHtmlText(explicitKana!.trim())}</rt></ruby>`
       : undefined;
 
+  const irodoriRubyHtml =
+    isIrodoriReading && typeof children === "string"
+      ? normalizeIrodoriRubyMarkup(children)
+      : undefined;
   const sourceHtml = html !== undefined
     ? html
     : explicitWordHtml ??
+      irodoriRubyHtml ??
       (allowIndexFallback && (typeof children === "string" || typeof children === "number")
         ? escapeHtmlText(String(children))
         : undefined);
