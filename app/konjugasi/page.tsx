@@ -1,5 +1,6 @@
-import Image from "next/image";
 "use client";
+
+import Image from "next/image";
 
 import { useState, useEffect, useRef, useMemo } from "react"; 
 import { Search, X } from "lucide-react";
