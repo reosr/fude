@@ -61,21 +61,23 @@ const loaderEntries = stories.map((story) =>
 
 const loaderSource = `// File ini dibuat otomatis. Jangan diedit manual.
 
-type StoryModule = { default: any };
+import type { StoryDetail } from "./story-types";
+
+type StoryModule = { default: StoryDetail };
 
 const storyLoaders: Record<string, () => Promise<StoryModule>> = {
 ${loaderEntries}
 };
 
-export async function loadStory(id: string): Promise<any> {
+export async function loadStory(id: string): Promise<StoryDetail> {
   const loader = storyLoaders[id];
 
   if (!loader) {
     throw new Error(\`Cerita tidak ditemukan: \${id}\`);
   }
 
-  const module = await loader();
-  return module.default;
+  const storyModule = await loader();
+  return storyModule.default;
 }
 `;
 
