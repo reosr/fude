@@ -17,8 +17,11 @@ Buka Supabase Dashboard → SQL Editor. Jalankan seluruh isi file berikut secara
 1. `supabase/migrations/20261209000300_fude_visitor_analytics.sql`
 2. `supabase/migrations/20261209000400_fude_analytics_engagement.sql`
 3. `supabase/migrations/20261209000500_fude_analytics_realtime.sql`
+4. `supabase/migrations/20261209000600_fude_analytics_accuracy.sql`
 
-Migration kedua menambahkan pengunjung baru/kembali, rata-rata halaman per sesi, sesi per pengunjung, dan daftar halaman yang sedang aktif. Migration ketiga menambahkan grafik realtime per menit selama 60 menit terakhir serta jumlah pengunjung aktif saat ini.
+Migration kedua menambahkan metrik engagement. Migration ketiga menambahkan grafik realtime per menit. Migration keempat mengecualikan semua akun admin yang sedang login dari pencatatan di seluruh halaman, memperjelas kategori pengunjung baru/kembali, dan menghitung total pengunjung unik serta tampilan halaman untuk seluruh jendela realtime 60 menit.
+
+Migration lama yang sudah dijalankan tidak perlu diulang. Setelah migration 006 diterapkan, data lama tidak dihapus; perubahan pengecualian admin berlaku untuk aktivitas baru.
 
 ## 3. Daftarkan akun Google sebagai admin
 
@@ -46,11 +49,11 @@ Untuk production, setelah perubahan kode dideploy dan migration diterapkan pada 
 
 - Pengunjung aktif dan sesi aktif (berdasarkan heartbeat sekitar setiap 15 detik; dianggap aktif selama 45 detik terakhir).
 - Pengunjung unik hari ini dan dalam rentang 7, 30, atau 90 hari. Satu ID browser/perangkat pada domain yang sama dihitung satu pengunjung, meskipun membuat beberapa sesi.
-- Pengunjung baru dan pengunjung kembali berdasarkan waktu pertama ID browser tercatat.
+- Pengunjung baru (baru satu sesi dan pertama kali tercatat dalam periode) dan pengunjung kembali (memiliki lebih dari satu sesi dan berkunjung dalam periode). Keduanya dihitung terpisah.
 - Rata-rata durasi aktif per sesi, halaman per sesi, dan sesi per pengunjung.
 - Jumlah tampilan halaman, halaman terpopuler, dan halaman yang sedang dibuka.
-- Grafik aktivitas harian dan grafik realtime per menit selama 60 menit terakhir.
+- Grafik aktivitas harian dan grafik realtime per menit selama 60 menit terakhir. Total pada grafik realtime menghitung ID pengunjung unik untuk seluruh jendela 60 menit, bukan menjumlahkan hitungan dari setiap batang.
 
-Dashboard memperbarui data melalui Supabase Realtime saat event masuk; polling 15 detik menjadi cadangan. Pengunjung aktif dihitung dari heartbeat 15 detik terakhir dan dianggap tidak aktif setelah 45 detik tanpa heartbeat. Halaman `/admin` sengaja dikecualikan dari pencatatan. ID pengunjung dibuat acak dan disimpan di localStorage per origin/domain; ID sesi disimpan di sessionStorage per tab. Karena itu, browser atau domain berbeda dapat menghasilkan ID pengunjung berbeda. Tracker tidak menyimpan alamat IP, email, query string URL, atau isi aktivitas belajar. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
+Dashboard memperbarui data melalui Supabase Realtime saat event masuk; polling 15 detik menjadi cadangan. Pengunjung aktif dihitung dari heartbeat 15 detik terakhir dan dianggap tidak aktif setelah 45 detik tanpa heartbeat. Halaman `/admin` dan semua aktivitas dari akun yang terdaftar sebagai admin saat login dikecualikan dari pencatatan oleh fungsi database. ID pengunjung dibuat acak dan disimpan di localStorage per origin/domain; ID sesi disimpan di sessionStorage per tab. Karena itu, browser atau domain berbeda dapat menghasilkan ID pengunjung berbeda. Tracker tidak menyimpan alamat IP, email, query string URL, atau isi aktivitas belajar. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
 
 Data sebelum migration diaktifkan tidak bisa dipulihkan secara retroaktif.
