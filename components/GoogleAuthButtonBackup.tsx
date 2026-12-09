@@ -19,7 +19,7 @@ export default function GoogleAuthButton() {
 
   const popupWatcherRef = useRef<number | null>(null);
   const loginCompletionStartedRef = useRef(false);
-  const noticeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const noticeTimerRef = useRef<number | null>(null);
 
   const stopPopupWatcher = () => {
     if (popupWatcherRef.current !== null) {
