@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { createClient } from "@/lib/supabase/client";
 import { connectAndSyncFudeNow } from "@/lib/supabase/sync-engine";
@@ -32,31 +32,9 @@ export default function GoogleAuthButton() {
     }
   };
 
-  const readUser = async () => {
-    const { data, error } = await supabase.auth.getUser();
-    if (error) throw error;
-    return data.user;
-  };
-
-  const clearNoticeTimer = () => {
-    if (noticeTimerRef.current !== null) {
-      clearTimeout(noticeTimerRef.current);
-      noticeTimerRef.current = null;
-    }
-  };
-
-  const showTemporaryNotice = (message: string) => {
-    clearNoticeTimer();
-    setNotice(message);
-    noticeTimerRef.current = setTimeout(() => {
-      setNotice("");
-      noticeTimerRef.current = null;
-    }, 3000);
-  };
-
   const mountedRef = useRef(false);
 
-  const completeLogin = async () => {
+  const completeLogin = useCallback(async () => {
     // postMessage dan popup watcher bisa aktif hampir bersamaan.
     if (loginCompletionStartedRef.current) return;
     loginCompletionStartedRef.current = true;
@@ -64,7 +42,9 @@ export default function GoogleAuthButton() {
     let currentUser: User | null = null;
 
     try {
-      currentUser = await readUser();
+      const { data, error } = await supabase.auth.getUser();
+      if (error) throw error;
+      currentUser = data.user;
 
       if (!mountedRef.current) return;
       if (!currentUser) {
@@ -81,7 +61,14 @@ export default function GoogleAuthButton() {
       if (!mountedRef.current) return;
       setBusy(false);
       setError("");
-      showTemporaryNotice("Akun Google berhasil terhubung.");
+      if (noticeTimerRef.current !== null) {
+        window.clearTimeout(noticeTimerRef.current);
+      }
+      setNotice("Akun Google berhasil terhubung.");
+      noticeTimerRef.current = window.setTimeout(() => {
+        setNotice("");
+        noticeTimerRef.current = null;
+      }, 3000);
     } catch (err) {
       if (!mountedRef.current) return;
 
@@ -102,7 +89,7 @@ export default function GoogleAuthButton() {
         );
       }
     }
-  };
+  }, [supabase]);
 
   useEffect(() => {
     let mounted = true;
@@ -147,7 +134,7 @@ export default function GoogleAuthButton() {
       subscription.unsubscribe();
       window.removeEventListener("message", handleMessage);
     };
-  }, [supabase]);
+  }, [supabase, completeLogin]);
 
   // Login lewat halaman Google biasa (pindah halaman penuh).
   const startRedirectLogin = async () => {
