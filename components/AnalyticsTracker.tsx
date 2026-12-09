@@ -211,6 +211,50 @@ export default function AnalyticsTracker() {
       }
     };
 
+    const sendFunnelEvent = async (
+      eventName: "account_session" | "quiz_completed",
+      eventCategory: "bab" | "jlpt" | null = null,
+      eventKey: string | null = null
+    ) => {
+      if (!active || !authReady) return;
+
+      const { error } = await supabase.rpc("fude_track_analytics_event", {
+        p_session_id: ids.sessionId,
+        p_visitor_id: ids.visitorId,
+        p_event_name: eventName,
+        p_event_category: eventCategory,
+        p_event_key: eventKey,
+      });
+
+      if (error && process.env.NODE_ENV !== "production") {
+        console.debug("Fude funnel belum tersimpan:", error.message);
+      }
+    };
+
+    const handleFunnelEvent = (event: Event) => {
+      const detail = (event as CustomEvent<{
+        name?: string;
+        category?: string;
+        key?: string;
+      }>).detail;
+
+      if (
+        !detail ||
+        detail.name !== "quiz_completed" ||
+        (detail.category !== "bab" && detail.category !== "jlpt") ||
+        typeof detail.key !== "string" ||
+        !/^[a-zA-Z0-9_-]{1,80}$/.test(detail.key)
+      ) {
+        return;
+      }
+
+      void sendFunnelEvent(
+        "quiz_completed",
+        detail.category,
+        detail.key
+      );
+    };
+
     const sendHeartbeat = (event: "heartbeat" | "pause") => {
       const now = Date.now();
       if (event === "heartbeat" && document.visibilityState !== "visible") {
@@ -221,9 +265,8 @@ export default function AnalyticsTracker() {
       void send(event, pathname);
     };
 
-    // Re-check the current browser ID when auth becomes ready or changes.
-    // The database removes this ID for admins and only updates a heartbeat
-    // for ordinary signed-in visitors.
+    // Record one authenticated browser session without storing the Google
+    // account ID, email address, or profile details.
     let authRefreshTimer: number | undefined;
     const {
       data: { subscription: authSubscription },
@@ -233,12 +276,13 @@ export default function AnalyticsTracker() {
       window.clearTimeout(authRefreshTimer);
       authRefreshTimer = window.setTimeout(() => {
         void send("heartbeat", pathname);
+        void sendFunnelEvent("account_session");
       }, 0);
     });
 
     // Wait until Supabase restores the persisted session before the first
     // pageview. This prevents an admin's first request from being sent as anon.
-    void supabase.auth.getSession().then(({ error }) => {
+    void supabase.auth.getSession().then(({ data, error }) => {
       if (!active || error) {
         if (error && process.env.NODE_ENV !== "production") {
           console.debug("Fude analytics menunggu sesi autentikasi:", error.message);
@@ -247,8 +291,13 @@ export default function AnalyticsTracker() {
       }
 
       authReady = true;
-      // The database excludes admins on every route and removes this browser ID.
-      void send("pageview", pathname);
+      // Save the session row before its aggregate funnel events.
+      void (async () => {
+        await send("pageview", pathname);
+        if (data.session?.user && active) {
+          await sendFunnelEvent("account_session");
+        }
+      })();
     }).catch((reason: unknown) => {
       if (process.env.NODE_ENV !== "production") {
         console.debug(
@@ -265,6 +314,8 @@ export default function AnalyticsTracker() {
         authSubscription.unsubscribe();
       };
     }
+
+    window.addEventListener("fude:analytics-event", handleFunnelEvent);
 
     const interval = window.setInterval(() => {
       if (document.visibilityState !== "visible") return;
@@ -289,6 +340,7 @@ export default function AnalyticsTracker() {
       authSubscription.unsubscribe();
       window.clearInterval(interval);
       document.removeEventListener("visibilitychange", handleVisibilityChange);
+      window.removeEventListener("fude:analytics-event", handleFunnelEvent);
     };
   }, [pathname]);
 
