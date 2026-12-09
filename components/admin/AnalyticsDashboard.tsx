@@ -148,6 +148,25 @@ type UsageFunnel = {
   updated_at: string;
 };
 
+type MaterialMetric = {
+  category: "bab" | "irodori" | "jlpt";
+  key: string;
+  label: string;
+  opened_visitors: number;
+  opened_sessions: number;
+  completed_visitors: number;
+  completed_sessions: number;
+  completion_rate: number;
+};
+
+type MaterialPerformance = {
+  total_materials: number;
+  opened_materials: number;
+  completed_materials: number;
+  materials: MaterialMetric[];
+  updated_at: string;
+};
+
 const RANGES = [7, 30, 90] as const;
 type ChartMetric = "visitors" | "sessions" | "page_views";
 const CHART_OPTIONS: { key: ChartMetric; label: string; color: string }[] = [
@@ -348,6 +367,7 @@ export default function AnalyticsDashboard() {
   const [comparison, setComparison] = useState<PeriodComparison | null>(null);
   const [journey, setJourney] = useState<JourneySummary | null>(null);
   const [funnel, setFunnel] = useState<UsageFunnel | null>(null);
+  const [materials, setMaterials] = useState<MaterialPerformance | null>(null);
   const [liveMetric, setLiveMetric] = useState<"visitors" | "page_views">("visitors");
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -361,7 +381,7 @@ export default function AnalyticsDashboard() {
 
   const refresh = useCallback(async () => {
     try {
-      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult, journeyResult, funnelResult] = await Promise.all([
+      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult, journeyResult, funnelResult, materialsResult] = await Promise.all([
         supabase.rpc("fude_admin_analytics_summary", { p_days: days }),
         supabase.rpc("fude_admin_analytics_engagement", { p_days: days }),
         supabase.rpc("fude_admin_analytics_realtime", { p_minutes: 60 }),
@@ -369,6 +389,7 @@ export default function AnalyticsDashboard() {
         supabase.rpc("fude_admin_analytics_comparison", { p_days: days }),
         supabase.rpc("fude_admin_analytics_journey", { p_days: days }),
         supabase.rpc("fude_admin_analytics_funnel", { p_days: days }),
+        supabase.rpc("fude_admin_analytics_materials", { p_days: days }),
       ]);
       const requestError =
         summaryResult.error ||
@@ -408,16 +429,22 @@ export default function AnalyticsDashboard() {
         setAcquisition(acquisitionResult.data as AcquisitionSummary);
         const funnelData = funnelResult.data as UsageFunnel | null;
         const funnelSchemaReady = !funnelResult.error && typeof funnelData?.visitors === "number";
+        const materialsData = materialsResult.data as MaterialPerformance | null;
+        const materialsSchemaReady =
+          !materialsResult.error && Array.isArray(materialsData?.materials);
 
         setComparison(comparisonResult.data as PeriodComparison);
         setJourney(journeySchemaReady ? journeyData : null);
         setFunnel(funnelSchemaReady ? funnelData : null);
+        setMaterials(materialsSchemaReady ? materialsData : null);
         setError(
           !journeySchemaReady
             ? "Analitik perjalanan perlu diperbarui. Jalankan migration 20261209001200_fude_analytics_journey_accuracy.sql di Supabase."
             : !funnelSchemaReady
               ? "Funnel penggunaan belum aktif. Jalankan migration 20261209001300_fude_analytics_funnel.sql di Supabase."
-              : ""
+              : !materialsSchemaReady
+                ? "Performa materi belum aktif. Jalankan migration 20261210001500_fude_analytics_material_performance.sql di Supabase."
+                : ""
         );
         setLastUpdated(new Date());
       }
@@ -457,6 +484,7 @@ export default function AnalyticsDashboard() {
       setComparison(null);
       setJourney(null);
       setFunnel(null);
+      setMaterials(null);
       setLoading(true);
       await refresh();
       setResetSuccess("Semua data analitik berhasil direset. Penghitungan dimulai kembali dari nol.");
@@ -1328,6 +1356,115 @@ export default function AnalyticsDashboard() {
                   <p className="text-xs text-[#B1BECE]">Belum ada pengunjung aktif.</p>
                   <p className="mt-1 text-[10px] text-[#94A3B8]">Halaman aktif muncul saat ada sesi yang mengirim heartbeat.</p>
                 </div>
+              )}
+            </div>
+          </section>
+
+          <section className="space-y-4">
+            <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <PanelTitle
+                  eyebrow="LEARNING MATERIALS"
+                  title="Performa materi pembelajaran"
+                  detail={"Pembukaan dan penyelesaian materi selama " + days + " hari terakhir."}
+                />
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#2DD4BF]/20 bg-[#2DD4BF]/[0.07] text-[#5EEAD4]">
+                  <BookOpen size={17} />
+                </span>
+              </div>
+
+              {materials ? (
+                <>
+                  <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                    <MetricCard
+                      label="MATERI TERBUKA"
+                      value={formatNumber(materials.opened_materials)}
+                      detail="Materi dengan sesi pembukaan tercatat"
+                      icon={Eye}
+                      accent="blue"
+                    />
+                    <MetricCard
+                      label="MATERI DISELESAIKAN"
+                      value={formatNumber(materials.completed_materials)}
+                      detail="Materi dengan penyelesaian tercatat"
+                      icon={Layers}
+                      accent="green"
+                    />
+                    <MetricCard
+                      label="TOTAL MATERI TERPANTAU"
+                      value={formatNumber(materials.total_materials)}
+                      detail="Bab, lesson Irodori, dan set JLPT"
+                      icon={BarChart3}
+                      accent="purple"
+                    />
+                  </div>
+
+                  <div className="mt-5 grid grid-cols-1 gap-4 xl:grid-cols-3">
+                    {([
+                      { key: "bab", title: "Minna no Nihongo & N3", eyebrow: "BAB" },
+                      { key: "irodori", title: "Irodori", eyebrow: "LESSON" },
+                      { key: "jlpt", title: "JLPT", eyebrow: "PRACTICE SET" },
+                    ] as const).map((group) => {
+                      const rows = materials.materials
+                        .filter((item) => item.category === group.key)
+                        .sort((a, b) => b.opened_sessions - a.opened_sessions)
+                        .slice(0, 8);
+
+                      return (
+                        <div key={group.key} className="rounded-xl border border-[#29384C] bg-[#111925]/80 p-3 sm:p-4">
+                          <PanelTitle
+                            eyebrow={group.eyebrow}
+                            title={group.title}
+                            detail="Maksimal 8 materi terpopuler berdasarkan sesi pembukaan."
+                          />
+
+                          {rows.length > 0 ? (
+                            <div className="mt-4 space-y-4">
+                              {rows.map((item, index) => (
+                                <div key={item.category + "-" + item.key}>
+                                  <div className="flex items-start justify-between gap-3">
+                                    <div className="min-w-0">
+                                      <p className="text-xs font-semibold leading-5 text-[#E2E8F0]">
+                                        <span className="mr-1.5 text-[10px] text-[#7DD3FC]">
+                                          {String(index + 1).padStart(2, "0")}
+                                        </span>
+                                        {item.label}
+                                      </p>
+                                      <p className="mt-1 text-[10px] text-[#94A3B8]">
+                                        {formatNumber(item.opened_sessions)} sesi dibuka · {formatNumber(item.completed_sessions)} selesai
+                                      </p>
+                                    </div>
+                                    <span className="shrink-0 rounded-lg border border-[#2DD4BF]/20 bg-[#2DD4BF]/[0.07] px-2 py-1 text-[10px] font-bold tabular-nums text-[#5EEAD4]">
+                                      {formatDecimal(item.completion_rate)}%
+                                    </span>
+                                  </div>
+                                  <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-[#26364B]">
+                                    <div
+                                      className="h-full rounded-full bg-gradient-to-r from-[#2DD4BF] to-[#38BDF8] transition-all"
+                                      style={{ width: Math.max(0, Math.min(100, item.completion_rate)) + "%" }}
+                                    />
+                                  </div>
+                                </div>
+                              ))}
+                            </div>
+                          ) : (
+                            <p className="mt-5 rounded-lg border border-dashed border-white/[0.09] p-4 text-center text-xs text-[#94A3B8]">
+                              Belum ada aktivitas materi pada periode ini.
+                            </p>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <p className="mt-4 text-[10px] leading-5 text-[#8193AA]">
+                    Persentase penyelesaian dihitung dari sesi yang membuka dan menyelesaikan materi yang sama dalam sesi serta periode terpilih. Data hanya menyimpan ID materi, ID acak pengunjung/sesi, dan jenis event; jawaban kuis tidak direkam.
+                  </p>
+                </>
+              ) : (
+                <p className="mt-5 text-xs text-[#94A3B8]">
+                  Data performa materi belum tersedia. Pastikan migration tahap 6 sudah dijalankan.
+                </p>
               )}
             </div>
           </section>
