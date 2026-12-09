@@ -24,6 +24,10 @@ import {
   RotateCcw,
   AlertTriangle,
   ChevronLeft,
+  ChevronRight,
+  Clock3,
+  Grid3X3,
+  X,
 } from "lucide-react";
 
 interface Question {
@@ -324,12 +328,30 @@ export default function JLPTQuiz({
   const [showReview, setShowReview] = useState(false);
   const [loadedStorageKey, setLoadedStorageKey] = useState<string | null>(null);
   const [showConfirm, setShowConfirm] = useState(false);
+  const [showQuestionSheet, setShowQuestionSheet] = useState(false);
   const [storageError, setStorageError] = useState<string | null>(null);
   const [audioUnavailableUrl, setAudioUnavailableUrl] = useState<string | null>(null);
   const [completedAudioUrl, setCompletedAudioUrl] = useState<string | null>(null);
   const [examDeadlines, setExamDeadlines] = useState<Partial<Record<ExamBlockId, number>>>({});
   const [expiredExamBlocks, setExpiredExamBlocks] = useState<ExamBlockId[]>([]);
   const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (!showQuestionSheet) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setShowQuestionSheet(false);
+    };
+    window.addEventListener("keydown", closeOnEscape);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", closeOnEscape);
+    };
+  }, [showQuestionSheet]);
 
   const storageKey = `jlpt_result_${testSet.id}`;
   const isLoaded = loadedStorageKey === storageKey;
@@ -857,6 +879,7 @@ export default function JLPTQuiz({
     saveProgress(sectionId, targetIndex);
     setActiveSection(sectionId);
     setCurrentIndex(targetIndex);
+    setShowQuestionSheet(false);
   };
 
   const hasPreviousQuestion = () => {
@@ -888,6 +911,7 @@ export default function JLPTQuiz({
       const previousIndex = currentIndex - 1;
       saveProgress(activeSection, previousIndex);
       setCurrentIndex(previousIndex);
+      setShowQuestionSheet(false);
       return;
     }
 
@@ -910,6 +934,7 @@ export default function JLPTQuiz({
       saveProgress(previousSection.id, previousIndex);
       setActiveSection(previousSection.id);
       setCurrentIndex(previousIndex);
+      setShowQuestionSheet(false);
     }
   };
 
@@ -920,6 +945,7 @@ export default function JLPTQuiz({
       const nextIndex = currentIndex + 1;
       saveProgress(activeSection, nextIndex);
       setCurrentIndex(nextIndex);
+      setShowQuestionSheet(false);
       return;
     }
 
@@ -939,6 +965,7 @@ export default function JLPTQuiz({
       saveProgress(nextSection.id, 0);
       setCurrentIndex(0);
       setActiveSection(nextSection.id);
+      setShowQuestionSheet(false);
     } else {
       setShowConfirm(true);
     }
@@ -1387,6 +1414,12 @@ export default function JLPTQuiz({
     userAnswers[activeSection]?.[currentIndex];
 
   const isAnswered = selectedAnswer !== undefined;
+  const answeredInActiveSection = currentQuestions.filter(
+    (_question, index) => userAnswers[activeSection]?.[index] !== undefined
+  ).length;
+  const activeSectionProgress = totalQuestionsInSection > 0
+    ? Math.round((answeredInActiveSection / totalQuestionsInSection) * 100)
+    : 0;
   // Semua soal Listening bertimer yang memiliki audio memakai aturan audio ujian,
   // meskipun metadata listeningPart belum tersedia pada set tersebut.
   const isListeningAudioExamItem = Boolean(
@@ -1423,8 +1456,150 @@ export default function JLPTQuiz({
         </div>
       )}
 
+      {currentQ && (
+        <div className="sticky top-[4.5rem] z-[54] -mx-4 mb-3 px-4 md:hidden">
+          <div className="rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 px-3 py-2.5 shadow-[0_10px_28px_rgba(0,0,0,0.4)] backdrop-blur-xl">
+            <div className="flex items-center gap-2.5">
+              <div className="min-w-0 flex-1">
+                <p className="truncate text-[9px] font-bold uppercase tracking-[0.12em] text-[#A3A099]">
+                  {testSet.title}
+                </p>
+                <p className="mt-0.5 truncate text-[11px] font-semibold text-[#EAE6DD]">
+                  {SECTIONS.find((section) => section.id === activeSection)?.label ?? activeSection}
+                  <span className="px-1.5 text-[#746F65]">·</span>
+                  {answeredInActiveSection}/{totalQuestionsInSection} dijawab
+                </p>
+              </div>
+
+              {isTimerEnabled && (
+                <div className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2 py-2 text-[11px] font-black tabular-nums ${
+                  isActiveBlockExpired
+                    ? "bg-red-500/15 text-red-300"
+                    : "bg-[#B8860B]/15 text-[#D9AD42]"
+                }`}>
+                  <Clock3 size={13} />
+                  {isActiveBlockExpired
+                    ? "HABIS"
+                    : remainingSeconds === null
+                      ? "--:--"
+                      : formatExamTime(remainingSeconds)}
+                </div>
+              )}
+
+              <button
+                type="button"
+                onClick={() => setShowQuestionSheet(true)}
+                aria-label={`Buka navigasi soal, soal ${currentIndex + 1} dari ${totalQuestionsInSection}`}
+                aria-expanded={showQuestionSheet}
+                className="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-lg border border-[#B8860B]/35 bg-[#B8860B]/10 px-2.5 text-[11px] font-bold text-[#E7D2A1] transition-colors hover:bg-[#B8860B]/20"
+              >
+                <Grid3X3 size={14} />
+                {currentIndex + 1}/{totalQuestionsInSection}
+              </button>
+            </div>
+            <div
+              role="progressbar"
+              aria-label="Progres bagian ujian"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={activeSectionProgress}
+              className="mt-2 h-1 overflow-hidden rounded-full bg-[#33312E]"
+            >
+              <div
+                className="h-full rounded-full bg-[#B8860B] transition-all duration-300"
+                style={{ width: `${activeSectionProgress}%` }}
+              />
+            </div>
+          </div>
+        </div>
+      )}
+
+      {showQuestionSheet && currentQ && (
+        <div className="fixed inset-0 z-[90] md:hidden">
+          <button
+            type="button"
+            aria-label="Tutup navigasi nomor soal"
+            onClick={() => setShowQuestionSheet(false)}
+            className="absolute inset-0 h-full w-full bg-black/65 backdrop-blur-[2px]"
+          />
+          <section
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="jlpt-question-sheet-title"
+            className="absolute inset-x-0 bottom-0 max-h-[68vh] overflow-y-auto rounded-t-3xl border border-[#5B4930]/70 bg-[#1A1918] px-4 pb-[calc(env(safe-area-inset-bottom)+1rem)] pt-3 shadow-[0_-18px_50px_rgba(0,0,0,0.55)]"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-[#625B50]" />
+            <div className="mb-4 flex items-center justify-between gap-3">
+              <div>
+                <h3 id="jlpt-question-sheet-title" className="text-sm font-bold text-[#EAE6DD]">
+                  Navigasi nomor soal
+                </h3>
+                <p className="mt-1 text-[11px] text-[#A3A099]">
+                  {answeredInActiveSection} dari {totalQuestionsInSection} soal dijawab
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowQuestionSheet(false)}
+                aria-label="Tutup"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-[#33312E] bg-[#262523] text-[#C7C1B5] hover:text-white"
+              >
+                <X size={17} />
+              </button>
+            </div>
+
+            <div className="grid grid-cols-5 gap-2">
+              {currentQuestions.map((_question, index) => {
+                const isCurrent = currentIndex === index;
+                const isQuestionAnswered = userAnswers[activeSection]?.[index] !== undefined;
+
+                return (
+                  <button
+                    key={index}
+                    type="button"
+                    onClick={() => {
+                      saveProgress(activeSection, index);
+                      setCurrentIndex(index);
+                      setShowQuestionSheet(false);
+                    }}
+                    aria-label={`Buka soal ${index + 1}${isQuestionAnswered ? ", sudah dijawab" : ", belum dijawab"}`}
+                    aria-current={isCurrent ? "step" : undefined}
+                    disabled={isActiveBlockExpired}
+                    className={`flex h-10 min-w-0 items-center justify-center rounded-lg border text-sm font-bold tabular-nums transition-colors ${
+                      isCurrent
+                        ? "border-[#C93438] bg-[#C93438] text-white shadow-md shadow-[#C93438]/20"
+                        : isQuestionAnswered
+                          ? "border-[#B8860B]/40 bg-[#B8860B]/10 text-[#D9AD42]"
+                          : "border-[#33312E] bg-[#262523] text-[#A3A099]"
+                    } disabled:cursor-not-allowed disabled:opacity-40`}
+                  >
+                    {index + 1}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 border-t border-[#33312E] pt-3 text-[10px] text-[#A3A099]">
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-2 w-2 rounded-sm bg-[#C93438]" />
+                Soal aktif
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-2 w-2 rounded-sm bg-[#B8860B]" />
+                Sudah dijawab
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-2 w-2 rounded-sm border border-[#777067] bg-[#262523]" />
+                Belum dijawab
+              </span>
+            </div>
+          </section>
+        </div>
+      )}
+
       <div className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-4 md:p-8 shadow-xl mt-4">
-        <div className="flex items-center gap-3 border-b border-[#33312E] pb-4 mb-6">
+        <div className="hidden items-center gap-3 border-b border-[#33312E] pb-4 mb-6 md:flex">
           <button
             onClick={() => {
               saveProgress(activeSection, currentIndex);
@@ -1447,7 +1622,7 @@ export default function JLPTQuiz({
         </div>
 
         {isTimerEnabled && (
-          <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#B8860B]/30 bg-[#B8860B]/5 p-4">
+          <div className="mb-5 hidden flex-wrap items-center justify-between gap-3 rounded-xl border border-[#B8860B]/30 bg-[#B8860B]/5 p-4 md:flex">
             <div>
               <p className="text-sm font-bold text-[#EAE6DD]">
                 {EXAM_BLOCK_CONFIG[activeExamBlock].label}
@@ -1472,7 +1647,7 @@ export default function JLPTQuiz({
           </div>
         )}
 
-        <div className="flex overflow-x-auto gap-2 mb-8 pb-2 scrollbar-hide">
+        <div className="hidden overflow-x-auto gap-2 mb-8 pb-2 scrollbar-hide md:flex">
           {SECTIONS.map((section) => {
             const hasQuestions =
               (testSet.sections?.[section.id] || []).length > 0;
@@ -1514,7 +1689,7 @@ export default function JLPTQuiz({
           })}
         </div>
 
-        <div className="mb-6 rounded-xl border border-[#33312E] bg-[#262523] p-4">
+        <div className="mb-6 hidden rounded-xl border border-[#33312E] bg-[#262523] p-4 md:block">
           <div className="mb-2 flex items-center justify-between gap-3 text-sm">
             <span className="font-bold text-[#EAE6DD]">Progress keseluruhan</span>
             <span className="shrink-0 font-bold tabular-nums text-[#D9AD42]">
@@ -1539,7 +1714,7 @@ export default function JLPTQuiz({
           </p>
         </div>
 
-        <div className="mb-6 rounded-xl border border-[#33312E] bg-[#1A1918] p-4">
+        <div className="mb-6 hidden rounded-xl border border-[#33312E] bg-[#1A1918] p-4 md:block">
           <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
             <span className="text-sm font-bold text-[#EAE6DD]">Navigasi nomor soal</span>
             <span className="text-xs text-[#A3A099]">
@@ -1814,7 +1989,7 @@ export default function JLPTQuiz({
               </div>
             )}
 
-            <div className="mt-auto pt-6 border-t border-[#33312E]/50 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-auto hidden pt-6 border-t border-[#33312E]/50 flex-col gap-3 sm:flex-row md:flex">
               <button
                 type="button"
                 onClick={previousQuestion}
@@ -1848,6 +2023,37 @@ export default function JLPTQuiz({
           </div>
         )}
       </div>
+
+      {currentQ && (
+        <div className="fixed inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+0.75rem)] z-[70] grid grid-cols-[auto,1fr] gap-2 rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 p-2 shadow-[0_14px_36px_rgba(0,0,0,0.55)] backdrop-blur-xl md:hidden">
+          <button
+            type="button"
+            onClick={previousQuestion}
+            disabled={!hasPreviousQuestion() || isActiveBlockExpired}
+            className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl border border-[#33312E] bg-[#262523] px-3 text-xs font-bold text-[#EAE6DD] transition-colors hover:border-[#777067] disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            <ChevronLeft size={17} />
+            Sebelumnya
+          </button>
+          <button
+            type="button"
+            onClick={handlePrimaryExamAction}
+            disabled={!isActiveBlockExpired && (!isAnswered || audioUnavailable || !isListeningAudioReady)}
+            className={`inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl px-3 text-xs font-bold transition-all ${
+              isAnswered || isActiveBlockExpired
+                ? "bg-[#B8860B] text-white hover:bg-[#9a7009] shadow-lg shadow-[#B8860B]/20"
+                : "cursor-not-allowed bg-[#33312E] text-[#A3A099]"
+            }`}
+          >
+            {isActiveBlockExpired
+              ? nextTimedSectionAfterExpiry ? "Lanjut sesi" : "Kirim hasil"
+              : currentIndex === totalQuestionsInSection - 1
+                ? "Selesaikan ujian"
+                : "Selanjutnya"}
+            <ChevronRight size={17} />
+          </button>
+        </div>
+      )}
 
       {/* MODAL KONFIRMASI SELESAI UJIAN */}
       {showConfirm && (
