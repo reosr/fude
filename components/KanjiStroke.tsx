@@ -1,14 +1,11 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-// @ts-expect-error hanzi-writer does not provide bundled TypeScript declarations.
 import HanziWriter from "hanzi-writer";
 
 type HanziWriterInstance = {
   animateCharacter(options: { onComplete: () => void }): void;
 };
-
-type HanziWriterCompletion = (data: unknown | null) => void;
 
 export default function KanjiStroke({ kanji }: { kanji: string }) {
   const characters = useMemo(
@@ -57,22 +54,24 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
           outlineColor: "#33312E",
           strokeAnimationSpeed: 1.5,
           delayBetweenStrokes: 300,
-          charDataLoader: (requestedChar: string, onComplete: HanziWriterCompletion) => {
+          charDataLoader: (requestedChar, onComplete) => {
             // Menggunakan dataset khusus Kanji Jepang
             fetch(`https://unpkg.com/@k1low/hanzi-writer-data-jp@latest/${requestedChar}.json`)
-                .then((res) => {
+              .then((res) => {
                 if (!res.ok) throw new Error("Data not found");
                 return res.json();
-                })
-                .then((data: unknown) => onComplete(data))
-                .catch(() => {
-                // Tampilkan fallback jika data masih tidak ditemukan
+              })
+              .then((data: unknown) => {
+                onComplete(data as Parameters<typeof onComplete>[0]);
+              })
+              .catch(() => {
+                // Tampilkan fallback jika data masih tidak ditemukan.
+                // Callback HanziWriter hanya menerima CharacterJson yang valid.
                 if (isMounted) {
-                    setFailedChars(prev => ({ ...prev, [index]: true }));
+                  setFailedChars((prev) => ({ ...prev, [index]: true }));
                 }
-                onComplete(null);
-                });
-            },
+              });
+          },
         });
         
         writerRefs.current[index] = writer as HanziWriterInstance;
