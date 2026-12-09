@@ -271,7 +271,7 @@ export default function JLPTLevelPage() {
       {/* Tombol Back */}
       <button
         onClick={() => router.push("/jlpt")}
-        className="flex items-center gap-2 text-sm font-bold text-[#A3A099] hover:text-[#EAE6DD] transition-colors mb-4"
+        className="fude-inline-back flex items-center gap-2 text-sm font-bold text-[#A3A099] hover:text-[#EAE6DD] transition-colors mb-4"
       >
         <ArrowLeft size={16} />
         Kembali ke Pilihan Level
