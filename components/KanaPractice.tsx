@@ -254,7 +254,7 @@ export default function KanaPractice({
         <div className="mt-5">
           <div className="mb-3 flex items-center justify-between gap-3">
             <span className="text-[10px] font-semibold text-[#A3A099]">
-              Soal ke-{questionNumber}
+              Karakter ke-{questionNumber}
             </span>
             <span
               className={
@@ -367,7 +367,7 @@ export default function KanaPractice({
             Latihan selesai
           </p>
           <p className="mt-1 text-xs text-[#A3A099]">
-            Kamu sudah menjawab {totalAnswered} soal.
+            Kamu sudah melewati {totalAnswered} karakter.
           </p>
           <div className="mt-4 flex items-center justify-center gap-5">
             <div>
