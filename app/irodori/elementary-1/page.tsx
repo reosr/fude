@@ -239,7 +239,6 @@ export default function IrodoriElementaryOnePage() {
             ) : (
               <article
                 key={lesson}
-                aria-disabled="true"
                 className="rounded-2xl border border-white/[0.06] bg-[#191817]/80 p-5 opacity-65"
               >
                 {content}
