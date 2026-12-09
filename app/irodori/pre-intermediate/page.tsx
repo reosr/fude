@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { ArrowLeft, BookOpen, CheckCircle2, Lock } from "lucide-react";
 import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progress";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
 
 const implementedLessons = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
 const lessons = [
@@ -28,9 +29,10 @@ const lessons = [
 
 export default function IrodoriPreIntermediatePage() {
   const progress = useIrodoriProgress();
+  const { isAdmin } = useAdminAccess();
   const completedCount = progress.completedLessons.filter((id) => id.startsWith("preintermediate-")).length;
   const availableCount = lessons.filter((lesson) =>
-    isIrodoriLessonUnlocked("pre-intermediate", lesson.number, progress.completedLessons)
+    isAdmin || isIrodoriLessonUnlocked("pre-intermediate", lesson.number, progress.completedLessons)
   ).length;
   const topics = [...new Set(lessons.map((lesson) => lesson.topic))];
 
@@ -66,7 +68,7 @@ export default function IrodoriPreIntermediatePage() {
                   const lessonId = "preintermediate-" + String(lesson.number).padStart(2, "0");
                   const isImplemented = implementedLessons.includes(lesson.number);
                   const isCompleted = progress.completedLessons.includes(lessonId);
-                  const isAvailable = isImplemented && isIrodoriLessonUnlocked("pre-intermediate", lesson.number, progress.completedLessons);
+                  const isAvailable = isImplemented && (isAdmin || isIrodoriLessonUnlocked("pre-intermediate", lesson.number, progress.completedLessons));
                   const card = (
                     <div className={"relative isolate h-full overflow-hidden rounded-2xl border p-4 shadow-lg shadow-black/10 transition-all " + (isAvailable ? "border-[#80619B]/35 bg-gradient-to-br from-[#392B4D]/60 to-[#191817] group-hover:-translate-y-0.5 group-hover:border-[#C8A9EA]/55" : "border-white/[0.07] bg-[#191817]/80 opacity-75")}>
                       <div className="flex items-center justify-between gap-3"><span className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">PELAJARAN {String(lesson.number).padStart(2, "0")}</span><span className={"inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[9px] font-bold " + (isCompleted ? "border-emerald-500/25 bg-emerald-500/10 text-emerald-300" : isAvailable ? "border-[#B79ADE]/25 bg-[#80619B]/15 text-[#E3D5F6]" : "border-white/10 bg-white/[0.04] text-[#817A73]")}>{isCompleted ? <CheckCircle2 size={11} /> : isAvailable ? <BookOpen size={11} /> : <Lock size={11} />}{isCompleted ? "Selesai" : isAvailable ? "Bisa dipelajari" : "Terkunci"}</span></div>
