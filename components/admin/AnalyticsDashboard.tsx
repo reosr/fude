@@ -5,6 +5,7 @@ import {
   Activity,
   ArrowRight,
   BarChart3,
+  BookOpen,
   Clock3,
   Eye,
   Globe2,
@@ -1395,7 +1396,7 @@ export default function AnalyticsDashboard() {
                       value={formatNumber(materials.total_materials)}
                       detail="Bab, lesson Irodori, dan set JLPT"
                       icon={BarChart3}
-                      accent="purple"
+                      accent="red"
                     />
                   </div>
 
