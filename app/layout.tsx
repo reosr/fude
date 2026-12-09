@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Shippori_Mincho } from "next/font/google";
-import { Suspense } from "react";
+import { Inter } from "next/font/google";import { Suspense } from "react";
 import "./globals.css";
 import BottomNav from "@/components/BottomNav";
 import Sidebar from "@/components/Sidebar";
