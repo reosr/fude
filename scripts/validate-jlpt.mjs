@@ -15,7 +15,7 @@ let totalQuestions = 0;
 let totalMigrations = 0;
 
 function reportError(location, message) {
-  errors.push(\`- \${location}: \${message}\`);
+  errors.push("- " + location + ": " + message);
 }
 
 function isRecord(value) {
@@ -38,7 +38,7 @@ async function readJson(filePath, label) {
     return JSON.parse(await fs.readFile(filePath, "utf8"));
   } catch (error) {
     const detail = error instanceof Error ? error.message : String(error);
-    reportError(label, \`gagal membaca JSON (\${detail})\`);
+    reportError(label, "gagal membaca JSON (" + detail + ")");
     return null;
   }
 }
@@ -82,7 +82,7 @@ if (!Array.isArray(data)) {
 
       const setId = typeof setData.id === "string" ? setData.id : "";
       const setTitle = typeof setData.title === "string" ? setData.title : setId || "set tanpa judul";
-      const setLocation = \`\${levelName} / \${setId || setTitle}\`;
+      const setLocation = levelName + " / " + (setId || setTitle);
 
       if (!setId) {
         reportError(setLocation, "id set harus berupa string yang tidak kosong");
@@ -100,7 +100,7 @@ if (!Array.isArray(data)) {
       let setQuestionCount = 0;
 
       for (const [sectionId, questions] of Object.entries(setData.sections)) {
-        const sectionLocation = \`\${setLocation} / \${sectionId}\`;
+        const sectionLocation = setLocation + " / " + sectionId;
 
         if (!["vocab", "grammar", "reading", "listening"].includes(sectionId)) {
           reportError(sectionLocation, "nama section tidak dikenal");
@@ -116,7 +116,7 @@ if (!Array.isArray(data)) {
         questions.forEach((question, questionIndex) => {
           totalQuestions += 1;
           setQuestionCount += 1;
-          const questionLocation = \`\${sectionLocation} / soal \${questionIndex + 1}\`;
+          const questionLocation = sectionLocation + " / soal " + (questionIndex + 1);
 
           if (!isRecord(question)) {
             reportError(questionLocation, "data soal harus berupa object");
@@ -141,7 +141,7 @@ if (!Array.isArray(data)) {
 
           options.forEach((option, optionIndex) => {
             if (typeof option !== "string" || !visibleOptionText(option)) {
-              reportError(questionLocation, \`opsi \${optionIndex + 1} kosong atau bukan string\`);
+              reportError(questionLocation, "opsi " + (optionIndex + 1) + " kosong atau bukan string");
             }
           });
 
@@ -155,7 +155,7 @@ if (!Array.isArray(data)) {
             if (seenOptions.has(option)) {
               reportError(
                 questionLocation,
-                \`opsi \${seenOptions.get(option) + 1} dan \${optionIndex + 1} duplikat\`
+                "opsi " + (seenOptions.get(option) + 1) + " dan " + (optionIndex + 1) + " duplikat"
               );
             } else {
               seenOptions.set(option, optionIndex);
@@ -169,7 +169,7 @@ if (!Array.isArray(data)) {
           ) {
             reportError(
               questionLocation,
-              \`answer harus berupa indeks 0 sampai \${optionCount - 1}\`
+              "answer harus berupa indeks 0 sampai " + (optionCount - 1)
             );
           } else {
             answerCountsByOptionLength.get(optionCount)[question.answer] += 1;
@@ -202,7 +202,7 @@ if (!Array.isArray(data)) {
             if (!validOrder) {
               reportError(
                 questionLocation,
-                \`correctOrder harus berupa urutan unik angka 1 sampai \${optionCount}\`
+                "correctOrder harus berupa urutan unik angka 1 sampai " + optionCount
               );
             }
             if (!validStarPosition) {
@@ -231,7 +231,7 @@ if (!Array.isArray(data)) {
             question.responseMode !== undefined &&
             !allowedResponseModes.includes(question.responseMode)
           ) {
-            reportError(questionLocation, \`responseMode tidak dikenal: \${question.responseMode}\`);
+            reportError(questionLocation, "responseMode tidak dikenal: " + question.responseMode);
           }
 
           if (question.spokenOptions !== undefined) {
@@ -269,7 +269,7 @@ if (!Array.isArray(data)) {
         for (const [optionCount, counts] of answerCountsByOptionLength) {
           const spread = Math.max(...counts) - Math.min(...counts);
           const distribution = counts
-            .map((count, index) => \`\${String.fromCharCode(65 + index)}=\${count}\`)
+            .map((count, index) => String.fromCharCode(65 + index) + "=" + count)
             .join(", ");
 
           distributionReports.push({
@@ -284,7 +284,11 @@ if (!Array.isArray(data)) {
           if (spread > 1) {
             reportError(
               sectionLocation,
-              \`persebaran kunci jawaban tidak seimbang untuk \${optionCount} opsi (\${distribution})\`
+              "persebaran kunci jawaban tidak seimbang untuk " +
+                optionCount +
+                " opsi (" +
+                distribution +
+                ")"
             );
           }
         }
@@ -304,12 +308,12 @@ if (!isRecord(migrations)) {
     const setData = setsById.get(setId);
 
     if (!setData) {
-      reportError(\`migrasi / \${setId}\`, "mengarah ke set yang tidak ada di data JLPT");
+      reportError("migrasi / " + setId, "mengarah ke set yang tidak ada di data JLPT");
       continue;
     }
 
     if (!isRecord(sectionMigrations)) {
-      reportError(\`migrasi / \${setId}\`, "data migrasi set harus berupa object");
+      reportError("migrasi / " + setId, "data migrasi set harus berupa object");
       continue;
     }
 
@@ -318,7 +322,7 @@ if (!isRecord(migrations)) {
 
       if (!Array.isArray(questions) || !isRecord(questionMigrations)) {
         reportError(
-          \`migrasi / \${setId} / \${sectionId}\`,
+          "migrasi / " + setId + " / " + sectionId,
           "section migrasi tidak ditemukan atau formatnya tidak valid"
         );
         continue;
@@ -348,7 +352,7 @@ if (!isRecord(migrations)) {
 
         if (!validIndex || !validPermutation) {
           reportError(
-            \`migrasi / \${setId} / \${sectionId} / soal \${questionIndexText}\`,
+            "migrasi / " + setId + " / " + sectionId + " / soal " + questionIndexText,
             "indeks soal atau pemetaan urutan opsi bukan permutasi yang valid"
           );
         }
@@ -368,24 +372,37 @@ for (const [setId, setData] of setsById) {
     (total, questions) => total + (Array.isArray(questions) ? questions.length : 0),
     0
   );
-  console.log(\`✓ \${levelName} / \${setId}: \${questionCount} soal\`);
+  console.log("✓ " + levelName + " / " + setId + ": " + questionCount + " soal");
 }
 
 console.log("");
 console.log("Persebaran jawaban benar:");
 for (const report of distributionReports) {
   console.log(
-    \`  \${report.setId} / \${report.sectionId} / \${report.optionCount} opsi: \${report.distribution}\`
+    "  " +
+      report.setId +
+      " / " +
+      report.sectionId +
+      " / " +
+      report.optionCount +
+      " opsi: " +
+      report.distribution
   );
 }
 
 console.log("");
 console.log(
-  \`Total: \${setsById.size} set, \${totalQuestions} soal, \${totalMigrations} aturan migrasi.\`
+  "Total: " +
+    setsById.size +
+    " set, " +
+    totalQuestions +
+    " soal, " +
+    totalMigrations +
+    " aturan migrasi."
 );
 
 if (errors.length > 0) {
-  console.error(\`\\nDitemukan \${errors.length} masalah:\`);
+  console.error("\nDitemukan " + errors.length + " masalah:");
   for (const error of errors) console.error(error);
   process.exitCode = 1;
 } else {
