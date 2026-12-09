@@ -293,8 +293,8 @@ export default function KanaPractice({
               Latihan {title}
             </h4>
             <p className="mt-1 text-xs leading-5 text-[#A3A099]">
-              Latihan acak tanpa batas dari seluruh karakter Dasar, Tenten,
-              dan Maru.
+              Semua karakter Dasar, Tenten, dan Maru muncul satu kali
+              dalam urutan acak sebelum putaran berikutnya dimulai.
             </p>
           </div>
           <button
