@@ -1,6 +1,6 @@
 
-const fs = require("node:fs");
-const path = require("node:path");
+import fs from "node:fs";
+import path from "node:path";
 
 const sourcePath = path.join("data", "all-stories.json");
 const indexPath = path.join("data", "story-index.json");
