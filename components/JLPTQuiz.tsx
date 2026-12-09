@@ -1116,7 +1116,7 @@ export default function JLPTQuiz({
 
         <button
           onClick={onBack}
-          className="mt-4 text-sm font-bold text-[#A3A099] hover:text-[#EAE6DD]"
+          className="fude-inline-back mt-4 text-sm font-bold text-[#A3A099] hover:text-[#EAE6DD]"
         >
           Kembali ke Daftar Set
         </button>
@@ -1430,7 +1430,7 @@ export default function JLPTQuiz({
               saveProgress(activeSection, currentIndex);
               onBack();
             }}
-            className="p-2 bg-[#262523] rounded-full hover:text-white transition-colors"
+            className="fude-inline-back p-2 bg-[#262523] rounded-full hover:text-white transition-colors"
           >
             <ArrowLeft size={20} />
           </button>
