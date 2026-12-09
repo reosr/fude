@@ -19,10 +19,11 @@ Buka Supabase Dashboard → SQL Editor. Jalankan seluruh isi file berikut secara
 3. `supabase/migrations/20261209000500_fude_analytics_realtime.sql`
 4. `supabase/migrations/20261209000600_fude_analytics_accuracy.sql`
 5. `supabase/migrations/20261209000700_fude_analytics_admin_cleanup.sql`
+6. `supabase/migrations/20261209000800_fude_analytics_acquisition.sql`
 
-Migration kedua menambahkan metrik engagement. Migration ketiga menambahkan grafik realtime per menit. Migration keempat mengecualikan semua akun admin yang sedang login dari pencatatan di seluruh halaman, memperjelas kategori pengunjung baru/kembali, dan menghitung total pengunjung unik serta tampilan halaman untuk seluruh jendela realtime 60 menit. Migration kelima membersihkan data analitik lama milik ID browser admin saat admin membuka Fude, tanpa menghapus data pengunjung lain.
+Migration kedua menambahkan metrik engagement. Migration ketiga menambahkan grafik realtime per menit. Migration keempat mengecualikan semua akun admin yang sedang login dari pencatatan di seluruh halaman, memperjelas kategori pengunjung baru/kembali, dan menghitung total pengunjung unik serta tampilan halaman untuk seluruh jendela realtime 60 menit. Migration kelima membersihkan data analitik lama milik ID browser admin saat admin membuka Fude, tanpa menghapus data pengunjung lain. Migration keenam menambahkan sumber traffic, parameter kampanye yang dibersihkan, dan kategori perangkat.
 
-Migration lama yang sudah dijalankan tidak perlu diulang. Jalankan hanya migration baru yang belum diterapkan. Migration 007 hanya menghapus sesi dan pageview untuk ID browser admin yang sedang digunakan; data ID pengunjung lain tetap dipertahankan.
+Migration lama yang sudah dijalankan tidak perlu diulang. Jalankan hanya migration baru yang belum diterapkan. Migration 007 hanya menghapus sesi dan pageview untuk ID browser admin yang sedang digunakan; data ID pengunjung lain tetap dipertahankan. Migration 008 tidak menghapus atau mengubah data pengunjung lama; sesi lama akan memiliki kategori sumber dan perangkat `unknown` karena informasi tersebut belum pernah direkam.
 
 ## 3. Daftarkan akun Google sebagai admin
 
@@ -54,7 +55,9 @@ Untuk production, setelah perubahan kode dideploy dan migration diterapkan pada 
 - Rata-rata durasi aktif per sesi, halaman per sesi, dan sesi per pengunjung.
 - Jumlah tampilan halaman, halaman terpopuler, dan halaman yang sedang dibuka.
 - Grafik aktivitas harian dan grafik realtime per menit selama 60 menit terakhir. Total realtime menghitung ID browser unik yang memiliki aktivitas/heartbeat dalam jendela tersebut, bukan menjumlahkan hitungan pengunjung pada setiap batang; total tampilan halaman dihitung terpisah.
+- Sumber traffic per sesi: Direct, Search, Social, Referral, dan Campaign. Domain perujuk dicatat sebagai host saja; parameter UTM disaring menjadi label pendek.
+- Jenis perangkat per sesi: Mobile, Tablet, Desktop, atau Unknown. Klasifikasi ini merupakan perkiraan dari informasi browser, bukan identifikasi perangkat yang pasti.
 
-Dashboard memperbarui data melalui Supabase Realtime saat event masuk; polling 15 detik menjadi cadangan. Pengunjung aktif dihitung dari heartbeat 15 detik terakhir dan dianggap tidak aktif setelah 45 detik tanpa heartbeat. Halaman `/admin` dan semua aktivitas dari akun yang terdaftar sebagai admin saat login dikecualikan dari pencatatan oleh fungsi database. ID pengunjung dibuat acak dan disimpan di localStorage per origin/domain; ID sesi disimpan di sessionStorage per tab. Karena itu, browser atau domain berbeda dapat menghasilkan ID pengunjung berbeda. Tracker tidak menyimpan alamat IP, email, query string URL, atau isi aktivitas belajar. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
+Dashboard memperbarui data melalui Supabase Realtime saat event masuk; polling 15 detik menjadi cadangan. Pengunjung aktif dihitung dari heartbeat 15 detik terakhir dan dianggap tidak aktif setelah 45 detik tanpa heartbeat. Halaman `/admin` dan semua aktivitas dari akun yang terdaftar sebagai admin saat login dikecualikan dari pencatatan oleh fungsi database. ID pengunjung dibuat acak dan disimpan di localStorage per origin/domain; ID sesi disimpan di sessionStorage per tab. Karena itu, browser atau domain berbeda dapat menghasilkan ID pengunjung berbeda. Tracker tidak menyimpan alamat IP, email, URL perujuk lengkap, query string URL, user-agent mentah, atau isi aktivitas belajar. Hanya host perujuk, label UTM yang sudah dibersihkan, dan kategori perangkat yang disimpan. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
 
 Data sebelum migration diaktifkan tidak bisa dipulihkan secara retroaktif.
