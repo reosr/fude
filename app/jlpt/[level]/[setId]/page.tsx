@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import JLPTQuiz from "../../../../components/JLPTQuiz";
+import type { JLPTLevelData, JLPTSetData } from "../../../../data/jlpt-types";
 
 export default function JLPTTestPage() {
   const params = useParams();
@@ -11,7 +12,7 @@ export default function JLPTTestPage() {
   const level = params.level as string;
   const setId = params.setId as string;
 
-  const [testSet, setTestSet] = useState<any | null>(null);
+  const [testSet, setTestSet] = useState<JLPTSetData | null>(null);
   const [levelSetIds, setLevelSetIds] = useState<string[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
@@ -26,17 +27,17 @@ export default function JLPTTestPage() {
       setLevelSetIds([]);
 
       try {
-        const module = await import("../../../../data/jlpt.json");
-        const allJlptData = module.default as any[];
+        const jlptModule = await import("../../../../data/jlpt.json");
+        const allJlptData = jlptModule.default as JLPTLevelData[];
 
         const levelData = allJlptData.find(
-          (j: any) =>
+          (j) =>
             String(j.level).toUpperCase() ===
             String(level).toUpperCase()
         );
 
         const selectedSet = levelData?.sets?.find(
-          (s: any) => s.id === setId
+          (s) => s.id === setId
         );
 
         if (!active) return;
@@ -45,8 +46,8 @@ export default function JLPTTestPage() {
 
         setLevelSetIds(
           (levelData?.sets || [])
-            .map((set: any) => set.id)
-            .filter((id: any): id is string => typeof id === "string")
+            .map((set) => set.id)
+            .filter((id): id is string => typeof id === "string")
         );
       } catch (error) {
         console.error("Gagal memuat data ujian JLPT:", error);
