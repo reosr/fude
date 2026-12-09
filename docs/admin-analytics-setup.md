@@ -18,10 +18,11 @@ Buka Supabase Dashboard → SQL Editor. Jalankan seluruh isi file berikut secara
 2. `supabase/migrations/20261209000400_fude_analytics_engagement.sql`
 3. `supabase/migrations/20261209000500_fude_analytics_realtime.sql`
 4. `supabase/migrations/20261209000600_fude_analytics_accuracy.sql`
+5. `supabase/migrations/20261209000700_fude_analytics_admin_cleanup.sql`
 
-Migration kedua menambahkan metrik engagement. Migration ketiga menambahkan grafik realtime per menit. Migration keempat mengecualikan semua akun admin yang sedang login dari pencatatan di seluruh halaman, memperjelas kategori pengunjung baru/kembali, dan menghitung total pengunjung unik serta tampilan halaman untuk seluruh jendela realtime 60 menit.
+Migration kedua menambahkan metrik engagement. Migration ketiga menambahkan grafik realtime per menit. Migration keempat mengecualikan semua akun admin yang sedang login dari pencatatan di seluruh halaman, memperjelas kategori pengunjung baru/kembali, dan menghitung total pengunjung unik serta tampilan halaman untuk seluruh jendela realtime 60 menit. Migration kelima membersihkan data analitik lama milik ID browser admin saat admin membuka Fude, tanpa menghapus data pengunjung lain.
 
-Migration lama yang sudah dijalankan tidak perlu diulang. Setelah migration 006 diterapkan, data lama tidak dihapus; perubahan pengecualian admin berlaku untuk aktivitas baru.
+Migration lama yang sudah dijalankan tidak perlu diulang. Jalankan hanya migration baru yang belum diterapkan. Migration 007 hanya menghapus sesi dan pageview untuk ID browser admin yang sedang digunakan; data ID pengunjung lain tetap dipertahankan.
 
 ## 3. Daftarkan akun Google sebagai admin
 
