@@ -1,5 +1,6 @@
-import Image from "next/image";
 "use client";
+
+import Image from "next/image";
 
 import { getUnlockedVocab, getVocabSourceLabel, type VocabItem } from "../../lib/vocab";
 import { useState, useEffect, useRef } from "react";
