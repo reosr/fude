@@ -312,10 +312,9 @@ export async function POST(request: Request) {
 
     const buckets: Array<{ key: string; limit: number }> = [];
 
-    const forwardedIp =
-      request.headers.get("x-vercel-forwarded-for") ??
-      request.headers.get("x-forwarded-for") ??
-      request.headers.get("x-real-ip");
+    // Vercel overwrites x-forwarded-for at its edge. Do not trust
+    // alternate client-provided IP headers for security-related rate limiting.
+    const forwardedIp = request.headers.get("x-forwarded-for");
     const candidateIp = forwardedIp?.split(",")[0]?.trim();
 
     if (candidateIp && isIP(candidateIp)) {
