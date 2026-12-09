@@ -335,15 +335,11 @@ export default function Home() {
   useEffect(() => {
     if (!isLoaded || viewMode !== "detail" || selectedBab <= 0) return;
 
-    const timeoutId = window.setTimeout(() => {
-      trackFudeAnalyticsEvent({
-        name: "material_opened",
-        category: "bab",
-        key: `bab-${selectedBab}`,
-      });
-    }, 0);
-
-    return () => window.clearTimeout(timeoutId);
+    trackFudeAnalyticsEvent({
+      name: "material_opened",
+      category: "bab",
+      key: `bab-${selectedBab}`,
+    });
   }, [isLoaded, viewMode, selectedBab]);
 
   useEffect(() => {
