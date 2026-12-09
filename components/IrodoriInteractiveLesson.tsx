@@ -104,9 +104,11 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
 
   return (
     <main className="mx-auto max-w-5xl space-y-7 pb-12">
-      <Link href="/irodori/pre-intermediate" className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] hover:border-[#B79ADE]/40">
-        <ArrowLeft size={15} /> Kembali ke Pra-Menengah
-      </Link>
+      <div className="sticky top-0 z-[55] -mx-4 -mt-2 mb-1 bg-[#121110]/90 px-4 py-2 backdrop-blur-md md:-mx-0 md:px-0 md:py-3">
+        <Link href="/irodori/pre-intermediate" aria-label="Kembali ke daftar pelajaran" className="inline-flex min-h-9 items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/90 px-4 py-2 text-xs font-semibold text-[#C7C1B5] shadow-lg shadow-black/20 transition-colors hover:border-[#B79ADE]/40 hover:text-[#F1EBDD]">
+          <ArrowLeft size={15} /> Kembali
+        </Link>
+      </div>
 
       <header className="relative isolate overflow-hidden rounded-[28px] border border-[#80619B]/40 bg-gradient-to-br from-[#392B4D] via-[#1B1917] to-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
         <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[#D9C2F4]/[0.08]">{content.emblem}</div>
@@ -211,7 +213,7 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/[0.07] pt-4"><p className="text-xs text-[#A9A398]">{isCompleted ? "Pelajaran " + number + " selesai." : canDosRated ? "Semua target komunikasi sudah dinilai." : Object.keys(visibleRatings).filter((id) => canDos.some((item) => item.id === id)).length + " dari " + canDos.length + " target dinilai."}</p><button type="button" onClick={finishLesson} disabled={!canComplete || isCompleted} className="rounded-xl bg-[#80619B] px-5 py-2.5 text-xs font-black text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">{isCompleted ? "Pelajaran " + number + " selesai" : "Selesaikan Pelajaran " + number}</button></div>
       </section>
 
-      <div className="flex items-center justify-between gap-3 border-t border-white/[0.07] pt-5"><Link href="/irodori/pre-intermediate" className="inline-flex items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold text-[#A9A398]"><ArrowLeft size={14} /> Daftar pelajaran</Link><span className="text-[10px] font-semibold text-[#817A73]">Pra-Menengah · {number} / 18</span></div>
+      <div className="flex items-center justify-end gap-3 border-t border-white/[0.07] pt-5"><span className="text-[10px] font-semibold text-[#817A73]">Pra-Menengah · {number} / 18</span></div>
     </main>
   );
 }
