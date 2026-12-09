@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   Activity,
+  ArrowRight,
   BarChart3,
   Clock3,
   Eye,
@@ -109,6 +110,26 @@ type PeriodComparison = {
   current_end: string;
   previous_start: string;
   previous_end: string;
+  updated_at: string;
+};
+
+type JourneyTransition = {
+  from_path: string;
+  to_path: string;
+  visits: number;
+  sessions: number;
+};
+
+type JourneyPageMetric = {
+  path: string;
+  sessions: number;
+};
+
+type JourneySummary = {
+  total_sessions: number;
+  transitions: JourneyTransition[];
+  entry_pages: JourneyPageMetric[];
+  exit_pages: JourneyPageMetric[];
   updated_at: string;
 };
 
@@ -310,6 +331,7 @@ export default function AnalyticsDashboard() {
   const [liveStats, setLiveStats] = useState<RealtimeAnalytics | null>(null);
   const [acquisition, setAcquisition] = useState<AcquisitionSummary | null>(null);
   const [comparison, setComparison] = useState<PeriodComparison | null>(null);
+  const [journey, setJourney] = useState<JourneySummary | null>(null);
   const [liveMetric, setLiveMetric] = useState<"visitors" | "page_views">("visitors");
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -319,19 +341,21 @@ export default function AnalyticsDashboard() {
 
   const refresh = useCallback(async () => {
     try {
-      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult] = await Promise.all([
+      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult, journeyResult] = await Promise.all([
         supabase.rpc("fude_admin_analytics_summary", { p_days: days }),
         supabase.rpc("fude_admin_analytics_engagement", { p_days: days }),
         supabase.rpc("fude_admin_analytics_realtime", { p_minutes: 60 }),
         supabase.rpc("fude_admin_analytics_acquisition", { p_days: days }),
         supabase.rpc("fude_admin_analytics_comparison", { p_days: days }),
+        supabase.rpc("fude_admin_analytics_journey", { p_days: days }),
       ]);
       const requestError =
         summaryResult.error ||
         engagementResult.error ||
         liveResult.error ||
         acquisitionResult.error ||
-        comparisonResult.error;
+        comparisonResult.error ||
+        journeyResult.error;
 
       if (requestError) {
         const message = requestError.message || "";
@@ -339,6 +363,8 @@ export default function AnalyticsDashboard() {
           setError("Akun ini belum terdaftar sebagai admin Fude.");
         } else if (message.includes("fude_admin_analytics_comparison")) {
           setError("Perbandingan periode belum aktif. Jalankan migration 20261209000900_fude_analytics_period_comparison.sql di Supabase.");
+        } else if (message.includes("fude_admin_analytics_journey")) {
+          setError("Analitik perjalanan halaman belum aktif. Jalankan migration 20261209001000_fude_analytics_journey.sql di Supabase.");
         } else if (message.includes("fude_admin_analytics_acquisition")) {
           setError("Analitik sumber dan perangkat belum aktif. Jalankan migration 20261209000800_fude_analytics_acquisition.sql di Supabase.");
         } else if (message.includes("fude_admin_analytics_realtime")) {
@@ -357,6 +383,7 @@ export default function AnalyticsDashboard() {
         setLiveStats(liveResult.data as RealtimeAnalytics);
         setAcquisition(acquisitionResult.data as AcquisitionSummary);
         setComparison(comparisonResult.data as PeriodComparison);
+        setJourney(journeyResult.data as JourneySummary);
         setError("");
         setLastUpdated(new Date());
       }
@@ -929,6 +956,100 @@ export default function AnalyticsDashboard() {
                 <p className="text-[10px] leading-5 text-[#94A3B8]">
                   Jenis perangkat diperkirakan dari informasi browser, lalu disimpan sebagai kategori Mobile, Tablet, atau Desktop. User-agent mentah tidak disimpan.
                 </p>
+              </div>
+            </div>
+          </section>
+
+          <section className="grid grid-cols-1 gap-4 xl:grid-cols-[1.35fr_1fr]">
+            <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+              <div className="flex items-start justify-between gap-3">
+                <PanelTitle
+                  eyebrow="USER JOURNEY"
+                  title="Perjalanan antarhalaman"
+                  detail={"Urutan perpindahan halaman dalam " + days + " hari terakhir."}
+                />
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#2DD4BF]/20 bg-[#2DD4BF]/[0.07] text-[#5EEAD4]">
+                  <ArrowRight size={17} />
+                </span>
+              </div>
+              {journey && journey.transitions.length > 0 ? (
+                <div className="mt-5 space-y-3">
+                  {journey.transitions.map((transition, index) => (
+                    <div
+                      key={transition.from_path + "->" + transition.to_path}
+                      className="flex items-center gap-3 rounded-xl border border-[#29384C] bg-[#1B293B] px-3 py-3"
+                    >
+                      <span className="w-5 shrink-0 text-[10px] font-bold tabular-nums text-[#38BDF8]">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <div className="flex min-w-0 flex-1 items-center gap-2">
+                        <span className="min-w-0 flex-1 truncate text-xs font-semibold text-[#E2E8F0]">
+                          {formatPath(transition.from_path)}
+                        </span>
+                        <ArrowRight size={13} className="shrink-0 text-[#7DD3FC]" />
+                        <span className="min-w-0 flex-1 truncate text-xs font-semibold text-[#E2E8F0]">
+                          {formatPath(transition.to_path)}
+                        </span>
+                      </div>
+                      <div className="shrink-0 text-right">
+                        <p className="text-xs font-bold tabular-nums text-[#F1F5F9]">
+                          {formatNumber(transition.sessions)} sesi
+                        </p>
+                        <p className="mt-0.5 text-[10px] tabular-nums text-[#94A3B8]">
+                          {formatNumber(transition.visits)} transisi
+                        </p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="mt-5 rounded-xl border border-dashed border-white/[0.09] p-6 text-center">
+                  <p className="text-xs text-[#B1BECE]">Belum ada perpindahan halaman yang tercatat.</p>
+                  <p className="mt-1 text-[10px] text-[#94A3B8]">Data muncul setelah pengunjung membuka lebih dari satu halaman.</p>
+                </div>
+              )}
+              <p className="mt-4 text-[10px] leading-5 text-[#8193AA]">
+                Sesi dihitung satu kali untuk setiap pasangan halaman. Pengulangan halaman yang sama tidak ditampilkan sebagai perpindahan.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-1">
+              <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+                <PanelTitle eyebrow="ENTRY PAGES" title="Halaman pertama" detail="Halaman pertama yang tercatat dalam sesi." />
+                {journey && journey.entry_pages.length > 0 ? (
+                  <div className="mt-4 space-y-3">
+                    {journey.entry_pages.map((page, index) => (
+                      <div key={page.path} className="flex items-center justify-between gap-3 text-xs">
+                        <span className="flex min-w-0 items-center gap-2 text-[#E2E8F0]">
+                          <span className="w-4 shrink-0 text-[10px] font-bold text-[#38BDF8]">{index + 1}</span>
+                          <span className="truncate">{formatPath(page.path)}</span>
+                        </span>
+                        <span className="shrink-0 font-semibold tabular-nums text-[#B1BECE]">{formatNumber(page.sessions)} sesi</span>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="mt-4 text-xs text-[#94A3B8]">Belum ada data halaman awal.</p>
+                )}
+              </div>
+
+              <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+                <PanelTitle eyebrow="EXIT PAGES" title="Halaman terakhir" detail="Halaman terakhir yang tercatat dalam sesi." />
+                {journey && journey.exit_pages.length > 0 ? (
+                  <div className="mt-4 space-y-3">
+                    {journey.exit_pages.map((page, index) => (
+                      <div key={page.path} className="flex items-center justify-between gap-3 text-xs">
+                        <span className="flex min-w-0 items-center gap-2 text-[#E2E8F0]">
+                          <span className="w-4 shrink-0 text-[10px] font-bold text-[#A78BFA]">{index + 1}</span>
+                          <span className="truncate">{formatPath(page.path)}</span>
+                        </span>
+                        <span className="shrink-0 font-semibold tabular-nums text-[#B1BECE]">{formatNumber(page.sessions)} sesi</span>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="mt-4 text-xs text-[#94A3B8]">Belum ada data halaman akhir.</p>
+                )}
               </div>
             </div>
           </section>
