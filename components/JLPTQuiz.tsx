@@ -15,6 +15,7 @@ import { syncNewCollectionUnlocks } from "../lib/profile-collections";
 import { useState, useEffect } from "react";
 import FudeAudioPlayer from "@/components/FudeAudioPlayer";
 import JapaneseReading from "@/components/JapaneseReading";
+import jlptOptionIndexMigrations from "@/data/jlpt-option-index-migrations.json";
 import {
   ArrowLeft,
   Trophy,
@@ -53,6 +54,10 @@ interface Question {
 
 type SectionId = "vocab" | "grammar" | "reading" | "listening";
 type JLPTSections = Partial<Record<SectionId, Question[]>>;
+type OptionIndexMigration = Partial<Record<SectionId, Record<string, number[]>>>;
+
+const jlptOptionIndexMigrationsBySet = jlptOptionIndexMigrations as unknown as Record<string, OptionIndexMigration>;
+const JLPT_OPTION_ORDER_VERSION = 2;
 
 interface JLPTTestSet {
   id: string;
@@ -88,6 +93,7 @@ interface SavedQuizResult {
   completedOnce?: boolean;
   examDeadlines?: Partial<Record<ExamBlockId, number>>;
   expiredExamBlocks?: ExamBlockId[];
+  answerOrderVersion?: number;
 }
 
 // Jangan tampilkan bacaan otomatis pada soal yang sedang menguji bacaan
@@ -260,7 +266,13 @@ function persistQuizResult(
   result: SavedQuizResult
 ): boolean {
   try {
-    localStorage.setItem(storageKey, JSON.stringify(result));
+    const setId = storageKey.startsWith("jlpt_result_")
+      ? storageKey.slice("jlpt_result_".length)
+      : "";
+    const resultToSave = jlptOptionIndexMigrationsBySet[setId]
+      ? { ...result, answerOrderVersion: JLPT_OPTION_ORDER_VERSION }
+      : result;
+    localStorage.setItem(storageKey, JSON.stringify(resultToSave));
     notifyFudeLocalDataChanged(storageKey);
     return true;
   } catch (error) {
@@ -354,6 +366,7 @@ export default function JLPTQuiz({
   }, [showQuestionSheet]);
 
   const storageKey = `jlpt_result_${testSet.id}`;
+  const setOptionIndexMigrations = jlptOptionIndexMigrationsBySet[testSet.id];
   const isLoaded = loadedStorageKey === storageKey;
   const currentLevel = (level || getJlptLevel(testSet)).toUpperCase();
   const isTimedExam = currentLevel === "N5" || currentLevel === "N4";
@@ -402,6 +415,7 @@ export default function JLPTQuiz({
           isFinished: false,
           isPerfect: false,
           completedOnce,
+          answerOrderVersion: setOptionIndexMigrations ? JLPT_OPTION_ORDER_VERSION : parsed.answerOrderVersion,
         })
       );
     } catch (error) {
@@ -433,10 +447,40 @@ export default function JLPTQuiz({
       try {
         const parsed: SavedQuizResult = JSON.parse(saved);
 
-        const savedAnswers = {
+        let savedAnswers = {
           ...createEmptyAnswers(),
           ...(parsed.answers || {}),
         };
+
+        if (setOptionIndexMigrations && parsed.answerOrderVersion !== JLPT_OPTION_ORDER_VERSION) {
+          const migratedAnswers = { ...savedAnswers };
+
+          for (const section of SECTIONS) {
+            const sectionMigrations = setOptionIndexMigrations[section.id] || {};
+            const sectionAnswers = { ...(migratedAnswers[section.id] || {}) };
+
+            for (const [questionIndexText, oldToNew] of Object.entries(sectionMigrations)) {
+              const questionIndex = Number(questionIndexText);
+              const oldAnswer = sectionAnswers[questionIndex];
+              const newAnswer = Number.isInteger(oldAnswer) ? oldToNew[oldAnswer] : undefined;
+
+              if (Number.isInteger(newAnswer)) {
+                sectionAnswers[questionIndex] = newAnswer;
+              }
+            }
+
+            migratedAnswers[section.id] = sectionAnswers;
+          }
+
+          savedAnswers = migratedAnswers;
+          if (!persistQuizResult(storageKey, {
+            ...parsed,
+            answers: savedAnswers,
+            answerOrderVersion: JLPT_OPTION_ORDER_VERSION,
+          })) {
+            setStorageError("Progres lama belum berhasil disesuaikan. Jawaban tetap dipulihkan di sesi ini.");
+          }
+        }
 
         setExamDeadlines(parsed.examDeadlines || {});
         setExpiredExamBlocks(Array.isArray(parsed.expiredExamBlocks) ? parsed.expiredExamBlocks : []);
