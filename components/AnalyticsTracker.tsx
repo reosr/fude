@@ -188,9 +188,10 @@ export default function AnalyticsTracker() {
     const supabase = supabaseRef.current;
     if (!ids || !acquisition || !supabase) return;
     let lastEventAt = Date.now();
+    let authReady = false;
 
     const send = async (event: AnalyticsEvent, path: string) => {
-      if (!active) return;
+      if (!active || !authReady) return;
 
       const { error } = await supabase.rpc("fude_track_analytics_v2", {
         p_session_id: ids.sessionId,
@@ -235,9 +236,27 @@ export default function AnalyticsTracker() {
       }, 0);
     });
 
-    // The database excludes these routes. Sending one event on /admin lets
-    // it also remove analytics previously recorded by this admin browser ID.
-    void send("pageview", pathname);
+    // Wait until Supabase restores the persisted session before the first
+    // pageview. This prevents an admin's first request from being sent as anon.
+    void supabase.auth.getSession().then(({ error }) => {
+      if (!active || error) {
+        if (error && process.env.NODE_ENV !== "production") {
+          console.debug("Fude analytics menunggu sesi autentikasi:", error.message);
+        }
+        return;
+      }
+
+      authReady = true;
+      // The database excludes admins on every route and removes this browser ID.
+      void send("pageview", pathname);
+    }).catch((reason: unknown) => {
+      if (process.env.NODE_ENV !== "production") {
+        console.debug(
+          "Fude analytics tidak mencatat kunjungan karena sesi belum bisa dipastikan:",
+          reason instanceof Error ? reason.message : "unknown error"
+        );
+      }
+    });
 
     if (isExcludedPath) {
       return () => {
