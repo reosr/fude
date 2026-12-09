@@ -22,7 +22,6 @@
     "wanakana": "^5.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/turbopack": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -30,7 +29,9 @@
     "eslint-config-next": "16.4.5",
     "tailwindcss": "^4",
     "tegaki": "^1.1.0",
-    "typescript": "^5"
+    "typescript": "^5",
+    "@tailwindcss/postcss": "^4",
+    "postcss": "^8"
   },
   "allowScripts": {
     "sharp@0.34.5": true,
