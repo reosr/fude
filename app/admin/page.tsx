@@ -1,9 +1,13 @@
 import { Suspense } from "react";
+import { connection } from "next/server";
 import { notFound, redirect } from "next/navigation";
 import AnalyticsDashboard from "@/components/admin/AnalyticsDashboard";
 import { createClient } from "@/lib/supabase/server";
 
 async function AdminContent() {
+  // Admin authentication is request-specific; do not prerender this route.
+  await connection();
+
   const supabase = await createClient();
   const {
     data: { user },
