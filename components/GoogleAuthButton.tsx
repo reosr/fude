@@ -32,6 +32,13 @@ export default function GoogleAuthButton() {
     }
   };
 
+  const clearNoticeTimer = () => {
+    if (noticeTimerRef.current !== null) {
+      window.clearTimeout(noticeTimerRef.current);
+      noticeTimerRef.current = null;
+    }
+  };
+
   const mountedRef = useRef(false);
 
   const completeLogin = useCallback(async () => {
