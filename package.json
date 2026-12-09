@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build --webpack",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "audit:sentences": "node scripts/audit-sentence-practice.mjs",
@@ -22,16 +22,16 @@
     "wanakana": "^5.3.1"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.5",
+    "postcss": "^8",
     "tailwindcss": "^4",
     "tegaki": "^1.1.0",
-    "typescript": "^5",
-    "@tailwindcss/postcss": "^4",
-    "postcss": "^8"
+    "typescript": "^5"
   },
   "allowScripts": {
     "sharp@0.34.5": true,
