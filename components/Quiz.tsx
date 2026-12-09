@@ -5,6 +5,7 @@ import { useState } from "react";
 import { RotateCcw, X } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { addRubyFromParentheticalReadings, formatGrammarNotation } from "@/lib/japanese-text";
+import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 
 type QuizBankItem = {
   id?: string;
@@ -253,6 +254,11 @@ export default function Quiz({
       setSelectedAnswer(null);
       setIsAnswered(false);
     } else {
+      trackFudeAnalyticsEvent({
+        name: "quiz_completed",
+        category: "bab",
+        key: `bab-${babNumber}`,
+      });
       setIsFinished(true);
     }
   };
