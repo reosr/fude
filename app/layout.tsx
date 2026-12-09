@@ -40,7 +40,7 @@ export default function RootLayout({
   return (
     <html lang="id">
       <body
-        className={`${inter.variable} ${shipporiMincho.variable} font-sans bg-[#121110] text-[#EAE6DD] overflow-x-hidden antialiased`}
+        className={`${inter.variable} font-sans bg-[#121110] text-[#EAE6DD] overflow-x-hidden antialiased`}
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
       >
         <AudioSpeedProvider>
