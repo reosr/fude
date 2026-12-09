@@ -104,7 +104,7 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
 
   return (
     <main className="mx-auto max-w-5xl space-y-7 pb-12">
-      <div className="sticky top-0 z-[55] -mx-4 -mt-2 mb-1 bg-[#121110]/90 px-4 py-2 backdrop-blur-md md:-mx-0 md:px-0 md:py-3">
+      <div className="hidden md:block -mx-4 -mt-2 mb-1 bg-[#121110]/90 px-4 py-2 backdrop-blur-md md:mx-0 md:px-0 md:py-3">
         <Link href="/irodori/pre-intermediate" aria-label="Kembali ke daftar pelajaran" className="inline-flex min-h-9 items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/90 px-4 py-2 text-xs font-semibold text-[#C7C1B5] shadow-lg shadow-black/20 transition-colors hover:border-[#B79ADE]/40 hover:text-[#F1EBDD]">
           <ArrowLeft size={15} /> Kembali
         </Link>
