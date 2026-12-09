@@ -93,24 +93,26 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
       .select("user_id")
       .eq("user_id", userId)
       .maybeSingle()
-      .then(({ data, error }) => {
-        if (!active) return;
+      .then(
+        ({ data, error }) => {
+          if (!active) return;
 
-        setAdminCheck({
-          userId,
-          revision,
-          isAdmin: !error && Boolean(data),
-        });
-      })
-      .catch(() => {
-        if (!active) return;
+          setAdminCheck({
+            userId,
+            revision,
+            isAdmin: !error && Boolean(data),
+          });
+        },
+        () => {
+          if (!active) return;
 
-        setAdminCheck({
-          userId,
-          revision,
-          isAdmin: false,
-        });
-      });
+          setAdminCheck({
+            userId,
+            revision,
+            isAdmin: false,
+          });
+        }
+      );
 
     return () => {
       active = false;
