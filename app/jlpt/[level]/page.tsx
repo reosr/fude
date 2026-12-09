@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
+import type { JLPTLevelData, JLPTQuestionData, JLPTSetData, SavedJLPTResult, JLPTSectionId } from "../../../data/jlpt-types";
 import {
   ArrowLeft,
   PlayCircle,
@@ -19,14 +20,14 @@ interface SetResult {
   completedOnce: boolean;
 }
 
-const SECTIONS = ["vocab", "grammar", "reading", "listening"];
+const SECTIONS: JLPTSectionId[] = ["vocab", "grammar", "reading", "listening"];
 
 export default function JLPTLevelPage() {
   const params = useParams();
   const router = useRouter();
   const level = String(params.level ?? "").toUpperCase();
 
-  const [levelData, setLevelData] = useState<any | null>(null);
+  const [levelData, setLevelData] = useState<JLPTLevelData | null>(null);
   const [isLoading, setIsLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
 
@@ -37,8 +38,6 @@ export default function JLPTLevelPage() {
   useEffect(() => {
     let active = true;
 
-    let refreshResults: (() => void) | null = null;
-
     const loadData = async () => {
       setIsLoading(true);
       setLoadError(false);
@@ -48,11 +47,11 @@ export default function JLPTLevelPage() {
       try {
         // Tetap dynamic import agar JSON JLPT tidak masuk
         // ke initial load halaman yang tidak membutuhkannya.
-        const module = await import("../../../data/jlpt.json");
-        const allJlptData = module.default as any[];
+        const jlptModule = await import("../../../data/jlpt.json");
+        const allJlptData = jlptModule.default as JLPTLevelData[];
 
         const data = allJlptData.find(
-          (item: any) =>
+          (item) =>
             String(item.level).toUpperCase() === level
         );
 
@@ -76,7 +75,7 @@ export default function JLPTLevelPage() {
             if (!saved) return;
 
             try {
-              const parsed = JSON.parse(saved);
+              const parsed = JSON.parse(saved) as SavedJLPTResult;
               const answers = parsed.answers || {};
 
               let correct = 0;
@@ -97,7 +96,7 @@ export default function JLPTLevelPage() {
                 total += questions.length;
 
                 questions.forEach(
-                  (question: any, index: number) => {
+                  (question: JLPTQuestionData, index: number) => {
                     if (
                       sectionAnswers[index] === question.answer
                     ) {
@@ -119,7 +118,7 @@ export default function JLPTLevelPage() {
                   const sectionAnswers = answers[section] || {};
 
                   return questions.every(
-                    (_question: any, index: number) => {
+                    (_question: JLPTQuestionData, index: number) => {
                       const selectedAnswer = sectionAnswers[index];
                       const optionCount =
                         questions[index]?.options?.length || 0;
@@ -164,9 +163,7 @@ export default function JLPTLevelPage() {
           }
         };
 
-        refreshResults = updateResults;
-
-        updateResults();
+                updateResults();
 
         // Refresh status ketika kembali dari halaman ujian
         // atau ketika hasil berubah di tab browser lain.
@@ -259,14 +256,14 @@ export default function JLPTLevelPage() {
     );
   }
 
-  const sets = levelData.sets || [];
+  const sets = levelData.sets ?? [];
 
   const completedCount = sets.filter(
-    (set: any) => results[set.id]?.completedOnce
+    (set: JLPTSetData) => results[set.id]?.completedOnce
   ).length;
 
   const perfectCount = sets.filter(
-    (set: any) => results[set.id]?.isPerfect
+    (set: JLPTSetData) => results[set.id]?.isPerfect
   ).length;
 
   return (
@@ -336,7 +333,7 @@ export default function JLPTLevelPage() {
       {/* List Set Ujian */}
       <div className="space-y-4">
         {sets.length > 0 ? (
-          sets.map((set: any, index: number) => {
+          sets.map((set, index: number) => {
             const result = results[set.id];
 
             const hasAnswers = result?.hasAnswers ?? false;
