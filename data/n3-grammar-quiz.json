@@ -1650,16 +1650,16 @@
       {
         "id": "b58-g7",
         "type": "grammar",
-        "question": "Pilih pola yang menegaskan bahwa pengalaman langsunglah yang membuat seseorang memahami.",
-        "sentence": "<ruby>自分<rt>じぶん</rt></ruby>で<ruby>使っ<rt>つかっ</rt></ruby>（ ___ ）、この<ruby>道具<rt>どうぐ</rt></ruby>の<ruby>便利さ<rt>べんりさ</rt></ruby>が<ruby>分かる<rt>わかる</rt></ruby>。",
-        "answer": "てこそ",
+        "question": "Pilih partikel yang menekankan bahwa 'tahun ini' adalah kesempatan yang sungguh-sungguh diharapkan.",
+        "sentence": "<ruby>今年<rt>ことし</rt></ruby>（ ___ ）JLPT N3に<ruby>合格<rt>ごうかく</rt></ruby>したいです。",
+        "answer": "こそ",
         "options": [
-          "てこそ",
-          "たばかり",
-          "ながら",
-          "ように"
+          "こそ",
+          "しか",
+          "まで",
+          "ほど"
         ],
-        "explanation": "てこそ menegaskan bahwa hasil atau pemahaman baru dapat dicapai melalui tindakan tersebut."
+        "explanation": "こそ menekankan unsur sebelumnya. <ruby>今年<rt>ことし</rt></ruby>こそ berarti 'tahun ini benar-benar ingin／harus'; partikel ini memberi penekanan pada waktu yang disebutkan."
       },
       {
         "id": "b58-g9",
