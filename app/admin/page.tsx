@@ -1,10 +1,9 @@
+import { Suspense } from "react";
 import { notFound, redirect } from "next/navigation";
 import AnalyticsDashboard from "@/components/admin/AnalyticsDashboard";
 import { createClient } from "@/lib/supabase/server";
 
-export const dynamic = "force-dynamic";
-
-export default async function AdminPage() {
+async function AdminContent() {
   const supabase = await createClient();
   const {
     data: { user },
@@ -26,4 +25,18 @@ export default async function AdminPage() {
   }
 
   return <AnalyticsDashboard />;
+}
+
+export default function AdminPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="mx-auto max-w-6xl rounded-2xl border border-[#37332D] bg-[#1D1B19] p-8 text-center text-sm text-[#A3A099]">
+          Memeriksa akses admin...
+        </div>
+      }
+    >
+      <AdminContent />
+    </Suspense>
+  );
 }

@@ -112,32 +112,30 @@ export default function AnalyticsDashboard() {
   const [error, setError] = useState("");
   const [lastUpdated, setLastUpdated] = useState<Date | null>(null);
 
-  const refresh = useCallback(async (silent = false) => {
-    if (silent) {
-      setRefreshing(true);
-    } else {
-      setLoading(true);
-    }
-
-    const { data, error: requestError } = await supabase.rpc(
-      "fude_admin_analytics_summary",
-      { p_days: days }
-    );
-
-    if (requestError) {
-      setError(
-        requestError.message.includes("ADMIN_REQUIRED")
-          ? "Akun ini belum terdaftar sebagai admin Fude."
-          : "Data analitik belum bisa dimuat. Pastikan migration Supabase sudah dijalankan."
+  const refresh = useCallback(async () => {
+    try {
+      const { data, error: requestError } = await supabase.rpc(
+        "fude_admin_analytics_summary",
+        { p_days: days }
       );
-    } else {
-      setSummary(data as AnalyticsSummary);
-      setError("");
-      setLastUpdated(new Date());
-    }
 
-    setLoading(false);
-    setRefreshing(false);
+      if (requestError) {
+        setError(
+          requestError.message.includes("ADMIN_REQUIRED")
+            ? "Akun ini belum terdaftar sebagai admin Fude."
+            : "Data analitik belum bisa dimuat. Pastikan migration Supabase sudah dijalankan."
+        );
+      } else {
+        setSummary(data as AnalyticsSummary);
+        setError("");
+        setLastUpdated(new Date());
+      }
+    } catch {
+      setError("Koneksi analitik terputus. Periksa jaringan lalu coba lagi.");
+    } finally {
+      setLoading(false);
+      setRefreshing(false);
+    }
   }, [days, supabase]);
 
   useEffect(() => {
@@ -153,7 +151,7 @@ export default function AnalyticsDashboard() {
           table: "fude_analytics_sessions",
         },
         () => {
-          void refresh(true);
+          void refresh();
         }
       )
       .on(
@@ -164,14 +162,14 @@ export default function AnalyticsDashboard() {
           table: "fude_analytics_pageviews",
         },
         () => {
-          void refresh(true);
+          void refresh();
         }
       )
       .subscribe();
 
     // Realtime is primary; polling is a lightweight fallback for reconnects.
     const fallback = window.setInterval(() => {
-      void refresh(true);
+      void refresh();
     }, 15000);
 
     return () => {
@@ -220,7 +218,10 @@ export default function AnalyticsDashboard() {
           </div>
           <button
             type="button"
-            onClick={() => void refresh(true)}
+            onClick={() => {
+              setRefreshing(true);
+              void refresh();
+            }}
             disabled={refreshing}
             aria-label="Perbarui analitik"
             className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#37332D] bg-[#1D1B19] text-[#D6AD4F] transition hover:bg-[#292622] disabled:opacity-50"
