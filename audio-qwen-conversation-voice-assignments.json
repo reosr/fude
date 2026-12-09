@@ -3596,54 +3596,64 @@
     "story:data/story-details/n3-ke-polisi.json": {
       "teen_female": "teen_female_a",
       "teen_male": "teen_male_c",
-      "elderly_male": "elderly_male_c"
+      "elderly_male": "elderly_male_c",
+      "default": "fude_default_female"
     },
     "story:data/story-details/n3-pindah-rumah.json": {
       "teen_female": "teen_female_c",
       "child_female": "child_female_b",
       "adult_female": "adult_female_a",
-      "adult_male": "adult_male_a"
+      "adult_male": "adult_male_a",
+      "default": "fude_default_female"
     },
     "story:data/story-details/n4-apotek.json": {
       "teen_female": "teen_female_a",
       "adult_female": "adult_female_b",
-      "adult_male": "adult_male_b"
+      "adult_male": "adult_male_b",
+      "default": "fude_default_female"
     },
     "story:data/story-details/n4-densha.json": {
       "teen_female": "teen_female_c",
       "adult_female": "adult_female_a",
       "teen_male": "teen_male_b",
-      "adult_male": "adult_male_c"
+      "adult_male": "adult_male_c",
+      "default": "fude_default_female"
     },
     "story:data/story-details/n4-gomi.json": {
       "teen_female": "teen_female_b",
       "teen_male": "teen_male_c",
-      "adult_female": "adult_female_b"
+      "adult_female": "adult_female_b",
+      "default": "fude_default_female"
     },
     "story:data/story-details/n4-pekerjaan.json": {
       "teen_female": "teen_female_c",
       "teen_male": "teen_male_b",
-      "adult_male": "adult_male_b"
+      "adult_male": "adult_male_b",
+      "default": "fude_default_female"
     },
     "story:data/story-details/n4-perpustakaan.json": {
       "teen_female": "teen_female_b",
       "teen_male": "teen_male_c",
-      "adult_female": "adult_female_a"
+      "adult_female": "adult_female_a",
+      "default": "fude_default_female"
     },
     "story:data/story-details/n4-vending-machine.json": {
       "teen_female": "teen_female_a",
       "adult_female": "adult_female_b",
-      "teen_male": "teen_male_b"
+      "teen_male": "teen_male_b",
+      "default": "fude_default_female"
     },
     "story:data/story-details/n5-ichiba.json": {
       "teen_female": "teen_female_b",
       "teen_male": "teen_male_a",
-      "elderly_male": "elderly_male_b"
+      "elderly_male": "elderly_male_b",
+      "default": "fude_default_female"
     },
     "story:data/story-details/n5-konbini.json": {
       "teen_female": "teen_female_a",
       "teen_male": "teen_male_b",
-      "adult_male": "adult_male_a"
+      "adult_male": "adult_male_a",
+      "default": "fude_default_female"
     },
     "audio/vocab/〜あとで": {
       "teen_female": "teen_female_c"
@@ -15476,7 +15486,7 @@
       "teen_female": "teen_female_c"
     },
     "stories:audio/n3-ke-polisi-1.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n3-ke-polisi-10.mp3": {
       "teen_male": "teen_male_c"
@@ -15536,7 +15546,7 @@
       "elderly_male": "elderly_male_c"
     },
     "stories:audio/n3-ke-polisi-28.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n3-ke-polisi-3.mp3": {
       "elderly_male": "elderly_male_c"
@@ -15560,7 +15570,7 @@
       "elderly_male": "elderly_male_c"
     },
     "stories:audio/n3-pindah-rumah-1.mp3": {
-      "teen_female": "teen_female_c"
+      "default": "fude_default_female"
     },
     "stories:audio/n3-pindah-rumah-10.mp3": {
       "child_female": "child_female_b"
@@ -15599,7 +15609,7 @@
       "adult_male": "adult_male_a"
     },
     "stories:audio/n3-pindah-rumah-21.mp3": {
-      "teen_female": "teen_female_c"
+      "default": "fude_default_female"
     },
     "stories:audio/n3-pindah-rumah-22.mp3": {
       "adult_female": "adult_female_a"
@@ -15611,7 +15621,7 @@
       "child_female": "child_female_b"
     },
     "stories:audio/n3-pindah-rumah-25.mp3": {
-      "teen_female": "teen_female_c"
+      "default": "fude_default_female"
     },
     "stories:audio/n3-pindah-rumah-3.mp3": {
       "adult_male": "adult_male_a"
@@ -15635,7 +15645,7 @@
       "adult_male": "adult_male_a"
     },
     "stories:audio/n4-apotek-1.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-apotek-10.mp3": {
       "adult_female": "adult_female_b"
@@ -15665,7 +15675,7 @@
       "adult_female": "adult_female_b"
     },
     "stories:audio/n4-apotek-19.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-apotek-2.mp3": {
       "adult_female": "adult_female_b"
@@ -15692,7 +15702,7 @@
       "adult_male": "adult_male_b"
     },
     "stories:audio/n4-densha-1.mp3": {
-      "teen_female": "teen_female_c"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-densha-10.mp3": {
       "adult_female": "adult_female_a"
@@ -15716,7 +15726,7 @@
       "adult_female": "adult_female_a"
     },
     "stories:audio/n4-densha-17.mp3": {
-      "teen_female": "teen_female_c"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-densha-18.mp3": {
       "teen_male": "teen_male_b"
@@ -15734,7 +15744,7 @@
       "adult_female": "adult_female_a"
     },
     "stories:audio/n4-densha-22.mp3": {
-      "teen_female": "teen_female_c"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-densha-23.mp3": {
       "teen_male": "teen_male_b"
@@ -15758,13 +15768,13 @@
       "adult_male": "adult_male_c"
     },
     "stories:audio/n4-densha-8.mp3": {
-      "teen_female": "teen_female_c"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-densha-9.mp3": {
       "teen_male": "teen_male_b"
     },
     "stories:audio/n4-gomi-1.mp3": {
-      "teen_female": "teen_female_b"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-gomi-10.mp3": {
       "teen_male": "teen_male_c"
@@ -15803,7 +15813,7 @@
       "teen_male": "teen_male_c"
     },
     "stories:audio/n4-gomi-21.mp3": {
-      "teen_female": "teen_female_b"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-gomi-3.mp3": {
       "adult_female": "adult_female_b"
@@ -15827,7 +15837,7 @@
       "adult_female": "adult_female_b"
     },
     "stories:audio/n4-pekerjaan-1.mp3": {
-      "teen_female": "teen_female_c"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-pekerjaan-10.mp3": {
       "teen_male": "teen_male_b"
@@ -15857,7 +15867,7 @@
       "teen_male": "teen_male_b"
     },
     "stories:audio/n4-pekerjaan-19.mp3": {
-      "teen_female": "teen_female_c"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-pekerjaan-2.mp3": {
       "teen_male": "teen_male_b"
@@ -15884,7 +15894,7 @@
       "adult_male": "adult_male_b"
     },
     "stories:audio/n4-perpustakaan-1.mp3": {
-      "teen_female": "teen_female_b"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-perpustakaan-10.mp3": {
       "teen_male": "teen_male_c"
@@ -15914,7 +15924,7 @@
       "teen_male": "teen_male_c"
     },
     "stories:audio/n4-perpustakaan-19.mp3": {
-      "teen_female": "teen_female_b"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-perpustakaan-2.mp3": {
       "teen_male": "teen_male_c"
@@ -15941,7 +15951,7 @@
       "adult_female": "adult_female_a"
     },
     "stories:audio/n4-vending-machine-1.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-vending-machine-10.mp3": {
       "adult_female": "adult_female_b"
@@ -15956,7 +15966,7 @@
       "teen_male": "teen_male_b"
     },
     "stories:audio/n4-vending-machine-14.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-vending-machine-15.mp3": {
       "teen_male": "teen_male_b"
@@ -15965,7 +15975,7 @@
       "adult_female": "adult_female_b"
     },
     "stories:audio/n4-vending-machine-17.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-vending-machine-18.mp3": {
       "teen_male": "teen_male_b"
@@ -15980,7 +15990,7 @@
       "teen_male": "teen_male_b"
     },
     "stories:audio/n4-vending-machine-21.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n4-vending-machine-3.mp3": {
       "adult_female": "adult_female_b"
@@ -16004,7 +16014,7 @@
       "teen_male": "teen_male_b"
     },
     "stories:audio/n5-ichiba-1.mp3": {
-      "teen_female": "teen_female_b"
+      "default": "fude_default_female"
     },
     "stories:audio/n5-ichiba-10.mp3": {
       "teen_male": "teen_male_a"
@@ -16013,7 +16023,7 @@
       "elderly_male": "elderly_male_b"
     },
     "stories:audio/n5-ichiba-12.mp3": {
-      "teen_female": "teen_female_b"
+      "default": "fude_default_female"
     },
     "stories:audio/n5-ichiba-2.mp3": {
       "teen_male": "teen_male_a"
@@ -16040,7 +16050,7 @@
       "elderly_male": "elderly_male_b"
     },
     "stories:audio/n5-konbini-1.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n5-konbini-10.mp3": {
       "teen_male": "teen_male_b"
@@ -16049,7 +16059,7 @@
       "adult_male": "adult_male_a"
     },
     "stories:audio/n5-konbini-12.mp3": {
-      "teen_female": "teen_female_a"
+      "default": "fude_default_female"
     },
     "stories:audio/n5-konbini-2.mp3": {
       "teen_male": "teen_male_b"
