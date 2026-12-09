@@ -37,7 +37,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
 DEFAULT_MANIFEST = ROOT / "audio-manifest.json"
-DEFAULT_CONFIG = ROOT / "scripts" / "audio" / "voice-presets-qwen.json"
+DEFAULT_CONFIG = ROOT / "scripts" / "audio" / "voice-presets-qwen-conversation.json"
 DEFAULT_STATE = ROOT / "audio-generation-state-qwen.json"
 DEFAULT_REPORT = ROOT / "audio-generation-report-qwen.json"
 DEFAULT_API_URL = "http://127.0.0.1:8765"
