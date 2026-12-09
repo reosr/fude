@@ -16,6 +16,7 @@ import verbTypeData from "../../data/kamus-kerja.json";
 import practicalVocabData from "@/data/practical-vocab.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
 import { buildVerbTypeMap, getVerbType, typeBadgeClass } from "../../components/verbType";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -105,6 +106,7 @@ function ScaleToFit({ children, className = "" }: { children: ReactNode; classNa
 }
 
 export default function Flashcard() {
+  const { isAdmin } = useAdminAccess();
   const [deck, setDeck] = useState<(VocabItem & { uid: string })[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
@@ -144,8 +146,9 @@ useEffect(() => {
         setSourceFilter(getActiveVocabularyTrack());
       }
 
-      const allVocab = await getUnlockedVocab(getProgress(), {
+      const allVocab = await getUnlockedVocab(isAdmin ? 50 : getProgress(), {
         practicalCategoryId: practicalCategory?.id,
+        includeLocked: isAdmin,
       });
 
       if (!active) return;
@@ -199,7 +202,7 @@ useEffect(() => {
   return () => {
     active = false;
   };
-}, []);
+}, [isAdmin]);
 
 
   useEffect(() => {
