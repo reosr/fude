@@ -86,7 +86,7 @@ export default function JLPTTestPage() {
 
         <button
           onClick={() => router.push(`/jlpt/${level}`)}
-          className="text-[#C93438] hover:underline"
+          className="fude-inline-back text-[#C93438] hover:underline"
         >
           Kembali ke Daftar Set
         </button>
@@ -103,7 +103,7 @@ export default function JLPTTestPage() {
 
         <button
           onClick={() => router.push(`/jlpt/${level}`)}
-          className="text-[#C93438] hover:underline"
+          className="fude-inline-back text-[#C93438] hover:underline"
         >
           Kembali ke Daftar Set
         </button>
