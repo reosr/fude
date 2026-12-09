@@ -168,6 +168,33 @@ type MaterialPerformance = {
   updated_at: string;
 };
 
+type RetentionMeasure = {
+  eligible_visitors: number | null;
+  retained_visitors: number | null;
+  rate: number | null;
+};
+
+type RetentionCohort = {
+  date: string;
+  cohort_size: number;
+  day_1: RetentionMeasure;
+  day_7: RetentionMeasure;
+  day_30: RetentionMeasure;
+};
+
+type RetentionSummary = {
+  days: number;
+  cohort_start: string;
+  cohort_end: string;
+  cohort_count: number;
+  cohort_visitors: number;
+  day_1: RetentionMeasure;
+  day_7: RetentionMeasure;
+  day_30: RetentionMeasure;
+  cohorts: RetentionCohort[];
+  updated_at: string;
+};
+
 const RANGES = [7, 30, 90] as const;
 type ChartMetric = "visitors" | "sessions" | "page_views";
 const CHART_OPTIONS: { key: ChartMetric; label: string; color: string }[] = [
@@ -369,6 +396,7 @@ export default function AnalyticsDashboard() {
   const [journey, setJourney] = useState<JourneySummary | null>(null);
   const [funnel, setFunnel] = useState<UsageFunnel | null>(null);
   const [materials, setMaterials] = useState<MaterialPerformance | null>(null);
+  const [retention, setRetention] = useState<RetentionSummary | null>(null);
   const [liveMetric, setLiveMetric] = useState<"visitors" | "page_views">("visitors");
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -382,7 +410,7 @@ export default function AnalyticsDashboard() {
 
   const refresh = useCallback(async () => {
     try {
-      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult, journeyResult, funnelResult, materialsResult] = await Promise.all([
+      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult, journeyResult, funnelResult, materialsResult, retentionResult] = await Promise.all([
         supabase.rpc("fude_admin_analytics_summary", { p_days: days }),
         supabase.rpc("fude_admin_analytics_engagement", { p_days: days }),
         supabase.rpc("fude_admin_analytics_realtime", { p_minutes: 60 }),
@@ -391,6 +419,7 @@ export default function AnalyticsDashboard() {
         supabase.rpc("fude_admin_analytics_journey", { p_days: days }),
         supabase.rpc("fude_admin_analytics_funnel", { p_days: days }),
         supabase.rpc("fude_admin_analytics_materials", { p_days: days }),
+        supabase.rpc("fude_admin_analytics_retention", { p_days: days }),
       ]);
       const requestError =
         summaryResult.error ||
@@ -433,11 +462,15 @@ export default function AnalyticsDashboard() {
         const materialsData = materialsResult.data as MaterialPerformance | null;
         const materialsSchemaReady =
           !materialsResult.error && Array.isArray(materialsData?.materials);
+        const retentionData = retentionResult.data as RetentionSummary | null;
+        const retentionSchemaReady =
+          !retentionResult.error && Array.isArray(retentionData?.cohorts);
 
         setComparison(comparisonResult.data as PeriodComparison);
         setJourney(journeySchemaReady ? journeyData : null);
         setFunnel(funnelSchemaReady ? funnelData : null);
         setMaterials(materialsSchemaReady ? materialsData : null);
+        setRetention(retentionSchemaReady ? retentionData : null);
         setError(
           !journeySchemaReady
             ? "Analitik perjalanan perlu diperbarui. Jalankan migration 20261209001200_fude_analytics_journey_accuracy.sql di Supabase."
@@ -445,7 +478,9 @@ export default function AnalyticsDashboard() {
               ? "Funnel penggunaan belum aktif. Jalankan migration 20261209001300_fude_analytics_funnel.sql di Supabase."
               : !materialsSchemaReady
                 ? "Performa materi belum aktif. Jalankan migration 20261210001500_fude_analytics_material_performance.sql di Supabase."
-                : ""
+                : !retentionSchemaReady
+                  ? "Retensi pengunjung belum aktif. Jalankan migration 20261210001700_fude_analytics_retention.sql di Supabase."
+                  : ""
         );
         setLastUpdated(new Date());
       }
@@ -715,6 +750,96 @@ export default function AnalyticsDashboard() {
             <MetricCard label="HALAMAN / SESI" value={formatDecimal(engagement?.average_pages_per_session ?? 0)} detail="Rata-rata halaman yang dibuka" icon={MousePointerClick} accent="blue" />
             <MetricCard label="SESI / PENGUNJUNG" value={formatDecimal(engagement?.sessions_per_visitor ?? 0)} detail="Rata-rata kunjungan per ID" icon={Repeat} accent="gold" />
             <MetricCard label="PENGUNJUNG KEMBALI" value={formatNumber(returningVisitors)} detail={formatDecimal(returningPercent) + "% dari pengunjung periode ini"} icon={Zap} accent="green" />
+          </section>
+
+          <section className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <PanelTitle
+                eyebrow="USER RETENTION"
+                title="Retensi pengunjung"
+                detail="Persentase pengunjung yang kembali tepat pada hari ke-1, ke-7, dan ke-30 sejak pertama kali tercatat."
+              />
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#38BDF8]/20 bg-[#38BDF8]/[0.07] text-[#7DD3FC]">
+                <Repeat size={17} />
+              </span>
+            </div>
+
+            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+              {([
+                { key: "day_1", label: "RETENSI HARI KE-1", description: "Kembali pada hari berikutnya" },
+                { key: "day_7", label: "RETENSI HARI KE-7", description: "Kembali tujuh hari setelah kunjungan pertama" },
+                { key: "day_30", label: "RETENSI HARI KE-30", description: "Kembali tiga puluh hari setelah kunjungan pertama" },
+              ] as const).map((item) => {
+                const measure = retention?.[item.key];
+                const hasEligible = (measure?.eligible_visitors ?? 0) > 0;
+
+                return (
+                  <MetricCard
+                    key={item.key}
+                    label={item.label}
+                    value={typeof measure?.rate === "number" ? formatDecimal(measure.rate) + "%" : "—"}
+                    detail={
+                      hasEligible
+                        ? formatNumber(measure?.retained_visitors ?? 0) +
+                          " dari " +
+                          formatNumber(measure?.eligible_visitors ?? 0) +
+                          " pengunjung"
+                        : "Belum cukup data untuk dihitung"
+                    }
+                    icon={Repeat}
+                    accent="blue"
+                  />
+                );
+              })}
+            </div>
+
+            <div className="mt-5">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <p className="text-xs font-bold text-[#E2E8F0]">Cohort harian terbaru</p>
+                <span className="text-[10px] text-[#8193AA]">Maksimal 14 hari · zona Jakarta</span>
+              </div>
+
+              {retention && retention.cohorts.length > 0 ? (
+                <div className="overflow-x-auto rounded-xl border border-[#29384C]">
+                  <table className="w-full min-w-[560px] text-left text-xs">
+                    <thead className="bg-[#1B293B] text-[10px] uppercase tracking-[0.1em] text-[#94A3B8]">
+                      <tr>
+                        <th className="px-3 py-3 font-semibold">Tanggal cohort</th>
+                        <th className="px-3 py-3 text-right font-semibold">Pengunjung</th>
+                        <th className="px-3 py-3 text-right font-semibold">Hari 1</th>
+                        <th className="px-3 py-3 text-right font-semibold">Hari 7</th>
+                        <th className="px-3 py-3 text-right font-semibold">Hari 30</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-white/[0.06]">
+                      {retention.cohorts.map((cohort) => (
+                        <tr key={cohort.date} className="text-[#CBD5E1]">
+                          <td className="whitespace-nowrap px-3 py-3 tabular-nums">{cohort.date}</td>
+                          <td className="px-3 py-3 text-right tabular-nums">{formatNumber(cohort.cohort_size)}</td>
+                          <td className="px-3 py-3 text-right tabular-nums">
+                            {typeof cohort.day_1.rate === "number" ? formatDecimal(cohort.day_1.rate) + "%" : "—"}
+                          </td>
+                          <td className="px-3 py-3 text-right tabular-nums">
+                            {typeof cohort.day_7.rate === "number" ? formatDecimal(cohort.day_7.rate) + "%" : "—"}
+                          </td>
+                          <td className="px-3 py-3 text-right tabular-nums">
+                            {typeof cohort.day_30.rate === "number" ? formatDecimal(cohort.day_30.rate) + "%" : "—"}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              ) : (
+                <div className="rounded-xl border border-dashed border-white/[0.09] p-5 text-center">
+                  <p className="text-xs text-[#B1BECE]">Belum ada cohort produksi yang tercatat.</p>
+                </div>
+              )}
+            </div>
+
+            <p className="mt-4 text-[10px] leading-5 text-[#8193AA]">
+              Aktif berarti membuka minimal satu halaman pada tanggal tersebut. Cohort yang belum melewati hari target tidak masuk perhitungan. ID pengunjung berasal dari browser/perangkat, tidak digabung lintas perangkat. Data sebelum tracking produksi aktif tidak dihitung.
+            </p>
           </section>
 
           <section className="space-y-3">
