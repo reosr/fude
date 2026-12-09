@@ -513,7 +513,7 @@ export default function Home() {
           </button>
           <div className="pointer-events-auto inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
             <BookOpen size={13} className="text-[#B8860B]" />
-            <span>{isKanaBab ? babData.title : `Bab ${babData?.chapterNumber ?? selectedBab}`}<span className="px-1 text-[#625E58]">/</span>{babData?.level}</span>
+            <span>{isKanaBab ? (babData?.title ?? "Materi Dasar") : `Bab ${babData?.chapterNumber ?? selectedBab}`}<span className="px-1 text-[#625E58]">/</span>{babData?.level}</span>
           </div>
         </div>
       </div>
@@ -850,7 +850,7 @@ export default function Home() {
                     <div className="space-y-2">
                       {g.examples.map((ex, j) => (
                         <div key={j} className="rounded-lg border border-[#33312E]/70 bg-[#1A1917] p-3">
-                          <JapaneseReading html={ex.kanji} translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id) }} />} contentClassName="font-mincho text-base leading-[2.4] text-[#EAE6DD] [&_rt]:text-[0.5em]" kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 border-t border-[#33312E]/50 pt-2 text-xs leading-5 text-[#A3A099]" allowIndexFallback />
+                          <JapaneseReading html={ex.kanji} translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id ?? ex.translation ?? "") }} />} contentClassName="font-mincho text-base leading-[2.4] text-[#EAE6DD] [&_rt]:text-[0.5em]" kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 border-t border-[#33312E]/50 pt-2 text-xs leading-5 text-[#A3A099]" allowIndexFallback />
                         </div>
                       ))}
                     </div>
@@ -908,7 +908,7 @@ export default function Home() {
                       <div key={index} className="bg-[#121110]/50 rounded-lg p-4 text-sm border border-[#33312E]/50">
                         <JapaneseReading
                           html={ex.kanji}
-                          translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id) }} />}
+                          translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id ?? ex.translation ?? "") }} />}
                           contentClassName="text-[#EAE6DD] text-lg md:text-2xl font-mincho leading-[2.8] pt-2 tracking-wide mb-1 [&_rt]:text-[0.5em]"
                           kanaClassName="mt-2 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
                           romajiClassName="mt-1 text-sm md:text-base italic tracking-wide text-[#B8860B]"
