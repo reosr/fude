@@ -134,6 +134,20 @@ type JourneySummary = {
   updated_at: string;
 };
 
+type UsageFunnel = {
+  visitors: number;
+  sessions: number;
+  logged_in_visitors: number;
+  new_accounts: number;
+  learning_visitors: number;
+  quiz_visitors: number;
+  quiz_completions: number;
+  bab_quiz_completions: number;
+  jlpt_quiz_completions: number;
+  returning_visitors: number;
+  updated_at: string;
+};
+
 const RANGES = [7, 30, 90] as const;
 type ChartMetric = "visitors" | "sessions" | "page_views";
 const CHART_OPTIONS: { key: ChartMetric; label: string; color: string }[] = [
@@ -333,6 +347,7 @@ export default function AnalyticsDashboard() {
   const [acquisition, setAcquisition] = useState<AcquisitionSummary | null>(null);
   const [comparison, setComparison] = useState<PeriodComparison | null>(null);
   const [journey, setJourney] = useState<JourneySummary | null>(null);
+  const [funnel, setFunnel] = useState<UsageFunnel | null>(null);
   const [liveMetric, setLiveMetric] = useState<"visitors" | "page_views">("visitors");
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -346,13 +361,14 @@ export default function AnalyticsDashboard() {
 
   const refresh = useCallback(async () => {
     try {
-      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult, journeyResult] = await Promise.all([
+      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult, journeyResult, funnelResult] = await Promise.all([
         supabase.rpc("fude_admin_analytics_summary", { p_days: days }),
         supabase.rpc("fude_admin_analytics_engagement", { p_days: days }),
         supabase.rpc("fude_admin_analytics_realtime", { p_minutes: 60 }),
         supabase.rpc("fude_admin_analytics_acquisition", { p_days: days }),
         supabase.rpc("fude_admin_analytics_comparison", { p_days: days }),
         supabase.rpc("fude_admin_analytics_journey", { p_days: days }),
+        supabase.rpc("fude_admin_analytics_funnel", { p_days: days }),
       ]);
       const requestError =
         summaryResult.error ||
@@ -390,12 +406,18 @@ export default function AnalyticsDashboard() {
         setEngagement(engagementResult.data as EngagementSummary);
         setLiveStats(liveResult.data as RealtimeAnalytics);
         setAcquisition(acquisitionResult.data as AcquisitionSummary);
+        const funnelData = funnelResult.data as UsageFunnel | null;
+        const funnelSchemaReady = !funnelResult.error && typeof funnelData?.visitors === "number";
+
         setComparison(comparisonResult.data as PeriodComparison);
         setJourney(journeySchemaReady ? journeyData : null);
+        setFunnel(funnelSchemaReady ? funnelData : null);
         setError(
-          journeySchemaReady
-            ? ""
-            : "Analitik perjalanan perlu diperbarui. Jalankan migration 20261209001200_fude_analytics_journey_accuracy.sql di Supabase."
+          !journeySchemaReady
+            ? "Analitik perjalanan perlu diperbarui. Jalankan migration 20261209001200_fude_analytics_journey_accuracy.sql di Supabase."
+            : !funnelSchemaReady
+              ? "Funnel penggunaan belum aktif. Jalankan migration 20261209001300_fude_analytics_funnel.sql di Supabase."
+              : ""
         );
         setLastUpdated(new Date());
       }
@@ -434,6 +456,7 @@ export default function AnalyticsDashboard() {
       setAcquisition(null);
       setComparison(null);
       setJourney(null);
+      setFunnel(null);
       setLoading(true);
       await refresh();
       setResetSuccess("Semua data analitik berhasil direset. Penghitungan dimulai kembali dari nol.");
@@ -709,6 +732,88 @@ export default function AnalyticsDashboard() {
             <p className="text-[10px] leading-5 text-[#8193AA]">
               Perubahan persentase dibandingkan rentang sebelumnya. Durasi rata-rata dihitung dari sesi yang dimulai pada masing-masing periode; sesi yang melintasi batas periode tetap masuk berdasarkan waktu mulainya.
             </p>
+          </section>
+
+          <section className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+            <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+              <PanelTitle
+                eyebrow="USAGE FUNNEL"
+                title="Perjalanan penggunaan Fude"
+                detail={"Tahapan penggunaan dalam " + days + " hari terakhir. Persentase dihitung dari semua pengunjung unik."}
+              />
+              <span className="text-[10px] text-[#8193AA]">Data agregat · tanpa email atau user ID</span>
+            </div>
+
+            {funnel ? (
+              <>
+                <div className="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-[1.25fr_1fr]">
+                  <div className="space-y-4">
+                    {[
+                      { label: "Pengunjung unik", value: funnel.visitors, detail: "ID browser/perangkat yang membuka Fude" },
+                      { label: "Login dengan Google", value: funnel.logged_in_visitors, detail: "Pengunjung yang memiliki sesi login" },
+                      { label: "Mulai belajar", value: funnel.learning_visitors, detail: "Membuka halaman materi atau fitur belajar" },
+                      { label: "Menyelesaikan kuis", value: funnel.quiz_visitors, detail: "Menyelesaikan minimal satu kuis Bab atau JLPT" },
+                    ].map((step, index) => {
+                      const percent = funnel.visitors > 0
+                        ? Math.min(100, (step.value / funnel.visitors) * 100)
+                        : 0;
+                      return (
+                        <div key={step.label}>
+                          <div className="flex items-center justify-between gap-3">
+                            <div className="min-w-0">
+                              <p className="text-xs font-semibold text-[#E2E8F0]">{index + 1}. {step.label}</p>
+                              <p className="mt-0.5 text-[10px] text-[#8193AA]">{step.detail}</p>
+                            </div>
+                            <div className="shrink-0 text-right">
+                              <p className="text-sm font-bold tabular-nums text-[#F1F5F9]">{formatNumber(step.value)}</p>
+                              <p className="text-[10px] tabular-nums text-[#94A3B8]">{formatDecimal(percent)}%</p>
+                            </div>
+                          </div>
+                          <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#26364B]">
+                            <div
+                              className="h-full rounded-full bg-gradient-to-r from-[#22D3EE] to-[#818CF8] transition-all"
+                              style={{ width: percent + "%" }}
+                            />
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="rounded-xl border border-[#29384C] bg-[#1B293B] p-3">
+                      <p className="text-[9px] font-bold tracking-[0.12em] text-[#94A3B8]">PENDAFTARAN BARU*</p>
+                      <p className="mt-2 text-2xl font-black tabular-nums text-[#F1F5F9]">{formatNumber(funnel.new_accounts)}</p>
+                      <p className="mt-1 text-[10px] leading-4 text-[#8193AA]">Browser dengan akun Fude yang baru dibuat</p>
+                    </div>
+                    <div className="rounded-xl border border-[#29384C] bg-[#1B293B] p-3">
+                      <p className="text-[9px] font-bold tracking-[0.12em] text-[#94A3B8]">KUNJUNGAN BERULANG</p>
+                      <p className="mt-2 text-2xl font-black tabular-nums text-[#F1F5F9]">{formatNumber(funnel.returning_visitors)}</p>
+                      <p className="mt-1 text-[10px] leading-4 text-[#8193AA]">ID browser dengan minimal 2 sesi</p>
+                    </div>
+                    <div className="rounded-xl border border-[#29384C] bg-[#1B293B] p-3">
+                      <p className="text-[9px] font-bold tracking-[0.12em] text-[#94A3B8]">KUIS BAB SELESAI</p>
+                      <p className="mt-2 text-2xl font-black tabular-nums text-[#F1F5F9]">{formatNumber(funnel.bab_quiz_completions)}</p>
+                      <p className="mt-1 text-[10px] leading-4 text-[#8193AA]">Penyelesaian kuis Minna no Nihongo</p>
+                    </div>
+                    <div className="rounded-xl border border-[#29384C] bg-[#1B293B] p-3">
+                      <p className="text-[9px] font-bold tracking-[0.12em] text-[#94A3B8]">SET JLPT SELESAI</p>
+                      <p className="mt-2 text-2xl font-black tabular-nums text-[#F1F5F9]">{formatNumber(funnel.jlpt_quiz_completions)}</p>
+                      <p className="mt-1 text-[10px] leading-4 text-[#8193AA]">Penyelesaian set latihan JLPT</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#29384C] pt-3 text-[10px] text-[#8193AA]">
+                  <span>Total penyelesaian kuis: {formatNumber(funnel.quiz_completions)}</span>
+                  <span>*Pendaftaran baru dideteksi dari waktu pembuatan akun Supabase; dihitung berdasarkan ID browser, bukan identitas akun.</span>
+                </div>
+              </>
+            ) : (
+              <div className="mt-5 rounded-xl border border-dashed border-white/[0.09] p-6 text-center">
+                <p className="text-xs text-[#B1BECE]">Data funnel belum tersedia.</p>
+                <p className="mt-1 text-[10px] text-[#94A3B8]">Jalankan migration funnel, lalu aktivitas baru akan mulai direkam.</p>
+              </div>
+            )}
           </section>
 
           <section className="grid grid-cols-1 gap-3 sm:grid-cols-3">
