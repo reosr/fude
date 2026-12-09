@@ -90,7 +90,7 @@ export default function Kosakata() {
       setSourceFilter(getActiveVocabularyTrack());
     }
     setCurrentBab(isAdmin ? 50 : progress);
-    setCurrentN3Bab(isAdmin ? 100 : n3Progress);
+    setCurrentN3Bab(n3Progress);
 
     try {
       const rawVocab = await getUnlockedVocab(isAdmin ? 50 : progress, {
@@ -250,7 +250,7 @@ export default function Kosakata() {
               : sourceFilter === "minna"
                 ? `${sourceFilteredVocab.length} kosakata dari Minna no Nihongo (sampai Bab ${currentBab}).`
                 : sourceFilter === "n3"
-                  ? `${sourceFilteredVocab.length} kosakata N3 (sampai Bab ${currentN3Bab}).`
+                  ? `${sourceFilteredVocab.length} kosakata N3 (${isAdmin ? "semua bab" : `sampai Bab ${currentN3Bab}`}).`
                   : `${sourceFilteredVocab.length} kosakata dari ${selectedIrodoriLabel}.`}
           </p>
           {categoryFilter && (
