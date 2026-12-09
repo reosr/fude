@@ -12,7 +12,7 @@ import IrodoriConversation, {
   type IrodoriSpeaker,
   type IrodoriUtterance,
 } from "@/components/IrodoriConversation";
-import JapaneseReading from "@/components/JapaneseReading";
+import JapaneseReading, { IrodoriRubyText } from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
 import { formatGrammarNotation } from "@/lib/japanese-text";
 import {
@@ -119,7 +119,7 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
           <p className="text-[9px] font-black tracking-[0.24em] text-[#C8A9EA]">IRODORI • PRA-MENENGAH A2/B1 • PELAJARAN {String(number).padStart(2, "0")}</p>
           <h1 className="mt-4 font-mincho text-3xl font-bold text-[#F1EBDD] md:text-4xl">{content.title}</h1>
           <p className="mt-2 text-sm font-semibold text-[#C8A9EA]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{content.japaneseTitle}</JapaneseReading></p>
-          <p className="mt-4 max-w-2xl text-sm leading-7 text-[#B6B0A5]">{content.description}</p>
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-[#B6B0A5]"><IrodoriRubyText>{content.description}</IrodoriRubyText></p>
           <div className="mt-5 flex flex-wrap gap-2">
             {content.tags.map((tag) => <span key={tag} className="rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] text-[#D6C9E6]">{tag}</span>)}
           </div>
@@ -130,7 +130,7 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
         <h2 className="text-sm font-bold text-[#EAE6DD]">Target komunikasi</h2>
         <p className="mt-2 text-[10px] leading-5 text-[#A9A398]">Target berikut dirangkum dari tujuan komunikasi materi Irodori Pra-Menengah untuk pelajaran ini.</p>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
-          {canDos.map((item) => <article key={item.id} className="rounded-xl border border-white/[0.06] bg-black/15 p-3"><p className="text-[9px] font-black tracking-[0.15em] text-[#C8A9EA]">{item.source}</p><p className="mt-1 text-xs leading-5 text-[#C8C2B8]">{item.text}</p></article>)}
+          {canDos.map((item) => <article key={item.id} className="rounded-xl border border-white/[0.06] bg-black/15 p-3"><p className="text-[9px] font-black tracking-[0.15em] text-[#C8A9EA]">{item.source}</p><p className="mt-1 text-xs leading-5 text-[#C8C2B8]"><IrodoriRubyText>{item.text}</IrodoriRubyText></p></article>)}
         </div>
       </section>
 
@@ -143,7 +143,7 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
 
       {content.readingArticle && (
         <section className="space-y-4 rounded-2xl border border-[#80619B]/25 bg-[#2A2333]/60 p-4 md:p-5">
-          <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">LATIHAN MEMBACA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{content.readingArticle.title}</JapaneseReading></h2><p className="mt-1 text-xs leading-6 text-[#A9A398]">{content.readingArticle.lead}</p></div>
+          <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">LATIHAN MEMBACA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{content.readingArticle.title}</JapaneseReading></h2><p className="mt-1 text-xs leading-6 text-[#A9A398]"><IrodoriRubyText>{content.readingArticle.lead}</IrodoriRubyText></p></div>
           <article className="space-y-4 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
             {content.readingArticle.paragraphs.map((paragraph, index) => <div key={index} className="border-b border-white/[0.06] pb-4 last:border-0 last:pb-0"><JapaneseReading allowIndexFallback romaji={paragraph.romaji} translation={paragraph.translation} contentClassName="font-mincho text-base leading-8 text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#C8A9EA]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 text-xs leading-6 text-[#A9A398]">{paragraph.japanese}</JapaneseReading></div>)}
           </article>
@@ -166,13 +166,13 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">POLA TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Pola penting dalam pelajaran ini</h2></div>
-        {content.grammarNotes.map((item) => <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-sm font-bold tracking-[0.02em] text-[#C8A9EA]">{item.title}</p><p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p><p className="mt-2 font-mincho text-base leading-8 text-[#D6C2EC]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p><p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p></article>)}
+        {content.grammarNotes.map((item) => <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-sm font-bold tracking-[0.02em] text-[#C8A9EA]"><IrodoriRubyText>{item.title}</IrodoriRubyText></p><p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p><p className="mt-2 font-mincho text-base leading-8 text-[#D6C2EC]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p><p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p></article>)}
       </section>
 
       <section className="space-y-4 rounded-2xl border border-[#80619B]/25 bg-[#2A2333]/60 p-4 md:p-5">
-        <div className="flex items-center gap-2"><FileText size={16} className="text-[#C8A9EA]" /><h2 className="text-sm font-bold text-[#EAE6DD]">{content.writingPractice.title}</h2></div>
-        <p className="text-xs leading-6 text-[#A9A398]">{content.writingPractice.instruction}</p>
-        <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="text-[9px] font-black tracking-[0.15em] text-[#C8A9EA]">{content.writingPractice.exampleLabel}</p><JapaneseReading allowIndexFallback romaji={content.writingPractice.romaji} translation={content.writingPractice.exampleTranslation} contentClassName="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#C8A9EA]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 text-[10px] leading-5 text-[#A9A398]">{content.writingPractice.exampleJapanese}</JapaneseReading></div>
+        <div className="flex items-center gap-2"><FileText size={16} className="text-[#C8A9EA]" /><h2 className="text-sm font-bold text-[#EAE6DD]"><IrodoriRubyText>{content.writingPractice.title}</IrodoriRubyText></h2></div>
+        <p className="text-xs leading-6 text-[#A9A398]"><IrodoriRubyText>{content.writingPractice.instruction}</IrodoriRubyText></p>
+        <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="text-[9px] font-black tracking-[0.15em] text-[#C8A9EA]"><IrodoriRubyText>{content.writingPractice.exampleLabel}</IrodoriRubyText></p><JapaneseReading allowIndexFallback romaji={content.writingPractice.romaji} translation={content.writingPractice.exampleTranslation} contentClassName="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#C8A9EA]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 text-[10px] leading-5 text-[#A9A398]">{content.writingPractice.exampleJapanese}</JapaneseReading></div>
         <label htmlFor={lessonId + "-draft"} className="block text-xs font-semibold text-[#C8A9EA]">Tulis jawabanmu dalam bahasa Jepang</label>
         <textarea id={lessonId + "-draft"} value={writingDraft} onChange={(event) => setWritingDraft(event.target.value)} rows={5} placeholder={content.writingPractice.placeholder} className="w-full resize-y rounded-xl border border-white/[0.1] bg-[#171411] px-3 py-3 font-mincho text-sm leading-7 text-[#F1EBDD] outline-none placeholder:text-[#746F65] focus:border-[#C8A9EA]/50" />
         <div className="flex items-center justify-between gap-3"><p className="text-[10px] text-[#817A73]">Draf hanya digunakan untuk latihan di halaman ini.</p><span className="text-[10px] tabular-nums text-[#C8A9EA]">{writingDraft.length} karakter</span></div>
@@ -186,8 +186,8 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
           const isCorrect = checked && selected === task.answer;
           const isWrong = checked && selected !== task.answer;
           return <article key={task.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <p className="text-[9px] font-black tracking-[0.16em] text-[#C8A9EA]">{task.title}</p><h3 className="mt-2 text-sm font-bold text-[#EAE6DD]">{task.heading}</h3><p className="mt-2 text-xs leading-6 text-[#A9A398]">{task.prompt}</p>
-            <div className="mt-3 rounded-xl border border-[#80619B]/25 bg-[#2A2333]/60 p-3"><p className="font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{task.japanese}</JapaneseReading></p><p className="mt-1 text-xs text-[#A9A398]">{task.translation}</p></div>
+            <p className="text-[9px] font-black tracking-[0.16em] text-[#C8A9EA]"><IrodoriRubyText>{task.title}</IrodoriRubyText></p><h3 className="mt-2 text-sm font-bold text-[#EAE6DD]"><IrodoriRubyText>{task.heading}</IrodoriRubyText></h3><p className="mt-2 text-xs leading-6 text-[#A9A398]"><IrodoriRubyText>{task.prompt}</IrodoriRubyText></p>
+            <div className="mt-3 rounded-xl border border-[#80619B]/25 bg-[#2A2333]/60 p-3"><p className="font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{task.japanese}</JapaneseReading></p><p className="mt-1 text-xs text-[#A9A398]"><IrodoriRubyText>{task.translation}</IrodoriRubyText></p></div>
             <div className="mt-3 grid gap-2">{task.options.map((option) => <button key={option.key} type="button" disabled={isCorrect} aria-pressed={selected === option.key} onClick={() => { setSimulationChoices((current) => ({ ...current, [index]: option.key })); setSimulationChecked((current) => ({ ...current, [index]: false })); }} className={"rounded-lg border px-3 py-2.5 text-left text-xs " + (isCorrect && option.key === task.answer ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-200" : selected === option.key ? "border-[#C8A9EA]/60 bg-[#80619B]/20 text-[#F1EBDD]" : "border-white/[0.07] bg-black/15 text-[#A9A398]")}>{option.label}</button>)}</div>
             {(isCorrect || isWrong) && <p className="mt-3 text-[10px] leading-5 text-[#A9A398]"><span className={isCorrect ? "font-bold text-emerald-300" : "font-bold text-[#E7A1A1]"}>{isCorrect ? "Benar. " : "Belum tepat. "}</span>{isCorrect ? task.explanation : "Baca lagi situasinya, lalu coba pilih jawaban lain."}</p>}
             <div className="mt-3 flex flex-wrap items-center justify-between gap-3"><p className="text-[10px] text-[#817A73]">{isCorrect ? "Situasi selesai" : "Pilih jawaban lalu periksa"}</p><button type="button" disabled={!selected || isCorrect} onClick={() => setSimulationChecked((current) => ({ ...current, [index]: true }))} className="rounded-lg bg-[#80619B] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">{isCorrect ? "Selesai" : "Periksa"}</button></div>
