@@ -4,13 +4,11 @@ import Link from "next/link";
 import { useState } from "react";
 import {
   ArrowLeft,
-  BookOpen,
   CheckCircle2,
   ChevronRight,
   Compass,
   MessageCircle,
-  Sparkles,
-} from "lucide-react";
+  Sparkles} from "lucide-react";
 import IrodoriConversation, {
   type IrodoriUtterance,
 } from "@/components/IrodoriConversation";
