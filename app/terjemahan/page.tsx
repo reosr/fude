@@ -306,11 +306,14 @@ export default function Terjemahan() {
     const direction: TranslationDirection = isJapaneseInput ? "ja-id" : "id-ja";
     const cacheKey = getCacheKey(normalizedInput, direction);
 
-    setIsLoading(true);
-    setInputRomaji("");
-    setResultRomaji("");
-    setDictionaryMatches([]);
-    setResultSource("");
+    const loadingTimeout = window.setTimeout(() => {
+      if (!active) return;
+      setIsLoading(true);
+      setInputRomaji("");
+      setResultRomaji("");
+      setDictionaryMatches([]);
+      setResultSource("");
+    }, 0);
 
     const timer = window.setTimeout(async () => {
       try {
@@ -437,6 +440,7 @@ export default function Terjemahan() {
 
     return () => {
       active = false;
+      window.clearTimeout(loadingTimeout);
       window.clearTimeout(timer);
     };
   }, [input]);
