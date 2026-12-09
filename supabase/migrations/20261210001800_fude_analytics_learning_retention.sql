@@ -3,6 +3,20 @@
 
 begin;
 
+-- The earlier uniqueness rule only allowed one matching event for the lifetime
+-- of a tab session. Include the Jakarta calendar date so a returning learner
+-- can complete/open the same material again on a later day.
+drop index if exists public.fude_analytics_events_session_unique_idx;
+
+create unique index if not exists fude_analytics_events_session_daily_unique_idx
+  on public.fude_analytics_events (
+    session_id,
+    event_name,
+    (coalesce(event_category, '')),
+    (coalesce(event_key, '')),
+    ((occurred_at at time zone 'Asia/Jakarta')::date)
+  );
+
 create index if not exists fude_analytics_events_session_occurred_idx
   on public.fude_analytics_events (session_id, occurred_at desc);
 
