@@ -16,7 +16,7 @@ create table if not exists public.fude_analytics_events (
   occurred_at timestamptz not null default pg_catalog.clock_timestamp(),
   constraint fude_analytics_events_category_check
     check (
-      (event_name = 'quiz_completed' and event_category in ('bab', 'jlpt'))
+      (event_name = 'quiz_completed' and event_category is not null and event_category in ('bab', 'jlpt'))
       or (event_name <> 'quiz_completed' and event_category is null)
     ),
   constraint fude_analytics_events_key_check
