@@ -125,12 +125,16 @@ setSelectedStory(story);
       stopAudio();
       return;
     }
+
+    const story = selectedStory;
+    if (!story) return;
+
     stopAudio();
     isPlayingRef.current = true;
     setIsPlaying(true);
-    for (let i = 0; i < selectedStory.sentences.length; i++) {
-      if (!isPlayingRef.current) break; 
-      const url = `/audio/${selectedStory.id}-${i + 1}.mp3`;
+    for (let i = 0; i < story.sentences.length; i++) {
+      if (!isPlayingRef.current) break;
+      const url = `/audio/${story.id}-${i + 1}.mp3`;
       await playOne(url, i, speedRef.current);
     }
     if (isPlayingRef.current) {
