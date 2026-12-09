@@ -83,7 +83,7 @@ export default function IrodoriPage() {
       </div>
       <Link
         href="/"
-        className="hidden md:inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] transition-colors hover:border-[#B8860D]/40 hover:text-[#EAE6DD]"
+        className="hidden md:inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
       >
         <ArrowLeft size={15} />
         Kembali ke Beranda
