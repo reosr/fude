@@ -1,11 +1,17 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Search, ChevronRight } from "lucide-react";
+import { Search } from "lucide-react";
+
+type ConjugationEntry = {
+  kanji: string;
+  kana: string;
+  meaning: string;
+};
 
 export default function BentukKata() {
   const [search, setSearch] = useState("");
-  const [conjugations, setConjugations] = useState<any[]>([]);
+  const [conjugations, setConjugations] = useState<ConjugationEntry[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
 
@@ -14,11 +20,11 @@ export default function BentukKata() {
 
     const loadData = async () => {
       try {
-        const module = await import("../../data/conjugations.json");
+        const conjugationsModule = await import("../../data/conjugations.json");
 
         if (!active) return;
 
-        setConjugations(module.default as any[]);
+        setConjugations(conjugationsModule.default as ConjugationEntry[]);
       } catch (error) {
         console.error("Gagal memuat data konjugasi:", error);
 
