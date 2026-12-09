@@ -57,27 +57,44 @@ export default function ProfilePhotoEditor({
 
   useEffect(() => {
     if (!file) {
-      setFileUrl(null);
-      return;
+      const clearTimeoutId = window.setTimeout(() => setFileUrl(null), 0);
+      return () => window.clearTimeout(clearTimeoutId);
     }
 
     const url = URL.createObjectURL(file);
-    setFileUrl(url);
+    const assignTimeoutId = window.setTimeout(() => setFileUrl(url), 0);
 
-    return () => URL.revokeObjectURL(url);
+    return () => {
+      window.clearTimeout(assignTimeoutId);
+      URL.revokeObjectURL(url);
+    };
   }, [file]);
 
-  useEffect(() => {
-    setSettings(initialSettings);
-  }, [
-    initialSettings.photoPositionX,
-    initialSettings.photoPositionY,
-    initialSettings.photoZoom,
-  ]);
+  const {
+    photoPositionX: initialPhotoPositionX,
+    photoPositionY: initialPhotoPositionY,
+    photoZoom: initialPhotoZoom,
+  } = initialSettings;
 
   useEffect(() => {
-    setReady(false);
-    setImageSize({ width: 0, height: 0 });
+    const settingsTimeoutId = window.setTimeout(() => {
+      setSettings({
+        photoPositionX: initialPhotoPositionX,
+        photoPositionY: initialPhotoPositionY,
+        photoZoom: initialPhotoZoom,
+      });
+    }, 0);
+
+    return () => window.clearTimeout(settingsTimeoutId);
+  }, [initialPhotoPositionX, initialPhotoPositionY, initialPhotoZoom]);
+
+  useEffect(() => {
+    const resetTimeoutId = window.setTimeout(() => {
+      setReady(false);
+      setImageSize({ width: 0, height: 0 });
+    }, 0);
+
+    return () => window.clearTimeout(resetTimeoutId);
   }, [imageUrl]);
 
   useEffect(() => {
