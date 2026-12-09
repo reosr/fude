@@ -27,6 +27,9 @@ const SEIGAIHA_STYLE: CSSProperties = {
 
 export default function BottomNav() {
   const path = usePathname();
+  const isJlptExamRoute = /^\\/jlpt\\/[^/]+\\/[^/]+$/.test(path);
+
+  if (isJlptExamRoute) return null;
 
   return (
     <nav className="md:hidden fixed bottom-0 inset-x-0 z-50 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pointer-events-none">
