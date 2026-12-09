@@ -428,13 +428,13 @@ export default function IrodoriPemulaLessonOnePage() {
 
   return (
     <main className="mx-auto max-w-5xl space-y-7 pb-12">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="sticky top-28 z-[55] -mx-4 mb-0 flex flex-wrap items-center justify-between gap-3 bg-[#121110]/95 px-4 py-2 backdrop-blur-md md:static md:mx-0 md:bg-transparent md:px-0 md:py-0">
         <Link
           href="/irodori/starter"
           className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
         >
           <ArrowLeft size={15} />
-          Daftar Pelajaran
+          Kembali
         </Link>
         <span className="rounded-full border border-[#D6AD4F]/25 bg-[#D6AD4F]/10 px-3 py-1.5 text-[10px] font-bold tracking-wider text-[#E7D2A1]">
           PEMULA • A1
