@@ -13,7 +13,11 @@ export default function IrodoriLessonAccessGate({ children }: { children: ReactN
   const [hasHydrated, setHasHydrated] = useState(false);
 
   useEffect(() => {
-    setHasHydrated(true);
+    const hydrationTimeout = window.setTimeout(() => {
+      setHasHydrated(true);
+    }, 0);
+
+    return () => window.clearTimeout(hydrationTimeout);
   }, []);
 
   useEffect(() => {
