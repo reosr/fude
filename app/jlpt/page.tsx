@@ -1,3 +1,4 @@
+import Image from "next/image";
 "use client";
 
 import { useEffect, useState } from "react";
@@ -199,9 +200,12 @@ export default function JLPTPage() {
                 href={`/jlpt/${summary.level}`}
                 className="group relative flex min-h-[210px] flex-col justify-between overflow-hidden rounded-2xl border border-[#33312E] bg-[#1E1D1B] p-5 transition-all hover:-translate-y-0.5 hover:border-[#B8860B]/70"
               >
-                <img
+                <Image
                   src={details.image}
                   alt=""
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  unoptimized
                   aria-hidden="true"
                   className="absolute inset-0 h-full w-full object-cover opacity-45 transition-all duration-500 group-hover:scale-105 group-hover:opacity-60"
                 />
