@@ -1,3 +1,4 @@
+import Image from "next/image";
 "use client";
 
 import { useState, useEffect } from "react";
@@ -43,9 +44,12 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
       {/* HERO SECTION */}
       <div className="relative bg-[#1E1D1B] border border-[#33312E] rounded-3xl overflow-hidden shadow-2xl h-64 md:h-80 flex flex-col justify-center px-8 md:px-12">
         <div className="absolute inset-0 z-0">
-          <img
+          <Image
             src={heroBg}
             alt="Latar pemandangan Jepang"
+            fill
+            sizes="100vw"
+            unoptimized
             className="w-full h-full object-cover opacity-40"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#121110] via-[#121110]/80 to-transparent"></div>
