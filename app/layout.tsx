@@ -12,12 +12,7 @@ import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 import { AdminAccessProvider } from "@/components/AdminAccessProvider";
 
 // Font untuk tulisan Jepang (kanji/kana)
-const shipporiMincho = Shippori_Mincho({
-  weight: ["400", "500", "700"],
-  subsets: ["latin"],
-  variable: "--font-mincho",
-  display: "swap",
-});
+|
 
 // Font untuk teks biasa
 const inter = Inter({
