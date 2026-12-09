@@ -65,7 +65,7 @@ export interface LearningVocabLesson {
     translation: string;
   }>;
   sentencePatterns: LearningSentencePattern[];
-  usageNotes: Array<{
+  usageNotes?: Array<{
     title: string;
     text: string;
   }>;
