@@ -59,6 +59,9 @@ type LiveMinute = {
 type RealtimeAnalytics = {
   active_visitors: number;
   active_sessions: number;
+  unique_visitors_60m: number;
+  page_views_60m: number;
+  sessions_60m: number;
   minutes: LiveMinute[];
   last_pageview_at: string | null;
   updated_at: string;
@@ -269,10 +272,6 @@ export default function AnalyticsDashboard() {
     1,
     ...liveMinutes.map((item) => item[liveMetric])
   );
-  const liveTrafficTotal = liveMinutes.reduce(
-    (total, item) => total + item[liveMetric],
-    0
-  );
   const currentLiveValue = liveStats?.active_visitors ?? summary?.active_visitors ?? 0;
 
   return (
@@ -398,7 +397,7 @@ export default function AnalyticsDashboard() {
                 </div>
                 <h2 className="mt-2 text-base font-bold text-[#F1F5F9]">Aktivitas pengunjung realtime</h2>
                 <p className="mt-1 text-xs leading-5 text-[#94A3B8]">
-                  Setiap batang mewakili satu menit. Grafik bergerak saat kunjungan baru tercatat.
+                  Setiap batang mewakili aktivitas dalam satu menit. Total di bawah menghitung seluruh jendela 60 menit.
                 </p>
               </div>
               <div className="flex items-center gap-3 sm:gap-4">
@@ -494,7 +493,7 @@ export default function AnalyticsDashboard() {
 
             <div className="mt-3 flex flex-wrap items-center justify-between gap-3 border-t border-[#34465D]/70 pt-3 text-[10px] text-[#94A3B8]">
               <span>
-                {formatNumber(liveTrafficTotal)} {liveMetric === "visitors" ? "kunjungan unik per menit" : "tampilan halaman"} dalam 60 menit
+                {formatNumber(liveMetric === "visitors" ? (liveStats?.unique_visitors_60m ?? 0) : (liveStats?.page_views_60m ?? 0))} {liveMetric === "visitors" ? "pengunjung unik" : "tampilan halaman"} dalam 60 menit
               </span>
               <span>
                 {formatNumber(liveStats?.active_sessions ?? 0)} sesi aktif · data diperbarui otomatis
@@ -563,7 +562,7 @@ export default function AnalyticsDashboard() {
             </div>
 
             <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
-              <PanelTitle eyebrow="AUDIENCE" title="Pengunjung baru & kembali" detail="Berdasarkan ID browser yang pertama kali tercatat." />
+              <PanelTitle eyebrow="AUDIENCE" title="Pengunjung baru & kembali" detail="Dibedakan berdasarkan jumlah sesi yang tercatat untuk setiap ID browser." />
               <div className="mt-6 space-y-5">
                 <div>
                   <div className="flex items-end justify-between gap-3">
@@ -582,7 +581,7 @@ export default function AnalyticsDashboard() {
               </div>
               <div className="mt-6 rounded-xl border border-white/[0.06] bg-white/[0.025] p-3">
                 <div className="flex items-center justify-between text-xs"><span className="text-[#94A3B8]">Total ID pengunjung periode ini</span><span className="font-bold tabular-nums text-[#F1EBDD]">{formatNumber(periodVisitors)}</span></div>
-                <p className="mt-2 text-[10px] leading-5 text-[#94A3B8]">Pengunjung kembali berarti ID yang sudah pernah tercatat sebelum rentang waktu yang dipilih.</p>
+                <p className="mt-2 text-[10px] leading-5 text-[#94A3B8]">Pengunjung baru: baru tercatat dan baru memiliki satu sesi. Pengunjung kembali: memiliki lebih dari satu sesi tercatat dan berkunjung dalam periode ini. Kedua kategori tidak tumpang tindih.</p>
               </div>
             </div>
           </section>
