@@ -42,41 +42,46 @@ function escapeHtmlText(value: string): string {
 
 /**
  * Beberapa materi Irodori lama menyimpan furigana sebagai string HTML,
- * bukan elemen JSX. Parse hanya tag ruby/rt (dan br), lalu escape seluruh
+ * bukan elemen JSX. Parse hanya tag ruby/rt/rp (dan br), lalu escape seluruh
  * tag lain agar string materi tidak bisa menyisipkan markup aktif.
- * Mendukung juga tag ruby/rt yang tersimpan sebagai HTML entities.
+ * Mendukung tag ruby/rt/rp yang tersimpan sebagai HTML entities, termasuk yang ter-escape dua kali.
  */
 function normalizeIrodoriRubyMarkup(value: string): string | undefined {
-  const decoded = value.replace(
-    /&lt;(\/?)\s*(ruby|rt)\s*[^&]*?&gt;/gi,
-    (_match, closing: string, tag: string) =>
-      closing ? `</${tag.toLowerCase()}>` : `<${tag.toLowerCase()}>`
-  );
+  const decoded = decodeIrodoriRubyTagEntities(value);
 
-  if (!/<\/?ruby\b|<\/?rt\b/i.test(decoded)) return undefined;
+  if (!/<\\/?ruby\\b|<\\/?rt\\b/i.test(decoded)) return undefined;
 
-  const tokens = decoded.match(/<\/?ruby\b[^>]*>|<\/?rt\b[^>]*>|<br\s*\/?\s*>|<[^>]*>|[^<]+|</gi) ?? [];
+  const tokens = decoded.match(/<\\/?ruby\\b[^>]*>|<\\/?rt\\b[^>]*>|<\\/?rp\\b[^>]*>|<br\\s*\\/?\\s*>|<[^>]*>|[^<]+|</gi) ?? [];
   let rubyDepth = 0;
   let rtDepth = 0;
+  let rpDepth = 0;
   let normalized = "";
 
   for (const token of tokens) {
-    if (/^<ruby\b/i.test(token)) {
+    if (/^<ruby\\b/i.test(token)) {
       rubyDepth += 1;
       normalized += "<ruby>";
-    } else if (/^<\/ruby\s*>/i.test(token)) {
-      if (rubyDepth === 0 || rtDepth > 0) return undefined;
+    } else if (/^<\\/ruby\\s*>/i.test(token)) {
+      if (rubyDepth === 0 || rtDepth > 0 || rpDepth > 0) return undefined;
       rubyDepth -= 1;
       normalized += "</ruby>";
-    } else if (/^<rt\b/i.test(token)) {
-      if (rubyDepth === 0 || rtDepth > 0) return undefined;
+    } else if (/^<rt\\b/i.test(token)) {
+      if (rubyDepth === 0 || rtDepth > 0 || rpDepth > 0) return undefined;
       rtDepth += 1;
       normalized += "<rt>";
-    } else if (/^<\/rt\s*>/i.test(token)) {
+    } else if (/^<\\/rt\\s*>/i.test(token)) {
       if (rtDepth === 0) return undefined;
       rtDepth -= 1;
       normalized += "</rt>";
-    } else if (/^<br\s*\/?\s*>$/i.test(token)) {
+    } else if (/^<rp\\b/i.test(token)) {
+      if (rubyDepth === 0 || rtDepth > 0 || rpDepth > 0) return undefined;
+      rpDepth += 1;
+      normalized += "<rp>";
+    } else if (/^<\\/rp\\s*>/i.test(token)) {
+      if (rpDepth === 0) return undefined;
+      rpDepth -= 1;
+      normalized += "</rp>";
+    } else if (/^<br\\s*\\/?\\s*>$/i.test(token)) {
       normalized += "<br />";
     } else if (token.startsWith("<")) {
       normalized += escapeHtmlText(token);
@@ -85,17 +90,16 @@ function normalizeIrodoriRubyMarkup(value: string): string | undefined {
     }
   }
 
-  if (rubyDepth !== 0 || rtDepth !== 0) return undefined;
+  if (rubyDepth !== 0 || rtDepth !== 0 || rpDepth !== 0) return undefined;
   return normalized;
 }
-
 /**
  * Tag ruby/rt pada prop html lama kadang tersimpan sebagai HTML entities.
  * Untuk prop html yang memang dirender sebagai HTML, buka hanya tag ruby/rt.
  */
 function decodeIrodoriRubyTagEntities(value: string): string {
   return value.replace(
-    /&lt;(\/?)\s*(ruby|rt)\b[\s\S]*?&gt;/gi,
+    /&(?:amp;)?lt;(\\/?)\\s*(ruby|rt|rp)\\b[\\s\\S]*?&(?:amp;)?gt;/gi,
     (_match, closing: string, tag: string) =>
       closing ? "</" + tag.toLowerCase() + ">" : "<" + tag.toLowerCase() + ">"
   );
@@ -636,6 +640,21 @@ function appendRomajiReactNode(
 
 
 
+
+export function IrodoriRubyText({
+  children,
+  className,
+}: {
+  children: ReactNode;
+  className?: string;
+}) {
+  const isIrodoriReading = useIrodoriReadingMode();
+  const normalizedChildren = isIrodoriReading
+    ? normalizeIrodoriRubyReactNode(children)
+    : children;
+
+  return <span className={className}>{normalizedChildren}</span>;
+}
 
 export default function JapaneseReading({
   html,
