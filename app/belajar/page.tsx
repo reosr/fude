@@ -548,13 +548,12 @@ export default function Home() {
   const kanaPracticeCharacters = useMemo(() => {
     if (!isKanaBab || !babData) return [];
 
-    return gridLayout
-      .filter((character): character is string => typeof character === "string")
-      .map((character) =>
-        babData.vocab.find((entry) => entry.kanji === character)
-      )
-      .filter((entry): entry is LearningVocabEntry => Boolean(entry));
-  }, [isKanaBab, babData, gridLayout]);
+    // Practice always includes the complete active kana script:
+    // basic characters, dakuten (tenten), and handakuten (maru).
+    return babData.vocab.filter(
+      (entry): entry is LearningVocabEntry => Boolean(entry.kanji && entry.romaji)
+    );
+  }, [isKanaBab, babData]);
 
   return (
     <>
@@ -1002,7 +1001,7 @@ export default function Home() {
             {isKanaBab && babData && (
               <div className="mt-8">
                 <KanaPractice
-                  key={`${selectedBab}-${kanaGridFilter}`}
+                  key={selectedBab}
                   title={babData.title}
                   characters={kanaPracticeCharacters}
                 />
