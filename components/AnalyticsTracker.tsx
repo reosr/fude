@@ -243,23 +243,32 @@ export default function AnalyticsTracker() {
     const send = async (event: AnalyticsEvent, path: string) => {
       if (!active || !authReady) return;
 
-      const { error } = await supabase.rpc("fude_track_analytics_v3", {
-        p_session_id: ids.sessionId,
-        p_visitor_id: ids.visitorId,
-        p_path: path,
-        p_event: event,
-        p_source_category: acquisition.sourceCategory,
-        p_source_detail: acquisition.sourceDetail,
-        p_medium: acquisition.medium,
-        p_campaign: acquisition.campaign,
-        p_referrer_host: acquisition.referrerHost,
-        p_device_type: acquisition.deviceType,
-        p_tracking_environment: trackingEnvironment,
-        p_visitor_id_storage: ids.visitorIdStorage,
-      });
+      try {
+        const response = await fetch("/api/analytics", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "same-origin",
+          body: JSON.stringify({
+            kind: "tracking",
+            sessionId: ids.sessionId,
+            visitorId: ids.visitorId,
+            path,
+            event,
+            visitorIdStorage: ids.visitorIdStorage,
+            acquisition,
+          }),
+        });
 
-      if (error && process.env.NODE_ENV !== "production") {
-        console.debug("Fude analytics belum tersimpan:", error.message);
+        if (!response.ok && process.env.NODE_ENV !== "production") {
+          console.debug("Fude analytics belum tersimpan:", response.status);
+        }
+      } catch (error) {
+        if (process.env.NODE_ENV !== "production") {
+          console.debug(
+            "Fude analytics gagal dikirim:",
+            error instanceof Error ? error.message : "unknown error"
+          );
+        }
       }
     };
 
@@ -270,16 +279,31 @@ export default function AnalyticsTracker() {
     ) => {
       if (!active || !authReady || !sessionReady) return;
 
-      const { error } = await supabase.rpc("fude_track_analytics_event", {
-        p_session_id: ids.sessionId,
-        p_visitor_id: ids.visitorId,
-        p_event_name: eventName,
-        p_event_category: eventCategory,
-        p_event_key: eventKey,
-      });
+      try {
+        const response = await fetch("/api/analytics", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "same-origin",
+          body: JSON.stringify({
+            kind: "funnel",
+            sessionId: ids.sessionId,
+            visitorId: ids.visitorId,
+            eventName,
+            eventCategory,
+            eventKey,
+          }),
+        });
 
-      if (error && process.env.NODE_ENV !== "production") {
-        console.debug("Fude funnel belum tersimpan:", error.message);
+        if (!response.ok && process.env.NODE_ENV !== "production") {
+          console.debug("Fude funnel belum tersimpan:", response.status);
+        }
+      } catch (error) {
+        if (process.env.NODE_ENV !== "production") {
+          console.debug(
+            "Fude funnel gagal dikirim:",
+            error instanceof Error ? error.message : "unknown error"
+          );
+        }
       }
     };
 
