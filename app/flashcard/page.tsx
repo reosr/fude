@@ -1,3 +1,4 @@
+import Image from "next/image";
 "use client";
 
 import Link from "next/link";
@@ -523,7 +524,7 @@ useEffect(() => {
                   onClick={() => { if (isTop) setIsFlipped(true); }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <img src={cardImg} alt="Background" className="w-full h-full object-cover opacity-40" loading="lazy" />
+                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="w-full h-full object-cover opacity-40" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
                     <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(30,29,27,0.75)_0%,rgba(30,29,27,0.45)_45%,transparent_75%)]"></div>
                   </div>
@@ -552,7 +553,7 @@ useEffect(() => {
                   }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <img src={cardImg} alt="Background" className="w-full h-full object-cover opacity-30" loading="lazy" />
+                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="w-full h-full object-cover opacity-30" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
                     <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,25,24,0.75)_0%,rgba(26,25,24,0.45)_45%,transparent_75%)]"></div>
                   </div>
@@ -697,7 +698,7 @@ useEffect(() => {
                   const modalImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
                   return (
                     <div key={i} className="relative bg-[#1E1D1B] border border-[#33312E] rounded-xl overflow-hidden p-4 flex flex-col items-center justify-center text-center shadow-lg group min-h-[120px]">
-                      <img src={modalImage} alt="Background" className="absolute inset-0 w-full h-full object-cover opacity-20" loading="lazy" />
+                      <Image src={modalImage} alt="" fill sizes="(max-width: 768px) 50vw, 33vw" unoptimized aria-hidden="true" className="absolute inset-0 w-full h-full object-cover opacity-20" />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
                       <button 
                         onClick={() => removeFromMemorized(v)}
