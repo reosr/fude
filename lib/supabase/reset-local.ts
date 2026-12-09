@@ -32,6 +32,7 @@ const ACCOUNT_LOCAL_KEYS = [
   PROFILE_KEY,
   "fude_sidebar_collapsed",
   "fude_progress",
+  "fude_progress_n3",
   XP_KEY,
   XP_REWARDS_KEY,
   XP_BASE_KEY,
