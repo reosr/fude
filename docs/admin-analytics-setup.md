@@ -49,10 +49,10 @@ Untuk production, setelah perubahan kode dideploy dan migration diterapkan pada 
 
 - Pengunjung aktif dan sesi aktif (berdasarkan heartbeat sekitar setiap 15 detik; dianggap aktif selama 45 detik terakhir).
 - Pengunjung unik hari ini dan dalam rentang 7, 30, atau 90 hari. Satu ID browser/perangkat pada domain yang sama dihitung satu pengunjung, meskipun membuat beberapa sesi.
-- Pengunjung baru (baru satu sesi dan pertama kali tercatat dalam periode) dan pengunjung kembali (memiliki lebih dari satu sesi dan berkunjung dalam periode). Keduanya dihitung terpisah.
+- Pengunjung baru (baru memiliki satu sesi) dan pengunjung kembali (memiliki lebih dari satu sesi dan beraktivitas lagi dalam periode). Keduanya dihitung terpisah. Sesi dicatat per tab browser, sehingga membuka tab baru dapat membuat sesi baru.
 - Rata-rata durasi aktif per sesi, halaman per sesi, dan sesi per pengunjung.
 - Jumlah tampilan halaman, halaman terpopuler, dan halaman yang sedang dibuka.
-- Grafik aktivitas harian dan grafik realtime per menit selama 60 menit terakhir. Total pada grafik realtime menghitung ID pengunjung unik untuk seluruh jendela 60 menit, bukan menjumlahkan hitungan dari setiap batang.
+- Grafik aktivitas harian dan grafik realtime per menit selama 60 menit terakhir. Total realtime menghitung ID browser unik yang memiliki aktivitas/heartbeat dalam jendela tersebut, bukan menjumlahkan hitungan pengunjung pada setiap batang; total tampilan halaman dihitung terpisah.
 
 Dashboard memperbarui data melalui Supabase Realtime saat event masuk; polling 15 detik menjadi cadangan. Pengunjung aktif dihitung dari heartbeat 15 detik terakhir dan dianggap tidak aktif setelah 45 detik tanpa heartbeat. Halaman `/admin` dan semua aktivitas dari akun yang terdaftar sebagai admin saat login dikecualikan dari pencatatan oleh fungsi database. ID pengunjung dibuat acak dan disimpan di localStorage per origin/domain; ID sesi disimpan di sessionStorage per tab. Karena itu, browser atau domain berbeda dapat menghasilkan ID pengunjung berbeda. Tracker tidak menyimpan alamat IP, email, query string URL, atau isi aktivitas belajar. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
 
