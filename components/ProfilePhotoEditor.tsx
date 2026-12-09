@@ -2,6 +2,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import type { PointerEvent } from "react";
 import { ZoomIn, Move, RotateCcw, Camera } from "lucide-react";
 import { getProfilePhotoLayout } from "@/lib/profile-photo-layout";
@@ -224,9 +225,12 @@ export default function ProfilePhotoEditor({
         onPointerCancel={handlePointerUp}
       >
         {imageUrl && (
-          <img
+          <Image
             src={imageUrl}
             alt="Preview foto profil"
+            width={imageSize.width || 1}
+            height={imageSize.height || 1}
+            unoptimized
             draggable={false}
             onLoad={(event) => {
               setImageSize({
