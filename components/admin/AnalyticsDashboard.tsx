@@ -441,7 +441,7 @@ export default function AnalyticsDashboard() {
                 <div className="relative z-10 flex h-full items-end gap-[3px] px-1 pb-7">
                   {liveMinutes.map((item, index) => {
                     const value = item[liveMetric];
-                    const height = value > 0 ? Math.max(4, (value / liveChartMax) * 100) : 0;
+                    const height = value > 0 ? Math.max(4, (value / liveChartMax) * 86) : 0;
                     const emphasize = index === liveMinutes.length - 1;
                     return (
                       <div
@@ -453,7 +453,15 @@ export default function AnalyticsDashboard() {
                           formatNumber(item.page_views) + " tampilan"
                         }
                       >
-                        <div className="relative w-full max-w-[4px] overflow-hidden rounded-full bg-[#243449] transition-[height] duration-700 ease-out"
+                        {value > 0 && (
+                          <span
+                            className="pointer-events-none absolute z-20 -translate-x-1/2 whitespace-nowrap rounded bg-[#101A29]/90 px-1 py-0.5 text-[8px] font-bold tabular-nums text-[#CFFAFE] shadow-sm"
+                            style={{ left: "50%", bottom: "calc(" + height + "% + 5px)" }}
+                          >
+                            {formatNumber(value)}
+                          </span>
+                        )}
+                        <div className="relative w-full max-w-[2px] overflow-hidden rounded-full bg-[#243449] transition-[height] duration-700 ease-out"
                           style={{ height: height + "%", opacity: value > 0 ? 1 : 0.38 }}>
                           <div className={"absolute inset-0 bg-gradient-to-t " + (
                             liveMetric === "visitors"
@@ -526,7 +534,7 @@ export default function AnalyticsDashboard() {
                         >
                           <div className="flex min-h-0 w-full flex-1 items-end justify-center">
                             <div
-                              className={"relative w-full max-w-8 overflow-hidden rounded-t-lg border border-white/[0.08] bg-[#243449] shadow-[0_5px_18px_rgba(34,211,238,0.08)] transition-all duration-300 group-hover/bar:brightness-125 " + (value > 0 ? "opacity-100" : "opacity-35")}
+                              className={"relative w-full max-w-[2px] overflow-hidden rounded-full border border-white/[0.08] bg-[#243449] shadow-[0_5px_18px_rgba(34,211,238,0.08)] transition-all duration-300 group-hover/bar:brightness-125 " + (value > 0 ? "opacity-100" : "opacity-35")}
                               style={{ height: barHeight + "%" }}
                             >
                               <span className={"absolute inset-0 bg-gradient-to-t " + chartOption.color} />
