@@ -189,6 +189,7 @@ export default function AnalyticsTracker() {
     if (!ids || !acquisition || !supabase) return;
     let lastEventAt = Date.now();
     let authReady = false;
+    const pendingQuizEvents: Array<{ category: "bab" | "jlpt"; key: string }> = [];
 
     const send = async (event: AnalyticsEvent, path: string) => {
       if (!active || !authReady) return;
@@ -248,6 +249,14 @@ export default function AnalyticsTracker() {
         return;
       }
 
+      if (!authReady) {
+        pendingQuizEvents.push({
+          category: detail.category,
+          key: detail.key,
+        });
+        return;
+      }
+
       void sendFunnelEvent(
         "quiz_completed",
         detail.category,
@@ -294,6 +303,18 @@ export default function AnalyticsTracker() {
       // Save the session row before its aggregate funnel events.
       void (async () => {
         await send("pageview", pathname);
+        if (!active) return;
+
+        // Preserve a quiz-completion event if the learner finishes before
+        // Supabase has restored the browser session and pageview row.
+        for (const pendingEvent of pendingQuizEvents.splice(0)) {
+          await sendFunnelEvent(
+            "quiz_completed",
+            pendingEvent.category,
+            pendingEvent.key
+          );
+        }
+
         if (data.session?.user && active) {
           await sendFunnelEvent("account_session");
         }
