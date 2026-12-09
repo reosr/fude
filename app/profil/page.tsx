@@ -657,12 +657,12 @@ export default function Profil() {
             </p>
           </div>
 
-          <a
-            href="/gacha"
-            className="inline-flex items-center justify-center rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-5 py-3 text-xs font-bold tracking-wider text-[#E7D2A1] hover:bg-[#B8860B]/20 transition-colors"
+          <span
+            aria-label="Fitur koleksi belum tersedia"
+            className="inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-[10px] font-bold tracking-wider text-[#817A73]"
           >
-            BUKA KOLEKSI
-          </a>
+            BELUM TERSEDIA
+          </span>
         </div>
       </section>
 
