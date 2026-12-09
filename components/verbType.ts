@@ -78,12 +78,12 @@ function buildVerbSurfaceForms(verb: VerbEntry): VerbSurfaceForm[] {
       let te = kanaStem + row.te;
       let ta = kanaStem + row.ta;
       let nai = kanaStem + row.a + "ない";
-      let potential = kanaStem + row.e + "る";
-      let volitional = kanaStem + row.o + "う";
-      let conditional = kanaStem + row.e + "ば";
-      let imperative = kanaStem + row.e;
-      let passive = kanaStem + row.a + "れる";
-      let causative = kanaStem + row.a + "せる";
+      const potential = kanaStem + row.e + "る";
+      const volitional = kanaStem + row.o + "う";
+      const conditional = kanaStem + row.e + "ば";
+      const imperative = kanaStem + row.e;
+      const passive = kanaStem + row.a + "れる";
+      const causative = kanaStem + row.a + "せる";
 
       if (kana === "ある") nai = "ない";
       if (kana.endsWith("いく")) {
