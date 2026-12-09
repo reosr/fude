@@ -39,6 +39,28 @@ function readOrCreateId(storage: Storage, key: string): string {
   return next;
 }
 
+function readOrCreateDailySessionId(storage: Storage, key: string): string {
+  const dateKey = `${key}_jakarta_date`;
+  const today = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Jakarta",
+  }).format(new Date());
+
+  const existing = storage.getItem(key);
+  const existingDate = storage.getItem(dateKey);
+  if (
+    existing &&
+    existingDate === today &&
+    /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(existing)
+  ) {
+    return existing;
+  }
+
+  const next = createId();
+  storage.setItem(key, next);
+  storage.setItem(dateKey, today);
+  return next;
+}
+
 function createTrackingIds(): TrackingIds {
   let visitorId: string;
   let visitorIdStorage: TrackingIds["visitorIdStorage"];
@@ -55,7 +77,9 @@ function createTrackingIds(): TrackingIds {
 
   let sessionId: string;
   try {
-    sessionId = readOrCreateId(window.sessionStorage, SESSION_STORAGE_KEY);
+    // Rotate tab sessions at Jakarta midnight so daily learning events can be
+    // counted again on the next calendar day without changing visitor identity.
+    sessionId = readOrCreateDailySessionId(window.sessionStorage, SESSION_STORAGE_KEY);
   } catch {
     sessionId = createId();
   }
