@@ -7,9 +7,12 @@ import {
   Clock3,
   Eye,
   Layers,
+  Monitor,
   MousePointerClick,
   RefreshCw,
   Repeat,
+  Smartphone,
+  Tablet,
   Users,
   Zap,
 } from "lucide-react";
@@ -67,6 +70,29 @@ type RealtimeAnalytics = {
   updated_at: string;
 };
 
+type AcquisitionSource = {
+  category: "direct" | "search" | "social" | "referral" | "campaign" | "unknown";
+  detail: string | null;
+  medium: string | null;
+  campaign: string | null;
+  sessions: number;
+  visitors: number;
+};
+
+type DeviceMetric = {
+  device_type: "mobile" | "tablet" | "desktop" | "unknown";
+  sessions: number;
+  visitors: number;
+};
+
+type AcquisitionSummary = {
+  total_sessions: number;
+  total_visitors: number;
+  sources: AcquisitionSource[];
+  devices: DeviceMetric[];
+  updated_at: string;
+};
+
 const RANGES = [7, 30, 90] as const;
 type ChartMetric = "visitors" | "sessions" | "page_views";
 const CHART_OPTIONS: { key: ChartMetric; label: string; color: string }[] = [
@@ -103,6 +129,31 @@ function formatDay(value: string): string {
 
 function formatPath(path: string): string {
   return path === "/" ? "Beranda" : path;
+}
+
+function formatSource(source: AcquisitionSource): string {
+  const labels: Record<AcquisitionSource["category"], string> = {
+    direct: "Direct",
+    search: "Mesin pencari",
+    social: "Media sosial",
+    referral: "Referral",
+    campaign: "Kampanye",
+    unknown: "Belum diketahui",
+  };
+  if (source.category === "campaign" && source.detail) {
+    return labels[source.category] + " · " + source.detail;
+  }
+  return labels[source.category];
+}
+
+function formatDevice(device: DeviceMetric["device_type"]): string {
+  const labels: Record<DeviceMetric["device_type"], string> = {
+    mobile: "Ponsel",
+    tablet: "Tablet",
+    desktop: "Desktop",
+    unknown: "Belum diketahui",
+  };
+  return labels[device];
 }
 
 function MetricCard({
@@ -175,6 +226,7 @@ export default function AnalyticsDashboard() {
   const [summary, setSummary] = useState<AnalyticsSummary | null>(null);
   const [engagement, setEngagement] = useState<EngagementSummary | null>(null);
   const [liveStats, setLiveStats] = useState<RealtimeAnalytics | null>(null);
+  const [acquisition, setAcquisition] = useState<AcquisitionSummary | null>(null);
   const [liveMetric, setLiveMetric] = useState<"visitors" | "page_views">("visitors");
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -184,18 +236,24 @@ export default function AnalyticsDashboard() {
 
   const refresh = useCallback(async () => {
     try {
-      const [summaryResult, engagementResult, liveResult] = await Promise.all([
+      const [summaryResult, engagementResult, liveResult, acquisitionResult] = await Promise.all([
         supabase.rpc("fude_admin_analytics_summary", { p_days: days }),
         supabase.rpc("fude_admin_analytics_engagement", { p_days: days }),
         supabase.rpc("fude_admin_analytics_realtime", { p_minutes: 60 }),
+        supabase.rpc("fude_admin_analytics_acquisition", { p_days: days }),
       ]);
       const requestError =
-        summaryResult.error || engagementResult.error || liveResult.error;
+        summaryResult.error ||
+        engagementResult.error ||
+        liveResult.error ||
+        acquisitionResult.error;
 
       if (requestError) {
         const message = requestError.message || "";
         if (message.includes("ADMIN_REQUIRED")) {
           setError("Akun ini belum terdaftar sebagai admin Fude.");
+        } else if (message.includes("fude_admin_analytics_acquisition")) {
+          setError("Analitik sumber dan perangkat belum aktif. Jalankan migration 20261209000800_fude_analytics_acquisition.sql di Supabase.");
         } else if (message.includes("fude_admin_analytics_realtime")) {
           setError("Grafik realtime belum aktif. Jalankan migration 20261209000500_fude_analytics_realtime.sql di Supabase.");
         } else if (
@@ -210,6 +268,7 @@ export default function AnalyticsDashboard() {
         setSummary(summaryResult.data as AnalyticsSummary);
         setEngagement(engagementResult.data as EngagementSummary);
         setLiveStats(liveResult.data as RealtimeAnalytics);
+        setAcquisition(acquisitionResult.data as AcquisitionSummary);
         setError("");
         setLastUpdated(new Date());
       }
@@ -273,6 +332,10 @@ export default function AnalyticsDashboard() {
     ...liveMinutes.map((item) => item[liveMetric])
   );
   const currentLiveValue = liveStats?.active_visitors ?? summary?.active_visitors ?? 0;
+  const sourceRows = acquisition?.sources ?? [];
+  const deviceRows = acquisition?.devices ?? [];
+  const maxSourceSessions = Math.max(1, ...sourceRows.map((source) => source.sessions));
+  const maxDeviceSessions = Math.max(1, ...deviceRows.map((device) => device.sessions));
 
   return (
     <div className="mx-auto max-w-7xl space-y-5 pb-12">
@@ -582,6 +645,156 @@ export default function AnalyticsDashboard() {
               <div className="mt-6 rounded-xl border border-white/[0.06] bg-white/[0.025] p-3">
                 <div className="flex items-center justify-between text-xs"><span className="text-[#94A3B8]">Total ID pengunjung periode ini</span><span className="font-bold tabular-nums text-[#F1EBDD]">{formatNumber(periodVisitors)}</span></div>
                 <p className="mt-2 text-[10px] leading-5 text-[#94A3B8]">Pengunjung baru: pertama kali tercatat dalam rentang ini. Pengunjung kembali: sudah tercatat sebelum awal rentang ini dan membuka halaman lagi selama periode ini. Kedua kategori tidak tumpang tindih.</p>
+              </div>
+            </div>
+          </section>
+
+          <section className="grid grid-cols-1 gap-4 xl:grid-cols-[1.3fr_1fr]">
+            <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+              <div className="flex items-start justify-between gap-3">
+                <PanelTitle
+                  eyebrow="ACQUISITION"
+                  title="Sumber pengunjung"
+                  detail={"Asal sesi pengunjung selama " + days + " hari terakhir."}
+                />
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#38BDF8]/20 bg-[#38BDF8]/[0.07] text-[#7DD3FC]">
+                  <Globe2 size={17} />
+                </span>
+              </div>
+
+              {sourceRows.length > 0 ? (
+                <div className="mt-5 space-y-4">
+                  {sourceRows.map((source, index) => (
+                    <div key={[
+                      source.category,
+                      source.detail ?? "",
+                      source.medium ?? "",
+                      source.campaign ?? "",
+                      index,
+                    ].join("-")}>
+                      <div className="flex items-start justify-between gap-3 text-xs">
+                        <div className="min-w-0">
+                          <p className="truncate font-semibold text-[#E2E8F0]">
+                            {formatSource(source)}
+                          </p>
+                          {source.category !== "campaign" && source.detail && (
+                            <p className="mt-0.5 truncate text-[10px] text-[#8193AA]">
+                              {source.detail}
+                            </p>
+                          )}
+                          {source.medium && (
+                            <p className="mt-0.5 truncate text-[10px] text-[#8193AA]">
+                              Medium: {source.medium}
+                              {source.campaign ? " · Campaign: " + source.campaign : ""}
+                            </p>
+                          )}
+                          {source.category === "unknown" && (
+                            <p className="mt-0.5 text-[10px] text-[#8193AA]">
+                              Sesi lama sebelum tracking sumber aktif
+                            </p>
+                          )}
+                        </div>
+                        <div className="shrink-0 text-right">
+                          <p className="font-bold tabular-nums text-[#E2E8F0]">
+                            {formatNumber(source.sessions)} sesi
+                          </p>
+                          <p className="mt-0.5 text-[10px] tabular-nums text-[#94A3B8]">
+                            {formatNumber(source.visitors)} ID
+                          </p>
+                        </div>
+                      </div>
+                      <div className="ml-0 mt-2 h-1.5 overflow-hidden rounded-full bg-[#26364B]">
+                        <div
+                          className="h-full rounded-full bg-gradient-to-r from-[#22D3EE] to-[#818CF8] transition-all"
+                          style={{ width: (source.sessions / maxSourceSessions) * 100 + "%" }}
+                        />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p className="mt-8 text-center text-xs text-[#94A3B8]">
+                  Data sumber akan muncul setelah ada kunjungan baru dengan tracker terbaru.
+                </p>
+              )}
+
+              <div className="mt-5 rounded-xl border border-[#29384C] bg-[#1B293B] p-3">
+                <p className="text-[10px] leading-5 text-[#94A3B8]">
+                  Pengelompokan sumber dihitung per sesi. Satu ID browser dapat muncul di beberapa sumber apabila kembali melalui kanal yang berbeda.
+                </p>
+              </div>
+            </div>
+
+            <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+              <div className="flex items-start justify-between gap-3">
+                <PanelTitle
+                  eyebrow="DEVICES"
+                  title="Perangkat pengunjung"
+                  detail={"Perkiraan perangkat yang digunakan dalam " + days + " hari terakhir."}
+                />
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#818CF8]/20 bg-[#818CF8]/[0.07] text-[#A5B4FC]">
+                  <Monitor size={17} />
+                </span>
+              </div>
+
+              {deviceRows.length > 0 ? (
+                <div className="mt-5 space-y-5">
+                  {deviceRows.map((device) => {
+                    const DeviceIcon =
+                      device.device_type === "mobile"
+                        ? Smartphone
+                        : device.device_type === "tablet"
+                          ? Tablet
+                          : Monitor;
+                    const percent =
+                      acquisition && acquisition.total_sessions > 0
+                        ? (device.sessions / acquisition.total_sessions) * 100
+                        : 0;
+                    return (
+                      <div key={device.device_type}>
+                        <div className="flex items-center justify-between gap-3">
+                          <div className="flex min-w-0 items-center gap-2.5">
+                            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[#34465D] bg-[#1B293B] text-[#A5B4FC]">
+                              <DeviceIcon size={16} />
+                            </span>
+                            <div className="min-w-0">
+                              <p className="text-xs font-semibold text-[#E2E8F0]">
+                                {formatDevice(device.device_type)}
+                              </p>
+                              <p className="mt-0.5 text-[10px] text-[#8193AA]">
+                                {formatNumber(device.visitors)} ID pengunjung
+                              </p>
+                            </div>
+                          </div>
+                          <div className="shrink-0 text-right">
+                            <p className="text-sm font-bold tabular-nums text-[#E2E8F0]">
+                              {formatNumber(device.sessions)}
+                            </p>
+                            <p className="text-[10px] tabular-nums text-[#94A3B8]">
+                              {formatDecimal(percent)}%
+                            </p>
+                          </div>
+                        </div>
+                        <div className="ml-11 mt-2 h-1.5 overflow-hidden rounded-full bg-[#26364B]">
+                          <div
+                            className="h-full rounded-full bg-gradient-to-r from-[#818CF8] to-[#22D3EE] transition-all"
+                            style={{ width: percent + "%" }}
+                          />
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              ) : (
+                <p className="mt-8 text-center text-xs text-[#94A3B8]">
+                  Data perangkat akan muncul setelah ada kunjungan baru dengan tracker terbaru.
+                </p>
+              )}
+
+              <div className="mt-5 rounded-xl border border-[#29384C] bg-[#1B293B] p-3">
+                <p className="text-[10px] leading-5 text-[#94A3B8]">
+                  Jenis perangkat diperkirakan dari informasi browser, lalu disimpan sebagai kategori Mobile, Tablet, atau Desktop. User-agent mentah tidak disimpan.
+                </p>
               </div>
             </div>
           </section>
