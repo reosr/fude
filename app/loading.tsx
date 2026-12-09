@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Loading() {
   return (
     <div className="fixed inset-0 bg-[#121110] flex flex-col items-center justify-center z-[100]">
@@ -8,9 +10,12 @@ export default function Loading() {
         <div className="absolute inset-0 bg-[#C93438] rounded-full blur-[100px] opacity-30 animate-pulse"></div>
         
         {/* Logo Fude dengan Animasi Melayang */}
-        <img
+        <Image
           src="/logo.webp"
           alt="Memuat aplikasi Fude"
+          width={320}
+          height={320}
+          priority
           className="w-48 h-48 md:w-72 md:h-72 lg:w-80 lg:h-80 object-contain relative z-10 animate-float-breath"
         />
       </div>
