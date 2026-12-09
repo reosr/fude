@@ -123,14 +123,16 @@ export default function KanaPractice({
   }, [characters]);
 
   const moveToNextQuestion = useCallback(() => {
-    setQuestion((previousQuestion) =>
-      createQuestion(characters, previousQuestion?.target.kanji)
+    const nextQuestion = createQuestion(
+      characters,
+      question?.target.kanji
     );
+    setQuestion(nextQuestion);
     setQuestionNumber((previous) => previous + 1);
     setCountdown(3);
     setFeedback(null);
     setSelectedAnswer(null);
-  }, [characters]);
+  }, [characters, question]);
 
   useEffect(() => {
     if (!isRunning || !question || feedback !== null) return;
