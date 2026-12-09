@@ -1423,7 +1423,7 @@ export default function JLPTQuiz({
         </div>
       )}
 
-      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-6 md:p-8 shadow-xl mt-4">
+      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-4 md:p-8 shadow-xl mt-4">
         <div className="flex items-center gap-3 border-b border-[#33312E] pb-4 mb-6">
           <button
             onClick={() => {
@@ -1729,7 +1729,7 @@ export default function JLPTQuiz({
             )}
 
             {currentQ.type === "sentence-composition" ? (
-              <div className="mb-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div className="mb-5 grid grid-cols-1 gap-2 sm:mb-8 sm:gap-3 sm:grid-cols-2">
                 {currentQ.options.map((option, index) => {
                   const isSelected = selectedAnswer === index;
 
@@ -1740,7 +1740,7 @@ export default function JLPTQuiz({
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
                       aria-label={`Pilih potongan nomor ${index + 1}`}
-                      className={`flex min-h-[68px] w-full items-center gap-3 rounded-xl border px-4 py-4 text-left transition-all ${isSelected
+                      className={`flex min-h-14 sm:min-h-[68px] w-full items-center gap-2 sm:gap-3 rounded-xl border px-3 py-3 sm:px-4 sm:py-4 text-left transition-all ${isSelected
                         ? "border-[#C93438] bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20"
                         : "border-[#33312E] bg-[#262523] text-[#EAE6DD] hover:border-[#C93438]"
                       }`}
@@ -1761,7 +1761,7 @@ export default function JLPTQuiz({
                 })}
               </div>
             ) : showNumberedListeningOptions ? (
-              <div className="mb-8 grid grid-cols-3 gap-3">
+              <div className="mb-5 grid grid-cols-3 gap-2 sm:mb-8 sm:gap-3">
                 {currentQ.options.map((option, index) => {
                   const isSelected = selectedAnswer === index;
                   return (
@@ -1771,7 +1771,7 @@ export default function JLPTQuiz({
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || !isListeningAudioReady}
                       aria-label={`Pilih jawaban nomor ${index + 1}`}
-                      className={`flex min-h-24 items-center justify-center rounded-xl border text-2xl font-black transition-all ${
+                      className={`flex min-h-16 sm:min-h-24 items-center justify-center rounded-xl border text-xl sm:text-2xl font-black transition-all ${
                         isSelected
                           ? "border-[#C93438] bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20"
                           : "border-[#33312E] bg-[#262523] text-[#EAE6DD] hover:border-[#C93438]"
@@ -1783,7 +1783,7 @@ export default function JLPTQuiz({
                 })}
               </div>
             ) : (
-              <div className="space-y-3 mb-8">
+              <div className="space-y-2 sm:space-y-3 mb-5 sm:mb-8">
                 {currentQ.options.map((option, index) => {
                   const isSelected = selectedAnswer === index;
 
@@ -1800,7 +1800,7 @@ export default function JLPTQuiz({
                       key={index}
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
-                      className={`w-full text-left px-5 py-4 rounded-xl border transition-all text-base md:text-lg font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B] ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
+                      className={`w-full min-h-12 text-left px-3 py-3 sm:px-5 sm:py-4 rounded-xl border transition-all text-base md:text-lg font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B] ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
                     >
                       <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
                         html={option}
