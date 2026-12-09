@@ -1,6 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
+import { ArrowUpRight, BarChart3 } from "lucide-react";
 import type { User } from "@supabase/supabase-js";
 import { createClient } from "@/lib/supabase/client";
 import { connectAndSyncFudeNow } from "@/lib/supabase/sync-engine";
@@ -15,6 +17,7 @@ export default function GoogleAuthButton() {
   const supabase = useMemo(() => createClient(), []);
 
   const [user, setUser] = useState<User | null>(null);
+  const [isAdmin, setIsAdmin] = useState(false);
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
   const [modalOpen, setModalOpen] = useState(false);
@@ -59,6 +62,7 @@ export default function GoogleAuthButton() {
       }
 
       setUser(currentUser);
+      setIsAdmin(false);
       setModalOpen(false);
 
       // Popup desktop tidak selalu memicu event auth pada halaman utama.
@@ -113,6 +117,7 @@ export default function GoogleAuthButton() {
     } = supabase.auth.onAuthStateChange((_event, session) => {
       if (!mounted) return;
       setUser(session?.user ?? null);
+      setIsAdmin(false);
       setLoading(false);
     });
 
@@ -142,6 +147,35 @@ export default function GoogleAuthButton() {
       window.removeEventListener("message", handleMessage);
     };
   }, [supabase, completeLogin]);
+
+  // Tampilkan akses admin hanya setelah status akun diverifikasi oleh Supabase.
+  useEffect(() => {
+    if (!user) return;
+
+    let active = true;
+
+    const checkAdminAccess = async () => {
+      try {
+        const { data, error: adminError } = await supabase
+          .from("fude_analytics_admins")
+          .select("user_id")
+          .eq("user_id", user.id)
+          .maybeSingle();
+
+        if (active) {
+          setIsAdmin(!adminError && Boolean(data));
+        }
+      } catch {
+        if (active) setIsAdmin(false);
+      }
+    };
+
+    void checkAdminAccess();
+
+    return () => {
+      active = false;
+    };
+  }, [supabase, user]);
 
   // Login lewat halaman Google biasa (pindah halaman penuh).
   const startRedirectLogin = async () => {
@@ -280,6 +314,7 @@ export default function GoogleAuthButton() {
 
       await resetFudeLocalAccountData();
       setUser(null);
+      setIsAdmin(false);
       setModalOpen(false);
       clearNoticeTimer();
       setNotice("");
@@ -331,6 +366,28 @@ export default function GoogleAuthButton() {
             {user ? "Kelola Akun" : "Masuk / Daftar"}
           </button>
         </div>
+
+        {isAdmin && (
+          <Link
+            href="/admin"
+            className="mt-4 flex items-center justify-between gap-3 rounded-xl border border-[#B8860B]/35 bg-gradient-to-r from-[#B8860B]/10 to-[#C93438]/10 px-4 py-3 transition-colors hover:border-[#B8860B]/60 hover:bg-[#B8860B]/15"
+          >
+            <span className="flex min-w-0 items-center gap-3">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#B8860B]/30 bg-[#B8860B]/10 text-[#E7C46A]">
+                <BarChart3 size={19} />
+              </span>
+              <span className="min-w-0">
+                <span className="block text-sm font-bold text-[#F1EBDD]">
+                  Panel Admin
+                </span>
+                <span className="mt-0.5 block text-xs text-[#A3A099]">
+                  Analitik pengunjung Fude
+                </span>
+              </span>
+            </span>
+            <ArrowUpRight size={18} className="shrink-0 text-[#D6AD4F]" />
+          </Link>
+        )}
 
         {notice && (
           <p className="mt-3 text-xs text-emerald-400" role="status">
