@@ -46,6 +46,42 @@ function jsonError(status: number, error: string) {
   return Response.json({ error }, { status });
 }
 
+async function readLimitedBody(request: Request, maxBytes: number) {
+  const reader = request.body?.getReader();
+  if (!reader) return "";
+
+  const chunks: Uint8Array[] = [];
+  let totalBytes = 0;
+
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (!value) continue;
+
+      totalBytes += value.byteLength;
+      if (totalBytes > maxBytes) {
+        await reader.cancel();
+        return null;
+      }
+
+      chunks.push(value);
+    }
+  } finally {
+    reader.releaseLock();
+  }
+
+  const body = new Uint8Array(totalBytes);
+  let offset = 0;
+
+  for (const chunk of chunks) {
+    body.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+
+  return new TextDecoder("utf-8", { fatal: true }).decode(body);
+}
+
 function isLocalHostname(hostname: string) {
   if (
     hostname === "localhost" ||
@@ -214,15 +250,21 @@ export async function POST(request: Request) {
     return jsonError(415, "JSON_REQUIRED");
   }
 
-  const contentLength = Number(request.headers.get("content-length") ?? "0");
-  if (contentLength > 4096) {
-    return jsonError(413, "PAYLOAD_TOO_LARGE");
+  const contentLengthHeader = request.headers.get("content-length");
+  if (contentLengthHeader !== null) {
+    const contentLength = Number(contentLengthHeader);
+    if (!Number.isSafeInteger(contentLength) || contentLength < 0) {
+      return jsonError(400, "INVALID_CONTENT_LENGTH");
+    }
+    if (contentLength > 4096) {
+      return jsonError(413, "PAYLOAD_TOO_LARGE");
+    }
   }
 
   let payload: unknown;
   try {
-    const rawBody = await request.text();
-    if (rawBody.length > 4096) {
+    const rawBody = await readLimitedBody(request, 4096);
+    if (rawBody === null) {
       return jsonError(413, "PAYLOAD_TOO_LARGE");
     }
     payload = JSON.parse(rawBody);
