@@ -10,8 +10,10 @@ body {
   transition: padding-left 300ms ease-in-out;
 }
 
-.fude-sidebar-collapsed .fude-main-content {
-  padding-left: 4rem !important;
+@media (min-width: 768px) {
+  .fude-sidebar-collapsed .fude-main-content {
+    padding-left: 4rem !important;
+  }
 }
 
 /* Class khusus buat font Mincho */
