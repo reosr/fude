@@ -120,6 +120,22 @@ export default function FudeSyncManager() {
     function scheduleSync(delay = 800) {
       if (!mounted) return;
 
+      // Semua pemicu sinkronisasi harus menunggu reset akun selesai,
+      // bukan hanya event SIGNED_IN/INITIAL_SESSION.
+      if (pendingAccountReset) {
+        const resetTask = pendingAccountReset;
+        void resetTask
+          .then(() => {
+            if (mounted && pendingAccountReset === null) {
+              scheduleSync(delay);
+            }
+          })
+          .catch((error) => {
+            console.error("Reset akun gagal sebelum sinkronisasi:", error);
+          });
+        return;
+      }
+
       cancelScheduledSync();
 
       timer = setTimeout(() => {
