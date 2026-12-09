@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { notifyFudeLocalDataChanged } from "./supabase/events";
+import { trackFudeAnalyticsEvent } from "./analytics-events";
 
 export type IrodoriRating = 1 | 2 | 3;
 
@@ -155,6 +156,12 @@ export function completeIrodoriLesson(lessonId: string): void {
   writeProgress({
     ...current,
     completedLessons: [...current.completedLessons, lessonId],
+  });
+
+  trackFudeAnalyticsEvent({
+    name: "material_completed",
+    category: "irodori",
+    key: lessonId,
   });
 }
 
