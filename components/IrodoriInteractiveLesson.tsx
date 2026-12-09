@@ -21,7 +21,6 @@ import {
   useIrodoriProgress,
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
-import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 
 export type IrodoriLessonTask = {
   prompt: ReactNode;
@@ -103,13 +102,7 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
   const resetSimulations = () => { setSimulationChoices({}); setSimulationChecked({}); };
   const finishLesson = () => {
     if (!canComplete || isCompleted) return;
-
     completeIrodoriLesson(lessonId);
-    trackFudeAnalyticsEvent({
-      name: "material_completed",
-      category: "irodori",
-      key: lessonId,
-    });
   };
 
   return (
