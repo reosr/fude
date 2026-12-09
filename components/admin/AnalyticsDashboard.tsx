@@ -195,6 +195,45 @@ type RetentionSummary = {
   updated_at: string;
 };
 
+type LearningRetentionMeasure = {
+  eligible_visitors: number;
+  retained_visitors: number;
+  rate: number | null;
+  quiz_visitors: number;
+  quiz_rate: number | null;
+};
+
+type LearningRetentionCohort = {
+  date: string;
+  cohort_size: number;
+  day_1: number | null;
+  day_7: number | null;
+  day_30: number | null;
+};
+
+type RepeatedMaterial = {
+  category: "bab" | "irodori" | "jlpt";
+  key: string;
+  label: string;
+  repeat_visitors: number;
+  revisit_days: number;
+  unique_visitors: number;
+};
+
+type LearningRetentionSummary = {
+  days: number;
+  cohort_start: string;
+  cohort_end: string;
+  cohort_count: number;
+  cohort_visitors: number;
+  day_1: LearningRetentionMeasure;
+  day_7: LearningRetentionMeasure;
+  day_30: LearningRetentionMeasure;
+  cohorts: LearningRetentionCohort[];
+  repeat_materials: RepeatedMaterial[];
+  updated_at: string;
+};
+
 const RANGES = [7, 30, 90] as const;
 type ChartMetric = "visitors" | "sessions" | "page_views";
 const CHART_OPTIONS: { key: ChartMetric; label: string; color: string }[] = [
@@ -397,6 +436,7 @@ export default function AnalyticsDashboard() {
   const [funnel, setFunnel] = useState<UsageFunnel | null>(null);
   const [materials, setMaterials] = useState<MaterialPerformance | null>(null);
   const [retention, setRetention] = useState<RetentionSummary | null>(null);
+  const [learningRetention, setLearningRetention] = useState<LearningRetentionSummary | null>(null);
   const [liveMetric, setLiveMetric] = useState<"visitors" | "page_views">("visitors");
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -410,7 +450,7 @@ export default function AnalyticsDashboard() {
 
   const refresh = useCallback(async () => {
     try {
-      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult, journeyResult, funnelResult, materialsResult, retentionResult] = await Promise.all([
+      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult, journeyResult, funnelResult, materialsResult, retentionResult, learningRetentionResult] = await Promise.all([
         supabase.rpc("fude_admin_analytics_summary", { p_days: days }),
         supabase.rpc("fude_admin_analytics_engagement", { p_days: days }),
         supabase.rpc("fude_admin_analytics_realtime", { p_minutes: 60 }),
@@ -420,6 +460,7 @@ export default function AnalyticsDashboard() {
         supabase.rpc("fude_admin_analytics_funnel", { p_days: days }),
         supabase.rpc("fude_admin_analytics_materials", { p_days: days }),
         supabase.rpc("fude_admin_analytics_retention", { p_days: days }),
+        supabase.rpc("fude_admin_analytics_learning_retention", { p_days: days }),
       ]);
       const requestError =
         summaryResult.error ||
@@ -465,12 +506,18 @@ export default function AnalyticsDashboard() {
         const retentionData = retentionResult.data as RetentionSummary | null;
         const retentionSchemaReady =
           !retentionResult.error && Array.isArray(retentionData?.cohorts);
+        const learningRetentionData = learningRetentionResult.data as LearningRetentionSummary | null;
+        const learningRetentionSchemaReady =
+          !learningRetentionResult.error &&
+          Array.isArray(learningRetentionData?.cohorts) &&
+          Array.isArray(learningRetentionData?.repeat_materials);
 
         setComparison(comparisonResult.data as PeriodComparison);
         setJourney(journeySchemaReady ? journeyData : null);
         setFunnel(funnelSchemaReady ? funnelData : null);
         setMaterials(materialsSchemaReady ? materialsData : null);
         setRetention(retentionSchemaReady ? retentionData : null);
+        setLearningRetention(learningRetentionSchemaReady ? learningRetentionData : null);
         setError(
           !journeySchemaReady
             ? "Analitik perjalanan perlu diperbarui. Jalankan migration 20261209001200_fude_analytics_journey_accuracy.sql di Supabase."
@@ -480,7 +527,9 @@ export default function AnalyticsDashboard() {
                 ? "Performa materi belum aktif. Jalankan migration 20261210001500_fude_analytics_material_performance.sql di Supabase."
                 : !retentionSchemaReady
                   ? "Retensi pengunjung belum aktif. Jalankan migration 20261210001700_fude_analytics_retention.sql di Supabase."
-                  : ""
+                  : !learningRetentionSchemaReady
+                    ? "Retensi pembelajar belum aktif. Jalankan migration 20261210001800_fude_analytics_learning_retention.sql di Supabase."
+                    : ""
         );
         setLastUpdated(new Date());
       }
@@ -839,6 +888,141 @@ export default function AnalyticsDashboard() {
 
             <p className="mt-4 text-[10px] leading-5 text-[#8193AA]">
               Aktif berarti membuka minimal satu halaman pada tanggal tersebut. Cohort yang belum melewati hari target tidak masuk perhitungan. ID pengunjung berasal dari browser/perangkat, tidak digabung lintas perangkat. Data sebelum tracking produksi aktif tidak dihitung.
+            </p>
+          </section>
+
+          <section className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <PanelTitle
+                eyebrow="LEARNER RETENTION"
+                title="Retensi pembelajar"
+                detail="Mengukur pengunjung yang kembali membuka modul belajar, bukan sekadar kembali ke halaman Fude."
+              />
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#2DD4BF]/20 bg-[#2DD4BF]/[0.07] text-[#5EEAD4]">
+                <BookOpen size={17} />
+              </span>
+            </div>
+
+            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+              {([
+                { key: "day_1", label: "BELAJAR KEMBALI · HARI 1" },
+                { key: "day_7", label: "BELAJAR KEMBALI · HARI 7" },
+                { key: "day_30", label: "BELAJAR KEMBALI · HARI 30" },
+              ] as const).map((item) => {
+                const measure = learningRetention?.[item.key];
+                const hasEligible = (measure?.eligible_visitors ?? 0) > 0;
+
+                return (
+                  <div key={item.key} className="rounded-xl border border-[#29384C] bg-[#111925]/80 p-4">
+                    <p className="text-[10px] font-bold tracking-[0.12em] text-[#B1BECE]">{item.label}</p>
+                    <p className="mt-3 text-2xl font-black tabular-nums text-[#F1F5F9]">
+                      {typeof measure?.rate === "number" ? formatDecimal(measure.rate) + "%" : "—"}
+                    </p>
+                    <p className="mt-1 text-[10px] text-[#94A3B8]">
+                      {hasEligible
+                        ? formatNumber(measure?.retained_visitors ?? 0) +
+                          " dari " +
+                          formatNumber(measure?.eligible_visitors ?? 0) +
+                          " pembelajar kembali"
+                        : "Belum cukup data untuk dihitung"}
+                    </p>
+                    <div className="mt-3 border-t border-white/[0.07] pt-3">
+                      <p className="text-[10px] text-[#7DD3FC]">
+                        Kuis selesai: {hasEligible ? formatNumber(measure?.quiz_visitors ?? 0) : "—"}
+                        {typeof measure?.quiz_rate === "number" ? " · " + formatDecimal(measure.quiz_rate) + "%" : ""}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="mt-5">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <p className="text-xs font-bold text-[#E2E8F0]">Retensi per cohort belajar</p>
+                <span className="text-[10px] text-[#8193AA]">Maksimal 14 cohort terbaru</span>
+              </div>
+              {learningRetention && learningRetention.cohorts.length > 0 ? (
+                <div className="overflow-x-auto rounded-xl border border-[#29384C]">
+                  <table className="w-full min-w-[520px] text-left text-xs">
+                    <thead className="bg-[#1B293B] text-[10px] uppercase tracking-[0.1em] text-[#94A3B8]">
+                      <tr>
+                        <th className="px-3 py-3 font-semibold">Mulai belajar</th>
+                        <th className="px-3 py-3 text-right font-semibold">Pembelajar</th>
+                        <th className="px-3 py-3 text-right font-semibold">D1</th>
+                        <th className="px-3 py-3 text-right font-semibold">D7</th>
+                        <th className="px-3 py-3 text-right font-semibold">D30</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-white/[0.06]">
+                      {learningRetention.cohorts.map((cohort) => (
+                        <tr key={cohort.date} className="text-[#CBD5E1]">
+                          <td className="whitespace-nowrap px-3 py-3 tabular-nums">{cohort.date}</td>
+                          <td className="px-3 py-3 text-right tabular-nums">{formatNumber(cohort.cohort_size)}</td>
+                          <td className="px-3 py-3 text-right tabular-nums">
+                            {typeof cohort.day_1 === "number" ? formatDecimal(cohort.day_1) + "%" : "—"}
+                          </td>
+                          <td className="px-3 py-3 text-right tabular-nums">
+                            {typeof cohort.day_7 === "number" ? formatDecimal(cohort.day_7) + "%" : "—"}
+                          </td>
+                          <td className="px-3 py-3 text-right tabular-nums">
+                            {typeof cohort.day_30 === "number" ? formatDecimal(cohort.day_30) + "%" : "—"}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              ) : (
+                <div className="rounded-xl border border-dashed border-white/[0.09] p-5 text-center">
+                  <p className="text-xs text-[#B1BECE]">Belum ada cohort belajar yang tercatat.</p>
+                </div>
+              )}
+            </div>
+
+            <div className="mt-5">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <p className="text-xs font-bold text-[#E2E8F0]">Materi yang dibuka kembali</p>
+                <span className="text-[10px] text-[#8193AA]">Berbeda tanggal dalam {days} hari terakhir</span>
+              </div>
+              {learningRetention && learningRetention.repeat_materials.length > 0 ? (
+                <div className="overflow-hidden rounded-xl border border-[#29384C]">
+                  {learningRetention.repeat_materials.map((material, index) => (
+                    <div
+                      key={material.category + "-" + material.key}
+                      className="flex flex-wrap items-center justify-between gap-3 border-b border-white/[0.06] bg-[#111925]/80 px-3 py-3 last:border-b-0"
+                    >
+                      <div className="flex min-w-0 items-center gap-3">
+                        <span className="w-5 shrink-0 text-[10px] font-bold tabular-nums text-[#7DD3FC]">
+                          {String(index + 1).padStart(2, "0")}
+                        </span>
+                        <div className="min-w-0">
+                          <p className="truncate text-xs font-semibold text-[#E2E8F0]">{material.label}</p>
+                          <p className="mt-1 text-[10px] text-[#94A3B8]">
+                            {material.category === "bab" ? "Minna no Nihongo / N3" : material.category === "irodori" ? "Irodori" : "JLPT"}
+                          </p>
+                        </div>
+                      </div>
+                      <div className="shrink-0 text-right">
+                        <p className="text-xs font-bold tabular-nums text-[#E2E8F0]">
+                          {formatNumber(material.repeat_visitors)} pengunjung
+                        </p>
+                        <p className="mt-1 text-[10px] tabular-nums text-[#94A3B8]">
+                          {formatNumber(material.revisit_days)} hari kunjungan ulang
+                        </p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="rounded-xl border border-dashed border-white/[0.09] p-5 text-center">
+                  <p className="text-xs text-[#B1BECE]">Belum ada materi yang tercatat dibuka pada beberapa tanggal berbeda.</p>
+                </div>
+              )}
+            </div>
+
+            <p className="mt-4 text-[10px] leading-5 text-[#8193AA]">
+              Hari belajar dihitung saat pengunjung membuka modul Belajar, Irodori, JLPT, kosakata, konjugasi, flashcard, baca, terjemahan, bentuk kata, atau ungkapan praktis. Kuis dihitung ketika selesai, bukan saat mulai. Materi dibuka kembali berarti ID browser yang sama membuka materi tersebut pada lebih dari satu tanggal. Jawaban kuis dan isi materi tidak disimpan.
             </p>
           </section>
 
