@@ -28,6 +28,36 @@ export default function FudeSyncManager() {
     let timer: ReturnType<typeof setTimeout> | null = null;
     let realtimeChannel: ReturnType<typeof supabase.channel> | null = null;
     let realtimeUserId: string | null = null;
+    let pendingAccountReset: Promise<void> | null = null;
+
+    function resetLocalAccountBeforeNextSync(): Promise<void> {
+      if (pendingAccountReset) return pendingAccountReset;
+
+      const task = resetFudeLocalAccountData();
+      const trackedTask = task.finally(() => {
+        if (pendingAccountReset === trackedTask) {
+          pendingAccountReset = null;
+        }
+      });
+
+      pendingAccountReset = trackedTask;
+      return trackedTask;
+    }
+
+    async function scheduleSyncAfterAccountReset(): Promise<void> {
+      const resetTask = pendingAccountReset;
+
+      if (resetTask) {
+        try {
+          await resetTask;
+        } catch (error) {
+          console.error("Gagal menyelesaikan reset akun sebelum sinkronisasi:", error);
+          return;
+        }
+      }
+
+      if (mounted) scheduleSync(0);
+    }
 
     function cancelScheduledSync() {
       if (timer !== null) {
@@ -173,10 +203,25 @@ export default function FudeSyncManager() {
 
     const {
       data: { subscription },
-    } = supabase.auth.onAuthStateChange((event) => {
+    } = supabase.auth.onAuthStateChange((event, session) => {
       if (event === "SIGNED_IN" || event === "INITIAL_SESSION") {
-        // Perangkat baru akan ditautkan otomatis jika penggabungan aman.
-        scheduleSync(0);
+        const nextUserId = session?.user?.id ?? null;
+        const boundUserId = getFudeSyncAccount();
+
+        // Jika sesi berganti akun tanpa SIGNED_OUT, bersihkan cache akun
+        // sebelumnya sebelum data akun baru dimuat atau disinkronkan.
+        if (
+          nextUserId &&
+          boundUserId &&
+          boundUserId !== nextUserId
+        ) {
+          cancelScheduledSync();
+          stopRealtimeChannel();
+          void resetLocalAccountBeforeNextSync();
+        }
+
+        // Jangan mulai sinkronisasi sebelum reset logout/pergantian akun selesai.
+        void scheduleSyncAfterAccountReset();
       }
 
       if (event === "SIGNED_OUT") {
@@ -184,7 +229,7 @@ export default function FudeSyncManager() {
         stopRealtimeChannel();
 
         if (getFudeSyncAccount()) {
-          void resetFudeLocalAccountData();
+          void resetLocalAccountBeforeNextSync();
         }
       }
     });
