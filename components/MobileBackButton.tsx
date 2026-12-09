@@ -11,7 +11,7 @@ type BackNavigation = {
 };
 
 function getBackNavigation(pathname: string): BackNavigation | null {
-  if (!pathname || pathname === "/" || pathname === "/belajar") return null;
+  if (!pathname || pathname === "/" || pathname === "/belajar" || pathname === "/flashcard") return null;
 
   if (pathname === "/irodori") {
     return { href: "/", label: "Beranda", scope: "irodori-home" };
