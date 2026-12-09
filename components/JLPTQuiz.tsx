@@ -1549,6 +1549,38 @@ export default function JLPTQuiz({
               </button>
             </div>
 
+            <div className="mb-3 flex gap-2 overflow-x-auto pb-1 scrollbar-hide">
+              {SECTIONS.map((section) => {
+                const sectionQuestions = testSet.sections?.[section.id] || [];
+                if (sectionQuestions.length === 0) return null;
+                const sectionAnswered = sectionQuestions.filter(
+                  (_question, index) => userAnswers[section.id]?.[index] !== undefined
+                ).length;
+                const isActive = activeSection === section.id;
+
+                return (
+                  <button
+                    key={section.id}
+                    type="button"
+                    onClick={() => goToSection(section.id)}
+                    disabled={
+                      isTimerEnabled &&
+                      (expiredExamBlocks.includes(getExamBlockId(section.id)) ||
+                        getExamBlockId(section.id) !== activeExamBlock)
+                    }
+                    aria-current={isActive ? "page" : undefined}
+                    className={`shrink-0 rounded-lg border px-3 py-2 text-[10px] font-bold transition-colors ${
+                      isActive
+                        ? "border-[#C93438] bg-[#C93438]/15 text-[#F0A0A2]"
+                        : "border-[#33312E] bg-[#262523] text-[#A3A099]"
+                    } disabled:cursor-not-allowed disabled:opacity-40`}
+                  >
+                    {section.label} {sectionAnswered}/{sectionQuestions.length}
+                  </button>
+                );
+              })}
+            </div>
+
             <div className="grid grid-cols-5 gap-2">
               {currentQuestions.map((_question, index) => {
                 const isCurrent = currentIndex === index;
