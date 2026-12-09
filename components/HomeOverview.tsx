@@ -20,15 +20,18 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   );
 
   useEffect(() => {
-    setCurrentBab(getProgress());
-
     const heroImages = [
       "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1200&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=1200&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=1200&auto=format&fit=crop",
     ];
 
-    setHeroBg(heroImages[Math.floor(Math.random() * heroImages.length)]);
+    const hydrationTimeout = window.setTimeout(() => {
+      setCurrentBab(getProgress());
+      setHeroBg(heroImages[Math.floor(Math.random() * heroImages.length)]);
+    }, 0);
+
+    return () => window.clearTimeout(hydrationTimeout);
   }, []);
 
   const currentBabData = babTitles.find(
