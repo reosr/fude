@@ -41,7 +41,7 @@ function escapeHtmlText(value: string): string {
 }
 
 /**
- * Beberapa materi Irodori lama menyimpan furigana sebagai string HTML,
+ * Beberapa materi lama menyimpan furigana sebagai string HTML,
  * bukan elemen JSX. Parse hanya tag ruby/rt/rp (dan br), lalu escape seluruh
  * tag lain agar string materi tidak bisa menyisipkan markup aktif.
  * Mendukung tag ruby/rt/rp yang tersimpan sebagai HTML entities, termasuk yang ter-escape dua kali.
@@ -675,7 +675,6 @@ export default function JapaneseReading({
   allowIndexFallback = false,
   allowAutomaticRomaji: allowAutomaticRomajiProp,
 }: Props) {
-  const isIrodoriReading = useIrodoriReadingMode();
   const shouldAllowAutomaticRomaji = allowAutomaticRomajiProp ?? true;
   // String biasa juga dapat diberi ruby, tetapi hanya saat fallback bacaan
   // diizinkan. Soal yang menguji bacaan/penulisan kanji tetap menampilkan target
