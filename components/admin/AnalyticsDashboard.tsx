@@ -1009,13 +1009,13 @@ export default function AnalyticsDashboard() {
                 </div>
               )}
               <p className="mt-4 text-[10px] leading-5 text-[#8193AA]">
-                Sesi dihitung satu kali untuk setiap pasangan halaman. Pengulangan halaman yang sama tidak ditampilkan sebagai perpindahan.
+                Sampel: {formatNumber(journey?.total_sessions ?? 0)} sesi dalam periode ini. Sesi dihitung satu kali untuk setiap pasangan halaman; pengulangan halaman yang sama tidak ditampilkan sebagai perpindahan.
               </p>
             </div>
 
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-1">
               <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
-                <PanelTitle eyebrow="ENTRY PAGES" title="Halaman pertama" detail="Halaman pertama yang tercatat dalam sesi." />
+                <PanelTitle eyebrow="ENTRY PAGES" title="Halaman pertama" detail="Halaman pertama yang tercatat selama periode ini." />
                 {journey && journey.entry_pages.length > 0 ? (
                   <div className="mt-4 space-y-3">
                     {journey.entry_pages.map((page, index) => (
@@ -1034,7 +1034,7 @@ export default function AnalyticsDashboard() {
               </div>
 
               <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
-                <PanelTitle eyebrow="EXIT PAGES" title="Halaman terakhir" detail="Halaman terakhir yang tercatat dalam sesi." />
+                <PanelTitle eyebrow="EXIT PAGES" title="Halaman terakhir" detail="Halaman terakhir yang tercatat selama periode ini." />
                 {journey && journey.exit_pages.length > 0 ? (
                   <div className="mt-4 space-y-3">
                     {journey.exit_pages.map((page, index) => (
