@@ -1580,22 +1580,22 @@
       {
         "id": "b58-g2",
         "type": "grammar",
-        "question": "に代わって／に代わり dapat menyatakan bahwa seseorang bertindak sebagai pengganti pihak lain. Lengkapi kalimat berikut.",
-        "sentence": "部長に（ ___ ）、私が会議で説明します。",
-        "answer": "代わって",
+        "question": "に<ruby>代わって<rt>かわって</rt></ruby>／に<ruby>代わり<rt>かわり</rt></ruby> dapat menyatakan bahwa seseorang bertindak sebagai pengganti pihak lain. Lengkapi kalimat berikut.",
+        "sentence": "<ruby>部長<rt>ぶちょう</rt></ruby>に（ ___ ）、<ruby>私<rt>わたし</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>説明<rt>せつめい</rt></ruby>します。",
+        "answer": "<ruby>代わって<rt>かわって</rt></ruby>",
         "options": [
-          "代わって",
-          "反して",
+          "<ruby>代わって<rt>かわって</rt></ruby>",
+          "<ruby>反して<rt>はんして</rt></ruby>",
           "かかわって",
-          "別として"
+          "<ruby>別として<rt>べつとして</rt></ruby>"
         ],
-        "explanation": "部長に代わって berarti 'mewakili／menggantikan kepala bagian'; pembicara melakukan penjelasan sebagai penggantinya."
+        "explanation": "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>代わって<rt>かわって</rt></ruby> berarti 'mewakili／menggantikan kepala bagian'; pembicara melakukan penjelasan sebagai penggantinya."
       },
       {
         "id": "b58-g3",
         "type": "grammar",
         "question": "Pilih bentuk yang berarti 'bukan berarti tidak bisa'.",
-        "sentence": "少し難しいですが、私にもできないことは（ ___ ）。",
+        "sentence": "<ruby>少し<rt>すこし</rt></ruby><ruby>難しい<rt>むずかしい</rt></ruby>ですが、<ruby>私<rt>わたし</rt></ruby>にもできないことは（ ___ ）。",
         "answer": "ありません",
         "options": [
           "ありません",
@@ -1609,7 +1609,7 @@
         "id": "b58-g4",
         "type": "grammar",
         "question": "Lengkapi kalimat dengan pola yang menyatakan hasil tetap sama betapapun besarnya usaha.",
-        "sentence": "いくら説明して（ ___ ）、彼は納得しなかった。",
+        "sentence": "いくら<ruby>説明<rt>せつめい</rt></ruby>して（ ___ ）、<ruby>彼<rt>かれ</rt></ruby>は<ruby>納得<rt>なっとく</rt></ruby>しなかった。",
         "answer": "も",
         "options": [
           "も",
@@ -1623,7 +1623,7 @@
         "id": "b58-g5",
         "type": "grammar",
         "question": "Pilih pola untuk menyatakan 'sekalipun hujan turun'.",
-        "sentence": "たとえ雨が降っ（ ___ ）、試合を続けます。",
+        "sentence": "たとえ<ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>（ ___ ）、<ruby>試合<rt>しあい</rt></ruby>を<ruby>続けます<rt>つづけます</rt></ruby>。",
         "answer": "ても",
         "options": [
           "ても",
@@ -1637,7 +1637,7 @@
         "id": "b58-g6",
         "type": "grammar",
         "question": "Pilih bentuk syarat minimum: 'asalkan ada waktu'.",
-        "sentence": "時間さえあれ（ ___ ）、手伝えます。",
+        "sentence": "<ruby>時間<rt>じかん</rt></ruby>さえあれ（ ___ ）、<ruby>手伝えます<rt>てつだえます</rt></ruby>。",
         "answer": "ば",
         "options": [
           "ば",
@@ -1651,7 +1651,7 @@
         "id": "b58-g7",
         "type": "grammar",
         "question": "Pilih pola yang menegaskan bahwa pengalaman langsunglah yang membuat seseorang memahami.",
-        "sentence": "自分で使っ（ ___ ）、この道具の便利さが分かる。",
+        "sentence": "<ruby>自分<rt>じぶん</rt></ruby>で<ruby>使っ<rt>つかっ</rt></ruby>（ ___ ）、この<ruby>道具<rt>どうぐ</rt></ruby>の<ruby><ruby>便利<rt>べんり</rt></ruby>さ<rt>べんりさ</rt></ruby>が<ruby>分かる<rt>わかる</rt></ruby>。",
         "answer": "てこそ",
         "options": [
           "てこそ",
@@ -1665,91 +1665,91 @@
         "id": "b58-g9",
         "type": "grammar",
         "question": "Pilih kata yang menyatakan pengulangan pada setiap interval waktu.",
-        "sentence": "この機械は四時間（ ___ ）に点検してください。",
+        "sentence": "この<ruby>機械<rt>きかい</rt></ruby>は<ruby>四<ruby>時間<rt>じかん</rt></ruby><rt>よじかん</rt></ruby>（ ___ ）に<ruby>点検<rt>てんけん</rt></ruby>してください。",
         "answer": "ごと",
         "options": [
           "ごと",
-          "向き",
+          "<ruby>向き<rt>むき</rt></ruby>",
           "だらけ",
-          "途中"
+          "<ruby>途中<rt>とちゅう</rt></ruby>"
         ],
-        "explanation": "四時間ごとに berarti 'setiap empat jam'. ごとに menunjukkan bahwa pemeriksaan dilakukan berulang pada setiap interval waktu tersebut."
+        "explanation": "<ruby>四<ruby>時間<rt>じかん</rt></ruby><rt>よじかん</rt></ruby>ごとに berarti 'setiap empat jam'. ごとに menunjukkan bahwa pemeriksaan dilakukan berulang pada setiap interval waktu tersebut."
       },
       {
         "id": "b58-g10",
         "type": "grammar",
         "question": "Pilih pola untuk menyatakan gejala ringan atau kecenderungan saat ini.",
-        "sentence": "最近、少し疲れ（ ___ ）です。",
-        "answer": "気味",
+        "sentence": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>少し<rt>すこし</rt></ruby><ruby>疲れ<rt>つかれ</rt></ruby>（ ___ ）です。",
+        "answer": "<ruby>気味<rt>ぎみ</rt></ruby>",
         "options": [
-          "気味",
+          "<ruby>気味<rt>ぎみ</rt></ruby>",
           "だらけ",
-          "向け",
+          "<ruby>向け<rt>むけ</rt></ruby>",
           "ごと"
         ],
-        "explanation": "疲れ気味 berarti agak lelah atau menunjukkan gejala kelelahan."
+        "explanation": "<ruby>疲れ<rt>つかれ</rt></ruby><ruby>気味<rt>ぎみ</rt></ruby> berarti agak lelah atau menunjukkan gejala kelelahan."
       },
       {
         "id": "b58-g11",
         "type": "grammar",
         "question": "Pilih pola yang menyatakan sesuatu dipenuhi kesalahan.",
-        "sentence": "この文章は間違い（ ___ ）です。",
+        "sentence": "この<ruby>文章<rt>ぶんしょう</rt></ruby>は<ruby>間違い<rt>まちがい</rt></ruby>（ ___ ）です。",
         "answer": "だらけ",
         "options": [
           "だらけ",
-          "向き",
+          "<ruby>向き<rt>むき</rt></ruby>",
           "ごと",
-          "気味"
+          "<ruby>気味<rt>ぎみ</rt></ruby>"
         ],
-        "explanation": "間違いだらけ berarti penuh dengan kesalahan dan biasanya bernada negatif."
+        "explanation": "<ruby>間違い<rt>まちがい</rt></ruby>だらけ berarti penuh dengan kesalahan dan biasanya bernada negatif."
       },
       {
         "id": "b58-g12",
         "type": "grammar",
         "question": "Pilih kata untuk menyatakan buku yang cocok untuk pemula.",
-        "sentence": "これは初心者（ ___ ）の本です。",
-        "answer": "向き",
+        "sentence": "これは<ruby>初心者<rt>しょしんしゃ</rt></ruby>（ ___ ）の<ruby>本<rt>ほん</rt></ruby>です。",
+        "answer": "<ruby>向き<rt>むき</rt></ruby>",
         "options": [
-          "向き",
-          "向け",
+          "<ruby>向き<rt>むき</rt></ruby>",
+          "<ruby>向け<rt>むけ</rt></ruby>",
           "ごと",
-          "代わり"
+          "<ruby>代わり<rt>かわり</rt></ruby>"
         ],
-        "explanation": "初心者向き berarti cocok untuk pemula."
+        "explanation": "<ruby>初心者<rt>しょしんしゃ</rt></ruby><ruby>向き<rt>むき</rt></ruby> berarti cocok untuk pemula."
       },
       {
         "id": "b58-g13",
         "type": "grammar",
         "question": "Pilih kata untuk menyatakan panduan yang ditujukan bagi wisatawan.",
-        "sentence": "これは観光客（ ___ ）の案内です。",
-        "answer": "向け",
+        "sentence": "これは<ruby>観光客<rt>かんこうきゃく</rt></ruby>（ ___ ）の<ruby>案内<rt>あんない</rt></ruby>です。",
+        "answer": "<ruby>向け<rt>むけ</rt></ruby>",
         "options": [
-          "向け",
-          "向き",
+          "<ruby>向け<rt>むけ</rt></ruby>",
+          "<ruby>向き<rt>むき</rt></ruby>",
           "ごと",
-          "気味"
+          "<ruby>気味<rt>ぎみ</rt></ruby>"
         ],
-        "explanation": "観光客向け berarti informasi yang disiapkan khusus untuk wisatawan."
+        "explanation": "<ruby>観光客<rt>かんこうきゃく</rt></ruby><ruby>向け<rt>むけ</rt></ruby> berarti informasi yang disiapkan khusus untuk wisatawan."
       },
       {
         "id": "b58-g14",
         "type": "grammar",
         "question": "～によっては menyoroti bahwa hasil dapat berbeda pada sebagian orang／situasi. Lengkapi kalimat berikut.",
-        "sentence": "人に（ ___ ）、この説明を難しいと感じるかもしれない。",
+        "sentence": "<ruby>人<rt>ひと</rt></ruby>に（ ___ ）、この<ruby>説明<rt>せつめい</rt></ruby>を<ruby>難しい<rt>むずかしい</rt></ruby>と<ruby>感じる<rt>かんじる</rt></ruby>かもしれない。",
         "answer": "よっては",
         "options": [
           "よっては",
           "よって",
-          "応じて",
-          "対して"
+          "<ruby>応じて<rt>おうじて</rt></ruby>",
+          "<ruby>対して<rt>たいして</rt></ruby>"
         ],
-        "explanation": "人によっては berarti 'bagi sebagian orang'. Bentuk によっては menekankan adanya variasi pada kasus tertentu."
+        "explanation": "<ruby>人<rt>ひと</rt></ruby>によっては berarti 'bagi sebagian orang'. Bentuk によっては menekankan adanya variasi pada kasus tertentu."
       },
       {
         "id": "b58-g16",
         "type": "grammar",
         "question": "Lengkapi rentang waktu yang batasnya bersifat perkiraan.",
-        "sentence": "夕方から夜（ ___ ）かけて、雨が降るでしょう。",
+        "sentence": "<ruby>夕方<rt>ゆうがた</rt></ruby>から<ruby>夜<rt>よる</rt></ruby>（ ___ ）かけて、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>でしょう。",
         "answer": "に",
         "options": [
           "に",
@@ -1763,11 +1763,11 @@
         "id": "b58-g17",
         "type": "grammar",
         "question": "Pilih pola untuk memperkenalkan contoh utama lalu kelompok yang lebih luas.",
-        "sentence": "京都（ ___ ）、多くの町に古い寺があります。",
+        "sentence": "<ruby>京都<rt>きょうと</rt></ruby>（ ___ ）、<ruby>多く<rt>おおく</rt></ruby>の<ruby>町<rt>まち</rt></ruby>に<ruby>古い<rt>ふるい</rt></ruby><ruby>寺<rt>てら</rt></ruby>があります。",
         "answer": "をはじめ",
         "options": [
           "をはじめ",
-          "に対して",
+          "に<ruby>対して<rt>たいして</rt></ruby>",
           "によって",
           "にとって"
         ],
@@ -1777,7 +1777,7 @@
         "id": "b58-g18",
         "type": "grammar",
         "question": "Pilih penghubung ketika kenyataan ternyata berlawanan dengan perkiraan.",
-        "sentence": "簡単だと思いました。ところ（ ___ ）、とても難しかったです。",
+        "sentence": "<ruby>簡単<rt>かんたん</rt></ruby>だと<ruby>思いました<rt>おもいました</rt></ruby>。ところ（ ___ ）、とても<ruby>難しかった<rt>むずかしかった</rt></ruby>です。",
         "answer": "が",
         "options": [
           "が",
@@ -1791,7 +1791,7 @@
         "id": "b58-g19",
         "type": "grammar",
         "question": "Pilih penghubung yang memperkenalkan alasan atas pernyataan sebelumnya.",
-        "sentence": "私はこの町が好きです。なぜなら、静かで便利だ（ ___ ）です。",
+        "sentence": "<ruby>私<rt>わたし</rt></ruby>はこの<ruby>町<rt>まち</rt></ruby>が<ruby>好き<rt>すき</rt></ruby>です。なぜなら、<ruby>静か<rt>しずか</rt></ruby>で<ruby>便利<rt>べんり</rt></ruby>だ（ ___ ）です。",
         "answer": "から",
         "options": [
           "から",
@@ -1805,21 +1805,21 @@
         "id": "b58-g20",
         "type": "grammar",
         "question": "Pilih pola yang menunjukkan kejadian terjadi saat proses belum selesai.",
-        "sentence": "駅へ行く（ ___ ）で、友達に会いました。",
-        "answer": "途中",
+        "sentence": "<ruby>駅<rt>えき</rt></ruby>へ<ruby>行く<rt>いく</rt></ruby>（ ___ ）で、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会いました<rt>あいました</rt></ruby>。",
+        "answer": "<ruby>途中<rt>とちゅう</rt></ruby>",
         "options": [
-          "途中",
-          "結果",
-          "代わり",
-          "範囲"
+          "<ruby>途中<rt>とちゅう</rt></ruby>",
+          "<ruby>結果<rt>けっか</rt></ruby>",
+          "<ruby>代わり<rt>かわり</rt></ruby>",
+          "<ruby>範囲<rt>はんい</rt></ruby>"
         ],
-        "explanation": "行く途中で berarti di tengah perjalanan menuju suatu tempat."
+        "explanation": "<ruby>行く<rt>いく</rt></ruby><ruby>途中<rt>とちゅう</rt></ruby>で berarti di tengah perjalanan menuju suatu tempat."
       },
       {
         "id": "b58-g24",
         "type": "grammar",
         "question": "Pola というのは digunakan untuk memperkenalkan istilah atau hal yang akan dijelaskan. Lengkapi kalimat berikut.",
-        "sentence": "「敬語」（ ___ ）、相手に敬意を示す言葉です。",
+        "sentence": "「<ruby>敬語<rt>けいご</rt></ruby>」（ ___ ）、<ruby>相手<rt>あいて</rt></ruby>に<ruby>敬意<rt>けいい</rt></ruby>を<ruby>示す<rt>しめす</rt></ruby><ruby>言葉<rt>ことば</rt></ruby>です。",
         "answer": "というのは",
         "options": [
           "というのは",
@@ -1827,7 +1827,7 @@
           "ということだ",
           "としたら"
         ],
-        "explanation": "敬語というのは memperkenalkan istilah 敬語 untuk kemudian diberi definisi atau penjelasan."
+        "explanation": "<ruby>敬語<rt>けいご</rt></ruby>というのは memperkenalkan istilah <ruby>敬語<rt>けいご</rt></ruby> untuk kemudian diberi definisi atau penjelasan."
       },
       {
         "id": "b58-g25",
