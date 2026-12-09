@@ -289,13 +289,16 @@ export default function Terjemahan() {
     let active = true;
 
     if (!input.trim()) {
-      setResult("");
-      setInputRomaji("");
-      setResultRomaji("");
-      setDictionaryMatches([]);
-      setResultSource("");
-      setIsLoading(false);
-      return;
+      const clearTimeoutId = window.setTimeout(() => {
+        setResult("");
+        setInputRomaji("");
+        setResultRomaji("");
+        setDictionaryMatches([]);
+        setResultSource("");
+        setIsLoading(false);
+      }, 0);
+
+      return () => window.clearTimeout(clearTimeoutId);
     }
 
     const normalizedInput = input.trim();
