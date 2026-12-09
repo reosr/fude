@@ -213,6 +213,7 @@ begin
     -- The reporting period is based on activity timestamps, not session start.
     select s.session_id, s.visitor_id
     from public.fude_analytics_sessions s
+    where s.tracking_environment = 'production'
   ),
   material_opens as (
     select
