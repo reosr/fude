@@ -25,7 +25,7 @@ export default function MobileBackButton() {
   }
 
   return (
-    <div className="pointer-events-none fixed left-3 top-[4.75rem] z-[55] md:hidden">
+    <div className="pointer-events-none fixed left-3 top-3 z-[55] md:hidden">
       <Link
         href="/"
         aria-label="Kembali ke Beranda"
