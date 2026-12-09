@@ -359,15 +359,19 @@ def validate_voice_config(config: dict[str, Any]) -> dict[str, list[str]]:
     return normalized
 
 
-def conversation_group_key(item: dict[str, Any], line_suffix_regex: str = r"[-_]l\d+$") -> str:
-    """Return a stable conversation key.
+def conversation_group_key(item: dict[str, Any], line_suffix_regex: str = r"[-_]l\\d+$") -> str:
+    """Return a stable conversation key, grouping all lines from one story.
 
-    Multi-segment manifest entries are already a complete conversation. For
-    separately stored lesson/dialogue lines such as ``...-a01-l01.mp3`` and
-    ``...-a01-l02.mp3``, strip the final line number so all lines share the
-    same voice assignment. Other files remain their own conversation.
+    Baca story files are stored as one MP3 per sentence, but the speaker must
+    keep the same assigned voice throughout the source story. Other
+    multi-line lesson/dialogue files continue using the configured suffix rule.
     """
-    output = str(item.get("output") or "").replace("\\", "/").strip("/")
+    if item.get("category") == "stories":
+        source = str(item.get("source") or "").replace("\\\\", "/").strip()
+        if source:
+            return "story:" + source
+
+    output = str(item.get("output") or "").replace("\\\\", "/").strip("/")
     if output:
         path = Path(output)
         parent = path.parent.as_posix()
@@ -381,6 +385,7 @@ def conversation_group_key(item: dict[str, Any], line_suffix_regex: str = r"[-_]
         return f"{parent}/{grouped_stem}" if parent not in ("", ".") else grouped_stem
 
     return str(item.get("id") or "unknown-item")
+
 
 
 def load_or_create_voice_assignments(
