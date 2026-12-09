@@ -482,6 +482,7 @@ def load_or_create_voice_assignments(
                         current_group[role] = selected
                     last_story_group_by_role[role] = selected
 
+                current_group[role] = selected
                 current[role] = selected
                 if old_item.get(role) not in (None, selected):
                     reassigned += 1
