@@ -5,17 +5,8 @@ import "./globals.css";
 import BottomNav from "@/components/BottomNav";
 import Sidebar from "@/components/Sidebar";
 import DisableRightClick from "@/components/DisableRightClick";
-import { Shippori_Mincho } from "next/font/google"; // <-- Tambahin ini
 import FudeSyncManager from "@/components/FudeSyncManager";
 import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
-
-// Setup font-nya
-const shipporiMincho = Shippori_Mincho({
-  weight: ['400', '500', '700'],
-  subsets: ["latin"], // 'latin' biasanya udah mencakup kanji/kana dasar
-  variable: "--font-mincho", // Nama variabel CSS
-});
-
 
 const inter = Inter({ subsets: ["latin"] });
 
