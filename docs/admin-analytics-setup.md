@@ -12,11 +12,12 @@ git pull origin main
 
 ## 2. Jalankan migration Supabase
 
-Buka Supabase Dashboard → SQL Editor. Salin seluruh isi file:
+Buka Supabase Dashboard → SQL Editor. Jalankan seluruh isi file berikut secara berurutan (masing-masing satu kali):
 
-`supabase/migrations/20261209000300_fude_visitor_analytics.sql`
+1. `supabase/migrations/20261209000300_fude_visitor_analytics.sql`
+2. `supabase/migrations/20261209000400_fude_analytics_engagement.sql`
 
-Jalankan sekali pada project Supabase yang dipakai Fude.
+Migration kedua menambahkan pengunjung baru/kembali, rata-rata halaman per sesi, sesi per pengunjung, dan daftar halaman yang sedang aktif.
 
 ## 3. Daftarkan akun Google sebagai admin
 
@@ -43,11 +44,12 @@ Untuk production, setelah perubahan kode dideploy dan migration diterapkan pada 
 ## Data yang ditampilkan
 
 - Pengunjung aktif dan sesi aktif (berdasarkan heartbeat sekitar setiap 15 detik; dianggap aktif selama 45 detik terakhir).
-- Pengunjung unik hari ini dan dalam rentang 7, 30, atau 90 hari.
-- Rata-rata durasi aktif per sesi.
-- Jumlah tampilan halaman dan halaman terpopuler.
+- Pengunjung unik hari ini dan dalam rentang 7, 30, atau 90 hari. Satu ID browser/perangkat pada domain yang sama dihitung satu pengunjung, meskipun membuat beberapa sesi.
+- Pengunjung baru dan pengunjung kembali berdasarkan waktu pertama ID browser tercatat.
+- Rata-rata durasi aktif per sesi, halaman per sesi, dan sesi per pengunjung.
+- Jumlah tampilan halaman, halaman terpopuler, dan halaman yang sedang dibuka.
 - Grafik aktivitas harian.
 
-Dashboard memperbarui data melalui Supabase Realtime, dengan polling 15 detik sebagai cadangan. ID pengunjung dibuat acak pada browser dan ID sesi pada tab. Tracker tidak menyimpan alamat IP, email, query string URL, atau isi aktivitas belajar. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
+Dashboard memperbarui data melalui Supabase Realtime, dengan polling 15 detik sebagai cadangan. ID pengunjung dibuat acak dan disimpan di localStorage per origin/domain; ID sesi disimpan di sessionStorage per tab. Karena itu, browser atau domain berbeda dapat menghasilkan ID pengunjung berbeda. Tracker tidak menyimpan alamat IP, email, query string URL, atau isi aktivitas belajar. Kunjungan ke halaman admin dan rute API/auth tidak dihitung.
 
 Data sebelum migration diaktifkan tidak bisa dipulihkan secara retroaktif.
