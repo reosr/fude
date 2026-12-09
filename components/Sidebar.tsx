@@ -182,7 +182,7 @@ export default function Sidebar() {
         <Link
           href="/profil"
           aria-label={`Profil ${profile.name}, level ${levelInfo.level}`}
-          className="md:hidden fixed top-3 left-3 z-[60] inline-flex max-w-[210px] items-center gap-2 rounded-xl border border-[#B8860B]/40 bg-[#1A1918]/95 px-2 py-1.5 shadow-lg shadow-black/35 backdrop-blur-md transition-colors hover:bg-[#262523]"
+          className="md:hidden fixed left-1/2 top-3 z-[60] inline-flex w-[min(210px,calc(100vw-210px))] -translate-x-1/2 items-center gap-2 rounded-xl border border-[#B8860B]/40 bg-[#1A1918]/95 px-2 py-1.5 shadow-lg shadow-black/35 backdrop-blur-md transition-colors hover:bg-[#262523] max-[380px]:h-[46px] max-[380px]:w-[46px] max-[380px]:justify-center max-[380px]:rounded-full max-[380px]:p-0"
         >
           <ProfilePicture
             photoSrc={photoSrc}
@@ -191,7 +191,7 @@ export default function Sidebar() {
             photoZoom={profile.photoZoom}
             size={46}
           />
-          <div className="min-w-0 flex-1">
+          <div className="min-w-0 flex-1 max-[380px]:hidden">
             <p className="max-w-[128px] truncate text-[12px] font-bold leading-tight text-[#EAE6DD]">
               {profile.name}
             </p>
