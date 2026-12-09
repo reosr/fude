@@ -9,6 +9,7 @@ type AnalyticsEvent = "pageview" | "heartbeat" | "pause";
 type TrackingIds = {
   visitorId: string;
   sessionId: string;
+  visitorIdStorage: "local_storage" | "memory_fallback";
 };
 
 type AcquisitionData = {
@@ -36,6 +37,50 @@ function readOrCreateId(storage: Storage, key: string): string {
   const next = createId();
   storage.setItem(key, next);
   return next;
+}
+
+function createTrackingIds(): TrackingIds {
+  let visitorId: string;
+  let visitorIdStorage: TrackingIds["visitorIdStorage"];
+
+  // Keep visitor identity separate from tab/session identity. If localStorage
+  // is blocked, mark the fallback so short-lived IDs can be diagnosed.
+  try {
+    visitorId = readOrCreateId(window.localStorage, VISITOR_STORAGE_KEY);
+    visitorIdStorage = "local_storage";
+  } catch {
+    visitorId = createId();
+    visitorIdStorage = "memory_fallback";
+  }
+
+  let sessionId: string;
+  try {
+    sessionId = readOrCreateId(window.sessionStorage, SESSION_STORAGE_KEY);
+  } catch {
+    sessionId = createId();
+  }
+
+  return { visitorId, sessionId, visitorIdStorage };
+}
+
+function getTrackingEnvironment(): "development" | "production" {
+  const hostname = window.location.hostname.toLowerCase();
+  const isPrivateIpv4 =
+    /^10(?:\.\d{1,3}){3}$/.test(hostname) ||
+    /^192\.168(?:\.\d{1,3}){2}$/.test(hostname) ||
+    /^172\.(?:1[6-9]|2\d|3[01])(?:\.\d{1,3}){2}$/.test(hostname);
+
+  const isDevelopmentHost =
+    hostname === "localhost" ||
+    hostname.endsWith(".localhost") ||
+    hostname === "127.0.0.1" ||
+    hostname === "0.0.0.0" ||
+    hostname === "::1" ||
+    hostname === "[::1]" ||
+    hostname.endsWith(".local") ||
+    isPrivateIpv4;
+
+  return isDevelopmentHost ? "development" : "production";
 }
 
 function cleanCampaignValue(value: string | null): string | null {
@@ -143,25 +188,19 @@ export default function AnalyticsTracker() {
 
     if (isExcludedPath) return;
 
+    // Localhost and private-network development builds must never inflate
+    // production visitor analytics, even when they share the same Supabase project.
+    const trackingEnvironment = getTrackingEnvironment();
+    if (trackingEnvironment === "development") return;
+
     let active = true;
 
     try {
       if (!idsRef.current) {
-        const visitorId = readOrCreateId(window.localStorage, VISITOR_STORAGE_KEY);
-        const sessionId = readOrCreateId(window.sessionStorage, SESSION_STORAGE_KEY);
-        idsRef.current = { visitorId, sessionId };
+        idsRef.current = createTrackingIds();
       }
     } catch {
-      if (!idsRef.current) {
-        try {
-          idsRef.current = {
-            visitorId: createId(),
-            sessionId: createId(),
-          };
-        } catch {
-          return;
-        }
-      }
+      return;
     }
 
     if (!acquisitionRef.current) {
@@ -200,7 +239,7 @@ export default function AnalyticsTracker() {
     const send = async (event: AnalyticsEvent, path: string) => {
       if (!active || !authReady) return;
 
-      const { error } = await supabase.rpc("fude_track_analytics_v2", {
+      const { error } = await supabase.rpc("fude_track_analytics_v3", {
         p_session_id: ids.sessionId,
         p_visitor_id: ids.visitorId,
         p_path: path,
@@ -211,6 +250,8 @@ export default function AnalyticsTracker() {
         p_campaign: acquisition.campaign,
         p_referrer_host: acquisition.referrerHost,
         p_device_type: acquisition.deviceType,
+        p_tracking_environment: trackingEnvironment,
+        p_visitor_id_storage: ids.visitorIdStorage,
       });
 
       if (error && process.env.NODE_ENV !== "production") {
