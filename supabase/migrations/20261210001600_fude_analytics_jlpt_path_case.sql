@@ -1,5 +1,5 @@
--- Match JLPT pageviews regardless of the route's N-level casing.
--- The JLPT level page currently generates uppercase URLs (for example /jlpt/N5/...).
+-- Fix JLPT route matching regardless of the case used in the URL.
+-- JLPT routes may be emitted as /jlpt/N5/... by the application.
 begin;
 
 create or replace function public.fude_admin_analytics_materials(p_days integer default 7)
@@ -88,9 +88,7 @@ begin
     inner join tracked_sessions s on s.session_id = p.session_id
     where p.viewed_at >= v_start
       and p.viewed_at <= v_now
-      and pg_catalog.lower(p.path) like '/jlpt/n_/%'
-      and pg_catalog.split_part(pg_catalog.lower(p.path), '/', 3) in ('n1', 'n2', 'n3', 'n4', 'n5')
-      and pg_catalog.split_part(p.path, '/', 4) <> ''
+      and pg_catalog.lower(p.path) ~ '^/jlpt/n[1-5]/[^/]+
   ),
   material_completions as (
     select
