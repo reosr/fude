@@ -49,7 +49,7 @@ Untuk production, setelah perubahan kode dideploy dan migration diterapkan pada 
 
 - Pengunjung aktif dan sesi aktif (berdasarkan heartbeat sekitar setiap 15 detik; dianggap aktif selama 45 detik terakhir).
 - Pengunjung unik hari ini dan dalam rentang 7, 30, atau 90 hari. Satu ID browser/perangkat pada domain yang sama dihitung satu pengunjung, meskipun membuat beberapa sesi.
-- Pengunjung baru (baru memiliki satu sesi) dan pengunjung kembali (memiliki lebih dari satu sesi dan beraktivitas lagi dalam periode). Keduanya dihitung terpisah. Sesi dicatat per tab browser, sehingga membuka tab baru dapat membuat sesi baru.
+- Pengunjung baru (ID pertama kali tercatat dalam rentang tanggal yang dipilih) dan pengunjung kembali (ID sudah tercatat sebelum rentang itu dan membuka halaman lagi dalam periode). Kedua kategori tidak tumpang tindih.
 - Rata-rata durasi aktif per sesi, halaman per sesi, dan sesi per pengunjung.
 - Jumlah tampilan halaman, halaman terpopuler, dan halaman yang sedang dibuka.
 - Grafik aktivitas harian dan grafik realtime per menit selama 60 menit terakhir. Total realtime menghitung ID browser unik yang memiliki aktivitas/heartbeat dalam jendela tersebut, bukan menjumlahkan hitungan pengunjung pada setiap batang; total tampilan halaman dihitung terpisah.
