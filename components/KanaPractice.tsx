@@ -215,8 +215,8 @@ export default function KanaPractice({
             Latihan {title}
           </h4>
           <p className="mt-1 text-xs leading-5 text-[#A3A099]">
-            Kenali huruf dan pilih bacaannya sebelum waktu habis. Soal diacak
-            dari kelompok huruf yang sedang dibuka.
+            Kenali huruf dan pilih bacaannya sebelum waktu habis. Latihan
+            mencakup semua karakter dari Dasar sampai Tenten dan Maru.
           </p>
         </div>
         <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-[#D6AD4F]/25 bg-[#D6AD4F]/[0.08] px-3 py-1.5 text-[10px] font-bold text-[#E7C875]">
