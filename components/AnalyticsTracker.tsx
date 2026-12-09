@@ -11,6 +11,15 @@ type TrackingIds = {
   sessionId: string;
 };
 
+type AcquisitionData = {
+  sourceCategory: "direct" | "search" | "social" | "referral" | "campaign" | "unknown";
+  sourceDetail: string | null;
+  medium: string | null;
+  campaign: string | null;
+  referrerHost: string | null;
+  deviceType: "mobile" | "tablet" | "desktop" | "unknown";
+};
+
 const VISITOR_STORAGE_KEY = "fude_analytics_visitor_id";
 const SESSION_STORAGE_KEY = "fude_analytics_session_id";
 
@@ -29,9 +38,94 @@ function readOrCreateId(storage: Storage, key: string): string {
   return next;
 }
 
+function cleanCampaignValue(value: string | null): string | null {
+  if (!value) return null;
+  const cleaned = value.toLowerCase().replace(/[^a-z0-9._-]/g, "").slice(0, 80);
+  return cleaned || null;
+}
+
+function getDeviceType(): AcquisitionData["deviceType"] {
+  const userAgent = window.navigator.userAgent || "";
+  const isAndroid = /android/i.test(userAgent);
+  const isMobile = /mobi|iphone|ipod|android.*mobile|windows phone/i.test(userAgent);
+  const isTablet =
+    /ipad|tablet|playbook|silk/i.test(userAgent) ||
+    (isAndroid && !isMobile) ||
+    (window.navigator.platform === "MacIntel" && window.navigator.maxTouchPoints > 1);
+
+  if (isTablet) return "tablet";
+  if (isMobile) return "mobile";
+  if (userAgent) return "desktop";
+  return "unknown";
+}
+
+function getAcquisitionData(): AcquisitionData {
+  const params = new URLSearchParams(window.location.search);
+  const utmSource = cleanCampaignValue(params.get("utm_source"));
+  const medium = cleanCampaignValue(params.get("utm_medium"));
+  const campaign = cleanCampaignValue(params.get("utm_campaign"));
+
+  let referrerHost: string | null = null;
+  try {
+    if (document.referrer) {
+      const referrer = new URL(document.referrer);
+      const currentHost = window.location.hostname.toLowerCase();
+      const sourceHost = referrer.hostname.toLowerCase();
+
+      if (
+        sourceHost &&
+        sourceHost !== currentHost &&
+        !sourceHost.endsWith("." + currentHost) &&
+        !currentHost.endsWith("." + sourceHost)
+      ) {
+        referrerHost = sourceHost.replace(/^www\./, "").slice(0, 120);
+      }
+    }
+  } catch {
+    referrerHost = null;
+  }
+
+  const deviceType = getDeviceType();
+
+  if (utmSource) {
+    return {
+      sourceCategory: "campaign",
+      sourceDetail: utmSource,
+      medium,
+      campaign,
+      referrerHost,
+      deviceType,
+    };
+  }
+
+  if (!referrerHost) {
+    return {
+      sourceCategory: "direct",
+      sourceDetail: null,
+      medium: null,
+      campaign: null,
+      referrerHost: null,
+      deviceType,
+    };
+  }
+
+  const isSearch = /(^|\.)(google\.[a-z.]+|bing\.com|search\.yahoo\.com|yahoo\.[a-z.]+|duckduckgo\.com|baidu\.com|yandex\.[a-z.]+)$/.test(referrerHost);
+  const isSocial = /(^|\.)(instagram\.com|tiktok\.com|facebook\.com|fb\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|linkedin\.com|pinterest\.com|reddit\.com|threads\.net|whatsapp\.com)$/.test(referrerHost);
+
+  return {
+    sourceCategory: isSearch ? "search" : isSocial ? "social" : "referral",
+    sourceDetail: referrerHost,
+    medium: null,
+    campaign: null,
+    referrerHost,
+    deviceType,
+  };
+}
+
 export default function AnalyticsTracker() {
   const pathname = usePathname();
   const idsRef = useRef<TrackingIds | null>(null);
+  const acquisitionRef = useRef<AcquisitionData | null>(null);
   const supabaseRef = useRef<ReturnType<typeof createClient> | null>(null);
 
   useEffect(() => {
@@ -46,13 +140,12 @@ export default function AnalyticsTracker() {
       pathname.startsWith("/auth/");
 
     let active = true;
-    let storageSessionId = "";
 
     try {
       if (!idsRef.current) {
         const visitorId = readOrCreateId(window.localStorage, VISITOR_STORAGE_KEY);
-        storageSessionId = readOrCreateId(window.sessionStorage, SESSION_STORAGE_KEY);
-        idsRef.current = { visitorId, sessionId: storageSessionId };
+        const sessionId = readOrCreateId(window.sessionStorage, SESSION_STORAGE_KEY);
+        idsRef.current = { visitorId, sessionId };
       }
     } catch {
       if (!idsRef.current) {
@@ -67,6 +160,21 @@ export default function AnalyticsTracker() {
       }
     }
 
+    if (!acquisitionRef.current) {
+      try {
+        acquisitionRef.current = getAcquisitionData();
+      } catch {
+        acquisitionRef.current = {
+          sourceCategory: "unknown",
+          sourceDetail: null,
+          medium: null,
+          campaign: null,
+          referrerHost: null,
+          deviceType: "unknown",
+        };
+      }
+    }
+
     if (!supabaseRef.current) {
       try {
         supabaseRef.current = createClient();
@@ -76,18 +184,25 @@ export default function AnalyticsTracker() {
     }
 
     const ids = idsRef.current;
+    const acquisition = acquisitionRef.current;
     const supabase = supabaseRef.current;
-    if (!ids || !supabase) return;
+    if (!ids || !acquisition || !supabase) return;
     let lastEventAt = Date.now();
 
     const send = async (event: AnalyticsEvent, path: string) => {
       if (!active) return;
 
-      const { error } = await supabase.rpc("fude_track_analytics", {
+      const { error } = await supabase.rpc("fude_track_analytics_v2", {
         p_session_id: ids.sessionId,
         p_visitor_id: ids.visitorId,
         p_path: path,
         p_event: event,
+        p_source_category: acquisition.sourceCategory,
+        p_source_detail: acquisition.sourceDetail,
+        p_medium: acquisition.medium,
+        p_campaign: acquisition.campaign,
+        p_referrer_host: acquisition.referrerHost,
+        p_device_type: acquisition.deviceType,
       });
 
       if (error && process.env.NODE_ENV !== "production") {
