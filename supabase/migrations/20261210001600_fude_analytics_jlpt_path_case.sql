@@ -88,7 +88,9 @@ begin
     inner join tracked_sessions s on s.session_id = p.session_id
     where p.viewed_at >= v_start
       and p.viewed_at <= v_now
-      and pg_catalog.lower(p.path) ~ '^/jlpt/n[1-5]/[^/]+
+      and pg_catalog.lower(p.path) like '/jlpt/n_/%'
+      and pg_catalog.split_part(pg_catalog.lower(p.path), '/', 3) in ('n1', 'n2', 'n3', 'n4', 'n5')
+      and pg_catalog.split_part(p.path, '/', 4) <> ''
   ),
   material_completions as (
     select
