@@ -397,7 +397,7 @@ def load_or_create_voice_assignments(
     manifest: dict[str, Any], config: dict[str, Any], assignment_path: Path,
     default_role: str,
 ) -> dict[str, dict[str, str]]:
-    """Persist one random non-repeating voice choice per manifest item and role."""
+    """Persist voice choices per manifest item, but keep each story role stable within its story."""
     pools = validate_voice_config(config)
     fixed_voices = validate_fixed_voice_config(config)
     overlapping_roles = sorted(set(pools) & set(fixed_voices))
@@ -412,15 +412,21 @@ def load_or_create_voice_assignments(
         raise ValueError("Only rotation.scope='manifest_item' is currently supported")
 
     saved: dict[str, Any] = {}
+    saved_groups: dict[str, Any] = {}
     if assignment_path.is_file():
         existing = read_json(assignment_path)
         if not isinstance(existing, dict) or not isinstance(existing.get("items"), dict):
             raise ValueError(f"Unexpected voice assignment file structure: {assignment_path}")
         saved = existing["items"]
+        raw_groups = existing.get("groups", {})
+        if isinstance(raw_groups, dict):
+            saved_groups = raw_groups
 
     rng = random.SystemRandom()
     assignments: dict[str, dict[str, str]] = {}
+    group_assignments: dict[str, dict[str, str]] = {}
     last_by_role: dict[str, str] = {}
+    last_story_group_by_role: dict[str, str] = {}
     reassigned = 0
 
     for index, item in enumerate(manifest.get("items", []), start=1):
@@ -442,31 +448,73 @@ def load_or_create_voice_assignments(
         if not isinstance(old_item, dict):
             old_item = {}
         current: dict[str, str] = {}
-        for role in item_roles:
-            if role in fixed_voices:
-                # Fixed roles always use the same configured voice and do not rotate.
-                current[role] = fixed_voices[role]
-                continue
+        story_group = None
+        if item.get("category") == "stories":
+            source = str(item.get("source") or "").replace("\\", "/").strip()
+            story_group = source or None
 
-            options = pools[role]
-            previous = last_by_role.get(role)
-            selected = old_item.get(role)
-            if selected not in options or selected == previous:
-                candidates = [voice_id for voice_id in options if voice_id != previous]
-                selected = rng.choice(candidates)
-                if role in old_item:
+        if story_group:
+            # Semua baris yang berasal dari file cerita yang sama memakai satu
+            # suara tetap untuk setiap peran tokoh. Ini mencegah Kenji, Yui,
+            # dan tokoh lain terdengar berganti-ganti suara antar-kalimat.
+            current_group = group_assignments.setdefault(story_group, {})
+            old_group = saved_groups.get(story_group, {})
+            if not isinstance(old_group, dict):
+                old_group = {}
+
+            for role in item_roles:
+                if role in fixed_voices:
+                    selected = fixed_voices[role]
+                else:
+                    options = pools[role]
+                    selected = current_group.get(role)
+                    if selected not in options:
+                        selected = old_group.get(role)
+                        if selected not in options:
+                            selected = old_item.get(role)
+                            previous = last_story_group_by_role.get(role)
+                            if selected not in options or selected == previous:
+                                candidates = [
+                                    voice_id for voice_id in options
+                                    if voice_id != previous
+                                ]
+                                selected = rng.choice(candidates)
+                        current_group[role] = selected
+                    last_story_group_by_role[role] = selected
+
+                current[role] = selected
+                if old_item.get(role) not in (None, selected):
                     reassigned += 1
-            current[role] = selected
-            last_by_role[role] = selected
+        else:
+            # Materi selain cerita tetap memakai rotasi per item seperti sebelumnya.
+            for role in item_roles:
+                if role in fixed_voices:
+                    current[role] = fixed_voices[role]
+                    continue
+
+                options = pools[role]
+                previous = last_by_role.get(role)
+                selected = old_item.get(role)
+                if selected not in options or selected == previous:
+                    candidates = [voice_id for voice_id in options if voice_id != previous]
+                    selected = rng.choice(candidates)
+                    if role in old_item:
+                        reassigned += 1
+                current[role] = selected
+                last_by_role[role] = selected
+
         assignments[item_id] = current
 
     payload = {
         "schema_version": 1,
         "mode": "random_non_repeating",
         "scope": "manifest_item",
+        "group_scope": "stories_by_source_and_role",
         "updated_at": utc_now(),
         "items": assignments,
+        "groups": group_assignments,
         "last_by_role": last_by_role,
+        "last_story_group_by_role": last_story_group_by_role,
     }
     write_json_atomic(assignment_path, payload)
     print(f"Voice assignments: {len(assignments)} manifest items saved to {assignment_path}")
