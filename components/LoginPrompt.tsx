@@ -18,8 +18,8 @@ export default function LoginPrompt({ show, onClose }: Props) {
 
   useEffect(() => {
     if (!show) {
-      setVisible(false);
-      return;
+      const hideTimeout = window.setTimeout(() => setVisible(false), 0);
+      return () => window.clearTimeout(hideTimeout);
     }
 
     let cancelled = false;
