@@ -19,9 +19,9 @@ alter table public.fude_analytics_events
     )),
   add constraint fude_analytics_events_category_check
     check (
-      (event_name = 'quiz_completed' and event_category in ('bab', 'jlpt'))
-      or (event_name = 'material_opened' and event_category = 'bab')
-      or (event_name = 'material_completed' and event_category = 'irodori')
+      (event_name = 'quiz_completed' and event_category is not null and event_category in ('bab', 'jlpt'))
+      or (event_name = 'material_opened' and event_category is not null and event_category = 'bab')
+      or (event_name = 'material_completed' and event_category is not null and event_category = 'irodori')
       or (event_name in ('account_session', 'account_created') and event_category is null)
     ),
   add constraint fude_analytics_events_key_check
