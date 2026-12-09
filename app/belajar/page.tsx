@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useEffect, useRef } from "react";
+import { useMemo, useState, useEffect, useRef } from "react";
 import babsKana from "../../data/hira-kata.json";
 import babIndex from "../../data/bab-index.json"; 
 import { getProgress, setProgress, getN3Progress, setN3Progress } from "../../lib/progress";
@@ -13,7 +13,8 @@ import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X, 
 import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
-import SentencePractice from "@/components/SentencePractice"; 
+import SentencePractice from "@/components/SentencePractice";
+import KanaPractice from "@/components/KanaPractice"; 
 import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
@@ -544,6 +545,17 @@ export default function Home() {
         handakuten: KATAKANA_HANDAKUTEN_GRID,
       }[kanaGridFilter];
 
+  const kanaPracticeCharacters = useMemo(() => {
+    if (!isKanaBab || !babData) return [];
+
+    return gridLayout
+      .filter((character): character is string => typeof character === "string")
+      .map((character) =>
+        babData.vocab.find((entry) => entry.kanji === character)
+      )
+      .filter((entry): entry is LearningVocabEntry => Boolean(entry));
+  }, [isKanaBab, babData, gridLayout]);
+
   return (
     <>
     <MobileLearningBackControl
@@ -979,12 +991,22 @@ export default function Home() {
           )}
 
           <div className="pt-8 border-t border-[#33312E] mt-8">
-            <div className="flex items-center justify-between">
-              {selectedBab > -1 ? (
+            <div className="flex items-center justify-between gap-3">
+              {selectedBab >= 0 ? (
                 <button onClick={() => { selectBab(selectedBab - 1); window.scrollTo(0, 0); }} className="flex items-center gap-2 px-5 py-3 rounded-xl font-bold transition-all bg-[#1E1D1B] text-[#EAE6DD] border border-[#33312E] hover:bg-[#262523]"><ChevronLeft size={20} /> Sebelumnya</button>
               ) : <div></div>}
-              <button onClick={() => setShowQuiz(true)} className="flex items-center gap-2 px-6 py-3 rounded-xl font-bold transition-all bg-[#C93438] text-white hover:bg-[#B02A2E] shadow-lg shadow-[#C93438]/20 active:scale-95"><CheckCircle2 size={20} /> Ikuti Kuis untuk Lanjut <ChevronRight size={20} /></button>
+              {!isKanaBab && (
+                <button onClick={() => setShowQuiz(true)} className="flex items-center gap-2 px-6 py-3 rounded-xl font-bold transition-all bg-[#C93438] text-white hover:bg-[#B02A2E] shadow-lg shadow-[#C93438]/20 active:scale-95"><CheckCircle2 size={20} /> Ikuti Kuis untuk Lanjut <ChevronRight size={20} /></button>
+              )}
             </div>
+            {isKanaBab && babData && (
+              <div className="mt-8">
+                <KanaPractice
+                  title={babData.title}
+                  characters={kanaPracticeCharacters}
+                />
+              </div>
+            )}
           </div>
         </div>
       ) : isBabLoading ? (
