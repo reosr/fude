@@ -1,6 +1,6 @@
 
-const fs = require("node:fs/promises");
-const path = require("node:path");
+import fs from "node:fs/promises";
+import path from "node:path";
 
 const ROOT = process.cwd();
 const OWNER = "parsimonhi";
