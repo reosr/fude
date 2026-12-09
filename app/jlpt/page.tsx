@@ -160,7 +160,7 @@ export default function JLPTPage() {
     <div className="mx-auto max-w-6xl space-y-6 pb-10">
       <button
         onClick={() => router.push("/")}
-        className="mb-2 flex items-center gap-2 text-sm font-bold text-[#A3A099] transition-colors hover:text-[#EAE6DD]"
+        className="fude-inline-back mb-2 flex items-center gap-2 text-sm font-bold text-[#A3A099] transition-colors hover:text-[#EAE6DD]"
       >
         <ArrowLeft size={16} />
         Kembali ke Beranda
