@@ -570,6 +570,8 @@ export default function AnalyticsDashboard() {
       setJourney(null);
       setFunnel(null);
       setMaterials(null);
+      setRetention(null);
+      setLearningRetention(null);
       setLoading(true);
       await refresh();
       setResetSuccess("Semua data analitik berhasil direset. Penghitungan dimulai kembali dari nol.");
