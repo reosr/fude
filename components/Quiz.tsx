@@ -22,31 +22,6 @@ function shuffle<T>(array: T[]): T[] {
   return result;
 }
 
-// =====================================================
-// VALIDATE OPTIONS
-// =====================================================
-
-function validateOptions(
-  correct: string,
-  candidates: string[]
-): string[] {
-  const unique = Array.from(
-    new Set(
-      candidates
-        .filter((value) => typeof value === "string")
-        .map((value) => value.trim())
-        .filter(Boolean)
-    )
-  );
-
-  if (!unique.includes(correct.trim())) {
-    return [];
-  }
-
-  // Maksimal 4 pilihan.
-  return shuffle(unique).slice(0, 4);
-}
-
 function buildQuestionsFromBank(
   bankQuestions: QuizBankItem[]
 ): Question[] {
