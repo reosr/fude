@@ -476,6 +476,7 @@ const vocabularyCatalog = catalog as {
 function getAvailableCatalogEntries(
   vocabulary: SentenceGeneratorVocabEntry[],
 ): CatalogEntry[] {
+  const availableWords = new Set(vocabulary.map((entry) => entry.kanji));
 
   return vocabularyCatalog.entries.filter((entry) => {
     const introducedEarlier =
@@ -553,7 +554,6 @@ function makeExercise(
 export function getN5Bab1VocabularyGroups(
   vocabulary: SentenceGeneratorVocabEntry[],
 ) {
-  const availableWords = new Set(vocabulary.map((entry) => entry.kanji));
   const entries = getAvailableCatalogEntries(vocabulary);
 
   return vocabularyCatalog.categories
