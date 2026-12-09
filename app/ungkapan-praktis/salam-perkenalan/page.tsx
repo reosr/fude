@@ -7,7 +7,6 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
-  CheckCircle2,
   Lightbulb,
   MessagesSquare,
   RotateCcw,
