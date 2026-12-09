@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { getProfilePhotoLayout } from "@/lib/profile-photo-layout";
 
 interface ProfilePictureProps {
@@ -50,9 +51,12 @@ export default function ProfilePicture({
       style={{ width: size, height: size }}
     >
       {photoSrc ? (
-        <img
+        <Image
           src={photoSrc}
           alt=""
+          width={imageSize.width || size}
+          height={imageSize.height || size}
+          unoptimized
           draggable={false}
           onLoad={(event) => {
             setImageSize({
