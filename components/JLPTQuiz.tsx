@@ -4,6 +4,7 @@
 import Image from "next/image";
 
 import { notifyFudeLocalDataChanged } from "@/lib/supabase/events";
+import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 import {
   awardJlptCompletionXpOnce,
   awardJlptHighScoreBonusOnce,
@@ -2237,6 +2238,11 @@ export default function JLPTQuiz({
                   setIsPerfect(perfect);
                   setCompletedOnce(true);
                   setShowConfirm(false);
+                  trackFudeAnalyticsEvent({
+                    name: "quiz_completed",
+                    category: "jlpt",
+                    key: testSet.id,
+                  });
                   setIsFinished(true);
 
                   // Bonus level jika seluruh set pernah selesai.
