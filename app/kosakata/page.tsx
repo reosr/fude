@@ -17,6 +17,7 @@ import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } f
 import { buildVerbTypeMap, getVerbType, typeBadgeClass } from "../../components/verbType";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -59,6 +60,7 @@ const bgImages = [
 
 export default function Kosakata() {
   const { speed } = useAudioSpeed();
+  const { isAdmin } = useAdminAccess();
   const [allVocab, setAllVocab] = useState<VocabItem[]>([]);
   const [currentBab, setCurrentBab] = useState<number>(1);
   const [currentN3Bab, setCurrentN3Bab] = useState<number>(1);
@@ -87,12 +89,13 @@ export default function Kosakata() {
     } else {
       setSourceFilter(getActiveVocabularyTrack());
     }
-    setCurrentBab(progress);
-    setCurrentN3Bab(n3Progress);
+    setCurrentBab(isAdmin ? 50 : progress);
+    setCurrentN3Bab(isAdmin ? 100 : n3Progress);
 
     try {
-      const rawVocab = await getUnlockedVocab(progress, {
+      const rawVocab = await getUnlockedVocab(isAdmin ? 50 : progress, {
         practicalCategoryId: practicalCategory?.id,
+        includeLocked: isAdmin,
       });
 
       if (!active) return;
@@ -136,7 +139,7 @@ export default function Kosakata() {
   return () => {
     active = false;
   };
-}, []);
+}, [isAdmin]);
 
   useEffect(() => {
     const refreshVocabularyTrack = () => {
