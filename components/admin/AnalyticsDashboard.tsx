@@ -619,7 +619,7 @@ export default function AnalyticsDashboard() {
               Reset semua data analitik?
             </h2>
             <p className="mt-2 text-sm leading-6 text-[#B1BECE]">
-              Semua riwayat pengunjung, sesi, tampilan halaman, grafik, sumber dan perangkat, serta perjalanan antarhalaman akan dihapus permanen.
+              Semua riwayat pengunjung, sesi, tampilan halaman, grafik, sumber dan perangkat, perjalanan antarhalaman, serta event funnel akan dihapus permanen.
             </p>
             <p className="mt-3 rounded-xl border border-emerald-400/20 bg-emerald-400/[0.06] px-3 py-2.5 text-xs leading-5 text-emerald-100">
               Daftar admin, akun pengguna, progres belajar, XP, dan hasil JLPT tidak akan dihapus.
