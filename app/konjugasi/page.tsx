@@ -1,3 +1,4 @@
+import Image from "next/image";
 "use client";
 
 import { useState, useEffect, useRef, useMemo } from "react"; 
@@ -900,7 +901,7 @@ return (
               aria-label={`Lihat konjugasi ${v.kanji} (${v.meaning})`}
               className="relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 transition-all h-full min-h-[190px] group shadow-xl"
             >
-              <img src={cardImage} alt="Background" loading="lazy" className="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
+              <Image src={cardImage} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized aria-hidden="true" className="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/80 to-transparent"></div>
               <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(18,17,16,0.7)_0%,rgba(18,17,16,0.4)_45%,transparent_75%)]"></div>
               <span className="absolute top-3 left-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border border-[#B8860B]/40 bg-[#121110]/70 text-[#E7C46A] backdrop-blur-sm">
@@ -951,7 +952,7 @@ return (
             onClick={(e) => e.stopPropagation()}
           >
             <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
-              <img src={imageMap[selectedVerb.kanji] || bgImages[0]} alt="Bg" className="w-full h-full object-cover opacity-10 scale-105" />
+              <Image src={imageMap[selectedVerb.kanji] || bgImages[0]} alt="" fill sizes="100vw" unoptimized aria-hidden="true" className="w-full h-full object-cover opacity-10 scale-105" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
             </div>
 
