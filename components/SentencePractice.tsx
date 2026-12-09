@@ -1243,12 +1243,16 @@ export default function SentencePractice({
   const noticeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
-    const nextQueue = shuffle(pool);
-    setQueue(nextQueue);
-    setCurrentExercise(nextQueue[0] ?? null);
-    setSeenIds(nextQueue[0] ? [nextQueue[0].id] : []);
-    setAnswer("");
-    setFeedback(null);
+    const resetTimeout = window.setTimeout(() => {
+      const nextQueue = shuffle(pool);
+      setQueue(nextQueue);
+      setCurrentExercise(nextQueue[0] ?? null);
+      setSeenIds(nextQueue[0] ? [nextQueue[0].id] : []);
+      setAnswer("");
+      setFeedback(null);
+    }, 0);
+
+    return () => window.clearTimeout(resetTimeout);
   }, [pool]);
 
   useEffect(() => () => {
