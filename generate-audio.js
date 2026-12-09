@@ -1,6 +1,9 @@
-const fs = require('fs');
-const path = require('path');
-const { KokoroJP } = require('kokoro-js-jp'); // <-- pakai library Jepang
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { KokoroJP } from "kokoro-js-jp";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 async function generate() {
   console.log("Memuat model Kokoro Japanese...");
