@@ -105,6 +105,21 @@ export default function AnalyticsTracker() {
       void send(event, pathname);
     };
 
+    // Re-check the current browser ID when auth becomes ready or changes.
+    // The database removes this ID for admins and only updates a heartbeat
+    // for ordinary signed-in visitors.
+    let authRefreshTimer: number | undefined;
+    const {
+      data: { subscription: authSubscription },
+    } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (!session?.user) return;
+
+      window.clearTimeout(authRefreshTimer);
+      authRefreshTimer = window.setTimeout(() => {
+        void send("heartbeat", pathname);
+      }, 0);
+    });
+
     // The database excludes these routes. Sending one event on /admin lets
     // it also remove analytics previously recorded by this admin browser ID.
     void send("pageview", pathname);
@@ -112,6 +127,8 @@ export default function AnalyticsTracker() {
     if (isExcludedPath) {
       return () => {
         active = false;
+        window.clearTimeout(authRefreshTimer);
+        authSubscription.unsubscribe();
       };
     }
 
@@ -134,6 +151,8 @@ export default function AnalyticsTracker() {
 
     return () => {
       active = false;
+      window.clearTimeout(authRefreshTimer);
+      authSubscription.unsubscribe();
       window.clearInterval(interval);
       document.removeEventListener("visibilitychange", handleVisibilityChange);
     };
