@@ -311,11 +311,9 @@ begin
     ),
     'unique_visitors_60m', (
       select pg_catalog.count(distinct s.visitor_id)::integer
-      from public.fude_analytics_pageviews p
-      join public.fude_analytics_sessions s
-        on s.session_id = p.session_id
-      where p.viewed_at >= v_start_minute
-        and p.viewed_at <= v_now
+      from public.fude_analytics_sessions s
+      where s.last_seen_at >= v_start_minute
+        and s.last_seen_at <= v_now
     ),
     'page_views_60m', (
       select pg_catalog.count(p.id)::integer
@@ -324,10 +322,10 @@ begin
         and p.viewed_at <= v_now
     ),
     'sessions_60m', (
-      select pg_catalog.count(distinct p.session_id)::integer
-      from public.fude_analytics_pageviews p
-      where p.viewed_at >= v_start_minute
-        and p.viewed_at <= v_now
+      select pg_catalog.count(*)::integer
+      from public.fude_analytics_sessions s
+      where s.last_seen_at >= v_start_minute
+        and s.last_seen_at <= v_now
     ),
     'minutes', v_series,
     'last_pageview_at', (
