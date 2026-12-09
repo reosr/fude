@@ -1,6 +1,7 @@
 // File ini dibuat otomatis. Jangan diedit manual.
+import type { StoryDetail } from "./story-types";
 
-type StoryModule = { default: any };
+type StoryModule = { default: StoryDetail };
 
 const storyLoaders: Record<string, () => Promise<StoryModule>> = {
   "n5-konbini": () => import("./story-details/n5-konbini.json"),
@@ -15,13 +16,13 @@ const storyLoaders: Record<string, () => Promise<StoryModule>> = {
   "n3-pindah-rumah": () => import("./story-details/n3-pindah-rumah.json"),
 };
 
-export async function loadStory(id: string): Promise<any> {
+export async function loadStory(id: string): Promise<StoryDetail> {
   const loader = storyLoaders[id];
 
   if (!loader) {
     throw new Error(`Cerita tidak ditemukan: ${id}`);
   }
 
-  const module = await loader();
-  return module.default;
+  const storyModule = await loader();
+  return storyModule.default;
 }
