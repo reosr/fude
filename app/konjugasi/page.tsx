@@ -631,7 +631,9 @@ useEffect(() => {
       newMap[v.kanji] = currentPool[poolIndex];
       poolIndex++;
     });
-    setImageMap(newMap);
+
+    const mapTimeout = window.setTimeout(() => setImageMap(newMap), 0);
+    return () => window.clearTimeout(mapTimeout);
   }, [conjugationsData]);
 
   useEffect(() => {
