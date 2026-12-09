@@ -383,13 +383,20 @@ export default function AnalyticsDashboard() {
           setError("Data analitik belum bisa dimuat. Periksa koneksi dan migration Supabase.");
         }
       } else {
+        const journeyData = journeyResult.data as JourneySummary;
+        const journeySchemaReady = Array.isArray(journeyData?.last_pages);
+
         setSummary(summaryResult.data as AnalyticsSummary);
         setEngagement(engagementResult.data as EngagementSummary);
         setLiveStats(liveResult.data as RealtimeAnalytics);
         setAcquisition(acquisitionResult.data as AcquisitionSummary);
         setComparison(comparisonResult.data as PeriodComparison);
-        setJourney(journeyResult.data as JourneySummary);
-        setError("");
+        setJourney(journeySchemaReady ? journeyData : null);
+        setError(
+          journeySchemaReady
+            ? ""
+            : "Analitik perjalanan perlu diperbarui. Jalankan migration 20261209001200_fude_analytics_journey_accuracy.sql di Supabase."
+        );
         setLastUpdated(new Date());
       }
     } catch {
