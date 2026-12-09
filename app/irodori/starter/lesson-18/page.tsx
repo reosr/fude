@@ -8,11 +8,9 @@ import {
   CalendarDays,
   CheckCircle2,
   Compass,
-  MessageCircle,
   RefreshCw,
   Send,
-  TrainFront,
-} from "lucide-react";
+  TrainFront} from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
