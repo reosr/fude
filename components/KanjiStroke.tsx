@@ -1,14 +1,23 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-// @ts-ignore
+import { useEffect, useMemo, useRef, useState } from "react";
+// @ts-expect-error hanzi-writer does not provide bundled TypeScript declarations.
 import HanziWriter from "hanzi-writer";
 
+type HanziWriterInstance = {
+  animateCharacter(options: { onComplete: () => void }): void;
+};
+
+type HanziWriterCompletion = (data: unknown | null) => void;
+
 export default function KanjiStroke({ kanji }: { kanji: string }) {
-  const characters = Array.from(kanji).filter(char => /[\u4e00-\u9faf\u3400-\u4dbf]/.test(char));
+  const characters = useMemo(
+    () => Array.from(kanji).filter((char) => /[\u4e00-\u9faf\u3400-\u4dbf]/.test(char)),
+    [kanji]
+  );
   const containerRefs = useRef<(HTMLDivElement | null)[]>([]);
-  const writerRefs = useRef<any[]>([]);
-  const timeoutRefs = useRef<NodeJS.Timeout[]>([]);
+  const writerRefs = useRef<(HanziWriterInstance | null)[]>([]);
+  const timeoutRefs = useRef<ReturnType<typeof setTimeout>[]>([]);
   
   // State untuk nyimpen huruf mana yang gagal load animasinya
   const [failedChars, setFailedChars] = useState<Record<number, boolean>>({});
@@ -30,9 +39,10 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
 
   useEffect(() => {
     let isMounted = true;
+    const containers = containerRefs.current;
 
     characters.forEach((char, index) => {
-      const container = containerRefs.current[index];
+      const container = containers[index];
       if (!container) return;
 
       container.innerHTML = ""; 
@@ -47,14 +57,14 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
           outlineColor: "#33312E",
           strokeAnimationSpeed: 1.5,
           delayBetweenStrokes: 300,
-          charDataLoader: (char: string, onComplete: any) => {
+          charDataLoader: (requestedChar: string, onComplete: HanziWriterCompletion) => {
             // Menggunakan dataset khusus Kanji Jepang
-            fetch(`https://unpkg.com/@k1low/hanzi-writer-data-jp@latest/${char}.json`)
+            fetch(`https://unpkg.com/@k1low/hanzi-writer-data-jp@latest/${requestedChar}.json`)
                 .then((res) => {
                 if (!res.ok) throw new Error("Data not found");
                 return res.json();
                 })
-                .then((data) => onComplete(data))
+                .then((data: unknown) => onComplete(data))
                 .catch(() => {
                 // Tampilkan fallback jika data masih tidak ditemukan
                 if (isMounted) {
@@ -65,7 +75,7 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
             },
         });
         
-        writerRefs.current[index] = writer;
+        writerRefs.current[index] = writer as HanziWriterInstance;
 
         const playLoop = () => {
           if (!isMounted) return; 
@@ -83,7 +93,7 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
 
         playLoop();
 
-      } catch (e) {
+      } catch {
         console.log("Gagal render stroke untuk", char);
       }
     });
@@ -93,11 +103,11 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
       timeoutRefs.current.forEach(clearTimeout);
       timeoutRefs.current = [];
       characters.forEach((_, index) => {
-        const container = containerRefs.current[index];
+        const container = containers[index];
         if (container) container.innerHTML = "";
       });
     };
-  }, [kanji, size]);
+  }, [characters, size]);
 
   if (characters.length === 0) return null;
 
