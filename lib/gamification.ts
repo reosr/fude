@@ -325,13 +325,6 @@ function appendTransaction(
   );
 }
 
-function dispatchEconomyUpdate(): void {
-  if (typeof window === "undefined") return;
-
-  window.dispatchEvent(new Event(XP_UPDATED_EVENT));
-  window.dispatchEvent(new Event(TOKEN_UPDATED_EVENT));
-}
-
 // =====================================================
 // PROGRESSIVE EXP LEVEL
 // =====================================================
