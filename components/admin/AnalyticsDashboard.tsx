@@ -130,7 +130,7 @@ type JourneySummary = {
   total_sessions: number;
   transitions: JourneyTransition[];
   entry_pages: JourneyPageMetric[];
-  exit_pages: JourneyPageMetric[];
+  last_pages: JourneyPageMetric[];
   updated_at: string;
 };
 
@@ -1077,7 +1077,7 @@ export default function AnalyticsDashboard() {
                 <PanelTitle
                   eyebrow="USER JOURNEY"
                   title="Perjalanan antarhalaman"
-                  detail={"Urutan perpindahan halaman dalam " + days + " hari terakhir."}
+                  detail={"Urutan perpindahan dalam " + days + " hari terakhir, untuk sesi yang dimulai pada periode ini."}
                 />
                 <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#2DD4BF]/20 bg-[#2DD4BF]/[0.07] text-[#5EEAD4]">
                   <ArrowRight size={17} />
@@ -1120,7 +1120,7 @@ export default function AnalyticsDashboard() {
                 </div>
               )}
               <p className="mt-4 text-[10px] leading-5 text-[#8193AA]">
-                Sampel: {formatNumber(journey?.total_sessions ?? 0)} sesi dalam periode ini. Sesi dihitung satu kali untuk setiap pasangan halaman; pengulangan halaman yang sama tidak ditampilkan sebagai perpindahan.
+                Sampel: {formatNumber(journey?.total_sessions ?? 0)} sesi yang dimulai pada periode ini. Halaman pertama dan terakhir mengikuti seluruh urutan pageview sesi; halaman terakhir tidak selalu berarti pengunjung menutup situs. Pengulangan halaman yang sama tidak ditampilkan sebagai perpindahan.
               </p>
             </div>
 
@@ -1145,10 +1145,10 @@ export default function AnalyticsDashboard() {
               </div>
 
               <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
-                <PanelTitle eyebrow="EXIT PAGES" title="Halaman terakhir" detail="Halaman terakhir yang tercatat selama periode ini." />
-                {journey && journey.exit_pages.length > 0 ? (
+                <PanelTitle eyebrow="LAST RECORDED PAGE" title="Halaman terakhir tercatat" detail="Pageview terakhir dalam sesi; bukan bukti pengunjung sudah meninggalkan situs." />
+                {journey && journey.last_pages.length > 0 ? (
                   <div className="mt-4 space-y-3">
-                    {journey.exit_pages.map((page, index) => (
+                    {journey.last_pages.map((page, index) => (
                       <div key={page.path} className="flex items-center justify-between gap-3 text-xs">
                         <span className="flex min-w-0 items-center gap-2 text-[#E2E8F0]">
                           <span className="w-4 shrink-0 text-[10px] font-bold text-[#A78BFA]">{index + 1}</span>
@@ -1159,7 +1159,7 @@ export default function AnalyticsDashboard() {
                     ))}
                   </div>
                 ) : (
-                  <p className="mt-4 text-xs text-[#94A3B8]">Belum ada data halaman akhir.</p>
+                  <p className="mt-4 text-xs text-[#94A3B8]">Belum ada data halaman terakhir yang tercatat.</p>
                 )}
               </div>
             </div>
