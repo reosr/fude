@@ -189,6 +189,8 @@ export default function AnalyticsTracker() {
     if (!ids || !acquisition || !supabase) return;
     let lastEventAt = Date.now();
     let authReady = false;
+    let sessionReady = false;
+    let pendingAccountSession = false;
     const pendingQuizEvents: Array<{ category: "bab" | "jlpt"; key: string }> = [];
 
     const send = async (event: AnalyticsEvent, path: string) => {
@@ -217,7 +219,7 @@ export default function AnalyticsTracker() {
       eventCategory: "bab" | "jlpt" | null = null,
       eventKey: string | null = null
     ) => {
-      if (!active || !authReady) return;
+      if (!active || !authReady || !sessionReady) return;
 
       const { error } = await supabase.rpc("fude_track_analytics_event", {
         p_session_id: ids.sessionId,
@@ -249,7 +251,7 @@ export default function AnalyticsTracker() {
         return;
       }
 
-      if (!authReady) {
+      if (!sessionReady) {
         pendingQuizEvents.push({
           category: detail.category,
           key: detail.key,
@@ -285,7 +287,11 @@ export default function AnalyticsTracker() {
       window.clearTimeout(authRefreshTimer);
       authRefreshTimer = window.setTimeout(() => {
         void send("heartbeat", pathname);
-        void sendFunnelEvent("account_session");
+        if (sessionReady) {
+          void sendFunnelEvent("account_session");
+        } else {
+          pendingAccountSession = true;
+        }
       }, 0);
     });
 
@@ -305,8 +311,9 @@ export default function AnalyticsTracker() {
         await send("pageview", pathname);
         if (!active) return;
 
-        // Preserve a quiz-completion event if the learner finishes before
-        // Supabase has restored the browser session and pageview row.
+        sessionReady = true;
+
+        // Preserve quiz/login events until the pageview row exists in the database.
         for (const pendingEvent of pendingQuizEvents.splice(0)) {
           await sendFunnelEvent(
             "quiz_completed",
@@ -315,8 +322,9 @@ export default function AnalyticsTracker() {
           );
         }
 
-        if (data.session?.user && active) {
+        if ((data.session?.user || pendingAccountSession) && active) {
           await sendFunnelEvent("account_session");
+          pendingAccountSession = false;
         }
       })();
     }).catch((reason: unknown) => {
