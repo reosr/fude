@@ -447,17 +447,17 @@ export default function JLPTQuiz({
       try {
         const parsed: SavedQuizResult = JSON.parse(saved);
 
-        let savedAnswers = {
+        let savedAnswers: Record<string, Record<number, number>> = {
           ...createEmptyAnswers(),
           ...(parsed.answers || {}),
         };
 
         if (setOptionIndexMigrations && parsed.answerOrderVersion !== JLPT_OPTION_ORDER_VERSION) {
-          const migratedAnswers = { ...savedAnswers };
+          const migratedAnswers: Record<string, Record<number, number>> = { ...savedAnswers };
 
           for (const section of SECTIONS) {
             const sectionMigrations = setOptionIndexMigrations[section.id] || {};
-            const sectionAnswers = { ...(migratedAnswers[section.id] || {}) };
+            const sectionAnswers: Record<number, number> = { ...(migratedAnswers[section.id] || {}) };
 
             for (const [questionIndexText, oldToNew] of Object.entries(sectionMigrations)) {
               const questionIndex = Number(questionIndexText);
