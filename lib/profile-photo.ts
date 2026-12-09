@@ -1,3 +1,5 @@
+import { validateProfilePhotoFile } from "./profile-photo-validation";
+
 const DB_NAME = "fude-profile-assets";
 const DB_VERSION = 1;
 const STORE_NAME = "assets";
@@ -173,13 +175,7 @@ async function writePhotoBlob(blob: Blob | null): Promise<void> {
 
 // Dipanggil ketika pengguna memilih foto sendiri.
 export async function saveProfilePhoto(file: Blob): Promise<void> {
-  if (!file.type.startsWith("image/")) {
-    throw new Error("File harus berupa gambar.");
-  }
-
-  if (file.size > 5 * 1024 * 1024) {
-    throw new Error("Ukuran foto maksimal 5 MB.");
-  }
+  await validateProfilePhotoFile(file);
 
   await writePhotoBlob(file);
   markPhotoPending("upload");
