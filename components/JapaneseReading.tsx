@@ -97,7 +97,7 @@ function decodeIrodoriRubyTagEntities(value: string): string {
   return value.replace(
     /&lt;(\/?)\s*(ruby|rt)\b[\s\S]*?&gt;/gi,
     (_match, closing: string, tag: string) =>
-      closing ? \`</\${tag.toLowerCase()}>\` : \`<\${tag.toLowerCase()}>\`
+      closing ? "</" + tag.toLowerCase() + ">" : "<" + tag.toLowerCase() + ">"
   );
 }
 
