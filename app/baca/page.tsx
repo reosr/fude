@@ -7,6 +7,7 @@ import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import storyIndex from "../../data/story-index.json";
 import practicalVocabData from "@/data/practical-vocab.json";
 import { loadStory } from "../../data/story-loaders";
+import type { StoryDetail } from "../../data/story-types";
 import { completeReadingStory, useStudyProgress } from "@/lib/study-progress";
 import JapaneseReading from "@/components/JapaneseReading";
 
@@ -15,7 +16,7 @@ export default function Baca() {
   const studyProgress = useStudyProgress();
   const { speed } = useAudioSpeed();
   const speedRef = useRef(speed);
-  const [selectedStory, setSelectedStory] = useState<any | null>(null);
+  const [selectedStory, setSelectedStory] = useState<StoryDetail | null>(null);
   const [isStoryLoading, setIsStoryLoading] = useState(false);
   const [storyLoadError, setStoryLoadError] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -72,12 +73,18 @@ setSelectedStory(story);
 
   useEffect(() => {
     const requestedStoryId = new URLSearchParams(window.location.search).get("story");
-    const isKnownStory = storyIndex.some((story: any) => story.id === requestedStoryId);
+    const isKnownStory = storyIndex.some((story) => story.id === requestedStoryId);
 
-    if (requestedStoryId && isKnownStory) {
+    if (!requestedStoryId || !isKnownStory) return;
+
+    // Jalankan setelah effect selesai agar perubahan state tidak terjadi
+    // secara sinkron di dalam body effect.
+    const timeoutId = window.setTimeout(() => {
       void openStory(requestedStoryId);
-    }
-    // Hanya jalankan deep link sekali saat halaman dibuka.
+    }, 0);
+
+    return () => window.clearTimeout(timeoutId);
+    // Deep link hanya diperiksa sekali saat halaman dibuka.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -161,7 +168,7 @@ setSelectedStory(story);
         )}
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {storyIndex.map((story: any) => (
+          {storyIndex.map((story) => (
             <button
               key={story.id}
               onClick={() => openStory(story.id)}
@@ -283,7 +290,7 @@ setSelectedStory(story);
 
         <div className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-3xl p-2 md:p-4 shadow-xl">
           <div className="flex flex-col divide-y divide-[#33312E]/60">
-            {selectedStory.sentences.map((s: any, i: number) => {
+            {selectedStory.sentences.map((s, i) => {
               const isNarrator = s.speaker === "Narator";
               
               return (
