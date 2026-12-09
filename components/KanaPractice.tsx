@@ -48,7 +48,7 @@ function shuffleItems<T>(items: T[]): T[] {
 
 function createQuestion(
   characters: KanaPracticeCharacter[],
-  previousCharacter?: string
+  targetCharacter: KanaPracticeCharacter
 ): KanaPracticeQuestion | null {
   const validCharacters = characters.filter(
     (character) => character.kanji.trim() && character.romaji.trim()
@@ -56,15 +56,11 @@ function createQuestion(
 
   if (validCharacters.length < 4) return null;
 
-  const targetPool =
-    validCharacters.length > 1
-      ? validCharacters.filter(
-          (character) => character.kanji !== previousCharacter
-        )
-      : validCharacters;
-  const target =
-    targetPool[Math.floor(Math.random() * targetPool.length)] ??
-    validCharacters[0];
+  const target = validCharacters.find(
+    (character) => character.kanji === targetCharacter.kanji
+  );
+
+  if (!target) return null;
 
   // Keep all four readings distinct so one question has only one valid answer.
   const distractorsByReading = new Map<string, KanaPracticeCharacter>();
@@ -108,7 +104,9 @@ export default function KanaPractice({
   const [isRunning, setIsRunning] = useState(false);
   const [wasStopped, setWasStopped] = useState(false);
   const [question, setQuestion] = useState<KanaPracticeQuestion | null>(null);
-  const [questionNumber, setQuestionNumber] = useState(0);
+  const [remainingCharacters, setRemainingCharacters] = useState<KanaPracticeCharacter[]>([]);
+  const [roundNumber, setRoundNumber] = useState(1);
+  const [characterInRound, setCharacterInRound] = useState(1);
   const [countdown, setCountdown] = useState(PRACTICE_DURATION_SECONDS);
   const [feedback, setFeedback] = useState<PracticeFeedback | null>(null);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
@@ -119,7 +117,9 @@ export default function KanaPractice({
     setIsRunning(false);
     setWasStopped(false);
     setQuestion(null);
-    setQuestionNumber(0);
+    setRemainingCharacters([]);
+    setRoundNumber(1);
+    setCharacterInRound(1);
     setCountdown(PRACTICE_DURATION_SECONDS);
     setFeedback(null);
     setSelectedAnswer(null);
@@ -127,7 +127,11 @@ export default function KanaPractice({
   }, []);
 
   const startPractice = useCallback(() => {
-    const firstQuestion = createQuestion(characters);
+    const shuffledRound = shuffleItems(characters);
+    const firstCharacter = shuffledRound[0];
+    if (!firstCharacter) return;
+
+    const firstQuestion = createQuestion(characters, firstCharacter);
     if (!firstQuestion) return;
 
     setIsOpen(true);
@@ -135,23 +139,58 @@ export default function KanaPractice({
     setWasStopped(false);
     setStats(EMPTY_STATS);
     setQuestion(firstQuestion);
-    setQuestionNumber(1);
+    setRemainingCharacters(shuffledRound.slice(1));
+    setRoundNumber(1);
+    setCharacterInRound(1);
     setCountdown(PRACTICE_DURATION_SECONDS);
     setFeedback(null);
     setSelectedAnswer(null);
   }, [characters]);
 
   const moveToNextQuestion = useCallback(() => {
-    const nextQuestion = createQuestion(
-      characters,
-      question?.target.kanji
-    );
-    setQuestion(nextQuestion);
-    setQuestionNumber((previous) => previous + 1);
+    const previousCharacter = question?.target.kanji;
+    let nextCharacter: KanaPracticeCharacter;
+    let nextRemainingCharacters: KanaPracticeCharacter[];
+
+    if (remainingCharacters.length > 0) {
+      nextCharacter = remainingCharacters[0];
+      nextRemainingCharacters = remainingCharacters.slice(1);
+      setCharacterInRound((previous) => previous + 1);
+    } else {
+      // Start a new shuffled round only after every character has appeared.
+      nextRemainingCharacters = shuffleItems(characters);
+      if (
+        previousCharacter &&
+        nextRemainingCharacters.length > 1 &&
+        nextRemainingCharacters[0].kanji === previousCharacter
+      ) {
+        const swapIndex = nextRemainingCharacters.findIndex(
+          (character, index) =>
+            index > 0 && character.kanji !== previousCharacter
+        );
+        if (swapIndex > 0) {
+          [
+            nextRemainingCharacters[0],
+            nextRemainingCharacters[swapIndex],
+          ] = [
+            nextRemainingCharacters[swapIndex],
+            nextRemainingCharacters[0],
+          ];
+        }
+      }
+
+      nextCharacter = nextRemainingCharacters[0];
+      nextRemainingCharacters = nextRemainingCharacters.slice(1);
+      setRoundNumber((previous) => previous + 1);
+      setCharacterInRound(1);
+    }
+
+    setRemainingCharacters(nextRemainingCharacters);
+    setQuestion(createQuestion(characters, nextCharacter));
     setCountdown(PRACTICE_DURATION_SECONDS);
     setFeedback(null);
     setSelectedAnswer(null);
-  }, [characters, question]);
+  }, [characters, question, remainingCharacters]);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -350,7 +389,7 @@ export default function KanaPractice({
               <div className="mt-5">
                 <div className="mb-3 flex items-center justify-between gap-3">
                   <span className="text-[10px] font-semibold text-[#A3A099]">
-                    Karakter ke-{questionNumber}
+                    Putaran {roundNumber} · Karakter {characterInRound}/{characters.length}
                   </span>
                   <span
                     className={
