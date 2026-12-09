@@ -1929,7 +1929,7 @@ export default function JLPTQuiz({
             {!isListeningExamItem && (
               <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
                 html={currentQ.question}
-                contentClassName="text-xl md:text-2xl font-bold text-[#EAE6DD] mb-2 text-center leading-[2] font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                contentClassName="text-xl md:text-2xl font-medium text-[#EAE6DD] mb-2 text-center leading-[2] font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
                 kanaClassName="mt-1 font-mincho text-sm md:text-base text-[#D6AD4F] text-center"
                 romajiClassName="mt-1 text-xs italic text-[#A9A398] text-center mb-6"
               />
@@ -2057,7 +2057,7 @@ export default function JLPTQuiz({
       </div>
 
       {currentQ && (
-        <div className="fixed inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+0.75rem)] z-[70] grid grid-cols-[auto,1fr] gap-2 rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 p-2 shadow-[0_14px_36px_rgba(0,0,0,0.55)] backdrop-blur-xl md:hidden">
+        <div className="mx-1 mt-4 mb-5 grid grid-cols-[auto,1fr] gap-2 rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 p-2 md:hidden">
           <button
             type="button"
             onClick={previousQuestion}
