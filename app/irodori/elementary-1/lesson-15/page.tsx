@@ -87,33 +87,7 @@ const symptomRows=[
 ["頭をぶつける","atama o butsukeru","Terbentur kepala"],
 ];
 
-const vocabRows=[
-["症状","しょうじょう · shoujou","Gejala"],
-["のど","のど · nodo","Tenggorokan"],
-["痛い","いたい · itai","Sakit / terasa nyeri"],
-["お腹","おなか · onaka","Perut"],
-["熱","ねつ · netsu","Demam"],
-["せき","せき · seki","Batuk"],
-["鼻水","はなみず · hanamizu","Ingus / hidung berair"],
-["吐き気","はきけ · hakike","Rasa mual"],
-["食欲","しょくよく · shokuyoku","Nafsu makan"],
-["目","め · me","Mata"],
-["かゆい","かゆい · kayui","Gatal"],
-["足","あし · ashi","Kaki"],
-["くじく","くじく · kujiku","Membuat keseleo"],
-["頭","あたま · atama","Kepala"],
-["ぶつける","ぶつける · butsukeru","Membenturkan"],
-["転ぶ","ころぶ · korobu","Terjatuh"],
-["おととい","おととい · ototoi","Dua hari yang lalu"],
-["一週間","いっしゅうかん · isshuukan","Satu minggu"],
-["花粉症","かふんしょう · kafunshou","Alergi serbuk sari"],
-["病院","びょういん · byouin","Rumah sakit"],
-["医者","いしゃ · isha","Dokter"],
-["受付","うけつけ · uketsuke","Meja pendaftaran"],
-["問診票","もんしんひょう · monshinhyou","Formulir riwayat kesehatan"],
-["待合室","まちあいしつ · machiaishitsu","Ruang tunggu"],
-["記入する","きにゅうする · kinyuu suru","Mengisi / menuliskan"],
-];
+
 
 const kanjiWords=[
 ["熱","ねつ · netsu","Demam"],
