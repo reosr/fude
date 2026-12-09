@@ -7,12 +7,10 @@ import {
   ArrowLeft,
   CalendarDays,
   CheckCircle2,
-  FileText,
   MapPin,
   RefreshCw,
   Star,
-  Utensils,
-} from "lucide-react";
+  Utensils} from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
