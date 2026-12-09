@@ -89,6 +89,66 @@ function normalizeIrodoriRubyMarkup(value: string): string | undefined {
   return normalized;
 }
 
+/**
+ * Tag ruby/rt pada prop html lama kadang tersimpan sebagai HTML entities.
+ * Untuk prop html yang memang dirender sebagai HTML, buka hanya tag ruby/rt.
+ */
+function decodeIrodoriRubyTagEntities(value: string): string {
+  return value.replace(
+    /&lt;(\\/?)\\s*(ruby|rt)\\b[\\s\\S]*?&gt;/gi,
+    (_match, closing: string, tag: string) =>
+      closing ? `</${tag.toLowerCase()}>` : `<${tag.toLowerCase()}>`
+  );
+}
+
+/**
+ * Sebagian data dialog menyimpan markup ruby sebagai teks di dalam Fragment
+ * atau elemen JSX. Normalisasi text node yang berisi ruby tanpa mengubah
+ * elemen ruby/rt yang memang sudah berupa JSX.
+ */
+function normalizeIrodoriRubyReactNode(
+  node: ReactNode,
+  keyPrefix = "irodori-ruby"
+): ReactNode {
+  if (typeof node === "string") {
+    const normalized = normalizeIrodoriRubyMarkup(node);
+    return normalized === undefined
+      ? node
+      : <span key={keyPrefix} dangerouslySetInnerHTML={{ __html: normalized }} />;
+  }
+
+  if (Array.isArray(node)) {
+    return node.map((child, index) =>
+      normalizeIrodoriRubyReactNode(child, keyPrefix + "-" + index)
+    );
+  }
+
+  if (!isValidElement(node)) return node;
+
+  const element = node as ReactElement<{
+    children?: ReactNode;
+    dangerouslySetInnerHTML?: unknown;
+  }>;
+
+  if (
+    element.type === "ruby" ||
+    element.type === "rt" ||
+    element.type === "rp" ||
+    element.props.dangerouslySetInnerHTML
+  ) {
+    return node;
+  }
+
+  return cloneElement(
+    element,
+    { key: element.key ?? keyPrefix },
+    normalizeIrodoriRubyReactNode(
+      element.props.children,
+      keyPrefix + "-child"
+    )
+  );
+}
+
 function getNodeText(node: ReactNode): string {
   if (typeof node === "string" || typeof node === "number") return String(node);
   if (Array.isArray(node)) return node.map(getNodeText).join(" ");
@@ -612,12 +672,20 @@ export default function JapaneseReading({
       ? `<ruby>${escapeHtmlText(children)}<rt>${escapeHtmlText(explicitKana!.trim())}</rt></ruby>`
       : undefined;
 
+  const irodoriHtmlMarkup =
+    isIrodoriReading && html !== undefined
+      ? decodeIrodoriRubyTagEntities(html)
+      : undefined;
   const irodoriRubyHtml =
     isIrodoriReading && typeof children === "string"
       ? normalizeIrodoriRubyMarkup(children)
       : undefined;
+  const irodoriRubyNode =
+    isIrodoriReading && typeof children !== "string"
+      ? normalizeIrodoriRubyReactNode(children)
+      : children;
   const sourceHtml = html !== undefined
-    ? html
+    ? irodoriHtmlMarkup ?? html
     : explicitWordHtml ??
       irodoriRubyHtml ??
       (allowIndexFallback && (typeof children === "string" || typeof children === "number")
@@ -724,10 +792,10 @@ export default function JapaneseReading({
             }
           >
             {hasMixedLanguageProse
-              ? renderMixedLanguageNode(children, allowIndexFallback)
+              ? renderMixedLanguageNode(irodoriRubyNode, allowIndexFallback)
               : allowIndexFallback
-                ? renderJapaneseNodeWithRuby(children)
-                : children}
+                ? renderJapaneseNodeWithRuby(irodoriRubyNode)
+                : irodoriRubyNode}
           </span>
         )
       )}
