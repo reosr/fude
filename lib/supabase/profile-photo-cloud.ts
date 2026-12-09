@@ -1,4 +1,5 @@
 import { createClient } from "./client";
+import { validateProfilePhotoFile } from "../profile-photo-validation";
 
 const BUCKET = "profile-photos";
 
@@ -29,13 +30,7 @@ export async function uploadProfilePhotoToCloud(
   file: Blob,
   expectedUserId: string
 ): Promise<void> {
-  if (!file.type.startsWith("image/")) {
-    throw new Error("File harus berupa gambar.");
-  }
-
-  if (file.size > 5 * 1024 * 1024) {
-    throw new Error("Ukuran foto maksimal 5 MB.");
-  }
+  await validateProfilePhotoFile(file);
 
   const { supabase, user } = await getAuthenticatedUser();
 
@@ -47,7 +42,7 @@ export async function uploadProfilePhotoToCloud(
     .from(BUCKET)
     .upload(getPhotoPath(user.id), file, {
       upsert: true,
-      contentType: file.type,
+      contentType: file.type.toLowerCase(),
       cacheControl: "3600",
     });
 
