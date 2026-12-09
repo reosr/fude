@@ -3,16 +3,18 @@
 import Link from "next/link";
 import { ArrowLeft, BookOpen, CheckCircle2, Lock } from "lucide-react";
 import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progress";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
 
 const lessons = Array.from({ length: 18 }, (_, index) => index + 1);
 
 export default function IrodoriElementaryOnePage() {
   const progress = useIrodoriProgress();
+  const { isAdmin } = useAdminAccess();
   const completedCount = progress.completedLessons.filter((id) =>
     id.startsWith("elementary1-")
   ).length;
   const availableCount = lessons.filter((lesson) =>
-    isIrodoriLessonUnlocked("elementary-1", lesson, progress.completedLessons)
+    isAdmin || isIrodoriLessonUnlocked("elementary-1", lesson, progress.completedLessons)
   ).length;
 
   return (
@@ -80,7 +82,7 @@ export default function IrodoriElementaryOnePage() {
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {lessons.map((lesson) => {
             const lessonId = `elementary1-${String(lesson).padStart(2, "0")}`;
-            const isAvailable = isIrodoriLessonUnlocked("elementary-1", lesson, progress.completedLessons);
+            const isAvailable = isAdmin || isIrodoriLessonUnlocked("elementary-1", lesson, progress.completedLessons);
             const isCompleted = progress.completedLessons.includes(lessonId);
             const lessonTitle = lesson === 1
               ? "Saya bekerja di restoran."
