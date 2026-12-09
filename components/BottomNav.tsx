@@ -27,7 +27,7 @@ const SEIGAIHA_STYLE: CSSProperties = {
 
 export default function BottomNav() {
   const path = usePathname();
-  const isJlptExamRoute = /^\\/jlpt\\/[^/]+\\/[^/]+$/.test(path);
+  const isJlptExamRoute = /^\/jlpt\/[^/]+\/[^/]+$/.test(path);
 
   if (isJlptExamRoute) return null;
 
