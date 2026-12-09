@@ -68,7 +68,9 @@ as $function$
 declare
   v_visitor_id_storage text;
 begin
-  if p_tracking_environment not in ('development', 'production') then
+  if p_tracking_environment is null
+    or p_tracking_environment not in ('development', 'production')
+  then
     raise exception 'INVALID_ANALYTICS_ENVIRONMENT';
   end if;
 
