@@ -219,7 +219,12 @@ export default function AnalyticsDashboard() {
   }, [days, supabase]);
 
   useEffect(() => {
-    void refresh();
+    // Jalankan pemuatan awal setelah effect selesai agar tidak memicu
+    // react-hooks/set-state-in-effect secara sinkron.
+    const initialRefresh = window.setTimeout(() => {
+      void refresh();
+    }, 0);
+
     const channel = supabase
       .channel("fude-admin-analytics")
       .on("postgres_changes", {
@@ -245,6 +250,7 @@ export default function AnalyticsDashboard() {
     }, 15000);
 
     return () => {
+      window.clearTimeout(initialRefresh);
       window.clearInterval(fallback);
       void supabase.removeChannel(channel);
     };
