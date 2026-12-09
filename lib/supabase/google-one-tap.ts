@@ -7,9 +7,36 @@ const GOOGLE_CLIENT_ID =
 // Batas waktu menunggu panel One Tap sebelum tombol dilepas kembali.
 const ONE_TAP_TIMEOUT_MS = 15000;
 
+interface GoogleIdentityCredentialResponse {
+  credential: string;
+}
+
+interface GoogleIdentityPromptNotification {
+  isNotDisplayed(): boolean;
+  isSkippedMoment(): boolean;
+  getSkippedReason(): string;
+  isDismissedMoment(): boolean;
+  getDismissedReason(): string;
+}
+
+interface GoogleIdentityId {
+  initialize(config: {
+    client_id: string;
+    nonce: string;
+    cancel_on_tap_outside: boolean;
+    callback: (response: GoogleIdentityCredentialResponse) => void;
+  }): void;
+  prompt(callback: (notification: GoogleIdentityPromptNotification) => void): void;
+  cancel(): void;
+}
+
 declare global {
   interface Window {
-    google?: any;
+    google?: {
+      accounts?: {
+        id?: GoogleIdentityId;
+      };
+    };
   }
 }
 
@@ -85,7 +112,13 @@ export async function signInWithGoogleOneTap(
         ONE_TAP_TIMEOUT_MS
       );
 
-      window.google.accounts.id.initialize({
+      const googleIdentity = window.google?.accounts?.id;
+      if (!googleIdentity) {
+        finish("fallback");
+        return;
+      }
+
+      googleIdentity.initialize({
         client_id: GOOGLE_CLIENT_ID,
         nonce: hashedNonce,
         cancel_on_tap_outside: false,
@@ -103,7 +136,7 @@ export async function signInWithGoogleOneTap(
         },
       });
 
-      window.google.accounts.id.prompt((notification: any) => {
+      googleIdentity.prompt((notification) => {
         if (notification.isNotDisplayed?.()) {
           finish("fallback");
           return;
