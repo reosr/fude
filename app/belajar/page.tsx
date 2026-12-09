@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 import babsKana from "../../data/hira-kata.json";
 import babIndex from "../../data/bab-index.json"; 
 import { getProgress, setProgress, getN3Progress, setN3Progress } from "../../lib/progress";
@@ -545,15 +545,15 @@ export default function Home() {
         handakuten: KATAKANA_HANDAKUTEN_GRID,
       }[kanaGridFilter];
 
-  const kanaPracticeCharacters = useMemo(() => {
-    if (!isKanaBab || !babData) return [];
-
-    // Practice always includes the complete active kana script:
-    // basic characters, dakuten (tenten), and handakuten (maru).
-    return babData.vocab.filter(
-      (entry): entry is LearningVocabEntry => Boolean(entry.kanji && entry.romaji)
-    );
-  }, [isKanaBab, babData]);
+  // Practice always includes the complete active kana script:
+  // basic characters, dakuten (tenten), and handakuten (maru).
+  const kanaPracticeCharacters =
+    isKanaBab && babData
+      ? babData.vocab.filter(
+          (entry): entry is LearningVocabEntry =>
+            Boolean(entry.kanji && entry.romaji)
+        )
+      : [];
 
   return (
     <>
