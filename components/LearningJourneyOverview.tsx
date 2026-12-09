@@ -32,7 +32,7 @@ const IRODORI_PREFIXES = [
 ];
 
 const JLPT_TOTAL_SETS = jlptData.reduce(
-  (total, level: any) => total + (Array.isArray(level.sets) ? level.sets.length : 0),
+  (total, level) => total + (Array.isArray(level.sets) ? level.sets.length : 0),
   0
 );
 
@@ -100,7 +100,7 @@ export default function LearningJourneyOverview() {
     studyProgress.completedPracticalCategories.filter((id) => validPracticalIds.has(id))
   ).size;
 
-  const validStoryIds = new Set(storyIndex.map((story: any) => story.id));
+  const validStoryIds = new Set(storyIndex.map((story) => story.id));
   const completedStories = new Set(
     studyProgress.completedStories.filter((id) => validStoryIds.has(id))
   ).size;
