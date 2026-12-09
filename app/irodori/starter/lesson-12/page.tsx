@@ -9,10 +9,8 @@ import {
   CheckCircle2,
   Clock3,
   MapPin,
-  MessageCircle,
   RefreshCw,
-  Ticket,
-} from "lucide-react";
+  Ticket} from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
