@@ -3,7 +3,6 @@
 
 begin;
 
--- Extend the existing aggregate event table with material open/completion events.
 alter table public.fude_analytics_events
   drop constraint if exists fude_analytics_events_event_name_check,
   drop constraint if exists fude_analytics_events_category_check,
@@ -38,8 +37,6 @@ alter table public.fude_analytics_events
       )
     );
 
--- Keep the existing browser/session identity model. Learning components send
--- only a category and a validated material key through the root tracker.
 create or replace function public.fude_track_analytics_event(
   p_session_id uuid,
   p_visitor_id uuid,
@@ -70,7 +67,6 @@ begin
     raise exception 'INVALID_ANALYTICS_EVENT';
   end if;
 
-  -- Do not retain analytics events from an authenticated admin account.
   if auth.uid() is not null and exists (
     select 1
     from public.fude_analytics_admins a
@@ -88,13 +84,24 @@ begin
 
     v_event_category := null;
     v_event_key := null;
+
   elsif p_event_name = 'quiz_completed' then
     if p_event_category is null
       or p_event_category not in ('bab', 'jlpt')
       or p_event_key is null
       or pg_catalog.length(p_event_key) > 80
-      or p_event_key !~ '^[a-zA-Z0-9_-]+
+      or p_event_key !~ '^[a-zA-Z0-9_-]+$'
+      or (
+        p_event_category = 'bab'
+        and p_event_key !~ '^bab-(?:[1-9]|[1-7][0-9]|8[0-7])$'
+      )
+    then
+      raise exception 'INVALID_ANALYTICS_EVENT_METADATA';
+    end if;
+
+    v_event_category := p_event_category;
     v_event_key := p_event_key;
+
   elsif p_event_name = 'material_opened' then
     if p_event_category is distinct from 'bab'
       or p_event_key is null
@@ -105,6 +112,7 @@ begin
 
     v_event_category := 'bab';
     v_event_key := p_event_key;
+
   else
     if p_event_category is distinct from 'irodori'
       or p_event_key is null
@@ -117,7 +125,6 @@ begin
     v_event_key := p_event_key;
   end if;
 
-  -- An event must belong to a visitor session already created by the tracker.
   if not exists (
     select 1
     from public.fude_analytics_sessions s
@@ -145,8 +152,6 @@ begin
   )
   on conflict do nothing;
 
-  -- Infer a new Fude account from Supabase's created_at timestamp. The user ID
-  -- is checked transiently and is never copied into the analytics table.
   if p_event_name = 'account_session' and exists (
     select 1
     from auth.users u
@@ -205,13 +210,11 @@ begin
     at time zone 'Asia/Jakarta';
 
   with tracked_sessions as (
-    -- Activity is filtered by event/pageview time below, not by when the
-    -- browser session originally started.
+    -- The reporting period is based on activity timestamps, not session start.
     select s.session_id, s.visitor_id
     from public.fude_analytics_sessions s
   ),
   material_opens as (
-    -- Bab opens are emitted when a learner enters a specific Bab detail view.
     select
       'bab'::text as material_type,
       e.event_key as material_key,
@@ -231,7 +234,6 @@ begin
 
     union all
 
-    -- Irodori lesson opens are derived from already-recorded lesson pageviews.
     select distinct
       'irodori'::text as material_type,
       pg_catalog.regexp_replace(pg_catalog.split_part(p.path, '/', 3), '[^a-z0-9]', '', 'g')
@@ -257,7 +259,6 @@ begin
 
     union all
 
-    -- JLPT set opens are derived from the set-specific quiz route.
     select distinct
       'jlpt'::text as material_type,
       pg_catalog.split_part(p.path, '/', 4) as material_key,
@@ -272,7 +273,6 @@ begin
       and p.path ~ '^/jlpt/n[1-5]/[^/]+$'
   ),
   material_completions as (
-    -- Bab and JLPT completions use the existing quiz completion event.
     select
       'bab'::text as material_type,
       e.event_key as material_key,
@@ -329,8 +329,6 @@ begin
       and e.occurred_at <= v_now
   ),
   matched_completions as (
-    -- A completion contributes to the completion ratio only when the same
-    -- session opened that exact material during the selected reporting range.
     select distinct
       c.material_type,
       c.material_key,
@@ -377,9 +375,7 @@ begin
     group by a.material_type, a.material_key, a.material_label
   )
   select pg_catalog.jsonb_build_object(
-    'total_materials', (
-      select pg_catalog.count(*)::integer from aggregated
-    ),
+    'total_materials', (select pg_catalog.count(*)::integer from aggregated),
     'opened_materials', (
       select pg_catalog.count(*)::integer from aggregated where opened_sessions > 0
     ),
@@ -426,93 +422,3 @@ grant execute on function public.fude_admin_analytics_materials(integer)
   to authenticated;
 
 commit;
-
-      or (
-        p_event_category = 'bab'
-        and p_event_key !~ '^bab-(?:[1-9]|[1-7][0-9]|8[0-7])
-    v_event_key := p_event_key;
-  elsif p_event_name = 'material_opened' then
-    if p_event_category <> 'bab'
-      or p_event_key is null
-      or p_event_key !~ '^bab-(?:[1-9]|[1-7][0-9]|8[0-7])$'
-    then
-      raise exception 'INVALID_ANALYTICS_EVENT_METADATA';
-    end if;
-
-    v_event_category := 'bab';
-    v_event_key := p_event_key;
-  else
-    if p_event_category <> 'irodori'
-      or p_event_key is null
-      or p_event_key !~ '^(?:starter|elementary1|elementary2|preintermediate)-(?:0[1-9]|1[0-8])$'
-    then
-      raise exception 'INVALID_ANALYTICS_EVENT_METADATA';
-    end if;
-
-    v_event_category := 'irodori';
-    v_event_key := p_event_key;
-  end if;
-
-  -- An event must belong to a visitor session already created by the tracker.
-  if not exists (
-    select 1
-    from public.fude_analytics_sessions s
-    where s.session_id = p_session_id
-      and s.visitor_id = p_visitor_id
-  ) then
-    return;
-  end if;
-
-  insert into public.fude_analytics_events (
-    session_id,
-    visitor_id,
-    event_name,
-    event_category,
-    event_key,
-    occurred_at
-  )
-  values (
-    p_session_id,
-    p_visitor_id,
-    p_event_name,
-    v_event_category,
-    v_event_key,
-    v_now
-  )
-  on conflict do nothing;
-
-  -- Infer a new Fude account from Supabase's created_at timestamp. The user ID
-  -- is checked transiently and is never copied into the analytics table.
-  if p_event_name = 'account_session' and exists (
-    select 1
-    from auth.users u
-    where u.id = auth.uid()
-      and u.created_at >= v_now - interval '15 minutes'
-      and u.created_at <= v_now
-  ) then
-    insert into public.fude_analytics_events (
-      session_id,
-      visitor_id,
-      event_name,
-      event_category,
-      event_key,
-      occurred_at
-    )
-    values (
-      p_session_id,
-      p_visitor_id,
-      'account_created',
-      null,
-      null,
-      v_now
-    )
-    on conflict do nothing;
-  end if;
-end;
-$function$;
-
-revoke all on function public.fude_track_analytics_event(uuid, uuid, text, text, text)
-  from public;
-grant execute on function public.fude_track_analytics_event(uuid, uuid, text, text, text)
-  to anon, authenticated;
-
