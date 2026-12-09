@@ -94,6 +94,24 @@ type AcquisitionSummary = {
   updated_at: string;
 };
 
+type PeriodMetrics = {
+  visitors: number;
+  sessions: number;
+  page_views: number;
+  average_duration_seconds: number;
+};
+
+type PeriodComparison = {
+  days: number;
+  current: PeriodMetrics;
+  previous: PeriodMetrics;
+  current_start: string;
+  current_end: string;
+  previous_start: string;
+  previous_end: string;
+  updated_at: string;
+};
+
 const RANGES = [7, 30, 90] as const;
 type ChartMetric = "visitors" | "sessions" | "page_views";
 const CHART_OPTIONS: { key: ChartMetric; label: string; color: string }[] = [
@@ -155,6 +173,69 @@ function formatDevice(device: DeviceMetric["device_type"]): string {
     unknown: "Belum diketahui",
   };
   return labels[device];
+}
+
+function getPeriodChange(current: number, previous: number): {
+  label: string;
+  direction: "up" | "down" | "same";
+} {
+  if (previous === 0) {
+    if (current === 0) return { label: "Tetap 0", direction: "same" };
+    return { label: "Baru tercatat", direction: "up" };
+  }
+
+  const percentage = ((current - previous) / previous) * 100;
+  const direction = percentage > 0 ? "up" : percentage < 0 ? "down" : "same";
+  const sign = percentage > 0 ? "+" : "";
+  return {
+    label: sign + formatDecimal(percentage) + "%",
+    direction,
+  };
+}
+
+function ComparisonCard({
+  label,
+  current,
+  previous,
+  formatValue,
+  icon: Icon,
+}: {
+  label: string;
+  current: number;
+  previous: number;
+  formatValue: (value: number) => string;
+  icon: typeof Users;
+}) {
+  const change = getPeriodChange(current, previous);
+  const changeClass =
+    change.direction === "up"
+      ? "border-[#2DD4BF]/20 bg-[#2DD4BF]/[0.08] text-[#5EEAD4]"
+      : change.direction === "down"
+        ? "border-[#A78BFA]/20 bg-[#A78BFA]/[0.08] text-[#C4B5FD]"
+        : "border-[#64748B]/25 bg-[#64748B]/[0.08] text-[#B1BECE]";
+
+  return (
+    <section className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
+      <div className="flex items-center justify-between gap-3">
+        <p className="text-[10px] font-bold tracking-[0.14em] text-[#B1BECE]">{label}</p>
+        <span className="flex h-8 w-8 items-center justify-center rounded-xl border border-[#34465D] bg-[#1B293B] text-[#7DD3FC]">
+          <Icon size={16} />
+        </span>
+      </div>
+      <p className="mt-4 text-2xl font-black tabular-nums text-[#F1F5F9]">
+        {formatValue(current)}
+      </p>
+      <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+        <span className="text-[10px] text-[#94A3B8]">
+          Sebelumnya {formatValue(previous)}
+        </span>
+        <span className={"rounded-lg border px-2 py-1 text-[10px] font-bold tabular-nums " + changeClass}>
+          {change.direction === "up" ? "↑ " : change.direction === "down" ? "↓ " : "→ "}
+          {change.label}
+        </span>
+      </div>
+    </section>
+  );
 }
 
 function MetricCard({
@@ -228,6 +309,7 @@ export default function AnalyticsDashboard() {
   const [engagement, setEngagement] = useState<EngagementSummary | null>(null);
   const [liveStats, setLiveStats] = useState<RealtimeAnalytics | null>(null);
   const [acquisition, setAcquisition] = useState<AcquisitionSummary | null>(null);
+  const [comparison, setComparison] = useState<PeriodComparison | null>(null);
   const [liveMetric, setLiveMetric] = useState<"visitors" | "page_views">("visitors");
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -237,22 +319,26 @@ export default function AnalyticsDashboard() {
 
   const refresh = useCallback(async () => {
     try {
-      const [summaryResult, engagementResult, liveResult, acquisitionResult] = await Promise.all([
+      const [summaryResult, engagementResult, liveResult, acquisitionResult, comparisonResult] = await Promise.all([
         supabase.rpc("fude_admin_analytics_summary", { p_days: days }),
         supabase.rpc("fude_admin_analytics_engagement", { p_days: days }),
         supabase.rpc("fude_admin_analytics_realtime", { p_minutes: 60 }),
         supabase.rpc("fude_admin_analytics_acquisition", { p_days: days }),
+        supabase.rpc("fude_admin_analytics_comparison", { p_days: days }),
       ]);
       const requestError =
         summaryResult.error ||
         engagementResult.error ||
         liveResult.error ||
-        acquisitionResult.error;
+        acquisitionResult.error ||
+        comparisonResult.error;
 
       if (requestError) {
         const message = requestError.message || "";
         if (message.includes("ADMIN_REQUIRED")) {
           setError("Akun ini belum terdaftar sebagai admin Fude.");
+        } else if (message.includes("fude_admin_analytics_comparison")) {
+          setError("Perbandingan periode belum aktif. Jalankan migration 20261209000900_fude_analytics_period_comparison.sql di Supabase.");
         } else if (message.includes("fude_admin_analytics_acquisition")) {
           setError("Analitik sumber dan perangkat belum aktif. Jalankan migration 20261209000800_fude_analytics_acquisition.sql di Supabase.");
         } else if (message.includes("fude_admin_analytics_realtime")) {
@@ -270,6 +356,7 @@ export default function AnalyticsDashboard() {
         setEngagement(engagementResult.data as EngagementSummary);
         setLiveStats(liveResult.data as RealtimeAnalytics);
         setAcquisition(acquisitionResult.data as AcquisitionSummary);
+        setComparison(comparisonResult.data as PeriodComparison);
         setError("");
         setLastUpdated(new Date());
       }
@@ -431,6 +518,52 @@ export default function AnalyticsDashboard() {
             <MetricCard label="HALAMAN / SESI" value={formatDecimal(engagement?.average_pages_per_session ?? 0)} detail="Rata-rata halaman yang dibuka" icon={MousePointerClick} accent="blue" />
             <MetricCard label="SESI / PENGUNJUNG" value={formatDecimal(engagement?.sessions_per_visitor ?? 0)} detail="Rata-rata kunjungan per ID" icon={Repeat} accent="gold" />
             <MetricCard label="PENGUNJUNG KEMBALI" value={formatNumber(returningVisitors)} detail={formatDecimal(returningPercent) + "% dari pengunjung periode ini"} icon={Zap} accent="green" />
+          </section>
+
+          <section className="space-y-3">
+            <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+              <PanelTitle
+                eyebrow="PERIOD COMPARISON"
+                title="Perbandingan dengan periode sebelumnya"
+                detail="Periode saat ini dibanding rentang sebelumnya dengan durasi waktu yang sama."
+              />
+              <span className="text-[10px] text-[#8193AA]">
+                {days} hari · zona waktu Jakarta
+              </span>
+            </div>
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
+              <ComparisonCard
+                label="PENGUNJUNG UNIK"
+                current={comparison?.current.visitors ?? 0}
+                previous={comparison?.previous.visitors ?? 0}
+                formatValue={formatNumber}
+                icon={Users}
+              />
+              <ComparisonCard
+                label="SESI"
+                current={comparison?.current.sessions ?? 0}
+                previous={comparison?.previous.sessions ?? 0}
+                formatValue={formatNumber}
+                icon={Layers}
+              />
+              <ComparisonCard
+                label="TAMPILAN HALAMAN"
+                current={comparison?.current.page_views ?? 0}
+                previous={comparison?.previous.page_views ?? 0}
+                formatValue={formatNumber}
+                icon={Eye}
+              />
+              <ComparisonCard
+                label="DURASI RATA-RATA"
+                current={comparison?.current.average_duration_seconds ?? 0}
+                previous={comparison?.previous.average_duration_seconds ?? 0}
+                formatValue={formatDuration}
+                icon={Clock3}
+              />
+            </div>
+            <p className="text-[10px] leading-5 text-[#8193AA]">
+              Perubahan persentase dibandingkan rentang sebelumnya. Durasi rata-rata dihitung dari sesi yang dimulai pada masing-masing periode; sesi yang melintasi batas periode tetap masuk berdasarkan waktu mulainya.
+            </p>
           </section>
 
           <section className="grid grid-cols-1 gap-3 sm:grid-cols-3">
