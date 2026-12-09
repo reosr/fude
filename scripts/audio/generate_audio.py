@@ -359,7 +359,7 @@ def validate_voice_config(config: dict[str, Any]) -> dict[str, list[str]]:
     return normalized
 
 
-def conversation_group_key(item: dict[str, Any], line_suffix_regex: str = r"[-_]l\\d+$") -> str:
+def conversation_group_key(item: dict[str, Any], line_suffix_regex: str = r"[-_]l\d+$") -> str:
     """Return a stable conversation key, grouping all lines from one story.
 
     Baca story files are stored as one MP3 per sentence, but the speaker must
@@ -367,11 +367,11 @@ def conversation_group_key(item: dict[str, Any], line_suffix_regex: str = r"[-_]
     multi-line lesson/dialogue files continue using the configured suffix rule.
     """
     if item.get("category") == "stories":
-        source = str(item.get("source") or "").replace("\\\\", "/").strip()
+        source = str(item.get("source") or "").replace("\\", "/").strip()
         if source:
             return "story:" + source
 
-    output = str(item.get("output") or "").replace("\\\\", "/").strip("/")
+    output = str(item.get("output") or "").replace("\\", "/").strip("/")
     if output:
         path = Path(output)
         parent = path.parent.as_posix()
