@@ -14,6 +14,7 @@ import {
   RefreshCw,
   Repeat,
   Smartphone,
+  Trash2,
   Tablet,
   Users,
   Zap,
@@ -338,6 +339,10 @@ export default function AnalyticsDashboard() {
   const [error, setError] = useState("");
   const [lastUpdated, setLastUpdated] = useState<Date | null>(null);
   const [realtimeConnected, setRealtimeConnected] = useState(false);
+  const [showResetConfirm, setShowResetConfirm] = useState(false);
+  const [resetting, setResetting] = useState(false);
+  const [resetError, setResetError] = useState("");
+  const [resetSuccess, setResetSuccess] = useState("");
 
   const refresh = useCallback(async () => {
     try {
@@ -394,6 +399,43 @@ export default function AnalyticsDashboard() {
       setRefreshing(false);
     }
   }, [days, supabase]);
+
+  const resetAnalytics = useCallback(async () => {
+    setResetting(true);
+    setResetError("");
+    setResetSuccess("");
+
+    try {
+      const { error: resetRpcError } = await supabase.rpc("fude_admin_analytics_reset");
+
+      if (resetRpcError) {
+        const message = resetRpcError.message || "";
+        if (message.includes("ADMIN_REQUIRED")) {
+          setResetError("Akun ini tidak memiliki izin untuk mereset analitik.");
+        } else if (message.includes("fude_admin_analytics_reset") || message.includes("PGRST202")) {
+          setResetError("Fitur reset belum aktif. Jalankan migration 20261209001100_fude_analytics_reset.sql di Supabase.");
+        } else {
+          setResetError("Data analitik belum berhasil direset. Periksa koneksi lalu coba lagi.");
+        }
+        return;
+      }
+
+      setShowResetConfirm(false);
+      setSummary(null);
+      setEngagement(null);
+      setLiveStats(null);
+      setAcquisition(null);
+      setComparison(null);
+      setJourney(null);
+      setLoading(true);
+      await refresh();
+      setResetSuccess("Semua data analitik berhasil direset. Penghitungan dimulai kembali dari nol.");
+    } catch {
+      setResetError("Koneksi terputus. Reset belum dapat dipastikan berhasil.");
+    } finally {
+      setResetting(false);
+    }
+  }, [refresh, supabase]);
 
   useEffect(() => {
     // Jalankan pemuatan awal setelah effect selesai agar tidak memicu
@@ -488,6 +530,18 @@ export default function AnalyticsDashboard() {
             <button
               type="button"
               onClick={() => {
+                setResetError("");
+                setResetSuccess("");
+                setShowResetConfirm(true);
+              }}
+              className="inline-flex h-10 items-center gap-2 rounded-xl border border-red-400/25 bg-red-400/[0.07] px-3 text-xs font-bold text-red-200 transition hover:bg-red-400/[0.14]"
+            >
+              <Trash2 size={14} />
+              <span>Reset data</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => {
                 setRefreshing(true);
                 void refresh();
               }}
@@ -513,6 +567,63 @@ export default function AnalyticsDashboard() {
           {lastUpdated && <span className="ml-auto">Terakhir diperbarui {lastUpdated.toLocaleTimeString("id-ID")}</span>}
         </div>
       </header>
+
+      {resetSuccess && (
+        <div role="status" className="rounded-2xl border border-emerald-400/25 bg-emerald-400/[0.07] p-4 text-sm leading-6 text-emerald-200">
+          {resetSuccess}
+        </div>
+      )}
+
+      {showResetConfirm && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-[#050B14]/80 p-4 backdrop-blur-sm">
+          <section
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="analytics-reset-title"
+            className="w-full max-w-md rounded-3xl border border-red-400/25 bg-[#151D2A] p-5 shadow-[0_24px_80px_rgba(0,0,0,0.55)] sm:p-6"
+          >
+            <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-red-400/25 bg-red-400/[0.09] text-red-200">
+              <Trash2 size={19} />
+            </div>
+            <h2 id="analytics-reset-title" className="mt-4 text-lg font-bold text-[#F1EBDD]">
+              Reset semua data analitik?
+            </h2>
+            <p className="mt-2 text-sm leading-6 text-[#B1BECE]">
+              Semua riwayat pengunjung, sesi, tampilan halaman, grafik, sumber perangkat, dan perjalanan antarhalaman akan dihapus permanen.
+            </p>
+            <p className="mt-3 rounded-xl border border-emerald-400/20 bg-emerald-400/[0.06] px-3 py-2.5 text-xs leading-5 text-emerald-100">
+              Daftar admin, akun pengguna, progres belajar, XP, dan hasil JLPT tidak akan dihapus.
+            </p>
+            {resetError && (
+              <p role="alert" className="mt-3 rounded-xl border border-red-400/25 bg-red-400/[0.07] px-3 py-2.5 text-xs leading-5 text-red-200">
+                {resetError}
+              </p>
+            )}
+            <div className="mt-5 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+              <button
+                type="button"
+                onClick={() => {
+                  setShowResetConfirm(false);
+                  setResetError("");
+                }}
+                disabled={resetting}
+                className="rounded-xl border border-[#34465D] px-4 py-2.5 text-xs font-bold text-[#CBD5E1] transition hover:bg-white/[0.05] disabled:opacity-50"
+              >
+                Batal
+              </button>
+              <button
+                type="button"
+                onClick={() => void resetAnalytics()}
+                disabled={resetting}
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-red-400/30 bg-red-500/15 px-4 py-2.5 text-xs font-bold text-red-100 transition hover:bg-red-500/25 disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                <Trash2 size={14} />
+                {resetting ? "Mereset..." : "Ya, reset semua data"}
+              </button>
+            </div>
+          </section>
+        </div>
+      )}
 
       {error && (
         <div role="alert" className="rounded-2xl border border-red-500/30 bg-red-500/[0.08] p-4 text-sm leading-6 text-red-200">
