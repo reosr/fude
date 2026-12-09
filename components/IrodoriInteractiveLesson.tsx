@@ -21,6 +21,7 @@ import {
   useIrodoriProgress,
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
+import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 
 export type IrodoriLessonTask = {
   prompt: ReactNode;
@@ -100,7 +101,16 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
   const resetPractice = () => { setPracticeAnswers({}); setPracticeSubmitted(false); };
   const resetQuiz = () => { setAnswers({}); setQuizSubmitted(false); };
   const resetSimulations = () => { setSimulationChoices({}); setSimulationChecked({}); };
-  const finishLesson = () => { if (!canComplete || isCompleted) return; completeIrodoriLesson(lessonId); };
+  const finishLesson = () => {
+    if (!canComplete || isCompleted) return;
+
+    completeIrodoriLesson(lessonId);
+    trackFudeAnalyticsEvent({
+      name: "material_completed",
+      category: "irodori",
+      key: lessonId,
+    });
+  };
 
   return (
     <main className="mx-auto max-w-5xl space-y-7 pb-12">
