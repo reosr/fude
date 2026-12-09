@@ -1,5 +1,8 @@
-const fs = require('fs');
-const path = require('path');
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const filePath = path.join(__dirname, 'data', 'all-bab.json');
 const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
