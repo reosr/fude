@@ -52,9 +52,9 @@ type EngagementSummary = {
 const RANGES = [7, 30, 90] as const;
 type ChartMetric = "visitors" | "sessions" | "page_views";
 const CHART_OPTIONS: { key: ChartMetric; label: string; color: string }[] = [
-  { key: "visitors", label: "Pengunjung", color: "from-[#E7C46A] to-[#B8860B]" },
-  { key: "sessions", label: "Sesi", color: "from-[#E77D79] to-[#C93438]" },
-  { key: "page_views", label: "Tampilan", color: "from-[#86A9D0] to-[#456C9E]" },
+  { key: "visitors", label: "Pengunjung", color: "from-[#22D3EE] to-[#0284C7]" },
+  { key: "sessions", label: "Sesi", color: "from-[#A78BFA] to-[#6366F1]" },
+  { key: "page_views", label: "Tampilan", color: "from-[#2DD4BF] to-[#0F766E]" },
 ];
 
 function formatDuration(totalSeconds: number): string {
@@ -103,17 +103,17 @@ function MetricCard({
   live?: boolean;
 }) {
   const accents = {
-    gold: "border-[#B8860B]/25 bg-[#B8860B]/[0.07] text-[#E7C46A]",
-    red: "border-[#C93438]/25 bg-[#C93438]/[0.07] text-[#E77D79]",
-    blue: "border-[#719AC4]/25 bg-[#719AC4]/[0.07] text-[#86A9D0]",
-    green: "border-emerald-400/25 bg-emerald-400/[0.07] text-emerald-300",
+    gold: "border-[#38BDF8]/25 bg-[#38BDF8]/[0.07] text-[#7DD3FC]",
+    red: "border-[#A78BFA]/25 bg-[#A78BFA]/[0.07] text-[#C4B5FD]",
+    blue: "border-[#818CF8]/25 bg-[#818CF8]/[0.07] text-[#A5B4FC]",
+    green: "border-[#2DD4BF]/25 bg-[#2DD4BF]/[0.07] text-[#5EEAD4]",
   };
 
   return (
-    <section className="group relative overflow-hidden rounded-2xl border border-white/[0.07] bg-[#1B1A19]/90 p-4 shadow-[0_12px_35px_rgba(0,0,0,0.12)] transition duration-200 hover:-translate-y-0.5 hover:border-white/[0.13] sm:p-5">
+    <section className="group relative overflow-hidden rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 shadow-[0_16px_40px_rgba(2,8,23,0.24)] transition duration-200 hover:-translate-y-0.5 hover:border-[#3D5875] sm:p-5">
       <div className="pointer-events-none absolute -right-8 -top-10 h-28 w-28 rounded-full bg-white/[0.025] blur-2xl" />
       <div className="relative flex items-center justify-between gap-3">
-        <p className="text-[10px] font-bold tracking-[0.15em] text-[#A3A099]">{label}</p>
+        <p className="text-[10px] font-bold tracking-[0.15em] text-[#B1BECE]">{label}</p>
         <span className={"flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border " + accents[accent]}>
           <Icon size={17} />
         </span>
@@ -127,7 +127,7 @@ function MetricCard({
           </span>
         )}
       </div>
-      <p className="relative mt-1.5 text-xs leading-5 text-[#817A73]">{detail}</p>
+      <p className="relative mt-1.5 text-xs leading-5 text-[#94A3B8]">{detail}</p>
     </section>
   );
 }
@@ -143,9 +143,9 @@ function PanelTitle({
 }) {
   return (
     <div>
-      <p className="text-[9px] font-bold tracking-[0.2em] text-[#B8860B]">{eyebrow}</p>
+      <p className="text-[9px] font-bold tracking-[0.2em] text-[#67D5E8]">{eyebrow}</p>
       <h2 className="mt-1 text-sm font-bold text-[#F1EBDD]">{title}</h2>
-      {detail && <p className="mt-1 text-xs leading-5 text-[#817A73]">{detail}</p>}
+      {detail && <p className="mt-1 text-xs leading-5 text-[#94A3B8]">{detail}</p>}
     </div>
   );
 }
@@ -239,13 +239,13 @@ export default function AnalyticsDashboard() {
 
   return (
     <div className="mx-auto max-w-7xl space-y-5 pb-12">
-      <header className="relative isolate overflow-hidden rounded-3xl border border-[#8D6D35]/25 bg-[linear-gradient(115deg,rgba(93,35,34,0.55),rgba(31,27,25,0.96)_48%,rgba(26,35,48,0.8))] p-5 shadow-[0_22px_65px_rgba(0,0,0,0.2)] sm:p-7">
-        <div className="pointer-events-none absolute -right-16 -top-24 h-64 w-64 rounded-full bg-[#C93438]/10 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-32 left-1/3 h-56 w-56 rounded-full bg-[#B8860B]/10 blur-3xl" />
+      <header className="relative isolate overflow-hidden rounded-3xl border border-[#31465F] bg-[linear-gradient(118deg,rgba(14,116,144,0.23),rgba(17,27,43,0.97)_47%,rgba(49,46,129,0.28))] p-5 shadow-[0_24px_70px_rgba(2,8,23,0.3)] sm:p-7">
+        <div className="pointer-events-none absolute -right-16 -top-24 h-64 w-64 rounded-full bg-[#22D3EE]/[0.12] blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-32 left-1/3 h-56 w-56 rounded-full bg-[#818CF8]/[0.12] blur-3xl" />
         <div className="relative flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="flex items-center gap-2 text-[9px] font-black tracking-[0.28em] text-[#D6AD4F]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#C93438]" />
+            <p className="flex items-center gap-2 text-[9px] font-black tracking-[0.28em] text-[#7DD3FC]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#6366F1]" />
               FUDE · INSIGHT CENTER
             </p>
             <h1 className="mt-2 text-2xl font-black tracking-tight text-[#F5F0E6] sm:text-3xl">Analitik Pengunjung</h1>
@@ -254,7 +254,7 @@ export default function AnalyticsDashboard() {
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <div className="flex rounded-xl border border-white/[0.09] bg-black/20 p-1">
+            <div className="flex rounded-xl border border-[#34465D] bg-[#0B1422]/55 p-1">
               {RANGES.map((range) => (
                 <button
                   key={range}
@@ -263,8 +263,8 @@ export default function AnalyticsDashboard() {
                   aria-pressed={days === range}
                   className={"rounded-lg px-3 py-2 text-xs font-bold transition " + (
                     days === range
-                      ? "bg-[#B8860B]/20 text-[#F0CF7D] shadow-sm"
-                      : "text-[#A3A099] hover:bg-white/[0.05] hover:text-[#F1EBDD]"
+                      ? "bg-[#0EA5E9]/15 text-[#7DD3FC] shadow-sm"
+                      : "text-[#B1BECE] hover:bg-white/[0.05] hover:text-[#F1EBDD]"
                   )}
                 >
                   {range} hari
@@ -280,20 +280,20 @@ export default function AnalyticsDashboard() {
               disabled={refreshing}
               aria-label="Perbarui analitik"
               title="Perbarui sekarang"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/[0.1] bg-black/20 text-[#E7C46A] transition hover:bg-white/[0.07] disabled:opacity-50"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#34465D] bg-[#0B1422]/55 text-[#7DD3FC] transition hover:bg-white/[0.07] disabled:opacity-50"
             >
               <RefreshCw size={16} className={refreshing ? "animate-spin" : ""} />
             </button>
           </div>
         </div>
-        <div className="relative mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/[0.08] pt-4 text-[11px] text-[#AFA69A]">
+        <div className="relative mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#34465D]/70 pt-4 text-[11px] text-[#AFA69A]">
           <span className="inline-flex items-center gap-2">
             <span className={"h-2 w-2 rounded-full " + (
               realtimeConnected
-                ? "bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.7)]"
-                : "bg-amber-400"
+                ? "bg-[#2DD4BF] shadow-[0_0_10px_rgba(45,212,191,0.7)]"
+                : "bg-[#38BDF8]"
             )} />
-            {realtimeConnected ? "Realtime terhubung" : "Mode pembaruan otomatis"}
+            {realtimeConnected ? "Realtime aktif · berbasis event" : "Polling cadangan aktif · realtime menghubungkan"}
           </span>
           <span>Cadangan pembaruan setiap 15 detik</span>
           {lastUpdated && <span className="ml-auto">Terakhir diperbarui {lastUpdated.toLocaleTimeString("id-ID")}</span>}
@@ -307,7 +307,7 @@ export default function AnalyticsDashboard() {
       )}
 
       {loading && !summary ? (
-        <div className="rounded-2xl border border-white/[0.07] bg-[#1B1A19] p-10 text-center text-sm text-[#A3A099]">
+        <div className="rounded-2xl border border-white/[0.07] bg-[#151D2A] p-10 text-center text-sm text-[#B1BECE]">
           Memuat data analitik...
         </div>
       ) : summary ? (
@@ -327,88 +327,110 @@ export default function AnalyticsDashboard() {
           </section>
 
           <section className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-            <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/[0.07] bg-[#1B1A19]/80 p-4">
-              <div><p className="text-[9px] font-bold tracking-[0.16em] text-[#817A73]">PENGUNJUNG HARI INI</p><p className="mt-1 text-xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(summary.today_visitors)}</p></div>
-              <Users size={19} className="text-[#D6AD4F]" />
+            <div className="flex items-center justify-between gap-3 rounded-2xl border border-[#29384C] bg-[#151D2A]/80 p-4">
+              <div><p className="text-[9px] font-bold tracking-[0.16em] text-[#94A3B8]">PENGUNJUNG HARI INI</p><p className="mt-1 text-xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(summary.today_visitors)}</p></div>
+              <Users size={19} className="text-[#7DD3FC]" />
             </div>
-            <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/[0.07] bg-[#1B1A19]/80 p-4">
-              <div><p className="text-[9px] font-bold tracking-[0.16em] text-[#817A73]">SESI HARI INI</p><p className="mt-1 text-xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(summary.today_sessions)}</p></div>
-              <Layers size={19} className="text-[#E77D79]" />
+            <div className="flex items-center justify-between gap-3 rounded-2xl border border-[#29384C] bg-[#151D2A]/80 p-4">
+              <div><p className="text-[9px] font-bold tracking-[0.16em] text-[#94A3B8]">SESI HARI INI</p><p className="mt-1 text-xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(summary.today_sessions)}</p></div>
+              <Layers size={19} className="text-[#A5B4FC]" />
             </div>
-            <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/[0.07] bg-[#1B1A19]/80 p-4">
-              <div><p className="text-[9px] font-bold tracking-[0.16em] text-[#817A73]">TAMPILAN HARI INI</p><p className="mt-1 text-xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(summary.today_page_views)}</p></div>
-              <Eye size={19} className="text-[#86A9D0]" />
+            <div className="flex items-center justify-between gap-3 rounded-2xl border border-[#29384C] bg-[#151D2A]/80 p-4">
+              <div><p className="text-[9px] font-bold tracking-[0.16em] text-[#94A3B8]">TAMPILAN HARI INI</p><p className="mt-1 text-xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(summary.today_page_views)}</p></div>
+              <Eye size={19} className="text-[#A78BFA]" />
             </div>
           </section>
 
           <section className="grid grid-cols-1 gap-4 xl:grid-cols-[1.55fr_1fr]">
-            <div className="min-w-0 rounded-2xl border border-white/[0.07] bg-[#1B1A19]/90 p-4 sm:p-5">
+            <div className="min-w-0 rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
               <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                 <PanelTitle eyebrow="TRAFFIC OVERVIEW" title="Aktivitas harian" detail="Bandingkan volume pengunjung, sesi, dan tampilan halaman." />
                 <div className="flex w-fit rounded-xl border border-white/[0.07] bg-black/20 p-1">
                   {CHART_OPTIONS.map((option) => (
                     <button key={option.key} type="button" onClick={() => setMetric(option.key)} aria-pressed={metric === option.key}
-                      className={"rounded-lg px-2.5 py-2 text-[10px] font-bold transition " + (metric === option.key ? "bg-white/[0.09] text-[#F1EBDD]" : "text-[#817A73] hover:text-[#D8D2C7]")}>
+                      className={"rounded-lg px-2.5 py-2 text-[10px] font-bold transition " + (metric === option.key ? "bg-white/[0.09] text-[#F1EBDD]" : "text-[#94A3B8] hover:text-[#E2E8F0]")}>
                       {option.label}
                     </button>
                   ))}
                 </div>
               </div>
               <div className="mt-6 overflow-x-auto pb-2">
-                <div className="flex h-56 min-w-[620px] items-end gap-1.5 border-b border-white/[0.07] px-1 sm:gap-2">
-                  {trend.map((item, index) => {
-                    const value = item[metric];
-                    const step = trend.length > 60 ? 14 : trend.length > 14 ? 5 : 2;
-                    const showLabel = trend.length <= 10 || index % step === 0 || index === trend.length - 1;
-                    return (
-                      <div key={item.date} className="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-2" title={formatDay(item.date) + ": " + formatNumber(value)}>
-                        <span className="text-[9px] tabular-nums text-[#A3A099]">{trend.length <= 10 ? formatNumber(value) : value > 0 && showLabel ? formatNumber(value) : ""}</span>
-                        <div className="flex h-[76%] w-full items-end justify-center">
-                          <div className={"w-full max-w-8 rounded-t-md bg-gradient-to-t " + chartOption.color + " transition-all duration-500"}
-                            style={{ height: Math.max(2, (value / chartMax) * 100) + "%", opacity: value > 0 ? 1 : 0.25 }} />
-                        </div>
-                        <span className="whitespace-nowrap text-[9px] text-[#817A73]">{showLabel ? formatDay(item.date) : ""}</span>
+                <div className="relative h-[270px] min-w-[620px] pt-4">
+                  <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-4 bottom-9 flex flex-col justify-between">
+                    {[0, 1, 2, 3, 4].map((line) => (
+                      <div key={line} className="relative border-t border-dashed border-[#3A4B62]/65">
+                        <span className="absolute -left-0.5 -top-2.5 rounded bg-[#151D2A] px-1 text-[9px] tabular-nums text-[#74869D]">
+                          {formatNumber(Math.round((chartMax * (4 - line)) / 4))}
+                        </span>
                       </div>
-                    );
-                  })}
+                    ))}
+                  </div>
+                  <div className="relative z-10 flex h-full items-end gap-1.5 px-1 pb-7 sm:gap-2">
+                    {trend.map((item, index) => {
+                      const value = item[metric];
+                      const step = trend.length > 60 ? 14 : trend.length > 14 ? 5 : 2;
+                      const showLabel = trend.length <= 10 || index % step === 0 || index === trend.length - 1;
+                      const barHeight = value > 0 ? Math.max(3, (value / chartMax) * 100) : 0;
+                      return (
+                        <div
+                          key={item.date}
+                          className="group/bar flex h-full min-w-0 flex-1 flex-col items-center justify-end"
+                          title={formatDay(item.date) + ": " + formatNumber(value)}
+                        >
+                          <div className="flex min-h-0 w-full flex-1 items-end justify-center">
+                            <div
+                              className={"relative w-full max-w-8 overflow-hidden rounded-t-lg border border-white/[0.08] bg-[#243449] shadow-[0_5px_18px_rgba(34,211,238,0.08)] transition-all duration-300 group-hover/bar:brightness-125 " + (value > 0 ? "opacity-100" : "opacity-35")}
+                              style={{ height: barHeight + "%" }}
+                            >
+                              <span className={"absolute inset-0 bg-gradient-to-t " + chartOption.color} />
+                              <span className="absolute inset-x-0 top-0 h-px bg-white/55" />
+                            </div>
+                          </div>
+                          <span className="mt-2 flex h-4 items-center whitespace-nowrap text-[9px] text-[#8FA1B7]">
+                            {showLabel ? formatDay(item.date) : ""}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
               </div>
-              <div className="mt-3 flex items-center justify-between text-[10px] text-[#817A73]">
+              <div className="mt-3 flex items-center justify-between text-[10px] text-[#94A3B8]">
                 <span>{days} hari terakhir · zona waktu Jakarta</span>
-                <span className="font-semibold text-[#D8D2C7]">{formatNumber(trend.reduce((total, item) => total + item[metric], 0)) + " " + chartOption.label.toLowerCase()}</span>
+                <span className="font-semibold text-[#E2E8F0]">{formatNumber(trend.reduce((total, item) => total + item[metric], 0)) + " " + chartOption.label.toLowerCase()}</span>
               </div>
             </div>
 
-            <div className="rounded-2xl border border-white/[0.07] bg-[#1B1A19]/90 p-4 sm:p-5">
+            <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
               <PanelTitle eyebrow="AUDIENCE" title="Pengunjung baru & kembali" detail="Berdasarkan ID browser yang pertama kali tercatat." />
               <div className="mt-6 space-y-5">
                 <div>
                   <div className="flex items-end justify-between gap-3">
-                    <div><p className="text-xs text-[#A3A099]">Pengunjung baru</p><p className="mt-1 text-2xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(newVisitors)}</p></div>
-                    <span className="text-xs font-semibold text-[#D6AD4F]">{formatDecimal(newPercent)}%</span>
+                    <div><p className="text-xs text-[#B1BECE]">Pengunjung baru</p><p className="mt-1 text-2xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(newVisitors)}</p></div>
+                    <span className="text-xs font-semibold text-[#7DD3FC]">{formatDecimal(newPercent)}%</span>
                   </div>
-                  <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#302D29]"><div className="h-full rounded-full bg-gradient-to-r from-[#D9B66D] to-[#B8860B] transition-all" style={{ width: newPercent + "%" }} /></div>
+                  <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#26364B]"><div className="h-full rounded-full bg-gradient-to-r from-[#67E8F9] to-[#38BDF8] transition-all" style={{ width: newPercent + "%" }} /></div>
                 </div>
                 <div>
                   <div className="flex items-end justify-between gap-3">
-                    <div><p className="text-xs text-[#A3A099]">Pengunjung kembali</p><p className="mt-1 text-2xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(returningVisitors)}</p></div>
+                    <div><p className="text-xs text-[#B1BECE]">Pengunjung kembali</p><p className="mt-1 text-2xl font-black tabular-nums text-[#F1EBDD]">{formatNumber(returningVisitors)}</p></div>
                     <span className="text-xs font-semibold text-emerald-300">{formatDecimal(returningPercent)}%</span>
                   </div>
-                  <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#302D29]"><div className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-emerald-300 transition-all" style={{ width: returningPercent + "%" }} /></div>
+                  <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#26364B]"><div className="h-full rounded-full bg-gradient-to-r from-[#818CF8] to-[#A78BFA] transition-all" style={{ width: returningPercent + "%" }} /></div>
                 </div>
               </div>
               <div className="mt-6 rounded-xl border border-white/[0.06] bg-white/[0.025] p-3">
-                <div className="flex items-center justify-between text-xs"><span className="text-[#817A73]">Total ID pengunjung periode ini</span><span className="font-bold tabular-nums text-[#F1EBDD]">{formatNumber(periodVisitors)}</span></div>
-                <p className="mt-2 text-[10px] leading-5 text-[#817A73]">Pengunjung kembali berarti ID yang sudah pernah tercatat sebelum rentang waktu yang dipilih.</p>
+                <div className="flex items-center justify-between text-xs"><span className="text-[#94A3B8]">Total ID pengunjung periode ini</span><span className="font-bold tabular-nums text-[#F1EBDD]">{formatNumber(periodVisitors)}</span></div>
+                <p className="mt-2 text-[10px] leading-5 text-[#94A3B8]">Pengunjung kembali berarti ID yang sudah pernah tercatat sebelum rentang waktu yang dipilih.</p>
               </div>
             </div>
           </section>
 
           <section className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-            <div className="rounded-2xl border border-white/[0.07] bg-[#1B1A19]/90 p-4 sm:p-5">
+            <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
               <div className="flex items-start justify-between gap-3">
                 <PanelTitle eyebrow="CONTENT PERFORMANCE" title="Halaman terpopuler" detail={"Paling sering dibuka selama " + days + " hari terakhir."} />
-                <BarChart3 size={19} className="text-[#D6AD4F]" />
+                <BarChart3 size={19} className="text-[#7DD3FC]" />
               </div>
               {summary.top_pages.length > 0 ? (
                 <div className="mt-5 space-y-4">
@@ -417,23 +439,23 @@ export default function AnalyticsDashboard() {
                     return (
                       <div key={page.path}>
                         <div className="flex items-center justify-between gap-3 text-xs">
-                          <span className="flex min-w-0 items-center gap-2 text-[#D8D2C7]">
-                            <span className="w-5 shrink-0 text-[10px] font-bold text-[#B8860B]">{String(index + 1).padStart(2, "0")}</span>
+                          <span className="flex min-w-0 items-center gap-2 text-[#E2E8F0]">
+                            <span className="w-5 shrink-0 text-[10px] font-bold text-[#38BDF8]">{String(index + 1).padStart(2, "0")}</span>
                             <span className="truncate">{formatPath(page.path)}</span>
                           </span>
-                          <span className="shrink-0 font-semibold tabular-nums text-[#A3A099]">{formatNumber(page.views)} <span className="font-normal">views</span></span>
+                          <span className="shrink-0 font-semibold tabular-nums text-[#B1BECE]">{formatNumber(page.views)} <span className="font-normal">views</span></span>
                         </div>
-                        <div className="ml-7 mt-2 h-1.5 overflow-hidden rounded-full bg-[#302D29]">
-                          <div className="h-full rounded-full bg-gradient-to-r from-[#B8860B] to-[#C93438]" style={{ width: (page.views / maxViews) * 100 + "%" }} />
+                        <div className="ml-7 mt-2 h-1.5 overflow-hidden rounded-full bg-[#26364B]">
+                          <div className="h-full rounded-full bg-gradient-to-r from-[#22D3EE] to-[#818CF8]" style={{ width: (page.views / maxViews) * 100 + "%" }} />
                         </div>
                       </div>
                     );
                   })}
                 </div>
-              ) : <p className="mt-8 text-center text-xs text-[#817A73]">Belum ada data halaman pada periode ini.</p>}
+              ) : <p className="mt-8 text-center text-xs text-[#94A3B8]">Belum ada data halaman pada periode ini.</p>}
             </div>
 
-            <div className="rounded-2xl border border-white/[0.07] bg-[#1B1A19]/90 p-4 sm:p-5">
+            <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
               <div className="flex items-start justify-between gap-3">
                 <PanelTitle eyebrow="LIVE PAGES" title="Halaman yang sedang dibuka" detail="Halaman dengan sesi aktif dalam 45 detik terakhir." />
                 <span className="flex h-8 w-8 items-center justify-center rounded-xl border border-emerald-400/20 bg-emerald-400/[0.07] text-emerald-300"><Activity size={16} /></span>
@@ -441,19 +463,19 @@ export default function AnalyticsDashboard() {
               {engagement && engagement.active_pages.length > 0 ? (
                 <div className="mt-5 space-y-3">
                   {engagement.active_pages.map((page) => (
-                    <div key={page.path} className="flex items-center justify-between gap-3 rounded-xl border border-white/[0.05] bg-white/[0.02] px-3 py-3">
+                    <div key={page.path} className="flex items-center justify-between gap-3 rounded-xl border border-[#29384C] bg-[#1B293B] px-3 py-3">
                       <div className="flex min-w-0 items-center gap-2.5">
                         <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-400 shadow-[0_0_9px_rgba(52,211,153,0.6)]" />
-                        <span className="truncate text-xs font-semibold text-[#D8D2C7]">{formatPath(page.path)}</span>
+                        <span className="truncate text-xs font-semibold text-[#E2E8F0]">{formatPath(page.path)}</span>
                       </div>
-                      <span className="shrink-0 text-[10px] tabular-nums text-[#A3A099]">{formatNumber(page.visitors)} pengunjung · {formatNumber(page.sessions)} sesi</span>
+                      <span className="shrink-0 text-[10px] tabular-nums text-[#B1BECE]">{formatNumber(page.visitors)} pengunjung · {formatNumber(page.sessions)} sesi</span>
                     </div>
                   ))}
                 </div>
               ) : (
                 <div className="mt-5 rounded-xl border border-dashed border-white/[0.09] p-6 text-center">
-                  <p className="text-xs text-[#A3A099]">Belum ada pengunjung aktif.</p>
-                  <p className="mt-1 text-[10px] text-[#817A73]">Halaman aktif muncul saat ada sesi yang mengirim heartbeat.</p>
+                  <p className="text-xs text-[#B1BECE]">Belum ada pengunjung aktif.</p>
+                  <p className="mt-1 text-[10px] text-[#94A3B8]">Halaman aktif muncul saat ada sesi yang mengirim heartbeat.</p>
                 </div>
               )}
             </div>
@@ -467,13 +489,13 @@ export default function AnalyticsDashboard() {
         </>
       ) : null}
 
-      <footer className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-4">
+      <footer className="rounded-2xl border border-[#29384C]/80 bg-[#151D2A]/60 p-4">
         <div className="flex items-start gap-3">
-          <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#B8860B]/20 bg-[#B8860B]/[0.07] text-[#D6AD4F]"><Eye size={15} /></span>
+          <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#38BDF8]/20 bg-[#38BDF8]/[0.07] text-[#7DD3FC]"><Eye size={15} /></span>
           <div>
-            <p className="text-[10px] font-bold tracking-[0.14em] text-[#C9B98D]">PRIVASI & CARA PENGHITUNGAN</p>
-            <p className="mt-1 text-[11px] leading-5 text-[#817A73]">
-              Pengunjung unik dihitung dari ID acak yang tersimpan di browser pada domain ini. Membuka banyak halaman atau membuat sesi baru di browser yang sama tidak menambah jumlah pengunjung unik. Browser, profil, perangkat, atau domain berbeda dapat memiliki ID berbeda. Fude tidak merekam alamat IP, email, query URL, maupun isi aktivitas belajar.
+            <p className="text-[10px] font-bold tracking-[0.14em] text-[#A5B4FC]">PRIVASI & CARA PENGHITUNGAN</p>
+            <p className="mt-1 text-[11px] leading-5 text-[#94A3B8]">
+              Pengunjung unik dihitung dari ID acak yang tersimpan di browser pada domain ini. Pembaruan Realtime berjalan saat event data diterima; jika koneksi Realtime terputus, dashboard memeriksa ulang setiap 15 detik. ID browser bisa berbeda antar browser, profil, perangkat, atau domain. Fude tidak merekam alamat IP, email, query URL, maupun isi aktivitas belajar.
             </p>
           </div>
         </div>
