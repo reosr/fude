@@ -380,3 +380,29 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
   .font-mincho.lg\:text-3xl { font-size: 2.0625rem !important; }
 }
 
+
+
+/* Keep one compact, fixed mobile back control. Page-specific inline back links
+   remain available on desktop and are replaced by MobileBackButton on phones. */
+@media (max-width: 767px) {
+  body:has([data-mobile-back-scope="irodori-home"]) a[href="/"],
+  body:has([data-mobile-back-scope="jlpt-home"]) .fude-inline-back,
+  body:has([data-mobile-back-scope="practical-home"]) a[href="/"] {
+    display: none !important;
+  }
+
+  body:has([data-mobile-back-scope="irodori-course"]) a[href="/irodori"],
+  body:has([data-mobile-back-scope="practical-category"]) a[href="/ungkapan-praktis"] {
+    display: none !important;
+  }
+
+  body:has([data-mobile-back-scope="irodori-lesson"]) a[href^="/irodori/"] {
+    display: none !important;
+  }
+
+  body:has([data-mobile-back-scope="jlpt-level"]) .fude-inline-back,
+  body:has([data-mobile-back-scope="jlpt-set"]) .fude-inline-back,
+  body:has([data-mobile-back-scope="jlpt-level"]) a[href="/"] {
+    display: none !important;
+  }
+}
