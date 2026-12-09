@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CheckCircle, XCircle, ChevronRight, RotateCcw, Trophy, PlayCircle } from "lucide-react";
+import { CheckCircle, XCircle, ChevronRight, RotateCcw, Trophy} from "lucide-react";
 // Import data jlpt.json lo
 import jlptData from "@/data/jlpt.json"; 
 
