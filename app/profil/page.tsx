@@ -4,7 +4,6 @@ import GoogleAuthButton from "@/components/GoogleAuthButton";
 import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import {
-  Camera,
   Pencil,
   BookOpen,
   Trophy,
@@ -15,8 +14,7 @@ import {
   Award,
   MessageCircle,
   BookText,
-  Layers,
-} from "lucide-react";
+  Layers} from "lucide-react";
 import ProfilePhotoEditor, {
   type ProfilePhotoSettings,
 } from "@/components/ProfilePhotoEditor";
@@ -230,37 +228,10 @@ export default function Profil() {
 
       setPhotoEditorFile(null);
       setIsEditing(false);
-    } catch (error) {
+    } catch {
       setSaveError(
         "Profil belum bisa disimpan. Coba lagi."
       );
-    } finally {
-      setPhotoLoading(false);
-    }
-  };
-
-  const handlePhotoEditorSave = async (
-  file: File,
-  settings: ProfilePhotoSettings
-  ) => {
-    setPhotoLoading(true);
-    setPhotoError("");
-
-    try {
-      // Simpan file asli, tanpa crop.
-      await saveProfilePhoto(file);
-
-      // Simpan pengaturan tampilan avatar.
-      saveFudeProfile(settings);
-
-      await refreshPhoto();
-      setPhotoEditorFile(null);
-    } catch (error) {
-      setPhotoError(
-        "Foto belum bisa disimpan. Coba lagi."
-      );
-
-      throw error;
     } finally {
       setPhotoLoading(false);
     }
@@ -288,22 +259,6 @@ export default function Profil() {
 
     setPhotoEditorFile(file);
     event.target.value = "";
-  };
-
-  const handleCropSave = async (blob: Blob) => {
-  setPhotoError("");
-  setPhotoLoading(true);
-
-    try {
-      await saveProfilePhoto(blob);
-      await refreshPhoto();
-    } catch (error) {
-      setPhotoError(
-        "Foto belum bisa disimpan. Coba lagi."
-      );
-    } finally {
-      setPhotoLoading(false);
-    }
   };
 
   const handleDeletePhoto = async () => {
