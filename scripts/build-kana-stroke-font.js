@@ -1,8 +1,8 @@
+import fs from "node:fs";
+import path from "node:path";
+
 
 (async () => {
-  const fs = require("node:fs");
-  const path = require("node:path");
-
   const font = (await import("tegaki/fonts/klee-one")).default;
 
   const sourceDir = path.join(
