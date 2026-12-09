@@ -397,7 +397,7 @@ export default function AnalyticsDashboard() {
                 </div>
                 <h2 className="mt-2 text-base font-bold text-[#F1F5F9]">Aktivitas pengunjung realtime</h2>
                 <p className="mt-1 text-xs leading-5 text-[#94A3B8]">
-                  Setiap batang mewakili aktivitas dalam satu menit. Total di bawah menghitung seluruh jendela 60 menit.
+                  Setiap batang menunjukkan aktivitas per menit. Total unik menghitung browser yang beraktivitas dalam seluruh jendela 60 menit, termasuk sesi yang masih mengirim heartbeat.
                 </p>
               </div>
               <div className="flex items-center gap-3 sm:gap-4">
@@ -562,7 +562,7 @@ export default function AnalyticsDashboard() {
             </div>
 
             <div className="rounded-2xl border border-[#29384C] bg-[#151D2A]/90 p-4 sm:p-5">
-              <PanelTitle eyebrow="AUDIENCE" title="Pengunjung baru & kembali" detail="Dibedakan berdasarkan jumlah sesi yang tercatat untuk setiap ID browser." />
+              <PanelTitle eyebrow="AUDIENCE" title="Pengunjung baru & kembali" detail="Dibedakan berdasarkan sesi yang tercatat untuk setiap ID browser." />
               <div className="mt-6 space-y-5">
                 <div>
                   <div className="flex items-end justify-between gap-3">
@@ -581,7 +581,7 @@ export default function AnalyticsDashboard() {
               </div>
               <div className="mt-6 rounded-xl border border-white/[0.06] bg-white/[0.025] p-3">
                 <div className="flex items-center justify-between text-xs"><span className="text-[#94A3B8]">Total ID pengunjung periode ini</span><span className="font-bold tabular-nums text-[#F1EBDD]">{formatNumber(periodVisitors)}</span></div>
-                <p className="mt-2 text-[10px] leading-5 text-[#94A3B8]">Pengunjung baru: baru tercatat dan baru memiliki satu sesi. Pengunjung kembali: memiliki lebih dari satu sesi tercatat dan berkunjung dalam periode ini. Kedua kategori tidak tumpang tindih.</p>
+                <p className="mt-2 text-[10px] leading-5 text-[#94A3B8]">Pengunjung baru: baru memiliki satu sesi. Pengunjung kembali: memiliki lebih dari satu sesi dan beraktivitas lagi dalam periode ini. Sesi dicatat per tab browser, sehingga membuka tab baru bisa membuat sesi baru.</p>
               </div>
             </div>
           </section>
