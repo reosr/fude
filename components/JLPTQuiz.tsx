@@ -462,9 +462,12 @@ export default function JLPTQuiz({
             for (const [questionIndexText, oldToNew] of Object.entries(sectionMigrations)) {
               const questionIndex = Number(questionIndexText);
               const oldAnswer = sectionAnswers[questionIndex];
-              const newAnswer = Number.isInteger(oldAnswer) ? oldToNew[oldAnswer] : undefined;
+              const newAnswer =
+                typeof oldAnswer === "number" && Number.isInteger(oldAnswer)
+                  ? oldToNew[oldAnswer]
+                  : undefined;
 
-              if (Number.isInteger(newAnswer)) {
+              if (typeof newAnswer === "number" && Number.isInteger(newAnswer)) {
                 sectionAnswers[questionIndex] = newAnswer;
               }
             }
