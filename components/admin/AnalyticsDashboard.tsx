@@ -540,7 +540,7 @@ export default function AnalyticsDashboard() {
                         >
                           <div className="flex min-h-0 w-full flex-1 items-end justify-center">
                             <div
-                              className={"relative w-full max-w-[2px] overflow-hidden rounded-full border border-white/[0.08] bg-[#243449] shadow-[0_5px_18px_rgba(34,211,238,0.08)] transition-all duration-300 group-hover/bar:brightness-125 " + (value > 0 ? "opacity-100" : "opacity-35")}
+                              className={"relative w-full max-w-3 overflow-hidden rounded-full border border-white/[0.08] bg-[#243449] shadow-[0_5px_18px_rgba(34,211,238,0.08)] transition-all duration-300 group-hover/bar:brightness-125 " + (value > 0 ? "opacity-100" : "opacity-35")}
                               style={{ height: barHeight + "%" }}
                             >
                               <span className={"absolute inset-0 bg-gradient-to-t " + chartOption.color} />
