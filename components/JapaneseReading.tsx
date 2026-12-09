@@ -46,8 +46,8 @@ function escapeHtmlText(value: string): string {
  * tag lain agar string materi tidak bisa menyisipkan markup aktif.
  * Mendukung tag ruby/rt/rp yang tersimpan sebagai HTML entities, termasuk yang ter-escape dua kali.
  */
-function normalizeIrodoriRubyMarkup(value: string): string | undefined {
-  const decoded = decodeIrodoriRubyTagEntities(value);
+function normalizeJapaneseRubyMarkup(value: string): string | undefined {
+  const decoded = decodeJapaneseRubyTagEntities(value);
 
   if (!/<\/?ruby\b|<\/?rt\b/i.test(decoded)) return undefined;
 
@@ -98,7 +98,7 @@ function normalizeIrodoriRubyMarkup(value: string): string | undefined {
  * Tag ruby/rt pada HTML lama bisa disimpan sebagai HTML entities,
  * termasuk ketika markup tersebut ter-escape dua kali.
  */
-function decodeIrodoriRubyTagEntities(value: string): string {
+function decodeJapaneseRubyTagEntities(value: string): string {
   return value.replace(
     /&(?:amp;)?lt;(\/?)\s*(ruby|rt|rp)\b[\s\S]*?&(?:amp;)?gt;/gi,
     (_match, closing: string, tag: string) =>
@@ -111,12 +111,12 @@ function decodeIrodoriRubyTagEntities(value: string): string {
  * atau elemen JSX. Normalisasi text node yang berisi ruby tanpa mengubah
  * elemen ruby/rt yang memang sudah berupa JSX.
  */
-function normalizeIrodoriRubyReactNode(
+function normalizeJapaneseRubyReactNode(
   node: ReactNode,
-  keyPrefix = "irodori-ruby"
+  keyPrefix = "japanese-ruby"
 ): ReactNode {
   if (typeof node === "string") {
-    const normalized = normalizeIrodoriRubyMarkup(node);
+    const normalized = normalizeJapaneseRubyMarkup(node);
     return normalized === undefined
       ? node
       : <span key={keyPrefix} dangerouslySetInnerHTML={{ __html: normalized }} />;
@@ -124,7 +124,7 @@ function normalizeIrodoriRubyReactNode(
 
   if (Array.isArray(node)) {
     return node.map((child, index) =>
-      normalizeIrodoriRubyReactNode(child, keyPrefix + "-" + index)
+      normalizeJapaneseRubyReactNode(child, keyPrefix + "-" + index)
     );
   }
 
@@ -147,7 +147,7 @@ function normalizeIrodoriRubyReactNode(
   return cloneElement(
     element,
     { key: element.key ?? keyPrefix },
-    normalizeIrodoriRubyReactNode(
+    normalizeJapaneseRubyReactNode(
       element.props.children,
       keyPrefix + "-child"
     )
@@ -651,7 +651,7 @@ export function IrodoriRubyText({
 }) {
   const isIrodoriReading = useIrodoriReadingMode();
   const normalizedChildren = isIrodoriReading
-    ? normalizeIrodoriRubyReactNode(children)
+    ? normalizeJapaneseRubyReactNode(children)
     : children;
 
   return <span className={className}>{normalizedChildren}</span>;
@@ -692,22 +692,24 @@ export default function JapaneseReading({
       ? `<ruby>${escapeHtmlText(children)}<rt>${escapeHtmlText(explicitKana!.trim())}</rt></ruby>`
       : undefined;
 
-  const irodoriHtmlMarkup =
-    isIrodoriReading && html !== undefined
-      ? decodeIrodoriRubyTagEntities(html)
+  // Markup furigana merupakan format data bersama, jadi normalisasi berlaku
+  // di semua halaman yang memakai JapaneseReading, bukan hanya Irodori.
+  const rubySafeHtml =
+    html !== undefined
+      ? decodeJapaneseRubyTagEntities(html)
       : undefined;
-  const irodoriRubyHtml =
-    isIrodoriReading && typeof children === "string"
-      ? normalizeIrodoriRubyMarkup(children)
+  const rubyMarkupHtml =
+    typeof children === "string"
+      ? normalizeJapaneseRubyMarkup(children)
       : undefined;
-  const irodoriRubyNode =
-    isIrodoriReading && typeof children !== "string"
-      ? normalizeIrodoriRubyReactNode(children)
+  const rubyNode =
+    typeof children !== "string"
+      ? normalizeJapaneseRubyReactNode(children)
       : children;
   const sourceHtml = html !== undefined
-    ? irodoriHtmlMarkup ?? html
+    ? rubySafeHtml ?? html
     : explicitWordHtml ??
-      irodoriRubyHtml ??
+      rubyMarkupHtml ??
       (allowIndexFallback && (typeof children === "string" || typeof children === "number")
         ? escapeHtmlText(String(children))
         : undefined);
@@ -812,10 +814,10 @@ export default function JapaneseReading({
             }
           >
             {hasMixedLanguageProse
-              ? renderMixedLanguageNode(irodoriRubyNode, allowIndexFallback)
+              ? renderMixedLanguageNode(rubyNode, allowIndexFallback)
               : allowIndexFallback
-                ? renderJapaneseNodeWithRuby(irodoriRubyNode)
-                : irodoriRubyNode}
+                ? renderJapaneseNodeWithRuby(rubyNode)
+                : rubyNode}
           </span>
         )
       )}
