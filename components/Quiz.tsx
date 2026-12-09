@@ -7,56 +7,6 @@ import JapaneseReading from "@/components/JapaneseReading";
 import { addRubyFromParentheticalReadings, formatGrammarNotation } from "@/lib/japanese-text";
 
 // =====================================================
-// TYPES
-// =====================================================
-
-type VocabItem = {
-  kanji?: string;
-  kana?: string;
-  meaning?: string;
-};
-
-type GrammarQuizItem = {
-  question?: string;
-  sentence: string;
-  answer: string;
-  options: string[];
-  explanation?: string;
-};
-
-type GrammarItem = {
-  pattern?: string;
-  formula?: string;
-  meaning?: string;
-  explanation?: string;
-  examples?: {
-    kanji?: string;
-    id?: string;
-  }[];
-  quiz?: GrammarQuizItem[];
-};
-
-type QuizBankItem = {
-  id?: string;
-  type?: string;
-  question?: string;
-  sentence?: string;
-  answer?: string;
-  options?: string[];
-  explanation?: string;
-};
-
-type Question = {
-  id?: string;
-  type: "grammar" | "vocab";
-  question: string;
-  sentence: string;
-  correctAnswer: string;
-  options: string[];
-  explanation: string;
-};
-
-// =====================================================
 // RANDOMIZER - FISHER YATES
 // =====================================================
 
@@ -95,129 +45,6 @@ function validateOptions(
 
   // Maksimal 4 pilihan.
   return shuffle(unique).slice(0, 4);
-}
-
-// =====================================================
-// QUESTION GENERATOR
-// =====================================================
-
-function buildQuizQuestions(
-  vocab: VocabItem[],
-  grammar: GrammarItem[]
-): Question[] {
-  const vocabQuestions: Question[] = [];
-  const grammarQuestions: Question[] = [];
-
-  // ---------------------------------------------------
-  // 1. VOCABULARY QUESTIONS
-  // ---------------------------------------------------
-
-  const validVocab = vocab.filter(
-    (v) =>
-      typeof v.kanji === "string" &&
-      v.kanji.trim() &&
-      typeof v.meaning === "string" &&
-      v.meaning.trim()
-  );
-
-  shuffle(validVocab).forEach((item) => {
-    const correct = item.meaning!.trim();
-
-    const candidates = validVocab
-      .filter((v) => v.meaning!.trim() !== correct)
-      .map((v) => v.meaning!.trim());
-
-    const options = validateOptions(correct, [
-      correct,
-      ...shuffle(candidates).slice(0, 3),
-    ]);
-
-    // Jangan buat soal jika pilihan tidak cukup.
-    if (options.length < 2) return;
-
-    vocabQuestions.push({
-      type: "vocab",
-      question: "Apa arti dari kata berikut?",
-      sentence: item.kana
-        ? `${item.kanji} (${item.kana})`
-        : item.kanji!,
-      correctAnswer: correct,
-      options,
-      explanation: `Arti kata ${item.kanji} adalah ${correct}.`,
-    });
-  });
-
-  // ---------------------------------------------------
-  // 2. GRAMMAR QUESTIONS
-  // ---------------------------------------------------
-
-  grammar.forEach((g) => {
-    if (!Array.isArray(g.quiz)) return;
-
-    g.quiz.forEach((item) => {
-      const sentence = item.sentence?.trim();
-      const answer = item.answer?.trim();
-
-      if (!sentence || !answer) return;
-
-      // Soal harus memiliki bagian rumpang.
-      if (!sentence.includes("___")) return;
-
-      if (!Array.isArray(item.options)) return;
-
-      const options = validateOptions(answer, item.options);
-
-      // Minimal 2 pilihan unik dan jawaban harus tersedia.
-      if (options.length < 2) return;
-
-      grammarQuestions.push({
-        type: "grammar",
-        question:
-          item.question ||
-          "Lengkapi kalimat berikut dengan pilihan yang tepat.",
-        sentence,
-        correctAnswer: answer,
-        options,
-        explanation:
-          item.explanation ||
-          g.explanation ||
-          g.meaning ||
-          "Pelajari kembali pola tata bahasa ini.",
-      });
-    });
-  });
-
-  // ---------------------------------------------------
-  // 3. COMPOSITION
-  // Target: 3 grammar + 2 vocabulary
-  // ---------------------------------------------------
-
-  const selectedGrammar = shuffle(grammarQuestions).slice(0, 3);
-  const selectedVocab = shuffle(vocabQuestions).slice(0, 2);
-
-  let generated = [
-    ...selectedGrammar,
-    ...selectedVocab,
-  ];
-
-  // Isi slot kosong dengan soal valid yang belum dipakai.
-  if (generated.length < 5) {
-    const remaining = shuffle([
-      ...grammarQuestions.filter(
-        (q) => !selectedGrammar.includes(q)
-      ),
-      ...vocabQuestions.filter(
-        (q) => !selectedVocab.includes(q)
-      ),
-    ]);
-
-    generated = [
-      ...generated,
-      ...remaining.slice(0, 5 - generated.length),
-    ];
-  }
-
-  return shuffle(generated).slice(0, 5);
 }
 
 function buildQuestionsFromBank(
@@ -364,15 +191,11 @@ return shuffle(selectedQuestions);
 // =====================================================
 
 export default function Quiz({
-  vocab = [],
-  grammar = [],
   grammarQuestions,
   babNumber = 1,
   onPass,
   onClose,
 }: {
-  vocab?: VocabItem[];
-  grammar?: GrammarItem[];
   grammarQuestions?: QuizBankItem[];
   babNumber?: number;
   onPass: () => void;
