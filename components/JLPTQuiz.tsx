@@ -642,7 +642,7 @@ export default function JLPTQuiz({
     return () => {
       active = false;
     };
-  }, [storageKey, testSet, currentLevel, levelSetIds, isTimedExam]);
+  }, [storageKey, testSet, currentLevel, levelSetIds, isTimedExam, setOptionIndexMigrations]);
 
   // Timer memakai deadline absolut agar tetap akurat setelah reload.
   // Grammar dan Reading berbagi satu deadline, sama seperti sesi resmi N5/N4.
