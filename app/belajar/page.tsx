@@ -472,7 +472,7 @@ export default function Home() {
     return (
       <>
       <MobileLearningBackControl
-        label="Level"
+        label="Kembali"
         onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }}
       />
       <div className="space-y-8 pb-10">
@@ -545,7 +545,7 @@ export default function Home() {
   return (
     <>
     <MobileLearningBackControl
-      label="Materi"
+      label="Kembali"
       onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
     />
     <div className="max-w-5xl mx-auto space-y-8 pb-10">
