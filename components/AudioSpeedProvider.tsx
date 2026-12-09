@@ -56,26 +56,28 @@ export function AudioSpeedProvider({ children }: { children: ReactNode }) {
       }
     };
 
-    try {
-      const profileSpeed = getFudeProfile().audioSpeed;
-      const legacySpeed = Number(
-        window.localStorage.getItem(AUDIO_SPEED_STORAGE_KEY)
-      );
-      const saved = isAudioSpeed(profileSpeed)
-        ? profileSpeed
-        : isAudioSpeed(legacySpeed)
-          ? legacySpeed
-          : 1;
-      setSpeedState(saved);
-    } catch {
-      // Keep the default speed when browser storage is unavailable.
-    } finally {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
-      setIsInitialized(true);
-    }
+    const hydrationTimeout = window.setTimeout(() => {
+      try {
+        const profileSpeed = getFudeProfile().audioSpeed;
+        const legacySpeed = Number(
+          window.localStorage.getItem(AUDIO_SPEED_STORAGE_KEY)
+        );
+        const saved = isAudioSpeed(profileSpeed)
+          ? profileSpeed
+          : isAudioSpeed(legacySpeed)
+            ? legacySpeed
+            : 1;
+        setSpeedState(saved);
+      } catch {
+        // Keep the default speed when browser storage is unavailable.
+      } finally {
+        setIsInitialized(true);
+      }
+    }, 0);
 
     window.addEventListener(PROFILE_UPDATED_EVENT, restoreProfileSpeed);
     return () => {
+      window.clearTimeout(hydrationTimeout);
       window.removeEventListener(PROFILE_UPDATED_EVENT, restoreProfileSpeed);
     };
   }, []);
