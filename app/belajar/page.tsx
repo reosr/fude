@@ -16,6 +16,7 @@ import JapaneseReading from "@/components/JapaneseReading";
 import SentencePractice from "@/components/SentencePractice"; 
 import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, formatGrammarNotation } from "@/lib/japanese-text";
 import type {
   GrammarQuizGroup,
@@ -238,6 +239,7 @@ const levelGroups = [
 
 export default function Home() {
   const { speed } = useAudioSpeed();
+  const { isAdmin } = useAdminAccess();
   const kanaAudioRef = useRef<HTMLAudioElement | null>(null);
   const [currentBab, setCurrentBab] = useState<number>(1);
   const [n3CurrentBab, setN3CurrentBab] = useState<number>(1);
@@ -355,7 +357,7 @@ export default function Home() {
   const handleOpenBab = (babNumber: number) => {
     // Semua bab N3 dibuka sementara agar materi bisa diperiksa.
     // Progres N3 tetap disimpan terpisah dari progres Minna no Nihongo.
-    if (selectedGroupId === "n3" || babNumber <= currentBab) {
+    if (selectedGroupId === "n3" || isAdmin || babNumber <= currentBab) {
       selectBab(babNumber);
       setViewMode("detail");
       window.scrollTo(0, 0);
@@ -493,7 +495,7 @@ export default function Home() {
           {babsToShow.map((bab) => {
             const chapterNumber = bab.chapterNumber ?? bab.bab;
             const isN3Group = selectedGroupId === "n3";
-            const isLocked = !isN3Group && bab.bab > currentBab;
+            const isLocked = !isN3Group && !isAdmin && bab.bab > currentBab;
             const isCompleted = isN3Group
               ? chapterNumber < n3CurrentBab
               : bab.bab < currentBab;
