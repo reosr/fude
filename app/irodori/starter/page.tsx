@@ -3,16 +3,18 @@
 import Link from "next/link";
 import { ArrowLeft, BookOpen, CheckCircle2, Lock } from "lucide-react";
 import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progress";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
 
 const lessons = Array.from({ length: 18 }, (_, index) => index + 1);
 
 export default function IrodoriStarterPage() {
   const progress = useIrodoriProgress();
+  const { isAdmin } = useAdminAccess();
   const completedCount = progress.completedLessons.filter((id) =>
     id.startsWith("starter-")
   ).length;
   const availableCount = lessons.filter((lesson) =>
-    isIrodoriLessonUnlocked("starter", lesson, progress.completedLessons)
+    isAdmin || isIrodoriLessonUnlocked("starter", lesson, progress.completedLessons)
   ).length;
 
   return (
@@ -77,7 +79,7 @@ export default function IrodoriStarterPage() {
 
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {lessons.map((lesson) => {
-            const isAvailable = isIrodoriLessonUnlocked("starter", lesson, progress.completedLessons);
+            const isAvailable = isAdmin || isIrodoriLessonUnlocked("starter", lesson, progress.completedLessons);
             const lessonId = `starter-${String(lesson).padStart(2, "0")}`;
             const isCompleted = progress.completedLessons.includes(lessonId);
             const lessonTitle =
