@@ -6,6 +6,26 @@ import { RotateCcw, X } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { addRubyFromParentheticalReadings, formatGrammarNotation } from "@/lib/japanese-text";
 
+type QuizBankItem = {
+  id?: string;
+  type?: string;
+  question?: string;
+  sentence?: string;
+  answer?: string;
+  options?: string[];
+  explanation?: string;
+};
+
+type Question = {
+  id?: string;
+  type: "grammar" | "vocab";
+  question: string;
+  sentence: string;
+  correctAnswer: string;
+  options: string[];
+  explanation: string;
+};
+
 // =====================================================
 // RANDOMIZER - FISHER YATES
 // =====================================================
