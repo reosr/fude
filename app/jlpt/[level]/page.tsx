@@ -67,7 +67,7 @@ export default function JLPTLevelPage() {
         const updateResults = () => {
           const newResults: Record<string, SetResult> = {};
 
-          data.sets?.forEach((set: any) => {
+          data.sets?.forEach((set: JLPTSetData) => {
             const saved = localStorage.getItem(
               `jlpt_result_${set.id}`
             );
