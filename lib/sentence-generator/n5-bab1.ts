@@ -220,9 +220,6 @@ const OPTIONAL_TIME_TOPIC_GROUPS: Array<{ key: string; aliases: string[] }> = [
 const JAPANESE_ANSWER_PUNCTUATION = new Set(
   Array.from("、。！？?!,.・:;「」『』（）()"),
 );
-const TEMPORAL_PARTICLE_OR_SUFFIX_PREFIXES = [
-  "に", "の", "から", "まで", "ごろ", "頃", "じゅう", "中",
-];
 
 // Jika  は diikuti kata yang memang diawali bunyi は, misalnya はやく,
 // jangan keliru menganggap huruf pertama kata itu sebagai partikel topik.
@@ -479,7 +476,6 @@ const vocabularyCatalog = catalog as {
 function getAvailableCatalogEntries(
   vocabulary: SentenceGeneratorVocabEntry[],
 ): CatalogEntry[] {
-  const availableWords = new Set(vocabulary.map((entry) => entry.kanji));
 
   return vocabularyCatalog.entries.filter((entry) => {
     const introducedEarlier =
