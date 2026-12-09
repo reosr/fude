@@ -243,6 +243,7 @@ begin
         or p.path = '/konjugasi' or p.path like '/konjugasi/%'
         or p.path = '/flashcard' or p.path like '/flashcard/%'
         or p.path = '/baca' or p.path like '/baca/%'
+        or p.path = '/terjemahan' or p.path like '/terjemahan/%'
         or p.path = '/ungkapan-praktis' or p.path like '/ungkapan-praktis/%'
       )
   ),
