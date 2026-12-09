@@ -48,7 +48,9 @@ export default function RootLayout({
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
       >
         <AudioSpeedProvider>
-          <AnalyticsTracker />
+          <Suspense fallback={null}>
+            <AnalyticsTracker />
+          </Suspense>
           <Suspense fallback={null}>
             <MobileBackButton />
           </Suspense>
