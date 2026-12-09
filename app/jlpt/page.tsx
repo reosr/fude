@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, PlayCircle, Trophy } from "lucide-react";
+import type { JLPTLevelData, JLPTQuestionData, JLPTSetData, SavedJLPTResult, JLPTSectionId } from "../../data/jlpt-types";
 
 interface LevelSummary {
   level: string;
@@ -36,15 +37,15 @@ const LEVEL_DETAILS: Record<string, { subtitle: string; image: string }> = {
   },
 };
 
-function getCompletedSetCount(sets: any[]): number {
+function getCompletedSetCount(sets: JLPTSetData[]): number {
   return sets.filter((set) => {
     const saved = localStorage.getItem(`jlpt_result_${set.id}`);
     if (!saved) return false;
 
     try {
-      const parsed = JSON.parse(saved);
+      const parsed = JSON.parse(saved) as SavedJLPTResult;
       const answers = parsed.answers || {};
-      const sections = ["vocab", "grammar", "reading", "listening"];
+      const sections: JLPTSectionId[] = ["vocab", "grammar", "reading", "listening"];
       let correct = 0;
       let total = 0;
 
@@ -53,7 +54,7 @@ function getCompletedSetCount(sets: any[]): number {
         const sectionAnswers = answers[section] || {};
 
         total += questions.length;
-        return questions.every((_question: any, index: number) => {
+        return questions.every((_question: JLPTQuestionData, index: number) => {
           const selectedAnswer = sectionAnswers[index];
           const optionCount = questions[index]?.options?.length || 0;
 
@@ -91,7 +92,7 @@ export default function JLPTPage() {
 
   useEffect(() => {
     let active = true;
-    let jlptLevels: any[] = [];
+    let jlptLevels: JLPTLevelData[] = [];
 
     const refreshProgress = () => {
       if (!active || jlptLevels.length === 0) return;
@@ -130,10 +131,10 @@ export default function JLPTPage() {
     const loadData = async () => {
       try {
         // Data dimuat secara dinamis agar tidak masuk ke initial bundle.
-        const module = await import("../../data/jlpt.json");
+        const jlptModule = await import("../../data/jlpt.json");
         if (!active) return;
 
-        jlptLevels = module.default as any[];
+        jlptLevels = jlptModule.default as JLPTLevelData[];
         refreshProgress();
       } catch (error) {
         console.error("Gagal memuat daftar level JLPT:", error);
