@@ -682,10 +682,11 @@ export default function AnalyticsDashboard() {
                               {source.detail}
                             </p>
                           )}
-                          {source.medium && (
+                          {(source.medium || source.campaign) && (
                             <p className="mt-0.5 truncate text-[10px] text-[#8193AA]">
-                              Medium: {source.medium}
-                              {source.campaign ? " · Campaign: " + source.campaign : ""}
+                              {source.medium ? "Medium: " + source.medium : ""}
+                              {source.medium && source.campaign ? " · " : ""}
+                              {source.campaign ? "Campaign: " + source.campaign : ""}
                             </p>
                           )}
                           {source.category === "unknown" && (
