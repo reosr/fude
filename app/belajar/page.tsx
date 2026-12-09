@@ -18,6 +18,7 @@ import KanaPractice from "@/components/KanaPractice";
 import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, formatGrammarNotation } from "@/lib/japanese-text";
 import type {
   GrammarQuizGroup,
@@ -330,6 +331,20 @@ export default function Home() {
       window.clearTimeout(loadTimer);
     };
   }, [viewMode, selectedBab]);
+
+  useEffect(() => {
+    if (!isLoaded || viewMode !== "detail" || selectedBab <= 0) return;
+
+    const timeoutId = window.setTimeout(() => {
+      trackFudeAnalyticsEvent({
+        name: "material_opened",
+        category: "bab",
+        key: `bab-${selectedBab}`,
+      });
+    }, 0);
+
+    return () => window.clearTimeout(timeoutId);
+  }, [isLoaded, viewMode, selectedBab]);
 
   useEffect(() => {
   if (!showQuiz || grammarQuizData !== null) return;
