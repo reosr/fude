@@ -46,8 +46,8 @@ export default function GachaAuraPreview({
 
   useEffect(() => {
     if (level !== 3 || badge.rarity !== "legendary") {
-      setLightningBolts([]);
-      return;
+      const resetTimeout = window.setTimeout(() => setLightningBolts([]), 0);
+      return () => window.clearTimeout(resetTimeout);
     }
 
     let active = true;
