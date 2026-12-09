@@ -5,14 +5,10 @@ import { useState } from "react";
 import type { ReactNode } from "react";
 import {
   ArrowLeft,
-  CalendarDays,
   CheckCircle2,
-  FileText,
-  Gift,
+  ,
   RefreshCw,
-  Sparkles,
-  Users,
-} from "lucide-react";
+  } from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
