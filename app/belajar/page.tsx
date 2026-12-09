@@ -1002,6 +1002,7 @@ export default function Home() {
             {isKanaBab && babData && (
               <div className="mt-8">
                 <KanaPractice
+                  key={`${selectedBab}-${kanaGridFilter}`}
                   title={babData.title}
                   characters={kanaPracticeCharacters}
                 />
