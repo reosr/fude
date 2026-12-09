@@ -273,7 +273,7 @@ export default function AnalyticsDashboard() {
               icon={Users}
             />
             <MetricCard
-              label="PENGUNJUNG " + days + " HARI"
+              label={`PENGUNJUNG ${days} HARI`}
               value={formatNumber(summary.period_visitors)}
               detail={formatNumber(summary.period_sessions) + " total sesi"}
               icon={Eye}
