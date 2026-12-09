@@ -5,11 +5,13 @@ import { usePathname } from "next/navigation";
 import { Lock } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progress";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { setActiveIrodoriCourseId, type IrodoriCourseId } from "@/lib/vocab-preferences";
 
 export default function IrodoriLessonAccessGate({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const progress = useIrodoriProgress();
+  const { isAdmin, isLoading: adminLoading } = useAdminAccess();
   const [hasHydrated, setHasHydrated] = useState(false);
 
   useEffect(() => {
@@ -38,13 +40,15 @@ export default function IrodoriLessonAccessGate({ children }: { children: ReactN
 
   const courseId = match[1];
   const lessonNumber = Number(match[2]);
-  if (!hasHydrated) {
+  if (adminLoading || !hasHydrated) {
     return (
       <main className="mx-auto flex min-h-[45vh] max-w-xl items-center justify-center px-5 text-center">
         <p className="text-sm text-[#A9A398]">Memeriksa akses pelajaran...</p>
       </main>
     );
   }
+
+  if (isAdmin) return <>{children}</>;
 
   const isUnlocked = isIrodoriLessonUnlocked(courseId, lessonNumber, progress.completedLessons);
   if (isUnlocked) return <>{children}</>;
