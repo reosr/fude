@@ -3,8 +3,6 @@ import { isIP } from "node:net";
 import { createClient as createSupabaseClient } from "@supabase/supabase-js";
 import { createClient as createUserClient } from "@/lib/supabase/server";
 
-export const runtime = "nodejs";
-export const dynamic = "force-dynamic";
 
 const UUID_PATTERN =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
