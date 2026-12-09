@@ -7,6 +7,7 @@ import {
   Play,
   RotateCcw,
   StopCircle,
+  X,
   XCircle,
 } from "lucide-react";
 
@@ -27,6 +28,9 @@ type PracticeStats = {
   incorrect: number;
   timedOut: number;
 };
+
+const PRACTICE_DURATION_SECONDS = 5;
+const PRACTICE_DURATION_MS = PRACTICE_DURATION_SECONDS * 1000;
 
 function shuffleItems<T>(items: T[]): T[] {
   const shuffled = [...items];
@@ -62,8 +66,7 @@ function createQuestion(
     targetPool[Math.floor(Math.random() * targetPool.length)] ??
     validCharacters[0];
 
-  // Use distinct readings so that one question never has duplicate answers
-  // such as both じ and ぢ appearing as "ji".
+  // Keep all four readings distinct so one question has only one valid answer.
   const distractorsByReading = new Map<string, KanaPracticeCharacter>();
 
   for (const character of validCharacters) {
@@ -101,25 +104,41 @@ export default function KanaPractice({
   title: string;
   characters: KanaPracticeCharacter[];
 }) {
+  const [isOpen, setIsOpen] = useState(false);
   const [isRunning, setIsRunning] = useState(false);
+  const [wasStopped, setWasStopped] = useState(false);
   const [question, setQuestion] = useState<KanaPracticeQuestion | null>(null);
   const [questionNumber, setQuestionNumber] = useState(0);
-  const [countdown, setCountdown] = useState(3);
+  const [countdown, setCountdown] = useState(PRACTICE_DURATION_SECONDS);
   const [feedback, setFeedback] = useState<PracticeFeedback | null>(null);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
   const [stats, setStats] = useState<PracticeStats>(EMPTY_STATS);
+
+  const closePractice = useCallback(() => {
+    setIsOpen(false);
+    setIsRunning(false);
+    setWasStopped(false);
+    setQuestion(null);
+    setQuestionNumber(0);
+    setCountdown(PRACTICE_DURATION_SECONDS);
+    setFeedback(null);
+    setSelectedAnswer(null);
+    setStats(EMPTY_STATS);
+  }, []);
 
   const startPractice = useCallback(() => {
     const firstQuestion = createQuestion(characters);
     if (!firstQuestion) return;
 
+    setIsOpen(true);
+    setIsRunning(true);
+    setWasStopped(false);
     setStats(EMPTY_STATS);
     setQuestion(firstQuestion);
     setQuestionNumber(1);
-    setCountdown(3);
+    setCountdown(PRACTICE_DURATION_SECONDS);
     setFeedback(null);
     setSelectedAnswer(null);
-    setIsRunning(true);
   }, [characters]);
 
   const moveToNextQuestion = useCallback(() => {
@@ -129,15 +148,33 @@ export default function KanaPractice({
     );
     setQuestion(nextQuestion);
     setQuestionNumber((previous) => previous + 1);
-    setCountdown(3);
+    setCountdown(PRACTICE_DURATION_SECONDS);
     setFeedback(null);
     setSelectedAnswer(null);
   }, [characters, question]);
 
   useEffect(() => {
-    if (!isRunning || !question || feedback !== null) return;
+    if (!isOpen) return;
 
-    const deadline = Date.now() + 3000;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") closePractice();
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isOpen, closePractice]);
+
+  useEffect(() => {
+    if (!isOpen || !isRunning || !question || feedback !== null) return;
+
+    const deadline = Date.now() + PRACTICE_DURATION_MS;
     const interval = window.setInterval(() => {
       const remaining = deadline - Date.now();
 
@@ -156,17 +193,17 @@ export default function KanaPractice({
     }, 100);
 
     return () => window.clearInterval(interval);
-  }, [isRunning, question, feedback]);
+  }, [isOpen, isRunning, question, feedback]);
 
   useEffect(() => {
-    if (!isRunning || feedback === null) return;
+    if (!isOpen || !isRunning || feedback === null) return;
 
     const nextQuestionTimer = window.setTimeout(() => {
       moveToNextQuestion();
     }, 750);
 
     return () => window.clearTimeout(nextQuestionTimer);
-  }, [feedback, isRunning, moveToNextQuestion]);
+  }, [feedback, isOpen, isRunning, moveToNextQuestion]);
 
   const answerQuestion = (answer: string) => {
     if (!isRunning || !question || feedback !== null) return;
@@ -191,6 +228,7 @@ export default function KanaPractice({
 
   const stopPractice = () => {
     setIsRunning(false);
+    setWasStopped(true);
     setQuestion(null);
     setFeedback(null);
     setSelectedAnswer(null);
@@ -205,217 +243,279 @@ export default function KanaPractice({
   if (characters.length < 4) return null;
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-[#49302D] bg-[linear-gradient(145deg,rgba(38,29,27,0.98),rgba(22,20,19,0.98))] p-4 shadow-[0_18px_45px_rgba(0,0,0,0.2)] sm:p-6">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
-        <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#D6AD4F]">
-            LATIHAN KANA
-          </p>
-          <h4 className="mt-1 text-lg font-bold text-[#EAE6DD]">
-            Latihan {title}
-          </h4>
-          <p className="mt-1 text-xs leading-5 text-[#A3A099]">
-            Kenali huruf dan pilih bacaannya sebelum waktu habis. Latihan
-            mencakup semua karakter dari Dasar sampai Tenten dan Maru.
-          </p>
-        </div>
-        <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-[#D6AD4F]/25 bg-[#D6AD4F]/[0.08] px-3 py-1.5 text-[10px] font-bold text-[#E7C875]">
-          <Clock3 size={13} />
-          3 detik / soal
-        </span>
-      </div>
-
-      <div className="mt-5 grid grid-cols-3 gap-2">
-        <div className="rounded-xl border border-[#2F5145] bg-[#18352C]/50 p-3 text-center">
-          <p className="text-[9px] font-bold tracking-wider text-[#83B7A0]">
-            BENAR
-          </p>
-          <p className="mt-1 text-xl font-black tabular-nums text-[#A7E2C4]">
-            {stats.correct}
-          </p>
-        </div>
-        <div className="rounded-xl border border-[#563536] bg-[#3B2223]/50 p-3 text-center">
-          <p className="text-[9px] font-bold tracking-wider text-[#D99A9A]">
-            SALAH
-          </p>
-          <p className="mt-1 text-xl font-black tabular-nums text-[#F0B0B0]">
-            {stats.incorrect}
-          </p>
-        </div>
-        <div className="rounded-xl border border-[#51452D] bg-[#342B1C]/50 p-3 text-center">
-          <p className="text-[9px] font-bold tracking-wider text-[#D8BD7B]">
-            WAKTU HABIS
-          </p>
-          <p className="mt-1 text-xl font-black tabular-nums text-[#E7CE91]">
-            {stats.timedOut}
-          </p>
-        </div>
-      </div>
-
-      {isRunning && question ? (
-        <div className="mt-5">
-          <div className="mb-3 flex items-center justify-between gap-3">
-            <span className="text-[10px] font-semibold text-[#A3A099]">
-              Karakter ke-{questionNumber}
-            </span>
-            <span
-              className={
-                "text-xs font-black tabular-nums " +
-                (countdown === 1 ? "text-[#F06A6E]" : "text-[#D6AD4F]")
-              }
-              aria-live="off"
-            >
-              {countdown} detik
-            </span>
-          </div>
-
-          <div className="h-1.5 overflow-hidden rounded-full bg-[#39332D]">
-            <div
-              className={
-                "h-full rounded-full transition-[width] duration-100 " +
-                (countdown === 1
-                  ? "bg-[#C93438]"
-                  : "bg-gradient-to-r from-[#B8860B] to-[#E7C875]")
-              }
-              style={{ width: (countdown / 3) * 100 + "%" }}
-            />
-          </div>
-
-          <div className="mt-5 rounded-2xl border border-[#3B3430] bg-[#171514]/80 px-4 py-6 text-center">
-            <p className="text-[10px] font-semibold tracking-[0.16em] text-[#A3A099]">
-              HURUF APA INI?
+    <>
+      <section className="rounded-2xl border border-[#49302D] bg-[linear-gradient(145deg,rgba(38,29,27,0.98),rgba(22,20,19,0.98))] p-4 shadow-[0_18px_45px_rgba(0,0,0,0.2)] sm:p-5">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="text-[9px] font-black tracking-[0.2em] text-[#D6AD4F]">
+              LATIHAN KANA
             </p>
-            <p
-              className="mt-2 font-brush text-7xl leading-none text-[#F1EBDD] sm:text-8xl"
-              aria-label="Karakter yang harus dibaca"
-            >
-              {question.target.kanji}
+            <h4 className="mt-1 text-lg font-bold text-[#EAE6DD]">
+              Latihan {title}
+            </h4>
+            <p className="mt-1 text-xs leading-5 text-[#A3A099]">
+              Latihan acak tanpa batas dari seluruh karakter Dasar, Tenten,
+              dan Maru.
             </p>
-          </div>
-
-          <div className="mt-4 grid grid-cols-2 gap-2.5">
-            {question.options.map((option) => {
-              const isCorrectOption =
-                option.romaji === question.target.romaji;
-              const isSelected = selectedAnswer === option.romaji;
-
-              let optionClass =
-                "border-[#3B3430] bg-[#211E1B] text-[#EAE6DD] hover:border-[#B8860B]/60 hover:bg-[#2A241B]";
-
-              if (feedback !== null && isCorrectOption) {
-                optionClass =
-                  "border-[#3C8B68] bg-[#183D2D] text-[#B9F0D0]";
-              } else if (feedback !== null && isSelected) {
-                optionClass =
-                  "border-[#A64C4F] bg-[#472426] text-[#FFC5C5]";
-              }
-
-              return (
-                <button
-                  key={option.romaji}
-                  type="button"
-                  disabled={feedback !== null}
-                  onClick={() => answerQuestion(option.romaji)}
-                  className={
-                    "flex min-h-14 items-center justify-center rounded-xl border px-3 py-3 text-base font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D6AD4F] disabled:cursor-default " +
-                    optionClass
-                  }
-                >
-                  {option.romaji}
-                </button>
-              );
-            })}
-          </div>
-
-          {feedback !== null && (
-            <div
-              className={
-                "mt-3 flex items-center gap-2 rounded-xl border px-3 py-2.5 text-xs font-semibold " +
-                (feedback === "correct"
-                  ? "border-[#3C8B68]/40 bg-[#183D2D]/70 text-[#B9F0D0]"
-                  : "border-[#A64C4F]/40 bg-[#472426]/70 text-[#FFC5C5]")
-              }
-              role="status"
-              aria-live="polite"
-            >
-              {feedback === "correct" ? (
-                <CheckCircle2 size={16} className="shrink-0" />
-              ) : (
-                <XCircle size={16} className="shrink-0" />
-              )}
-              <span>
-                {feedback === "correct"
-                  ? "Benar!"
-                  : feedback === "wrong"
-                    ? "Belum tepat."
-                    : "Waktu habis."}{" "}
-                {question.target.kanji} dibaca {question.target.romaji}.
-              </span>
-            </div>
-          )}
-
-          <button
-            type="button"
-            onClick={stopPractice}
-            className="mt-5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-[#A64C4F]/35 bg-[#472426]/35 px-4 py-2.5 text-xs font-bold text-[#F0B0B0] transition hover:bg-[#472426]/60"
-          >
-            <StopCircle size={16} />
-            Berhenti latihan
-          </button>
-        </div>
-      ) : totalAnswered > 0 ? (
-        <div className="mt-5 rounded-2xl border border-[#3B3430] bg-[#171514]/80 p-4 text-center">
-          <p className="text-sm font-bold text-[#EAE6DD]">
-            Latihan selesai
-          </p>
-          <p className="mt-1 text-xs text-[#A3A099]">
-            Kamu sudah melewati {totalAnswered} karakter.
-          </p>
-          <div className="mt-4 flex items-center justify-center gap-5">
-            <div>
-              <p className="text-2xl font-black tabular-nums text-[#A7E2C4]">
-                {stats.correct}
-              </p>
-              <p className="text-[10px] text-[#A3A099]">Benar</p>
-            </div>
-            <div>
-              <p className="text-2xl font-black tabular-nums text-[#D6AD4F]">
-                {accuracy}%
-              </p>
-              <p className="text-[10px] text-[#A3A099]">Akurasi</p>
-            </div>
           </div>
           <button
             type="button"
             onClick={startPractice}
-            className="mt-5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-[#B8860B] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#9A7009] active:scale-[0.99]"
+            className="inline-flex min-h-12 w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#B8860B] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-[#B8860B]/15 transition hover:bg-[#9A7009] active:scale-[0.99] sm:w-auto"
           >
-            <RotateCcw size={16} />
-            Latihan lagi
-          </button>
-        </div>
-      ) : (
-        <div className="mt-5 rounded-2xl border border-[#3B3430] bg-[#171514]/80 p-4 text-center">
-          <p className="text-sm font-semibold text-[#EAE6DD]">
-            Siap menguji ingatanmu?
-          </p>
-          <p className="mt-1 text-xs leading-5 text-[#A3A099]">
-            Pilihan ganda akan terus muncul secara acak tanpa batas soal. Kamu
-            bisa berhenti kapan saja.
-          </p>
-          <p className="mt-2 text-[10px] text-[#817A73]">
-            {characters.length} karakter dalam kelompok ini
-          </p>
-          <button
-            type="button"
-            onClick={startPractice}
-            className="mt-4 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-[#B8860B] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#9A7009] active:scale-[0.99]"
-          >
-            <Play size={16} fill="currentColor" />
+            <Play size={17} fill="currentColor" />
             Mulai latihan
           </button>
         </div>
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-[#49302D]/80 pt-3 text-[10px] text-[#A3A099]">
+          <span>{characters.length} karakter tersedia</span>
+          <span className="inline-flex items-center gap-1.5">
+            <Clock3 size={12} className="text-[#D6AD4F]" />
+            5 detik per karakter
+          </span>
+          <span>4 pilihan jawaban</span>
+        </div>
+      </section>
+
+      {isOpen && (
+        <div
+          className="fixed inset-0 z-[120] flex items-center justify-center overflow-y-auto bg-black/85 p-3 backdrop-blur-sm sm:p-6"
+          onClick={closePractice}
+        >
+          <section
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="kana-practice-title"
+            aria-describedby="kana-practice-description"
+            onClick={(event) => event.stopPropagation()}
+            className="my-auto max-h-[94vh] max-h-[94dvh] w-full max-w-xl overflow-y-auto overscroll-contain rounded-3xl border border-[#60443A] bg-[linear-gradient(145deg,#241D1A,#151312)] p-4 shadow-[0_28px_100px_rgba(0,0,0,0.65)] sm:p-6"
+          >
+            <header className="flex items-start justify-between gap-3">
+              <div>
+                <p className="text-[9px] font-black tracking-[0.2em] text-[#D6AD4F]">
+                  LATIHAN KANA
+                </p>
+                <h2
+                  id="kana-practice-title"
+                  className="mt-1 text-xl font-bold text-[#F1EBDD]"
+                >
+                  Latihan {title}
+                </h2>
+                <p
+                  id="kana-practice-description"
+                  className="mt-1 max-w-sm text-xs leading-5 text-[#A3A099]"
+                >
+                  Tebak bacaan setiap karakter. Soal terus berlanjut sampai kamu
+                  memilih berhenti.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={closePractice}
+                aria-label="Tutup latihan"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#51413A] bg-[#302722] text-[#C8BEB2] transition hover:border-[#D6AD4F]/50 hover:text-white"
+              >
+                <X size={18} />
+              </button>
+            </header>
+
+            <div className="mt-5 grid grid-cols-3 gap-2">
+              <div className="rounded-xl border border-[#2F5145] bg-[#18352C]/50 p-2.5 text-center sm:p-3">
+                <p className="text-[9px] font-bold tracking-wider text-[#83B7A0]">
+                  BENAR
+                </p>
+                <p className="mt-1 text-xl font-black tabular-nums text-[#A7E2C4]">
+                  {stats.correct}
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#563536] bg-[#3B2223]/50 p-2.5 text-center sm:p-3">
+                <p className="text-[9px] font-bold tracking-wider text-[#D99A9A]">
+                  SALAH
+                </p>
+                <p className="mt-1 text-xl font-black tabular-nums text-[#F0B0B0]">
+                  {stats.incorrect}
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#51452D] bg-[#342B1C]/50 p-2.5 text-center sm:p-3">
+                <p className="text-[9px] font-bold tracking-wider text-[#D8BD7B]">
+                  WAKTU HABIS
+                </p>
+                <p className="mt-1 text-xl font-black tabular-nums text-[#E7CE91]">
+                  {stats.timedOut}
+                </p>
+              </div>
+            </div>
+
+            {isRunning && question ? (
+              <div className="mt-5">
+                <div className="mb-3 flex items-center justify-between gap-3">
+                  <span className="text-[10px] font-semibold text-[#A3A099]">
+                    Karakter ke-{questionNumber}
+                  </span>
+                  <span
+                    className={
+                      "text-sm font-black tabular-nums " +
+                      (countdown <= 2
+                        ? "text-[#F06A6E]"
+                        : "text-[#D6AD4F]")
+                    }
+                    aria-live="off"
+                  >
+                    {countdown} detik
+                  </span>
+                </div>
+
+                <div className="h-2 overflow-hidden rounded-full bg-[#39332D]">
+                  <div
+                    className={
+                      "h-full rounded-full transition-[width] duration-100 " +
+                      (countdown <= 2
+                        ? "bg-[#C93438]"
+                        : "bg-gradient-to-r from-[#B8860B] to-[#E7C875]")
+                    }
+                    style={{
+                      width:
+                        (countdown / PRACTICE_DURATION_SECONDS) * 100 + "%",
+                    }}
+                  />
+                </div>
+
+                <div className="mt-5 rounded-2xl border border-[#3B3430] bg-[#171514]/90 px-4 py-6 text-center sm:py-8">
+                  <p className="text-[10px] font-semibold tracking-[0.16em] text-[#A3A099]">
+                    HURUF APA INI?
+                  </p>
+                  <p
+                    className="mt-2 font-brush text-7xl leading-none text-[#F1EBDD] sm:text-8xl"
+                    aria-label="Karakter yang harus dibaca"
+                  >
+                    {question.target.kanji}
+                  </p>
+                </div>
+
+                <div className="mt-4 grid grid-cols-2 gap-2.5">
+                  {question.options.map((option) => {
+                    const isCorrectOption =
+                      option.romaji === question.target.romaji;
+                    const isSelected = selectedAnswer === option.romaji;
+
+                    let optionClass =
+                      "border-[#3B3430] bg-[#211E1B] text-[#EAE6DD] hover:border-[#B8860B]/60 hover:bg-[#2A241B]";
+
+                    if (feedback !== null && isCorrectOption) {
+                      optionClass =
+                        "border-[#3C8B68] bg-[#183D2D] text-[#B9F0D0]";
+                    } else if (feedback !== null && isSelected) {
+                      optionClass =
+                        "border-[#A64C4F] bg-[#472426] text-[#FFC5C5]";
+                    }
+
+                    return (
+                      <button
+                        key={option.romaji}
+                        type="button"
+                        disabled={feedback !== null}
+                        onClick={() => answerQuestion(option.romaji)}
+                        className={
+                          "flex min-h-14 items-center justify-center rounded-xl border px-3 py-3 text-base font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D6AD4F] disabled:cursor-default " +
+                          optionClass
+                        }
+                      >
+                        {option.romaji}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                {feedback !== null && (
+                  <div
+                    className={
+                      "mt-3 flex items-center gap-2 rounded-xl border px-3 py-2.5 text-xs font-semibold " +
+                      (feedback === "correct"
+                        ? "border-[#3C8B68]/40 bg-[#183D2D]/70 text-[#B9F0D0]"
+                        : "border-[#A64C4F]/40 bg-[#472426]/70 text-[#FFC5C5]")
+                    }
+                    role="status"
+                    aria-live="polite"
+                  >
+                    {feedback === "correct" ? (
+                      <CheckCircle2 size={16} className="shrink-0" />
+                    ) : (
+                      <XCircle size={16} className="shrink-0" />
+                    )}
+                    <span>
+                      {feedback === "correct"
+                        ? "Benar!"
+                        : feedback === "wrong"
+                          ? "Belum tepat."
+                          : "Waktu habis."}{" "}
+                      {question.target.kanji} dibaca {question.target.romaji}.
+                    </span>
+                  </div>
+                )}
+
+                <button
+                  type="button"
+                  onClick={stopPractice}
+                  className="mt-5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-[#A64C4F]/35 bg-[#472426]/35 px-4 py-2.5 text-xs font-bold text-[#F0B0B0] transition hover:bg-[#472426]/60"
+                >
+                  <StopCircle size={16} />
+                  Berhenti latihan
+                </button>
+              </div>
+            ) : (
+              <div className="mt-5 rounded-2xl border border-[#3B3430] bg-[#171514]/90 p-4 text-center sm:p-5">
+                <p className="text-sm font-bold text-[#EAE6DD]">
+                  {wasStopped ? "Latihan dihentikan" : "Latihan selesai"}
+                </p>
+                <p className="mt-1 text-xs text-[#A3A099]">
+                  Kamu sudah melewati {totalAnswered} karakter.
+                </p>
+                <div className="mt-4 grid grid-cols-3 gap-2">
+                  <div>
+                    <p className="text-2xl font-black tabular-nums text-[#A7E2C4]">
+                      {stats.correct}
+                    </p>
+                    <p className="text-[10px] text-[#A3A099]">Benar</p>
+                  </div>
+                  <div>
+                    <p className="text-2xl font-black tabular-nums text-[#F0B0B0]">
+                      {stats.incorrect}
+                    </p>
+                    <p className="text-[10px] text-[#A3A099]">Salah</p>
+                  </div>
+                  <div>
+                    <p className="text-2xl font-black tabular-nums text-[#D6AD4F]">
+                      {accuracy}%
+                    </p>
+                    <p className="text-[10px] text-[#A3A099]">Akurasi</p>
+                  </div>
+                </div>
+                <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  <button
+                    type="button"
+                    onClick={startPractice}
+                    className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[#B8860B] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#9A7009] active:scale-[0.99]"
+                  >
+                    <RotateCcw size={16} />
+                    Latihan lagi
+                  </button>
+                  <button
+                    type="button"
+                    onClick={closePractice}
+                    className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-[#51413A] bg-[#302722] px-4 py-2.5 text-xs font-bold text-[#D8CEC2] transition hover:border-[#D6AD4F]/40 hover:text-white"
+                  >
+                    Tutup
+                  </button>
+                </div>
+              </div>
+            )}
+            <p className="mt-4 text-center text-[10px] leading-5 text-[#817A73]">
+              Semua {characters.length} karakter termasuk Dasar, Tenten, dan
+              Maru · 5 detik untuk setiap karakter.
+            </p>
+          </section>
+        </div>
       )}
-    </section>
+    </>
   );
 }
