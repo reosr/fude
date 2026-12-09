@@ -16,6 +16,13 @@ import SentencePractice from "@/components/SentencePractice";
 import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, formatGrammarNotation } from "@/lib/japanese-text";
+import type {
+  GrammarQuizGroup,
+  LearningBab,
+  LearningBabData,
+  LearningBabMeta,
+  LearningVocabEntry,
+} from "../../data/learning-types";
 
 
 
@@ -30,37 +37,37 @@ const Quiz = dynamic(() => import("../../components/Quiz"), {
 });
 
 // DATA RINGKAS UNTUK PETA BELAJAR
-const allBabs = [...babsKana, ...babIndex];
+const allBabs: LearningBabMeta[] = [...babsKana, ...babIndex];
 
 // PEMUAT CHUNK MATERI SESUAI NOMOR BAB
-async function loadBabChunk(babNumber: number): Promise<any[]> {
+async function loadBabChunk(babNumber: number): Promise<LearningBab[]> {
   if (babNumber >= 51 && babNumber <= 87) {
-    const n3Modules = (await import("../../data/n3-bunpou.json")).default;
-    return n3Modules.map((module: any, index: number) => ({
-      ...module,
+    const n3Chapters = (await import("../../data/n3-bunpou.json")).default as LearningBab[];
+    return n3Chapters.map((chapter, index) => ({
+      ...chapter,
       bab: index + 51,
       chapterNumber: index + 1,
     }));
   }
 
   if (babNumber >= 1 && babNumber <= 10) {
-    return (await import("../../data/bab-chunk-1-to-10.json")).default;
+    return (await import("../../data/bab-chunk-1-to-10.json")).default as LearningBab[];
   }
 
   if (babNumber <= 20) {
-    return (await import("../../data/bab-chunk-11-to-20.json")).default;
+    return (await import("../../data/bab-chunk-11-to-20.json")).default as LearningBab[];
   }
 
   if (babNumber <= 30) {
-    return (await import("../../data/bab-chunk-21-to-30.json")).default;
+    return (await import("../../data/bab-chunk-21-to-30.json")).default as LearningBab[];
   }
 
   if (babNumber <= 40) {
-    return (await import("../../data/bab-chunk-31-to-40.json")).default;
+    return (await import("../../data/bab-chunk-31-to-40.json")).default as LearningBab[];
   }
 
   if (babNumber <= 50) {
-    return (await import("../../data/bab-chunk-41-to-50.json")).default;
+    return (await import("../../data/bab-chunk-41-to-50.json")).default as LearningBab[];
   }
 
   throw new Error(`Bab ${babNumber} tidak tersedia.`);
@@ -210,79 +217,86 @@ export default function Home() {
   const [isLoaded, setIsLoaded] = useState(false);
   
   const [showLoginPrompt, setShowLoginPrompt] = useState(false); const [showQuiz, setShowQuiz] = useState(false);
-  const [activeKana, setActiveKana] = useState<any>(null);
+  const [activeKana, setActiveKana] = useState<LearningVocabEntry | null>(null);
   const [kanaGridFilter, setKanaGridFilter] = useState<KanaGridFilter>("basic");
-  const [grammarQuizData, setGrammarQuizData] = useState<any[] | null>(null); 
+  const [grammarQuizData, setGrammarQuizData] = useState<GrammarQuizGroup[] | null>(null); 
 
-  const [loadedBabData, setLoadedBabData] = useState<any | null>(null);
+  const [loadedBabData, setLoadedBabData] = useState<LearningBab | null>(null);
   const [isBabLoading, setIsBabLoading] = useState(false);
   const [babLoadError, setBabLoadError] = useState(false);
 
+  const selectBab = (babNumber: number) => {
+    setKanaGridFilter("basic");
+    setActiveKana(null);
+    setSelectedBab(babNumber);
+  };
+
   useEffect(() => {
-    const progress = getProgress();
-    setCurrentBab(progress);
-    setSelectedBab(progress);
-    setN3CurrentBab(getN3Progress());
-    setIsLoaded(true);
+    const timeoutId = window.setTimeout(() => {
+      const progress = getProgress();
+      setCurrentBab(progress);
+      setSelectedBab(progress);
+      setN3CurrentBab(getN3Progress());
+      setIsLoaded(true);
+    }, 0);
+
+    return () => window.clearTimeout(timeoutId);
   }, []);
 
   useEffect(() => {
-    setKanaGridFilter("basic");
-    setActiveKana(null);
-  }, [selectedBab]);
+    if (viewMode !== "detail") return;
 
-  useEffect(() => {
-  if (viewMode !== "detail") return;
+    let isActive = true;
+    const loadTimer = window.setTimeout(() => {
+      if (!isActive) return;
 
-  const selectedMeta = allBabs.find(
-    (b: any) => Number(b.bab) === Number(selectedBab)
-  );
+      const selectedMeta = allBabs.find(
+        (bab) => Number(bab.bab) === Number(selectedBab)
+      );
 
-  // Bab Kana sudah tersedia di database hiragana/katakana.
-  if (!selectedMeta || selectedMeta.level === "Kana") {
-    setLoadedBabData(null);
-    setIsBabLoading(false);
-    setBabLoadError(false);
-    return;
-  }
+      // Bab Kana sudah tersedia di database hiragana/katakana.
+      if (!selectedMeta || selectedMeta.level === "Kana") {
+        setLoadedBabData(null);
+        setIsBabLoading(false);
+        setBabLoadError(false);
+        return;
+      }
 
-  let isActive = true;
+      setIsBabLoading(true);
+      setBabLoadError(false);
 
-  setIsBabLoading(true);
-  setBabLoadError(false);
+      void loadBabChunk(selectedBab)
+        .then((chunk) => {
+          if (!isActive) return;
 
- loadBabChunk(selectedBab)
-  .then((chunk) => {
-    if (!isActive) return;
+          const fullBab = chunk.find(
+            (bab) => Number(bab.bab) === Number(selectedBab)
+          );
 
-    const fullBab = chunk.find(
-      (b: any) => Number(b.bab) === Number(selectedBab)
-    );
+          if (!fullBab) {
+            throw new Error(`Materi Bab ${selectedBab} tidak ditemukan.`);
+          }
 
-    if (!fullBab) {
-      throw new Error(`Materi Bab ${selectedBab} tidak ditemukan.`);
-    }
+          if (isActive) setLoadedBabData(fullBab);
+        })
+        .catch((error: unknown) => {
+          console.error("Gagal memuat materi:", error);
 
-    if (!isActive) return;
+          if (isActive) {
+            setLoadedBabData(null);
+            setBabLoadError(true);
+          }
+        })
+        .finally(() => {
+          if (isActive) setIsBabLoading(false);
+        });
+    }, 0);
 
-    setLoadedBabData(fullBab);
-  })
-  .catch((error) => {
-    console.error("Gagal memuat materi:", error);
-
-    if (isActive) {
-      setLoadedBabData(null);
-      setBabLoadError(true);
-    }
-  })
-  .finally(() => {
-    if (isActive) setIsBabLoading(false);
-  });
-
-  return () => {
-    isActive = false;
-  };
-}, [viewMode, selectedBab]);
+    return () => {
+      isActive = false;
+      window.clearTimeout(loadTimer);
+    };
+  }, [viewMode, selectedBab]);
 
   useEffect(() => {
   if (!showQuiz || grammarQuizData !== null) return;
@@ -312,7 +326,7 @@ export default function Home() {
     // Semua bab N3 dibuka sementara agar materi bisa diperiksa.
     // Progres N3 tetap disimpan terpisah dari progres Minna no Nihongo.
     if (selectedGroupId === "n3" || babNumber <= currentBab) {
-      setSelectedBab(babNumber);
+      selectBab(babNumber);
       setViewMode("detail");
       window.scrollTo(0, 0);
     }
@@ -329,7 +343,7 @@ export default function Home() {
   );
 
   const babsInGroup = allBabs.filter(
-    (b: any) => currentGroup?.levels.includes(b.level)
+    (b) => currentGroup?.levels.includes(b.level)
   );
 
   const isLastInGroup =
@@ -357,7 +371,7 @@ export default function Home() {
   if (isLastInGroup) {
     setViewMode("grid");
   } else {
-    setSelectedBab(nextBab);
+    selectBab(nextBab);
   }
 
   window.scrollTo(0, 0);
@@ -373,6 +387,7 @@ export default function Home() {
   useEffect(() => () => kanaAudioRef.current?.pause(), []);
 
   const playAudio = () => {
+    if (!activeKana) return;
     kanaAudioRef.current?.pause();
     const audio = new Audio(`/audio/kana/${encodeURIComponent(activeKana.kanji)}.mp3`);
     kanaAudioRef.current = audio;
@@ -395,11 +410,11 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 pt-4">
           {levelGroups.map((group) => {
-            const babsInGroup = allBabs.filter((b: any) => group.levels.includes(b.level));
+            const babsInGroup = allBabs.filter((b) => group.levels.includes(b.level));
             const totalBab = babsInGroup.length;
             const completedBab = group.id === "n3"
               ? Math.max(0, Math.min(totalBab, n3CurrentBab - 1))
-              : babsInGroup.filter((b: any) => b.bab < currentBab).length;
+              : babsInGroup.filter((b) => b.bab < currentBab).length;
             const progressPercent = totalBab > 0 ? Math.round((completedBab / totalBab) * 100) : 0;
             return (
               <button key={group.id} onClick={() => { setSelectedGroupId(group.id); setViewMode("grid"); window.scrollTo(0, 0); }} className="group relative flex flex-col items-start p-6 rounded-2xl border bg-[#1E1D1B] border-[#33312E] hover:border-[#C93438]/80 hover:shadow-lg hover:shadow-[#C93438]/10 transition-all text-left h-full">
@@ -420,7 +435,7 @@ export default function Home() {
 
   if (viewMode === "grid") {
     const currentGroup = levelGroups.find(g => g.id === selectedGroupId);
-    const babsToShow = allBabs.filter((b: any) => currentGroup?.levels.includes(b.level));
+    const babsToShow = allBabs.filter((b) => currentGroup?.levels.includes(b.level));
     return (
       <div className="space-y-8 pb-10">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6">
@@ -437,7 +452,7 @@ export default function Home() {
           </div>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
-          {babsToShow.map((bab: any) => {
+          {babsToShow.map((bab) => {
             const chapterNumber = bab.chapterNumber ?? bab.bab;
             const isN3Group = selectedGroupId === "n3";
             const isLocked = !isN3Group && bab.bab > currentBab;
@@ -464,13 +479,13 @@ export default function Home() {
   }
 
   const babMeta = allBabs.find(
-    (b: any) => Number(b.bab) === Number(selectedBab)
+    (b) => Number(b.bab) === Number(selectedBab)
   );
 
   const isKanaBab = babMeta?.level === "Kana";
 
-  const babData: any = isKanaBab
-    ? babMeta
+  const babData: LearningBabData | null = isKanaBab
+    ? (babMeta as LearningBabData)
     : Number(loadedBabData?.bab) === Number(selectedBab)
       ? loadedBabData
       : null;
@@ -549,7 +564,7 @@ export default function Home() {
               <div className="grid grid-cols-5 gap-2 md:gap-4 mt-4">
                 {gridLayout.map((char, i) => {
                   if (!char) return <div key={i} className="aspect-square"></div>; 
-                  const v = babData.vocab.find((item: any) => item.kanji === char);
+                  const v = babData.vocab.find((item) => item.kanji === char);
                   if (!v) return <div key={i} className="aspect-square"></div>;
                   
                   return (
@@ -578,7 +593,7 @@ export default function Home() {
                     <p className="text-xs leading-relaxed text-[#A3A099]">Pelajari 30 kata inti pada bab ini terlebih dahulu. Kosakata lainnya tetap tersedia sebagai materi tambahan.</p>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                    {babData.vocab.slice(0, 30).map((v: any, i: number) => (
+                    {babData.vocab.slice(0, 30).map((v, i) => (
                       <div key={v.kanji || i} className="glass-card p-4 shadow-xl transition-all duration-300 hover:border-[#C93438]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(201,52,56,0.12)] active:scale-[0.98] active:border-[#C93438]/60">
                         <JapaneseReading
                           allowIndexFallback
@@ -602,7 +617,7 @@ export default function Home() {
                       </summary>
                       <div className="border-t border-[#33312E] p-3">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                    {babData.vocab.slice(30).map((v: any, i: number) => (
+                    {babData.vocab.slice(30).map((v, i) => (
                       <div key={v.kanji || i} className="glass-card p-4 shadow-xl transition-all duration-300 hover:border-[#C93438]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(201,52,56,0.12)] active:scale-[0.98] active:border-[#C93438]/60">
                         <JapaneseReading
                           allowIndexFallback
@@ -625,7 +640,7 @@ export default function Home() {
                 </div>
               ) : (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                  {babData.vocab.map((v: any, i: number) => (
+                  {babData.vocab.map((v, i) => (
                     <div key={v.kanji || i} className="glass-card p-4 shadow-xl transition-all duration-300 hover:border-[#C93438]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(201,52,56,0.12)] active:scale-[0.98] active:border-[#C93438]/60">
                       <JapaneseReading
                         allowIndexFallback
@@ -656,7 +671,7 @@ export default function Home() {
                     Pelajari rumus susunan kalimat, kelompok kata berdasarkan konteks, pasangan kata yang umum, lalu baca contoh kalimat dan artinya.
                   </p>
                 </div>
-                {babData.vocabLessons.map((lesson: any, lessonIndex: number) => (
+                {babData.vocabLessons.map((lesson, lessonIndex) => (
                   <section key={lessonIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-4">
                     <div className="space-y-2">
                       <h5 className="font-bold text-base md:text-lg text-[#D6AD4F]">{lesson.title}</h5>
@@ -666,7 +681,7 @@ export default function Home() {
                     {Array.isArray(lesson.sentencePatterns) && lesson.sentencePatterns.length > 0 && (
                       <div className="space-y-2">
                         <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">{babData.level === "N3" ? "Pola pemakaian kosakata (bukan pola tata bahasa baru)" : "Rumus pola kalimat"}</p>
-                        {lesson.sentencePatterns.map((pattern: any, patternIndex: number) => (
+                        {lesson.sentencePatterns.map((pattern, patternIndex) => (
                           <div key={patternIndex} className="rounded-lg border border-[#44413D]/70 bg-[#262523]/70 px-3 py-3 space-y-2">
                             {pattern.title && <p className="text-xs font-bold text-[#D6AD4F]">{pattern.title}</p>}
                             <div className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-3">
@@ -683,7 +698,7 @@ export default function Home() {
                       <div className="space-y-2">
                         <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Nuansa dan catatan penggunaan</p>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                          {lesson.usageNotes.map((note: any, noteIndex: number) => (
+                          {lesson.usageNotes.map((note, noteIndex) => (
                             <div key={noteIndex} className="rounded-lg border border-[#44413D]/70 bg-[#121110]/50 px-3 py-3">
                               <p className="text-xs font-bold text-[#D6AD4F]">{note.title}</p>
                               <p className="mt-1 text-xs leading-5 text-[#C7C1B7]">{note.text}</p>
@@ -698,7 +713,7 @@ export default function Home() {
                         <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Kata fokus</p>
                         <div className="flex flex-wrap gap-2">
                           {lesson.focusWords.map((word: string) => {
-                            const vocabItem = babData.vocab.find((item: any) => item.kanji === word);
+                            const vocabItem = babData.vocab.find((item) => item.kanji === word);
                             return (
                               <span key={word} className="inline-flex flex-col items-start gap-0.5 rounded-lg border border-[#44413D] bg-[#121110]/70 px-2.5 py-1.5">
                                 <span className="flex items-baseline gap-1.5">
@@ -717,7 +732,7 @@ export default function Home() {
                       <div className="space-y-2">
                         <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Pasangan kata yang umum</p>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                          {lesson.collocations.map((item: any, itemIndex: number) => (
+                          {lesson.collocations.map((item, itemIndex) => (
                             <div key={itemIndex} className="rounded-lg border border-[#33312E]/80 bg-[#121110]/50 px-3 py-2">
                               <JapaneseReading
                                 html={item.phrase}
@@ -737,7 +752,7 @@ export default function Home() {
                     {Array.isArray(lesson.examples) && lesson.examples.length > 0 && (
                       <div className="space-y-2">
                         <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Contoh kalimat dan terjemahan</p>
-                        {lesson.examples.map((example: any, exampleIndex: number) => (
+                        {lesson.examples.map((example, exampleIndex) => (
                           <div key={exampleIndex} className="rounded-lg border border-[#33312E]/70 bg-[#121110]/60 p-3 md:p-4">
                             <JapaneseReading
                               html={example.kanji}
@@ -759,7 +774,7 @@ export default function Home() {
                         grammarIndex={(babData.grammar?.length ?? 0) + lessonIndex}
                         grammar={{
                           pattern: "Latihan kosakata: " + lesson.title,
-                          examples: lesson.examples.map((example: any) => ({
+                          examples: lesson.examples.map((example) => ({
                             kanji: example.kanji,
                             id: example.translation,
                           })),
@@ -782,7 +797,7 @@ export default function Home() {
                 <p className="text-xs leading-relaxed text-[#A3A099]">{babData.level === "N3" ? "Bagian ini menunjukkan cara kosakata baru dipakai dalam konteks kalimat. Contoh susunan ini bukan daftar pola tata bahasa baru N3." : "Perhatikan susunan unsur dan partikel, lalu gunakan pola ini untuk membentuk kalimat baru."}</p>
               </div>
               <div className="grid grid-cols-1 gap-3">
-                {babData.sentencePatterns.map((pattern: any, patternIndex: number) => (
+                {babData.sentencePatterns.map((pattern, patternIndex) => (
                   <div key={patternIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-3">
                     <h5 className="font-bold text-sm md:text-base text-[#D6AD4F]">{pattern.title}</h5>
                     <div className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-3">
@@ -823,7 +838,7 @@ export default function Home() {
                 <h4 className="font-bold text-base text-[#D6AD4F]">Penguatan dari Level Sebelumnya</h4>
                 <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">Pola berikut sudah diperkenalkan di level sebelumnya. Bagian ini hanya mengingatkan dasar yang diperlukan, bukan menambah hitungan pola tata bahasa baru N3.</p>
               </div>
-              {babData.reviewGrammar.map((g: any, i: number) => (
+              {babData.reviewGrammar.map((g, i) => (
                 <div key={i} className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-4 space-y-3">
                   <span className="inline-flex rounded-md bg-[#B8860B]/15 px-2 py-1 text-[10px] font-bold text-[#D6AD4F]">Fondasi {g.sourceLevel || "sebelumnya"}</span>
                   <JapaneseReading html={formatGrammarNotation(g.pattern)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="font-bold text-lg text-[#EAE6DD] font-mincho leading-[2] [&_rt]:text-[0.55em]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" />
@@ -833,7 +848,7 @@ export default function Home() {
                   {g.explanation && <p className="text-sm leading-relaxed text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.explanation) }} />}
                   {Array.isArray(g.examples) && g.examples.length > 0 && (
                     <div className="space-y-2">
-                      {g.examples.map((ex: any, j: number) => (
+                      {g.examples.map((ex, j) => (
                         <div key={j} className="rounded-lg border border-[#33312E]/70 bg-[#1A1917] p-3">
                           <JapaneseReading html={ex.kanji} translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id) }} />} contentClassName="font-mincho text-base leading-[2.4] text-[#EAE6DD] [&_rt]:text-[0.5em]" kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 border-t border-[#33312E]/50 pt-2 text-xs leading-5 text-[#A3A099]" allowIndexFallback />
                         </div>
@@ -854,7 +869,7 @@ export default function Home() {
                 <p className="mt-1"><span className="font-bold text-[#D6AD4F]">Cara menyusun kalimat lengkap:</span> rumus menunjukkan bagian yang langsung menempel pada pola bunpou. Setelah itu, tambahkan topik/subjek, partikel, waktu, tempat, atau objek sesuai fungsi kalimat; urutannya dapat berbeda menurut pola.</p>
                 <p className="mt-1">Contoh: [Topik] は + [Kata Benda] + の + ようだ → 田中さんは学生（がくせい／pelajar） + の + ようだ → 田中さんは学生のようだ。Artinya: “Tanaka sepertinya seorang pelajar.”</p>
               </div>
-              {babData.grammar.map((g: any, i: number) => (
+              {babData.grammar.map((g, i) => (
                 <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-5 shadow-xl">
                   <JapaneseReading html={formatGrammarNotation(g.pattern)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="font-bold text-xl text-[#EAE6DD] font-mincho leading-[2] pt-3 mb-1 [&_rt]:text-[0.55em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
                   {g.n3Focus && (<div className="my-3 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-3 text-sm leading-relaxed text-[#EAE6DD]"><span className="font-bold text-[#D6AD4F]">Fokus N3: </span>{g.n3Focus}</div>)}
@@ -873,7 +888,7 @@ export default function Home() {
                       {Array.isArray(g.compare) && g.compare.length > 0 && (
                         <div className="space-y-2">
                           <p className="font-bold text-[#D6AD4F]">Perbandingan dengan pola mirip</p>
-                          {g.compare.map((item: any, compareIndex: number) => (
+                          {g.compare.map((item, compareIndex) => (
                             <p key={compareIndex}><span className="font-semibold text-[#EAE6DD]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(item.with) }} />: <span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(item.diff) }} /></p>
                           ))}
                         </div>
@@ -889,7 +904,7 @@ export default function Home() {
                     </div>
                   )}
                   <div className="space-y-3 mt-4">
-                    {g.examples && g.examples.map((ex: any, index: number) => (
+                    {g.examples && g.examples.map((ex, index) => (
                       <div key={index} className="bg-[#121110]/50 rounded-lg p-4 text-sm border border-[#33312E]/50">
                         <JapaneseReading
                           html={ex.kanji}
@@ -920,13 +935,25 @@ export default function Home() {
           <div className="pt-8 border-t border-[#33312E] mt-8">
             <div className="flex items-center justify-between">
               {selectedBab > -1 ? (
-                <button onClick={() => { setSelectedBab(selectedBab - 1); window.scrollTo(0, 0); }} className="flex items-center gap-2 px-5 py-3 rounded-xl font-bold transition-all bg-[#1E1D1B] text-[#EAE6DD] border border-[#33312E] hover:bg-[#262523]"><ChevronLeft size={20} /> Sebelumnya</button>
+                <button onClick={() => { selectBab(selectedBab - 1); window.scrollTo(0, 0); }} className="flex items-center gap-2 px-5 py-3 rounded-xl font-bold transition-all bg-[#1E1D1B] text-[#EAE6DD] border border-[#33312E] hover:bg-[#262523]"><ChevronLeft size={20} /> Sebelumnya</button>
               ) : <div></div>}
               <button onClick={() => setShowQuiz(true)} className="flex items-center gap-2 px-6 py-3 rounded-xl font-bold transition-all bg-[#C93438] text-white hover:bg-[#B02A2E] shadow-lg shadow-[#C93438]/20 active:scale-95"><CheckCircle2 size={20} /> Ikuti Kuis untuk Lanjut <ChevronRight size={20} /></button>
             </div>
           </div>
         </div>
-      ) : null}
+      ) : isBabLoading ? (
+        <div className="flex min-h-[40vh] items-center justify-center text-sm text-[#A3A099]">
+          Memuat materi...
+        </div>
+      ) : babLoadError ? (
+        <div className="rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-sm text-red-300">
+          Materi gagal dimuat. Periksa koneksi lalu buka kembali bab ini.
+        </div>
+      ) : (
+        <div className="flex min-h-[40vh] items-center justify-center text-sm text-[#A3A099]">
+          Materi belum tersedia.
+        </div>
+      )}
 
       {showQuiz && babData && (
   <div
