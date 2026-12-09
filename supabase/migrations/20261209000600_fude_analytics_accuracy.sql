@@ -160,50 +160,61 @@ begin
     (((v_now at time zone 'Asia/Jakarta')::date - (v_days - 1))::timestamp)
     at time zone 'Asia/Jakarta';
 
-  with visitor_activity as (
+  with first_seen as (
     select
       s.visitor_id,
-      pg_catalog.min(s.started_at) as first_seen_at,
-      pg_catalog.count(*)::integer as total_sessions,
-      pg_catalog.count(*) filter (
-        where s.started_at >= v_start and s.started_at <= v_now
-      )::integer as period_sessions
+      pg_catalog.min(s.started_at) as first_seen_at
     from public.fude_analytics_sessions s
     group by s.visitor_id
+  ),
+  period_sessions as (
+    select
+      s.session_id,
+      s.visitor_id,
+      pg_catalog.count(p.id)::integer as page_views
+    from public.fude_analytics_sessions s
+    join public.fude_analytics_pageviews p
+      on p.session_id = s.session_id
+    where p.viewed_at >= v_start
+      and p.viewed_at <= v_now
+    group by s.session_id, s.visitor_id
   )
   select pg_catalog.jsonb_build_object(
     'new_visitors', (
       select pg_catalog.count(*)::integer
-      from visitor_activity v
-      where v.period_sessions > 0
-        and v.total_sessions = 1
-        and v.first_seen_at >= v_start
-        and v.first_seen_at <= v_now
+      from first_seen f
+      where f.first_seen_at >= v_start
+        and f.first_seen_at <= v_now
+        and exists (
+          select 1
+          from period_sessions ps
+          where ps.visitor_id = f.visitor_id
+        )
     ),
     'returning_visitors', (
       select pg_catalog.count(*)::integer
-      from visitor_activity v
-      where v.period_sessions > 0
-        and v.total_sessions > 1
+      from first_seen f
+      where f.first_seen_at < v_start
+        and exists (
+          select 1
+          from period_sessions ps
+          where ps.visitor_id = f.visitor_id
+        )
     ),
     'average_pages_per_session', (
-      select coalesce(pg_catalog.round(pg_catalog.avg(s.page_views)::numeric, 1), 0)
-      from public.fude_analytics_sessions s
-      where s.started_at >= v_start
-        and s.started_at <= v_now
+      select coalesce(pg_catalog.round(pg_catalog.avg(ps.page_views)::numeric, 1), 0)
+      from period_sessions ps
     ),
     'sessions_per_visitor', (
       select coalesce(
         pg_catalog.round(
           pg_catalog.count(*)::numeric
-          / nullif(pg_catalog.count(distinct s.visitor_id), 0),
+          / nullif(pg_catalog.count(distinct ps.visitor_id), 0),
           1
         ),
         0
       )
-      from public.fude_analytics_sessions s
-      where s.started_at >= v_start
-        and s.started_at <= v_now
+      from period_sessions ps
     ),
     'active_pages', coalesce(
       (
