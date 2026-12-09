@@ -234,7 +234,11 @@ export default function AnalyticsTracker() {
     let authReady = false;
     let sessionReady = false;
     let pendingAccountSession = false;
-    const pendingQuizEvents: Array<{ category: "bab" | "jlpt"; key: string }> = [];
+    const pendingTrackedEvents: Array<{
+      name: "quiz_completed" | "material_opened" | "material_completed";
+      category: "bab" | "irodori" | "jlpt";
+      key: string;
+    }> = [];
 
     const send = async (event: AnalyticsEvent, path: string) => {
       if (!active || !authReady) return;
@@ -260,8 +264,8 @@ export default function AnalyticsTracker() {
     };
 
     const sendFunnelEvent = async (
-      eventName: "account_session" | "quiz_completed",
-      eventCategory: "bab" | "jlpt" | null = null,
+      eventName: "account_session" | "quiz_completed" | "material_opened" | "material_completed",
+      eventCategory: "bab" | "irodori" | "jlpt" | null = null,
       eventKey: string | null = null
     ) => {
       if (!active || !authReady || !sessionReady) return;
@@ -288,26 +292,41 @@ export default function AnalyticsTracker() {
 
       if (
         !detail ||
-        detail.name !== "quiz_completed" ||
-        (detail.category !== "bab" && detail.category !== "jlpt") ||
         typeof detail.key !== "string" ||
         !/^[a-zA-Z0-9_-]{1,80}$/.test(detail.key)
       ) {
         return;
       }
 
+      const isQuizCompleted =
+        detail.name === "quiz_completed" &&
+        (detail.category === "bab" || detail.category === "jlpt");
+      const isBabOpened =
+        detail.name === "material_opened" &&
+        detail.category === "bab";
+      const isIrodoriCompleted =
+        detail.name === "material_completed" &&
+        detail.category === "irodori";
+
+      if (!isQuizCompleted && !isBabOpened && !isIrodoriCompleted) {
+        return;
+      }
+
+      const trackedEvent = {
+        name: detail.name as "quiz_completed" | "material_opened" | "material_completed",
+        category: detail.category as "bab" | "irodori" | "jlpt",
+        key: detail.key,
+      };
+
       if (!sessionReady) {
-        pendingQuizEvents.push({
-          category: detail.category,
-          key: detail.key,
-        });
+        pendingTrackedEvents.push(trackedEvent);
         return;
       }
 
       void sendFunnelEvent(
-        "quiz_completed",
-        detail.category,
-        detail.key
+        trackedEvent.name,
+        trackedEvent.category,
+        trackedEvent.key
       );
     };
 
@@ -358,10 +377,10 @@ export default function AnalyticsTracker() {
 
         sessionReady = true;
 
-        // Preserve quiz/login events until the pageview row exists in the database.
-        for (const pendingEvent of pendingQuizEvents.splice(0)) {
+        // Preserve learning events until the pageview row exists in the database.
+        for (const pendingEvent of pendingTrackedEvents.splice(0)) {
           await sendFunnelEvent(
-            "quiz_completed",
+            pendingEvent.name,
             pendingEvent.category,
             pendingEvent.key
           );
