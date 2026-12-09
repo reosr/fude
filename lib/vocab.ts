@@ -238,7 +238,7 @@ export function getVocabSourceLabel(item: VocabItem): string {
 // Kata yang sama hanya muncul sekali, tetapi semua sumber belajarnya dipertahankan.
 export async function getUnlockedVocab(
   currentBab: number,
-  options: { practicalCategoryId?: string | null } = {}
+  options: { practicalCategoryId?: string | null; includeLocked?: boolean } = {}
 ): Promise<VocabItem[]> {
   const [allKosakata, allN3Vocab, allIrodoriVocab, allPracticalVocab] = await Promise.all([
     loadKosakata(),
@@ -296,7 +296,7 @@ export async function getUnlockedVocab(
 
   // N3 memakai progres terpisah dari Minna. Bab yang sedang terbuka langsung
   // masuk ke daftar kosakata; bab yang belum terbuka tidak ikut ditampilkan.
-  const unlockedN3Chapter = getN3Progress();
+  const unlockedN3Chapter = options.includeLocked ? Number.POSITIVE_INFINITY : getN3Progress();
   allN3Vocab
     .filter((group) => Number(group.bab) <= unlockedN3Chapter)
     .sort((a, b) => Number(a.bab) - Number(b.bab))
@@ -323,7 +323,7 @@ export async function getUnlockedVocab(
 
   allIrodoriVocab.forEach((lesson) => {
     if (normalizeIrodoriCourseId(lesson.courseId) !== activeCourseKey) return;
-    if (!isIrodoriLessonUnlocked(lesson.courseId, lesson.lessonNumber, [...completedLessons])) return;
+    if (!options.includeLocked && !isIrodoriLessonUnlocked(lesson.courseId, lesson.lessonNumber, [...completedLessons])) return;
 
     lesson.vocab.forEach((vocab) => {
       const source: VocabSource = {
