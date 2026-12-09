@@ -7976,7 +7976,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin ...",
-        "formula": "[Kata Kerja bentuk-ない] + ことはない。<br><ruby><ruby>行かない<rt>いかない</rt></ruby><rt>いかない</rt></ruby>（tidak pergi） → <ruby><ruby>行かない<rt>いかない</rt></ruby>ことはない<rt>いかないことはない</rt></ruby>（bukan berarti tidak pergi; masih mungkin pergi）。",
+        "formula": "[Kata Kerja bentuk-ない] + ことはない。<br><ruby>行かない<rt>いかない</rt></ruby>（tidak pergi） → <ruby>行かないことはない<rt>いかないことはない</rt></ruby>（bukan berarti tidak pergi; masih mungkin pergi）。",
         "meaning": "bukan berarti sama sekali tidak ...; masih mungkin atau masih bersedia ...",
         "explanation": "Pola ini menyangkal pernyataan negatif secara sebagian. Artinya bukan bahwa tindakan itu sama sekali tidak mungkin atau tidak akan dilakukan; tindakan tersebut masih mungkin, dapat dilakukan dalam keadaan tertentu, atau sesekali tetap dilakukan. Contohnya, <ruby>行<rt>い</rt></ruby>かないことはない（いかないことはない／bukan berarti tidak pergi; masih mungkin pergi） dapat berarti 'bukan berarti saya tidak akan pergi', bergantung pada konteks.",
         "nuance": "Sering mengandung nuansa mengakui kemungkinan dengan sedikit keraguan atau batasan; konteks kalimat menentukan terjemahan yang paling alami.",
@@ -7985,7 +7985,7 @@
         "compare": [
           {
             "with": "V bentuk kamus + ことはない",
-            "diff": "<ruby>行かない<rt>いかない</rt></ruby>ことはない = bukan berarti saya tidak pergi. <ruby><ruby>行く<rt>いく</rt></ruby><rt>いく</rt></ruby>（pergi）ことはない = tidak perlu pergi."
+            "diff": "<ruby>行かない<rt>いかない</rt></ruby>ことはない = bukan berarti saya tidak pergi. <ruby>行く<rt>いく</rt></ruby>（pergi）ことはない = tidak perlu pergi."
           }
         ],
         "mistakes": [
@@ -8013,7 +8013,7 @@
       {
         "level": "N3",
         "pattern": "いくら + bentuk ても／でも — sebanyak atau sekeras apa pun ..., tetap ...",
-        "formula": "いくら + [Kata Kerja bentuk-て] + も。<br>いくら + [Kata Sifat-い bentuk-く] + ても。<br>いくら + [Kata Sifat-な／Kata Benda] + でも。<br>Contoh: <ruby>いくら<ruby>忙しくても<rt>いそがしくても</rt></ruby><rt>いそがしくても</rt></ruby>（sesibuk apa pun）、<ruby><ruby>毎朝<rt>まいあさ</rt></ruby><rt>まいあさ</rt></ruby>（setiap pagi）<ruby><ruby>朝ごはん<rt>あさごはん</rt></ruby><rt>あさごはん</rt></ruby>（sarapan）<ruby>を<ruby>食べます<rt>たべます</rt></ruby><rt>たべます</rt></ruby>（makan）。",
+        "formula": "いくら + [Kata Kerja bentuk-て] + も。<br>いくら + [Kata Sifat-い bentuk-く] + ても。<br>いくら + [Kata Sifat-な／Kata Benda] + でも。<br>Contoh: <ruby>いくら忙しくても<rt>いそがしくても</rt></ruby>（sesibuk apa pun）、<ruby>毎朝<rt>まいあさ</rt></ruby>（setiap pagi）<ruby>朝ごはん<rt>あさごはん</rt></ruby>（sarapan）<ruby>を食べます<rt>たべます</rt></ruby>（makan）。",
         "meaning": "betapapun; seberapa banyak/sekeras apa pun ...",
         "explanation": "Pola ini menyatakan bahwa hasil atau keputusan tidak berubah meskipun jumlah, frekuensi, tingkat, atau usaha ditingkatkan. Kata kerja memakai bentuk-て + も; kata sifat-い berubah menjadi ～くても; kata sifat-な dan kata benda memakai ～でも.",
         "nuance": "いくら sering menekankan jumlah atau usaha, sedangkan bagian setelah ても／でも menyatakan hasil yang tetap.",
@@ -8050,7 +8050,7 @@
       {
         "level": "N3",
         "pattern": "たとえ + bentuk ても／でも — sekalipun ...; walaupun seandainya ...",
-        "formula": "たとえ + [Kata Kerja bentuk-て] + も。<br>たとえ + [Kata Sifat-い bentuk-く] + ても。<br>たとえ + [Kata Sifat-な／Kata Benda] + でも。<br>Contoh: <ruby>たとえ<ruby>雨<rt>あめ</rt></ruby><rt>あめ</rt></ruby>（hujan）<ruby>が<ruby><ruby>降っ<rt>ふっ</rt></ruby>ても<rt>ふっても</rt></ruby><rt>ふっても</rt></ruby>（meskipun turun）、<ruby><ruby>出かけます<rt>でかけます</rt></ruby><rt>でかけます</rt></ruby>（pergi keluar）。",
+        "formula": "たとえ + [Kata Kerja bentuk-て] + も。<br>たとえ + [Kata Sifat-い bentuk-く] + ても。<br>たとえ + [Kata Sifat-な／Kata Benda] + でも。<br>Contoh: <ruby>たとえ雨<rt>あめ</rt></ruby>（hujan）<ruby>が降っても<rt>ふっても</rt></ruby>（meskipun turun）、<ruby>出かけます<rt>でかけます</rt></ruby>（pergi keluar）。",
         "meaning": "sekalipun; walaupun seandainya",
         "explanation": "Pola ini menyatakan bahwa hasil, keputusan, atau sikap tidak berubah meskipun kondisi tertentu terjadi. Kata kerja memakai bentuk-て + も; kata sifat-い memakai ～くても; kata sifat-な dan kata benda memakai ～でも. たとえ menegaskan bahwa kondisi tersebut hanya dianggap sebagai kemungkinan atau keadaan ekstrem.",
         "nuance": "たとえ memberi penekanan pada kondisi hipotetis; kalimat utama menyatakan sikap atau hasil yang tetap.",
@@ -8087,7 +8087,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + さえ + bentuk syarat／batang bentuk-ます + さえすれば — asalkan satu syarat terpenuhi",
-        "formula": "[Kata Benda] + さえ + [predikat bentuk-ば／～なら]。<br>[Batang bentuk-ます] + さえ + すれば。<br>Contoh: <ruby><ruby>時間<rt>じかん</rt></ruby><rt>じかん</rt></ruby>（waktu）さえあれば、<ruby><ruby>手伝えます<rt>てつだえます</rt></ruby><rt>てつだえます</rt></ruby>（bisa membantu）。<br><ruby><ruby>毎日<rt>まいにち</rt></ruby><rt>まいにち</rt></ruby>（setiap hari）<ruby><ruby>三十分<rt>さんじゅっぷん</rt></ruby><rt>さんじゅっぷん</rt></ruby>（tiga puluh menit）<ruby><ruby>歩き<rt>あるき</rt></ruby><rt>あるき</rt></ruby>（berjalan）さえすれば、<ruby><ruby>体力<rt>たいりょく</rt></ruby><rt>たいりょく</rt></ruby>（stamina）<ruby>を<ruby>保てます<rt>たもてます</rt></ruby><rt>たもてます</rt></ruby>（dapat menjaga）。",
+        "formula": "[Kata Benda] + さえ + [predikat bentuk-ば／～なら]。<br>[Batang bentuk-ます] + さえ + すれば。<br>Contoh: <ruby>時間<rt>じかん</rt></ruby>（waktu）さえあれば、<ruby>手伝えます<rt>てつだえます</rt></ruby>（bisa membantu）。<br><ruby>毎日<rt>まいにち</rt></ruby>（setiap hari）<ruby>三十分<rt>さんじゅっぷん</rt></ruby>（tiga puluh menit）<ruby>歩き<rt>あるき</rt></ruby>（berjalan）さえすれば、<ruby>体力<rt>たいりょく</rt></ruby>（stamina）<ruby>を保てます<rt>たもてます</rt></ruby>（dapat menjaga）。",
         "meaning": "asalkan ...; jika hanya ... saja sudah cukup",
         "explanation": "Konstruksi ini menyatakan bahwa satu syarat minimum saja sudah cukup untuk mewujudkan hasil. さえ ditempelkan pada unsur yang dianggap paling penting; untuk kata benda, predikat setelahnya memakai bentuk syarat seperti ～ば atau ～なら. Untuk tindakan, bentuk batang ～ます dapat diikuti さえすれば.",
         "nuance": "Sering diterjemahkan 'asalkan ...' atau 'kalau ... saja sudah cukup'. Pada pola kata kerja, perhatikan urutannya: batang bentuk-ます + さえすれば, misalnya <ruby>歩き<rt>あるき</rt></ruby>さえすれば.",
@@ -8124,7 +8124,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-て + こそ — justru setelah/dengan melakukan ..., barulah ...",
-        "formula": "[Kata Kerja bentuk-て] + こそ（justru dengan/setelah melakukan ...）。<br><ruby><ruby>実際<rt>じっさい</rt></ruby><rt>じっさい</rt></ruby>（secara nyata）<ruby>に<ruby><ruby>使っ<rt>つかっ</rt></ruby>て<rt>つかって</rt></ruby><rt>つかって</rt></ruby>（menggunakan）こそ、<ruby>便利<rt>べんり</rt></ruby>さ（べんりさ／kemudahan） が<ruby>分<rt>わ</rt></ruby>かる（わかる／dapat dipahami）。",
+        "formula": "[Kata Kerja bentuk-て] + こそ（justru dengan/setelah melakukan ...）。<br><ruby>実際<rt>じっさい</rt></ruby>（secara nyata）<ruby>に使って<rt>つかって</rt></ruby>（menggunakan）こそ、<ruby>便利<rt>べんり</rt></ruby>さ（べんりさ／kemudahan） が<ruby>分<rt>わ</rt></ruby>かる（わかる／dapat dipahami）。",
         "meaning": "justru dengan/setelah ...; hanya setelah ... barulah ...",
         "explanation": "Pola ini menegaskan bahwa suatu tindakan atau pengalaman merupakan syarat penting untuk memahami atau mencapai sesuatu. Bagian setelah こそ biasanya menjelaskan hasil atau makna yang baru terlihat melalui tindakan tersebut. Bentuk てこそ memberi penekanan kuat pada tindakan yang mendahuluinya.",
         "nuance": "Menekankan pentingnya pengalaman nyata, bukan hanya pengetahuan atau dugaan.",
@@ -8161,11 +8161,11 @@
       {
         "level": "N3",
         "pattern": "Kata Benda／jangka waktu／Kata Kerja bentuk kamus + ごとに — setiap ...; tiap kali ...",
-        "formula": "[Kata Benda／jangka waktu] + ごとに。<br>[Kata Kerja bentuk kamus] + ごとに。<br>Contoh: <ruby><ruby>三<ruby>時間<rt>じかん</rt></ruby><rt>さんじかん</rt></ruby><rt>さんじかん</rt></ruby>（tiga jam）<ruby>ごとに<ruby>機械<rt>きかい</rt></ruby><rt>きかい</rt></ruby>（mesin）<ruby>を<ruby><ruby>点検<rt>てんけん</rt></ruby>する<rt>てんけんする</rt></ruby><rt>てんけんする</rt></ruby>（memeriksa）。<br><ruby><ruby>問題<rt>もんだい</rt></ruby><rt>もんだい</rt></ruby>（masalah）<ruby>が<ruby>起こる<rt>おこる</rt></ruby><rt>おこる</rt></ruby>（muncul）ごとに、<ruby><ruby>原因<rt>げんいん</rt></ruby><rt>げんいん</rt></ruby>（penyebab）<ruby>を<ruby>調べます<rt>しらべます</rt></ruby><rt>しらべます</rt></ruby>（memeriksa）。",
+        "formula": "[Kata Benda／jangka waktu] + ごとに。<br>[Kata Kerja bentuk kamus] + ごとに。<br>Contoh: <ruby>三時間<rt>さんじかん</rt></ruby>（tiga jam）<ruby>ごとに機械<rt>きかい</rt></ruby>（mesin）<ruby>を点検する<rt>てんけんする</rt></ruby>（memeriksa）。<br><ruby>問題<rt>もんだい</rt></ruby>（masalah）<ruby>が起こる<rt>おこる</rt></ruby>（muncul）ごとに、<ruby>原因<rt>げんいん</rt></ruby>（penyebab）<ruby>を調べます<rt>しらべます</rt></ruby>（memeriksa）。",
         "meaning": "setiap; tiap kali; pada setiap interval",
         "explanation": "ごとに digunakan untuk menyatakan bahwa sesuatu terjadi berulang pada setiap unit, interval, atau setiap kali suatu kejadian berlangsung. Pola ini dapat mengikuti kata benda, jangka waktu, maupun kata kerja bentuk kamus.",
         "nuance": "Menekankan pengulangan yang berlaku untuk setiap unit secara teratur.",
-        "memo": "Contoh: <ruby><ruby>一週間<rt>いっしゅうかん</rt></ruby><rt>いっしゅうかん</rt></ruby>（satu minggu）ごとに (setiap satu minggu), <ruby>人<rt>ひと</rt></ruby>ごとに (setiap orang), <ruby><ruby>試験<rt>しけん</rt></ruby><rt>しけん</rt></ruby>（ujian）ごとに (setiap ujian).",
+        "memo": "Contoh: <ruby>一週間<rt>いっしゅうかん</rt></ruby>（satu minggu）ごとに (setiap satu minggu), <ruby>人<rt>ひと</rt></ruby>ごとに (setiap orang), <ruby>試験<rt>しけん</rt></ruby>（ujian）ごとに (setiap ujian).",
         "register": "Netral.",
         "compare": [
           {
@@ -8198,20 +8198,20 @@
       {
         "level": "N3",
         "pattern": "Kata Benda／batang bentuk-ます + <ruby>気味<rt>ぎみ</rt></ruby> — agak ...; sedikit menunjukkan kecenderungan/gejala ...",
-        "formula": "[Kata Benda／batang bentuk-ます] + <ruby><ruby>気味<rt>ぎみ</rt></ruby><rt>ぎみ</rt></ruby>（agak; sedikit menunjukkan gejala）。<br><ruby><ruby>風邪<rt>かぜ</rt></ruby><rt>かぜ</rt></ruby>（masuk angin）<ruby><ruby>気味<rt>ぎみ</rt></ruby><rt>ぎみ</rt></ruby>（agak menunjukkan gejala）／<ruby><ruby>遅れ<rt>おくれ</rt></ruby><rt>おくれ</rt></ruby>（keterlambatan）<ruby><ruby>気味<rt>ぎみ</rt></ruby><rt>ぎみ</rt></ruby>（agak terlambat）。",
+        "formula": "[Kata Benda／batang bentuk-ます] + <ruby>気味<rt>ぎみ</rt></ruby>（agak; sedikit menunjukkan gejala）。<br><ruby>風邪<rt>かぜ</rt></ruby>（masuk angin）<ruby>気味<rt>ぎみ</rt></ruby>（agak menunjukkan gejala）／<ruby>遅れ<rt>おくれ</rt></ruby>（keterlambatan）<ruby>気味<rt>ぎみ</rt></ruby>（agak terlambat）。",
         "meaning": "agak; sedikit menunjukkan kecenderungan atau gejala",
-        "explanation": "<ruby><ruby>気味<rt>ぎみ</rt></ruby><rt>ぎみ</rt></ruby>（agak; sedikit menunjukkan gejala） ditempelkan pada kata benda atau batang bentuk-ます untuk menyatakan keadaan atau kecenderungan yang muncul dalam kadar ringan. Biasanya menggambarkan keadaan yang kurang diinginkan, seperti mulai lelah, agak terlambat, atau sedikit kurang sehat.",
+        "explanation": "<ruby>気味<rt>ぎみ</rt></ruby>（agak; sedikit menunjukkan gejala） ditempelkan pada kata benda atau batang bentuk-ます untuk menyatakan keadaan atau kecenderungan yang muncul dalam kadar ringan. Biasanya menggambarkan keadaan yang kurang diinginkan, seperti mulai lelah, agak terlambat, atau sedikit kurang sehat.",
         "nuance": "Menunjukkan gejala atau kecenderungan ringan yang sering bersifat sementara. Berbeda dari ～がち yang lebih menyoroti kecenderungan atau frekuensi suatu hal terjadi; ～<ruby>気味<rt>ぎみ</rt></ruby> lebih menggambarkan keadaan yang sedang terasa.",
-        "memo": "Contoh umum: <ruby><ruby>風邪<rt>かぜ</rt></ruby><rt>かぜ</rt></ruby>（flu）<ruby><ruby>気味<rt>ぎみ</rt></ruby><rt>ぎみ</rt></ruby>（rasa; kecenderungan sedikit） (agak flu), <ruby><ruby>疲れ<rt>つかれ</rt></ruby><rt>つかれ</rt></ruby>（kelelahan; rasa letih）<ruby>気味<rt>ぎみ</rt></ruby> (agak lelah), <ruby>遅れ<rt>おくれ</rt></ruby><ruby>気味<rt>ぎみ</rt></ruby> (sedikit terlambat).",
+        "memo": "Contoh umum: <ruby>風邪<rt>かぜ</rt></ruby>（flu）<ruby>気味<rt>ぎみ</rt></ruby>（rasa; kecenderungan sedikit） (agak flu), <ruby>疲れ<rt>つかれ</rt></ruby>（kelelahan; rasa letih）<ruby>気味<rt>ぎみ</rt></ruby> (agak lelah), <ruby>遅れ<rt>おくれ</rt></ruby><ruby>気味<rt>ぎみ</rt></ruby> (sedikit terlambat).",
         "register": "Netral; sering digunakan dalam laporan dan percakapan.",
         "compare": [
           {
             "with": "～がち",
-            "diff": "<ruby><ruby>気味<rt>ぎみ</rt></ruby><rt>ぎみ</rt></ruby>（rasa; kecenderungan sedikit） menyatakan keadaan yang tampak agak demikian saat ini. がち menyatakan kecenderungan sesuatu sering terjadi."
+            "diff": "<ruby>気味<rt>ぎみ</rt></ruby>（rasa; kecenderungan sedikit） menyatakan keadaan yang tampak agak demikian saat ini. がち menyatakan kecenderungan sesuatu sering terjadi."
           }
         ],
         "mistakes": [
-          "Tidak semua kata benda cocok ditambah <ruby><ruby>気味<rt>ぎみ</rt></ruby><rt>ぎみ</rt></ruby>（rasa; kecenderungan sedikit）; biasanya dipakai untuk keadaan atau gejala yang dapat dirasakan."
+          "Tidak semua kata benda cocok ditambah <ruby>気味<rt>ぎみ</rt></ruby>（rasa; kecenderungan sedikit）; biasanya dipakai untuk keadaan atau gejala yang dapat dirasakan."
         ],
         "examples": [
           {
@@ -8235,7 +8235,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + だらけ — penuh dengan ...; dipenuhi ...",
-        "formula": "[Kata Benda] + だらけ。<br>ほこりだらけ（ほこりだらけ／penuh debu）／<ruby><ruby>間違い<rt>まちがい</rt></ruby><rt>まちがい</rt></ruby>（kesalahan）だらけ（penuh kesalahan）／<ruby><ruby>泥<rt>どろ</rt></ruby><rt>どろ</rt></ruby>（lumpur）だらけ（berlumuran lumpur）。",
+        "formula": "[Kata Benda] + だらけ。<br>ほこりだらけ（ほこりだらけ／penuh debu）／<ruby>間違い<rt>まちがい</rt></ruby>（kesalahan）だらけ（penuh kesalahan）／<ruby>泥<rt>どろ</rt></ruby>（lumpur）だらけ（berlumuran lumpur）。",
         "meaning": "penuh dengan; dipenuhi oleh banyak ...",
         "explanation": "だらけ menyatakan bahwa sesuatu dipenuhi atau tertutup oleh hal tertentu. Sering digunakan untuk sesuatu yang dianggap tidak diinginkan, seperti debu, lumpur, kesalahan, atau luka.",
         "nuance": "Biasanya bernada negatif atau menunjukkan keadaan yang berantakan/tidak ideal.",
@@ -8272,16 +8272,16 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + <ruby>向き<rt>むき</rt></ruby> — cocok untuk ...; sesuai bagi ...",
-        "formula": "[Sasaran／kelompok] + <ruby><ruby>向き<rt>むき</rt></ruby><rt>むき</rt></ruby>（cocok untuk; sesuai bagi） + の + Kata Benda。<br><ruby><ruby>初心者<rt>しょしんしゃ</rt></ruby><rt>しょしんしゃ</rt></ruby>（pemula）<ruby><ruby>向き<rt>むき</rt></ruby><rt>むき</rt></ruby>（cocok untuk pemula）<ruby>の<ruby>本<rt>ほん</rt></ruby><rt>ほん</rt></ruby>（buku）。",
+        "formula": "[Sasaran／kelompok] + <ruby>向き<rt>むき</rt></ruby>（cocok untuk; sesuai bagi） + の + Kata Benda。<br><ruby>初心者<rt>しょしんしゃ</rt></ruby>（pemula）<ruby>向き<rt>むき</rt></ruby>（cocok untuk pemula）<ruby>の本<rt>ほん</rt></ruby>（buku）。",
         "meaning": "cocok untuk; sesuai bagi karakteristik atau kebutuhan ...",
-        "explanation": "<ruby><ruby>向き<rt>むき</rt></ruby><rt>むき</rt></ruby>（cocok untuk; sesuai bagi） digunakan untuk menyatakan bahwa sesuatu memang sesuai bagi kelompok atau kebutuhan tertentu berdasarkan sifat, tingkat kesulitan, atau karakteristiknya. Fokusnya pada kecocokan nyata, bukan pada siapa yang sejak awal menjadi sasaran pembuatnya.",
+        "explanation": "<ruby>向き<rt>むき</rt></ruby>（cocok untuk; sesuai bagi） digunakan untuk menyatakan bahwa sesuatu memang sesuai bagi kelompok atau kebutuhan tertentu berdasarkan sifat, tingkat kesulitan, atau karakteristiknya. Fokusnya pada kecocokan nyata, bukan pada siapa yang sejak awal menjadi sasaran pembuatnya.",
         "nuance": "Menilai bahwa sesuatu memang cocok untuk kelompok tersebut. Bandingkan dengan <ruby>～<ruby>向け<rt>むけ</rt></ruby><rt>むけ</rt></ruby>（ditujukan khusus untuk）, yang lebih menekankan sasaran atau tujuan pembuat.",
-        "memo": "Contoh: <ruby><ruby>子ども<rt>こども</rt></ruby><ruby>向き<rt>むき</rt></ruby><rt>むき</rt></ruby>（arah; posisi menghadap） (cocok untuk anak-anak), <ruby><ruby>初心者<rt>しょしんしゃ</rt></ruby><rt>しょしんしゃ</rt></ruby>（pemula）<ruby>向き<rt>むき</rt></ruby> (cocok untuk pemula).",
+        "memo": "Contoh: <ruby>子ども向き<rt>むき</rt></ruby>（arah; posisi menghadap） (cocok untuk anak-anak), <ruby>初心者<rt>しょしんしゃ</rt></ruby>（pemula）<ruby>向き<rt>むき</rt></ruby> (cocok untuk pemula).",
         "register": "Netral.",
         "compare": [
           {
             "with": "～<ruby>向け<rt>むけ</rt></ruby>",
-            "diff": "<ruby><ruby>向き<rt>むき</rt></ruby><rt>むき</rt></ruby>（arah; posisi menghadap） = cocok/sesuai untuk. <ruby>向け<rt>むけ</rt></ruby> = dibuat, ditujukan, atau diarahkan untuk sasaran tertentu."
+            "diff": "<ruby>向き<rt>むき</rt></ruby>（arah; posisi menghadap） = cocok/sesuai untuk. <ruby>向け<rt>むけ</rt></ruby> = dibuat, ditujukan, atau diarahkan untuk sasaran tertentu."
           }
         ],
         "mistakes": [
@@ -8309,16 +8309,16 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + <ruby>向け<rt>むけ</rt></ruby> — ditujukan untuk ...; dibuat bagi ...",
-        "formula": "[Sasaran] + <ruby><ruby>向け<rt>むけ</rt></ruby><rt>むけ</rt></ruby>（ditujukan khusus untuk） + の + Kata Benda。<br><ruby><ruby>外国<ruby>人<rt>ひと</rt></ruby><rt>がいこくじん</rt></ruby><rt>がいこくじん</rt></ruby>（orang asing）<ruby><ruby>向け<rt>むけ</rt></ruby><rt>むけ</rt></ruby>（ditujukan khusus untuk）<ruby>の<ruby>案内<rt>あんない</rt></ruby><rt>あんない</rt></ruby>（panduan informasi）。",
+        "formula": "[Sasaran] + <ruby>向け<rt>むけ</rt></ruby>（ditujukan khusus untuk） + の + Kata Benda。<br><ruby>外国人<rt>がいこくじん</rt></ruby>（orang asing）<ruby>向け<rt>むけ</rt></ruby>（ditujukan khusus untuk）<ruby>の案内<rt>あんない</rt></ruby>（panduan informasi）。",
         "meaning": "ditujukan untuk; dirancang atau disiapkan bagi ...",
-        "explanation": "<ruby><ruby>向け<rt>むけ</rt></ruby><rt>むけ</rt></ruby>（ditujukan khusus untuk） digunakan ketika produk, layanan, informasi, atau kegiatan disiapkan bagi kelompok sasaran tertentu. Fokusnya adalah tujuan atau sasaran pembuat/penyelenggara, bukan penilaian bahwa sesuatu pasti cocok bagi setiap anggota kelompok itu.",
+        "explanation": "<ruby>向け<rt>むけ</rt></ruby>（ditujukan khusus untuk） digunakan ketika produk, layanan, informasi, atau kegiatan disiapkan bagi kelompok sasaran tertentu. Fokusnya adalah tujuan atau sasaran pembuat/penyelenggara, bukan penilaian bahwa sesuatu pasti cocok bagi setiap anggota kelompok itu.",
         "nuance": "Menekankan siapa yang menjadi sasaran. Bandingkan dengan <ruby>～<ruby>向き<rt>むき</rt></ruby><rt>むき</rt></ruby>（cocok untuk）, yang menekankan kesesuaian berdasarkan karakteristik atau tingkat kebutuhan.",
-        "memo": "Contoh: <ruby><ruby>学生<rt>がくせい</rt></ruby><rt>がくせい</rt></ruby>（pelajar; mahasiswa）<ruby>向け<rt>むけ</rt></ruby>のサービス (layanan untuk pelajar), <ruby><ruby>海外<rt>かいがい</rt></ruby><rt>かいがい</rt></ruby>（luar negeri）<ruby><ruby>向け<rt>むけ</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby><rt>しょうひん</rt></ruby>（barang dagangan; produk） (produk untuk pasar luar negeri).",
+        "memo": "Contoh: <ruby>学生<rt>がくせい</rt></ruby>（pelajar; mahasiswa）<ruby>向け<rt>むけ</rt></ruby>のサービス (layanan untuk pelajar), <ruby>海外<rt>かいがい</rt></ruby>（luar negeri）<ruby>向けの商品<rt>しょうひん</rt></ruby>（barang dagangan; produk） (produk untuk pasar luar negeri).",
         "register": "Netral sampai formal.",
         "compare": [
           {
             "with": "<ruby>～<ruby>向き<rt>むき</rt></ruby><rt>むき</rt></ruby>（arah; posisi menghadap）",
-            "diff": "<ruby>向け<rt>むけ</rt></ruby> menandai target yang dituju. <ruby><ruby>向き<rt>むき</rt></ruby><rt>むき</rt></ruby>（arah; posisi menghadap） menilai sesuatu cocok untuk kelompok tersebut."
+            "diff": "<ruby>向け<rt>むけ</rt></ruby> menandai target yang dituju. <ruby>向き<rt>むき</rt></ruby>（arah; posisi menghadap） menilai sesuatu cocok untuk kelompok tersebut."
           }
         ],
         "mistakes": [
@@ -8346,11 +8346,11 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + に<ruby>代わって<rt>かわって</rt></ruby>／に<ruby>代わり<rt>かわり</rt></ruby> — menggantikan ...; mewakili ...",
-        "formula": "[Kata Benda] + <ruby>に<ruby>代わって<rt>かわって</rt></ruby><rt>にかわって</rt></ruby>（menggantikan atau mewakili）／<ruby>に<ruby>代わり<rt>かわり</rt></ruby><rt>にかわり</rt></ruby>（sebagai pengganti） + Kalimat。<br><ruby><ruby>部長<rt>ぶちょう</rt></ruby><rt>ぶちょう</rt></ruby>（kepala bagian）に<ruby>代わって<rt>かわって</rt></ruby>、<ruby><ruby>私<rt>わたし</rt></ruby><rt>わたし</rt></ruby>（saya）<ruby>が<ruby>説明<rt>せつめい</rt></ruby>します<rt>せつめいします</rt></ruby>（menjelaskan）。",
+        "formula": "[Kata Benda] + <ruby>に代わって<rt>にかわって</rt></ruby>（menggantikan atau mewakili）／<ruby>に代わり<rt>にかわり</rt></ruby>（sebagai pengganti） + Kalimat。<br><ruby>部長<rt>ぶちょう</rt></ruby>（kepala bagian）に<ruby>代わって<rt>かわって</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>（saya）<ruby>が説明します<rt>せつめいします</rt></ruby>（menjelaskan）。",
         "meaning": "sebagai pengganti; mewakili; menggantikan peran ...",
         "explanation": "Pola ini digunakan ketika seseorang atau sesuatu mengambil alih peran, tugas, atau posisi pihak lain. Dapat juga digunakan untuk menyatakan bahwa sesuatu yang baru menggantikan sesuatu yang lama.",
         "nuance": "Menunjukkan bahwa seseorang atau sesuatu mengambil alih tugas/peran pihak lain. Dapat bermakna 'mewakili' atau 'menggantikan', sesuai konteks.",
-        "memo": "Contoh: <ruby>父<rt>ちち</rt></ruby>に<ruby>代わって<rt>かわって</rt></ruby> (mewakili ayah), <ruby><ruby>電話<rt>でんわ</rt></ruby><rt>でんわ</rt></ruby>（telepon）<ruby>に代わる<ruby>手段<rt>しゅだん</rt></ruby><rt>しゅだん</rt></ruby>（cara; sarana） (sarana pengganti telepon).",
+        "memo": "Contoh: <ruby>父<rt>ちち</rt></ruby>に<ruby>代わって<rt>かわって</rt></ruby> (mewakili ayah), <ruby>電話<rt>でんわ</rt></ruby>（telepon）<ruby>に代わる手段<rt>しゅだん</rt></ruby>（cara; sarana） (sarana pengganti telepon).",
         "register": "Netral sampai formal.",
         "compare": [
           {
@@ -8383,7 +8383,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + から + Kata Benda + にかけて — dari ... sampai sekitar ...",
-        "formula": "[Awal rentang] + から + [Akhir rentang] + にかけて（membentang dari ... hingga sekitar ...）。<br><ruby><ruby>夕方<rt>ゆうがた</rt></ruby><rt>ゆうがた</rt></ruby>（sore hari）<ruby>から<ruby>夜<rt>よる</rt></ruby><rt>よる</rt></ruby>（malam）にかけて、<ruby><ruby>雨<rt>あめ</rt></ruby><rt>あめ</rt></ruby>（hujan）<ruby>が<ruby>降る<rt>ふる</rt></ruby><rt>ふる</rt></ruby>（turun）でしょう。",
+        "formula": "[Awal rentang] + から + [Akhir rentang] + にかけて（membentang dari ... hingga sekitar ...）。<br><ruby>夕方<rt>ゆうがた</rt></ruby>（sore hari）<ruby>から夜<rt>よる</rt></ruby>（malam）にかけて、<ruby>雨<rt>あめ</rt></ruby>（hujan）<ruby>が降る<rt>ふる</rt></ruby>（turun）でしょう。",
         "meaning": "dari ... sampai ...; sepanjang rentang waktu atau wilayah",
         "explanation": "Pola ini menunjukkan rentang waktu atau wilayah yang cakupannya kira-kira dari titik awal hingga titik akhir. Batasnya sering tidak setegas ～から～まで.",
         "nuance": "Menekankan rentang atau area, bukan batas awal dan akhir yang sangat pasti.",
@@ -8420,7 +8420,7 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama",
-        "formula": "[Contoh utama] + をはじめ + kelompok。<br>[Contoh utama] + をはじめとする + Kata Benda kelompok。<br>Contoh: <ruby><ruby>東京<rt>とうきょう</rt></ruby><rt>とうきょう</rt></ruby>（Tokyo）をはじめ、<ruby><ruby>多く<rt>おおく</rt></ruby><rt>おおく</rt></ruby>（banyak）<ruby>の<ruby>町<rt>まち</rt></ruby><rt>まち</rt></ruby>（kota）<ruby>で<ruby><ruby>外国<ruby>人<rt>ひと</rt></ruby><rt>がいこくじん</rt></ruby><ruby>観光客<rt>かんこうきゃく</rt></ruby><rt>がいこくじんかんこうきゃく</rt></ruby><rt>がいこくじんかんこうきゃく</rt></ruby>（wisatawan asing）<ruby>が<ruby>増えています<rt>ふえています</rt></ruby><rt>ふえています</rt></ruby>（bertambah）。",
+        "formula": "[Contoh utama] + をはじめ + kelompok。<br>[Contoh utama] + をはじめとする + Kata Benda kelompok。<br>Contoh: <ruby>東京<rt>とうきょう</rt></ruby>（Tokyo）をはじめ、<ruby>多く<rt>おおく</rt></ruby>（banyak）<ruby>の町<rt>まち</rt></ruby>（kota）<ruby>で外国人観光客<rt>がいこくじんかんこうきゃく</rt></ruby>（wisatawan asing）<ruby>が増えています<rt>ふえています</rt></ruby>（bertambah）。",
         "meaning": "dimulai dari; dengan ... sebagai contoh utama; termasuk ...",
         "explanation": "Pola ini memperkenalkan satu contoh utama, lalu menunjukkan bahwa masih ada banyak contoh lain dalam kelompok yang sama. Contoh yang disebut biasanya terkenal, penting, atau mewakili kelompok tersebut.",
         "nuance": "Tidak hanya membicarakan satu contoh; ada kelompok yang lebih luas setelahnya.",
@@ -8457,7 +8457,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat／Kata Benda + というのは — yang dimaksud ... adalah ...",
-        "formula": "[Kata Benda／Kalimat bentuk biasa] + というのは、penjelasan／definisi。<br><ruby>「<ruby>敬語<rt>けいご</rt></ruby><rt>けいご</rt></ruby>（bahasa hormat）」というのは、<ruby><ruby>相手<rt>あいて</rt></ruby><rt>あいて</rt></ruby>（lawan bicara）<ruby>に<ruby>敬意<rt>けいい</rt></ruby><rt>けいい</rt></ruby>（rasa hormat）<ruby>を<ruby>示す<rt>しめす</rt></ruby><rt>しめす</rt></ruby>（menunjukkan）<ruby><ruby>言葉<rt>ことば</rt></ruby><rt>ことば</rt></ruby>（ungkapan）です。",
+        "formula": "[Kata Benda／Kalimat bentuk biasa] + というのは、penjelasan／definisi。<br><ruby>「敬語<rt>けいご</rt></ruby>（bahasa hormat）」というのは、<ruby>相手<rt>あいて</rt></ruby>（lawan bicara）<ruby>に敬意<rt>けいい</rt></ruby>（rasa hormat）<ruby>を示す<rt>しめす</rt></ruby>（menunjukkan）<ruby>言葉<rt>ことば</rt></ruby>（ungkapan）です。",
         "meaning": "yang dimaksud ... adalah ...; ... itu berarti ...; mengenai fakta bahwa ...",
         "explanation": "というのは digunakan untuk memperkenalkan istilah atau hal yang akan dijelaskan. Pola ini sering muncul ketika pembicara memberi definisi, menerangkan maksud sebuah kata, atau mengangkat suatu fakta sebagai topik pembicaraan. Untuk memberi definisi, sering diikuti ～ことだ／～ものだ. Jika didahului kalimat lengkap, pola ini dapat memperkenalkan fakta yang kemudian ditanggapi.",
         "nuance": "Mengundang penjelasan atau definisi tentang istilah maupun suatu keadaan.",
@@ -8499,7 +8499,7 @@
       {
         "level": "N3",
         "pattern": "ところが — tetapi ternyata ...; namun kenyataannya ...",
-        "formula": "[Pernyataan／harapan／perkiraan]。ところが（namun ternyata）、[hasil yang berlawanan]。<br><ruby><ruby>簡単<rt>かんたん</rt></ruby><rt>かんたん</rt></ruby>（mudah）<ruby>だと<ruby>思った<rt>おもった</rt></ruby><rt>おもった</rt></ruby>（mengira）。ところが、<ruby><ruby>答え<rt>こたえ</rt></ruby><rt>こたえ</rt></ruby>（jawaban）<ruby>を<ruby>見つける<rt>みつける</rt></ruby><rt>みつける</rt></ruby>（menemukan）<ruby>のに<ruby>時間<rt>じかん</rt></ruby><rt>じかん</rt></ruby>（waktu）がかかった（かかった／memerlukan）。",
+        "formula": "[Pernyataan／harapan／perkiraan]。ところが（namun ternyata）、[hasil yang berlawanan]。<br><ruby>簡単<rt>かんたん</rt></ruby>（mudah）<ruby>だと思った<rt>おもった</rt></ruby>（mengira）。ところが、<ruby>答え<rt>こたえ</rt></ruby>（jawaban）<ruby>を見つける<rt>みつける</rt></ruby>（menemukan）<ruby>のに時間<rt>じかん</rt></ruby>（waktu）がかかった（かかった／memerlukan）。",
         "meaning": "tetapi ternyata; namun kenyataannya; di luar dugaan",
         "explanation": "ところが adalah kata penghubung yang memperkenalkan hasil atau keadaan yang berbeda dari perkiraan, harapan, atau informasi sebelumnya. Biasanya mengandung unsur kejutan atau pertentangan yang cukup kuat.",
         "nuance": "Bukan sekadar kontras biasa; hasil setelah ところが sering tidak sesuai dugaan.",
@@ -8536,7 +8536,7 @@
       {
         "level": "N3",
         "pattern": "なぜなら + Alasan + からだ — alasannya adalah karena ...",
-        "formula": "[Pernyataan atau kesimpulan]。なぜなら（alasannya adalah）、[alasan] + からだ／からです。<br><ruby>この<ruby>町<rt>まち</rt></ruby><rt>このまち</rt></ruby>（kota ini）<ruby>が<ruby>好き<rt>すき</rt></ruby>です<rt>すきです</rt></ruby>（saya suka）。なぜなら、<ruby><ruby>静か<rt>しずか</rt></ruby><rt>しずか</rt></ruby>（tenang）<ruby>で<ruby>住みやすい<rt>すみやすい</rt></ruby><rt>すみやすい</rt></ruby>（nyaman untuk ditinggali）からです。",
+        "formula": "[Pernyataan atau kesimpulan]。なぜなら（alasannya adalah）、[alasan] + からだ／からです。<br><ruby>この町<rt>このまち</rt></ruby>（kota ini）<ruby>が好きです<rt>すきです</rt></ruby>（saya suka）。なぜなら、<ruby>静か<rt>しずか</rt></ruby>（tenang）<ruby>で住みやすい<rt>すみやすい</rt></ruby>（nyaman untuk ditinggali）からです。",
         "meaning": "alasannya karena; sebabnya adalah ...",
         "explanation": "なぜなら digunakan untuk memperkenalkan alasan yang menjelaskan pernyataan sebelumnya. Biasanya diikuti klausa yang diakhiri からだ atau からです.",
         "nuance": "Cocok untuk menjelaskan pendapat, keputusan, atau alasan secara runtut.",
@@ -8573,20 +8573,20 @@
       {
         "level": "N3",
         "pattern": "Kata Benda + の／Kata Kerja bentuk kamus／bentuk-ている + <ruby>途中<rt>とちゅう</rt></ruby>で — di tengah ...; sebelum selesai ...",
-        "formula": "[Kata Benda] + の + <ruby><ruby>途中<rt>とちゅう</rt></ruby>で<rt>とちゅうで</rt></ruby>（di tengah ...）。<br>[Kata Kerja bentuk kamus／bentuk-ている] + <ruby>途中<rt>とちゅう</rt></ruby>で。<br><ruby><ruby>学校<rt>がっこう</rt></ruby><rt>がっこう</rt></ruby>（sekolah）<ruby>へ<ruby>行く<rt>いく</rt></ruby><rt>いく</rt></ruby>（pergi）<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby><ruby>友達<rt>ともだち</rt></ruby><rt>ともだち</rt></ruby>（teman）<ruby>に<ruby>会いました<rt>あいました</rt></ruby><rt>あいました</rt></ruby>（bertemu）。",
+        "formula": "[Kata Benda] + の + <ruby>途中で<rt>とちゅうで</rt></ruby>（di tengah ...）。<br>[Kata Kerja bentuk kamus／bentuk-ている] + <ruby>途中<rt>とちゅう</rt></ruby>で。<br><ruby>学校<rt>がっこう</rt></ruby>（sekolah）<ruby>へ行く<rt>いく</rt></ruby>（pergi）<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>友達<rt>ともだち</rt></ruby>（teman）<ruby>に会いました<rt>あいました</rt></ruby>（bertemu）。",
         "meaning": "di tengah perjalanan/proses; ketika ... belum selesai",
-        "explanation": "<ruby><ruby>途中<rt>とちゅう</rt></ruby>で<rt>とちゅうで</rt></ruby>（di tengah jalan） menunjukkan bahwa sesuatu terjadi ketika suatu perjalanan, pekerjaan, kegiatan, atau proses masih berlangsung dan belum mencapai akhir.",
+        "explanation": "<ruby>途中で<rt>とちゅうで</rt></ruby>（di tengah jalan） menunjukkan bahwa sesuatu terjadi ketika suatu perjalanan, pekerjaan, kegiatan, atau proses masih berlangsung dan belum mencapai akhir.",
         "nuance": "Menekankan bahwa kejadian berlangsung di tengah proses, bukan setelah selesai.",
-        "memo": "Bentuk: <ruby><ruby>駅<rt>えき</rt></ruby>へ<ruby>行く<rt>いく</rt></ruby><rt>いく</rt></ruby>（pergi）<ruby><ruby>途中<rt>とちゅう</rt></ruby>で<rt>とちゅうで</rt></ruby>（di tengah jalan） (di tengah perjalanan ke stasiun), <ruby><ruby>会議<rt>かいぎ</rt></ruby><rt>かいぎ</rt></ruby>（rapat）<ruby>の<ruby>途中<rt>とちゅう</rt></ruby><rt>とちゅう</rt></ruby>（pertengahan; di tengah proses）で (di tengah rapat).",
+        "memo": "Bentuk: <ruby>駅へ行く<rt>いく</rt></ruby>（pergi）<ruby>途中で<rt>とちゅうで</rt></ruby>（di tengah jalan） (di tengah perjalanan ke stasiun), <ruby>会議<rt>かいぎ</rt></ruby>（rapat）<ruby>の途中<rt>とちゅう</rt></ruby>（pertengahan; di tengah proses）で (di tengah rapat).",
         "register": "Netral.",
         "compare": [
           {
             "with": "<ruby>～<ruby>最中<rt>さいちゅう</rt></ruby><rt>さいちゅう</rt></ruby>（tengah-tengah suatu kegiatan）に",
-            "diff": "<ruby><ruby>最中<rt>さいちゅう</rt></ruby><rt>さいちゅう</rt></ruby>（tengah-tengah suatu kegiatan）に menyoroti saat kegiatan sedang berlangsung tepat pada waktunya. <ruby><ruby>途中<rt>とちゅう</rt></ruby>で<rt>とちゅうで</rt></ruby>（di tengah jalan） menyoroti titik di tengah perjalanan atau proses."
+            "diff": "<ruby>最中<rt>さいちゅう</rt></ruby>（tengah-tengah suatu kegiatan）に menyoroti saat kegiatan sedang berlangsung tepat pada waktunya. <ruby>途中で<rt>とちゅうで</rt></ruby>（di tengah jalan） menyoroti titik di tengah perjalanan atau proses."
           }
         ],
         "mistakes": [
-          "Untuk kata benda, gunakan の: <ruby><ruby>会議<rt>かいぎ</rt></ruby><rt>かいぎ</rt></ruby>（rapat）<ruby>の<ruby>途中<rt>とちゅう</rt></ruby>で<rt>とちゅうで</rt></ruby>（di tengah jalan）. Untuk kata kerja, gunakan bentuk kamus."
+          "Untuk kata benda, gunakan の: <ruby>会議<rt>かいぎ</rt></ruby>（rapat）<ruby>の途中で<rt>とちゅうで</rt></ruby>（di tengah jalan）. Untuk kata kerja, gunakan bentuk kamus."
         ],
         "examples": [
           {
@@ -8648,7 +8648,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk biasa + ことにしている — menjadikan ... sebagai aturan atau kebiasaan pribadi",
-        "formula": "[Kata Kerja bentuk kamus] + ことにしている。<br>[Kata Kerja bentuk-ない] + ことにしている。<br>Contoh: <ruby>毎朝<rt>まいあさ</rt></ruby><ruby>走る<rt>はしる</rt></ruby>ことにしている／<ruby><ruby>夜<rt>よる</rt></ruby><ruby>遅く<rt>おそく</rt></ruby><rt>よるおそく</rt></ruby>まで<ruby>働かない<rt>はたらかない</rt></ruby>ことにしている。",
+        "formula": "[Kata Kerja bentuk kamus] + ことにしている。<br>[Kata Kerja bentuk-ない] + ことにしている。<br>Contoh: <ruby>毎朝<rt>まいあさ</rt></ruby><ruby>走る<rt>はしる</rt></ruby>ことにしている／<ruby>夜遅く<rt>よるおそく</rt></ruby>まで<ruby>働かない<rt>はたらかない</rt></ruby>ことにしている。",
         "meaning": "menetapkan suatu tindakan sebagai aturan atau kebiasaan pribadi yang terus dijalankan",
         "explanation": "～ことにしている digunakan untuk menyatakan keputusan yang dibuat sendiri dan kemudian dipertahankan sebagai aturan atau kebiasaan pribadi. Pola ini menekankan bahwa pembicara telah menetapkan pilihan tersebut untuk dirinya sendiri, bukan hanya sedang berusaha melakukannya. Bentuk negatif menyatakan aturan untuk tidak melakukan sesuatu. Bedakan dari ～ようにしている yang lebih menekankan usaha sadar untuk membiasakan diri melakukan sesuatu.",
         "nuance": "Menekankan keputusan pribadi yang sudah menjadi ketetapan atau aturan rutin.",
