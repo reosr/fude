@@ -868,7 +868,7 @@ export default function AnalyticsDashboard() {
           <div>
             <p className="text-[10px] font-bold tracking-[0.14em] text-[#A5B4FC]">PRIVASI & CARA PENGHITUNGAN</p>
             <p className="mt-1 text-[11px] leading-5 text-[#94A3B8]">
-              Pengunjung unik dihitung dari ID acak yang tersimpan di browser pada domain ini. Pembaruan Realtime berjalan saat event data diterima; jika koneksi Realtime terputus, dashboard memeriksa ulang setiap 15 detik. ID browser bisa berbeda antar browser, profil, perangkat, atau domain. Fude tidak merekam alamat IP, email, query URL, maupun isi aktivitas belajar.
+              Pengunjung unik dihitung dari ID acak yang tersimpan di browser pada domain ini. Pembaruan Realtime berjalan saat event data diterima; jika koneksi Realtime terputus, dashboard memeriksa ulang setiap 15 detik. Sumber traffic dihitung per sesi, sedangkan ID browser yang sama dapat muncul pada beberapa kanal. Sesi sebelum fitur akuisisi aktif ditandai "Belum diketahui". Jenis perangkat merupakan perkiraan dari browser. ID browser bisa berbeda antar browser, profil, perangkat, atau domain. Fude tidak merekam alamat IP, email, URL perujuk lengkap, query URL, user-agent mentah, maupun isi aktivitas belajar; hanya host perujuk dan label kampanye yang sudah dibersihkan yang disimpan.
             </p>
           </div>
         </div>
