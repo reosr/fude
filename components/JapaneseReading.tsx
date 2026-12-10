@@ -665,7 +665,11 @@ export function IrodoriRubyText({
     ? normalizeJapaneseRubyReactNode(children)
     : children;
 
-  return <span className={className}>{normalizedChildren}</span>;
+  return (
+    <span className={[className, isIrodoriReading ? "furigana-inline" : ""].filter(Boolean).join(" ")}>
+      {normalizedChildren}
+    </span>
+  );
 }
 
 function isCompactJapaneseText(className: string): boolean {
