@@ -115,6 +115,29 @@ rt {
   letter-spacing: 0.05em;
 }
 
+/* Teks penjelasan kecil memakai furigana sebaris agar tetap terbaca. */
+.furigana-inline ruby {
+  display: inline;
+  ruby-position: unset;
+  line-height: inherit;
+}
+
+.furigana-inline rt {
+  display: inline;
+  font-size: 0.86em !important;
+  line-height: inherit;
+  vertical-align: baseline;
+  letter-spacing: 0;
+}
+
+.furigana-inline rt::before {
+  content: "（";
+}
+
+.furigana-inline rt::after {
+  content: "）";
+}
+
 /* Animasi Melayang untuk Logo Loading */
 @keyframes floatBreath {
   0%, 100% { 
