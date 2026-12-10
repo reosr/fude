@@ -541,13 +541,13 @@ export default function IrodoriPemulaLessonTwelvePage() {
         <article className="rounded-2xl border border-white/[0.07] bg-[#1B1A18] p-4">
           <h3 className="text-xs font-bold text-[#E7D2A1]">Bulan · ～月（がつ）</h3>
           <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
-            {monthWords.map(([jp, kana, romaji]) => <div key={jp} className="rounded-lg border border-white/[0.06] bg-black/15 p-2.5"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="text-[10px] text-[#D9B66D]">{kana}</p><p className="text-[9px] text-[#8F897F]">{romaji}</p></div>)}
+            {monthWords.map(([jp, kana, romaji]) => <div key={jp} className="rounded-lg border border-white/[0.06] bg-black/15 p-2.5"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="text-[10px] text-[#D9B66D]">{kana}</p><p className="text-[9px] text-[#8F897F]">{romaji}</p><IrodoriVocabularyAudioButton word={jp} reading={kana} /></div>)}
           </div>
         </article>
         <article className="rounded-2xl border border-white/[0.07] bg-[#1B1A18] p-4">
           <h3 className="text-xs font-bold text-[#E7D2A1]">Tanggal · ～日（にち）</h3>
           <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-            {dateWords.map(([jp, kana, romaji]) => <div key={jp} className="rounded-lg border border-white/[0.06] bg-black/15 p-2.5"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="text-[10px] text-[#D9B66D]">{kana}</p><p className="text-[9px] text-[#8F897F]">{romaji}</p></div>)}
+            {dateWords.map(([jp, kana, romaji]) => <div key={jp} className="rounded-lg border border-white/[0.06] bg-black/15 p-2.5"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="text-[10px] text-[#D9B66D]">{kana}</p><p className="text-[9px] text-[#8F897F]">{romaji}</p><IrodoriVocabularyAudioButton word={jp} reading={kana} /></div>)}
           </div>
           <p className="mt-3 text-[10px] leading-5 text-[#8F897F]">Contoh: 4月 dibaca しがつ, 7月 dibaca しちがつ, dan 9月 dibaca くがつ. Tanggal 1–10, 14, 20, dan 24 memiliki bacaan khusus seperti di atas.</p>
         </article>
