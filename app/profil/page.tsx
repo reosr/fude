@@ -16,7 +16,10 @@ import {
   Award,
   MessageCircle,
   BookText,
-  Layers} from "lucide-react";
+  Layers,
+  Palette,
+  Check,
+} from "lucide-react";
 import ProfilePhotoEditor, {
   type ProfilePhotoSettings,
 } from "@/components/ProfilePhotoEditor";
@@ -38,6 +41,7 @@ import {
   PROFILE_UPDATED_EVENT,
   XP_UPDATED_EVENT,
   type FudeProfile,
+  type FudeThemeId,
 } from "../../lib/gamification";
 import {
   saveProfilePhoto,
@@ -47,6 +51,24 @@ import {
 } from "../../lib/profile-photo";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
+
+const FUDE_THEME_OPTIONS: {
+  id: FudeThemeId;
+  name: string;
+  description: string;
+  surface: string;
+  background: string;
+  accent: string;
+  secondary: string;
+}[] = [
+  { id: "default", name: "Default", description: "Merah · Emas · Arang", surface: "#211C1C", background: "#121110", accent: "#C93438", secondary: "#D9B66D" },
+  { id: "sakura", name: "Sakura", description: "Merah muda · Plum", surface: "#2B1C28", background: "#170F16", accent: "#D8799C", secondary: "#E9B9CA" },
+  { id: "matcha", name: "Matcha", description: "Hijau sage · Krem", surface: "#1D2B20", background: "#111A15", accent: "#91B17C", secondary: "#D7C99B" },
+  { id: "yoru", name: "Yoru", description: "Nila malam · Lavender", surface: "#1A1C34", background: "#111320", accent: "#9A8BD7", secondary: "#C4B9F1" },
+  { id: "fuji", name: "Fuji", description: "Biru langit · Es", surface: "#182A3B", background: "#101A25", accent: "#83B8DF", secondary: "#C3E0F2" },
+  { id: "momiji", name: "Momiji", description: "Marun · Daun musim gugur", surface: "#301C17", background: "#201310", accent: "#D27A4B", secondary: "#E2B96A" },
+  { id: "umi", name: "Umi", description: "Biru laut · Toska", surface: "#183137", background: "#0E1B20", accent: "#55B8B1", secondary: "#A8DED3" },
+];
 
 export default function Profil() {
   const irodoriProgress = useIrodoriProgress();
@@ -239,6 +261,11 @@ export default function Profil() {
     }
   };
 
+  const applyTheme = (themeId: FudeThemeId) => {
+    saveFudeProfile({ themeId });
+    setProfile((current) => ({ ...current, themeId }));
+  };
+
   const handlePhotoUpload = (
     event: ChangeEvent<HTMLInputElement>
   ) => {
@@ -306,7 +333,7 @@ export default function Profil() {
         className="relative isolate overflow-hidden rounded-[28px] border border-[#79602F]/50 bg-[#111315] shadow-[0_18px_60px_rgba(0,0,0,0.35)]"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 85% 20%, rgba(201,52,56,0.20), transparent 32%), radial-gradient(circle at 10% 100%, rgba(184,134,11,0.10), transparent 40%), linear-gradient(135deg, #211C1C, #111315 65%)",
+            "radial-gradient(circle at 85% 20%, var(--fude-hero-glow), transparent 32%), radial-gradient(circle at 10% 100%, var(--fude-secondary-glow), transparent 40%), linear-gradient(135deg, var(--fude-hero-start), var(--fude-page-bg) 65%)",
         }}
       >
         {/* Japanese ornaments */}
@@ -476,6 +503,78 @@ export default function Profil() {
               <p className="text-xs text-red-400 mt-3">{photoError}</p>
             )}
           </div>
+        </div>
+      </section>
+
+      {/* APPEARANCE THEMES */}
+      <section className="rounded-3xl border border-white/[0.07] bg-[#191918] p-5 md:p-6">
+        <div className="flex items-center gap-3 mb-4">
+          <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/10">
+            <Palette size={17} className="text-[#D9B66D]" />
+          </div>
+          <div className="min-w-0">
+            <p className="text-[9px] font-bold tracking-[0.25em] text-[#B8860B]">
+              PERSONALISASI • 外観
+            </p>
+            <h3 className="text-lg font-black text-[#EAE6DD]">
+              Tema Tampilan
+            </h3>
+            <p className="text-xs text-[#817A73] mt-0.5">
+              Pilih suasana warna Fude. Pilihan ini tersimpan di profil.
+            </p>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+          {FUDE_THEME_OPTIONS.map((theme) => {
+            const isSelected = (profile.themeId ?? "default") === theme.id;
+
+            return (
+              <button
+                key={theme.id}
+                type="button"
+                onClick={() => applyTheme(theme.id)}
+                aria-pressed={isSelected}
+                className="min-w-0 rounded-2xl border p-3 text-left transition-all hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                style={{
+                  borderColor: isSelected ? theme.accent : "rgba(255,255,255,0.10)",
+                  background: `linear-gradient(145deg, ${theme.surface}, ${theme.background})`,
+                  outlineColor: theme.accent,
+                  boxShadow: isSelected ? `0 0 0 1px ${theme.accent}55` : "none",
+                }}
+              >
+                <div className="flex items-center gap-1.5 mb-3">
+                  {[theme.accent, theme.secondary, theme.background].map((color) => (
+                    <span
+                      key={color}
+                      className="h-5 w-5 rounded-full border border-white/15"
+                      style={{ backgroundColor: color }}
+                    />
+                  ))}
+                  <span
+                    className="ml-auto flex h-6 w-6 items-center justify-center rounded-full"
+                    style={{
+                      color: isSelected ? theme.background : theme.secondary,
+                      backgroundColor: isSelected ? theme.accent : "rgba(255,255,255,0.08)",
+                    }}
+                  >
+                    {isSelected ? <Check size={14} strokeWidth={3} /> : null}
+                  </span>
+                </div>
+
+                <p className="text-sm font-black text-[#F1EBDD]">{theme.name}</p>
+                <p className="mt-1 text-[10px] leading-relaxed text-[#A3A099]">
+                  {theme.description}
+                </p>
+                {isSelected && (
+                  <p className="mt-2 text-[9px] font-black tracking-[0.16em]"
+                    style={{ color: theme.secondary }}>
+                    SEDANG DIPAKAI
+                  </p>
+                )}
+              </button>
+            );
+          })}
         </div>
       </section>
 

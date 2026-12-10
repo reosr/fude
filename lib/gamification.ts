@@ -70,6 +70,11 @@ export const JLPT_LEVEL_TOKEN_REWARDS: Record<string, number> = {
 // =====================================================
 
 export type FudeAudioSpeed = 0.75 | 0.85 | 0.9 | 1 | 1.15;
+export type FudeThemeId = "default" | "sakura" | "matcha" | "yoru" | "fuji" | "momiji" | "umi";
+const FUDE_THEME_IDS: readonly FudeThemeId[] = ["default", "sakura", "matcha", "yoru", "fuji", "momiji", "umi"];
+export function isFudeThemeId(value: unknown): value is FudeThemeId {
+  return typeof value === "string" && FUDE_THEME_IDS.includes(value as FudeThemeId);
+}
 export type FudeVocabTrack = "minna" | "irodori" | "n3";
 export type FudeIrodoriCourseId =
   | "starter"
@@ -80,6 +85,7 @@ export type FudeIrodoriCourseId =
 export interface FudeProfile {
   name: string;
   avatar: string;
+  themeId?: FudeThemeId;
   photoDataUrl?: string | null;
   equippedBadgeId?: string | null;
   equippedFrameId?: string | null;
@@ -119,6 +125,7 @@ export interface ChapterRewardResult {
 export const DEFAULT_PROFILE: FudeProfile = {
   name: "Pelajar Fude",
   avatar: "筆",
+  themeId: "default",
   photoDataUrl: null,
   equippedBadgeId: null,
   equippedFrameId: "classic",
@@ -1273,6 +1280,10 @@ export function getFudeProfile(): FudeProfile {
         typeof parsed.avatar === "string"
           ? parsed.avatar
           : DEFAULT_PROFILE.avatar,
+
+      themeId: isFudeThemeId(parsed.themeId)
+        ? parsed.themeId
+        : DEFAULT_PROFILE.themeId,
 
       photoDataUrl:
         typeof parsed.photoDataUrl === "string"

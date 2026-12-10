@@ -1,4 +1,4 @@
-import { XP_KEY } from "../gamification";
+import { isFudeThemeId, XP_KEY } from "../gamification";
 import type {
   FudeProfile,
   FudeXpEvent,
@@ -133,6 +133,9 @@ function mergeProfile(
       typeof cloud.avatar === "string"
         ? cloud.avatar
         : local.avatar,
+    themeId: isFudeThemeId(cloud.themeId)
+      ? cloud.themeId
+      : (local.themeId ?? "default"),
     equippedBadgeId:
       typeof cloud.equippedBadgeId === "string"
         ? cloud.equippedBadgeId
@@ -186,6 +189,7 @@ function mergeProfile(
   const localProfile = {
     name: local.name,
     avatar: local.avatar,
+    themeId: local.themeId ?? "default",
     equippedBadgeId: local.equippedBadgeId ?? null,
     equippedFrameId: local.equippedFrameId ?? null,
     photoPositionX: local.photoPositionX ?? 50,

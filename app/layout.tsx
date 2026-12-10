@@ -10,6 +10,7 @@ import MobileBackButton from "@/components/MobileBackButton";
 import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 import { AdminAccessProvider } from "@/components/AdminAccessProvider";
+import FudeThemeManager from "@/components/FudeThemeManager";
 
 // Font untuk tulisan Jepang (kanji/kana)
 
@@ -38,7 +39,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id">
+    <html lang="id" data-fude-theme="default">
       <body
         className={`${inter.variable} font-sans bg-[#121110] text-[#EAE6DD] overflow-x-hidden antialiased`}
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
@@ -52,13 +53,14 @@ export default function RootLayout({
               <MobileBackButton />
             </Suspense>
             <DisableRightClick />
+            <FudeThemeManager />
             <FudeSyncManager />
 
             {/* EFEK ORBS DI BACKGROUND */}
             <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
-              <div className="absolute top-[-10%] left-[-10%] w-[60%] h-[60%] bg-[#C93438] rounded-full blur-[120px] opacity-30 animate-orb-1"></div>
-              <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-[#2E3A59] rounded-full blur-[100px] opacity-40 animate-orb-2"></div>
-              <div className="absolute top-[40%] left-[30%] w-[40%] h-[40%] bg-[#B8860B] rounded-full blur-[110px] opacity-20 animate-orb-3"></div>
+              <div className="fude-orb-primary absolute top-[-10%] left-[-10%] w-[60%] h-[60%] bg-[#C93438] rounded-full blur-[120px] opacity-30 animate-orb-1"></div>
+              <div className="fude-orb-secondary absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-[#2E3A59] rounded-full blur-[100px] opacity-40 animate-orb-2"></div>
+              <div className="fude-orb-tertiary absolute top-[40%] left-[30%] w-[40%] h-[40%] bg-[#B8860B] rounded-full blur-[110px] opacity-20 animate-orb-3"></div>
             </div>
 
             {/* KONTEN UTAMA */}

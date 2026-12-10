@@ -61,6 +61,7 @@ export async function writeCloudFudeData(
   const profile = {
     name: data.profile.name,
     avatar: data.profile.avatar,
+    themeId: data.profile.themeId ?? "default",
     equippedBadgeId: data.profile.equippedBadgeId ?? null,
     equippedFrameId: data.profile.equippedFrameId ?? null,
     photoPositionX: data.profile.photoPositionX ?? 50,
