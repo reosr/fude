@@ -758,13 +758,13 @@ export default function Home() {
                       <div className="space-y-2">
                         <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">{babData.level === "N3" ? "Pola pemakaian kosakata (bukan pola tata bahasa baru)" : "Rumus pola kalimat"}</p>
                         {lesson.sentencePatterns.map((pattern, patternIndex) => (
-                          <div key={patternIndex} className="rounded-lg border border-[#44413D]/70 bg-[#262523]/70 px-3 py-3 space-y-2">
+                          <div key={patternIndex} className="furigana-inline rounded-lg border border-[#44413D]/70 bg-[#262523]/70 px-3 py-3 space-y-2">
                             {pattern.title && <p className="text-xs font-bold text-[#D6AD4F]">{pattern.title}</p>}
                             <div className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-3">
                               <p className="text-[10px] font-bold tracking-wide text-[#B8860B]">{babData.level === "N3" ? "CONTOH SUSUNAN KALIMAT UNTUK KOSAKATA" : "POLA PEMBENTUKAN KALIMAT"}</p>
                               <JapaneseReading html={formatGlossedJapaneseHtml(pattern.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm md:text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-1 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" />
                             </div>
-                            {pattern.explanation && <p className="text-xs leading-5 text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(pattern.explanation) }} />}
+                            {pattern.explanation && <p className="furigana-inline text-xs leading-5 text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(pattern.explanation) }} />}
                           </div>
                         ))}
                       </div>
@@ -936,10 +936,10 @@ export default function Home() {
                 <div key={i} className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-4 space-y-3">
                   <span className="inline-flex rounded-md bg-[#B8860B]/15 px-2 py-1 text-[10px] font-bold text-[#D6AD4F]">Fondasi {g.sourceLevel || "sebelumnya"}</span>
                   <JapaneseReading html={formatGrammarNotation(g.pattern)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="font-bold text-lg text-[#EAE6DD] font-mincho leading-[2] [&_rt]:text-[0.55em]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" />
-                  {g.meaning && <p className="text-sm leading-relaxed text-[#C7C1B7]">{g.meaning}</p>}
+                  {g.meaning && <p className="furigana-inline text-sm leading-relaxed text-[#C7C1B7]">{g.meaning}</p>}
                   {g.formula && <div className="rounded-lg border border-[#44413D] bg-[#262523] p-3"><p className="mb-1 text-[10px] font-bold text-[#B8860B]">PENGINGAT RUMUS</p><JapaneseReading html={formatGlossedJapaneseHtml(g.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm font-mono leading-[2.2] text-[#EAE6DD] [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" /></div>}
-                  {g.reviewReason && <p className="text-xs leading-relaxed text-[#A3A099]">{g.reviewReason}</p>}
-                  {g.explanation && <p className="text-sm leading-relaxed text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.explanation) }} />}
+                  {g.reviewReason && <p className="furigana-inline text-xs leading-relaxed text-[#A3A099]">{g.reviewReason}</p>}
+                  {g.explanation && <p className="furigana-inline text-sm leading-relaxed text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.explanation) }} />}
                   {Array.isArray(g.examples) && g.examples.length > 0 && (
                     <div className="space-y-2">
                       {g.examples.map((ex, j) => (
@@ -966,16 +966,16 @@ export default function Home() {
               {babData.grammar.map((g, i) => (
                 <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-5 shadow-xl">
                   <JapaneseReading html={formatGrammarNotation(g.pattern)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="font-bold text-xl text-[#EAE6DD] font-mincho leading-[2] pt-3 mb-1 [&_rt]:text-[0.55em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
-                  {g.n3Focus && (<div className="my-3 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-3 text-sm leading-relaxed text-[#EAE6DD]"><span className="font-bold text-[#D6AD4F]">Fokus N3: </span>{g.n3Focus}</div>)}
-                  {g.table?.rows && (<div className="my-3 overflow-x-auto rounded-lg border border-[#44413D] bg-[#262523]"><p className="px-3 pt-3 text-xs font-bold text-[#B8860B]">{g.table.title || "POLA PEMBENTUKAN KALIMAT"}</p><table className="w-full text-left text-sm"><thead><tr>{g.table.headers?.map((h: string, hi: number) => (<th key={hi} className="border-b border-[#44413D] px-3 py-2 text-xs font-bold text-[#B8860B]">{h}</th>))}</tr></thead><tbody>{g.table.rows.map((row: string[], ri: number) => (<tr key={ri} className="border-b border-[#33312E] last:border-0">{row.map((cell: string, ci: number) => (<td key={ci} className={"px-3 py-2 font-mincho text-base leading-[2] " + (ci === 0 ? "font-bold text-[#D6AD4F]" : "text-[#EAE6DD]")}><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(cell) }} /></td>))}</tr>))}</tbody></table>{g.table.note && (<p className="px-3 pb-3 pt-1 text-xs leading-5 text-[#A3A099]">{g.table.note}</p>)}</div>)} {g.formula && !g.table?.rows && (
+                  {g.n3Focus && (<div className="furigana-inline my-3 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-3 text-sm leading-relaxed text-[#EAE6DD]"><span className="font-bold text-[#D6AD4F]">Fokus N3: </span>{g.n3Focus}</div>)}
+                  {g.table?.rows && (<div className="furigana-inline my-3 overflow-x-auto rounded-lg border border-[#44413D] bg-[#262523]"><p className="px-3 pt-3 text-xs font-bold text-[#B8860B]">{g.table.title || "POLA PEMBENTUKAN KALIMAT"}</p><table className="w-full text-left text-sm"><thead><tr>{g.table.headers?.map((h: string, hi: number) => (<th key={hi} className="border-b border-[#44413D] px-3 py-2 text-xs font-bold text-[#B8860B]">{h}</th>))}</tr></thead><tbody>{g.table.rows.map((row: string[], ri: number) => (<tr key={ri} className="border-b border-[#33312E] last:border-0">{row.map((cell: string, ci: number) => (<td key={ci} className={"px-3 py-2 font-mincho text-base leading-[2] " + (ci === 0 ? "font-bold text-[#D6AD4F]" : "text-[#EAE6DD]")}><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(cell) }} /></td>))}</tr>))}</tbody></table>{g.table.note && (<p className="px-3 pb-3 pt-1 text-xs leading-5 text-[#A3A099]">{g.table.note}</p>)}</div>)} {g.formula && !g.table?.rows && (
                     <div className="bg-[#262523] border border-[#44413D] rounded-lg p-3 my-3">
                       <p className="text-xs font-bold text-[#B8860B] mb-1">POLA PEMBENTUKAN KALIMAT</p>
-                      <JapaneseReading html={formatGlossedJapaneseHtml(g.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-2 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
+                      <JapaneseReading html={formatGlossedJapaneseHtml(g.formula)} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay={babData.level === "N3" ? "inline" : "over"} contentClassName="text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-2 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]" />
                     </div>
                   )}
                   {g.explanation && <div className="text-sm text-[#A3A099] leading-relaxed mb-4 border-l-2 border-[#33312E] pl-3"><JapaneseReading html={formatGlossedJapaneseHtml(g.explanation)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm text-[#A3A099] leading-relaxed" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" /></div>}
                   {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
-                    <div className="my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
+                    <div className="furigana-inline my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
                       {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.nuance) }} /></p>}
                       {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.memo) }} /></p>}
                       {g.register && <p><span className="font-bold text-[#D6AD4F]">Konteks pemakaian: </span><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.register) }} /></p>}
