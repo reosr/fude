@@ -258,12 +258,12 @@ function getRubyWordBeforeReading(
   // Materi lama kadang sudah memiliki ruby, lalu mengulang bacaan yang sama
   // dalam tanda kurung. Ambil rangkaian ruby + okurigana yang tepat di akhir.
   const tokens = Array.from(
-    textBeforeReading.matchAll(/<ruby\\b[^>]*>[\\s\\S]*?<\\/ruby>|[ぁ-ゖァ-ヺー]+/gi)
+    textBeforeReading.matchAll(/<ruby\b[^>]*>[\s\S]*?<\/ruby>|[ぁ-ゖァ-ヺー]+/gi)
   );
 
   for (let startIndex = 0; startIndex < tokens.length; startIndex += 1) {
     const firstToken = tokens[startIndex];
-    if (!/^<ruby\\b/i.test(firstToken[0])) continue;
+    if (!/^<ruby\b/i.test(firstToken[0])) continue;
 
     const suffixTokens = tokens.slice(startIndex);
     let cursor = firstToken.index ?? 0;
@@ -278,8 +278,8 @@ function getRubyWordBeforeReading(
     if (!contiguous || cursor !== textBeforeReading.length) continue;
 
     const impliedReading = suffixTokens.map(([token]) => {
-      if (!/^<ruby\\b/i.test(token)) return token;
-      return /<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>/i.exec(token)?.[1] ?? "";
+      if (!/^<ruby\b/i.test(token)) return token;
+      return /<rt\b[^>]*>([\s\S]*?)<\/rt>/i.exec(token)?.[1] ?? "";
     }).join("");
     if (
       normalizeKanaForAlignment(impliedReading) !==
@@ -290,10 +290,10 @@ function getRubyWordBeforeReading(
 
     const suffix = textBeforeReading.slice(firstToken.index ?? 0);
     const word = stripHtml(
-      suffix.replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/gi, "")
-        .replace(/<\\/?ruby\\b[^>]*>/gi, "")
+      suffix.replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "")
+        .replace(/<\/?ruby\b[^>]*>/gi, "")
     );
-    if (!word || !/[\\u3400-\\u4dbf\\u4e00-\\u9fff々〆ヵヶ]/u.test(word)) {
+    if (!word || !/[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]/u.test(word)) {
       continue;
     }
 
