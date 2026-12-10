@@ -74,10 +74,18 @@ export default function MobileBackButton() {
 
   if (!navigation) return null;
 
+  const useDesktopFixedPosition = [
+    "irodori-course",
+    "irodori-lesson",
+    "practical-category",
+  ].includes(navigation.scope);
+
   return (
     <div
       data-mobile-back-scope={navigation.scope}
-      className="pointer-events-none fixed left-3 top-3 z-[55] md:hidden"
+      className={`pointer-events-none fixed left-3 top-3 z-[55] ${
+        useDesktopFixedPosition ? "md:left-[17rem] md:top-5" : "md:hidden"
+      }`}
     >
       <Link
         href={navigation.href}
