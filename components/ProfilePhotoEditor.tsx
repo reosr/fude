@@ -3,7 +3,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import type { PointerEvent } from "react";
+import type { KeyboardEvent, PointerEvent } from "react";
 import { ZoomIn, Move, RotateCcw, Camera } from "lucide-react";
 import { getProfilePhotoLayout } from "@/lib/profile-photo-layout";
 
@@ -210,7 +210,7 @@ export default function ProfilePhotoEditor({
   }
 
   function handlePreviewKeyDown(
-    event: React.KeyboardEvent<HTMLDivElement>
+    event: KeyboardEvent<HTMLDivElement>
   ) {
     if (event.key === "Enter" || event.key === " ") {
       event.preventDefault();
