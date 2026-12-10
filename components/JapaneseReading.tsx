@@ -785,7 +785,7 @@ export default function JapaneseReading({
   // indeks bacaan otomatis tetap dibatasi oleh allowIndexFallback.
   const displayHtml = sourceHtml !== undefined
     ? allowIndexFallback
-      ? addRubyFromParentheticalReadings(addRubyFromReadingIndex(sourceHtml))
+      ? addRubyFromReadingIndex(addRubyFromParentheticalReadings(sourceHtml))
       : addRubyFromParentheticalReadings(sourceHtml)
     : sourceHtml;
   const extractedReading = displayHtml !== undefined
