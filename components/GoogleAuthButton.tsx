@@ -121,20 +121,35 @@ export default function GoogleAuthButton() {
       setLoading(false);
     });
 
-    const handleMessage = (event: MessageEvent) => {
-      if (event.origin !== window.location.origin) return;
-
-      if (event.data?.type === "fude-google-auth-success") {
+    const handleAuthResult = (type: unknown) => {
+      if (type === "fude-google-auth-success") {
         stopPopupWatcher();
         void completeLogin();
       }
 
-      if (event.data?.type === "fude-google-auth-error") {
+      if (type === "fude-google-auth-error") {
         stopPopupWatcher();
         setBusy(false);
         setError("Login Google belum berhasil. Silakan coba lagi.");
       }
     };
+
+    const handleMessage = (event: MessageEvent) => {
+      if (event.origin !== window.location.origin) return;
+      handleAuthResult(event.data?.type);
+    };
+
+    // COOP pada alur OAuth lintas domain bisa membuat window.opener terlepas.
+    // BroadcastChannel tetap memungkinkan popup mengabari tab Fude utama.
+    let authChannel: BroadcastChannel | null = null;
+    try {
+      authChannel = new BroadcastChannel("fude-google-auth");
+      authChannel.onmessage = (event: MessageEvent) => {
+        handleAuthResult(event.data?.type);
+      };
+    } catch {
+      authChannel = null;
+    }
 
     window.addEventListener("message", handleMessage);
 
@@ -143,6 +158,7 @@ export default function GoogleAuthButton() {
       mountedRef.current = false;
       stopPopupWatcher();
       clearNoticeTimer();
+      authChannel?.close();
       subscription.unsubscribe();
       window.removeEventListener("message", handleMessage);
     };
