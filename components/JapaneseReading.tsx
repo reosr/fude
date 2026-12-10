@@ -673,6 +673,7 @@ export function IrodoriRubyText({
 }
 
 function isCompactJapaneseText(className: string): boolean {
+  if (/(?:^|\s)inline(?:\s|$)/.test(className)) return true;
   if (/(?:^|\s)text-(?:xs|sm)(?:\s|$)/.test(className)) return true;
 
   return [...className.matchAll(/(?:^|\s)text-\[(\d+(?:\.\d+)?)(px|rem)\](?=\s|$)/g)]
