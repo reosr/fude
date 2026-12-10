@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "mode": "random_non_repeating",
   "scope": "conversation",
   "line_suffix_regex": "[-_]l\\d+$",
@@ -18508,5 +18508,30 @@
     "adult_male": "adult_male_a",
     "elderly_male": "elderly_male_b",
     "child_female": "child_female_b"
+  },
+  "group_scope": "recurring_speakers_locked_by_role",
+  "speaker_assignments": {
+    "irodori:teen_female:yui": "teen_female_b",
+    "irodori:adult_female:akiko": "adult_female_c",
+    "irodori:teen_male:sota": "teen_male_a",
+    "irodori:adult_male:kenji": "adult_male_b",
+    "stories:teen_male:kaito": "teen_male_a",
+    "stories:elderly_male:genzo": "elderly_male_a",
+    "stories:child_female:emi": "child_female_c",
+    "stories:adult_female:yumi": "adult_female_a",
+    "stories:adult_male:takumi": "adult_male_a",
+    "stories:adult_female:yui": "adult_female_c",
+    "stories:adult_male:satoshi": "adult_male_a",
+    "stories:adult_female:mei": "adult_female_a",
+    "stories:adult_male:petugas": "adult_male_a",
+    "stories:teen_male:yuto": "teen_male_b",
+    "stories:teen_male:kenji": "teen_male_a",
+    "stories:adult_male:akira": "adult_male_a",
+    "stories:teen_male:haruto": "teen_male_a",
+    "stories:adult_female:fumiko": "adult_female_a",
+    "stories:adult_female:sakura": "adult_female_a",
+    "stories:teen_male:riku": "teen_male_a",
+    "stories:teen_male:daiki": "teen_male_b",
+    "stories:elderly_male:haruto": "elderly_male_a"
   }
 }
