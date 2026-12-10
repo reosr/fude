@@ -36,10 +36,31 @@ export async function GET(request: NextRequest) {
     (() => {
       const targetOrigin = ${JSON.stringify(origin)};
       const message = ${JSON.stringify(message)};
+      let notified = false;
 
-      if (window.opener && !window.opener.closed) {
-        window.opener.postMessage({ type: message }, targetOrigin);
-        window.setTimeout(() => window.close(), 150);
+      // Utama: komunikasi antartab/ popup satu origin, termasuk saat COOP
+      // membuat window.opener tidak lagi tersedia setelah kembali dari Google.
+      try {
+        const channel = new BroadcastChannel("fude-google-auth");
+        channel.postMessage({ type: message });
+        notified = true;
+        window.setTimeout(() => channel.close(), 1000);
+      } catch {
+        // Browser lama dapat memakai postMessage sebagai jalur cadangan.
+      }
+
+      // Cadangan untuk browser yang masih mempertahankan window.opener.
+      try {
+        if (window.opener && !window.opener.closed) {
+          window.opener.postMessage({ type: message }, targetOrigin);
+          notified = true;
+        }
+      } catch {
+        // Hubungan opener dapat dibatasi oleh kebijakan isolasi browser.
+      }
+
+      if (notified) {
+        window.setTimeout(() => window.close(), 250);
       } else {
         window.location.replace(${JSON.stringify(fallback)});
       }
