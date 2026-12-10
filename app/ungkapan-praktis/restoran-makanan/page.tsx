@@ -357,7 +357,7 @@ export default function RestoranMakananPage() {
           <Lightbulb size={18} className="text-[#D9B66D]" />
           <h2 className="text-lg font-bold text-[#EAE6DD]">Etika dan kebiasaan di restoran</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7]">
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
           <li><span className="font-semibold text-[#EAE6DD]">Tunggu arahan tempat duduk.</span> Di banyak restoran, pegawai akan mengarahkan tamu ke meja. Sampaikan jumlah orang terlebih dahulu dan ikuti petunjuknya.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Panggil pegawai dengan sopan.</span> Jika perlu bantuan, すみません adalah cara yang wajar untuk menarik perhatian pegawai.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Periksa isi makanan.</span> Gunakan これは<ruby>何<rt>なに</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていますか untuk menanyakan bahan. Jika memiliki alergi atau pantangan, jelaskan dengan spesifik dan pastikan kembali kepada pegawai; jangan berasumsi semua permintaan bisa dipenuhi.</li>
