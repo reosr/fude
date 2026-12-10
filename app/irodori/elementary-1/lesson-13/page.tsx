@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { ReactNode } from "react";
 import { ArrowLeft, BriefcaseBusiness, CalendarDays, CheckCircle2, Clock3, RefreshCw, Users } from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
@@ -260,7 +261,7 @@ export default function IrodoriElementaryOneLessonThirteenPage() {
     <div className="grid gap-2 p-4 sm:grid-cols-2">{emailFields.map(item=><div key={item.label} className="rounded-lg border border-white/[0.06] bg-black/15 p-3"><p className="text-[9px] font-bold text-[#D6A39A]">{item.label}</p><p className="mt-1 font-mincho text-sm text-[#F1EBDD]">{item.value}</p><p className="mt-1 text-[10px] leading-5 text-[#A9A398]">{item.meaning}</p></div>)}</div>
     <p className="border-t border-white/[0.06] px-4 py-3 text-[10px] leading-5 text-[#A9A398]">このメールは練習用の例です。 · Email ini adalah contoh latihan.</p>
    </article>
-   <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">{[["件名","けんめい · kenmei","Subjek"],["日時","にちじ · nichiji","Tanggal dan waktu"],["場所","ばしょ · basho","Tempat"],["変更","へんこう · henkou","Perubahan"]].map(([jp,reading,meaning])=><article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#D6A39A]">{reading}</p><p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p></article>)}</div>
+   <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">{[["件名","けんめい · kenmei","Subjek"],["日時","にちじ · nichiji","Tanggal dan waktu"],["場所","ばしょ · basho","Tempat"],["変更","へんこう · henkou","Perubahan"]].map(([jp,reading,meaning])=><article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#D6A39A]">{reading}</p><p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p><IrodoriVocabularyAudioButton word={jp} reading={reading} /></article>)}</div>
   </section>
 
   <section className="space-y-4">
