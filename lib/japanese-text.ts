@@ -256,7 +256,10 @@ function replaceParentheticalReadingsWithKana(value: string): string {
 // Okurigana tetap berada di teks utama, misalnya 来ます（きます） menjadi
 // <ruby>来<rt>き</rt></ruby>ます.
 export function addRubyFromParentheticalReadings(value: string): string {
-  const pattern = /[（(]([ぁ-ゖァ-ヺー]+)[）)]/g;
+  // Beberapa materi menyimpan bacaan dan arti sekaligus:
+  // 交通機関（こうつうきかん / sarana transportasi）.
+  // Ambil bacaan kana untuk ruby, lalu pertahankan arti Indonesianya.
+  const pattern = /[（(]([ぁ-ゖァ-ヺー]+)(?:\\s*[／/]\\s*([^）)]*))?[）)]/g;
   let cursor = 0;
   let result = "";
   let match: RegExpExecArray | null;
@@ -271,7 +274,9 @@ export function addRubyFromParentheticalReadings(value: string): string {
           ? `<ruby>${escapeRubyText(segment.text)}<rt>${escapeRubyText(segment.reading)}</rt></ruby>`
           : segment.text
       ).join("");
-      result += before.slice(0, resolved.start) + ruby;
+      const gloss = match[2]?.trim();
+      const preservedGloss = gloss ? `（${gloss}）` : "";
+      result += before.slice(0, resolved.start) + ruby + preservedGloss;
     } else {
       result += before + match[0];
     }
