@@ -246,14 +246,24 @@ def add_vocab(builder: ManifestBuilder) -> None:
                 # The audio URL remains keyed by kana, exactly as Fude expects.
                 spoken_text = kanji_form or prepare_vocab_pronunciation(reading)
             if not spoken_text:
-                builder.warn(
-                    f"Skipped vocab audio for template with multiple placeholders: {reading!r}"
-                )
                 continue
+            custom_audio_url = str(vocab.get("minnaAudioUrl") or "").strip()
+            if custom_audio_url:
+                normalized_url = custom_audio_url.replace("\\", "/")
+                if not normalized_url.startswith("/audio/vocab/"):
+                    builder.warn(
+                        f"Invalid Minna vocab audio URL in {path.relative_to(ROOT)}: "
+                        f"{custom_audio_url!r}"
+                    )
+                    continue
+                output = normalized_url.lstrip("/")
+            else:
+                output = f"audio/vocab/{safe_filename(reading)}.mp3"
+
             builder.add(
                 category="vocab",
                 source="data/kosakata.json",
-                output=f"audio/vocab/{safe_filename(reading)}.mp3",
+                output=output,
                 text=spoken_text,
                 voice_role=DEFAULT_ROLE,
                 voice_role_source="fude-default",
