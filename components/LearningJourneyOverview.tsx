@@ -186,22 +186,22 @@ export default function LearningJourneyOverview() {
   ];
 
   return (
-    <section className="space-y-4">
+    <section className="fude-journey space-y-4">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#B8860B]">
+          <p className="fude-journey-eyebrow text-[10px] font-bold uppercase tracking-[0.18em] text-[#B8860B]">
             RINGKASAN PERJALANAN
           </p>
-          <h3 className="mt-1 text-xl font-bold text-[#EAE6DD]">
+          <h3 className="fude-journey-title mt-1 text-xl font-bold text-[#EAE6DD]">
             Progres Semua Modul
           </h3>
-          <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">
+          <p className="fude-journey-description mt-1 text-xs leading-relaxed text-[#A3A099]">
             Setiap jalur punya catatan sendiri. Menyelesaikan satu modul tidak membuka atau mengubah progres modul lainnya.
           </p>
         </div>
         <Link
           href="/profil"
-          className="text-xs font-semibold text-[#D9B66D] transition-colors hover:text-[#F0D38A]"
+          className="fude-journey-profile-link text-xs font-semibold text-[#D9B66D] transition-colors hover:text-[#F0D38A]"
         >
           Lihat profil
         </Link>
@@ -218,28 +218,28 @@ export default function LearningJourneyOverview() {
             <Link
               key={card.title}
               href={card.href}
-              className="group rounded-2xl border border-[#33312E] bg-[#1E1D1B]/85 p-4 transition-all hover:-translate-y-0.5 hover:border-[#B8860B]/45 hover:bg-[#24211B]"
+              className="fude-home-module-card group rounded-2xl border border-[#33312E] bg-[#1E1D1B]/85 p-4 transition-all hover:-translate-y-0.5 hover:border-[#B8860B]/45 hover:bg-[#24211B]"
             >
               <div className="flex items-start justify-between gap-3">
                 <div className="flex min-w-0 items-center gap-3">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#33312E] bg-[#121110]/70">
+                  <span className="fude-home-module-icon flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#33312E] bg-[#121110]/70">
                     <Icon size={19} className={card.tone} />
                   </span>
                   <div className="min-w-0">
-                    <h4 className="truncate text-sm font-bold text-[#EAE6DD] group-hover:text-[#D9B66D]">
+                    <h4 className="fude-home-module-title truncate text-sm font-bold text-[#EAE6DD] group-hover:text-[#D9B66D]">
                       {card.title}
                     </h4>
-                    <p className="mt-0.5 text-[10px] text-[#817A73]">
+                    <p className="fude-home-module-subtitle mt-0.5 text-[10px] text-[#817A73]">
                       {card.subtitle}
                     </p>
                   </div>
                 </div>
-                <span className="shrink-0 text-xs font-bold tabular-nums text-[#C5C0B7]">
+                <span className="fude-home-module-percent shrink-0 text-xs font-bold tabular-nums text-[#C5C0B7]">
                   {percent}%
                 </span>
               </div>
               <div
-                className="mt-4 h-2 overflow-hidden rounded-full bg-[#121110]"
+                className="fude-home-module-progress-track mt-4 h-2 overflow-hidden rounded-full bg-[#121110]"
                 role="progressbar"
                 aria-label={`Progres ${card.title}`}
                 aria-valuemin={0}
@@ -251,7 +251,7 @@ export default function LearningJourneyOverview() {
                   style={{ width: `${percent}%` }}
                 />
               </div>
-              <p className="mt-2 text-[10px] font-semibold text-[#A3A099]">
+              <p className="fude-home-module-detail mt-2 text-[10px] font-semibold text-[#A3A099]">
                 {card.detail}
               </p>
             </Link>
