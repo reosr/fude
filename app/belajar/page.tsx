@@ -116,8 +116,8 @@ async function loadBabChunk(babNumber: number): Promise<LearningBab[]> {
 
 
 function formatGlossedJapaneseHtml(value: string): string {
-  return addRubyFromParentheticalReadings(
-    addRubyFromReadingIndex(formatGrammarNotation(value))
+  return addRubyFromReadingIndex(
+    addRubyFromParentheticalReadings(formatGrammarNotation(value))
   );
 }
 
