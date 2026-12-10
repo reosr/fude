@@ -19,10 +19,6 @@ export async function GET(request: NextRequest) {
     ? "fude-google-auth-success"
     : "fude-google-auth-error";
 
-  const fallback = success
-    ? `${origin}/profil?auth=success`
-    : `${origin}/?auth_error=google`;
-
   const html = `<!DOCTYPE html>
 <html lang="id">
 <head>
@@ -59,11 +55,14 @@ export async function GET(request: NextRequest) {
         // Hubungan opener dapat dibatasi oleh kebijakan isolasi browser.
       }
 
-      if (notified) {
-        window.setTimeout(() => window.close(), 250);
-      } else {
-        window.location.replace(${JSON.stringify(fallback)});
+      if (!notified) {
+        document.body.textContent =
+          "Login selesai. Kembali ke tab Fude; jendela ini akan ditutup otomatis.";
       }
+
+      // Tab utama juga memiliki popup watcher sebagai jalur pemulihan.
+      // Jangan pernah membuka halaman Fude di dalam jendela popup.
+      window.setTimeout(() => window.close(), 250);
     })();
   </script>
 </body>
