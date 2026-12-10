@@ -355,7 +355,7 @@ export default function HotelAkomodasiPage() {
           <Lightbulb size={18} className="text-[#D9B66D]" />
           <h2 className="text-lg font-bold text-[#EAE6DD]">Kebiasaan dan tips saat menginap</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7]">
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
           <li><span className="font-semibold text-[#EAE6DD]">Siapkan nama reservasi.</span> Saat check-in, petugas biasanya akan meminta nama pemesan. Jika reservasi dibuat oleh orang lain, sebutkan nama yang tercantum pada pemesanan.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Perhatikan jam layanan.</span> Jam sarapan dan check-out berbeda di setiap penginapan. Periksa informasi hotel atau tanyakan langsung kepada petugas.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Tanyakan layanan penitipan bagasi.</span> Sebagian hotel dapat menyimpan barang sebelum check-in atau setelah check-out, tetapi kebijakan dan waktunya berbeda-beda.</li>
