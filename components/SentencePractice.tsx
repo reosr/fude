@@ -1525,9 +1525,13 @@ export default function SentencePractice({
                           {diagnosis.vocabularyCorrection.word}
                         </JapaneseReading>
                       </div>
-                      <p className="text-xs leading-5 text-[#C7C1B7]">
-                        {diagnosis.vocabularyCorrection.explanation}
-                      </p>
+                      <JapaneseReading
+                        html={diagnosis.vocabularyCorrection.explanation}
+                        showKana={false}
+                        showRomaji={false}
+                        allowIndexFallback
+                        contentClassName="text-xs leading-5 text-[#C7C1B7]"
+                      />
                     </div>
                   )}
                 </div>
@@ -1555,14 +1559,32 @@ export default function SentencePractice({
             </p>
             {guide && (
               <>
-                <p className="mb-1 font-semibold text-[#EAE6DD]">{guide.structure}</p>
-                <p className="text-sm leading-6 text-[#C7C1B7]">{guide.explanation}</p>
+                <JapaneseReading
+                  html={guide.structure}
+                  showKana={false}
+                  showRomaji={false}
+                  allowIndexFallback
+                  contentClassName="mb-1 font-semibold text-[#EAE6DD]"
+                />
+                <JapaneseReading
+                  html={guide.explanation}
+                  showKana={false}
+                  showRomaji={false}
+                  allowIndexFallback
+                  contentClassName="text-sm leading-6 text-[#C7C1B7]"
+                />
               </>
             )}
             {grammar.explanation && (
-              <p className="mt-2 border-t border-[#393530] pt-2 text-sm leading-6 text-[#A3A099]">
-                {grammar.explanation}
-              </p>
+              <div className="mt-2 border-t border-[#393530] pt-2">
+                <JapaneseReading
+                  html={grammar.explanation}
+                  showKana={false}
+                  showRomaji={false}
+                  allowIndexFallback
+                  contentClassName="text-sm leading-6 text-[#A3A099]"
+                />
+              </div>
             )}
           </div>
         </div>
