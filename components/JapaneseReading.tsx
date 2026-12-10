@@ -796,6 +796,10 @@ export default function JapaneseReading({
     (explicitKana?.trim() || extractedReading?.hasKanji || showKanaForKanaOnly)
   );
   const hasTranslation = translation !== undefined && translation !== null && translation !== "";
+  const normalizedTranslation = normalizeJapaneseRubyReactNode(
+    translation,
+    "japanese-reading-translation"
+  );
 
   return (
     <span className="block min-w-0">
@@ -836,7 +840,7 @@ export default function JapaneseReading({
         <span className={consistentRomajiClassName + " block irodori-romaji"}>{romanization}</span>
       )}
       {showTranslation && hasTranslation && (
-        <span className={translationClassName + " block"}>{translation}</span>
+        <span className={translationClassName + " block"}>{normalizedTranslation}</span>
       )}
     </span>
   );
