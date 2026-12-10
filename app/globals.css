@@ -763,3 +763,39 @@ html[data-fude-theme="neon-pop"] .fude-orb-primary {
 html[data-fude-theme="neon-pop"] .fude-orb-tertiary {
   box-shadow:0 0 12px rgba(199,232,137,0.12);
 }
+
+
+/* Shared back-button treatment across Fude learning sections. */
+.fude-back-action {
+  display: inline-flex;
+  min-height: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid color-mix(in srgb, var(--fude-secondary) 34%, var(--fude-border));
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--fude-surface-card) 96%, transparent);
+  padding: 0.45rem 0.85rem;
+  color: var(--fude-text);
+  font-size: 0.75rem;
+  font-weight: 650;
+  line-height: 1.15;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.22);
+  backdrop-filter: blur(14px);
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+.fude-back-action:hover {
+  border-color: var(--fude-secondary);
+  background: var(--fude-surface-raised);
+}
+.fude-back-action:active {
+  transform: scale(0.98);
+}
+.fude-back-action:focus-visible {
+  outline: 2px solid var(--fude-primary);
+  outline-offset: 3px;
+}
+.fude-back-action-icon {
+  flex: 0 0 auto;
+  color: var(--fude-secondary);
+}
