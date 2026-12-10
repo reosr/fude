@@ -26,6 +26,7 @@ const THEME_OPTIONS: {
   { id: "momiji", name: "Momiji", background: "#201310", surface: "#301C17", accent: "#D27A4B", secondary: "#E2B96A" },
   { id: "umi", name: "Umi", background: "#0E1B20", surface: "#183137", accent: "#55B8B1", secondary: "#A8DED3" },
   { id: "neon-pop", name: "Neon Pop", background: "#0E1424", surface: "#17263E", accent: "#72D9E6", secondary: "#E99BCF" },
+  { id: "akari", name: "Akari", background: "#F5E9DC", surface: "#FCF5EC", accent: "#B9433B", secondary: "#B7824D" },
 ];
 
 export default function ThemeSwitcher() {
@@ -120,7 +121,7 @@ export default function ThemeSwitcher() {
                   >
                     {isSelected && <Check size={14} className="text-[#10131C] drop-shadow-sm" strokeWidth={3} />}
                   </span>
-                  <span className="min-w-0 truncate text-xs font-semibold text-[#F2F4FA]">{theme.name}</span>
+                  <span className="min-w-0 truncate text-xs font-semibold" style={{ color: theme.id === "akari" ? "#46352E" : "#F2F4FA" }}>{theme.name}</span>
                 </button>
               );
             })}
