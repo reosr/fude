@@ -44,6 +44,9 @@ export default function ProfilePhotoEditor({
 
   const previewRef = useRef<HTMLDivElement>(null);
 
+  const didDragRef = useRef(false);
+  const suppressClickRef = useRef(false);
+
   const dragRef = useRef<{
     id: number;
     x: number;
@@ -129,6 +132,7 @@ export default function ProfilePhotoEditor({
   function handlePointerDown(event: PointerEvent<HTMLDivElement>) {
     if (!ready) return;
 
+    didDragRef.current = false;
     event.currentTarget.setPointerCapture(event.pointerId);
 
     dragRef.current = {
@@ -146,6 +150,10 @@ export default function ProfilePhotoEditor({
     const drag = dragRef.current;
 
     if (!drag || drag.id !== event.pointerId) return;
+
+    if (Math.hypot(event.clientX - drag.x, event.clientY - drag.y) > 4) {
+      didDragRef.current = true;
+    }
 
     const centeredLayout = getProfilePhotoLayout(
       imageSize.width,
@@ -182,7 +190,31 @@ export default function ProfilePhotoEditor({
 
   function handlePointerUp(event: PointerEvent<HTMLDivElement>) {
     if (dragRef.current?.id === event.pointerId) {
+      if (didDragRef.current) {
+        suppressClickRef.current = true;
+        window.setTimeout(() => {
+          suppressClickRef.current = false;
+        }, 250);
+      }
       dragRef.current = null;
+    }
+  }
+
+  function handlePreviewClick() {
+    if (suppressClickRef.current) {
+      suppressClickRef.current = false;
+      return;
+    }
+
+    onChoosePhoto();
+  }
+
+  function handlePreviewKeyDown(
+    event: React.KeyboardEvent<HTMLDivElement>
+  ) {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      onChoosePhoto();
     }
   }
 
@@ -218,7 +250,13 @@ export default function ProfilePhotoEditor({
 
       <div
         ref={previewRef}
-        className="relative mx-auto w-full max-w-[240px] aspect-square overflow-hidden rounded-full border-2 border-[#B8860B]/60 bg-[#121110] cursor-grab active:cursor-grabbing touch-none"
+        role="button"
+        tabIndex={0}
+        aria-label={imageUrl ? "Klik untuk mengganti foto profil, atau geser untuk mengatur posisi" : "Klik untuk memilih foto profil"}
+        title="Klik untuk memilih atau mengganti foto"
+        className="group relative mx-auto w-full max-w-[240px] aspect-square overflow-hidden rounded-full border-2 border-[#B8860B]/60 bg-[#121110] cursor-pointer hover:border-[#D9B66D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#D9B66D] touch-none"
+        onClick={handlePreviewClick}
+        onKeyDown={handlePreviewKeyDown}
         onPointerDown={handlePointerDown}
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUp}
@@ -256,7 +294,7 @@ export default function ProfilePhotoEditor({
         {!imageUrl && (
           <div className="absolute inset-0 flex flex-col items-center justify-center text-[#817A73] gap-2">
             <Camera size={28} />
-            <span className="text-xs">Belum ada foto</span>
+            <span className="text-xs">Ketuk untuk memilih foto</span>
           </div>
         )}
 
@@ -265,6 +303,13 @@ export default function ProfilePhotoEditor({
             Memuat foto...
           </div>
         )}
+
+        <div className="pointer-events-none absolute inset-0 flex items-end justify-center bg-black/0 pb-7 opacity-0 transition group-hover:bg-black/25 group-hover:opacity-100">
+          <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/65 px-3 py-2 text-[11px] font-bold text-white">
+            <Camera size={13} />
+            {imageUrl ? "Ganti Foto" : "Pilih Foto"}
+          </span>
+        </div>
       </div>
 
       <p className="flex items-center justify-center gap-2 text-[11px] text-[#817A73] mt-3">
