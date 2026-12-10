@@ -63,12 +63,12 @@ function MobileLearningBackControl({
     >
       {href ? (
         <Link href={href} aria-label={`Kembali ke ${label}`} title={`Kembali ke ${label}`} className={className}>
-          <ArrowLeft size={14} className="text-[#D9B66D]" />
+          <ArrowLeft size={14} className="fude-back-action-icon" />
           {label}
         </Link>
       ) : (
         <button type="button" onClick={onClick} aria-label={`Kembali ke ${label}`} title={`Kembali ke ${label}`} className={className}>
-          <ArrowLeft size={14} className="text-[#D9B66D]" />
+          <ArrowLeft size={14} className="fude-back-action-icon" />
           {label}
         </button>
       )}
