@@ -386,8 +386,10 @@ export function addRubyFromReadingIndex(value: string): string {
       if (tag?.[2].toLowerCase() === "ruby") {
         rubyDepth = tag[1] ? Math.max(0, rubyDepth - 1) : rubyDepth + 1;
       }
-      if (/class=["'][^"']*furigana-parenthetical-word/.test(fragment)) {
-        protectedDepth = tag?.[1] ? Math.max(0, protectedDepth - 1) : protectedDepth + 1;
+      if (tag?.[1] && tag[2].toLowerCase() === "span" && protectedDepth > 0) {
+        protectedDepth = Math.max(0, protectedDepth - 1);
+      } else if (!tag?.[1] && /class=["'][^"']*furigana-parenthetical-word/.test(fragment)) {
+        protectedDepth += 1;
       }
       return fragment;
     }
