@@ -251,6 +251,41 @@ function replaceParentheticalReadingsWithKana(value: string): string {
   return result + value.slice(cursor);
 }
 
+function getRubyWordBeforeReading(
+  textBeforeReading: string,
+  reading: string
+): { start: number; word: string } | null {
+  // Materi lama kadang sudah memiliki ruby, lalu mengulang bacaan yang sama
+  // dalam tanda kurung. Ambil rangkaian ruby + okurigana yang tepat di akhir.
+  const suffixMatch =
+    /((?:<ruby\\b[^>]*>[\\s\\S]*?<\\/ruby>|[ぁ-ゖァ-ヺー])+)$/.exec(textBeforeReading);
+  if (!suffixMatch || !/<ruby\\b/i.test(suffixMatch[1])) return null;
+
+  const suffix = suffixMatch[1];
+  const tokens =
+    suffix.match(/<ruby\\b[^>]*>[\\s\\S]*?<\\/ruby>|[ぁ-ゖァ-ヺー]+/gi) ?? [];
+  const impliedReading = tokens.map((token) => {
+    if (!/^<ruby\\b/i.test(token)) return token;
+    return /<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>/i.exec(token)?.[1] ?? "";
+  }).join("");
+  if (
+    normalizeKanaForAlignment(impliedReading) !==
+    normalizeKanaForAlignment(reading)
+  ) {
+    return null;
+  }
+
+  const word = stripHtml(
+    suffix.replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/gi, "")
+      .replace(/<\\/?ruby\\b[^>]*>/gi, "")
+  );
+  if (!word || !/[\\u3400-\\u4dbf\\u4e00-\\u9fff々〆ヵヶ]/u.test(word)) {
+    return null;
+  }
+
+  return { start: suffixMatch.index, word };
+}
+
 // Ubah petunjuk bacaan eksplisit menjadi bacaan dalam kurung setelah kata utuh.
 // Bentuk kata, termasuk okurigana, tetap berada bersama bacaannya,
 // misalnya 通学する（つうがくする）.
@@ -268,18 +303,25 @@ export function addRubyFromParentheticalReadings(value: string): string {
     const trimmedBefore = before.trimEnd();
     const trailingWhitespace = before.slice(trimmedBefore.length);
     const resolved = getParentheticalWord(trimmedBefore, match[1]);
+    const rubyResolved = resolved
+      ? null
+      : getRubyWordBeforeReading(trimmedBefore, match[1]);
 
-    if (resolved) {
+    if (resolved || rubyResolved) {
       // Pertahankan seluruh bentuk kata (termasuk okurigana), lalu tampilkan
-      // bacaan lengkap dalam kurung sebaris: 通学する (つうがくする).
-      const completeWord = trimmedBefore.slice(resolved.start);
+      // bacaan lengkap dalam kurung sebaris. Ruby lama yang sudah memiliki
+      // bacaan sama dinormalisasi ke format yang sama, bukan ditampilkan dua kali.
+      const completeWord = resolved
+        ? trimmedBefore.slice(resolved.start)
+        : rubyResolved!.word;
+      const wordStart = resolved?.start ?? rubyResolved!.start;
       const separator = trailingWhitespace;
       const inlineReading =
         `<span class="furigana-parenthetical-group"><span class="furigana-parenthetical-word">${escapeRubyText(completeWord)}</span><span class="furigana-parenthetical-reading">(${escapeRubyText(match[1])})</span></span>`;
       const gloss = match[2]?.trim();
       const preservedGloss = gloss ? `（${gloss}）` : "";
       result +=
-        trimmedBefore.slice(0, resolved.start) +
+        trimmedBefore.slice(0, wordStart) +
         separator +
         inlineReading +
         preservedGloss;
