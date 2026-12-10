@@ -850,7 +850,8 @@
         "romaji": "sen",
         "meaning": "seribu",
         "imageQuery": "number",
-        "imageUrl": "https://loremflickr.com/400/300/number"
+        "imageUrl": "https://loremflickr.com/400/300/number",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%9B%E3%82%93__%E5%8D%83__3b08abd6.mp3"
       },
       {
         "kanji": "万",
@@ -871,7 +872,8 @@
         "romaji": "okimasu",
         "meaning": "bangun",
         "imageQuery": "wake up",
-        "imageUrl": "https://loremflickr.com/400/300/wake"
+        "imageUrl": "https://loremflickr.com/400/300/wake",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8A%E3%81%8D%E3%81%BE%E3%81%99__%E8%B5%B7%E3%81%8D%E3%81%BE%E3%81%99__4f993e72.mp3"
       },
       {
         "kanji": "寝ます",
@@ -935,7 +937,8 @@
         "romaji": "kimasu",
         "meaning": "datang",
         "imageQuery": "come",
-        "imageUrl": "https://loremflickr.com/400/300/come"
+        "imageUrl": "https://loremflickr.com/400/300/come",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8D%E3%81%BE%E3%81%99__%E6%9D%A5%E3%81%BE%E3%81%99__163fa127.mp3"
       },
       {
         "kanji": "帰ります",
@@ -991,7 +994,8 @@
         "romaji": "mimasu",
         "meaning": "melihat",
         "imageQuery": "see",
-        "imageUrl": "https://loremflickr.com/400/300/see"
+        "imageUrl": "https://loremflickr.com/400/300/see",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%BF%E3%81%BE%E3%81%99__%E8%A6%8B%E3%81%BE%E3%81%99__5de72a2b.mp3"
       },
       {
         "kanji": "買います",
@@ -999,7 +1003,8 @@
         "romaji": "kaimasu",
         "meaning": "membeli",
         "imageQuery": "buy",
-        "imageUrl": "https://loremflickr.com/400/300/buy"
+        "imageUrl": "https://loremflickr.com/400/300/buy",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%84%E3%81%BE%E3%81%99__%E8%B2%B7%E3%81%84%E3%81%BE%E3%81%99__924fd05b.mp3"
       },
       {
         "kanji": "会います",
@@ -1007,7 +1012,8 @@
         "romaji": "aimasu",
         "meaning": "bertemu",
         "imageQuery": "meet",
-        "imageUrl": "https://loremflickr.com/400/300/meet"
+        "imageUrl": "https://loremflickr.com/400/300/meet",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%84%E3%81%BE%E3%81%99__%E4%BC%9A%E3%81%84%E3%81%BE%E3%81%99__02dea5f1.mp3"
       },
       {
         "kanji": "今",
@@ -1239,7 +1245,8 @@
         "romaji": "itsuka",
         "meaning": "tanggal 5",
         "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "imageUrl": "https://loremflickr.com/400/300/calendar",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%84%E3%81%A4%E3%81%8B__5%E6%97%A5__d83fae0c.mp3"
       },
       {
         "kanji": "6日",
@@ -1380,7 +1387,8 @@
         "romaji": "kimasu",
         "meaning": "datang",
         "imageQuery": "come",
-        "imageUrl": "https://loremflickr.com/400/300/come"
+        "imageUrl": "https://loremflickr.com/400/300/come",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8D%E3%81%BE%E3%81%99__%E6%9D%A5%E3%81%BE%E3%81%99__163fa127.mp3"
       },
       {
         "kanji": "帰ります",
@@ -1689,7 +1697,8 @@
         "romaji": "mimasu",
         "meaning": "melihat/menonton",
         "imageQuery": "watching",
-        "imageUrl": "https://loremflickr.com/400/300/watching"
+        "imageUrl": "https://loremflickr.com/400/300/watching",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%BF%E3%81%BE%E3%81%99__%E8%A6%8B%E3%81%BE%E3%81%99__5de72a2b.mp3"
       },
       {
         "kanji": "聞きます",
@@ -1721,7 +1730,8 @@
         "romaji": "kaimasu",
         "meaning": "membeli",
         "imageQuery": "shopping",
-        "imageUrl": "https://loremflickr.com/400/300/shopping"
+        "imageUrl": "https://loremflickr.com/400/300/shopping",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%84%E3%81%BE%E3%81%99__%E8%B2%B7%E3%81%84%E3%81%BE%E3%81%99__924fd05b.mp3"
       },
       {
         "kanji": "撮ります",
@@ -1729,7 +1739,8 @@
         "romaji": "torimasu",
         "meaning": "memotret",
         "imageQuery": "photography",
-        "imageUrl": "https://loremflickr.com/400/300/photography"
+        "imageUrl": "https://loremflickr.com/400/300/photography",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A8%E3%82%8A%E3%81%BE%E3%81%99__%E6%92%AE%E3%82%8A%E3%81%BE%E3%81%99__43e1e8ef.mp3"
       },
       {
         "kanji": "します",
@@ -1745,7 +1756,8 @@
         "romaji": "aimasu",
         "meaning": "bertemu",
         "imageQuery": "meeting",
-        "imageUrl": "https://loremflickr.com/400/300/meeting"
+        "imageUrl": "https://loremflickr.com/400/300/meeting",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%84%E3%81%BE%E3%81%99__%E4%BC%9A%E3%81%84%E3%81%BE%E3%81%99__02dea5f1.mp3"
       },
       {
         "kanji": "ご飯",
@@ -1929,7 +1941,8 @@
         "romaji": "atode",
         "meaning": "nanti",
         "imageQuery": "later",
-        "imageUrl": "https://loremflickr.com/400/300/later"
+        "imageUrl": "https://loremflickr.com/400/300/later",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%A8%E3%81%A7__%E5%BE%8C%E3%81%A7__1a80a7a9.mp3"
       }
     ]
   },
@@ -2014,7 +2027,8 @@
         "romaji": "kakemasu",
         "meaning": "menelepon",
         "imageQuery": "calling",
-        "imageUrl": "https://loremflickr.com/400/300/calling"
+        "imageUrl": "https://loremflickr.com/400/300/calling",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%91%E3%81%BE%E3%81%99__%E3%81%8B%E3%81%91%E3%81%BE%E3%81%99__0156ecc5.mp3"
       },
       {
         "kanji": "はし",
@@ -2022,7 +2036,8 @@
         "romaji": "hashi",
         "meaning": "sumpit",
         "imageQuery": "chopsticks",
-        "imageUrl": "https://loremflickr.com/400/300/chopsticks"
+        "imageUrl": "https://loremflickr.com/400/300/chopsticks",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF%E3%81%97__%E3%81%AF%E3%81%97__2f595697.mp3"
       },
       {
         "kanji": "スプーン",
@@ -2166,7 +2181,8 @@
         "romaji": "hana",
         "meaning": "bunga",
         "imageQuery": "flower",
-        "imageUrl": "https://loremflickr.com/400/300/flower"
+        "imageUrl": "https://loremflickr.com/400/300/flower",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF%E3%81%AA__%E8%8A%B1__e2ef27bf.mp3"
       },
       {
         "kanji": "プレゼント",
@@ -2275,7 +2291,8 @@
         "romaji": "atsui",
         "meaning": "panas (cuaca)",
         "imageQuery": "hot weather",
-        "imageUrl": "https://loremflickr.com/400/300/hot"
+        "imageUrl": "https://loremflickr.com/400/300/hot",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%A4%E3%81%84__%E6%9A%91%E3%81%84__57c0931a.mp3"
       },
       {
         "kanji": "寒い",
@@ -2291,7 +2308,8 @@
         "romaji": "atsui",
         "meaning": "panas (benda)",
         "imageQuery": "hot object",
-        "imageUrl": "https://loremflickr.com/400/300/hot"
+        "imageUrl": "https://loremflickr.com/400/300/hot",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%A4%E3%81%84__%E7%86%B1%E3%81%84__df10713a.mp3"
       },
       {
         "kanji": "冷たい",
@@ -2315,7 +2333,8 @@
         "romaji": "yasui",
         "meaning": "murah",
         "imageQuery": "cheap",
-        "imageUrl": "https://loremflickr.com/400/300/cheap"
+        "imageUrl": "https://loremflickr.com/400/300/cheap",
+        "minnaAudioUrl": "/audio/vocab/%E3%82%84%E3%81%99%E3%81%84__%E5%AE%89%E3%81%84__2049ad47.mp3"
       },
       {
         "kanji": "低い",
@@ -2837,7 +2856,8 @@
         "romaji": "hana",
         "meaning": "bunga",
         "imageQuery": "flower",
-        "imageUrl": "https://loremflickr.com/400/300/flower"
+        "imageUrl": "https://loremflickr.com/400/300/flower",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF%E3%81%AA__%E8%8A%B1__e2ef27bf.mp3"
       },
       {
         "kanji": "公園",
@@ -2938,7 +2958,8 @@
         "romaji": "kakarimasu",
         "meaning": "membutuhkan (waktu/uang)",
         "imageQuery": "take time",
-        "imageUrl": "https://loremflickr.com/400/300/time"
+        "imageUrl": "https://loremflickr.com/400/300/time",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%99__%E3%81%8B%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%99__302b2a5f.mp3"
       },
       {
         "kanji": "休みます",
@@ -3026,7 +3047,8 @@
         "romaji": "shuukan",
         "meaning": "... minggu (durasi)",
         "imageQuery": "week",
-        "imageUrl": "https://loremflickr.com/400/300/week"
+        "imageUrl": "https://loremflickr.com/400/300/week",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%97%E3%82%85%E3%81%86%E3%81%8B%E3%82%93__%E9%80%B1%E9%96%93__470bbe51.mp3"
       },
       {
         "kanji": "か月",
@@ -3375,7 +3397,8 @@
         "romaji": "kaze",
         "meaning": "angin",
         "imageQuery": "wind",
-        "imageUrl": "https://loremflickr.com/400/300/wind"
+        "imageUrl": "https://loremflickr.com/400/300/wind",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%9C__%E9%A2%A8__e827302a.mp3"
       },
       {
         "kanji": "季節",
@@ -3455,7 +3478,8 @@
         "romaji": "atsui",
         "meaning": "panas (cuaca)",
         "imageQuery": "hot",
-        "imageUrl": "https://loremflickr.com/400/300/hot"
+        "imageUrl": "https://loremflickr.com/400/300/hot",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%A4%E3%81%84__%E6%9A%91%E3%81%84__57c0931a.mp3"
       },
       {
         "kanji": "寒い",
@@ -3471,7 +3495,8 @@
         "romaji": "hayai",
         "meaning": "cepat (kecepatan)",
         "imageQuery": "fast",
-        "imageUrl": "https://loremflickr.com/400/300/fast"
+        "imageUrl": "https://loremflickr.com/400/300/fast",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF%E3%82%84%E3%81%84__%E9%80%9F%E3%81%84__49f0a321.mp3"
       },
       {
         "kanji": "早い",
@@ -3479,7 +3504,8 @@
         "romaji": "hayai",
         "meaning": "awal/cepat (waktu)",
         "imageQuery": "early",
-        "imageUrl": "https://loremflickr.com/400/300/early"
+        "imageUrl": "https://loremflickr.com/400/300/early",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF%E3%82%84%E3%81%84__%E6%97%A9%E3%81%84__a264dd17.mp3"
       },
       {
         "kanji": "遅い",
@@ -3836,7 +3862,8 @@
         "romaji": "kaeru",
         "meaning": "pulang",
         "imageQuery": "return",
-        "imageUrl": "https://loremflickr.com/400/300/return"
+        "imageUrl": "https://loremflickr.com/400/300/return",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%88%E3%82%8B__%E5%B8%B0%E3%82%8B__ec1bd93c.mp3"
       },
       {
         "kanji": "買い物",
@@ -4225,7 +4252,8 @@
         "romaji": "kaeru",
         "meaning": "pulang",
         "imageQuery": "return",
-        "imageUrl": "https://loremflickr.com/400/300/return"
+        "imageUrl": "https://loremflickr.com/400/300/return",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%88%E3%82%8B__%E5%B8%B0%E3%82%8B__ec1bd93c.mp3"
       },
       {
         "kanji": "消す",
@@ -4553,7 +4581,8 @@
         "romaji": "ato de",
         "meaning": "nanti",
         "imageQuery": "later",
-        "imageUrl": "https://loremflickr.com/400/300/later"
+        "imageUrl": "https://loremflickr.com/400/300/later",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%A8%E3%81%A7__%E3%81%82%E3%81%A8%E3%81%A7__b7020927.mp3"
       },
       {
         "kanji": "もう少し",
@@ -4702,7 +4731,8 @@
         "romaji": "seki",
         "meaning": "tempat duduk",
         "imageQuery": "seat",
-        "imageUrl": "https://loremflickr.com/400/300/seat"
+        "imageUrl": "https://loremflickr.com/400/300/seat",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%9B%E3%81%8D__%E5%B8%AD__2abb9e46.mp3"
       },
       {
         "kanji": "規則",
@@ -4750,7 +4780,8 @@
         "romaji": "oku",
         "meaning": "meletakkan",
         "imageQuery": "put",
-        "imageUrl": "https://loremflickr.com/400/300/put"
+        "imageUrl": "https://loremflickr.com/400/300/put",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8A%E3%81%8F__%E7%BD%AE%E3%81%8F__3f189d71.mp3"
       },
       {
         "kanji": "研究する",
@@ -5003,7 +5034,8 @@
         "romaji": "seki",
         "meaning": "tempat duduk",
         "imageQuery": "seat",
-        "imageUrl": "https://loremflickr.com/400/300/seat"
+        "imageUrl": "https://loremflickr.com/400/300/seat",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%9B%E3%81%8D__%E5%B8%AD__2abb9e46.mp3"
       },
       {
         "kanji": "旅行会社",
@@ -5339,7 +5371,8 @@
         "romaji": "kami",
         "meaning": "rambut",
         "imageQuery": "hair",
-        "imageUrl": "https://loremflickr.com/400/300/hair"
+        "imageUrl": "https://loremflickr.com/400/300/hair",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%BF__%E9%AB%AA__f7e85fb5.mp3"
       },
       {
         "kanji": "体",
@@ -5427,7 +5460,8 @@
         "romaji": "ha",
         "meaning": "gigi",
         "imageQuery": "tooth",
-        "imageUrl": "https://loremflickr.com/400/300/tooth"
+        "imageUrl": "https://loremflickr.com/400/300/tooth",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF__%E6%AD%AF__2eb51e4f.mp3"
       },
       {
         "kanji": "鼻",
@@ -5435,7 +5469,8 @@
         "romaji": "hana",
         "meaning": "hidung",
         "imageQuery": "nose",
-        "imageUrl": "https://loremflickr.com/400/300/nose"
+        "imageUrl": "https://loremflickr.com/400/300/nose",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF%E3%81%AA__%E9%BC%BB__6cf64cfd.mp3"
       },
       {
         "kanji": "ボタン",
@@ -5728,7 +5763,8 @@
         "romaji": "kaze",
         "meaning": "pilek; flu ringan",
         "imageQuery": "cold",
-        "imageUrl": "https://loremflickr.com/400/300/cold"
+        "imageUrl": "https://loremflickr.com/400/300/cold",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%9C__%E9%A2%A8%E9%82%AA__f661a980.mp3"
       },
       {
         "kanji": "薬",
@@ -5845,7 +5881,8 @@
         "romaji": "hikimasu",
         "meaning": "memainkan (alat musik)",
         "imageQuery": "play music",
-        "imageUrl": "https://loremflickr.com/400/300/music"
+        "imageUrl": "https://loremflickr.com/400/300/music",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B2%E3%81%8D%E3%81%BE%E3%81%99__%E5%BC%BE%E3%81%8D%E3%81%BE%E3%81%99__c3b3aa4b.mp3"
       },
       {
         "kanji": "歌います",
@@ -5877,7 +5914,8 @@
         "romaji": "hikimasu",
         "meaning": "menarik",
         "imageQuery": "pull",
-        "imageUrl": "https://loremflickr.com/400/300/pull"
+        "imageUrl": "https://loremflickr.com/400/300/pull",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B2%E3%81%8D%E3%81%BE%E3%81%99__%E5%BC%95%E3%81%8D%E3%81%BE%E3%81%99__f8f223d0.mp3"
       },
       {
         "kanji": "換えます",
@@ -5885,7 +5923,8 @@
         "romaji": "kaemasu",
         "meaning": "menukar",
         "imageQuery": "exchange",
-        "imageUrl": "https://loremflickr.com/400/300/exchange"
+        "imageUrl": "https://loremflickr.com/400/300/exchange",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%88%E3%81%BE%E3%81%99__%E6%8F%9B%E3%81%88%E3%81%BE%E3%81%99__ce4837df.mp3"
       },
       {
         "kanji": "練習します",
@@ -5965,7 +6004,8 @@
         "romaji": "ha",
         "meaning": "gigi",
         "imageQuery": "teeth",
-        "imageUrl": "https://loremflickr.com/400/300/teeth"
+        "imageUrl": "https://loremflickr.com/400/300/teeth",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF__%E6%AD%AF__2eb51e4f.mp3"
       },
       {
         "kanji": "磨きます",
@@ -6210,7 +6250,8 @@
         "romaji": "tomarimasu",
         "meaning": "menginap",
         "imageQuery": "stay overnight",
-        "imageUrl": "https://loremflickr.com/400/300/hotel"
+        "imageUrl": "https://loremflickr.com/400/300/hotel",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A8%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%99__%E6%B3%8A%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%99__e1fab615.mp3"
       },
       {
         "kanji": "参加します",
@@ -6258,7 +6299,8 @@
         "romaji": "kaimasu",
         "meaning": "memelihara",
         "imageQuery": "keep pet",
-        "imageUrl": "https://loremflickr.com/400/300/pet"
+        "imageUrl": "https://loremflickr.com/400/300/pet",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%84%E3%81%BE%E3%81%99__%E9%A3%BC%E3%81%84%E3%81%BE%E3%81%99__0ba4f288.mp3"
       },
       {
         "kanji": "鳴ります",
@@ -6506,7 +6548,8 @@
         "romaji": "hi",
         "meaning": "matahari; sinar matahari",
         "imageQuery": "sunlight",
-        "imageUrl": "https://loremflickr.com/400/300/sunlight"
+        "imageUrl": "https://loremflickr.com/400/300/sunlight",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B2__%E9%99%BD__a8ef5376.mp3"
       },
       {
         "kanji": "練習",
@@ -6546,7 +6589,8 @@
         "romaji": "hi",
         "meaning": "hari; tanggal",
         "imageQuery": "calendar day",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "imageUrl": "https://loremflickr.com/400/300/calendar",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B2__%E6%97%A5__1fad595e.mp3"
       },
       {
         "kanji": "だんだん",
@@ -6711,7 +6755,8 @@
         "romaji": "mimasu",
         "meaning": "melihat",
         "imageQuery": "see",
-        "imageUrl": "https://loremflickr.com/400/300/see"
+        "imageUrl": "https://loremflickr.com/400/300/see",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%BF%E3%81%BE%E3%81%99__%E8%A6%8B%E3%81%BE%E3%81%99__5de72a2b.mp3"
       },
       {
         "kanji": "食べます",
@@ -6735,7 +6780,8 @@
         "romaji": "kimasu",
         "meaning": "datang",
         "imageQuery": "come",
-        "imageUrl": "https://loremflickr.com/400/300/come"
+        "imageUrl": "https://loremflickr.com/400/300/come",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8D%E3%81%BE%E3%81%99__%E6%9D%A5%E3%81%BE%E3%81%99__163fa127.mp3"
       },
       {
         "kanji": "します",
@@ -6791,7 +6837,8 @@
         "romaji": "yasui",
         "meaning": "murah",
         "imageQuery": "cheap",
-        "imageUrl": "https://loremflickr.com/400/300/cheap"
+        "imageUrl": "https://loremflickr.com/400/300/cheap",
+        "minnaAudioUrl": "/audio/vocab/%E3%82%84%E3%81%99%E3%81%84__%E5%AE%89%E3%81%84__2049ad47.mp3"
       },
       {
         "kanji": "静か",
@@ -7132,7 +7179,8 @@
         "romaji": "kaze",
         "meaning": "angin",
         "imageQuery": "wind",
-        "imageUrl": "https://loremflickr.com/400/300/wind"
+        "imageUrl": "https://loremflickr.com/400/300/wind",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%9C__%E9%A2%A8__e827302a.mp3"
       },
       {
         "kanji": "天気",
@@ -7497,7 +7545,8 @@
         "romaji": "kimasu",
         "meaning": "memakai (pakaian)",
         "imageQuery": "wear",
-        "imageUrl": "https://loremflickr.com/400/300/wear"
+        "imageUrl": "https://loremflickr.com/400/300/wear",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8D%E3%81%BE%E3%81%99__%E7%9D%80%E3%81%BE%E3%81%99__b050e814.mp3"
       },
       {
         "kanji": "知ります",
@@ -7529,7 +7578,8 @@
         "romaji": "kakemasu",
         "meaning": "menelepon",
         "imageQuery": "call",
-        "imageUrl": "https://loremflickr.com/400/300/call"
+        "imageUrl": "https://loremflickr.com/400/300/call",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%91%E3%81%BE%E3%81%99__%E3%81%8B%E3%81%91%E3%81%BE%E3%81%99__0156ecc5.mp3"
       },
       {
         "kanji": "飾ります",
@@ -7593,7 +7643,8 @@
         "romaji": "kikai",
         "meaning": "mesin",
         "imageQuery": "machine",
-        "imageUrl": "https://loremflickr.com/400/300/machine"
+        "imageUrl": "https://loremflickr.com/400/300/machine",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8D%E3%81%8B%E3%81%84__%E6%A9%9F%E6%A2%B0__9031e52a.mp3"
       },
       {
         "kanji": "本",
@@ -7886,7 +7937,8 @@
         "romaji": "torimasu",
         "meaning": "mengambil",
         "imageQuery": "take",
-        "imageUrl": "https://loremflickr.com/400/300/take"
+        "imageUrl": "https://loremflickr.com/400/300/take",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A8%E3%82%8A%E3%81%BE%E3%81%99__%E5%8F%96%E3%82%8A%E3%81%BE%E3%81%99__73285047.mp3"
       },
       {
         "kanji": "故障",
@@ -7990,7 +8042,8 @@
         "romaji": "kaeru",
         "meaning": "mengubah",
         "imageQuery": "change",
-        "imageUrl": "https://loremflickr.com/400/300/change"
+        "imageUrl": "https://loremflickr.com/400/300/change",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%88%E3%82%8B__%E5%A4%89%E3%81%88%E3%82%8B__fdce666d.mp3"
       },
       {
         "kanji": "寂しい",
@@ -8054,7 +8107,8 @@
         "romaji": "hashi",
         "meaning": "jembatan",
         "imageQuery": "bridge",
-        "imageUrl": "https://loremflickr.com/400/300/bridge"
+        "imageUrl": "https://loremflickr.com/400/300/bridge",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF%E3%81%97__%E6%A9%8B__898a174e.mp3"
       },
       {
         "kanji": "湯",
@@ -8368,7 +8422,8 @@
         "romaji": "tsukimasu",
         "meaning": "tiba",
         "imageQuery": "arrive",
-        "imageUrl": "https://loremflickr.com/400/300/arrive"
+        "imageUrl": "https://loremflickr.com/400/300/arrive",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A4%E3%81%8D%E3%81%BE%E3%81%99__%E7%9D%80%E3%81%8D%E3%81%BE%E3%81%99__de07dfdb.mp3"
       },
       {
         "kanji": "太ります",
@@ -8400,7 +8455,8 @@
         "romaji": "hikimasu",
         "meaning": "menarik",
         "imageQuery": "pull",
-        "imageUrl": "https://loremflickr.com/400/300/pull"
+        "imageUrl": "https://loremflickr.com/400/300/pull",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B2%E3%81%8D%E3%81%BE%E3%81%99__%E5%BC%95%E3%81%8D%E3%81%BE%E3%81%99__f8f223d0.mp3"
       },
       {
         "kanji": "変わります",
@@ -8496,7 +8552,8 @@
         "romaji": "kaemasu",
         "meaning": "mengubah",
         "imageQuery": "change",
-        "imageUrl": "https://loremflickr.com/400/300/change"
+        "imageUrl": "https://loremflickr.com/400/300/change",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%88%E3%81%BE%E3%81%99__%E5%A4%89%E3%81%88%E3%81%BE%E3%81%99__df26f9c1.mp3"
       },
       {
         "kanji": "選びます",
@@ -8552,7 +8609,8 @@
         "romaji": "oku",
         "meaning": "seratus juta",
         "imageQuery": "hundred million",
-        "imageUrl": "https://loremflickr.com/400/300/hundred-million"
+        "imageUrl": "https://loremflickr.com/400/300/hundred-million",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8A%E3%81%8F__%E5%84%84__edd74952.mp3"
       },
       {
         "kanji": "事",
@@ -8560,7 +8618,8 @@
         "romaji": "koto",
         "meaning": "hal; perkara",
         "imageQuery": "matter",
-        "imageUrl": "https://loremflickr.com/400/300/matter"
+        "imageUrl": "https://loremflickr.com/400/300/matter",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%93%E3%81%A8__%E4%BA%8B__e4674203.mp3"
       },
       {
         "kanji": "チャンス",
@@ -8600,7 +8659,8 @@
         "romaji": "koto",
         "meaning": "hal; perkara; sesuatu (nomina abstrak)",
         "imageQuery": "thing; matter",
-        "imageUrl": "https://loremflickr.com/400/300/thing-matter"
+        "imageUrl": "https://loremflickr.com/400/300/thing-matter",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%93%E3%81%A8__%E3%81%93%E3%81%A8__e8d82879.mp3"
       }
     ]
   },
@@ -8613,7 +8673,8 @@
         "romaji": "mimasu",
         "meaning": "memeriksa kondisi pasien (oleh dokter)",
         "imageQuery": "doctor examination",
-        "imageUrl": "https://loremflickr.com/400/300/doctor"
+        "imageUrl": "https://loremflickr.com/400/300/doctor",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%BF%E3%81%BE%E3%81%99__%E8%A8%BA%E3%81%BE%E3%81%99__ce5f696c.mp3"
       },
       {
         "kanji": "探します",
@@ -8621,7 +8682,8 @@
         "romaji": "sagashimasu",
         "meaning": "mencari",
         "imageQuery": "look for",
-        "imageUrl": "https://loremflickr.com/400/300/look-for"
+        "imageUrl": "https://loremflickr.com/400/300/look-for",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%95%E3%81%8C%E3%81%97%E3%81%BE%E3%81%99__%E6%8E%A2%E3%81%97%E3%81%BE%E3%81%99__e8deafb6.mp3"
       },
       {
         "kanji": "捜します",
@@ -8629,7 +8691,8 @@
         "romaji": "sagashimasu",
         "meaning": "mencari atau menelusuri",
         "imageQuery": "search",
-        "imageUrl": "https://loremflickr.com/400/300/search"
+        "imageUrl": "https://loremflickr.com/400/300/search",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%95%E3%81%8C%E3%81%97%E3%81%BE%E3%81%99__%E6%8D%9C%E3%81%97%E3%81%BE%E3%81%99__bd2bc158.mp3"
       },
       {
         "kanji": "やります",
@@ -8805,7 +8868,8 @@
         "romaji": "bin",
         "meaning": "botol",
         "imageQuery": "bottle",
-        "imageUrl": "https://loremflickr.com/400/300/bottle"
+        "imageUrl": "https://loremflickr.com/400/300/bottle",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B3%E3%82%93__%E7%93%B6__6cf6729d.mp3"
       },
       {
         "kanji": "缶",
@@ -9026,7 +9090,8 @@
         "romaji": "itsuka",
         "meaning": "suatu hari; kapan-kapan",
         "imageQuery": "someday, sometime",
-        "imageUrl": "https://loremflickr.com/400/300/someday-sometime"
+        "imageUrl": "https://loremflickr.com/400/300/someday-sometime",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%84%E3%81%A4%E3%81%8B__%E3%81%84%E3%81%A4%E3%81%8B__9477b5ff.mp3"
       },
       {
         "kanji": "素晴らしい",
@@ -9167,7 +9232,8 @@
         "romaji": "shuukan",
         "meaning": "kebiasaan",
         "imageQuery": "habit",
-        "imageUrl": "https://loremflickr.com/400/300/habit"
+        "imageUrl": "https://loremflickr.com/400/300/habit",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%97%E3%82%85%E3%81%86%E3%81%8B%E3%82%93__%E7%BF%92%E6%85%A3__a90a48d6.mp3"
       },
       {
         "kanji": "努力",
@@ -9348,7 +9414,8 @@
         "romaji": "tomarimasu",
         "meaning": "berhenti",
         "imageQuery": "stop",
-        "imageUrl": "https://loremflickr.com/400/300/stop"
+        "imageUrl": "https://loremflickr.com/400/300/stop",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A8%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%99__%E6%AD%A2%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%99__5cb2d92d.mp3"
       },
       {
         "kanji": "壊れます",
@@ -9364,7 +9431,8 @@
         "romaji": "tsukimasu",
         "meaning": "menyala",
         "imageQuery": "turn on",
-        "imageUrl": "https://loremflickr.com/400/300/on"
+        "imageUrl": "https://loremflickr.com/400/300/on",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A4%E3%81%8D%E3%81%BE%E3%81%99__%E3%81%A4%E3%81%8D%E3%81%BE%E3%81%99__a29ce137.mp3"
       },
       {
         "kanji": "消えます",
@@ -9420,7 +9488,8 @@
         "romaji": "tsukimasu",
         "meaning": "terpasang; terdapat (misalnya kantong pada pakaian)",
         "imageQuery": "pocket attached to a shirt",
-        "imageUrl": "https://loremflickr.com/400/300/pocket"
+        "imageUrl": "https://loremflickr.com/400/300/pocket",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A4%E3%81%8D%E3%81%BE%E3%81%99__%E4%BB%98%E3%81%8D%E3%81%BE%E3%81%99__389b2e13.mp3"
       },
       {
         "kanji": "外れます",
@@ -9444,7 +9513,8 @@
         "romaji": "kakarimasu",
         "meaning": "terkunci",
         "imageQuery": "be locked",
-        "imageUrl": "https://loremflickr.com/400/300/be-locked"
+        "imageUrl": "https://loremflickr.com/400/300/be-locked",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%99__%E6%8E%9B%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%99__1a5009af.mp3"
       },
       {
         "kanji": "片づけます",
@@ -9468,7 +9538,8 @@
         "romaji": "fukimasu",
         "meaning": "mengelap",
         "imageQuery": "wipe",
-        "imageUrl": "https://loremflickr.com/400/300/wipe"
+        "imageUrl": "https://loremflickr.com/400/300/wipe",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B5%E3%81%8D%E3%81%BE%E3%81%99__%E6%8B%AD%E3%81%8D%E3%81%BE%E3%81%99__7a82b099.mp3"
       },
       {
         "kanji": "お皿",
@@ -9601,7 +9672,8 @@
         "romaji": "kakemasu",
         "meaning": "menggantung",
         "imageQuery": "hang",
-        "imageUrl": "https://loremflickr.com/400/300/hang"
+        "imageUrl": "https://loremflickr.com/400/300/hang",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%91%E3%81%BE%E3%81%99__%E6%8E%9B%E3%81%91%E3%81%BE%E3%81%99__06dc2f55.mp3"
       },
       {
         "kanji": "並べます",
@@ -9617,7 +9689,8 @@
         "romaji": "okimasu",
         "meaning": "meletakkan",
         "imageQuery": "put",
-        "imageUrl": "https://loremflickr.com/400/300/put"
+        "imageUrl": "https://loremflickr.com/400/300/put",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8A%E3%81%8D%E3%81%BE%E3%81%99__%E7%BD%AE%E3%81%8D%E3%81%BE%E3%81%99__c1c4cc13.mp3"
       },
       {
         "kanji": "用意します",
@@ -10070,7 +10143,8 @@
         "romaji": "kodomotachi",
         "meaning": "anak-anak",
         "imageQuery": "children",
-        "imageUrl": "https://loremflickr.com/400/300/children"
+        "imageUrl": "https://loremflickr.com/400/300/children",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%93%E3%81%A9%E3%82%82%E3%81%9F%E3%81%A1__%E5%AD%90%E4%BE%9B%E3%81%9F%E3%81%A1__b0d0ba16.mp3"
       }
     ]
   },
@@ -10147,7 +10221,8 @@
         "romaji": "hikimasu",
         "meaning": "terkena atau tertular (misalnya flu)",
         "imageQuery": "catch [a cold]",
-        "imageUrl": "https://loremflickr.com/400/300/catch-a-cold"
+        "imageUrl": "https://loremflickr.com/400/300/catch-a-cold",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B2%E3%81%8D%E3%81%BE%E3%81%99__%E3%81%B2%E3%81%8D%E3%81%BE%E3%81%99__30fd262f.mp3"
       },
       {
         "kanji": "冷やします",
@@ -10219,7 +10294,8 @@
         "romaji": "seki",
         "meaning": "batuk",
         "imageQuery": "cough",
-        "imageUrl": "https://loremflickr.com/400/300/cough"
+        "imageUrl": "https://loremflickr.com/400/300/cough",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%9B%E3%81%8D__%E5%92%B3__c4b31eb4.mp3"
       },
       {
         "kanji": "インフルエンザ",
@@ -10581,7 +10657,8 @@
         "romaji": "orimasu",
         "meaning": "melipat; mematahkan (benda yang panjang/tipis)",
         "imageQuery": "bend, fold",
-        "imageUrl": "https://loremflickr.com/400/300/bend-fold"
+        "imageUrl": "https://loremflickr.com/400/300/bend-fold",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99__%E6%8A%98%E3%82%8A%E3%81%BE%E3%81%99__4c5d586b.mp3"
       },
       {
         "kanji": "気がつきます",
@@ -10597,7 +10674,8 @@
         "romaji": "tsukemasu",
         "meaning": "mencelupkan; menambahkan (misalnya saus/kecap)",
         "imageQuery": "put [in soy sauce]",
-        "imageUrl": "https://loremflickr.com/400/300/put-in-soy-sauce"
+        "imageUrl": "https://loremflickr.com/400/300/put-in-soy-sauce",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A4%E3%81%91%E3%81%BE%E3%81%99__%E3%81%A4%E3%81%91%E3%81%BE%E3%81%99__40ee84f7.mp3"
       },
       {
         "kanji": "質問します",
@@ -10637,7 +10715,8 @@
         "romaji": "sen",
         "meaning": "garis",
         "imageQuery": "line",
-        "imageUrl": "https://loremflickr.com/400/300/line"
+        "imageUrl": "https://loremflickr.com/400/300/line",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%9B%E3%82%93__%E7%B7%9A__b3e53551.mp3"
       },
       {
         "kanji": "矢印",
@@ -10826,7 +10905,8 @@
         "romaji": "naorimasu",
         "meaning": "sembuh (dari penyakit)",
         "imageQuery": "recover from sickness, get well",
-        "imageUrl": "https://loremflickr.com/400/300/recover-from-sickness-get-well"
+        "imageUrl": "https://loremflickr.com/400/300/recover-from-sickness-get-well",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AA%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99__%E6%B2%BB%E3%82%8A%E3%81%BE%E3%81%99__820119fc.mp3"
       },
       {
         "kanji": "直ります",
@@ -10834,7 +10914,8 @@
         "romaji": "naorimasu",
         "meaning": "diperbaiki; kembali berfungsi atau normal",
         "imageQuery": "be fixed, be repaired",
-        "imageUrl": "https://loremflickr.com/400/300/be-fixed-be-repaired"
+        "imageUrl": "https://loremflickr.com/400/300/be-fixed-be-repaired",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AA%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99__%E7%9B%B4%E3%82%8A%E3%81%BE%E3%81%99__6dda4ce7.mp3"
       },
       {
         "kanji": "咲きます",
@@ -10858,7 +10939,8 @@
         "romaji": "tsukemasu",
         "meaning": "memberi tanda; membubuhkan tanda (misalnya lingkaran)",
         "imageQuery": "mark an item, draw a circle",
-        "imageUrl": "https://loremflickr.com/400/300/mark-item-draw-circle"
+        "imageUrl": "https://loremflickr.com/400/300/mark-item-draw-circle",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A4%E3%81%91%E3%81%BE%E3%81%99__%E4%BB%98%E3%81%91%E3%81%BE%E3%81%99__d9cc4d83.mp3"
       },
       {
         "kanji": "入力します",
@@ -10922,7 +11004,8 @@
         "romaji": "kikai",
         "meaning": "kesempatan; peluang",
         "imageQuery": "chance, opportunity",
-        "imageUrl": "https://loremflickr.com/400/300/chance-opportunity"
+        "imageUrl": "https://loremflickr.com/400/300/chance-opportunity",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8D%E3%81%8B%E3%81%84__%E6%A9%9F%E4%BC%9A__e60b118c.mp3"
       },
       {
         "kanji": "許可",
@@ -10978,7 +11061,8 @@
         "romaji": "ha",
         "meaning": "daun",
         "imageQuery": "leaf",
-        "imageUrl": "https://loremflickr.com/400/300/leaf"
+        "imageUrl": "https://loremflickr.com/400/300/leaf",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AF__%E8%91%89__4d544c89.mp3"
       },
       {
         "kanji": "ひも",
@@ -11143,7 +11227,8 @@
         "romaji": "sugimasu",
         "meaning": "melewati; berlalu; (waktu) sudah lewat",
         "imageQuery": "time passing, go past",
-        "imageUrl": "https://loremflickr.com/400/300/time-passing"
+        "imageUrl": "https://loremflickr.com/400/300/time-passing",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%99%E3%81%8E%E3%81%BE%E3%81%99__%E9%81%8E%E3%81%8E%E3%81%BE%E3%81%99__00cd1d94.mp3"
       },
       {
         "kanji": "電子～",
@@ -11279,7 +11364,8 @@
         "romaji": "aimasu",
         "meaning": "mengalami atau tertimpa kejadian buruk, misalnya kecelakaan atau bencana",
         "imageQuery": "encounter an accident, experience trouble",
-        "imageUrl": "https://loremflickr.com/400/300/accident-trouble"
+        "imageUrl": "https://loremflickr.com/400/300/accident-trouble",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%84%E3%81%BE%E3%81%99__%E9%81%AD%E3%81%84%E3%81%BE%E3%81%99__92a4d7d6.mp3"
       },
       {
         "kanji": "腐ります",
@@ -11348,7 +11434,8 @@
         "romaji": "torimasu",
         "meaning": "mencuri; mengambil milik orang lain tanpa izin",
         "imageQuery": "stolen property, theft prevention",
-        "imageUrl": "https://loremflickr.com/400/300/stolen-property"
+        "imageUrl": "https://loremflickr.com/400/300/stolen-property",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A8%E3%82%8A%E3%81%BE%E3%81%99__%E7%9B%97%E3%82%8A%E3%81%BE%E3%81%99__101a780e.mp3"
       },
       {
         "kanji": "踏みます",
@@ -11625,7 +11712,8 @@
         "romaji": "iremasu",
         "meaning": "menyalakan daya listrik atau perangkat (電源を入れます); memasukkan sesuatu",
         "imageQuery": "turn on a power switch",
-        "imageUrl": "https://loremflickr.com/400/300/power-switch"
+        "imageUrl": "https://loremflickr.com/400/300/power-switch",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%84%E3%82%8C%E3%81%BE%E3%81%99__%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99__1a2ada34.mp3"
       },
       {
         "kanji": "気持ちがいい",
@@ -12006,7 +12094,8 @@
         "romaji": "ureshii",
         "meaning": "senang; gembira karena sesuatu yang menyenangkan terjadi",
         "imageQuery": "happy cheerful expression",
-        "imageUrl": "https://loremflickr.com/400/300/happy"
+        "imageUrl": "https://loremflickr.com/400/300/happy",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%86%E3%82%8C%E3%81%97%E3%81%84__%E5%AC%89%E3%81%97%E3%81%84__7c492014.mp3"
       },
       {
         "kanji": "悲しい",
@@ -12155,7 +12244,8 @@
         "romaji": "aimasu",
         "meaning": "cocok; pas",
         "imageQuery": "[the size] fit",
-        "imageUrl": "https://loremflickr.com/400/300/the-size-fit"
+        "imageUrl": "https://loremflickr.com/400/300/the-size-fit",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%84%E3%81%BE%E3%81%99__%E5%90%88%E3%81%84%E3%81%BE%E3%81%99__93f495c7.mp3"
       },
       {
         "kanji": "出発します",
@@ -12323,7 +12413,8 @@
         "romaji": "bin",
         "meaning": "penerbangan; nomor penerbangan",
         "imageQuery": "flight (number)",
-        "imageUrl": "https://loremflickr.com/400/300/flight-number"
+        "imageUrl": "https://loremflickr.com/400/300/flight-number",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B3%E3%82%93__%E4%BE%BF__a404f432.mp3"
       },
       {
         "kanji": "～個",
@@ -12488,7 +12579,8 @@
         "romaji": "itadakimasu",
         "meaning": "menerima (rendah hati)",
         "imageQuery": "receive",
-        "imageUrl": "https://loremflickr.com/400/300/receive"
+        "imageUrl": "https://loremflickr.com/400/300/receive",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99__%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99__537cf36d.mp3"
       },
       {
         "kanji": "くださいます",
@@ -12989,7 +13081,8 @@
         "romaji": "kakarimasu",
         "meaning": "membutuhkan (waktu/uang)",
         "imageQuery": "take",
-        "imageUrl": "https://loremflickr.com/400/300/take"
+        "imageUrl": "https://loremflickr.com/400/300/take",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%99__%E3%81%8B%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%99__302b2a5f.mp3"
       },
       {
         "kanji": "目的",
@@ -13029,7 +13122,8 @@
         "romaji": "kami",
         "meaning": "kertas",
         "imageQuery": "paper",
-        "imageUrl": "https://loremflickr.com/400/300/paper"
+        "imageUrl": "https://loremflickr.com/400/300/paper",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%BF__%E7%B4%99__c640d06c.mp3"
       },
       {
         "kanji": "切ります",
@@ -13173,7 +13267,8 @@
         "romaji": "kodomotachi",
         "meaning": "anak-anak",
         "imageQuery": "children",
-        "imageUrl": "https://loremflickr.com/400/300/children"
+        "imageUrl": "https://loremflickr.com/400/300/children",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%93%E3%81%A9%E3%82%82%E3%81%9F%E3%81%A1__%E5%AD%90%E3%81%A9%E3%82%82%E3%81%9F%E3%81%A1__3785fcf6.mp3"
       },
       {
         "kanji": "関係",
@@ -13466,7 +13561,8 @@
         "romaji": "ureshii",
         "meaning": "senang",
         "imageQuery": "happy",
-        "imageUrl": "https://loremflickr.com/400/300/happy"
+        "imageUrl": "https://loremflickr.com/400/300/happy",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%86%E3%82%8C%E3%81%97%E3%81%84__%E3%81%86%E3%82%8C%E3%81%97%E3%81%84__1cdff1d5.mp3"
       },
       {
         "kanji": "悲しい",
@@ -13610,7 +13706,8 @@
         "romaji": "nakunarimasu",
         "meaning": "habis; tidak tersisa",
         "imageQuery": "[petrol, gasoline] run out",
-        "imageUrl": "https://loremflickr.com/400/300/petrol-gasoline-run-out"
+        "imageUrl": "https://loremflickr.com/400/300/petrol-gasoline-run-out",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99__%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99__66fe0bc7.mp3"
       },
       {
         "kanji": "幸せな",
@@ -13658,7 +13755,8 @@
         "romaji": "hi",
         "meaning": "api",
         "imageQuery": "fire",
-        "imageUrl": "https://loremflickr.com/400/300/fire"
+        "imageUrl": "https://loremflickr.com/400/300/fire",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B2__%E7%81%AB__99980f6c.mp3"
       },
       {
         "kanji": "センス",
@@ -13711,7 +13809,8 @@
         "romaji": "sugimasu",
         "meaning": "terlalu",
         "imageQuery": "too much",
-        "imageUrl": "https://loremflickr.com/400/300/too"
+        "imageUrl": "https://loremflickr.com/400/300/too",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%99%E3%81%8E%E3%81%BE%E3%81%99__%E3%81%99%E3%81%8E%E3%81%BE%E3%81%99__c7de82b7.mp3"
       },
       {
         "kanji": "やすい",
@@ -13719,7 +13818,8 @@
         "romaji": "yasui",
         "meaning": "mudah untuk",
         "imageQuery": "easy",
-        "imageUrl": "https://loremflickr.com/400/300/easy"
+        "imageUrl": "https://loremflickr.com/400/300/easy",
+        "minnaAudioUrl": "/audio/vocab/%E3%82%84%E3%81%99%E3%81%84__%E3%82%84%E3%81%99%E3%81%84__02b56117.mp3"
       },
       {
         "kanji": "にくい",
@@ -13815,7 +13915,8 @@
         "romaji": "atsui",
         "meaning": "tebal",
         "imageQuery": "thick",
-        "imageUrl": "https://loremflickr.com/400/300/thick"
+        "imageUrl": "https://loremflickr.com/400/300/thick",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%A4%E3%81%84__%E5%8E%9A%E3%81%84__14ecbbd1.mp3"
       },
       {
         "kanji": "薄い",
@@ -13919,7 +14020,8 @@
         "romaji": "okimasu",
         "meaning": "terjadi",
         "imageQuery": "[an accident] happen",
-        "imageUrl": "https://loremflickr.com/400/300/an-accident-happen"
+        "imageUrl": "https://loremflickr.com/400/300/an-accident-happen",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8A%E3%81%8D%E3%81%BE%E3%81%99__%E8%B5%B7%E3%81%8D%E3%81%BE%E3%81%99__4f993e72.mp3"
       },
       {
         "kanji": "調節します",
@@ -14806,7 +14908,8 @@
         "romaji": "fukimasu",
         "meaning": "bertiup",
         "imageQuery": "[wind] blow",
-        "imageUrl": "https://loremflickr.com/400/300/wind-blow"
+        "imageUrl": "https://loremflickr.com/400/300/wind-blow",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%B5%E3%81%8D%E3%81%BE%E3%81%99__%E5%90%B9%E3%81%8D%E3%81%BE%E3%81%99__256d7825.mp3"
       },
       {
         "kanji": "亡くなります",
@@ -14814,7 +14917,8 @@
         "romaji": "nakunarimasu",
         "meaning": "meninggal dunia",
         "imageQuery": "pass away",
-        "imageUrl": "https://loremflickr.com/400/300/pass-away"
+        "imageUrl": "https://loremflickr.com/400/300/pass-away",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99__%E4%BA%A1%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99__95d1459c.mp3"
       },
       {
         "kanji": "データ",
@@ -15376,7 +15480,8 @@
         "romaji": "kakemasu",
         "meaning": "duduk (di kursi)",
         "imageQuery": "sit on [a chair]",
-        "imageUrl": "https://loremflickr.com/400/300/sit-on-a-chair"
+        "imageUrl": "https://loremflickr.com/400/300/sit-on-a-chair",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8B%E3%81%91%E3%81%BE%E3%81%99__%E6%8E%9B%E3%81%91%E3%81%BE%E3%81%99__06dc2f55.mp3"
       },
       {
         "kanji": "過ごします",
@@ -15613,7 +15718,8 @@
         "romaji": "iremasu",
         "meaning": "menyeduh (kopi atau teh)",
         "imageQuery": "make [coffee]",
-        "imageUrl": "https://loremflickr.com/400/300/make-coffee"
+        "imageUrl": "https://loremflickr.com/400/300/make-coffee",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%84%E3%82%8C%E3%81%BE%E3%81%99__%E6%B7%B9%E3%82%8C%E3%81%BE%E3%81%99__a8c278a8.mp3"
       },
       {
         "kanji": "初めに",
@@ -15645,7 +15751,8 @@
         "romaji": "orimasu",
         "meaning": "ada (bentuk rendah hati)",
         "imageQuery": "be",
-        "imageUrl": "https://loremflickr.com/400/300/be"
+        "imageUrl": "https://loremflickr.com/400/300/be",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99__%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99__5477bff5.mp3"
       },
       {
         "kanji": "頂きます",
@@ -15653,7 +15760,8 @@
         "romaji": "itadakimasu",
         "meaning": "menerima; makan atau minum (bentuk rendah hati)",
         "imageQuery": "eat, drink, receive",
-        "imageUrl": "https://loremflickr.com/400/300/eat-drink-receive"
+        "imageUrl": "https://loremflickr.com/400/300/eat-drink-receive",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99__%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%99__62c6bcb2.mp3"
       },
       {
         "kanji": "存じます",
@@ -15749,7 +15857,8 @@
         "romaji": "torimasu",
         "meaning": "merekam (video)",
         "imageQuery": "record [on video]",
-        "imageUrl": "https://loremflickr.com/400/300/record-on-video"
+        "imageUrl": "https://loremflickr.com/400/300/record-on-video",
+        "minnaAudioUrl": "/audio/vocab/%E3%81%A8%E3%82%8A%E3%81%BE%E3%81%99__%E6%92%AE%E3%82%8A%E3%81%BE%E3%81%99__43e1e8ef.mp3"
       },
       {
         "kanji": "賞金",
