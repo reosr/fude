@@ -40,20 +40,27 @@ const Quiz = dynamic(() => import("../../components/Quiz"), {
   ),
 });
 
-// Tombol kembali khusus tampilan HP; posisinya disisihkan dari chip profil di tengah.
+// Tombol kembali mengambang; pada materi panjang posisinya tetap saat halaman digulir.
 function MobileLearningBackControl({
   label,
   href,
   onClick,
+  desktopFixed = false,
 }: {
   label: string;
   href?: string;
   onClick?: () => void;
+  desktopFixed?: boolean;
 }) {
   const className = "fude-back-action fude-mobile-back-link pointer-events-auto";
 
   return (
-    <div data-mobile-back-scope="minna-lesson" className="pointer-events-none fixed left-3 top-3 z-[55] md:left-[17rem] md:top-5">
+    <div
+      data-mobile-back-scope={desktopFixed ? "minna-lesson" : undefined}
+      className={`pointer-events-none fixed left-3 top-3 z-[55] ${
+        desktopFixed ? "md:left-[17rem] md:top-5" : "md:hidden"
+      }`}
+    >
       {href ? (
         <Link href={href} aria-label={`Kembali ke ${label}`} title={`Kembali ke ${label}`} className={className}>
           <ArrowLeft size={14} className="text-[#D9B66D]" />
@@ -570,6 +577,7 @@ export default function Home() {
     <>
     <MobileLearningBackControl
       label="Kembali"
+      desktopFixed
       onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
     />
     <div className="max-w-5xl mx-auto space-y-8 pb-10">
