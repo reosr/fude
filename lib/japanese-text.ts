@@ -271,14 +271,20 @@ export function addRubyFromParentheticalReadings(value: string): string {
     const resolved = getParentheticalWord(trimmedBefore, match[1]);
 
     if (resolved) {
-      const ruby = resolved.segments.map((segment) =>
-        segment.reading
-          ? `<ruby>${escapeRubyText(segment.text)}<rt>${escapeRubyText(segment.reading)}</rt></ruby>`
-          : segment.text
-      ).join("");
+      // Pertahankan seluruh bentuk kata (termasuk okurigana), lalu tampilkan
+      // bacaan lengkap dalam kurung sebaris: 通学する (つうがくする).
+      const completeWord = trimmedBefore.slice(resolved.start);
+      const separator = trailingWhitespace || " ";
+      const inlineReading =
+        `<span class="furigana-parenthetical-reading">(${escapeRubyText(match[1])})</span>`;
       const gloss = match[2]?.trim();
       const preservedGloss = gloss ? `（${gloss}）` : "";
-      result += trimmedBefore.slice(0, resolved.start) + ruby + trailingWhitespace + preservedGloss;
+      result +=
+        trimmedBefore.slice(0, resolved.start) +
+        escapeRubyText(completeWord) +
+        separator +
+        inlineReading +
+        preservedGloss;
     } else {
       result += before + match[0];
     }
