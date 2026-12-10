@@ -50,7 +50,7 @@ function MobileLearningBackControl({
   href?: string;
   onClick?: () => void;
 }) {
-  const className = "fude-back-action pointer-events-auto";
+  const className = "fude-back-action fude-mobile-back-link pointer-events-auto";
 
   return (
     <div className="pointer-events-none fixed left-3 top-3 z-[55] md:hidden">
@@ -576,8 +576,8 @@ export default function Home() {
             <div className="relative -mx-4 mb-2 px-4 py-2 lg:mx-0 lg:px-0 lg:py-3 pointer-events-none">
         <div className="flex w-full items-center justify-between gap-3 rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 px-3 py-2 shadow-[0_10px_28px_rgba(0,0,0,0.32)] backdrop-blur-xl lg:rounded-none lg:border-0 lg:bg-transparent lg:px-0 lg:py-0 lg:shadow-none lg:backdrop-blur-none xl:-ml-[clamp(0px,calc((100vw-77rem)/2-1rem),16rem)] xl:w-[calc(100%+clamp(0px,calc(100vw-79rem),32rem))]">
           <button type="button" onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }} className="fude-back-action hidden md:inline-flex pointer-events-auto">
-            <ArrowLeft size={16} className="fude-back-action-icon" />
-            <span className="flex flex-col leading-tight"><span>Kembali ke Daftar Materi</span><span className="text-[9px] font-medium tracking-[0.12em] opacity-65">PETA BELAJAR</span></span>
+            <ArrowLeft size={14} className="fude-back-action-icon" />
+            <span>Kembali</span>
           </button>
           <div className="pointer-events-auto ml-auto inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
             <BookOpen size={13} className="text-[#B8860B]" />
