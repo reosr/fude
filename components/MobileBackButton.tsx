@@ -83,8 +83,8 @@ export default function MobileBackButton() {
   return (
     <div
       data-mobile-back-scope={navigation.scope}
-      className={`pointer-events-none fixed left-3 top-3 z-[55] ${
-        useDesktopFixedPosition ? "md:left-[17rem] md:top-5" : "md:hidden"
+      className={`pointer-events-none fixed left-5 top-5 z-[55] ${
+        useDesktopFixedPosition ? "md:left-[18rem] md:top-6" : "md:hidden"
       }`}
     >
       <Link
