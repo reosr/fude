@@ -747,6 +747,7 @@ export default function Home() {
                       <h5 className="font-bold text-lg md:text-xl text-[#D6AD4F]">{lesson.title}</h5>
                       <JapaneseReading
                         html={formatGlossedJapaneseHtml(lesson.explanation)}
+                        rubyDisplay="inline"
                         showKana={false}
                         showRomaji={false}
                         allowIndexFallback
@@ -778,6 +779,7 @@ export default function Home() {
                             <div key={noteIndex} className="rounded-lg border border-[#44413D]/70 bg-[#121110]/50 px-3 py-3">
                               <JapaneseReading
                                 html={formatGlossedJapaneseHtml(note.title)}
+                                rubyDisplay="inline"
                                 showKana={false}
                                 showRomaji={false}
                                 allowIndexFallback
@@ -785,6 +787,7 @@ export default function Home() {
                               />
                               <JapaneseReading
                                 html={formatGlossedJapaneseHtml(note.text)}
+                                rubyDisplay="inline"
                                 showKana={false}
                                 showRomaji={false}
                                 allowIndexFallback
