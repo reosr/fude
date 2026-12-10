@@ -799,3 +799,13 @@ html[data-fude-theme="neon-pop"] .fude-orb-tertiary {
   flex: 0 0 auto;
   color: var(--fude-secondary);
 }
+
+
+/* Desktop back controls stay visible while long lessons are scrolled. */
+@media (min-width: 768px) {
+  body:has([data-mobile-back-scope="irodori-course"]) a[href="/irodori"]:not(.fude-mobile-back-link),
+  body:has([data-mobile-back-scope="practical-category"]) a[href="/ungkapan-praktis"]:not(.fude-mobile-back-link),
+  body:has([data-mobile-back-scope="irodori-lesson"]) main > div.hidden.items-center a[href^="/irodori/"]:not(.fude-mobile-back-link) {
+    display: none !important;
+  }
+}
