@@ -285,7 +285,8 @@ function containsIndonesianProse(source: string): boolean {
 }
 
 const JAPANESE_INLINE_PATTERN = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶー]+/u;
-const JAPANESE_INLINE_SPLIT_PATTERN = /([\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶー]+)/gu;
+// Sertakan tanda kurung agar bentuk 漢字（かんじ） tetap berada dalam satu segmen.
+const JAPANESE_INLINE_SPLIT_PATTERN = /([\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶー（）()]+)/gu;
 
 function renderMixedJapaneseText(
   value: string,
