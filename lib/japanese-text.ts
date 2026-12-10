@@ -259,14 +259,16 @@ export function addRubyFromParentheticalReadings(value: string): string {
   // Beberapa materi menyimpan bacaan dan arti sekaligus:
   // 交通機関（こうつうきかん / sarana transportasi）.
   // Ambil bacaan kana untuk ruby, lalu pertahankan arti Indonesianya.
-  const pattern = /[（(]([ぁ-ゖァ-ヺー]+)(?:\\s*[／/]\\s*([^）)]*))?[）)]/g;
+  const pattern = /[（(]([ぁ-ゖァ-ヺー]+)(?:\s*[／/]\s*([^）)]*))?[）)]/g;
   let cursor = 0;
   let result = "";
   let match: RegExpExecArray | null;
 
   while ((match = pattern.exec(value)) !== null) {
     const before = value.slice(cursor, match.index);
-    const resolved = getParentheticalWord(before, match[1]);
+    const trimmedBefore = before.trimEnd();
+    const trailingWhitespace = before.slice(trimmedBefore.length);
+    const resolved = getParentheticalWord(trimmedBefore, match[1]);
 
     if (resolved) {
       const ruby = resolved.segments.map((segment) =>
@@ -276,7 +278,7 @@ export function addRubyFromParentheticalReadings(value: string): string {
       ).join("");
       const gloss = match[2]?.trim();
       const preservedGloss = gloss ? `（${gloss}）` : "";
-      result += before.slice(0, resolved.start) + ruby + preservedGloss;
+      result += trimmedBefore.slice(0, resolved.start) + ruby + trailingWhitespace + preservedGloss;
     } else {
       result += before + match[0];
     }
