@@ -931,7 +931,7 @@ return (
                 </span>
                 {matchingForm && (
                   <p className="mt-2 text-xs text-[#E7C46A] leading-relaxed">
-                    Bentuk cocok: <span className="font-mincho text-sm [&_rt]:text-[0.7em] [&_rt]:text-[#D6AD4F]" dangerouslySetInnerHTML={{ __html: matchingForm.ruby }} />
+                    Bentuk cocok: <span className="furigana-inline font-mincho text-sm [&_rt]:text-[0.7em] [&_rt]:text-[#D6AD4F]" dangerouslySetInnerHTML={{ __html: matchingForm.ruby }} />
                     <span className="text-[#A3A099]"> · {matchingForm.name}</span>
                   </p>
                 )}
