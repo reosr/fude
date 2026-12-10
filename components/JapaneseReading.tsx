@@ -27,6 +27,8 @@ interface Props {
   showKanaForKanaOnly?: boolean;
   allowIndexFallback?: boolean;
   allowAutomaticRomaji?: boolean;
+  /** Otomatis memakai furigana dalam kurung pada teks kecil. */
+  rubyDisplay?: "auto" | "over" | "inline";
 }
 
 function escapeHtmlText(value: string): string {
@@ -666,6 +668,16 @@ export function IrodoriRubyText({
   return <span className={className}>{normalizedChildren}</span>;
 }
 
+function isCompactJapaneseText(className: string): boolean {
+  if (/(?:^|\\s)text-(?:xs|sm)(?:\\s|$)/.test(className)) return true;
+
+  return [...className.matchAll(/(?:^|\\s)text-\\[(\\d+(?:\\.\\d+)?)(px|rem)\\](?=\\s|$)/g)]
+    .some((match) => {
+      const size = Number(match[1]);
+      return match[2] === "px" ? size <= 14 : size <= 0.875;
+    });
+}
+
 export default function JapaneseReading({
   html,
   children,
@@ -683,8 +695,13 @@ export default function JapaneseReading({
   showKanaForKanaOnly = false,
   allowIndexFallback = false,
   allowAutomaticRomaji: allowAutomaticRomajiProp,
+  rubyDisplay = "auto",
 }: Props) {
   const shouldAllowAutomaticRomaji = allowAutomaticRomajiProp ?? true;
+  const useInlineFurigana =
+    rubyDisplay === "inline" ||
+    (rubyDisplay === "auto" && isCompactJapaneseText(contentClassName));
+  const furiganaDisplayClassName = useInlineFurigana ? " furigana-inline" : "";
   // String biasa juga dapat diberi ruby, tetapi hanya saat fallback bacaan
   // diizinkan. Soal yang menguji bacaan/penulisan kanji tetap menampilkan target
   // tanpa petunjuk otomatis agar jawabannya tidak bocor.
@@ -807,9 +824,9 @@ export default function JapaneseReading({
         html !== undefined || displayHtml !== undefined ? (
           <span
             className={
-              hasMixedLanguageProse
+              (hasMixedLanguageProse
                 ? contentClassName + " irodori-mixed-prose"
-                : contentClassName
+                : contentClassName) + furiganaDisplayClassName
             }
             dangerouslySetInnerHTML={{
               __html: hasMixedLanguageProse
@@ -820,9 +837,9 @@ export default function JapaneseReading({
         ) : (
           <span
             className={
-              hasMixedLanguageProse
+              (hasMixedLanguageProse
                 ? contentClassName + " irodori-mixed-prose"
-                : contentClassName
+                : contentClassName) + furiganaDisplayClassName
             }
           >
             {hasMixedLanguageProse
@@ -840,7 +857,7 @@ export default function JapaneseReading({
         <span className={consistentRomajiClassName + " block irodori-romaji"}>{romanization}</span>
       )}
       {showTranslation && hasTranslation && (
-        <span className={translationClassName + " block"}>{normalizedTranslation}</span>
+        <span className={translationClassName + " block" + furiganaDisplayClassName}>{normalizedTranslation}</span>
       )}
     </span>
   );
