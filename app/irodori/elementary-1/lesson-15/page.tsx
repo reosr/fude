@@ -5,6 +5,7 @@ import { useState } from "react";
 import type { ReactNode } from "react";
 import { ArrowLeft, CalendarDays, CheckCircle2, Clock3, FileText, RefreshCw, Stethoscope } from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
@@ -217,7 +218,7 @@ export default function IrodoriElementaryOneLessonFifteenPage() {
 
   <section className="space-y-4">
    <div><p className="text-[9px] font-black tracking-[0.2em] text-[#83BDB3]">ALUR DI KLINIK</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Kosakata untuk memahami arahan</h2><p className="mt-1 text-xs leading-6 text-[#A9A398]">Perhatikan kata yang digunakan petugas saat pendaftaran dan menunggu giliran.</p></div>
-   <div className="grid gap-2 sm:grid-cols-5">{[["受付","うけつけ","Pendaftaran"],["問診票","もんしんひょう","Formulir pertanyaan"],["待合室","まちあいしつ","Ruang tunggu"],["診察室","しんさつしつ","Ruang pemeriksaan"],["会計","かいけい","Pembayaran"]].map(([jp,reading,meaning],index)=><article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="text-[9px] font-black text-[#91C8BE]">0{index+1}</p><p className="mt-2 font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#91C8BE]">{reading}</p><p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p></article>)}</div>
+   <div className="grid gap-2 sm:grid-cols-5">{[["受付","うけつけ","Pendaftaran"],["問診票","もんしんひょう","Formulir pertanyaan"],["待合室","まちあいしつ","Ruang tunggu"],["診察室","しんさつしつ","Ruang pemeriksaan"],["会計","かいけい","Pembayaran"]].map(([jp,reading,meaning],index)=><article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="text-[9px] font-black text-[#91C8BE]">0{index+1}</p><p className="mt-2 font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#91C8BE]">{reading}</p><p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p><IrodoriVocabularyAudioButton word={jp} reading={reading} /></article>)}</div>
   </section>
 
   <section className="space-y-4">
