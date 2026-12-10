@@ -356,7 +356,7 @@ export default function BelanjaMinimarketPage() {
           <Lightbulb size={18} className="text-[#D9B66D]" />
           <h2 className="text-lg font-bold text-[#EAE6DD]">Etika dan kebiasaan saat berbelanja</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7]">
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
           <li><span className="font-semibold text-[#EAE6DD]">Awali dengan すみません.</span> Saat membutuhkan bantuan pegawai, ungkapan ini merupakan cara yang wajar untuk menarik perhatian dengan sopan.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Harga umumnya sudah ditetapkan.</span> Di minimarket dan sebagian besar toko biasa, menawar harga bukan kebiasaan umum. Lebih baik tanyakan apakah barang sedang diskon atau tersedia pilihan lain.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Kantong belanja.</span> Pegawai mungkin menanyakan apakah kamu memerlukan kantong. Jawab <ruby>袋<rt>ふくろ</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします jika perlu, atau <ruby>袋<rt>ふくろ</rt></ruby>はいりません jika tidak.</li>
