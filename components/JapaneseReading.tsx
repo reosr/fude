@@ -302,7 +302,7 @@ function renderMixedJapaneseText(
       const parentheticalRuby = addRubyFromParentheticalReadings(
         escapeHtmlText(part)
       );
-      if (/<ruby>/.test(parentheticalRuby)) {
+      if (/<span class="furigana-parenthetical-reading">/.test(parentheticalRuby)) {
         return (
           <span
             key={keyPrefix + "-" + index}
@@ -454,7 +454,7 @@ function renderJapaneseNodeWithRuby(node: ReactNode, keyPrefix = "reading"): Rea
     const parentheticalRuby = addRubyFromParentheticalReadings(
       escapeHtmlText(node)
     );
-    if (/<ruby>/.test(parentheticalRuby)) {
+    if (/<span class="furigana-parenthetical-reading">/.test(parentheticalRuby)) {
       return (
         <span
           key={keyPrefix}
@@ -785,7 +785,7 @@ export default function JapaneseReading({
   // indeks bacaan otomatis tetap dibatasi oleh allowIndexFallback.
   const displayHtml = sourceHtml !== undefined
     ? allowIndexFallback
-      ? addRubyFromReadingIndex(addRubyFromParentheticalReadings(sourceHtml))
+      ? addRubyFromParentheticalReadings(addRubyFromReadingIndex(sourceHtml))
       : addRubyFromParentheticalReadings(sourceHtml)
     : sourceHtml;
   const extractedReading = displayHtml !== undefined
