@@ -354,7 +354,7 @@ export default function SekolahPendidikanPage() {
           <Lightbulb size={18} className="text-[#D9B66D]" />
           <h2 className="text-lg font-bold text-[#EAE6DD]">Etika komunikasi di lingkungan belajar</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7]">
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
           <li><span className="font-semibold text-[#EAE6DD]">Sapa guru dengan <ruby>先生<rt>せんせい</rt></ruby>.</span> Saat bertanya langsung kepada guru, memanggilnya <ruby>先生<rt>せんせい</rt></ruby> (sensei) merupakan bentuk sapaan yang lazim. Dalam situasi formal, gunakan ungkapan sopan seperti いただけますか.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Akui jika belum memahami materi.</span> Kalimat ここがよくわかりません lebih jelas daripada hanya mengatakan わかりません. Kamu bisa menunjuk bagian yang ingin dijelaskan.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Perhatikan tenggat tugas.</span> Gunakan <ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>り untuk menyebut batas waktu. Jika mengalami kesulitan, sampaikan lebih awal dan tanyakan kemungkinan solusinya.</li>
