@@ -275,14 +275,12 @@ export function addRubyFromParentheticalReadings(value: string): string {
       const completeWord = trimmedBefore.slice(resolved.start);
       const separator = trailingWhitespace || " ";
       const inlineReading =
-        `<span class="furigana-parenthetical-reading">(${escapeRubyText(match[1])})</span>`;
+        `<span class="furigana-parenthetical-word">${escapeRubyText(completeWord)}</span> <span class="furigana-parenthetical-reading">(${escapeRubyText(match[1])})</span>`;
       const gloss = match[2]?.trim();
       const preservedGloss = gloss ? `（${gloss}）` : "";
       result +=
         trimmedBefore.slice(0, resolved.start) +
-        escapeRubyText(completeWord) +
-        separator +
-        inlineReading +
+        inlineReading.replace(" ", separator) +
         preservedGloss;
     } else {
       result += before + match[0];
@@ -380,6 +378,7 @@ function getExplicitGlossRanges(value: string): Array<{ start: number; end: numb
 export function addRubyFromReadingIndex(value: string): string {
   const fragments = value.split(/(<[^>]+>)/g);
   let rubyDepth = 0;
+  let protectedDepth = 0;
 
   return fragments.map((fragment) => {
     if (fragment.startsWith("<") && fragment.endsWith(">")) {
@@ -387,10 +386,13 @@ export function addRubyFromReadingIndex(value: string): string {
       if (tag?.[2].toLowerCase() === "ruby") {
         rubyDepth = tag[1] ? Math.max(0, rubyDepth - 1) : rubyDepth + 1;
       }
+      if (/class=["'][^"']*furigana-parenthetical-word/.test(fragment)) {
+        protectedDepth = tag?.[1] ? Math.max(0, protectedDepth - 1) : protectedDepth + 1;
+      }
       return fragment;
     }
 
-    if (rubyDepth > 0) return fragment;
+    if (rubyDepth > 0 || protectedDepth > 0) return fragment;
 
     const glossRanges = getExplicitGlossRanges(fragment);
     let cursor = 0;
