@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { ReactNode } from "react";
 import { ArrowLeft, CalendarDays, CheckCircle2, Clock3, FileText, RefreshCw, Users } from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
@@ -251,7 +252,7 @@ export default function IrodoriElementaryOneLessonFourteenPage() {
     <div className="grid gap-2 p-4 sm:grid-cols-2">{leaveFormFields.map(item=><div key={item.label} className="rounded-lg border border-white/[0.06] bg-black/15 p-3"><p className="text-[9px] font-bold text-[#D6A39A]">{item.label} · {item.reading}</p><p className="mt-1 font-mincho text-sm text-[#F1EBDD]"><JapaneseReading allowIndexFallback romaji={getManualRomaji(item.reading)} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p><p className="mt-1 text-[10px] leading-5 text-[#A9A398]">{item.meaning}</p></div>)}</div>
     <p className="border-t border-white/[0.06] px-4 py-3 text-[10px] leading-5 text-[#A9A398]">Contoh ini untuk latihan bahasa. Isian dan proses pengajuan yang sebenarnya mengikuti ketentuan tempat kerja.</p>
    </article>
-   <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">{[["いつから","Itsu kara","Mulai kapan"],["いつまで","Itsu made","Sampai kapan"],["何日間","Nannichikan","Berapa hari"],["所属","Shozoku","Bagian / tim"],["理由","Riyuu","Alasan"],["連絡先","Renrakusaki","Kontak"]].map(([jp,reading,meaning])=><article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#D6A39A]">{reading}</p><p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p></article>)}</div>
+   <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">{[["いつから","Itsu kara","Mulai kapan"],["いつまで","Itsu made","Sampai kapan"],["何日間","Nannichikan","Berapa hari"],["所属","Shozoku","Bagian / tim"],["理由","Riyuu","Alasan"],["連絡先","Renrakusaki","Kontak"]].map(([jp,reading,meaning])=><article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#D6A39A]">{reading}</p><p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p><IrodoriVocabularyAudioButton word={jp} reading={reading} /></article>)}</div>
   </section>
 
   <section className="space-y-4">
