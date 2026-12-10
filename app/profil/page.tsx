@@ -69,7 +69,7 @@ const FUDE_THEME_OPTIONS: {
   { id: "fuji", name: "Fuji", description: "Biru langit · Es", surface: "#182A3B", background: "#101A25", accent: "#83B8DF", secondary: "#C3E0F2" },
   { id: "momiji", name: "Momiji", description: "Marun · Daun musim gugur", surface: "#301C17", background: "#201310", accent: "#D27A4B", secondary: "#E2B96A" },
   { id: "umi", name: "Umi", description: "Biru laut · Toska", surface: "#183137", background: "#0E1B20", accent: "#55B8B1", secondary: "#A8DED3" },
-  { id: "neon-pop", name: "Neon Pop", description: "Cyan elektrik · Pink neon · Lime", surface: "#14233A", background: "#090D1A", accent: "#3BE8FF", secondary: "#FF76D6", tertiary: "#C7FF58" },
+  { id: "neon-pop", name: "Neon Pop", description: "Cyan soft · Pink pastel · Lime", surface: "#17263E", background: "#0E1424", accent: "#72D9E6", secondary: "#E99BCF", tertiary: "#C7E889" },
 ];
 
 export default function Profil() {

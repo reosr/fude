@@ -728,38 +728,38 @@ html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#7DD3FC]"]
 }
 
 
-/* Neon Pop — electric cyan, hot pink and a restrained lime accent. */
+/* Neon Pop — softened electric cyan, pastel pink and a small lime accent. */
 html[data-fude-theme="neon-pop"] {
-  --fude-page-bg:#090D1A;
-  --fude-surface:#111A2D;
-  --fude-surface-deep:#070B15;
-  --fude-surface-alt:#1C2A43;
-  --fude-text:#F2F7FF;
-  --fude-primary:#3BE8FF;
-  --fude-primary-strong:#087D9D;
-  --fude-secondary:#FF76D6;
-  --fude-gradient-start:#087D9D;
-  --fude-gradient-mid:#3BE8FF;
-  --fude-gradient-end:#FF76D6;
-  --fude-orb-primary:#3BE8FF;
-  --fude-orb-secondary:#253252;
-  --fude-orb-tertiary:#C7FF58;
-  --fude-hero-glow:rgba(59,232,255,0.24);
-  --fude-secondary-glow:rgba(255,118,214,0.15);
-  --fude-hero-start:#13223A;
+  --fude-page-bg:#0E1424;
+  --fude-surface:#172238;
+  --fude-surface-deep:#0A1020;
+  --fude-surface-alt:#24334D;
+  --fude-text:#EEF4FF;
+  --fude-primary:#72D9E6;
+  --fude-primary-strong:#267D95;
+  --fude-secondary:#E99BCF;
+  --fude-gradient-start:#267D95;
+  --fude-gradient-mid:#72D9E6;
+  --fude-gradient-end:#E99BCF;
+  --fude-orb-primary:#72D9E6;
+  --fude-orb-secondary:#34425F;
+  --fude-orb-tertiary:#C7E889;
+  --fude-hero-glow:rgba(114,217,230,0.17);
+  --fude-secondary-glow:rgba(233,155,207,0.11);
+  --fude-hero-start:#1A2B46;
 
-  --fude-surface-card:#14233A;
-  --fude-surface-nav:#0B1324;
-  --fude-surface-raised:#203553;
-  --fude-border:#355777;
-  --fude-text-muted:#B9CBE2;
-  --fude-text-subtle:#91A7C3;
-  --fude-pattern:rgba(59,232,255,0.13);
+  --fude-surface-card:#17263E;
+  --fude-surface-nav:#101A2C;
+  --fude-surface-raised:#263A56;
+  --fude-border:#405875;
+  --fude-text-muted:#BECDE1;
+  --fude-text-subtle:#9AADC5;
+  --fude-pattern:rgba(114,217,230,0.09);
 }
 
 html[data-fude-theme="neon-pop"] .fude-orb-primary {
-  box-shadow:0 0 22px rgba(59,232,255,0.30);
+  box-shadow:0 0 16px rgba(114,217,230,0.18);
 }
 html[data-fude-theme="neon-pop"] .fude-orb-tertiary {
-  box-shadow:0 0 18px rgba(199,255,88,0.20);
+  box-shadow:0 0 12px rgba(199,232,137,0.12);
 }
