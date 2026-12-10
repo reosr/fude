@@ -257,33 +257,50 @@ function getRubyWordBeforeReading(
 ): { start: number; word: string } | null {
   // Materi lama kadang sudah memiliki ruby, lalu mengulang bacaan yang sama
   // dalam tanda kurung. Ambil rangkaian ruby + okurigana yang tepat di akhir.
-  const suffixMatch =
-    /((?:<ruby\b[^>]*>[\s\S]*?<\/ruby>|[ぁ-ゖァ-ヺー])+)$/.exec(textBeforeReading);
-  if (!suffixMatch || !/<ruby\b/i.test(suffixMatch[1])) return null;
-
-  const suffix = suffixMatch[1];
-  const tokens =
-    suffix.match(/<ruby\b[^>]*>[\s\S]*?<\/ruby>|[ぁ-ゖァ-ヺー]+/gi) ?? [];
-  const impliedReading = tokens.map((token) => {
-    if (!/^<ruby\b/i.test(token)) return token;
-    return /<rt\b[^>]*>([\s\S]*?)<\/rt>/i.exec(token)?.[1] ?? "";
-  }).join("");
-  if (
-    normalizeKanaForAlignment(impliedReading) !==
-    normalizeKanaForAlignment(reading)
-  ) {
-    return null;
-  }
-
-  const word = stripHtml(
-    suffix.replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "")
-      .replace(/<\/?ruby\b[^>]*>/gi, "")
+  const tokens = Array.from(
+    textBeforeReading.matchAll(/<ruby\\b[^>]*>[\\s\\S]*?<\\/ruby>|[ぁ-ゖァ-ヺー]+/gi)
   );
-  if (!word || !/[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]/u.test(word)) {
-    return null;
+
+  for (let startIndex = 0; startIndex < tokens.length; startIndex += 1) {
+    const firstToken = tokens[startIndex];
+    if (!/^<ruby\\b/i.test(firstToken[0])) continue;
+
+    const suffixTokens = tokens.slice(startIndex);
+    let cursor = firstToken.index ?? 0;
+    let contiguous = true;
+    for (const token of suffixTokens) {
+      if (token.index !== cursor) {
+        contiguous = false;
+        break;
+      }
+      cursor += token[0].length;
+    }
+    if (!contiguous || cursor !== textBeforeReading.length) continue;
+
+    const impliedReading = suffixTokens.map(([token]) => {
+      if (!/^<ruby\\b/i.test(token)) return token;
+      return /<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>/i.exec(token)?.[1] ?? "";
+    }).join("");
+    if (
+      normalizeKanaForAlignment(impliedReading) !==
+      normalizeKanaForAlignment(reading)
+    ) {
+      continue;
+    }
+
+    const suffix = textBeforeReading.slice(firstToken.index ?? 0);
+    const word = stripHtml(
+      suffix.replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/gi, "")
+        .replace(/<\\/?ruby\\b[^>]*>/gi, "")
+    );
+    if (!word || !/[\\u3400-\\u4dbf\\u4e00-\\u9fff々〆ヵヶ]/u.test(word)) {
+      continue;
+    }
+
+    return { start: firstToken.index ?? 0, word };
   }
 
-  return { start: suffixMatch.index, word };
+  return null;
 }
 
 // Ubah petunjuk bacaan eksplisit menjadi bacaan dalam kurung setelah kata utuh.
