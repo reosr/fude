@@ -60,6 +60,7 @@ const FUDE_THEME_OPTIONS: {
   background: string;
   accent: string;
   secondary: string;
+  tertiary?: string;
 }[] = [
   { id: "default", name: "Default", description: "Merah · Emas · Arang", surface: "#211C1C", background: "#121110", accent: "#C93438", secondary: "#D9B66D" },
   { id: "sakura", name: "Sakura", description: "Merah muda · Plum", surface: "#2B1C28", background: "#170F16", accent: "#D8799C", secondary: "#E9B9CA" },
@@ -68,6 +69,7 @@ const FUDE_THEME_OPTIONS: {
   { id: "fuji", name: "Fuji", description: "Biru langit · Es", surface: "#182A3B", background: "#101A25", accent: "#83B8DF", secondary: "#C3E0F2" },
   { id: "momiji", name: "Momiji", description: "Marun · Daun musim gugur", surface: "#301C17", background: "#201310", accent: "#D27A4B", secondary: "#E2B96A" },
   { id: "umi", name: "Umi", description: "Biru laut · Toska", surface: "#183137", background: "#0E1B20", accent: "#55B8B1", secondary: "#A8DED3" },
+  { id: "neon-pop", name: "Neon Pop", description: "Cyan elektrik · Pink neon · Lime", surface: "#14233A", background: "#090D1A", accent: "#3BE8FF", secondary: "#FF76D6", tertiary: "#C7FF58" },
 ];
 
 export default function Profil() {
@@ -544,7 +546,10 @@ export default function Profil() {
                 }}
               >
                 <div className="flex items-center gap-1.5 mb-3">
-                  {[theme.background, theme.surface, theme.accent, theme.secondary].map((color) => (
+                  {(theme.tertiary
+                    ? [theme.background, theme.accent, theme.secondary, theme.tertiary]
+                    : [theme.background, theme.surface, theme.accent, theme.secondary]
+                  ).map((color) => (
                     <span
                       key={color}
                       className="h-5 w-5 rounded-full border border-white/15"

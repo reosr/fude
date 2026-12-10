@@ -16,6 +16,7 @@ const THEME_META_COLORS: Record<FudeThemeId, string> = {
   fuji: "#101A25",
   momiji: "#201310",
   umi: "#0E1B20",
+  "neon-pop": "#090D1A",
 };
 
 export default function FudeThemeManager() {

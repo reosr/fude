@@ -580,7 +580,7 @@ html[data-fude-theme] ::-webkit-scrollbar-track { background:var(--fude-page-bg)
 html[data-fude-theme] ::-webkit-scrollbar-thumb { background:var(--fude-primary); }
 .fude-orb-primary { background-color:var(--fude-primary)!important; }
 .fude-orb-secondary { background-color:var(--fude-surface-raised)!important; }
-.fude-orb-tertiary { background-color:var(--fude-secondary)!important; }
+.fude-orb-tertiary { background-color:var(--fude-orb-tertiary)!important; }
 
 /* Recolor all neutral inset wells and common page panels. */
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#121110]"],
@@ -725,4 +725,41 @@ html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#1B293B]"] {
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#67D5E8]"],
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#7DD3FC]"] {
   color:var(--fude-primary)!important;
+}
+
+
+/* Neon Pop — electric cyan, hot pink and a restrained lime accent. */
+html[data-fude-theme="neon-pop"] {
+  --fude-page-bg:#090D1A;
+  --fude-surface:#111A2D;
+  --fude-surface-deep:#070B15;
+  --fude-surface-alt:#1C2A43;
+  --fude-text:#F2F7FF;
+  --fude-primary:#3BE8FF;
+  --fude-primary-strong:#087D9D;
+  --fude-secondary:#FF76D6;
+  --fude-gradient-start:#087D9D;
+  --fude-gradient-mid:#3BE8FF;
+  --fude-gradient-end:#FF76D6;
+  --fude-orb-primary:#3BE8FF;
+  --fude-orb-secondary:#253252;
+  --fude-orb-tertiary:#C7FF58;
+  --fude-hero-glow:rgba(59,232,255,0.24);
+  --fude-secondary-glow:rgba(255,118,214,0.15);
+  --fude-hero-start:#13223A;
+
+  --fude-surface-card:#14233A;
+  --fude-surface-nav:#0B1324;
+  --fude-surface-raised:#203553;
+  --fude-border:#355777;
+  --fude-text-muted:#B9CBE2;
+  --fude-text-subtle:#91A7C3;
+  --fude-pattern:rgba(59,232,255,0.13);
+}
+
+html[data-fude-theme="neon-pop"] .fude-orb-primary {
+  box-shadow:0 0 22px rgba(59,232,255,0.30);
+}
+html[data-fude-theme="neon-pop"] .fude-orb-tertiary {
+  box-shadow:0 0 18px rgba(199,255,88,0.20);
 }
