@@ -34,6 +34,8 @@ export type VocabItem = {
   imageUrl?: string;
   /** Generated Qwen audio URL for Irodori vocabulary. */
   audioUrl?: string;
+  /** Disambiguated Qwen audio URL for Minna vocabulary with homophones. */
+  minnaAudioUrl?: string;
   bab?: number;
   sources?: VocabSource[];
 };
