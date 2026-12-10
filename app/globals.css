@@ -140,12 +140,24 @@ rt {
   content: "）";
 }
 
-/* Bacaan dalam kurung tetap sebaris dengan kata Jepang lengkap. */
+/* Kata Jepang utuh dan bacaannya tidak boleh terpisah saat pindah baris. */
+.furigana-parenthetical-group {
+  display: inline-block;
+  white-space: nowrap;
+  margin-left: 0.16em;
+  vertical-align: baseline;
+}
+
+.furigana-parenthetical-word {
+  white-space: nowrap;
+}
+
 .furigana-parenthetical-reading {
   color: #B8860B;
   font-size: 0.86em;
   font-weight: 600;
   white-space: nowrap;
+  margin-left: 0.16em;
 }
 
 /* Animasi Melayang untuk Logo Loading */
