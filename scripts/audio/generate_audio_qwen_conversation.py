@@ -367,6 +367,28 @@ def validate_voice_config(config: dict[str, Any]) -> dict[str, list[str]]:
     return normalized
 
 
+def validate_fixed_voice_config(config: dict[str, Any]) -> dict[str, str]:
+    raw = config.get("fixed_voice_by_role") or {}
+    if not isinstance(raw, dict):
+        raise ValueError("Qwen config fixed_voice_by_role must be an object")
+    fixed: dict[str, str] = {}
+    for role, value in raw.items():
+        role_name = str(role).strip()
+        voice_id = str(value).strip()
+        if not role_name or not voice_id:
+            raise ValueError("Fixed voice roles and voice IDs cannot be empty")
+        fixed[role_name] = voice_id
+    return fixed
+
+
+def persistent_speaker_key(item: dict[str, Any], role: str, speaker: str) -> str | None:
+    category = str(item.get("category") or "")
+    if category not in {"irodori", "stories"} or role in {"default", "narrator"}:
+        return None
+    normalized_speaker = " ".join(str(speaker or "").casefold().split())
+    return f"{category}:{role}:{normalized_speaker}" if normalized_speaker else None
+
+
 def conversation_group_key(item: dict[str, Any], line_suffix_regex: str = r"[-_]l\d+$") -> str:
     """Return a stable conversation key.
 
@@ -409,6 +431,10 @@ def load_or_create_voice_assignments(
     conversation groups (groups are ordered by first appearance in the manifest).
     """
     pools = validate_voice_config(config)
+    fixed_voices = validate_fixed_voice_config(config)
+    overlapping_roles = sorted(set(pools) & set(fixed_voices))
+    if overlapping_roles:
+        raise ValueError("Roles cannot be both rotating and fixed: " + ", ".join(overlapping_roles))
     rotation = config.get("rotation") or {}
     if rotation.get("mode") != "random_non_repeating":
         raise ValueError("Only rotation.mode='random_non_repeating' is supported")
@@ -417,6 +443,8 @@ def load_or_create_voice_assignments(
     line_suffix_regex = str(rotation.get("line_suffix_regex") or r"[-_]l\d+$")
 
     saved_groups: dict[str, Any] = {}
+    saved_items: dict[str, Any] = {}
+    saved_speaker_assignments: dict[str, Any] = {}
     if assignment_path.is_file():
         existing = read_json(assignment_path)
         if not isinstance(existing, dict):
@@ -425,6 +453,10 @@ def load_or_create_voice_assignments(
         # a character's voice to change between separate dialogue line files.
         if existing.get("scope") == "conversation" and isinstance(existing.get("groups"), dict):
             saved_groups = existing["groups"]
+        if isinstance(existing.get("items"), dict):
+            saved_items = existing["items"]
+        if isinstance(existing.get("speaker_assignments"), dict):
+            saved_speaker_assignments = existing["speaker_assignments"]
 
     group_order: list[str] = []
     roles_by_group: dict[str, list[str]] = {}
@@ -434,6 +466,9 @@ def load_or_create_voice_assignments(
     # Different speakers sharing a role get their own slot, so their voices differ.
     first_speaker: dict[tuple[str, str], str] = {}
     slots_by_item: dict[str, dict[str, str]] = {}
+    speaker_key_by_group_slot: dict[str, list[tuple[str, str]]] = {}
+    speaker_roles: dict[str, str] = {}
+    speaker_votes: dict[str, dict[str, int]] = {}
 
     for index, item in enumerate(manifest.get("items", []), start=1):
         item_id = str(item.get("id") or item.get("output") or f"item-{index}")
@@ -445,22 +480,49 @@ def load_or_create_voice_assignments(
             group_order.append(group_key)
             roles_by_group[group_key] = []
             items_by_group[group_key] = []
+            speaker_key_by_group_slot[group_key] = []
         item_to_group[item_id] = group_key
         items_by_group[group_key].append(item_id)
 
         for part in item_segments(item, default_role):
             role = str(part.get("voice_role") or item.get("voice_role") or default_role)
-            if role not in pools:
+            if role not in pools and role not in fixed_voices:
                 raise ValueError(
-                    f"No Qwen voice pool configured for role {role!r} "
+                    f"No Qwen voice pool or fixed voice configured for role {role!r} "
                     f"in manifest item {item_id!r} (conversation {group_key!r})"
                 )
             speaker = str(part.get("speaker") or item.get("speaker") or "")
             first = first_speaker.setdefault((group_key, role), speaker)
             slot = role if speaker == first else f"{role}#{speaker}"
             slots_by_item.setdefault(item_id, {})[role] = slot
+            stable_key = persistent_speaker_key(item, role, speaker)
+            if stable_key:
+                speaker_key_by_group_slot[group_key].append((slot, stable_key))
+                speaker_roles[stable_key] = role
+                old_item = saved_items.get(item_id, {})
+                old_voice = old_item.get(role) if isinstance(old_item, dict) else None
+                if role in pools and old_voice in pools[role]:
+                    votes = speaker_votes.setdefault(stable_key, {})
+                    votes[old_voice] = votes.get(old_voice, 0) + 1
             if slot not in roles_by_group[group_key]:
                 roles_by_group[group_key].append(slot)
+
+    speaker_assignments: dict[str, str] = {}
+    for stable_key, role in speaker_roles.items():
+        previous = saved_speaker_assignments.get(stable_key)
+        if role in pools and previous in pools[role]:
+            speaker_assignments[stable_key] = previous
+        else:
+            votes = speaker_votes.get(stable_key, {})
+            if votes:
+                speaker_assignments[stable_key] = sorted(
+                    votes.items(), key=lambda pair: (-pair[1], pair[0])
+                )[0][0]
+
+    stable_slot_maps = {
+        group_key: dict(entries)
+        for group_key, entries in speaker_key_by_group_slot.items()
+    }
 
     rng = random.SystemRandom()
     group_assignments: dict[str, dict[str, str]] = {}
@@ -475,20 +537,33 @@ def load_or_create_voice_assignments(
         current: dict[str, str] = {}
         for slot in roles_by_group[group_key]:
             role = slot.split("#", 1)[0]
-            options = pools[role]
             taken = {v for k, v in current.items() if k.split("#", 1)[0] == role}
-            # The first speaker avoids the previous conversation's voice;
-            # later speakers avoid voices already used in this conversation.
-            avoid = taken if taken else {last_by_role.get(role)}
-            selected = old_group.get(slot)
-            if selected not in options or selected in avoid:
-                candidates = [v for v in options if v not in avoid] or options
-                selected = rng.choice(candidates)
-                if slot in old_group:
-                    reassigned += 1
+            stable_key = stable_slot_maps.get(group_key, {}).get(slot)
+
+            if role in fixed_voices:
+                selected = fixed_voices[role]
+            else:
+                options = pools[role]
+                if stable_key:
+                    selected = speaker_assignments.get(stable_key)
+                    if selected not in options:
+                        selected = old_group.get(slot)
+                        if selected not in options:
+                            candidates = [v for v in options if v not in taken]
+                            selected = rng.choice(candidates or options)
+                        speaker_assignments[stable_key] = selected
+                else:
+                    avoid = taken if taken else {last_by_role.get(role)}
+                    selected = old_group.get(slot)
+                    if selected not in options or selected in avoid:
+                        candidates = [v for v in options if v not in avoid] or options
+                        selected = rng.choice(candidates)
+                        if slot in old_group:
+                            reassigned += 1
+                    if slot == role:
+                        last_by_role[role] = selected
+
             current[slot] = selected
-            if slot == role:
-                last_by_role[role] = selected
         group_assignments[group_key] = current
 
     item_assignments: dict[str, dict[str, str]] = {}
@@ -507,6 +582,8 @@ def load_or_create_voice_assignments(
         "groups": group_assignments,
         "group_by_item": item_to_group,
         "items": item_assignments,
+        "speaker_assignments": speaker_assignments,
+        "group_scope": "recurring_speakers_locked_by_role",
         "last_by_role": last_by_role,
     }
     write_json_atomic(assignment_path, payload)
@@ -514,6 +591,7 @@ def load_or_create_voice_assignments(
         f"Voice assignments: {len(item_assignments)} manifest items across "
         f"{len(group_order)} conversations saved to {assignment_path}"
     )
+    print(f"Stable recurring speaker identities: {len(speaker_assignments)}")
     if reassigned:
         print(
             f"NOTE: {reassigned} saved role assignment(s) were changed to restore "
@@ -974,7 +1052,8 @@ def main() -> int:
             or DEFAULT_ROLE
         )
         pools = validate_voice_config(config)
-        if default_role not in pools:
+        fixed_voices = validate_fixed_voice_config(config)
+        if default_role not in pools and default_role not in fixed_voices:
             raise ValueError(f"Default voice role {default_role!r} is not configured")
         base_url = normalize_base_url(args.api_base_url or config.get("api_base_url") or DEFAULT_API_URL)
         timeout = float(args.timeout or config.get("timeout_seconds", 600))
@@ -1044,7 +1123,7 @@ def main() -> int:
         print(f"Existing audio protected from overwrite: {counts['skip_legacy']}")
         print(f"Voice assignment file: {assignment_path}")
         print(f"MP3 output root: {output_root}")
-        print("Voice rotation: random non-repeating per role, per conversation")
+        print("Voice mapping: fixed roles and recurring Irodori/story speakers are locked; other roles rotate")
         print("Conversation grouping: matching output names with trailing -lNN/_lNN share one group")
         if categories:
             print("Categories: " + ", ".join(sorted(categories)))
