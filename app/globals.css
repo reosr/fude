@@ -511,9 +511,11 @@ html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#B8860B]
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#D9B66D]"] {
   border-color: color-mix(in srgb, var(--fude-secondary) 34%, transparent) !important;
 }
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#C93438]/"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#B8860B]/"] {
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#C93438]/"] {
   background-color: color-mix(in srgb, var(--fude-primary) 13%, transparent) !important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#B8860B]/"] {
+  background-color: color-mix(in srgb, var(--fude-secondary) 13%, transparent) !important;
 }
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#92272C]"] {
   --tw-gradient-from: var(--fude-gradient-start) !important;
