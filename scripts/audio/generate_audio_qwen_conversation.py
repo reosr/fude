@@ -463,7 +463,7 @@ def load_or_create_voice_assignments(
     items_by_group: dict[str, list[str]] = {}
     item_to_group: dict[str, str] = {}
 
-    # Different speakers sharing a role get their own slot, so their voices differ.
+    # Different speakers sharing a role get their own slot and stable identity.
     first_speaker: dict[tuple[str, str], str] = {}
     slots_by_item: dict[str, dict[str, str]] = {}
     speaker_key_by_group_slot: dict[str, list[tuple[str, str]]] = {}
@@ -574,7 +574,7 @@ def load_or_create_voice_assignments(
         }
 
     payload = {
-        "schema_version": 2,
+        "schema_version": 3,
         "mode": "random_non_repeating",
         "scope": "conversation",
         "line_suffix_regex": line_suffix_regex,
