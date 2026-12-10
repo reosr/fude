@@ -353,7 +353,7 @@ export default function PekerjaanKantorPage() {
           <Lightbulb size={18} className="text-[#D9B66D]" />
           <h2 className="text-lg font-bold text-[#EAE6DD]">Etika komunikasi di tempat kerja</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7]">
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
           <li><span className="font-semibold text-[#EAE6DD]">Gunakan bahasa sopan kepada atasan dan orang yang belum akrab.</span> Bentuk seperti いただけますか dan よろしいでしょうか terdengar lebih halus ketika meminta bantuan atau izin.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Pastikan instruksi sebelum mulai bekerja.</span> Ulangi poin penting seperti hasil yang diharapkan, tenggat, dan prioritas agar tidak terjadi salah paham.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Laporkan kendala lebih awal.</span> Jika tugas berpotensi terlambat atau ada masalah, sampaikan kondisinya dan langkah berikutnya secara jelas.</li>
