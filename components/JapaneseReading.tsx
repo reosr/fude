@@ -449,7 +449,11 @@ function decorateMixedJapaneseHtml(html: string): string {
     .join("");
 }
 
-function renderJapaneseNodeWithRuby(node: ReactNode, keyPrefix = "reading"): ReactNode {
+function renderJapaneseNodeWithRuby(
+  node: ReactNode,
+  keyPrefix = "reading",
+  allowIndexFallback = true
+): ReactNode {
   if (typeof node === "string") {
     const parentheticalRuby = addRubyFromParentheticalReadings(
       escapeHtmlText(node)
@@ -462,6 +466,10 @@ function renderJapaneseNodeWithRuby(node: ReactNode, keyPrefix = "reading"): Rea
         />
       );
     }
+
+    // Bacaan eksplisit tetap ditampilkan, tetapi indeks otomatis tidak boleh
+    // membocorkan petunjuk pada soal yang memang menguji kanji.
+    if (!allowIndexFallback) return node;
 
     const segments = segmentTextByReadingIndex(node);
     if (!segments.some((segment) => segment.reading)) return node;
@@ -477,7 +485,9 @@ function renderJapaneseNodeWithRuby(node: ReactNode, keyPrefix = "reading"): Rea
   }
 
   if (Array.isArray(node)) {
-    return node.map((child, index) => renderJapaneseNodeWithRuby(child, keyPrefix + "-" + index));
+    return node.map((child, index) =>
+      renderJapaneseNodeWithRuby(child, keyPrefix + "-" + index, allowIndexFallback)
+    );
   }
 
   if (!isValidElement(node)) return node;
@@ -506,7 +516,7 @@ function renderJapaneseNodeWithRuby(node: ReactNode, keyPrefix = "reading"): Rea
   return cloneElement(
     element,
     { key: elementKey },
-    renderJapaneseNodeWithRuby(element.props.children, keyPrefix)
+    renderJapaneseNodeWithRuby(element.props.children, keyPrefix, allowIndexFallback)
   );
 }
 
@@ -891,9 +901,7 @@ export default function JapaneseReading({
           >
             {hasMixedLanguageProse
               ? renderMixedLanguageNode(rubyNode, allowIndexFallback)
-              : allowIndexFallback
-                ? renderJapaneseNodeWithRuby(rubyNode)
-                : rubyNode}
+              : renderJapaneseNodeWithRuby(rubyNode, "reading", allowIndexFallback)}
           </span>
         )
       )}
