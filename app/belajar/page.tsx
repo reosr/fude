@@ -745,7 +745,13 @@ export default function Home() {
                   <section key={lessonIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-4">
                     <div className="space-y-2">
                       <h5 className="font-bold text-base md:text-lg text-[#D6AD4F]">{lesson.title}</h5>
-                      <p className="text-sm leading-6 text-[#C7C1B7]">{lesson.explanation}</p>
+                      <JapaneseReading
+                        html={formatGlossedJapaneseHtml(lesson.explanation)}
+                        showKana={false}
+                        showRomaji={false}
+                        allowIndexFallback
+                        contentClassName="text-sm leading-6 text-[#C7C1B7]"
+                      />
                     </div>
 
                     {Array.isArray(lesson.sentencePatterns) && lesson.sentencePatterns.length > 0 && (
@@ -770,8 +776,20 @@ export default function Home() {
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                           {lesson.usageNotes.map((note, noteIndex) => (
                             <div key={noteIndex} className="rounded-lg border border-[#44413D]/70 bg-[#121110]/50 px-3 py-3">
-                              <p className="text-xs font-bold text-[#D6AD4F]">{note.title}</p>
-                              <p className="mt-1 text-xs leading-5 text-[#C7C1B7]">{note.text}</p>
+                              <JapaneseReading
+                                html={formatGlossedJapaneseHtml(note.title)}
+                                showKana={false}
+                                showRomaji={false}
+                                allowIndexFallback
+                                contentClassName="text-xs font-bold text-[#D6AD4F]"
+                              />
+                              <JapaneseReading
+                                html={formatGlossedJapaneseHtml(note.text)}
+                                showKana={false}
+                                showRomaji={false}
+                                allowIndexFallback
+                                contentClassName="mt-1 text-xs leading-5 text-[#C7C1B7]"
+                              />
                             </div>
                           ))}
                         </div>
@@ -874,7 +892,13 @@ export default function Home() {
                       <p className="text-[10px] font-bold tracking-wide text-[#B8860B]">{babData.level === "N3" ? "CONTOH SUSUNAN KALIMAT UNTUK KOSAKATA" : "POLA PEMBENTUKAN KALIMAT"}</p>
                       <JapaneseReading html={formatGlossedJapaneseHtml(pattern.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm md:text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-1 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" />
                     </div>
-                    <p className="text-sm leading-6 text-[#C7C1B7]">{pattern.explanation}</p>
+                    <JapaneseReading
+                      html={formatGlossedJapaneseHtml(pattern.explanation)}
+                      showKana={false}
+                      showRomaji={false}
+                      allowIndexFallback
+                      contentClassName="text-sm leading-6 text-[#C7C1B7]"
+                    />
                     {pattern.example && (
                       <div className="rounded-lg border border-[#33312E]/70 bg-[#121110]/60 p-3">
                         <JapaneseReading html={pattern.example} translation={pattern.translation} allowIndexFallback contentClassName="font-mincho text-lg md:text-xl leading-[2.4] text-[#EAE6DD] tracking-wide" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic tracking-wide text-[#A9A398]" translationClassName="mt-2 border-t border-[#33312E]/70 pt-2 text-sm leading-6 text-[#A3A099]" />
