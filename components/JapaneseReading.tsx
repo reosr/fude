@@ -296,22 +296,20 @@ function renderMixedJapaneseText(
   return value.split(JAPANESE_INLINE_SPLIT_PATTERN).map((part, index) => {
     if (!JAPANESE_INLINE_PATTERN.test(part)) return part;
 
-    // Furigana dalam tanda kurung harus diperlakukan sama seperti ruby
-    // pada teks biasa, tetapi hanya pada jalur yang mengizinkan petunjuk bacaan.
-    if (allowIndexFallback) {
-      const parentheticalRuby = addRubyFromParentheticalReadings(
-        escapeHtmlText(part)
+    // Bacaan eksplisit dari data tetap ditampilkan. Yang dibatasi oleh
+    // allowIndexFallback hanya tebakan bacaan dari indeks otomatis.
+    const parentheticalRuby = addRubyFromParentheticalReadings(
+      escapeHtmlText(part)
+    );
+    if (/<span class="furigana-parenthetical-reading">/.test(parentheticalRuby)) {
+      return (
+        <span
+          key={keyPrefix + "-" + index}
+          className="irodori-mixed-japanese"
+          lang="ja"
+          dangerouslySetInnerHTML={{ __html: parentheticalRuby }}
+        />
       );
-      if (/<span class="furigana-parenthetical-reading">/.test(parentheticalRuby)) {
-        return (
-          <span
-            key={keyPrefix + "-" + index}
-            className="irodori-mixed-japanese"
-            lang="ja"
-            dangerouslySetInnerHTML={{ __html: parentheticalRuby }}
-          />
-        );
-      }
     }
 
     const segments = allowIndexFallback
