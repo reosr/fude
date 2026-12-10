@@ -762,7 +762,7 @@ export default function Home() {
                             {pattern.title && <p className="text-sm font-bold text-[#D6AD4F]">{pattern.title}</p>}
                             <div className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-3">
                               <p className="text-xs font-bold tracking-wide text-[#B8860B]">{babData.level === "N3" ? "CONTOH SUSUNAN KALIMAT UNTUK KOSAKATA" : "POLA PEMBENTUKAN KALIMAT"}</p>
-                              <JapaneseReading html={formatGlossedJapaneseHtml(pattern.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm md:text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-1 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" />
+                              <JapaneseReading html={formatGlossedJapaneseHtml(pattern.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-base md:text-lg font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-1 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" />
                             </div>
                             {pattern.explanation && <p className="furigana-inline text-sm leading-6 text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(pattern.explanation) }} />}
                           </div>
@@ -881,15 +881,15 @@ export default function Home() {
           {Array.isArray(babData.sentencePatterns) && babData.sentencePatterns.length > 0 && (
             <section className="space-y-4 mt-5">
               <div className="space-y-1">
-                <h4 className="font-bold text-lg text-[#EAE6DD]">{babData.level === "N3" ? "Pola Pemakaian Kosakata dalam Kalimat" : "Rumus Pola Kalimat"}</h4>
-                <p className="text-xs leading-relaxed text-[#A3A099]">{babData.level === "N3" ? "Bagian ini menunjukkan cara kosakata baru dipakai dalam konteks kalimat. Contoh susunan ini bukan daftar pola tata bahasa baru N3." : "Perhatikan susunan unsur dan partikel, lalu gunakan pola ini untuk membentuk kalimat baru."}</p>
+                <h4 className="font-bold text-xl md:text-2xl text-[#EAE6DD]">{babData.level === "N3" ? "Pola Pemakaian Kosakata dalam Kalimat" : "Rumus Pola Kalimat"}</h4>
+                <p className="text-sm leading-6 text-[#A3A099]">{babData.level === "N3" ? "Bagian ini menunjukkan cara kosakata baru dipakai dalam konteks kalimat. Contoh susunan ini bukan daftar pola tata bahasa baru N3." : "Perhatikan susunan unsur dan partikel, lalu gunakan pola ini untuk membentuk kalimat baru."}</p>
               </div>
               <div className="grid grid-cols-1 gap-3">
                 {babData.sentencePatterns.map((pattern, patternIndex) => (
                   <div key={patternIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-3">
-                    <h5 className="font-bold text-sm md:text-base text-[#D6AD4F]">{pattern.title}</h5>
+                    <h5 className="font-bold text-base md:text-lg text-[#D6AD4F]">{pattern.title}</h5>
                     <div className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-3">
-                      <p className="text-[10px] font-bold tracking-wide text-[#B8860B]">{babData.level === "N3" ? "CONTOH SUSUNAN KALIMAT UNTUK KOSAKATA" : "POLA PEMBENTUKAN KALIMAT"}</p>
+                      <p className="text-xs font-bold tracking-wide text-[#B8860B]">{babData.level === "N3" ? "CONTOH SUSUNAN KALIMAT UNTUK KOSAKATA" : "POLA PEMBENTUKAN KALIMAT"}</p>
                       <JapaneseReading html={formatGlossedJapaneseHtml(pattern.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm md:text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-1 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" />
                     </div>
                     <JapaneseReading
@@ -897,11 +897,11 @@ export default function Home() {
                       showKana={false}
                       showRomaji={false}
                       allowIndexFallback
-                      contentClassName="text-sm leading-6 text-[#C7C1B7]"
+                      contentClassName="text-base leading-7 text-[#C7C1B7]"
                     />
                     {pattern.example && (
                       <div className="rounded-lg border border-[#33312E]/70 bg-[#121110]/60 p-3">
-                        <JapaneseReading html={pattern.example} translation={pattern.translation} allowIndexFallback contentClassName="font-mincho text-lg md:text-xl leading-[2.4] text-[#EAE6DD] tracking-wide" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic tracking-wide text-[#A9A398]" translationClassName="mt-2 border-t border-[#33312E]/70 pt-2 text-sm leading-6 text-[#A3A099]" />
+                        <JapaneseReading html={pattern.example} translation={pattern.translation} allowIndexFallback contentClassName="font-mincho text-lg md:text-xl leading-[2.4] text-[#EAE6DD] tracking-wide" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic tracking-wide text-[#A9A398]" translationClassName="mt-2 border-t border-[#33312E]/70 pt-2 text-base leading-7 text-[#A3A099]" />
                       </div>
                     )}
                   </div>
