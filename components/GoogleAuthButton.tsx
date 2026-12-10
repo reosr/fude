@@ -9,6 +9,57 @@ import { connectAndSyncFudeNow } from "@/lib/supabase/sync-engine";
 import { resetFudeLocalAccountData } from "@/lib/supabase/reset-local";
 import { signInWithGoogleOneTap } from "@/lib/supabase/google-one-tap";
 
+import {
+  DEFAULT_PROFILE,
+  getFudeProfile,
+  saveFudeProfile,
+} from "@/lib/gamification";
+
+function getSuggestedProfileName(user: User): string | null {
+  const metadataName = [
+    user.user_metadata?.full_name,
+    user.user_metadata?.name,
+    user.user_metadata?.given_name,
+  ].find(
+    (value): value is string =>
+      typeof value === "string" && value.trim().length > 0
+  );
+
+  let candidate = metadataName?.trim();
+
+  if (!candidate) {
+    const emailName = user.email
+      ?.split("@", 1)[0]
+      ?.split("+", 1)[0]
+      ?.trim();
+
+    if (!emailName) return null;
+
+    candidate = emailName
+      .replace(/[._-]+/g, " ")
+      .replace(/\s+/g, " ")
+      .split(" ")
+      .filter(Boolean)
+      .map(
+        (part) =>
+          part.charAt(0).toLocaleUpperCase("id-ID") + part.slice(1)
+      )
+      .join(" ");
+  }
+
+  const cleanName = candidate.replace(/\s+/g, " ").trim().slice(0, 24).trim();
+
+  if (
+    !cleanName ||
+    cleanName.toLocaleLowerCase("id-ID") ===
+      DEFAULT_PROFILE.name.toLocaleLowerCase("id-ID")
+  ) {
+    return null;
+  }
+
+  return cleanName;
+}
+
 // Ubah ke true untuk mencoba panel akun Google (One Tap) di HP.
 // Selama false, HP memakai login lewat halaman Google seperti biasa.
 const USE_ONE_TAP = false;
@@ -68,6 +119,31 @@ export default function GoogleAuthButton() {
       // Popup desktop tidak selalu memicu event auth pada halaman utama.
       // Pulihkan data secara eksplisit setelah session berhasil dibaca.
       await connectAndSyncFudeNow(currentUser.id);
+
+      // Gunakan identitas Google sebagai nama awal hanya jika profil masih
+      // memakai nama default. Nama yang sudah dipilih pengguna tetap dijaga.
+      const savedProfileName = getFudeProfile().name.trim();
+      if (
+        savedProfileName.toLocaleLowerCase("id-ID") ===
+        DEFAULT_PROFILE.name.toLocaleLowerCase("id-ID")
+      ) {
+        const suggestedName = getSuggestedProfileName(currentUser);
+
+        if (suggestedName) {
+          saveFudeProfile({ name: suggestedName });
+
+          // Simpan perubahan nama ke cloud; kegagalan sinkronisasi nama tidak
+          // membatalkan login karena perubahan lokal tetap masuk antrean sync.
+          try {
+            await connectAndSyncFudeNow(currentUser.id);
+          } catch (profileSyncError) {
+            console.warn(
+              "Nama profil tersimpan di perangkat, tetapi belum tersinkron ke cloud:",
+              profileSyncError
+            );
+          }
+        }
+      }
 
       if (!mountedRef.current) return;
       setBusy(false);
