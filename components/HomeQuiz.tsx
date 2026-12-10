@@ -106,7 +106,7 @@ export default function HomeQuiz() {
               disabled={isAnswered}
               className={`p-4 rounded-xl border text-left transition-all flex items-center justify-between font-medium ${buttonClass}`}
             >
-              <span dangerouslySetInnerHTML={{ __html: option }} />
+              <span className="furigana-inline" dangerouslySetInnerHTML={{ __html: option }} />
               {isAnswered && isCorrect && <CheckCircle size={20} />}
               {isAnswered && isSelected && !isCorrect && <XCircle size={20} />}
             </button>
@@ -116,7 +116,7 @@ export default function HomeQuiz() {
 
       {/* Penjelasan (Muncul kalau udah jawab) */}
       {isAnswered && (
-        <div className="mb-6 p-4 rounded-xl bg-[#1A1918] border border-[#33312E] text-sm text-[#A3A099] animate-in fade-in">
+        <div className="furigana-inline mb-6 p-4 rounded-xl bg-[#1A1918] border border-[#33312E] text-sm text-[#A3A099] animate-in fade-in">
           <span className="font-bold text-[#B8860B]">Penjelasan: </span>
           <span dangerouslySetInnerHTML={{ __html: currentQuestion.explanation }} />
         </div>
