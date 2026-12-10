@@ -14,6 +14,7 @@ import {
   Ticket,
 } from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
@@ -644,7 +645,7 @@ export default function IrodoriPemulaLessonSeventeenPage() {
               ["休業日", "きゅうぎょうび", "Hari tutup"],
               ["入館券", "にゅうかんけん", "Tiket masuk"],
             ].map(([jp, reading, meaning]) => (
-              <div key={jp} className="rounded-lg border border-white/[0.06] bg-black/15 p-2"><p className="font-mincho text-sm text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#D9B66D]">{reading}</p><p className="mt-1 text-[9px] text-[#A9A398]">{meaning}</p></div>
+              <div key={jp} className="rounded-lg border border-white/[0.06] bg-black/15 p-2"><p className="font-mincho text-sm text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#D9B66D]">{reading}</p><p className="mt-1 text-[9px] text-[#A9A398]">{meaning}</p><IrodoriVocabularyAudioButton word={jp} reading={reading} /></div>
             ))}
           </div>
         </div>
