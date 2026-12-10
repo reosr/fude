@@ -4,8 +4,8 @@
 Safe defaults:
 - dry-run unless --execute is supplied;
 - existing audio without a Qwen state record is skipped unless --force is supplied;
-- per-item, per-role voice assignments are persisted separately and are random
-  without immediate repeats for each role;
+- per-item, per-role voice assignments are persisted separately;
+- Baca story speakers keep one voice identity across every line and story they appear in;
 - successful items are fingerprinted after each write so an interrupted batch can resume.
 
 The MioTTS generator, config, state and report are not modified by this script.
@@ -450,13 +450,19 @@ def load_or_create_voice_assignments(
         current: dict[str, str] = {}
         story_group = None
         if item.get("category") == "stories":
-            source = str(item.get("source") or "").replace("\\", "/").strip()
-            story_group = source or None
+            speaker = " ".join(str(item.get("speaker") or "").casefold().split())
+            if speaker:
+                # Nama penutur menjadi kunci global agar karakter yang sama
+                # tetap memakai suara yang sama di semua cerita Baca.
+                story_group = f"speaker:{speaker}"
+            else:
+                # Fallback untuk item cerita lama yang belum memiliki metadata speaker.
+                source = str(item.get("source") or "").replace("\\", "/").strip()
+                story_group = f"source:{source}" if source else None
 
         if story_group:
-            # Semua baris yang berasal dari file cerita yang sama memakai satu
-            # suara tetap untuk setiap peran tokoh. Ini mencegah Kenji, Yui,
-            # dan tokoh lain terdengar berganti-ganti suara antar-kalimat.
+            # Semua baris dari penutur yang sama memakai satu suara tetap untuk
+            # setiap peran, termasuk ketika tokoh itu muncul di cerita lain.
             current_group = group_assignments.setdefault(story_group, {})
             old_group = saved_groups.get(story_group, {})
             if not isinstance(old_group, dict):
@@ -510,7 +516,7 @@ def load_or_create_voice_assignments(
         "schema_version": 1,
         "mode": "random_non_repeating",
         "scope": "manifest_item",
-        "group_scope": "stories_by_source_and_role",
+        "group_scope": "stories_by_speaker_and_role",
         "updated_at": utc_now(),
         "items": assignments,
         "groups": group_assignments,
@@ -1026,7 +1032,7 @@ def main() -> int:
         print(f"Already generated with matching Qwen state: {counts['skip_current']}")
         print(f"Existing audio protected from overwrite: {counts['skip_legacy']}")
         print(f"Voice assignment file: {assignment_path}")
-        print("Voice rotation: random non-repeating per role, per manifest item")
+        print("Story voices: stable per speaker across stories; other items keep per-role rotation")
         if categories:
             print("Categories: " + ", ".join(sorted(categories)))
         if args.match:
