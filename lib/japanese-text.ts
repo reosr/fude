@@ -258,15 +258,15 @@ function getRubyWordBeforeReading(
   // Materi lama kadang sudah memiliki ruby, lalu mengulang bacaan yang sama
   // dalam tanda kurung. Ambil rangkaian ruby + okurigana yang tepat di akhir.
   const suffixMatch =
-    /((?:<ruby\\b[^>]*>[\\s\\S]*?<\\/ruby>|[ぁ-ゖァ-ヺー])+)$/.exec(textBeforeReading);
-  if (!suffixMatch || !/<ruby\\b/i.test(suffixMatch[1])) return null;
+    /((?:<ruby\b[^>]*>[\s\S]*?<\/ruby>|[ぁ-ゖァ-ヺー])+)$/.exec(textBeforeReading);
+  if (!suffixMatch || !/<ruby\b/i.test(suffixMatch[1])) return null;
 
   const suffix = suffixMatch[1];
   const tokens =
-    suffix.match(/<ruby\\b[^>]*>[\\s\\S]*?<\\/ruby>|[ぁ-ゖァ-ヺー]+/gi) ?? [];
+    suffix.match(/<ruby\b[^>]*>[\s\S]*?<\/ruby>|[ぁ-ゖァ-ヺー]+/gi) ?? [];
   const impliedReading = tokens.map((token) => {
-    if (!/^<ruby\\b/i.test(token)) return token;
-    return /<rt\\b[^>]*>([\\s\\S]*?)<\\/rt>/i.exec(token)?.[1] ?? "";
+    if (!/^<ruby\b/i.test(token)) return token;
+    return /<rt\b[^>]*>([\s\S]*?)<\/rt>/i.exec(token)?.[1] ?? "";
   }).join("");
   if (
     normalizeKanaForAlignment(impliedReading) !==
@@ -276,10 +276,10 @@ function getRubyWordBeforeReading(
   }
 
   const word = stripHtml(
-    suffix.replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/gi, "")
-      .replace(/<\\/?ruby\\b[^>]*>/gi, "")
+    suffix.replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "")
+      .replace(/<\/?ruby\b[^>]*>/gi, "")
   );
-  if (!word || !/[\\u3400-\\u4dbf\\u4e00-\\u9fff々〆ヵヶ]/u.test(word)) {
+  if (!word || !/[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]/u.test(word)) {
     return null;
   }
 
