@@ -124,7 +124,9 @@ rt {
 
 .furigana-inline rt {
   display: inline;
+  color: var(--fude-secondary, #D9B66D) !important;
   font-size: 0.86em !important;
+  font-weight: 600;
   line-height: inherit;
   vertical-align: baseline;
   letter-spacing: 0;
