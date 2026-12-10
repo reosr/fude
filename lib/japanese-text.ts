@@ -215,19 +215,18 @@ function getParentheticalWord(
     }
   }
 
-  // Fallback untuk kata eksplisit yang belum ada di indeks, hanya jika batas
-  // katanya jelas. Jangan menganggap satu kanji terakhir sebagai seluruh kata.
-  const simpleWord = /([おご]?[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]+[ぁ-ゖァ-ヺー]*)$/u.exec(textBeforeReading);
-  if (!simpleWord) return null;
-
-  const start = textBeforeReading.length - simpleWord[1].length;
-  const previous = start > 0 ? textBeforeReading[start - 1] : "";
-  if (previous && /[A-Za-z0-9０-９〜～\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]/u.test(previous)) {
-    return null;
+  // Cocokkan frasa Jepang terpanjang yang tepat dengan bacaan lengkap.
+  // Ini juga mencakup kalimat tanpa spasi seperti 毎日学校に通学する.
+  for (let start = 0; start < textBeforeReading.length; start += 1) {
+    const first = textBeforeReading[start];
+    if (!/[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶー]/u.test(first)) continue;
+    const candidate = textBeforeReading.slice(start);
+    if (/[A-Za-z0-9０-９〜～]/u.test(candidate)) continue;
+    const segments = splitWordByReading(candidate, reading);
+    if (segments) return { start, segments };
   }
 
-  const segments = splitWordByReading(simpleWord[1], reading);
-  return segments ? { start, segments } : null;
+  return null;
 }
 
 function replaceParentheticalReadingsWithKana(value: string): string {
