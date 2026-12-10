@@ -736,35 +736,35 @@ export default function Home() {
             {!isKanaBab && Array.isArray(babData.vocabLessons) && babData.vocabLessons.length > 0 && (
               <div className="space-y-4 mt-5">
                 <div className="space-y-1">
-                  <h4 className="font-bold text-lg text-[#EAE6DD]">Belajar Pemakaian Kosakata</h4>
-                  <p className="text-xs leading-relaxed text-[#A3A099]">
+                  <h4 className="font-bold text-xl md:text-2xl text-[#EAE6DD]">Belajar Pemakaian Kosakata</h4>
+                  <p className="text-sm leading-6 text-[#A3A099]">
                     Pelajari rumus susunan kalimat, kelompok kata berdasarkan konteks, pasangan kata yang umum, lalu baca contoh kalimat dan artinya.
                   </p>
                 </div>
                 {babData.vocabLessons.map((lesson, lessonIndex) => (
                   <section key={lessonIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-4">
                     <div className="space-y-2">
-                      <h5 className="font-bold text-base md:text-lg text-[#D6AD4F]">{lesson.title}</h5>
+                      <h5 className="font-bold text-lg md:text-xl text-[#D6AD4F]">{lesson.title}</h5>
                       <JapaneseReading
                         html={formatGlossedJapaneseHtml(lesson.explanation)}
                         showKana={false}
                         showRomaji={false}
                         allowIndexFallback
-                        contentClassName="text-sm leading-6 text-[#C7C1B7]"
+                        contentClassName="text-base leading-7 text-[#C7C1B7]"
                       />
                     </div>
 
                     {Array.isArray(lesson.sentencePatterns) && lesson.sentencePatterns.length > 0 && (
                       <div className="space-y-2">
-                        <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">{babData.level === "N3" ? "Pola pemakaian kosakata (bukan pola tata bahasa baru)" : "Rumus pola kalimat"}</p>
+                        <p className="text-xs font-bold tracking-wide text-[#A3A099] uppercase">{babData.level === "N3" ? "Pola pemakaian kosakata (bukan pola tata bahasa baru)" : "Rumus pola kalimat"}</p>
                         {lesson.sentencePatterns.map((pattern, patternIndex) => (
                           <div key={patternIndex} className="furigana-inline rounded-lg border border-[#44413D]/70 bg-[#262523]/70 px-3 py-3 space-y-2">
-                            {pattern.title && <p className="text-xs font-bold text-[#D6AD4F]">{pattern.title}</p>}
+                            {pattern.title && <p className="text-sm font-bold text-[#D6AD4F]">{pattern.title}</p>}
                             <div className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-3">
-                              <p className="text-[10px] font-bold tracking-wide text-[#B8860B]">{babData.level === "N3" ? "CONTOH SUSUNAN KALIMAT UNTUK KOSAKATA" : "POLA PEMBENTUKAN KALIMAT"}</p>
+                              <p className="text-xs font-bold tracking-wide text-[#B8860B]">{babData.level === "N3" ? "CONTOH SUSUNAN KALIMAT UNTUK KOSAKATA" : "POLA PEMBENTUKAN KALIMAT"}</p>
                               <JapaneseReading html={formatGlossedJapaneseHtml(pattern.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm md:text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-1 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" />
                             </div>
-                            {pattern.explanation && <p className="furigana-inline text-xs leading-5 text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(pattern.explanation) }} />}
+                            {pattern.explanation && <p className="furigana-inline text-sm leading-6 text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(pattern.explanation) }} />}
                           </div>
                         ))}
                       </div>
@@ -772,7 +772,7 @@ export default function Home() {
 
                     {Array.isArray(lesson.usageNotes) && lesson.usageNotes.length > 0 && (
                       <div className="space-y-2">
-                        <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Nuansa dan catatan penggunaan</p>
+                        <p className="text-xs font-bold tracking-wide text-[#A3A099] uppercase">Nuansa dan catatan penggunaan</p>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                           {lesson.usageNotes.map((note, noteIndex) => (
                             <div key={noteIndex} className="rounded-lg border border-[#44413D]/70 bg-[#121110]/50 px-3 py-3">
@@ -781,14 +781,14 @@ export default function Home() {
                                 showKana={false}
                                 showRomaji={false}
                                 allowIndexFallback
-                                contentClassName="text-xs font-bold text-[#D6AD4F]"
+                                contentClassName="text-sm font-bold text-[#D6AD4F]"
                               />
                               <JapaneseReading
                                 html={formatGlossedJapaneseHtml(note.text)}
                                 showKana={false}
                                 showRomaji={false}
                                 allowIndexFallback
-                                contentClassName="mt-1 text-xs leading-5 text-[#C7C1B7]"
+                                contentClassName="mt-1 text-sm leading-6 text-[#C7C1B7]"
                               />
                             </div>
                           ))}
@@ -798,17 +798,17 @@ export default function Home() {
 
                     {Array.isArray(lesson.focusWords) && lesson.focusWords.length > 0 && (
                       <div className="space-y-2">
-                        <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Kata fokus</p>
+                        <p className="text-xs font-bold tracking-wide text-[#A3A099] uppercase">Kata fokus</p>
                         <div className="flex flex-wrap gap-2">
                           {lesson.focusWords.map((word: string) => {
                             const vocabItem = babData.vocab.find((item) => item.kanji === word);
                             return (
                               <span key={word} className="inline-flex flex-col items-start gap-0.5 rounded-lg border border-[#44413D] bg-[#121110]/70 px-2.5 py-1.5">
                                 <span className="flex items-baseline gap-1.5">
-                                  <span className="font-mincho text-base text-[#EAE6DD]">{word}</span>
-                                  {vocabItem?.kana && <span className="text-[10px] text-[#D6AD4F]">{vocabItem.kana}</span>}
+                                  <span className="font-mincho text-lg text-[#EAE6DD]">{word}</span>
+                                  {vocabItem?.kana && <span className="text-xs text-[#D6AD4F]">{vocabItem.kana}</span>}
                                 </span>
-                                {vocabItem?.romaji && <span className="text-[9px] italic leading-none text-[#A9A398]">{vocabItem.romaji}</span>}
+                                {vocabItem?.romaji && <span className="text-[10px] italic leading-none text-[#A9A398]">{vocabItem.romaji}</span>}
                               </span>
                             );
                           })}
@@ -818,7 +818,7 @@ export default function Home() {
 
                     {Array.isArray(lesson.collocations) && lesson.collocations.length > 0 && (
                       <div className="space-y-2">
-                        <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Pasangan kata yang umum</p>
+                        <p className="text-xs font-bold tracking-wide text-[#A3A099] uppercase">Pasangan kata yang umum</p>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                           {lesson.collocations.map((item, itemIndex) => (
                             <div key={itemIndex} className="rounded-lg border border-[#33312E]/80 bg-[#121110]/50 px-3 py-2">
@@ -826,10 +826,10 @@ export default function Home() {
                                 html={item.phrase}
                                 translation={item.meaning}
                                 allowIndexFallback
-                                contentClassName="font-mincho text-base leading-relaxed text-[#EAE6DD]"
+                                contentClassName="font-mincho text-lg leading-relaxed text-[#EAE6DD]"
                                 kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
                                 romajiClassName="mt-1 text-xs italic text-[#A9A398]"
-                                translationClassName="mt-1 text-xs leading-5 text-[#A3A099]"
+                                translationClassName="mt-1 text-sm leading-6 text-[#A3A099]"
                               />
                             </div>
                           ))}
@@ -839,7 +839,7 @@ export default function Home() {
 
                     {Array.isArray(lesson.examples) && lesson.examples.length > 0 && (
                       <div className="space-y-2">
-                        <p className="text-[11px] font-bold tracking-wide text-[#A3A099] uppercase">Contoh kalimat dan terjemahan</p>
+                        <p className="text-xs font-bold tracking-wide text-[#A3A099] uppercase">Contoh kalimat dan terjemahan</p>
                         {lesson.examples.map((example, exampleIndex) => (
                           <div key={exampleIndex} className="rounded-lg border border-[#33312E]/70 bg-[#121110]/60 p-3 md:p-4">
                             <JapaneseReading
@@ -849,7 +849,7 @@ export default function Home() {
                               contentClassName="font-mincho text-lg md:text-xl leading-[2.4] text-[#EAE6DD] tracking-wide"
                               kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]"
                               romajiClassName="mt-1 text-sm italic tracking-wide text-[#A9A398]"
-                              translationClassName="mt-2 border-t border-[#33312E]/70 pt-2 text-sm leading-6 text-[#A3A099]"
+                              translationClassName="mt-2 border-t border-[#33312E]/70 pt-2 text-base leading-7 text-[#A3A099]"
                             />
                           </div>
                         ))}
