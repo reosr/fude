@@ -251,9 +251,9 @@ function replaceParentheticalReadingsWithKana(value: string): string {
   return result + value.slice(cursor);
 }
 
-// Ubah petunjuk bacaan dalam tanda kurung menjadi furigana pada kanji saja.
-// Okurigana tetap berada di teks utama, misalnya 来ます（きます） menjadi
-// <ruby>来<rt>き</rt></ruby>ます.
+// Ubah petunjuk bacaan eksplisit menjadi bacaan dalam kurung setelah kata utuh.
+// Bentuk kata, termasuk okurigana, tetap berada bersama bacaannya,
+// misalnya 通学する（つうがくする）.
 export function addRubyFromParentheticalReadings(value: string): string {
   // Beberapa materi menyimpan bacaan dan arti sekaligus:
   // 交通機関（こうつうきかん / sarana transportasi）.
