@@ -5,7 +5,7 @@ Safe defaults:
 - dry-run unless --execute is supplied;
 - existing audio without a Qwen state record is skipped unless --force is supplied;
 - per-item, per-role voice assignments are persisted separately;
-- Baca story speakers keep one voice identity across every line and story they appear in;
+- Irodori and Baca story speakers keep one voice identity across every line and story they appear in;
 - successful items are fingerprinted after each write so an interrupted batch can resume.
 
 The MioTTS generator, config, state and report are not modified by this script.
@@ -429,6 +429,36 @@ def load_or_create_voice_assignments(
     last_story_group_by_role: dict[str, str] = {}
     reassigned = 0
 
+    # Migrate Irodori from per-item rotation to one stable voice per named speaker.
+    # Use the most common existing voice so the migration minimizes audio changes.
+    irodori_voice_votes: dict[str, dict[str, int]] = {}
+    for index, item in enumerate(manifest.get("items", []), start=1):
+        if item.get("category") != "irodori":
+            continue
+        speaker = " ".join(str(item.get("speaker") or "").casefold().split())
+        if not speaker:
+            continue
+        item_id = str(item.get("id") or item.get("output") or f"item-{index}")
+        old_item = saved.get(item_id, {})
+        if not isinstance(old_item, dict):
+            continue
+        for part in item_segments(item, default_role):
+            role = str(part.get("voice_role") or item.get("voice_role") or default_role)
+            if role not in pools:
+                continue
+            voice_id = old_item.get(role)
+            if voice_id not in pools[role]:
+                continue
+            key = f"{speaker}:{role}"
+            votes = irodori_voice_votes.setdefault(key, {})
+            votes[voice_id] = votes.get(voice_id, 0) + 1
+
+    irodori_preferred_voice = {
+        key: sorted(votes.items(), key=lambda pair: (-pair[1], pair[0]))[0][0]
+        for key, votes in irodori_voice_votes.items()
+        if votes
+    }
+
     for index, item in enumerate(manifest.get("items", []), start=1):
         item_id = str(item.get("id") or item.get("output") or f"item-{index}")
         if item_id in assignments:
@@ -449,14 +479,19 @@ def load_or_create_voice_assignments(
             old_item = {}
         current: dict[str, str] = {}
         story_group = None
-        if item.get("category") == "stories":
-            speaker = " ".join(str(item.get("speaker") or "").casefold().split())
-            if speaker:
-                # Nama penutur menjadi kunci global agar karakter yang sama
-                # tetap memakai suara yang sama di semua cerita Baca.
-                story_group = f"speaker:{speaker}"
-            else:
-                # Fallback untuk item cerita lama yang belum memiliki metadata speaker.
+        persistent_speaker = None
+        category = str(item.get("category") or "")
+        if category in {"stories", "irodori"}:
+            persistent_speaker = " ".join(
+                str(item.get("speaker") or "").casefold().split()
+            )
+            if persistent_speaker:
+                # Irodori IDs are stable across lessons; story names are stable
+                # across every Baca story in which the same character appears.
+                prefix = "irodori-speaker" if category == "irodori" else "speaker"
+                story_group = f"{prefix}:{persistent_speaker}"
+            elif category == "stories":
+                # Fallback for older story items without speaker metadata.
                 source = str(item.get("source") or "").replace("\\", "/").strip()
                 story_group = f"source:{source}" if source else None
 
@@ -476,17 +511,23 @@ def load_or_create_voice_assignments(
                     selected = current_group.get(role)
                     if selected not in options:
                         selected = old_group.get(role)
+                        if selected not in options and category == "irodori":
+                            # Prefer the most-used historic variant for this character.
+                            # Do not apply cross-speaker rotation to a recurring identity.
+                            vote_key = f"{persistent_speaker}:{role}" if persistent_speaker else ""
+                            selected = irodori_preferred_voice.get(vote_key)
                         if selected not in options:
                             selected = old_item.get(role)
+                        if selected not in options:
                             previous = last_story_group_by_role.get(role)
-                            if selected not in options or selected == previous:
-                                candidates = [
-                                    voice_id for voice_id in options
-                                    if voice_id != previous
-                                ]
-                                selected = rng.choice(candidates)
+                            candidates = [
+                                voice_id for voice_id in options
+                                if category == "irodori" or voice_id != previous
+                            ]
+                            selected = rng.choice(candidates)
                         current_group[role] = selected
-                    last_story_group_by_role[role] = selected
+                    if category != "irodori":
+                        last_story_group_by_role[role] = selected
 
                 current_group[role] = selected
                 current[role] = selected
@@ -516,7 +557,7 @@ def load_or_create_voice_assignments(
         "schema_version": 1,
         "mode": "random_non_repeating",
         "scope": "manifest_item",
-        "group_scope": "stories_by_speaker_and_role",
+        "group_scope": "stories_and_irodori_by_speaker_and_role",
         "updated_at": utc_now(),
         "items": assignments,
         "groups": group_assignments,
@@ -1032,7 +1073,7 @@ def main() -> int:
         print(f"Already generated with matching Qwen state: {counts['skip_current']}")
         print(f"Existing audio protected from overwrite: {counts['skip_legacy']}")
         print(f"Voice assignment file: {assignment_path}")
-        print("Story voices: stable per speaker across stories; other items keep per-role rotation")
+        print("Speaker voices: stable across Irodori lessons and Baca stories; fixed dialogue roles stay locked")
         if categories:
             print("Categories: " + ", ".join(sorted(categories)))
         if args.match:
