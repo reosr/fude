@@ -363,7 +363,7 @@ export default function SalamPerkenalanPage() {
           <h2 className="text-lg font-bold text-[#EAE6DD]">Perbedaan tingkat kesopanan</h2>
         </div>
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[560px] border-collapse text-left text-xs">
+          <table className="w-full min-w-[560px] border-collapse text-left text-xs furigana-inline">
             <thead>
               <tr className="border-b border-[#49443D] text-[#D9B66D]">
                 <th className="px-3 py-2">Situasi</th>
@@ -403,7 +403,7 @@ export default function SalamPerkenalanPage() {
           <Lightbulb size={18} className="text-[#D9B66D]" />
           <h2 className="text-lg font-bold text-[#EAE6DD]">Catatan budaya dan penggunaan</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7]">
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
           <li><span className="font-semibold text-[#EAE6DD]">Pilih salam berdasarkan situasi.</span> おはようございます biasanya dipakai pada pagi hari; こんにちは pada siang atau sore; こんばんは pada malam hari. Batas waktunya tidak selalu kaku.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Gunakan nama + さん.</span> Dalam percakapan, orang Jepang sering memanggil lawan bicara dengan nama keluarga atau nama yang disepakati, diikuti さん. あなた tidak perlu dipakai terus-menerus untuk menyebut “Anda”.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Jangan memaksa pertanyaan pribadi.</span> Pertanyaan tentang asal atau hobi bisa membuka percakapan, tetapi tanyakan secara wajar dan hormati jika orang lain tidak ingin menjawab.</li>
