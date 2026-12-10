@@ -355,7 +355,7 @@ export default function TransportasiPerjalananPage() {
           <Lightbulb size={18} className="text-[#D9B66D]" />
           <h2 className="text-lg font-bold text-[#EAE6DD]">Kebiasaan dan tips saat bepergian</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7]">
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
           <li><span className="font-semibold text-[#EAE6DD]">Periksa tujuan dan arah kereta.</span> Pastikan nama tujuan, jalur, dan arah perjalanan sebelum naik. Kereta yang melewati jalur sama belum tentu menuju tujuan yang kamu inginkan.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Pahami nomor peron.</span> <ruby>番線<rt>ばんせん</rt></ruby> menunjukkan nomor jalur atau peron keberangkatan. Cocokkan informasi di papan petunjuk dengan tiket atau aplikasi perjalanan.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Kartu IC dan saldo.</span> Kartu transportasi prabayar dapat digunakan di banyak jaringan, tetapi tidak semua rute atau operator selalu menerima kartu yang sama. Pastikan saldo cukup sebelum melewati gerbang.</li>
