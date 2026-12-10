@@ -544,7 +544,7 @@ export default function Profil() {
                 }}
               >
                 <div className="flex items-center gap-1.5 mb-3">
-                  {[theme.accent, theme.secondary, theme.background].map((color) => (
+                  {[theme.background, theme.surface, theme.accent, theme.secondary].map((color) => (
                     <span
                       key={color}
                       className="h-5 w-5 rounded-full border border-white/15"

@@ -13,7 +13,7 @@ const tabs = [
   { href: "/konjugasi", label: "Konjugasi", icon: BookA },
 ];
 
-const SEI = "rgba(184,134,11,0.09)";
+const SEI = "var(--fude-pattern, rgba(184,134,11,0.09))";
 const SEIGAIHA_STYLE: CSSProperties = {
   backgroundImage: [
     `radial-gradient(circle at 100% 150%, transparent 24%, ${SEI} 24%, ${SEI} 28%, transparent 28%, transparent 36%, ${SEI} 36%, ${SEI} 40%, transparent 40%)`,
