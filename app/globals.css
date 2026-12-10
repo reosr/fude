@@ -140,6 +140,14 @@ rt {
   content: "）";
 }
 
+/* Bacaan dalam kurung tetap sebaris dengan kata Jepang lengkap. */
+.furigana-parenthetical-reading {
+  color: #B8860B;
+  font-size: 0.86em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 /* Animasi Melayang untuk Logo Loading */
 @keyframes floatBreath {
   0%, 100% { 
