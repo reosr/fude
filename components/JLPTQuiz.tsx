@@ -1495,6 +1495,22 @@ export default function JLPTQuiz({
 
   return (
     <>
+      <div className="pointer-events-none fixed left-3 top-3 z-[55] md:left-[17rem] md:top-5">
+        <button
+          type="button"
+          onClick={() => {
+            saveProgress(activeSection, currentIndex);
+            onBack();
+          }}
+          className="fude-back-action fude-mobile-back-link pointer-events-auto"
+          aria-label="Kembali ke daftar set"
+          title="Kembali ke daftar set"
+        >
+          <ArrowLeft size={14} className="fude-back-action-icon" />
+          Kembali
+        </button>
+      </div>
+
       {storageError && (
         <div
           role="alert"
@@ -1680,16 +1696,6 @@ export default function JLPTQuiz({
 
       <div className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-4 md:p-8 shadow-xl mt-4">
         <div className="hidden items-center gap-3 border-b border-[#33312E] pb-4 mb-6 md:flex">
-          <button
-            onClick={() => {
-              saveProgress(activeSection, currentIndex);
-              onBack();
-            }}
-            className="fude-inline-back p-2 bg-[#262523] rounded-full hover:text-white transition-colors"
-          >
-            <ArrowLeft size={20} />
-          </button>
-
           <div>
             <h3 className="text-xl font-bold text-[#EAE6DD] leading-tight">
               {testSet.title}
