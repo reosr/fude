@@ -12,6 +12,7 @@ import {
   RefreshCw,
   Users} from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
@@ -607,6 +608,7 @@ export default function IrodoriElementaryTwoLessonOnePage() {
               <p className="font-mincho text-base text-[#F1EBDD]">{jp}</p>
               <p className="mt-1 text-[9px] text-[#A9C9E8]">{reading}</p>
               <p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p>
+              <IrodoriVocabularyAudioButton word={jp} reading={reading} />
             </article>
           ))}
         </div>
