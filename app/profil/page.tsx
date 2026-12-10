@@ -695,11 +695,11 @@ export default function Profil() {
               </p>
             </div>
 
-            <div className="min-w-[72px] rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-3 py-2 text-right shrink-0 shadow-lg shadow-black/25 ring-1 ring-white/10">
-              <p className="text-xl font-black text-[var(--fude-text)]">
+            <div className="min-w-[72px] rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-3 py-2 text-right shrink-0 shadow-sm">
+              <p className="text-xl font-bold text-[var(--fude-text)]">
                 {progressPercent}%
               </p>
-              <p className="text-[8px] font-extrabold tracking-widest text-[var(--fude-primary)]">
+              <p className="text-[8px] font-semibold tracking-widest text-[var(--fude-primary)]">
                 TUNTAS
               </p>
             </div>
@@ -761,7 +761,7 @@ export default function Profil() {
 
           <span
             aria-label="Fitur koleksi belum tersedia"
-            className="inline-flex items-center justify-center rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-4 py-3 text-[10px] font-extrabold tracking-wider text-[var(--fude-text)] shadow-lg shadow-black/25 ring-1 ring-white/10"
+            className="inline-flex items-center justify-center rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-4 py-3 text-[10px] font-semibold tracking-wider text-[var(--fude-text)] shadow-sm"
           >
             BELUM TERSEDIA
           </span>
