@@ -98,6 +98,7 @@
     "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba": "teen_male_a",
     "dlg_transportasi-perjalanan_99c5_54e1": "teen_female_c",
     "dlg_transportasi-perjalanan_5ba2": "teen_male_c",
-    "dlg_transportasi-perjalanan_904b_8ee2_624b": "teen_male_b"
+    "dlg_transportasi-perjalanan_904b_8ee2_624b": "teen_male_b",
+    "narrator": "fude_default_female"
   }
 }
