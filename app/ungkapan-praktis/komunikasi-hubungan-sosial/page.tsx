@@ -355,7 +355,7 @@ export default function KomunikasiHubunganSosialPage() {
           <Lightbulb size={18} className="text-[#D9B66D]" />
           <h2 className="text-lg font-bold text-[#EAE6DD]">Etika komunikasi dan hubungan sosial</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7]">
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
           <li><span className="font-semibold text-[#EAE6DD]">Awali telepon dengan もしもし.</span> Ungkapan ini lazim digunakan saat memulai percakapan telepon sehari-hari. Untuk urusan formal, perkenalkan diri dan tujuan panggilan dengan jelas.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Pastikan waktu lawan bicara.</span> Menanyakan お<ruby>時間<rt>じかん</rt></ruby>よろしいですか menunjukkan bahwa kamu menghargai kesibukan orang lain sebelum memulai pembicaraan.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Menolak ajakan tidak harus terlalu langsung.</span> Ucapkan terima kasih atas ajakan, jelaskan bahwa waktunya kurang cocok, lalu usulkan hari lain bila memungkinkan.</li>
