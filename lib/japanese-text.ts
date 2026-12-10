@@ -291,6 +291,7 @@ function getRubyWordBeforeReading(
     const suffix = textBeforeReading.slice(firstToken.index ?? 0);
     const word = stripHtml(
       suffix.replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "")
+        .replace(/<rp\b[^>]*>[\s\S]*?<\/rp>/gi, "")
         .replace(/<\/?ruby\b[^>]*>/gi, "")
     );
     if (!word || !/[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]/u.test(word)) {
