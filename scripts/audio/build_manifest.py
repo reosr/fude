@@ -16,6 +16,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 from typing import Any
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
@@ -256,7 +257,7 @@ def add_vocab(builder: ManifestBuilder) -> None:
                         f"{custom_audio_url!r}"
                     )
                     continue
-                output = normalized_url.lstrip("/")
+                output = unquote(normalized_url.lstrip("/"))
             else:
                 output = f"audio/vocab/{safe_filename(reading)}.mp3"
 
