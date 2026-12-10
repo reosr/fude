@@ -14,6 +14,7 @@ import {
   ShoppingCart,
 } from "lucide-react";
 import IrodoriConversation, { type IrodoriUtterance } from "@/components/IrodoriConversation";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
@@ -683,7 +684,7 @@ export default function IrodoriPemulaLessonSixteenPage() {
             ["税込", "ぜいこみ", "sudah termasuk pajak"],
             ["均一", "きんいつ", "harga seragam"],
           ].map(([jp, reading, meaning]) => (
-            <article key={jp} className="rounded-xl border border-white/[0.07] bg-[#27231D] p-3"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#D9B66D]">{reading}</p><p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p></article>
+            <article key={jp} className="rounded-xl border border-white/[0.07] bg-[#27231D] p-3"><p className="font-mincho text-base text-[#F1EBDD]">{jp}</p><p className="mt-1 text-[9px] text-[#D9B66D]">{reading}</p><p className="mt-1 text-[10px] text-[#A9A398]">{meaning}</p><IrodoriVocabularyAudioButton word={jp} reading={reading} /></article>
           ))}
         </div>
       </section>
