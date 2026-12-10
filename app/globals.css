@@ -532,3 +532,197 @@ html[data-fude-theme]:not([data-fude-theme="default"]) ::-webkit-scrollbar-track
 html[data-fude-theme]:not([data-fude-theme="default"]) ::-webkit-scrollbar-thumb {
   background: var(--fude-primary);
 }
+
+
+/* Full Fude theme system. Every palette owns all major surface layers. */
+:root {
+  color-scheme: dark;
+  --fude-surface-card:#1E1D1B; --fude-surface-nav:#161514; --fude-surface-raised:#262523;
+  --fude-surface-deep:#0D0C0B; --fude-border:#45413A;
+  --fude-text-muted:#A3A099; --fude-text-subtle:#817A73;
+  --fude-pattern:rgba(184,134,11,0.09);
+}
+html[data-fude-theme="sakura"] {
+  --fude-surface-card:#2B1D28; --fude-surface-nav:#201620; --fude-surface-raised:#3A2936;
+  --fude-surface-deep:#1C141B; --fude-border:#634456; --fude-text-muted:#C6AAB8;
+  --fude-text-subtle:#A98D9C; --fude-pattern:rgba(233,185,202,0.14);
+}
+html[data-fude-theme="matcha"] {
+  --fude-surface-card:#202D23; --fude-surface-nav:#172219; --fude-surface-raised:#2E4031;
+  --fude-surface-deep:#141C16; --fude-border:#485E49; --fude-text-muted:#B8C4B2;
+  --fude-text-subtle:#8D9D8B; --fude-pattern:rgba(215,201,155,0.12);
+}
+html[data-fude-theme="yoru"] {
+  --fude-surface-card:#212641; --fude-surface-nav:#171A2C; --fude-surface-raised:#303858;
+  --fude-surface-deep:#141629; --fude-border:#4B5274; --fude-text-muted:#B8B5D3;
+  --fude-text-subtle:#9290B1; --fude-pattern:rgba(196,185,241,0.13);
+}
+html[data-fude-theme="fuji"] {
+  --fude-surface-card:#1D2E41; --fude-surface-nav:#152231; --fude-surface-raised:#2A4158;
+  --fude-surface-deep:#131F2C; --fude-border:#405C75; --fude-text-muted:#B2C3D1;
+  --fude-text-subtle:#8EA4B4; --fude-pattern:rgba(195,224,242,0.14);
+}
+html[data-fude-theme="momiji"] {
+  --fude-surface-card:#34211A; --fude-surface-nav:#241713; --fude-surface-raised:#4A3025;
+  --fude-surface-deep:#211512; --fude-border:#654332; --fude-text-muted:#C7AE9F;
+  --fude-text-subtle:#A48A7B; --fude-pattern:rgba(226,185,106,0.13);
+}
+html[data-fude-theme="umi"] {
+  --fude-surface-card:#1C3237; --fude-surface-nav:#132329; --fude-surface-raised:#2B4B51;
+  --fude-surface-deep:#112025; --fude-border:#3B6165; --fude-text-muted:#B0C9C7;
+  --fude-text-subtle:#89AAA8; --fude-pattern:rgba(168,222,211,0.13);
+}
+
+/* Apply the page canvas and browser chrome palette. */
+html[data-fude-theme] { background:var(--fude-page-bg); color-scheme:dark; }
+html[data-fude-theme] body { background:var(--fude-page-bg)!important; color:var(--fude-text)!important; }
+html[data-fude-theme] ::-webkit-scrollbar-track { background:var(--fude-page-bg); }
+html[data-fude-theme] ::-webkit-scrollbar-thumb { background:var(--fude-primary); }
+.fude-orb-primary { background-color:var(--fude-primary)!important; }
+.fude-orb-secondary { background-color:var(--fude-surface-raised)!important; }
+.fude-orb-tertiary { background-color:var(--fude-secondary)!important; }
+
+/* Recolor all neutral inset wells and common page panels. */
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#121110]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#0D0C0B]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#171312]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#171411]"] {
+  background-color:var(--fude-surface-deep)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#1A1918]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#191918]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#181716]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#1B1A18]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#1B1917]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#191817]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#1E1D1B]"] {
+  background-color:var(--fude-surface)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#161514]"] {
+  background-color:var(--fude-surface-nav)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#262523]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#33312E]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#333132]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#302D29]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#29251E]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#44413D]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#242424]"] {
+  background-color:var(--fude-surface-raised)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#2A1618]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#49302D]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#171615]"] {
+  background-color:var(--fude-surface-card)!important;
+}
+
+/* Main and secondary copy follow the selected palette. */
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#C93438]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#E0443F]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#F06A6E]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#B02A2E]"] {
+  color:var(--fude-primary)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#B8860B]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D9B66D]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D0A74F]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D6AD4F]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#E2BC62]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#E7D2A1]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D4A017]"] {
+  color:var(--fude-secondary)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#EAE6DD]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#F1EBDD]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#F4E9DE]"] {
+  color:var(--fude-text)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#A3A099]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#A9A398]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#C7C1B5]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#C7C1B7]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#CFC8BC]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D8D2C7]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#C9C2B5]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#BDB8AE]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#B1BECE]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#94A3B8]"] {
+  color:var(--fude-text-muted)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#817A73]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#625E58]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#6B6250]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#746F65]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#777067]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#8F8B84]"] {
+  color:var(--fude-text-subtle)!important;
+}
+
+/* Structural borders and tinted surfaces follow the palette. */
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#33312E]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#37332D]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#514638]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#45413A]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#29384C]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#34465D]"] {
+  border-color:var(--fude-border)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#B8860B]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#D9B66D]"] {
+  border-color:color-mix(in srgb,var(--fude-secondary) 52%,transparent)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="border-[#C93438]"] {
+  border-color:color-mix(in srgb,var(--fude-primary) 52%,transparent)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#C93438]/"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#E0443F]/"] {
+  background-color:color-mix(in srgb,var(--fude-primary) 16%,transparent)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#B8860B]/"] {
+  background-color:color-mix(in srgb,var(--fude-secondary) 16%,transparent)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#090B0E]/"] {
+  background-color:color-mix(in srgb,var(--fude-page-bg) 84%,transparent)!important;
+}
+
+/* Brand buttons, progress bars and the floating home button use theme accents. */
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#C93438]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#E0443F]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#92272C]"] {
+  --tw-gradient-from:var(--fude-primary-strong) var(--tw-gradient-from-position)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#B8860B]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#D6AD4F]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#D4A017]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#9A6F08]"] {
+  --tw-gradient-to:var(--fude-secondary) var(--tw-gradient-to-position)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#B02A2E]"] {
+  --tw-gradient-to:var(--fude-primary) var(--tw-gradient-to-position)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="via-[#C93438]"] {
+  --tw-gradient-via:var(--fude-primary) var(--tw-gradient-via-position)!important;
+}
+/* Older dark neutral card gradients use the selected panel shades. */
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#252019]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#271B1B]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#222127]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#242019]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#20232A]"] {
+  --tw-gradient-from:var(--fude-surface-card) var(--tw-gradient-from-position)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#171615]"] {
+  --tw-gradient-to:var(--fude-surface-deep) var(--tw-gradient-to-position)!important;
+}
+
+/* The admin dashboard's navy cards become part of the selected palette. */
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#151D2A]"] {
+  background-color:var(--fude-surface)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#1B293B]"] {
+  background-color:var(--fude-surface-raised)!important;
+}
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#67D5E8]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#7DD3FC]"] {
+  color:var(--fude-primary)!important;
+}
