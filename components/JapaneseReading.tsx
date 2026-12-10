@@ -295,6 +295,24 @@ function renderMixedJapaneseText(
   return value.split(JAPANESE_INLINE_SPLIT_PATTERN).map((part, index) => {
     if (!JAPANESE_INLINE_PATTERN.test(part)) return part;
 
+    // Furigana dalam tanda kurung harus diperlakukan sama seperti ruby
+    // pada teks biasa, tetapi hanya pada jalur yang mengizinkan petunjuk bacaan.
+    if (allowIndexFallback) {
+      const parentheticalRuby = addRubyFromParentheticalReadings(
+        escapeHtmlText(part)
+      );
+      if (/<ruby>/.test(parentheticalRuby)) {
+        return (
+          <span
+            key={keyPrefix + "-" + index}
+            className="irodori-mixed-japanese"
+            lang="ja"
+            dangerouslySetInnerHTML={{ __html: parentheticalRuby }}
+          />
+        );
+      }
+    }
+
     const segments = allowIndexFallback
       ? segmentTextByReadingIndex(part)
       : [{ text: part }];
@@ -432,6 +450,18 @@ function decorateMixedJapaneseHtml(html: string): string {
 
 function renderJapaneseNodeWithRuby(node: ReactNode, keyPrefix = "reading"): ReactNode {
   if (typeof node === "string") {
+    const parentheticalRuby = addRubyFromParentheticalReadings(
+      escapeHtmlText(node)
+    );
+    if (/<ruby>/.test(parentheticalRuby)) {
+      return (
+        <span
+          key={keyPrefix}
+          dangerouslySetInnerHTML={{ __html: parentheticalRuby }}
+        />
+      );
+    }
+
     const segments = segmentTextByReadingIndex(node);
     if (!segments.some((segment) => segment.reading)) return node;
 
@@ -664,10 +694,16 @@ export function IrodoriRubyText({
   const normalizedChildren = isIrodoriReading
     ? normalizeJapaneseRubyReactNode(children)
     : children;
+  // Teks Irodori juga dapat menyimpan bacaan sebagai tanda kurung biasa.
+  // Jalankan renderer yang sama dengan fallback bacaan aktif agar hasilnya
+  // konsisten dengan JapaneseReading, termasuk pada teks campuran Indonesia-Jepang.
+  const renderedChildren = isIrodoriReading
+    ? renderMixedLanguageNode(normalizedChildren, true, "irodori-ruby-text")
+    : normalizedChildren;
 
   return (
     <span className={[className, isIrodoriReading ? "furigana-inline" : ""].filter(Boolean).join(" ")}>
-      {normalizedChildren}
+      {renderedChildren}
     </span>
   );
 }
