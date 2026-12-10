@@ -780,8 +780,13 @@ export default function JapaneseReading({
       (allowIndexFallback && (typeof children === "string" || typeof children === "number")
         ? escapeHtmlText(String(children))
         : undefined);
-  const displayHtml = sourceHtml !== undefined && allowIndexFallback
-    ? addRubyFromReadingIndex(addRubyFromParentheticalReadings(sourceHtml))
+  // Bacaan yang memang ditulis eksplisit dalam tanda kurung adalah bagian
+  // dari data sumber, bukan tebakan fallback. Ubah ke ruby di semua halaman;
+  // indeks bacaan otomatis tetap dibatasi oleh allowIndexFallback.
+  const displayHtml = sourceHtml !== undefined
+    ? allowIndexFallback
+      ? addRubyFromReadingIndex(addRubyFromParentheticalReadings(sourceHtml))
+      : addRubyFromParentheticalReadings(sourceHtml)
     : sourceHtml;
   const extractedReading = displayHtml !== undefined
     ? extractKanaFromRubyHtml(displayHtml, allowIndexFallback)
