@@ -362,7 +362,7 @@ export default function KesehatanKeadaanDaruratPage() {
           <Lightbulb size={18} className="text-[#D9B66D]" />
           <h2 className="text-lg font-bold text-[#EAE6DD]">Catatan saat mencari bantuan medis</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7]">
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
           <li><span className="font-semibold text-[#EAE6DD]">Jelaskan keluhan dengan sederhana.</span> Sebutkan bagian tubuh yang terasa sakit, gejala yang dialami, dan sejak kapan. Jika sulit menjelaskan, tunjukkan catatan atau terjemahan tertulis.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Sampaikan informasi penting.</span> Beri tahu petugas medis tentang alergi dan obat yang sedang digunakan. Jangan menebak aturan obat; tanyakan langsung kepada dokter atau apoteker.</li>
           <li><span className="font-semibold text-[#EAE6DD]">Pahami peran apoteker.</span> Apoteker dapat menjelaskan kegunaan dan aturan penggunaan obat yang diberikan. Tanyakan kembali jika ada bagian yang belum jelas.</li>
