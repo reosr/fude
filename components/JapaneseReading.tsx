@@ -99,11 +99,20 @@ function normalizeJapaneseRubyMarkup(value: string): string | undefined {
  * termasuk ketika markup tersebut ter-escape dua kali.
  */
 function decodeJapaneseRubyTagEntities(value: string): string {
-  return value.replace(
-    /&(?:amp;)?lt;(\/?)\s*(ruby|rt|rp)\b[\s\S]*?&(?:amp;)?gt;/gi,
-    (_match, closing: string, tag: string) =>
-      closing ? "</" + tag.toLowerCase() + ">" : "<" + tag.toLowerCase() + ">"
-  );
+  const normalizeTag = (_match: string, closing: string, tag: string) =>
+    closing ? "</" + tag.toLowerCase() + ">" : "<" + tag.toLowerCase() + ">";
+
+  return value
+    // Named entities: &lt;ruby&gt;, including values escaped more than once.
+    .replace(
+      /&(?:amp;)*lt;(\/?)\s*(ruby|rt|rp)\b[\s\S]*?&(?:amp;)*gt;/gi,
+      normalizeTag
+    )
+    // Decimal/hex entities: &#60;ruby&#62; and &#x3C;ruby&#x3E;.
+    .replace(
+      /&(?:amp;)*#(?:0*60|x0*3c);(\/?)\s*(ruby|rt|rp)\b[\s\S]*?&(?:amp;)*#(?:0*62|x0*3e);/gi,
+      normalizeTag
+    );
 }
 
 /**
