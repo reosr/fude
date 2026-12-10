@@ -1,7 +1,5 @@
 "use client";
 
-import Image from "next/image";
-
 import GoogleAuthButton from "@/components/GoogleAuthButton";
 import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
@@ -19,6 +17,7 @@ import {
   Layers,
   Palette,
   Check,
+  Camera,
 } from "lucide-react";
 import ProfilePhotoEditor, {
   type ProfilePhotoSettings,
@@ -97,8 +96,6 @@ export default function Profil() {
   const [photoLoading, setPhotoLoading] = useState(false);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
-
-  const [isPhotoPreviewOpen, setIsPhotoPreviewOpen] = useState(false);
 
   const refreshData = () => {
     const progress = Number(getProgress());
@@ -367,12 +364,10 @@ export default function Profil() {
               <div className="p-1 rounded-full border border-[#C93438]/50">
                 <button
                   type="button"
-                  onClick={() => {
-                    if (photoSrc) setIsPhotoPreviewOpen(true);
-                  }}
-                  disabled={!photoSrc}
-                  aria-label="Lihat foto profil ukuran penuh"
-                  className="block rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#B8860B]"
+                  onClick={openEditor}
+                  aria-label="Ganti foto dan pengaturan profil"
+                  title="Ganti foto profil"
+                  className="group relative block rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#B8860B]"
                 >
                   <ProfilePicture
                     photoPositionX={profile.photoPositionX}
@@ -380,8 +375,11 @@ export default function Profil() {
                     photoZoom={profile.photoZoom}
                     photoSrc={photoSrc}
                     size={132}
-                    className="border border-[#B8860B]/50"
+                    className="border border-[#B8860B]/50 transition group-hover:border-[#D9B66D]"
                   />
+                  <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#171513] bg-[#B8860B] text-[#171513] shadow-lg transition group-hover:scale-105 group-hover:bg-[#D9B66D]">
+                    <Camera size={16} />
+                  </span>
                 </button>
               </div>
 
@@ -780,37 +778,6 @@ export default function Profil() {
         </div>
         <GoogleAuthButton />
       </section>
-
-      {/* FULL PHOTO PREVIEW */}
-      {isPhotoPreviewOpen && photoSrc && (
-        <div
-          className="fixed inset-0 z-[280] flex items-center justify-center bg-[#090B0E]/65 backdrop-blur-sm p-5"
-          onClick={() => setIsPhotoPreviewOpen(false)}
-        >
-          <div
-            className="relative flex items-center justify-center"
-            onClick={(event) => event.stopPropagation()}
-          >
-            <button
-              type="button"
-              onClick={() => setIsPhotoPreviewOpen(false)}
-              aria-label="Tutup preview foto"
-              className="absolute -top-12 right-0 rounded-full border border-white/10 bg-[#282523]/80 p-3 text-white hover:bg-[#423B34]"
-            >
-              <X size={22} />
-            </button>
-
-            <Image
-              src={photoSrc || ""}
-              alt="Foto profil ukuran penuh"
-              width={1200}
-              height={1200}
-              unoptimized
-              className="max-h-[82vh] max-w-[90vw] rounded-2xl border border-[#B8860B]/30 object-contain shadow-2xl"
-            />
-          </div>
-        </div>
-      )}
 
       {/* EDIT CHARACTER MODAL */}
       {isEditing && (
