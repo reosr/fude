@@ -484,7 +484,9 @@ export default function Kosakata() {
                   <button
                     onClick={() => playVocab(
                       selectedWord.kana,
-                      sourceFilter === "irodori" ? selectedWord.audioUrl : undefined
+                      sourceFilter === "irodori"
+                        ? selectedWord.audioUrl
+                        : selectedWord.minnaAudioUrl
                     )}
                     className="w-full flex items-center justify-center gap-2 bg-[#C93438] text-white font-bold py-4 rounded-xl hover:bg-[#B02A2E] transition-colors shadow-lg shadow-[#C93438]/20"
                   >
