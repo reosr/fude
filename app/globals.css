@@ -905,6 +905,22 @@ html[data-fude-theme="akari"] .fude-orb-tertiary {
   display: none !important;
 }
 
+/* Light-theme text contrast: keep neutral labels dark, while primary actions stay white. */
+html[data-fude-theme="akari"] [class~="text-white"] {
+  color: var(--fude-text) !important;
+}
+
+html[data-fude-theme="akari"] button[class~="text-white"],
+html[data-fude-theme="akari"] a[class~="text-white"],
+html[data-fude-theme="akari"] [role="button"][class~="text-white"],
+html[data-fude-theme="akari"] button [class~="text-white"],
+html[data-fude-theme="akari"] a [class~="text-white"],
+html[data-fude-theme="akari"] [role="button"] [class~="text-white"],
+html[data-fude-theme="akari"] [class*="bg-[#C93438]"][class~="text-white"],
+html[data-fude-theme="akari"] [class*="bg-[#C93438]"] [class~="text-white"] {
+  color: #FFFFFF !important;
+}
+
 html[data-fude-theme="akari"] .glass-card {
   background: rgba(255, 251, 245, 0.78);
   border-color: rgba(111, 78, 57, 0.16);
