@@ -38,6 +38,7 @@ import {
   type FudeProfile,
   type FudeThemeId,
 } from "@/lib/gamification";
+import { FUDE_THEME_OPTIONS } from "@/lib/fude-themes";
 
 /* ------------------------------------------------------------------ */
 /* Data                                                                */
@@ -61,24 +62,8 @@ const TABS: {
   { href: "/profil", label: "Profil", icon: User, order: "md:order-none", desktopOnly: true },
 ];
 
-const THEME_OPTIONS: {
-  id: FudeThemeId;
-  name: string;
-  background: string;
-  surface: string;
-  accent: string;
-  secondary: string;
-}[] = [
-  { id: "default", name: "Default", background: "#121110", surface: "#211C1C", accent: "#C93438", secondary: "#D9B66D" },
-  { id: "sakura", name: "Sakura", background: "#170F16", surface: "#2B1C28", accent: "#D8799C", secondary: "#E9B9CA" },
-  { id: "matcha", name: "Matcha", background: "#111A15", surface: "#1D2B20", accent: "#91B17C", secondary: "#D7C99B" },
-  { id: "yoru", name: "Yoru", background: "#111320", surface: "#1A1C34", accent: "#9A8BD7", secondary: "#C4B9F1" },
-  { id: "fuji", name: "Fuji", background: "#101A25", surface: "#182A3B", accent: "#83B8DF", secondary: "#C3E0F2" },
-  { id: "momiji", name: "Momiji", background: "#201310", surface: "#301C17", accent: "#D27A4B", secondary: "#E2B96A" },
-  { id: "umi", name: "Umi", background: "#0E1B20", surface: "#183137", accent: "#55B8B1", secondary: "#A8DED3" },
-  { id: "neon-pop", name: "Neon Pop", background: "#0E1424", surface: "#17263E", accent: "#72D9E6", secondary: "#E99BCF" },
-  { id: "akari", name: "Akari", background: "#F5E9DC", surface: "#FCF5EC", accent: "#B9433B", secondary: "#B7824D" },
-];
+// Daftar tema ada di lib/fude-themes.ts (dipakai bersama FudeThemeManager).
+const THEME_OPTIONS = FUDE_THEME_OPTIONS;
 
 // Jeda singkat sebelum dock menutup setelah mouse keluar (mencegah berkedip).
 const HOVER_CLOSE_MS = 220;
@@ -414,17 +399,17 @@ export default function BottomNav() {
                       >
                         <span className="flex h-5 w-8 shrink-0 items-center" aria-hidden>
                           <span
-                            className="h-5 w-5 rounded-full border border-white/20"
-                            style={{ background: theme.accent }}
+                            className="h-5 w-5 rounded-full border"
+                            style={{ background: theme.accent, borderColor: `${theme.text}40` }}
                           />
                           <span
-                            className="-ml-2 h-5 w-5 rounded-full border border-white/20"
-                            style={{ background: theme.secondary }}
+                            className="-ml-2 h-5 w-5 rounded-full border"
+                            style={{ background: theme.secondary, borderColor: `${theme.text}40` }}
                           />
                         </span>
                         <span
                           className="min-w-0 flex-1 truncate text-xs font-semibold"
-                          style={{ color: theme.id === "akari" ? "#46352E" : "#F2F4FA" }}
+                          style={{ color: theme.text }}
                         >
                           {theme.name}
                         </span>
