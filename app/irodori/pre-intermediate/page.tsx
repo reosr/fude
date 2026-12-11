@@ -37,7 +37,7 @@ export default function IrodoriPreIntermediatePage() {
   const topics = [...new Set(lessons.map((lesson) => lesson.topic))];
 
   return (
-    <main className="mx-auto max-w-5xl space-y-7 pb-12">
+    <main className="fude-irodori-course-list mx-auto max-w-5xl space-y-7 pb-12">
       <Link href="/irodori" className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] hover:border-[#B79ADE]/40">
         <ArrowLeft size={15} /> Semua level Irodori
       </Link>
