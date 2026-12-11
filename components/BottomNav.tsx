@@ -319,6 +319,18 @@ export default function BottomNav() {
           >
             {panel === "menu" && (
               <div id="fude-dock-panel" className={PANEL + " w-48 p-1.5"}>
+                <Link
+                  href="/profil"
+                  onClick={closeDock}
+                  aria-current={path === "/profil" || path.startsWith("/profil/") ? "page" : undefined}
+                  className={
+                    "flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-sm font-semibold text-[var(--fude-text)] transition-colors hover:bg-[var(--fude-surface-raised)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]" +
+                    (path === "/profil" || path.startsWith("/profil/") ? " bg-[var(--fude-surface-raised)]" : "")
+                  }
+                >
+                  <User size={18} className="text-[var(--fude-primary-text)]" />
+                  Profil
+                </Link>
                 <button
                   type="button"
                   onClick={() => setPanel("translate")}
@@ -568,7 +580,7 @@ export default function BottomNav() {
           {/* HP: satu tombol "Alat" supaya dock tetap muat */}
           <button
             type="button"
-            aria-label="Alat: terjemahan dan tema"
+            aria-label="Menu: profil, terjemahan, dan tema"
             aria-expanded={panel !== null}
             aria-controls={panel !== null ? "fude-dock-panel" : undefined}
             tabIndex={open ? 0 : -1}
