@@ -149,7 +149,7 @@ setSelectedStory(story);
 
   if (isStoryLoading) {
   return (
-    <div className="flex min-h-[50vh] items-center justify-center text-[#A3A099]">
+    <div className="fude-reading-page flex min-h-[50vh] items-center justify-center text-[#A3A099]">
       Memuat cerita...
     </div>
   );
@@ -157,7 +157,7 @@ setSelectedStory(story);
 
   if (!selectedStory) {
     return (
-      <div className="space-y-8 pb-10">
+      <div className="fude-reading-page space-y-8 pb-10">
         <div>
           <h2 className="text-3xl font-bold text-[#EAE6DD]">Latihan Baca</h2>
           <p className="text-[#A3A099] text-sm mt-1">
@@ -214,7 +214,7 @@ setSelectedStory(story);
   const isStoryCompleted = studyProgress.completedStories.includes(selectedStory.id);
 
   return (
-    <div className="max-w-5xl mx-auto space-y-8 pb-10">
+    <div className="fude-reading-page max-w-5xl mx-auto space-y-8 pb-10">
       
       {/* STICKY HEADER (PERSIS KAYAK HALAMAN BELAJAR) */}
       <div className="sticky top-0 z-50 -mx-4 mb-2 px-4 py-2 lg:mx-0 lg:px-0 lg:py-3 pointer-events-none">
