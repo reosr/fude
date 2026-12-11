@@ -569,7 +569,7 @@ export default function BottomNav() {
           {/* HP: satu tombol "Alat" supaya dock tetap muat */}
           <button
             type="button"
-            aria-label="Menu: profil, terjemahan, dan tema"
+            aria-label="Menu: terjemahan dan tema"
             aria-expanded={panel !== null}
             aria-controls={panel !== null ? "fude-dock-panel" : undefined}
             tabIndex={open ? 0 : -1}
