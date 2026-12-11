@@ -1468,6 +1468,13 @@ html[data-fude-theme="akari"] .irodori-learning [class*="text-[#E46A6D]"] {
   font-weight: 700 !important;
 }
 
+/* Tailwind's pale success green also needs dark ink on Akari's light panels. */
+html[data-fude-theme="akari"] .irodori-learning [class~="text-emerald-200"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-emerald-300"] {
+  color: #3F6848 !important;
+  font-weight: 700 !important;
+}
+
 /* Keep Irodori surfaces light, but give each learning category its own soft tint. */
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#1B1A18]"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#1B1917]"],
