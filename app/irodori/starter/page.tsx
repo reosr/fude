@@ -18,7 +18,7 @@ export default function IrodoriStarterPage() {
   ).length;
 
   return (
-    <main className="mx-auto max-w-5xl space-y-7 pb-12">
+    <main className="fude-irodori-course-list mx-auto max-w-5xl space-y-7 pb-12">
       <Link
         href="/irodori"
         className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
