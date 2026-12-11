@@ -220,7 +220,7 @@ export default function IrodoriConversation({
   ).length;
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-[#39342D] bg-[#1B1A18] shadow-lg shadow-black/10">
+    <section className="fude-irodori-conversation overflow-hidden rounded-2xl border border-[#39342D] bg-[#1B1A18] shadow-lg shadow-black/10">
       <div className="flex flex-col gap-3 border-b border-white/[0.06] p-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
@@ -253,7 +253,7 @@ export default function IrodoriConversation({
       </div>
 
       {listeningTarget && availableAudioCount > 0 && (
-        <div className="border-b border-white/[0.06] bg-[#26211A]/60 p-4">
+        <div className="fude-irodori-listening-panel border-b border-white/[0.06] bg-[#26211A]/60 p-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
               <p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">LATIHAN MENYIMAK</p>
