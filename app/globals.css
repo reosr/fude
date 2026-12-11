@@ -1996,10 +1996,21 @@ html[data-fude-theme]::-webkit-scrollbar,
 html[data-fude-theme] *::-webkit-scrollbar {
   width: 6px;
   height: 6px;
-}
-html[data-fude-theme]::-webkit-scrollbar-track,
-html[data-fude-theme] *::-webkit-scrollbar-track {
   background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+/* Chromium/WebKit can paint the scrollbar container or track-piece separately
+   from the track itself, so keep every non-thumb segment transparent at idle. */
+html[data-fude-theme]::-webkit-scrollbar-track,
+html[data-fude-theme] *::-webkit-scrollbar-track,
+html[data-fude-theme]::-webkit-scrollbar-track-piece,
+html[data-fude-theme] *::-webkit-scrollbar-track-piece,
+html[data-fude-theme]::-webkit-scrollbar-corner,
+html[data-fude-theme] *::-webkit-scrollbar-corner {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
 }
 html[data-fude-theme]::-webkit-scrollbar-thumb,
 html[data-fude-theme] *::-webkit-scrollbar-thumb {
