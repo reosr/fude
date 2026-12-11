@@ -1007,11 +1007,11 @@ html[data-fude-theme="akari"] .fude-home-hero {
   box-shadow: 0 20px 54px rgba(92, 61, 43, 0.12) !important;
 }
 html[data-fude-theme="akari"] .fude-home-hero-image {
-  opacity: 0.72 !important;
+  opacity: 0.78 !important;
   filter: saturate(1.02) contrast(1.02);
 }
 html[data-fude-theme="akari"] .fude-home-hero-overlay {
-  background: linear-gradient(90deg, rgba(250, 241, 230, 0.56) 0%, rgba(250, 241, 230, 0.28) 55%, rgba(250, 241, 230, 0.07) 100%) !important;
+  background: linear-gradient(90deg, rgba(250, 241, 230, 0.66) 0%, rgba(250, 241, 230, 0.42) 55%, rgba(250, 241, 230, 0.18) 100%) !important;
 }
 html[data-fude-theme="akari"] .fude-home-hero-title {
   color: #48372F !important;
@@ -1097,11 +1097,11 @@ html[data-fude-theme="akari"] .fude-home-quick-card {
   box-shadow: 0 10px 26px rgba(94, 63, 45, 0.08) !important;
 }
 html[data-fude-theme="akari"] .fude-home-quick-image {
-  opacity: 0.68 !important;
+  opacity: 0.72 !important;
   filter: saturate(0.98) contrast(1.02);
 }
 html[data-fude-theme="akari"] .fude-home-quick-overlay {
-  background: linear-gradient(180deg, rgba(255, 250, 243, 0.02) 0%, rgba(247, 237, 225, 0.18) 52%, rgba(247, 237, 225, 0.48) 100%) !important;
+  background: linear-gradient(180deg, rgba(255, 250, 243, 0.04) 0%, rgba(247, 237, 225, 0.28) 52%, rgba(247, 237, 225, 0.60) 100%) !important;
 }
 html[data-fude-theme="akari"] .fude-home-quick-icon {
   background: rgba(255, 251, 245, 0.92) !important;
@@ -1126,9 +1126,129 @@ html[data-fude-theme="akari"] .fude-home-jlpt-overlay {
     background: rgba(255, 250, 243, 0.56) !important;
   }
   html[data-fude-theme="akari"] .fude-home-hero-overlay {
-    background: linear-gradient(90deg, rgba(250, 241, 230, 0.54), rgba(250, 241, 230, 0.22)) !important;
+    background: linear-gradient(90deg, rgba(250, 241, 230, 0.62), rgba(250, 241, 230, 0.34)) !important;
   }
   html[data-fude-theme="akari"] .fude-home-progress {
     padding: 1.1rem !important;
   }
+}
+
+
+/* Akari palette harmonization across all routes.
+   Recolors legacy neutral/purple/blue UI surfaces while preserving semantic
+   success, error, warning, and learning-feedback colors. */
+html[data-fude-theme="akari"] [class*="bg-[#121110]"],
+html[data-fude-theme="akari"] [class*="bg-[#171312]"],
+html[data-fude-theme="akari"] [class*="bg-[#171411]"],
+html[data-fude-theme="akari"] [class*="bg-[#1A1918]"],
+html[data-fude-theme="akari"] [class*="bg-[#1A1917]"],
+html[data-fude-theme="akari"] [class*="bg-[#191816]"],
+html[data-fude-theme="akari"] [class*="bg-[#1B1A18]"],
+html[data-fude-theme="akari"] [class*="bg-[#1B1917]"],
+html[data-fude-theme="akari"] [class*="bg-[#1E1D1B]"],
+html[data-fude-theme="akari"] [class*="bg-[#24211B]"] {
+  background-color: var(--fude-surface-card) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#161514]"] {
+  background-color: var(--fude-surface-nav) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#262523]"],
+html[data-fude-theme="akari"] [class*="bg-[#33312E]"],
+html[data-fude-theme="akari"] [class*="bg-[#302D29]"],
+html[data-fude-theme="akari"] [class*="bg-[#39342D]"],
+html[data-fude-theme="akari"] [class*="bg-[#2A2333]"],
+html[data-fude-theme="akari"] [class*="bg-[#26211A]"],
+html[data-fude-theme="akari"] [class*="bg-[#44413D]"] {
+  background-color: var(--fude-surface-raised) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-black/"] {
+  background-color: color-mix(in srgb, var(--fude-secondary) 9%, var(--fude-surface-card)) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-white/"] {
+  background-color: color-mix(in srgb, var(--fude-secondary) 7%, transparent) !important;
+}
+
+/* Dark and purple gradients become warm paper gradients in Akari. */
+html[data-fude-theme="akari"] [class*="from-[#121110]"],
+html[data-fude-theme="akari"] [class*="from-[#1E1D1B]"],
+html[data-fude-theme="akari"] [class*="from-[#24211C]"],
+html[data-fude-theme="akari"] [class*="from-[#302319]"],
+html[data-fude-theme="akari"] [class*="from-[#392B4D]"],
+html[data-fude-theme="akari"] [class*="from-[#1B1917]"] {
+  --tw-gradient-from: var(--fude-surface-alt) var(--tw-gradient-from-position) !important;
+}
+html[data-fude-theme="akari"] [class*="via-[#121110]"],
+html[data-fude-theme="akari"] [class*="via-[#1B1917]"],
+html[data-fude-theme="akari"] [class*="via-[#1E1D1B]"] {
+  --tw-gradient-via: var(--fude-surface-card) var(--tw-gradient-via-position) !important;
+}
+html[data-fude-theme="akari"] [class*="to-[#121110]"],
+html[data-fude-theme="akari"] [class*="to-[#171615]"],
+html[data-fude-theme="akari"] [class*="to-[#171411]"] {
+  --tw-gradient-to: var(--fude-surface) var(--tw-gradient-to-position) !important;
+}
+
+/* Unify legacy red, gold, purple, blue, and green decorative accents. */
+html[data-fude-theme="akari"] [class*="text-[#C93438]"],
+html[data-fude-theme="akari"] [class*="text-[#E0443F]"],
+html[data-fude-theme="akari"] [class*="text-[#F06A6E]"],
+html[data-fude-theme="akari"] [class*="text-[#B02A2E]"] {
+  color: var(--fude-primary) !important;
+}
+html[data-fude-theme="akari"] [class*="text-[#B8860B]"],
+html[data-fude-theme="akari"] [class*="text-[#D9B66D]"],
+html[data-fude-theme="akari"] [class*="text-[#D6AD4F]"],
+html[data-fude-theme="akari"] [class*="text-[#D9AD42]"],
+html[data-fude-theme="akari"] [class*="text-[#E7D2A1]"],
+html[data-fude-theme="akari"] [class*="text-[#F4DFA7]"],
+html[data-fude-theme="akari"] [class*="text-[#D4A017]"],
+html[data-fude-theme="akari"] [class*="text-[#F0D38A]"],
+html[data-fude-theme="akari"] [class*="text-[#C8A9EA]"],
+html[data-fude-theme="akari"] [class*="text-[#D6C9E6]"],
+html[data-fude-theme="akari"] [class*="text-[#D6C2EC]"],
+html[data-fude-theme="akari"] [class*="text-[#B79ADE]"],
+html[data-fude-theme="akari"] [class*="text-[#D9C2F4]"],
+html[data-fude-theme="akari"] [class*="text-[#F5ECFF]"],
+html[data-fude-theme="akari"] [class*="text-[#8FB8E8]"],
+html[data-fude-theme="akari"] [class*="text-[#8ED8B4]"] {
+  color: var(--fude-secondary) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#C93438]"],
+html[data-fude-theme="akari"] [class*="bg-[#E0443F]"],
+html[data-fude-theme="akari"] [class*="bg-[#B02A2E]"],
+html[data-fude-theme="akari"] [class*="bg-[#80619B]"] {
+  background-color: var(--fude-primary) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#B8860B]"],
+html[data-fude-theme="akari"] [class*="bg-[#D6AD4F]"] {
+  background-color: var(--fude-secondary) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#5B88BD]"] {
+  background-color: #C4A77E !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#269B70]"] {
+  background-color: #A3A987 !important;
+}
+
+/* Borders and outlines use warm wood tones instead of cool gray or violet. */
+html[data-fude-theme="akari"] [class*="border-white/"],
+html[data-fude-theme="akari"] [class*="border-[#33312E]"],
+html[data-fude-theme="akari"] [class*="border-[#39342D]"],
+html[data-fude-theme="akari"] [class*="border-[#393530]"],
+html[data-fude-theme="akari"] [class*="border-[#80619B]"],
+html[data-fude-theme="akari"] [class*="border-[#B79ADE]"] {
+  border-color: var(--fude-border) !important;
+}
+html[data-fude-theme="akari"] [class*="ring-[#B8860B]"],
+html[data-fude-theme="akari"] [class*="ring-[#D9B66D]"] {
+  --tw-ring-color: color-mix(in srgb, var(--fude-secondary) 55%, transparent) !important;
+}
+
+/* Keep the Japanese lesson palette warm on every Irodori level and route. */
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2A2333]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#26211A]"] {
+  background-color: color-mix(in srgb, var(--fude-surface-raised) 88%, transparent) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-black/"] {
+  background-color: color-mix(in srgb, var(--fude-secondary) 9%, var(--fude-surface-card)) !important;
 }
