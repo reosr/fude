@@ -69,7 +69,7 @@ function KanaStrokeCharacter({ kana }: { kana: string }) {
           key={`${kana}-${loopKey}`}
           role="img"
           aria-label={`Urutan goresan ${kana}`}
-          className="h-full w-full [&>svg]:block"
+          className="fude-kana-stroke-art h-full w-full [&>svg]:block"
           style={{ filter: "invert(1)" }}
           dangerouslySetInnerHTML={{ __html: svgMarkup }}
         />
@@ -88,7 +88,7 @@ export default function KanaStroke({ kana }: { kana: string }) {
   if (characters.length === 0) return null;
 
   return (
-    <div className="w-full max-w-full rounded-xl border border-[#33312E] bg-[#121110]/90 px-2 py-2">
+    <div className="fude-kana-stroke-panel w-full max-w-full rounded-xl border border-[#33312E] bg-[#121110]/90 px-2 py-2">
       <p className="mb-1 text-center text-[9px] font-bold uppercase tracking-wider text-[#C93438]">
         Urutan Goresan Kana
       </p>
