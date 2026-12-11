@@ -95,8 +95,8 @@ const HANDLE_OPEN =
   "md:mx-0.5 md:h-12 md:w-12 md:max-w-12 max-md:pointer-events-none max-md:mx-0 max-md:h-11 max-md:w-0 max-md:max-w-0 max-md:opacity-0";
 
 const ITEM_HIDDEN = "pointer-events-none mx-0 max-w-0 px-0 opacity-0";
-const ITEM_ICON = "mx-0.5 max-w-11 px-3 md:max-w-12 md:px-3.5";
-const ITEM_LABEL = "mx-0.5 max-w-[8rem] px-3.5 md:max-w-[9.5rem] md:px-4";
+const ITEM_ICON = "mx-0 max-w-10 px-2.5 md:mx-0.5 md:max-w-12 md:px-3.5";
+const ITEM_LABEL = "mx-0 max-w-[8rem] px-3 md:mx-0.5 md:max-w-[9.5rem] md:px-4";
 
 const ITEM_ACTIVE =
   "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)] ring-1 ring-[var(--fude-primary)]/25";
