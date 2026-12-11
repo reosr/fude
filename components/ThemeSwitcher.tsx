@@ -130,9 +130,9 @@ export default function ThemeSwitcher() {
     setIsDockOpen(false);
   };
 
-  const themePopover = isThemeOpen ? (
+  const renderThemePopover = (id: string) => isThemeOpen ? (
     <aside
-      id="fude-theme-options"
+      id={id}
       aria-label="Pilih tema"
       className="absolute right-[calc(100%+0.65rem)] top-1/2 z-[81] max-h-[min(72vh,38rem)] w-[min(14rem,calc(100vw-5.5rem))] -translate-y-1/2 overflow-y-auto rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/96 p-2.5 shadow-2xl shadow-black/25 backdrop-blur-2xl"
     >
@@ -233,7 +233,7 @@ export default function ThemeSwitcher() {
             aria-label="Tema"
             title="Tema"
             aria-expanded={isThemeOpen}
-            aria-controls="fude-theme-options"
+            aria-controls="fude-theme-options-desktop"
             tabIndex={isDockOpen ? 0 : -1}
             onMouseEnter={() => setIsThemeOpen(true)}
             onClick={toggleThemeMenu}
@@ -248,7 +248,7 @@ export default function ThemeSwitcher() {
           </button>
         </div>
 
-        {themePopover}
+        {renderThemePopover("fude-theme-options-desktop")}
       </div>
 
       {/* Mobile: the arrow is always visible; tapping it reveals the same two icon buttons. */}
@@ -267,7 +267,7 @@ export default function ThemeSwitcher() {
         ) : (
           <div
             id="fude-mobile-quick-tools"
-            className="relative flex w-14 flex-col items-center gap-1 rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl animate-in slide-in-from-right-3 fade-in duration-200"
+            className="absolute right-0 top-0 flex w-14 flex-col items-center gap-1 rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl animate-in slide-in-from-right-3 fade-in duration-200"
           >
             <Link
               href="/terjemahan"
@@ -282,7 +282,7 @@ export default function ThemeSwitcher() {
               aria-label="Tema"
               title="Tema"
               aria-expanded={isThemeOpen}
-              aria-controls="fude-theme-options"
+              aria-controls="fude-theme-options-mobile"
               onClick={toggleThemeMenu}
               className={
                 "flex h-11 w-11 items-center justify-center rounded-xl transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] " +
@@ -296,7 +296,7 @@ export default function ThemeSwitcher() {
           </div>
         )}
 
-        {isDockOpen && themePopover}
+        {isDockOpen && renderThemePopover("fude-theme-options-mobile")}
       </div>
     </div>
   );
