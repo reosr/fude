@@ -1,8 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { Check, ChevronLeft, Languages, Palette } from "lucide-react";
+import { Check, ChevronLeft, Languages, Palette, X } from "lucide-react";
+import FudeTranslator from "@/components/FudeTranslator";
 import {
   getFudeProfile,
   isFudeThemeId,
@@ -41,6 +41,7 @@ export default function ThemeSwitcher() {
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
   const [isDockOpen, setIsDockOpen] = useState(false);
   const [isThemeOpen, setIsThemeOpen] = useState(false);
+  const [isTranslationOpen, setIsTranslationOpen] = useState(false);
   const [mobileActivity, setMobileActivity] = useState(0);
   const rootRef = useRef<HTMLDivElement | null>(null);
 
@@ -66,6 +67,7 @@ export default function ThemeSwitcher() {
     const timeout = window.setTimeout(() => {
       setIsDockOpen(false);
       setIsThemeOpen(false);
+      setIsTranslationOpen(false);
     }, MOBILE_IDLE_CLOSE_MS);
 
     return () => window.clearTimeout(timeout);
@@ -78,12 +80,14 @@ export default function ThemeSwitcher() {
       if (event.target instanceof Node && !rootRef.current?.contains(event.target)) {
         setIsDockOpen(false);
         setIsThemeOpen(false);
+        setIsTranslationOpen(false);
       }
     };
     const closeOnEscape = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         setIsDockOpen(false);
         setIsThemeOpen(false);
+        setIsTranslationOpen(false);
       }
     };
 
@@ -103,6 +107,7 @@ export default function ThemeSwitcher() {
     if (!isMobileViewport()) {
       setIsDockOpen(false);
       setIsThemeOpen(false);
+      setIsTranslationOpen(false);
     }
   };
 
@@ -115,18 +120,33 @@ export default function ThemeSwitcher() {
   const toggleMobileDock = () => {
     setIsDockOpen((open) => !open);
     setIsThemeOpen(false);
+    setIsTranslationOpen(false);
     setMobileActivity((value) => value + 1);
   };
 
   const toggleThemeMenu = () => {
     setIsThemeOpen((open) => !open);
+    setIsTranslationOpen(false);
     if (isMobileViewport()) setMobileActivity((value) => value + 1);
   };
+
+  const toggleTranslation = () => {
+    setIsTranslationOpen((open) => !open);
+    setIsThemeOpen(false);
+    if (isMobileViewport()) setMobileActivity((value) => value + 1);
+  };
+
+  const recordTranslatorActivity = () => {
+    if (isMobileViewport()) setMobileActivity((value) => value + 1);
+  };
+
+  const closeTranslation = () => setIsTranslationOpen(false);
 
   const selectTheme = (themeId: FudeThemeId) => {
     saveFudeProfile({ themeId });
     setCurrentTheme(themeId);
     setIsThemeOpen(false);
+    setIsTranslationOpen(false);
     setIsDockOpen(false);
   };
 
@@ -190,6 +210,30 @@ export default function ThemeSwitcher() {
     </aside>
   ) : null;
 
+  const renderTranslationPopover = (id: string) => isTranslationOpen ? (
+    <aside
+      id={id}
+      aria-label="Terjemahan cepat"
+      className="absolute right-[calc(100%+0.65rem)] top-1/2 z-[82] max-h-[min(78vh,44rem)] w-[min(22rem,calc(100vw-5rem))] -translate-y-1/2 overflow-y-auto rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/98 p-3 shadow-2xl shadow-black/25 backdrop-blur-2xl animate-in fade-in slide-in-from-right-2 duration-200"
+    >
+      <div className="mb-2 flex items-center justify-between gap-3 px-0.5">
+        <div className="flex min-w-0 items-center gap-2">
+          <Languages size={16} className="shrink-0 text-[var(--fude-primary-text)]" />
+          <p className="truncate text-sm font-bold text-[var(--fude-text)]">Terjemahan</p>
+        </div>
+        <button
+          type="button"
+          onClick={closeTranslation}
+          aria-label="Tutup terjemahan"
+          className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[var(--fude-text-muted)] transition hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-text)]"
+        >
+          <X size={16} />
+        </button>
+      </div>
+      <FudeTranslator compact onInteraction={recordTranslatorActivity} />
+    </aside>
+  ) : null;
+
   return (
     <div
       ref={rootRef}
@@ -218,15 +262,21 @@ export default function ThemeSwitcher() {
             (isDockOpen ? "translate-x-0 opacity-100" : "translate-x-7 opacity-60")
           }
         >
-          <Link
-            href="/terjemahan"
-            aria-label="Terjemahan"
+          <button
+            type="button"
+            aria-label="Buka terjemahan"
             title="Terjemahan"
+            aria-expanded={isTranslationOpen}
+            aria-controls="fude-translation-popover-desktop"
             tabIndex={isDockOpen ? 0 : -1}
-            className="flex h-11 w-11 items-center justify-center rounded-xl text-[var(--fude-text-muted)] transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+            onClick={toggleTranslation}
+            className={
+              "flex h-11 w-11 items-center justify-center rounded-xl transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] " +
+              (isTranslationOpen ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]" : "text-[var(--fude-text-muted)]")
+            }
           >
             <Languages size={20} strokeWidth={2.1} />
-          </Link>
+          </button>
 
           <button
             type="button"
@@ -235,8 +285,7 @@ export default function ThemeSwitcher() {
             aria-expanded={isThemeOpen}
             aria-controls="fude-theme-options-desktop"
             tabIndex={isDockOpen ? 0 : -1}
-            onMouseEnter={() => setIsThemeOpen(true)}
-            onClick={() => setIsThemeOpen(true)}
+            onClick={toggleThemeMenu}
             className={
               "flex h-11 w-11 items-center justify-center rounded-xl transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] " +
               (isThemeOpen
@@ -249,6 +298,7 @@ export default function ThemeSwitcher() {
         </div>
 
         {renderThemePopover("fude-theme-options-desktop")}
+        {renderTranslationPopover("fude-translation-popover-desktop")}
       </div>
 
       {/* Mobile: the arrow is always visible; tapping it reveals the same two icon buttons. */}
@@ -269,14 +319,20 @@ export default function ThemeSwitcher() {
             id="fude-mobile-quick-tools"
             className="absolute right-0 top-0 flex w-14 flex-col items-center gap-1 rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl animate-in slide-in-from-right-3 fade-in duration-200"
           >
-            <Link
-              href="/terjemahan"
-              aria-label="Terjemahan"
+            <button
+              type="button"
+              aria-label="Buka terjemahan"
               title="Terjemahan"
-              className="flex h-11 w-11 items-center justify-center rounded-xl text-[var(--fude-text-muted)] transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)]"
+              aria-expanded={isTranslationOpen}
+              aria-controls="fude-translation-popover-mobile"
+              onClick={toggleTranslation}
+              className={
+                "flex h-11 w-11 items-center justify-center rounded-xl transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] " +
+                (isTranslationOpen ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]" : "text-[var(--fude-text-muted)]")
+              }
             >
               <Languages size={20} strokeWidth={2.1} />
-            </Link>
+            </button>
             <button
               type="button"
               aria-label="Tema"
@@ -297,6 +353,7 @@ export default function ThemeSwitcher() {
         )}
 
         {isDockOpen && renderThemePopover("fude-theme-options-mobile")}
+        {isDockOpen && renderTranslationPopover("fude-translation-popover-mobile")}
       </div>
     </div>
   );
