@@ -365,7 +365,7 @@ export default function Kosakata() {
                 className="fude-akari-image-card__image absolute inset-0 h-full w-full object-cover opacity-30 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
               />
 
-              <div className="fude-akari-image-card__scrim absolute inset-0 bg-gradient-to-r from-[#171615]/20 via-[#1E1D1B]/85 to-[#171615]/95" />
+              <div className="fude-akari-image-card__scrim fude-akari-image-card__scrim--horizontal absolute inset-0 bg-gradient-to-r from-[#171615]/20 via-[#1E1D1B]/85 to-[#171615]/95" />
               <div className="fude-akari-image-card__edge absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[#1E1D1B]/60" />
 
               <div className="relative z-10 flex h-full w-full min-w-0 items-stretch">
