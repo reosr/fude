@@ -157,7 +157,7 @@ export default function ThemeSwitcher() {
     <aside
       id={id}
       aria-label="Pilih tema"
-      className="absolute right-[calc(100%+0.65rem)] top-1/2 z-[81] max-h-[min(72vh,38rem)] w-[min(14rem,calc(100vw-5.5rem))] -translate-y-1/2 overflow-y-auto rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/96 p-2.5 shadow-2xl shadow-black/25 backdrop-blur-2xl"
+      className="absolute right-[calc(100%+0.65rem)] top-1/2 z-[81] max-h-[min(72vh,38rem)] w-[min(14rem,calc(100vw-5.5rem))] -translate-y-1/2 overflow-y-auto overscroll-contain touch-pan-y rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/96 p-2.5 shadow-2xl shadow-black/25 backdrop-blur-2xl"
     >
       <div className="mb-2 flex items-center justify-between px-1">
         <p className="text-xs font-bold text-[var(--fude-text)]">Pilih tema</p>
@@ -217,7 +217,7 @@ export default function ThemeSwitcher() {
     <aside
       id={id}
       aria-label="Terjemahan cepat"
-      className="absolute right-[calc(100%+0.65rem)] top-1/2 z-[82] max-h-[min(78vh,44rem)] w-[min(22rem,calc(100vw-5rem))] -translate-y-1/2 overflow-y-auto rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/98 p-3 shadow-2xl shadow-black/25 backdrop-blur-2xl animate-in fade-in slide-in-from-right-2 duration-200"
+      className="absolute right-[calc(100%+0.65rem)] top-1/2 z-[82] max-h-[min(78vh,44rem)] w-[min(22rem,calc(100vw-5rem))] -translate-y-1/2 overflow-y-auto overscroll-contain touch-pan-y rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/98 p-3 shadow-2xl shadow-black/25 backdrop-blur-2xl animate-in fade-in slide-in-from-right-2 duration-200"
     >
       <div className="mb-2 flex items-center justify-between gap-3 px-0.5">
         <div className="flex min-w-0 items-center gap-2">
@@ -309,7 +309,7 @@ export default function ThemeSwitcher() {
       <div className="relative block h-0 w-14 md:hidden">
         <div
           className={
-            "absolute right-0 top-0 z-[80] flex h-[104px] w-14 -translate-y-1/2 flex-col items-center justify-between rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
+            "absolute right-0 top-0 z-[80] flex h-[104px] w-14 -translate-y-1/2 flex-col items-center justify-between rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] touch-none overscroll-contain " +
             (isDockOpen
               ? "translate-x-0 opacity-100"
               : "pointer-events-none translate-x-5 opacity-0")
@@ -358,7 +358,10 @@ export default function ThemeSwitcher() {
           aria-expanded={isDockOpen}
           aria-controls="fude-mobile-quick-tools"
           onClick={toggleMobileDock}
-          className="absolute right-0 top-0 z-[82] flex h-10 w-6 translate-x-3 -translate-y-1/2 items-center justify-center rounded-l-xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)] text-[var(--fude-text-muted)] shadow-lg shadow-black/20 backdrop-blur-xl transition-[background-color,color,transform] duration-300 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+          className={
+            "absolute right-0 top-0 z-[82] flex h-10 w-6 -translate-y-1/2 items-center justify-center rounded-l-xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)] text-[var(--fude-text-muted)] shadow-lg shadow-black/20 backdrop-blur-xl transition-[background-color,color,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] touch-none hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] " +
+            (isDockOpen ? "translate-x-0" : "translate-x-3")
+          }
         >
           {isDockOpen
             ? <ChevronRight size={15} strokeWidth={2.3} />
