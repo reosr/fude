@@ -1386,8 +1386,15 @@ html[data-fude-theme="akari"] .irodori-learning [class*="border-[#D9B66D]/"],
 html[data-fude-theme="akari"] .irodori-learning [class*="border-[#B8860B]/"] {
   border-color: rgba(182, 93, 75, 0.42) !important;
 }
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#80619B]"] {
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#80619B]/"] {
   background-color: rgba(182, 93, 75, 0.15) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="disabled:bg-[#39342D]"]:disabled {
+  background-color: #E7D9C8 !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="disabled:text-[#817A73]"]:disabled {
+  color: #745B49 !important;
+  font-weight: 650 !important;
 }
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#C8A9EA]/"] {
   background-color: rgba(183, 131, 61, 0.16) !important;
