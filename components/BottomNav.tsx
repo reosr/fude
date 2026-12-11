@@ -89,14 +89,14 @@ export default function BottomNav() {
       {/* The handle and navigation panel move as one attached drawer. */}
       <div
         className={
-          "absolute left-[-56px] top-0 z-[70] flex -translate-y-1/2 items-center will-change-transform transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
+          "absolute left-[-56px] top-0 z-[70] flex h-[min(252px,70vh)] -translate-y-1/2 items-center rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 shadow-xl shadow-black/20 backdrop-blur-2xl will-change-transform transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
           (isOpen ? "translate-x-14" : "translate-x-0")
         }
       >
         <div
           id="fude-mobile-navigation-dock"
           className={
-            "flex h-[min(252px,70vh)] w-14 shrink-0 flex-col items-center justify-around gap-1 overflow-y-auto overscroll-contain touch-pan-y rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-1 py-2 shadow-xl shadow-black/20 backdrop-blur-2xl transition-opacity duration-200 " +
+            "flex h-full w-14 shrink-0 flex-col items-center justify-around gap-1 overflow-y-auto overscroll-contain touch-pan-y rounded-none border-0 bg-transparent px-1 py-2 shadow-none transition-opacity duration-200 " +
             (isOpen ? "opacity-100" : "pointer-events-none opacity-0")
           }
           aria-hidden={!isOpen}
@@ -155,11 +155,11 @@ export default function BottomNav() {
           aria-expanded={isOpen}
           aria-controls="fude-mobile-navigation-dock"
           onClick={toggleDock}
-          className="flex h-10 w-6 shrink-0 items-center justify-center rounded-r-xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)] text-[var(--fude-text-muted)] shadow-lg shadow-black/20 backdrop-blur-xl transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+          className="flex h-8 w-5 shrink-0 items-center justify-center bg-transparent text-[var(--fude-text-muted)] transition-colors duration-200 hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
         >
           {isOpen
-            ? <ChevronLeft size={15} strokeWidth={2.3} />
-            : <ChevronRight size={15} strokeWidth={2.3} />}
+            ? <ChevronLeft size={12} strokeWidth={2.4} />
+            : <ChevronRight size={12} strokeWidth={2.4} />}
         </button>
       </div>
     </nav>
