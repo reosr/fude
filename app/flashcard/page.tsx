@@ -128,7 +128,7 @@ export default function Flashcard() {
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
 
   const TIMER_FRONT = 5;
-  const TIMER_BACK = 7;
+  const TIMER_BACK = 5;
   const [timeLeft, setTimeLeft] = useState(TIMER_FRONT * 20); 
 
   
@@ -275,7 +275,7 @@ useEffect(() => {
     }, 50);
 
     return () => window.clearInterval(timer);
-  }, [isAutoPlay, isHovered, isWindowFocused, filteredDeck.length, isModalOpen, isAdvancing]);
+  }, [isAutoPlay, isHovered, isWindowFocused, filteredDeck.length, isModalOpen, isAdvancing, isFlipped]);
 
   useEffect(() => {
     if (timeLeft !== 0 || !isAutoPlay || isHovered || !isWindowFocused || isModalOpen || isAdvancing) return;
