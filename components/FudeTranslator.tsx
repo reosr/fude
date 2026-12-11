@@ -522,7 +522,6 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
 
       const audio = new Audio();
       audio.preload = "auto";
-      audio.referrerPolicy = "no-referrer";
       audio.playbackRate = speed;
       audio.preservesPitch = true;
       audioRef.current = audio;
