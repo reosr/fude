@@ -82,24 +82,6 @@ body {
   animation: floatOrganic3 35s ease-in-out infinite;
 }
 
-/* Kustomisasi Scrollbar Global */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: #121110;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #33312E;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #C93438;
-}
 
 /* Styling untuk Furigana (Ruby Text) */
 ruby {
@@ -569,12 +551,6 @@ html[data-fude-theme]:not([data-fude-theme="default"]) [class*="via-[#C93438]"] 
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#D9B66D]"] {
   --tw-gradient-to: var(--fude-gradient-end) !important;
 }
-html[data-fude-theme]:not([data-fude-theme="default"]) ::-webkit-scrollbar-track {
-  background: var(--fude-page-bg);
-}
-html[data-fude-theme]:not([data-fude-theme="default"]) ::-webkit-scrollbar-thumb {
-  background: var(--fude-primary);
-}
 
 
 /* Full Fude theme system. Every palette owns all major surface layers. */
@@ -619,8 +595,6 @@ html[data-fude-theme="umi"] {
 /* Apply the page canvas and browser chrome palette. */
 html[data-fude-theme] { background:var(--fude-page-bg); color-scheme:dark; }
 html[data-fude-theme] body { background:var(--fude-page-bg)!important; color:var(--fude-text)!important; }
-html[data-fude-theme] ::-webkit-scrollbar-track { background:var(--fude-page-bg); }
-html[data-fude-theme] ::-webkit-scrollbar-thumb { background:var(--fude-primary); }
 .fude-orb-primary { background-color:var(--fude-primary)!important; }
 .fude-orb-secondary { background-color:var(--fude-surface-raised)!important; }
 .fude-orb-tertiary { background-color:var(--fude-orb-tertiary)!important; }
@@ -1637,9 +1611,6 @@ html[data-fude-theme="akari"] .fude-kanji-stroke-caption {
   background-color: rgba(183,79,67,.12) !important;
   font-weight: 700 !important;
 }
-html[data-fude-theme="akari"] ::-webkit-scrollbar-track { background: var(--fude-page-bg); }
-html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb { background: #C98784; border-radius: 6px; }
-html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb:hover { background: var(--fude-primary-strong); }
 
 /* Akari contrast pass: replace leftover plum/charcoal lesson panels with paper. */
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2A2333]"],
@@ -1984,65 +1955,24 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card > span:last-of-type {
   font-weight: 800 !important;
 }
 
-/* Keep a constant 6px scrollbar footprint on desktop so showing/hiding
-   its thumb never changes the page's available content width. The track and
-   thumb are visually transparent while idle; only the thumb appears on scroll. */
+/* Standard scrollbar styling for Chromium-based browsers, including Vivaldi.
+   Keep width constant; only change the thumb color while scrolling. The track
+   stays transparent in both states, so no colored gutter is painted. */
 html[data-fude-theme],
 html[data-fude-theme] * {
   scrollbar-width: thin;
   scrollbar-color: transparent transparent;
 }
-html[data-fude-theme]::-webkit-scrollbar,
-html[data-fude-theme] *::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-  background: transparent !important;
-  background-color: transparent !important;
-  box-shadow: none !important;
-}
-/* Chromium/WebKit can paint the scrollbar container or track-piece separately
-   from the track itself, so keep every non-thumb segment transparent at idle. */
-html[data-fude-theme]::-webkit-scrollbar-track,
-html[data-fude-theme] *::-webkit-scrollbar-track,
-html[data-fude-theme]::-webkit-scrollbar-track-piece,
-html[data-fude-theme] *::-webkit-scrollbar-track-piece,
-html[data-fude-theme]::-webkit-scrollbar-corner,
-html[data-fude-theme] *::-webkit-scrollbar-corner {
-  background: transparent !important;
-  background-color: transparent !important;
-  box-shadow: none !important;
-}
-html[data-fude-theme]::-webkit-scrollbar-thumb,
-html[data-fude-theme] *::-webkit-scrollbar-thumb {
-  background: transparent !important;
-  border: 2px solid transparent;
-  border-radius: 999px;
-  background-clip: content-box;
-}
 html[data-fude-theme].fude-scroll-active,
 html[data-fude-theme] .fude-scroll-active {
   scrollbar-color: var(--fude-primary) transparent;
 }
-html[data-fude-theme].fude-scroll-active::-webkit-scrollbar-thumb,
-html[data-fude-theme] .fude-scroll-active::-webkit-scrollbar-thumb {
-  background: var(--fude-primary) !important;
-  border: 2px solid transparent;
-  background-clip: content-box;
-}
-html[data-fude-theme].fude-scroll-active::-webkit-scrollbar-thumb:hover,
-html[data-fude-theme] .fude-scroll-active::-webkit-scrollbar-thumb:hover {
-  background: var(--fude-primary-strong) !important;
-}
 
-/* Touch devices keep native swipe scrolling without reserving a desktop gutter. */
+/* Touch devices keep native swipe scrolling with no visible scrollbar. */
 @media (hover: none) and (pointer: coarse) {
   html[data-fude-theme],
   html[data-fude-theme] * {
     scrollbar-width: none;
-  }
-  html[data-fude-theme]::-webkit-scrollbar,
-  html[data-fude-theme] *::-webkit-scrollbar {
-    width: 0 !important;
-    height: 0 !important;
+    scrollbar-color: transparent transparent;
   }
 }
