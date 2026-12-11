@@ -454,7 +454,7 @@ useEffect(() => {
       </div>
 
       {!categoryFilter && (
-        <div className="w-full max-w-md flex flex-wrap gap-2 relative z-20">
+        <div className="w-full max-w-md flex p-1 rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 backdrop-blur-md relative z-20">
           {([
             { key: "minna", label: "Minna no Nihongo" },
             { key: "n3", label: "N3" },
@@ -470,10 +470,10 @@ useEffect(() => {
                 setIsFlipped(false);
                 setTimeLeft(TIMER_FRONT * 20);
               }}
-              className={`rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
+              className={`flex-1 whitespace-nowrap rounded-xl px-3 py-2 text-xs font-bold transition-all duration-200 ${
                 sourceFilter === tab.key
-                  ? "border-[#C93438] bg-[#C93438] text-white"
-                  : "border-[#33312E] bg-[#1E1D1B]/80 text-[#A3A099] hover:text-[#EAE6DD]"
+                  ? "bg-[var(--fude-primary)] text-[rgb(var(--fp-on-accent,255_255_255))] shadow-[0_6px_18px_-6px_var(--fude-primary)]"
+                  : "text-[var(--fude-text-muted)] hover:text-[var(--fude-text)]"
               }`}
             >
               {tab.label}
@@ -482,7 +482,7 @@ useEffect(() => {
         </div>
       )}
 
-      <div className="w-full max-w-md flex flex-wrap gap-2 relative z-20">
+      <div className="w-full max-w-md flex gap-2 overflow-x-auto py-0.5 relative z-20">
         {([
           { key: "all", label: "Semua tipe", count: sourceDeck.length },
           { key: "verbs", label: "Kata kerja", count: verbDeck.length },
@@ -497,10 +497,10 @@ useEffect(() => {
               setIsFlipped(false);
               setTimeLeft(TIMER_FRONT * 20);
             }}
-            className={`rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
+            className={`shrink-0 whitespace-nowrap rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-all duration-200 ${
               wordTypeFilter === filter.key
-                ? "border-[#B8860B]/60 bg-[#B8860B]/15 text-[#E7C46A]"
-                : "border-[#33312E] bg-[#1E1D1B]/80 text-[#A3A099] hover:text-[#EAE6DD]"
+                ? "border-[var(--fude-secondary)]/60 bg-[var(--fude-secondary)]/15 text-[var(--fude-secondary-text,var(--fude-secondary))]"
+                : "border-[var(--fude-border)] bg-transparent text-[var(--fude-text-muted)] hover:text-[var(--fude-text)]"
             }`}
           >
             {filter.label} ({filter.count})
@@ -520,7 +520,7 @@ useEffect(() => {
         className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_376px),460px)] sm:h-[min(420px,52svh)] md:h-[500px] [perspective:1200px] mt-0 md:mt-4"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
-                onTouchStart={(e) => {
+        onTouchStart={(e) => {
           e.currentTarget.dataset.sx = String(e.touches[0].clientX);
           e.currentTarget.dataset.sy = String(e.touches[0].clientY);
         }}
@@ -665,24 +665,24 @@ useEffect(() => {
       </div>
 
       {/* KONTROL */}
-      <div className="flex items-center justify-between w-full max-w-md px-1 mt-9 md:mt-12 relative z-20 shrink-0">
+      <div className="flex items-center justify-between w-full max-w-md mt-9 md:mt-12 relative z-20 shrink-0 rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/70 backdrop-blur-xl px-2 py-2 shadow-lg shadow-black/10">
         <button
           onClick={handlePrev}
           disabled={isAdvancing}
           aria-label="Kartu sebelumnya"
-          className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/5 backdrop-blur-md border border-white/10 text-[#EAE6DD] flex items-center justify-center touch-manipulation transition-all duration-200 hover:bg-white/10 hover:border-white/20 active:scale-90 disabled:opacity-40"
+          className="w-11 h-11 md:w-12 md:h-12 rounded-full text-[var(--fude-text)] flex items-center justify-center touch-manipulation transition-all duration-200 hover:bg-[var(--fude-surface-raised)] active:scale-90 disabled:opacity-40"
         >
-          <ArrowLeft size={20} className="md:!h-6 md:!w-6" />
+          <ArrowLeft size={20} />
         </button>
 
-        <div className="flex items-center gap-3 md:gap-4">
+        <div className="flex items-center gap-2 md:gap-3">
           <button
             onClick={() => setIsAutoPlay(!isAutoPlay)}
             aria-label={isAutoPlay ? "Jeda otomatis" : "Putar otomatis"}
-            className={`w-11 h-11 md:w-12 md:h-12 rounded-full flex items-center justify-center touch-manipulation transition-all duration-200 active:scale-90 ${
+            className={`w-11 h-11 rounded-full flex items-center justify-center touch-manipulation transition-all duration-200 active:scale-90 ${
               isAutoPlay
-                ? "bg-[#B8860B] text-white shadow-[0_6px_18px_-4px_rgba(184,134,11,0.65)]"
-                : "bg-white/5 backdrop-blur-md border border-white/10 text-[#A3A099] hover:text-[#EAE6DD] hover:bg-white/10"
+                ? "bg-[var(--fude-secondary)]/20 text-[var(--fude-secondary-text,var(--fude-secondary))]"
+                : "text-[var(--fude-text-muted)] hover:text-[var(--fude-text)] hover:bg-[var(--fude-surface-raised)]"
             }`}
           >
             {isAutoPlay ? <Pause size={18} /> : <Play size={18} />}
@@ -695,7 +695,7 @@ useEffect(() => {
               setTimeLeft((nextIsFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
             }}
             aria-label="Balik kartu"
-            className="w-14 h-14 rounded-full bg-gradient-to-br from-[#E0443F] to-[#B02A2E] text-white flex items-center justify-center touch-manipulation ring-4 ring-[#C93438]/15 shadow-[0_10px_28px_-6px_rgba(201,52,56,0.75)] transition-all duration-200 hover:brightness-110 active:scale-90"
+            className="w-14 h-14 rounded-full bg-[linear-gradient(135deg,var(--fude-primary),var(--fude-primary-strong))] text-[rgb(var(--fp-on-accent,255_255_255))] flex items-center justify-center touch-manipulation shadow-[0_10px_28px_-8px_var(--fude-primary)] transition-all duration-200 hover:brightness-110 active:scale-90"
           >
             <RotateCcw size={22} />
           </button>
@@ -703,10 +703,10 @@ useEffect(() => {
           <button
             onClick={toggleMemorized}
             aria-label={isMemorized ? "Batalkan hafal" : "Tandai hafal"}
-            className={`w-11 h-11 md:w-12 md:h-12 rounded-full flex items-center justify-center touch-manipulation transition-all duration-200 active:scale-90 ${
+            className={`w-11 h-11 rounded-full flex items-center justify-center touch-manipulation transition-all duration-200 active:scale-90 ${
               isMemorized
-                ? "bg-green-600 text-white shadow-[0_6px_18px_-4px_rgba(22,163,74,0.65)]"
-                : "bg-white/5 backdrop-blur-md border border-white/10 text-[#A3A099] hover:text-green-400 hover:border-green-500/60 hover:bg-white/10"
+                ? "bg-emerald-500/20 text-emerald-500"
+                : "text-[var(--fude-text-muted)] hover:text-emerald-500 hover:bg-[var(--fude-surface-raised)]"
             }`}
           >
             <CheckCircle2 size={18} />
@@ -717,9 +717,9 @@ useEffect(() => {
           onClick={handleNext}
           disabled={isAdvancing}
           aria-label="Kartu berikutnya"
-          className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/5 backdrop-blur-md border border-white/10 text-[#EAE6DD] flex items-center justify-center touch-manipulation transition-all duration-200 hover:bg-white/10 hover:border-white/20 active:scale-90 disabled:opacity-40"
+          className="w-11 h-11 md:w-12 md:h-12 rounded-full text-[var(--fude-text)] flex items-center justify-center touch-manipulation transition-all duration-200 hover:bg-[var(--fude-surface-raised)] active:scale-90 disabled:opacity-40"
         >
-          <ArrowRight size={20} className="md:!h-6 md:!w-6" />
+          <ArrowRight size={20} />
         </button>
       </div>
 
