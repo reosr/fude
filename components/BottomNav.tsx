@@ -89,14 +89,14 @@ export default function BottomNav() {
       {/* The handle and navigation panel move as one attached drawer. */}
       <div
         className={
-          "absolute left-[-56px] top-0 z-[70] flex h-[min(252px,70vh)] -translate-y-1/2 items-center rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 shadow-xl shadow-black/20 backdrop-blur-2xl will-change-transform transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
-          (isOpen ? "translate-x-14" : "translate-x-0")
+          "absolute left-[-48px] top-0 z-[70] flex h-[min(220px,68vh)] -translate-y-1/2 items-center rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 shadow-xl shadow-black/20 backdrop-blur-2xl will-change-transform transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
+          (isOpen ? "translate-x-12 opacity-100" : "translate-x-0 opacity-60")
         }
       >
         <div
           id="fude-mobile-navigation-dock"
           className={
-            "flex h-full w-14 shrink-0 flex-col items-center justify-around gap-1 overflow-y-auto overscroll-contain touch-pan-y rounded-none border-0 bg-transparent px-1 py-2 shadow-none transition-opacity duration-200 " +
+            "flex h-full w-12 shrink-0 flex-col items-center justify-around gap-1 overflow-y-auto overscroll-contain touch-pan-y rounded-none border-0 bg-transparent px-1 py-1.5 shadow-none transition-opacity duration-200 " +
             (isOpen ? "opacity-100" : "pointer-events-none opacity-0")
           }
           aria-hidden={!isOpen}
@@ -116,13 +116,13 @@ export default function BottomNav() {
                   tabIndex={isOpen ? 0 : -1}
                   onClick={() => setIsOpen(false)}
                   className={
-                    "flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 border-[var(--fude-surface-nav)] text-white shadow-[0_5px_14px_-5px_rgba(201,52,56,0.55)] transition-transform duration-200 active:scale-90 " +
+                    "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-[var(--fude-surface-nav)] text-white shadow-[0_5px_14px_-5px_rgba(201,52,56,0.55)] transition-transform duration-200 active:scale-90 " +
                     (isActive
                       ? "bg-gradient-to-br from-[#D4A017] to-[#9A6F08] ring-1 ring-white/20"
                       : "bg-gradient-to-br from-[#E0443F] to-[#B02A2E]")
                   }
                 >
-                  <Icon size={19} strokeWidth={2.2} />
+                  <Icon size={17} strokeWidth={2.2} />
                 </Link>
               );
             }
@@ -137,13 +137,13 @@ export default function BottomNav() {
                 tabIndex={isOpen ? 0 : -1}
                 onClick={() => setIsOpen(false)}
                 className={
-                  "flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-[background-color,color,transform] duration-200 active:scale-90 " +
+                  "flex h-9 w-9 shrink-0 items-center justify-center rounded-lg transition-[background-color,color,transform] duration-200 active:scale-90 " +
                   (isActive
                     ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary)] ring-1 ring-[var(--fude-primary)]/25"
                     : "text-[var(--fude-text-muted)] hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-text)]")
                 }
               >
-                <Icon size={19} strokeWidth={isActive ? 2.25 : 1.85} />
+                <Icon size={17} strokeWidth={isActive ? 2.25 : 1.85} />
               </Link>
             );
           })}
@@ -155,11 +155,11 @@ export default function BottomNav() {
           aria-expanded={isOpen}
           aria-controls="fude-mobile-navigation-dock"
           onClick={toggleDock}
-          className="flex h-8 w-5 shrink-0 items-center justify-center bg-transparent text-[var(--fude-text-muted)] transition-colors duration-200 hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+          className="flex h-7 w-4 shrink-0 items-center justify-center bg-transparent text-[var(--fude-text-muted)] transition-colors duration-200 hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
         >
           {isOpen
-            ? <ChevronLeft size={12} strokeWidth={2.4} />
-            : <ChevronRight size={12} strokeWidth={2.4} />}
+            ? <ChevronLeft size={11} strokeWidth={2.4} />
+            : <ChevronRight size={11} strokeWidth={2.4} />}
         </button>
       </div>
     </nav>
