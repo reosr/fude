@@ -3,11 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
-  useCallback,
   useEffect,
   useRef,
   useState,
-  type MouseEvent as ReactMouseEvent,
   type PointerEvent as ReactPointerEvent,
   type ReactNode,
 } from "react";
@@ -19,16 +17,25 @@ import {
   Home,
   Languages,
   Layers,
+  MessagesSquare,
   Palette,
   Settings2,
+  User,
   X,
+  type LucideIcon,
 } from "lucide-react";
 import FudeTranslator from "@/components/FudeTranslator";
+import ProfilePicture from "@/components/ProfilePicture";
+import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
 import {
   getFudeProfile,
+  getFudeXp,
+  getLevelInfo,
   isFudeThemeId,
   PROFILE_UPDATED_EVENT,
   saveFudeProfile,
+  XP_UPDATED_EVENT,
+  type FudeProfile,
   type FudeThemeId,
 } from "@/lib/gamification";
 
@@ -36,12 +43,22 @@ import {
 /* Data                                                                */
 /* ------------------------------------------------------------------ */
 
-const TABS = [
-  { href: "/belajar", label: "Belajar", icon: BookOpen },
-  { href: "/kosakata", label: "Kosakata", icon: BookText },
-  { href: "/", label: "Beranda", icon: Home },
-  { href: "/flashcard", label: "Flashcard", icon: Layers },
-  { href: "/konjugasi", label: "Konjugasi", icon: BookA },
+// Urutan DOM = urutan desktop. Urutan HP diatur lewat kelas `order-*`
+// (Beranda di tengah seperti sebelumnya). Item `desktopOnly` tidak tampil di HP.
+const TABS: {
+  href: string;
+  label: string;
+  icon: LucideIcon;
+  order: string;
+  desktopOnly?: boolean;
+}[] = [
+  { href: "/", label: "Beranda", icon: Home, order: "order-3 md:order-none" },
+  { href: "/belajar", label: "Belajar", icon: BookOpen, order: "order-1 md:order-none" },
+  { href: "/ungkapan-praktis", label: "Ungkapan Praktis", icon: MessagesSquare, order: "md:order-none", desktopOnly: true },
+  { href: "/kosakata", label: "Kosakata", icon: BookText, order: "order-2 md:order-none" },
+  { href: "/flashcard", label: "Flashcard", icon: Layers, order: "order-4 md:order-none" },
+  { href: "/konjugasi", label: "Konjugasi", icon: BookA, order: "order-5 md:order-none" },
+  { href: "/profil", label: "Profil", icon: User, order: "md:order-none", desktopOnly: true },
 ];
 
 const THEME_OPTIONS: {
@@ -63,111 +80,8 @@ const THEME_OPTIONS: {
   { id: "akari", name: "Akari", background: "#F5E9DC", surface: "#FCF5EC", accent: "#B9433B", secondary: "#B7824D" },
 ];
 
-/* ------------------------------------------------------------------ */
-/* Idle / scroll behaviour                                             */
-/* ------------------------------------------------------------------ */
-
-type DockMode = "full" | "mini";
-
-const IDLE_MS = 3000;
-const MOBILE_QUERY = "(max-width: 767px)";
-
-/**
- * full  -> semua ikon + label tab aktif
- * mini  -> kapsul kecil berisi ikon halaman aktif saja
- *
- * Kembali ke "full" saat: scroll ke atas (HP), mouse mendekati tepi bawah
- * (desktop), tap kapsul, fokus keyboard, atau ganti halaman.
- * Kembali ke "mini" saat: idle, atau scroll ke bawah (HP).
- * Selama `locked` (hover / fokus keyboard / panel terbuka) dock tidak mengecil.
- */
-function useDockMode({
-  locked,
-  disabled,
-  wakeZone = 96,
-}: {
-  locked: boolean;
-  disabled: boolean;
-  wakeZone?: number;
-}) {
-  const [mode, setMode] = useState<DockMode>("full");
-  const lockedRef = useRef(locked);
-  const timerRef = useRef<number | undefined>(undefined);
-
-  useEffect(() => {
-    lockedRef.current = locked;
-  }, [locked]);
-
-  const clearTimer = useCallback(() => {
-    window.clearTimeout(timerRef.current);
-  }, []);
-
-  const wake = useCallback(() => {
-    clearTimer();
-    setMode("full");
-    timerRef.current = window.setTimeout(() => {
-      if (!lockedRef.current) setMode("mini");
-    }, IDLE_MS);
-  }, [clearTimer]);
-
-  const collapse = useCallback(() => {
-    clearTimer();
-    if (!lockedRef.current) setMode("mini");
-  }, [clearTimer]);
-
-  // Mulai / hentikan timer idle mengikuti status lock.
-  useEffect(() => {
-    if (disabled) return;
-    if (locked) {
-      clearTimer();
-      setMode("full");
-    } else {
-      wake();
-    }
-    return clearTimer;
-  }, [locked, disabled, wake, clearTimer]);
-
-  // HP: scroll ke bawah -> mini, scroll ke atas -> full.
-  useEffect(() => {
-    if (disabled) return;
-    const mobile = window.matchMedia(MOBILE_QUERY);
-    let lastY = window.scrollY;
-    let frame = 0;
-
-    const onScroll = () => {
-      if (frame) return;
-      frame = window.requestAnimationFrame(() => {
-        frame = 0;
-        const y = Math.max(window.scrollY, 0);
-        const delta = y - lastY;
-        if (Math.abs(delta) < 10) return;
-        lastY = y;
-        if (!mobile.matches) return;
-        if (delta < 0 || y < 64) wake();
-        else collapse();
-      });
-    };
-
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.cancelAnimationFrame(frame);
-    };
-  }, [disabled, wake, collapse]);
-
-  // Desktop: mouse mendekati tepi bawah layar -> full.
-  useEffect(() => {
-    if (disabled) return;
-    const onMove = (event: PointerEvent) => {
-      if (event.pointerType !== "mouse") return;
-      if (window.innerHeight - event.clientY <= wakeZone) wake();
-    };
-    window.addEventListener("pointermove", onMove, { passive: true });
-    return () => window.removeEventListener("pointermove", onMove);
-  }, [disabled, wake, wakeZone]);
-
-  return { mode, wake };
-}
+// Jeda singkat sebelum dock menutup setelah mouse keluar (mencegah berkedip).
+const HOVER_CLOSE_MS = 220;
 
 /* ------------------------------------------------------------------ */
 /* Styles                                                              */
@@ -177,7 +91,7 @@ const EASE = "ease-[cubic-bezier(0.22,1,0.36,1)]";
 
 // Setiap item mengecil lewat max-width + padding + margin (bisa dianimasikan).
 const ITEM =
-  "relative flex h-11 shrink-0 md:h-12 items-center justify-center overflow-hidden whitespace-nowrap rounded-full " +
+  "relative flex h-11 shrink-0 items-center justify-center overflow-hidden whitespace-nowrap rounded-full md:h-12 " +
   "transition-[max-width,padding,margin,opacity,background-color,color,transform] duration-300 " +
   EASE +
   " motion-reduce:transition-none active:scale-95 " +
@@ -218,50 +132,93 @@ type Panel = "menu" | "translate" | "theme" | null;
 
 export default function BottomNav() {
   const path = usePathname();
-  const [panel, setPanel] = useState<Panel>(null);
+
+  // Dock terbuka bila: diklik/dipencet (pinned), mouse di atasnya (desktop),
+  // fokus keyboard, atau ada panel yang terbuka.
+  const [pinned, setPinned] = useState(false);
   const [hovered, setHovered] = useState(false);
   const [keyboardFocus, setKeyboardFocus] = useState(false);
+  const [panel, setPanel] = useState<Panel>(null);
+
+  const [profile, setProfile] = useState<FudeProfile>({ name: "Pelajar Fude", avatar: "筆" });
+  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
   const [tip, setTip] = useState<{ label: string; x: number } | null>(null);
+
   const rootRef = useRef<HTMLDivElement | null>(null);
-  const wasCollapsedRef = useRef(false);
+  const hoverTimerRef = useRef<number | undefined>(undefined);
 
   const isJlptExamRoute = /^\/jlpt\/[^/]+\/[^/]+$/.test(path);
-  const locked = hovered || keyboardFocus || panel !== null;
-  const { mode, wake } = useDockMode({ locked, disabled: isJlptExamRoute });
-  const expanded = mode === "full";
+  const open = pinned || hovered || keyboardFocus || panel !== null;
 
-  // Sinkron tema dari profil.
+  // Profil, foto, level, dan tema.
   useEffect(() => {
-    const syncTheme = () => {
-      const stored = getFudeProfile().themeId;
-      setCurrentTheme(isFudeThemeId(stored) ? stored : "default");
+    let active = true;
+    let photoUrl: string | null = null;
+
+    const refreshPhoto = async () => {
+      try {
+        const blob = await getProfilePhoto();
+        if (!active) return;
+        if (photoUrl) URL.revokeObjectURL(photoUrl);
+        photoUrl = blob ? URL.createObjectURL(blob) : null;
+        setPhotoSrc(photoUrl);
+      } catch (error) {
+        console.error("Gagal memuat foto profil:", error);
+      }
     };
-    syncTheme();
-    window.addEventListener(PROFILE_UPDATED_EVENT, syncTheme);
-    window.addEventListener("storage", syncTheme);
+
+    const refreshProfile = () => {
+      const next = getFudeProfile();
+      setProfile(next);
+      setCurrentTheme(isFudeThemeId(next.themeId) ? next.themeId : "default");
+      void refreshPhoto();
+    };
+
+    const refreshXp = () => setLevelInfo(getLevelInfo(getFudeXp()));
+
+    const refreshAll = () => {
+      refreshProfile();
+      refreshXp();
+    };
+
+    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+    window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
+    window.addEventListener(XP_UPDATED_EVENT, refreshXp);
+    window.addEventListener("storage", refreshAll);
+    refreshAll();
+
     return () => {
-      window.removeEventListener(PROFILE_UPDATED_EVENT, syncTheme);
-      window.removeEventListener("storage", syncTheme);
+      active = false;
+      if (photoUrl) URL.revokeObjectURL(photoUrl);
+      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+      window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
+      window.removeEventListener(XP_UPDATED_EVENT, refreshXp);
+      window.removeEventListener("storage", refreshAll);
     };
   }, []);
 
-  // Ganti halaman: tutup panel dan tampilkan dock penuh sebentar.
+  // Ganti halaman: dock kembali jadi bulatan.
   useEffect(() => {
+    setPinned(false);
     setPanel(null);
-    wake();
-  }, [path, wake]);
+  }, [path]);
 
-  // Tutup panel saat tap di luar atau tekan Escape.
+  // Klik/tap di luar atau Escape: dock kembali jadi bulatan.
   useEffect(() => {
-    if (!panel) return;
+    if (!pinned && !panel) return;
     const onPointerDown = (event: PointerEvent) => {
       if (event.target instanceof Node && !rootRef.current?.contains(event.target)) {
+        setPinned(false);
         setPanel(null);
       }
     };
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setPanel(null);
+      if (event.key === "Escape") {
+        setPinned(false);
+        setPanel(null);
+      }
     };
     document.addEventListener("pointerdown", onPointerDown);
     window.addEventListener("keydown", onKeyDown);
@@ -269,9 +226,22 @@ export default function BottomNav() {
       document.removeEventListener("pointerdown", onPointerDown);
       window.removeEventListener("keydown", onKeyDown);
     };
-  }, [panel]);
+  }, [pinned, panel]);
+
+  useEffect(() => () => window.clearTimeout(hoverTimerRef.current), []);
 
   if (isJlptExamRoute) return null;
+
+  const closeDock = () => {
+    setPinned(false);
+    setPanel(null);
+  };
+
+  // Bulatan hanya membuka/menutup dock, tidak pernah pindah halaman.
+  const toggleHandle = () => {
+    if (pinned) closeDock();
+    else setPinned(true);
+  };
 
   const togglePanel = (next: Exclude<Panel, null>) =>
     setPanel((current) => (current === next ? null : next));
@@ -279,25 +249,24 @@ export default function BottomNav() {
   const selectTheme = (themeId: FudeThemeId) => {
     saveFudeProfile({ themeId });
     setCurrentTheme(themeId);
-    setPanel(null);
+    closeDock();
   };
 
-  // Tap pertama pada kapsul mini hanya membuka dock, tidak ikut pindah halaman.
-  const handlePointerDownCapture = () => {
-    wasCollapsedRef.current = mode !== "full";
-    if (mode !== "full") wake();
+  // Hover hanya berlaku untuk mouse; sentuhan harus lewat tap.
+  const handlePointerEnter = (event: ReactPointerEvent<HTMLDivElement>) => {
+    if (event.pointerType !== "mouse") return;
+    window.clearTimeout(hoverTimerRef.current);
+    setHovered(true);
   };
-  const handleClickCapture = (event: ReactMouseEvent<HTMLDivElement>) => {
-    if (wasCollapsedRef.current) {
-      wasCollapsedRef.current = false;
-      event.preventDefault();
-      event.stopPropagation();
-    }
+  const handlePointerLeave = (event: ReactPointerEvent<HTMLDivElement>) => {
+    if (event.pointerType !== "mouse") return;
+    window.clearTimeout(hoverTimerRef.current);
+    hoverTimerRef.current = window.setTimeout(() => setHovered(false), HOVER_CLOSE_MS);
   };
 
   // Desktop: ikon membesar mengikuti posisi mouse (efek dock).
   const magnify = (event: ReactPointerEvent<HTMLElement>) => {
-    if (event.pointerType !== "mouse" || !expanded) return;
+    if (event.pointerType !== "mouse" || !open) return;
     event.currentTarget.querySelectorAll<HTMLElement>("[data-dock-icon]").forEach((icon) => {
       const rect = icon.getBoundingClientRect();
       const distance = Math.abs(event.clientX - (rect.left + rect.width / 2));
@@ -312,7 +281,7 @@ export default function BottomNav() {
     setTip(null);
   };
 
-  // Desktop: tooltip label di atas ikon yang di-hover.
+  // Desktop: tooltip label di atas item yang di-hover.
   const showTip = (label: string) => (event: ReactPointerEvent<HTMLElement>) => {
     if (event.pointerType !== "mouse" || !rootRef.current) return;
     const rect = event.currentTarget.getBoundingClientRect();
@@ -321,21 +290,18 @@ export default function BottomNav() {
   };
   const hideTip = () => setTip(null);
 
-  const toolClass = (open: boolean) =>
-    ITEM + " " + (expanded ? ITEM_ICON : ITEM_HIDDEN) + " " + (open ? ITEM_ACTIVE : ITEM_IDLE);
+  const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
+
+  const toolClass = (isOpen: boolean) =>
+    ITEM + " order-last " + (open ? ITEM_ICON : ITEM_HIDDEN) + " " + (isOpen ? ITEM_ACTIVE : ITEM_IDLE);
 
   return (
     <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:pb-5">
       <div
         ref={rootRef}
         className="pointer-events-auto relative max-w-full"
-        onPointerEnter={(event) => event.pointerType === "mouse" && setHovered(true)}
-        onPointerLeave={(event) => event.pointerType === "mouse" && setHovered(false)}
-        onPointerDownCapture={handlePointerDownCapture}
-        onClickCapture={handleClickCapture}
-        onKeyDownCapture={() => {
-          wasCollapsedRef.current = false;
-        }}
+        onPointerEnter={handlePointerEnter}
+        onPointerLeave={handlePointerLeave}
         onFocus={(event) => {
           // Hanya fokus keyboard yang mengunci dock; klik/tap tidak.
           if (event.target.matches(":focus-visible")) setKeyboardFocus(true);
@@ -395,7 +361,7 @@ export default function BottomNav() {
                     <X size={16} />
                   </button>
                 </div>
-                <FudeTranslator compact onInteraction={wake} />
+                <FudeTranslator compact onInteraction={() => {}} />
               </section>
             )}
 
@@ -453,7 +419,7 @@ export default function BottomNav() {
           </div>
         )}
 
-        {tip && expanded && !panel && (
+        {tip && open && !panel && (
           <span
             role="tooltip"
             className="pointer-events-none absolute bottom-[calc(100%+0.6rem)] z-[81] hidden -translate-x-1/2 whitespace-nowrap rounded-lg border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-2.5 py-1 text-xs font-medium text-[var(--fude-text)] shadow-lg shadow-black/20 backdrop-blur-xl animate-in fade-in duration-150 motion-reduce:animate-none md:block"
@@ -465,6 +431,7 @@ export default function BottomNav() {
 
         {/* Dock */}
         <nav
+          id="fude-dock-nav"
           aria-label="Navigasi utama"
           onPointerMove={magnify}
           onPointerLeave={resetMagnify}
@@ -472,17 +439,49 @@ export default function BottomNav() {
             "flex items-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/85 p-1.5 ring-1 ring-inset ring-white/5 backdrop-blur-2xl backdrop-saturate-150 md:p-2 " +
             "transition-[opacity,box-shadow] duration-300 motion-reduce:transition-none " +
             EASE +
-            (expanded
+            (open
               ? " opacity-100 shadow-xl shadow-black/25"
-              : " opacity-70 shadow-md shadow-black/20 hover:opacity-100")
+              : " opacity-85 shadow-lg shadow-black/20 hover:opacity-100")
           }
         >
+          {/* Bulatan foto profil: satu-satunya yang terlihat saat dock tertutup.
+              Di HP ia hilang saat dock terbuka; di desktop tetap jadi tombol tutup. */}
+          <button
+            type="button"
+            aria-label={pinned ? "Tutup menu" : "Buka menu"}
+            aria-expanded={open}
+            onClick={toggleHandle}
+            onPointerEnter={showTip(profileLabel)}
+            onPointerLeave={hideTip}
+            className={
+              ITEM +
+              " order-first mx-0.5 w-11 max-w-11 p-0 md:w-12 md:max-w-12 " +
+              (open ? "max-md:pointer-events-none max-md:mx-0 max-md:max-w-0 max-md:opacity-0" : "")
+            }
+          >
+            <span
+              className="flex h-full w-full items-center justify-center rounded-full p-[2px]"
+              style={{
+                background: `conic-gradient(var(--fude-primary) ${levelInfo.progressPercent}%, var(--fude-border) 0)`,
+              }}
+            >
+              <span className="flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-[var(--fude-surface-nav)]">
+                <ProfilePicture
+                  photoSrc={photoSrc}
+                  photoPositionX={profile.photoPositionX}
+                  photoPositionY={profile.photoPositionY}
+                  photoZoom={profile.photoZoom}
+                  size={36}
+                />
+              </span>
+            </span>
+          </button>
+
           {TABS.map((tab) => {
             const Icon = tab.icon;
             const isActive =
               tab.href === "/" ? path === "/" : path === tab.href || path.startsWith(tab.href + "/");
-            const visible = expanded || isActive;
-            const showLabel = expanded && isActive;
+            const showLabel = open && isActive;
 
             return (
               <Link
@@ -490,14 +489,18 @@ export default function BottomNav() {
                 href={tab.href}
                 aria-label={tab.label}
                 aria-current={isActive ? "page" : undefined}
-                tabIndex={visible ? 0 : -1}
-                onClick={() => setPanel(null)}
-                onPointerEnter={showTip(tab.label)}
+                tabIndex={open ? 0 : -1}
+                onClick={closeDock}
+                onPointerEnter={
+                  showLabel ? undefined : showTip(tab.href === "/profil" ? profileLabel : tab.label)
+                }
                 onPointerLeave={hideTip}
                 className={
                   ITEM +
                   " " +
-                  (!visible ? ITEM_HIDDEN : showLabel ? ITEM_LABEL : ITEM_ICON) +
+                  tab.order +
+                  (tab.desktopOnly ? " max-md:hidden " : " ") +
+                  (!open ? ITEM_HIDDEN : showLabel ? ITEM_LABEL : ITEM_ICON) +
                   " " +
                   (isActive ? ITEM_ACTIVE : ITEM_IDLE)
                 }
@@ -509,7 +512,7 @@ export default function BottomNav() {
                   <span
                     className={
                       "ml-1.5 text-xs font-semibold transition-opacity duration-200 motion-reduce:transition-none " +
-                      (expanded ? "opacity-100" : "opacity-0")
+                      (open ? "opacity-100" : "opacity-0")
                     }
                   >
                     {tab.label}
@@ -522,8 +525,8 @@ export default function BottomNav() {
           <span
             aria-hidden
             className={
-              "h-5 shrink-0 bg-[var(--fude-border)] transition-[width,margin,opacity] duration-300 motion-reduce:transition-none " +
-              (expanded ? "mx-1.5 w-px opacity-100" : "mx-0 w-0 opacity-0")
+              "order-last h-5 shrink-0 bg-[var(--fude-border)] transition-[width,margin,opacity] duration-300 motion-reduce:transition-none " +
+              (open ? "mx-1.5 w-px opacity-100" : "mx-0 w-0 opacity-0")
             }
           />
 
@@ -535,7 +538,7 @@ export default function BottomNav() {
             onPointerLeave={hideTip}
             aria-expanded={panel === "translate"}
             aria-controls={panel === "translate" ? "fude-dock-panel" : undefined}
-            tabIndex={expanded ? 0 : -1}
+            tabIndex={open ? 0 : -1}
             onClick={() => togglePanel("translate")}
             className={toolClass(panel === "translate") + " max-md:hidden"}
           >
@@ -548,7 +551,7 @@ export default function BottomNav() {
             onPointerLeave={hideTip}
             aria-expanded={panel === "theme"}
             aria-controls={panel === "theme" ? "fude-dock-panel" : undefined}
-            tabIndex={expanded ? 0 : -1}
+            tabIndex={open ? 0 : -1}
             onClick={() => togglePanel("theme")}
             className={toolClass(panel === "theme") + " max-md:hidden"}
           >
@@ -561,7 +564,7 @@ export default function BottomNav() {
             aria-label="Alat: terjemahan dan tema"
             aria-expanded={panel !== null}
             aria-controls={panel !== null ? "fude-dock-panel" : undefined}
-            tabIndex={expanded ? 0 : -1}
+            tabIndex={open ? 0 : -1}
             onClick={() => (panel ? setPanel(null) : setPanel("menu"))}
             className={toolClass(panel !== null) + " md:hidden"}
           >
