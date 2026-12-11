@@ -49,6 +49,8 @@ import {
   PROFILE_PHOTO_UPDATED_EVENT,
 } from "../../lib/profile-photo";
 
+import "./fude-profile-themes.css";
+
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
 
 const FUDE_THEME_OPTIONS: {
@@ -60,15 +62,21 @@ const FUDE_THEME_OPTIONS: {
   accent: string;
   secondary: string;
   tertiary?: string;
+  text: string;
+  muted: string;
 }[] = [
-  { id: "default", name: "Default", description: "Merah · Emas · Arang", surface: "#211C1C", background: "#121110", accent: "#C93438", secondary: "#D9B66D" },
-  { id: "sakura", name: "Sakura", description: "Merah muda · Plum", surface: "#2B1C28", background: "#170F16", accent: "#D8799C", secondary: "#E9B9CA" },
-  { id: "matcha", name: "Matcha", description: "Hijau sage · Krem", surface: "#1D2B20", background: "#111A15", accent: "#91B17C", secondary: "#D7C99B" },
-  { id: "yoru", name: "Yoru", description: "Nila malam · Lavender", surface: "#1A1C34", background: "#111320", accent: "#9A8BD7", secondary: "#C4B9F1" },
-  { id: "fuji", name: "Fuji", description: "Biru langit · Es", surface: "#182A3B", background: "#101A25", accent: "#83B8DF", secondary: "#C3E0F2" },
-  { id: "momiji", name: "Momiji", description: "Marun · Daun musim gugur", surface: "#301C17", background: "#201310", accent: "#D27A4B", secondary: "#E2B96A" },
-  { id: "umi", name: "Umi", description: "Biru laut · Toska", surface: "#183137", background: "#0E1B20", accent: "#55B8B1", secondary: "#A8DED3" },
-  { id: "neon-pop", name: "Neon Pop", description: "Cyan soft · Pink pastel · Lime", surface: "#17263E", background: "#0E1424", accent: "#72D9E6", secondary: "#E99BCF", tertiary: "#C7E889" },
+  { id: "default", name: "Default", description: "Merah · Emas · Arang", surface: "#211C1C", background: "#121110", accent: "#C93438", secondary: "#D9B66D", text: "#F1EBDD", muted: "#A3A099" },
+  { id: "sakura", name: "Sakura", description: "Merah muda · Plum", surface: "#2B1C28", background: "#170F16", accent: "#D8799C", secondary: "#E9B9CA", text: "#FDF8FA", muted: "#B3ADB1" },
+  { id: "matcha", name: "Matcha", description: "Hijau sage · Krem", surface: "#1D2B20", background: "#111A15", accent: "#91B17C", secondary: "#D7C99B", text: "#FBFAF5", muted: "#B0B2AD" },
+  { id: "yoru", name: "Yoru", description: "Nila malam · Lavender", surface: "#1A1C34", background: "#111320", accent: "#9A8BD7", secondary: "#C4B9F1", text: "#F9F8FE", muted: "#AFAFB7" },
+  { id: "fuji", name: "Fuji", description: "Biru langit · Es", surface: "#182A3B", background: "#101A25", accent: "#83B8DF", secondary: "#C3E0F2", text: "#F9FCFE", muted: "#AEB4B9" },
+  { id: "momiji", name: "Momiji", description: "Marun · Daun musim gugur", surface: "#301C17", background: "#201310", accent: "#D27A4B", secondary: "#E2B96A", text: "#FCF8F0", muted: "#B6AFA8" },
+  { id: "umi", name: "Umi", description: "Biru laut · Toska", surface: "#183137", background: "#0E1B20", accent: "#55B8B1", secondary: "#A8DED3", text: "#F6FCFB", muted: "#ACB4B5" },
+  { id: "neon-pop", name: "Neon Pop", description: "Cyan soft · Pink pastel · Lime", surface: "#17263E", background: "#0E1424", accent: "#72D9E6", secondary: "#E99BCF", tertiary: "#C7E889", text: "#FDF5FA", muted: "#B1ADB6" },
+  { id: "akari", name: "Akari", description: "Krem hangat · Vermilion · Terang", surface: "#FFF8EF", background: "#F5E9DC", accent: "#B8372A", secondary: "#9A6B12", text: "#2B211A", muted: "#6B5E52" },
+  { id: "sumi", name: "Sumi", description: "Arang · Perak · Cap merah", surface: "#1E1E1E", background: "#111111", accent: "#D9D4CB", secondary: "#9C968C", text: "#F5F4F4", muted: "#ACABAB" },
+  { id: "tsuki", name: "Tsuki", description: "Malam bulan · Perak biru · Kuning pucat", surface: "#1B222C", background: "#0F1318", accent: "#AFC0DD", secondary: "#E8D79A", text: "#FDFBF5", muted: "#B1B1AE" },
+  { id: "kinpaku", name: "Kinpaku", description: "Hitam pekat · Emas daun", surface: "#1B1810", background: "#0C0B09", accent: "#E0B040", secondary: "#F3DFA2", text: "#FEFCF6", muted: "#B1AFAA" },
 ];
 
 export default function Profil() {
@@ -308,20 +316,20 @@ export default function Profil() {
       {/* HEADER */}
       <header className="flex items-center justify-between px-1">
         <div>
-          <p className="text-[10px] font-bold tracking-[0.3em] text-[#B8860B]">
+          <p className="text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">
             FUDE • ARSIP KARAKTER
           </p>
-          <h1 className="text-2xl md:text-3xl font-black text-[#EAE6DD] mt-1">
+          <h1 className="text-2xl md:text-3xl font-black text-[rgb(var(--fp-text))] mt-1">
             旅人の記録
           </h1>
-          <p className="text-xs text-[#817A73] mt-1 tracking-wider">
+          <p className="text-xs text-[rgb(var(--fp-dim))] mt-1 tracking-wider">
             CATATAN PERJALANAN PEMAIN
           </p>
         </div>
 
-        <div className="hidden sm:flex items-center gap-2 border border-[#B8860B]/30 bg-[#1B1918] rounded-full px-4 py-2">
-          <span className="w-2 h-2 rounded-full bg-[#C93438]" />
-          <span className="text-[10px] font-bold tracking-widest text-[#C9B98D]">
+        <div className="hidden sm:flex items-center gap-2 border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card))] rounded-full px-4 py-2">
+          <span className="w-2 h-2 rounded-full bg-[rgb(var(--fp-accent))]" />
+          <span className="text-[10px] font-bold tracking-widest text-[rgb(var(--fp-gold-pale))]">
             STATUS PEMAIN
           </span>
         </div>
@@ -329,19 +337,19 @@ export default function Profil() {
 
       {/* CHARACTER HERO */}
       <section
-        className="relative isolate overflow-hidden rounded-[28px] border border-[#79602F]/50 bg-[#111315] shadow-[0_18px_60px_rgba(0,0,0,0.35)]"
+        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-hero-base))] shadow-[0_18px_60px_rgba(0,0,0,0.35)]"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 85% 20%, var(--fude-hero-glow), transparent 32%), radial-gradient(circle at 10% 100%, var(--fude-secondary-glow), transparent 40%), linear-gradient(135deg, var(--fude-hero-start), var(--fude-page-bg) 65%)",
+            "radial-gradient(circle at 85% 20%, rgb(var(--fp-accent) / 0.22), transparent 32%), radial-gradient(circle at 10% 100%, rgb(var(--fp-gold-bright) / 0.12), transparent 40%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 65%)",
         }}
       >
         {/* Japanese ornaments */}
-        <div className="absolute right-5 top-0 text-[180px] font-serif leading-none text-[#EAE6DD]/[0.035] pointer-events-none select-none">
+        <div className="absolute right-5 top-0 text-[180px] font-serif leading-none text-[rgb(var(--fp-text)/0.035)] pointer-events-none select-none">
           武
         </div>
 
-        <div className="absolute -right-12 -bottom-24 w-72 h-72 rounded-full border border-[#B8860B]/15 pointer-events-none" />
-        <div className="absolute -right-2 -bottom-16 w-56 h-56 rounded-full border border-[#C93438]/15 pointer-events-none" />
+        <div className="absolute -right-12 -bottom-24 w-72 h-72 rounded-full border border-[rgb(var(--fp-gold)/0.15)] pointer-events-none" />
+        <div className="absolute -right-2 -bottom-16 w-56 h-56 rounded-full border border-[rgb(var(--fp-accent)/0.15)] pointer-events-none" />
 
         <svg
           className="absolute bottom-0 right-0 w-[55%] max-w-[420px] opacity-[0.13] pointer-events-none"
@@ -349,25 +357,25 @@ export default function Profil() {
           fill="none"
           aria-hidden="true"
         >
-          <circle cx="310" cy="70" r="48" fill="#C93438" />
-          <path d="M0 210 L100 125 L160 180 L245 105 L420 210Z" fill="#A49B87" />
-          <path d="M210 210 V78 M345 210 V78" stroke="#D9B66D" strokeWidth="15" />
-          <path d="M175 78 H380 M195 55 H360" stroke="#C93438" strokeWidth="13" />
-          <path d="M198 55 L180 78 M375 55 L395 78" stroke="#C93438" strokeWidth="9" />
+          <circle cx="310" cy="70" r="48" style={{ fill: "rgb(var(--fp-accent))" }} />
+          <path d="M0 210 L100 125 L160 180 L245 105 L420 210Z" style={{ fill: "rgb(var(--fp-dim))" }} />
+          <path d="M210 210 V78 M345 210 V78" style={{ stroke: "rgb(var(--fp-gold-bright))" }} strokeWidth="15" />
+          <path d="M175 78 H380 M195 55 H360" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="13" />
+          <path d="M198 55 L180 78 M375 55 L395 78" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="9" />
         </svg>
 
         <div className="relative z-10 grid grid-cols-1 md:grid-cols-[190px_1fr] gap-7 p-6 md:p-9">
 
           {/* AVATAR */}
           <div className="flex flex-col items-center justify-center">
-            <div className="relative p-1.5 rounded-full border border-[#B8860B]/60 bg-[#171513]/80 shadow-[0_0_35px_rgba(184,134,11,0.12)]">
-              <div className="p-1 rounded-full border border-[#C93438]/50">
+            <div className="relative p-1.5 rounded-full border border-[rgb(var(--fp-gold)/0.6)] bg-[rgb(var(--fp-card-deep)/0.8)] shadow-[0_0_35px_rgb(var(--fp-gold)/0.12)]">
+              <div className="p-1 rounded-full border border-[rgb(var(--fp-accent)/0.5)]">
                 <button
                   type="button"
                   onClick={openEditor}
                   aria-label="Ganti foto dan pengaturan profil"
                   title="Ganti foto profil"
-                  className="group relative block rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#B8860B]"
+                  className="group relative block rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--fp-gold))]"
                 >
                   <ProfilePicture
                     photoPositionX={profile.photoPositionX}
@@ -375,15 +383,15 @@ export default function Profil() {
                     photoZoom={profile.photoZoom}
                     photoSrc={photoSrc}
                     size={132}
-                    className="border border-[#B8860B]/50 transition group-hover:border-[#D9B66D]"
+                    className="border border-[rgb(var(--fp-gold)/0.5)] transition group-hover:border-[rgb(var(--fp-gold-bright))]"
                   />
-                  <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#171513] bg-[#B8860B] text-[#171513] shadow-lg transition group-hover:scale-105 group-hover:bg-[#D9B66D]">
+                  <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-card-deep))] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-card-deep))] shadow-lg transition group-hover:scale-105 group-hover:bg-[rgb(var(--fp-gold-bright))]">
                     <Camera size={16} />
                   </span>
                 </button>
               </div>
 
-              <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#B8860B]/50 bg-[#211B17] px-4 py-1 text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">
+              <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-card-raised))] px-4 py-1 text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
                 PLAYER
               </div>
             </div>
@@ -396,7 +404,7 @@ export default function Profil() {
                     void handleDeletePhoto();
                   }
                 }}
-                className="mt-5 flex items-center gap-1 text-[10px] text-[#817A73] hover:text-red-400 transition-colors"
+                className="mt-5 flex items-center gap-1 text-[10px] text-[rgb(var(--fp-dim))] hover:text-red-400 transition-colors"
               >
                 <Trash2 size={12} />
                 HAPUS FOTO
@@ -415,64 +423,64 @@ export default function Profil() {
           {/* PLAYER INFORMATION */}
           <div className="min-w-0 flex flex-col justify-center">
             <div className="flex items-center gap-2 mb-2">
-              <span className="text-[10px] font-bold tracking-[0.25em] text-[#B8860B]">
+              <span className="text-[10px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
                 冒険者 • PETUALANG
               </span>
-              <span className="h-px flex-1 bg-gradient-to-r from-[#B8860B]/40 to-transparent" />
+              <span className="h-px flex-1 bg-gradient-to-r from-[rgb(var(--fp-gold)/0.4)] to-transparent" />
             </div>
 
-            <p className="text-[10px] font-bold tracking-widest text-[#817A73]">
+            <p className="text-[10px] font-bold tracking-widest text-[rgb(var(--fp-dim))]">
               NAMA PEMAIN
             </p>
 
-            <h2 className="mt-1 text-3xl md:text-4xl font-black text-[#F1EBDD] break-words">
+            <h2 className="mt-1 text-3xl md:text-4xl font-black text-[rgb(var(--fp-text))] break-words">
               {profile.name}
             </h2>
 
-            <p className="text-xs text-[#A3A099] mt-2">
+            <p className="text-xs text-[rgb(var(--fp-muted))] mt-2">
               {PROFILE_DESCRIPTION}
             </p>
 
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <LevelBadge currentBab={currentBab} />
 
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-1.5 text-[10px] font-bold text-[#D9B66D]">
+              <span className="inline-flex items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.1)] px-3 py-1.5 text-[10px] font-bold text-[rgb(var(--fp-gold-bright))]">
                 <Award size={13} />
                 {levelInfo.rank}
               </span>
             </div>
 
             {/* EXP */}
-            <div className="mt-7 rounded-2xl border border-white/[0.07] bg-black/25 p-4">
+            <div className="mt-7 rounded-2xl border border-[rgb(var(--fp-line)/0.07)] bg-[rgb(var(--fp-inset)/0.25)] p-4">
               <div className="flex items-center justify-between mb-3">
                 <div>
-                  <p className="text-[10px] font-black tracking-[0.2em] text-[#B8860B]">
+                  <p className="text-[10px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
                     経験値 • PENGALAMAN
                   </p>
-                  <p className="text-xs text-[#817A73] mt-1">
+                  <p className="text-xs text-[rgb(var(--fp-dim))] mt-1">
                     Progres level
                   </p>
                 </div>
 
                 <div className="text-right">
-                  <p className="text-lg font-black text-[#EAE6DD] tabular-nums">
+                  <p className="text-lg font-black text-[rgb(var(--fp-text))] tabular-nums">
                     {totalXp.toLocaleString("id-ID")}
                   </p>
-                  <p className="text-[9px] text-[#817A73]">TOTAL EXP</p>
+                  <p className="text-[9px] text-[rgb(var(--fp-dim))]">TOTAL EXP</p>
                 </div>
               </div>
 
               <div className="flex justify-between text-[10px] font-bold mb-2">
-                <span className="text-[#A3A099]">
+                <span className="text-[rgb(var(--fp-muted))]">
                   {levelInfo.currentExp} / {levelInfo.requiredExp} EXP
                 </span>
-                <span className="text-[#D9B66D]">
+                <span className="text-[rgb(var(--fp-gold-bright))]">
                   {Math.round(levelInfo.progressPercent)}%
                 </span>
               </div>
 
               <div
-                className="h-3 rounded-full bg-[#302D29] border border-white/[0.04] overflow-hidden"
+                className="h-3 rounded-full bg-[rgb(var(--fp-track))] border border-[rgb(var(--fp-line)/0.04)] overflow-hidden"
                 role="progressbar"
                 aria-label="Experience menuju level berikutnya"
                 aria-valuenow={levelInfo.currentExp}
@@ -480,12 +488,12 @@ export default function Profil() {
                 aria-valuemax={levelInfo.requiredExp}
               >
                 <div
-                  className="h-full rounded-full bg-gradient-to-r from-[#92272C] via-[#C93438] to-[#D9B66D] shadow-[0_0_12px_rgba(201,52,56,0.35)] transition-all duration-700"
+                  className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-accent-deep))] via-[rgb(var(--fp-accent))] to-[rgb(var(--fp-gold-bright))] shadow-[0_0_12px_rgb(var(--fp-accent)/0.35)] transition-all duration-700"
                   style={{ width: `${levelInfo.progressPercent}%` }}
                 />
               </div>
 
-              <p className="text-[10px] text-[#A3A099] mt-2 text-right">
+              <p className="text-[10px] text-[rgb(var(--fp-muted))] mt-2 text-right">
                 {levelInfo.remainingExp} EXP menuju level berikutnya
               </p>
             </div>
@@ -493,7 +501,7 @@ export default function Profil() {
             <button
               type="button"
               onClick={openEditor}
-              className="mt-5 flex items-center justify-center gap-2 w-full sm:w-fit rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-5 py-3 text-xs font-bold tracking-wider text-[#E7D2A1] hover:bg-[#B8860B]/20 hover:border-[#B8860B]/70 transition-all"
+              className="mt-5 flex items-center justify-center gap-2 w-full sm:w-fit rounded-xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.1)] px-5 py-3 text-xs font-bold tracking-wider text-[rgb(var(--fp-gold-pale))] hover:bg-[rgb(var(--fp-gold)/0.2)] hover:border-[rgb(var(--fp-gold)/0.7)] transition-all"
             >
               <Pencil size={14} />
               EDIT KARAKTER
@@ -507,19 +515,19 @@ export default function Profil() {
       </section>
 
       {/* APPEARANCE THEMES */}
-      <section className="rounded-3xl border border-white/[0.07] bg-[#191918] p-5 md:p-6">
+      <section className="rounded-3xl border border-[rgb(var(--fp-line)/0.07)] bg-[rgb(var(--fp-card))] p-5 md:p-6">
         <div className="flex items-center gap-3 mb-4">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/10">
-            <Palette size={17} className="text-[#D9B66D]" />
+          <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.1)]">
+            <Palette size={17} className="text-[rgb(var(--fp-gold-bright))]" />
           </div>
           <div className="min-w-0">
-            <p className="text-[9px] font-bold tracking-[0.25em] text-[#B8860B]">
+            <p className="text-[9px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
               PERSONALISASI • 外観
             </p>
-            <h3 className="text-lg font-black text-[#EAE6DD]">
+            <h3 className="text-lg font-black text-[rgb(var(--fp-text))]">
               Tema Tampilan
             </h3>
-            <p className="text-xs text-[#817A73] mt-0.5">
+            <p className="text-xs text-[rgb(var(--fp-dim))] mt-0.5">
               Pilih suasana warna Fude. Pilihan ini tersimpan di profil.
             </p>
           </div>
@@ -537,7 +545,7 @@ export default function Profil() {
                 aria-pressed={isSelected}
                 className="min-w-0 rounded-2xl border p-3 text-left transition-all hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
                 style={{
-                  borderColor: isSelected ? theme.accent : "rgba(255,255,255,0.10)",
+                  borderColor: isSelected ? theme.accent : `${theme.text}33`,
                   background: `linear-gradient(145deg, ${theme.surface}, ${theme.background})`,
                   outlineColor: theme.accent,
                   boxShadow: isSelected ? `0 0 0 1px ${theme.accent}55` : "none",
@@ -550,23 +558,23 @@ export default function Profil() {
                   ).map((color) => (
                     <span
                       key={color}
-                      className="h-5 w-5 rounded-full border border-white/15"
-                      style={{ backgroundColor: color }}
+                      className="h-5 w-5 rounded-full border"
+                      style={{ backgroundColor: color, borderColor: `${theme.text}40` }}
                     />
                   ))}
                   <span
                     className="ml-auto flex h-6 w-6 items-center justify-center rounded-full"
                     style={{
                       color: isSelected ? theme.background : theme.secondary,
-                      backgroundColor: isSelected ? theme.accent : "rgba(255,255,255,0.08)",
+                      backgroundColor: isSelected ? theme.accent : `${theme.text}1F`,
                     }}
                   >
                     {isSelected ? <Check size={14} strokeWidth={3} /> : null}
                   </span>
                 </div>
 
-                <p className="text-sm font-black text-[#F1EBDD]">{theme.name}</p>
-                <p className="mt-1 text-[10px] leading-relaxed text-[#A3A099]">
+                <p className="text-sm font-black" style={{ color: theme.text }}>{theme.name}</p>
+                <p className="mt-1 text-[10px] leading-relaxed" style={{ color: theme.muted }}>
                   {theme.description}
                 </p>
                 {isSelected && (
@@ -584,12 +592,12 @@ export default function Profil() {
       {/* PLAYER ATTRIBUTES */}
       <section>
         <div className="flex items-center gap-3 mb-4">
-          <div className="w-1 h-6 rounded-full bg-[#C93438]" />
+          <div className="w-1 h-6 rounded-full bg-[rgb(var(--fp-accent))]" />
           <div>
-            <p className="text-[9px] font-bold tracking-[0.25em] text-[#B8860B]">
+            <p className="text-[9px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
               STATUS • 能力値
             </p>
-            <h3 className="text-lg font-black text-[#EAE6DD]">
+            <h3 className="text-lg font-black text-[rgb(var(--fp-text))]">
               Atribut Pemain
             </h3>
           </div>
@@ -597,171 +605,171 @@ export default function Profil() {
 
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
 
-          <div className="relative overflow-hidden rounded-2xl border border-[#B8860B]/20 bg-gradient-to-br from-[#252019] to-[#171615] p-5">
-            <div className="absolute -right-3 -top-3 text-6xl text-[#B8860B]/10 font-serif">
+          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
+            <div className="absolute -right-3 -top-3 text-6xl text-[rgb(var(--fp-gold)/0.1)] font-serif">
               学
             </div>
-            <BookOpen size={21} className="text-[#D0A74F] mb-4" />
-            <p className="text-3xl font-black text-[#F1EBDD]">
+            <BookOpen size={21} className="text-[rgb(var(--fp-gold-soft))] mb-4" />
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
               {completedBab}
             </p>
-            <p className="text-xs text-[#A3A099] mt-1">
+            <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
               Bab diselesaikan
             </p>
-            <p className="text-[9px] text-[#B8860B] mt-2 tracking-widest">
+            <p className="text-[9px] text-[rgb(var(--fp-gold))] mt-2 tracking-widest">
               BAB SELESAI
             </p>
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[#C93438]/20 bg-gradient-to-br from-[#271B1B] to-[#171615] p-5">
-            <div className="absolute -right-3 -top-3 text-6xl text-[#C93438]/10 font-serif">
+          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-accent)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-b))] to-[rgb(var(--fp-card-deep))] p-5">
+            <div className="absolute -right-3 -top-3 text-6xl text-[rgb(var(--fp-accent)/0.1)] font-serif">
               試
             </div>
-            <Trophy size={21} className="text-[#C93438] mb-4" />
-            <p className="text-3xl font-black text-[#F1EBDD]">
+            <Trophy size={21} className="text-[rgb(var(--fp-accent))] mb-4" />
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
               {completedJLPT}
             </p>
-            <p className="text-xs text-[#A3A099] mt-1">
+            <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
               Set JLPT selesai
             </p>
-            <p className="text-[9px] text-[#C93438] mt-2 tracking-widest">
+            <p className="text-[9px] text-[rgb(var(--fp-accent))] mt-2 tracking-widest">
               UJIAN SELESAI
             </p>
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[#B8860B]/20 bg-gradient-to-br from-[#222127] to-[#171615] p-5">
-            <div className="absolute -right-3 -top-3 text-6xl text-[#B8860B]/10 font-serif">
+          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-c))] to-[rgb(var(--fp-card-deep))] p-5">
+            <div className="absolute -right-3 -top-3 text-6xl text-[rgb(var(--fp-gold)/0.1)] font-serif">
               道
             </div>
-            <Award size={21} className="text-[#D0A74F] mb-4" />
-            <p className="text-3xl font-black text-[#F1EBDD]">
+            <Award size={21} className="text-[rgb(var(--fp-gold-soft))] mb-4" />
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
               LEVEL {levelInfo.level}
             </p>
-            <p className="text-xs text-[#A3A099] mt-1">
+            <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
               {levelInfo.rank}
             </p>
-            <p className="text-[9px] text-[#B8860B] mt-2 tracking-widest">
+            <p className="text-[9px] text-[rgb(var(--fp-gold))] mt-2 tracking-widest">
               PERINGKAT PEMAIN
             </p>
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[#B8860B]/20 bg-gradient-to-br from-[#242019] to-[#171615] p-5">
-            <BookOpen size={21} className="mb-4 text-[#D0A74F]" />
-            <p className="text-3xl font-black text-[#F1EBDD]">{completedIrodori}/72</p>
-            <p className="mt-1 text-xs text-[#A3A099]">Pelajaran Irodori selesai</p>
-            <p className="mt-2 text-[9px] tracking-widest text-[#B8860B]">JALUR KOMUNIKASI</p>
+          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
+            <BookOpen size={21} className="mb-4 text-[rgb(var(--fp-gold-soft))]" />
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{completedIrodori}/72</p>
+            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Pelajaran Irodori selesai</p>
+            <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">JALUR KOMUNIKASI</p>
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[#B8860B]/20 bg-gradient-to-br from-[#242019] to-[#171615] p-5">
-            <MessageCircle size={21} className="mb-4 text-[#D0A74F]" />
-            <p className="text-3xl font-black text-[#F1EBDD]">{completedPractical}/{practicalVocabData.length}</p>
-            <p className="mt-1 text-xs text-[#A3A099]">Kategori ungkapan selesai</p>
-            <p className="mt-2 text-[9px] tracking-widest text-[#B8860B]">KOMUNIKASI PRAKTIS</p>
+          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
+            <MessageCircle size={21} className="mb-4 text-[rgb(var(--fp-gold-soft))]" />
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{completedPractical}/{practicalVocabData.length}</p>
+            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Kategori ungkapan selesai</p>
+            <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">KOMUNIKASI PRAKTIS</p>
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[#86A9D0]/20 bg-gradient-to-br from-[#20232A] to-[#171615] p-5">
-            <BookText size={21} className="mb-4 text-[#8FB8E8]" />
-            <p className="text-3xl font-black text-[#F1EBDD]">{completedStories}/{storyIndex.length}</p>
-            <p className="mt-1 text-xs text-[#A3A099]">Cerita selesai dibaca</p>
-            <p className="mt-2 text-[9px] tracking-widest text-[#8FB8E8]">LATIHAN BACA</p>
+          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-info-border)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-info-card))] to-[rgb(var(--fp-card-deep))] p-5">
+            <BookText size={21} className="mb-4 text-[rgb(var(--fp-info))]" />
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{completedStories}/{storyIndex.length}</p>
+            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Cerita selesai dibaca</p>
+            <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-info))]">LATIHAN BACA</p>
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[#269B70]/20 bg-gradient-to-br from-[#1D2923] to-[#171615] p-5">
-            <Layers size={21} className="mb-4 text-[#8ED8B4]" />
-            <p className="text-3xl font-black text-[#F1EBDD]">{memorizedWords}</p>
-            <p className="mt-1 text-xs text-[#A3A099]">Kata di daftar hafalan</p>
-            <p className="mt-2 text-[9px] tracking-widest text-[#8ED8B4]">FLASHCARD</p>
+          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-success-border)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-success-card))] to-[rgb(var(--fp-card-deep))] p-5">
+            <Layers size={21} className="mb-4 text-[rgb(var(--fp-success))]" />
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{memorizedWords}</p>
+            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Kata di daftar hafalan</p>
+            <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-success))]">FLASHCARD</p>
           </div>
         </div>
       </section>
 
       {/* LEARNING QUEST */}
-      <section className="relative overflow-hidden rounded-3xl border border-[#68522C]/40 bg-[#181716] p-6 md:p-7">
-        <div className="absolute right-0 top-0 text-[150px] leading-none font-serif text-[#B8860B]/[0.035] pointer-events-none">
+      <section className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-6 md:p-7">
+        <div className="absolute right-0 top-0 text-[150px] leading-none font-serif text-[rgb(var(--fp-gold)/0.035)] pointer-events-none">
           道
         </div>
 
         <div className="relative">
           <div className="flex justify-between items-start gap-3 mb-6">
             <div>
-              <p className="text-[9px] font-black tracking-[0.25em] text-[#B8860B]">
+              <p className="text-[9px] font-black tracking-[0.25em] text-[rgb(var(--fp-gold))]">
                 MISI UTAMA • 学習の旅
               </p>
-              <h3 className="text-xl font-black text-[#EAE6DD] mt-1">
+              <h3 className="text-xl font-black text-[rgb(var(--fp-text))] mt-1">
                 Perjalanan Belajar
               </h3>
-              <p className="text-xs text-[#817A73] mt-1">
+              <p className="text-xs text-[rgb(var(--fp-dim))] mt-1">
                 Minna no Nihongo • Bab 1–50
               </p>
             </div>
 
-            <div className="min-w-[72px] rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-3 py-2 text-right shrink-0 shadow-sm">
-              <p className="text-xl font-bold text-[var(--fude-text)]">
+            <div className="min-w-[72px] rounded-xl border border-[rgb(var(--fp-gold-dark)/0.55)] bg-[rgb(var(--fp-card-raised))] px-3 py-2 text-right shrink-0 shadow-sm">
+              <p className="text-xl font-bold text-[rgb(var(--fp-text))]">
                 {progressPercent}%
               </p>
-              <p className="text-[8px] font-semibold tracking-widest text-[var(--fude-primary)]">
+              <p className="text-[8px] font-semibold tracking-widest text-[rgb(var(--fp-accent))]">
                 TUNTAS
               </p>
             </div>
           </div>
 
-          <div className="h-3 rounded-full overflow-hidden bg-[#302D29] border border-white/[0.04]">
+          <div className="h-3 rounded-full overflow-hidden bg-[rgb(var(--fp-track))] border border-[rgb(var(--fp-line)/0.04)]">
             <div
-              className="h-full rounded-full bg-gradient-to-r from-[#92272C] via-[#C93438] to-[#D9B66D] transition-all duration-700"
+              className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-accent-deep))] via-[rgb(var(--fp-accent))] to-[rgb(var(--fp-gold-bright))] transition-all duration-700"
               style={{ width: `${progressPercent}%` }}
             />
           </div>
 
-          <div className="flex justify-between text-[10px] text-[#A3A099] mt-3">
+          <div className="flex justify-between text-[10px] text-[rgb(var(--fp-muted))] mt-3">
             <span>{completedBab} Bab selesai</span>
             <span>{unlockedBab} / 50 Bab terbuka</span>
           </div>
 
           <div className="grid grid-cols-3 gap-2 mt-6">
-            <div className="rounded-xl bg-black/20 border border-white/[0.05] p-3 text-center">
-              <p className="text-lg font-black text-[#D9B66D]">
+            <div className="rounded-xl bg-[rgb(var(--fp-inset)/0.2)] border border-[rgb(var(--fp-line)/0.05)] p-3 text-center">
+              <p className="text-lg font-black text-[rgb(var(--fp-gold-bright))]">
                 {completedBab}
               </p>
-              <p className="text-[9px] text-[#817A73]">TUNTAS</p>
+              <p className="text-[9px] text-[rgb(var(--fp-dim))]">TUNTAS</p>
             </div>
-            <div className="rounded-xl bg-black/20 border border-white/[0.05] p-3 text-center">
-              <p className="text-lg font-black text-[#EAE6DD]">
+            <div className="rounded-xl bg-[rgb(var(--fp-inset)/0.2)] border border-[rgb(var(--fp-line)/0.05)] p-3 text-center">
+              <p className="text-lg font-black text-[rgb(var(--fp-text))]">
                 {unlockedBab}
               </p>
-              <p className="text-[9px] text-[#817A73]">TERBUKA</p>
+              <p className="text-[9px] text-[rgb(var(--fp-dim))]">TERBUKA</p>
             </div>
-            <div className="rounded-xl bg-black/20 border border-white/[0.05] p-3 text-center">
-              <p className="text-lg font-black text-[#EAE6DD]">
+            <div className="rounded-xl bg-[rgb(var(--fp-inset)/0.2)] border border-[rgb(var(--fp-line)/0.05)] p-3 text-center">
+              <p className="text-lg font-black text-[rgb(var(--fp-text))]">
                 {50 - completedBab}
               </p>
-              <p className="text-[9px] text-[#817A73]">TERSISA</p>
+              <p className="text-[9px] text-[rgb(var(--fp-dim))]">TERSISA</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* COLLECTION */}
-      <section className="relative overflow-hidden rounded-3xl border border-[#B8860B]/25 bg-gradient-to-r from-[#211C18] to-[#171719] p-5 md:p-6">
-        <div className="absolute right-5 top-1 text-8xl font-serif text-[#B8860B]/[0.07] pointer-events-none">
+      <section className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold)/0.25)] bg-gradient-to-r from-[rgb(var(--fp-card-raised))] to-[rgb(var(--fp-card-deep))] p-5 md:p-6">
+        <div className="absolute right-5 top-1 text-8xl font-serif text-[rgb(var(--fp-gold)/0.07)] pointer-events-none">
           宝
         </div>
 
         <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <p className="text-[9px] font-black tracking-[0.25em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.25em] text-[rgb(var(--fp-gold))]">
               KOLEKSI • 宝物
             </p>
-            <h3 className="text-lg font-black text-[#EAE6DD] mt-1">
+            <h3 className="text-lg font-black text-[rgb(var(--fp-text))] mt-1">
               Perlengkapan & Koleksi
             </h3>
-            <p className="text-xs text-[#A3A099] mt-1">
+            <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
               Lencana, bingkai, dan berbagai koleksi karakter.
             </p>
           </div>
 
           <span
             aria-label="Fitur koleksi belum tersedia"
-            className="inline-flex items-center justify-center rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-4 py-3 text-[10px] font-semibold tracking-wider text-[var(--fude-text)] shadow-sm"
+            className="inline-flex items-center justify-center rounded-xl border border-[rgb(var(--fp-gold-dark)/0.55)] bg-[rgb(var(--fp-card-raised))] px-4 py-3 text-[10px] font-semibold tracking-wider text-[rgb(var(--fp-text))] shadow-sm"
           >
             BELUM TERSEDIA
           </span>
@@ -769,10 +777,10 @@ export default function Profil() {
       </section>
 
       {/* ACCOUNT */}
-      <section className="rounded-2xl border border-white/[0.07] bg-[#191918] p-4">
+      <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.07)] bg-[rgb(var(--fp-card))] p-4">
         <div className="flex items-center gap-2 mb-3">
-          <Target size={16} className="text-[#B8860B]" />
-          <p className="text-[10px] font-bold tracking-[0.2em] text-[#A3A099]">
+          <Target size={16} className="text-[rgb(var(--fp-gold))]" />
+          <p className="text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-muted))]">
             AKUN PEMAIN
           </p>
         </div>
@@ -793,16 +801,16 @@ export default function Profil() {
             aria-modal="true"
             aria-labelledby="edit-profile-title"
             onClick={(event) => event.stopPropagation()}
-            className="w-full max-w-md max-h-[90dvh] overflow-y-auto rounded-3xl border border-[#79602F]/45 bg-[#191817]/95 p-5 md:p-6 shadow-[0_24px_90px_rgba(0,0,0,0.65)]"
+            className="w-full max-w-md max-h-[90dvh] overflow-y-auto rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card)/0.95)] p-5 md:p-6 shadow-[0_24px_90px_rgba(0,0,0,0.65)]"
           >
             <div className="flex items-center justify-between mb-5">
               <div>
-                <p className="text-[9px] font-bold tracking-[0.25em] text-[#B8860B]">
+                <p className="text-[9px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
                   KUSTOMISASI KARAKTER
                 </p>
                 <h3
                   id="edit-profile-title"
-                  className="text-xl font-black text-[#EAE6DD] mt-1"
+                  className="text-xl font-black text-[rgb(var(--fp-text))] mt-1"
                 >
                   人物設定 • Pengaturan Profil
                 </h3>
@@ -815,7 +823,7 @@ export default function Profil() {
                   setIsEditing(false);
                 }}
                 aria-label="Tutup"
-                className="p-2 rounded-full bg-[#33312E] text-[#A3A099] hover:text-white"
+                className="p-2 rounded-full bg-[rgb(var(--fp-btn))] text-[rgb(var(--fp-muted))] hover:text-[rgb(var(--fp-text))]"
               >
                 <X size={18} />
               </button>
@@ -829,10 +837,10 @@ export default function Profil() {
               onChoosePhoto={() => fileInputRef.current?.click()}
             />
 
-            <div className="border-t border-[#6F5A35]/30 pt-5 mt-5">
+            <div className="border-t border-[rgb(var(--fp-gold-dark)/0.3)] pt-5 mt-5">
               <label
                 htmlFor="profile-name"
-                className="block text-[10px] font-black tracking-[0.15em] text-[#B8860B] mb-2"
+                className="block text-[10px] font-black tracking-[0.15em] text-[rgb(var(--fp-gold))] mb-2"
               >
                 NAMA PEMAIN • 名前
               </label>
@@ -853,10 +861,10 @@ export default function Profil() {
                 }}
                 maxLength={24}
                 placeholder="Masukkan nama"
-                className="w-full bg-[#121110] border border-[#514638] rounded-xl px-4 py-3 text-[#EAE6DD] outline-none focus:border-[#B8860B] transition-colors"
+                className="w-full bg-[rgb(var(--fp-bg))] border border-[rgb(var(--fp-input-border))] rounded-xl px-4 py-3 text-[rgb(var(--fp-text))] outline-none focus:border-[rgb(var(--fp-gold))] transition-colors"
               />
 
-              <div className="flex justify-between text-[10px] text-[#817A73] mt-2">
+              <div className="flex justify-between text-[10px] text-[rgb(var(--fp-dim))] mt-2">
                 <span>Maksimal 24 karakter</span>
                 <span>{draftName.length}/24</span>
               </div>
@@ -878,7 +886,7 @@ export default function Profil() {
                   setIsEditing(false);
                 }}
                 disabled={photoLoading}
-                className="flex-1 py-3 rounded-xl border border-white/10 bg-[#33312E] text-[#EAE6DD] font-bold text-xs hover:bg-[#44413D] disabled:opacity-50"
+                className="flex-1 py-3 rounded-xl border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-btn))] text-[rgb(var(--fp-text))] font-bold text-xs hover:bg-[rgb(var(--fp-btn-hover))] disabled:opacity-50"
               >
                 BATAL
               </button>
@@ -887,7 +895,7 @@ export default function Profil() {
                 type="button"
                 onClick={() => void saveProfile()}
                 disabled={photoLoading}
-                className="flex-1 py-3 rounded-xl border border-[#D9B66D]/30 bg-gradient-to-r from-[#92272C] to-[#C93438] text-white font-black text-xs tracking-wider hover:brightness-110 flex items-center justify-center gap-2 disabled:opacity-50"
+                className="flex-1 py-3 rounded-xl border border-[rgb(var(--fp-gold-bright)/0.3)] bg-gradient-to-r from-[rgb(var(--fp-accent-deep))] to-[rgb(var(--fp-accent))] text-[rgb(var(--fp-on-accent))] font-black text-xs tracking-wider hover:brightness-110 flex items-center justify-center gap-2 disabled:opacity-50"
               >
                 <Save size={15} />
                 {photoLoading ? "MENYIMPAN..." : "SIMPAN"}
