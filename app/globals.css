@@ -706,19 +706,19 @@ html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#090B0E]/"] 
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#C93438]"],
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#E0443F]"],
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#92272C]"] {
-  --tw-gradient-from:var(--fude-primary-strong) var(--tw-gradient-from-position)!important;
+  --tw-gradient-from: var(--fude-primary-strong) !important;
 }
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#B8860B]"],
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#D6AD4F]"],
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#D4A017]"],
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#9A6F08]"] {
-  --tw-gradient-to:var(--fude-secondary) var(--tw-gradient-to-position)!important;
+  --tw-gradient-to: var(--fude-secondary) !important;
 }
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#B02A2E]"] {
-  --tw-gradient-to:var(--fude-primary) var(--tw-gradient-to-position)!important;
+  --tw-gradient-to: var(--fude-primary) !important;
 }
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="via-[#C93438]"] {
-  --tw-gradient-via:var(--fude-primary) var(--tw-gradient-via-position)!important;
+  --tw-gradient-via: var(--fude-primary) !important;
 }
 /* Older dark neutral card gradients use the selected panel shades. */
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#252019]"],
@@ -726,10 +726,10 @@ html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#271B1B]"]
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#222127]"],
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#242019]"],
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="from-[#20232A]"] {
-  --tw-gradient-from:var(--fude-surface-card) var(--tw-gradient-from-position)!important;
+  --tw-gradient-from: var(--fude-surface-card) !important;
 }
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="to-[#171615]"] {
-  --tw-gradient-to:var(--fude-surface-deep) var(--tw-gradient-to-position)!important;
+  --tw-gradient-to: var(--fude-surface-deep) !important;
 }
 
 /* The admin dashboard's navy cards become part of the selected palette. */
@@ -1047,7 +1047,7 @@ html[data-fude-theme="akari"] [class*="from-[#20232A]"],
 html[data-fude-theme="akari"] [class*="from-[#302319]"],
 html[data-fude-theme="akari"] [class*="from-[#392B4D]"],
 html[data-fude-theme="akari"] [class*="from-[#1B1917]"] {
-  --tw-gradient-from: rgba(255,249,243,.68) var(--tw-gradient-from-position) !important;
+  --tw-gradient-from: rgba(255,249,243,.68) !important;
 }
 html[data-fude-theme="akari"] [class*="via-[#121110]"],
 html[data-fude-theme="akari"] [class*="via-[#171615]"],
@@ -1056,13 +1056,13 @@ html[data-fude-theme="akari"] [class*="via-[#1A1918]"],
 html[data-fude-theme="akari"] [class*="via-[#171312]"],
 html[data-fude-theme="akari"] [class*="via-[#1B1917]"],
 html[data-fude-theme="akari"] [class*="via-[#20232A]"] {
-  --tw-gradient-via: rgba(255,249,243,.84) var(--tw-gradient-via-position) !important;
+  --tw-gradient-via: rgba(255,249,243,.84) !important;
 }
 html[data-fude-theme="akari"] [class*="to-[#121110]"],
 html[data-fude-theme="akari"] [class*="to-[#171615]"],
 html[data-fude-theme="akari"] [class*="to-[#171411]"],
 html[data-fude-theme="akari"] [class*="to-[#1E1D1B]"] {
-  --tw-gradient-to: rgba(255,249,243,.96) var(--tw-gradient-to-position) !important;
+  --tw-gradient-to: rgba(255,249,243,.96) !important;
 }
 
 /* Core typography: warm charcoal for body copy, themed hues for accents. */
@@ -1201,19 +1201,19 @@ html[data-fude-theme="akari"] [class*="bg-[#D6AD4F]/"] {
 html[data-fude-theme="akari"] [class*="from-[#C93438]"],
 html[data-fude-theme="akari"] [class*="from-[#E0443F]"],
 html[data-fude-theme="akari"] [class*="from-[#92272C]"] {
-  --tw-gradient-from: var(--fude-primary-strong) var(--tw-gradient-from-position) !important;
+  --tw-gradient-from: var(--fude-primary-strong) !important;
 }
 html[data-fude-theme="akari"] [class*="via-[#C93438]"] {
-  --tw-gradient-via: var(--fude-primary) var(--tw-gradient-via-position) !important;
+  --tw-gradient-via: var(--fude-primary) !important;
 }
 html[data-fude-theme="akari"] [class*="to-[#B8860B]"],
 html[data-fude-theme="akari"] [class*="to-[#D6AD4F]"],
 html[data-fude-theme="akari"] [class*="to-[#D4A017]"],
 html[data-fude-theme="akari"] [class*="to-[#9A6F08]"] {
-  --tw-gradient-to: var(--fude-secondary) var(--tw-gradient-to-position) !important;
+  --tw-gradient-to: var(--fude-secondary) !important;
 }
 html[data-fude-theme="akari"] [class*="to-[#B02A2E]"] {
-  --tw-gradient-to: var(--fude-primary) var(--tw-gradient-to-position) !important;
+  --tw-gradient-to: var(--fude-primary) !important;
 }
 
 /* Borders use warm neutrals, while colored states retain their identity. */
@@ -1610,13 +1610,13 @@ html[data-fude-theme="akari"] .irodori-learning [class*="border-white/"] {
   border-color: var(--fude-border) !important;
 }
 html[data-fude-theme="akari"] .irodori-learning [class*="from-[#302319]"] {
-  --tw-gradient-from: #FFF9F3 var(--tw-gradient-from-position) !important;
+  --tw-gradient-from: #FFF9F3 !important;
 }
 html[data-fude-theme="akari"] .irodori-learning [class*="via-[#1B1917]"] {
-  --tw-gradient-via: #F3E6DB var(--tw-gradient-via-position) !important;
+  --tw-gradient-via: #F3E6DB !important;
 }
 html[data-fude-theme="akari"] .irodori-learning [class*="to-[#171615]"] {
-  --tw-gradient-to: #EFE2D7 var(--tw-gradient-to-position) !important;
+  --tw-gradient-to: #EFE2D7 !important;
 }
 html[data-fude-theme="akari"] .irodori-learning .irodori-romaji {
   color: #765B42 !important;
@@ -1712,7 +1712,7 @@ html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#202720]"] {
   background-color: var(--fude-pine-soft) !important;
 }
 html[data-fude-theme="akari"] .irodori-learning [class*="to-[#191817]"] {
-  --tw-gradient-to: rgba(255,250,245,.97) var(--tw-gradient-to-position) !important;
+  --tw-gradient-to: rgba(255,250,245,.97) !important;
 }
 html[data-fude-theme="akari"] .irodori-learning button:disabled {
   opacity: 1 !important;
@@ -2079,4 +2079,60 @@ html[data-fude-theme] *::-webkit-scrollbar {
   .fude-custom-scrollbar-thumb {
     transition: none;
   }
+}
+
+/* ============================================================
+   Akari · Irodori: keluarga kartu cokelat (border #A36D3D)
+   Kartu Pola Kalimat, kotak isi materi, chip kategori dan tile statistik
+   dulunya tetap gelap di tema terang. Sekarang pakai kertas ivory / sun-soft.
+   ============================================================ */
+
+/* Jaring pengaman: kartu baru dengan border cokelat ini otomatis jadi kertas. */
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#A36D3D]"] {
+  border-color: color-mix(in srgb, var(--fude-secondary) 36%, transparent) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#A36D3D]"]:not([class*="bg-[#C93438]"]):not([class*="text-white"]) {
+  background-color: rgba(247,238,220,.90) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#A36D3D]"][class*="bg-gradient-to-"] {
+  --tw-gradient-from: rgba(247,238,220,.94) !important;
+  --tw-gradient-via: rgba(255,249,243,.92) !important;
+  --tw-gradient-to: rgba(255,249,243,.96) !important;
+}
+
+/* Gradasi spesifik kartu hero materi / Pola Kalimat. */
+html[data-fude-theme="akari"] .irodori-learning [class*="from-[#3B2C21]"] { --tw-gradient-from: rgba(247,238,220,.94) !important; }
+html[data-fude-theme="akari"] .irodori-learning [class*="via-[#1B1A18]"] { --tw-gradient-via: rgba(255,249,243,.92) !important; }
+html[data-fude-theme="akari"] .irodori-learning [class*="shadow-[0_18px_60px_rgba(0,0,0"] {
+  box-shadow: 0 14px 38px rgba(86,56,38,.14) !important;
+}
+
+/* Kotak di dalam kartu: ivory, bukan cokelat tua. */
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#211B16]"] {
+  background-color: rgba(255,250,245,.98) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#30251D]/"] {
+  background-color: rgba(255,250,245,.80) !important;
+}
+
+/* Chip kategori: ungu -> sakura, hijau-teal -> pine, cokelat -> sun. */
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#3B2B4A]"] {
+  background-color: var(--fude-sakura-soft) !important;
+  color: var(--fude-sakura-text) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fude-sakura) 24%, transparent);
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#26413B]"] {
+  background-color: var(--fude-pine-soft) !important;
+  color: var(--fude-pine-text) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fude-pine) 24%, transparent);
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#493722]"] {
+  background-color: var(--fude-sun-soft) !important;
+  color: var(--fude-secondary-text) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fude-secondary) 26%, transparent);
+}
+/* Tile statistik (bg-[#493722]/40) cukup tint emas tipis di atas kartu. */
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#493722]/"] {
+  background-color: rgba(154,107,46,.10) !important;
+  box-shadow: none;
 }
