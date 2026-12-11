@@ -236,7 +236,7 @@ export default function ThemeSwitcher() {
             aria-controls="fude-theme-options-desktop"
             tabIndex={isDockOpen ? 0 : -1}
             onMouseEnter={() => setIsThemeOpen(true)}
-            onClick={toggleThemeMenu}
+            onClick={() => setIsThemeOpen(true)}
             className={
               "flex h-11 w-11 items-center justify-center rounded-xl transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] " +
               (isThemeOpen
