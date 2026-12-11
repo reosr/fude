@@ -3,7 +3,7 @@
   "mode": "random_non_repeating",
   "scope": "manifest_item",
   "group_scope": "stories_and_irodori_by_speaker_and_role",
-  "updated_at": "2026-12-11T03:33:25+00:00",
+  "updated_at": "2026-12-11T16:26:52+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "teen_female": "teen_female_b"
@@ -5607,298 +5607,298 @@
       "default": "fude_default_female"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5ba2": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5ba2": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-06.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5ba2": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-01-07.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5ba2": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5ba2": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5ba2": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5ba2": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5ba2": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-06.mp3": {
-      "default": "fude_default_female"
+      "dlg_belanja-minimarket_5e97_54e1": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-06.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_hotel-akomodasi_304a_5ba2_69d8": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_53d7_4ed8": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_60a3_8005": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_53d7_4ed8": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_60a3_8005": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_53d7_4ed8": "adult_female_a"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-06.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_60a3_8005": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_60a3_8005": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_85ac_5264_5e2b": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_60a3_8005": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_85ac_5264_5e2b": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_60a3_8005": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_3042_306a_305f": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_901a_884c_4eba": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_3042_306a_305f": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_901a_884c_4eba": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_kesehatan-keadaan-darurat_3042_306a_305f": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30a2_30ad": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_59_61_6d_61_64_61": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30a2_30ad": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_59_61_6d_61_64_61": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30a2_30ad": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-06.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_59_61_6d_61_64_61": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-02-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30df_30ab": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-02-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30e6_30ad": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-02-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30df_30ab": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-02-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30e6_30ad": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-02-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30df_30ab": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30b1_30f3": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30a2_30ad": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30b1_30f3": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30a2_30ad": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30b1_30f3": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_4e0a_53f8": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_793e_54e1": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_4e0a_53f8": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_793e_54e1": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_4e0a_53f8": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_793e_54e1": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_4e0a_53f8": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_4e0a_53f8": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_793e_54e1": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_4e0a_53f8": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_793e_54e1": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_540c_50da": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_793e_54e1": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_pekerjaan-kantor_540c_50da": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5ba2": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5ba2": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-06.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5ba2": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5ba2": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5ba2": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-06.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5ba2": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5ba2": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5ba2": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5e97_54e1": "adult_female_b"
     },
     "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-06.mp3": {
-      "default": "fude_default_female"
+      "dlg_restoran-makanan_5ba2": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-01-01.mp3": {
       "speaker_yui": "teen_female_a"
@@ -5952,139 +5952,139 @@
       "speaker_ana": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5b66_751f": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5148_751f": "adult_female_c"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5b66_751f": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5148_751f": "adult_female_c"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5b66_751f": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-02-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5b66_751f": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-02-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5148_751f": "adult_female_c"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-02-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5b66_751f": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-02-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5148_751f": "adult_female_c"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-02-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_sekolah-pendidikan_5b66_751f": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30df_30ab": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30b1_30f3": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30df_30ab": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30b1_30f3": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_30df_30ab": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-01-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_4f50_85e4": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-01-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_96a3_4eba": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-01-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_person_4f50_85e4": "teen_female_a"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-01-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_96a3_4eba": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-02-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba": "teen_male_a"
     },
     "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005": "teen_female_b"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_99c5_54e1": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_5ba2": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_99c5_54e1": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_5ba2": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_99c5_54e1": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-06.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_5ba2": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-02-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_5ba2": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-02-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_99c5_54e1": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-02-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_5ba2": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-02-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_99c5_54e1": "teen_female_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-02-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_5ba2": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-01.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_5ba2": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-02.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_904b_8ee2_624b": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-03.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_5ba2": "teen_male_c"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-04.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_904b_8ee2_624b": "teen_male_b"
     },
     "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-05.mp3": {
-      "default": "fude_default_female"
+      "dlg_transportasi-perjalanan_5ba2": "teen_male_c"
     },
     "practical-phrases:audio/praktis/belanja-minimarket-phrase-01-01.mp3": {
       "default": "fude_default_female"

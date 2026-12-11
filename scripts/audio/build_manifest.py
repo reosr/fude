@@ -48,6 +48,7 @@ class ManifestBuilder:
         self.by_output: dict[str, dict[str, Any]] = {}
         self.warnings: list[str] = []
         self.category_counts: Counter[str] = Counter()
+        self.allowed_voice_roles: set[str] = set(ROLE_NAMES)
 
     def warn(self, message: str) -> None:
         self.warnings.append(message)
@@ -91,7 +92,7 @@ class ManifestBuilder:
             "text": clean_text if clean_text else None,
             "segments": clean_segments or None,
             "speaker": speaker,
-            "voice_role": voice_role if voice_role in ROLE_NAMES else DEFAULT_ROLE,
+            "voice_role": voice_role if voice_role in self.allowed_voice_roles else DEFAULT_ROLE,
             "voice_role_source": voice_role_source,
             "language": "ja",
         }
@@ -426,6 +427,12 @@ def add_practical(builder: ManifestBuilder) -> None:
     voice_config = read_json(voices_path) if voices_path.is_file() else {}
     name_bank = voice_config.get("name_bank", {})
     dialogue_voice_roles = voice_config.get("dialogue_voice_roles", {})
+    if isinstance(dialogue_voice_roles, dict):
+        builder.allowed_voice_roles.update(
+            str(role).strip()
+            for role in dialogue_voice_roles.values()
+            if isinstance(role, str) and role.strip()
+        )
 
     phrase_string = re.compile(
         r"""jp:\s*("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')""",
