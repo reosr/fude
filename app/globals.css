@@ -1359,7 +1359,7 @@ html[data-fude-theme="akari"] .fude-home-jlpt-overlay {
   html[data-fude-theme="akari"]::before { position: absolute; inset: 0 0 auto; height: 100vh; }
   html[data-fude-theme="akari"] .fude-home-hero { background: rgba(255,250,245,.54) !important; }
   html[data-fude-theme="akari"] .fude-home-hero-overlay {
-    background: linear-gradient(90deg,rgba(255,249,243,.48),rgba(255,249,243,.28)) !important;
+    background: linear-gradient(90deg,rgba(255,249,243,.86),rgba(255,249,243,.62)) !important;
   }
 }
 
