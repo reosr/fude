@@ -1007,11 +1007,11 @@ html[data-fude-theme="akari"] .fude-home-hero {
   box-shadow: 0 20px 54px rgba(92, 61, 43, 0.12) !important;
 }
 html[data-fude-theme="akari"] .fude-home-hero-image {
-  opacity: 0.38 !important;
-  filter: saturate(0.78) contrast(0.96);
+  opacity: 0.72 !important;
+  filter: saturate(1.02) contrast(1.02);
 }
 html[data-fude-theme="akari"] .fude-home-hero-overlay {
-  background: linear-gradient(90deg, rgba(250, 241, 230, 0.88) 0%, rgba(250, 241, 230, 0.62) 55%, rgba(250, 241, 230, 0.18) 100%) !important;
+  background: linear-gradient(90deg, rgba(250, 241, 230, 0.56) 0%, rgba(250, 241, 230, 0.28) 55%, rgba(250, 241, 230, 0.07) 100%) !important;
 }
 html[data-fude-theme="akari"] .fude-home-hero-title {
   color: #48372F !important;
@@ -1097,11 +1097,11 @@ html[data-fude-theme="akari"] .fude-home-quick-card {
   box-shadow: 0 10px 26px rgba(94, 63, 45, 0.08) !important;
 }
 html[data-fude-theme="akari"] .fude-home-quick-image {
-  opacity: 0.24 !important;
-  filter: saturate(0.75);
+  opacity: 0.68 !important;
+  filter: saturate(0.98) contrast(1.02);
 }
 html[data-fude-theme="akari"] .fude-home-quick-overlay {
-  background: linear-gradient(180deg, rgba(255, 250, 243, 0.12), rgba(247, 237, 225, 0.86)) !important;
+  background: linear-gradient(180deg, rgba(255, 250, 243, 0.02) 0%, rgba(247, 237, 225, 0.18) 52%, rgba(247, 237, 225, 0.48) 100%) !important;
 }
 html[data-fude-theme="akari"] .fude-home-quick-icon {
   background: rgba(255, 251, 245, 0.92) !important;
@@ -1126,7 +1126,7 @@ html[data-fude-theme="akari"] .fude-home-jlpt-overlay {
     background: rgba(255, 250, 243, 0.56) !important;
   }
   html[data-fude-theme="akari"] .fude-home-hero-overlay {
-    background: linear-gradient(90deg, rgba(250, 241, 230, 0.82), rgba(250, 241, 230, 0.42)) !important;
+    background: linear-gradient(90deg, rgba(250, 241, 230, 0.54), rgba(250, 241, 230, 0.22)) !important;
   }
   html[data-fude-theme="akari"] .fude-home-progress {
     padding: 1.1rem !important;
