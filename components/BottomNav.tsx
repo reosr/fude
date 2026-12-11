@@ -89,7 +89,7 @@ export default function BottomNav() {
       <div
         id="fude-mobile-navigation-dock"
         className={
-          "absolute left-0 top-0 z-[70] flex h-[252px] w-14 -translate-y-1/2 flex-col items-center justify-around rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-1 py-2 shadow-xl shadow-black/20 backdrop-blur-2xl transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
+          "absolute left-0 top-0 z-[70] flex h-[252px] w-14 -translate-y-1/2 flex-col items-center justify-around rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-1 py-2 shadow-xl shadow-black/20 backdrop-blur-2xl transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] touch-none overscroll-contain " +
           (isOpen
             ? "translate-x-0 opacity-100"
             : "pointer-events-none -translate-x-5 opacity-0")
@@ -150,7 +150,10 @@ export default function BottomNav() {
         aria-expanded={isOpen}
         aria-controls="fude-mobile-navigation-dock"
         onClick={toggleDock}
-        className="absolute left-0 top-0 z-[72] flex h-10 w-6 -translate-x-3 -translate-y-1/2 items-center justify-center rounded-r-xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)] text-[var(--fude-text-muted)] shadow-lg shadow-black/20 backdrop-blur-xl transition-[background-color,color,transform] duration-300 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+        className={
+          "absolute left-0 top-0 z-[72] flex h-10 w-6 -translate-y-1/2 items-center justify-center rounded-r-xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)] text-[var(--fude-text-muted)] shadow-lg shadow-black/20 backdrop-blur-xl transition-[background-color,color,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] touch-none hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] " +
+          (isOpen ? "translate-x-0" : "-translate-x-3")
+        }
       >
         {isOpen
           ? <ChevronLeft size={15} strokeWidth={2.3} />
