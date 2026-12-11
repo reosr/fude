@@ -242,7 +242,10 @@ useEffect(() => {
 
   const handleNext = useCallback(() => {
     if (isAdvancing || isRewinding || filteredDeck.length <= 1) return;
+
+    // Begin the next card on its front side with a fresh five-second phase.
     setIsFlipped(false);
+    setTimeLeft(TIMER_FRONT * 20);
     setSwipeDir("left");
     setIsAdvancing(true);
 
@@ -252,43 +255,35 @@ useEffect(() => {
     }, 400);
   }, [isAdvancing, isRewinding, filteredDeck.length, safeCurrentIndex]);
 
+  // Reset only when the active card/deck changes—not when a card flips.
   useEffect(() => {
-    const resetTimeout = window.setTimeout(() => {
-      setTimeLeft((isFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
-    }, 0);
+    setTimeLeft(TIMER_FRONT * 20);
+  }, [safeCurrentIndex, filteredDeck.length]);
 
-    return () => window.clearTimeout(resetTimeout);
-  }, [safeCurrentIndex, filteredDeck.length, isFlipped]);
-
+  // One continuous clock runs through both sides. It never stops at zero;
+  // the phase controller below immediately loads the next five-second phase.
   useEffect(() => {
     if (!isAutoPlay || isHovered || !isWindowFocused || filteredDeck.length === 0 || isModalOpen || isAdvancing) return;
 
-    let timer = 0;
-    timer = window.setInterval(() => {
-      setTimeLeft((prev) => {
-        if (prev <= 1) {
-          window.clearInterval(timer);
-          return 0;
-        }
-        return prev - 1;
-      });
+    const timer = window.setInterval(() => {
+      setTimeLeft((previous) => Math.max(0, previous - 1));
     }, 50);
 
     return () => window.clearInterval(timer);
-  }, [isAutoPlay, isHovered, isWindowFocused, filteredDeck.length, isModalOpen, isAdvancing, isFlipped]);
+  }, [isAutoPlay, isHovered, isWindowFocused, filteredDeck.length, isModalOpen, isAdvancing]);
 
   useEffect(() => {
     if (timeLeft !== 0 || !isAutoPlay || isHovered || !isWindowFocused || isModalOpen || isAdvancing) return;
 
-    const advanceTimeout = window.setTimeout(() => {
-      if (isFlipped) {
-        handleNext();
-      } else {
-        setIsFlipped(true);
-      }
-    }, 0);
+    if (!isFlipped) {
+      // Flip first, then reset the clock in the same state transition.
+      // This avoids a zero-delay timeout racing the phase-reset effect.
+      setIsFlipped(true);
+      setTimeLeft(TIMER_BACK * 20);
+      return;
+    }
 
-    return () => window.clearTimeout(advanceTimeout);
+    handleNext();
   }, [timeLeft, isAutoPlay, isHovered, isWindowFocused, isModalOpen, isAdvancing, isFlipped, handleNext]);
 
   if (!isLoaded) return null;
@@ -296,6 +291,9 @@ useEffect(() => {
   const handleBackToAllCards = () => {
     setCategoryFilter(null);
     setSourceFilter(getActiveVocabularyTrack());
+    setIsFlipped(false);
+    setTimeLeft(TIMER_FRONT * 20);
+    setCurrentIndex(0);
     window.history.replaceState(null, "", "/flashcard");
   };
 
@@ -374,6 +372,7 @@ useEffect(() => {
   const handlePrev = () => {
     if (isAdvancing || isRewinding || filteredDeck.length <= 1) return;
     setIsFlipped(false);
+    setTimeLeft(TIMER_FRONT * 20);
     setSwipeDir("right");
     setIsAdvancing(true);
 
@@ -469,6 +468,7 @@ useEffect(() => {
                 setActiveVocabularyTrack(tab.key);
                 setCurrentIndex(0);
                 setIsFlipped(false);
+                setTimeLeft(TIMER_FRONT * 20);
               }}
               className={`rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
                 sourceFilter === tab.key
@@ -495,6 +495,7 @@ useEffect(() => {
               setWordTypeFilter(filter.key);
               setCurrentIndex(0);
               setIsFlipped(false);
+              setTimeLeft(TIMER_FRONT * 20);
             }}
             className={`rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
               wordTypeFilter === filter.key
@@ -554,7 +555,12 @@ useEffect(() => {
                 
                 <div 
                   className={`absolute inset-0 w-full h-full [backface-visibility:hidden] fude-akari-photo-card bg-[#1E1D1B] border-2 border-[#33312E] rounded-3xl flex flex-col items-center justify-center shadow-2xl overflow-hidden ${isTop ? "cursor-pointer hover:border-[#C93438]/50" : "pointer-events-none"} ${(isTop && isFlipped) ? "pointer-events-none" : ""}`}
-                  onClick={() => { if (isTop) setIsFlipped(true); }}
+                  onClick={() => {
+                    if (isTop) {
+                      setIsFlipped(true);
+                      setTimeLeft(TIMER_BACK * 20);
+                    }
+                  }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
                     <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-40" />
@@ -582,7 +588,10 @@ useEffect(() => {
                 <div 
                   className={`absolute inset-0 w-full h-full [backface-visibility:hidden] [transform:rotateY(180deg)] fude-akari-photo-card bg-[#1A1918] border-2 border-[#C93438] rounded-3xl flex flex-col items-center justify-center p-3 sm:p-5 md:p-6 shadow-2xl overflow-hidden ${isTop ? "cursor-pointer" : "pointer-events-none"} ${(isTop && isFlipped) ? "" : "pointer-events-none"}`}
                   onClick={(e) => {
-                    if (isTop && !(e.target as HTMLElement).closest("[data-no-flip]")) setIsFlipped(false);
+                    if (isTop && !(e.target as HTMLElement).closest("[data-no-flip]")) {
+                      setIsFlipped(false);
+                      setTimeLeft(TIMER_FRONT * 20);
+                    }
                   }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
@@ -669,7 +678,11 @@ useEffect(() => {
           </button>
 
           <button
-            onClick={() => setIsFlipped(!isFlipped)}
+            onClick={() => {
+              const nextIsFlipped = !isFlipped;
+              setIsFlipped(nextIsFlipped);
+              setTimeLeft((nextIsFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
+            }}
             aria-label="Balik kartu"
             className="w-14 h-14 rounded-full bg-gradient-to-br from-[#E0443F] to-[#B02A2E] text-white flex items-center justify-center touch-manipulation ring-4 ring-[#C93438]/15 shadow-[0_10px_28px_-6px_rgba(201,52,56,0.75)] transition-all duration-200 hover:brightness-110 active:scale-90"
           >
