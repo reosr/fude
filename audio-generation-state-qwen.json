@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T03:31:07+00:00",
+  "updated_at": "2026-12-11T03:33:44+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -76176,7 +76176,7 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/DVD（ディーブイディー）.mp3": {
-      "fingerprint": "9ff73e6bc7ca1ec802702ece65dad0c9019984cdc568bb36ff3b9afa6ee0d7e1",
+      "fingerprint": "55d8651d4532e34ef78ae112f346bbd1d77b70ed01bff5f43caa3f64b012970e",
       "output": "audio/vocab/DVD（ディーブイディー）.mp3",
       "voice_by_role": {
         "default": "fude_default_female"
@@ -76208,11 +76208,11 @@
           "voice_role": "default"
         }
       ],
-      "generated_at": "2026-12-10T17:48:36+00:00",
+      "generated_at": "2026-12-11T03:33:34+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/あ、いけない。.mp3": {
-      "fingerprint": "ebad1baaea08494c5f649af6dc171513626f1aab426e8fdfebfcbe348b4f1380",
+      "fingerprint": "583e247a834c4b17237bb82cb584fa7d9a67f62e2472b51586377490f02bf1a4",
       "output": "audio/vocab/あ、いけない。.mp3",
       "voice_by_role": {
         "default": "fude_default_female"
@@ -76244,11 +76244,11 @@
           "voice_role": "default"
         }
       ],
-      "generated_at": "2026-12-10T17:48:41+00:00",
+      "generated_at": "2026-12-11T03:33:39+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/あいさつ.mp3": {
-      "fingerprint": "9707ae17106170f0d29984dc1d90904e7a81a6c51a0dbc3f7faf946be9628179",
+      "fingerprint": "410c4da423968b2d3a09e0ffa34083cdab9978d09849384942d74cff019e55bb",
       "output": "audio/vocab/あいさつ.mp3",
       "voice_by_role": {
         "default": "fude_default_female"
@@ -76280,7 +76280,7 @@
           "voice_role": "default"
         }
       ],
-      "generated_at": "2026-12-10T17:48:46+00:00",
+      "generated_at": "2026-12-11T03:33:44+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/あいて.mp3": {

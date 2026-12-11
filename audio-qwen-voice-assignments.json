@@ -3,7 +3,7 @@
   "mode": "random_non_repeating",
   "scope": "manifest_item",
   "group_scope": "stories_and_irodori_by_speaker_and_role",
-  "updated_at": "2026-12-10T17:48:15+00:00",
+  "updated_at": "2026-12-11T03:33:25+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "teen_female": "teen_female_b"
