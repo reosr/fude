@@ -884,12 +884,9 @@ html[data-fude-theme="akari"] {
 }
 
 html[data-fude-theme="akari"] {
-  background-color: var(--fude-page-bg);
-  background-image: url("/images/themes/akari-landscape.png");
-  background-position: center top;
-  background-size: cover;
-  background-attachment: fixed;
-  background-repeat: no-repeat;
+  /* Use one direct image layer; no tint, gradient, or background blend. */
+  background: url("/images/themes/akari-landscape.png") center top / cover no-repeat fixed !important;
+  background-blend-mode: normal !important;
 }
 
 html[data-fude-theme="akari"] body {
