@@ -512,7 +512,7 @@ useEffect(() => {
         <span>ANTRIAN {safeCurrentIndex + 1} DARI {filteredDeck.length} KARTU</span>
         <span className="text-[#C93438]">{Math.round(((safeCurrentIndex + 1) / filteredDeck.length) * 100)}%</span>
       </div>
-      <p className="w-full max-w-md text-right text-[10px] font-semibold text-[#8F8980] -mt-1 relative z-20">
+      <p className="w-full max-w-md text-left text-xs font-medium text-[#A3A099] -mt-1 relative z-20">
         {filteredDeck.length} belum hafal dari {sourceDeck.length} kosakata di jalur ini. Kartu yang sudah ditandai hafal tidak masuk antrean.
       </p>
 
