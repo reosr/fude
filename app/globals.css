@@ -873,24 +873,20 @@ html[data-fude-theme="akari"] {
   --fude-hero-start: #F9E8DD;
   --fude-pattern: rgba(184,92,112,.09);
 }
+/* Paint Akari's wallpaper on the root canvas itself. This also lets a
+   transparent native scrollbar gutter reveal the wallpaper instead of the
+   plain html background color. Fixed attachment keeps the scene stationary. */
 html[data-fude-theme="akari"] {
   position: relative;
   isolation: isolate;
   background-color: var(--fude-page-bg);
-}
-html[data-fude-theme="akari"]::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
   background-image:
     linear-gradient(rgba(255,246,238,.15), rgba(255,246,238,.15)),
     url("/images/themes/akari-landscape.png");
   background-position: center top;
   background-size: cover;
   background-repeat: no-repeat;
-  filter: saturate(1.08) contrast(1.04) brightness(1);
+  background-attachment: fixed;
 }
 html[data-fude-theme="akari"] body {
   background: transparent !important;
