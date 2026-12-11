@@ -660,44 +660,44 @@ html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#171615]"] {
 }
 
 /* Main and secondary copy follow the selected palette. */
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#C93438]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#E0443F]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#F06A6E]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#B02A2E]"] {
-  color:var(--fude-primary)!important;
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#C93438]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#E0443F]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#F06A6E]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#B02A2E]"] {
+  color:var(--fude-primary-text, var(--fude-primary))!important;
 }
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#B8860B]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D9B66D]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D0A74F]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D6AD4F]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#E2BC62]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#E7D2A1]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D4A017]"] {
-  color:var(--fude-secondary)!important;
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#B8860B]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#D9B66D]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#D0A74F]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#D6AD4F]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#E2BC62]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#E7D2A1]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#D4A017]"] {
+  color:var(--fude-secondary-text, var(--fude-secondary))!important;
 }
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#EAE6DD]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#F1EBDD]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#F4E9DE]"] {
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#EAE6DD]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#F1EBDD]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#F4E9DE]"] {
   color:var(--fude-text)!important;
 }
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#A3A099]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#A9A398]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#C7C1B5]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#C7C1B7]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#CFC8BC]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#D8D2C7]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#C9C2B5]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#BDB8AE]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#B1BECE]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#94A3B8]"] {
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#A3A099]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#A9A398]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#C7C1B5]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#C7C1B7]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#CFC8BC]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#D8D2C7]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#C9C2B5]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#BDB8AE]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#B1BECE]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#94A3B8]"] {
   color:var(--fude-text-muted)!important;
 }
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#817A73]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#625E58]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#6B6250]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#746F65]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#777067]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#8F8B84]"] {
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#817A73]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#625E58]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#6B6250]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#746F65]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#777067]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#8F8B84]"] {
   color:var(--fude-text-subtle)!important;
 }
 
@@ -765,9 +765,9 @@ html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#151D2A]"] {
 html[data-fude-theme]:not([data-fude-theme="default"]) [class*="bg-[#1B293B]"] {
   background-color:var(--fude-surface-raised)!important;
 }
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#67D5E8]"],
-html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#7DD3FC]"] {
-  color:var(--fude-primary)!important;
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#67D5E8]"],
+html[data-fude-theme]:not([data-fude-theme="default"]) [class~="text-[#7DD3FC]"] {
+  color:var(--fude-primary-text, var(--fude-primary))!important;
 }
 
 
@@ -864,7 +864,9 @@ html[data-fude-theme="akari"] {
   --fude-text: #4A382E;
   --fude-primary: #B76B5A;
   --fude-primary-strong: #985342;
+  --fude-primary-text: #8F4F42;
   --fude-secondary: #A77B4F;
+  --fude-secondary-text: #835B3B;
   --fude-gradient-start: #985342;
   --fude-gradient-mid: #B76B5A;
   --fude-gradient-end: #D4B07C;
@@ -879,7 +881,7 @@ html[data-fude-theme="akari"] {
   --fude-surface-raised: rgba(239, 222, 199, 0.94);
   --fude-border: rgba(121, 82, 57, 0.26);
   --fude-text-muted: #705A4B;
-  --fude-text-subtle: #8C7462;
+  --fude-text-subtle: #775B49;
   --fude-pattern: rgba(167, 123, 79, 0.14);
 }
 
@@ -1015,7 +1017,7 @@ html[data-fude-theme="akari"] .fude-home-hero-overlay {
 }
 html[data-fude-theme="akari"] .fude-home-hero-title {
   color: #48372F !important;
-  text-shadow: 0 1px 12px rgba(255, 250, 243, 0.42);
+  text-shadow: none !important;
 }
 html[data-fude-theme="akari"] .fude-home-hero-subtitle {
   color: #766256 !important;
@@ -1189,29 +1191,41 @@ html[data-fude-theme="akari"] [class*="to-[#171411]"] {
 }
 
 /* Unify legacy red, gold, purple, blue, and green decorative accents. */
-html[data-fude-theme="akari"] [class*="text-[#C93438]"],
-html[data-fude-theme="akari"] [class*="text-[#E0443F]"],
-html[data-fude-theme="akari"] [class*="text-[#F06A6E]"],
-html[data-fude-theme="akari"] [class*="text-[#B02A2E]"] {
-  color: var(--fude-primary) !important;
+html[data-fude-theme="akari"] [class~="text-[#C93438]"],
+html[data-fude-theme="akari"] [class~="text-[#E0443F]"],
+html[data-fude-theme="akari"] [class~="text-[#F06A6E]"],
+html[data-fude-theme="akari"] [class~="text-[#B02A2E]"] {
+  color: var(--fude-primary-text) !important;
 }
-html[data-fude-theme="akari"] [class*="text-[#B8860B]"],
-html[data-fude-theme="akari"] [class*="text-[#D9B66D]"],
-html[data-fude-theme="akari"] [class*="text-[#D6AD4F]"],
-html[data-fude-theme="akari"] [class*="text-[#D9AD42]"],
-html[data-fude-theme="akari"] [class*="text-[#E7D2A1]"],
-html[data-fude-theme="akari"] [class*="text-[#F4DFA7]"],
-html[data-fude-theme="akari"] [class*="text-[#D4A017]"],
-html[data-fude-theme="akari"] [class*="text-[#F0D38A]"],
-html[data-fude-theme="akari"] [class*="text-[#C8A9EA]"],
-html[data-fude-theme="akari"] [class*="text-[#D6C9E6]"],
-html[data-fude-theme="akari"] [class*="text-[#D6C2EC]"],
-html[data-fude-theme="akari"] [class*="text-[#B79ADE]"],
-html[data-fude-theme="akari"] [class*="text-[#D9C2F4]"],
-html[data-fude-theme="akari"] [class*="text-[#F5ECFF]"],
-html[data-fude-theme="akari"] [class*="text-[#8FB8E8]"],
-html[data-fude-theme="akari"] [class*="text-[#8ED8B4]"] {
-  color: var(--fude-secondary) !important;
+html[data-fude-theme="akari"] [class~="text-[#B8860B]"],
+html[data-fude-theme="akari"] [class~="text-[#D9B66D]"],
+html[data-fude-theme="akari"] [class~="text-[#D6AD4F]"],
+html[data-fude-theme="akari"] [class~="text-[#D9AD42]"],
+html[data-fude-theme="akari"] [class~="text-[#E7D2A1]"],
+html[data-fude-theme="akari"] [class~="text-[#F4DFA7]"],
+html[data-fude-theme="akari"] [class~="text-[#D4A017]"],
+html[data-fude-theme="akari"] [class~="text-[#F0D38A]"],
+html[data-fude-theme="akari"] [class~="text-[#C8A9EA]"],
+html[data-fude-theme="akari"] [class~="text-[#D6C9E6]"],
+html[data-fude-theme="akari"] [class~="text-[#D6C2EC]"],
+html[data-fude-theme="akari"] [class~="text-[#B79ADE]"],
+html[data-fude-theme="akari"] [class~="text-[#D9C2F4]"],
+html[data-fude-theme="akari"] [class~="text-[#F5ECFF]"] {
+  color: var(--fude-secondary-text) !important;
+}
+/* Keep category/status hints distinct but muted within the warm palette. */
+html[data-fude-theme="akari"] [class~="text-[#8FB8E8]"] {
+  color: #6D7771 !important;
+}
+html[data-fude-theme="akari"] [class~="text-[#8ED8B4]"] {
+  color: #687A55 !important;
+}
+/* Opacity variants must stay translucent rather than becoming full-strength text. */
+html[data-fude-theme="akari"] [class~="text-[#B8860B]/10"] {
+  color: color-mix(in srgb, var(--fude-secondary-text) 10%, transparent) !important;
+}
+html[data-fude-theme="akari"] [class~="text-[#C93438]/10"] {
+  color: color-mix(in srgb, var(--fude-primary-text) 10%, transparent) !important;
 }
 html[data-fude-theme="akari"] [class~="bg-[#C93438]"],
 html[data-fude-theme="akari"] [class~="bg-[#E0443F]"],
