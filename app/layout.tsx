@@ -32,6 +32,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: "#121110",
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
@@ -67,17 +68,17 @@ export default function RootLayout({
 
             {/* KONTEN UTAMA */}
             <div className="relative z-10 md:flex md:min-h-screen">
-              {/* BUNGKUS SIDEBAR DENGAN SUSPENSE */}
-              <Suspense fallback={<div className="hidden md:block w-64 bg-[#1A1918]" />}>
+              {/* PROFIL MOBILE + NOTIFIKASI EXP (sidebar desktop sudah pindah ke dock) */}
+              <Suspense fallback={null}>
                 <Sidebar />
               </Suspense>
 
-              <main className="fude-main-content flex-1 pb-20 md:pb-0 md:pl-64">
+              <main className="fude-main-content flex-1 pb-20 md:pb-28">
                 <div className="max-w-6xl mx-auto px-4 pt-28 pb-4 md:p-8">{children}</div>
               </main>
 
-              {/* BUNGKUS BOTTOMNAV DENGAN SUSPENSE */}
-              <Suspense fallback={<div className="md:hidden h-16 bg-[#1A1918]" />}>
+              {/* DOCK NAVIGASI (HP + DESKTOP) */}
+              <Suspense fallback={null}>
                 <BottomNav />
               </Suspense>
             </div>
