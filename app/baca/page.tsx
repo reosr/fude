@@ -220,19 +220,19 @@ setSelectedStory(story);
       <div className="sticky top-0 z-50 -mx-4 mb-2 px-4 py-2 lg:mx-0 lg:px-0 lg:py-3 pointer-events-none">
         <div className="flex w-full items-center justify-between gap-3 rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 px-3 py-2 shadow-[0_10px_28px_rgba(0,0,0,0.32)] backdrop-blur-xl lg:rounded-none lg:border-0 lg:bg-transparent lg:px-0 lg:py-0 lg:shadow-none lg:backdrop-blur-none xl:-ml-[clamp(0px,calc((100vw-77rem)/2-1rem),16rem)] xl:w-[calc(100%+clamp(0px,calc(100vw-79rem),32rem))]">
           
-          <button 
+          <button
             type="button"
-            onClick={() => { stopAudio(); setSelectedStory(null); window.history.replaceState(null, "", "/baca"); window.scrollTo(0, 0); }}
-            className="group inline-flex min-h-11 items-center gap-2.5 rounded-xl px-1.5 py-1 text-left text-sm font-semibold text-[#EAE6DD] transition-all duration-200 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#121110] active:scale-[0.98] pointer-events-auto"
+            aria-label="Kembali ke daftar cerita"
+            onClick={() => {
+              stopAudio();
+              setSelectedStory(null);
+              window.history.replaceState(null, "", "/baca");
+              window.scrollTo(0, 0);
+            }}
+            className="fude-back-action pointer-events-auto"
           >
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C93438]/40 bg-[#C93438]/15 text-[#F06A6E] transition-all duration-200 group-hover:border-[#E05256]/80 group-hover:bg-[#C93438] group-hover:text-white group-hover:shadow-[0_0_22px_rgba(201,52,56,0.28)]">
-              <ArrowLeft size={17} className="transition-transform duration-200 group-hover:-translate-x-0.5" />
-            </span>
-            <span className="flex flex-col leading-tight">
-              <span className="sm:hidden">Daftar Cerita</span>
-              <span className="hidden sm:inline group-hover:text-[#F06A6E]">Kembali ke Daftar Cerita</span>
-              <span className="hidden pt-0.5 text-[10px] font-medium tracking-[0.12em] text-[#817A73] sm:block">LATIHAN BACA</span>
-            </span>
+            <ArrowLeft size={14} className="fude-back-action-icon" />
+            Kembali
           </button>
 
           <div className="pointer-events-auto inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
