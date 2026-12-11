@@ -34,14 +34,14 @@ export default function LevelBadge({ currentBab }: LevelBadgeProps) {
   const jlptLevel =
     currentBab <= 25 ? "N5" : currentBab <= 50 ? "N4" : "N3";
 
-  return (
-    <div className="flex items-center gap-2 bg-gradient-to-r from-[#C93438]/20 to-[#B8860B]/20 border border-[#C93438]/30 px-3 py-1.5 rounded-full shadow-sm">
-      <Shield size={14} className="text-[#C93438]" />
-      <span className="text-xs font-bold text-[#EAE6DD] tracking-wide">
+    return (
+    <div className="flex items-center gap-2 bg-[var(--fude-surface-raised)] border border-[var(--fude-primary)]/40 px-3 py-1.5 rounded-full shadow-sm">
+      <Shield size={14} className="text-[var(--fude-primary-text)]" />
+      <span className="text-xs font-bold text-[var(--fude-text)] tracking-wide">
         {levelInfo.rank} • LVL {levelInfo.level}
       </span>
-      <span className="w-1 h-1 bg-[#A3A099] rounded-full" />
-      <span className="text-xs font-bold text-[#B8860B]">
+      <span className="w-1 h-1 bg-[var(--fude-text-muted)] rounded-full" />
+      <span className="text-xs font-bold text-[var(--fude-secondary-text)]">
         {jlptLevel}
       </span>
     </div>
