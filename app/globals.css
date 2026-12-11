@@ -1332,23 +1332,23 @@ html[data-fude-theme="akari"] .fude-akari-image-card {
   box-shadow: 0 12px 30px rgba(64, 43, 31, 0.20) !important;
 }
 html[data-fude-theme="akari"] .fude-akari-image-card__image {
-  opacity: 0.32 !important;
-  filter: saturate(0.88) brightness(0.82) contrast(1.04) !important;
+  opacity: 0.30 !important;
+  filter: saturate(0.90) brightness(0.78) contrast(1.06) !important;
 }
 html[data-fude-theme="akari"] .fude-akari-image-card__scrim {
   background: linear-gradient(
     180deg,
-    rgba(54, 37, 28, 0.42) 0%,
-    rgba(54, 37, 28, 0.58) 48%,
-    rgba(54, 37, 28, 0.82) 100%
+    rgba(42, 27, 20, 0.70) 0%,
+    rgba(42, 27, 20, 0.82) 48%,
+    rgba(42, 27, 20, 0.93) 100%
   ) !important;
 }
 html[data-fude-theme="akari"] .fude-akari-image-card__scrim--horizontal {
   background: linear-gradient(
     90deg,
-    rgba(54, 37, 28, 0.52) 0%,
-    rgba(54, 37, 28, 0.76) 38%,
-    rgba(54, 37, 28, 0.88) 100%
+    rgba(42, 27, 20, 0.68) 0%,
+    rgba(42, 27, 20, 0.84) 38%,
+    rgba(42, 27, 20, 0.93) 100%
   ) !important;
 }
 html[data-fude-theme="akari"] .fude-akari-image-card__edge {
@@ -1357,9 +1357,9 @@ html[data-fude-theme="akari"] .fude-akari-image-card__edge {
 html[data-fude-theme="akari"] .fude-akari-image-card__vignette {
   background: radial-gradient(
     ellipse at center,
-    rgba(42, 28, 21, 0.12) 0%,
-    rgba(42, 28, 21, 0.30) 62%,
-    rgba(42, 28, 21, 0.52) 100%
+    rgba(35, 22, 16, 0.28) 0%,
+    rgba(35, 22, 16, 0.44) 62%,
+    rgba(35, 22, 16, 0.62) 100%
   ) !important;
 }
 html[data-fude-theme="akari"] .fude-akari-image-card__title {
@@ -1388,6 +1388,45 @@ html[data-fude-theme="akari"] .fude-akari-image-card__label {
   border-color: rgba(226, 197, 164, 0.48) !important;
   font-weight: 700 !important;
   text-shadow: none !important;
+}
+
+/* Type badges keep their original semantic hues and regain a restrained glow. */
+html[data-fude-theme="akari"] .fude-akari-image-card__type-badge {
+  color: #FFE7BD !important;
+  background-color: rgba(48, 34, 23, 0.88) !important;
+  border-color: rgba(229, 184, 113, 0.78) !important;
+  font-weight: 800 !important;
+  text-shadow: none !important;
+  box-shadow:
+    0 0 0 1px rgba(30, 19, 12, 0.42),
+    0 0 12px rgba(216, 164, 82, 0.34) !important;
+  backdrop-filter: blur(8px) saturate(1.15);
+}
+html[data-fude-theme="akari"] .fude-akari-image-card__type-badge[class~="text-emerald-400"],
+html[data-fude-theme="akari"] .fude-akari-image-card__type-badge[class~="text-emerald-300"] {
+  color: #B5F2CD !important;
+  background-color: rgba(20, 91, 62, 0.78) !important;
+  border-color: rgba(111, 225, 164, 0.82) !important;
+  box-shadow:
+    0 0 0 1px rgba(12, 43, 30, 0.45),
+    0 0 13px rgba(91, 218, 151, 0.42) !important;
+}
+html[data-fude-theme="akari"] .fude-akari-image-card__type-badge[class~="text-sky-400"],
+html[data-fude-theme="akari"] .fude-akari-image-card__type-badge[class~="text-sky-300"] {
+  color: #C1E7FF !important;
+  background-color: rgba(27, 75, 111, 0.80) !important;
+  border-color: rgba(123, 196, 242, 0.86) !important;
+  box-shadow:
+    0 0 0 1px rgba(14, 39, 60, 0.45),
+    0 0 13px rgba(94, 177, 236, 0.44) !important;
+}
+html[data-fude-theme="akari"] .fude-akari-image-card__type-badge[class~="text-[#B8860B]"] {
+  color: #FFDE9A !important;
+  background-color: rgba(111, 72, 24, 0.82) !important;
+  border-color: rgba(245, 197, 111, 0.86) !important;
+  box-shadow:
+    0 0 0 1px rgba(52, 34, 14, 0.48),
+    0 0 13px rgba(229, 170, 78, 0.46) !important;
 }
 html[data-fude-theme="akari"] .fude-akari-image-card__rail {
   border-right-color: rgba(230, 205, 177, 0.34) !important;
