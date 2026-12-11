@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T03:33:44+00:00",
+  "updated_at": "2026-12-11T03:33:48+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -76284,7 +76284,7 @@
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/あいて.mp3": {
-      "fingerprint": "785b6385aff5d6dc909716444489d567cfcabb5959e3517b4ec6fa8656859ec9",
+      "fingerprint": "d7f38b3beeeb757cc1bf436a5b34a17e73647a1916aecc5852f540f826ba5635",
       "output": "audio/vocab/あいて.mp3",
       "voice_by_role": {
         "default": "fude_default_female"
@@ -76316,7 +76316,7 @@
           "voice_role": "default"
         }
       ],
-      "generated_at": "2026-12-10T17:48:50+00:00",
+      "generated_at": "2026-12-11T03:33:48+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     },
     "vocab:audio/vocab/あいます__会います__02dea5f1.mp3": {

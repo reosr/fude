@@ -1,50 +1,9 @@
 {
-  "started_at": "2026-12-10T17:48:17+00:00",
-  "finished_at": "2026-12-11T03:31:07+00:00",
-  "interrupted": false,
+  "started_at": "2026-12-11T03:33:26+00:00",
+  "finished_at": "2026-12-11T03:34:44+00:00",
+  "interrupted": true,
   "requested_items": 972,
-  "completed_items": 964,
-  "failed_items": 8,
-  "failures": [
-    {
-      "id": "vocab:audio/vocab/い.mp3",
-      "output": "audio/vocab/い.mp3",
-      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 2: too short (cut off?); take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}"
-    },
-    {
-      "id": "vocab:audio/vocab/いる.mp3",
-      "output": "audio/vocab/いる.mp3",
-      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
-    },
-    {
-      "id": "vocab:audio/vocab/うんどうします.mp3",
-      "output": "audio/vocab/うんどうします.mp3",
-      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "vocab:audio/vocab/とおい.mp3",
-      "output": "audio/vocab/とおい.mp3",
-      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: pause in the middle; take 3: pause in the middle"
-    },
-    {
-      "id": "vocab:audio/vocab/－ねん－くみ.mp3",
-      "output": "audio/vocab/－ねん－くみ.mp3",
-      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: too long (repeat/ramble?); take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}"
-    },
-    {
-      "id": "vocab:audio/vocab/～い.mp3",
-      "output": "audio/vocab/～い.mp3",
-      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 2: too short (cut off?); take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}"
-    },
-    {
-      "id": "vocab:audio/vocab/～こ.mp3",
-      "output": "audio/vocab/～こ.mp3",
-      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}"
-    },
-    {
-      "id": "vocab:audio/vocab/～はい.mp3",
-      "output": "audio/vocab/～はい.mp3",
-      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 3: too short (cut off?)"
-    }
-  ]
+  "completed_items": 4,
+  "failed_items": 0,
+  "failures": []
 }
