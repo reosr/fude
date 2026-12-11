@@ -1300,7 +1300,7 @@ html[data-fude-theme="akari"] .fude-home-hero-image {
   filter: saturate(1.04) contrast(1.03);
 }
 html[data-fude-theme="akari"] .fude-home-hero-overlay {
-  background: linear-gradient(90deg,rgba(255,249,243,.42) 0%,rgba(255,249,243,.24) 55%,rgba(255,249,243,.08) 100%) !important;
+  background: linear-gradient(90deg,rgba(255,249,243,.88) 0%,rgba(255,249,243,.66) 45%,rgba(255,249,243,.10) 100%) !important;
 }
 html[data-fude-theme="akari"] .fude-home-hero-title { color: #342C2B !important; text-shadow: none !important; }
 html[data-fude-theme="akari"] .fude-home-hero-subtitle { color: #635553 !important; }
