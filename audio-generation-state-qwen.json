@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:24:15+00:00",
+  "updated_at": "2026-12-11T02:25:45+00:00",
   "items": {
     "irodori:audio/irodori/irodori-elementary1-01-a01-l01.mp3": {
       "fingerprint": "f60693a44b567a22507971d14490601e0f37a87aeca4e2eb33d9d0dd6d1cb547",
@@ -108681,6 +108681,222 @@
         }
       ],
       "generated_at": "2026-12-11T02:24:15+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/パスポート.mp3": {
+      "fingerprint": "edacf4574d10fa487d6451b8c214dd3f50d73558bb2166582e3101c137612dce",
+      "output": "audio/vocab/パスポート.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.868,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "パスポート",
+          "take": 1,
+          "tts_text": "パスポート。",
+          "synthesis_duration_seconds": 0.71,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.93,
+            "output_duration_seconds": 0.868,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-11T02:25:21+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/パトカー.mp3": {
+      "fingerprint": "5a69b541a78e6c500716c03024adb3676f0026367e522e5e650aa72b717d035b",
+      "output": "audio/vocab/パトカー.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.735,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "パトカー",
+          "take": 1,
+          "tts_text": "パトカー。",
+          "synthesis_duration_seconds": 0.56,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.79,
+            "output_duration_seconds": 0.735,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-11T02:25:25+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/パンフレット.mp3": {
+      "fingerprint": "9d816325107a282bc2f46b71174908af2836f14a9cdf6c35623f76503468926a",
+      "output": "audio/vocab/パンフレット.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.929,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "パンフレット",
+          "take": 1,
+          "tts_text": "パンフレット。",
+          "synthesis_duration_seconds": 0.77,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.97,
+            "output_duration_seconds": 0.929,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-11T02:25:31+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/パーティー.mp3": {
+      "fingerprint": "02336be0702397a2371601b5951ef0342f6d704fe89768db5415ffeed1b796d8",
+      "output": "audio/vocab/パーティー.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.663,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "パーティー",
+          "take": 1,
+          "tts_text": "パーティー。",
+          "synthesis_duration_seconds": 0.49,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.7,
+            "output_duration_seconds": 0.663,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-11T02:25:35+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/パーティールーム.mp3": {
+      "fingerprint": "bf7b08ae03e6e4399ce9713cc6309b35b914131ef78566901b369129d9d41c52",
+      "output": "audio/vocab/パーティールーム.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.971,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "パーティールーム",
+          "take": 1,
+          "tts_text": "パーティールーム。",
+          "synthesis_duration_seconds": 0.81,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 1.01,
+            "output_duration_seconds": 0.971,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-11T02:25:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "vocab:audio/vocab/ビザ.mp3": {
+      "fingerprint": "e33cfa05bfa66e248a29ac4ecfa4e30c229c859ae329469c3992473f63dcc987",
+      "output": "audio/vocab/ビザ.mp3",
+      "voice_by_role": {
+        "default": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.451,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "ビザ",
+          "take": 1,
+          "tts_text": "ビザ。",
+          "synthesis_duration_seconds": 0.28,
+          "audio_processing": {
+            "role": "default",
+            "speed": 1.0,
+            "input_duration_seconds": 0.47,
+            "output_duration_seconds": 0.451,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "default"
+        }
+      ],
+      "generated_at": "2026-12-11T02:25:45+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
