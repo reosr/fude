@@ -1482,16 +1482,13 @@ html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#302D29]"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#39342D]"] {
   background-color: #F0E0CC !important;
 }
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#476C51]"],
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#4F8A67]"],
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#426B4C]"],
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#365A3F]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#476C51]/"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#4F8A67]/"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#203428]"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#1B201C]"] {
   background-color: #EAF1E8 !important;
 }
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#486C91]"],
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#3B5E82]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#486C91]/"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#293D52]"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#202A35]"] {
   background-color: #EAF1F8 !important;
@@ -1501,8 +1498,8 @@ html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2A2333]"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#392B4D]"] {
   background-color: #F8EAE5 !important;
 }
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#B8860B]"],
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#D6AD4F]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#B8860B]/"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#D6AD4F]/"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#342A20]"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2B2118]"] {
   background-color: #F8F0DF !important;
