@@ -520,6 +520,17 @@ useEffect(() => {
         className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_376px),460px)] sm:h-[min(420px,52svh)] md:h-[500px] [perspective:1200px] mt-0 md:mt-4"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
+                onTouchStart={(e) => {
+          e.currentTarget.dataset.sx = String(e.touches[0].clientX);
+          e.currentTarget.dataset.sy = String(e.touches[0].clientY);
+        }}
+        onTouchEnd={(e) => {
+          const dx = e.changedTouches[0].clientX - Number(e.currentTarget.dataset.sx);
+          const dy = e.changedTouches[0].clientY - Number(e.currentTarget.dataset.sy);
+          if (!Number.isFinite(dx) || Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+          if (dx < 0) handleNext();
+          else handlePrev();
+        }}
       >
         {stackCards.map((card, i) => {
           const isTop = i === 0;
