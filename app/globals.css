@@ -1712,3 +1712,133 @@ html[data-fude-theme="akari"] .fude-audio-speed-option[data-selected="true"] {
 html[data-fude-theme="akari"] .fude-audio-speed-option[data-selected="true"] svg {
   color: #FFFFFF !important;
 }
+
+/* Akari follow-up: Irodori course/lesson directories need their own paper layers. */
+html[data-fude-theme="akari"] .fude-irodori-course-list > header {
+  background: rgba(255,250,245,.97) !important;
+  background-image: none !important;
+  border-color: var(--fude-border) !important;
+  box-shadow: 0 14px 36px rgba(86,56,38,.12) !important;
+  color: var(--fude-text) !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-course-list > header .max-w-md.rounded-xl {
+  background: rgba(102,76,65,.055) !important;
+  border-color: var(--fude-border) !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-course-list .grid > a,
+html[data-fude-theme="akari"] .fude-irodori-course-list .grid > article,
+html[data-fude-theme="akari"] .fude-irodori-course-list .grid > a > div,
+html[data-fude-theme="akari"] .fude-irodori-course-list .grid > div > div {
+  background: rgba(255,250,245,.97) !important;
+  background-image: none !important;
+  border-color: var(--fude-border) !important;
+  box-shadow: 0 8px 22px rgba(86,56,38,.075) !important;
+  color: var(--fude-text) !important;
+  opacity: 1 !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-course-list .grid > a:hover,
+html[data-fude-theme="akari"] .fude-irodori-course-list .grid > a > div:hover {
+  border-color: rgba(183,79,67,.48) !important;
+  box-shadow: 0 12px 28px rgba(86,56,38,.11) !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-course-list h1,
+html[data-fude-theme="akari"] .fude-irodori-course-list h2,
+html[data-fude-theme="akari"] .fude-irodori-course-list h3,
+html[data-fude-theme="akari"] .fude-irodori-course-list h4 {
+  color: var(--fude-text) !important;
+  text-shadow: none !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-course-list p {
+  color: var(--fude-text-muted) !important;
+  opacity: 1 !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-course-list [class*="text-[#"] {
+  opacity: 1 !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-course-list > p {
+  background: rgba(255,250,245,.94) !important;
+  border-color: var(--fude-border) !important;
+  color: var(--fude-text-muted) !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-course-list .grid > article,
+html[data-fude-theme="akari"] .fude-irodori-course-list .grid > div > div[class*="opacity-"] {
+  background: #F0E4D9 !important;
+  box-shadow: none !important;
+}
+
+/* The Irodori level selector follows the same paper, ink and muted accent system. */
+html[data-fude-theme="akari"] .fude-irodori-index > section:first-of-type {
+  background: rgba(255,250,245,.97) !important;
+  background-image: none !important;
+  border-color: var(--fude-border) !important;
+  box-shadow: 0 14px 36px rgba(86,56,38,.12) !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-index .grid > a > div,
+html[data-fude-theme="akari"] .fude-irodori-index .grid > div > div {
+  background: rgba(255,250,245,.97) !important;
+  background-image: none !important;
+  border-color: var(--fude-border) !important;
+  box-shadow: 0 8px 22px rgba(86,56,38,.075) !important;
+  opacity: 1 !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-index h1,
+html[data-fude-theme="akari"] .fude-irodori-index h2,
+html[data-fude-theme="akari"] .fude-irodori-index h3 {
+  color: var(--fude-text) !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-index p {
+  color: var(--fude-text-muted) !important;
+  opacity: 1 !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-index .grid > a:hover > div {
+  border-color: rgba(183,79,67,.48) !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-index > div.rounded-2xl {
+  background: rgba(255,250,245,.94) !important;
+  border-color: var(--fude-border) !important;
+}
+html[data-fude-theme="akari"] .fude-irodori-index [class*="text-[#"] {
+  opacity: 1 !important;
+}
+
+/* Remaining dark Irodori lesson containers are explicitly mapped to their light semantic surfaces. */
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#302319]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#382A1B]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#392B4D]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2A2333]"] {
+  background: rgba(255,250,245,.97) !important;
+  background-image: none !important;
+  border-color: var(--fude-border) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#263D2D]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#202720]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#203428]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#1B201C]"] {
+  background: var(--fude-pine-soft) !important;
+  background-image: none !important;
+  border-color: rgba(73,102,79,.30) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#20364C]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#202A35]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#293D52]"] {
+  background: var(--fude-fuji-soft) !important;
+  background-image: none !important;
+  border-color: rgba(69,103,127,.30) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2A2333]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#392B4D]"] {
+  color: var(--fude-text) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning article,
+html[data-fude-theme="akari"] .irodori-learning section {
+  --irodori-akari-ink: var(--fude-text);
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="text-[#A9A398]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="text-[#AAA49A]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="text-[#A3A099]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="text-[#817A73]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="text-[#746F65]"] {
+  color: var(--fude-text-muted) !important;
+  font-weight: 600 !important;
+  opacity: 1 !important;
+}
