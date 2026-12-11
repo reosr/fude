@@ -11,7 +11,6 @@ import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 import { AdminAccessProvider } from "@/components/AdminAccessProvider";
 import FudeThemeManager from "@/components/FudeThemeManager";
-import ThemeSwitcher from "@/components/ThemeSwitcher";
 import ScrollbarAutoHide from "@/components/ScrollbarAutoHide";
 
 // Font untuk tulisan Jepang (kanji/kana)
