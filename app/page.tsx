@@ -75,7 +75,7 @@ export default function Dashboard() {
             </div>
           </Link>
 
-          <Link href="/irodori" className="relative bg-[#1E1D1B] border border-[#33312E] hover:border-[#B8860B] rounded-xl overflow-hidden flex flex-col items-center justify-center p-4 text-center transition-all group h-40">
+          <Link href="/irodori" className="fude-home-quick-card relative bg-[#1E1D1B] border border-[#33312E] hover:border-[#B8860B] rounded-xl overflow-hidden flex flex-col items-center justify-center p-4 text-center transition-all group h-40">
             <Image src="https://images.unsplash.com/photo-1522383225653-ed111181a951?q=75&w=400&auto=format&fit=crop" alt="" fill sizes="(max-width: 768px) 50vw, 20vw" unoptimized aria-hidden="true" className="fude-home-quick-image absolute inset-0 w-full h-full object-cover opacity-25 group-hover:opacity-40 transition-opacity" />
             <div className="fude-home-quick-overlay absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/70 to-transparent"></div>
             <div className="relative z-10 flex flex-col items-center justify-center w-full">
