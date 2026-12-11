@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import { Volume2, Copy, Check, Square } from "lucide-react";
+import { ArrowLeftRight, ArrowRight, Check, Copy, RotateCcw, Square, Volume2, X } from "lucide-react";
 import { toRomaji } from "wanakana";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { extractKanaFromRubyHtml } from "@/lib/japanese-text";
@@ -21,13 +21,24 @@ type TranslationSource = "kamus" | "cache" | "google" | "";
 const TRANSLATION_CACHE_KEY = "fude_translation_cache_v1";
 const TRANSLATION_CACHE_TTL = 30 * 24 * 60 * 60 * 1000;
 const TRANSLATION_CACHE_LIMIT = 120;
+const TRANSLATION_ERROR = "Terjemahan belum tersedia. Coba lagi.";
+const DRAFT_KEY = "fude_translator_draft";
+
+function readDraft(): string {
+  if (typeof window === "undefined") return "";
+  try {
+    return window.sessionStorage.getItem(DRAFT_KEY) ?? "";
+  } catch {
+    return "";
+  }
+}
 
 function hasJapanese(text: string): boolean {
   return /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/.test(text);
 }
 
 function normalizeCacheInput(text: string): string {
-  return text.normalize("NFKC").trim().replace(/\\s+/g, " ");
+  return text.normalize("NFKC").trim().replace(/\s+/g, " ");
 }
 
 function getCacheKey(input: string, direction: TranslationDirection): string {
@@ -272,7 +283,7 @@ function buildSpeechUrls(text: string, language: "ja" | "id"): string[] {
 
 export default function FudeTranslator({ compact = false, onInteraction }: { compact?: boolean; onInteraction?: () => void }) {
   const { speed } = useAudioSpeed();
-  const [input, setInput] = useState("");
+  const [input, setInput] = useState(() => (compact ? readDraft() : ""));
   const [result, setResult] = useState("");
   const [inputRomaji, setInputRomaji] = useState("");
   const [resultRomaji, setResultRomaji] = useState("");
@@ -285,6 +296,8 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const speechChunksRef = useRef<string[]>([]);
   const speechIndexRef = useRef(0);
+  const textareaRef = useRef<HTMLTextAreaElement | null>(null);
+  const [retryTick, setRetryTick] = useState(0);
 
   useEffect(() => {
     let active = true;
@@ -429,7 +442,7 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
         if (!active) return;
         console.error(error);
         if (active) {
-          setResult("Terjemahan belum tersedia. Coba lagi.");
+          setResult(TRANSLATION_ERROR);
           setInputRomaji("");
           setResultRomaji("");
           setDictionaryMatches([]);
@@ -445,7 +458,7 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       window.clearTimeout(loadingTimeout);
       window.clearTimeout(timer);
     };
-  }, [input]);
+  }, [input, retryTick]);
 
 
   const stopSpeaking = () => {
@@ -589,6 +602,37 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
 
   const isJapaneseInput = hasJapanese(input);
 
+  // Kotak ketik tumbuh mengikuti isi (tanpa pegangan resize), dengan batas tinggi.
+  useEffect(() => {
+    const element = textareaRef.current;
+    if (!element) return;
+    const maxHeight = compact ? 176 : 288;
+    element.style.height = "auto";
+    element.style.height = Math.min(element.scrollHeight, maxHeight) + "px";
+    element.style.overflowY = element.scrollHeight > maxHeight ? "auto" : "hidden";
+  }, [input, compact]);
+
+  // Panel cepat: simpan teks terakhir selama tab terbuka.
+  useEffect(() => {
+    if (!compact) return;
+    try {
+      if (input) window.sessionStorage.setItem(DRAFT_KEY, input);
+      else window.sessionStorage.removeItem(DRAFT_KEY);
+    } catch {
+      // Draft is a convenience only.
+    }
+  }, [compact, input]);
+
+  // Panel cepat: langsung siap mengetik di perangkat dengan mouse.
+  useEffect(() => {
+    if (!compact) return;
+    if (!window.matchMedia("(pointer: fine)").matches) return;
+    const element = textareaRef.current;
+    if (!element) return;
+    element.focus({ preventScroll: true });
+    element.setSelectionRange(element.value.length, element.value.length);
+  }, [compact]);
+
   useEffect(() => {
     return () => {
       speechChunksRef.current = [];
@@ -602,148 +646,226 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
     };
   }, []);
 
+  const trimmedInput = input.trim();
+  const isErrorResult = result === TRANSLATION_ERROR;
+  const fromLabel = !trimmedInput ? "Indonesia" : isJapaneseInput ? "日本語" : "Indonesia";
+  const toLabel = !trimmedInput ? "日本語" : isJapaneseInput ? "Indonesia" : "日本語";
+  const sourceLabel =
+    resultSource === "kamus"
+      ? "Kamus Fude"
+      : resultSource === "cache"
+        ? "Tersimpan di perangkat"
+        : resultSource === "google"
+          ? "Google Translate"
+          : "";
+
+  const handleClear = () => {
+    stopSpeaking();
+    setInput("");
+    setResult("");
+    setInputRomaji("");
+    setResultRomaji("");
+    setDictionaryMatches([]);
+    setResultSource("");
+    textareaRef.current?.focus();
+  };
+
+  const iconButton =
+    "inline-flex h-9 w-9 items-center justify-center rounded-full text-[var(--fude-text-muted)] transition-colors " +
+    "hover:bg-[var(--fude-surface-card)] hover:text-[var(--fude-text)] " +
+    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]";
+
   return (
-    <div className={compact ? "fude-quick-translation space-y-3" : "space-y-6 pb-10 max-w-3xl mx-auto"}>
+    <div
+      className={
+        compact
+          ? "fude-quick-translation flex flex-col gap-3"
+          : "mx-auto flex max-w-3xl flex-col gap-5 pb-10"
+      }
+    >
       {!compact && (
         <div>
-          <h2 className="text-3xl font-bold text-[#EAE6DD]">Terjemahan</h2>
-          <p className="text-[#A3A099] text-sm mt-1">
+          <h2 className="text-3xl font-bold text-[var(--fude-text)]">Terjemahan</h2>
+          <p className="mt-1 text-sm text-[var(--fude-text-muted)]">
             Ketik kata atau kalimat. Hasil terjemahan muncul otomatis.
           </p>
-          <p className="mt-2 text-[10px] leading-relaxed text-[#817A73]">
+          <p className="mt-2 text-[10px] leading-relaxed text-[var(--fude-text-muted)]">
             Kata yang tersedia di kamus Fude diproses langsung. Kalimat dan kata di luar kamus menggunakan Google Translate.
           </p>
         </div>
       )}
 
-      <div className={compact ? "overflow-hidden rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] shadow-lg" : "bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-2xl overflow-hidden shadow-xl"}>
-        <div className={compact ? "relative border-b border-[var(--fude-border)] p-3" : "p-4 relative border-b border-[#33312E]"}>
-          <textarea
-            value={input}
-            onChange={(event) => {
-              setInput(event.target.value);
-              onInteraction?.();
-            }}
-            placeholder="Ketik kata atau kalimat di sini..."
-            className={compact ? "w-full min-h-[88px] resize-y bg-transparent text-[var(--fude-text)] placeholder-[var(--fude-text-muted)] text-sm focus:outline-none" : "w-full bg-transparent text-[#EAE6DD] placeholder-[#A3A099] resize-none focus:outline-none min-h-[120px]"}
+      {/* Arah terjemahan (terdeteksi otomatis dari teks) */}
+      <div className="flex items-center gap-2 px-0.5 text-xs font-semibold text-[var(--fude-text-muted)]">
+        <span className="rounded-full bg-[var(--fude-surface-raised)] px-2.5 py-1 text-[var(--fude-text)]">
+          {fromLabel}
+        </span>
+        {trimmedInput ? (
+          <ArrowRight size={14} aria-hidden />
+        ) : (
+          <ArrowLeftRight size={14} aria-hidden />
+        )}
+        <span className="rounded-full bg-[var(--fude-surface-raised)] px-2.5 py-1 text-[var(--fude-text)]">
+          {toLabel}
+        </span>
+        <span className="ml-auto text-[10px] font-medium">Deteksi otomatis</span>
+      </div>
+
+      {/* Input */}
+      <div className="relative rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] p-3.5 transition-colors focus-within:border-[var(--fude-primary)]/60 focus-within:ring-1 focus-within:ring-[var(--fude-primary)]/30">
+        <textarea
+          ref={textareaRef}
+          value={input}
+          rows={compact ? 2 : 3}
+          onChange={(event) => {
+            setInput(event.target.value);
+            onInteraction?.();
+          }}
+          placeholder="Ketik kata atau kalimat di sini..."
+          aria-label="Teks yang diterjemahkan"
+          className={
+            "block w-full resize-none bg-transparent pr-8 text-[15px] leading-relaxed text-[var(--fude-text)] placeholder:text-[var(--fude-text-muted)] focus:outline-none " +
+            (compact ? "min-h-[64px]" : "min-h-[96px]")
+          }
+        />
+        {input && (
+          <button
+            type="button"
+            onClick={handleClear}
+            aria-label="Bersihkan teks"
+            title="Bersihkan"
+            className={iconButton + " absolute right-2 top-2 h-8 w-8"}
+          >
+            <X size={15} />
+          </button>
+        )}
+        {inputRomaji && isJapaneseInput && (
+          <p className="mt-2 border-t border-[var(--fude-border)] pt-2 text-xs leading-relaxed text-[var(--fude-primary-text)]">
+            <span className="mr-1.5 font-bold text-[var(--fude-text-muted)]">Romaji</span>
+            {inputRomaji}
+          </p>
+        )}
+      </div>
+
+      {/* Hasil */}
+      <div className="relative min-h-[112px] overflow-hidden rounded-2xl bg-[var(--fude-surface-raised)] p-3.5">
+        {isLoading && (
+          <span
+            aria-hidden
+            className="absolute inset-x-0 top-0 h-0.5 animate-pulse bg-[var(--fude-primary)]"
           />
-          {inputRomaji && isJapaneseInput && (
-            <p className="mt-2 border-t border-[#33312E]/70 pt-2 text-xs leading-relaxed text-[#D9B66D]">
-              <span className="mr-1 font-bold text-[#A3A099]">Romaji</span>
-              {inputRomaji}
+        )}
+
+        {isErrorResult ? (
+          <div className="flex flex-col items-start gap-3">
+            <p role="alert" className="text-sm text-[#E7A1A1]">
+              {result}
             </p>
-          )}
-          <div className="flex justify-between items-center mt-2">
             <button
               type="button"
-              onClick={() => {
-                setInput("");
-                setResult("");
-                setInputRomaji("");
-                setResultRomaji("");
-                setDictionaryMatches([]);
-                setResultSource("");
-              }}
-              className="text-xs font-bold text-[#A3A099] hover:text-[#EAE6DD] transition-colors"
+              onClick={() => setRetryTick((tick) => tick + 1)}
+              className="inline-flex items-center gap-1.5 rounded-full bg-[var(--fude-surface-card)] px-3 py-1.5 text-xs font-bold text-[var(--fude-text)] transition-colors hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
             >
-              Bersihkan
+              <RotateCcw size={13} />
+              Coba lagi
             </button>
-            {isLoading && (
-              <span className="text-xs text-[#C93438] animate-pulse font-medium">
-                Sedang menerjemahkan...
-              </span>
-            )}
           </div>
-        </div>
-
-        <div className={compact ? "relative min-h-[110px] bg-[var(--fude-surface-raised)] p-3" : "p-4 bg-[#121110]/50 min-h-[160px] relative"}>
-          {result ? (
-            <div className="animate-in fade-in duration-300">
-              <div className="flex items-center justify-between gap-3 mb-2">
-                <span className="text-[10px] uppercase tracking-wider text-[#817A73]">
-                  {resultSource === "kamus"
-                    ? "Kamus Fude"
-                    : resultSource === "cache"
-                      ? "Tersimpan di perangkat"
-                      : resultSource === "google"
-                        ? "Google Translate"
-                        : ""}
+        ) : result ? (
+          <div
+            className={
+              "animate-in fade-in duration-300 transition-opacity " + (isLoading ? "opacity-60" : "opacity-100")
+            }
+          >
+            <div className="mb-2 flex min-h-9 items-center justify-between gap-3">
+              {sourceLabel ? (
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--fude-surface-card)] px-2.5 py-1 text-[10px] font-semibold text-[var(--fude-text-muted)]">
+                  <span
+                    aria-hidden
+                    className={
+                      "h-1.5 w-1.5 rounded-full " +
+                      (resultSource === "kamus" ? "bg-[var(--fude-primary)]" : "bg-[var(--fude-text-muted)]")
+                    }
+                  />
+                  {sourceLabel}
                 </span>
-              </div>
-              <p className="selectable-text text-xl font-medium text-[#EAE6DD] leading-relaxed whitespace-pre-line">
-                {result}
-              </p>
-              {resultRomaji && hasJapanese(result) && (
-                <p className="mt-2 border-t border-[#33312E]/70 pt-2 text-xs leading-relaxed text-[#D9B66D]">
-                  <span className="mr-1 font-bold text-[#A3A099]">Romaji</span>
-                  {resultRomaji}
-                </p>
+              ) : (
+                <span />
               )}
-
-              {dictionaryMatches.length > 0 && (
-                <div className="mt-4 border-t border-[#33312E]/70 pt-3 space-y-3">
-                  <p className="text-[10px] font-bold uppercase tracking-wider text-[#A3A099]">
-                    Entri kamus Fude
-                  </p>
-                  {dictionaryMatches.map((entry, index) => (
-                    <div
-                      key={entry.word + "-" + entry.reading + "-" + index}
-                      className="rounded-xl bg-[#1E1D1B] border border-[#33312E] p-3"
-                    >
-                      <p className="text-base font-semibold text-[#EAE6DD]">
-                        {entry.word}
-                      </p>
-                      <p className="mt-1 text-xs text-[#D9B66D]">
-                        {entry.reading} · {entry.romaji}
-                      </p>
-                      <p className="mt-1 text-sm leading-relaxed text-[#A3A099]">
-                        {entry.meaning}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              )}
-
-              <div className="flex gap-3 mt-4">
+              <div className="flex items-center gap-0.5">
                 <button
                   type="button"
                   onClick={handleSpeak}
-                  className="flex items-center gap-1.5 text-xs font-bold text-[#A3A099] bg-[#262523] px-3 py-1.5 rounded-full hover:text-[#EAE6DD] transition-colors"
+                  aria-label={isSpeaking ? "Hentikan suara" : "Dengarkan hasil"}
+                  title={isSpeaking ? "Hentikan" : "Dengar"}
+                  className={iconButton + (isSpeaking ? " text-[var(--fude-primary-text)]" : "")}
                 >
-                  {isSpeaking ? <Square size={14} fill="currentColor" /> : <Volume2 size={14} />}
-                  {isSpeaking ? "Hentikan" : "Dengar"}
+                  {isSpeaking ? <Square size={14} fill="currentColor" /> : <Volume2 size={17} />}
                 </button>
                 <button
                   type="button"
                   onClick={handleCopy}
-                  className="flex items-center gap-1.5 text-xs font-bold text-[#A3A099] bg-[#262523] px-3 py-1.5 rounded-full hover:text-[#EAE6DD] transition-colors"
+                  aria-label={copied ? "Tersalin" : "Salin hasil"}
+                  title={copied ? "Tersalin!" : "Salin"}
+                  className={iconButton}
                 >
-                  {copied ? (
-                    <Check size={14} className="text-green-500" />
-                  ) : (
-                    <Copy size={14} />
-                  )}
-                  {copied ? "Tersalin!" : "Salin"}
+                  {copied ? <Check size={17} className="text-green-500" /> : <Copy size={16} />}
                 </button>
               </div>
-              {speechError && (
-                <p role="status" className="mt-2 text-xs text-[#E7A1A1]">
-                  {speechError}
-                </p>
-              )}
             </div>
-          ) : (
-            <div className="flex items-center justify-center h-full text-[#A3A099] text-sm italic">
-              {isLoading
-                ? "Terjemahan sedang disiapkan..."
-                : "Hasil terjemahan akan muncul di sini..."}
-            </div>
-          )}
-        </div>
+
+            <p
+              aria-live="polite"
+              className="selectable-text whitespace-pre-line text-lg font-medium leading-relaxed text-[var(--fude-text)] md:text-xl"
+            >
+              {result}
+            </p>
+            {resultRomaji && hasJapanese(result) && (
+              <p className="mt-2 border-t border-[var(--fude-border)] pt-2 text-xs leading-relaxed text-[var(--fude-primary-text)]">
+                <span className="mr-1.5 font-bold text-[var(--fude-text-muted)]">Romaji</span>
+                {resultRomaji}
+              </p>
+            )}
+
+            {dictionaryMatches.length > 0 && (
+              <div className="mt-4 space-y-2 border-t border-[var(--fude-border)] pt-3">
+                <p className="text-[11px] font-bold text-[var(--fude-text-muted)]">Entri kamus Fude</p>
+                {dictionaryMatches.map((entry, index) => (
+                  <div
+                    key={entry.word + "-" + entry.reading + "-" + index}
+                    className="rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] p-3"
+                  >
+                    <p className="text-base font-semibold text-[var(--fude-text)]">{entry.word}</p>
+                    <p className="mt-0.5 text-xs text-[var(--fude-primary-text)]">
+                      {entry.reading} · {entry.romaji}
+                    </p>
+                    <p className="mt-1 text-sm leading-relaxed text-[var(--fude-text-muted)]">
+                      {entry.meaning}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {speechError && (
+              <p role="status" className="mt-2 text-xs text-[#E7A1A1]">
+                {speechError}
+              </p>
+            )}
+          </div>
+        ) : isLoading ? (
+          <div className="space-y-2.5 pt-1" aria-hidden>
+            <div className="h-4 w-4/5 animate-pulse rounded bg-[var(--fude-border)]" />
+            <div className="h-4 w-3/5 animate-pulse rounded bg-[var(--fude-border)]" />
+          </div>
+        ) : (
+          <div className="flex h-full min-h-[84px] items-center justify-center text-center text-sm text-[var(--fude-text-muted)]">
+            Hasil terjemahan akan muncul di sini
+          </div>
+        )}
       </div>
 
       {!compact && (
-        <p className="text-[10px] leading-relaxed text-[#817A73]">
+        <p className="text-[10px] leading-relaxed text-[var(--fude-text-muted)]">
           Romaji memakai indeks bacaan Fude, lalu mencoba transliterasi kalimat penuh jika ada kanji yang belum tercakup. Audio memakai pemutar teks dengan fallback suara browser.
         </p>
       )}
