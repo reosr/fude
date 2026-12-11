@@ -873,20 +873,26 @@ html[data-fude-theme="akari"] {
   --fude-hero-start: #F9E8DD;
   --fude-pattern: rgba(184,92,112,.09);
 }
-/* Paint Akari's wallpaper on the root canvas itself. This also lets a
-   transparent native scrollbar gutter reveal the wallpaper instead of the
-   plain html background color. Fixed attachment keeps the scene stationary. */
+/* Akari wallpaper stays on a fixed pseudo-layer so it covers the full
+   viewport without changing the document's layout or scroll canvas. */
 html[data-fude-theme="akari"] {
   position: relative;
   isolation: isolate;
   background-color: var(--fude-page-bg);
+}
+html[data-fude-theme="akari"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
   background-image:
     linear-gradient(rgba(255,246,238,.15), rgba(255,246,238,.15)),
     url("/images/themes/akari-landscape.png");
   background-position: center top;
   background-size: cover;
   background-repeat: no-repeat;
-  background-attachment: fixed;
+  filter: saturate(1.08) contrast(1.04) brightness(1);
 }
 html[data-fude-theme="akari"] body {
   background: transparent !important;
@@ -1951,24 +1957,38 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card > span:last-of-type {
   font-weight: 800 !important;
 }
 
-/* Standard scrollbar styling for Chromium-based browsers, including Vivaldi.
-   Keep width constant; only change the thumb color while scrolling. The track
-   stays transparent in both states, so no colored gutter is painted. */
+/* Hide native scrollbars entirely. A separate overlay thumb is drawn by
+   ScrollbarAutoHide while scrolling, so no browser/OS track can remain visible
+   and no scrollbar width is ever taken from the page layout. */
 html[data-fude-theme],
 html[data-fude-theme] * {
-  scrollbar-width: thin;
-  scrollbar-color: transparent transparent;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
 }
-html[data-fude-theme].fude-scroll-active,
-html[data-fude-theme] .fude-scroll-active {
-  scrollbar-color: var(--fude-primary) transparent;
+html[data-fude-theme]::-webkit-scrollbar,
+html[data-fude-theme] *::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
 }
 
-/* Touch devices keep native swipe scrolling with no visible scrollbar. */
-@media (hover: none) and (pointer: coarse) {
-  html[data-fude-theme],
-  html[data-fude-theme] * {
-    scrollbar-width: none;
-    scrollbar-color: transparent transparent;
+/* Trackless overlay indicator: it floats above the page and never reserves space. */
+.fude-custom-scrollbar-thumb {
+  position: fixed;
+  z-index: 2147483000;
+  width: 4px;
+  min-height: 22px;
+  border-radius: 999px;
+  background: var(--fude-primary, #C93438);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 140ms ease;
+}
+.fude-custom-scrollbar-thumb.is-visible {
+  opacity: 0.78;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fude-custom-scrollbar-thumb {
+    transition: none;
   }
 }
