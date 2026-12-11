@@ -554,7 +554,7 @@ useEffect(() => {
               <div className={`relative w-full h-full transition-transform duration-500 [transform-style:preserve-3d] ${(isTop && isFlipped) ? '[transform:rotateY(180deg)]' : ''}`}>
                 
                 <div 
-                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] fude-akari-photo-card bg-[#1E1D1B] border-2 border-[#33312E] rounded-3xl flex flex-col items-center justify-center shadow-2xl overflow-hidden ${isTop ? "cursor-pointer hover:border-[#C93438]/50" : "pointer-events-none"} ${(isTop && isFlipped) ? "pointer-events-none" : ""}`}
+                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] fude-akari-photo-card bg-[#1E1D1B] border-2 border-[#33312E] rounded-3xl flex flex-col items-center justify-center shadow-[0_24px_60px_-24px_var(--fude-primary)] overflow-hidden ${isTop ? "cursor-pointer hover:border-[#C93438]/50" : "pointer-events-none"} ${(isTop && isFlipped) ? "pointer-events-none" : ""}`}
                   onClick={() => {
                     if (isTop) {
                       setIsFlipped(true);
