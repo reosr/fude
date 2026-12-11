@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-01.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-02-01.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "cde9c61f20c836bfacb768d3bafcb5f593e2fd5c5f8ed53792dbc6f709868d68",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-02-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-02.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-02-02.mp3",
+    "old_voice_ids": [
+      "adult_female_b"
+    ],
+    "new_voice_ids": [
+      "adult_female_a"
+    ],
+    "sha256": "bd8233cb16491f3c94c39ddfe8330e3dcd26365a99d8f6a4d5796db838a17c29",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-02-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-03.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-02-03.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "60ab0ed4b4c8477ebf972b7389bafd670b0d4e3abbd3c5b75308bde93b2b49d8",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-02-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-04.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-02-04.mp3",
+    "old_voice_ids": [
+      "adult_female_b"
+    ],
+    "new_voice_ids": [
+      "adult_female_a"
+    ],
+    "sha256": "5842f5d73288dc1d59eb720dcc474b53652c4bbea9e1200b6fcb6618f3fed64c",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-02-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-02-05.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-02-05.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "7086f1d0ee2ed5e3fd7ff26c3d0686370fb85ac7debcc3c8b3324a36d1cd2dcf",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-02-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-01.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-03-01.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_a"
+    ],
+    "sha256": "61163b998e087fa81b61c5581dffca956ee9b85b837b8ad26d2b9617a6d01676",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-03-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-02.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-03-02.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_a"
+    ],
+    "sha256": "4e5dd5bcd5beebfd21c566d0bffeb201c580f8c86d2d943fa1ce4dd6e590ebd7",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-03-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-03.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-03-03.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "ff2199413fe494ace4217b76a95b2e2f78aef0d9dc99529b9c857daa24174610",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-03-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-04.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-03-04.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_a"
+    ],
+    "sha256": "ed925f0ac1331774e1593b576713ccf576a84d1e86d31aeaf39081bd0f870e1e",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-03-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-05.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-03-05.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "9416649729bfd171aff0e7b05a6b1b7a978a354ea7d86bc599531a8256ec496c",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-03-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/belanja-minimarket-dialogue-03-06.mp3",
+    "output": "audio/praktis/belanja-minimarket-dialogue-03-06.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_a"
+    ],
+    "sha256": "39e205c99e8395cbfc157c9754529f460f3ef2fb630678ceb79e46cfda03d918",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\belanja-minimarket-dialogue-03-06.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-01.mp3",
+    "output": "audio/praktis/hotel-akomodasi-dialogue-01-01.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "788ed66be9f7a877bb23b179a883ef73500b8005279d2aa1af8076d148b73c34",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\hotel-akomodasi-dialogue-01-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-03.mp3",
+    "output": "audio/praktis/hotel-akomodasi-dialogue-01-03.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "e8425bc979722eed8e70ae5509f802b30503b467ef08d5e461c17cf2d6c4797e",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\hotel-akomodasi-dialogue-01-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-01-05.mp3",
+    "output": "audio/praktis/hotel-akomodasi-dialogue-01-05.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "961d5404fa5d1ad63984731c3d063bf342eb127c48b1aac1b02f59d0e6b21334",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\hotel-akomodasi-dialogue-01-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-01.mp3",
+    "output": "audio/praktis/hotel-akomodasi-dialogue-02-01.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "61dc5c1e035305e5eb10eeb356707cbb4798294a97cfa90ad91660f24a1be171",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\hotel-akomodasi-dialogue-02-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-03.mp3",
+    "output": "audio/praktis/hotel-akomodasi-dialogue-02-03.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "e9fc4f94d9b7130018ec3a9cb6b5dbe1b3d0a827b97dc5bdc831308d4bcd91be",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\hotel-akomodasi-dialogue-02-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-02-05.mp3",
+    "output": "audio/praktis/hotel-akomodasi-dialogue-02-05.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "9ecd1379cd313ca2009bfebc9186e049a39ca7126a53b7f4dcfecb9bde7efc1e",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\hotel-akomodasi-dialogue-02-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-02.mp3",
+    "output": "audio/praktis/hotel-akomodasi-dialogue-03-02.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "79223f3a47f17f80697a0e450d756d25ad960b82d2d8d63cf1663539614aa960",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\hotel-akomodasi-dialogue-03-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/hotel-akomodasi-dialogue-03-04.mp3",
+    "output": "audio/praktis/hotel-akomodasi-dialogue-03-04.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "f6ce24f2333902ecb91aea1531d5ac03211817298e4edc5084e1fc1e01f88b5e",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\hotel-akomodasi-dialogue-03-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-01.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-01.mp3",
+    "old_voice_ids": [
+      "adult_female_b"
+    ],
+    "new_voice_ids": [
+      "adult_female_a"
+    ],
+    "sha256": "614927bba76fec69607bf6844b36ff5d1cf4417eb28f7e938e53832aae688a1f",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-01-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-03.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-03.mp3",
+    "old_voice_ids": [
+      "adult_female_b"
+    ],
+    "new_voice_ids": [
+      "adult_female_a"
+    ],
+    "sha256": "670a2b6bd726f4d8ece614ea42900dd8ff9f81ad9d819cd8013f4ead4694c698",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-01-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-01-05.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-01-05.mp3",
+    "old_voice_ids": [
+      "adult_female_b"
+    ],
+    "new_voice_ids": [
+      "adult_female_a"
+    ],
+    "sha256": "c855ca1e5ecfc9053ee43d3b98d646f91ecc0a7e4a70907ee51bfcf08938cba0",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-01-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-01.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-02-01.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "51eed56c4fbc7dca96922d2ac2f51532bd0e4f89a72776f066c0e2e71419ec88",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-02-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-02.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-02-02.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "c097fc557cf773d2280ad34c8a0a87e2f4fb91947623a738e1118d0e71f2d3f1",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-02-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-03.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-02-03.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "515a0e95c10807a7669f954e292fb41b95e7adf154284c0f53c680c987dd777b",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-02-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-04.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-02-04.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "382cf44fc075d57382343651e57bae97a530bd65f940a41050fc55ac30cb9936",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-02-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-02-05.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-02-05.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "529ed946bbf74d8412f495bb9473454478504229ba4cdc5eea670a3fcc2a2740",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-02-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-01.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-01.mp3",
+    "old_voice_ids": [
+      "teen_female_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "7d2581af1b2ee81f0b8a820470649df5cc46aeac327a0938d160f6c6c14c5f28",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-03-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-03.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-03.mp3",
+    "old_voice_ids": [
+      "teen_female_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "a1fef3b2a3d4950b299173eb15546f77f9fc0343a35019471b3766a31cf6214d",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-03-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/kesehatan-keadaan-darurat-dialogue-03-05.mp3",
+    "output": "audio/praktis/kesehatan-keadaan-darurat-dialogue-03-05.mp3",
+    "old_voice_ids": [
+      "teen_female_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "45c7870eb180b1e024c69f2a41ded3037b88f03fc465a9b864b5f4e0563e63a1",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\kesehatan-keadaan-darurat-dialogue-03-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-01.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-01.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "0104ea233b23262c77a8772052c041507b438dfd17811499a66fa38edd86b06d",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-01-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-02.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-02.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "4c7f748c2343745f4e7260a21d1d3d4cad40dd2859aa27d7dc1db8757600109d",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-01-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-03.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-03.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "94899e1939279b068f1d7e97a4c75fb9ee1ca768fb6123de913b68ad70b1370d",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-01-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-04.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-04.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "624ae04f3eb196e7dea3b04ac4954a2c3193fcc461f8a3bd027d78ab28d3ee36",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-01-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-05.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-05.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "3e7894cb11251c68c82884f9c93e3c226e43eb8c062706e6417f148c102bbbd0",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-01-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-01-06.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-01-06.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "8790452a8245ae5808afb2010e98fa44f1d6eb19ac291026a69288bda782904d",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-01-06.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-02-02.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-02-02.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "df1041fddf00e9db92b0acf434abd8bff86a645da08542816aea398a981ed46c",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-02-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-02-04.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-02-04.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "a8d892630829078f839e7b79f7bc52e19f40a4cb6430211e7163b5be58f314f8",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-02-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-01.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-03-01.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "d328d5f818ca89b5502da5cb3290529c1376d68149fa8f83c9be27b29ed8f8c4",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-03-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-02.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-03-02.mp3",
+    "old_voice_ids": [
+      "teen_female_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "31365f7dddb0d4af8f1e7f9370c2c2a968144a162b7ec207a773d5e08d440627",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-03-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-03.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-03-03.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "1efa4e8ec39b013bb90d2c5540f9e66ed34e4a79e8e636ed9d3dc6df1cb05654",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-03-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-04.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-03-04.mp3",
+    "old_voice_ids": [
+      "teen_female_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "32213a1e892aea4eab531b9ba4194f083d5f0dba919c9bd023e18e4d398ed16a",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-03-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/komunikasi-hubungan-sosial-dialogue-03-05.mp3",
+    "output": "audio/praktis/komunikasi-hubungan-sosial-dialogue-03-05.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "778bd8b1874b3575a2c66ab5c3f9298ac753b1b79d5708a3645b5d29cb7b0caf",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\komunikasi-hubungan-sosial-dialogue-03-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-01.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-01-01.mp3",
+    "old_voice_ids": [
+      "teen_female_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_c"
+    ],
+    "sha256": "d9620a2e5efe67961c07633f3d2c282bb61b5b2e183d5682c5ab8265cf069de7",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-01-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-02.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-01-02.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "9258d7681a7a4dea4049a0dd2e1615f6b0d6fba759d1e7dfc27a547f26c34679",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-01-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-03.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-01-03.mp3",
+    "old_voice_ids": [
+      "teen_female_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_c"
+    ],
+    "sha256": "a8ce76d974e854a495d6134c774a7c1ba3ec4d0ec9afcb570636e8626fc2c0d4",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-01-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-04.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-01-04.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "72ef18961325555ca819b03e8aca00cd478d660288f849d77f154a5e1f94f5a9",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-01-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-01-05.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-01-05.mp3",
+    "old_voice_ids": [
+      "teen_female_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_c"
+    ],
+    "sha256": "7ad5c9618a21ad5d27df1b5a03714676360c5e2301872ef035d7b8b281daa2c1",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-01-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-01.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-02-01.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "776d9d240bb54a8eef7f29816f67bcf273776f7d06a183bcb315e598f3c85ca8",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-02-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-02.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-02-02.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_c"
+    ],
+    "sha256": "1090505994ce00b23141cf1b5349119da386ab8d25a6995d85bf1994549a7ca7",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-02-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-03.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-02-03.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_c"
+    ],
+    "sha256": "90c253a6952e7f28f16f55924b57d034ee325b9449b825b7cbea8e5b794f8863",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-02-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-04.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-02-04.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "8f0eb5e5bfc5f838c40a21027663586ae83c3055558572314253384d69e396ec",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-02-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-02-05.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-02-05.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_c"
+    ],
+    "sha256": "7ad5c9618a21ad5d27df1b5a03714676360c5e2301872ef035d7b8b281daa2c1",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-02-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-02.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-03-02.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "3d956637b8a8e748326127bbadedd3f6063708e263999180407ba8590a064b51",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-03-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/pekerjaan-kantor-dialogue-03-04.mp3",
+    "output": "audio/praktis/pekerjaan-kantor-dialogue-03-04.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "1c6f9ddb85aed8b6fc8e6079f8cfa4b01c448637c53d1ac7734caafc9db8a42f",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\pekerjaan-kantor-dialogue-03-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-01.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-01-01.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_b"
+    ],
+    "sha256": "59f98d6b2d56748009a91993e29d7e97e43ff193beed7cfc7f2b01045f3a9831",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-01-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-03.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-01-03.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_b"
+    ],
+    "sha256": "b6f5daa80d38d31f6265d7571a6b73fed9be2ad0c9ff38cf2267f6605c1690ef",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-01-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-01-05.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-01-05.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_b"
+    ],
+    "sha256": "6974cee37c2e72de2a1ee5b719f33a4d3ab4506f603d996718685df6ca882492",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-01-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-02.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-02-02.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "266f7b61e5a0bbaad1d0052518db9c626ea26ed3bbdfec2f62bfdb3392aabc48",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-02-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-02-04.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-02-04.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "6206e40fd048edd70ff8153ad0fc97e716253b86bb058f64da1af47b6c4513a4",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-02-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-01.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-03-01.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "988f4a16b1fe2e5bcb00b5546ebd84417c93a1050a1cf73c7d4502e76a7b52ee",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-03-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-02.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-03-02.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_b"
+    ],
+    "sha256": "34f459b4fc4abf1dd2559de9c34c64089a3befda82776ef1fa4f49673f620374",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-03-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-03.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-03-03.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_b"
+    ],
+    "sha256": "f23e5c7957647da285feda31ae91ca4faed841b3357532d6f1c2e93a158c725a",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-03-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-04.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-03-04.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "40ead6d7c4128d37fd413134f17315eac00682c49000c842be78187e672f6b12",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-03-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-05.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-03-05.mp3",
+    "old_voice_ids": [
+      "adult_female_c"
+    ],
+    "new_voice_ids": [
+      "adult_female_b"
+    ],
+    "sha256": "6dcc55d359ea464ea9d73937ed5f1f0eb1000567f436289bf0e4b7849de29d69",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-03-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/restoran-makanan-dialogue-03-06.mp3",
+    "output": "audio/praktis/restoran-makanan-dialogue-03-06.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "7b7210cead94b0c77bc15de6aab124070631968d185df5d7b9fb5869bf54f04a",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\restoran-makanan-dialogue-03-06.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-01-02.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-01-02.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "3f2cf483601474c39dcd585cbdecd2676d76b0c314c37b3f5e722783fda0bba6",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-01-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-01-04.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-01-04.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "82eed8900d58173ba591539eae3b187ea1c103d4e861121f01c7345e079d437a",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-01-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-01-06.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-01-06.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "ee6ed903b8e3b0b3953737b1ce44ba001e3139a7d755dcc7121b946879d52cb1",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-01-06.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-02-01.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-02-01.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "3dee13aedb103f3a7fa57b3405d64768055111687997fb5fa30b4d1b683b621e",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-02-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-02-02.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-02-02.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "f91f0073f42b109b349c3456d1f3e571390b4f67b6981d06bb7a56aca3e44668",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-02-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-02-03.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-02-03.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "13b9acebc11e6ec110b30a4a62a22605680a9feae7520d55a744757f0cbc40bd",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-02-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-02-04.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-02-04.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "2e8e1b322b2776860e5e9155ec0041b8e1ba90e27498e43d7530ac5c2c705503",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-02-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-02-05.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-02-05.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "694bd5457664eda53a07a42d2af39504e513f263e6c2a048b8c2e83587fd98bb",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-02-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-02-06.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-02-06.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "45c7870eb180b1e024c69f2a41ded3037b88f03fc465a9b864b5f4e0563e63a1",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-02-06.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-03-02.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-03-02.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "19b8ffa6b892c07067ddb5e6bed1d3c84b4282135d6f65e9109ab59862ea8a52",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-03-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-03-03.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-03-03.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "1301777a5c6676a23fe433ec8123ce8979f4d4f4a301f3913b3aa7817725b072",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-03-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-03-04.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-03-04.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "4f609c0d118c9e17d1ac8928f83b8be543e4d2573f3e4fad120111469467708d",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-03-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/salam-perkenalan-dialogue-03-05.mp3",
+    "output": "audio/praktis/salam-perkenalan-dialogue-03-05.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "29492b2119ad8e6a1e40f6057ed723fd0f81834aff8cf0a9da8d533f54e769ee",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\salam-perkenalan-dialogue-03-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-01.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-01-01.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "fc66c2a86dc0002f7351127dc03f080ee66db60b0477f28450c9065f654e71e2",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-01-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-02.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-01-02.mp3",
+    "old_voice_ids": [
+      "adult_female_b"
+    ],
+    "new_voice_ids": [
+      "adult_female_c"
+    ],
+    "sha256": "962da675856fd4f630610c70e9a7a16d4fc3069e290542813c0c4fbd48419d57",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-01-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-03.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-01-03.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "03e8d41a28a5b36b9da7610e88930f092774357447946754093ab302589821ba",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-01-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-04.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-01-04.mp3",
+    "old_voice_ids": [
+      "adult_female_b"
+    ],
+    "new_voice_ids": [
+      "adult_female_c"
+    ],
+    "sha256": "3c718ff2481a838f37dd7cc51cd974b230f7abf72a67f369ec70080fb7bb9df5",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-01-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-01-05.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-01-05.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "7702068809dda1da1202cefab4d4c8a7c92000eb011ee0bae77ce19f95417c2a",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-01-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-01.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-03-01.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "455aa0d7c174b3cc0bf3779d0bfe7669652b671b7577ae5aeb0adeaebbde4abc",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-03-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-02.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-03-02.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "583d960c2d3a0bb07d3f1aa1c0c38c1ca82d2aa44ea3bacc9fd5a668578e6e0c",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-03-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-03.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-03-03.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "d1fc1a9da407a634015b810f5ee95e2584d9acf94e85acfde8d983e1a7f5447a",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-03-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-04.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-03-04.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "352204219286edaf7f6d14d36a073d2d34d25db6585a9a9a1ec18c4d2c8c873a",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-03-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/sekolah-pendidikan-dialogue-03-05.mp3",
+    "output": "audio/praktis/sekolah-pendidikan-dialogue-03-05.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_a"
+    ],
+    "sha256": "a6d3ee9658f9c811f770f1c2f1540bed591460de982d33322b11bdb316106691",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\sekolah-pendidikan-dialogue-03-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-01.mp3",
+    "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-01.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "d12bd4a6d783349e67524becefca0d2647dcca854a5486209db3c29d00bb2baa",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\tempat-tinggal-sehari-hari-dialogue-03-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-02.mp3",
+    "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-02.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "76281533c68cd1e1435bf05e62f4ef86d968c40da482a5b1a3785ac827982558",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\tempat-tinggal-sehari-hari-dialogue-03-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-03.mp3",
+    "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-03.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "a436b5e60bb9f8eae36c1fbd34e34bf553da7ee487459572bd6af781d5f8634d",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\tempat-tinggal-sehari-hari-dialogue-03-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-04.mp3",
+    "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-04.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_a"
+    ],
+    "sha256": "da1439308ced172cdd68874eb84af87f015a36248ae815bc9ed49ee507abc0e7",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\tempat-tinggal-sehari-hari-dialogue-03-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-05.mp3",
+    "output": "audio/praktis/tempat-tinggal-sehari-hari-dialogue-03-05.mp3",
+    "old_voice_ids": [
+      "teen_female_c"
+    ],
+    "new_voice_ids": [
+      "teen_female_b"
+    ],
+    "sha256": "5232d85312140f8a5bd97c9d0261ecedb38c21bc102b1bf1d81b9c8f0c7ee952",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\tempat-tinggal-sehari-hari-dialogue-03-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-01.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-01-01.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_c"
+    ],
+    "sha256": "e2b5bea84281d0ef6801d1f120f27c82781e16866238c4eab62f2662bcb668b8",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-01-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-02.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-01-02.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "e4e272b96d54b9668b50525796d30f938a4babae91dad176c1f6d90db53fd446",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-01-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-03.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-01-03.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_c"
+    ],
+    "sha256": "0742aaea2ce88f5373e0f93e619c2e415007262972066775565a0173476bf97d",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-01-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-04.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-01-04.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "a99e9c4407a2aca7b9e3593f94c748749f8dc8984e4875e61367a98b4f4821a2",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-01-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-01-05.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-01-05.mp3",
+    "old_voice_ids": [
+      "teen_female_b"
+    ],
+    "new_voice_ids": [
+      "teen_female_c"
+    ],
+    "sha256": "764f44f276bf8f236c11edee02640d65fe1524a8894df40efe694fb06ed101c9",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-01-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-02-01.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-02-01.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "9c3f307b5941d0e1dcdf10f0da8b6753dbe8326c4a18de484873709aedaaac0e",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-02-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-02-03.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-02-03.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "e899ada5ec5996343117f2c910a4f062d3f3fdcabefca0c65ef9cc5d31b0c276",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-02-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-02-05.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-02-05.mp3",
+    "old_voice_ids": [
+      "teen_male_a"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "2386d7895d847bdad03c5e93c551eeb8ac40ced345f6d4969b1c0562c99bc77a",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-02-05.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-01.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-03-01.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "5f44d47822c6aeee86d3ea5be33fb68fe581986eee3ba3f8a54c2823a34feb82",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-03-01.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-02.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-03-02.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "eee84760b7e79c10945feaa61982f7ae0d528dd015a249bddb01e49f953b5322",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-03-02.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-03.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-03-03.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "42fd01ccfe7eba9640e4bae61036f61412e60d1aacf1b7a8c5ed3a5bf1bf75db",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-03-03.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-04.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-03-04.mp3",
+    "old_voice_ids": [
+      "teen_male_c"
+    ],
+    "new_voice_ids": [
+      "teen_male_b"
+    ],
+    "sha256": "d538836f9a44115c5788cd878b20e0eef8e40bd82536fed5f4bf362393a93a66",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-03-04.mp3"
+  },
+  {
+    "id": "practical-dialogue:audio/praktis/transportasi-perjalanan-dialogue-03-05.mp3",
+    "output": "audio/praktis/transportasi-perjalanan-dialogue-03-05.mp3",
+    "old_voice_ids": [
+      "teen_male_b"
+    ],
+    "new_voice_ids": [
+      "teen_male_c"
+    ],
+    "sha256": "2386d7895d847bdad03c5e93c551eeb8ac40ced345f6d4969b1c0562c99bc77a",
+    "backup": "D:\\fude\\audio-recovery-practical-dialogue-before-qwen\\audio\\praktis\\transportasi-perjalanan-dialogue-03-05.mp3"
+  }
+]
