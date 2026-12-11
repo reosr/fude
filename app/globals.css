@@ -887,7 +887,7 @@ html[data-fude-theme="akari"] {
   background-color: var(--fude-page-bg);
   background-image:
     linear-gradient(180deg, rgba(250, 241, 230, 0.06), rgba(248, 237, 224, 0.10)),
-    url("/images/themes/akari-landscape.webp");
+    url("/images/themes/akari-landscape.png");
   background-position: center top;
   background-size: cover;
   background-attachment: fixed;
