@@ -926,7 +926,7 @@ return (
                     {v.kanji}
                   </FitText>
                 </JapaneseReading>
-                <span className={`mt-2 text-[10px] font-bold px-2 py-1 rounded-md border ${transitivityClass(v)}`}>
+                <span className={`fude-akari-image-card__label mt-2 text-[10px] font-bold px-2 py-1 rounded-md border ${transitivityClass(v)}`}>
                   {transitivityLabel(v)}
                 </span>
                 {matchingForm && (
