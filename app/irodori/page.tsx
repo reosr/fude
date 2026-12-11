@@ -69,7 +69,7 @@ export default function IrodoriPage() {
   ).length;
 
   return (
-    <main className="mx-auto max-w-5xl space-y-7 pb-10">
+    <main className="fude-irodori-index mx-auto max-w-5xl space-y-7 pb-10">
       <div className="pointer-events-none fixed left-3 top-3 z-[55] md:hidden">
         <Link
           href="/"
