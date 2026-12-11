@@ -27,7 +27,7 @@ export const FUDE_THEME_OPTIONS: FudeThemeOption[] = [
   { id: "momiji", name: "Momiji", description: "Marun · Daun musim gugur", surface: "#301C17", background: "#201310", accent: "#D27A4B", secondary: "#E2B96A", text: "#FCF8F0", muted: "#B6AFA8" },
   { id: "umi", name: "Umi", description: "Biru laut · Toska", surface: "#183137", background: "#0E1B20", accent: "#55B8B1", secondary: "#A8DED3", text: "#F6FCFB", muted: "#ACB4B5" },
   { id: "neon-pop", name: "Neon Pop", description: "Cyan soft · Pink pastel · Lime", surface: "#17263E", background: "#0E1424", accent: "#72D9E6", secondary: "#E99BCF", tertiary: "#C7E889", text: "#FDF5FA", muted: "#B1ADB6" },
-  { id: "akari", name: "Akari", description: "Krem hangat · Vermilion · Terang", surface: "#FFF8EF", background: "#F5E9DC", accent: "#B8372A", secondary: "#9A6B12", text: "#2B211A", muted: "#6B5E52" },
+  { id: "akari", name: "Akari", description: "Fajar sakura · Torii · Fuji (terang)", surface: "#FFF9F3", background: "#F6EDE4", accent: "#B74F43", secondary: "#9A6B2E", text: "#342C2B", muted: "#635553" },
   { id: "sumi", name: "Sumi", description: "Arang · Perak · Cap merah", surface: "#1E1E1E", background: "#111111", accent: "#D9D4CB", secondary: "#9C968C", text: "#F5F4F4", muted: "#ACABAB" },
   { id: "tsuki", name: "Tsuki", description: "Malam bulan · Perak biru · Kuning pucat", surface: "#1B222C", background: "#0F1318", accent: "#AFC0DD", secondary: "#E8D79A", text: "#FDFBF5", muted: "#B1B1AE" },
   { id: "kinpaku", name: "Kinpaku", description: "Hitam pekat · Emas daun", surface: "#1B1810", background: "#0C0B09", accent: "#E0B040", secondary: "#F3DFA2", text: "#FEFCF6", muted: "#B1AFAA" },
