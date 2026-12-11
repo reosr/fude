@@ -105,6 +105,99 @@ function ScaleToFit({ children, className = "" }: { children: ReactNode; classNa
   );
 }
 
+// Tab/filter dengan penanda terpilih yang bergeser mulus (dipakai untuk dua baris filter).
+function SlidingTabs<T extends string>({
+  options,
+  value,
+  onChange,
+  variant,
+  className = "",
+}: {
+  options: readonly { key: T; label: string }[];
+  value: string;
+  onChange: (key: T) => void;
+  variant: "solid" | "tonal";
+  className?: string;
+}) {
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const [box, setBox] = useState<{ left: number; top: number; width: number; height: number } | null>(null);
+  const signature = options.map((option) => option.key + option.label).join("|");
+
+  useLayoutEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+    const update = () => {
+      const active = container.querySelector<HTMLElement>('[data-active="true"]');
+      if (!active) return;
+      const next = {
+        left: active.offsetLeft,
+        top: active.offsetTop,
+        width: active.offsetWidth,
+        height: active.offsetHeight,
+      };
+      setBox((prev) =>
+        prev && prev.left === next.left && prev.top === next.top && prev.width === next.width && prev.height === next.height
+          ? prev
+          : next
+      );
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(container);
+    return () => observer.disconnect();
+  }, [value, signature]);
+
+  const solid = variant === "solid";
+
+  return (
+    <div
+      ref={containerRef}
+      className={`relative flex ${
+        solid
+          ? "p-1 rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 backdrop-blur-md"
+          : "gap-2 overflow-x-auto py-0.5"
+      } ${className}`}
+    >
+      {box && (
+        <span
+          aria-hidden="true"
+          className={`pointer-events-none absolute transition-[left,top,width,height] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+            solid
+              ? "rounded-xl bg-[var(--fude-primary)] shadow-[0_6px_18px_-6px_var(--fude-primary)]"
+              : "rounded-full border border-[var(--fude-secondary)]/60 bg-[var(--fude-secondary)]/15"
+          }`}
+          style={{ left: box.left, top: box.top, width: box.width, height: box.height }}
+        />
+      )}
+      {options.map((option) => {
+        const active = option.key === value;
+        return (
+          <button
+            key={option.key}
+            type="button"
+            data-active={active}
+            aria-pressed={active}
+            onClick={() => onChange(option.key)}
+            className={`relative z-10 whitespace-nowrap text-xs transition-colors duration-300 motion-reduce:transition-none ${
+              solid ? "flex-1 rounded-xl px-3 py-2 font-bold" : "shrink-0 rounded-full border px-3.5 py-1.5 font-semibold"
+            } ${
+              solid
+                ? active
+                  ? "text-[rgb(var(--fp-on-accent,255_255_255))]"
+                  : "text-[var(--fude-text-muted)] hover:text-[var(--fude-text)]"
+                : active
+                  ? "border-transparent text-[var(--fude-secondary-text,var(--fude-secondary))]"
+                  : "border-[var(--fude-border)] text-[var(--fude-text-muted)] hover:text-[var(--fude-text)]"
+            }`}
+          >
+            {option.label}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
 export default function Flashcard() {
   const { isAdmin } = useAdminAccess();
   const [deck, setDeck] = useState<(VocabItem & { uid: string })[]>([]);
@@ -454,59 +547,41 @@ useEffect(() => {
       </div>
 
       {!categoryFilter && (
-        <div className="w-full max-w-md flex p-1 rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 backdrop-blur-md relative z-20">
-          {([
+        <SlidingTabs
+          variant="solid"
+          className="w-full max-w-md z-20"
+          options={[
             { key: "minna", label: "Minna no Nihongo" },
             { key: "n3", label: "N3" },
             { key: "irodori", label: "Irodori" },
-          ] as const).map((tab) => (
-            <button
-              key={tab.key}
-              type="button"
-              onClick={() => {
-                setSourceFilter(tab.key);
-                setActiveVocabularyTrack(tab.key);
-                setCurrentIndex(0);
-                setIsFlipped(false);
-                setTimeLeft(TIMER_FRONT * 20);
-              }}
-              className={`flex-1 whitespace-nowrap rounded-xl px-3 py-2 text-xs font-bold transition-all duration-200 ${
-                sourceFilter === tab.key
-                  ? "bg-[var(--fude-primary)] text-[rgb(var(--fp-on-accent,255_255_255))] shadow-[0_6px_18px_-6px_var(--fude-primary)]"
-                  : "text-[var(--fude-text-muted)] hover:text-[var(--fude-text)]"
-              }`}
-            >
-              {tab.label}
-            </button>
-          ))}
-        </div>
+          ] as const}
+          value={sourceFilter}
+          onChange={(key) => {
+            setSourceFilter(key);
+            setActiveVocabularyTrack(key);
+            setCurrentIndex(0);
+            setIsFlipped(false);
+            setTimeLeft(TIMER_FRONT * 20);
+          }}
+        />
       )}
 
-      <div className="w-full max-w-md flex gap-2 overflow-x-auto py-0.5 relative z-20">
-        {([
-          { key: "all", label: "Semua tipe", count: sourceDeck.length },
-          { key: "verbs", label: "Kata kerja", count: verbDeck.length },
-          { key: "general", label: "Kosakata umum", count: generalDeck.length },
-        ] as const).map((filter) => (
-          <button
-            key={filter.key}
-            type="button"
-            onClick={() => {
-              setWordTypeFilter(filter.key);
-              setCurrentIndex(0);
-              setIsFlipped(false);
-              setTimeLeft(TIMER_FRONT * 20);
-            }}
-            className={`shrink-0 whitespace-nowrap rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-all duration-200 ${
-              wordTypeFilter === filter.key
-                ? "border-[var(--fude-secondary)]/60 bg-[var(--fude-secondary)]/15 text-[var(--fude-secondary-text,var(--fude-secondary))]"
-                : "border-[var(--fude-border)] bg-transparent text-[var(--fude-text-muted)] hover:text-[var(--fude-text)]"
-            }`}
-          >
-            {filter.label} ({filter.count})
-          </button>
-        ))}
-      </div>
+      <SlidingTabs
+        variant="tonal"
+        className="w-full max-w-md z-20"
+        options={[
+          { key: "all", label: `Semua tipe (${sourceDeck.length})` },
+          { key: "verbs", label: `Kata kerja (${verbDeck.length})` },
+          { key: "general", label: `Kosakata umum (${generalDeck.length})` },
+        ] as const}
+        value={wordTypeFilter}
+        onChange={(key) => {
+          setWordTypeFilter(key);
+          setCurrentIndex(0);
+          setIsFlipped(false);
+          setTimeLeft(TIMER_FRONT * 20);
+        }}
+      />
 
       <div className="w-full max-w-md flex justify-between items-center text-xs font-bold text-[#A3A099] mt-1 md:mt-4 relative z-20">
         <span>ANTRIAN {safeCurrentIndex + 1} DARI {filteredDeck.length} KARTU</span>
@@ -665,61 +740,59 @@ useEffect(() => {
       </div>
 
       {/* KONTROL */}
-      <div className="flex items-center justify-between w-full max-w-md mt-9 md:mt-12 relative z-20 shrink-0 rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/70 backdrop-blur-xl px-2 py-2 shadow-lg shadow-black/10">
+      <div className="flex items-center gap-1.5 w-fit mt-9 md:mt-12 relative z-20 shrink-0 rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/70 backdrop-blur-xl px-2 py-1.5 shadow-lg shadow-black/10">
         <button
           onClick={handlePrev}
           disabled={isAdvancing}
           aria-label="Kartu sebelumnya"
-          className="w-11 h-11 md:w-12 md:h-12 rounded-full text-[var(--fude-text)] flex items-center justify-center touch-manipulation transition-all duration-200 hover:bg-[var(--fude-surface-raised)] active:scale-90 disabled:opacity-40"
+          className="w-10 h-10 rounded-full text-[var(--fude-text)] flex items-center justify-center touch-manipulation transition-all duration-200 hover:bg-[var(--fude-surface-raised)] active:scale-90 disabled:opacity-40"
         >
-          <ArrowLeft size={20} />
+          <ArrowLeft size={18} />
         </button>
 
-        <div className="flex items-center gap-2 md:gap-3">
-          <button
-            onClick={() => setIsAutoPlay(!isAutoPlay)}
-            aria-label={isAutoPlay ? "Jeda otomatis" : "Putar otomatis"}
-            className={`w-11 h-11 rounded-full flex items-center justify-center touch-manipulation transition-all duration-200 active:scale-90 ${
-              isAutoPlay
-                ? "bg-[var(--fude-secondary)]/20 text-[var(--fude-secondary-text,var(--fude-secondary))]"
-                : "text-[var(--fude-text-muted)] hover:text-[var(--fude-text)] hover:bg-[var(--fude-surface-raised)]"
-            }`}
-          >
-            {isAutoPlay ? <Pause size={18} /> : <Play size={18} />}
-          </button>
+        <button
+          onClick={() => setIsAutoPlay(!isAutoPlay)}
+          aria-label={isAutoPlay ? "Jeda otomatis" : "Putar otomatis"}
+          className={`w-10 h-10 rounded-full flex items-center justify-center touch-manipulation transition-all duration-200 active:scale-90 ${
+            isAutoPlay
+              ? "bg-[var(--fude-secondary)]/20 text-[var(--fude-secondary-text,var(--fude-secondary))]"
+              : "text-[var(--fude-text-muted)] hover:text-[var(--fude-text)] hover:bg-[var(--fude-surface-raised)]"
+          }`}
+        >
+          {isAutoPlay ? <Pause size={17} /> : <Play size={17} />}
+        </button>
 
-          <button
-            onClick={() => {
-              const nextIsFlipped = !isFlipped;
-              setIsFlipped(nextIsFlipped);
-              setTimeLeft((nextIsFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
-            }}
-            aria-label="Balik kartu"
-            className="w-14 h-14 rounded-full bg-[linear-gradient(135deg,var(--fude-primary),var(--fude-primary-strong))] text-[rgb(var(--fp-on-accent,255_255_255))] flex items-center justify-center touch-manipulation shadow-[0_10px_28px_-8px_var(--fude-primary)] transition-all duration-200 hover:brightness-110 active:scale-90"
-          >
-            <RotateCcw size={22} />
-          </button>
+        <button
+          onClick={() => {
+            const nextIsFlipped = !isFlipped;
+            setIsFlipped(nextIsFlipped);
+            setTimeLeft((nextIsFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
+          }}
+          aria-label="Balik kartu"
+          className="w-12 h-12 rounded-full bg-[linear-gradient(135deg,var(--fude-primary),var(--fude-primary-strong))] text-[rgb(var(--fp-on-accent,255_255_255))] flex items-center justify-center touch-manipulation shadow-[0_8px_22px_-8px_var(--fude-primary)] transition-all duration-200 hover:brightness-110 active:scale-90"
+        >
+          <RotateCcw size={20} />
+        </button>
 
-          <button
-            onClick={toggleMemorized}
-            aria-label={isMemorized ? "Batalkan hafal" : "Tandai hafal"}
-            className={`w-11 h-11 rounded-full flex items-center justify-center touch-manipulation transition-all duration-200 active:scale-90 ${
-              isMemorized
-                ? "bg-emerald-500/20 text-emerald-500"
-                : "text-[var(--fude-text-muted)] hover:text-emerald-500 hover:bg-[var(--fude-surface-raised)]"
-            }`}
-          >
-            <CheckCircle2 size={18} />
-          </button>
-        </div>
+        <button
+          onClick={toggleMemorized}
+          aria-label={isMemorized ? "Batalkan hafal" : "Tandai hafal"}
+          className={`w-10 h-10 rounded-full flex items-center justify-center touch-manipulation transition-all duration-200 active:scale-90 ${
+            isMemorized
+              ? "bg-emerald-500/20 text-emerald-500"
+              : "text-[var(--fude-text-muted)] hover:text-emerald-500 hover:bg-[var(--fude-surface-raised)]"
+          }`}
+        >
+          <CheckCircle2 size={17} />
+        </button>
 
         <button
           onClick={handleNext}
           disabled={isAdvancing}
           aria-label="Kartu berikutnya"
-          className="w-11 h-11 md:w-12 md:h-12 rounded-full text-[var(--fude-text)] flex items-center justify-center touch-manipulation transition-all duration-200 hover:bg-[var(--fude-surface-raised)] active:scale-90 disabled:opacity-40"
+          className="w-10 h-10 rounded-full text-[var(--fude-text)] flex items-center justify-center touch-manipulation transition-all duration-200 hover:bg-[var(--fude-surface-raised)] active:scale-90 disabled:opacity-40"
         >
-          <ArrowRight size={20} />
+          <ArrowRight size={18} />
         </button>
       </div>
 
