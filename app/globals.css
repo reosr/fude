@@ -1496,7 +1496,7 @@ html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#293D52]"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#202A35]"] {
   background-color: #EAF1F8 !important;
 }
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#80619B]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#80619B]/"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2A2333]"],
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#392B4D]"] {
   background-color: #F8EAE5 !important;
