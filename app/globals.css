@@ -1984,17 +1984,18 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card > span:last-of-type {
   font-weight: 800 !important;
 }
 
-/* Scrollbars collapse completely while idle, including the reserved gutter.
-   Scrolling expands the full track briefly, then collapses it again. */
+/* Keep a constant 6px scrollbar footprint on desktop so showing/hiding
+   its thumb never changes the page's available content width. The track and
+   thumb are visually transparent while idle; only the thumb appears on scroll. */
 html[data-fude-theme],
 html[data-fude-theme] * {
-  scrollbar-width: none;
+  scrollbar-width: thin;
   scrollbar-color: transparent transparent;
 }
 html[data-fude-theme]::-webkit-scrollbar,
 html[data-fude-theme] *::-webkit-scrollbar {
-  width: 0;
-  height: 0;
+  width: 6px;
+  height: 6px;
 }
 html[data-fude-theme]::-webkit-scrollbar-track,
 html[data-fude-theme] *::-webkit-scrollbar-track {
@@ -2003,18 +2004,13 @@ html[data-fude-theme] *::-webkit-scrollbar-track {
 html[data-fude-theme]::-webkit-scrollbar-thumb,
 html[data-fude-theme] *::-webkit-scrollbar-thumb {
   background: transparent !important;
-  border: 0;
+  border: 2px solid transparent;
   border-radius: 999px;
+  background-clip: content-box;
 }
 html[data-fude-theme].fude-scroll-active,
 html[data-fude-theme] .fude-scroll-active {
-  scrollbar-width: thin;
   scrollbar-color: var(--fude-primary) transparent;
-}
-html[data-fude-theme].fude-scroll-active::-webkit-scrollbar,
-html[data-fude-theme] .fude-scroll-active::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
 }
 html[data-fude-theme].fude-scroll-active::-webkit-scrollbar-thumb,
 html[data-fude-theme] .fude-scroll-active::-webkit-scrollbar-thumb {
@@ -2027,8 +2023,7 @@ html[data-fude-theme] .fude-scroll-active::-webkit-scrollbar-thumb:hover {
   background: var(--fude-primary-strong) !important;
 }
 
-/* Touch devices keep the scrollbar out of the way completely; native touch
-   scrolling and momentum scrolling remain available. */
+/* Touch devices keep native swipe scrolling without reserving a desktop gutter. */
 @media (hover: none) and (pointer: coarse) {
   html[data-fude-theme],
   html[data-fude-theme] * {
