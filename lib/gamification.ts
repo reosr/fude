@@ -1,4 +1,3 @@
-
 import { notifyFudeLocalDataChanged } from "./supabase/events";
 import { getProgress } from "./progress";
 
@@ -70,8 +69,8 @@ export const JLPT_LEVEL_TOKEN_REWARDS: Record<string, number> = {
 // =====================================================
 
 export type FudeAudioSpeed = 0.75 | 0.85 | 0.9 | 1 | 1.15;
-export type FudeThemeId = "default" | "sakura" | "matcha" | "yoru" | "fuji" | "momiji" | "umi" | "neon-pop" | "akari";
-const FUDE_THEME_IDS: readonly FudeThemeId[] = ["default", "sakura", "matcha", "yoru", "fuji", "momiji", "umi", "neon-pop", "akari", ""];
+export type FudeThemeId = "default" | "sakura" | "matcha" | "yoru" | "fuji" | "momiji" | "umi" | "neon-pop" | "akari" | "sumi" | "tsuki" | "kinpaku";
+const FUDE_THEME_IDS: readonly FudeThemeId[] = ["default", "sakura", "matcha", "yoru", "fuji", "momiji", "umi", "neon-pop", "akari", "sumi", "tsuki", "kinpaku"];
 export function isFudeThemeId(value: unknown): value is FudeThemeId {
   return typeof value === "string" && FUDE_THEME_IDS.includes(value as FudeThemeId);
 }
