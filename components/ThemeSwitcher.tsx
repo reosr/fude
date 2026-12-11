@@ -304,72 +304,70 @@ export default function ThemeSwitcher() {
         {renderTranslationPopover("fude-translation-popover-desktop")}
       </div>
 
-      {/* Mobile: a compact handle peeks from the edge; tools expand above it. */}
-      <div className="relative block h-10 w-8 md:hidden">
-        {!isDockOpen ? (
+      {/* Mobile: centered edge dock. The handle stays on the middle line while
+          the two tools expand symmetrically above and below it. */}
+      <div className="relative block h-0 w-14 md:hidden">
+        <div
+          className={
+            "absolute right-0 top-0 z-[80] flex h-[104px] w-14 -translate-y-1/2 flex-col items-center justify-between rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
+            (isDockOpen
+              ? "translate-x-0 opacity-100"
+              : "pointer-events-none translate-x-5 opacity-0")
+          }
+          aria-hidden={!isDockOpen}
+        >
           <button
             type="button"
-            aria-label="Buka menu Terjemahan dan Tema"
-            aria-expanded={false}
-            aria-controls="fude-mobile-quick-tools"
-            onClick={toggleMobileDock}
-            className="absolute right-0 top-0 flex h-9 w-8 translate-x-[18px] items-center justify-center rounded-l-xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/80 text-[var(--fude-text-muted)] opacity-75 shadow-lg shadow-black/20 backdrop-blur-xl transition duration-300 hover:translate-x-0 hover:opacity-100 focus-visible:translate-x-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+            aria-label="Buka terjemahan"
+            title="Terjemahan"
+            aria-expanded={isTranslationOpen}
+            aria-controls="fude-translation-popover-mobile"
+            tabIndex={isDockOpen ? 0 : -1}
+            onClick={toggleTranslation}
+            className={
+              "flex h-10 w-10 items-center justify-center rounded-xl transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] " +
+              (isTranslationOpen
+                ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]"
+                : "text-[var(--fude-text-muted)]")
+            }
           >
-            <ChevronLeft size={15} strokeWidth={2.3} />
+            <Languages size={19} strokeWidth={2.1} />
           </button>
-        ) : (
-          <>
-            <span className="block h-10 w-8" aria-hidden="true" />
-            <div
-              id="fude-mobile-quick-tools"
-              className="absolute bottom-0 right-0 z-[80] flex w-12 flex-col items-center gap-1 rounded-l-xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1 shadow-xl shadow-black/20 backdrop-blur-2xl animate-in slide-in-from-right-3 fade-in duration-200"
-            >
-              <button
-                type="button"
-                aria-label="Buka terjemahan"
-                title="Terjemahan"
-                aria-expanded={isTranslationOpen}
-                aria-controls="fude-translation-popover-mobile"
-                onClick={toggleTranslation}
-                className={
-                  "flex h-9 w-9 items-center justify-center rounded-lg transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] " +
-                  (isTranslationOpen ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]" : "text-[var(--fude-text-muted)]")
-                }
-              >
-                <Languages size={18} strokeWidth={2.1} />
-              </button>
-              <button
-                type="button"
-                aria-label="Tema"
-                title="Tema"
-                aria-expanded={isThemeOpen}
-                aria-controls="fude-theme-options-mobile"
-                onClick={toggleThemeMenu}
-                className={
-                  "flex h-9 w-9 items-center justify-center rounded-lg transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] " +
-                  (isThemeOpen
-                    ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]"
-                    : "text-[var(--fude-text-muted)]")
-                }
-              >
-                <Palette size={18} strokeWidth={2.1} />
-              </button>
-              <button
-                type="button"
-                aria-label="Tutup menu Terjemahan dan Tema"
-                aria-expanded={true}
-                aria-controls="fude-mobile-quick-tools"
-                onClick={toggleMobileDock}
-                className="flex h-8 w-8 items-center justify-center rounded-lg text-[var(--fude-text-muted)] transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
-              >
-                <ChevronRight size={15} strokeWidth={2.3} />
-              </button>
-            </div>
-          </>
-        )}
+          <button
+            type="button"
+            aria-label="Tema"
+            title="Tema"
+            aria-expanded={isThemeOpen}
+            aria-controls="fude-theme-options-mobile"
+            tabIndex={isDockOpen ? 0 : -1}
+            onClick={toggleThemeMenu}
+            className={
+              "flex h-10 w-10 items-center justify-center rounded-xl transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] " +
+              (isThemeOpen
+                ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]"
+                : "text-[var(--fude-text-muted)]")
+            }
+          >
+            <Palette size={19} strokeWidth={2.1} />
+          </button>
+        </div>
+
+        <button
+          type="button"
+          aria-label={isDockOpen ? "Tutup menu Terjemahan dan Tema" : "Buka menu Terjemahan dan Tema"}
+          aria-expanded={isDockOpen}
+          aria-controls="fude-mobile-quick-tools"
+          onClick={toggleMobileDock}
+          className="absolute right-0 top-0 z-[82] flex h-10 w-6 translate-x-3 -translate-y-1/2 items-center justify-center rounded-l-xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)] text-[var(--fude-text-muted)] shadow-lg shadow-black/20 backdrop-blur-xl transition-[background-color,color,transform] duration-300 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+        >
+          {isDockOpen
+            ? <ChevronRight size={15} strokeWidth={2.3} />
+            : <ChevronLeft size={15} strokeWidth={2.3} />}
+        </button>
 
         {isDockOpen && renderThemePopover("fude-theme-options-mobile")}
         {renderTranslationPopover("fude-translation-popover-mobile")}
+      </div>
       </div>
     </div>
   );
