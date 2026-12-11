@@ -62,17 +62,16 @@ export default function ThemeSwitcher() {
   }, []);
 
   useEffect(() => {
-    if (!isDockOpen || !isMobileViewport()) return;
+    // The icon rail and whichever tool panel is open behave as one package.
+    // Do not fold the mobile rail while a tool panel is in use.
+    if (!isDockOpen || !isMobileViewport() || isThemeOpen || isTranslationOpen) return;
 
     const timeout = window.setTimeout(() => {
-      // Fold only the icon rail. A translation panel stays open until
-      // the user explicitly clicks outside it.
       setIsDockOpen(false);
-      setIsThemeOpen(false);
     }, MOBILE_IDLE_CLOSE_MS);
 
     return () => window.clearTimeout(timeout);
-  }, [isDockOpen, mobileActivity]);
+  }, [isDockOpen, isThemeOpen, isTranslationOpen, mobileActivity]);
 
   useEffect(() => {
     if (!isDockOpen && !isThemeOpen && !isTranslationOpen) return;
@@ -105,11 +104,8 @@ export default function ThemeSwitcher() {
   };
 
   const closeDockOnDesktop = () => {
-    if (!isMobileViewport()) {
+    if (!isMobileViewport() && !isThemeOpen && !isTranslationOpen) {
       setIsDockOpen(false);
-      setIsThemeOpen(false);
-      // Do not close the translator on mouseleave. It has its own
-      // lifetime and is dismissed only by the outside-click handler.
     }
   };
 
@@ -142,7 +138,12 @@ export default function ThemeSwitcher() {
     if (isMobileViewport()) setMobileActivity((value) => value + 1);
   };
 
-  const closeTranslation = () => setIsTranslationOpen(false);
+  const closeTranslation = () => {
+    setIsTranslationOpen(false);
+    // Closing the tool also closes its desktop icon rail as one package.
+    // On mobile the rail remains available briefly, then auto-hides.
+    if (!isMobileViewport()) setIsDockOpen(false);
+  };
 
   const selectTheme = (themeId: FudeThemeId) => {
     saveFudeProfile({ themeId });
