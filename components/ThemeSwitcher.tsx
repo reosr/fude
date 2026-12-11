@@ -308,7 +308,7 @@ export default function ThemeSwitcher() {
       <div className="relative block h-0 w-14 md:hidden">
         <div
           className={
-            "absolute right-[-56px] top-0 z-[80] flex -translate-y-1/2 items-center will-change-transform transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
+            "absolute right-[-56px] top-0 z-[80] flex h-[104px] -translate-y-1/2 items-center rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 shadow-xl shadow-black/20 backdrop-blur-2xl will-change-transform transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
             (isDockOpen ? "-translate-x-14" : "translate-x-0")
           }
         >
@@ -318,17 +318,17 @@ export default function ThemeSwitcher() {
             aria-expanded={isDockOpen}
             aria-controls="fude-mobile-quick-tools"
             onClick={toggleMobileDock}
-            className="flex h-10 w-6 shrink-0 items-center justify-center rounded-l-xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)] text-[var(--fude-text-muted)] shadow-lg shadow-black/20 backdrop-blur-xl transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+            className="flex h-8 w-5 shrink-0 items-center justify-center bg-transparent text-[var(--fude-text-muted)] transition-colors duration-200 hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
           >
             {isDockOpen
-              ? <ChevronRight size={15} strokeWidth={2.3} />
-              : <ChevronLeft size={15} strokeWidth={2.3} />}
+              ? <ChevronRight size={12} strokeWidth={2.4} />
+              : <ChevronLeft size={12} strokeWidth={2.4} />}
           </button>
 
           <div
             id="fude-mobile-quick-tools"
             className={
-              "flex h-[104px] w-14 shrink-0 flex-col items-center justify-between rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl transition-opacity duration-200 touch-none overscroll-contain " +
+              "flex h-full w-14 shrink-0 flex-col items-center justify-between rounded-none border-0 bg-transparent p-1.5 shadow-none transition-opacity duration-200 touch-none overscroll-contain " +
               (isDockOpen ? "opacity-100" : "pointer-events-none opacity-0")
             }
             aria-hidden={!isDockOpen}
