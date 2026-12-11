@@ -1236,3 +1236,40 @@ html[data-fude-theme="akari"] ::-webkit-scrollbar-track { background:var(--fude-
 html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb { background:#C17A65; border-radius:6px; }
 html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb:hover { background:var(--fude-primary-strong); }
 
+
+
+/* Akari material readability: replace leftover pale legacy copy with ink-brown. */
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#A9A398]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#C8C2B8]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#B6B0A5]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#C5C0B7]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#D6D0C5]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#C9C3B8]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#C8A9EA]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#D6C9E6]"] {
+  color: #654A3A !important;
+  font-weight: 550 !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#817A73]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#746F65]"] {
+  color: #745B49 !important;
+  font-weight: 550 !important;
+}
+
+/* Akari stroke-order artwork uses dark ink strokes on the light paper panel. */
+html[data-fude-theme="akari"] .fude-kanji-stroke-panel {
+  background-color: #F0E0CC !important;
+  border-color: rgba(117, 77, 55, 0.34) !important;
+}
+html[data-fude-theme="akari"] .fude-kana-stroke-panel {
+  background-color: rgba(255, 249, 240, 0.94) !important;
+  border-color: rgba(117, 77, 55, 0.30) !important;
+}
+html[data-fude-theme="akari"] .fude-kana-stroke-art {
+  filter: none !important;
+}
+html[data-fude-theme="akari"] .fude-kanji-stroke-caption {
+  color: #873F33 !important;
+  background-color: rgba(182, 93, 75, 0.13) !important;
+  font-weight: 700 !important;
+}
