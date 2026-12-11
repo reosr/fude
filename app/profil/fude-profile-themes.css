@@ -1,0 +1,437 @@
+/* Token warna halaman Profil Fude, satu blok per tema.
+   Dipakai sebagai rgb(var(--fp-xxx)) atau rgb(var(--fp-xxx) / alpha) supaya bisa transparan.
+   Tema dipilih lewat <html data-fude-theme="..."> (diatur FudeThemeManager). */
+
+/* Default */
+:root,
+:root[data-fude-theme="default"] {
+  --fp-bg: 18 17 16;
+  --fp-hero-base: 17 19 21;
+  --fp-hero-start: 42 26 27;
+  --fp-card: 25 25 24;
+  --fp-card-deep: 23 22 21;
+  --fp-card-raised: 33 27 23;
+  --fp-card-a: 37 32 25;
+  --fp-card-b: 39 27 27;
+  --fp-card-c: 34 33 39;
+  --fp-track: 48 45 41;
+  --fp-btn: 51 49 46;
+  --fp-btn-hover: 68 65 61;
+  --fp-input-border: 81 70 56;
+  --fp-accent: 201 52 56;
+  --fp-accent-deep: 146 39 44;
+  --fp-on-accent: 255 255 255;
+  --fp-gold: 184 134 11;
+  --fp-gold-bright: 217 182 109;
+  --fp-gold-soft: 208 167 79;
+  --fp-gold-pale: 231 210 161;
+  --fp-gold-dark: 121 96 47;
+  --fp-text: 241 235 221;
+  --fp-muted: 163 160 153;
+  --fp-dim: 129 122 115;
+  --fp-info: 143 184 232;
+  --fp-info-border: 134 169 208;
+  --fp-info-card: 32 35 42;
+  --fp-success: 142 216 180;
+  --fp-success-border: 38 155 112;
+  --fp-success-card: 29 41 35;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Sakura */
+:root[data-fude-theme="sakura"] {
+  --fp-bg: 23 15 22;
+  --fp-hero-base: 26 17 25;
+  --fp-hero-start: 71 43 59;
+  --fp-card: 34 22 32;
+  --fp-card-deep: 29 19 27;
+  --fp-card-raised: 40 26 37;
+  --fp-card-a: 45 32 41;
+  --fp-card-b: 48 29 40;
+  --fp-card-c: 43 28 38;
+  --fp-track: 68 54 65;
+  --fp-btn: 72 59 69;
+  --fp-btn-hover: 93 81 90;
+  --fp-input-border: 100 75 89;
+  --fp-accent: 216 121 156;
+  --fp-accent-deep: 177 100 129;
+  --fp-on-accent: 23 15 22;
+  --fp-gold: 195 154 170;
+  --fp-gold-bright: 233 185 202;
+  --fp-gold-soft: 231 177 196;
+  --fp-gold-pale: 242 213 223;
+  --fp-gold-dark: 103 80 90;
+  --fp-text: 253 248 250;
+  --fp-muted: 179 173 177;
+  --fp-dim: 138 132 136;
+  --fp-info: 169 184 240;
+  --fp-info-border: 140 150 196;
+  --fp-info-card: 40 32 44;
+  --fp-success: 168 217 184;
+  --fp-success-border: 139 177 152;
+  --fp-success-card: 40 35 40;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Matcha */
+:root[data-fude-theme="matcha"] {
+  --fp-bg: 17 26 21;
+  --fp-hero-base: 19 29 23;
+  --fp-hero-start: 48 64 47;
+  --fp-card: 24 35 27;
+  --fp-card-deep: 21 31 24;
+  --fp-card-raised: 27 40 30;
+  --fp-card-a: 37 45 34;
+  --fp-card-b: 33 46 34;
+  --fp-card-c: 32 42 32;
+  --fp-track: 56 68 58;
+  --fp-btn: 60 72 62;
+  --fp-btn-hover: 82 93 83;
+  --fp-input-border: 85 90 69;
+  --fp-accent: 145 177 124;
+  --fp-accent-deep: 119 147 103;
+  --fp-on-accent: 17 26 21;
+  --fp-gold: 179 170 131;
+  --fp-gold-bright: 215 201 155;
+  --fp-gold-soft: 207 198 151;
+  --fp-gold-pale: 231 223 195;
+  --fp-gold-dark: 92 92 72;
+  --fp-text: 251 250 245;
+  --fp-muted: 176 178 173;
+  --fp-dim: 134 138 133;
+  --fp-info: 143 184 232;
+  --fp-info-border: 118 152 190;
+  --fp-info-card: 31 43 41;
+  --fp-success: 197 222 138;
+  --fp-success-border: 161 183 115;
+  --fp-success-card: 35 46 33;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Yoru */
+:root[data-fude-theme="yoru"] {
+  --fp-bg: 17 19 32;
+  --fp-hero-base: 18 20 35;
+  --fp-hero-start: 46 46 78;
+  --fp-card: 22 24 43;
+  --fp-card-deep: 20 22 38;
+  --fp-card-raised: 25 27 49;
+  --fp-card-a: 34 35 54;
+  --fp-card-b: 33 34 56;
+  --fp-card-c: 31 32 51;
+  --fp-track: 53 54 76;
+  --fp-btn: 57 59 80;
+  --fp-btn-hover: 80 81 100;
+  --fp-input-border: 77 75 109;
+  --fp-accent: 154 139 215;
+  --fp-accent-deep: 127 115 178;
+  --fp-on-accent: 17 19 32;
+  --fp-gold: 164 155 203;
+  --fp-gold-bright: 196 185 241;
+  --fp-gold-soft: 191 179 238;
+  --fp-gold-pale: 220 213 247;
+  --fp-gold-dark: 85 82 111;
+  --fp-text: 249 248 254;
+  --fp-muted: 175 175 183;
+  --fp-dim: 133 134 143;
+  --fp-info: 127 178 240;
+  --fp-info-border: 105 146 198;
+  --fp-info-card: 29 34 54;
+  --fp-success: 142 216 192;
+  --fp-success-border: 117 177 160;
+  --fp-success-card: 30 38 50;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Fuji */
+:root[data-fude-theme="fuji"] {
+  --fp-bg: 16 26 37;
+  --fp-hero-base: 17 28 40;
+  --fp-hero-start: 41 65 85;
+  --fp-card: 20 35 49;
+  --fp-card-deep: 18 31 44;
+  --fp-card-raised: 23 40 56;
+  --fp-card-a: 32 46 60;
+  --fp-card-b: 29 46 62;
+  --fp-card-c: 28 43 57;
+  --fp-track: 51 67 82;
+  --fp-btn: 56 71 86;
+  --fp-btn-hover: 78 92 106;
+  --fp-input-border: 75 97 114;
+  --fp-accent: 131 184 223;
+  --fp-accent-deep: 108 152 186;
+  --fp-on-accent: 16 26 37;
+  --fp-gold: 163 188 205;
+  --fp-gold-bright: 195 224 242;
+  --fp-gold-soft: 187 219 240;
+  --fp-gold-pale: 219 236 247;
+  --fp-gold-dark: 84 101 115;
+  --fp-text: 249 252 254;
+  --fp-muted: 174 180 185;
+  --fp-dim: 132 139 146;
+  --fp-info: 179 196 245;
+  --fp-info-border: 146 162 203;
+  --fp-info-card: 31 44 60;
+  --fp-success: 142 216 180;
+  --fp-success-border: 117 178 151;
+  --fp-success-card: 28 46 55;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Momiji */
+:root[data-fude-theme="momiji"] {
+  --fp-bg: 32 19 16;
+  --fp-hero-base: 34 20 17;
+  --fp-hero-start: 74 43 31;
+  --fp-card: 41 24 20;
+  --fp-card-deep: 37 22 18;
+  --fp-card-raised: 46 27 22;
+  --fp-card-a: 52 35 25;
+  --fp-card-b: 54 32 24;
+  --fp-card-c: 50 31 23;
+  --fp-track: 72 54 49;
+  --fp-btn: 77 59 53;
+  --fp-btn-hover: 97 81 75;
+  --fp-input-border: 101 75 48;
+  --fp-accent: 210 122 75;
+  --fp-accent-deep: 174 101 63;
+  --fp-on-accent: 32 19 16;
+  --fp-gold: 191 155 90;
+  --fp-gold-bright: 226 185 106;
+  --fp-gold-soft: 224 177 102;
+  --fp-gold-pale: 238 213 166;
+  --fp-gold-dark: 106 82 50;
+  --fp-text: 252 248 240;
+  --fp-muted: 182 175 168;
+  --fp-dim: 142 134 128;
+  --fp-info: 143 184 232;
+  --fp-info-border: 121 151 189;
+  --fp-info-card: 45 35 35;
+  --fp-success: 168 216 160;
+  --fp-success-border: 141 177 131;
+  --fp-success-card: 47 38 29;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Umi */
+:root[data-fude-theme="umi"] {
+  --fp-bg: 14 27 32;
+  --fp-hero-base: 16 30 35;
+  --fp-hero-start: 34 71 75;
+  --fp-card: 20 39 45;
+  --fp-card-deep: 17 34 39;
+  --fp-card-raised: 22 46 52;
+  --fp-card-a: 29 49 53;
+  --fp-card-b: 24 49 53;
+  --fp-card-c: 25 46 50;
+  --fp-track: 51 73 79;
+  --fp-btn: 55 77 82;
+  --fp-btn-hover: 77 98 102;
+  --fp-input-border: 67 101 102;
+  --fp-accent: 85 184 177;
+  --fp-accent-deep: 71 153 148;
+  --fp-on-accent: 14 27 32;
+  --fp-gold: 140 187 179;
+  --fp-gold-bright: 168 222 211;
+  --fp-gold-soft: 158 217 207;
+  --fp-gold-pale: 203 235 229;
+  --fp-gold-dark: 73 101 100;
+  --fp-text: 246 252 251;
+  --fp-muted: 172 180 181;
+  --fp-dim: 130 140 142;
+  --fp-info: 156 196 240;
+  --fp-info-border: 128 162 198;
+  --fp-info-card: 28 47 55;
+  --fp-success: 181 224 140;
+  --fp-success-border: 148 185 118;
+  --fp-success-card: 30 49 47;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Neon Pop */
+:root[data-fude-theme="neon-pop"] {
+  --fp-bg: 14 20 36;
+  --fp-hero-base: 15 23 40;
+  --fp-hero-start: 38 67 89;
+  --fp-card: 19 30 50;
+  --fp-card-deep: 17 25 44;
+  --fp-card-raised: 22 35 58;
+  --fp-card-a: 34 35 57;
+  --fp-card-b: 27 44 63;
+  --fp-card-c: 30 39 51;
+  --fp-track: 51 63 85;
+  --fp-btn: 55 67 88;
+  --fp-btn-hover: 78 88 107;
+  --fp-input-border: 86 73 106;
+  --fp-accent: 114 217 230;
+  --fp-accent-deep: 94 178 191;
+  --fp-on-accent: 14 20 36;
+  --fp-gold: 194 131 176;
+  --fp-gold-bright: 233 155 207;
+  --fp-gold-soft: 219 162 210;
+  --fp-gold-pale: 242 195 226;
+  --fp-gold-dark: 97 71 101;
+  --fp-text: 253 245 250;
+  --fp-muted: 177 173 182;
+  --fp-dim: 134 132 143;
+  --fp-info: 143 180 245;
+  --fp-info-border: 117 148 203;
+  --fp-info-card: 27 37 60;
+  --fp-success: 199 232 137;
+  --fp-success-border: 162 190 117;
+  --fp-success-card: 32 42 51;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Akari */
+:root[data-fude-theme="akari"] {
+  color-scheme: light;
+  --fp-bg: 245 233 220;
+  --fp-hero-base: 240 225 208;
+  --fp-hero-start: 251 239 224;
+  --fp-card: 251 244 234;
+  --fp-card-deep: 243 231 216;
+  --fp-card-raised: 255 250 242;
+  --fp-card-a: 246 234 212;
+  --fp-card-b: 247 227 219;
+  --fp-card-c: 239 230 220;
+  --fp-track: 226 211 192;
+  --fp-btn: 232 217 198;
+  --fp-btn-hover: 221 203 180;
+  --fp-input-border: 205 184 155;
+  --fp-accent: 184 55 42;
+  --fp-accent-deep: 143 42 32;
+  --fp-on-accent: 255 255 255;
+  --fp-gold: 138 98 18;
+  --fp-gold-bright: 154 107 18;
+  --fp-gold-soft: 168 122 28;
+  --fp-gold-pale: 107 74 16;
+  --fp-gold-dark: 201 169 106;
+  --fp-text: 43 33 26;
+  --fp-muted: 107 94 82;
+  --fp-dim: 138 124 109;
+  --fp-info: 47 95 150;
+  --fp-info-border: 92 134 184;
+  --fp-info-card: 230 236 243;
+  --fp-success: 35 114 79;
+  --fp-success-border: 78 154 120;
+  --fp-success-card: 227 239 232;
+  --fp-line: 90 60 30;
+  --fp-inset: 120 90 60;
+}
+
+/* Sumi */
+:root[data-fude-theme="sumi"] {
+  --fp-bg: 17 17 17;
+  --fp-hero-base: 19 19 19;
+  --fp-hero-start: 60 59 58;
+  --fp-card: 24 24 24;
+  --fp-card-deep: 21 21 21;
+  --fp-card-raised: 28 28 28;
+  --fp-card-a: 32 31 31;
+  --fp-card-b: 41 40 39;
+  --fp-card-c: 34 23 23;
+  --fp-track: 56 56 56;
+  --fp-btn: 60 60 60;
+  --fp-btn-hover: 82 81 81;
+  --fp-input-border: 68 66 63;
+  --fp-accent: 217 212 203;
+  --fp-accent-deep: 177 173 166;
+  --fp-on-accent: 17 17 17;
+  --fp-gold: 131 126 118;
+  --fp-gold-bright: 156 150 140;
+  --fp-gold-soft: 163 157 148;
+  --fp-gold-pale: 196 192 186;
+  --fp-gold-dark: 70 68 64;
+  --fp-text: 245 244 244;
+  --fp-muted: 172 171 171;
+  --fp-dim: 131 130 130;
+  --fp-info: 169 188 214;
+  --fp-info-border: 139 154 175;
+  --fp-info-card: 33 34 36;
+  --fp-success: 165 205 180;
+  --fp-success-border: 135 167 147;
+  --fp-success-card: 33 36 34;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Tsuki */
+:root[data-fude-theme="tsuki"] {
+  --fp-bg: 15 19 24;
+  --fp-hero-base: 17 21 27;
+  --fp-hero-start: 51 59 72;
+  --fp-card: 22 27 35;
+  --fp-card-deep: 19 24 30;
+  --fp-card-raised: 25 32 41;
+  --fp-card-a: 36 39 40;
+  --fp-card-b: 35 41 49;
+  --fp-card-c: 32 37 41;
+  --fp-track: 54 60 68;
+  --fp-btn: 59 64 72;
+  --fp-btn-hover: 81 86 92;
+  --fp-input-border: 88 88 77;
+  --fp-accent: 175 192 221;
+  --fp-accent-deep: 143 157 182;
+  --fp-on-accent: 15 19 24;
+  --fp-gold: 193 180 131;
+  --fp-gold-bright: 232 215 154;
+  --fp-gold-soft: 225 212 162;
+  --fp-gold-pale: 241 231 194;
+  --fp-gold-dark: 97 93 73;
+  --fp-text: 253 251 245;
+  --fp-muted: 177 177 174;
+  --fp-dim: 134 135 134;
+  --fp-info: 169 184 214;
+  --fp-info-border: 138 151 176;
+  --fp-info-card: 31 37 45;
+  --fp-success: 159 212 192;
+  --fp-success-border: 130 173 158;
+  --fp-success-card: 30 39 43;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
+
+/* Kinpaku */
+:root[data-fude-theme="kinpaku"] {
+  --fp-bg: 12 11 9;
+  --fp-hero-base: 14 13 10;
+  --fp-hero-start: 59 48 24;
+  --fp-card: 20 18 13;
+  --fp-card-deep: 16 15 11;
+  --fp-card-raised: 25 22 15;
+  --fp-card-a: 34 32 23;
+  --fp-card-b: 37 31 16;
+  --fp-card-c: 31 28 18;
+  --fp-track: 54 51 44;
+  --fp-btn: 59 56 48;
+  --fp-btn-hover: 81 79 71;
+  --fp-input-border: 92 84 60;
+  --fp-accent: 224 176 64;
+  --fp-accent-deep: 182 143 53;
+  --fp-on-accent: 12 11 9;
+  --fp-gold: 201 185 134;
+  --fp-gold-bright: 243 223 162;
+  --fp-gold-soft: 241 217 150;
+  --fp-gold-pale: 248 236 199;
+  --fp-gold-dark: 100 92 67;
+  --fp-text: 254 252 246;
+  --fp-muted: 177 175 170;
+  --fp-dim: 133 132 128;
+  --fp-info: 143 184 232;
+  --fp-info-border: 117 149 187;
+  --fp-info-card: 26 29 29;
+  --fp-success: 142 216 180;
+  --fp-success-border: 116 175 146;
+  --fp-success-card: 26 31 25;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
