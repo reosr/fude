@@ -2,8 +2,16 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import type { CSSProperties } from "react";
-import { BookOpen, BookText, Layers, Home, BookA } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import {
+  BookOpen,
+  BookText,
+  Layers,
+  Home,
+  BookA,
+  ChevronLeft,
+  ChevronRight,
+} from "lucide-react";
 
 const tabs = [
   { href: "/belajar", label: "Belajar", icon: BookOpen },
@@ -13,33 +21,80 @@ const tabs = [
   { href: "/konjugasi", label: "Konjugasi", icon: BookA },
 ];
 
-const SEI = "var(--fude-pattern, rgba(184,134,11,0.09))";
-const SEIGAIHA_STYLE: CSSProperties = {
-  backgroundImage: [
-    `radial-gradient(circle at 100% 150%, transparent 24%, ${SEI} 24%, ${SEI} 28%, transparent 28%, transparent 36%, ${SEI} 36%, ${SEI} 40%, transparent 40%)`,
-    `radial-gradient(circle at 0 150%, transparent 24%, ${SEI} 24%, ${SEI} 28%, transparent 28%, transparent 36%, ${SEI} 36%, ${SEI} 40%, transparent 40%)`,
-    `radial-gradient(circle at 50% 100%, transparent 10%, ${SEI} 10%, ${SEI} 14%, transparent 14%, transparent 23%, ${SEI} 23%, ${SEI} 27%, transparent 27%, transparent 36%, ${SEI} 36%, ${SEI} 40%, transparent 40%, transparent 49%, ${SEI} 49%, ${SEI} 53%, transparent 53%)`,
-  ].join(","),
-  backgroundSize: "28px 14px",
-  WebkitMaskImage: "linear-gradient(to bottom, rgba(0,0,0,0.9), transparent 85%)",
-  maskImage: "linear-gradient(to bottom, rgba(0,0,0,0.9), transparent 85%)",
-};
+const MOBILE_IDLE_CLOSE_MS = 2200;
 
 export default function BottomNav() {
   const path = usePathname();
+  const [isOpen, setIsOpen] = useState(false);
+  const [lastActivity, setLastActivity] = useState(0);
+  const rootRef = useRef<HTMLDivElement | null>(null);
+
   const isJlptExamRoute = /^\/jlpt\/[^/]+\/[^/]+$/.test(path);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const timeout = window.setTimeout(() => {
+      setIsOpen(false);
+    }, MOBILE_IDLE_CLOSE_MS);
+
+    return () => window.clearTimeout(timeout);
+  }, [isOpen, lastActivity]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const closeOnOutside = (event: PointerEvent) => {
+      if (
+        event.target instanceof Node &&
+        !rootRef.current?.contains(event.target)
+      ) {
+        setIsOpen(false);
+      }
+    };
+
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsOpen(false);
+    };
+
+    document.addEventListener("pointerdown", closeOnOutside);
+    window.addEventListener("keydown", closeOnEscape);
+
+    return () => {
+      document.removeEventListener("pointerdown", closeOnOutside);
+      window.removeEventListener("keydown", closeOnEscape);
+    };
+  }, [isOpen]);
 
   if (isJlptExamRoute) return null;
 
-  return (
-    <nav className="md:hidden fixed bottom-0 inset-x-0 z-50 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pointer-events-none">
-      <div className="pointer-events-auto relative flex h-14 items-center justify-around rounded-full border border-white/[0.07] bg-[#161514]/80 backdrop-blur-xl shadow-[0_14px_36px_-10px_rgba(0,0,0,0.8),inset_0_1px_0_rgba(255,255,255,0.05)]">
-        <span aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-full" style={SEIGAIHA_STYLE} />
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-[#B8860B]/60 to-transparent"
-        />
+  const toggleDock = () => {
+    setIsOpen((open) => !open);
+    setLastActivity((value) => value + 1);
+  };
 
+  const recordActivity = () => {
+    if (isOpen) setLastActivity((value) => value + 1);
+  };
+
+  return (
+    <nav
+      ref={rootRef}
+      aria-label="Navigasi utama"
+      className="md:hidden fixed left-0 top-1/2 z-[70] h-0 w-14 -translate-y-1/2"
+      onPointerDown={recordActivity}
+    >
+      {/* The five navigation actions expand vertically from the left edge.
+          The handle remains centered on the viewport, like the right quick-tools dock. */}
+      <div
+        className={
+          "absolute left-0 top-0 z-[70] flex h-[252px] w-14 -translate-y-1/2 flex-col items-center justify-around rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-1 py-2 shadow-xl shadow-black/20 backdrop-blur-2xl transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
+          (isOpen
+            ? "translate-x-0 opacity-100"
+            : "pointer-events-none -translate-x-5 opacity-0")
+        }
+        aria-hidden={!isOpen}
+      >
         {tabs.map((tab) => {
           const Icon = tab.icon;
           const isActive = path === tab.href;
@@ -50,14 +105,18 @@ export default function BottomNav() {
                 key={tab.href}
                 href={tab.href}
                 aria-label={tab.label}
+                title={tab.label}
                 aria-current={isActive ? "page" : undefined}
-                className={`absolute left-1/2 -top-4 -translate-x-1/2 flex h-14 w-14 items-center justify-center rounded-full border-[3px] border-[#121110] text-white ring-1 ring-white/10 shadow-[0_10px_24px_-6px_rgba(201,52,56,0.7)] transition-transform active:scale-95 ${
-                  isActive
-                    ? "bg-gradient-to-br from-[#D4A017] to-[#9A6F08]"
-                    : "bg-gradient-to-br from-[#E0443F] to-[#B02A2E]"
-                }`}
+                tabIndex={isOpen ? 0 : -1}
+                onClick={() => setIsOpen(false)}
+                className={
+                  "flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 border-[var(--fude-surface-nav)] text-white shadow-[0_5px_14px_-5px_rgba(201,52,56,0.55)] transition-transform duration-200 active:scale-90 " +
+                  (isActive
+                    ? "bg-gradient-to-br from-[#D4A017] to-[#9A6F08] ring-1 ring-white/20"
+                    : "bg-gradient-to-br from-[#E0443F] to-[#B02A2E]")
+                }
               >
-                <Icon size={24} strokeWidth={2.25} />
+                <Icon size={19} strokeWidth={2.2} />
               </Link>
             );
           }
@@ -66,25 +125,36 @@ export default function BottomNav() {
             <Link
               key={tab.href}
               href={tab.href}
+              aria-label={tab.label}
+              title={tab.label}
               aria-current={isActive ? "page" : undefined}
-              className={`relative flex h-full w-14 flex-col items-center justify-center gap-0.5 transition-colors ${
-                isActive ? "text-[#E0443F]" : "text-[#8F8B84] hover:text-[#EAE6DD]"
-              }`}
+              tabIndex={isOpen ? 0 : -1}
+              onClick={() => setIsOpen(false)}
+              className={
+                "flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-[background-color,color,transform] duration-200 active:scale-90 " +
+                (isActive
+                  ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary)] ring-1 ring-[var(--fude-primary)]/25"
+                  : "text-[var(--fude-text-muted)] hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-text)]")
+              }
             >
-              {isActive && (
-                <span
-                  aria-hidden="true"
-                  className="absolute top-1.5 h-1 w-1 rounded-full bg-[#C93438] shadow-[0_0_8px_2px_rgba(201,52,56,0.6)]"
-                />
-              )}
-              <span className="relative mt-1">
-                <Icon size={20} strokeWidth={isActive ? 2.25 : 1.75} />
-              </span>
-              <span className="text-[10px] font-medium leading-none">{tab.label}</span>
+              <Icon size={19} strokeWidth={isActive ? 2.25 : 1.85} />
             </Link>
           );
         })}
       </div>
+
+      <button
+        type="button"
+        aria-label={isOpen ? "Tutup navigasi" : "Buka navigasi"}
+        aria-expanded={isOpen}
+        aria-controls="fude-mobile-navigation-dock"
+        onClick={toggleDock}
+        className="absolute left-0 top-0 z-[72] flex h-10 w-6 -translate-x-3 -translate-y-1/2 items-center justify-center rounded-r-xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)] text-[var(--fude-text-muted)] shadow-lg shadow-black/20 backdrop-blur-xl transition-[background-color,color,transform] duration-300 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+      >
+        {isOpen
+          ? <ChevronLeft size={15} strokeWidth={2.3} />
+          : <ChevronRight size={15} strokeWidth={2.3} />}
+      </button>
     </nav>
   );
 }
