@@ -96,7 +96,7 @@ export default function BottomNav() {
         <div
           id="fude-mobile-navigation-dock"
           className={
-            "flex h-[min(252px,70vh)] w-14 shrink-0 flex-col items-center justify-around gap-1 overflow-y-auto overscroll-contain touch-pan-y rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-1 py-2 shadow-xl shadow-black/20 backdrop-blur-2xl transition-opacity duration-200 " +
+            "flex h-[min(252px,70vh)] w-14 shrink-0 flex-col items-center justify-around gap-1 overflow-y-auto overscroll-contain touch-pan-y rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-1 py-2 shadow-xl shadow-black/20 backdrop-blur-2xl transition-opacity duration-200 " +
             (isOpen ? "opacity-100" : "pointer-events-none opacity-0")
           }
           aria-hidden={!isOpen}
