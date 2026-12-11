@@ -83,7 +83,7 @@ export default function Dashboard() {
                 <BookOpen className="text-[#EAE6DD]" size={24} />
               </div>
               <span className="fude-home-quick-label text-sm font-bold text-[#EAE6DD] drop-shadow-md">Irodori</span>
-              <span className="mt-1 text-[9px] font-semibold tracking-wider text-[#D9B66D]">KOMUNIKASI A1–B1</span>
+
             </div>
           </Link>
         </div>
