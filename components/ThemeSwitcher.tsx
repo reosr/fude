@@ -308,8 +308,8 @@ export default function ThemeSwitcher() {
       <div className="relative block h-0 w-14 md:hidden">
         <div
           className={
-            "absolute right-[-56px] top-0 z-[80] flex h-[104px] -translate-y-1/2 items-center rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 shadow-xl shadow-black/20 backdrop-blur-2xl will-change-transform transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
-            (isDockOpen ? "-translate-x-14" : "translate-x-0")
+            "absolute right-[-48px] top-0 z-[80] flex h-[88px] -translate-y-1/2 items-center rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 shadow-xl shadow-black/20 backdrop-blur-2xl will-change-transform transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
+            (isDockOpen ? "-translate-x-12 opacity-100" : "translate-x-0 opacity-60")
           }
         >
           <button
@@ -318,17 +318,17 @@ export default function ThemeSwitcher() {
             aria-expanded={isDockOpen}
             aria-controls="fude-mobile-quick-tools"
             onClick={toggleMobileDock}
-            className="flex h-8 w-5 shrink-0 items-center justify-center bg-transparent text-[var(--fude-text-muted)] transition-colors duration-200 hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+            className="flex h-7 w-4 shrink-0 items-center justify-center bg-transparent text-[var(--fude-text-muted)] transition-colors duration-200 hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
           >
             {isDockOpen
-              ? <ChevronRight size={12} strokeWidth={2.4} />
-              : <ChevronLeft size={12} strokeWidth={2.4} />}
+              ? <ChevronRight size={11} strokeWidth={2.4} />
+              : <ChevronLeft size={11} strokeWidth={2.4} />}
           </button>
 
           <div
             id="fude-mobile-quick-tools"
             className={
-              "flex h-full w-14 shrink-0 flex-col items-center justify-between rounded-none border-0 bg-transparent p-1.5 shadow-none transition-opacity duration-200 touch-none overscroll-contain " +
+              "flex h-full w-12 shrink-0 flex-col items-center justify-between rounded-none border-0 bg-transparent p-1 shadow-none transition-opacity duration-200 touch-none overscroll-contain " +
               (isDockOpen ? "opacity-100" : "pointer-events-none opacity-0")
             }
             aria-hidden={!isDockOpen}
@@ -342,13 +342,13 @@ export default function ThemeSwitcher() {
               tabIndex={isDockOpen ? 0 : -1}
               onClick={toggleTranslation}
               className={
-                "flex h-10 w-10 items-center justify-center rounded-xl transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] " +
+                "flex h-9 w-9 items-center justify-center rounded-lg transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] " +
                 (isTranslationOpen
                   ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]"
                   : "text-[var(--fude-text-muted)]")
               }
             >
-              <Languages size={19} strokeWidth={2.1} />
+              <Languages size={17} strokeWidth={2.1} />
             </button>
             <button
               type="button"
@@ -365,7 +365,7 @@ export default function ThemeSwitcher() {
                   : "text-[var(--fude-text-muted)]")
               }
             >
-              <Palette size={19} strokeWidth={2.1} />
+              <Palette size={17} strokeWidth={2.1} />
             </button>
           </div>
         </div>
