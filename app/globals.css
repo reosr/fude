@@ -854,44 +854,41 @@ html[data-fude-theme="neon-pop"] .fude-orb-tertiary {
 }
 
 
-/* Akari â€” warm daylight palette with a quiet Japanese landscape backdrop. */
+/* Akari V2 — sakura sunrise: ivory paper, ink brown, terracotta, honey gold. */
 html[data-fude-theme="akari"] {
   color-scheme: light;
-  --fude-page-bg: #F2E4D2;
-  --fude-surface: rgba(250, 242, 231, 0.88);
-  --fude-surface-deep: rgba(234, 218, 197, 0.92);
-  --fude-surface-alt: #E8D2B6;
-  --fude-text: #4A382E;
-  --fude-primary: #B76B5A;
-  --fude-primary-strong: #985342;
-  --fude-primary-text: #8F4F42;
-  --fude-secondary: #A77B4F;
-  --fude-secondary-text: #835B3B;
-  --fude-gradient-start: #985342;
-  --fude-gradient-mid: #B76B5A;
-  --fude-gradient-end: #D4B07C;
-  --fude-orb-primary: #D99C89;
-  --fude-orb-secondary: #CBB99F;
-  --fude-orb-tertiary: #E7C994;
-  --fude-hero-glow: rgba(183, 107, 90, 0.14);
-  --fude-secondary-glow: rgba(167, 123, 79, 0.12);
-  --fude-hero-start: #F4E7D6;
-  --fude-surface-card: rgba(250, 241, 228, 0.88);
-  --fude-surface-nav: rgba(246, 235, 219, 0.95);
-  --fude-surface-raised: rgba(239, 222, 199, 0.94);
-  --fude-border: rgba(121, 82, 57, 0.26);
-  --fude-text-muted: #705A4B;
-  --fude-text-subtle: #775B49;
-  --fude-pattern: rgba(167, 123, 79, 0.14);
+  --fude-page-bg: #F7EBDC;
+  --fude-surface: #FFF9F0;
+  --fude-surface-deep: #F0E0CC;
+  --fude-surface-alt: #F6E8D7;
+  --fude-surface-card: rgba(255,250,242,.95);
+  --fude-surface-nav: rgba(250,241,228,.97);
+  --fude-surface-raised: rgba(242,226,207,.97);
+  --fude-border: rgba(117,77,55,.30);
+  --fude-text: #38271F;
+  --fude-text-muted: #624B3E;
+  --fude-text-subtle: #786151;
+  --fude-primary: #B65D4B;
+  --fude-primary-strong: #934737;
+  --fude-primary-text: #873F33;
+  --fude-secondary: #B7833D;
+  --fude-secondary-text: #76501F;
+  --fude-gradient-start: #934737;
+  --fude-gradient-mid: #B65D4B;
+  --fude-gradient-end: #D4A75F;
+  --fude-orb-primary: #D18B79;
+  --fude-orb-secondary: #E8D7C1;
+  --fude-orb-tertiary: #D9B46E;
+  --fude-hero-glow: rgba(182,93,75,.13);
+  --fude-secondary-glow: rgba(183,131,61,.12);
+  --fude-hero-start: #F7E9D8;
+  --fude-pattern: rgba(183,131,61,.10);
 }
-
 html[data-fude-theme="akari"] {
   position: relative;
   isolation: isolate;
   background-color: var(--fude-page-bg);
 }
-
-/* A subtle warm wash softens only the main Akari wallpaper. */
 html[data-fude-theme="akari"]::before {
   content: "";
   position: fixed;
@@ -899,30 +896,93 @@ html[data-fude-theme="akari"]::before {
   z-index: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(rgba(249, 239, 224, 0.16), rgba(249, 239, 224, 0.16)),
+    linear-gradient(rgba(255,246,232,.15), rgba(255,246,232,.15)),
     url("/images/themes/akari-landscape.png");
   background-position: center top;
   background-size: cover;
   background-repeat: no-repeat;
-  filter: saturate(1.24) contrast(1.17) brightness(0.99);
+  filter: saturate(1.10) contrast(1.06) brightness(1);
 }
-
 html[data-fude-theme="akari"] body {
   background: transparent !important;
   color: var(--fude-text) !important;
+  color-scheme: light;
 }
-
 html[data-fude-theme="akari"] .fude-orb-primary,
 html[data-fude-theme="akari"] .fude-orb-secondary,
-html[data-fude-theme="akari"] .fude-orb-tertiary {
-  display: none !important;
+html[data-fude-theme="akari"] .fude-orb-tertiary { display:none !important; }
+
+/* Light paper surfaces for old dark panels; black modal dimmers remain untouched. */
+html[data-fude-theme="akari"] [class*="bg-[#121110]"],
+html[data-fude-theme="akari"] [class*="bg-[#0D0C0B]"],
+html[data-fude-theme="akari"] [class*="bg-[#090B0E]"],
+html[data-fude-theme="akari"] [class*="bg-[#171312]"],
+html[data-fude-theme="akari"] [class*="bg-[#171411]"] { background-color:var(--fude-surface-deep)!important; }
+html[data-fude-theme="akari"] [class*="bg-[#1A1918]"],
+html[data-fude-theme="akari"] [class*="bg-[#1A1917]"],
+html[data-fude-theme="akari"] [class*="bg-[#191918]"],
+html[data-fude-theme="akari"] [class*="bg-[#181716]"],
+html[data-fude-theme="akari"] [class*="bg-[#171615]"],
+html[data-fude-theme="akari"] [class*="bg-[#1B1A18]"],
+html[data-fude-theme="akari"] [class*="bg-[#1B1917]"],
+html[data-fude-theme="akari"] [class*="bg-[#191817]"],
+html[data-fude-theme="akari"] [class*="bg-[#1E1D1B]"],
+html[data-fude-theme="akari"] [class*="bg-[#211C1C]"],
+html[data-fude-theme="akari"] [class*="bg-[#211B17]"],
+html[data-fude-theme="akari"] [class*="bg-[#151D2A]"] { background-color:var(--fude-surface-card)!important; }
+html[data-fude-theme="akari"] [class*="bg-[#161514]"] { background-color:var(--fude-surface-nav)!important; }
+html[data-fude-theme="akari"] [class*="bg-[#262523]"],
+html[data-fude-theme="akari"] [class*="bg-[#33312E]"],
+html[data-fude-theme="akari"] [class*="bg-[#333132]"],
+html[data-fude-theme="akari"] [class*="bg-[#302D29]"],
+html[data-fude-theme="akari"] [class*="bg-[#29251E]"],
+html[data-fude-theme="akari"] [class*="bg-[#44413D]"],
+html[data-fude-theme="akari"] [class*="bg-[#242424]"],
+html[data-fude-theme="akari"] [class*="bg-[#1B293B]"] { background-color:var(--fude-surface-raised)!important; }
+html[data-fude-theme="akari"] [class*="bg-white/"] { background-color:rgba(255,250,242,.84)!important; }
+html[data-fude-theme="akari"] [class*="bg-[#C93438]/"],
+html[data-fude-theme="akari"] [class*="bg-[#E0443F]/"],
+html[data-fude-theme="akari"] [class*="bg-[#B02A2E]/"],
+html[data-fude-theme="akari"] [class*="bg-[#80619B]/"] { background-color:rgba(182,93,75,.16)!important; }
+html[data-fude-theme="akari"] [class*="bg-[#B8860B]/"],
+html[data-fude-theme="akari"] [class*="bg-[#D6AD4F]/"] { background-color:rgba(183,131,61,.18)!important; }
+html[data-fude-theme="akari"] [class*="bg-[#090B0E]/"] { background-color:rgba(239,222,202,.92)!important; }
+
+/* Image overlays use a light ivory wash; dark ink copy sits on top. */
+html[data-fude-theme="akari"] [class*="from-[#121110]"],
+html[data-fude-theme="akari"] [class*="from-[#171615]"],
+html[data-fude-theme="akari"] [class*="from-[#1E1D1B]"],
+html[data-fude-theme="akari"] [class*="from-[#1A1918]"],
+html[data-fude-theme="akari"] [class*="from-[#171312]"],
+html[data-fude-theme="akari"] [class*="from-[#171411]"],
+html[data-fude-theme="akari"] [class*="from-[#252019]"],
+html[data-fude-theme="akari"] [class*="from-[#271B1B]"],
+html[data-fude-theme="akari"] [class*="from-[#222127]"],
+html[data-fude-theme="akari"] [class*="from-[#242019]"],
+html[data-fude-theme="akari"] [class*="from-[#20232A]"],
+html[data-fude-theme="akari"] [class*="from-[#302319]"],
+html[data-fude-theme="akari"] [class*="from-[#392B4D]"],
+html[data-fude-theme="akari"] [class*="from-[#1B1917]"] {
+  --tw-gradient-from:rgba(255,249,240,.68) var(--tw-gradient-from-position)!important;
+}
+html[data-fude-theme="akari"] [class*="via-[#121110]"],
+html[data-fude-theme="akari"] [class*="via-[#171615]"],
+html[data-fude-theme="akari"] [class*="via-[#1E1D1B]"],
+html[data-fude-theme="akari"] [class*="via-[#1A1918]"],
+html[data-fude-theme="akari"] [class*="via-[#171312]"],
+html[data-fude-theme="akari"] [class*="via-[#1B1917]"],
+html[data-fude-theme="akari"] [class*="via-[#20232A]"] {
+  --tw-gradient-via:rgba(255,249,240,.84) var(--tw-gradient-via-position)!important;
+}
+html[data-fude-theme="akari"] [class*="to-[#121110]"],
+html[data-fude-theme="akari"] [class*="to-[#171615]"],
+html[data-fude-theme="akari"] [class*="to-[#171411]"],
+html[data-fude-theme="akari"] [class*="to-[#1E1D1B]"] {
+  --tw-gradient-to:rgba(255,249,240,.94) var(--tw-gradient-to-position)!important;
 }
 
-/* Light-theme text contrast: keep neutral labels dark, while primary actions stay white. */
-html[data-fude-theme="akari"] [class~="text-white"] {
-  color: var(--fude-text) !important;
-}
-
+/* Dark ink for main copy, darker muted text, and distinct brand accents. */
+html[data-fude-theme="akari"] [class~="text-white"] { color:var(--fude-text)!important; }
 html[data-fude-theme="akari"] button[class~="text-white"],
 html[data-fude-theme="akari"] a[class~="text-white"],
 html[data-fude-theme="akari"] [role="button"][class~="text-white"],
@@ -930,422 +990,249 @@ html[data-fude-theme="akari"] button [class~="text-white"],
 html[data-fude-theme="akari"] a [class~="text-white"],
 html[data-fude-theme="akari"] [role="button"] [class~="text-white"],
 html[data-fude-theme="akari"] [class*="bg-[#C93438]"][class~="text-white"],
-html[data-fude-theme="akari"] [class*="bg-[#C93438]"] [class~="text-white"] {
-  color: #FFFFFF !important;
-}
+html[data-fude-theme="akari"] [class*="bg-[#C93438]"] [class~="text-white"] { color:#FFFFFF!important; }
 
-html[data-fude-theme="akari"] .glass-card {
-  background: rgba(255, 251, 245, 0.78);
-  border-color: rgba(111, 78, 57, 0.16);
-  box-shadow: 0 12px 34px rgba(91, 61, 43, 0.08);
-}
-
-/* Akari harmonization for legacy lesson panels and accents. */
-html[data-fude-theme="akari"] [class*="from-[#302319]"],
-html[data-fude-theme="akari"] [class*="from-[#392B4D]"] {
-  --tw-gradient-from: var(--fude-surface-alt) var(--tw-gradient-from-position) !important;
-}
-html[data-fude-theme="akari"] [class*="via-[#1B1917]"] {
-  --tw-gradient-via: var(--fude-surface-card) var(--tw-gradient-via-position) !important;
-}
-html[data-fude-theme="akari"] [class*="to-[#171615]"] {
-  --tw-gradient-to: var(--fude-surface) var(--tw-gradient-to-position) !important;
-}
-html[data-fude-theme="akari"] [class*="bg-[#2A2333]"],
-html[data-fude-theme="akari"] [class*="bg-[#26211A]"] {
-  background-color: var(--fude-surface-raised) !important;
-}
-html[data-fude-theme="akari"] [class*="text-[#C8A9EA]"],
-html[data-fude-theme="akari"] [class*="text-[#D6C9E6]"],
-html[data-fude-theme="akari"] [class*="text-[#D6C2EC]"],
-html[data-fude-theme="akari"] [class*="text-[#B79ADE]"] {
-  color: var(--fude-secondary) !important;
-}
-html[data-fude-theme="akari"] [class*="text-[#B6B0A5]"],
-html[data-fude-theme="akari"] [class*="text-[#C8C2B8]"],
-html[data-fude-theme="akari"] [class*="text-[#D6D0C5]"],
-html[data-fude-theme="akari"] [class*="text-[#C9C3B8]"] {
-  color: var(--fude-text-muted) !important;
-}
-html[data-fude-theme="akari"] [class*="border-[#80619B]"],
-html[data-fude-theme="akari"] [class*="border-[#39342D]"],
-html[data-fude-theme="akari"] [class*="border-[#79602F]"] {
-  border-color: var(--fude-border) !important;
-}
-html[data-fude-theme="akari"] [class~="bg-[#C93438]"],
-html[data-fude-theme="akari"] [class~="bg-[#80619B]"] {
-  background-color: var(--fude-primary) !important;
-}
-html[data-fude-theme="akari"] [class*="hover:bg-[#B02A2E]"]:hover {
-  background-color: var(--fude-primary-strong) !important;
-}
-html[data-fude-theme="akari"] [class*="bg-[#80619B]/"] {
-  background-color: color-mix(in srgb, var(--fude-primary) 14%, transparent) !important;
-}
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-black/"] {
-  background-color: color-mix(in srgb, var(--fude-secondary) 11%, var(--fude-surface-card)) !important;
-}
-
-html[data-fude-theme="akari"] ::-webkit-scrollbar-track {
-  background: #F1E5D8;
-}
-
-html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb {
-  background: #C17A65;
-}
-
-@media (max-width: 767px) {
-  /* Keep the wallpaper scrolling with the document on phones. */
-  html[data-fude-theme="akari"]::before {
-    position: absolute;
-    inset: 0 0 auto;
-    height: 100vh;
-  }
-}
-
-
-/* Akari home surfaces: soften legacy dark dashboard cards into warm paper panels. */
-html[data-fude-theme="akari"] .fude-home-hero {
-  background: rgba(255, 250, 243, 0.48) !important;
-  border-color: rgba(143, 99, 70, 0.24) !important;
-  box-shadow: 0 20px 54px rgba(92, 61, 43, 0.12) !important;
-}
-html[data-fude-theme="akari"] .fude-home-hero-image {
-  opacity: 0.78 !important;
-  filter: saturate(1.02) contrast(1.02);
-}
-html[data-fude-theme="akari"] .fude-home-hero-overlay {
-  background: linear-gradient(90deg, rgba(250, 241, 230, 0.66) 0%, rgba(250, 241, 230, 0.42) 55%, rgba(250, 241, 230, 0.18) 100%) !important;
-}
-html[data-fude-theme="akari"] .fude-home-hero-title {
-  color: #48372F !important;
-  text-shadow: none !important;
-}
-html[data-fude-theme="akari"] .fude-home-hero-subtitle {
-  color: #766256 !important;
-}
-html[data-fude-theme="akari"] .fude-home-hero-watermark {
-  color: #B9433B !important;
-  opacity: 0.20 !important;
-}
-
-html[data-fude-theme="akari"] .fude-home-progress {
-  background: linear-gradient(135deg, rgba(255, 251, 245, 0.96), rgba(241, 226, 209, 0.92)) !important;
-  border-color: rgba(159, 104, 70, 0.28) !important;
-  box-shadow: 0 14px 34px rgba(94, 63, 45, 0.10) !important;
-}
-html[data-fude-theme="akari"] .fude-home-progress-label {
-  color: #B9433B !important;
-}
-html[data-fude-theme="akari"] .fude-home-progress-title {
-  color: #49372F !important;
-}
-html[data-fude-theme="akari"] .fude-home-progress-detail {
-  color: #806C5C !important;
-}
-html[data-fude-theme="akari"] .fude-home-progress-track {
-  background: #E6D7C6 !important;
-}
-html[data-fude-theme="akari"] .fude-home-progress-fill {
-  background: linear-gradient(90deg, #B9433B, #D17B67) !important;
-}
-
-html[data-fude-theme="akari"] .fude-journey-eyebrow {
-  color: #A87843 !important;
-}
-html[data-fude-theme="akari"] .fude-journey-title {
-  color: #49372F !important;
-}
-html[data-fude-theme="akari"] .fude-journey-description {
-  color: #78675B !important;
-}
-html[data-fude-theme="akari"] .fude-journey-profile-link {
-  color: #A45A46 !important;
-}
-html[data-fude-theme="akari"] .fude-home-module-card {
-  background: rgba(255, 251, 245, 0.83) !important;
-  border-color: rgba(151, 111, 78, 0.26) !important;
-  box-shadow: 0 10px 28px rgba(94, 63, 45, 0.08) !important;
-}
-html[data-fude-theme="akari"] .fude-home-module-card:hover {
-  background: rgba(255, 253, 249, 0.96) !important;
-  border-color: rgba(185, 67, 59, 0.38) !important;
-}
-html[data-fude-theme="akari"] .fude-home-module-icon {
-  background: rgba(240, 226, 211, 0.82) !important;
-  border-color: rgba(151, 111, 78, 0.24) !important;
-}
-html[data-fude-theme="akari"] .fude-home-module-title {
-  color: #49372F !important;
-}
-html[data-fude-theme="akari"] .fude-home-module-title:hover,
-html[data-fude-theme="akari"] .fude-home-module-card:hover .fude-home-module-title {
-  color: #A8473D !important;
-}
-html[data-fude-theme="akari"] .fude-home-module-subtitle {
-  color: #887568 !important;
-}
-html[data-fude-theme="akari"] .fude-home-module-percent {
-  color: #A48D78 !important;
-}
-html[data-fude-theme="akari"] .fude-home-module-progress-track {
-  background: #EDE1D3 !important;
-}
-html[data-fude-theme="akari"] .fude-home-module-detail {
-  color: #806E61 !important;
-}
-
-html[data-fude-theme="akari"] .fude-home-quick-card {
-  background: rgba(255, 251, 245, 0.83) !important;
-  border-color: rgba(151, 111, 78, 0.26) !important;
-  box-shadow: 0 10px 26px rgba(94, 63, 45, 0.08) !important;
-}
-html[data-fude-theme="akari"] .fude-home-quick-image {
-  opacity: 0.72 !important;
-  filter: saturate(0.98) contrast(1.02);
-}
-html[data-fude-theme="akari"] .fude-home-quick-overlay {
-  background: linear-gradient(180deg, rgba(255, 250, 243, 0.04) 0%, rgba(247, 237, 225, 0.28) 52%, rgba(247, 237, 225, 0.60) 100%) !important;
-}
-html[data-fude-theme="akari"] .fude-home-quick-icon {
-  background: rgba(255, 251, 245, 0.92) !important;
-  color: #A8473D !important;
-  box-shadow: 0 5px 18px rgba(94, 63, 45, 0.12) !important;
-}
-html[data-fude-theme="akari"] .fude-home-quick-label {
-  color: #49372F !important;
-  text-shadow: none !important;
-}
-
-html[data-fude-theme="akari"] .fude-home-jlpt-card {
-  border-color: rgba(151, 111, 78, 0.28) !important;
-  box-shadow: 0 10px 26px rgba(94, 63, 45, 0.08) !important;
-}
-html[data-fude-theme="akari"] .fude-home-jlpt-overlay {
-  background: linear-gradient(180deg, rgba(57, 43, 36, 0.04), rgba(57, 43, 36, 0.58)) !important;
-}
-
-@media (max-width: 767px) {
-  html[data-fude-theme="akari"] .fude-home-hero {
-    background: rgba(255, 250, 243, 0.56) !important;
-  }
-  html[data-fude-theme="akari"] .fude-home-hero-overlay {
-    background: linear-gradient(90deg, rgba(250, 241, 230, 0.62), rgba(250, 241, 230, 0.34)) !important;
-  }
-  html[data-fude-theme="akari"] .fude-home-progress {
-    padding: 1.1rem !important;
-  }
-}
-
-
-/* Akari palette harmonization across all routes.
-   Recolors legacy neutral/purple/blue UI surfaces while preserving semantic
-   success, error, warning, and learning-feedback colors. */
-html[data-fude-theme="akari"] [class*="bg-[#121110]"],
-html[data-fude-theme="akari"] [class*="bg-[#171312]"],
-html[data-fude-theme="akari"] [class*="bg-[#171411]"],
-html[data-fude-theme="akari"] [class*="bg-[#1A1918]"],
-html[data-fude-theme="akari"] [class*="bg-[#1A1917]"],
-html[data-fude-theme="akari"] [class*="bg-[#191816]"],
-html[data-fude-theme="akari"] [class*="bg-[#1B1A18]"],
-html[data-fude-theme="akari"] [class*="bg-[#1B1917]"],
-html[data-fude-theme="akari"] [class*="bg-[#1E1D1B]"],
-html[data-fude-theme="akari"] [class*="bg-[#24211B]"] {
-  background-color: var(--fude-surface-card) !important;
-}
-html[data-fude-theme="akari"] [class*="bg-[#161514]"] {
-  background-color: var(--fude-surface-nav) !important;
-}
-html[data-fude-theme="akari"] [class*="bg-[#262523]"],
-html[data-fude-theme="akari"] [class*="bg-[#33312E]"],
-html[data-fude-theme="akari"] [class*="bg-[#302D29]"],
-html[data-fude-theme="akari"] [class*="bg-[#39342D]"],
-html[data-fude-theme="akari"] [class*="bg-[#2A2333]"],
-html[data-fude-theme="akari"] [class*="bg-[#26211A]"],
-html[data-fude-theme="akari"] [class*="bg-[#44413D]"] {
-  background-color: var(--fude-surface-raised) !important;
-}
-html[data-fude-theme="akari"] [class*="bg-black/"] {
-  background-color: color-mix(in srgb, var(--fude-secondary) 9%, var(--fude-surface-card)) !important;
-}
-html[data-fude-theme="akari"] [class*="bg-white/"] {
-  background-color: color-mix(in srgb, var(--fude-secondary) 7%, transparent) !important;
-}
-
-/* Dark and purple gradients become warm paper gradients in Akari. */
-html[data-fude-theme="akari"] [class*="from-[#121110]"],
-html[data-fude-theme="akari"] [class*="from-[#1E1D1B]"],
-html[data-fude-theme="akari"] [class*="from-[#24211C]"],
-html[data-fude-theme="akari"] [class*="from-[#302319]"],
-html[data-fude-theme="akari"] [class*="from-[#392B4D]"],
-html[data-fude-theme="akari"] [class*="from-[#1B1917]"] {
-  --tw-gradient-from: var(--fude-surface-alt) var(--tw-gradient-from-position) !important;
-}
-html[data-fude-theme="akari"] [class*="via-[#121110]"],
-html[data-fude-theme="akari"] [class*="via-[#1B1917]"],
-html[data-fude-theme="akari"] [class*="via-[#1E1D1B]"] {
-  --tw-gradient-via: var(--fude-surface-card) var(--tw-gradient-via-position) !important;
-}
-html[data-fude-theme="akari"] [class*="to-[#121110]"],
-html[data-fude-theme="akari"] [class*="to-[#171615]"],
-html[data-fude-theme="akari"] [class*="to-[#171411]"] {
-  --tw-gradient-to: var(--fude-surface) var(--tw-gradient-to-position) !important;
-}
-
-/* Unify legacy red, gold, purple, blue, and green decorative accents. */
+html[data-fude-theme="akari"] [class~="text-[#EAE6DD]"],
+html[data-fude-theme="akari"] [class~="text-[#F1EBDD]"],
+html[data-fude-theme="akari"] [class~="text-[#F4E9DE]"],
+html[data-fude-theme="akari"] [class~="text-[#F2EDE3]"],
+html[data-fude-theme="akari"] [class~="text-[#F0EDE6]"],
+html[data-fude-theme="akari"] [class~="text-[#F3F0E9]"] { color:var(--fude-text)!important; }
 html[data-fude-theme="akari"] [class~="text-[#C93438]"],
 html[data-fude-theme="akari"] [class~="text-[#E0443F]"],
 html[data-fude-theme="akari"] [class~="text-[#F06A6E]"],
-html[data-fude-theme="akari"] [class~="text-[#B02A2E]"] {
-  color: var(--fude-primary-text) !important;
-}
+html[data-fude-theme="akari"] [class~="text-[#B02A2E]"] { color:var(--fude-primary-text)!important; }
 html[data-fude-theme="akari"] [class~="text-[#B8860B]"],
 html[data-fude-theme="akari"] [class~="text-[#D9B66D]"],
+html[data-fude-theme="akari"] [class~="text-[#D0A74F]"],
 html[data-fude-theme="akari"] [class~="text-[#D6AD4F]"],
-html[data-fude-theme="akari"] [class~="text-[#D9AD42]"],
+html[data-fude-theme="akari"] [class~="text-[#E2BC62]"],
 html[data-fude-theme="akari"] [class~="text-[#E7D2A1]"],
-html[data-fude-theme="akari"] [class~="text-[#F4DFA7]"],
 html[data-fude-theme="akari"] [class~="text-[#D4A017]"],
-html[data-fude-theme="akari"] [class~="text-[#F0D38A]"],
+html[data-fude-theme="akari"] [class~="text-[#C9B98D]"],
+html[data-fude-theme="akari"] [class~="text-[#D8C79E]"],
+html[data-fude-theme="akari"] [class~="text-[#E7C46A]"],
 html[data-fude-theme="akari"] [class~="text-[#C8A9EA]"],
 html[data-fude-theme="akari"] [class~="text-[#D6C9E6]"],
 html[data-fude-theme="akari"] [class~="text-[#D6C2EC]"],
-html[data-fude-theme="akari"] [class~="text-[#B79ADE]"],
-html[data-fude-theme="akari"] [class~="text-[#D9C2F4]"],
-html[data-fude-theme="akari"] [class~="text-[#F5ECFF]"] {
-  color: var(--fude-secondary-text) !important;
-}
-/* Keep category/status hints distinct but muted within the warm palette. */
-html[data-fude-theme="akari"] [class~="text-[#8FB8E8]"] {
-  color: #6D7771 !important;
-}
-html[data-fude-theme="akari"] [class~="text-[#8ED8B4]"] {
-  color: #687A55 !important;
-}
-/* Opacity variants must stay translucent rather than becoming full-strength text. */
-html[data-fude-theme="akari"] [class~="text-[#B8860B]/10"] {
-  color: color-mix(in srgb, var(--fude-secondary-text) 10%, transparent) !important;
-}
-html[data-fude-theme="akari"] [class~="text-[#C93438]/10"] {
-  color: color-mix(in srgb, var(--fude-primary-text) 10%, transparent) !important;
-}
-html[data-fude-theme="akari"] [class~="bg-[#C93438]"],
-html[data-fude-theme="akari"] [class~="bg-[#E0443F]"],
-html[data-fude-theme="akari"] [class~="bg-[#B02A2E]"],
-html[data-fude-theme="akari"] [class~="bg-[#80619B]"] {
-  background-color: var(--fude-primary) !important;
-}
-html[data-fude-theme="akari"] [class~="bg-[#B8860B]"],
-html[data-fude-theme="akari"] [class~="bg-[#D6AD4F]"] {
-  background-color: var(--fude-secondary) !important;
-}
-html[data-fude-theme="akari"] [class*="bg-[#C93438]/"],
-html[data-fude-theme="akari"] [class*="bg-[#E0443F]/"],
-html[data-fude-theme="akari"] [class*="bg-[#B02A2E]/"],
-html[data-fude-theme="akari"] [class*="bg-[#80619B]/"] {
-  background-color: color-mix(in srgb, var(--fude-primary) 14%, transparent) !important;
-}
-html[data-fude-theme="akari"] [class*="bg-[#B8860B]/"],
-html[data-fude-theme="akari"] [class*="bg-[#D6AD4F]/"] {
-  background-color: color-mix(in srgb, var(--fude-secondary) 14%, transparent) !important;
-}
-html[data-fude-theme="akari"] [class*="bg-[#5B88BD]"] {
-  background-color: #C4A77E !important;
-}
-html[data-fude-theme="akari"] [class*="bg-[#269B70]"] {
-  background-color: #A3A987 !important;
-}
+html[data-fude-theme="akari"] [class~="text-[#B79ADE]"] { color:var(--fude-secondary-text)!important; }
+html[data-fude-theme="akari"] [class~="text-[#A3A099]"],
+html[data-fude-theme="akari"] [class~="text-[#A9A398]"],
+html[data-fude-theme="akari"] [class~="text-[#C7C1B5]"],
+html[data-fude-theme="akari"] [class~="text-[#C7C1B7]"],
+html[data-fude-theme="akari"] [class~="text-[#CFC8BC]"],
+html[data-fude-theme="akari"] [class~="text-[#D8D2C7]"],
+html[data-fude-theme="akari"] [class~="text-[#C9C2B5]"],
+html[data-fude-theme="akari"] [class~="text-[#BDB8AE]"],
+html[data-fude-theme="akari"] [class~="text-[#B1BECE]"],
+html[data-fude-theme="akari"] [class~="text-[#94A3B8]"],
+html[data-fude-theme="akari"] [class~="text-[#8F8980]"] { color:var(--fude-text-muted)!important; }
+html[data-fude-theme="akari"] [class~="text-[#817A73]"],
+html[data-fude-theme="akari"] [class~="text-[#625E58]"],
+html[data-fude-theme="akari"] [class~="text-[#6B6250]"],
+html[data-fude-theme="akari"] [class~="text-[#746F65]"],
+html[data-fude-theme="akari"] [class~="text-[#777067]"],
+html[data-fude-theme="akari"] [class~="text-[#8F8B84]"],
+html[data-fude-theme="akari"] [class~="text-[#B9B3A9]"] { color:var(--fude-text-subtle)!important; }
 
-/* Borders and outlines use warm wood tones instead of cool gray or violet. */
-html[data-fude-theme="akari"] [class*="border-white/"],
+/* Terracotta and honey-gold action colors. */
+html[data-fude-theme="akari"] [class*="bg-[#C93438]"],
+html[data-fude-theme="akari"] [class*="bg-[#E0443F]"],
+html[data-fude-theme="akari"] [class*="bg-[#B02A2E]"],
+html[data-fude-theme="akari"] [class*="bg-[#80619B]"] { background-color:var(--fude-primary)!important; }
+html[data-fude-theme="akari"] [class~="bg-[#B8860B]"],
+html[data-fude-theme="akari"] [class~="bg-[#D6AD4F]"] { background-color:var(--fude-secondary)!important; }
+html[data-fude-theme="akari"] [class*="from-[#C93438]"],
+html[data-fude-theme="akari"] [class*="from-[#E0443F]"],
+html[data-fude-theme="akari"] [class*="from-[#92272C]"] { --tw-gradient-from:var(--fude-primary-strong) var(--tw-gradient-from-position)!important; }
+html[data-fude-theme="akari"] [class*="via-[#C93438]"] { --tw-gradient-via:var(--fude-primary) var(--tw-gradient-via-position)!important; }
+html[data-fude-theme="akari"] [class*="to-[#B8860B]"],
+html[data-fude-theme="akari"] [class*="to-[#D6AD4F]"],
+html[data-fude-theme="akari"] [class*="to-[#D4A017]"],
+html[data-fude-theme="akari"] [class*="to-[#9A6F08]"] { --tw-gradient-to:var(--fude-secondary) var(--tw-gradient-to-position)!important; }
+html[data-fude-theme="akari"] [class*="to-[#B02A2E]"] { --tw-gradient-to:var(--fude-primary) var(--tw-gradient-to-position)!important; }
+
+/* Visible warm borders; status borders keep their semantic tints. */
 html[data-fude-theme="akari"] [class*="border-[#33312E]"],
+html[data-fude-theme="akari"] [class*="border-[#37332D]"],
+html[data-fude-theme="akari"] [class*="border-[#514638]"],
+html[data-fude-theme="akari"] [class*="border-[#45413A]"],
 html[data-fude-theme="akari"] [class*="border-[#39342D]"],
 html[data-fude-theme="akari"] [class*="border-[#393530]"],
-html[data-fude-theme="akari"] [class*="border-[#80619B]"],
-html[data-fude-theme="akari"] [class*="border-[#B79ADE]"] {
-  border-color: var(--fude-border) !important;
-}
-html[data-fude-theme="akari"] [class*="ring-[#B8860B]"],
-html[data-fude-theme="akari"] [class*="ring-[#D9B66D]"] {
-  --tw-ring-color: color-mix(in srgb, var(--fude-secondary) 55%, transparent) !important;
-}
-
-/* Keep the Japanese lesson palette warm on every Irodori level and route. */
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2A2333]"],
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#26211A]"] {
-  background-color: color-mix(in srgb, var(--fude-surface-raised) 88%, transparent) !important;
-}
-html[data-fude-theme="akari"] .irodori-learning [class*="bg-black/"] {
-  background-color: color-mix(in srgb, var(--fude-secondary) 9%, var(--fude-surface-card)) !important;
-}
-
-
-/* Additional Akari coverage for legacy colors used in secondary routes. */
-html[data-fude-theme="akari"] [class*="bg-[#26231F]"],
-html[data-fude-theme="akari"] [class*="bg-[#3A3732]"],
-html[data-fude-theme="akari"] [class*="bg-[#29251E]"] {
-  background-color: var(--fude-surface-raised) !important;
-}
-html[data-fude-theme="akari"] [class*="from-[#1A1918]"],
-html[data-fude-theme="akari"] [class*="from-[#171615]"],
-html[data-fude-theme="akari"] [class*="from-[#242019]"] {
-  --tw-gradient-from: var(--fude-surface-alt) var(--tw-gradient-from-position) !important;
-}
-html[data-fude-theme="akari"] [class*="via-[#1A1918]"],
-html[data-fude-theme="akari"] [class*="via-[#1E1D1B]"] {
-  --tw-gradient-via: var(--fude-surface-card) var(--tw-gradient-via-position) !important;
-}
-html[data-fude-theme="akari"] [class*="to-[#1E1D1B]"] {
-  --tw-gradient-to: var(--fude-surface) var(--tw-gradient-to-position) !important;
-}
 html[data-fude-theme="akari"] [class*="border-[#3A3732]"],
 html[data-fude-theme="akari"] [class*="border-[#55514B]"],
-html[data-fude-theme="akari"] [class*="border-[#6B514A]"] {
-  border-color: var(--fude-border) !important;
+html[data-fude-theme="akari"] [class*="border-[#6B514A]"],
+html[data-fude-theme="akari"] [class*="border-white/"] { border-color:var(--fude-border)!important; }
+html[data-fude-theme="akari"] [class*="border-[#B8860B]"],
+html[data-fude-theme="akari"] [class*="border-[#D9B66D]"],
+html[data-fude-theme="akari"] [class*="border-[#D6AD4F]"] { border-color:rgba(183,131,61,.48)!important; }
+html[data-fude-theme="akari"] [class*="border-[#C93438]"] { border-color:rgba(182,93,75,.48)!important; }
+html[data-fude-theme="akari"] [class*="ring-[#B8860B]"],
+html[data-fude-theme="akari"] [class*="ring-[#D9B66D]"] { --tw-ring-color:rgba(183,131,61,.56)!important; }
+html[data-fude-theme="akari"] [class*="ring-[#C93438]"] { --tw-ring-color:rgba(182,93,75,.58)!important; }
+
+/* Status colors remain recognizable and readable. */
+html[data-fude-theme="akari"] [class~="text-emerald-400"],
+html[data-fude-theme="akari"] [class~="text-emerald-300"] { color:#3F754B!important; }
+html[data-fude-theme="akari"] [class*="bg-emerald-"] { background-color:rgba(224,241,222,.96)!important; }
+html[data-fude-theme="akari"] [class*="border-emerald-"] { border-color:rgba(83,151,91,.52)!important; }
+html[data-fude-theme="akari"] [class~="text-sky-400"],
+html[data-fude-theme="akari"] [class~="text-sky-300"] { color:#315F85!important; }
+html[data-fude-theme="akari"] [class*="bg-sky-"] { background-color:rgba(224,239,250,.96)!important; }
+html[data-fude-theme="akari"] [class*="border-sky-"] { border-color:rgba(91,153,193,.52)!important; }
+html[data-fude-theme="akari"] [class*="text-red-"] { color:#98463D!important; }
+html[data-fude-theme="akari"] [class*="bg-red-"] { background-color:rgba(250,224,218,.96)!important; }
+html[data-fude-theme="akari"] [class*="border-red-"] { border-color:rgba(191,92,77,.48)!important; }
+html[data-fude-theme="akari"] [class*="text-amber-"] { color:#80591F!important; }
+html[data-fude-theme="akari"] [class*="bg-amber-"] { background-color:rgba(250,237,205,.96)!important; }
+html[data-fude-theme="akari"] [class*="border-amber-"] { border-color:rgba(190,143,61,.52)!important; }
+
+/* Japanese reading, inputs and frosted panels. */
+html[data-fude-theme="akari"] rt,
+html[data-fude-theme="akari"] .furigana-parenthetical-reading,
+html[data-fude-theme="akari"] .furigana-inline rt { color:var(--fude-secondary-text)!important; }
+html[data-fude-theme="akari"] .irodori-romaji { color:#795C3A!important; font-weight:500!important; }
+html[data-fude-theme="akari"] .font-mincho { text-shadow:none; }
+html[data-fude-theme="akari"] input,
+html[data-fude-theme="akari"] textarea,
+html[data-fude-theme="akari"] select { color:var(--fude-text)!important; }
+html[data-fude-theme="akari"] input::placeholder,
+html[data-fude-theme="akari"] textarea::placeholder { color:var(--fude-text-subtle)!important; opacity:1; }
+html[data-fude-theme="akari"] .glass-card {
+  background:rgba(255,250,242,.94)!important;
+  border-color:var(--fude-border)!important;
+  box-shadow:0 12px 30px rgba(86,56,38,.09)!important;
+  backdrop-filter:blur(9px);
+  -webkit-backdrop-filter:blur(9px);
 }
-html[data-fude-theme="akari"] [class*="text-[#F2EDE3]"],
-html[data-fude-theme="akari"] [class*="text-[#F0EDE6]"],
-html[data-fude-theme="akari"] [class*="text-[#F3F0E9]"] {
-  color: var(--fude-text) !important;
+html[data-fude-theme="akari"] .fude-back-action {
+  background:rgba(255,250,242,.96)!important;
+  color:var(--fude-text)!important;
+  border-color:var(--fude-border)!important;
+  box-shadow:0 6px 18px rgba(86,56,38,.10)!important;
 }
-html[data-fude-theme="akari"] [class*="text-[#C9B98D]"],
-html[data-fude-theme="akari"] [class*="text-[#D8C79E]"],
-html[data-fude-theme="akari"] [class*="text-[#E7C46A]"] {
-  color: var(--fude-secondary) !important;
+html[data-fude-theme="akari"] .fude-back-action-icon { color:var(--fude-secondary-text)!important; }
+
+/* Home banner, progress panels and quick cards. */
+html[data-fude-theme="akari"] .fude-home-hero {
+  background:rgba(255,250,242,.48)!important;
+  border-color:rgba(143,99,70,.28)!important;
+  box-shadow:0 18px 46px rgba(92,61,43,.11)!important;
 }
-html[data-fude-theme="akari"] [class*="text-[#8F8980]"] {
-  color: var(--fude-text-subtle) !important;
+html[data-fude-theme="akari"] .fude-home-hero-image { opacity:.84!important; filter:saturate(1.04) contrast(1.03); }
+html[data-fude-theme="akari"] .fude-home-hero-overlay {
+  background:linear-gradient(90deg,rgba(255,249,240,.42) 0%,rgba(255,249,240,.24) 55%,rgba(255,249,240,.08) 100%)!important;
 }
-html[data-fude-theme="akari"] [class~="bg-[#9A7009]"] {
-  background-color: var(--fude-secondary) !important;
+html[data-fude-theme="akari"] .fude-home-hero-title { color:#3B2A22!important; text-shadow:none!important; }
+html[data-fude-theme="akari"] .fude-home-hero-subtitle { color:#6A5143!important; }
+html[data-fude-theme="akari"] .fude-home-hero-watermark { color:#B65D4B!important; opacity:.18!important; }
+html[data-fude-theme="akari"] .fude-home-progress {
+  background:linear-gradient(135deg,rgba(255,251,245,.97),rgba(242,226,207,.94))!important;
+  border-color:rgba(159,104,70,.30)!important;
+  box-shadow:0 12px 30px rgba(94,63,45,.09)!important;
 }
-html[data-fude-theme="akari"] [class*="bg-[#D6AD4F]/"] {
-  background-color: color-mix(in srgb, var(--fude-secondary) 48%, transparent) !important;
+html[data-fude-theme="akari"] .fude-home-progress-label { color:var(--fude-primary-text)!important; }
+html[data-fude-theme="akari"] .fude-home-progress-title { color:var(--fude-text)!important; }
+html[data-fude-theme="akari"] .fude-home-progress-detail { color:var(--fude-text-muted)!important; }
+html[data-fude-theme="akari"] .fude-home-progress-track { background:#E7D7C2!important; }
+html[data-fude-theme="akari"] .fude-home-progress-fill { background:linear-gradient(90deg,#B65D4B,#D08A68)!important; }
+html[data-fude-theme="akari"] .fude-journey-eyebrow { color:var(--fude-secondary-text)!important; }
+html[data-fude-theme="akari"] .fude-journey-title { color:var(--fude-text)!important; }
+html[data-fude-theme="akari"] .fude-journey-description { color:var(--fude-text-muted)!important; }
+html[data-fude-theme="akari"] .fude-journey-profile-link { color:var(--fude-primary-text)!important; }
+html[data-fude-theme="akari"] .fude-home-module-card {
+  background:rgba(255,250,242,.91)!important;
+  border-color:var(--fude-border)!important;
+  box-shadow:0 9px 24px rgba(94,63,45,.08)!important;
+}
+html[data-fude-theme="akari"] .fude-home-module-card:hover { background:rgba(255,253,249,.98)!important; border-color:rgba(182,93,75,.46)!important; }
+html[data-fude-theme="akari"] .fude-home-module-icon { background:rgba(242,226,207,.94)!important; border-color:var(--fude-border)!important; }
+html[data-fude-theme="akari"] .fude-home-module-title { color:var(--fude-text)!important; }
+html[data-fude-theme="akari"] .fude-home-module-title:hover,
+html[data-fude-theme="akari"] .fude-home-module-card:hover .fude-home-module-title { color:var(--fude-primary-text)!important; }
+html[data-fude-theme="akari"] .fude-home-module-subtitle { color:var(--fude-text-muted)!important; }
+html[data-fude-theme="akari"] .fude-home-module-percent { color:#805F45!important; }
+html[data-fude-theme="akari"] .fude-home-module-progress-track { background:#E8D8C4!important; }
+html[data-fude-theme="akari"] .fude-home-module-detail { color:var(--fude-text-muted)!important; }
+html[data-fude-theme="akari"] .fude-home-quick-card {
+  background:rgba(255,250,242,.88)!important;
+  border-color:var(--fude-border)!important;
+  box-shadow:0 9px 23px rgba(94,63,45,.09)!important;
+}
+html[data-fude-theme="akari"] .fude-home-quick-image { opacity:.82!important; filter:saturate(1.02) contrast(1.03); }
+html[data-fude-theme="akari"] .fude-home-quick-overlay {
+  background:linear-gradient(180deg,rgba(255,249,240,.08) 0%,rgba(255,249,240,.28) 52%,rgba(255,249,240,.66) 100%)!important;
+}
+html[data-fude-theme="akari"] .fude-home-quick-icon {
+  background:rgba(255,250,242,.94)!important;
+  color:var(--fude-primary-text)!important;
+  box-shadow:0 4px 14px rgba(94,63,45,.12)!important;
+}
+html[data-fude-theme="akari"] .fude-home-quick-label { color:#3B2A22!important; text-shadow:none!important; }
+html[data-fude-theme="akari"] .fude-home-jlpt-card { border-color:var(--fude-border)!important; box-shadow:0 9px 22px rgba(94,63,45,.09)!important; }
+html[data-fude-theme="akari"] .fude-home-jlpt-overlay { background:linear-gradient(180deg,rgba(255,249,240,.18),rgba(255,249,240,.82))!important; }
+@media (max-width:767px) {
+  html[data-fude-theme="akari"]::before { position:absolute; inset:0 0 auto; height:100vh; }
+  html[data-fude-theme="akari"] .fude-home-hero { background:rgba(255,250,242,.56)!important; }
+  html[data-fude-theme="akari"] .fude-home-hero-overlay { background:linear-gradient(90deg,rgba(255,249,240,.48),rgba(255,249,240,.26))!important; }
+  html[data-fude-theme="akari"] .fude-home-progress { padding:1.1rem!important; }
 }
 
+/* Image-backed learning cards: keep the photos, use a pale wash and dark ink. */
+html[data-fude-theme="akari"] .fude-akari-photo-card {
+  isolation:isolate;
+  background-color:#FFF9F0!important;
+  color:#38271F!important;
+  border-color:rgba(117,77,55,.34)!important;
+  box-shadow:0 10px 28px rgba(86,56,38,.12)!important;
+}
+html[data-fude-theme="akari"] .fude-akari-photo-card__image {
+  opacity:.56!important;
+  filter:saturate(.92) contrast(1.04) brightness(1.04)!important;
+}
+html[data-fude-theme="akari"] .fude-akari-photo-card__wash {
+  background:linear-gradient(180deg,rgba(255,249,240,.34) 0%,rgba(255,249,240,.50) 52%,rgba(255,249,240,.72) 100%)!important;
+}
+html[data-fude-theme="akari"] .fude-akari-photo-card__wash--horizontal {
+  background:linear-gradient(90deg,rgba(255,249,240,.22) 0%,rgba(255,249,240,.66) 42%,rgba(255,249,240,.84) 100%)!important;
+}
+html[data-fude-theme="akari"] .fude-akari-photo-card__edge { background:linear-gradient(90deg,transparent 0%,rgba(255,249,240,.42) 100%)!important; }
+html[data-fude-theme="akari"] .fude-akari-photo-card__vignette { background:radial-gradient(ellipse at center,transparent 32%,rgba(105,69,46,.08) 100%)!important; }
+html[data-fude-theme="akari"] .fude-akari-photo-card__rail {
+  background:rgba(255,249,240,.58)!important;
+  border-right-color:rgba(117,77,55,.22)!important;
+}
+html[data-fude-theme="akari"] .fude-akari-photo-card__title {
+  color:#35241D!important; font-weight:800!important; text-shadow:none!important; filter:none!important;
+}
+html[data-fude-theme="akari"] .fude-akari-photo-card__copy { color:#3D2C23!important; font-weight:650!important; text-shadow:none!important; }
+html[data-fude-theme="akari"] .fude-akari-photo-card__muted { color:#71594A!important; font-weight:600!important; text-shadow:none!important; }
+html[data-fude-theme="akari"] .fude-akari-photo-card__accent { color:#914638!important; font-weight:750!important; text-shadow:none!important; }
+html[data-fude-theme="akari"] .fude-akari-photo-card__label {
+  color:#594331!important; background:rgba(255,249,240,.94)!important;
+  border:1px solid rgba(117,77,55,.30)!important; font-weight:750!important;
+  text-shadow:none!important; backdrop-filter:blur(6px);
+}
+html[data-fude-theme="akari"] .fude-akari-photo-card__status { font-weight:750!important; }
 
-/* Akari verb-type badges: distinct pastel fills with a restrained colored glow.
-   This is intentionally independent from the image/card and wallpaper overlays. */
+/* Ichidan, Godan and Irregular keep distinct green, blue and honey-gold badges. */
 html[data-fude-theme="akari"] .fude-akari-type-badge {
-  font-weight: 800 !important;
-  text-shadow: none !important;
-  backdrop-filter: blur(8px) saturate(1.12);
+  font-weight:800!important; text-shadow:none!important; backdrop-filter:blur(7px) saturate(1.08);
+  box-shadow:0 2px 8px rgba(75,48,31,.10)!important;
 }
 html[data-fude-theme="akari"] .fude-akari-type-badge[class~="text-emerald-400"] {
-  color: #246B49 !important;
-  background-color: rgba(214, 243, 222, 0.96) !important;
-  border-color: rgba(70, 171, 112, 0.88) !important;
-  box-shadow: 0 0 0 1px rgba(36, 107, 73, 0.12), 0 0 12px rgba(66, 183, 117, 0.34) !important;
+  color:#2F7046!important; background:rgba(220,242,222,.97)!important; border-color:rgba(75,157,91,.72)!important;
+  box-shadow:0 0 0 1px rgba(47,112,70,.10),0 0 10px rgba(66,175,103,.24)!important;
 }
 html[data-fude-theme="akari"] .fude-akari-type-badge[class~="text-sky-400"] {
-  color: #245F8A !important;
-  background-color: rgba(218, 238, 252, 0.97) !important;
-  border-color: rgba(92, 174, 225, 0.90) !important;
-  box-shadow: 0 0 0 1px rgba(36, 95, 138, 0.12), 0 0 12px rgba(71, 160, 220, 0.36) !important;
+  color:#2C5F85!important; background:rgba(220,239,252,.98)!important; border-color:rgba(88,159,202,.76)!important;
+  box-shadow:0 0 0 1px rgba(44,95,133,.10),0 0 10px rgba(71,160,220,.25)!important;
 }
 html[data-fude-theme="akari"] .fude-akari-type-badge[class~="text-[#B8860B]"] {
-  color: #80531B !important;
-  background-color: rgba(250, 231, 184, 0.97) !important;
-  border-color: rgba(215, 164, 66, 0.92) !important;
-  box-shadow: 0 0 0 1px rgba(128, 83, 27, 0.12), 0 0 12px rgba(211, 155, 56, 0.38) !important;
+  color:#80531B!important; background:rgba(250,231,184,.98)!important; border-color:rgba(199,145,53,.80)!important;
+  box-shadow:0 0 0 1px rgba(128,83,27,.10),0 0 10px rgba(211,155,56,.28)!important;
 }
+html[data-fude-theme="akari"] ::-webkit-scrollbar-track { background:var(--fude-page-bg); }
+html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb { background:#C17A65; border-radius:6px; }
+html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb:hover { background:var(--fude-primary-strong); }
+
