@@ -2,13 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import {
-  Check,
-  ChevronLeft,
-  ChevronRight,
-  Languages,
-  Palette,
-} from "lucide-react";
+import { Check, ChevronLeft, Languages, Palette } from "lucide-react";
 import {
   getFudeProfile,
   isFudeThemeId,
@@ -66,8 +60,6 @@ export default function ThemeSwitcher() {
     };
   }, []);
 
-  // On phones the side dock folds back to its small arrow after 1.8 seconds
-  // without a tap or other interaction inside it.
   useEffect(() => {
     if (!isDockOpen || !isMobileViewport()) return;
 
@@ -103,29 +95,32 @@ export default function ThemeSwitcher() {
     };
   }, [isDockOpen]);
 
-  const handleMouseEnter = () => {
+  const openDockOnDesktop = () => {
     if (!isMobileViewport()) setIsDockOpen(true);
   };
 
-  const handleMouseLeave = () => {
+  const closeDockOnDesktop = () => {
     if (!isMobileViewport()) {
       setIsDockOpen(false);
       setIsThemeOpen(false);
     }
   };
 
-  const handlePointerActivity = () => {
+  const recordMobileActivity = () => {
     if (isMobileViewport() && isDockOpen) {
       setMobileActivity((value) => value + 1);
     }
   };
 
-  const toggleDock = () => {
+  const toggleMobileDock = () => {
     setIsDockOpen((open) => !open);
     setIsThemeOpen(false);
-    if (isMobileViewport()) {
-      setMobileActivity((value) => value + 1);
-    }
+    setMobileActivity((value) => value + 1);
+  };
+
+  const toggleThemeMenu = () => {
+    setIsThemeOpen((open) => !open);
+    if (isMobileViewport()) setMobileActivity((value) => value + 1);
   };
 
   const selectTheme = (themeId: FudeThemeId) => {
@@ -135,142 +130,173 @@ export default function ThemeSwitcher() {
     setIsDockOpen(false);
   };
 
+  const themePopover = isThemeOpen ? (
+    <aside
+      id="fude-theme-options"
+      aria-label="Pilih tema"
+      className="absolute right-[calc(100%+0.65rem)] top-1/2 z-[81] max-h-[min(72vh,38rem)] w-[min(14rem,calc(100vw-5.5rem))] -translate-y-1/2 overflow-y-auto rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/96 p-2.5 shadow-2xl shadow-black/25 backdrop-blur-2xl"
+    >
+      <div className="mb-2 flex items-center justify-between px-1">
+        <p className="text-xs font-bold text-[var(--fude-text)]">Pilih tema</p>
+        <span className="text-[10px] text-[var(--fude-text-muted)]">
+          {THEME_OPTIONS.find((theme) => theme.id === currentTheme)?.name ?? "Default"}
+        </span>
+      </div>
+      <div className="flex flex-col gap-1.5">
+        {THEME_OPTIONS.map((theme) => {
+          const isSelected = currentTheme === theme.id;
+          return (
+            <button
+              key={theme.id}
+              type="button"
+              onClick={() => selectTheme(theme.id)}
+              aria-pressed={isSelected}
+              className="flex min-h-10 items-center gap-2.5 rounded-xl border px-2.5 py-2 text-left transition duration-200 hover:-translate-x-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+              style={{
+                borderColor: isSelected ? theme.accent : "var(--fude-border)",
+                background: "linear-gradient(100deg, " + theme.surface + ", " + theme.background + ")",
+                boxShadow: isSelected ? "0 0 0 1px " + theme.accent + "45" : "none",
+              }}
+            >
+              <span
+                className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/15"
+                style={{
+                  background: "linear-gradient(135deg, " + theme.accent + " 0 52%, " + theme.secondary + " 52% 100%)",
+                }}
+              >
+                {isSelected && (
+                  <Check
+                    size={13}
+                    style={{ color: theme.id === "akari" ? "#342C2B" : "#10131C" }}
+                    strokeWidth={3}
+                  />
+                )}
+              </span>
+              <span
+                className="min-w-0 flex-1 truncate text-xs font-semibold"
+                style={{ color: theme.id === "akari" ? "#46352E" : "#F2F4FA" }}
+              >
+                {theme.name}
+              </span>
+              {isSelected && (
+                <span className="text-[9px] font-bold" style={{ color: theme.accent }}>
+                  AKTIF
+                </span>
+              )}
+            </button>
+          );
+        })}
+      </div>
+    </aside>
+  ) : null;
+
   return (
     <div
       ref={rootRef}
-      className="fixed right-0 top-1/2 z-[70] -translate-y-1/2"
-      onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
-      onPointerDown={handlePointerActivity}
-      onFocusCapture={() => {
-        if (!isMobileViewport()) setIsDockOpen(true);
-      }}
+      className="fixed right-0 top-1/2 z-[80] -translate-y-1/2"
+      onPointerDown={recordMobileActivity}
+      onFocusCapture={openDockOnDesktop}
       onBlurCapture={(event) => {
         if (
           !isMobileViewport() &&
           event.relatedTarget instanceof Node &&
           !rootRef.current?.contains(event.relatedTarget)
         ) {
-          setIsDockOpen(false);
-          setIsThemeOpen(false);
+          closeDockOnDesktop();
         }
       }}
     >
+      {/* Desktop: a single vertical icon rail. Only its inner half peeks out when idle. */}
       <div
-        className={
-          "flex items-center transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform " +
-          (isDockOpen
-            ? "translate-x-0 opacity-100"
-            : "translate-x-[calc(100%-2.75rem)] opacity-55 md:opacity-45")
-        }
+        className="relative hidden w-14 md:block"
+        onMouseEnter={openDockOnDesktop}
+        onMouseLeave={closeDockOnDesktop}
       >
-        <aside
-          id="fude-quick-tools-panel"
-          aria-label="Alat Fude"
-          aria-hidden={!isDockOpen}
+        <div
           className={
-            "mr-2 flex max-h-[min(78vh,46rem)] w-[min(15.5rem,calc(100vw-3.5rem))] flex-col gap-2 overflow-y-auto rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-2.5 shadow-2xl shadow-black/20 backdrop-blur-2xl transition-[opacity,transform] duration-300 ease-out " +
-            (isDockOpen
-              ? "translate-x-0 opacity-100 pointer-events-auto"
-              : "translate-x-2 opacity-0 pointer-events-none")
+            "flex w-14 flex-col items-center gap-1 rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/90 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
+            (isDockOpen ? "translate-x-0 opacity-100" : "translate-x-7 opacity-60")
           }
         >
           <Link
             href="/terjemahan"
+            aria-label="Terjemahan"
+            title="Terjemahan"
             tabIndex={isDockOpen ? 0 : -1}
-            className="flex min-h-12 w-full items-center gap-3 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] px-3 py-2.5 text-left text-xs font-semibold text-[var(--fude-text)] transition duration-200 hover:translate-x-0.5 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)]"
+            className="flex h-11 w-11 items-center justify-center rounded-xl text-[var(--fude-text-muted)] transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
           >
-            <Languages size={18} strokeWidth={2.1} className="shrink-0 text-[var(--fude-primary-text)]" />
-            <span>Terjemahan</span>
+            <Languages size={20} strokeWidth={2.1} />
           </Link>
 
           <button
             type="button"
-            tabIndex={isDockOpen ? 0 : -1}
+            aria-label="Tema"
+            title="Tema"
             aria-expanded={isThemeOpen}
             aria-controls="fude-theme-options"
-            onClick={() => {
-              setIsThemeOpen((open) => !open);
-              if (isMobileViewport()) setMobileActivity((value) => value + 1);
-            }}
-            className="flex min-h-12 w-full items-center gap-3 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] px-3 py-2.5 text-left text-xs font-semibold text-[var(--fude-text)] transition duration-200 hover:translate-x-0.5 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)]"
+            tabIndex={isDockOpen ? 0 : -1}
+            onMouseEnter={() => setIsThemeOpen(true)}
+            onClick={toggleThemeMenu}
+            className={
+              "flex h-11 w-11 items-center justify-center rounded-xl transition-colors duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] " +
+              (isThemeOpen
+                ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]"
+                : "text-[var(--fude-text-muted)]")
+            }
           >
-            <Palette size={18} strokeWidth={2.1} className="shrink-0 text-[var(--fude-secondary-text)]" />
-            <span className="flex-1">Tema</span>
-            <ChevronRight
-              size={14}
-              className={"text-[var(--fude-text-muted)] transition-transform duration-200 " + (isThemeOpen ? "rotate-90" : "")}
-            />
+            <Palette size={20} strokeWidth={2.1} />
           </button>
+        </div>
 
-          {isThemeOpen && isDockOpen && (
-            <div id="fude-theme-options" className="border-t border-[var(--fude-border)] pt-2">
-              <div className="mb-2 flex items-center justify-between px-1">
-                <p className="text-xs font-bold text-[var(--fude-text)]">Pilih tema</p>
-                <span className="text-[10px] text-[var(--fude-text-muted)]">
-                  Aktif: {THEME_OPTIONS.find((theme) => theme.id === currentTheme)?.name ?? "Default"}
-                </span>
-              </div>
-              <div className="grid grid-cols-1 gap-1.5">
-                {THEME_OPTIONS.map((theme) => {
-                  const isSelected = currentTheme === theme.id;
-                  return (
-                    <button
-                      key={theme.id}
-                      type="button"
-                      onClick={() => selectTheme(theme.id)}
-                      aria-pressed={isSelected}
-                      className="flex min-w-0 items-center gap-2.5 rounded-xl border px-2.5 py-2 text-left transition duration-200 hover:-translate-x-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
-                      style={{
-                        borderColor: isSelected ? theme.accent : "var(--fude-border)",
-                        background: "linear-gradient(100deg, " + theme.surface + ", " + theme.background + ")",
-                        boxShadow: isSelected ? "0 0 0 1px " + theme.accent + "45" : "none",
-                      }}
-                    >
-                      <span
-                        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-white/15"
-                        style={{
-                          background: "linear-gradient(135deg, " + theme.accent + " 0 52%, " + theme.secondary + " 52% 100%)",
-                        }}
-                      >
-                        {isSelected && (
-                          <Check
-                            size={14}
-                            style={{ color: theme.id === "akari" ? "#342C2B" : "#10131C" }}
-                            strokeWidth={3}
-                          />
-                        )}
-                      </span>
-                      <span
-                        className="min-w-0 flex-1 truncate text-xs font-semibold"
-                        style={{ color: theme.id === "akari" ? "#46352E" : "#F2F4FA" }}
-                      >
-                        {theme.name}
-                      </span>
-                      {isSelected && (
-                        <span className="text-[9px] font-bold" style={{ color: theme.accent }}>
-                          AKTIF
-                        </span>
-                      )}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          )}
-        </aside>
+        {themePopover}
+      </div>
 
-        <button
-          type="button"
-          aria-label={isDockOpen ? "Tutup menu cepat" : "Buka menu cepat"}
-          aria-expanded={isDockOpen}
-          aria-controls="fude-quick-tools-panel"
-          title="Alat Fude"
-          onClick={toggleDock}
-          className="inline-flex h-14 w-11 shrink-0 items-center justify-center rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-card)]/85 text-[var(--fude-secondary-text)] shadow-lg shadow-black/10 backdrop-blur-xl transition-[background-color,color,opacity] duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
-        >
-          {isDockOpen ? <ChevronRight size={19} strokeWidth={2.4} /> : <ChevronLeft size={19} strokeWidth={2.4} />}
-        </button>
+      {/* Mobile: the arrow is always visible; tapping it reveals the same two icon buttons. */}
+      <div className="relative block w-9 md:hidden">
+        {!isDockOpen ? (
+          <button
+            type="button"
+            aria-label="Buka menu Terjemahan dan Tema"
+            aria-expanded={false}
+            aria-controls="fude-mobile-quick-tools"
+            onClick={toggleMobileDock}
+            className="flex h-14 w-9 items-center justify-center rounded-l-xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/80 text-[var(--fude-text-muted)] opacity-75 shadow-lg shadow-black/20 backdrop-blur-xl transition duration-200 hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+          >
+            <ChevronLeft size={21} strokeWidth={2.2} />
+          </button>
+        ) : (
+          <div
+            id="fude-mobile-quick-tools"
+            className="relative flex w-14 flex-col items-center gap-1 rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl animate-in slide-in-from-right-3 fade-in duration-200"
+          >
+            <Link
+              href="/terjemahan"
+              aria-label="Terjemahan"
+              title="Terjemahan"
+              className="flex h-11 w-11 items-center justify-center rounded-xl text-[var(--fude-text-muted)] transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)]"
+            >
+              <Languages size={20} strokeWidth={2.1} />
+            </Link>
+            <button
+              type="button"
+              aria-label="Tema"
+              title="Tema"
+              aria-expanded={isThemeOpen}
+              aria-controls="fude-theme-options"
+              onClick={toggleThemeMenu}
+              className={
+                "flex h-11 w-11 items-center justify-center rounded-xl transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] " +
+                (isThemeOpen
+                  ? "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]"
+                  : "text-[var(--fude-text-muted)]")
+              }
+            >
+              <Palette size={20} strokeWidth={2.1} />
+            </button>
+          </div>
+        )}
+
+        {isDockOpen && themePopover}
       </div>
     </div>
   );
