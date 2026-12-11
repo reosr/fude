@@ -900,15 +900,15 @@ return (
               key={`${v.kanji}-${v.kana}`}
               onClick={() => setSelectedVerb(v)}
               aria-label={`Lihat konjugasi ${v.kanji} (${v.meaning})`}
-              className="fude-akari-image-card relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 transition-all h-full min-h-[190px] group shadow-xl"
+              className="relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 transition-all h-full min-h-[190px] group shadow-xl"
             >
-              <Image src={cardImage} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized aria-hidden="true" className="fude-akari-image-card__image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
-              <div className="fude-akari-image-card__scrim absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/80 to-transparent"></div>
-              <div className="fude-akari-image-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(18,17,16,0.7)_0%,rgba(18,17,16,0.4)_45%,transparent_75%)]"></div>
-              <span className="fude-akari-image-card__label absolute top-3 left-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border border-[#B8860B]/40 bg-[#121110]/70 text-[#E7C46A] backdrop-blur-sm">
+              <Image src={cardImage} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized aria-hidden="true" className="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/80 to-transparent"></div>
+              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(18,17,16,0.7)_0%,rgba(18,17,16,0.4)_45%,transparent_75%)]"></div>
+              <span className="absolute top-3 left-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border border-[#B8860B]/40 bg-[#121110]/70 text-[#E7C46A] backdrop-blur-sm">
                 {v.jlptLevel}
               </span>
-              <span className={`fude-akari-image-card__type-badge absolute top-3 right-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-sm uppercase tracking-wider ${typeBadgeClass(v.type)}`}>
+              <span className={`absolute top-3 right-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-sm uppercase tracking-wider ${typeBadgeClass(v.type)}`}>
                 {verbTypeLabel(v.type)}
               </span>
               <div className="relative z-10 flex flex-col items-center justify-center w-full">
@@ -918,21 +918,21 @@ return (
                   romaji={v.romaji}
                   translation={v.meaning}
                   contentClassName="block w-full text-center"
-                  kanaClassName="fude-akari-image-card__copy mt-1 font-mincho text-sm font-semibold text-[#EAE6DD] truncate"
-                  romajiClassName="fude-akari-image-card__muted mt-1 text-xs font-semibold text-[#A3A099] truncate"
-                  translationClassName="fude-akari-image-card__copy mt-2 text-sm font-bold text-[#EAE6DD] leading-snug line-clamp-2"
+                  kanaClassName="mt-1 font-mincho text-sm text-[#EAE6DD]/90 truncate"
+                  romajiClassName="mt-1 text-xs text-[#A3A099] truncate"
+                  translationClassName="mt-2 text-sm font-bold text-[#EAE6DD] leading-snug line-clamp-2"
                 >
-                  <FitText maxSize={44} minSize={18} className="fude-akari-image-card__title font-mincho text-[#EAE6DD] font-bold group-hover:text-[#C93438] transition-colors">
+                  <FitText maxSize={44} minSize={18} className="font-mincho text-[#EAE6DD] font-bold group-hover:text-[#C93438] transition-colors drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
                     {v.kanji}
                   </FitText>
                 </JapaneseReading>
-                <span className={`fude-akari-image-card__type-badge mt-2 text-[10px] font-bold px-2 py-1 rounded-md border ${transitivityClass(v)}`}>
+                <span className={`mt-2 text-[10px] font-bold px-2 py-1 rounded-md border ${transitivityClass(v)}`}>
                   {transitivityLabel(v)}
                 </span>
                 {matchingForm && (
-                  <p className="fude-akari-image-card__accent mt-2 text-xs text-[#E7C46A] font-semibold leading-relaxed">
+                  <p className="mt-2 text-xs text-[#E7C46A] leading-relaxed">
                     Bentuk cocok: <span className="furigana-inline font-mincho text-sm [&_rt]:text-[0.7em] [&_rt]:text-[#D6AD4F]" dangerouslySetInnerHTML={{ __html: matchingForm.ruby }} />
-                    <span className="fude-akari-image-card__muted text-[#A3A099]"> · {matchingForm.name}</span>
+                    <span className="text-[#A3A099]"> · {matchingForm.name}</span>
                   </p>
                 )}
               </div>
