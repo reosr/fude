@@ -857,36 +857,50 @@ html[data-fude-theme="neon-pop"] .fude-orb-tertiary {
 /* Akari â€” warm daylight palette with a quiet Japanese landscape backdrop. */
 html[data-fude-theme="akari"] {
   color-scheme: light;
-  --fude-page-bg: #F5E9DC;
-  --fude-surface: rgba(252, 246, 238, 0.88);
-  --fude-surface-deep: rgba(239, 226, 211, 0.92);
-  --fude-surface-alt: #EAD8C5;
-  --fude-text: #40332D;
-  --fude-primary: #B9433B;
-  --fude-primary-strong: #8F302F;
-  --fude-secondary: #A87843;
-  --fude-gradient-start: #8F302F;
-  --fude-gradient-mid: #B9433B;
-  --fude-gradient-end: #D7AD73;
-  --fude-orb-primary: #D88E82;
-  --fude-orb-secondary: #C9B9A6;
-  --fude-orb-tertiary: #E9C98F;
-  --fude-hero-glow: rgba(185, 67, 59, 0.12);
-  --fude-secondary-glow: rgba(168, 120, 67, 0.11);
-  --fude-hero-start: #F7EBDD;
-  --fude-surface-card: rgba(255, 251, 245, 0.88);
-  --fude-surface-nav: rgba(250, 243, 234, 0.94);
-  --fude-surface-raised: rgba(244, 232, 217, 0.96);
-  --fude-border: rgba(111, 78, 57, 0.22);
-  --fude-text-muted: #6F5E53;
-  --fude-text-subtle: #88776B;
-  --fude-pattern: rgba(168, 120, 67, 0.10);
+  --fude-page-bg: #F2E4D2;
+  --fude-surface: rgba(250, 242, 231, 0.88);
+  --fude-surface-deep: rgba(234, 218, 197, 0.92);
+  --fude-surface-alt: #E8D2B6;
+  --fude-text: #4A382E;
+  --fude-primary: #B76B5A;
+  --fude-primary-strong: #985342;
+  --fude-secondary: #A77B4F;
+  --fude-gradient-start: #985342;
+  --fude-gradient-mid: #B76B5A;
+  --fude-gradient-end: #D4B07C;
+  --fude-orb-primary: #D99C89;
+  --fude-orb-secondary: #CBB99F;
+  --fude-orb-tertiary: #E7C994;
+  --fude-hero-glow: rgba(183, 107, 90, 0.14);
+  --fude-secondary-glow: rgba(167, 123, 79, 0.12);
+  --fude-hero-start: #F4E7D6;
+  --fude-surface-card: rgba(250, 241, 228, 0.88);
+  --fude-surface-nav: rgba(246, 235, 219, 0.95);
+  --fude-surface-raised: rgba(239, 222, 199, 0.94);
+  --fude-border: rgba(121, 82, 57, 0.26);
+  --fude-text-muted: #705A4B;
+  --fude-text-subtle: #8C7462;
+  --fude-pattern: rgba(167, 123, 79, 0.14);
 }
 
 html[data-fude-theme="akari"] {
-  /* Use one direct image layer; no tint, gradient, or background blend. */
-  background: url("/images/themes/akari-landscape.png") center top / cover no-repeat fixed;
-  background-blend-mode: normal;
+  position: relative;
+  isolation: isolate;
+  background-color: var(--fude-page-bg);
+}
+
+/* The wallpaper stays untinted; a mild image filter brings out the landscape detail. */
+html[data-fude-theme="akari"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("/images/themes/akari-landscape.png");
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: saturate(1.24) contrast(1.17) brightness(0.99);
 }
 
 html[data-fude-theme="akari"] body {
@@ -920,6 +934,52 @@ html[data-fude-theme="akari"] .glass-card {
   background: rgba(255, 251, 245, 0.78);
   border-color: rgba(111, 78, 57, 0.16);
   box-shadow: 0 12px 34px rgba(91, 61, 43, 0.08);
+}
+
+/* Akari harmonization for legacy lesson panels and accents. */
+html[data-fude-theme="akari"] [class*="from-[#302319]"],
+html[data-fude-theme="akari"] [class*="from-[#392B4D]"] {
+  --tw-gradient-from: var(--fude-surface-alt) var(--tw-gradient-from-position) !important;
+}
+html[data-fude-theme="akari"] [class*="via-[#1B1917]"] {
+  --tw-gradient-via: var(--fude-surface-card) var(--tw-gradient-via-position) !important;
+}
+html[data-fude-theme="akari"] [class*="to-[#171615]"] {
+  --tw-gradient-to: var(--fude-surface) var(--tw-gradient-to-position) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#2A2333]"],
+html[data-fude-theme="akari"] [class*="bg-[#26211A]"] {
+  background-color: var(--fude-surface-raised) !important;
+}
+html[data-fude-theme="akari"] [class*="text-[#C8A9EA]"],
+html[data-fude-theme="akari"] [class*="text-[#D6C9E6]"],
+html[data-fude-theme="akari"] [class*="text-[#D6C2EC]"],
+html[data-fude-theme="akari"] [class*="text-[#B79ADE]"] {
+  color: var(--fude-secondary) !important;
+}
+html[data-fude-theme="akari"] [class*="text-[#B6B0A5]"],
+html[data-fude-theme="akari"] [class*="text-[#C8C2B8]"],
+html[data-fude-theme="akari"] [class*="text-[#D6D0C5]"],
+html[data-fude-theme="akari"] [class*="text-[#C9C3B8]"] {
+  color: var(--fude-text-muted) !important;
+}
+html[data-fude-theme="akari"] [class*="border-[#80619B]"],
+html[data-fude-theme="akari"] [class*="border-[#39342D]"],
+html[data-fude-theme="akari"] [class*="border-[#79602F]"] {
+  border-color: var(--fude-border) !important;
+}
+html[data-fude-theme="akari"] [class~="bg-[#C93438]"],
+html[data-fude-theme="akari"] [class~="bg-[#80619B]"] {
+  background-color: var(--fude-primary) !important;
+}
+html[data-fude-theme="akari"] [class*="hover:bg-[#B02A2E]"]:hover {
+  background-color: var(--fude-primary-strong) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#80619B]/"] {
+  background-color: color-mix(in srgb, var(--fude-primary) 14%, transparent) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-black/"] {
+  background-color: color-mix(in srgb, var(--fude-secondary) 11%, var(--fude-surface-card)) !important;
 }
 
 html[data-fude-theme="akari"] ::-webkit-scrollbar-track {
