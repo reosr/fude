@@ -303,7 +303,7 @@ export default function Profil() {
   if (!isLoaded) return null;
 
   return (
-    <div className="relative max-w-5xl mx-auto space-y-6 pb-14">
+    <div className="fude-profile-page relative max-w-5xl mx-auto space-y-6 pb-14">
 
       {/* HEADER */}
       <header className="flex items-center justify-between px-1">
