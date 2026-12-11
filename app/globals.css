@@ -1983,3 +1983,53 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card > span:last-of-type {
   text-shadow: none !important;
   font-weight: 800 !important;
 }
+
+/* Scrollbars auto-hide visually: keep scrolling native, show the thumb
+   briefly while the user scrolls, then fade it away again. */
+html[data-fude-theme],
+html[data-fude-theme] * {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+html[data-fude-theme]::-webkit-scrollbar,
+html[data-fude-theme] *::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+html[data-fude-theme]::-webkit-scrollbar-track,
+html[data-fude-theme] *::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+html[data-fude-theme]::-webkit-scrollbar-thumb,
+html[data-fude-theme] *::-webkit-scrollbar-thumb {
+  background: transparent !important;
+  border: 2px solid transparent;
+  background-clip: content-box;
+  border-radius: 999px;
+}
+html[data-fude-theme].fude-scroll-active,
+html[data-fude-theme] .fude-scroll-active {
+  scrollbar-color: var(--fude-primary) transparent;
+}
+html[data-fude-theme].fude-scroll-active::-webkit-scrollbar-thumb,
+html[data-fude-theme] .fude-scroll-active::-webkit-scrollbar-thumb {
+  background: var(--fude-primary) !important;
+}
+html[data-fude-theme].fude-scroll-active::-webkit-scrollbar-thumb:hover,
+html[data-fude-theme] .fude-scroll-active::-webkit-scrollbar-thumb:hover {
+  background: var(--fude-primary-strong) !important;
+}
+
+/* Touch devices keep the scrollbar out of the way completely; native touch
+   scrolling and momentum scrolling remain available. */
+@media (hover: none) and (pointer: coarse) {
+  html[data-fude-theme],
+  html[data-fude-theme] * {
+    scrollbar-width: none;
+  }
+  html[data-fude-theme]::-webkit-scrollbar,
+  html[data-fude-theme] *::-webkit-scrollbar {
+    width: 0 !important;
+    height: 0 !important;
+  }
+}
