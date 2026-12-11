@@ -59,7 +59,7 @@ const TABS: {
   { href: "/kosakata", label: "Kosakata", icon: BookText, order: "order-2 md:order-none" },
   { href: "/flashcard", label: "Flashcard", icon: Layers, order: "order-4 md:order-none" },
   { href: "/konjugasi", label: "Konjugasi", icon: BookA, order: "order-5 md:order-none" },
-  { href: "/profil", label: "Profil", icon: User, order: "md:order-none", desktopOnly: true },
+  { href: "/profil", label: "Profil", icon: User, order: "order-6 md:order-none" },
 ];
 
 // Daftar tema ada di lib/fude-themes.ts (dipakai bersama FudeThemeManager).
