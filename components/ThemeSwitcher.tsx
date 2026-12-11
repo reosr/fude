@@ -368,7 +368,6 @@ export default function ThemeSwitcher() {
         {isDockOpen && renderThemePopover("fude-theme-options-mobile")}
         {renderTranslationPopover("fude-translation-popover-mobile")}
       </div>
-      </div>
     </div>
   );
 }
