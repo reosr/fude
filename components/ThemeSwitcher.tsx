@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Check, ChevronLeft, Languages, Palette, X } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, Languages, Palette, X } from "lucide-react";
 import FudeTranslator from "@/components/FudeTranslator";
 import {
   getFudeProfile,
