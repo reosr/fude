@@ -519,7 +519,7 @@ export default function BottomNav() {
                 {isActive && (
                   <span
                     className={
-                      "ml-1.5 text-xs font-semibold max-sm:hidden transition-opacity duration-200 motion-reduce:transition-none " +
+                      "ml-1.5 text-xs font-semibold max-[420px]:hidden transition-opacity duration-200 motion-reduce:transition-none " +
                       (open ? "opacity-100" : "opacity-0")
                     }
                   >
