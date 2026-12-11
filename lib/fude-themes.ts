@@ -1,0 +1,39 @@
+import type { FudeThemeId } from "@/lib/gamification";
+
+// SATU-SATUNYA tempat daftar tema untuk UI (BottomNav, FudeThemeManager).
+// Tambah tema baru: (1) tambah ID di lib/gamification.ts, (2) tambah baris di sini,
+// (3) tambah blok warna di fude-profile-themes.css dan di globals.css.
+export type FudeThemeOption = {
+  id: FudeThemeId;
+  name: string;
+  description: string;
+  /** warna preview kartu / tombol */
+  surface: string;
+  background: string;
+  accent: string;
+  secondary: string;
+  tertiary?: string;
+  /** warna teks di atas surface/background tema ini (gelap untuk tema terang) */
+  text: string;
+  muted: string;
+};
+
+export const FUDE_THEME_OPTIONS: FudeThemeOption[] = [
+  { id: "default", name: "Default", description: "Merah · Emas · Arang", surface: "#211C1C", background: "#121110", accent: "#C93438", secondary: "#D9B66D", text: "#F1EBDD", muted: "#A3A099" },
+  { id: "sakura", name: "Sakura", description: "Merah muda · Plum", surface: "#2B1C28", background: "#170F16", accent: "#D8799C", secondary: "#E9B9CA", text: "#FDF8FA", muted: "#B3ADB1" },
+  { id: "matcha", name: "Matcha", description: "Hijau sage · Krem", surface: "#1D2B20", background: "#111A15", accent: "#91B17C", secondary: "#D7C99B", text: "#FBFAF5", muted: "#B0B2AD" },
+  { id: "yoru", name: "Yoru", description: "Nila malam · Lavender", surface: "#1A1C34", background: "#111320", accent: "#9A8BD7", secondary: "#C4B9F1", text: "#F9F8FE", muted: "#AFAFB7" },
+  { id: "fuji", name: "Fuji", description: "Biru langit · Es", surface: "#182A3B", background: "#101A25", accent: "#83B8DF", secondary: "#C3E0F2", text: "#F9FCFE", muted: "#AEB4B9" },
+  { id: "momiji", name: "Momiji", description: "Marun · Daun musim gugur", surface: "#301C17", background: "#201310", accent: "#D27A4B", secondary: "#E2B96A", text: "#FCF8F0", muted: "#B6AFA8" },
+  { id: "umi", name: "Umi", description: "Biru laut · Toska", surface: "#183137", background: "#0E1B20", accent: "#55B8B1", secondary: "#A8DED3", text: "#F6FCFB", muted: "#ACB4B5" },
+  { id: "neon-pop", name: "Neon Pop", description: "Cyan soft · Pink pastel · Lime", surface: "#17263E", background: "#0E1424", accent: "#72D9E6", secondary: "#E99BCF", tertiary: "#C7E889", text: "#FDF5FA", muted: "#B1ADB6" },
+  { id: "akari", name: "Akari", description: "Krem hangat · Vermilion · Terang", surface: "#FFF8EF", background: "#F5E9DC", accent: "#B8372A", secondary: "#9A6B12", text: "#2B211A", muted: "#6B5E52" },
+  { id: "sumi", name: "Sumi", description: "Arang · Perak · Cap merah", surface: "#1E1E1E", background: "#111111", accent: "#D9D4CB", secondary: "#9C968C", text: "#F5F4F4", muted: "#ACABAB" },
+  { id: "tsuki", name: "Tsuki", description: "Malam bulan · Perak biru · Kuning pucat", surface: "#1B222C", background: "#0F1318", accent: "#AFC0DD", secondary: "#E8D79A", text: "#FDFBF5", muted: "#B1B1AE" },
+  { id: "kinpaku", name: "Kinpaku", description: "Hitam pekat · Emas daun", surface: "#1B1810", background: "#0C0B09", accent: "#E0B040", secondary: "#F3DFA2", text: "#FEFCF6", muted: "#B1AFAA" },
+];
+
+// Warna <meta name="theme-color"> = warna background tiap tema.
+export const THEME_META_COLORS = Object.fromEntries(
+  FUDE_THEME_OPTIONS.map((theme) => [theme.id, theme.background])
+) as Record<FudeThemeId, string>;
