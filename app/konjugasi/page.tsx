@@ -908,7 +908,7 @@ return (
               <span className="absolute top-3 left-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border border-[#B8860B]/40 bg-[#121110]/70 text-[#E7C46A] backdrop-blur-sm">
                 {v.jlptLevel}
               </span>
-              <span className={`absolute top-3 right-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-sm uppercase tracking-wider ${typeBadgeClass(v.type)}`}>
+              <span className={`fude-akari-type-badge absolute top-3 right-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-sm uppercase tracking-wider ${typeBadgeClass(v.type)}`}>
                 {verbTypeLabel(v.type)}
               </span>
               <div className="relative z-10 flex flex-col items-center justify-center w-full">
