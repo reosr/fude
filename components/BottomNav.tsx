@@ -83,6 +83,8 @@ export default function BottomNav() {
       aria-label="Navigasi utama"
       className="md:hidden fixed left-0 top-1/2 z-[70] h-0 w-14 -translate-y-1/2"
       onPointerDown={recordActivity}
+      onTouchMove={recordActivity}
+      onWheel={recordActivity}
     >
       {/* The handle and navigation panel move as one attached drawer. */}
       <div
