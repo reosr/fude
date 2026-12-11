@@ -553,42 +553,42 @@ useEffect(() => {
               <div className={`relative w-full h-full transition-transform duration-500 [transform-style:preserve-3d] ${(isTop && isFlipped) ? '[transform:rotateY(180deg)]' : ''}`}>
                 
                 <div 
-                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] fude-akari-image-card bg-[#1E1D1B] border-2 border-[#33312E] rounded-3xl flex flex-col items-center justify-center shadow-2xl overflow-hidden ${isTop ? "cursor-pointer hover:border-[#C93438]/50" : "pointer-events-none"} ${(isTop && isFlipped) ? "pointer-events-none" : ""}`}
+                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] bg-[#1E1D1B] border-2 border-[#33312E] rounded-3xl flex flex-col items-center justify-center shadow-2xl overflow-hidden ${isTop ? "cursor-pointer hover:border-[#C93438]/50" : "pointer-events-none"} ${(isTop && isFlipped) ? "pointer-events-none" : ""}`}
                   onClick={() => { if (isTop) setIsFlipped(true); }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="fude-akari-image-card__image w-full h-full object-cover opacity-40" />
-                    <div className="fude-akari-image-card__scrim absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
-                    <div className="fude-akari-image-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(30,29,27,0.75)_0%,rgba(30,29,27,0.45)_45%,transparent_75%)]"></div>
+                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="w-full h-full object-cover opacity-40" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
+                    <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(30,29,27,0.75)_0%,rgba(30,29,27,0.45)_45%,transparent_75%)]"></div>
                   </div>
 
-                  <span className="fude-akari-image-card__label text-[10px] font-bold text-[#A3A099] absolute top-4 md:top-6 bg-[#33312E]/80 px-3 py-1 rounded-full z-10 border border-[#33312E]">TEKAN UNTUK BALIK</span>
+                  <span className="text-[10px] font-bold text-[#A3A099] absolute top-4 md:top-6 bg-[#33312E]/80 px-3 py-1 rounded-full z-10 border border-[#33312E]">TEKAN UNTUK BALIK</span>
                   <h3 className="relative z-10 w-full px-6">
                     <FitText
                       maxSize={72}
                       minSize={18}
-                      className="fude-akari-image-card__title font-mincho text-[#EAE6DD] font-bold"
+                      className="font-mincho text-[#EAE6DD] font-bold drop-shadow-[0_4px_4px_rgba(0,0,0,0.8)]"
                     >
                       {card.kanji}
                     </FitText>
                   </h3>
                   {verbType && (
-                    <span className={`fude-akari-image-card__type-badge relative z-10 mt-4 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
+                    <span className={`relative z-10 mt-4 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
                       {verbType}
                     </span>
                   )}
                 </div>
 
                 <div 
-                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] [transform:rotateY(180deg)] fude-akari-image-card bg-[#1A1918] border-2 border-[#C93438] rounded-3xl flex flex-col items-center justify-center p-3 sm:p-5 md:p-6 shadow-2xl overflow-hidden ${isTop ? "cursor-pointer" : "pointer-events-none"} ${(isTop && isFlipped) ? "" : "pointer-events-none"}`}
+                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] [transform:rotateY(180deg)] bg-[#1A1918] border-2 border-[#C93438] rounded-3xl flex flex-col items-center justify-center p-3 sm:p-5 md:p-6 shadow-2xl overflow-hidden ${isTop ? "cursor-pointer" : "pointer-events-none"} ${(isTop && isFlipped) ? "" : "pointer-events-none"}`}
                   onClick={(e) => {
                     if (isTop && !(e.target as HTMLElement).closest("[data-no-flip]")) setIsFlipped(false);
                   }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="fude-akari-image-card__image w-full h-full object-cover opacity-30" />
-                    <div className="fude-akari-image-card__scrim absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
-                    <div className="fude-akari-image-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,25,24,0.75)_0%,rgba(26,25,24,0.45)_45%,transparent_75%)]"></div>
+                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="w-full h-full object-cover opacity-30" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
+                    <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,25,24,0.75)_0%,rgba(26,25,24,0.45)_45%,transparent_75%)]"></div>
                   </div>
 
                   <div className="relative z-10 flex h-full w-full min-h-0 flex-col items-center">
@@ -597,7 +597,7 @@ useEffect(() => {
                       <div className="flex w-full flex-col items-center">
                         <div className="text-center w-full mb-1 md:mb-4">
                           {verbType && (
-                            <span className={`fude-akari-image-card__type-badge inline-block mb-1.5 md:mb-3 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
+                            <span className={`inline-block mb-1.5 md:mb-3 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
                               {verbType}
                             </span>
                           )}
@@ -606,9 +606,9 @@ useEffect(() => {
                             kana={card.kana}
                             romaji={card.romaji}
                             translation={card.meaning}
-                            kanaClassName="fude-akari-image-card__copy mt-1 font-mincho text-xl md:text-2xl leading-relaxed text-[#EAE6DD]"
-                            romajiClassName="fude-akari-image-card__muted mt-1 text-xs md:text-sm text-[#A3A099] font-semibold break-words"
-                            translationClassName="fude-akari-image-card__accent mt-2 text-xl sm:text-3xl font-bold text-[#C93438] leading-snug break-words"
+                            kanaClassName="mt-1 font-mincho text-xl md:text-2xl leading-relaxed text-[#EAE6DD] drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]"
+                            romajiClassName="mt-1 text-xs md:text-sm text-[#A3A099] break-words drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]"
+                            translationClassName="mt-2 text-xl sm:text-3xl font-bold text-[#C93438] leading-snug break-words drop-shadow-[0_2px_2px_rgba(0,0,0,0.9)]"
                           />
                         </div>
 
@@ -621,7 +621,7 @@ useEffect(() => {
                           ) : <div className="h-[76px] md:h-[120px]"></div>}
                         </div>
 
-                        <p className="fude-akari-image-card__label text-[9px] md:text-[10px] font-bold text-[#A3A099] bg-[#33312E]/80 px-2 md:px-3 py-1 rounded-full mt-1 md:mt-2">
+                        <p className="text-[9px] md:text-[10px] font-bold text-[#A3A099] bg-[#33312E]/80 px-2 md:px-3 py-1 rounded-full mt-1 md:mt-2">
                           TEKAN DI LUAR KANJI UNTUK KEMBALI
                         </p>
                       </div>
