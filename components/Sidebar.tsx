@@ -1,9 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { BookOpen, BookText, Layers, Home, BookA, Sparkles, MessagesSquare, PanelLeftClose, PanelLeftOpen } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import ProfilePicture from "./ProfilePicture";
@@ -12,20 +11,10 @@ import {
   getFudeProfile,
   getFudeXp,
   getLevelInfo,
-  saveFudeProfile,
   PROFILE_UPDATED_EVENT,
   XP_UPDATED_EVENT,
   type FudeProfile,
 } from "../lib/gamification";
-
-const tabs = [
-  { href: "/", label: "Beranda", icon: Home },
-  { href: "/belajar", label: "Belajar", icon: BookOpen },
-  { href: "/ungkapan-praktis", label: "Ungkapan Praktis", icon: MessagesSquare },
-  { href: "/kosakata", label: "Kosakata", icon: BookText },
-  { href: "/flashcard", label: "Flashcard", icon: Layers },
-  { href: "/konjugasi", label: "Konjugasi", icon: BookA },
-];
 
 type XpFeedback = {
   id: number;
@@ -43,22 +32,6 @@ export default function Sidebar() {
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const [xpFeedback, setXpFeedback] = useState<XpFeedback | null>(null);
-  // Keep the first render identical on server and client. The saved
-  // preference is restored in the effect below after hydration.
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
-
-  useEffect(() => {
-    document.body.classList.toggle("fude-sidebar-collapsed", sidebarCollapsed);
-    return () => {
-      document.body.classList.remove("fude-sidebar-collapsed");
-    };
-  }, [sidebarCollapsed]);
-
-  const updateSidebarCollapsed = (collapsed: boolean) => {
-    setSidebarCollapsed(collapsed);
-    saveFudeProfile({ sidebarCollapsed: collapsed });
-  };
-
   const previousXpRef = useRef<number | null>(null);
   const xpFeedbackIdRef = useRef(0);
   const xpFeedbackTimeoutRef = useRef<number | null>(null);
@@ -83,7 +56,6 @@ export default function Sidebar() {
     const refreshProfile = () => {
       const nextProfile = getFudeProfile();
       setProfile(nextProfile);
-      setSidebarCollapsed(nextProfile.sidebarCollapsed ?? false);
       void refreshPhoto();
     };
 
@@ -149,33 +121,6 @@ export default function Sidebar() {
     };
   }, []);
 
-  const expBar = (
-    <div className="mt-3">
-      <div className="flex justify-between items-center text-[10px] font-bold mb-1.5">
-        <span className="text-[#A3A099]">PENGALAMAN</span>
-        <span className="text-[#EAE6DD] tabular-nums">
-          {levelInfo.currentExp} / {levelInfo.requiredExp} EXP
-        </span>
-      </div>
-      <div
-        className="w-full h-2 bg-[#121110] rounded-full overflow-hidden"
-        role="progressbar"
-        aria-label="EXP menuju level berikutnya"
-        aria-valuenow={levelInfo.currentExp}
-        aria-valuemin={0}
-        aria-valuemax={levelInfo.requiredExp}
-      >
-        <div
-          className="h-full bg-gradient-to-r from-[#C93438] to-[#B8860B] rounded-full transition-all duration-700 ease-out"
-          style={{ width: `${levelInfo.progressPercent}%` }}
-        />
-      </div>
-      <p className="text-[10px] text-[#817A73] mt-1.5 text-right">
-        {levelInfo.remainingExp} EXP menuju level berikutnya
-      </p>
-    </div>
-  );
-
   return (
     <>
       {path !== "/profil" && (
@@ -240,144 +185,6 @@ export default function Sidebar() {
           </div>
         </div>
       )}
-
-      <aside
-        aria-label="Navigasi utama"
-        className={`hidden md:flex md:flex-col md:fixed md:inset-y-0 md:left-0 md:border-r md:border-[#33312E]/50 md:bg-[#1A1918]/90 md:backdrop-blur-xl z-40 overflow-hidden transition-[width] duration-300 ease-in-out ${
-          sidebarCollapsed ? "md:w-16" : "md:w-64"
-        }`}
-      >
-        <div
-          className={`flex shrink-0 items-center border-b border-[#33312E]/50 ${
-            sidebarCollapsed
-              ? "md:w-16 md:min-w-16 md:shrink-0 justify-center p-3"
-              : "md:w-64 md:min-w-[16rem] md:shrink-0 gap-3 p-6"
-          }`}
-        >
-          {sidebarCollapsed ? (
-            <button
-              type="button"
-              onClick={() => updateSidebarCollapsed(false)}
-              aria-label="Tampilkan sidebar penuh"
-              title="Tampilkan sidebar penuh"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-xl text-[#D6AD4F] transition-colors hover:bg-[#33312E] hover:text-[#EAE6DD]"
-            >
-              <PanelLeftOpen size={19} />
-            </button>
-          ) : (
-            <>
-              <Image
-                src="/logo.webp"
-                alt="Logo Fude"
-                width={32}
-                height={32}
-                className="h-8 w-8 shrink-0 object-contain"
-              />
-              <div className="min-w-0">
-                <h1 className="whitespace-nowrap text-xl font-bold text-[#EAE6DD]">Fude</h1>
-                <p className="mt-0.5 whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-[#A3A099]">
-                  Nol sampai N1
-                </p>
-              </div>
-              <button
-                type="button"
-                onClick={() => updateSidebarCollapsed(true)}
-                aria-label="Ciutkan sidebar"
-                title="Ciutkan sidebar"
-                className="ml-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-[#A3A099] transition-colors hover:bg-[#33312E] hover:text-[#EAE6DD]"
-              >
-                <PanelLeftClose size={18} />
-              </button>
-            </>
-          )}
-        </div>
-
-        <nav
-          aria-label="Menu utama"
-          className={`flex-1 ${
-            sidebarCollapsed
-              ? "md:w-16 md:min-w-16 md:shrink-0 p-2"
-              : "md:w-64 md:min-w-[16rem] md:shrink-0 p-3"
-          }`}
-        >
-          {tabs.map((tab) => {
-            const Icon = tab.icon;
-            const isActive = path === tab.href;
-            return (
-              <Link
-                key={tab.href}
-                href={tab.href}
-                aria-label={tab.label}
-                aria-current={isActive ? "page" : undefined}
-                title={sidebarCollapsed ? tab.label : undefined}
-                className={`mb-1 flex items-center rounded-xl transition-all ${
-                  sidebarCollapsed
-                    ? "mx-auto h-11 w-11 justify-center px-0"
-                    : "gap-3 px-4 py-3"
-                } ${
-                  isActive
-                    ? "bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20"
-                    : "text-[#A3A099] hover:bg-[#262523] hover:text-[#EAE6DD]"
-                }`}
-              >
-                <Icon size={18} strokeWidth={isActive ? 2.5 : 2} />
-                {!sidebarCollapsed && (
-                  <span className="flex-1 whitespace-nowrap text-sm font-medium">{tab.label}</span>
-                )}
-              </Link>
-            );
-          })}
-        </nav>
-
-        <div
-          className={`shrink-0 border-t border-[#33312E]/50 ${
-            sidebarCollapsed
-              ? "md:w-16 md:min-w-16 md:shrink-0 p-2"
-              : "md:w-64 md:min-w-[16rem] md:shrink-0 p-4"
-          }`}
-        >
-          {sidebarCollapsed ? (
-            <Link
-              href="/profil"
-              aria-label="Profil akun"
-              title="Profil akun"
-              className="mx-auto flex h-11 w-11 items-center justify-center rounded-xl transition-colors hover:bg-[#33312E]"
-            >
-              <ProfilePicture
-                photoSrc={photoSrc}
-                photoPositionX={profile.photoPositionX}
-                photoPositionY={profile.photoPositionY}
-                photoZoom={profile.photoZoom}
-                size={36}
-              />
-            </Link>
-          ) : (
-            <Link
-              href="/profil"
-              className="group block rounded-xl bg-[#262523] p-3 transition-all hover:bg-[#33312E]"
-            >
-              <div className="flex items-center gap-3">
-                <ProfilePicture
-                  photoSrc={photoSrc}
-                  photoPositionX={profile.photoPositionX}
-                  photoPositionY={profile.photoPositionY}
-                  photoZoom={profile.photoZoom}
-                  size={46}
-                />
-                <div className="min-w-0 flex-1 overflow-hidden">
-                  <p className="truncate text-sm font-bold text-[#EAE6DD] group-hover:text-white">
-                    {profile.name}
-                  </p>
-                  <p className="mt-0.5 text-[11px] font-semibold text-[#B8860B]">
-                    {levelInfo.rank} · LV. {levelInfo.level}
-                  </p>
-                </div>
-              </div>
-              {expBar}
-            </Link>
-          )}
-        </div>
-      </aside>
     </>
   );
 }
