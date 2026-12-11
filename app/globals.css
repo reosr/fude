@@ -891,7 +891,7 @@ html[data-fude-theme="akari"] {
   background-color: var(--fude-page-bg);
 }
 
-/* The wallpaper stays untinted; a mild image filter brings out the landscape detail. */
+/* A subtle warm wash softens only the main Akari wallpaper. */
 html[data-fude-theme="akari"]::before {
   content: "";
   position: fixed;
@@ -1321,4 +1321,31 @@ html[data-fude-theme="akari"] [class~="bg-[#9A7009]"] {
 }
 html[data-fude-theme="akari"] [class*="bg-[#D6AD4F]/"] {
   background-color: color-mix(in srgb, var(--fude-secondary) 48%, transparent) !important;
+}
+
+
+/* Akari verb-type badges: distinct pastel fills with a restrained colored glow.
+   This is intentionally independent from the image/card and wallpaper overlays. */
+html[data-fude-theme="akari"] .fude-akari-type-badge {
+  font-weight: 800 !important;
+  text-shadow: none !important;
+  backdrop-filter: blur(8px) saturate(1.12);
+}
+html[data-fude-theme="akari"] .fude-akari-type-badge[class~="text-emerald-400"] {
+  color: #246B49 !important;
+  background-color: rgba(214, 243, 222, 0.96) !important;
+  border-color: rgba(70, 171, 112, 0.88) !important;
+  box-shadow: 0 0 0 1px rgba(36, 107, 73, 0.12), 0 0 12px rgba(66, 183, 117, 0.34) !important;
+}
+html[data-fude-theme="akari"] .fude-akari-type-badge[class~="text-sky-400"] {
+  color: #245F8A !important;
+  background-color: rgba(218, 238, 252, 0.97) !important;
+  border-color: rgba(92, 174, 225, 0.90) !important;
+  box-shadow: 0 0 0 1px rgba(36, 95, 138, 0.12), 0 0 12px rgba(71, 160, 220, 0.36) !important;
+}
+html[data-fude-theme="akari"] .fude-akari-type-badge[class~="text-[#B8860B]"] {
+  color: #80531B !important;
+  background-color: rgba(250, 231, 184, 0.97) !important;
+  border-color: rgba(215, 164, 66, 0.92) !important;
+  box-shadow: 0 0 0 1px rgba(128, 83, 27, 0.12), 0 0 12px rgba(211, 155, 56, 0.38) !important;
 }
