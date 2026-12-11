@@ -885,8 +885,8 @@ html[data-fude-theme="akari"] {
 
 html[data-fude-theme="akari"] {
   /* Use one direct image layer; no tint, gradient, or background blend. */
-  background: url("/images/themes/akari-landscape.png") center top / cover no-repeat fixed !important;
-  background-blend-mode: normal !important;
+  background: url("/images/themes/akari-landscape.png") center top / cover no-repeat fixed;
+  background-blend-mode: normal;
 }
 
 html[data-fude-theme="akari"] body {
