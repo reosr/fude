@@ -573,7 +573,7 @@ useEffect(() => {
                     </FitText>
                   </h3>
                   {verbType && (
-                    <span className={`fude-akari-image-card__label relative z-10 mt-4 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
+                    <span className={`fude-akari-image-card__type-badge relative z-10 mt-4 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
                       {verbType}
                     </span>
                   )}
@@ -597,7 +597,7 @@ useEffect(() => {
                       <div className="flex w-full flex-col items-center">
                         <div className="text-center w-full mb-1 md:mb-4">
                           {verbType && (
-                            <span className={`fude-akari-image-card__label inline-block mb-1.5 md:mb-3 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
+                            <span className={`fude-akari-image-card__type-badge inline-block mb-1.5 md:mb-3 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
                               {verbType}
                             </span>
                           )}
