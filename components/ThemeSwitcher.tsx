@@ -328,7 +328,7 @@ export default function ThemeSwitcher() {
           <div
             id="fude-mobile-quick-tools"
             className={
-              "flex h-[104px] w-14 shrink-0 flex-col items-center justify-between rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl transition-opacity duration-200 touch-none overscroll-contain " +
+              "flex h-[104px] w-14 shrink-0 flex-col items-center justify-between rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 shadow-xl shadow-black/20 backdrop-blur-2xl transition-opacity duration-200 touch-none overscroll-contain " +
               (isDockOpen ? "opacity-100" : "pointer-events-none opacity-0")
             }
             aria-hidden={!isDockOpen}
