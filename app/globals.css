@@ -115,11 +115,11 @@ rt {
 }
 
 .furigana-inline rt::before {
-  content: "ï¼ˆ";
+  content: "\FF08";
 }
 
 .furigana-inline rt::after {
-  content: "ï¼‰";
+  content: "\FF09";
 }
 
 /* Kata Jepang utuh dan bacaannya tidak boleh terpisah saat pindah baris. */
@@ -780,6 +780,94 @@ html[data-fude-theme="neon-pop"] .fude-orb-primary {
 html[data-fude-theme="neon-pop"] .fude-orb-tertiary {
   box-shadow:0 0 12px rgba(199,232,137,0.12);
 }
+
+/* Sumi — ink charcoal, silver and a small red hanko accent. */
+html[data-fude-theme="sumi"] {
+  --fude-page-bg:#111111;
+  --fude-surface:#1C1C1C;
+  --fude-surface-deep:#0B0B0B;
+  --fude-surface-alt:#2A2A2A;
+  --fude-text:#F0EEEA;
+  --fude-primary:#D9D4CB;
+  --fude-primary-strong:#8E8A84;
+  --fude-secondary:#9C968C;
+  --fude-gradient-start:#8E8A84;
+  --fude-gradient-mid:#D9D4CB;
+  --fude-gradient-end:#9C968C;
+  --fude-orb-primary:#D9D4CB;
+  --fude-orb-secondary:#2A2A2A;
+  --fude-orb-tertiary:#9C968C;
+  --fude-hero-glow:rgba(217,212,203,0.14);
+  --fude-secondary-glow:rgba(201,52,56,0.10);
+  --fude-hero-start:#1E1E1E;
+
+  --fude-surface-card:#1E1E1E;
+  --fude-surface-nav:#161616;
+  --fude-surface-raised:#2C2C2C;
+  --fude-border:#4A4846;
+  --fude-text-muted:#BDB9B2;
+  --fude-text-subtle:#98948D;
+  --fude-pattern:rgba(217,212,203,0.08);
+}
+
+/* Tsuki — moonlit slate, silver-blue and pale moon yellow. */
+html[data-fude-theme="tsuki"] {
+  --fude-page-bg:#0F1318;
+  --fude-surface:#171D26;
+  --fude-surface-deep:#0A0E12;
+  --fude-surface-alt:#242C38;
+  --fude-text:#EEF0F4;
+  --fude-primary:#AFC0DD;
+  --fude-primary-strong:#5F7499;
+  --fude-secondary:#E8D79A;
+  --fude-gradient-start:#5F7499;
+  --fude-gradient-mid:#AFC0DD;
+  --fude-gradient-end:#E8D79A;
+  --fude-orb-primary:#AFC0DD;
+  --fude-orb-secondary:#2A3446;
+  --fude-orb-tertiary:#E8D79A;
+  --fude-hero-glow:rgba(175,192,221,0.18);
+  --fude-secondary-glow:rgba(232,215,154,0.11);
+  --fude-hero-start:#1B222C;
+
+  --fude-surface-card:#1B222C;
+  --fude-surface-nav:#12171E;
+  --fude-surface-raised:#2A3342;
+  --fude-border:#44506A;
+  --fude-text-muted:#BCC4D2;
+  --fude-text-subtle:#98A3B6;
+  --fude-pattern:rgba(232,215,154,0.08);
+}
+
+/* Kinpaku — true black with gold-leaf accents. */
+html[data-fude-theme="kinpaku"] {
+  --fude-page-bg:#0C0B09;
+  --fude-surface:#16130D;
+  --fude-surface-deep:#080706;
+  --fude-surface-alt:#2A2415;
+  --fude-text:#F6F0E0;
+  --fude-primary:#E0B040;
+  --fude-primary-strong:#8E6A1E;
+  --fude-secondary:#F3DFA2;
+  --fude-gradient-start:#8E6A1E;
+  --fude-gradient-mid:#E0B040;
+  --fude-gradient-end:#F3DFA2;
+  --fude-orb-primary:#E0B040;
+  --fude-orb-secondary:#3A2F14;
+  --fude-orb-tertiary:#F3DFA2;
+  --fude-hero-glow:rgba(224,176,64,0.20);
+  --fude-secondary-glow:rgba(243,223,162,0.10);
+  --fude-hero-start:#1B1810;
+
+  --fude-surface-card:#1B1810;
+  --fude-surface-nav:#110F0A;
+  --fude-surface-raised:#2E2818;
+  --fude-border:#5C4B24;
+  --fude-text-muted:#CDBF9C;
+  --fude-text-subtle:#A89A78;
+  --fude-pattern:rgba(224,176,64,0.10);
+}
+
 
 
 /* Shared back-button treatment across Fude learning sections. */
