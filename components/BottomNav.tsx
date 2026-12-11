@@ -8,6 +8,8 @@ import {
   useRef,
   useState,
   type MouseEvent as ReactMouseEvent,
+  type PointerEvent as ReactPointerEvent,
+  type ReactNode,
 } from "react";
 import {
   BookA,
@@ -175,15 +177,15 @@ const EASE = "ease-[cubic-bezier(0.22,1,0.36,1)]";
 
 // Setiap item mengecil lewat max-width + padding + margin (bisa dianimasikan).
 const ITEM =
-  "relative flex h-11 shrink-0 items-center justify-center overflow-hidden whitespace-nowrap rounded-full " +
+  "relative flex h-11 shrink-0 md:h-12 items-center justify-center overflow-hidden whitespace-nowrap rounded-full " +
   "transition-[max-width,padding,margin,opacity,background-color,color,transform] duration-300 " +
   EASE +
   " motion-reduce:transition-none active:scale-95 " +
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]";
 
 const ITEM_HIDDEN = "pointer-events-none mx-0 max-w-0 px-0 opacity-0";
-const ITEM_ICON = "mx-0.5 max-w-11 px-3";
-const ITEM_LABEL = "mx-0.5 max-w-[8rem] px-3.5";
+const ITEM_ICON = "mx-0.5 max-w-11 px-3 md:max-w-12 md:px-3.5";
+const ITEM_LABEL = "mx-0.5 max-w-[8rem] px-3.5 md:max-w-[9.5rem] md:px-4";
 
 const ITEM_ACTIVE =
   "bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)] ring-1 ring-[var(--fude-primary)]/25";
@@ -194,6 +196,19 @@ const PANEL =
   "pointer-events-auto max-h-[min(70vh,34rem)] overflow-y-auto overscroll-contain rounded-2xl border border-[var(--fude-border)] " +
   "bg-[var(--fude-surface-nav)]/95 shadow-2xl shadow-black/25 backdrop-blur-2xl " +
   "animate-in fade-in slide-in-from-bottom-2 duration-200 motion-reduce:animate-none";
+
+// Ikon dibungkus supaya bisa membesar saat mouse mendekat (desktop).
+function DockIcon({ children }: { children: ReactNode }) {
+  return (
+    <span
+      data-dock-icon
+      className="flex shrink-0 origin-center transition-transform duration-150 ease-out motion-reduce:transition-none"
+      style={{ transform: "scale(var(--dock-scale, 1))" }}
+    >
+      {children}
+    </span>
+  );
+}
 
 /* ------------------------------------------------------------------ */
 /* Component                                                           */
@@ -207,6 +222,7 @@ export default function BottomNav() {
   const [hovered, setHovered] = useState(false);
   const [keyboardFocus, setKeyboardFocus] = useState(false);
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
+  const [tip, setTip] = useState<{ label: string; x: number } | null>(null);
   const rootRef = useRef<HTMLDivElement | null>(null);
   const wasCollapsedRef = useRef(false);
 
@@ -279,11 +295,37 @@ export default function BottomNav() {
     }
   };
 
+  // Desktop: ikon membesar mengikuti posisi mouse (efek dock).
+  const magnify = (event: ReactPointerEvent<HTMLElement>) => {
+    if (event.pointerType !== "mouse" || !expanded) return;
+    event.currentTarget.querySelectorAll<HTMLElement>("[data-dock-icon]").forEach((icon) => {
+      const rect = icon.getBoundingClientRect();
+      const distance = Math.abs(event.clientX - (rect.left + rect.width / 2));
+      const scale = 1 + 0.4 * Math.max(0, 1 - distance / 90);
+      icon.style.setProperty("--dock-scale", scale.toFixed(3));
+    });
+  };
+  const resetMagnify = (event: ReactPointerEvent<HTMLElement>) => {
+    event.currentTarget.querySelectorAll<HTMLElement>("[data-dock-icon]").forEach((icon) => {
+      icon.style.removeProperty("--dock-scale");
+    });
+    setTip(null);
+  };
+
+  // Desktop: tooltip label di atas ikon yang di-hover.
+  const showTip = (label: string) => (event: ReactPointerEvent<HTMLElement>) => {
+    if (event.pointerType !== "mouse" || !rootRef.current) return;
+    const rect = event.currentTarget.getBoundingClientRect();
+    const root = rootRef.current.getBoundingClientRect();
+    setTip({ label, x: rect.left - root.left + rect.width / 2 });
+  };
+  const hideTip = () => setTip(null);
+
   const toolClass = (open: boolean) =>
     ITEM + " " + (expanded ? ITEM_ICON : ITEM_HIDDEN) + " " + (open ? ITEM_ACTIVE : ITEM_IDLE);
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:pb-5">
       <div
         ref={rootRef}
         className="pointer-events-auto relative max-w-full"
@@ -411,11 +453,23 @@ export default function BottomNav() {
           </div>
         )}
 
+        {tip && expanded && !panel && (
+          <span
+            role="tooltip"
+            className="pointer-events-none absolute bottom-[calc(100%+0.6rem)] z-[81] hidden -translate-x-1/2 whitespace-nowrap rounded-lg border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-2.5 py-1 text-xs font-medium text-[var(--fude-text)] shadow-lg shadow-black/20 backdrop-blur-xl animate-in fade-in duration-150 motion-reduce:animate-none md:block"
+            style={{ left: tip.x }}
+          >
+            {tip.label}
+          </span>
+        )}
+
         {/* Dock */}
         <nav
           aria-label="Navigasi utama"
+          onPointerMove={magnify}
+          onPointerLeave={resetMagnify}
           className={
-            "flex items-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/85 p-1.5 backdrop-blur-2xl " +
+            "flex items-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/85 p-1.5 ring-1 ring-inset ring-white/5 backdrop-blur-2xl backdrop-saturate-150 md:p-2 " +
             "transition-[opacity,box-shadow] duration-300 motion-reduce:transition-none " +
             EASE +
             (expanded
@@ -436,9 +490,10 @@ export default function BottomNav() {
                 href={tab.href}
                 aria-label={tab.label}
                 aria-current={isActive ? "page" : undefined}
-                title={tab.label}
                 tabIndex={visible ? 0 : -1}
                 onClick={() => setPanel(null)}
+                onPointerEnter={showTip(tab.label)}
+                onPointerLeave={hideTip}
                 className={
                   ITEM +
                   " " +
@@ -447,7 +502,9 @@ export default function BottomNav() {
                   (isActive ? ITEM_ACTIVE : ITEM_IDLE)
                 }
               >
-                <Icon size={20} strokeWidth={isActive ? 2.25 : 1.9} className="shrink-0" />
+                <DockIcon>
+                  <Icon size={20} strokeWidth={isActive ? 2.25 : 1.9} className="shrink-0" />
+                </DockIcon>
                 {isActive && (
                   <span
                     className={
@@ -474,40 +531,41 @@ export default function BottomNav() {
           <button
             type="button"
             aria-label="Terjemahan"
-            title="Terjemahan"
+            onPointerEnter={showTip("Terjemahan")}
+            onPointerLeave={hideTip}
             aria-expanded={panel === "translate"}
             aria-controls={panel === "translate" ? "fude-dock-panel" : undefined}
             tabIndex={expanded ? 0 : -1}
             onClick={() => togglePanel("translate")}
             className={toolClass(panel === "translate") + " max-md:hidden"}
           >
-            <Languages size={20} strokeWidth={1.9} />
+            <DockIcon><Languages size={20} strokeWidth={1.9} /></DockIcon>
           </button>
           <button
             type="button"
             aria-label="Tema"
-            title="Tema"
+            onPointerEnter={showTip("Tema")}
+            onPointerLeave={hideTip}
             aria-expanded={panel === "theme"}
             aria-controls={panel === "theme" ? "fude-dock-panel" : undefined}
             tabIndex={expanded ? 0 : -1}
             onClick={() => togglePanel("theme")}
             className={toolClass(panel === "theme") + " max-md:hidden"}
           >
-            <Palette size={20} strokeWidth={1.9} />
+            <DockIcon><Palette size={20} strokeWidth={1.9} /></DockIcon>
           </button>
 
           {/* HP: satu tombol "Alat" supaya dock tetap muat */}
           <button
             type="button"
             aria-label="Alat: terjemahan dan tema"
-            title="Alat"
             aria-expanded={panel !== null}
             aria-controls={panel !== null ? "fude-dock-panel" : undefined}
             tabIndex={expanded ? 0 : -1}
             onClick={() => (panel ? setPanel(null) : setPanel("menu"))}
             className={toolClass(panel !== null) + " md:hidden"}
           >
-            <Settings2 size={20} strokeWidth={1.9} />
+            <DockIcon><Settings2 size={20} strokeWidth={1.9} /></DockIcon>
           </button>
         </nav>
       </div>
