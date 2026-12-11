@@ -37,7 +37,7 @@ const THEME_OPTIONS: {
 ];
 
 const MOBILE_BREAKPOINT = "(max-width: 767px)";
-const MOBILE_IDLE_CLOSE_MS = 4200;
+const MOBILE_IDLE_CLOSE_MS = 1800;
 
 function isMobileViewport() {
   return typeof window !== "undefined" && window.matchMedia(MOBILE_BREAKPOINT).matches;
@@ -66,8 +66,8 @@ export default function ThemeSwitcher() {
     };
   }, []);
 
-  // On phones the drawer closes after a short idle period. Every tap inside
-  // the dock restarts this countdown so the theme list remains usable.
+  // On phones the side dock folds back to its small arrow after 1.8 seconds
+  // without a tap or other interaction inside it.
   useEffect(() => {
     if (!isDockOpen || !isMobileViewport()) return;
 
@@ -121,14 +121,11 @@ export default function ThemeSwitcher() {
   };
 
   const toggleDock = () => {
-    if (!isMobileViewport()) {
-      setIsDockOpen(true);
-      return;
-    }
-
     setIsDockOpen((open) => !open);
     setIsThemeOpen(false);
-    setMobileActivity((value) => value + 1);
+    if (isMobileViewport()) {
+      setMobileActivity((value) => value + 1);
+    }
   };
 
   const selectTheme = (themeId: FudeThemeId) => {
@@ -148,13 +145,23 @@ export default function ThemeSwitcher() {
       onFocusCapture={() => {
         if (!isMobileViewport()) setIsDockOpen(true);
       }}
+      onBlurCapture={(event) => {
+        if (
+          !isMobileViewport() &&
+          event.relatedTarget instanceof Node &&
+          !rootRef.current?.contains(event.relatedTarget)
+        ) {
+          setIsDockOpen(false);
+          setIsThemeOpen(false);
+        }
+      }}
     >
       <div
         className={
-          "flex items-center transition-[transform,opacity] duration-300 ease-out " +
+          "flex items-center transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform " +
           (isDockOpen
             ? "translate-x-0 opacity-100"
-            : "translate-x-[calc(100%-2.6rem)] opacity-55 md:opacity-45")
+            : "translate-x-[calc(100%-2.75rem)] opacity-55 md:opacity-45")
         }
       >
         <aside
@@ -162,16 +169,18 @@ export default function ThemeSwitcher() {
           aria-label="Alat Fude"
           aria-hidden={!isDockOpen}
           className={
-            "mr-2 flex max-h-[min(78vh,46rem)] w-[min(15.5rem,calc(100vw-3.4rem))] flex-col gap-2 overflow-y-auto rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-2.5 shadow-2xl shadow-black/20 backdrop-blur-2xl transition-opacity duration-300 " +
-            (isDockOpen ? "visible opacity-100" : "invisible opacity-0")
+            "mr-2 flex max-h-[min(78vh,46rem)] w-[min(15.5rem,calc(100vw-3.5rem))] flex-col gap-2 overflow-y-auto rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-2.5 shadow-2xl shadow-black/20 backdrop-blur-2xl transition-[opacity,transform] duration-300 ease-out " +
+            (isDockOpen
+              ? "translate-x-0 opacity-100 pointer-events-auto"
+              : "translate-x-2 opacity-0 pointer-events-none")
           }
         >
           <Link
             href="/terjemahan"
             tabIndex={isDockOpen ? 0 : -1}
-            className="flex min-h-12 w-full items-center gap-3 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] px-3 py-2.5 text-left text-xs font-semibold text-[var(--fude-text)] transition hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)]"
+            className="flex min-h-12 w-full items-center gap-3 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] px-3 py-2.5 text-left text-xs font-semibold text-[var(--fude-text)] transition duration-200 hover:translate-x-0.5 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)]"
           >
-            <Languages size={17} className="shrink-0 text-[var(--fude-primary-text)]" />
+            <Languages size={18} strokeWidth={2.1} className="shrink-0 text-[var(--fude-primary-text)]" />
             <span>Terjemahan</span>
           </Link>
 
@@ -184,13 +193,13 @@ export default function ThemeSwitcher() {
               setIsThemeOpen((open) => !open);
               if (isMobileViewport()) setMobileActivity((value) => value + 1);
             }}
-            className="flex min-h-12 w-full items-center gap-3 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] px-3 py-2.5 text-left text-xs font-semibold text-[var(--fude-text)] transition hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)]"
+            className="flex min-h-12 w-full items-center gap-3 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] px-3 py-2.5 text-left text-xs font-semibold text-[var(--fude-text)] transition duration-200 hover:translate-x-0.5 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)]"
           >
-            <Palette size={17} className="shrink-0 text-[var(--fude-secondary-text)]" />
+            <Palette size={18} strokeWidth={2.1} className="shrink-0 text-[var(--fude-secondary-text)]" />
             <span className="flex-1">Tema</span>
             <ChevronRight
               size={14}
-              className={"text-[var(--fude-text-muted)] transition-transform " + (isThemeOpen ? "rotate-90" : "")}
+              className={"text-[var(--fude-text-muted)] transition-transform duration-200 " + (isThemeOpen ? "rotate-90" : "")}
             />
           </button>
 
@@ -211,7 +220,7 @@ export default function ThemeSwitcher() {
                       type="button"
                       onClick={() => selectTheme(theme.id)}
                       aria-pressed={isSelected}
-                      className="flex min-w-0 items-center gap-2.5 rounded-xl border px-2.5 py-2 text-left transition hover:-translate-x-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+                      className="flex min-w-0 items-center gap-2.5 rounded-xl border px-2.5 py-2 text-left transition duration-200 hover:-translate-x-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
                       style={{
                         borderColor: isSelected ? theme.accent : "var(--fude-border)",
                         background: "linear-gradient(100deg, " + theme.surface + ", " + theme.background + ")",
@@ -258,9 +267,9 @@ export default function ThemeSwitcher() {
           aria-controls="fude-quick-tools-panel"
           title="Alat Fude"
           onClick={toggleDock}
-          className="inline-flex h-14 w-[2.6rem] shrink-0 items-center justify-center rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-card)]/90 text-[var(--fude-secondary-text)] shadow-lg shadow-black/10 backdrop-blur-xl transition hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+          className="inline-flex h-14 w-11 shrink-0 items-center justify-center rounded-l-2xl border border-r-0 border-[var(--fude-border)] bg-[var(--fude-surface-card)]/85 text-[var(--fude-secondary-text)] shadow-lg shadow-black/10 backdrop-blur-xl transition-[background-color,color,opacity] duration-200 hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
         >
-          {isDockOpen ? <ChevronRight size={18} /> : <ChevronLeft size={18} />}
+          {isDockOpen ? <ChevronRight size={19} strokeWidth={2.4} /> : <ChevronLeft size={19} strokeWidth={2.4} />}
         </button>
       </div>
     </div>
