@@ -1640,3 +1640,75 @@ html[data-fude-theme="akari"] .fude-kanji-stroke-caption {
 html[data-fude-theme="akari"] ::-webkit-scrollbar-track { background: var(--fude-page-bg); }
 html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb { background: #C98784; border-radius: 6px; }
 html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb:hover { background: var(--fude-primary-strong); }
+
+/* Akari contrast pass: replace leftover plum/charcoal lesson panels with paper. */
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2A2333]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#392B4D]"] {
+  background-color: var(--fude-surface-card) !important;
+  border-color: var(--fude-border) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#202720]"] {
+  background-color: var(--fude-pine-soft) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="to-[#191817]"] {
+  --tw-gradient-to: rgba(255,250,245,.97) var(--tw-gradient-to-position) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning button:disabled {
+  opacity: 1 !important;
+  background-color: var(--fude-surface-raised) !important;
+  border-color: var(--fude-border) !important;
+  color: var(--fude-text-subtle) !important;
+}
+
+/* Profile cards use the same ivory layers; avoid dark text over legacy charcoal. */
+html[data-fude-theme="akari"] .fude-profile-page [class*="bg-[#111315]"],
+html[data-fude-theme="akari"] .fude-profile-page [class*="bg-[#171513]"] {
+  background-color: var(--fude-surface-card) !important;
+}
+html[data-fude-theme="akari"] .fude-profile-page [class*="bg-black/"] {
+  background-color: rgba(102,76,65,.055) !important;
+}
+html[data-fude-theme="akari"] .fude-profile-page [class~="text-[#8FB8E8]"] {
+  color: var(--fude-fuji-text) !important;
+}
+
+/* Audio speed uses Akari paper, ink and torii accent instead of the dark-gold UI. */
+html[data-fude-theme="akari"] .fude-audio-speed-control[data-variant="global"] .fude-audio-speed-trigger {
+  background: var(--fude-surface-card) !important;
+  border-color: var(--fude-border) !important;
+  color: var(--fude-text) !important;
+  box-shadow: 0 6px 18px rgba(86,56,38,.12) !important;
+}
+html[data-fude-theme="akari"] .fude-audio-speed-control[data-variant="global"] .fude-audio-speed-trigger svg {
+  color: var(--fude-secondary-text) !important;
+}
+html[data-fude-theme="akari"] .fude-audio-speed-control[data-variant="global"] .fude-audio-speed-menu {
+  background: rgba(255,250,245,.99) !important;
+  border-color: var(--fude-border) !important;
+  box-shadow: 0 16px 42px rgba(86,56,38,.18) !important;
+}
+html[data-fude-theme="akari"] .fude-audio-speed-menu-title {
+  color: var(--fude-secondary-text) !important;
+}
+html[data-fude-theme="akari"] .fude-audio-speed-menu-description {
+  color: var(--fude-text-muted) !important;
+}
+html[data-fude-theme="akari"] .fude-audio-speed-option {
+  background: rgba(102,76,65,.045) !important;
+  border-color: var(--fude-border) !important;
+  color: var(--fude-text-muted) !important;
+}
+html[data-fude-theme="akari"] .fude-audio-speed-option:hover {
+  background: var(--fude-surface-raised) !important;
+  border-color: rgba(183,79,67,.38) !important;
+  color: var(--fude-text) !important;
+}
+html[data-fude-theme="akari"] .fude-audio-speed-option[data-selected="true"] {
+  background: var(--fude-primary) !important;
+  border-color: var(--fude-primary) !important;
+  color: #FFFFFF !important;
+  box-shadow: none !important;
+}
+html[data-fude-theme="akari"] .fude-audio-speed-option[data-selected="true"] svg {
+  color: #FFFFFF !important;
+}
