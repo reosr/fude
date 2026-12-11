@@ -1011,8 +1011,8 @@ html[data-fude-theme="akari"] [role="button"][class~="text-white"],
 html[data-fude-theme="akari"] button [class~="text-white"],
 html[data-fude-theme="akari"] a [class~="text-white"],
 html[data-fude-theme="akari"] [role="button"] [class~="text-white"],
-html[data-fude-theme="akari"] [class~="bg-[#B74F43"]][class~="text-white"],
-html[data-fude-theme="akari"] [class~="bg-[#913D35"]][class~="text-white"] {
+html[data-fude-theme="akari"] [class~="bg-[#B74F43]"][class~="text-white"],
+html[data-fude-theme="akari"] [class~="bg-[#913D35]"][class~="text-white"] {
   color: #FFFFFF !important;
 }
 html[data-fude-theme="akari"] [class~="text-[#EAE6DD]"],
