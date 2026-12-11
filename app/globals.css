@@ -133,11 +133,11 @@ rt {
 }
 
 .furigana-inline rt::before {
-  content: "（";
+  content: "ï¼ˆ";
 }
 
 .furigana-inline rt::after {
-  content: "）";
+  content: "ï¼‰";
 }
 
 /* Kata Jepang utuh dan bacaannya tidak boleh terpisah saat pindah baris. */
@@ -364,7 +364,7 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
   -webkit-text-stroke: 0;
 }
 
-/* Raise Japanese text by roughly 10–15% while leaving Indonesian and romaji alone. */
+/* Raise Japanese text by roughly 10â€“15% while leaving Indonesian and romaji alone. */
 .font-mincho.text-sm {
   font-size: 1rem !important;
 }
@@ -771,7 +771,7 @@ html[data-fude-theme]:not([data-fude-theme="default"]) [class*="text-[#7DD3FC]"]
 }
 
 
-/* Neon Pop — softened electric cyan, pastel pink and a small lime accent. */
+/* Neon Pop â€” softened electric cyan, pastel pink and a small lime accent. */
 html[data-fude-theme="neon-pop"] {
   --fude-page-bg:#0E1424;
   --fude-surface:#172238;
@@ -854,7 +854,7 @@ html[data-fude-theme="neon-pop"] .fude-orb-tertiary {
 }
 
 
-/* Akari — warm daylight palette with a quiet Japanese landscape backdrop. */
+/* Akari â€” warm daylight palette with a quiet Japanese landscape backdrop. */
 html[data-fude-theme="akari"] {
   color-scheme: light;
   --fude-page-bg: #F5E9DC;
@@ -887,7 +887,7 @@ html[data-fude-theme="akari"] {
   background-color: var(--fude-page-bg);
   background-image:
     linear-gradient(180deg, rgba(250, 241, 230, 0.06), rgba(248, 237, 224, 0.10)),
-    url("/images/themes/akari-landscape.webp");
+    url("/images/themes/akari-landscape.png");
   background-position: center top;
   background-size: cover;
   background-attachment: fixed;
