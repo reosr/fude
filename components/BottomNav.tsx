@@ -97,6 +97,18 @@ const ITEM =
   " motion-reduce:transition-none active:scale-95 " +
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]";
 
+// Bulatan profil: besar saat tertutup, mengecil saat dock terbuka di desktop.
+// Di HP ia hilang saat dock terbuka. Kelas open/closed sengaja tidak tumpang tindih.
+const HANDLE =
+  "relative flex shrink-0 items-center justify-center overflow-hidden rounded-full " +
+  "transition-[width,height,max-width,margin,opacity,transform] duration-300 " +
+  EASE +
+  " motion-reduce:transition-none active:scale-95 " +
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] order-first ";
+const HANDLE_CLOSED = "mx-0.5 h-14 w-14 max-w-14 md:h-16 md:w-16 md:max-w-16";
+const HANDLE_OPEN =
+  "md:mx-0.5 md:h-12 md:w-12 md:max-w-12 max-md:pointer-events-none max-md:mx-0 max-md:h-11 max-md:w-0 max-md:max-w-0 max-md:opacity-0";
+
 const ITEM_HIDDEN = "pointer-events-none mx-0 max-w-0 px-0 opacity-0";
 const ITEM_ICON = "mx-0.5 max-w-11 px-3 md:max-w-12 md:px-3.5";
 const ITEM_LABEL = "mx-0.5 max-w-[8rem] px-3.5 md:max-w-[9.5rem] md:px-4";
@@ -107,7 +119,7 @@ const ITEM_IDLE =
   "text-[var(--fude-text-muted)] hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-text)]";
 
 const PANEL =
-  "pointer-events-auto max-h-[min(70vh,34rem)] overflow-y-auto overscroll-contain rounded-2xl border border-[var(--fude-border)] " +
+  "pointer-events-auto overflow-y-auto overscroll-contain rounded-2xl border border-[var(--fude-border)] " +
   "bg-[var(--fude-surface-nav)]/95 shadow-2xl shadow-black/25 backdrop-blur-2xl " +
   "animate-in fade-in slide-in-from-bottom-2 duration-200 motion-reduce:animate-none";
 
@@ -345,12 +357,19 @@ export default function BottomNav() {
               <section
                 id="fude-dock-panel"
                 aria-label="Terjemahan cepat"
-                className={PANEL + " w-[min(22rem,calc(100vw-1.5rem))] p-3"}
+                className={PANEL + " max-h-[min(72vh,38rem)] w-[min(24rem,calc(100vw-1.5rem))] p-3.5 md:w-[26rem]"}
               >
-                <div className="mb-2 flex items-center justify-between gap-3">
-                  <div className="flex min-w-0 items-center gap-2">
-                    <Languages size={16} className="shrink-0 text-[var(--fude-primary-text)]" />
-                    <p className="truncate text-sm font-bold text-[var(--fude-text)]">Terjemahan</p>
+                <div className="mb-3 flex items-center justify-between gap-3 border-b border-[var(--fude-border)] pb-3">
+                  <div className="flex min-w-0 items-center gap-2.5">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]">
+                      <Languages size={18} />
+                    </span>
+                    <div className="min-w-0">
+                      <p className="truncate text-sm font-bold text-[var(--fude-text)]">Terjemahan</p>
+                      <p className="truncate text-[11px] text-[var(--fude-text-muted)]">
+                        Terjemah cepat tanpa pindah halaman
+                      </p>
+                    </div>
                   </div>
                   <button
                     type="button"
@@ -369,7 +388,7 @@ export default function BottomNav() {
               <section
                 id="fude-dock-panel"
                 aria-label="Pilih tema"
-                className={PANEL + " w-[min(21rem,calc(100vw-1.5rem))] p-2.5"}
+                className={PANEL + " max-h-[min(70vh,34rem)] w-[min(21rem,calc(100vw-1.5rem))] p-2.5"}
               >
                 <div className="mb-2 flex items-center justify-between px-1">
                   <p className="text-xs font-bold text-[var(--fude-text)]">Pilih tema</p>
@@ -453,26 +472,29 @@ export default function BottomNav() {
             onClick={toggleHandle}
             onPointerEnter={showTip(profileLabel)}
             onPointerLeave={hideTip}
-            className={
-              ITEM +
-              " order-first mx-0.5 w-11 max-w-11 p-0 md:w-12 md:max-w-12 " +
-              (open ? "max-md:pointer-events-none max-md:mx-0 max-md:max-w-0 max-md:opacity-0" : "")
-            }
+            className={HANDLE + (open ? HANDLE_OPEN : HANDLE_CLOSED)}
           >
             <span
-              className="flex h-full w-full items-center justify-center rounded-full p-[2px]"
+              className="flex h-full w-full items-center justify-center rounded-full p-[3px]"
               style={{
                 background: `conic-gradient(var(--fude-primary) ${levelInfo.progressPercent}%, var(--fude-border) 0)`,
               }}
             >
               <span className="flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-[var(--fude-surface-nav)]">
-                <ProfilePicture
-                  photoSrc={photoSrc}
-                  photoPositionX={profile.photoPositionX}
-                  photoPositionY={profile.photoPositionY}
-                  photoZoom={profile.photoZoom}
-                  size={36}
-                />
+                <span
+                  className={
+                    "flex shrink-0 origin-center transition-transform duration-300 motion-reduce:transition-none " +
+                    (open ? "md:scale-[0.72]" : "max-md:scale-[0.86]")
+                  }
+                >
+                  <ProfilePicture
+                    photoSrc={photoSrc}
+                    photoPositionX={profile.photoPositionX}
+                    photoPositionY={profile.photoPositionY}
+                    photoZoom={profile.photoZoom}
+                    size={58}
+                  />
+                </span>
               </span>
             </span>
           </button>
