@@ -87,6 +87,7 @@ export default function BottomNav() {
       {/* The five navigation actions expand vertically from the left edge.
           The handle remains centered on the viewport, like the right quick-tools dock. */}
       <div
+        id="fude-mobile-navigation-dock"
         className={
           "absolute left-0 top-0 z-[70] flex h-[252px] w-14 -translate-y-1/2 flex-col items-center justify-around rounded-r-2xl border border-l-0 border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-1 py-2 shadow-xl shadow-black/20 backdrop-blur-2xl transition-[transform,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] " +
           (isOpen
