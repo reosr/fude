@@ -886,9 +886,9 @@ html[data-fude-theme="akari"] {
 html[data-fude-theme="akari"] {
   background-color: var(--fude-page-bg);
   background-image:
-    linear-gradient(180deg, rgba(250, 241, 230, 0.66), rgba(248, 237, 224, 0.80)),
-    url("/images/themes/akari-landscape.svg");
-  background-position: center center;
+    linear-gradient(180deg, rgba(250, 241, 230, 0.18), rgba(248, 237, 224, 0.24)),
+    url("/images/themes/akari-landscape.webp");
+  background-position: center top;
   background-size: cover;
   background-attachment: fixed;
   background-repeat: no-repeat;
@@ -939,5 +939,139 @@ html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb {
   html[data-fude-theme="akari"] {
     background-attachment: scroll;
     background-position: center top;
+  }
+}
+
+
+/* Akari home surfaces: soften legacy dark dashboard cards into warm paper panels. */
+html[data-fude-theme="akari"] .fude-home-hero {
+  background: rgba(255, 250, 243, 0.48) !important;
+  border-color: rgba(143, 99, 70, 0.24) !important;
+  box-shadow: 0 20px 54px rgba(92, 61, 43, 0.12) !important;
+}
+html[data-fude-theme="akari"] .fude-home-hero-image {
+  opacity: 0.38 !important;
+  filter: saturate(0.78) contrast(0.96);
+}
+html[data-fude-theme="akari"] .fude-home-hero-overlay {
+  background: linear-gradient(90deg, rgba(250, 241, 230, 0.88) 0%, rgba(250, 241, 230, 0.62) 55%, rgba(250, 241, 230, 0.18) 100%) !important;
+}
+html[data-fude-theme="akari"] .fude-home-hero-title {
+  color: #48372F !important;
+  text-shadow: 0 1px 12px rgba(255, 250, 243, 0.42);
+}
+html[data-fude-theme="akari"] .fude-home-hero-subtitle {
+  color: #766256 !important;
+}
+html[data-fude-theme="akari"] .fude-home-hero-watermark {
+  color: #B9433B !important;
+  opacity: 0.20 !important;
+}
+
+html[data-fude-theme="akari"] .fude-home-progress {
+  background: linear-gradient(135deg, rgba(255, 251, 245, 0.96), rgba(241, 226, 209, 0.92)) !important;
+  border-color: rgba(159, 104, 70, 0.28) !important;
+  box-shadow: 0 14px 34px rgba(94, 63, 45, 0.10) !important;
+}
+html[data-fude-theme="akari"] .fude-home-progress-label {
+  color: #B9433B !important;
+}
+html[data-fude-theme="akari"] .fude-home-progress-title {
+  color: #49372F !important;
+}
+html[data-fude-theme="akari"] .fude-home-progress-detail {
+  color: #806C5C !important;
+}
+html[data-fude-theme="akari"] .fude-home-progress-track {
+  background: #E6D7C6 !important;
+}
+html[data-fude-theme="akari"] .fude-home-progress-fill {
+  background: linear-gradient(90deg, #B9433B, #D17B67) !important;
+}
+
+html[data-fude-theme="akari"] .fude-journey-eyebrow {
+  color: #A87843 !important;
+}
+html[data-fude-theme="akari"] .fude-journey-title {
+  color: #49372F !important;
+}
+html[data-fude-theme="akari"] .fude-journey-description {
+  color: #78675B !important;
+}
+html[data-fude-theme="akari"] .fude-journey-profile-link {
+  color: #A45A46 !important;
+}
+html[data-fude-theme="akari"] .fude-home-module-card {
+  background: rgba(255, 251, 245, 0.83) !important;
+  border-color: rgba(151, 111, 78, 0.26) !important;
+  box-shadow: 0 10px 28px rgba(94, 63, 45, 0.08) !important;
+}
+html[data-fude-theme="akari"] .fude-home-module-card:hover {
+  background: rgba(255, 253, 249, 0.96) !important;
+  border-color: rgba(185, 67, 59, 0.38) !important;
+}
+html[data-fude-theme="akari"] .fude-home-module-icon {
+  background: rgba(240, 226, 211, 0.82) !important;
+  border-color: rgba(151, 111, 78, 0.24) !important;
+}
+html[data-fude-theme="akari"] .fude-home-module-title {
+  color: #49372F !important;
+}
+html[data-fude-theme="akari"] .fude-home-module-title:hover,
+html[data-fude-theme="akari"] .fude-home-module-card:hover .fude-home-module-title {
+  color: #A8473D !important;
+}
+html[data-fude-theme="akari"] .fude-home-module-subtitle {
+  color: #887568 !important;
+}
+html[data-fude-theme="akari"] .fude-home-module-percent {
+  color: #A48D78 !important;
+}
+html[data-fude-theme="akari"] .fude-home-module-progress-track {
+  background: #EDE1D3 !important;
+}
+html[data-fude-theme="akari"] .fude-home-module-detail {
+  color: #806E61 !important;
+}
+
+html[data-fude-theme="akari"] .fude-home-quick-card {
+  background: rgba(255, 251, 245, 0.83) !important;
+  border-color: rgba(151, 111, 78, 0.26) !important;
+  box-shadow: 0 10px 26px rgba(94, 63, 45, 0.08) !important;
+}
+html[data-fude-theme="akari"] .fude-home-quick-image {
+  opacity: 0.24 !important;
+  filter: saturate(0.75);
+}
+html[data-fude-theme="akari"] .fude-home-quick-overlay {
+  background: linear-gradient(180deg, rgba(255, 250, 243, 0.12), rgba(247, 237, 225, 0.86)) !important;
+}
+html[data-fude-theme="akari"] .fude-home-quick-icon {
+  background: rgba(255, 251, 245, 0.92) !important;
+  color: #A8473D !important;
+  box-shadow: 0 5px 18px rgba(94, 63, 45, 0.12) !important;
+}
+html[data-fude-theme="akari"] .fude-home-quick-label {
+  color: #49372F !important;
+  text-shadow: none !important;
+}
+
+html[data-fude-theme="akari"] .fude-home-jlpt-card {
+  border-color: rgba(151, 111, 78, 0.28) !important;
+  box-shadow: 0 10px 26px rgba(94, 63, 45, 0.08) !important;
+}
+html[data-fude-theme="akari"] .fude-home-jlpt-overlay {
+  background: linear-gradient(180deg, rgba(57, 43, 36, 0.04), rgba(57, 43, 36, 0.58)) !important;
+}
+
+@media (max-width: 767px) {
+  html[data-fude-theme="akari"] .fude-home-hero {
+    background: rgba(255, 250, 243, 0.56) !important;
+  }
+  html[data-fude-theme="akari"] .fude-home-hero-overlay {
+    background: linear-gradient(90deg, rgba(250, 241, 230, 0.82), rgba(250, 241, 230, 0.42)) !important;
+  }
+  html[data-fude-theme="akari"] .fude-home-progress {
+    padding: 1.1rem !important;
   }
 }
