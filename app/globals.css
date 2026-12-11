@@ -1262,3 +1262,47 @@ html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#26211A]"] {
 html[data-fude-theme="akari"] .irodori-learning [class*="bg-black/"] {
   background-color: color-mix(in srgb, var(--fude-secondary) 9%, var(--fude-surface-card)) !important;
 }
+
+
+/* Additional Akari coverage for legacy colors used in secondary routes. */
+html[data-fude-theme="akari"] [class*="bg-[#26231F]"],
+html[data-fude-theme="akari"] [class*="bg-[#3A3732]"],
+html[data-fude-theme="akari"] [class*="bg-[#29251E]"] {
+  background-color: var(--fude-surface-raised) !important;
+}
+html[data-fude-theme="akari"] [class*="from-[#1A1918]"],
+html[data-fude-theme="akari"] [class*="from-[#171615]"],
+html[data-fude-theme="akari"] [class*="from-[#242019]"] {
+  --tw-gradient-from: var(--fude-surface-alt) var(--tw-gradient-from-position) !important;
+}
+html[data-fude-theme="akari"] [class*="via-[#1A1918]"],
+html[data-fude-theme="akari"] [class*="via-[#1E1D1B]"] {
+  --tw-gradient-via: var(--fude-surface-card) var(--tw-gradient-via-position) !important;
+}
+html[data-fude-theme="akari"] [class*="to-[#1E1D1B]"] {
+  --tw-gradient-to: var(--fude-surface) var(--tw-gradient-to-position) !important;
+}
+html[data-fude-theme="akari"] [class*="border-[#3A3732]"],
+html[data-fude-theme="akari"] [class*="border-[#55514B]"],
+html[data-fude-theme="akari"] [class*="border-[#6B514A]"] {
+  border-color: var(--fude-border) !important;
+}
+html[data-fude-theme="akari"] [class*="text-[#F2EDE3]"],
+html[data-fude-theme="akari"] [class*="text-[#F0EDE6]"],
+html[data-fude-theme="akari"] [class*="text-[#F3F0E9]"] {
+  color: var(--fude-text) !important;
+}
+html[data-fude-theme="akari"] [class*="text-[#C9B98D]"],
+html[data-fude-theme="akari"] [class*="text-[#D8C79E]"],
+html[data-fude-theme="akari"] [class*="text-[#E7C46A]"] {
+  color: var(--fude-secondary) !important;
+}
+html[data-fude-theme="akari"] [class*="text-[#8F8980]"] {
+  color: var(--fude-text-subtle) !important;
+}
+html[data-fude-theme="akari"] [class~="bg-[#9A7009]"] {
+  background-color: var(--fude-secondary) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#D6AD4F]/"] {
+  background-color: color-mix(in srgb, var(--fude-secondary) 48%, transparent) !important;
+}
