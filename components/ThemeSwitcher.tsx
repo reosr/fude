@@ -65,16 +65,17 @@ export default function ThemeSwitcher() {
     if (!isDockOpen || !isMobileViewport()) return;
 
     const timeout = window.setTimeout(() => {
+      // Fold only the icon rail. A translation panel stays open until
+      // the user explicitly clicks outside it.
       setIsDockOpen(false);
       setIsThemeOpen(false);
-      setIsTranslationOpen(false);
     }, MOBILE_IDLE_CLOSE_MS);
 
     return () => window.clearTimeout(timeout);
   }, [isDockOpen, mobileActivity]);
 
   useEffect(() => {
-    if (!isDockOpen) return;
+    if (!isDockOpen && !isThemeOpen && !isTranslationOpen) return;
 
     const closeOnOutside = (event: PointerEvent) => {
       if (event.target instanceof Node && !rootRef.current?.contains(event.target)) {
@@ -97,7 +98,7 @@ export default function ThemeSwitcher() {
       document.removeEventListener("pointerdown", closeOnOutside);
       window.removeEventListener("keydown", closeOnEscape);
     };
-  }, [isDockOpen]);
+  }, [isDockOpen, isThemeOpen, isTranslationOpen]);
 
   const openDockOnDesktop = () => {
     if (!isMobileViewport()) setIsDockOpen(true);
@@ -107,7 +108,8 @@ export default function ThemeSwitcher() {
     if (!isMobileViewport()) {
       setIsDockOpen(false);
       setIsThemeOpen(false);
-      setIsTranslationOpen(false);
+      // Do not close the translator on mouseleave. It has its own
+      // lifetime and is dismissed only by the outside-click handler.
     }
   };
 
@@ -353,7 +355,7 @@ export default function ThemeSwitcher() {
         )}
 
         {isDockOpen && renderThemePopover("fude-theme-options-mobile")}
-        {isDockOpen && renderTranslationPopover("fude-translation-popover-mobile")}
+        {renderTranslationPopover("fude-translation-popover-mobile")}
       </div>
     </div>
   );
