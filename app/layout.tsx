@@ -56,7 +56,6 @@ export default function RootLayout({
             <DisableRightClick />
             <FudeThemeManager />
             <ScrollbarAutoHide />
-            <ThemeSwitcher />
             <FudeSyncManager />
 
             {/* EFEK ORBS DI BACKGROUND */}
