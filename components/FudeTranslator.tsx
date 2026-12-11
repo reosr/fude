@@ -604,19 +604,17 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
 
   return (
     <div className={compact ? "fude-quick-translation space-y-3" : "space-y-6 pb-10 max-w-3xl mx-auto"}>
-      <div className={compact ? "px-0.5" : ""}>
-        <h2 className={compact ? "text-base font-bold text-[var(--fude-text)]" : "text-3xl font-bold text-[#EAE6DD]"}>
-          {compact ? "Terjemahan cepat" : "Terjemahan"}
-        </h2>
-        <p className={compact ? "mt-1 text-[11px] text-[var(--fude-text-muted)]" : "text-[#A3A099] text-sm mt-1"}>
-          Ketik kata atau kalimat. Hasil terjemahan muncul otomatis.
-        </p>
-        {!compact && (
+      {!compact && (
+        <div>
+          <h2 className="text-3xl font-bold text-[#EAE6DD]">Terjemahan</h2>
+          <p className="text-[#A3A099] text-sm mt-1">
+            Ketik kata atau kalimat. Hasil terjemahan muncul otomatis.
+          </p>
           <p className="mt-2 text-[10px] leading-relaxed text-[#817A73]">
             Kata yang tersedia di kamus Fude diproses langsung. Kalimat dan kata di luar kamus menggunakan Google Translate.
           </p>
-        )}
-      </div>
+        </div>
+      )}
 
       <div className={compact ? "overflow-hidden rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] shadow-lg" : "bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-2xl overflow-hidden shadow-xl"}>
         <div className={compact ? "relative border-b border-[var(--fude-border)] p-3" : "p-4 relative border-b border-[#33312E]"}>
