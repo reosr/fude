@@ -1213,15 +1213,25 @@ html[data-fude-theme="akari"] [class*="text-[#8FB8E8]"],
 html[data-fude-theme="akari"] [class*="text-[#8ED8B4]"] {
   color: var(--fude-secondary) !important;
 }
-html[data-fude-theme="akari"] [class*="bg-[#C93438]"],
-html[data-fude-theme="akari"] [class*="bg-[#E0443F]"],
-html[data-fude-theme="akari"] [class*="bg-[#B02A2E]"],
-html[data-fude-theme="akari"] [class*="bg-[#80619B]"] {
+html[data-fude-theme="akari"] [class~="bg-[#C93438]"],
+html[data-fude-theme="akari"] [class~="bg-[#E0443F]"],
+html[data-fude-theme="akari"] [class~="bg-[#B02A2E]"],
+html[data-fude-theme="akari"] [class~="bg-[#80619B]"] {
   background-color: var(--fude-primary) !important;
 }
-html[data-fude-theme="akari"] [class*="bg-[#B8860B]"],
-html[data-fude-theme="akari"] [class*="bg-[#D6AD4F]"] {
+html[data-fude-theme="akari"] [class~="bg-[#B8860B]"],
+html[data-fude-theme="akari"] [class~="bg-[#D6AD4F]"] {
   background-color: var(--fude-secondary) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#C93438]/"],
+html[data-fude-theme="akari"] [class*="bg-[#E0443F]/"],
+html[data-fude-theme="akari"] [class*="bg-[#B02A2E]/"],
+html[data-fude-theme="akari"] [class*="bg-[#80619B]/"] {
+  background-color: color-mix(in srgb, var(--fude-primary) 14%, transparent) !important;
+}
+html[data-fude-theme="akari"] [class*="bg-[#B8860B]/"],
+html[data-fude-theme="akari"] [class*="bg-[#D6AD4F]/"] {
+  background-color: color-mix(in srgb, var(--fude-secondary) 14%, transparent) !important;
 }
 html[data-fude-theme="akari"] [class*="bg-[#5B88BD]"] {
   background-color: #C4A77E !important;
