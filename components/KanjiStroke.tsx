@@ -18,6 +18,17 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
   
   // State untuk nyimpen huruf mana yang gagal load animasinya
   const [failedChars, setFailedChars] = useState<Record<number, boolean>>({});
+  const [isAkari, setIsAkari] = useState(false);
+
+  // Follow theme changes while the lesson remains mounted.
+  useEffect(() => {
+    const root = document.documentElement;
+    const syncTheme = () => setIsAkari(root.dataset.fudeTheme === "akari");
+    syncTheme();
+    const observer = new MutationObserver(syncTheme);
+    observer.observe(root, { attributes: true, attributeFilter: ["data-fude-theme"] });
+    return () => observer.disconnect();
+  }, []);
 
   // Ukuran satu kotak kanji: 76px di HP, 100px mulai md (sama seperti breakpoint md Tailwind).
   // Ukuran yang sama dipakai untuk kotaknya DAN untuk gambar HanziWriter, supaya kanji
@@ -48,10 +59,10 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
           width: size,
           height: size,
           padding: 5,
-          strokeColor: "#EAE6DD",
-          radicalColor: "#C93438",
+          strokeColor: isAkari ? "#49352A" : "#EAE6DD",
+          radicalColor: isAkari ? "#B65D4B" : "#C93438",
           showOutline: true,
-          outlineColor: "#33312E",
+          outlineColor: isAkari ? "#C8AE91" : "#33312E",
           strokeAnimationSpeed: 1.5,
           delayBetweenStrokes: 300,
           charDataLoader: (requestedChar, onComplete) => {
@@ -106,13 +117,13 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
         if (container) container.innerHTML = "";
       });
     };
-  }, [characters, size]);
+  }, [characters, size, isAkari]);
 
   if (characters.length === 0) return null;
 
   return (
     <div
-      className="flex w-full max-w-full flex-col items-center justify-center bg-[#121110] border border-[#33312E] rounded-2xl p-2 md:p-4 my-1 md:my-4 relative z-20 cursor-default"
+      className="fude-kanji-stroke-panel flex w-full max-w-full flex-col items-center justify-center bg-[#121110] border border-[#33312E] rounded-2xl p-2 md:p-4 my-1 md:my-4 relative z-20 cursor-default"
       onMouseDown={(e) => e.stopPropagation()}
       onPointerDown={(e) => e.stopPropagation()} 
     >
@@ -134,7 +145,7 @@ export default function KanjiStroke({ kanji }: { kanji: string }) {
           </div>
         ))}
       </div>
-      <p className="text-[10px] font-bold text-[#C93438] bg-[#C93438]/10 px-3 py-1 rounded-full mt-3 pointer-events-none">
+      <p className="fude-kanji-stroke-caption text-[10px] font-bold text-[#C93438] bg-[#C93438]/10 px-3 py-1 rounded-full mt-3 pointer-events-none">
         {Object.keys(failedChars).length > 0 ? "Data animasi tidak tersedia" : "Animasi Berjalan Otomatis"}
       </p>
     </div>
