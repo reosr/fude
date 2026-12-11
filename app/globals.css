@@ -2136,3 +2136,80 @@ html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#493722]/"] {
   background-color: rgba(154,107,46,.10) !important;
   box-shadow: none;
 }
+
+/* ============================================================
+   Akari: huruf kanji dekoratif besar di latar kartu (祭, 武, 宝, ...)
+   Aturan warna teks Irodori mengubah warna ber-opasitas (text-[#...]/[0.04])
+   jadi warna solid, sehingga kanji latar menabrak judul. Di sini semua huruf
+   dekoratif besar dikembalikan ke watermark samar bernuansa sakura.
+   Bisa juga dipasang manual: tambahkan class "fude-watermark" pada elemennya.
+   ============================================================ */
+html[data-fude-theme="akari"] .fude-watermark,
+html[data-fude-theme="akari"] :is(
+    [class*="text-[90px]"],
+    [class*="text-[100px]"],
+    [class*="text-[110px]"],
+    [class*="text-[120px]"],
+    [class*="text-[130px]"],
+    [class*="text-[140px]"],
+    [class*="text-[150px]"],
+    [class*="text-[160px]"],
+    [class*="text-[170px]"],
+    [class*="text-[180px]"],
+    [class*="text-[190px]"],
+    [class*="text-[200px]"],
+    [class*="text-[210px]"],
+    [class*="text-[220px]"],
+    [class*="text-[230px]"],
+    [class*="text-[240px]"],
+    [class*="text-[250px]"],
+    [class*="text-[260px]"],
+    [class*="text-[270px]"],
+    [class*="text-[280px]"],
+    [class*="text-[290px]"],
+    [class*="text-[300px]"],
+    [class*="text-[310px]"],
+    [class*="text-[320px]"],
+    [class*="text-[330px]"],
+    [class*="text-[340px]"],
+    [class*="text-[350px]"],
+    [class*="text-[360px]"],
+    [class*="text-[370px]"],
+    [class*="text-[380px]"],
+    [class*="text-[390px]"],
+    [class*="text-[400px]"],
+    [class*="text-[6rem]"],
+    [class*="text-[7rem]"],
+    [class*="text-[8rem]"],
+    [class*="text-[9rem]"],
+    [class*="text-[10rem]"],
+    [class*="text-[11rem]"],
+    [class*="text-[12rem]"],
+    [class*="text-[13rem]"],
+    [class*="text-[14rem]"],
+    [class*="text-[15rem]"],
+    [class*="text-[16rem]"],
+    [class*="text-[17rem]"],
+    [class*="text-[18rem]"],
+    [class*="text-[19rem]"],
+    [class*="text-[20rem]"],
+    [class*="text-[21rem]"],
+    [class*="text-[22rem]"],
+    [class*="text-[23rem]"],
+    [class*="text-[24rem]"],
+    [class*="text-6xl"],
+    [class*="text-7xl"],
+    [class*="text-8xl"],
+    [class*="text-9xl"]
+  )[class*="absolute"][class*="pointer-events-none"]:not(.fude-home-hero-watermark):not(.fude-profile-page *) {
+  color: var(--fude-sakura) !important;
+  opacity: .11 !important;
+  -webkit-text-stroke: 0 !important;
+}
+
+/* Watermark dengan ukuran bebas (mis. 112px): ciri-cirinya absolute + pointer-events-none + select-none + font Jepang. */
+html[data-fude-theme="akari"] :is([class*="font-mincho"], [class*="font-serif"])[class*="absolute"][class*="pointer-events-none"][class*="select-none"]:not(.fude-home-hero-watermark):not(.fude-profile-page *) {
+  color: var(--fude-sakura) !important;
+  opacity: .11 !important;
+  -webkit-text-stroke: 0 !important;
+}
