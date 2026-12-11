@@ -1273,3 +1273,137 @@ html[data-fude-theme="akari"] .fude-kanji-stroke-caption {
   background-color: rgba(182, 93, 75, 0.13) !important;
   font-weight: 700 !important;
 }
+
+
+
+/* Akari Irodori contrast pass: warm paper and clear ink. */
+html[data-fude-theme="akari"] .irodori-learning {
+  color: #38271F !important;
+}
+
+/* Turn legacy dark/purple lesson panels into distinct opaque paper layers. */
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#2A2333]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#392B4D]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#302319]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#203428]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#1B1917]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#191817]"] {
+  background-color: rgba(255, 249, 240, 0.96) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#1B1A18]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#1A1918]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#171615]"] {
+  background-color: rgba(255, 250, 243, 0.97) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#171411]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#302D29]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#26211A]"] {
+  background-color: #F0E0CC !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#80619B]/"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#476C51]/"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#486C91]/"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#B8860B]/"],
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#D6AD4F]/"] {
+  background-color: rgba(183, 131, 61, 0.13) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-black/"] {
+  background-color: rgba(117, 77, 55, 0.075) !important;
+}
+
+/* Remove the old cool purple/green/blue borders from lesson content panels. */
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#80619B]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#B79ADE]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#C8A9EA]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#8EAE93]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#476C51]"],
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#86A9D0]"] {
+  border-color: rgba(117, 77, 55, 0.30) !important;
+}
+
+/* Irodori's legacy light-grey text was designed for dark panels. Give it a firm ink color. */
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#A9A398]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#A3A099]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#B6B0A5]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#C7C1B5]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#C8C2B8]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#C5C0B7]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#C9C3B8]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#D6D0C5]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#AAA49A]"] {
+  color: #624B3E !important;
+  font-weight: 600 !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#817A73]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#746F65]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#8F8980]"] {
+  color: #745B49 !important;
+  font-weight: 600 !important;
+}
+
+/* Lavender, pale gold, sage and pale blue headings become readable accents. */
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#C8A9EA]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#D6C9E6]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#D6C2EC]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#E3D5F6]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#F5ECFF]"] {
+  color: #873F33 !important;
+  font-weight: 700 !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#D9B66D]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#E7D2A1]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#E5C77D]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#B8860B]"] {
+  color: #76501F !important;
+  font-weight: 700 !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#91B99A]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#9CC5A3]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#A9CDB0]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#CFE4D2]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#8EAE93]"] {
+  color: #496A4B !important;
+  font-weight: 700 !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#D8E8F8]"] {
+  color: #315F85 !important;
+  font-weight: 700 !important;
+}
+
+/* Keep primary Japanese text dark, with clearly differentiated kana, romaji and translation. */
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#F1EBDD]"],
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#EAE6DD]"] {
+  color: #38271F !important;
+  font-weight: 650 !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class~="text-[#D9B66D]"] {
+  text-decoration-color: rgba(118, 80, 31, 0.30);
+}
+
+/* Selected answers and helper panels use warm tinted surfaces, not smoky purple. */
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#C8A9EA]/"],
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#D9B66D]/"],
+html[data-fude-theme="akari"] .irodori-learning [class*="border-[#B8860B]/"] {
+  border-color: rgba(182, 93, 75, 0.42) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#80619B]"] {
+  background-color: rgba(182, 93, 75, 0.15) !important;
+}
+html[data-fude-theme="akari"] .irodori-learning [class*="bg-[#C8A9EA]/"] {
+  background-color: rgba(183, 131, 61, 0.16) !important;
+}
+
+/* Kana/Hiragana/Katakana stroke artwork matches the ink-brown Kanji stroke. */
+html[data-fude-theme="akari"] .fude-kana-stroke-panel {
+  background-color: #F0E0CC !important;
+  border-color: rgba(117, 77, 55, 0.34) !important;
+}
+html[data-fude-theme="akari"] .fude-kana-stroke-art {
+  filter: none !important;
+}
+html[data-fude-theme="akari"] .fude-kana-stroke-art svg.acjk path[clip-path] {
+  stroke: #49352A !important;
+}
+html[data-fude-theme="akari"] .fude-kana-stroke-art svg.acjk path[id] {
+  fill: #C8AE91 !important;
+}
