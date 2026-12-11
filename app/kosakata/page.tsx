@@ -379,7 +379,7 @@ export default function Kosakata() {
                     {v.kanji}
                   </FitText>
                   {verbType && (
-                    <span className={`fude-akari-image-card__label rounded-md border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md ${typeBadgeClass(verbType)}`}>
+                    <span className={`fude-akari-image-card__type-badge rounded-md border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md ${typeBadgeClass(verbType)}`}>
                       {verbType}
                     </span>
                   )}
