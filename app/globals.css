@@ -991,9 +991,11 @@ html[data-fude-theme="akari"] ::-webkit-scrollbar-thumb {
 }
 
 @media (max-width: 767px) {
-  html[data-fude-theme="akari"] {
-    background-attachment: scroll;
-    background-position: center top;
+  /* Keep the wallpaper scrolling with the document on phones. */
+  html[data-fude-theme="akari"]::before {
+    position: absolute;
+    inset: 0 0 auto;
+    height: 100vh;
   }
 }
 
