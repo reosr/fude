@@ -3,7 +3,7 @@ import { Inter } from "next/font/google";
 import { Suspense } from "react";
 import "./globals.css";
 import BottomNav from "@/components/BottomNav";
-import Sidebar from "@/components/Sidebar";
+import XpFeedback from "@/components/XpFeedback";
 import DisableRightClick from "@/components/DisableRightClick";
 import FudeSyncManager from "@/components/FudeSyncManager";
 import MobileBackButton from "@/components/MobileBackButton";
@@ -68,13 +68,11 @@ export default function RootLayout({
 
             {/* KONTEN UTAMA */}
             <div className="relative z-10 md:flex md:min-h-screen">
-              {/* PROFIL MOBILE + NOTIFIKASI EXP (sidebar desktop sudah pindah ke dock) */}
-              <Suspense fallback={null}>
-                <Sidebar />
-              </Suspense>
+              {/* NOTIFIKASI +EXP */}
+              <XpFeedback />
 
               <main className="fude-main-content flex-1 pb-20 md:pb-28">
-                <div className="max-w-6xl mx-auto px-4 pt-28 pb-4 md:p-8">{children}</div>
+                <div className="max-w-6xl mx-auto px-4 pt-16 pb-4 md:p-8">{children}</div>
               </main>
 
               {/* DOCK NAVIGASI (HP + DESKTOP) */}
