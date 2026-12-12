@@ -6,6 +6,18 @@ import { ArrowRight } from "lucide-react";
 import { useState, useEffect } from "react";
 import { getProgress } from "../lib/progress";
 import LevelBadge from "./LevelBadge";
+import ProfilePicture from "./ProfilePicture";
+import RankFrame, { useRankStyle } from "./RankFrame";
+import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import {
+  DEFAULT_PROFILE,
+  getFudeProfile,
+  getFudeXp,
+  getLevelInfo,
+  PROFILE_UPDATED_EVENT,
+  XP_UPDATED_EVENT,
+  type FudeProfile,
+} from "../lib/gamification";
 
 interface BabTitle {
   bab: number | string;
@@ -26,6 +38,10 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [currentBab, setCurrentBab] = useState<number>(1);
   const [ready, setReady] = useState(false);
   const [barOn, setBarOn] = useState(false);
+  const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
+  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
+  const rankStyle = useRankStyle(levelInfo.level);
   const [heroBg, setHeroBg] = useState(
     "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1200&auto=format&fit=crop"
   );
@@ -58,6 +74,48 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
     };
   }, []);
 
+  // Profil, foto, dan EXP untuk avatar berbingkai di hero.
+  useEffect(() => {
+    let active = true;
+    let photoUrl: string | null = null;
+
+    const refreshPhoto = async () => {
+      try {
+        const blob = await getProfilePhoto();
+        if (!active) return;
+        if (photoUrl) URL.revokeObjectURL(photoUrl);
+        photoUrl = blob ? URL.createObjectURL(blob) : null;
+        setPhotoSrc(photoUrl);
+      } catch (error) {
+        console.error("Gagal memuat foto profil:", error);
+      }
+    };
+    const refreshProfile = () => {
+      setProfile(getFudeProfile());
+      void refreshPhoto();
+    };
+    const refreshXp = () => setLevelInfo(getLevelInfo(getFudeXp()));
+    const refreshAll = () => {
+      refreshProfile();
+      refreshXp();
+    };
+
+    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+    window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
+    window.addEventListener(XP_UPDATED_EVENT, refreshXp);
+    window.addEventListener("storage", refreshAll);
+    refreshAll();
+
+    return () => {
+      active = false;
+      if (photoUrl) URL.revokeObjectURL(photoUrl);
+      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+      window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
+      window.removeEventListener(XP_UPDATED_EVENT, refreshXp);
+      window.removeEventListener("storage", refreshAll);
+    };
+  }, []);
+
   const currentBabData = babTitles.find(
     (b) => Number(b.bab) === Number(currentBab)
   );
@@ -85,19 +143,77 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
           <div className="fude-home-hero-overlay absolute inset-0 bg-gradient-to-r from-[#121110] via-[#121110]/80 to-transparent"></div>
         </div>
 
-        <div className="relative z-10">
-          <h2 className="fude-home-hero-title text-4xl md:text-5xl font-bold text-[#EAE6DD] mb-2 font-mincho">
-            おかえりなさい
-          </h2>
-          <p className="fude-home-hero-subtitle text-lg text-[#A3A099] mb-6">
-            Selamat datang kembali, Pejuang N1.
-          </p>
-          <div className="flex gap-3">
-            <LevelBadge currentBab={currentBab} />
+        <div className="relative z-10 flex items-center gap-5 md:gap-8">
+          <Link
+            href="/profil"
+            aria-label="Buka profil"
+            className="relative block shrink-0 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EAE6DD]"
+          >
+            <RankFrame
+              level={levelInfo.level}
+              className="h-[104px] w-[104px]"
+              innerBackground="#121110"
+              overlay={
+                <span
+                  aria-hidden
+                  className="pointer-events-none absolute -bottom-2 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full border bg-[#121110] px-2.5 py-0.5 text-[10px] font-black tabular-nums"
+                  style={{
+                    borderColor: `rgb(${rankStyle.color})`,
+                    color: `rgb(${rankStyle.color})`,
+                  }}
+                >
+                  LV {levelInfo.level}
+                </span>
+              }
+            >
+              <div className="flex h-full w-full items-center justify-center">
+                <ProfilePicture
+                  photoSrc={photoSrc}
+                  photoPositionX={profile.photoPositionX}
+                  photoPositionY={profile.photoPositionY}
+                  photoZoom={profile.photoZoom}
+                  size={88}
+                  className="shrink-0"
+                />
+              </div>
+            </RankFrame>
+          </Link>
+
+          <div className="min-w-0">
+            <h2 className="fude-home-hero-title text-3xl md:text-5xl font-bold text-[#EAE6DD] mb-2 font-mincho">
+              おかえりなさい
+            </h2>
+            <p className="fude-home-hero-subtitle text-base md:text-lg text-[#A3A099] mb-4">
+              Selamat datang kembali, Pejuang N1.
+            </p>
+            <div className="mb-4 flex max-w-xs items-center gap-3">
+              <div
+                className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#33312E]"
+                role="progressbar"
+                aria-label="Progres EXP menuju level berikutnya"
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={Math.round(levelInfo.progressPercent)}
+              >
+                <div
+                  className="h-full rounded-full transition-[width] duration-1000 motion-reduce:transition-none"
+                  style={{
+                    width: `${barOn ? levelInfo.progressPercent : 0}%`,
+                    background: `rgb(${rankStyle.color})`,
+                  }}
+                />
+              </div>
+              <span className="whitespace-nowrap text-xs tabular-nums text-[#A3A099]">
+                {levelInfo.currentExp} / {levelInfo.requiredExp} XP
+              </span>
+            </div>
+            <div className="flex gap-3">
+              <LevelBadge currentBab={currentBab} />
+            </div>
           </div>
         </div>
 
-        <div className="fude-home-hero-watermark absolute right-4 md:right-12 top-1/2 -translate-y-1/2 text-[120px] md:text-[180px] font-mincho font-bold text-[#C93438] opacity-30 pointer-events-none select-none">
+        <div className="fude-home-hero-watermark absolute right-4 md:right-12 top-1/2 -translate-y-1/2 text-[120px] md:text-[180px] font-mincho font-bold opacity-30 pointer-events-none select-none" style={{ color: `rgb(${rankStyle.color})` }}>
           筆
         </div>
       </div>
