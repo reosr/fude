@@ -110,6 +110,12 @@ const UNLOCK_CSS = `
 
 /* Seluruh isi modal mengikuti lebar dan tinggi layar, bukan hanya lingkaran hadiah. */
 .ru-content { padding-block: clamp(4px, .9svh, 12px); }
+@media (max-width: 639px) {
+  .ru-content {
+    min-height: calc(100svh - 72px);
+    justify-content: space-between;
+  }
+}
 .ru-header {
   margin-bottom: clamp(18px, 2.5svh, 24px);
   font-size: clamp(9px, 2.7vw, 12px);
