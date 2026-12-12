@@ -1352,6 +1352,9 @@ html[data-fude-theme="akari"] .fude-home-quick-icon {
 }
 html[data-fude-theme="akari"] .fude-home-quick-label { color: #342C2B !important; text-shadow: none !important; }
 html[data-fude-theme="akari"] .fude-home-jlpt-card { border-color: var(--fude-border) !important; box-shadow: 0 9px 22px rgba(94,63,45,.09) !important; }
+html[data-fude-theme="akari"] .fude-home-jlpt-overlay {
+  background: linear-gradient(180deg,rgba(255,249,243,.18),rgba(255,249,243,.84)) !important;
+}
 @media (max-width:767px) {
   html[data-fude-theme="akari"]::before { position: absolute; inset: 0 0 auto; height: 100vh; }
   html[data-fude-theme="akari"] .fude-home-hero { background: rgba(255,250,245,.54) !important; }
@@ -2028,6 +2031,18 @@ html[data-fude-theme="akari"] .fude-home-quick-icon {
 }
 html[data-fude-theme="akari"] .fude-home-quick-icon svg {
   color: #893B34 !important;
+}
+html[data-fude-theme="akari"] .fude-home-jlpt-overlay {
+  background: linear-gradient(180deg,rgba(255,249,243,.18) 0%,rgba(255,250,245,.92) 100%) !important;
+}
+html[data-fude-theme="akari"] .fude-home-jlpt-card > span:first-of-type {
+  color: #342C2B !important;
+  text-shadow: none !important;
+}
+html[data-fude-theme="akari"] .fude-home-jlpt-card > span:last-of-type {
+  color: #5A4844 !important;
+  text-shadow: none !important;
+  font-weight: 800 !important;
 }
 
 /* Hide native scrollbars entirely. A separate overlay thumb is drawn by
