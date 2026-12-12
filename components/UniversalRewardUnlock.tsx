@@ -111,14 +111,14 @@ const UNLOCK_CSS = `
 /* Seluruh isi modal mengikuti lebar dan tinggi layar, bukan hanya lingkaran hadiah. */
 .ru-content { padding-block: clamp(4px, .9svh, 12px); }
 .ru-header {
-  margin-bottom: clamp(8px, 1.5svh, 12px);
+  margin-bottom: clamp(18px, 2.5svh, 24px);
   font-size: clamp(9px, 2.7vw, 12px);
   letter-spacing: clamp(.18em, 1.12vw, .42em);
 }
 .ru-stage {
   width: min(76vw, 350px, 38svh);
   height: min(76vw, 350px, 38svh);
-  margin-block: 0 clamp(16px, 2.6svh, 20px);
+  margin-block: 0 clamp(32px, 4svh, 38px);
 }
 .ru-frame-preview {
   width: min(64vw, 224px, 30svh);
@@ -177,11 +177,13 @@ const UNLOCK_CSS = `
     padding-top: clamp(10px, 1.8svh, 16px);
     padding-bottom: clamp(10px, 1.8svh, 16px);
   }
+  .ru-header { margin-bottom: clamp(12px, 2svh, 16px); }
+  .ru-stage { margin-bottom: clamp(22px, 3.2svh, 28px); }
   .ru-profile-picture { transform: scale(.9); }
 }
 @media (max-height: 520px) {
-  .ru-header { margin-bottom: 6px; }
-  .ru-stage { margin-bottom: 10px; }
+  .ru-header { margin-bottom: 8px; }
+  .ru-stage { margin-bottom: 16px; }
   .ru-profile-picture { transform: scale(.78); }
 }
 @media (prefers-reduced-motion: reduce) {
