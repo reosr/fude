@@ -335,11 +335,11 @@ function drawFlameHead(c: Ctx, x: number, y: number, r: number, hot: RGB, col: R
  */
 function drawSmallOrb(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB) {
   c.globalCompositeOperation = "lighter";
-  let g = c.createRadialGradient(x, y, 0, x, y, r * 3.2);
-  g.addColorStop(0, rgba(col, 0.5));
-  g.addColorStop(0.4, rgba(col, 0.16));
+  let g = c.createRadialGradient(x, y, 0, x, y, r * 2.6);
+  g.addColorStop(0, rgba(col, 0.45));
+  g.addColorStop(0.4, rgba(col, 0.14));
   g.addColorStop(1, rgba(col, 0));
-  disc(c, x, y, r * 3.2, g);
+  disc(c, x, y, r * 2.6, g);
   g = c.createRadialGradient(x, y, 0, x, y, r);
   g.addColorStop(0, rgba(hot, 1));
   g.addColorStop(0.3, rgba(hot, 0.95));
@@ -398,8 +398,10 @@ export function renderSpiritOrbsFrame(back: Ctx, front: Ctx, p: OrbFrameParams, 
   }
 
   const N = compact ? 14 : 26;
-  const headSize = compact ? 6 : 15;
-  const sparkScale = compact ? 0.55 : 1;
+  // Semua ukuran mengikuti lebar bingkai, jadi dock dan profil terlihat sama (hanya beda skala).
+  const scale = Math.max(0.3, Math.min(1.3, w / 164));
+  const headSize = 15 * scale;
+  const sparkScale = scale;
 
   for (let i = 0; i < orbs.length; i++) {
     const o = orbs[i];
@@ -434,7 +436,7 @@ export function renderSpiritOrbsFrame(back: Ctx, front: Ctx, p: OrbFrameParams, 
         drawFlameHead(hc, head.x, head.y, r * flick, hot, col);
       } else {
         // Orb kecil bercahaya (dulunya bola hampa hitam bercincin).
-        const small = Math.max(compact ? 1.6 : 2.6, r * 0.78) * flick;
+        const small = Math.max(headSize * 0.16, headSize * 0.25 * (1 + 0.38 * head.d)) * flick;
         drawTrail(layerOf, pts, small, hot, col, 0.5, 1.1);
         if (!compact) drawSparks(layerOf, o, t, w, h, 2, col, hot, 6, sparkScale);
         drawSmallOrb(hc, head.x, head.y, small, hot, col);
