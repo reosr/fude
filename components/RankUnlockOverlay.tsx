@@ -2,11 +2,12 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { Sparkles, Star } from "lucide-react";
-import RankFrame from "@/components/RankFrame";
+import RankFrame, { getRankTier } from "@/components/RankFrame";
 import ProfilePicture from "@/components/ProfilePicture";
 import {
   consumePendingRankUnlocks,
   getFudeProfile,
+  getRankForLevel,
   PROFILE_UPDATED_EVENT,
   RANK_UNLOCK_EVENT,
   type RankUnlockNotice,
@@ -125,6 +126,9 @@ export default function RankUnlockOverlay() {
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const active = queue[0] ?? null;
   const activeId = active?.id ?? null;
+  // Level adalah sumber kebenaran; abaikan metadata name/tier lama di antrean.
+  const activeRank = active ? getRankForLevel(active.level) : null;
+  const activeTier = active ? getRankTier(active.level) : 0;
 
   const syncQueue = useCallback(() => {
     const pending = consumePendingRankUnlocks();
@@ -266,7 +270,7 @@ export default function RankUnlockOverlay() {
           <div className="ru-frame-reveal relative z-10 h-52 w-52 sm:h-56 sm:w-56">
             <RankFrame
               level={active.level}
-              tier={active.tier}
+              tier={activeTier}
               className="h-full w-full"
               innerBackground="#171719"
             >
@@ -314,13 +318,13 @@ export default function RankUnlockOverlay() {
             <span aria-hidden="true" className="ru-shine absolute inset-0 bg-gradient-to-r from-transparent via-white/80 to-transparent" />
           </h2>
           <p className="mt-3 font-mincho text-2xl font-semibold tracking-[0.16em] text-[#F3E7C8] sm:text-3xl">
-            {active.name}
+            {activeRank?.name}
           </p>
           <p className="mt-1 text-sm font-medium tracking-[0.2em] text-[#B6A98E]">
-            {active.kanji}
+            {activeRank?.kanji}
           </p>
           <p id="rank-unlock-description" className="mt-3 text-xs text-[#B8B4AA] sm:text-sm">
-            Aura Frame {active.name} kini terbuka dan siap digunakan.
+            Aura Frame {activeRank?.name} kini terbuka dan siap digunakan.
           </p>
         </div>
 
