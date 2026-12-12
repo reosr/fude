@@ -505,18 +505,18 @@ const playVocab = (kana: string, audioUrl?: string) => {
 
                 <div className="flex gap-3 justify-center mt-6">
                   <AudioButton
-                  variant="pill"
-                  tone="red"
-                  playing={isPlayingVocab}
-                  label="Dengar Suara"
-                  ariaLabel={`Dengarkan ${selectedWord.kana}`}
-                  onClick={() => playVocab(
-                    selectedWord.kana,
-                    sourceFilter === "irodori"
-                      ? selectedWord.audioUrl
-                      : selectedWord.minnaAudioUrl
-                  )}
-                />
+                    variant="pill"
+                    tone="red"
+                    playing={isPlayingVocab}
+                    label="Dengar Suara"
+                    ariaLabel={`Dengarkan ${selectedWord.kana}`}
+                    onClick={() => playVocab(
+                      selectedWord.kana,
+                      sourceFilter === "irodori"
+                        ? selectedWord.audioUrl
+                        : selectedWord.minnaAudioUrl
+                    )}
+                  />
                 </div>
               </div>
             </div>
