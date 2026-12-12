@@ -51,13 +51,15 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
     /^\/irodori\/(starter|elementary-1|elementary-2|pre-intermediate)\/lesson-(\d+)(?:\/|$)/
   );
 
-  if (!route) return null;
-
-  const courseId = route[1] === "elementary-1"
-    ? "elementary1"
-    : route[1] === "elementary-2"
-      ? "elementary2"
-      : route[1];
+  // Jangan sembunyikan tombol jika struktur URL halaman berbeda.
+  // Rekaman spesifik pelajaran dipakai saat rute dikenali; selain itu TTS tetap tersedia.
+  const courseId = !route
+    ? ""
+    : route[1] === "elementary-1"
+      ? "elementary1"
+      : route[1] === "elementary-2"
+        ? "elementary2"
+        : route[1];
 
   const wordText = normalize(getVisibleJapaneseText(word));
   const readingHead = reading.split(/\s*[·•]\s*/)[0]?.trim() ?? "";
@@ -66,8 +68,8 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
 
   if (!wordText) return null;
 
-  const lessonKey = `${courseId}/${Number(route[2])}`;
-  const lessonEntries = audioIndex[lessonKey] ?? {};
+  const lessonKey = route ? `${courseId}/${Number(route[2])}` : "";
+  const lessonEntries = lessonKey ? audioIndex[lessonKey] ?? {} : {};
   const exactKey = kana ? JSON.stringify([wordText, kana]) : "";
   let audioSrc = exactKey ? lessonEntries[exactKey] : undefined;
 
