@@ -322,6 +322,38 @@ useEffect(() => {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
+  // Kunci scroll halaman saat Daftar Hafalan terbuka (termasuk iOS Safari).
+  useEffect(() => {
+    if (!isModalOpen) return;
+    const html = document.documentElement;
+    const body = document.body;
+    const scrollY = window.scrollY;
+    const scrollbar = window.innerWidth - html.clientWidth;
+    const prev = {
+      htmlOverflow: html.style.overflow,
+      overflow: body.style.overflow,
+      position: body.style.position,
+      top: body.style.top,
+      width: body.style.width,
+      paddingRight: body.style.paddingRight,
+    };
+    html.style.overflow = "hidden";
+    body.style.overflow = "hidden";
+    body.style.position = "fixed";
+    body.style.top = `-${scrollY}px`;
+    body.style.width = "100%";
+    if (scrollbar > 0) body.style.paddingRight = `${scrollbar}px`;
+    return () => {
+      html.style.overflow = prev.htmlOverflow;
+      body.style.overflow = prev.overflow;
+      body.style.position = prev.position;
+      body.style.top = prev.top;
+      body.style.width = prev.width;
+      body.style.paddingRight = prev.paddingRight;
+      window.scrollTo(0, scrollY);
+    };
+  }, [isModalOpen]);
+
   useEffect(() => {
     if (!undoKey) return;
     const t = window.setTimeout(() => setUndoKey(null), 4500);
@@ -862,7 +894,7 @@ useEffect(() => {
 
       {isModalOpen && (
         <div 
-          className="fixed inset-0 z-[100] flex items-end md:items-center justify-center md:p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
+          className="fixed inset-0 z-[100] overscroll-contain flex items-end md:items-center justify-center md:p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
           onClick={() => setIsModalOpen(false)}
         >
           <div 
@@ -883,7 +915,7 @@ useEffect(() => {
               </button>
             </div>
 
-            <div className="p-5 overflow-y-auto grid grid-cols-2 md:grid-cols-3 gap-3">
+            <div className="p-5 overflow-y-auto overscroll-contain grid grid-cols-2 md:grid-cols-3 gap-3">
               {deck
                 .filter((v, i, self) => {
                   const key = getMemorizedVocabKey(v);
