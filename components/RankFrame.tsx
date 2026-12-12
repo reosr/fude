@@ -9,7 +9,7 @@ import {
   type ReactNode,
 } from "react";
 import { RANKS, getRankForLevel } from "@/lib/gamification";
-import SpiritOrbs from "@/components/SpiritOrbs";
+
 
 /**
  * Bingkai avatar yang makin mewah dan hidup seiring rank naik.
