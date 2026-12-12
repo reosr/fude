@@ -1,4 +1,4 @@
-"use client";
+import "server-only";
 
 import IrodoriInteractiveLesson, { type IrodoriLessonContent } from "@/components/IrodoriInteractiveLesson";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
