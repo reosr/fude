@@ -6,6 +6,9 @@ import { Suspense } from "react";
 import IrodoriInteractiveLesson, { type IrodoriLessonContent } from "@/components/IrodoriInteractiveLesson";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 
+
+// Halaman dirender saat request dan tidak memerlukan instant-navigation validation.
+export const instant = false;
 const speakers = IRODORI_SPEAKERS;
 const yui = { ...speakers.yui, name: "Yui", role: "Teman" };
 const sota = { ...speakers.sota, name: "Sota", role: "Teman" };

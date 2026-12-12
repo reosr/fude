@@ -5,6 +5,9 @@ import { Suspense } from "react";
 import IrodoriPemulaLessonThreeClient from "@/components/irodori/IrodoriStarterLesson3Client";
 import { lessonData } from "@/components/irodori/data/IrodoriStarterLesson3Data";
 
+
+// Halaman dirender saat request dan tidak memerlukan instant-navigation validation.
+export const instant = false;
 async function IrodoriPemulaLessonThreeContent() {
   await connection();
   return <IrodoriPemulaLessonThreeClient data={lessonData} />;

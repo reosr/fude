@@ -8,6 +8,9 @@ import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import IrodoriPreIntermediateLessonOneClient from "@/components/irodori/IrodoriPreIntermediateLessonOneClient";
 
+
+// Halaman dirender saat request dan tidak memerlukan instant-navigation validation.
+export const instant = false;
 const speakers = IRODORI_SPEAKERS;
 const friendYui = { ...speakers.yui, name: "Yui", role: "Teman" };
 const friendSota = { ...speakers.sota, name: "Sota", role: "Teman" };
