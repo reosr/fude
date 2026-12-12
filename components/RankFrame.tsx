@@ -75,29 +75,6 @@ const TIERS: Tier[] = [
   { ring: "conic-gradient(#ffffff,#ffe28a,#f4b73a,#ff4d5a,#ffe28a,#ffffff)", color: "255,232,160", glow: 2.4, pulse: true, prism: false, spin: 3.5, glint: 1.8, ripples: 2, rays: 0.7, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 5, seconds: 4 }, { count: 4, seconds: 7, reverse: true }], rise: 9, sparkles: [20, 80, 140, 200, 260, 320], crown: "royal", thickness: [3.5, 7] },
 ];
 
-
-// ---------------------------------------------------------------------------
-// SISI GELAP: urutan sama dengan TIERS. Ring hitam pekat dengan tepi menyala.
-// ---------------------------------------------------------------------------
-const DARK_TIERS: Tier[] = [
-  // 0 Minarai: arang polos
-  { ring: "linear-gradient(135deg,#3b3b45,#101014)", color: "110,100,135", glow: 0, pulse: false, prism: false, spin: null, glint: null, ripples: 0, rays: 0, outerRing: false, orbits: [], rise: 0, sparkles: [], crown: null, thickness: [1.5, 3] },
-  // 1 Kenshi (lv 3): baja gelap berurat ungu
-  { ring: "conic-gradient(#1c1c26,#7a63b0,#1c1c26,#7a63b0,#1c1c26)", color: "130,100,190", glow: 1.1, pulse: true, prism: false, spin: 9, glint: 2.8, ripples: 1, rays: 0, outerRing: false, orbits: [{ count: 1, seconds: 7 }], rise: 0, sparkles: [45, 225], crown: null, thickness: [2.5, 5] },
-  // 2 Bushi (lv 6): hitam dan merah darah
-  { ring: "conic-gradient(#2a0a0e,#b3202a,#2a0a0e,#b3202a,#2a0a0e)", color: "200,40,55", glow: 1.3, pulse: true, prism: false, spin: 8, glint: 2.6, ripples: 1, rays: 0.2, outerRing: false, orbits: [{ count: 2, seconds: 6 }], rise: 2, sparkles: [40, 160, 280], crown: null, thickness: [3, 5.5] },
-  // 3 Samurai (lv 10): merah api
-  { ring: "conic-gradient(#12060a,#ff2d46,#ff9a5a,#12060a)", color: "255,45,70", glow: 1.5, pulse: true, prism: false, spin: 7, glint: 2.4, ripples: 2, rays: 0.32, outerRing: false, orbits: [{ count: 3, seconds: 5.5 }, { count: 2, seconds: 9, reverse: true }], rise: 4, sparkles: [30, 150, 270], crown: null, thickness: [3.5, 6] },
-  // 4 Hatamoto (lv 15): ungu gelap dan magenta
-  { ring: "conic-gradient(#12051f,#8a2be2,#ff3d9a,#12051f)", color: "175,60,230", glow: 1.7, pulse: true, prism: false, spin: 6, glint: 2.2, ripples: 2, rays: 0.42, outerRing: false, orbits: [{ count: 3, seconds: 5 }, { count: 2, seconds: 9, reverse: true }], rise: 5, sparkles: [60, 180, 300], crown: null, thickness: [3.5, 6] },
-  // 5 Daimyo (lv 21): api neraka
-  { ring: "conic-gradient(#1a0600,#ff5a1a,#ffb347,#1a0600)", color: "255,110,35", glow: 1.9, pulse: true, prism: false, spin: 5, glint: 2.2, ripples: 2, rays: 0.5, outerRing: true, orbits: [{ count: 4, seconds: 4.5 }, { count: 3, seconds: 8, reverse: true }], rise: 7, sparkles: [45, 135, 225, 315], crown: null, thickness: [4, 6.5] },
-  // 6 Shogun (lv 28): hitam, merah, emas; mahkota hitam berduri
-  { ring: "conic-gradient(#0a0a0a,#d11a2a,#ffb703,#0a0a0a,#d11a2a)", color: "255,70,50", glow: 2.1, pulse: true, prism: false, spin: 4.2, glint: 2.2, ripples: 2, rays: 0.65, raysDouble: true, outerRing: true, orbits: [{ count: 4, seconds: 4.2 }, { count: 4, seconds: 7.5, reverse: true }], rise: 9, sparkles: [20, 92, 164, 236, 308], crown: "dark", thickness: [4, 7] },
-  // 7 Tenkaichi (lv 36): ungu void dan merah, lingkaran terlarang
-  { ring: "conic-gradient(#000000,#7a00ff,#ff0055,#000000,#7a00ff,#ff0055)", color: "200,60,255", glow: 2.8, pulse: true, prism: false, spin: 3.5, glint: 1.8, ripples: 2, rays: 0.8, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 6, seconds: 3.8 }, { count: 5, seconds: 6.5, reverse: true }], rise: 12, sparkles: [15, 60, 105, 150, 195, 240, 285, 330], crown: "dark", thickness: [4, 7.5] },
-];
-
 /** Indeks tingkat tampilan (0 = paling sederhana) untuk sebuah level. */
 export function getRankTier(level: number): number {
   const rank = getRankForLevel(level);
@@ -133,18 +110,6 @@ const AURAS: (Aura | null)[] = [
   { colors: ["50,230,160", "180,255,220", "255,215,110"], strength: 1, wisps: 7, flicker: false, swirl: 8 }, // Daimyo: zamrud
   { colors: ["255,205,80", "255,240,170", "255,150,40"], strength: 1.1, wisps: 9, flicker: true, swirl: 7 }, // Shogun: cahaya emas
   { colors: ["255,236,170", "255,255,255", "255,90,100"], strength: 1.2, wisps: 10, flicker: true, swirl: 6 }, // Tenkaichi: putih-emas dan ruby
-];
-
-// Aura sisi gelap, sejajar dengan DARK_TIERS.
-const DARK_AURAS: (Aura | null)[] = [
-  null, // Minarai
-  { colors: ["110,80,170", "170,140,230", "50,30,90"], strength: 0.55, wisps: 0, flicker: false, swirl: 14 }, // Kenshi: kabut ungu
-  { colors: ["190,30,45", "255,90,70", "80,5,15"], strength: 0.7, wisps: 2, flicker: false, swirl: 12 }, // Bushi: pendar darah
-  { colors: ["255,30,60", "255,120,70", "120,0,20"], strength: 0.85, wisps: 5, flicker: true, swirl: 9 }, // Samurai: api merah
-  { colors: ["150,40,220", "255,60,150", "50,0,90"], strength: 0.9, wisps: 6, flicker: true, swirl: 9 }, // Hatamoto: energi ungu gelap
-  { colors: ["255,100,30", "255,190,80", "130,30,0"], strength: 1, wisps: 7, flicker: true, swirl: 8 }, // Daimyo: api neraka
-  { colors: ["255,50,40", "255,170,40", "90,0,10"], strength: 1.1, wisps: 9, flicker: true, swirl: 7 }, // Shogun: bara kerajaan
-  { colors: ["200,50,255", "255,40,110", "20,0,40"], strength: 1.2, wisps: 10, flicker: true, swirl: 6 }, // Tenkaichi: void
 ];
 
 // Posisi awal lidah energi: [x %, bawah %] terhadap bingkai. Sebagian keluar dari sisi, sebagian dari atas.
@@ -319,10 +284,45 @@ const RANK_FRAME_CSS = `
   opacity: 0;
   animation: rf-wisp 2.6s ease-out infinite;
 }
+@keyframes rf-tendril {
+  0%, 100% { transform: translateX(-50%) scaleY(0.78) skewX(-7deg); opacity: 0.85; }
+  50% { transform: translateX(-50%) scaleY(1.08) skewX(7deg); opacity: 1; }
+}
+@keyframes rf-smoke {
+  0%, 100% { transform: scale(0.8); opacity: 0.7; }
+  50% { transform: scale(1.2); opacity: 1; }
+}
+@keyframes rf-void {
+  0% { transform: scale(1); opacity: 0.9; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+.rf-tendril {
+  position: absolute; pointer-events: none;
+  transform: translateX(-50%);
+  transform-origin: 50% 100%;
+  animation: rf-tendril 3s ease-in-out infinite;
+}
+.rf-smoke {
+  position: absolute; border-radius: 9999px; pointer-events: none;
+  animation: rf-smoke 4s ease-in-out infinite;
+}
+.rf-void {
+  position: absolute; inset: 0; border-radius: 9999px; pointer-events: none;
+  background: radial-gradient(circle closest-side, rgba(0,0,0,0) 58%, rgba(0,0,0,0.85) 84%, rgba(0,0,0,0) 100%);
+  border: 2px solid rgba(var(--rf-c), 0.55);
+  animation: rf-void 3.6s ease-out infinite;
+}
+.rf-ember {
+  position: absolute; border-radius: 9999px; pointer-events: none;
+  width: 6px; height: 6px;
+  background: radial-gradient(circle, #ffe0b0 0 22%, rgb(var(--rf-c)) 55%, transparent 80%);
+  opacity: 0;
+  animation: rf-rise 3.6s ease-out infinite;
+}
 @media (prefers-reduced-motion: reduce) {
   .rf-a-spin, .rf-a-hue, .rf-pulse, .rf-spark, .rf-rise, .rf-crown, .rf-ripple, .rf-burst,
-  .rf-breathe, .rf-flicker, .rf-wisp { animation: none !important; }
-  .rf-ripple, .rf-burst, .rf-rise, .rf-wisp { display: none; }
+  .rf-breathe, .rf-flicker, .rf-wisp, .rf-tendril, .rf-smoke, .rf-void, .rf-ember { animation: none !important; }
+  .rf-ripple, .rf-burst, .rf-rise, .rf-wisp, .rf-void, .rf-ember { display: none; }
   .rf-spark { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
 }
 `;
@@ -378,6 +378,231 @@ function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
         <circle cx="12" cy="7.4" r="1.6" fill="#e63946" stroke="#fff" strokeWidth="0.35" />
       )}
     </svg>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// SISI GELAP: bingkai tersendiri (bukan versi cahaya yang diwarnai gelap).
+// Kolam bayangan, awan asap berputar, tentakel bayangan, korona gerhana,
+// bara naik, dan denyut kegelapan di rank atas. Urutan sama dengan RANKS.
+// ---------------------------------------------------------------------------
+type DarkLook = {
+  /** Latar cincin tipis. */
+  ring: string;
+  /** Warna cahaya tepi "r,g,b" (bara, korona, tepi tentakel). */
+  color: string;
+  /** Tebal cincin (px): [ringkas untuk dock, penuh untuk profil]. */
+  thickness: [number, number];
+  /** Jumlah awan asap yang berputar. */
+  smoke: number;
+  /** Jumlah tentakel bayangan. */
+  tendrils: number;
+  /** Jumlah bara yang naik (hanya tampilan penuh). */
+  embers: number;
+  /** Kekuatan korona gerhana (0 = tanpa). */
+  corona: number;
+  /** Korona berkedip seperti api. */
+  flicker: boolean;
+  /** Denyut kegelapan yang melebar keluar. */
+  void: boolean;
+  crown: "dark" | null;
+};
+
+const DARK_LOOKS: DarkLook[] = [
+  // 0 Minarai: arang polos
+  { ring: "linear-gradient(135deg,#3b3b45,#101014)", color: "110,100,135", thickness: [1.5, 3], smoke: 0, tendrils: 0, embers: 0, corona: 0, flicker: false, void: false, crown: null },
+  // 1 Kenshi (lv 3): kabut ungu gelap mulai menyelimuti
+  { ring: "conic-gradient(#14141c,#6f5aa6,#14141c,#6f5aa6,#14141c)", color: "130,100,190", thickness: [2.5, 5], smoke: 3, tendrils: 0, embers: 2, corona: 0.35, flicker: false, void: false, crown: null },
+  // 2 Bushi (lv 6): tentakel pertama muncul, bara merah
+  { ring: "conic-gradient(#2a0a0e,#b3202a,#2a0a0e,#b3202a,#2a0a0e)", color: "200,40,55", thickness: [3, 5.5], smoke: 4, tendrils: 3, embers: 3, corona: 0.5, flicker: false, void: false, crown: null },
+  // 3 Samurai (lv 10): merah api, korona berkedip
+  { ring: "conic-gradient(#12060a,#ff2d46,#ff9a5a,#12060a)", color: "255,45,70", thickness: [3.5, 6], smoke: 5, tendrils: 5, embers: 5, corona: 0.65, flicker: true, void: false, crown: null },
+  // 4 Hatamoto (lv 15): ungu gelap dan magenta
+  { ring: "conic-gradient(#12051f,#8a2be2,#ff3d9a,#12051f)", color: "175,60,230", thickness: [3.5, 6], smoke: 6, tendrils: 7, embers: 6, corona: 0.8, flicker: true, void: false, crown: null },
+  // 5 Daimyo (lv 21): api neraka
+  { ring: "conic-gradient(#1a0600,#ff5a1a,#ffb347,#1a0600)", color: "255,110,35", thickness: [4, 6.5], smoke: 6, tendrils: 9, embers: 8, corona: 0.95, flicker: true, void: false, crown: null },
+  // 6 Shogun (lv 28): kegelapan melebar, mahkota hitam berduri
+  { ring: "conic-gradient(#0a0a0a,#d11a2a,#ffb703,#0a0a0a,#d11a2a)", color: "255,70,50", thickness: [4, 7], smoke: 7, tendrils: 10, embers: 10, corona: 1.1, flicker: true, void: true, crown: "dark" },
+  // 7 Tenkaichi (lv 36): void, tentakel paling banyak
+  { ring: "conic-gradient(#000000,#7a00ff,#ff0055,#000000,#7a00ff,#ff0055)", color: "200,60,255", thickness: [4, 7.5], smoke: 8, tendrils: 13, embers: 12, corona: 1.35, flicker: true, void: true, crown: "dark" },
+];
+
+const TENDRIL_SHAPE =
+  "polygon(32% 100%, 18% 72%, 40% 50%, 30% 24%, 50% 0%, 68% 26%, 60% 50%, 84% 74%, 68% 100%)";
+const EMBER_POSITIONS = [14, 30, 46, 62, 78, 90, 54, 22, 70, 38, 6, 84];
+
+function DarkFrame({
+  tierIndex,
+  className,
+  compact,
+  innerBackground,
+  overlay,
+  children,
+}: {
+  tierIndex: number;
+  className: string;
+  compact: boolean;
+  innerBackground: string;
+  overlay?: ReactNode;
+  children: ReactNode;
+}) {
+  const look = DARK_LOOKS[tierIndex];
+  const c = look.color;
+  const thickness = compact ? look.thickness[0] : look.thickness[1];
+  const smokeCount = compact ? Math.min(look.smoke, 4) : look.smoke;
+  const tendrilCount = compact ? Math.min(look.tendrils, 6) : look.tendrils;
+  const k = look.corona;
+
+  const smokeBlobs = Array.from({ length: smokeCount }, (_, i) => {
+    const angle = ((360 / smokeCount) * i * Math.PI) / 180;
+    return { i, x: 50 + 39 * Math.cos(angle), y: 50 - 39 * Math.sin(angle) };
+  });
+
+  const rootStyle = {
+    "--rf-c": c,
+    "--rf-burst": compact ? 1.7 : 2.1,
+  } as CSSProperties;
+
+  return (
+    <div
+      className={"relative " + className}
+      style={rootStyle}
+      data-rank-tier={tierIndex}
+      data-rank-side="dark"
+    >
+      <style>{RANK_FRAME_CSS}</style>
+
+      <div aria-hidden className="pointer-events-none absolute inset-0">
+        {/* Kolam bayangan hitam di belakang foto */}
+        {tierIndex > 0 && (
+          <span
+            className="absolute rounded-full"
+            style={{
+              inset: compact ? "-26%" : "-32%",
+              background:
+                "radial-gradient(circle closest-side, rgba(0,0,0,0.92) 46%, rgba(0,0,0,0.5) 74%, rgba(0,0,0,0) 100%)",
+              filter: `blur(${compact ? 3 : 8}px)`,
+              opacity: Math.min(1, 0.6 + tierIndex * 0.06),
+            }}
+          />
+        )}
+
+        {/* Awan asap hitam bertepi cahaya, berputar dua arah */}
+        {[0, 1].map((layer) => (
+          <span
+            key={layer}
+            className={"rf-a-spin absolute " + (layer ? "rf-a-rev" : "")}
+            style={{ inset: "-30%", animationDuration: layer ? "34s" : "22s" }}
+          >
+            {smokeBlobs
+              .filter((blob) => blob.i % 2 === layer)
+              .map((blob) => (
+                <i
+                  key={blob.i}
+                  className="rf-smoke"
+                  style={{
+                    left: `${blob.x}%`,
+                    top: `${blob.y}%`,
+                    width: "32%",
+                    height: "32%",
+                    marginLeft: "-16%",
+                    marginTop: "-16%",
+                    background:
+                      "radial-gradient(circle closest-side, rgba(0,0,0,0.95) 0 45%, rgba(10,0,16,0.6) 70%, rgba(0,0,0,0) 100%)",
+                    filter: `blur(${compact ? 2 : 5}px) drop-shadow(0 0 ${compact ? 4 : 10}px rgba(${c},0.8))`,
+                    animationDelay: `${(blob.i * 0.7) % 3}s`,
+                  }}
+                />
+              ))}
+          </span>
+        ))}
+
+        {/* Tentakel bayangan: hitam, bertepi cahaya, menggeliat */}
+        {Array.from({ length: tendrilCount }, (_, i) => {
+          const angle = (360 / tendrilCount) * i + (i % 2 ? 9 : 0);
+          const length = 62 + ((i * 3) % 5) * 7;
+          const width = 9 + (i % 3) * 2;
+          return (
+            <span
+              key={i}
+              className="absolute inset-0"
+              style={{
+                transform: `rotate(${angle}deg)`,
+                filter: `drop-shadow(0 0 ${compact ? 3 : 6}px rgba(${c},0.95))`,
+              }}
+            >
+              <span
+                className="rf-tendril"
+                style={{
+                  left: "50%",
+                  bottom: "50%",
+                  width: `${width}%`,
+                  height: `${length}%`,
+                  background: `linear-gradient(to top, #000 0%, #0a0010 55%, rgba(${c},0.6) 100%)`,
+                  clipPath: TENDRIL_SHAPE,
+                  animationDelay: `${(i * 0.45) % 2.8}s`,
+                  animationDuration: `${2.4 + (i % 4) * 0.5}s`,
+                }}
+              />
+            </span>
+          );
+        })}
+
+        {/* Korona seperti gerhana */}
+        {k > 0 && (
+          <span
+            className={"absolute inset-0 rounded-full " + (look.flicker ? "rf-flicker" : "rf-pulse")}
+            style={{
+              boxShadow: `0 0 ${(compact ? 8 : 18) * k}px ${(compact ? 1 : 2.5) * k}px rgba(${c},0.8), 0 0 ${(compact ? 18 : 44) * k}px rgba(${c},0.35)`,
+            }}
+          />
+        )}
+
+        {/* Denyut kegelapan yang melebar (rank atas) */}
+        {look.void && (
+          <>
+            <span className="rf-void" />
+            <span className="rf-void" style={{ animationDelay: "1.8s" }} />
+          </>
+        )}
+      </div>
+
+      {/* Cincin tipis */}
+      <span
+        aria-hidden
+        className={"pointer-events-none absolute inset-0 rounded-full " + (tierIndex > 0 ? "rf-a-spin" : "")}
+        style={{ background: look.ring, animationDuration: `${Math.max(4, 12 - tierIndex)}s` }}
+      />
+
+      <div
+        className="absolute overflow-hidden rounded-full"
+        style={{ inset: thickness, background: innerBackground }}
+      >
+        {children}
+      </div>
+
+      {/* Bara merah naik, hanya di tampilan penuh (profil) */}
+      {!compact &&
+        Array.from({ length: look.embers }, (_, index) => (
+          <span
+            key={index}
+            aria-hidden
+            className="rf-ember"
+            style={{
+              left: `${EMBER_POSITIONS[index % EMBER_POSITIONS.length]}%`,
+              top: "62%",
+              animationDelay: `${index * 0.5}s`,
+              animationDuration: `${3 + (index % 3) * 0.5}s`,
+            }}
+          />
+        ))}
+
+      {look.crown && <Crown kind={look.crown} />}
+
+      {tierIndex > 0 && <span key={tierIndex} aria-hidden className="rf-burst" />}
+
+      {overlay}
+    </div>
   );
 }
 
@@ -527,17 +752,28 @@ export default function RankFrame({
     if (IS_DEV) registerPreviewHelper();
   }, []);
 
-  const storedSide = useRankSide();
-  const dark = (side ?? storedSide) === "dark";
-
   const tierIndex = getRankTier(IS_DEV && preview !== null ? preview : level);
-  const tier = (dark ? DARK_TIERS : TIERS)[tierIndex];
+  const tier = TIERS[tierIndex];
 
   const styleOverride = useSyncExternalStore(subscribePreview, getStyleOverride, getServerStyle);
-  // Sisi gelap otomatis memakai tampilan aura, kecuali ada pilihan lain.
   const activeVariant: RankFrameVariant =
-    IS_DEV && styleOverride ? styleOverride : variant ?? (dark ? "aura" : DEFAULT_VARIANT);
-  const aura = (dark ? DARK_AURAS : AURAS)[tierIndex] ?? null;
+    IS_DEV && styleOverride ? styleOverride : variant ?? DEFAULT_VARIANT;
+  const storedSide = useRankSide();
+  if ((side ?? storedSide) === "dark") {
+    return (
+      <DarkFrame
+        tierIndex={tierIndex}
+        className={className}
+        compact={compact}
+        innerBackground={innerBackground}
+        overlay={overlay}
+      >
+        {children}
+      </DarkFrame>
+    );
+  }
+
+  const aura = AURAS[tierIndex] ?? null;
   const isAura = activeVariant === "aura" && aura !== null;
 
   const baseThickness = compact ? tier.thickness[0] : tier.thickness[1];
@@ -575,18 +811,6 @@ export default function RankFrame({
         aria-hidden
         className={"pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}
       >
-        {dark && tierIndex > 0 && (
-          <span
-            className="absolute rounded-full"
-            style={{
-              inset: compact ? "-26%" : "-32%",
-              background:
-                "radial-gradient(circle closest-side, rgba(0,0,0,0.8) 42%, rgba(0,0,0,0) 100%)",
-              filter: `blur(${compact ? 4 : 9}px)`,
-            }}
-          />
-        )}
-
         {isAura && aura && <AuraLayers aura={aura} compact={compact} />}
 
         {tier.rays > 0 && (
@@ -607,9 +831,7 @@ export default function RankFrame({
             className="rf-a-spin rf-a-rev absolute rounded-full"
             style={{
               inset: `${-rayInset * 100}%`,
-              background: dark
-                ? "repeating-conic-gradient(from 6deg, rgba(255,120,140,0.5) 0deg 1.5deg, transparent 1.5deg 9deg)"
-                : "repeating-conic-gradient(from 6deg, rgba(255,255,255,0.6) 0deg 1.5deg, transparent 1.5deg 9deg)",
+              background: "repeating-conic-gradient(from 6deg, rgba(255,255,255,0.6) 0deg 1.5deg, transparent 1.5deg 9deg)",
               WebkitMaskImage: rayMask,
               maskImage: rayMask,
               animationDuration: "52s",
@@ -631,7 +853,7 @@ export default function RankFrame({
               className="rf-a-spin rf-a-rev absolute rounded-full"
               style={{
                 inset: compact ? "-8%" : "-13%",
-                border: `${compact ? 1 : 1.5}px dotted ${dark ? "rgba(255,140,160,0.7)" : "rgba(255,255,255,0.7)"}`,
+                border: `${compact ? 1 : 1.5}px dotted rgba(255,255,255,0.7)`,
                 animationDuration: "30s",
               }}
             />
@@ -731,7 +953,6 @@ export default function RankFrame({
               left: `${50 + 50 * Math.cos(radians)}%`,
               top: `${50 - 50 * Math.sin(radians)}%`,
               animationDelay: `${index * 0.6}s`,
-              ...(dark ? { background: "#ffc2cb" } : {}),
             }}
           />
         );
@@ -768,11 +989,11 @@ export function useRankStyle(level: number) {
   const preview = useSyncExternalStore(subscribePreview, getPreview, getServerPreview);
   const side = useRankSide();
   const tierIndex = getRankTier(IS_DEV && preview !== null ? preview : level);
-  const tiers = side === "dark" ? DARK_TIERS : TIERS;
+  const color = side === "dark" ? DARK_LOOKS[tierIndex].color : TIERS[tierIndex].color;
   return {
     tierIndex,
     side,
-    color: tiers[tierIndex].color,
+    color,
     name: RANKS[tierIndex]?.name ?? "",
     kanji: RANKS[tierIndex]?.kanji ?? "",
   };
