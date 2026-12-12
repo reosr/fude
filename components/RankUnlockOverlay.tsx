@@ -220,7 +220,7 @@ export default function RankUnlockOverlay() {
           <div className="ru-core-flash absolute left-1/2 top-1/2 h-36 w-36 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.95)_0%,rgba(255,221,153,0.58)_25%,rgba(176,139,255,0.2)_58%,transparent_75%)] blur-xl" />
 
           <div className="ru-frame-reveal relative z-10 h-40 w-40 sm:h-48 sm:w-48">
-            <RankFrame level={active.level} variant="aura" side={side} className="h-full w-full">
+            <RankFrame level={active.level} tier={active.tier} variant="aura" side={side} className="h-full w-full">
               <div className="relative h-full w-full overflow-hidden rounded-full bg-[#171718]">
                 {profile.photoDataUrl ? (
                   <div className="absolute inset-0" style={portraitStyle} />
