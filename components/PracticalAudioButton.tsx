@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Play, Square, Volume2 } from "lucide-react";
+import AudioButton from "@/components/AudioButton";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 
 interface Props {
@@ -151,12 +151,12 @@ export default function PracticalAudioButton({ src, sources, label, fallbackText
 
   return (
     <div className="flex shrink-0 flex-col items-end gap-1">
-      <button type="button" onClick={handlePlayback} aria-label={isPlaying ? "Hentikan audio" : label} title={isPlaying ? "Hentikan audio" : label}
-        className="inline-flex min-h-9 items-center justify-center gap-1.5 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-2.5 py-2 text-[10px] font-bold text-[#D9B66D] transition-colors hover:border-[#B8860B]/60 hover:bg-[#B8860B]/20">
-        {isPlaying ? <Square size={12} fill="currentColor" /> : <Volume2 size={13} />}
-        <span>{isPlaying ? "Hentikan" : label}</span>
-        {!isPlaying && <Play size={10} fill="currentColor" />}
-      </button>
+      <AudioButton
+        onClick={handlePlayback}
+        playing={isPlaying}
+        ariaLabel={isPlaying ? "Hentikan audio" : label}
+        variant="icon"
+      />
       {audioError && <span role="status" className="text-right text-[9px] text-[#E7A1A1]">Audio belum tersedia.</span>}
     </div>
   );
