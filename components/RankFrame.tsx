@@ -74,6 +74,12 @@ const TIERS: Tier[] = [
   { ring: "conic-gradient(#fff3b0,#f4b73a,#a8710f,#ffe08a,#fff3b0)", color: "255,205,90", glow: 1.6, pulse: true, prism: false, spin: 4.5, glint: 2.4, ripples: 2, rays: 0.5, outerRing: true, orbits: [{ count: 3, seconds: 4.5 }, { count: 3, seconds: 8, reverse: true }], rise: 5, sparkles: [30, 150, 270], crown: "gold", thickness: [3.5, 6] },
   // 7 Tenkaichi: putih-emas kerajaan + ruby, sinar ganda, lingkaran sihir, mahkota berpermata
   { ring: "conic-gradient(#ffffff,#ffe28a,#f4b73a,#ff4d5a,#ffe28a,#ffffff)", color: "255,232,160", glow: 2.4, pulse: true, prism: false, spin: 3.5, glint: 1.8, ripples: 2, rays: 0.7, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 5, seconds: 4 }, { count: 4, seconds: 7, reverse: true }], rise: 9, sparkles: [20, 80, 140, 200, 260, 320], crown: "royal", thickness: [3.5, 7] },
+  // 8 Hao: aurora perak-ungu-merah muda, tiga lapis orbit
+  { ring: "conic-gradient(#ffffff,#a8f0ff,#b69cff,#ffb3e6,#ffffff)", color: "200,215,255", glow: 2.6, pulse: true, prism: false, spin: 3.2, glint: 1.6, ripples: 2, rays: 0.75, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 6, seconds: 3.8 }, { count: 5, seconds: 6.5, reverse: true }, { count: 4, seconds: 10 }], rise: 11, sparkles: [15, 60, 105, 150, 195, 240, 285, 330], crown: "royal", thickness: [4, 7.5] },
+  // 9 Ryujin: giok dan emas, sinar ganda, tiga lapis orbit
+  { ring: "conic-gradient(#fff7c2,#3df2b0,#0fa37f,#f4c86a,#7dffd9,#fff7c2)", color: "100,255,205", glow: 2.8, pulse: true, prism: false, spin: 3, glint: 1.5, ripples: 2, rays: 0.8, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 6, seconds: 3.6 }, { count: 5, seconds: 6, reverse: true }, { count: 5, seconds: 9.5 }], rise: 12, sparkles: [10, 46, 82, 118, 154, 190, 226, 262, 298, 334], crown: "royal", thickness: [4, 8] },
+  // 10 Mugen: pelangi berganti warna pelan, empat lapis orbit, paling padat
+  { ring: "conic-gradient(#ffffff,#ffd36a,#ff6ad5,#6ad7ff,#9cff9c,#ffffff)", color: "255,200,120", glow: 3.2, pulse: true, prism: true, spin: 2.6, glint: 1.4, ripples: 2, rays: 0.9, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 7, seconds: 3.4 }, { count: 6, seconds: 5.8, reverse: true }, { count: 5, seconds: 8.5 }, { count: 4, seconds: 12, reverse: true }], rise: 14, sparkles: [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330], crown: "royal", thickness: [4.5, 8.5] },
 ];
 
 /** Indeks tingkat tampilan (0 = paling sederhana) untuk sebuah level. */
@@ -82,6 +88,9 @@ export function getRankTier(level: number): number {
   const index = RANKS.findIndex((item) => item.name === rank.name);
   return Math.min(Math.max(index, 0), TIERS.length - 1);
 }
+
+/** Jumlah tingkat tampilan yang sudah dirancang. Rank di atasnya memakai gaya tertinggi. */
+export const RANK_TIER_COUNT = TIERS.length;
 
 // ---------------------------------------------------------------------------
 // Varian "aura": cincin tipis + energi berpendar yang menyelimuti foto.
@@ -111,6 +120,9 @@ const AURAS: (Aura | null)[] = [
   { colors: ["50,230,160", "180,255,220", "255,215,110"], strength: 1, wisps: 7, flicker: false, swirl: 8 }, // Daimyo: zamrud
   { colors: ["255,205,80", "255,240,170", "255,150,40"], strength: 1.1, wisps: 9, flicker: true, swirl: 7 }, // Shogun: cahaya emas
   { colors: ["255,236,170", "255,255,255", "255,90,100"], strength: 1.2, wisps: 10, flicker: true, swirl: 6 }, // Tenkaichi: putih-emas dan ruby
+  { colors: ["190,215,255", "235,225,255", "255,170,230"], strength: 1.3, wisps: 10, flicker: true, swirl: 5.5 }, // Hao: aurora
+  { colors: ["80,255,190", "200,255,230", "255,225,120"], strength: 1.4, wisps: 10, flicker: true, swirl: 5 }, // Ryujin: giok
+  { colors: ["255,255,255", "255,214,120", "255,120,220"], strength: 1.5, wisps: 10, flicker: true, swirl: 4.5 }, // Mugen: cahaya tak berbatas
 ];
 
 // Posisi awal lidah energi: [x %, bawah %] terhadap bingkai. Sebagian keluar dari sisi, sebagian dari atas.
@@ -296,6 +308,9 @@ const RANK_FRAME_CSS = `
   animation: rf-void 3.6s ease-out infinite;
 }
 .rf-layer { will-change: transform; }
+/* Bingkai "diam": semua gerakan dijeda (dipakai di daftar pilihan supaya ringan). */
+.rf-still, .rf-still * { animation-play-state: paused !important; }
+.rf-still .rf-burst { display: none; }
 .rf-ember {
   position: absolute; border-radius: 9999px; pointer-events: none;
   width: 6px; height: 6px;
@@ -422,6 +437,47 @@ function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
 // yang memudar di tepi dan di puncak. Yang bergerak hanya transform (ringan).
 // Warna rank tetap (tidak mengikuti tema).
 // ---------------------------------------------------------------------------
+/**
+ * Jumlah bintang untuk pemain yang sudah melewati level rank tertinggi: satu bintang tiap 5 level,
+ * maksimal 12. Dengan begini bingkai tetap "tumbuh" walau levelnya terus naik.
+ */
+export function getBeyondStars(level: number): number {
+  const last = RANKS[RANKS.length - 1];
+  if (!last || level < last.from) return 0;
+  return Math.min(12, Math.floor((level - last.from) / 5));
+}
+
+// Sudut (derajat) bintang di lengkung bawah, melebar ke kiri-kanan dan menghindari chip di tengah bawah.
+const STAR_ANGLES = [240, 300, 225, 315, 210, 330, 195, 345, 180, 360, 165, 375];
+
+function BeyondStars({ count, compact }: { count: number; compact: boolean }) {
+  if (count <= 0) return null;
+  const size = compact ? "5px" : "9px";
+
+  return (
+    <>
+      {STAR_ANGLES.slice(0, Math.min(count, STAR_ANGLES.length)).map((angle, index) => {
+        const radians = (angle * Math.PI) / 180;
+        return (
+          <span
+            key={angle}
+            aria-hidden
+            className="rf-spark"
+            style={
+              {
+                left: `${50 + 54 * Math.cos(radians)}%`,
+                top: `${50 - 54 * Math.sin(radians)}%`,
+                "--rf-spark": size,
+                animationDelay: `${index * 0.35}s`,
+              } as CSSProperties
+            }
+          />
+        );
+      })}
+    </>
+  );
+}
+
 type Tone = "c" | "a" | "h" | "k";
 
 type AuraLayer = {
@@ -482,10 +538,10 @@ type DarkLook = {
   sigil: { n: number; k: number } | null;
   /** Jumlah aksara kanji yang berputar di pita lingkaran sihir (hanya tampilan penuh). */
   glyphs: number;
-  /** Tanduk di kiri-kanan atas bingkai: 0 = tanpa, 1-3 = makin besar (hanya tampilan penuh). */
-  horns: 0 | 1 | 2 | 3;
-  /** Sayap bayangan: 0 = tanpa, 1 = kecil, 2 = besar (hanya tampilan penuh). */
-  wings: 0 | 1 | 2;
+  /** Tanduk di kiri-kanan atas bingkai: 0 = tanpa, 1-4 = makin besar (hanya tampilan penuh). */
+  horns: 0 | 1 | 2 | 3 | 4;
+  /** Sayap bayangan: 0 = tanpa, 1 = kecil, 2 = besar, 3 = dua pasang (hanya tampilan penuh). */
+  wings: 0 | 1 | 2 | 3;
   /** Seluruh dekorasi dan cincin berganti warna pelan (pelangi). */
   prism: boolean;
   crown: "dark" | null;
@@ -522,6 +578,12 @@ const DARK_LOOKS: DarkLook[] = [
   { color: "255,178,28", accent: "255,62,32", hot: "255,246,200", thickness: [4, 7], glow: 1.35, layers: [L("c", "column", 0.036, 0.007, 17, 6, 1), L("c", "wide", 0.022, 0.009, 18, 10, 0.55), L("a", "tight", 0.055, 0.005, 20, 4.6, 0.8), L("k", "column", 0.032, 0.008, 19, 6.5, 0.7), L("h", "tight", 0.085, 0.004, 21, 3.4, 0.55)], streaks: 12, embers: 8, reach: 1.35, bolts: 4, corona: 1.35, glint: 3, orbs: 5, rings: 1, ticks: true, pulse: true, flicker: true, shards: 6, arcs: 6, sigil: { n: 7, k: 3 }, glyphs: 10, horns: 2, wings: 1, prism: false, crown: "dark" },
   // 7 Tenkaichi (lv 36): void prismatik (warna berganti pelan), oktagram ganda, tanduk besar, sayap penuh
   { color: "255,64,150", accent: "132,92,255", hot: "255,246,255", thickness: [4.5, 8], glow: 1.55, layers: [L("c", "column", 0.038, 0.007, 22, 5.5, 1), L("a", "wide", 0.024, 0.009, 23, 9, 0.7), L("a", "tight", 0.06, 0.004, 25, 4.2, 0.85), L("k", "column", 0.033, 0.008, 24, 6, 0.75), L("k", "wide", 0.025, 0.009, 27, 8.5, 0.5), L("h", "tight", 0.09, 0.004, 26, 3, 0.65)], streaks: 16, embers: 10, reach: 1.5, bolts: 6, corona: 1.7, glint: 2.6, orbs: 6, rings: 2, ticks: true, pulse: true, flicker: true, shards: 8, arcs: 9, sigil: { n: 8, k: 3 }, glyphs: 12, horns: 3, wings: 2, prism: true, crown: "dark" },
+  // 8 Hao (lv 45): api neraka jingga-merah, nonagram, sayap dua pasang, tanduk besar
+  { color: "255,106,20", accent: "255,38,24", hot: "255,236,176", thickness: [5, 8.5], glow: 1.65, layers: [L("c", "column", 0.038, 0.007, 28, 5.2, 1), L("a", "wide", 0.024, 0.009, 29, 8.5, 0.75), L("a", "tight", 0.06, 0.004, 30, 4, 0.9), L("k", "column", 0.033, 0.008, 31, 5.6, 0.78), L("k", "wide", 0.025, 0.009, 32, 8, 0.55), L("h", "tight", 0.09, 0.004, 33, 2.8, 0.7), L("h", "column", 0.07, 0.005, 34, 3.6, 0.4)], streaks: 18, embers: 12, reach: 1.6, bolts: 6, corona: 1.9, glint: 2.4, orbs: 7, rings: 2, ticks: true, pulse: true, flicker: true, shards: 10, arcs: 11, sigil: { n: 9, k: 4 }, glyphs: 14, horns: 3, wings: 3, prism: false, crown: "dark" },
+  // 9 Ryujin (lv 55): teal beracun berujung hijau, dekagram, tanduk terbesar
+  { color: "20,228,208", accent: "140,255,110", hot: "230,255,250", thickness: [5.5, 9], glow: 1.75, layers: [L("c", "column", 0.038, 0.007, 35, 5, 1), L("a", "wide", 0.024, 0.009, 36, 8, 0.78), L("a", "tight", 0.06, 0.004, 37, 3.8, 0.92), L("k", "column", 0.033, 0.008, 38, 5.4, 0.8), L("k", "wide", 0.025, 0.009, 39, 7.6, 0.58), L("h", "tight", 0.09, 0.004, 40, 2.6, 0.72), L("h", "column", 0.07, 0.005, 41, 3.4, 0.45)], streaks: 20, embers: 13, reach: 1.7, bolts: 6, corona: 2.1, glint: 2.2, orbs: 8, rings: 2, ticks: true, pulse: true, flicker: true, shards: 12, arcs: 13, sigil: { n: 10, k: 3 }, glyphs: 16, horns: 4, wings: 3, prism: false, crown: "dark" },
+  // 10 Mugen (lv 66): paling padat, warna berganti pelan, oktagram ganda 12 titik
+  { color: "255,70,110", accent: "120,120,255", hot: "255,255,255", thickness: [6, 9.5], glow: 1.9, layers: [L("c", "column", 0.04, 0.007, 42, 4.8, 1), L("a", "wide", 0.026, 0.009, 43, 7.5, 0.8), L("a", "tight", 0.062, 0.004, 44, 3.6, 0.95), L("a", "column", 0.05, 0.006, 45, 4.4, 0.6), L("k", "column", 0.034, 0.008, 46, 5.2, 0.82), L("k", "wide", 0.026, 0.009, 47, 7.2, 0.6), L("h", "tight", 0.092, 0.004, 48, 2.4, 0.78), L("h", "column", 0.072, 0.005, 49, 3.2, 0.5)], streaks: 24, embers: 16, reach: 1.85, bolts: 6, corona: 2.4, glint: 2, orbs: 9, rings: 2, ticks: true, pulse: true, flicker: true, shards: 14, arcs: 16, sigil: { n: 12, k: 5 }, glyphs: 18, horns: 4, wings: 3, prism: true, crown: "dark" },
 ];
 
 const BOLT_PATH = "M14 0 L3 34 L11 34 L7 60 L21 22 L13 22 Z";
@@ -529,7 +591,7 @@ const BOLT_PATH = "M14 0 L3 34 L11 34 L7 60 L21 22 L13 22 Z";
 const BOLT_SPOTS: [number, number, number][] = [[-4, 14, -18], [94, 26, 16], [46, -26, 4], [-14, 52, -34], [100, 54, 30], [22, -22, -12]];
 
 // Aksara kanji di pita lingkaran sihir: dipakai berurutan, makin tinggi rank makin banyak.
-const GLYPHS = "闇影魔滅獄覇王天鬼冥龍神";
+const GLYPHS = "闇影魔滅獄覇王天鬼冥龍神無限終極黒夜";
 
 const gcd = (x: number, y: number): number => (y === 0 ? x : gcd(y, x % y));
 
@@ -551,12 +613,27 @@ function starPath(n: number, k: number, r: number) {
 
 // Ujung bulu sayap kiri pada kotak 100x80; pangkal sayap di (100,46).
 const WING_TIPS: [number, number][] = [[2, 8], [3, 24], [8, 40], [15, 55], [26, 68]];
-const HORN_SCALE = [0, 0.8, 1, 1.25];
+const HORN_SCALE = [0, 0.8, 1, 1.25, 1.5];
 
-// Sayap bayangan di kiri-kanan foto: bulu hitam bertepi cahaya, mengepak pelan.
-function ShadowWings({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 }) {
-  const tips = level === 2 ? WING_TIPS : WING_TIPS.slice(1, 5);
-  const width = level === 2 ? 46 : 38;
+// Satu pasang sayap (kiri dan kanan): bulu hitam bertepi cahaya, mengepak pelan. tilt memiringkan
+// sayap ke atas (positif) atau ke bawah (negatif) dengan pangkal sayap sebagai poros.
+function WingPair({
+  c,
+  a,
+  hot,
+  tips,
+  width,
+  top,
+  tilt,
+}: {
+  c: string;
+  a: string;
+  hot: string;
+  tips: [number, number][];
+  width: number;
+  top: string;
+  tilt: number;
+}) {
   const height = width * 0.8;
   const blade = ([tx, ty]: [number, number]) => {
     const mx = (100 + tx) / 2;
@@ -573,45 +650,65 @@ function ShadowWings({ c, a, hot, level }: { c: string; a: string; hot: string; 
           className="absolute"
           style={{
             ...(mirror ? { right: `${-(width - 10)}%` } : { left: `${-(width - 10)}%` }),
-            top: "6%",
+            top,
             width: `${width}%`,
             height: `${height}%`,
             transform: mirror ? "scaleX(-1)" : undefined,
           }}
         >
-          <svg
-            viewBox="0 0 100 80"
-            className="rf-d-wing absolute inset-0 h-full w-full overflow-visible"
-            style={{ transformOrigin: "100% 57%", filter: `drop-shadow(0 0 5px rgba(${c},0.75))` }}
-          >
-            <path
-              d={tips.map(blade).join(" ")}
-              fill="#08080c"
-              fillOpacity="0.93"
-              stroke={`rgba(${a},0.85)`}
-              strokeWidth="0.9"
-              strokeLinejoin="round"
-            />
-            {tips.map(([tx, ty], i) => (
-              <path key={i} d={`M100 48 L ${tx + 7} ${ty}`} stroke={`rgba(${c},0.55)`} strokeWidth="0.6" strokeLinecap="round" />
-            ))}
-            <path
-              d={`M100 46 Q 68 ${edge[1] + 2} ${edge[0] + 18} ${edge[1] + 2}`}
-              fill="none"
-              stroke={`rgb(${hot})`}
-              strokeOpacity="0.85"
-              strokeWidth="1.1"
-              strokeLinecap="round"
-            />
-          </svg>
+          <span className="absolute inset-0" style={{ transformOrigin: "100% 57%", transform: `rotate(${tilt}deg)` }}>
+            <svg
+              viewBox="0 0 100 80"
+              className="rf-d-wing absolute inset-0 h-full w-full overflow-visible"
+              style={{ transformOrigin: "100% 57%", filter: `drop-shadow(0 0 5px rgba(${c},0.75))` }}
+            >
+              <path
+                d={tips.map(blade).join(" ")}
+                fill="#08080c"
+                fillOpacity="0.93"
+                stroke={`rgba(${a},0.85)`}
+                strokeWidth="0.9"
+                strokeLinejoin="round"
+              />
+              {tips.map(([tx, ty], i) => (
+                <path key={i} d={`M100 48 L ${tx + 7} ${ty}`} stroke={`rgba(${c},0.55)`} strokeWidth="0.6" strokeLinecap="round" />
+              ))}
+              <path
+                d={`M100 46 Q 68 ${edge[1] + 2} ${edge[0] + 18} ${edge[1] + 2}`}
+                fill="none"
+                stroke={`rgb(${hot})`}
+                strokeOpacity="0.85"
+                strokeWidth="1.1"
+                strokeLinecap="round"
+              />
+            </svg>
+          </span>
         </span>
       ))}
     </>
   );
 }
 
+// Sayap bayangan. Level 1 kecil, level 2 besar, level 3 menambah sepasang sayap bawah yang lebih kecil.
+function ShadowWings({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 }) {
+  return (
+    <>
+      {level === 3 && <WingPair c={c} a={a} hot={hot} tips={WING_TIPS.slice(1, 4)} width={34} top="30%" tilt={-28} />}
+      <WingPair
+        c={c}
+        a={a}
+        hot={hot}
+        tips={level === 1 ? WING_TIPS.slice(1, 5) : WING_TIPS}
+        width={level === 1 ? 38 : 46}
+        top="6%"
+        tilt={0}
+      />
+    </>
+  );
+}
+
 // Sepasang tanduk melengkung di sisi atas bingkai; pangkalnya terselip di balik cincin.
-function ShadowHorns({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 }) {
+function ShadowHorns({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4 }) {
   const scale = HORN_SCALE[level];
   const w = 20 * scale;
   const h = 28 * scale;
@@ -752,6 +849,8 @@ function DarkFrame({
   compact,
   innerBackground,
   overlay,
+  stars,
+  still,
   children,
 }: {
   tierIndex: number;
@@ -759,6 +858,8 @@ function DarkFrame({
   compact: boolean;
   innerBackground: string;
   overlay?: ReactNode;
+  stars: number;
+  still: boolean;
   children: ReactNode;
 }) {
   const look = DARK_LOOKS[tierIndex];
@@ -798,7 +899,7 @@ function DarkFrame({
 
   return (
     <div
-      className={"relative " + className}
+      className={"relative " + className + (still ? " rf-still" : "")}
       style={rootStyle}
       data-rank-tier={tierIndex}
       data-rank-side="dark"
@@ -919,7 +1020,7 @@ function DarkFrame({
         )}
 
         {/* Sayap bayangan (rank atas) */}
-        {!compact && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2} />}
+        {!compact && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3} />}
 
         {/* Lapisan aura yang bergulir naik */}
         {layers.map(({ layer, image }, i) => {
@@ -964,7 +1065,7 @@ function DarkFrame({
         })}
 
         {/* Tanduk (rank atas) */}
-        {!compact && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3} />}
+        {!compact && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} />}
 
         {/* Garis cahaya tipis dan bara yang terbang naik */}
         {particles.map((p, i) => (
@@ -1218,6 +1319,8 @@ function DarkFrame({
 
       {look.crown && <Crown kind={look.crown} />}
 
+      <BeyondStars count={stars} compact={compact} />
+
       {tierIndex > 0 && <span key={tierIndex} aria-hidden className="rf-burst" />}
 
       {overlay}
@@ -1284,6 +1387,94 @@ export function useRankSide(): RankSide {
   return useSyncExternalStore(subscribeSide, readSide, getServerSide);
 }
 
+// ---------------------------------------------------------------------------
+// Pilihan aura dan gaya, disimpan di browser seperti pilihan sisi.
+//   "auto"  = ikut rank tertinggi yang sudah terbuka
+//   angka   = tingkat yang dipasang (tidak pernah melebihi rank yang sudah terbuka)
+// Gaya ("ring" / "aura") hanya berlaku di sisi cahaya; sisi gelap hanya punya satu gaya.
+// ---------------------------------------------------------------------------
+export type RankTierChoice = "auto" | number;
+
+const TIER_KEY = "fude-rank-tier";
+const TIER_EVENT = "fude-rank-tier-change";
+const VARIANT_KEY = "fude-rank-variant";
+const VARIANT_EVENT = "fude-rank-variant-change";
+
+function readTierChoice(): RankTierChoice {
+  try {
+    const raw = window.localStorage.getItem(TIER_KEY);
+    if (raw === null || raw === "auto") return "auto";
+    const value = Number(raw);
+    return Number.isInteger(value) && value >= 0 ? value : "auto";
+  } catch {
+    return "auto";
+  }
+}
+
+export function setRankTierChoice(choice: RankTierChoice) {
+  try {
+    if (choice === "auto") window.localStorage.removeItem(TIER_KEY);
+    else window.localStorage.setItem(TIER_KEY, String(Math.max(0, Math.floor(choice))));
+  } catch {
+    // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
+  }
+  window.dispatchEvent(new Event(TIER_EVENT));
+}
+
+function subscribeTier(onChange: () => void) {
+  window.addEventListener(TIER_EVENT, onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener(TIER_EVENT, onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
+
+const getServerTier = (): RankTierChoice => "auto";
+
+export function useRankTierChoice(): RankTierChoice {
+  return useSyncExternalStore(subscribeTier, readTierChoice, getServerTier);
+}
+
+function readVariant(): RankFrameVariant {
+  try {
+    const raw = window.localStorage.getItem(VARIANT_KEY);
+    return raw === "ring" || raw === "aura" ? raw : DEFAULT_VARIANT;
+  } catch {
+    return DEFAULT_VARIANT;
+  }
+}
+
+export function setRankVariant(variant: RankFrameVariant) {
+  try {
+    window.localStorage.setItem(VARIANT_KEY, variant);
+  } catch {
+    // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
+  }
+  window.dispatchEvent(new Event(VARIANT_EVENT));
+}
+
+function subscribeVariant(onChange: () => void) {
+  window.addEventListener(VARIANT_EVENT, onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener(VARIANT_EVENT, onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
+
+const getServerVariant = (): RankFrameVariant => DEFAULT_VARIANT;
+
+export function useRankVariant(): RankFrameVariant {
+  return useSyncExternalStore(subscribeVariant, readVariant, getServerVariant);
+}
+
+/** Tingkat yang benar-benar dipakai: pilihan pemain, tapi tidak pernah di atas rank yang sudah terbuka. */
+function resolveTier(level: number, choice: RankTierChoice): number {
+  const actual = getRankTier(level);
+  return choice === "auto" ? actual : Math.min(choice, actual);
+}
+
 function subscribePreview(onChange: () => void) {
   window.addEventListener(PREVIEW_EVENT, onChange);
   return () => window.removeEventListener(PREVIEW_EVENT, onChange);
@@ -1328,7 +1519,7 @@ function registerPreviewHelper() {
   };
 
   console.info(
-    "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36). " +
+    "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36), (45), (55), (66). " +
       "fudeRankPreview() untuk reset. Ganti gaya: fudeRankStyle('aura') atau fudeRankStyle('ring'), " +
       "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark') atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
   );
@@ -1345,6 +1536,10 @@ type RankFrameProps = {
   variant?: RankFrameVariant;
   /** Paksa sisi tertentu. Bawaan: pilihan pemain (useRankSide). */
   side?: RankSide;
+  /** Paksa tingkat tertentu (indeks rank), mengabaikan level dan pilihan pemain. Untuk pratinjau di pemilih. */
+  tier?: number;
+  /** Jeda semua gerakan (untuk daftar pilihan). */
+  still?: boolean;
   /** Warna latar di dalam bingkai agar putaran cincin tidak tembus ke avatar. */
   innerBackground?: string;
   /** Elemen di atas bingkai yang tidak ikut terpotong (mis. chip level). */
@@ -1361,6 +1556,8 @@ export default function RankFrame({
   compact = false,
   variant,
   side,
+  tier: forcedTier,
+  still = false,
   innerBackground = "var(--fude-surface-nav, #151719)",
   overlay,
   children,
@@ -1371,12 +1568,21 @@ export default function RankFrame({
     if (IS_DEV) registerPreviewHelper();
   }, []);
 
-  const tierIndex = getRankTier(IS_DEV && preview !== null ? preview : level);
+  const effectiveLevel = IS_DEV && preview !== null ? preview : level;
+  const tierChoice = useRankTierChoice();
+  const actualTier = getRankTier(effectiveLevel);
+  const tierIndex =
+    forcedTier !== undefined
+      ? Math.min(Math.max(Math.floor(forcedTier), 0), TIERS.length - 1)
+      : resolveTier(effectiveLevel, tierChoice);
   const tier = TIERS[tierIndex];
+  // Bintang hanya tampil bila aura yang dipasang adalah rank tertinggi miliknya.
+  const stars = forcedTier === undefined && tierIndex === actualTier ? getBeyondStars(effectiveLevel) : 0;
 
   const styleOverride = useSyncExternalStore(subscribePreview, getStyleOverride, getServerStyle);
+  const storedVariant = useRankVariant();
   const activeVariant: RankFrameVariant =
-    IS_DEV && styleOverride ? styleOverride : variant ?? DEFAULT_VARIANT;
+    IS_DEV && styleOverride ? styleOverride : variant ?? storedVariant;
   const storedSide = useRankSide();
   if ((side ?? storedSide) === "dark") {
     return (
@@ -1386,6 +1592,8 @@ export default function RankFrame({
         compact={compact}
         innerBackground={innerBackground}
         overlay={overlay}
+        stars={stars}
+        still={still}
       >
         {children}
       </DarkFrame>
@@ -1422,7 +1630,7 @@ export default function RankFrame({
   } as CSSProperties;
 
   return (
-    <div className={"relative " + className} style={rootStyle} data-rank-tier={tierIndex}>
+    <div className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex}>
       <style>{RANK_FRAME_CSS}</style>
 
       {/* Dekorasi di belakang avatar (ikut berganti warna di Tenkaichi) */}
@@ -1595,6 +1803,8 @@ export default function RankFrame({
 
       {tier.crown && <Crown kind={tier.crown} />}
 
+      <BeyondStars count={stars} compact={compact} />
+
       {/* Ledakan cahaya saat rank berubah (dan sekali saat pertama tampil) */}
       {tierIndex > 0 && <span key={tierIndex} aria-hidden className="rf-burst" />}
 
@@ -1607,7 +1817,8 @@ export default function RankFrame({
 export function useRankStyle(level: number) {
   const preview = useSyncExternalStore(subscribePreview, getPreview, getServerPreview);
   const side = useRankSide();
-  const tierIndex = getRankTier(IS_DEV && preview !== null ? preview : level);
+  const tierChoice = useRankTierChoice();
+  const tierIndex = resolveTier(IS_DEV && preview !== null ? preview : level, tierChoice);
   const color = side === "dark" ? DARK_LOOKS[tierIndex].color : TIERS[tierIndex].color;
   return {
     tierIndex,
