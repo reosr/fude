@@ -22,6 +22,18 @@ export interface JLPTQuestionData {
 }
 
 export type JLPTSections = Partial<Record<JLPTSectionId, JLPTQuestionData[]>>;
+export type JLPTSectionCounts = Partial<Record<JLPTSectionId, number>>;
+
+export interface JLPTSetSummary {
+  id: string;
+  title: string;
+  sectionCounts: JLPTSectionCounts;
+}
+
+export interface JLPTLevelIndex {
+  level: string;
+  sets: JLPTSetSummary[];
+}
 
 export interface JLPTSetData {
   id: string;
@@ -39,4 +51,5 @@ export interface SavedJLPTResult {
   answers?: Partial<Record<JLPTSectionId, Record<number, number>>>;
   isFinished?: boolean;
   completedOnce?: boolean;
+  scorePercent?: number;
 }

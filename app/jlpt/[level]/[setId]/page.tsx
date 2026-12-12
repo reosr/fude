@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import JLPTQuiz from "../../../../components/JLPTQuiz";
-import type { JLPTLevelData, JLPTSetData } from "../../../../data/jlpt-types";
+import jlptIndex from "../../../../data/jlpt-index.json";
+import type { JLPTLevelIndex, JLPTSetData } from "../../../../data/jlpt-types";
 
 export default function JLPTTestPage() {
   const params = useParams();
@@ -27,28 +28,52 @@ export default function JLPTTestPage() {
       setLevelSetIds([]);
 
       try {
-        const jlptModule = await import("../../../../data/jlpt.json");
-        const allJlptData = jlptModule.default as JLPTLevelData[];
+        const normalizedLevel = String(level).toUpperCase();
+        const levelData = (jlptIndex as JLPTLevelIndex[]).find(
+          (item) => String(item.level).toUpperCase() === normalizedLevel
+        );
+        const isKnownSet = levelData?.sets.some((set) => set.id === setId);
 
-        const levelData = allJlptData.find(
-          (j) =>
-            String(j.level).toUpperCase() ===
-            String(level).toUpperCase()
+        if (!levelData || !isKnownSet) {
+          if (active) setTestSet(null);
+          return;
+        }
+
+        const response = await fetch(
+          `/api/jlpt/${encodeURIComponent(normalizedLevel)}/${encodeURIComponent(setId)}`,
+          {
+            method: "GET",
+            headers: { Accept: "application/json" },
+            cache: "force-cache",
+          }
         );
 
-        const selectedSet = levelData?.sets?.find(
-          (s) => s.id === setId
-        );
+        if (response.status === 404) {
+          if (active) setTestSet(null);
+          return;
+        }
+
+        if (!response.ok) {
+          throw new Error(`Permintaan soal gagal: HTTP ${response.status}`);
+        }
+
+        const selectedSet = (await response.json()) as JLPTSetData;
+        if (
+          selectedSet.id !== setId ||
+          String(selectedSet.level || "").toUpperCase() !== normalizedLevel
+        ) {
+          throw new Error("Data set JLPT tidak cocok dengan alamat halaman.");
+        }
 
         if (!active) return;
 
-        setTestSet(selectedSet ?? null);
-
+        setTestSet(selectedSet);
         setLevelSetIds(
-          (levelData?.sets || [])
+          levelData.sets
             .map((set) => set.id)
             .filter((id): id is string => typeof id === "string")
         );
+
       } catch (error) {
         console.error("Gagal memuat data ujian JLPT:", error);
 

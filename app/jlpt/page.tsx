@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, PlayCircle, Trophy } from "lucide-react";
-import type { JLPTLevelData, JLPTQuestionData, JLPTSetData, SavedJLPTResult, JLPTSectionId } from "../../data/jlpt-types";
+import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult } from "../../data/jlpt-types";
 
 interface LevelSummary {
   level: string;
@@ -39,44 +39,14 @@ const LEVEL_DETAILS: Record<string, { subtitle: string; image: string }> = {
   },
 };
 
-function getCompletedSetCount(sets: JLPTSetData[]): number {
+function getCompletedSetCount(sets: JLPTSetSummary[]): number {
   return sets.filter((set) => {
     const saved = localStorage.getItem(`jlpt_result_${set.id}`);
     if (!saved) return false;
 
     try {
       const parsed = JSON.parse(saved) as SavedJLPTResult;
-      const answers = parsed.answers || {};
-      const sections: JLPTSectionId[] = ["vocab", "grammar", "reading", "listening"];
-      let correct = 0;
-      let total = 0;
-
-      const hasAllAnswers = sections.every((section) => {
-        const questions = set.sections?.[section] || [];
-        const sectionAnswers = answers[section] || {};
-
-        total += questions.length;
-        return questions.every((_question: JLPTQuestionData, index: number) => {
-          const selectedAnswer = sectionAnswers[index];
-          const optionCount = questions[index]?.options?.length || 0;
-
-          if (
-            Number.isInteger(selectedAnswer) &&
-            selectedAnswer >= 0 &&
-            selectedAnswer < optionCount
-          ) {
-            if (selectedAnswer === questions[index]?.answer) correct++;
-            return true;
-          }
-
-          return false;
-        });
-      });
-
-      return (
-        parsed.completedOnce === true ||
-        (hasAllAnswers && total > 0 && (parsed.isFinished === true || correct === total))
-      );
+      return parsed.completedOnce === true || parsed.isFinished === true;
     } catch (error) {
       console.error(`Gagal membaca progres set ${set.id}:`, error);
       return false;
@@ -94,7 +64,7 @@ export default function JLPTPage() {
 
   useEffect(() => {
     let active = true;
-    let jlptLevels: JLPTLevelData[] = [];
+    let jlptLevels: JLPTLevelIndex[] = [];
 
     const refreshProgress = () => {
       if (!active || jlptLevels.length === 0) return;
@@ -133,10 +103,10 @@ export default function JLPTPage() {
     const loadData = async () => {
       try {
         // Data dimuat secara dinamis agar tidak masuk ke initial bundle.
-        const jlptModule = await import("../../data/jlpt.json");
+        const jlptModule = await import("../../data/jlpt-index.json");
         if (!active) return;
 
-        jlptLevels = jlptModule.default as JLPTLevelData[];
+        jlptLevels = jlptModule.default as JLPTLevelIndex[];
         refreshProgress();
       } catch (error) {
         console.error("Gagal memuat daftar level JLPT:", error);

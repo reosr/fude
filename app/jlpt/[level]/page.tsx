@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
-import type { JLPTLevelData, JLPTQuestionData, JLPTSetData, SavedJLPTResult, JLPTSectionId } from "../../../data/jlpt-types";
+import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult, JLPTSectionId } from "../../../data/jlpt-types";
 import {
   ArrowLeft,
   PlayCircle,
@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 interface SetResult {
-  score: number;
+  score: number | null;
   hasAnswers: boolean;
   isFinished: boolean;
   isPerfect: boolean;
@@ -47,8 +47,8 @@ export default function JLPTLevelPage() {
       try {
         // Tetap dynamic import agar JSON JLPT tidak masuk
         // ke initial load halaman yang tidak membutuhkannya.
-        const jlptModule = await import("../../../data/jlpt.json");
-        const allJlptData = jlptModule.default as JLPTLevelData[];
+        const jlptModule = await import("../../../data/jlpt-index.json");
+        const allJlptData = jlptModule.default as JLPTLevelIndex[];
 
         const data = allJlptData.find(
           (item) =>
@@ -67,81 +67,40 @@ export default function JLPTLevelPage() {
         const updateResults = () => {
           const newResults: Record<string, SetResult> = {};
 
-          data.sets?.forEach((set: JLPTSetData) => {
-            const saved = localStorage.getItem(
-              `jlpt_result_${set.id}`
-            );
-
+          data.sets?.forEach((set: JLPTSetSummary) => {
+            const saved = localStorage.getItem(`jlpt_result_${set.id}`);
             if (!saved) return;
 
             try {
               const parsed = JSON.parse(saved) as SavedJLPTResult;
               const answers = parsed.answers || {};
-
-              let correct = 0;
-              let total = 0;
               let hasAnswers = false;
 
-              SECTIONS.forEach((section) => {
-                const questions =
-                  set.sections?.[section] || [];
+              const hasAllAnswers = SECTIONS.every((section) => {
+                const questionCount = set.sectionCounts?.[section] || 0;
+                const sectionAnswers = answers[section] || {};
+                if (Object.keys(sectionAnswers).length > 0) hasAnswers = true;
 
-                const sectionAnswers =
-                  answers[section] || {};
-
-                if (Object.keys(sectionAnswers).length > 0) {
-                  hasAnswers = true;
-                }
-
-                total += questions.length;
-
-                questions.forEach(
-                  (question: JLPTQuestionData, index: number) => {
-                    if (
-                      sectionAnswers[index] === question.answer
-                    ) {
-                      correct++;
-                    }
-                  }
-                );
+                return Array.from({ length: questionCount }, (_value, index) => index)
+                  .every((index) => {
+                    const selectedAnswer = sectionAnswers[index];
+                    return Number.isInteger(selectedAnswer) && selectedAnswer >= 0;
+                  });
               });
 
               const score =
-                total === 0
-                  ? 0
-                  : Math.round((correct / total) * 100);
-
-              const hasAllAnswers =
-                total > 0 &&
-                SECTIONS.every((section) => {
-                  const questions = set.sections?.[section] || [];
-                  const sectionAnswers = answers[section] || {};
-
-                  return questions.every(
-                    (_question: JLPTQuestionData, index: number) => {
-                      const selectedAnswer = sectionAnswers[index];
-                      const optionCount =
-                        questions[index]?.options?.length || 0;
-
-                      return (
-                        Number.isInteger(selectedAnswer) &&
-                        selectedAnswer >= 0 &&
-                        selectedAnswer < optionCount
-                      );
-                    }
-                  );
-                });
+                typeof parsed.scorePercent === "number" &&
+                Number.isFinite(parsed.scorePercent)
+                  ? parsed.scorePercent
+                  : null;
 
               const isFinished =
                 hasAllAnswers && parsed.isFinished === true;
-
               const isPerfect =
-                hasAllAnswers && correct === total;
-
+                hasAllAnswers &&
+                (parsed.isPerfect === true || score === 100);
               const completedOnce =
-                parsed.completedOnce === true ||
-                isFinished ||
-                isPerfect;
+                parsed.completedOnce === true || isFinished || isPerfect;
 
               newResults[set.id] = {
                 score,
@@ -162,8 +121,6 @@ export default function JLPTLevelPage() {
             setResults(newResults);
           }
         };
-
-                updateResults();
 
         // Refresh status ketika kembali dari halaman ujian
         // atau ketika hasil berubah di tab browser lain.
@@ -380,19 +337,19 @@ export default function JLPTLevelPage() {
 
                     <div className="flex flex-wrap gap-2 text-xs font-bold text-[#A3A099]">
                       <span className="bg-[#262523] px-2 py-1 rounded">
-                        {set.sections?.vocab?.length || 0} Vocab
+                        {set.sectionCounts?.vocab || 0} Vocab
                       </span>
 
                       <span className="bg-[#262523] px-2 py-1 rounded">
-                        {set.sections?.grammar?.length || 0} Tata Bahasa
+                        {set.sectionCounts?.grammar || 0} Tata Bahasa
                       </span>
 
                       <span className="bg-[#262523] px-2 py-1 rounded">
-                        {set.sections?.reading?.length || 0} Membaca
+                        {set.sectionCounts?.reading || 0} Membaca
                       </span>
 
                       <span className="bg-[#262523] px-2 py-1 rounded">
-                        {set.sections?.listening?.length || 0} Mendengar
+                        {set.sectionCounts?.listening || 0} Mendengar
                       </span>
                     </div>
 
@@ -418,9 +375,9 @@ export default function JLPTLevelPage() {
                         : "text-[#C93438]"
                     }`}
                   >
-                    {(isFinished || hasAnswers) && (
+                    {(isFinished || hasAnswers) && result?.score !== null && result?.score !== undefined && (
                       <span className="text-sm font-bold text-[#A3A099]">
-                        Skor: {result?.score ?? 0}%
+                        Skor: {result.score}%
                       </span>
                     )}
 

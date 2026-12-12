@@ -92,6 +92,7 @@ interface SavedQuizResult {
   isFinished?: boolean;
   isPerfect?: boolean;
   completedOnce?: boolean;
+  scorePercent?: number;
   examDeadlines?: Partial<Record<ExamBlockId, number>>;
   expiredExamBlocks?: ExamBlockId[];
   answerOrderVersion?: number;
@@ -566,13 +567,17 @@ export default function JLPTQuiz({
         setCompletedOnce(wasCompleted);
 
         // Migrasikan hasil lama yang valid agar riwayatnya tetap tersimpan.
-        if (wasCompleted && parsed.completedOnce !== true) {
+        if (
+          wasCompleted &&
+          (parsed.completedOnce !== true || typeof parsed.scorePercent !== "number")
+        ) {
           const migratedResult = {
             ...parsed,
             answers: savedAnswers,
             isFinished: wasFinished,
             isPerfect: wasPerfect,
             completedOnce: true,
+            scorePercent: score.totalScorePercent,
           };
 
           if (!persistQuizResult(storageKey, migratedResult)) {
@@ -2210,6 +2215,7 @@ export default function JLPTQuiz({
                     isFinished: true,
                     isPerfect: perfect,
                     completedOnce: true,
+                    scorePercent: score.totalScorePercent,
                     examDeadlines,
                     expiredExamBlocks,
                     activeSection,
