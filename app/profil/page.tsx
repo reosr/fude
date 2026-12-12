@@ -34,6 +34,8 @@ import {
   getFudeProfile,
   getFudeXp,
   getLevelInfo,
+  getRankForLevel,
+  RANKS,
   saveFudeProfile,
   PROFILE_UPDATED_EVENT,
   XP_UPDATED_EVENT,
@@ -186,42 +188,26 @@ function CountUp({ value, duration = 900 }: { value: number; duration?: number }
   return <span className="tabular-nums">{shown.toLocaleString("id-ID")}</span>;
 }
 
-// Urutan peringkat mengikuti getLevelInfo di lib/gamification.ts
-// (Kenshi mulai LV 1, Samurai LV 4, Shogun LV 7). Ubah di sini bila aturan itu berubah.
-const RANK_STEPS = [
-  { name: "Kenshi", from: 1 },
-  { name: "Samurai", from: 4 },
-  { name: "Shogun", from: 7 },
-] as const;
+// Jalur peringkat: dari rank sekarang menuju rank berikutnya, terisi seiring level dan EXP.
+function RankTrack({ level, progressPercent }: { level: number; progressPercent: number }) {
+  const current = getRankForLevel(level);
+  const next = RANKS.find((rank) => rank.from > level);
 
-// Jalur peringkat: tiga titik, isinya terisi sesuai level sekarang.
-function RankTrack({ level }: { level: number }) {
-  const last = RANK_STEPS.length - 1;
-
-  let target = 100;
-  for (let i = 0; i < last; i++) {
-    const start = RANK_STEPS[i].from;
-    const end = RANK_STEPS[i + 1].from;
-    if (level < end) {
-      target = ((i + (level - start) / (end - start)) / last) * 100;
-      break;
-    }
-  }
+  const target = next
+    ? Math.min(
+        100,
+        ((level - current.from + progressPercent / 100) / (next.from - current.from)) * 100
+      )
+    : 100;
 
   const { width, snap } = useBarFill(target);
-  const next = RANK_STEPS.find((step) => step.from > level);
+  const caption = next
+    ? `${next.from - level} level lagi menuju ${next.name}`
+    : "Peringkat tertinggi sudah tercapai";
 
   return (
-    <div
-      className="mt-5"
-      role="img"
-      aria-label={`Jalur peringkat: ${RANK_STEPS.map((step) => `${step.name} mulai level ${step.from}`).join(", ")}`}
-    >
-      <p className="mb-3 text-xs text-[rgb(var(--fp-muted))]">
-        {next
-          ? `${next.from - level} level lagi menuju ${next.name}`
-          : "Peringkat tertinggi sudah tercapai"}
-      </p>
+    <div className="mt-5" role="img" aria-label={`Peringkat ${current.name}. ${caption}`}>
+      <p className="mb-3 text-xs text-[rgb(var(--fp-muted))]">{caption}</p>
 
       <div className="relative h-4">
         <div className="absolute inset-x-[7px] top-1/2 h-1.5 -translate-y-1/2 overflow-hidden rounded-full bg-[rgb(var(--fp-track))]">
@@ -231,46 +217,42 @@ function RankTrack({ level }: { level: number }) {
           />
         </div>
 
-        {RANK_STEPS.map((step, i) => {
-          const ratio = (i / last) * 100;
-          const reached = level >= step.from;
-          return (
-            <span
-              key={step.name}
-              aria-hidden="true"
-              className={`absolute top-1/2 h-3.5 w-3.5 rounded-full border-2 ${
-                reached
-                  ? "border-[rgb(var(--fp-gold-bright))] bg-[rgb(var(--fp-gold))]"
-                  : "border-[rgb(var(--fp-line)/0.25)] bg-[rgb(var(--fp-card-deep))]"
-              }`}
-              style={{ left: `${ratio}%`, transform: `translate(-${ratio}%, -50%)` }}
-            />
-          );
-        })}
+        <span
+          aria-hidden="true"
+          className="absolute left-0 top-1/2 h-3.5 w-3.5 -translate-y-1/2 rounded-full border-2 border-[rgb(var(--fp-gold-bright))] bg-[rgb(var(--fp-gold))]"
+        />
+        <span
+          aria-hidden="true"
+          className={`absolute right-0 top-1/2 h-3.5 w-3.5 -translate-y-1/2 rounded-full border-2 ${
+            next
+              ? "border-[rgb(var(--fp-line)/0.25)] bg-[rgb(var(--fp-card-deep))]"
+              : "border-[rgb(var(--fp-gold-bright))] bg-[rgb(var(--fp-gold))]"
+          }`}
+        />
       </div>
 
-      <div className="mt-2 grid grid-cols-3 text-[11px]" aria-hidden="true">
-        {RANK_STEPS.map((step, i) => {
-          const reached = level >= step.from;
-          const current = reached && (i === last || level < RANK_STEPS[i + 1].from);
-          const align = i === 0 ? "text-left" : i === last ? "text-right" : "text-center";
-          return (
-            <div key={step.name} className={align}>
-              <p
-                className={
-                  current
-                    ? "font-black text-[rgb(var(--fp-gold-bright))]"
-                    : reached
-                      ? "font-bold text-[rgb(var(--fp-text))]"
-                      : "font-semibold text-[rgb(var(--fp-dim))]"
-                }
-              >
-                {step.name}
-              </p>
-              <p className="text-[10px] text-[rgb(var(--fp-dim))]">LV {step.from}</p>
-            </div>
-          );
-        })}
+      <div className="mt-2 flex justify-between gap-3 text-[11px]" aria-hidden="true">
+        <div>
+          <p className="font-black text-[rgb(var(--fp-gold-bright))]">
+            {current.name}{" "}
+            <span className="font-serif text-[10px] font-bold text-[rgb(var(--fp-muted))]">
+              {current.kanji}
+            </span>
+          </p>
+          <p className="text-[10px] text-[rgb(var(--fp-dim))]">LV {current.from}</p>
+        </div>
+
+        {next && (
+          <div className="text-right">
+            <p className="font-semibold text-[rgb(var(--fp-muted))]">
+              {next.name}{" "}
+              <span className="font-serif text-[10px] font-bold text-[rgb(var(--fp-dim))]">
+                {next.kanji}
+              </span>
+            </p>
+            <p className="text-[10px] text-[rgb(var(--fp-dim))]">LV {next.from}</p>
+          </div>
+        )}
       </div>
     </div>
   );
@@ -786,7 +768,7 @@ export default function Profil() {
             <p className="text-[9px] text-[rgb(var(--fp-gold))] mt-2 tracking-widest">
               PERINGKAT PEMAIN
             </p>
-            <RankTrack level={levelInfo.level} />
+            <RankTrack level={levelInfo.level} progressPercent={levelInfo.progressPercent} />
           </div>
 
           <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
