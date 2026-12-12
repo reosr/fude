@@ -324,6 +324,12 @@ function buildSpeechUrls(text: string, language: "ja" | "id"): string[] {
 
 const AUDIO_START_TIMEOUT_MS = 5000;
 
+// Rekaman kosakata yang sama dengan halaman Kosakata (/audio/vocab/<kana>.mp3).
+function getVocabAudioUrl(kana?: string): string | undefined {
+  const trimmed = kana?.trim();
+  return trimmed ? "/audio/vocab/" + encodeURIComponent(trimmed) + ".mp3" : undefined;
+}
+
 export default function FudeTranslator({ compact = false, onInteraction }: { compact?: boolean; onInteraction?: () => void }) {
   const { speed } = useAudioSpeed();
   const [input, setInput] = useState(() => (compact ? readDraft() : ""));
@@ -579,7 +585,9 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
     }
   };
 
-  const handleSpeak = (text: string, key: string) => {
+  // localAudioUrl: rekaman yang sudah ada di aplikasi. Dicoba lebih dulu,
+  // lalu otomatis turun ke Google TTS dan suara browser jika file tidak ada.
+  const handleSpeak = (text: string, key: string, localAudioUrl?: string) => {
     if (!text.trim()) return;
 
     if (isSpeaking || audioRef.current) {
@@ -637,6 +645,9 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       };
 
       const urls = buildSpeechUrls(chunk, language);
+      if (localAudioUrl && speechChunksRef.current.length === 1) {
+        urls.unshift(localAudioUrl);
+      }
       const tryEndpoint = (endpointIndex: number) => {
         if (audioRef.current !== audio) return;
         let failureHandled = false;
@@ -730,6 +741,11 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
   }, []);
 
   const mainPlaying = isSpeaking && activeSpeechKey === "main";
+  // Hasil utama dari kamus (Indonesia -> Jepang) = satu entri, jadi bisa pakai rekaman lokal.
+  const primaryEntry =
+    resultSource === "kamus" && hasJapanese(result)
+      ? dictionaryMatches.find((entry) => entry.word === result)
+      : undefined;
   const trimmedInput = input.trim();
   const isErrorResult = result === TRANSLATION_ERROR;
   const fromLabel = !trimmedInput ? "Indonesia" : isJapaneseInput ? "日本語" : "Indonesia";
@@ -878,7 +894,7 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
               <div className="flex items-center gap-0.5">
                 <button
                   type="button"
-                  onClick={() => handleSpeak(result, "main")}
+                  onClick={() => handleSpeak(result, "main", getVocabAudioUrl(primaryEntry?.reading))}
                   aria-label={mainPlaying ? "Hentikan suara" : "Dengarkan hasil"}
                   title={mainPlaying ? "Hentikan" : "Dengar"}
                   className={iconButton + (mainPlaying ? " text-[var(--fude-primary-text)]" : "")}
@@ -932,7 +948,9 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
                       </div>
                       <button
                         type="button"
-                        onClick={() => handleSpeak(entry.reading || entry.word, entryKey)}
+                        onClick={() =>
+                          handleSpeak(entry.reading || entry.word, entryKey, getVocabAudioUrl(entry.reading))
+                        }
                         aria-label={entryPlaying ? "Hentikan suara " + entry.word : "Dengarkan " + entry.word}
                         title={entryPlaying ? "Hentikan" : "Dengar"}
                         className={
