@@ -45,3 +45,7 @@ The original source code, original interface and visual design, and original mat
 Third-party libraries, fonts, artwork, and educational/reference materials remain subject to their respective owners' terms and licenses. This notice does not claim ownership of third-party materials.
 
 The Fude source repository is private. Do not publish credentials, private keys, database connection strings, or server-only environment variables in this repository or in client-side code.
+
+## Security review
+
+See [the Fude security review](docs/security-review-2026-12.md) for the current client-data exposure map, protections, and remaining hardening items.
