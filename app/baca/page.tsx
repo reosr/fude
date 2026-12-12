@@ -6,6 +6,7 @@ import { Play, Square, ArrowLeft, Volume2, User, BookOpen, CheckCircle2 } from "
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import storyIndex from "../../data/story-index.json";
 import practicalVocabData from "@/data/practical-vocab.json";
+import AudioButton from "@/components/AudioButton";
 import { loadStory } from "../../data/story-loaders";
 import type { StoryDetail } from "../../data/story-types";
 import { completeReadingStory, useStudyProgress } from "@/lib/study-progress";
