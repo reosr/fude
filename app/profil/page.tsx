@@ -532,17 +532,25 @@ export default function Profil() {
         </div>
       </header>
 
-      {/* CHARACTER HERO */}
+            {/* CHARACTER HERO */}
       <section
-        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-hero-base))] shadow-[0_18px_60px_rgba(0,0,0,0.35)]"
+        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-hero-base))] shadow-[0_18px_60px_rgba(0,0,0,0.35)] transition-[border-color,box-shadow] duration-700"
         style={{
           backgroundImage:
             "radial-gradient(circle at 85% 20%, rgb(var(--fp-accent) / 0.22), transparent 32%), radial-gradient(circle at 10% 100%, rgb(var(--fp-gold-bright) / 0.12), transparent 40%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 65%)",
+          borderColor: `rgba(${rankStyle.color}, 0.55)`,
+          boxShadow: `0 18px 60px rgba(0,0,0,0.35), 0 0 42px rgba(${rankStyle.color}, 0.16)`,
         }}
       >
         {/* Japanese ornaments */}
-        <div className="absolute right-5 top-0 text-[180px] font-serif leading-none text-[rgb(var(--fp-text)/0.035)] pointer-events-none select-none">
-          武
+        <div
+          className="absolute right-6 top-6 text-[110px] font-serif leading-none pointer-events-none select-none transition-colors duration-700"
+          style={{
+            writingMode: "vertical-rl",
+            color: `rgba(${rankStyle.color}, 0.1)`,
+          }}
+        >
+          {rankStyle.kanji}
         </div>
 
         <div className="absolute -right-12 -bottom-24 w-72 h-72 rounded-full border border-[rgb(var(--fp-gold)/0.15)] pointer-events-none" />
