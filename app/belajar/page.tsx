@@ -250,7 +250,7 @@ export default function Home() {
   const { speed } = useAudioSpeed();
   const { isAdmin } = useAdminAccess();
   const kanaAudioRef = useRef<HTMLAudioElement | null>(null);
-  
+  const [isPlayingKana, setIsPlayingKana] = useState(false);
   const [currentBab, setCurrentBab] = useState<number>(1);
   const [n3CurrentBab, setN3CurrentBab] = useState<number>(1);
   const [selectedBab, setSelectedBab] = useState<number>(1); 
