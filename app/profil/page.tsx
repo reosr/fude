@@ -543,7 +543,7 @@ export default function Profil() {
         {/* Japanese ornaments */}
         <div className="absolute right-5 top-0 text-[180px] font-serif leading-none text-[rgb(var(--fp-text)/0.035)] pointer-events-none select-none">
           武
-        </div> 
+        </div>
 
         <div className="absolute -right-12 -bottom-24 w-72 h-72 rounded-full border border-[rgb(var(--fp-gold)/0.15)] pointer-events-none" />
         <div className="absolute -right-2 -bottom-16 w-56 h-56 rounded-full border border-[rgb(var(--fp-accent)/0.15)] pointer-events-none" />
