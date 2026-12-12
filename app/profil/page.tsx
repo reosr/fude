@@ -600,20 +600,7 @@ export default function Profil() {
               </RankFrame>
             </div>
 
-            {photoSrc && (
-              <button
-                type="button"
-                onClick={() => {
-                  if (window.confirm("Hapus foto profil?")) {
-                    void handleDeletePhoto();
-                  }
-                }}
-                className="mt-5 flex items-center gap-1 text-[10px] text-[rgb(var(--fp-dim))] hover:text-red-400 transition-colors"
-              >
-                <Trash2 size={12} />
-                HAPUS FOTO
-              </button>
-            )}
+
 
             <input
               ref={fileInputRef}
