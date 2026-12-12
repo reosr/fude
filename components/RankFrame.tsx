@@ -1616,6 +1616,7 @@ const LIGHT_GLYPHS = "光聖神天輝護祈福浄明陽徳";
 // Posisi awal bulu: [x %, y %, geser samping px]
 const FEATHER_SPOTS: [number, number, number][] = [
   [-8, 40, 16], [104, 34, -14], [-2, 62, 22], [98, 58, -20], [12, 22, 12], [88, 20, -10],
+  [-12, 52, 18], [108, 48, -18],
 ];
 
 // Sayap cahaya tiga lapis. Kotak sayap 100x100, pangkal sayap di (100, 64), bulu menyebar ke kiri-atas.
