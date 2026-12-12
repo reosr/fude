@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { useState, useEffect } from "react";
 import { getProgress } from "../lib/progress";
 import LevelBadge from "./LevelBadge";
@@ -15,8 +16,16 @@ interface HomeOverviewProps {
   babTitles: BabTitle[];
 }
 
+const TOTAL_BAB = 50;
+
+// Tujuan tombol "Lanjut belajar". Ganti bila halaman bab punya rute sendiri,
+// misalnya fungsi yang mengembalikan `/belajar/${bab}`.
+const CONTINUE_HREF = "/belajar";
+
 export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [currentBab, setCurrentBab] = useState<number>(1);
+  const [ready, setReady] = useState(false);
+  const [barOn, setBarOn] = useState(false);
   const [heroBg, setHeroBg] = useState(
     "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1200&auto=format&fit=crop"
   );
@@ -28,17 +37,37 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
       "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=1200&auto=format&fit=crop",
     ];
 
+    let outer = 0;
+    let inner = 0;
+
     const hydrationTimeout = window.setTimeout(() => {
       setCurrentBab(getProgress());
       setHeroBg(heroImages[Math.floor(Math.random() * heroImages.length)]);
+      setReady(true);
+
+      // Dua frame supaya bar sempat tampil kosong, lalu terisi dengan animasi.
+      outer = window.requestAnimationFrame(() => {
+        inner = window.requestAnimationFrame(() => setBarOn(true));
+      });
     }, 0);
 
-    return () => window.clearTimeout(hydrationTimeout);
+    return () => {
+      window.clearTimeout(hydrationTimeout);
+      window.cancelAnimationFrame(outer);
+      window.cancelAnimationFrame(inner);
+    };
   }, []);
 
   const currentBabData = babTitles.find(
     (b) => Number(b.bab) === Number(currentBab)
   );
+
+  const allDone = currentBab > TOTAL_BAB;
+  const completed = Math.min(TOTAL_BAB, Math.max(0, currentBab - 1));
+  const percent = (completed / TOTAL_BAB) * 100;
+  const babTitle = currentBabData?.title
+    ? `Bab ${currentBab}: ${currentBabData.title}`
+    : `Bab ${currentBab}`;
 
   return (
     <>
@@ -73,37 +102,56 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
         </div>
       </div>
 
-      {/* KARTU PROGRESS */}
-      <div className="fude-home-progress bg-gradient-to-br from-[#1E1D1B] to-[#121110] border border-[#C93438]/30 rounded-2xl p-6 shadow-xl relative overflow-hidden">
+      {/* KARTU LANJUTKAN BELAJAR */}
+      <div className="fude-home-progress bg-gradient-to-br from-[#1E1D1B] to-[#121110] border border-[#C93438]/30 rounded-2xl p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_20px_40px_-20px_rgba(0,0,0,0.7)] relative overflow-hidden">
         <div className="absolute top-0 right-0 w-32 h-32 bg-[#C93438]/10 rounded-full blur-2xl -mr-10 -mt-10"></div>
 
-        <div className="flex justify-between items-center mb-4 relative z-10">
-          <div>
+        <div className="relative z-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+          <div className="min-w-0">
             <p className="fude-home-progress-label text-xs font-bold text-[#C93438] uppercase tracking-wider mb-1">
-              Progres Belajar
+              Lanjutkan belajar
             </p>
-            <h3 className="fude-home-progress-title text-2xl font-bold text-[#EAE6DD]">
-              Bab {currentBab}: {currentBabData?.title || "Selesai"}
-            </h3>
+            {ready ? (
+              <h3 className="fude-home-progress-title text-2xl font-bold text-[#EAE6DD]">
+                {allDone ? "Semua bab sudah selesai" : babTitle}
+              </h3>
+            ) : (
+              <div
+                className="h-8 w-64 max-w-full animate-pulse rounded-md bg-[#A3A099]/20"
+                aria-hidden="true"
+              />
+            )}
           </div>
 
-          <a
-            href="/belajar"
-            className="fude-home-progress-action bg-[#C93438] text-white p-3 rounded-full hover:bg-[#B02A2E] transition-colors"
+          <Link
+            href={CONTINUE_HREF}
+            className="fude-home-progress-action group inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#C93438] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[#C93438]/20 transition-all hover:bg-[#B02A2E] active:scale-[0.98]"
           >
-            <span className="text-xl">›</span>
-          </a>
+            {allDone ? "Buka materi" : "Lanjut belajar"}
+            <ArrowRight
+              size={16}
+              aria-hidden="true"
+              className="transition-transform group-hover:translate-x-0.5"
+            />
+          </Link>
         </div>
 
-        <div className="fude-home-progress-track h-2 bg-[#33312E] rounded-full overflow-hidden relative z-10">
+        <div
+          className="fude-home-progress-track relative z-10 mt-5 h-2 overflow-hidden rounded-full bg-[#33312E]"
+          role="progressbar"
+          aria-label="Progres bab Minna no Nihongo"
+          aria-valuemin={0}
+          aria-valuemax={TOTAL_BAB}
+          aria-valuenow={completed}
+        >
           <div
-            className="fude-home-progress-fill h-full bg-[#C93438]"
-            style={{ width: `${(currentBab / 50) * 100}%` }}
+            className="fude-home-progress-fill h-full rounded-full bg-[#C93438] shadow-[0_0_10px_rgba(201,52,56,0.5)] transition-[width] duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
+            style={{ width: `${barOn ? percent : 0}%` }}
           />
         </div>
 
         <p className="fude-home-progress-detail text-xs text-[#A3A099] mt-3 relative z-10">
-          {currentBab} dari 50 Bab telah dibuka
+          {ready ? `${completed} dari ${TOTAL_BAB} bab selesai` : "\u00A0"}
         </p>
       </div>
     </>
