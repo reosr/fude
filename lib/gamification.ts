@@ -359,68 +359,165 @@ export const RANKS = [
 
 export type FudeRank = (typeof RANKS)[number];
 
-export type RankUnlockNotice = {
-  id: string;
-  name: string;
-  kanji: string;
-  level: number;
-  tier: number;
-};
+export type RewardUnlockNotice =
+  | {
+      id: string;
+      type: "aura-frame";
+      name: string;
+      level: number;
+      description?: string;
+      categoryLabel?: string;
+    }
+  | {
+      id: string;
+      type: "image-item";
+      name: string;
+      imageUrl?: string;
+      description?: string;
+      categoryLabel?: string;
+      rarity?: string;
+      amount?: number;
+    };
 
+export type RankUnlockNotice = Extract<RewardUnlockNotice, { type: "aura-frame" }>;
+export type RewardUnlockInput = RewardUnlockNotice;
+
+export const REWARD_UNLOCK_EVENT = "fude-reward-unlocked";
+/** Event lama tetap didukung untuk simulasi dan data rank yang sudah ada. */
 export const RANK_UNLOCK_EVENT = "fude-rank-unlocked";
-const RANK_UNLOCK_QUEUE_KEY = "fude_rank_unlock_queue";
-const RANK_UNLOCK_SEEN_KEY = "fude_rank_unlock_seen";
 
-function readPendingRankUnlocks(): RankUnlockNotice[] {
+const REWARD_UNLOCK_QUEUE_KEY = "fude_reward_unlock_queue";
+const REWARD_UNLOCK_SEEN_KEY = "fude_reward_unlock_seen";
+const LEGACY_RANK_UNLOCK_QUEUE_KEY = "fude_rank_unlock_queue";
+const LEGACY_RANK_UNLOCK_SEEN_KEY = "fude_rank_unlock_seen";
+
+function parseRewardUnlocks(value: unknown): RewardUnlockNotice[] {
+  if (!Array.isArray(value)) return [];
+
+  const results: RewardUnlockNotice[] = [];
+  for (const item of value) {
+    if (!item || typeof item !== "object" || !("id" in item) || !("name" in item)) continue;
+    if (typeof item.id !== "string" || typeof item.name !== "string") continue;
+
+    // Data rank yang dibuat sebelum Universal Reward tetap dimigrasikan otomatis.
+    if (
+      !("type" in item) &&
+      "level" in item &&
+      typeof item.level === "number"
+    ) {
+      results.push({
+        id: item.id,
+        type: "aura-frame",
+        name: item.name,
+        level: item.level,
+        description: "Aura frame rank baru berhasil dibuka.",
+        categoryLabel: "AURA FRAME",
+      });
+      continue;
+    }
+
+    if ("type" in item && item.type === "aura-frame" && "level" in item && typeof item.level === "number") {
+      results.push({
+        id: item.id,
+        type: "aura-frame",
+        name: item.name,
+        level: item.level,
+        description: "description" in item && typeof item.description === "string" ? item.description : undefined,
+        categoryLabel: "categoryLabel" in item && typeof item.categoryLabel === "string" ? item.categoryLabel : "AURA FRAME",
+      });
+      continue;
+    }
+
+    if ("type" in item && item.type === "image-item") {
+      results.push({
+        id: item.id,
+        type: "image-item",
+        name: item.name,
+        imageUrl: "imageUrl" in item && typeof item.imageUrl === "string" ? item.imageUrl : undefined,
+        description: "description" in item && typeof item.description === "string" ? item.description : undefined,
+        categoryLabel: "categoryLabel" in item && typeof item.categoryLabel === "string" ? item.categoryLabel : "REWARD ITEM",
+        rarity: "rarity" in item && typeof item.rarity === "string" ? item.rarity : undefined,
+        amount: "amount" in item && typeof item.amount === "number" ? item.amount : undefined,
+      });
+    }
+  }
+
+  return results;
+}
+
+function readPendingRewardUnlocks(): RewardUnlockNotice[] {
   try {
-    const raw = localStorage.getItem(RANK_UNLOCK_QUEUE_KEY);
-    const parsed: unknown = raw ? JSON.parse(raw) : [];
-    if (!Array.isArray(parsed)) return [];
+    const raw = localStorage.getItem(REWARD_UNLOCK_QUEUE_KEY);
+    const legacyRaw = localStorage.getItem(LEGACY_RANK_UNLOCK_QUEUE_KEY);
+    const current = parseRewardUnlocks(raw ? JSON.parse(raw) : []);
+    const legacy = parseRewardUnlocks(legacyRaw ? JSON.parse(legacyRaw) : []);
+    const merged = new Map<string, RewardUnlockNotice>();
 
-    return parsed.filter(
-      (item): item is RankUnlockNotice =>
-        item !== null &&
-        typeof item === "object" &&
-        "id" in item &&
-        "name" in item &&
-        "kanji" in item &&
-        "level" in item &&
-        "tier" in item &&
-        typeof item.id === "string" &&
-        typeof item.name === "string" &&
-        typeof item.kanji === "string" &&
-        typeof item.level === "number" &&
-        typeof item.tier === "number"
-    );
+    for (const item of [...legacy, ...current]) merged.set(item.id, item);
+    return [...merged.values()];
   } catch {
     return [];
   }
 }
 
-/** Ambil antrean unlock sekali saja agar animasi tidak terulang saat refresh. */
-export function consumePendingRankUnlocks(): RankUnlockNotice[] {
+/** Tambahkan hadiah apa pun ke antrean unlock universal. */
+export function enqueueRewardUnlock(reward: RewardUnlockInput): boolean {
+  if (typeof window === "undefined") return false;
+  if (!reward.id || !reward.name) return false;
+
+  try {
+    const pending = readPendingRewardUnlocks();
+    const seen = new Set([
+      ...readStringArray(REWARD_UNLOCK_SEEN_KEY),
+      ...readStringArray(LEGACY_RANK_UNLOCK_SEEN_KEY),
+    ]);
+    const queued = new Set(pending.map((item) => item.id));
+
+    if (seen.has(reward.id) || queued.has(reward.id)) return false;
+
+    localStorage.setItem(
+      REWARD_UNLOCK_QUEUE_KEY,
+      JSON.stringify([...pending, reward])
+    );
+    window.dispatchEvent(new Event(REWARD_UNLOCK_EVENT));
+    // Kompatibilitas untuk skrip simulasi lama.
+    if (reward.type === "aura-frame") {
+      window.dispatchEvent(new Event(RANK_UNLOCK_EVENT));
+    }
+    return true;
+  } catch (error) {
+    console.error("Gagal menyimpan hadiah unlock:", error);
+    return false;
+  }
+}
+
+/** Ambil antrean sekali saja; semua jenis hadiah memakai ledger seen yang sama. */
+export function consumePendingRewardUnlocks(): RewardUnlockNotice[] {
   if (typeof window === "undefined") return [];
 
   try {
-    const pending = readPendingRankUnlocks();
-    const seen = readStringArray(RANK_UNLOCK_SEEN_KEY);
-    const seenSet = new Set(seen);
-    const fresh = pending.filter((item) => !seenSet.has(item.id));
+    const pending = readPendingRewardUnlocks();
+    const seen = new Set([
+      ...readStringArray(REWARD_UNLOCK_SEEN_KEY),
+      ...readStringArray(LEGACY_RANK_UNLOCK_SEEN_KEY),
+    ]);
+    const fresh = pending.filter((item) => !seen.has(item.id));
 
     localStorage.setItem(
-      RANK_UNLOCK_SEEN_KEY,
-      JSON.stringify([...seen, ...fresh.map((item) => item.id)].slice(-100))
+      REWARD_UNLOCK_SEEN_KEY,
+      JSON.stringify([...seen, ...fresh.map((item) => item.id)].slice(-200))
     );
-    localStorage.setItem(RANK_UNLOCK_QUEUE_KEY, "[]");
+    localStorage.setItem(REWARD_UNLOCK_QUEUE_KEY, "[]");
+    localStorage.setItem(LEGACY_RANK_UNLOCK_QUEUE_KEY, "[]");
 
     return fresh;
   } catch (error) {
-    console.error("Gagal membaca antrean rank unlock:", error);
+    console.error("Gagal membaca antrean reward unlock:", error);
     return [];
   }
 }
 
-/** Catat rank baru hanya ketika reward EXP benar-benar melewati ambang rank. */
+/** Rank otomatis masuk antrean Universal Reward saat EXP melewati level rank. */
 function enqueueRankUnlocks(previousXp: number, nextXp: number): void {
   if (typeof window === "undefined" || nextXp <= previousXp) return;
 
@@ -428,37 +525,19 @@ function enqueueRankUnlocks(previousXp: number, nextXp: number): void {
   const nextLevel = getLevelInfo(nextXp).level;
   if (nextLevel <= previousLevel) return;
 
-  const unlocked = RANKS.flatMap((rank, tier) => {
-    if (rank.from <= previousLevel || rank.from > nextLevel) return [];
-    return [{
+  const unlocked = RANKS.filter(
+    (rank) => rank.from > previousLevel && rank.from <= nextLevel
+  );
+
+  for (const rank of unlocked) {
+    enqueueRewardUnlock({
       id: `rank:${rank.name}:${rank.from}`,
+      type: "aura-frame",
       name: rank.name,
-      kanji: rank.kanji,
       level: rank.from,
-      tier,
-    }];
-  });
-
-  if (unlocked.length === 0) return;
-
-  try {
-    const pending = readPendingRankUnlocks();
-    const seen = new Set(readStringArray(RANK_UNLOCK_SEEN_KEY));
-    const queued = new Set(pending.map((item) => item.id));
-    const fresh = unlocked.filter(
-      (item) => !seen.has(item.id) && !queued.has(item.id)
-    );
-
-    if (fresh.length === 0) return;
-
-    localStorage.setItem(
-      RANK_UNLOCK_QUEUE_KEY,
-      JSON.stringify([...pending, ...fresh])
-    );
-    window.dispatchEvent(new Event(RANK_UNLOCK_EVENT));
-  } catch (error) {
-    // Kegagalan notifikasi tidak boleh membatalkan EXP yang sudah diperoleh.
-    console.error("Gagal menyimpan notifikasi rank unlock:", error);
+      categoryLabel: "AURA FRAME",
+      description: `Aura Frame ${rank.name} kini terbuka dan siap digunakan.`,
+    });
   }
 }
 
