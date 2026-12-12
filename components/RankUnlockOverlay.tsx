@@ -109,6 +109,7 @@ export default function RankUnlockOverlay() {
   const [profile, setProfile] = useState(getFudeProfile);
   const side = useRankSide();
   const active = queue[0] ?? null;
+  const activeId = active?.id ?? null;
 
   const syncQueue = useCallback(() => {
     const pending = consumePendingRankUnlocks();
@@ -136,14 +137,14 @@ export default function RankUnlockOverlay() {
   }, []);
 
   useEffect(() => {
-    if (!active) {
+    if (!activeId) {
       setReady(false);
       return;
     }
     setReady(false);
     const timeout = window.setTimeout(() => setReady(true), 2550);
     return () => window.clearTimeout(timeout);
-  }, [active?.id]);
+  }, [activeId]);
 
   const close = useCallback(() => {
     setReady(false);
@@ -151,13 +152,13 @@ export default function RankUnlockOverlay() {
   }, []);
 
   useEffect(() => {
-    if (!active) return;
+    if (!activeId) return;
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape" && ready) close();
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [active, close, ready]);
+  }, [activeId, close, ready]);
 
   if (!active) return null;
 
