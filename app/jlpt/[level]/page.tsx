@@ -27,7 +27,7 @@ export default function JLPTLevelPage() {
   const router = useRouter();
   const level = String(params.level ?? "").toUpperCase();
 
-  const [levelData, setLevelData] = useState<JLPTLevelData | null>(null);
+  const [levelData, setLevelData] = useState<JLPTLevelIndex | null>(null);
   const [isLoading, setIsLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
 
@@ -216,11 +216,11 @@ export default function JLPTLevelPage() {
   const sets = levelData.sets ?? [];
 
   const completedCount = sets.filter(
-    (set: JLPTSetData) => results[set.id]?.completedOnce
+    (set: JLPTSetSummary) => results[set.id]?.completedOnce
   ).length;
 
   const perfectCount = sets.filter(
-    (set: JLPTSetData) => results[set.id]?.isPerfect
+    (set: JLPTSetSummary) => results[set.id]?.isPerfect
   ).length;
 
   return (

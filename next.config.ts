@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Do not publish browser source maps with production assets.
   productionBrowserSourceMaps: false,
+  // Bundle question JSON files with the server endpoint that reads them at runtime.
+  outputFileTracingIncludes: {
+    "/api/jlpt/*": ["./data/jlpt-sets/*.json"],
+  },
   /* config options here */
   experimental: {
     agentFeedback: true,
