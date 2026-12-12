@@ -467,7 +467,7 @@ export default function BottomNav() {
               }}
             >
 
-                          {!open && (
+            {!open && (
               <span
                 aria-hidden
                 className="pointer-events-none absolute -bottom-1 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full border border-[var(--fude-primary)] bg-[var(--fude-surface-nav)] px-1.5 text-[9px] font-black leading-[14px] tabular-nums text-[var(--fude-primary-text)] shadow-md"
