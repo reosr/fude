@@ -130,7 +130,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   return (
     <>
       {/* HERO SECTION */}
-      <div className="fude-home-hero relative bg-[#1E1D1B] border border-[#33312E] rounded-3xl overflow-hidden shadow-2xl min-h-[16rem] md:h-80 flex flex-col justify-center px-6 py-8 md:px-12 md:py-0">
+      <div className="fude-home-hero relative bg-[#1E1D1B] border border-[#33312E] rounded-3xl overflow-hidden shadow-2xl min-h-[16rem] md:h-80 flex flex-col justify-center px-6 pt-12 pb-8 md:px-12 md:py-0">
         <div className="absolute inset-0 z-0">
           <Image
             src={heroBg}
@@ -145,15 +145,15 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
 
         {/* HP: avatar + judul di baris atas, bar XP dan lencana selebar kartu di bawahnya.
             Desktop: avatar di kiri, semua teks bertumpuk di kanan. */}
-        <div className="relative z-10 grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-4 md:gap-x-8 md:gap-y-3">
+        <div className="relative z-10 grid grid-cols-[auto_1fr] items-center gap-x-9 gap-y-4 md:gap-x-14 md:gap-y-3">
           <Link
             href="/profil"
             aria-label="Buka profil"
-            className="relative ml-3 block shrink-0 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EAE6DD] md:row-span-3 md:ml-0"
+            className="relative ml-5 block shrink-0 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EAE6DD] md:row-span-3 md:ml-4"
           >
             <RankFrame
               level={levelInfo.level}
-              className="h-[84px] w-[84px] md:h-[104px] md:w-[104px]"
+              className="h-[72px] w-[72px] md:h-[104px] md:w-[104px]"
               innerBackground="#121110"
               overlay={
                 <span
@@ -169,28 +169,30 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
               }
             >
               <div className="flex h-full w-full items-center justify-center">
-                <ProfilePicture
-                  photoSrc={photoSrc}
-                  photoPositionX={profile.photoPositionX}
-                  photoPositionY={profile.photoPositionY}
-                  photoZoom={profile.photoZoom}
-                  size={88}
-                  className="shrink-0"
-                />
+                <span className="flex origin-center scale-[0.76] md:scale-100">
+                  <ProfilePicture
+                    photoSrc={photoSrc}
+                    photoPositionX={profile.photoPositionX}
+                    photoPositionY={profile.photoPositionY}
+                    photoZoom={profile.photoZoom}
+                    size={88}
+                    className="shrink-0"
+                  />
+                </span>
               </div>
             </RankFrame>
           </Link>
 
           <div className="min-w-0 md:col-start-2">
-            <h2 className="fude-home-hero-title text-2xl sm:text-3xl md:text-5xl font-bold text-[#EAE6DD] mb-1 md:mb-2 font-mincho whitespace-nowrap">
+            <h2 className="fude-home-hero-title text-xl sm:text-3xl md:text-5xl font-bold text-[#EAE6DD] mb-1 md:mb-2 font-mincho whitespace-nowrap">
               おかえりなさい
             </h2>
-            <p className="fude-home-hero-subtitle text-sm md:text-lg text-[#A3A099]">
+            <p className="fude-home-hero-subtitle text-xs sm:text-sm md:text-lg text-[#A3A099]">
               Selamat datang kembali, Pejuang N1.
             </p>
           </div>
 
-          <div className="col-span-2 flex items-center gap-3 md:col-span-1 md:col-start-2 md:max-w-xs">
+          <div className="col-span-2 mt-4 flex items-center gap-3 md:col-span-1 md:col-start-2 md:mt-0 md:max-w-xs">
             <div
               className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#33312E]"
               role="progressbar"
@@ -207,7 +209,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
                 }}
               />
             </div>
-            <span className="whitespace-nowrap text-xs tabular-nums text-[#A3A099]">
+            <span className="whitespace-nowrap text-[11px] tabular-nums text-[#A3A099] md:text-xs">
               {levelInfo.currentExp} / {levelInfo.requiredExp} XP
             </span>
           </div>
