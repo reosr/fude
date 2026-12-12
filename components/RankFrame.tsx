@@ -10,7 +10,6 @@ import {
 } from "react";
 import { RANKS, getRankForLevel } from "@/lib/gamification";
 
-
 /**
  * Bingkai avatar yang makin mewah dan hidup seiring rank naik.
  * Urutan tingkat = urutan di RANKS (lib/gamification.ts). Jika RANKS lebih panjang
