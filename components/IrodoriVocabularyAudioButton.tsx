@@ -1,11 +1,11 @@
 "use client";
 
-import { isValidElement } from "react";
-import type { ReactElement, ReactNode } from "react";
+import { isValidElement, useEffect, useRef, useState, type ReactElement, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import { toHiragana } from "wanakana";
 import audioIndexData from "@/data/irodori-vocab-audio-index.json";
-import PracticalAudioButton from "@/components/PracticalAudioButton";
+import AudioButton from "@/components/AudioButton";
+import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 
 type AudioIndex = Record<string, Record<string, string>>;
 const audioIndex = audioIndexData as AudioIndex;
@@ -45,14 +45,24 @@ function getKanaReading(value: string): string {
   return /^[ぁ-ゖー\s]+$/.test(converted) ? normalize(converted) : "";
 }
 
+function getUniqueAudio(urls: Array<string | undefined>): string | undefined {
+  const unique = [...new Set(urls.filter((url): url is string => Boolean(url)))];
+  return unique.length === 1 ? unique[0] : undefined;
+}
+
 export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
   const pathname = usePathname();
-  const route = pathname.match(
+  const { speed } = useAudioSpeed();
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
+  const playbackIdRef = useRef(0);
+  const playingRef = useRef(false);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [audioError, setAudioError] = useState(false);
+
+  const route = pathname?.match(
     /^\/irodori\/(starter|elementary-1|elementary-2|pre-intermediate)\/lesson-(\d+)(?:\/|$)/
   );
-
-  // Jangan sembunyikan tombol jika struktur URL halaman berbeda.
-  // Rekaman spesifik pelajaran dipakai saat rute dikenali; selain itu TTS tetap tersedia.
   const courseId = !route
     ? ""
     : route[1] === "elementary-1"
@@ -62,47 +72,150 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
         : route[1];
 
   const wordText = normalize(getVisibleJapaneseText(word));
-  const readingHead = reading.split(/\s*[·•]\s*/)[0]?.trim() ?? "";
+  const readingHead = (reading ?? "").split(/\s*[·•]\s*/)[0]?.trim() ?? "";
   const kana = getKanaReading(readingHead)
     || (/^[ぁ-ゖァ-ヺー]+$/.test(wordText) ? wordText : "");
+  const fallbackText = kana || wordText || readingHead;
 
-  if (!wordText) return null;
-
+  // Gunakan rekaman pelajaran saat tersedia. Jika URL pelajaran tidak dikenali,
+  // cari rekaman yang benar-benar unik; bila ambigu, gunakan TTS.
   const lessonKey = route ? `${courseId}/${Number(route[2])}` : "";
   const lessonEntries = lessonKey ? audioIndex[lessonKey] ?? {} : {};
-  const exactKey = kana ? JSON.stringify([wordText, kana]) : "";
+  const exactKey = wordText && kana ? JSON.stringify([wordText, kana]) : "";
   let audioSrc = exactKey ? lessonEntries[exactKey] : undefined;
 
-  // Some older lesson cards only store romaji beside a Japanese term.
-  // Use the audio only when that kanji/kana surface has one unambiguous entry
-  // in the current lesson; never guess among homographs.
-  if (!audioSrc) {
-    const matchingUrls = [...new Set(
-      Object.entries(lessonEntries)
-        .filter(([key]) => {
-          try {
-            const [indexedWord] = JSON.parse(key) as [string, string];
-            return indexedWord === wordText;
-          } catch {
-            return false;
-          }
-        })
-        .map(([, url]) => url)
-    )];
-    if (matchingUrls.length === 1) audioSrc = matchingUrls[0];
+  if (!audioSrc && exactKey) {
+    audioSrc = getUniqueAudio(
+      Object.values(audioIndex).map((entries) => entries[exactKey])
+    );
   }
 
-  // Tombol tetap ditampilkan untuk semua kosakata Irodori. Jika file rekaman
-  // tidak ada, pakai bacaan kana, atau teks Jepang aslinya sebagai fallback TTS.
-  const fallbackText = kana || wordText;
+  if (!audioSrc && wordText) {
+    const matchingUrls = Object.entries(lessonEntries)
+      .filter(([key]) => {
+        try {
+          const [indexedWord] = JSON.parse(key) as [string, string];
+          return indexedWord === wordText;
+        } catch {
+          return false;
+        }
+      })
+      .map(([, url]) => url);
+    audioSrc = getUniqueAudio(matchingUrls);
+  }
 
+  useEffect(() => {
+    return () => {
+      playbackIdRef.current += 1;
+      audioRef.current?.pause();
+      audioRef.current = null;
+      if (typeof window !== "undefined" && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+      utteranceRef.current = null;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (audioRef.current) {
+      audioRef.current.playbackRate = speed;
+      audioRef.current.preservesPitch = true;
+    }
+    if (utteranceRef.current) utteranceRef.current.rate = speed;
+  }, [speed]);
+
+  const stopPlayback = () => {
+    playbackIdRef.current += 1;
+    playingRef.current = false;
+    audioRef.current?.pause();
+    if (audioRef.current) {
+      audioRef.current.currentTime = 0;
+      audioRef.current = null;
+    }
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+    utteranceRef.current = null;
+    setIsPlaying(false);
+  };
+
+  const handlePlayback = () => {
+    if (playingRef.current) {
+      stopPlayback();
+      return;
+    }
+
+    stopPlayback();
+    const playbackId = playbackIdRef.current + 1;
+    playbackIdRef.current = playbackId;
+    playingRef.current = true;
+    setIsPlaying(true);
+    setAudioError(false);
+
+    const finishPlayback = () => {
+      if (playbackIdRef.current !== playbackId) return;
+      playingRef.current = false;
+      utteranceRef.current = null;
+      audioRef.current = null;
+      setIsPlaying(false);
+    };
+
+    const speakFallback = () => {
+      if (playbackIdRef.current !== playbackId) return;
+      if (!fallbackText || typeof window === "undefined" || !("speechSynthesis" in window)) {
+        setAudioError(true);
+        finishPlayback();
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(fallbackText);
+      utterance.lang = "ja-JP";
+      utterance.rate = speed;
+      utterance.onstart = () => {
+        if (playbackIdRef.current === playbackId) setIsPlaying(true);
+      };
+      utterance.onend = finishPlayback;
+      utterance.onerror = (event) => {
+        if (event.error !== "canceled" && event.error !== "interrupted") {
+          setAudioError(true);
+        }
+        finishPlayback();
+      };
+      utteranceRef.current = utterance;
+      window.speechSynthesis.speak(utterance);
+    };
+
+    if (!audioSrc) {
+      speakFallback();
+      return;
+    }
+
+    const audio = new Audio(audioSrc);
+    audio.playbackRate = speed;
+    audio.preservesPitch = true;
+    audioRef.current = audio;
+    audio.addEventListener("ended", finishPlayback, { once: true });
+    audio.addEventListener("error", speakFallback, { once: true });
+    audio.play().catch(speakFallback);
+  };
+
+  // Selalu tampilkan tombol pada daftar kosakata, termasuk saat rekaman tidak ada.
   return (
-    <div className="mt-2 flex justify-end">
-      <PracticalAudioButton
-        src={audioSrc}
-        fallbackText={audioSrc ? undefined : fallbackText}
-        label="Dengar"
-      />
+    <div className="mt-2 flex min-h-10 justify-end">
+      <div className="flex shrink-0 flex-col items-end gap-1">
+        <AudioButton
+          onClick={handlePlayback}
+          playing={isPlaying}
+          ariaLabel={isPlaying ? "Hentikan audio" : `Dengarkan ${wordText || "kosakata Jepang"}`}
+          variant="icon"
+        />
+        {audioError && (
+          <span role="status" className="text-right text-[9px] text-[#E7A1A1]">
+            Audio tidak dapat diputar.
+          </span>
+        )}
+      </div>
     </div>
   );
 }
