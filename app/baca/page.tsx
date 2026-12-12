@@ -219,7 +219,7 @@ setSelectedStory(story);
     <div className="fude-reading-page max-w-5xl mx-auto space-y-8 pb-10">
       
       {/* STICKY HEADER (PERSIS KAYAK HALAMAN BELAJAR) */}
-            <div className="flex items-center justify-between gap-3">
+            <div className="flex items-center justify-end gap-3">
         <BackButton
           label="Kembali"
           onClick={() => {
