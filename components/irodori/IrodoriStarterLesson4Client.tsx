@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import IrodoriConversation from "@/components/IrodoriConversation";
 import JapaneseReading from "@/components/JapaneseReading";
+import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import { formatGrammarNotation } from "@/lib/japanese-text";
 import {
   completeIrodoriLesson,
@@ -633,6 +634,7 @@ export default function IrodoriPemulaLessonFourClient({ data }: { data: IrodoriS
                 >
                   {item.jp}
                 </JapaneseReading>
+              <IrodoriVocabularyAudioButton word={item.jp} reading={item.reading} />
             </article>
           ))}
         </div>
