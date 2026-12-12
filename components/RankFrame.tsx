@@ -1,6 +1,11 @@
 "use client";
 
-import type { CSSProperties, ReactNode } from "react";
+import {
+  useEffect,
+  useSyncExternalStore,
+  type CSSProperties,
+  type ReactNode,
+} from "react";
 import { RANKS, getRankForLevel } from "@/lib/gamification";
 
 /**
@@ -119,6 +124,51 @@ function Crown({ kind }: { kind: "gold" | "prism" }) {
   );
 }
 
+// ---------------------------------------------------------------------------
+// Pratinjau rank lewat console (hanya mode development, tidak mengubah data).
+//   fudeRankPreview(28)  -> semua bingkai tampil seperti level 28 (Shogun)
+//   fudeRankPreview()    -> kembali ke level asli
+// ---------------------------------------------------------------------------
+const PREVIEW_EVENT = "fude-rank-preview";
+const IS_DEV = process.env.NODE_ENV !== "production";
+
+type PreviewWindow = Window & {
+  __fudeRankPreview?: number | null;
+  fudeRankPreview?: (level?: number | null) => void;
+};
+
+function subscribePreview(onChange: () => void) {
+  window.addEventListener(PREVIEW_EVENT, onChange);
+  return () => window.removeEventListener(PREVIEW_EVENT, onChange);
+}
+
+const getPreview = () => (window as PreviewWindow).__fudeRankPreview ?? null;
+const getServerPreview = () => null;
+
+function registerPreviewHelper() {
+  const target = window as PreviewWindow;
+  if (target.fudeRankPreview) return;
+
+  target.fudeRankPreview = (value) => {
+    const next =
+      typeof value === "number" && Number.isFinite(value)
+        ? Math.max(1, Math.floor(value))
+        : null;
+    target.__fudeRankPreview = next;
+    window.dispatchEvent(new Event(PREVIEW_EVENT));
+    console.info(
+      next === null
+        ? "Pratinjau rank dimatikan (memakai level asli)."
+        : `Pratinjau rank: tampil seperti level ${next}.`
+    );
+  };
+
+  console.info(
+    "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36). " +
+      "fudeRankPreview() untuk reset. Hanya mengubah tampilan, bukan data."
+  );
+}
+
 type RankFrameProps = {
   /** Level pemain; menentukan rank dan tampilan bingkai. */
   level: number;
@@ -142,7 +192,13 @@ export default function RankFrame({
   overlay,
   children,
 }: RankFrameProps) {
-  const tierIndex = getRankTier(level);
+  const preview = useSyncExternalStore(subscribePreview, getPreview, getServerPreview);
+
+  useEffect(() => {
+    if (IS_DEV) registerPreviewHelper();
+  }, []);
+
+  const tierIndex = getRankTier(IS_DEV && preview !== null ? preview : level);
   const tier = TIERS[tierIndex];
   const thickness = compact ? tier.thickness[0] : tier.thickness[1];
   const glowBlur = compact ? 10 : 24;
