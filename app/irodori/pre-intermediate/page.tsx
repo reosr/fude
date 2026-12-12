@@ -38,9 +38,6 @@ export default function IrodoriPreIntermediatePage() {
 
   return (
     <main className="fude-irodori-course-list mx-auto max-w-5xl space-y-7 pb-12">
-      <Link href="/irodori" className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] hover:border-[#B79ADE]/40">
-        <ArrowLeft size={15} /> Semua level Irodori
-      </Link>
       <header className="relative isolate overflow-hidden rounded-[28px] border border-[#80619B]/45 bg-gradient-to-br from-[#392B4D] via-[#1B1917] to-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
         <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[#D9C2F4]/[0.08]">彩</div>
         <div className="relative z-10">
