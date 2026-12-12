@@ -9,7 +9,7 @@ import {
   awardChapterCompletionOnce,
 } from "../../lib/gamification";
 import LevelBadge from "../../components/LevelBadge";
-import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X, Volume2 } from "lucide-react";
+import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X } from "lucide-react";
 import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
