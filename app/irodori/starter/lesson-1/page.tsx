@@ -5,6 +5,9 @@ import { Suspense } from "react";
 import IrodoriPemulaLessonOneClient from "@/components/irodori/IrodoriStarterLessonOneClient";
 import { lessonData } from "@/components/irodori/data/IrodoriStarterLessonOneData";
 
+// Halaman memakai connection() untuk render saat request, jadi tidak divalidasi sebagai instant route.
+export const instant = false;
+
 async function IrodoriStarterLessonOneContent() {
   await connection();
   return <IrodoriPemulaLessonOneClient data={lessonData} />;
