@@ -417,6 +417,7 @@ export default function Profil() {
   ).size;
 
   const levelInfo = getLevelInfo(totalXp);
+    const rankStyle = useRankStyle(levelInfo.level);
   const unlockedBab = Math.min(50, currentBab);
   const progressPercent = Math.round((completedBab / 50) * 100);
 
