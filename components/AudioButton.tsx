@@ -66,12 +66,12 @@ export default function AudioButton({
       aria-pressed={playing}
       title={playing ? playingLabel : label}
       className={
-        "relative inline-flex h-9 w-9 items-center justify-center rounded-full transition-colors " +
+        "relative inline-flex h-10 w-10 md:h-9 md:w-9 items-center justify-center rounded-full transition-colors " +
         focusRing +
         " " +
         (playing
           ? "bg-[#C93438]/15 text-[#F06A6E]"
-          : "text-[#A3A099] hover:bg-[#262523] hover:text-[#EAE6DD]") +
+          : "bg-[#B8860B]/10 text-[#D9B66D] md:bg-transparent md:text-[#A3A099] md:hover:bg-[#262523] md:hover:text-[#EAE6DD]") +
         " " +
         className
       }
