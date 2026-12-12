@@ -12,6 +12,7 @@ import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 import { AdminAccessProvider } from "@/components/AdminAccessProvider";
 import FudeThemeManager from "@/components/FudeThemeManager";
 import ScrollbarAutoHide from "@/components/ScrollbarAutoHide";
+import PwaRegister from "@/components/PwaRegister";
 
 // Font untuk tulisan Jepang (kanji/kana)
 
@@ -25,7 +26,14 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Fude — Belajar Bahasa Jepang",
-  description: "Belajar bahasa Jepang dari nol sampai N1.", manifest: "/manifest.webmanifest", icons: { apple: "/icons/apple-touch-icon.png" }, appleWebApp: { capable: true, title: "Fude", statusBarStyle: "black-translucent" },
+  description: "Belajar bahasa Jepang dari nol sampai N1.",
+  manifest: "/manifest.webmanifest",
+  icons: { apple: "/icons/apple-touch-icon.png" },
+  appleWebApp: {
+    capable: true,
+    title: "Fude",
+    statusBarStyle: "black-translucent",
+  },
 };
 
 export const viewport: Viewport = {
@@ -58,6 +66,7 @@ export default function RootLayout({
             <FudeThemeManager />
             <ScrollbarAutoHide />
             <FudeSyncManager />
+            <PwaRegister />
 
             {/* EFEK ORBS DI BACKGROUND */}
             <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
