@@ -1583,7 +1583,7 @@ type RankFrameProps = {
 // Hanya tampilan penuh (profil); mode ringkas (dock) tidak memakainya.
 // ---------------------------------------------------------------------------
 type LightExtra = {
-  wings: 0 | 1 | 2;
+  wings: 0 | 1 | 2 | 3;
   halo: boolean;
   pillar: number;
   motes: number;
