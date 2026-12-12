@@ -2098,6 +2098,8 @@ export default function RankFrame({
             })}
           </span>
         ))} */}
+
+        
       </div>
 
       {/* Cincin utama */}
