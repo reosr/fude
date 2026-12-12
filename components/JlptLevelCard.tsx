@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useSyncExternalStore } from "react";
 import { Check } from "lucide-react";
@@ -7,7 +8,7 @@ import { getCompletedJlptSetIds } from "@/lib/study-progress";
 
 interface JlptLevelCardProps {
   level: string;
-  kanji: string;
+  image: string;
   featured?: boolean;
 }
 
@@ -38,7 +39,7 @@ function countForLevel(snapshot: string, level: string): number {
   return snapshot.split("|").filter((id) => pattern.test(id)).length;
 }
 
-export default function JlptLevelCard({ level, kanji, featured = false }: JlptLevelCardProps) {
+export default function JlptLevelCard({ level, image, featured = false }: JlptLevelCardProps) {
   const snapshot = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
   const done = countForLevel(snapshot, level);
 
@@ -49,23 +50,26 @@ export default function JlptLevelCard({ level, kanji, featured = false }: JlptLe
         featured ? "col-span-2 md:col-span-1" : ""
       }`}
     >
-      <span
+      <Image
+        src={image}
+        alt=""
+        fill
+        sizes="(max-width: 768px) 50vw, 20vw"
+        unoptimized
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-5 -right-1 select-none font-serif text-[7rem] leading-none text-[#B8860B]/[0.12] transition-transform duration-500 group-hover:scale-110"
-      >
-        {kanji}
-      </span>
-      <div className="fude-home-jlpt-overlay absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+        className="absolute inset-0 h-full w-full object-cover opacity-70 transition-all duration-500 group-hover:scale-110 group-hover:opacity-100"
+      />
+      <div className="fude-home-jlpt-overlay absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
 
-      <span className="relative z-10 text-4xl font-black text-[#EAE6DD] transition-colors group-hover:text-[#B8860B]">
+      <span className="relative z-10 text-4xl font-black text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] transition-colors group-hover:text-[#B8860B]">
         {level}
       </span>
-      <span className="relative z-10 mt-1 text-[10px] font-bold uppercase tracking-widest text-[#EAE6DD]/70">
+      <span className="relative z-10 mt-1 text-[10px] font-bold uppercase tracking-widest text-white/80 drop-shadow-md">
         Latihan Soal
       </span>
 
       {done > 0 && (
-        <span className="relative z-10 mt-2 inline-flex items-center gap-1 rounded-full border border-[#B8860B]/40 bg-[#B8860B]/15 px-2 py-0.5 text-[10px] font-bold text-[#B8860B]">
+        <span className="relative z-10 mt-2 inline-flex items-center gap-1 rounded-full border border-[#B8860B]/50 bg-black/55 px-2 py-0.5 text-[10px] font-bold text-[#D9A82B] backdrop-blur-sm">
           <Check size={10} aria-hidden="true" />
           {done} set selesai
         </span>
