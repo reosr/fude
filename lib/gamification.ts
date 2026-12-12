@@ -332,6 +332,36 @@ function appendTransaction(
 }
 
 // =====================================================
+// RANKS
+// =====================================================
+
+// Jalur peringkat pemain. `from` adalah level pertama untuk rank tersebut.
+// Dipakai getLevelInfo dan halaman profil, jadi ubah di sini saja.
+export const RANKS = [
+  { name: "Minarai", kanji: "見習い", from: 1 },
+  { name: "Kenshi", kanji: "剣士", from: 3 },
+  { name: "Bushi", kanji: "武士", from: 6 },
+  { name: "Samurai", kanji: "侍", from: 10 },
+  { name: "Hatamoto", kanji: "旗本", from: 15 },
+  { name: "Daimyo", kanji: "大名", from: 21 },
+  { name: "Shogun", kanji: "将軍", from: 28 },
+  { name: "Tenkaichi", kanji: "天下一", from: 36 },
+] as const;
+
+export type FudeRank = (typeof RANKS)[number];
+
+export function getRankForLevel(level: number): FudeRank {
+  const safeLevel = Math.max(1, Math.floor(level));
+  let current: FudeRank = RANKS[0];
+
+  for (const rank of RANKS) {
+    if (safeLevel >= rank.from) current = rank;
+  }
+
+  return current;
+}
+
+// =====================================================
 // PROGRESSIVE EXP LEVEL
 // =====================================================
 
@@ -388,15 +418,7 @@ export function getLevelInfo(totalXp: number): LevelInfo {
     requiredExp - currentExp
   );
 
-  let rank = "Kenshi";
-
-  if (level >= 4 && level <= 6) {
-    rank = "Samurai";
-  }
-
-  if (level >= 7) {
-    rank = "Shogun";
-  }
+  const rank: string = getRankForLevel(level).name;
 
   return {
     level,
