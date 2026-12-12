@@ -148,7 +148,7 @@ export default function XpRing({ size, showLevel = true, children }: XpRingProps
           <span
             className="absolute left-1/2 -translate-x-1/2 rounded-full px-1.5 text-[9px] font-black leading-[14px] tabular-nums shadow-md"
             style={{
-              bottom: -5,
+              bottom: 0,
               background: "rgb(var(--fp-accent, 201 52 56))",
               color: "rgb(var(--fp-on-accent, 255 255 255))",
               border: "1.5px solid rgb(var(--fp-bg, 18 17 16))",
