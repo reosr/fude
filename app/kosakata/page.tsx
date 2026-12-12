@@ -76,6 +76,8 @@ export default function Kosakata() {
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [isPlayingVocab, setIsPlayingVocab] = useState(false);
+  const [playingVocabKey, setPlayingVocabKey] = useState<string | null>(null);
+  const playingVocabKeyRef = useRef<string | null>(null);
 
   useEffect(() => {
     const requestedCategory = new URLSearchParams(window.location.search).get("category");
@@ -163,51 +165,77 @@ export default function Kosakata() {
   }, [speed]);
 
   const stopVocab = () => {
-  audioRef.current?.pause();
-  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-  setIsPlayingVocab(false);
-};
+    audioRef.current?.pause();
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    playingVocabKeyRef.current = null;
+    setPlayingVocabKey(null);
+    setIsPlayingVocab(false);
+  };
 
-const playVocab = (kana: string, audioUrl?: string) => {
-  // Klik lagi saat sedang memutar = berhenti.
-  if (isPlayingVocab) {
+  const playVocab = (kana: string, audioUrl?: string, wordKey = kana) => {
+    // Klik tombol yang sedang aktif untuk menghentikan audio.
+    if (playingVocabKeyRef.current === wordKey) {
+      stopVocab();
+      return;
+    }
+
+    // Hentikan audio sebelumnya sebelum memutar kosakata lain.
     stopVocab();
-    return;
-  }
+    playingVocabKeyRef.current = wordKey;
 
-  if (audioRef.current) {
-    audioRef.current.pause();
-    audioRef.current.currentTime = 0;
-  }
-  const audio = new Audio(audioUrl || `/audio/vocab/${encodeURIComponent(kana)}.mp3`);
-  audio.playbackRate = speed;
-  audio.preservesPitch = true;
-  audioRef.current = audio;
+    let usedSpeechFallback = false;
+    const startPlayback = () => {
+      if (playingVocabKeyRef.current !== wordKey) return;
+      setPlayingVocabKey(wordKey);
+      setIsPlayingVocab(true);
+    };
+    const finishPlayback = () => {
+      if (playingVocabKeyRef.current !== wordKey) return;
+      playingVocabKeyRef.current = null;
+      setPlayingVocabKey(null);
+      setIsPlayingVocab(false);
+    };
 
-  let usedSpeechFallback = false;
-  const speakFallback = () => {
-    if (usedSpeechFallback || !("speechSynthesis" in window)) return;
-    usedSpeechFallback = true;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(kana);
-    utterance.lang = "ja-JP";
-    utterance.rate = speed;
-    utterance.onstart = () => setIsPlayingVocab(true);
-    utterance.onend = () => setIsPlayingVocab(false);
-    utterance.onerror = (event) => {
-      if (event.error !== "canceled" && event.error !== "interrupted") {
-        setIsPlayingVocab(false);
+    const speakFallback = () => {
+      if (usedSpeechFallback) return;
+      usedSpeechFallback = true;
+      if (!("speechSynthesis" in window)) {
+        finishPlayback();
+        return;
       }
-    };
-    window.speechSynthesis.speak(utterance);
+
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(kana);
+      utterance.lang = "ja-JP";
+      utterance.rate = speed;
+      utterance.onstart = startPlayback;
+      utterance.onend = finishPlayback;
+      utterance.onerror = (event) => {
+        if (event.error !== "canceled" && event.error !== "interrupted") {
+          finishPlayback();
+        }
+      };
+      window.speechSynthesis.speak(utterance);
     };
 
-    audio.addEventListener("playing", () => setIsPlayingVocab(true));
-    audio.addEventListener("ended", () => setIsPlayingVocab(false));
+    // Irodori tidak memakai path audio Minna. Tanpa rekaman, langsung gunakan TTS.
+    const resolvedAudioUrl = audioUrl
+      || (sourceFilter === "irodori" ? undefined : `/audio/vocab/${encodeURIComponent(kana)}.mp3`);
+
+    if (!resolvedAudioUrl) {
+      speakFallback();
+      return;
+    }
+
+    const audio = new Audio(resolvedAudioUrl);
+    audio.playbackRate = speed;
+    audio.preservesPitch = true;
+    audioRef.current = audio;
+
+    audio.addEventListener("playing", startPlayback);
+    audio.addEventListener("ended", finishPlayback);
     audio.addEventListener("error", speakFallback, { once: true });
-    audio.play().catch(() => {
-      if (audio.error) speakFallback();
-    });
+    audio.play().catch(speakFallback);
   };
 
   if (!isLoaded) return null;
@@ -349,17 +377,22 @@ const playVocab = (kana: string, audioUrl?: string) => {
         {filteredVocab.map((v) => {
           // Lebar kolom kiri dibuat tetap agar garis pemisah sejajar di semua card.
           const kanjiColWidth = "w-[38%]";
-          const cardImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
+          const vocabKey = `${v.kanji}-${v.kana}`;
+          const cardImage = imageMap[vocabKey] || bgImages[0];
           const verbType = v.verbType;
 
           return (
-            <button
-              key={`${v.kanji}-${v.kana}`}
-              type="button"
-              onClick={() => setSelectedWord(v)}
-              aria-label={`Lihat detail kosakata ${v.kanji}, ${v.meaning}`}
-              className="fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-2xl border border-[#3A3732] bg-[#1E1D1B] text-left shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#D6AD4F]/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#171615]"
+            <article
+              key={vocabKey}
+              className="fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-2xl border border-[#3A3732] bg-[#1E1D1B] text-left shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#D6AD4F]/60 hover:shadow-xl"
             >
+              <button
+                type="button"
+                onClick={() => setSelectedWord(v)}
+                aria-label={`Lihat detail kosakata ${v.kanji}, ${v.meaning}`}
+                className="absolute inset-0 z-0 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#171615]"
+              />
+
               <Image
                 src={cardImage}
                 alt=""
@@ -367,13 +400,13 @@ const playVocab = (kana: string, audioUrl?: string) => {
                 sizes="(max-width: 768px) 100vw, 33vw"
                 unoptimized
                 aria-hidden="true"
-                className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-30 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
+                className="pointer-events-none fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-30 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
               />
 
-              <div className="fude-akari-photo-card__wash fude-akari-photo-card__wash--horizontal absolute inset-0 bg-gradient-to-r from-[#171615]/20 via-[#1E1D1B]/85 to-[#171615]/95" />
-              <div className="fude-akari-photo-card__edge absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[#1E1D1B]/60" />
+              <div className="pointer-events-none fude-akari-photo-card__wash fude-akari-photo-card__wash--horizontal absolute inset-0 bg-gradient-to-r from-[#171615]/20 via-[#1E1D1B]/85 to-[#171615]/95" />
+              <div className="pointer-events-none fude-akari-photo-card__edge absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[#1E1D1B]/60" />
 
-              <div className="relative z-10 flex h-full w-full min-w-0 items-stretch">
+              <div className="pointer-events-none relative z-10 flex h-full w-full min-w-0 items-stretch">
                 <div className={`fude-akari-photo-card__rail ${kanjiColWidth} relative flex shrink-0 flex-col items-center justify-center gap-2 overflow-hidden border-r border-white/10 px-3 py-3`}>
                   <span className="absolute left-3 top-3 h-1 w-6 rounded-full bg-[#D6AD4F]/80" />
                   <FitText
@@ -391,7 +424,7 @@ const playVocab = (kana: string, audioUrl?: string) => {
                 </div>
 
                 <div className="flex min-w-0 flex-1 flex-col justify-center gap-2 px-3 py-2.5">
-                  <div className="flex min-w-0 items-center justify-end">
+                  <div className={`flex min-w-0 items-center justify-end ${sourceFilter === "irodori" ? "pr-9" : ""}`}>
                     <span
                       title={getVocabSourceLabel(v)}
                       className="fude-akari-photo-card__label inline-flex max-w-full items-center truncate rounded-md border border-[#D6AD4F]/20 bg-[#26231F]/85 px-2 py-1 text-[9px] font-bold leading-none text-[#D8C79E] shadow-sm backdrop-blur-md"
@@ -412,10 +445,21 @@ const playVocab = (kana: string, audioUrl?: string) => {
                   />
                 </div>
               </div>
-            </button>
+
+              {sourceFilter === "irodori" && (
+                <div className="absolute right-1.5 top-1.5 z-20">
+                  <AudioButton
+                    variant="icon"
+                    playing={isPlayingVocab && playingVocabKey === vocabKey}
+                    label="Dengarkan"
+                    ariaLabel={`Dengarkan ${v.kanji}`}
+                    onClick={() => playVocab(v.kana, v.audioUrl, vocabKey)}
+                  />
+                </div>
+              )}
+            </article>
           );
         })}
-
         {filteredVocab.length === 0 && (
           <div className="col-span-full text-center py-10 text-[#A3A099]">
             Tidak ada kosakata yang cocok dengan pencarian &quot;{search}&quot;.
@@ -487,7 +531,7 @@ const playVocab = (kana: string, audioUrl?: string) => {
 
                 <div className="flex gap-3 justify-center mt-6">
                   <AudioButton
-                    variant="pill"
+                    variant={sourceFilter === "irodori" ? "icon" : "pill"}
                     tone="red"
                     playing={isPlayingVocab}
                     label="Dengar Suara"
@@ -496,7 +540,8 @@ const playVocab = (kana: string, audioUrl?: string) => {
                       selectedWord.kana,
                       sourceFilter === "irodori"
                         ? selectedWord.audioUrl
-                        : selectedWord.minnaAudioUrl
+                        : selectedWord.minnaAudioUrl,
+                      `${selectedWord.kanji}-${selectedWord.kana}`
                     )}
                   />
                 </div>
