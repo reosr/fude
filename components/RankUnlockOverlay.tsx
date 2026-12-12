@@ -1,16 +1,17 @@
 "use client";
 
-import { useCallback, useEffect, useState, type CSSProperties } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { Sparkles, Star } from "lucide-react";
-import RankFrame, { useRankSide } from "@/components/RankFrame";
+import RankFrame from "@/components/RankFrame";
+import ProfilePicture from "@/components/ProfilePicture";
 import {
   consumePendingRankUnlocks,
-  DEFAULT_PROFILE,
   getFudeProfile,
   PROFILE_UPDATED_EVENT,
   RANK_UNLOCK_EVENT,
   type RankUnlockNotice,
 } from "@/lib/gamification";
+import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
 
 const PARTICLES = Array.from({ length: 18 }, (_, index) => {
   const angle = (index / 18) * Math.PI * 2;
@@ -22,16 +23,6 @@ const PARTICLES = Array.from({ length: 18 }, (_, index) => {
     size: index % 3 === 0 ? 7 : 4,
   };
 });
-
-function getProfilePhotoStyle(profile: ReturnType<typeof getFudeProfile>): CSSProperties {
-  if (!profile.photoDataUrl) return {};
-  return {
-    backgroundImage: `url("${profile.photoDataUrl}")`,
-    backgroundSize: `${Math.max(100, (profile.photoZoom ?? 1) * 100)}% auto`,
-    backgroundPosition: `${profile.photoPositionX ?? 50}% ${profile.photoPositionY ?? 50}%`,
-    backgroundRepeat: "no-repeat",
-  };
-}
 
 const UNLOCK_CSS = `
 @keyframes ru-backdrop-in {
@@ -130,8 +121,8 @@ const UNLOCK_CSS = `
 export default function RankUnlockOverlay() {
   const [queue, setQueue] = useState<RankUnlockNotice[]>([]);
   const [ready, setReady] = useState(false);
-  const [profile, setProfile] = useState(DEFAULT_PROFILE);
-  const side = useRankSide();
+  const [profile, setProfile] = useState(getFudeProfile);
+  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const active = queue[0] ?? null;
   const activeId = active?.id ?? null;
 
@@ -158,6 +149,34 @@ export default function RankUnlockOverlay() {
     return () => {
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
       window.removeEventListener("storage", refreshProfile);
+    };
+  }, []);
+
+  useEffect(() => {
+    let mounted = true;
+    let currentUrl: string | null = null;
+
+    const loadPhoto = async () => {
+      try {
+        const blob = await getProfilePhoto();
+        if (!mounted) return;
+
+        const nextUrl = blob ? URL.createObjectURL(blob) : null;
+        if (currentUrl) URL.revokeObjectURL(currentUrl);
+        currentUrl = nextUrl;
+        setPhotoSrc(nextUrl);
+      } catch (error) {
+        console.error("Gagal memuat foto untuk preview rank:", error);
+      }
+    };
+
+    void loadPhoto();
+    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadPhoto);
+
+    return () => {
+      mounted = false;
+      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadPhoto);
+      if (currentUrl) URL.revokeObjectURL(currentUrl);
     };
   }, []);
 
@@ -245,29 +264,21 @@ export default function RankUnlockOverlay() {
           <div className="ru-core-flash absolute left-1/2 top-1/2 h-36 w-36 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.95)_0%,rgba(255,221,153,0.58)_25%,rgba(176,139,255,0.2)_58%,transparent_75%)] blur-xl" />
 
           <div className="ru-frame-reveal relative z-10 h-52 w-52 sm:h-56 sm:w-56">
-            <RankFrame level={active.level} tier={active.tier} variant="aura" side={side} className="h-full w-full">
-              <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-[radial-gradient(circle_at_50%_48%,#25212B_0%,#111115_62%,#070709_100%)]">
-                <div className="ru-item-glow absolute left-1/2 top-1/2 h-[88%] w-[88%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(255,235,185,0.24)_0%,rgba(181,143,255,0.1)_42%,transparent_72%)] blur-xl" />
-
-                <div className="relative z-10 h-full w-full overflow-hidden rounded-full bg-[#171719]">
-                  {profile.photoDataUrl ? (
-                    <div
-                      className="absolute inset-0"
-                      style={getProfilePhotoStyle(profile)}
-                      role="img"
-                      aria-label="Foto profil"
-                    />
-                  ) : (
-                    <div className="flex h-full w-full items-center justify-center bg-[radial-gradient(circle_at_35%_25%,#3A3540,#171719_68%)]">
-                      <span className="font-mincho text-5xl font-semibold text-[#F0E5C7] sm:text-6xl">
-                        {profile.avatar || "筆"}
-                      </span>
-                    </div>
-                  )}
-                  <div className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_35%_25%,rgba(255,255,255,0.22),transparent_48%)]" />
-                  <div className="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-t from-black/15 via-transparent to-white/5" />
-                  <span className="ru-item-twinkle pointer-events-none absolute right-[18%] top-[18%] text-sm text-[#FFF2C8] drop-shadow-[0_0_8px_rgba(255,240,190,0.9)]">✦</span>
-                </div>
+            <RankFrame
+              level={active.level}
+              tier={active.tier}
+              className="h-full w-full"
+              innerBackground="#171719"
+            >
+              <div className="flex h-full w-full items-center justify-center">
+                <ProfilePicture
+                  photoPositionX={profile.photoPositionX}
+                  photoPositionY={profile.photoPositionY}
+                  photoZoom={profile.photoZoom}
+                  photoSrc={photoSrc}
+                  size={180}
+                  className="border border-[#D7C28E]/55 shadow-[0_0_24px_rgba(0,0,0,0.55)]"
+                />
               </div>
             </RankFrame>
           </div>
