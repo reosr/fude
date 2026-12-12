@@ -93,7 +93,7 @@ export default function Dashboard() {
   }));
 
   return (
-    <div className="space-y-8 pb-10">
+    <div className="space-y-8 pb-28">
       <HomeOverview babTitles={babTitles} />
       <LearningJourneyOverview />
 
