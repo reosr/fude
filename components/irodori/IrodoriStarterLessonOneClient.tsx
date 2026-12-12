@@ -40,6 +40,26 @@ function renderJapaneseOption(option: string) {
 }
 
 export default function IrodoriPemulaLessonOneClient({ data }: { data: IrodoriStarterLessonOneData }) {
+  const {
+    speakers,
+    morningGreetings,
+    casualMorningGreetings,
+    daytimeGreetings,
+    eveningGreetings,
+    leavingConversation,
+    friendFarewellConversation,
+    nightFarewellConversation,
+    thanksConversation,
+    thanksWithSumimasenConversation,
+    apologyConversation,
+    casualApologyConversation,
+    situationQuestions,
+    stickerQuestions,
+    vocabulary,
+    canDos,
+    canDoRatingOptions,
+    hiraganaWords,
+  } = data;
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [quizSubmitted, setQuizSubmitted] = useState(false);
   const [situationAnswers, setSituationAnswers] = useState<Record<number, string>>({});
