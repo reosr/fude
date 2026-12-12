@@ -113,7 +113,7 @@ const UNLOCK_CSS = `
 @media (max-width: 639px) {
   .ru-content {
     min-height: calc(100svh - 72px);
-    justify-content: space-between;
+    justify-content: flex-start;
   }
 }
 .ru-header {
