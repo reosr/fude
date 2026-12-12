@@ -1,10 +1,20 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Lock } from "lucide-react";
-import { RANKS } from "@/lib/gamification";
+import ProfilePicture from "@/components/ProfilePicture";
+import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
+import {
+  DEFAULT_PROFILE,
+  getFudeProfile,
+  PROFILE_UPDATED_EVENT,
+  RANKS,
+  type FudeProfile,
+} from "@/lib/gamification";
 import RankFrame, {
   RANK_TIER_COUNT,
+  UNLOCK_ALL_FRAMES,
+  getMaxUnlockedTier,
   getRankTier,
   setRankSide,
   setRankTierChoice,
@@ -16,9 +26,12 @@ import RankFrame, {
 
 /**
  * Pemilih bingkai di halaman profil: sisi (cahaya / gelap), gaya sisi cahaya (cincin / aura),
- * dan aura mana yang dipasang dari rank yang sudah terbuka. Hasilnya langsung terlihat di
- * bingkai besar di bagian atas halaman. Pilihan disimpan di browser ini.
+ * dan aura mana yang dipasang dari rank yang sudah terbuka. Setiap kotak menampilkan bingkai
+ * lengkap (sayap, lingkaran sihir, tanduk, dst.) dengan fotomu sendiri. Pilihan disimpan di browser ini.
  */
+
+// Ukuran bingkai di tiap kotak (px). Ruang kosong di atas kotak dipakai untuk mahkota, tanduk, halo, dan api aura.
+const PREVIEW_SIZE = 72;
 
 function Toggle({
   active,
@@ -51,8 +64,51 @@ export default function FrameSelector({ level }: { level: number }) {
   const variant = useRankVariant();
   const choice = useRankTierChoice();
 
+  const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
+  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  // Gerakan hanya jalan di kotak yang dipasang atau di-hover (supaya ringan); "Gerak semua" menyalakan semuanya.
+  const [animateAll, setAnimateAll] = useState(false);
+  const [hovered, setHovered] = useState<number | null>(null);
+
+  // Foto dan profil, supaya pratinjau memakai fotomu sendiri.
+  useEffect(() => {
+    let active = true;
+    let photoUrl: string | null = null;
+
+    const refreshPhoto = async () => {
+      try {
+        const blob = await getProfilePhoto();
+        if (!active) return;
+        if (photoUrl) URL.revokeObjectURL(photoUrl);
+        photoUrl = blob ? URL.createObjectURL(blob) : null;
+        setPhotoSrc(photoUrl);
+      } catch (error) {
+        console.error("Gagal memuat foto profil:", error);
+      }
+    };
+
+    const refreshProfile = () => {
+      setProfile(getFudeProfile());
+      void refreshPhoto();
+    };
+
+    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+    window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
+    window.addEventListener("storage", refreshProfile);
+    refreshProfile();
+
+    return () => {
+      active = false;
+      if (photoUrl) URL.revokeObjectURL(photoUrl);
+      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+      window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
+      window.removeEventListener("storage", refreshProfile);
+    };
+  }, []);
+
   const actualTier = getRankTier(level);
-  const equipped = choice === "auto" ? actualTier : Math.min(choice, actualTier);
+  const maxUnlocked = getMaxUnlockedTier(level);
+  const equipped = choice === "auto" ? actualTier : Math.min(choice, maxUnlocked);
   const ranks = RANKS.slice(0, RANK_TIER_COUNT);
 
   return (
@@ -69,6 +125,11 @@ export default function FrameSelector({ level }: { level: number }) {
         <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
           Pilih sisi dan aura dari rank yang sudah kamu buka. Hasilnya langsung terlihat di avatarmu.
         </p>
+        {UNLOCK_ALL_FRAMES && (
+          <p className="mt-2 inline-block rounded-lg border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.1)] px-2.5 py-1 text-[10px] font-semibold text-[rgb(var(--fp-gold-pale))]">
+            Mode pratinjau: semua bingkai dibuka sementara.
+          </p>
+        )}
 
         <div className="mt-5">
           <p className="mb-2 text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-dim))]">SISI</p>
@@ -97,17 +158,23 @@ export default function FrameSelector({ level }: { level: number }) {
         )}
 
         <div className="mt-5">
-          <div className="mb-2 flex items-center justify-between gap-3">
+          <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
             <p className="text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-dim))]">AURA</p>
-            <Toggle active={choice === "auto"} onClick={() => setRankTierChoice("auto")}>
-              OTOMATIS
-            </Toggle>
+            <div className="flex flex-wrap gap-2">
+              <Toggle active={animateAll} onClick={() => setAnimateAll((value) => !value)}>
+                GERAK SEMUA
+              </Toggle>
+              <Toggle active={choice === "auto"} onClick={() => setRankTierChoice("auto")}>
+                OTOMATIS
+              </Toggle>
+            </div>
           </div>
 
-          <div className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-6">
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4">
             {ranks.map((rank, index) => {
-              const unlocked = index <= actualTier;
+              const unlocked = index <= maxUnlocked;
               const active = unlocked && index === equipped;
+              const moving = animateAll || active || hovered === index;
 
               return (
                 <button
@@ -121,8 +188,10 @@ export default function FrameSelector({ level }: { level: number }) {
                       : `${rank.name} masih terkunci, butuh level ${rank.from}`
                   }
                   onClick={() => setRankTierChoice(index)}
+                  onMouseEnter={() => setHovered(index)}
+                  onMouseLeave={() => setHovered((current) => (current === index ? null : current))}
                   className={
-                    "relative flex flex-col items-center overflow-hidden rounded-2xl border px-1 pb-2.5 pt-5 transition-colors " +
+                    "relative flex flex-col items-center overflow-hidden rounded-2xl border px-2 pb-3 pt-[76px] transition-colors " +
                     (active
                       ? "border-[rgb(var(--fp-gold-bright)/0.8)] bg-[rgb(var(--fp-gold)/0.12)] "
                       : "border-[rgb(var(--fp-line)/0.08)] bg-[rgb(var(--fp-card-deep))] ") +
@@ -131,36 +200,48 @@ export default function FrameSelector({ level }: { level: number }) {
                       : "cursor-not-allowed")
                   }
                 >
-                  {unlocked ? (
-                    <RankFrame
-                      level={level}
-                      tier={index}
-                      compact
-                      side={side}
-                      variant={variant}
-                      still={!active}
-                      className="h-[46px] w-[46px]"
-                      innerBackground="rgb(var(--fp-card-deep))"
-                    >
-                      <div className="flex h-full w-full items-center justify-center font-serif text-[11px] font-bold leading-none text-[rgb(var(--fp-gold-pale))]">
-                        {rank.kanji}
+                  <div
+                    className="relative"
+                    style={{ width: PREVIEW_SIZE, height: PREVIEW_SIZE }}
+                  >
+                    {unlocked ? (
+                      <RankFrame
+                        level={level}
+                        tier={index}
+                        side={side}
+                        variant={variant}
+                        still={!moving}
+                        className="h-full w-full"
+                        innerBackground="rgb(var(--fp-card-deep))"
+                      >
+                        <div className="flex h-full w-full items-center justify-center">
+                          <ProfilePicture
+                            photoSrc={photoSrc}
+                            photoPositionX={profile.photoPositionX}
+                            photoPositionY={profile.photoPositionY}
+                            photoZoom={profile.photoZoom}
+                            size={PREVIEW_SIZE}
+                            className="shrink-0"
+                          />
+                        </div>
+                      </RankFrame>
+                    ) : (
+                      <div className="flex h-full w-full items-center justify-center rounded-full border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-dim))]">
+                        <Lock size={20} />
                       </div>
-                    </RankFrame>
-                  ) : (
-                    <div className="flex h-[46px] w-[46px] items-center justify-center rounded-full border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-dim))]">
-                      <Lock size={15} />
-                    </div>
-                  )}
+                    )}
+                  </div>
 
                   <p
                     className={
-                      "mt-2.5 text-[10px] font-black " +
+                      "mt-3 text-xs font-black " +
                       (unlocked ? "text-[rgb(var(--fp-text))]" : "text-[rgb(var(--fp-dim))]")
                     }
                   >
                     {rank.name}
+                    <span className="ml-1 font-serif font-bold opacity-70">{rank.kanji}</span>
                   </p>
-                  <p className="text-[9px] text-[rgb(var(--fp-dim))]">LV {rank.from}</p>
+                  <p className="text-[10px] text-[rgb(var(--fp-dim))]">LV {rank.from}</p>
                 </button>
               );
             })}
