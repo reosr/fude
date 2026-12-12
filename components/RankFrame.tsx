@@ -676,7 +676,6 @@ function WingPair({
   width,
   top,
   tilt,
-  sw = 1,
 }: {
   c: string;
   a: string;
@@ -685,8 +684,6 @@ function WingPair({
   width: number;
   top: string;
   tilt: number;
-  /** Pengali tebal garis tepi (dock memakai nilai lebih besar karena bingkainya kecil). */
-  sw?: number;
 }) {
   const height = width * 0.8;
   const blade = ([tx, ty]: [number, number]) => {
@@ -721,18 +718,18 @@ function WingPair({
                 fill="#08080c"
                 fillOpacity="0.93"
                 stroke={`rgba(${a},0.85)`}
-                strokeWidth={0.9 * sw}
+                strokeWidth="0.9"
                 strokeLinejoin="round"
               />
               {tips.map(([tx, ty], i) => (
-                <path key={i} d={`M100 48 L ${tx + 7} ${ty}`} stroke={`rgba(${c},0.55)`} strokeWidth={0.6 * sw} strokeLinecap="round" />
+                <path key={i} d={`M100 48 L ${tx + 7} ${ty}`} stroke={`rgba(${c},0.55)`} strokeWidth="0.6" strokeLinecap="round" />
               ))}
               <path
                 d={`M100 46 Q 68 ${edge[1] + 2} ${edge[0] + 18} ${edge[1] + 2}`}
                 fill="none"
                 stroke={`rgb(${hot})`}
                 strokeOpacity="0.85"
-                strokeWidth={1.1 * sw}
+                strokeWidth="1.1"
                 strokeLinecap="round"
               />
             </svg>
@@ -744,10 +741,10 @@ function WingPair({
 }
 
 // Sayap bayangan. Level 1 kecil, level 2 besar, level 3 menambah sepasang sayap bawah yang lebih kecil.
-function ShadowWings({ c, a, hot, level, sw = 1 }: { c: string; a: string; hot: string; level: 1 | 2 | 3; sw?: number }) {
+function ShadowWings({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 }) {
   return (
     <>
-      {level === 3 && <WingPair c={c} a={a} hot={hot} tips={WING_TIPS.slice(1, 4)} width={34} top="30%" tilt={-28} sw={sw} />}
+      {level === 3 && <WingPair c={c} a={a} hot={hot} tips={WING_TIPS.slice(1, 4)} width={34} top="30%" tilt={-28} />}
       <WingPair
         c={c}
         a={a}
@@ -756,14 +753,13 @@ function ShadowWings({ c, a, hot, level, sw = 1 }: { c: string; a: string; hot: 
         width={level === 1 ? 38 : 46}
         top="6%"
         tilt={0}
-        sw={sw}
       />
     </>
   );
 }
 
 // Sepasang tanduk melengkung di sisi atas bingkai; pangkalnya terselip di balik cincin.
-function ShadowHorns({ c, a, hot, level, sw = 1 }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4; sw?: number }) {
+function ShadowHorns({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4 }) {
   const scale = HORN_SCALE[level];
   const w = 20 * scale;
   const h = 28 * scale;
@@ -787,8 +783,8 @@ function ShadowHorns({ c, a, hot, level, sw = 1 }: { c: string; a: string; hot: 
             className="absolute inset-0 h-full w-full overflow-visible"
             style={{ filter: `drop-shadow(0 0 4px rgba(${c},0.85))` }}
           >
-            <path d="M30 42 C30 23 18 10 3 1 C10 13 14 25 19 42 Z" fill="#0a0a0f" stroke={`rgba(${a},0.9)`} strokeWidth={0.9 * sw} strokeLinejoin="round" />
-            <path d="M26 40 C26 25 17 14 6 5" fill="none" stroke={`rgba(${hot},0.55)`} strokeWidth={0.8 * sw} strokeLinecap="round" />
+            <path d="M30 42 C30 23 18 10 3 1 C10 13 14 25 19 42 Z" fill="#0a0a0f" stroke={`rgba(${a},0.9)`} strokeWidth="0.9" strokeLinejoin="round" />
+            <path d="M26 40 C26 25 17 14 6 5" fill="none" stroke={`rgba(${hot},0.55)`} strokeWidth="0.8" strokeLinecap="round" />
           </svg>
         </span>
       ))}
@@ -837,17 +833,17 @@ const TONE_ORDER: Record<Tone, number> = { c: 0, a: 0, k: 1, h: 2 };
 
 type Particle = { x: number; y: number; size: number; long: number; dx: number; dy: number; dur: number; delay: number; streak: boolean };
 
-function buildParticles(look: DarkLook, tierIndex: number, unit = 1): Particle[] {
+function buildParticles(look: DarkLook, tierIndex: number): Particle[] {
   const rand = seeded(tierIndex * 389 + 5);
   const make = (streak: boolean): Particle => {
     const dur = (streak ? 1.8 + rand() * 1.6 : 2.6 + rand() * 2.4) / Math.max(0.8, look.reach * 0.8);
     return {
       x: -4 + rand() * 108,
       y: streak ? 30 + rand() * 40 : 38 + rand() * 38,
-      size: Math.max(1, (streak ? 1.6 + rand() * 1.4 : 3 + rand() * 3) * unit),
-      long: (streak ? 14 + rand() * 20 : 0) * unit,
-      dx: (rand() - 0.5) * (streak ? 14 : 46) * unit,
-      dy: -(streak ? 90 + rand() * 80 : 70 + rand() * 90) * look.reach * unit,
+      size: streak ? 1.6 + rand() * 1.4 : 3 + rand() * 3,
+      long: streak ? 14 + rand() * 20 : 0,
+      dx: (rand() - 0.5) * (streak ? 14 : 46),
+      dy: -(streak ? 90 + rand() * 80 : 70 + rand() * 90) * look.reach,
       dur,
       delay: -rand() * dur,
       streak,
@@ -898,15 +894,6 @@ function buildArcs(count: number, tierIndex: number): Arc[] {
 // Pita tipis untuk lingkar bertanda.
 const TICK_MASK = "radial-gradient(circle closest-side, transparent 90%, #000 91%, #000 100%)";
 
-/**
- * true  = dock (compact) menampilkan semua hiasan sisi gelap seperti di profil: sayap, tanduk, lingkaran sihir,
- *         aksara kanji, kilat, orb, dan serpihan. Ukuran piksel diskalakan mengikuti lebar bingkai.
- * false = dock memakai versi ringkas (tanpa sayap, tanduk, lingkaran sihir, aksara, kilat; orb dan serpihan dibatasi).
- */
-const DOCK_FULL = true;
-/** Skala piksel dock terhadap profil (bingkai dock sekitar 56-64px, profil 164px). */
-const DOCK_UNIT = 0.36;
-
 function DarkFrame({
   tierIndex,
   className,
@@ -927,10 +914,6 @@ function DarkFrame({
   children: ReactNode;
 }) {
   const look = DARK_LOOKS[tierIndex];
-  // lite = dock versi ringkas; u = skala piksel (1 di profil); sw = pengali tebal garis tipis.
-  const lite = compact && !DOCK_FULL;
-  const u = compact && DOCK_FULL ? DOCK_UNIT : 1;
-  const sw = u < 1 ? 2.2 : 1;
   const c = look.color;
   const a = look.accent;
   const hot = look.hot;
@@ -938,14 +921,14 @@ function DarkFrame({
   const k = look.corona;
   const thickness = compact ? look.thickness[0] : look.thickness[1];
   const ringBase = tierIndex === 0 ? "linear-gradient(135deg,#4a4a55,#15151a)" : obsidian(c, a);
-  const boltCount = lite ? 0 : look.bolts;
-  const shardCount = lite ? Math.min(look.shards, 4) : look.shards;
+  const boltCount = compact ? 0 : look.bolts;
+  const shardCount = compact ? Math.min(look.shards, 4) : look.shards;
 
   const tones: Record<Tone, string> = { c, a, h: hot, k: "0,0,0" };
 
   // Lapisan: warna dulu, asap hitam di atasnya, urat cahaya paling atas. Dock hanya 3 lapisan.
   const layers = useMemo(() => {
-    const picked = lite ? look.layers.slice(0, 3) : look.layers;
+    const picked = compact ? look.layers.slice(0, 3) : look.layers;
     return picked
       .map((layer, index) => ({ layer, index }))
       .sort((p, q) => TONE_ORDER[p.layer.tone] - TONE_ORDER[q.layer.tone] || p.index - q.index)
@@ -953,10 +936,10 @@ function DarkFrame({
         layer,
         image: noiseImage(layer.tone === "c" ? c : layer.tone === "a" ? a : layer.tone === "h" ? hot : "0,0,0", layer.fx, layer.fy, layer.seed),
       }));
-  }, [look, lite, c, a, hot]);
+  }, [look, compact, c, a, hot]);
 
-  const particles = useMemo(() => (lite ? [] : buildParticles(look, tierIndex, u)), [look, tierIndex, lite, u]);
-  const arcs = useMemo(() => (lite ? [] : buildArcs(look.arcs, tierIndex)), [look.arcs, tierIndex, lite]);
+  const particles = useMemo(() => (compact ? [] : buildParticles(look, tierIndex)), [look, tierIndex, compact]);
+  const arcs = useMemo(() => (compact ? [] : buildArcs(look.arcs, tierIndex)), [look.arcs, tierIndex, compact]);
 
   const rootStyle = {
     "--rf-c": c,
@@ -982,10 +965,10 @@ function DarkFrame({
             style={{
               left: "-30%",
               right: "-30%",
-              top: lite ? "-70%" : "-95%",
+              top: compact ? "-70%" : "-95%",
               bottom: "-6%",
               background: `radial-gradient(ellipse 50% 62% at 50% 62%, rgba(${c},${(0.55 * g).toFixed(2)}) 0%, rgba(${c},${(0.24 * g).toFixed(2)}) 50%, transparent 100%)`,
-              filter: `blur(${lite ? 3 : 9 * u}px)`,
+              filter: `blur(${compact ? 3 : 9}px)`,
             }}
           />
         )}
@@ -995,15 +978,15 @@ function DarkFrame({
           <span
             className="rf-breathe absolute rounded-full"
             style={{
-              inset: lite ? "-30%" : "-38%",
+              inset: compact ? "-30%" : "-38%",
               background: `radial-gradient(circle closest-side, rgba(${c},${(0.4 * g).toFixed(2)}) 0 45%, rgba(${a},${(0.14 * g).toFixed(2)}) 68%, transparent 100%)`,
-              filter: `blur(${lite ? 3 : 8 * u}px)`,
+              filter: `blur(${compact ? 3 : 8}px)`,
             }}
           />
         )}
 
         {/* Lingkaran sihir di belakang foto: bintang berputar, dan cincin ganda yang berputar berlawanan */}
-        {!lite && look.sigil && (
+        {!compact && look.sigil && (
           <>
             <svg
               aria-hidden
@@ -1016,10 +999,10 @@ function DarkFrame({
                 height: "144%",
                 opacity: 0.75,
                 animationDuration: "90s",
-                filter: `drop-shadow(0 0 ${4 * u}px rgba(${c},0.85))`,
+                filter: `drop-shadow(0 0 4px rgba(${c},0.85))`,
               }}
             >
-              <path d={starPath(look.sigil.n, look.sigil.k, 96)} fill="none" stroke={`rgba(${c},0.8)`} strokeWidth={0.9 * sw} strokeLinejoin="round" />
+              <path d={starPath(look.sigil.n, look.sigil.k, 96)} fill="none" stroke={`rgba(${c},0.8)`} strokeWidth="0.9" strokeLinejoin="round" />
             </svg>
             <svg
               aria-hidden
@@ -1032,20 +1015,20 @@ function DarkFrame({
                 height: "144%",
                 opacity: 0.8,
                 animationDuration: "140s",
-                filter: `drop-shadow(0 0 ${3 * u}px rgba(${a},0.8))`,
+                filter: `drop-shadow(0 0 3px rgba(${a},0.8))`,
               }}
             >
-              <circle r="100" fill="none" stroke={`rgba(${a},0.85)`} strokeWidth={1 * sw} />
-              <circle r="87" fill="none" stroke={`rgba(${c},0.65)`} strokeWidth={0.8 * sw} strokeDasharray="2 5" />
+              <circle r="100" fill="none" stroke={`rgba(${a},0.85)`} strokeWidth="1" />
+              <circle r="87" fill="none" stroke={`rgba(${c},0.65)`} strokeWidth="0.8" strokeDasharray="2 5" />
               {look.sigil.n >= 8 && (
-                <path d={starPath(look.sigil.n, look.sigil.k, 96)} fill="none" stroke={`rgba(${a},0.6)`} strokeWidth={0.7 * sw} strokeLinejoin="round" />
+                <path d={starPath(look.sigil.n, look.sigil.k, 96)} fill="none" stroke={`rgba(${a},0.6)`} strokeWidth="0.7" strokeLinejoin="round" />
               )}
             </svg>
           </>
         )}
 
         {/* Pita aksara kanji yang berputar pelan di antara dua cincin sihir */}
-        {!lite && look.glyphs > 0 && (
+        {!compact && look.glyphs > 0 && (
           <span className="rf-a-spin absolute" style={{ inset: "-17%", animationDuration: "120s" }}>
             {Array.from({ length: look.glyphs }, (_, i) => {
               const deg = (360 / look.glyphs) * i;
@@ -1060,11 +1043,11 @@ function DarkFrame({
                     transform: `translate(-50%, -50%) rotate(${90 - deg}deg)`,
                     fontStyle: "normal",
                     fontFamily: "serif",
-                    fontSize: Math.max(5, 12 * u),
+                    fontSize: 12,
                     fontWeight: 700,
                     lineHeight: 1,
                     color: `rgb(${hot})`,
-                    textShadow: `0 0 ${6 * u}px rgba(${c},1), 0 0 ${12 * u}px rgba(${c},0.6)`,
+                    textShadow: `0 0 6px rgba(${c},1), 0 0 12px rgba(${c},0.6)`,
                   }}
                 >
                   {GLYPHS[i % GLYPHS.length]}
@@ -1079,21 +1062,21 @@ function DarkFrame({
           <span
             className="absolute rounded-full"
             style={{
-              inset: lite ? "-9%" : "-12%",
+              inset: compact ? "-9%" : "-12%",
               background:
                 "radial-gradient(circle closest-side, rgba(0,0,0,0.96) 70%, rgba(0,0,0,0.55) 88%, rgba(0,0,0,0) 100%)",
-              filter: `blur(${lite ? 1.5 : 4 * u}px)`,
+              filter: `blur(${compact ? 1.5 : 4}px)`,
             }}
           />
         )}
 
         {/* Sayap bayangan (rank atas) */}
-        {!lite && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3} sw={sw} />}
+        {!compact && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3} />}
 
         {/* Lapisan aura yang bergulir naik */}
         {layers.map(({ layer, image }, i) => {
           const shape = SHAPES[layer.shape];
-          const reach = lite ? 0.8 : look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach;
+          const reach = compact ? 0.8 : look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach;
           return (
             <span
               key={i}
@@ -1133,7 +1116,7 @@ function DarkFrame({
         })}
 
         {/* Tanduk (rank atas) */}
-        {!lite && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} sw={sw} />}
+        {!compact && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} />}
 
         {/* Garis cahaya tipis dan bara yang terbang naik */}
         {particles.map((p, i) => (
@@ -1163,7 +1146,7 @@ function DarkFrame({
           <span
             className={"absolute inset-0 rounded-full " + (look.flicker ? "rf-flicker" : "rf-pulse")}
             style={{
-              boxShadow: `0 0 ${(lite ? 4 : 9 * u) * k}px ${(lite ? 0.5 : 1.5 * u) * k}px rgba(${c},0.95), 0 0 ${(lite ? 12 : 30 * u) * k}px ${(lite ? 1 : 3 * u) * k}px rgba(${c},0.45), 0 0 ${(lite ? 24 : 64 * u) * k}px rgba(${a},0.22)`,
+              boxShadow: `0 0 ${(compact ? 4 : 9) * k}px ${(compact ? 0.5 : 1.5) * k}px rgba(${c},0.95), 0 0 ${(compact ? 12 : 30) * k}px ${(compact ? 1 : 3) * k}px rgba(${c},0.45), 0 0 ${(compact ? 24 : 64) * k}px rgba(${a},0.22)`,
             }}
           />
         )}
@@ -1172,7 +1155,7 @@ function DarkFrame({
         {shardCount > 0 && (
           <span
             className="rf-a-spin rf-a-rev absolute"
-            style={{ inset: lite ? -6 : -16 * u, animationDuration: "22s" }}
+            style={{ inset: compact ? -6 : -16, animationDuration: "22s" }}
           >
             {Array.from({ length: shardCount }, (_, i) => {
               const deg = (360 / shardCount) * i + 20;
@@ -1184,10 +1167,10 @@ function DarkFrame({
                     position: "absolute",
                     left: `${50 + 50 * Math.cos(rad)}%`,
                     top: `${50 - 50 * Math.sin(rad)}%`,
-                    width: lite ? 3 : Math.max(2.4, 7 * u),
-                    height: lite ? 8 : Math.max(6.5, 19 * u),
+                    width: compact ? 3 : 7,
+                    height: compact ? 8 : 19,
                     transform: `translate(-50%, -50%) rotate(${90 - deg}deg)`,
-                    filter: `drop-shadow(0 0 ${lite ? 2 : 5 * u}px rgba(${i % 2 ? a : c},0.95))`,
+                    filter: `drop-shadow(0 0 ${compact ? 2 : 5}px rgba(${i % 2 ? a : c},0.95))`,
                   }}
                 >
                   <b
@@ -1248,7 +1231,7 @@ function DarkFrame({
           <span
             className="rf-a-spin absolute rounded-full"
             style={{
-              inset: lite ? "-14%" : "-20%",
+              inset: compact ? "-14%" : "-20%",
               background: `repeating-conic-gradient(rgba(${c},0.5) 0deg 0.7deg, transparent 0.7deg 6deg)`,
               WebkitMaskImage: TICK_MASK,
               maskImage: TICK_MASK,
@@ -1262,7 +1245,7 @@ function DarkFrame({
           <span
             className="rf-a-spin absolute rounded-full"
             style={{
-              inset: lite ? "-22%" : "-30%",
+              inset: compact ? "-22%" : "-30%",
               border: `${compact ? 1 : 1.5}px dashed rgba(${c},0.55)`,
               animationDuration: "60s",
             }}
@@ -1272,7 +1255,7 @@ function DarkFrame({
           <span
             className="rf-a-spin rf-a-rev absolute rounded-full"
             style={{
-              inset: lite ? "-9%" : "-13%",
+              inset: compact ? "-9%" : "-13%",
               border: `${compact ? 1 : 1.5}px dotted rgba(${a},0.75)`,
               animationDuration: "36s",
             }}
@@ -1294,7 +1277,7 @@ function DarkFrame({
                   width: "15%",
                   height: "38%",
                   transform: `rotate(${rot}deg)`,
-                  filter: `drop-shadow(0 0 ${5 * u}px rgba(${c},0.95))`,
+                  filter: `drop-shadow(0 0 5px rgba(${c},0.95))`,
                   animationDuration: `${(3.4 + i * 1.3).toFixed(1)}s`,
                   animationDelay: `${(i * 0.9).toFixed(1)}s`,
                 } as CSSProperties
@@ -1331,7 +1314,7 @@ function DarkFrame({
                 top: "-30%",
                 width: "160%",
                 height: "160%",
-                filter: `drop-shadow(0 0 ${4 * u}px rgba(${c},0.95))`,
+                filter: `drop-shadow(0 0 4px rgba(${c},0.95))`,
               }}
             >
               {arcs.map((arc, i) => (
@@ -1340,8 +1323,8 @@ function DarkFrame({
                   className="rf-d-bolt"
                   style={{ animationDuration: `${arc.dur.toFixed(2)}s`, animationDelay: `${arc.delay.toFixed(2)}s` }}
                 >
-                  <path d={arc.d} fill="none" stroke={`rgba(${i % 2 ? a : c},0.85)`} strokeWidth={2.4 * sw} strokeLinecap="round" strokeLinejoin="round" />
-                  <path d={arc.d} fill="none" stroke={`rgb(${hot})`} strokeWidth={0.9 * sw} strokeLinecap="round" strokeLinejoin="round" />
+                  <path d={arc.d} fill="none" stroke={`rgba(${i % 2 ? a : c},0.85)`} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d={arc.d} fill="none" stroke={`rgb(${hot})`} strokeWidth="0.9" strokeLinecap="round" strokeLinejoin="round" />
                 </g>
               ))}
             </svg>
@@ -1382,11 +1365,11 @@ function DarkFrame({
         <SpiritOrbs
           kind="dark"
           tierIndex={tierIndex}
-          count={Math.min(look.orbs, lite ? 4 : 10)}
+          count={Math.min(look.orbs, compact ? 4 : 10)}
           color={c}
           accent={a}
           hot={hot}
-          compact={lite}
+          compact={compact}
           prism={look.prism}
         />
       )}
