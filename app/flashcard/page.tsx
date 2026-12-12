@@ -8,7 +8,7 @@ import { getUnlockedVocab, type VocabItem } from "../../lib/vocab";
 import { getProgress } from "../../lib/progress";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
-import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen, ChevronRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen, ChevronRight, Volume2 } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
@@ -223,7 +223,10 @@ export default function Flashcard() {
   
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
   const [undoKey, setUndoKey] = useState<string | null>(null);
-  const keyActionsRef = useRef<{ next: () => void; prev: () => void; flip: () => void; memo: () => void } | null>(null);
+  const [canSpeak, setCanSpeak] = useState(false);
+  const [isSpeaking, setIsSpeaking] = useState(false);
+  const speakTokenRef = useRef(0);
+  const keyActionsRef = useRef<{ next: () => void; prev: () => void; flip: () => void; memo: () => void; speak: () => void } | null>(null);
 
   const TIMER_FRONT = 5;
   const TIMER_BACK = 5;
@@ -317,9 +320,34 @@ useEffect(() => {
       else if (e.key === "ArrowLeft") a.prev();
       else if (e.key === " " && !onButton) { e.preventDefault(); a.flip(); }
       else if (e.key.toLowerCase() === "m") a.memo();
+      else if (e.key.toLowerCase() === "s") a.speak();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  useEffect(() => {
+    setCanSpeak(typeof window !== "undefined" && "speechSynthesis" in window);
+  }, []);
+
+  // Membacakan kana dengan suara bahasa Jepang bawaan perangkat.
+  const speak = useCallback((text: string) => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    const clean = text.replace(/[()（）～〜~]/g, "").trim();
+    if (!clean) return;
+    const synth = window.speechSynthesis;
+    const token = ++speakTokenRef.current;
+    synth.cancel();
+    const utterance = new SpeechSynthesisUtterance(clean);
+    utterance.lang = "ja-JP";
+    utterance.rate = 0.85;
+    const voice = synth.getVoices().find((v) => v.lang.replace("_", "-").toLowerCase().startsWith("ja"));
+    if (voice) utterance.voice = voice;
+    utterance.onstart = () => { if (token === speakTokenRef.current) setIsSpeaking(true); };
+    const done = () => { if (token === speakTokenRef.current) setIsSpeaking(false); };
+    utterance.onend = done;
+    utterance.onerror = done;
+    synth.speak(utterance);
   }, []);
 
   // Kunci scroll halaman saat Daftar Hafalan terbuka (termasuk iOS Safari).
@@ -409,6 +437,14 @@ useEffect(() => {
       setIsAdvancing(false);
     }, 400);
   }, [isAdvancing, isRewinding, filteredDeck.length, safeCurrentIndex]);
+
+  useEffect(() => {
+    return () => {
+      speakTokenRef.current += 1;
+      if (typeof window !== "undefined") window.speechSynthesis?.cancel();
+      setIsSpeaking(false);
+    };
+  }, [safeCurrentIndex]);
 
   // Reset only when the active card/deck changes—not when a card flips.
   useEffect(() => {
@@ -594,6 +630,25 @@ useEffect(() => {
   const learnedPct = sourceDeck.length ? (learnedInTrack / sourceDeck.length) * 100 : 0;
   const fmt = (n: number) => n.toLocaleString("id-ID");
 
+  const renderSpeakButton = (text: string) =>
+    canSpeak ? (
+      <button
+        type="button"
+        data-no-flip
+        onClick={(e) => {
+          e.stopPropagation();
+          speak(text);
+        }}
+        aria-label="Dengarkan pengucapan"
+        className="absolute right-3 top-3 z-20 grid h-10 w-10 place-items-center rounded-full border border-white/15 bg-black/30 text-[#EAE6DD] backdrop-blur-md touch-manipulation transition-all duration-200 hover:bg-black/45 active:scale-90"
+      >
+        <Volume2
+          size={18}
+          className={isSpeaking ? "animate-pulse text-[var(--fude-primary,#C93438)]" : ""}
+        />
+      </button>
+    ) : null;
+
   const flipCard = () => {
     const nextIsFlipped = !isFlipped;
     setIsFlipped(nextIsFlipped);
@@ -604,6 +659,7 @@ useEffect(() => {
     prev: () => { if (!isModalOpen) handlePrev(); },
     flip: () => { if (!isModalOpen) flipCard(); },
     memo: () => { if (!isModalOpen) toggleMemorized(); },
+    speak: () => { if (!isModalOpen && currentCard) speak(currentCard.kana); },
   };
 
   return (
@@ -775,6 +831,7 @@ useEffect(() => {
                   </div>
 
                   <span className="fude-akari-photo-card__label normal-case tracking-normal text-[11px] font-semibold text-[#A3A099] absolute top-4 md:top-6 bg-[#33312E]/60 backdrop-blur-md px-3 py-1 rounded-full z-10 border border-white/10">Ketuk untuk balik</span>
+                  {isTop && renderSpeakButton(card.kana)}
                   <h3 className="relative z-10 w-full px-6">
                     <FitText
                       maxSize={72}
@@ -806,6 +863,7 @@ useEffect(() => {
                     <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,25,24,0.75)_0%,rgba(26,25,24,0.45)_45%,transparent_75%)]"></div>
                   </div>
 
+                  {isTop && renderSpeakButton(card.kana)}
                   <div className="relative z-10 flex h-full w-full min-h-0 flex-col items-center">
                     {/* Seluruh isi sisi belakang diukur sebagai satu kelompok agar tidak terpotong saat kontennya tinggi. */}
                     <ScaleToFit className="flex-1 min-h-0 py-1">
