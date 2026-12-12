@@ -107,6 +107,77 @@ const UNLOCK_CSS = `
 .ru-title { animation: ru-title-reveal .9s cubic-bezier(.16,.9,.25,1) 1.3s both; }
 .ru-shine { animation: ru-shine 1.25s ease-in-out 2.15s both; }
 .ru-button { animation: ru-button-in .55s ease-out 2.35s both; }
+
+/* Seluruh isi modal mengikuti lebar dan tinggi layar, bukan hanya lingkaran hadiah. */
+.ru-content { padding-block: clamp(4px, .9svh, 12px); }
+.ru-header {
+  margin-bottom: clamp(0px, .7svh, 7px);
+  font-size: clamp(9px, 2.7vw, 12px);
+  letter-spacing: clamp(.18em, 1.12vw, .42em);
+}
+.ru-stage {
+  width: min(76vw, 350px, 38svh);
+  height: min(76vw, 350px, 38svh);
+  margin-block: clamp(2px, .9svh, 12px);
+}
+.ru-frame-preview {
+  width: min(64vw, 224px, 30svh);
+  height: min(64vw, 224px, 30svh);
+}
+.ru-item-preview {
+  width: min(56vw, 224px, 30svh);
+  height: min(56vw, 224px, 30svh);
+}
+.ru-profile-picture {
+  transform: scale(clamp(.78, calc(.54 + .054svh), 1));
+  transform-origin: center;
+}
+.ru-item-title { margin-top: clamp(0px, .7svh, 8px); }
+.ru-item-eyebrow {
+  margin-bottom: clamp(4px, .9svh, 8px);
+  font-size: clamp(8px, 2.4vw, 10px);
+  letter-spacing: clamp(.16em, .96vw, .36em);
+}
+.ru-main-title {
+  font-size: clamp(1.35rem, min(7.4vw, 4.2svh), 3rem);
+  line-height: .98;
+}
+.ru-rank-name {
+  margin-top: clamp(6px, 1.2svh, 12px);
+  font-size: clamp(1.2rem, min(5.8vw, 3.2svh), 1.875rem);
+}
+.ru-rank-kanji {
+  margin-top: clamp(0px, .3svh, 4px);
+  font-size: clamp(11px, min(3.3vw, 1.9svh), 14px);
+}
+.ru-description {
+  max-width: min(84vw, 360px);
+  margin: clamp(6px, 1.3svh, 12px) auto 0;
+  padding-inline: 8px;
+  font-size: clamp(11px, min(3.1vw, 1.9svh), 14px);
+  line-height: 1.45;
+}
+.ru-button {
+  min-width: clamp(168px, 48vw, 192px);
+  min-height: clamp(40px, min(7.2svh, 12vw), 48px);
+  margin-top: clamp(12px, 2.7svh, 28px);
+  padding-block: clamp(9px, 1.7svh, 12px);
+  font-size: clamp(10px, 2.8vw, 12px);
+}
+.ru-queue {
+  margin-top: clamp(6px, 1svh, 12px);
+  font-size: clamp(9px, 2.5vw, 10px);
+}
+.ru-generic-icon {
+  width: clamp(38px, 12vw, 52px);
+  height: clamp(38px, 12vw, 52px);
+}
+@media (max-height: 740px) {
+  .ru-backdrop {
+    padding-top: clamp(10px, 1.8svh, 16px);
+    padding-bottom: clamp(10px, 1.8svh, 16px);
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .ru-backdrop, .ru-sigil-a, .ru-sigil-b, .ru-sigil-glow, .ru-rays,
   .ru-frame-reveal, .ru-core-flash, .ru-item-glow, .ru-item-core,
@@ -232,14 +303,14 @@ export default function UniversalRewardUnlock() {
         <div className="absolute left-1/2 top-1/2 h-[min(92vw,650px)] w-[min(92vw,650px)] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(211,174,103,0.13)_0%,rgba(106,85,160,0.08)_40%,transparent_72%)] blur-2xl" />
       </div>
 
-      <div className="relative z-10 my-auto flex w-full max-w-lg flex-col items-center text-center">
-        <div className="mb-2 flex items-center gap-2 text-[10px] font-bold tracking-[0.42em] text-[#D9BD7D] sm:text-xs">
+      <div className="ru-content relative z-10 my-auto flex w-full max-w-lg flex-col items-center text-center">
+        <div className="ru-header flex items-center gap-2 font-bold text-[#D9BD7D]">
           <Sparkles size={14} />
           <span>ITEM ACQUIRED</span>
           <Sparkles size={14} />
         </div>
 
-        <div className="relative my-1 flex h-[min(76vw,330px)] w-[min(76vw,330px)] items-center justify-center sm:my-3 sm:h-[350px] sm:w-[350px]">
+        <div className="ru-stage relative flex items-center justify-center">
           <div className="ru-sigil-glow absolute inset-[7%] rounded-full border border-[#E8D19C]/25 shadow-[0_0_55px_rgba(225,190,120,0.22),inset_0_0_38px_rgba(225,190,120,0.12)]" />
           <svg
             aria-hidden="true"
@@ -273,7 +344,7 @@ export default function UniversalRewardUnlock() {
           <div className="ru-core-flash absolute left-1/2 top-1/2 h-36 w-36 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.95)_0%,rgba(255,221,153,0.58)_25%,rgba(176,139,255,0.2)_58%,transparent_75%)] blur-xl" />
 
           {active.type === "aura-frame" ? (
-            <div className="ru-frame-reveal relative z-10 h-[min(64vw,224px)] w-[min(64vw,224px)] sm:h-56 sm:w-56">
+            <div className="ru-frame-preview ru-frame-reveal relative z-10">
               <RankFrame
                 level={active.level}
                 tier={activeTier}
@@ -287,13 +358,13 @@ export default function UniversalRewardUnlock() {
                     photoZoom={profile.photoZoom}
                     photoSrc={photoSrc}
                     size={180}
-                    className="border border-[#D7C28E]/55 shadow-[0_0_24px_rgba(0,0,0,0.55)]"
+                    className="ru-profile-picture border border-[#D7C28E]/55 shadow-[0_0_24px_rgba(0,0,0,0.55)]"
                   />
                 </div>
               </RankFrame>
             </div>
           ) : (
-            <div className="ru-frame-reveal relative z-10 flex h-52 w-52 items-center justify-center sm:h-56 sm:w-56">
+            <div className="ru-item-preview ru-frame-reveal relative z-10 flex items-center justify-center">
               <div className="absolute inset-[7%] rounded-full border border-[#E8D19C]/35 bg-[radial-gradient(circle,rgba(225,190,120,0.12),rgba(106,85,160,0.08)_48%,transparent_72%)] shadow-[0_0_55px_rgba(225,190,120,0.18),inset_0_0_38px_rgba(225,190,120,0.1)]" />
               <div className="absolute inset-[16%] rounded-full border border-dashed border-[#D7C28E]/35" />
               <div className="absolute inset-[24%] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.12),rgba(20,20,25,0.9)_70%)] shadow-[inset_0_0_34px_rgba(225,190,120,0.12)]" />
@@ -306,7 +377,7 @@ export default function UniversalRewardUnlock() {
                 />
               ) : (
                 <div className="relative z-10 flex flex-col items-center gap-2 text-[#F7E5BD]">
-                  <Sparkles size={52} strokeWidth={1.1} className="drop-shadow-[0_0_18px_rgba(255,224,164,0.8)]" />
+                  <Sparkles className="ru-generic-icon drop-shadow-[0_0_18px_rgba(255,224,164,0.8)]" strokeWidth={1.1} />
                   <span className="max-w-28 text-center text-[9px] font-black tracking-[0.2em] text-[#DCC58F]">
                     {active.categoryLabel ?? "REWARD ITEM"}
                   </span>
@@ -338,28 +409,28 @@ export default function UniversalRewardUnlock() {
           <div className="absolute inset-[2%] rounded-full border border-white/10" />
         </div>
 
-        <div className="ru-title relative mt-1 overflow-hidden text-center">
-          <div className="mb-2 flex items-center justify-center gap-2 text-[10px] font-bold tracking-[0.36em] text-[#D7B66D]">
+        <div className="ru-title ru-item-title relative overflow-hidden text-center">
+          <div className="ru-item-eyebrow flex items-center justify-center gap-2 font-bold text-[#D7B66D]">
             <Star size={12} fill="currentColor" />
             <span>NEW ITEM UNLOCKED</span>
             <Star size={12} fill="currentColor" />
           </div>
           <h2
             id="rank-unlock-title"
-            className="relative bg-gradient-to-b from-[#FFF8E6] via-[#E9D3A1] to-[#B58B45] bg-clip-text text-4xl font-black uppercase leading-none text-transparent drop-shadow-[0_0_24px_rgba(239,205,132,0.42)] sm:text-5xl"
+            className="ru-main-title relative bg-gradient-to-b from-[#FFF8E6] via-[#E9D3A1] to-[#B58B45] bg-clip-text font-black uppercase text-transparent drop-shadow-[0_0_24px_rgba(239,205,132,0.42)]"
           >
             {active.type === "aura-frame" ? "AURA FRAME" : (active.categoryLabel ?? "REWARD ITEM")}
             <span aria-hidden="true" className="ru-shine absolute inset-0 bg-gradient-to-r from-transparent via-white/80 to-transparent" />
           </h2>
-          <p className="mt-3 font-mincho text-2xl font-semibold tracking-[0.16em] text-[#F3E7C8] sm:text-3xl">
+          <p className="ru-rank-name font-mincho font-semibold tracking-[0.16em] text-[#F3E7C8]">
             {activeRank?.name ?? active.name}
           </p>
           {activeRank && (
-            <p className="mt-1 text-sm font-medium tracking-[0.2em] text-[#B6A98E]">
+            <p className="ru-rank-kanji font-medium tracking-[0.2em] text-[#B6A98E]">
               {activeRank.kanji}
             </p>
           )}
-          <p id="rank-unlock-description" className="mt-3 text-xs text-[#B8B4AA] sm:text-sm">
+          <p id="rank-unlock-description" className="ru-description text-[#B8B4AA]">
             {active.description ?? (active.type === "aura-frame"
               ? `Aura Frame ${activeRank?.name ?? active.name} kini terbuka dan siap digunakan.`
               : `Hadiah ${active.name} berhasil diperoleh.`)}
@@ -370,13 +441,13 @@ export default function UniversalRewardUnlock() {
           type="button"
           onClick={close}
           disabled={!ready}
-          className="ru-button mt-7 min-h-12 min-w-48 rounded-full border border-[#D6B66F]/65 bg-gradient-to-b from-[#9E7B3B] to-[#63491F] px-8 py-3 text-xs font-black tracking-[0.22em] text-[#FFF8E8] shadow-[0_0_28px_rgba(202,164,91,0.26)] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:cursor-wait disabled:opacity-0"
+          className="ru-button rounded-full border border-[#D6B66F]/65 bg-gradient-to-b from-[#9E7B3B] to-[#63491F] px-8 font-black tracking-[0.22em] text-[#FFF8E8] shadow-[0_0_28px_rgba(202,164,91,0.26)] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:cursor-wait disabled:opacity-0"
         >
           LANJUTKAN
         </button>
 
         {queue.length > 1 && (
-          <p className="mt-3 text-[10px] tracking-[0.12em] text-white/45">
+          <p className="ru-queue tracking-[0.12em] text-white/45">
             {queue.length - 1} UNLOCK BERIKUTNYA MENUNGGU
           </p>
         )}
