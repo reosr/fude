@@ -1,5 +1,4 @@
 import { isFudeThemeId, XP_KEY } from "../gamification";
-import { isMemorizedVocabKey } from "../vocab-identity";
 import type {
   FudeProfile,
   FudeXpEvent,
@@ -13,9 +12,6 @@ import type {
 } from "./sync";
 import type { CloudFudeData } from "./read-cloud";
 import type { PendingSyncChange } from "./events";
-
-// Sama dengan MEMORIZED_KEY di lib/memorized.ts.
-const MEMORIZED_KEY = "fude_memorized";
 
 export interface MergedFudeData {
   profile: FudeProfile;
@@ -439,28 +435,12 @@ export function mergeFudeData(
         cloudProgress?.xp_rewards ?? []
       );
 
-  // Penggabungan union tidak bisa menghapus: item yang baru dibuang dari
-  // Daftar Hafalan masih ada di cloud, lalu ikut tergabung lagi dan terkirim
-  // ulang. Jadi kalau perangkat ini punya perubahan hafalan yang belum
-  // terkirim, daftar lokal yang dipakai. Hanya entri non-v2 dari cloud
-  // (penanda format dan data legacy) yang tetap digabung.
-  const hasPendingLocalMemorizedChange =
-    !preferCloud &&
-    pending.some((item) => item.key === MEMORIZED_KEY);
-
   const memorizedKanji = preferCloud
     ? [...(cloudProgress?.memorized_kanji ?? [])]
-    : hasPendingLocalMemorizedChange
-      ? mergeUnique(
-          local.memorizedKanji,
-          (cloudProgress?.memorized_kanji ?? []).filter(
-            (value) => !isMemorizedVocabKey(value)
-          )
-        )
-      : mergeUnique(
-          local.memorizedKanji,
-          cloudProgress?.memorized_kanji ?? []
-        );
+    : mergeUnique(
+        local.memorizedKanji,
+        cloudProgress?.memorized_kanji ?? []
+      );
 
   // Hanya ledger EXP yang benar-benar berubah pada perangkat ini
   // yang boleh ikut digabung. Cache lama tanpa penanda perubahan harus
