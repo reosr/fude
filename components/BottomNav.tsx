@@ -345,7 +345,7 @@ export default function BottomNav() {
   const hideTip = () => setTip(null);
 
   const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
-    const rankTier = getRankTier(levelInfo.level);
+  const rankTier = getRankTier(levelInfo.level);
 
   const toolClass = (isOpen: boolean) =>
     ITEM + " order-last " + (open ? ITEM_ICON : ITEM_HIDDEN) + " " + (isOpen ? ITEM_ACTIVE : ITEM_IDLE);
