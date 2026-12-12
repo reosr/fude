@@ -8,12 +8,15 @@ interface Props {
   src?: string;
   sources?: string[];
   label: string;
+  /** Kana untuk fallback browser ketika rekaman belum tersedia. */
+  fallbackText?: string;
 }
 
-export default function PracticalAudioButton({ src, sources, label }: Props) {
+export default function PracticalAudioButton({ src, sources, label, fallbackText }: Props) {
   const { speed } = useAudioSpeed();
   const speedRef = useRef(speed);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
   const playlistRef = useRef<string[]>([]);
   const activeIndexRef = useRef(0);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -57,6 +60,11 @@ export default function PracticalAudioButton({ src, sources, label }: Props) {
       audio.removeAttribute("src");
       audio.load();
       audioRef.current = null;
+
+      if (utteranceRef.current && typeof window !== "undefined" && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+        utteranceRef.current = null;
+      }
     };
   }, []);
 
@@ -66,22 +74,67 @@ export default function PracticalAudioButton({ src, sources, label }: Props) {
       audioRef.current.playbackRate = speed;
       audioRef.current.preservesPitch = true;
     }
+    if (utteranceRef.current) utteranceRef.current.rate = speed;
   }, [speed]);
 
   const handlePlayback = () => {
     const audio = audioRef.current;
     const playlist = src ? [src] : (sources ?? []).filter(Boolean);
-    if (!audio || playlist.length === 0) return;
+    if (!audio) return;
 
     if (isPlaying) {
-      audio.pause();
-      audio.currentTime = 0;
-      playlistRef.current = [];
+      if (!audio.paused) {
+        audio.pause();
+        audio.currentTime = 0;
+        playlistRef.current = [];
+      } else if (utteranceRef.current && typeof window !== "undefined" && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+        utteranceRef.current = null;
+      }
       setIsPlaying(false);
       return;
     }
 
     setAudioError(false);
+
+    if (playlist.length === 0) {
+      if (!fallbackText || typeof window === "undefined" || !("speechSynthesis" in window)) {
+        setAudioError(true);
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(fallbackText);
+      utterance.lang = "ja-JP";
+      utterance.rate = speedRef.current;
+      utterance.onstart = () => {
+        if (utteranceRef.current === utterance) setIsPlaying(true);
+      };
+      utterance.onend = () => {
+        if (utteranceRef.current !== utterance) return;
+        utteranceRef.current = null;
+        setIsPlaying(false);
+      };
+      utterance.onerror = (event) => {
+        if (utteranceRef.current !== utterance) return;
+        utteranceRef.current = null;
+        setIsPlaying(false);
+        if (event.error !== "canceled" && event.error !== "interrupted") {
+          setAudioError(true);
+        }
+      };
+
+      utteranceRef.current = utterance;
+      setIsPlaying(true);
+      window.speechSynthesis.speak(utterance);
+      return;
+    }
+
+    if (utteranceRef.current && typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+      utteranceRef.current = null;
+    }
+
     playlistRef.current = playlist;
     activeIndexRef.current = 0;
     audio.playbackRate = speedRef.current;
