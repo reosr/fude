@@ -49,6 +49,7 @@ import {
 } from "../../lib/profile-photo";
 
 import "./fude-profile-themes.css";
+import RankFrame, { getRankTier } from "@/components/RankFrame";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
 
