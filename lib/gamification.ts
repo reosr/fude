@@ -346,6 +346,12 @@ export const RANKS = [
   { name: "Daimyo", kanji: "大名", from: 21 },
   { name: "Shogun", kanji: "将軍", from: 28 },
   { name: "Tenkaichi", kanji: "天下一", from: 36 },
+  { name: "Hao", kanji: "覇王", from: 45 },
+  { name: "Ryujin", kanji: "龍神", from: 55 },
+  { name: "Mugen", kanji: "無限", from: 66 },
+  { name: "Tenjin", kanji: "天神", from: 78 },
+  { name: "Kensei", kanji: "剣聖", from: 91 },
+  { name: "Kami", kanji: "神", from: 105 },
 ] as const;
 
 export type FudeRank = (typeof RANKS)[number];
