@@ -1359,7 +1359,7 @@ function DarkFrame({
           }}
         />
       )}
-            </div>
+      </div>
 
       {look.orbs > 0 && (
         <SpiritOrbs
