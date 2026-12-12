@@ -13,6 +13,7 @@ import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X }
 import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
+import AudioButton from "@/components/AudioButton";
 import SentencePractice from "@/components/SentencePractice";
 import KanaPractice from "@/components/KanaPractice"; 
 import LoginPrompt from "@/components/LoginPrompt";
