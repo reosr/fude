@@ -17,6 +17,7 @@ import practicalVocabData from "@/data/practical-vocab.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
 import { buildVerbTypeMap, getVerbType, typeBadgeClass } from "../../components/verbType";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -203,6 +204,7 @@ function SlidingTabs<T extends string>({
 
 export default function Flashcard() {
   const { isAdmin } = useAdminAccess();
+  const { speed } = useAudioSpeed();
   const [deck, setDeck] = useState<(VocabItem & { uid: string })[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
@@ -223,9 +225,9 @@ export default function Flashcard() {
   
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
   const [undoKey, setUndoKey] = useState<string | null>(null);
-  const [canSpeak, setCanSpeak] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const speakTokenRef = useRef(0);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
   const keyActionsRef = useRef<{ next: () => void; prev: () => void; flip: () => void; memo: () => void; speak: () => void } | null>(null);
 
   const TIMER_FRONT = 5;
@@ -326,29 +328,56 @@ useEffect(() => {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  useEffect(() => {
-    setCanSpeak(typeof window !== "undefined" && "speechSynthesis" in window);
-  }, []);
+  // Audio hasil generate (sama seperti halaman daftar kosakata). Kalau file
+  // audio gagal dimuat, jatuh ke suara bahasa Jepang bawaan perangkat.
+  const playCard = useCallback(
+    (card: VocabItem) => {
+      if (typeof window === "undefined") return;
+      const token = ++speakTokenRef.current;
+      audioRef.current?.pause();
+      window.speechSynthesis?.cancel();
 
-  // Membacakan kana dengan suara bahasa Jepang bawaan perangkat.
-  const speak = useCallback((text: string) => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const clean = text.replace(/[()（）～〜~]/g, "").trim();
-    if (!clean) return;
-    const synth = window.speechSynthesis;
-    const token = ++speakTokenRef.current;
-    synth.cancel();
-    const utterance = new SpeechSynthesisUtterance(clean);
-    utterance.lang = "ja-JP";
-    utterance.rate = 0.85;
-    const voice = synth.getVoices().find((v) => v.lang.replace("_", "-").toLowerCase().startsWith("ja"));
-    if (voice) utterance.voice = voice;
-    utterance.onstart = () => { if (token === speakTokenRef.current) setIsSpeaking(true); };
-    const done = () => { if (token === speakTokenRef.current) setIsSpeaking(false); };
-    utterance.onend = done;
-    utterance.onerror = done;
-    synth.speak(utterance);
-  }, []);
+      const audioUrl = sourceFilter === "irodori" ? card.audioUrl : card.minnaAudioUrl;
+      const audio = new Audio(audioUrl || `/audio/vocab/${encodeURIComponent(card.kana)}.mp3`);
+      audio.playbackRate = speed;
+      audio.preservesPitch = true;
+      audioRef.current = audio;
+
+      const isCurrent = () => token === speakTokenRef.current;
+      const stop = () => { if (isCurrent()) setIsSpeaking(false); };
+      let usedFallback = false;
+      const speakFallback = () => {
+        if (usedFallback || !isCurrent() || !("speechSynthesis" in window)) { stop(); return; }
+        usedFallback = true;
+        const clean = card.kana.replace(/[()（）～〜~]/g, "").trim();
+        if (!clean) { stop(); return; }
+        const utterance = new SpeechSynthesisUtterance(clean);
+        utterance.lang = "ja-JP";
+        utterance.rate = speed;
+        utterance.onstart = () => { if (isCurrent()) setIsSpeaking(true); };
+        utterance.onend = stop;
+        utterance.onerror = stop;
+        window.speechSynthesis.speak(utterance);
+      };
+
+      audio.addEventListener("playing", () => { if (isCurrent()) setIsSpeaking(true); });
+      audio.addEventListener("ended", stop);
+      audio.addEventListener("error", speakFallback, { once: true });
+      audio.play().catch(() => {
+        if (audio.error) speakFallback();
+        else stop();
+      });
+    },
+    [sourceFilter, speed]
+  );
+
+  // Kecepatan dari kontrol "1.0x" berlaku juga untuk audio yang sedang diputar.
+  useEffect(() => {
+    if (audioRef.current) {
+      audioRef.current.playbackRate = speed;
+      audioRef.current.preservesPitch = true;
+    }
+  }, [speed]);
 
   // Kunci scroll halaman saat Daftar Hafalan terbuka (termasuk iOS Safari).
   useEffect(() => {
@@ -441,6 +470,7 @@ useEffect(() => {
   useEffect(() => {
     return () => {
       speakTokenRef.current += 1;
+      audioRef.current?.pause();
       if (typeof window !== "undefined") window.speechSynthesis?.cancel();
       setIsSpeaking(false);
     };
@@ -630,14 +660,13 @@ useEffect(() => {
   const learnedPct = sourceDeck.length ? (learnedInTrack / sourceDeck.length) * 100 : 0;
   const fmt = (n: number) => n.toLocaleString("id-ID");
 
-  const renderSpeakButton = (text: string) =>
-    canSpeak ? (
+  const renderSpeakButton = (card: VocabItem) => (
       <button
         type="button"
         data-no-flip
         onClick={(e) => {
           e.stopPropagation();
-          speak(text);
+          playCard(card);
         }}
         aria-label="Dengarkan pengucapan"
         className="absolute right-3 top-3 z-20 grid h-10 w-10 place-items-center rounded-full border border-white/15 bg-black/30 text-[#EAE6DD] backdrop-blur-md touch-manipulation transition-all duration-200 hover:bg-black/45 active:scale-90"
@@ -647,7 +676,7 @@ useEffect(() => {
           className={isSpeaking ? "animate-pulse text-[var(--fude-primary,#C93438)]" : ""}
         />
       </button>
-    ) : null;
+  );
 
   const flipCard = () => {
     const nextIsFlipped = !isFlipped;
@@ -659,7 +688,7 @@ useEffect(() => {
     prev: () => { if (!isModalOpen) handlePrev(); },
     flip: () => { if (!isModalOpen) flipCard(); },
     memo: () => { if (!isModalOpen) toggleMemorized(); },
-    speak: () => { if (!isModalOpen && currentCard) speak(currentCard.kana); },
+    speak: () => { if (!isModalOpen && currentCard) playCard(currentCard); },
   };
 
   return (
@@ -831,7 +860,7 @@ useEffect(() => {
                   </div>
 
                   <span className="fude-akari-photo-card__label normal-case tracking-normal text-[11px] font-semibold text-[#A3A099] absolute top-4 md:top-6 bg-[#33312E]/60 backdrop-blur-md px-3 py-1 rounded-full z-10 border border-white/10">Ketuk untuk balik</span>
-                  {isTop && renderSpeakButton(card.kana)}
+                  {isTop && renderSpeakButton(card)}
                   <h3 className="relative z-10 w-full px-6">
                     <FitText
                       maxSize={72}
@@ -863,7 +892,7 @@ useEffect(() => {
                     <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,25,24,0.75)_0%,rgba(26,25,24,0.45)_45%,transparent_75%)]"></div>
                   </div>
 
-                  {isTop && renderSpeakButton(card.kana)}
+                  {isTop && renderSpeakButton(card)}
                   <div className="relative z-10 flex h-full w-full min-h-0 flex-col items-center">
                     {/* Seluruh isi sisi belakang diukur sebagai satu kelompok agar tidak terpotong saat kontennya tinggi. */}
                     <ScaleToFit className="flex-1 min-h-0 py-1">
