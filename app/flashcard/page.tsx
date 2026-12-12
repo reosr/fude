@@ -12,17 +12,14 @@ import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen, ChevronR
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
-import verbTypeData from "../../data/kamus-kerja.json";
-import practicalVocabData from "@/data/practical-vocab.json";
+import practicalVocabData from "@/data/practical-vocab-index.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
-import { buildVerbTypeMap, getVerbType, typeBadgeClass } from "../../components/verbType";
+import { typeBadgeClass } from "../../components/verbType";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
-
-const verbTypeMap = buildVerbTypeMap(verbTypeData);
 
 const bgImages = [
   "https://images.unsplash.com/photo-1528360983277-13d401cdc186?q=75&w=400&auto=format&fit=crop",
@@ -209,6 +206,7 @@ export default function Flashcard() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
+  const [trackReady, setTrackReady] = useState(false);
   
   const [memorized, setMemorized] = useState<string[]>([]);
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
@@ -236,76 +234,58 @@ export default function Flashcard() {
 
   
 useEffect(() => {
+  const requestedCategory = new URLSearchParams(window.location.search).get("category");
+  const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
+  if (practicalCategory) {
+    setCategoryFilter(practicalCategory.id);
+    setSourceFilter("practical");
+  } else {
+    setSourceFilter(getActiveVocabularyTrack());
+  }
+  setTrackReady(true);
+}, []);
+
+useEffect(() => {
+  if (!trackReady) return;
   let active = true;
-
   const loadData = async () => {
+    setIsLoaded(false);
     try {
-      const requestedCategory = new URLSearchParams(window.location.search).get("category");
-      const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
-      if (practicalCategory && active) {
-        setCategoryFilter(practicalCategory.id);
-        setSourceFilter("practical");
-      } else {
-        setSourceFilter(getActiveVocabularyTrack());
-      }
-
-      const allVocab = await getUnlockedVocab(isAdmin ? 50 : getProgress(), {
-        practicalCategoryId: practicalCategory?.id,
+      const result = await getUnlockedVocab(isAdmin ? 50 : getProgress(), {
+        track: sourceFilter,
+        practicalCategoryId: categoryFilter,
         includeLocked: isAdmin,
       });
-
       if (!active) return;
+      setMemorized(await getMemorizedVocabKeys(result.items));
 
-      setMemorized(await getMemorizedVocabKeys(allVocab));
-
-      const stableOrder = [...allVocab].sort(
-        (a, b) => a.kanji.localeCompare(b.kanji)
-      );
-
-      let currentPool = [...bgImages].sort(
-        () => Math.random() - 0.5
-      );
-
+      const stableOrder = [...result.items].sort((a, b) => a.kanji.localeCompare(b.kanji));
+      let currentPool = [...bgImages].sort(() => Math.random() - 0.5);
       let poolIndex = 0;
       const newMap: Record<string, string> = {};
-
       stableOrder.forEach((v) => {
         if (poolIndex >= currentPool.length) {
-          currentPool = [...bgImages].sort(
-            () => Math.random() - 0.5
-          );
+          currentPool = [...bgImages].sort(() => Math.random() - 0.5);
           poolIndex = 0;
         }
-
-        newMap[`${v.kanji}-${v.kana}`] = currentPool[poolIndex];
-        poolIndex++;
+        newMap[`${v.kanji}-${v.kana}`] = currentPool[poolIndex++];
       });
-
       setImageMap(newMap);
 
-      const shuffled = [...allVocab]
+      const shuffled = [...result.items]
         .sort(() => Math.random() - 0.5)
-        .map((v, i) => ({
-          ...v,
-          uid: `vocab-${i}`,
-        }));
-
+        .map((v, i) => ({ ...v, uid: `vocab-${i}` }));
       setDeck(shuffled);
     } catch (error) {
       console.error("Gagal memuat Flashcard:", error);
     } finally {
-      if (active) {
-        setIsLoaded(true);
-      }
+      if (active) setIsLoaded(true);
     }
   };
-
   void loadData();
+  return () => { active = false; };
+}, [isAdmin, sourceFilter, categoryFilter, trackReady]);
 
-  return () => {
-    active = false;
-  };
-}, [isAdmin]);
 
 
   // Shortcut keyboard: ← → pindah kartu, Spasi balik kartu, M tandai hafal.
@@ -438,8 +418,7 @@ useEffect(() => {
           ? card.sources?.some((source) => source.type === "irodori")
           : card.sources?.some((source) => source.type === "practical" && (!categoryFilter || source.categoryId === categoryFilter))
   );
-  const isVerbCard = (card: VocabItem) =>
-    getVerbType(verbTypeMap, card.kanji, card.kana, card.romaji) !== undefined;
+  const isVerbCard = (card: VocabItem) => card.verbType !== undefined;
   const verbDeck = sourceDeck.filter(isVerbCard);
   const generalDeck = sourceDeck.filter((card) => !isVerbCard(card));
   const typeFilteredDeck = wordTypeFilter === "verbs"
@@ -815,7 +794,7 @@ useEffect(() => {
         {stackCards.map((card, i) => {
           const isTop = i === 0;
           const cardImg = imageMap[`${card.kanji}-${card.kana}`] || bgImages[0];
-          const verbType = getVerbType(verbTypeMap, card.kanji, card.kana, card.romaji);
+          const verbType = card.verbType;
           
           let wrapperStyle = "";
           if (i === 0) {

@@ -11,10 +11,9 @@ import { Search, X } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
-import verbTypeData from "../../data/kamus-kerja.json";
-import practicalVocabData from "@/data/practical-vocab.json";
+import practicalVocabData from "@/data/practical-vocab-index.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
-import { buildVerbTypeMap, getVerbType, typeBadgeClass } from "../../components/verbType";
+import { typeBadgeClass } from "../../components/verbType";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
@@ -22,8 +21,6 @@ import AudioButton from "@/components/AudioButton";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
-
-const verbTypeMap = buildVerbTypeMap(verbTypeData);
 
 const bgImages = [
   "https://images.unsplash.com/photo-1528360983277-13d401cdc186?q=75&w=400&auto=format&fit=crop",
@@ -67,6 +64,10 @@ export default function Kosakata() {
   const [currentN3Bab, setCurrentN3Bab] = useState<number>(1);
   const [search, setSearch] = useState("");
   const [isLoaded, setIsLoaded] = useState(false);
+  const [trackReady, setTrackReady] = useState(false);
+  const [reloadKey, setReloadKey] = useState(0);
+  const [vocabCounts, setVocabCounts] = useState({ minna: 0, n3: 0, irodori: 0 });
+  const [irodoriCourseLabel, setIrodoriCourseLabel] = useState("Irodori");
   const [selectedWord, setSelectedWord] = useState<VocabItem | null>(null);
   const [memorized, setMemorized] = useState<string[]>([]);
   const [memFilter, setMemFilter] = useState<"all" | "belum" | "sudah">("all");
@@ -77,71 +78,58 @@ export default function Kosakata() {
   const [isPlayingVocab, setIsPlayingVocab] = useState(false);
 
   useEffect(() => {
-  let active = true;
-
-  const loadData = async () => {
-    const progress = getProgress();
-    const n3Progress = getN3Progress();
     const requestedCategory = new URLSearchParams(window.location.search).get("category");
     const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
-
     if (practicalCategory) {
       setCategoryFilter(practicalCategory.id);
       setSourceFilter("practical");
     } else {
       setSourceFilter(getActiveVocabularyTrack());
     }
-    setCurrentBab(isAdmin ? 50 : progress);
-    setCurrentN3Bab(n3Progress);
+    setTrackReady(true);
+  }, []);
 
-    try {
-      const rawVocab = await getUnlockedVocab(isAdmin ? 50 : progress, {
-        practicalCategoryId: practicalCategory?.id,
-        includeLocked: isAdmin,
-      });
+  useEffect(() => {
+    if (!trackReady) return;
+    let active = true;
+    const loadData = async () => {
+      const progress = getProgress();
+      setCurrentBab(isAdmin ? 50 : progress);
+      setCurrentN3Bab(getN3Progress());
+      setIsLoaded(false);
+      try {
+        const data = await getUnlockedVocab(isAdmin ? 50 : progress, {
+          track: sourceFilter,
+          practicalCategoryId: categoryFilter,
+          includeLocked: isAdmin,
+        });
+        if (!active) return;
+        setAllVocab(data.items);
+        setVocabCounts(data.counts);
+        setIrodoriCourseLabel(data.irodoriLabel);
+        setMemorized(await getMemorizedVocabKeys(data.items));
 
-      if (!active) return;
-
-      setAllVocab(rawVocab);
-      setMemorized(await getMemorizedVocabKeys(rawVocab));
-
-      const stableOrder = [...rawVocab].sort(
-        (a, b) => a.kanji.localeCompare(b.kanji)
-      );
-
-      let currentPool = [...bgImages].sort(
-        () => Math.random() - 0.5
-      );
-
-      let poolIndex = 0;
-      const newMap: Record<string, string> = {};
-
-      stableOrder.forEach((v) => {
-        if (poolIndex >= currentPool.length) {
-          currentPool = [...bgImages].sort(
-            () => Math.random() - 0.5
-          );
-          poolIndex = 0;
-        }
-
-        newMap[`${v.kanji}-${v.kana}`] = currentPool[poolIndex];
-        poolIndex++;
-      });
-
-      setImageMap(newMap);
-    } catch (error) {
-      console.error("Gagal memuat kosakata:", error);
-    } finally {
-      if (active) setIsLoaded(true);
-    }
-  };
-
-  void loadData();
-
-  return () => {
-    active = false;
-  };
-}, [isAdmin]);
+        const stableOrder = [...data.items].sort((a, b) => a.kanji.localeCompare(b.kanji));
+        let currentPool = [...bgImages].sort(() => Math.random() - 0.5);
+        let poolIndex = 0;
+        const newMap: Record<string, string> = {};
+        stableOrder.forEach((v) => {
+          if (poolIndex >= currentPool.length) {
+            currentPool = [...bgImages].sort(() => Math.random() - 0.5);
+            poolIndex = 0;
+          }
+          newMap[`${v.kanji}-${v.kana}`] = currentPool[poolIndex++];
+        });
+        setImageMap(newMap);
+      } catch (error) {
+        console.error("Gagal memuat kosakata:", error);
+      } finally {
+        if (active) setIsLoaded(true);
+      }
+    };
+    void loadData();
+    return () => { active = false; };
+  }, [isAdmin, sourceFilter, categoryFilter, trackReady, reloadKey]);
 
   useEffect(() => {
     const refreshVocabularyTrack = () => {
@@ -152,6 +140,7 @@ export default function Kosakata() {
       if (!requestedCategory) {
         setSourceFilter(getActiveVocabularyTrack());
       }
+      setReloadKey((value) => value + 1);
     };
 
     window.addEventListener(PROFILE_UPDATED_EVENT, refreshVocabularyTrack);
@@ -227,16 +216,11 @@ const playVocab = (kana: string, audioUrl?: string) => {
   const selectedPracticalCategory = practicalVocabData.find((category) => category.id === categoryFilter);
   const hasSource = (item: VocabItem, sourceType: "minna" | "n3" | "irodori" | "practical") =>
     item.sources?.some((source) => source.type === sourceType) ?? false;
-  const minnaCount = allVocab.filter((item) => hasSource(item, "minna")).length;
-  const n3Count = allVocab.filter((item) => hasSource(item, "n3")).length;
-  const irodoriCount = allVocab.filter((item) => hasSource(item, "irodori")).length;
-  const selectedIrodoriSource = allVocab
-    .flatMap((item) => item.sources ?? [])
-    .find((source) => source.type === "irodori");
-  const selectedIrodoriLabel = selectedIrodoriSource?.type === "irodori"
-    ? selectedIrodoriSource.courseLabel
-    : "Irodori";
-  const sourceFilteredVocab = sourceFilter === "minna"
+  const minnaCount = vocabCounts.minna;
+  const n3Count = vocabCounts.n3;
+  const irodoriCount = vocabCounts.irodori;
+  const selectedIrodoriLabel = irodoriCourseLabel;
+    const sourceFilteredVocab = sourceFilter === "minna"
     ? allVocab.filter((item) => hasSource(item, "minna"))
     : sourceFilter === "n3"
       ? allVocab.filter((item) => hasSource(item, "n3"))
@@ -258,9 +242,7 @@ const playVocab = (kana: string, audioUrl?: string) => {
         v.meaning.toLowerCase().includes(search.toLowerCase()))
   );
 
-  const selectedVerbType = selectedWord
-    ? getVerbType(verbTypeMap, selectedWord.kanji, selectedWord.kana, selectedWord.romaji)
-    : undefined;
+  const selectedVerbType = selectedWord?.verbType;
 
   return (
     <div className="space-y-6 pb-10 relative">
@@ -368,7 +350,7 @@ const playVocab = (kana: string, audioUrl?: string) => {
           // Lebar kolom kiri dibuat tetap agar garis pemisah sejajar di semua card.
           const kanjiColWidth = "w-[38%]";
           const cardImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
-          const verbType = getVerbType(verbTypeMap, v.kanji, v.kana, v.romaji);
+          const verbType = v.verbType;
 
           return (
             <button

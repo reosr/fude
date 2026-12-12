@@ -7,6 +7,13 @@ const nextConfig: NextConfig = {
   // Bundle question JSON files with the server endpoint that reads them at runtime.
   outputFileTracingIncludes: {
     "/api/jlpt/*/*": ["./data/jlpt-sets/*.json"],
+    "/api/vocabulary": [
+      "./data/kosakata.json",
+      "./data/n3-bunpou.json",
+      "./data/irodori-vocab.json",
+      "./data/practical-vocab.json",
+      "./data/kamus-kerja.json",
+    ],
   },
   /* config options here */
   experimental: {

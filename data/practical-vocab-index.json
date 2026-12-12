@@ -1,0 +1,104 @@
+[
+  {
+    "id": "salam-perkenalan",
+    "label": "Salam dan Perkenalan",
+    "href": "/ungkapan-praktis/salam-perkenalan",
+    "relatedStories": []
+  },
+  {
+    "id": "belanja-minimarket",
+    "label": "Belanja dan Minimarket",
+    "href": "/ungkapan-praktis/belanja-minimarket",
+    "relatedStories": [
+      {
+        "id": "n5-konbini",
+        "title": "Belanja di Konbini"
+      },
+      {
+        "id": "n5-ichiba",
+        "title": "Belanja di Pasar Tradisional"
+      },
+      {
+        "id": "n4-vending-machine",
+        "title": "Membeli Minuman di Vending Machine"
+      }
+    ]
+  },
+  {
+    "id": "restoran-makanan",
+    "label": "Restoran dan Makanan",
+    "href": "/ungkapan-praktis/restoran-makanan",
+    "relatedStories": []
+  },
+  {
+    "id": "transportasi-perjalanan",
+    "label": "Transportasi dan Perjalanan",
+    "href": "/ungkapan-praktis/transportasi-perjalanan",
+    "relatedStories": [
+      {
+        "id": "n4-densha",
+        "title": "Naik Kereta dan Bertanya Arah"
+      }
+    ]
+  },
+  {
+    "id": "tempat-tinggal-sehari-hari",
+    "label": "Tempat Tinggal dan Kehidupan Sehari-hari",
+    "href": "/ungkapan-praktis/tempat-tinggal-sehari-hari",
+    "relatedStories": [
+      {
+        "id": "n4-gomi",
+        "title": "Memilah dan Membuang Sampah di Jepang"
+      },
+      {
+        "id": "n3-pindah-rumah",
+        "title": "Persiapan Pindah Rumah"
+      }
+    ]
+  },
+  {
+    "id": "kesehatan-keadaan-darurat",
+    "label": "Kesehatan dan Keadaan Darurat",
+    "href": "/ungkapan-praktis/kesehatan-keadaan-darurat",
+    "relatedStories": [
+      {
+        "id": "n4-apotek",
+        "title": "Membeli Obat di Apotek"
+      }
+    ]
+  },
+  {
+    "id": "sekolah-pendidikan",
+    "label": "Sekolah dan Pendidikan",
+    "href": "/ungkapan-praktis/sekolah-pendidikan",
+    "relatedStories": [
+      {
+        "id": "n4-perpustakaan",
+        "title": "Meminjam Buku di Perpustakaan"
+      }
+    ]
+  },
+  {
+    "id": "pekerjaan-kantor",
+    "label": "Pekerjaan dan Lingkungan Kantor",
+    "href": "/ungkapan-praktis/pekerjaan-kantor",
+    "relatedStories": [
+      {
+        "id": "n4-pekerjaan",
+        "title": "Wawancara Kerja Part-time"
+      }
+    ]
+  },
+  {
+    "id": "hotel-akomodasi",
+    "label": "Hotel dan Akomodasi",
+    "href": "/ungkapan-praktis/hotel-akomodasi",
+    "relatedStories": []
+  },
+  {
+    "id": "komunikasi-hubungan-sosial",
+    "label": "Komunikasi dan Hubungan Sosial",
+    "href": "/ungkapan-praktis/komunikasi-hubungan-sosial",
+    "relatedStories": []
+  }
+]
