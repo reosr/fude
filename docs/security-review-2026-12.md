@@ -1,0 +1,49 @@
+# Fude security review — 12 December 2026
+
+## Scope and limits
+
+This review inspected the current `main` tree, selected Next.js routes and client components, Supabase server helpers, analytics/authentication routes, security-related SQL migrations, and repository configuration.
+
+It did not execute a local production build, query Supabase directly, inspect Vercel environment-variable values, or complete a full historical secret scan. The GitHub Actions runner reported immediate failures without step logs, so automated build verification is currently unavailable.
+
+## Current protections observed
+
+- The GitHub repository is private.
+- The root `.gitignore` excludes `.env*` and `*.pem`.
+- No `.env*`, `.pem`, or browser `.map` files were present in the current tracked tree at review time.
+- The browser Supabase client uses the publishable key. The analytics service route reads `SUPABASE_SECRET_KEY` on the server.
+- `lib/supabase/server.ts` and `app/api/analytics/route.ts` are marked with Next.js `server-only`.
+- The `/admin` page checks the signed-in user and admin table on the server before rendering the dashboard.
+- Account/progress tables have explicit grants and row-level security policies in the committed migrations.
+- Analytics ingestion validates same-origin requests, limits request size, uses a server-side secret for HMAC buckets, and applies database-backed rate limits.
+- Production browser source maps are disabled and the `X-Powered-By` response header is disabled.
+- Dependabot configuration and a scheduled `npm audit` workflow have been added.
+
+## Data that is intentionally delivered to browsers
+
+The following routes currently load learning content in Client Components or as client-side dynamic imports:
+
+| Area | Observed client-side sources |
+|---|---|
+| Minna learning | `app/belajar/page.tsx` loads the selected `bab-chunk-*.json`, plus grammar quiz data and the kana/bab indexes. |
+| JLPT | `app/jlpt/*` dynamically imports the complete `data/jlpt.json` file, even when a user opens one level or one set. |
+| Vocabulary / flashcards | `lib/vocab.ts` loads Minna, N3, Irodori, and practical vocabulary sources from the browser. `app/kosakata` and `app/flashcard` also import the verb dictionary. |
+| Reading | `app/baca/page.tsx` loads the story index and dynamically imports story details for display. |
+| Irodori | Lesson pages are Client Components and contain lesson/dialogue content in their route modules. |
+
+Dynamic imports defer delivery until a feature is opened, but they do not make the imported content secret. Once content is rendered or downloaded by a browser, a visitor can save it or inspect the network response. Server endpoints can reduce how much material is delivered at once, but cannot prevent copying of material a visitor is allowed to view.
+
+The unreferenced backup/draft JSON files in `data/` are not automatically exposed as public static files merely because they exist in the repository. Next.js only includes imported modules in relevant build output; this review did not perform a production bundle trace to enumerate every emitted chunk.
+
+## Follow-up priorities
+
+1. Keep the full-history secret scan workflow enabled and review any findings before rotating affected credentials. Removing a secret from the latest file does not remove it from prior Git commits.
+2. Consider splitting the JLPT bank into per-level or per-set modules and loading only the selected content. This reduces the amount delivered for a single visit; it does not prevent a determined visitor from opening the other public sets.
+3. Refactor vocabulary loading so the browser requests only the selected vocabulary track/category instead of fetching all source datasets together. Preserve cross-source duplicate/meaning merging with explicit regression tests.
+4. Add an edge/server-side abuse limit for `/api/tts`. The current endpoint validates language and caps text length, but it is unauthenticated and has no per-client request limit.
+5. Review the Content Security Policy report-only logs before considering enforcement. Enforcing CSP without checking Next.js runtime scripts, styles, fonts, images, Supabase, and Google OAuth can break login or pages.
+6. Review Vercel environment variables manually. Keep service-role/database credentials server-only, rotate any credential ever committed to Git history, and never use `NEXT_PUBLIC_` for secrets.
+
+## Important distinction
+
+Obfuscation, minification, disabled source maps, and private GitHub visibility make casual copying harder, but they do not make browser-delivered JavaScript or displayed learning content impossible to retrieve. Protect sensitive operations and credentials on the server; treat public learning material as retrievable by its users.
