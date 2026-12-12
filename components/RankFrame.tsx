@@ -1602,12 +1602,11 @@ const LIGHT_EXTRAS: LightExtra[] = [
   { ...LIGHT_NONE, halo: true, pillar: 0.3, motes: 4 }, // 3 Samurai
   { ...LIGHT_NONE, halo: true, pillar: 0.4, motes: 5, sigil: { n: 6, k: 2 } }, // 4 Hatamoto
   { ...LIGHT_NONE, halo: true, pillar: 0.5, sigil: { n: 6, k: 2 }, glyphs: 6 }, // 5 Daimyo
-  { ...LIGHT_NONE, wings: 1, pillar: 0.55, feathers: 3, sigil: { n: 7, k: 3 }, glyphs: 8 }, // 6 Shogun
-  { ...LIGHT_NONE, wings: 1, halo: true, pillar: 0.6, feathers: 4, sigil: { n: 8, k: 3 }, glyphs: 10 }, // 7 Tenkaichi
-  { ...LIGHT_NONE, wings: 2, halo: true, pillar: 0.65, feathers: 4, sigil: { n: 9, k: 4 }, glyphs: 12 }, // 8 Hao
-  { ...LIGHT_NONE, wings: 2, halo: true, pillar: 0.7, feathers: 5, sigil: { n: 10, k: 3 }, glyphs: 14 }, // 9 Ryujin
-  { ...LIGHT_NONE, wings: 2, halo: true, pillar: 0.75, feathers: 6, sigil: { n: 12, k: 5 }, glyphs: 16 }, // 10 Mugen
-];
+  { ...LIGHT_NONE, wings: 1, pillar: 0.55, ... }, // 6 Shogun (tetap)
+  { ...LIGHT_NONE, wings: 2, halo: true, ... },   // 7 Tenkaichi (tadinya 1)
+  { ...LIGHT_NONE, wings: 3, halo: true, ... },   // 8 Hao (tadinya 2)
+  { ...LIGHT_NONE, wings: 3, halo: true, ... },   // 9 Ryujin (tadinya 2)
+  { ...LIGHT_NONE, wings: 3, halo: true, ... },   // 10 Mugen (tadinya 2)];
 
 const LIGHT_GLYPHS = "光聖神天輝護祈福浄明陽徳";
 // Posisi awal bulu: [x %, y %, geser samping px]
