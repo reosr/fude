@@ -13,7 +13,6 @@ updates:
     directory: "/"
     schedule:
       interval: monthly
-      day: first-monday
       time: "09:30"
       timezone: "Asia/Jakarta"
     open-pull-requests-limit: 3
