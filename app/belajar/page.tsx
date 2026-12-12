@@ -438,15 +438,51 @@ export default function Home() {
 
   useEffect(() => () => kanaAudioRef.current?.pause(), []);
 
-  const playAudio = () => {
-    if (!activeKana) return;
-    kanaAudioRef.current?.pause();
-    const audio = new Audio(`/audio/kana/${encodeURIComponent(activeKana.kanji)}.mp3`);
-    kanaAudioRef.current = audio;
-    audio.playbackRate = speed;
-    audio.preservesPitch = true;
-    audio.play().catch((err) => console.log("Audio belum ada:", err));
+  const stopKanaAudio = () => {
+  kanaAudioRef.current?.pause();
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  setIsPlayingKana(false);
+};
+
+const playAudio = () => {
+  if (!activeKana) return;
+  if (isPlayingKana) {
+    stopKanaAudio();
+    return;
+  }
+
+  kanaAudioRef.current?.pause();
+  const kana = activeKana.kanji;
+  const audio = new Audio(`/audio/kana/${encodeURIComponent(kana)}.mp3`);
+  kanaAudioRef.current = audio;
+  audio.playbackRate = speed;
+  audio.preservesPitch = true;
+
+  let usedSpeechFallback = false;
+  const speakFallback = () => {
+    if (usedSpeechFallback || !("speechSynthesis" in window)) return;
+    usedSpeechFallback = true;
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(kana);
+    utterance.lang = "ja-JP";
+    utterance.rate = speed;
+    utterance.onstart = () => setIsPlayingKana(true);
+    utterance.onend = () => setIsPlayingKana(false);
+    utterance.onerror = (event) => {
+      if (event.error !== "canceled" && event.error !== "interrupted") {
+        setIsPlayingKana(false);
+      }
+    };
+    window.speechSynthesis.speak(utterance);
   };
+
+  audio.addEventListener("playing", () => setIsPlayingKana(true));
+  audio.addEventListener("ended", () => setIsPlayingKana(false));
+  audio.addEventListener("error", speakFallback, { once: true });
+  audio.play().catch(() => {
+    if (audio.error) speakFallback();
+  });
+};
 
   if (!isLoaded) return null;
 
