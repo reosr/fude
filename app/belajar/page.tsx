@@ -1149,14 +1149,7 @@ const playAudio = () => {
                 <span className="text-sm text-[#A3A099] block">{KANA_EXAMPLES[activeKana.kanji]?.meaning}</span>
               </div>
             </div>
-            <AudioButton
-              variant="pill"
-              tone="gold"
-              playing={isPlayingKana}
-              label="Dengarkan Bunyi & Contoh"
-              ariaLabel={`Dengarkan bunyi ${activeKana.kanji}`}
-              onClick={playAudio}
-            />
+            <button onClick={playAudio} className="flex items-center gap-2 px-6 py-3 rounded-xl font-bold transition-all bg-[#B8860B] text-white hover:bg-[#9A7009] active:scale-95 shadow-lg shadow-[#B8860B]/20 w-full justify-center"><Volume2 size={20} /> Dengarkan Bunyi & Contoh</button>
           </div>
         </div>
       )}
