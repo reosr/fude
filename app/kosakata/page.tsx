@@ -74,8 +74,8 @@ export default function Kosakata() {
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const [isPlayingVocab, setIsPlayingVocab] = useState(false);
 
-  
   useEffect(() => {
   let active = true;
 
