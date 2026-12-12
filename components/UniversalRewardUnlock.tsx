@@ -219,7 +219,7 @@ export default function UniversalRewardUnlock() {
   return (
     <div
       key={active.id}
-      className="ru-backdrop fixed inset-0 z-[260] flex items-center justify-center overflow-y-auto bg-[#050609]/95 px-4 py-8 backdrop-blur-xl"
+      className="ru-backdrop fixed inset-0 z-[260] flex items-center justify-center overflow-x-hidden overflow-y-auto bg-[#0D0E16]/82 px-4 py-6 backdrop-blur-lg sm:py-8"
       role="dialog"
       aria-modal="true"
       aria-labelledby="rank-unlock-title"
@@ -232,7 +232,7 @@ export default function UniversalRewardUnlock() {
         <div className="absolute left-1/2 top-1/2 h-[min(92vw,650px)] w-[min(92vw,650px)] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(211,174,103,0.13)_0%,rgba(106,85,160,0.08)_40%,transparent_72%)] blur-2xl" />
       </div>
 
-      <div className="relative z-10 flex w-full max-w-lg flex-col items-center text-center">
+      <div className="relative z-10 my-auto flex w-full max-w-lg flex-col items-center text-center">
         <div className="mb-2 flex items-center gap-2 text-[10px] font-bold tracking-[0.42em] text-[#D9BD7D] sm:text-xs">
           <Sparkles size={14} />
           <span>ITEM ACQUIRED</span>
@@ -273,7 +273,7 @@ export default function UniversalRewardUnlock() {
           <div className="ru-core-flash absolute left-1/2 top-1/2 h-36 w-36 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.95)_0%,rgba(255,221,153,0.58)_25%,rgba(176,139,255,0.2)_58%,transparent_75%)] blur-xl" />
 
           {active.type === "aura-frame" ? (
-            <div className="ru-frame-reveal relative z-10 h-52 w-52 sm:h-56 sm:w-56">
+            <div className="ru-frame-reveal relative z-10 h-[min(64vw,224px)] w-[min(64vw,224px)] sm:h-56 sm:w-56">
               <RankFrame
                 level={active.level}
                 tier={activeTier}
