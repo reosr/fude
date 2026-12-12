@@ -213,13 +213,13 @@ const playVocab = (kana: string, audioUrl?: string) => {
     window.speechSynthesis.speak(utterance);
   };
 
-  audio.addEventListener("playing", () => setIsPlayingVocab(true));
-  audio.addEventListener("ended", () => setIsPlayingVocab(false));
-  audio.addEventListener("error", speakFallback, { once: true });
-  audio.play().catch(() => {
-    if (audio.error) speakFallback();
-  });
-};
+    audio.addEventListener("playing", () => setIsPlayingVocab(true));
+    audio.addEventListener("ended", () => setIsPlayingVocab(false));
+    audio.addEventListener("error", speakFallback, { once: true });
+    audio.play().catch(() => {
+      if (audio.error) speakFallback();
+    });
+  };
 
   if (!isLoaded) return null;
 
