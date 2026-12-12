@@ -234,7 +234,7 @@ export default function FrameSelector({ level }: { level: number }) {
 
                   <p
                     className={
-                      "mt-3 text-xs font-black " +
+                      "mt-6 text-xs font-black " +
                       (unlocked ? "text-[rgb(var(--fp-text))]" : "text-[rgb(var(--fp-dim))]")
                     }
                   >
