@@ -34,3 +34,14 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+## Copyright and permitted use
+
+© 2026 Fude. All rights reserved.
+
+The original source code, original interface and visual design, and original materials created specifically for Fude are proprietary. No permission is granted to copy, modify, redistribute, resell, or create derivative works from those Fude-owned materials without prior written permission from the rights holder.
+
+Third-party libraries, fonts, artwork, and educational/reference materials remain subject to their respective owners' terms and licenses. This notice does not claim ownership of third-party materials.
+
+The Fude source repository is private. Do not publish credentials, private keys, database connection strings, or server-only environment variables in this repository or in client-side code.
