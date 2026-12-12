@@ -7,6 +7,7 @@ import { useState, useEffect, useRef } from "react";
 import { getProgress, getN3Progress } from "../../lib/progress";
 import { getMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
+import { Search, X, Volume2 } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
