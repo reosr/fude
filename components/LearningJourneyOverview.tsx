@@ -41,6 +41,8 @@ export default function LearningJourneyOverview() {
   const studyProgress = useStudyProgress();
   const [completedBab, setCompletedBab] = useState(0);
   const [completedJlpt, setCompletedJlpt] = useState(0);
+  const [localReady, setLocalReady] = useState(false);
+  const [flashReady, setFlashReady] = useState(false);
   const [flashcardProgress, setFlashcardProgress] = useState<FlashcardProgress>({
     memorized: 0,
     available: 0,
@@ -57,6 +59,7 @@ export default function LearningJourneyOverview() {
 
     const refresh = async () => {
       refreshLocalProgress();
+      setLocalReady(true);
 
       try {
         const vocab = await getUnlockedVocab(getProgress());
@@ -71,8 +74,10 @@ export default function LearningJourneyOverview() {
           memorized: memorizedKeys.size,
           available: availableKeys.size,
         });
+        setFlashReady(true);
       } catch (error) {
         console.error("Gagal memuat ringkasan Flashcard:", error);
+        setFlashReady(true);
       }
     };
 
@@ -123,6 +128,7 @@ export default function LearningJourneyOverview() {
       detail: `${completedBab}/50 bab selesai`,
       current: completedBab,
       total: 50,
+      pending: !localReady,
       href: "/belajar",
       icon: BookOpen,
       tone: "text-[#F06A6E]",
@@ -145,6 +151,7 @@ export default function LearningJourneyOverview() {
       detail: `${completedJlpt}/${JLPT_TOTAL_SETS} set selesai`,
       current: completedJlpt,
       total: JLPT_TOTAL_SETS,
+      pending: !localReady,
       href: "/jlpt",
       icon: Trophy,
       tone: "text-[#D9B66D]",
@@ -178,6 +185,7 @@ export default function LearningJourneyOverview() {
       detail: `${flashcardProgress.memorized}/${flashcardProgress.available} kata dihafal`,
       current: flashcardProgress.memorized,
       total: flashcardProgress.available,
+      pending: !flashReady,
       href: "/flashcard",
       icon: Layers,
       tone: "text-[#8ED8B4]",
@@ -189,7 +197,7 @@ export default function LearningJourneyOverview() {
     <section className="fude-journey space-y-4">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="fude-journey-eyebrow text-[10px] font-bold uppercase tracking-[0.18em] text-[#B8860B]">
+          <p className="fude-journey-eyebrow text-[11px] font-bold uppercase tracking-[0.18em] text-[#B8860B]">
             RINGKASAN PERJALANAN
           </p>
           <h3 className="fude-journey-title mt-1 text-xl font-bold text-[#EAE6DD]">
@@ -213,12 +221,13 @@ export default function LearningJourneyOverview() {
           const percent = card.total > 0
             ? Math.min(100, Math.round((card.current / card.total) * 100))
             : 0;
+          const pending = Boolean(card.pending);
 
           return (
             <Link
               key={card.title}
               href={card.href}
-              className="fude-home-module-card group rounded-2xl border border-[#33312E] bg-[#1E1D1B]/85 p-4 transition-all hover:-translate-y-0.5 hover:border-[#B8860B]/45 hover:bg-[#24211B]"
+              className="fude-home-module-card group rounded-2xl border border-[#33312E] bg-[#1E1D1B]/85 p-4 transition-all hover:-translate-y-0.5 hover:border-[#B8860B]/45 hover:bg-[#24211B] shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] active:scale-[0.99]"
             >
               <div className="flex items-start justify-between gap-3">
                 <div className="flex min-w-0 items-center gap-3">
@@ -229,13 +238,13 @@ export default function LearningJourneyOverview() {
                     <h4 className="fude-home-module-title truncate text-sm font-bold text-[#EAE6DD] group-hover:text-[#D9B66D]">
                       {card.title}
                     </h4>
-                    <p className="fude-home-module-subtitle mt-0.5 text-[10px] text-[#817A73]">
+                    <p className="fude-home-module-subtitle mt-0.5 text-[11px] text-[#9B958D]">
                       {card.subtitle}
                     </p>
                   </div>
                 </div>
                 <span className="fude-home-module-percent shrink-0 text-xs font-bold tabular-nums text-[#C5C0B7]">
-                  {percent}%
+                  {pending ? "–" : `${percent}%`}
                 </span>
               </div>
               <div
@@ -248,11 +257,18 @@ export default function LearningJourneyOverview() {
               >
                 <div
                   className={`h-full rounded-full transition-all duration-500 ${card.bar}`}
-                  style={{ width: `${percent}%` }}
+                  style={{ width: `${pending ? 0 : percent}%` }}
                 />
               </div>
-              <p className="fude-home-module-detail mt-2 text-[10px] font-semibold text-[#A3A099]">
-                {card.detail}
+              <p className="fude-home-module-detail mt-2 text-[11px] font-semibold text-[#A3A099]">
+                {pending ? (
+                  <span
+                    className="inline-block h-3 w-28 animate-pulse rounded bg-[#A3A099]/20 align-middle"
+                    aria-hidden="true"
+                  />
+                ) : (
+                  card.detail
+                )}
               </p>
             </Link>
           );
