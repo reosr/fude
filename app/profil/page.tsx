@@ -532,7 +532,7 @@ export default function Profil() {
         </div>
       </header>
 
-           {/* CHARACTER HERO */}
+            {/* CHARACTER HERO */}
       <section
         className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-hero-base))] shadow-[0_18px_60px_rgba(0,0,0,0.35)] transition-[border-color,box-shadow] duration-700"
         style={{
