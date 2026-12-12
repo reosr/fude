@@ -391,6 +391,13 @@ const RANK_FRAME_CSS = `
 :root[data-fude-theme="akari"] .rf-burst {
   filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat));
 }
+  .rf-lring { filter: drop-shadow(0 0 3px rgba(var(--rf-c),0.9)); }
+.rf-lring-t {
+  fill: #fff6d6; font-family: serif; font-weight: 700;
+  stroke: rgba(20,14,6,0.55); stroke-width: 0.9px; paint-order: stroke fill;
+}
+:root[data-fude-theme="akari"] .rf-lring { filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat)); }
+:root[data-fude-theme="akari"] .rf-lring-t { fill: rgb(var(--rf-c)); stroke: rgba(255,255,255,0.8); }
 `;
 
 function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
