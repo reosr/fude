@@ -410,7 +410,9 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
 /* Back navigation is intentionally omitted on phones; browser/device back gestures
    handle mobile navigation. Desktop back controls remain available. */
 @media (max-width: 767px) {
-  .fude-mobile-back-link {
+  .fude-mobile-back-link,
+  .fude-back-action,
+  .fude-inline-back {
     display: none !important;
   }
 
