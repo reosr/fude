@@ -2198,3 +2198,19 @@ html[data-fude-theme="akari"] :is([class*="font-mincho"], [class*="font-serif"])
   opacity: .11 !important;
   -webkit-text-stroke: 0 !important;
 }
+
+/* ============================================================
+   Akari · Irodori: kotak sorotan / banner stiker bergradasi cokelat
+   (from-[#342A20] to-[#211C19]). Jadi kertas sun-soft ke ivory,
+   teksnya emas-cokelat tua supaya terbaca.
+   ============================================================ */
+html[data-fude-theme="akari"] [class*="from-[#342A20]"] { --tw-gradient-from: rgba(247,238,220,.96) !important; }
+html[data-fude-theme="akari"] [class*="to-[#211C19]"] { --tw-gradient-to: rgba(255,249,243,.96) !important; }
+html[data-fude-theme="akari"] [class*="from-[#342A20]"][class*="to-[#211C19]"] {
+  border-color: color-mix(in srgb, var(--fude-secondary) 34%, transparent) !important;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.5), 0 4px 14px rgba(86,56,38,.07) !important;
+}
+html[data-fude-theme="akari"] [class*="from-[#342A20]"] * {
+  color: var(--fude-secondary-text) !important;
+  text-shadow: none !important;
+}
