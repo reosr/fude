@@ -85,7 +85,7 @@ const ITEM =
 // Bulatan profil: besar saat tertutup, mengecil saat dock terbuka di desktop.
 // Di HP ia hilang saat dock terbuka. Kelas open/closed sengaja tidak tumpang tindih.
 const HANDLE =
-  "relative flex shrink-0 items-center justify-center overflow-hidden rounded-full " +
+  "relative flex shrink-0 items-center justify-center rounded-full " +
   "transition-[width,height,max-width,margin,opacity,transform] duration-300 " +
   EASE +
   " motion-reduce:transition-none active:scale-95 " +
