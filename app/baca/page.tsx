@@ -223,21 +223,21 @@ setSelectedStory(story);
         <div className="flex w-full items-center justify-between gap-3 rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 px-3 py-2 shadow-[0_10px_28px_rgba(0,0,0,0.32)] backdrop-blur-xl lg:rounded-none lg:border-0 lg:bg-transparent lg:px-0 lg:py-0 lg:shadow-none lg:backdrop-blur-none xl:-ml-[clamp(0px,calc((100vw-77rem)/2-1rem),16rem)] xl:w-[calc(100%+clamp(0px,calc(100vw-79rem),32rem))]">
           
           <div className="flex items-center justify-between gap-3">
-  <BackButton
-    label="Kembali"
-    onClick={() => {
-      stopAudio();
-      setSelectedStory(null);
-      window.history.replaceState(null, "", "/baca");
-      window.scrollTo(0, 0);
-    }}
-  />
+          <BackButton
+            label="Kembali"
+            onClick={() => {
+              stopAudio();
+              setSelectedStory(null);
+              window.history.replaceState(null, "", "/baca");
+              window.scrollTo(0, 0);
+            }}
+          />
 
-  <div className="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
-    <BookOpen size={13} className="text-[#B8860B]" />
-    <span>Level {selectedStory.level}</span>
-  </div>
-</div>
+          <div className="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
+            <BookOpen size={13} className="text-[#B8860B]" />
+            <span>Level {selectedStory.level}</span>
+          </div>
+        </div>
 
           <div className="pointer-events-auto inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
             <BookOpen size={13} className="text-[#B8860B]" />
