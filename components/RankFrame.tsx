@@ -427,6 +427,27 @@ const DARK_LOOKS: DarkLook[] = [
   { ring: "conic-gradient(#000000,#7a00ff,#ff0055,#000000,#7a00ff,#ff0055)", color: "200,60,255", thickness: [4, 7.5], smoke: 8, tendrils: 13, embers: 12, corona: 1.35, flicker: true, void: true, crown: "dark" },
 ];
 
+// Gelombang asap: tiap lobus gelap lebarnya sedikit berbeda supaya tidak terlihat teratur.
+function smokeGradient(lobes: number, offset: number, rgb: string, alpha: number) {
+  const step = 360 / lobes;
+  const stops: string[] = [`rgba(${rgb},0) 0deg`];
+  for (let j = 0; j < lobes; j++) {
+    const center = step * (j + 0.5);
+    const half = step * (0.3 + ((j * 7 + offset) % 5) * 0.045);
+    stops.push(
+      `rgba(${rgb},0) ${(center - half).toFixed(1)}deg`,
+      `rgba(${rgb},${alpha}) ${center.toFixed(1)}deg`,
+      `rgba(${rgb},0) ${(center + half).toFixed(1)}deg`
+    );
+  }
+  stops.push(`rgba(${rgb},0) 360deg`);
+  return `conic-gradient(from ${offset}deg, ${stops.join(", ")})`;
+}
+
+// Cincin lembut di sekeliling foto; bagian dalam (di bawah foto) dan tepi luar memudar.
+const SMOKE_MASK =
+  "radial-gradient(circle closest-side, transparent 50%, #000 62%, #000 72%, transparent 100%)";
+
 const TENDRIL_SHAPE =
   "polygon(32% 100%, 18% 72%, 40% 50%, 30% 24%, 50% 0%, 68% 26%, 60% 50%, 84% 74%, 68% 100%)";
 const EMBER_POSITIONS = [14, 30, 46, 62, 78, 90, 54, 22, 70, 38, 6, 84];
@@ -452,11 +473,6 @@ function DarkFrame({
   const smokeCount = compact ? Math.min(look.smoke, 4) : look.smoke;
   const tendrilCount = compact ? Math.min(look.tendrils, 6) : look.tendrils;
   const k = look.corona;
-
-  const smokeBlobs = Array.from({ length: smokeCount }, (_, i) => {
-    const angle = ((360 / smokeCount) * i * Math.PI) / 180;
-    return { i, x: 50 + 39 * Math.cos(angle), y: 50 - 39 * Math.sin(angle) };
-  });
 
   const rootStyle = {
     "--rf-c": c,
@@ -487,35 +503,44 @@ function DarkFrame({
           />
         )}
 
-        {/* Awan asap hitam bertepi cahaya, berputar dua arah */}
-        {[0, 1].map((layer) => (
-          <span
-            key={layer}
-            className={"rf-a-spin absolute " + (layer ? "rf-a-rev" : "")}
-            style={{ inset: "-30%", animationDuration: layer ? "34s" : "22s" }}
-          >
-            {smokeBlobs
-              .filter((blob) => blob.i % 2 === layer)
-              .map((blob) => (
-                <i
-                  key={blob.i}
-                  className="rf-smoke"
-                  style={{
-                    left: `${blob.x}%`,
-                    top: `${blob.y}%`,
-                    width: "32%",
-                    height: "32%",
-                    marginLeft: "-16%",
-                    marginTop: "-16%",
-                    background:
-                      "radial-gradient(circle closest-side, rgba(0,0,0,0.95) 0 45%, rgba(10,0,16,0.6) 70%, rgba(0,0,0,0) 100%)",
-                    filter: `blur(${compact ? 2 : 5}px) drop-shadow(0 0 ${compact ? 4 : 10}px rgba(${c},0.8))`,
-                    animationDelay: `${(blob.i * 0.7) % 3}s`,
-                  }}
-                />
-              ))}
-          </span>
-        ))}
+        {/* Asap kegelapan bergelombang, berputar dua arah (tanpa bentuk bulat) */}
+        {smokeCount > 0 && (
+          <>
+            <span
+              className="rf-a-spin absolute"
+              style={{
+                inset: "-30%",
+                background: smokeGradient(smokeCount, 35, c, 0.5),
+                WebkitMaskImage: SMOKE_MASK,
+                maskImage: SMOKE_MASK,
+                filter: `blur(${compact ? 4 : 10}px)`,
+                animationDuration: "30s",
+              }}
+            />
+            <span
+              className="rf-a-spin absolute"
+              style={{
+                inset: "-30%",
+                background: smokeGradient(smokeCount, 0, "0,0,0", 0.95),
+                WebkitMaskImage: SMOKE_MASK,
+                maskImage: SMOKE_MASK,
+                filter: `blur(${compact ? 3 : 7}px)`,
+                animationDuration: "26s",
+              }}
+            />
+            <span
+              className="rf-a-spin rf-a-rev absolute"
+              style={{
+                inset: "-30%",
+                background: smokeGradient(smokeCount, 70, "0,0,0", 0.9),
+                WebkitMaskImage: SMOKE_MASK,
+                maskImage: SMOKE_MASK,
+                filter: `blur(${compact ? 3 : 7}px)`,
+                animationDuration: "38s",
+              }}
+            />
+          </>
+        )}
 
         {/* Tentakel bayangan: hitam, bertepi cahaya, menggeliat */}
         {Array.from({ length: tendrilCount }, (_, i) => {
