@@ -1846,6 +1846,8 @@ export default function RankFrame({
     <div className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex}>
       <style>{RANK_FRAME_CSS}</style>
 
+      {!compact && <LightExtras tierIndex={tierIndex} crown={tier.crown !== null} />}
+
       {/* Dekorasi di belakang avatar (ikut berganti warna di Tenkaichi) */}
       <div
         aria-hidden
