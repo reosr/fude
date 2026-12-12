@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { LucideIcon } from "lucide-react";
 import { ArrowRightLeft, BookText, Award, Trophy, BookA, BookOpen } from "lucide-react";
@@ -10,10 +11,11 @@ interface QuickMenuItem {
   href: string;
   label: string;
   icon: LucideIcon;
-  kanji: string;
+  image: string;
   hover: string;
   iconHover: string;
   wide?: boolean;
+  subtle?: boolean;
 }
 
 const QUICK_MENU: QuickMenuItem[] = [
@@ -21,7 +23,7 @@ const QUICK_MENU: QuickMenuItem[] = [
     href: "/belajar",
     label: "Materi & Kuis",
     icon: Award,
-    kanji: "学",
+    image: "https://images.unsplash.com/photo-1528360983277-13d401cdc186?q=75&w=400&auto=format&fit=crop",
     hover: "hover:border-[#C93438]",
     iconHover: "group-hover:bg-[#C93438]",
     wide: true,
@@ -30,7 +32,7 @@ const QUICK_MENU: QuickMenuItem[] = [
     href: "/terjemahan",
     label: "Terjemahan",
     icon: ArrowRightLeft,
-    kanji: "訳",
+    image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=75&w=400&auto=format&fit=crop",
     hover: "hover:border-[#B8860B]",
     iconHover: "group-hover:bg-[#B8860B]",
   },
@@ -38,7 +40,7 @@ const QUICK_MENU: QuickMenuItem[] = [
     href: "/baca",
     label: "Latihan Baca",
     icon: BookText,
-    kanji: "読",
+    image: "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=75&w=400&auto=format&fit=crop",
     hover: "hover:border-blue-500",
     iconHover: "group-hover:bg-blue-500",
   },
@@ -46,7 +48,7 @@ const QUICK_MENU: QuickMenuItem[] = [
     href: "/konjugasi",
     label: "Konjugasi",
     icon: BookA,
-    kanji: "活",
+    image: "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=75&w=400&auto=format&fit=crop",
     hover: "hover:border-emerald-500",
     iconHover: "group-hover:bg-emerald-500",
   },
@@ -54,18 +56,19 @@ const QUICK_MENU: QuickMenuItem[] = [
     href: "/irodori",
     label: "Irodori",
     icon: BookOpen,
-    kanji: "彩",
+    image: "https://images.unsplash.com/photo-1522383225653-ed111181a951?q=75&w=400&auto=format&fit=crop",
     hover: "hover:border-[#B8860B]",
     iconHover: "group-hover:bg-[#B8860B]",
+    subtle: true,
   },
 ];
 
 const JLPT_LEVELS = [
-  { level: "N5", kanji: "五" },
-  { level: "N4", kanji: "四" },
-  { level: "N3", kanji: "三" },
-  { level: "N2", kanji: "二" },
-  { level: "N1", kanji: "一" },
+  { level: "N5", image: "https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=600&auto=format&fit=crop" },
+  { level: "N4", image: "https://images.unsplash.com/photo-1533050487297-09b450131914?q=80&w=600&auto=format&fit=crop" },
+  { level: "N3", image: "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=600&auto=format&fit=crop" },
+  { level: "N2", image: "https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?q=80&w=600&auto=format&fit=crop" },
+  { level: "N1", image: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=600&auto=format&fit=crop" },
 ];
 
 export default function Dashboard() {
@@ -93,20 +96,31 @@ export default function Dashboard() {
                   item.wide ? "col-span-2" : ""
                 }`}
               >
-                <span
+                <Image
+                  src={item.image}
+                  alt=""
+                  fill
+                  sizes="(max-width: 768px) 50vw, 20vw"
+                  unoptimized
                   aria-hidden="true"
-                  className="pointer-events-none absolute -right-2 -top-4 select-none font-serif text-8xl leading-none text-[#EAE6DD]/[0.06] transition-transform duration-500 group-hover:scale-110"
-                >
-                  {item.kanji}
-                </span>
-                <div className="fude-home-quick-overlay absolute inset-0 bg-gradient-to-t from-[#121110]/60 via-transparent to-transparent" />
+                  className={`fude-home-quick-image absolute inset-0 h-full w-full object-cover transition-opacity ${
+                    item.subtle
+                      ? "opacity-25 group-hover:opacity-40"
+                      : "opacity-30 group-hover:opacity-50"
+                  }`}
+                />
+                <div
+                  className={`fude-home-quick-overlay absolute inset-0 bg-gradient-to-t from-[#121110] to-transparent ${
+                    item.subtle ? "via-[#121110]/70" : "via-[#121110]/60"
+                  }`}
+                />
                 <div className="relative z-10 flex w-full flex-col items-center justify-center">
                   <div
                     className={`fude-home-quick-icon mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-[#33312E]/80 shadow-lg backdrop-blur-sm transition-colors ${item.iconHover}`}
                   >
                     <Icon className="text-[#EAE6DD]" size={24} />
                   </div>
-                  <span className="fude-home-quick-label text-sm font-bold text-[#EAE6DD]">
+                  <span className="fude-home-quick-label text-sm font-bold text-[#EAE6DD] drop-shadow-md">
                     {item.label}
                   </span>
                 </div>
@@ -123,8 +137,8 @@ export default function Dashboard() {
           <h3 className="font-bold text-lg text-[#EAE6DD]">Latihan Soal JLPT</h3>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-          {JLPT_LEVELS.map(({ level, kanji }, index) => (
-            <JlptLevelCard key={level} level={level} kanji={kanji} featured={index === 0} />
+          {JLPT_LEVELS.map(({ level, image }, index) => (
+            <JlptLevelCard key={level} level={level} image={image} featured={index === 0} />
           ))}
         </div>
       </div>
