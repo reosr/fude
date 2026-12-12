@@ -38,10 +38,10 @@ const UNLOCK_CSS = `
   to { opacity: 1; }
 }
 @keyframes ru-sigil-spin {
-  to { transform: translate(-50%, -50%) rotate(360deg); }
+  to { transform: rotate(360deg); }
 }
 @keyframes ru-sigil-reverse {
-  to { transform: translate(-50%, -50%) rotate(-360deg); }
+  to { transform: rotate(-360deg); }
 }
 @keyframes ru-sigil-breathe {
   0%, 100% { opacity: .24; scale: .94; }
