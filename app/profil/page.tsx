@@ -50,6 +50,7 @@ import {
 
 import "./fude-profile-themes.css";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
+import FrameSelector from "@/components/FrameSelector";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
 
@@ -876,6 +877,9 @@ export default function Profil() {
           </div>
         </div>
       </section>
+
+      {/* FRAME & AURA PICKER */}
+      <FrameSelector level={levelInfo.level} />
 
       {/* COLLECTION */}
       <section className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold)/0.25)] bg-gradient-to-r from-[rgb(var(--fp-card-raised))] to-[rgb(var(--fp-card-deep))] p-5 md:p-6">
