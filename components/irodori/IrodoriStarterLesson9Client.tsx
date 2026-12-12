@@ -1,5 +1,6 @@
 "use client";
 
+import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import Link from "next/link";
 import { useState } from "react";
 import type { ReactNode } from "react";
