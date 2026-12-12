@@ -1188,7 +1188,7 @@ function DarkFrame({
           </span>
         )}
 
-        {/* Orb bayangan yang mengorbit: bola hitam dengan tepi menyala */}
+        Orb bayangan yang mengorbit: bola hitam dengan tepi menyala
         {look.orbs > 0 &&
           [0, 1].map((layer) => {
             const count = layer === 0 ? Math.ceil(look.orbs / 2) : Math.floor(look.orbs / 2);
