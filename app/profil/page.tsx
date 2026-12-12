@@ -50,6 +50,135 @@ import "./fude-profile-themes.css";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
 
+// Isi bar naik halus dari 0 saat halaman muncul dan setiap nilainya berubah.
+// Bila nilai turun (misal naik level), bar mulai lagi dari 0 tanpa animasi mundur.
+function useBarFill(target: number) {
+  const [fill, setFill] = useState({ width: 0, snap: false });
+  const widthRef = useRef(0);
+
+  useEffect(() => {
+    let outer = 0;
+    let inner = 0;
+
+    const apply = () => {
+      widthRef.current = target;
+      setFill({ width: target, snap: false });
+    };
+
+    outer = window.requestAnimationFrame(() => {
+      if (target < widthRef.current) {
+        widthRef.current = 0;
+        setFill({ width: 0, snap: true });
+      }
+      inner = window.requestAnimationFrame(apply);
+    });
+
+    return () => {
+      window.cancelAnimationFrame(outer);
+      window.cancelAnimationFrame(inner);
+    };
+  }, [target]);
+
+  return fill;
+}
+
+const BAR_MOVE =
+  "transition-[width] duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none";
+
+// Bar utama: isi bergradasi, cahaya berdenyut di belakangnya, dan kilau yang lewat pelan.
+function GlowBar({
+  percent,
+  ariaLabel,
+  valueNow,
+  valueMax,
+}: {
+  percent: number;
+  ariaLabel: string;
+  valueNow: number;
+  valueMax: number;
+}) {
+  const { width, snap } = useBarFill(percent);
+  const move = snap ? "" : BAR_MOVE;
+
+  return (
+    <div
+      className="relative"
+      role="progressbar"
+      aria-label={ariaLabel}
+      aria-valuenow={valueNow}
+      aria-valuemin={0}
+      aria-valuemax={valueMax}
+    >
+      <div
+        aria-hidden="true"
+        className={`fude-bar-glow pointer-events-none absolute inset-y-0 left-0 rounded-full bg-[rgb(var(--fp-accent))] blur-md ${move}`}
+        style={{ width: `${width}%` }}
+      />
+      <div className="relative h-3 overflow-hidden rounded-full border border-[rgb(var(--fp-line)/0.04)] bg-[rgb(var(--fp-track))]">
+        <div
+          className={`relative h-full overflow-hidden rounded-full bg-gradient-to-r from-[rgb(var(--fp-accent-deep))] via-[rgb(var(--fp-accent))] to-[rgb(var(--fp-gold-bright))] ${move}`}
+          style={{ width: `${width}%` }}
+        >
+          <span aria-hidden="true" className="fude-bar-shine absolute inset-y-0 left-0 w-1/3" />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+const MINI_TONES = {
+  gold: "bg-[rgb(var(--fp-gold))]",
+  info: "bg-[rgb(var(--fp-info))]",
+  success: "bg-[rgb(var(--fp-success))]",
+} as const;
+
+// Bar tipis di dalam kartu atribut yang punya batas jelas (misal 0/72).
+function MiniBar({
+  value,
+  max,
+  tone = "gold",
+}: {
+  value: number;
+  max: number;
+  tone?: keyof typeof MINI_TONES;
+}) {
+  const target = max > 0 ? Math.min(100, Math.max(0, (value / max) * 100)) : 0;
+  const { width, snap } = useBarFill(target);
+
+  return (
+    <div
+      aria-hidden="true"
+      className="mt-3 h-1.5 overflow-hidden rounded-full bg-[rgb(var(--fp-track))]"
+    >
+      <div
+        className={`h-full rounded-full ${MINI_TONES[tone]} ${snap ? "" : BAR_MOVE}`}
+        style={{ width: `${width}%` }}
+      />
+    </div>
+  );
+}
+
+// Animasi bar. Kilau dan denyut cahaya mati otomatis bila pengguna memilih reduced motion.
+const BAR_CSS = `
+@keyframes fude-bar-shine {
+  0%   { transform: translateX(-130%) skewX(-20deg); }
+  55%, 100% { transform: translateX(430%) skewX(-20deg); }
+}
+@keyframes fude-bar-glow {
+  0%, 100% { opacity: 0.3; }
+  50%      { opacity: 0.65; }
+}
+.fude-bar-shine {
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.45), transparent);
+  animation: fude-bar-shine 3.2s ease-in-out infinite;
+}
+.fude-bar-glow { animation: fude-bar-glow 2.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .fude-bar-shine { display: none; }
+  .fude-bar-glow { animation: none; opacity: 0.45; }
+}
+`;
+
 export default function Profil() {
   const irodoriProgress = useIrodoriProgress();
   const studyProgress = useStudyProgress();
@@ -445,23 +574,19 @@ export default function Profil() {
                 </span>
               </div>
 
-              <div
-                className="h-3 rounded-full bg-[rgb(var(--fp-track))] border border-[rgb(var(--fp-line)/0.04)] overflow-hidden"
-                role="progressbar"
-                aria-label="Experience menuju level berikutnya"
-                aria-valuenow={levelInfo.currentExp}
-                aria-valuemin={0}
-                aria-valuemax={levelInfo.requiredExp}
-              >
-                <div
-                  className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-accent-deep))] via-[rgb(var(--fp-accent))] to-[rgb(var(--fp-gold-bright))] shadow-[0_0_12px_rgb(var(--fp-accent)/0.35)] transition-all duration-700"
-                  style={{ width: `${levelInfo.progressPercent}%` }}
-                />
-              </div>
+              <GlowBar
+                percent={levelInfo.progressPercent}
+                ariaLabel="Experience menuju level berikutnya"
+                valueNow={levelInfo.currentExp}
+                valueMax={levelInfo.requiredExp}
+              />
 
-              <p className="text-[10px] text-[rgb(var(--fp-muted))] mt-2 text-right">
-                {levelInfo.remainingExp} EXP menuju level berikutnya
-              </p>
+              <div className="mt-2 flex justify-between gap-3 text-[11px] text-[rgb(var(--fp-muted))]">
+                <span className="font-bold text-[rgb(var(--fp-text))]">LV {levelInfo.level}</span>
+                <span>
+                  {levelInfo.remainingExp} EXP menuju LV {levelInfo.level + 1}
+                </span>
+              </div>
             </div>
 
             <button
@@ -510,6 +635,7 @@ export default function Profil() {
             <p className="text-[9px] text-[rgb(var(--fp-gold))] mt-2 tracking-widest">
               BAB SELESAI
             </p>
+            <MiniBar value={completedBab} max={50} tone="gold" />
           </div>
 
           <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-accent)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-b))] to-[rgb(var(--fp-card-deep))] p-5">
@@ -542,6 +668,7 @@ export default function Profil() {
             <p className="text-[9px] text-[rgb(var(--fp-gold))] mt-2 tracking-widest">
               PERINGKAT PEMAIN
             </p>
+            <MiniBar value={levelInfo.progressPercent} max={100} tone="gold" />
           </div>
 
           <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
@@ -549,6 +676,7 @@ export default function Profil() {
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{completedIrodori}/72</p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Pelajaran Irodori selesai</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">JALUR KOMUNIKASI</p>
+            <MiniBar value={completedIrodori} max={72} tone="gold" />
           </div>
 
           <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
@@ -556,6 +684,7 @@ export default function Profil() {
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{completedPractical}/{practicalVocabData.length}</p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Kategori ungkapan selesai</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">KOMUNIKASI PRAKTIS</p>
+            <MiniBar value={completedPractical} max={practicalVocabData.length} tone="gold" />
           </div>
 
           <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-info-border)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-info-card))] to-[rgb(var(--fp-card-deep))] p-5">
@@ -563,6 +692,7 @@ export default function Profil() {
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{completedStories}/{storyIndex.length}</p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Cerita selesai dibaca</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-info))]">LATIHAN BACA</p>
+            <MiniBar value={completedStories} max={storyIndex.length} tone="info" />
           </div>
 
           <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-success-border)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-success-card))] to-[rgb(var(--fp-card-deep))] p-5">
@@ -604,12 +734,12 @@ export default function Profil() {
             </div>
           </div>
 
-          <div className="h-3 rounded-full overflow-hidden bg-[rgb(var(--fp-track))] border border-[rgb(var(--fp-line)/0.04)]">
-            <div
-              className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-accent-deep))] via-[rgb(var(--fp-accent))] to-[rgb(var(--fp-gold-bright))] transition-all duration-700"
-              style={{ width: `${progressPercent}%` }}
-            />
-          </div>
+          <GlowBar
+            percent={progressPercent}
+            ariaLabel="Progres bab Minna no Nihongo"
+            valueNow={completedBab}
+            valueMax={50}
+          />
 
           <div className="flex justify-between text-[10px] text-[rgb(var(--fp-muted))] mt-3">
             <span>{completedBab} Bab selesai</span>
@@ -795,6 +925,8 @@ export default function Profil() {
           </div>
         </div>
       )}
+
+      <style>{BAR_CSS}</style>
     </div>
   );
 }
