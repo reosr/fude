@@ -232,16 +232,18 @@ export default function FrameSelector({ level }: { level: number }) {
                     )}
                   </div>
 
-                  <p
-                    className={
-                      "mt-3 text-xs font-black " +
-                      (unlocked ? "text-[rgb(var(--fp-text))]" : "text-[rgb(var(--fp-dim))]")
-                    }
-                  >
-                    {rank.name}
-                    <span className="ml-1 font-serif font-bold opacity-70">{rank.kanji}</span>
-                  </p>
-                  <p className="text-[10px] text-[rgb(var(--fp-dim))]">LV {rank.from}</p>
+                  <div className="relative z-20 mt-2 flex min-h-[52px] w-full flex-col items-center justify-center rounded-xl border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-card-deep))] px-1.5 py-2 text-center shadow-[0_4px_14px_rgba(0,0,0,0.32)]">
+                    <p
+                      className={
+                        "text-xs font-black leading-snug " +
+                        (unlocked ? "text-[rgb(var(--fp-text))]" : "text-[rgb(var(--fp-dim))]")
+                      }
+                    >
+                      {rank.name}
+                      <span className="ml-1 font-serif font-bold opacity-70">{rank.kanji}</span>
+                    </p>
+                    <p className="mt-1 text-[10px] leading-none text-[rgb(var(--fp-dim))]">LV {rank.from}</p>
+                  </div>
                 </button>
               );
             })}
