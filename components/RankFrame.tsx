@@ -78,6 +78,120 @@ export function getRankTier(level: number): number {
   return Math.min(Math.max(index, 0), TIERS.length - 1);
 }
 
+// ---------------------------------------------------------------------------
+// Varian "aura": cincin tipis + energi berpendar yang menyelimuti foto.
+// ---------------------------------------------------------------------------
+export type RankFrameVariant = "ring" | "aura";
+
+type Aura = {
+  /** Tiga warna "r,g,b" yang saling berputar di aura. */
+  colors: [string, string, string];
+  /** Kekuatan aura (terang dan lebar). */
+  strength: number;
+  /** Jumlah lidah energi yang naik. */
+  wisps: number;
+  /** Aura berkedip seperti api. */
+  flicker: boolean;
+  /** Detik per putaran lapisan aura. */
+  swirl: number;
+};
+
+// Sejajar dengan TIERS (indeks yang sama). null = tanpa aura.
+const AURAS: (Aura | null)[] = [
+  null, // Minarai
+  { colors: ["190,215,255", "235,245,255", "140,170,225"], strength: 0.55, wisps: 0, flicker: false, swirl: 14 }, // Kenshi: kabut perak
+  { colors: ["255,190,120", "255,225,170", "210,120,60"], strength: 0.7, wisps: 2, flicker: false, swirl: 12 }, // Bushi: pendar perunggu
+  { colors: ["255,70,80", "255,170,90", "200,30,50"], strength: 0.85, wisps: 5, flicker: true, swirl: 9 }, // Samurai: api merah
+  { colors: ["160,110,255", "220,180,255", "255,205,110"], strength: 0.9, wisps: 6, flicker: false, swirl: 9 }, // Hatamoto: energi ungu
+  { colors: ["50,230,160", "180,255,220", "255,215,110"], strength: 1, wisps: 7, flicker: false, swirl: 8 }, // Daimyo: zamrud
+  { colors: ["255,205,80", "255,240,170", "255,150,40"], strength: 1.1, wisps: 9, flicker: true, swirl: 7 }, // Shogun: cahaya emas
+  { colors: ["255,100,180", "110,200,255", "255,240,110"], strength: 1.2, wisps: 10, flicker: false, swirl: 6 }, // Tenkaichi: pelangi
+];
+
+// Posisi awal lidah energi: [x %, bawah %] terhadap bingkai. Sebagian keluar dari sisi, sebagian dari atas.
+const WISP_POSITIONS: [number, number][] = [
+  [8, 30], [92, 30], [16, 52], [84, 52], [30, 72],
+  [70, 72], [50, 78], [4, 10], [96, 10], [40, 76],
+];
+
+function AuraLayers({ aura, compact }: { aura: Aura; compact: boolean }) {
+  const [c1, c2, c3] = aura.colors;
+  const size = (compact ? 0.22 : 0.26) * (0.7 + aura.strength * 0.3);
+  const blur = (compact ? 5 : 12) * (0.8 + aura.strength * 0.2);
+  const edge = (0.5 / (0.5 + size)) * 100;
+  const mask = `radial-gradient(circle closest-side, transparent ${edge - 6}%, #000 ${edge + 4}%, transparent 100%)`;
+  const opacity = Math.min(1, 0.55 + aura.strength * 0.4);
+
+  const swirlA = `conic-gradient(from 0deg, rgba(${c1},0.95), rgba(${c1},0) 22%, rgba(${c2},0.9) 38%, rgba(${c2},0) 58%, rgba(${c3},0.9) 76%, rgba(${c1},0.95))`;
+  const swirlB = `conic-gradient(from 120deg, rgba(${c3},0.85), rgba(${c3},0) 25%, rgba(${c1},0.9) 45%, rgba(${c1},0) 65%, rgba(${c2},0.85) 85%, rgba(${c3},0.85))`;
+
+  const wispCount = compact ? Math.min(aura.wisps, 6) : aura.wisps;
+  const wispWidth = compact ? "17%" : "14%";
+  const wispHeight = compact ? "34%" : "42%";
+
+  return (
+    <>
+      {/* Pendar inti yang bernapas */}
+      <span
+        className={"rf-breathe absolute rounded-full " + (aura.flicker ? "rf-flicker" : "")}
+        style={{
+          inset: `${-size * 60}%`,
+          background: `radial-gradient(circle closest-side, rgba(${c1},${(0.6 * aura.strength).toFixed(2)}) 0 55%, rgba(${c2},${(0.3 * aura.strength).toFixed(2)}) 72%, transparent 100%)`,
+          filter: `blur(${blur * 0.5}px)`,
+        }}
+      />
+
+      {/* Dua lapis cahaya berputar berlawanan arah */}
+      <span
+        className="rf-a-spin absolute rounded-full"
+        style={{
+          inset: `${-size * 100}%`,
+          background: swirlA,
+          filter: `blur(${blur}px)`,
+          WebkitMaskImage: mask,
+          maskImage: mask,
+          opacity,
+          animationDuration: `${aura.swirl}s`,
+        }}
+      />
+      <span
+        className="rf-a-spin rf-a-rev absolute rounded-full"
+        style={{
+          inset: `${-size * 100}%`,
+          background: swirlB,
+          filter: `blur(${blur}px)`,
+          WebkitMaskImage: mask,
+          maskImage: mask,
+          opacity,
+          animationDuration: `${aura.swirl * 1.6}s`,
+        }}
+      />
+
+      {/* Lidah energi yang naik seperti api */}
+      {Array.from({ length: wispCount }, (_, index) => {
+        const [x, bottom] = WISP_POSITIONS[index % WISP_POSITIONS.length];
+        const color = index % 2 ? c2 : c1;
+        return (
+          <span
+            key={index}
+            className="rf-wisp"
+            style={{
+              left: `${x}%`,
+              bottom: `${bottom}%`,
+              width: wispWidth,
+              height: wispHeight,
+              background: `radial-gradient(ellipse at 50% 85%, rgba(${color},0.95) 0, rgba(${color},0) 72%)`,
+              filter: `blur(${compact ? 3 : 5}px)`,
+              animationDelay: `${(index * 0.37) % 2.4}s`,
+              animationDuration: `${2.2 + (index % 4) * 0.4}s`,
+            }}
+          />
+        );
+      })}
+    </>
+  );
+}
+
 const RANK_FRAME_CSS = `
 @keyframes rf-spin { to { transform: rotate(360deg); } }
 @keyframes rf-pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
@@ -141,9 +255,35 @@ const RANK_FRAME_CSS = `
   animation: rf-rise 3.6s ease-out infinite;
 }
 .rf-crown { animation: rf-float 3s ease-in-out infinite; }
+@keyframes rf-breathe {
+  0%, 100% { transform: scale(0.94); opacity: 0.75; }
+  50% { transform: scale(1.07); opacity: 1; }
+}
+@keyframes rf-flicker {
+  0%, 100% { opacity: 0.85; }
+  12% { opacity: 1; }
+  27% { opacity: 0.7; }
+  41% { opacity: 1; }
+  63% { opacity: 0.78; }
+  80% { opacity: 0.95; }
+}
+@keyframes rf-wisp {
+  0% { transform: translate(-50%, 10%) scale(0.6); opacity: 0; }
+  25% { opacity: 0.95; }
+  100% { transform: translate(-50%, -85%) scale(1.1, 1.5); opacity: 0; }
+}
+.rf-breathe { animation: rf-breathe 3.4s ease-in-out infinite; }
+.rf-flicker { animation: rf-breathe 3.4s ease-in-out infinite, rf-flicker 1.7s linear infinite; }
+.rf-wisp {
+  position: absolute; border-radius: 50% 50% 40% 40%; pointer-events: none;
+  transform-origin: 50% 100%;
+  opacity: 0;
+  animation: rf-wisp 2.6s ease-out infinite;
+}
 @media (prefers-reduced-motion: reduce) {
-  .rf-a-spin, .rf-a-hue, .rf-pulse, .rf-spark, .rf-rise, .rf-crown, .rf-ripple, .rf-burst { animation: none !important; }
-  .rf-ripple, .rf-burst, .rf-rise { display: none; }
+  .rf-a-spin, .rf-a-hue, .rf-pulse, .rf-spark, .rf-rise, .rf-crown, .rf-ripple, .rf-burst,
+  .rf-breathe, .rf-flicker, .rf-wisp { animation: none !important; }
+  .rf-ripple, .rf-burst, .rf-rise, .rf-wisp { display: none; }
   .rf-spark { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
 }
 `;
@@ -188,9 +328,14 @@ function Crown({ kind }: { kind: "gold" | "prism" }) {
 const PREVIEW_EVENT = "fude-rank-preview";
 const IS_DEV = process.env.NODE_ENV !== "production";
 
+// Varian bawaan bila komponen tidak diberi prop `variant`: "ring" atau "aura".
+const DEFAULT_VARIANT: RankFrameVariant = "ring";
+
 type PreviewWindow = Window & {
   __fudeRankPreview?: number | null;
   fudeRankPreview?: (level?: number | null) => void;
+  __fudeRankStyle?: RankFrameVariant | null;
+  fudeRankStyle?: (style?: RankFrameVariant | null) => void;
 };
 
 function subscribePreview(onChange: () => void) {
@@ -200,10 +345,22 @@ function subscribePreview(onChange: () => void) {
 
 const getPreview = () => (window as PreviewWindow).__fudeRankPreview ?? null;
 const getServerPreview = () => null;
+const getStyleOverride = () => (window as PreviewWindow).__fudeRankStyle ?? null;
+const getServerStyle = (): RankFrameVariant | null => null;
 
 function registerPreviewHelper() {
   const target = window as PreviewWindow;
-  if (target.fudeRankPreview) return;
+  if (target.fudeRankStyle) return;
+
+  target.fudeRankStyle = (style) => {
+    target.__fudeRankStyle = style === "ring" || style === "aura" ? style : null;
+    window.dispatchEvent(new Event(PREVIEW_EVENT));
+    console.info(
+      target.__fudeRankStyle
+        ? `Gaya bingkai: ${target.__fudeRankStyle}.`
+        : "Gaya bingkai dikembalikan ke bawaan."
+    );
+  };
 
   target.fudeRankPreview = (value) => {
     const next =
@@ -221,7 +378,8 @@ function registerPreviewHelper() {
 
   console.info(
     "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36). " +
-      "fudeRankPreview() untuk reset. Hanya mengubah tampilan, bukan data."
+      "fudeRankPreview() untuk reset. Ganti gaya: fudeRankStyle('aura') atau fudeRankStyle('ring'), " +
+      "fudeRankStyle() untuk reset. Hanya mengubah tampilan, bukan data."
   );
 }
 
@@ -232,6 +390,8 @@ type RankFrameProps = {
   className?: string;
   /** true untuk dock (cincin lebih tipis, efek lebih kecil, tanpa bara naik). */
   compact?: boolean;
+  /** "ring" = cincin dengan orbit dan kilau, "aura" = energi berpendar. Bawaan: DEFAULT_VARIANT. */
+  variant?: RankFrameVariant;
   /** Warna latar di dalam bingkai agar putaran cincin tidak tembus ke avatar. */
   innerBackground?: string;
   /** Elemen di atas bingkai yang tidak ikut terpotong (mis. chip level). */
@@ -246,6 +406,7 @@ export default function RankFrame({
   level,
   className = "",
   compact = false,
+  variant,
   innerBackground = "var(--fude-surface-nav, #151719)",
   overlay,
   children,
@@ -258,7 +419,16 @@ export default function RankFrame({
 
   const tierIndex = getRankTier(IS_DEV && preview !== null ? preview : level);
   const tier = TIERS[tierIndex];
-  const thickness = compact ? tier.thickness[0] : tier.thickness[1];
+
+  const styleOverride = useSyncExternalStore(subscribePreview, getStyleOverride, getServerStyle);
+  const activeVariant: RankFrameVariant =
+    IS_DEV && styleOverride ? styleOverride : variant ?? DEFAULT_VARIANT;
+  const aura = AURAS[tierIndex] ?? null;
+  const isAura = activeVariant === "aura" && aura !== null;
+
+  const baseThickness = compact ? tier.thickness[0] : tier.thickness[1];
+  // Di varian aura, cincin dibuat lebih tipis agar auranya yang menonjol.
+  const thickness = isAura ? Math.max(1.5, baseThickness * 0.6) : baseThickness;
 
   const glowBlur = (compact ? 9 : 22) * tier.glow;
   const glowSpread = (compact ? 1 : 3) * tier.glow;
@@ -291,6 +461,8 @@ export default function RankFrame({
         aria-hidden
         className={"pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}
       >
+        {isAura && aura && <AuraLayers aura={aura} compact={compact} />}
+
         {tier.rays > 0 && (
           <span
             className="rf-a-spin absolute rounded-full"
@@ -304,7 +476,7 @@ export default function RankFrame({
           />
         )}
 
-        {tier.glow > 0 && (
+        {!isAura && tier.glow > 0 && (
           <span
             className={"absolute inset-0 rounded-full " + (tier.pulse ? "rf-pulse" : "")}
             style={{
@@ -318,7 +490,7 @@ export default function RankFrame({
           <span key={index} className="rf-ripple" style={{ animationDelay: `${index * 1.6}s` }} />
         ))}
 
-        {tier.outerRing && (
+        {!isAura && tier.outerRing && (
           <span
             className="rf-a-spin rf-a-rev absolute rounded-full"
             style={{
@@ -331,7 +503,7 @@ export default function RankFrame({
           />
         )}
 
-        {tier.orbits.map((orbit, orbitIndex) => (
+        {!isAura && tier.orbits.map((orbit, orbitIndex) => (
           <span
             key={orbitIndex}
             className={"rf-a-spin absolute " + (orbit.reverse ? "rf-a-rev" : "")}
@@ -367,7 +539,7 @@ export default function RankFrame({
       />
 
       {/* Kilau yang berjalan mengelilingi cincin */}
-      {tier.glint && (
+      {!isAura && tier.glint && (
         <span
           aria-hidden
           className="rf-a-spin pointer-events-none absolute inset-0 rounded-full"
@@ -403,7 +575,7 @@ export default function RankFrame({
       })}
 
       {/* Bara/percikan naik, hanya di tampilan penuh (profil) */}
-      {!compact &&
+      {!compact && !isAura &&
         Array.from({ length: tier.rise }, (_, index) => (
           <span
             key={index}
