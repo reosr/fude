@@ -172,7 +172,6 @@ export default function RankUnlockOverlay() {
 
   if (!active) return null;
 
-  const portraitStyle = getPortraitStyle(profile);
 
   return (
     <div
