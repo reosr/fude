@@ -8,7 +8,7 @@ import { getUnlockedVocab, type VocabItem } from "../../lib/vocab";
 import { getProgress } from "../../lib/progress";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
-import { ArrowLeft, ArrowRight, RotateCcw, Play, Pause, CheckCircle2, X, BookOpen } from "lucide-react";
+import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
@@ -825,20 +825,6 @@ useEffect(() => {
         )}
 
         <button
-          onClick={toggleMemorized}
-          aria-label={isMemorized ? "Batalkan hafal" : "Tandai hafal"}
-          aria-pressed={isMemorized}
-          className={`h-12 shrink-0 rounded-[22px] border px-3.5 flex items-center justify-center gap-1.5 text-xs font-bold touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 ${
-            isMemorized
-              ? "border-emerald-500/50 bg-emerald-500/20 text-emerald-400"
-              : "border-emerald-400/25 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20"
-          }`}
-        >
-          <CheckCircle2 size={17} />
-          <span>Hafal</span>
-        </button>
-
-        <button
           onClick={handlePrev}
           disabled={isAdvancing}
           aria-label="Kartu sebelumnya"
@@ -848,12 +834,17 @@ useEffect(() => {
         </button>
 
         <button
-          onClick={flipCard}
-          aria-label="Balik kartu"
-          className="h-12 min-w-0 flex-1 rounded-[22px] bg-[linear-gradient(135deg,var(--fude-primary),var(--fude-primary-strong))] text-[rgb(var(--fp-on-accent,255_255_255))] flex items-center justify-center gap-2 text-sm font-bold touch-manipulation shadow-[0_10px_24px_-10px_var(--fude-primary)] transition-all duration-200 hover:brightness-110 active:scale-95"
+          onClick={toggleMemorized}
+          aria-label={isMemorized ? "Batalkan hafal" : "Tandai hafal"}
+          aria-pressed={isMemorized}
+          className={`h-12 min-w-0 flex-1 rounded-[22px] border flex items-center justify-center gap-2 text-sm font-bold touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 shadow-[0_10px_24px_-14px_rgba(52,211,153,0.7)] ${
+            isMemorized
+              ? "border-emerald-400/60 bg-emerald-500/30 text-emerald-300"
+              : "border-emerald-400/35 bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25"
+          }`}
         >
-          <RotateCcw size={18} />
-          <span>Balik</span>
+          <CheckCircle2 size={18} />
+          <span>Sudah hafal</span>
         </button>
 
         <button
