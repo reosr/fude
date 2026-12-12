@@ -225,12 +225,7 @@ const dateWords = [
   ["24日", "にじゅうよっか", "nijuyokka"],
 ];
 
-type Task = {
-  prompt: ReactNode;
-  options: { key: string; label: ReactNode }[];
-  answer: string;
-  explanation: ReactNode;
-};
+
 
 const practiceTasks: Task[] = [
   {

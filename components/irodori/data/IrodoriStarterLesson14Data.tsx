@@ -181,12 +181,7 @@ const ratingOptions: { value: IrodoriRating; label: string }[] = [
   { value: 3, label: "★★★ Bisa dengan baik" },
 ];
 
-type Task = {
-  prompt: ReactNode;
-  options: { key: string; label: ReactNode }[];
-  answer: string;
-  explanation: ReactNode;
-};
+
 
 const practiceTasks: Task[] = [
   {
