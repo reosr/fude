@@ -160,8 +160,10 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
       setIsPlaying(false);
     };
 
+    let fallbackStarted = false;
     const speakFallback = () => {
-      if (playbackIdRef.current !== playbackId) return;
+      if (fallbackStarted || playbackIdRef.current !== playbackId) return;
+      fallbackStarted = true;
       if (!fallbackText || typeof window === "undefined" || !("speechSynthesis" in window)) {
         setAudioError(true);
         finishPlayback();
