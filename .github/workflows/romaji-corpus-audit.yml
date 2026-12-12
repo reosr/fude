@@ -68,7 +68,7 @@ jobs:
         run: python scripts/compare-romaji-cutlet.py romaji-corpus-source.json --output romaji-corpus-audit.json
       - name: Upload full comparison report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: romaji-corpus-audit-report
           path: |
