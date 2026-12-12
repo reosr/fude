@@ -549,7 +549,10 @@ function initializeXp(): void {
         migratedRewards.add(`bab:${N3_BAB_OFFSET + chapter}`);
       }
 
-      const eventMap = new Map(readXpEvents().map((event) => [event.id, event]));
+      const eventMap = new Map<string, FudeXpEvent>();
+      for (const event of readXpEvents()) {
+        eventMap.set(event.id, event);
+      }
       const jlptResults = readStoredJlptResults(migratedRewards, eventMap);
       for (const result of jlptResults) {
         if (!result.completed) continue;
@@ -625,7 +628,10 @@ function syncCompletedActivityXp(): void {
       ? Number(oldXpRaw)
       : 0;
     const oldEvents = readXpEvents();
-    const eventMap = new Map(oldEvents.map((event) => [event.id, event]));
+    const eventMap = new Map<string, FudeXpEvent>();
+    for (const event of oldEvents) {
+      eventMap.set(event.id, event);
+    }
     const rewards = new Set(readRewards());
 
     const ensureReward = (
