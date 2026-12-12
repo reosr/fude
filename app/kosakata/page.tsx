@@ -75,6 +75,7 @@ export default function Kosakata() {
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
+  
   useEffect(() => {
   let active = true;
 
