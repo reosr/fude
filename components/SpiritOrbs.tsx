@@ -12,7 +12,7 @@ import { useMemo, type CSSProperties } from "react";
  * - Napas dan terjun: jari-jari lintasan menguncup dan melebar, sesekali orb menukik mendekat lalu kembali.
  * - Berkedip seperti api; kecepatan, fase, dan arah tiap orb berbeda.
  *
- * kind "dark"  : campuran api roh bercahaya dan bola hampa hitam bertepi menyala.
+ * kind "dark"  : campuran api roh bercahaya dan bara merah tua dalam asap biru-hitam.
  * kind "light" : mutiara dan titik cahaya putih-emas.
  *
  * Taruh komponen ini DI ANTARA lapisan cincin dan kotak avatar (sebelum <div> avatar) supaya orb
@@ -25,6 +25,13 @@ import { useMemo, type CSSProperties } from "react";
  * false = semua orb tetap di luar foto (foto tidak pernah tertutup).
  */
 const ORBS_CROSS_PHOTO = true;
+
+/**
+ * Khusus orb gelap (bara merah dalam asap, bukan api roh):
+ * false = mengorbit melingkar di luar foto, berjarak sama, tidak pernah melintasi foto.
+ * true  = ikut lintasan acak yang melintasi foto seperti orb api.
+ */
+const DARK_ORBS_CROSS_PHOTO = false;
 
 const ORB_CSS = `
 @keyframes rf-o-x {
@@ -54,6 +61,17 @@ const ORB_CSS = `
   55% { opacity: 1; scale: 1.14; }
   80% { opacity: 0.88; scale: 0.94; }
 }
+@keyframes rf-o-calm {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.05); }
+  50% { transform: scale(0.985); }
+  75% { transform: scale(1.07); }
+}
+@keyframes rf-o-puff {
+  0%, 100% { translate: 0 0; scale: 1; opacity: 0.85; }
+  33% { translate: 7% -9%; scale: 1.15; opacity: 1; }
+  66% { translate: -8% 6%; scale: 0.9; opacity: 0.72; }
+}
 @keyframes rf-o-hue { to { filter: hue-rotate(360deg); } }
 .rf-o {
   position: absolute; inset: 0; pointer-events: none;
@@ -71,11 +89,14 @@ const ORB_CSS = `
 .rf-o-x { animation-name: rf-o-x; }
 .rf-o-x-rev { animation-direction: alternate-reverse; }
 .rf-o-y { animation-name: rf-o-y; }
+.rf-o-r-calm { animation-name: rf-o-calm; }
+.rf-o-flat { animation: none !important; z-index: 0; }
+.rf-o-puff { animation: rf-o-puff 3.4s ease-in-out infinite; }
 .rf-o-flick { animation: rf-o-flick 1.3s ease-in-out infinite; }
 .rf-o-hue { animation: rf-o-hue 6s linear infinite; }
 .rf-still .rf-o, .rf-still .rf-o * { animation-play-state: paused !important; }
 @media (prefers-reduced-motion: reduce) {
-  .rf-o, .rf-o-r, .rf-o-x, .rf-o-y, .rf-o-flick, .rf-o-hue { animation: none !important; }
+  .rf-o, .rf-o-r, .rf-o-x, .rf-o-y, .rf-o-flick, .rf-o-hue, .rf-o-puff { animation: none !important; }
   .rf-o { display: none; }
 }
 `;
@@ -110,7 +131,16 @@ type OrbSpec = {
   flame: boolean;
   /** Pakai warna aksen, bukan warna utama. */
   accent: boolean;
+  /** true = mengorbit melingkar di luar foto (tidak pernah melintasi foto). */
+  ring?: boolean;
 };
+
+// Gumpalan asap biru-hitam di sekeliling bara. Bentuknya sengaja tidak bulat sempurna.
+const SMOKE_PUFFS = [
+  { x: -30, y: -32, w: 165, h: 140, r: "58% 42% 50% 50% / 45% 55% 45% 55%", rot: 20, delay: 0, dur: 3.4 },
+  { x: -42, y: -22, w: 150, h: 150, r: "45% 55% 60% 40% / 55% 45% 55% 45%", rot: -35, delay: -1.2, dur: 4.1 },
+  { x: -22, y: -42, w: 140, h: 160, r: "55% 45% 40% 60% / 40% 60% 50% 50%", rot: 55, delay: -2.3, dur: 3.8 },
+];
 
 type SpiritOrbsProps = {
   kind: "dark" | "light";
@@ -144,7 +174,7 @@ export default function SpiritOrbs({
     // Bila tidak boleh melintas di foto, semua lintasan dibuat melebihi tepi foto.
     const outside = (value: number) => (ORBS_CROSS_PHOTO ? value : Math.max(value, 54));
 
-    return Array.from({ length: count }, (_, i) => {
+    const specs: OrbSpec[] = Array.from({ length: count }, (_, i) => {
       const shape = i % 4;
       const half = (2.2 + rand() * 2.2) * speed;
       const side = rand() > 0.5 ? 1 : -1;
@@ -168,6 +198,29 @@ export default function SpiritOrbs({
         accent: i % 3 === 1,
       };
     });
+
+    // Orb gelap (bukan api): berbaris melingkar di luar foto, berjarak sama, searah, satu
+    // kecepatan (jaraknya tidak berubah, tidak menggerombol). Orb api tidak diubah sama sekali.
+    if (kind !== "dark" || DARK_ORBS_CROSS_PHOTO) return specs;
+    const darkTotal = specs.filter((orb) => !orb.flame).length;
+    let darkIndex = 0;
+    return specs.map((orb) => {
+      if (orb.flame) return orb;
+      const k = darkIndex++;
+      const half = 4.8 * speed;
+      const radius = 62 + (k % 2) * 6;
+      return {
+        ...orb,
+        cx: 0,
+        rx: radius,
+        ry: radius,
+        dx: half,
+        dy: half,
+        reverse: false,
+        phase: (k / darkTotal) * half * 2,
+        ring: true,
+      };
+    });
   }, [count, tierIndex, kind]);
 
   const trails = compact ? 2 : count >= 8 ? 2 : 3;
@@ -186,7 +239,11 @@ export default function SpiritOrbs({
           const shift = t * orb.dx * lag;
           const delayX = -orb.phase + shift;
           const delayY = -(orb.phase + orb.dy / 2) + shift;
-          const size = headSize * (orb.flame ? 1 : 1.15) * (1 - t * 0.2);
+          const isDark = kind === "dark" && !orb.flame;
+          const darkHead = isDark && t === 0;
+          const size = headSize * (orb.flame ? 1 : isDark ? 1.6 : 1.15) * (1 - t * 0.2);
+          // Jejak orb gelap berupa kepulan asap, dibuat lebih besar dari kepalanya.
+          const box = isDark && t > 0 ? size * 1.5 : size;
 
           let look: CSSProperties;
           if (orb.flame) {
@@ -195,13 +252,14 @@ export default function SpiritOrbs({
               boxShadow: `0 0 ${(size * 0.9).toFixed(1)}px rgba(${col},0.95)`,
             };
           } else if (kind === "dark") {
+            // Kepala digambar terpisah (bara merah dalam asap). Jejak = asap biru-hitam berinti merah tua.
             look =
               t === 0
-                ? {
-                    background: "radial-gradient(circle at 35% 30%, #3b3b48 0, #050507 68%)",
-                    boxShadow: `0 0 ${(size * 0.6).toFixed(1)}px 1px rgba(${col},0.95), 0 0 ${(size * 1.5).toFixed(1)}px rgba(${color},0.5)`,
-                  }
-                : { background: `radial-gradient(circle, rgba(${col},0.7) 0, rgba(${col},0) 72%)` };
+                ? {}
+                : {
+                    background:
+                      "radial-gradient(circle, rgba(120,10,30,0.5) 0, rgba(10,14,40,0.65) 40%, rgba(8,12,34,0) 75%)",
+                  };
           } else {
             look = {
               background: `radial-gradient(circle at 35% 30%, #fff 0, rgb(${col}) 62%, rgba(${col},0.35) 100%)`,
@@ -213,11 +271,11 @@ export default function SpiritOrbs({
             <span
               key={`${i}-${t}`}
               aria-hidden
-              className="rf-o"
+              className={"rf-o " + (orb.ring ? "rf-o-flat" : "")}
               style={{ animationDuration: `${(orb.dy * 2).toFixed(2)}s`, animationDelay: `${delayY.toFixed(2)}s` }}
             >
               <span
-                className="rf-o-r"
+                className={"rf-o-r " + (orb.ring ? "rf-o-r-calm" : "")}
                 style={{
                   left: `${orb.cx}%`,
                   right: `${-orb.cx}%`,
@@ -246,21 +304,68 @@ export default function SpiritOrbs({
                     }
                   >
                     <span
-                      className={prism ? "rf-o-hue" : undefined}
+                      className={prism && !isDark ? "rf-o-hue" : undefined}
                       style={{ position: "absolute", left: "50%", top: "50%" }}
                     >
                       <i
                         className={t === 0 ? "rf-o-flick" : undefined}
                         style={{
                           position: "absolute",
-                          width: size,
-                          height: size,
+                          width: box,
+                          height: box,
                           transform: "translate(-50%, -50%)",
                           borderRadius: 9999,
                           opacity: 1 - t * 0.27,
                           ...look,
                         }}
-                      />
+                      >
+                        {darkHead && (
+                          <>
+                            {/* selubung biru tua yang samar */}
+                            <span
+                              style={{
+                                position: "absolute",
+                                inset: "-85%",
+                                borderRadius: "50%",
+                                background:
+                                  "radial-gradient(circle, rgba(40,70,190,0.3) 0, rgba(30,50,150,0.1) 45%, rgba(30,50,150,0) 70%)",
+                              }}
+                            />
+                            {/* asap biru-hitam yang melayang, bentuknya tidak bulat */}
+                            {SMOKE_PUFFS.map((puff, n) => (
+                              <span
+                                key={n}
+                                className="rf-o-puff"
+                                style={{
+                                  position: "absolute",
+                                  left: `${puff.x}%`,
+                                  top: `${puff.y}%`,
+                                  width: `${puff.w}%`,
+                                  height: `${puff.h}%`,
+                                  borderRadius: puff.r,
+                                  transform: `rotate(${puff.rot}deg)`,
+                                  background:
+                                    "radial-gradient(ellipse at 50% 50%, rgba(14,20,60,0.95) 0, rgba(8,12,38,0.75) 40%, rgba(6,10,30,0) 72%)",
+                                  filter: `blur(${(size * 0.06).toFixed(1)}px)`,
+                                  animationDelay: `${puff.delay}s`,
+                                  animationDuration: `${puff.dur}s`,
+                                }}
+                              />
+                            ))}
+                            {/* bara merah tua di dalam asap */}
+                            <span
+                              style={{
+                                position: "absolute",
+                                inset: "24%",
+                                borderRadius: "50%",
+                                background:
+                                  "radial-gradient(circle, rgb(205,28,50) 0, rgb(130,10,30) 50%, rgba(100,6,24,0) 82%)",
+                                boxShadow: `0 0 ${(size * 0.55).toFixed(1)}px rgba(160,14,36,0.9)`,
+                              }}
+                            />
+                          </>
+                        )}
+                      </i>
                     </span>
                   </span>
                 </span>
