@@ -1615,15 +1615,50 @@ const FEATHER_SPOTS: [number, number, number][] = [
   [-8, 40, 16], [104, 34, -14], [-2, 62, 22], [98, 58, -20], [12, 22, 12], [88, 20, -10],
 ];
 
-// Sepasang sayap cahaya: bulu putih bertepi emas, mengepak pelan (animasi rf-d-wing yang sama dengan sisi gelap).
-function LightWingPair({ tips, width, top }: { tips: [number, number][]; width: number; top: string }) {
-  const height = width * 0.8;
-  const blade = ([tx, ty]: [number, number]) => {
-    const mx = (100 + tx) / 2;
-    const my = (46 + ty) / 2;
-    return `M100 46 Q ${mx} ${my - 9} ${tx} ${ty} Q ${mx + 6} ${my + 7} 100 54 Z`;
-  };
-  const edge = tips[0];
+// Sayap cahaya tiga lapis. Kotak sayap 100x100, pangkal sayap di (100, 64), bulu menyebar ke kiri-atas.
+const WING_ROOT_X = 100;
+const WING_ROOT_Y = 64;
+
+function featherPath(angle: number, len: number, w: number) {
+  const rad = (angle * Math.PI) / 180;
+  const dx = Math.cos(rad);
+  const dy = Math.sin(rad);
+  const nx = -dy;
+  const ny = dx;
+  const bend = len * 0.08; // melengkung sedikit ke atas
+  const mx = WING_ROOT_X + dx * len * 0.52;
+  const my = WING_ROOT_Y + dy * len * 0.52 - bend;
+  const tx = WING_ROOT_X + dx * len;
+  const ty = WING_ROOT_Y + dy * len;
+  return `M${WING_ROOT_X} ${WING_ROOT_Y} Q${(mx + nx * w).toFixed(1)} ${(my + ny * w).toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)} Q${(mx - nx * w * 0.7).toFixed(1)} ${(my - ny * w * 0.7).toFixed(1)} ${WING_ROOT_X} ${WING_ROOT_Y}Z`;
+}
+
+// Panjang bulu menurut posisi t (0 = paling atas, 1 = paling bawah): terpanjang di dekat bagian atas.
+const featherLen = (t: number) => 98 * (0.7 + 0.3 * Math.cos((t - 0.28) * Math.PI * 0.85));
+const featherAngle = (t: number) => 244 - t * 84;
+
+function LightWingPair({
+  uid,
+  p,
+  width,
+  rootAt,
+  tilt,
+}: {
+  uid: string;
+  p: number;
+  width: number;
+  rootAt: number;
+  tilt: number;
+}) {
+  const primary = Array.from({ length: p }, (_, i) => {
+    const t = i / (p - 1);
+    const len = featherLen(t);
+    return { a: featherAngle(t), len, w: 7 + len * 0.04 };
+  });
+  const gaps = Array.from({ length: p - 1 }, (_, i) => {
+    const t = (i + 0.5) / (p - 1);
+    return { a: featherAngle(t), len: featherLen(t), t };
+  });
 
   return (
     <>
@@ -1633,23 +1668,51 @@ function LightWingPair({ tips, width, top }: { tips: [number, number][]; width: 
           className="absolute"
           style={{
             ...(mirror ? { right: `${-(width - 10)}%` } : { left: `${-(width - 10)}%` }),
-            top,
+            top: `${rootAt - 0.64 * width}%`,
             width: `${width}%`,
-            height: `${height}%`,
+            height: `${width}%`,
             transform: mirror ? "scaleX(-1)" : undefined,
           }}
         >
-          <svg
-            viewBox="0 0 100 80"
-            className="rf-d-wing rf-lwing absolute inset-0 h-full w-full overflow-visible"
-            style={{ transformOrigin: "100% 57%" }}
-          >
-            <path d={tips.map(blade).join(" ")} fill="rgba(255,251,238,0.94)" stroke="rgb(214,160,40)" strokeWidth="0.9" strokeLinejoin="round" />
-            {tips.map(([tx, ty], i) => (
-              <path key={i} d={`M100 48 L ${tx + 7} ${ty}`} stroke="rgba(214,160,40,0.5)" strokeWidth="0.6" strokeLinecap="round" />
-            ))}
-            <path d={`M100 46 Q 68 ${edge[1] + 2} ${edge[0] + 18} ${edge[1] + 2}`} fill="none" stroke="#fff" strokeOpacity="0.95" strokeWidth="1.1" strokeLinecap="round" />
-          </svg>
+          <span className="absolute inset-0" style={{ transformOrigin: "100% 64%", transform: `rotate(${tilt}deg)` }}>
+            <svg
+              viewBox="0 0 100 100"
+              className="rf-d-wing rf-lwing absolute inset-0 h-full w-full overflow-visible"
+              style={{ transformOrigin: "100% 64%" }}
+            >
+              {/* Bulu panjang (belakang) */}
+              {primary.map((f, i) => (
+                <g key={`p${i}`}>
+                  <path d={featherPath(f.a, f.len, f.w)} fill={`url(#${uid}-g1)`} stroke="rgb(214,160,40)" strokeWidth="0.6" strokeLinejoin="round" />
+                  <path
+                    d={`M${WING_ROOT_X} ${WING_ROOT_Y} L${(WING_ROOT_X + Math.cos((f.a * Math.PI) / 180) * f.len * 0.82).toFixed(1)} ${(WING_ROOT_Y + Math.sin((f.a * Math.PI) / 180) * f.len * 0.82).toFixed(1)}`}
+                    stroke="rgba(214,160,40,0.4)"
+                    strokeWidth="0.5"
+                  />
+                </g>
+              ))}
+              {/* Bulu sedang (tengah) */}
+              {gaps.map((f, i) => (
+                <path key={`s${i}`} d={featherPath(f.a, f.len * 0.72, 6 + f.len * 0.03)} fill={`url(#${uid}-g2)`} stroke="rgba(214,160,40,0.7)" strokeWidth="0.5" strokeLinejoin="round" />
+              ))}
+              {/* Bulu pendek di pangkal (depan) */}
+              {gaps.map((f, i) => (
+                <path key={`c${i}`} d={featherPath(f.a, f.len * 0.42, 5)} fill="#fffdf6" stroke="rgba(214,160,40,0.6)" strokeWidth="0.4" strokeLinejoin="round" />
+              ))}
+              {/* Titik cahaya di ujung bulu panjang */}
+              {primary.map((f, i) => (
+                <circle
+                  key={`t${i}`}
+                  cx={WING_ROOT_X + Math.cos((f.a * Math.PI) / 180) * f.len}
+                  cy={WING_ROOT_Y + Math.sin((f.a * Math.PI) / 180) * f.len}
+                  r="1.3"
+                  fill="#fff"
+                  stroke="rgba(214,160,40,0.7)"
+                  strokeWidth="0.3"
+                />
+              ))}
+            </svg>
+          </span>
         </span>
       ))}
     </>
