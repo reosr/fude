@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Image from "next/image";
 import { getProfilePhotoLayout } from "@/lib/profile-photo-layout";
-import XpRing from "@/components/XpRing";
 
 interface ProfilePictureProps {
   avatar?: string;
@@ -13,10 +12,6 @@ interface ProfilePictureProps {
   photoPositionX?: number;
   photoPositionY?: number;
   photoZoom?: number;
-  /** Tampilkan cincin EXP menyala di sekeliling foto. */
-  showXpRing?: boolean;
-  /** Tampilkan chip level kecil di bawah foto (hanya berlaku jika showXpRing). Default: mati. */
-  showXpLevel?: boolean;
 }
 
 export default function ProfilePicture({
@@ -26,8 +21,6 @@ export default function ProfilePicture({
   photoPositionX = 50,
   photoPositionY = 50,
   photoZoom = 1,
-  showXpRing = false,
-  showXpLevel = false,
 }: ProfilePictureProps) {
   const [imageSize, setImageSize] = useState<{
     src: string | null;
@@ -49,7 +42,7 @@ export default function ProfilePicture({
       )
     : null;
 
-  const avatar = (
+  return (
     <div
       role="img"
       aria-label={photoSrc ? "Foto profil pengguna" : "Foto profil default Fude"}
@@ -109,13 +102,5 @@ export default function ProfilePicture({
         </svg>
       )}
     </div>
-  );
-
-  return showXpRing ? (
-    <XpRing size={size} showLevel={showXpLevel}>
-      {avatar}
-    </XpRing>
-  ) : (
-    avatar
   );
 }
