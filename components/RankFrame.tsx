@@ -1691,28 +1691,29 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
         </>
       )}
 
-      {/* Pita aksara kanji di antara dua cincin */}
-      {x.glyphs > 0 && (
-        <span className="rf-a-spin absolute" style={{ inset: "-17%", animationDuration: "120s" }}>
-          {Array.from({ length: x.glyphs }, (_, i) => {
-            const deg = (360 / x.glyphs) * i;
-            const rad = (deg * Math.PI) / 180;
-            return (
-              <i
-                key={i}
-                className="rf-lglyph"
-                style={{
-                  left: `${50 + 50 * Math.cos(rad)}%`,
-                  top: `${50 - 50 * Math.sin(rad)}%`,
-                  transform: `translate(-50%, -50%) rotate(${90 - deg}deg)`,
-                }}
-              >
-                {LIGHT_GLYPHS[i % LIGHT_GLYPHS.length]}
-              </i>
-            );
-          })}
-        </span>
-      )}
+      {/* Pita aksara kanji yang melengkung mengikuti lingkaran */}
+{x.glyphs > 0 && (() => {
+  const r = 89;
+  const fs = 8.5;
+  const chars = x.glyphs * 2; // huruf + titik pemisah
+  const spacing = (2 * Math.PI * r - chars * fs) / chars;
+  const text =
+    Array.from({ length: x.glyphs }, (_, i) => LIGHT_GLYPHS[i % LIGHT_GLYPHS.length]).join("・") + "・";
+  return (
+    <svg
+      viewBox="-100 -100 200 200"
+      className="rf-a-spin rf-lring absolute overflow-visible"
+      style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", animationDuration: "120s" }}
+    >
+      <defs>
+        <path id={`rf-lp-${uid}`} d={`M ${r} 0 A ${r} ${r} 0 1 1 ${-r} 0 A ${r} ${r} 0 1 1 ${r} 0`} fill="none" />
+      </defs>
+      <text className="rf-lring-t" fontSize={fs} letterSpacing={spacing}>
+        <textPath href={`#rf-lp-${uid}`}>{text}</textPath>
+      </text>
+    </svg>
+  );
+})()}
 
       {/* Sayap cahaya */}
       {x.wings > 0 && (
