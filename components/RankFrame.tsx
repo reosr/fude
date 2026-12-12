@@ -57,22 +57,22 @@ type Tier = {
 };
 
 const TIERS: Tier[] = [
-  // 0 Minarai: sederhana
+  // 0 Minarai: polos, sebagai titik awal
   { ring: "linear-gradient(135deg,#8b9098,#555a62)", color: "150,155,165", glow: 0, pulse: false, prism: false, spin: null, glint: null, ripples: 0, rays: 0, outerRing: false, orbits: [], rise: 0, sparkles: [], crown: null, thickness: [1.5, 3] },
-  // 1 Kenshi: baja perak, kilau lewat
-  { ring: "linear-gradient(135deg,#eef4fc,#7f93ad 50%,#eef4fc)", color: "170,200,240", glow: 0.6, pulse: false, prism: false, spin: null, glint: 4, ripples: 0, rays: 0, outerRing: false, orbits: [], rise: 0, sparkles: [], crown: null, thickness: [2, 4] },
-  // 2 Bushi: perunggu, kilau, satu bara mengorbit
-  { ring: "linear-gradient(135deg,#f6cf9c,#a2622f 50%,#ecb277)", color: "240,160,90", glow: 0.8, pulse: false, prism: false, spin: null, glint: 3.4, ripples: 0, rays: 0, outerRing: false, orbits: [{ count: 1, seconds: 7 }], rise: 0, sparkles: [], crown: null, thickness: [2, 4] },
-  // 3 Samurai: merah tua dan emas, aura berdenyut, gelombang
-  { ring: "linear-gradient(135deg,#ff8a8a,#b3202a 50%,#f4c86a)", color: "255,80,90", glow: 1, pulse: true, prism: false, spin: null, glint: 3, ripples: 1, rays: 0, outerRing: false, orbits: [{ count: 2, seconds: 6 }], rise: 0, sparkles: [], crown: null, thickness: [2.5, 5] },
-  // 4 Hatamoto: ungu dan emas, cincin berputar, orbit
-  { ring: "conic-gradient(#7c5cff,#d9b3ff,#f4c86a,#7c5cff)", color: "170,130,255", glow: 1.2, pulse: true, prism: false, spin: 8, glint: 3, ripples: 1, rays: 0, outerRing: false, orbits: [{ count: 2, seconds: 5.5 }], rise: 0, sparkles: [60, 240], crown: null, thickness: [3, 5] },
-  // 5 Daimyo: zamrud dan emas, sinar lembut, dua orbit, bara naik
-  { ring: "conic-gradient(#10b981,#b9f5dc,#f4c86a,#10b981)", color: "70,230,170", glow: 1.3, pulse: true, prism: false, spin: 6, glint: 2.8, ripples: 1, rays: 0.28, outerRing: false, orbits: [{ count: 3, seconds: 5 }, { count: 2, seconds: 9, reverse: true }], rise: 3, sparkles: [45, 225], crown: null, thickness: [3, 6] },
-  // 6 Shogun: emas logam, sinar penuh, cincin kedua, mahkota
-  { ring: "conic-gradient(#fff3b0,#f4b73a,#a8710f,#ffe08a,#fff3b0)", color: "255,205,90", glow: 1.6, pulse: true, prism: false, spin: 4.5, glint: 2.4, ripples: 2, rays: 0.5, outerRing: true, orbits: [{ count: 3, seconds: 4.5 }, { count: 3, seconds: 8, reverse: true }], rise: 5, sparkles: [30, 150, 270], crown: "gold", thickness: [3.5, 6] },
-  // 7 Tenkaichi: putih-emas kerajaan + ruby, sinar ganda, lingkaran sihir, mahkota berpermata
-  { ring: "conic-gradient(#ffffff,#ffe28a,#f4b73a,#ff4d5a,#ffe28a,#ffffff)", color: "255,232,160", glow: 2.4, pulse: true, prism: false, spin: 3.5, glint: 1.8, ripples: 2, rays: 0.7, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 5, seconds: 4 }, { count: 4, seconds: 7, reverse: true }], rise: 9, sparkles: [20, 80, 140, 200, 260, 320], crown: "royal", thickness: [3.5, 7] },
+  // 1 Kenshi (lv 3): perak berputar, cahaya berdenyut, gelombang, satu orbit
+  { ring: "conic-gradient(#f4f8ff,#7f93ad,#f4f8ff,#7f93ad,#f4f8ff)", color: "170,200,240", glow: 1.1, pulse: true, prism: false, spin: 9, glint: 2.8, ripples: 1, rays: 0, outerRing: false, orbits: [{ count: 1, seconds: 7 }], rise: 0, sparkles: [45, 225], crown: null, thickness: [2.5, 5] },
+  // 2 Bushi (lv 6): perunggu, sinar tipis mulai muncul, dua orbit, bara naik
+  { ring: "conic-gradient(#f6cf9c,#a2622f,#ecb277,#a2622f,#f6cf9c)", color: "240,160,90", glow: 1.3, pulse: true, prism: false, spin: 8, glint: 2.6, ripples: 1, rays: 0.2, outerRing: false, orbits: [{ count: 2, seconds: 6 }], rise: 2, sparkles: [40, 160, 280], crown: null, thickness: [3, 5.5] },
+  // 3 Samurai (lv 10): merah dan emas, sinar, dua gelombang, dua lapis orbit
+  { ring: "conic-gradient(#ff8a8a,#b3202a,#f4c86a,#b3202a,#ff8a8a)", color: "255,80,90", glow: 1.5, pulse: true, prism: false, spin: 7, glint: 2.4, ripples: 2, rays: 0.32, outerRing: false, orbits: [{ count: 3, seconds: 5.5 }, { count: 2, seconds: 9, reverse: true }], rise: 4, sparkles: [30, 150, 270], crown: null, thickness: [3.5, 6] },
+  // 4 Hatamoto (lv 15): ungu dan emas, sinar lebih tegas, bara naik
+  { ring: "conic-gradient(#7c5cff,#d9b3ff,#f4c86a,#7c5cff)", color: "170,130,255", glow: 1.7, pulse: true, prism: false, spin: 6, glint: 2.2, ripples: 2, rays: 0.42, outerRing: false, orbits: [{ count: 3, seconds: 5 }, { count: 2, seconds: 9, reverse: true }], rise: 5, sparkles: [60, 180, 300], crown: null, thickness: [3.5, 6] },
+  // 5 Daimyo (lv 21): zamrud dan emas, cincin kedua, banyak bara
+  { ring: "conic-gradient(#10b981,#b9f5dc,#f4c86a,#10b981)", color: "70,230,170", glow: 1.9, pulse: true, prism: false, spin: 5, glint: 2.2, ripples: 2, rays: 0.5, outerRing: true, orbits: [{ count: 4, seconds: 4.5 }, { count: 3, seconds: 8, reverse: true }], rise: 7, sparkles: [45, 135, 225, 315], crown: null, thickness: [4, 6.5] },
+  // 6 Shogun (lv 28): emas logam, sinar ganda, mahkota emas
+  { ring: "conic-gradient(#fff3b0,#f4b73a,#a8710f,#ffe08a,#fff3b0)", color: "255,205,90", glow: 2.1, pulse: true, prism: false, spin: 4.2, glint: 2.2, ripples: 2, rays: 0.65, raysDouble: true, outerRing: true, orbits: [{ count: 4, seconds: 4.2 }, { count: 4, seconds: 7.5, reverse: true }], rise: 9, sparkles: [20, 92, 164, 236, 308], crown: "gold", thickness: [4, 7] },
+  // 7 Tenkaichi (lv 36): putih-emas dan ruby, lingkaran sihir, warna berganti pelan, mahkota berpermata
+  { ring: "conic-gradient(#ffffff,#ffe28a,#f4b73a,#ff4d5a,#ffe28a,#ffffff)", color: "255,232,160", glow: 2.8, pulse: true, prism: true, spin: 3.5, glint: 1.8, ripples: 2, rays: 0.8, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 6, seconds: 3.8 }, { count: 5, seconds: 6.5, reverse: true }], rise: 12, sparkles: [15, 60, 105, 150, 195, 240, 285, 330], crown: "royal", thickness: [4, 7.5] },
 ];
 
 /** Indeks tingkat tampilan (0 = paling sederhana) untuk sebuah level. */
