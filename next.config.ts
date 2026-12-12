@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  poweredByHeader: false,
+  // Do not publish browser source maps with production assets.
+  productionBrowserSourceMaps: false,
   /* config options here */
   experimental: {
     agentFeedback: true,
