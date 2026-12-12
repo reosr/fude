@@ -1361,23 +1361,7 @@ function DarkFrame({
       )}
       </div>
 
-            </div>
-
-      {look.orbs > 0 && (
-        <SpiritOrbs
-          kind="dark"
-          tierIndex={tierIndex}
-          count={Math.min(look.orbs, compact ? 4 : 10)}
-          color={c}
-          accent={a}
-          hot={hot}
-          compact={compact}
-          prism={look.prism}
-        />
-      )}
-
-      <div
-        className="absolute overflow-hidden rounded-full"
+      
 
       <div
         className="absolute overflow-hidden rounded-full"
