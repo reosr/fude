@@ -15,6 +15,7 @@ type AudioButtonProps = {
   label?: string;
   playingLabel?: string;
   className?: string;
+  disabled?: boolean;
 };
 
 const focusRing =
@@ -29,6 +30,7 @@ export default function AudioButton({
   label = "Dengar",
   playingLabel = "Hentikan",
   className = "",
+  disabled = false,
 }: AudioButtonProps) {
   if (variant === "pill") {
     const idle =
@@ -43,6 +45,7 @@ export default function AudioButton({
         onClick={onClick}
         aria-label={ariaLabel}
         aria-pressed={playing}
+        disabled={disabled}
         className={
           "inline-flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3.5 font-bold transition-all active:scale-95 " +
           focusRing +
@@ -64,9 +67,10 @@ export default function AudioButton({
       onClick={onClick}
       aria-label={ariaLabel}
       aria-pressed={playing}
+      disabled={disabled}
       title={playing ? playingLabel : label}
       className={
-        "relative inline-flex h-10 w-10 md:h-9 md:w-9 items-center justify-center rounded-full transition-colors " +
+        "relative inline-flex h-10 w-10 md:h-9 md:w-9 items-center justify-center rounded-full transition-colors disabled:cursor-not-allowed disabled:opacity-35 " +
         focusRing +
         " " +
         (playing
