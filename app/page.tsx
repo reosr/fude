@@ -6,6 +6,21 @@ import HomeOverview from "../components/HomeOverview";
 import LearningJourneyOverview from "../components/LearningJourneyOverview";
 import JlptLevelCard from "../components/JlptLevelCard";
 import babIndex from "../data/bab-index.json";
+import type { Metadata, Viewport } from "next";
+import PwaRegister from "@/components/PwaRegister";
+
+export const metadata: Metadata = {
+  applicationName: "Fude",
+  appleWebApp: { capable: true, title: "Fude", statusBarStyle: "black" },
+  icons: { apple: "/icons/apple-touch-icon.png" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#121110",
+  viewportFit: "cover",
+};
+
+// di dalam <body>: <PwaRegister />
 
 interface QuickMenuItem {
   href: string;
