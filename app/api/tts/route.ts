@@ -11,7 +11,7 @@ const MAX_TEXT_LENGTH = 200;
 const PER_MINUTE_LIMIT = 60;
 const PER_HOUR_LIMIT = 900;
 
-function jsonError(status: number, error: string, headers?: HeadersInit) {
+function jsonError(status: number, error: string, headers?: Record<string, string>) {
   return Response.json(
     { error },
     {
@@ -75,16 +75,18 @@ function shouldApplyRateLimit(request: Request): boolean {
 
 function isAllowedBrowserRequest(request: Request): boolean {
   const origin = request.headers.get("origin");
-  const host =
+const expectedHost = (
     request.headers.get("x-forwarded-host") ??
-    request.headers.get("host");
+    request.headers.get("host") ??
+    ""
+  ).split(",")[0].trim().toLowerCase();
 
   // Media requests may omit Origin. When it is present, it must match this host.
   if (origin) {
     if (!host) return false;
 
     try {
-      if (new URL(origin).host.toLowerCase() !== host.toLowerCase()) {
+      if (new URL(origin).host.toLowerCase() !== expectedHost) {
         return false;
       }
     } catch {
