@@ -11,7 +11,7 @@ import {
 import { XP_UPDATED_EVENT, getFudeXp, getLevelInfo } from "@/lib/gamification";
 
 type XpRingProps = {
-  /** Diameter foto (px). Cincin digambar sedikit di luar ukuran ini tanpa mengubah tata letak. */
+  /** Ukuran total avatar (px). Cincin berada DI DALAM ukuran ini, foto mengecil sedikit. */
   size: number;
   /** Tampilkan chip level kecil di bawah foto. Hanya muncul jika size >= 44. Default: mati. */
   showLevel?: boolean;
@@ -33,8 +33,9 @@ const GOLD = "var(--fp-gold-bright, 217 182 109)";
 
 /**
  * Cincin EXP tipis yang menyala di sekeliling foto profil.
- * Terisi sesuai progres menuju level berikutnya. Warna emas mengikuti tema aktif
- * (satu rona agar menyatu dengan latar apa pun), dan berdenyut sebentar setiap EXP bertambah.
+ * Terisi sesuai progres menuju level berikutnya. Seluruh cincin digambar di dalam
+ * ukuran avatar (foto diperkecil sedikit), sehingga tidak terpotong oleh wadah
+ * yang memakai overflow-hidden dan tidak mengubah tata letak.
  */
 export default function XpRing({ size, showLevel = false, children }: XpRingProps) {
   const xp = useSyncExternalStore(subscribeXp, getFudeXp, getServerXp);
@@ -61,17 +62,18 @@ export default function XpRing({ size, showLevel = false, children }: XpRingProp
     };
   }, []);
 
-  // Cincin tipis dan rapat ke foto agar tidak terasa besar.
-  const stroke = Math.max(2, size * 0.04);
-  const pad = Math.ceil(stroke + 1);
-  const box = size + pad * 2;
-  const center = box / 2;
-  const radius = (box - stroke) / 2;
+  const stroke = Math.max(2.5, size * 0.045);
+  // Ruang yang dipakai cincin + celah kecil; foto diperkecil sebesar ini.
+  const inset = Math.ceil(stroke + 2);
+  const photoScale = Math.max(0.5, (size - inset * 2) / size);
+
+  const center = size / 2;
+  const radius = (size - stroke) / 2;
   const circumference = 2 * Math.PI * radius;
 
   // Progres kecil tetap diberi busur minimal agar ada cahaya yang terlihat.
   const progress = info.progressPercent;
-  const visible = progress <= 0 ? 0 : Math.max(progress, 4);
+  const visible = progress <= 0 ? 0 : Math.max(progress, 5);
   const dashOffset = circumference * (1 - visible / 100);
 
   const arc =
@@ -99,37 +101,40 @@ export default function XpRing({ size, showLevel = false, children }: XpRingProp
       style={{ width: size, height: size }}
       title={`Level ${info.level} · ${info.currentExp}/${info.requiredExp} EXP`}
     >
-      {children}
+      {/* Foto, diperkecil sedikit agar cincin muat di dalam ukuran avatar */}
+      <div
+        className="absolute inset-0"
+        style={{
+          transform: `scale(${photoScale})`,
+          transformOrigin: "center",
+        }}
+      >
+        {children}
+      </div>
 
       <div
         aria-hidden
-        className="pointer-events-none absolute rounded-full"
+        className="pointer-events-none absolute inset-0"
         style={{
-          left: -pad,
-          top: -pad,
-          width: box,
-          height: box,
-          // Halo lembut agar cincin tetap terasa "menyala" walau progres masih kecil.
-          boxShadow: `0 0 ${pad * 3}px rgb(${GOLD} / ${boost ? 0.5 : 0.22})`,
-          transform: boost ? "scale(1.06)" : "scale(1)",
-          transition: "transform 500ms ease-out, box-shadow 500ms ease-out",
+          filter: boost ? "brightness(1.35)" : "none",
+          transition: "filter 500ms ease-out",
         }}
       >
         {/* Lapisan cahaya (blur) di belakang busur utama */}
         <svg
-          width={box}
-          height={box}
-          viewBox={`0 0 ${box} ${box}`}
+          width={size}
+          height={size}
+          viewBox={`0 0 ${size} ${size}`}
           className="absolute inset-0 blur-[3px] motion-safe:animate-pulse"
-          style={{ opacity: boost ? 1 : 0.65, transition: "opacity 500ms ease-out" }}
+          style={{ opacity: boost ? 1 : 0.8, transition: "opacity 500ms ease-out" }}
         >
           {arc}
         </svg>
 
         <svg
-          width={box}
-          height={box}
-          viewBox={`0 0 ${box} ${box}`}
+          width={size}
+          height={size}
+          viewBox={`0 0 ${size} ${size}`}
           className="absolute inset-0"
         >
           <defs>
@@ -143,7 +148,7 @@ export default function XpRing({ size, showLevel = false, children }: XpRingProp
             cy={center}
             r={radius}
             fill="none"
-            stroke={`rgb(${GOLD} / 0.22)`}
+            stroke={`rgb(${GOLD} / 0.3)`}
             strokeWidth={stroke}
           />
           {arc}
