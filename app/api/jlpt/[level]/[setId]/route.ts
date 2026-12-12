@@ -2,8 +2,6 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { NextResponse } from "next/server";
 
-export const runtime = "nodejs";
-
 export async function GET(
   request: Request,
   context: { params: Promise<{ level: string; setId: string }> }

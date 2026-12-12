@@ -5,8 +5,6 @@ import { isIP } from "node:net";
 import { createClient as createSupabaseClient } from "@supabase/supabase-js";
 import { NextRequest } from "next/server";
 
-export const runtime = "nodejs";
-
 const MAX_TEXT_LENGTH = 200;
 const PER_MINUTE_LIMIT = 60;
 const PER_HOUR_LIMIT = 900;
@@ -75,7 +73,7 @@ function shouldApplyRateLimit(request: Request): boolean {
 
 function isAllowedBrowserRequest(request: Request): boolean {
   const origin = request.headers.get("origin");
-const expectedHost = (
+  const expectedHost = (
     request.headers.get("x-forwarded-host") ??
     request.headers.get("host") ??
     ""
@@ -83,7 +81,7 @@ const expectedHost = (
 
   // Media requests may omit Origin. When it is present, it must match this host.
   if (origin) {
-    if (!host) return false;
+    if (!expectedHost) return false;
 
     try {
       if (new URL(origin).host.toLowerCase() !== expectedHost) {

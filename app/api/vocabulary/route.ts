@@ -9,8 +9,6 @@ import verbDictionary from "@/data/kamus-kerja.json";
 import { buildUnlockedVocab, type VocabItem } from "@/lib/vocab-core";
 import { buildVerbTypeMap, getVerbType, type VerbEntry } from "@/components/verbType";
 
-export const runtime = "nodejs";
-
 const verbTypeMap = buildVerbTypeMap(verbDictionary as VerbEntry[]);
 const VALID_TRACKS = new Set(["minna", "n3", "irodori", "practical"]);
 const VALID_COURSES = new Set(["starter", "elementary-1", "elementary-2", "pre-intermediate"]);
