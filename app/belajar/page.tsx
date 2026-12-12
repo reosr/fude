@@ -1150,13 +1150,13 @@ const playAudio = () => {
               </div>
             </div>
             <AudioButton
-            variant="pill"
-            tone="gold"
-            playing={isPlayingKana}
-            label="Dengarkan Bunyi & Contoh"
-            ariaLabel={`Dengarkan bunyi ${activeKana.kanji}`}
-            onClick={playAudio}
-          />
+              variant="pill"
+              tone="gold"
+              playing={isPlayingKana}
+              label="Dengarkan Bunyi & Contoh"
+              ariaLabel={`Dengarkan bunyi ${activeKana.kanji}`}
+              onClick={playAudio}
+            />
           </div>
         </div>
       )}
