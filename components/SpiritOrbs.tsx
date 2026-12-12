@@ -21,10 +21,11 @@ import { useMemo, type CSSProperties } from "react";
  */
 
 /**
- * true  = sebagian orb melintas di depan/belakang foto (efek 3D, lebih keren).
- * false = semua orb tetap di luar foto (foto tidak pernah tertutup).
+ * true  = sebagian orb melintas di depan/belakang foto (lintasan acak, bisa menggerombol).
+ * false = orb berbaris rapi di dua cincin di luar foto, searah dan berlawanan arah
+ *         (foto tidak pernah tertutup, orb tersebar merata).
  */
-const ORBS_CROSS_PHOTO = true;
+const ORBS_CROSS_PHOTO = false;
 
 const ORB_CSS = `
 @keyframes rf-o-x {
@@ -54,6 +55,12 @@ const ORB_CSS = `
   55% { opacity: 1; scale: 1.14; }
   80% { opacity: 0.88; scale: 0.94; }
 }
+@keyframes rf-o-calm {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.05); }
+  50% { transform: scale(0.985); }
+  75% { transform: scale(1.07); }
+}
 @keyframes rf-o-hue { to { filter: hue-rotate(360deg); } }
 .rf-o {
   position: absolute; inset: 0; pointer-events: none;
@@ -71,6 +78,8 @@ const ORB_CSS = `
 .rf-o-x { animation-name: rf-o-x; }
 .rf-o-x-rev { animation-direction: alternate-reverse; }
 .rf-o-y { animation-name: rf-o-y; }
+.rf-o-r-calm { animation-name: rf-o-calm; }
+.rf-o-flat { animation: none !important; z-index: 0; }
 .rf-o-flick { animation: rf-o-flick 1.3s ease-in-out infinite; }
 .rf-o-hue { animation: rf-o-hue 6s linear infinite; }
 .rf-still .rf-o, .rf-still .rf-o * { animation-play-state: paused !important; }
@@ -144,6 +153,33 @@ export default function SpiritOrbs({
     // Bila tidak boleh melintas di foto, semua lintasan dibuat melebihi tepi foto.
     const outside = (value: number) => (ORBS_CROSS_PHOTO ? value : Math.max(value, 54));
 
+    if (!ORBS_CROSS_PHOTO) {
+      // Dua cincin di luar foto: dalam = api roh, luar = bola hampa yang berputar berlawanan arah.
+      // Orb di satu cincin berbagi kecepatan dan diberi jarak fase yang sama, jadi tidak menggerombol.
+      const inner = Math.ceil(count / 2);
+      const outer = count - inner;
+      return Array.from({ length: count }, (_, i) => {
+        const isInner = i % 2 === 0;
+        const k = Math.floor(i / 2);
+        const n = isInner ? inner : outer;
+        const half = (isInner ? 3.4 : 5.2) * speed;
+        const radius = (isInner ? 59 : 68) + (k % 2) * 2;
+        return {
+          cx: 0,
+          rx: radius,
+          ry: radius,
+          dx: half,
+          dy: half,
+          reverse: !isInner,
+          phase: (k / n) * half * 2 + (isInner ? 0 : half * 0.5),
+          radialSeconds: 8 + rand() * 5,
+          radialPhase: rand() * 10,
+          flame: isInner,
+          accent: k % 2 === 1,
+        };
+      });
+    }
+
     return Array.from({ length: count }, (_, i) => {
       const shape = i % 4;
       const half = (2.2 + rand() * 2.2) * speed;
@@ -170,6 +206,7 @@ export default function SpiritOrbs({
     });
   }, [count, tierIndex, kind]);
 
+  const ring = !ORBS_CROSS_PHOTO;
   const trails = compact ? 2 : count >= 8 ? 2 : 3;
   const headSize = compact ? 6 : 12;
   const lag = 0.09;
@@ -185,7 +222,9 @@ export default function SpiritOrbs({
           // Jejak = salinan orb yang tertinggal sedikit di belakang.
           const shift = t * orb.dx * lag;
           const delayX = -orb.phase + shift;
-          const delayY = -(orb.phase + orb.dy / 2) + shift;
+          // Mode cincin: arah putar dibalik lewat tanda selisih fase sumbu y.
+          const ySign = ring && orb.reverse ? -1 : 1;
+          const delayY = -(orb.phase + (ySign * orb.dy) / 2) + shift;
           const size = headSize * (orb.flame ? 1 : 1.15) * (1 - t * 0.2);
 
           let look: CSSProperties;
@@ -213,11 +252,11 @@ export default function SpiritOrbs({
             <span
               key={`${i}-${t}`}
               aria-hidden
-              className="rf-o"
+              className={"rf-o " + (ring ? "rf-o-flat" : "")}
               style={{ animationDuration: `${(orb.dy * 2).toFixed(2)}s`, animationDelay: `${delayY.toFixed(2)}s` }}
             >
               <span
-                className="rf-o-r"
+                className={"rf-o-r " + (ring ? "rf-o-r-calm" : "")}
                 style={{
                   left: `${orb.cx}%`,
                   right: `${-orb.cx}%`,
@@ -226,7 +265,7 @@ export default function SpiritOrbs({
                 }}
               >
                 <span
-                  className={"rf-o-x " + (orb.reverse ? "rf-o-x-rev" : "")}
+                  className={"rf-o-x " + (!ring && orb.reverse ? "rf-o-x-rev" : "")}
                   style={
                     {
                       "--rx": `${orb.rx.toFixed(1)}%`,
