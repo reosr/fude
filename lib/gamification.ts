@@ -359,6 +359,104 @@ export const RANKS = [
 
 export type FudeRank = (typeof RANKS)[number];
 
+export type RankUnlockNotice = {
+  id: string;
+  name: string;
+  kanji: string;
+  level: number;
+  tier: number;
+};
+
+export const RANK_UNLOCK_EVENT = "fude-rank-unlocked";
+const RANK_UNLOCK_QUEUE_KEY = "fude_rank_unlock_queue";
+const RANK_UNLOCK_SEEN_KEY = "fude_rank_unlock_seen";
+
+function readPendingRankUnlocks(): RankUnlockNotice[] {
+  try {
+    const raw = localStorage.getItem(RANK_UNLOCK_QUEUE_KEY);
+    const parsed: unknown = raw ? JSON.parse(raw) : [];
+    if (!Array.isArray(parsed)) return [];
+
+    return parsed.filter(
+      (item): item is RankUnlockNotice =>
+        item !== null &&
+        typeof item === "object" &&
+        typeof item.id === "string" &&
+        typeof item.name === "string" &&
+        typeof item.kanji === "string" &&
+        typeof item.level === "number" &&
+        typeof item.tier === "number"
+    );
+  } catch {
+    return [];
+  }
+}
+
+/** Ambil antrean unlock sekali saja agar animasi tidak terulang saat refresh. */
+export function consumePendingRankUnlocks(): RankUnlockNotice[] {
+  if (typeof window === "undefined") return [];
+
+  try {
+    const pending = readPendingRankUnlocks();
+    const seen = readStringArray(RANK_UNLOCK_SEEN_KEY);
+    const seenSet = new Set(seen);
+    const fresh = pending.filter((item) => !seenSet.has(item.id));
+
+    localStorage.setItem(
+      RANK_UNLOCK_SEEN_KEY,
+      JSON.stringify([...seen, ...fresh.map((item) => item.id)].slice(-100))
+    );
+    localStorage.setItem(RANK_UNLOCK_QUEUE_KEY, "[]");
+
+    return fresh;
+  } catch (error) {
+    console.error("Gagal membaca antrean rank unlock:", error);
+    return [];
+  }
+}
+
+/** Catat rank baru hanya ketika reward EXP benar-benar melewati ambang rank. */
+function enqueueRankUnlocks(previousXp: number, nextXp: number): void {
+  if (typeof window === "undefined" || nextXp <= previousXp) return;
+
+  const previousLevel = getLevelInfo(previousXp).level;
+  const nextLevel = getLevelInfo(nextXp).level;
+  if (nextLevel <= previousLevel) return;
+
+  const unlocked = RANKS.flatMap((rank, tier) => {
+    if (rank.from <= previousLevel || rank.from > nextLevel) return [];
+    return [{
+      id: `rank:${rank.name}:${rank.from}`,
+      name: rank.name,
+      kanji: rank.kanji,
+      level: rank.from,
+      tier,
+    }];
+  });
+
+  if (unlocked.length === 0) return;
+
+  try {
+    const pending = readPendingRankUnlocks();
+    const seen = new Set(readStringArray(RANK_UNLOCK_SEEN_KEY));
+    const queued = new Set(pending.map((item) => item.id));
+    const fresh = unlocked.filter(
+      (item) => !seen.has(item.id) && !queued.has(item.id)
+    );
+
+    if (fresh.length === 0) return;
+
+    localStorage.setItem(
+      RANK_UNLOCK_QUEUE_KEY,
+      JSON.stringify([...pending, ...fresh])
+    );
+    window.dispatchEvent(new Event(RANK_UNLOCK_EVENT));
+  } catch (error) {
+    // Kegagalan notifikasi tidak boleh membatalkan EXP yang sudah diperoleh.
+    console.error("Gagal menyimpan notifikasi rank unlock:", error);
+  }
+}
+
 export function getRankForLevel(level: number): FudeRank {
   const safeLevel = Math.max(1, Math.floor(level));
   let current: FudeRank = RANKS[0];
@@ -1343,6 +1441,10 @@ export function awardXpOnce(
     const nextEvents = [...xpState.events, newEvent];
     const nextRewards = [...rewards, rewardId];
 
+    const previousTotalXp =
+      xpState.base +
+      xpState.events.reduce((sum, event) => sum + event.amount, 0);
+
     const newTotalXp =
       xpState.base +
       nextEvents.reduce((sum, event) => sum + event.amount, 0);
@@ -1362,6 +1464,7 @@ export function awardXpOnce(
         JSON.stringify(nextEvents)
       );
 
+      enqueueRankUnlocks(previousTotalXp, newTotalXp);
       window.dispatchEvent(new Event(XP_UPDATED_EVENT));
       notifyFudeLocalDataChanged(XP_KEY);
 
