@@ -460,7 +460,21 @@ function readPendingRewardUnlocks(): RewardUnlockNotice[] {
   }
 }
 
-/** Tambahkan hadiah apa pun ke antrean unlock universal. */
+/**
+ * Tambahkan hadiah ke antrean unlock universal.
+ *
+ * Contoh hadiah visual baru (avatar, badge, scroll, atau item gacha):
+ * enqueueRewardUnlock({
+ *   id: "profile-avatar:sakura",
+ *   type: "image-item",
+ *   name: "Sakura",
+ *   categoryLabel: "FOTO PROFIL",
+ *   imageUrl: "/rewards/avatars/sakura.webp",
+ *   description: "Foto profil Sakura berhasil diperoleh.",
+ * });
+ *
+ * Jenis hadiah visual biasa memakai renderer image-item yang sudah tersedia.
+ */
 export function enqueueRewardUnlock(reward: RewardUnlockInput): boolean {
   if (typeof window === "undefined") return false;
   if (!reward.id || !reward.name) return false;
