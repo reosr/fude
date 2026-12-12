@@ -113,7 +113,7 @@ const UNLOCK_CSS = `
 @media (max-width: 639px) {
   .ru-content {
     min-height: calc(100svh - 72px);
-    justify-content: flex-start;
+    justify-content: space-between;
   }
 }
 .ru-header {
@@ -167,6 +167,7 @@ const UNLOCK_CSS = `
   min-width: clamp(168px, 48vw, 192px);
   min-height: clamp(40px, min(7.2svh, 12vw), 48px);
   margin-top: clamp(12px, 2.7svh, 28px);
+  margin-bottom: clamp(18px, 3svh, 28px);
   padding-block: clamp(9px, 1.7svh, 12px);
   font-size: clamp(10px, 2.8vw, 12px);
 }
@@ -190,6 +191,7 @@ const UNLOCK_CSS = `
 @media (max-height: 520px) {
   .ru-header { margin-bottom: 8px; }
   .ru-stage { margin-bottom: 16px; }
+  .ru-button { margin-bottom: 10px; }
   .ru-profile-picture { transform: scale(.78); }
 }
 @media (prefers-reduced-motion: reduce) {
