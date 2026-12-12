@@ -639,3 +639,15 @@ export default function RankFrame({
     </div>
   );
 }
+
+/** Untuk bagian halaman lain yang ikut berganti sesuai rank (ikut pratinjau saat development). */
+export function useRankStyle(level: number) {
+  const preview = useSyncExternalStore(subscribePreview, getPreview, getServerPreview);
+  const tierIndex = getRankTier(IS_DEV && preview !== null ? preview : level);
+  return {
+    tierIndex,
+    color: TIERS[tierIndex].color,
+    name: RANKS[tierIndex]?.name ?? "",
+    kanji: RANKS[tierIndex]?.kanji ?? "",
+  };
+}
