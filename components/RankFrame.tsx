@@ -1513,10 +1513,21 @@ export function useRankVariant(): RankFrameVariant {
   return useSyncExternalStore(subscribeVariant, readVariant, getServerVariant);
 }
 
-/** Tingkat yang benar-benar dipakai: pilihan pemain, tapi tidak pernah di atas rank yang sudah terbuka. */
+/**
+ * SEMENTARA: true = semua bingkai/aura bisa dipilih tanpa menunggu rank terbuka (untuk melihat semua tampilan).
+ * Ubah ke false sebelum rilis. Mode "Otomatis" tetap mengikuti rank asli pemain.
+ */
+export const UNLOCK_ALL_FRAMES = true;
+
+/** Tingkat tertinggi yang boleh dipasang pemain. */
+export function getMaxUnlockedTier(level: number): number {
+  return UNLOCK_ALL_FRAMES ? TIERS.length - 1 : getRankTier(level);
+}
+
+/** Tingkat yang benar-benar dipakai: pilihan pemain, tapi tidak pernah di atas yang sudah terbuka. */
 function resolveTier(level: number, choice: RankTierChoice): number {
   const actual = getRankTier(level);
-  return choice === "auto" ? actual : Math.min(choice, actual);
+  return choice === "auto" ? actual : Math.min(choice, getMaxUnlockedTier(level));
 }
 
 function subscribePreview(onChange: () => void) {
