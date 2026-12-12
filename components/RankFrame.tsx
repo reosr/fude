@@ -2072,7 +2072,7 @@ export default function RankFrame({
           />
         )}
 
-        {!isAura && tier.orbits.map((orbit, orbitIndex) => (
+        {/* {!isAura && tier.orbits.map((orbit, orbitIndex) => (
           <span
             key={orbitIndex}
             className={"rf-a-spin absolute " + (orbit.reverse ? "rf-a-rev" : "")}
@@ -2097,7 +2097,7 @@ export default function RankFrame({
               );
             })}
           </span>
-        ))}
+        ))} */}
       </div>
 
       {/* Cincin utama */}
