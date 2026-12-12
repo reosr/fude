@@ -39,6 +39,7 @@ import {
   type FudeThemeId,
 } from "@/lib/gamification";
 import { FUDE_THEME_OPTIONS } from "@/lib/fude-themes";
+import RankFrame, { getRankTier } from "@/components/RankFrame";
 
 /* ------------------------------------------------------------------ */
 /* Data                                                                */
