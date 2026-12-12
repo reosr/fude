@@ -165,6 +165,7 @@ export default function RankUnlockOverlay() {
 
   return (
     <div
+      key={active.id}
       className="ru-backdrop fixed inset-0 z-[260] flex items-center justify-center overflow-y-auto bg-[#050609]/95 px-4 py-8 backdrop-blur-xl"
       role="dialog"
       aria-modal="true"
