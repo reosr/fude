@@ -62,7 +62,7 @@ export default function LearningJourneyOverview() {
       setLocalReady(true);
 
       try {
-        const vocab = await getUnlockedVocab(getProgress());
+        const vocab = (await getUnlockedVocab(getProgress())).items;
         if (!active) return;
 
         const availableKeys = new Set(vocab.map(getMemorizedVocabKey));

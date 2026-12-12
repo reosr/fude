@@ -50,6 +50,7 @@ export interface JLPTLevelData {
 export interface SavedJLPTResult {
   answers?: Partial<Record<JLPTSectionId, Record<number, number>>>;
   isFinished?: boolean;
+  isPerfect?: boolean;
   completedOnce?: boolean;
   scorePercent?: number;
 }
