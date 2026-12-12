@@ -211,7 +211,7 @@ const playVocab = (kana: string, audioUrl?: string) => {
       }
     };
     window.speechSynthesis.speak(utterance);
-  };
+    };
 
     audio.addEventListener("playing", () => setIsPlayingVocab(true));
     audio.addEventListener("ended", () => setIsPlayingVocab(false));
