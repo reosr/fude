@@ -90,15 +90,15 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
     if (matchingUrls.length === 1) audioSrc = matchingUrls[0];
   }
 
-  // Jika rekaman belum tersedia, gunakan bacaan kana yang sudah tercantum
-  // pada materi sebagai fallback TTS agar tombol tetap tersedia.
-  if (!audioSrc && !kana) return null;
+  // Tombol tetap ditampilkan untuk semua kosakata Irodori. Jika file rekaman
+  // tidak ada, pakai bacaan kana, atau teks Jepang aslinya sebagai fallback TTS.
+  const fallbackText = kana || wordText;
 
   return (
     <div className="mt-2 flex justify-end">
       <PracticalAudioButton
         src={audioSrc}
-        fallbackText={audioSrc ? undefined : kana}
+        fallbackText={audioSrc ? undefined : fallbackText}
         label="Dengar"
       />
     </div>
