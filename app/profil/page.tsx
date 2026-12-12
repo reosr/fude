@@ -556,53 +556,17 @@ export default function Profil() {
         <div className="absolute -right-12 -bottom-24 w-72 h-72 rounded-full border border-[rgb(var(--fp-gold)/0.15)] pointer-events-none" />
         <div className="absolute -right-2 -bottom-16 w-56 h-56 rounded-full border border-[rgb(var(--fp-accent)/0.15)] pointer-events-none" />
 
-                <svg
-          className="absolute bottom-0 right-0 w-[75%] max-w-[480px] pointer-events-none"
-          style={{
-            opacity: 0.55,
-            WebkitMaskImage:
-              "radial-gradient(ellipse 85% 90% at 75% 85%, #000 35%, transparent 100%)",
-            maskImage:
-              "radial-gradient(ellipse 85% 90% at 75% 85%, #000 35%, transparent 100%)",
-          }}
+        <svg
+          className="absolute bottom-0 right-0 w-[55%] max-w-[420px] opacity-[0.13] pointer-events-none"
           viewBox="0 0 420 220"
           fill="none"
           aria-hidden="true"
         >
-          <defs>
-            <radialGradient id="fh-sun" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stopColor={`rgb(${rankStyle.color})`} stopOpacity="0.95" />
-              <stop offset="55%" stopColor={`rgb(${rankStyle.color})`} stopOpacity="0.5" />
-              <stop offset="100%" stopColor={`rgb(${rankStyle.color})`} stopOpacity="0" />
-            </radialGradient>
-            <linearGradient id="fh-far" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopOpacity="0.5" style={{ stopColor: "rgb(var(--fp-dim))" }} />
-              <stop offset="100%" stopOpacity="0.08" style={{ stopColor: "rgb(var(--fp-dim))" }} />
-            </linearGradient>
-            <linearGradient id="fh-fuji" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopOpacity="0.85" style={{ stopColor: "rgb(var(--fp-muted))" }} />
-              <stop offset="100%" stopOpacity="0.2" style={{ stopColor: "rgb(var(--fp-dim))" }} />
-            </linearGradient>
-            <linearGradient id="fh-near" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopOpacity="0.75" style={{ stopColor: "rgb(var(--fp-hero-start))" }} />
-              <stop offset="100%" stopOpacity="0.95" style={{ stopColor: "rgb(var(--fp-bg))" }} />
-            </linearGradient>
-          </defs>
-
-          {/* Matahari berpendar, warnanya mengikuti rank */}
-          <circle cx="305" cy="84" r="88" fill="url(#fh-sun)" opacity="0.6" />
-          <circle cx="305" cy="84" r="38" fill={`rgb(${rankStyle.color})`} opacity="0.85" />
-          <circle cx="305" cy="84" r="52" stroke={`rgba(${rankStyle.color},0.5)`} strokeWidth="1" />
-
-          {/* Pegunungan jauh */}
-          <path d="M0 210 L0 150 L50 120 L95 150 L140 128 L190 165 L240 135 L300 170 L360 140 L420 160 V210 Z" fill="url(#fh-far)" />
-
-          {/* Gunung Fuji dan puncak saljunya */}
-          <path d="M60 210 C120 190 170 110 205 72 L255 72 C290 110 340 190 400 210 Z" fill="url(#fh-fuji)" />
-          <path d="M205 72 L255 72 C260 80 266 88 270 95 L255 88 L243 100 L230 89 L217 101 L205 90 L192 95 C196 88 201 80 205 72 Z" fill="rgba(255,255,255,0.4)" />
-
-          {/* Bukit terdekat */}
-          <path d="M0 210 L0 178 C60 152 120 188 180 172 C250 152 330 192 420 166 V210 Z" fill="url(#fh-near)" />
+          <circle cx="310" cy="70" r="48" style={{ fill: "rgb(var(--fp-accent))" }} />
+          <path d="M0 210 L100 125 L160 180 L245 105 L420 210Z" style={{ fill: "rgb(var(--fp-dim))" }} />
+          <path d="M210 210 V78 M345 210 V78" style={{ stroke: "rgb(var(--fp-gold-bright))" }} strokeWidth="15" />
+          <path d="M175 78 H380 M195 55 H360" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="13" />
+          <path d="M198 55 L180 78 M375 55 L395 78" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="9" />
         </svg>
 
         <div className="relative z-10 grid grid-cols-1 md:grid-cols-[190px_1fr] gap-7 p-6 md:p-9">
