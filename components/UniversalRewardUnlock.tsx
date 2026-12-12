@@ -164,6 +164,8 @@ const UNLOCK_CSS = `
   line-height: 1.45;
 }
 .ru-button {
+  position: relative;
+  top: calc(-1 * clamp(44px, 5.5svh, 56px));
   min-width: clamp(168px, 48vw, 192px);
   min-height: clamp(40px, min(7.2svh, 12vw), 48px);
   margin-top: clamp(12px, 2.7svh, 28px);
@@ -186,12 +188,13 @@ const UNLOCK_CSS = `
   }
   .ru-header { margin-bottom: clamp(12px, 2svh, 16px); }
   .ru-stage { margin-bottom: clamp(22px, 3.2svh, 28px); }
+  .ru-button { top: calc(-1 * clamp(28px, 4svh, 36px)); }
   .ru-profile-picture { transform: scale(.9); }
 }
 @media (max-height: 520px) {
   .ru-header { margin-bottom: 8px; }
   .ru-stage { margin-bottom: 16px; }
-  .ru-button { margin-bottom: 10px; }
+  .ru-button { top: -16px; margin-bottom: 10px; }
   .ru-profile-picture { transform: scale(.78); }
 }
 @media (prefers-reduced-motion: reduce) {
