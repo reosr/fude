@@ -295,30 +295,16 @@ const RANK_FRAME_CSS = `
   animation: rf-void 3.6s ease-out infinite;
 }
 .rf-layer { will-change: transform; }
-@keyframes rf-ember-up {
-  0% { transform: translate(-50%, 0) scale(0.5); opacity: 0; }
-  15% { opacity: 1; }
-  100% { transform: translate(calc(-50% + var(--rf-dx, 0px)), var(--rf-rise, -110px)) scale(0.8); opacity: 0; }
-}
 .rf-ember {
   position: absolute; border-radius: 9999px; pointer-events: none;
-  width: 5px; height: 5px;
-  background: radial-gradient(circle, #fff 0 24%, rgb(var(--rf-c)) 58%, transparent 80%);
+  width: 6px; height: 6px;
+  background: radial-gradient(circle, #ffe0b0 0 22%, rgb(var(--rf-c)) 55%, transparent 80%);
   opacity: 0;
-  animation: rf-ember-up 3.6s ease-out infinite;
-}
-@keyframes rf-flame {
-  0%, 100% { transform: scale(1, 0.86) skewX(-4deg); opacity: 0.82; }
-  30% { transform: scale(0.94, 1.1) skewX(5deg); opacity: 1; }
-  60% { transform: scale(1.05, 0.95) skewX(-2deg); opacity: 0.92; }
-}
-.rf-flame {
-  transform-box: fill-box; transform-origin: 50% 100%;
-  animation: rf-flame 1.6s ease-in-out infinite;
+  animation: rf-rise 3.6s ease-out infinite;
 }
 @media (prefers-reduced-motion: reduce) {
   .rf-a-spin, .rf-a-hue, .rf-pulse, .rf-spark, .rf-rise, .rf-crown, .rf-ripple, .rf-burst,
-  .rf-breathe, .rf-flicker, .rf-wisp, .rf-void, .rf-ember, .rf-flame { animation: none !important; }
+  .rf-breathe, .rf-flicker, .rf-wisp, .rf-void, .rf-ember { animation: none !important; }
   .rf-ripple, .rf-burst, .rf-rise, .rf-wisp, .rf-void, .rf-ember { display: none; }
   .rf-spark { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
 }
@@ -379,43 +365,45 @@ function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
 }
 
 // ---------------------------------------------------------------------------
-// SISI GELAP: api yang naik ke atas, bukan cahaya yang dihitamkan.
-// Lidah api berlapis memancar dari tepi foto (paling tinggi di atas, pendek di
-// samping, tidak ada di bawah tempat chip). Rank atas punya api hitam bertepi
-// menyala (kuro-honoo), hitodama (api arwah) yang mengorbit, dan ornamen kepala
-// khas kegelapan: tanduk kuwagata ala kabuto untuk Shogun, tanduk oni dan
-// lingkaran retak untuk Tenkaichi. Urutan sama dengan RANKS.
-// Warna rank tetap (tidak mengikuti tema).
+// SISI GELAP: konsep "gerhana". Bingkai berupa piringan gelap yang dikelilingi
+// korona dan kabut tinta bercahaya. Kegelapan di atas latar gelap tidak akan
+// terlihat sendirian, jadi setiap bayangan selalu berdampingan dengan cahaya
+// berwarna yang membuat siluetnya terbaca: kabut warna di belakang, tinta hitam
+// di depannya, lalu garis korona tipis di tepi foto.
+// Urutan sama dengan RANKS. Warna rank tetap (tidak mengikuti tema).
 // ---------------------------------------------------------------------------
 type DarkLook = {
-  /** Warna utama "r,g,b": api, korona, bara. */
+  /** Warna utama "r,g,b": korona, kabut, bara. */
   color: string;
-  /** Warna kedua "r,g,b": inti api, kilau, hitodama. */
+  /** Warna kedua "r,g,b": kilau, ujung api, bara. */
   accent: string;
   /** Tebal cincin (px): [ringkas untuk dock, penuh untuk profil]. */
   thickness: [number, number];
-  /** Kekuatan pendar api di belakang (0 = tanpa). */
-  glow: number;
-  /** Jumlah lidah api di lapisan belakang (0 = tanpa api). */
-  flames: number;
-  /** Tinggi api tertinggi sebagai pecahan ukuran bingkai. */
-  height: number;
-  /** Lapisan api hitam bertepi menyala di depan. */
-  blackFlames: boolean;
-  /** Kekuatan garis korona di tepi foto (0 = tanpa). */
+  /** Kekuatan kabut berwarna di belakang tinta (0 = tanpa). */
+  mist: number;
+  /** Jumlah lobus tinta hitam yang berputar (0 = tanpa). */
+  ink: number;
+  /** Kekuatan korona di tepi foto (0 = tanpa). */
   corona: number;
-  /** Detik per putaran kilau di cincin; null = tanpa. */
+  /** Detik per putaran kilau cincin berlian; null = tanpa. */
   glint: number | null;
-  /** Jumlah hitodama (api arwah) yang mengorbit. */
-  souls: number;
+  /** Jumlah lidah api/energi yang naik. */
+  tongues: number;
   /** Jumlah bara yang naik (hanya tampilan penuh). */
   embers: number;
-  /** Pendar berkedip seperti api. */
+  /** Korona dan kabut berkedip seperti api. */
   flicker: boolean;
   /** Gelombang cahaya yang melebar keluar. */
   pulse: boolean;
-  /** Ornamen kepala. */
-  crown: "kuwagata" | "oni" | null;
+  /** Jumlah lingkaran tipis di sekeliling (0-2). */
+  rings: 0 | 1 | 2;
+  /** Jumlah bilah hitam bertepi cahaya yang memancar (kebalikan sinar terang); 0 = tanpa. */
+  blades: number;
+  /** Kekuatan garis cahaya tipis yang memancar jauh (0 = tanpa). */
+  flare: number;
+  /** Jumlah orb bayangan yang mengorbit. */
+  orbs: number;
+  crown: "dark" | null;
 };
 
 // Cincin obsidian: hitam pekat dengan dua busur cahaya yang berputar pelan.
@@ -424,182 +412,74 @@ const obsidian = (c: string, a: string) =>
 
 const DARK_LOOKS: DarkLook[] = [
   // 0 Minarai: grafit polos
-  { color: "120,112,140", accent: "170,160,200", thickness: [1.5, 3], glow: 0, flames: 0, height: 0, blackFlames: false, corona: 0, glint: null, souls: 0, embers: 0, flicker: false, pulse: false, crown: null },
-  // 1 Kenshi (lv 3): api dingin pucat, seperti kitsunebi
-  { color: "126,146,232", accent: "206,218,255", thickness: [2, 4], glow: 0.5, flames: 7, height: 0.26, blackFlames: false, corona: 0.35, glint: 6, souls: 0, embers: 0, flicker: false, pulse: false, crown: null },
-  // 2 Bushi (lv 6): bara merah mulai menjilat
-  { color: "205,45,60", accent: "255,150,90", thickness: [2.5, 4.5], glow: 0.62, flames: 9, height: 0.34, blackFlames: false, corona: 0.5, glint: 5, souls: 0, embers: 3, flicker: false, pulse: false, crown: null },
-  // 3 Samurai (lv 10): api merah darah, mulai ada hitodama
-  { color: "255,50,75", accent: "255,175,95", thickness: [3, 5], glow: 0.76, flames: 11, height: 0.42, blackFlames: false, corona: 0.65, glint: 4.2, souls: 2, embers: 5, flicker: true, pulse: false, crown: null },
-  // 4 Hatamoto (lv 15): api ungu dan magenta
-  { color: "170,70,235", accent: "255,100,185", thickness: [3, 5.5], glow: 0.88, flames: 13, height: 0.5, blackFlames: false, corona: 0.8, glint: 3.8, souls: 3, embers: 7, flicker: true, pulse: false, crown: null },
-  // 5 Daimyo (lv 21): api neraka, api hitam mulai muncul di depan
-  { color: "255,105,30", accent: "255,215,105", thickness: [3.5, 6], glow: 0.98, flames: 15, height: 0.6, blackFlames: true, corona: 0.95, glint: 3.4, souls: 4, embers: 9, flicker: true, pulse: false, crown: null },
-  // 6 Shogun (lv 28): kobaran merah-emas, tanduk kuwagata ala kabuto
-  { color: "255,62,50", accent: "255,195,70", thickness: [4, 7], glow: 1.1, flames: 17, height: 0.7, blackFlames: true, corona: 1.3, glint: 3, souls: 5, embers: 11, flicker: true, pulse: true, crown: "kuwagata" },
-  // 7 Tenkaichi (lv 36): api void ungu-merah muda, tanduk oni dan lingkaran retak
-  { color: "190,70,255", accent: "255,60,130", thickness: [4.5, 8], glow: 1.3, flames: 21, height: 0.85, blackFlames: true, corona: 1.7, glint: 2.6, souls: 6, embers: 13, flicker: true, pulse: true, crown: "oni" },
+  { color: "120,112,140", accent: "170,160,200", thickness: [1.5, 3], mist: 0, ink: 0, corona: 0, glint: null, tongues: 0, embers: 0, flicker: false, pulse: false, rings: 0, blades: 0, flare: 0, orbs: 0, crown: null },
+  // 1 Kenshi (lv 3): kabut bulan dingin
+  { color: "126,146,232", accent: "196,210,255", thickness: [2, 4], mist: 0.5, ink: 3, corona: 0.35, glint: 6, tongues: 0, embers: 0, flicker: false, pulse: false, rings: 0, blades: 0, flare: 0, orbs: 0, crown: null },
+  // 2 Bushi (lv 6): bara merah mulai menyala
+  { color: "205,45,60", accent: "255,140,90", thickness: [2.5, 4.5], mist: 0.62, ink: 4, corona: 0.5, glint: 5, tongues: 2, embers: 2, flicker: false, pulse: false, rings: 0, blades: 0, flare: 0.2, orbs: 0, crown: null },
+  // 3 Samurai (lv 10): merah darah, korona berkedip
+  { color: "255,50,75", accent: "255,160,90", thickness: [3, 5], mist: 0.76, ink: 5, corona: 0.65, glint: 4.2, tongues: 4, embers: 4, flicker: true, pulse: false, rings: 0, blades: 0, flare: 0.35, orbs: 2, crown: null },
+  // 4 Hatamoto (lv 15): ungu dan magenta
+  { color: "170,70,235", accent: "255,80,170", thickness: [3, 5.5], mist: 0.88, ink: 6, corona: 0.8, glint: 3.8, tongues: 5, embers: 6, flicker: true, pulse: false, rings: 0, blades: 10, flare: 0.45, orbs: 3, crown: null },
+  // 5 Daimyo (lv 21): api neraka
+  { color: "255,105,30", accent: "255,205,95", thickness: [3.5, 6], mist: 0.98, ink: 6, corona: 0.95, glint: 3.4, tongues: 7, embers: 8, flicker: true, pulse: false, rings: 0, blades: 12, flare: 0.55, orbs: 4, crown: null },
+  // 6 Shogun (lv 28): gerhana emas-merah, mahkota hitam berduri
+  { color: "255,62,50", accent: "255,190,60", thickness: [4, 7], mist: 1.12, ink: 7, corona: 1.4, glint: 3, tongues: 8, embers: 10, flicker: true, pulse: true, rings: 1, blades: 12, flare: 0.75, orbs: 5, crown: "dark" },
+  // 7 Tenkaichi (lv 36): gerhana void, ungu dan merah muda
+  { color: "190,70,255", accent: "255,50,120", thickness: [4.5, 8], mist: 1.3, ink: 8, corona: 1.8, glint: 2.6, tongues: 10, embers: 12, flicker: true, pulse: true, rings: 2, blades: 16, flare: 0.95, orbs: 6, crown: "dark" },
 ];
 
-const EMBER_POSITIONS = [14, 30, 46, 62, 78, 90, 54, 22, 70, 38, 6, 84];
-
-type Flame = { theta: number; len: number; w: number; delay: number; dur: number };
-
-/**
- * Susunan lidah api melingkar. theta 0 = tepat di atas; api paling tinggi di atas,
- * makin pendek ke samping, dan tidak ada di bagian bawah (tempat chip).
- */
-function flameSet(
-  count: number,
-  height: number,
-  widthScale: number,
-  lenScale: number,
-  seed: number,
-  spread = 125,
-  shift = 0
-): Flame[] {
-  const spacing = ((spread * 2) / Math.max(count - 1, 1)) * (Math.PI / 180) * 44;
-  return Array.from({ length: count }, (_, i) => {
-    const u = count === 1 ? 0.5 : i / (count - 1);
-    const theta = -spread + spread * 2 * u + shift;
-    const t = Math.min(1, Math.abs(theta) / 125);
-    const jitter = 0.84 + (((i * 37 + seed * 11) % 10) / 10) * 0.32;
-    return {
-      theta,
-      len: height * 100 * lenScale * (1 - 0.72 * Math.pow(t, 1.4)) * jitter,
-      w: Math.min(30, Math.max(9, spacing * 1.9 * widthScale)),
-      delay: (i * 0.37 + seed * 0.21) % 1.8,
-      dur: 1.2 + ((i * 7 + seed) % 5) * 0.18,
-    };
-  });
+// Lobus lembut berbentuk gumpalan: lebar tiap lobus sedikit berbeda supaya tidak terlihat teratur.
+function lobeGradient(lobes: number, offset: number, rgb: string, alpha: number) {
+  const step = 360 / lobes;
+  const stops: string[] = [`rgba(${rgb},0) 0deg`];
+  for (let j = 0; j < lobes; j++) {
+    const center = step * (j + 0.5);
+    const half = step * (0.34 + ((j * 7 + offset) % 5) * 0.05);
+    stops.push(
+      `rgba(${rgb},0) ${(center - half).toFixed(1)}deg`,
+      `rgba(${rgb},${alpha}) ${center.toFixed(1)}deg`,
+      `rgba(${rgb},0) ${(center + half).toFixed(1)}deg`
+    );
+  }
+  stops.push(`rgba(${rgb},0) 360deg`);
+  return `conic-gradient(from ${offset}deg, ${stops.join(", ")})`;
 }
 
-// Satu lidah api: pangkal di y=0, ujung di y=-h, sedikit bergelombang di sisinya.
-function flamePath(w: number, h: number) {
-  const hw = w / 2;
-  return `M ${-hw} 0 C ${-hw} ${-h * 0.3}, ${-hw * 0.84} ${-h * 0.5}, ${-hw * 0.3} ${-h * 0.68} C ${-hw * 0.1} ${-h * 0.8}, ${-hw * 0.24} ${-h * 0.92}, 0 ${-h} C ${hw * 0.2} ${-h * 0.82}, ${hw * 0.72} ${-h * 0.72}, ${hw * 0.76} ${-h * 0.46} C ${hw} ${-h * 0.3}, ${hw} ${-h * 0.14}, ${hw} 0 Z`;
-}
+// Pita lebar di sekeliling foto; bagian dalam (di bawah foto) dan tepi luar memudar.
+const MIST_MASK =
+  "radial-gradient(circle closest-side, transparent 50%, #000 63%, #000 70%, transparent 100%)";
 
-function FlameRing({ flames, fill, filter }: { flames: Flame[]; fill: string; filter: string }) {
-  return (
-    <svg
-      viewBox="0 0 100 100"
-      aria-hidden
-      className="absolute inset-0"
-      style={{ width: "100%", height: "100%", overflow: "visible", filter }}
-    >
-      {flames.map((f, i) => (
-        <g key={i} transform={`rotate(${f.theta.toFixed(1)} 50 50)`}>
-          <g transform={`translate(50 5) rotate(${(-f.theta * 0.38).toFixed(1)})`}>
-            <path
-              className="rf-flame"
-              d={flamePath(f.w, f.len)}
-              fill={fill}
-              style={{ animationDelay: `-${f.delay}s`, animationDuration: `${f.dur}s` }}
-            />
-          </g>
-        </g>
-      ))}
-    </svg>
-  );
+// Bilah: baji hitam sempit yang melebar ke luar; maskernya membuat ujungnya memudar jadi duri.
+function bladeGradient(count: number, offset: number, width = 0.3) {
+  const step = 360 / count;
+  return `repeating-conic-gradient(from ${offset}deg, #000 0deg ${(step * width).toFixed(2)}deg, transparent ${(step * width).toFixed(2)}deg ${step.toFixed(2)}deg)`;
 }
+const BLADE_MASK =
+  "radial-gradient(circle closest-side, transparent 44%, #000 50%, #000 58%, transparent 100%)";
+const BLADE_MASK_SHORT =
+  "radial-gradient(circle closest-side, transparent 44%, #000 50%, #000 54%, transparent 80%)";
 
-// Gradien api per rank: pangkal panas, tengah berwarna, ujung memudar.
-function DarkDefs({ tier, c, a }: { tier: number; c: string; a: string }) {
-  const grad = (id: string, stops: [number, string, number][]) => (
-    <linearGradient id={`${id}-${tier}`} x1="0" y1="1" x2="0" y2="0">
-      {stops.map(([o, rgb, op], i) => (
-        <stop key={i} offset={`${o}%`} stopColor={`rgb(${rgb})`} stopOpacity={op} />
-      ))}
-    </linearGradient>
-  );
+// Dua filter turbulensi yang membuat tepi kabut bergerigi seperti asap sungguhan.
+// "lg" untuk profil, "sm" untuk dock. Gerak datang dari putaran lapisan, bukan dari filternya.
+function DarkFilters() {
   return (
     <svg aria-hidden width="0" height="0" style={{ position: "absolute", pointerEvents: "none" }}>
       <defs>
-        {grad("rf-fb", [[0, a, 0.95], [38, c, 0.85], [100, c, 0]])}
-        {grad("rf-fm", [[0, "255,244,222", 0.95], [30, a, 0.9], [100, a, 0]])}
-        {grad("rf-ff", [[0, "6,6,9", 0.98], [62, "6,6,9", 0.9], [100, "6,6,9", 0]])}
-        <linearGradient id={`rf-hito-${tier}`} x1="0" y1="1" x2="0" y2="0">
-          <stop offset="0%" stopColor={`rgb(${c})`} stopOpacity="0.95" />
-          <stop offset="55%" stopColor={`rgb(${a})`} stopOpacity="0.95" />
-          <stop offset="100%" stopColor="#fff" stopOpacity="1" />
-        </linearGradient>
+        <filter id="rf-dk-lg" x="-10%" y="-10%" width="120%" height="120%" colorInterpolationFilters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.014 0.02" numOctaves="2" seed="7" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="42" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+        <filter id="rf-dk-sm" x="-10%" y="-10%" width="120%" height="120%" colorInterpolationFilters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.05 0.07" numOctaves="2" seed="7" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
       </defs>
     </svg>
   );
 }
 
-// Hitodama: api arwah berbentuk tetesan yang melayang, selalu tegak walau orbitnya berputar.
-function Hitodama({ tier, width, glow }: { tier: number; width: number; glow: string }) {
-  return (
-    <svg
-      viewBox="0 0 10 16"
-      aria-hidden
-      style={{ width, height: width * 1.6, display: "block", overflow: "visible", filter: glow }}
-    >
-      <path
-        d="M5 0 C5.8 3.6 9 5.6 9 10.4 C9 13.6 7.2 15.6 5 15.6 C2.8 15.6 1 13.6 1 10.4 C1 7.6 3.4 6.4 3.9 3.4 C4.4 2 4.8 1 5 0 Z"
-        fill={`url(#rf-hito-${tier})`}
-      />
-    </svg>
-  );
-}
-
-// Ornamen kepala gelap: kuwagata (tanduk kabuto) dan tanduk oni.
-function DarkCrown({ kind, c, a }: { kind: "kuwagata" | "oni"; c: string; a: string }) {
-  const glow = `drop-shadow(0 0 3px rgba(${c},0.95)) drop-shadow(0 0 9px rgba(${c},0.5))`;
-  const edge = `rgba(${c},0.95)`;
-  const body = "url(#rf-horn-body)";
-  const defs = (
-    <defs>
-      <linearGradient id="rf-horn-body" x1="0" y1="1" x2="0" y2="0">
-        <stop offset="0%" stopColor="#050507" />
-        <stop offset="65%" stopColor="#17171f" />
-        <stop offset="100%" stopColor="#3d3d4c" />
-      </linearGradient>
-    </defs>
-  );
-
-  if (kind === "kuwagata") {
-    // Dua tanduk panjang melengkung seperti penjepit kumbang + bilah tengah (maedate)
-    const horn = "M19 25 C11.5 24.2 5.5 18.5 3.8 9 C3.3 6 3.6 3.6 4.6 1 C6.2 7.5 11 12.8 17.6 15.6 Z";
-    return (
-      <svg
-        viewBox="0 0 40 26"
-        aria-hidden
-        className="rf-crown pointer-events-none absolute left-1/2 z-10"
-        style={{ width: "64%", top: "-37%", transform: "translate(-50%, 0)", filter: glow }}
-      >
-        {defs}
-        <path d={horn} fill={body} stroke={edge} strokeWidth="0.5" strokeLinejoin="round" />
-        <path d={horn} fill={body} stroke={edge} strokeWidth="0.5" strokeLinejoin="round" transform="translate(40 0) scale(-1 1)" />
-        <path d="M20 0.8 L22.2 15 L20 25 L17.8 15 Z" fill={body} stroke={edge} strokeWidth="0.5" strokeLinejoin="round" />
-        <circle cx="20" cy="17" r="1.6" fill={`rgb(${a})`} stroke="#fff" strokeWidth="0.3" />
-      </svg>
-    );
-  }
-
-  // Tanduk oni: dua tanduk ramping melengkung keluar, lingkaran retak di antaranya
-  const horn = "M25 35 C15.5 33.5 9.5 27 8 18.5 C7 12.5 8 6.5 11.5 1.5 C12.2 8.5 15.2 13.5 19.2 18.5 C22 22 24.2 26 24.8 31 Z";
-  return (
-    <svg
-      viewBox="0 0 60 36"
-      aria-hidden
-      className="rf-crown pointer-events-none absolute left-1/2 z-10"
-      style={{ width: "82%", top: "-47%", transform: "translate(-50%, 0)", filter: glow }}
-    >
-      {defs}
-      <path d={horn} fill={body} stroke={edge} strokeWidth="0.55" strokeLinejoin="round" />
-      <path d="M10.2 17 Q14 18.5 17.2 17.8 M9.4 11 Q12.6 12.5 15 11.8" fill="none" stroke={edge} strokeWidth="0.45" strokeLinecap="round" />
-      <g transform="translate(60 0) scale(-1 1)">
-        <path d={horn} fill={body} stroke={edge} strokeWidth="0.55" strokeLinejoin="round" />
-        <path d="M10.2 17 Q14 18.5 17.2 17.8 M9.4 11 Q12.6 12.5 15 11.8" fill="none" stroke={edge} strokeWidth="0.45" strokeLinecap="round" />
-      </g>
-      <ellipse cx="30" cy="14" rx="9" ry="2.6" fill="none" stroke={`rgb(${a})`} strokeWidth="0.8" strokeDasharray="12 3 5 3 8 4" />
-      <circle cx="30" cy="31.5" r="2.3" fill={`rgb(${a})`} stroke="#fff" strokeWidth="0.35" />
-    </svg>
-  );
-}
+const EMBER_POSITIONS = [14, 30, 46, 62, 78, 90, 54, 22, 70, 38, 6, 84];
 
 function DarkFrame({
   tierIndex,
@@ -621,18 +501,14 @@ function DarkFrame({
   const a = look.accent;
   const thickness = compact ? look.thickness[0] : look.thickness[1];
   const k = look.corona;
-  const g = look.glow;
+  const m = look.mist;
+  const inkCount = compact ? Math.min(look.ink, 4) : look.ink;
+  const tongueCount = compact ? Math.min(look.tongues, 4) : look.tongues;
+  const turbulence = `url(#${compact ? "rf-dk-sm" : "rf-dk-lg"})`;
+  const reach = compact ? "-28%" : "-30%";
+  const bladeInset = compact ? "-44%" : "-62%";
+  const swirlBlur = compact ? 0.6 : 1.5;
   const ringBase = tierIndex === 0 ? "linear-gradient(135deg,#4a4a55,#15151a)" : obsidian(c, a);
-
-  const flameCount = compact ? Math.min(look.flames, 9) : look.flames;
-  const height = look.height * (compact ? 0.85 : 1);
-  const back = look.flames > 0 ? flameSet(flameCount, height, 1, 1, 1) : [];
-  const mid = look.flames > 0 ? flameSet(Math.max(3, flameCount - 1), height, 0.72, 0.66, 2, 118, 0) : [];
-  const front = look.blackFlames ? flameSet(Math.max(3, flameCount - 2), height, 0.8, 0.46, 3, 112, 4) : [];
-  // Api menjulang tambahan di tengah untuk Tenkaichi
-  const tall = tierIndex >= 7 && !compact ? flameSet(5, height, 1.1, 1.02, 5, 60, 0) : [];
-
-  const emberRise = compact ? 0 : 1;
 
   const rootStyle = {
     "--rf-c": c,
@@ -647,111 +523,237 @@ function DarkFrame({
       data-rank-side="dark"
     >
       <style>{RANK_FRAME_CSS}</style>
-      <DarkDefs tier={tierIndex} c={c} a={a} />
+      <DarkFilters />
 
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        {/* Pendar panas: condong ke atas, tempat api bersandar */}
-        {g > 0 && (
+        {/* Pendar warna lebar di belakang: tempat siluet gelap bersandar */}
+        {m > 0 && (
           <span
-            className={"absolute " + (look.flicker ? "rf-flicker" : "rf-breathe")}
+            className={"absolute rounded-full " + (look.flicker ? "rf-flicker" : "rf-breathe")}
             style={{
-              top: `${-(look.height * 62 + 14)}%`,
-              left: "-46%",
-              right: "-46%",
-              bottom: "-26%",
-              borderRadius: "50%",
-              background: `radial-gradient(ellipse at 50% ${compact ? 66 : 64}%, rgba(${c},${(0.5 * g).toFixed(2)}) 0 24%, rgba(${c},${(0.2 * g).toFixed(2)}) 50%, transparent 74%)`,
-              filter: `blur(${compact ? 4 : 10}px)`,
+              inset: compact ? "-34%" : "-44%",
+              background: `radial-gradient(circle closest-side, rgba(${c},${(0.42 * m).toFixed(2)}) 0 42%, rgba(${c},${(0.16 * m).toFixed(2)}) 66%, transparent 100%)`,
+              filter: `blur(${compact ? 3 : 8}px)`,
             }}
           />
         )}
 
-        {/* Umbra: piringan gelap tepat di sekeliling foto supaya pangkal api terlihat menyala dari baliknya */}
-        {g > 0 && (
+        {/* Umbra: piringan gelap tepat di sekeliling foto */}
+        {m > 0 && (
           <span
             className="absolute rounded-full"
             style={{
-              inset: compact ? "-6%" : "-8%",
+              inset: compact ? "-9%" : "-12%",
               background:
-                "radial-gradient(circle closest-side, rgba(0,0,0,0.95) 72%, rgba(0,0,0,0.5) 90%, rgba(0,0,0,0) 100%)",
-              filter: `blur(${compact ? 1.5 : 3.5}px)`,
+                "radial-gradient(circle closest-side, rgba(0,0,0,0.96) 70%, rgba(0,0,0,0.55) 88%, rgba(0,0,0,0) 100%)",
+              filter: `blur(${compact ? 1.5 : 4}px)`,
             }}
           />
         )}
 
-        {/* Api: belakang (lebar, berwarna) → menjulang → tengah (inti panas) → depan (hitam bertepi menyala) */}
-        {tall.length > 0 && (
-          <FlameRing flames={tall} fill={`url(#rf-fb-${tierIndex})`} filter={`blur(${compact ? 0.6 : 1.6}px)`} />
-        )}
-        {back.length > 0 && (
-          <FlameRing flames={back} fill={`url(#rf-fb-${tierIndex})`} filter={`blur(${compact ? 0.5 : 1.2}px)`} />
-        )}
-        {mid.length > 0 && (
-          <FlameRing flames={mid} fill={`url(#rf-fm-${tierIndex})`} filter={`blur(${compact ? 0.3 : 0.6}px)`} />
-        )}
-        {front.length > 0 && (
-          <FlameRing
-            flames={front}
-            fill={`url(#rf-ff-${tierIndex})`}
-            filter={`drop-shadow(0 0 ${compact ? 1.5 : 4}px rgba(${c},0.95)) drop-shadow(0 0 ${compact ? 3 : 9}px rgba(${a},0.5))`}
+        {/* Bilah hitam bertepi cahaya: kebalikan sinar terang, siluetnya tegas di latar gelap */}
+        {look.flare > 0 && (
+          <span
+            className="rf-a-spin rf-layer absolute rounded-full"
+            style={{
+              inset: bladeInset,
+              background: `repeating-conic-gradient(from 2deg, rgba(${c},0.9) 0deg 1.1deg, transparent 1.1deg 6deg)`,
+              WebkitMaskImage: BLADE_MASK,
+              maskImage: BLADE_MASK,
+              opacity: Math.min(1, look.flare),
+              filter: "blur(0.5px)",
+              animationDuration: "70s",
+            }}
           />
         )}
+        {look.blades > 0 && (
+          <>
+            <span
+              className="rf-a-spin rf-layer absolute"
+              style={{
+                inset: bladeInset,
+                filter: `drop-shadow(0 0 ${compact ? 2 : 5}px rgba(${c},0.95)) drop-shadow(0 0 ${compact ? 5 : 14}px rgba(${a},0.45))`,
+                animationDuration: "44s",
+              }}
+            >
+              <span
+                className="absolute inset-0 rounded-full"
+                style={{
+                  background: bladeGradient(look.blades, 0),
+                  WebkitMaskImage: BLADE_MASK,
+                  maskImage: BLADE_MASK,
+                }}
+              />
+            </span>
+            {look.blades >= 16 && (
+              <span
+                className="rf-a-spin rf-a-rev rf-layer absolute"
+                style={{
+                  inset: bladeInset,
+                  filter: `drop-shadow(0 0 ${compact ? 2 : 4}px rgba(${a},0.9))`,
+                  animationDuration: "64s",
+                }}
+              >
+                <span
+                  className="absolute inset-0 rounded-full"
+                  style={{
+                    background: bladeGradient(look.blades / 2, 11, 0.16),
+                    WebkitMaskImage: BLADE_MASK_SHORT,
+                    maskImage: BLADE_MASK_SHORT,
+                  }}
+                />
+              </span>
+            )}
+          </>
+        )}
 
-        {/* Korona: garis cahaya tipis di tepi foto */}
+        {/* Kabut berwarna, dua lapis berputar berlawanan arah */}
+        {m > 0 && (
+          <>
+            <span
+              className="rf-a-spin rf-layer absolute rounded-full"
+              style={{
+                inset: reach,
+                background: lobeGradient(Math.max(3, inkCount + 1), 20, c, Math.min(1, 0.85 * m)),
+                WebkitMaskImage: MIST_MASK,
+                maskImage: MIST_MASK,
+                filter: `${turbulence} blur(${swirlBlur}px)`,
+                animationDuration: "34s",
+              }}
+            />
+            <span
+              className="rf-a-spin rf-a-rev rf-layer absolute rounded-full"
+              style={{
+                inset: reach,
+                background: lobeGradient(Math.max(3, inkCount), 55, a, Math.min(1, 0.6 * m)),
+                WebkitMaskImage: MIST_MASK,
+                maskImage: MIST_MASK,
+                filter: `${turbulence} blur(${swirlBlur}px)`,
+                animationDuration: "46s",
+              }}
+            />
+          </>
+        )}
+
+        {/* Tinta hitam di depan kabut: siluetnya terbaca karena kabut menyala di belakangnya */}
+        {inkCount > 0 && (
+          <>
+            <span
+              className="rf-a-spin rf-layer absolute rounded-full"
+              style={{
+                inset: reach,
+                background: lobeGradient(inkCount, 0, "0,0,0", 0.97),
+                WebkitMaskImage: MIST_MASK,
+                maskImage: MIST_MASK,
+                filter: `${turbulence} blur(${swirlBlur}px)`,
+                animationDuration: "28s",
+              }}
+            />
+            <span
+              className="rf-a-spin rf-a-rev rf-layer absolute rounded-full"
+              style={{
+                inset: reach,
+                background: lobeGradient(inkCount, 70, "0,0,0", 0.92),
+                WebkitMaskImage: MIST_MASK,
+                maskImage: MIST_MASK,
+                filter: `${turbulence} blur(${swirlBlur}px)`,
+                animationDuration: "40s",
+              }}
+            />
+          </>
+        )}
+
+        {/* Lidah api/energi yang naik, ujungnya warna kedua */}
+        {Array.from({ length: tongueCount }, (_, i) => {
+          const [x, bottom] = WISP_POSITIONS[i % WISP_POSITIONS.length];
+          const color = i % 2 ? a : c;
+          return (
+            <span
+              key={i}
+              className="rf-wisp"
+              style={{
+                left: `${x}%`,
+                bottom: `${bottom}%`,
+                width: compact ? "16%" : "13%",
+                height: compact ? "32%" : "40%",
+                background: `radial-gradient(ellipse at 50% 88%, rgba(${color},0.9) 0, rgba(${color},0) 70%)`,
+                filter: `blur(${compact ? 2.5 : 5}px)`,
+                animationDelay: `${(i * 0.41) % 2.6}s`,
+                animationDuration: `${2.3 + (i % 4) * 0.45}s`,
+              }}
+            />
+          );
+        })}
+
+        {/* Korona gerhana: garis cahaya tipis di tepi foto */}
         {k > 0 && (
           <span
             className={"absolute inset-0 rounded-full " + (look.flicker ? "rf-flicker" : "rf-pulse")}
             style={{
-              boxShadow: `0 0 ${(compact ? 4 : 9) * k}px ${(compact ? 0.5 : 1.5) * k}px rgba(${c},0.95), 0 0 ${(compact ? 12 : 30) * k}px ${(compact ? 1 : 3) * k}px rgba(${c},0.4)`,
+              boxShadow: `0 0 ${(compact ? 4 : 9) * k}px ${(compact ? 0.5 : 1.5) * k}px rgba(${c},0.95), 0 0 ${(compact ? 12 : 30) * k}px ${(compact ? 1 : 3) * k}px rgba(${c},0.45), 0 0 ${(compact ? 24 : 64) * k}px rgba(${a},0.22)`,
             }}
           />
         )}
 
-        {/* Hitodama mengorbit */}
-        {look.souls > 0 &&
+        {/* Orb bayangan yang mengorbit: bola hitam dengan tepi menyala */}
+        {look.orbs > 0 &&
           [0, 1].map((layer) => {
-            const count = layer === 0 ? Math.ceil(look.souls / 2) : Math.floor(look.souls / 2);
+            const count = layer === 0 ? Math.ceil(look.orbs / 2) : Math.floor(look.orbs / 2);
             if (count === 0) return null;
-            const duration = layer ? 13 : 9;
-            const width = (compact ? 4.5 : 10) - layer * (compact ? 0.8 : 2);
             return (
               <span
                 key={layer}
                 className={"rf-a-spin absolute " + (layer ? "rf-a-rev" : "")}
                 style={{
-                  inset: compact ? -(5 + layer * 3) : -(14 + layer * 10),
-                  animationDuration: `${duration}s`,
+                  inset: compact ? -(4 + layer * 3) : -(12 + layer * 9),
+                  animationDuration: `${layer ? 11 : 7.5}s`,
                 }}
               >
                 {Array.from({ length: count }, (_, i) => {
-                  const rad = (((360 / count) * i + layer * 55) * Math.PI) / 180;
+                  const rad = (((360 / count) * i + layer * 50) * Math.PI) / 180;
+                  const size = (compact ? 5 : 11) - layer * (compact ? 1 : 2);
                   return (
-                    <span
+                    <i
                       key={i}
-                      className="absolute"
                       style={{
+                        position: "absolute",
                         left: `${50 + 50 * Math.cos(rad)}%`,
                         top: `${50 - 50 * Math.sin(rad)}%`,
+                        width: size,
+                        height: size,
                         transform: "translate(-50%, -50%)",
+                        borderRadius: 9999,
+                        background: "radial-gradient(circle at 35% 30%, #3b3b48 0, #050507 68%)",
+                        boxShadow: `0 0 ${compact ? 3 : 7}px 1px rgba(${layer ? a : c},0.95), 0 0 ${compact ? 7 : 16}px rgba(${c},0.5)`,
                       }}
-                    >
-                      {/* putar berlawanan dengan orbit supaya api tetap tegak */}
-                      <span
-                        className={"rf-a-spin block " + (layer ? "" : "rf-a-rev")}
-                        style={{ animationDuration: `${duration}s` }}
-                      >
-                        <Hitodama
-                          tier={tierIndex}
-                          width={width}
-                          glow={`drop-shadow(0 0 ${compact ? 2 : 5}px rgba(${c},0.95))`}
-                        />
-                      </span>
-                    </span>
+                    />
                   );
                 })}
               </span>
             );
           })}
+
+        {/* Lingkaran tipis yang berputar di rank atas */}
+        {look.rings >= 1 && (
+          <span
+            className="rf-a-spin absolute rounded-full"
+            style={{
+              inset: compact ? "-16%" : "-22%",
+              border: `${compact ? 1 : 1.5}px dashed rgba(${c},0.6)`,
+              animationDuration: "60s",
+            }}
+          />
+        )}
+        {look.rings >= 2 && (
+          <span
+            className="rf-a-spin rf-a-rev absolute rounded-full"
+            style={{
+              inset: compact ? "-9%" : "-13%",
+              border: `${compact ? 1 : 1.5}px dotted rgba(${a},0.75)`,
+              animationDuration: "36s",
+            }}
+          />
+        )}
 
         {/* Gelombang cahaya yang melebar keluar */}
         {look.pulse && (
@@ -769,7 +771,7 @@ function DarkFrame({
         style={{ background: ringBase, animationDuration: `${Math.max(6, 16 - tierIndex)}s` }}
       />
 
-      {/* Kilau cincin: satu titik terang yang berjalan di tepi */}
+      {/* Kilau cincin berlian: satu titik terang yang berjalan di tepi gerhana */}
       {look.glint && (
         <span
           aria-hidden
@@ -788,30 +790,23 @@ function DarkFrame({
         {children}
       </div>
 
-      {/* Bara terbang dari api ke atas, hanya di tampilan penuh (profil) */}
-      {emberRise > 0 &&
-        Array.from({ length: look.embers }, (_, index) => {
-          const x = 22 + ((EMBER_POSITIONS[index % EMBER_POSITIONS.length] * 0.6) | 0);
-          return (
-            <span
-              key={index}
-              aria-hidden
-              className="rf-ember"
-              style={
-                {
-                  left: `${x}%`,
-                  top: "6%",
-                  animationDelay: `${index * 0.45}s`,
-                  animationDuration: `${2.8 + (index % 4) * 0.5}s`,
-                  "--rf-dx": `${((index * 13) % 29) - 14}px`,
-                  "--rf-rise": `${-(70 + look.height * 90 + (index % 4) * 22)}px`,
-                } as CSSProperties
-              }
-            />
-          );
-        })}
+      {/* Bara naik, hanya di tampilan penuh (profil) */}
+      {!compact &&
+        Array.from({ length: look.embers }, (_, index) => (
+          <span
+            key={index}
+            aria-hidden
+            className="rf-ember"
+            style={{
+              left: `${EMBER_POSITIONS[index % EMBER_POSITIONS.length]}%`,
+              top: "62%",
+              animationDelay: `${index * 0.5}s`,
+              animationDuration: `${3 + (index % 3) * 0.5}s`,
+            }}
+          />
+        ))}
 
-      {look.crown && <DarkCrown kind={look.crown} c={c} a={a} />}
+      {look.crown && <Crown kind={look.crown} />}
 
       {tierIndex > 0 && <span key={tierIndex} aria-hidden className="rf-burst" />}
 
