@@ -1,4 +1,7 @@
-"use client";
+import "server-only";
+
+import { connection } from "next/server";
+import { Suspense } from "react";
 
 import IrodoriInteractiveLesson, { type IrodoriLessonContent } from "@/components/IrodoriInteractiveLesson";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
@@ -291,6 +294,22 @@ const content: IrodoriLessonContent = {
   ],
 };
 
-export default function IrodoriPreIntermediateLessonTwelvePage() {
+async function IrodoriPreIntermediateLessonTwelveContent() {
+  await connection();
+
   return <IrodoriInteractiveLesson content={content} />;
+}
+
+export default function IrodoriPreIntermediateLessonTwelvePage() {
+  return (
+    <Suspense
+      fallback={
+        <main className="mx-auto flex min-h-[45vh] max-w-xl items-center justify-center px-5 text-center">
+          <p className="text-sm text-[#A9A398]">Memuat pelajaran...</p>
+        </main>
+      }
+    >
+      <IrodoriPreIntermediateLessonTwelveContent />
+    </Suspense>
+  );
 }
