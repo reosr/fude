@@ -479,6 +479,7 @@ export default function BottomNav() {
                     photoPositionY={profile.photoPositionY}
                     photoZoom={profile.photoZoom}
                     size={58}
+                    showXpRing 
                   />
                 </span>
               </span>
