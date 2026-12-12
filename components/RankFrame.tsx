@@ -1650,6 +1650,7 @@ function LightWingPair({ tips, width, top }: { tips: [number, number][]; width: 
 }
 
 function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }) {
+  const uid = useId().replace(/:/g, "");
   const x = LIGHT_EXTRAS[tierIndex] ?? LIGHT_EXTRAS[LIGHT_EXTRAS.length - 1];
   if (!x.wings && !x.halo && !x.pillar && !x.motes && !x.feathers && !x.sigil && !x.glyphs) return null;
 
