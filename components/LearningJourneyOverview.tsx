@@ -203,13 +203,13 @@ export default function LearningJourneyOverview() {
           <h3 className="fude-journey-title mt-1 text-xl font-bold text-[#EAE6DD]">
             Progres Semua Modul
           </h3>
-          <p className="fude-journey-description mt-1 text-xs leading-relaxed text-[#A3A099]">
+          <p className="fude-journey-description mt-1 text-[13px] leading-relaxed text-[#B5B0A7]">
             Setiap jalur punya catatan sendiri. Menyelesaikan satu modul tidak membuka atau mengubah progres modul lainnya.
           </p>
         </div>
         <Link
           href="/profil"
-          className="fude-journey-profile-link text-xs font-semibold text-[#D9B66D] transition-colors hover:text-[#F0D38A]"
+          className="fude-journey-profile-link text-sm font-semibold text-[#D9B66D] transition-colors hover:text-[#F0D38A]"
         >
           Lihat profil
         </Link>
@@ -235,17 +235,25 @@ export default function LearningJourneyOverview() {
                     <Icon size={19} className={card.tone} />
                   </span>
                   <div className="min-w-0">
-                    <h4 className="fude-home-module-title truncate text-sm font-bold text-[#EAE6DD] group-hover:text-[#D9B66D]">
+                    <h4 className="fude-home-module-title truncate text-[15px] font-bold text-[#EAE6DD] group-hover:text-[#D9B66D]">
                       {card.title}
                     </h4>
-                    <p className="fude-home-module-subtitle mt-0.5 text-[11px] text-[#9B958D]">
+                    <p className="fude-home-module-subtitle mt-0.5 text-xs text-[#B5B0A7]">
                       {card.subtitle}
                     </p>
                   </div>
                 </div>
-                <span className="fude-home-module-percent shrink-0 text-xs font-bold tabular-nums text-[#C5C0B7]">
-                  {pending ? "–" : `${percent}%`}
-                </span>
+                {!pending && card.current === 0 ? (
+                  <span
+                    className={`fude-home-module-start shrink-0 rounded-full border border-current px-3 py-1 text-xs font-bold transition-colors group-hover:bg-white/10 ${card.tone}`}
+                  >
+                    Mulai
+                  </span>
+                ) : (
+                  <span className="fude-home-module-percent shrink-0 text-sm font-bold tabular-nums text-[#C5C0B7]">
+                    {pending ? "–" : `${percent}%`}
+                  </span>
+                )}
               </div>
               <div
                 className="fude-home-module-progress-track mt-4 h-2 overflow-hidden rounded-full bg-[#121110]"
@@ -260,7 +268,7 @@ export default function LearningJourneyOverview() {
                   style={{ width: `${pending ? 0 : percent}%` }}
                 />
               </div>
-              <p className="fude-home-module-detail mt-2 text-[11px] font-semibold text-[#A3A099]">
+              <p className="fude-home-module-detail mt-2 text-xs font-semibold text-[#B5B0A7]">
                 {pending ? (
                   <span
                     className="inline-block h-3 w-28 animate-pulse rounded bg-[#A3A099]/20 align-middle"
