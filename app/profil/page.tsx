@@ -563,32 +563,40 @@ export default function Profil() {
 
           {/* AVATAR */}
           <div className="flex flex-col items-center justify-center">
-            <div className="relative p-1.5 rounded-full border border-[rgb(var(--fp-gold)/0.6)] bg-[rgb(var(--fp-card-deep)/0.8)] shadow-[0_0_35px_rgb(var(--fp-gold)/0.12)]">
-              <div className="p-1 rounded-full border border-[rgb(var(--fp-accent)/0.5)]">
-                <button
-                  type="button"
-                  onClick={openEditor}
-                  aria-label="Ganti foto dan pengaturan profil"
-                  title="Ganti foto profil"
-                  className="group relative block rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--fp-gold))]"
-                >
-                  <ProfilePicture
-                    photoPositionX={profile.photoPositionX}
-                    photoPositionY={profile.photoPositionY}
-                    photoZoom={profile.photoZoom}
-                    photoSrc={photoSrc}
-                    size={132}
-                    className="border border-[rgb(var(--fp-gold)/0.5)] transition group-hover:border-[rgb(var(--fp-gold-bright))]"
-                  />
-                  <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-card-deep))] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-card-deep))] shadow-lg transition group-hover:scale-105 group-hover:bg-[rgb(var(--fp-gold-bright))]">
-                    <Camera size={16} />
-                  </span>
-                </button>
-              </div>
-
-              <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-card-raised))] px-4 py-1 text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
-                PLAYER
-              </div>
+                        <div className="relative">
+              <RankFrame
+                level={levelInfo.level}
+                className="h-[164px] w-[164px]"
+                innerBackground="rgb(var(--fp-card-deep))"
+                overlay={
+                  <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-card-raised))] px-4 py-1 text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
+                    PLAYER
+                  </div>
+                }
+              >
+                <div className="flex h-full w-full items-center justify-center">
+                  {/* tombol foto yang sama persis seperti sekarang */}
+                  <button
+                    type="button"
+                    onClick={openEditor}
+                    aria-label="Ganti foto dan pengaturan profil"
+                    title="Ganti foto profil"
+                    className="group relative block rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--fp-gold))]"
+                  >
+                    <ProfilePicture
+                      photoPositionX={profile.photoPositionX}
+                      photoPositionY={profile.photoPositionY}
+                      photoZoom={profile.photoZoom}
+                      photoSrc={photoSrc}
+                      size={132}
+                      className="border border-[rgb(var(--fp-gold)/0.5)] transition group-hover:border-[rgb(var(--fp-gold-bright))]"
+                    />
+                    <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-card-deep))] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-card-deep))] shadow-lg transition group-hover:scale-105 group-hover:bg-[rgb(var(--fp-gold-bright))]">
+                      <Camera size={16} />
+                    </span>
+                  </button>
+                </div>
+              </RankFrame>
             </div>
 
             {photoSrc && (
