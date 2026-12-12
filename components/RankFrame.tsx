@@ -1607,7 +1607,7 @@ const LIGHT_EXTRAS: LightExtra[] = [
   { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.65, feathers: 4, sigil: { n: 9, k: 4 }, glyphs: 12 }, // 8 Hao
   { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.7, feathers: 5, sigil: { n: 10, k: 3 }, glyphs: 14 }, // 9 Ryujin
   { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.75, feathers: 6, sigil: { n: 12, k: 5 }, glyphs: 16 }, // 10 Mugen
-  
+  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.8, feathers: 6, sigil: { n: 14, k: 5 }, glyphs: 18 }, // 11 Tenjin
 ];
 
 const LIGHT_GLYPHS = "光聖神天輝護祈福浄明陽徳";
