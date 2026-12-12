@@ -3,6 +3,7 @@
 import { isValidElement } from "react";
 import type { ReactElement, ReactNode } from "react";
 import { usePathname } from "next/navigation";
+import { toHiragana } from "wanakana";
 import audioIndexData from "@/data/irodori-vocab-audio-index.json";
 import PracticalAudioButton from "@/components/PracticalAudioButton";
 
@@ -29,6 +30,21 @@ function normalize(value: string): string {
   return value.normalize("NFKC").replace(/\s+/g, "");
 }
 
+function getKanaReading(value: string): string {
+  const source = value.trim();
+  const explicitKana = (source.match(/[ぁ-ゖァ-ヺー]+/g) ?? []).join("");
+  if (explicitKana) return normalize(explicitKana);
+
+  const romanized = source
+    .replace(/ā/gi, "aa")
+    .replace(/ī/gi, "ii")
+    .replace(/ū/gi, "uu")
+    .replace(/ē/gi, "ei")
+    .replace(/ō/gi, "ou");
+  const converted = toHiragana(romanized);
+  return /^[ぁ-ゖー\s]+$/.test(converted) ? normalize(converted) : "";
+}
+
 export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
   const pathname = usePathname();
   const route = pathname.match(
@@ -45,11 +61,8 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
 
   const wordText = normalize(getVisibleJapaneseText(word));
   const readingHead = reading.split(/\s*[·•]\s*/)[0]?.trim() ?? "";
-  const kana = /[ぁ-ゖァ-ヺ]/.test(readingHead)
-    ? normalize(readingHead)
-    : /^[ぁ-ゖァ-ヺー]+$/.test(wordText)
-      ? wordText
-      : "";
+  const kana = getKanaReading(readingHead)
+    || (/^[ぁ-ゖァ-ヺー]+$/.test(wordText) ? wordText : "");
 
   if (!wordText) return null;
 
