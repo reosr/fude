@@ -26,8 +26,8 @@ function getPortraitStyle(profile: ReturnType<typeof getFudeProfile>): CSSProper
   if (!profile.photoDataUrl) return {};
   return {
     backgroundImage: `url("${profile.photoDataUrl}")`,
-    backgroundSize: `${Math.max(100, profile.photoZoom * 100)}% auto`,
-    backgroundPosition: `${profile.photoPositionX}% ${profile.photoPositionY}%`,
+    backgroundSize: `${Math.max(100, (profile.photoZoom ?? 1) * 100)}% auto`,
+    backgroundPosition: `${profile.photoPositionX ?? 50}% ${profile.photoPositionY ?? 50}%`,
     backgroundRepeat: "no-repeat",
   };
 }
