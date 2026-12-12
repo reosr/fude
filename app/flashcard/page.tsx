@@ -154,7 +154,7 @@ function SlidingTabs<T extends string>({
       ref={containerRef}
       className={`relative flex ${
         solid
-          ? "p-1 rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 backdrop-blur-md"
+          ? "p-1 rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/50 backdrop-blur-xl"
           : "flex-wrap gap-2"
       } ${className}`}
     >
@@ -163,7 +163,7 @@ function SlidingTabs<T extends string>({
           aria-hidden="true"
           className={`pointer-events-none absolute transition-[left,top,width,height] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
             solid
-              ? "rounded-xl bg-[var(--fude-primary)] shadow-[0_6px_18px_-6px_var(--fude-primary)]"
+              ? "rounded-full bg-[var(--fude-primary)] shadow-[0_6px_18px_-6px_var(--fude-primary)]"
               : "rounded-full border border-[var(--fude-secondary)]/60 bg-[var(--fude-secondary)]/15"
           }`}
           style={{ left: box.left, top: box.top, width: box.width, height: box.height }}
@@ -179,7 +179,7 @@ function SlidingTabs<T extends string>({
             aria-pressed={active}
             onClick={() => onChange(option.key)}
             className={`relative z-10 whitespace-nowrap text-xs transition-colors duration-300 motion-reduce:transition-none ${
-              solid ? "flex-1 rounded-xl px-3 py-2 font-bold" : "shrink-0 rounded-full border px-3 py-1.5 font-semibold"
+              solid ? "flex-1 rounded-full px-3 py-2.5 font-bold" : "shrink-0 rounded-full border px-3 py-1.5 font-semibold"
             } ${
               solid
                 ? active
@@ -222,6 +222,9 @@ export default function Flashcard() {
   const [swipeDir, setSwipeDir] = useState<"left" | "right">("left"); 
   
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
+  const [dragX, setDragX] = useState(0);
+  const [undoKey, setUndoKey] = useState<string | null>(null);
+  const keyActionsRef = useRef<{ next: () => void; prev: () => void; flip: () => void; memo: () => void } | null>(null);
 
   const TIMER_FRONT = 5;
   const TIMER_BACK = 5;
@@ -300,6 +303,31 @@ useEffect(() => {
   };
 }, [isAdmin]);
 
+
+  // Shortcut keyboard: ← → pindah kartu, Spasi balik kartu, M tandai hafal.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const el = e.target as HTMLElement | null;
+      const tag = el?.tagName;
+      if (el?.isContentEditable || tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      const onButton = tag === "BUTTON" || tag === "A";
+      const a = keyActionsRef.current;
+      if (!a) return;
+      if (e.key === "ArrowRight") a.next();
+      else if (e.key === "ArrowLeft") a.prev();
+      else if (e.key === " " && !onButton) { e.preventDefault(); a.flip(); }
+      else if (e.key.toLowerCase() === "m") a.memo();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  useEffect(() => {
+    if (!undoKey) return;
+    const t = window.setTimeout(() => setUndoKey(null), 4500);
+    return () => window.clearTimeout(t);
+  }, [undoKey]);
 
   useEffect(() => {
     const handleFocus = () => setIsWindowFocused(true);
@@ -492,6 +520,22 @@ useEffect(() => {
 
     setMemorized(newMemorized);
     saveMemorizedVocabKeys(newMemorized);
+    if (!memorized.includes(currentKey)) {
+      setUndoKey(currentKey);
+      setIsFlipped(false); // kartu berikutnya selalu mulai dari depan
+      setTimeLeft(TIMER_FRONT * 20);
+      if (typeof navigator !== "undefined") navigator.vibrate?.(12);
+    } else {
+      setUndoKey(null);
+    }
+  };
+
+  const handleUndo = () => {
+    if (!undoKey) return;
+    const next = memorized.filter((key) => key !== undoKey);
+    setMemorized(next);
+    saveMemorizedVocabKeys(next);
+    setUndoKey(null);
   };
 
   const removeFromMemorized = (vocab: VocabItem) => {
@@ -515,14 +559,30 @@ useEffect(() => {
     }
   }
 
+  const learnedInTrack = sourceDeck.filter((card) => memorized.includes(getMemorizedVocabKey(card))).length;
+  const learnedPct = sourceDeck.length ? (learnedInTrack / sourceDeck.length) * 100 : 0;
+  const fmt = (n: number) => n.toLocaleString("id-ID");
+
+  const flipCard = () => {
+    const nextIsFlipped = !isFlipped;
+    setIsFlipped(nextIsFlipped);
+    setTimeLeft((nextIsFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
+  };
+  keyActionsRef.current = {
+    next: () => { if (!isModalOpen) handleNext(); },
+    prev: () => { if (!isModalOpen) handlePrev(); },
+    flip: () => { if (!isModalOpen) flipCard(); },
+    memo: () => { if (!isModalOpen) toggleMemorized(); },
+  };
+
   return (
     <>
     {mobileBackControl}
     <div className="space-y-2 md:space-y-6 pb-28 md:pb-28 flex flex-col items-center relative overflow-hidden">
-      <div className="w-full flex flex-row justify-between items-center gap-3 relative z-20">
+      <div className="w-full max-w-md flex flex-row justify-between items-end gap-3 relative z-20">
         <div>
-          <h2 className="text-2xl md:text-3xl font-bold text-[#EAE6DD]">Flashcard</h2>
-          <p className="hidden sm:block text-[#A3A099] text-sm mt-1">
+          <h2 className="text-2xl md:text-[28px] font-bold tracking-tight text-[var(--fude-text,#EAE6DD)]">Flashcard</h2>
+          <p className="hidden sm:block text-[var(--fude-text-muted,#A3A099)] text-[13px] mt-0.5 leading-snug">
             {selectedPracticalCategory
               ? `Latihan kosakata: ${selectedPracticalCategory.label}.`
               : "Latihan mengingat kosakata. Klik kartu untuk melihat arti."}
@@ -541,7 +601,7 @@ useEffect(() => {
         {memorized.length > 0 && (
           <button 
             onClick={() => setIsModalOpen(true)}
-            className="flex items-center gap-2 px-3 sm:px-4 py-2 rounded-xl text-xs font-bold transition-colors bg-[#1E1D1B] text-[#A3A099] border border-[#33312E] hover:text-[#EAE6DD] hover:border-[#C93438]"
+            className="flex shrink-0 items-center gap-2 h-10 px-3.5 rounded-full text-xs font-bold backdrop-blur-md transition-all active:scale-95 border border-[var(--fude-border,#33312E)] bg-[var(--fude-surface-raised,#1E1D1B)]/60 text-[var(--fude-text-muted,#A3A099)] hover:text-[var(--fude-text,#EAE6DD)] hover:border-[var(--fude-primary,#C93438)]/60"
           >
             <BookOpen size={16} />
             <span><span className="hidden sm:inline">Daftar Hafalan </span>({memorized.length})</span>
@@ -586,23 +646,34 @@ useEffect(() => {
         }}
       />
 
-      <div className="w-full max-w-md flex justify-between items-center text-xs font-bold text-[#A3A099] mt-1 md:mt-4 relative z-20">
-        <span>ANTRIAN {safeCurrentIndex + 1} DARI {filteredDeck.length} KARTU</span>
-        <span className="text-[#C93438]">{Math.round(((safeCurrentIndex + 1) / filteredDeck.length) * 100)}%</span>
+      <div className="w-full max-w-md mt-1 md:mt-2 relative z-20">
+        <div className="flex items-baseline justify-between text-xs font-medium text-[var(--fude-text-muted,#A3A099)]">
+          <span className="tabular-nums">
+            Kartu <b className="text-sm font-bold text-[var(--fude-text,#EAE6DD)]">{fmt(safeCurrentIndex + 1)}</b> dari {fmt(filteredDeck.length)}
+          </span>
+          <span className="tabular-nums">{fmt(learnedInTrack)} hafal dari {fmt(sourceDeck.length)}</span>
+        </div>
+        <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-[var(--fude-border,#33312E)]/70" role="progressbar" aria-label="Progres hafalan" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(learnedPct)}>
+          <div className="h-full rounded-full bg-emerald-400 transition-[width] duration-500" style={{ width: `${learnedPct}%` }} />
+        </div>
       </div>
-      <p className="w-full max-w-md text-left text-xs font-medium text-[#A3A099] -mt-1 relative z-20">
-        {filteredDeck.length} belum hafal dari {sourceDeck.length} kosakata di jalur ini. Kartu yang sudah ditandai hafal tidak masuk antrean.
-      </p>
 
       <div 
-        className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_460px),460px)] sm:h-[min(420px,52svh)] md:h-[500px] [perspective:1200px] mt-0 md:mt-4"
+        className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_460px),460px)] sm:h-[min(420px,52svh)] md:h-[500px] [perspective:1200px] mt-0 md:mt-4 touch-pan-y select-none"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         onTouchStart={(e) => {
           e.currentTarget.dataset.sx = String(e.touches[0].clientX);
           e.currentTarget.dataset.sy = String(e.touches[0].clientY);
         }}
+        onTouchMove={(e) => {
+          const dx = e.touches[0].clientX - Number(e.currentTarget.dataset.sx);
+          const dy = e.touches[0].clientY - Number(e.currentTarget.dataset.sy);
+          if (Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * 1.5) setDragX(Math.max(-160, Math.min(160, dx)));
+        }}
+        onTouchCancel={() => setDragX(0)}
         onTouchEnd={(e) => {
+          setDragX(0);
           const dx = e.changedTouches[0].clientX - Number(e.currentTarget.dataset.sx);
           const dy = e.changedTouches[0].clientY - Number(e.currentTarget.dataset.sy);
           if (!Number.isFinite(dx) || Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
@@ -638,12 +709,17 @@ useEffect(() => {
             <div 
               key={card.uid}
               className={`absolute inset-0 w-full h-full transition-all duration-400 ease-in-out origin-bottom ${wrapperStyle}`}
-              style={{ zIndex: 10 - i }}
+              style={{
+                zIndex: 10 - i,
+                ...(isTop && dragX !== 0
+                  ? { transform: `translateX(${dragX}px) rotate(${dragX / 18}deg)`, transition: "none" }
+                  : {}),
+              }}
             >
               <div className={`relative w-full h-full transition-transform duration-500 [transform-style:preserve-3d] ${(isTop && isFlipped) ? '[transform:rotateY(180deg)]' : ''}`}>
                 
                 <div 
-                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] fude-akari-photo-card bg-[#1E1D1B] border-2 border-[#33312E] rounded-3xl flex flex-col items-center justify-center shadow-[0_30px_48px_-40px_var(--fude-primary)] overflow-hidden ${isTop ? "cursor-pointer hover:border-[#C93438]/50" : "pointer-events-none"} ${(isTop && isFlipped) ? "pointer-events-none" : ""}`}
+                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] fude-akari-photo-card bg-[#1E1D1B] border border-white/15 rounded-[28px] flex flex-col items-center justify-center shadow-[0_30px_60px_-32px_var(--fude-primary)] overflow-hidden ${isTop ? "cursor-pointer hover:border-[var(--fude-primary,#C93438)]/60" : "pointer-events-none"} ${(isTop && isFlipped) ? "pointer-events-none" : ""}`}
                   onClick={() => {
                     if (isTop) {
                       setIsFlipped(true);
@@ -657,7 +733,7 @@ useEffect(() => {
                     <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(30,29,27,0.75)_0%,rgba(30,29,27,0.45)_45%,transparent_75%)]"></div>
                   </div>
 
-                  <span className="fude-akari-photo-card__label text-[10px] font-bold text-[#A3A099] absolute top-4 md:top-6 bg-[#33312E]/80 px-3 py-1 rounded-full z-10 border border-[#33312E]">TEKAN UNTUK BALIK</span>
+                  <span className="fude-akari-photo-card__label normal-case tracking-normal text-[11px] font-semibold text-[#A3A099] absolute top-4 md:top-6 bg-[#33312E]/60 backdrop-blur-md px-3 py-1 rounded-full z-10 border border-white/10">Ketuk untuk balik</span>
                   <h3 className="relative z-10 w-full px-6">
                     <FitText
                       maxSize={72}
@@ -675,7 +751,7 @@ useEffect(() => {
                 </div>
 
                 <div 
-                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] [transform:rotateY(180deg)] fude-akari-photo-card bg-[#1A1918] border-2 border-[#C93438] rounded-3xl flex flex-col items-center justify-center p-3 sm:p-5 md:p-6 shadow-2xl overflow-hidden ${isTop ? "cursor-pointer" : "pointer-events-none"} ${(isTop && isFlipped) ? "" : "pointer-events-none"}`}
+                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] [transform:rotateY(180deg)] fude-akari-photo-card bg-[#1A1918] border border-[var(--fude-primary,#C93438)]/60 rounded-[28px] flex flex-col items-center justify-center p-3 sm:p-5 md:p-6 shadow-2xl overflow-hidden ${isTop ? "cursor-pointer" : "pointer-events-none"} ${(isTop && isFlipped) ? "" : "pointer-events-none"}`}
                   onClick={(e) => {
                     if (isTop && !(e.target as HTMLElement).closest("[data-no-flip]")) {
                       setIsFlipped(false);
@@ -719,8 +795,8 @@ useEffect(() => {
                           ) : <div className="h-[76px] md:h-[120px]"></div>}
                         </div>
 
-                        <p className="fude-akari-photo-card__label text-[9px] md:text-[10px] font-bold text-[#A3A099] bg-[#33312E]/80 px-2 md:px-3 py-1 rounded-full mt-1 md:mt-2">
-                          TEKAN DI LUAR KANJI UNTUK KEMBALI
+                        <p className="fude-akari-photo-card__label normal-case tracking-normal text-[10px] md:text-[11px] font-semibold text-[#A3A099] bg-[#33312E]/60 backdrop-blur-md px-2 md:px-3 py-1 rounded-full mt-1 md:mt-2">
+                          Ketuk di luar kanji untuk kembali
                         </p>
                       </div>
                     </ScaleToFit>
@@ -732,10 +808,10 @@ useEffect(() => {
           );
         })}
 
-        <div className="absolute -bottom-6 left-0 right-0 px-4 z-30">
-          <div className="h-1.5 bg-[#33312E] rounded-full overflow-hidden w-full">
+        <div className={`absolute -bottom-7 left-0 right-0 px-6 z-30 transition-opacity duration-300 ${isAutoPlay ? "opacity-100" : "opacity-30"}`}>
+          <div className="h-1 bg-white/10 rounded-full overflow-hidden w-full">
             <div 
-              className="h-full bg-[#C93438]"
+              className="h-full rounded-full bg-[var(--fude-primary,#C93438)] transition-[width] duration-100 ease-linear"
               style={{ width: `${progressWidth}%` }}
             />
           </div>
@@ -743,12 +819,18 @@ useEffect(() => {
       </div>
 
       {/* KONTROL */}
-      <div className="flex items-center gap-2 w-full max-w-md mt-9 md:mt-12 relative z-20 shrink-0">
+      <div className="flex items-center gap-1.5 w-full max-w-md mt-11 md:mt-12 relative z-20 shrink-0 p-1.5 rounded-[28px] bg-[var(--fude-surface-raised,#1E1D1B)]/40 backdrop-blur-xl shadow-[0_18px_40px_-24px_rgba(0,0,0,0.6)]">
+        {undoKey && (
+          <div role="status" className="absolute bottom-full left-0 right-0 mb-2 flex h-11 items-center justify-between rounded-2xl border border-emerald-400/30 bg-emerald-500/15 px-4 text-xs font-semibold text-[var(--fude-text,#EAE6DD)] backdrop-blur-xl animate-in fade-in slide-in-from-bottom-2 duration-200">
+            <span className="flex items-center gap-2"><CheckCircle2 size={15} className="text-emerald-400" />Ditandai hafal</span>
+            <button type="button" onClick={handleUndo} className="px-2 py-1 font-bold text-emerald-300 hover:text-emerald-200">Urungkan</button>
+          </div>
+        )}
         <button
           onClick={handlePrev}
           disabled={isAdvancing}
           aria-label="Kartu sebelumnya"
-          className="h-12 w-12 shrink-0 rounded-2xl border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 text-[var(--fude-text)] hover:bg-[var(--fude-surface-raised)] disabled:opacity-40"
+          className="h-12 w-12 shrink-0 rounded-[22px] border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 text-[var(--fude-text)] hover:bg-[var(--fude-surface-raised)] disabled:opacity-40"
         >
           <ArrowLeft size={18} />
         </button>
@@ -757,7 +839,7 @@ useEffect(() => {
           onClick={() => setIsAutoPlay(!isAutoPlay)}
           aria-label={isAutoPlay ? "Jeda otomatis" : "Putar otomatis"}
           aria-pressed={isAutoPlay}
-          className={`h-12 w-12 shrink-0 rounded-2xl border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 ${
+          className={`h-12 w-12 shrink-0 rounded-[22px] border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 ${
             isAutoPlay
               ? "border-[var(--fude-secondary)]/50 bg-[var(--fude-secondary)]/20 text-[var(--fude-secondary-text,var(--fude-secondary))]"
               : "border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 text-[var(--fude-text-muted)] hover:text-[var(--fude-text)]"
@@ -773,7 +855,7 @@ useEffect(() => {
             setTimeLeft((nextIsFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
           }}
           aria-label="Balik kartu"
-          className="h-12 min-w-0 flex-1 rounded-2xl bg-[linear-gradient(135deg,var(--fude-primary),var(--fude-primary-strong))] text-[rgb(var(--fp-on-accent,255_255_255))] flex items-center justify-center gap-2 text-sm font-bold touch-manipulation shadow-[0_10px_24px_-10px_var(--fude-primary)] transition-all duration-200 hover:brightness-110 active:scale-95"
+          className="h-12 min-w-0 flex-1 rounded-[22px] bg-[linear-gradient(135deg,var(--fude-primary),var(--fude-primary-strong))] text-[rgb(var(--fp-on-accent,255_255_255))] flex items-center justify-center gap-2 text-sm font-bold touch-manipulation shadow-[0_10px_24px_-10px_var(--fude-primary)] transition-all duration-200 hover:brightness-110 active:scale-95"
         >
           <RotateCcw size={18} />
           <span>Balik</span>
@@ -783,7 +865,7 @@ useEffect(() => {
           onClick={toggleMemorized}
           aria-label={isMemorized ? "Batalkan hafal" : "Tandai hafal"}
           aria-pressed={isMemorized}
-          className={`h-12 w-12 shrink-0 rounded-2xl border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 ${
+          className={`h-12 w-12 shrink-0 rounded-[22px] border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 ${
             isMemorized
               ? "border-emerald-500/50 bg-emerald-500/20 text-emerald-500"
               : "border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 text-[var(--fude-text-muted)] hover:text-emerald-500"
@@ -796,7 +878,7 @@ useEffect(() => {
           onClick={handleNext}
           disabled={isAdvancing}
           aria-label="Kartu berikutnya"
-          className="h-12 w-12 shrink-0 rounded-2xl border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 text-[var(--fude-text)] hover:bg-[var(--fude-surface-raised)] disabled:opacity-40"
+          className="h-12 w-12 shrink-0 rounded-[22px] border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 text-[var(--fude-text)] hover:bg-[var(--fude-surface-raised)] disabled:opacity-40"
         >
           <ArrowRight size={18} />
         </button>
@@ -804,13 +886,14 @@ useEffect(() => {
 
       {isModalOpen && (
         <div 
-          className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
+          className="fixed inset-0 z-[100] flex items-end md:items-center justify-center md:p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
           onClick={() => setIsModalOpen(false)}
         >
           <div 
-            className="bg-[#1A1918] border border-[#33312E] rounded-2xl w-full max-w-2xl max-h-[85vh] flex flex-col shadow-2xl animate-in zoom-in-95 duration-200"
+            className="bg-[#1A1918] border border-[#33312E] rounded-t-[28px] md:rounded-[28px] w-full max-w-2xl max-h-[85svh] flex flex-col shadow-2xl animate-in slide-in-from-bottom-8 md:slide-in-from-bottom-0 md:zoom-in-95 duration-300 pb-[env(safe-area-inset-bottom)]"
             onClick={(e) => e.stopPropagation()}
           >
+            <div className="mx-auto mt-2.5 h-1 w-10 rounded-full bg-white/20 md:hidden" aria-hidden="true" />
             <div className="flex justify-between items-center p-5 border-b border-[#33312E]">
               <div>
                 <h3 className="text-xl font-bold text-[#EAE6DD]">Daftar Hafalan</h3>
