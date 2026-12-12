@@ -304,19 +304,10 @@ setSelectedStory(story);
                     activeIndex === i ? "bg-[#C93438]/10" : "hover:bg-[#262523]"
                   }`}
                 >
-                  <AudioButton
-                    variant="icon"
-                    playing={isPlaying && activeIndex === i}
-                    ariaLabel={`Putar kalimat ${i + 1}`}
-                    className="mt-0.5 shrink-0"
-                    onClick={() => {
-                      if (isPlaying && activeIndex === i) {
-                        stopAudio();
-                        return;
-                      }
-                      void playAudio(selectedStory.id, i);
-                    }}
-                  />
+                  <button
+                    onClick={() => playAudio(selectedStory.id, i)}
+                    className="shrink-0 w-8 h-8 mt-1 rounded-full bg-[#33312E] flex items-center justify-center text-[#A3A099] group-hover:text-white group-hover:bg-[#C93438] transition-all hidden md:flex"
+                  >
                     <Volume2 size={16} />
                   </button>
 
