@@ -8,7 +8,7 @@ import { getUnlockedVocab, type VocabItem } from "../../lib/vocab";
 import { getProgress } from "../../lib/progress";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
-import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen } from "lucide-react";
+import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen, ChevronRight } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
@@ -596,16 +596,6 @@ useEffect(() => {
             </button>
           )}
         </div>
-        
-        {memorized.length > 0 && (
-          <button 
-            onClick={() => setIsModalOpen(true)}
-            className="flex shrink-0 items-center gap-2 h-10 px-3.5 rounded-full text-xs font-bold backdrop-blur-md transition-all active:scale-95 border border-[var(--fude-border,#33312E)] bg-[var(--fude-surface-raised,#1E1D1B)]/60 text-[var(--fude-text-muted,#A3A099)] hover:text-[var(--fude-text,#EAE6DD)] hover:border-[var(--fude-primary,#C93438)]/60"
-          >
-            <BookOpen size={16} />
-            <span><span className="hidden sm:inline">Daftar Hafalan </span>({memorized.length})</span>
-          </button>
-        )}
       </div>
 
       {!categoryFilter && (
@@ -649,7 +639,20 @@ useEffect(() => {
         <div className="flex items-center justify-between gap-3">
           <div className="min-w-0 text-xs font-medium tabular-nums text-[var(--fude-text-muted,#A3A099)]">
             <p>Kartu <b className="text-sm font-bold text-[var(--fude-text,#EAE6DD)]">{fmt(safeCurrentIndex + 1)}</b> dari {fmt(filteredDeck.length)}</p>
-            <p className="mt-0.5">{fmt(learnedInTrack)} hafal dari {fmt(sourceDeck.length)}</p>
+            {memorized.length > 0 ? (
+              <button
+                type="button"
+                onClick={() => setIsModalOpen(true)}
+                aria-label="Buka daftar hafalan"
+                className="mt-1 -ml-0.5 inline-flex h-8 items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 pl-2.5 pr-2 text-xs font-semibold text-emerald-300 touch-manipulation transition-all active:scale-95 hover:bg-emerald-500/20"
+              >
+                <BookOpen size={14} />
+                <span>{fmt(learnedInTrack)} hafal dari {fmt(sourceDeck.length)}</span>
+                <ChevronRight size={14} className="opacity-70" />
+              </button>
+            ) : (
+              <p className="mt-0.5">0 hafal dari {fmt(sourceDeck.length)}</p>
+            )}
           </div>
           <button
             type="button"
