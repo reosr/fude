@@ -51,28 +51,51 @@ type Tier = {
   /** Sudut (derajat) tiap bintang berkelip di tepi cincin. */
   sparkles: number[];
   /** Mahkota kecil di atas bingkai. */
-  crown: "gold" | "royal" | null;
+  crown: "gold" | "royal" | "dark" | null;
   /** Tebal cincin (px): [ringkas untuk dock, penuh untuk profil]. */
   thickness: [number, number];
 };
 
 const TIERS: Tier[] = [
-  // 0 Minarai: polos, sebagai titik awal
+  // 0 Minarai: sederhana
   { ring: "linear-gradient(135deg,#8b9098,#555a62)", color: "150,155,165", glow: 0, pulse: false, prism: false, spin: null, glint: null, ripples: 0, rays: 0, outerRing: false, orbits: [], rise: 0, sparkles: [], crown: null, thickness: [1.5, 3] },
-  // 1 Kenshi (lv 3): perak berputar, cahaya berdenyut, gelombang, satu orbit
-  { ring: "conic-gradient(#f4f8ff,#7f93ad,#f4f8ff,#7f93ad,#f4f8ff)", color: "170,200,240", glow: 1.1, pulse: true, prism: false, spin: 9, glint: 2.8, ripples: 1, rays: 0, outerRing: false, orbits: [{ count: 1, seconds: 7 }], rise: 0, sparkles: [45, 225], crown: null, thickness: [2.5, 5] },
-  // 2 Bushi (lv 6): perunggu, sinar tipis mulai muncul, dua orbit, bara naik
-  { ring: "conic-gradient(#f6cf9c,#a2622f,#ecb277,#a2622f,#f6cf9c)", color: "240,160,90", glow: 1.3, pulse: true, prism: false, spin: 8, glint: 2.6, ripples: 1, rays: 0.2, outerRing: false, orbits: [{ count: 2, seconds: 6 }], rise: 2, sparkles: [40, 160, 280], crown: null, thickness: [3, 5.5] },
-  // 3 Samurai (lv 10): merah dan emas, sinar, dua gelombang, dua lapis orbit
-  { ring: "conic-gradient(#ff8a8a,#b3202a,#f4c86a,#b3202a,#ff8a8a)", color: "255,80,90", glow: 1.5, pulse: true, prism: false, spin: 7, glint: 2.4, ripples: 2, rays: 0.32, outerRing: false, orbits: [{ count: 3, seconds: 5.5 }, { count: 2, seconds: 9, reverse: true }], rise: 4, sparkles: [30, 150, 270], crown: null, thickness: [3.5, 6] },
-  // 4 Hatamoto (lv 15): ungu dan emas, sinar lebih tegas, bara naik
-  { ring: "conic-gradient(#7c5cff,#d9b3ff,#f4c86a,#7c5cff)", color: "170,130,255", glow: 1.7, pulse: true, prism: false, spin: 6, glint: 2.2, ripples: 2, rays: 0.42, outerRing: false, orbits: [{ count: 3, seconds: 5 }, { count: 2, seconds: 9, reverse: true }], rise: 5, sparkles: [60, 180, 300], crown: null, thickness: [3.5, 6] },
-  // 5 Daimyo (lv 21): zamrud dan emas, cincin kedua, banyak bara
-  { ring: "conic-gradient(#10b981,#b9f5dc,#f4c86a,#10b981)", color: "70,230,170", glow: 1.9, pulse: true, prism: false, spin: 5, glint: 2.2, ripples: 2, rays: 0.5, outerRing: true, orbits: [{ count: 4, seconds: 4.5 }, { count: 3, seconds: 8, reverse: true }], rise: 7, sparkles: [45, 135, 225, 315], crown: null, thickness: [4, 6.5] },
-  // 6 Shogun (lv 28): emas logam, sinar ganda, mahkota emas
-  { ring: "conic-gradient(#fff3b0,#f4b73a,#a8710f,#ffe08a,#fff3b0)", color: "255,205,90", glow: 2.1, pulse: true, prism: false, spin: 4.2, glint: 2.2, ripples: 2, rays: 0.65, raysDouble: true, outerRing: true, orbits: [{ count: 4, seconds: 4.2 }, { count: 4, seconds: 7.5, reverse: true }], rise: 9, sparkles: [20, 92, 164, 236, 308], crown: "gold", thickness: [4, 7] },
-  // 7 Tenkaichi (lv 36): putih-emas dan ruby, lingkaran sihir, warna berganti pelan, mahkota berpermata
-  { ring: "conic-gradient(#ffffff,#ffe28a,#f4b73a,#ff4d5a,#ffe28a,#ffffff)", color: "255,232,160", glow: 2.8, pulse: true, prism: true, spin: 3.5, glint: 1.8, ripples: 2, rays: 0.8, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 6, seconds: 3.8 }, { count: 5, seconds: 6.5, reverse: true }], rise: 12, sparkles: [15, 60, 105, 150, 195, 240, 285, 330], crown: "royal", thickness: [4, 7.5] },
+  // 1 Kenshi: baja perak, kilau lewat
+  { ring: "linear-gradient(135deg,#eef4fc,#7f93ad 50%,#eef4fc)", color: "170,200,240", glow: 0.6, pulse: false, prism: false, spin: null, glint: 4, ripples: 0, rays: 0, outerRing: false, orbits: [], rise: 0, sparkles: [], crown: null, thickness: [2, 4] },
+  // 2 Bushi: perunggu, kilau, satu bara mengorbit
+  { ring: "linear-gradient(135deg,#f6cf9c,#a2622f 50%,#ecb277)", color: "240,160,90", glow: 0.8, pulse: false, prism: false, spin: null, glint: 3.4, ripples: 0, rays: 0, outerRing: false, orbits: [{ count: 1, seconds: 7 }], rise: 0, sparkles: [], crown: null, thickness: [2, 4] },
+  // 3 Samurai: merah tua dan emas, aura berdenyut, gelombang
+  { ring: "linear-gradient(135deg,#ff8a8a,#b3202a 50%,#f4c86a)", color: "255,80,90", glow: 1, pulse: true, prism: false, spin: null, glint: 3, ripples: 1, rays: 0, outerRing: false, orbits: [{ count: 2, seconds: 6 }], rise: 0, sparkles: [], crown: null, thickness: [2.5, 5] },
+  // 4 Hatamoto: ungu dan emas, cincin berputar, orbit
+  { ring: "conic-gradient(#7c5cff,#d9b3ff,#f4c86a,#7c5cff)", color: "170,130,255", glow: 1.2, pulse: true, prism: false, spin: 8, glint: 3, ripples: 1, rays: 0, outerRing: false, orbits: [{ count: 2, seconds: 5.5 }], rise: 0, sparkles: [60, 240], crown: null, thickness: [3, 5] },
+  // 5 Daimyo: zamrud dan emas, sinar lembut, dua orbit, bara naik
+  { ring: "conic-gradient(#10b981,#b9f5dc,#f4c86a,#10b981)", color: "70,230,170", glow: 1.3, pulse: true, prism: false, spin: 6, glint: 2.8, ripples: 1, rays: 0.28, outerRing: false, orbits: [{ count: 3, seconds: 5 }, { count: 2, seconds: 9, reverse: true }], rise: 3, sparkles: [45, 225], crown: null, thickness: [3, 6] },
+  // 6 Shogun: emas logam, sinar penuh, cincin kedua, mahkota
+  { ring: "conic-gradient(#fff3b0,#f4b73a,#a8710f,#ffe08a,#fff3b0)", color: "255,205,90", glow: 1.6, pulse: true, prism: false, spin: 4.5, glint: 2.4, ripples: 2, rays: 0.5, outerRing: true, orbits: [{ count: 3, seconds: 4.5 }, { count: 3, seconds: 8, reverse: true }], rise: 5, sparkles: [30, 150, 270], crown: "gold", thickness: [3.5, 6] },
+  // 7 Tenkaichi: putih-emas kerajaan + ruby, sinar ganda, lingkaran sihir, mahkota berpermata
+  { ring: "conic-gradient(#ffffff,#ffe28a,#f4b73a,#ff4d5a,#ffe28a,#ffffff)", color: "255,232,160", glow: 2.4, pulse: true, prism: false, spin: 3.5, glint: 1.8, ripples: 2, rays: 0.7, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 5, seconds: 4 }, { count: 4, seconds: 7, reverse: true }], rise: 9, sparkles: [20, 80, 140, 200, 260, 320], crown: "royal", thickness: [3.5, 7] },
+];
+
+
+// ---------------------------------------------------------------------------
+// SISI GELAP: urutan sama dengan TIERS. Ring hitam pekat dengan tepi menyala.
+// ---------------------------------------------------------------------------
+const DARK_TIERS: Tier[] = [
+  // 0 Minarai: arang polos
+  { ring: "linear-gradient(135deg,#3b3b45,#101014)", color: "110,100,135", glow: 0, pulse: false, prism: false, spin: null, glint: null, ripples: 0, rays: 0, outerRing: false, orbits: [], rise: 0, sparkles: [], crown: null, thickness: [1.5, 3] },
+  // 1 Kenshi (lv 3): baja gelap berurat ungu
+  { ring: "conic-gradient(#1c1c26,#7a63b0,#1c1c26,#7a63b0,#1c1c26)", color: "130,100,190", glow: 1.1, pulse: true, prism: false, spin: 9, glint: 2.8, ripples: 1, rays: 0, outerRing: false, orbits: [{ count: 1, seconds: 7 }], rise: 0, sparkles: [45, 225], crown: null, thickness: [2.5, 5] },
+  // 2 Bushi (lv 6): hitam dan merah darah
+  { ring: "conic-gradient(#2a0a0e,#b3202a,#2a0a0e,#b3202a,#2a0a0e)", color: "200,40,55", glow: 1.3, pulse: true, prism: false, spin: 8, glint: 2.6, ripples: 1, rays: 0.2, outerRing: false, orbits: [{ count: 2, seconds: 6 }], rise: 2, sparkles: [40, 160, 280], crown: null, thickness: [3, 5.5] },
+  // 3 Samurai (lv 10): merah api
+  { ring: "conic-gradient(#12060a,#ff2d46,#ff9a5a,#12060a)", color: "255,45,70", glow: 1.5, pulse: true, prism: false, spin: 7, glint: 2.4, ripples: 2, rays: 0.32, outerRing: false, orbits: [{ count: 3, seconds: 5.5 }, { count: 2, seconds: 9, reverse: true }], rise: 4, sparkles: [30, 150, 270], crown: null, thickness: [3.5, 6] },
+  // 4 Hatamoto (lv 15): ungu gelap dan magenta
+  { ring: "conic-gradient(#12051f,#8a2be2,#ff3d9a,#12051f)", color: "175,60,230", glow: 1.7, pulse: true, prism: false, spin: 6, glint: 2.2, ripples: 2, rays: 0.42, outerRing: false, orbits: [{ count: 3, seconds: 5 }, { count: 2, seconds: 9, reverse: true }], rise: 5, sparkles: [60, 180, 300], crown: null, thickness: [3.5, 6] },
+  // 5 Daimyo (lv 21): api neraka
+  { ring: "conic-gradient(#1a0600,#ff5a1a,#ffb347,#1a0600)", color: "255,110,35", glow: 1.9, pulse: true, prism: false, spin: 5, glint: 2.2, ripples: 2, rays: 0.5, outerRing: true, orbits: [{ count: 4, seconds: 4.5 }, { count: 3, seconds: 8, reverse: true }], rise: 7, sparkles: [45, 135, 225, 315], crown: null, thickness: [4, 6.5] },
+  // 6 Shogun (lv 28): hitam, merah, emas; mahkota hitam berduri
+  { ring: "conic-gradient(#0a0a0a,#d11a2a,#ffb703,#0a0a0a,#d11a2a)", color: "255,70,50", glow: 2.1, pulse: true, prism: false, spin: 4.2, glint: 2.2, ripples: 2, rays: 0.65, raysDouble: true, outerRing: true, orbits: [{ count: 4, seconds: 4.2 }, { count: 4, seconds: 7.5, reverse: true }], rise: 9, sparkles: [20, 92, 164, 236, 308], crown: "dark", thickness: [4, 7] },
+  // 7 Tenkaichi (lv 36): ungu void dan merah, lingkaran terlarang
+  { ring: "conic-gradient(#000000,#7a00ff,#ff0055,#000000,#7a00ff,#ff0055)", color: "200,60,255", glow: 2.8, pulse: true, prism: false, spin: 3.5, glint: 1.8, ripples: 2, rays: 0.8, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 6, seconds: 3.8 }, { count: 5, seconds: 6.5, reverse: true }], rise: 12, sparkles: [15, 60, 105, 150, 195, 240, 285, 330], crown: "dark", thickness: [4, 7.5] },
 ];
 
 /** Indeks tingkat tampilan (0 = paling sederhana) untuk sebuah level. */
@@ -110,6 +133,18 @@ const AURAS: (Aura | null)[] = [
   { colors: ["50,230,160", "180,255,220", "255,215,110"], strength: 1, wisps: 7, flicker: false, swirl: 8 }, // Daimyo: zamrud
   { colors: ["255,205,80", "255,240,170", "255,150,40"], strength: 1.1, wisps: 9, flicker: true, swirl: 7 }, // Shogun: cahaya emas
   { colors: ["255,236,170", "255,255,255", "255,90,100"], strength: 1.2, wisps: 10, flicker: true, swirl: 6 }, // Tenkaichi: putih-emas dan ruby
+];
+
+// Aura sisi gelap, sejajar dengan DARK_TIERS.
+const DARK_AURAS: (Aura | null)[] = [
+  null, // Minarai
+  { colors: ["110,80,170", "170,140,230", "50,30,90"], strength: 0.55, wisps: 0, flicker: false, swirl: 14 }, // Kenshi: kabut ungu
+  { colors: ["190,30,45", "255,90,70", "80,5,15"], strength: 0.7, wisps: 2, flicker: false, swirl: 12 }, // Bushi: pendar darah
+  { colors: ["255,30,60", "255,120,70", "120,0,20"], strength: 0.85, wisps: 5, flicker: true, swirl: 9 }, // Samurai: api merah
+  { colors: ["150,40,220", "255,60,150", "50,0,90"], strength: 0.9, wisps: 6, flicker: true, swirl: 9 }, // Hatamoto: energi ungu gelap
+  { colors: ["255,100,30", "255,190,80", "130,30,0"], strength: 1, wisps: 7, flicker: true, swirl: 8 }, // Daimyo: api neraka
+  { colors: ["255,50,40", "255,170,40", "90,0,10"], strength: 1.1, wisps: 9, flicker: true, swirl: 7 }, // Shogun: bara kerajaan
+  { colors: ["200,50,255", "255,40,110", "20,0,40"], strength: 1.2, wisps: 10, flicker: true, swirl: 6 }, // Tenkaichi: void
 ];
 
 // Posisi awal lidah energi: [x %, bawah %] terhadap bingkai. Sebagian keluar dari sisi, sebagian dari atas.
@@ -292,8 +327,13 @@ const RANK_FRAME_CSS = `
 }
 `;
 
-function Crown({ kind }: { kind: "gold" | "royal" }) {
-  const fill = kind === "gold" ? "url(#rf-crown-gold)" : "url(#rf-crown-royal)";
+function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
+  const fill =
+    kind === "gold"
+      ? "url(#rf-crown-gold)"
+      : kind === "dark"
+        ? "url(#rf-crown-dark)"
+        : "url(#rf-crown-royal)";
 
   return (
     <svg
@@ -314,11 +354,26 @@ function Crown({ kind }: { kind: "gold" | "royal" }) {
           <stop offset="75%" stopColor="#f4b73a" />
           <stop offset="100%" stopColor="#c98a14" />
         </linearGradient>
+        <linearGradient id="rf-crown-dark" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#3a3a46" />
+          <stop offset="100%" stopColor="#08080b" />
+        </linearGradient>
       </defs>
-      <path d="M2 12.5 L3 3 L8 8 L12 1 L16 8 L21 3 L22 12.5 Z" fill={fill} stroke="rgba(0,0,0,0.35)" strokeWidth="0.5" strokeLinejoin="round" />
-      <circle cx="3" cy="3" r="1.2" fill="#fff" />
-      <circle cx="12" cy="1.2" r="1.3" fill="#fff" />
-      <circle cx="21" cy="3" r="1.2" fill="#fff" />
+      {kind === "dark" ? (
+        <>
+          <path d="M2 12.5 L2 2 L7 8 L12 0.4 L17 8 L22 2 L22 12.5 Z" fill={fill} stroke="rgba(255,70,90,0.85)" strokeWidth="0.6" strokeLinejoin="round" />
+          <circle cx="12" cy="7.6" r="1.7" fill="#ff2d46" stroke="#ffd0d6" strokeWidth="0.35" />
+          <circle cx="2" cy="2" r="0.9" fill="#ff2d46" />
+          <circle cx="22" cy="2" r="0.9" fill="#ff2d46" />
+        </>
+      ) : (
+        <>
+          <path d="M2 12.5 L3 3 L8 8 L12 1 L16 8 L21 3 L22 12.5 Z" fill={fill} stroke="rgba(0,0,0,0.35)" strokeWidth="0.5" strokeLinejoin="round" />
+          <circle cx="3" cy="3" r="1.2" fill="#fff" />
+          <circle cx="12" cy="1.2" r="1.3" fill="#fff" />
+          <circle cx="21" cy="3" r="1.2" fill="#fff" />
+        </>
+      )}
       {kind === "royal" && (
         <circle cx="12" cy="7.4" r="1.6" fill="#e63946" stroke="#fff" strokeWidth="0.35" />
       )}
@@ -342,7 +397,48 @@ type PreviewWindow = Window & {
   fudeRankPreview?: (level?: number | null) => void;
   __fudeRankStyle?: RankFrameVariant | null;
   fudeRankStyle?: (style?: RankFrameVariant | null) => void;
+  fudeRankSide?: (side?: RankSide | null) => void;
 };
+
+// ---------------------------------------------------------------------------
+// Pilihan sisi (cahaya / gelap), disimpan di browser dan dibagi ke semua bingkai.
+// ---------------------------------------------------------------------------
+export type RankSide = "light" | "dark";
+
+const SIDE_KEY = "fude-rank-side";
+const SIDE_EVENT = "fude-rank-side-change";
+
+function readSide(): RankSide {
+  try {
+    return window.localStorage.getItem(SIDE_KEY) === "dark" ? "dark" : "light";
+  } catch {
+    return "light";
+  }
+}
+
+export function setRankSide(side: RankSide) {
+  try {
+    window.localStorage.setItem(SIDE_KEY, side);
+  } catch {
+    // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
+  }
+  window.dispatchEvent(new Event(SIDE_EVENT));
+}
+
+function subscribeSide(onChange: () => void) {
+  window.addEventListener(SIDE_EVENT, onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener(SIDE_EVENT, onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
+
+const getServerSide = (): RankSide => "light";
+
+export function useRankSide(): RankSide {
+  return useSyncExternalStore(subscribeSide, readSide, getServerSide);
+}
 
 function subscribePreview(onChange: () => void) {
   window.addEventListener(PREVIEW_EVENT, onChange);
@@ -356,7 +452,12 @@ const getServerStyle = (): RankFrameVariant | null => null;
 
 function registerPreviewHelper() {
   const target = window as PreviewWindow;
-  if (target.fudeRankStyle) return;
+  if (target.fudeRankSide) return;
+
+  target.fudeRankSide = (side) => {
+    setRankSide(side === "dark" ? "dark" : "light");
+    console.info(side === "dark" ? "Sisi gelap aktif." : "Sisi cahaya aktif.");
+  };
 
   target.fudeRankStyle = (style) => {
     target.__fudeRankStyle = style === "ring" || style === "aura" ? style : null;
@@ -385,7 +486,7 @@ function registerPreviewHelper() {
   console.info(
     "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36). " +
       "fudeRankPreview() untuk reset. Ganti gaya: fudeRankStyle('aura') atau fudeRankStyle('ring'), " +
-      "fudeRankStyle() untuk reset. Hanya mengubah tampilan, bukan data."
+      "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark') atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
   );
 }
 
@@ -398,6 +499,8 @@ type RankFrameProps = {
   compact?: boolean;
   /** "ring" = cincin dengan orbit dan kilau, "aura" = energi berpendar. Bawaan: DEFAULT_VARIANT. */
   variant?: RankFrameVariant;
+  /** Paksa sisi tertentu. Bawaan: pilihan pemain (useRankSide). */
+  side?: RankSide;
   /** Warna latar di dalam bingkai agar putaran cincin tidak tembus ke avatar. */
   innerBackground?: string;
   /** Elemen di atas bingkai yang tidak ikut terpotong (mis. chip level). */
@@ -413,6 +516,7 @@ export default function RankFrame({
   className = "",
   compact = false,
   variant,
+  side,
   innerBackground = "var(--fude-surface-nav, #151719)",
   overlay,
   children,
@@ -423,13 +527,17 @@ export default function RankFrame({
     if (IS_DEV) registerPreviewHelper();
   }, []);
 
+  const storedSide = useRankSide();
+  const dark = (side ?? storedSide) === "dark";
+
   const tierIndex = getRankTier(IS_DEV && preview !== null ? preview : level);
-  const tier = TIERS[tierIndex];
+  const tier = (dark ? DARK_TIERS : TIERS)[tierIndex];
 
   const styleOverride = useSyncExternalStore(subscribePreview, getStyleOverride, getServerStyle);
+  // Sisi gelap otomatis memakai tampilan aura, kecuali ada pilihan lain.
   const activeVariant: RankFrameVariant =
-    IS_DEV && styleOverride ? styleOverride : variant ?? DEFAULT_VARIANT;
-  const aura = AURAS[tierIndex] ?? null;
+    IS_DEV && styleOverride ? styleOverride : variant ?? (dark ? "aura" : DEFAULT_VARIANT);
+  const aura = (dark ? DARK_AURAS : AURAS)[tierIndex] ?? null;
   const isAura = activeVariant === "aura" && aura !== null;
 
   const baseThickness = compact ? tier.thickness[0] : tier.thickness[1];
@@ -467,6 +575,18 @@ export default function RankFrame({
         aria-hidden
         className={"pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}
       >
+        {dark && tierIndex > 0 && (
+          <span
+            className="absolute rounded-full"
+            style={{
+              inset: compact ? "-26%" : "-32%",
+              background:
+                "radial-gradient(circle closest-side, rgba(0,0,0,0.8) 42%, rgba(0,0,0,0) 100%)",
+              filter: `blur(${compact ? 4 : 9}px)`,
+            }}
+          />
+        )}
+
         {isAura && aura && <AuraLayers aura={aura} compact={compact} />}
 
         {tier.rays > 0 && (
@@ -487,7 +607,9 @@ export default function RankFrame({
             className="rf-a-spin rf-a-rev absolute rounded-full"
             style={{
               inset: `${-rayInset * 100}%`,
-              background: "repeating-conic-gradient(from 6deg, rgba(255,255,255,0.6) 0deg 1.5deg, transparent 1.5deg 9deg)",
+              background: dark
+                ? "repeating-conic-gradient(from 6deg, rgba(255,120,140,0.5) 0deg 1.5deg, transparent 1.5deg 9deg)"
+                : "repeating-conic-gradient(from 6deg, rgba(255,255,255,0.6) 0deg 1.5deg, transparent 1.5deg 9deg)",
               WebkitMaskImage: rayMask,
               maskImage: rayMask,
               animationDuration: "52s",
@@ -509,7 +631,7 @@ export default function RankFrame({
               className="rf-a-spin rf-a-rev absolute rounded-full"
               style={{
                 inset: compact ? "-8%" : "-13%",
-                border: `${compact ? 1 : 1.5}px dotted rgba(255,255,255,0.7)`,
+                border: `${compact ? 1 : 1.5}px dotted ${dark ? "rgba(255,140,160,0.7)" : "rgba(255,255,255,0.7)"}`,
                 animationDuration: "30s",
               }}
             />
@@ -609,6 +731,7 @@ export default function RankFrame({
               left: `${50 + 50 * Math.cos(radians)}%`,
               top: `${50 - 50 * Math.sin(radians)}%`,
               animationDelay: `${index * 0.6}s`,
+              ...(dark ? { background: "#ffc2cb" } : {}),
             }}
           />
         );
@@ -643,10 +766,13 @@ export default function RankFrame({
 /** Untuk bagian halaman lain yang ikut berganti sesuai rank (ikut pratinjau saat development). */
 export function useRankStyle(level: number) {
   const preview = useSyncExternalStore(subscribePreview, getPreview, getServerPreview);
+  const side = useRankSide();
   const tierIndex = getRankTier(IS_DEV && preview !== null ? preview : level);
+  const tiers = side === "dark" ? DARK_TIERS : TIERS;
   return {
     tierIndex,
-    color: TIERS[tierIndex].color,
+    side,
+    color: tiers[tierIndex].color,
     name: RANKS[tierIndex]?.name ?? "",
     kanji: RANKS[tierIndex]?.kanji ?? "",
   };
