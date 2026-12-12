@@ -13,6 +13,8 @@ import { useMemo, type CSSProperties } from "react";
  * - Berkedip seperti api; kecepatan, fase, dan arah tiap orb berbeda.
  *
  * kind "dark"  : campuran api roh bercahaya dan bola hampa hitam bertepi menyala.
+ *                 Api roh bergerak acak dan melintasi foto (kesan 3D); bola hampa hitam hanya
+ *                 mengorbit melingkar di luar foto dan tidak pernah melintasinya.
  * kind "light" : mutiara dan titik cahaya putih-emas.
  *
  * Taruh komponen ini DI ANTARA lapisan cincin dan kotak avatar (sebelum <div> avatar) supaya orb
@@ -54,6 +56,12 @@ const ORB_CSS = `
   55% { opacity: 1; scale: 1.14; }
   80% { opacity: 0.88; scale: 0.94; }
 }
+@keyframes rf-o-calm {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.05); }
+  50% { transform: scale(0.985); }
+  75% { transform: scale(1.07); }
+}
 @keyframes rf-o-hue { to { filter: hue-rotate(360deg); } }
 .rf-o {
   position: absolute; inset: 0; pointer-events: none;
@@ -71,6 +79,8 @@ const ORB_CSS = `
 .rf-o-x { animation-name: rf-o-x; }
 .rf-o-x-rev { animation-direction: alternate-reverse; }
 .rf-o-y { animation-name: rf-o-y; }
+.rf-o-r-calm { animation-name: rf-o-calm; }
+.rf-o-flat { animation: none !important; z-index: 0; }
 .rf-o-flick { animation: rf-o-flick 1.3s ease-in-out infinite; }
 .rf-o-hue { animation: rf-o-hue 6s linear infinite; }
 .rf-still .rf-o, .rf-still .rf-o * { animation-play-state: paused !important; }
@@ -110,6 +120,8 @@ type OrbSpec = {
   flame: boolean;
   /** Pakai warna aksen, bukan warna utama. */
   accent: boolean;
+  /** true = mengorbit melingkar di luar foto (tidak pernah melintasi foto). */
+  ring?: boolean;
 };
 
 type SpiritOrbsProps = {
@@ -144,7 +156,7 @@ export default function SpiritOrbs({
     // Bila tidak boleh melintas di foto, semua lintasan dibuat melebihi tepi foto.
     const outside = (value: number) => (ORBS_CROSS_PHOTO ? value : Math.max(value, 54));
 
-    return Array.from({ length: count }, (_, i) => {
+    const specs: OrbSpec[] = Array.from({ length: count }, (_, i) => {
       const shape = i % 4;
       const half = (2.2 + rand() * 2.2) * speed;
       const side = rand() > 0.5 ? 1 : -1;
@@ -166,6 +178,28 @@ export default function SpiritOrbs({
         radialPhase: rand() * 10,
         flame: i % 2 === 0,
         accent: i % 3 === 1,
+      };
+    });
+
+    // Bola hitam (bukan api): mengorbit melingkar di luar foto, berjarak sama, searah, satu
+    // kecepatan (jadi jaraknya tidak berubah dan tidak menggerombol). Orb api tidak diubah.
+    const blackTotal = specs.filter((orb) => !orb.flame).length;
+    let blackIndex = 0;
+    return specs.map((orb) => {
+      if (orb.flame) return orb;
+      const k = blackIndex++;
+      const half = 4.8 * speed;
+      const radius = 62 + (k % 2) * 6;
+      return {
+        ...orb,
+        cx: 0,
+        rx: radius,
+        ry: radius,
+        dx: half,
+        dy: half,
+        reverse: false,
+        phase: (k / blackTotal) * half * 2,
+        ring: true,
       };
     });
   }, [count, tierIndex, kind]);
@@ -213,11 +247,11 @@ export default function SpiritOrbs({
             <span
               key={`${i}-${t}`}
               aria-hidden
-              className="rf-o"
+              className={"rf-o " + (orb.ring ? "rf-o-flat" : "")}
               style={{ animationDuration: `${(orb.dy * 2).toFixed(2)}s`, animationDelay: `${delayY.toFixed(2)}s` }}
             >
               <span
-                className="rf-o-r"
+                className={"rf-o-r " + (orb.ring ? "rf-o-r-calm" : "")}
                 style={{
                   left: `${orb.cx}%`,
                   right: `${-orb.cx}%`,
