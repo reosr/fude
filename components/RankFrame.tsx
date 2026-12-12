@@ -369,6 +369,27 @@ const RANK_FRAME_CSS = `
   .rf-ripple, .rf-burst, .rf-rise, .rf-wisp, .rf-void, .rf-ember { display: none; }
   .rf-spark { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
 }
+  /* ---- Tema terang (Akari): efek sisi Light dibuat lebih pekat agar terbaca di latar krem ---- */
+:root[data-fude-theme="akari"] {
+  --rf-l-dim: 0.66;   /* makin kecil = makin gelap */
+  --rf-l-sat: 1.7;    /* makin besar = makin pekat warnanya */
+}
+@keyframes rf-hue-light {
+  from { filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat)) hue-rotate(0deg); }
+  to   { filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat)) hue-rotate(360deg); }
+}
+:root[data-fude-theme="akari"] .rf-fx {
+  filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat));
+}
+:root[data-fude-theme="akari"] .rf-fx.rf-a-hue { animation-name: rf-hue-light; }
+:root[data-fude-theme="akari"] .rf-ring {
+  box-shadow: 0 0 0 1px rgba(92,62,22,0.45), 0 1px 4px rgba(92,62,22,0.25);
+}
+:root[data-fude-theme="akari"] .rf-spark { background: #e0a21f; }
+:root[data-fude-theme="akari"] .rf-rise,
+:root[data-fude-theme="akari"] .rf-burst {
+  filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat));
+}
 `;
 
 function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
