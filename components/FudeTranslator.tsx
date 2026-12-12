@@ -336,6 +336,8 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
   const [copied, setCopied] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [speechError, setSpeechError] = useState("");
+  // Tombol audio mana yang sedang dipakai ("main" = hasil utama, "entry-N" = entri kamus).
+  const [activeSpeechKey, setActiveSpeechKey] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const speechChunksRef = useRef<string[]>([]);
   const speechIndexRef = useRef(0);
@@ -577,17 +579,20 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
     }
   };
 
-  const handleSpeak = () => {
-    if (!result.trim()) return;
+  const handleSpeak = (text: string, key: string) => {
+    if (!text.trim()) return;
 
     if (isSpeaking || audioRef.current) {
+      const isSameButton = activeSpeechKey === key;
       stopSpeaking();
-      return;
+      // Tombol yang sama = berhenti. Tombol lain = hentikan yang lama, putar yang baru.
+      if (isSameButton) return;
     }
 
+    setActiveSpeechKey(key);
     setSpeechError("");
-    const language: "ja" | "id" = hasJapanese(result) ? "ja" : "id";
-    const chunks = splitSpeechText(result);
+    const language: "ja" | "id" = hasJapanese(text) ? "ja" : "id";
+    const chunks = splitSpeechText(text);
     if (chunks.length === 0) return;
 
     speechChunksRef.current = chunks;
@@ -724,6 +729,7 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
     };
   }, []);
 
+  const mainPlaying = isSpeaking && activeSpeechKey === "main";
   const trimmedInput = input.trim();
   const isErrorResult = result === TRANSLATION_ERROR;
   const fromLabel = !trimmedInput ? "Indonesia" : isJapaneseInput ? "日本語" : "Indonesia";
@@ -872,12 +878,12 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
               <div className="flex items-center gap-0.5">
                 <button
                   type="button"
-                  onClick={handleSpeak}
-                  aria-label={isSpeaking ? "Hentikan suara" : "Dengarkan hasil"}
-                  title={isSpeaking ? "Hentikan" : "Dengar"}
-                  className={iconButton + (isSpeaking ? " text-[var(--fude-primary-text)]" : "")}
+                  onClick={() => handleSpeak(result, "main")}
+                  aria-label={mainPlaying ? "Hentikan suara" : "Dengarkan hasil"}
+                  title={mainPlaying ? "Hentikan" : "Dengar"}
+                  className={iconButton + (mainPlaying ? " text-[var(--fude-primary-text)]" : "")}
                 >
-                  {isSpeaking ? <Square size={14} fill="currentColor" /> : <Volume2 size={17} />}
+                  {mainPlaying ? <Square size={14} fill="currentColor" /> : <Volume2 size={17} />}
                 </button>
                 <button
                   type="button"
@@ -907,20 +913,39 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
             {dictionaryMatches.length > 0 && (
               <div className="mt-4 space-y-2 border-t border-[var(--fude-border)] pt-3">
                 <p className="text-[11px] font-bold text-[var(--fude-text-muted)]">Entri kamus Fude</p>
-                {dictionaryMatches.map((entry, index) => (
-                  <div
-                    key={entry.word + "-" + entry.reading + "-" + index}
-                    className="rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] p-3"
-                  >
-                    <p className="text-base font-semibold text-[var(--fude-text)]">{entry.word}</p>
-                    <p className="mt-0.5 text-xs text-[var(--fude-primary-text)]">
-                      {entry.reading} · {entry.romaji}
-                    </p>
-                    <p className="mt-1 text-sm leading-relaxed text-[var(--fude-text-muted)]">
-                      {entry.meaning}
-                    </p>
-                  </div>
-                ))}
+                {dictionaryMatches.map((entry, index) => {
+                  const entryKey = "entry-" + index;
+                  const entryPlaying = isSpeaking && activeSpeechKey === entryKey;
+                  return (
+                    <div
+                      key={entry.word + "-" + entry.reading + "-" + index}
+                      className="flex items-start justify-between gap-2 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] p-3"
+                    >
+                      <div className="min-w-0">
+                        <p className="text-base font-semibold text-[var(--fude-text)]">{entry.word}</p>
+                        <p className="mt-0.5 text-xs text-[var(--fude-primary-text)]">
+                          {entry.reading} · {entry.romaji}
+                        </p>
+                        <p className="mt-1 text-sm leading-relaxed text-[var(--fude-text-muted)]">
+                          {entry.meaning}
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => handleSpeak(entry.reading || entry.word, entryKey)}
+                        aria-label={entryPlaying ? "Hentikan suara " + entry.word : "Dengarkan " + entry.word}
+                        title={entryPlaying ? "Hentikan" : "Dengar"}
+                        className={
+                          iconButton +
+                          " -mr-1 -mt-1 shrink-0" +
+                          (entryPlaying ? " text-[var(--fude-primary-text)]" : "")
+                        }
+                      >
+                        {entryPlaying ? <Square size={14} fill="currentColor" /> : <Volume2 size={17} />}
+                      </button>
+                    </div>
+                  );
+                })}
               </div>
             )}
 
