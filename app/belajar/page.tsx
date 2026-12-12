@@ -474,15 +474,15 @@ const playAudio = () => {
       }
     };
     window.speechSynthesis.speak(utterance);
-  };
+    };
 
-  audio.addEventListener("playing", () => setIsPlayingKana(true));
-  audio.addEventListener("ended", () => setIsPlayingKana(false));
-  audio.addEventListener("error", speakFallback, { once: true });
-  audio.play().catch(() => {
-    if (audio.error) speakFallback();
-  });
-};
+    audio.addEventListener("playing", () => setIsPlayingKana(true));
+    audio.addEventListener("ended", () => setIsPlayingKana(false));
+    audio.addEventListener("error", speakFallback, { once: true });
+    audio.play().catch(() => {
+      if (audio.error) speakFallback();
+    });
+  };
 
   if (!isLoaded) return null;
 
