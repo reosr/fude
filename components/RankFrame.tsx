@@ -476,6 +476,8 @@ type DarkLook = {
   flicker: boolean;
   /** Serpihan kristal gelap yang mengorbit (di dock jumlahnya dibatasi dan lebih kecil). */
   shards: number;
+  /** Jumlah sambaran listrik bercabang yang memancar dari cincin (hanya tampilan penuh). */
+  arcs: number;
   /** Lingkaran sihir di belakang foto: bintang n titik, tiap titik loncat k (null = tanpa). Hanya tampilan penuh. */
   sigil: { n: number; k: number } | null;
   /** Jumlah aksara kanji yang berputar di pita lingkaran sihir (hanya tampilan penuh). */
@@ -505,26 +507,26 @@ const obsidian = (c: string, a: string) =>
 
 const DARK_LOOKS: DarkLook[] = [
   // 0 Minarai: grafit polos
-  { color: "120,112,140", accent: "170,160,200", hot: "210,205,230", thickness: [1.5, 3], glow: 0, layers: [], streaks: 0, embers: 0, reach: 1, bolts: 0, corona: 0, glint: null, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "120,112,140", accent: "170,160,200", hot: "210,205,230", thickness: [1.5, 3], glow: 0, layers: [], streaks: 0, embers: 0, reach: 1, bolts: 0, corona: 0, glint: null, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
   // 1 Kenshi (lv 3): kabut bulan perak-lavender, tipis dan lambat
-  { color: "168,172,225", accent: "215,220,255", hot: "248,249,255", thickness: [2, 4], glow: 0.5, layers: [L("c", "tight", 0.03, 0.007, 1, 15, 0.6), L("k", "tight", 0.03, 0.008, 2, 17, 0.4)], streaks: 0, embers: 0, reach: 0.8, bolts: 0, corona: 0.35, glint: 6, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "168,172,225", accent: "215,220,255", hot: "248,249,255", thickness: [2, 4], glow: 0.5, layers: [L("c", "tight", 0.03, 0.007, 1, 15, 0.6), L("k", "tight", 0.03, 0.008, 2, 17, 0.4)], streaks: 0, embers: 0, reach: 0.8, bolts: 0, corona: 0.35, glint: 6, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
   // 2 Bushi (lv 6): hijau racun, dua serpihan kristal mulai mengorbit
-  { color: "60,205,95", accent: "200,255,120", hot: "238,255,205", thickness: [2.5, 4.5], glow: 0.7, layers: [L("c", "tight", 0.03, 0.008, 3, 11, 0.8), L("a", "tight", 0.05, 0.006, 5, 8, 0.4), L("k", "tight", 0.03, 0.008, 4, 12, 0.55)], streaks: 0, embers: 3, reach: 0.9, bolts: 0, corona: 0.5, glint: 5, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 2, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "60,205,95", accent: "200,255,120", hot: "238,255,205", thickness: [2.5, 4.5], glow: 0.7, layers: [L("c", "tight", 0.03, 0.008, 3, 11, 0.8), L("a", "tight", 0.05, 0.006, 5, 8, 0.4), L("k", "tight", 0.03, 0.008, 4, 12, 0.55)], streaks: 0, embers: 3, reach: 0.9, bolts: 0, corona: 0.5, glint: 5, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 2, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
   // 3 Samurai (lv 10): merah darah, lingkaran sihir segitiga muncul
-  { color: "238,28,62", accent: "255,112,80", hot: "255,218,195", thickness: [3, 5], glow: 0.9, layers: [L("c", "column", 0.032, 0.007, 6, 9, 0.9), L("a", "tight", 0.055, 0.006, 8, 6.5, 0.55), L("k", "column", 0.03, 0.008, 7, 10, 0.62)], streaks: 3, embers: 4, reach: 1, bolts: 0, corona: 0.7, glint: 4.2, orbs: 2, rings: 0, ticks: false, pulse: false, flicker: true, shards: 3, sigil: { n: 3, k: 1 }, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "238,28,62", accent: "255,112,80", hot: "255,218,195", thickness: [3, 5], glow: 0.9, layers: [L("c", "column", 0.032, 0.007, 6, 9, 0.9), L("a", "tight", 0.055, 0.006, 8, 6.5, 0.55), L("k", "column", 0.03, 0.008, 7, 10, 0.62)], streaks: 3, embers: 4, reach: 1, bolts: 1, corona: 0.7, glint: 4.2, orbs: 2, rings: 0, ticks: false, pulse: false, flicker: true, shards: 3, arcs: 2, sigil: { n: 3, k: 1 }, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
   // 4 Hatamoto (lv 15): ungu kerajaan, pentagram, pita aksara, petir
-  { color: "140,78,255", accent: "224,120,255", hot: "246,228,255", thickness: [3, 5.5], glow: 1.05, layers: [L("c", "column", 0.034, 0.007, 9, 8, 0.95), L("a", "tight", 0.06, 0.005, 11, 5.5, 0.65), L("k", "column", 0.03, 0.008, 10, 9, 0.66), L("h", "tight", 0.09, 0.004, 12, 4, 0.45)], streaks: 6, embers: 4, reach: 1.1, bolts: 2, corona: 0.85, glint: 3.8, orbs: 3, rings: 0, ticks: false, pulse: false, flicker: true, shards: 4, sigil: { n: 5, k: 2 }, glyphs: 6, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "140,78,255", accent: "224,120,255", hot: "246,228,255", thickness: [3, 5.5], glow: 1.05, layers: [L("c", "column", 0.034, 0.007, 9, 8, 0.95), L("a", "tight", 0.06, 0.005, 11, 5.5, 0.65), L("k", "column", 0.03, 0.008, 10, 9, 0.66), L("h", "tight", 0.09, 0.004, 12, 4, 0.45)], streaks: 6, embers: 4, reach: 1.1, bolts: 3, corona: 0.85, glint: 3.8, orbs: 3, rings: 0, ticks: false, pulse: false, flicker: true, shards: 4, arcs: 4, sigil: { n: 5, k: 2 }, glyphs: 6, horns: 0, wings: 0, prism: false, crown: null },
   // 5 Daimyo (lv 21): api jiwa biru azur, heksagram, tanduk kecil
-  { color: "36,148,255", accent: "92,236,255", hot: "226,250,255", thickness: [3.5, 6], glow: 1.2, layers: [L("c", "column", 0.036, 0.007, 13, 6.5, 1), L("a", "column", 0.05, 0.006, 15, 5, 0.75), L("k", "column", 0.032, 0.008, 14, 7, 0.68), L("h", "tight", 0.08, 0.004, 16, 3.6, 0.5)], streaks: 9, embers: 7, reach: 1.25, bolts: 0, corona: 1, glint: 3.4, orbs: 4, rings: 1, ticks: false, pulse: true, flicker: true, shards: 5, sigil: { n: 6, k: 2 }, glyphs: 8, horns: 1, wings: 0, prism: false, crown: null },
+  { color: "36,148,255", accent: "92,236,255", hot: "226,250,255", thickness: [3.5, 6], glow: 1.2, layers: [L("c", "column", 0.036, 0.007, 13, 6.5, 1), L("a", "column", 0.05, 0.006, 15, 5, 0.75), L("k", "column", 0.032, 0.008, 14, 7, 0.68), L("h", "tight", 0.08, 0.004, 16, 3.6, 0.5)], streaks: 9, embers: 7, reach: 1.25, bolts: 3, corona: 1, glint: 3.4, orbs: 4, rings: 1, ticks: false, pulse: true, flicker: true, shards: 5, arcs: 5, sigil: { n: 6, k: 2 }, glyphs: 8, horns: 1, wings: 0, prism: false, crown: null },
   // 6 Shogun (lv 28): emas lebur berujung api neraka, heptagram, tanduk, sayap bayangan, mahkota hitam
-  { color: "255,178,28", accent: "255,62,32", hot: "255,246,200", thickness: [4, 7], glow: 1.35, layers: [L("c", "column", 0.036, 0.007, 17, 6, 1), L("c", "wide", 0.022, 0.009, 18, 10, 0.55), L("a", "tight", 0.055, 0.005, 20, 4.6, 0.8), L("k", "column", 0.032, 0.008, 19, 6.5, 0.7), L("h", "tight", 0.085, 0.004, 21, 3.4, 0.55)], streaks: 12, embers: 8, reach: 1.35, bolts: 0, corona: 1.35, glint: 3, orbs: 5, rings: 1, ticks: true, pulse: true, flicker: true, shards: 6, sigil: { n: 7, k: 3 }, glyphs: 10, horns: 2, wings: 1, prism: false, crown: "dark" },
+  { color: "255,178,28", accent: "255,62,32", hot: "255,246,200", thickness: [4, 7], glow: 1.35, layers: [L("c", "column", 0.036, 0.007, 17, 6, 1), L("c", "wide", 0.022, 0.009, 18, 10, 0.55), L("a", "tight", 0.055, 0.005, 20, 4.6, 0.8), L("k", "column", 0.032, 0.008, 19, 6.5, 0.7), L("h", "tight", 0.085, 0.004, 21, 3.4, 0.55)], streaks: 12, embers: 8, reach: 1.35, bolts: 4, corona: 1.35, glint: 3, orbs: 5, rings: 1, ticks: true, pulse: true, flicker: true, shards: 6, arcs: 6, sigil: { n: 7, k: 3 }, glyphs: 10, horns: 2, wings: 1, prism: false, crown: "dark" },
   // 7 Tenkaichi (lv 36): void prismatik (warna berganti pelan), oktagram ganda, tanduk besar, sayap penuh
-  { color: "255,64,150", accent: "132,92,255", hot: "255,246,255", thickness: [4.5, 8], glow: 1.55, layers: [L("c", "column", 0.038, 0.007, 22, 5.5, 1), L("a", "wide", 0.024, 0.009, 23, 9, 0.7), L("a", "tight", 0.06, 0.004, 25, 4.2, 0.85), L("k", "column", 0.033, 0.008, 24, 6, 0.75), L("k", "wide", 0.025, 0.009, 27, 8.5, 0.5), L("h", "tight", 0.09, 0.004, 26, 3, 0.65)], streaks: 16, embers: 10, reach: 1.5, bolts: 3, corona: 1.7, glint: 2.6, orbs: 6, rings: 2, ticks: true, pulse: true, flicker: true, shards: 8, sigil: { n: 8, k: 3 }, glyphs: 12, horns: 3, wings: 2, prism: true, crown: "dark" },
+  { color: "255,64,150", accent: "132,92,255", hot: "255,246,255", thickness: [4.5, 8], glow: 1.55, layers: [L("c", "column", 0.038, 0.007, 22, 5.5, 1), L("a", "wide", 0.024, 0.009, 23, 9, 0.7), L("a", "tight", 0.06, 0.004, 25, 4.2, 0.85), L("k", "column", 0.033, 0.008, 24, 6, 0.75), L("k", "wide", 0.025, 0.009, 27, 8.5, 0.5), L("h", "tight", 0.09, 0.004, 26, 3, 0.65)], streaks: 16, embers: 10, reach: 1.5, bolts: 6, corona: 1.7, glint: 2.6, orbs: 6, rings: 2, ticks: true, pulse: true, flicker: true, shards: 8, arcs: 9, sigil: { n: 8, k: 3 }, glyphs: 12, horns: 3, wings: 2, prism: true, crown: "dark" },
 ];
 
 const BOLT_PATH = "M14 0 L3 34 L11 34 L7 60 L21 22 L13 22 Z";
 // Posisi petir: [x %, y %, putar derajat]
-const BOLT_SPOTS: [number, number, number][] = [[-4, 14, -18], [94, 26, 16], [46, -26, 4]];
+const BOLT_SPOTS: [number, number, number][] = [[-4, 14, -18], [94, 26, 16], [46, -26, 4], [-14, 52, -34], [100, 54, 30], [22, -22, -12]];
 
 // Aksara kanji di pita lingkaran sihir: dipakai berurutan, makin tinggi rank makin banyak.
 const GLYPHS = "闇影魔滅獄覇王天鬼冥龍神";
@@ -705,6 +707,42 @@ function buildParticles(look: DarkLook, tierIndex: number): Particle[] {
   ];
 }
 
+type Arc = { d: string; dur: number; delay: number };
+
+// Sambaran listrik bercabang yang memancar keluar dari tepi cincin. Dibuat dari pengacak berbenih
+// supaya sama di server dan klien. Koordinat dalam kotak -100..100 (tepi foto kira-kira di radius 62).
+function buildArcs(count: number, tierIndex: number): Arc[] {
+  const rand = seeded(tierIndex * 521 + 17);
+  return Array.from({ length: count }, (_, i) => {
+    const theta = (((360 / count) * i + rand() * 24 - 12) * Math.PI) / 180;
+    const cos = Math.cos(theta);
+    const sin = Math.sin(theta);
+    const point = (r: number, off: number): [number, number] => [r * cos - off * sin, r * sin + off * cos];
+
+    const length = 18 + rand() * 16;
+    const steps = 5;
+    const radii: number[] = [61];
+    const offsets: number[] = [0];
+    for (let s = 1; s <= steps; s++) {
+      radii.push(radii[s - 1] + length / steps);
+      offsets.push(Math.max(-9, Math.min(9, offsets[s - 1] + (rand() - 0.5) * 12)));
+    }
+
+    const points = radii.map((r, s) => point(r, offsets[s]));
+    let d = "M" + points.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(" L");
+
+    // Satu cabang pendek dari titik ketiga.
+    const side = rand() > 0.5 ? 1 : -1;
+    const [bx0, by0] = points[2];
+    const [bx1, by1] = point(radii[2] + length * 0.2, offsets[2] + side * 5);
+    const [bx2, by2] = point(radii[2] + length * 0.4, offsets[2] + side * 12);
+    d += ` M${bx0.toFixed(1)} ${by0.toFixed(1)} L${bx1.toFixed(1)} ${by1.toFixed(1)} L${bx2.toFixed(1)} ${by2.toFixed(1)}`;
+
+    const dur = 2.4 + rand() * 2.6;
+    return { d, dur, delay: -rand() * dur };
+  });
+}
+
 // Pita tipis untuk lingkar bertanda.
 const TICK_MASK = "radial-gradient(circle closest-side, transparent 90%, #000 91%, #000 100%)";
 
@@ -749,6 +787,7 @@ function DarkFrame({
   }, [look, compact, c, a, hot]);
 
   const particles = useMemo(() => (compact ? [] : buildParticles(look, tierIndex)), [look, tierIndex, compact]);
+  const arcs = useMemo(() => (compact ? [] : buildArcs(look.arcs, tierIndex)), [look.arcs, tierIndex, compact]);
 
   const rootStyle = {
     "--rf-c": c,
@@ -1096,6 +1135,49 @@ function DarkFrame({
             </svg>
           );
         })}
+
+        {/* Kilat: cahaya yang menerangi sekitar sesaat, lalu sambaran listrik bercabang dari cincin */}
+        {arcs.length > 0 && (
+          <>
+            {arcs.length >= 4 && (
+              <span
+                className="rf-d-bolt"
+                style={
+                  {
+                    inset: "-35%",
+                    borderRadius: 9999,
+                    background: `radial-gradient(circle closest-side, rgba(${hot},0.34), rgba(${c},0.14) 55%, transparent 100%)`,
+                    animationDuration: "5.3s",
+                    animationDelay: "-1.2s",
+                  } as CSSProperties
+                }
+              />
+            )}
+            <svg
+              aria-hidden
+              viewBox="-100 -100 200 200"
+              className="absolute overflow-visible"
+              style={{
+                left: "-30%",
+                top: "-30%",
+                width: "160%",
+                height: "160%",
+                filter: `drop-shadow(0 0 4px rgba(${c},0.95))`,
+              }}
+            >
+              {arcs.map((arc, i) => (
+                <g
+                  key={i}
+                  className="rf-d-bolt"
+                  style={{ animationDuration: `${arc.dur.toFixed(2)}s`, animationDelay: `${arc.delay.toFixed(2)}s` }}
+                >
+                  <path d={arc.d} fill="none" stroke={`rgba(${i % 2 ? a : c},0.85)`} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d={arc.d} fill="none" stroke={`rgb(${hot})`} strokeWidth="0.9" strokeLinecap="round" strokeLinejoin="round" />
+                </g>
+              ))}
+            </svg>
+          </>
+        )}
 
         {/* Gelombang cahaya yang melebar keluar */}
         {look.pulse && (
