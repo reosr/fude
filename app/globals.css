@@ -407,9 +407,13 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
 
 
 
-/* Keep one compact, fixed mobile back control. Page-specific inline back links
-   remain available on desktop and are replaced by MobileBackButton on phones. */
+/* Back navigation is intentionally omitted on phones; browser/device back gestures
+   handle mobile navigation. Desktop back controls remain available. */
 @media (max-width: 767px) {
+  .fude-mobile-back-link {
+    display: none !important;
+  }
+
   body:has([data-mobile-back-scope="irodori-home"]) a[href="/"]:not(.fude-mobile-back-link),
   body:has([data-mobile-back-scope="jlpt-home"]) .fude-inline-back,
   body:has([data-mobile-back-scope="practical-home"]) a[href="/"]:not(.fude-mobile-back-link) {
