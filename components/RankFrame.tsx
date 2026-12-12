@@ -1765,8 +1765,7 @@ export default function RankFrame({
       {/* Cincin utama */}
       <span
         aria-hidden
-        className={"pointer-events-none absolute inset-0 rounded-full " + (tier.spin ? "rf-a-spin" : "")}
-        style={{ background: tier.ring, animationDuration: `${tier.spin ?? 6}s` }}
+        className={"rf-ring pointer-events-none absolute inset-0 rounded-full " + (tier.spin ? "rf-a-spin" : "")}        style={{ background: tier.ring, animationDuration: `${tier.spin ?? 6}s` }}
       />
 
       {/* Kilau yang berjalan mengelilingi cincin */}
