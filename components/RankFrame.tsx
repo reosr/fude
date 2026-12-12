@@ -1188,43 +1188,7 @@ function DarkFrame({
           </span>
         )}
 
-        {/* Orb bayangan yang mengorbit: bola hitam dengan tepi menyala */}
-        {look.orbs > 0 &&
-          [0, 1].map((layer) => {
-            const count = layer === 0 ? Math.ceil(look.orbs / 2) : Math.floor(look.orbs / 2);
-            if (count === 0) return null;
-            return (
-              <span
-                key={layer}
-                className={"rf-a-spin absolute " + (layer ? "rf-a-rev" : "")}
-                style={{
-                  inset: compact ? -(4 + layer * 3) : -(12 + layer * 9),
-                  animationDuration: `${layer ? 11 : 7.5}s`,
-                }}
-              >
-                {Array.from({ length: count }, (_, i) => {
-                  const rad = (((360 / count) * i + layer * 50) * Math.PI) / 180;
-                  const size = (compact ? 5 : 11) - layer * (compact ? 1 : 2);
-                  return (
-                    <i
-                      key={i}
-                      style={{
-                        position: "absolute",
-                        left: `${50 + 50 * Math.cos(rad)}%`,
-                        top: `${50 - 50 * Math.sin(rad)}%`,
-                        width: size,
-                        height: size,
-                        transform: "translate(-50%, -50%)",
-                        borderRadius: 9999,
-                        background: "radial-gradient(circle at 35% 30%, #3b3b48 0, #050507 68%)",
-                        boxShadow: `0 0 ${compact ? 3 : 7}px 1px rgba(${layer ? a : c},0.95), 0 0 ${compact ? 7 : 16}px rgba(${c},0.5)`,
-                      }}
-                    />
-                  );
-                })}
-              </span>
-            );
-          })}
+        
 
         {/* Lingkar bertanda yang berputar sangat pelan (rank atas) */}
         {look.ticks && (
