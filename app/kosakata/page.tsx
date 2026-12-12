@@ -173,32 +173,53 @@ export default function Kosakata() {
     }
   }, [speed]);
 
-  const playVocab = (kana: string, audioUrl?: string) => {
-    if (audioRef.current) {
-      audioRef.current.pause();
-      audioRef.current.currentTime = 0;
-    }
-    const audio = new Audio(audioUrl || `/audio/vocab/${encodeURIComponent(kana)}.mp3`);
-    audio.playbackRate = speed;
-    audio.preservesPitch = true;
-    audioRef.current = audio;
+  const stopVocab = () => {
+  audioRef.current?.pause();
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  setIsPlayingVocab(false);
+};
 
-    let usedSpeechFallback = false;
-    const speakFallback = () => {
-      if (usedSpeechFallback || !("speechSynthesis" in window)) return;
-      usedSpeechFallback = true;
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(kana);
-      utterance.lang = "ja-JP";
-      utterance.rate = speed;
-      window.speechSynthesis.speak(utterance);
+const playVocab = (kana: string, audioUrl?: string) => {
+  // Klik lagi saat sedang memutar = berhenti.
+  if (isPlayingVocab) {
+    stopVocab();
+    return;
+  }
+
+  if (audioRef.current) {
+    audioRef.current.pause();
+    audioRef.current.currentTime = 0;
+  }
+  const audio = new Audio(audioUrl || `/audio/vocab/${encodeURIComponent(kana)}.mp3`);
+  audio.playbackRate = speed;
+  audio.preservesPitch = true;
+  audioRef.current = audio;
+
+  let usedSpeechFallback = false;
+  const speakFallback = () => {
+    if (usedSpeechFallback || !("speechSynthesis" in window)) return;
+    usedSpeechFallback = true;
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(kana);
+    utterance.lang = "ja-JP";
+    utterance.rate = speed;
+    utterance.onstart = () => setIsPlayingVocab(true);
+    utterance.onend = () => setIsPlayingVocab(false);
+    utterance.onerror = (event) => {
+      if (event.error !== "canceled" && event.error !== "interrupted") {
+        setIsPlayingVocab(false);
+      }
     };
-
-    audio.addEventListener("error", speakFallback, { once: true });
-    audio.play().catch(() => {
-      if (audio.error) speakFallback();
-    });
+    window.speechSynthesis.speak(utterance);
   };
+
+  audio.addEventListener("playing", () => setIsPlayingVocab(true));
+  audio.addEventListener("ended", () => setIsPlayingVocab(false));
+  audio.addEventListener("error", speakFallback, { once: true });
+  audio.play().catch(() => {
+    if (audio.error) speakFallback();
+  });
+};
 
   if (!isLoaded) return null;
 
