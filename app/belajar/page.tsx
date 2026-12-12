@@ -14,6 +14,7 @@ import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
 import AudioButton from "@/components/AudioButton";
+import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import SentencePractice from "@/components/SentencePractice";
 import KanaPractice from "@/components/KanaPractice"; 
 import LoginPrompt from "@/components/LoginPrompt";
@@ -79,6 +80,7 @@ function MobileLearningBackControl({
 
 // DATA RINGKAS UNTUK PETA BELAJAR
 const allBabs: LearningBabMeta[] = [...babsKana, ...babIndex];
+const MINNA_VOCAB_AUDIO_INDEX = minnaVocabAudioIndexData as Record<string, string>;
 
 // PEMUAT CHUNK MATERI SESUAI NOMOR BAB
 async function loadBabChunk(babNumber: number): Promise<LearningBab[]> {
@@ -251,7 +253,10 @@ export default function Home() {
   const { speed } = useAudioSpeed();
   const { isAdmin } = useAdminAccess();
   const kanaAudioRef = useRef<HTMLAudioElement | null>(null);
+  const vocabAudioRef = useRef<HTMLAudioElement | null>(null);
+  const activeVocabKeyRef = useRef<string | null>(null);
   const [isPlayingKana, setIsPlayingKana] = useState(false);
+  const [playingVocabKey, setPlayingVocabKey] = useState<string | null>(null);
   const [currentBab, setCurrentBab] = useState<number>(1);
   const [n3CurrentBab, setN3CurrentBab] = useState<number>(1);
   const [selectedBab, setSelectedBab] = useState<number>(1); 
@@ -435,15 +440,97 @@ export default function Home() {
       kanaAudioRef.current.playbackRate = speed;
       kanaAudioRef.current.preservesPitch = true;
     }
+    if (vocabAudioRef.current) {
+      vocabAudioRef.current.playbackRate = speed;
+      vocabAudioRef.current.preservesPitch = true;
+    }
   }, [speed]);
 
-  useEffect(() => () => kanaAudioRef.current?.pause(), []);
+  useEffect(() => () => {
+    kanaAudioRef.current?.pause();
+    if (vocabAudioRef.current) {
+      vocabAudioRef.current.onended = null;
+      vocabAudioRef.current.onerror = null;
+      vocabAudioRef.current.pause();
+    }
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  }, []);
 
   const stopKanaAudio = () => {
   kanaAudioRef.current?.pause();
   if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   setIsPlayingKana(false);
 };
+
+  const playMinnaVocabAudio = (vocab: LearningVocabEntry) => {
+    const key = JSON.stringify([vocab.kanji, vocab.kana]);
+
+    const stopCurrent = () => {
+      if (vocabAudioRef.current) {
+        vocabAudioRef.current.onended = null;
+        vocabAudioRef.current.onerror = null;
+        vocabAudioRef.current.pause();
+        vocabAudioRef.current.currentTime = 0;
+        vocabAudioRef.current = null;
+      }
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      activeVocabKeyRef.current = null;
+      setPlayingVocabKey(null);
+    };
+
+    if (activeVocabKeyRef.current === key) {
+      stopCurrent();
+      return;
+    }
+
+    stopCurrent();
+    activeVocabKeyRef.current = key;
+
+    const finish = () => {
+      if (activeVocabKeyRef.current !== key) return;
+      activeVocabKeyRef.current = null;
+      vocabAudioRef.current = null;
+      setPlayingVocabKey(null);
+    };
+
+    let usedSpeechFallback = false;
+    const speakFallback = () => {
+      if (usedSpeechFallback || activeVocabKeyRef.current !== key) return;
+      usedSpeechFallback = true;
+
+      if (!("speechSynthesis" in window)) {
+        finish();
+        return;
+      }
+
+      const utterance = new SpeechSynthesisUtterance(vocab.kana);
+      utterance.lang = "ja-JP";
+      utterance.rate = speed;
+      utterance.onstart = () => {
+        if (activeVocabKeyRef.current === key) setPlayingVocabKey(key);
+      };
+      utterance.onend = finish;
+      utterance.onerror = finish;
+      window.speechSynthesis.speak(utterance);
+    };
+
+    const audioUrl = MINNA_VOCAB_AUDIO_INDEX[key];
+    if (!audioUrl) {
+      speakFallback();
+      return;
+    }
+
+    const audio = new Audio(audioUrl);
+    audio.playbackRate = speed;
+    audio.preservesPitch = true;
+    vocabAudioRef.current = audio;
+    audio.onplaying = () => {
+      if (activeVocabKeyRef.current === key) setPlayingVocabKey(key);
+    };
+    audio.onended = finish;
+    audio.onerror = speakFallback;
+    audio.play().catch(speakFallback);
+  };
 
 const playAudio = () => {
   if (!activeKana) return;
@@ -750,18 +837,30 @@ const playAudio = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {babData.vocab.map((v, i) => (
                     <div key={v.kanji || i} className="glass-card p-4 shadow-xl transition-all duration-300 hover:border-[#C93438]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(201,52,56,0.12)] active:scale-[0.98] active:border-[#C93438]/60">
-                      <JapaneseReading
-                        allowIndexFallback
-                        kana={v.kana}
-                        romaji={v.romaji}
-                        translation={v.meaning}
-                        contentClassName="block font-mincho text-2xl md:text-3xl leading-relaxed text-[#EAE6DD]"
-                        kanaClassName="mt-1 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
-                        romajiClassName="mt-1 text-sm italic text-[#A9A398]"
-                        translationClassName="mt-3 border-t border-[#33312E]/70 pt-3 text-sm leading-6 text-[#A3A099]"
-                      >
-                        {v.kanji}
-                      </JapaneseReading>
+                      <div className="flex items-start gap-2">
+                        <div className="min-w-0 flex-1">
+                          <JapaneseReading
+                            allowIndexFallback
+                            kana={v.kana}
+                            romaji={v.romaji}
+                            translation={v.meaning}
+                            contentClassName="block font-mincho text-2xl md:text-3xl leading-relaxed text-[#EAE6DD]"
+                            kanaClassName="mt-1 font-mincho text-base md:text-lg leading-relaxed text-[#D6AD4F]"
+                            romajiClassName="mt-1 text-sm italic text-[#A9A398]"
+                            translationClassName="mt-3 border-t border-[#33312E]/70 pt-3 text-sm leading-6 text-[#A3A099]"
+                          >
+                            {v.kanji}
+                          </JapaneseReading>
+                        </div>
+                        <AudioButton
+                          variant="icon"
+                          playing={playingVocabKey === JSON.stringify([v.kanji, v.kana])}
+                          ariaLabel={`Dengarkan ${v.kanji}, ${v.kana}`}
+                          label="Dengar"
+                          onClick={() => playMinnaVocabAudio(v)}
+                          className="mt-1 shrink-0"
+                        />
+                      </div>
                     </div>
                   ))}
                 </div>
