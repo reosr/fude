@@ -56,8 +56,8 @@ type LessonData = {
   cancelPlansConversation: IrodoriUtterance[];
   canDos: { id: string; source: string; text: string }[];
   vocabRows: [string, string, string][];
-  kanjiWords: [string, string, string][];
-  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji: string; note: string }[];
+  kanjiWords: string[][];
+  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string }[];
   simulations: Simulation[];
   practiceTasks: Task[];
   quizQuestions: Task[];
