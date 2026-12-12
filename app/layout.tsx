@@ -80,7 +80,6 @@ export default function RootLayout({
             <div className="relative z-10 md:flex md:min-h-screen">
               {/* NOTIFIKASI +EXP */}
               <XpFeedback />
-              <RankUnlockOverlay />
 
               <main className="fude-main-content flex-1 pb-20 md:pb-28">
                 <div className="max-w-6xl mx-auto px-4 pt-16 pb-4 md:p-8">{children}</div>
@@ -91,7 +90,11 @@ export default function RootLayout({
                 <BottomNav />
               </Suspense>
             </div>
-          
+
+            {/* Overlay reward berada di luar stacking context konten utama,
+                agar bisa menutupi kontrol global seperti tombol kembali dan audio speed. */}
+            <RankUnlockOverlay />
+
           </AdminAccessProvider>
         </AudioSpeedProvider>
       </body>
