@@ -18,8 +18,10 @@ import {
   Languages,
   Layers,
   MessagesSquare,
+  Moon,
   Palette,
   Settings2,
+  Sun,
   User,
   X,
   type LucideIcon,
@@ -39,7 +41,7 @@ import {
   type FudeThemeId,
 } from "@/lib/gamification";
 import { FUDE_THEME_OPTIONS } from "@/lib/fude-themes";
-import RankFrame, { getRankTier } from "@/components/RankFrame";
+import RankFrame, { getRankTier, setRankSide, useRankSide, type RankSide } from "@/components/RankFrame";
 
 /* ------------------------------------------------------------------ */
 /* Data                                                                */
@@ -181,7 +183,42 @@ const RING_GLOW_CSS = `
 }
 `;
 
-type Panel = "menu" | "translate" | "theme" | null;
+type Panel = "menu" | "translate" | "theme" | "side" | null;
+
+const SIDE_OPTIONS: { id: RankSide; label: string; kanji: string; icon: LucideIcon }[] = [
+  { id: "light", label: "Cahaya", kanji: "光", icon: Sun },
+  { id: "dark", label: "Gelap", kanji: "闇", icon: Moon },
+];
+
+// Pilihan sisi bingkai (cahaya / gelap). Dipakai di menu HP dan panel desktop.
+function SideChoice({ side, onSelect }: { side: RankSide; onSelect: (next: RankSide) => void }) {
+  return (
+    <div role="group" aria-label="Pilih sisi bingkai" className="grid grid-cols-2 gap-1.5">
+      {SIDE_OPTIONS.map((option) => {
+        const Icon = option.icon;
+        const isSelected = side === option.id;
+        return (
+          <button
+            key={option.id}
+            type="button"
+            aria-pressed={isSelected}
+            onClick={() => onSelect(option.id)}
+            className={
+              "flex min-h-11 items-center justify-center gap-1.5 rounded-xl border px-2.5 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] " +
+              (isSelected
+                ? "border-[var(--fude-primary)]/50 " + ITEM_ACTIVE
+                : "border-[var(--fude-border)] " + ITEM_IDLE)
+            }
+          >
+            <Icon size={16} strokeWidth={2} aria-hidden />
+            {option.label}
+            <span aria-hidden className="font-serif text-[11px] opacity-70">{option.kanji}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
 
 export default function BottomNav() {
   const path = usePathname();
@@ -198,6 +235,7 @@ export default function BottomNav() {
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const ringPercent = useAnimatedValue(levelInfo.progressPercent);
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
+  const side = useRankSide();
   const [tip, setTip] = useState<{ label: string; x: number } | null>(null);
 
   const rootRef = useRef<HTMLDivElement | null>(null);
@@ -306,6 +344,11 @@ export default function BottomNav() {
     closeDock();
   };
 
+  const selectSide = (next: RankSide) => {
+    setRankSide(next);
+    closeDock();
+  };
+
   // Hover hanya berlaku untuk mouse; sentuhan harus lewat tap.
   const handlePointerEnter = (event: ReactPointerEvent<HTMLDivElement>) => {
     if (event.pointerType !== "mouse") return;
@@ -345,6 +388,8 @@ export default function BottomNav() {
   const hideTip = () => setTip(null);
 
   const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
+  const SideIcon = side === "dark" ? Moon : Sun;
+  const sideLabel = `Sisi: ${side === "dark" ? "Gelap" : "Cahaya"}`;
   const rankTier = getRankTier(levelInfo.level);
 
   const toolClass = (isOpen: boolean) =>
@@ -395,6 +440,12 @@ export default function BottomNav() {
                   <Palette size={18} className="text-[var(--fude-primary-text)]" />
                   Tema
                 </button>
+                <div className="mt-1.5 border-t border-[var(--fude-border)] px-1 pb-0.5 pt-2">
+                  <p className="mb-1.5 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]">
+                    Sisi bingkai
+                  </p>
+                  <SideChoice side={side} onSelect={selectSide} />
+                </div>
               </div>
             )}
 
@@ -478,6 +529,22 @@ export default function BottomNav() {
                     );
                   })}
                 </div>
+              </section>
+            )}
+
+            {panel === "side" && (
+              <section
+                id="fude-dock-panel"
+                aria-label="Pilih sisi bingkai"
+                className={PANEL + " w-[min(17rem,calc(100vw-1.5rem))] p-2.5"}
+              >
+                <div className="mb-2 flex items-center justify-between px-1">
+                  <p className="text-xs font-bold text-[var(--fude-text)]">Sisi bingkai</p>
+                  <span className="text-[10px] text-[var(--fude-text-muted)]">
+                    {side === "dark" ? "Gelap" : "Cahaya"}
+                  </span>
+                </div>
+                <SideChoice side={side} onSelect={selectSide} />
               </section>
             )}
           </div>
@@ -643,11 +710,24 @@ export default function BottomNav() {
           >
             <DockIcon><Palette size={20} strokeWidth={1.9} /></DockIcon>
           </button>
+          <button
+            type="button"
+            aria-label={`Sisi bingkai (${side === "dark" ? "gelap" : "cahaya"})`}
+            onPointerEnter={showTip(sideLabel)}
+            onPointerLeave={hideTip}
+            aria-expanded={panel === "side"}
+            aria-controls={panel === "side" ? "fude-dock-panel" : undefined}
+            tabIndex={open ? 0 : -1}
+            onClick={() => togglePanel("side")}
+            className={toolClass(panel === "side") + " max-md:hidden"}
+          >
+            <DockIcon><SideIcon size={20} strokeWidth={1.9} /></DockIcon>
+          </button>
 
           {/* HP: satu tombol "Alat" supaya dock tetap muat */}
           <button
             type="button"
-            aria-label="Menu: terjemahan dan tema"
+            aria-label="Menu: terjemahan, tema, dan sisi bingkai"
             aria-expanded={panel !== null}
             aria-controls={panel !== null ? "fude-dock-panel" : undefined}
             tabIndex={open ? 0 : -1}
