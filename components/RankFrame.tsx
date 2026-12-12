@@ -2121,7 +2121,17 @@ export default function RankFrame({
         />
       )}
 
-      
+            {!isAura && tier.orbits.length > 0 && (
+        <SpiritOrbs
+          kind="light"
+          tierIndex={tierIndex}
+          count={Math.min(tier.orbits.reduce((sum, orbit) => sum + orbit.count, 0), compact ? 4 : 8)}
+          color={tier.color}
+          accent="255,255,255"
+          hot="255,255,255"
+          compact={compact}
+        />
+      )}
 
       <div
         className="absolute overflow-hidden rounded-full"
