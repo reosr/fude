@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import "./globals.css";
 import BottomNav from "@/components/BottomNav";
 import XpFeedback from "@/components/XpFeedback";
-import RankUnlockOverlay from "@/components/RankUnlockOverlay";
+import UniversalRewardUnlock from "@/components/UniversalRewardUnlock";
 import DisableRightClick from "@/components/DisableRightClick";
 import FudeSyncManager from "@/components/FudeSyncManager";
 import MobileBackButton from "@/components/MobileBackButton";
@@ -93,7 +93,7 @@ export default function RootLayout({
 
             {/* Overlay reward berada di luar stacking context konten utama,
                 agar bisa menutupi kontrol global seperti tombol kembali dan audio speed. */}
-            <RankUnlockOverlay />
+            <UniversalRewardUnlock />
 
           </AdminAccessProvider>
         </AudioSpeedProvider>
