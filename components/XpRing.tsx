@@ -11,9 +11,9 @@ import {
 import { XP_UPDATED_EVENT, getFudeXp, getLevelInfo } from "@/lib/gamification";
 
 type XpRingProps = {
-  /** Diameter foto (px). Cincin digambar di luar ukuran ini tanpa mengubah tata letak. */
+  /** Diameter foto (px). Cincin digambar sedikit di luar ukuran ini tanpa mengubah tata letak. */
   size: number;
-  /** Tampilkan chip "LV n" di bawah foto. Hanya muncul jika size >= 44. */
+  /** Tampilkan chip level kecil di bawah foto. Hanya muncul jika size >= 44. Default: mati. */
   showLevel?: boolean;
   children: ReactNode;
 };
@@ -29,12 +29,14 @@ function subscribeXp(onChange: () => void) {
 
 const getServerXp = () => 0;
 
+const GOLD = "var(--fp-gold-bright, 217 182 109)";
+
 /**
- * Cincin EXP yang menyala di sekeliling foto profil.
- * Terisi sesuai progres menuju level berikutnya, memakai warna tema aktif
- * (--fp-gold-bright -> --fp-accent) dan berdenyut sebentar setiap EXP bertambah.
+ * Cincin EXP tipis yang menyala di sekeliling foto profil.
+ * Terisi sesuai progres menuju level berikutnya. Warna emas mengikuti tema aktif
+ * (satu rona agar menyatu dengan latar apa pun), dan berdenyut sebentar setiap EXP bertambah.
  */
-export default function XpRing({ size, showLevel = true, children }: XpRingProps) {
+export default function XpRing({ size, showLevel = false, children }: XpRingProps) {
   const xp = useSyncExternalStore(subscribeXp, getFudeXp, getServerXp);
   const info = getLevelInfo(xp);
 
@@ -59,16 +61,17 @@ export default function XpRing({ size, showLevel = true, children }: XpRingProps
     };
   }, []);
 
-  const stroke = Math.max(2.5, size * 0.07);
-  const pad = Math.ceil(stroke + 2);
+  // Cincin tipis dan rapat ke foto agar tidak terasa besar.
+  const stroke = Math.max(2, size * 0.04);
+  const pad = Math.ceil(stroke + 1);
   const box = size + pad * 2;
   const center = box / 2;
   const radius = (box - stroke) / 2;
   const circumference = 2 * Math.PI * radius;
 
-  // Progres sangat kecil tetap diberi busur minimal agar ada cahaya yang terlihat.
+  // Progres kecil tetap diberi busur minimal agar ada cahaya yang terlihat.
   const progress = info.progressPercent;
-  const visible = progress <= 0 ? 0 : Math.max(progress, 3);
+  const visible = progress <= 0 ? 0 : Math.max(progress, 4);
   const dashOffset = circumference * (1 - visible / 100);
 
   const arc =
@@ -100,14 +103,16 @@ export default function XpRing({ size, showLevel = true, children }: XpRingProps
 
       <div
         aria-hidden
-        className="pointer-events-none absolute"
+        className="pointer-events-none absolute rounded-full"
         style={{
           left: -pad,
           top: -pad,
           width: box,
           height: box,
-          transform: boost ? "scale(1.07)" : "scale(1)",
-          transition: "transform 500ms ease-out",
+          // Halo lembut agar cincin tetap terasa "menyala" walau progres masih kecil.
+          boxShadow: `0 0 ${pad * 3}px rgb(${GOLD} / ${boost ? 0.5 : 0.22})`,
+          transform: boost ? "scale(1.06)" : "scale(1)",
+          transition: "transform 500ms ease-out, box-shadow 500ms ease-out",
         }}
       >
         {/* Lapisan cahaya (blur) di belakang busur utama */}
@@ -115,8 +120,8 @@ export default function XpRing({ size, showLevel = true, children }: XpRingProps
           width={box}
           height={box}
           viewBox={`0 0 ${box} ${box}`}
-          className="absolute inset-0 blur-[4px] motion-safe:animate-pulse"
-          style={{ opacity: boost ? 1 : 0.7, transition: "opacity 500ms ease-out" }}
+          className="absolute inset-0 blur-[3px] motion-safe:animate-pulse"
+          style={{ opacity: boost ? 1 : 0.65, transition: "opacity 500ms ease-out" }}
         >
           {arc}
         </svg>
@@ -129,8 +134,8 @@ export default function XpRing({ size, showLevel = true, children }: XpRingProps
         >
           <defs>
             <linearGradient id={gradientId} x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" style={{ stopColor: "rgb(var(--fp-gold-bright, 217 182 109))" }} />
-              <stop offset="100%" style={{ stopColor: "rgb(var(--fp-accent, 201 52 56))" }} />
+              <stop offset="0%" style={{ stopColor: "rgb(var(--fp-gold-soft, 208 167 79))" }} />
+              <stop offset="100%" style={{ stopColor: "rgb(var(--fp-gold-pale, 231 210 161))" }} />
             </linearGradient>
           </defs>
           <circle
@@ -138,7 +143,7 @@ export default function XpRing({ size, showLevel = true, children }: XpRingProps
             cy={center}
             r={radius}
             fill="none"
-            stroke="rgb(var(--fp-line, 255 255 255) / 0.14)"
+            stroke={`rgb(${GOLD} / 0.22)`}
             strokeWidth={stroke}
           />
           {arc}
@@ -146,12 +151,12 @@ export default function XpRing({ size, showLevel = true, children }: XpRingProps
 
         {showChip && (
           <span
-            className="absolute left-1/2 -translate-x-1/2 rounded-full px-1.5 text-[9px] font-black leading-[14px] tabular-nums shadow-md"
+            className="absolute left-1/2 -translate-x-1/2 rounded-full px-1.5 text-[8px] font-black leading-[12px] tabular-nums"
             style={{
               bottom: 0,
-              background: "rgb(var(--fp-accent, 201 52 56))",
-              color: "rgb(var(--fp-on-accent, 255 255 255))",
-              border: "1.5px solid rgb(var(--fp-bg, 18 17 16))",
+              background: "rgb(var(--fp-bg, 18 17 16) / 0.92)",
+              color: `rgb(${GOLD})`,
+              border: `1px solid rgb(${GOLD} / 0.7)`,
             }}
           >
             LV {info.level}
