@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { LucideIcon } from "lucide-react";
 import { ArrowRightLeft, BookText, Award, Trophy, BookA, BookOpen } from "lucide-react";
 import HomeOverview from "../components/HomeOverview";
@@ -8,6 +7,7 @@ import JlptLevelCard from "../components/JlptLevelCard";
 import babIndex from "../data/bab-index.json";
 import type { Metadata, Viewport } from "next";
 import PwaRegister from "@/components/PwaRegister";
+import SpotlightLink from "@/components/SpotlightLink";
 
 export const metadata: Metadata = {
   applicationName: "Fude",
@@ -94,6 +94,7 @@ export default function Dashboard() {
 
   return (
     <div className="space-y-8 pb-28">
+      <style>{`@keyframes fude-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}.fude-rise{animation:fude-rise .5s cubic-bezier(.22,1,.36,1) backwards}@media (prefers-reduced-motion:reduce){.fude-rise{animation:none}}`}</style>
       <HomeOverview babTitles={babTitles} />
       <LearningJourneyOverview />
 
@@ -101,13 +102,14 @@ export default function Dashboard() {
       <div>
         <h3 className="font-bold text-lg text-[#EAE6DD] mb-4">Menu Cepat</h3>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-          {QUICK_MENU.map((item) => {
+          {QUICK_MENU.map((item, index) => {
             const Icon = item.icon;
             return (
-              <Link
+              <SpotlightLink
                 key={item.href}
                 href={item.href}
-                className={`fude-home-quick-card group relative flex h-40 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#33312E] bg-[#1E1D1B] p-4 text-center transition-all ${item.hover} ${
+                style={{ animationDelay: `${index * 60}ms` }}
+                className={`fude-home-quick-card fude-rise group relative flex h-40 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#33312E] bg-[#1E1D1B] p-4 text-center transition-all hover:-translate-y-1 hover:shadow-xl hover:shadow-black/40 motion-reduce:transform-none motion-reduce:transition-none ${item.hover} ${
                   item.wide ? "col-span-2" : ""
                 }`}
               >
@@ -118,7 +120,7 @@ export default function Dashboard() {
                   sizes="(max-width: 768px) 50vw, 20vw"
                   unoptimized
                   aria-hidden="true"
-                  className={`fude-home-quick-image absolute inset-0 h-full w-full object-cover transition-opacity ${
+                  className={`fude-home-quick-image absolute inset-0 h-full w-full object-cover transition-[opacity,transform] duration-500 group-hover:scale-105 motion-reduce:transform-none ${
                     item.subtle
                       ? "opacity-25 group-hover:opacity-40"
                       : "opacity-30 group-hover:opacity-50"
@@ -131,7 +133,7 @@ export default function Dashboard() {
                 />
                 <div className="relative z-10 flex w-full flex-col items-center justify-center">
                   <div
-                    className={`fude-home-quick-icon mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-[#33312E]/80 shadow-lg backdrop-blur-sm transition-colors ${item.iconHover}`}
+                    className={`fude-home-quick-icon mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-[#33312E]/80 shadow-lg backdrop-blur-sm transition-[background-color,transform] group-hover:scale-110 motion-reduce:transform-none ${item.iconHover}`}
                   >
                     <Icon className="text-[#EAE6DD]" size={24} />
                   </div>
@@ -139,7 +141,7 @@ export default function Dashboard() {
                     {item.label}
                   </span>
                 </div>
-              </Link>
+              </SpotlightLink>
             );
           })}
         </div>
