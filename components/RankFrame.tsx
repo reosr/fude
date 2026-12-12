@@ -1224,7 +1224,7 @@ function DarkFrame({
                 })}
               </span>
             );
-          })}
+          })}*
 
         {/* Lingkar bertanda yang berputar sangat pelan (rank atas) */}
         {look.ticks && (
