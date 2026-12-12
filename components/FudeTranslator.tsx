@@ -276,10 +276,14 @@ function buildSpeechUrls(text: string, language: "ja" | "id"): string[] {
   // Google exposes these as undocumented endpoints. Try the gtx endpoint
   // first, then the legacy Translate TTS endpoint if the first one is blocked.
   return [
-    "https://translate.googleapis.com/translate_tts?" + primaryParams.toString(),
     "https://translate.google.com/translate_tts?" + fallbackParams.toString(),
+    "https://translate.googleapis.com/translate_tts?" + primaryParams.toString(),
+    "https://translate.googleapis.com/translate_tts?" +
+      new URLSearchParams({ client: "tw-ob", ie: "UTF-8", tl: language, q: text }).toString(),
   ];
 }
+
+const AUDIO_START_TIMEOUT_MS = 5000;
 
 export default function FudeTranslator({ compact = false, onInteraction }: { compact?: boolean; onInteraction?: () => void }) {
   const { speed } = useAudioSpeed();
@@ -490,17 +494,37 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       utterance.lang = language === "ja" ? "ja-JP" : "id-ID";
       utterance.rate = speed;
       const voice = synthesis.getVoices().find((candidate) =>
-        candidate.lang.toLowerCase().startsWith(language)
+        candidate.lang.toLowerCase().replace("_", "-").startsWith(language)
       );
       if (voice) utterance.voice = voice;
 
-      utterance.onstart = () => setIsSpeaking(true);
+      let started = false;
+      utterance.onstart = () => {
+        started = true;
+        setIsSpeaking(true);
+      };
       utterance.onend = () => setIsSpeaking(false);
-      utterance.onerror = () => {
+      utterance.onerror = (event) => {
         setIsSpeaking(false);
+        // "canceled"/"interrupted" datang dari stop manual, bukan kegagalan.
+        if (event.error === "canceled" || event.error === "interrupted") {
+          started = true;
+          return;
+        }
         setSpeechError("Suara bahasa ini belum tersedia di browser. Coba browser atau perangkat lain.");
       };
-      synthesis.speak(utterance);
+      // Chrome kadang membuang speak() yang dipanggil tepat setelah cancel().
+      window.setTimeout(() => {
+        synthesis.speak(utterance);
+        setIsSpeaking(true);
+      }, 60);
+      // Jika tidak ada suara sama sekali (tanpa voice terpasang), beri tahu pengguna.
+      window.setTimeout(() => {
+        if (!started && !synthesis.speaking) {
+          setIsSpeaking(false);
+          setSpeechError("Audio tidak dapat diputar. Suara bahasa ini mungkin belum terpasang di perangkat.");
+        }
+      }, 3000);
     } catch {
       setIsSpeaking(false);
       setSpeechError("Audio tidak dapat diputar. Coba lagi.");
@@ -535,6 +559,8 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
 
       const audio = new Audio();
       audio.preload = "auto";
+      // Mengatur src me-reset playbackRate, jadi pakai defaultPlaybackRate.
+      audio.defaultPlaybackRate = speed;
       audio.playbackRate = speed;
       audio.preservesPitch = true;
       audioRef.current = audio;
@@ -563,7 +589,9 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       const tryEndpoint = (endpointIndex: number) => {
         if (audioRef.current !== audio) return;
         let failureHandled = false;
+        let startTimeout = 0;
         const handleFailure = () => {
+          window.clearTimeout(startTimeout);
           if (failureHandled || audioRef.current !== audio) return;
           failureHandled = true;
           if (endpointIndex + 1 < urls.length) {
@@ -574,12 +602,16 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
         };
 
         audio.onerror = handleFailure;
+        audio.onplaying = () => {
+          window.clearTimeout(startTimeout);
+          audio.playbackRate = speed;
+          setIsSpeaking(true);
+        };
+        // Endpoint yang diblokir kadang menggantung tanpa memicu error.
+        startTimeout = window.setTimeout(handleFailure, AUDIO_START_TIMEOUT_MS);
         audio.src = urls[endpointIndex];
         audio.load();
-        audio.play().then(
-          () => setIsSpeaking(true),
-          handleFailure
-        );
+        audio.play().catch(handleFailure);
       };
 
       tryEndpoint(0);
