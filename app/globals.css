@@ -2214,3 +2214,31 @@ html[data-fude-theme="akari"] [class*="from-[#342A20]"] * {
   color: var(--fude-secondary-text) !important;
   text-shadow: none !important;
 }
+
+/* ============================================================
+   Akari · kartu foto di dalam link (kartu JLPT, dll.)
+   Aturan umum `a [class~="text-white"]` (spesifisitas lebih tinggi) membuat
+   angka level tetap putih. Selektor ganda di bawah menang atas aturan itu.
+   ============================================================ */
+html[data-fude-theme="akari"] .fude-akari-photo-card .fude-akari-photo-card__title {
+  color: #342C2B !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+html[data-fude-theme="akari"] .fude-akari-photo-card .fude-akari-photo-card__muted {
+  color: #4F4240 !important;
+  text-shadow: none !important;
+}
+html[data-fude-theme="akari"] .fude-akari-photo-card .fude-akari-photo-card__label {
+  color: #55413C !important;
+}
+/* Kartu JLPT: foto ramai (neon, kota), jadi beri halo ivory tipis di belakang teks. */
+html[data-fude-theme="akari"] .fude-home-jlpt-card .fude-akari-photo-card__title {
+  text-shadow: 0 1px 0 rgba(255,249,243,.85), 0 0 16px rgba(255,249,243,.85), 0 0 4px rgba(255,249,243,.7) !important;
+}
+html[data-fude-theme="akari"] .fude-home-jlpt-card .fude-akari-photo-card__muted {
+  text-shadow: 0 0 8px rgba(255,249,243,.95), 0 0 3px rgba(255,249,243,.9) !important;
+}
+html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card__title {
+  color: var(--fude-primary-text) !important;
+}
