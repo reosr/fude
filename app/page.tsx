@@ -155,7 +155,7 @@ export default function Dashboard() {
         </div>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
           {JLPT_LEVELS.map(({ level, image }, index) => (
-            <JlptLevelCard key={level} level={level} image={image} featured={index === 0} />
+            <JlptLevelCard key={level} level={level} image={image} featured={index === 0} delay={300 + index * 60} />
           ))}
         </div>
       </div>
