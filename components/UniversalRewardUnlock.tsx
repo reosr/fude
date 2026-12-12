@@ -312,6 +312,12 @@ export default function UniversalRewardUnlock() {
                   </span>
                 </div>
               )}
+              {(active.rarity || typeof active.amount === "number") && (
+                <div className="absolute bottom-[15%] left-1/2 z-20 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full border border-[#D7C28E]/45 bg-[#171719]/90 px-3 py-1 text-[8px] font-black tracking-[0.14em] text-[#F5DEAA] shadow-lg">
+                  {active.rarity && <span>{active.rarity.toUpperCase()}</span>}
+                  {typeof active.amount === "number" && <span>×{active.amount}</span>}
+                </div>
+              )}
             </div>
           )}
 
