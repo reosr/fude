@@ -2099,7 +2099,7 @@ export default function RankFrame({
           </span>
         ))} */}
 
-        
+
       </div>
 
       {/* Cincin utama */}
@@ -2120,6 +2120,8 @@ export default function RankFrame({
           }}
         />
       )}
+
+      
 
       <div
         className="absolute overflow-hidden rounded-full"
