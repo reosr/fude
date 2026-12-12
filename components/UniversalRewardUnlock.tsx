@@ -129,7 +129,7 @@ const UNLOCK_CSS = `
   height: min(56vw, 224px, 30svh);
 }
 .ru-profile-picture {
-  transform: scale(clamp(.78, calc(.54 + .054svh), 1));
+  transform: scale(1);
   transform-origin: center;
 }
 .ru-item-title { margin-top: clamp(0px, .7svh, 8px); }
@@ -177,6 +177,10 @@ const UNLOCK_CSS = `
     padding-top: clamp(10px, 1.8svh, 16px);
     padding-bottom: clamp(10px, 1.8svh, 16px);
   }
+  .ru-profile-picture { transform: scale(.9); }
+}
+@media (max-height: 520px) {
+  .ru-profile-picture { transform: scale(.78); }
 }
 @media (prefers-reduced-motion: reduce) {
   .ru-backdrop, .ru-sigil-a, .ru-sigil-b, .ru-sigil-glow, .ru-rays,
