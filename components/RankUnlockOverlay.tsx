@@ -5,6 +5,9 @@ import { Sparkles, Star } from "lucide-react";
 import RankFrame, { useRankSide } from "@/components/RankFrame";
 import {
   consumePendingRankUnlocks,
+  DEFAULT_PROFILE,
+  getFudeProfile,
+  PROFILE_UPDATED_EVENT,
   RANK_UNLOCK_EVENT,
   type RankUnlockNotice,
 } from "@/lib/gamification";
@@ -19,6 +22,16 @@ const PARTICLES = Array.from({ length: 18 }, (_, index) => {
     size: index % 3 === 0 ? 7 : 4,
   };
 });
+
+function getProfilePhotoStyle(profile: ReturnType<typeof getFudeProfile>): CSSProperties {
+  if (!profile.photoDataUrl) return {};
+  return {
+    backgroundImage: `url("${profile.photoDataUrl}")`,
+    backgroundSize: `${Math.max(100, (profile.photoZoom ?? 1) * 100)}% auto`,
+    backgroundPosition: `${profile.photoPositionX ?? 50}% ${profile.photoPositionY ?? 50}%`,
+    backgroundRepeat: "no-repeat",
+  };
+}
 
 const UNLOCK_CSS = `
 @keyframes ru-backdrop-in {
@@ -90,7 +103,6 @@ const UNLOCK_CSS = `
 .ru-backdrop { animation: ru-backdrop-in .48s ease-out both; }
 .ru-item-glow { animation: ru-item-glow 3.2s ease-in-out .6s infinite; }
 .ru-item-core { animation: ru-item-core 1.15s cubic-bezier(.16,.9,.25,1) .78s both; }
-.ru-item-label { animation: ru-item-label .8s ease-out 1.5s both; }
 .ru-item-twinkle { animation: ru-item-twinkle 2.2s ease-in-out infinite; }
 .ru-sigil-a { animation: ru-sigil-spin 28s linear infinite; }
 .ru-sigil-b { animation: ru-sigil-reverse 19s linear infinite; }
@@ -104,20 +116,21 @@ const UNLOCK_CSS = `
 .ru-button { animation: ru-button-in .55s ease-out 2.35s both; }
 @media (prefers-reduced-motion: reduce) {
   .ru-backdrop, .ru-sigil-a, .ru-sigil-b, .ru-sigil-glow, .ru-rays,
-  .ru-frame-reveal, .ru-core-flash, .ru-item-glow, .ru-item-core, .ru-item-label,
+  .ru-frame-reveal, .ru-core-flash, .ru-item-glow, .ru-item-core,
   .ru-item-twinkle, .ru-particle, .ru-title, .ru-shine, .ru-button {
     animation: none !important;
     transition: none !important;
   }
   .ru-frame-reveal, .ru-title, .ru-button { opacity: 1 !important; transform: none !important; filter: none !important; }
   .ru-core-flash, .ru-particle { display: none !important; }
-  .ru-item-glow, .ru-item-core, .ru-item-label { opacity: 1 !important; transform: none !important; filter: none !important; }
+  .ru-item-glow, .ru-item-core { opacity: 1 !important; transform: none !important; filter: none !important; }
 }
 `;
 
 export default function RankUnlockOverlay() {
   const [queue, setQueue] = useState<RankUnlockNotice[]>([]);
   const [ready, setReady] = useState(false);
+  const [profile, setProfile] = useState(DEFAULT_PROFILE);
   const side = useRankSide();
   const active = queue[0] ?? null;
   const activeId = active?.id ?? null;
@@ -136,6 +149,17 @@ export default function RankUnlockOverlay() {
     syncQueue();
     return () => window.removeEventListener(RANK_UNLOCK_EVENT, syncQueue);
   }, [syncQueue]);
+
+  useEffect(() => {
+    const refreshProfile = () => setProfile(getFudeProfile());
+    refreshProfile();
+    window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
+    window.addEventListener("storage", refreshProfile);
+    return () => {
+      window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
+      window.removeEventListener("storage", refreshProfile);
+    };
+  }, []);
 
   useEffect(() => {
     if (!activeId) {
@@ -227,18 +251,23 @@ export default function RankUnlockOverlay() {
                 <div className="absolute inset-[13%] rounded-full border border-[#E9D7AD]/20 shadow-[inset_0_0_28px_rgba(228,198,135,0.08)]" />
                 <div className="absolute inset-[20%] rounded-full border border-dashed border-[#E9D7AD]/20" />
 
-                <div className="ru-item-core relative z-10 flex flex-col items-center justify-center">
-                  <div className="relative mb-2 flex h-14 w-14 items-center justify-center rounded-full border border-[#F2DDAA]/40 bg-[radial-gradient(circle,rgba(255,245,215,0.2),rgba(191,155,91,0.06)_62%,transparent)] shadow-[0_0_28px_rgba(236,200,128,0.2)] sm:h-16 sm:w-16">
-                    <Sparkles size={30} strokeWidth={1.25} className="text-[#FFF0C4] drop-shadow-[0_0_12px_rgba(255,225,160,0.9)] sm:h-8 sm:w-8" />
-                    <span className="ru-item-twinkle absolute -right-1 top-0 text-[#FFF2C8]">✦</span>
-                    <span className="ru-item-twinkle absolute -bottom-1 -left-1 text-xs text-[#D9C5FF]">✧</span>
-                  </div>
-                  <span className="font-mincho text-4xl font-semibold tracking-[0.1em] text-[#F6E9C8] drop-shadow-[0_0_16px_rgba(255,230,180,0.35)] sm:text-5xl">
-                    {active.kanji}
-                  </span>
-                  <span className="ru-item-label mt-2 text-[8px] font-black uppercase text-[#DCC58F] sm:text-[9px]">
-                    AURA FRAME
-                  </span>
+                <div className="ru-item-core absolute inset-[24%] z-10 overflow-hidden rounded-full bg-[#171719] shadow-[0_0_30px_rgba(0,0,0,0.55)]">
+                  {profile.photoDataUrl ? (
+                    <div
+                      className="absolute inset-0"
+                      style={getProfilePhotoStyle(profile)}
+                      role="img"
+                      aria-label="Foto profil"
+                    />
+                  ) : (
+                    <div className="flex h-full w-full items-center justify-center bg-[radial-gradient(circle_at_35%_25%,#3A3540,#171719_68%)]">
+                      <span className="font-mincho text-5xl font-semibold text-[#F0E5C7] sm:text-6xl">
+                        {profile.avatar || "筆"}
+                      </span>
+                    </div>
+                  )}
+                  <div className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_35%_25%,rgba(255,255,255,0.22),transparent_48%)]" />
+                  <span className="ru-item-twinkle pointer-events-none absolute right-[18%] top-[18%] text-sm text-[#FFF2C8] drop-shadow-[0_0_8px_rgba(255,240,190,0.9)]">✦</span>
                 </div>
               </div>
             </RankFrame>
