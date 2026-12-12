@@ -9,7 +9,8 @@
     "lint": "eslint",
     "audit:sentences": "node scripts/audit-sentence-practice.mjs",
     "validate:jlpt": "node scripts/validate-jlpt.mjs",
-    "generate:jlpt-splits": "node scripts/split-jlpt-data.mjs"
+    "generate:jlpt-splits": "node scripts/split-jlpt-data.mjs",
+    "prebuild": "node scripts/split-jlpt-data.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
