@@ -1569,6 +1569,198 @@ type RankFrameProps = {
   children: ReactNode;
 };
 
+// ---------------------------------------------------------------------------
+// SISI LIGHT: pelengkap yang memberi "volume" di luar cincin (padanan sayap, lingkaran sihir,
+// dan kabut energi di sisi gelap). Gayanya sengaja tenang: cahaya, bulu, dan emas.
+// Hanya tampilan penuh (profil); mode ringkas (dock) tidak memakainya.
+// ---------------------------------------------------------------------------
+type LightExtra = {
+  wings: 0 | 1 | 2;
+  halo: boolean;
+  pillar: number;
+  motes: number;
+  feathers: number;
+  sigil: { n: number; k: number } | null;
+  glyphs: number;
+};
+
+const LIGHT_NONE: LightExtra = { wings: 0, halo: false, pillar: 0, motes: 0, feathers: 0, sigil: null, glyphs: 0 };
+
+// Sejajar dengan TIERS (indeks yang sama).
+const LIGHT_EXTRAS: LightExtra[] = [
+  LIGHT_NONE, // 0 Minarai
+  LIGHT_NONE, // 1 Kenshi
+  { ...LIGHT_NONE, motes: 3 }, // 2 Bushi
+  { ...LIGHT_NONE, halo: true, pillar: 0.3, motes: 4 }, // 3 Samurai
+  { ...LIGHT_NONE, halo: true, pillar: 0.4, motes: 5, sigil: { n: 6, k: 2 } }, // 4 Hatamoto
+  { ...LIGHT_NONE, halo: true, pillar: 0.5, sigil: { n: 6, k: 2 }, glyphs: 6 }, // 5 Daimyo
+  { ...LIGHT_NONE, wings: 1, pillar: 0.55, feathers: 3, sigil: { n: 7, k: 3 }, glyphs: 8 }, // 6 Shogun
+  { ...LIGHT_NONE, wings: 1, halo: true, pillar: 0.6, feathers: 4, sigil: { n: 8, k: 3 }, glyphs: 10 }, // 7 Tenkaichi
+  { ...LIGHT_NONE, wings: 2, halo: true, pillar: 0.65, feathers: 4, sigil: { n: 9, k: 4 }, glyphs: 12 }, // 8 Hao
+  { ...LIGHT_NONE, wings: 2, halo: true, pillar: 0.7, feathers: 5, sigil: { n: 10, k: 3 }, glyphs: 14 }, // 9 Ryujin
+  { ...LIGHT_NONE, wings: 2, halo: true, pillar: 0.75, feathers: 6, sigil: { n: 12, k: 5 }, glyphs: 16 }, // 10 Mugen
+];
+
+const LIGHT_GLYPHS = "光聖神天輝護祈福浄明陽徳";
+// Posisi awal bulu: [x %, y %, geser samping px]
+const FEATHER_SPOTS: [number, number, number][] = [
+  [-8, 40, 16], [104, 34, -14], [-2, 62, 22], [98, 58, -20], [12, 22, 12], [88, 20, -10],
+];
+
+// Sepasang sayap cahaya: bulu putih bertepi emas, mengepak pelan (animasi rf-d-wing yang sama dengan sisi gelap).
+function LightWingPair({ tips, width, top }: { tips: [number, number][]; width: number; top: string }) {
+  const height = width * 0.8;
+  const blade = ([tx, ty]: [number, number]) => {
+    const mx = (100 + tx) / 2;
+    const my = (46 + ty) / 2;
+    return `M100 46 Q ${mx} ${my - 9} ${tx} ${ty} Q ${mx + 6} ${my + 7} 100 54 Z`;
+  };
+  const edge = tips[0];
+
+  return (
+    <>
+      {[false, true].map((mirror) => (
+        <span
+          key={String(mirror)}
+          className="absolute"
+          style={{
+            ...(mirror ? { right: `${-(width - 10)}%` } : { left: `${-(width - 10)}%` }),
+            top,
+            width: `${width}%`,
+            height: `${height}%`,
+            transform: mirror ? "scaleX(-1)" : undefined,
+          }}
+        >
+          <svg
+            viewBox="0 0 100 80"
+            className="rf-d-wing rf-lwing absolute inset-0 h-full w-full overflow-visible"
+            style={{ transformOrigin: "100% 57%" }}
+          >
+            <path d={tips.map(blade).join(" ")} fill="rgba(255,251,238,0.94)" stroke="rgb(214,160,40)" strokeWidth="0.9" strokeLinejoin="round" />
+            {tips.map(([tx, ty], i) => (
+              <path key={i} d={`M100 48 L ${tx + 7} ${ty}`} stroke="rgba(214,160,40,0.5)" strokeWidth="0.6" strokeLinecap="round" />
+            ))}
+            <path d={`M100 46 Q 68 ${edge[1] + 2} ${edge[0] + 18} ${edge[1] + 2}`} fill="none" stroke="#fff" strokeOpacity="0.95" strokeWidth="1.1" strokeLinecap="round" />
+          </svg>
+        </span>
+      ))}
+    </>
+  );
+}
+
+function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }) {
+  const x = LIGHT_EXTRAS[tierIndex] ?? LIGHT_EXTRAS[LIGHT_EXTRAS.length - 1];
+  if (!x.wings && !x.halo && !x.pillar && !x.motes && !x.feathers && !x.sigil && !x.glyphs) return null;
+
+  return (
+    <div aria-hidden className="pointer-events-none absolute inset-0">
+      {/* Kabut cahaya yang naik di belakang foto */}
+      {x.pillar > 0 && (
+        <span
+          className="rf-lpillar rf-breathe absolute rounded-full"
+          style={{
+            left: "-18%",
+            right: "-18%",
+            top: "-70%",
+            bottom: "-4%",
+            background: `radial-gradient(ellipse 50% 62% at 50% 64%, rgba(255,246,214,${(0.5 * x.pillar).toFixed(2)}) 0%, rgba(var(--rf-c),${(0.26 * x.pillar).toFixed(2)}) 48%, transparent 100%)`,
+          }}
+        />
+      )}
+
+      {/* Mandala suci: bintang berputar + cincin ganda yang berlawanan arah */}
+      {x.sigil && (
+        <>
+          <svg
+            viewBox="-100 -100 200 200"
+            className="rf-a-spin rf-lstar absolute overflow-visible"
+            style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", opacity: 0.6, animationDuration: "90s" }}
+          >
+            <path d={starPath(x.sigil.n, x.sigil.k, 96)} fill="none" stroke="currentColor" strokeWidth="0.9" strokeLinejoin="round" />
+          </svg>
+          <svg
+            viewBox="-100 -100 200 200"
+            className="rf-a-spin rf-a-rev rf-lstar absolute overflow-visible"
+            style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", opacity: 0.65, animationDuration: "140s" }}
+          >
+            <circle r="100" fill="none" stroke="currentColor" strokeWidth="1" />
+            <circle r="87" fill="none" stroke="currentColor" strokeWidth="0.8" strokeDasharray="2 5" />
+          </svg>
+        </>
+      )}
+
+      {/* Pita aksara kanji di antara dua cincin */}
+      {x.glyphs > 0 && (
+        <span className="rf-a-spin absolute" style={{ inset: "-17%", animationDuration: "120s" }}>
+          {Array.from({ length: x.glyphs }, (_, i) => {
+            const deg = (360 / x.glyphs) * i;
+            const rad = (deg * Math.PI) / 180;
+            return (
+              <i
+                key={i}
+                className="rf-lglyph"
+                style={{
+                  left: `${50 + 50 * Math.cos(rad)}%`,
+                  top: `${50 - 50 * Math.sin(rad)}%`,
+                  transform: `translate(-50%, -50%) rotate(${90 - deg}deg)`,
+                }}
+              >
+                {LIGHT_GLYPHS[i % LIGHT_GLYPHS.length]}
+              </i>
+            );
+          })}
+        </span>
+      )}
+
+      {/* Sayap cahaya */}
+      {x.wings > 0 && (
+        <>
+          <LightWingPair tips={x.wings === 1 ? WING_TIPS.slice(1, 5) : WING_TIPS} width={x.wings === 1 ? 34 : 40} top="6%" />
+        </>
+      )}
+
+      {/* Debu cahaya naik */}
+      {Array.from({ length: x.motes }, (_, i) => (
+        <span
+          key={`m${i}`}
+          className="rf-rise"
+          style={{
+            left: `${RISE_POSITIONS[i % RISE_POSITIONS.length]}%`,
+            top: "58%",
+            animationDelay: `${i * 0.55}s`,
+            animationDuration: `${3.2 + (i % 3) * 0.5}s`,
+          }}
+        />
+      ))}
+
+      {/* Bulu yang jatuh pelan */}
+      {FEATHER_SPOTS.slice(0, x.feathers).map(([fx, fy, drift], i) => (
+        <i
+          key={`f${i}`}
+          className="rf-feather"
+          style={
+            {
+              left: `${fx}%`,
+              top: `${fy}%`,
+              animationDelay: `${i * 1.3}s`,
+              animationDuration: `${5 + (i % 3) * 0.8}s`,
+              "--fx": `${drift}px`,
+            } as CSSProperties
+          }
+        />
+      ))}
+
+      {/* Halo melayang (lebih tinggi bila ada mahkota) */}
+      {x.halo && (
+        <span
+          className="rf-lhalo rf-crown"
+          style={{ top: crown ? "-34%" : "-20%", transform: "translateX(-50%)" }}
+        />
+      )}
+    </div>
+  );
+}
+
 const RISE_POSITIONS = [14, 30, 46, 62, 78, 90, 54];
 
 export default function RankFrame({
