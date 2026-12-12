@@ -125,6 +125,61 @@ function DockIcon({ children }: { children: ReactNode }) {
 /* Component                                                           */
 /* ------------------------------------------------------------------ */
 
+// Angka yang naik/turun halus menuju target (dipakai untuk ring XP).
+// Saat naik level (target lebih kecil dari nilai sekarang), ring mulai lagi dari 0.
+function useAnimatedValue(target: number, duration = 900) {
+  const [value, setValue] = useState(0);
+  const valueRef = useRef(0);
+
+  useEffect(() => {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) {
+      valueRef.current = target;
+      setValue(target);
+      return;
+    }
+
+    const from = target < valueRef.current ? 0 : valueRef.current;
+    const startedAt = performance.now();
+    let frame = 0;
+
+    const tick = (now: number) => {
+      const t = Math.min(1, (now - startedAt) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      const next = from + (target - from) * eased;
+      valueRef.current = next;
+      setValue(next);
+      if (t < 1) frame = requestAnimationFrame(tick);
+    };
+
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [target, duration]);
+
+  return value;
+}
+
+// Cahaya berdenyut di sekeliling ring XP. Mati otomatis bila pengguna memilih reduced motion.
+const RING_GLOW_CSS = `
+@keyframes fude-ring-glow {
+  0%, 100% {
+    box-shadow: 0 0 6px 0 color-mix(in srgb, var(--fude-primary) 40%, transparent),
+                0 0 14px 1px color-mix(in srgb, var(--fude-primary) 18%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 10px 1px color-mix(in srgb, var(--fude-primary) 65%, transparent),
+                0 0 22px 3px color-mix(in srgb, var(--fude-primary) 32%, transparent);
+  }
+}
+.fude-ring-glow { animation: fude-ring-glow 2.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .fude-ring-glow {
+    animation: none;
+    box-shadow: 0 0 10px 0 color-mix(in srgb, var(--fude-primary) 45%, transparent);
+  }
+}
+`;
+
 type Panel = "menu" | "translate" | "theme" | null;
 
 export default function BottomNav() {
@@ -140,6 +195,7 @@ export default function BottomNav() {
   const [profile, setProfile] = useState<FudeProfile>({ name: "Pelajar Fude", avatar: "筆" });
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
+  const ringPercent = useAnimatedValue(levelInfo.progressPercent);
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
   const [tip, setTip] = useState<{ label: string; x: number } | null>(null);
 
@@ -294,6 +350,7 @@ export default function BottomNav() {
 
   return (
     <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:pb-5">
+      <style>{RING_GLOW_CSS}</style>
       <div
         ref={rootRef}
         className="pointer-events-auto relative max-w-full"
@@ -461,9 +518,9 @@ export default function BottomNav() {
             className={HANDLE + (open ? HANDLE_OPEN : HANDLE_CLOSED)}
           >
             <span
-              className="flex h-full w-full items-center justify-center rounded-full p-[3px]"
+              className="fude-ring-glow flex h-full w-full items-center justify-center rounded-full p-[3px]"
               style={{
-                background: `conic-gradient(var(--fude-primary) ${levelInfo.progressPercent}%, var(--fude-border) 0)`,
+                background: `conic-gradient(var(--fude-primary) ${ringPercent}%, var(--fude-border) 0)`,
               }}
             >
 
