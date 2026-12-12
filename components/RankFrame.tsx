@@ -2036,7 +2036,32 @@ export default function RankFrame({
           />
         )}
 
-        
+        {!isAura && tier.orbits.map((orbit, orbitIndex) => (
+          <span
+            key={orbitIndex}
+            className={"rf-a-spin absolute " + (orbit.reverse ? "rf-a-rev" : "")}
+            style={{
+              inset: -(orbitPad + orbitIndex * orbitStep),
+              animationDuration: `${orbit.seconds}s`,
+            }}
+          >
+            {Array.from({ length: orbit.count }, (_, dotIndex) => {
+              const radians = (((360 / orbit.count) * dotIndex + orbitIndex * 40) * Math.PI) / 180;
+              return (
+                <i
+                  key={dotIndex}
+                  className="rf-dot"
+                  style={{
+                    left: `${50 + 50 * Math.cos(radians)}%`,
+                    top: `${50 - 50 * Math.sin(radians)}%`,
+                    width: dotSize,
+                    height: dotSize,
+                  }}
+                />
+              );
+            })}
+          </span>
+        ))}
       </div>
 
       {/* Cincin utama */}
