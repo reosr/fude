@@ -5,7 +5,8 @@ import type { ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { extractKanaFromReactNode } from "@/lib/japanese-text";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
-import { Play, Square, User, Volume2 } from "lucide-react";
+import { User } from "lucide-react";
+import AudioButton from "@/components/AudioButton";
 
 export interface IrodoriSpeaker {
   id: string;
@@ -236,18 +237,15 @@ export default function IrodoriConversation({
 
 {availableAudioCount > 0 && (
           <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
+            <AudioButton
               onClick={() => void playAll()}
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#C93438] px-4 py-2 text-[10px] font-bold text-white transition-colors hover:bg-[#B02A2E]"
-            >
-              {isPlaying ? (
-                <Square size={13} fill="currentColor" />
-              ) : (
-                <Play size={13} fill="currentColor" />
-              )}
+              playing={isPlaying}
+              ariaLabel={isPlaying ? "Hentikan semua dialog" : "Putar semua dialog"}
+              variant="icon"
+            />
+            <span className="text-[10px] font-bold text-[#D9B66D]">
               {isPlaying ? "Hentikan" : "Putar Semua"}
-            </button>
+            </span>
           </div>
         )}
       </div>
@@ -259,10 +257,17 @@ export default function IrodoriConversation({
               <p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">LATIHAN MENYIMAK</p>
               <p className="mt-1 text-xs leading-5 text-[#C5C0B7]">Dengarkan percakapan, lalu pilih arti ucapan {targetSpeaker}.</p>
             </div>
-            <button type="button" onClick={() => { setListeningAnswer(null); void playAll(); }} className="inline-flex items-center gap-2 rounded-lg bg-[#C93438] px-3 py-2.5 text-[10px] font-bold text-white transition-colors hover:bg-[#B02A2E]">
-              {isPlaying ? <Square size={12} fill="currentColor" /> : <Play size={12} fill="currentColor" />}
-              {isPlaying ? "Hentikan" : "Dengarkan dialog"}
-            </button>
+            <div className="flex items-center gap-2">
+              <AudioButton
+                onClick={() => { setListeningAnswer(null); void playAll(); }}
+                playing={isPlaying}
+                ariaLabel={isPlaying ? "Hentikan dialog" : "Dengarkan dialog"}
+                variant="icon"
+              />
+              <span className="text-[10px] font-bold text-[#D9B66D]">
+                {isPlaying ? "Hentikan" : "Dengarkan dialog"}
+              </span>
+            </div>
           </div>
           <p className="mt-3 text-xs font-semibold text-[#EAE6DD]">Apa maksud ucapan {targetSpeaker} dalam percakapan tadi?</p>
           <div className="mt-2 grid gap-2 sm:grid-cols-2">
@@ -328,20 +333,21 @@ export default function IrodoriConversation({
               }`}
             >
               <div className="flex items-start gap-3">
-                <button
-                  type="button"
-                  onClick={() => void playOne(index)}
+                <AudioButton
+                  onClick={() => {
+                    if (isActive && isPlaying) stopAudio();
+                    else void playOne(index);
+                  }}
+                  playing={isActive && isPlaying}
                   disabled={!utterance.audioSrc}
-                  aria-label={`Putar dialog ${index + 1}, ${speaker?.name ?? utterance.speakerId}`}
-                  title={
-                    utterance.audioSrc
-                      ? "Putar kalimat ini"
-                      : "Audio belum tersedia"
+                  ariaLabel={
+                    isActive && isPlaying
+                      ? "Hentikan audio dialog"
+                      : `Putar dialog ${index + 1}, ${speaker?.name ?? utterance.speakerId}`
                   }
-                  className="mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/[0.07] bg-[#302D29] text-[#D9B66D] transition-colors hover:border-[#C93438]/50 hover:bg-[#C93438] hover:text-white disabled:cursor-not-allowed disabled:opacity-35"
-                >
-                  <Volume2 size={16} />
-                </button>
+                  variant="icon"
+                  className="mt-1 shrink-0"
+                />
 
                 <div className="min-w-0 flex-1">
                   <p className="text-[10px] font-bold text-[#D9B66D]">
