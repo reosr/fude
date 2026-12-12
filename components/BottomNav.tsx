@@ -41,7 +41,15 @@ import {
   type FudeThemeId,
 } from "@/lib/gamification";
 import { FUDE_THEME_OPTIONS } from "@/lib/fude-themes";
-import RankFrame, { getRankTier, setRankSide, useRankSide, type RankSide } from "@/components/RankFrame";
+import RankFrame, {
+  getRankTier,
+  setRankSide,
+  setRankVariant,
+  useRankSide,
+  useRankVariant,
+  type RankFrameVariant,
+  type RankSide,
+} from "@/components/RankFrame";
 
 /* ------------------------------------------------------------------ */
 /* Data                                                                */
@@ -190,32 +198,83 @@ const SIDE_OPTIONS: { id: RankSide; label: string; kanji: string; icon: LucideIc
   { id: "dark", label: "Gelap", kanji: "闇", icon: Moon },
 ];
 
-// Pilihan sisi bingkai (cahaya / gelap). Dipakai di menu HP dan panel desktop.
-function SideChoice({ side, onSelect }: { side: RankSide; onSelect: (next: RankSide) => void }) {
+// Gaya hanya berlaku di sisi cahaya (sisi gelap hanya punya satu gaya).
+const VARIANT_OPTIONS: { id: RankFrameVariant; label: string }[] = [
+  { id: "ring", label: "Cincin" },
+  { id: "aura", label: "Aura" },
+];
+
+function ChoiceButton({
+  selected,
+  onClick,
+  children,
+}: {
+  selected: boolean;
+  onClick: () => void;
+  children: ReactNode;
+}) {
   return (
-    <div role="group" aria-label="Pilih sisi bingkai" className="grid grid-cols-2 gap-1.5">
-      {SIDE_OPTIONS.map((option) => {
-        const Icon = option.icon;
-        const isSelected = side === option.id;
-        return (
-          <button
-            key={option.id}
-            type="button"
-            aria-pressed={isSelected}
-            onClick={() => onSelect(option.id)}
-            className={
-              "flex min-h-11 items-center justify-center gap-1.5 rounded-xl border px-2.5 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] " +
-              (isSelected
-                ? "border-[var(--fude-primary)]/50 " + ITEM_ACTIVE
-                : "border-[var(--fude-border)] " + ITEM_IDLE)
-            }
-          >
-            <Icon size={16} strokeWidth={2} aria-hidden />
-            {option.label}
-            <span aria-hidden className="font-serif text-[11px] opacity-70">{option.kanji}</span>
-          </button>
-        );
-      })}
+    <button
+      type="button"
+      aria-pressed={selected}
+      onClick={onClick}
+      className={
+        "flex min-h-11 items-center justify-center gap-1.5 rounded-xl border px-2.5 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] " +
+        (selected
+          ? "border-[var(--fude-primary)]/50 " + ITEM_ACTIVE
+          : "border-[var(--fude-border)] " + ITEM_IDLE)
+      }
+    >
+      {children}
+    </button>
+  );
+}
+
+const CHOICE_LABEL = "mb-1.5 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]";
+
+// Pilihan bingkai: sisi (cahaya / gelap) dan, khusus sisi cahaya, gaya (cincin / aura).
+// Dipakai di menu HP dan panel desktop.
+function FrameChoice({
+  side,
+  variant,
+  onSide,
+  onVariant,
+}: {
+  side: RankSide;
+  variant: RankFrameVariant;
+  onSide: (next: RankSide) => void;
+  onVariant: (next: RankFrameVariant) => void;
+}) {
+  return (
+    <div className="space-y-2.5">
+      <div>
+        <p className={CHOICE_LABEL}>Sisi</p>
+        <div role="group" aria-label="Pilih sisi bingkai" className="grid grid-cols-2 gap-1.5">
+          {SIDE_OPTIONS.map((option) => {
+            const Icon = option.icon;
+            return (
+              <ChoiceButton key={option.id} selected={side === option.id} onClick={() => onSide(option.id)}>
+                <Icon size={16} strokeWidth={2} aria-hidden />
+                {option.label}
+                <span aria-hidden className="font-serif text-[11px] opacity-70">{option.kanji}</span>
+              </ChoiceButton>
+            );
+          })}
+        </div>
+      </div>
+
+      {side === "light" && (
+        <div>
+          <p className={CHOICE_LABEL}>Gaya</p>
+          <div role="group" aria-label="Pilih gaya bingkai" className="grid grid-cols-2 gap-1.5">
+            {VARIANT_OPTIONS.map((option) => (
+              <ChoiceButton key={option.id} selected={variant === option.id} onClick={() => onVariant(option.id)}>
+                {option.label}
+              </ChoiceButton>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -236,6 +295,7 @@ export default function BottomNav() {
   const ringPercent = useAnimatedValue(levelInfo.progressPercent);
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
   const side = useRankSide();
+  const variant = useRankVariant();
   const [tip, setTip] = useState<{ label: string; x: number } | null>(null);
 
   const rootRef = useRef<HTMLDivElement | null>(null);
@@ -344,9 +404,18 @@ export default function BottomNav() {
     closeDock();
   };
 
+  // Di desktop dock tetap terbuka (bulatan avatar masih terlihat, jadi perubahan langsung terlihat
+  // dan sisi + gaya bisa dipilih berurutan). Di HP bulatan tersembunyi saat dock terbuka, jadi ditutup.
+  const afterFramePick = () => {
+    if (!window.matchMedia("(min-width: 768px)").matches) closeDock();
+  };
   const selectSide = (next: RankSide) => {
     setRankSide(next);
-    closeDock();
+    afterFramePick();
+  };
+  const selectVariant = (next: RankFrameVariant) => {
+    setRankVariant(next);
+    afterFramePick();
   };
 
   // Hover hanya berlaku untuk mouse; sentuhan harus lewat tap.
@@ -389,7 +458,7 @@ export default function BottomNav() {
 
   const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
   const SideIcon = side === "dark" ? Moon : Sun;
-  const sideLabel = `Sisi: ${side === "dark" ? "Gelap" : "Cahaya"}`;
+  const sideLabel = `Bingkai: ${side === "dark" ? "Gelap" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin"}`;
   const rankTier = getRankTier(levelInfo.level);
 
   const toolClass = (isOpen: boolean) =>
@@ -422,7 +491,7 @@ export default function BottomNav() {
             }
           >
             {panel === "menu" && (
-              <div id="fude-dock-panel" className={PANEL + " w-48 p-1.5"}>
+              <div id="fude-dock-panel" className={PANEL + " w-56 p-1.5"}>
 
                 <button
                   type="button"
@@ -441,10 +510,10 @@ export default function BottomNav() {
                   Tema
                 </button>
                 <div className="mt-1.5 border-t border-[var(--fude-border)] px-1 pb-0.5 pt-2">
-                  <p className="mb-1.5 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]">
-                    Sisi bingkai
+                  <p className="mb-2 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]">
+                    Bingkai
                   </p>
-                  <SideChoice side={side} onSelect={selectSide} />
+                  <FrameChoice side={side} variant={variant} onSide={selectSide} onVariant={selectVariant} />
                 </div>
               </div>
             )}
@@ -535,16 +604,16 @@ export default function BottomNav() {
             {panel === "side" && (
               <section
                 id="fude-dock-panel"
-                aria-label="Pilih sisi bingkai"
-                className={PANEL + " w-[min(17rem,calc(100vw-1.5rem))] p-2.5"}
+                aria-label="Pilih bingkai"
+                className={PANEL + " w-[min(18rem,calc(100vw-1.5rem))] p-2.5"}
               >
                 <div className="mb-2 flex items-center justify-between px-1">
-                  <p className="text-xs font-bold text-[var(--fude-text)]">Sisi bingkai</p>
+                  <p className="text-xs font-bold text-[var(--fude-text)]">Bingkai</p>
                   <span className="text-[10px] text-[var(--fude-text-muted)]">
-                    {side === "dark" ? "Gelap" : "Cahaya"}
+                    {side === "dark" ? "Gelap" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin"}
                   </span>
                 </div>
-                <SideChoice side={side} onSelect={selectSide} />
+                <FrameChoice side={side} variant={variant} onSide={selectSide} onVariant={selectVariant} />
               </section>
             )}
           </div>
@@ -712,7 +781,7 @@ export default function BottomNav() {
           </button>
           <button
             type="button"
-            aria-label={`Sisi bingkai (${side === "dark" ? "gelap" : "cahaya"})`}
+            aria-label={`Bingkai (${side === "dark" ? "gelap" : "cahaya"})`}
             onPointerEnter={showTip(sideLabel)}
             onPointerLeave={hideTip}
             aria-expanded={panel === "side"}
@@ -727,7 +796,7 @@ export default function BottomNav() {
           {/* HP: satu tombol "Alat" supaya dock tetap muat */}
           <button
             type="button"
-            aria-label="Menu: terjemahan, tema, dan sisi bingkai"
+            aria-label="Menu: terjemahan, tema, dan bingkai"
             aria-expanded={panel !== null}
             aria-controls={panel !== null ? "fude-dock-panel" : undefined}
             tabIndex={open ? 0 : -1}
