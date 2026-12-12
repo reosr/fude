@@ -1332,6 +1332,19 @@ function DarkFrame({
         {children}
       </div>
 
+            {look.orbs > 0 && (
+        <SpiritOrbs
+          kind="dark"
+          tierIndex={tierIndex}
+          count={Math.min(look.orbs, compact ? 4 : 10)}
+          color={c}
+          accent={a}
+          hot={hot}
+          compact={compact}
+          prism={look.prism}
+        />
+      )}
+
       {look.crown && <Crown kind={look.crown} />}
 
       <BeyondStars count={stars} compact={compact} />
