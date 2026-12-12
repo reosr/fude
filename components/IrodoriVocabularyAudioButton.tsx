@@ -77,11 +77,17 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
     if (matchingUrls.length === 1) audioSrc = matchingUrls[0];
   }
 
-  if (!audioSrc) return null;
+  // Jika rekaman belum tersedia, gunakan bacaan kana yang sudah tercantum
+  // pada materi sebagai fallback TTS agar tombol tetap tersedia.
+  if (!audioSrc && !kana) return null;
 
   return (
     <div className="mt-2 flex justify-end">
-      <PracticalAudioButton src={audioSrc} label="Dengar" />
+      <PracticalAudioButton
+        src={audioSrc}
+        fallbackText={audioSrc ? undefined : kana}
+        label="Dengar"
+      />
     </div>
   );
 }
