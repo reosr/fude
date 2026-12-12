@@ -130,7 +130,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   return (
     <>
       {/* HERO SECTION */}
-      <div className="fude-home-hero relative bg-[#1E1D1B] border border-[#33312E] rounded-3xl overflow-hidden shadow-2xl h-64 md:h-80 flex flex-col justify-center px-8 md:px-12">
+      <div className="fude-home-hero relative bg-[#1E1D1B] border border-[#33312E] rounded-3xl overflow-hidden shadow-2xl min-h-[16rem] md:h-80 flex flex-col justify-center px-6 py-8 md:px-12 md:py-0">
         <div className="absolute inset-0 z-0">
           <Image
             src={heroBg}
@@ -143,15 +143,17 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
           <div className="fude-home-hero-overlay absolute inset-0 bg-gradient-to-r from-[#121110] via-[#121110]/80 to-transparent"></div>
         </div>
 
-        <div className="relative z-10 flex items-center gap-5 md:gap-8">
+        {/* HP: avatar + judul di baris atas, bar XP dan lencana selebar kartu di bawahnya.
+            Desktop: avatar di kiri, semua teks bertumpuk di kanan. */}
+        <div className="relative z-10 grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-4 md:gap-x-8 md:gap-y-3">
           <Link
             href="/profil"
             aria-label="Buka profil"
-            className="relative block shrink-0 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EAE6DD]"
+            className="relative ml-3 block shrink-0 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EAE6DD] md:row-span-3 md:ml-0"
           >
             <RankFrame
               level={levelInfo.level}
-              className="h-[104px] w-[104px]"
+              className="h-[84px] w-[84px] md:h-[104px] md:w-[104px]"
               innerBackground="#121110"
               overlay={
                 <span
@@ -179,37 +181,39 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
             </RankFrame>
           </Link>
 
-          <div className="min-w-0">
-            <h2 className="fude-home-hero-title text-3xl md:text-5xl font-bold text-[#EAE6DD] mb-2 font-mincho">
+          <div className="min-w-0 md:col-start-2">
+            <h2 className="fude-home-hero-title text-2xl sm:text-3xl md:text-5xl font-bold text-[#EAE6DD] mb-1 md:mb-2 font-mincho whitespace-nowrap">
               おかえりなさい
             </h2>
-            <p className="fude-home-hero-subtitle text-base md:text-lg text-[#A3A099] mb-4">
+            <p className="fude-home-hero-subtitle text-sm md:text-lg text-[#A3A099]">
               Selamat datang kembali, Pejuang N1.
             </p>
-            <div className="mb-4 flex max-w-xs items-center gap-3">
+          </div>
+
+          <div className="col-span-2 flex items-center gap-3 md:col-span-1 md:col-start-2 md:max-w-xs">
+            <div
+              className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#33312E]"
+              role="progressbar"
+              aria-label="Progres EXP menuju level berikutnya"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={Math.round(levelInfo.progressPercent)}
+            >
               <div
-                className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#33312E]"
-                role="progressbar"
-                aria-label="Progres EXP menuju level berikutnya"
-                aria-valuemin={0}
-                aria-valuemax={100}
-                aria-valuenow={Math.round(levelInfo.progressPercent)}
-              >
-                <div
-                  className="h-full rounded-full transition-[width] duration-1000 motion-reduce:transition-none"
-                  style={{
-                    width: `${barOn ? levelInfo.progressPercent : 0}%`,
-                    background: `rgb(${rankStyle.color})`,
-                  }}
-                />
-              </div>
-              <span className="whitespace-nowrap text-xs tabular-nums text-[#A3A099]">
-                {levelInfo.currentExp} / {levelInfo.requiredExp} XP
-              </span>
+                className="h-full rounded-full transition-[width] duration-1000 motion-reduce:transition-none"
+                style={{
+                  width: `${barOn ? levelInfo.progressPercent : 0}%`,
+                  background: `rgb(${rankStyle.color})`,
+                }}
+              />
             </div>
-            <div className="flex gap-3">
-              <LevelBadge currentBab={currentBab} />
-            </div>
+            <span className="whitespace-nowrap text-xs tabular-nums text-[#A3A099]">
+              {levelInfo.currentExp} / {levelInfo.requiredExp} XP
+            </span>
+          </div>
+
+          <div className="col-span-2 flex md:col-span-1 md:col-start-2">
+            <LevelBadge currentBab={currentBab} />
           </div>
         </div>
 
