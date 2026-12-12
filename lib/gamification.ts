@@ -1,5 +1,5 @@
 import { notifyFudeLocalDataChanged } from "./supabase/events";
-import { getProgress } from "./progress";
+import { getN3Progress, getProgress } from "./progress";
 
 // =====================================================
 // STORAGE KEYS
@@ -45,10 +45,13 @@ const TOKEN_ECONOMY_ENABLED = false;
 export const XP_PER_LEVEL = 500;
 export const XP_LEVEL_INCREMENT = 100;
 
-// EXP rewards lama tetap dipertahankan.
-export const BAB_COMPLETION_XP = 100;
-export const JLPT_COMPLETION_XP = 50;
-export const JLPT_HIGH_SCORE_BONUS_XP = 25;
+// Reward EXP diperbarui agar penyelesaian materi terasa lebih bermakna.
+export const BAB_COMPLETION_XP = 1_000;
+export const JLPT_COMPLETION_XP = 500;
+export const JLPT_HIGH_SCORE_BONUS_XP = 250;
+export const IRODORI_LESSON_COMPLETION_XP = 100;
+export const READING_STORY_COMPLETION_XP = 50;
+export const PRACTICAL_CATEGORY_COMPLETION_XP = 100;
 
 // Token rewards.
 export const CHAPTER_TOKEN_REWARD = 50;
@@ -351,7 +354,7 @@ export const RANKS = [
   { name: "Mugen", kanji: "無限", from: 66 },
   { name: "Tenjin", kanji: "天神", from: 78 },
   { name: "Kensei", kanji: "剣聖", from: 91 },
-  { name: "Kami", kanji: "神", from: 105 },
+  { name: "Nihonjin", kanji: "日本人", from: 105 },
 ] as const;
 
 export type FudeRank = (typeof RANKS)[number];
@@ -443,14 +446,79 @@ export function getLevelInfo(totalXp: number): LevelInfo {
 // INITIALIZE LEGACY EXP
 // =====================================================
 
-// Migrasi EXP lama hanya dilakukan satu kali.
+const LEGACY_BAB_COMPLETION_XP = 100;
+const LEGACY_JLPT_COMPLETION_XP = 50;
+const N3_BAB_OFFSET = 50;
+const MAX_N3_BAB_PROGRESS = 99;
+
+type StoredJlptResult = {
+  setId: string;
+  completed: boolean;
+  scorePercent: number;
+  hasHighScoreReward: boolean;
+};
+
+function readStoredIds(key: string, field: string): string[] {
+  try {
+    const raw = localStorage.getItem(key);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as Record<string, unknown>;
+    const value = parsed?.[field];
+    if (!Array.isArray(value)) return [];
+    return Array.from(new Set(value.filter(
+      (item): item is string => typeof item === "string" && item.length > 0
+    )));
+  } catch {
+    return [];
+  }
+}
+
+function readStoredJlptResults(rewards: Set<string>, events: Map<string, FudeXpEvent>): StoredJlptResult[] {
+  const results: StoredJlptResult[] = [];
+
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
+    if (!key?.startsWith("jlpt_result_")) continue;
+
+    const setId = key.slice("jlpt_result_".length);
+    if (!setId) continue;
+
+    try {
+      const raw = localStorage.getItem(key);
+      const result = raw ? JSON.parse(raw) : null;
+      if (!result || typeof result !== "object") continue;
+
+      const completed = result.completedOnce === true || result.isFinished === true;
+      const storedPercent = Number(result.scorePercent);
+      const scorePercent = Number.isFinite(storedPercent)
+        ? (storedPercent >= 0 && storedPercent <= 1 ? storedPercent * 100 : storedPercent)
+        : result.isPerfect === true ? 100 : 0;
+      const highScoreId = `jlpt-high-score:${setId}`;
+
+      results.push({
+        setId,
+        completed,
+        scorePercent,
+        hasHighScoreReward:
+          result.isPerfect === true ||
+          scorePercent >= 80 ||
+          rewards.has(highScoreId) ||
+          events.has(highScoreId),
+      });
+    } catch {
+      // Abaikan hasil JLPT lama yang tidak valid.
+    }
+  }
+
+  return results;
+}
+
 function initializeXp(): void {
   if (typeof window === "undefined") return;
 
   if (localStorage.getItem(XP_KEY) !== null) {
     // Versi lama dapat memiliki saldo EXP tanpa ledger klaim.
-    // Rekonstruksi penanda dari progres/hasil yang tersimpan tanpa
-    // menambah EXP lagi, agar reward lama tidak bisa diklaim ulang.
+    // Rekonstruksi penanda dari progres/hasil tersimpan tanpa mengubah saldo.
     let hasValidXpLedger = false;
     try {
       const rawLedger = localStorage.getItem(XP_REWARDS_KEY);
@@ -469,26 +537,26 @@ function initializeXp(): void {
         ? Math.max(0, Math.floor(progress) - 1)
         : 0;
 
-      for (let bab = 1; bab <= completedBab; bab++) {
+      for (let bab = 1; bab <= completedBab; bab += 1) {
         migratedRewards.add(`bab:${bab}`);
       }
 
-      for (let i = 0; i < localStorage.length; i++) {
-        const key = localStorage.key(i);
-        if (!key?.startsWith("jlpt_result_")) continue;
+      const n3Progress = Number(getN3Progress());
+      const completedN3Bab = Number.isFinite(n3Progress)
+        ? Math.min(MAX_N3_BAB_PROGRESS, Math.max(0, Math.floor(n3Progress) - 1))
+        : 0;
+      for (let chapter = 1; chapter <= completedN3Bab; chapter += 1) {
+        migratedRewards.add(`bab:${N3_BAB_OFFSET + chapter}`);
+      }
 
-        try {
-          const raw = localStorage.getItem(key);
-          const result = raw ? JSON.parse(raw) : null;
-          if (
-            result?.completedOnce === true ||
-            result?.isFinished === true
-          ) {
-            const setId = key.slice("jlpt_result_".length);
-            if (setId) migratedRewards.add(`jlpt:${setId}`);
-          }
-        } catch {
-          // Lewati hasil JLPT lama yang tidak valid.
+      const eventMap = new Map(readXpEvents().map((event) => [event.id, event]));
+      const jlptResults = readStoredJlptResults(migratedRewards, eventMap);
+      for (const result of jlptResults) {
+        if (!result.completed) continue;
+        migratedRewards.add(`jlpt:${result.setId}`);
+        migratedRewards.add(`jlpt-completion:${result.setId}`);
+        if (result.hasHighScoreReward) {
+          migratedRewards.add(`jlpt-high-score:${result.setId}`);
         }
       }
 
@@ -501,56 +569,190 @@ function initializeXp(): void {
     return;
   }
 
+  // XP_KEY belum pernah dibuat: inisialisasi dengan tarif lama terlebih dahulu.
+  // syncCompletedActivityXp() akan memberikan selisih ke tarif baru secara idempoten.
   const progress = Number(getProgress());
-
-  // Tidak membatasi progres di Bab 50.
   const completedBab = Number.isFinite(progress)
     ? Math.max(0, Math.floor(progress) - 1)
     : 0;
 
-  let totalXp = completedBab * BAB_COMPLETION_XP;
-
+  let totalXp = completedBab * LEGACY_BAB_COMPLETION_XP;
   const rewards: string[] = [];
 
-  for (let bab = 1; bab <= completedBab; bab++) {
+  for (let bab = 1; bab <= completedBab; bab += 1) {
     rewards.push(`bab:${bab}`);
   }
 
-  // Migrasi EXP dari hasil JLPT lama.
-  for (let i = 0; i < localStorage.length; i++) {
-    const key = localStorage.key(i);
-
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
     if (!key?.startsWith("jlpt_result_")) continue;
 
     try {
       const raw = localStorage.getItem(key);
       const result = raw ? JSON.parse(raw) : null;
-
-      // completedOnce tetap menjadi bukti penyelesaian walaupun pengguna
-      // sudah mengulang set non-perfect dan status isFinished kembali false.
-      // isFinished dipertahankan untuk kompatibilitas data versi lama.
-      if (
-        result?.completedOnce === true ||
-        result?.isFinished === true
-      ) {
+      if (result?.completedOnce === true || result?.isFinished === true) {
         const setId = key.slice("jlpt_result_".length);
-
         if (setId && !rewards.includes(`jlpt:${setId}`)) {
-          totalXp += JLPT_COMPLETION_XP;
+          totalXp += LEGACY_JLPT_COMPLETION_XP;
           rewards.push(`jlpt:${setId}`);
         }
       }
     } catch {
-      // Lewati data hasil ujian yang tidak valid.
+      // Lewati hasil JLPT lama yang tidak valid.
     }
   }
 
   localStorage.setItem(XP_KEY, String(totalXp));
+  localStorage.setItem(XP_REWARDS_KEY, JSON.stringify(rewards));
+}
 
-  localStorage.setItem(
-    XP_REWARDS_KEY,
-    JSON.stringify(rewards)
-  );
+/**
+ * Menjaga reward untuk semua progres tersimpan tetap sesuai tarif terbaru.
+ * Tiap aktivitas memakai ID stabil sehingga migrasi aman dipanggil berulang,
+ * termasuk saat progres cloud baru selesai disinkronkan ke perangkat.
+ */
+let isSyncingCompletedXp = false;
+
+function syncCompletedActivityXp(): void {
+  if (typeof window === "undefined" || isSyncingCompletedXp) return;
+  isSyncingCompletedXp = true;
+
+  let xpAdded = 0;
+
+  try {
+    const oldXpRaw = localStorage.getItem(XP_KEY);
+    const currentXp = oldXpRaw !== null && /^\d+$/.test(oldXpRaw)
+      ? Number(oldXpRaw)
+      : 0;
+    const oldEvents = readXpEvents();
+    const eventMap = new Map(oldEvents.map((event) => [event.id, event]));
+    const rewards = new Set(readRewards());
+
+    const ensureReward = (
+      rewardId: string,
+      targetAmount: number,
+      legacyAmount: number | null,
+      legacyAliases: string[] = []
+    ) => {
+      const existingEvent = eventMap.get(rewardId);
+
+      if (existingEvent) {
+        const difference = Math.max(0, targetAmount - existingEvent.amount);
+        const adjustmentId = `reward-scale-v2:${rewardId}`;
+        if (difference > 0 && !eventMap.has(adjustmentId)) {
+          eventMap.set(adjustmentId, { id: adjustmentId, amount: difference });
+          xpAdded += difference;
+        }
+      } else {
+        const hasLegacyClaim = [rewardId, ...legacyAliases].some((id) => rewards.has(id));
+        if (hasLegacyClaim) {
+          const difference = legacyAmount === null
+            ? 0
+            : Math.max(0, targetAmount - legacyAmount);
+          const adjustmentId = `reward-scale-v2:${rewardId}`;
+          if (difference > 0 && !eventMap.has(adjustmentId)) {
+            eventMap.set(adjustmentId, { id: adjustmentId, amount: difference });
+            xpAdded += difference;
+          }
+        } else {
+          eventMap.set(rewardId, { id: rewardId, amount: targetAmount });
+          xpAdded += targetAmount;
+        }
+      }
+
+      rewards.add(rewardId);
+      for (const alias of legacyAliases) rewards.add(alias);
+    };
+
+    const progress = Number(getProgress());
+    const completedMinnaBab = Number.isFinite(progress)
+      ? Math.min(50, Math.max(0, Math.floor(progress) - 1))
+      : 0;
+    for (let bab = 1; bab <= completedMinnaBab; bab += 1) {
+      ensureReward(`bab:${bab}`, BAB_COMPLETION_XP, LEGACY_BAB_COMPLETION_XP);
+    }
+
+    const n3Progress = Number(getN3Progress());
+    const completedN3Bab = Number.isFinite(n3Progress)
+      ? Math.min(MAX_N3_BAB_PROGRESS, Math.max(0, Math.floor(n3Progress) - 1))
+      : 0;
+    for (let chapter = 1; chapter <= completedN3Bab; chapter += 1) {
+      const babId = N3_BAB_OFFSET + chapter;
+      ensureReward(`bab:${babId}`, BAB_COMPLETION_XP, LEGACY_BAB_COMPLETION_XP);
+    }
+
+    const jlptResults = readStoredJlptResults(rewards, eventMap);
+    for (const result of jlptResults) {
+      if (!result.completed) continue;
+      ensureReward(
+        `jlpt-completion:${result.setId}`,
+        JLPT_COMPLETION_XP,
+        LEGACY_JLPT_COMPLETION_XP,
+        [`jlpt:${result.setId}`]
+      );
+      if (result.hasHighScoreReward) {
+        ensureReward(
+          `jlpt-high-score:${result.setId}`,
+          JLPT_HIGH_SCORE_BONUS_XP,
+          25
+        );
+      }
+    }
+
+    for (const lessonId of readStoredIds("fude_irodori_progress_v1", "completedLessons")) {
+      ensureReward(
+        `irodori-lesson:${lessonId}`,
+        IRODORI_LESSON_COMPLETION_XP,
+        null
+      );
+    }
+
+    for (const storyId of readStoredIds("fude_learning_progress_v1", "completedStories")) {
+      ensureReward(
+        `reading-story:${storyId}`,
+        READING_STORY_COMPLETION_XP,
+        null
+      );
+    }
+
+    for (const categoryId of readStoredIds("fude_learning_progress_v1", "completedPracticalCategories")) {
+      ensureReward(
+        `practical-category:${categoryId}`,
+        PRACTICAL_CATEGORY_COMPLETION_XP,
+        null
+      );
+    }
+
+    const nextEvents = Array.from(eventMap.values());
+    const oldEventTotal = oldEvents.reduce((sum, event) => sum + event.amount, 0);
+    let base = Math.max(0, currentXp - oldEventTotal);
+    const trackedBefore = base + oldEventTotal;
+    if (currentXp > trackedBefore) base += currentXp - trackedBefore;
+
+    const nextTotal = base + nextEvents.reduce((sum, event) => sum + event.amount, 0);
+    const nextRewards = Array.from(rewards);
+
+    if (
+      nextEvents.length !== oldEvents.length ||
+      nextRewards.length !== readRewards().length ||
+      nextTotal !== currentXp
+    ) {
+      localStorage.setItem(XP_BASE_KEY, String(base));
+      localStorage.setItem(XP_EVENTS_KEY, JSON.stringify(nextEvents));
+      localStorage.setItem(XP_KEY, String(nextTotal));
+      localStorage.setItem(XP_REWARDS_KEY, JSON.stringify(nextRewards));
+    }
+  } catch (error) {
+    console.error("Gagal menyelaraskan reward EXP materi:", error);
+    return;
+  } finally {
+    isSyncingCompletedXp = false;
+  }
+
+  if (xpAdded > 0) {
+    window.dispatchEvent(new Event(XP_UPDATED_EVENT));
+    notifyFudeLocalDataChanged(XP_KEY);
+  }
 }
 
 // =====================================================
@@ -771,6 +973,7 @@ export function getFudeXp(): number {
 
   try {
     initializeXp();
+    syncCompletedActivityXp();
   } catch (error) {
     console.error("Gagal menginisialisasi data EXP:", error);
   }
@@ -1108,14 +1311,16 @@ export function awardXpOnce(
     const safeAmount = Math.floor(amount);
     if (safeAmount <= 0) return false;
 
-    const rewards = readRewards();
-
-    if (rewards.includes(rewardId)) return false;
+    const initialRewards = readRewards();
+    if (initialRewards.includes(rewardId)) return false;
 
     const xpState = getFudeXpSyncState();
+    // getFudeXpSyncState dapat menjalankan backfill progres tersimpan.
+    // Baca ulang ledger klaim agar marker hasil backfill tidak tertimpa data lama.
+    const rewards = readRewards();
+    if (rewards.includes(rewardId)) return false;
 
-    // Cegah reward yang sudah tercatat di ledger baru
-    // diberikan kembali.
+    // Cegah reward yang sudah tercatat di ledger baru diberikan kembali.
     if (xpState.events.some((event) => event.id === rewardId)) {
       localStorage.setItem(
         XP_REWARDS_KEY,
@@ -1196,6 +1401,7 @@ export function awardJlptCompletionXpOnce(
     return false;
   }
   initializeXp();
+  getFudeXp();
   const rewards = readRewards();
 
   // Cegah klaim ulang dari sistem reward lama.

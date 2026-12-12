@@ -2,6 +2,11 @@
 
 import { useSyncExternalStore } from "react";
 import { notifyFudeLocalDataChanged } from "./supabase/events";
+import {
+  awardXpOnce,
+  PRACTICAL_CATEGORY_COMPLETION_XP,
+  READING_STORY_COMPLETION_XP,
+} from "./gamification";
 
 export interface StudyProgress {
   completedPracticalCategories: string[];
@@ -116,6 +121,8 @@ function updateProgress(
 export function completePracticalCategory(categoryId: string): void {
   if (typeof categoryId !== "string" || !/^[a-z0-9-]{1,80}$/.test(categoryId)) return;
 
+  if (getSnapshot().completedPracticalCategories.includes(categoryId)) return;
+
   updateProgress((current) => ({
     ...current,
     completedPracticalCategories: [
@@ -123,15 +130,19 @@ export function completePracticalCategory(categoryId: string): void {
       categoryId,
     ],
   }));
+  awardXpOnce(`practical-category:${categoryId}`, PRACTICAL_CATEGORY_COMPLETION_XP);
 }
 
 export function completeReadingStory(storyId: string): void {
   if (typeof storyId !== "string" || !/^[a-z0-9-]{1,100}$/.test(storyId)) return;
 
+  if (getSnapshot().completedStories.includes(storyId)) return;
+
   updateProgress((current) => ({
     ...current,
     completedStories: [...current.completedStories, storyId],
   }));
+  awardXpOnce(`reading-story:${storyId}`, READING_STORY_COMPLETION_XP);
 }
 
 export function getStudyProgress(): StudyProgress {

@@ -92,7 +92,7 @@ const TIERS: Tier[] = [
   { ring: "conic-gradient(#ffffff,#9fd8ff,#6aa8ff,#c9a8ff,#ffe28a,#ffffff)", color: "170,215,255", glow: 3.4, pulse: true, prism: false, spin: 2.4, glint: 1.3, ripples: 2, rays: 0.95, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 8, seconds: 3.2 }, { count: 7, seconds: 5.4, reverse: true }, { count: 6, seconds: 8 }, { count: 5, seconds: 11.5, reverse: true }], rise: 16, sparkles: [0, 26, 51, 77, 103, 129, 154, 180, 206, 231, 257, 283, 309, 334], crown: "royal", thickness: RING_THIN },
   // 12 Kensei: baja perak berujung merah ruby dan emas; lima lapis orbit
   { ring: "conic-gradient(#ffffff,#d6dde8,#8896ab,#ff4d5a,#ffe28a,#ffffff)", color: "235,240,255", glow: 3.6, pulse: true, prism: false, spin: 2.2, glint: 1.2, ripples: 2, rays: 1, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 8, seconds: 3 }, { count: 7, seconds: 5, reverse: true }, { count: 6, seconds: 7.5 }, { count: 5, seconds: 10.5, reverse: true }, { count: 4, seconds: 14 }], rise: 18, sparkles: [0, 23, 45, 68, 90, 113, 135, 158, 180, 203, 225, 248, 270, 293, 315, 338], crown: "royal", thickness: RING_THIN },
-  // 13 Kami: putih-emas berganti warna pelan, paling megah dari semuanya
+  // 13 Nihonjin: putih-emas berganti warna pelan, paling megah dari semuanya
   { ring: "conic-gradient(#ffffff,#ffd36a,#ff6ad5,#6ad7ff,#9cff9c,#ffe28a,#ffffff)", color: "255,225,150", glow: 4, pulse: true, prism: true, spin: 2, glint: 1.1, ripples: 2, rays: 1, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 9, seconds: 2.9 }, { count: 8, seconds: 4.8, reverse: true }, { count: 7, seconds: 7 }, { count: 6, seconds: 10, reverse: true }, { count: 5, seconds: 13.5 }], rise: 20, sparkles: [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280, 300, 320, 340], crown: "royal", thickness: RING_THIN },
 ];
 
@@ -139,7 +139,7 @@ const AURAS: (Aura | null)[] = [
   { colors: ["255,255,255", "255,214,120", "255,120,220"], strength: 1.5, wisps: 10, flicker: true, swirl: 4.5 }, // Mugen: cahaya tak berbatas
   { colors: ["150,205,255", "235,240,255", "200,170,255"], strength: 1.55, wisps: 10, flicker: true, swirl: 4.2 }, // Tenjin: cahaya langit
   { colors: ["235,240,255", "255,90,100", "255,225,150"], strength: 1.65, wisps: 10, flicker: true, swirl: 3.9 }, // Kensei: kilat bilah perak dan ruby
-  { colors: ["255,240,190", "255,255,255", "170,220,255"], strength: 1.8, wisps: 10, flicker: true, swirl: 3.5 }, // Kami: cahaya ilahi
+  { colors: ["255,240,190", "255,255,255", "170,220,255"], strength: 1.8, wisps: 10, flicker: true, swirl: 3.5 }, // Nihonjin: cahaya ilahi
 ];
 
 // Posisi awal lidah energi: [x %, bawah %] terhadap bingkai. Sebagian keluar dari sisi, sebagian dari atas.
@@ -633,7 +633,7 @@ const DARK_LOOKS: DarkLook[] = [
   { color: "96,120,255", accent: "176,128,255", hot: "238,242,255", thickness: RING_THIN, glow: 2.05, layers: [L("c", "column", 0.04, 0.007, 50, 4.6, 1), L("a", "wide", 0.026, 0.009, 51, 7.2, 0.82), L("a", "tight", 0.062, 0.004, 52, 3.4, 0.96), L("a", "column", 0.05, 0.006, 53, 4.2, 0.65), L("k", "column", 0.034, 0.008, 54, 5, 0.84), L("k", "wide", 0.026, 0.009, 55, 7, 0.62), L("h", "tight", 0.092, 0.004, 56, 2.3, 0.8), L("h", "column", 0.072, 0.005, 57, 3, 0.55)], streaks: 26, embers: 18, reach: 2, bolts: 6, corona: 2.6, glint: 1.8, orbs: 10, rings: 2, ticks: true, pulse: true, flicker: true, shards: 16, arcs: 18, sigil: { n: 14, k: 5 }, glyphs: 20, horns: 4, wings: 3, prism: false, crown: "dark" },
   // 12 Kensei: merah darah dan baja dingin, sigil 16 titik
   { color: "236,24,52", accent: "206,212,228", hot: "255,240,240", thickness: RING_THIN, glow: 2.2, layers: [L("c", "column", 0.04, 0.007, 58, 4.4, 1), L("a", "wide", 0.026, 0.009, 59, 7, 0.84), L("a", "tight", 0.062, 0.004, 60, 3.2, 0.97), L("a", "column", 0.05, 0.006, 61, 4, 0.68), L("k", "column", 0.034, 0.008, 62, 4.8, 0.86), L("k", "wide", 0.026, 0.009, 63, 6.8, 0.64), L("h", "tight", 0.092, 0.004, 64, 2.2, 0.82), L("h", "column", 0.072, 0.005, 65, 2.9, 0.58)], streaks: 28, embers: 20, reach: 2.1, bolts: 6, corona: 2.8, glint: 1.6, orbs: 11, rings: 2, ticks: true, pulse: true, flicker: true, shards: 18, arcs: 20, sigil: { n: 16, k: 6 }, glyphs: 22, horns: 4, wings: 3, prism: false, crown: "dark" },
-  // 13 Kami: gerhana putih-emas, warna berganti pelan, sigil 18 titik
+  // 13 Nihonjin: gerhana putih-emas, warna berganti pelan, sigil 18 titik
   { color: "255,222,130", accent: "255,120,200", hot: "255,255,255", thickness: RING_THIN, glow: 2.4, layers: [L("c", "column", 0.042, 0.007, 66, 4.2, 1), L("a", "wide", 0.027, 0.009, 67, 6.8, 0.86), L("a", "tight", 0.064, 0.004, 68, 3, 0.98), L("a", "column", 0.052, 0.006, 69, 3.8, 0.7), L("k", "column", 0.035, 0.008, 70, 4.6, 0.88), L("k", "wide", 0.027, 0.009, 71, 6.6, 0.66), L("h", "tight", 0.094, 0.004, 72, 2.1, 0.84), L("h", "column", 0.074, 0.005, 73, 2.8, 0.6), L("h", "wide", 0.03, 0.008, 74, 5.5, 0.4)], streaks: 30, embers: 22, reach: 2.2, bolts: 6, corona: 3, glint: 1.4, orbs: 12, rings: 2, ticks: true, pulse: true, flicker: true, shards: 20, arcs: 22, sigil: { n: 18, k: 7 }, glyphs: 24, horns: 4, wings: 3, prism: true, crown: "dark" },
 ];
 
@@ -1655,7 +1655,7 @@ const LIGHT_EXTRAS: LightExtra[] = [
   { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.75, feathers: 6, sigil: { n: 12, k: 5 }, glyphs: 16 }, // 10 Mugen
   { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.8, feathers: 6, sigil: { n: 14, k: 5 }, glyphs: 18 }, // 11 Tenjin
   { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.85, feathers: 7, sigil: { n: 16, k: 6 }, glyphs: 20 }, // 12 Kensei
-  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.9, feathers: 8, sigil: { n: 18, k: 6 }, glyphs: 22 }, // 13 Kami
+  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.9, feathers: 8, sigil: { n: 18, k: 6 }, glyphs: 22 }, // 13 Nihonjin
 ];
 
 const LIGHT_GLYPHS = "光聖神天輝護祈福浄明陽徳慈恵清霊尊雅瑞祥煌麗";
