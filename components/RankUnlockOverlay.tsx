@@ -247,11 +247,9 @@ export default function RankUnlockOverlay() {
           <div className="ru-frame-reveal relative z-10 h-52 w-52 sm:h-56 sm:w-56">
             <RankFrame level={active.level} tier={active.tier} variant="aura" side={side} className="h-full w-full">
               <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-[radial-gradient(circle_at_50%_48%,#25212B_0%,#111115_62%,#070709_100%)]">
-                <div className="ru-item-glow absolute left-1/2 top-1/2 h-[88%] w-[88%] rounded-full bg-[radial-gradient(circle,rgba(255,235,185,0.5)_0%,rgba(181,143,255,0.17)_42%,transparent_72%)] blur-xl" />
-                <div className="absolute inset-[13%] rounded-full border border-[#E9D7AD]/20 shadow-[inset_0_0_28px_rgba(228,198,135,0.08)]" />
-                <div className="absolute inset-[20%] rounded-full border border-dashed border-[#E9D7AD]/20" />
+                <div className="ru-item-glow absolute left-1/2 top-1/2 h-[88%] w-[88%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(255,235,185,0.24)_0%,rgba(181,143,255,0.1)_42%,transparent_72%)] blur-xl" />
 
-                <div className="ru-item-core absolute inset-[24%] z-10 overflow-hidden rounded-full bg-[#171719] shadow-[0_0_30px_rgba(0,0,0,0.55)]">
+                <div className="relative z-10 h-full w-full overflow-hidden rounded-full bg-[#171719]">
                   {profile.photoDataUrl ? (
                     <div
                       className="absolute inset-0"
@@ -267,6 +265,7 @@ export default function RankUnlockOverlay() {
                     </div>
                   )}
                   <div className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_35%_25%,rgba(255,255,255,0.22),transparent_48%)]" />
+                  <div className="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-t from-black/15 via-transparent to-white/5" />
                   <span className="ru-item-twinkle pointer-events-none absolute right-[18%] top-[18%] text-sm text-[#FFF2C8] drop-shadow-[0_0_8px_rgba(255,240,190,0.9)]">✦</span>
                 </div>
               </div>
