@@ -381,6 +381,11 @@ function readPendingRankUnlocks(): RankUnlockNotice[] {
       (item): item is RankUnlockNotice =>
         item !== null &&
         typeof item === "object" &&
+        "id" in item &&
+        "name" in item &&
+        "kanji" in item &&
+        "level" in item &&
+        "tier" in item &&
         typeof item.id === "string" &&
         typeof item.name === "string" &&
         typeof item.kanji === "string" &&
