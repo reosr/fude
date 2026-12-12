@@ -305,18 +305,18 @@ setSelectedStory(story);
                   }`}
                 >
                   <AudioButton
-  variant="icon"
-  playing={isPlaying && activeIndex === i}
-  ariaLabel={`Putar kalimat ${i + 1}`}
-  className="mt-0.5 shrink-0"
-  onClick={() => {
-    if (isPlaying && activeIndex === i) {
-      stopAudio();
-      return;
-    }
-    void playAudio(selectedStory.id, i);
-  }}
-/>
+                  variant="icon"
+                  playing={isPlaying && activeIndex === i}
+                  ariaLabel={`Putar kalimat ${i + 1}`}
+                  className="mt-0.5 shrink-0"
+                  onClick={() => {
+                    if (isPlaying && activeIndex === i) {
+                      stopAudio();
+                      return;
+                    }
+                    void playAudio(selectedStory.id, i);
+                  }}
+                />
 
                   <div className="w-full">
                     {!isNarrator && (
