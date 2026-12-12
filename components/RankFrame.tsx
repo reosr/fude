@@ -1786,11 +1786,32 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
         })()}
 
       {/* Sayap cahaya */}
-      {x.wings > 0 && (
-        <>
-          <LightWingPair tips={x.wings === 1 ? WING_TIPS.slice(1, 5) : WING_TIPS} width={x.wings === 1 ? 34 : 40} top="6%" />
-        </>
-      )}
+{x.wings > 0 && (
+  <>
+    <svg width="0" height="0" className="absolute" aria-hidden>
+      <defs>
+        <radialGradient id={`${uid}-g1`} cx={WING_ROOT_X} cy={WING_ROOT_Y} r="100" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#fffdf4" stopOpacity="0.98" />
+          <stop offset="55%" stopColor="#fff3cf" stopOpacity="0.97" />
+          <stop offset="100%" stopColor="#f2c75a" stopOpacity="0.95" />
+        </radialGradient>
+        <radialGradient id={`${uid}-g2`} cx={WING_ROOT_X} cy={WING_ROOT_Y} r="75" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#ffffff" />
+          <stop offset="60%" stopColor="#fffaf0" />
+          <stop offset="100%" stopColor="#ffe9ae" />
+        </radialGradient>
+      </defs>
+    </svg>
+    {x.wings === 3 && <LightWingPair uid={uid} p={5} width={34} rootAt={62} tilt={-28} />}
+    <LightWingPair
+      uid={uid}
+      p={[6, 8, 9][x.wings - 1]}
+      width={[44, 52, 58][x.wings - 1]}
+      rootAt={44}
+      tilt={0}
+    />
+  </>
+)}
 
       {/* Debu cahaya naik */}
       {Array.from({ length: x.motes }, (_, i) => (
