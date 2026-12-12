@@ -519,38 +519,48 @@ export default function BottomNav() {
             onPointerLeave={hideTip}
             className={HANDLE + (open ? HANDLE_OPEN : HANDLE_CLOSED)}
           >
-            <span
-              className="fude-ring-glow flex h-full w-full items-center justify-center rounded-full p-[3px]"
-              style={{
-                background: `conic-gradient(var(--fude-primary) ${ringPercent}%, var(--fude-border) 0)`,
-              }}
+                        <RankFrame
+              level={levelInfo.level}
+              compact
+              className="h-full w-full"
+              overlay={
+                !open ? (
+                  <span
+                    aria-hidden
+                    className="pointer-events-none absolute -bottom-1 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full border border-[var(--fude-primary)] bg-[var(--fude-surface-nav)] px-1.5 text-[9px] font-black leading-[14px] tabular-nums text-[var(--fude-primary-text)] shadow-md"
+                  >
+                    LV {levelInfo.level}
+                  </span>
+                ) : null
+              }
             >
-
-            {!open && (
               <span
-                aria-hidden
-                className="pointer-events-none absolute -bottom-1 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full border border-[var(--fude-primary)] bg-[var(--fude-surface-nav)] px-1.5 text-[9px] font-black leading-[14px] tabular-nums text-[var(--fude-primary-text)] shadow-md"
-                >
-                  LV {levelInfo.level}
-              </span>
-            )}
-              <span className="flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-[var(--fude-surface-nav)]">
-                <span
-                  className={
-                    "flex shrink-0 origin-center transition-transform duration-300 motion-reduce:transition-none " +
-                    (open ? "md:scale-[0.72]" : "max-md:scale-[0.86]")
-                  }
-                >
-                  <ProfilePicture
-                    photoSrc={photoSrc}
-                    photoPositionX={profile.photoPositionX}
-                    photoPositionY={profile.photoPositionY}
-                    photoZoom={profile.photoZoom}
-                    size={58}
-                  />
+                className={
+                  (rankTier === 0 ? "fude-ring-glow " : "") +
+                  "flex h-full w-full items-center justify-center rounded-full p-[3px]"
+                }
+                style={{
+                  background: `conic-gradient(var(--fude-primary) ${ringPercent}%, var(--fude-border) 0)`,
+                }}
+              >
+                <span className="flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-[var(--fude-surface-nav)]">
+                  <span
+                    className={
+                      "flex shrink-0 origin-center transition-transform duration-300 motion-reduce:transition-none " +
+                      (open ? "md:scale-[0.72]" : "max-md:scale-[0.86]")
+                    }
+                  >
+                    <ProfilePicture
+                      photoSrc={photoSrc}
+                      photoPositionX={profile.photoPositionX}
+                      photoPositionY={profile.photoPositionY}
+                      photoZoom={profile.photoZoom}
+                      size={58}
+                    />
+                  </span>
                 </span>
               </span>
-            </span>
+            </RankFrame>
           </button>
 
           {TABS.map((tab) => {
