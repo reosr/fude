@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { Play, Square, ArrowLeft, User, BookOpen, CheckCircle2 } from "lucide-react";
+import BackButton from "@/components/BackButton";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import storyIndex from "../../data/story-index.json";
 import practicalVocabData from "@/data/practical-vocab.json";
