@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useMemo, type CSSProperties } from "react";
+import { useMemo, type CSSProperties } from "react";
 
 /**
  * Orb roh / cahaya yang bergerak dinamis di sekeliling avatar (pengganti orbit lingkaran biasa).
@@ -13,9 +13,6 @@ import { useId, useMemo, type CSSProperties } from "react";
  * - Berkedip seperti api; kecepatan, fase, dan arah tiap orb berbeda.
  *
  * kind "dark"  : campuran api roh bercahaya dan bola hampa hitam bertepi menyala.
- *                 Api roh bergerak acak dan melintasi foto (kesan 3D); bola hampa hitam hanya
- *                 mengorbit melingkar di luar foto dan tidak pernah melintasinya. Rupanya selang-seling:
- *                 pusaran hampa (lubang hitam dengan lengkung cahaya berputar) dan api hitam.
  * kind "light" : mutiara dan titik cahaya putih-emas.
  *
  * Taruh komponen ini DI ANTARA lapisan cincin dan kotak avatar (sebelum <div> avatar) supaya orb
@@ -57,17 +54,6 @@ const ORB_CSS = `
   55% { opacity: 1; scale: 1.14; }
   80% { opacity: 0.88; scale: 0.94; }
 }
-@keyframes rf-o-calm {
-  0%, 100% { transform: scale(1); }
-  25% { transform: scale(1.05); }
-  50% { transform: scale(0.985); }
-  75% { transform: scale(1.07); }
-}
-@keyframes rf-o-swirl { to { transform: rotate(360deg); } }
-@keyframes rf-o-sway {
-  0%, 100% { transform: skewX(-8deg) scaleY(0.9); }
-  50% { transform: skewX(8deg) scaleY(1.1); }
-}
 @keyframes rf-o-hue { to { filter: hue-rotate(360deg); } }
 .rf-o {
   position: absolute; inset: 0; pointer-events: none;
@@ -85,15 +71,11 @@ const ORB_CSS = `
 .rf-o-x { animation-name: rf-o-x; }
 .rf-o-x-rev { animation-direction: alternate-reverse; }
 .rf-o-y { animation-name: rf-o-y; }
-.rf-o-r-calm { animation-name: rf-o-calm; }
-.rf-o-flat { animation: none !important; z-index: 0; }
-.rf-o-swirl { animation: rf-o-swirl 1.8s linear infinite; }
-.rf-o-sway { transform-origin: 50% 100%; animation: rf-o-sway 1.5s ease-in-out infinite; }
 .rf-o-flick { animation: rf-o-flick 1.3s ease-in-out infinite; }
 .rf-o-hue { animation: rf-o-hue 6s linear infinite; }
 .rf-still .rf-o, .rf-still .rf-o * { animation-play-state: paused !important; }
 @media (prefers-reduced-motion: reduce) {
-  .rf-o, .rf-o-r, .rf-o-x, .rf-o-y, .rf-o-flick, .rf-o-hue, .rf-o-swirl, .rf-o-sway { animation: none !important; }
+  .rf-o, .rf-o-r, .rf-o-x, .rf-o-y, .rf-o-flick, .rf-o-hue { animation: none !important; }
   .rf-o { display: none; }
 }
 `;
@@ -128,10 +110,6 @@ type OrbSpec = {
   flame: boolean;
   /** Pakai warna aksen, bukan warna utama. */
   accent: boolean;
-  /** true = mengorbit melingkar di luar foto (tidak pernah melintasi foto). */
-  ring?: boolean;
-  /** Rupa bola hitam: pusaran hampa (lubang hitam) atau api hitam. */
-  voidKind?: "vortex" | "flame";
 };
 
 type SpiritOrbsProps = {
@@ -166,7 +144,7 @@ export default function SpiritOrbs({
     // Bila tidak boleh melintas di foto, semua lintasan dibuat melebihi tepi foto.
     const outside = (value: number) => (ORBS_CROSS_PHOTO ? value : Math.max(value, 54));
 
-    const specs: OrbSpec[] = Array.from({ length: count }, (_, i) => {
+    return Array.from({ length: count }, (_, i) => {
       const shape = i % 4;
       const half = (2.2 + rand() * 2.2) * speed;
       const side = rand() > 0.5 ? 1 : -1;
@@ -190,32 +168,8 @@ export default function SpiritOrbs({
         accent: i % 3 === 1,
       };
     });
-
-    // Bola hitam (bukan api): mengorbit melingkar di luar foto, berjarak sama, searah, satu
-    // kecepatan (jadi jaraknya tidak berubah dan tidak menggerombol). Orb api tidak diubah.
-    const blackTotal = specs.filter((orb) => !orb.flame).length;
-    let blackIndex = 0;
-    return specs.map((orb) => {
-      if (orb.flame || kind !== "dark") return orb;
-      const k = blackIndex++;
-      const half = 4.8 * speed;
-      const radius = 62 + (k % 2) * 6;
-      return {
-        ...orb,
-        cx: 0,
-        rx: radius,
-        ry: radius,
-        dx: half,
-        dy: half,
-        reverse: false,
-        phase: (k / blackTotal) * half * 2,
-        ring: true,
-        voidKind: k % 2 === 0 ? "vortex" : "flame",
-      };
-    });
   }, [count, tierIndex, kind]);
 
-  const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
   const trails = compact ? 2 : count >= 8 ? 2 : 3;
   const headSize = compact ? 6 : 12;
   const lag = 0.09;
@@ -232,9 +186,7 @@ export default function SpiritOrbs({
           const shift = t * orb.dx * lag;
           const delayX = -orb.phase + shift;
           const delayY = -(orb.phase + orb.dy / 2) + shift;
-          const isVoid = orb.voidKind !== undefined;
-          const voidHead = isVoid && t === 0;
-          const size = headSize * (orb.flame ? 1 : isVoid ? 1.5 : 1.15) * (1 - t * 0.2);
+          const size = headSize * (orb.flame ? 1 : 1.15) * (1 - t * 0.2);
 
           let look: CSSProperties;
           if (orb.flame) {
@@ -243,13 +195,13 @@ export default function SpiritOrbs({
               boxShadow: `0 0 ${(size * 0.9).toFixed(1)}px rgba(${col},0.95)`,
             };
           } else if (kind === "dark") {
-            // Kepala orb digambar terpisah (pusaran / api hitam); jejaknya berupa asap gelap.
             look =
               t === 0
-                ? {}
-                : {
-                    background: "radial-gradient(circle, rgba(6,0,10,0.8) 0, rgba(6,0,10,0.35) 45%, rgba(6,0,10,0) 75%)",
-                  };
+                ? {
+                    background: "radial-gradient(circle at 35% 30%, #3b3b48 0, #050507 68%)",
+                    boxShadow: `0 0 ${(size * 0.6).toFixed(1)}px 1px rgba(${col},0.95), 0 0 ${(size * 1.5).toFixed(1)}px rgba(${color},0.5)`,
+                  }
+                : { background: `radial-gradient(circle, rgba(${col},0.7) 0, rgba(${col},0) 72%)` };
           } else {
             look = {
               background: `radial-gradient(circle at 35% 30%, #fff 0, rgb(${col}) 62%, rgba(${col},0.35) 100%)`,
@@ -261,11 +213,11 @@ export default function SpiritOrbs({
             <span
               key={`${i}-${t}`}
               aria-hidden
-              className={"rf-o " + (orb.ring ? "rf-o-flat" : "")}
+              className="rf-o"
               style={{ animationDuration: `${(orb.dy * 2).toFixed(2)}s`, animationDelay: `${delayY.toFixed(2)}s` }}
             >
               <span
-                className={"rf-o-r " + (orb.ring ? "rf-o-r-calm" : "")}
+                className="rf-o-r"
                 style={{
                   left: `${orb.cx}%`,
                   right: `${-orb.cx}%`,
@@ -308,70 +260,7 @@ export default function SpiritOrbs({
                           opacity: 1 - t * 0.27,
                           ...look,
                         }}
-                      >
-                        {voidHead && orb.voidKind === "vortex" && (
-                          <>
-                            <span
-                              style={{
-                                position: "absolute",
-                                inset: "-70%",
-                                borderRadius: "50%",
-                                background: `radial-gradient(circle, rgba(${col},0.5) 0, rgba(${col},0.12) 42%, rgba(${col},0) 70%)`,
-                              }}
-                            />
-                            <span
-                              className="rf-o-swirl"
-                              style={{
-                                position: "absolute",
-                                inset: "-26%",
-                                borderRadius: "50%",
-                                background: `conic-gradient(from 0deg, rgba(${col},0), rgba(${hot},0.95) 16%, rgba(${col},0.6) 30%, rgba(${col},0) 44%, rgba(${hot},0.8) 62%, rgba(${col},0) 80%)`,
-                                WebkitMaskImage: "radial-gradient(circle closest-side, transparent 62%, #000 66%)",
-                                maskImage: "radial-gradient(circle closest-side, transparent 62%, #000 66%)",
-                                filter: `blur(${(size * 0.04).toFixed(2)}px)`,
-                              }}
-                            />
-                            <span
-                              style={{
-                                position: "absolute",
-                                inset: 0,
-                                borderRadius: "50%",
-                                background: "#000",
-                                boxShadow: `0 0 0 ${Math.max(1, size * 0.05).toFixed(1)}px rgba(${hot},0.75), 0 0 ${(size * 0.3).toFixed(1)}px rgba(${col},0.8), inset 0 0 ${(size * 0.2).toFixed(1)}px rgba(${col},0.65)`,
-                              }}
-                            />
-                          </>
-                        )}
-                        {voidHead && orb.voidKind === "flame" && (
-                          <svg
-                            viewBox="-30 -105 60 110"
-                            className="rf-o-sway"
-                            style={{
-                              position: "absolute",
-                              left: 0,
-                              top: -size * 0.25,
-                              width: size,
-                              height: size * 1.5,
-                              overflow: "visible",
-                              filter: `drop-shadow(0 0 ${(size * 0.25).toFixed(1)}px rgba(${col},0.95))`,
-                            }}
-                          >
-                            <defs>
-                              <linearGradient id={`${uid}-${i}`} x1="0" y1="1" x2="0" y2="0">
-                                <stop offset="0" stopColor={`rgb(${col})`} stopOpacity="0.9" />
-                                <stop offset="0.5" stopColor="#14001c" />
-                                <stop offset="1" stopColor="#000" />
-                              </linearGradient>
-                            </defs>
-                            <path
-                              d="M0 0 C-24 -6 -26 -34 -14 -54 C-11 -44 -5 -42 -3 -52 C-1 -72 -9 -86 2 -104 C16 -82 28 -60 22 -32 C19 -15 11 -4 0 0 Z"
-                              fill={`url(#${uid}-${i})`}
-                              stroke={`rgba(${hot},0.9)`}
-                              strokeWidth="2"
-                            />
-                          </svg>
-                        )}
-                      </i>
+                      />
                     </span>
                   </span>
                 </span>
