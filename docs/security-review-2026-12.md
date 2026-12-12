@@ -8,6 +8,8 @@ It did not execute a local production build, query Supabase directly, inspect Ve
 
 ## Current protections observed
 
+- `/api/tts` validates language and text length, applies per-IP shared database rate limits (60/minute and 900/hour), rejects cross-origin browser requests, and fails closed when the rate-limit service is unavailable.
+
 - The GitHub repository is private.
 - The root `.gitignore` excludes `.env*` and `*.pem`.
 - No `.env*`, `.pem`, or browser `.map` files were present in the current tracked tree at review time.
@@ -40,7 +42,7 @@ The unreferenced backup/draft JSON files in `data/` are not automatically expose
 1. Keep the full-history secret scan workflow enabled and review any findings before rotating affected credentials. Removing a secret from the latest file does not remove it from prior Git commits.
 2. **Completed on 12 December 2026:** The JLPT bank now uses a compact metadata index and one server-loaded JSON file per set. The API validates the level/set identifier, and `outputFileTracingIncludes` includes the set files in the server deployment. The `prebuild` hook regenerates them from `data/jlpt.json`. This reduces routine browser delivery to the selected set; it does not prevent visitors from retrieving other publicly available sets.
 3. Refactor vocabulary loading so the browser requests only the selected vocabulary track/category instead of fetching all source datasets together. Preserve cross-source duplicate/meaning merging with explicit regression tests.
-4. Add an edge/server-side abuse limit for `/api/tts`. The current endpoint validates language and caps text length, but it is unauthenticated and has no per-client request limit.
+4. **Completed on 12 December 2026:** `/api/tts` now uses the existing database-backed rate-limit RPC with HMAC-hashed client IP buckets (60 requests/minute and 900/hour), rejects cross-origin browser requests, and fails closed if the shared rate limiter or server credentials are unavailable. This limits abusive bursts and upstream usage; it is not a complete defense against distributed traffic or IP rotation.
 5. Review the Content Security Policy report-only logs before considering enforcement. Enforcing CSP without checking Next.js runtime scripts, styles, fonts, images, Supabase, and Google OAuth can break login or pages.
 6. Review Vercel environment variables manually. Keep service-role/database credentials server-only, rotate any credential ever committed to Git history, and never use `NEXT_PUBLIC_` for secrets.
 
