@@ -15,7 +15,7 @@ interface ProfilePictureProps {
   photoZoom?: number;
   /** Tampilkan cincin EXP menyala di sekeliling foto. */
   showXpRing?: boolean;
-  /** Tampilkan chip level di bawah foto (hanya berlaku jika showXpRing). */
+  /** Tampilkan chip level kecil di bawah foto (hanya berlaku jika showXpRing). Default: mati. */
   showXpLevel?: boolean;
 }
 
@@ -27,7 +27,7 @@ export default function ProfilePicture({
   photoPositionY = 50,
   photoZoom = 1,
   showXpRing = false,
-  showXpLevel = true,
+  showXpLevel = false,
 }: ProfilePictureProps) {
   const [imageSize, setImageSize] = useState<{
     src: string | null;
