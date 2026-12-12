@@ -1,23 +1,78 @@
-import Image from "next/image";
+import Link from "next/link";
+import type { LucideIcon } from "lucide-react";
+import { ArrowRightLeft, BookText, Award, Trophy, BookA, BookOpen } from "lucide-react";
 import HomeOverview from "../components/HomeOverview";
 import LearningJourneyOverview from "../components/LearningJourneyOverview";
-import Link from "next/link";
-import { ArrowRightLeft, BookText, Award, Trophy, BookA, BookOpen } from "lucide-react";
+import JlptLevelCard from "../components/JlptLevelCard";
 import babIndex from "../data/bab-index.json";
 
-const JLPT_IMAGES: Record<string, string> = {
-  N5: "https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=600&auto=format&fit=crop",
-  N4: "https://images.unsplash.com/photo-1533050487297-09b450131914?q=80&w=600&auto=format&fit=crop",
-  N3: "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=600&auto=format&fit=crop",
-  N2: "https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?q=80&w=600&auto=format&fit=crop",
-  N1: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=600&auto=format&fit=crop",
-};
+interface QuickMenuItem {
+  href: string;
+  label: string;
+  icon: LucideIcon;
+  kanji: string;
+  hover: string;
+  iconHover: string;
+  wide?: boolean;
+}
+
+const QUICK_MENU: QuickMenuItem[] = [
+  {
+    href: "/belajar",
+    label: "Materi & Kuis",
+    icon: Award,
+    kanji: "学",
+    hover: "hover:border-[#C93438]",
+    iconHover: "group-hover:bg-[#C93438]",
+    wide: true,
+  },
+  {
+    href: "/terjemahan",
+    label: "Terjemahan",
+    icon: ArrowRightLeft,
+    kanji: "訳",
+    hover: "hover:border-[#B8860B]",
+    iconHover: "group-hover:bg-[#B8860B]",
+  },
+  {
+    href: "/baca",
+    label: "Latihan Baca",
+    icon: BookText,
+    kanji: "読",
+    hover: "hover:border-blue-500",
+    iconHover: "group-hover:bg-blue-500",
+  },
+  {
+    href: "/konjugasi",
+    label: "Konjugasi",
+    icon: BookA,
+    kanji: "活",
+    hover: "hover:border-emerald-500",
+    iconHover: "group-hover:bg-emerald-500",
+  },
+  {
+    href: "/irodori",
+    label: "Irodori",
+    icon: BookOpen,
+    kanji: "彩",
+    hover: "hover:border-[#B8860B]",
+    iconHover: "group-hover:bg-[#B8860B]",
+  },
+];
+
+const JLPT_LEVELS = [
+  { level: "N5", kanji: "五" },
+  { level: "N4", kanji: "四" },
+  { level: "N3", kanji: "三" },
+  { level: "N2", kanji: "二" },
+  { level: "N1", kanji: "一" },
+];
 
 export default function Dashboard() {
   const babTitles = babIndex.map((b) => ({
-  bab: b.bab,
-  title: b.title,
-}));
+    bab: b.bab,
+    title: b.title,
+  }));
 
   return (
     <div className="space-y-8 pb-10">
@@ -27,65 +82,37 @@ export default function Dashboard() {
       {/* MENU CEPAT */}
       <div>
         <h3 className="font-bold text-lg text-[#EAE6DD] mb-4">Menu Cepat</h3>
-        {/* Grid diubah jadi 5 kolom di desktop (md:grid-cols-5) biar 5 menu muat */}
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-          
-          <Link href="/belajar" className="fude-home-quick-card relative bg-[#1E1D1B] border border-[#33312E] hover:border-[#C93438] rounded-xl overflow-hidden flex flex-col items-center justify-center p-4 text-center transition-all group h-40">
-            <Image src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?q=75&w=400&auto=format&fit=crop" alt="" fill sizes="(max-width: 768px) 50vw, 20vw" unoptimized aria-hidden="true" className="fude-home-quick-image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 transition-opacity" />
-            <div className="fude-home-quick-overlay absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/60 to-transparent"></div>
-            <div className="relative z-10 flex flex-col items-center justify-center w-full">
-              <div className="fude-home-quick-icon w-12 h-12 bg-[#33312E]/80 backdrop-blur-sm rounded-full flex items-center justify-center mb-3 group-hover:bg-[#C93438] transition-colors shadow-lg">
-                <Award className="text-[#EAE6DD]" size={24} />
-              </div>
-              <span className="fude-home-quick-label text-sm font-bold text-[#EAE6DD] drop-shadow-md">Materi & Kuis</span>
-            </div>
-          </Link>
-
-          <Link href="/terjemahan" className="fude-home-quick-card relative bg-[#1E1D1B] border border-[#33312E] hover:border-[#B8860B] rounded-xl overflow-hidden flex flex-col items-center justify-center p-4 text-center transition-all group h-40">
-            <Image src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=75&w=400&auto=format&fit=crop" alt="" fill sizes="(max-width: 768px) 50vw, 20vw" unoptimized aria-hidden="true" className="fude-home-quick-image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 transition-opacity" />
-            <div className="fude-home-quick-overlay absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/60 to-transparent"></div>
-            <div className="relative z-10 flex flex-col items-center justify-center w-full">
-              <div className="fude-home-quick-icon w-12 h-12 bg-[#33312E]/80 backdrop-blur-sm rounded-full flex items-center justify-center mb-3 group-hover:bg-[#B8860B] transition-colors shadow-lg">
-                <ArrowRightLeft className="text-[#EAE6DD]" size={24} />
-              </div>
-              <span className="fude-home-quick-label text-sm font-bold text-[#EAE6DD] drop-shadow-md">Terjemahan</span>
-            </div>
-          </Link>
-
-          <Link href="/baca" className="fude-home-quick-card relative bg-[#1E1D1B] border border-[#33312E] hover:border-blue-500 rounded-xl overflow-hidden flex flex-col items-center justify-center p-4 text-center transition-all group h-40">
-            <Image src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=75&w=400&auto=format&fit=crop" alt="" fill sizes="(max-width: 768px) 50vw, 20vw" unoptimized aria-hidden="true" className="fude-home-quick-image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 transition-opacity" />
-            <div className="fude-home-quick-overlay absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/60 to-transparent"></div>
-            <div className="relative z-10 flex flex-col items-center justify-center w-full">
-              <div className="fude-home-quick-icon w-12 h-12 bg-[#33312E]/80 backdrop-blur-sm rounded-full flex items-center justify-center mb-3 group-hover:bg-blue-500 transition-colors shadow-lg">
-                <BookText className="text-[#EAE6DD]" size={24} />
-              </div>
-              <span className="fude-home-quick-label text-sm font-bold text-[#EAE6DD] drop-shadow-md">Latihan Baca</span>
-            </div>
-          </Link>
-
-          {/* MENU KONJUGASI BARU */}
-          <Link href="/konjugasi" className="fude-home-quick-card relative bg-[#1E1D1B] border border-[#33312E] hover:border-emerald-500 rounded-xl overflow-hidden flex flex-col items-center justify-center p-4 text-center transition-all group h-40">
-            <Image src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=75&w=400&auto=format&fit=crop" alt="" fill sizes="(max-width: 768px) 50vw, 20vw" unoptimized aria-hidden="true" className="fude-home-quick-image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 transition-opacity" />
-            <div className="fude-home-quick-overlay absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/60 to-transparent"></div>
-            <div className="relative z-10 flex flex-col items-center justify-center w-full">
-              <div className="fude-home-quick-icon w-12 h-12 bg-[#33312E]/80 backdrop-blur-sm rounded-full flex items-center justify-center mb-3 group-hover:bg-emerald-500 transition-colors shadow-lg">
-                <BookA className="text-[#EAE6DD]" size={24} />
-              </div>
-              <span className="fude-home-quick-label text-sm font-bold text-[#EAE6DD] drop-shadow-md">Konjugasi</span>
-            </div>
-          </Link>
-
-          <Link href="/irodori" className="fude-home-quick-card relative bg-[#1E1D1B] border border-[#33312E] hover:border-[#B8860B] rounded-xl overflow-hidden flex flex-col items-center justify-center p-4 text-center transition-all group h-40">
-            <Image src="https://images.unsplash.com/photo-1522383225653-ed111181a951?q=75&w=400&auto=format&fit=crop" alt="" fill sizes="(max-width: 768px) 50vw, 20vw" unoptimized aria-hidden="true" className="fude-home-quick-image absolute inset-0 w-full h-full object-cover opacity-25 group-hover:opacity-40 transition-opacity" />
-            <div className="fude-home-quick-overlay absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/70 to-transparent"></div>
-            <div className="relative z-10 flex flex-col items-center justify-center w-full">
-              <div className="fude-home-quick-icon w-12 h-12 bg-[#33312E]/80 backdrop-blur-sm rounded-full flex items-center justify-center mb-3 group-hover:bg-[#B8860B] transition-colors shadow-lg">
-                <BookOpen className="text-[#EAE6DD]" size={24} />
-              </div>
-              <span className="fude-home-quick-label text-sm font-bold text-[#EAE6DD] drop-shadow-md">Irodori</span>
-
-            </div>
-          </Link>
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          {QUICK_MENU.map((item) => {
+            const Icon = item.icon;
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`fude-home-quick-card group relative flex h-40 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#33312E] bg-[#1E1D1B] p-4 text-center transition-all ${item.hover} ${
+                  item.wide ? "col-span-2" : ""
+                }`}
+              >
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -right-2 -top-4 select-none font-serif text-8xl leading-none text-[#EAE6DD]/[0.06] transition-transform duration-500 group-hover:scale-110"
+                >
+                  {item.kanji}
+                </span>
+                <div className="fude-home-quick-overlay absolute inset-0 bg-gradient-to-t from-[#121110]/60 via-transparent to-transparent" />
+                <div className="relative z-10 flex w-full flex-col items-center justify-center">
+                  <div
+                    className={`fude-home-quick-icon mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-[#33312E]/80 shadow-lg backdrop-blur-sm transition-colors ${item.iconHover}`}
+                  >
+                    <Icon className="text-[#EAE6DD]" size={24} />
+                  </div>
+                  <span className="fude-home-quick-label text-sm font-bold text-[#EAE6DD]">
+                    {item.label}
+                  </span>
+                </div>
+              </Link>
+            );
+          })}
         </div>
       </div>
 
@@ -96,17 +123,8 @@ export default function Dashboard() {
           <h3 className="font-bold text-lg text-[#EAE6DD]">Latihan Soal JLPT</h3>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-          {["N5", "N4", "N3", "N2", "N1"].map((level) => (
-            <Link
-              key={level}
-              href={`/jlpt/${level}`} 
-              className="fude-home-jlpt-card relative bg-[#1E1D1B] border border-[#33312E] hover:border-[#B8860B] rounded-xl overflow-hidden flex flex-col items-center justify-center p-4 text-center transition-all group h-36"
-            >
-              <Image src={JLPT_IMAGES[level]} alt={level} fill sizes="(max-width: 768px) 50vw, 20vw" unoptimized className="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" />
-              <div className="fude-home-jlpt-overlay absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
-              <span className="relative z-10 text-4xl font-black text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] group-hover:text-[#B8860B] transition-colors">{level}</span>
-              <span className="relative z-10 text-[10px] font-bold text-white/80 mt-1 uppercase tracking-widest drop-shadow-md">Latihan Soal</span>
-            </Link>
+          {JLPT_LEVELS.map(({ level, kanji }, index) => (
+            <JlptLevelCard key={level} level={level} kanji={kanji} featured={index === 0} />
           ))}
         </div>
       </div>
