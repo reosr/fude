@@ -1,159 +1,368 @@
-"use client";
+/* ============================================================
+   Beranda + layar loading Fude
+   Semua warna berasal dari variabel tema --fude-* (ada di 12 tema, gelap
+   maupun terang), jadi tidak butuh aturan tambahan per tema.
+   Prefix .fh- sengaja baru supaya tidak bentrok dengan aturan lama .fude-home-*.
+   ============================================================ */
 
-import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import { useState, useEffect } from "react";
-import { getProgress } from "../lib/progress";
-import LevelBadge from "./LevelBadge";
-
-interface BabTitle {
-  bab: number | string;
-  title?: string;
+.fh-page {
+  --fh-a1: var(--fude-primary);
+  --fh-a2: var(--fude-secondary);
+  --fh-a3: var(--fude-gradient-end);
+  --fh-a4: var(--fude-primary-strong);
+  --fh-a5: var(--fude-gradient-mid);
+  --fh-a6: var(--fude-secondary);
+  --fh-card-alpha: 84%;
+  --fh-shadow: rgb(0 0 0 / 0.5);
+  --fh-line: color-mix(in srgb, var(--fude-border) 78%, transparent);
+  --fh-ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-interface HomeOverviewProps {
-  babTitles: BabTitle[];
+/* Aksen modul: putar hue dari warna tema (bila browser mendukung). */
+@supports (color: oklch(from red l c h)) {
+  .fh-page {
+    --fh-a3: oklch(from var(--fude-primary) l c calc(h + 70));
+    --fh-a4: oklch(from var(--fude-secondary) l c calc(h - 75));
+    --fh-a5: oklch(from var(--fude-primary) l c calc(h - 60));
+    --fh-a6: oklch(from var(--fude-secondary) l c calc(h + 80));
+  }
 }
 
-const TOTAL_BAB = 50;
+/* Tema terang memakai wallpaper: kartu dibuat hampir solid supaya teks terbaca. */
+html[data-fude-theme="akari"] .fh-page {
+  --fh-card-alpha: 97%;
+  --fh-shadow: rgb(94 63 45 / 0.2);
+}
 
-// Tujuan tombol "Lanjut belajar". Ganti bila halaman bab punya rute sendiri,
-// misalnya fungsi yang mengembalikan `/belajar/${bab}`.
-const CONTINUE_HREF = "/belajar";
-
-export default function HomeOverview({ babTitles }: HomeOverviewProps) {
-  const [currentBab, setCurrentBab] = useState<number>(1);
-  const [ready, setReady] = useState(false);
-  const [barOn, setBarOn] = useState(false);
-  const [heroBg, setHeroBg] = useState(
-    "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1200&auto=format&fit=crop"
+/* ---------- kartu kaca ---------- */
+.fh-card {
+  position: relative;
+  border-radius: 22px;
+  border: 1px solid var(--fh-line);
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--fude-surface-card) var(--fh-card-alpha), transparent),
+    color-mix(in srgb, var(--fude-surface) var(--fh-card-alpha), transparent)
   );
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--fude-text) 7%, transparent),
+    0 18px 40px -28px var(--fh-shadow);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  color: var(--fude-text);
+}
 
-  useEffect(() => {
-    const heroImages = [
-      "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=1200&auto=format&fit=crop",
-    ];
+.fh-inset {
+  border-radius: 18px;
+  border: 1px solid color-mix(in srgb, var(--fude-border) 60%, transparent);
+  background: color-mix(in srgb, var(--fude-surface-deep) 52%, transparent);
+  padding: 16px 18px;
+}
+html[data-fude-theme="akari"] .fh-inset {
+  background: color-mix(in srgb, var(--fude-surface) 78%, transparent);
+}
 
-    let outer = 0;
-    let inner = 0;
+.fh-eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--fude-primary-text, var(--fude-primary));
+}
+.fh-muted { color: var(--fude-text-muted); }
+.fh-subtle { color: var(--fude-text-subtle); }
+.fh-num { font-variant-numeric: tabular-nums; }
 
-    const hydrationTimeout = window.setTimeout(() => {
-      setCurrentBab(getProgress());
-      setHeroBg(heroImages[Math.floor(Math.random() * heroImages.length)]);
-      setReady(true);
+/* ---------- hero ---------- */
+.fh-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 28px;
+  padding: 22px;
+  border: 1px solid var(--fh-line);
+  background:
+    radial-gradient(70% 140% at 0% 0%, color-mix(in srgb, var(--fude-primary) 26%, transparent), transparent 62%),
+    radial-gradient(55% 120% at 100% 100%, color-mix(in srgb, var(--fude-secondary) 20%, transparent), transparent 60%),
+    linear-gradient(135deg, var(--fude-hero-start), var(--fude-surface-deep));
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--fude-text) 8%, transparent),
+    0 30px 60px -36px var(--fh-shadow);
+}
+@media (min-width: 768px) {
+  .fh-hero { padding: 34px; }
+}
+/* Motif seigaiha (ombak) tipis di sisi kanan. */
+.fh-hero::before,
+.fh-loading::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.11;
+  background-size: 56px 28px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28' viewBox='0 0 56 28'%3E%3Cg fill='none' stroke='%23888' stroke-width='1.2'%3E%3Ccircle cx='0' cy='28' r='7'/%3E%3Ccircle cx='0' cy='28' r='14'/%3E%3Ccircle cx='0' cy='28' r='21'/%3E%3Ccircle cx='56' cy='28' r='7'/%3E%3Ccircle cx='56' cy='28' r='14'/%3E%3Ccircle cx='56' cy='28' r='21'/%3E%3Ccircle cx='28' cy='14' r='7'/%3E%3Ccircle cx='28' cy='14' r='14'/%3E%3Ccircle cx='28' cy='14' r='21'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-image: linear-gradient(100deg, transparent 20%, #000 100%);
+  mask-image: linear-gradient(100deg, transparent 20%, #000 100%);
+}
+/* Kanji besar sebagai hiasan halus. */
+.fh-hero-kanji {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: -1;
+  pointer-events: none;
+  user-select: none;
+  font-size: clamp(120px, 22vw, 220px);
+  line-height: 1;
+  font-weight: 700;
+  color: var(--fude-primary);
+  opacity: 0.1;
+}
 
-      // Dua frame supaya bar sempat tampil kosong, lalu terisi dengan animasi.
-      outer = window.requestAnimationFrame(() => {
-        inner = window.requestAnimationFrame(() => setBarOn(true));
-      });
-    }, 0);
-
-    return () => {
-      window.clearTimeout(hydrationTimeout);
-      window.cancelAnimationFrame(outer);
-      window.cancelAnimationFrame(inner);
-    };
-  }, []);
-
-  const currentBabData = babTitles.find(
-    (b) => Number(b.bab) === Number(currentBab)
+/* ---------- tombol utama ---------- */
+.fh-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--fude-gradient-mid) 80%, var(--fude-gradient-start)),
+    var(--fude-gradient-mid)
   );
+  box-shadow:
+    0 14px 30px -14px color-mix(in srgb, var(--fude-primary) 85%, transparent),
+    inset 0 1px 0 rgb(255 255 255 / 0.28);
+  transition: transform 0.2s var(--fh-ease), box-shadow 0.2s var(--fh-ease), filter 0.2s;
+}
+/* Teks otomatis gelap/terang mengikuti kecerahan warna aksen tema. */
+@supports (color: oklch(from red l c h)) {
+  .fh-cta { color: oklch(from var(--fude-gradient-mid) clamp(0, (0.62 - l) * 1000, 1) 0 0); }
+}
+.fh-cta:hover { transform: translateY(-2px); filter: brightness(1.06); }
+.fh-cta:active { transform: translateY(0) scale(0.985); }
+.fh-cta:focus-visible { outline: 2px solid var(--fude-primary); outline-offset: 3px; }
+.fh-cta svg { transition: transform 0.2s var(--fh-ease); }
+.fh-cta:hover svg { transform: translateX(3px); }
 
-  const allDone = currentBab > TOTAL_BAB;
-  const completed = Math.min(TOTAL_BAB, Math.max(0, currentBab - 1));
-  const percent = (completed / TOTAL_BAB) * 100;
-  const babTitle = currentBabData?.title
-    ? `Bab ${currentBab}: ${currentBabData.title}`
-    : `Bab ${currentBab}`;
+/* ---------- progress ---------- */
+.fh-bar {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--fude-text) 11%, transparent);
+}
+.fh-bar > i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--fude-gradient-start), var(--fude-gradient-mid), var(--fude-gradient-end));
+  box-shadow: 0 0 14px color-mix(in srgb, var(--fude-primary) 45%, transparent);
+  transition: width 1.1s var(--fh-ease);
+}
 
-  return (
-    <>
-      {/* HERO SECTION */}
-      <div className="fude-home-hero relative bg-[#1E1D1B] border border-[#33312E] rounded-3xl overflow-hidden shadow-2xl h-64 md:h-80 flex flex-col justify-center px-8 md:px-12">
-        <div className="absolute inset-0 z-0">
-          <Image
-            src={heroBg}
-            alt="Latar pemandangan Jepang"
-            fill
-            sizes="100vw"
-            unoptimized
-            className="fude-home-hero-image w-full h-full object-cover opacity-40"
-          />
-          <div className="fude-home-hero-overlay absolute inset-0 bg-gradient-to-r from-[#121110] via-[#121110]/80 to-transparent"></div>
-        </div>
+.fh-ring {
+  position: relative;
+  display: grid;
+  flex: none;
+  place-items: center;
+}
+.fh-ring svg { transform: rotate(-90deg); }
+.fh-ring-track { stroke: color-mix(in srgb, var(--fude-text) 11%, transparent); }
+.fh-ring-arc {
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1.2s var(--fh-ease);
+  filter: drop-shadow(0 0 5px color-mix(in srgb, var(--accent, var(--fude-primary)) 45%, transparent));
+}
+.fh-ring-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
 
-        <div className="relative z-10">
-          <h2 className="fude-home-hero-title text-4xl md:text-5xl font-bold text-[#EAE6DD] mb-2 font-mincho">
-            おかえりなさい
-          </h2>
-          <p className="fude-home-hero-subtitle text-lg text-[#A3A099] mb-6">
-            Selamat datang kembali, Pejuang N1.
-          </p>
-          <div className="flex gap-3">
-            <LevelBadge currentBab={currentBab} />
-          </div>
-        </div>
+/* ---------- tile modul ---------- */
+.fh-tile {
+  --accent: var(--fh-a1);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px;
+  overflow: hidden;
+  isolation: isolate;
+  text-decoration: none;
+  transition: transform 0.28s var(--fh-ease), border-color 0.25s, box-shadow 0.28s var(--fh-ease);
+}
+.fh-tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--accent) 17%, transparent), transparent 62%);
+  transition: opacity 0.3s;
+}
+.fh-tile:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--fude-border));
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--fude-text) 9%, transparent),
+    0 22px 44px -24px color-mix(in srgb, var(--accent) 60%, transparent);
+}
+.fh-tile:active { transform: translateY(-1px) scale(0.992); }
+.fh-tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.fh-tile-arrow {
+  color: var(--accent);
+  opacity: 0.55;
+  transition: transform 0.25s var(--fh-ease), opacity 0.25s;
+}
+.fh-tile:hover .fh-tile-arrow { opacity: 1; transform: translate(2px, -2px); }
 
-        <div className="fude-home-hero-watermark absolute right-4 md:right-12 top-1/2 -translate-y-1/2 text-[120px] md:text-[180px] font-mincho font-bold text-[#C93438] opacity-30 pointer-events-none select-none">
-          筆
-        </div>
-      </div>
+.fh-ico {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  place-items: center;
+  border-radius: 14px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+}
 
-      {/* KARTU LANJUTKAN BELAJAR */}
-      <div className="fude-home-progress bg-gradient-to-br from-[#1E1D1B] to-[#121110] border border-[#C93438]/30 rounded-2xl p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_20px_40px_-20px_rgba(0,0,0,0.7)] relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-32 h-32 bg-[#C93438]/10 rounded-full blur-2xl -mr-10 -mt-10"></div>
+/* ---------- tile level JLPT ---------- */
+.fh-lvl {
+  align-items: center;
+  gap: 8px;
+  padding: 14px 6px 12px;
+  text-align: center;
+}
+@media (min-width: 640px) {
+  .fh-lvl { padding: 18px 12px 14px; }
+}
+.fh-lvl-n {
+  font-size: clamp(22px, 4.2vw, 36px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--accent);
+}
+.fh-lvl .fh-bar { width: 100%; height: 5px; }
+.fh-lvl .fh-bar > i { background: var(--accent); box-shadow: none; }
 
-        <div className="relative z-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-          <div className="min-w-0">
-            <p className="fude-home-progress-label text-xs font-bold text-[#C93438] uppercase tracking-wider mb-1">
-              Lanjutkan belajar
-            </p>
-            {ready ? (
-              <h3 className="fude-home-progress-title text-2xl font-bold text-[#EAE6DD]">
-                {allDone ? "Semua bab sudah selesai" : babTitle}
-              </h3>
-            ) : (
-              <div
-                className="h-8 w-64 max-w-full animate-pulse rounded-md bg-[#A3A099]/20"
-                aria-hidden="true"
-              />
-            )}
-          </div>
-
-          <Link
-            href={CONTINUE_HREF}
-            className="fude-home-progress-action group inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#C93438] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[#C93438]/20 transition-all hover:bg-[#B02A2E] active:scale-[0.98]"
-          >
-            {allDone ? "Buka materi" : "Lanjut belajar"}
-            <ArrowRight
-              size={16}
-              aria-hidden="true"
-              className="transition-transform group-hover:translate-x-0.5"
-            />
-          </Link>
-        </div>
-
-        <div
-          className="fude-home-progress-track relative z-10 mt-5 h-2 overflow-hidden rounded-full bg-[#33312E]"
-          role="progressbar"
-          aria-label="Progres bab Minna no Nihongo"
-          aria-valuemin={0}
-          aria-valuemax={TOTAL_BAB}
-          aria-valuenow={completed}
-        >
-          <div
-            className="fude-home-progress-fill h-full rounded-full bg-[#C93438] shadow-[0_0_10px_rgba(201,52,56,0.5)] transition-[width] duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
-            style={{ width: `${barOn ? percent : 0}%` }}
-          />
-        </div>
-
-        <p className="fude-home-progress-detail text-xs text-[#A3A099] mt-3 relative z-10">
-          {ready ? `${completed} dari ${TOTAL_BAB} bab selesai` : "\u00A0"}
-        </p>
-      </div>
-    </>
+/* ---------- skeleton + animasi masuk ---------- */
+.fh-skel {
+  border-radius: 8px;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--fude-text) 8%, transparent),
+    color-mix(in srgb, var(--fude-text) 17%, transparent),
+    color-mix(in srgb, var(--fude-text) 8%, transparent)
   );
+  background-size: 200% 100%;
+  animation: fh-shimmer 1.4s linear infinite;
+}
+@keyframes fh-shimmer { to { background-position: -200% 0; } }
+
+.fh-rise { animation: fh-rise 0.65s var(--fh-ease) both; animation-delay: calc(var(--i, 0) * 55ms); }
+@keyframes fh-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- layar loading ---------- */
+.fh-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(55% 45% at 50% 42%, color-mix(in srgb, var(--fude-primary) 17%, transparent), transparent 72%),
+    var(--fude-page-bg, #121110);
+  color: var(--fude-text);
+}
+.fh-loading::before {
+  opacity: 0.07;
+  -webkit-mask-image: radial-gradient(circle at 50% 45%, #000 0%, transparent 70%);
+  mask-image: radial-gradient(circle at 50% 45%, #000 0%, transparent 70%);
+}
+.fh-loading-stage { position: relative; width: 11rem; height: 11rem; }
+@media (min-width: 768px) { .fh-loading-stage { width: 16rem; height: 16rem; } }
+@media (min-width: 1024px) { .fh-loading-stage { width: 18rem; height: 18rem; } }
+.fh-loading-glow {
+  position: absolute;
+  inset: 8%;
+  border-radius: 999px;
+  background: var(--fude-primary);
+  filter: blur(80px);
+  opacity: 0.32;
+  animation: fh-pulse 2.6s ease-in-out infinite;
+}
+.fh-loading-logo { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; }
+.fh-loading-orbit {
+  position: absolute;
+  inset: -9%;
+  width: 118%;
+  height: 118%;
+  animation: fh-spin 2.4s linear infinite;
+}
+.fh-loading-orbit circle { fill: none; stroke-width: 1.6; }
+.fh-loading-orbit-track { stroke: color-mix(in srgb, var(--fude-text) 9%, transparent); }
+.fh-loading-orbit-arc {
+  stroke: var(--fude-primary);
+  stroke-linecap: round;
+  stroke-dasharray: 110 482;
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--fude-primary) 70%, transparent));
+}
+.fh-loading-text {
+  margin-top: 2.5rem;
+  margin-left: 0.5em;
+  font-size: 0.875rem;
+  font-weight: 800;
+  letter-spacing: 0.5em;
+  color: var(--fude-primary-text, var(--fude-primary));
+  animation: fh-pulse 1.8s ease-in-out infinite;
+}
+@media (min-width: 768px) { .fh-loading-text { margin-top: 3.25rem; font-size: 1.05rem; } }
+.fh-loading-bar {
+  margin-top: 1.25rem;
+  width: 9rem;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--fude-text) 10%, transparent);
+}
+.fh-loading-bar > i {
+  display: block;
+  width: 40%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, transparent, var(--fude-primary), var(--fude-secondary), transparent);
+  animation: fh-slide 1.5s var(--fh-ease, ease-in-out) infinite;
+}
+@keyframes fh-spin { to { transform: rotate(360deg); } }
+@keyframes fh-pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+@keyframes fh-slide { from { transform: translateX(-110%); } to { transform: translateX(260%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .fh-rise, .fh-skel, .fh-loading-glow, .fh-loading-orbit, .fh-loading-text, .fh-loading-bar > i { animation: none; }
+  .fh-tile, .fh-tile:hover, .fh-cta:hover { transform: none; }
+  .fh-ring-arc, .fh-bar > i { transition: none; }
 }
