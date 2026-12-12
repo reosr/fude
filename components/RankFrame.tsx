@@ -1657,8 +1657,7 @@ export default function RankFrame({
       {/* Dekorasi di belakang avatar (ikut berganti warna di Tenkaichi) */}
       <div
         aria-hidden
-        className={"pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}
-      >
+        className={"rf-fx pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}      >
         {isAura && aura && <AuraLayers aura={aura} compact={compact} />}
 
         {tier.rays > 0 && (
