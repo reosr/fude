@@ -184,6 +184,42 @@ function joinUnique(values: string[]): string {
   return [...new Set(values.filter(Boolean))].join(" / ");
 }
 
+function normalizeLookup(text: string): string {
+  return text.normalize("NFKC").trim().toLowerCase().replace(/\s+/g, " ");
+}
+
+function splitMeanings(meaning: string): string[] {
+  return meaning
+    .replace(/\([^)]*\)/g, "")
+    .split(/[\/;,]/)
+    .map(normalizeLookup)
+    .filter(Boolean);
+}
+
+/**
+ * Pilih satu entri kamus yang persis cocok dengan input
+ * (mis. "makan" -> 食べます). Jika tidak ada yang persis cocok
+ * (mis. input berupa kalimat), kembalikan null agar semua entri dipakai.
+ */
+function pickPrimaryEntry(
+  entries: FudeTranslationEntry[],
+  input: string,
+  direction: TranslationDirection
+): FudeTranslationEntry | null {
+  const query = normalizeLookup(input);
+  if (!query) return null;
+
+  const exact = entries.find((entry) =>
+    direction === "ja-id"
+      ? [entry.word, entry.reading, entry.romaji].some(
+          (value) => normalizeLookup(value ?? "") === query
+        )
+      : splitMeanings(entry.meaning).includes(query)
+  );
+
+  return exact ?? null;
+}
+
 function getDictionaryResult(
   entries: FudeTranslationEntry[],
   direction: TranslationDirection
@@ -276,6 +312,9 @@ function buildSpeechUrls(text: string, language: "ja" | "id"): string[] {
   // Google exposes these as undocumented endpoints. Try the gtx endpoint
   // first, then the legacy Translate TTS endpoint if the first one is blocked.
   return [
+    // Endpoint milik sendiri (lihat route.ts): server yang mengambil audio dari Google,
+    // jadi bebas dari masalah referrer/CSP/pemblokiran di browser.
+    "/api/tts?" + new URLSearchParams({ lang: language, text }).toString(),
     "https://translate.google.com/translate_tts?" + fallbackParams.toString(),
     "https://translate.googleapis.com/translate_tts?" + primaryParams.toString(),
     "https://translate.googleapis.com/translate_tts?" +
@@ -350,17 +389,24 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
         if (!active) return;
 
         if (dictionaryEntries.length > 0) {
-          setDictionaryMatches(dictionaryEntries);
-          setResult(getDictionaryResult(dictionaryEntries, direction));
+          // Hasil utama = satu entri yang paling cocok. Entri lain tetap tampil di daftar.
+          const primary = pickPrimaryEntry(dictionaryEntries, normalizedInput, direction);
+          const primaryEntries = primary ? [primary] : dictionaryEntries;
+          const orderedEntries = primary
+            ? [primary, ...dictionaryEntries.filter((entry) => entry !== primary)]
+            : dictionaryEntries;
+
+          setDictionaryMatches(orderedEntries);
+          setResult(getDictionaryResult(primaryEntries, direction));
           setResultSource("kamus");
 
           if (isJapaneseInput) {
-            const localRomaji = joinUnique(dictionaryEntries.map((entry) => entry.romaji));
+            const localRomaji = joinUnique(primaryEntries.map((entry) => entry.romaji));
             const romaji = localRomaji || await getJapaneseRomaji(normalizedInput);
             if (active) setInputRomaji(romaji);
           } else {
             setResultRomaji(
-              joinUnique(dictionaryEntries.map((entry) => entry.romaji))
+              joinUnique(primaryEntries.map((entry) => entry.romaji))
             );
           }
           return;
