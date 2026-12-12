@@ -419,7 +419,7 @@ const simulations = [
   },
 ];
 
-const vocabulary = [
+const vocabulary: [string, string, string][] = [
   ["久しぶり", "ひさしぶり · hisashiburi", "Sudah lama tidak bertemu"],
   ["お元気", "おげんき · ogenki", "Kabar / keadaan sehat (sopan)"],
   ["最近", "さいきん · saikin", "Akhir-akhir ini"],
@@ -440,7 +440,7 @@ const vocabulary = [
   ["楽しい", "たのしい · tanoshii", "Menyenangkan"],
 ];
 
-const kanjiWords = [
+const kanjiWords: [string, string, string][] = [
   ["元気", "げんき · genki", "Sehat / baik"],
   ["去年", "きょねん · kyonen", "Tahun lalu"],
   ["生活", "せいかつ · seikatsu", "Kehidupan"],
