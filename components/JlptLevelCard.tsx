@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import SpotlightLink from "./SpotlightLink";
 import { useSyncExternalStore } from "react";
 import { Check } from "lucide-react";
 import { getCompletedJlptSetIds } from "@/lib/study-progress";
@@ -10,6 +10,8 @@ interface JlptLevelCardProps {
   level: string;
   image: string;
   featured?: boolean;
+  /** Jeda animasi muncul (ms), supaya kartu muncul bergantian. */
+  delay?: number;
 }
 
 function subscribe(callback: () => void): () => void {
@@ -39,14 +41,15 @@ function countForLevel(snapshot: string, level: string): number {
   return snapshot.split("|").filter((id) => pattern.test(id)).length;
 }
 
-export default function JlptLevelCard({ level, image, featured = false }: JlptLevelCardProps) {
+export default function JlptLevelCard({ level, image, featured = false, delay = 0 }: JlptLevelCardProps) {
   const snapshot = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
   const done = countForLevel(snapshot, level);
 
   return (
-    <Link
+    <SpotlightLink
       href={`/jlpt/${level}`}
-      className={`fude-home-jlpt-card fude-akari-photo-card group relative flex h-36 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#33312E] bg-[#1E1D1B] p-4 text-center transition-all hover:border-[#B8860B] ${
+      style={{ animationDelay: `${delay}ms` }}
+      className={`fude-home-jlpt-card fude-akari-photo-card fude-rise group relative flex h-36 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#33312E] bg-[#1E1D1B] p-4 text-center transition-all hover:-translate-y-1 hover:border-[#B8860B] hover:shadow-xl hover:shadow-black/40 motion-reduce:transform-none motion-reduce:transition-none ${
         featured ? "col-span-2 md:col-span-1" : ""
       }`}
     >
@@ -74,6 +77,6 @@ export default function JlptLevelCard({ level, image, featured = false }: JlptLe
           {done} set selesai
         </span>
       )}
-    </Link>
+    </SpotlightLink>
   );
 }
