@@ -158,6 +158,124 @@ function MiniBar({
   );
 }
 
+// Angka naik dari nilai sebelumnya ke nilai baru. Langsung tampil bila reduced motion aktif.
+function CountUp({ value, duration = 900 }: { value: number; duration?: number }) {
+  const [shown, setShown] = useState(0);
+  const shownRef = useRef(0);
+
+  useEffect(() => {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const from = value < shownRef.current ? 0 : shownRef.current;
+    let frame = 0;
+    let startedAt = 0;
+
+    const tick = (now: number) => {
+      if (!startedAt) startedAt = now;
+      const t = reduce ? 1 : Math.min(1, (now - startedAt) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      const next = Math.round(from + (value - from) * eased);
+      shownRef.current = next;
+      setShown(next);
+      if (t < 1) frame = window.requestAnimationFrame(tick);
+    };
+
+    frame = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(frame);
+  }, [value, duration]);
+
+  return <span className="tabular-nums">{shown.toLocaleString("id-ID")}</span>;
+}
+
+// Urutan peringkat mengikuti getLevelInfo di lib/gamification.ts
+// (Kenshi mulai LV 1, Samurai LV 4, Shogun LV 7). Ubah di sini bila aturan itu berubah.
+const RANK_STEPS = [
+  { name: "Kenshi", from: 1 },
+  { name: "Samurai", from: 4 },
+  { name: "Shogun", from: 7 },
+] as const;
+
+// Jalur peringkat: tiga titik, isinya terisi sesuai level sekarang.
+function RankTrack({ level }: { level: number }) {
+  const last = RANK_STEPS.length - 1;
+
+  let target = 100;
+  for (let i = 0; i < last; i++) {
+    const start = RANK_STEPS[i].from;
+    const end = RANK_STEPS[i + 1].from;
+    if (level < end) {
+      target = ((i + (level - start) / (end - start)) / last) * 100;
+      break;
+    }
+  }
+
+  const { width, snap } = useBarFill(target);
+  const next = RANK_STEPS.find((step) => step.from > level);
+
+  return (
+    <div
+      className="mt-5"
+      role="img"
+      aria-label={`Jalur peringkat: ${RANK_STEPS.map((step) => `${step.name} mulai level ${step.from}`).join(", ")}`}
+    >
+      <p className="mb-3 text-xs text-[rgb(var(--fp-muted))]">
+        {next
+          ? `${next.from - level} level lagi menuju ${next.name}`
+          : "Peringkat tertinggi sudah tercapai"}
+      </p>
+
+      <div className="relative h-4">
+        <div className="absolute inset-x-[7px] top-1/2 h-1.5 -translate-y-1/2 overflow-hidden rounded-full bg-[rgb(var(--fp-track))]">
+          <div
+            className={`h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-accent-deep))] via-[rgb(var(--fp-accent))] to-[rgb(var(--fp-gold-bright))] ${snap ? "" : BAR_MOVE}`}
+            style={{ width: `${width}%` }}
+          />
+        </div>
+
+        {RANK_STEPS.map((step, i) => {
+          const ratio = (i / last) * 100;
+          const reached = level >= step.from;
+          return (
+            <span
+              key={step.name}
+              aria-hidden="true"
+              className={`absolute top-1/2 h-3.5 w-3.5 rounded-full border-2 ${
+                reached
+                  ? "border-[rgb(var(--fp-gold-bright))] bg-[rgb(var(--fp-gold))]"
+                  : "border-[rgb(var(--fp-line)/0.25)] bg-[rgb(var(--fp-card-deep))]"
+              }`}
+              style={{ left: `${ratio}%`, transform: `translate(-${ratio}%, -50%)` }}
+            />
+          );
+        })}
+      </div>
+
+      <div className="mt-2 grid grid-cols-3 text-[11px]" aria-hidden="true">
+        {RANK_STEPS.map((step, i) => {
+          const reached = level >= step.from;
+          const current = reached && (i === last || level < RANK_STEPS[i + 1].from);
+          const align = i === 0 ? "text-left" : i === last ? "text-right" : "text-center";
+          return (
+            <div key={step.name} className={align}>
+              <p
+                className={
+                  current
+                    ? "font-black text-[rgb(var(--fp-gold-bright))]"
+                    : reached
+                      ? "font-bold text-[rgb(var(--fp-text))]"
+                      : "font-semibold text-[rgb(var(--fp-dim))]"
+                }
+              >
+                {step.name}
+              </p>
+              <p className="text-[10px] text-[rgb(var(--fp-dim))]">LV {step.from}</p>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 // Animasi bar. Kilau dan denyut cahaya mati otomatis bila pengguna memilih reduced motion.
 const BAR_CSS = `
 @keyframes fude-bar-shine {
@@ -559,7 +677,7 @@ export default function Profil() {
 
                 <div className="text-right">
                   <p className="text-lg font-black text-[rgb(var(--fp-text))] tabular-nums">
-                    {totalXp.toLocaleString("id-ID")}
+                    <CountUp value={totalXp} />
                   </p>
                   <p className="text-[9px] text-[rgb(var(--fp-dim))]">TOTAL EXP</p>
                 </div>
@@ -627,7 +745,7 @@ export default function Profil() {
             </div>
             <BookOpen size={21} className="text-[rgb(var(--fp-gold-soft))] mb-4" />
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
-              {completedBab}
+              <CountUp value={completedBab} />
             </p>
             <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
               Bab diselesaikan
@@ -644,7 +762,7 @@ export default function Profil() {
             </div>
             <Trophy size={21} className="text-[rgb(var(--fp-accent))] mb-4" />
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
-              {completedJLPT}
+              <CountUp value={completedJLPT} />
             </p>
             <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
               Set JLPT selesai
@@ -654,12 +772,12 @@ export default function Profil() {
             </p>
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-c))] to-[rgb(var(--fp-card-deep))] p-5">
+          <div className="relative order-first col-span-2 overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-c))] to-[rgb(var(--fp-card-deep))] p-5">
             <div className="absolute -right-3 -top-3 text-6xl text-[rgb(var(--fp-gold)/0.1)] font-serif">
               道
             </div>
             <Award size={21} className="text-[rgb(var(--fp-gold-soft))] mb-4" />
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
+            <p className="text-4xl md:text-5xl font-black text-[rgb(var(--fp-text))]">
               LEVEL {levelInfo.level}
             </p>
             <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
@@ -668,12 +786,12 @@ export default function Profil() {
             <p className="text-[9px] text-[rgb(var(--fp-gold))] mt-2 tracking-widest">
               PERINGKAT PEMAIN
             </p>
-            <MiniBar value={levelInfo.progressPercent} max={100} tone="gold" />
+            <RankTrack level={levelInfo.level} />
           </div>
 
           <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
             <BookOpen size={21} className="mb-4 text-[rgb(var(--fp-gold-soft))]" />
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{completedIrodori}/72</p>
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={completedIrodori} />/72</p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Pelajaran Irodori selesai</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">JALUR KOMUNIKASI</p>
             <MiniBar value={completedIrodori} max={72} tone="gold" />
@@ -681,7 +799,7 @@ export default function Profil() {
 
           <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
             <MessageCircle size={21} className="mb-4 text-[rgb(var(--fp-gold-soft))]" />
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{completedPractical}/{practicalVocabData.length}</p>
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={completedPractical} />/{practicalVocabData.length}</p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Kategori ungkapan selesai</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">KOMUNIKASI PRAKTIS</p>
             <MiniBar value={completedPractical} max={practicalVocabData.length} tone="gold" />
@@ -689,15 +807,18 @@ export default function Profil() {
 
           <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-info-border)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-info-card))] to-[rgb(var(--fp-card-deep))] p-5">
             <BookText size={21} className="mb-4 text-[rgb(var(--fp-info))]" />
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{completedStories}/{storyIndex.length}</p>
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={completedStories} />/{storyIndex.length}</p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Cerita selesai dibaca</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-info))]">LATIHAN BACA</p>
             <MiniBar value={completedStories} max={storyIndex.length} tone="info" />
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-success-border)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-success-card))] to-[rgb(var(--fp-card-deep))] p-5">
+          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-success-border)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-success-card))] to-[rgb(var(--fp-card-deep))] p-5 md:col-span-2">
+            <div className="absolute -right-3 -top-3 text-6xl text-[rgb(var(--fp-success)/0.1)] font-serif">
+              覚
+            </div>
             <Layers size={21} className="mb-4 text-[rgb(var(--fp-success))]" />
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">{memorizedWords}</p>
+            <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={memorizedWords} /></p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Kata di daftar hafalan</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-success))]">FLASHCARD</p>
           </div>
