@@ -38,6 +38,10 @@ type Tier = {
   ripples: number;
   /** Kekuatan sinar menyebar di belakang foto (0 = tanpa). */
   rays: number;
+  /** Lapisan sinar kedua yang berputar berlawanan arah. */
+  raysDouble?: boolean;
+  /** Dua lingkaran sihir putus-putus yang berputar pelan di sekeliling foto. */
+  circles?: boolean;
   /** Cincin tipis kedua yang berputar berlawanan arah. */
   outerRing: boolean;
   /** Lapisan partikel yang mengorbit foto. */
@@ -47,7 +51,7 @@ type Tier = {
   /** Sudut (derajat) tiap bintang berkelip di tepi cincin. */
   sparkles: number[];
   /** Mahkota kecil di atas bingkai. */
-  crown: "gold" | "prism" | null;
+  crown: "gold" | "royal" | null;
   /** Tebal cincin (px): [ringkas untuk dock, penuh untuk profil]. */
   thickness: [number, number];
 };
@@ -67,8 +71,8 @@ const TIERS: Tier[] = [
   { ring: "conic-gradient(#10b981,#b9f5dc,#f4c86a,#10b981)", color: "70,230,170", glow: 1.3, pulse: true, prism: false, spin: 6, glint: 2.8, ripples: 1, rays: 0.28, outerRing: false, orbits: [{ count: 3, seconds: 5 }, { count: 2, seconds: 9, reverse: true }], rise: 3, sparkles: [45, 225], crown: null, thickness: [3, 6] },
   // 6 Shogun: emas logam, sinar penuh, cincin kedua, mahkota
   { ring: "conic-gradient(#fff3b0,#f4b73a,#a8710f,#ffe08a,#fff3b0)", color: "255,205,90", glow: 1.6, pulse: true, prism: false, spin: 4.5, glint: 2.4, ripples: 2, rays: 0.5, outerRing: true, orbits: [{ count: 3, seconds: 4.5 }, { count: 3, seconds: 8, reverse: true }], rise: 5, sparkles: [30, 150, 270], crown: "gold", thickness: [3.5, 6] },
-  // 7 Tenkaichi: prisma pelangi, semua efek maksimal
-  { ring: "conic-gradient(#ff5f6d,#ffc371,#fff56d,#6dffb0,#6dc7ff,#b07cff,#ff5f6d)", color: "255,110,200", glow: 1.9, pulse: true, prism: true, spin: 3.5, glint: 2, ripples: 2, rays: 0.65, outerRing: true, orbits: [{ count: 4, seconds: 4 }, { count: 3, seconds: 7, reverse: true }], rise: 7, sparkles: [20, 110, 200, 290], crown: "prism", thickness: [3.5, 7] },
+  // 7 Tenkaichi: putih-emas kerajaan + ruby, sinar ganda, lingkaran sihir, mahkota berpermata
+  { ring: "conic-gradient(#ffffff,#ffe28a,#f4b73a,#ff4d5a,#ffe28a,#ffffff)", color: "255,232,160", glow: 2.4, pulse: true, prism: false, spin: 3.5, glint: 1.8, ripples: 2, rays: 0.7, raysDouble: true, circles: true, outerRing: true, orbits: [{ count: 5, seconds: 4 }, { count: 4, seconds: 7, reverse: true }], rise: 9, sparkles: [20, 80, 140, 200, 260, 320], crown: "royal", thickness: [3.5, 7] },
 ];
 
 /** Indeks tingkat tampilan (0 = paling sederhana) untuk sebuah level. */
@@ -105,7 +109,7 @@ const AURAS: (Aura | null)[] = [
   { colors: ["160,110,255", "220,180,255", "255,205,110"], strength: 0.9, wisps: 6, flicker: false, swirl: 9 }, // Hatamoto: energi ungu
   { colors: ["50,230,160", "180,255,220", "255,215,110"], strength: 1, wisps: 7, flicker: false, swirl: 8 }, // Daimyo: zamrud
   { colors: ["255,205,80", "255,240,170", "255,150,40"], strength: 1.1, wisps: 9, flicker: true, swirl: 7 }, // Shogun: cahaya emas
-  { colors: ["255,100,180", "110,200,255", "255,240,110"], strength: 1.2, wisps: 10, flicker: false, swirl: 6 }, // Tenkaichi: pelangi
+  { colors: ["255,236,170", "255,255,255", "255,90,100"], strength: 1.2, wisps: 10, flicker: true, swirl: 6 }, // Tenkaichi: putih-emas dan ruby
 ];
 
 // Posisi awal lidah energi: [x %, bawah %] terhadap bingkai. Sebagian keluar dari sisi, sebagian dari atas.
@@ -288,8 +292,8 @@ const RANK_FRAME_CSS = `
 }
 `;
 
-function Crown({ kind }: { kind: "gold" | "prism" }) {
-  const fill = kind === "gold" ? "url(#rf-crown-gold)" : "url(#rf-crown-prism)";
+function Crown({ kind }: { kind: "gold" | "royal" }) {
+  const fill = kind === "gold" ? "url(#rf-crown-gold)" : "url(#rf-crown-royal)";
 
   return (
     <svg
@@ -304,18 +308,20 @@ function Crown({ kind }: { kind: "gold" | "prism" }) {
           <stop offset="55%" stopColor="#f4b73a" />
           <stop offset="100%" stopColor="#a8710f" />
         </linearGradient>
-        <linearGradient id="rf-crown-prism" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stopColor="#ff5f6d" />
-          <stop offset="25%" stopColor="#ffd36d" />
-          <stop offset="50%" stopColor="#6dffb0" />
-          <stop offset="75%" stopColor="#6dc7ff" />
-          <stop offset="100%" stopColor="#b07cff" />
+        <linearGradient id="rf-crown-royal" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#ffffff" />
+          <stop offset="40%" stopColor="#ffe28a" />
+          <stop offset="75%" stopColor="#f4b73a" />
+          <stop offset="100%" stopColor="#c98a14" />
         </linearGradient>
       </defs>
       <path d="M2 12.5 L3 3 L8 8 L12 1 L16 8 L21 3 L22 12.5 Z" fill={fill} stroke="rgba(0,0,0,0.35)" strokeWidth="0.5" strokeLinejoin="round" />
       <circle cx="3" cy="3" r="1.2" fill="#fff" />
       <circle cx="12" cy="1.2" r="1.3" fill="#fff" />
       <circle cx="21" cy="3" r="1.2" fill="#fff" />
+      {kind === "royal" && (
+        <circle cx="12" cy="7.4" r="1.6" fill="#e63946" stroke="#fff" strokeWidth="0.35" />
+      )}
     </svg>
   );
 }
@@ -434,7 +440,7 @@ export default function RankFrame({
   const glowSpread = (compact ? 1 : 3) * tier.glow;
 
   // Sinar menyebar: elemen lebih besar dari bingkai, hanya cincin pinggirnya yang terlihat.
-  const rayInset = compact ? 0.3 : 0.42;
+  const rayInset = compact ? 0.3 : tierIndex >= 7 ? 0.55 : 0.42;
   const rayEdge = (0.5 / (0.5 + rayInset)) * 100;
   const rayMask = `radial-gradient(circle closest-side, transparent ${rayEdge - 3}%, #000 ${rayEdge + 3}%, transparent 100%)`;
 
@@ -474,6 +480,40 @@ export default function RankFrame({
               animationDuration: "36s",
             }}
           />
+        )}
+
+        {tier.raysDouble && (
+          <span
+            className="rf-a-spin rf-a-rev absolute rounded-full"
+            style={{
+              inset: `${-rayInset * 100}%`,
+              background: "repeating-conic-gradient(from 6deg, rgba(255,255,255,0.6) 0deg 1.5deg, transparent 1.5deg 9deg)",
+              WebkitMaskImage: rayMask,
+              maskImage: rayMask,
+              animationDuration: "52s",
+            }}
+          />
+        )}
+
+        {tier.circles && (
+          <>
+            <span
+              className="rf-a-spin absolute rounded-full"
+              style={{
+                inset: compact ? "-15%" : "-24%",
+                border: `${compact ? 1 : 1.5}px dashed rgba(${tier.color},0.7)`,
+                animationDuration: "48s",
+              }}
+            />
+            <span
+              className="rf-a-spin rf-a-rev absolute rounded-full"
+              style={{
+                inset: compact ? "-8%" : "-13%",
+                border: `${compact ? 1 : 1.5}px dotted rgba(255,255,255,0.7)`,
+                animationDuration: "30s",
+              }}
+            />
+          </>
         )}
 
         {!isAura && tier.glow > 0 && (
