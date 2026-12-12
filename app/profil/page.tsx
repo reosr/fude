@@ -572,7 +572,7 @@ export default function Profil() {
         <div className="relative z-10 grid grid-cols-1 md:grid-cols-[190px_1fr] gap-7 p-6 md:p-9">
 
           {/* AVATAR */}
-          <div className={"flex flex-col items-center justify-center " + (rankStyle.side === "dark" ? "pt-14 md:pt-8" : "")}>
+          <div className="flex flex-col items-center justify-center">
                         <div className="relative">
               <RankFrame
                 level={levelInfo.level}
