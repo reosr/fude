@@ -1425,7 +1425,7 @@ export default function GrammarPatternDisplay({
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
               <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
                 {visual?.formulaChoice ? (
-                  <div className="flex items-center justify-center gap-x-3 py-1 sm:gap-x-4">
+                  <div className="flex items-center justify-center gap-x-4 py-1.5 sm:gap-x-5">
                     <ColorSegments
                       segments={[
                         ...visual.formulaChoice.prefix,
@@ -1437,7 +1437,7 @@ export default function GrammarPatternDisplay({
                       link={link}
                       api={api}
                     />
-                    <div className="flex w-max shrink-0 flex-col items-center gap-0">
+                    <div className="flex w-max shrink-0 flex-col items-center gap-0.5">
                       <ColorSegments
                         segments={visual.formulaChoice.alternatives[0] ?? []}
                         size="formula"
@@ -1446,7 +1446,7 @@ export default function GrammarPatternDisplay({
                         link={link}
                         api={api}
                       />
-                      <span aria-hidden="true" className="my-0.5 h-px w-full bg-white/[0.24]" />
+                      <span aria-hidden="true" className="my-1 h-px w-full bg-white/[0.24]" />
                       <ColorSegments
                         segments={visual.formulaChoice.alternatives[1] ?? []}
                         size="formula"
