@@ -1091,12 +1091,7 @@ const playAudio = () => {
                     }))}
                     visual={MINNA_GRAMMAR_VISUALS[`${babData.bab}:${i}`]}
                     dialogue={g.dialogue}
-                    {MINNA_GRAMMAR_COLORS[`${babData.level}:${babData.bab}:${i}`] && (
-                      <SentencePattern
-                        {...MINNA_GRAMMAR_COLORS[`${babData.level}:${babData.bab}:${i}`]}
-                        className="my-3 text-[#EAE6DD]"
-                      />
-                    )}
+                    
                   />
                   {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
                     <div className="furigana-inline my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
