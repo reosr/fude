@@ -31,7 +31,7 @@ function toClaudeTaggedSegment(segment: GrammarColorSegment): string {
   const role = segment.role
     ? LEGACY_ROLE_TO_CLAUDE_ROLE[segment.role]
     : undefined;
-  return role ? \`[\${role}:\${text}]\` : text;
+  return role ? "[" + role + ":" + text + "]" : text;
 }
 
 /**
