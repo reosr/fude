@@ -397,6 +397,71 @@ function describeOrder(visual?: GrammarExampleVisual): string | null {
     : "Urutan beda. Jepang: " + names(jpCommon) + ". Indonesia: " + names(idCommon) + ".";
 }
 
+/* ------------------------------------------------------------------ */
+/*  Romaji (Hepburn) untuk tooltip                                      */
+/* ------------------------------------------------------------------ */
+const KANA_BASE: Record<string, string> = {
+  あ:"a",い:"i",う:"u",え:"e",お:"o",か:"ka",き:"ki",く:"ku",け:"ke",こ:"ko",さ:"sa",し:"shi",す:"su",せ:"se",そ:"so",
+  た:"ta",ち:"chi",つ:"tsu",て:"te",と:"to",な:"na",に:"ni",ぬ:"nu",ね:"ne",の:"no",は:"ha",ひ:"hi",ふ:"fu",へ:"he",ほ:"ho",
+  ま:"ma",み:"mi",む:"mu",め:"me",も:"mo",や:"ya",ゆ:"yu",よ:"yo",ら:"ra",り:"ri",る:"ru",れ:"re",ろ:"ro",わ:"wa",を:"o",ん:"n",
+  が:"ga",ぎ:"gi",ぐ:"gu",げ:"ge",ご:"go",ざ:"za",じ:"ji",ず:"zu",ぜ:"ze",ぞ:"zo",だ:"da",ぢ:"ji",づ:"zu",で:"de",ど:"do",
+  ば:"ba",び:"bi",ぶ:"bu",べ:"be",ぼ:"bo",ぱ:"pa",ぴ:"pi",ぷ:"pu",ぺ:"pe",ぽ:"po",ゔ:"vu",
+  ぁ:"a",ぃ:"i",ぅ:"u",ぇ:"e",ぉ:"o",ゎ:"wa",
+};
+const KANA_SMALL: Record<string, string> = { ゃ: "ya", ゅ: "yu", ょ: "yo" };
+
+const JP_CHAR = /[぀-ヿ㐀-鿿]/u;
+
+function toHiragana(value: string): string {
+  return value.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+}
+
+/** Ubah kana (hiragana/katakana) jadi romaji; karakter lain dibiarkan. は/へ di akhir blok dibaca wa/e. */
+function kanaToRomaji(value: string): string {
+  const src = toHiragana(value);
+  let out = "";
+  let geminate = false;
+  for (let i = 0; i < src.length; i++) {
+    const c = src[i];
+    if (c === "っ") { geminate = true; continue; }
+    if (c === "ー") { const last = out.match(/[aiueo]$/); if (last) out += last[0]; continue; }
+    let syl = KANA_BASE[c];
+    if (syl === undefined) { out += c; geminate = false; continue; }
+    const next = src[i + 1];
+    if (next && KANA_SMALL[next]) {
+      const y = KANA_SMALL[next];
+      const head = syl === "shi" ? "sh" : syl === "chi" ? "ch" : syl === "ji" ? "j" : syl.slice(0, -1);
+      syl = head + (head.endsWith("sh") || head.endsWith("ch") || head === "j" ? y.slice(1) : y);
+      i++;
+    } else if (next && /[ぁぃぅぇぉ]/.test(next) && /^(f|v|sh|ch|j|t|d)/.test(syl)) {
+      const v = KANA_BASE[next];
+      const head = syl === "fu" ? "f" : syl === "vu" ? "v" : syl === "shi" ? "sh" : syl === "chi" ? "ch" : syl === "ji" ? "j" : syl.slice(0, -1);
+      syl = head + v;
+      i++;
+    }
+    const atEnd = i + 1 >= src.length || !/[ぁ-ゖ]/.test(src[i + 1]);
+    if (atEnd && c === "は" && i > 0) syl = "wa";
+    if (atEnd && c === "へ" && i > 0) syl = "e";
+    if (c === "は" && src.length === 1) syl = "wa";
+    if (c === "へ" && src.length === 1) syl = "e";
+    if (geminate) { syl = (syl.startsWith("ch") ? "t" : syl[0]) + syl; geminate = false; }
+    if (c === "ん" && /^[aiueoy]/.test(KANA_BASE[src[i + 1]] ?? "")) syl = "n'";
+    out += syl;
+  }
+  return out;
+}
+
+/** Romaji dari satu blok. Kanji dibaca lewat furigana yang sudah ditempel; kanji tanpa bacaan dibiarkan. */
+function segmentRomaji(rawText: string): string {
+  const html = renderGlossedSegment(rawText.trim());
+  const kana = html
+    .replace(/<ruby>[^<]*<rt>([^<]*)<\/rt><\/ruby>/g, "$1")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&[a-z#0-9]+;/g, "")
+    .replace(/[（(][ぁ-ゖァ-ヺー]+[）)]/g, "");
+  return kanaToRomaji(kana).replace(/\s+/g, " ").trim();
+}
+
 /** Hapus tag ruby dan bacaan kana di dalam kurung, sisakan teks yang tampak. */
 function plainText(value: string): string {
   return value
@@ -552,7 +617,9 @@ type TipInfo = {
   n?: number | null;
   uid?: string;
   /** Padanan di baris satunya. */
-  pair?: { label: string; text: string };
+  pair?: { label: string; text: string; romaji?: string };
+  /** Cara baca (romaji) blok Jepang ini. */
+  romaji?: string;
   particles?: string[];
   /** Arti kata dari glosarium. */
   words?: GrammarGlossaryEntry[];
@@ -642,6 +709,12 @@ function RoleTooltip({
         <span className="text-sm font-bold" style={{ color }}>{ROLE_SHORT[tip.role]}</span>
         {info.meta && <span className="ml-auto text-[11px] text-[#9AA1AD]">{info.meta}</span>}
       </div>
+      {info.romaji && (
+        <p className="mt-1.5 text-sm font-semibold italic text-[#F1EBDD]">
+          <span className="mr-1.5 text-[10px] font-bold uppercase not-italic tracking-[0.12em] text-[#9AA1AD]">Cara baca</span>
+          {info.romaji}
+        </p>
+      )}
       {title && <p className="mt-1 text-xs font-semibold text-[#E5E1D8]">{title}</p>}
       {info.note ? (
         <p className="mt-1 text-xs leading-5 text-[#E5E1D8]">{info.note}</p>
@@ -654,6 +727,7 @@ function RoleTooltip({
         <div className="mt-2 rounded-lg bg-white/[0.05] px-2.5 py-1.5">
           <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#9AA1AD]">{info.pair.label}</p>
           <p className="mt-0.5 text-sm font-semibold text-[#F1EBDD]">{info.pair.text}</p>
+          {info.pair.romaji && <p className="text-xs italic text-[#C7C1B5]">{info.pair.romaji}</p>}
         </div>
       )}
       {info.words && info.words.length > 0 && (
@@ -838,8 +912,10 @@ function ColorSegments({
           ? {
               label: lineLabel === "Jepang" ? "Padanan di terjemahan" : "Padanan di kalimat Jepang",
               text: chunkInfo.pair,
+              romaji: JP_CHAR.test(chunkInfo.pair) ? segmentRomaji(chunkInfo.pair) : undefined,
             }
           : undefined,
+        romaji: isJapanese ? segmentRomaji(segment.text) : undefined,
         // Blok Jepang: jelaskan isinya sendiri. Blok terjemahan: jelaskan padanan Jepangnya.
         particles:
           isJapanese
