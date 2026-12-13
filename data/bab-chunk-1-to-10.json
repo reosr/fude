@@ -6,7 +6,7 @@
     "tips": "Alur belajar: mulai dari pernyataan, lalu bentuk negatif dan pertanyaan. Setelah itu, pelajari の untuk afiliasi, も untuk menyatakan “juga”, dan cara menyebutkan atau menanyakan umur.",
     "grammar": [
       {
-        "pattern": "N1 は N2 です — Menyatakan identitas atau profesi",
+        "pattern": "N1 は N2 です — N1 adalah N2",
         "formula": "[Topik (KB1)] + は + [identitas atau keterangan (KB2)] + です。",
         "meaning": "N1 adalah N2",
         "explanation": "Pola ini digunakan untuk menyampaikan informasi tentang seseorang atau sesuatu. KB1 adalah topik yang sedang dibicarakan, sedangkan KB2 berisi informasi tentang topik itu. は menandai topik, dan です menutup pernyataan dalam bentuk sopan.",
@@ -70,7 +70,7 @@
         "displayPattern": "KB1 は KB2 です — Menyatakan identitas atau profesi"
       },
       {
-        "pattern": "N1 は N2 じゃありません／ではありません — Menyangkal identitas",
+        "pattern": "N1 は N2 じゃありません／ではありません — N1 bukan N2",
         "formula": "[Topik (KB1)] + は + [identitas yang disangkal (KB2)] + じゃありません。<br>Versi lebih formal: [Topik (KB1)] + は + [KB2] + ではありません。",
         "meaning": "N1 bukan N2",
         "explanation": "Pola ini digunakan untuk menyatakan bahwa informasi tentang topik tidak benar. じゃありません adalah bentuk negatif sopan yang umum digunakan dalam percakapan, sedangkan ではありません terasa lebih formal.",
@@ -124,7 +124,7 @@
         "displayPattern": "KB1 は KB2 じゃありません／ではありません — Menyangkal identitas"
       },
       {
-        "pattern": "N1 は N2 ですか — Menanyakan identitas",
+        "pattern": "N1 は N2 ですか — Apakah N1 adalah N2?",
         "formula": "[Topik (KB1)] + は + [identitas yang ditanyakan (KB2)] + ですか。<br>Jawaban: はい、そうです。／いいえ、そうじゃありません。",
         "meaning": "Apakah N1 adalah N2?",
         "explanation": "Tambahkan partikel か setelah penutup sopan です untuk mengubah pernyataan menjadi pertanyaan ya/tidak. Susunan bagian kalimat tidak berubah; か menandai bahwa kamu sedang meminta konfirmasi.",
@@ -178,7 +178,7 @@
         "displayPattern": "KB1 は KB2 ですか — Menanyakan identitas"
       },
       {
-        "pattern": "N1 は N2 の N3 です — Menyatakan afiliasi",
+        "pattern": "N1 は N2 の N3 です（所属） — N1 adalah N3 dari/di N2",
         "formula": "[Topik/orang (KB1)] + は + [organisasi atau lembaga (KB2)] + の + [jabatan/status (KB3)] + です。",
         "meaning": "N1 adalah N3 dari/di N2",
         "explanation": "Pola ini menjelaskan hubungan seseorang dengan perusahaan, universitas, atau organisasi. の menghubungkan nama lembaga dengan jabatan atau status orang tersebut: lembaga disebut lebih dahulu, lalu statusnya.",
@@ -231,7 +231,7 @@
         "displayPattern": "KB1 は KB2 の KB3 です — Menyatakan afiliasi"
       },
       {
-        "pattern": "N1 も N2 です — Menyatakan kesamaan",
+        "pattern": "N1 も N2 です — N1 juga N2",
         "formula": "Kalimat pertama: [KB1] + は + [KB2] + です。<br>Kalimat berikutnya: [KB1 lain] + も + [KB2 yang sama] + です。",
         "meaning": "N1 juga N2",
         "explanation": "も berarti “juga”. Gunakan ketika topik lain memiliki keterangan yang sama dengan informasi sebelumnya. Dalam fungsi ini, も menggantikan は pada topik kedua, bukan ditambahkan setelah は.",
@@ -284,7 +284,7 @@
         "displayPattern": "KB1 も KB2 です — Menyatakan kesamaan dengan “juga”"
       },
       {
-        "pattern": "N1 は ～歳です／何歳ですか — Menyatakan dan menanyakan umur",
+        "pattern": "N1 は angka + 歳です／何歳ですか — N1 berumur ... tahun / Berapa umur N1?",
         "formula": "Pernyataan: [Orang] + は + [angka umur] + 歳（さい）+ です。<br>Pertanyaan: [Orang] + は + 何歳（なんさい）+ ですか。<br>Ungkapan lebih halus: おいくつですか。",
         "meaning": "N1 berumur ... tahun / Berapa umur N1?",
         "explanation": "歳 adalah penghitung umur dan dibaca さい, tetapi beberapa angka memiliki bacaan khusus. 何歳 digunakan untuk menanyakan umur, sedangkan おいくつ merupakan ungkapan yang lebih halus ketika bertanya dengan sopan.",
