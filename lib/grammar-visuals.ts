@@ -624,6 +624,100 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       text:"ませんか membentuk ajakan yang halus. Partikel か menandai pertanyaan, sedangkan bentuk kata kerja menyampaikan kegiatan yang diajak.",
     }],
   },
+  "5:4": {
+    formulaSegments: [
+      s("[Orang]", "topic"), s(" + の", "relation"), s(" + 誕生日", "topic"), s(" + は", "topic"),
+      s(" + [bulan/tanggal]", "time"), s(" + です。", "predicate"),
+      s("  ／  "), s("何月何日", "question"), s(" + ですか。", "question"),
+    ],
+    examples: [
+      example([{text:"誕生日",role:"topic"},{text:"は",role:"topic"},{text:"五月五日",role:"time"},{text:"です。",role:"predicate"}],[{text:"Ulang tahun saya",role:"topic"},{text:" tanggal 5 Mei.",role:"time"}]),
+      example([{text:"田中さん",role:"relation"},{text:"の",role:"relation"},{text:"誕生日",role:"topic"},{text:"は",role:"topic"},{text:"何月何日",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kapan",role:"question"},{text:" ulang tahun Tanaka?",role:"topic"}]),
+      example([{text:"三月二十日",role:"time"},{text:"です。",role:"predicate"}],[{text:"Tanggal 20 Maret.",role:"time"}]),
+    ],
+    explanations: [TOPIC_NOTE, {
+      role:"time",title:"Kuning — Tanggal",
+      text:"Tanggal ditunjukkan dengan nama bulan + 月 (がつ) dan tanggal + 日 (にち).",
+    }, {
+      role:"question",title:"Jingga — Pertanyaan tanggal",
+      text:"何月何日 (なんがつなんにち) digunakan untuk bertanya tanggal berapa.",
+    }],
+  },
+  "5:5": {
+    formulaSegments: [s("いつ", "question"), s(" + [kalimat kegiatan]", "action"), s(" + か。", "question")],
+    examples: [
+      example([{text:"いつ",role:"question"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"}],[{text:"Kapan",role:"question"},{text:" Anda pergi ke Jepang?",role:"destination"}]),
+      example([{text:"来週",role:"time"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" minggu depan.",role:"time"}]),
+      example([{text:"いつ",role:"question"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"帰りますか。",role:"action"}],[{text:"Kapan",role:"question"},{text:" Anda pulang ke Tokyo?",role:"destination"}]),
+    ],
+    explanations: [{
+      role:"question",title:"Jingga — Kata tanya waktu",
+      text:"いつ digunakan untuk menanyakan kapan suatu kegiatan dilakukan. Kata ini tidak diikuti langsung oleh に.",
+    }, {
+      role:"time",title:"Kuning — Jawaban waktu",
+      text:"Jawaban dapat berupa kata waktu seperti 来週 (らいしゅう = minggu depan).",
+    }],
+  },
+  "5:6": {
+    formulaSegments: [s("[Pelaku]", "topic"), s(" + は + "), s("何", "question"), s(" + で", "method"), s(" + [tujuan] + へ + [kata kerja]", "action")],
+    examples: [
+      example([{text:"毎日",role:"time"},{text:"何",role:"question"},{text:"で",role:"method"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"}],[{text:"Setiap hari",role:"time"},{text:" Anda pergi ke sekolah dengan apa?",role:"question"}]),
+      example([{text:"バス",role:"method"},{text:"で",role:"method"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" dengan bus.",role:"method"}]),
+      example([{text:"会社",role:"destination"},{text:"へ",role:"destination"},{text:"何",role:"question"},{text:"で",role:"method"},{text:"来ますか。",role:"action"}],[{text:"Anda datang ke kantor",role:"destination"},{text:" dengan apa?",role:"question"}]),
+    ],
+    explanations: [{
+      role:"question",title:"Jingga — Menanyakan alat atau kendaraan",
+      text:"何 (なん) menanyakan alat atau kendaraan apa yang digunakan.",
+    }, {
+      role:"method",title:"Biru — Penanda sarana",
+      text:"Partikel で mengikuti kendaraan atau sarana yang digunakan, misalnya バスで (dengan bus) dan 自転車で (dengan sepeda).",
+    }],
+  },
+  "5:7": {
+    formulaSegments: [s("[Pelaku]", "topic"), s(" + は + "), s("だれ", "question"), s(" + と", "relation"), s(" + [kata kerja]", "action")],
+    examples: [
+      example([{text:"日曜日",role:"time"},{text:"、だれ",role:"question"},{text:"と",role:"relation"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" Anda pergi ke Tokyo bersama siapa?",role:"question"}]),
+      example([{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" bersama teman.",role:"relation"}]),
+      example([{text:"だれ",role:"question"},{text:"と",role:"relation"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"}],[{text:"Anda pergi ke sekolah",role:"destination"},{text:" bersama siapa?",role:"question"}]),
+    ],
+    explanations: [{
+      role:"question",title:"Jingga — Menanyakan teman",
+      text:"だれ menanyakan orang siapa yang ikut melakukan kegiatan bersama pembicara.",
+    }, {
+      role:"relation",title:"Merah muda — Penanda orang yang menyertai",
+      text:"Partikel と mengikuti orang yang menemani kegiatan. Untuk mengatakan sendirian, gunakan ひとりで, bukan ひとりと.",
+    }],
+  },
+  "6:5": {
+    formulaSegments: [s("[Kegiatan pertama]", "action"), s(" + 。それから、", "relation"), s(" + [kegiatan berikutnya]", "action")],
+    examples: [
+      example([{text:"朝ごはん",role:"object"},{text:"を",role:"object"},{text:"食べます。",role:"action"},{text:"それから、",role:"relation"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya sarapan. ",role:"action"},{text:"Setelah itu,",role:"relation"},{text:" saya pergi ke sekolah.",role:"action"}]),
+      example([{text:"図書館",role:"location"},{text:"で",role:"location"},{text:"勉強します。",role:"action"},{text:"それから、",role:"relation"},{text:"うち",role:"destination"},{text:"へ",role:"destination"},{text:"帰ります。",role:"action"}],[{text:"Saya belajar di perpustakaan. ",role:"action"},{text:"Setelah itu,",role:"relation"},{text:" saya pulang.",role:"action"}]),
+      example([{text:"店",role:"location"},{text:"で",role:"location"},{text:"パン",role:"object"},{text:"を",role:"object"},{text:"買いました。",role:"action"},{text:"それから、",role:"relation"},{text:"コーヒー",role:"object"},{text:"を",role:"object"},{text:"飲みました。",role:"action"}],[{text:"Saya membeli roti di toko. ",role:"action"},{text:"Setelah itu,",role:"relation"},{text:" saya minum kopi.",role:"action"}]),
+    ],
+    explanations: [{
+      role:"relation",title:"Merah muda — Penghubung urutan kegiatan",
+      text:"それから menghubungkan kegiatan pertama dengan kegiatan berikutnya, artinya setelah itu atau kemudian.",
+    }],
+  },
+  "6:6": {
+    formulaSegments: [s("[Kata tanya]", "question"), s(" + も", "relation"), s(" + [kata kerja bentuk negatif]", "action")],
+    examples: [
+      example([{text:"今朝",role:"time"},{text:"は",role:"topic"},{text:"何",role:"question"},{text:"も",role:"relation"},{text:"食べませんでした。",role:"action"}],[{text:"Pagi ini",role:"time"},{text:" saya tidak makan apa pun.",role:"action"}]),
+      example([{text:"日曜日",role:"time"},{text:"は",role:"topic"},{text:"何",role:"question"},{text:"も",role:"relation"},{text:"しませんでした。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" saya tidak melakukan apa pun.",role:"action"}]),
+      example([{text:"昨日",role:"time"},{text:"は",role:"topic"},{text:"どこ",role:"question"},{text:"へ",role:"destination"},{text:"も",role:"relation"},{text:"行きませんでした。",role:"action"}],[{text:"Kemarin",role:"time"},{text:" saya tidak pergi ke mana pun.",role:"action"}]),
+      example([{text:"その部屋",role:"topic"},{text:"に",role:"location"},{text:"は",role:"topic"},{text:"だれ",role:"question"},{text:"も",role:"relation"},{text:"いません。",role:"action"}],[{text:"Di kamar itu",role:"location"},{text:" tidak ada seorang pun.",role:"action"}]),
+      example([{text:"冷蔵庫",role:"topic"},{text:"に",role:"location"},{text:"は",role:"topic"},{text:"何",role:"question"},{text:"も",role:"relation"},{text:"ありません。",role:"action"}],[{text:"Di dalam kulkas",role:"location"},{text:" tidak ada apa-apa.",role:"action"}]),
+    ],
+    explanations: [{
+      role:"question",title:"Jingga — Kata tanya",
+      text:"何, どこ, dan だれ adalah kata tanya untuk apa, di mana, dan siapa.",
+    }, {
+      role:"relation",title:"Merah muda — も dalam kalimat negatif",
+      text:"Ketika mengikuti kata tanya dan dipakai bersama predikat negatif, も memberi arti tidak ... apa pun, tidak ke mana pun, atau tidak ada seorang pun.",
+    }],
+  },
+
   "6:4": {
     formulaSegments: [s("[Kata kerja bentuk ます: buang ます]", "action"), s(" + ましょう。", "action")],
     examples: [
