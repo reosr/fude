@@ -1633,26 +1633,123 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "4:0": {
-    formulaSegments: [s(" 今", "time"), s(" Angka", "quantity"), s(" 時", "quantity"), s(" Angka", "quantity"), s(" 分", "quantity"), s(" です。", "predicate")],
+    formulaSegments: [
+      s("1. Jam tanpa menit:\n"),
+      s("[angka jam]", "quantity"), s(" + "), s("時（じ）", "quantity"), s(" + "), s("です。", "predicate"),
+      s("\n\n2. Jam beserta menit:\n"),
+      s("[angka jam]", "quantity"), s(" + "), s("時（じ）", "quantity"), s(" + "), s("[angka menit]", "quantity"),
+      s(" + "), s("分（ふん／ぷん）", "quantity"), s(" + "), s("です。", "predicate"),
+      s("\n\nWaktu sekarang: tambahkan 今（いま）di awal.\nJadwal kegiatan: [nama kegiatan] + は di awal.\n"),
+      s("30 menit: [angka jam]", "quantity"), s(" + "), s("時半（じはん）", "quantity"), s(" + "), s("です。", "predicate"),
+      s("\nPertanyaan: "), s("何時（なんじ）", "question"), s("ですか。", "question"),
+    ],
     examples: [
-      example([{text:"今",role:"time"},{text:"七時半",role:"quantity"},{text:"です。",role:"predicate"}],[{text:"Sekarang",role:"time"},{text:" pukul 07.30.",role:"quantity"}]),
-      example([{text:"今",role:"time"},{text:"九時十五分",role:"quantity"},{text:"です。",role:"predicate"}],[{text:"Sekarang",role:"time"},{text:" pukul 09.15.",role:"quantity"}]),
-      example([{text:"今",role:"time"},{text:"何時",role:"question"},{text:"ですか。",role:"question"}],[{text:"Sekarang jam berapa?",role:"question"}]),
-          example(
+      example(
         [
-          { text: "今、", role: "time" },
-          { text: "八時", role: "quantity" },
-          { text: "です。", role: "predicate" },
+          s("今、", "time"),
+          s("何時", "question"),
+          s("ですか。", "question"),
         ],
         [
-          { text: "Sekarang", role: "time" },
-          { text: " pukul delapan.", role: "quantity" },
+          s("Sekarang", "time"),
+          s(" jam berapa?", "question"),
         ],
       ),
-],
+      example(
+        [
+          s("三時", "quantity"),
+          s("です。", "predicate"),
+        ],
+        [
+          s("Pukul tiga.", "quantity"),
+        ],
+      ),
+      example(
+        [
+          s("午前", "time"),
+          s("九時", "quantity"),
+          s("です。", "predicate"),
+        ],
+        [
+          s("Pukul sembilan pagi.", "time"),
+        ],
+      ),
+      example(
+        [
+          s("午後", "time"),
+          s("二時十五分", "quantity"),
+          s("です。", "predicate"),
+        ],
+        [
+          s("Pukul ", "time"),
+          s("2.15", "quantity"),
+          s(" siang.", "time"),
+        ],
+      ),
+      example(
+        [
+          s("会議は", "topic"),
+          s("何時", "question"),
+          s("ですか。", "question"),
+        ],
+        [
+          s("Rapatnya", "topic"),
+          s(" pukul berapa?", "question"),
+        ],
+      ),
+      example(
+        [
+          s("会議は", "topic"),
+          s("午後", "time"),
+          s("三時半", "quantity"),
+          s("です。", "predicate"),
+        ],
+        [
+          s("Rapat", "topic"),
+          s(" pukul 3.30 sore.", "time"),
+        ],
+      ),
+      example(
+        [
+          s("朝ごはんは", "topic"),
+          s("七時", "quantity"),
+          s("です。", "predicate"),
+        ],
+        [
+          s("Sarapan", "topic"),
+          s(" pukul tujuh.", "time"),
+        ],
+      ),
+      example(
+        [
+          s("ばんごはんは", "topic"),
+          s("午後", "time"),
+          s("七時", "quantity"),
+          s("です。", "predicate"),
+        ],
+        [
+          s("Makan malam", "topic"),
+          s(" pukul tujuh.", "time"),
+        ],
+      ),
+      example(
+        [
+          s("授業は", "topic"),
+          s("午前", "time"),
+          s("八時半", "quantity"),
+          s("です。", "predicate"),
+        ],
+        [
+          s("Pelajaran", "topic"),
+          s(" pukul 8.30 pagi.", "time"),
+        ],
+      ),
+    ],
     explanations: [
-      {role:"time",title:"Biru — Keterangan waktu",text:"今 (いま = sekarang) menunjukkan waktu saat ini."},
-      {role:"quantity",title:"Kuning muda — Angka jam dan menit",text:"時 (じ) digunakan untuk menyatakan jam, sedangkan 分 (ふん／ぷん) untuk menit."},
+      {role:"time",title:"Biru — Keterangan waktu",text:"今, 午前, dan 午後 menunjukkan waktu atau bagian hari."},
+      {role:"quantity",title:"Kuning muda — Angka jam dan menit",text:"時 digunakan untuk menyatakan jam, sedangkan 分 digunakan untuk menit. 半 menyatakan setengah jam."},
+      {role:"topic",title:"Ungu — Topik kalimat",text:"Nama kegiatan atau acara diikuti は untuk menunjukkan hal yang sedang dibicarakan."},
+      {role:"question",title:"Oranye — Kata tanya",text:"何時 digunakan untuk menanyakan pukul berapa."},
     ],
   },
   "4:1": {
