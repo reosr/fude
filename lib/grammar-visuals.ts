@@ -1671,7 +1671,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           s("です。", "predicate"),
         ],
         [
-          s("Pukul sembilan pagi.", "time"),
+          s("Pukul sembilan", "quantity"),
+          s(" pagi.", "time"),
         ],
       ),
       example(
