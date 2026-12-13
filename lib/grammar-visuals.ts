@@ -231,7 +231,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       TOPIC_NOTE,
       {
         role: "relation",
-        title: "Merah muda — Hubungan atau afiliasi",
+        title: "Magenta — Hubungan atau afiliasi",
         text: "の menghubungkan dua kata benda. Di sini, IMC atau 大学 (だいがく = universitas) adalah lembaganya, sedangkan 社員 (しゃいん = karyawan) atau 先生 (せんせい = pengajar) menjelaskan status orang tersebut.",
       },
     ],
@@ -356,7 +356,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       },
       {
         role: "question",
-        title: "Jingga — Menanyakan umur",
+        title: "Oranye — Menanyakan umur",
         text: "何歳 (なんさい) berarti berapa umur. おいくつですか adalah pilihan yang lebih halus saat bertanya dengan sopan.",
       },
     ],
@@ -907,7 +907,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"木村さん","role":"topic"},{"text":"は","role":"topic"},{"text":"妹","role":"relation"},{"text":"に","role":"relation"},{"text":"花","role":"object"},{"text":"を","role":"object"},{"text":"あげました。","role":"action"}], [{"text":"Kimura","role":"topic"},{"text":" memberikan","role":"action"},{"text":" bunga","role":"object"},{"text":" kepada adik perempuannya.","role":"relation"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"relation",title:"Merah muda — Penanda penerima",
+      role:"relation",title:"Magenta — Penanda penerima",
       text:"Partikel に mengikuti orang yang menerima pemberian. Penerima berbeda dari pemberi yang ditandai sebagai topik dengan は.",
     }, {
       role:"object",title:"Merah — Penanda benda yang diberikan",
@@ -937,7 +937,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"いいえ、",role:"question"},{text:"まだです。",role:"question"}],[{text:"Tidak, belum.",role:"question"}]),
     ],
     explanations: [{
-      role:"time",title:"Kuning — Penanda sudah atau belum",
+      role:"time",title:"Biru — Penanda sudah atau belum",
       text:"もう menunjukkan bahwa sesuatu sudah dilakukan. まだ dipakai untuk menyatakan bahwa sesuatu belum dilakukan.",
     }, {
       role:"question",title:"Oranye — Pertanyaan",
@@ -1227,7 +1227,7 @@ export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
     ],
     explanations: [
       TOPIC_NOTE,
-      {role:"question",title:"Jingga — Memastikan kembali informasi",
+      {role:"question",title:"Oranye — Memastikan kembali informasi",
         text:"でしたっけ？ dipakai ketika kita pernah mendengar atau mengetahui sesuatu, tetapi ingin mengingat atau memastikan kembali informasinya."},
     ],
   },
@@ -1266,7 +1266,7 @@ export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
       {role:"time",title:"Biru — Keterangan waktu",
         text:"来月 (らいげつ = bulan depan) menunjukkan kapan rencana itu akan dilakukan."},
       TOPIC_NOTE,
-      {role:"relation",title:"Merah muda — Keterangan alasan atau hubungan",
+      {role:"relation",title:"Magenta — Keterangan alasan atau hubungan",
         text:"雨のため berarti karena hujan. Bagian ini menjelaskan alasan di balik keputusan."},
       {role:"action",title:"Hijau — Keputusan atau rencana",
         text:"V-ることになりました menyampaikan bahwa sesuatu sudah diputuskan akan dilakukan. V-ないことになりました menyatakan keputusan untuk tidak melakukannya."},
@@ -1348,7 +1348,7 @@ export const IRODORI_STARTER_2_VISUAL: GrammarPatternVisual = {
     },
     {
       role: "method",
-      title: "Biru — Bahasa atau cara yang digunakan",
+      title: "Amber — Bahasa atau cara yang digunakan",
       text: "日本語 (にほんご = bahasa Jepang) + で menunjukkan bahasa yang dipakai untuk menyebut sesuatu. Dalam pola ini, で berfungsi sebagai penanda cara atau sarana.",
     },
     {
