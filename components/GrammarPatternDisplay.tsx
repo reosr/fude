@@ -46,6 +46,10 @@ export type GrammarExampleVisual = {
 
 export type GrammarPatternVisual = {
   formulaSegments?: GrammarColorSegment[];
+  formulaRows?: {
+    label: string;
+    segments: GrammarColorSegment[];
+  }[];
   examples?: GrammarExampleVisual[];
   explanations?: {
     role: GrammarRole;
@@ -180,6 +184,11 @@ function getCompleteVisualExplanations(visual?: GrammarPatternVisual) {
   const usedRoles = new Set<GrammarRole>();
   mergeSegments(visual.formulaSegments ?? []).forEach((segment) => {
     if (segment.role) usedRoles.add(segment.role);
+  });
+  visual.formulaRows?.forEach((row) => {
+    mergeSegments(row.segments).forEach((segment) => {
+      if (segment.role) usedRoles.add(segment.role);
+    });
   });
   visual.examples?.forEach((example) => {
     mergeSegments(example.japanese ?? []).forEach((segment) => {
@@ -1311,7 +1320,13 @@ export default function GrammarPatternDisplay({
     ? visualExplanations.find((item) => item.role === tip.role)
     : undefined;
 
-  const formulaAbbr = useMemo(() => formulaAbbreviations(visual?.formulaSegments), [visual]);
+  const formulaAbbr = useMemo(
+    () => formulaAbbreviations([
+      ...(visual?.formulaSegments ?? []),
+      ...(visual?.formulaRows?.flatMap((row) => row.segments) ?? []),
+    ]),
+    [visual],
+  );
 
   // Peran yang dipakai, urut kemunculan (rumus dulu, lalu contoh).
   const usedRoles = useMemo(() => {
@@ -1321,6 +1336,7 @@ export default function GrammarPatternDisplay({
         if (segment.role && !seen.includes(segment.role)) seen.push(segment.role);
       });
     add(visual?.formulaSegments);
+    visual?.formulaRows?.forEach((row) => add(row.segments));
     visual?.examples?.forEach((example) => {
       add(example.japanese);
       add(example.translation);
@@ -1372,7 +1388,16 @@ export default function GrammarPatternDisplay({
             <div className="space-y-2">
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
               <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
-                {visual?.formulaSegments?.length ? (
+                {visual?.formulaRows?.length ? (
+                  <div className="space-y-4">
+                    {visual.formulaRows.map((row, rowIndex) => (
+                      <div key={rowIndex} className="space-y-2">
+                        <p className="text-left text-xs font-bold text-[#B3BAC6] md:text-sm">{row.label}</p>
+                        <ColorSegments segments={row.segments} size="formula" fit scope={"formula-" + rowIndex} link={link} api={api} />
+                      </div>
+                    ))}
+                  </div>
+                ) : visual?.formulaSegments?.length ? (
                   <ColorSegments segments={visual.formulaSegments} size="formula" fit scope="formula" link={link} api={api} />
                 ) : (
                   <JapaneseReading html={formatGrammarNotation(formula)} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-lg font-semibold leading-[2.3] text-[#F7F3EA] md:text-2xl [&_rt]:text-[0.55em]" />

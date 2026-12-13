@@ -1341,9 +1341,9 @@
     "grammar": [
       {
         "pattern": "～時です／～時～分です — Menyebutkan jam dan menit",
-        "formula": "<b>1. Menyebutkan jam tanpa menit</b><br>[angka jam] + 時（じ）+ です。<br><br><b>2. Menyebutkan jam beserta menit</b><br>[angka jam] + 時（じ）+ [angka menit] + 分（ふん／ぷん）+ です。<br><br><b>Penggunaan:</b> Untuk menyebutkan waktu sekarang, tambahkan 今（いま）di awal. Untuk menyebutkan waktu suatu kegiatan, letakkan nama kegiatan + は sebelum keterangan waktu.<br><b>Catatan:</b> Untuk 30 menit, gunakan 時半（じはん）, misalnya 七時半です. Tidak perlu menambahkan 分 setelah 半.<br><b>Pertanyaan:</b> 何時ですか。",
+        "formula": "<b>1. Menyebutkan jam tanpa menit</b><br>[angka jam] + 時（じ）+ です。<br><br><b>2. Menyebutkan jam beserta menit</b><br>[angka jam] + 時（じ）+ [angka menit] + 分（ふん／ぷん）+ です。",
         "meaning": "Pukul ... / Menyebutkan waktu suatu kegiatan",
-        "explanation": "Pola ini digunakan untuk menyebutkan jam, baik waktu sekarang maupun jadwal suatu kegiatan. 時（じ）menandai jam, sedangkan 分（ふん／ぷん）menandai menit. Menit boleh tidak disebutkan jika tidak diperlukan. Untuk waktu sekarang, tambahkan 今（いま）di awal kalimat, misalnya 今、三時です. Jika yang disebut adalah jadwal kegiatan, letakkan kegiatannya sebagai topik dengan は, misalnya 会議は午後三時です. Untuk 30 menit gunakan 半（はん）setelah jam; jangan menambahkan 分 setelah 半.",
+        "explanation": "Pola ini digunakan untuk menyebutkan jam, baik waktu sekarang maupun jadwal suatu kegiatan. 時（じ）menandai jam, sedangkan 分（ふん／ぷん）menandai menit. Menit boleh tidak disebutkan jika tidak diperlukan. Untuk waktu sekarang, tambahkan 今（いま）di awal kalimat. Jika yang disebut adalah jadwal kegiatan, letakkan nama kegiatan sebagai topik dengan は. Untuk 30 menit gunakan 半（はん）setelah jam, misalnya 七時半です; jangan menambahkan 分 setelah 半. Pertanyaan “pukul berapa?” menggunakan 何時（なんじ）ですか。",
         "examples": [
           {
             "kanji": "<ruby>今<rt>いま</rt></ruby>、<ruby>何時<rt>なんじ</rt></ruby>ですか。",

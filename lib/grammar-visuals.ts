@@ -1633,15 +1633,31 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "4:0": {
-    formulaSegments: [
-      s("1. Jam tanpa menit:\n"),
-      s("[angka jam]", "quantity"), s(" + "), s("時（じ）", "quantity"), s(" + "), s("です。", "predicate"),
-      s("\n\n2. Jam beserta menit:\n"),
-      s("[angka jam]", "quantity"), s(" + "), s("時（じ）", "quantity"), s(" + "), s("[angka menit]", "quantity"),
-      s(" + "), s("分（ふん／ぷん）", "quantity"), s(" + "), s("です。", "predicate"),
-      s("\n\nWaktu sekarang: tambahkan 今（いま）di awal.\nJadwal kegiatan: [nama kegiatan] + は di awal.\n"),
-      s("30 menit: [angka jam]", "quantity"), s(" + "), s("時半（じはん）", "quantity"), s(" + "), s("です。", "predicate"),
-      s("\nPertanyaan: "), s("何時（なんじ）", "question"), s("ですか。", "question"),
+    formulaRows: [
+      {
+        label: "1. Menyebutkan jam tanpa menit",
+        segments: [
+          s("[angka jam]", "quantity"),
+          s(" + "),
+          s("時（じ）", "quantity"),
+          s(" + "),
+          s("です。", "predicate"),
+        ],
+      },
+      {
+        label: "2. Menyebutkan jam beserta menit",
+        segments: [
+          s("[angka jam]", "quantity"),
+          s(" + "),
+          s("時（じ）", "quantity"),
+          s(" + "),
+          s("[angka menit]", "quantity"),
+          s(" + "),
+          s("分（ふん／ぷん）", "quantity"),
+          s(" + "),
+          s("です。", "predicate"),
+        ],
+      },
     ],
     examples: [
       example(
