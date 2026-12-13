@@ -634,7 +634,7 @@ const playAudio = () => {
       <div className="space-y-8 pb-10">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6">
           <div className="flex items-center gap-4">
-            <button onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }} className="fude-back-action hidden md:inline-flex"><ArrowLeft size={16} className="fude-back-action-icon" /><span>Kembali</span></button>
+            <button onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }} className="fude-back-action fude-desktop-only-back hidden md:inline-flex" md:inline-flex"><ArrowLeft size={16} className="fude-back-action-icon" /><span>Kembali</span></button>
             <div>
               <h2 className="text-2xl md:text-3xl font-bold text-[#EAE6DD]">{currentGroup?.title}</h2>
               <p className="text-[#A3A099] text-sm mt-1">
