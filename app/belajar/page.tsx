@@ -1090,6 +1090,7 @@ const playAudio = () => {
                       translation: ex.id ?? ex.translation ?? "",
                     }))}
                     visual={MINNA_GRAMMAR_VISUALS[`${babData.bab}:${i}`]}
+                    glossary={(babData.vocab ?? []).map((v) => ({ word: v.kanji, reading: v.kana, meaning: v.meaning }))}
                     dialogue={g.dialogue}
                   />
                   {MINNA_GRAMMAR_COLORS[`${babData.level}:${babData.bab}:${i}`] && (
