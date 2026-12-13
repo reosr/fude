@@ -25,14 +25,17 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/kuromoji": "^0.1.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.5",
+    "kuromoji": "^0.1.2",
     "postcss": "^8",
     "tailwindcss": "^4",
     "tegaki": "^1.1.0",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   },
   "allowScripts": {
