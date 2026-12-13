@@ -454,12 +454,22 @@ function kanaToRomaji(value: string): string {
 /** Romaji dari satu blok. Kanji dibaca lewat furigana yang sudah ditempel; kanji tanpa bacaan dibiarkan. */
 function segmentRomaji(rawText: string): string {
   const html = renderGlossedSegment(rawText.trim());
-  const kana = html
-    .replace(/<ruby>[^<]*<rt>([^<]*)<\/rt><\/ruby>/g, "$1")
+  let kana = html
+    .replace(/<ruby>[^<]*<rt>([^<]*)<\/rt><\/ruby>/g, "\u0001$1\u0002")
     .replace(/<[^>]+>/g, "")
     .replace(/&[a-z#0-9]+;/g, "")
     .replace(/[（(][ぁ-ゖァ-ヺー]+[）)]/g, "");
-  return kanaToRomaji(kana).replace(/\s+/g, " ").trim();
+  // Pisahkan kata seperti di kamus app: partikel setelah kanji/katakana/さん, lalu penutup です／ます di akhir.
+  kana = kana
+    .replace(/([\u0002ァ-ヺー]|さん)([はがをのにでとも])(?![ぁ-ゖ])/g, "$1 $2 ")
+    .replace(/([\u0002ァ-ヺー]|さん)(の)/g, "$1 $2 ")
+    .replace(/([ぁ-ゖ\u0002ァ-ヺー]{2,}?)(は|が|を|も|に|で|と|へ)$/, "$1 $2")
+    .replace(/(.)(でしたか|ですか|ですが|でした|です|ましたか|ますか|ました|ます|ません)([。、．，.,?？]*)$/, "$1 $2$3");
+  kana = kana
+    .replace(/(どんな|こんな|そんな|あんな|この|その|あの|どの)(?=\u0001)/g, "$1 ")
+    .replace(/(でしたか|ですか|ですが|ましたか|ますか)/g, (m) => m.slice(0, -1) + " " + m.slice(-1));
+  kana = kana.replace(/\u0001/g, "").replace(/\u0002/g, "");
+  return kanaToRomaji(kana).replace(/。|．/g, ".").replace(/、|，/g, ",").replace(/？/g, "?").replace(/\s+/g, " ").replace(/\s+([.,?])/g, "$1").trim();
 }
 
 /** Hapus tag ruby dan bacaan kana di dalam kurung, sisakan teks yang tampak. */
@@ -709,12 +719,6 @@ function RoleTooltip({
         <span className="text-sm font-bold" style={{ color }}>{ROLE_SHORT[tip.role]}</span>
         {info.meta && <span className="ml-auto text-[11px] text-[#9AA1AD]">{info.meta}</span>}
       </div>
-      {info.romaji && (
-        <p className="mt-1.5 text-sm font-semibold italic text-[#F1EBDD]">
-          <span className="mr-1.5 text-[10px] font-bold uppercase not-italic tracking-[0.12em] text-[#9AA1AD]">Cara baca</span>
-          {info.romaji}
-        </p>
-      )}
       {title && <p className="mt-1 text-xs font-semibold text-[#E5E1D8]">{title}</p>}
       {info.note ? (
         <p className="mt-1 text-xs leading-5 text-[#E5E1D8]">{info.note}</p>
@@ -723,11 +727,17 @@ function RoleTooltip({
           <GrammarInlineText value={explanation.text} className="mt-1 block text-xs leading-5 text-[#C7C1B5]" />
         )
       )}
+      {info.romaji && (
+        <div className="mt-2">
+          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#9AA1AD]">Cara baca</p>
+          <p className="mt-0.5 text-base font-bold italic" style={{ color }}>{info.romaji}</p>
+        </div>
+      )}
       {info.pair && (
         <div className="mt-2 rounded-lg bg-white/[0.05] px-2.5 py-1.5">
           <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#9AA1AD]">{info.pair.label}</p>
           <p className="mt-0.5 text-sm font-semibold text-[#F1EBDD]">{info.pair.text}</p>
-          {info.pair.romaji && <p className="text-xs italic text-[#C7C1B5]">{info.pair.romaji}</p>}
+          {info.pair.romaji && <p className="mt-0.5 text-sm font-bold italic" style={{ color }}>{info.pair.romaji}</p>}
         </div>
       )}
       {info.words && info.words.length > 0 && (
