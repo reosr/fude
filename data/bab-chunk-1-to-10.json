@@ -664,6 +664,44 @@
             "kanji": "これは <ruby>鞄<rt>かばん</rt></ruby>です。",
             "id": "Ini tas."
           }
+        ],
+        "displayPattern": "これ／それ／あれ は KB です — Menunjuk benda",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi これ・それ・あれ?",
+            "paragraphs": [
+              "これ・それ・あれ adalah kata tunjuk yang bisa berdiri sendiri untuk menggantikan nama sebuah benda. Jadi, kamu bisa menunjuk sebuah benda tanpa harus menyebut nama bendanya terlebih dahulu.",
+              "Ketiganya sama-sama dapat berarti “ini” atau “itu”, tetapi pilihan katanya bergantung pada posisi benda terhadap pembicara dan lawan bicara."
+            ],
+            "points": [
+              "これ dipakai untuk benda yang dekat dengan pembicara, misalnya benda yang sedang dipegang atau berada di dekat pembicara.",
+              "それ dipakai untuk benda yang dekat dengan lawan bicara. Kata ini juga dapat menunjuk sesuatu yang baru saja disebut atau dibicarakan oleh lawan bicara.",
+              "あれ dipakai untuk benda yang jauh dari pembicara maupun lawan bicara."
+            ]
+          },
+          {
+            "heading": "Bagaimana susunan kalimatnya?",
+            "paragraphs": [
+              "Pola dasarnya adalah これ／それ／あれ + は + KB + です. Kata tunjuk menjadi topik pembicaraan, lalu kata benda setelahnya menjelaskan benda apa yang sedang ditunjuk.",
+              "は diletakkan setelah kata tunjuk untuk menandai topik. Setelah itu, sebutkan nama bendanya, lalu akhiri dengan です agar kalimat terdengar sopan."
+            ],
+            "points": [
+              "これは本です。 = Benda yang dekat dengan pembicara ini adalah buku.",
+              "それは田中さんの傘です。 = Benda yang dekat dengan lawan bicara itu adalah payung milik Tanaka."
+            ]
+          },
+          {
+            "heading": "Jangan tertukar dengan この・その・あの",
+            "paragraphs": [
+              "これ・それ・あれ dapat langsung berdiri sendiri. Sebaliknya, この・その・あの tidak boleh berdiri sendiri dalam pola ini karena harus langsung diikuti kata benda, misalnya この本 (buku ini).",
+              "Jadi, gunakan これは本です ketika kata tunjuknya berdiri sendiri, tetapi gunakan この本は新しいです ketika kata tunjuk langsung menerangkan kata benda."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menulis このは本です. この harus langsung diikuti kata benda; bentuk yang benar adalah この本はです hanya jika bagian setelah は memang predikat yang sesuai, misalnya この本は私のです.",
+          "Jangan memilih これ・それ・あれ hanya berdasarkan terjemahan “ini/itu”. Perhatikan apakah benda dekat pembicara, dekat lawan bicara, atau jauh dari keduanya.",
+          "Jangan menghilangkan は pada pola dasar ketika benda yang ditunjuk sedang dijadikan topik kalimat."
         ]
       },
       {
@@ -681,13 +719,47 @@
             "id": "Buku."
           },
           {
-            "kanji": "これは本ですか、新聞ですか。",
+            "kanji": "これは <ruby>本<rt>ほん</rt></ruby>ですか、<ruby>新聞<rt>しんぶん</rt></ruby>ですか。",
             "id": "Ini buku atau koran?"
           },
           {
             "kanji": "それは <ruby>辞書<rt>じしょ</rt></ruby>ですか、ノートですか。",
             "id": "Itu kamus atau buku catatan?"
           }
+        ],
+        "displayPattern": "KB1 は KB2 ですか、KB3 ですか — Menanyakan pilihan",
+        "teachingSections": [
+          {
+            "heading": "Apa yang sedang ditanyakan?",
+            "paragraphs": [
+              "Pola ini dipakai ketika kamu ingin memastikan benda itu termasuk pilihan yang mana. Kamu memberikan dua kemungkinan, kemudian meminta lawan bicara memilih jawaban yang benar.",
+              "Berbeda dari pertanyaan ya/tidak, pertanyaan pilihan tidak cukup dijawab dengan はい atau いいえ. Lawan bicara perlu menyebutkan pilihan yang benar."
+            ]
+          },
+          {
+            "heading": "Mengapa ですか muncul dua kali?",
+            "paragraphs": [
+              "Setiap pilihan dibuat menjadi bagian pertanyaan sendiri. Karena ada dua pilihan, ですか dipakai setelah pilihan pertama dan diulang setelah pilihan kedua.",
+              "Dalam kalimat これは本ですか、雑誌ですか, topiknya hanya disebut sekali di awal. Setelah itu, dua pilihan bendanya disusun berurutan dan masing-masing ditandai sebagai pertanyaan."
+            ],
+            "points": [
+              "Pilihan pertama: 本ですか — apakah buku?",
+              "Pilihan kedua: 雑誌ですか — apakah majalah?",
+              "Jawaban dapat langsung menyebut pilihan yang benar: 本です。"
+            ]
+          },
+          {
+            "heading": "Cara menjawab tanpa membingungkan lawan bicara",
+            "paragraphs": [
+              "Sebutkan nama pilihan yang benar, lalu akhiri dengan です. Kamu tidak perlu mengulang seluruh pertanyaan.",
+              "Misalnya, ketika ditanya apakah benda itu buku atau majalah, jawaban 本です berarti benda tersebut adalah buku."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan hanya menaruh か setelah pilihan terakhir. Pada pola pertanyaan pilihan ini, setiap pilihan diikuti ですか.",
+          "Jangan menjawab pertanyaan pilihan hanya dengan はい atau いいえ. Sebutkan benda yang benar agar pilihanmu jelas.",
+          "Jangan mengulang は sebelum setiap pilihan. Topik cukup disebut sekali di awal kalimat."
         ]
       },
       {
@@ -705,13 +777,46 @@
             "id": "Itu majalah tentang mobil."
           },
           {
-            "kanji": "これは料理の本です。",
+            "kanji": "これは <ruby>料理<rt>りょうり</rt></ruby>の <ruby>本<rt>ほん</rt></ruby>です。",
             "id": "Ini buku tentang masakan."
           },
           {
             "kanji": "あれは <ruby>英語<rt>えいご</rt></ruby>の <ruby>辞書<rt>じしょ</rt></ruby>です。",
             "id": "Itu kamus bahasa Inggris."
           }
+        ],
+        "displayPattern": "KB1 の KB2 — Menjelaskan isi atau jenis benda",
+        "teachingSections": [
+          {
+            "heading": "Apa hubungan dua kata benda dengan の?",
+            "paragraphs": [
+              "の menghubungkan dua kata benda. Pada pola ini, kata benda pertama menjelaskan isi, bidang, atau jenis dari kata benda kedua.",
+              "Kata benda kedua adalah benda utama yang sedang dibicarakan. Kata benda pertama hanya memberi informasi tambahan agar kita tahu buku, majalah, atau benda seperti apa yang dimaksud."
+            ],
+            "points": [
+              "日本語の本 = buku bahasa Jepang. Benda utamanya adalah 本 (buku), sedangkan 日本語 menjelaskan bahasa atau bidang bukunya.",
+              "自動車の雑誌 = majalah tentang mobil. Benda utamanya adalah 雑誌 (majalah), sedangkan 自動車 menjelaskan topiknya."
+            ]
+          },
+          {
+            "heading": "Cara menentukan terjemahannya",
+            "paragraphs": [
+              "Jangan selalu menerjemahkan の sebagai “milik”. Hubungan yang dibentuknya tergantung pada dua kata benda yang disambungkan.",
+              "Jika kata pertama menunjukkan bahasa, bidang, atau topik, terjemahan bahasa Indonesia biasanya memakai “bahasa ...”, “tentang ...”, atau susunan lain yang terdengar alami."
+            ]
+          },
+          {
+            "heading": "Ingat kata benda yang menjadi inti",
+            "paragraphs": [
+              "Saat membaca frasa KB1 の KB2, cari KB2 terlebih dahulu untuk mengetahui benda utamanya. Setelah itu, baca KB1 sebagai keterangan yang menjelaskan benda tersebut.",
+              "Dengan cara ini, 日本語の本 tidak tertukar menjadi “bahasa Jepang milik buku”. Maksudnya adalah buku yang berhubungan dengan bahasa Jepang."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membalik urutan kedua kata benda. Dalam bahasa Jepang, keterangan diletakkan sebelum benda yang diterangkan.",
+          "Jangan langsung mengartikan の sebagai “milik”. Periksa apakah hubungan kedua kata benda menunjukkan isi, bidang, jenis, atau kepemilikan.",
+          "Jangan menganggap kata benda pertama sebagai benda utama. Pada pola ini, kata benda setelah の adalah inti frasa."
         ]
       },
       {
@@ -729,13 +834,42 @@
             "id": "Itu payung milik siapa?"
           },
           {
-            "kanji": "これは母の時計です。",
+            "kanji": "これは <ruby>母<rt>はは</rt></ruby>の <ruby>時計<rt>とけい</rt></ruby>です。",
             "id": "Ini jam milik ibu saya."
           },
           {
             "kanji": "あれは <ruby>山田<rt>やまだ</rt></ruby>さんの <ruby>自転車<rt>じてんしゃ</rt></ruby>です。",
             "id": "Itu sepeda milik Yamada."
           }
+        ],
+        "displayPattern": "KB1 の KB2 — Menyatakan kepemilikan",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana menyatakan bahwa benda itu milik seseorang?",
+            "paragraphs": [
+              "Untuk menyatakan kepemilikan, letakkan nama orang atau kata yang menunjukkan pemilik sebelum の, kemudian letakkan nama benda setelah の.",
+              "Misalnya, 私の辞書 berarti kamus saya. 私 menyebut pemiliknya, の menghubungkan pemilik dengan benda, dan 辞書 adalah benda yang dimiliki."
+            ]
+          },
+          {
+            "heading": "Bagaimana menanyakan pemilik benda?",
+            "paragraphs": [
+              "Kata tanya だれ berarti “siapa”. Ketika digabung menjadi だれの, artinya menjadi “milik siapa” atau “punya siapa”.",
+              "Karena itu, それは誰の傘ですか menanyakan siapa pemilik payung tersebut. Bagian setelah だれの tetap berupa nama benda yang kepemilikannya sedang ditanyakan."
+            ]
+          },
+          {
+            "heading": "Bedakan kepemilikan dari isi atau jenis",
+            "paragraphs": [
+              "Bentuk の memang sama, tetapi hubungan maknanya berbeda. 私の辞書 menunjukkan siapa pemilik kamus, sedangkan 日本語の本 menjelaskan bahasa atau bidang buku.",
+              "Perhatikan kata sebelum dan sesudah の. Jika kata pertama adalah orang atau pihak yang memiliki benda, hubungan itu biasanya kepemilikan. Jika kata pertama menjelaskan isi atau bidang benda, maknanya bukan kepemilikan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menukar posisi pemilik dan benda. 私の辞書 berarti kamus saya, bukan saya milik kamus.",
+          "Jangan melupakan の di antara pemilik dan benda.",
+          "Jangan menyamakan semua frasa KB1 の KB2 sebagai kepemilikan. Makna の harus dilihat dari hubungan kedua kata benda."
         ]
       },
       {
@@ -760,6 +894,35 @@
             "kanji": "この <ruby>辞書<rt>じしょ</rt></ruby>は <ruby>田中<rt>たなか</rt></ruby>さんのです。",
             "id": "Kamus ini milik Tanaka."
           }
+        ],
+        "displayPattern": "KB1 は KB2 のです — Menyebutkan pemilik tanpa mengulang nama benda",
+        "teachingSections": [
+          {
+            "heading": "Mengapa kata benda setelah の bisa dihilangkan?",
+            "paragraphs": [
+              "Kadang-kadang nama bendanya sudah disebut sebelumnya atau sudah jelas dari percakapan. Dalam keadaan seperti itu, bahasa Jepang dapat menghilangkan pengulangan nama benda agar kalimat tidak terasa berulang.",
+              "Walaupun nama bendanya tidak diucapkan lagi, の tetap dipakai untuk menunjukkan kepemilikan. Jadi, 私のです dapat berarti “milik saya” ketika benda yang dimaksud sudah diketahui."
+            ]
+          },
+          {
+            "heading": "Memahami susunan KB1 は KB2 のです",
+            "paragraphs": [
+              "KB1 adalah benda yang sedang dibicarakan. は menandai benda tersebut sebagai topik, lalu KB2 menyebut pemiliknya. の mempertahankan hubungan kepemilikan meskipun nama bendanya tidak diulang.",
+              "Dalam この本は私のです, benda yang dibicarakan adalah この本 (buku ini), sedangkan 私の berarti milik saya. Nama 本 tidak perlu diucapkan lagi setelah の karena pendengar sudah tahu benda yang dimaksud."
+            ]
+          },
+          {
+            "heading": "Kapan pola ini cocok digunakan?",
+            "paragraphs": [
+              "Gunakan pola ini ketika benda yang dimaksud sudah jelas dari percakapan, misalnya ketika seseorang sedang membandingkan beberapa buku, tas, atau kamus.",
+              "Kalau pendengar belum tahu benda apa yang sedang dibicarakan, sebutkan nama bendanya secara lengkap. Jangan menghilangkannya terlalu cepat karena informasi kalimat bisa menjadi tidak jelas."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menghilangkan の. Bentuk 私です berarti “saya” dengan です, bukan “milik saya”.",
+          "Jangan menghilangkan kata benda jika benda yang dimaksud belum jelas bagi lawan bicara.",
+          "Ingat bahwa kata yang dihilangkan adalah nama benda setelah の, bukan nama pemilik sebelum の."
         ]
       },
       {
@@ -784,6 +947,44 @@
             "kanji": "あの <ruby>本<rt>ほん</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>のです。",
             "id": "Buku yang di sana itu milik guru."
           }
+        ],
+        "displayPattern": "この／その／あの + KB は KB2 のです — Menunjuk benda sekaligus menyebutkan pemilik",
+        "teachingSections": [
+          {
+            "heading": "Mengapa memakai この・その・あの?",
+            "paragraphs": [
+              "この・その・あの digunakan ketika kamu ingin menunjuk benda sekaligus menyebut nama bendanya. Berbeda dengan これ・それ・あれ, ketiga bentuk ini harus langsung diikuti kata benda.",
+              "Karena itu, bentuk yang benar adalah この本, その傘, atau あの時計. Kata tunjuknya tidak berdiri sendiri."
+            ],
+            "points": [
+              "この + kata benda: benda dekat pembicara.",
+              "その + kata benda: benda dekat lawan bicara atau benda yang sedang dirujuk lawan bicara.",
+              "あの + kata benda: benda yang jauh dari pembicara dan lawan bicara."
+            ]
+          },
+          {
+            "heading": "Menggabungkan kata tunjuk dan kepemilikan",
+            "paragraphs": [
+              "Pola ini menggabungkan dua hal yang sudah dipelajari. Pertama, この・その・あの menerangkan benda yang ditunjuk. Kedua, の menyatakan siapa pemilik benda tersebut.",
+              "Setelah kata tunjuk dan kata bendanya, は menandai benda itu sebagai topik. Nama pemilik diletakkan sebelum の, lalu です menutup pernyataan dengan sopan."
+            ],
+            "points": [
+              "この本は私のです。 = Buku ini milik saya.",
+              "その鞄は誰のですか。 = Tas itu milik siapa?"
+            ]
+          },
+          {
+            "heading": "Hubungannya dengan pola sebelumnya",
+            "paragraphs": [
+              "Pola KB1 は KB2 のです dapat digunakan tanpa kata tunjuk khusus, sedangkan pola ini menambahkan この・その・あの sebelum nama benda supaya pendengar tahu benda mana yang sedang dibicarakan.",
+              "Nama benda setelah の tetap boleh dihilangkan karena sudah disebut di bagian awal kalimat. Inilah alasan bentuk kepemilikannya tetap diakhiri のです."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan この・その・あの sendirian. Ketiganya harus langsung diikuti kata benda.",
+          "Jangan menulis この本は私です ketika maksudnya “buku ini milik saya”. Pertahankan の sebelum です.",
+          "Jangan mencampuradukkan これ dengan この. これ dapat berdiri sendiri, sedangkan この harus diikuti kata benda."
         ]
       }
     ],
@@ -1124,7 +1325,37 @@
         "imageQuery": "thanks",
         "imageUrl": "https://loremflickr.com/400/300/thanks"
       }
-    ]
+    ],
+    "learningIntro": {
+      "paragraphs": [
+        "Pada bab sebelumnya, kamu belajar menyebutkan identitas dan memberi informasi sederhana tentang seseorang. Sekarang, kita beralih ke benda di sekitar: bagaimana menunjuk sebuah benda, menanyakan benda itu termasuk pilihan yang mana, serta menjelaskan jenis dan pemiliknya.",
+        "Bahasa Jepang memiliki dua kelompok kata tunjuk yang perlu dibedakan. これ・それ・あれ dapat berdiri sendiri, sedangkan この・その・あの harus langsung diikuti kata benda. Dalam bahasa Indonesia semuanya bisa diterjemahkan sebagai “ini” atau “itu”, tetapi susunan bahasa Jepangnya tidak sama.",
+        "Kamu juga akan belajar partikel の. Partikel ini menghubungkan dua kata benda. Hubungannya dapat berupa isi atau jenis, dan dapat pula menunjukkan kepemilikan. Arti yang tepat ditentukan oleh hubungan antara kedua kata benda tersebut, bukan oleh satu terjemahan tetap.",
+        "Terakhir, kita akan belajar menghindari pengulangan. Jika benda yang dimaksud sudah jelas, nama benda setelah の dapat dihilangkan. Dengan memahami bagian-bagian ini, kamu bisa menunjuk dan menjelaskan benda tanpa harus menghafal setiap kalimat satu per satu."
+      ],
+      "goals": [
+        "Membedakan これ・それ・あれ dari この・その・あの.",
+        "Menanyakan pilihan benda dan memberikan jawaban yang tepat.",
+        "Menjelaskan isi, bidang, atau jenis suatu benda dengan の.",
+        "Menyatakan dan menanyakan kepemilikan benda.",
+        "Menghilangkan pengulangan nama benda ketika maknanya sudah jelas."
+      ]
+    },
+    "learningConclusion": {
+      "title": "Rangkuman Bab 2",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar menunjuk benda dan menjelaskan hubungan antarkata benda. Perhatikan dua hal utama: kata tunjuk yang dipilih bergantung pada posisi benda, sedangkan arti の bergantung pada hubungan antara kata benda sebelum dan sesudahnya.",
+        "Kamu juga belajar bahwa bahasa Jepang dapat menghilangkan nama benda yang sudah diketahui. Selama konteksnya jelas, の tetap menunjukkan kepemilikan tanpa perlu mengulang nama benda tersebut."
+      ],
+      "keyPoints": [
+        "これ・それ・あれ dapat berdiri sendiri untuk menunjuk benda.",
+        "この・その・あの harus langsung diikuti kata benda.",
+        "Pertanyaan pilihan memakai ですか pada setiap pilihan yang ditanyakan.",
+        "KB1 の KB2 dapat menjelaskan isi atau jenis benda, maupun menunjukkan kepemilikan.",
+        "だれの digunakan untuk menanyakan pemilik suatu benda.",
+        "Pada pola KB は KB2 のです, nama benda setelah の dihilangkan karena sudah diketahui dari konteks."
+      ]
+    }
   },
   {
     "bab": 3,
