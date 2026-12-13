@@ -1096,7 +1096,7 @@ const playAudio = () => {
               {babData.level === "N3" && (<div className="rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-4 py-3 text-xs leading-6 text-[#EAE6DD]"><p className="font-bold text-[#D6AD4F]">Kenapa rumus ini termasuk N3?</p><p className="mt-1">Bentuk kamus, bentuk-て／-た／-ない, dan partikel dasar memang berasal dari fondasi N5–N4. Pada level N3, fokus belajarnya adalah fungsi pola yang menempel pada bentuk tersebut: nuansa, hubungan antarklausa, batasan, konsesi, dugaan, serta konteks formal. Jadi penggunaan bentuk dasar bukan berarti pola N3 ini mengulang pelajaran pemula.</p></div>)}
               {Number(babData.bab) === 1 ? (
                 <div className="rounded-lg border border-[#44413D] bg-[#262523]/70 px-4 py-3 text-xs leading-6 text-[#C7C1B5]">
-                  <p><span className="font-bold text-[#D6AD4F]">Cara membaca rumus:</span> KB adalah singkatan dari kata benda. KB1 dan KB2 menunjukkan posisi kata benda yang akan kamu masukkan ke dalam pola.</p>
+                  <p><span className="font-bold text-[#D6AD4F]">Cara membaca rumus:</span> KB1, KB2, dan seterusnya menunjukkan posisi kata benda yang akan kamu masukkan ke dalam pola.</p>
                   <p className="mt-1"><span className="font-bold text-[#D6AD4F]">Cara menyusunnya:</span> tanda + berarti bagian-bagian rumus disusun berurutan. Bagian dalam [kurung siku] adalah petunjuk jenis kata atau informasi yang perlu dimasukkan, bukan tulisan yang harus ikut diketik.</p>
                   <p className="mt-1">Jangan hanya menghafal rumus. Pahami fungsi setiap bagian, lalu ganti kata bendanya untuk membuat kalimat baru.</p>
                 </div>
