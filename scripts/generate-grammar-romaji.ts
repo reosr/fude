@@ -144,7 +144,7 @@ function mergeCounters(tokens: Token[]): Token[] {
       if (counter && ["時", "時半", "分", "月", "日", "歳", "階", "人", "円", "年", "曜日"].includes(counter.surface_form) && (t.surface_form === "何" || text)) {
         const romaji = counterRomaji(t.surface_form === "何" ? null : parseNumber(text), counter.surface_form);
         if (romaji) {
-          out.push({ ...counter, surface_form: tokens.slice(i, j + 1).map((x) => x.surface_form).join(""), pos: "名詞", pos_detail_1: "数", romajiOverride: romaji });
+          out.push({ ...counter, surface_form: tokens.slice(i, j + 1).map((x) => x.surface_form).join(""), pos: "名詞", pos_detail_1: "数", romajiOverride: romaji.replace(/n(?=g)/g, "n'") });
           i = j;
           continue;
         }
