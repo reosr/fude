@@ -282,6 +282,9 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
   modifier: "Penerang",
 };
 
+const LATIN_FIRST_FONT =
+  "var(--font-inter), Inter, 'Shippori Mincho', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', system-ui, sans-serif";
+
 const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 // です／ます hanya membuat kalimat sopan, jadi menempel ke kata sebelumnya.
@@ -872,8 +875,12 @@ function ColorSegments({
     });
   }, [turns]);
 
-  const render = (interactive: boolean) => {
+  const render = (interactive: boolean, forceNoWrap = false) => {
     let order = 0;
+    // Mode "fit": satu baris (nowrap) selama muat. Kalau terlalu panjang (wrapLines), isi chip
+    // boleh turun baris supaya tidak meluber keluar kartu di HP. Pengukur selalu nowrap.
+    const keepOneLine = fit && (forceNoWrap || !wrapLines);
+    const chunkWrap = keepOneLine ? "whitespace-nowrap" : "whitespace-pre-wrap";
     return turns.map(({ seg: segment }: { seg: GrammarColorSegment }, index: number) => {
       if (!segment.role && !segment.text.trim()) return null;
       const isJapanese = /[぀-ヿ㐀-鿿]/u.test(segment.text);
@@ -883,7 +890,7 @@ function ColorSegments({
         return (
           <span
             key={index}
-            className={(fit ? "whitespace-pre" : "whitespace-pre-wrap") + " text-[#C8C5BC]/80"}
+            className={(keepOneLine ? "whitespace-pre" : "whitespace-pre-wrap") + " text-[#C8C5BC]/80"}
             lang={isJapanese ? "ja" : undefined}
             dangerouslySetInnerHTML={{ __html: html }}
           />
@@ -942,7 +949,7 @@ function ColorSegments({
 
       const ring = "0 0 0 2px color-mix(in srgb, " + color + " 65%, transparent)";
       // Penanda tanya berupa blok penuh supaya langsung beda dari kata tanya (oranye).
-      const style =
+      const baseStyle =
         role === "qmark"
           ? {
               color: "#12161B",
@@ -954,21 +961,26 @@ function ColorSegments({
               background: "color-mix(in srgb, " + color + " " + (linked ? 30 : 15) + "%, transparent)",
               boxShadow: "inset 0 -2.5px 0 " + color + (linked ? ", " + ring : ""),
             };
+      // Blok yang berisi huruf Latin (mis. "[Kegiatan] + を") jangan serif: Latin dari Inter,
+      // kanji/kana otomatis jatuh ke Mincho karena Inter tidak punya glyph-nya.
+      const style = /[A-Za-z]/.test(segment.text)
+        ? { ...baseStyle, fontFamily: LATIN_FIRST_FONT }
+        : baseStyle;
 
       return (
-        <span key={index} className="inline-flex flex-col items-center gap-0.5">
+        <span key={index} className="inline-flex max-w-full flex-col items-center gap-0.5">
           {interactive ? (
             <button
               type="button"
               aria-label={ROLE_SHORT[role] + ": " + plain}
               {...tipHandlers(api, role, scope, tipInfo)}
-              className={"cursor-help rounded-lg px-1.5 text-center transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + (fit ? "whitespace-nowrap" : "whitespace-pre-wrap")}
+              className={"cursor-help rounded-lg px-1.5 text-center transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + chunkWrap}
               style={style}
               lang={isJapanese ? "ja" : undefined}
               dangerouslySetInnerHTML={{ __html: html }}
             />
           ) : (
-            <span className={"rounded-lg px-1.5 text-center " + (fit ? "whitespace-nowrap" : "whitespace-pre-wrap")} style={style} dangerouslySetInnerHTML={{ __html: html }} />
+            <span className={"rounded-lg px-1.5 text-center " + chunkWrap} style={style} dangerouslySetInnerHTML={{ __html: html }} />
           )}
           {badge !== null ? (
             <span
@@ -1029,7 +1041,7 @@ function ColorSegments({
   return (
     <span
       ref={wrapRef}
-      className={`relative flex w-full justify-center text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}
+      className={`relative flex w-full justify-center overflow-x-clip text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}
     >
       {fit && (
         <span
@@ -1037,7 +1049,7 @@ function ColorSegments({
           aria-hidden="true"
           className="pointer-events-none invisible absolute left-0 top-0 flex flex-nowrap items-start gap-x-1 whitespace-nowrap"
         >
-          {render(false)}
+          {render(false, true)}
         </span>
       )}
       <span
