@@ -117,7 +117,6 @@ jobs:
           components/JLPTQuiz.tsx
           components/ProfileAvatar.tsx
           components/ProfilePicture.tsx
-          components/Sidebar.tsx
           data/gacha-badges.ts
           lib/gacha.ts
           lib/gamification.ts
