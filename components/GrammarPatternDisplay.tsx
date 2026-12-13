@@ -98,7 +98,7 @@ function renderInlineLearningText(value: string): string {
   while ((match = pattern.exec(source)) !== null) {
     const before = source.slice(cursor, match.index);
     result += addRubyFromReadingIndex(
-      addRubyFromParentheticalReadings(escapeHtml(before))
+      addRubyFromParentheticalReadings(before)
     );
     result +=
       '<span class="furigana-parenthetical-group">' +
@@ -110,7 +110,7 @@ function renderInlineLearningText(value: string): string {
   }
 
   result += addRubyFromReadingIndex(
-    addRubyFromParentheticalReadings(escapeHtml(source.slice(cursor)))
+    addRubyFromParentheticalReadings(source.slice(cursor))
   );
   return result;
 }
@@ -180,13 +180,9 @@ export default function GrammarPatternDisplay({
     >
       {title && (
         <h4 className="text-center font-bold text-base leading-7 text-[#EAE6DD] md:text-lg">
-          <JapaneseReading
-            html={formatGrammarNotation(title)}
-            showKana={false}
-            showRomaji={false}
-            allowIndexFallback
-            rubyDisplay="inline"
-            contentClassName="text-center font-bold text-base leading-7 text-[#EAE6DD] md:text-lg"
+          <InlineLearningText
+            value={title}
+            className="inline text-center font-bold text-base leading-7 text-[#EAE6DD] md:text-lg"
           />
         </h4>
       )}
