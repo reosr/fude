@@ -41,7 +41,8 @@
   "allowScripts": {
     "sharp@0.34.5": true,
     "onnxruntime-node@1.21.0": true,
-    "protobufjs@7.6.6": true
+    "protobufjs@7.6.6": true,
+    "esbuild@0.28.2": true
   },
   "overrides": {
     "sharp": "0.35.5"
