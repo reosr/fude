@@ -908,8 +908,8 @@ function ColorSegments({
   if (onlyTurn !== undefined) {
     const nodes = render(true).map((node: ReactNode, i: number) => (turnIdx[i] === onlyTurn ? node : null));
     return (
-      <span ref={wrapRef} className={`relative flex w-full justify-start text-left leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}>
-        <span className="flex max-w-full flex-wrap items-start justify-start gap-x-1 gap-y-1">{nodes}</span>
+      <span ref={wrapRef} className={`relative flex w-full justify-center text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}>
+        <span className="flex max-w-full flex-wrap items-start justify-center gap-x-1 gap-y-1">{nodes}</span>
       </span>
     );
   }
