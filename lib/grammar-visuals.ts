@@ -54,8 +54,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Miller adalah", role: "topic" },
-          { text: " karyawan perusahaan.", role: "predicate" },
+          { text: "Miller", role: "topic" },
+          { text: " adalah karyawan perusahaan.", role: "predicate" },
         ],
       ),
       example(
@@ -66,8 +66,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Santos adalah", role: "topic" },
-          { text: " orang Brasil.", role: "predicate" },
+          { text: "Santos", role: "topic" },
+          { text: " adalah orang Brasil.", role: "predicate" },
         ],
       ),
     ],
@@ -146,8 +146,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "か。", role: "question" },
         ],
         [
-          { text: "Apakah Miller", role: "topic" },
-          { text: " karyawan perusahaan?", role: "predicate" },
+          { text: "Apakah ", role: "question" },
+          { text: "Miller", role: "topic" },
+          { text: " karyawan perusahaan", role: "predicate" },
+          { text: "?", role: "question" },
         ],
       ),
       example(
@@ -166,7 +168,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Tidak, ", role: "question" },
-          { text: "Miller bukan karyawan perusahaan.", role: "predicate" },
+          { text: "Miller", role: "topic" },
+          { text: " bukan karyawan perusahaan.", role: "predicate" },
         ],
       ),
     ],
@@ -197,25 +200,40 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         [
           { text: "ミラーさん", role: "topic" },
           { text: "は", role: "topic" },
-           { text: "IMCの社員です。", role: "relation" },
+          { text: "IMCの社員", role: "relation" },
+          { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Miller adalah", role: "topic" },
-          { text: " karyawan IMC.", role: "relation" },
+          { text: "Miller", role: "topic" },
+          { text: " adalah ", role: "predicate" },
+          { text: "karyawan IMC.", role: "relation" },
         ],
       ),
       example(
         [
           { text: "ワットさん", role: "topic" },
           { text: "は", role: "topic" },
-           { text: "大学の先生です。", role: "relation" },
+          { text: "大学の先生", role: "relation" },
+          { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Wat adalah", role: "topic" },
-          { text: " dosen di universitas.", role: "relation" },
+          { text: "Wat", role: "topic" },
+          { text: " adalah ", role: "predicate" },
+          { text: "dosen di universitas.", role: "relation" },
         ],
       ),
-      example([{"text":"私","role":"topic"},{"text":"は","role":"topic"},{"text":"東京大学の学生です。","role":"relation"}], [{"text":"Saya","role":"topic"},{"text":" mahasiswa Universitas Tokyo.","role":"relation"}]),
+      example(
+        [
+          { text: "私", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "東京大学の学生", role: "relation" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Saya", role: "topic" },
+          { text: " mahasiswa Universitas Tokyo.", role: "relation" },
+        ],
+      ),
     ],
     explanations: [
       TOPIC_NOTE,
@@ -254,8 +272,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Santos adalah", role: "topic" },
-          { text: " karyawan perusahaan. ", role: "predicate" },
+          { text: "Santos", role: "topic" },
+          { text: " adalah karyawan perusahaan. ", role: "predicate" },
           { text: "Miller juga", role: "topic" },
           { text: " karyawan perusahaan.", role: "predicate" },
         ],
@@ -272,7 +290,24 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: " orang Indonesia.", role: "predicate" },
         ],
       ),
-      example([{"text":"山田さん","role":"topic"},{"text":"は","role":"topic"},{"text":"先生","role":"predicate"},{"text":"です。","role":"predicate"},{"text":" 木村さん","role":"topic"},{"text":"も","role":"topic"},{"text":"先生","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Yamada adalah","role":"topic"},{"text":" guru. ","role":"predicate"},{"text":"Kimura juga","role":"topic"},{"text":" guru.","role":"predicate"}]),
+      example(
+        [
+          { text: "山田さん", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "先生", role: "predicate" },
+          { text: "です。", role: "predicate" },
+          { text: " 木村さん", role: "topic" },
+          { text: "も", role: "topic" },
+          { text: "先生", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Yamada", role: "topic" },
+          { text: " adalah guru. ", role: "predicate" },
+          { text: "Kimura juga", role: "topic" },
+          { text: " guru.", role: "predicate" },
+        ],
+      ),
     ],
     explanations: [
       TOPIC_NOTE,
@@ -324,7 +359,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "ですか。", role: "question" },
         ],
         [
-          { text: "Berapa umur kakak laki-laki Anda?", role: "question" },
+          { text: "Berapa umur ", role: "question" },
+          { text: "kakak laki-laki Anda?", role: "topic" },
         ],
       ),
       example(
@@ -357,9 +393,42 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       s("[nama benda]", "predicate"), s(" + "), s("です。", "predicate"),
     ],
     examples: [
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"本",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" buku.",role:"predicate"}]),
-      example([{text:"それ",role:"topic"},{text:"は",role:"topic"},{text:"田中さんの傘です。",role:"predicate"}],[{text:"Itu",role:"topic"},{text:" payung milik Tanaka.",role:"predicate"}]),
-      example([{text:"あれ",role:"topic"},{text:"は",role:"topic"},{text:"学校",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Itu di sana adalah",role:"topic"},{text:" sekolah.",role:"predicate"}]),
+      example(
+        [
+          { text: "これ", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "本", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Ini", role: "topic" },
+          { text: " buku.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "それ", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "田中さんの傘", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Itu", role: "topic" },
+          { text: " payung milik Tanaka.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "あれ", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "学校", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Itu di sana", role: "topic" },
+          { text: " adalah sekolah.", role: "predicate" },
+        ],
+      ),
     ],
     explanations: [TOPIC_NOTE, PREDICATE_NOTE],
   },
@@ -370,9 +439,45 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       s("、"), s("[pilihan kedua]", "predicate"), s(" + "), s("ですか。", "question"),
     ],
     examples: [
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"本",role:"predicate"},{text:"ですか",role:"question"},{text:"、雑誌",role:"predicate"},{text:"ですか。",role:"question"}],[{text:"Ini",role:"topic"},{text:" buku atau majalah?",role:"predicate"}]),
-      example([{text:"本",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Buku.",role:"predicate"}]),
-      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"本","role":"predicate"},{"text":"ですか","role":"question"},{"text":"、新聞","role":"predicate"},{"text":"ですか。","role":"question"}], [{"text":"Ini","role":"topic"},{"text":" buku atau koran?","role":"predicate"}]),
+      example(
+        [
+          { text: "これ", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "本", role: "predicate" },
+          { text: "ですか", role: "question" },
+          { text: "、雑誌", role: "predicate" },
+          { text: "ですか。", role: "question" },
+        ],
+        [
+          { text: "Ini", role: "topic" },
+          { text: " buku atau majalah", role: "predicate" },
+          { text: "?", role: "question" },
+        ],
+      ),
+      example(
+        [
+          { text: "本", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Buku.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "これ", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "本", role: "predicate" },
+          { text: "ですか", role: "question" },
+          { text: "、新聞", role: "predicate" },
+          { text: "ですか。", role: "question" },
+        ],
+        [
+          { text: "Ini", role: "topic" },
+          { text: " buku atau koran", role: "predicate" },
+          { text: "?", role: "question" },
+        ],
+      ),
     ],
     explanations: [TOPIC_NOTE, {
       role:"question", title:"Oranye — Penanda pertanyaan",
@@ -449,9 +554,44 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "3:1": {
     formulaSegments: [s("[Tempat/benda/orang]", "topic"), s(" + は", "topic"), s(" + "), s("ここ／そこ／あそこ", "location"), s(" + です。", "predicate")],
     examples: [
-      example([{text:"トイレ",role:"topic"},{text:"は",role:"topic"},{text:"あそこ",role:"location"},{text:"です。",role:"predicate"}],[{text:"Toilet",role:"topic"},{text:" ada di sana.",role:"location"}]),
-      example([{text:"銀行",role:"topic"},{text:"は",role:"topic"},{text:"どこ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Di mana",role:"question"},{text:" bank?",role:"topic"}]),
-      example([{"text":"郵便局","role":"topic"},{"text":"は","role":"topic"},{"text":"あそこ","role":"location"},{"text":"です。","role":"predicate"}], [{"text":"Kantor pos","role":"topic"},{"text":" ada di sana.","role":"location"}]),
+      example(
+        [
+          { text: "トイレ", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "あそこ", role: "location" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Toilet", role: "topic" },
+          { text: " ada", role: "predicate" },
+          { text: " di sana.", role: "location" },
+        ],
+      ),
+      example(
+        [
+          { text: "銀行", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どこ", role: "question" },
+          { text: "ですか。", role: "question" },
+        ],
+        [
+          { text: "Di mana", role: "question" },
+          { text: " bank?", role: "topic" },
+        ],
+      ),
+      example(
+        [
+          { text: "郵便局", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "あそこ", role: "location" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Kantor pos", role: "topic" },
+          { text: " ada", role: "predicate" },
+          { text: " di sana.", role: "location" },
+        ],
+      ),
     ],
     explanations: [TOPIC_NOTE, {
       role:"location", title:"Toska — Penunjuk lokasi",
@@ -461,9 +601,45 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "3:2": {
     formulaSegments: [s("[Benda/orang]", "topic"), s(" + は", "topic"), s(" + "), s("[nama tempat/lantai]", "location"), s(" + です。", "predicate")],
     examples: [
-      example([{text:"電話",role:"topic"},{text:"は",role:"topic"},{text:"二階",role:"location"},{text:"です。",role:"predicate"}],[{text:"Telepon",role:"topic"},{text:" ada di lantai dua.",role:"location"}]),
-      example([{text:"事務所",role:"topic"},{text:"は",role:"topic"},{text:"あそこ",role:"location"},{text:"です。",role:"predicate"}],[{text:"Kantor",role:"topic"},{text:" ada di sana.",role:"location"}]),
-      example([{"text":"エレベーター","role":"topic"},{"text":"は","role":"topic"},{"text":"三階","role":"location"},{"text":"です。","role":"predicate"}], [{"text":"Lift","role":"topic"},{"text":" ada di lantai tiga.","role":"location"}]),
+      example(
+        [
+          { text: "電話", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "二階", role: "location" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Telepon", role: "topic" },
+          { text: " ada", role: "predicate" },
+          { text: " di lantai dua.", role: "location" },
+        ],
+      ),
+      example(
+        [
+          { text: "事務所", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "あそこ", role: "location" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Kantor", role: "topic" },
+          { text: " ada", role: "predicate" },
+          { text: " di sana.", role: "location" },
+        ],
+      ),
+      example(
+        [
+          { text: "エレベーター", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "三階", role: "location" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Lift", role: "topic" },
+          { text: " ada", role: "predicate" },
+          { text: " di lantai tiga.", role: "location" },
+        ],
+      ),
     ],
     explanations: [TOPIC_NOTE, {
       role:"location", title:"Toska — Keterangan lokasi",
@@ -473,9 +649,45 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "3:3": {
     formulaSegments: [s("[Tempat/orang/barang]", "topic"), s(" + は", "topic"), s(" + "), s("こちら／そちら／あちら", "location"), s(" + です。", "predicate")],
     examples: [
-      example([{text:"受付",role:"topic"},{text:"は",role:"topic"},{text:"こちら",role:"location"},{text:"です。",role:"predicate"}],[{text:"Resepsionis",role:"topic"},{text:" ada di sebelah sini.",role:"location"}]),
-      example([{text:"お手洗い",role:"topic"},{text:"は",role:"topic"},{text:"あちら",role:"location"},{text:"です。",role:"predicate"}],[{text:"Toilet",role:"topic"},{text:" ada di sebelah sana.",role:"location"}]),
-      example([{"text":"出口","role":"topic"},{"text":"は","role":"topic"},{"text":"こちら","role":"location"},{"text":"です。","role":"predicate"}], [{"text":"Pintu keluar","role":"topic"},{"text":" ada di sebelah sini.","role":"location"}]),
+      example(
+        [
+          { text: "受付", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "こちら", role: "location" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Resepsionis", role: "topic" },
+          { text: " ada", role: "predicate" },
+          { text: " di sebelah sini.", role: "location" },
+        ],
+      ),
+      example(
+        [
+          { text: "お手洗い", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "あちら", role: "location" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Toilet", role: "topic" },
+          { text: " ada", role: "predicate" },
+          { text: " di sebelah sana.", role: "location" },
+        ],
+      ),
+      example(
+        [
+          { text: "出口", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "こちら", role: "location" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Pintu keluar", role: "topic" },
+          { text: " ada", role: "predicate" },
+          { text: " di sebelah sini.", role: "location" },
+        ],
+      ),
     ],
     explanations: [TOPIC_NOTE, {
       role:"location", title:"Toska — Penunjuk tempat yang sopan",
@@ -485,19 +697,41 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "3:4": {
     formulaSegments: [s("[Benda]", "topic"), s(" + は", "topic"), s(" + どこの + [benda yang ditanyakan]", "question"), s(" + ですか。", "question")],
     examples: [
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"どこの時計ですか。",role:"question"}],[{text:"Jam ini",role:"topic"},{text:" berasal dari negara mana?",role:"question"}]),
       example(
         [
-          { text: "日本の", role: "relation", note: "の menyambung 日本 ke 時計: jam yang berasal dari Jepang. Bagian sebelum の menerangkan bagian sesudahnya." },
-          { text: "時計", role: "predicate" },
+          { text: "これ", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どこの時計", role: "question" },
+          { text: "ですか。", role: "question" },
+        ],
+        [
+          { text: "Jam ini", role: "topic" },
+          { text: " berasal dari negara mana?", role: "question" },
+        ],
+      ),
+      example(
+        [
+          { text: "日本の", role: "relation" },
+          { text: "時計", role: "subject" },
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Jam", role: "predicate" },
+          { text: "Jam", role: "subject" },
           { text: " buatan Jepang.", role: "relation" },
         ],
       ),
-      example([{"text":"この車","role":"topic"},{"text":"は","role":"topic"},{"text":"どこの車ですか。","role":"question"}], [{"text":"Mobil ini","role":"topic"},{"text":" buatan negara mana?","role":"question"}]),
+      example(
+        [
+          { text: "この車", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どこの車", role: "question" },
+          { text: "ですか。", role: "question" },
+        ],
+        [
+          { text: "Mobil ini", role: "topic" },
+          { text: " buatan negara mana?", role: "question" },
+        ],
+      ),
     ],
     explanations: [{
       role:"question", title:"Oranye — Kata tanya",
@@ -519,9 +753,41 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "3:6": {
     formulaSegments: [s("[Barang]", "topic"), s(" + は", "topic"), s(" + いくら", "question"), s(" + ですか。", "question")],
     examples: [
-      example([{text:"この辞書",role:"topic"},{text:"は",role:"topic"},{text:"いくら",role:"question"},{text:"ですか。",role:"question"}],[{text:"Berapa harga",role:"question"},{text:" kamus ini?",role:"topic"}]),
-      example([{text:"三千円",role:"quantity"},{text:"です。",role:"predicate"}],[{text:"Harganya",role:"topic"},{text:" 3.000 yen.",role:"quantity"}]),
-      example([{text:"その時計",role:"topic"},{text:"は",role:"topic"},{text:"二万円",role:"quantity"},{text:"です。",role:"predicate"}],[{text:"Jam itu",role:"topic"},{text:" harganya 20.000 yen.",role:"quantity"}]),
+      example(
+        [
+          { text: "この辞書", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "いくら", role: "question" },
+          { text: "ですか。", role: "question" },
+        ],
+        [
+          { text: "Berapa harga", role: "question" },
+          { text: " kamus ini?", role: "topic" },
+        ],
+      ),
+      example(
+        [
+          { text: "三千円", role: "quantity" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Harganya", role: "predicate" },
+          { text: " 3.000 yen.", role: "quantity" },
+        ],
+      ),
+      example(
+        [
+          { text: "その時計", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "二万円", role: "quantity" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Jam itu", role: "topic" },
+          { text: " harganya", role: "predicate" },
+          { text: " 20.000 yen.", role: "quantity" },
+        ],
+      ),
     ],
     explanations: [{
       role:"question", title:"Oranye — Pertanyaan harga",
@@ -534,9 +800,46 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "5:0": {
     formulaSegments: [s("[Tempat tujuan]", "destination"), s(" + "), s("へ", "destination"), s(" + "), s("行きます／来ます／帰ります", "action")],
     examples: [
-      example([{text:"毎日",role:"time"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Setiap hari",role:"time"},{text:" saya pergi",role:"action"},{text:" ke sekolah.",role:"destination"}]),
-      example([{text:"去年",role:"time"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ました。",role:"action"}],[{text:"Tahun lalu",role:"time"},{text:" saya datang",role:"action"},{text:" ke Jepang.",role:"destination"}]),
-      example([{text:"七時",role:"time"},{text:"に",role:"time"},{text:"家",role:"destination"},{text:"へ",role:"destination"},{text:"帰ります。",role:"action"}],[{text:"Pukul tujuh",role:"time"},{text:" saya pulang",role:"action"},{text:" ke rumah.",role:"destination"}]),
+      example(
+        [
+          { text: "毎日", role: "time" },
+          { text: "学校", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "行きます。", role: "action" },
+        ],
+        [
+          { text: "Setiap hari", role: "time" },
+          { text: " saya pergi", role: "action" },
+          { text: " ke sekolah.", role: "destination" },
+        ],
+      ),
+      example(
+        [
+          { text: "去年", role: "time" },
+          { text: "日本", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "来ました。", role: "action" },
+        ],
+        [
+          { text: "Tahun lalu", role: "time" },
+          { text: " saya datang", role: "action" },
+          { text: " ke Jepang.", role: "destination" },
+        ],
+      ),
+      example(
+        [
+          { text: "七時", role: "time" },
+          { text: "に", role: "time" },
+          { text: "家", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "帰ります。", role: "action" },
+        ],
+        [
+          { text: "Saya pulang", role: "action" },
+          { text: " ke rumah", role: "destination" },
+          { text: " pukul tujuh.", role: "time" },
+        ],
+      ),
     ],
     explanations: [{
       role:"destination", title:"Biru — Penanda arah atau tujuan",
@@ -600,11 +903,76 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "6:1": {
     formulaSegments: [s("[Kegiatan/benda yang menyatakan aktivitas]", "object"), s(" + を", "object"), s(" + します。", "action")],
     examples: [
-      example([{text:"日曜日",role:"time"},{text:"に",role:"time"},{text:"サッカー",role:"object"},{text:"を",role:"object"},{text:"します。",role:"action"}], [{"text":"Saya","role":"topic"},{"text":" bermain ","role":"action"},{"text":"sepak bola","role":"object"},{"text":" pada hari Minggu.","role":"time"}]),
-      example([{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"テニス",role:"object"},{text:"を",role:"object"},{text:"します。",role:"action"}], [{"text":"Saya","role":"topic"},{"text":" bermain ","role":"action"},{"text":"tenis","role":"object"},{"text":" bersama teman.","role":"relation"}]),
-      example([{text:"来週",role:"time"},{text:"、パーティー",role:"object"},{text:"を",role:"object"},{text:"します。",role:"action"}], [{"text":"Minggu depan ","role":"time"},{"text":"kami mengadakan ","role":"action"},{"text":"pesta.","role":"object"}]),
-      example([{text:"毎日",role:"time"},{text:"仕事",role:"object"},{text:"を",role:"object"},{text:"します。",role:"action"}], [{"text":"Setiap hari ","role":"time"},{"text":"saya melakukan ","role":"action"},{"text":"pekerjaan.","role":"object"}]),
-      example([{text:"昨日",role:"time"},{text:"、サッカー",role:"object"},{text:"を",role:"object"},{text:"しました。",role:"action"}], [{"text":"Kemarin ","role":"time"},{"text":"saya bermain ","role":"action"},{"text":"sepak bola.","role":"object"}]),
+      example(
+        [
+          { text: "日曜日", role: "time" },
+          { text: "に", role: "time" },
+          { text: "サッカー", role: "object" },
+          { text: "を", role: "object" },
+          { text: "します。", role: "action" },
+        ],
+        [
+          { text: "Saya", role: "topic" },
+          { text: " bermain", role: "action" },
+          { text: " sepak bola", role: "object" },
+          { text: " pada hari Minggu.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "友達", role: "relation" },
+          { text: "と", role: "relation" },
+          { text: "テニス", role: "object" },
+          { text: "を", role: "object" },
+          { text: "します。", role: "action" },
+        ],
+        [
+          { text: "Saya", role: "topic" },
+          { text: " bermain", role: "action" },
+          { text: " tenis", role: "object" },
+          { text: " bersama teman.", role: "relation" },
+        ],
+      ),
+      example(
+        [
+          { text: "来週", role: "time" },
+          { text: "、パーティー", role: "object" },
+          { text: "を", role: "object" },
+          { text: "します。", role: "action" },
+        ],
+        [
+          { text: "Minggu depan,", role: "time" },
+          { text: " kami mengadakan", role: "action" },
+          { text: " pesta.", role: "object" },
+        ],
+      ),
+      example(
+        [
+          { text: "毎日", role: "time" },
+          { text: "仕事", role: "object" },
+          { text: "を", role: "object" },
+          { text: "します。", role: "action" },
+        ],
+        [
+          { text: "Saya", role: "topic" },
+          { text: " melakukan", role: "action" },
+          { text: " pekerjaan", role: "object" },
+          { text: " setiap hari.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "昨日", role: "time" },
+          { text: "、サッカー", role: "object" },
+          { text: "を", role: "object" },
+          { text: "しました。", role: "action" },
+        ],
+        [
+          { text: "Kemarin,", role: "time" },
+          { text: " saya bermain", role: "action" },
+          { text: " sepak bola.", role: "object" },
+        ],
+      ),
     ],
     explanations: [{
       role:"object", title:"Merah — Penanda kegiatan sebagai objek",
@@ -626,9 +994,55 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "6:3": {
     formulaSegments: [s("[Kata kerja bentuk ます: buang ます]", "action"), s(" + ませんか。", "question")],
     examples: [
-      example([{text:"いっしょに",role:"relation"},{text:"映画",role:"object"},{text:"を",role:"object"},{text:"見ません",role:"action"},{text:"か。",role:"question"}], [{"text":"Maukah kamu menonton","role":"action"},{"text":" film","role":"object"},{"text":" bersama?","role":"relation"}]),
-      example([{text:"土曜日",role:"time"},{text:"に",role:"time"},{text:"テニス",role:"object"},{text:"を",role:"object"},{text:"しません",role:"action"},{text:"か。",role:"question"}], [{"text":"Maukah kamu bermain","role":"action"},{"text":" tenis","role":"object"},{"text":" pada hari Sabtu?","role":"time"}]),
-      example([{"text":"いっしょに","role":"relation"},{"text":"公園","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きません","role":"action"},{"text":"か。","role":"question"}], [{"text":"Maukah kamu pergi","role":"action"},{"text":" ke taman","role":"destination"},{"text":" bersama?","role":"relation"}]),
+      example(
+        [
+          { text: "いっしょに", role: "relation" },
+          { text: "映画", role: "object" },
+          { text: "を", role: "object" },
+          { text: "見ません", role: "action" },
+          { text: "か。", role: "question" },
+        ],
+        [
+          { text: "Maukah kamu", role: "question" },
+          { text: " menonton", role: "action" },
+          { text: " film", role: "object" },
+          { text: " bersama", role: "relation" },
+          { text: "?", role: "question" },
+        ],
+      ),
+      example(
+        [
+          { text: "土曜日", role: "time" },
+          { text: "に", role: "time" },
+          { text: "テニス", role: "object" },
+          { text: "を", role: "object" },
+          { text: "しません", role: "action" },
+          { text: "か。", role: "question" },
+        ],
+        [
+          { text: "Maukah kamu", role: "question" },
+          { text: " bermain", role: "action" },
+          { text: " tenis", role: "object" },
+          { text: " pada hari Sabtu", role: "time" },
+          { text: "?", role: "question" },
+        ],
+      ),
+      example(
+        [
+          { text: "いっしょに", role: "relation" },
+          { text: "公園", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "行きません", role: "action" },
+          { text: "か。", role: "question" },
+        ],
+        [
+          { text: "Maukah kamu", role: "question" },
+          { text: " pergi", role: "action" },
+          { text: " ke taman", role: "destination" },
+          { text: " bersama", role: "relation" },
+          { text: "?", role: "question" },
+        ],
+      ),
     ],
     explanations: [{
       role:"question", title:"Oranye — Ajakan dalam bentuk pertanyaan",
@@ -657,9 +1071,72 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "5:5": {
     formulaSegments: [s("いつ", "question"), s(" + [kalimat kegiatan]", "action"), s(" + か。", "question")],
     examples: [
-      example([{text:"いつ",role:"question"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"}],[{text:"Kapan",role:"question"},{text:" Anda pergi ke Jepang?",role:"destination"}]),
-      example([{text:"来週",role:"time"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" minggu depan.",role:"time"}]),
-      example([{text:"いつ",role:"question"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"帰りますか。",role:"action"}],[{text:"Kapan",role:"question"},{text:" Anda pulang ke Tokyo?",role:"destination"}]),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "いつ", role: "question" },
+          { text: "日本", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "行きます", role: "action" },
+          { text: "か。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "来週", role: "time" },
+          { text: "行きます。", role: "action" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Kapan ", role: "question" },
+          { text: "Anda pergi", role: "action" },
+          { text: " ke Jepang", role: "destination" },
+          { text: "?", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Saya pergi", role: "action" },
+          { text: " minggu depan.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "誕生日", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "いつ", role: "question" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "五月五日", role: "time" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Kapan ", role: "question" },
+          { text: "ulang tahun Anda?", role: "topic" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Tanggal 5 Mei.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "いつ", role: "question" },
+          { text: "東京", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "帰ります", role: "action" },
+          { text: "か。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "日曜日", role: "time" },
+          { text: "に", role: "time" },
+          { text: "帰ります。", role: "action" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Kapan ", role: "question" },
+          { text: "Anda pulang", role: "action" },
+          { text: " ke Tokyo", role: "destination" },
+          { text: "?", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Saya pulang", role: "action" },
+          { text: " pada hari Minggu.", role: "time" },
+        ],
+      ),
     ],
     explanations: [{
       role:"question",title:"Oranye — Kata tanya waktu",
@@ -676,28 +1153,72 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       s(" + [tujuan]", "destination"), s(" + へ + [kata kerja]", "action"),
     ],
     examples: [
-      example([
-        {text:"A: 毎日",role:"time"},{text:"何",role:"question"},{text:"で",role:"method"},
-        {text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"},
-        {text:"<br />B: "},{text:"バス",role:"method"},{text:"で",role:"method"},{text:"行きます。",role:"action"},
-      ],[
-        {text:"A: Setiap hari",role:"time"},{text:" Anda pergi ke sekolah dengan apa?",role:"question"},
-        {text:"<br />B: Saya pergi",role:"action"},{text:" dengan bus.",role:"method"},
-      ]),
-      example([
-        {text:"A: 会社",role:"destination"},{text:"へ",role:"destination"},{text:"何",role:"question"},{text:"で",role:"method"},{text:"来ますか。",role:"action"},
-        {text:"<br />B: "},{text:"自転車",role:"method"},{text:"で",role:"method"},{text:"来ます。",role:"action"},
-      ],[
-        {text:"A: Anda datang ke kantor dengan apa?",role:"question"},
-        {text:"<br />B: Saya datang",role:"action"},{text:" dengan sepeda.",role:"method"},
-      ]),
-      example([
-        {text:"A: 今晩",role:"time"},{text:"何",role:"question"},{text:"で",role:"method"},{text:"帰りますか。",role:"action"},
-        {text:"<br />B: "},{text:"歩いて",role:"method"},{text:"帰ります。",role:"action"},
-      ],[
-        {text:"A: Nanti malam Anda pulang dengan apa?",role:"question"},
-        {text:"<br />B: Saya pulang",role:"action"},{text:" dengan berjalan kaki.",role:"method"},
-      ]),
+      example(
+        [
+          { text: "A: 毎日", role: "time" },
+          { text: "何", role: "question" },
+          { text: "で", role: "method" },
+          { text: "学校", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "行きます", role: "action" },
+          { text: "か。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "バス", role: "method" },
+          { text: "で", role: "method" },
+          { text: "行きます。", role: "action" },
+        ],
+        [
+          { text: "A: Setiap hari", role: "time" },
+          { text: " Anda pergi", role: "action" },
+          { text: " ke sekolah", role: "destination" },
+          { text: " dengan", role: "method" },
+          { text: " apa?", role: "question" },
+          { text: "<br />B: Saya pergi", role: "action" },
+          { text: " dengan bus.", role: "method" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: 会社", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "何", role: "question" },
+          { text: "で", role: "method" },
+          { text: "来ます", role: "action" },
+          { text: "か。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "自転車", role: "method" },
+          { text: "で", role: "method" },
+          { text: "来ます。", role: "action" },
+        ],
+        [
+          { text: "A: Anda datang", role: "action" },
+          { text: " ke kantor", role: "destination" },
+          { text: " dengan", role: "method" },
+          { text: " apa?", role: "question" },
+          { text: "<br />B: Saya datang", role: "action" },
+          { text: " dengan sepeda.", role: "method" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: 今晩", role: "time" },
+          { text: "何", role: "question" },
+          { text: "で", role: "method" },
+          { text: "帰ります", role: "action" },
+          { text: "か。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "歩いて", role: "method" },
+          { text: "帰ります。", role: "action" },
+        ],
+        [
+          { text: "A: Nanti malam", role: "time" },
+          { text: " Anda pulang", role: "action" },
+          { text: " dengan", role: "method" },
+          { text: " apa?", role: "question" },
+          { text: "<br />B: Saya pulang", role: "action" },
+          { text: " dengan berjalan kaki.", role: "method" },
+        ],
+      ),
     ],
     explanations: [{
       role:"question",title:"Oranye — Menanyakan alat atau kendaraan",
@@ -713,30 +1234,76 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       s("だれ", "question"), s(" + "), s("と", "relation"), s(" + [kata kerja]", "action"),
     ],
     examples: [
-      example([
-        {text:"A: 日曜日、",role:"time"},{text:"だれ",role:"question"},{text:"と",role:"relation"},
-        {text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"},
-        {text:"<br />B: "},{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"行きます。",role:"action"},
-      ],[
-        {text:"A: Hari Minggu Anda pergi ke Tokyo bersama siapa?",role:"question"},
-        {text:"<br />B: Saya pergi",role:"action"},{text:" bersama teman.",role:"relation"},
-      ]),
-      example([
-        {text:"A: "},{text:"だれ",role:"question"},{text:"と",role:"relation"},{text:"昼ごはん",role:"object"},
-        {text:"を",role:"object"},{text:"食べますか。",role:"action"},
-        {text:"<br />B: "},{text:"家族",role:"relation"},{text:"と",role:"relation"},{text:"食べます。",role:"action"},
-      ],[
-        {text:"A: Anda makan siang bersama siapa?",role:"question"},
-        {text:"<br />B: Saya makan",role:"action"},{text:" bersama keluarga.",role:"relation"},
-      ]),
-      example([
-        {text:"A: "},{text:"だれ",role:"question"},{text:"と",role:"relation"},{text:"学校",role:"destination"},
-        {text:"へ",role:"destination"},{text:"行きますか。",role:"action"},
-        {text:"<br />B: "},{text:"ひとり",role:"method"},{text:"で",role:"method"},{text:"行きます。",role:"action"},
-      ],[
-        {text:"A: Anda pergi ke sekolah bersama siapa?",role:"question"},
-        {text:"<br />B: Saya pergi",role:"action"},{text:" sendirian.",role:"method"},
-      ]),
+      example(
+        [
+          { text: "A: 日曜日、", role: "time" },
+          { text: "だれ", role: "question" },
+          { text: "と", role: "relation" },
+          { text: "東京", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "行きます", role: "action" },
+          { text: "か。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "友達", role: "relation" },
+          { text: "と", role: "relation" },
+          { text: "行きます。", role: "action" },
+        ],
+        [
+          { text: "A: Hari Minggu,", role: "time" },
+          { text: " dengan", role: "relation" },
+          { text: " siapa", role: "question" },
+          { text: " Anda pergi", role: "action" },
+          { text: " ke Tokyo?", role: "destination" },
+          { text: "<br />B: Saya pergi", role: "action" },
+          { text: " bersama teman.", role: "relation" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "だれ", role: "question" },
+          { text: "と", role: "relation" },
+          { text: "昼ごはん", role: "object" },
+          { text: "を", role: "object" },
+          { text: "食べます", role: "action" },
+          { text: "か。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "家族", role: "relation" },
+          { text: "と", role: "relation" },
+          { text: "食べます。", role: "action" },
+        ],
+        [
+          { text: "A: Dengan", role: "relation" },
+          { text: " siapa", role: "question" },
+          { text: " Anda makan", role: "action" },
+          { text: " siang?", role: "object" },
+          { text: "<br />B: Saya makan", role: "action" },
+          { text: " bersama keluarga.", role: "relation" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "だれ", role: "question" },
+          { text: "と", role: "relation" },
+          { text: "学校", role: "destination" },
+          { text: "へ", role: "destination" },
+          { text: "行きます", role: "action" },
+          { text: "か。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "ひとり", role: "method" },
+          { text: "で", role: "method" },
+          { text: "行きます。", role: "action" },
+        ],
+        [
+          { text: "A: Dengan", role: "relation" },
+          { text: " siapa", role: "question" },
+          { text: " Anda pergi", role: "action" },
+          { text: " ke sekolah?", role: "destination" },
+          { text: "<br />B: Saya pergi", role: "action" },
+          { text: " sendirian.", role: "method" },
+        ],
+      ),
     ],
     explanations: [{
       role:"question",title:"Oranye — Menanyakan teman",
@@ -759,20 +1326,75 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "6:6": {
-    formulaSegments: [s("[Kata tanya]", "question"), s(" + も", "relation"), s(" + [kata kerja bentuk negatif]", "action")],
+    formulaSegments: [s("[Kata tanya + も]", "quantity"), s(" + [kata kerja bentuk negatif]", "action")],
     examples: [
-      example([{text:"今朝",role:"time"},{text:"は",role:"topic"},{text:"何",role:"question"},{text:"も",role:"relation"},{text:"食べませんでした。",role:"action"}],[{text:"Pagi ini",role:"time"},{text:" saya tidak makan apa pun.",role:"action"}]),
-      example([{text:"日曜日",role:"time"},{text:"は",role:"topic"},{text:"何",role:"question"},{text:"も",role:"relation"},{text:"しませんでした。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" saya tidak melakukan apa pun.",role:"action"}]),
-      example([{text:"昨日",role:"time"},{text:"は",role:"topic"},{text:"どこ",role:"question"},{text:"へ",role:"destination"},{text:"も",role:"relation"},{text:"行きませんでした。",role:"action"}],[{text:"Kemarin",role:"time"},{text:" saya tidak pergi ke mana pun.",role:"action"}]),
-      example([{text:"その部屋には",role:"location"},{text:"だれ",role:"question"},{text:"も",role:"relation"},{text:"いません。",role:"action"}],[{text:"Di kamar itu",role:"location"},{text:" tidak ada seorang pun.",role:"action"}]),
-      example([{text:"冷蔵庫",role:"topic"},{text:"に",role:"location"},{text:"は",role:"topic"},{text:"何",role:"question"},{text:"も",role:"relation"},{text:"ありません。",role:"action"}],[{text:"Di dalam kulkas",role:"location"},{text:" tidak ada apa-apa.",role:"action"}]),
+      example(
+        [
+          { text: "今朝", role: "time" },
+          { text: "は", role: "topic" },
+          { text: "何も", role: "quantity" },
+          { text: "食べませんでした。", role: "action" },
+        ],
+        [
+          { text: "Pagi ini", role: "time" },
+          { text: " saya tidak makan", role: "action" },
+          { text: " apa pun.", role: "quantity" },
+        ],
+      ),
+      example(
+        [
+          { text: "日曜日", role: "time" },
+          { text: "は", role: "topic" },
+          { text: "何も", role: "quantity" },
+          { text: "しませんでした。", role: "action" },
+        ],
+        [
+          { text: "Pada hari Minggu", role: "time" },
+          { text: " saya tidak melakukan", role: "action" },
+          { text: " apa pun.", role: "quantity" },
+        ],
+      ),
+      example(
+        [
+          { text: "昨日", role: "time" },
+          { text: "は", role: "topic" },
+          { text: "どこへも", role: "quantity" },
+          { text: "行きませんでした。", role: "action" },
+        ],
+        [
+          { text: "Kemarin", role: "time" },
+          { text: " saya tidak pergi", role: "action" },
+          { text: " ke mana pun.", role: "quantity" },
+        ],
+      ),
+      example(
+        [
+          { text: "その部屋には", role: "location" },
+          { text: "だれも", role: "quantity" },
+          { text: "いません。", role: "action" },
+        ],
+        [
+          { text: "Di kamar itu", role: "location" },
+          { text: " tidak ada", role: "action" },
+          { text: " seorang pun.", role: "quantity" },
+        ],
+      ),
+      example(
+        [
+          { text: "冷蔵庫には", role: "location" },
+          { text: "何も", role: "quantity" },
+          { text: "ありません。", role: "action" },
+        ],
+        [
+          { text: "Di dalam kulkas", role: "location" },
+          { text: " tidak ada", role: "action" },
+          { text: " apa-apa.", role: "quantity" },
+        ],
+      ),
     ],
     explanations: [{
-      role:"question",title:"Oranye — Kata tanya",
-      text:"何, どこ, dan だれ adalah kata tanya untuk apa, di mana, dan siapa.",
-    }, {
-      role:"relation",title:"Magenta — も dalam kalimat negatif",
-      text:"Ketika mengikuti kata tanya dan dipakai bersama predikat negatif, も memberi arti tidak ... apa pun, tidak ke mana pun, atau tidak ada seorang pun.",
+      role:"quantity",title:"Kuning — Cakupan kata tak tentu",
+      text:"何も (apa pun), どこへも (ke mana pun), dan だれも (seorang pun) digabung sebagai satu makna. Saat diikuti predikat negatif, bentuk ini menyatakan bahwa tidak ada sesuatu yang dilakukan atau ditemukan dalam cakupan tersebut.",
     }],
   },
 
@@ -814,9 +1436,52 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "4:2": {
     formulaSegments: [s("[Tempat/layanan]", "topic"), s(" + は", "topic"), s(" + [waktu mulai]", "time"), s(" + から", "time"), s(" + [waktu selesai]", "time"), s(" + まで", "time"), s(" + です。", "predicate")],
     examples: [
-      example([{text:"銀行",role:"topic"},{text:"は",role:"topic"},{text:"九時",role:"time"},{text:"から",role:"time"},{text:"三時",role:"time"},{text:"まで",role:"time"},{text:"です。",role:"predicate"}],[{text:"Bank",role:"topic"},{text:" buka dari pukul sembilan sampai pukul tiga.",role:"time"}]),
-      example([{text:"図書館",role:"topic"},{text:"は",role:"topic"},{text:"五時",role:"time"},{text:"まで",role:"time"},{text:"です。",role:"predicate"}],[{text:"Perpustakaan",role:"topic"},{text:" buka sampai pukul lima.",role:"time"}]),
-      example([{"text":"店","role":"topic"},{"text":"は","role":"topic"},{"text":"十時","role":"time"},{"text":"から","role":"time"},{"text":"八時","role":"time"},{"text":"まで","role":"time"},{"text":"です。","role":"predicate"}], [{"text":"Toko","role":"topic"},{"text":" buka dari pukul sepuluh sampai pukul delapan.","role":"time"}]),
+      example(
+        [
+          { text: "銀行", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "九時", role: "time" },
+          { text: "から", role: "time" },
+          { text: "三時", role: "time" },
+          { text: "まで", role: "time" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Bank", role: "topic" },
+          { text: " buka", role: "predicate" },
+          { text: " dari pukul sembilan sampai pukul tiga.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "図書館", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "五時", role: "time" },
+          { text: "まで", role: "time" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Perpustakaan", role: "topic" },
+          { text: " buka", role: "predicate" },
+          { text: " sampai pukul lima.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "店", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "十時", role: "time" },
+          { text: "から", role: "time" },
+          { text: "八時", role: "time" },
+          { text: "まで", role: "time" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Toko", role: "topic" },
+          { text: " buka", role: "predicate" },
+          { text: " dari pukul sepuluh sampai pukul delapan.", role: "time" },
+        ],
+      ),
     ],
     explanations: [TOPIC_NOTE, {
       role:"time",title:"Biru — Penanda rentang waktu",text:"から menunjukkan titik awal, sedangkan まで menunjukkan batas akhir. Keduanya dapat dipakai bersama atau sendiri-sendiri.",
@@ -825,9 +1490,43 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "4:3": {
     formulaSegments: [s("[Waktu spesifik]", "time"), s(" + に", "time"), s(" + [kata kerja bentuk ます]", "action")],
     examples: [
-      example([{text:"毎朝",role:"time"},{text:"六時",role:"time"},{text:"に",role:"time"},{text:"起きます。",role:"action"}],[{text:"Setiap pagi",role:"time"},{text:" saya bangun pukul enam.",role:"action"}]),
-      example([{text:"十一時",role:"time"},{text:"に",role:"time"},{text:"寝ます。",role:"action"}],[{text:"Saya tidur",role:"action"},{text:" pukul sebelas.",role:"time"}]),
-      example([{"text":"毎晩","role":"time"},{"text":"十時","role":"time"},{"text":"に","role":"time"},{"text":"寝ます。","role":"action"}], [{"text":"Setiap malam","role":"time"},{"text":" saya tidur","role":"action"},{"text":" pukul sepuluh.","role":"time"}]),
+      example(
+        [
+          { text: "毎朝", role: "time" },
+          { text: "六時", role: "time" },
+          { text: "に", role: "time" },
+          { text: "起きます。", role: "action" },
+        ],
+        [
+          { text: "Setiap pagi", role: "time" },
+          { text: " saya bangun", role: "action" },
+          { text: " pukul enam.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "十一時", role: "time" },
+          { text: "に", role: "time" },
+          { text: "寝ます。", role: "action" },
+        ],
+        [
+          { text: "Saya tidur", role: "action" },
+          { text: " pukul sebelas.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "毎晩", role: "time" },
+          { text: "十時", role: "time" },
+          { text: "に", role: "time" },
+          { text: "寝ます。", role: "action" },
+        ],
+        [
+          { text: "Setiap malam", role: "time" },
+          { text: " saya tidur", role: "action" },
+          { text: " pukul sepuluh.", role: "time" },
+        ],
+      ),
     ],
     explanations: [{
       role:"time",title:"Biru — Penanda waktu",text:"Partikel に mengikuti jam atau waktu yang spesifik untuk menunjukkan kapan kegiatan dilakukan.",
@@ -838,9 +1537,53 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "4:4": {
     formulaSegments: [s("[Topik]", "topic"), s(" + "), s("は", "topic"), s(" + "), s("[waktu mulai]", "time"), s(" + から + "), s("[waktu selesai]", "time"), s(" + まで + "), s("[kata kerja]", "action")],
     examples: [
-      example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"九時",role:"time"},{text:"から",role:"time"},{text:"五時",role:"time"},{text:"まで",role:"time"},{text:"働きます。",role:"action"}],[{text:"Saya",role:"topic"},{text:" bekerja dari pukul sembilan sampai pukul lima.",role:"time"}]),
-      example([{text:"毎日",role:"time"},{text:"一時",role:"time"},{text:"から",role:"time"},{text:"二時",role:"time"},{text:"まで",role:"time"},{text:"勉強します。",role:"action"}],[{text:"Setiap hari",role:"time"},{text:" saya belajar dari pukul satu sampai pukul dua.",role:"action"}]),
-      example([{"text":"私たち","role":"topic"},{"text":"は","role":"topic"},{"text":"午前九時","role":"time"},{"text":"から","role":"time"},{"text":"午後六時","role":"time"},{"text":"まで","role":"time"},{"text":"働きます。","role":"action"}], [{"text":"Kami","role":"topic"},{"text":" bekerja","role":"action"},{"text":" dari pukul sembilan pagi sampai pukul enam sore.","role":"time"}]),
+      example(
+        [
+          { text: "私", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "九時", role: "time" },
+          { text: "から", role: "time" },
+          { text: "五時", role: "time" },
+          { text: "まで", role: "time" },
+          { text: "働きます。", role: "action" },
+        ],
+        [
+          { text: "Saya", role: "topic" },
+          { text: " bekerja", role: "action" },
+          { text: " dari pukul sembilan sampai pukul lima.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "毎日", role: "time" },
+          { text: "一時", role: "time" },
+          { text: "から", role: "time" },
+          { text: "二時", role: "time" },
+          { text: "まで", role: "time" },
+          { text: "勉強します。", role: "action" },
+        ],
+        [
+          { text: "Setiap hari", role: "time" },
+          { text: " saya belajar", role: "action" },
+          { text: " dari pukul satu sampai pukul dua.", role: "time" },
+        ],
+      ),
+      example(
+        [
+          { text: "私たち", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "午前九時", role: "time" },
+          { text: "から", role: "time" },
+          { text: "午後六時", role: "time" },
+          { text: "まで", role: "time" },
+          { text: "働きます。", role: "action" },
+        ],
+        [
+          { text: "Kami", role: "topic" },
+          { text: " bekerja", role: "action" },
+          { text: " dari pukul sembilan pagi sampai pukul enam sore.", role: "time" },
+        ],
+      ),
     ],
     explanations: [TOPIC_NOTE, {
       role:"time",title:"Biru — Waktu mulai dan selesai",text:"から menandai awal kegiatan dan まで menandai akhir kegiatan.",
@@ -927,9 +1670,43 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "7:5": {
     formulaSegments: [s("もう", "time"), s(" + [kata kerja bentuk ました]", "action"), s(" + か。", "question"), s("  ／  まだです。", "question")],
     examples: [
-      example([{text:"もう",role:"time"},{text:"昼ごはん",role:"object"},{text:"を",role:"object"},{text:"食べました",role:"action"},{text:"か。",role:"question"}],[{text:"Apakah kamu sudah",role:"question"},{text:" makan siang?",role:"action"}]),
-      example([{text:"はい、",role:"question"},{text:"もう",role:"time"},{text:"食べました。",role:"action"}],[{text:"Ya, saya sudah makan.",role:"action"}]),
-      example([{text:"いいえ、",role:"question"},{text:"まだです。",role:"question"}],[{text:"Tidak, belum.",role:"question"}]),
+      example(
+        [
+          { text: "もう", role: "time" },
+          { text: "昼ごはん", role: "object" },
+          { text: "を", role: "object" },
+          { text: "食べました", role: "action" },
+          { text: "か。", role: "question" },
+        ],
+        [
+          { text: "Apakah kamu", role: "question" },
+          { text: " sudah", role: "time" },
+          { text: " makan", role: "action" },
+          { text: " siang?", role: "object" },
+        ],
+      ),
+      example(
+        [
+          { text: "はい、", role: "question" },
+          { text: "もう", role: "time" },
+          { text: "食べました。", role: "action" },
+        ],
+        [
+          { text: "Ya,", role: "question" },
+          { text: " saya", role: "topic" },
+          { text: " sudah", role: "time" },
+          { text: " makan.", role: "action" },
+        ],
+      ),
+      example(
+        [
+          { text: "いいえ、", role: "question" },
+          { text: "まだです。", role: "question" },
+        ],
+        [
+          { text: "Tidak, belum.", role: "question" },
+        ],
+      ),
     ],
     explanations: [{
       role:"time",title:"Biru — Penanda sudah atau belum",
@@ -963,9 +1740,42 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "8:2": {
     formulaSegments: [s("[い-adjektiva]", "modifier"), s(" + [N]", "topic"), s("  ／  "), s("[な-adjektiva]", "modifier"), s(" + な + [N]", "topic")],
     examples: [
-      example([{text:"新しい",role:"modifier"},{text:"車",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Mobil",role:"topic"},{text:" baru.",role:"modifier"}]),
-      example([{text:"静かな",role:"modifier"},{text:"町",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Kota",role:"topic"},{text:" yang tenang.",role:"modifier"}]),
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"有名な",role:"modifier"},{text:"店",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Ini adalah",role:"topic"},{text:"toko",role:"topic",split:true},{text:" yang terkenal.",role:"modifier"}]),
+      example(
+        [
+          { text: "新しい", role: "modifier" },
+          { text: "車", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Mobil", role: "predicate" },
+          { text: " baru.", role: "modifier" },
+        ],
+      ),
+      example(
+        [
+          { text: "静かな", role: "modifier" },
+          { text: "町", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Kota", role: "predicate" },
+          { text: " yang tenang.", role: "modifier" },
+        ],
+      ),
+      example(
+        [
+          { text: "これ", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "有名な", role: "modifier" },
+          { text: "店", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Ini", role: "topic" },
+          { text: " toko", role: "predicate" },
+          { text: " yang terkenal.", role: "modifier" },
+        ],
+      ),
     ],
     explanations: [{
       role:"modifier",title:"Jingga bata — Kata sifat yang menerangkan benda",
@@ -975,10 +1785,62 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "8:3": {
     formulaSegments: [s("とても／あまり", "modifier"), s(" + [adjektiva]", "predicate")],
     examples: [
-      example([{text:"日本",role:"topic"},{text:"は",role:"topic"},{text:"とても",role:"modifier"},{text:"便利",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Jepang",role:"topic"},{text:" sangat",role:"modifier"},{text:" nyaman.",role:"predicate"}]),
-      example([{text:"この部屋",role:"topic"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"広くない",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Kamar ini",role:"topic"},{text:" tidak terlalu",role:"modifier"},{text:" luas.",role:"predicate"}]),
-      example([{text:"大阪",role:"topic"},{text:"は",role:"topic"},{text:"とても",role:"modifier"},{text:"にぎやか",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Osaka",role:"topic"},{text:" sangat",role:"modifier"},{text:" ramai.",role:"predicate"}]),
-      example([{text:"この映画",role:"topic"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"おもしろくない",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Film ini",role:"topic"},{text:" tidak terlalu",role:"modifier"},{text:" menarik.",role:"predicate"}]),
+      example(
+        [
+          { text: "日本", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "とても", role: "modifier" },
+          { text: "便利", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Jepang", role: "topic" },
+          { text: " sangat", role: "modifier" },
+          { text: " praktis/nyaman.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "この部屋", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "あまり", role: "modifier" },
+          { text: "広くない", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Kamar ini", role: "topic" },
+          { text: " tidak terlalu", role: "modifier" },
+          { text: " luas.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "大阪", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "とても", role: "modifier" },
+          { text: "にぎやか", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Osaka", role: "topic" },
+          { text: " sangat", role: "modifier" },
+          { text: " ramai.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "この映画", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "あまり", role: "modifier" },
+          { text: "おもしろくない", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Film ini", role: "topic" },
+          { text: " tidak terlalu", role: "modifier" },
+          { text: " menarik.", role: "predicate" },
+        ],
+      ),
     ],
     explanations: [{
       role:"modifier",title:"Jingga bata — Kata keterangan tingkat",
@@ -988,9 +1850,66 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "8:4": {
     formulaSegments: [s("[Benda/tempat/pengalaman]", "topic"), s(" + は", "topic"), s(" + どう", "question"), s(" + ですか。", "question")],
     examples: [
-      example([{text:"日本の生活",role:"topic"},{text:"は",role:"topic"},{text:"どう",role:"question"},{text:"ですか。",role:"question"}],[{text:"Bagaimana",role:"question"},{text:" kehidupan di Jepang?",role:"topic"}]),
-      example([{text:"この町",role:"topic"},{text:"は",role:"topic"},{text:"どう",role:"question"},{text:"ですか。",role:"question"}],[{text:"Bagaimana",role:"question"},{text:" kota ini?",role:"topic"}]),
-      example([{text:"新しい仕事",role:"topic"},{text:"は",role:"topic"},{text:"どう",role:"question"},{text:"ですか。",role:"question"}],[{text:"Bagaimana",role:"question"},{text:" pekerjaan baru Anda?",role:"topic"}]),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "日本の生活", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どう", role: "question" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "とても", role: "modifier" },
+          { text: "楽しいです。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Bagaimana", role: "question" },
+          { text: " kehidupan di Jepang?", role: "topic" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Sangat", role: "modifier" },
+          { text: " menyenangkan.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "この町", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どう", role: "question" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "静かで、便利です。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Bagaimana", role: "question" },
+          { text: " kota ini?", role: "topic" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Tenang dan nyaman.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "新しい仕事", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どう", role: "question" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "忙しい", role: "predicate" },
+          { text: "ですが、", role: "relation" },
+          { text: "おもしろいです。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Bagaimana", role: "question" },
+          { text: " pekerjaan baru Anda?", role: "topic" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Sibuk,", role: "predicate" },
+          { text: " tetapi", role: "relation" },
+          { text: " menarik.", role: "predicate" },
+        ],
+      ),
     ],
     explanations: [TOPIC_NOTE, {
       role:"question",title:"Oranye — Menanyakan kesan atau pendapat",
@@ -1000,9 +1919,69 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "8:5": {
     formulaSegments: [s("[Topik]", "topic"), s(" + は", "topic"), s(" + "), s("どんな [kategori benda]", "question"), s(" + "), s("ですか。", "qmark")],
     examples: [
-      example([{text:"奈良",role:"topic"},{text:"は",role:"topic"},{text:"どんな町",role:"question"},{text:"ですか。",role:"question"}],[{text:"Nara adalah",role:"topic"},{text:" kota seperti apa?",role:"question"}]),
-      example([{text:"ミラーさん",role:"topic"},{text:"は",role:"topic"},{text:"どんな人",role:"question"},{text:"ですか。",role:"question"}],[{text:"Miller",role:"topic"},{text:" orang yang seperti apa?",role:"question"}]),
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"どんな映画",role:"question"},{text:"ですか。",role:"question"}],[{text:"Ini",role:"topic"},{text:" film seperti apa?",role:"question"}]),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "奈良", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どんな町", role: "question" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "古い", role: "modifier" },
+          { text: "町です。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Nara", role: "topic" },
+          { text: " adalah kota seperti apa?", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Nara", role: "topic" },
+          { text: " adalah kota", role: "predicate" },
+          { text: " tua.", role: "modifier" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "ミラーさん", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どんな人", role: "question" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "親切な", role: "modifier" },
+          { text: "人です。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Miller", role: "topic" },
+          { text: " orang yang seperti apa?", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Dia", role: "topic" },
+          { text: " orang", role: "predicate" },
+          { text: " yang baik hati.", role: "modifier" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "これ", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どんな映画", role: "question" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "とてもおもしろい", role: "modifier" },
+          { text: "映画です。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Ini", role: "topic" },
+          { text: " film seperti apa?", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Ini", role: "topic" },
+          { text: " film", role: "predicate" },
+          { text: " yang sangat menarik.", role: "modifier" },
+        ],
+      ),
     ],
     explanations: [TOPIC_NOTE, {
       role:"question",title:"Oranye — Menanyakan jenis atau karakteristik",
@@ -1024,9 +2003,61 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "8:7": {
     formulaSegments: [s("[Kalimat pertama]。", "predicate"), s(" + そして、", "relation"), s(" + [informasi tambahan]", "predicate")],
     examples: [
-      example([{text:"ミラーさん",role:"topic"},{text:"は",role:"topic"},{text:"ハンサム",role:"predicate"},{text:"です。そして、",role:"relation"},{text:"親切",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Miller tampan. ",role:"predicate"},{text:"Selain itu,",role:"relation"},{text:" dia baik hati.",role:"predicate"}]),
-      example([{text:"奈良",role:"topic"},{text:"は",role:"topic"},{text:"古い町",role:"predicate"},{text:"です。そして、",role:"relation"},{text:"静かな町",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Nara adalah",role:"topic"},{text:" kota tua. ",role:"predicate"},{text:"Selain itu,",role:"relation"},{text:" kota ini tenang.",role:"predicate"}]),
-      example([{text:"この料理",role:"topic"},{text:"は",role:"topic"},{text:"安い",role:"predicate"},{text:"です。そして、",role:"relation"},{text:"おいしい",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Masakan ini murah. ",role:"predicate"},{text:"Selain itu,",role:"relation"},{text:" rasanya enak.",role:"predicate"}]),
+      example(
+        [
+          { text: "ミラーさん", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "ハンサム", role: "predicate" },
+          { text: "です。", role: "predicate" },
+          { text: "そして、", role: "relation" },
+          { text: "親切", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Miller", role: "topic" },
+          { text: " tampan.", role: "predicate" },
+          { text: " Selain itu,", role: "relation" },
+          { text: " dia", role: "topic" },
+          { text: " baik hati.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "奈良", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "古い", role: "modifier" },
+          { text: "町です。", role: "predicate" },
+          { text: "そして、", role: "relation" },
+          { text: "静かな", role: "modifier" },
+          { text: "町です。", role: "predicate" },
+        ],
+        [
+          { text: "Nara", role: "topic" },
+          { text: " adalah kota", role: "predicate" },
+          { text: " tua.", role: "modifier" },
+          { text: " Selain itu,", role: "relation" },
+          { text: " kota ini", role: "topic" },
+          { text: " tenang.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "この料理", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "安い", role: "predicate" },
+          { text: "です。", role: "predicate" },
+          { text: "そして、", role: "relation" },
+          { text: "おいしい", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Masakan ini", role: "topic" },
+          { text: " murah.", role: "predicate" },
+          { text: " Selain itu,", role: "relation" },
+          { text: " rasanya", role: "topic" },
+          { text: " enak.", role: "predicate" },
+        ],
+      ),
     ],
     explanations: [{
       role:"relation",title:"Magenta — Penghubung informasi tambahan",
@@ -1036,9 +2067,66 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "8:8": {
     formulaSegments: [s("[Pemilik + の + benda + は]", "topic"), s(" + どれ", "question"), s(" + ですか。", "question")],
     examples: [
-      example([{text:"ミラーさんの傘は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Payung Miller",role:"topic"},{text:" yang mana?",role:"question"}]),
-      example([{text:"あなたの辞書は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kamus Anda",role:"topic"},{text:" yang mana?",role:"question"}]),
-      example([{text:"どの鞄が田中さんのですか。",role:"question"}],[{text:"Tas yang mana milik Tanaka?",role:"question"}]),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "ミラーさんの傘", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どれ", role: "question" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "あの青い", role: "modifier" },
+          { text: "傘です。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Payung Miller", role: "topic" },
+          { text: " yang mana?", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Payung", role: "predicate" },
+          { text: " biru yang di sana.", role: "modifier" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "あなたの辞書", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "どれ", role: "question" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "これです。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Kamus Anda", role: "topic" },
+          { text: " yang mana?", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Yang ini.", role: "predicate" },
+        ],
+      ),
+      example(
+        [
+          { text: "A: ", role: "-" },
+          { text: "どの", role: "question" },
+          { text: "鞄", role: "subject" },
+          { text: "が", role: "subject" },
+          { text: "田中さんの", role: "relation" },
+          { text: "ですか。", role: "question" },
+          { text: "<br />B: ", role: "-" },
+          { text: "黒い", role: "modifier" },
+          { text: "鞄です。", role: "predicate" },
+        ],
+        [
+          { text: "A: ", role: "-" },
+          { text: "Tas", role: "subject" },
+          { text: " yang mana", role: "question" },
+          { text: " milik Tanaka?", role: "relation" },
+          { text: "<br />B: ", role: "-" },
+          { text: "Tas", role: "predicate" },
+          { text: " yang hitam.", role: "modifier" },
+        ],
+      ),
     ],
     explanations: [{
       role:"question",title:"Oranye — Kata tanya pilihan",
@@ -1138,9 +2226,43 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "10:2": {
     formulaSegments: [s("[Benda acuan + の + posisi + に]", "location"), s(" + [benda/orang] + が", "subject"), s(" + あります／います。", "action")],
     examples: [
-      example([{text:"駅の前に",role:"location"},{text:"銀行が",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di depan stasiun",role:"location"},{text:" ada ",role:"action"},{text:"bank.",role:"subject"}]),
-      example([{text:"机の下に",role:"location"},{text:"猫が",role:"subject"},{text:"います。",role:"action"}],[{text:"Di bawah meja",role:"location"},{text:" ada ",role:"action"},{text:"kucing.",role:"subject"}]),
-      example([{text:"郵便局",role:"topic"},{text:"は",role:"topic"},{text:"銀行と病院の間に",role:"location"},{text:"あります。",role:"action"}],[{text:"Kantor pos",role:"topic"},{text:" berada ",role:"action"},{text:"di antara bank dan rumah sakit.",role:"location"}]),
+      example(
+        [
+          { text: "駅の前に", role: "location" },
+          { text: "銀行が", role: "subject" },
+          { text: "あります。", role: "action" },
+        ],
+        [
+          { text: "Di depan stasiun", role: "location" },
+          { text: " ada", role: "action" },
+          { text: " bank.", role: "subject" },
+        ],
+      ),
+      example(
+        [
+          { text: "机の下に", role: "location" },
+          { text: "猫が", role: "subject" },
+          { text: "います。", role: "action" },
+        ],
+        [
+          { text: "Di bawah meja", role: "location" },
+          { text: " ada", role: "action" },
+          { text: " kucing.", role: "subject" },
+        ],
+      ),
+      example(
+        [
+          { text: "郵便局", role: "topic" },
+          { text: "は", role: "topic" },
+          { text: "銀行と病院の間に", role: "location" },
+          { text: "あります。", role: "action" },
+        ],
+        [
+          { text: "Kantor pos", role: "topic" },
+          { text: " ada", role: "action" },
+          { text: " di antara bank dan rumah sakit.", role: "location" },
+        ],
+      ),
     ],
     explanations: [{
       role:"location",title:"Lokasi — Frasa posisi",
@@ -1174,9 +2296,42 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "10:5": {
     formulaSegments: [s("[Contoh benda 1 + や + contoh benda 2 + など + が]", "subject"), s(" + あります／います。", "action")],
     examples: [
-      example([{text:"部屋",role:"location"},{text:"に",role:"location"},{text:"机やベッドなどが",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di kamar",role:"location"},{text:" ada ",role:"action"},{text:"meja, tempat tidur, dan sebagainya.",role:"subject"}]),
-      example([{text:"公園",role:"location"},{text:"に",role:"location"},{text:"木や花などが",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di taman",role:"location"},{text:" ada ",role:"action"},{text:"pohon, bunga, dan sebagainya.",role:"subject"}]),
-      example([{"text":"教室","role":"location"},{"text":"に","role":"location"},{"text":"机や椅子などが","role":"subject"},{"text":"あります。","role":"action"}], [{"text":"Di kelas","role":"location"},{"text":" ada ","role":"action"},{"text":" meja, kursi, dan sebagainya.","role":"subject"}]),
+      example(
+        [
+          { text: "部屋に", role: "location" },
+          { text: "机やベッドなどが", role: "subject" },
+          { text: "あります。", role: "action" },
+        ],
+        [
+          { text: "Di kamar", role: "location" },
+          { text: " ada", role: "action" },
+          { text: " meja, tempat tidur, dan sebagainya.", role: "subject" },
+        ],
+      ),
+      example(
+        [
+          { text: "公園に", role: "location" },
+          { text: "木や花などが", role: "subject" },
+          { text: "あります。", role: "action" },
+        ],
+        [
+          { text: "Di taman", role: "location" },
+          { text: " ada", role: "action" },
+          { text: " pohon, bunga, dan sebagainya.", role: "subject" },
+        ],
+      ),
+      example(
+        [
+          { text: "教室には", role: "location" },
+          { text: "机や椅子などが", role: "subject" },
+          { text: "あります。", role: "action" },
+        ],
+        [
+          { text: "Di kelas", role: "location" },
+          { text: " ada", role: "action" },
+          { text: " meja, kursi, dan sebagainya.", role: "subject" },
+        ],
+      ),
     ],
     explanations: [{
       role:"subject",title:"Subjek — Daftar benda",
@@ -1235,11 +2390,11 @@ export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
       example(
         [
           {text:"来月",role:"time"},
-          {text:"、学校のイベント",role:"relation"},
-          {text:"に",role:"relation"},
+          {text:"、学校のイベント",role:"object"},
+          {text:"に",role:"object"},
           {text:"参加することになりました。",role:"action"},
           {text:"<br />"},
-          {text:"雨のため、",role:"relation"},
+          {text:"雨のため、",role:"reason"},
           {text:"試合",role:"topic"},
           {text:"は",role:"topic"},
           {text:"行わないことになりました。",role:"action"},
@@ -1258,7 +2413,7 @@ export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
       {role:"time",title:"Biru — Keterangan waktu",
         text:"来月 (らいげつ = bulan depan) menunjukkan kapan rencana itu akan dilakukan."},
       TOPIC_NOTE,
-      {role:"relation",title:"Magenta — Keterangan alasan atau hubungan",
+      {role:"reason",title:"Krem — Penanda alasan",
         text:"雨のため berarti karena hujan. Bagian ini menjelaskan alasan di balik keputusan."},
       {role:"action",title:"Hijau — Keputusan atau rencana",
         text:"V-ることになりました menyampaikan bahwa sesuatu sudah diputuskan akan dilakukan. V-ないことになりました menyatakan keputusan untuk tidak melakukannya."},
@@ -1277,16 +2432,19 @@ export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
           {text:"見に来て",role:"action"},
           {text:"くれませんか？",role:"question"},
           {text:"<br />"},
-          {text:"イベントの時間",role:"relation"},
+          {text:"イベントの時間",role:"object"},
           {text:"を",role:"object"},
           {text:"教えて",role:"action"},
           {text:"くれませんか？",role:"question"},
         ],
         [
           {text:"Kalau berkenan,",role:"modifier"},
-          {text:" maukah kamu datang menonton bersama saya?",role:"question"},
+          {text:" maukah kamu",role:"question"},
+          {text:" datang menonton",role:"action"},
+          {text:" bersama saya?",role:"relation"},
           {text:"<br />"},
-          {text:"Bisakah kamu memberi tahu saya",role:"action"},
+          {text:"Bisakah kamu",role:"question"},
+          {text:" memberi tahu saya",role:"action"},
           {text:" waktu acaranya?",role:"object"},
         ],
       ),
