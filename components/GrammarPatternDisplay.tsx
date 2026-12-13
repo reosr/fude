@@ -282,12 +282,6 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
 
 const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
-// です／ます hanya membuat kalimat sopan, jadi menempel ke kata sebelumnya.
-const POLITE_TAIL = /^(ます|ました)[。．.]?$/;
-// です／でした berdiri sendiri sebagai blok “penutup sopan”; ですか／でしたか menjadi satu blok tanda tanya.
-const DESUKA = /^(.*?)(でしたか|ですか)([。．.]?)$/;
-const POLITE_COPULA = /^(.*?)(でした|です)([。．.]?)$/;
-
 // Tanda baca adalah bagian dari segmen sebelumnya, bukan blok warna tersendiri.
 const PUNCTUATION_ONLY_CHARS = new Set([
   ...Array.from("、。，．！？!?.,;；:：…‥」』）〉》〕］｝〗〙〛’”'%)"),
