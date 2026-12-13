@@ -97,8 +97,8 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   quantity: "#C7F36B",
   relation: "#F0ABFC",
   question: "#FDBA74",
-  // Penanda tanya: か di ujung kalimat Jepang dan tanda tanya di terjemahan (satu warna, blok penuh).
-  qmark: "#FF4D8D",
+  // Satu warna untuk semua penanda pertanyaan: kata tanya, か, ですか, dan tanda tanya.
+  qmark: "#FDBA74",
   // Penutup sopan です／でした: netral, sengaja tidak mencolok agar tidak dikira kata penting.
   polite: "#A8B5C4",
   modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
