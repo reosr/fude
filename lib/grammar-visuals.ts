@@ -115,6 +115,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: " bukan dokter.", role: "predicate" },
         ],
       ),
+      example([{"text":"サントスさん","role":"topic"},{"text":"は","role":"topic"},{"text":"医者","role":"predicate"},{"text":"じゃありません。","role":"predicate"}], [{"text":"Santos","role":"topic"},{"text":" bukan dokter.","role":"predicate"}]),
     ],
     explanations: [
       TOPIC_NOTE,
@@ -224,6 +225,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: " adalah dosen di universitas.", role: "relation" },
         ],
       ),
+      example([{"text":"私","role":"topic"},{"text":"は","role":"topic"},{"text":"東京大学","role":"relation"},{"text":"の","role":"relation"},{"text":"学生","role":"relation"},{"text":"です。","role":"predicate"}], [{"text":"Saya","role":"topic"},{"text":" mahasiswa Universitas Tokyo.","role":"relation"}]),
     ],
     explanations: [
       TOPIC_NOTE,
@@ -280,6 +282,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: " juga orang Indonesia.", role: "predicate" },
         ],
       ),
+      example([{"text":"山田さん","role":"topic"},{"text":"は","role":"topic"},{"text":"先生","role":"predicate"},{"text":"です。","role":"predicate"},{"text":" 木村さん","role":"topic"},{"text":"も","role":"topic"},{"text":"先生","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Yamada","role":"topic"},{"text":" adalah guru. ","role":"predicate"},{"text":"Kimura","role":"topic"},{"text":" juga guru.","role":"predicate"}]),
     ],
     explanations: [
       TOPIC_NOTE,
@@ -379,6 +382,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"本",role:"predicate"},{text:"ですか",role:"question"},{text:"、雑誌",role:"predicate"},{text:"ですか。",role:"question"}],[{text:"Ini",role:"topic"},{text:" buku atau majalah?",role:"predicate"}]),
       example([{text:"本",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Buku.",role:"predicate"}]),
+      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"本","role":"predicate"},{"text":"ですか","role":"question"},{"text":"、新聞","role":"predicate"},{"text":"ですか。","role":"question"}], [{"text":"Ini","role":"topic"},{"text":" buku atau koran?","role":"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"question", title:"Jingga — Penanda pertanyaan",
@@ -393,6 +397,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"日本語",role:"relation"},{text:"の",role:"relation"},{text:"本",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" buku bahasa Jepang.",role:"predicate"}]),
       example([{text:"あれ",role:"topic"},{text:"は",role:"topic"},{text:"自動車",role:"relation"},{text:"の",role:"relation"},{text:"雑誌",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Itu",role:"topic"},{text:" majalah tentang mobil.",role:"predicate"}]),
+      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"料理","role":"relation"},{"text":"の","role":"relation"},{"text":"本","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Ini","role":"topic"},{"text":" buku tentang masakan.","role":"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"relation", title:"Merah muda — Hubungan kata benda",
@@ -407,6 +412,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"私",role:"relation"},{text:"の",role:"relation"},{text:"辞書",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" kamus saya.",role:"predicate"}]),
       example([{text:"それ",role:"topic"},{text:"は",role:"topic"},{text:"誰",role:"question"},{text:"の",role:"relation"},{text:"傘",role:"predicate"},{text:"ですか。",role:"question"}],[{text:"Itu",role:"topic"},{text:" payung milik siapa?",role:"question"}]),
+      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"母","role":"relation"},{"text":"の","role":"relation"},{"text":"時計","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Ini","role":"topic"},{"text":" jam","role":"predicate"},{"text":" milik ibu saya.","role":"relation"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"relation", title:"Merah muda — Penanda kepemilikan",
@@ -421,6 +427,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"この本",role:"topic"},{text:"は",role:"topic"},{text:"私",role:"relation"},{text:"の",role:"relation"},{text:"です。",role:"predicate"}],[{text:"Buku ini",role:"topic"},{text:" milik saya.",role:"predicate"}]),
       example([{text:"その時計",role:"topic"},{text:"は",role:"topic"},{text:"田中さん",role:"relation"},{text:"の",role:"relation"},{text:"です。",role:"predicate"}],[{text:"Jam itu",role:"topic"},{text:" milik Tanaka.",role:"predicate"}]),
+      example([{"text":"その傘","role":"topic"},{"text":"は","role":"topic"},{"text":"ミラーさん","role":"relation"},{"text":"の","role":"relation"},{"text":"です。","role":"predicate"}], [{"text":"Payung itu","role":"topic"},{"text":" milik Miller.","role":"relation"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"relation", title:"Merah muda — Penanda kepemilikan",
@@ -456,6 +463,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"トイレ",role:"topic"},{text:"は",role:"topic"},{text:"あそこ",role:"location"},{text:"です。",role:"predicate"}],[{text:"Toilet",role:"topic"},{text:" ada di sana.",role:"location"}]),
       example([{text:"銀行",role:"topic"},{text:"は",role:"topic"},{text:"どこ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Di mana",role:"question"},{text:" bank?",role:"topic"}]),
+      example([{"text":"郵便局","role":"topic"},{"text":"は","role":"topic"},{"text":"あそこ","role":"location"},{"text":"です。","role":"predicate"}], [{"text":"Kantor pos","role":"topic"},{"text":" ada di sana.","role":"location"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"location", title:"Toska — Penunjuk lokasi",
@@ -467,6 +475,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"電話",role:"topic"},{text:"は",role:"topic"},{text:"二階",role:"location"},{text:"です。",role:"predicate"}],[{text:"Telepon",role:"topic"},{text:" ada di lantai dua.",role:"location"}]),
       example([{text:"事務所",role:"topic"},{text:"は",role:"topic"},{text:"あそこ",role:"location"},{text:"です。",role:"predicate"}],[{text:"Kantor",role:"topic"},{text:" ada di sana.",role:"location"}]),
+      example([{"text":"エレベーター","role":"topic"},{"text":"は","role":"topic"},{"text":"三階","role":"location"},{"text":"です。","role":"predicate"}], [{"text":"Lift","role":"topic"},{"text":" ada di lantai tiga.","role":"location"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"location", title:"Toska — Keterangan lokasi",
@@ -478,6 +487,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"受付",role:"topic"},{text:"は",role:"topic"},{text:"こちら",role:"location"},{text:"です。",role:"predicate"}],[{text:"Resepsionis",role:"topic"},{text:" ada di sebelah sini.",role:"location"}]),
       example([{text:"お手洗い",role:"topic"},{text:"は",role:"topic"},{text:"あちら",role:"location"},{text:"です。",role:"predicate"}],[{text:"Toilet",role:"topic"},{text:" ada di sebelah sana.",role:"location"}]),
+      example([{"text":"出口","role":"topic"},{"text":"は","role":"topic"},{"text":"こちら","role":"location"},{"text":"です。","role":"predicate"}], [{"text":"Pintu keluar","role":"topic"},{"text":" ada di sebelah sini.","role":"location"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"location", title:"Toska — Penunjuk tempat yang sopan",
@@ -489,6 +499,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"どこの",role:"question"},{text:"時計",role:"predicate"},{text:"ですか。",role:"question"}],[{text:"Jam ini",role:"topic"},{text:" berasal dari negara mana?",role:"question"}]),
       example([{text:"日本",role:"relation"},{text:"の",role:"relation"},{text:"時計",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Jam",role:"predicate"},{text:" buatan Jepang.",role:"relation"}]),
+      example([{"text":"この車","role":"topic"},{"text":"は","role":"topic"},{"text":"どこの","role":"question"},{"text":"車","role":"predicate"},{"text":"ですか。","role":"question"}], [{"text":"Mobil ini","role":"topic"},{"text":" buatan negara mana?","role":"question"}]),
     ],
     explanations: [{
       role:"question", title:"Jingga — Kata tanya",
@@ -503,6 +514,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"日本",role:"relation"},{text:"の",role:"relation"},{text:"車",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" mobil Jepang.",role:"predicate"}]),
       example([{text:"あれ",role:"topic"},{text:"は",role:"topic"},{text:"韓国",role:"relation"},{text:"の",role:"relation"},{text:"カメラ",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Itu",role:"topic"},{text:" kamera Korea.",role:"predicate"}]),
+      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"イタリア","role":"relation"},{"text":"の","role":"relation"},{"text":"靴","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Ini","role":"topic"},{"text":" sepatu","role":"predicate"},{"text":" dari Italia.","role":"relation"}]),
     ],
     explanations: [{
       role:"relation", title:"Merah muda — Penanda asal",
@@ -556,6 +568,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi ke Tokyo",role:"destination"},{text:" bersama teman.",role:"relation"}]),
       example([{text:"一人",role:"method"},{text:"で",role:"method"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ました。",role:"action"}],[{text:"Saya datang ke Jepang",role:"destination"},{text:" sendirian.",role:"method"}]),
+      example([{"text":"家族","role":"relation"},{"text":"と","role":"relation"},{"text":"大阪","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きます。","role":"action"}], [{"text":"Saya pergi","role":"action"},{"text":" ke Osaka","role":"destination"},{"text":" bersama keluarga.","role":"relation"}]),
     ],
     explanations: [{
       role:"relation", title:"Merah muda — Penanda teman perjalanan",
@@ -567,6 +580,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"日曜日",role:"time"},{text:"に",role:"time"},{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"大阪",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" saya pergi ke Osaka bersama teman.",role:"destination"}]),
       example([{text:"七月十五日",role:"time"},{text:"に",role:"time"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ます。",role:"action"}],[{text:"Saya datang ke Jepang",role:"destination"},{text:" pada tanggal 15 Juli.",role:"time"}]),
+      example([{"text":"三月十日","role":"time"},{"text":"に","role":"time"},{"text":"京都","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きます。","role":"action"}], [{"text":"Saya pergi","role":"action"},{"text":" ke Kyoto","role":"destination"},{"text":" pada tanggal 10 Maret.","role":"time"}]),
     ],
     explanations: [{
       role:"time", title:"Kuning — Penanda waktu",
@@ -607,6 +621,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"図書館",role:"location"},{text:"で",role:"location"},{text:"勉強します。",role:"action"}],[{text:"Saya belajar",role:"action"},{text:" di perpustakaan.",role:"location"}]),
       example([{text:"食堂",role:"location"},{text:"で",role:"location"},{text:"昼ごはん",role:"object"},{text:"を",role:"object"},{text:"食べます。",role:"action"}],[{text:"Saya makan siang",role:"action"},{text:" di kantin.",role:"location"}]),
+      example([{"text":"公園","role":"location"},{"text":"で","role":"location"},{"text":"友達","role":"relation"},{"text":"と","role":"relation"},{"text":"サッカー","role":"object"},{"text":"を","role":"object"},{"text":"します。","role":"action"}], [{"text":"Saya bermain","role":"action"},{"text":" sepak bola","role":"object"},{"text":" bersama teman","role":"relation"},{"text":" di taman.","role":"location"}]),
     ],
     explanations: [{
       role:"location", title:"Toska — Penanda tempat aktivitas",
@@ -618,6 +633,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"いっしょに",role:"relation"},{text:"映画",role:"object"},{text:"を",role:"object"},{text:"見ません",role:"action"},{text:"か。",role:"question"}],[{text:"Maukah kamu menonton film",role:"action"},{text:" bersama?",role:"relation"}]),
       example([{text:"土曜日",role:"time"},{text:"に",role:"time"},{text:"テニス",role:"object"},{text:"を",role:"object"},{text:"しません",role:"action"},{text:"か。",role:"question"}],[{text:"Maukah kamu bermain tenis",role:"action"},{text:" pada hari Sabtu?",role:"time"}]),
+      example([{"text":"いっしょに","role":"relation"},{"text":"公園","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きません","role":"action"},{"text":"か。","role":"question"}], [{"text":"Maukah kamu pergi","role":"action"},{"text":" ke taman","role":"destination"},{"text":" bersama?","role":"relation"}]),
     ],
     explanations: [{
       role:"question", title:"Jingga — Ajakan dalam bentuk pertanyaan",
@@ -770,6 +786,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"少し",role:"modifier"},{text:"休みましょう。",role:"action"}],[{text:"Ayo",role:"action"},{text:" istirahat sebentar.",role:"modifier"}]),
       example([{text:"いっしょに",role:"relation"},{text:"昼ごはん",role:"object"},{text:"を",role:"object"},{text:"食べましょう。",role:"action"}],[{text:"Ayo makan siang",role:"action"},{text:" bersama.",role:"relation"}]),
+      example([{"text":"ここ","role":"location"},{"text":"で","role":"location"},{"text":"少し","role":"modifier"},{"text":"休みましょう。","role":"action"}], [{"text":"Ayo istirahat","role":"action"},{"text":" sebentar","role":"modifier"},{"text":" di sini.","role":"location"}]),
     ],
     explanations: [{
       role:"action", title:"Hijau — Ajakan melakukan kegiatan bersama",
@@ -793,6 +810,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"今日",role:"topic"},{text:"は",role:"topic"},{text:"月曜日",role:"time"},{text:"です。",role:"predicate"}],[{text:"Hari ini",role:"topic"},{text:" hari Senin.",role:"time"}]),
       example([{text:"あした",role:"topic"},{text:"は",role:"topic"},{text:"何曜日",role:"question"},{text:"ですか。",role:"question"}],[{text:"Besok",role:"topic"},{text:" hari apa?",role:"question"}]),
+      example([{"text":"会議","role":"topic"},{"text":"は","role":"topic"},{"text":"水曜日","role":"time"},{"text":"です。","role":"predicate"}], [{"text":"Rapatnya","role":"topic"},{"text":" hari Rabu.","role":"time"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"time",title:"Kuning — Keterangan hari",text:"Nama hari menunjukkan kapan suatu kegiatan atau acara berlangsung.",
@@ -803,6 +821,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"銀行",role:"topic"},{text:"は",role:"topic"},{text:"九時",role:"time"},{text:"から",role:"time"},{text:"三時",role:"time"},{text:"まで",role:"time"},{text:"です。",role:"predicate"}],[{text:"Bank",role:"topic"},{text:" buka dari pukul sembilan sampai pukul tiga.",role:"time"}]),
       example([{text:"図書館",role:"topic"},{text:"は",role:"topic"},{text:"五時",role:"time"},{text:"まで",role:"time"},{text:"です。",role:"predicate"}],[{text:"Perpustakaan",role:"topic"},{text:" buka sampai pukul lima.",role:"time"}]),
+      example([{"text":"店","role":"topic"},{"text":"は","role":"topic"},{"text":"十時","role":"time"},{"text":"から","role":"time"},{"text":"八時","role":"time"},{"text":"まで","role":"time"},{"text":"です。","role":"predicate"}], [{"text":"Toko","role":"topic"},{"text":" buka dari pukul sepuluh sampai pukul delapan.","role":"time"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"time",title:"Kuning — Penanda rentang waktu",text:"から menunjukkan titik awal, sedangkan まで menunjukkan batas akhir. Keduanya dapat dipakai bersama atau sendiri-sendiri.",
@@ -813,6 +832,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"毎朝",role:"time"},{text:"六時",role:"time"},{text:"に",role:"time"},{text:"起きます。",role:"action"}],[{text:"Setiap pagi",role:"time"},{text:" saya bangun pukul enam.",role:"action"}]),
       example([{text:"十一時",role:"time"},{text:"に",role:"time"},{text:"寝ます。",role:"action"}],[{text:"Saya tidur",role:"action"},{text:" pukul sebelas.",role:"time"}]),
+      example([{"text":"毎晩","role":"time"},{"text":"十時","role":"time"},{"text":"に","role":"time"},{"text":"寝ます。","role":"action"}], [{"text":"Setiap malam","role":"time"},{"text":" saya tidur","role":"action"},{"text":" pukul sepuluh.","role":"time"}]),
     ],
     explanations: [{
       role:"time",title:"Kuning — Penanda waktu",text:"Partikel に mengikuti jam atau waktu yang spesifik untuk menunjukkan kapan kegiatan dilakukan.",
@@ -825,6 +845,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"九時",role:"time"},{text:"から",role:"time"},{text:"五時",role:"time"},{text:"まで",role:"time"},{text:"働きます。",role:"action"}],[{text:"Saya",role:"topic"},{text:" bekerja dari pukul sembilan sampai pukul lima.",role:"time"}]),
       example([{text:"毎日",role:"time"},{text:"一時",role:"time"},{text:"から",role:"time"},{text:"二時",role:"time"},{text:"まで",role:"time"},{text:"勉強します。",role:"action"}],[{text:"Setiap hari",role:"time"},{text:" saya belajar dari pukul satu sampai pukul dua.",role:"action"}]),
+      example([{"text":"私たち","role":"topic"},{"text":"は","role":"topic"},{"text":"午前九時","role":"time"},{"text":"から","role":"time"},{"text":"午後六時","role":"time"},{"text":"まで","role":"time"},{"text":"働きます。","role":"action"}], [{"text":"Kami","role":"topic"},{"text":" bekerja","role":"action"},{"text":" dari pukul sembilan pagi sampai pukul enam sore.","role":"time"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"time",title:"Kuning — Waktu mulai dan selesai",text:"から menandai awal kegiatan dan まで menandai akhir kegiatan.",
@@ -848,6 +869,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"はし",role:"method"},{text:"で",role:"method"},{text:"食べます。",role:"action"}],[{text:"Saya makan",role:"action"},{text:" dengan sumpit.",role:"method"}]),
       example([{text:"ナイフ",role:"method"},{text:"で",role:"method"},{text:"肉",role:"object"},{text:"を",role:"object"},{text:"切ります。",role:"action"}],[{text:"Saya memotong daging",role:"action"},{text:" dengan pisau.",role:"method"}]),
+      example([{"text":"ペン","role":"method"},{"text":"で","role":"method"},{"text":"名前","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya menulis","role":"action"},{"text":" nama","role":"object"},{"text":" dengan pulpen.","role":"method"}]),
     ],
     explanations: [{
       role:"method",title:"Biru — Penanda alat atau sarana",
@@ -859,6 +881,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"日本語",role:"method"},{text:"で",role:"method"},{text:"手紙",role:"object"},{text:"を",role:"object"},{text:"書きます。",role:"action"}],[{text:"Saya menulis surat",role:"action"},{text:" dalam bahasa Jepang.",role:"method"}]),
       example([{text:"英語",role:"method"},{text:"で",role:"method"},{text:"話します。",role:"action"}],[{text:"Saya berbicara",role:"action"},{text:" dalam bahasa Inggris.",role:"method"}]),
+      example([{"text":"日本語","role":"method"},{"text":"で","role":"method"},{"text":"メール","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya menulis","role":"action"},{"text":" surel","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
     ],
     explanations: [{
       role:"method",title:"Biru — Penanda bahasa yang digunakan",
@@ -870,6 +893,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"「ありがとう」",role:"topic"},{text:"は",role:"topic"},{text:"英語",role:"method"},{text:"で",role:"method"},{text:"「Thank you」",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"“Arigatou”",role:"topic"},{text:" dalam bahasa Inggris",role:"method"},{text:" adalah “Thank you”.",role:"predicate"}]),
       example([{text:"「さようなら」",role:"topic"},{text:"は",role:"topic"},{text:"英語",role:"method"},{text:"で",role:"method"},{text:"「Goodbye」",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"“Sayounara”",role:"topic"},{text:" dalam bahasa Inggris",role:"method"},{text:" adalah “Goodbye”.",role:"predicate"}]),
+      example([{"text":"「先生」","role":"topic"},{"text":"は","role":"topic"},{"text":"英語","role":"method"},{"text":"で","role":"method"},{"text":"「teacher」","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"“先生”","role":"topic"},{"text":" dalam bahasa Inggris","role":"method"},{"text":" adalah “teacher”.","role":"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"method",title:"Biru — Bahasa yang digunakan",text:"Partikel で menunjukkan bahasa yang dipakai untuk menyebutkan padanan atau terjemahan suatu ungkapan.",
@@ -880,6 +904,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"友達",role:"relation"},{text:"に",role:"relation"},{text:"花",role:"object"},{text:"を",role:"object"},{text:"あげました。",role:"action"}],[{text:"Saya",role:"topic"},{text:" memberikan",role:"action"},{text:" bunga",role:"object"},{text:" kepada teman.",role:"relation"}]),
       example([{text:"ミラーさん",role:"topic"},{text:"は",role:"topic"},{text:"妹",role:"relation"},{text:"に",role:"relation"},{text:"本",role:"object"},{text:"を",role:"object"},{text:"あげます。",role:"action"}],[{text:"Miller",role:"topic"},{text:" memberikan buku",role:"action"},{text:" kepada adik perempuannya.",role:"relation"}]),
+      example([{"text":"木村さん","role":"topic"},{"text":"は","role":"topic"},{"text":"妹","role":"relation"},{"text":"に","role":"relation"},{"text":"花","role":"object"},{"text":"を","role":"object"},{"text":"あげました。","role":"action"}], [{"text":"Kimura","role":"topic"},{"text":" memberikan","role":"action"},{"text":" bunga","role":"object"},{"text":" kepada adik perempuannya.","role":"relation"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"relation",title:"Merah muda — Penanda penerima",
@@ -894,6 +919,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"友達",role:"relation"},{text:"に",role:"relation"},{text:"本",role:"object"},{text:"を",role:"object"},{text:"もらいました。",role:"action"}],[{text:"Saya",role:"topic"},{text:" menerima buku",role:"object"},{text:" dari teman.",role:"relation"}]),
       example([{text:"母",role:"topic"},{text:"は",role:"topic"},{text:"先生",role:"relation"},{text:"から",role:"relation"},{text:"花",role:"object"},{text:"を",role:"object"},{text:"もらいました。",role:"action"}],[{text:"Ibu",role:"topic"},{text:" menerima bunga",role:"object"},{text:" dari guru.",role:"relation"}]),
+      example([{"text":"弟","role":"topic"},{"text":"は","role":"topic"},{"text":"友達","role":"relation"},{"text":"から","role":"relation"},{"text":"手紙","role":"object"},{"text":"を","role":"object"},{"text":"もらいました。","role":"action"}], [{"text":"Adik laki-laki","role":"topic"},{"text":" menerima","role":"action"},{"text":" surat","role":"object"},{"text":" dari temannya.","role":"relation"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"relation",title:"Merah muda — Penanda asal pemberian",
@@ -923,6 +949,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"富士山",role:"topic"},{text:"は",role:"topic"},{text:"高い",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Gunung Fuji",role:"topic"},{text:" tinggi.",role:"predicate"}]),
       example([{text:"奈良",role:"topic"},{text:"は",role:"topic"},{text:"静か",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Nara",role:"topic"},{text:" tenang.",role:"predicate"}]),
+      example([{"text":"この町","role":"topic"},{"text":"は","role":"topic"},{"text":"静か","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Kota ini","role":"topic"},{"text":" tenang.","role":"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, PREDICATE_NOTE],
   },
@@ -1040,6 +1067,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"ミラーさん",role:"topic"},{text:"は",role:"topic"},{text:"日本語",role:"subject"},{text:"が",role:"subject"},{text:"上手",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Miller",role:"topic"},{text:" mahir",role:"predicate"},{text:" bahasa Jepang.",role:"subject"}]),
       example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"歌",role:"subject"},{text:"が",role:"subject"},{text:"下手",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" kurang pandai",role:"predicate"},{text:" menyanyi.",role:"subject"}]),
+      example([{"text":"田中さん","role":"topic"},{"text":"は","role":"topic"},{"text":"料理","role":"subject"},{"text":"が","role":"subject"},{"text":"上手","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Tanaka","role":"topic"},{"text":" mahir","role":"predicate"},{"text":" memasak.","role":"subject"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"subject",title:"Merah muda — Bidang yang dinilai",
@@ -1051,6 +1079,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"日本語",role:"subject"},{text:"が",role:"subject"},{text:"少し",role:"modifier"},{text:"分かります。",role:"action"}],[{text:"Saya",role:"topic"},{text:" sedikit mengerti",role:"action"},{text:" bahasa Jepang.",role:"subject"}]),
       example([{text:"この漢字",role:"subject"},{text:"が",role:"subject"},{text:"よく分かりません。",role:"action"}],[{text:"Saya tidak begitu mengerti",role:"action"},{text:" kanji ini.",role:"subject"}]),
+      example([{"text":"弟","role":"topic"},{"text":"は","role":"topic"},{"text":"漢字","role":"subject"},{"text":"が","role":"subject"},{"text":"よく","role":"modifier"},{"text":"分かります。","role":"action"}], [{"text":"Adik laki-laki saya","role":"topic"},{"text":" memahami","role":"action"},{"text":" kanji","role":"subject"},{"text":" dengan baik.","role":"modifier"}]),
     ],
     explanations: [{
       role:"subject",title:"Merah muda — Hal yang dipahami",
@@ -1155,6 +1184,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"部屋",role:"location"},{text:"に",role:"location"},{text:"机",role:"subject"},{text:"や",role:"relation"},{text:"ベッド",role:"subject"},{text:"など",role:"relation"},{text:"が",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di kamar",role:"location"},{text:" ada meja, tempat tidur, dan sebagainya.",role:"subject"}]),
       example([{text:"公園",role:"location"},{text:"に",role:"location"},{text:"木",role:"subject"},{text:"や",role:"relation"},{text:"花",role:"subject"},{text:"など",role:"relation"},{text:"が",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di taman",role:"location"},{text:" ada pohon, bunga, dan sebagainya.",role:"subject"}]),
+      example([{"text":"教室","role":"location"},{"text":"に","role":"location"},{"text":"机","role":"subject"},{"text":"や","role":"relation"},{"text":"椅子","role":"subject"},{"text":"など","role":"relation"},{"text":"が","role":"subject"},{"text":"あります。","role":"action"}], [{"text":"Di kelas","role":"location"},{"text":" ada","role":"action"},{"text":" meja","role":"subject"},{"text":", kursi","role":"subject"},{"text":", dan sebagainya.","role":"relation"}]),
     ],
     explanations: [{
       role:"relation",title:"Merah muda — Penghubung daftar contoh",

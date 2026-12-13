@@ -54,6 +54,7 @@ export type GrammarPatternExample = {
 
 type GrammarPatternDisplayProps = {
   title?: string;
+  intro?: ReactNode;
   formula?: string;
   explanation?: string;
   note?: ReactNode;
@@ -63,20 +64,20 @@ type GrammarPatternDisplayProps = {
 };
 
 export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
-  topic: "#C4A1F2",
-  predicate: "#95D5A5",
-  action: "#95D5A5",
-  object: "#F0A3A3",
-  subject: "#EC93BA",
-  reason: "#E4AA84",
-  destination: "#83C7F2",
-  location: "#75CDBE",
-  method: "#83C7F2",
-  time: "#E6C477",
-  quantity: "#E6C477",
-  relation: "#E5A7D2",
-  question: "#F0B875",
-  modifier: "#B4B7F6",
+  topic: "#C084FC",
+  predicate: "#FDE047",
+  action: "#4ADE80",
+  object: "#FB4B5D",
+  subject: "#F472B6",
+  reason: "#FB923C",
+  destination: "#38BDF8",
+  location: "#2DD4BF",
+  method: "#F59E0B",
+  time: "#60A5FA",
+  quantity: "#FACC15",
+  relation: "#E879F9",
+  question: "#F97316",
+  modifier: "#CBD5E1",
 };
 
 function renderGlossedSegment(value: string): string {
@@ -149,28 +150,60 @@ function ColorSegments({
         : "text-xl md:text-2xl font-bold";
 
   return (
-    <span
-      className={`flex flex-wrap items-baseline justify-center gap-x-0.5 text-center font-mincho leading-[2.1] tracking-wide ${sizeClass}`}
-    >
+    <span className={`flex flex-wrap items-baseline justify-center gap-x-0.5 text-center font-mincho leading-[2.1] tracking-wide ${sizeClass}`}>
       {segments.map((segment, index) => (
         <span
           key={`${segment.text}-${index}`}
           className="whitespace-pre-wrap"
-          style={{
-            color: segment.role ? GRAMMAR_ROLE_COLORS[segment.role] : "inherit",
-          }}
-          lang={/[\u3040-\u30ff\u3400-\u9fff]/u.test(segment.text) ? "ja" : undefined}
-          dangerouslySetInnerHTML={{
-            __html: renderGlossedSegment(segment.text),
-          }}
+          style={{ color: segment.role ? GRAMMAR_ROLE_COLORS[segment.role] : "inherit" }}
+          lang={/[\\u3040-\\u30ff\\u3400-\\u9fff]/u.test(segment.text) ? "ja" : undefined}
+          dangerouslySetInnerHTML={{ __html: renderGlossedSegment(segment.text) }}
         />
       ))}
     </span>
   );
 }
 
+function GrammarExampleView({
+  example,
+  visual,
+  first = false,
+}: {
+  example: GrammarPatternExample;
+  visual?: GrammarExampleVisual;
+  first?: boolean;
+}) {
+  const hasJapaneseSegments = Boolean(visual?.japanese?.length);
+  const hasTranslationSegments = Boolean(visual?.translation?.length);
+
+  return (
+    <div className={first ? "space-y-2" : "space-y-2 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
+      {hasJapaneseSegments ? (
+        <ColorSegments segments={visual!.japanese!} />
+      ) : example.japaneseNode !== undefined ? (
+        <div className="text-center">
+          <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]">
+            {example.japaneseNode}
+          </JapaneseReading>
+        </div>
+      ) : example.japanese ? (
+        <JapaneseReading html={example.japanese} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]" />
+      ) : null}
+
+      {hasTranslationSegments ? (
+        <ColorSegments segments={visual!.translation!} size="translation" />
+      ) : example.translationNode !== undefined ? (
+        <div className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
+      ) : example.translation ? (
+        <p className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translation}</p>
+      ) : null}
+    </div>
+  );
+}
+
 export default function GrammarPatternDisplay({
   title,
+  intro,
   formula,
   explanation,
   note,
@@ -178,130 +211,74 @@ export default function GrammarPatternDisplay({
   visual,
   className = "",
 }: GrammarPatternDisplayProps) {
+  const openingText = intro ?? explanation;
+  const firstExample = examples[0];
+  const additionalExamples = examples.slice(1);
+
   return (
-    <article
-      className={`space-y-4 rounded-xl border border-white/[0.08] bg-black/10 p-4 md:p-5 ${className}`}
-    >
+    <article className={`space-y-4 ${className}`}>
       {title && (
         <h4 className="text-center font-bold text-base leading-7 text-[#EAE6DD] md:text-lg">
-          <GrammarInlineText
-            value={title}
-            className="inline text-center font-bold text-base leading-7 text-[#EAE6DD] md:text-lg"
-          />
+          <GrammarInlineText value={title} className="inline text-center font-bold text-base leading-7 text-[#EAE6DD] md:text-lg" />
         </h4>
       )}
 
-      {formula && (
-        <div className="space-y-2">
-          <p className="text-center text-xs font-bold uppercase tracking-[0.16em] text-[#A9A398]">
-            Rumus
-          </p>
-          <div className="rounded-xl border border-white/[0.07] bg-black/20 px-3 py-4 md:px-5">
-            {visual?.formulaSegments?.length ? (
-              <ColorSegments segments={visual.formulaSegments} size="formula" />
-            ) : (
-              <JapaneseReading
-                html={formatGrammarNotation(formula)}
-                showKana={false}
-                showRomaji={false}
-                allowIndexFallback
-                rubyDisplay="over"
-                contentClassName="text-center font-mincho text-lg font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]"
-              />
-            )}
-          </div>
+      {openingText && (
+        <div className="rounded-xl border border-white/[0.08] bg-[#202127] px-4 py-3 md:px-5">
+          {typeof openingText === "string" ? (
+            <GrammarInlineText value={openingText} className="block text-sm leading-7 text-[#E5E1D8] md:text-base" />
+          ) : openingText}
         </div>
       )}
 
-      {examples.length > 0 && (
-        <div className="space-y-4">
-          {examples.map((example, index) => {
-            const exampleVisual = visual?.examples?.[index];
-            const hasJapaneseSegments = Boolean(exampleVisual?.japanese?.length);
-            const hasTranslationSegments = Boolean(exampleVisual?.translation?.length);
-
-            return (
-              <div
-                key={index}
-                className="space-y-2 rounded-xl border border-white/[0.06] bg-black/[0.12] px-3 py-4 md:px-5"
-              >
-                {hasJapaneseSegments ? (
-                  <ColorSegments segments={exampleVisual!.japanese!} />
-                ) : example.japaneseNode !== undefined ? (
-                  <div className="text-center">
-                    <JapaneseReading
-                      romaji={example.romaji}
-                      allowIndexFallback
-                      showRomaji={false}
-                      contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]"
-                    >
-                      {example.japaneseNode}
-                    </JapaneseReading>
-                  </div>
-                ) : example.japanese ? (
-                  <JapaneseReading
-                    html={example.japanese}
-                    showKana={false}
-                    showRomaji={false}
-                    allowIndexFallback
-                    rubyDisplay="over"
-                    contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]"
-                  />
-                ) : null}
-
-                {hasTranslationSegments ? (
-                  <ColorSegments segments={exampleVisual!.translation!} size="translation" />
-                ) : example.translationNode !== undefined ? (
-                  <div className="text-center text-base leading-7 text-[#C7C1B5] md:text-lg">
-                    {example.translationNode}
-                  </div>
-                ) : example.translation ? (
-                  <p className="text-center text-base leading-7 text-[#C7C1B5] md:text-lg">
-                    {example.translation}
-                  </p>
-                ) : null}
+      {(formula || firstExample) && (
+        <section aria-label="Rumus dan contoh pertama" className="space-y-4 rounded-2xl border border-white/[0.14] bg-[#12161B] p-4 shadow-[0_8px_24px_rgba(0,0,0,0.22)] md:p-5">
+          {formula && (
+            <div className="space-y-2">
+              <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
+              <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
+                {visual?.formulaSegments?.length ? (
+                  <ColorSegments segments={visual.formulaSegments} size="formula" />
+                ) : (
+                  <JapaneseReading html={formatGrammarNotation(formula)} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-lg font-semibold leading-[2.3] text-[#F7F3EA] md:text-2xl [&_rt]:text-[0.55em]" />
+                )}
               </div>
-            );
-          })}
-        </div>
+            </div>
+          )}
+
+          {firstExample && (
+            <div className={formula ? "border-t border-white/[0.12] pt-4" : ""}>
+              <GrammarExampleView example={firstExample} visual={visual?.examples?.[0]} first />
+            </div>
+          )}
+        </section>
       )}
 
       {visual?.explanations && visual.explanations.length > 0 && (
-        <div className="space-y-3">
+        <section className="space-y-3 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
           {visual.explanations.map((item, index) => (
             <div key={`${item.role}-${index}`} className="flex items-start gap-3">
-              <span
-                aria-hidden="true"
-                className="mt-1.5 h-3 w-3 shrink-0 rounded-sm"
-                style={{ backgroundColor: GRAMMAR_ROLE_COLORS[item.role] }}
-              />
+              <span aria-hidden="true" className="mt-1.5 h-3.5 w-3.5 shrink-0 rounded-sm ring-1 ring-white/20" style={{ backgroundColor: GRAMMAR_ROLE_COLORS[item.role] }} />
               <div className="min-w-0 space-y-1">
-                <p
-                  className="text-sm font-bold"
-                  style={{ color: GRAMMAR_ROLE_COLORS[item.role] }}
-                >
-                  {item.title}
-                </p>
+                <p className="text-sm font-bold" style={{ color: GRAMMAR_ROLE_COLORS[item.role] }}>{item.title}</p>
                 <GrammarInlineText value={item.text} />
               </div>
             </div>
           ))}
-        </div>
+        </section>
       )}
 
-      {explanation && (
-        <div className="border-t border-white/[0.07] pt-3">
-          <GrammarInlineText value={explanation} />
-        </div>
+      {additionalExamples.length > 0 && (
+        <section className="space-y-3">
+          {additionalExamples.map((example, index) => (
+            <GrammarExampleView key={index + 1} example={example} visual={visual?.examples?.[index + 1]} />
+          ))}
+        </section>
       )}
 
       {note && (
-        <div className="border-t border-white/[0.07] pt-3 text-sm leading-6 text-[#C7C1B5]">
-          {typeof note === "string" ? (
-            <GrammarInlineText value={note} />
-          ) : (
-            note
-          )}
+        <div className="rounded-xl border border-white/[0.08] bg-black/15 px-4 py-3 text-sm leading-6 text-[#C7C1B5]">
+          {typeof note === "string" ? <GrammarInlineText value={note} /> : note}
         </div>
       )}
     </article>

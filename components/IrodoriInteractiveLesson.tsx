@@ -172,7 +172,7 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
             title={item.title}
             formula={item.pattern}
             examples={[{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
-            note={item.note}
+            intro={item.note}
             visual={item.visual}
           />
         ))}

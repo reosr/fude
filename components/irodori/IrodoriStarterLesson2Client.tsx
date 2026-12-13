@@ -292,6 +292,7 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
         />
         <GrammarPatternDisplay
           title="Menanyakan nama suatu benda dalam bahasa Jepang"
+          intro="Saat belum tahu nama sebuah benda dalam bahasa Jepang, kamu bisa bertanya dengan menyebut bahasa yang ingin digunakan dan menanyakan kata apa yang tepat."
           formula="[Benda yang ditunjuk] + は + [bahasa yang digunakan] + で + 何と + 言いますか。"
           examples={[{
             japanese: "これは日本語で何と言いますか？",

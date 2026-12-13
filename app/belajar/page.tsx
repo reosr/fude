@@ -125,6 +125,14 @@ function formatGlossedJapaneseHtml(value: string): string {
     addRubyFromParentheticalReadings(formatGrammarNotation(value))
   );
 }
+function getSubjectOmissionNote(level: string | undefined, babNumber: number): string | null {
+  if (babNumber === 1) return "Di bab pertama, kita sengaja menuliskan 私は (わたしは = saya) supaya kamu bisa melihat dengan jelas siapa topik kalimatnya. Ini bentuk lengkap untuk belajar, bukan berarti 私は harus selalu muncul.";
+  if (babNumber === 2) return "Mulai sekarang, kamu akan melihat kalimat yang tidak menuliskan 私は. Kalau sudah jelas siapa yang sedang berbicara, bahasa Jepang sering menghilangkan topik itu. Terjemahan Indonesia tetap boleh memakai kata “saya”.";
+  if (babNumber === 6) return "Perhatikan: dalam kalimat kegiatan, pelakunya sering tidak disebut lagi bila sudah diketahui dari percakapan. Jadi 食べます bisa berarti “saya makan”, tanpa harus menambahkan 私は.";
+  if (level === "N4" && babNumber === 26) return "Di level N4, kamu akan semakin sering menemukan kalimat yang langsung dimulai dari informasi utama. 私は hanya perlu ditulis bila ingin menegaskan atau membedakan siapa yang melakukan sesuatu.";
+  if (level === "N3" && babNumber === 51) return "Di level N3, penghilangan topik semakin umum. Gunakan konteks, partikel, dan bentuk kata kerja untuk memahami siapa yang melakukan tindakan; jangan otomatis menambahkan 私は jika tidak diperlukan.";
+  return null;
+}
 
 // --- KAMUS CONTOH KATA & ARTI (UI) ---
 const KANA_EXAMPLES: Record<string, { word: string, meaning: string }> = {
@@ -721,6 +729,22 @@ const playAudio = () => {
             <h3 className="text-2xl font-bold text-[#EAE6DD]">{isKanaBab ? babData.title : `Bab ${babData.chapterNumber ?? babData.bab}: ${babData.title}`}</h3>
             <p className="text-xs font-bold text-[#C93438] mt-2 bg-[#C93438]/10 inline-block px-2 py-1 rounded-md border border-[#C93438]/20">{isKanaBab ? "Materi Dasar" : `Level ${babData.level}`}</p>
           </div>
+          {!isKanaBab && (
+            <section className="space-y-3 rounded-2xl border border-[#B8860B]/25 bg-[#211F1B] p-4 md:p-5">
+              <div>
+                <p className="text-[10px] font-black uppercase tracking-[0.18em] text-[#D6AD4F]">Sebelum mulai</p>
+                <h4 className="mt-1 text-base font-bold text-[#F1EBDD]">Mengenal materi ini</h4>
+              </div>
+              <p className="text-sm leading-7 text-[#E5E1D8]">Di bab ini, kamu akan mempelajari {babData.title.toLowerCase()}. Pahami dulu kegunaan pola dan bagian-bagian kalimatnya; setelah itu, rumus akan membantu kamu menyusun kalimat sendiri.</p>
+              {babData.tips && <GrammarInlineText value={babData.tips} className="block whitespace-pre-line text-sm leading-7 text-[#C7C1B5]" />}
+              {getSubjectOmissionNote(babData.level, Number(babData.bab)) && (
+                <div className="rounded-xl border border-[#60A5FA]/25 bg-[#17212D] px-3 py-3">
+                  <p className="text-xs font-bold text-[#93C5FD]">Catatan: topik tidak selalu ditulis</p>
+                  <GrammarInlineText value={getSubjectOmissionNote(babData.level, Number(babData.bab))!} className="mt-1 block text-sm leading-6 text-[#E5E7EB]" />
+                </div>
+              )}
+            </section>
+          )}
 
           {(isKanaBab || (Array.isArray(babData.vocab) && babData.vocab.length > 0)) && (
           <div className="space-y-4">
@@ -1016,15 +1040,6 @@ const playAudio = () => {
             </section>
           )}
 
-          {babData.tips && (
-            <div className="bg-[#B8860B]/10 border border-[#B8860B]/30 rounded-xl p-4 shadow-sm mt-4">
-              <div className="flex items-center gap-2 mb-2"><span className="text-lg">💡</span><span className="text-sm font-bold text-[#B8860B]">Tips dan Nuansa Penting</span></div>
-              <GrammarInlineText
-                value={babData.tips}
-                className="block whitespace-pre-line text-sm leading-relaxed text-[#EAE6DD]"
-              />
-            </div>
-          )}
 
 
           {Array.isArray(babData.reviewGrammar) && babData.reviewGrammar.length > 0 && (
