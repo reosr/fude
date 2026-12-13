@@ -1753,33 +1753,29 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       ),
       example(
         [
-          { text: "静かな", role: "modifier" },
-          { text: "町", role: "predicate" },
+          { text: "静かな町", role: "predicate" },
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Kota", role: "predicate" },
-          { text: " yang tenang.", role: "modifier" },
+          { text: "Kota yang tenang.", role: "predicate" },
         ],
       ),
       example(
         [
           { text: "これ", role: "topic" },
           { text: "は", role: "topic" },
-          { text: "有名な", role: "modifier" },
-          { text: "店", role: "predicate" },
+          { text: "有名な店", role: "predicate" },
           { text: "です。", role: "predicate" },
         ],
         [
           { text: "Ini", role: "topic" },
-          { text: " toko", role: "predicate" },
-          { text: " yang terkenal.", role: "modifier" },
+          { text: " toko yang terkenal.", role: "predicate" },
         ],
       ),
     ],
     explanations: [{
       role:"modifier",title:"Jingga bata — Kata sifat yang menerangkan benda",
-      text:"Adjektiva menerangkan kata benda dan warnanya sama dengan padanannya di terjemahan: 新しい = “baru”, 静かな = “yang tenang”, 有名な = “yang terkenal”. Pada kata benda yang diterangkan (車, 町, 店), warnanya mengikuti kata benda itu sendiri, bukan adjektiva. Pada terjemahan, adjektiva yang menempel pada kata benda sering menjadi “yang …”. な-adjektiva memakai な sebelum kata benda, sedangkan い-adjektiva langsung diikuti kata benda.",
+      text:"Pada pola な-adjektiva + kata benda, gabungkan keduanya sebagai satu frasa makna: 静かな町 = “kota yang tenang” dan 有名な店 = “toko yang terkenal”. な-adjektiva memakai な sebelum kata benda, sedangkan い-adjektiva langsung diikuti kata benda.",
     }],
   },
   "8:3": {
@@ -2028,16 +2024,15 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "古い", role: "modifier" },
           { text: "町です。", role: "predicate" },
           { text: "そして、", role: "relation" },
-          { text: "静かな", role: "modifier" },
-          { text: "町です。", role: "predicate" },
+          { text: "静かな町", role: "predicate" },
+          { text: "です。", role: "predicate" },
         ],
         [
           { text: "Nara", role: "topic" },
           { text: " adalah kota", role: "predicate" },
           { text: " tua.", role: "modifier" },
           { text: " Selain itu,", role: "relation" },
-          { text: " kota ini", role: "topic" },
-          { text: " tenang.", role: "predicate" },
+          { text: " kota ini tenang.", role: "predicate" },
         ],
       ),
       example(
