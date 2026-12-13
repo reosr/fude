@@ -265,7 +265,7 @@ function renderInlineLearningText(value: string): string {
     );
     result +=
       '<span class="furigana-parenthetical-group">' +
-      '<span class="furigana-parenthetical-word">' + escapeHtml(match[1]) + '</span>' +
+      '<span class="furigana-parenthetical-word font-mincho">' + escapeHtml(match[1]) + '</span>' +
       '<span class="furigana-parenthetical-reading">(' +
       escapeHtml(match[2]) + ' = ' + escapeHtml(match[3].trim()) +
       ')</span></span>';
