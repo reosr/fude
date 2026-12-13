@@ -80,7 +80,14 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     ],
   },
   "1:1": {
-    formulaSegments: [s(" KB1", "topic"), s(" は", "topic"), s(" KB2", "predicate"), s(" じゃありません。／ではありません。", "predicate")],
+    formulaChoice: {
+      prefix: [s(" KB1", "topic"), s(" は", "topic")],
+      shared: [s(" KB2", "predicate")],
+      alternatives: [
+        [s("じゃありません。", "predicate")],
+        [s("ではありません。", "predicate")],
+      ],
+    },
     examples: [
       example(
         [
