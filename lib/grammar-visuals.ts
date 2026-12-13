@@ -680,7 +680,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "4:4": {
-    formulaSegments: [s("[Topik]", "topic"), s(" + は + "), s("[waktu mulai]", "time"), s(" + から + "), s("[waktu selesai]", "time"), s(" + まで + "), s("[kata kerja]", "action")],
+    formulaSegments: [s("[Topik]", "topic"), s(" + "), s("は", "topic"), s(" + "), s("[waktu mulai]", "time"), s(" + から + "), s("[waktu selesai]", "time"), s(" + まで + "), s("[kata kerja]", "action")],
     examples: [
       example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"九時",role:"time"},{text:"から",role:"time"},{text:"五時",role:"time"},{text:"まで",role:"time"},{text:"働きます。",role:"action"}],[{text:"Saya",role:"topic"},{text:" bekerja dari pukul sembilan sampai pukul lima.",role:"time"}]),
       example([{text:"毎日",role:"time"},{text:"一時",role:"time"},{text:"から",role:"time"},{text:"二時",role:"time"},{text:"まで",role:"time"},{text:"勉強します。",role:"action"}],[{text:"Setiap hari",role:"time"},{text:" saya belajar dari pukul satu sampai pukul dua.",role:"action"}]),
@@ -871,7 +871,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "8:8": {
-    formulaSegments: [s("[Pemilik/topik]", "topic"), s(" + の + [benda] + は", "topic"), s(" + どれ", "question"), s(" + ですか。", "question")],
+    formulaSegments: [s("[Pemilik/topik]", "topic"), s(" + の", "relation"), s(" + [benda]", "topic"), s(" + は", "topic"), s(" + どれ", "question"), s(" + ですか。", "question")],
     examples: [
       example([{text:"ミラーさんの傘",role:"topic"},{text:"は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Payung Miller",role:"topic"},{text:" yang mana?",role:"question"}]),
       example([{text:"あなたの辞書",role:"topic"},{text:"は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kamus Anda",role:"topic"},{text:" yang mana?",role:"question"}]),
