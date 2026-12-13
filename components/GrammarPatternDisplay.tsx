@@ -1390,35 +1390,6 @@ export default function GrammarPatternDisplay({
         </div>
       )}
 
-      {teachingSections.length > 0 && (
-        <section className="space-y-4 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
-          {teachingSections.map((section, index) => (
-            <div
-              key={`${section.heading}-${index}`}
-              className={index > 0 ? "space-y-2 border-t border-white/[0.09] pt-4" : "space-y-2"}
-            >
-              <h5 className="text-sm font-bold leading-6 text-[#D6AD4F] md:text-base">{section.heading}</h5>
-              {section.paragraphs?.map((paragraph, paragraphIndex) => (
-                <GrammarInlineText
-                  key={paragraphIndex}
-                  value={paragraph}
-                  className="block text-sm leading-7 text-[#C7C1B5] md:text-base"
-                />
-              ))}
-              {section.points && section.points.length > 0 && (
-                <ul className="list-disc space-y-1.5 pl-5 marker:text-[#D6AD4F]">
-                  {section.points.map((point, pointIndex) => (
-                    <li key={pointIndex}>
-                      <GrammarInlineText value={point} className="text-sm leading-7 text-[#C7C1B5] md:text-base" />
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          ))}
-        </section>
-      )}
-
       {(formula || firstExample) && (
         <section aria-label="Rumus dan contoh pertama" className="space-y-4 rounded-2xl border border-white/[0.14] bg-[#12161B] p-4 shadow-[0_8px_24px_rgba(0,0,0,0.22)] md:p-5">
           {formula && (
@@ -1458,6 +1429,35 @@ export default function GrammarPatternDisplay({
 
       {usedRoles.length > 0 && (
         <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} hasUnmatched={hasUnmatched} />
+      )}
+
+      {teachingSections.length > 0 && (
+        <section className="space-y-4 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
+          {teachingSections.map((section, index) => (
+            <div
+              key={`${section.heading}-${index}`}
+              className={index > 0 ? "space-y-2 border-t border-white/[0.09] pt-4" : "space-y-2"}
+            >
+              <h5 className="text-sm font-bold leading-6 text-[#D6AD4F] md:text-base">{section.heading}</h5>
+              {section.paragraphs?.map((paragraph, paragraphIndex) => (
+                <GrammarInlineText
+                  key={paragraphIndex}
+                  value={paragraph}
+                  className="block text-sm leading-7 text-[#C7C1B5] md:text-base"
+                />
+              ))}
+              {section.points && section.points.length > 0 && (
+                <ul className="list-disc space-y-1.5 pl-5 marker:text-[#D6AD4F]">
+                  {section.points.map((point, pointIndex) => (
+                    <li key={pointIndex}>
+                      <GrammarInlineText value={point} className="text-sm leading-7 text-[#C7C1B5] md:text-base" />
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          ))}
+        </section>
       )}
 
       {additionalExamples.length > 0 && (
