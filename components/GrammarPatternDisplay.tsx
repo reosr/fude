@@ -468,6 +468,8 @@ function segmentRomaji(rawText: string): string {
   kana = kana
     .replace(/([\u0002ァ-ヺー]|さん|ちゃん|くん)([はがをのにでとも])(?![ぁ-ゖ])/g, "$1 $2 ")
     .replace(new RegExp("(^|\\s)(" + STEM_BEFORE_PARTICLE + ")(は|が|を|も|に|で|と|へ|の)(?![ぁ-ゖ])", "g"), "$1$2 $3 ")
+    // Waktu makan: 朝／昼／晩 + ご飯 → asa gohan, hiru gohan, ban gohan
+    .replace(/(あさ|ひる|ばん)(\u0002)?(?=\u0001?ご)/g, "$1$2 ")
     // を selalu partikel; partikel setelah ん (ごはん／ほん／にほん + は・が・も…) juga dipisah, kecuali こんにちは
     .replace(/(?<=.)を/g, " を ")
     .replace(/(ん)([はがもにでとへ])(?![ぁ-ゖ])/g, (m, n, pt, off, str) => (str.slice(Math.max(0, off - 1), off + 3) === "こんにち" || str.slice(Math.max(0, off - 3), off + 2) === "こんばんは" ? m : n + " " + pt + " "))
