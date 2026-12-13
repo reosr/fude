@@ -1425,16 +1425,19 @@ export default function GrammarPatternDisplay({
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
               <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
                 {visual?.formulaChoice ? (
-                  <div className="flex flex-col items-center gap-0.5 py-1">
+                  <div className="flex items-center justify-center gap-x-3 py-1 sm:gap-x-4">
                     <ColorSegments
-                      segments={visual.formulaChoice.prefix}
+                      segments={[
+                        ...visual.formulaChoice.prefix,
+                        ...visual.formulaChoice.shared,
+                      ]}
                       size="formula"
                       compact
-                      scope="formula-choice-prefix"
+                      scope="formula-choice-core"
                       link={link}
                       api={api}
                     />
-                    <div className="flex w-full max-w-[14rem] flex-col items-center gap-0">
+                    <div className="flex w-max shrink-0 flex-col items-center gap-0">
                       <ColorSegments
                         segments={visual.formulaChoice.alternatives[0] ?? []}
                         size="formula"
@@ -1443,18 +1446,7 @@ export default function GrammarPatternDisplay({
                         link={link}
                         api={api}
                       />
-                      <div className="flex w-full items-center gap-2 py-0.5">
-                        <span aria-hidden="true" className="h-px flex-1 bg-white/[0.24]" />
-                        <ColorSegments
-                          segments={visual.formulaChoice.shared}
-                          size="formula"
-                          compact
-                          scope="formula-choice-shared"
-                          link={link}
-                          api={api}
-                        />
-                        <span aria-hidden="true" className="h-px flex-1 bg-white/[0.24]" />
-                      </div>
+                      <span aria-hidden="true" className="my-0.5 h-px w-full bg-white/[0.24]" />
                       <ColorSegments
                         segments={visual.formulaChoice.alternatives[1] ?? []}
                         size="formula"
