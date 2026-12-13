@@ -440,6 +440,16 @@ body:has([data-fude-page-back]) [data-mobile-back-scope="default"] {
   display: none;
 }
 
+@media (max-width: 767px) {
+  .fude-desktop-only-back {
+    display: none !important;
+  }
+}
+
+body:has([data-fude-page-back]) [data-mobile-back-scope="default"] {
+  display: none;
+}
+
 
 /* Fude appearance themes. Existing styling remains untouched in Default. */
 :root {
