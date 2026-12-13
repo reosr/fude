@@ -884,6 +884,8 @@ function ColorSegments({
     // boleh turun baris supaya tidak meluber keluar kartu di HP. Pengukur selalu nowrap.
     const keepOneLine = fit && (forceNoWrap || !wrapLines);
     const chunkWrap = keepOneLine ? "whitespace-nowrap" : "whitespace-pre-wrap";
+    // Di mode fit, padding memakai em supaya ikut mengecil bersama huruf (rem tidak ikut skala).
+    const chunkPad = fit ? "px-[0.4em]" : "px-1.5";
     return turns.map(({ seg: segment }: { seg: GrammarColorSegment }, index: number) => {
       if (!segment.role && !segment.text.trim()) return null;
       const isJapanese = /[぀-ヿ㐀-鿿]/u.test(segment.text);
@@ -977,13 +979,13 @@ function ColorSegments({
               type="button"
               aria-label={ROLE_SHORT[role] + ": " + plain}
               {...tipHandlers(api, role, scope, tipInfo)}
-              className={"cursor-help rounded-lg px-1.5 text-center transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + chunkWrap}
+              className={"cursor-help rounded-lg " + chunkPad + " text-center transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + chunkWrap}
               style={style}
               lang={isJapanese ? "ja" : undefined}
               dangerouslySetInnerHTML={{ __html: html }}
             />
           ) : (
-            <span className={"rounded-lg px-1.5 text-center " + chunkWrap} style={style} dangerouslySetInnerHTML={{ __html: html }} />
+            <span className={"rounded-lg " + chunkPad + " text-center " + chunkWrap} style={style} dangerouslySetInnerHTML={{ __html: html }} />
           )}
           {badge !== null ? (
             <span
@@ -1050,13 +1052,13 @@ function ColorSegments({
         <span
           ref={measureRef}
           aria-hidden="true"
-          className="pointer-events-none invisible absolute left-0 top-0 flex flex-nowrap items-start gap-x-1 whitespace-nowrap"
+          className="pointer-events-none invisible absolute left-0 top-0 flex flex-nowrap items-start gap-x-[0.25em] whitespace-nowrap"
         >
           {render(false, true)}
         </span>
       )}
       <span
-        className={`flex max-w-full items-start justify-center gap-x-1 gap-y-1 ${nowrap ? "flex-nowrap" : "flex-wrap"}`}
+        className={`flex max-w-full items-start justify-center ${fit ? "gap-x-[0.25em]" : "gap-x-1"} gap-y-1 ${nowrap ? "flex-nowrap" : "flex-wrap"}`}
         style={fit ? { fontSize: fitScale + "em" } : undefined}
       >
         {render(true)}
