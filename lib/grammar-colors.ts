@@ -25,13 +25,13 @@ const LEGACY_ROLE_TO_CLAUDE_ROLE = {
 
 function toClaudeTaggedSegment(segment: GrammarColorSegment): string {
   const text = segment.text
-    .replace(/<br\\s*\\/?\\s*>/gi, "\\n")
-    .replace(/\\[/g, "［")
-    .replace(/\\]/g, "］");
+    .replace(/<br\s*\/?\s*>/gi, "\n")
+    .replaceAll("[", "［")
+    .replaceAll("]", "］");
   const role = segment.role
     ? LEGACY_ROLE_TO_CLAUDE_ROLE[segment.role]
     : undefined;
-  return role ? `[${role}:${text}]` : text;
+  return role ? \`[\${role}:\${text}]\` : text;
 }
 
 /**
@@ -52,7 +52,7 @@ export function grammarVisualToColoredData(
       jp: (example.japanese ?? []).map(toClaudeTaggedSegment).join(""),
       id: (example.translation ?? []).map(toClaudeTaggedSegment).join(""),
     })),
-    note: visual.explanations?.map((item) => item.text).filter(Boolean).join("\\n"),
+    note: visual.explanations?.map((item) => item.text).filter(Boolean).join("\n"),
   };
 }
 
