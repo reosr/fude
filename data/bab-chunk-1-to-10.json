@@ -1385,6 +1385,44 @@
             "kanji": "ここは <ruby>日本語<rt>にほんご</rt></ruby>の <ruby>教室<rt>きょうしつ</rt></ruby>です。",
             "id": "Di sini ruang kelas bahasa Jepang."
           }
+        ],
+        "displayPattern": "ここ は KB です — Mengenali tempat",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi ここ・そこ・あそこ?",
+            "paragraphs": [
+              "ここ・そこ・あそこ adalah kata tunjuk yang digunakan untuk menyebut lokasi. Ketiganya membantu kita menjelaskan tempat tanpa harus langsung menyebut nama tempat tersebut.",
+              "Pilihan kata bergantung pada posisi tempat terhadap pembicara dan lawan bicara. Bayangkan dua orang sedang berdiri dan melihat beberapa ruangan di sekitar mereka."
+            ],
+            "points": [
+              "ここ berarti di sini, yaitu tempat yang dekat dengan pembicara.",
+              "そこ berarti di situ, yaitu tempat yang dekat dengan lawan bicara.",
+              "あそこ berarti di sana, yaitu tempat yang jauh dari pembicara maupun lawan bicara."
+            ]
+          },
+          {
+            "heading": "Bagaimana pola ここ は KB です digunakan?",
+            "paragraphs": [
+              "Pola ini dipakai untuk memberi tahu tempat apa yang sedang ditunjuk. ここ menjadi topik kalimat, は menandai topik tersebut, lalu kata benda setelahnya menyebutkan nama atau fungsi tempat.",
+              "Contohnya, ここは教室です berarti tempat yang dekat dengan pembicara ini adalah ruang kelas. Kalimat yang sama dapat dibuat dengan そこ atau あそこ jika posisi tempatnya berbeda."
+            ],
+            "points": [
+              "ここは教室です。 = Di sini ruang kelas.",
+              "あそこは図書館です。 = Di sana perpustakaan."
+            ]
+          },
+          {
+            "heading": "Bedakan dengan kalimat yang menanyakan lokasi",
+            "paragraphs": [
+              "ここは教室です menjelaskan tempat apa yang sedang ditunjuk. Sebaliknya, トイレはあそこです menjelaskan lokasi toilet yang sedang dicari.",
+              "Jadi, perhatikan bagian yang diletakkan sebelum は. Jika kata tunjuk tempat berada di awal, kalimat dapat menjelaskan jenis tempat itu. Jika nama benda atau fasilitas berada di awal, bagian setelah は biasanya memberi tahu lokasinya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan tertukar antara ここ, そこ, dan あそこ. Tentukan dulu apakah tempat dekat dengan pembicara, dekat dengan lawan bicara, atau jauh dari keduanya.",
+          "Jangan menganggap ここは教室です dan 教室はここです memiliki fokus yang sama. Yang pertama menyebutkan tempat ini adalah ruang kelas; yang kedua menyebutkan ruang kelas berada di sini.",
+          "Jangan memakai この untuk menggantikan ここ. この harus langsung diikuti kata benda, sedangkan ここ dapat berdiri sendiri."
         ]
       },
       {
@@ -1402,13 +1440,46 @@
             "id": "Di mana bank?"
           },
           {
-            "kanji": "郵便局はあそこです。",
+            "kanji": "<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>はあそこです。",
             "id": "Kantor pos ada di sana."
           },
           {
             "kanji": "エレベーターはどこですか。",
             "id": "Di mana lift?"
           }
+        ],
+        "displayPattern": "KB は ここ／そこ／あそこ です — Menyebutkan lokasi",
+        "teachingSections": [
+          {
+            "heading": "Kapan pola ini digunakan?",
+            "paragraphs": [
+              "Gunakan pola ini ketika benda, orang, atau fasilitas yang sedang dicari sudah diketahui, tetapi lokasinya belum diketahui. Nama benda atau orang diletakkan di awal sebagai topik, lalu lokasi disebutkan setelah は.",
+              "Misalnya, jika seseorang bertanya tentang toilet, kamu dapat menjawab dengan menyebutkan apakah toilet berada di sini, di situ, atau di sana."
+            ]
+          },
+          {
+            "heading": "Bagaimana menanyakan lokasi dengan どこ?",
+            "paragraphs": [
+              "どこ berarti di mana. Untuk bertanya tentang lokasi suatu benda atau tempat, gunakan pola KB は どこですか. Setelah itu, jawaban dapat menggunakan ここ, そこ, あそこ, atau nama tempat yang lebih spesifik.",
+              "Contohnya, 銀行はどこですか berarti “Di mana bank?”. Jika bank berada jauh dari pembicara dan lawan bicara, jawabannya dapat berupa 銀行はあそこです."
+            ],
+            "points": [
+              "どこ dipakai ketika lokasinya belum diketahui dan ingin ditanyakan.",
+              "ここ・そこ・あそこ dipakai ketika lokasi sudah ditunjukkan atau dijelaskan."
+            ]
+          },
+          {
+            "heading": "Jangan tertukar dengan ここ は KB です",
+            "paragraphs": [
+              "Perhatikan apa yang menjadi topik kalimat. ここは学校です menjelaskan bahwa tempat ini adalah sekolah. 学校はここです menjelaskan bahwa sekolah yang dicari berada di sini.",
+              "Perbedaannya bukan hanya susunan kata, tetapi juga informasi yang ingin diberikan: nama atau jenis tempat, atau lokasi tempat tersebut."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai ここ・そこ・あそこ untuk bertanya ketika lokasi belum diketahui. Gunakan どこ untuk menanyakan lokasi.",
+          "Jangan menganggap ここは学校です sama dengan 学校はここです. Perhatikan apakah yang sedang dijelaskan adalah jenis tempat atau letaknya.",
+          "Jangan lupa menambahkan は setelah benda atau tempat yang sedang ditanyakan, seperti 銀行はどこですか."
         ]
       },
       {
@@ -1426,13 +1497,46 @@
             "id": "Kantor ada di sana."
           },
           {
-            "kanji": "エレベーターは三階です。",
+            "kanji": "エレベーターは<ruby>三階<rt>さんがい</rt></ruby>です。",
             "id": "Lift ada di lantai tiga."
           },
           {
             "kanji": "<ruby>事務所<rt>じむしょ</rt></ruby>は <ruby>二階<rt>にかい</rt></ruby>です。",
             "id": "Kantor ada di lantai dua."
           }
+        ],
+        "displayPattern": "KB は [nama tempat／lantai] です — Menyebutkan lokasi secara langsung",
+        "teachingSections": [
+          {
+            "heading": "Lokasi dapat disebutkan langsung dengan nama tempat",
+            "paragraphs": [
+              "Selain memakai ここ・そこ・あそこ, kita juga dapat menyebutkan lokasi secara langsung. Dalam pola ini, benda atau fasilitas yang dicari menjadi topik, kemudian nama tempat atau lantai disebutkan setelah は.",
+              "Misalnya, 電話は二階です memberi tahu bahwa telepon berada di lantai dua. Kata 二階 langsung menyatakan lokasinya, sehingga tidak perlu menambahkan kata tunjuk tempat."
+            ]
+          },
+          {
+            "heading": "Cara membaca informasi lantai",
+            "paragraphs": [
+              "Nama lantai dapat dinyatakan dengan angka yang diikuti 階. Contohnya, 二階 berarti lantai dua dan 三階 berarti lantai tiga.",
+              "Dalam kalimat, nama lantai diletakkan setelah topik. Dengan begitu, pendengar langsung mengetahui bagian gedung tempat benda atau fasilitas tersebut berada."
+            ],
+            "points": [
+              "電話は二階です。 = Telepon ada di lantai dua.",
+              "エレベーターは三階です。 = Lift ada di lantai tiga."
+            ]
+          },
+          {
+            "heading": "Bedakan lokasi dan jenis tempat",
+            "paragraphs": [
+              "Pola ini menjelaskan di mana sesuatu berada, bukan menjelaskan benda itu termasuk jenis apa. 電話は二階です berarti telepon berada di lantai dua; kalimat ini tidak sedang menjelaskan bahwa telepon adalah lantai dua.",
+              "Untuk menyebut jenis atau fungsi tempat, gunakan pola seperti ここは教室です. Untuk menyebut lokasi benda atau fasilitas, gunakan nama benda sebagai topik dan lokasi setelah は."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengira nama lantai harus selalu didahului ここ・そこ・あそこ. Nama lantai dapat langsung menyatakan lokasi setelah は.",
+          "Jangan tertukar antara 二階 (lantai dua) dan 二つ (dua buah). 階 adalah penanda lantai.",
+          "Jangan membaca kalimat sebagai definisi benda. Pada 電話は二階です, 二階 menunjukkan lokasi telepon."
         ]
       },
       {
@@ -1450,13 +1554,47 @@
             "id": "Toilet ada di sebelah sana."
           },
           {
-            "kanji": "出口はこちらです。",
+            "kanji": "<ruby>出口<rt>でぐち</rt></ruby>はこちらです。",
             "id": "Pintu keluar ada di sebelah sini."
           },
           {
             "kanji": "<ruby>銀行<rt>ぎんこう</rt></ruby>はこちらです。",
             "id": "Bank ada di sebelah sini."
           }
+        ],
+        "displayPattern": "KB は こちら／そちら／あちら です — Menunjukkan lokasi dengan sopan",
+        "teachingSections": [
+          {
+            "heading": "Apa hubungan こちら・そちら・あちら dengan kata tunjuk tempat?",
+            "paragraphs": [
+              "こちら・そちら・あちら adalah bentuk yang lebih sopan daripada ここ・そこ・あそこ. Bentuk ini sering dipakai ketika memberi petunjuk arah atau menunjukkan lokasi kepada orang lain, misalnya dalam pelayanan, kantor, atau situasi resmi.",
+              "Secara umum, こちら menunjuk sisi pembicara, そちら menunjuk sisi lawan bicara, dan あちら menunjuk sisi yang jauh dari keduanya."
+            ],
+            "points": [
+              "こちら = sebelah sini atau arah sisi pembicara.",
+              "そちら = sebelah situ atau arah sisi lawan bicara.",
+              "あちら = sebelah sana atau arah yang jauh dari keduanya."
+            ]
+          },
+          {
+            "heading": "Mengapa bentuk ini terdengar lebih sopan?",
+            "paragraphs": [
+              "Bentuk ini membantu menyampaikan petunjuk dengan lebih halus, terutama ketika berbicara kepada tamu, pelanggan, atau orang yang perlu dilayani dengan sopan.",
+              "Contohnya, 受付はこちらです dapat digunakan untuk menunjukkan arah resepsionis. お手洗いはあちらです dapat digunakan untuk memberi tahu arah toilet dengan cara yang sopan."
+            ]
+          },
+          {
+            "heading": "Bagaimana dengan どちら?",
+            "paragraphs": [
+              "どちら adalah bentuk tanya yang berkaitan dengan こちら・そちら・あちら. Kata ini dapat digunakan untuk menanyakan arah atau tempat dengan lebih sopan, misalnya ketika ingin bertanya “sebelah mana?”.",
+              "Dalam percakapan, どちら juga dapat dipakai untuk menanyakan pilihan atau pihak. Karena itu, maknanya perlu dipahami dari konteks kalimat."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap こちら・そちら・あちら hanya berarti arah fisik. Dalam konteks tertentu, bentuk ini juga dapat menunjuk pihak atau sisi seseorang.",
+          "Jangan menggunakan こちら dan あちら secara sembarangan. Perhatikan apakah yang ditunjuk berada di sisi pembicara, lawan bicara, atau jauh dari keduanya.",
+          "Jangan menyamakan どちら dengan どこ dalam semua situasi. どちら adalah bentuk yang lebih sopan dan juga dapat menanyakan pilihan."
         ]
       },
       {
@@ -1474,13 +1612,46 @@
             "id": "Jam Jepang."
           },
           {
-            "kanji": "この車はどこの車ですか。",
+            "kanji": "この<ruby>車<rt>くるま</rt></ruby>はどこの車ですか。",
             "id": "Mobil ini buatan negara mana?"
           },
           {
             "kanji": "あのカメラはどこのカメラですか。",
             "id": "Kamera itu buatan negara mana?"
           }
+        ],
+        "displayPattern": "KB は どこの KB ですか — Menanyakan asal negara atau perusahaan",
+        "teachingSections": [
+          {
+            "heading": "Apa arti どこの?",
+            "paragraphs": [
+              "どこの digunakan untuk menanyakan asal atau pihak yang berkaitan dengan suatu benda atau produk. Bentuk ini tersusun dari どこ dan の, lalu langsung diikuti kata benda yang sedang ditanyakan.",
+              "Misalnya, これはどこの時計ですか menanyakan jam ini berasal dari negara atau perusahaan mana. Yang ditanyakan bukan lokasi jam itu sekarang, melainkan asal atau identitas produsennya."
+            ]
+          },
+          {
+            "heading": "Bagaimana cara menjawabnya?",
+            "paragraphs": [
+              "Jawab dengan menyebutkan negara atau perusahaan yang menjadi asal atau pihak pembuat produk tersebut. Setelah nama negara atau perusahaan, の menghubungkannya dengan nama benda.",
+              "Contohnya, 日本の時計 berarti jam Jepang. Jika ditanya この車はどこの車ですか, kamu dapat menjawab dengan menyebutkan negara atau perusahaan asal mobil itu."
+            ],
+            "points": [
+              "Pertanyaan: これはどこの時計ですか。 = Jam ini berasal dari negara mana?",
+              "Jawaban: 日本の時計です。 = Jam Jepang."
+            ]
+          },
+          {
+            "heading": "Bedakan どこですか dan どこの KB ですか",
+            "paragraphs": [
+              "どこですか menanyakan lokasi suatu benda atau tempat. Sebaliknya, どこの + kata benda menanyakan asal atau pihak yang terkait dengan benda tersebut.",
+              "Bandingkan 銀行はどこですか (Di mana bank?) dengan これはどこの時計ですか (Jam ini berasal dari mana?). Bentuknya mirip, tetapi informasi yang diminta berbeda."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan tertukar antara どこ dan どこの. どこ menanyakan lokasi, sedangkan どこの harus diikuti kata benda untuk menanyakan asal atau pihak terkait.",
+          "Jangan mengira pertanyaan どこの時計 menanyakan posisi jam di dalam ruangan. Pertanyaan ini menanyakan negara atau perusahaan asal jam.",
+          "Jangan lupa の setelah nama negara atau perusahaan ketika menyebutkan produk, seperti 日本の時計."
         ]
       },
       {
@@ -1498,13 +1669,47 @@
             "id": "Itu kamera Korea."
           },
           {
-            "kanji": "これはイタリアの靴です。",
+            "kanji": "これはイタリアの<ruby>靴<rt>くつ</rt></ruby>です。",
             "id": "Ini sepatu dari Italia."
           },
           {
             "kanji": "これは <ruby>中国<rt>ちゅうごく</rt></ruby>の <ruby>時計<rt>とけい</rt></ruby>です。",
             "id": "Ini jam buatan Tiongkok."
           }
+        ],
+        "displayPattern": "KB1 の KB2 — Menyebutkan asal atau identitas produk",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi の pada nama produk?",
+            "paragraphs": [
+              "Pada pola ini, の menghubungkan negara atau tempat asal dengan produk yang berkaitan dengannya. Kata benda pertama menyebutkan asal atau identitas produk, sedangkan kata benda kedua menyebutkan produknya.",
+              "Contohnya, 日本の車 berarti mobil Jepang. 日本 menjelaskan asal atau identitasnya, sedangkan 車 adalah benda yang sedang dibicarakan."
+            ],
+            "points": [
+              "韓国のカメラ = kamera Korea.",
+              "イタリアの靴 = sepatu Italia.",
+              "中国の時計 = jam Tiongkok."
+            ]
+          },
+          {
+            "heading": "Jangan selalu mengartikan の sebagai “milik”",
+            "paragraphs": [
+              "Partikel の memiliki beberapa fungsi yang sudah kamu temui. Pada Bab 2, の dapat menunjukkan kepemilikan atau menjelaskan isi dan jenis. Pada bab ini, の menghubungkan tempat atau negara asal dengan produk.",
+              "Karena itu, arti yang tepat harus dilihat dari hubungan kedua kata benda. 日本の車 tidak berarti mobil yang dimiliki Jepang dalam semua konteks; biasanya maksudnya adalah mobil Jepang atau produk mobil dari Jepang."
+            ]
+          },
+          {
+            "heading": "Cara memahami urutannya",
+            "paragraphs": [
+              "Dalam bahasa Jepang, informasi asal diletakkan lebih dahulu, kemudian nama produknya. Saat menerjemahkan ke bahasa Indonesia, susun kembali agar terdengar alami, misalnya “mobil Jepang” atau “jam buatan Tiongkok”.",
+              "Ingat bahwa kata benda setelah の adalah benda utama yang sedang dibicarakan. Kata sebelum の hanya menjelaskan asal atau identitasnya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membalik urutan kata. 日本の車 berarti mobil Jepang, bukan Jepang milik mobil.",
+          "Jangan menerjemahkan の sebagai “milik” secara otomatis. Pada pola ini, の menghubungkan asal atau identitas produk.",
+          "Jangan menyimpulkan lokasi pabrik secara lebih spesifik daripada informasi yang diberikan. Frasa negara + の + produk menunjukkan asal atau identitas produk sesuai konteks."
         ]
       },
       {
@@ -1529,6 +1734,40 @@
             "kanji": "この <ruby>傘<rt>かさ</rt></ruby>は <ruby>五千円<rt>ごせんえん</rt></ruby>です。",
             "id": "Payung ini harganya 5.000 yen."
           }
+        ],
+        "displayPattern": "KB は ～円です／いくらですか — Menanyakan dan menyebut harga",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana menanyakan harga?",
+            "paragraphs": [
+              "いくら berarti “berapa harganya?”. Gunakan kata ini ketika ingin mengetahui harga suatu barang. Nama barang atau benda yang sedang ditanyakan menjadi topik, kemudian いくらですか diletakkan setelahnya.",
+              "Contohnya, この辞書はいくらですか berarti “Berapa harga kamus ini?”. この langsung diikuti kata benda 辞書 karena この tidak dapat berdiri sendiri."
+            ]
+          },
+          {
+            "heading": "Bagaimana menyebutkan harga dalam yen?",
+            "paragraphs": [
+              "Harga dalam mata uang Jepang disebutkan dengan angka yang diikuti 円. 円 adalah satuan yen, sehingga letaknya setelah jumlah angka, lalu kalimat ditutup dengan です.",
+              "Misalnya, 三千円です berarti harganya 3.000 yen. Pada contoh lain, 二万円 berarti 20.000 yen dan 五千円 berarti 5.000 yen."
+            ],
+            "points": [
+              "三千円（さんぜんえん） = 3.000 yen.",
+              "二万円（にまんえん） = 20.000 yen.",
+              "五千円（ごせんえん） = 5.000 yen."
+            ]
+          },
+          {
+            "heading": "Memilih この・その・あの saat menunjuk barang",
+            "paragraphs": [
+              "Jika ingin menanyakan harga barang tertentu sambil menunjuknya, gunakan この・その・あの sebelum nama barang. この untuk barang dekat pembicara, その untuk barang dekat lawan bicara, dan あの untuk barang yang jauh dari keduanya.",
+              "Bentuk seperti この辞書, その時計, dan あの傘 dapat menjadi topik sebelum は. Setelah itu, tambahkan いくらですか untuk menanyakan harganya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan meletakkan 円 sebelum angka. Satuan yen diletakkan setelah jumlah, misalnya 三千円.",
+          "Jangan tertukar antara いくら dan どこ. いくら menanyakan harga, sedangkan どこ menanyakan lokasi.",
+          "Jangan menulis この saja ketika ingin menunjuk sebuah benda dengan nama. Gunakan この + kata benda, seperti この辞書."
         ]
       }
     ],
@@ -1789,7 +2028,39 @@
         "imageQuery": "number",
         "imageUrl": "https://loremflickr.com/400/300/number"
       }
-    ]
+    ],
+    "learningIntro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar berbicara tentang tempat dan benda yang ada di sekitarmu. Kamu akan berlatih menunjukkan suatu tempat, memberi tahu letak benda atau fasilitas, serta menanyakan lokasi ketika belum mengetahui tempatnya.",
+        "Bahasa Jepang memiliki beberapa kelompok kata tunjuk tempat. ここ・そこ・あそこ digunakan untuk menyebut lokasi berdasarkan jarak dari pembicara dan lawan bicara. Ada juga bentuk yang lebih sopan, yaitu こちら・そちら・あちら, yang sering digunakan ketika memberi petunjuk arah atau melayani orang lain.",
+        "Kamu juga akan belajar membedakan どこ dan どこの. どこ menanyakan lokasi, sedangkan どこの yang diikuti kata benda digunakan untuk menanyakan asal atau pihak yang berkaitan dengan suatu produk. Partikel の kemudian dapat menghubungkan nama negara atau tempat dengan nama produknya.",
+        "Di bagian akhir, kamu akan belajar menanyakan dan menyebutkan harga. Kata いくら digunakan untuk menanyakan harga, sedangkan 円 adalah satuan yen yang diletakkan setelah angka. Dengan memahami pola-pola ini, kamu dapat bertanya tentang tempat, asal barang, dan harga dengan lebih tepat."
+      ],
+      "goals": [
+        "Membedakan ここ・そこ・あそこ berdasarkan posisi tempat.",
+        "Menjelaskan lokasi benda atau fasilitas dan menanyakan letaknya dengan どこ.",
+        "Menggunakan こちら・そちら・あちら untuk memberi petunjuk dengan lebih sopan.",
+        "Membedakan pertanyaan lokasi dengan pertanyaan asal produk menggunakan どこの.",
+        "Menyebutkan asal atau identitas produk menggunakan pola KB1 の KB2.",
+        "Menanyakan harga dengan いくら dan menyebutkan jumlah dalam yen."
+      ]
+    },
+    "learningConclusion": {
+      "title": "Rangkuman Bab 3",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar menunjukkan tempat, menjelaskan lokasi suatu benda atau fasilitas, menanyakan asal produk, dan berbicara tentang harga. Kata tunjuk yang tepat bergantung pada apa yang ingin ditunjukkan serta posisi benda atau tempat terhadap pembicara dan lawan bicara.",
+        "Kunci penting lainnya adalah membedakan pertanyaan lokasi dan pertanyaan asal. どこ menanyakan tempat suatu benda berada, sedangkan どこの + kata benda menanyakan negara atau perusahaan yang berkaitan dengan benda tersebut. Partikel の membantu menghubungkan asal dengan produk, sementara いくら dan 円 digunakan untuk membicarakan harga."
+      ],
+      "keyPoints": [
+        "ここ dekat pembicara, そこ dekat lawan bicara, dan あそこ jauh dari keduanya.",
+        "KB は どこですか digunakan untuk menanyakan lokasi; jawabannya dapat memakai ここ・そこ・あそこ atau nama tempat.",
+        "KB は nama tempat／lantai です dapat menyebutkan lokasi secara langsung.",
+        "こちら・そちら・あちら merupakan bentuk yang lebih sopan untuk menunjuk sisi, arah, atau tempat.",
+        "どこの + kata benda menanyakan asal atau pihak yang berkaitan dengan benda; berbeda dari どこ yang menanyakan lokasi.",
+        "Negara／tempat + の + produk menunjukkan asal atau identitas produk sesuai konteks.",
+        "いくら menanyakan harga, sedangkan 円 diletakkan setelah angka untuk menyebut jumlah yen."
+      ]
+    }
   },
   {
     "bab": 4,
