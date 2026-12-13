@@ -778,7 +778,7 @@ function RoleTooltip({
         <p className="mt-1 text-xs leading-5 text-[#E5E1D8]">{info.note}</p>
       ) : (
         explanation && (
-          <GrammarInlineText value={explanation.text} className="mt-1 block text-xs leading-5 text-[#C7C1B5]" />
+          <GrammarInlineText value={explanation.text} className="mt-1 block text-xs leading-5 text-[#C7C1B5] [&_.furigana-parenthetical-word]:font-mincho" />
         )
       )}
       {info.romaji && (
