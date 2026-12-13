@@ -43,9 +43,8 @@ export function kanaToRomaji(value: string, readParticles = true): string {
     if (readParticles && c === "は" && src.length === 1) syl = "wa";
     if (readParticles && c === "へ" && src.length === 1) syl = "e";
     if (geminate) { syl = (syl.startsWith("ch") ? "t" : syl[0]) + syl; geminate = false; }
-    if (c === "ん" && /^[aiueoy]/.test(KANA_BASE[src[i + 1]] ?? "")) syl = "n'";
+    if (c === "ん" && /^[aiueoyg]/.test(KANA_BASE[src[i + 1]] ?? "")) syl = "n'";
     out += syl;
   }
   return out;
 }
-
