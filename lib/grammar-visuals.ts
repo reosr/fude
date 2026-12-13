@@ -435,7 +435,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"あの時計",role:"topic"},{text:"は",role:"topic"},{text:"田中さんのです。",role:"predicate"}],[{text:"Jam yang di sana itu",role:"topic"},{text:" milik Tanaka.",role:"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"modifier", title:"Abu-abu — Kata penunjuk",
+      role:"modifier", title:"Jingga bata — Kata penunjuk",
       text:"この, その, dan あの harus langsung diikuti kata benda. Setelah kata benda itu, は menandai topik kalimat.",
     }],
   },
@@ -781,7 +781,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "6:4": {
     formulaSegments: [s("[Kata kerja bentuk ます: buang ます]", "action"), s(" + ましょう。", "action")],
     examples: [
-      example([{text:"少し",role:"modifier"},{text:"休みましょう。",role:"action"}],[{text:"Ayo",role:"action"},{text:" istirahat sebentar.",role:"modifier"}]),
+      example([{text:"少し",role:"modifier"},{text:"休みましょう。",role:"action"}],[{text:"Ayo istirahat",role:"action"},{text:" sebentar.",role:"modifier"}]),
       example([{text:"いっしょに",role:"relation"},{text:"昼ごはん",role:"object"},{text:"を",role:"object"},{text:"食べましょう。",role:"action"}], [{"text":"Ayo menyantap","role":"action"},{"text":" hidangan siang","role":"object"},{"text":" bersama.","role":"relation"}]),
       example([{"text":"ここ","role":"location"},{"text":"で","role":"location"},{"text":"少し","role":"modifier"},{"text":"休みましょう。","role":"action"}], [{"text":"Ayo istirahat","role":"action"},{"text":" sebentar","role":"modifier"},{"text":" di sini.","role":"location"}]),
     ],
@@ -965,25 +965,25 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "8:2": {
     formulaSegments: [s("[い-adjektiva]", "modifier"), s(" + [N]", "topic"), s("  ／  "), s("[な-adjektiva]", "modifier"), s(" + な + [N]", "topic")],
     examples: [
-      example([{text:"新しい",role:"modifier"},{text:"車",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Mobil baru.",role:"topic"}]),
-      example([{text:"静かな",role:"modifier"},{text:"町",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Kota yang tenang.",role:"topic"}]),
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"有名な",role:"modifier"},{text:"店",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" toko yang terkenal.",role:"modifier"}]),
+      example([{text:"新しい",role:"modifier"},{text:"車",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Mobil",role:"topic"},{text:" baru.",role:"modifier"}]),
+      example([{text:"静かな",role:"modifier"},{text:"町",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Kota",role:"topic"},{text:" yang tenang.",role:"modifier"}]),
+      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"有名な",role:"modifier"},{text:"店",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" adalah "},{text:"toko",role:"topic"},{text:" yang terkenal.",role:"modifier"}]),
     ],
     explanations: [{
-      role:"modifier",title:"Abu-abu — Kata yang menerangkan benda",
-      text:"Adjektiva menerangkan kata benda setelahnya. な-adjektiva memakai な sebelum kata benda, sedangkan い-adjektiva langsung diikuti kata benda.",
+      role:"modifier",title:"Jingga bata — Kata sifat yang menerangkan benda",
+      text:"Adjektiva menerangkan kata benda dan warnanya sama dengan padanannya di terjemahan: 新しい = “baru”, 静かな = “yang tenang”, 有名な = “yang terkenal”. Pada kata benda yang diterangkan (車, 町, 店), warnanya mengikuti kata benda itu sendiri, bukan adjektiva. Pada terjemahan, adjektiva yang menempel pada kata benda sering menjadi “yang …”. な-adjektiva memakai な sebelum kata benda, sedangkan い-adjektiva langsung diikuti kata benda.",
     }],
   },
   "8:3": {
     formulaSegments: [s("とても／あまり", "modifier"), s(" + [adjektiva]", "predicate")],
     examples: [
-      example([{text:"日本",role:"topic"},{text:"は",role:"topic"},{text:"とても",role:"modifier"},{text:"便利",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Jepang",role:"topic"},{text:" sangat nyaman.",role:"predicate"}]),
-      example([{text:"この部屋",role:"topic"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"広くない",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Kamar ini",role:"topic"},{text:" tidak terlalu luas.",role:"predicate"}]),
-      example([{text:"大阪",role:"topic"},{text:"は",role:"topic"},{text:"とても",role:"modifier"},{text:"にぎやか",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Osaka",role:"topic"},{text:" sangat ramai.",role:"predicate"}]),
-      example([{text:"この映画",role:"topic"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"おもしろくない",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Film ini",role:"topic"},{text:" tidak terlalu menarik.",role:"predicate"}]),
+      example([{text:"日本",role:"topic"},{text:"は",role:"topic"},{text:"とても",role:"modifier"},{text:"便利",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Jepang",role:"topic"},{text:" sangat",role:"modifier"},{text:" nyaman.",role:"predicate"}]),
+      example([{text:"この部屋",role:"topic"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"広くない",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Kamar ini",role:"topic"},{text:" tidak terlalu",role:"modifier"},{text:" luas.",role:"predicate"}]),
+      example([{text:"大阪",role:"topic"},{text:"は",role:"topic"},{text:"とても",role:"modifier"},{text:"にぎやか",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Osaka",role:"topic"},{text:" sangat",role:"modifier"},{text:" ramai.",role:"predicate"}]),
+      example([{text:"この映画",role:"topic"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"おもしろくない",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Film ini",role:"topic"},{text:" tidak terlalu",role:"modifier"},{text:" menarik.",role:"predicate"}]),
     ],
     explanations: [{
-      role:"modifier",title:"Abu-abu — Kata keterangan tingkat",
+      role:"modifier",title:"Jingga bata — Kata keterangan tingkat",
       text:"とても berarti sangat dan dipakai untuk memperkuat sifat positif. あまり dipakai bersama bentuk negatif untuk berarti tidak terlalu.",
     }],
   },
@@ -1052,7 +1052,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"音楽",role:"subject"},{text:"が",role:"subject"},{text:"好き",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" suka",role:"predicate"},{text:" musik.",role:"subject"}]),
       example([{text:"弟",role:"topic"},{text:"は",role:"topic"},{text:"野菜",role:"subject"},{text:"が",role:"subject"},{text:"嫌い",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Adik laki-laki saya",role:"topic"},{text:" tidak suka",role:"predicate"},{text:" sayuran.",role:"subject"}]),
-      example([{text:"魚",role:"subject"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"好きじゃありません。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" tidak terlalu suka",role:"predicate"},{text:" ikan.",role:"subject"}]),
+      example([{text:"魚",role:"subject"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"好きじゃありません。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" tidak terlalu",role:"modifier"},{text:" suka",role:"predicate"},{text:" ikan.",role:"subject"}]),
     ],
     explanations: [TOPIC_NOTE, {
       role:"subject",title:"Merah muda — Hal yang menjadi fokus dengan が",
@@ -1074,7 +1074,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "9:2": {
     formulaSegments: [s("[Orang/topik]", "topic"), s(" + は", "topic"), s(" + [hal yang dipahami]", "subject"), s(" + が", "subject"), s(" + 分かります。", "action")],
     examples: [
-      example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"日本語",role:"subject"},{text:"が",role:"subject"},{text:"少し",role:"modifier"},{text:"分かります。",role:"action"}],[{text:"Saya",role:"topic"},{text:" sedikit mengerti",role:"action"},{text:" bahasa Jepang.",role:"subject"}]),
+      example([{text:"私",role:"topic"},{text:"は",role:"topic"},{text:"日本語",role:"subject"},{text:"が",role:"subject"},{text:"少し",role:"modifier"},{text:"分かります。",role:"action"}],[{text:"Saya",role:"topic"},{text:" sedikit",role:"modifier"},{text:" mengerti",role:"action"},{text:" bahasa Jepang.",role:"subject"}]),
       example([{text:"この漢字",role:"subject"},{text:"が",role:"subject"},{text:"よく分かりません。",role:"action"}],[{text:"Saya tidak begitu mengerti",role:"action"},{text:" kanji ini.",role:"subject"}]),
       example([{"text":"弟","role":"topic"},{"text":"は","role":"topic"},{"text":"漢字","role":"subject"},{"text":"が","role":"subject"},{"text":"よく","role":"modifier"},{"text":"分かります。","role":"action"}], [{"text":"Adik laki-laki saya","role":"topic"},{"text":" memahami","role":"action"},{"text":" kanji","role":"subject"},{"text":" dengan baik.","role":"modifier"}]),
     ],
