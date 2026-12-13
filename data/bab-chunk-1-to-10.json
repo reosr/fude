@@ -6517,10 +6517,10 @@
     "tips": "<b>あります:</b> benda mati/tumbuhan; <b>います:</b> manusia/hewan. <br><b>に</b> menandai lokasi keberadaan; <b>が</b> menandai hal yang ada. <br><b>Kata posisi:</b> 上, 下, 前, 後ろ, 中, 外, 右, 左, 隣, 近く, 間. <br><b>Pengayaan:</b> 横 dan そば juga dapat dipakai untuk menyatakan posisi samping/dekat. Untuk “di antara A dan B”: AとBの間. <br><b>や～など</b> menyebut beberapa contoh, bukan daftar lengkap.<br><b>Catatan urutan:</b> urutan inti Bab 10 adalah keberadaan benda → keberadaan orang/hewan → posisi → lokasi benda → lokasi orang/hewan. や～など dicatat setelah pola inti sebagai ungkapan pendukung yang muncul saat menyebut contoh benda.",
     "grammar": [
       {
-        "pattern": "Tempat に benda が あります — Menyatakan keberadaan benda atau tumbuhan",
+        "pattern": "Tempat に benda が あります — Di tempat ada benda/tumbuhan",
         "formula": "[Lokasi] + に + [benda/tumbuhan yang ada] + が + あります。<br>Pertanyaan: [Lokasi] + に + 何（なに）+ が + ありますか。",
         "meaning": "Di tempat ada benda/tumbuhan",
-        "explanation": "あります menyatakan keberadaan benda mati, tumbuhan, atau hal yang tidak bergerak sendiri. に menandai lokasi keberadaan, sedangkan が menandai benda yang ada. Urutannya penting: lokasi + に, lalu benda + が, kemudian あります. Pola ini menjawab pertanyaan “apa yang ada di tempat itu?”.",
+        "explanation": "あります digunakan untuk menyatakan bahwa benda atau tumbuhan ada di suatu tempat. に menandai lokasi keberadaan, sedangkan が menandai benda atau tumbuhan yang keberadaannya sedang diperkenalkan.",
         "examples": [
           {
             "kanji": "<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>本<rt>ほん</rt></ruby>が あります。",
@@ -6538,13 +6538,45 @@
             "kanji": "<ruby>庭<rt>にわ</rt></ruby>に <ruby>木<rt>き</rt></ruby>があります。",
             "id": "Di taman ada pohon."
           }
+        ],
+        "displayPattern": "KB1 に KB2 が あります — Menyatakan keberadaan benda atau tumbuhan",
+        "teachingSections": [
+          {
+            "heading": "Kapan pola ini digunakan?",
+            "paragraphs": [
+              "Gunakan pola ini ketika kamu ingin memberi tahu bahwa sesuatu ada atau tersedia di suatu tempat. Fokus pertanyaannya adalah “apa yang ada di tempat itu?”. Misalnya, kamu ingin mengatakan bahwa ada buku di atas meja atau ada televisi di kamar.",
+              "Dalam bahasa Jepang, kalimat keberadaan ini biasanya dimulai dengan tempat, lalu menyebutkan benda yang ada di sana, dan diakhiri あります. Susunan tersebut membantu pendengar mengetahui lokasi lebih dahulu, kemudian hal yang ditemukan di lokasi itu."
+            ]
+          },
+          {
+            "heading": "Memahami fungsi setiap bagian",
+            "points": [
+              "KB1 adalah tempat atau lokasi, misalnya 机の上 (di atas meja) atau 部屋 (kamar).",
+              "に adalah partikel yang menandai lokasi tempat benda itu berada. Pada pola ini, に tidak menunjukkan tempat melakukan suatu kegiatan.",
+              "KB2 adalah benda atau tumbuhan yang keberadaannya diberitahukan. が menandai KB2 sebagai hal yang ada.",
+              "あります adalah kata kerja untuk menyatakan keberadaan benda mati dan tumbuhan. Bentuk ini merupakan bentuk sopan."
+            ]
+          },
+          {
+            "heading": "Cara menyusun dan menanyakan keberadaan",
+            "paragraphs": [
+              "Susun tempat + に terlebih dahulu, lanjutkan dengan benda + が, lalu tutup dengan あります. Contohnya, 机の上に本があります berarti “Di atas meja ada buku.”",
+              "Untuk bertanya benda apa yang ada di suatu tempat, gunakan 何（なに） sebelum が: 冷蔵庫に何がありますか。Artinya, “Apa yang ada di kulkas?”",
+              "Pola ini memperkenalkan sesuatu yang ada di lokasi. Kalau bendanya sudah diketahui dan kamu ingin menyebutkan lokasinya, gunakan pola は ... にあります pada bagian berikutnya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai で untuk lokasi keberadaan pada pola ini. に menandai tempat benda berada; で biasanya menandai tempat suatu kegiatan dilakukan.",
+          "Untuk memperkenalkan benda yang ada, gunakan が setelah benda. は dapat mengubah fokus menjadi topik yang sudah diketahui.",
+          "Jangan memakai います untuk benda atau tumbuhan. Pada pola dasar ini, benda dan tumbuhan menggunakan あります."
         ]
       },
       {
-        "pattern": "Tempat に orang/hewan が います — Menyatakan keberadaan orang atau hewan",
+        "pattern": "Tempat に orang/hewan が います — Di tempat ada orang/hewan",
         "formula": "[Lokasi] + に + [orang/hewan yang ada] + が + います。<br>Pertanyaan: [Lokasi] + に + 誰（だれ）／何（なに）+ が + いますか。",
         "meaning": "Di tempat ada orang/hewan",
-        "explanation": "います dipakai untuk menyatakan keberadaan manusia dan hewan. Polanya sama dengan あります: lokasi + に, orang/hewan + が, lalu います. Perbedaan utamanya adalah jenis yang keberadaannya dinyatakan: benda/tumbuhan memakai あります; manusia/hewan memakai います.",
+        "explanation": "います digunakan untuk menyatakan keberadaan manusia dan hewan. Susunannya sama dengan あります: lokasi + に, lalu orang atau hewan + が, kemudian います.",
         "examples": [
           {
             "kanji": "<ruby>部屋<rt>へや</rt></ruby>に <ruby>猫<rt>ねこ</rt></ruby>が います。",
@@ -6562,13 +6594,45 @@
             "kanji": "<ruby>学校<rt>がっこう</rt></ruby>に <ruby>先生<rt>せんせい</rt></ruby>がいます。",
             "id": "Di sekolah ada guru."
           }
+        ],
+        "displayPattern": "KB1 に KB2 が います — Menyatakan keberadaan orang atau hewan",
+        "teachingSections": [
+          {
+            "heading": "Kapan menggunakan います?",
+            "paragraphs": [
+              "Gunakan pola ini ketika ingin memberi tahu bahwa seseorang atau seekor hewan ada di suatu tempat. Misalnya, “Di kamar ada kucing” atau “Di kelas ada pelajar”.",
+              "Perbedaan utama dengan pola あります adalah jenis yang keberadaannya sedang dibicarakan. Untuk manusia dan hewan, bahasa Jepang memakai います."
+            ]
+          },
+          {
+            "heading": "Memahami fungsi setiap bagian",
+            "points": [
+              "KB1 menunjukkan lokasi, seperti 部屋 (kamar), 教室 (kelas), atau 学校 (sekolah).",
+              "に menandai lokasi tempat manusia atau hewan berada.",
+              "KB2 menyebutkan manusia atau hewan yang ada di lokasi tersebut. が menandai siapa atau apa yang keberadaannya sedang diinformasikan.",
+              "います adalah kata kerja sopan untuk menyatakan keberadaan manusia dan hewan."
+            ]
+          },
+          {
+            "heading": "Membuat pertanyaan tentang siapa atau apa yang ada",
+            "paragraphs": [
+              "Susunannya tetap lokasi + に + orang/hewan + が + います. Contohnya, 部屋に猫がいます berarti “Di kamar ada kucing.”",
+              "Untuk menanyakan orang yang ada di tempat tertentu, gunakan 誰（だれ）: 公園に誰がいますか。Artinya, “Siapa yang ada di taman?”. Jika menanyakan apa yang ada, termasuk hewan yang belum diketahui jenisnya, kamu dapat memakai 何（なに）.",
+              "Ingat, pola ini memperkenalkan keberadaan orang atau hewan. Jika orang atau hewannya sudah menjadi topik dan kamu ingin menjelaskan lokasinya, gunakan は ... にいます."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai あります untuk manusia atau hewan. Gunakan います.",
+          "Jangan menukar fungsi partikel: に menandai lokasi, sedangkan が menandai orang atau hewan yang ada.",
+          "Jangan mengira います hanya dipakai untuk manusia. Hewan juga menggunakan います."
         ]
       },
       {
-        "pattern": "N1 の posisi に N2 が あります／います — Menyatakan posisi benda atau makhluk hidup",
+        "pattern": "N1 の posisi に N2 が あります／います — Di [posisi] N1 ada N2",
         "formula": "[Benda acuan] + の + [kata posisi] + に + [N yang berada di posisi tersebut] + が + あります／います。<br>Untuk “di antara A dan B”: A + と + B + の + 間（あいだ）+ に。",
         "meaning": "Di [posisi] N1 ada N2",
-        "explanation": "Untuk menjelaskan posisi relatif, gabungkan kata benda acuan dengan kata posisi memakai の, lalu tambahkan に. Kata posisi yang umum: 上（うえ）atas, 下（した）bawah, 前（まえ）depan, 後ろ（うしろ）belakang, 中（なか）dalam, 外（そと）luar, 右（みぎ）kanan, 左（ひだり）kiri, 隣（となり）sebelah/bersebelahan, 近く（ちかく）dekat, dan 間（あいだ）di antara. 横（よこ）dan そば juga dapat dipakai untuk menyatakan sisi/dekat sebagai ungkapan tambahan. Untuk 間, sebutkan dua acuan dengan と: AとBの間. Pilih あります atau います sesuai jenis N2.",
+        "explanation": "Untuk menyatakan posisi relatif, gabungkan benda acuan dengan kata posisi memakai の, lalu tambahkan に. Setelah lokasi tersebut, sebutkan benda, manusia, atau hewan yang berada di sana dan pilih あります／います sesuai jenisnya.",
         "examples": [
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>に <ruby>銀行<rt>ぎんこう</rt></ruby>が あります。",
@@ -6586,13 +6650,46 @@
             "kanji": "<ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>隣<rt>となり</rt></ruby>に <ruby>郵便局<rt>ゆうびんきょく</rt></ruby>があります。",
             "id": "Di sebelah bank ada kantor pos."
           }
+        ],
+        "displayPattern": "KB1 の kata posisi に KB2 が あります／います — Menyatakan posisi",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana membentuk frasa posisi?",
+            "paragraphs": [
+              "Kata posisi seperti 上（うえ, atas）, 下（した, bawah）, 前（まえ, depan）, 後ろ（うしろ, belakang）, 中（なか, dalam）, dan 外（そと, luar） dapat digabungkan dengan benda acuan memakai の.",
+              "Contohnya, 机の上 berarti “bagian atas meja” atau “di atas meja”. Setelah frasa posisi itu, tambahkan に untuk menandai lokasi keberadaan."
+            ]
+          },
+          {
+            "heading": "Memahami kata posisi yang sering dipakai",
+            "points": [
+              "上 = atas; 下 = bawah; 前 = depan; 後ろ = belakang.",
+              "中 = dalam; 外 = luar; 右 = kanan; 左 = kiri.",
+              "隣 = tepat di sebelah atau bersebelahan; 近く = dekat, tetapi tidak harus tepat berdampingan.",
+              "間 = di antara. Untuk menyebut posisi di antara dua tempat, sebutkan kedua acuan dengan と, misalnya 銀行と病院の間.",
+              "横 dan そば juga dapat berarti di samping/dekat. Keduanya merupakan ungkapan tambahan yang bisa kamu temui."
+            ]
+          },
+          {
+            "heading": "Memilih あります atau います",
+            "paragraphs": [
+              "Setelah frasa posisi + に, sebutkan hal yang berada di sana dengan が. Jika yang berada di sana benda atau tumbuhan, gunakan あります; jika manusia atau hewan, gunakan います.",
+              "Contoh: 駅の前に銀行があります berarti “Di depan stasiun ada bank.” Sementara itu, 机の下に猫がいます berarti “Di bawah meja ada kucing.”",
+              "Jadi, kata posisi menjelaskan di mana sesuatu berada, sedangkan あります／います menjelaskan keberadaannya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menghilangkan の pada pola dasar benda acuan + kata posisi. Bentuknya 机の上, bukan 机上 untuk pola yang sedang dipelajari.",
+          "Untuk makna “di antara A dan B”, jangan hanya menyebut satu acuan. Gunakan AとBの間.",
+          "Jangan memilih あります／います berdasarkan lokasi. Pilih berdasarkan hal yang berada di lokasi itu: benda/tumbuhan memakai あります, manusia/hewan memakai います."
         ]
       },
       {
-        "pattern": "N は [lokasi] に あります — Menyatakan lokasi benda atau tumbuhan",
+        "pattern": "N は [lokasi] に あります（lokasi benda/tumbuhan） — N berada di lokasi ... / Di mana N berada?",
         "formula": "[Benda/tumbuhan yang sudah diketahui] + は + [lokasi] + に + あります。<br>Pertanyaan: [N] + は + どこ + に + ありますか。",
         "meaning": "N berada di lokasi ... / Di mana N berada?",
-        "explanation": "Gunakan pola ini ketika benda atau tumbuhan yang dibicarakan sudah diketahui, lalu pembicara menjelaskan lokasinya. は menandai benda sebagai topik, sedangkan に menandai lokasi keberadaan. Pertanyaan lokasinya memakai どこにありますか. Berbeda dari pola lokasi に N が あります yang berfokus pada apa yang ada di suatu tempat.",
+        "explanation": "Gunakan pola ini ketika benda atau tumbuhan yang dibicarakan sudah diketahui. は menjadikan benda tersebut sebagai topik, lalu に menunjukkan lokasi tempat benda itu berada.",
         "examples": [
           {
             "kanji": "<ruby>本<rt>ほん</rt></ruby>は <ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に あります。",
@@ -6610,13 +6707,45 @@
             "kanji": "かぎは <ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>にあります。",
             "id": "Kunci berada di atas meja."
           }
+        ],
+        "displayPattern": "KB は lokasi に あります — Menyebutkan lokasi benda atau tumbuhan",
+        "teachingSections": [
+          {
+            "heading": "Apa bedanya dengan pola “di tempat ada benda”?",
+            "paragraphs": [
+              "Pada pola sebelumnya, lokasi disebut lebih dahulu untuk menjawab “apa yang ada di sini?”. Pada pola ini, bendanya disebut lebih dahulu karena kita sudah tahu benda apa yang sedang dibicarakan, lalu kita menjelaskan lokasinya.",
+              "Bandingkan: 机の上に本があります = “Di atas meja ada buku.” 本は机の上にあります = “Buku berada di atas meja.” Informasinya mirip, tetapi fokus kalimatnya berbeda."
+            ]
+          },
+          {
+            "heading": "Memahami は dan に",
+            "points": [
+              "KB adalah benda atau tumbuhan yang sudah diketahui dan menjadi topik pembicaraan.",
+              "は menandai topik. Bentuk tulisnya は, tetapi dibaca wa ketika berfungsi sebagai partikel.",
+              "Frasa lokasi menjelaskan tempat benda berada. Jika lokasinya berupa gabungan benda acuan dan kata posisi, gunakan の, misalnya 机の上.",
+              "に menandai lokasi keberadaan, sedangkan あります menyatakan bahwa benda atau tumbuhan tersebut berada di sana."
+            ]
+          },
+          {
+            "heading": "Menanyakan lokasi benda",
+            "paragraphs": [
+              "Untuk menanyakan di mana suatu benda berada, gunakan どこにありますか setelah topik: トイレはどこにありますか。Artinya, “Toilet berada di mana?”",
+              "Jawaban dapat langsung menyebutkan lokasi, misalnya トイレは駅の前にあります = “Toilet berada di depan stasiun.”",
+              "Ingat urutannya: benda yang sudah diketahui + は + lokasi + に + あります."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan tertukar antara は dan が. Dalam pola ini benda yang sudah diketahui dijadikan topik dengan は; pola pengenalan keberadaan memakai が.",
+          "Jangan menggunakan で untuk menyebutkan lokasi tempat benda berada. Gunakan に.",
+          "Jangan menambahkan あります di depan lokasi. Letakkan lokasi sebelum あります."
         ]
       },
       {
-        "pattern": "N は [lokasi] に います — Menyatakan lokasi orang atau hewan",
+        "pattern": "N は [lokasi] に います（lokasi manusia/hewan） — N berada di lokasi ... / Di mana N berada?",
         "formula": "[Manusia/hewan yang sudah diketahui] + は + [lokasi] + に + います。<br>Pertanyaan: [orang/hewan] + は + どこ + に + いますか。",
         "meaning": "N berada di lokasi ... / Di mana N berada?",
-        "explanation": "Gunakan pola ini ketika manusia atau hewan yang dibicarakan sudah diketahui, lalu pembicara menyebutkan lokasinya. は menandai orang/hewan sebagai topik; に menandai lokasi; います menyatakan keberadaan makhluk hidup. Jangan memakai あります untuk manusia atau hewan.",
+        "explanation": "Gunakan pola ini ketika manusia atau hewan yang dibicarakan sudah diketahui, lalu kamu ingin menyampaikan lokasinya. は menandai topik, に menandai lokasi, dan います menyatakan keberadaan makhluk hidup.",
         "examples": [
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>事務所<rt>じむしょ</rt></ruby>に います。",
@@ -6634,13 +6763,45 @@
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は <ruby>教室<rt>きょうしつ</rt></ruby>にいます。",
             "id": "Guru berada di kelas."
           }
+        ],
+        "displayPattern": "KB は lokasi に います — Menyebutkan lokasi manusia atau hewan",
+        "teachingSections": [
+          {
+            "heading": "Kapan memakai pola ini?",
+            "paragraphs": [
+              "Pola ini dipakai untuk menjawab pertanyaan “orang atau hewan itu ada di mana?”. Karena orang atau hewannya sudah menjadi hal yang dibicarakan, sebutkan terlebih dahulu siapa atau apa yang dimaksud.",
+              "Contohnya, 田中さんは事務所にいます berarti “Tanaka berada di kantor.” Kucingは部屋にいます berarti “Kucing berada di kamar.”"
+            ]
+          },
+          {
+            "heading": "Memahami fungsi setiap bagian",
+            "points": [
+              "KB adalah manusia atau hewan yang lokasinya ingin dijelaskan.",
+              "は menandai KB sebagai topik pembicaraan.",
+              "Frasa lokasi menyebutkan tempatnya. に menandai lokasi keberadaan, bukan tempat melakukan kegiatan.",
+              "います menyatakan keberadaan manusia dan hewan. Bentuk ini dipakai menggantikan あります untuk jenis makhluk hidup tersebut."
+            ]
+          },
+          {
+            "heading": "Menanyakan dan menjawab lokasi",
+            "paragraphs": [
+              "Untuk bertanya, gunakan topik + は + どこにいますか. Contohnya, 子供たちはどこにいますか = “Anak-anak berada di mana?”",
+              "Jawab dengan menyebutkan lokasinya, misalnya 子供たちは教室にいます = “Anak-anak berada di kelas.”",
+              "Pola ini sejajar dengan pola lokasi benda, tetapi kata kerja akhirnya berbeda: manusia/hewan menggunakan います."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai あります untuk manusia atau hewan. Gunakan います.",
+          "Jangan memakai が jika maksudnya menjadikan orang/hewan yang sudah diketahui sebagai topik lokasi. Pola ini menggunakan は.",
+          "Jangan mengira どこにいますか menanyakan siapa. どこ menanyakan tempat; 誰 menanyakan orang."
         ]
       },
       {
-        "pattern": "N1 や N2 など — Menyebutkan beberapa contoh (ungkapan pendukung)",
+        "pattern": "Ungkapan pendukung (bukan pola inti): N1 や N2 など — Ada N1, N2, dan sebagainya",
         "formula": "[Contoh benda 1] + や + [contoh benda 2] + （など）+ が + あります／います。<br>や = beberapa contoh; など = dan sebagainya.",
         "meaning": "Ada N1, N2, dan sebagainya",
-        "explanation": "や digunakan untuk menyebut beberapa contoh dari kelompok yang lebih luas, bukan daftar lengkap. など dapat ditambahkan untuk menegaskan makna “dan sebagainya”. Berbeda dari と yang biasanya menyebut anggota daftar secara lengkap dalam konteks kalimat. Ungkapan や sering muncul ketika menjelaskan benda-benda yang ada di suatu tempat.",
+        "explanation": "や digunakan untuk menyebutkan beberapa contoh dari kelompok yang lebih luas. など dapat ditambahkan untuk menegaskan arti “dan sebagainya”. Ungkapan ini merupakan pendukung ketika menjelaskan hal-hal yang ada di suatu tempat.",
         "examples": [
           {
             "kanji": "<ruby>部屋<rt>へや</rt></ruby>に <ruby>机<rt>つくえ</rt></ruby>や ベッドなどが あります。",
@@ -6651,13 +6812,44 @@
             "id": "Di taman ada pohon, bunga, dan sebagainya."
           },
           {
-            "kanji": "教室には机や椅子などがあります。",
+            "kanji": "<ruby>教室<rt>きょうしつ</rt></ruby>には<ruby>机<rt>つくえ</rt></ruby>や<ruby>椅子<rt>いす</rt></ruby>などがあります。",
             "id": "Di kelas ada meja, kursi, dan sebagainya."
           },
           {
             "kanji": "スーパーには <ruby>野菜<rt>やさい</rt></ruby>や <ruby>果物<rt>くだもの</rt></ruby>などがあります。",
             "id": "Di supermarket ada sayuran, buah-buahan, dan sebagainya."
           }
+        ],
+        "displayPattern": "KB1 や KB2 など — Menyebutkan beberapa contoh",
+        "teachingSections": [
+          {
+            "heading": "Mengapa memakai や?",
+            "paragraphs": [
+              "Ketika menyebutkan benda-benda yang ada, kamu tidak selalu ingin membuat daftar lengkap. Kamu mungkin hanya ingin memberikan dua atau beberapa contoh, lalu membiarkan pendengar memahami bahwa masih ada benda lain.",
+              "や membantu menunjukkan bahwa kata benda yang disebutkan hanyalah sebagian contoh. Karena itu, kalimat 部屋に机やベッドがあります dapat dipahami sebagai “Di kamar ada meja, tempat tidur, dan benda-benda lainnya.”"
+            ]
+          },
+          {
+            "heading": "Perbedaan や, と, dan など",
+            "points": [
+              "や menghubungkan beberapa contoh yang disebutkan, tetapi tidak menyatakan bahwa daftarnya sudah lengkap.",
+              "と biasanya dipakai ketika menyebutkan anggota daftar yang dimaksud secara lengkap dalam konteks kalimat. Misalnya, 机と椅子 berarti meja dan kursi yang sedang disebutkan.",
+              "など dapat diletakkan setelah contoh untuk memberi nuansa “dan sebagainya”. Bentuk 机や椅子など berarti meja, kursi, dan benda lain sejenisnya."
+            ]
+          },
+          {
+            "heading": "Menggabungkan dengan pola keberadaan",
+            "paragraphs": [
+              "Susun lokasi + に, lalu contoh benda + や + contoh benda lain + など, kemudian が + あります／います. Contohnya, 公園に木や花などがあります.",
+              "Karena ungkapan ini hanya memberi contoh, jangan mengartikannya sebagai daftar seluruh benda yang ada di tempat tersebut.",
+              "Materi ini merupakan ungkapan pendukung Bab 10. Pahami dulu pola keberadaan dengan あります dan います, lalu gunakan や～など untuk menambahkan contoh."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap や sama dengan daftar lengkap yang selalu dinyatakan oleh と. や hanya menyebutkan beberapa contoh.",
+          "Jangan menambahkan は setelah daftar yang sedang diperkenalkan dalam pola keberadaan dasar. Gunakan が sebelum あります／います.",
+          "Jangan mengira など wajib ada setiap kali memakai や. や dapat digunakan tanpa など."
         ]
       }
     ],
@@ -6902,6 +7094,40 @@
         "imageQuery": "woman",
         "imageUrl": "https://loremflickr.com/400/300/woman"
       }
-    ]
+    ],
+    "intro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar menjelaskan bahwa sesuatu ada di suatu tempat, serta menyebutkan lokasi benda, manusia, atau hewan. Materi ini sering dipakai dalam percakapan sehari-hari, misalnya ketika menjelaskan isi kamar, mencari suatu benda, atau menanyakan seseorang sedang berada di mana.",
+        "Ada dua kata kerja penting untuk menyatakan keberadaan: あります untuk benda dan tumbuhan, serta います untuk manusia dan hewan. Keduanya menggunakan partikel に untuk menunjukkan lokasi, tetapi bagian yang menjelaskan hal yang ada biasanya ditandai dengan が.",
+        "Setelah memahami kalimat keberadaan, kamu akan belajar menyebutkan posisi seperti atas, bawah, depan, belakang, dan di antara. Kamu juga akan membedakan kalimat yang berfokus pada “apa yang ada di suatu tempat” dengan kalimat yang berfokus pada “benda atau orang itu berada di mana”.",
+        "Di bagian akhir, kamu akan mengenal や～など sebagai ungkapan pendukung untuk menyebutkan beberapa contoh, bukan seluruh daftar. Pahami pola keberadaan terlebih dahulu, lalu gunakan ungkapan ini untuk memberikan contoh."
+      ],
+      "goals": [
+        "Menyatakan keberadaan benda dan tumbuhan dengan あります.",
+        "Menyatakan keberadaan manusia dan hewan dengan います.",
+        "Menggunakan に dan が sesuai fungsi masing-masing.",
+        "Menyebutkan posisi benda atau makhluk hidup menggunakan の dan kata posisi.",
+        "Membedakan pola “di tempat ada sesuatu” dari pola “sesuatu berada di suatu tempat”.",
+        "Menanyakan dan menjawab lokasi menggunakan どこ.",
+        "Menyebutkan beberapa contoh dengan や～など."
+      ]
+    },
+    "conclusion": {
+      "title": "Rangkuman Bab 10",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar bahwa bahasa Jepang membedakan kata kerja keberadaan berdasarkan jenis yang dibicarakan. Benda dan tumbuhan menggunakan あります, sedangkan manusia dan hewan menggunakan います. Keduanya dapat dipakai dengan に untuk menunjukkan lokasi.",
+        "Kamu juga belajar bahwa susunan kalimat berubah sesuai fokus informasi. Jika ingin menjelaskan apa yang ada di suatu tempat, sebutkan lokasi lebih dahulu dan gunakan が untuk hal yang ada. Jika bendanya sudah diketahui dan kamu ingin menyebut lokasinya, jadikan benda itu topik dengan は.",
+        "Kata posisi seperti 上, 下, 前, 後ろ, 中, 外, 隣, 近く, dan 間 membantu menjelaskan letak secara lebih tepat. Sementara itu, や～など berguna untuk memberikan beberapa contoh tanpa menyatakan bahwa daftar tersebut lengkap."
+      ],
+      "keyPoints": [
+        "あります digunakan untuk keberadaan benda dan tumbuhan; います digunakan untuk manusia dan hewan.",
+        "に menandai lokasi keberadaan. が menandai benda, manusia, atau hewan yang keberadaannya diperkenalkan.",
+        "N1 の posisi に N2 が あります／います menjelaskan posisi relatif suatu benda atau makhluk hidup.",
+        "Tempat に N が あります／います berfokus pada apa yang ada di suatu tempat.",
+        "N は lokasi に あります／います berfokus pada lokasi benda, manusia, atau hewan yang sudah diketahui.",
+        "どこ menanyakan tempat; 誰 menanyakan orang.",
+        "や menyebutkan beberapa contoh, sedangkan など menambahkan makna “dan sebagainya”."
+      ]
+    }
   }
 ]
