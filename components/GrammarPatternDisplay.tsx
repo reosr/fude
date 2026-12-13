@@ -342,6 +342,22 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   return [segment];
 }
 
+/** Keluarkan tanda + dari blok berwarna khusus pada tampilan rumus. */
+function splitFormulaPlusSeparators(segments: GrammarColorSegment[]): GrammarColorSegment[] {
+  return segments.flatMap((segment) => {
+    if (!segment.text.includes("+")) return [segment];
+
+    return segment.text
+      .split(/(\s*\+\s*)/g)
+      .filter((part) => part.length > 0)
+      .map((part) =>
+        /^\s*\+\s*$/u.test(part)
+          ? { text: part }
+          : { ...segment, text: part },
+      );
+  });
+}
+
 /** Gabungkan segmen sejenis dan tempelkan tanda baca ke segmen sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const out: GrammarColorSegment[] = [];
@@ -732,7 +748,10 @@ function ColorSegments({
         ? "text-base md:text-lg font-semibold"
         : "text-xl md:text-2xl font-bold";
   const fontClass = size === "translation" ? "" : "font-mincho";
-  const chunks = useMemo(() => mergeSegments(segments), [segments]);
+  const chunks = useMemo(() => {
+    const merged = mergeSegments(segments);
+    return size === "formula" ? splitFormulaPlusSeparators(merged) : merged;
+  }, [segments, size]);
 
   const wrapRef = useRef<HTMLSpanElement>(null);
   const measureRef = useRef<HTMLSpanElement>(null);
