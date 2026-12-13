@@ -3429,7 +3429,7 @@
         "pattern": "N は KS-い／KS-な です — Menyatakan sifat atau keadaan",
         "formula": "[Topik] + は + [KS-い] + です。<br>[Topik] + は + [KS-な] + です。<br>Contoh: 高いです／静かです。",
         "meaning": "N bersifat ...",
-        "explanation": "Bab ini memperkenalkan dua kelompok kata sifat. KS-い umumnya berakhir dengan い dan langsung dipakai sebelum です, misalnya 高いです. KS-な tidak membutuhkan な sebelum です, misalnya 静かです. Perhatikan bahwa きれい dan ゆうめい termasuk KS-な meskipun berakhir dengan bunyi い.",
+        "explanation": "Dalam materi ini, KS berarti kata sifat. Ada dua kelompok: KS-い, yaitu kata sifat yang umumnya berakhiran い; dan KS-な, yaitu kata sifat yang memakai な ketika menerangkan kata benda. Saat dipakai sebagai predikat sebelum です, keduanya tidak memakai な, misalnya 高いです dan 静かです. Perhatikan bahwa きれい dan ゆうめい termasuk KS-な meskipun berakhir dengan bunyi い.",
         "examples": [
           {
             "kanji": "<ruby>富士山<rt>ふじさん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>いです。",

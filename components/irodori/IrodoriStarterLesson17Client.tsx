@@ -215,7 +215,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
             pattern: "N／ナA-じゃなかったです ／ イA-くなかったです",
             example: <><ruby>店<rt>みせ</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みじゃなかったです。／ <ruby>映画<rt>えいが</rt></ruby>はおもしろくなかったです。／ <ruby>公園<rt>こうえん</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かじゃなかったです。</>,
             romaji: "Mise wa yasumi ja nakatta desu. / Eiga wa omoshiroku nakatta desu. / Kouen wa shizuka ja nakatta desu.",
-            note: "Untuk nomina dan na-adjective, gunakan じゃなかったです. Untuk i-adjective, ubah い menjadi くなかったです. Bentuk yang lebih formal じゃありませんでした dan くありませんでした juga ada.",
+            note: "Untuk nomina dan KS-な, gunakan じゃなかったです. Untuk KS-い, ubah い menjadi くなかったです. Bentuk yang lebih formal じゃありませんでした dan くありませんでした juga ada.",
           },
         ].map((item) => (
           <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">

@@ -225,14 +225,14 @@ const practiceTasks: Task[] = [
     explanation: <>kata sifat -i langsung diikuti kata benda: <ruby>広<rt>ひろ</rt></ruby>い<ruby>公園<rt>こうえん</rt></ruby>.</>,
   },
   {
-    prompt: <>Manakah yang merupakan na-adjective untuk “indah / bersih”?</>,
+    prompt: <>Manakah yang merupakan KS-な untuk “indah / bersih”?</>,
     options: [
       { key: "a", label: "きれい" },
       { key: "b", label: "高い" },
       { key: "c", label: "古い" },
     ],
     answer: "a",
-    explanation: <>きれい adalah na-adjective. Sebelum kata benda bentuknya 「きれいなN」.</>,
+    explanation: <>きれい adalah KS-な. Sebelum kata benda bentuknya 「きれいなN」.</>,
   },
   {
     prompt: <>Apa arti papan 「定休日：水曜日」?</>,
@@ -288,7 +288,7 @@ const quizQuestions: Task[] = [
     explanation: <>「Nの<ruby>中<rt>なか</rt></ruby>にいます」 berarti berada di dalam N.</>,
   },
   {
-    prompt: <>Bentuk na-adjective yang benar sebelum kata benda adalah …</>,
+    prompt: <>Bentuk KS-な yang benar sebelum kata benda adalah …</>,
     options: [
       { key: "a", label: "にぎやかな通り" },
       { key: "b", label: "にぎやかい通り" },
@@ -305,7 +305,7 @@ const quizQuestions: Task[] = [
       { key: "c", label: "大きいな建物 / 大きくな建物" },
     ],
     answer: "a",
-    explanation: <>大きい dan 小さい adalah i-adjective khusus yang dapat memakai bentuk 「～いN」 atau 「～なN」.</>,
+    explanation: <>大きい dan 小さい adalah KS-い khusus yang dapat memakai bentuk 「～いN」 atau 「～なN」.</>,
   },
   {
     prompt: <>Apa arti papan 「準備中」?</>,
@@ -345,7 +345,7 @@ const quizQuestions: Task[] = [
       { key: "c", label: "Menanyakan jam buka bangunan" },
     ],
     answer: "b",
-    explanation: <>「きれいな」 adalah na-adjective yang menerangkan 建物. 「ですね」 dipakai untuk menyampaikan kesan atau komentar.</>,
+    explanation: <>「きれいな」 adalah KS-な yang menerangkan 建物. 「ですね」 dipakai untuk menyampaikan kesan atau komentar.</>,
   },
 ];
 

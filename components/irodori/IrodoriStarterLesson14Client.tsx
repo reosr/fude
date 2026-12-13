@@ -169,7 +169,7 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
           ))}
         </div>
         <div className="rounded-xl border border-[#B8860B]/20 bg-[#211E1A] p-3 text-[10px] leading-5 text-[#A9A398]">
-          Ingat: きれい adalah na-adjective, sedangkan 広い adalah i-adjective. 大きい dan 小さい dapat memakai bentuk khusus 大きな dan 小さな saat menerangkan kata benda.
+          Ingat: きれい adalah KS-な, sedangkan 広い adalah KS-い. 大きい dan 小さい dapat memakai bentuk khusus 大きな dan 小さな saat menerangkan kata benda.
         </div>
       </section>
 
@@ -301,7 +301,7 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
           ))}
         </div>
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{impressionSubmitted ? impressionIsCorrect ? "Benar. 静かな公園 memakai na-adjective + な sebelum kata benda." : "Belum tepat. Pilih komentar yang menggambarkan taman yang tenang." : "Pilih satu komentar."}</p>
+          <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{impressionSubmitted ? impressionIsCorrect ? "Benar. 静かな公園 memakai KS-な + な sebelum kata benda." : "Belum tepat. Pilih komentar yang menggambarkan taman yang tenang." : "Pilih satu komentar."}</p>
           {impressionSubmitted ? <button type="button" onClick={() => { setImpressionChoice(""); setImpressionSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!impressionChoice} onClick={() => setImpressionSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa komentar</button>}
         </div>
       </section>

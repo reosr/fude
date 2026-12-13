@@ -819,7 +819,7 @@ export default function IrodoriPemulaLessonSevenClient({ data }: { data: Irodori
         <div className="rounded-xl border border-[#B8860B]/15 bg-[#1B1A18] p-4">
           <p className="text-xs font-bold text-[#E7D2A1]">Catatan khusus</p>
           <p className="mt-2 text-xs leading-6 text-[#A9A398]">
-            「きれい」 adalah na-adjective, meskipun berakhir dengan bunyi い.
+            「きれい」 adalah KS-な, meskipun berakhir dengan bunyi い.
             Jadi bentuknya 「きれいです」 dan 「きれいじゃないです」, bukan
             「きれくないです」.
           </p>

@@ -223,14 +223,14 @@ const practiceTasks: Task[] = [
     explanation: <>Untuk kata sifat い, ubah ～い menjadi ～かったです: <ruby>楽<rt>たの</rt></ruby>しい → <ruby>楽<rt>たの</rt></ruby>しかったです.</>,
   },
   {
-    prompt: <>Bentuk lampau dari na-adjective 「静かです」 adalah …</>,
+    prompt: <>Bentuk lampau dari KS-な 「静かです」 adalah …</>,
     options: [
       { key: "a", label: "静かかったです" },
       { key: "b", label: "静かでした" },
       { key: "c", label: "静かじゃなかったです" },
     ],
     answer: "b",
-    explanation: <>Untuk na-adjective, ubah ～です menjadi ～でした: <ruby>静<rt>しず</rt></ruby>かです → <ruby>静<rt>しず</rt></ruby>かでした.</>,
+    explanation: <>Untuk KS-な, ubah ～です menjadi ～でした: <ruby>静<rt>しず</rt></ruby>かです → <ruby>静<rt>しず</rt></ruby>かでした.</>,
   },
   {
     prompt: <>Apa arti 「何もしませんでした」?</>,
@@ -293,7 +293,7 @@ const quizQuestions: Task[] = [
       { key: "c", label: "おもしろくでした" },
     ],
     answer: "b",
-    explanation: <>おもしろい adalah i-adjective. Ganti い dengan かったです.</>,
+    explanation: <>おもしろい adalah KS-い. Ganti い dengan かったです.</>,
   },
   {
     prompt: <>Apa bentuk lampau positif dari 「雨です」?</>,

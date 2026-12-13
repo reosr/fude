@@ -322,7 +322,7 @@ const quizQuestions: {
       { key: "c", label: "Rumahnya baru." },
     ],
     answer: "b",
-    explanation: <>「<ruby>静<rt>しず</rt></ruby>か」 adalah na-adjective. Dalam kalimat, bentuknya 「<ruby>静<rt>しず</rt></ruby>かです」.</>,
+    explanation: <>「<ruby>静<rt>しず</rt></ruby>か」 adalah KS-な. Dalam kalimat, bentuknya 「<ruby>静<rt>しず</rt></ruby>かです」.</>,
   },
   {
     prompt: <>Bentuk negatif yang tepat dari 「<ruby>広<rt>ひろ</rt></ruby>いです」 adalah…</>,
@@ -332,17 +332,17 @@ const quizQuestions: {
       { key: "c", label: <><ruby>広<rt>ひろ</rt></ruby>くありませんです。</> },
     ],
     answer: "a",
-    explanation: <>Untuk i-adjective, ubah akhiran 「～いです」 menjadi 「～くないです」.</>,
+    explanation: <>Untuk KS-い, ubah akhiran 「～いです」 menjadi 「～くないです」.</>,
   },
   {
-    prompt: <>Bentuk negatif dari na-adjective 「<ruby>静<rt>しず</rt></ruby>かです」 adalah…</>,
+    prompt: <>Bentuk negatif dari KS-な 「<ruby>静<rt>しず</rt></ruby>かです」 adalah…</>,
     options: [
       { key: "a", label: <><ruby>静<rt>しず</rt></ruby>かくないです。</> },
       { key: "b", label: <><ruby>静<rt>しず</rt></ruby>かじゃないです。</> },
       { key: "c", label: <><ruby>静<rt>しず</rt></ruby>かありません。</> },
     ],
     answer: "b",
-    explanation: <>Untuk na-adjective, ubah 「です」 menjadi 「じゃないです」.</>,
+    explanation: <>Untuk KS-な, ubah 「です」 menjadi 「じゃないです」.</>,
   },
   {
     prompt: <>Dalam bahasa Jepang, 「マンション」 biasanya berarti…</>,
